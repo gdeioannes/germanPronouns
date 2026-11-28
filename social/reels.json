@@ -1,0 +1,131 @@
+{
+	"_": "Reels for 'German, literally' (tool/social-reel.mjs <slug>): a compound noun in two pieces, each with its literal English and a picture (emoji), the picture of the thing itself, and who to send it to. Photo ids are static/img/photo/<id>.jpg. focus: where the subject sits in the photo when the automatic 9:16 crop misses it (left, right, centre, top, bottom).",
+	"setup": "Germans needed a word for this.",
+	"reels": [
+		{
+			"slug": "gluehbirne",
+			"photo": "ig_gluehbirne",
+			"article": "die",
+			"parts": [
+				"Glüh",
+				"birne"
+			],
+			"literal": [
+				"glow",
+				"pear"
+			],
+			"emoji": [
+				"✨",
+				"🍐"
+			],
+			"result": "💡",
+			"meaning": "light bulb",
+			"send": "Send this to someone who just had a great idea."
+		},
+		{
+			"slug": "faultier",
+			"photo": "ig_faultier",
+			"article": "das",
+			"parts": [
+				"Faul",
+				"tier"
+			],
+			"literal": [
+				"lazy",
+				"animal"
+			],
+			"emoji": [
+				"😴",
+				"🐻"
+			],
+			"result": "🦥",
+			"meaning": "sloth",
+			"send": "Send this to someone who is still in bed.",
+			"focus": "right"
+		},
+		{
+			"slug": "handschuh",
+			"photo": "ig_handschuh",
+			"article": "der",
+			"parts": [
+				"Hand",
+				"schuh"
+			],
+			"literal": [
+				"hand",
+				"shoe"
+			],
+			"emoji": [
+				"✋",
+				"👟"
+			],
+			"result": "🧤",
+			"meaning": "glove",
+			"send": "Send this to someone who always loses one.",
+			"focus": "centre"
+		},
+		{
+			"slug": "stinktier",
+			"photo": "ig_stinktier",
+			"article": "das",
+			"parts": [
+				"Stink",
+				"tier"
+			],
+			"literal": [
+				"stink",
+				"animal"
+			],
+			"emoji": [
+				"💨",
+				"🐈"
+			],
+			"result": "🦨",
+			"meaning": "skunk",
+			"send": "Send this to your flatmate. No reason.",
+			"focus": "centre"
+		},
+		{
+			"slug": "schildkroete",
+			"photo": "ig_schildkroete",
+			"article": "die",
+			"parts": [
+				"Schild",
+				"kröte"
+			],
+			"literal": [
+				"shield",
+				"toad"
+			],
+			"emoji": [
+				"🛡️",
+				"🐸"
+			],
+			"result": "🐢",
+			"meaning": "turtle",
+			"send": "Send this to the slowest person you know.",
+			"focus": "left"
+		},
+		{
+			"slug": "wasserhahn",
+			"photo": "ig_wasserhahn",
+			"article": "der",
+			"parts": [
+				"Wasser",
+				"hahn"
+			],
+			"literal": [
+				"water",
+				"rooster"
+			],
+			"emoji": [
+				"💧",
+				"🐓"
+			],
+			"result": "🚰",
+			"meaning": "tap",
+			"send": "Send this to someone who never stops talking.",
+			"focus": "centre"
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"_": "What goes out on which day. kind 'reel' = a slug of social/reels.json (tool/social-reel.mjs), kind 'post' = a slug of social/posts.json (tool/social-render.mjs). tool/social-calendar.mjs draws the days side by side in social/out/calendar.html; with --publish it uploads the media to R2 and writes social/queue.json, which the daily workflow posts from. Rhythm: Reels on Mon/Wed/Fri, a table or a still word card between them, the book on Saturday. 2026-11-28 is the launch post, sent by hand (instagram.mjs --now gluehbirne).",
+	"days": [
+		{ "date": "2026-11-28", "kind": "reel", "slug": "gluehbirne" },
+		{ "date": "2026-11-29", "kind": "post", "slug": "nacktschnecke" },
+		{ "date": "2026-11-30", "kind": "reel", "slug": "faultier" },
+		{ "date": "2026-12-01", "kind": "post", "slug": "cheat-accusative" },
+		{ "date": "2026-12-02", "kind": "reel", "slug": "handschuh" },
+		{ "date": "2026-12-03", "kind": "post", "slug": "cheat-die-endings" },
+		{ "date": "2026-12-04", "kind": "reel", "slug": "stinktier" },
+		{ "date": "2026-12-05", "kind": "post", "slug": "book-saturday" },
+		{ "date": "2026-12-06", "kind": "post", "slug": "staubsauger" },
+		{ "date": "2026-12-07", "kind": "reel", "slug": "schildkroete" },
+		{ "date": "2026-12-08", "kind": "post", "slug": "cheat-dative-prepositions" },
+		{ "date": "2026-12-09", "kind": "reel", "slug": "wasserhahn" },
+		{ "date": "2026-12-10", "kind": "post", "slug": "durchfall" }
+	]
+}

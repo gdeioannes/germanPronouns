@@ -1,0 +1,299 @@
+{
+	"_": "Instagram posts, one per day. Rendered by tool/social-render.mjs into social/out/<date>/ (contact sheet: social/out/contact.html); when each goes out is set in social/schedule.json (tool/social-calendar.mjs --publish uploads the scheduled ones and writes the queue the daily workflow posts). Photo ids are static/img/photo/<id>.jpg; credits are read from the _photos.json files. A `word` slide is the one-image format 'German, literally': article + word, the literal pieces, what it is. Every word post also gets a 9:16 story copy (NN-story.jpg) for sharing.",
+	"series": "German, literally.",
+	"captionTail": "German doesn’t invent words. It stacks them. 3,000 more nouns with pictures and audio, free: languagequiz.org (link in bio).\n\n#learngerman #deutschlernen #germanlanguage #german #germanwords #deutsch #languagelearning #germanliterally",
+	"posts": [
+		{
+			"date": "2026-11-28",
+			"slug": "gluehbirne",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_gluehbirne",
+					"article": "die",
+					"word": "Glühbirne",
+					"literal": "glow pear",
+					"meaning": "light bulb"
+				}
+			],
+			"caption": "die Glühbirne. Glow pear. A light bulb. 💡"
+		},
+		{
+			"date": "2026-11-29",
+			"slug": "faultier",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_faultier",
+					"article": "das",
+					"word": "Faultier",
+					"literal": "lazy animal",
+					"meaning": "sloth"
+				}
+			],
+			"caption": "das Faultier. Lazy animal. A sloth. 🦥"
+		},
+		{
+			"date": "2026-11-30",
+			"slug": "handschuh",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_handschuh",
+					"article": "der",
+					"word": "Handschuh",
+					"literal": "hand shoe",
+					"meaning": "glove"
+				}
+			],
+			"caption": "der Handschuh. Hand shoe. A glove. 🧤"
+		},
+		{
+			"date": "2026-12-01",
+			"slug": "nacktschnecke",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_nacktschnecke",
+					"article": "die",
+					"word": "Nacktschnecke",
+					"literal": "naked snail",
+					"meaning": "slug"
+				}
+			],
+			"caption": "die Nacktschnecke. Naked snail. A slug. 🐌"
+		},
+		{
+			"date": "2026-12-02",
+			"slug": "stinktier",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_stinktier",
+					"article": "das",
+					"word": "Stinktier",
+					"literal": "stink animal",
+					"meaning": "skunk"
+				}
+			],
+			"caption": "das Stinktier. Stink animal. A skunk. 🦨"
+		},
+		{
+			"date": "2026-12-03",
+			"slug": "staubsauger",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_staubsauger",
+					"article": "der",
+					"word": "Staubsauger",
+					"literal": "dust sucker",
+					"meaning": "vacuum cleaner"
+				}
+			],
+			"caption": "der Staubsauger. Dust sucker. A vacuum cleaner."
+		},
+		{
+			"date": "2026-12-04",
+			"slug": "wasserhahn",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_wasserhahn",
+					"article": "der",
+					"word": "Wasserhahn",
+					"literal": "water rooster",
+					"meaning": "tap"
+				}
+			],
+			"caption": "der Wasserhahn. Water rooster. A tap. 🐓🚰"
+		},
+		{
+			"date": "2026-12-05",
+			"slug": "schildkroete",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_schildkroete",
+					"article": "die",
+					"word": "Schildkröte",
+					"literal": "shield toad",
+					"meaning": "turtle"
+				}
+			],
+			"caption": "die Schildkröte. Shield toad. A turtle. 🐢\n\nBook Saturday: all twelve of our German books are free PDFs, A1 to C2, at languagequiz.org/books."
+		},
+		{
+			"date": "2026-12-06",
+			"slug": "durchfall",
+			"slides": [
+				{
+					"kind": "word",
+					"photo": "ig_durchfall",
+					"article": "der",
+					"word": "Durchfall",
+					"literal": "through-fall",
+					"meaning": "diarrhoea"
+				}
+			],
+			"caption": "der Durchfall. Through-fall. Diarrhoea. You’re welcome. 🧻"
+		},
+		{
+			"date": "2026-12-07",
+			"slug": "cheat-accusative",
+			"slides": [
+				{
+					"kind": "sheet",
+					"head": "In the accusative, only *der* changes.",
+					"cols": [
+						"",
+						"Nominative",
+						"Accusative"
+					],
+					"rows": [
+						[
+							"masculine",
+							"m|der Hund",
+							"m|den Hund!"
+						],
+						[
+							"feminine",
+							"f|die Katze",
+							"f|die Katze"
+						],
+						[
+							"neuter",
+							"n|das Pferd",
+							"n|das Pferd"
+						],
+						[
+							"plural",
+							"p|die Tiere",
+							"p|die Tiere"
+						]
+					],
+					"note": "Ich sehe *den* Hund. Same for ein: ein Hund → *einen* Hund. Everything else stays as it is."
+				}
+			],
+			"caption": "The German accusative in one table: only der changes. Der → den, ein → einen, and that's it. Save it for the next time you panic. 📌\n\nFree German course, A1 to C2: languagequiz.org (link in bio).\n\n#learngerman #deutschlernen #germanlanguage #german #germangrammar #deutsch #languagelearning #germantips"
+		},
+		{
+			"date": "2026-12-08",
+			"slug": "cheat-die-endings",
+			"slides": [
+				{
+					"kind": "sheet",
+					"head": "See one of these endings? Say *die*.",
+					"cols": [
+						"Ending",
+						"Example",
+						"Means"
+					],
+					"rows": [
+						[
+							"-ung",
+							"f|die Zeitung",
+							"newspaper"
+						],
+						[
+							"-heit",
+							"f|die Freiheit",
+							"freedom"
+						],
+						[
+							"-keit",
+							"f|die Möglichkeit",
+							"possibility"
+						],
+						[
+							"-schaft",
+							"f|die Freundschaft",
+							"friendship"
+						],
+						[
+							"-tion",
+							"f|die Information",
+							"information"
+						],
+						[
+							"-tät",
+							"f|die Universität",
+							"university"
+						]
+					],
+					"note": "Six endings, thousands of nouns. You don’t learn the gender: you *read it off the end* of the word."
+				}
+			],
+			"caption": "Six endings that tell you a German noun is die: -ung, -heit, -keit, -schaft, -tion, -tät. Thousands of words, no guessing. Save it. 📌\n\nder / die / das flashcards, free, by level: languagequiz.org (link in bio).\n\n#learngerman #deutschlernen #germanlanguage #german #germangrammar #deutsch #languagelearning #germantips"
+		},
+		{
+			"date": "2026-12-09",
+			"slug": "cheat-dative-prepositions",
+			"slides": [
+				{
+					"kind": "sheet",
+					"head": "After these seven: always *dative*.",
+					"cols": [
+						"",
+						"Means",
+						"Example"
+					],
+					"rows": [
+						[
+							"aus",
+							"out of, from",
+							"n|aus dem Haus"
+						],
+						[
+							"bei",
+							"at, near",
+							"f|bei der Arbeit"
+						],
+						[
+							"mit",
+							"with",
+							"m|mit dem Bus"
+						],
+						[
+							"nach",
+							"after, to",
+							"n|nach dem Essen"
+						],
+						[
+							"seit",
+							"since, for",
+							"n|seit einem Jahr"
+						],
+						[
+							"von",
+							"from, of",
+							"f|von der Schule"
+						],
+						[
+							"zu",
+							"to",
+							"m|zum Arzt"
+						]
+					],
+					"note": "Sing them to the Blue Danube waltz: *aus, bei, mit, nach, seit, von, zu.* It never leaves your head."
+				}
+			],
+			"caption": "Seven German prepositions that always take the dative: aus, bei, mit, nach, seit, von, zu. Sing them to the Blue Danube waltz and you'll never forget them. 🎻 Save it. 📌\n\nFree German course, A1 to C2: languagequiz.org (link in bio).\n\n#learngerman #deutschlernen #germanlanguage #german #germangrammar #deutsch #languagelearning #germantips"
+		},
+		{
+			"date": "2026-12-12",
+			"slug": "book-saturday",
+			"slides": [
+				{
+					"kind": "cover",
+					"image": "static/img/book-a1-1-front.webp",
+					"tone": "cream",
+					"kicker": "BOOK SATURDAY",
+					"head": "Print what you’re *working on*.",
+					"sub": "Not the whole book. One chapter, a few pages, a pen. Free PDF, A1 to C2."
+				}
+			],
+			"caption": "Don't print the whole book. Print the chapter you're working on: a few pages, a pen, twenty minutes. 🖨️\n\nEvery level from A1 to C2 is a free PDF at languagequiz.org/books (link in bio).\n\n#learngerman #deutschlernen #germanlanguage #german #germanbook #deutsch #languagelearning #freedownload"
+		}
+	]
+}

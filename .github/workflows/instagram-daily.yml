@@ -1,0 +1,35 @@
+# Posts the day's entry of social/queue.json to Instagram (@language.quiz):
+# a Reel, a picture or a carousel.
+#
+# The queue is approved in advance. social/schedule.json says what goes out on
+# which day; the posts and Reels are rendered and looked at on one page
+# (tool/social-calendar.mjs), and `--publish` uploads the media to R2 and
+# writes the queue. This job only publishes; it never invents a post. A day
+# with no entry, or a day that already has a post, is a no-op. A failed run
+# e-mails the repository owner (GitHub's default for failed workflows).
+#
+# The script needs no node_modules: it only calls the Graph API.
+name: Instagram daily post
+
+on:
+  schedule:
+    # 08:00 UTC = 09:00 Berlin in winter (10:00 in summer).
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post today's entry
+        run: node tool/instagram.mjs --queue
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
