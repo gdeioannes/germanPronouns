@@ -3152,4 +3152,73 @@ export const FR: Record<string, string> = {
 		"Ceux qui continuent apprennent davantage. Nous vous aidons à continuer.",
 	"One email a week, in English. Unsubscribe anytime.":
 		"Un e-mail par semaine, en anglais. Désinscription à tout moment.",
+	// A1.1, second edition: the day plan, the extra spread, the chapter score; the number board's opening.
+	"Tag {n} · day {n} of 5":
+		"Tag {n} · jour {n} sur 5",
+	"The chapters all have the same twelve pages, so you always know where you are:":
+		"Tous les chapitres ont les mêmes douze pages, vous savez donc toujours où vous en êtes :",
+	"More words, and a text of your own.":
+		"Plus de mots, et un texte à vous.",
+	"The words no photo shows, a look back at earlier chapters, and five lines you write after a model.":
+		"Les mots qu’aucune photo ne montre, un retour sur les chapitres précédents, et cinq lignes que vous écrivez d’après un modèle.",
+	"Five days per chapter.":
+		"Cinq jours par chapitre.",
+	"Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.":
+		"Chaque page indique à quel jour elle appartient. Un jour, c’est environ 20 minutes et une seule règle nouvelle au plus : arrêtez-vous là, même si vous en voulez plus. Douze chapitres, cinq jours chacun, et vous avez terminé en dix semaines.",
+	"Your score.":
+		"Votre score.",
+	"At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.":
+		"À la fin de chaque chapitre, vous comptez quatre scores et vous obtenez une réponse claire : continuer, ou refaire une page. Vous ne refaites jamais un chapitre entier.",
+	"Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.":
+		"Chaque chapitre, c’est cinq jours d’environ 20 minutes. Cochez une case après chacun : {n} cases, et une par jour vous mène au bout du livre en {weeks} semaines.",
+	"Five days, about 20 minutes each":
+		"Cinq jours, environ 20 minutes chacun",
+	"Mehr Wörter · more words":
+		"Mehr Wörter · plus de mots",
+	"The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.":
+		"Les mots qu’aucune photo ne peut montrer : ce que font les gens, comment sont les choses, et les petits mots qui tiennent la phrase. Chacun est à l’œuvre dans une phrase. Cachez le français, testez-vous.",
+	"Sätze zum Mitnehmen · sentences to take away":
+		"Sätze zum Mitnehmen · des phrases à emporter",
+	"Write three sentences of your own with words from this page.":
+		"Écrivez trois phrases à vous avec des mots de cette page.",
+	"Wiederholen · look back and write":
+		"Wiederholen · revoir, puis écrire",
+	"Schreiben · write":
+		"Schreiben · écrire",
+	"Read your text aloud, then check:":
+		"Lisez votre texte à voix haute, puis vérifiez :",
+	"Now cover the model and your own text, and write it once more from memory. Then add one sentence.":
+		"Cachez maintenant le modèle et votre texte, et réécrivez-le de mémoire. Puis ajoutez une phrase.",
+	"Kapitel-Check · your score":
+		"Kapitel-Check · votre score",
+	"Total":
+		"Total",
+	"Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.":
+		"Comptez vos bonnes réponses avec le corrigé de la page {keyPage}. {pass} ou plus : continuez. Moins : demain, refaites seulement la partie où vous avez perdu le plus de points, sur papier ou dans l’appli, puis continuez quand même. Ne refaites jamais un chapitre entier.",
+	"For example:":
+		"Par exemple :",
+	"Tap a number to hear it.":
+		"Touchez un nombre pour l’entendre.",
+	"Now you: hear it, tap it":
+		"À vous : écoutez, puis touchez",
+	"words and story":
+		"mots et histoire",
+	"grammar and real life":
+		"grammaire et vie quotidienne",
+	"practice":
+		"exercices",
+	"writing and review":
+		"écriture et révision",
+	"Plurals.":
+		"Les pluriels.",
+	"Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.":
+		"Sous un nom, « pl. -e » est la terminaison que prend son pluriel (der Tisch, die Tische). « pl. die Häuser » est le pluriel entier, quand le mot lui-même change. Vous imprimez un seul chapitre ? Imprimez aussi les pages de solutions à la fin.",
+	"Day {n}":
+		"Jour {n}",
+	"the first rule":
+		"la première règle",
+	"the second rule, real life":
+		"la deuxième règle, vie quotidienne",
+	"Skip to the exercise":
+		"Passer à l’exercice",
 };

@@ -159,12 +159,15 @@
 		<svg class="tree" viewBox="0 0 300 178" role="img" aria-label={block.title}>
 			<path class="link" d="M140 24h20 M150 40v20 M150 60h100 M150 60v18 M250 60v18 M100 94h10 M105 94v34 M50 128h160 M50 128v12 M130 128v12 M210 128v12" />
 			{#each [['opa', 110, 8], ['oma', 190, 8], ['vater', 60, 78], ['mutter', 150, 78], ['tante', 250, 78], ['bruder', 50, 140], ['ich', 130, 140], ['schwester', 210, 140]] as [role, x, y] (role)}
-				{@const person = P[role as keyof typeof P]}
+				{@const person = P[role as keyof typeof P] as { name: string; word: string } | undefined}
+				<!-- A family without that relative (an only child) leaves the box out. -->
+				{#if person}
 				<g class="person" class:me={role === 'ich'}>
 					<rect x={(x as number) - 38} y={y} width="76" height="34" rx="4" />
 					<text x={x} y={(y as number) + 14} class="name">{person.name}</text>
 					<text x={x} y={(y as number) + 27} class="role" lang="de">{person.word}</text>
 				</g>
+				{/if}
 			{/each}
 		</svg>
 	</section>

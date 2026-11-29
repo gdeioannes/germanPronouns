@@ -3156,4 +3156,73 @@ export const UK: Record<string, string> = {
 		"Хто продовжує, той вивчає більше. Ми допоможемо вам продовжувати.",
 	"One email a week, in English. Unsubscribe anytime.":
 		"Один лист на тиждень, англійською. Відписатися можна будь-коли.",
+	// A1.1, second edition: the day plan, the extra spread, the chapter score; the number board's opening.
+	"Tag {n} · day {n} of 5":
+		"Tag {n} · день {n} із 5",
+	"The chapters all have the same twelve pages, so you always know where you are:":
+		"У всіх розділах ті самі дванадцять сторінок, тож ти завжди знаєш, де ти:",
+	"More words, and a text of your own.":
+		"Більше слів і твій власний текст.",
+	"The words no photo shows, a look back at earlier chapters, and five lines you write after a model.":
+		"Слова, яких не покаже фото, погляд назад на попередні розділи і п’ять рядків, які ти пишеш за зразком.",
+	"Five days per chapter.":
+		"П’ять днів на розділ.",
+	"Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.":
+		"На кожній сторінці написано, до якого дня вона належить. День — це приблизно 20 хвилин і щонайбільше одне нове правило: зупинись на цьому, навіть якщо хочеться ще. Дванадцять розділів по п’ять днів, і за десять тижнів книжку пройдено.",
+	"Your score.":
+		"Твій результат.",
+	"At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.":
+		"У кінці кожного розділу ти рахуєш чотири результати й отримуєш чітку відповідь: іти далі або повторити одну сторінку. Цілий розділ ти не повторюєш ніколи.",
+	"Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.":
+		"Кожен розділ — це п’ять днів приблизно по 20 хвилин. Після кожного дня познач клітинку: клітинок {n}, і по одній на день ти пройдеш книжку за {weeks} тижнів.",
+	"Five days, about 20 minutes each":
+		"П’ять днів, приблизно по 20 хвилин",
+	"Mehr Wörter · more words":
+		"Mehr Wörter · більше слів",
+	"The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.":
+		"Слова, яких не покаже фото: що люди роблять, якими бувають речі, і маленькі слова, що тримають речення разом. Кожне працює в реченні. Закрий переклад і перевір себе.",
+	"Sätze zum Mitnehmen · sentences to take away":
+		"Sätze zum Mitnehmen · речення, які варто взяти з собою",
+	"Write three sentences of your own with words from this page.":
+		"Напиши три власні речення зі словами з цієї сторінки.",
+	"Wiederholen · look back and write":
+		"Wiederholen · згадай і напиши",
+	"Schreiben · write":
+		"Schreiben · письмо",
+	"Read your text aloud, then check:":
+		"Прочитай свій текст уголос, потім перевір:",
+	"Now cover the model and your own text, and write it once more from memory. Then add one sentence.":
+		"Тепер закрий зразок і свій текст та напиши його ще раз із пам’яті. Потім додай одне речення.",
+	"Kapitel-Check · your score":
+		"Kapitel-Check · твій результат",
+	"Total":
+		"Разом",
+	"Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.":
+		"Порахуй правильні відповіді за ключем на сторінці {keyPage}. {pass} або більше: іди далі. Менше: завтра повтори лише ту частину, де втрачено найбільше балів, на папері або в застосунку, а потім усе одно йди далі. Ніколи не повторюй цілий розділ.",
+	"For example:":
+		"Наприклад:",
+	"Tap a number to hear it.":
+		"Торкнись числа, щоб почути його.",
+	"Now you: hear it, tap it":
+		"Тепер ти: почуй і торкнись",
+	"words and story":
+		"слова й історія",
+	"grammar and real life":
+		"граматика і щоденне життя",
+	"practice":
+		"вправи",
+	"writing and review":
+		"письмо і повторення",
+	"Plurals.":
+		"Множина.",
+	"Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.":
+		"Під іменником “pl. -e” — це закінчення, яке додає множина (der Tisch, die Tische). “pl. die Häuser” — це вся форма множини, коли змінюється саме слово. Друкуєш один розділ? Надрукуй і сторінки з відповідями в кінці книжки.",
+	"Day {n}":
+		"День {n}",
+	"the first rule":
+		"перше правило",
+	"the second rule, real life":
+		"друге правило, щоденне життя",
+	"Skip to the exercise":
+		"Перейти до вправи",
 };

@@ -4,7 +4,9 @@
 	// corrections, a downloaded book should be fetched again. It is closed
 	// with one tap and stays closed for this version; the next release brings
 	// it back. Never on the book pages themselves (they are printed to PDF)
-	// or the dev pages.
+	// or the dev pages; nor on an exercise, a game or a book code's landing,
+	// where it took the top fifth of a phone from someone who came to do one
+	// thing. They meet it on the next page that is about the site.
 	import { browser } from '$app/environment';
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
@@ -25,7 +27,7 @@
 		}
 	});
 
-	const hiddenHere = $derived(/\/book2\/|^\/dev\b/.test(page.url.pathname));
+	const hiddenHere = $derived(/\/book2\/|\/quiz\/|\/(b|play)\/|^\/dev\b/.test(page.url.pathname));
 
 	function close() {
 		shown = false;

@@ -16,7 +16,7 @@ import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 
 const REGISTRY = 'assets/content/booklinks.json';
 const BOOKS = 'assets/content/book2/de_cert_a1/';
-const PARTS = ['woerter', 'lesen', 'grammatik-1', 'grammatik-2', 'alltag', 'uebungen-1', 'uebungen-2'];
+const PARTS = ['woerter', 'lesen', 'grammatik-1', 'grammatik-2', 'alltag', 'uebungen-1', 'uebungen-2', 'mehr'];
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
@@ -36,6 +36,8 @@ for (const file of readdirSync(BOOKS).filter((f) => /^[abc]\d_\d\.json$/.test(f)
 	for (const c of book.chapters) {
 		for (const part of PARTS) {
 			if (part.startsWith('grammatik') && !c.grammar[Number(part.slice(-1)) - 1]) continue;
+			// The extra spread (second edition): only chapters that have one.
+			if (part === 'mehr' && !c.more) continue;
 			const target = `${level}/${c.id}/${part}`;
 			if (registry.links.some((l) => l.kind === 'chapter' && l.target === target)) continue;
 			if (check) {

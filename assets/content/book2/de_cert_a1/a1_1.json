@@ -1,5 +1,5 @@
 {
-	"_comment": "Book v2 (docs/book_v2_plan.md): situation-led chapters, nine pages each. One chapter so far — the sample.",
+	"_comment": "Book v2, second edition (docs/a1_1_second_edition.md): situation-led chapters of twelve pages. Every chapter has the extra spread (more): words without a picture, a look back, a text after a model, the chapter score.",
 	"title": "Deutsch A1.1",
 	"subtitle": "Erste Schritte",
 	"names": [
@@ -135,6 +135,18 @@
 						"for": "Übung 8 · Das bin ich",
 						"note": "Say it out loud: a short conversation about yourself with your own AI assistant, in voice mode."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_sprechen_vorstellung",
+						"for": "Schreiben · Das ist …",
+						"note": "Say aloud what you have just written: the same introductions, spoken after the voice."
+					}
 				]
 			},
 			"words": {
@@ -181,7 +193,7 @@
 							},
 							{
 								"de": "der Lehrer",
-								"pl": "–",
+								"pl": "die Lehrer",
 								"en": "teacher",
 								"image": "lehrer"
 							},
@@ -228,7 +240,7 @@
 							},
 							{
 								"de": "der Döner",
-								"pl": "–",
+								"pl": "die Döner",
 								"en": "kebab",
 								"image": "doener"
 							},
@@ -270,7 +282,7 @@
 							},
 							{
 								"de": "das Fenster",
-								"pl": "–",
+								"pl": "die Fenster",
 								"en": "window",
 								"image": "cpd_fenster"
 							},
@@ -368,6 +380,22 @@
 					{
 						"de": "Ich bin … Jahre alt.",
 						"en": "I am … years old."
+					},
+					{
+						"de": "Wie bitte?",
+						"en": "Pardon? Sorry?"
+					},
+					{
+						"de": "Ich verstehe nicht.",
+						"en": "I don't understand."
+					},
+					{
+						"de": "Noch einmal, bitte.",
+						"en": "Once more, please."
+					},
+					{
+						"de": "Langsam, bitte.",
+						"en": "Slowly, please."
 					}
 				],
 				"more": "Auch im Kiez · also in the neighbourhood"
@@ -387,7 +415,8 @@
 						"en": "tree",
 						"x": 22,
 						"y": 24,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_baum"
 					},
 					{
 						"de": "das Haus",
@@ -395,15 +424,17 @@
 						"en": "house",
 						"x": 60,
 						"y": 10,
-						"side": "right"
+						"side": "right",
+						"image": "haus"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 90,
 						"y": 40,
-						"side": "left"
+						"side": "left",
+						"image": "fenster"
 					},
 					{
 						"de": "das Café",
@@ -427,7 +458,8 @@
 						"en": "woman",
 						"x": 10,
 						"y": 70,
-						"side": "right"
+						"side": "right",
+						"image": "frau"
 					},
 					{
 						"de": "der Mann",
@@ -435,7 +467,8 @@
 						"en": "man",
 						"x": 27,
 						"y": 70,
-						"side": "right"
+						"side": "right",
+						"image": "mann"
 					},
 					{
 						"de": "die Freunde",
@@ -451,7 +484,8 @@
 						"en": "table",
 						"x": 44,
 						"y": 79,
-						"side": "left"
+						"side": "left",
+						"image": "tisch"
 					},
 					{
 						"de": "der Stuhl",
@@ -459,7 +493,8 @@
 						"en": "chair",
 						"x": 61,
 						"y": 86,
-						"side": "right"
+						"side": "right",
+						"image": "stuhl"
 					},
 					{
 						"de": "die Straße",
@@ -467,9 +502,18 @@
 						"en": "street",
 						"x": 30,
 						"y": 95,
-						"side": "right"
+						"side": "right",
+						"image": "strasse"
 					}
-				]
+				],
+				"en": {
+					"caption": "The Bergmannstraße in Kreuzberg in the evening: cafés, trees, neighbours, and everybody talking.",
+					"questions": [
+						"Who is sitting at the table? Men, women, friends?",
+						"What are the people drinking?",
+						"Where would you like to sit?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Maya und Lena",
@@ -669,8 +713,8 @@
 								],
 								[
 									"What do you speak?",
-									"Was sprichst *du*?",
-									"Was sprechen *Sie*?",
+									"Welche Sprachen sprichst *du*?",
+									"Welche Sprachen sprechen *Sie*?",
 									"Ich spreche Englisch."
 								],
 								[
@@ -752,7 +796,7 @@
 								{
 									"kind": "flow",
 									"title": "du or Sie?",
-									"note": "Not sure? Say *Sie* — and wait for “Wir können Du sagen”.",
+									"note": "Not sure? Say *Sie*, and wait for “Wir können Du sagen” (we can say du).",
 									"root": {
 										"q": "A friend, family, a child or another learner?",
 										"yes": {
@@ -774,7 +818,7 @@
 							]
 						}
 					],
-					"fact": "*du* or *Sie*? When in doubt, *Sie*. The other person will say *Wir können uns duzen*, and from then on it is *du* for life.",
+					"fact": "*du* or *Sie*? When in doubt, *Sie*. The other person will say *Wir können uns duzen* (we can say du to each other), and from then on it is *du* for life.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -787,7 +831,7 @@
 									"Wie heißt",
 									"Wie heißen"
 								],
-								"after": "Sie? – Ich heiße Max.",
+								"after": "Sie? – Max.",
 								"answer": "Wie heißen"
 							},
 							{
@@ -914,7 +958,8 @@
 										{
 											"de": "du?"
 										}
-									]
+									],
+									"en": "Where do you live?"
 								},
 								{
 									"cells": [
@@ -927,7 +972,8 @@
 										{
 											"de": "du heute?"
 										}
-									]
+									],
+									"en": "What are you doing today?"
 								},
 								{
 									"cells": [
@@ -940,7 +986,8 @@
 										{
 											"de": "Lena?"
 										}
-									]
+									],
+									"en": "Where is Lena from?"
 								},
 								{
 									"cells": [
@@ -953,7 +1000,8 @@
 										{
 											"de": "der Bus?"
 										}
-									]
+									],
+									"en": "When does the bus come?"
 								},
 								{
 									"cells": [
@@ -966,7 +1014,8 @@
 										{
 											"de": "das Brot?"
 										}
-									]
+									],
+									"en": "How much does the bread cost?"
 								}
 							]
 						},
@@ -996,7 +1045,7 @@
 													"de": "du?"
 												}
 											],
-											"en": "Ja. / Nein."
+											"en": "Are you coming?"
 										},
 										{
 											"cells": [
@@ -1010,7 +1059,7 @@
 													"de": "Zeit?"
 												}
 											],
-											"en": "Ja. / Nein."
+											"en": "Do you have time?"
 										}
 									]
 								}
@@ -1138,22 +1187,22 @@
 						"items": [
 							{
 								"before": "Wie viele Klingeln hat das Haus?",
-								"after": "",
+								"after": "(how many bells?)",
 								"answer": "zehn"
 							},
 							{
 								"before": "Wer wohnt mit Schiller?",
-								"after": "",
+								"after": "(who lives with Schiller?)",
 								"answer": "Beimer"
 							},
 							{
 								"before": "Welcher Name ist englisch?",
-								"after": "",
+								"after": "(which name is English?)",
 								"answer": "Brooks"
 							},
 							{
 								"before": "Der längste Name:",
-								"after": "",
+								"after": "(the longest name)",
 								"answer": "Schildknecht"
 							}
 						]
@@ -1207,7 +1256,8 @@
 								"before": "Mein Nachbar / meine Nachbarin:",
 								"after": ""
 							}
-						]
+						],
+						"model": "Ich: Haddad · Mein Nachbar: Ziegler"
 					}
 				]
 			},
@@ -1245,7 +1295,7 @@
 						"Wie heißt du?",
 						"Woher kommst du?",
 						"Wo wohnst du?",
-						"Was sprichst du?",
+						"Welche Sprachen sprichst du?",
 						"Wie geht’s?"
 					],
 					"right": [
@@ -1402,7 +1452,7 @@
 				},
 				{
 					"title": "Verb first",
-					"instruction": "Make a yes/no question.",
+					"instruction": "Make a yes/no question: the verb goes first. Example: du / Musik / studieren → Studierst du Musik?",
 					"kind": "write",
 					"cols": 1,
 					"items": [
@@ -1411,12 +1461,12 @@
 							"answer": "Hast du Zeit?"
 						},
 						{
-							"prompt": "ihr / Fußball / spielen",
-							"answer": "Spielt ihr Fußball?"
+							"prompt": "du / aus Kanada / kommen",
+							"answer": "Kommst du aus Kanada?"
 						},
 						{
-							"prompt": "Lena / Deutsch / sprechen",
-							"answer": "Spricht Lena Deutsch?"
+							"prompt": "Lena / in Wien / wohnen",
+							"answer": "Wohnt Lena in Wien?"
 						}
 					]
 				},
@@ -1442,9 +1492,299 @@
 							"before": "Ich spreche",
 							"after": "."
 						}
-					]
+					],
+					"model": "Ich heiße Ana. Ich komme aus Brasilien. Ich wohne in Köln. Ich spreche Portugiesisch und Deutsch."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "heißen",
+								"en": "to be called",
+								"eg": "Ich *heiße* Maya."
+							},
+							{
+								"de": "kommen",
+								"en": "to come",
+								"eg": "Lena *kommt* aus Wien."
+							},
+							{
+								"de": "wohnen",
+								"en": "to live",
+								"eg": "Maya *wohnt* in Berlin."
+							},
+							{
+								"de": "sprechen",
+								"en": "to speak",
+								"eg": "Ich *spreche* Englisch."
+							},
+							{
+								"de": "sein",
+								"en": "to be",
+								"eg": "Ich *bin* Lehrerin."
+							},
+							{
+								"de": "studieren",
+								"en": "to study",
+								"eg": "Lena *studiert* Musik."
+							},
+							{
+								"de": "sagen",
+								"en": "to say",
+								"eg": "Der Kellner *sagt* „Sie“."
+							},
+							{
+								"de": "verstehen",
+								"en": "to understand",
+								"eg": "Ich *verstehe* nicht."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "gut",
+								"en": "good",
+								"eg": "Dein Deutsch ist *gut*!"
+							},
+							{
+								"de": "klein",
+								"en": "small",
+								"eg": "Das Café ist *klein*."
+							},
+							{
+								"de": "frei",
+								"en": "free",
+								"eg": "Ist der Stuhl *frei*?"
+							},
+							{
+								"de": "höflich",
+								"en": "polite",
+								"eg": "„Sie“ ist *höflich*."
+							},
+							{
+								"de": "neu",
+								"en": "new",
+								"eg": "Maya ist *neu* in Berlin."
+							},
+							{
+								"de": "richtig · falsch",
+								"en": "right · wrong",
+								"eg": "Ist das *richtig*? – Nein, *falsch*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "ja · nein",
+								"en": "yes · no",
+								"eg": "Bist du Studentin? – *Nein*."
+							},
+							{
+								"de": "und",
+								"en": "and",
+								"eg": "Ich heiße Lena. *Und* du?"
+							},
+							{
+								"de": "aus",
+								"en": "from",
+								"eg": "Ich komme *aus* Kanada."
+							},
+							{
+								"de": "in",
+								"en": "in",
+								"eg": "Ich wohne *in* Berlin."
+							},
+							{
+								"de": "bitte · danke",
+								"en": "please · thanks",
+								"eg": "Einen Kaffee, *bitte*. – *Danke*!"
+							},
+							{
+								"de": "auch",
+								"en": "also, too",
+								"eg": "Ich wohne *auch* in Berlin."
+							},
+							{
+								"de": "nicht",
+								"en": "not",
+								"eg": "Ich verstehe *nicht*."
+							},
+							{
+								"de": "hier",
+								"en": "here",
+								"eg": "Ich wohne *hier*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: aus · in · und · nicht · auch · frei.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich komme",
+							"after": "Kanada.",
+							"answer": "aus"
+						},
+						{
+							"before": "Lena wohnt",
+							"after": "Berlin.",
+							"answer": "in"
+						},
+						{
+							"before": "Ist der Stuhl",
+							"after": "?",
+							"answer": "frei"
+						},
+						{
+							"before": "Ich heiße Max.",
+							"after": "du?",
+							"answer": "Und"
+						},
+						{
+							"before": "Wie bitte? Ich verstehe",
+							"after": ".",
+							"answer": "nicht"
+						},
+						{
+							"before": "Lena studiert Musik. Paul studiert",
+							"after": "Musik.",
+							"answer": "auch"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Day 1 was four days ago. Without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Maya kommt aus",
+							"options": [
+								"Kanada",
+								"England"
+							],
+							"after": ".",
+							"answer": "Kanada"
+						},
+						{
+							"before": "Lena kommt aus",
+							"options": [
+								"Spanien",
+								"Österreich"
+							],
+							"after": ".",
+							"answer": "Österreich"
+						},
+						{
+							"before": "Lena studiert",
+							"options": [
+								"Musik",
+								"Englisch"
+							],
+							"after": ".",
+							"answer": "Musik"
+						},
+						{
+							"before": "Maya ist",
+							"options": [
+								"Studentin",
+								"Lehrerin"
+							],
+							"after": ".",
+							"answer": "Lehrerin"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Stuhl",
+							"answer": "der"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Straße",
+							"answer": "die"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Café",
+							"answer": "das"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Frau",
+							"answer": "die"
+						}
+					]
+				},
+				"write": {
+					"title": "Das ist …",
+					"intro": "You can introduce yourself. Now introduce **someone else**: a friend, a neighbour, someone in your family. Read what Lena writes about Paul, then write four sentences with *er* or *sie*.",
+					"model": {
+						"by": "Lena schreibt",
+						"de": "Das ist Paul. Er kommt aus England. Er wohnt in München. Er spricht Englisch und Deutsch.",
+						"en": "This is Paul. He comes from England. He lives in Munich. He speaks English and German."
+					},
+					"task": {
+						"title": "Schreib mit er oder sie",
+						"instruction": "Four sentences about one person.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Das ist Ana. Sie kommt aus Brasilien. Sie wohnt in Köln. Sie spricht Portugiesisch und Deutsch.",
+						"items": [
+							{
+								"before": "Das ist",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie kommt aus",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie wohnt in",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie spricht",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*er* for a man, *sie* for a woman",
+						"the verb ends in -t: komm*t*, wohn*t*, sprich*t*",
+						"a sentence starts with a capital: *Sie* wohnt … is “she lives”, not the polite you"
+					]
+				}
+			},
 			"speak": {
 				"intro": "Open the code and introduce yourself to the tutor: name, country, city, language. It asks the four questions back, with du and then with Sie. Three minutes."
 			},
@@ -1546,6 +1886,18 @@
 						"quiz": "quest_a1_1_sprechen_zahlen",
 						"for": "Übung 8 · Your numbers",
 						"note": "Say prices and numbers out loud after the recording."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_pronomen",
+						"for": "Weißt du noch? · chapter 1",
+						"note": "ich, du, er, sie and Sie once more, a week after you met them."
 					}
 				]
 			},
@@ -1677,7 +2029,7 @@
 							},
 							{
 								"de": "der Geldbeutel",
-								"pl": "–",
+								"pl": "die Geldbeutel",
 								"en": "wallet",
 								"image": "geldbeutel"
 							},
@@ -1786,8 +2138,9 @@
 						"pl": "-s",
 						"en": "late-night shop",
 						"x": 30,
-						"y": 8,
-						"side": "right"
+						"y": 11,
+						"side": "right",
+						"image": "spaeti"
 					},
 					{
 						"de": "das Schild",
@@ -1795,15 +2148,17 @@
 						"en": "sign",
 						"x": 62,
 						"y": 23,
-						"side": "right"
+						"side": "right",
+						"image": "schild"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 38,
 						"y": 36,
-						"side": "right"
+						"side": "right",
+						"image": "fenster"
 					},
 					{
 						"de": "der Wein",
@@ -1811,7 +2166,8 @@
 						"en": "wine",
 						"x": 92,
 						"y": 44,
-						"side": "left"
+						"side": "left",
+						"image": "wein"
 					},
 					{
 						"de": "die Tür",
@@ -1819,7 +2175,8 @@
 						"en": "door",
 						"x": 12,
 						"y": 62,
-						"side": "right"
+						"side": "right",
+						"image": "tuer"
 					},
 					{
 						"de": "das Handy",
@@ -1827,7 +2184,8 @@
 						"en": "mobile phone",
 						"x": 8,
 						"y": 50,
-						"side": "right"
+						"side": "right",
+						"image": "handy"
 					},
 					{
 						"de": "die Wasserpfeife",
@@ -1843,7 +2201,8 @@
 						"en": "bottle",
 						"x": 66,
 						"y": 80,
-						"side": "left"
+						"side": "left",
+						"image": "flasche"
 					},
 					{
 						"de": "das Bier",
@@ -1851,7 +2210,8 @@
 						"en": "beer",
 						"x": 40,
 						"y": 82,
-						"side": "left"
+						"side": "left",
+						"image": "bier"
 					},
 					{
 						"de": "der Stuhl",
@@ -1859,13 +2219,22 @@
 						"en": "chair",
 						"x": 88,
 						"y": 93,
-						"side": "left"
+						"side": "left",
+						"image": "stuhl"
 					}
-				]
+				],
+				"en": {
+					"caption": "A Späti on Kaiserdamm. Open till late, sometimes till morning.",
+					"questions": [
+						"What do you see in the window?",
+						"What does a bottle of water cost? Guess!",
+						"What do you buy at midnight?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Mitternacht im Späti",
-				"intro": "Midnight. Maya and Lena walk home and stop at the Späti on the corner. Maya has a five-euro note and an empty bottle.",
+				"intro": "Midnight. Maya and Lena walk home and stop at the Späti on the corner. Maya has a five-euro note and an empty bottle. One new word: *möchte* means “would like”; chapter 3 has the whole verb.",
 				"photos": [
 					{
 						"photo": "b2_zahlen_euro",
@@ -2254,7 +2623,7 @@
 							]
 						}
 					],
-					"fact": "Germans count on their fingers starting with the thumb: thumb is one, thumb and index is two. Show the Späti two English fingers and you may get three beers.",
+					"fact": "A Berlin Späti sells single cigarettes, cold beer and a chat at 3 a.m. Many are run by families who came from Turkey in the 1960s and 70s, which is why the word Späti and the word Döner often hang on the same shop.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -2423,7 +2792,7 @@
 							]
 						}
 					],
-					"fact": "On the phone Germans say *zwo* for two, so it cannot be heard as *drei*. And a Berlin number begins with 030, a mobile with 015, 016 or 017.",
+					"fact": "German prices on a sign are always the final price: tax is included and nobody adds anything at the till. What you read is what you pay, plus the Pfand on a bottle.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -2603,7 +2972,8 @@
 								"before": "Das macht zusammen",
 								"after": "Euro."
 							}
-						]
+						],
+						"model": "Ich möchte Wasser, Chips und Eis. Das macht zusammen 4,80 Euro."
 					}
 				]
 			},
@@ -2765,7 +3135,7 @@
 				},
 				{
 					"title": "Rechnen auf Deutsch",
-					"instruction": "Work it out and write the answer as a word.",
+					"instruction": "Work it out and write the answer as a word. plus = plus, minus = minus, mal = times.",
 					"kind": "write",
 					"cols": 2,
 					"items": [
@@ -2825,9 +3195,298 @@
 							"before": "Meine Glückszahl ist",
 							"after": "."
 						}
-					]
+					],
+					"model": "Meine Telefonnummer ist null eins sieben sechs, zwölf, dreißig, vierzig. Meine Glückszahl ist sieben."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "kosten",
+								"en": "to cost",
+								"eg": "Das Wasser *kostet* zwei Euro."
+							},
+							{
+								"de": "kaufen",
+								"en": "to buy",
+								"eg": "Maya *kauft* Wasser."
+							},
+							{
+								"de": "bezahlen",
+								"en": "to pay",
+								"eg": "Ich *bezahle* mit Karte."
+							},
+							{
+								"de": "bringen",
+								"en": "to bring",
+								"eg": "Ich *bringe* die Flasche zurück."
+							},
+							{
+								"de": "bekommen",
+								"en": "to get",
+								"eg": "Du *bekommst* 25 Cent."
+							},
+							{
+								"de": "schreiben",
+								"en": "to write",
+								"eg": "Ich *schreibe* die Nummer."
+							},
+							{
+								"de": "haben",
+								"en": "to have",
+								"eg": "*Hast* du einen Euro?"
+							},
+							{
+								"de": "zählen",
+								"en": "to count",
+								"eg": "Ich *zähle* das Geld."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "billig",
+								"en": "cheap",
+								"eg": "Das Wasser ist *billig*."
+							},
+							{
+								"de": "teuer",
+								"en": "expensive",
+								"eg": "Der Wein ist *teuer*."
+							},
+							{
+								"de": "offen",
+								"en": "open",
+								"eg": "Der Späti ist *offen*."
+							},
+							{
+								"de": "geschlossen",
+								"en": "closed",
+								"eg": "Das Café ist *geschlossen*."
+							},
+							{
+								"de": "spät",
+								"en": "late",
+								"eg": "Es ist *spät*: Mitternacht."
+							},
+							{
+								"de": "kalt",
+								"en": "cold",
+								"eg": "Die Cola ist *kalt*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "wie viel",
+								"en": "how much",
+								"eg": "*Wie viel* kostet das?"
+							},
+							{
+								"de": "zusammen",
+								"en": "together",
+								"eg": "*Zusammen* sechs Euro."
+							},
+							{
+								"de": "heute · morgen",
+								"en": "today · tomorrow",
+								"eg": "*Heute* Wasser, *morgen* Wein."
+							},
+							{
+								"de": "gestern",
+								"en": "yesterday",
+								"eg": "Die Flasche ist von *gestern*."
+							},
+							{
+								"de": "noch",
+								"en": "still, else",
+								"eg": "Sonst *noch* etwas?"
+							},
+							{
+								"de": "nur",
+								"en": "only",
+								"eg": "Ich habe *nur* fünf Euro."
+							},
+							{
+								"de": "oder",
+								"en": "or",
+								"eg": "Wasser *oder* Cola?"
+							},
+							{
+								"de": "mit",
+								"en": "with",
+								"eg": "Ich bezahle *mit* Karte."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: kostet · kaufe · nur · oder · offen · zusammen.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Was",
+							"after": "die Schokolade?",
+							"answer": "kostet"
+						},
+						{
+							"before": "Ich",
+							"after": "zwei Flaschen Wasser.",
+							"answer": "kaufe"
+						},
+						{
+							"before": "Cola",
+							"after": "Saft?",
+							"answer": "oder"
+						},
+						{
+							"before": "Der Späti ist bis Mitternacht",
+							"after": ".",
+							"answer": "offen"
+						},
+						{
+							"before": "Ich habe",
+							"after": "zwei Euro.",
+							"answer": "nur"
+						},
+						{
+							"before": "Chips und Eis: Das macht",
+							"after": "drei Euro dreißig.",
+							"answer": "zusammen"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 1, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "",
+							"options": [
+								"Wie heißt",
+								"Wie heißen"
+							],
+							"after": "du? – Ich heiße Lena.",
+							"answer": "Wie heißt"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"komme",
+								"kommst"
+							],
+							"after": "aus Kanada.",
+							"answer": "komme"
+						},
+						{
+							"before": "",
+							"options": [
+								"Wo",
+								"Woher"
+							],
+							"after": "kommst du? – Aus Wien.",
+							"answer": "Woher"
+						},
+						{
+							"before": "Maya",
+							"options": [
+								"wohnt",
+								"wohnst"
+							],
+							"after": "in Berlin.",
+							"answer": "wohnt"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Kneipe",
+							"answer": "die"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Tisch",
+							"answer": "der"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Handy",
+							"answer": "das"
+						},
+						{
+							"before": "Der Kellner sagt",
+							"options": [
+								"du",
+								"Sie"
+							],
+							"after": ".",
+							"answer": "Sie"
+						}
+					]
+				},
+				"write": {
+					"title": "Meine Zahlen",
+					"intro": "A number is only yours once you have written it as a word. Read Maya’s four sentences, then write your own: your age, your phone number, your house number and one price, **every number as a word**.",
+					"model": {
+						"by": "Maya schreibt",
+						"de": "Ich bin neunundzwanzig Jahre alt. Meine Telefonnummer ist null eins sieben sechs, dreiundzwanzig, achtzehn, neunzig. Meine Hausnummer ist zwölf. Im Späti kostet eine Cola zwei Euro.",
+						"en": "I am twenty-nine years old. My phone number is 0176 23 18 90. My house number is twelve. At the Späti a cola costs two euros."
+					},
+					"task": {
+						"title": "Schreib deine Zahlen",
+						"instruction": "Four sentences, no digits.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Ich bin vierunddreißig Jahre alt. Meine Telefonnummer ist null eins fünf eins, zwölf, vierzig, sieben. Meine Hausnummer ist acht. Im Supermarkt kostet eine Schokolade zwei Euro zehn.",
+						"items": [
+							{
+								"before": "Ich bin",
+								"after": ""
+							},
+							{
+								"before": "Meine Telefonnummer ist",
+								"after": ""
+							},
+							{
+								"before": "Meine Hausnummer ist",
+								"after": ""
+							},
+							{
+								"before": "Im Supermarkt kostet",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"no digits: every number is a word",
+						"21 to 99 backwards: *einund*zwanzig",
+						"*Euro* never takes an -s"
+					]
+				}
+			},
 			"listen": {
 				"intro": "The market seller calls out the prices of the day, and every line of the Späti scene is read aloud. Listen twice, then write the prices without looking."
 			},
@@ -2914,6 +3573,18 @@
 						"quiz": "quest_a1_1_sprechen_zahlen",
 						"for": "Übung 9 · Sag es auf Deutsch",
 						"note": "Say each price out loud after the recording."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_zahlen3",
+						"for": "Weißt du noch? · chapter 2",
+						"note": "The numbers from 20 to 100 again, before the prices get bigger."
 					}
 				]
 			},
@@ -3142,6 +3813,30 @@
 					{
 						"de": "frisch",
 						"en": "fresh"
+					},
+					{
+						"de": "Was kostet ein Kilo?",
+						"en": "What does a kilo cost?"
+					},
+					{
+						"de": "Ein Kilo, bitte.",
+						"en": "One kilo, please."
+					},
+					{
+						"de": "Das macht vier Euro zwanzig.",
+						"en": "That comes to 4,20 €."
+					},
+					{
+						"de": "Sonst noch etwas?",
+						"en": "Anything else?"
+					},
+					{
+						"de": "Das ist alles, danke.",
+						"en": "That's all, thanks."
+					},
+					{
+						"de": "Haben Sie es klein?",
+						"en": "Do you have the exact money?"
 					}
 				],
 				"more": "Auch auf dem Markt · also at the market"
@@ -3161,7 +3856,7 @@
 						"pl": "die Stände",
 						"en": "stall",
 						"x": 44,
-						"y": 8
+						"y": 11
 					},
 					{
 						"de": "der Verkäufer",
@@ -3169,7 +3864,8 @@
 						"en": "seller",
 						"x": 14,
 						"y": 31,
-						"side": "right"
+						"side": "right",
+						"image": "verkaeufer"
 					},
 					{
 						"de": "der Kunde",
@@ -3177,7 +3873,8 @@
 						"en": "customer",
 						"x": 73,
 						"y": 37,
-						"side": "left"
+						"side": "left",
+						"image": "kunde"
 					},
 					{
 						"de": "die Kiste",
@@ -3185,7 +3882,8 @@
 						"en": "crate",
 						"x": 62,
 						"y": 50,
-						"side": "right"
+						"side": "right",
+						"image": "kiste"
 					},
 					{
 						"de": "der Apfel",
@@ -3193,7 +3891,8 @@
 						"en": "apple",
 						"x": 49,
 						"y": 45,
-						"side": "left"
+						"side": "left",
+						"image": "apfel"
 					},
 					{
 						"de": "die Paprika",
@@ -3201,7 +3900,8 @@
 						"en": "pepper",
 						"x": 30,
 						"y": 47,
-						"side": "left"
+						"side": "left",
+						"image": "paprika"
 					},
 					{
 						"de": "die Tomate",
@@ -3209,7 +3909,8 @@
 						"en": "tomato",
 						"x": 57,
 						"y": 56,
-						"side": "right"
+						"side": "right",
+						"image": "tomate"
 					},
 					{
 						"de": "die Gurke",
@@ -3217,7 +3918,8 @@
 						"en": "cucumber",
 						"x": 14,
 						"y": 56,
-						"side": "right"
+						"side": "right",
+						"image": "gurke"
 					},
 					{
 						"de": "die Kirsche",
@@ -3225,7 +3927,8 @@
 						"en": "cherry",
 						"x": 4,
 						"y": 60,
-						"side": "right"
+						"side": "right",
+						"image": "kirsche"
 					},
 					{
 						"de": "die Karotte",
@@ -3233,7 +3936,8 @@
 						"en": "carrot",
 						"x": 13,
 						"y": 63,
-						"side": "right"
+						"side": "right",
+						"image": "karotte"
 					},
 					{
 						"de": "die Zitrone",
@@ -3241,7 +3945,8 @@
 						"en": "lemon",
 						"x": 36,
 						"y": 70,
-						"side": "left"
+						"side": "left",
+						"image": "zitrone"
 					},
 					{
 						"de": "die Melone",
@@ -3273,7 +3978,8 @@
 						"en": "banana",
 						"x": 64,
 						"y": 74,
-						"side": "right"
+						"side": "right",
+						"image": "banane"
 					},
 					{
 						"de": "die Pflaume",
@@ -3291,7 +3997,15 @@
 						"y": 88,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "The Viktualienmarkt in Munich: 140 stalls, six days a week, since 1807.",
+					"questions": [
+						"What do you see? Fruit or vegetables?",
+						"Which colours do you see?",
+						"What would you like to buy?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Maya kauft ein",
@@ -3440,7 +4154,7 @@
 								"answer": "5,10 €"
 							},
 							{
-								"prompt": "Mayas Rest von 20 Euro",
+								"prompt": "Mayas Rest von 20 Euro (what is left of her 20 euros)",
 								"answer": "14,90 €"
 							}
 						]
@@ -3585,37 +4299,6 @@
 							"tone": "watch",
 							"title": "The full stop and the comma swap jobs",
 							"text": "**1.200 €** is twelve hundred euros; **1,20 €** is one euro twenty. Read a German price tag the English way and you will be very happy for one second."
-						},
-						{
-							"kind": "words",
-							"title": "Am Stand sagt man · what you hear at the stall",
-							"cols": 3,
-							"items": [
-								{
-									"de": "Was kostet ein Kilo?",
-									"en": "What does a kilo cost?"
-								},
-								{
-									"de": "Ein Kilo, bitte.",
-									"en": "One kilo, please."
-								},
-								{
-									"de": "Das macht vier Euro zwanzig.",
-									"en": "That comes to 4,20 €."
-								},
-								{
-									"de": "Sonst noch etwas?",
-									"en": "Anything else?"
-								},
-								{
-									"de": "Das ist alles, danke.",
-									"en": "That's all, thanks."
-								},
-								{
-									"de": "Haben Sie es klein?",
-									"en": "Do you have the exact money?"
-								}
-							]
 						}
 					],
 					"fact": "A German *Pfund* is exactly 500 g, not the 454 g of the English pound. It is not official, but every market seller uses it.",
@@ -3623,7 +4306,7 @@
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
 						"kind": "circle",
-						"cols": 2,
+						"cols": 1,
 						"items": [
 							{
 								"before": "ein Kilo",
@@ -3965,7 +4648,8 @@
 								"before": "Das kostet zusammen",
 								"after": "Euro."
 							}
-						]
+						],
+						"model": "Ich möchte ein Kilo Äpfel „Elstar“ und zehn Clementinen. Das kostet zusammen 6,40 Euro."
 					}
 				]
 			},
@@ -4098,7 +4782,7 @@
 				},
 				{
 					"title": "Auf dem Markt",
-					"instruction": "Listen to the market seller and write each price on its tag. No phone? Ask someone to read you the prices from the key.",
+					"instruction": "Listen to the market seller and write each price on its tag. No phone? Read the prices in the key once, cover them, and write from memory.",
 					"listen": true,
 					"kind": "tags",
 					"unit": "€",
@@ -4186,7 +4870,8 @@
 							"before": "",
 							"after": "."
 						}
-					]
+					],
+					"model": "Ich möchte ein Kilo Tomaten, ein Pfund Kirschen, zehn Eier und ein Stück Käse."
 				},
 				{
 					"title": "Finde den Fehler",
@@ -4261,6 +4946,244 @@
 					]
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "brauchen",
+								"en": "to need",
+								"eg": "Ich *brauche* Eier und Milch."
+							},
+							{
+								"de": "suchen",
+								"en": "to look for",
+								"eg": "Ich *suche* Erdbeeren."
+							},
+							{
+								"de": "nehmen",
+								"en": "to take",
+								"eg": "Ich *nehme* ein Kilo Äpfel."
+							},
+							{
+								"de": "essen",
+								"en": "to eat",
+								"eg": "Ich *esse* gern Obst."
+							},
+							{
+								"de": "machen",
+								"en": "to make, to do",
+								"eg": "Das *macht* fünf Euro."
+							},
+							{
+								"de": "es gibt",
+								"en": "there is, there are",
+								"eg": "Heute *gibt es* Kirschen."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "süß",
+								"en": "sweet",
+								"eg": "Die Erdbeeren sind *süß*."
+							},
+							{
+								"de": "sauer",
+								"en": "sour",
+								"eg": "Die Zitrone ist *sauer*."
+							},
+							{
+								"de": "lecker",
+								"en": "tasty",
+								"eg": "Der Käse ist *lecker*."
+							},
+							{
+								"de": "reif",
+								"en": "ripe",
+								"eg": "Die Banane ist *reif*."
+							},
+							{
+								"de": "voll",
+								"en": "full",
+								"eg": "Der Korb ist *voll*."
+							},
+							{
+								"de": "leer",
+								"en": "empty",
+								"eg": "Die Tüte ist *leer*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "viel · viele",
+								"en": "much · many",
+								"eg": "*Viel* Obst, *viele* Äpfel."
+							},
+							{
+								"de": "alles",
+								"en": "everything",
+								"eg": "Das ist *alles*, danke."
+							},
+							{
+								"de": "etwas",
+								"en": "something",
+								"eg": "Sonst noch *etwas*?"
+							},
+							{
+								"de": "dann",
+								"en": "then",
+								"eg": "*Dann* nur zehn Kirschen."
+							},
+							{
+								"de": "für",
+								"en": "for",
+								"eg": "Zehn Cent *für* die Tüte."
+							},
+							{
+								"de": "gern",
+								"en": "gladly: “I like to”",
+								"eg": "Ich esse *gern* Tomaten."
+							},
+							{
+								"de": "zu",
+								"en": "too",
+								"eg": "Das ist *zu* teuer."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: brauche · gibt · süß · zu · gern · alles.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "ein Kilo Kartoffeln.",
+							"answer": "brauche"
+						},
+						{
+							"before": "Heute",
+							"after": "es Erdbeeren.",
+							"answer": "gibt"
+						},
+						{
+							"before": "Die Kirschen sind",
+							"after": ".",
+							"answer": "süß"
+						},
+						{
+							"before": "Vier Euro für eine Gurke? Das ist",
+							"after": "teuer.",
+							"answer": "zu"
+						},
+						{
+							"before": "Ich esse",
+							"after": "Käse.",
+							"answer": "gern"
+						},
+						{
+							"before": "Sonst noch etwas? – Nein, danke, das ist",
+							"after": ".",
+							"answer": "alles"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 1 and 2. First the number or price as words, then the question for each answer, with du.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "47",
+							"answer": "siebenundvierzig"
+						},
+						{
+							"prompt": "16",
+							"answer": "sechzehn"
+						},
+						{
+							"prompt": "2,50 €",
+							"answer": "zwei Euro fünfzig"
+						},
+						{
+							"prompt": "0,80 €",
+							"answer": "achtzig Cent"
+						},
+						{
+							"prompt": "Ich heiße Max.",
+							"answer": "Wie heißt du?"
+						},
+						{
+							"prompt": "Ich komme aus England.",
+							"answer": "Woher kommst du?"
+						},
+						{
+							"prompt": "Ich wohne in München.",
+							"answer": "Wo wohnst du?"
+						},
+						{
+							"prompt": "Ich bin zwanzig Jahre alt.",
+							"answer": "Wie alt bist du?"
+						}
+					]
+				},
+				"write": {
+					"title": "Am Stand",
+					"intro": "At a market you talk more than you read. Read the dialogue at the cheese stall, then write your own at a fruit stall: you buy two things, ask what it costs together, and pay.",
+					"model": {
+						"by": "Maya am Käsestand",
+						"de": "– Guten Tag! Was möchten Sie?\n– Ich möchte hundert Gramm Käse, bitte.\n– Sonst noch etwas?\n– Ja, sechs Eier. Was kostet das zusammen?\n– Das macht vier Euro zwanzig.\n– Hier, bitte. Danke, tschüss!",
+						"en": "Hello! What would you like? – I would like a hundred grams of cheese, please. – Anything else? – Yes, six eggs. What does that cost together? – That comes to 4,20 €. – Here you are. Thanks, bye!"
+					},
+					"task": {
+						"title": "Dein Dialog",
+						"instruction": "Six lines: the seller, then you.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Verkäufer: Guten Morgen! Was möchten Sie? – Ich: Ich möchte ein Kilo Äpfel, bitte. – Verkäufer: Sonst noch etwas? – Ich: Ja, ein Pfund Kirschen. Was kostet das zusammen? – Verkäufer: Das macht sechs Euro sechzig. – Ich: Hier, bitte. Danke!",
+						"items": [
+							{
+								"before": "Verkäufer:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Verkäufer:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Verkäufer:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*Ich möchte* + how much + what: ein Kilo Äpfel",
+						"a price: euros first, then cents",
+						"*bitte* and *danke* are in it"
+					]
+				}
+			},
 			"speak": {
 				"intro": "Open the code and read the prices aloud to the tutor: it says a price, you say it back, then it asks for one of its own. Three minutes."
 			},
@@ -4271,7 +5194,7 @@
 				"read a handwritten price sign at a market"
 			],
 			"listen": {
-				"intro": "Every recording of this chapter, in the seller's voice. Scan, then do the Listen exercise again with your eyes closed."
+				"intro": "The prices recording of chapter 2 again, now with a market ear: hear each price, then say it before the voice does."
 			}
 		},
 		{
@@ -4353,6 +5276,18 @@
 						"for": "Übung 9 · Bilder-Check",
 						"note": "Another room, a classroom: find the things the app names."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_plural",
+						"for": "Weißt du noch? · chapter 3",
+						"note": "ein Apfel, zwei Äpfel: the plurals of the market, once more."
+					}
 				]
 			},
 			"words": {
@@ -4370,7 +5305,7 @@
 							},
 							{
 								"de": "das Zimmer",
-								"pl": "–",
+								"pl": "die Zimmer",
 								"en": "room",
 								"image": "zimmer"
 							},
@@ -4388,13 +5323,13 @@
 							},
 							{
 								"de": "das Schlafzimmer",
-								"pl": "–",
+								"pl": "die Schlafzimmer",
 								"en": "bedroom",
 								"image": "schlafzimmer"
 							},
 							{
 								"de": "das Wohnzimmer",
-								"pl": "–",
+								"pl": "die Wohnzimmer",
 								"en": "living room",
 								"image": "wohnzimmer"
 							},
@@ -4418,7 +5353,7 @@
 							},
 							{
 								"de": "der Keller",
-								"pl": "–",
+								"pl": "die Keller",
 								"en": "cellar",
 								"image": "keller"
 							},
@@ -4507,7 +5442,7 @@
 							},
 							{
 								"de": "der Fernseher",
-								"pl": "–",
+								"pl": "die Fernseher",
 								"en": "television",
 								"image": "fernseher"
 							}
@@ -4524,7 +5459,7 @@
 							},
 							{
 								"de": "das Fenster",
-								"pl": "–",
+								"pl": "die Fenster",
 								"en": "window",
 								"image": "cpd_fenster"
 							},
@@ -4554,7 +5489,7 @@
 							},
 							{
 								"de": "der Schlüssel",
-								"pl": "–",
+								"pl": "die Schlüssel",
 								"en": "key",
 								"image": "schluessel"
 							},
@@ -4617,7 +5552,8 @@
 						"en": "house",
 						"x": 18,
 						"y": 12,
-						"side": "right"
+						"side": "right",
+						"image": "haus"
 					},
 					{
 						"de": "der Baum",
@@ -4625,15 +5561,17 @@
 						"en": "tree",
 						"x": 60,
 						"y": 30,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_baum"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 12,
 						"y": 40,
-						"side": "right"
+						"side": "right",
+						"image": "fenster"
 					},
 					{
 						"de": "der Balkon",
@@ -4641,7 +5579,8 @@
 						"en": "balcony",
 						"x": 15,
 						"y": 56,
-						"side": "right"
+						"side": "right",
+						"image": "balkon"
 					},
 					{
 						"de": "die Tür",
@@ -4649,7 +5588,8 @@
 						"en": "door",
 						"x": 30,
 						"y": 70,
-						"side": "right"
+						"side": "right",
+						"image": "tuer"
 					},
 					{
 						"de": "die Lampe",
@@ -4657,7 +5597,8 @@
 						"en": "lamp (street)",
 						"x": 64,
 						"y": 68,
-						"side": "left"
+						"side": "left",
+						"image": "lampe"
 					},
 					{
 						"de": "das Auto",
@@ -4665,7 +5606,8 @@
 						"en": "car",
 						"x": 50,
 						"y": 78,
-						"side": "right"
+						"side": "right",
+						"image": "auto"
 					},
 					{
 						"de": "das Fahrrad",
@@ -4673,7 +5615,8 @@
 						"en": "bicycle",
 						"x": 32,
 						"y": 86,
-						"side": "right"
+						"side": "right",
+						"image": "fahrrad"
 					},
 					{
 						"de": "das Kind",
@@ -4681,7 +5624,8 @@
 						"en": "child",
 						"x": 31,
 						"y": 76,
-						"side": "left"
+						"side": "left",
+						"image": "kind"
 					},
 					{
 						"de": "die Straße",
@@ -4689,9 +5633,18 @@
 						"en": "street",
 						"x": 55,
 						"y": 93,
-						"side": "right"
+						"side": "right",
+						"image": "strasse"
 					}
-				]
+				],
+				"en": {
+					"caption": "Husemannstraße in Prenzlauer Berg: old buildings, trees, bicycles. The houses are from 1900.",
+					"questions": [
+						"How many windows do you see?",
+						"Is the house old or new?",
+						"Where would you like to live: upstairs or downstairs?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Lenas Wohnung",
@@ -4958,7 +5911,7 @@
 							]
 						}
 					],
-					"fact": "The three colours of this book are the three articles: blue for *der*, red for *die*, green for *das*. Write new words in those colours and your hand learns the gender.",
+					"fact": "Berlin flats are measured in rooms, not bedrooms: “zwei Zimmer” means two rooms in all, with kitchen and bathroom counted separately. A Berlin two-room flat is a London one-bed.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -5168,6 +6121,12 @@
 									"tone": "tip",
 									"title": "Always die",
 									"text": "Every plural takes *die*, whatever the word was before: der Tisch → *die* Tische, das Kind → *die* Kinder."
+								},
+								{
+									"kind": "box",
+									"tone": "watch",
+									"title": "die-words take der",
+									"text": "After auf, unter, neben, vor, hinter and an, a die-word changes to *der*: die Wand → an *der* Wand, die Küche → in *der* Küche, die Tür → vor *der* Tür. Hear an -r after one of these little words? That was a die-word."
 								}
 							]
 						}
@@ -5670,9 +6629,276 @@
 							"before": "Mein Lieblingszimmer ist",
 							"after": "."
 						}
-					]
+					],
+					"model": "Meine Wohnung hat zwei Zimmer. Das Wohnzimmer ist groß. Das Bad ist klein. Mein Lieblingszimmer ist die Küche."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "stehen",
+								"en": "to stand",
+								"eg": "Der Tisch *steht* in der Küche."
+							},
+							{
+								"de": "liegen",
+								"en": "to lie",
+								"eg": "Der Teppich *liegt* auf dem Boden."
+							},
+							{
+								"de": "hängen",
+								"en": "to hang",
+								"eg": "Das Bild *hängt* an der Wand."
+							},
+							{
+								"de": "mieten",
+								"en": "to rent",
+								"eg": "Lena *mietet* die Wohnung."
+							},
+							{
+								"de": "funktionieren",
+								"en": "to work (a machine)",
+								"eg": "Der Ofen *funktioniert*."
+							},
+							{
+								"de": "putzen",
+								"en": "to clean",
+								"eg": "Ich *putze* das Bad."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "hoch",
+								"en": "high",
+								"eg": "Die Decke ist *hoch*."
+							},
+							{
+								"de": "schön",
+								"en": "beautiful, nice",
+								"eg": "Die Wohnung ist *schön*."
+							},
+							{
+								"de": "warm",
+								"en": "warm",
+								"eg": "Im Winter ist die Wohnung *warm*."
+							},
+							{
+								"de": "ruhig",
+								"en": "quiet",
+								"eg": "Der Hof ist *ruhig*."
+							},
+							{
+								"de": "laut",
+								"en": "loud",
+								"eg": "Die Straße ist *laut*."
+							},
+							{
+								"de": "gemütlich",
+								"en": "cosy",
+								"eg": "Das Sofa ist *gemütlich*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "aber",
+								"en": "but",
+								"eg": "Er ist alt, *aber* er funktioniert."
+							},
+							{
+								"de": "sehr",
+								"en": "very",
+								"eg": "Die Küche ist *sehr* klein."
+							},
+							{
+								"de": "so",
+								"en": "so",
+								"eg": "Die Decke ist *so* hoch!"
+							},
+							{
+								"de": "da",
+								"en": "there",
+								"eg": "*Da* ist das Bad."
+							},
+							{
+								"de": "oben · unten",
+								"en": "upstairs · downstairs",
+								"eg": "Ich wohne *oben*, Herr Ziegler wohnt *unten*."
+							},
+							{
+								"de": "kein · keine",
+								"en": "no, not a",
+								"eg": "*Kein* Aufzug, *keine* Heizung."
+							},
+							{
+								"de": "wie viele",
+								"en": "how many",
+								"eg": "*Wie viele* Zimmer hat die Wohnung?"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Gegenteile",
+					"instruction": "Draw a line from each word to its opposite. Five opposites are on this page, one is from chapter 2.",
+					"kind": "match",
+					"left": [
+						"groß",
+						"alt",
+						"hell",
+						"laut",
+						"oben",
+						"warm"
+					],
+					"right": [
+						"ruhig",
+						"unten",
+						"klein",
+						"kalt",
+						"dunkel",
+						"neu"
+					],
+					"answers": [
+						2,
+						5,
+						4,
+						0,
+						1,
+						3
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 1 to 3, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Was",
+							"options": [
+								"kostet",
+								"kosten"
+							],
+							"after": "ein Kilo Äpfel?",
+							"answer": "kostet"
+						},
+						{
+							"before": "Was",
+							"options": [
+								"kostet",
+								"kosten"
+							],
+							"after": "die Kirschen?",
+							"answer": "kosten"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"möchte",
+								"möchten"
+							],
+							"after": "eine Brezel, bitte.",
+							"answer": "möchte"
+						},
+						{
+							"before": "ein Apfel, zwei",
+							"options": [
+								"Apfel",
+								"Äpfel"
+							],
+							"after": "",
+							"answer": "Äpfel"
+						},
+						{
+							"before": "ein Ei, zehn",
+							"options": [
+								"Eier",
+								"Eis"
+							],
+							"after": "",
+							"answer": "Eier"
+						},
+						{
+							"before": "1,20 €:",
+							"options": [
+								"ein Euro zwanzig",
+								"eins Euro zwanzig"
+							],
+							"after": "",
+							"answer": "ein Euro zwanzig"
+						},
+						{
+							"before": "",
+							"options": [
+								"Woher",
+								"Wohin"
+							],
+							"after": "kommst du? – Aus Kanada.",
+							"answer": "Woher"
+						},
+						{
+							"before": "Haben Sie",
+							"options": [
+								"Pfand",
+								"Pfund"
+							],
+							"after": "? – Ja, zwei Flaschen.",
+							"answer": "Pfand"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Zimmer",
+					"intro": "Describe one room so well that a friend could draw it. Read Lena’s five sentences, then write five about a room of yours: what is in it, how it is, and where things are.",
+					"model": {
+						"by": "Lena schreibt",
+						"de": "Mein Wohnzimmer ist groß und hell. Das Sofa ist alt, aber gemütlich. Der Tisch steht neben dem Sofa. Das Bild hängt an der Wand. Und die Katze? Die Katze liegt unter dem Tisch.",
+						"en": "My living room is big and bright. The sofa is old but cosy. The table stands next to the sofa. The picture hangs on the wall. And the cat? The cat is lying under the table."
+					},
+					"task": {
+						"title": "Dein Zimmer",
+						"instruction": "Five sentences. Three of them begin with der, die and das.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Mein Zimmer ist klein, aber hell. Der Schrank ist alt. Die Lampe hängt an der Wand. Das Bett steht neben dem Fenster. Mein Zimmer ist sehr ruhig.",
+						"items": [
+							{
+								"before": "Mein Zimmer ist",
+								"after": ""
+							},
+							{
+								"before": "Der",
+								"after": ""
+							},
+							{
+								"before": "Die",
+								"after": ""
+							},
+							{
+								"before": "Das",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"one sentence each with *der*, *die* and *das*",
+						"a place: *auf dem*, *unter dem*, *neben dem*, *an der*",
+						"*aber* joins two ideas: alt, *aber* schön"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Lena reads her text about herself, and every line of the flat tour is read aloud. Listen, then walk through your own flat and name each room out loud."
 			},
@@ -5765,6 +6991,18 @@
 						"for": "Übung 6 · Meine Familie",
 						"note": "A short spoken check with your own AI assistant: numbers and introducing yourself."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_artikel",
+						"for": "Weißt du noch? · chapter 4",
+						"note": "der, die or das for the things at home, a week later."
+					}
 				]
 			},
 			"words": {
@@ -5824,7 +7062,7 @@
 							},
 							{
 								"de": "der Onkel",
-								"pl": "–",
+								"pl": "die Onkel",
 								"en": "uncle",
 								"image": "onkel"
 							},
@@ -5853,7 +7091,7 @@
 						"items": [
 							{
 								"de": "der Kuchen",
-								"pl": "–",
+								"pl": "die Kuchen",
 								"en": "cake",
 								"image": "kuchen"
 							},
@@ -5889,7 +7127,7 @@
 							},
 							{
 								"de": "der Teller",
-								"pl": "–",
+								"pl": "die Teller",
 								"en": "plate",
 								"image": "cpd_teller"
 							},
@@ -5901,7 +7139,7 @@
 							},
 							{
 								"de": "der Löffel",
-								"pl": "–",
+								"pl": "die Löffel",
 								"en": "spoon",
 								"image": "loeffel"
 							},
@@ -5980,11 +7218,12 @@
 					},
 					{
 						"de": "der Kuchen",
-						"pl": "–",
+						"pl": "die Kuchen",
 						"en": "cake",
 						"x": 36,
 						"y": 24,
-						"side": "right"
+						"side": "right",
+						"image": "kuchen"
 					},
 					{
 						"de": "die Erdbeere",
@@ -5992,7 +7231,8 @@
 						"en": "strawberry",
 						"x": 14,
 						"y": 38,
-						"side": "right"
+						"side": "right",
+						"image": "erdbeere"
 					},
 					{
 						"de": "die Tasse",
@@ -6000,19 +7240,21 @@
 						"en": "cup",
 						"x": 62,
 						"y": 30,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_tasse"
 					},
 					{
 						"de": "der Teller",
-						"pl": "–",
+						"pl": "die Teller",
 						"en": "plate",
 						"x": 55,
 						"y": 52,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_teller"
 					},
 					{
 						"de": "das Messer",
-						"pl": "–",
+						"pl": "die Messer",
 						"en": "knife",
 						"x": 12,
 						"y": 55,
@@ -6024,15 +7266,17 @@
 						"en": "fork",
 						"x": 33,
 						"y": 72,
-						"side": "right"
+						"side": "right",
+						"image": "gabel"
 					},
 					{
 						"de": "der Löffel",
-						"pl": "–",
+						"pl": "die Löffel",
 						"en": "spoon",
 						"x": 22,
 						"y": 80,
-						"side": "right"
+						"side": "right",
+						"image": "loeffel"
 					},
 					{
 						"de": "die Tischdecke",
@@ -6048,9 +7292,18 @@
 						"en": "garden",
 						"x": 85,
 						"y": 70,
-						"side": "left"
+						"side": "left",
+						"image": "garten"
 					}
-				]
+				],
+				"en": {
+					"caption": "Coffee and cake in the garden: at four o’clock, every Sunday.",
+					"questions": [
+						"What is on the table?",
+						"What colour is the tablecloth?",
+						"What do you like to eat: cake or gateau?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Omas Geburtstag",
@@ -6218,10 +7471,6 @@
 								"ich": {
 									"name": "Lena",
 									"word": "ich"
-								},
-								"schwester": {
-									"name": "Mia",
-									"word": "die Schwester"
 								}
 							}
 						},
@@ -6476,7 +7725,7 @@
 							]
 						}
 					],
-					"fact": "Your age is *sein*, not *haben*: *Ich bin dreißig*, never “ich habe dreißig Jahre”. But hunger, thirst and time are things you *have*.",
+					"fact": "Germans give their age with a bare number and no word for years in speech: *Ich bin dreißig.* On a form it is *Alter: 30*. Asking an adult their age is fine at a birthday table and nowhere else.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -6566,11 +7815,6 @@
 								"before": "Die Stadt:",
 								"after": "",
 								"answer": "Emmerich"
-							},
-							{
-								"before": "Die Uhrzeit:",
-								"after": "",
-								"answer": "14.42"
 							}
 						]
 					},
@@ -6612,7 +7856,8 @@
 								"before": "Alles Gute von",
 								"after": "."
 							}
-						]
+						],
+						"model": "Herzlichen Glückwunsch zum Geburtstag, Opa! Alles Gute von Lena und Tom."
 					}
 				]
 			},
@@ -6853,9 +8098,282 @@
 							"before": "Wir haben",
 							"after": "."
 						}
-					]
+					],
+					"model": "Ich habe zwei Schwestern. Meine Mutter heißt Samira. Mein Bruder ist zwölf Jahre alt. Wir haben eine Katze."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "feiern",
+								"en": "to celebrate",
+								"eg": "Wir *feiern* Omas Geburtstag."
+							},
+							{
+								"de": "besuchen",
+								"en": "to visit",
+								"eg": "Ich *besuche* meine Oma."
+							},
+							{
+								"de": "lieben",
+								"en": "to love",
+								"eg": "Tom *liebt* Kuchen."
+							},
+							{
+								"de": "sitzen",
+								"en": "to sit",
+								"eg": "Wir *sitzen* im Garten."
+							},
+							{
+								"de": "kennen",
+								"en": "to know (a person)",
+								"eg": "*Kennst* du Tom?"
+							},
+							{
+								"de": "leben",
+								"en": "to live, to be alive",
+								"eg": "Oma *lebt* in Potsdam."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "jung",
+								"en": "young",
+								"eg": "Opa ist alt, Finn ist *jung*."
+							},
+							{
+								"de": "verheiratet",
+								"en": "married",
+								"eg": "Meine Tante ist *verheiratet*."
+							},
+							{
+								"de": "glücklich",
+								"en": "happy",
+								"eg": "Oma ist heute *glücklich*."
+							},
+							{
+								"de": "nett",
+								"en": "nice, kind",
+								"eg": "Deine Familie ist *nett*."
+							},
+							{
+								"de": "lustig",
+								"en": "funny",
+								"eg": "Mein Onkel ist *lustig*."
+							},
+							{
+								"de": "müde",
+								"en": "tired",
+								"eg": "Das Baby ist *müde*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "dein · deine",
+								"en": "your",
+								"eg": "Ist das *dein* Bruder?"
+							},
+							{
+								"de": "von",
+								"en": "from, by",
+								"eg": "Der Kuchen ist *von* Peter."
+							},
+							{
+								"de": "schon",
+								"en": "already",
+								"eg": "Der Hund ist *schon* vierzehn."
+							},
+							{
+								"de": "gerade",
+								"en": "right now",
+								"eg": "Tom isst *gerade* Kuchen."
+							},
+							{
+								"de": "alle",
+								"en": "everyone, all",
+								"eg": "*Alle* essen Kuchen."
+							},
+							{
+								"de": "wirklich",
+								"en": "really",
+								"eg": "Du bist *wirklich* siebzig?"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: feiern · besuche · von · schon · verheiratet · dein.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Heute",
+							"after": "wir Omas Geburtstag.",
+							"answer": "feiern"
+						},
+						{
+							"before": "Am Sonntag",
+							"after": "ich meine Eltern.",
+							"answer": "besuche"
+						},
+						{
+							"before": "Die Torte ist",
+							"after": "Tante Lisa.",
+							"answer": "von"
+						},
+						{
+							"before": "Finn ist vier Monate alt. Tom ist",
+							"after": "sechzehn.",
+							"answer": "schon"
+						},
+						{
+							"before": "Mein Onkel und meine Tante sind",
+							"after": ".",
+							"answer": "verheiratet"
+						},
+						{
+							"before": "Ist das",
+							"after": "Hund? – Ja, er heißt Rocky.",
+							"answer": "dein"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 1 to 4, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Küche",
+							"answer": "die"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Schlüssel",
+							"answer": "der"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Bett",
+							"answer": "das"
+						},
+						{
+							"before": "Das ist",
+							"options": [
+								"ein",
+								"eine"
+							],
+							"after": "Lampe.",
+							"answer": "eine"
+						},
+						{
+							"before": "ein Stuhl, zwei",
+							"options": [
+								"Stuhle",
+								"Stühle"
+							],
+							"after": "",
+							"answer": "Stühle"
+						},
+						{
+							"before": "ein Haus, zwei",
+							"options": [
+								"Häuser",
+								"Hausen"
+							],
+							"after": "",
+							"answer": "Häuser"
+						},
+						{
+							"before": "Die Katze ist unter",
+							"options": [
+								"dem",
+								"der"
+							],
+							"after": "Sofa.",
+							"answer": "dem"
+						},
+						{
+							"before": "Das Bild hängt an",
+							"options": [
+								"dem",
+								"der"
+							],
+							"after": "Wand.",
+							"answer": "der"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Foto, fünf Sätze",
+					"intro": "Take a photo of someone in your family, or think of one. Read what Lena writes about her grandmother, then write five sentences about your person: who it is, the name, the age, what they have, where they live.",
+					"model": {
+						"by": "Lena schreibt",
+						"de": "Das ist meine Oma. Sie heißt Gisela und sie ist siebzig Jahre alt. Sie hat einen Sohn und eine Tochter. Sie lebt in Potsdam. Oma ist lustig und sehr nett.",
+						"en": "This is my grandma. Her name is Gisela and she is seventy years old. She has a son and a daughter. She lives in Potsdam. Grandma is funny and very kind."
+					},
+					"task": {
+						"title": "Dein Foto",
+						"instruction": "Five sentences about one person.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Das ist mein Vater. Er heißt Karim. Er ist achtundfünfzig Jahre alt. Er hat drei Kinder. Er lebt in Kairo.",
+						"items": [
+							{
+								"before": "Das ist",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie heißt",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie ist",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie hat",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie lebt in",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*mein* Bruder, *meine* Schwester",
+						"the age with sein: Er *ist* zwölf",
+						"what someone has with haben: Sie *hat* …"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Max introduces his family and his dog, and every line of the birthday is read aloud. Listen, then say your own family out loud: name, age, one thing each has."
 			},
@@ -6938,6 +8456,18 @@
 						"for": "Übung 7 · Your week",
 						"note": "A whole text with 12 gaps: all the verbs of A1.1 at once."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_sein_haben",
+						"for": "Weißt du noch? · chapter 5",
+						"note": "bin, bist, ist and habe, hast, hat again, in short sentences."
+					}
 				]
 			},
 			"words": {
@@ -6949,7 +8479,7 @@
 						"items": [
 							{
 								"de": "der Morgen",
-								"pl": "–",
+								"pl": "die Morgen",
 								"en": "morning",
 								"image": "morgen"
 							},
@@ -6961,7 +8491,7 @@
 							},
 							{
 								"de": "das Brötchen",
-								"pl": "–",
+								"pl": "die Brötchen",
 								"en": "bread roll",
 								"image": "broetchen"
 							},
@@ -6979,7 +8509,7 @@
 							},
 							{
 								"de": "das Mittagessen",
-								"pl": "–",
+								"pl": "die Mittagessen",
 								"en": "lunch",
 								"image": "mittagessen"
 							},
@@ -6991,7 +8521,7 @@
 							},
 							{
 								"de": "das Abendessen",
-								"pl": "–",
+								"pl": "die Abendessen",
 								"en": "dinner",
 								"image": "abendessen"
 							},
@@ -7003,7 +8533,7 @@
 							},
 							{
 								"de": "der Wecker",
-								"pl": "–",
+								"pl": "die Wecker",
 								"en": "alarm clock",
 								"image": "wecker"
 							},
@@ -7129,8 +8659,8 @@
 						"en": "I like playing football."
 					},
 					{
-						"de": "am Morgen · am Abend",
-						"en": "in the morning · in the evening"
+						"de": "am Morgen · am Nachmittag · am Abend",
+						"en": "in the morning · in the afternoon · in the evening"
 					}
 				]
 			},
@@ -7149,7 +8679,8 @@
 						"en": "cloud",
 						"x": 40,
 						"y": 15,
-						"side": "right"
+						"side": "right",
+						"image": "wolke"
 					},
 					{
 						"de": "der Himmel",
@@ -7157,7 +8688,8 @@
 						"en": "sky",
 						"x": 75,
 						"y": 35,
-						"side": "left"
+						"side": "left",
+						"image": "himmel"
 					},
 					{
 						"de": "der Kran",
@@ -7165,7 +8697,8 @@
 						"en": "crane",
 						"x": 90,
 						"y": 48,
-						"side": "left"
+						"side": "left",
+						"image": "kran"
 					},
 					{
 						"de": "das Schiff",
@@ -7173,7 +8706,8 @@
 						"en": "ship",
 						"x": 25,
 						"y": 57,
-						"side": "right"
+						"side": "right",
+						"image": "schiff"
 					},
 					{
 						"de": "die Fahne",
@@ -7181,7 +8715,8 @@
 						"en": "flag",
 						"x": 13,
 						"y": 56,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_fahne"
 					},
 					{
 						"de": "der Hafen",
@@ -7189,7 +8724,8 @@
 						"en": "harbour",
 						"x": 48,
 						"y": 54,
-						"side": "right"
+						"side": "right",
+						"image": "hafen"
 					},
 					{
 						"de": "die Leute",
@@ -7197,7 +8733,8 @@
 						"en": "people",
 						"x": 22,
 						"y": 70,
-						"side": "right"
+						"side": "right",
+						"image": "leute"
 					},
 					{
 						"de": "das Auto",
@@ -7205,15 +8742,17 @@
 						"en": "car",
 						"x": 30,
 						"y": 80,
-						"side": "right"
+						"side": "right",
+						"image": "auto"
 					},
 					{
 						"de": "die Bank",
 						"pl": "die Bänke",
-						"en": "bench",
+						"en": "bench (a bank is also die Bank, -en)",
 						"x": 45,
 						"y": 86,
-						"side": "right"
+						"side": "right",
+						"image": "bank"
 					},
 					{
 						"de": "die Lampe",
@@ -7221,9 +8760,18 @@
 						"en": "lamp",
 						"x": 4,
 						"y": 62,
-						"side": "right"
+						"side": "right",
+						"image": "lampe"
 					}
-				]
+				],
+				"en": {
+					"caption": "The port of Hamburg, seen from the fish market. At the back: the Elbphilharmonie.",
+					"questions": [
+						"What do you see: a ship, a crane, a car?",
+						"Is it morning or evening?",
+						"What do you do on Sunday at five in the morning?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Max und der Fischmarkt",
@@ -7316,14 +8864,10 @@
 					},
 					{
 						"title": "Was macht Max?",
-						"instruction": "Find the verb in the text and write the sentence.",
+						"instruction": "Find the verb in the text and write the sentence. Example: am Morgen, Kaffee → Max trinkt Kaffee.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
-							{
-								"prompt": "am Morgen, Kaffee →",
-								"answer": "Max trinkt Kaffee."
-							},
 							{
 								"prompt": "am Abend, ein Buch →",
 								"answer": "Er liest ein Buch."
@@ -7412,7 +8956,7 @@
 							"blocks": [
 								{
 									"kind": "build",
-									"title": "Stem + ending",
+									"title": "Build it yourself",
 									"note": "After -t or -d an e slips in.",
 									"rows": [
 										{
@@ -7474,6 +9018,37 @@
 									"tone": "watch",
 									"title": "One present, three Englishes",
 									"text": "*Ich wohne in Berlin* is I live, I’m living and I do live in Berlin. Never try to build “I am living” in German."
+								}
+							]
+						},
+						{
+							"kind": "words",
+							"title": "Um wie viel Uhr? · the times in this chapter",
+							"cols": 3,
+							"items": [
+								{
+									"de": "um sieben",
+									"en": "at seven"
+								},
+								{
+									"de": "um halb fünf",
+									"en": "at half past four (half way to five)"
+								},
+								{
+									"de": "um sechs Uhr morgens",
+									"en": "at six in the morning"
+								},
+								{
+									"de": "von neun bis fünf",
+									"en": "from nine to five"
+								},
+								{
+									"de": "am Morgen · am Mittag",
+									"en": "in the morning · at noon"
+								},
+								{
+									"de": "am Nachmittag · am Abend",
+									"en": "in the afternoon · in the evening"
 								}
 							]
 						}
@@ -7819,7 +9394,8 @@
 								"after": "."
 							}
 						],
-						"note": "Your own answers."
+						"note": "Your own answers.",
+						"model": "Ich trinke Kaffee. Ich esse Kuchen. Ich schlafe um elf."
 					},
 					{
 						"title": "Mein Sonntag",
@@ -7839,7 +9415,8 @@
 								"before": "Am Abend",
 								"after": "."
 							}
-						]
+						],
+						"model": "Am Morgen schlafe ich bis zehn. Am Nachmittag spiele ich Fußball. Am Abend koche ich Pasta."
 					}
 				]
 			},
@@ -8101,9 +9678,256 @@
 							"after": "."
 						}
 					],
-					"note": "About you — check it against the left page."
+					"note": "About you — check it against the left page.",
+					"model": "Ich lerne Deutsch. Ich spiele gern Fußball. Ich trinke gern Tee."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "duschen",
+								"en": "to shower",
+								"eg": "Max *duscht* am Morgen."
+							},
+							{
+								"de": "klingeln",
+								"en": "to ring",
+								"eg": "Der Wecker *klingelt* um sieben."
+							},
+							{
+								"de": "öffnen",
+								"en": "to open",
+								"eg": "Der Markt *öffnet* um fünf."
+							},
+							{
+								"de": "gehen",
+								"en": "to go, to walk",
+								"eg": "Ich *gehe* nach Hause."
+							},
+							{
+								"de": "beginnen",
+								"en": "to begin",
+								"eg": "Die Arbeit *beginnt* um neun."
+							},
+							{
+								"de": "frühstücken",
+								"en": "to have breakfast",
+								"eg": "Ich *frühstücke* im Büro."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "früh",
+								"en": "early",
+								"eg": "Fünf Uhr ist *früh*."
+							},
+							{
+								"de": "normal",
+								"en": "normal",
+								"eg": "Am Montag ist alles *normal*."
+							},
+							{
+								"de": "anders",
+								"en": "different",
+								"eg": "Am Sonntag ist alles *anders*."
+							},
+							{
+								"de": "fertig",
+								"en": "finished, ready",
+								"eg": "Um fünf bin ich *fertig*."
+							},
+							{
+								"de": "schnell",
+								"en": "fast",
+								"eg": "Das Fahrrad ist *schnell*."
+							},
+							{
+								"de": "langsam",
+								"en": "slow",
+								"eg": "Der Bus ist *langsam*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "um",
+								"en": "at (a time)",
+								"eg": "*Um* sieben klingelt der Wecker."
+							},
+							{
+								"de": "von … bis",
+								"en": "from … to",
+								"eg": "Er arbeitet *von* neun *bis* fünf."
+							},
+							{
+								"de": "wieder",
+								"en": "again",
+								"eg": "Um neun ist er *wieder* zu Hause."
+							},
+							{
+								"de": "immer",
+								"en": "always",
+								"eg": "Ich trinke *immer* Kaffee."
+							},
+							{
+								"de": "oft",
+								"en": "often",
+								"eg": "Max kocht *oft* Pasta."
+							},
+							{
+								"de": "manchmal",
+								"en": "sometimes",
+								"eg": "*Manchmal* fahre ich mit dem Bus."
+							},
+							{
+								"de": "nie",
+								"en": "never",
+								"eg": "Ich schlafe *nie* bis zwölf."
+							},
+							{
+								"de": "zuerst · danach",
+								"en": "first · after that",
+								"eg": "*Zuerst* dusche ich, *danach* frühstücke ich."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: klingelt · beginnt · immer · nie · bis · danach.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Wecker",
+							"after": "um halb fünf.",
+							"answer": "klingelt"
+						},
+						{
+							"before": "Die Arbeit",
+							"after": "um neun.",
+							"answer": "beginnt"
+						},
+						{
+							"before": "Max arbeitet von neun",
+							"after": "fünf.",
+							"answer": "bis"
+						},
+						{
+							"before": "Ich trinke",
+							"after": "Kaffee: am Montag und am Sonntag.",
+							"answer": "immer"
+						},
+						{
+							"before": "Ich esse",
+							"after": "Fisch. Ich esse nur Gemüse.",
+							"answer": "nie"
+						},
+						{
+							"before": "Zuerst kocht Max Pasta,",
+							"after": "liest er ein Buch.",
+							"answer": "danach"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 1 to 5, without looking back: write the missing word.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "eine Schwester und einen Bruder.",
+							"answer": "habe"
+						},
+						{
+							"before": "Oma",
+							"after": "siebzig Jahre alt.",
+							"answer": "ist"
+						},
+						{
+							"before": "Du",
+							"after": "sechzehn? Du bist jung!",
+							"answer": "bist"
+						},
+						{
+							"before": "Wir",
+							"after": "einen Hund. Er heißt Rocky.",
+							"answer": "haben"
+						},
+						{
+							"before": "Peter ist Lenas Vater. Lena sagt: Das ist",
+							"after": "Vater.",
+							"answer": "mein"
+						},
+						{
+							"before": "Anna ist Lenas Mutter. Lena sagt: Das ist",
+							"after": "Mutter.",
+							"answer": "meine"
+						},
+						{
+							"before": "Die Katze ist",
+							"after": "dem Sofa. (under)",
+							"answer": "unter"
+						},
+						{
+							"before": "Dreißig plus vierzig ist",
+							"after": ".",
+							"answer": "siebzig"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Tag von …",
+					"intro": "Write about the day of someone you know, with *er* or *sie*. Careful: after er and sie, eight verbs change their vowel: f*ä*hrt, *i*sst, l*ie*st, schl*ä*ft.",
+					"model": {
+						"by": "Lena schreibt",
+						"de": "Meine Freundin Maya ist Lehrerin. Am Morgen trinkt sie Tee und isst ein Brötchen. Sie fährt mit dem Bus zur Arbeit. Am Abend liest sie oder sie hört Musik. Um elf schläft sie.",
+						"en": "My friend Maya is a teacher. In the morning she drinks tea and eats a roll. She takes the bus to work. In the evening she reads or listens to music. At eleven she sleeps."
+					},
+					"task": {
+						"title": "Dein Text",
+						"instruction": "Five sentences about one person’s day.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Mein Freund Omar arbeitet im Supermarkt. Am Morgen trinkt er Kaffee. Er fährt mit dem Fahrrad zur Arbeit. Am Abend kocht er und hört Musik. Um zwölf schläft er.",
+						"items": [
+							{
+								"before": "Mein Freund / Meine Freundin",
+								"after": ""
+							},
+							{
+								"before": "Am Morgen",
+								"after": ""
+							},
+							{
+								"before": "Er / Sie fährt",
+								"after": ""
+							},
+							{
+								"before": "Am Abend",
+								"after": ""
+							},
+							{
+								"before": "Um",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"after *Am Morgen* the verb comes next: Am Morgen *trinkt* sie",
+						"er and sie take -t: arbeite*t*, trink*t*",
+						"the vowel changes: f*ä*hrt, *i*sst, l*ie*st, schl*ä*ft"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Lena's text about herself, read aloud, and every line of Max's day. Listen, then tell your own Monday out loud, verb by verb."
 			},
@@ -8185,6 +10009,18 @@
 						"quiz": "quest_a1_1_sprechen_kurzcheck",
 						"for": "Übung 6 · Say it in German",
 						"note": "A short spoken check with your own AI assistant: numbers and introducing yourself."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_vokalwechsel",
+						"for": "Weißt du noch? · chapter 6",
+						"note": "du fährst, er isst: the eight verbs that change their vowel."
 					}
 				]
 			},
@@ -8324,7 +10160,7 @@
 								"de": "die Bank",
 								"pl": "-en",
 								"en": "bank",
-								"image": "bank"
+								"image": "cpd_bank"
 							},
 							{
 								"de": "das Hotel",
@@ -8415,7 +10251,8 @@
 						"en": "sky",
 						"x": 25,
 						"y": 10,
-						"side": "right"
+						"side": "right",
+						"image": "himmel"
 					},
 					{
 						"de": "die Wolke",
@@ -8423,7 +10260,8 @@
 						"en": "cloud",
 						"x": 22,
 						"y": 25,
-						"side": "right"
+						"side": "right",
+						"image": "wolke"
 					},
 					{
 						"de": "die Brücke",
@@ -8431,7 +10269,8 @@
 						"en": "bridge",
 						"x": 55,
 						"y": 38,
-						"side": "left"
+						"side": "left",
+						"image": "cpd_bruecke"
 					},
 					{
 						"de": "das Licht",
@@ -8447,7 +10286,8 @@
 						"en": "train",
 						"x": 70,
 						"y": 57,
-						"side": "left"
+						"side": "left",
+						"image": "cpd_zug"
 					},
 					{
 						"de": "das Haus",
@@ -8455,7 +10295,8 @@
 						"en": "house",
 						"x": 80,
 						"y": 68,
-						"side": "left"
+						"side": "left",
+						"image": "haus"
 					},
 					{
 						"de": "der Fluss",
@@ -8463,7 +10304,8 @@
 						"en": "river",
 						"x": 55,
 						"y": 82,
-						"side": "right"
+						"side": "right",
+						"image": "fluss"
 					},
 					{
 						"de": "das Wasser",
@@ -8471,7 +10313,8 @@
 						"en": "water",
 						"x": 75,
 						"y": 92,
-						"side": "left"
+						"side": "left",
+						"image": "cpd_wasser"
 					},
 					{
 						"de": "die Nacht",
@@ -8479,9 +10322,18 @@
 						"en": "night",
 						"x": 40,
 						"y": 16,
-						"side": "right"
+						"side": "right",
+						"image": "nacht"
 					}
-				]
+				],
+				"en": {
+					"caption": "The Hohenzollern Bridge in the evening. Behind the bridge: the cathedral. Under the bridge: the Rhine.",
+					"questions": [
+						"What is that: a bridge, a tower, a station?",
+						"Is it day or night?",
+						"Where are you now? At home, in a café, on the train?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Ein Tag in Köln",
@@ -8647,7 +10499,7 @@
 								[
 									"bei (at someone’s)",
 									"*beim* Arzt",
-									"bei Lena (a person)"
+									"bei Lena, bei Max (a person)"
 								],
 								[
 									"towns, countries",
@@ -8772,12 +10624,6 @@
 					"heading": "Wo? Woher? Wohin?",
 					"subheading": "Three kinds of where, and the directions",
 					"blocks": [
-						{
-							"kind": "box",
-							"tone": "watch",
-							"title": "Three kinds of where",
-							"text": "*Wo* bist du? – In Berlin. *Woher* kommst du? – Aus Wien. *Wohin* fährst du? – Nach München."
-						},
 						{
 							"kind": "table",
 							"title": "Three questions, three answers",
@@ -8916,7 +10762,7 @@
 				"tasks": [
 					{
 						"title": "Lies den Plan",
-						"instruction": "Find it on the map.",
+						"instruction": "Find it on the map. (gibt es = are there; zwischen = between; aussteigen = to get off)",
 						"kind": "gaps",
 						"items": [
 							{
@@ -8993,7 +10839,8 @@
 							}
 						]
 					}
-				]
+				],
+				"tall": true
 			},
 			"practise": [
 				{
@@ -9217,9 +11064,249 @@
 							"after": "."
 						}
 					],
-					"note": "About you — check it against the left page."
+					"note": "About you — check it against the left page.",
+					"model": "Am Morgen bin ich im Büro. Am Abend bin ich zu Hause."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "fragen",
+								"en": "to ask",
+								"eg": "Maya *fragt* eine Frau."
+							},
+							{
+								"de": "warten",
+								"en": "to wait",
+								"eg": "Ich *warte* am Bahnhof."
+							},
+							{
+								"de": "bleiben",
+								"en": "to stay",
+								"eg": "Ich *bleibe* zwei Tage in Köln."
+							},
+							{
+								"de": "wissen",
+								"en": "to know (a fact)",
+								"eg": "Ich *weiß* es nicht."
+							},
+							{
+								"de": "finden",
+								"en": "to find",
+								"eg": "Ich *finde* den Dom nicht."
+							},
+							{
+								"de": "besichtigen",
+								"en": "to visit (a sight)",
+								"eg": "Wir *besichtigen* den Dom."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "weit",
+								"en": "far",
+								"eg": "Der Bahnhof ist nicht *weit*."
+							},
+							{
+								"de": "nah",
+								"en": "near",
+								"eg": "Der Dom ist *nah*."
+							},
+							{
+								"de": "berühmt",
+								"en": "famous",
+								"eg": "Der Dom ist *berühmt*."
+							},
+							{
+								"de": "toll",
+								"en": "great",
+								"eg": "Köln ist *toll*!"
+							},
+							{
+								"de": "interessant",
+								"en": "interesting",
+								"eg": "Die Altstadt ist *interessant*."
+							},
+							{
+								"de": "langweilig",
+								"en": "boring",
+								"eg": "Das Museum ist *langweilig*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "Entschuldigung",
+								"en": "excuse me, sorry",
+								"eg": "*Entschuldigung*, wo ist der Dom?"
+							},
+							{
+								"de": "über",
+								"en": "over, across",
+								"eg": "Gehen Sie *über* die Brücke."
+							},
+							{
+								"de": "zum · zur",
+								"en": "to the",
+								"eg": "Wie komme ich *zum* Bahnhof? Und *zur* Post?"
+							},
+							{
+								"de": "vielleicht",
+								"en": "maybe",
+								"eg": "*Vielleicht* ist es dort."
+							},
+							{
+								"de": "genau",
+								"en": "exactly",
+								"eg": "Der Dom? – *Genau*, dort."
+							},
+							{
+								"de": "gleich",
+								"en": "right (here); in a moment",
+								"eg": "Der Dom ist *gleich* hier."
+							},
+							{
+								"de": "ungefähr",
+								"en": "about, roughly",
+								"eg": "*Ungefähr* fünf Minuten."
+							},
+							{
+								"de": "Bis dann!",
+								"en": "See you!",
+								"eg": "Morgen bin ich wieder da. *Bis dann!*"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: frage · warte · weit · über · zum · weiß.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "eine Frau: Wo ist der Dom?",
+							"answer": "frage"
+						},
+						{
+							"before": "Ich",
+							"after": "am Bahnhof. Wo bist du?",
+							"answer": "warte"
+						},
+						{
+							"before": "Ist das Museum",
+							"after": "? – Nein, fünf Minuten.",
+							"answer": "weit"
+						},
+						{
+							"before": "Gehen Sie",
+							"after": "die Brücke und dann rechts.",
+							"answer": "über"
+						},
+						{
+							"before": "Wie komme ich",
+							"after": "Bahnhof?",
+							"answer": "zum"
+						},
+						{
+							"before": "Wo ist die Apotheke? – Ich",
+							"after": "es nicht.",
+							"answer": "weiß"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 6, without looking back: write the verb in the right form.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "fahren: du",
+							"answer": "fährst"
+						},
+						{
+							"prompt": "essen: er",
+							"answer": "isst"
+						},
+						{
+							"prompt": "lesen: sie (she)",
+							"answer": "liest"
+						},
+						{
+							"prompt": "schlafen: du",
+							"answer": "schläfst"
+						},
+						{
+							"prompt": "sprechen: er",
+							"answer": "spricht"
+						},
+						{
+							"prompt": "wohnen: wir",
+							"answer": "wohnen"
+						},
+						{
+							"prompt": "haben: du",
+							"answer": "hast"
+						},
+						{
+							"prompt": "sein: ihr",
+							"answer": "seid"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Nachricht aus …",
+					"intro": "You are in a city for a day, any city you like. Read Maya’s message from Cologne, then write one to a friend: where you are right now, two things you see, and when you are back.",
+					"model": {
+						"by": "Maya schreibt an Lena",
+						"de": "Hallo Lena! Ich bin in Köln, im Brauhaus am Rhein. Der Dom ist sehr groß und die Brücke ist voll. Das Kölsch ist klein, aber gut. Morgen bin ich wieder in Berlin. Bis dann!",
+						"en": "Hi Lena! I am in Cologne, in the brewery pub by the Rhine. The cathedral is very big and the bridge is full. The Kölsch is small but good. Tomorrow I am back in Berlin. See you then!"
+					},
+					"task": {
+						"title": "Deine Nachricht",
+						"instruction": "Five lines to a friend.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hallo Sara! Ich bin in Hamburg, am Hafen. Die Schiffe sind sehr groß und der Fischmarkt ist voll. Ich esse ein Fischbrötchen. Am Sonntag bin ich wieder zu Hause. Bis dann!",
+						"items": [
+							{
+								"before": "Hallo",
+								"after": ""
+							},
+							{
+								"before": "Ich bin",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "Bis",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"the right little word: *im* Park, *in der* Altstadt, *am* Bahnhof",
+						"a city takes *in*: in Köln",
+						"a hello at the top, a goodbye at the end"
+					]
+				}
+			},
 			"listen": {
 				"intro": "The market seller's prices and every line of Maya's day in Cologne, read aloud. Listen to the directions, then say them back: über die Brücke, dann links."
 			},
@@ -9301,6 +11388,18 @@
 						"quiz": "quest_a1_1_sprechen_vorstellung",
 						"for": "Übung 6 · And you?",
 						"note": "Say where you come from and what you speak, after the recording."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_wo_praepositionen",
+						"for": "Weißt du noch? · chapter 7",
+						"note": "im, in der, am and beim once more: where are you?"
 					}
 				]
 			},
@@ -9408,7 +11507,7 @@
 							},
 							{
 								"de": "der Koffer",
-								"pl": "–",
+								"pl": "die Koffer",
 								"en": "suitcase",
 								"image": "koffer"
 							},
@@ -9501,7 +11600,8 @@
 						"en": "roof",
 						"x": 55,
 						"y": 8,
-						"side": "right"
+						"side": "right",
+						"image": "dach"
 					},
 					{
 						"de": "das Glas",
@@ -9509,7 +11609,8 @@
 						"en": "glass",
 						"x": 25,
 						"y": 30,
-						"side": "right"
+						"side": "right",
+						"image": "glas"
 					},
 					{
 						"de": "das Licht",
@@ -9521,11 +11622,12 @@
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 20,
 						"y": 55,
-						"side": "right"
+						"side": "right",
+						"image": "fenster"
 					},
 					{
 						"de": "die Lampe",
@@ -9533,7 +11635,8 @@
 						"en": "lamp",
 						"x": 62,
 						"y": 72,
-						"side": "right"
+						"side": "right",
+						"image": "lampe"
 					},
 					{
 						"de": "der Bahnhof",
@@ -9541,7 +11644,8 @@
 						"en": "station",
 						"x": 70,
 						"y": 88,
-						"side": "left"
+						"side": "left",
+						"image": "bahnhof"
 					},
 					{
 						"de": "das Hotel",
@@ -9549,7 +11653,8 @@
 						"en": "hotel",
 						"x": 15,
 						"y": 85,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_hotel"
 					},
 					{
 						"de": "der Baum",
@@ -9557,9 +11662,18 @@
 						"en": "tree",
 						"x": 80,
 						"y": 50,
-						"side": "left"
+						"side": "left",
+						"image": "cpd_baum"
 					}
-				]
+				],
+				"en": {
+					"caption": "The long-distance station at Frankfurt Airport: trains to all of Germany, flights to the whole world.",
+					"questions": [
+						"Is that a station or an airport?",
+						"What do you see: glass, light, trains?",
+						"Where do you like to fly to?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Am Gate B 42",
@@ -9866,7 +11980,7 @@
 							}
 						]
 					},
-					"fact": "*Deutsch* is the language and *deutsch* the adjective: *Ich spreche Deutsch*, but *ein deutsches Auto*. Nationalities are nouns, so no article after *sein*: *Ich bin Kanadierin.*"
+					"fact": "Switzerland has four official languages, and a Swiss passport says all four. A Swiss German speaker writes Hochdeutsch and speaks Schwyzerdütsch, which Germans only half understand."
 				},
 				{
 					"heading": "Norden, Süden, Osten, Westen",
@@ -10041,11 +12155,6 @@
 								"answer": "17:10"
 							},
 							{
-								"before": "Der Flug nach München hat die Nummer",
-								"after": ".",
-								"answer": "114"
-							},
-							{
 								"before": "Wie viele Flüge gehen um 17:00?",
 								"after": "",
 								"answer": "sechs"
@@ -10121,7 +12230,7 @@
 					},
 					{
 						"title": "Deutsch oder Englisch?",
-						"instruction": "The board writes city names in English. Write the German name.",
+						"instruction": "The English name → the German name. München and Basel are on the board, Köln you know, and Nürnberg is a guess: the German is close.",
 						"kind": "write",
 						"cols": 2,
 						"notGerman": true,
@@ -10296,7 +12405,7 @@
 				},
 				{
 					"title": "Welche Sprache?",
-					"instruction": "Write the language they speak.",
+					"instruction": "Write the language they speak. (man = people in general; Portugiesisch = Portuguese)",
 					"kind": "gaps",
 					"items": [
 						{
@@ -10339,9 +12448,274 @@
 							"after": "und ein bisschen Deutsch."
 						}
 					],
-					"note": "About you — check it against the left page."
+					"note": "About you — check it against the left page.",
+					"model": "Ich komme aus der Türkei. Ich bin Türkin. Ich spreche Türkisch und ein bisschen Deutsch."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "fliegen",
+								"en": "to fly",
+								"eg": "Ich *fliege* nach Toronto."
+							},
+							{
+								"de": "reisen",
+								"en": "to travel",
+								"eg": "Maya *reist* gern."
+							},
+							{
+								"de": "dauern",
+								"en": "to last, to take (time)",
+								"eg": "Der Flug *dauert* acht Stunden."
+							},
+							{
+								"de": "packen",
+								"en": "to pack",
+								"eg": "Ich *packe* den Koffer."
+							},
+							{
+								"de": "landen",
+								"en": "to land",
+								"eg": "Das Flugzeug *landet* um sechs."
+							},
+							{
+								"de": "Verspätung haben",
+								"en": "to be late, delayed",
+								"eg": "Der Flug *hat* eine Stunde *Verspätung*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "pünktlich",
+								"en": "on time",
+								"eg": "Der Zug ist *pünktlich*."
+							},
+							{
+								"de": "schwer",
+								"en": "heavy; difficult",
+								"eg": "Der Koffer ist *schwer*."
+							},
+							{
+								"de": "leicht",
+								"en": "light; easy",
+								"eg": "Deutsch ist *leicht*. Oder?"
+							},
+							{
+								"de": "typisch",
+								"en": "typical",
+								"eg": "Verspätung? *Typisch*!"
+							},
+							{
+								"de": "international",
+								"en": "international",
+								"eg": "Der Flughafen ist *international*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter und Nomen · small words and nouns",
+						"items": [
+							{
+								"de": "seit",
+								"en": "since, for",
+								"eg": "Ich wohne *seit* zwanzig Jahren hier."
+							},
+							{
+								"de": "nach",
+								"en": "to (a city, a country)",
+								"eg": "Der Flug *nach* Toronto."
+							},
+							{
+								"de": "jetzt",
+								"en": "now",
+								"eg": "*Jetzt* trinken wir einen Kaffee."
+							},
+							{
+								"de": "die Stunde",
+								"en": "hour",
+								"eg": "Eine *Stunde* hat sechzig Minuten."
+							},
+							{
+								"de": "die Hauptstadt",
+								"en": "capital city",
+								"eg": "Berlin ist die *Hauptstadt*."
+							},
+							{
+								"de": "das Ausland",
+								"en": "abroad",
+								"eg": "Meine Tochter wohnt im *Ausland*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: fliegt · dauert · schwer · seit · Hauptstadt · pünktlich.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Mann",
+							"after": "nach Toronto.",
+							"answer": "fliegt"
+						},
+						{
+							"before": "Der Flug",
+							"after": "acht Stunden.",
+							"answer": "dauert"
+						},
+						{
+							"before": "Der Koffer ist sehr",
+							"after": ": dreißig Kilo!",
+							"answer": "schwer"
+						},
+						{
+							"before": "Ich wohne",
+							"after": "zwei Jahren in Frankfurt.",
+							"answer": "seit"
+						},
+						{
+							"before": "Wien ist die",
+							"after": "von Österreich.",
+							"answer": "Hauptstadt"
+						},
+						{
+							"before": "Der Flug hat keine Verspätung. Er ist",
+							"after": ".",
+							"answer": "pünktlich"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 6 and 7, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich bin",
+							"options": [
+								"im",
+								"in der"
+							],
+							"after": "Park.",
+							"answer": "im"
+						},
+						{
+							"before": "Lena ist",
+							"options": [
+								"im",
+								"in der"
+							],
+							"after": "Schule.",
+							"answer": "in der"
+						},
+						{
+							"before": "Wir sind",
+							"options": [
+								"am",
+								"beim"
+							],
+							"after": "Bahnhof.",
+							"answer": "am"
+						},
+						{
+							"before": "Ich bin",
+							"options": [
+								"am",
+								"beim"
+							],
+							"after": "Arzt.",
+							"answer": "beim"
+						},
+						{
+							"before": "",
+							"options": [
+								"Wo",
+								"Wohin"
+							],
+							"after": "fährst du? – Nach Köln.",
+							"answer": "Wohin"
+						},
+						{
+							"before": "Max",
+							"options": [
+								"fahrt",
+								"fährt"
+							],
+							"after": "mit dem Fahrrad.",
+							"answer": "fährt"
+						},
+						{
+							"before": "Der Wecker klingelt",
+							"options": [
+								"um",
+								"am"
+							],
+							"after": "sieben.",
+							"answer": "um"
+						},
+						{
+							"before": "Gehen Sie geradeaus und dann",
+							"options": [
+								"links",
+								"lang"
+							],
+							"after": ".",
+							"answer": "links"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Land",
+					"intro": "Germans will ask where you are from, and then they want to know more. Read what Maya writes about Canada, then write five sentences about your country: where it lies, its capital, its languages, and one thing you like about it.",
+					"model": {
+						"by": "Maya schreibt",
+						"de": "Ich komme aus Kanada. Kanada liegt im Norden von Amerika. Die Hauptstadt ist Ottawa. Wir sprechen Englisch und Französisch. Im Winter ist es sehr kalt, aber das Land ist schön.",
+						"en": "I come from Canada. Canada lies in the north of America. The capital is Ottawa. We speak English and French. In winter it is very cold, but the country is beautiful."
+					},
+					"task": {
+						"title": "Dein Land",
+						"instruction": "Five sentences.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Ich komme aus Marokko. Mein Land liegt im Norden von Afrika. Die Hauptstadt ist Rabat. Wir sprechen Arabisch und Französisch. Das Essen ist sehr gut und die Leute sind nett.",
+						"items": [
+							{
+								"before": "Ich komme aus",
+								"after": ""
+							},
+							{
+								"before": "Mein Land liegt",
+								"after": ""
+							},
+							{
+								"before": "Die Hauptstadt ist",
+								"after": ""
+							},
+							{
+								"before": "Wir sprechen",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*aus* + country; but *aus der* Türkei, *aus den* USA",
+						"a language has a capital letter: *Arabisch*, *Türkisch*",
+						"*liegt im* Norden, Süden, Osten or Westen"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Max introduces himself, and every line at gate B 42 is read aloud. Listen for the countries and languages, then say your own: Ich komme aus …, ich spreche …"
 			},
@@ -10419,6 +12793,18 @@
 						"for": "Übung 5 · Am Telefon",
 						"note": "A dictation like a phone call: hear it, write it."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_laender",
+						"for": "Weißt du noch? · chapter 8",
+						"note": "Countries, languages and people again: Spanien, Spanisch, Spanierin."
+					}
 				]
 			},
 			"words": {
@@ -10454,7 +12840,7 @@
 							},
 							{
 								"de": "das Wartezimmer",
-								"pl": "–",
+								"pl": "die Wartezimmer",
 								"en": "waiting room",
 								"image": "wartezimmer"
 							},
@@ -10466,7 +12852,7 @@
 							},
 							{
 								"de": "der Stempel",
-								"pl": "–",
+								"pl": "die Stempel",
 								"en": "stamp",
 								"image": "stempel"
 							},
@@ -10623,16 +13009,18 @@
 						"pl": "die Dächer",
 						"en": "roof",
 						"x": 35,
-						"y": 6,
-						"side": "right"
+						"y": 11,
+						"side": "right",
+						"image": "dach"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 22,
 						"y": 30,
-						"side": "right"
+						"side": "right",
+						"image": "fenster"
 					},
 					{
 						"de": "der Baum",
@@ -10640,7 +13028,8 @@
 						"en": "tree",
 						"x": 72,
 						"y": 40,
-						"side": "left"
+						"side": "left",
+						"image": "cpd_baum"
 					},
 					{
 						"de": "das Amt",
@@ -10648,7 +13037,8 @@
 						"en": "public office",
 						"x": 30,
 						"y": 62,
-						"side": "right"
+						"side": "right",
+						"image": "amt"
 					},
 					{
 						"de": "der Eingang",
@@ -10664,15 +13054,17 @@
 						"en": "sign",
 						"x": 58,
 						"y": 76,
-						"side": "left"
+						"side": "left",
+						"image": "schild"
 					},
 					{
 						"de": "der Mülleimer",
-						"pl": "–",
+						"pl": "die Mülleimer",
 						"en": "bin",
 						"x": 62,
 						"y": 82,
-						"side": "right"
+						"side": "right",
+						"image": "muelleimer"
 					},
 					{
 						"de": "die Straße",
@@ -10680,9 +13072,18 @@
 						"en": "street",
 						"x": 30,
 						"y": 94,
-						"side": "right"
+						"side": "right",
+						"image": "strasse"
 					}
-				]
+				],
+				"en": {
+					"caption": "The Bürgeramt on Hohenzollerndamm in Berlin. An appointment? In six weeks.",
+					"questions": [
+						"Is the building old or new?",
+						"How many windows does it have? Guess!",
+						"What do you need at the office: a passport, a photo, patience?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Nummer 248",
@@ -10690,7 +13091,7 @@
 				"photos": [
 					{
 						"photo": "b2_amt_pass",
-						"caption": "Der deutsche Reisepass: rot, mit dem Adler."
+						"caption": "Ein deutscher Reisepass aus den 1950ern: grün, mit dem Adler. Heute ist er weinrot."
 					},
 					{
 						"photo": "b2_amt_schild",
@@ -11244,9 +13645,9 @@
 			],
 			"document": {
 				"photo": "b2_amt_pass",
-				"caption": "Der Reisepass. Welche Wörter stehen drauf?",
+				"caption": "Ein alter Reisepass. Welche Wörter stehen drauf?",
 				"intro": "The cover of a German passport. Read the three lines and the big word at the bottom, then fill in your own details as the form would ask for them.",
-				"fact": "The German passport is burgundy because every EU passport is: the colour was agreed in 1981. Inside, the eagle has been the same bird since 1950.",
+				"fact": "This passport is from the 1950s, when it was green. Today every EU passport is burgundy, a colour agreed in 1981; the eagle inside has been the same bird since 1950.",
 				"tasks": [
 					{
 						"title": "Lies den Pass",
@@ -11271,7 +13672,7 @@
 							{
 								"before": "Die Farbe:",
 								"after": "",
-								"answer": "rot (weinrot)"
+								"answer": "grün"
 							}
 						]
 					},
@@ -11305,9 +13706,11 @@
 								"before": "Unterschrift:",
 								"after": ""
 							}
-						]
+						],
+						"model": "Familienname: HADDAD · Vorname: OMAR · Geburtsdatum: 03.05.1998 · Staatsangehörigkeit: marokkanisch · Straße, Hausnummer: Lindenstraße 5 · Unterschrift: O. Haddad"
 					}
-				]
+				],
+				"tall": true
 			},
 			"practise": [
 				{
@@ -11465,9 +13868,251 @@
 							"before": "A wie Anton …",
 							"after": ""
 						}
-					]
+					],
+					"model": "Ich heiße Omar. Ich buchstabiere: O – Em – A – Er. O wie Otto, M wie Martha, A wie Anton, R wie Richard."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "helfen",
+								"en": "to help",
+								"eg": "Lena *hilft* Maya."
+							},
+							{
+								"de": "wiederholen",
+								"en": "to repeat",
+								"eg": "Können Sie das *wiederholen*?"
+							},
+							{
+								"de": "stimmen",
+								"en": "to be right",
+								"eg": "*Stimmt* das? – Ja, das *stimmt*."
+							},
+							{
+								"de": "dran sein",
+								"en": "to be next, to have your turn",
+								"eg": "Jetzt *bin* ich *dran*."
+							},
+							{
+								"de": "geboren sein",
+								"en": "to be born",
+								"eg": "Ich *bin* 1996 *geboren*."
+							},
+							{
+								"de": "ankreuzen",
+								"en": "to tick (a box)",
+								"eg": "Bitte *ankreuzen*: ja oder nein."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "lang",
+								"en": "long",
+								"eg": "Das Wort ist *lang*."
+							},
+							{
+								"de": "kurz",
+								"en": "short",
+								"eg": "Mein Name ist *kurz*."
+							},
+							{
+								"de": "wichtig",
+								"en": "important",
+								"eg": "Der Pass ist *wichtig*."
+							},
+							{
+								"de": "schwierig",
+								"en": "difficult",
+								"eg": "Das Formular ist *schwierig*."
+							},
+							{
+								"de": "einfach",
+								"en": "easy, simple",
+								"eg": "Buchstabieren ist *einfach*."
+							},
+							{
+								"de": "ledig",
+								"en": "single, not married",
+								"eg": "Ich bin *ledig*."
+							}
+						]
+					},
+					{
+						"title": "Auf dem Formular · on the form",
+						"items": [
+							{
+								"de": "der Vorname",
+								"en": "first name",
+								"eg": "Maya"
+							},
+							{
+								"de": "der Familienname · der Nachname",
+								"en": "surname",
+								"eg": "Tremblay"
+							},
+							{
+								"de": "das Geburtsdatum",
+								"en": "date of birth",
+								"eg": "14.03.1996"
+							},
+							{
+								"de": "der Geburtsort",
+								"en": "place of birth",
+								"eg": "Vancouver"
+							},
+							{
+								"de": "die Staatsangehörigkeit",
+								"en": "nationality",
+								"eg": "kanadisch"
+							},
+							{
+								"de": "der Wohnort",
+								"en": "town where you live",
+								"eg": "Berlin"
+							},
+							{
+								"de": "die Postleitzahl (PLZ)",
+								"en": "postcode",
+								"eg": "10435"
+							},
+							{
+								"de": "männlich · weiblich",
+								"en": "male · female"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Mayas Formular",
+					"instruction": "What goes in which box? Draw a line from each box of the form to what Maya writes in it.",
+					"kind": "match",
+					"left": [
+						"Vorname",
+						"Familienname",
+						"Geburtsdatum",
+						"Geburtsort",
+						"Staatsangehörigkeit",
+						"Postleitzahl"
+					],
+					"right": [
+						"kanadisch",
+						"10435",
+						"Maya",
+						"14.03.1996",
+						"Tremblay",
+						"Vancouver"
+					],
+					"answers": [
+						2,
+						4,
+						3,
+						5,
+						0,
+						1
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 7 and 8, without looking back: write the missing word.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich komme aus",
+							"after": "Schweiz.",
+							"answer": "der"
+						},
+						{
+							"before": "Er kommt aus",
+							"after": "USA.",
+							"answer": "den"
+						},
+						{
+							"before": "Hamburg liegt",
+							"after": "Norden.",
+							"answer": "im"
+						},
+						{
+							"before": "Die Leute in Frankreich sprechen",
+							"after": ".",
+							"answer": "Französisch"
+						},
+						{
+							"before": "Maria kommt aus Spanien. Sie ist",
+							"after": ".",
+							"answer": "Spanierin"
+						},
+						{
+							"before": "Der Flug",
+							"after": "Toronto hat Verspätung.",
+							"answer": "nach"
+						},
+						{
+							"before": "Entschuldigung,",
+							"after": "ist der Dom? – Hinter dem Bahnhof.",
+							"answer": "wo"
+						},
+						{
+							"before": "Sechzig plus vierzig ist",
+							"after": ".",
+							"answer": "hundert"
+						}
+					]
+				},
+				"write": {
+					"title": "Am Telefon",
+					"intro": "On the phone nobody can see your name. Read Maya’s call to a hotel, then write your own call: say your name, spell it, and give your number in words.",
+					"model": {
+						"by": "Maya am Telefon",
+						"de": "– Hotel am Dom, guten Tag!\n– Guten Tag. Ich möchte ein Zimmer, bitte. Mein Name ist Maya Tremblay.\n– Wie schreibt man das?\n– T wie Theodor, R – E – M – B – L – A – Y.\n– Und Ihre Telefonnummer?\n– Null eins sieben sechs, dreiundzwanzig, achtzehn, neunzig.",
+						"en": "Hotel am Dom, good afternoon! – Good afternoon. I would like a room, please. My name is Maya Tremblay. – How do you spell that? – T as in Theodor, R-E-M-B-L-A-Y. – And your phone number? – 0176 23 18 90."
+					},
+					"task": {
+						"title": "Dein Anruf",
+						"instruction": "Six lines: the hotel, then you.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hotel: Hotel am Markt, guten Tag! – Ich: Guten Tag. Ich möchte ein Zimmer, bitte. Mein Name ist Omar Haddad. – Hotel: Wie schreibt man das? – Ich: H wie Heinrich, A, Doppel-D, A, D. – Hotel: Und Ihre Telefonnummer? – Ich: Null eins fünf zwei, vierzig, elf, sechzig.",
+						"items": [
+							{
+								"before": "Hotel:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Hotel:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Hotel:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"your name in German letter names, or *A wie Anton*",
+						"the phone number in words",
+						"*Sie*, not du: this is a stranger"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A dictation: twelve sentences about a person, read slowly, and every line of the Bürgeramt scene. Write the sentences, then check them against the key."
 			},
@@ -11540,6 +14185,18 @@
 						"for": "Übung 7 · And you, today?",
 						"note": "A short conversation about you with your own AI assistant, out loud."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_alphabet",
+						"for": "Weißt du noch? · chapter 9",
+						"note": "The letter names and the spelling alphabet, once more."
+					}
 				]
 			},
 			"words": {
@@ -11593,7 +14250,7 @@
 							},
 							{
 								"de": "der Kuchen",
-								"pl": "–",
+								"pl": "die Kuchen",
 								"en": "cake",
 								"image": "kuchen"
 							},
@@ -11611,7 +14268,7 @@
 							},
 							{
 								"de": "das Brötchen",
-								"pl": "–",
+								"pl": "die Brötchen",
 								"en": "bread roll",
 								"image": "broetchen"
 							},
@@ -11658,7 +14315,7 @@
 						"items": [
 							{
 								"de": "der Kellner",
-								"pl": "–",
+								"pl": "die Kellner",
 								"en": "waiter",
 								"image": "kellner"
 							},
@@ -11757,7 +14414,8 @@
 						"en": "lamp",
 						"x": 55,
 						"y": 22,
-						"side": "right"
+						"side": "right",
+						"image": "lampe"
 					},
 					{
 						"de": "die Uhr",
@@ -11765,15 +14423,17 @@
 						"en": "clock",
 						"x": 26,
 						"y": 28,
-						"side": "right"
+						"side": "right",
+						"image": "uhr"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"x": 65,
 						"y": 12,
-						"side": "left"
+						"side": "left",
+						"image": "fenster"
 					},
 					{
 						"de": "die Kellnerin",
@@ -11789,7 +14449,8 @@
 						"en": "shelf",
 						"x": 60,
 						"y": 42,
-						"side": "right"
+						"side": "right",
+						"image": "regal"
 					},
 					{
 						"de": "die Tasse",
@@ -11797,7 +14458,8 @@
 						"en": "cup",
 						"x": 60,
 						"y": 52,
-						"side": "right"
+						"side": "right",
+						"image": "cpd_tasse"
 					},
 					{
 						"de": "das Glas",
@@ -11805,7 +14467,8 @@
 						"en": "glass",
 						"x": 45,
 						"y": 60,
-						"side": "left"
+						"side": "left",
+						"image": "glas"
 					},
 					{
 						"de": "die Flasche",
@@ -11813,7 +14476,8 @@
 						"en": "bottle",
 						"x": 38,
 						"y": 66,
-						"side": "right"
+						"side": "right",
+						"image": "flasche"
 					},
 					{
 						"de": "die Blume",
@@ -11829,7 +14493,8 @@
 						"en": "telephone",
 						"x": 80,
 						"y": 96,
-						"side": "left"
+						"side": "left",
+						"image": "telefon"
 					},
 					{
 						"de": "die Kasse",
@@ -11837,9 +14502,18 @@
 						"en": "till",
 						"x": 15,
 						"y": 86,
-						"side": "right"
+						"side": "right",
+						"image": "kasse"
 					}
-				]
+				],
+				"en": {
+					"caption": "Café Riquet in Leipzig: Art Nouveau, cake and coffee since 1908.",
+					"questions": [
+						"What are the people drinking?",
+						"How many lamps do you see?",
+						"What would you like: coffee, tea or cocoa?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Zwei Kaffee, eine Torte, ein Problem",
@@ -12085,6 +14759,12 @@
 								]
 							],
 							"note": "einen Kaffee, einen Tee (der-words after möchten take -en); eine Limonade; ein Wasser, ein Stück."
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "einen Kaffee, eine Limonade, ein Wasser",
+							"text": "What you order is the thing the verb acts on, and a der-word shows it: *ein* Kaffee becomes *einen* Kaffee after ich möchte / ich nehme, or on its own with bitte. die- and das-words stay: *eine* Limonade, *ein* Wasser. Chapter 1 of A1.2 has the whole rule."
 						},
 						{
 							"kind": "box",
@@ -12401,9 +15081,11 @@
 								"before": "Das macht",
 								"after": "Euro."
 							}
-						]
+						],
+						"model": "Ich möchte einen Tee und ein Stück Käsetorte, bitte. Das macht 5,70 Euro."
 					}
-				]
+				],
+				"tall": true
 			},
 			"practise": [
 				{
@@ -12625,9 +15307,243 @@
 							"after": "."
 						}
 					],
-					"note": "About you — check it against the left page."
+					"note": "About you — check it against the left page.",
+					"model": "Ich bin müde. Ich habe Hunger."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "bestellen",
+								"en": "to order",
+								"eg": "Ich *bestelle* einen Kaffee."
+							},
+							{
+								"de": "probieren",
+								"en": "to try, to taste",
+								"eg": "Ich *probiere* die Käsetorte."
+							},
+							{
+								"de": "schmecken",
+								"en": "to taste (good)",
+								"eg": "Die Torte *schmeckt* gut."
+							},
+							{
+								"de": "reservieren",
+								"en": "to book",
+								"eg": "Ich *reserviere* einen Tisch."
+							},
+							{
+								"de": "empfehlen",
+								"en": "to recommend",
+								"eg": "Was *empfehlen* Sie?"
+							},
+							{
+								"de": "Hunger haben · Durst haben",
+								"en": "to be hungry · thirsty",
+								"eg": "Ich *habe Hunger* und *Durst*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "heiß",
+								"en": "hot",
+								"eg": "Der Kaffee ist *heiß*."
+							},
+							{
+								"de": "stark",
+								"en": "strong",
+								"eg": "Der Kaffee ist *stark*."
+							},
+							{
+								"de": "besetzt",
+								"en": "taken, occupied",
+								"eg": "Der Tisch ist *besetzt*."
+							},
+							{
+								"de": "satt",
+								"en": "full (after eating)",
+								"eg": "Nein danke, ich bin *satt*."
+							},
+							{
+								"de": "getrennt",
+								"en": "separately",
+								"eg": "Zusammen oder *getrennt*?"
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "nichts",
+								"en": "nothing",
+								"eg": "Das Wasser kostet *nichts*."
+							},
+							{
+								"de": "beide",
+								"en": "both",
+								"eg": "Käsetorte oder Schokoladentorte? – *Beide*!"
+							},
+							{
+								"de": "später",
+								"en": "later",
+								"eg": "Zwanzig Minuten *später*."
+							},
+							{
+								"de": "sofort",
+								"en": "right away",
+								"eg": "Der Kaffee kommt *sofort*."
+							},
+							{
+								"de": "lieber",
+								"en": "rather",
+								"eg": "Ich nehme *lieber* Tee."
+							},
+							{
+								"de": "noch ein · noch eine",
+								"en": "another one",
+								"eg": "*Noch ein* Wasser, bitte."
+							},
+							{
+								"de": "vorne · hinten",
+								"en": "at the front · at the back",
+								"eg": "Die Torten sind *vorne*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: bestelle · schmeckt · besetzt · lieber · sofort · nichts.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "einen Milchkaffee und ein Croissant.",
+							"answer": "bestelle"
+						},
+						{
+							"before": "Die Schokoladentorte",
+							"after": "sehr gut!",
+							"answer": "schmeckt"
+						},
+						{
+							"before": "Ist hier noch frei? – Nein, der Stuhl ist",
+							"after": ".",
+							"answer": "besetzt"
+						},
+						{
+							"before": "Kaffee? – Nein, ich nehme",
+							"after": "Tee.",
+							"answer": "lieber"
+						},
+						{
+							"before": "Die Rechnung kommt",
+							"after": ".",
+							"answer": "sofort"
+						},
+						{
+							"before": "In Leipzig kostet das Wasser",
+							"after": ".",
+							"answer": "nichts"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 9, without looking back. Read the spelling and write the word; put the dots back; say which box of the form it goes in.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "Be – E – Er – El – I – En",
+							"answer": "Berlin"
+						},
+						{
+							"prompt": "Ka – A – Ef – Ef – E – E",
+							"answer": "Kaffee"
+						},
+						{
+							"prompt": "Em – A – Ypsilon – A",
+							"answer": "Maya"
+						},
+						{
+							"prompt": "Te – O – Er – Te – E",
+							"answer": "Torte"
+						},
+						{
+							"prompt": "Muenchen",
+							"answer": "München"
+						},
+						{
+							"prompt": "Tschuess",
+							"answer": "Tschüss"
+						},
+						{
+							"prompt": "Tremblay: Vorname or Familienname?",
+							"answer": "Familienname"
+						},
+						{
+							"prompt": "Maya: Vorname or Familienname?",
+							"answer": "Vorname"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Besuch im Café",
+					"intro": "From sitting down to the tip, a café visit is six sentences. Read Lena’s visit, then write your own: you order one drink and one thing to eat, and you pay.",
+					"model": {
+						"by": "Lena im Café",
+						"de": "– Guten Tag! Ist hier noch frei?\n– Ja, bitte. Was möchten Sie?\n– Einen Tee mit Zitrone und ein Stück Schokoladentorte, bitte.\n– Gern. Sonst noch etwas?\n– Nein, danke. … Zahlen, bitte!\n– Das macht sechs Euro fünfzig.\n– Sieben, bitte. Stimmt so.",
+						"en": "Hello! Is this seat free? – Yes, please. What would you like? – A tea with lemon and a piece of chocolate cake, please. – Gladly. Anything else? – No, thanks. … The bill, please! – That is 6,50 €. – Seven, please. Keep the change."
+					},
+					"task": {
+						"title": "Dein Besuch",
+						"instruction": "Six lines: you, the waiter, and you again.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Ich: Guten Tag! Ist hier noch frei? – Kellner: Ja, bitte. Was möchten Sie? – Ich: Einen Kaffee ohne Milch und ein Croissant, bitte. – Kellner: Sonst noch etwas? – Ich: Nein, danke. Zahlen, bitte! – Ich: Fünf, bitte. Stimmt so.",
+						"items": [
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Kellner:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Kellner:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							},
+							{
+								"before": "Ich:",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*einen* Kaffee, *eine* Limonade, *ein* Wasser",
+						"*bitte* in every order",
+						"the tip: say what you pay, then *Stimmt so*"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A café order, line by line, and every sentence of Maya's afternoon in Leipzig. Listen, then order out loud: a drink, a cake, the bill."
 			},
@@ -12705,6 +15621,18 @@
 						"for": "Übung 6 · Say it in German",
 						"note": "Short sentences to hear and say yourself."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_hoeren_cafe",
+						"for": "Weißt du noch? · chapter 10",
+						"note": "A café order to listen to: what do they order, what does it cost?"
+					}
 				]
 			},
 			"words": {
@@ -12758,7 +15686,7 @@
 							},
 							{
 								"de": "der Pinsel",
-								"pl": "–",
+								"pl": "die Pinsel",
 								"en": "brush",
 								"image": "pinsel"
 							},
@@ -12781,7 +15709,7 @@
 						"items": [
 							{
 								"de": "der Schraubenzieher",
-								"pl": "–",
+								"pl": "die Schraubenzieher",
 								"en": "screwdriver (Schraube + Zieher)",
 								"image": "schraubenzieher"
 							},
@@ -12811,19 +15739,19 @@
 							},
 							{
 								"de": "das Kinderzimmer",
-								"pl": "–",
+								"pl": "die Kinderzimmer",
 								"en": "children's room (Kinder + Zimmer)",
 								"image": "kinderzimmer"
 							},
 							{
 								"de": "der Apfelkuchen",
-								"pl": "–",
+								"pl": "die Apfelkuchen",
 								"en": "apple cake (Apfel + Kuchen)",
 								"image": "apfelkuchen"
 							},
 							{
 								"de": "der Käsekuchen",
-								"pl": "–",
+								"pl": "die Käsekuchen",
 								"en": "cheesecake (Käse + Kuchen)",
 								"image": "kaesekuchen"
 							},
@@ -12891,8 +15819,9 @@
 						"pl": "-n",
 						"en": "lamp",
 						"x": 15,
-						"y": 4,
-						"side": "right"
+						"y": 11,
+						"side": "right",
+						"image": "lampe"
 					},
 					{
 						"de": "die Decke",
@@ -12900,7 +15829,8 @@
 						"en": "ceiling",
 						"x": 55,
 						"y": 8,
-						"side": "right"
+						"side": "right",
+						"image": "decke"
 					},
 					{
 						"de": "das Schild",
@@ -12908,7 +15838,8 @@
 						"en": "sign",
 						"x": 82,
 						"y": 12,
-						"side": "left"
+						"side": "left",
+						"image": "schild"
 					},
 					{
 						"de": "die Kasse",
@@ -12916,7 +15847,8 @@
 						"en": "till",
 						"x": 8,
 						"y": 20,
-						"side": "right"
+						"side": "right",
+						"image": "kasse"
 					},
 					{
 						"de": "das Regal",
@@ -12924,7 +15856,8 @@
 						"en": "shelf",
 						"x": 78,
 						"y": 36,
-						"side": "left"
+						"side": "left",
+						"image": "regal"
 					},
 					{
 						"de": "die Schraube",
@@ -12932,7 +15865,8 @@
 						"en": "screw",
 						"x": 48,
 						"y": 44,
-						"side": "right"
+						"side": "right",
+						"image": "schraube"
 					},
 					{
 						"de": "die Kiste",
@@ -12940,7 +15874,8 @@
 						"en": "box, crate",
 						"x": 32,
 						"y": 62,
-						"side": "right"
+						"side": "right",
+						"image": "kiste"
 					},
 					{
 						"de": "der Preis",
@@ -12956,17 +15891,26 @@
 						"en": "floor",
 						"x": 20,
 						"y": 90,
-						"side": "right"
+						"side": "right",
+						"image": "boden"
 					},
 					{
 						"de": "der Wagen",
-						"pl": "–",
+						"pl": "die Wagen",
 						"en": "trolley",
 						"x": 6,
 						"y": 48,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A DIY store: screws, nails, tools, and a sign for everything.",
+					"questions": [
+						"What is that: a supermarket, a DIY store, a café?",
+						"What do you see on the shelf?",
+						"What do you need for a picture on the wall?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Ein Regal für Maya",
@@ -13461,7 +16405,7 @@
 			"document": {
 				"photo": "b2_woerter_eisen",
 				"caption": "Eine Eisenwarenhandlung in Anzing, Bayern. Wie viele Fenster, wie viele Wörter?",
-				"intro": "An old hardware shop. Count what you see, then take the long word on its sign apart.",
+				"intro": "An old hardware shop. Count what you see, then build the long words of a house. New: der Laden = shutter (also: shop), der Zaun = fence, der Kasten = box.",
 				"fact": "*Eisenwarenhandlung*: iron + goods + trade, the shop that sold nails before the Baumarkt existed. The small towns still have one, and the owner knows which screw you need.",
 				"tasks": [
 					{
@@ -13536,7 +16480,8 @@
 								"before": "3.",
 								"after": ""
 							}
-						]
+						],
+						"model": "1. die Haustür · 2. der Kühlschrank · 3. das Wohnzimmer"
 					}
 				]
 			},
@@ -13685,7 +16630,7 @@
 							"answer": "der Schraubenzieher"
 						},
 						{
-							"prompt": "for a wall",
+							"prompt": "for painting a wall",
 							"answer": "die Farbe (und der Pinsel)"
 						},
 						{
@@ -13716,6 +16661,265 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "bauen",
+								"en": "to build",
+								"eg": "Maya *baut* ein Regal."
+							},
+							{
+								"de": "ziehen",
+								"en": "to pull",
+								"eg": "An der Tür steht: *Ziehen*."
+							},
+							{
+								"de": "reparieren",
+								"en": "to repair",
+								"eg": "Ich *repariere* die Lampe."
+							},
+							{
+								"de": "streichen",
+								"en": "to paint (a wall)",
+								"eg": "Wir *streichen* die Wand."
+							},
+							{
+								"de": "passen",
+								"en": "to fit",
+								"eg": "Das Regal *passt* genau."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "kaputt",
+								"en": "broken",
+								"eg": "Die Lampe ist *kaputt*."
+							},
+							{
+								"de": "praktisch",
+								"en": "practical, handy",
+								"eg": "Ein Regal ist *praktisch*."
+							},
+							{
+								"de": "breit",
+								"en": "wide",
+								"eg": "Das Regal ist einen Meter *breit*."
+							},
+							{
+								"de": "stabil",
+								"en": "sturdy",
+								"eg": "Die Leiter ist *stabil*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter und Nomen · small words and nouns",
+						"items": [
+							{
+								"de": "welche",
+								"en": "which",
+								"eg": "*Welche* Größe?"
+							},
+							{
+								"de": "die Größe",
+								"en": "size",
+								"eg": "Die *Größe* ist vier mal vierzig."
+							},
+							{
+								"de": "der Gang",
+								"en": "aisle",
+								"eg": "*Gang* zwölf, links."
+							},
+							{
+								"de": "die Packung",
+								"en": "pack, packet",
+								"eg": "Die *Packung* kostet zwei Euro neunzig."
+							},
+							{
+								"de": "das Ding",
+								"en": "thing",
+								"eg": "Wie heißt das *Ding* auf Deutsch?"
+							},
+							{
+								"de": "mal",
+								"en": "times, by",
+								"eg": "vier *mal* vierzig"
+							},
+							{
+								"de": "selbst",
+								"en": "by myself, on my own",
+								"eg": "Ich baue das Regal *selbst*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: baut · kaputt · passt · Größe · Gang · selbst.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Maya",
+							"after": "ein Bücherregal.",
+							"answer": "baut"
+						},
+						{
+							"before": "Die Waschmaschine ist",
+							"after": ". Sie funktioniert nicht.",
+							"answer": "kaputt"
+						},
+						{
+							"before": "Das Regal",
+							"after": ": Es ist nicht zu groß und nicht zu klein.",
+							"answer": "passt"
+						},
+						{
+							"before": "Schrauben? Welche",
+							"after": "? – Vier mal vierzig.",
+							"answer": "Größe"
+						},
+						{
+							"before": "Wo finde ich Farbe? –",
+							"after": "drei, rechts.",
+							"answer": "Gang"
+						},
+						{
+							"before": "Ich brauche keinen Handwerker. Ich repariere die Lampe",
+							"after": ".",
+							"answer": "selbst"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 10, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 1,
+					"items": [
+						{
+							"before": "",
+							"options": [
+								"Einen",
+								"Ein"
+							],
+							"after": "Kaffee, bitte.",
+							"answer": "Einen"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"bin",
+								"habe"
+							],
+							"after": "Durst.",
+							"answer": "habe"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"bin",
+								"habe"
+							],
+							"after": "zwanzig Jahre alt.",
+							"answer": "bin"
+						},
+						{
+							"before": "Ihr",
+							"options": [
+								"seid",
+								"sind"
+							],
+							"after": "aus Kanada?",
+							"answer": "seid"
+						},
+						{
+							"before": "Sonst noch etwas? –",
+							"options": [
+								"Nein, danke.",
+								"Stimmt so."
+							],
+							"after": "",
+							"answer": "Nein, danke."
+						},
+						{
+							"before": "Sieben Euro? Acht, bitte.",
+							"options": [
+								"Stimmt so.",
+								"Zusammen."
+							],
+							"after": "",
+							"answer": "Stimmt so."
+						},
+						{
+							"before": "Kaffee mit Milch, aber",
+							"options": [
+								"ohne",
+								"mit"
+							],
+							"after": "Zucker: kein Zucker!",
+							"answer": "ohne"
+						},
+						{
+							"before": "Zusammen oder",
+							"options": [
+								"getrennt",
+								"geradeaus"
+							],
+							"after": "?",
+							"answer": "getrennt"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Projekt",
+					"intro": "Something at home needs building, painting or repairing. Read Maya’s plan, then write five sentences about a project of yours: what you do, what you need, and when it is finished. Use at least two long words.",
+					"model": {
+						"by": "Maya schreibt",
+						"de": "Ich baue ein Bücherregal für mein Zimmer. Ich brauche Schrauben, einen Schraubenzieher und einen Hammer. Das Regal ist einen Meter breit. Die Farbe ist weiß. Am Sonntag ist es fertig!",
+						"en": "I am building a bookshelf for my room. I need screws, a screwdriver and a hammer. The shelf is one metre wide. The colour is white. On Sunday it is finished!"
+					},
+					"task": {
+						"title": "Dein Projekt",
+						"instruction": "Five sentences.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Ich streiche die Küchenwand. Ich brauche Farbe, einen Pinsel und eine Leiter. Die Farbe ist gelb. Die Küche ist dann sehr hell. Am Sonntag ist alles fertig.",
+						"items": [
+							{
+								"before": "Ich",
+								"after": ""
+							},
+							{
+								"before": "Ich brauche",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "Am Sonntag",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"two long words, each with the article of its last word",
+						"*Ich brauche* + what you need",
+						"*für* + where it goes: für die Küche"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Lena's text, and every line of the Baumarkt. Listen for the long words and say them back in their two halves."
 			},
@@ -13823,6 +17027,18 @@
 						"for": "Übung 8 · Mein Steckbrief",
 						"note": "Introduce yourself out loud to your own AI assistant."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.1: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_1_wortbildung",
+						"for": "Weißt du noch? · chapter 11",
+						"note": "-in for a woman and long words from short ones, once more."
+					}
 				]
 			},
 			"words": {
@@ -13917,7 +17133,7 @@
 							},
 							{
 								"de": "der Zettel",
-								"pl": "–",
+								"pl": "die Zettel",
 								"en": "note",
 								"image": "zettel"
 							},
@@ -14009,8 +17225,9 @@
 						"pl": "die Bäume",
 						"en": "tree",
 						"x": 8,
-						"y": 8,
-						"side": "right"
+						"y": 11,
+						"side": "right",
+						"image": "cpd_baum"
 					},
 					{
 						"de": "das Haus",
@@ -14018,7 +17235,8 @@
 						"en": "house",
 						"x": 70,
 						"y": 18,
-						"side": "left"
+						"side": "left",
+						"image": "haus"
 					},
 					{
 						"de": "die Lampe",
@@ -14026,7 +17244,8 @@
 						"en": "street lamp",
 						"x": 50,
 						"y": 10,
-						"side": "right"
+						"side": "right",
+						"image": "lampe"
 					},
 					{
 						"de": "das Auto",
@@ -14034,7 +17253,8 @@
 						"en": "car",
 						"x": 25,
 						"y": 32,
-						"side": "right"
+						"side": "right",
+						"image": "auto"
 					},
 					{
 						"de": "die Hecke",
@@ -14042,7 +17262,8 @@
 						"en": "hedge",
 						"x": 72,
 						"y": 30,
-						"side": "left"
+						"side": "left",
+						"image": "hecke"
 					},
 					{
 						"de": "die Straße",
@@ -14050,7 +17271,8 @@
 						"en": "street",
 						"x": 8,
 						"y": 42,
-						"side": "right"
+						"side": "right",
+						"image": "strasse"
 					},
 					{
 						"de": "der Weg",
@@ -14058,7 +17280,8 @@
 						"en": "path",
 						"x": 40,
 						"y": 60,
-						"side": "right"
+						"side": "right",
+						"image": "weg"
 					},
 					{
 						"de": "das Gras",
@@ -14076,7 +17299,15 @@
 						"y": 92,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A notice on a tree: a cat is missing. Name, photo, phone number.",
+					"questions": [
+						"What is hanging on the tree?",
+						"Is the street in a town or in a village?",
+						"Do you have a pet? What is it called?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Vermisst: Mimi",
@@ -14604,7 +17835,8 @@
 								"before": "Bitte melden:",
 								"after": "."
 							}
-						]
+						],
+						"model": "VERMISST: unser Hund Rocky. Das Tier ist vier Jahre alt und braun. Es hat einen weißen Fuß. Es wohnt in der Lindenstraße 5. Bitte melden: 0151 12 40 07."
 					}
 				]
 			},
@@ -14892,9 +18124,248 @@
 							"before": "Haustier:",
 							"after": ""
 						}
-					]
+					],
+					"model": "Ich heiße Ana Silva. Ich bin 31 Jahre alt. Ich komme aus Brasilien und wohne in Köln. Ich spreche Portugiesisch, Englisch und Deutsch. Ich habe einen Bruder. Ich bin Köchin. Ich spiele gern Fußball. Mein Lieblingsessen ist Fisch. Meine Lieblingsfarbe ist Grün. Ich habe einen Hund."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "vermissen",
+								"en": "to miss",
+								"eg": "Lena *vermisst* Mimi."
+							},
+							{
+								"de": "mögen",
+								"en": "to like",
+								"eg": "Mimi *mag* Fisch."
+							},
+							{
+								"de": "antworten",
+								"en": "to answer",
+								"eg": "Herr Ziegler *antwortet* schnell."
+							},
+							{
+								"de": "lachen",
+								"en": "to laugh",
+								"eg": "Maya *lacht*."
+							},
+							{
+								"de": "danken",
+								"en": "to thank",
+								"eg": "Vielen Dank! Ich *danke* dir."
+							},
+							{
+								"de": "hoffen",
+								"en": "to hope",
+								"eg": "Ich *hoffe*, Mimi kommt wieder."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "freundlich",
+								"en": "friendly",
+								"eg": "Mimi ist sehr *freundlich*."
+							},
+							{
+								"de": "traurig",
+								"en": "sad",
+								"eg": "Lena ist *traurig*."
+							},
+							{
+								"de": "froh",
+								"en": "glad",
+								"eg": "Jetzt ist Lena *froh*."
+							},
+							{
+								"de": "allein",
+								"en": "alone",
+								"eg": "Mimi ist nicht gern *allein*."
+							},
+							{
+								"de": "weg",
+								"en": "gone, away",
+								"eg": "Die Katze ist *weg*."
+							},
+							{
+								"de": "stolz",
+								"en": "proud",
+								"eg": "Maya ist *stolz*."
+							}
+						]
+					},
+					{
+						"title": "Kleine Wörter · small words",
+						"items": [
+							{
+								"de": "unser · unsere",
+								"en": "our",
+								"eg": "*Unsere* Katze heißt Mimi."
+							},
+							{
+								"de": "sein · seine",
+								"en": "his",
+								"eg": "Herr Ziegler und *seine* Küche."
+							},
+							{
+								"de": "ihr · ihre",
+								"en": "her",
+								"eg": "Lena und *ihre* Katze."
+							},
+							{
+								"de": "zurück",
+								"en": "back",
+								"eg": "Mimi ist *zurück*!"
+							},
+							{
+								"de": "endlich",
+								"en": "at last",
+								"eg": "*Endlich*! Mimi ist wieder da."
+							},
+							{
+								"de": "Liebe … · Lieber …",
+								"en": "Dear … (to a woman · to a man)",
+								"eg": "*Liebe* Oma, *lieber* Opa, …"
+							},
+							{
+								"de": "Viele Grüße",
+								"en": "Best wishes",
+								"eg": "*Viele Grüße*, Maya"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: weg · traurig · vermisst · mag · unsere · endlich.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Mimi ist seit Montag",
+							"after": ".",
+							"answer": "weg"
+						},
+						{
+							"before": "Lena ist",
+							"after": ": Wo ist die Katze?",
+							"answer": "traurig"
+						},
+						{
+							"before": "Lena",
+							"after": "Mimi sehr.",
+							"answer": "vermisst"
+						},
+						{
+							"before": "Mimi",
+							"after": "Fisch. Das ist ihr Lieblingsessen.",
+							"answer": "mag"
+						},
+						{
+							"before": "Lena und Maya sagen: Das ist",
+							"after": "Katze.",
+							"answer": "unsere"
+						},
+						{
+							"before": "Mimi ist",
+							"after": "wieder da!",
+							"answer": "endlich"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 11, without looking back: make the woman, and build the long word.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "der Lehrer → die",
+							"answer": "Lehrerin"
+						},
+						{
+							"prompt": "der Arzt → die",
+							"answer": "Ärztin"
+						},
+						{
+							"prompt": "der Koch → die",
+							"answer": "Köchin"
+						},
+						{
+							"prompt": "der Kellner → die",
+							"answer": "Kellnerin"
+						},
+						{
+							"prompt": "Haus + Tür = die",
+							"answer": "Haustür"
+						},
+						{
+							"prompt": "Apfel + Kuchen = der",
+							"answer": "Apfelkuchen"
+						},
+						{
+							"prompt": "Kinder + Zimmer = das",
+							"answer": "Kinderzimmer"
+						},
+						{
+							"prompt": "Bücher + Regal = das",
+							"answer": "Bücherregal"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein erster Brief",
+					"intro": "Twelve chapters ago you could not read this page. Now write your first letter in German, to someone who will be surprised: where you are, what your room or flat is like, what you do, and who you know.",
+					"model": {
+						"by": "Maya schreibt an ihre Oma",
+						"de": "Liebe Oma,\nich bin jetzt seit zwölf Wochen in Berlin. Meine Wohnung ist klein, aber schön. Ich lerne Deutsch und ich habe schon zwei Freunde: Lena und Max. Am Sonntag trinken wir zusammen Kaffee.\nViele Grüße\nMaya",
+						"en": "Dear Grandma, I have now been in Berlin for twelve weeks. My flat is small but nice. I am learning German and I already have two friends: Lena and Max. On Sunday we are having coffee together. Best wishes, Maya"
+					},
+					"task": {
+						"title": "Dein Brief",
+						"instruction": "A greeting, four sentences, a goodbye.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Lieber Karim, ich bin jetzt seit drei Monaten in Hamburg. Mein Zimmer ist klein, aber hell. Ich arbeite im Hotel und ich lerne Deutsch. Meine Nachbarin heißt Inge und sie ist sehr nett. Viele Grüße, Samir",
+						"items": [
+							{
+								"before": "Liebe / Lieber",
+								"after": ""
+							},
+							{
+								"before": "ich bin",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "",
+								"after": ""
+							},
+							{
+								"before": "Viele Grüße",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"after *Liebe Oma,* the letter goes on with a small letter: *ich* …",
+						"four things: where, your home, what you do, who you know",
+						"*Viele Grüße* and your name at the end"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A dictation of twelve profile sentences, and the whole lost-cat story read aloud. Write the dictation, then read your own Steckbrief to the mirror."
 			},

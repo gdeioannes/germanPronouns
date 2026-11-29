@@ -150,18 +150,29 @@
 {/snippet}
 
 <div class="lesson">
-	<Steps count={steps.length} bind:index labels={steps.map((s) => s.label)} {marks}>
+	<Steps count={steps.length} bind:index labels={steps.map((s) => s.label)} {marks} quietNext={index === 0}>
 		{#snippet step(i)}
 			{@const s = steps[i]}
 			<div class="page" data-kind={s.kind}>
 				{#if s.kind === 'hook'}
 					<p class="eyebrow">
-						{ruleCount > 1 && firstCheck > 0
-							? t('Lesson · {n} rules · you practise after the first one', { n: ruleCount })
-							: tn(ruleCount, 'Lesson · {n} rule · about {min} min', 'Lesson · {n} rules · about {min} min', { min: minutes })}
+						<!-- The time, always: "1 / 15" under the page told a learner with two
+						     minutes only that it would not fit. -->
+						{tn(ruleCount, 'Lesson · {n} rule · about {min} min', 'Lesson · {n} rules · about {min} min', { min: minutes })}
 						<BookChip float />
 					</p>
 					<h2 class="hook">{@render prose(s.hook)}</h2>
+
+					<!-- Before the picture and the roadmap: on a phone they pushed the
+					     two buttons below the first screen, and readers left there. -->
+					<div class="actions first">
+						<button type="button" class="btn" onclick={() => (index = 1)}>
+							{t('Start the lesson')} <Icon name="arrowRight" size="1em" />
+						</button>
+						<!-- A real button, and no claim to make: a beginner does not "know this"
+						     and read the old link as not meant for them. -->
+						<button type="button" class="btn btn-ghost" onclick={() => onPractise('skip')}>{t('Skip to the exercise')}</button>
+					</div>
 
 					{#if s.recall}
 						<dl class="recall">
@@ -197,13 +208,6 @@
 						<div class="en-row"><EnglishToggle bind:open={openEnglish.hook} /></div>
 						{#if openEnglish.hook}<EnglishPanel lines={s.en} />{/if}
 					{/if}
-
-					<div class="actions">
-						<button type="button" class="btn" onclick={() => (index = 1)}>
-							{t('Start the lesson')} <Icon name="arrowRight" size="1em" />
-						</button>
-						<button type="button" class="btn-quiet" onclick={() => onPractise('skip')}>{t('I know this — practise now')}</button>
-					</div>
 				{:else if s.kind === 'rule'}
 					{@const kind = s.tip.kind ?? 'rule'}
 					{@const ruleEn = germanNotes ? tipEnglish(s.tip) : []}
@@ -490,8 +494,10 @@
 	}
 
 	.hook {
-		font-size: clamp(1.6rem, 1.2rem + 2vw, 2.4rem);
-		line-height: 1.15;
+		/* On a phone the opening line is a sentence to read, not a poster:
+		   at 1.6rem it took six lines and the first screen. */
+		font-size: clamp(1.25rem, 0.9rem + 1.8vw, 2.4rem);
+		line-height: 1.2;
 		text-wrap: balance;
 	}
 
@@ -605,6 +611,10 @@
 		gap: 0.6rem 1.1rem;
 		margin-top: auto;
 		padding-top: 0.4rem;
+	}
+	.actions.first {
+		margin-top: 0;
+		padding-top: 0;
 	}
 
 	.btn.big {

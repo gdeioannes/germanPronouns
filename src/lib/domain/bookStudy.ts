@@ -14,14 +14,15 @@
 
 import type { Exercise } from './companion';
 import { plain } from './companion';
-import { practiseOf, type Chapter } from './book2';
+import { moreExercises, practiseOf, type Chapter } from './book2';
 
 // ---- the parts of a chapter, as printed ------------------------------------
 
 /** The pages of a chapter that carry a code, in page order. */
-export type PartId = 'woerter' | 'lesen' | 'grammatik-1' | 'grammatik-2' | 'alltag' | 'uebungen-1' | 'uebungen-2';
+export type PartId = 'woerter' | 'lesen' | 'grammatik-1' | 'grammatik-2' | 'alltag' | 'uebungen-1' | 'uebungen-2' | 'mehr';
 
-export const PART_IDS: PartId[] = ['woerter', 'lesen', 'grammatik-1', 'grammatik-2', 'alltag', 'uebungen-1', 'uebungen-2'];
+/** 'mehr' is the extra spread (Chapter.more): only chapters that have one print its code. */
+export const PART_IDS: PartId[] = ['woerter', 'lesen', 'grammatik-1', 'grammatik-2', 'alltag', 'uebungen-1', 'uebungen-2', 'mehr'];
 
 export interface PartExercise {
 	/** The number printed beside the exercise. */
@@ -61,6 +62,7 @@ export function chapterParts(c: Chapter): ChapterPart[] {
 	parts.push({ id: 'alltag', label: 'Lesen im Alltag', exercises: list('alltag', c.document.tasks) });
 	parts.push({ id: 'uebungen-1', label: 'Übungen · 1', exercises: list('uebungen-1', p1) });
 	parts.push({ id: 'uebungen-2', label: 'Übungen · 2', exercises: list('uebungen-2', p2, p1.length + 1) });
+	if (c.more) parts.push({ id: 'mehr', label: 'Mehr Wörter, Schreiben', exercises: list('mehr', moreExercises(c)) });
 	return parts;
 }
 

@@ -38,6 +38,10 @@
 	let cover = $state(false);
 	let spine = $state(7.4);
 	let hd = $state(false);
+	// ?wide: the download edition's openers and cover from the 2800 px copies
+	// tool/gen-book2.mjs makes (static/img/photo/wide, local only): one photo
+	// across two A4 pages printed at 85 dpi from the 1400 px web copy.
+	let wide = $state(false);
 	// Printed by tool/gen-book2.mjs (an automated browser): the newsletter links say pdf, not reader.
 	let pdf = $state(false);
 	let ready = $state(false);
@@ -70,6 +74,7 @@
 		cover = q.has('cover');
 		spine = Number(q.get('spine') ?? 7.4);
 		hd = q.has('hd');
+		wide = q.has('wide');
 		pdf = !!navigator.webdriver;
 		// The PDF printer (an automated browser) gets the book as it prints: one page, full size.
 		if (!navigator.webdriver) {
@@ -593,7 +598,7 @@
 		onpointercancel={panEnd}
 		ondragstart={(e) => pannable && e.preventDefault()}
 	>
-		<Book2 {book} credits={data.credits} qr={data.qr} pages={data.pages} extras={data.extras} siteQr={data.siteQr} newsQr={data.newsQr} instaQr={data.instaQr} {pdf} {cover} spineMm={spine} {hd} spread={!cover && spread} scale={cover ? 1 : scale} />
+		<Book2 {book} credits={data.credits} qr={data.qr} pages={data.pages} extras={data.extras} siteQr={data.siteQr} newsQr={data.newsQr} instaQr={data.instaQr} {pdf} {cover} spineMm={spine} {hd} {wide} spread={!cover && spread} scale={cover ? 1 : scale} />
 	</div>
 </main>
 

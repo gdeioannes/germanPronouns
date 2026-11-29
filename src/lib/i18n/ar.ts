@@ -3154,4 +3154,73 @@ export const AR: Record<string, string> = {
 		"من يستمر يتعلّم أكثر. ونحن نساعدك على الاستمرار.",
 	"One email a week, in English. Unsubscribe anytime.":
 		"رسالة واحدة كل أسبوع، بالإنجليزية. ألغِ الاشتراك متى شئت.",
+	// A1.1, second edition: the day plan, the extra spread, the chapter score; the number board's opening.
+	"Tag {n} · day {n} of 5":
+		"Tag {n} · اليوم {n} من 5",
+	"The chapters all have the same twelve pages, so you always know where you are:":
+		"في كل الفصول الصفحات الاثنتا عشرة نفسها، فتعرف دائمًا أين أنت:",
+	"More words, and a text of your own.":
+		"كلمات أكثر، ونص تكتبه أنت.",
+	"The words no photo shows, a look back at earlier chapters, and five lines you write after a model.":
+		"الكلمات التي لا تُظهرها الصورة، ونظرة إلى الفصول السابقة، وخمسة أسطر تكتبها على مثال.",
+	"Five days per chapter.":
+		"خمسة أيام لكل فصل.",
+	"Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.":
+		"كل صفحة تذكر اليوم الذي تنتمي إليه. اليوم نحو 20 دقيقة وفيه قاعدة جديدة واحدة على الأكثر: توقف عنده حتى لو أردت المزيد. اثنا عشر فصلًا، لكل فصل خمسة أيام، وتُنهي الكتاب في عشرة أسابيع.",
+	"Your score.":
+		"نتيجتك.",
+	"At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.":
+		"في نهاية كل فصل تعدّ أربع نتائج وتحصل على جواب واضح: تابع، أو أعد صفحة واحدة. لا تُعيد فصلًا كاملًا أبدًا.",
+	"Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.":
+		"كل فصل خمسة أيام، كل يوم نحو 20 دقيقة. ضع علامة في مربع بعد كل يوم: {n} مربعًا، ومربع واحد في اليوم يُنهي الكتاب في {weeks} أسابيع.",
+	"Five days, about 20 minutes each":
+		"خمسة أيام، كل يوم نحو 20 دقيقة",
+	"Mehr Wörter · more words":
+		"Mehr Wörter · كلمات أكثر",
+	"The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.":
+		"الكلمات التي لا تُظهرها الصورة: ما يفعله الناس، وكيف تكون الأشياء، والكلمات الصغيرة التي تربط الجملة. كل كلمة تعمل داخل جملة. غطِّ الترجمة واختبر نفسك.",
+	"Sätze zum Mitnehmen · sentences to take away":
+		"Sätze zum Mitnehmen · جمل تأخذها معك",
+	"Write three sentences of your own with words from this page.":
+		"اكتب ثلاث جمل من عندك بكلمات من هذه الصفحة.",
+	"Wiederholen · look back and write":
+		"Wiederholen · راجع ثم اكتب",
+	"Schreiben · write":
+		"Schreiben · الكتابة",
+	"Read your text aloud, then check:":
+		"اقرأ نصك بصوت عالٍ، ثم تحقق:",
+	"Now cover the model and your own text, and write it once more from memory. Then add one sentence.":
+		"الآن غطِّ المثال ونصك، واكتبه مرة أخرى من الذاكرة. ثم أضف جملة واحدة.",
+	"Kapitel-Check · your score":
+		"Kapitel-Check · نتيجتك",
+	"Total":
+		"المجموع",
+	"Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.":
+		"عُدّ إجاباتك الصحيحة بمفتاح الحل في الصفحة {keyPage}. {pass} أو أكثر: تابع. أقل من ذلك: غدًا أعد فقط الجزء الذي خسرت فيه أكثر النقاط، على الورق أو في التطبيق، ثم تابع على أي حال. لا تُعد فصلًا كاملًا أبدًا.",
+	"For example:":
+		"مثلًا:",
+	"Tap a number to hear it.":
+		"اضغط على رقم لتسمعه.",
+	"Now you: hear it, tap it":
+		"الآن أنت: اسمع ثم اضغط",
+	"words and story":
+		"الكلمات والقصة",
+	"grammar and real life":
+		"القواعد والحياة اليومية",
+	"practice":
+		"التمارين",
+	"writing and review":
+		"الكتابة والمراجعة",
+	"Plurals.":
+		"الجمع.",
+	"Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.":
+		"تحت الاسم، “pl. -e” هي النهاية التي يضيفها الجمع (der Tisch, die Tische). أما “pl. die Häuser” فهي صيغة الجمع كاملة حين تتغير الكلمة نفسها. تطبع فصلًا واحدًا؟ اطبع صفحات الحلول في آخر الكتاب أيضًا.",
+	"Day {n}":
+		"اليوم {n}",
+	"the first rule":
+		"القاعدة الأولى",
+	"the second rule, real life":
+		"القاعدة الثانية، الحياة اليومية",
+	"Skip to the exercise":
+		"انتقل إلى التمرين",
 };

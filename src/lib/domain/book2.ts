@@ -5,7 +5,7 @@ import { t } from '$lib/i18n/t';
 // its photo credits beside it in _photos.json.
 
 import type { Exercise, LearnBlock, KeyEntry, Spread } from './companion';
-import { answerKey, companionStem } from './companion';
+import { answerKey, answersOf, companionStem } from './companion';
 
 export type Accent = 'terracotta' | 'mustard' | 'sage' | 'blue';
 
@@ -46,6 +46,40 @@ export interface AppQuizPick {
 	photo?: string;
 }
 
+/** A word no photo can show: a verb, a describing word, a small word. Printed with a sentence that uses it. */
+export interface PlainWord {
+	de: string;
+	en: string;
+	/** The word at work, in German the chapter's reader can follow. */
+	eg?: string;
+}
+
+/**
+ * The chapter's extra spread (second edition, docs/a1_1_second_edition.md):
+ * left, the words without a picture and the chapter's sentences, with one
+ * exercise that uses them; right, a look back at earlier chapters, a short
+ * text to write after a model, and the chapter's score.
+ */
+export interface ChapterMore {
+	words: { title: string; items: PlainWord[] }[];
+	/** Uses the words of this page. */
+	use: Exercise;
+	/** "Weißt du noch?": only German from earlier chapters (chapter 1: from its own first pages). */
+	recall: Exercise;
+	write: {
+		title: string;
+		/** What to do, in the reader's language. */
+		intro: string;
+		/** The text to write after: who wrote it, and what. */
+		/** `en`: the model in the reader's language, small under it, as the readings have it. */
+		model: { by: string; de: string; en?: string };
+		/** Sentence openings on ruled lines; open gaps, the reader's own. */
+		task: Exercise;
+		/** What to look for when reading it back (the key cannot mark a free text). */
+		checklist: string[];
+	};
+}
+
 export interface Chapter {
 	/** The chapter is written in German: the page labels drop their English too. */
 	german?: boolean;
@@ -76,6 +110,8 @@ export interface Chapter {
 		fact?: string;
 		/** Words pinned onto the photo, at x/y per cent of the right-hand page; the rest of the word list goes in the strip below. */
 		labels?: (WordItem & { x: number; y: number; side?: 'left' | 'right' })[];
+		/** The caption and the questions in the reader's language, small under the German: on day 1 of an A1.1 chapter nobody can read them yet. */
+		en?: { caption: string; questions: string[] };
 	};
 	reading: {
 		title: string;
@@ -95,6 +131,8 @@ export interface Chapter {
 		tall?: boolean;
 	};
 	practise: Exercise[];
+	/** The extra spread; a book has it in every chapter or in none (the page count depends on it). */
+	more?: ChapterMore;
 	speak?: { intro: string };
 	listen?: { intro: string };
 	canDo: string[];
@@ -209,12 +247,46 @@ export function pictureCheck(c: Chapter): Exercise {
 /** The practice exercises as printed: the authored ones, then the picture check. */
 export const practiseOf = (c: Chapter): Exercise[] => [...c.practise, pictureCheck(c)];
 
-/** The exercises of a chapter in page order: reading, grammar checks, document, practice. */
+/** The extra spread's exercises, numbered 1 to 3 across its two pages. */
+export const moreExercises = (c: Chapter): Exercise[] => (c.more ? [c.more.use, c.more.recall, c.more.write.task] : []);
+
+/** Pages a chapter prints: ten, or twelve when the book has the extra spread. */
+export const pagesPerChapter = (book: Pick<Book2, 'chapters'>): number => (book.chapters.length && book.chapters.every((c) => c.more) ? 12 : 10);
+
+/**
+ * The five sittings a chapter with the extra spread is worked in, about 20
+ * minutes each, with one new rule per sitting (four sittings put both rules
+ * and the document on one day, and that was the day readers stopped): the page parts of each, in page order. A reader alone needs
+ * to know where to stop for today more than they need a syllabus.
+ */
+export const SITTINGS = [
+	{ n: 1, de: 'Wörter und Geschichte', en: 'words and story', parts: ['woerter', 'lesen'] },
+	{ n: 2, de: 'Grammatik 1', en: 'the first rule', parts: ['grammatik-1'] },
+	{ n: 3, de: 'Grammatik 2 und Alltag', en: 'the second rule, real life', parts: ['grammatik-2', 'alltag'] },
+	{ n: 4, de: 'Übungen', en: 'practice', parts: ['uebungen-1', 'uebungen-2'] },
+	{ n: 5, de: 'Schreiben und Wiederholen', en: 'writing and review', parts: ['mehr'] }
+] as const;
+
+/** Every word of the chapter a learner should own at its end: the pictured ones, then the plain ones. */
+export const chapterWordCount = (c: Chapter): number =>
+	new Set([...c.words.groups.flatMap((g) => g.items.map((w) => w.de)), ...(c.more?.words.flatMap((g) => g.items.map((w) => w.de)) ?? [])]).size;
+
+/** The points a chapter's score counts: both Mini-Checks, the picture check and the look back. */
+export function scoreLines(c: Chapter): { label: string; max: number }[] {
+	const count = (ex: Exercise) => answersOf(ex).answers.length;
+	const lines = c.grammar.flatMap((g, i) => (g.check ? [{ label: `Mini-Check ${i + 1}`, max: count(g.check) }] : []));
+	lines.push({ label: 'Bilder-Check', max: count(pictureCheck(c)) });
+	if (c.more) lines.push({ label: 'Weißt du noch?', max: count(c.more.recall) });
+	return lines;
+}
+
+/** The exercises of a chapter in page order: reading, grammar checks, document, practice, the extra spread. */
 export const chapterExercises = (c: Chapter): { part: string; exercises: Exercise[] }[] => [
 	{ part: 'Lesen', exercises: c.reading.tasks },
 	{ part: 'Grammatik', exercises: c.grammar.flatMap((g) => (g.check ? [g.check] : [])) },
 	{ part: 'Lesen im Alltag', exercises: c.document.tasks },
-	{ part: 'Übungen', exercises: practiseOf(c) }
+	{ part: 'Übungen', exercises: practiseOf(c) },
+	{ part: 'Mehr', exercises: moreExercises(c) }
 ].filter((p) => p.exercises.length);
 
 /** The answer key of a chapter, part by part, numbered as printed. */

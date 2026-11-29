@@ -48,6 +48,20 @@
 	const total = $derived(planLength(plan));
 
 	let phase = $state<'intro' | 'play' | 'break' | 'done'>('intro');
+	/**
+	 * The opening screen is the board with every word written on its button:
+	 * tap one, hear it. A learner with no German meets the eleven numbers
+	 * before being asked for one, and the first tap is already German (the
+	 * old opening was a card to read and a Start button; four in ten who saw
+	 * it left without a tap). Digits heard so far:
+	 */
+	let met = $state<string[]>([]);
+	function meet(n: BoardNumber) {
+		say(n.word);
+		if (met.includes(n.digit)) return;
+		if (!met.length) track('number_board_stage', { quiz: quiz.id, stage: 'meet' });
+		met = [...met, n.digit];
+	}
 	let stageIndex = $state(0);
 	let itemIndex = $state(0);
 	/** Answered items across every stage — what fills the bar. */
@@ -192,16 +206,26 @@
 
 <div class="board-quiz">
 	{#if phase === 'intro'}
-		<section class="card intro">
-			<BookChip float /><p class="eyebrow">{t('Your first German')}</p>
-			<h2>{t('Hear it. Tap it.')}</h2>
-			<p class="lead">
-				{t('You\'ll hear a German number — tap it on the board. Then read a few, then write three.')}
-			</p>
-			<p class="meta"><Icon name="volume" size="1em" /> {t('Sound on · 20 quick taps · about 2 minutes')}</p>
-			<button type="button" class="btn start" onclick={begin}>
-				{t('Start')} <Icon name="arrowRight" size="1em" />
+		<section class="play meet">
+			<div class="cue meet-cue">
+				<BookChip float />
+				<p class="eyebrow">{t('Your first German')}</p>
+				<h2>{t('Tap a number to hear it.')}</h2>
+			</div>
+			<div class="board" role="group" aria-label={t('Number board')}>
+				{#each keypad as n (n.digit)}
+					<div class="cell" class:wide={n.digit === '10'}>
+						<button type="button" class="num tnum meet-num" class:met={met.includes(n.digit)} onclick={() => meet(n)}>
+							{n.digit}
+							<span class="w" lang={locale}>{n.word}</span>
+						</button>
+					</div>
+				{/each}
+			</div>
+			<button type="button" class="btn start" class:ready={met.length >= 3} onclick={begin}>
+				{t('Now you: hear it, tap it')} <Icon name="arrowRight" size="1em" />
 			</button>
+			<p class="meta"><Icon name="volume" size="1em" /> {t('Sound on · 20 quick taps · about 2 minutes')}</p>
 		</section>
 	{:else if phase === 'done'}
 		<section class="card finale">
@@ -398,6 +422,53 @@
 		margin-top: 0.6rem;
 		padding: 0.85rem 2.2rem;
 		font-size: var(--step-1);
+	}
+
+	/* The opening board: each button carries its word, and keeps a mark once heard. */
+	.meet {
+		align-items: stretch;
+		gap: 0.8rem;
+	}
+	.meet-cue {
+		position: relative;
+		min-height: 0;
+		padding-top: 0.4rem;
+		text-align: center;
+	}
+	.meet-cue h2 {
+		margin: 0;
+		font-size: var(--step-2);
+	}
+	.meet-num {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.1rem;
+		padding: 0.45rem 0.2rem;
+		line-height: 1.1;
+	}
+	.meet-num .w {
+		font-size: var(--step--1);
+		font-weight: 600;
+		color: var(--ink-muted);
+	}
+	.meet-num.met {
+		border-color: var(--accent);
+		background: var(--accent-soft);
+	}
+	.meet-num.met .w {
+		color: var(--accent-ink);
+	}
+	.meet .start {
+		align-self: center;
+		margin-top: 0.2rem;
+	}
+	.meet .start:not(.ready) {
+		opacity: 0.75;
+	}
+	.meet .meta {
+		justify-content: center;
 	}
 
 	.big {

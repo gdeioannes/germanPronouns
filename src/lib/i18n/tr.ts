@@ -2873,4 +2873,73 @@ export const TR: Record<string, string> = {
 		"Devam eden daha çok öğrenir. Devam etmenize yardım ediyoruz.",
 	"One email a week, in English. Unsubscribe anytime.":
 		"Haftada bir e-posta, İngilizce. İstediğiniz zaman abonelikten çıkabilirsiniz.",
+	// A1.1, second edition: the day plan, the extra spread, the chapter score; the number board's opening.
+	"Tag {n} · day {n} of 5":
+		"Tag {n} · 5 günün {n}. günü",
+	"The chapters all have the same twelve pages, so you always know where you are:":
+		"Bütün bölümlerde aynı on iki sayfa var; böylece nerede olduğunu hep bilirsin:",
+	"More words, and a text of your own.":
+		"Daha çok kelime ve kendi metnin.",
+	"The words no photo shows, a look back at earlier chapters, and five lines you write after a model.":
+		"Fotoğrafın gösteremediği kelimeler, önceki bölümlere bir bakış ve bir örneğe bakarak yazdığın beş satır.",
+	"Five days per chapter.":
+		"Her bölüm beş gün.",
+	"Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.":
+		"Her sayfada hangi güne ait olduğu yazar. Bir gün yaklaşık 20 dakikadır ve en fazla bir yeni kural içerir: daha fazlasını istesen de orada dur. On iki bölüm, her biri beş gün: on haftada kitabı bitirirsin.",
+	"Your score.":
+		"Puanın.",
+	"At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.":
+		"Her bölümün sonunda dört puanı sayarsın ve net bir cevap alırsın: devam et ya da tek bir sayfayı tekrarla. Bir bölümün tamamını asla tekrarlamazsın.",
+	"Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.":
+		"Her bölüm, yaklaşık 20 dakikalık beş gündür. Her günden sonra bir kutuyu işaretle: {n} kutu var; günde bir kutuyla kitabı {weeks} haftada bitirirsin.",
+	"Five days, about 20 minutes each":
+		"Beş gün, her biri yaklaşık 20 dakika",
+	"Mehr Wörter · more words":
+		"Mehr Wörter · daha çok kelime",
+	"The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.":
+		"Fotoğrafın gösteremediği kelimeler: insanların ne yaptığı, şeylerin nasıl olduğu ve cümleyi bir arada tutan küçük kelimeler. Her biri bir cümlenin içinde. Türkçesini kapat, kendini dene.",
+	"Sätze zum Mitnehmen · sentences to take away":
+		"Sätze zum Mitnehmen · yanına alacağın cümleler",
+	"Write three sentences of your own with words from this page.":
+		"Bu sayfadaki kelimelerle kendi üç cümleni yaz.",
+	"Wiederholen · look back and write":
+		"Wiederholen · geriye bak ve yaz",
+	"Schreiben · write":
+		"Schreiben · yazma",
+	"Read your text aloud, then check:":
+		"Metnini yüksek sesle oku, sonra kontrol et:",
+	"Now cover the model and your own text, and write it once more from memory. Then add one sentence.":
+		"Şimdi örneği ve kendi metnini kapat, metni ezberden bir kez daha yaz. Sonra bir cümle ekle.",
+	"Kapitel-Check · your score":
+		"Kapitel-Check · puanın",
+	"Total":
+		"Toplam",
+	"Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.":
+		"Doğru cevaplarını {keyPage}. sayfadaki cevap anahtarıyla say. {pass} ve üzeri: devam et. Daha azsa: yarın yalnızca en çok puan kaybettiğin kısmı tekrarla, kâğıtta ya da uygulamada; sonra yine de devam et. Bir bölümün tamamını asla tekrarlama.",
+	"For example:":
+		"Örneğin:",
+	"Tap a number to hear it.":
+		"Duymak için bir sayıya dokun.",
+	"Now you: hear it, tap it":
+		"Şimdi sen: duy ve dokun",
+	"words and story":
+		"kelimeler ve hikâye",
+	"grammar and real life":
+		"dil bilgisi ve gündelik hayat",
+	"practice":
+		"alıştırmalar",
+	"writing and review":
+		"yazma ve tekrar",
+	"Plurals.":
+		"Çoğullar.",
+	"Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.":
+		"Bir ismin altındaki “pl. -e”, çoğulun aldığı ektir (der Tisch, die Tische). “pl. die Häuser” ise kelimenin kendisi değiştiğinde çoğulun tamamıdır. Tek bir bölüm mü yazdırıyorsun? Kitabın sonundaki cevap sayfalarını da yazdır.",
+	"Day {n}":
+		"{n}. gün",
+	"the first rule":
+		"birinci kural",
+	"the second rule, real life":
+		"ikinci kural, gündelik hayat",
+	"Skip to the exercise":
+		"Alıştırmaya geç",
 };

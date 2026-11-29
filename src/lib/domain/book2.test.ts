@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync } from 'node:fs';
-import { loadBook2, photoCredits, photosOf, practiseOf, chapterExercises } from './book2';
+import { loadBook2, photoCredits, photosOf, practiseOf, chapterExercises, chapterKey, pagesPerChapter, scoreLines } from './book2';
 import { answersOf, wordsIn } from './companion';
 
 // Book v2 (docs/book_v2_plan.md): every chapter has its ten pages' worth of
@@ -20,6 +20,71 @@ describe(`book v2 ${level}`, () => {
 		expect(book).toBeTruthy();
 		expect(book.chapters.map((c) => c.n)).toEqual(book.chapters.map((_, i) => i + 1));
 	});
+
+	// The extra spread (second edition) adds two pages to a chapter, and the
+	// page numbers of the whole book follow from it: every chapter, or none.
+	it('has the extra spread in every chapter or in none', () => {
+		const withMore = book.chapters.filter((c) => c.more).length;
+		expect([0, book.chapters.length]).toContain(withMore);
+		expect(pagesPerChapter(book)).toBe(withMore ? 12 : 10);
+	});
+
+	for (const c of book.chapters.filter((x) => x.more)) {
+		const m = c.more!;
+		describe(`${c.n} ${c.title}: the extra spread`, () => {
+			it('lists its plain words in three groups, each word once and with its English', () => {
+				expect(m.words.length).toBe(3);
+				for (const g of m.words) {
+					expect(g.items.length, g.title).toBeGreaterThanOrEqual(4);
+					expect(new Set(g.items.map((w) => w.de)).size, g.title).toBe(g.items.length);
+					for (const w of g.items) expect(w.en, w.de).toBeTruthy();
+				}
+				// The phrase list is printed on the same page, keyed by its German.
+				const phrases = (c.words.verbs ?? []).map((v) => v.de);
+				expect(new Set(phrases).size).toBe(phrases.length);
+			});
+
+			it('uses those words in its first exercise', () => {
+				const listed = [...m.words.flatMap((g) => g.items.flatMap((w) => [w.de, w.eg ?? ''])), ...(c.words.verbs ?? []).map((v) => v.de)].join(' · ').toLowerCase();
+				const asked = m.use.kind === 'gaps' ? m.use.items.map((i) => i.answer ?? '') : m.use.kind === 'match' ? m.use.left : [];
+				expect(asked.length).toBeGreaterThanOrEqual(6);
+				if (m.use.kind === 'gaps')
+					for (const a of asked) {
+						// A verb is listed as its infinitive and asked in a form: the stem must be on the page.
+						const stem = a.toLowerCase().slice(0, Math.max(3, a.length - 3));
+						expect(listed.includes(stem), `${a} is not on the page`).toBe(true);
+					}
+			});
+
+			it('looks back with eight answers the key can mark', () => {
+				expect(answersOf(m.recall).answers.length).toBe(8);
+				if (m.recall.kind === 'circle') for (const i of m.recall.items) expect(i.options, i.answer).toContain(i.answer);
+			});
+
+			it('gives the text to write a model, open lines and three points to check', () => {
+				expect(m.write.model.de.length).toBeGreaterThan(40);
+				expect(m.write.task.kind).toBe('gaps');
+				if (m.write.task.kind === 'gaps') {
+					expect(m.write.task.items.every((i) => i.answer === undefined)).toBe(true);
+					expect(m.write.task.model, 'an answer for the key').toBeTruthy();
+				}
+				expect(m.write.checklist.length).toBe(3);
+			});
+
+			it('counts its score from both Mini-Checks, the picture check and the look back', () => {
+				const lines = scoreLines(c);
+				expect(lines.map((l) => l.label)).toEqual(['Mini-Check 1', 'Mini-Check 2', 'Bilder-Check', 'Weißt du noch?']);
+				// A Mini-Check has four to six items; the picture check and the look back eight or more.
+				for (const l of lines) expect(l.max, l.label).toBeGreaterThanOrEqual(4);
+			});
+
+			it('puts the spread in the key, after the practice pages', () => {
+				const key = chapterKey(c);
+				expect(key.at(-1)!.part).toBe('Mehr');
+				expect(key.at(-1)!.entries.length).toBe(3);
+			});
+		});
+	}
 
 	for (const c of book.chapters) {
 		describe(`${c.n} ${c.title}`, () => {

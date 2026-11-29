@@ -341,6 +341,12 @@
 			return;
 		}
 		if (untrack(() => lessonSteps)) {
+			// From a book page's quiz list: the rule was read on paper, and the
+			// reader came to check themselves. The lesson stays under Learn.
+			if (browser && page.url.searchParams.has(BOOK_PARAM)) {
+				mode = 'practise';
+				return;
+			}
 			(async () => {
 				const seen = await readSeen();
 				if (seen.includes(id) && id === notesCheckedFor) mode = 'practise';
@@ -1735,10 +1741,32 @@
 		.top > .kind {
 			display: none;
 		}
+		/* The title has a row of its own under the buttons: beside them it had
+		   ninety pixels and read "Personalp…", "Lesen:…", "Hören:…". One line,
+		   with where-you-are in front of it. */
+		.top {
+			flex-wrap: wrap;
+			row-gap: 0.3rem;
+		}
+		.top > .back {
+			margin-inline-end: auto;
+		}
+		.title {
+			order: 5;
+			flex: 1 1 100%;
+			display: flex;
+			align-items: baseline;
+			gap: 0.5rem;
+		}
+		.where {
+			flex: none;
+		}
 		h1 {
+			display: block;
+			min-width: 0;
 			font-size: var(--step-0);
-			-webkit-line-clamp: 1;
-			line-clamp: 1;
+			white-space: nowrap;
+			text-overflow: ellipsis;
 		}
 		.tool {
 			width: 2.35rem;

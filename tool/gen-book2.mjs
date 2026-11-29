@@ -5,7 +5,8 @@
 //   node tool/gen-book2.mjs A1.1 --cover --pages 131   …_cover.pdf, the KDP wrap cover
 //   node tool/gen-book2.mjs A1.1 --web --lang ar   …_ar.pdf, a second-language edition (A1–A2; --tr = --lang tr)
 // Options: --url http://localhost:5173, --course de_cert_a1, --out <file>.
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
 import { stampBookPdf } from './book-pdf-meta.mjs';
@@ -33,7 +34,24 @@ const page = await browser.newPage();
 await page.setViewport({ width: 1400, height: 1000 });
 // --lang ar (or --tr): a second-language edition, printed from the page in that language.
 const tr = args.includes('--lang') ? args[args.indexOf('--lang') + 1] : args.includes('--tr') ? 'tr' : null;
-const query = [coverMode ? `cover&spine=${spine}` : '', web ? '' : 'hd', tr ? `lang=${tr}` : ''].filter(Boolean).join('&');
+// The download edition's big pictures: each chapter's opener runs across two A4
+// pages (and one is the cover), where the 1400 px web copy prints at 85 dpi. They
+// get a 2800 px copy (169 dpi) from the print original, about 6 MB more per book.
+// static/img/photo/wide is local and gitignored, like the originals it is made
+// from; a photo without an original keeps its web copy.
+if (web) {
+	const stem = level.toLowerCase().replace('.', '_');
+	const book = JSON.parse(readFileSync(`${root}assets/content/book2/${courseId}/${stem}.json`, 'utf8'));
+	const dir = `${root}static/img/photo/`;
+	mkdirSync(`${dir}wide`, { recursive: true });
+	for (const id of new Set(book.chapters.map((c) => c.opener.photo))) {
+		const [orig, out] = [`${dir}${id}.jpg`, `${dir}wide/${id}.jpg`];
+		if (existsSync(out) && (!existsSync(orig) || statSync(out).mtimeMs >= statSync(orig).mtimeMs)) continue;
+		if (existsSync(orig)) await sharp(orig).rotate().resize({ width: 2800, withoutEnlargement: true }).jpeg({ quality: 80, mozjpeg: true }).toFile(out);
+		else copyFileSync(`${dir}web/${id}.jpg`, out);
+	}
+}
+const query = [coverMode ? `cover&spine=${spine}` : '', web ? 'wide' : 'hd', tr ? `lang=${tr}` : ''].filter(Boolean).join('&');
 await page.goto(`${base}/course/${courseId}/book2/${level}${query ? `?${query}` : ''}`, { waitUntil: 'load', timeout: 120_000 });
 // The page reads its query in the browser; wait until it has.
 await page.waitForSelector('main[data-ready="true"]', { timeout: 60_000 });

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/i18n/t';
+	import { t, tk } from '$lib/i18n/t';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
 	// Book v2: one chapter = nine A4 sheets (docs/book_v2_plan.md §3). The
 	// companion's LearnBlock and ExerciseBlock draw the grammar and the
@@ -15,7 +15,7 @@
 	import { rich } from '$lib/domain/companion';
 	import { untrack } from 'svelte';
 	import { INSTAGRAM, NEWS_TERMS, NEWS_TEXT, newsIdAt, newsUrl, type NewsId, type NewsSpot } from '$lib/domain/bookNews';
-	import { chapterKey, picturedWords, practiseOf, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
+	import { SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseOf, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
 
 	interface Qr {
 		svg: string;
@@ -34,6 +34,7 @@
 		cover = false,
 		spineMm = 7.4,
 		hd = false,
+		wide = false,
 		siteQr = '',
 		newsQr = {},
 		instaQr = '',
@@ -48,6 +49,8 @@
 		spineMm?: number;
 		/** Print originals (local only, gitignored); otherwise the 1400 px web copies. */
 		hd?: boolean;
+		/** The openers and the cover from the 2800 px copies (download edition, see tool/gen-book2.mjs). */
+		wide?: boolean;
 		/** The back cover's code to the site, as inline SVG. */
 		siteQr?: string;
 		/** Per chapter id: the code on its newsletter card, as inline SVG. */
@@ -68,9 +71,16 @@
 		scale?: number;
 	} = $props();
 
-	/** Nine content pages and a notes page, so every chapter opens on a left-hand page. */
-	const PAGES = 10;
+	/**
+	 * Nine content pages and a notes page, so every chapter opens on a left-hand
+	 * page; twelve when the book has the extra spread (Chapter.more), which
+	 * also brings the day plan and the chapter score: a guided book.
+	 */
+	const PAGES = $derived(pagesPerChapter(book));
+	const guided = $derived(PAGES === 12);
 	const photoBase = $derived(hd ? '/img/photo' : '/img/photo/web');
+	/** The photos that fill a page or two: the openers and the front cover. */
+	const bigBase = $derived(hd ? '/img/photo' : wide ? '/img/photo/wide' : '/img/photo/web');
 	/** Cover, how it works, contents: the first chapter opens on page 4, a left-hand page. */
 	const FRONT = 3;
 	const firstPage = (i: number) => FRONT + 1 + i * PAGES;
@@ -100,8 +110,28 @@
 	const article = (de: string) => /^(der|die|das) /.exec(de)?.[1] ?? '';
 	const bare = (de: string) => de.replace(/^(der|die|das) /, '');
 	/** "die Äpfel" prints whole; "-n" prints as the ending; "–" as nothing. */
-	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') ? `pl. ${pl}` : pl);
+	// A whole plural ("die Häuser") is marked as one in a guided book: beside a word's English it read as the word itself.
+	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided ? `pl. ${pl}` : pl);
+	/** The five days' names in the reader's language (the keys are in domain/book2 SITTINGS). */
+	const DAY_EN: Record<number, string> = { 1: tk('words and story'), 2: tk('the first rule'), 3: tk('the second rule, real life'), 4: tk('practice'), 5: tk('writing and review') };
 	const split = <T,>(xs: T[], n: number): [T[], T[]] => [xs.slice(0, n), xs.slice(n)];
+	/**
+	 * The picture dictionary's grid for n words: three to five columns, the
+	 * pictures as large as the page holds. Five columns of 24 mm pictures
+	 * suited 30 words and left a third of the page empty under 20.
+	 */
+	function dictTiles(n: number): { cols: number; img: number } {
+		const ROOM = 224; // mm between the intro and the footer
+		const TEXT = 11.5; // the three lines under a picture
+		let best = { cols: 5, img: 24 };
+		for (const cols of [5, 4, 3]) {
+			const rows = Math.ceil(n / cols);
+			const width = (170 - (cols - 1) * 3) / cols - 4;
+			const img = Math.floor(Math.min(width, 42, (ROOM - rows * TEXT - (rows - 1) * 3) / rows));
+			if (img > best.img || (cols === 5 && img < best.img)) best = { cols, img: Math.max(16, img) };
+		}
+		return best;
+	}
 
 	// The covers. The front is the market panorama's right half, the crop the
 	// chapter's words page shows, so its pinned words land where the book pins
@@ -123,6 +153,43 @@
 	// result lands on <html data-book-fit> for tool/gen-book2.mjs to wait for
 	// and report: which pages shrank, and any that still overflow at MIN.
 	const STEPS = [0.96, 0.92, 0.88, 0.84, 0.8, 0.77, 0.75];
+	/** A "Schreib mit!" block worth printing: its label, its prompt and three ruled lines (mm). */
+	const MIN_FILL = 33;
+	/** Room for two ruled lines with nothing above them (mm). */
+	const BARE_FILL = 18;
+
+	/**
+	 * The other half of fitting: a page with room to spare grows into it
+	 * (guided books). The longer texts at the back are short at A1 and stood
+	 * in the top half of their page; the key was set at 7 pt on pages a third
+	 * empty. Each takes the largest step that still fits.
+	 */
+	function growPage(page: HTMLElement): string | null {
+		const MM = page.getBoundingClientRect().width / 210;
+		const foot = page.querySelector<HTMLElement>(':scope > .foot');
+		if (!foot) return null;
+		if (page.classList.contains('key')) {
+			const cols = page.querySelector<HTMLElement>('.keycols');
+			if (!cols) return null;
+			for (const pt of [8.4, 8, 7.6, 7.3]) {
+				cols.style.fontSize = `${pt}pt`;
+				// A column too many shows as sideways overflow (the box is cut, not scrolled).
+				if (cols.scrollWidth <= cols.clientWidth + 1 && cols.getBoundingClientRect().bottom <= foot.getBoundingClientRect().top - 2 * MM) return `key ${pt} pt`;
+			}
+			cols.style.fontSize = '';
+			return null;
+		}
+		if (!page.classList.contains('extra')) return null;
+		const body = [...page.children].filter((el): el is HTMLElement => el instanceof HTMLElement && el !== foot && !el.classList.contains('fill') && getComputedStyle(el).position !== 'absolute');
+		const fill = page.querySelector<HTMLElement>(':scope > .fill');
+		const fits = () => Math.max(...body.map((el) => el.getBoundingClientRect().bottom)) <= foot.getBoundingClientRect().top - (fill ? MIN_FILL : 3) * MM;
+		for (const step of ['roomy-3', 'roomy-2', 'roomy-1']) {
+			page.classList.add(step);
+			if (fits()) return step;
+			page.classList.remove(step);
+		}
+		return null;
+	}
 	/** The opener's word panel (126 mm by design) may grow to this over the photo. */
 	const PLATE_MAX = 165;
 	let root = $state<HTMLElement>();
@@ -170,7 +237,55 @@
 			return b;
 		};
 		let over = bottom() - limit();
-		if (over <= 0.5) return null;
+		// A guided book keeps its type at full size where it can: the ruled
+		// "Schreib mit!" lines at the foot give way first. They come back below
+		// only if at least three lines of room are left, since two lines under
+		// a prompt asking for three sentences helped nobody, and 38 pages had
+		// shrunk their type to keep exactly that.
+		const fills = guided && !plate ? [...page.querySelectorAll<HTMLElement>(':scope > .fill')] : [];
+		let dropped = false;
+		const settle = () => {
+			if (!dropped) return;
+			const room = (limit() - bottom()) / MM;
+			// Room for three lines: the whole block. Room for two: the lines alone,
+			// as margin for notes, without a prompt they could not hold.
+			if (room >= MIN_FILL) for (const f of fills) f.style.display = '';
+			else if (room >= BARE_FILL) for (const f of fills) { f.style.display = ''; f.classList.add('bare'); }
+			else page.classList.add('no-fill');
+		};
+		if (over > 0.5 && fills.length) {
+			for (const f of fills) f.style.display = 'none';
+			dropped = true;
+			over = bottom() - limit();
+			if (over <= 0.5) {
+				settle();
+				return null;
+			}
+		}
+		if (over <= 0.5) {
+			// It fits as drawn; a filler squeezed under three lines still goes.
+			if (fills.some((f) => f.getBoundingClientRect().height / MM < MIN_FILL)) {
+				for (const f of fills) f.style.display = 'none';
+				dropped = true;
+				settle();
+			}
+			return null;
+		}
+		// Next the grammar page's photo, which decorates and does not teach:
+		// first lower, then gone, before any type shrinks.
+		const band = guided ? page.querySelector<HTMLElement>('.flow.with-photo > .photo.float') : null;
+		if (band) {
+			band.classList.add('slim');
+			over = bottom() - limit();
+			if (over > 0.5) {
+				band.style.display = 'none';
+				over = bottom() - limit();
+			}
+			if (over <= 0.5) {
+				settle();
+				return null;
+			}
+		}
 		let zoom = 1;
 		if (plate) {
 			// An opener first gives the words more paper and the photo less, up to
@@ -181,11 +296,17 @@
 			if (over <= 0.5) return { zoom, over: 0, plate: Math.round(grown) };
 		}
 		for (const z of STEPS) {
-			for (const u of units) u.style.zoom = String(z);
+			// --z: what a full-bleed band divides its negative margins by, so it
+			// still reaches the paper's edges once its page is zoomed.
+			for (const u of units) {
+				u.style.zoom = String(z);
+				u.style.setProperty('--z', String(z));
+			}
 			zoom = z;
 			over = bottom() - limit();
 			if (over <= 0.5) break;
 		}
+		settle();
 		const tall = page.style.getPropertyValue('--plate');
 		return { zoom, over: Math.max(0, Math.round(over / MM)), plate: tall ? Math.round(parseFloat(tall)) : undefined };
 	}
@@ -255,6 +376,7 @@
 			el.style.transform = 'none';
 			const report: string[] = [];
 			el.querySelectorAll<HTMLElement>('section.page').forEach((page, i) => {
+				if (guided) growPage(page);
 				const r = fitPage(page);
 				if (r) report.push(`page ${i + 1}: ${r.plate ? `word panel ${r.plate} mm, ` : ''}${Math.round(r.zoom * 100)}%${r.over ? `, still ${r.over} mm over` : ''}`);
 			});
@@ -366,6 +488,12 @@
 	</div>
 {/snippet}
 
+<!-- Which of the chapter's five days a page belongs to (guided books): a
+     reader alone needs to know where today ends. -->
+{#snippet day(n: number)}
+	{#if guided}<span class="day">{t('Tag {n} · day {n} of 5', { n })}</span>{/if}
+{/snippet}
+
 {#snippet foot(page: number, c: Chapter)}
 	<footer class="foot">
 		<span class="tnum">{page}</span>
@@ -413,7 +541,7 @@
 {#snippet frontCover()}
 	{@const c = coverChapter}
 	<div class="fc" data-accent={c.accent}>
-		<img class="fc-photo" src="{photoBase}/{c.opener.photo}.jpg" alt="" />
+		<img class="fc-photo" src="{bigBase}/{c.opener.photo}.jpg" alt="" />
 		<div class="fc-shade"></div>
 		<header class="fc-brand">
 			<img src="/icons/Icon-192.png" alt="" />
@@ -485,7 +613,7 @@
 	style:width={framed ? `${natural.w * scale}px` : null}
 	style:height={framed ? `${natural.h * scale}px` : null}
 >
-<div class="book2" class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} bind:this={root}>
+<div class="book2" class:guided class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} bind:this={root}>
 {#if cover}
 	{@const front = coverChapter}
 	<section class="sheet" style:--spine="{spineMm}mm" data-accent={front.accent}>
@@ -545,14 +673,15 @@
 		<div class="how-cols">
 			<div>
 				<p>{t('Every chapter is one place:')} {book.cover?.places ?? t('a market in Munich, a Späti at midnight, a flat in Berlin, the Bürgeramt')}. {t('The place gives you the words, the words carry the story, and the story carries the grammar. You never learn a rule before you have met it in a sentence.')}</p>
-				<p>{t('The chapters all have the same ten pages, so you always know where you are:')}</p>
+				<p>{guided ? t('The chapters all have the same twelve pages, so you always know where you are:') : t('The chapters all have the same ten pages, so you always know where you are:')}</p>
 				<ol class="pages">
 					<li><b>{t('The photo.')}</b> {t('A real place, with the words pinned on the things.')}</li>
 					<li><b>{t('Words first.')}</b> {t('The rest of the chapter\'s words, with pictures. Cover the English, test yourself.')}</li>
-					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level)} Try it in German: there is no translation here.{:else} {t('The English is underneath, small.')}{/if}</li>
+					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level)} Try it in German: there is no translation here.{:else}{' '}{t('The English is underneath, small.')}{/if}</li>
 					<li><b>{t('Grammar, twice.')}</b> {t('Two pages, two rules, a Mini-Check at the foot of each.')}</li>
 					<li><b>{t('Reading the real thing.')}</b> {t('A photographed sign, menu, form or board, as Germany prints it.')}</li>
 					<li><b>{t('Practice, two pages.')}</b> {t('Write in the book. The answers are at the back, not on the page.')}</li>
+					{#if guided}<li><b>{t('More words, and a text of your own.')}</b> {t('The words no photo shows, a look back at earlier chapters, and five lines you write after a model.')}</li>{/if}
 					<li><b>{t('Listen, speak, I can.')}</b> {t('The QR codes, and the four things you can now do.')}</li>
 					<li><b>{t('The picture dictionary.')}</b> {t('Every pictured word of the chapter on one page.')}</li>
 				</ol>
@@ -561,7 +690,13 @@
 				{@render appPitch(false)}
 				<p><b>{t('Work with a pencil.')}</b> {t('Say every German word out loud as you write it. The ruled lines at the foot of a page are yours: the sentences you want to keep, the mistakes you made twice.')}</p>
 				<p><b>{t('The codes.')}</b> {t('Every page you write on has a small code at the top. Scan it and choose Book or App. Book shows the page on the web: it checks your answers against the key, turns the words into flashcards and reads the text aloud. App shows the same page as short quizzes. Your choice is remembered, and you can switch at any time. The bigger codes at the end of a chapter play its audio or start the tutor, each with an address to type into a browser. In the PDF, every code is a link.')}</p>
-				<p><b>Wusstest du?</b> {t('The box at the foot of a page is a fact about Germany, not grammar. Skip it or read it; it is there because the place deserved it.')}</p>
+				{#if guided}
+					<p><b>{t('Five days per chapter.')}</b> {t('Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.')}</p>
+					<p><b>{t('Your score.')}</b> {t('At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.')}</p>
+					<p><b>{t('Plurals.')}</b> {t('Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.')}</p>
+				{:else}
+					<p><b>Wusstest du?</b> {t('The box at the foot of a page is a fact about Germany, not grammar. Skip it or read it; it is there because the place deserved it.')}</p>
+				{/if}
 				<p><b>Three colours.</b> {t('Blue words are')} <b class="art der">der</b>{t(', red words')} <b class="art die">die</b>{t(', green words')} <b class="art das">das</b>{t(', in every list and table. Buy three pencils.')}</p>
 				<p class="name">{t('This book belongs to')} <span></span></p>
 			</div>
@@ -577,11 +712,22 @@
 			<p class="eyebrow">{book.level}</p>
 			<h2>{hidesEnglish(book.level) ? 'Inhalt' : t('Contents')}</h2>
 		</header>
-		<ol class="toc">
+		{#if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * SITTINGS.length, weeks: Math.ceil((book.chapters.length * SITTINGS.length) / 6) })}</p>{/if}
+		<ol class="toc" class:guided>
+			{#if guided}
+				<!-- The five days, named once: each line below is then a row of boxes to tick. -->
+				<li class="toc-head" aria-hidden="true">
+					<span></span>
+					<span>{t('Chapter')}</span>
+					<span class="days">{#each SITTINGS as s (s.n)}<span><b>{t('Day {n}', { n: s.n })}</b><small>{t(DAY_EN[s.n])}</small></span>{/each}</span>
+					<span class="pg">{t('Page')}</span>
+				</li>
+			{/if}
 			{#each book.chapters as c, i (c.id)}
 				<li data-accent={c.accent}>
 					<span class="no">{c.n}</span>
 					<span class="t"><b lang="de">{c.title}</b> <small>{c.subtitle}</small><i lang="de">{c.world}</i></span>
+					{#if guided}<span class="days" aria-hidden="true">{#each SITTINGS as s (s.n)}<span><i></i></span>{/each}</span>{/if}
 					<span class="pg tnum">{firstPage(i)}</span>
 				</li>
 			{/each}
@@ -602,7 +748,7 @@
 		{@const pinned = new Set((c.opener.labels ?? []).map((l) => bare(l.de)))}
 		{@const strip = c.words.groups.flatMap((g) => g.items).filter((w) => !pinned.has(bare(w.de)))}
 		<section class="page {side(p)} opener" data-accent={c.accent}>
-			<img class="bleed pano left" src="{photoBase}/{c.opener.photo}.jpg" alt="" />
+			<img class="bleed pano left" src="{bigBase}/{c.opener.photo}.jpg" alt="" />
 			<div class="plate">
 				<span class="num">{c.n}</span>
 				<div class="plate-cols">
@@ -610,11 +756,18 @@
 						<h2 lang="de">{c.title}</h2>
 						<p class="world" lang="de">{c.world}</p>
 						<p class="cap" lang="de">{c.opener.caption}</p>
+						{#if c.opener.en}<p class="cap-en">{c.opener.en.caption}</p>{/if}
 					</div>
 					<ol class="qs" lang="de">
-						{#each c.opener.questions as q (q)}<li>{q}</li>{/each}
+						{#each c.opener.questions as q, qi (q)}<li>{q}{#if c.opener.en?.questions[qi]}<small lang="en">{c.opener.en.questions[qi]}</small>{/if}</li>{/each}
 					</ol>
 				</div>
+				{#if guided}
+					<p class="path">
+						<b>{t('Five days, about 20 minutes each')}</b>
+						{#each SITTINGS as s (s.n)}<span><i></i><em>{s.n}</em> <span lang="de">{s.de}</span> <small>· {t(DAY_EN[s.n])}</small></span>{/each}
+					</p>
+				{/if}
 				<p class="strip-title">{c.words.more ?? (c.german ? 'Auch hier' : t('Auch hier · also here'))}</p>
 				<!-- Pictured words as tiles; the rest (verbs, adjectives, abstract
 				     nouns) as a tidy list under them, so the tiles have no holes. -->
@@ -623,7 +776,7 @@
 						{@const a = article(w.de)}
 						<li>
 							<img src="/img/{w.image}.webp" alt="" />
-							<span class="de" lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+							<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 							{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 							<span class="en">{w.en}</span>
 						</li>
@@ -634,7 +787,7 @@
 						{#each strip.filter((w) => !w.image) as w (w.de)}
 							{@const a = article(w.de)}
 							<li>
-								<span class="de" lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
+								<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
 								<span class="en">{w.en}</span>
 							</li>
 						{/each}
@@ -645,8 +798,8 @@
 
 		<!-- 2 · Words first: the right half of the panorama, the words pinned onto it -->
 		<section class="page {side(p + 1)} words" data-accent={c.accent} data-at="{c.id}/woerter">
-			<img class="bleed pano right" src="{photoBase}/{c.opener.photo}.jpg" alt="" />
-			<p class="eyebrow onphoto">{c.german ? 'Wörter zuerst' : t('Wörter zuerst · words first')}</p>
+			<img class="bleed pano right" src="{bigBase}/{c.opener.photo}.jpg" alt="" />
+			<p class="eyebrow onphoto">{c.german ? 'Wörter zuerst' : t('Wörter zuerst · words first')}{@render day(1)}</p>
 			{@render pageCode(c, 'woerter', 'Wortkarten')}
 			{#each c.opener.labels ?? [] as l (l.de)}
 				{@const a = article(l.de)}
@@ -665,7 +818,7 @@
 		<section class="page {side(p + 2)} reading" class:coded={pages[c.id]?.lesen} data-accent={c.accent} data-at="{c.id}/lesen">
 			{@render pageCode(c, 'lesen', 'Hören, prüfen')}
 			<header class="head small">
-				<p class="eyebrow">{c.german ? 'Lesen' : t('Lesen · reading')}</p>
+				<p class="eyebrow">{c.german ? 'Lesen' : t('Lesen · reading')}{@render day(1)}</p>
 				<h2 lang="de">{c.reading.title}</h2>
 			</header>
 			<p class="intro">{c.reading.intro}</p>
@@ -696,7 +849,7 @@
 			<section class="page {side(p + 3 + gi)} grammar" class:coded={pages[c.id]?.[`grammatik-${gi + 1}`]} data-accent={c.accent} data-at="{c.id}/grammatik-{gi + 1}">
 				{#if g.check}{@render pageCode(c, `grammatik-${gi + 1}`, 'Prüfen')}{/if}
 				<header class="head small">
-					<p class="eyebrow"><span lang="de">Grammatik</span> · {gi + 1} {c.german ? 'von' : t('of')} {c.grammar.length}</p>
+					<p class="eyebrow"><span lang="de">Grammatik</span> · {gi + 1} {c.german ? 'von' : t('of')} {c.grammar.length}{@render day(2 + gi)}</p>
 					<h2 lang="de">{g.heading}</h2>
 					{#if g.subheading}<p class="sub">{g.subheading}</p>{/if}
 				</header>
@@ -715,7 +868,7 @@
 		<section class="page {side(p + 5)} document" class:coded={pages[c.id]?.alltag} data-accent={c.accent} data-at="{c.id}/alltag">
 			{@render pageCode(c, 'alltag', 'Prüfen')}
 			<header class="head small">
-				<p class="eyebrow">{c.german ? 'Lesen im Alltag' : t('Lesen im Alltag · reading the real thing')}</p>
+				<p class="eyebrow">{c.german ? 'Lesen im Alltag' : t('Lesen im Alltag · reading the real thing')}{@render day(3)}</p>
 				<h2 lang="de">{c.document.caption}</h2>
 			</header>
 			{@render photo(c.document.photo, '', c.document.tall ? 'wide tall' : 'wide')}
@@ -733,7 +886,7 @@
 			<section class="page {side(p + 6 + pi)} practise" class:coded={pages[c.id]?.[`uebungen-${pi + 1}`]} data-accent={c.accent} data-at="{c.id}/uebungen-{pi + 1}">
 				{@render pageCode(c, `uebungen-${pi + 1}`, 'Prüfen')}
 				<header class="head small">
-					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von 2` : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}</p>
+					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von 2` : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
 					<h2 lang="de">{c.title}</h2>
 				</header>
 				<div class="flow">
@@ -745,10 +898,84 @@
 			</section>
 		{/each}
 
-		<!-- 9 · Listen, speak, I can -->
-		<section class="page {side(p + 8)} end" data-accent={c.accent}>
+		<!-- 9–10 · The extra spread (guided books): the words without a picture
+		     and the chapter's sentences; then a look back, a text after a
+		     model, and the chapter's score. Exercises 1–3 across both pages. -->
+		{#if c.more}
+			{@const m = c.more}
+			{@const lines = scoreLines(c)}
+			{@const max = lines.reduce((n, l) => n + l.max, 0)}
+			<section class="page {side(p + 8)} more" class:coded={pages[c.id]?.mehr} data-accent={c.accent} data-at="{c.id}/mehr">
+				{@render pageCode(c, 'mehr', 'Prüfen')}
+				<header class="head small">
+					<p class="eyebrow">{t('Mehr Wörter · more words')}{@render day(5)}</p>
+					<h2 lang="de">Wörter in Aktion</h2>
+				</header>
+				<p class="intro">{t('The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.')}</p>
+				<div class="plain-groups">
+					{#each m.words as g (g.title)}
+						<section>
+							<h3>{g.title}</h3>
+							<ul class="plain">
+								{#each g.items as w (w.de)}
+									<li>
+										<span class="de" lang="de">{w.de}</span> <span class="en">{w.en}</span>
+										{#if w.eg}<span class="eg" lang="de">{@html rich(w.eg)}</span>{/if}
+									</li>
+								{/each}
+							</ul>
+						</section>
+					{/each}
+				</div>
+				{#if c.words.verbs?.length}
+					<p class="strip-title">{t('Sätze zum Mitnehmen · sentences to take away')}</p>
+					<ul class="verbs">
+						{#each c.words.verbs as v (v.de)}<li><b lang="de">{v.de}</b><span class="en">{v.en}</span></li>{/each}
+					</ul>
+				{/if}
+				<div class="flow"><ExerciseBlock ex={m.use} n={1} german={c.german} /></div>
+				{@render challenge(c, 'mehr')}
+				{@render filler(t('Write three sentences of your own with words from this page.'), c.german)}
+				{@render foot(p + 8, c)}
+			</section>
+
+			<section class="page {side(p + 9)} more" data-accent={c.accent} data-at="{c.id}/mehr-2">
+				<header class="head small">
+					<p class="eyebrow">{t('Wiederholen · look back and write')}{@render day(5)}</p>
+					<h2 lang="de">{c.title}</h2>
+				</header>
+				<div class="flow"><ExerciseBlock ex={m.recall} n={2} german={c.german} /></div>
+				<div class="write-task">
+					<p class="strip-title">{t('Schreiben · write')}</p>
+					<p class="intro">{@html rich(m.write.intro)}</p>
+					<blockquote class="model" lang="de">
+						<span class="by">{m.write.model.by}</span>
+						<p>{@html rich(m.write.model.de)}</p>
+						{#if m.write.model.en && !hidesEnglish(book.level)}<p class="model-en">{m.write.model.en}</p>{/if}
+					</blockquote>
+					<ExerciseBlock ex={m.write.task} n={3} german={c.german} />
+					<ul class="checklist">
+						<li class="lead">{t('Read your text aloud, then check:')}</li>
+						{#each m.write.checklist as line (line)}<li><span class="box"></span><span>{@html rich(line)}</span></li>{/each}
+					</ul>
+				</div>
+				{@render filler(t('Now cover the model and your own text, and write it once more from memory. Then add one sentence.'), c.german)}
+				<div class="score">
+					<p class="eyebrow">{t('Kapitel-Check · your score')}</p>
+					<p class="score-row">
+						{#each lines as l (l.label)}<span><b lang="de">{l.label}</b><i></i>/ {l.max}</span>{/each}
+						<span class="sum"><b>{t('Total')}</b><i></i>/ {max}</span>
+					</p>
+					<p class="rule">{t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage, pass: Math.ceil(max * 0.75) })}</p>
+				</div>
+				{@render foot(p + 9, c)}
+			</section>
+		{/if}
+
+		<!-- Listen, speak, I can -->
+		<section class="page {side(p + PAGES - 2)} end" data-accent={c.accent}>
 			<header class="head small">
-				<p class="eyebrow">Hören, sprechen, können</p>
+				<p class="eyebrow">Hören, sprechen, können{@render day(5)}</p>
 				<h2 lang="de">{c.title}</h2>
 			</header>
 			<div class="codes">
@@ -785,28 +1012,28 @@
 			{@render newsCard(i, newsQr[c.id] ?? '')}
 			<p class="eyebrow notes-title">{c.german ? 'Meine Notizen' : t('Meine Notizen · my notes')}</p>
 			<div class="fill"><div class="fill-lines"></div></div>
-			{@render foot(p + 8, c)}
+			{@render foot(p + PAGES - 2, c)}
 		</section>
 
-		<!-- 10 · The chapter's picture dictionary -->
-		<section class="page {side(p + 9)} dict" data-accent={c.accent}>
+		<!-- The chapter's picture dictionary -->
+		<section class="page {side(p + PAGES - 1)} dict" data-accent={c.accent}>
 			<header class="head small">
-				<p class="eyebrow">{c.german ? 'Bildwörterbuch' : t('Bildwörterbuch · picture dictionary')}</p>
+				<p class="eyebrow">{c.german ? 'Bildwörterbuch' : t('Bildwörterbuch · picture dictionary')}{@render day(5)}</p>
 				<h2 lang="de">{c.title}</h2>
 			</header>
 			<p class="intro">{c.german ? 'Alle Wörter mit Bild aus diesem Kapitel auf einer Seite. Deck die Wörter zu und sag sie zu den Bildern. Deck die Bilder zu und zeichne sie zu den Wörtern.' : t('Every pictured word of this chapter on one page. Cover the words, say them from the pictures; cover the pictures, draw them from the words.')}</p>
-			<ul class="grid big">
+			<ul class="grid big" style:--cols={guided ? dictTiles(Math.min(35, picturedWords(c).length)).cols : null} style:--tile={guided ? `${dictTiles(Math.min(35, picturedWords(c).length)).img}mm` : null}>
 				{#each picturedWords(c).slice(0, 35) as w (w.de)}
 					{@const a = article(w.de)}
 					<li>
 						<img src="/img/{w.image}.webp" alt="" />
-						<span class="de" lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+						<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 						{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 						<span class="en">{w.en}</span>
 					</li>
 				{/each}
 			</ul>
-			{@render foot(p + 9, c)}
+			{@render foot(p + PAGES - 1, c)}
 		</section>
 	{/each}
 
@@ -884,6 +1111,7 @@
 									<span class="n">{x.exercise}</span> <em>{x.title}</em> ·
 									{#each x.answers as a, j (j)}{#if j}<span class="sep">&ensp;·&ensp;</span>{/if}<span lang="de">{#if a.q}<span class="q">{a.q}</span>&nbsp;{/if}<strong>{a.a}</strong></span>{/each}
 									{#if x.note}<i> {x.note}</i>{/if}
+									{#if x.model}<i> {t('For example:')}</i> <span class="model-key" lang="de">{x.model}</span>{/if}
 								</p>
 							{/each}
 						{/each}
@@ -1239,7 +1467,10 @@
 	}
 	/* One long word must break inside its column, not run off the page. */
 	.grid li { min-width: 0; }
-	.grid .de { overflow-wrap: anywhere; hyphens: auto; }
+	.grid .de { overflow-wrap: normal; hyphens: auto; }
+	/* A compound too long for its tile (Schraubenzieher) is set a size down rather than cut. */
+	.grid .de.long { font-size: 7.3pt; letter-spacing: -0.01em; }
+	.grid.big .de.long { font-size: 8.4pt; }
 	.grid li { display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 8.5pt; line-height: 1.2; }
 	.grid img { width: 12mm; height: 12mm; object-fit: contain; margin-bottom: 0.8mm; background: #fff; border-radius: 2mm; }
 	.grid .de { font-weight: 700; color: var(--ink); }
@@ -1262,6 +1493,49 @@
 	.art.der { color: var(--der); }
 	.art.die { color: var(--die); }
 	.art.das { color: var(--das); }
+	/* Guided books: the day a page belongs to, the opener's plan, the contents' boxes. */
+	.day { display: inline-block; margin-inline-start: 2.5mm; padding: 0.2mm 1.8mm; border: 0.25mm solid currentColor; border-radius: 3mm; font-size: 6.5pt; letter-spacing: 0.06em; white-space: nowrap; vertical-align: 0.2mm; opacity: 0.85; }
+	.path { display: flex; flex-wrap: wrap; align-items: center; gap: 1mm 4mm; margin: 0 0 2.5mm; font-size: 8pt; color: var(--muted); }
+	.path b { flex-basis: 100%; color: var(--navy); font-size: 8pt; }
+	.path > span { display: inline-flex; align-items: center; gap: 1.2mm; white-space: nowrap; }
+	.path i, .toc .days i { display: inline-block; width: 3.4mm; height: 3.4mm; border: 0.3mm solid var(--navy); border-radius: 0.7mm; background: #fff; }
+	.path em { font-style: normal; font-weight: 800; color: var(--accent-ink); }
+	.path small { font-size: 7pt; }
+	.cap-en { margin: 0.6mm 0 0; font-size: 7.5pt; color: var(--muted); }
+	.qs small { display: block; font-size: 7.5pt; color: var(--muted); }
+	.toc-plan { margin: 0 0 2mm; font-size: 9.5pt; color: var(--muted); max-width: 150mm; }
+	.toc.guided li { grid-template-columns: 12mm 1fr auto 12mm; }
+	.toc.guided .pg { grid-column: 4; }
+	.toc .days { display: grid; grid-template-columns: repeat(5, 15.5mm); align-self: center; text-align: center; }
+	.toc .days i { width: 4.8mm; height: 4.8mm; vertical-align: middle; }
+	.toc .toc-head { align-items: end; padding-bottom: 1mm; border-bottom: 0.5mm solid var(--navy); font-size: 6.8pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--navy); }
+	.toc .toc-head .days b { display: block; }
+	.toc .toc-head .days small { display: block; font-size: 6.5pt; font-weight: 500; letter-spacing: 0; text-transform: none; line-height: 1.15; color: var(--muted); }
+	/* The extra spread. */
+	.plain-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-bottom: 3mm; }
+	.plain-groups h3 { margin: 0 0 1.2mm; padding-bottom: 0.8mm; border-bottom: 0.3mm solid var(--accent); font-size: 7.5pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
+	.plain { list-style: none; margin: 0; padding: 0; font-size: 9pt; line-height: 1.25; }
+	.plain li { margin-bottom: 1.5mm; break-inside: avoid; }
+	.plain .de { font-weight: 700; color: var(--ink); }
+	.plain .en { font-size: 8pt; color: var(--muted); }
+	.plain .eg { display: block; font-family: var(--serif); font-size: 8.8pt; color: var(--navy); }
+	.more .verbs { margin-bottom: 3.5mm; }
+	.write-task { margin-top: 3mm; }
+	.write-task .intro { margin-bottom: 2mm; font-size: 9.5pt; }
+	.model { margin: 0 0 2.5mm; padding: 2.5mm 4mm; background: var(--accent-tint); border-inline-start: 0.8mm solid var(--accent); border-radius: 0 2mm 2mm 0; }
+	.model .by { display: block; font-size: 7pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
+	.model p { margin: 0.6mm 0 0; font-family: var(--serif); font-size: 10.5pt; line-height: 1.4; color: var(--navy); white-space: pre-line; }
+	.checklist { list-style: none; display: flex; flex-wrap: wrap; gap: 1mm 5mm; margin: 2mm 0 0; padding: 0; font-size: 8.5pt; color: var(--muted); }
+	.checklist li { display: inline-flex; align-items: center; gap: 1.5mm; }
+	.checklist .lead { flex-basis: 100%; font-weight: 700; color: var(--navy); }
+	.checklist .box { display: inline-block; flex: none; width: 3.2mm; height: 3.2mm; border: 0.3mm solid var(--navy); border-radius: 0.7mm; background: #fff; }
+	.score { margin-top: 3mm; padding: 3mm 4mm; border: 0.4mm solid var(--navy); border-radius: 2mm; }
+	.score-row { display: flex; flex-wrap: wrap; gap: 1.5mm 6mm; margin: 1.5mm 0; font-size: 9pt; }
+	.score-row span { display: inline-flex; align-items: baseline; gap: 1.5mm; white-space: nowrap; }
+	.score-row i { display: inline-block; width: 9mm; border-bottom: 0.3mm solid var(--navy); }
+	.score-row .sum { font-weight: 800; color: var(--accent-ink); }
+	.score .rule { margin: 0; font-size: 8.5pt; color: var(--muted); }
+	.model-key { color: var(--ink); }
 	.verbs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5mm 4mm; font-size: 8.5pt; }
 	.verbs li { display: flex; flex-direction: column; border-inline-start: 0.4mm solid var(--accent); padding-inline-start: 2mm; }
 	.verbs .en { color: var(--muted); font-size: 7.5pt; }
@@ -1332,6 +1606,33 @@
 	/* A portrait document (a menu, a timetable): the whole sheet, not a crop. */
 	.photo.wide.tall img { aspect-ratio: auto; object-fit: contain; width: auto; height: auto; max-width: 100%; max-height: 128mm; margin: 0 auto; }
 	.photo.float { float: inline-end; width: 66mm; margin-block: 0 3mm; margin-inline: 4mm 0; }
+	/* Guided books: the grammar page's photo is a low band across the page.
+	   Floated beside a table it left a blank block the width of the table,
+	   and a portrait photo pushed the whole page down to 77% type. */
+	.guided .photo.float { float: none; width: auto; margin: 0 0 3mm; display: grid; grid-template-columns: 1fr; }
+	.guided .photo.float img { aspect-ratio: 5 / 1; object-fit: cover; object-position: center 45%; }
+	.guided .photo.float figcaption { margin-top: 0.6mm; }
+	.guided .photo.float.slim img { aspect-ratio: 9 / 1; }
+	/* With the writing lines gone, the fact box keeps its place at the foot. */
+	/* A fact box never sits on the last answer line. */
+	.guided .page > .fact { margin-top: 2.5mm; }
+	.guided .page.no-fill > .fact { margin-top: auto; }
+	.model .model-en { margin-top: 1.2mm; font-family: var(--sans); font-size: 7.6pt; line-height: 1.3; color: var(--muted); white-space: normal; }
+	.guided .fill.bare > :not(.fill-lines) { display: none; }
+	/* "Meine Notizen" without its lines is a label for nothing. */
+	.guided .page.no-fill > .notes-title { display: none; }
+	.guided .fill.bare .fill-lines { min-height: 14mm; }
+	/* A short text at the back grows into its page, a step at a time (growPage). */
+	.guided .extra.roomy-1 .extra-text { font-size: 10.6pt; }
+	.guided .extra.roomy-1 .mcq { font-size: 9.8pt; }
+	.guided .extra.roomy-2 .extra-text { font-size: 11.6pt; line-height: 1.42; }
+	.guided .extra.roomy-2 .mcq { font-size: 10.6pt; line-height: 1.4; }
+	.guided .extra.roomy-2 .photo.band img { aspect-ratio: 5 / 2; }
+	.guided .extra.roomy-3 .extra-text { font-size: 12.6pt; line-height: 1.46; }
+	.guided .extra.roomy-3 .extra-text p { margin-bottom: 3.2mm; }
+	.guided .extra.roomy-3 .mcq { font-size: 11.4pt; line-height: 1.45; }
+	.guided .extra.roomy-3 .photo.band img { aspect-ratio: 2 / 1; }
+	.guided .toc li { padding: 1.15mm 0; }
 	.flow.with-photo { display: block; }
 	.flow.with-photo > :global(*) { margin-bottom: 3mm; }
 
@@ -1378,10 +1679,12 @@
 	.lines.short { gap: 7.5mm; margin-top: 2mm; }
 	.notes-title { margin-top: 6mm; }
 	.check { margin-top: 2mm; padding-top: 2mm; border-top: 0.3mm solid var(--accent); }
-	.grid.big { grid-template-columns: repeat(5, 1fr); gap: 3mm 3mm; margin-top: 3mm; }
-	.grid.big img { width: 24mm; height: 24mm; }
+	.grid.big { grid-template-columns: repeat(var(--cols, 5), 1fr); gap: 3mm 3mm; margin-top: 3mm; }
+	.grid.big img { width: var(--tile, 24mm); height: var(--tile, 24mm); }
 	.grid.big li { font-size: 9.5pt; }
 	.grid.big .en { font-size: 8pt; }
+	/* A long word in a dictionary tile breaks at a syllable, not anywhere ("Telefonnumme r"). */
+	.grid.big .de { overflow-wrap: normal; hyphens: auto; }
 	.lines span { display: block; border-bottom: 0.25mm solid var(--rule); }
 
 	/* -- key ------------------------------------------------------------------- */
@@ -1621,14 +1924,17 @@
 		grid-template-columns: 1fr auto var(--disc);
 		gap: 6mm 11mm;
 		align-items: center;
-		margin: 17mm -18mm 3mm -22mm;
-		padding: 4.5mm 18mm 4.5mm 22mm;
+		/* Edge to edge: the page's side margins, undone. On a page the fit pass
+		   has zoomed, a plain -18mm came out as 16.5 and left a sliver of paper
+		   at both ends of the band. */
+		margin: 17mm calc(-18mm / var(--z, 1)) 3mm calc(-22mm / var(--z, 1));
+		padding: 4.5mm calc(18mm / var(--z, 1)) 4.5mm calc(22mm / var(--z, 1));
 		/* The chapter's own colour (the cover's band sets the cover's). */
 		background: var(--news, var(--accent));
 		color: #fff;
 		text-decoration: none;
 	}
-	.page.left .news-card { margin: 17mm -22mm 3mm -18mm; padding: 4.5mm 22mm 4.5mm 18mm; }
+	.page.left .news-card { margin: 17mm calc(-22mm / var(--z, 1)) 3mm calc(-18mm / var(--z, 1)); padding: 4.5mm calc(22mm / var(--z, 1)) 4.5mm calc(18mm / var(--z, 1)); }
 	.news-art { position: relative; width: var(--disc); height: var(--disc); margin: -7mm 0; }
 	.news-art .disc {
 		position: absolute;

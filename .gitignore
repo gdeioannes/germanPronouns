@@ -53,6 +53,8 @@ static/img/photo/quest_*.jpg
 static/books/v2/*_print.pdf
 # Print originals before tool/upscale-print.mjs enlarged them.
 static/img/photo/orig/
+# 2800 px openers for the download PDFs, made by tool/gen-book2.mjs from the originals.
+static/img/photo/wide/
 # KDP upload folder (tool/kdp-package.mjs): large PDFs, rebuilt from the content.
 /kdp/
 

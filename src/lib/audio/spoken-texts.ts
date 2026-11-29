@@ -170,6 +170,12 @@ export async function spokenTexts(): Promise<SpokenText[]> {
 				// or an arrowed pair is recorded as it is actually said.
 				for (const g of c.words.groups) for (const w of g.items) add(forSpeech(w.de), WORDS_LOCALE, 'book word', level);
 				for (const v of c.words.verbs ?? []) add(forSpeech(v.de), WORDS_LOCALE, 'book word', level);
+				// The extra spread (second edition): its plain words as flashcards.
+				for (const g of c.more?.words ?? [])
+					for (const w of g.items) {
+						add(forSpeech(w.de), WORDS_LOCALE, 'book word', level);
+						if (w.eg) add(plain(w.eg), WORDS_LOCALE, 'book reading', level);
+					}
 			}
 		}
 	}

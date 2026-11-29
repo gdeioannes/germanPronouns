@@ -1,5 +1,5 @@
 {
-	"_comment": "Book v2 (docs/book_v2_plan.md): twelve situation-led chapters, ten pages each.",
+	"_comment": "Book v2, second edition (docs/a1_1_second_edition.md): situation-led chapters of twelve pages. Every chapter has the extra spread (more): words without a picture, a look back, a text after a model, the chapter score.",
 	"title": "Deutsch A1.2",
 	"subtitle": "Im Alltag",
 	"names": [
@@ -93,6 +93,18 @@
 						"for": "Übung 9 · Bilder-Check",
 						"note": "Find the shop things in the supermarket picture."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_akkusativ",
+						"for": "Weißt du noch?",
+						"note": "The rule of this chapter once more, as a short quiz."
+					}
 				]
 			},
 			"words": {
@@ -110,7 +122,7 @@
 							},
 							{
 								"de": "der Einkaufswagen",
-								"pl": "–",
+								"pl": "die Einkaufswagen",
 								"en": "shopping cart"
 							},
 							{
@@ -139,7 +151,7 @@
 							},
 							{
 								"de": "der Jutebeutel",
-								"pl": "–",
+								"pl": "die Jutebeutel",
 								"en": "cloth bag",
 								"image": "jutebeutel"
 							},
@@ -156,7 +168,7 @@
 							},
 							{
 								"de": "der Verkäufer",
-								"pl": "–",
+								"pl": "die Verkäufer",
 								"en": "shop assistant",
 								"image": "verkaeufer"
 							},
@@ -256,18 +268,18 @@
 						"items": [
 							{
 								"de": "ein Kilo",
-								"pl": "–",
+								"pl": "",
 								"en": "a kilo"
 							},
 							{
 								"de": "ein Pfund",
-								"pl": "–",
+								"pl": "",
 								"en": "500 grams",
 								"image": "pfund"
 							},
 							{
 								"de": "ein Liter",
-								"pl": "–",
+								"pl": "",
 								"en": "a litre"
 							},
 							{
@@ -278,7 +290,7 @@
 							},
 							{
 								"de": "ein Stück",
-								"pl": "–",
+								"pl": "",
 								"en": "a piece"
 							},
 							{
@@ -302,6 +314,40 @@
 								"en": "open · closed"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Was brauchst du?",
+						"en": "What do you need?"
+					},
+					{
+						"de": "Ich brauche einen Wagen.",
+						"en": "I need a shopping cart."
+					},
+					{
+						"de": "Hast du eine Tasche?",
+						"en": "Do you have a bag?"
+					},
+					{
+						"de": "Möchten Sie den Bon?",
+						"en": "Would you like the receipt?"
+					},
+					{
+						"de": "Ich habe keinen Euro.",
+						"en": "I have no euro coin."
+					},
+					{
+						"de": "Am Sonntag ist alles zu.",
+						"en": "On Sunday everything is closed."
+					},
+					{
+						"de": "Kein Problem.",
+						"en": "No problem."
+					},
+					{
+						"de": "Mit Karte, bitte.",
+						"en": "By card, please."
 					}
 				]
 			},
@@ -920,8 +966,8 @@
 					]
 				},
 				{
-					"title": "At the market",
-					"instruction": "Look at the picture on the left page. Write einen, eine or ein.",
+					"title": "ein, eine or einen?",
+					"instruction": "Write einen, eine or ein. Only a der-word changes.",
 					"kind": "gaps",
 					"items": [
 						{
@@ -1182,14 +1228,288 @@
 							"after": "."
 						}
 					],
-					"note": "About you — check the article against the table."
+					"note": "About you — check the article against the table.",
+					"model": "Heute kaufe ich einen Salat. Ich brauche eine Flasche Wasser."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs (some split: kaufe … ein)",
+						"items": [
+							{
+								"de": "einkaufen",
+								"en": "to shop, to buy food",
+								"eg": "Am Samstag *kaufe* ich *ein*."
+							},
+							{
+								"de": "holen",
+								"en": "to fetch, to get",
+								"eg": "Ich *hole* einen Wagen."
+							},
+							{
+								"de": "wiegen",
+								"en": "to weigh",
+								"eg": "Ich *wiege* die Äpfel."
+							},
+							{
+								"de": "vergessen",
+								"en": "to forget",
+								"eg": "Ich *vergesse* immer den Kaffee."
+							},
+							{
+								"de": "schließen",
+								"en": "to close",
+								"eg": "Der Laden *schließt* um acht."
+							},
+							{
+								"de": "tragen",
+								"en": "to carry",
+								"eg": "Lena *trägt* die Tüte."
+							},
+							{
+								"de": "aufmachen",
+								"en": "to open",
+								"eg": "Der Kiosk *macht* um sechs *auf*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "günstig",
+								"en": "cheap, good value",
+								"eg": "Die Äpfel sind heute *günstig*."
+							},
+							{
+								"de": "bio",
+								"en": "organic",
+								"eg": "Die Eier sind *bio*."
+							},
+							{
+								"de": "vegetarisch",
+								"en": "vegetarian",
+								"eg": "Die Wurst ist *vegetarisch*."
+							},
+							{
+								"de": "ausverkauft",
+								"en": "sold out",
+								"eg": "Das Brot ist *ausverkauft*."
+							},
+							{
+								"de": "geöffnet",
+								"en": "open",
+								"eg": "Der Kiosk ist am Sonntag *geöffnet*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "dort",
+								"en": "there",
+								"eg": "Der Kaffee *dort* ist teuer."
+							},
+							{
+								"de": "mehr",
+								"en": "more; kein … mehr = no … any more",
+								"eg": "Wir haben keine Milch *mehr*."
+							},
+							{
+								"de": "genug",
+								"en": "enough",
+								"eg": "Wir haben *genug* Eier."
+							},
+							{
+								"de": "bar",
+								"en": "in cash",
+								"eg": "Ich zahle *bar*."
+							},
+							{
+								"de": "die Liste",
+								"en": "list",
+								"eg": "Maya hat eine lange *Liste*."
+							},
+							{
+								"de": "der Laden",
+								"en": "shop",
+								"eg": "Der *Laden* schließt um acht."
+							},
+							{
+								"de": "das Angebot",
+								"en": "special offer",
+								"eg": "Käse ist heute im *Angebot*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: hole · vergesse · günstig · genug · geöffnet · dort.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "einen Wagen.",
+							"answer": "hole"
+						},
+						{
+							"before": "Ich",
+							"after": "immer den Kaffee.",
+							"answer": "vergesse"
+						},
+						{
+							"before": "Die Äpfel kosten heute nur einen Euro. Das ist",
+							"after": ".",
+							"answer": "günstig"
+						},
+						{
+							"before": "Wir haben",
+							"after": "Milch: drei Liter.",
+							"answer": "genug"
+						},
+						{
+							"before": "Der Kiosk am Bahnhof ist am Sonntag",
+							"after": ".",
+							"answer": "geöffnet"
+						},
+						{
+							"before": "Am Bahnhof ist ein Kiosk. Der Kaffee",
+							"after": "ist teuer.",
+							"answer": "dort"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From A1.1, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Supermarkt",
+							"answer": "der"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Milch",
+							"answer": "die"
+						},
+						{
+							"before": "",
+							"options": [
+								"der",
+								"die",
+								"das"
+							],
+							"after": "Ei",
+							"answer": "das"
+						},
+						{
+							"before": "ein Apfel, zwei",
+							"options": [
+								"Äpfel",
+								"Apfels"
+							],
+							"after": "",
+							"answer": "Äpfel"
+						},
+						{
+							"before": "Was",
+							"options": [
+								"kostet",
+								"kosten"
+							],
+							"after": "die Eier?",
+							"answer": "kosten"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"möchte",
+								"möchtest"
+							],
+							"after": "ein Kilo Äpfel.",
+							"answer": "möchte"
+						},
+						{
+							"before": "",
+							"options": [
+								"Wie viel",
+								"Wie viele"
+							],
+							"after": "Eier möchten Sie?",
+							"answer": "Wie viele"
+						},
+						{
+							"before": "2,50 €:",
+							"options": [
+								"zwei Euro fünfzig",
+								"zwei fünfzig Euro"
+							],
+							"after": "",
+							"answer": "zwei Euro fünfzig"
+						}
+					]
+				},
+				"write": {
+					"title": "Die Einkaufsliste",
+					"intro": "A shopping list is the first text most people write in a new country. Read Maya’s note to Lena, then write your own: what you need, what you have none of, and one question.",
+					"model": {
+						"by": "Maya schreibt an Lena",
+						"de": "Lena, ich gehe einkaufen. Ich brauche Milch, sechs Eier und einen Salat. Wir haben kein Brot und keinen Kaffee. Hast du einen Euro für den Wagen? Ich habe nur eine Karte.",
+						"en": "Lena, I am going shopping. I need milk, six eggs and a lettuce. We have no bread and no coffee. Do you have a euro for the cart? I only have a card."
+					},
+					"task": {
+						"title": "Deine Liste",
+						"instruction": "Four sentences to a friend.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Ich brauche Brot, Butter und ein Kilo Tomaten. Wir haben keine Milch und keinen Käse. Hast du eine Tasche? Ich habe nur einen Rucksack.",
+						"items": [
+							{
+								"before": "Ich brauche",
+								"after": ""
+							},
+							{
+								"before": "Wir haben",
+								"after": ""
+							},
+							{
+								"before": "Hast du",
+								"after": ""
+							},
+							{
+								"before": "Ich habe",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"a der-word after brauchen takes *einen*: einen Salat",
+						"*kein*, *keine*, *keinen* for what you have none of",
+						"amounts without “of”: ein Kilo Tomaten"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A supermarket picture with every word read aloud. Find each thing, hear it, say it after the voice."
 			},
 			"speak": {
-				"intro": "Buying rolls, cake and coffee: hear each line, then say it yourself. Short, and you can repeat it as often as you like."
+				"intro": "Buying food: hear each line, then say it yourself. Short, and you can repeat it as often as you like."
 			},
 			"canDo": [
 				"buy what I need with den, einen and the right amount",
@@ -1221,7 +1541,7 @@
 						"en": "lamp",
 						"image": "lampe",
 						"x": 22,
-						"y": 5,
+						"y": 11,
 						"side": "right"
 					},
 					{
@@ -1269,7 +1589,15 @@
 						"y": 86,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "A supermarket from the inside: first fruit and vegetables, then bread and cheese.",
+					"questions": [
+						"What do you see on the left?",
+						"What does the fruit cost? Guess!",
+						"What do you buy on Saturday?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Ein Euro für den Wagen",
@@ -1436,7 +1764,7 @@
 				"photo": "b2a12_einkaufen_bon",
 				"caption": "Ein Kassenbon aus Köln: Was hat der Kunde gekauft?",
 				"tall": true,
-				"intro": "A real receipt from a pet shop in Cologne. *Summe* is the total, *Bar* is cash, *Rückgeld* is your change. The rest you can ignore, as everyone does.",
+				"intro": "A real receipt from a pet shop in Cologne. *Summe* is the total, *Bar* is cash, *Rückgeld* is your change. The rest you can ignore, as everyone does. On this receipt the second *Summe*, after the discount, is what the customer pays. New for the questions: der Kunde = customer, gekauft = bought, die Sachen = things.",
 				"fact": "Every shop in Germany must offer you a receipt, even for one roll. That is why bakers ask *Bon?* and why so many end up in the bin by the door.",
 				"tasks": [
 					{
@@ -1576,6 +1904,18 @@
 						"for": "Übung 8 · Your people",
 						"note": "A short spoken check with your own AI assistant: den, einen, mein, dein."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_akkusativ",
+						"for": "Weißt du noch? · chapter 1",
+						"note": "The rule of chapter 1 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -1587,7 +1927,7 @@
 						"items": [
 							{
 								"de": "das Zimmer",
-								"pl": "–",
+								"pl": "die Zimmer",
 								"en": "room",
 								"image": "zimmer"
 							},
@@ -1635,7 +1975,7 @@
 							},
 							{
 								"de": "das Fenster",
-								"pl": "–",
+								"pl": "die Fenster",
 								"en": "window",
 								"image": "fenster"
 							},
@@ -1647,7 +1987,7 @@
 							},
 							{
 								"de": "der Spiegel",
-								"pl": "–",
+								"pl": "die Spiegel",
 								"en": "mirror",
 								"image": "spiegel"
 							},
@@ -1676,7 +2016,7 @@
 						"items": [
 							{
 								"de": "der Schlüssel",
-								"pl": "–",
+								"pl": "die Schlüssel",
 								"en": "key",
 								"image": "schluessel"
 							},
@@ -1694,7 +2034,7 @@
 							},
 							{
 								"de": "der Koffer",
-								"pl": "–",
+								"pl": "die Koffer",
 								"en": "suitcase",
 								"image": "koffer"
 							},
@@ -1765,7 +2105,7 @@
 							},
 							{
 								"de": "der Mitbewohner",
-								"pl": "–",
+								"pl": "die Mitbewohner",
 								"en": "flatmate"
 							},
 							{
@@ -1784,6 +2124,40 @@
 								"en": "to clean"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ist das dein Rucksack?",
+						"en": "Is that your backpack?"
+					},
+					{
+						"de": "Das ist meine Milch.",
+						"en": "That is my milk."
+					},
+					{
+						"de": "Siehst du ihn?",
+						"en": "Can you see it (him)?"
+					},
+					{
+						"de": "Ich kenne dich.",
+						"en": "I know you."
+					},
+					{
+						"de": "Wer putzt das Bad?",
+						"en": "Who cleans the bathroom?"
+					},
+					{
+						"de": "Diese Woche bin ich dran.",
+						"en": "This week it is my turn."
+					},
+					{
+						"de": "Liebe Grüße",
+						"en": "Love, best wishes (at the end of a note)"
+					},
+					{
+						"de": "Warum?",
+						"en": "Why?"
 					}
 				]
 			},
@@ -1925,7 +2299,7 @@
 									"kind": "box",
 									"tone": "watch",
 									"title": "Two small traps",
-									"text": "*Ihr* with a big I is the polite your — for Herr Braun and Frau Weber; small *ihr* is her or their. And euer loses an e: *eure* Tochter, *eure* Kinder."
+									"text": "*Ihr* with a big I is the polite your — for Herr Braun and Frau Weber; small *ihr* is her or their. And euer loses an e: *eure* Tochter, *eure* Kinder. And after in, auf and mit you will read *meinem*, *deinem*: in mein*em* Zimmer, auf dein*em* Käse. That is the *dem* you know from “auf dem Tisch”, sitting on the owner word."
 								}
 							]
 						},
@@ -1949,7 +2323,7 @@
 							"cols": 3
 						}
 					],
-					"fact": "The *Putzplan*, the cleaning rota on the fridge or the door, is the most fought-over paper in a German WG. Some keep it with magnets, some with an app; the bathroom always comes round faster than you think.",
+					"fact": "Half of all students in Germany live in a WG, and most WGs choose a new flatmate at a *WG-Casting*: ten strangers, one sofa, twenty minutes each. The question that decides it is rarely the rent.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -2409,7 +2783,8 @@
 							"after": "."
 						}
 					],
-					"note": "About you — check mein and meine against the table."
+					"note": "About you — check mein and meine against the table.",
+					"model": "Mein Freund heißt Omar. Meine Freundin wohnt in Köln."
 				},
 				{
 					"title": "Who?",
@@ -2558,9 +2933,251 @@
 							"after": "."
 						}
 					],
-					"note": "About you — a person, or mich, dich, ihn, sie, uns, euch."
+					"note": "About you — a person, or mich, dich, ihn, sie, uns, euch.",
+					"model": "Ich liebe meine Familie. Morgen besuche ich meinen Bruder."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs (some split: kaufe … ein)",
+						"items": [
+							{
+								"de": "teilen",
+								"en": "to share",
+								"eg": "Wir *teilen* die Küche."
+							},
+							{
+								"de": "gehören",
+								"en": "to belong to",
+								"eg": "Der Käse *gehört* Paula."
+							},
+							{
+								"de": "aufräumen",
+								"en": "to tidy up",
+								"eg": "Ich *räume* mein Zimmer *auf*."
+							},
+							{
+								"de": "benutzen",
+								"en": "to use",
+								"eg": "Vier Leute *benutzen* einen Kühlschrank."
+							},
+							{
+								"de": "leihen",
+								"en": "to lend",
+								"eg": "Kannst du mir dein Fahrrad *leihen*?"
+							},
+							{
+								"de": "einziehen",
+								"en": "to move in",
+								"eg": "Maya *zieht* im Mai *ein*."
+							},
+							{
+								"de": "vermieten",
+								"en": "to let, to rent out",
+								"eg": "Das Zimmer ist zu *vermieten*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "ordentlich",
+								"en": "tidy",
+								"eg": "Paulas Zimmer ist *ordentlich*."
+							},
+							{
+								"de": "unordentlich",
+								"en": "untidy",
+								"eg": "Jonas’ Zimmer ist *unordentlich*."
+							},
+							{
+								"de": "sauber",
+								"en": "clean",
+								"eg": "Das Bad ist *sauber*."
+							},
+							{
+								"de": "schmutzig",
+								"en": "dirty",
+								"eg": "Die Küche ist *schmutzig*."
+							},
+							{
+								"de": "eigen",
+								"en": "own",
+								"eg": "Jeder hat sein *eigenes* Regal."
+							},
+							{
+								"de": "gemeinsam",
+								"en": "shared",
+								"eg": "Die Küche ist *gemeinsam*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "jeder",
+								"en": "everyone, each",
+								"eg": "*Jeder* putzt eine Woche."
+							},
+							{
+								"de": "dieser · diese",
+								"en": "this",
+								"eg": "*Diese* Woche putzt Kim."
+							},
+							{
+								"de": "überall",
+								"en": "everywhere",
+								"eg": "Seine Sachen liegen *überall*."
+							},
+							{
+								"de": "die WG",
+								"en": "shared flat",
+								"eg": "Kim wohnt in einer *WG*."
+							},
+							{
+								"de": "die Sachen",
+								"en": "things, belongings",
+								"eg": "Das sind meine *Sachen*."
+							},
+							{
+								"de": "die Regel",
+								"en": "rule",
+								"eg": "Die Küche hat *Regeln*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: teilen · gehört · ordentlich · jeder · überall · benutze.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "In der WG",
+							"after": "wir die Küche.",
+							"answer": "teilen"
+						},
+						{
+							"before": "Der Käse",
+							"after": "Paula.",
+							"answer": "gehört"
+						},
+						{
+							"before": "Kims Zimmer ist",
+							"after": ". Jonas’ Zimmer nicht.",
+							"answer": "ordentlich"
+						},
+						{
+							"before": "",
+							"after": "putzt eine Woche lang das Bad.",
+							"answer": "Jeder"
+						},
+						{
+							"before": "Jonas’ Sachen liegen",
+							"after": ".",
+							"answer": "überall"
+						},
+						{
+							"before": "Ich",
+							"after": "den Kühlschrank nicht. Er gehört Paula.",
+							"answer": "benutze"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 1 and A1.1, without looking back: write the missing word.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich brauche",
+							"after": "Stuhl. (a chair)",
+							"answer": "einen"
+						},
+						{
+							"before": "Ich habe",
+							"after": "Hund. (der Hund)",
+							"answer": "keinen"
+						},
+						{
+							"before": "Ich kaufe",
+							"after": "Lampe. (die Lampe)",
+							"answer": "eine"
+						},
+						{
+							"before": "Sie ist",
+							"after": "müde. (not)",
+							"answer": "nicht"
+						},
+						{
+							"before": "Die Katze ist unter",
+							"after": "Sofa. (das Sofa)",
+							"answer": "dem"
+						},
+						{
+							"before": "Das Bild hängt an",
+							"after": "Wand. (die Wand)",
+							"answer": "der"
+						},
+						{
+							"before": "Mein Zimmer hat zwei",
+							"after": ". (das Fenster)",
+							"answer": "Fenster"
+						},
+						{
+							"before": "Der Laden",
+							"after": "um acht. (schließen)",
+							"answer": "schließt"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Zettel für die WG",
+					"intro": "In a shared flat things get said on paper. Read Paula’s note on the fridge, then write one of your own: something of yours, something shared, and one thing you ask the others not to do.",
+					"model": {
+						"by": "Paula schreibt",
+						"de": "Hallo ihr Lieben! Der Käse mit meinem Namen ist mein Käse. Die Butter ist unsere Butter. Jonas, dein Schlüssel liegt im Kühlschrank. Und bitte nicht meinen Käse essen! Liebe Grüße, Paula",
+						"en": "Hello dear all! The cheese with my name on it is my cheese. The butter is our butter. Jonas, your key is in the fridge. And please do not eat my cheese! Love, Paula"
+					},
+					"task": {
+						"title": "Dein Zettel",
+						"instruction": "A greeting, four sentences, your name.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hallo zusammen! Das ist meine Milch, bitte nicht trinken. Das ist unser Brot. Max, dein Rucksack liegt im Flur. Bitte nicht meinen Käse essen! Liebe Grüße, Ana",
+						"items": [
+							{
+								"before": "Hallo",
+								"after": ""
+							},
+							{
+								"before": "Das ist mein",
+								"after": ""
+							},
+							{
+								"before": "Das ist unser",
+								"after": ""
+							},
+							{
+								"before": "Bitte nicht",
+								"after": ""
+							},
+							{
+								"before": "Liebe Grüße,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*mein* / *meine* for what is mine, *unser* / *unsere* for what is shared",
+						"*dein* when you speak to one friend",
+						"a greeting at the top, your name at the end"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Three short adverts read aloud: a flat, a bike, a German course. Listen, then answer the questions in the app."
 			},
@@ -2620,7 +3237,7 @@
 					},
 					{
 						"de": "der Fernseher",
-						"pl": "–",
+						"pl": "die Fernseher",
 						"en": "TV set",
 						"image": "fernseher",
 						"x": 62,
@@ -2654,7 +3271,15 @@
 						"y": 92,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "A room from the seventies, today in a museum in the Black Forest.",
+					"questions": [
+						"What is new, what is old?",
+						"Where is the jacket?",
+						"What is in your room?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Mein Käse, dein Käse",
@@ -2777,7 +3402,7 @@
 					},
 					{
 						"title": "Wem gehört das?",
-						"instruction": "Whose is it? Write it with sein, ihr or unser.",
+						"instruction": "Whose is it? (Wem gehört das? = Who does it belong to?) Write it with sein, ihr or unser; before a die-word they take an -e: seine, ihre, unsere.",
 						"kind": "write",
 						"cols": 2,
 						"items": [
@@ -2804,7 +3429,7 @@
 			"document": {
 				"photo": "b2a12_zimmer_miete",
 				"caption": "Zu vermieten: ein Büro in einer alten Bank",
-				"intro": "*Zu vermieten* means to let, and you will see it on every German street. This one is on the door of an old national bank in Linz, Austria. Find the facts; a WG advert has the same words.",
+				"intro": "*Zu vermieten* means to let, and you will see it on every German street. This one is on the door of an old national bank in Linz, Austria. Find the facts; a WG advert has the same words. *mieten* is to rent, *vermieten* to let.",
 				"fact": "Rooms and flats are measured in square metres, and the rent comes as *kalt* or *warm*: without or with heating and water. *500 kalt* can easily be 650 warm.",
 				"tasks": [
 					{
@@ -2925,6 +3550,18 @@
 						"for": "Übung 6 · Dein Kurs",
 						"note": "Talk about your day and what you can do with your own AI assistant, out loud."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_possessiv",
+						"for": "Weißt du noch? · chapter 2",
+						"note": "The rule of chapter 2 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -2942,7 +3579,7 @@
 							},
 							{
 								"de": "der Lehrer",
-								"pl": "–",
+								"pl": "die Lehrer",
 								"en": "teacher",
 								"image": "lehrer"
 							},
@@ -2953,7 +3590,7 @@
 							},
 							{
 								"de": "der Schüler",
-								"pl": "–",
+								"pl": "die Schüler",
 								"en": "pupil",
 								"image": "schueler"
 							},
@@ -3128,6 +3765,40 @@
 								"en": "That's fun."
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Was möchtest du lernen?",
+						"en": "What would you like to learn?"
+					},
+					{
+						"de": "Ich kann nicht schwimmen.",
+						"en": "I cannot swim."
+					},
+					{
+						"de": "Der Kurs ist voll.",
+						"en": "The course is full."
+					},
+					{
+						"de": "Das geht nicht.",
+						"en": "That is not possible."
+					},
+					{
+						"de": "Darf ich hier sitzen?",
+						"en": "May I sit here?"
+					},
+					{
+						"de": "Ich muss heute arbeiten.",
+						"en": "I have to work today."
+					},
+					{
+						"de": "Das macht Spaß.",
+						"en": "That is fun."
+					},
+					{
+						"de": "Ihr dürft nicht lachen.",
+						"en": "You must not laugh."
 					}
 				]
 			},
@@ -3651,7 +4322,7 @@
 							"answer": "Kannst"
 						},
 						{
-							"before": "Es ist acht Uhr. Ich",
+							"before": "Es ist acht Uhr und mein Chef wartet. Ich",
 							"options": [
 								"muss",
 								"darf"
@@ -3707,7 +4378,8 @@
 							"after": "."
 						}
 					],
-					"note": "About you — the real verb goes at the end."
+					"note": "About you — the real verb goes at the end.",
+					"model": "Ich kann gut kochen. Heute muss ich arbeiten."
 				},
 				{
 					"title": "Dein Kurs",
@@ -3727,9 +4399,294 @@
 							"before": "Ich möchte",
 							"after": "lernen."
 						}
-					]
+					],
+					"model": "Ich kann gut singen. Ich kann nicht schwimmen. Ich möchte Gitarre lernen."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs (some split: kaufe … ein)",
+						"items": [
+							{
+								"de": "üben",
+								"en": "to practise",
+								"eg": "Ich *übe* jeden Tag Gitarre."
+							},
+							{
+								"de": "anfangen",
+								"en": "to begin",
+								"eg": "Der Kurs *fängt* um acht *an*."
+							},
+							{
+								"de": "aufhören",
+								"en": "to stop",
+								"eg": "Der Kurs *hört* um zehn *auf*."
+							},
+							{
+								"de": "teilnehmen",
+								"en": "to take part",
+								"eg": "Zwölf Leute *nehmen teil*."
+							},
+							{
+								"de": "sich anmelden",
+								"en": "to register",
+								"eg": "Ich *melde* mich heute *an*."
+							},
+							{
+								"de": "zeichnen",
+								"en": "to draw",
+								"eg": "Ich kann gut *zeichnen*."
+							},
+							{
+								"de": "jodeln",
+								"en": "to yodel",
+								"eg": "Max kann nicht *jodeln*."
+							},
+							{
+								"de": "Lust haben",
+								"en": "to feel like it",
+								"eg": "*Hast* du *Lust*?"
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "leise",
+								"en": "quiet",
+								"eg": "Im Kurs ist es *leise*."
+							},
+							{
+								"de": "nervös",
+								"en": "nervous",
+								"eg": "Max ist *nervös*."
+							},
+							{
+								"de": "mutig",
+								"en": "brave",
+								"eg": "Maya ist *mutig*."
+							},
+							{
+								"de": "peinlich",
+								"en": "embarrassing",
+								"eg": "Jodeln ist *peinlich*."
+							},
+							{
+								"de": "anstrengend",
+								"en": "tiring",
+								"eg": "Der Kurs ist *anstrengend*."
+							},
+							{
+								"de": "kostenlos",
+								"en": "free of charge",
+								"eg": "Die erste Stunde ist *kostenlos*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "leider",
+								"en": "unfortunately",
+								"eg": "*Leider* ist Schwimmen voll."
+							},
+							{
+								"de": "einmal pro Woche",
+								"en": "once a week",
+								"eg": "Der Kurs ist *einmal pro Woche*."
+							},
+							{
+								"de": "zum ersten Mal",
+								"en": "for the first time",
+								"eg": "Ich jodle *zum ersten Mal*."
+							},
+							{
+								"de": "der Anfänger",
+								"en": "beginner",
+								"eg": "Kochen für *Anfänger*."
+							},
+							{
+								"de": "der Teilnehmer",
+								"en": "participant",
+								"eg": "Der Kurs hat zwölf *Teilnehmer*."
+							},
+							{
+								"de": "das Programm",
+								"en": "programme",
+								"eg": "Das neue *Programm* ist da."
+							},
+							{
+								"de": "die Volkshochschule (VHS)",
+								"en": "adult education centre",
+								"eg": "Die *VHS* hat tausend Kurse."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: übe · fängt · leider · peinlich · Anfänger · kostenlos.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "jeden Abend eine Stunde.",
+							"answer": "übe"
+						},
+						{
+							"before": "Der Kurs",
+							"after": "am Mittwoch an.",
+							"answer": "fängt"
+						},
+						{
+							"before": "",
+							"after": "ist der Kochkurs voll.",
+							"answer": "Leider"
+						},
+						{
+							"before": "Jodeln vor den Nachbarn? Das ist",
+							"after": "!",
+							"answer": "peinlich"
+						},
+						{
+							"before": "Gitarre für",
+							"after": ": Du kannst noch nichts? Perfekt.",
+							"answer": "Anfänger"
+						},
+						{
+							"before": "Der Kurs kostet nichts. Er ist",
+							"after": ".",
+							"answer": "kostenlos"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapters 1 and 2, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich suche",
+							"options": [
+								"mein",
+								"meinen"
+							],
+							"after": "Schlüssel.",
+							"answer": "meinen"
+						},
+						{
+							"before": "Das ist",
+							"options": [
+								"ihr",
+								"ihre"
+							],
+							"after": "Käse. (Paula)",
+							"answer": "ihr"
+						},
+						{
+							"before": "Herr Braun, ist das",
+							"options": [
+								"Ihr",
+								"ihr"
+							],
+							"after": "Koffer?",
+							"answer": "Ihr"
+						},
+						{
+							"before": "Siehst du",
+							"options": [
+								"mich",
+								"ich"
+							],
+							"after": "?",
+							"answer": "mich"
+						},
+						{
+							"before": "Ich kenne",
+							"options": [
+								"er",
+								"ihn"
+							],
+							"after": "nicht.",
+							"answer": "ihn"
+						},
+						{
+							"before": "Ich habe",
+							"options": [
+								"kein",
+								"keinen"
+							],
+							"after": "Euro.",
+							"answer": "keinen"
+						},
+						{
+							"before": "Wir haben",
+							"options": [
+								"kein",
+								"keine"
+							],
+							"after": "Milch.",
+							"answer": "keine"
+						},
+						{
+							"before": "Er wohnt",
+							"options": [
+								"nicht",
+								"kein"
+							],
+							"after": "in Berlin.",
+							"answer": "nicht"
+						}
+					]
+				},
+				"write": {
+					"title": "Ich melde mich an",
+					"intro": "A course needs a few lines about you. Read Max’s message to the VHS, then write your own: what you can do, what you cannot, what you want to learn, and when you have time.",
+					"model": {
+						"by": "Max schreibt an die VHS",
+						"de": "Guten Tag! Ich möchte den Kochkurs für Anfänger machen. Ich kann nur Toast machen, aber ich möchte richtig kochen lernen. Ich muss bis sechs arbeiten. Kann ich um acht kommen? Viele Grüße, Max Bell",
+						"en": "Hello! I would like to do the cooking course for beginners. I can only make toast, but I would like to learn to cook properly. I have to work until six. Can I come at eight? Best wishes, Max Bell"
+					},
+					"task": {
+						"title": "Deine Anmeldung",
+						"instruction": "A greeting, four sentences, your name.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Guten Tag! Ich möchte den Gitarrenkurs machen. Ich kann ein bisschen singen, aber ich kann nicht Gitarre spielen. Ich möchte das gern lernen. Ich muss bis fünf arbeiten. Viele Grüße, Ana Silva",
+						"items": [
+							{
+								"before": "Guten Tag! Ich möchte",
+								"after": ""
+							},
+							{
+								"before": "Ich kann",
+								"after": ""
+							},
+							{
+								"before": "Ich möchte gern",
+								"after": ""
+							},
+							{
+								"before": "Ich muss",
+								"after": ""
+							},
+							{
+								"before": "Viele Grüße,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"helper in second place, the real verb at the end: Ich *will* kochen *lernen*",
+						"*ich kann*, *ich muss*, *ich will* without an ending",
+						"*möchte* for a wish, never *ich will* to an office"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Short everyday sentences with their times, read aloud. Hear each one, say it, and listen to yourself."
 			},
@@ -3740,7 +4697,7 @@
 				"say what I can, must, want and may do",
 				"put the real verb at the end of the sentence",
 				"tell du musst nicht from du darfst nicht",
-				"read a course programme and pick a course"
+				"read a sign that says what is allowed and what is not"
 			],
 			"opener": {
 				"photo": "b2a12_kurs_opener",
@@ -3784,7 +4741,7 @@
 						"en": "lamp",
 						"image": "lampe",
 						"x": 30,
-						"y": 6,
+						"y": 11,
 						"side": "right"
 					},
 					{
@@ -3805,7 +4762,15 @@
 						"y": 68,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "A classroom in the evening, just before eight. Who comes first?",
+					"questions": [
+						"What do you see on the wall?",
+						"How many chairs do you see?",
+						"What would you like to learn here?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Was kannst du nicht?",
@@ -3924,7 +4889,7 @@
 									"laut",
 									"leise"
 								],
-								"after": "sein.",
+								"after": "sein. (leise = quiet)",
 								"answer": "laut"
 							}
 						]
@@ -3961,7 +4926,7 @@
 			"document": {
 				"photo": "b2a12_kurs_see",
 				"caption": "Am See: Was darf man hier, was darf man nicht?",
-				"intro": "A real sign at a lake. Four pictures say what you must not do, and the words say when it is open. This is *dürfen* as Germany prints it.",
+				"intro": "A real sign at a lake. Four pictures say what you must not do, and the words say when it is open. This is *dürfen* as Germany prints it. New on the sign: mitbringen = to bring along, erlaubt = allowed, die Fläche = area, zugefroren = frozen over.",
 				"fact": "Germans love a sign like this one, and on a sunny Sunday someone will read it aloud to you. *Einbruch der Dunkelheit* means nightfall.",
 				"tasks": [
 					{
@@ -4010,7 +4975,7 @@
 					},
 					{
 						"title": "Hier darf man nicht …",
-						"instruction": "Look at the four pictures. Write each ban as a sentence: Hier darf man keine … / nicht …",
+						"instruction": "Three of the pictures on the sign. Write each ban as a sentence, with *nicht* or with *keinen / keine*. Example: Hier darf man nicht schwimmen.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -4100,6 +5065,18 @@
 						"for": "Übung 6 · Say it in German",
 						"note": "Say the times out loud after the recording."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_modalverben",
+						"for": "Weißt du noch? · chapter 3",
+						"note": "The rule of chapter 3 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -4163,7 +5140,7 @@
 							},
 							{
 								"de": "der Koffer",
-								"pl": "–",
+								"pl": "die Koffer",
 								"en": "suitcase",
 								"image": "koffer"
 							},
@@ -4198,7 +5175,7 @@
 							},
 							{
 								"de": "der Wecker",
-								"pl": "–",
+								"pl": "die Wecker",
 								"en": "alarm clock",
 								"image": "wecker"
 							},
@@ -4214,12 +5191,12 @@
 							},
 							{
 								"de": "das Viertel",
-								"pl": "–",
+								"pl": "die Viertel",
 								"en": "quarter"
 							},
 							{
 								"de": "der Morgen",
-								"pl": "–",
+								"pl": "die Morgen",
 								"en": "morning",
 								"image": "morgen"
 							},
@@ -4267,6 +5244,40 @@
 								"en": "Hurry up!"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Wie spät ist es?",
+						"en": "What time is it?"
+					},
+					{
+						"de": "Es ist Viertel nach neun.",
+						"en": "It is a quarter past nine."
+					},
+					{
+						"de": "Der Zug fährt um halb zehn.",
+						"en": "The train leaves at half past nine."
+					},
+					{
+						"de": "Welches Gleis?",
+						"en": "Which platform?"
+					},
+					{
+						"de": "Beeil dich!",
+						"en": "Hurry up!"
+					},
+					{
+						"de": "Wir haben viel Zeit.",
+						"en": "We have plenty of time."
+					},
+					{
+						"de": "Der Zug hat Verspätung.",
+						"en": "The train is late."
+					},
+					{
+						"de": "Wir bitten um Entschuldigung.",
+						"en": "We apologise."
 					}
 				]
 			},
@@ -4362,7 +5373,7 @@
 							]
 						}
 					],
-					"fact": "Deutsche Bahn counts a train as on time if it arrives less than six minutes late. So when the screen says *ca. 5 Min. später*, the statistics are still smiling.",
+					"fact": "German stations have no ticket barriers. You walk straight to the train, and the conductor comes to you. Travelling without a ticket costs sixty euros, and “I did not know” has never worked.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right time.",
@@ -4482,10 +5493,6 @@
 								{
 									"de": "Der Film beginnt um neun.",
 									"en": "The film starts at nine."
-								},
-								{
-									"de": "die Minute",
-									"en": "minute"
 								}
 							],
 							"cols": 2
@@ -4661,7 +5668,7 @@
 				},
 				{
 					"title": "Die Durchsage",
-					"instruction": "Listen to the announcement and complete the sentences. No phone? Ask someone to read you the key.",
+					"instruction": "Listen to the announcement and complete the sentences. No phone? Read the lines in the key once, cover them, and write from memory.",
 					"listen": true,
 					"kind": "gaps",
 					"items": [
@@ -4701,7 +5708,8 @@
 							"after": "esse ich."
 						}
 					],
-					"note": "About you — check halb against the clocks on the left."
+					"note": "About you — check halb against the clocks on the left.",
+					"model": "Mein Tag beginnt um halb sieben. Um zwölf esse ich."
 				},
 				{
 					"title": "Say it in German",
@@ -4721,6 +5729,245 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs (some split: kaufe … ein)",
+						"items": [
+							{
+								"de": "ankommen",
+								"en": "to arrive",
+								"eg": "Wir *kommen* um elf *an*."
+							},
+							{
+								"de": "einsteigen",
+								"en": "to get on",
+								"eg": "Bitte *einsteigen*!"
+							},
+							{
+								"de": "aussteigen",
+								"en": "to get off",
+								"eg": "Wir *steigen* in Hamburg *aus*."
+							},
+							{
+								"de": "umsteigen",
+								"en": "to change (trains)",
+								"eg": "In Hannover *steigen* wir *um*."
+							},
+							{
+								"de": "verpassen",
+								"en": "to miss (a train)",
+								"eg": "Wir *verpassen* den Zug!"
+							},
+							{
+								"de": "halten",
+								"en": "to stop",
+								"eg": "Der Zug *hält* in Hannover."
+							},
+							{
+								"de": "laufen",
+								"en": "to run",
+								"eg": "Sie *laufen* zu Gleis sieben."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "nächste",
+								"en": "next",
+								"eg": "Der *nächste* Zug kommt um zehn."
+							},
+							{
+								"de": "direkt",
+								"en": "direct",
+								"eg": "Der Zug fährt *direkt* nach Hamburg."
+							},
+							{
+								"de": "verspätet",
+								"en": "delayed",
+								"eg": "Der Zug ist *verspätet*."
+							},
+							{
+								"de": "bequem",
+								"en": "comfortable",
+								"eg": "Der Zug ist *bequem*."
+							},
+							{
+								"de": "gültig",
+								"en": "valid",
+								"eg": "Die Fahrkarte ist heute *gültig*."
+							},
+							{
+								"de": "entspannt",
+								"en": "relaxed",
+								"eg": "Max ist sehr *entspannt*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "niemand",
+								"en": "nobody",
+								"eg": "Auf Gleis drei ist *niemand*."
+							},
+							{
+								"de": "Achtung!",
+								"en": "Attention!",
+								"eg": "*Achtung* an Gleis drei!"
+							},
+							{
+								"de": "ab · an",
+								"en": "departs · arrives (on a board)",
+								"eg": "*ab* 9:30, *an* 12:10"
+							},
+							{
+								"de": "einfach · hin und zurück",
+								"en": "single · return",
+								"eg": "Einmal Hamburg, *hin und zurück*."
+							},
+							{
+								"de": "die Richtung",
+								"en": "direction",
+								"eg": "Der Zug in *Richtung* Hamburg."
+							},
+							{
+								"de": "die Fahrt",
+								"en": "journey",
+								"eg": "Gute *Fahrt*!"
+							},
+							{
+								"de": "die Auskunft",
+								"en": "information desk",
+								"eg": "Fragen Sie an der *Auskunft*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: kommen · umsteigen · verpassen · niemand · nächste · zurück.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Wir",
+							"after": "um zwölf in Hamburg an.",
+							"answer": "kommen"
+						},
+						{
+							"before": "In Hannover müssen wir",
+							"after": ".",
+							"answer": "umsteigen"
+						},
+						{
+							"before": "Schnell! Wir",
+							"after": "den Zug!",
+							"answer": "verpassen"
+						},
+						{
+							"before": "Auf Gleis drei ist",
+							"after": ".",
+							"answer": "niemand"
+						},
+						{
+							"before": "Der",
+							"after": "Zug fährt um zehn.",
+							"answer": "nächste"
+						},
+						{
+							"before": "Eine Fahrkarte nach Hamburg, bitte: hin und",
+							"after": ".",
+							"answer": "zurück"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 3, without looking back: write the helper in the right form.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "können: ich",
+							"answer": "kann"
+						},
+						{
+							"prompt": "müssen: du",
+							"answer": "musst"
+						},
+						{
+							"prompt": "wollen: er",
+							"answer": "will"
+						},
+						{
+							"prompt": "dürfen: wir",
+							"answer": "dürfen"
+						},
+						{
+							"prompt": "möchten: ihr",
+							"answer": "möchtet"
+						},
+						{
+							"prompt": "können: Sie",
+							"answer": "können"
+						},
+						{
+							"prompt": "müssen: sie (she)",
+							"answer": "muss"
+						},
+						{
+							"prompt": "dürfen: ich",
+							"answer": "darf"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Nachricht vom Bahnhof",
+					"intro": "Trains are late and friends wait. Read Max’s message to Lena, then write your own from a station: what time it is, when your train leaves, and when you arrive.",
+					"model": {
+						"by": "Max schreibt an Lena",
+						"de": "Hallo Lena! Es ist Viertel vor zehn. Unser Zug fährt um halb zehn, aber er hat vierzig Minuten Verspätung. Wir kommen um zwölf in Hamburg an. Warte bitte am Gleis! Bis später, Max",
+						"en": "Hi Lena! It is a quarter to ten. Our train leaves at half past nine, but it is forty minutes late. We arrive in Hamburg at twelve. Please wait on the platform! See you later, Max"
+					},
+					"task": {
+						"title": "Deine Nachricht",
+						"instruction": "Four sentences and a goodbye.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hallo Omar! Es ist zehn nach acht. Mein Zug fährt um halb neun von Gleis fünf. Er hat zwanzig Minuten Verspätung. Ich komme um elf in Köln an. Bis später, Sara",
+						"items": [
+							{
+								"before": "Hallo",
+								"after": ""
+							},
+							{
+								"before": "Es ist",
+								"after": ""
+							},
+							{
+								"before": "Mein Zug fährt um",
+								"after": ""
+							},
+							{
+								"before": "Ich komme um",
+								"after": ""
+							},
+							{
+								"before": "Bis",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*halb zehn* is 9:30, not 10:30",
+						"*um* + the clock time",
+						"*ankommen* splits in two: Ich komme um elf *an* (chapter 6 explains why)"
+					]
+				}
+			},
 			"listen": {
 				"intro": "An announcement at the station: new platform, new time, one train cancelled. Listen twice, then do the Durchsage exercise."
 			},
@@ -4806,14 +6053,22 @@
 					},
 					{
 						"de": "der Koffer",
-						"pl": "–",
+						"pl": "die Koffer",
 						"en": "suitcase",
 						"image": "koffer",
 						"x": 72,
 						"y": 88,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "A station hall: everyone walks fast, and everyone looks at the clock.",
+					"questions": [
+						"Who has a suitcase?",
+						"What time is it? Guess!",
+						"Where is the family going?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Halb zehn",
@@ -5117,6 +6372,18 @@
 						"for": "Übung 5 · Your year",
 						"note": "Talk about your week and your year with your own AI assistant, out loud."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_uhrzeit",
+						"for": "Weißt du noch? · chapter 4",
+						"note": "The rule of chapter 4 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -5128,7 +6395,7 @@
 						"items": [
 							{
 								"de": "der Kalender",
-								"pl": "–",
+								"pl": "die Kalender",
 								"en": "calendar",
 								"image": "kalender"
 							},
@@ -5167,7 +6434,7 @@
 							},
 							{
 								"de": "der Sommer",
-								"pl": "–",
+								"pl": "die Sommer",
 								"en": "summer",
 								"image": "sommer"
 							},
@@ -5179,7 +6446,7 @@
 							},
 							{
 								"de": "der Winter",
-								"pl": "–",
+								"pl": "die Winter",
 								"en": "winter",
 								"image": "winter"
 							}
@@ -5232,7 +6499,7 @@
 							},
 							{
 								"de": "der Kuchen",
-								"pl": "–",
+								"pl": "die Kuchen",
 								"en": "cake",
 								"image": "kuchen"
 							},
@@ -5302,6 +6569,40 @@
 								"en": "Congratulations!"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Wann hast du Geburtstag?",
+						"en": "When is your birthday?"
+					},
+					{
+						"de": "Am ersten Mai.",
+						"en": "On the first of May."
+					},
+					{
+						"de": "Da hat ganz Deutschland frei.",
+						"en": "All of Germany has the day off then."
+					},
+					{
+						"de": "Die Geschäfte sind zu.",
+						"en": "The shops are closed."
+					},
+					{
+						"de": "Wer Geburtstag hat, bringt den Kuchen.",
+						"en": "Whoever has the birthday brings the cake."
+					},
+					{
+						"de": "Der Wievielte ist heute?",
+						"en": "What is the date today?"
+					},
+					{
+						"de": "Am Wochenende",
+						"en": "At the weekend"
+					},
+					{
+						"de": "Alles Gute!",
+						"en": "All the best!"
 					}
 				]
 			},
@@ -5866,7 +7167,8 @@
 							"after": "."
 						}
 					],
-					"note": "About you."
+					"note": "About you.",
+					"model": "Mein Geburtstag ist im Juni. Am Wochenende schlafe ich lange."
 				},
 				{
 					"title": "Find the mistake",
@@ -5886,6 +7188,249 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs (some split: kaufe … ein)",
+						"items": [
+							{
+								"de": "einladen",
+								"en": "to invite",
+								"eg": "Ich *lade* dich *ein*."
+							},
+							{
+								"de": "mitbringen",
+								"en": "to bring along",
+								"eg": "*Bring* einen Salat *mit*!"
+							},
+							{
+								"de": "backen",
+								"en": "to bake",
+								"eg": "Ich *backe* dir eine Torte."
+							},
+							{
+								"de": "schenken",
+								"en": "to give (as a present)",
+								"eg": "Was *schenkst* du Maya?"
+							},
+							{
+								"de": "gratulieren",
+								"en": "to congratulate",
+								"eg": "Alle *gratulieren* Maya."
+							},
+							{
+								"de": "planen",
+								"en": "to plan",
+								"eg": "Lena *plant* das Jahr."
+							},
+							{
+								"de": "regnen",
+								"en": "to rain",
+								"eg": "Im November *regnet* es."
+							},
+							{
+								"de": "schneien",
+								"en": "to snow",
+								"eg": "Im Januar *schneit* es."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "arm",
+								"en": "poor",
+								"eg": "*Arme* Lena!"
+							},
+							{
+								"de": "ganz",
+								"en": "whole, all of",
+								"eg": "*Ganz* Deutschland hat frei."
+							},
+							{
+								"de": "letzte",
+								"en": "last",
+								"eg": "*Letzte* Woche war Ostern."
+							},
+							{
+								"de": "sonnig",
+								"en": "sunny",
+								"eg": "Der Mai ist *sonnig*."
+							},
+							{
+								"de": "herzlich",
+								"en": "warm, heartfelt",
+								"eg": "*Herzlichen* Glückwunsch!"
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "natürlich",
+								"en": "of course",
+								"eg": "*Natürlich* komme ich."
+							},
+							{
+								"de": "bald",
+								"en": "soon",
+								"eg": "Mein Geburtstag ist *bald*."
+							},
+							{
+								"de": "übermorgen",
+								"en": "the day after tomorrow",
+								"eg": "*Übermorgen* ist Samstag."
+							},
+							{
+								"de": "jedes Jahr",
+								"en": "every year",
+								"eg": "*Jedes Jahr* am ersten Mai."
+							},
+							{
+								"de": "für alle",
+								"en": "for everyone",
+								"eg": "Kuchen *für alle*."
+							},
+							{
+								"de": "das Datum",
+								"en": "date",
+								"eg": "Welches *Datum* ist heute?"
+							},
+							{
+								"de": "die Jahreszeit",
+								"en": "season",
+								"eg": "Der Winter ist eine *Jahreszeit*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: lade · backe · regnet · schenkst · bald · natürlich.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "zehn Freunde ein.",
+							"answer": "lade"
+						},
+						{
+							"before": "Ich",
+							"after": "eine Torte.",
+							"answer": "backe"
+						},
+						{
+							"before": "Im November",
+							"after": "es jeden Tag.",
+							"answer": "regnet"
+						},
+						{
+							"before": "Was",
+							"after": "du Maya zum Geburtstag?",
+							"answer": "schenkst"
+						},
+						{
+							"before": "Der Geburtstag ist",
+							"after": ": am Samstag!",
+							"answer": "bald"
+						},
+						{
+							"before": "Kommst du? –",
+							"after": "!",
+							"answer": "Natürlich"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 4, without looking back: write the time in words, the German way.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "9:30",
+							"answer": "halb zehn"
+						},
+						{
+							"prompt": "14:15",
+							"answer": "Viertel nach zwei"
+						},
+						{
+							"prompt": "7:45",
+							"answer": "Viertel vor acht"
+						},
+						{
+							"prompt": "20:00 (on the radio)",
+							"answer": "zwanzig Uhr"
+						},
+						{
+							"prompt": "At what time? (ask)",
+							"answer": "Um wie viel Uhr?"
+						},
+						{
+							"prompt": "The train leaves at 8.",
+							"answer": "Der Zug fährt um acht."
+						},
+						{
+							"prompt": "in the morning (-s word)",
+							"answer": "morgens"
+						},
+						{
+							"prompt": "in the evening (-s word)",
+							"answer": "abends"
+						}
+					]
+				},
+				"write": {
+					"title": "Die Einladung",
+					"intro": "An invitation has four facts: what, when, where, and what to bring. Read Maya’s, then write one for a party of your own.",
+					"model": {
+						"by": "Maya schreibt",
+						"de": "Liebe Lena, am ersten Mai habe ich Geburtstag. Ich feiere am Samstag um sieben. Wir feiern bei mir zu Hause. Bring bitte einen Salat mit! Max kommt auch. Ich freue mich! Liebe Grüße, Maya",
+						"en": "Dear Lena, my birthday is on the first of May. I am celebrating on Saturday at seven. We are celebrating at my place. Please bring a salad! Max is coming too. I am looking forward to it! Love, Maya"
+					},
+					"task": {
+						"title": "Deine Einladung",
+						"instruction": "A greeting, four sentences (what, when, where, what to bring), a goodbye.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Lieber Omar, am zwölften Juni habe ich Geburtstag. Ich feiere am Freitag um acht. Wir feiern im Park. Bring bitte etwas zu trinken mit! Alle kommen. Liebe Grüße, Sara",
+						"items": [
+							{
+								"before": "Liebe / Lieber",
+								"after": ""
+							},
+							{
+								"before": "Am",
+								"after": ""
+							},
+							{
+								"before": "Ich feiere am",
+								"after": ""
+							},
+							{
+								"before": "Wir feiern",
+								"after": ""
+							},
+							{
+								"before": "Bring bitte",
+								"after": ""
+							},
+							{
+								"before": "Liebe Grüße,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"the date with *am* and -ten: am ersten Mai",
+						"the time with *um*, the day with *am*",
+						"*mitbringen* splits in two: Bring … *mit* (chapter 6 explains why)"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Anna leaves Tom a phone message: when, where, how much. Listen twice, then do the exercise about it."
 			},
@@ -5896,7 +7441,7 @@
 				"name the days, the months and the seasons",
 				"say when with um, am and im",
 				"say a date: am dritten Oktober",
-				"read a calendar with its public holidays"
+				"read a timetable: the day, the hour, the subject"
 			],
 			"opener": {
 				"photo": "b2a12_woche_opener",
@@ -5970,7 +7515,15 @@
 						"y": 68,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "The Christmas market in Münster, in December, in the evening.",
+					"questions": [
+						"Which month is it?",
+						"What time is it? Guess!",
+						"What do you buy here?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Am ersten Mai",
@@ -6052,7 +7605,7 @@
 				"tasks": [
 					{
 						"title": "Richtig oder falsch?",
-						"instruction": "Circle what the text says.",
+						"instruction": "Circle what the text says. (das Geburtstagskind = the person whose birthday it is; der Chef = the boss)",
 						"kind": "circle",
 						"cols": 1,
 						"items": [
@@ -6105,7 +7658,7 @@
 					},
 					{
 						"title": "Wann?",
-						"instruction": "Write each date in figures: 1. Mai.",
+						"instruction": "Write each date in figures: 1. Mai. (Maya kauft ein = Maya does the shopping)",
 						"kind": "write",
 						"cols": 2,
 						"items": [
@@ -6132,7 +7685,7 @@
 			"document": {
 				"photo": "b2a12_woche_plan",
 				"caption": "Der Stundenplan: Was ist am Montag?",
-				"intro": "A school timetable, filled in by hand on the first day of school. The subjects are only short forms: *D* is Deutsch, *M* Mathe, *E* Englisch. The days are short too, *Mo* to *Sa*.",
+				"intro": "A school timetable, filled in by hand on the first day of school. The subjects are only short forms: *D* is Deutsch, *M* Mathe, *E* Englisch. The days are short too, *Mo* to *Sa*. *Die Stunde* is a lesson here: in der ersten Stunde = in the first lesson.",
 				"fact": "German school days often used to end at lunchtime, and many still do. And *Hitzefrei* is real: on a very hot day, school can send you home.",
 				"tasks": [
 					{
@@ -6212,7 +7765,8 @@
 							}
 						]
 					}
-				]
+				],
+				"tall": true
 			}
 		},
 		{
@@ -6284,6 +7838,18 @@
 						"for": "Übung 5 · Your day",
 						"note": "Say your day out loud after the recording."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_wann_praepositionen",
+						"for": "Weißt du noch? · chapter 5",
+						"note": "The rule of chapter 5 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -6325,7 +7891,7 @@
 							},
 							{
 								"de": "der Keller",
-								"pl": "–",
+								"pl": "die Keller",
 								"en": "cellar",
 								"image": "keller"
 							},
@@ -6367,7 +7933,7 @@
 							},
 							{
 								"de": "das Fenster",
-								"pl": "–",
+								"pl": "die Fenster",
 								"en": "window",
 								"image": "fenster"
 							},
@@ -6384,7 +7950,7 @@
 						"items": [
 							{
 								"de": "der Wecker",
-								"pl": "–",
+								"pl": "die Wecker",
 								"en": "alarm clock",
 								"image": "wecker"
 							},
@@ -6402,13 +7968,13 @@
 							},
 							{
 								"de": "das Brötchen",
-								"pl": "–",
+								"pl": "die Brötchen",
 								"en": "bread roll",
 								"image": "broetchen"
 							},
 							{
 								"de": "der Bäcker",
-								"pl": "–",
+								"pl": "die Bäcker",
 								"en": "baker",
 								"image": "baecker"
 							},
@@ -6432,7 +7998,7 @@
 							},
 							{
 								"de": "das Mittagessen",
-								"pl": "–",
+								"pl": "die Mittagessen",
 								"en": "lunch",
 								"image": "mittagessen"
 							},
@@ -6444,7 +8010,7 @@
 							},
 							{
 								"de": "der Fernseher",
-								"pl": "–",
+								"pl": "die Fernseher",
 								"en": "TV set",
 								"image": "fernseher"
 							},
@@ -6455,6 +8021,40 @@
 								"image": "bett"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich stehe um sieben auf.",
+						"en": "I get up at seven."
+					},
+					{
+						"de": "Sie stehen heute spät auf.",
+						"en": "You are getting up late today."
+					},
+					{
+						"de": "Ich mache das Licht an.",
+						"en": "I turn the light on."
+					},
+					{
+						"de": "Er ruft seine Mutter an.",
+						"en": "He calls his mother."
+					},
+					{
+						"de": "Ich kaufe samstags ein.",
+						"en": "I shop on Saturdays."
+					},
+					{
+						"de": "Abends sehe ich fern.",
+						"en": "In the evening I watch TV."
+					},
+					{
+						"de": "Was machen Sie den ganzen Tag?",
+						"en": "What do you do all day?"
+					},
+					{
+						"de": "Es ist erst halb neun.",
+						"en": "It is only half past eight."
 					}
 				]
 			},
@@ -6804,7 +8404,7 @@
 						{
 							"kind": "tiles",
 							"title": "Five more for the day",
-							"cols": 5,
+							"cols": 3,
 							"small": true,
 							"tiles": [
 								{
@@ -6827,7 +8427,8 @@
 									"big": "anfangen",
 									"word": "to begin"
 								}
-							]
+							],
+							"note": "anfangen changes its vowel: es *fängt* an."
 						},
 						{
 							"kind": "words",
@@ -7048,11 +8649,12 @@
 							"after": "."
 						}
 					],
-					"note": "About you — the front part at the end."
+					"note": "About you — the front part at the end.",
+					"model": "Ich stehe um sechs auf. Am Abend sehe ich fern."
 				},
 				{
 					"title": "Find the mistake",
-					"instruction": "One word is wrong in each sentence. Write the sentence correctly.",
+					"instruction": "The word order is wrong in each sentence. Write the sentence correctly.",
 					"kind": "write",
 					"items": [
 						{
@@ -7068,6 +8670,251 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "aufstehen",
+								"en": "to get up",
+								"eg": "Ich *stehe* um sieben *auf*."
+							},
+							{
+								"de": "aufwachen",
+								"en": "to wake up",
+								"eg": "Ich *wache* um sechs *auf*."
+							},
+							{
+								"de": "anrufen",
+								"en": "to phone",
+								"eg": "Ich *rufe* dich morgen *an*."
+							},
+							{
+								"de": "fernsehen",
+								"en": "to watch TV",
+								"eg": "Abends *sehe* ich *fern*."
+							},
+							{
+								"de": "einschlafen",
+								"en": "to fall asleep",
+								"eg": "Um elf *schlafe* ich *ein*."
+							},
+							{
+								"de": "weinen",
+								"en": "to cry",
+								"eg": "Sie *weint*, er *weint*."
+							},
+							{
+								"de": "den Müll rausbringen",
+								"en": "to take out the rubbish",
+								"eg": "Maya *bringt den Müll raus*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "still",
+								"en": "silent",
+								"eg": "Nachts ist der Hof *still*."
+							},
+							{
+								"de": "neugierig",
+								"en": "curious, nosy",
+								"eg": "Frau Huber ist *neugierig*."
+							},
+							{
+								"de": "wach",
+								"en": "awake",
+								"eg": "Um drei bin ich *wach*."
+							},
+							{
+								"de": "einsam",
+								"en": "lonely",
+								"eg": "Der Mann ist *einsam*."
+							},
+							{
+								"de": "fleißig",
+								"en": "hard-working",
+								"eg": "Der Bäcker ist *fleißig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "erst",
+								"en": "only, not until",
+								"eg": "Es ist *erst* halb neun."
+							},
+							{
+								"de": "sonst",
+								"en": "usually, otherwise",
+								"eg": "*Sonst* stehen Sie um acht auf."
+							},
+							{
+								"de": "samstags",
+								"en": "on Saturdays",
+								"eg": "Sie kaufen *samstags* ein."
+							},
+							{
+								"de": "jeden Abend",
+								"en": "every evening",
+								"eg": "Er ruft *jeden Abend* an."
+							},
+							{
+								"de": "den ganzen Tag",
+								"en": "all day",
+								"eg": "Was machen Sie *den ganzen Tag*?"
+							},
+							{
+								"de": "unter dem Dach",
+								"en": "under the roof",
+								"eg": "Er wohnt *unter dem Dach*."
+							},
+							{
+								"de": "der Alltag",
+								"en": "everyday life",
+								"eg": "Das ist mein *Alltag*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: stehe · rufe · erst · neugierig · wach · samstags.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "um sechs auf.",
+							"answer": "stehe"
+						},
+						{
+							"before": "Ich",
+							"after": "meine Mutter jeden Sonntag an.",
+							"answer": "rufe"
+						},
+						{
+							"before": "Es ist",
+							"after": "acht. Wir haben Zeit.",
+							"answer": "erst"
+						},
+						{
+							"before": "Frau Huber sieht alles. Sie ist sehr",
+							"after": ".",
+							"answer": "neugierig"
+						},
+						{
+							"before": "Um drei Uhr nachts bin ich",
+							"after": ".",
+							"answer": "wach"
+						},
+						{
+							"before": "Maya kauft",
+							"after": "ein, immer fünf vor acht.",
+							"answer": "samstags"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 5, without looking back: write um, am or im, or the date.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Kurs beginnt",
+							"after": "acht.",
+							"answer": "um"
+						},
+						{
+							"before": "",
+							"after": "Montag arbeite ich.",
+							"answer": "Am"
+						},
+						{
+							"before": "",
+							"after": "Sommer ist es warm.",
+							"answer": "Im"
+						},
+						{
+							"before": "",
+							"after": "Wochenende schlafe ich lange.",
+							"answer": "Am"
+						},
+						{
+							"before": "1. Mai: am",
+							"after": "Mai",
+							"answer": "ersten"
+						},
+						{
+							"before": "3. Oktober: am",
+							"after": "Oktober",
+							"answer": "dritten"
+						},
+						{
+							"before": "Montag, Dienstag,",
+							"after": ", Donnerstag",
+							"answer": "Mittwoch"
+						},
+						{
+							"before": "Januar, Februar,",
+							"after": ", April",
+							"answer": "März"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Tag",
+					"intro": "Say a whole day in six sentences, each one starting with the time. Read Lena’s night-shift day, then write yours.",
+					"model": {
+						"by": "Lena schreibt",
+						"de": "Um sieben komme ich von der Arbeit zurück. Um halb acht frühstücke ich und sehe fern. Um neun schlafe ich ein. Um fünf stehe ich auf. Abends rufe ich Maya an. Um elf fängt meine Arbeit wieder an.",
+						"en": "At seven I come back from work. At half past seven I have breakfast and watch TV. At nine I fall asleep. At five I get up. In the evening I call Maya. At eleven my work starts again."
+					},
+					"task": {
+						"title": "Dein Tag",
+						"instruction": "Six sentences, the time first.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Um sechs stehe ich auf. Um sieben fahre ich zur Arbeit. Am Mittag esse ich im Büro. Am Nachmittag rufe ich meine Mutter an. Abends sehe ich fern. Um elf mache ich das Licht aus.",
+						"items": [
+							{
+								"before": "Um",
+								"after": ""
+							},
+							{
+								"before": "Um",
+								"after": ""
+							},
+							{
+								"before": "Am Mittag",
+								"after": ""
+							},
+							{
+								"before": "Am Nachmittag",
+								"after": ""
+							},
+							{
+								"before": "Abends",
+								"after": ""
+							},
+							{
+								"before": "Um",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"time first, then the verb: Um sieben *stehe* ich …",
+						"the front part at the very end: … *auf*",
+						"after a helper the verb stays whole: Ich muss um sechs *aufstehen*"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A dictation about one ordinary day. Listen a line at a time and write it down, then check it in the app."
 			},
@@ -7095,12 +8942,12 @@
 						"en": "lamp",
 						"image": "lampe",
 						"x": 42,
-						"y": 8,
+						"y": 11,
 						"side": "right"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 68,
@@ -7136,8 +8983,8 @@
 					},
 					{
 						"de": "die Bank",
-						"pl": "-en",
-						"en": "bench",
+						"pl": "die Bänke",
+						"en": "bench (a bank is also die Bank, pl. -en)",
 						"image": "bank",
 						"x": 45,
 						"y": 84,
@@ -7151,7 +8998,15 @@
 						"y": 93,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A back courtyard in Berlin, in the morning. Who sits here in the evening?",
+					"questions": [
+						"What colour is the wall?",
+						"Who lives behind the window?",
+						"What do you do in the morning?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Frau Huber weiß alles",
@@ -7270,7 +9125,7 @@
 					},
 					{
 						"title": "Wer macht das?",
-						"instruction": "Write the whole sentence from the text, with the front part at the end.",
+						"instruction": "Write the whole sentence from the text. Its verb is in two parts: the second part stands at the end (stehen … auf).",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -7429,6 +9284,18 @@
 						"for": "Übung 8 · Your way",
 						"note": "How a whole city goes by bike: read and answer."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_trennbare",
+						"for": "Weißt du noch? · chapter 6",
+						"note": "The rule of chapter 6 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -7567,7 +9434,7 @@
 								"de": "die Bank",
 								"pl": "-en",
 								"en": "bank",
-								"image": "bank"
+								"image": "cpd_bank"
 							},
 							{
 								"de": "die Post",
@@ -7595,7 +9462,7 @@
 							},
 							{
 								"de": "der Schlüssel",
-								"pl": "–",
+								"pl": "die Schlüssel",
 								"en": "key",
 								"image": "schluessel"
 							},
@@ -7610,6 +9477,40 @@
 								"en": "straight on"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Wohin fahren wir zuerst?",
+						"en": "Where are we going first?"
+					},
+					{
+						"de": "Zum Dom.",
+						"en": "To the cathedral."
+					},
+					{
+						"de": "Wo ist mein Fahrrad?",
+						"en": "Where is my bike?"
+					},
+					{
+						"de": "Wie sieht es aus?",
+						"en": "What does it look like?"
+					},
+					{
+						"de": "Sieh mal!",
+						"en": "Look!"
+					},
+					{
+						"de": "Wie komme ich zum Bahnhof?",
+						"en": "How do I get to the station?"
+					},
+					{
+						"de": "Ohne das Fahrrad kann ich nicht zum Bahnhof.",
+						"en": "Without the bike I cannot get to the station."
+					},
+					{
+						"de": "Seit drei Jahren.",
+						"en": "For three years."
 					}
 				]
 			},
@@ -7687,7 +9588,7 @@
 									"ohne die Kinder"
 								]
 							],
-							"note": "Only the der column changes — like the object in topic 1. Also *einen, keinen, meinen*."
+							"note": "Only the der column changes — like the object in chapter 1. Also *einen, keinen, meinen*."
 						},
 						{
 							"kind": "columns",
@@ -8168,14 +10069,14 @@
 						},
 						{
 							"before": "Wir spielen gegen",
-							"after": ". (ihr)",
-							"answer": "euch"
+							"after": ". (er)",
+							"answer": "ihn"
 						}
 					]
 				},
 				{
-					"title": "nach, ins or zum?",
-					"instruction": "Write the right word.",
+					"title": "nach, ins, zum or zu?",
+					"instruction": "Write the right word. To a person it is *zu*: zu Anna.",
 					"kind": "gaps",
 					"items": [
 						{
@@ -8334,9 +10235,293 @@
 							"after": "."
 						}
 					],
-					"note": "About you — a der-word takes den."
+					"note": "About you — a der-word takes den.",
+					"model": "Ich trinke Kaffee ohne Zucker. Ich kaufe ein Geschenk für meine Mutter."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "abschließen",
+								"en": "to lock",
+								"eg": "Ich *schließe* das Fahrrad *ab*."
+							},
+							{
+								"de": "abbiegen",
+								"en": "to turn (off)",
+								"eg": "An der Ampel *biegen* Sie links *ab*."
+							},
+							{
+								"de": "abholen",
+								"en": "to pick up",
+								"eg": "Ich *hole* dich am Bahnhof *ab*."
+							},
+							{
+								"de": "mitnehmen",
+								"en": "to take along",
+								"eg": "Ich *nehme* den Stadtplan *mit*."
+							},
+							{
+								"de": "parken",
+								"en": "to park",
+								"eg": "Hier darf man nicht *parken*."
+							},
+							{
+								"de": "aussehen",
+								"en": "to look (like)",
+								"eg": "Wie *sieht* dein Fahrrad *aus*?"
+							},
+							{
+								"de": "zu Fuß gehen",
+								"en": "to walk, to go on foot",
+								"eg": "Ich *gehe zu Fuß*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "sicher",
+								"en": "safe; sure",
+								"eg": "Der Weg ist *sicher*."
+							},
+							{
+								"de": "gefährlich",
+								"en": "dangerous",
+								"eg": "Die Straße ist *gefährlich*."
+							},
+							{
+								"de": "verboten",
+								"en": "forbidden",
+								"eg": "Parken ist hier *verboten*."
+							},
+							{
+								"de": "nass",
+								"en": "wet",
+								"eg": "Mein Fahrrad ist *nass*."
+							},
+							{
+								"de": "gesperrt",
+								"en": "closed off",
+								"eg": "Die Brücke ist *gesperrt*."
+							},
+							{
+								"de": "eilig",
+								"en": "in a hurry",
+								"eg": "Ich habe es *eilig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "unterwegs",
+								"en": "on the way, out and about",
+								"eg": "Ich bin *unterwegs*."
+							},
+							{
+								"de": "gegenüber",
+								"en": "opposite",
+								"eg": "Die Post ist *gegenüber*."
+							},
+							{
+								"de": "an der Ecke",
+								"en": "at the corner",
+								"eg": "Das Café ist *an der Ecke*."
+							},
+							{
+								"de": "bis zur Ampel",
+								"en": "as far as the traffic lights",
+								"eg": "Gehen Sie *bis zur Ampel*."
+							},
+							{
+								"de": "tausend",
+								"en": "a thousand",
+								"eg": "Da stehen *tausend* Fahrräder."
+							},
+							{
+								"de": "die Kreuzung",
+								"en": "crossroads",
+								"eg": "An der *Kreuzung* links."
+							},
+							{
+								"de": "der Fußgänger",
+								"en": "pedestrian",
+								"eg": "Der Weg ist für *Fußgänger*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: schließe · biegen · hole · verboten · gegenüber · nass.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "mein Fahrrad immer ab.",
+							"answer": "schließe"
+						},
+						{
+							"before": "An der Ampel",
+							"after": "Sie links ab.",
+							"answer": "biegen"
+						},
+						{
+							"before": "Ich",
+							"after": "dich um acht am Bahnhof ab.",
+							"answer": "hole"
+						},
+						{
+							"before": "Hier darf man nicht parken. Das ist",
+							"after": ".",
+							"answer": "verboten"
+						},
+						{
+							"before": "Wo ist die Post? – Gleich",
+							"after": ".",
+							"answer": "gegenüber"
+						},
+						{
+							"before": "Es regnet. Mein Fahrrad ist",
+							"after": ".",
+							"answer": "nass"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 6 and A1.1, without looking back: circle the right words.",
+					"kind": "circle",
+					"cols": 1,
+					"items": [
+						{
+							"before": "Ich",
+							"options": [
+								"stehe um sieben auf",
+								"aufstehe um sieben"
+							],
+							"after": ".",
+							"answer": "stehe um sieben auf"
+						},
+						{
+							"before": "Lena",
+							"options": [
+								"kauft heute ein",
+								"einkauft heute"
+							],
+							"after": ".",
+							"answer": "kauft heute ein"
+						},
+						{
+							"before": "Ich muss um sechs",
+							"options": [
+								"aufstehen",
+								"stehen auf"
+							],
+							"after": ".",
+							"answer": "aufstehen"
+						},
+						{
+							"before": "Abends",
+							"options": [
+								"sieht sie",
+								"sie sieht"
+							],
+							"after": "fern.",
+							"answer": "sieht sie"
+						},
+						{
+							"before": "Ich rufe dich morgen",
+							"options": [
+								"an",
+								"auf"
+							],
+							"after": ".",
+							"answer": "an"
+						},
+						{
+							"before": "Um elf mache ich das Licht",
+							"options": [
+								"aus",
+								"ab"
+							],
+							"after": ".",
+							"answer": "aus"
+						},
+						{
+							"before": "Ich bin",
+							"options": [
+								"im",
+								"in der"
+							],
+							"after": "Büro.",
+							"answer": "im"
+						},
+						{
+							"before": "Ich bin",
+							"options": [
+								"beim",
+								"am"
+							],
+							"after": "Arzt.",
+							"answer": "beim"
+						}
+					]
+				},
+				"write": {
+					"title": "Der Weg zu mir",
+					"intro": "A friend is coming to see you and does not know the way. Read Lena’s message, then write the way to your own home: what to take, where to walk, where to turn, and where your house is.",
+					"model": {
+						"by": "Lena schreibt an Maya",
+						"de": "Hallo Maya! So kommst du zu mir: Du nimmst am Bahnhof die Straßenbahn 4 bis zur Haltestelle Dom. Dann gehst du durch den Park und über die Brücke. An der Ampel biegst du links ab. Mein Haus ist gegenüber vom Kino. Bis gleich!",
+						"en": "Hi Maya! This is how you get to me: at the station you take tram 4 to the stop Dom. Then you walk through the park and over the bridge. At the traffic lights you turn left. My house is opposite the cinema. See you in a moment!"
+					},
+					"task": {
+						"title": "Dein Weg",
+						"instruction": "A hello, four sentences, a goodbye.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hallo Omar! Du nimmst den Bus 12 bis zur Haltestelle Markt. Dann gehst du durch die Bahnhofstraße bis zur Ampel. An der Ecke biegst du rechts ab. Mein Haus ist neben der Apotheke. Bis gleich!",
+						"items": [
+							{
+								"before": "Hallo",
+								"after": ""
+							},
+							{
+								"before": "Du nimmst",
+								"after": ""
+							},
+							{
+								"before": "Dann gehst du",
+								"after": ""
+							},
+							{
+								"before": "An der",
+								"after": ""
+							},
+							{
+								"before": "Mein Haus ist",
+								"after": ""
+							},
+							{
+								"before": "Bis",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*durch den* Park, *über die* Brücke: *den* for a der-word",
+						"after *Dann* and *An der Ampel* the verb comes next",
+						"the front part last: Du biegst links *ab*"
+					]
+				}
+			},
 			"listen": {
 				"intro": "The station announcement again: where each train goes, and what to do when yours does not. Note every nach and von."
 			},
@@ -8421,7 +10606,15 @@
 						"y": 82,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "In front of the station in Münster: this is where the bicycles stand.",
+					"questions": [
+						"How many bicycles do you see? Guess!",
+						"What time is it?",
+						"How do you get to work?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Ein schwarzes Fahrrad",
@@ -8724,6 +10917,18 @@
 						"for": "Übung 6 · Say it in German",
 						"note": "Shopping and ordering phrases out loud."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_praepositionen",
+						"for": "Weißt du noch? · chapter 7",
+						"note": "The rule of chapter 7 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -8806,7 +11011,7 @@
 							},
 							{
 								"de": "das Messer",
-								"pl": "–",
+								"pl": "die Messer",
 								"en": "knife"
 							},
 							{
@@ -8817,13 +11022,13 @@
 							},
 							{
 								"de": "der Löffel",
-								"pl": "–",
+								"pl": "die Löffel",
 								"en": "spoon",
 								"image": "loeffel"
 							},
 							{
 								"de": "der Teller",
-								"pl": "–",
+								"pl": "die Teller",
 								"en": "plate",
 								"image": "cpd_teller"
 							}
@@ -8846,7 +11051,7 @@
 							},
 							{
 								"de": "der Kellner",
-								"pl": "–",
+								"pl": "die Kellner",
 								"en": "waiter",
 								"image": "kellner"
 							},
@@ -8902,6 +11107,40 @@
 								"en": "Enjoy your meal!"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich hätte gern ein kleines Bier.",
+						"en": "I would like a small beer."
+					},
+					{
+						"de": "Was ist eine Maß?",
+						"en": "What is a Maß?"
+					},
+					{
+						"de": "Bitte sehr.",
+						"en": "Here you are."
+					},
+					{
+						"de": "Können Sie mir bitte helfen?",
+						"en": "Can you help me, please?"
+					},
+					{
+						"de": "Gern. Ich helfe Ihnen.",
+						"en": "Gladly. I will help you."
+					},
+					{
+						"de": "Doch. Das darf ich.",
+						"en": "Yes, I may. (contradicting a no)"
+					},
+					{
+						"de": "Die Rechnung, bitte.",
+						"en": "The bill, please."
+					},
+					{
+						"de": "Getrennt, bitte.",
+						"en": "Separately, please."
 					}
 				]
 			},
@@ -8974,6 +11213,12 @@
 								]
 							],
 							"note": "Stimmt so: keep the change."
+						},
+						{
+							"kind": "box",
+							"tone": "tip",
+							"title": "Können Sie or Könnten Sie?",
+							"text": "Both are polite. *Können Sie mir helfen?* is the everyday form; *Könnten Sie …?* is one step softer, for a stranger or an office. *Könnte ich …?* asks for yourself: Könnte ich bitte bezahlen?"
 						},
 						{
 							"kind": "box",
@@ -9351,7 +11596,7 @@
 				},
 				{
 					"title": "Ein Gast im Café",
-					"instruction": "Listen to the guest and the waiter, and complete the sentences. No phone? Ask someone to read you the key.",
+					"instruction": "Listen to the guest and the waiter, and complete the sentences. No phone? Read the lines in the key once, cover them, and write from memory.",
 					"listen": true,
 					"kind": "gaps",
 					"items": [
@@ -9387,7 +11632,8 @@
 							"after": "."
 						}
 					],
-					"note": "About you — einen before a der-word."
+					"note": "About you — einen before a der-word.",
+					"model": "Ich hätte gern einen Tee."
 				},
 				{
 					"title": "Say it in German",
@@ -9407,6 +11653,247 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "anstoßen",
+								"en": "to clink glasses",
+								"eg": "Prost! Wir *stoßen an*."
+							},
+							{
+								"de": "recht haben",
+								"en": "to be right",
+								"eg": "Er *hat recht*."
+							},
+							{
+								"de": "sich setzen",
+								"en": "to sit down",
+								"eg": "*Setzen* Sie *sich*!"
+							},
+							{
+								"de": "reichen",
+								"en": "to be enough",
+								"eg": "Danke, das *reicht*."
+							},
+							{
+								"de": "stören",
+								"en": "to disturb",
+								"eg": "Entschuldigung, *störe* ich?"
+							},
+							{
+								"de": "bedienen",
+								"en": "to serve",
+								"eg": "Der Kellner *bedient* uns."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "durstig",
+								"en": "thirsty",
+								"eg": "Ich bin *durstig*."
+							},
+							{
+								"de": "hungrig",
+								"en": "hungry",
+								"eg": "Max ist *hungrig*."
+							},
+							{
+								"de": "salzig",
+								"en": "salty",
+								"eg": "Die Brezel ist *salzig*."
+							},
+							{
+								"de": "scharf",
+								"en": "spicy, hot",
+								"eg": "Der Senf ist *scharf*."
+							},
+							{
+								"de": "hausgemacht",
+								"en": "home-made",
+								"eg": "Der Kuchen ist *hausgemacht*."
+							},
+							{
+								"de": "kühl",
+								"en": "cool",
+								"eg": "Das Bier ist *kühl*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "doch",
+								"en": "yes (after a no)",
+								"eg": "Das darfst du nicht! – *Doch*!"
+							},
+							{
+								"de": "draußen · drinnen",
+								"en": "outside · inside",
+								"eg": "Wir sitzen *draußen*."
+							},
+							{
+								"de": "von zu Hause",
+								"en": "from home",
+								"eg": "Mein Käse ist *von zu Hause*."
+							},
+							{
+								"de": "Zum Wohl!",
+								"en": "Cheers! (polite)",
+								"eg": "*Zum Wohl*, Frau Huber!"
+							},
+							{
+								"de": "die Maß",
+								"en": "a litre of beer",
+								"eg": "Eine *Maß*, bitte."
+							},
+							{
+								"de": "die Hälfte",
+								"en": "half",
+								"eg": "Er trinkt die *Hälfte*."
+							},
+							{
+								"de": "die Selbstbedienung",
+								"en": "self-service",
+								"eg": "Hier ist *Selbstbedienung*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: Doch · Hälfte · stoßen · salzig · durstig · Selbstbedienung.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Das darfst du hier nicht! –",
+							"after": ", das darf ich.",
+							"answer": "Doch"
+						},
+						{
+							"before": "Er trinkt die",
+							"after": ". Jetzt ist es ein kleines Bier.",
+							"answer": "Hälfte"
+						},
+						{
+							"before": "Prost! Wir",
+							"after": "an.",
+							"answer": "stoßen"
+						},
+						{
+							"before": "Die Brezel ist sehr",
+							"after": ".",
+							"answer": "salzig"
+						},
+						{
+							"before": "Es ist heiß und ich bin",
+							"after": ".",
+							"answer": "durstig"
+						},
+						{
+							"before": "Im Biergarten holt man das Bier selbst. Das ist",
+							"after": ".",
+							"answer": "Selbstbedienung"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 7, without looking back: write the missing word.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Das Geschenk ist für",
+							"after": "Lehrer. (der Lehrer)",
+							"answer": "den"
+						},
+						{
+							"before": "Kaffee",
+							"after": "Milch, bitte. (without)",
+							"answer": "ohne"
+						},
+						{
+							"before": "Wir gehen",
+							"after": "den Park. (through)",
+							"answer": "durch"
+						},
+						{
+							"before": "Das ist für",
+							"after": ". (du)",
+							"answer": "dich"
+						},
+						{
+							"before": "Ich fahre",
+							"after": "Berlin.",
+							"answer": "nach"
+						},
+						{
+							"before": "Ich gehe",
+							"after": "Kino.",
+							"answer": "ins"
+						},
+						{
+							"before": "Ich gehe",
+							"after": "Arzt.",
+							"answer": "zum"
+						},
+						{
+							"before": "Ich gehe",
+							"after": "Hause.",
+							"answer": "nach"
+						}
+					]
+				},
+				"write": {
+					"title": "Einen Tisch reservieren",
+					"intro": "To a restaurant you write the polite way: three chunks do all the work. Read Max’s message, then reserve a table yourself: for how many, when, and one wish.",
+					"model": {
+						"by": "Max schreibt an das Gasthaus",
+						"de": "Guten Tag! Ich hätte gern einen Tisch für vier Personen, am Freitag um acht. Könnten Sie mir bitte einen Tisch im Garten geben? Wir würden gern draußen sitzen. Vielen Dank! Mit freundlichen Grüßen, Max Bell",
+						"en": "Hello! I would like a table for four people, on Friday at eight. Could you please give me a table in the garden? We would like to sit outside. Many thanks! Yours sincerely, Max Bell"
+					},
+					"task": {
+						"title": "Deine Reservierung",
+						"instruction": "Four sentences and a polite ending.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Guten Tag! Ich hätte gern einen Tisch für zwei Personen, am Samstag um sieben. Könnten Sie mir bitte einen ruhigen Tisch geben? Wir würden gern am Fenster sitzen. Mit freundlichen Grüßen, Ana Silva",
+						"items": [
+							{
+								"before": "Guten Tag! Ich hätte gern",
+								"after": ""
+							},
+							{
+								"before": "am",
+								"after": ""
+							},
+							{
+								"before": "Könnten Sie",
+								"after": ""
+							},
+							{
+								"before": "Wir würden gern",
+								"after": ""
+							},
+							{
+								"before": "Mit freundlichen Grüßen,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*Ich hätte gern* + what you want, *einen* for a der-word",
+						"*Könnten Sie* …? with the verb at the end",
+						"*Sie*, and *Mit freundlichen Grüßen* to close"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A guest orders cake and coffee, then pays. Listen for what is ordered and what it costs."
 			},
@@ -9482,7 +11969,15 @@
 						"y": 88,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "A beer garden in the morning. At eleven a hundred people sit here.",
+					"questions": [
+						"How many chairs do you see? Guess!",
+						"What is blue?",
+						"What do you eat here?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Ein kleines Bier",
@@ -9710,7 +12205,8 @@
 								"before": "Können Sie mir bitte",
 								"after": "bringen?"
 							}
-						]
+						],
+						"model": "Ich hätte gern eine Suppe. Können Sie mir bitte ein Glas Wasser bringen?"
 					}
 				]
 			}
@@ -9778,6 +12274,18 @@
 						"quiz": "quest_a1_2_hoeren_arzt",
 						"for": "Übung 5 · Beim Arzt",
 						"note": "The doctor’s visit again: listen and answer."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_hoeflich",
+						"for": "Weißt du noch? · chapter 8",
+						"note": "The rule of chapter 8 once more, a week after you met it."
 					}
 				]
 			},
@@ -9850,7 +12358,7 @@
 							},
 							{
 								"de": "der Rücken",
-								"pl": "–",
+								"pl": "die Rücken",
 								"en": "back",
 								"image": "ruecken"
 							},
@@ -9862,7 +12370,7 @@
 							},
 							{
 								"de": "das Knie",
-								"pl": "–",
+								"pl": "die Knie",
 								"en": "knee"
 							},
 							{
@@ -9896,7 +12404,7 @@
 							},
 							{
 								"de": "das Wartezimmer",
-								"pl": "–",
+								"pl": "die Wartezimmer",
 								"en": "waiting room",
 								"image": "wartezimmer"
 							},
@@ -9932,7 +12440,7 @@
 							},
 							{
 								"de": "das Thermometer",
-								"pl": "–",
+								"pl": "die Thermometer",
 								"en": "thermometer",
 								"image": "thermometer"
 							},
@@ -9972,6 +12480,40 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Was kann ich für Sie tun?",
+						"en": "What can I do for you?"
+					},
+					{
+						"de": "Mein Kopf tut weh.",
+						"en": "My head hurts."
+					},
+					{
+						"de": "Haben Sie Fieber?",
+						"en": "Do you have a temperature?"
+					},
+					{
+						"de": "Ich bin krank.",
+						"en": "I am ill."
+					},
+					{
+						"de": "Ich brauche einen Termin.",
+						"en": "I need an appointment."
+					},
+					{
+						"de": "Seit wann haben Sie das?",
+						"en": "How long have you had it?"
+					},
+					{
+						"de": "Seit gestern.",
+						"en": "Since yesterday."
+					},
+					{
+						"de": "Sie müssen im Bett bleiben.",
+						"en": "You must stay in bed."
+					}
 				]
 			},
 			"grammar": [
@@ -10007,7 +12549,7 @@
 								],
 								[
 									"der Bauch",
-									"die Schulter",
+									"die Schulter (shoulder)",
 									"das Ohr"
 								],
 								[
@@ -10303,7 +12845,7 @@
 									"Take one tablet three times a day."
 								]
 							],
-							"note": "The helper in second place, the real verb at the end, as on the course in chapter 3."
+							"note": "The helper in second place, the real verb at the end, as on the course in chapter 3.Careful: *müssen nicht* is “need not”, *dürfen nicht* is “must not”. *Nehmen Sie …* is an order, the polite way; chapter 11 has the rule."
 						},
 						{
 							"kind": "columns",
@@ -10573,7 +13115,7 @@
 						},
 						{
 							"before": "Ich",
-							"after": "um zehn in die Praxis kommen.",
+							"after": "um zehn in die Praxis kommen. (have to)",
 							"answer": "muss"
 						}
 					]
@@ -10604,6 +13146,285 @@
 					]
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "husten",
+								"en": "to cough",
+								"eg": "Ich *huste* seit drei Tagen."
+							},
+							{
+								"de": "atmen",
+								"en": "to breathe",
+								"eg": "*Atmen* Sie tief!"
+							},
+							{
+								"de": "untersuchen",
+								"en": "to examine",
+								"eg": "Die Ärztin *untersucht* Max."
+							},
+							{
+								"de": "verschreiben",
+								"en": "to prescribe",
+								"eg": "Sie *verschreibt* Tabletten."
+							},
+							{
+								"de": "fehlen",
+								"en": "to be wrong (with you)",
+								"eg": "Was *fehlt* Ihnen?"
+							},
+							{
+								"de": "sich fühlen",
+								"en": "to feel",
+								"eg": "Ich *fühle* mich nicht gut."
+							},
+							{
+								"de": "krankschreiben",
+								"en": "to sign someone off sick",
+								"eg": "Die Ärztin *schreibt* ihn *krank*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "schlimm",
+								"en": "bad, serious",
+								"eg": "Ist es *schlimm*?"
+							},
+							{
+								"de": "erkältet",
+								"en": "having a cold",
+								"eg": "Ich bin *erkältet*."
+							},
+							{
+								"de": "schwach",
+								"en": "weak",
+								"eg": "Ich bin müde und *schwach*."
+							},
+							{
+								"de": "blass",
+								"en": "pale",
+								"eg": "Du bist so *blass*!"
+							},
+							{
+								"de": "besser",
+								"en": "better",
+								"eg": "Heute geht es mir *besser*."
+							},
+							{
+								"de": "dringend",
+								"en": "urgent",
+								"eg": "Es ist *dringend*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "täglich",
+								"en": "daily; dreimal täglich = three times a day",
+								"eg": "Dreimal *täglich* eine Tablette."
+							},
+							{
+								"de": "die Schmerzen",
+								"en": "pain",
+								"eg": "Ich habe *Schmerzen*."
+							},
+							{
+								"de": "die Erkältung",
+								"en": "a cold",
+								"eg": "Ich habe eine *Erkältung*."
+							},
+							{
+								"de": "die Grippe",
+								"en": "flu",
+								"eg": "Im Winter haben viele die *Grippe*."
+							},
+							{
+								"de": "der Notfall",
+								"en": "emergency",
+								"eg": "Das ist ein *Notfall*!"
+							},
+							{
+								"de": "die Gesundheitskarte",
+								"en": "health insurance card",
+								"eg": "Ihre *Gesundheitskarte*, bitte."
+							},
+							{
+								"de": "der Chef · die Chefin",
+								"en": "boss",
+								"eg": "Mein *Chef* sitzt im Wartezimmer."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: huste · untersucht · fehlt · erkältet · täglich · Schmerzen.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich",
+							"after": "seit drei Tagen.",
+							"answer": "huste"
+						},
+						{
+							"before": "Die Ärztin",
+							"after": "Max.",
+							"answer": "untersucht"
+						},
+						{
+							"before": "Was",
+							"after": "Ihnen? – Mein Kopf tut weh.",
+							"answer": "fehlt"
+						},
+						{
+							"before": "Husten und Schnupfen: Ich bin",
+							"after": ".",
+							"answer": "erkältet"
+						},
+						{
+							"before": "Nehmen Sie die Tabletten dreimal",
+							"after": ".",
+							"answer": "täglich"
+						},
+						{
+							"before": "Ich habe",
+							"after": "im Rücken.",
+							"answer": "Schmerzen"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 8, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich",
+							"options": [
+								"hätte",
+								"habe"
+							],
+							"after": "gern einen Kaffee.",
+							"answer": "hätte"
+						},
+						{
+							"before": "",
+							"options": [
+								"Könnten",
+								"Kennen"
+							],
+							"after": "Sie mir helfen?",
+							"answer": "Könnten"
+						},
+						{
+							"before": "Können Sie",
+							"options": [
+								"mir",
+								"mich"
+							],
+							"after": "helfen?",
+							"answer": "mir"
+						},
+						{
+							"before": "Ich helfe",
+							"options": [
+								"Ihnen",
+								"Sie"
+							],
+							"after": ".",
+							"answer": "Ihnen"
+						},
+						{
+							"before": "Wie geht es",
+							"options": [
+								"dir",
+								"dich"
+							],
+							"after": "?",
+							"answer": "dir"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"würde",
+								"werde"
+							],
+							"after": "gern bezahlen.",
+							"answer": "würde"
+						},
+						{
+							"before": "Danke! –",
+							"options": [
+								"Gern!",
+								"Prost!"
+							],
+							"after": "",
+							"answer": "Gern!"
+						},
+						{
+							"before": "4,80 €? Fünf Euro.",
+							"options": [
+								"Stimmt so.",
+								"Getrennt."
+							],
+							"after": "",
+							"answer": "Stimmt so."
+						}
+					]
+				},
+				"write": {
+					"title": "Ich bin krank",
+					"intro": "One morning you will have to write this: to your boss, your teacher, your course. Read Max’s message, then write your own: that you are ill, what hurts, what you cannot do today, and what you do next.",
+					"model": {
+						"by": "Max schreibt an seinen Chef",
+						"de": "Guten Morgen, Herr Schmidt, ich bin leider krank. Ich habe Fieber und mein Kopf tut weh. Ich kann heute nicht arbeiten. Um zehn gehe ich zum Arzt. Morgen rufe ich Sie an. Viele Grüße, Max Bell",
+						"en": "Good morning, Mr Schmidt, unfortunately I am ill. I have a temperature and my head hurts. I cannot work today. At ten I am going to the doctor. I will call you tomorrow. Best wishes, Max Bell"
+					},
+					"task": {
+						"title": "Deine Nachricht",
+						"instruction": "A greeting, three sentences, your name.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Guten Morgen, Frau Weber, ich bin leider krank. Ich habe Husten und mein Hals tut weh. Ich kann heute nicht zum Kurs kommen. Ich bleibe im Bett. Viele Grüße, Ana Silva",
+						"items": [
+							{
+								"before": "Guten Morgen,",
+								"after": ""
+							},
+							{
+								"before": "ich bin leider",
+								"after": ""
+							},
+							{
+								"before": "Ich habe",
+								"after": ""
+							},
+							{
+								"before": "Ich kann heute nicht",
+								"after": ""
+							},
+							{
+								"before": "Viele Grüße,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*tut weh* for one thing, *tun weh* for two",
+						"*Ich kann* … *nicht* and the verb at the end",
+						"*Herr* or *Frau* + surname, and *Sie*"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A phone message with a time, a place and what to bring: exactly what you need to catch when a surgery calls you back."
 			},
@@ -10631,7 +13452,7 @@
 						"en": "lamp",
 						"image": "lampe",
 						"x": 37,
-						"y": 8,
+						"y": 11,
 						"side": "right"
 					},
 					{
@@ -10679,11 +13500,19 @@
 						"y": 88,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A waiting room: you say “Guten Tag” and wait.",
+					"questions": [
+						"How many chairs do you see?",
+						"What hurts today?",
+						"Do you read in the waiting room?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Drei Maß",
-				"intro": "The morning after the beer garden. Max is at the doctor's, and he has learned one thing already: in Germany you say hello to the whole waiting room when you come in. Now Dr. Weber calls him in.",
+				"intro": "The morning after the beer garden. Max is at the doctor's, and he has learned one thing already: in Germany you say hello to the whole waiting room when you come in. Now Dr. Weber calls him in. Three words from the next chapter appear already: *war* (was), *waren* (were), *getrunken* (drunk).",
 				"photos": [
 					{
 						"photo": "b2a12_arzt_apotheke",
@@ -10999,6 +13828,18 @@
 						"for": "Übung 7 · Your weekend",
 						"note": "Talk about your days with your own AI assistant, out loud."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_koerper",
+						"for": "Weißt du noch? · chapter 9",
+						"note": "The rule of chapter 9 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -11045,7 +13886,7 @@
 							},
 							{
 								"de": "der Spiegel",
-								"pl": "–",
+								"pl": "die Spiegel",
 								"en": "mirror",
 								"image": "spiegel"
 							},
@@ -11120,7 +13961,7 @@
 							},
 							{
 								"de": "der Stempel",
-								"pl": "–",
+								"pl": "die Stempel",
 								"en": "stamp, postmark",
 								"image": "stempel"
 							},
@@ -11182,6 +14023,40 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Wo waren Sie gestern?",
+						"en": "Where were you yesterday?"
+					},
+					{
+						"de": "Das Wetter war schön.",
+						"en": "The weather was lovely."
+					},
+					{
+						"de": "Was hast du da?",
+						"en": "What have you got there?"
+					},
+					{
+						"de": "Ich habe viel Kuchen gegessen.",
+						"en": "I ate a lot of cake."
+					},
+					{
+						"de": "Das habe ich für Sie gekauft.",
+						"en": "I bought this for you."
+					},
+					{
+						"de": "Er hat immer viel gearbeitet.",
+						"en": "He always worked a lot."
+					},
+					{
+						"de": "Das sagen alle.",
+						"en": "That is what they all say."
+					},
+					{
+						"de": "Wann kommst du?",
+						"en": "When are you coming?"
+					}
 				]
 			},
 			"grammar": [
@@ -11235,7 +14110,7 @@
 									"hatten"
 								]
 							],
-							"note": "ich and er are twins again — like the helpers in topic 5."
+							"note": "ich and er are twins again — like the helpers in chapter 3."
 						},
 						{
 							"kind": "slots",
@@ -11657,6 +14532,12 @@
 						},
 						{
 							"kind": "box",
+							"tone": "tip",
+							"title": "Why sein?",
+							"text": "This past, with *haben* or *sein* and a ge-form, is called *das Perfekt*. *sein* goes with going from one place to another (gefahren, gegangen, geflogen) and with three to learn by heart: *geblieben*, *passiert*, *gewesen*. Everything else takes *haben*."
+						},
+						{
+							"kind": "box",
 							"tone": "watch",
 							"title": "No ge- here",
 							"text": "Verbs ending in -ieren and verbs starting with ver- or be- take no ge-: Was ist *passiert*? Ich habe das nicht *verstanden*."
@@ -11999,7 +14880,8 @@
 							"after": "."
 						}
 					],
-					"note": "About you — the past form at the end."
+					"note": "About you — the past form at the end.",
+					"model": "Am Wochenende habe ich Fußball gespielt. Gestern bin ich nach Köln gefahren."
 				},
 				{
 					"title": "Your yesterday",
@@ -12015,9 +14897,256 @@
 							"after": "."
 						}
 					],
-					"note": "About you."
+					"note": "About you.",
+					"model": "Gestern war ich müde. Letzte Woche hatte ich Fieber."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "verkaufen",
+								"en": "to sell",
+								"eg": "Der Mann *verkauft* alte Radios."
+							},
+							{
+								"de": "sammeln",
+								"en": "to collect",
+								"eg": "Opa *sammelt* Postkarten."
+							},
+							{
+								"de": "handeln",
+								"en": "to haggle",
+								"eg": "Auf dem Flohmarkt *handelt* man."
+							},
+							{
+								"de": "erzählen",
+								"en": "to tell (a story)",
+								"eg": "Frau Huber *erzählt* von Karl."
+							},
+							{
+								"de": "glauben",
+								"en": "to believe",
+								"eg": "Das *glaube* ich nicht."
+							},
+							{
+								"de": "lügen",
+								"en": "to lie, not tell the truth",
+								"eg": "Karl *lügt*."
+							},
+							{
+								"de": "heiraten",
+								"en": "to marry",
+								"eg": "Sie *heiraten* im Mai."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "gebraucht",
+								"en": "second-hand",
+								"eg": "Die Kamera ist *gebraucht*."
+							},
+							{
+								"de": "selten",
+								"en": "rare",
+								"eg": "Die Schallplatte ist *selten*."
+							},
+							{
+								"de": "wertvoll",
+								"en": "valuable",
+								"eg": "Die Vase ist *wertvoll*."
+							},
+							{
+								"de": "echt",
+								"en": "real, genuine",
+								"eg": "Ist das Gold *echt*?"
+							},
+							{
+								"de": "komisch",
+								"en": "strange",
+								"eg": "Das ist *komisch*."
+							},
+							{
+								"de": "heimlich",
+								"en": "secret, in secret",
+								"eg": "Karl war *heimlich* in Wien."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "damals",
+								"en": "back then",
+								"eg": "*Damals* war Karl jung."
+							},
+							{
+								"de": "vor vierzig Jahren",
+								"en": "forty years ago",
+								"eg": "Das war *vor vierzig Jahren*."
+							},
+							{
+								"de": "nächsten Sonntag",
+								"en": "next Sunday",
+								"eg": "Gehen Sie *nächsten Sonntag* hin?"
+							},
+							{
+								"de": "noch mehr",
+								"en": "still more, any more",
+								"eg": "Hatte er *noch mehr* Karten?"
+							},
+							{
+								"de": "Dein · Deine",
+								"en": "Yours (at the end of a card)",
+								"eg": "*Deine* Inge"
+							},
+							{
+								"de": "der Kollege · die Kollegin",
+								"en": "colleague",
+								"eg": "Inge war eine *Kollegin*."
+							},
+							{
+								"de": "das Geheimnis",
+								"en": "secret",
+								"eg": "Karl hatte ein *Geheimnis*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: verkauft · sammelt · handelt · gebraucht · komisch · damals.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Mann",
+							"after": "alte Radios.",
+							"answer": "verkauft"
+						},
+						{
+							"before": "Mein Opa",
+							"after": "Postkarten.",
+							"answer": "sammelt"
+						},
+						{
+							"before": "Zehn Euro? Nein, fünf! Auf dem Flohmarkt",
+							"after": "man.",
+							"answer": "handelt"
+						},
+						{
+							"before": "Die Kamera ist nicht neu. Sie ist",
+							"after": ".",
+							"answer": "gebraucht"
+						},
+						{
+							"before": "Karl war in Wien, nicht in Hannover? Das ist",
+							"after": ".",
+							"answer": "komisch"
+						},
+						{
+							"before": "",
+							"after": ", im Sommer 1978, war Karl in Wien.",
+							"answer": "Damals"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 9, without looking back: write the missing word.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Mein Kopf",
+							"after": "weh.",
+							"answer": "tut"
+						},
+						{
+							"before": "Meine Füße",
+							"after": "weh.",
+							"answer": "tun"
+						},
+						{
+							"before": "Sie",
+							"after": "viel Wasser trinken. (must)",
+							"answer": "müssen"
+						},
+						{
+							"before": "Sie",
+							"after": "kein Bier trinken. (not allowed)",
+							"answer": "dürfen"
+						},
+						{
+							"before": "Ich brauche",
+							"after": "Termin.",
+							"answer": "einen"
+						},
+						{
+							"before": "Gute",
+							"after": "!",
+							"answer": "Besserung"
+						},
+						{
+							"before": "der Kopf, die Nase,",
+							"after": "Auge",
+							"answer": "das"
+						},
+						{
+							"before": "Seit wann haben Sie das? –",
+							"after": "gestern.",
+							"answer": "Seit"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Wochenende",
+					"intro": "On Monday everyone asks: Was hast du am Wochenende gemacht? Read Maya’s message to Kim, then write about your own weekend, in the past.",
+					"model": {
+						"by": "Maya schreibt an Kim",
+						"de": "Hallo Kim! Gestern war ich mit Lena auf dem Flohmarkt. Das Wetter war schön. Ich habe eine alte Postkarte gekauft und wir haben Kuchen gegessen. Dann sind wir nach Hause gefahren. Und du? Was hast du gemacht? Liebe Grüße, Maya",
+						"en": "Hi Kim! Yesterday I was at the flea market with Lena. The weather was lovely. I bought an old postcard and we ate cake. Then we went home. And you? What did you do? Love, Maya"
+					},
+					"task": {
+						"title": "Dein Wochenende",
+						"instruction": "A hello, three sentences, a question.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Hallo Omar! Gestern war ich im Park. Das Wetter war schön. Ich habe Fußball gespielt und ein Eis gegessen. Dann bin ich nach Hause gegangen. Und du? Was hast du gemacht? Liebe Grüße, Sara",
+						"items": [
+							{
+								"before": "Hallo",
+								"after": ""
+							},
+							{
+								"before": "Gestern war ich",
+								"after": ""
+							},
+							{
+								"before": "Ich habe",
+								"after": ""
+							},
+							{
+								"before": "Dann bin ich",
+								"after": ""
+							},
+							{
+								"before": "Und du?",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*war* and *hatte* for was and had",
+						"*habe* or *bin* in second place, the ge-form at the very end",
+						"*bin* with gefahren, gegangen, geblieben"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A family trip to Munich, read aloud. It is told in the present: retell each sentence out loud in the past, with war, hatte and the Perfekt."
 			},
@@ -12050,7 +15179,7 @@
 					},
 					{
 						"de": "der Spiegel",
-						"pl": "–",
+						"pl": "die Spiegel",
 						"en": "mirror",
 						"image": "spiegel",
 						"x": 88,
@@ -12086,7 +15215,7 @@
 					},
 					{
 						"de": "der Teller",
-						"pl": "–",
+						"pl": "die Teller",
 						"en": "plate",
 						"image": "cpd_teller",
 						"x": 42,
@@ -12111,7 +15240,15 @@
 						"y": 88,
 						"side": "left"
 					}
-				]
+				],
+				"en": {
+					"caption": "At the flea market: cups, lamps, mirrors and a woman with a plan.",
+					"questions": [
+						"What is old?",
+						"What do you buy here?",
+						"What did you buy yesterday?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Lieber Karl!",
@@ -12235,7 +15372,7 @@
 						]
 					},
 					{
-						"title": "War, hatte, Perfekt",
+						"title": "war, hatte, habe gekauft",
 						"instruction": "Complete the sentences from the text.",
 						"kind": "gaps",
 						"items": [
@@ -12337,7 +15474,8 @@
 								"after": "!",
 								"answer": "Grüße"
 							}
-						]
+						],
+						"model": "Ich war in Wien. Das Wetter war schön. Ich habe viel Kuchen gegessen. Die besten Grüße aus Wien!"
 					}
 				]
 			}
@@ -12406,6 +15544,18 @@
 						"for": "Übung 7 · Bilder-Check",
 						"note": "Find the kitchen things in the picture."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_war_hatte",
+						"for": "Weißt du noch? · chapter 10",
+						"note": "The rule of chapter 10 once more, a week after you met it."
+					}
 				]
 			},
 			"words": {
@@ -12451,13 +15601,13 @@
 							},
 							{
 								"de": "der Teller",
-								"pl": "–",
+								"pl": "die Teller",
 								"en": "plate",
 								"image": "cpd_teller"
 							},
 							{
 								"de": "das Messer",
-								"pl": "–",
+								"pl": "die Messer",
 								"en": "knife"
 							},
 							{
@@ -12468,7 +15618,7 @@
 							},
 							{
 								"de": "der Löffel",
-								"pl": "–",
+								"pl": "die Löffel",
 								"en": "spoon",
 								"image": "loeffel"
 							},
@@ -12493,8 +15643,7 @@
 							{
 								"de": "das Rezept",
 								"pl": "-e",
-								"en": "recipe",
-								"image": "rezept"
+								"en": "recipe"
 							}
 						]
 					},
@@ -12579,6 +15728,40 @@
 								"en": "to wash"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Hör zu!",
+						"en": "Listen!"
+					},
+					{
+						"de": "Nimm ein Kilo Kartoffeln.",
+						"en": "Take a kilo of potatoes."
+					},
+					{
+						"de": "Probieren Sie!",
+						"en": "Have a taste! (polite)"
+					},
+					{
+						"de": "Mit oder ohne?",
+						"en": "With or without?"
+					},
+					{
+						"de": "Wer hat den gemacht?",
+						"en": "Who made this one?"
+					},
+					{
+						"de": "Was muss ich jetzt machen?",
+						"en": "What do I have to do now?"
+					},
+					{
+						"de": "Wie lange?",
+						"en": "How long?"
+					},
+					{
+						"de": "Das war sehr viel Arbeit.",
+						"en": "That was a lot of work."
 					}
 				]
 			},
@@ -12815,7 +15998,7 @@
 							"cols": 4
 						}
 					],
-					"fact": "German laundromats, the *Waschsalons*, are not everywhere: most flats have a washing machine, often in the bathroom or the cellar. Many house rules used to forbid washing on Sunday, and some neighbours still enforce them.",
+					"fact": "A German recipe never says “a cup of flour”. Everything is weighed: 250 Gramm Mehl, 125 Milliliter Milch. Every kitchen has scales, and a recipe without grams is not trusted.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -12982,7 +16165,7 @@
 						{
 							"kind": "box",
 							"tone": "watch",
-							"title": "dann counts",
+							"title": "dann takes first place",
 							"text": "*dann* (then) takes the first place itself, so the verb follows it at once: Zuerst esse ich, *dann gehe* ich."
 						},
 						{
@@ -13047,20 +16230,20 @@
 							{
 								"before": "Zuerst",
 								"options": [
-									"kochst",
-									"du"
+									"kochst du",
+									"du kochst"
 								],
-								"after": "du die Kartoffeln.",
-								"answer": "kochst"
+								"after": "die Kartoffeln.",
+								"answer": "kochst du"
 							},
 							{
 								"before": "Dann",
 								"options": [
-									"schneide",
-									"ich"
+									"schneide ich",
+									"ich schneide"
 								],
-								"after": "ich die Zwiebeln.",
-								"answer": "schneide"
+								"after": "die Zwiebeln.",
+								"answer": "schneide ich"
 							},
 							{
 								"before": "",
@@ -13266,6 +16449,240 @@
 					"extra": true
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "schälen",
+								"en": "to peel",
+								"eg": "*Schäl* die Kartoffeln."
+							},
+							{
+								"de": "rühren",
+								"en": "to stir",
+								"eg": "*Rühr* die Suppe."
+							},
+							{
+								"de": "braten",
+								"en": "to fry",
+								"eg": "*Brat* die Zwiebeln."
+							},
+							{
+								"de": "dazugeben",
+								"en": "to add",
+								"eg": "*Gib* Salz *dazu*."
+							},
+							{
+								"de": "zuhören",
+								"en": "to listen",
+								"eg": "*Hör zu*, Maya!"
+							},
+							{
+								"de": "servieren",
+								"en": "to serve",
+								"eg": "*Servieren* Sie den Salat warm."
+							},
+							{
+								"de": "aufpassen",
+								"en": "to watch out",
+								"eg": "*Pass auf*, der Topf ist heiß!"
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "roh",
+								"en": "raw",
+								"eg": "Die Kartoffel ist noch *roh*."
+							},
+							{
+								"de": "weich",
+								"en": "soft",
+								"eg": "Jetzt ist sie *weich*."
+							},
+							{
+								"de": "hart",
+								"en": "hard",
+								"eg": "Das Ei ist *hart*."
+							},
+							{
+								"de": "dünn",
+								"en": "thin",
+								"eg": "Schneid die Gurke *dünn*."
+							},
+							{
+								"de": "dick",
+								"en": "thick",
+								"eg": "Die Suppe ist *dick*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "pro Person",
+								"en": "per person",
+								"eg": "Zwei Kartoffeln *pro Person*."
+							},
+							{
+								"de": "nichts anderes",
+								"en": "nothing else",
+								"eg": "In Bayern isst man *nichts anderes*."
+							},
+							{
+								"de": "eine Prise Salz",
+								"en": "a pinch of salt",
+								"eg": "Gib *eine Prise Salz* dazu."
+							},
+							{
+								"de": "die Zutat",
+								"en": "ingredient",
+								"eg": "Der Salat hat fünf *Zutaten*."
+							},
+							{
+								"de": "die Brühe",
+								"en": "stock, broth",
+								"eg": "Nehmen Sie warme *Brühe*."
+							},
+							{
+								"de": "der Esslöffel (EL)",
+								"en": "tablespoon",
+								"eg": "Zwei *Esslöffel* Öl."
+							},
+							{
+								"de": "der Unfall",
+								"en": "accident",
+								"eg": "Das ist kein Salat, das ist ein *Unfall*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: Schäl · Rühr · Hör · weich · dünn · Zutaten.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "",
+							"after": "die Kartoffeln und schneid sie.",
+							"answer": "Schäl"
+						},
+						{
+							"before": "",
+							"after": "die Suppe zehn Minuten.",
+							"answer": "Rühr"
+						},
+						{
+							"before": "",
+							"after": "zu, Maya!",
+							"answer": "Hör"
+						},
+						{
+							"before": "Nach zwanzig Minuten sind die Kartoffeln",
+							"after": ".",
+							"answer": "weich"
+						},
+						{
+							"before": "Schneid die Gurke sehr",
+							"after": ".",
+							"answer": "dünn"
+						},
+						{
+							"before": "Kartoffeln, Essig, Öl: Der Salat hat nur drei",
+							"after": ".",
+							"answer": "Zutaten"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 10, without looking back: write the past form.",
+					"kind": "write",
+					"cols": 2,
+					"items": [
+						{
+							"prompt": "sein, gestern: ich",
+							"answer": "war"
+						},
+						{
+							"prompt": "haben, gestern: wir",
+							"answer": "hatten"
+						},
+						{
+							"prompt": "machen: ich habe",
+							"answer": "gemacht"
+						},
+						{
+							"prompt": "essen: ich habe",
+							"answer": "gegessen"
+						},
+						{
+							"prompt": "kaufen: sie hat",
+							"answer": "gekauft"
+						},
+						{
+							"prompt": "fahren: ich bin",
+							"answer": "gefahren"
+						},
+						{
+							"prompt": "gehen: wir sind",
+							"answer": "gegangen"
+						},
+						{
+							"prompt": "bleiben: er ist",
+							"answer": "geblieben"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Rezept",
+					"intro": "A recipe is four steps in the right order. Read Frau Huber’s, then write a simple recipe of your own: what you need, and what happens first, then, after that and last.",
+					"model": {
+						"by": "Frau Huber schreibt",
+						"de": "Kartoffelsalat aus Bayern. Zuerst kochen Sie ein Kilo Kartoffeln, zwanzig Minuten. Dann schälen und schneiden Sie die Kartoffeln. Danach geben Sie Essig, Öl und warme Brühe dazu. Zum Schluss mischen Sie alles. Probieren Sie! Keine Mayonnaise!",
+						"en": "Potato salad from Bavaria. First you boil a kilo of potatoes, twenty minutes. Then you peel and cut the potatoes. After that you add vinegar, oil and warm stock. Last, you mix everything. Have a taste! No mayonnaise!"
+					},
+					"task": {
+						"title": "Dein Rezept",
+						"instruction": "The name of the dish, then four steps.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Mein Rezept: Tomatensalat. Zuerst wäschst du vier Tomaten. Dann schneidest du die Tomaten und eine Zwiebel. Danach gibst du Öl, Essig und eine Prise Salz dazu. Zum Schluss mischst du alles. Guten Appetit!",
+						"items": [
+							{
+								"before": "Mein Rezept:",
+								"after": ""
+							},
+							{
+								"before": "Zuerst",
+								"after": ""
+							},
+							{
+								"before": "Dann",
+								"after": ""
+							},
+							{
+								"before": "Danach",
+								"after": ""
+							},
+							{
+								"before": "Zum Schluss",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"after *Zuerst*, *Dann*, *Danach* the verb comes next",
+						"one way all through: *du* … or *Sie* …",
+						"amounts without “of”: ein Kilo Kartoffeln"
+					]
+				}
+			},
 			"listen": {
 				"intro": "A kitchen picture with every word read aloud. Find each thing, hear it, say it after the voice."
 			},
@@ -13349,7 +16766,15 @@
 						"y": 90,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A kitchen: everything is open. Who is looking for what here?",
+					"questions": [
+						"What is in the fridge?",
+						"What do you like to cook?",
+						"With or without mayonnaise?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Mit oder ohne?",
@@ -13495,7 +16920,7 @@
 				"photo": "b2a12_rezept_regeln",
 				"caption": "Eine Hausordnung: Was darf man nicht?",
 				"tall": true,
-				"intro": "A real set of house rules, from a ghost train at a German fair. Every sign, machine and house in Germany has one. You don’t need every word: look for *nicht*, *verboten* and *nur*, and read the pictures at the bottom.",
+				"intro": "A real set of house rules, from a ghost train at a German fair. Every sign, machine and house in Germany has one. You don’t need every word: look for *nicht*, *verboten* and *nur*, and read the pictures at the bottom. Three words for the questions: das Mindestalter = minimum age, gestattet = allowed, mitnehmen = to take along.",
 				"fact": "*Hausordnung* is also what hangs in the hall of every block of flats: when the stairs get cleaned, when it must be quiet. A ghost train only needs fewer rules.",
 				"tasks": [
 					{
@@ -13544,7 +16969,7 @@
 					},
 					{
 						"title": "Mach das! Mach das nicht!",
-						"instruction": "Turn each rule into an order to a friend (du).",
+						"instruction": "Turn each rule into an order to a friend (du). *nicht* comes after the verb, and a front part goes to the end. Example: nicht laufen → Lauf nicht!",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -13628,6 +17053,18 @@
 						"quiz": "quest_a1_2_sprechen_dialog",
 						"for": "Übung 6 · Your reasons",
 						"note": "Talk about your day and your week out loud with your own AI assistant."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_a1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "The word deck of A1.2: every card is a word of this book, turned until you know it."
+					},
+					{
+						"quiz": "quest_a1_2_imperativ",
+						"for": "Weißt du noch? · chapter 11",
+						"note": "The rule of chapter 11 once more, a week after you met it."
 					}
 				]
 			},
@@ -13751,7 +17188,7 @@
 							},
 							{
 								"de": "der Computer",
-								"pl": "–",
+								"pl": "die Computer",
 								"en": "computer",
 								"image": "computer"
 							},
@@ -13791,6 +17228,40 @@
 								"en": "See you soon!"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Habt ihr um sieben Zeit?",
+						"en": "Do you all have time at seven?"
+					},
+					{
+						"de": "Ich kann leider nicht kommen.",
+						"en": "Unfortunately I cannot come."
+					},
+					{
+						"de": "Ich möchte gern kommen, aber …",
+						"en": "I would love to come, but …"
+					},
+					{
+						"de": "Kannst du vielleicht am Sonntag?",
+						"en": "Could you maybe do Sunday?"
+					},
+					{
+						"de": "Wollen wir ins Kino gehen?",
+						"en": "Shall we go to the cinema?"
+					},
+					{
+						"de": "Viel Spaß!",
+						"en": "Have fun!"
+					},
+					{
+						"de": "Es klingelt.",
+						"en": "The doorbell rings."
+					},
+					{
+						"de": "Das stimmt.",
+						"en": "That is true."
 					}
 				]
 			},
@@ -13927,12 +17398,6 @@
 							"kind": "columns",
 							"blocks": [
 								{
-									"kind": "box",
-									"tone": "watch",
-									"title": "dann counts",
-									"text": "*dann* (then) takes the first place itself, so the verb follows it at once: Zuerst esse ich, *dann gehe* ich."
-								},
-								{
 									"kind": "words",
 									"title": "In a sentence",
 									"items": [
@@ -14010,7 +17475,7 @@
 								"before": "Ich bleibe zu Hause,",
 								"options": [
 									"denn",
-									"und"
+									"oder"
 								],
 								"after": "es regnet.",
 								"answer": "denn"
@@ -14018,20 +17483,20 @@
 							{
 								"before": "Morgen",
 								"options": [
-									"fahre",
-									"ich"
+									"fahre ich",
+									"ich fahre"
 								],
-								"after": "ich nach Berlin.",
-								"answer": "fahre"
+								"after": "nach Berlin.",
+								"answer": "fahre ich"
 							},
 							{
 								"before": "Zuerst esse ich, dann",
 								"options": [
-									"gehe",
-									"ich"
+									"gehe ich",
+									"ich gehe"
 								],
-								"after": "ich.",
-								"answer": "gehe"
+								"after": ".",
+								"answer": "gehe ich"
 							},
 							{
 								"before": "Ich trinke Kaffee",
@@ -14087,7 +17552,7 @@
 									"Aber *am Sonntag* habe ich Zeit."
 								]
 							],
-							"note": "Say no, say why, say when instead: three short sentences and nobody is offended."
+							"note": "Say no, say why, say when instead: three short sentences and nobody is offended.Wollen wir …? = Shall we …? · Wie wäre es am Sonntag? = How about Sunday? · Das ist eine gute Idee. = That is a good idea. · Tut mir leid. = I am sorry."
 						},
 						{
 							"kind": "pairs",
@@ -14110,7 +17575,7 @@
 						},
 						{
 							"kind": "box",
-							"tone": "culture",
+							"tone": "tip",
 							"title": "A real example",
 							"text": "*Liebe Anna, leider kann ich am Freitag nicht kommen, denn ich bin krank. Aber am Sonntag habe ich Zeit. Wollen wir einen Kaffee trinken? Liebe Grüße, Tom*"
 						}
@@ -14232,7 +17697,7 @@
 						},
 						{
 							"before": "Sie ist müde,",
-							"after": "sie arbeitet.",
+							"after": "sie arbeitet weiter. (but)",
 							"answer": "aber"
 						},
 						{
@@ -14325,7 +17790,8 @@
 							"before": "",
 							"after": "Grüße, …"
 						}
-					]
+					],
+					"model": "Lieber Tom, leider kann ich am Freitag nicht kommen, denn ich muss arbeiten. Aber am Sonntag habe ich Zeit. Wollen wir einen Kaffee trinken? Liebe Grüße, Ana"
 				},
 				{
 					"title": "Your reasons",
@@ -14341,9 +17807,284 @@
 							"after": "."
 						}
 					],
-					"note": "About you — after denn and aber, the verb is still second."
+					"note": "About you — after denn and aber, the verb is still second.",
+					"model": "Ich lerne Deutsch, denn ich wohne in Deutschland. Deutsch ist schön, aber die Artikel sind schwer."
 				}
 			],
+			"more": {
+				"words": [
+					{
+						"title": "Verben · verbs",
+						"items": [
+							{
+								"de": "absagen",
+								"en": "to cancel, to say no",
+								"eg": "Ich muss leider *absagen*."
+							},
+							{
+								"de": "zusagen",
+								"en": "to accept, to say yes",
+								"eg": "Alle *sagen zu*."
+							},
+							{
+								"de": "vorschlagen",
+								"en": "to suggest",
+								"eg": "Ich *schlage* Sonntag *vor*."
+							},
+							{
+								"de": "verschieben",
+								"en": "to postpone",
+								"eg": "Wir *verschieben* das Fest."
+							},
+							{
+								"de": "vorbeikommen",
+								"en": "to drop by",
+								"eg": "*Komm* doch *vorbei*!"
+							},
+							{
+								"de": "sich freuen",
+								"en": "to be glad, to look forward",
+								"eg": "Ich *freue* mich!"
+							},
+							{
+								"de": "Bescheid sagen",
+								"en": "to let someone know",
+								"eg": "*Sag* mir bitte *Bescheid*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es? · describing",
+						"items": [
+							{
+								"de": "beschäftigt",
+								"en": "busy",
+								"eg": "Lena ist sehr *beschäftigt*."
+							},
+							{
+								"de": "spontan",
+								"en": "spontaneous",
+								"eg": "Kim ist *spontan*."
+							},
+							{
+								"de": "überrascht",
+								"en": "surprised",
+								"eg": "Maya ist *überrascht*."
+							},
+							{
+								"de": "eingeladen",
+								"en": "invited",
+								"eg": "Du bist *eingeladen*!"
+							},
+							{
+								"de": "dankbar",
+								"en": "grateful",
+								"eg": "Ich bin sehr *dankbar*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig · short and useful",
+						"items": [
+							{
+								"de": "schade",
+								"en": "what a pity",
+								"eg": "Du kommst nicht? *Schade*!"
+							},
+							{
+								"de": "bestimmt",
+								"en": "surely, for sure",
+								"eg": "Der Zug hat *bestimmt* Verspätung."
+							},
+							{
+								"de": "also",
+								"en": "so, therefore",
+								"eg": "*Also* bin ich hier."
+							},
+							{
+								"de": "ihr Lieben",
+								"en": "dear all",
+								"eg": "Hallo, *ihr Lieben*!"
+							},
+							{
+								"de": "Herzliche Grüße",
+								"en": "Warm regards",
+								"eg": "*Herzliche Grüße*, Ihre E. Huber"
+							},
+							{
+								"de": "das Fest",
+								"en": "party, celebration",
+								"eg": "Ich mache ein *Fest*."
+							},
+							{
+								"de": "der Vorschlag",
+								"en": "suggestion",
+								"eg": "Das ist ein guter *Vorschlag*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Write the missing word: absagen · verschieben · Schade · bestimmt · freue · Also.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ich bin krank. Ich muss leider",
+							"after": ".",
+							"answer": "absagen"
+						},
+						{
+							"before": "Am Freitag kann ich nicht. Können wir das Fest",
+							"after": "?",
+							"answer": "verschieben"
+						},
+						{
+							"before": "Du kommst nicht?",
+							"after": "!",
+							"answer": "Schade"
+						},
+						{
+							"before": "Der Zug hat",
+							"after": "Verspätung.",
+							"answer": "bestimmt"
+						},
+						{
+							"before": "Ich",
+							"after": "mich auf Samstag!",
+							"answer": "freue"
+						},
+						{
+							"before": "Sie haben das Licht an.",
+							"after": "bin ich hier.",
+							"answer": "Also"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "From chapter 11, without looking back: circle the right word.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "(du)",
+							"options": [
+								"Komm",
+								"Kommst"
+							],
+							"after": "bitte her!",
+							"answer": "Komm"
+						},
+						{
+							"before": "(du)",
+							"options": [
+								"Nimm",
+								"Nehm"
+							],
+							"after": "den Bus!",
+							"answer": "Nimm"
+						},
+						{
+							"before": "(du)",
+							"options": [
+								"Sei",
+								"Bist"
+							],
+							"after": "leise!",
+							"answer": "Sei"
+						},
+						{
+							"before": "(ihr)",
+							"options": [
+								"Wartet",
+								"Warte"
+							],
+							"after": "hier!",
+							"answer": "Wartet"
+						},
+						{
+							"before": "(Sie)",
+							"options": [
+								"Nehmen Sie",
+								"Nimm"
+							],
+							"after": "bitte Platz!",
+							"answer": "Nehmen Sie"
+						},
+						{
+							"before": "Warten Sie",
+							"options": [
+								"bitte",
+								"danke"
+							],
+							"after": "hier.",
+							"answer": "bitte"
+						},
+						{
+							"before": "Zuerst",
+							"options": [
+								"kochst du",
+								"du kochst"
+							],
+							"after": "die Kartoffeln.",
+							"answer": "kochst du"
+						},
+						{
+							"before": "Dann",
+							"options": [
+								"schneidest du",
+								"du schneidest"
+							],
+							"after": "die Zwiebeln.",
+							"answer": "schneidest du"
+						}
+					]
+				},
+				"write": {
+					"title": "Ich komme gern",
+					"intro": "The last text of A1: an answer to an invitation. Say thank you, say yes, give one “but” with a reason, and say what you bring. Read Kim’s answer to Maya, then write your own.",
+					"model": {
+						"by": "Kim schreibt an Maya",
+						"de": "Liebe Maya,\nvielen Dank für die Einladung! Ich komme gern, aber ich kann erst um acht kommen, denn mein Zug hat bestimmt Verspätung. Ich bringe einen Salat mit. Ich freue mich auf Samstag!\nLiebe Grüße\nKim",
+						"en": "Dear Maya, thank you very much for the invitation! I would love to come, but I can only come at eight, because my train is sure to be late. I will bring a salad. I am looking forward to Saturday! Love, Kim"
+					},
+					"task": {
+						"title": "Deine Antwort",
+						"instruction": "A greeting, three sentences, a goodbye.",
+						"kind": "gaps",
+						"note": "Your own text: read it against the three points under the lines.",
+						"model": "Lieber Tom, vielen Dank für die Einladung! Ich komme gern, aber ich muss bis sechs arbeiten, denn wir haben im Büro viel Arbeit. Ich bringe einen Kuchen mit. Ich freue mich! Liebe Grüße, Ana",
+						"items": [
+							{
+								"before": "Liebe / Lieber",
+								"after": ""
+							},
+							{
+								"before": "vielen Dank für",
+								"after": ""
+							},
+							{
+								"before": "Ich komme gern, aber",
+								"after": ""
+							},
+							{
+								"before": "Ich bringe",
+								"after": ""
+							},
+							{
+								"before": "Liebe Grüße,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*aber* and *denn* join two sentences, and the verb stays in second place",
+						"a reason after *denn*",
+						"first line *Liebe* / *Lieber* …, last line *Liebe Grüße*"
+					]
+				}
+			},
 			"listen": {
 				"intro": "Anna leaves a message about Saturday: when, where, what to bring. Listen, then write the answer you would send her."
 			},
@@ -14385,7 +18126,7 @@
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 76,
@@ -14427,7 +18168,15 @@
 						"y": 70,
 						"side": "right"
 					}
-				]
+				],
+				"en": {
+					"caption": "A letterbox in front of a house: yellow means post.",
+					"questions": [
+						"What colour is the letterbox?",
+						"Do you still write letters?",
+						"Who are you writing to today?"
+					]
+				}
 			},
 			"reading": {
 				"title": "Leider nicht",

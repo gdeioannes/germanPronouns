@@ -57,10 +57,15 @@
 	}
 	const bookSelf = () => `${chapterHref(c.id)}${typeof location === 'undefined' ? '' : location.hash}`;
 
-	const words = $derived([
-		...c.words.groups.flatMap((g) => g.items),
-		...(c.words.verbs ?? []).map((v) => ({ de: v.de, en: v.en }))
-	]);
+	// The pictured words, the chapter's sentences, and (second edition) the
+	// words without a picture from the extra spread: one deck, no card twice.
+	const words = $derived(
+		[
+			...c.words.groups.flatMap((g) => g.items),
+			...(c.words.verbs ?? []).map((v) => ({ de: v.de, en: v.en })),
+			...(c.more?.words.flatMap((g) => g.items).map((w) => ({ de: w.de, en: w.en })) ?? [])
+		].filter((w, i, all) => all.findIndex((x) => x.de === w.de) === i)
+	);
 
 	let checks = $state<ChapterChecks>({});
 	const checkedCount = $derived(exerciseParts.flatMap((p) => p.exercises).filter((e) => checks[e.key]).length);
@@ -120,7 +125,8 @@
 		'grammatik-2': 'Grammatik 2',
 		alltag: 'Alltag',
 		'uebungen-1': 'Übungen 1',
-		'uebungen-2': 'Übungen 2'
+		'uebungen-2': 'Übungen 2',
+		mehr: 'Mehr'
 	};
 
 	// Each part opens like a page of the book: a photo of the chapter's world
@@ -150,6 +156,7 @@
 		out['grammatik-2'] = take(c.grammar[1]?.photo);
 		out['uebungen-1'] = take();
 		out['uebungen-2'] = take();
+		out.mehr = take();
 		return out;
 	});
 
@@ -323,6 +330,45 @@
 		{/if}
 	{/each}
 
+	<!-- The extra spread (second edition): the words without a picture with a
+	     sentence each, then its three exercises. The text to write is checked
+	     by the reader against the model, as on paper. -->
+	{#if c.more}
+		{@const m = c.more}
+		{@const part = parts.find((p) => p.id === 'mehr')}
+		<section id="mehr" class="part">
+			{@render pageHead('mehr', `${german ? 'Seite' : t('Page')} · Mehr Wörter`, 'Wörter in Aktion', photoFor.mehr)}
+			<div class="sheet plain-words">
+				{#each m.words as g (g.title)}
+					<h3>{g.title}</h3>
+					<ul lang="de">
+						{#each g.items as w (w.de)}
+							<li>
+								<p><b>{w.de}</b> {#if english}<span lang="en">{w.en}</span>{/if}</p>
+								{#if w.eg}
+									<p class="eg">
+										<span>{@html rich(w.eg)}</span>
+										<SpeakButton text={plain(w.eg)} locale="de-DE" label="Listen to this sentence" />
+									</p>
+								{/if}
+							</li>
+						{/each}
+					</ul>
+				{/each}
+			</div>
+			{#each part?.exercises ?? [] as e (e.key)}
+				{#if e.ex === m.write.task}
+					<div class="sheet model-text">
+						{#if english}<p class="intro">{@html rich(m.write.intro)}</p>{/if}
+						<blockquote lang="de"><b>{m.write.model.by}</b><p>{@html rich(m.write.model.de)}</p></blockquote>
+						{#if english && m.write.model.en}<details class="en"><summary>{t('English')}</summary><p>{m.write.model.en}</p></details>{/if}
+					</div>
+				{/if}
+				<CheckExercise ex={e.ex} n={e.n} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
+			{/each}
+		</section>
+	{/if}
+
 	<section class="part more">
 		<h2>{german ? 'Mehr in der App' : t('More in the app')}</h2>
 		<ul>
@@ -357,6 +403,47 @@
 		overflow: hidden;
 		background: var(--navy);
 	}
+	/* The extra spread's words: the word, its English, its sentence to hear. */
+	.plain-words h3 {
+		margin: 1rem 0 0.4rem;
+		font-size: var(--step--2);
+		font-weight: 800;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--accent-ink);
+	}
+	.plain-words h3:first-child { margin-top: 0; }
+	.plain-words ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+		gap: 0.6rem 1.5rem;
+	}
+	.plain-words p { margin: 0; }
+	.plain-words span[lang='en'] { color: var(--ink-muted); font-size: var(--step--1); }
+	.plain-words .eg {
+		display: flex;
+		align-items: center;
+		gap: 0.3rem;
+		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
+		color: var(--navy);
+	}
+	.model-text blockquote {
+		margin: 0;
+		padding: 0.75rem 1rem;
+		border-inline-start: 4px solid var(--accent);
+		background: var(--surface-alt);
+		border-radius: 0 0.5rem 0.5rem 0;
+	}
+	.model-text blockquote b {
+		font-size: var(--step--2);
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--accent-ink);
+	}
+	.model-text blockquote p { margin: 0.3rem 0 0; font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif; white-space: pre-line; }
 	/* The photos' licence credits; the full lines are on /credits. */
 	.hero-credit {
 		position: absolute;

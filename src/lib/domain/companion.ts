@@ -85,7 +85,7 @@ export type LearnBlock =
 			kind: 'tree';
 			title: string;
 			note?: string;
-			people: Record<FamilyRole, { name: string; word: string }>;
+			people: Partial<Record<FamilyRole, { name: string; word: string }>>;
 	  }
 	| {
 			/**
@@ -249,6 +249,8 @@ export type Exercise = {
 			items: { before: string; after?: string; answer?: string }[];
 			/** For the key, when the gaps are the reader's own. */
 			note?: string;
+			/** An answer someone could have written, for the key: a free task with nothing to compare against is skipped. */
+			model?: string;
 	  }
 );
 
@@ -328,10 +330,12 @@ export interface KeyEntry {
 	/** q: what the item showed (muted in the key), a: the answer (bold). */
 	answers: { q?: string; a: string }[];
 	note?: string;
+	/** For a free task: one answer that would do, in German. */
+	model?: string;
 }
 
 /** The answers to one exercise, in the order its items are printed. */
-export function answersOf(ex: Exercise): { answers: KeyEntry['answers']; note?: string } {
+export function answersOf(ex: Exercise): { answers: KeyEntry['answers']; note?: string; model?: string } {
 	switch (ex.kind) {
 		case 'write':
 			return { answers: ex.items.map((i) => ({ q: plain(i.prompt), a: i.answer })) };
@@ -346,7 +350,7 @@ export function answersOf(ex: Exercise): { answers: KeyEntry['answers']; note?: 
 		case 'colour':
 			return { answers: [], note: t('Check your picture against each sentence.') };
 		case 'gaps':
-			return { answers: ex.items.filter((i) => i.answer).map((i) => ({ a: i.answer! })), note: ex.note };
+			return { answers: ex.items.filter((i) => i.answer).map((i) => ({ a: i.answer! })), note: ex.note, model: ex.model };
 		case 'clocks':
 			return { answers: ex.items.map((i) => (ex.draw ? { q: i.de, a: i.time } : { q: i.time, a: i.de })) };
 	}

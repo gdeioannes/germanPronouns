@@ -28,6 +28,7 @@
 		index = $bindable(0),
 		labels = [],
 		marks = [],
+		quietNext = false,
 		step
 	}: {
 		count: number;
@@ -36,6 +37,8 @@
 		labels?: string[];
 		/** Colours a dot: answered, or right/wrong once checked. */
 		marks?: StepMark[];
+		/** Hides the round "next" arrow on this step: the page has its own button for going on, and two ways forward side by side made neither obvious. */
+		quietNext?: boolean;
 		step: Snippet<[number]>;
 	} = $props();
 
@@ -177,7 +180,7 @@
 			</div>
 		</div>
 
-		<button type="button" class="arrow next" onclick={() => go(index + 1)} disabled={index === count - 1} aria-label={t('Next section')}>
+		<button type="button" class="arrow next" class:quiet={quietNext} onclick={() => go(index + 1)} disabled={index === count - 1} aria-label={t('Next section')}>
 			<Icon name="arrowRight" size="1.1em" />
 		</button>
 	</nav>
@@ -357,5 +360,8 @@
 		.label {
 			display: none;
 		}
+	}
+	.arrow.quiet {
+		visibility: hidden;
 	}
 </style>

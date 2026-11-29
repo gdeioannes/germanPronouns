@@ -29,7 +29,8 @@
 		'grammatik-2': 'Grammatik 2',
 		alltag: 'Alltag',
 		'uebungen-1': 'Übungen 1',
-		'uebungen-2': 'Übungen 2'
+		'uebungen-2': 'Übungen 2',
+		mehr: 'Mehr Wörter'
 	};
 	const KIND: Record<string, [string, string]> = {
 		fillBlank: [tk('Practise'), 'Üben'],

@@ -1185,4 +1185,14 @@
 			line-height: 1.9;
 		}
 	}
+	/* On a phone the chips take a row of their own: floated beside the label
+	   they broke it into "(DER/DIE/DA" and "S)". */
+	@media (max-width: 36rem) {
+		.corner {
+			float: none;
+			display: flex;
+			justify-content: flex-end;
+			margin: 0 0 0.5rem;
+		}
+	}
 </style>
