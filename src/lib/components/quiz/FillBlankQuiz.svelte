@@ -1,5 +1,7 @@
 <script lang="ts">
 	import BookChip from './BookChip.svelte';
+	import { labelGloss } from '$lib/domain/labelGloss';
+	import { hidesEnglish } from '$lib/domain/germanFirst';
 	import { labelLang, t } from '$lib/i18n/t';
 	import type { QuestionRef } from '$lib/domain/forum';
 	// The fill-in-the-blank engine — most of the course's exercises. Played
@@ -721,6 +723,10 @@
 		     with no help it goes, as the cue does. -->
 		{#if !(step === 2 && generated)}
 			<p class="prompt-label" lang={labelLang(current.categoryLabel)}>{current.categoryLabel}</p>
+			<!-- The label is German grammar shorthand; A1–A2 get its meaning under it. -->
+			{#if !hidesEnglish(quiz.level) && labelGloss(current.categoryLabel)}
+				<p class="label-gloss">{t(labelGloss(current.categoryLabel)!)}</p>
+			{/if}
 		{/if}
 		{#if subject}
 			<p class="subject">{subject}</p>
@@ -904,6 +910,12 @@
 		letter-spacing: 0.09em;
 		text-transform: uppercase;
 		color: var(--accent-ink);
+	}
+
+	.label-gloss {
+		margin: 0.1rem 0 0;
+		font-size: var(--step--1);
+		color: var(--ink-muted);
 	}
 
 	.subject {

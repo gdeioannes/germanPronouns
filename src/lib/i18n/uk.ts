@@ -3225,4 +3225,117 @@ export const UK: Record<string, string> = {
 		"друге правило, щоденне життя",
 	"Skip to the exercise":
 		"Перейти до вправи",
+	// What the German label above a fill-in means (domain/labelGloss).
+	"in German":
+		"німецькою",
+	"Which pronoun?":
+		"Який займенник?",
+	"Which pronoun? As the object: me, you, him":
+		"Який займенник? Як додаток: мене, тебе, його",
+	"the":
+		"означений артикль",
+	"a, an":
+		"неозначений артикль",
+	"no, not a":
+		"заперечення: жоден, не",
+	"the, as the object":
+		"означений артикль, як додаток",
+	"a, an, as the object":
+		"неозначений артикль, як додаток",
+	"more than one":
+		"більше ніж один",
+	"Which question word?":
+		"Яке питальне слово?",
+	"Which colour?":
+		"Який колір?",
+	"Who is that?":
+		"Хто це?",
+	"Where from?":
+		"Звідки?",
+	"the language people speak there":
+		"мова, якою там говорять",
+	"nationality, for a man":
+		"національність, для чоловіка",
+	"nationality, for a woman":
+		"національність, для жінки",
+	"north, south, east or west, seen from Germany":
+		"північ, південь, схід чи захід, якщо дивитися з Німеччини",
+	"Where?":
+		"Де?",
+	"Where? on, in front of, under":
+		"Де? на, перед, під",
+	"the woman":
+		"жінка",
+	"the women":
+		"жінки",
+	"long words built from short ones":
+		"довгі слова, складені з коротких",
+	"the name of the letter":
+		"назва літери",
+	"spelled out: which word is it?":
+		"по літерах: яке це слово?",
+	"as the subject":
+		"як підмет",
+	"as the object":
+		"як додаток",
+	"a der or das word, as the subject":
+		"слово з der або das, як підмет",
+	"a die word, or more than one":
+		"слово з die або множина",
+	"a der word, as the object":
+		"слово з der, як додаток",
+	"saying no: nicht or kein":
+		"заперечення: nicht або kein",
+	"the everyday way":
+		"по-розмовному",
+	"the official way, with 24 hours":
+		"офіційно, у 24-годинному форматі",
+	"Which day or month?":
+		"Який день чи місяць?",
+	"the date: first, second, third":
+		"дата: перше, друге, третє",
+	"When? How long?":
+		"Коли? Як довго?",
+	"the article, as the object":
+		"артикль, як додаток",
+	"the little word: für, ohne, durch …":
+		"маленьке слово: für, ohne, durch …",
+	"the verb in its right form":
+		"дієслово у правильній формі",
+	"the past form: ge…":
+		"форма минулого часу: ge…",
+	"haben or sein?":
+		"haben чи sein?",
+	"the polite way":
+		"ввічливо",
+	"to whom? mir, dir, Ihnen":
+		"кому? mir, dir, Ihnen",
+	"the joining word: und, oder, aber, denn":
+		"сполучник: und, oder, aber, denn",
+	"the verb in second place":
+		"дієслово на другому місці",
+	"amount or price":
+		"кількість або ціна",
+	"part of the body, with der, die or das":
+		"частина тіла, з der, die або das",
+	"my or your, and tut or tun":
+		"мій чи твій, і tut чи tun",
+	"Where to?":
+		"Куди?",
+	"No sound? Read the text":
+		"Немає звуку? Прочитай текст",
+	"Editions":
+		"Видання",
+	"{n} pages":
+		"{n} стор.",
+	"First printing.":
+		"Перше видання.",
+	"The German reviewed and corrected.":
+		"Німецькі тексти перевірено й виправлено.",
+	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
+		"Видання з супроводом: план на п’ять днів і п’ятий день у кожному розділі — більше слів, письмо й повторення.",
+	"The download is always the newest edition.":
+		"Завантажується завжди найновіше видання.",
+	"Free.":
+		"Безкоштовно.",
 };

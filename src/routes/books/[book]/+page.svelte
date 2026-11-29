@@ -14,8 +14,7 @@
 	import SiteNav from '$lib/components/SiteNav.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
-	import { BOOKS, BOOK_PAGES, bookCover, bookMb, bookPdf, bookReadHref, bookSlug, hasLocalPdf } from '$lib/content/books';
-	import { BOOK_EDITION } from '$lib/version';
+	import { BOOKS, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookReadHref, bookSlug, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
 	import { levelTranslated } from '$lib/i18n/available';
@@ -49,6 +48,10 @@
 
 	const pdf = $derived(bookPdf(book, lang.current));
 	const mb = $derived(bookMb(book, lang.current));
+	// Of the PDF offered here: a second-language edition is still the first printing.
+	const pages = $derived(bookPages(book, lang.current));
+	const ed = $derived(bookEdition(book, lang.current));
+	const printings = $derived([...bookPrintings(book, lang.current)].reverse());
 	const coverImg = $derived(bookCover(book, lang.current));
 	const readHref = $derived(bookReadHref(courseHref, book));
 
@@ -56,7 +59,7 @@
 	const description = $derived(
 		t('{name}: a free {pages}-page German textbook (PDF) for level {level}. Twelve chapters, each a real place, with stories, grammar, audio and exercises. No sign-up.', {
 			name,
-			pages: BOOK_PAGES,
+			pages,
 			level
 		})
 	);
@@ -64,7 +67,7 @@
 	const faqs = $derived([
 		{
 			q: t('Is Deutsch {level} really free?', { level }),
-			a: t('Yes. The whole book is a free PDF: all {pages} pages, twelve chapters and the answer key. There is nothing to pay, no trial and no sign-up; the download starts when you tap the button. You can also read every page online first.', { pages: BOOK_PAGES })
+			a: t('Yes. The whole book is a free PDF: all {pages} pages, twelve chapters and the answer key. There is nothing to pay, no trial and no sign-up; the download starts when you tap the button. You can also read every page online first.', { pages: pages })
 		},
 		{
 			q: t('Who is this book for?'),
@@ -82,7 +85,7 @@
 		},
 		{
 			q: t('Can I print it?'),
-			a: t('Yes. The pages are A4 and made for paper: print the whole book or one chapter at a time, and write in it. All twelve books, from A1.1 to C2.2, have the same {pages}-page layout.', { pages: BOOK_PAGES })
+			a: t('Yes. The pages are A4 and made for paper: print the whole book or one chapter at a time, and write in it. All twelve books, from A1.1 to C2.2, have the same {pages}-page layout.', { pages: pages })
 		}
 	]);
 
@@ -95,9 +98,9 @@
 			description: lede,
 			image: absoluteUrl(coverImg),
 			bookFormat: 'https://schema.org/EBook',
-			bookEdition: String(BOOK_EDITION.n),
-			datePublished: BOOK_EDITION.date,
-			numberOfPages: BOOK_PAGES,
+			bookEdition: String(ed.n),
+			datePublished: ed.date,
+			numberOfPages: pages,
 			inLanguage: beginner ? ['de', hasLocalPdf(book, lang.current) ? lang.current : 'en'] : ['de'],
 			educationalLevel: `CEFR ${level}`,
 			learningResourceType: 'Textbook',
@@ -167,16 +170,26 @@
 
 	<dl class="facts">
 		<div><dt>{t('Level')}</dt><dd><bdi>{level}</bdi> <span>CEFR {cefr}</span></dd></div>
-		<div><dt>{t('Pages')}</dt><dd>{BOOK_PAGES} <span>{t('A4, made to print')}</span></dd></div>
+		<div><dt>{t('Pages')}</dt><dd>{pages} <span>{t('A4, made to print')}</span></dd></div>
 		<div><dt>{t('Chapters')}</dt><dd>12 <span>{t('each a real place')}</span></dd></div>
 		<div><dt>{t('Words')}</dt><dd>{data.words} <span>{beginner ? t('each with its meaning') : t('in word lists')}</span></dd></div>
 		<div><dt>{t('Explained in')}</dt><dd>{beginner ? t('your language') : t('German')} <span>{beginner ? t('six language editions') : t('as courses are from B1')}</span></dd></div>
-		<div><dt>{t('Edition')}</dt><dd>{BOOK_EDITION.n} <span>{BOOK_EDITION.date}</span></dd></div>
+		<div><dt>{t('Edition')}</dt><dd>{ed.n} <span>{ed.date}</span></dd></div>
 	</dl>
 	<p class="updates">
 		{t('A corrected book comes out as a new edition.')}
 		<a href="/newsletter?from=book-page">{t('Get new editions by email')}</a>
 	</p>
+	<!-- Every printing of this book: a reader holding an older PDF can see what they are missing. -->
+	<details class="printings">
+		<summary>{t('Editions')}</summary>
+		<ol reversed>
+			{#each printings as p (p.n)}
+				<li><b>{p.n}</b> <span dir="ltr">{p.date}</span> · {t('{n} pages', { n: p.pages })}<br />{t(p.note)}</li>
+			{/each}
+		</ol>
+		<p>{t('The download is always the newest edition.')}</p>
+	</details>
 
 	<section aria-labelledby="inside-title">
 		<h2 id="inside-title">{t('What is in the book')}</h2>
@@ -362,6 +375,27 @@
 		margin: 0.7rem 0 0;
 		font-size: var(--step--1);
 		color: var(--ink-muted);
+	}
+
+	.printings {
+		margin: 0.75rem 0 0;
+		font-size: var(--step--1);
+		color: var(--ink-muted);
+	}
+	.printings summary {
+		cursor: pointer;
+		font-weight: 600;
+		color: var(--ink);
+	}
+	.printings ol {
+		list-style: none;
+		margin: 0.5rem 0;
+		padding: 0;
+		display: grid;
+		gap: 0.5rem;
+	}
+	.printings p {
+		margin: 0;
 	}
 
 	.facts {

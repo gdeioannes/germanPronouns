@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Prints a book v2 level (/course/<id>/book2/<level>):
-//   node tool/gen-book2.mjs A1.1 --web     static/books/v2/<id>_<stem>.pdf, the free download (web photos)
+//   node tool/gen-book2.mjs A1.1 --web     static/books/v2/<level>/<lang>.pdf, the free download (web photos)
 //   node tool/gen-book2.mjs A1.1           …_print.pdf, the KDP interior (print originals, local only)
 //   node tool/gen-book2.mjs A1.1 --cover --pages 131   …_cover.pdf, the KDP wrap cover
 //   node tool/gen-book2.mjs A1.1 --web --lang ar   …_ar.pdf, a second-language edition (A1–A2; --tr = --lang tr)
@@ -9,7 +9,7 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileS
 import sharp from 'sharp';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
-import { stampBookPdf } from './book-pdf-meta.mjs';
+import { bookEditionOf, stampBookPdf, stampedEdition } from './book-pdf-meta.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const args = process.argv.slice(2);
@@ -70,9 +70,24 @@ const pdf = coverMode
 	? await page.pdf({ width: `${420 + spine + 6.35}mm`, height: '303.35mm', printBackground: true, timeout: 300_000 })
 	: await page.pdf({ format: 'A4', printBackground: true, timeout: 300_000 });
 await browser.close();
-mkdirSync(`${root}static/books/v2`, { recursive: true });
-const out = flag('--out', `${root}static/books/v2/${courseId}_${level.toLowerCase().replace('.', '_')}${coverMode ? '_cover' : web ? '' : '_print'}${tr ? `_${tr}` : ''}.pdf`);
+// One folder per book, one file per language: static/books/v2/A1.1/tr.pdf; the print
+// interior and the cover sheet beside them as en_print.pdf and en_cover.pdf.
+mkdirSync(`${root}static/books/v2/${level}`, { recursive: true });
+const out = flag('--out', `${root}static/books/v2/${level}/${tr || 'en'}${coverMode ? '_cover' : web ? '' : '_print'}.pdf`);
+// Versioning: the download keeps its name and is always the newest printing. The file
+// it replaces is kept once per edition in books-archive/ (private, not deployed), named
+// by the edition it says it is; a file from before editions were stamped is the set's.
+if (web && !coverMode && existsSync(out) && /[ABC][12]\.[12][\\/][a-z]{2}\.pdf$/.test(out)) {
+	const old = stampedEdition(readFileSync(out)) ?? bookEditionOf('', tr || 'set').n;
+	const keep = `${root}books-archive/${level}/${tr || 'en'}_e${old}.pdf`;
+	const now = bookEditionOf(level, tr).n;
+	if (old !== now && !existsSync(keep)) {
+		mkdirSync(`${root}books-archive/${level}`, { recursive: true });
+		copyFileSync(out, keep);
+		console.log(`kept edition ${old}: ${keep}`);
+	}
+}
 writeFileSync(out, pdf);
 // The free download's title, author and subject: what search and AI answers show (book-pdf-meta.mjs).
-if (web && !coverMode && /_[abc][12]_[12](_[a-z]{2})?\.pdf$/.test(out)) stampBookPdf(out);
+if (web && !coverMode && /[ABC][12]\.[12][\\/][a-z]{2}\.pdf$/.test(out)) stampBookPdf(out);
 console.log(`${out}  ${Math.round(pdf.length / 1024)} kB`);

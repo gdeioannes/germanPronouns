@@ -1,0 +1,61 @@
+{
+	"_comment": "Pictures for book words whose first drawing misled at tile size (docs/a1_1_second_edition.md): new ids, so the decks and exercises that use the old drawings do not change. node tool/gen-images.mjs --manifest assets/images/book_fix_manifest.json --no-link The four compass pictures (bk_norden, bk_sueden, bk_osten, bk_westen) are drawn by tool/draw-compass.mjs, not generated.",
+	"images": [
+		{
+			"id": "bk_wand",
+			"prompt": "a very simple empty room drawn like an open box seen straight from the front: a back wall, a floor, a ceiling and two side walls, all drawn as thin navy outlines on cream; only the back wall, filled solid sage green, is filled with solid colour, every other surface stays pale cream; no furniture, no people, no objects"
+		},
+		{
+			"id": "bk_boden",
+			"prompt": "a very simple empty room drawn like an open box seen straight from the front: a back wall, a floor, a ceiling and two side walls, all drawn as thin navy outlines on cream; only the floor, filled solid terracotta with a few plank lines, is filled with solid colour, every other surface stays pale cream; no furniture, no people, no objects"
+		},
+		{
+			"id": "bk_decke",
+			"prompt": "a very simple empty room drawn like an open box seen straight from the front: a back wall, a floor, a ceiling and two side walls, all drawn as thin navy outlines on cream; only the ceiling, filled solid mustard yellow, is filled with solid colour, every other surface stays pale cream; no furniture, no people, no objects"
+		},
+		{
+			"id": "bk_abfahrtstafel",
+			"prompt": "a large railway station departure board hanging from the roof, with five rows of small blank coloured bars standing for times and destinations and a small clock at the top; no readable text"
+		},
+		{
+			"id": "bk_spiegel",
+			"prompt": "an oval wall mirror in a wooden frame, hanging by itself, showing the reflection of a person's face looking into it"
+		},
+		{
+			"id": "bk_sonnenschirm",
+			"prompt": "a large open garden parasol with terracotta and cream stripes standing on a pole over a small wooden table, sunny day"
+		},
+		{
+			"id": "bk_herd",
+			"prompt": "a modern kitchen cooker seen from the front and slightly above: four round hobs on top with a pot on one of them, and control knobs"
+		},
+		{
+			"id": "bk_backofen",
+			"prompt": "a kitchen oven with its glass door open and a baking tray with a cake being pulled out, seen from the front"
+		},
+		{
+			"id": "bk_kochrezept",
+			"prompt": "an open cookbook lying on a kitchen table, its pages showing small drawings of ingredients and lines standing for text, with a wooden spoon and two eggs beside it; no readable text"
+		},
+		{
+			"id": "bk_brief",
+			"prompt": "a single sheet of writing paper covered with lines of handwriting drawn as wavy lines, lying flat, with a pen beside it; no envelope"
+		},
+		{
+			"id": "bk_umschlag",
+			"prompt": "one closed paper envelope seen from the back with its triangular flap sealed, no stamp, no writing"
+		},
+		{
+			"id": "bk_adresse",
+			"prompt": "the front of an envelope where three lines standing for a name, a street and a town are circled with a bold terracotta ring, a stamp in the corner; the ring is the focus"
+		},
+		{
+			"id": "bk_euro",
+			"prompt": "one single large gold and silver coin with a big clear euro sign on it, seen from the front"
+		},
+		{
+			"id": "bk_cent",
+			"prompt": "three small copper-coloured coins of different sizes, each with a small number on it, lying together"
+		}
+	]
+}

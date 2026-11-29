@@ -14,7 +14,7 @@
 // originals in static/img/photo/. Refuses while the publisher's address in
 // src/lib/operator.ts is a placeholder: German press law wants it in the book.
 // --draft builds anyway (the imprint then shows the placeholder; do not upload).
-// --skip-print reuses static/books/v2/*_print.pdf from an earlier run.
+// --skip-print reuses static/books/v2/<level>/en_print.pdf from an earlier run.
 // kdp/ is gitignored: the PDFs are large and are rebuilt from the content.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -164,7 +164,7 @@ for (const level of levels) {
 	const book = JSON.parse(readFileSync(`assets/content/book2/de_cert_a1/${stem(level)}.json`, 'utf8'));
 	const dir = `kdp/${String(ALL.indexOf(level) + 1).padStart(2, '0')} ${book.title}`;
 	mkdirSync(dir, { recursive: true });
-	const print = `static/books/v2/de_cert_a1_${stem(level)}_print.pdf`;
+	const print = `static/books/v2/${level}/en_print.pdf`;
 	if (!args.includes('--skip-print') || !existsSync(print)) node('tool/gen-book2.mjs', level);
 	node('tool/kdp-bleed.mjs', print, `${dir}/interior.pdf`);
 	const pages = (await PDFDocument.load(readFileSync(print))).getPageCount();

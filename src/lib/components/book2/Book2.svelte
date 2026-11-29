@@ -11,7 +11,8 @@
 	import { SITE_URL } from '$lib/seo';
 	import { creditLine } from '$lib/domain/credits';
 	import { OPERATOR } from '$lib/operator';
-	import { APP_VERSION, BOOK_EDITION } from '$lib/version';
+	import { APP_VERSION } from '$lib/version';
+	import { levelEdition } from '$lib/content/books';
 	import { rich } from '$lib/domain/companion';
 	import { untrack } from 'svelte';
 	import { INSTAGRAM, NEWS_TERMS, NEWS_TEXT, newsIdAt, newsUrl, type NewsId, type NewsSpot } from '$lib/domain/bookNews';
@@ -213,9 +214,14 @@
 		const MM = page.getBoundingClientRect().width / 210;
 		const plate = page.querySelector<HTMLElement>(':scope > .plate');
 		const foot = page.querySelector<HTMLElement>(':scope > .foot');
+		const bc = page.querySelector<HTMLElement>(':scope > .bc');
 		let units: HTMLElement[];
 		let limit: () => number;
-		if (plate) {
+		if (bc) {
+			// Back cover: a translation's longer blurb pushed the site line off the page.
+			units = [...bc.children].filter((el): el is HTMLElement => el instanceof HTMLElement);
+			limit = () => bc.getBoundingClientRect().bottom - parseFloat(getComputedStyle(bc).paddingBottom);
+		} else if (plate) {
 			// Chapter opener: a fixed panel at the foot of the photo holds the words.
 			units = [...plate.children].filter((el): el is HTMLElement => el instanceof HTMLElement && getComputedStyle(el).position !== 'absolute');
 			limit = () => plate.getBoundingClientRect().bottom - 5 * MM;
@@ -483,7 +489,7 @@
 	<div class="imprint" lang="de">
 		<p><b>Impressum</b> · © {new Date().getFullYear()} {OPERATOR.name}. Alle Rechte vorbehalten, mit Ausnahme der Fotos, die unter ihren eigenen Lizenzen stehen (Bildnachweise hinten im Buch).</p>
 		<p>Herausgeber: {OPERATOR.name}, {OPERATOR.street}, {OPERATOR.city}, {OPERATOR.country === 'Germany' ? 'Deutschland' : OPERATOR.country} · {OPERATOR.email} · languagequiz.org</p>
-		<p>{BOOK_EDITION.label} · Version {APP_VERSION}. Die aktuelle Ausgabe liegt immer unter languagequiz.org/books.</p>
+		<p>{levelEdition(book.level).label} · Version {APP_VERSION}. Die aktuelle Ausgabe liegt immer unter languagequiz.org/books.</p>
 		<p>Texte und Übungen: Language Quiz, geschrieben mit KI-Unterstützung (Anthropic Claude). Abgebildete Dokumente wie Stundenplan, Anzeige oder Zeugnis sind, wo nicht anders genannt, für dieses Buch gesetzt; Personen und Firmen darin sind erfunden. Language Quiz ist unabhängig und nicht mit einem Prüfungsanbieter verbunden.</p>
 	</div>
 {/snippet}
@@ -594,7 +600,7 @@
 			<p><b>{t('Words first.')}</b> {t('Every chapter opens on a photograph with the words pinned to the things, so the first German you learn is what you can see.')}</p>
 			<p><b>{t('Real German.')}</b> {book.cover?.real ?? t('A price board, a doorbell, a menu, a form at the Bürgeramt')}: {t('the texts Germany actually prints, photographed and read.')}</p>
 			<p><b>{t('Paper and phone.')}</b> {t('Write in the book. Scan a code and the chapter is read aloud, a tutor talks with you, or the exercise opens in the app.')}</p>
-			<p><b>Free.</b> {t('The whole course, A1 to C2, is free at languagequiz.org. This book is its paper half.')}</p>
+			<p><b>{t('Free.')}</b> {t('The whole course, A1 to C2, is free at languagequiz.org. This book is its paper half.')}</p>
 		</div>
 		<footer class="bc-foot">
 			{#if siteQr}<a class="bc-qr" href="https://languagequiz.org" aria-label=languagequiz.org>{@html siteQr}</a>{/if}
@@ -613,7 +619,8 @@
 	style:width={framed ? `${natural.w * scale}px` : null}
 	style:height={framed ? `${natural.h * scale}px` : null}
 >
-<div class="book2" class:guided class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} bind:this={root}>
+<!-- --ed: the edition, printed in every page's footer, so one loose sheet can be traced to its printing. -->
+<div class="book2" class:guided class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} style:--ed={`"${book.level} · Ed. ${levelEdition(book.level).n}"`} bind:this={root}>
 {#if cover}
 	{@const front = coverChapter}
 	<section class="sheet" style:--spine="{spineMm}mm" data-accent={front.accent}>
@@ -1288,6 +1295,10 @@
 		color: var(--muted);
 	}
 	.foot .tnum { order: 2; font-size: 9pt; font-weight: 800; color: var(--navy); }
+	/* The edition, beside the folio: small, and the same on every page. */
+	.foot .tnum::before { content: var(--ed); margin-right: 2.5mm; font-size: 6pt; font-weight: 500; letter-spacing: 0.04em; color: var(--muted); }
+	.left .foot .tnum::before { content: none; }
+	.left .foot .tnum::after { content: var(--ed); margin-left: 2.5mm; font-size: 6pt; font-weight: 500; letter-spacing: 0.04em; color: var(--muted); }
 	.left .foot { left: 18mm; right: 22mm; }
 	.left .foot .tnum { order: 0; }
 
@@ -1435,6 +1446,8 @@
 	.toc .t small { display: block; font-size: 8.5pt; color: var(--muted); }
 	.toc .t i { display: block; font-size: 7.5pt; font-style: normal; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-ink); margin-top: 0.5mm; }
 	.toc .pg { text-align: end; font-weight: 800; color: var(--navy); }
+	/* The contents head's "page" word is one word in every language: never broken in two (СТОРІН / КА). */
+	.toc-head .pg { white-space: nowrap; }
 	.toc .key-line .no { color: var(--navy); }
 
 	/* -- words first --------------------------------------------------------- */

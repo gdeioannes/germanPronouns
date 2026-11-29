@@ -3223,4 +3223,117 @@ export const AR: Record<string, string> = {
 		"القاعدة الثانية، الحياة اليومية",
 	"Skip to the exercise":
 		"انتقل إلى التمرين",
+	// What the German label above a fill-in means (domain/labelGloss).
+	"in German":
+		"بالألمانية",
+	"Which pronoun?":
+		"أي ضمير؟",
+	"Which pronoun? As the object: me, you, him":
+		"أي ضمير؟ في موضع المفعول به",
+	"the":
+		"أداة التعريف",
+	"a, an":
+		"أداة النكرة",
+	"no, not a":
+		"النفي: لا، ليس",
+	"the, as the object":
+		"أداة التعريف، في موضع المفعول به",
+	"a, an, as the object":
+		"أداة النكرة، في موضع المفعول به",
+	"more than one":
+		"أكثر من واحد",
+	"Which question word?":
+		"أي أداة استفهام؟",
+	"Which colour?":
+		"أي لون؟",
+	"Who is that?":
+		"من هذا؟",
+	"Where from?":
+		"من أين؟",
+	"the language people speak there":
+		"اللغة التي يتكلمها الناس هناك",
+	"nationality, for a man":
+		"الجنسية، للرجل",
+	"nationality, for a woman":
+		"الجنسية، للمرأة",
+	"north, south, east or west, seen from Germany":
+		"شمال أو جنوب أو شرق أو غرب، من ألمانيا",
+	"Where?":
+		"أين؟",
+	"Where? on, in front of, under":
+		"أين؟ على، أمام، تحت",
+	"the woman":
+		"المرأة",
+	"the women":
+		"النساء",
+	"long words built from short ones":
+		"كلمات طويلة مبنية من كلمات قصيرة",
+	"the name of the letter":
+		"اسم الحرف",
+	"spelled out: which word is it?":
+		"بالتهجئة: أي كلمة هي؟",
+	"as the subject":
+		"في موضع الفاعل",
+	"as the object":
+		"في موضع المفعول به",
+	"a der or das word, as the subject":
+		"كلمة der أو das، في موضع الفاعل",
+	"a die word, or more than one":
+		"كلمة die أو جمع",
+	"a der word, as the object":
+		"كلمة der، في موضع المفعول به",
+	"saying no: nicht or kein":
+		"النفي: nicht أو kein",
+	"the everyday way":
+		"الطريقة اليومية",
+	"the official way, with 24 hours":
+		"الطريقة الرسمية، بنظام 24 ساعة",
+	"Which day or month?":
+		"أي يوم أو شهر؟",
+	"the date: first, second, third":
+		"التاريخ: الأول، الثاني، الثالث",
+	"When? How long?":
+		"متى؟ كم من الوقت؟",
+	"the article, as the object":
+		"الأداة، في موضع المفعول به",
+	"the little word: für, ohne, durch …":
+		"الكلمة الصغيرة: für, ohne, durch …",
+	"the verb in its right form":
+		"الفعل في صيغته الصحيحة",
+	"the past form: ge…":
+		"صيغة الماضي: ge…",
+	"haben or sein?":
+		"haben أم sein؟",
+	"the polite way":
+		"الطريقة المهذبة",
+	"to whom? mir, dir, Ihnen":
+		"لمن؟ mir, dir, Ihnen",
+	"the joining word: und, oder, aber, denn":
+		"أداة الربط: und, oder, aber, denn",
+	"the verb in second place":
+		"الفعل في الموضع الثاني",
+	"amount or price":
+		"الكمية أو السعر",
+	"part of the body, with der, die or das":
+		"جزء من الجسم، مع der أو die أو das",
+	"my or your, and tut or tun":
+		"لي أو لك، و tut أو tun",
+	"Where to?":
+		"إلى أين؟",
+	"No sound? Read the text":
+		"لا صوت؟ اقرأ النص",
+	"Editions":
+		"الطبعات",
+	"{n} pages":
+		"{n} صفحة",
+	"First printing.":
+		"الطبعة الأولى.",
+	"The German reviewed and corrected.":
+		"روجعت النصوص الألمانية وصُحّحت.",
+	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
+		"طبعة موجَّهة: خطة من خمسة أيام ويوم خامس في كل فصل، مع كلمات أكثر وكتابة ومراجعة.",
+	"The download is always the newest edition.":
+		"ملف التنزيل هو دائماً أحدث طبعة.",
+	"Free.":
+		"مجاناً.",
 };

@@ -1584,7 +1584,7 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "floor",
-						"image": "boden",
+						"image": "bk_boden",
 						"x": 72,
 						"y": 86,
 						"side": "left"
@@ -1989,7 +1989,7 @@
 								"de": "der Spiegel",
 								"pl": "die Spiegel",
 								"en": "mirror",
-								"image": "spiegel"
+								"image": "bk_spiegel"
 							},
 							{
 								"de": "das Bild",
@@ -4748,7 +4748,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 72,
 						"y": 20,
 						"side": "left"
@@ -4757,7 +4757,7 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "floor",
-						"image": "boden",
+						"image": "bk_boden",
 						"x": 62,
 						"y": 68,
 						"side": "left"
@@ -5993,7 +5993,7 @@
 						"de": "die Tafel",
 						"pl": "-n",
 						"en": "departure board",
-						"image": "cpd_tafel",
+						"image": "bk_abfahrtstafel",
 						"x": 8,
 						"y": 36,
 						"side": "right"
@@ -6545,8 +6545,7 @@
 							{
 								"de": "morgen",
 								"pl": "",
-								"en": "tomorrow",
-								"image": "morgen"
+								"en": "tomorrow"
 							},
 							{
 								"de": "frei haben",
@@ -8958,7 +8957,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 28,
 						"y": 28,
 						"side": "right"
@@ -11928,7 +11927,7 @@
 						"de": "der Schirm",
 						"pl": "-e",
 						"en": "parasol",
-						"image": "cpd_regenschirm",
+						"image": "bk_sonnenschirm",
 						"x": 34,
 						"y": 30,
 						"side": "right"
@@ -11946,7 +11945,7 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "ground",
-						"image": "boden",
+						"image": "bk_boden",
 						"x": 82,
 						"y": 62,
 						"side": "left"
@@ -12845,7 +12844,7 @@
 									"Take one tablet three times a day."
 								]
 							],
-							"note": "The helper in second place, the real verb at the end, as on the course in chapter 3.Careful: *müssen nicht* is “need not”, *dürfen nicht* is “must not”. *Nehmen Sie …* is an order, the polite way; chapter 11 has the rule."
+							"note": "The helper in second place, the real verb at the end, as on the course in chapter 3. Careful: *müssen nicht* is “need not”, *dürfen nicht* is “must not”. *Nehmen Sie …* is an order, the polite way; chapter 11 has the rule."
 						},
 						{
 							"kind": "columns",
@@ -13459,7 +13458,7 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 62,
 						"y": 8,
 						"side": "left"
@@ -13888,7 +13887,7 @@
 								"de": "der Spiegel",
 								"pl": "die Spiegel",
 								"en": "mirror",
-								"image": "spiegel"
+								"image": "bk_spiegel"
 							},
 							{
 								"de": "das Bild",
@@ -13969,7 +13968,7 @@
 								"de": "der Brief",
 								"pl": "-e",
 								"en": "letter",
-								"image": "cpd_brief"
+								"image": "bk_brief"
 							},
 							{
 								"de": "das Foto",
@@ -15181,7 +15180,7 @@
 						"de": "der Spiegel",
 						"pl": "die Spiegel",
 						"en": "mirror",
-						"image": "spiegel",
+						"image": "bk_spiegel",
 						"x": 88,
 						"y": 46,
 						"side": "left"
@@ -15575,13 +15574,13 @@
 								"de": "der Herd",
 								"pl": "-e",
 								"en": "cooker",
-								"image": "cpd_herd"
+								"image": "bk_herd"
 							},
 							{
 								"de": "der Ofen",
 								"pl": "die Öfen",
 								"en": "oven",
-								"image": "ofen"
+								"image": "bk_backofen"
 							},
 							{
 								"de": "der Kühlschrank",
@@ -15643,7 +15642,8 @@
 							{
 								"de": "das Rezept",
 								"pl": "-e",
-								"en": "recipe"
+								"en": "recipe",
+								"image": "bk_kochrezept"
 							}
 						]
 					},
@@ -16743,7 +16743,7 @@
 						"de": "der Herd",
 						"pl": "-e",
 						"en": "cooker",
-						"image": "cpd_herd",
+						"image": "bk_herd",
 						"x": 8,
 						"y": 50,
 						"side": "right"
@@ -16761,7 +16761,7 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "floor",
-						"image": "boden",
+						"image": "bk_boden",
 						"x": 55,
 						"y": 90,
 						"side": "right"
@@ -17085,7 +17085,7 @@
 								"de": "der Brief",
 								"pl": "-e",
 								"en": "letter",
-								"image": "cpd_brief"
+								"image": "bk_brief"
 							},
 							{
 								"de": "die Postkarte",
@@ -17107,7 +17107,7 @@
 								"de": "der Umschlag",
 								"pl": "die Umschläge",
 								"en": "envelope",
-								"image": "cpd_umschlag"
+								"image": "bk_umschlag"
 							},
 							{
 								"de": "das Paket",
@@ -17119,7 +17119,7 @@
 								"de": "die Adresse",
 								"pl": "-n",
 								"en": "address",
-								"image": "adresse"
+								"image": "bk_adresse"
 							},
 							{
 								"de": "der Stift",
@@ -17552,7 +17552,7 @@
 									"Aber *am Sonntag* habe ich Zeit."
 								]
 							],
-							"note": "Say no, say why, say when instead: three short sentences and nobody is offended.Wollen wir …? = Shall we …? · Wie wäre es am Sonntag? = How about Sunday? · Das ist eine gute Idee. = That is a good idea. · Tut mir leid. = I am sorry."
+							"note": "Say no, say why, say when instead: three short sentences and nobody is offended. Wollen wir …? = Shall we …? · Wie wäre es am Sonntag? = How about Sunday? · Das ist eine gute Idee. = That is a good idea. · Tut mir leid. = I am sorry."
 						},
 						{
 							"kind": "pairs",
@@ -18112,7 +18112,7 @@
 						"en": "roof",
 						"image": "dach",
 						"x": 80,
-						"y": 3,
+						"y": 7,
 						"side": "left"
 					},
 					{

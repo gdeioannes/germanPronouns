@@ -62,9 +62,14 @@ const NEVER = new Set([
 	'hot', 'icon', 'status', 'version', 'spot'
 ]);
 
+// English the word tests miss: every word is also in some German quiz string.
+// "home-made / expensive" (A1.1 café menu task) stayed English in five languages.
+const ALWAYS_EN = new Set(['home-made', 'expensive']);
+
 /** English (or mixed German · English) in a string under this key? */
 function wanted(key, s) {
 	if (!s.trim() || NEVER.has(key)) return false;
+	if (ALWAYS_EN.has(s.trim())) return true;
 	if (/^[\d\s.,:;·–—\-+=/()%€?!]*$/.test(s)) return false;
 	if (EN_KEYS.has(key)) return true;
 	return englishWords(s) >= 1 || unknownWord(s) || / · [a-z]/.test(s) || /\((I|you|he|she|it|we|they)\b/.test(s);

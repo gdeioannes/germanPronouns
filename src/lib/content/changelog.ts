@@ -18,6 +18,19 @@ export type ChangelogEntry = {
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-11-29",
+    title: "A1.1 and A1.2, guided: five days a chapter, in six languages",
+    highlight: true,
+    items: [
+      "The goal: the two beginner books were the most used and the thinnest on words. Each chapter is now five short days of about 20 minutes: words and story, the first rule, the second rule with a real document, practice, and a fifth day of more words, a writing task with a model text, a look back at earlier chapters and a chapter check. The contents page is a tick list of all 60 days, about ten weeks at one a day.",
+      "How it was built: the English edition first, read through by a teacher and by a beginner, then measured page by page so lines give way before the type shrinks. Then the five translations, one language at a time, and a second pass in which a reviewer read every new sentence against the English and the German. That pass corrected about 200 lines, most often a polite Sie text that had been translated as du. Every page of all twelve PDFs was then checked for text that ran off the page or over another line; three faults were found and fixed.",
+      "Every PDF now carries its edition: a small mark in the footer of every page, the edition in the file's properties, and a list of editions on the download page. A1.1 and A1.2 are the third edition, 172 pages each. The download is always the newest edition; earlier printings are kept.",
+      "The download links have moved: each book is now a folder named after its level, with one file per language, so a link such as /books/v2/A1.1/tr.pdf reads as what it is. Old links stop working.",
+      "Also in the books: the compass points and a few other small pictures that misled at thumbnail size are redrawn; English labels appear under German exercise labels in the English edition; every listening and dictation exercise offers the text for a learner with no sound.",
+    ],
+    link: { href: "/books", label: "The books" },
+  },
+  {
     date: "2026-11-28",
     title: "The newsletter and Instagram, in the books and on the site",
     items: [

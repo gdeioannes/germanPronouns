@@ -288,7 +288,10 @@
 						<p class="hidden-note">
 							{t('Press play and listen as many times as you like — the transcript appears once you check your answers.')}
 						</p>
-						{#if progress.showTranscripts}
+						<!-- Always offered: on a bus, in a waiting room, at work, the sound is
+						     off and a listening exercise had no way forward. The Settings
+						     switch now only decides how the button is worded. -->
+						{#if true}
 							<button
 								type="button"
 								class="btn-quiet"
@@ -296,7 +299,7 @@
 								aria-controls="transcript-{quiz.id}"
 								onclick={() => (peek = !peek)}
 							>
-								<Icon name="book" size="1em" /> {peek ? t('Hide the text') : t('Show the text')}
+								<Icon name="book" size="1em" /> {peek ? t('Hide the text') : progress.showTranscripts ? t('Show the text') : t('No sound? Read the text')}
 							</button>
 							{#if peek}
 								<p class="peek-text" id="transcript-{quiz.id}" lang={locale}><GermanText text={spoken} /></p>

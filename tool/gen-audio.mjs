@@ -301,6 +301,9 @@ async function collect() {
 		server: { middlewareMode: true, hmr: false, watch: null }
 	});
 	try {
+		// Transformed first, outside the module runner: on a busy machine the cold
+		// transform takes close to a minute, and the runner gives up at 60 s.
+		await server.transformRequest('/src/lib/audio/spoken-texts.ts', { ssr: true });
 		const { spokenTexts } = await server.ssrLoadModule('/src/lib/audio/spoken-texts.ts');
 		const { audioShard } = await server.ssrLoadModule('/src/lib/audio/shard.ts');
 		return { spoken: await spokenTexts(), audioShard };

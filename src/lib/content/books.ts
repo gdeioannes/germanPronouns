@@ -8,11 +8,13 @@
 import type { UiLang, LocalLang } from '$lib/i18n/lang.svelte';
 import { levelTranslated } from '$lib/i18n/available';
 import { mediaUrl } from '$lib/media';
+import { BOOK_EDITION } from '$lib/version';
+import { tk } from '$lib/i18n/t';
 
 export interface BookEntry {
 	/** The level as printed on the cover, e.g. "B1.1". */
 	level: string;
-	/** The PDF's file stem under static/books/v2/de_cert_a1_<file>.pdf. */
+	/** The content file stem (assets/content/book2/<course>/<file>.json). The PDF is static/books/v2/<level>/<lang>.pdf. */
 	file: string;
 	/** The cover image stem: /img/book-<cover>-front.webp. */
 	cover: string;
@@ -22,11 +24,40 @@ export interface BookEntry {
 	mb: number;
 	/** Second-language editions' sizes in megabytes, once printed (…_<file>_<lang>.pdf). */
 	local?: Partial<Record<LocalLang, number>>;
+	/** Page count, when the book is not BOOK_PAGES long (the guided editions). */
+	pages?: number;
+	/** Its own edition, when the book was reprinted after the set (BOOK_EDITION). */
+	edition?: typeof BOOK_EDITION & { note: string };
 }
 
+/** One printing of a book, as its page lists it. */
+export interface BookPrinting {
+	n: number;
+	date: string;
+	pages: number;
+	/** What changed, an English t() key. */
+	note: string;
+}
+
+// The printings every book went through together. A book reprinted on its own
+// adds one more (`edition` on its entry). The file each printing replaced is kept
+// in books-archive/ by tool/gen-book2.mjs; the download is always the newest.
+const SET_PRINTINGS: BookPrinting[] = [
+	{ n: 1, date: '2026-11-06', pages: 131, note: tk('First printing.') },
+	{ n: BOOK_EDITION.n, date: BOOK_EDITION.date, pages: 131, note: tk('The German reviewed and corrected.') }
+];
+
+/** The guided edition of A1.1 and A1.2: a fifth day per chapter (docs/a1_1_second_edition.md). */
+const GUIDED = {
+	n: 3,
+	label: '3. Auflage, November 2026',
+	date: '2026-11-29',
+	note: tk('Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.')
+};
+
 export const BOOKS: BookEntry[] = [
-	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 39, local: { tr: 40, ar: 42, uk: 41, fr: 40, es: 40 } },
-	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 37, local: { tr: 37, ar: 39, uk: 38, fr: 37, es: 37 } },
+	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 51, pages: 172, edition: GUIDED, local: { tr: 52, ar: 55, uk: 53, fr: 52, es: 52 } },
+	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 172, edition: GUIDED, local: { tr: 49, ar: 52, uk: 50, fr: 50, es: 49 } },
 	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 33, local: { tr: 33, ar: 36, uk: 34, fr: 33, es: 33 } },
 	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 35, local: { tr: 35, ar: 38, uk: 36, fr: 36, es: 35 } },
 	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 32 },
@@ -39,7 +70,7 @@ export const BOOKS: BookEntry[] = [
 	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 27 }
 ];
 
-/** Every book is the same length. */
+/** The length of a book that names no `pages` of its own. */
 export const BOOK_PAGES = 131;
 
 /** The edition in `l`, when it is printed; else null (English). */
@@ -48,8 +79,19 @@ const edition = (book: BookEntry, l: UiLang): LocalLang | null =>
 /** The PDF in `l` (English when that edition is not printed). */
 export const bookPdf = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);
-	return mediaUrl(`/books/v2/de_cert_a1_${book.file}${e ? `_${e}` : ''}.pdf`);
+	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };
+/** The page count of the PDF bookPdf() gives (every language edition of a book is reprinted together). */
+export const bookPages = (book: BookEntry, _l: UiLang = 'en') => book.pages ?? BOOK_PAGES;
+/** The edition of the PDF bookPdf() gives. */
+export const bookEdition = (book: BookEntry, _l: UiLang = 'en') => book.edition ?? BOOK_EDITION;
+/** Every printing of the PDF bookPdf() gives, oldest first. */
+export const bookPrintings = (book: BookEntry, _l: UiLang = 'en'): BookPrinting[] =>
+	book.edition
+		? [...SET_PRINTINGS, { n: book.edition.n, date: book.edition.date, pages: book.pages ?? BOOK_PAGES, note: book.edition.note }]
+		: SET_PRINTINGS;
+/** The edition printed in the book of `level`, as the reader shows it. */
+export const levelEdition = (level: string) => BOOKS.find((b) => b.level === level)?.edition ?? BOOK_EDITION;
 /** The size of the PDF bookPdf() gives. */
 export const bookMb = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);

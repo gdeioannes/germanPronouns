@@ -70,7 +70,7 @@
 			{:else}
 			One book per level, twelve in all. Each has twelve chapters, each chapter a real place in
 			Germany: words first, a photo, a story, two rules, a real document, and the practice. The
-			audio is a QR code away. All free, {BOOK_PAGES} pages each.
+			audio is a QR code away. All free, {BOOK_PAGES} pages or more each.
 			{/if}
 		</p>
 	</header>

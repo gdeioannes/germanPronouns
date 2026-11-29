@@ -30,7 +30,7 @@
 	);
 	const entry = $derived(BOOKS.find((b) => b.level === data.book.level));
 	const pdfHref = $derived(
-		entry ? bookPdf(entry, lang.current) : mediaUrl(`/books/v2/${data.book.courseId}_${data.book.level.toLowerCase().replace('.', '_')}.pdf`)
+		entry ? bookPdf(entry, lang.current) : mediaUrl(`/books/v2/${data.book.level}/en.pdf`)
 	);
 	// ?cover prints the wraparound cover sheet, ?spine=7.5 its spine width, and
 	// ?hd the print originals (tool/gen-book2.mjs). Read in the browser: the

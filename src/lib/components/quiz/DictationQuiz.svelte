@@ -329,7 +329,9 @@
 			<button type="button" class="btn-ghost chip" onclick={() => play(0.6)}>
 				<Icon name="slow" size="0.95em" /> Slower
 			</button>
-			{#if progress.showTranscripts && grade === null}
+			<!-- Always offered (see PassageQuiz): with the sound off, copying the
+			     sentence from sight still trains its spelling. -->
+			{#if grade === null}
 				<button
 					type="button"
 					class="btn-ghost chip"
@@ -337,7 +339,7 @@
 					aria-controls="dictation-transcript"
 					onclick={() => (peek = !peek)}
 				>
-					<Icon name="book" size="0.95em" /> {peek ? t('Hide the text') : t('Show the text')}
+					<Icon name="book" size="0.95em" /> {peek ? t('Hide the text') : progress.showTranscripts ? t('Show the text') : t('No sound? Read the text')}
 				</button>
 			{/if}
 			<BookChip />

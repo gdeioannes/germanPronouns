@@ -3223,4 +3223,117 @@ export const ES: Record<string, string> = {
 		"la segunda regla, vida diaria",
 	"Skip to the exercise":
 		"Ir al ejercicio",
+	// What the German label above a fill-in means (domain/labelGloss).
+	"in German":
+		"en alemán",
+	"Which pronoun?":
+		"¿Qué pronombre?",
+	"Which pronoun? As the object: me, you, him":
+		"¿Qué pronombre? Como objeto: me, te, lo",
+	"the":
+		"el, la",
+	"a, an":
+		"un, una",
+	"no, not a":
+		"ningún, no",
+	"the, as the object":
+		"el, la, como objeto",
+	"a, an, as the object":
+		"un, una, como objeto",
+	"more than one":
+		"más de uno",
+	"Which question word?":
+		"¿Qué palabra interrogativa?",
+	"Which colour?":
+		"¿Qué color?",
+	"Who is that?":
+		"¿Quién es?",
+	"Where from?":
+		"¿De dónde?",
+	"the language people speak there":
+		"la lengua que se habla allí",
+	"nationality, for a man":
+		"nacionalidad, para un hombre",
+	"nationality, for a woman":
+		"nacionalidad, para una mujer",
+	"north, south, east or west, seen from Germany":
+		"norte, sur, este u oeste, visto desde Alemania",
+	"Where?":
+		"¿Dónde?",
+	"Where? on, in front of, under":
+		"¿Dónde? sobre, delante de, debajo de",
+	"the woman":
+		"la mujer",
+	"the women":
+		"las mujeres",
+	"long words built from short ones":
+		"palabras largas hechas de palabras cortas",
+	"the name of the letter":
+		"el nombre de la letra",
+	"spelled out: which word is it?":
+		"deletreado: ¿qué palabra es?",
+	"as the subject":
+		"como sujeto",
+	"as the object":
+		"como objeto",
+	"a der or das word, as the subject":
+		"una palabra con der o das, como sujeto",
+	"a die word, or more than one":
+		"una palabra con die, o un plural",
+	"a der word, as the object":
+		"una palabra con der, como objeto",
+	"saying no: nicht or kein":
+		"decir que no: nicht o kein",
+	"the everyday way":
+		"la forma cotidiana",
+	"the official way, with 24 hours":
+		"la forma oficial, con 24 horas",
+	"Which day or month?":
+		"¿Qué día o mes?",
+	"the date: first, second, third":
+		"la fecha: primero, segundo, tercero",
+	"When? How long?":
+		"¿Cuándo? ¿Cuánto tiempo?",
+	"the article, as the object":
+		"el artículo, como objeto",
+	"the little word: für, ohne, durch …":
+		"la palabra pequeña: für, ohne, durch …",
+	"the verb in its right form":
+		"el verbo en su forma correcta",
+	"the past form: ge…":
+		"la forma de pasado: ge…",
+	"haben or sein?":
+		"¿haben o sein?",
+	"the polite way":
+		"la forma cortés",
+	"to whom? mir, dir, Ihnen":
+		"¿a quién? mir, dir, Ihnen",
+	"the joining word: und, oder, aber, denn":
+		"la palabra de enlace: und, oder, aber, denn",
+	"the verb in second place":
+		"el verbo en segundo lugar",
+	"amount or price":
+		"cantidad o precio",
+	"part of the body, with der, die or das":
+		"parte del cuerpo, con der, die o das",
+	"my or your, and tut or tun":
+		"mi o tu, y tut o tun",
+	"Where to?":
+		"¿Adónde?",
+	"No sound? Read the text":
+		"¿Sin sonido? Lee el texto",
+	"Editions":
+		"Ediciones",
+	"{n} pages":
+		"{n} páginas",
+	"First printing.":
+		"Primera impresión.",
+	"The German reviewed and corrected.":
+		"El alemán revisado y corregido.",
+	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
+		"Edición guiada: un plan de cinco días y un quinto día en cada capítulo, con más palabras, escritura y repaso.",
+	"The download is always the newest edition.":
+		"La descarga es siempre la edición más reciente.",
+	"Free.":
+		"Gratis.",
 };

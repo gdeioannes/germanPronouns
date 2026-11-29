@@ -1,5 +1,5 @@
 import { catalog, loadCourse } from '$lib/content';
-import { BOOKS, BOOK_PAGES, bookPageHref, bookPdf } from '$lib/content/books';
+import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
 import { GERMAN_FAQ, plain } from '$lib/content/germanFaq';
 import { LITERATURE } from '$lib/content/literature';
 import { LOCAL_LEVELS } from '$lib/i18n/available';
@@ -27,7 +27,7 @@ export const GET: RequestHandler = async () => {
 	const lines: string[] = [
 		'# Language Quiz',
 		'',
-		`> Free German learning materials for adults, level A1 to C2: twelve free PDF textbooks (${BOOK_PAGES} pages each, one per sub-level from A1.1 to C2.2) and a free web course with ${course.quizzes.length} lessons and exercises with audio. No sign-up, no payment, no ads.`,
+		`> Free German learning materials for adults, level A1 to C2: twelve free PDF textbooks (${BOOK_PAGES} pages or more each, one per sub-level from A1.1 to C2.2) and a free web course with ${course.quizzes.length} lessons and exercises with audio. No sign-up, no payment, no ads.`,
 		'',
 		'Everything on the site is free to use and needs no account. The books are complete on paper (with an answer key) and also work with the web app: a short code on each page opens that page in the app, where the texts are read aloud, the exercises are checked and the words become flashcards.',
 		`German is explained in English. Levels A1.1 to A2.2 (books, lessons and exercises) are also available explained in ${INDEXED_LANGS.map((l) => langNames[l]).join(', ')}; from B1 the books and lessons explain German in German.`,
@@ -43,7 +43,7 @@ export const GET: RequestHandler = async () => {
 		const book = loadBook2(course.id, b.level);
 		const places = book ? book.chapters.slice(0, 3).map((c) => c.world).join('; ') : '';
 		lines.push(
-			`- [Deutsch ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free German textbook for CEFR level ${b.level}, ${BOOK_PAGES} pages, 12 chapters${places ? ` (${places} …)` : ''}. PDF: ${abs(bookPdf(b))}`
+			`- [Deutsch ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free German textbook for CEFR level ${b.level}, ${bookPages(b)} pages, 12 chapters${places ? ` (${places} …)` : ''}. PDF: ${abs(bookPdf(b))}`
 		);
 	}
 

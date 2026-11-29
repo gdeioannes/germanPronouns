@@ -17,6 +17,29 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const MARK = '%lq-meta';
 
+/**
+ * The edition of a book file: its own (`edition: GUIDED` on its line in books.ts)
+ * or the set's (BOOK_EDITION in version.ts); every language edition of a book is
+ * reprinted together.
+ */
+export function bookEditionOf(level, lang) {
+	const books = readFileSync(`${root}src/lib/content/books.ts`, 'utf8');
+	const version = readFileSync(`${root}src/lib/version.ts`, 'utf8');
+	const pick = (src) => ({ n: Number(src.match(/\bn:\s*(\d+)/)[1]), date: src.match(/date:\s*'([^']+)'/)[1] });
+	const set = pick(version.slice(version.indexOf('export const BOOK_EDITION')));
+	const line = books.split('\n').find((l) => l.includes(`level: '${level}'`)) ?? '';
+	const own = line.match(/edition:\s*([A-Z_]+)/)?.[1];
+	if (!own) return set;
+	return pick(books.slice(books.indexOf(`const ${own} =`)));
+}
+
+/** The edition a stamped file says it is; null for a file printed before editions were stamped. */
+export function stampedEdition(buf) {
+	const tail = buf.subarray(Math.max(0, buf.length - 8192)).toString('latin1');
+	const all = [...tail.matchAll(/%lq-meta edition=(\d+)/g)];
+	return all.length ? Number(all[all.length - 1][1]) : null;
+}
+
 const LANG_NAMES = { ar: 'Arabic', tr: 'Turkish', uk: 'Ukrainian', fr: 'French', es: 'Spanish' };
 
 /** Level → German subtitle, read from the one list (src/lib/content/books.ts). */
@@ -29,7 +52,9 @@ function subtitles() {
 export function bookInfo(level, lang, sub = subtitles()[level]) {
 	const cefr = level.slice(0, 2);
 	const edition = lang ? `, explained in ${LANG_NAMES[lang] ?? lang}` : '';
+	const ed = bookEditionOf(level, lang);
 	return {
+		Edition: `${ed.n} (${ed.date})`,
 		Title: `Deutsch ${level} · ${sub}: Free German Textbook, CEFR ${cefr} (PDF${edition})`,
 		Author: 'Language Quiz (languagequiz.org)',
 		Subject: `Free German course book for level ${level} (CEFR ${cefr})${edition}: twelve chapters, each a real place in Germany, with words, a story, grammar, a real document and exercises. Audio, flashcards and answer checks free at languagequiz.org.`,
@@ -90,22 +115,24 @@ function creationDate(buf, xrefAt, infoNum) {
 
 /** `buf` with `info` appended as an incremental update; `buf` itself when it already has it. */
 export function stampPdf(buf, info) {
+	// The edition also goes on the marker line, plain, so a tool can read it back.
+	const mark = info.Edition ? `${MARK} edition=${parseInt(info.Edition, 10)}` : MARK;
 	const t = lastTrailer(buf);
 	const entries = Object.entries(info).map(([k, v]) => `/${k} ${pdfString(v)}`);
 	const signature = entries.join('\n');
 	// Already stamped with exactly this info: leave the file alone.
-	if (t.tail.includes(MARK) && t.tail.includes(signature)) return buf;
+	if (t.tail.includes(mark + '\n') && t.tail.includes(signature)) return buf;
 	const created = creationDate(buf, t.xrefAt, t.info);
 	const d = new Date();
 	const p = (n) => String(n).padStart(2, '0');
 	const now = `(D:${d.getUTCFullYear()}${p(d.getUTCMonth() + 1)}${p(d.getUTCDate())}${p(d.getUTCHours())}${p(d.getUTCMinutes())}${p(d.getUTCSeconds())}Z)`;
 	const objNum = t.size; // a fresh object number, so the old info stays readable as history
 	const lead = buf[buf.length - 1] === 0x0a ? '' : '\n';
-	const objStart = buf.length + Buffer.byteLength(`${lead}${MARK}\n`, 'latin1');
+	const objStart = buf.length + Buffer.byteLength(`${lead}${mark}\n`, 'latin1');
 	const obj = `${objNum} 0 obj\n<<${signature}\n${created ? `/CreationDate ${created}\n` : ''}/ModDate ${now}>>\nendobj\n`;
 	const xrefStart = objStart + Buffer.byteLength(obj, 'latin1');
 	const update =
-		`${lead}${MARK}\n${obj}` +
+		`${lead}${mark}\n${obj}` +
 		// The free-list head (object 0) first, as Acrobat writes its updates: some readers want it.
 		`xref\n0 1\n0000000000 65535 f \n${objNum} 1\n${String(objStart).padStart(10, '0')} 00000 n \n` +
 		`trailer\n<</Size ${objNum + 1}\n/Root ${t.root}\n/Info ${objNum} 0 R\n/Prev ${t.xrefAt}>>\n` +
@@ -115,11 +142,11 @@ export function stampPdf(buf, info) {
 
 /** Stamps one book file in place; its level and edition come from its name. */
 export function stampBookPdf(file) {
-	const m = file.match(/_([abc][12])_([12])(?:_([a-z]{2}))?\.pdf$/);
-	if (!m) throw new Error(`not a book PDF name: ${file}`);
-	const level = `${m[1].toUpperCase()}.${m[2]}`;
+	const m = file.match(/([ABC][12]\.[12])[\\/]([a-z]{2})\.pdf$/);
+	if (!m) throw new Error(`not a book PDF path (books/v2/<level>/<lang>.pdf): ${file}`);
+	const level = m[1];
 	const buf = readFileSync(file);
-	const out = stampPdf(buf, bookInfo(level, m[3] ?? null));
+	const out = stampPdf(buf, bookInfo(level, m[2] === 'en' ? null : m[2]));
 	if (out === buf) return false;
 	writeFileSync(file, out);
 	return true;
@@ -130,7 +157,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
 	const files = process.argv[2]
 		? [process.argv[2]]
 		: readdirSync(dir)
-				.filter((f) => /^de_cert_a1_[abc][12]_[12](_[a-z]{2})?\.pdf$/.test(f))
-				.map((f) => `${dir}/${f}`);
-	for (const f of files) console.log(`${stampBookPdf(f) ? 'stamped' : 'unchanged'}  ${f.split('/').pop()}`);
+				.filter((d) => /^[ABC][12]\.[12]$/.test(d))
+				.flatMap((d) => readdirSync(`${dir}/${d}`).filter((f) => /^[a-z]{2}\.pdf$/.test(f)).map((f) => `${dir}/${d}/${f}`));
+	for (const f of files) console.log(`${stampBookPdf(f) ? 'stamped' : 'unchanged'}  ${f.split('/').slice(-2).join('/')}`);
 }

@@ -7,7 +7,7 @@ describe('media rule', () => {
 	it('moves recordings and PDFs, keeps manifests and pictures', () => {
 		expect(isRemoteMedia('audio/0a1b2c.mp3')).toBe(true);
 		expect(isRemoteMedia('audio/story/sfx/techno_loop.mp3')).toBe(true);
-		expect(isRemoteMedia('books/v2/de_cert_a1_a1_1_ar.pdf')).toBe(true);
+		expect(isRemoteMedia('books/v2/A1.1/ar.pdf')).toBe(true);
 		expect(isRemoteMedia('workbooks/de_cert_a1_b2_1.pdf')).toBe(true);
 		expect(isRemoteMedia('audio/manifest/a.json')).toBe(false);
 		expect(isRemoteMedia('workbooks/manifest.json')).toBe(false);
@@ -21,7 +21,8 @@ describe('media rule', () => {
 			expect(downloadName(path)).toBe(pdfFilename(book));
 		}
 		expect(downloadName('workbooks/de_cert_a1_b2_1.pdf')).toBe('German B2.1 workbook.pdf');
-		expect(downloadName('books/v2/de_cert_a1_a1_1.pdf')).toBe('de_cert_a1_a1_1.pdf');
+		expect(downloadName('books/v2/A1.1/en.pdf')).toBe('German A1.1.pdf');
+		expect(downloadName('books/v2/A1.1/ar.pdf')).toBe('German A1.1 (ar).pdf');
 	});
 });
 

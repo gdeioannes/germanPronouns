@@ -128,3 +128,39 @@ The quiz stage went ahead without new analytics (GDI: do not wait for them). A s
 - **Fill-in card on a phone**: the Book chip and Word help take a row of their own; floated beside the label they broke it into "(DER/DIE/DA" and "S)".
 
 Left open from that pass: category labels above a fill-in are German or grammar shorthand ("BESTIMMT", "NOM."); listening and dictation have no way forward with the sound off; the speaking check shows its whole prompt at once; the writing exercise opens on an empty box; header icons have no words; several lesson covers reuse a photo that does not fit the topic.
+
+## The open list, closed (2026-11-29, night)
+
+- **Labels above a fill-in**: the German label stays (it is the key a learner's statistics are stored under) and A1–A2 print its meaning under it: "bestimmt (der/die/das)" → "the", "Partizip II" → "the past form: ge…". The map is `src/lib/domain/labelGloss.ts`, about fifty labels, in all five second languages.
+- **Sound off**: listening and dictation always offer the text. With the Settings switch off the button reads "No sound? Read the text"; the switch now only decides the wording.
+- **Pictures that misled at tile size**: eighteen new pictures with ids of their own (`bk_*`), so decks and exercises that use the old drawings do not change. Fourteen are generated (`assets/images/book_fix_manifest.json`): one room drawn three times with the wall, the floor or the ceiling filled; a departure board for *die Tafel* at the station; a parasol for *der Schirm*; cooker, oven and cookbook for the kitchen chapter; a written sheet, a closed envelope and a ringed address; one euro coin, three cent coins. The four compass pictures are drawn by `tool/draw-compass.mjs`, because the image model would not keep the letter. *morgen* (tomorrow) lost its sunrise picture.
+- **Release, five languages**: GDI first decided English and German only, then (same night) asked for the other languages after all. About 1,420 new or changed strings per language (all in the 24 book chapters; the app quizzes were already translated), one translator agent per language in turn following docs/<language>_guide.md: Turkish, Arabic, Ukrainian, French, Spanish. Every language 100% with 0 errors. All twelve A1.1/A1.2 PDFs reprinted as the 3rd edition (172 pages); the 2nd-edition files are in books-archive/.
+- `tool/gen-audio.mjs` transforms the text collector before loading it: the cold transform took about fifty seconds and the module runner gives up at sixty.
+
+## Versioned PDFs (2026-11-29, night)
+
+Every book has an edition list in `src/lib/content/books.ts` (`SET_PRINTINGS` plus a book's own `edition`). The edition is on the imprint page, in every page footer ("A1.1 · Ed. 3"), in the PDF's document info and on a plain `%lq-meta edition=N` line (`tool/book-pdf-meta.mjs`). `tool/gen-book2.mjs --web` keeps the file it replaces as `books-archive/<name>_e<N>.pdf` (private, not deployed) when the edition changes; the download address never changes. Each book page lists its editions. All language editions of a book share its edition.
+
+## Review of the twelve PDFs (2026-11-29, morning after)
+
+Layout: every page of all twelve A1 books scanned on the dev server (fit report, text past the
+page edge, clipped boxes, overlapping text runs, pin labels on each other). Three real faults,
+all fixed: the French back cover ran 3 mm past the page (the back cover now joins the fit
+pass), the roof pin on the A1.2 "Eine Nachricht" opener sat on the page heading in Arabic and
+French (moved from y 3 to 7), the Ukrainian contents head broke "СТОРІНКА" in two (nowrap).
+"Free." on the back cover was the one untranslated word; "home-made / expensive" on the A1.1
+café page stayed English in all five languages because every word of it also occurs in some
+German quiz string (ALWAYS_EN in tool/turkish/lib.mjs now names it). A function-word sweep of
+every text run found no other English outside the credits page and the imprint's address
+placeholders.
+
+Translations: one reviewer agent per language read all ~1,420 new strings beside the English
+and the German. Corrections: tr 45, ar 27, uk 94, fr 19, es 20. The same mistake in four
+languages: Frau Huber's recipe (A1.2 rezept) is written with Sie in German and was translated
+informally; also "Wo waren Sie gestern?" as tu/ти/tú. Other kinds: glosses that missed the
+German (dürfen as "can", müssen nicht), terms not matching the earlier chapters (helper vs
+допоміжне дієслово, auxiliaire vs verbe de modalité), regional words (Swiss "je me réjouis",
+Spain-only "cotilla"), feminine-only glosses for Kollege · Kollegin, glosses too long for a
+label. Fix files and reports stayed in the session scratchpad; the results are in
+tool/turkish/<lang>/ and the rebuilt overlays. "Wir können Du sagen" → "du" in the English and
+all translations.

@@ -448,6 +448,7 @@
 						"de": "der Schirm",
 						"pl": "-e",
 						"en": "parasol, umbrella",
+						"image": "bk_sonnenschirm",
 						"x": 13,
 						"y": 61,
 						"side": "right"
@@ -796,7 +797,7 @@
 								{
 									"kind": "flow",
 									"title": "du or Sie?",
-									"note": "Not sure? Say *Sie*, and wait for “Wir können Du sagen” (we can say du).",
+									"note": "Not sure? Say *Sie*, and wait for “Wir können du sagen” (we can say du).",
 									"root": {
 										"q": "A friend, family, a child or another learner?",
 										"yes": {
@@ -2007,13 +2008,13 @@
 								"de": "der Euro",
 								"pl": "–",
 								"en": "euro",
-								"image": "euro"
+								"image": "bk_euro"
 							},
 							{
 								"de": "der Cent",
 								"pl": "–",
 								"en": "cent",
-								"image": "muenze"
+								"image": "bk_cent"
 							},
 							{
 								"de": "die Münze",
@@ -3758,7 +3759,7 @@
 								"de": "der Euro · der Cent",
 								"pl": "",
 								"en": "euro · cent",
-								"image": "euro"
+								"image": "bk_euro"
 							},
 							{
 								"de": "das Kilo",
@@ -5467,19 +5468,19 @@
 								"de": "die Wand",
 								"pl": "die Wände",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_wand"
 							},
 							{
 								"de": "der Boden",
 								"pl": "die Böden",
 								"en": "floor",
-								"image": "boden"
+								"image": "bk_boden"
 							},
 							{
 								"de": "die Decke",
 								"pl": "-n",
 								"en": "ceiling",
-								"image": "decke"
+								"image": "bk_decke"
 							},
 							{
 								"de": "die Heizung",
@@ -11450,25 +11451,25 @@
 								"de": "der Norden",
 								"pl": "–",
 								"en": "north",
-								"image": "norden"
+								"image": "bk_norden"
 							},
 							{
 								"de": "der Süden",
 								"pl": "–",
 								"en": "south",
-								"image": "sueden"
+								"image": "bk_sueden"
 							},
 							{
 								"de": "der Osten",
 								"pl": "–",
 								"en": "east",
-								"image": "osten"
+								"image": "bk_osten"
 							},
 							{
 								"de": "der Westen",
 								"pl": "–",
 								"en": "west",
-								"image": "westen"
+								"image": "bk_westen"
 							},
 							{
 								"de": "das Meer",
@@ -12878,19 +12879,19 @@
 								"de": "die Adresse",
 								"pl": "-n",
 								"en": "address",
-								"image": "adresse"
+								"image": "bk_adresse"
 							},
 							{
 								"de": "der Brief",
 								"pl": "-e",
 								"en": "letter",
-								"image": "cpd_brief"
+								"image": "bk_brief"
 							},
 							{
 								"de": "der Umschlag",
 								"pl": "die Umschläge",
 								"en": "envelope",
-								"image": "cpd_umschlag"
+								"image": "bk_umschlag"
 							}
 						]
 					},
@@ -15827,10 +15828,10 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
+						"image": "bk_decke",
 						"x": 55,
 						"y": 8,
-						"side": "right",
-						"image": "decke"
+						"side": "right"
 					},
 					{
 						"de": "das Schild",
@@ -15889,10 +15890,10 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "floor",
+						"image": "bk_boden",
 						"x": 20,
 						"y": 90,
-						"side": "right",
-						"image": "boden"
+						"side": "right"
 					},
 					{
 						"de": "der Wagen",
@@ -17159,7 +17160,7 @@
 								"de": "der Brief",
 								"pl": "-e",
 								"en": "letter",
-								"image": "cpd_brief"
+								"image": "bk_brief"
 							},
 							{
 								"de": "die Katze",

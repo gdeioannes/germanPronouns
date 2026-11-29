@@ -22,6 +22,9 @@ export function downloadName(path) {
 	const base = path.split('/').pop() ?? path;
 	if (path === 'books/charts/german-grammar-charts.pdf') return 'German Grammar Charts - Language Quiz.pdf';
 	if (path === 'books/literature/kafka_die_verwandlung.pdf') return 'Franz Kafka - Die Verwandlung.pdf';
+	// One folder per book, one file per language: books/v2/A1.1/tr.pdf.
+	const book = /^books\/v2\/([ABC][12]\.[12])\/([a-z]{2})\.pdf$/.exec(path);
+	if (book) return `German ${book[1]}${book[2] === 'en' ? '' : ` (${book[2]})`}.pdf`;
 	const wb = /^workbooks\/.+_([abc][12])_([12])\.pdf$/.exec(path);
 	if (wb) return `German ${wb[1].toUpperCase()}.${wb[2]} workbook.pdf`;
 	return base;

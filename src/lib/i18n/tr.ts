@@ -2942,4 +2942,117 @@ export const TR: Record<string, string> = {
 		"ikinci kural, gündelik hayat",
 	"Skip to the exercise":
 		"Alıştırmaya geç",
+	// What the German label above a fill-in means (domain/labelGloss).
+	"in German":
+		"Almanca",
+	"Which pronoun?":
+		"Hangi zamir?",
+	"Which pronoun? As the object: me, you, him":
+		"Hangi zamir? Nesne olarak: beni, seni, onu",
+	"the":
+		"belirli",
+	"a, an":
+		"belirsiz: bir",
+	"no, not a":
+		"olumsuz: hiç, değil",
+	"the, as the object":
+		"belirli, nesne olarak",
+	"a, an, as the object":
+		"belirsiz, nesne olarak",
+	"more than one":
+		"birden fazla",
+	"Which question word?":
+		"Hangi soru kelimesi?",
+	"Which colour?":
+		"Hangi renk?",
+	"Who is that?":
+		"Bu kim?",
+	"Where from?":
+		"Nereden?",
+	"the language people speak there":
+		"orada konuşulan dil",
+	"nationality, for a man":
+		"milliyet, erkek için",
+	"nationality, for a woman":
+		"milliyet, kadın için",
+	"north, south, east or west, seen from Germany":
+		"Almanya’dan bakınca kuzey, güney, doğu ya da batı",
+	"Where?":
+		"Nerede?",
+	"Where? on, in front of, under":
+		"Nerede? üstünde, önünde, altında",
+	"the woman":
+		"kadın",
+	"the women":
+		"kadınlar",
+	"long words built from short ones":
+		"kısa kelimelerden kurulan uzun kelimeler",
+	"the name of the letter":
+		"harfin adı",
+	"spelled out: which word is it?":
+		"harf harf: hangi kelime?",
+	"as the subject":
+		"özne olarak",
+	"as the object":
+		"nesne olarak",
+	"a der or das word, as the subject":
+		"der ya da das kelimesi, özne olarak",
+	"a die word, or more than one":
+		"die kelimesi ya da çoğul",
+	"a der word, as the object":
+		"der kelimesi, nesne olarak",
+	"saying no: nicht or kein":
+		"hayır demek: nicht ya da kein",
+	"the everyday way":
+		"günlük söyleyiş",
+	"the official way, with 24 hours":
+		"resmî söyleyiş, 24 saatle",
+	"Which day or month?":
+		"Hangi gün ya da ay?",
+	"the date: first, second, third":
+		"tarih: birinci, ikinci, üçüncü",
+	"When? How long?":
+		"Ne zaman? Ne kadar süre?",
+	"the article, as the object":
+		"artikel, nesne olarak",
+	"the little word: für, ohne, durch …":
+		"küçük kelime: für, ohne, durch …",
+	"the verb in its right form":
+		"fiilin doğru biçimi",
+	"the past form: ge…":
+		"geçmiş biçim: ge…",
+	"haben or sein?":
+		"haben mı sein mı?",
+	"the polite way":
+		"kibar söyleyiş",
+	"to whom? mir, dir, Ihnen":
+		"kime? mir, dir, Ihnen",
+	"the joining word: und, oder, aber, denn":
+		"bağlaç: und, oder, aber, denn",
+	"the verb in second place":
+		"fiil ikinci sırada",
+	"amount or price":
+		"miktar ya da fiyat",
+	"part of the body, with der, die or das":
+		"vücudun bir bölümü, der, die ya da das ile",
+	"my or your, and tut or tun":
+		"benim ya da senin, ve tut ya da tun",
+	"Where to?":
+		"Nereye?",
+	"No sound? Read the text":
+		"Ses yok mu? Metni oku",
+	"Editions":
+		"Baskılar",
+	"{n} pages":
+		"{n} sayfa",
+	"First printing.":
+		"İlk baskı.",
+	"The German reviewed and corrected.":
+		"Almanca metinler gözden geçirildi ve düzeltildi.",
+	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
+		"Rehberli baskı: beş günlük plan ve her bölümde beşinci gün; daha çok kelime, yazma ve tekrar.",
+	"The download is always the newest edition.":
+		"İndirilen dosya her zaman en yeni baskıdır.",
+	"Free.":
+		"Ücretsiz.",
 };
