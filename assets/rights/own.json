@@ -94,6 +94,10 @@
 		{
 			"pattern": "^static/img/charts/",
 			"note": "Pages of the grammar charts book and its cover, rendered by tool/gen-charts.mjs from this project's own charts (HTML in tool/charts/src). The few drawings on them (the man on the cover and on the modal-verb and relative-clause charts, the girl on the gender chart) were made for this project with Google's Gemini image model."
+		},
+		{
+			"pattern": "^static/img/bk_(norden|osten|sueden|westen).webp$",
+			"note": "The four compass points for the books, drawn in code (SVG rendered by tool/draw-compass.mjs): a dial, one arm and a letter, nothing from elsewhere."
 		}
 	]
 }
