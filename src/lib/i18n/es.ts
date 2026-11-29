@@ -3336,4 +3336,8 @@ export const ES: Record<string, string> = {
 		"La descarga es siempre la edición más reciente.",
 	"Free.":
 		"Gratis.",
+	"Take {level} with you":
+		"Llévate {level} contigo",
+	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
+		"Guarda todos los ejercicios, capítulos del libro y grabaciones de {level} en este dispositivo. Así funcionan en el metro o en un avión, sin conexión.",
 };

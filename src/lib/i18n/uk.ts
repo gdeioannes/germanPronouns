@@ -3338,4 +3338,8 @@ export const UK: Record<string, string> = {
 		"Завантажується завжди найновіше видання.",
 	"Free.":
 		"Безкоштовно.",
+	"Take {level} with you":
+		"Візьми {level} із собою",
+	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
+		"Збережи всі вправи, розділи книжки й записи рівня {level} на цьому пристрої. Тоді вони працюватимуть в U-Bahn чи в літаку, без інтернету.",
 };

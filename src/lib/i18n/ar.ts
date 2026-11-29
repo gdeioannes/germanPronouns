@@ -3336,4 +3336,8 @@ export const AR: Record<string, string> = {
 		"ملف التنزيل هو دائماً أحدث طبعة.",
 	"Free.":
 		"مجاناً.",
+	"Take {level} with you":
+		"خذ {level} معك",
+	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
+		"احفظ كل تمارين {level} وفصول كتابه وتسجيلاته على هذا الجهاز. ستعمل بعدها في المترو أو في الطائرة، دون اتصال.",
 };

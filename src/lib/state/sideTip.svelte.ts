@@ -8,23 +8,29 @@
 import { SettingsKeys } from '$lib/domain/keys';
 import { storage } from '$lib/services/storage';
 import { progress } from '$lib/state/progress.svelte';
+import { track } from '$lib/services/analytics';
 
-export type SideTipId = 'wait-after-miss' | 'newsletter';
+export type SideTipId = 'wait-after-miss' | 'newsletter' | 'save-place' | 'save-offline';
 
 export const sideTip = $state<{ id: SideTipId | null }>({ id: null });
 
-/** Shows the tip unless it has been closed before or another is up. */
-export async function offerTip(id: SideTipId): Promise<void> {
-	if (sideTip.id) return;
-	if (await storage.get(SettingsKeys.tipSeenPrefix + id)) return;
-	sideTip.id ??= id;
+/** Shows the tip unless it has been closed before or another is up; true when it is now showing. */
+export async function offerTip(id: SideTipId): Promise<boolean> {
+	if (sideTip.id) return false;
+	if (await storage.get(SettingsKeys.tipSeenPrefix + id)) return false;
+	if (sideTip.id) return false;
+	sideTip.id = id;
+	track('tip_shown', { tip: id });
+	return true;
 }
 
-/** Closes the tip on show for good. */
-export async function dismissTip(): Promise<void> {
+/** Closes the tip on show for good; `acted` = its action was taken (counted, so the asks can be judged). */
+export async function dismissTip(acted = false): Promise<void> {
 	const id = sideTip.id;
 	sideTip.id = null;
-	if (id) await storage.set(SettingsKeys.tipSeenPrefix + id, '1');
+	if (!id) return;
+	track(acted ? 'tip_action' : 'tip_closed', { tip: id });
+	await storage.set(SettingsKeys.tipSeenPrefix + id, '1');
 }
 
 /**
@@ -40,12 +46,28 @@ export function noteHeldMiss(): void {
 /** From this many finished exercises on, the newsletter is worth a mention. */
 export const NEWSLETTER_FROM = 5;
 
+/** From this many finished exercises on: "save your place" (sign in). */
+export const SAVE_PLACE_FROM = 2;
+/** From this many: "take this level with you" (save offline). */
+export const SAVE_OFFLINE_FROM = 3;
+
 /**
- * An exercise was just finished: once someone has finished a handful, say
- * once that there is a weekly email. `busy` is anything else already asking
- * in that corner (the star card); then the tip waits for the next finish.
+ * An exercise was just finished. By how many the learner has finished so far
+ * (all visits), at most ONE ask comes up, each only once ever: sign in from
+ * the 2nd (where signing in exists), save the level offline from the 3rd
+ * (unless it is saved), the weekly email from the 5th. A chapter-based
+ * trigger was tried first: in the November export only 2 of 675 visitor-days
+ * finished a whole chapter, while 37 finished two exercises. `busy` is
+ * anything else already asking in that corner (the star card); then the asks
+ * wait for the next finish.
  */
-export function noteFinishedRun(finishedSoFar: number, busy: boolean): void {
-	if (busy || finishedSoFar < NEWSLETTER_FROM) return;
-	void offerTip('newsletter');
+export async function noteFinishedRun(
+	finishedSoFar: number,
+	busy: boolean,
+	o: { canSignIn: boolean; offlineReady: () => Promise<boolean> }
+): Promise<void> {
+	if (busy) return;
+	if (finishedSoFar >= SAVE_PLACE_FROM && o.canSignIn && (await offerTip('save-place'))) return;
+	if (finishedSoFar >= SAVE_OFFLINE_FROM && (await o.offlineReady()) && (await offerTip('save-offline'))) return;
+	if (finishedSoFar >= NEWSLETTER_FROM) await offerTip('newsletter');
 }

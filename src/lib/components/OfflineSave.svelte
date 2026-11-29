@@ -6,6 +6,7 @@
 	import { onMount } from 'svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { announce } from '$lib/a11y.svelte';
+	import { track } from '$lib/services/analytics';
 	import {
 		fetchOfflineList,
 		megabytes,
@@ -23,9 +24,12 @@
 	let savedAt = $state<number | null>(null);
 	let progress = $state<SaveProgress | null>(null);
 	let result = $state<'ok' | 'partial' | 'error' | null>(null);
+	/** Arrived from the quiz page's "Take {level} with you" card (it links to #offline). */
+	let fromTip = false;
 
 	onMount(() => {
 		supported = offlineSupported();
+		fromTip = window.location.hash === '#offline';
 		if (!supported) return;
 		void (async () => {
 			savedAt = (await savedLevels())[level] ?? null;
@@ -46,9 +50,11 @@
 			const failed = await saveLevel(l, (p) => (progress = p));
 			savedAt = Date.now();
 			result = failed ? 'partial' : 'ok';
+			track('offline_saved', { level, result, failed, from: fromTip ? 'tip' : 'level_page' });
 			announce(failed ? `${level} saved, but ${failed} files could not be downloaded.` : `${level} is saved for offline.`);
 		} catch {
 			result = 'error';
+			track('offline_saved', { level, result, from: fromTip ? 'tip' : 'level_page' });
 			announce(t('Saving failed. Check your connection and try again.'));
 		} finally {
 			progress = null;
@@ -59,7 +65,8 @@
 </script>
 
 {#if supported}
-	<section class="offline" aria-labelledby="offline-h">
+	<!-- id: the quiz page's "Take this level with you" tip links here (#offline). -->
+	<section class="offline" id="offline" aria-labelledby="offline-h">
 		<div class="text">
 			<h2 id="offline-h">{t('Study without a connection')}</h2>
 			<p>
@@ -88,6 +95,9 @@
 
 <style>
 	.offline { display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+	.offline { scroll-margin-top: 5rem; }
+	/* Arrived from the tip: the section it promised stands out. */
+	.offline:target { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
 	.text { flex: 1; min-width: 0; }
 	h2 { margin: 0 0 0.2rem; font-size: var(--step-0); }
 	p { margin: 0; font-size: var(--step--1); color: var(--ink-muted); }

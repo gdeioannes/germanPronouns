@@ -16,6 +16,7 @@
 		text,
 		actionLabel,
 		actionHref,
+		onaction,
 		dismissLabel,
 		ondismiss
 	}: {
@@ -24,14 +25,16 @@
 		text: string;
 		actionLabel?: string;
 		actionHref?: string;
+		/** An action that is not a link (opening a panel); used when there is no `actionHref`. */
+		onaction?: () => void;
 		/** The plain way out, when "Got it" is the wrong word (an offer, not a notice). */
 		dismissLabel?: string;
-		/** Closing and taking the action both end here: the tip is done. */
-		ondismiss: () => void;
+		/** Closing and taking the action both end here: the tip is done. `acted` says which. */
+		ondismiss: (acted: boolean) => void;
 	} = $props();
 
 	function onKey(event: KeyboardEvent) {
-		if (open && event.key === 'Escape' && !event.defaultPrevented) ondismiss();
+		if (open && event.key === 'Escape' && !event.defaultPrevented) ondismiss(false);
 	}
 </script>
 
@@ -50,12 +53,14 @@
 				<p>{text}</p>
 				<div class="actions">
 					{#if actionLabel && actionHref}
-						<a class="action" href={actionHref} onclick={ondismiss}>{actionLabel}</a>
+						<a class="action" href={actionHref} onclick={() => ondismiss(true)}>{actionLabel}</a>
+					{:else if actionLabel && onaction}
+						<button type="button" class="action" onclick={() => { ondismiss(true); onaction(); }}>{actionLabel}</button>
 					{/if}
-					<button type="button" class="ok" onclick={ondismiss}>{dismissLabel ?? t('Got it')}</button>
+					<button type="button" class="ok" onclick={() => ondismiss(false)}>{dismissLabel ?? t('Got it')}</button>
 				</div>
 			</div>
-			<button type="button" class="close" aria-label={t('Close')} onclick={ondismiss}>
+			<button type="button" class="close" aria-label={t('Close')} onclick={() => ondismiss(false)}>
 				<Icon name="close" size="1em" />
 			</button>
 		</aside>

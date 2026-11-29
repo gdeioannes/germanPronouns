@@ -3055,4 +3055,8 @@ export const TR: Record<string, string> = {
 		"İndirilen dosya her zaman en yeni baskıdır.",
 	"Free.":
 		"Ücretsiz.",
+	"Take {level} with you":
+		"{level} yanında olsun",
+	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
+		"{level} seviyesinin her alıştırmasını, kitap bölümünü ve ses kaydını bu cihaza kaydet. Sonra U-Bahn'da ya da uçakta, internet olmadan da çalışır.",
 };

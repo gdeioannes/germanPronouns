@@ -27,6 +27,9 @@
 	import SideTip from '$lib/components/SideTip.svelte';
 	import PinButton from '$lib/components/PinButton.svelte';
 	import { dismissTip, noteFinishedRun, sideTip } from '$lib/state/sideTip.svelte';
+	import { account } from '$lib/state/account.svelte';
+	import { openSignIn } from '$lib/state/signin.svelte';
+	import { offlineSupported, savedLevels } from '$lib/offline/saveLevel';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import DoneMark from '$lib/components/DoneMark.svelte';
 	import DictationQuiz from '$lib/components/quiz/DictationQuiz.svelte';
@@ -532,11 +535,23 @@
 		// After a handful of finished exercises: one mention of the weekly email.
 		// It waits past the star card's own delay, and gives way if that card
 		// came up.
+		// The one-time asks (state/sideTip): sign in from the 2nd finished
+		// exercise, save the level offline from the 3rd, the weekly email from
+		// the 5th; one per finish.
 		const doneId = quiz.id;
 		setTimeout(() => {
-			if (finished && quiz.id === doneId) noteFinishedRun(progress.questCount, feedback.card);
+			if (!finished || quiz.id !== doneId) return;
+			const level = offlineLevel;
+			void noteFinishedRun(progress.questCount, feedback.card, {
+				// Signing in is English-only (AccountCard), like the strip under the deck.
+				canSignIn: account.available && !account.signedIn && !lang.limited,
+				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level]
+			});
 		}, 3000);
 	}
+
+	/** The level a "save offline" tip offers: this exercise's book level. */
+	const offlineLevel = $derived(bookPlace?.level ?? quiz.level ?? '');
 
 	/** A play-through kind finished: mark it and celebrate, once per visit. */
 	async function complete() {
@@ -929,7 +944,7 @@
 	text={t('After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.')}
 	actionLabel={t('Open Settings')}
 	actionHref="/settings#after-miss"
-	ondismiss={dismissTip}
+	ondismiss={(acted) => dismissTip(acted)}
 />
 
 <!-- Once, after the fifth finished exercise: there is a weekly email. -->
@@ -940,7 +955,31 @@
 	actionLabel={t('Get the email')}
 	actionHref="/newsletter?from=results"
 	dismissLabel={t('Not now')}
-	ondismiss={dismissTip}
+	ondismiss={(acted) => dismissTip(acted)}
+/>
+
+<!-- Once, from the 2nd finished exercise: keep the progress safe.
+     English only, like the sign-in form it opens. -->
+<SideTip
+	open={sideTip.id === 'save-place'}
+	title="Save your place"
+	text="Your progress is kept in this browser only. Sign in with your email to keep it safe and carry on from your phone too."
+	actionLabel="Sign in"
+	onaction={() => openSignIn('tip')}
+	dismissLabel={t('Not now')}
+	ondismiss={(acted) => dismissTip(acted)}
+/>
+
+<!-- Once, from the 3rd finished exercise: the level works offline, a
+     reason to open the app on the way. -->
+<SideTip
+	open={sideTip.id === 'save-offline'}
+	title={t('Take {level} with you', { level: offlineLevel })}
+	text={t('Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.', { level: offlineLevel })}
+	actionLabel={t('Save offline')}
+	actionHref={`/course/${course.id}/level/${offlineLevel}#offline`}
+	dismissLabel={t('Not now')}
+	ondismiss={(acted) => dismissTip(acted)}
 />
 
 {#if finished && !doneDismissed}

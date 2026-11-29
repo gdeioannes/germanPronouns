@@ -9,6 +9,8 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { announce } from '$lib/a11y.svelte';
 	import { account } from '$lib/state/account.svelte';
+	import { signInPanel } from '$lib/state/signin.svelte';
+	import { track } from '$lib/services/analytics';
 
 	let {
 		/** Omits the heading where the surrounding panel already has one. */
@@ -36,6 +38,9 @@
 		const address = email.trim();
 		if (!address) return;
 		if (await account.sendLink(address, returnTo)) {
+			// The middle of the sign-in funnel, sent the same day as the ask that
+			// led here (the finished sign-in may come days later, under another id).
+			track('sign_in_link_sent', { from: signInPanel.open ? signInPanel.from : 'page' });
 			sent = `Check ${address} for a sign-in link.`;
 			announce(sent);
 			email = '';
