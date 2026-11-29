@@ -13,7 +13,8 @@
 // are the site's Source Serif 4 and Inter from node_modules). Photos come
 // from static/img/photo/ (print originals, or the web copy), warm-graded the
 // way the deck cards are (tool/build-deck-photos.mjs). Credits for CC
-// photos are appended to the caption from the _photos.json files.
+// photos are appended to the caption from the books' _photos.json files and
+// from social/photos/_credits.json (pictures only Instagram uses).
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { join } from 'node:path';
@@ -32,6 +33,7 @@ const only = args.filter((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
 
 // Every photo credit file: the books' and the social one.
 const credits = {};
+Object.assign(credits, JSON.parse(readFileSync(join(root, 'social', 'photos', '_credits.json'), 'utf8')));
 for (const dir of readdirSync(join(root, 'assets', 'content', 'book2'))) {
 	const f = join(root, 'assets', 'content', 'book2', dir, '_photos.json');
 	if (existsSync(f)) Object.assign(credits, JSON.parse(readFileSync(f, 'utf8')));
@@ -184,6 +186,11 @@ ${n > 1 ? `<div class="bar">${bar}</div>` : ''}
 </div></body></html>`;
 }
 
+// A photo is looked for in three places: the print original (local only, not
+// in the repository), the social folder (pictures only Instagram uses: they
+// are not part of the site, so they stay out of static/), and the books' web copies.
+const photoPath = (id) => [join(root, 'static', 'img', 'photo', `${id}.jpg`), join(root, 'social', 'photos', `${id}.jpg`), join(root, 'static', 'img', 'photo', 'web', `${id}.jpg`)].find((f) => existsSync(f));
+
 const warm = (img) => img.recomb([[1.05, 0.02, 0], [0, 1.03, 0], [0, 0, 0.95]]).linear(1.2, -8).modulate({ brightness: 1.04, saturation: 1.25 });
 
 // focus: where the subject is when sharp's attention crop misses it ('left', 'right', 'top', 'bottom', 'centre').
@@ -192,9 +199,8 @@ async function photoFile(id, w = SIZE, h = SIZE, focus = 'attention') {
 	mkdirSync(cache, { recursive: true });
 	const out = join(cache, `${id}-${w}x${h}-${focus}.jpg`);
 	if (existsSync(out)) return out;
-	const hd = join(root, 'static', 'img', 'photo', `${id}.jpg`);
-	const src = existsSync(hd) ? hd : join(root, 'static', 'img', 'photo', 'web', `${id}.jpg`);
-	if (!existsSync(src)) throw new Error(`photo ${id}: no file in static/img/photo/`);
+	const src = photoPath(id);
+	if (!src) throw new Error(`photo ${id}: no file in static/img/photo/ or social/photos/`);
 	await warm(sharp(readFileSync(src)).rotate()).resize(w, h, { fit: 'cover', position: focus }).jpeg({ quality: 92 }).toFile(out);
 	return out;
 }

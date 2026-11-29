@@ -27,8 +27,8 @@ const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const cap = (w) => w[0].toUpperCase() + w.slice(1);
 const an = (w) => (/^[aeiou]/i.test(w) ? 'An' : 'A');
 
-// Photo credits, as the books record them.
-const credits = JSON.parse(readFileSync(join(root, 'assets', 'content', 'book2', 'social', '_photos.json'), 'utf8'));
+// Photo credits of the pictures only Instagram uses (same shape as the books' _photos.json).
+const credits = JSON.parse(readFileSync(join(root, 'social', 'photos', '_credits.json'), 'utf8'));
 const credit = (photo) => {
 	const c = credits[photo];
 	if (!c) throw new Error(`no credit on record for photo ${photo}`);

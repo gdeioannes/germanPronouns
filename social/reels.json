@@ -1,5 +1,5 @@
 {
-	"_": "Reels for 'German, literally' (tool/social-reel.mjs <slug>): a compound noun in two pieces, each with its literal English and a picture (emoji), the picture of the thing itself, and who to send it to. Photo ids are static/img/photo/<id>.jpg. focus: where the subject sits in the photo when the automatic 9:16 crop misses it (left, right, centre, top, bottom).",
+	"_": "Reels for 'German, literally' (tool/social-reel.mjs <slug>): a compound noun in two pieces, each with its literal English and a picture (emoji), the picture of the thing itself, and who to send it to. Photo ids are social/photos/<id>.jpg; their credits are in social/photos/_credits.json (fetch with tool/commons-pick.mjs take … social, then move the picture and its credit there: Instagram pictures stay out of static/, which is the site). focus: where the subject sits in the photo when the automatic 9:16 crop misses it (left, right, centre, top, bottom).",
 	"setup": "Germans needed a word for this.",
 	"reels": [
 		{

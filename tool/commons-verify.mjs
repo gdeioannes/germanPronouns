@@ -13,7 +13,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const root = new URL('..', import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
-const credits = { ...read('assets/content/book2/de_cert_a1/_photos.json'), ...read('assets/content/chapters/de_cert_a1/_photos.json') };
+const credits = {
+	...read('assets/content/book2/de_cert_a1/_photos.json'),
+	...read('assets/content/chapters/de_cert_a1/_photos.json'),
+	...read('social/photos/_credits.json')
+};
 
 const fileOf = (src) => decodeURIComponent(src.replace(/^.*\/wiki\/File:/, '')).replace(/_/g, ' ');
 const strip = (html) =>

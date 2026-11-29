@@ -87,9 +87,12 @@ const wordTimes = setupWords.map((w) => { const t = Math.max(0, SETUP_AT - 0.06 
 // ── 2. Frames ────────────────────────────────────────────────────────────────
 const font = (pkg, file) => pathToFileURL(join(root, 'node_modules', '@fontsource-variable', pkg, 'files', file)).href;
 const warm = (img) => img.recomb([[1.05, 0.02, 0], [0, 1.03, 0], [0, 0, 0.95]]).linear(1.2, -8).modulate({ brightness: 1.04, saturation: 1.25 });
-// The print original when this machine has it (they are not in the repository), else the committed web copy.
-const hd = join(root, 'static', 'img', 'photo', `${card.photo}.jpg`);
-const src = existsSync(hd) ? hd : join(root, 'static', 'img', 'photo', 'web', `${card.photo}.jpg`);
+// A photo is looked for in three places: the print original (local only, not
+// in the repository), the social folder (pictures only Instagram uses: they
+// are not part of the site, so they stay out of static/), and the books' web copies.
+const photoPath = (id) => [join(root, 'static', 'img', 'photo', `${id}.jpg`), join(root, 'social', 'photos', `${id}.jpg`), join(root, 'static', 'img', 'photo', 'web', `${id}.jpg`)].find((f) => existsSync(f));
+const src = photoPath(card.photo);
+if (!src) throw new Error(`photo ${card.photo}: no file in static/img/photo/ or social/photos/`);
 const photo = await warm(sharp(readFileSync(src)).rotate()).resize(1500, 2667, { fit: 'cover', position: card.focus ?? 'attention' }).jpeg({ quality: 90 }).toBuffer();
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><style>
