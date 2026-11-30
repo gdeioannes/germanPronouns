@@ -125,7 +125,11 @@ function mergeTimeline(a: string | undefined, b: string | undefined, limit: numb
 		const at = Number((entry as { at?: unknown })?.at);
 		// Entries written before timestamps existed can't be deduped or ordered;
 		// they're kept as a block at the front so they aren't silently lost.
-		if (at) byTime.set(at, entry);
+		// A run fixed afterwards (fix round) keeps that mark, whichever side has it.
+		if (at) {
+			const kept = byTime.get(at) as { fixed?: unknown } | undefined;
+			if (!(kept?.fixed && !(entry as { fixed?: unknown })?.fixed)) byTime.set(at, entry);
+		}
 		else untimed.push(entry);
 	}
 	// The same untimed entry on both sides would otherwise double on every

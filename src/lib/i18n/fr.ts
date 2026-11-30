@@ -3338,4 +3338,45 @@ export const FR: Record<string, string> = {
 		"Emportez {level} avec vous",
 	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
 		"Enregistrez tous les exercices, chapitres du livre et enregistrements de {level} sur cet appareil. Ils fonctionnent ensuite dans le U-Bahn ou en avion, sans connexion.",
+	// ── Fix round (domain/fixRound) ──
+	"With gaps":
+		"Avec trous",
+	"Type the whole line":
+		"Écrire toute la phrase",
+	"Show the line with a word or two missing":
+		"Afficher la phrase avec un ou deux mots manquants",
+	"Missing word {i} of {n}":
+		"Mot manquant {i} sur {n}",
+	"Medals are for whole lines: turn the gaps off and a run earns one.":
+		"Les médailles sont pour les phrases entières : désactivez les trous et une série pourra en gagner une.",
+	"From last time":
+		"De la dernière fois",
+	"All fixed — the exercise has its tick.":
+		"Tout est corrigé : l'exercice a sa coche.",
+	"All fixed.":
+		"Tout est corrigé.",
+	"{right} of {total} fixed.":
+		"{right} sur {total} corrigées.",
+	"fixed":
+		"corrigé",
+	"Fix your mistakes ({n})":
+		"Corriger vos erreurs ({n})",
+	"Fix them all and the exercise gets its tick.":
+		"Corrigez-les toutes et l'exercice obtient sa coche.",
+	"A quick round on the ones that slipped.":
+		"Une petite série sur celles qui vous ont échappé.",
+	"A quick round on the ones that slipped. The tick needs a new run.":
+		"Une petite série sur celles qui vous ont échappé. La coche demande une nouvelle série.",
+	"Go over the rule first":
+		"Revoir d'abord la règle",
+	"More than five slipped, so the rule is worth another read before a new run.":
+		"Plus de cinq erreurs : la règle mérite d'être relue avant une nouvelle série.",
+	"Fix round":
+		"Série de correction",
+	"Last time:":
+		"La dernière fois :",
+	"A new sentence on the same point.":
+		"Une nouvelle phrase sur le même point.",
+	"Show the rule":
+		"Voir la règle",
 };

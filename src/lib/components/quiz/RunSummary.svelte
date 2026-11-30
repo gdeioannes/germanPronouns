@@ -14,6 +14,7 @@
 	import RibbonBadge from '../RibbonBadge.svelte';
 	import { pop } from '$lib/motion';
 	import { nextMedal, RUN_PASS_MARK, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
+	import type { FixOffer } from '$lib/domain/fixRound';
 
 	let {
 		right,
@@ -26,7 +27,8 @@
 		locale,
 		passed,
 		ladder = null,
-		medalRule = null
+		medalRule = null,
+		fix = null
 	}: {
 		right: number;
 		total: number;
@@ -59,6 +61,19 @@
 		} | null;
 		/** A drill whose medal is its run's score: the rule, said instead of the streak's. */
 		medalRule?: string | null;
+		/**
+		 * The fix round (domain/fixRound): what it offers, how many mistakes
+		 * are left to fix, how the last round went, and whether fixing has
+		 * earned this run its tick.
+		 */
+		fix?: {
+			offer: FixOffer;
+			count: number;
+			result: { right: number; total: number } | null;
+			fixed: boolean;
+			onStart: () => void;
+			onLearn?: () => void;
+		} | null;
 	} = $props();
 
 	const next = $derived(nextMedal(streak));
@@ -67,11 +82,25 @@
 	const title = $derived(
 		right === total ? t('Every one right!') : passed ? t('Exercise done.') : t('Not this time — try again.')
 	);
+	/** A fix round to offer: mistakes left, and a score that allows one. */
+	const canFix = $derived(!!fix && fix.count > 0 && (fix.offer === 'tick' || fix.offer === 'practice'));
 </script>
 
 <section class="summary" in:pop aria-live="polite">
 	<p class="eyebrow">{passed ? t('Exercise done') : t('Run finished')}</p>
 	<h2>{title}</h2>
+	{#if fix?.result}
+		<p class="fix-result" class:all={fix.result.right === fix.result.total}>
+			<Icon name={fix.result.right === fix.result.total ? 'check' : 'pen'} size="1em" />
+			{#if fix.fixed}
+				{t('All fixed — the exercise has its tick.')}
+			{:else if fix.result.right === fix.result.total}
+				{t('All fixed.')}
+			{:else}
+				{t('{right} of {total} fixed.', { right: fix.result.right, total: fix.result.total })}
+			{/if}
+		</p>
+	{/if}
 	{#if !passed}
 		<p class="need">{t('The exercise is marked for a retry — {pass} of {total} right earns the tick. The run is on record, and the streak stands.', { pass: RUN_PASS_MARK, total })}</p>
 	{/if}
@@ -79,7 +108,7 @@
 	<dl class="score">
 		<div>
 			<dt>{t('Right')}</dt>
-			<dd class="tnum">{right} <span class="of">{t('of {total}', { total })}</span></dd>
+			<dd class="tnum">{right} <span class="of">{t('of {total}', { total })}{#if fix?.fixed}{' · '}{t('fixed')}{/if}</span></dd>
 		</div>
 		<div>
 			<dt>{t('Best streak this run')}</dt>
@@ -97,6 +126,35 @@
 			</dd>
 		</div>
 	</dl>
+
+	{#if canFix && fix}
+		<!-- The mistakes, back for one short round: the way to the tick at 6–7. -->
+		<div class="fix-offer">
+			<button type="button" class="btn fix-btn" onclick={fix.onStart}>
+				<Icon name="pen" size="1em" />
+				{t('Fix your mistakes ({n})', { n: fix.count })}
+			</button>
+			<p>
+				{#if fix.offer === 'tick'}
+					{t('Fix them all and the exercise gets its tick.')}
+				{:else if passed}
+					{t('A quick round on the ones that slipped.')}
+				{:else}
+					{t('A quick round on the ones that slipped. The tick needs a new run.')}
+				{/if}
+			</p>
+		</div>
+	{:else if fix?.offer === 'learn'}
+		<div class="fix-offer">
+			{#if fix.onLearn}
+				<button type="button" class="btn fix-btn" onclick={fix.onLearn}>
+					<Icon name="book" size="1em" />
+					{t('Go over the rule first')}
+				</button>
+			{/if}
+			<p>{t('More than five slipped, so the rule is worth another read before a new run.')}</p>
+		</div>
+	{/if}
 
 	{#if earned}
 		<p class="medal-line">
@@ -231,6 +289,44 @@
 	.need {
 		margin: 0.6rem 0 0;
 		color: var(--ink-muted);
+	}
+
+	.fix-result {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		margin: 0.6rem 0 0;
+		font-weight: 700;
+		color: var(--ink);
+	}
+
+	.fix-result.all {
+		color: var(--accent-ink);
+	}
+
+	.fix-offer {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 0.9rem;
+		margin: 1rem 0 0;
+		padding: 0.75rem 0.95rem;
+		border: 1px solid var(--line-strong);
+		border-radius: var(--radius-sm);
+		background: var(--surface-alt);
+	}
+
+	.fix-offer p {
+		flex: 1 1 14rem;
+		margin: 0;
+		font-size: var(--step--1);
+		color: var(--ink-muted);
+	}
+
+	.fix-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
 	}
 
 	.medal-line {

@@ -22,6 +22,7 @@ import {
 	type RibbonTier
 } from '$lib/domain/progress';
 import {
+	dueComebacks,
 	parseQuestionHistory,
 	withVerdict,
 	type QuestionHistory,
@@ -114,6 +115,8 @@ export interface RunRecord {
 	right: number;
 	total: number;
 	bestStreak: number;
+	/** Every mistake fixed afterwards in a fix round that earns the tick (domain/fixRound). */
+	fixed?: boolean;
 }
 
 const EMPTY_STATS: QuizStats = {
@@ -489,7 +492,16 @@ class ProgressStore {
 		return raw.flatMap((entry) => {
 			const r = entry as Partial<RunRecord> | null;
 			return r && typeof r.at === 'number' && typeof r.right === 'number' && typeof r.total === 'number'
-				? [{ at: r.at, right: r.right, total: r.total, bestStreak: Number(r.bestStreak) || 0 }]
+				? [
+						{
+							at: r.at,
+							right: r.right,
+							total: r.total,
+							bestStreak: Number(r.bestStreak) || 0,
+							// A run fixed afterwards keeps its tick across reloads.
+							...(r.fixed === true ? { fixed: true } : {})
+						}
+					]
 				: [];
 		});
 	}
@@ -513,7 +525,20 @@ class ProgressStore {
 	lastRunPassed(prefix: string): boolean {
 		const runs = this.runs[prefix] ?? [];
 		const last = runs[runs.length - 1];
-		return !last || runPassed(last.right, last.total);
+		return !last || last.fixed === true || runPassed(last.right, last.total);
+	}
+
+	/**
+	 * The last run's mistakes were all fixed in a fix round that earns the
+	 * tick: the run counts as passed from now on. Its medals are untouched.
+	 */
+	async markRunFixed(prefix: string): Promise<void> {
+		const runs = [...(await this.runsFor(prefix))];
+		const last = runs[runs.length - 1];
+		if (!last || last.fixed) return;
+		runs[runs.length - 1] = { ...last, fixed: true };
+		this.runs = { ...this.runs, [prefix]: runs };
+		await storage.set(quizStatsKeys(prefix).runLog, JSON.stringify(runs));
 	}
 
 	private async readJson(key: string): Promise<unknown> {
@@ -562,6 +587,15 @@ class ProgressStore {
 	async verdictsFor(prefix: string, questionKey: string): Promise<Verdict[]> {
 		const history = await this.questionHistory(prefix);
 		return history[questionKey] ?? [];
+	}
+
+	/**
+	 * Questions of a quiz (`valid` = the keys it has now) last answered wrong,
+	 * long enough ago to come back at the start of a run (domain/questionHistory:
+	 * dueComebacks).
+	 */
+	async comebacksFor(prefix: string, valid: ReadonlySet<string>): Promise<string[]> {
+		return dueComebacks(await this.questionHistory(prefix), valid);
 	}
 
 	private async questionHistory(prefix: string): Promise<QuestionHistory> {

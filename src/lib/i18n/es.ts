@@ -3340,4 +3340,45 @@ export const ES: Record<string, string> = {
 		"Llévate {level} contigo",
 	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
 		"Guarda todos los ejercicios, capítulos del libro y grabaciones de {level} en este dispositivo. Así funcionan en el metro o en un avión, sin conexión.",
+	// ── Fix round (domain/fixRound) ──
+	"With gaps":
+		"Con huecos",
+	"Type the whole line":
+		"Escribe la frase entera",
+	"Show the line with a word or two missing":
+		"Muestra la frase con una o dos palabras que faltan",
+	"Missing word {i} of {n}":
+		"Palabra que falta {i} de {n}",
+	"Medals are for whole lines: turn the gaps off and a run earns one.":
+		"Las medallas son para frases enteras: quita los huecos y una ronda podrá ganar una.",
+	"From last time":
+		"De la última vez",
+	"All fixed — the exercise has its tick.":
+		"Todo corregido: el ejercicio tiene su marca.",
+	"All fixed.":
+		"Todo corregido.",
+	"{right} of {total} fixed.":
+		"{right} de {total} corregidas.",
+	"fixed":
+		"corregido",
+	"Fix your mistakes ({n})":
+		"Corrige tus errores ({n})",
+	"Fix them all and the exercise gets its tick.":
+		"Corrígelos todos y el ejercicio gana su marca.",
+	"A quick round on the ones that slipped.":
+		"Una ronda rápida con las que se te escaparon.",
+	"A quick round on the ones that slipped. The tick needs a new run.":
+		"Una ronda rápida con las que se te escaparon. Para la marca hace falta repetir el ejercicio entero.",
+	"Go over the rule first":
+		"Repasa primero la regla",
+	"More than five slipped, so the rule is worth another read before a new run.":
+		"Más de cinco errores: vale la pena releer la regla antes de una ronda nueva.",
+	"Fix round":
+		"Ronda de corrección",
+	"Last time:":
+		"La última vez:",
+	"A new sentence on the same point.":
+		"Una frase nueva sobre el mismo punto.",
+	"Show the rule":
+		"Ver la regla",
 };

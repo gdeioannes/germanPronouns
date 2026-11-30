@@ -296,6 +296,22 @@ describe('finishing a run', () => {
 		expect(progress.markFor('speaking', 'a1_1_speak', 'a1_1_speak_')).toBe('bronze');
 	});
 
+	it('gives a 7/10 run its tick once a fix round fixed it, and keeps it across a reload', async () => {
+		const store = installStorage({ [SettingsKeys.completedQuestQuizzes]: JSON.stringify(['a1_1_fix']) });
+		await progress.load();
+		await progress.recordRun('a1_1_fix_', { right: 7, total: 10, bestStreak: 3 });
+		expect(progress.markFor('fillBlank', 'a1_1_fix', 'a1_1_fix_')).toBe('retry');
+		await progress.markRunFixed('a1_1_fix_');
+		expect(progress.markFor('fillBlank', 'a1_1_fix', 'a1_1_fix_')).toBe('done');
+
+		// A fresh load reads the run log back from storage.
+		expect([...store.keys()].some((k) => k.endsWith(quizStatsKeys('a1_1_fix_').runLog))).toBe(true);
+		installStorage(Object.fromEntries(store));
+		await progress.load();
+		await progress.hydrateStats(['a1_1_fix_']);
+		expect(progress.markFor('fillBlank', 'a1_1_fix', 'a1_1_fix_')).toBe('done');
+	});
+
 	it('keeps a log of every run, so a shaky drill can be told from a held one', async () => {
 		installStorage();
 		await progress.load();

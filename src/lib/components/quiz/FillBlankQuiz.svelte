@@ -55,6 +55,8 @@
 	import { freshen, prefersReducedMotion } from '$lib/motion';
 	import { react, shakeOn } from '$lib/motion/fx.svelte';
 	import RunSummary from './RunSummary.svelte';
+	import { FixRound } from '$lib/state/fixRound.svelte';
+	import FixStrip from './FixStrip.svelte';
 	import RunTracker from './RunTracker.svelte';
 	import HistoryDots from './HistoryDots.svelte';
 	import { questionKey, type Verdict } from '$lib/domain/questionHistory';
@@ -67,7 +69,10 @@
 		onRunFinished,
 		onQuestion,
 		onTryAgain,
-		onClimbOffer
+		onClimbOffer,
+		onFixed,
+		onLearn,
+		onFixing
 	}: {
 		quiz: FillBlankQuiz;
 		locale: string;
@@ -80,6 +85,12 @@
 		onTryAgain?: () => void;
 		/** A finished run's next medal, for the finish bar's "Try for silver". */
 		onClimbOffer?: (offer: ClimbOffer | null) => void;
+		/** A fix round fixed every mistake of a 6–7 run: the exercise now has its tick. */
+		onFixed?: () => void;
+		/** Opens the exercise's lesson or notes, for a run with too many mistakes to fix. */
+		onLearn?: () => void;
+		/** A fix round started (true) or ended (false): the page folds its finish bar meanwhile. */
+		onFixing?: (on: boolean) => void;
 	} = $props();
 
 	/** The ladder, easiest first: the step's index is its medal's. */
@@ -102,6 +113,13 @@
 	let bagStep = untrack(() => run.step);
 	/** Sentences missed this run, replayed before the run moves on. */
 	let retry: QuizSentence[] = [];
+	/**
+	 * Sentences missed on an earlier day, opening this run (domain/
+	 * questionHistory: dueComebacks): spaced, so the fix is recalled.
+	 */
+	let comeback: QuizSentence[] = [];
+	/** The comebacks of this visit, for the "From last time" label. */
+	const comebacks = new Set<QuizSentence>();
 	let sinceRetry = 0;
 
 	/** Where this run saves its place, so leaving mid-run costs nothing. */
@@ -203,6 +221,69 @@
 	const bestInRun = $derived(run.current.bestInRun);
 	const missed = $derived(run.current.missed);
 	let runDone = $state(false);
+
+	// -- the fix round (domain/fixRound) ---------------------------------------
+	// After the run, the summary offers a short round of just its mistakes: a
+	// new sentence on the same point where the drill has one, else the same
+	// sentence. Its answers go into the history like any other, but not into
+	// the run, its score or the ladder.
+	/** The rule card under a fix question, opened on request. */
+	let ruleOpen = $state(false);
+
+	const norm1 = (s: string | undefined) => (s ?? '').toLowerCase().trim();
+	/** The same point: same category, same answer, same way of answering. */
+	const samePoint = (a: QuizSentence, b: QuizSentence) =>
+		a.categoryLabel === b.categoryLabel &&
+		norm1(a.acceptedAnswers[0]) === norm1(b.acceptedAnswers[0]) &&
+		!!a.tiles?.length === !!b.tiles?.length;
+
+	const fix = new FixRound<QuizSentence>({
+		quizId: () => quiz.id,
+		prefix: () => quiz.storageKeyPrefix,
+		pool: () => allSentences,
+		same: samePoint,
+		onFixed: () => onFixed?.()
+	});
+	$effect(() => onFixing?.(fix.active));
+
+	/**
+	 * Misses known only as filled-in text: a run resumed after a reload has
+	 * its earlier misses that way. Matched back to their sentences exactly.
+	 */
+	function savedMisses(): QuizSentence[] {
+		return missed.flatMap((text) =>
+			allSentences.filter((x) => filledSentence(x.sentence, revealedParts(x, strict)) === text).slice(0, 1)
+		);
+	}
+
+	function startFix() {
+		const first = fix.start();
+		if (!first) return;
+		pose(first);
+		// The card mounts in place of the summary first; then its field takes focus.
+		void tick().then(() => {
+			if (tiled) bankEls[0]?.focus();
+			else if (!choosing) inputEls[0]?.focus();
+		});
+	}
+
+	async function advanceFix() {
+		const nextItem = await fix.advance();
+		if (nextItem) pose(nextItem);
+	}
+
+	/** The rule card that names this answer: the quiz's own notes, as a hint. */
+	function ruleFor(item: QuizSentence | undefined) {
+		const answer = norm1(item?.acceptedAnswers[0]);
+		if (!answer || /\s/.test(answer)) return null;
+		const word = new RegExp(`(^|[^a-zäöüß])${answer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-zäöüß]|$)`, 'i');
+		return (
+			(quiz.help?.tips ?? []).find(
+				(tip) => word.test(tip.text) || (tip.title && word.test(tip.title)) || tip.examples?.some((e) => word.test(e.de))
+			) ?? null
+		);
+	}
+	const rule = $derived(fix.active ? ruleFor(current) : null);
 	let inputEls = $state<HTMLInputElement[]>([]);
 	let burst = $state(0);
 	let burstSize = $state(12);
@@ -264,8 +345,11 @@
 	 */
 	function onTileKey(event: KeyboardEvent) {
 		if (!(tiled || choosing) || event.ctrlKey || event.metaKey || event.altKey) return;
+		// After the run, the summary's buttons (Fix your mistakes, Try for
+		// silver) take Enter themselves; so does any button that is not a tile.
+		if (runDone && !fix.active) return;
 		const target = event.target as HTMLElement | null;
-		if (target?.closest('input, textarea, select, [contenteditable="true"], dialog')) return;
+		if (target?.closest('input, textarea, select, [contenteditable="true"], dialog, button:not(.tile)')) return;
 		if (choosing) {
 			// 1–4 pick a choice; Enter moves on once it is answered.
 			if (event.key === 'Enter' && locked && !event.repeat) {
@@ -383,15 +467,25 @@
 			retry = retry.filter((s) => pool.includes(s));
 			bagStep = step;
 		}
+		comeback = comeback.filter((s) => pool.includes(s));
 		// A missed sentence comes back after two others, so the correction is
 		// still fresh but not the very next thing on screen.
-		if (retry.length && sinceRetry >= 2 && retry[0] !== current) {
+		if (comeback.length) {
+			current = comeback.shift();
+		} else if (retry.length && sinceRetry >= 2 && retry[0] !== current) {
 			current = retry.shift();
 			sinceRetry = 0;
 		} else {
 			current = drawFromShuffleBag(bag, pool, { avoidRepeat: current });
 			sinceRetry++;
 		}
+		pose(current);
+	}
+
+	/** Puts `item` on the card with a clean answer slot. */
+	function pose(item: QuizSentence | undefined) {
+		current = item;
+		ruleOpen = false;
 		bank = bankFor(current, step);
 		built = [];
 		chosen = null;
@@ -433,6 +527,15 @@
 				// Opened on another step than the page was drawn for: deal for it.
 				if (run.step !== before && !locked) next();
 				run.restore(await loadSpot<Spot>(quiz.storageKeyPrefix));
+				// A fresh run opens on what went wrong on an earlier day.
+				if (run.current.results.length === 0) {
+					// Only sentences this step's pool plays can come back.
+					const keys = new Set(stepPool(allSentences, step).map((s) => questionKey(s.sentence)));
+					const due = new Set(await progress.comebacksFor(quiz.storageKeyPrefix, keys));
+					comeback = allSentences.filter((s) => due.has(questionKey(s.sentence)));
+					for (const s of comeback) comebacks.add(s);
+					if (comeback.length && !locked && !runDone) next();
+				}
 			})();
 		});
 	});
@@ -450,6 +553,7 @@
 		if (left) saveSpot<Spot>(quiz.storageKeyPrefix, left);
 		else clearSpot(quiz.storageKeyPrefix);
 		const passed = runPassed(right, RUN_LENGTH);
+		fix.finish(right, RUN_LENGTH, savedMisses(), run.step);
 		onRunFinished(passed, right, RUN_LENGTH);
 		announce(
 			t('Run finished: {right} of {n} right — {result}. Your streak is {streak}.', { right, n: RUN_LENGTH, result: passed ? t('exercise done') : t('not this time'), streak })
@@ -514,18 +618,26 @@
 		const canonical = canonicalGapAnswer(typed, accepted, progress.relaxedCorrection, strict);
 		// The ladder: the LADDER_PASSth right answer on a step in this run
 		// passes it and, the first time, earns its medal — celebrated now.
-		const medalWon = await run.answer(correct, stats.streak, {
-			miss: filledSentence(current.sentence, canonical)
-		});
+		const medalWon = fix.active
+			? null
+			: await run.answer(correct, stats.streak, {
+					miss: filledSentence(current.sentence, canonical)
+				});
 		react(correct, cardEl, stats.streak);
 		if (!correct) {
 			missKey += 1;
-			retry.push(current);
+			if (!fix.active) {
+				retry.push(current);
+				fix.noteMiss(current, typed.join(' … '), run.step);
+			}
 			// The right one and why: never just red.
 			missWhy = whyForMiss(typed, canonical);
 		}
-		onAnswer(correct);
-		saveSpot<Spot>(quiz.storageKeyPrefix, run.saved);
+		if (fix.active) fix.answer(correct, correct ? undefined : typed.join(' … '));
+		else {
+			onAnswer(correct);
+			saveSpot<Spot>(quiz.storageKeyPrefix, run.saved);
+		}
 
 		if (correct) {
 			burstSize = lapCompleted ? 30 : 12;
@@ -549,7 +661,8 @@
 		const moveOn = () => {
 			skip = null;
 			clearTimers();
-			if (answered >= RUN_LENGTH) finishRun();
+			if (fix.active) void advanceFix();
+			else if (answered >= RUN_LENGTH) finishRun();
 			else next();
 		};
 		if (correct) wait(MIN_SHOW).then(() => (skip ??= moveOn));
@@ -678,9 +791,19 @@
 	/>
 </div>
 
-<RunTracker {results} total={RUN_LENGTH} {streak} {best} showStreak={false} />
+{#if fix.round}
+	<FixStrip
+		i={fix.round.i}
+		n={fix.round.items.length}
+		last={current ? (fix.lastTyped.get(current) ?? null) : null}
+		fresh={fix.isNew(current)}
+		{locale}
+	/>
+{:else}
+	<RunTracker {results} total={RUN_LENGTH} {streak} {best} showStreak={false} />
+{/if}
 
-{#if runDone}
+{#if runDone && !fix.active}
 	<RunSummary
 		{right}
 		total={RUN_LENGTH}
@@ -690,8 +813,9 @@
 		medal={run.medal}
 		{missed}
 		{locale}
-		passed={runPassed(right, RUN_LENGTH)}
+		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(true, climb)}
+		fix={fix.summary(startFix, onLearn)}
 	/>
 {:else if current}
 	<section class="card" bind:this={cardEl} use:freshen={current} use:shakeOn={missKey}>
@@ -722,6 +846,9 @@
 		<!-- A generated drill's category label is its answer key ("können → konnte"):
 		     with no help it goes, as the cue does. -->
 		{#if !(step === 2 && generated)}
+			{#if comebacks.has(current) && !fix.active}
+				<p class="comeback"><Icon name="repeat" size="0.95em" /> {t('From last time')}</p>
+			{/if}
 			<p class="prompt-label" lang={labelLang(current.categoryLabel)}>{current.categoryLabel}</p>
 			<!-- The label is German grammar shorthand; A1–A2 get its meaning under it. -->
 			{#if !hidesEnglish(quiz.level) && labelGloss(current.categoryLabel)}
@@ -819,6 +946,25 @@
 			{/if}
 		{/if}
 
+		{#if fix.active && rule && !locked}
+			<!-- The fix round's hint: the quiz's own rule card, never the answer alone. -->
+			{#if ruleOpen}
+				<div class="fix-rule">
+					{#if rule.title}<p class="fix-rule-title">{rule.title}</p>{/if}
+					<p>{rule.text}</p>
+					{#if rule.examples?.length}
+						<ul lang={locale}>
+							{#each rule.examples.slice(0, 4) as ex (ex.de)}<li>{ex.de}</li>{/each}
+						</ul>
+					{/if}
+				</div>
+			{:else}
+				<button type="button" class="rule-btn" onpointerdown={holdFocus} onclick={() => (ruleOpen = true)}>
+					<Icon name="book" size="1em" /> {t('Show the rule')}
+				</button>
+			{/if}
+		{/if}
+
 		<!-- One fixed row under the sentence: the hint while answering, the
 		     verdict once checked, and the button that does what Enter does —
 		     Check, then Next. Same slot, so nothing jumps. -->
@@ -858,6 +1004,54 @@
 {/if}
 
 <style>
+	.comeback {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		margin: 0 0 0.35rem;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: var(--accent-ink);
+	}
+
+	.rule-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.35rem;
+		margin: 0.9rem 0 0;
+		padding: 0.3rem 0.7rem;
+		border: 1px solid var(--line);
+		border-radius: 6px;
+		background: none;
+		color: var(--ink-muted);
+		font-size: var(--step--1);
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.fix-rule {
+		margin: 0.9rem 0 0;
+		padding: 0.7rem 0.9rem;
+		border-radius: var(--radius-sm);
+		background: var(--surface-alt);
+		font-size: var(--step--1);
+	}
+
+	.fix-rule p {
+		margin: 0;
+	}
+
+	.fix-rule-title {
+		font-weight: 700;
+	}
+
+	.fix-rule ul {
+		margin: 0.35rem 0 0;
+		padding-inline-start: 1.1rem;
+	}
+
 	.card {
 		position: relative;
 		padding: 1.75rem;

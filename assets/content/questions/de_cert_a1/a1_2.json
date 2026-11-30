@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "quest_a1_2_hoeren_cafe",
+    "questions": [
+      {
+        "question": "Was fragt der Kellner zuerst?",
+        "options": [
+          "Wie geht es Ihnen?",
+          "Wo wohnen Sie?",
+          "Was möchten Sie bestellen?",
+          "Haben Sie Hunger?"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Guten Tag! Was möchten Sie bestellen?\"",
+        "questionTranslation": "What does the waiter ask first?",
+        "optionsTranslation": [
+          "How are you?",
+          "Where do you live?",
+          "What would you like to order?",
+          "Are you hungry?"
+        ]
+      },
+      {
+        "question": "Was möchte der Gast am Ende?",
+        "options": [
+          "noch einen Kaffee",
+          "bezahlen",
+          "ein Glas Wasser",
+          "ein Stück Kuchen"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Entschuldigung, ich möchte bitte bezahlen.\"",
+        "questionTranslation": "What does the guest want at the end?",
+        "optionsTranslation": [
+          "another coffee",
+          "to pay",
+          "a glass of water",
+          "a piece of cake"
+        ]
+      },
+      {
+        "question": "Was bedeutet „Stimmt so.“?",
+        "options": [
+          "Der Kellner behält das Restgeld.",
+          "Der Preis ist falsch.",
+          "Der Gast möchte noch Kuchen.",
+          "Der Gast hat kein Geld."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Hier sind fünf Euro. Stimmt so.\"",
+        "questionTranslation": "What does \"Stimmt so.\" mean?",
+        "optionsTranslation": [
+          "The waiter keeps the change.",
+          "The price is wrong.",
+          "The guest wants more cake.",
+          "The guest has no money."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_hoeren_geburtstag",
+    "questions": [
+      {
+        "question": "Wann ruft Elif Ben am Samstag an?",
+        "options": [
+          "um halb sieben",
+          "um acht Uhr",
+          "um fünf Uhr",
+          "um sechs Uhr"
+        ],
+        "correctIndex": 3,
+        "explanation": "\"Ich rufe dich am Samstag um sechs an.\"",
+        "questionTranslation": "When does Elif call Ben on Saturday?",
+        "optionsTranslation": [
+          "at half past six",
+          "at eight o'clock",
+          "at five o'clock",
+          "at six o'clock"
+        ]
+      },
+      {
+        "question": "Wo ist die Bäckerei?",
+        "options": [
+          "in der Gartenstraße",
+          "in der Hauptstraße",
+          "am Bahnhof",
+          "im Büro"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"In der Gartenstraße, neben der Post.\"",
+        "questionTranslation": "Where is the bakery?",
+        "optionsTranslation": [
+          "on Gartenstraße",
+          "on Hauptstraße",
+          "at the station",
+          "in the office"
+        ]
+      },
+      {
+        "question": "Was ist ein gutes Geschenk für Elif?",
+        "options": [
+          "ein Salat",
+          "Musik",
+          "ein Buch",
+          "ein Kuchen"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Ich lese gern. Ein Buch ist super.\"",
+        "questionTranslation": "What is a good present for Elif?",
+        "optionsTranslation": [
+          "a salad",
+          "music",
+          "a book",
+          "a cake"
+        ]
+      },
+      {
+        "question": "Kennt Ben die Schwester von Jonas?",
+        "options": [
+          "Ja, er kennt sie gut.",
+          "Nein, er kennt sie nicht.",
+          "Ja, sie kommt auch.",
+          "Er kennt Jonas nicht."
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Nein, ich kenne sie nicht.\"",
+        "questionTranslation": "Does Ben know Jonas's sister?",
+        "optionsTranslation": [
+          "Yes, he knows her well.",
+          "No, he does not know her.",
+          "Yes, she is coming too.",
+          "He does not know Jonas."
+        ]
+      },
+      {
+        "question": "Wann bringt Elif einen Kuchen ins Büro?",
+        "options": [
+          "am Sonntag",
+          "am Freitag",
+          "am Montag",
+          "am Samstag"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Am Montag bringe ich für meine Kollegen einen Kuchen ins Büro.\"",
+        "questionTranslation": "When does Elif bring a cake to the office?",
+        "optionsTranslation": [
+          "on Sunday",
+          "on Friday",
+          "on Monday",
+          "on Saturday"
+        ]
+      },
+      {
+        "question": "Wo ist die Party?",
+        "options": [
+          "bei Elif zu Hause",
+          "in einem Restaurant",
+          "bei Ben zu Hause",
+          "im Büro"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Um acht Uhr, bei mir zu Hause.\"",
+        "questionTranslation": "Where is the party?",
+        "optionsTranslation": [
+          "at Elif's home",
+          "in a restaurant",
+          "at Ben's home",
+          "in the office"
+        ]
+      },
+      {
+        "question": "Warum soll Ben Elif abholen?",
+        "options": [
+          "Elif hat kein Handy.",
+          "Der Kuchen ist sehr groß.",
+          "Die Party ist weit weg.",
+          "Elif ist krank."
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Ich hole den Kuchen bei der Bäckerei ab, und er ist sehr groß.\"",
+        "questionTranslation": "Why should Ben pick Elif up?",
+        "optionsTranslation": [
+          "Elif has no phone.",
+          "The cake is very big.",
+          "The party is far away.",
+          "Elif is ill."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_cafe",
+    "questions": [
+      {
+        "question": "Von wann bis wann ist das Café geöffnet?",
+        "options": [
+          "von sieben bis zwölf Uhr",
+          "von neun bis achtzehn Uhr",
+          "von zehn bis zwanzig Uhr",
+          "von acht bis fünfzehn Uhr"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Es hat von Dienstag bis Sonntag geöffnet, von neun bis achtzehn Uhr.\"",
+        "questionTranslation": "From when to when is the café open?",
+        "optionsTranslation": [
+          "from seven to twelve",
+          "from nine to six p.m.",
+          "from ten to eight p.m.",
+          "from eight to three p.m."
+        ]
+      },
+      {
+        "question": "Wie ist das Café?",
+        "options": [
+          "groß und laut",
+          "alt und teuer",
+          "neu und kalt",
+          "klein und gemütlich"
+        ],
+        "correctIndex": 3,
+        "explanation": "\"Es ist klein, aber sehr gemütlich.\"",
+        "questionTranslation": "What is the café like?",
+        "optionsTranslation": [
+          "big and loud",
+          "old and expensive",
+          "new and cold",
+          "small and cosy"
+        ]
+      },
+      {
+        "question": "Was gibt es im Café auch?",
+        "options": [
+          "Tee, Saft und Brötchen",
+          "Pizza und Salat",
+          "Eis und Wasser",
+          "Wurst und Käse"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Es gibt auch Tee, Saft und kleine Brötchen.\"",
+        "questionTranslation": "What else is there in the café?",
+        "optionsTranslation": [
+          "tea, juice and rolls",
+          "pizza and salad",
+          "ice cream and water",
+          "sausage and cheese"
+        ]
+      },
+      {
+        "question": "Wie ist der Kuchen?",
+        "options": [
+          "klein",
+          "fantastisch",
+          "teuer",
+          "kalt"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Der Kaffee kostet nur zwei Euro fünfzig, und der Kuchen ist fantastisch.\"",
+        "questionTranslation": "How is the cake?",
+        "optionsTranslation": [
+          "small",
+          "fantastic",
+          "expensive",
+          "cold"
+        ]
+      },
+      {
+        "question": "Was soll Lena machen?",
+        "options": [
+          "Anna schreiben",
+          "Tom anrufen",
+          "Kuchen backen",
+          "am Montag ins Café gehen"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Schreib mir bitte!\"",
+        "questionTranslation": "What should Lena do?",
+        "optionsTranslation": [
+          "write to Anna",
+          "call Tom",
+          "bake a cake",
+          "go to the café on Monday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_sonntag",
+    "questions": [
+      {
+        "question": "Was brauchst du am Sonntag?",
+        "options": [
+          "Brot",
+          "Kaffee",
+          "Milch",
+          "Wasser"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Es ist Sonntag, und du brauchst Milch.\"",
+        "questionTranslation": "What do you need on Sunday?",
+        "optionsTranslation": [
+          "bread",
+          "coffee",
+          "milk",
+          "water"
+        ]
+      },
+      {
+        "question": "Wie lange ist die Bäckerei am Sonntag offen?",
+        "options": [
+          "drei Stunden",
+          "den ganzen Tag",
+          "eine Stunde",
+          "zehn Stunden"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Nur die Bäckerei ist am Morgen für drei Stunden offen, und die Tankstelle.\"",
+        "questionTranslation": "How long is the bakery open on Sunday?",
+        "optionsTranslation": [
+          "three hours",
+          "all day",
+          "one hour",
+          "ten hours"
+        ]
+      },
+      {
+        "question": "Was ist der Sonntag in Deutschland?",
+        "options": [
+          "ein Feiertag im Oktober",
+          "ein Arbeitstag",
+          "ein Ruhetag",
+          "ein Tag zum Einkaufen"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Der Sonntag ist ein Ruhetag.\"",
+        "questionTranslation": "What is Sunday in Germany?",
+        "optionsTranslation": [
+          "a holiday in October",
+          "a working day",
+          "a rest day",
+          "a day for shopping"
+        ]
+      },
+      {
+        "question": "Wer hört alles?",
+        "options": [
+          "die Kinder",
+          "die Nachbarn",
+          "die Verkäufer",
+          "die Bäcker"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Die Nachbarn hören alles!\"",
+        "questionTranslation": "Who hears everything?",
+        "optionsTranslation": [
+          "the children",
+          "the neighbours",
+          "the shop assistants",
+          "the bakers"
+        ]
+      },
+      {
+        "question": "Was machen die Deutschen oft am Sonntag?",
+        "options": [
+          "Sie bohren und mähen den Rasen.",
+          "Sie gehen spazieren oder machen eine Radtour.",
+          "Sie gehen einkaufen.",
+          "Sie arbeiten im Büro."
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Sie schlafen lange, frühstücken lange, gehen spazieren oder machen eine Radtour.\"",
+        "questionTranslation": "What do Germans often do on Sunday?",
+        "optionsTranslation": [
+          "They drill and mow the lawn.",
+          "They go for a walk or a bike ride.",
+          "They go shopping.",
+          "They work in the office."
+        ]
+      },
+      {
+        "question": "Was ist 1990 passiert?",
+        "options": [
+          "Ost- und Westdeutschland wurden wieder ein Land.",
+          "Alle Geschäfte haben am Sonntag geöffnet.",
+          "Berlin hat eine Mauer gebaut.",
+          "Die Tankstelle macht zu."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"An diesem Tag im Jahr 1990 wurden Ost- und Westdeutschland wieder ein Land.\"",
+        "questionTranslation": "What happened in 1990?",
+        "optionsTranslation": [
+          "East and West Germany became one country again.",
+          "All shops opened on Sunday.",
+          "Berlin built a wall.",
+          "The petrol station closes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_hoeren_termine",
+    "questions": [
+      {
+        "question": "Was essen Anna und Tom vor dem Film?",
+        "options": [
+          "Pizza",
+          "Kuchen",
+          "Salat",
+          "Brötchen"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Komm bitte schon um sieben Uhr, dann essen wir vorher eine Pizza.\"",
+        "questionTranslation": "What do Anna and Tom eat before the film?",
+        "optionsTranslation": [
+          "pizza",
+          "cake",
+          "salad",
+          "rolls"
+        ]
+      },
+      {
+        "question": "Wohin gehen Anna und Tom am Samstag?",
+        "options": [
+          "ins Kino",
+          "ins Theater",
+          "ins Museum",
+          "in den Park"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Der Film im Kino beginnt um halb acht.\"",
+        "questionTranslation": "Where do Anna and Tom go on Saturday?",
+        "optionsTranslation": [
+          "to the cinema",
+          "to the theatre",
+          "to the museum",
+          "to the park"
+        ]
+      },
+      {
+        "question": "Wer hat die Karten?",
+        "options": [
+          "der Kellner",
+          "Anna",
+          "Tom",
+          "niemand"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Die Karten habe ich schon, sie kosten zusammen zwanzig Euro.\"",
+        "questionTranslation": "Who has the tickets?",
+        "optionsTranslation": [
+          "the waiter",
+          "Anna",
+          "Tom",
+          "nobody"
+        ]
+      },
+      {
+        "question": "Was soll Tom machen?",
+        "options": [
+          "im Restaurant warten",
+          "die Karten kaufen",
+          "Anna anrufen",
+          "Pizza kaufen"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Mein Handy ist an – ruf mich bitte an!\"",
+        "questionTranslation": "What should Tom do?",
+        "optionsTranslation": [
+          "wait in the restaurant",
+          "buy the tickets",
+          "call Anna",
+          "buy pizza"
+        ]
+      },
+      {
+        "question": "Was fragt Anna zuerst?",
+        "options": [
+          "Hast du morgen Abend Zeit?",
+          "Hast du Geld?",
+          "Wo bist du?",
+          "Magst du Pizza?"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Hast du morgen Abend Zeit?\"",
+        "questionTranslation": "What does Anna ask first?",
+        "optionsTranslation": [
+          "Are you free tomorrow evening?",
+          "Do you have money?",
+          "Where are you?",
+          "Do you like pizza?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_hoeren_bahnhof",
+    "questions": [
+      {
+        "question": "Wo ist der Bus für die Reisenden nach Berlin?",
+        "options": [
+          "am Gleis fünf",
+          "in München",
+          "vor dem Bahnhof",
+          "am Gleis eins"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Bitte nehmen Sie den Bus vor dem Bahnhof.\"",
+        "questionTranslation": "Where is the bus for the passengers to Berlin?",
+        "optionsTranslation": [
+          "at platform five",
+          "in Munich",
+          "in front of the station",
+          "at platform one"
+        ]
+      },
+      {
+        "question": "Um wie viel Uhr soll der Zug nach München eigentlich abfahren?",
+        "options": [
+          "um vierzehn Uhr zwanzig",
+          "um vierzehn Uhr dreißig",
+          "um fünfzehn Uhr",
+          "um dreizehn Uhr zwanzig"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Abfahrt ist um vierzehn Uhr zwanzig.\"",
+        "questionTranslation": "At what time should the train to Munich actually leave?",
+        "optionsTranslation": [
+          "at 14:20",
+          "at 14:30",
+          "at 15:00",
+          "at 13:20"
+        ]
+      },
+      {
+        "question": "Was heißt „Der Zug fällt aus.“?",
+        "options": [
+          "Der Zug fährt nicht.",
+          "Der Zug ist sehr voll.",
+          "Der Zug hat Verspätung.",
+          "Der Zug fährt schneller."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Reisende nach Berlin, bitte beachten Sie: Ihr Zug fällt heute aus.\"",
+        "questionTranslation": "What does \"Der Zug fällt aus.\" mean?",
+        "optionsTranslation": [
+          "The train does not run.",
+          "The train is very full.",
+          "The train is late.",
+          "The train goes faster."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_mauer",
+    "questions": [
+      {
+        "question": "Wann gab es die Mauer?",
+        "options": [
+          "von 1961 bis 1989",
+          "von 1949 bis 1990",
+          "von 1989 bis 2003",
+          "von 1990 bis 2014"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Von 1961 bis 1989 war Berlin eine Stadt mit zwei Teilen: West-Berlin und Ost-Berlin.\"",
+        "questionTranslation": "When was there a wall?",
+        "optionsTranslation": [
+          "from 1961 to 1989",
+          "from 1949 to 1990",
+          "from 1989 to 2003",
+          "from 1990 to 2014"
+        ]
+      },
+      {
+        "question": "Wie hoch war die Mauer?",
+        "options": [
+          "fast vier Meter",
+          "fast zehn Meter",
+          "etwa einen Meter",
+          "hundertfünfundfünfzig Meter"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Sie war 155 Kilometer lang und fast vier Meter hoch.\"",
+        "questionTranslation": "How high was the wall?",
+        "optionsTranslation": [
+          "almost four metres",
+          "almost ten metres",
+          "about one metre",
+          "155 metres"
+        ]
+      },
+      {
+        "question": "Wer durfte nicht in den Westen?",
+        "options": [
+          "die Soldaten",
+          "die Menschen im Osten",
+          "die Menschen im Westen",
+          "die Touristen"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Die Menschen im Osten durften nicht in den Westen.\"",
+        "questionTranslation": "Who was not allowed to go to the West?",
+        "optionsTranslation": [
+          "the soldiers",
+          "the people in the East",
+          "the people in the West",
+          "the tourists"
+        ]
+      },
+      {
+        "question": "Wo wohnten die Enkel?",
+        "options": [
+          "in München",
+          "bei der Oma",
+          "im Westen",
+          "im Osten"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Eine Oma wohnte im Osten, ihre Enkel im Westen.\"",
+        "questionTranslation": "Where did the grandchildren live?",
+        "optionsTranslation": [
+          "in Munich",
+          "with their grandmother",
+          "in the West",
+          "in the East"
+        ]
+      },
+      {
+        "question": "Was hat der Politiker am 9. November im Fernsehen gesagt?",
+        "options": [
+          "Die Grenze ist offen.",
+          "Die Mauer ist 155 Kilometer lang.",
+          "Wir sind das Volk!",
+          "Die Soldaten gehen nach Hause."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Am Abend des 9. November 1989 hat ein Politiker im Fernsehen gesagt: Die Grenze ist offen.\"",
+        "questionTranslation": "What did the politician say on TV on 9 November?",
+        "optionsTranslation": [
+          "The border is open.",
+          "The wall is 155 kilometres long.",
+          "We are the people!",
+          "The soldiers are going home."
+        ]
+      },
+      {
+        "question": "Was haben die Menschen in der Nacht gemacht?",
+        "options": [
+          "Sie haben gelacht, geweint und getanzt.",
+          "Sie haben gearbeitet.",
+          "Sie haben geschlafen.",
+          "Sie haben demonstriert."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die Menschen haben gelacht, geweint, getanzt und auf der Mauer gesessen.\"",
+        "questionTranslation": "What did the people do that night?",
+        "optionsTranslation": [
+          "They laughed, cried and danced.",
+          "They worked.",
+          "They slept.",
+          "They demonstrated."
+        ]
+      },
+      {
+        "question": "Wie lang ist die East Side Gallery?",
+        "options": [
+          "vier Meter",
+          "28 Kilometer",
+          "1,3 Kilometer",
+          "155 Kilometer"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Ein Teil steht an der Spree: die East Side Gallery, 1,3 Kilometer lang, mit vielen Bildern.\"",
+        "questionTranslation": "How long is the East Side Gallery?",
+        "optionsTranslation": [
+          "four metres",
+          "28 kilometres",
+          "1.3 kilometres",
+          "155 kilometres"
+        ]
+      },
+      {
+        "question": "Wann war Deutschland wieder ein Land?",
+        "options": [
+          "im August 1961",
+          "am 3. Oktober 1990",
+          "am 9. November 1989",
+          "im Herbst 1989"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Ein Jahr später, am 3. Oktober 1990, war Deutschland wieder ein Land.\"",
+        "questionTranslation": "When was Germany one country again?",
+        "optionsTranslation": [
+          "in August 1961",
+          "on 3 October 1990",
+          "on 9 November 1989",
+          "in autumn 1989"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_pfand",
+    "questions": [
+      {
+        "question": "Wohin bringt man die leere Flasche?",
+        "options": [
+          "in einen Supermarkt",
+          "in die Bäckerei",
+          "in den Park",
+          "in die Schule"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Bring sie in einen Supermarkt.\"",
+        "questionTranslation": "Where do you take the empty bottle?",
+        "optionsTranslation": [
+          "to a supermarket",
+          "to the bakery",
+          "to the park",
+          "to school"
+        ]
+      },
+      {
+        "question": "Was macht man mit dem Bon?",
+        "options": [
+          "Man geht zur Kasse und bekommt Geld.",
+          "Man wirft ihn weg.",
+          "Man stellt ihn in den Automaten.",
+          "Man kauft eine neue Flasche."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Mit dem Bon gehst du zur Kasse und bekommst dein Geld.\"",
+        "questionTranslation": "What do you do with the voucher?",
+        "optionsTranslation": [
+          "You go to the till and get money.",
+          "You throw it away.",
+          "You put it in the machine.",
+          "You buy a new bottle."
+        ]
+      },
+      {
+        "question": "Wie viel Pfand haben Mehrwegflaschen?",
+        "options": [
+          "einen Euro",
+          "8 oder 15 Cent",
+          "25 Cent",
+          "50 Cent"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Mehrwegflaschen aus Glas oder dickem Plastik haben nur 8 oder 15 Cent.\"",
+        "questionTranslation": "How much deposit do reusable bottles have?",
+        "optionsTranslation": [
+          "one euro",
+          "8 or 15 cents",
+          "25 cents",
+          "50 cents"
+        ]
+      },
+      {
+        "question": "Woraus sind Einwegflaschen?",
+        "options": [
+          "aus Papier",
+          "aus dickem Plastik",
+          "aus dünnem Plastik",
+          "aus Glas"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Es gibt zwei Arten: Einwegflaschen aus dünnem Plastik und Dosen haben 25 Cent Pfand.\"",
+        "questionTranslation": "What are disposable bottles made of?",
+        "optionsTranslation": [
+          "of paper",
+          "of thick plastic",
+          "of thin plastic",
+          "of glass"
+        ]
+      },
+      {
+        "question": "Wie viel Geld sind zehn Flaschen?",
+        "options": [
+          "zwei Euro fünfzig",
+          "fünf Euro",
+          "25 Cent",
+          "zehn Euro"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Zehn Flaschen sind zwei Euro fünfzig.\"",
+        "questionTranslation": "How much money are ten bottles?",
+        "optionsTranslation": [
+          "two euros fifty",
+          "five euros",
+          "25 cents",
+          "ten euros"
+        ]
+      },
+      {
+        "question": "Wohin stellen viele Leute ihre leeren Flaschen?",
+        "options": [
+          "neben den Mülleimer",
+          "in den Mülleimer",
+          "in den Automaten",
+          "vor die Schule"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Viele Leute stellen ihre leeren Flaschen deshalb neben den Mülleimer, nicht hinein.\"",
+        "questionTranslation": "Where do many people put their empty bottles?",
+        "optionsTranslation": [
+          "next to the bin",
+          "into the bin",
+          "into the machine",
+          "in front of the school"
+        ]
+      },
+      {
+        "question": "Was ist Pfand?",
+        "options": [
+          "Geld, das man zurückbekommt",
+          "eine Art Wasser",
+          "ein Automat",
+          "ein Supermarkt"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die 25 Cent sind Pfand.\" … \"Du bekommst das Geld zurück, wenn du die Flasche zurückbringst.\"",
+        "questionTranslation": "What is a deposit (Pfand)?",
+        "optionsTranslation": [
+          "money you get back",
+          "a kind of water",
+          "a machine",
+          "a supermarket"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_hoeren_baecker",
+    "questions": [
+      {
+        "question": "In welcher Stadt arbeitet Herr Lang?",
+        "options": [
+          "in München",
+          "in Bamberg",
+          "in Hamburg",
+          "in Berlin"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Herr Lang, Sie sind Bäcker in Bamberg.\"",
+        "questionTranslation": "In which city does Mr Lang work?",
+        "optionsTranslation": [
+          "in Munich",
+          "in Bamberg",
+          "in Hamburg",
+          "in Berlin"
+        ]
+      },
+      {
+        "question": "Wann ist er in der Backstube?",
+        "options": [
+          "um halb vier",
+          "um drei Uhr",
+          "um fünf Uhr",
+          "um sechs Uhr"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Um halb vier bin ich in der Backstube und fange an.\"",
+        "questionTranslation": "When is he in the bakery kitchen?",
+        "optionsTranslation": [
+          "at half past three",
+          "at three",
+          "at five",
+          "at six"
+        ]
+      },
+      {
+        "question": "Wann kommen die ersten Brote in den Ofen?",
+        "options": [
+          "um halb vier",
+          "um drei Uhr",
+          "um fünf Uhr",
+          "um sechs Uhr"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Um fünf Uhr kommen die ersten Brote in den Ofen.\"",
+        "questionTranslation": "When do the first loaves go into the oven?",
+        "optionsTranslation": [
+          "at half past three",
+          "at three",
+          "at five",
+          "at six"
+        ]
+      },
+      {
+        "question": "Was mag der Bäcker an der Backstube?",
+        "options": [
+          "Es ist ruhig.",
+          "Es ist sehr voll.",
+          "Es ist warm und laut.",
+          "Es gibt viele Gäste."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Aber dann ist es ruhig in der Backstube, nur ich und der Ofen.\"",
+        "questionTranslation": "What does the baker like about the bakery kitchen?",
+        "optionsTranslation": [
+          "It is quiet.",
+          "It is very crowded.",
+          "It is warm and loud.",
+          "There are many guests."
+        ]
+      },
+      {
+        "question": "Wie viele Bäckereien gibt es noch in Deutschland?",
+        "options": [
+          "etwa vierhundert",
+          "etwa neuntausend",
+          "etwa dreißig",
+          "etwa zwölf"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Etwa neuntausend. Vor dreißig Jahren waren es doppelt so viele.\"",
+        "questionTranslation": "How many bakeries are there still in Germany?",
+        "optionsTranslation": [
+          "about four hundred",
+          "about nine thousand",
+          "about thirty",
+          "about twelve"
+        ]
+      },
+      {
+        "question": "Wie lange schläft der Bäcker am Nachmittag?",
+        "options": [
+          "zwei Stunden",
+          "zwölf Stunden",
+          "eine Stunde",
+          "drei Stunden"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Um dreizehn Uhr bin ich fertig mit Backen. Dann schlafe ich zwei Stunden.\"",
+        "questionTranslation": "How long does the baker sleep in the afternoon?",
+        "optionsTranslation": [
+          "two hours",
+          "twelve hours",
+          "one hour",
+          "three hours"
+        ]
+      },
+      {
+        "question": "Wann macht der Bäcker den Laden zu?",
+        "options": [
+          "um dreizehn Uhr",
+          "um neun Uhr",
+          "um achtzehn Uhr",
+          "um sechs Uhr"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Um achtzehn Uhr machen wir den Laden zu, wir essen zusammen, und um neun Uhr schlafe ich ein.\"",
+        "questionTranslation": "When does the baker close the shop?",
+        "optionsTranslation": [
+          "at 1 p.m.",
+          "at nine",
+          "at 6 p.m.",
+          "at six a.m."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_brot",
+    "questions": [
+      {
+        "question": "Seit wann ist die deutsche Brotkultur Kulturerbe?",
+        "options": [
+          "seit 2014",
+          "seit 1990",
+          "seit 2003",
+          "seit 1961"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Seit 2014 ist die deutsche Brotkultur offiziell Kulturerbe.\"",
+        "questionTranslation": "Since when has German bread culture been cultural heritage?",
+        "optionsTranslation": [
+          "since 2014",
+          "since 1990",
+          "since 2003",
+          "since 1961"
+        ]
+      },
+      {
+        "question": "Was ist das wichtigste Brot?",
+        "options": [
+          "das Mischbrot",
+          "die Brezel",
+          "das Weißbrot",
+          "das Weckle"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Das wichtigste Brot ist das Mischbrot aus Roggen und Weizen.\"",
+        "questionTranslation": "What is the most important bread?",
+        "optionsTranslation": [
+          "mixed bread",
+          "the pretzel",
+          "white bread",
+          "the Weckle"
+        ]
+      },
+      {
+        "question": "Was isst man im Norden?",
+        "options": [
+          "Weißbrot",
+          "Semmeln",
+          "dunkles Brot",
+          "Brezeln"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Im Norden isst man dunkles Brot, im Süden Brezeln und Weißbrot.\"",
+        "questionTranslation": "What do people eat in the north?",
+        "optionsTranslation": [
+          "white bread",
+          "Semmeln",
+          "dark bread",
+          "pretzels"
+        ]
+      },
+      {
+        "question": "Was essen die Deutschen am Morgen?",
+        "options": [
+          "Brötchen mit Butter und Marmelade",
+          "Brot mit Käse und Wurst",
+          "Pizza",
+          "Kuchen"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Am Morgen essen sie Brötchen mit Butter und Marmelade.\"",
+        "questionTranslation": "What do Germans eat in the morning?",
+        "optionsTranslation": [
+          "rolls with butter and jam",
+          "bread with cheese and sausage",
+          "pizza",
+          "cake"
+        ]
+      },
+      {
+        "question": "Warum gibt es so viele Brote in Deutschland?",
+        "options": [
+          "Die Bäcker sind alt.",
+          "Jede Region hat ihr eigenes Brot.",
+          "Man isst nur Brot.",
+          "Brot ist sehr teuer."
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Deutschland hat viel Roggen und Weizen, und jede Region hat ihr eigenes Brot.\"",
+        "questionTranslation": "Why are there so many breads in Germany?",
+        "optionsTranslation": [
+          "The bakers are old.",
+          "Every region has its own bread.",
+          "People only eat bread.",
+          "Bread is very expensive."
+        ]
+      },
+      {
+        "question": "Was kann man in der Bäckerei kaufen?",
+        "options": [
+          "ein ganzes oder halbes Brot",
+          "nur Brötchen",
+          "nur Kuchen",
+          "ein Kilo Fisch"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"In der Bäckerei kauft man ein ganzes Brot oder ein halbes Brot.\"",
+        "questionTranslation": "What can you buy in a bakery?",
+        "optionsTranslation": [
+          "a whole or half loaf",
+          "only rolls",
+          "only cake",
+          "a kilo of fish"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_hoeren_arzt",
+    "questions": [
+      {
+        "question": "Hat der Patient einen Termin?",
+        "options": [
+          "Nein, er ist aber krank.",
+          "Ja, am Montag.",
+          "Ja, um zwanzig Uhr.",
+          "Ja, in zwanzig Minuten."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Nein, aber ich bin krank.\"",
+        "questionTranslation": "Does the patient have an appointment?",
+        "optionsTranslation": [
+          "No, but he is ill.",
+          "Yes, on Monday.",
+          "Yes, at eight p.m.",
+          "Yes, in twenty minutes."
+        ]
+      },
+      {
+        "question": "Wie ist der Hals vom Patienten?",
+        "options": [
+          "sehr rot",
+          "sehr kalt",
+          "ganz weiß",
+          "okay"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Ja, Ihr Hals ist sehr rot.\"",
+        "questionTranslation": "How is the patient's throat?",
+        "optionsTranslation": [
+          "very red",
+          "very cold",
+          "all white",
+          "okay"
+        ]
+      },
+      {
+        "question": "Wie hoch ist das Fieber?",
+        "options": [
+          "neununddreißig fünf",
+          "achtunddreißig fünf",
+          "siebenunddreißig fünf",
+          "vierzig"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Ja, heute Morgen achtunddreißig fünf.\"",
+        "questionTranslation": "How high is the fever?",
+        "optionsTranslation": [
+          "39.5",
+          "38.5",
+          "37.5",
+          "40"
+        ]
+      },
+      {
+        "question": "Was hat der Patient auch?",
+        "options": [
+          "Bauchschmerzen",
+          "Hunger",
+          "Husten",
+          "Ohrenschmerzen"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Aber ich habe Husten.\"",
+        "questionTranslation": "What else does the patient have?",
+        "optionsTranslation": [
+          "stomach ache",
+          "hunger",
+          "a cough",
+          "earache"
+        ]
+      },
+      {
+        "question": "Was hat der Patient?",
+        "options": [
+          "eine Erkältung mit Fieber",
+          "eine Allergie",
+          "einen kaputten Arm",
+          "nichts"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Das ist eine Erkältung mit Fieber.\"",
+        "questionTranslation": "What is wrong with the patient?",
+        "optionsTranslation": [
+          "a cold with a fever",
+          "an allergy",
+          "a broken arm",
+          "nothing"
+        ]
+      },
+      {
+        "question": "Wo ist die Apotheke?",
+        "options": [
+          "gleich nebenan",
+          "im Wartezimmer",
+          "am Bahnhof",
+          "in der Schule"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die Apotheke ist gleich nebenan.\"",
+        "questionTranslation": "Where is the pharmacy?",
+        "optionsTranslation": [
+          "right next door",
+          "in the waiting room",
+          "at the station",
+          "at school"
+        ]
+      },
+      {
+        "question": "Was gibt die Ärztin dem Patienten?",
+        "options": [
+          "ein Glas Wasser",
+          "Tee",
+          "ein Rezept",
+          "eine Karte"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Ich gebe Ihnen ein Rezept für Tabletten gegen die Halsschmerzen.\"",
+        "questionTranslation": "What does the doctor give the patient?",
+        "optionsTranslation": [
+          "a glass of water",
+          "tea",
+          "a prescription",
+          "a card"
+        ]
+      },
+      {
+        "question": "Wo bekommt der Patient die Krankschreibung?",
+        "options": [
+          "am Empfang",
+          "in der Apotheke",
+          "im Büro",
+          "im Wartezimmer"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die bekommen Sie am Empfang.\"",
+        "questionTranslation": "Where does the patient get the sick note?",
+        "optionsTranslation": [
+          "at reception",
+          "at the pharmacy",
+          "at the office",
+          "in the waiting room"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_reise",
+    "questions": [
+      {
+        "question": "Um wie viel Uhr fährt der Zug ab?",
+        "options": [
+          "um acht Uhr",
+          "um neun Uhr",
+          "um sieben Uhr",
+          "um vier Uhr"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Der Zug fährt um neun Uhr am Bahnhof ab.\"",
+        "questionTranslation": "At what time does the train leave?",
+        "optionsTranslation": [
+          "at eight",
+          "at nine",
+          "at seven",
+          "at four"
+        ]
+      },
+      {
+        "question": "Wo wohnt Familie Schmidt in München?",
+        "options": [
+          "in einem Hotel im Zentrum",
+          "bei Freunden",
+          "in einer Wohnung am Park",
+          "im Zug"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"In München wohnen sie in einem Hotel im Zentrum.\"",
+        "questionTranslation": "Where does the Schmidt family stay in Munich?",
+        "optionsTranslation": [
+          "in a hotel in the centre",
+          "with friends",
+          "in a flat by the park",
+          "on the train"
+        ]
+      },
+      {
+        "question": "Wann machen sie die Reise?",
+        "options": [
+          "im Sommer",
+          "im Winter",
+          "im Herbst",
+          "am Montag"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Im Sommer macht Familie Schmidt eine Reise nach München.\"",
+        "questionTranslation": "When do they make the trip?",
+        "optionsTranslation": [
+          "in summer",
+          "in winter",
+          "in autumn",
+          "on Monday"
+        ]
+      },
+      {
+        "question": "Wo essen sie am Abend?",
+        "options": [
+          "im Park",
+          "im Zug",
+          "in einem Restaurant",
+          "im Hotel"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Am Abend essen sie in einem Restaurant.\"",
+        "questionTranslation": "Where do they eat in the evening?",
+        "optionsTranslation": [
+          "in the park",
+          "on the train",
+          "in a restaurant",
+          "in the hotel"
+        ]
+      },
+      {
+        "question": "Wie sind die Kinder?",
+        "options": [
+          "sehr glücklich",
+          "müde",
+          "krank",
+          "traurig"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die Kinder sind sehr glücklich.\"",
+        "questionTranslation": "How are the children?",
+        "optionsTranslation": [
+          "very happy",
+          "tired",
+          "ill",
+          "sad"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_anzeigen",
+    "questions": [
+      {
+        "question": "Ab wann ist die Wohnung frei?",
+        "options": [
+          "ab 1. März",
+          "ab 1. April",
+          "ab 5. April",
+          "ab Montag"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Ab 1. März.\"",
+        "questionTranslation": "From when is the flat available?",
+        "optionsTranslation": [
+          "from 1 March",
+          "from 1 April",
+          "from 5 April",
+          "from Monday"
+        ]
+      },
+      {
+        "question": "Wo ist die Wohnung?",
+        "options": [
+          "im Zentrum",
+          "am Bahnhof",
+          "am Park",
+          "in der Schule"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"2 Zimmer, Küche, Bad, 60 m², im Zentrum.\"",
+        "questionTranslation": "Where is the flat?",
+        "optionsTranslation": [
+          "in the centre",
+          "at the station",
+          "by the park",
+          "at the school"
+        ]
+      },
+      {
+        "question": "Wie ist das Fahrrad?",
+        "options": [
+          "schwarz und neu",
+          "rot und fast neu",
+          "blau und alt",
+          "grün und groß"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Fahrrad zu verkaufen: rot, fast neu, nur 80 Euro.\"",
+        "questionTranslation": "What is the bike like?",
+        "optionsTranslation": [
+          "black and new",
+          "red and almost new",
+          "blue and old",
+          "green and big"
+        ]
+      },
+      {
+        "question": "Wie ist die Telefonnummer für die Wohnung?",
+        "options": [
+          "030 54 76 89",
+          "030 45 76 89",
+          "030 45 67 89",
+          "030 45 67 98"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Tel. 030 45 67 89.\"",
+        "questionTranslation": "What is the phone number for the flat?",
+        "optionsTranslation": [
+          "030 54 76 89",
+          "030 45 76 89",
+          "030 45 67 89",
+          "030 45 67 98"
+        ]
+      },
+      {
+        "question": "Wann startet der Deutschkurs?",
+        "options": [
+          "am 5. April",
+          "am 1. April",
+          "am 1. März",
+          "am 18. April"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Start: 5. April.\"",
+        "questionTranslation": "When does the German course start?",
+        "optionsTranslation": [
+          "on 5 April",
+          "on 1 April",
+          "on 1 March",
+          "on 18 April"
+        ]
+      },
+      {
+        "question": "Wie viel kostet der Deutschkurs?",
+        "options": [
+          "120 Euro",
+          "80 Euro",
+          "650 Euro",
+          "60 Euro"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Kosten: 120 Euro.\"",
+        "questionTranslation": "How much does the German course cost?",
+        "optionsTranslation": [
+          "120 euros",
+          "80 euros",
+          "650 euros",
+          "60 euros"
+        ]
+      },
+      {
+        "question": "Von wann bis wann ist der Deutschkurs?",
+        "options": [
+          "von 16 bis 18 Uhr",
+          "von 18 bis 20 Uhr",
+          "von 8 bis 10 Uhr",
+          "von 20 bis 22 Uhr"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Montag und Mittwoch, 18–20 Uhr.\"",
+        "questionTranslation": "From when to when is the German course?",
+        "optionsTranslation": [
+          "from 4 to 6 p.m.",
+          "from 6 to 8 p.m.",
+          "from 8 to 10 a.m.",
+          "from 8 to 10 p.m."
+        ]
+      },
+      {
+        "question": "Wie groß ist die Wohnung?",
+        "options": [
+          "60 m²",
+          "80 m²",
+          "650 m²",
+          "120 m²"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"2 Zimmer, Küche, Bad, 60 m², im Zentrum.\"",
+        "questionTranslation": "How big is the flat?",
+        "optionsTranslation": [
+          "60 m²",
+          "80 m²",
+          "650 m²",
+          "120 m²"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quest_a1_2_lesen_muenster",
+    "questions": [
+      {
+        "question": "Wo liegt Münster?",
+        "options": [
+          "im Süden",
+          "im Osten",
+          "im Westen",
+          "im Norden"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Münster liegt im Westen von Deutschland.\"",
+        "questionTranslation": "Where is Münster?",
+        "optionsTranslation": [
+          "in the south",
+          "in the east",
+          "in the west",
+          "in the north"
+        ]
+      },
+      {
+        "question": "Wie viele Einwohner hat Münster etwa?",
+        "options": [
+          "dreihundertzwanzigtausend",
+          "fünfhunderttausend",
+          "dreitausenddreihundert",
+          "zwei Millionen"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Die Stadt hat etwa dreihundertzwanzigtausend Einwohner und etwa fünfhunderttausend Fahrräder.\"",
+        "questionTranslation": "About how many inhabitants does Münster have?",
+        "optionsTranslation": [
+          "three hundred and twenty thousand",
+          "five hundred thousand",
+          "three thousand three hundred",
+          "two million"
+        ]
+      },
+      {
+        "question": "Wie viele Leute in Münster fahren Rad?",
+        "options": [
+          "fast jeder Zweite",
+          "nur die Kinder",
+          "nur im Sommer",
+          "fast niemand"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Fast jeder Zweite fährt Rad, auch im Winter und im Regen.\"",
+        "questionTranslation": "How many people in Münster ride a bike?",
+        "optionsTranslation": [
+          "almost every second person",
+          "only the children",
+          "only in summer",
+          "almost nobody"
+        ]
+      },
+      {
+        "question": "Wie viele Räder kann man in der Radstation parken?",
+        "options": [
+          "dreihundertzwanzigtausend",
+          "dreitausenddreihundert",
+          "fünfhunderttausend",
+          "zweitausend"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Dort kann man dreitausenddreihundert Räder parken.\"",
+        "questionTranslation": "How many bikes can you park in the bike station?",
+        "optionsTranslation": [
+          "three hundred and twenty thousand",
+          "three thousand three hundred",
+          "five hundred thousand",
+          "two thousand"
+        ]
+      },
+      {
+        "question": "Wie lang ist die Promenade?",
+        "options": [
+          "viereinhalb Kilometer",
+          "dreieinhalb Kilometer",
+          "fünfhundert Kilometer",
+          "zwei Kilometer"
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Das ist ein grüner Ring, viereinhalb Kilometer lang.\"",
+        "questionTranslation": "How long is the Promenade?",
+        "optionsTranslation": [
+          "four and a half kilometres",
+          "three and a half kilometres",
+          "five hundred kilometres",
+          "two kilometres"
+        ]
+      },
+      {
+        "question": "Wohin fahren die Eltern?",
+        "options": [
+          "zur Schule",
+          "zur Radstation",
+          "zum Supermarkt",
+          "zur Universität"
+        ],
+        "correctIndex": 2,
+        "explanation": "\"Die Studenten fahren zur Universität, die Kinder zur Schule, die Eltern zum Supermarkt.\"",
+        "questionTranslation": "Where do the parents ride?",
+        "optionsTranslation": [
+          "to school",
+          "to the bike station",
+          "to the supermarket",
+          "to the university"
+        ]
+      },
+      {
+        "question": "Warum muss man auf der Promenade aufpassen?",
+        "options": [
+          "Es fahren sehr viele Räder sehr schnell.",
+          "Es fahren viele Autos.",
+          "Es ist dunkel.",
+          "Es gibt kein Licht."
+        ],
+        "correctIndex": 0,
+        "explanation": "\"Hier fahren sehr viele Räder sehr schnell!\"",
+        "questionTranslation": "Why must you be careful on the Promenade?",
+        "optionsTranslation": [
+          "Very many bikes go very fast.",
+          "Many cars drive there.",
+          "It is dark.",
+          "There is no light."
+        ]
+      },
+      {
+        "question": "Was braucht man in Münster nicht?",
+        "options": [
+          "ein Fahrrad",
+          "ein Auto",
+          "ein Fahrradschloss",
+          "eine Radstation"
+        ],
+        "correctIndex": 1,
+        "explanation": "\"Wer in Münster wohnt, braucht kein Auto.\"",
+        "questionTranslation": "What do you not need in Münster?",
+        "optionsTranslation": [
+          "a bike",
+          "a car",
+          "a bike lock",
+          "a bike station"
+        ]
+      }
+    ]
+  }
+]

@@ -39,6 +39,8 @@
 	import { react, shakeOn } from '$lib/motion/fx.svelte';
 	import MedalLadder from './MedalLadder.svelte';
 	import RunSummary from './RunSummary.svelte';
+	import FixStrip from './FixStrip.svelte';
+	import { FixRound } from '$lib/state/fixRound.svelte';
 	import RunTracker from './RunTracker.svelte';
 	import { RUN_LENGTH, runPassed, STREAK_LAP_SIZE } from '$lib/domain/progress';
 	import { checkWritten, genderRule } from '$lib/domain/flashcards';
@@ -64,7 +66,10 @@
 		onTryAgain,
 		onClimbOffer,
 		onCards,
-		active = true
+		active = true,
+		onFixed,
+		onLearn,
+		onFixing
 	}: {
 		quiz: SuchbildQuiz;
 		locale: string;
@@ -83,6 +88,12 @@
 		 * it: the walkthrough holds off until the hunt is shown.
 		 */
 		active?: boolean;
+		/** A fix round found every missed object of a 6–7 run: the hunt now has its tick. */
+		onFixed?: () => void;
+		/** Opens the exercise's notes, for a run with too many mistakes to fix. */
+		onLearn?: () => void;
+		/** A fix round started (true) or ended (false): the page folds its finish bar meanwhile. */
+		onFixing?: (on: boolean) => void;
 	} = $props();
 
 	type Mode = 'find' | 'name' | 'listen';
@@ -162,6 +173,16 @@
 	const bestInRun = $derived(run.current.bestInRun);
 	const missed = $derived(run.current.missed);
 	let runDone = $state(false);
+	/**
+	 * The fix round (domain/fixRound): the objects missed this run, hunted
+	 * once more. Found on the first tap counts as fixed.
+	 */
+	const fix = new FixRound<SuchbildSpot>({
+		quizId: () => quiz.id,
+		prefix: () => quiz.storageKeyPrefix,
+		onFixed: () => onFixed?.()
+	});
+	$effect(() => onFixing?.(fix.active));
 	/** Objects already asked this run: none is asked twice in one run. */
 	let asked = $state<string[]>([]);
 	type Spot = LadderRun['saved'] & { found?: string[]; asked?: string[] };
@@ -217,6 +238,11 @@
 		}
 		const spot = fresh[Math.floor(Math.random() * fresh.length)];
 		asked = [...asked, spot.de];
+		pose(spot);
+	}
+
+	/** Asks for `spot`, with a clean slate. */
+	function pose(spot: SuchbildSpot) {
 		current = spot;
 		phase = 'tap';
 		silent = false;
@@ -328,6 +354,8 @@
 		if (left) saveSpot<Spot>(quiz.storageKeyPrefix, left);
 		else clearSpot(quiz.storageKeyPrefix);
 		const passed = runPassed(right, RUN_LENGTH);
+		// A run resumed after a reload knows its earlier misses only by name.
+		fix.finish(right, RUN_LENGTH, missed.flatMap((m) => quiz.spots.filter((x) => full(x) === m).slice(0, 1)), run.step);
 		onRunFinished(passed, right, RUN_LENGTH);
 		announce(
 			t('Run finished: {right} of {n} right — {result}. Your streak is {streak}.', { right, n: RUN_LENGTH, result: passed ? t('exercise done') : t('not this time'), streak })
@@ -533,7 +561,16 @@
 		best = stats.bestStreakAbsolute;
 		// The ladder: LADDER_PASS points on a step in this run pass it and,
 		// the first time, earn its medal — celebrated now.
-		const medalWon = await run.answer(mark, stats.streak, { miss: full(spot) });
+		const medalWon = fix.active ? null : await run.answer(mark, stats.streak, { miss: full(spot) });
+		const typed = correct
+			? undefined
+			: phase === 'write' && written.trim()
+				? written.trim()
+				: chosenArticle && chosenArticle !== spot.article
+					? `${chosenArticle} ${spot.de}`
+					: undefined;
+		if (fix.active) fix.answer(correct, typed);
+		else if (!correct) fix.noteMiss(spot, typed, run.step);
 		// A half is still a find: the chime, without the red glow of a miss.
 		if (mark === 'half') playSound('right');
 		else react(correct, roomEl, stats.streak);
@@ -551,7 +588,7 @@
 		} else {
 			if (shown || chosenArticle || phase === 'write') missKey += 1;
 		}
-		saveSpot<Spot>(quiz.storageKeyPrefix, { ...run.saved, found, asked });
+		if (!fix.active) saveSpot<Spot>(quiz.storageKeyPrefix, { ...run.saved, found, asked });
 		const medal = medalWon ? run.announcement(medalWon) : '';
 		announce([
 			{
@@ -573,7 +610,8 @@
 			skip = null;
 			held = false;
 			clearTimers();
-			if (answered >= RUN_LENGTH) finishRun();
+			if (fix.active) void advanceFix();
+			else if (answered >= RUN_LENGTH) finishRun();
 			else next();
 		};
 		// A miss waits for Next by default (Settings can turn that off); a half
@@ -592,6 +630,16 @@
 		// Never cut the spoken answer off.
 		await said;
 		if (skip === moveOn) moveOn();
+	}
+
+	function startFix() {
+		const first = fix.start();
+		if (first) pose(first);
+	}
+
+	async function advanceFix() {
+		const nextSpot = await fix.advance();
+		if (nextSpot) pose(nextSpot);
 	}
 
 	function onWindowKey(event: KeyboardEvent) {
@@ -633,6 +681,14 @@
      up. On a narrow screen the ladder wraps under that line. While the room
      is up, the box and the room's card touch: one panel, square where they
      meet. -->
+{#if fix.round}
+	<FixStrip
+		i={fix.round.i}
+		n={fix.round.items.length}
+		last={current ? (fix.lastTyped.get(current) ?? null) : null}
+		{locale}
+	/>
+{:else}
 <div class="run-box" class:joined={!runDone && !!current}>
 <RunTracker {results} total={RUN_LENGTH} {streak} {best} showStreak={false}>
 	{#snippet aside()}
@@ -656,8 +712,9 @@
 	{/snippet}
 </RunTracker>
 </div>
+{/if}
 
-{#if runDone}
+{#if runDone && !fix.active}
 	<RunSummary
 		{right}
 		total={RUN_LENGTH}
@@ -667,8 +724,9 @@
 		medal={run.medal}
 		{missed}
 		{locale}
-		passed={runPassed(right, RUN_LENGTH)}
+		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(true, climb)}
+		fix={fix.summary(startFix, onLearn)}
 	/>
 {:else if current}
 	<!-- One card, like the fill-in's: the question on top, the room under it.
@@ -835,7 +893,7 @@
 		>
 		<img src="/img/{quiz.scene}.webp" alt={quiz.sceneAlt} width={sceneW} height={sceneH} draggable="false" />
 		{#each quiz.spots as s (s.de)}
-			{@const isFound = found.includes(s.de)}
+			{@const isFound = found.includes(s.de) && !fix.active}
 			{@const isTarget = s === current}
 			{#each [s, ...(s.also ?? [])] as box, i (i)}
 			<button

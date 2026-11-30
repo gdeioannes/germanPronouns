@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { CLOSE_MARK, dictationWords, gradeDictation, PARTIAL_MARK } from './dictation';
+import { CLOSE_MARK, dictationGaps, dictationWords, gradeDictation, gradeGaps, lineTokens, PARTIAL_MARK } from './dictation';
 
 const grade = (typed: string, target: string, relaxed = true, strict = false) =>
 	gradeDictation(typed, target, relaxed, strict);
@@ -96,5 +96,64 @@ describe('gradeDictation', () => {
 		const g = grade('Ich bin hier', 'Ich bin da');
 		expect(g.band).toBe('partial');
 		expect(g.marks.find((m) => m.target === 'da')?.state).toBe('wrong');
+	});
+});
+
+describe('gap dictation', () => {
+	it('splits punctuation off the words', () => {
+		expect(lineTokens('„Hallo“, sagt er.')).toEqual([
+			{ pre: '„', word: 'Hallo', post: '“,' },
+			{ pre: '', word: 'sagt', post: '' },
+			{ pre: '', word: 'er', post: '.' }
+		]);
+	});
+	it('gaps one word in a short line, two apart in a longer one, the same every time', () => {
+		expect(dictationGaps('Ich heiße Anna.')).toHaveLength(1);
+		const long = 'Um halb acht frühstücke ich mit meiner Familie.';
+		const gaps = dictationGaps(long);
+		expect(gaps).toHaveLength(2);
+		expect(Math.abs(gaps[0] - gaps[1])).toBeGreaterThan(1);
+		expect(dictationGaps(long)).toEqual(gaps);
+		expect(gaps).toContain(lineTokens(long).findIndex((t) => t.word === 'frühstücke'));
+	});
+	it('grades only the gaps', () => {
+		const line = 'Um halb acht frühstücke ich mit meiner Familie.';
+		const gaps = dictationGaps(line);
+		const words = gaps.map((g) => lineTokens(line)[g].word);
+		expect(gradeGaps(line, gaps, words, true).right).toBe(true);
+		const wrong = gradeGaps(line, gaps, ['xxx', 'yyy'], true);
+		expect(wrong.right).toBe(false);
+		expect(wrong.marks).toHaveLength(lineTokens(line).length);
+		expect(wrong.marks.filter((m) => m.state === 'hit')).toHaveLength(lineTokens(line).length - 2);
+	});
+
+	it('grades each gap on its own: a typo is a slip, not a miss', () => {
+		const line = 'Am Samstag frühstücke ich mit meiner Familie.';
+		const gaps = dictationGaps(line);
+		const words = gaps.map((g) => lineTokens(line)[g].word);
+		const slipped = words.map((w, i) => (i === 0 ? w.slice(0, -2) + 'ek' : w));
+		const g = gradeGaps(line, gaps, slipped, true);
+		expect(g.right).toBe(true);
+		expect(g.band).toBe('close');
+		expect(g.marks[gaps[0]].state).toBe('slip');
+	});
+
+	it('a second word typed into a gap makes that gap wrong, and the marks say so', () => {
+		const line = 'Am Samstag frühstücke ich mit meiner Familie.';
+		const gaps = dictationGaps(line);
+		const words = gaps.map((g) => lineTokens(line)[g].word);
+		const g = gradeGaps(line, gaps, [words[0] + ' ich', ...words.slice(1)], true);
+		expect(g.right).toBe(false);
+		expect(g.marks[gaps[0]].state).toBe('wrong');
+	});
+
+	it('an empty gap is a miss even when the other gap is right', () => {
+		const line = 'Am Samstag frühstücke ich mit meiner Familie.';
+		const gaps = dictationGaps(line);
+		const words = gaps.map((g) => lineTokens(line)[g].word);
+		const g = gradeGaps(line, gaps, ['', words[1]], true);
+		expect(g.right).toBe(false);
+		expect(g.marks[gaps[0]].state).toBe('miss');
+		expect(g.marks[gaps[1]].state).toBe('hit');
 	});
 });

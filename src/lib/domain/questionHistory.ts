@@ -71,3 +71,34 @@ export function mergeQuestionHistory(a: QuestionHistory, b: QuestionHistory): Qu
 	}
 	return out;
 }
+
+// -- comebacks ----------------------------------------------------------------
+// A question last answered wrong comes back at the start of a later run, once
+// some time has passed: spaced, so the fix is recalled rather than repeated
+// from a minute ago. Answered right (in a run or a fix round), it stops.
+
+/** How long after a miss the question comes back: the next day, roughly. */
+export const COMEBACK_AFTER_MS = 16 * 60 * 60 * 1000;
+/** At most this many comebacks open a run, so a run stays mostly fresh. */
+export const COMEBACK_MAX = 3;
+
+/**
+ * Keys of the questions due to come back, oldest miss first. `valid` are the
+ * keys the quiz still has: a question edited or removed since the miss can
+ * never be answered again, so it must not take one of the three places (it
+ * would otherwise block comebacks for good).
+ */
+export function dueComebacks(
+	history: QuestionHistory,
+	valid: ReadonlySet<string> | null = null,
+	now = Date.now(),
+	limit = COMEBACK_MAX
+): string[] {
+	return Object.entries(history)
+		.filter(([key]) => !valid || valid.has(key))
+		.map(([key, verdicts]) => ({ key, last: verdicts[verdicts.length - 1] }))
+		.filter(({ last }) => last && !last.c && last.at > 0 && now - last.at >= COMEBACK_AFTER_MS)
+		.sort((a, b) => a.last.at - b.last.at)
+		.slice(0, limit)
+		.map(({ key }) => key);
+}

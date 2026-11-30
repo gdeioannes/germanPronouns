@@ -3342,4 +3342,45 @@ export const UK: Record<string, string> = {
 		"Візьми {level} із собою",
 	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
 		"Збережи всі вправи, розділи книжки й записи рівня {level} на цьому пристрої. Тоді вони працюватимуть в U-Bahn чи в літаку, без інтернету.",
+	// ── Fix round (domain/fixRound) ──
+	"With gaps":
+		"З пропусками",
+	"Type the whole line":
+		"Пиши все речення",
+	"Show the line with a word or two missing":
+		"Показати речення без одного-двох слів",
+	"Missing word {i} of {n}":
+		"Пропущене слово {i} з {n}",
+	"Medals are for whole lines: turn the gaps off and a run earns one.":
+		"Медалі — за цілі речення: вимкни пропуски, і раунд зможе здобути медаль.",
+	"From last time":
+		"З минулого разу",
+	"All fixed — the exercise has its tick.":
+		"Усе виправлено: вправа отримала позначку.",
+	"All fixed.":
+		"Усе виправлено.",
+	"{right} of {total} fixed.":
+		"Виправлено {right} з {total}.",
+	"fixed":
+		"виправлено",
+	"Fix your mistakes ({n})":
+		"Виправ помилки ({n})",
+	"Fix them all and the exercise gets its tick.":
+		"Виправ усі, і вправа отримає позначку.",
+	"A quick round on the ones that slipped.":
+		"Короткий раунд на те, що не вдалося.",
+	"A quick round on the ones that slipped. The tick needs a new run.":
+		"Короткий раунд на те, що не вдалося. Для позначки треба пройти вправу заново.",
+	"Go over the rule first":
+		"Спершу повтори правило",
+	"More than five slipped, so the rule is worth another read before a new run.":
+		"Помилок більше ніж п'ять, тож варто ще раз прочитати правило перед новим раундом.",
+	"Fix round":
+		"Раунд виправлень",
+	"Last time:":
+		"Минулого разу:",
+	"A new sentence on the same point.":
+		"Нове речення на те саме правило.",
+	"Show the rule":
+		"Показати правило",
 };

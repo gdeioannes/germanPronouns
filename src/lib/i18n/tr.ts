@@ -3059,4 +3059,45 @@ export const TR: Record<string, string> = {
 		"{level} yanında olsun",
 	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
 		"{level} seviyesinin her alıştırmasını, kitap bölümünü ve ses kaydını bu cihaza kaydet. Sonra U-Bahn'da ya da uçakta, internet olmadan da çalışır.",
+	// ── Fix round (domain/fixRound) ──
+	"With gaps":
+		"Boşluklu",
+	"Type the whole line":
+		"Cümlenin tamamını yaz",
+	"Show the line with a word or two missing":
+		"Cümleyi bir iki kelimesi eksik göster",
+	"Missing word {i} of {n}":
+		"Eksik kelime {i} / {n}",
+	"Medals are for whole lines: turn the gaps off and a run earns one.":
+		"Madalyalar tam cümleler için: boşlukları kapat, bir tur madalya kazanabilsin.",
+	"From last time":
+		"Geçen seferden",
+	"All fixed — the exercise has its tick.":
+		"Hepsi düzeltildi: alıştırma tikini aldı.",
+	"All fixed.":
+		"Hepsi düzeltildi.",
+	"{right} of {total} fixed.":
+		"{total} hatadan {right} tanesi düzeltildi.",
+	"fixed":
+		"düzeltildi",
+	"Fix your mistakes ({n})":
+		"Hatalarını düzelt ({n})",
+	"Fix them all and the exercise gets its tick.":
+		"Hepsini düzelt, alıştırma tikini alsın.",
+	"A quick round on the ones that slipped.":
+		"Kaçırdıkların için kısa bir tur.",
+	"A quick round on the ones that slipped. The tick needs a new run.":
+		"Kaçırdıkların için kısa bir tur. Tik için alıştırmayı baştan yapman gerekiyor.",
+	"Go over the rule first":
+		"Önce kurala bir daha bak",
+	"More than five slipped, so the rule is worth another read before a new run.":
+		"Beşten fazla hata var; yeni bir turdan önce kuralı bir daha okumaya değer.",
+	"Fix round":
+		"Düzeltme turu",
+	"Last time:":
+		"Geçen sefer:",
+	"A new sentence on the same point.":
+		"Aynı konuda yeni bir cümle.",
+	"Show the rule":
+		"Kuralı göster",
 };

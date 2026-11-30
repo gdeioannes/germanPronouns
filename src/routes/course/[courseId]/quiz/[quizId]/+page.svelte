@@ -612,6 +612,23 @@
 	}
 
 	/**
+	 * A fix round fixed every mistake of a 6–7 run (domain/fixRound): the
+	 * run now counts as passed, so it gets the pass's fireworks. The ribbon
+	 * follows on its own (progress.markFor reads the fixed run).
+	 */
+	function runFixed() {
+		celebrate();
+		markGoodRun();
+		feedback.moment(quiz.level ?? '');
+	}
+
+	/** Too many mistakes to fix: back to the lesson, or the notes. */
+	function learnAgain() {
+		if (lessonSteps) mode = 'learn';
+		else notesOpen = true;
+	}
+
+	/**
 	 * A writing attempt ended. It always counts as an attempt, so the way on is
 	 * there whatever the score, but the attempt is recorded so a text that came
 	 * back under its pass mark is marked for another go rather than given a
@@ -828,6 +845,9 @@
 				onRunFinished={runFinished}
 				onTryAgain={tryAgain}
 				onClimbOffer={(o) => (ladderOffer = o)}
+				onFixed={runFixed}
+				onLearn={lessonSteps || hasNotes ? learnAgain : undefined}
+				onFixing={(on) => (doneDismissed = on)}
 				{onQuestion}
 			/>
 		{:else if quiz.type === 'reading'}
@@ -861,7 +881,15 @@
 				{onQuestion}
 			/>
 		{:else if quiz.type === 'dictation'}
-			<DictationQuiz {quiz} locale={course.learnLocale} onRunFinished={runFinished} {onQuestion} />
+			<DictationQuiz
+				{quiz}
+				locale={course.learnLocale}
+				onRunFinished={runFinished}
+				onFixed={runFixed}
+				onLearn={lessonSteps || hasNotes ? learnAgain : undefined}
+				onFixing={(on) => (doneDismissed = on)}
+				{onQuestion}
+			/>
 		{:else if quiz.type === 'speakRepeat'}
 			<SpeakRepeatQuiz {quiz} locale={course.learnLocale} onFinish={complete} {onQuestion} />
 		{:else if quiz.type === 'speaking'}
@@ -892,6 +920,9 @@
 				onTryAgain={tryAgain}
 				onClimbOffer={(o) => (ladderOffer = o)}
 				{focusWord}
+				onFixed={runFixed}
+				onLearn={lessonSteps || hasNotes ? learnAgain : undefined}
+				onFixing={(on) => (doneDismissed = on)}
 				{onQuestion}
 			/>
 		{:else if quiz.type === 'suchbild' && cards && roomDeck}
@@ -929,6 +960,9 @@
 				onClimbOffer={(o) => (ladderOffer = o)}
 				{onQuestion}
 				onCards={() => showCards(true)}
+				onFixed={runFixed}
+				onLearn={lessonSteps || hasNotes ? learnAgain : undefined}
+				onFixing={(on) => (doneDismissed = on)}
 				active={!learning}
 			/>
 		{/if}

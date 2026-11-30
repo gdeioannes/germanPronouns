@@ -27,6 +27,8 @@
 	import { LadderRun, type ClimbOffer } from '$lib/state/ladderRun.svelte';
 	import MedalLadder from './MedalLadder.svelte';
 	import RunSummary from './RunSummary.svelte';
+	import FixStrip from './FixStrip.svelte';
+	import { FixRound } from '$lib/state/fixRound.svelte';
 	import RunTracker from './RunTracker.svelte';
 	import { RUN_LENGTH, runPassed, STREAK_LAP_SIZE } from '$lib/domain/progress';
 	import { MIN_SHOW, progress } from '$lib/state/progress.svelte';
@@ -46,7 +48,10 @@
 		focusWord = null,
 		onQuestion,
 		onTryAgain,
-		onClimbOffer
+		onClimbOffer,
+		onFixed,
+		onLearn,
+		onFixing
 	}: {
 		quiz: VocabularyQuiz;
 		courseId: string;
@@ -61,6 +66,12 @@
 		onTryAgain?: () => void;
 		/** A finished run's next medal, for the finish bar's "Try for silver". */
 		onClimbOffer?: (offer: ClimbOffer | null) => void;
+		/** A fix round fixed every mistake of a 6–7 run: the deck now has its tick. */
+		onFixed?: () => void;
+		/** Opens the exercise's notes, for a run with too many mistakes to fix. */
+		onLearn?: () => void;
+		/** A fix round started (true) or ended (false): the page folds its finish bar meanwhile. */
+		onFixing?: (on: boolean) => void;
 	} = $props();
 
 	type Mode = 'write' | 'choose' | 'flip';
@@ -165,6 +176,13 @@
 	let backEl = $state<HTMLElement | null>(null);
 	/** Cards missed this run, replayed before the run moves on. */
 	let retry: VocabCard[] = [];
+	/** The fix round (domain/fixRound): the run's missed cards, once more. */
+	const fix = new FixRound<VocabCard>({
+		quizId: () => quiz.id,
+		prefix: () => quiz.storageKeyPrefix,
+		onFixed: () => onFixed?.()
+	});
+	$effect(() => onFixing?.(fix.active));
 	let sinceRetry = 0;
 	let timers: ReturnType<typeof setTimeout>[] = [];
 
@@ -210,6 +228,11 @@
 			card = drawFromShuffleBag(bag, pool, { avoidRepeat: current });
 			sinceRetry++;
 		}
+		pose(card);
+	}
+
+	/** Deals `card` face up, with a clean answer. */
+	function pose(card: VocabCard) {
 		current = card;
 		dealt += 1;
 		answer = '';
@@ -273,6 +296,8 @@
 		if (left) saveSpot<Spot>(quiz.storageKeyPrefix, left);
 		else clearSpot(quiz.storageKeyPrefix);
 		const passed = runPassed(right, RUN_LENGTH);
+		// A run resumed after a reload knows its earlier misses only by their words.
+		fix.finish(right, RUN_LENGTH, missed.flatMap((w) => quiz.cards.filter((c) => fullForm(c) === w).slice(0, 1)), run.step);
 		onRunFinished(passed, right, RUN_LENGTH);
 		announce(
 			t('Run finished: {right} of {n} right — {result}. Your streak is {streak}.', { right, n: RUN_LENGTH, result: passed ? t('exercise done') : t('not this time'), streak })
@@ -300,13 +325,14 @@
 	$effect(() => onClimbOffer?.(runDone ? run.offer(onTryAgain) : null));
 
 	function toggleWeak() {
-		if (locked) return;
+		// Not after the run: a fix round deals its own cards.
+		if (locked || runDone) return;
 		weakOnly = !weakOnly;
 		next();
 	}
 
 	function clearSource() {
-		if (locked) return;
+		if (locked || runDone) return;
 		sourceOnly = null;
 		next();
 	}
@@ -336,17 +362,20 @@
 		// The ladder: the LADDER_PASSth right answer on this step in this run
 		// passes it — certain now, whatever the last cards do — and a step
 		// passed for the first time earns its medal, celebrated there and then.
-		const medalWon = await run.answer(correct, streak, { counting, miss: target });
+		const medalWon = fix.active ? null : await run.answer(correct, streak, { counting, miss: target });
+		const typed = correct ? undefined : (answer.trim() || chosen || undefined);
+		if (fix.active) fix.answer(correct, typed);
+		else if (!correct) fix.noteMiss(card, typed, run.step);
 		react(correct, cardEl, streak);
 		// Then the voice says the word on the back, right or wrong, while the
 		// card shows its picture: sound, picture and word together.
 		const said = sayAnswer(forSpeech(target), locale, () => !closed && current === card);
 		if (!correct) missKey += 1;
-		saveSpot<Spot>(quiz.storageKeyPrefix, run.saved);
+		if (!fix.active) saveSpot<Spot>(quiz.storageKeyPrefix, run.saved);
 		if (correct) {
 			burstSize = lapCompleted ? 30 : 12;
 			burst += 1;
-		} else {
+		} else if (!fix.active) {
 			retry.push(card);
 		}
 		// One announcement per answer: a second call replaces the first, so the
@@ -366,7 +395,8 @@
 			skip = null;
 			held = false;
 			clearTimers();
-			if (answered >= RUN_LENGTH) finishRun();
+			if (fix.active) void advanceFix();
+			else if (answered >= RUN_LENGTH) finishRun();
 			else next();
 		};
 		// A miss waits for Next by default (Settings can turn that off).
@@ -383,6 +413,16 @@
 		// Never cut the spoken answer off.
 		await said;
 		if (skip === moveOn) moveOn();
+	}
+
+	function startFix() {
+		const first = fix.start();
+		if (first) pose(first);
+	}
+
+	async function advanceFix() {
+		const nextCard = await fix.advance();
+		if (nextCard) pose(nextCard);
 	}
 
 	/** Set while an answered card is on show: deals the next one now. */
@@ -444,7 +484,7 @@
 			type="button"
 			class="weak"
 			aria-pressed={weakOnly}
-			disabled={locked || (weakCount === 0 && !weakOnly)}
+			disabled={locked || runDone || (weakCount === 0 && !weakOnly)}
 			title={weakCount === 0
 				? t('Nothing to repeat — a missed word lands here')
 				: weakOnly
@@ -464,13 +504,22 @@
 	<BookChip compact />
 </div>
 
-<RunTracker
-	{results}
-	total={RUN_LENGTH}
-	{streak}
-	best={bestInRun}
-	showStreak={false}
-/>
+{#if fix.round}
+	<FixStrip
+		i={fix.round.i}
+		n={fix.round.items.length}
+		last={current ? (fix.lastTyped.get(current) ?? null) : null}
+		{locale}
+	/>
+{:else}
+	<RunTracker
+		{results}
+		total={RUN_LENGTH}
+		{streak}
+		best={bestInRun}
+		showStreak={false}
+	/>
+{/if}
 
 {#if sourceOnly}
 	<p class="scope">
@@ -479,7 +528,7 @@
 	</p>
 {/if}
 
-{#if runDone}
+{#if runDone && !fix.active}
 	<RunSummary
 		{right}
 		total={RUN_LENGTH}
@@ -489,8 +538,9 @@
 		medal={run.medal}
 		{missed}
 		{locale}
-		passed={runPassed(right, RUN_LENGTH)}
+		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(counting, climb)}
+		fix={fix.summary(startFix, onLearn)}
 	/>
 {:else if current}
 	<!-- The stage holds the stack: two decorative cards behind, the live card

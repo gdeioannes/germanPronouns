@@ -18,6 +18,20 @@ export type ChangelogEntry = {
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-11-30",
+    title: "Trying counts: fix your mistakes and learn from them",
+    highlight: true,
+    items: [
+      "Why: the numbers showed that learners who get 6 or 7 of 10 keep going just as often as those who get 8, but they walked away with nothing. We want to reward the trying, and we want a mistake to teach something rather than just turn red. So a run that falls short no longer ends in a dead end.",
+      "After a run with mistakes, the summary now offers a fix round: just the sentences you got wrong, once more. Score 6 or 7 of 10 and fix them all, and the exercise gets its tick. Score 8 or 9 and it is a quick practice round. Medals still come only from a clean run, so nothing is cheapened. More than five wrong, and the app sends you back to the rule first, because another run would not help yet.",
+      "The fix round is built to make you think, not remember. Where the drill has one, you get a new sentence on the same point rather than the one you just saw. Under it, what you typed last time is shown struck through, and a Show the rule button opens the exact rule card for that answer. It works in fill-in drills, flashcards, the picture hunt and dictation.",
+      "Mistakes come back the next day. A sentence or a dictation line you got wrong opens your next run, at least sixteen hours later, marked From last time, up to three of them. Get it right once and it stops. The wait is on purpose: repeating a fix a minute later is memory; a day later it is learning.",
+      "Dictation, which was the weakest exercise, is rebuilt. Every dictation now has thirty lines, as one continuing story per level, instead of a dozen you heard again every run. Beginners get a gentler way in: the line is shown with one or two words missing, and you type only those by ear. It is on by default in A1 and a tap away on every level. Only the missing words are graded, so a typo in one of them is a slip, not a miss. Medals stay for whole lines.",
+      "Reading and listening texts ask eight questions per visit and now hold about sixteen, so a second try asks new questions about the same text. That is 1,212 new questions across all twelve levels, A1.1 to C2.2, each one proofread twice: every answer sits in a quoted sentence of the text, and no question repeats one you have already had. The new A1 and A2 questions and dictation lines are translated into Arabic, Spanish, French, Turkish and Ukrainian, and every new line is recorded in the studio voice.",
+    ],
+    link: { href: "/settings#after-miss", label: "Wait after a miss, in Settings" },
+  },
+  {
     date: "2026-11-29",
     title: "A1.1 and A1.2, guided: five days a chapter, in six languages",
     highlight: true,

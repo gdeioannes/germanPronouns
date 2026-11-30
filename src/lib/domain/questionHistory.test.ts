@@ -1,6 +1,8 @@
 // The per-question verdict record behind the dots on a quiz card.
 import { describe, expect, it } from 'vitest';
 import {
+	COMEBACK_AFTER_MS,
+	dueComebacks,
 	mergeQuestionHistory,
 	parseQuestionHistory,
 	QUESTION_HISTORY_LIMIT,
@@ -55,5 +57,26 @@ describe('merging two devices', () => {
 		const remote = { [key]: JSON.stringify({ q: [{ c: false, at: 2 }] }) };
 		const out = mergeProgress(local, remote, false);
 		expect(JSON.parse(out[key])).toEqual({ q: [{ c: true, at: 1 }, { c: false, at: 2 }] });
+	});
+});
+
+describe('dueComebacks', () => {
+	const now = 10 * COMEBACK_AFTER_MS;
+	const old = now - COMEBACK_AFTER_MS - 1;
+	it('brings back a question last missed long enough ago, oldest first', () => {
+		const h: QuestionHistory = {
+			a: [{ c: false, at: old }],
+			b: [{ c: false, at: old - 5 }],
+			fresh: [{ c: false, at: now - 1000 }],
+			fixed: [{ c: false, at: old }, { c: true, at: old + 1 }],
+			right: [{ c: true, at: old }]
+		};
+		expect(dueComebacks(h, null, now)).toEqual(['b', 'a']);
+	});
+	it('caps how many open a run', () => {
+		const h: QuestionHistory = Object.fromEntries(
+			['a', 'b', 'c', 'd', 'e'].map((k, i) => [k, [{ c: false, at: old - i }]])
+		);
+		expect(dueComebacks(h, null, now)).toHaveLength(3);
 	});
 });

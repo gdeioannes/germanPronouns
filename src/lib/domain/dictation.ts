@@ -220,3 +220,93 @@ export function bandNote(band: DictationBand): string {
 			return t('Play it once more, slower, before you move on.');
 	}
 }
+
+// -- gap dictation --------------------------------------------------------------
+// The easier way in (A1 by default): the line is shown with one or two words
+// missing, and only those are typed from what is heard. Only the gaps are
+// graded, so the words on show never pad the score.
+
+/** One whitespace-separated piece of a line, its word apart from the punctuation around it. */
+export interface LineToken {
+	pre: string;
+	word: string;
+	post: string;
+}
+
+export function lineTokens(line: string): LineToken[] {
+	return line
+		.split(/\s+/)
+		.filter(Boolean)
+		.map((t) => {
+			const m = t.match(/^([^\p{L}\p{N}]*)(.*?)([^\p{L}\p{N}]*)$/u)!;
+			return { pre: m[1], word: m[2], post: m[3] };
+		});
+}
+
+/**
+ * Which tokens of `line` are gaps: one for a short line (five words or
+ * fewer), two otherwise, never side by side. The longer words go first (they
+ * carry the spelling worth practising: umlauts, ß, compounds); ties are
+ * broken by a seed so the same line always has the same gaps.
+ */
+export function dictationGaps(line: string, seed = line): number[] {
+	const tokens = lineTokens(line);
+	const want = tokens.length <= 5 ? 1 : 2;
+	let h = 2166136261;
+	for (let i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619);
+	const weight = (w: string) => w.length + (/[äöüßÄÖÜ]/.test(w) ? 3 : 0);
+	const order = tokens
+		.map((t, i) => ({ i, w: weight(t.word), tie: ((h >>> 0) ^ Math.imul(i + 1, 2654435761)) >>> 0 }))
+		.filter((x) => tokens[x.i].word.length >= 3 && /\p{L}/u.test(tokens[x.i].word))
+		.sort((a, b) => b.w - a.w || a.tie - b.tie);
+	const picked: number[] = [];
+	for (const { i } of order) {
+		if (picked.length >= want) break;
+		if (picked.some((p) => Math.abs(p - i) < 2)) continue;
+		picked.push(i);
+	}
+	return picked.sort((a, b) => a - b);
+}
+
+/**
+ * Grades the typed gap words only, each gap on its own: a slip in one gap is
+ * still a slip (whole-line grading would make one typo in one word a miss),
+ * and a second word typed into a gap makes that gap wrong. The marks cover
+ * the whole line: the words on show as given (`hit`), each gap as typed.
+ */
+export function gradeGaps(
+	line: string,
+	gaps: number[],
+	typed: string[],
+	relaxed: boolean,
+	strictDiacritics = false
+): DictationGrade {
+	const tokens = lineTokens(line);
+	const foldable = relaxed && !strictDiacritics;
+	const gapMarks = gaps.map((g, at) => {
+		const target = tokens[g].word;
+		const answer = (typed[at] ?? '').trim();
+		if (!answer) return { typed: '', state: 'miss' as const, score: 0 };
+		const typedWords = dictationWords(answer);
+		// More than one word in a gap is not the word: wrong, whatever it holds.
+		const earned = typedWords.length === 1 ? wordCredit(target, typedWords[0], foldable) : 0;
+		const state: WordMark['state'] = earned === 1 ? 'hit' : earned > 0 ? 'slip' : 'wrong';
+		return { typed: answer, state, score: earned === 1 ? 100 : Math.round(earned * 100) };
+	});
+	const right = gapMarks.every((m) => m.state === 'hit' || m.state === 'slip');
+	const score = Math.round(gapMarks.reduce((n, m) => n + m.score, 0) / Math.max(1, gapMarks.length));
+	const band: DictationBand = gapMarks.every((m) => m.state === 'hit')
+		? 'perfect'
+		: right
+			? 'close'
+			: gapMarks.some((m) => m.state === 'hit' || m.state === 'slip')
+				? 'partial'
+				: 'off';
+	const marks: WordMark[] = tokens.map((t, i) => {
+		const at = gaps.indexOf(i);
+		const shown = `${t.pre}${t.word}${t.post}`;
+		if (at < 0) return { target: shown, typed: t.word, state: 'hit' };
+		return { target: shown, typed: gapMarks[at].typed, state: gapMarks[at].state };
+	});
+	return { band, score, marks, right };
+}

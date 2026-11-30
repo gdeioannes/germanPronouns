@@ -26,10 +26,20 @@
 	import GermanText from '../GermanText.svelte';
 	import EnglishLine from '$lib/components/EnglishLine.svelte';
 	import RunSummary from './RunSummary.svelte';
+	import FixStrip from './FixStrip.svelte';
+	import { FixRound } from '$lib/state/fixRound.svelte';
 	import RunTracker from './RunTracker.svelte';
 	import { freshen, pop, rise } from '$lib/motion';
 	import { celebrateMedal, react, shakeOn } from '$lib/motion/fx.svelte';
-	import { BAND_LABELS, bandNote, gradeDictation, type DictationGrade } from '$lib/domain/dictation';
+	import {
+		BAND_LABELS,
+		bandNote,
+		dictationGaps,
+		gradeDictation,
+		gradeGaps,
+		lineTokens,
+		type DictationGrade
+	} from '$lib/domain/dictation';
 	import {
 		RUN_LENGTH,
 		RUN_PASS_MARK,
@@ -44,14 +54,17 @@
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import { tts } from '$lib/services/speech';
 	import { announce } from '$lib/a11y.svelte';
-	import { untrack } from 'svelte';
+	import { tick, untrack } from 'svelte';
 	import type { DictationQuiz, SpokenLine } from '$lib/content/types';
 
 	let {
 		quiz,
 		locale,
 		onRunFinished,
-		onQuestion
+		onQuestion,
+		onFixed,
+		onLearn,
+		onFixing
 	}: {
 		quiz: DictationQuiz;
 		locale: string;
@@ -59,21 +72,87 @@
 		onRunFinished: (passed: boolean, right: number, total: number) => void;
 		/** The line on screen, for "Report a problem". */
 		onQuestion?: (q: QuestionRef | null) => void;
+		/** A fix round got every missed line of a 6–7 run: the exercise now has its tick. */
+		onFixed?: () => void;
+		/** Opens the exercise's notes, for a run with too many mistakes to fix. */
+		onLearn?: () => void;
+		/** A fix round started (true) or ended (false): the page folds its finish bar meanwhile. */
+		onFixing?: (on: boolean) => void;
 	} = $props();
 
 	/** Where this run saves its place, so leaving mid-run costs nothing. */
-	type Spot = { results: ('right' | 'wrong')[]; bestInRun: number };
+	type Spot = { results: ('right' | 'wrong')[]; bestInRun: number; missed?: string[]; gapped?: boolean };
 
 	let pool: readonly SpokenLine[] = untrack(() => quiz.items);
 	/** The bag the run draws from, and the lines to come back to. */
 	let bag: SpokenLine[] = [];
 	let retry: SpokenLine[] = [];
 	let sinceRetry = 0;
+	/** Lines missed on an earlier day, opening this run (domain/questionHistory: dueComebacks). */
+	let comeback: SpokenLine[] = [];
+	/** This visit's comebacks, for the "From last time" label. */
+	let comebacks = $state.raw<SpokenLine[]>([]);
 
 	// Raw, not deep state: the shuffle bag compares by identity, and a proxy
 	// never equals the item the pool holds.
 	let item = $state.raw<SpokenLine | undefined>(untrack(() => quiz.items[0]));
 	let answer = $state('');
+
+	// -- gaps: the easier way in (domain/dictation, gap dictation) -------------
+	// The line shown with one or two words missing; only those are typed. On by
+	// default in A1, a switch away everywhere. Medals stay for whole lines: a
+	// run with any gapped line earns the tick, not a medal.
+	const gapKey = () => `lq_dict_gaps_${quiz.storageKeyPrefix}`;
+	function savedGapMode(): boolean {
+		try {
+			const v = localStorage.getItem(gapKey());
+			if (v === '1' || v === '0') return v === '1';
+		} catch {
+			/* no storage: the level's default */
+		}
+		return (quiz.level ?? '').startsWith('A1');
+	}
+	let gapMode = $state(untrack(() => (quiz.level ?? '').startsWith('A1')));
+	$effect(() => {
+		quiz.id;
+		gapMode = untrack(savedGapMode);
+	});
+	/** What is typed into each gap. */
+	let gapAnswers = $state<string[]>([]);
+	let gapEls = $state<HTMLInputElement[]>([]);
+	/** A line of this run was answered with gaps: no medal for the run. */
+	let gappedInRun = $state(false);
+	const tokens = $derived(item ? lineTokens(item.text) : []);
+	const gaps = $derived(item ? dictationGaps(item.text, item.id ?? item.text) : []);
+	/** Something is typed: Check, rather than Skip. */
+	/** Gaps are on and this line has one (a line of only short words has none: whole-line field). */
+	const gapped = $derived(gapMode && gaps.length > 0);
+	const typedAny = $derived(gapped ? gapAnswers.some((a) => a?.trim()) : !!answer.trim());
+
+	function setGapMode(on: boolean) {
+		if (grade !== null || on === gapMode) return;
+		gapMode = on;
+		gapAnswers = [];
+		try {
+			localStorage.setItem(gapKey(), on ? '1' : '0');
+		} catch {
+			/* kept for this visit only */
+		}
+		void tick().then(() => (on ? gapEls[0] : inputEl)?.focus());
+	}
+
+	function onGapKey(event: KeyboardEvent, at: number) {
+		if (event.key !== 'Enter') return;
+		event.preventDefault();
+		if (grade !== null) {
+			next();
+			return;
+		}
+		const empty = gaps.findIndex((_, i) => i !== at && !gapAnswers[i]?.trim());
+		if (empty >= 0 && !gapAnswers[at]?.trim()) return;
+		if (empty >= 0) gapEls[empty]?.focus();
+		else if (typedAny) void check();
+	}
 
 	$effect(() => {
 		const i = item;
@@ -92,6 +171,20 @@
 	let earned = $state<RibbonTier | null>(null);
 	let missed = $state<string[]>([]);
 	let runDone = $state(false);
+	/** The fix round (domain/fixRound): the lines missed this run, heard once more. */
+	const newFix = () =>
+		new FixRound<SpokenLine>({
+			quizId: () => quiz.id,
+			prefix: () => quiz.storageKeyPrefix,
+			onFixed: () => onFixed?.()
+		});
+	let fix = $state.raw(untrack(newFix));
+	/**
+	 * A fix round is on. Derived, so the autoplay below re-runs only when a
+	 * round starts or ends, not on every answer inside it.
+	 */
+	const fixing = $derived(fix.active);
+	$effect(() => onFixing?.(fixing));
 	let burst = $state(0);
 	let burstSize = $state(12);
 	/** The line's card, for the praise to rise from; `missKey` shakes it. */
@@ -148,6 +241,19 @@
 				if (saved.length > 0 && saved.length < RUN_LENGTH) {
 					results = saved.filter((r) => r === 'right' || r === 'wrong');
 					bestInRun = spot?.bestInRun ?? 0;
+					missed = Array.isArray(spot?.missed) ? spot.missed.filter((m) => typeof m === 'string') : [];
+					// A run that used the gaps before the reload still earns no medal.
+					gappedInRun = spot?.gapped === true;
+				}
+				// A fresh run opens on what went wrong on an earlier day.
+				if (results.length === 0) {
+					const due = new Set(
+						await progress.comebacksFor(quiz.storageKeyPrefix, new Set(quiz.items.map((x) => questionKey(x.text))))
+					);
+					if (id !== quiz.id || answered > 0) return;
+					comeback = quiz.items.filter((x) => due.has(questionKey(x.text)));
+					comebacks = [...comeback];
+					if (comeback.length && grade === null) pose(comeback.shift());
 				}
 			})();
 		});
@@ -160,43 +266,58 @@
 	// Each new line plays itself once; the learner can replay at will.
 	$effect(() => {
 		dealt;
-		if (item && !runDone) play();
+		if (item && (!runDone || untrack(() => fixing))) play();
 	});
 
 	async function check() {
 		// An empty check is a skip: the line is shown and counts as wrong.
 		if (!item || grade !== null) return;
-		const result = gradeDictation(
-			answer,
-			item.text,
-			progress.relaxedCorrection,
-			quiz.strictDiacritics === true
-		);
+		const result = gapped
+			? gradeGaps(item.text, gaps, gaps.map((_, i) => gapAnswers[i] ?? ''), progress.relaxedCorrection, quiz.strictDiacritics === true)
+			: gradeDictation(answer, item.text, progress.relaxedCorrection, quiz.strictDiacritics === true);
 		grade = result;
+		// The line answered, held: Next (Enter, or a tap) can deal the next one
+		// while the record below is still on its way, and the bookkeeping must
+		// land on this line, in the run or the round it was answered in.
+		const line = item;
+		const inFix = fix.active;
+		if (gapped && !inFix) gappedInRun = true;
+		const typed = result.right
+			? undefined
+			: (gapped ? gapAnswers.map((a) => a?.trim()).filter(Boolean).join(' … ') : answer.trim()) || undefined;
+		// A fix round's lines stay out of the run: its bar, score and saved place.
+		if (inFix) fix.answer(result.right, typed);
+		else results = [...results, result.right ? 'right' : 'wrong'];
+		if (!result.right) {
+			missKey += 1;
+			if (!inFix) {
+				missed = [...missed, line.text];
+				fix.noteMiss(line, typed);
+				// A missed line comes back after two others, so the correction is
+				// still fresh but not the very next thing on screen.
+				retry.push(line);
+			}
+		}
+		if (!inFix) saveSpot<Spot>(quiz.storageKeyPrefix, { results, bestInRun, missed, gapped: gappedInRun });
 
 		const stats = await progress.recordAnswer(
 			quiz.storageKeyPrefix,
 			result.right,
 			undefined,
-			questionKey(item.text)
+			questionKey(line.text)
 		);
 		const lapCompleted = result.right && stats.streak > 0 && stats.streak % STREAK_LAP_SIZE === 0;
 		streak = stats.streak;
 		best = stats.bestStreakAbsolute;
-		results = [...results, result.right ? 'right' : 'wrong'];
-		bestInRun = Math.max(bestInRun, stats.streak);
+		if (!inFix) {
+			bestInRun = Math.max(bestInRun, stats.streak);
+			saveSpot<Spot>(quiz.storageKeyPrefix, { results, bestInRun, missed, gapped: gappedInRun });
+		}
 		react(result.right, cardEl, stats.streak);
-		if (!result.right) {
-			missKey += 1;
-			missed = [...missed, item.text];
-			// A missed line comes back after two others, so the correction is
-			// still fresh but not the very next thing on screen.
-			retry.push(item);
-		} else {
+		if (result.right) {
 			burstSize = lapCompleted ? 30 : 12;
 			burst += 1;
 		}
-		saveSpot<Spot>(quiz.storageKeyPrefix, { results, bestInRun });
 
 		// Back in the field (a click on Check took focus away), where Enter
 		// moves on. Not on a touch screen: there the keyboard would spring back
@@ -211,22 +332,35 @@
 	}
 
 	function next() {
+		if (fix.active) {
+			void fix.advance().then((line) => line && pose(line));
+			return;
+		}
 		if (answered >= RUN_LENGTH) {
 			finishRun();
 			return;
 		}
-		if (retry.length && sinceRetry >= 2 && retry[0] !== item) {
+		if (comeback.length) {
+			item = comeback.shift();
+		} else if (retry.length && sinceRetry >= 2 && retry[0] !== item) {
 			item = retry.shift();
 			sinceRetry = 0;
 		} else {
 			item = drawFromShuffleBag(bag, pool, { avoidRepeat: item });
 			sinceRetry++;
 		}
+		pose(item);
+	}
+
+	/** Puts `line` up to be heard, with a clean field. */
+	function pose(line: SpokenLine | undefined) {
+		item = line;
 		answer = '';
+		gapAnswers = [];
 		grade = null;
 		peek = false;
 		dealt += 1;
-		inputEl?.focus();
+		void tick().then(() => (gapped ? gapEls[0] : inputEl)?.focus());
 	}
 
 	/** The run is over: log it, mark the exercise, show the card. */
@@ -238,9 +372,12 @@
 			bestStreak: bestInRun
 		});
 		clearSpot(quiz.storageKeyPrefix);
+		// A run resumed after a reload knows its earlier misses only by their text.
+		fix.finish(right, RUN_LENGTH, missed.flatMap((m) => quiz.items.filter((x) => x.text === m).slice(0, 1)));
 		onRunFinished(passed, right, RUN_LENGTH);
 		// The medal is the run's score; a better one than before is a medal moment.
-		const medal = scoreMedal(right, RUN_LENGTH, RUN_PASS_MARK / RUN_LENGTH);
+		// Medals are for whole lines: a run that used the gaps earns the tick only.
+		const medal = gappedInRun ? null : scoreMedal(right, RUN_LENGTH, RUN_PASS_MARK / RUN_LENGTH);
 		const line = t('{right} of {n} heard right', { right, n: RUN_LENGTH });
 		announce(
 			t('Run finished: {line} — {result}.', { line, result: passed ? t('exercise done') : t('not this time') }) +
@@ -261,7 +398,7 @@
 		event.preventDefault();
 		// Enter needs something typed, so a stray keypress never skips a line.
 		if (grade === null) {
-			if (answer.trim()) void check();
+			if (typedAny) void check();
 		} else next();
 	}
 
@@ -272,7 +409,7 @@
 	 */
 	function onWindowKey(event: KeyboardEvent) {
 		if (event.key !== 'Enter' || event.repeat || event.defaultPrevented) return;
-		if (runDone || grade === null || inDialog(event.target)) return;
+		if ((runDone && !fix.active) || grade === null || inDialog(event.target)) return;
 		const target = event.target as HTMLElement | null;
 		if (target?.closest('button, a, input, textarea, select')) return;
 		event.preventDefault();
@@ -283,6 +420,8 @@
 	function restart() {
 		bag = [];
 		retry = [];
+		comeback = [];
+		comebacks = [];
 		sinceRetry = 0;
 		pool = quiz.items;
 		item = quiz.items[0];
@@ -292,6 +431,8 @@
 		bestInRun = 0;
 		earned = null;
 		missed = [];
+		gappedInRun = false;
+		fix = newFix();
 		runDone = false;
 		peek = false;
 		dealt = 0;
@@ -299,14 +440,31 @@
 
 	/** The words of the line, marked up — only the ones worth marking are. */
 	const marks = $derived(grade?.marks ?? []);
-	const isLast = $derived(answered >= RUN_LENGTH);
+	const isLast = $derived(fix.round ? fix.round.i + 1 >= fix.round.items.length : answered >= RUN_LENGTH);
+
+	function startFix() {
+		const first = fix.start();
+		if (!first) return;
+		pose(first);
+		// The card mounts in place of the summary first; then the field takes focus.
+		void tick().then(() => inputEl?.focus());
+	}
 </script>
 
 <svelte:window onkeydown={onWindowKey} />
 
-<RunTracker {results} total={RUN_LENGTH} {streak} {best} showStreak={false} />
+{#if fix.round}
+	<FixStrip
+		i={fix.round.i}
+		n={fix.round.items.length}
+		last={item ? (fix.lastTyped.get(item) ?? null) : null}
+		{locale}
+	/>
+{:else}
+	<RunTracker {results} total={RUN_LENGTH} {streak} {best} showStreak={false} />
+{/if}
 
-{#if runDone}
+{#if runDone && !fix.active}
 	<RunSummary
 		{right}
 		total={RUN_LENGTH}
@@ -316,11 +474,17 @@
 		medal={progress.medalFor(quiz.storageKeyPrefix)}
 		{missed}
 		{locale}
-		{passed}
-		medalRule="Bronze for 8 of 10 heard right, silver for 9, gold for all 10."
+		passed={passed || fix.fixed}
+		fix={fix.summary(startFix, onLearn)}
+		medalRule={gappedInRun
+			? t('Medals are for whole lines: turn the gaps off and a run earns one.')
+			: 'Bronze for 8 of 10 heard right, silver for 9, gold for all 10.'}
 	/>
 {:else if item}
 	<section class="card" bind:this={cardEl} use:freshen={dealt} use:shakeOn={missKey} in:rise>
+		{#if item && comebacks.includes(item) && !fix.active}
+			<p class="comeback"><Icon name="repeat" size="0.95em" /> {t('From last time')}</p>
+		{/if}
 		<div class="controls">
 			<Burst trigger={burst} count={burstSize} />
 			<button type="button" class="btn-ghost chip" onclick={() => play()}>
@@ -328,6 +492,16 @@
 			</button>
 			<button type="button" class="btn-ghost chip" onclick={() => play(0.6)}>
 				<Icon name="slow" size="0.95em" /> Slower
+			</button>
+			<button
+				type="button"
+				class="btn-ghost chip"
+				aria-pressed={gapMode}
+				disabled={grade !== null}
+				title={gapMode ? t('Type the whole line') : t('Show the line with a word or two missing')}
+				onclick={() => setGapMode(!gapMode)}
+			>
+				<Icon name="pen" size="0.95em" /> {t('With gaps')}
 			</button>
 			<!-- Always offered (see PassageQuiz): with the sound off, copying the
 			     sentence from sight still trains its spelling. -->
@@ -350,26 +524,45 @@
 			<p class="reveal" id="dictation-transcript" lang={locale}><GermanText text={item.text} /></p>
 		{/if}
 
-		<!-- Read-only rather than disabled once answered: a disabled field
-		     drops focus, and Enter would then have nowhere to go. -->
-		<input
-			bind:this={inputEl}
-			bind:value={answer}
-			onkeydown={onKey}
-			enterkeyhint="go"
-			readonly={grade !== null}
-			aria-invalid={grade && !grade.right ? 'true' : undefined}
-			aria-label={t('Type what you hear, line {i} of {n}', { i: Math.min(answered + 1, RUN_LENGTH), n: RUN_LENGTH })}
-			placeholder={t('Type what you hear')}
-			lang={locale}
-			autocomplete="off"
-			autocapitalize="sentences"
-			spellcheck="false"
-		/>
+		{#if gapped && grade === null}
+			<!-- The line with its gaps: type what is missing, as heard. -->
+			<p class="gapline" lang={locale}>
+				{#each tokens as tok, i (i)}{#if gaps.includes(i)}{tok.pre}<input
+							class="gap"
+							bind:this={gapEls[gaps.indexOf(i)]}
+							bind:value={gapAnswers[gaps.indexOf(i)]}
+							onkeydown={(e) => onGapKey(e, gaps.indexOf(i))}
+							size={Math.max(tok.word.length, 4)}
+							aria-label={t('Missing word {i} of {n}', { i: gaps.indexOf(i) + 1, n: gaps.length })}
+							autocomplete="off"
+							autocapitalize="off"
+							spellcheck="false"
+						/>{tok.post}{' '}{:else}{tok.pre}{tok.word}{tok.post}{' '}{/if}{/each}
+			</p>
+		{:else if !gapped}
+			<!-- Read-only rather than disabled once answered: a disabled field
+			     drops focus, and Enter would then have nowhere to go. -->
+			<input
+				bind:this={inputEl}
+				bind:value={answer}
+				onkeydown={onKey}
+				enterkeyhint="go"
+				readonly={grade !== null}
+				aria-invalid={grade && !grade.right ? 'true' : undefined}
+				aria-label={fix.round
+					? t('Type what you hear, line {i} of {n}', { i: fix.round.i + 1, n: fix.round.items.length })
+					: t('Type what you hear, line {i} of {n}', { i: Math.min(answered + 1, RUN_LENGTH), n: RUN_LENGTH })}
+				placeholder={t('Type what you hear')}
+				lang={locale}
+				autocomplete="off"
+				autocapitalize="sentences"
+				spellcheck="false"
+			/>
+		{/if}
 
 		{#if grade === null}
-			<button type="button" class="btn" class:btn-ghost={!answer.trim()} onclick={check}>
-				{#if answer.trim()}
+			<button type="button" class="btn" class:btn-ghost={!typedAny} onclick={check}>
+				{#if typedAny}
 					<Icon name="check" size="1em" /> {t('Check')}
 				{:else}
 					{t('Skip this line')} <Icon name="arrowRight" size="1em" />
@@ -414,6 +607,18 @@
 {/if}
 
 <style>
+	.comeback {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.3rem;
+		margin: 0 0 0.5rem;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+		color: var(--accent-ink);
+	}
+
 	.card {
 		position: relative;
 		padding: 1.75rem;
@@ -509,6 +714,33 @@
 	}
 
 	/* The revealed line is the answer key — set in the serif, like the prompts. */
+	.chip[aria-pressed='true'] {
+		border-color: var(--accent);
+		background: var(--surface-alt);
+		color: var(--accent-ink);
+	}
+
+	.gapline {
+		margin: 0.4rem 0 0.9rem;
+		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
+		font-size: var(--step-1);
+		line-height: 2;
+		color: var(--ink);
+	}
+
+	.gapline .gap {
+		width: auto;
+		min-width: 0;
+		margin: 0 0.15em;
+		padding: 0.1em 0.35em;
+		border: none;
+		border-bottom: 2px solid var(--accent);
+		border-radius: 4px 4px 0 0;
+		background: var(--surface-alt);
+		font: inherit;
+		color: var(--heading);
+	}
+
 	.reveal {
 		margin: 0 0 0.45rem;
 		max-width: none;

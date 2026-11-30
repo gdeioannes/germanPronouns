@@ -3340,4 +3340,45 @@ export const AR: Record<string, string> = {
 		"خذ {level} معك",
 	"Save every exercise, book chapter and recording of {level} on this device. It then works on the U-Bahn or a flight, without a connection.":
 		"احفظ كل تمارين {level} وفصول كتابه وتسجيلاته على هذا الجهاز. ستعمل بعدها في المترو أو في الطائرة، دون اتصال.",
+	// ── Fix round (domain/fixRound) ──
+	"With gaps":
+		"مع فراغات",
+	"Type the whole line":
+		"اكتب الجملة كلها",
+	"Show the line with a word or two missing":
+		"اعرض الجملة مع كلمة أو كلمتين ناقصتين",
+	"Missing word {i} of {n}":
+		"الكلمة الناقصة {i} من {n}",
+	"Medals are for whole lines: turn the gaps off and a run earns one.":
+		"الميداليات للجمل الكاملة: أوقف الفراغات لتتمكن الجولة من نيل ميدالية.",
+	"From last time":
+		"من المرة السابقة",
+	"All fixed — the exercise has its tick.":
+		"صُحِّح كل شيء: نال التمرين علامته.",
+	"All fixed.":
+		"صُحِّح كل شيء.",
+	"{right} of {total} fixed.":
+		"صُحِّح {right} من {total}.",
+	"fixed":
+		"مُصحَّح",
+	"Fix your mistakes ({n})":
+		"صحّح أخطاءك ({n})",
+	"Fix them all and the exercise gets its tick.":
+		"صحّحها كلها ويحصل التمرين على علامته.",
+	"A quick round on the ones that slipped.":
+		"جولة قصيرة على ما فاتك.",
+	"A quick round on the ones that slipped. The tick needs a new run.":
+		"جولة قصيرة على ما فاتك. العلامة تحتاج إلى إعادة التمرين كاملًا.",
+	"Go over the rule first":
+		"راجع القاعدة أولًا",
+	"More than five slipped, so the rule is worth another read before a new run.":
+		"أكثر من خمسة أخطاء، فالقاعدة تستحق قراءة أخرى قبل جولة جديدة.",
+	"Fix round":
+		"جولة التصحيح",
+	"Last time:":
+		"في المرة السابقة:",
+	"A new sentence on the same point.":
+		"جملة جديدة على النقطة نفسها.",
+	"Show the rule":
+		"اعرض القاعدة",
 };

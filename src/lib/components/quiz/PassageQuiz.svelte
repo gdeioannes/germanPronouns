@@ -26,6 +26,7 @@
 	import { spokenPassage } from '$lib/domain/spoken';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import type { ListeningQuiz, ReadingQuiz } from '$lib/content/types';
+	import { PASSAGE_ASK, pickQuestions, validPick } from '$lib/domain/passagePick';
 
 	let {
 		quiz,
@@ -43,15 +44,43 @@
 	} = $props();
 
 	/**
+	 * The questions this attempt asks, as indices into the text's own list
+	 * (domain/passagePick): all of them when there are PASSAGE_ASK or fewer,
+	 * else a set of PASSAGE_ASK — the first ones on the prerendered page and a
+	 * first attempt, new ones on the next.
+	 */
+	let picked = $state<number[]>(untrack(() => pickQuestions(quiz.questions.length, null)));
+	const questions = $derived(picked.map((i) => quiz.questions[i]).filter(Boolean));
+	/** Where the last attempt's pick is kept, so the next one asks others. */
+	const pickKey = (prefix: string) => `lq_qpick_${prefix}`;
+	function readLastPick(prefix: string, total: number): number[] | null {
+		try {
+			const saved = JSON.parse(localStorage.getItem(pickKey(prefix)) ?? 'null');
+			return Array.isArray(saved) && saved.every((i) => Number.isInteger(i) && i >= 0 && i < total) ? saved : null;
+		} catch {
+			return null;
+		}
+	}
+	function writeLastPick(prefix: string, pick: number[]) {
+		try {
+			localStorage.setItem(pickKey(prefix), JSON.stringify(pick));
+		} catch {
+			/* private mode: every attempt is then a first one */
+		}
+	}
+
+	/**
 	 * The options of each question in the order shown. Authored keys sit at
 	 * index 0 or 1 far more often than not, so the order is shuffled — with a
 	 * seed from the quiz id and question number, so the prerendered page and
 	 * the hydrated one agree, and a learner retrying sees the same order.
 	 */
 	const shown = $derived(
-		quiz.questions.map((question, qi) => {
+		questions.map((question, qi) => {
 			const order = question.options.map((_, i) => i);
-			let seed = hash(`${quiz.id}#${qi}`);
+			// Seeded by the question's place in the text's own list, so a
+			// question keeps its option order whichever set it comes up in.
+			let seed = hash(`${quiz.id}#${picked[qi]}`);
 			for (let i = order.length - 1; i > 0; i--) {
 				seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
 				const j = seed % (i + 1);
@@ -98,16 +127,29 @@
 	// first question they had not answered yet.
 	$effect(() => {
 		const id = quiz.id;
-		retry();
+		const total = untrack(() => quiz.questions.length);
+		// Untracked: retry() reads the pick, which the load below may change.
+		untrack(() => {
+			picked = pickQuestions(total, null);
+			retry();
+		});
 		restored = false;
-		void loadSpot<{ chosen: (number | null)[] }>(quiz.storageKeyPrefix).then((spot) => {
+		void loadSpot<{ chosen: (number | null)[]; picked?: number[] }>(quiz.storageKeyPrefix).then((spot) => {
 			if (id !== quiz.id) return;
 			const saved = spot?.chosen;
-			if (Array.isArray(saved) && saved.length === quiz.questions.length && saved.some((c) => c !== null)) {
+			// A spot saved before picks existed asked the first questions.
+			const savedPick = validPick(spot?.picked, total) ? spot.picked : pickQuestions(total, null);
+			if (Array.isArray(saved) && saved.length === savedPick.length && saved.some((c) => c !== null)) {
+				picked = savedPick;
 				chosen = saved.map((c) => (typeof c === 'number' ? c : null));
 				const firstOpen = chosen.findIndex((c) => c === null);
 				index = lead + (firstOpen < 0 ? questionCount : firstOpen);
+			} else if (total > PASSAGE_ASK) {
+				// A fresh attempt: new questions where the text has them.
+				picked = pickQuestions(total, readLastPick(quiz.storageKeyPrefix, total));
+				chosen = picked.map(() => null);
 			}
+			writeLastPick(quiz.storageKeyPrefix, picked);
 			restored = true;
 		});
 		return () => clearTimeout(advance);
@@ -117,7 +159,7 @@
 	$effect(() => {
 		const answers = $state.snapshot(chosen);
 		if (!restored || checked) return;
-		if (answers.some((c) => c !== null)) saveSpot(quiz.storageKeyPrefix, { chosen: answers });
+		if (answers.some((c) => c !== null)) saveSpot(quiz.storageKeyPrefix, { chosen: answers, picked: $state.snapshot(picked) });
 	});
 
 	/** Characters per text page — measured to fit this screen (see fit.ts). */
@@ -132,14 +174,14 @@
 	// The transcript comes after the check, so revealing it moves nothing.
 	/** Sections before the first question: the pages, or the one "listen" screen. */
 	const lead = $derived(mode === 'read' ? pages.length : 1);
-	const questionCount = $derived(quiz.questions.length);
+	const questionCount = $derived(questions.length);
 	const checkIndex = $derived(lead + questionCount);
 
 	// Tells the page which question is up, so a report filed from the header
 	// names it. The passage pages and the check screen report null.
 	$effect(() => {
 		const qi = index - lead;
-		const q = quiz.questions[qi];
+		const q = questions[qi];
 		onQuestion?.(qi >= 0 && q ? { number: qi + 1, total: questionCount, text: q.question } : null);
 	});
 	const tail = $derived(mode === 'listen' && checked ? pages.length : 0);
@@ -199,7 +241,7 @@
 	const answeredCount = $derived(chosen.filter((c) => c !== null).length);
 	const answered = $derived(answeredCount === questionCount);
 	const correctCount = $derived(
-		quiz.questions.reduce(
+		questions.reduce(
 			(n, _question, i) => n + (chosen[i] === shown[i].correct ? 1 : 0),
 			0
 		)
@@ -234,8 +276,18 @@
 		void tick().then(() => resultEl?.focus({ preventScroll: true }));
 	}
 
+	/** Try again after a miss: a new set of questions, where the text has more. */
+	function tryAgain() {
+		const total = quiz.questions.length;
+		if (total > PASSAGE_ASK) {
+			picked = pickQuestions(total, picked);
+			writeLastPick(quiz.storageKeyPrefix, picked);
+		}
+		retry();
+	}
+
 	function retry() {
-		chosen = quiz.questions.map(() => null);
+		chosen = picked.map(() => null);
 		checked = false;
 		index = 0;
 	}
@@ -313,7 +365,7 @@
 			</article>
 		{:else if i < lead + questionCount}
 			{@const qi = i - lead}
-			{@const question = quiz.questions[qi]}
+			{@const question = questions[qi]}
 			{@const answer = chosen[qi]}
 			<div class="question" class:en={english}>
 				<div class="q-top">
@@ -397,14 +449,14 @@
 						</button>
 					{/if}
 					{#if !passed}
-						<button type="button" class="btn" onclick={retry}>
+						<button type="button" class="btn" onclick={tryAgain}>
 							<Icon name="repeat" size="1em" /> {t('Try again')}
 						</button>
 					{/if}
 				{:else}
 					<p class="reading-verdict tnum neutral">{t('{n} of {total} answered', { n: answeredCount, total: questionCount })}</p>
 					<div class="jump">
-						{#each quiz.questions as _, qi (qi)}
+						{#each questions as _, qi (qi)}
 							<button
 								type="button"
 								class="jump-to tnum"

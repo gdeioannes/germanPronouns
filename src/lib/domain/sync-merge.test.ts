@@ -69,6 +69,15 @@ describe('mergeProgress', () => {
 		expect(JSON.parse(merged[keys.runLog])).toHaveLength(50);
 	});
 
+	it('keeps a run marked fixed whichever side has it', () => {
+		const plain = '[{"at":5,"right":7,"total":10,"bestStreak":3}]';
+		const fixed = '[{"at":5,"right":7,"total":10,"bestStreak":3,"fixed":true}]';
+		for (const [a, b] of [[plain, fixed], [fixed, plain]]) {
+			const merged = mergeProgress({ [keys.runLog]: a }, { [keys.runLog]: b }, false);
+			expect(JSON.parse(merged[keys.runLog])).toEqual([{ at: 5, right: 7, total: 10, bestStreak: 3, fixed: true }]);
+		}
+	});
+
 	it('keeps the level checks taken on both devices', () => {
 		const check = (at: number, words: number) => ({ at, level: 'A2.2', words, pace: 'steady', shares: {}, careful: false });
 		const merged = mergeProgress(
