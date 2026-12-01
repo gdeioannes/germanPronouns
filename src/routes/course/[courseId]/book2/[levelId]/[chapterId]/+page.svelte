@@ -16,6 +16,7 @@
 	import { storage } from '$lib/services/storage';
 	import { trackBookUse } from '$lib/services/analytics';
 	import { tts } from '$lib/services/speech';
+	import { bookLineVoices } from '$lib/audio/bookVoices';
 	import { rich, plain } from '$lib/domain/companion';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
 	import { START_CHOSEN } from '$lib/domain/placement';
@@ -100,6 +101,10 @@
 		await storage.set(checksKey(data.level, c.id), JSON.stringify(checks));
 	}
 
+	// Each speaker in their own recorded voice, cast from the German original
+	// (an overlay may relabel who speaks, never who they are).
+	const lineVoices = $derived(bookLineVoices(data.courseId, data.chapter.reading.lines));
+
 	// The whole reading, line after line; tapping again stops it.
 	let reading = $state(false);
 	async function readAll() {
@@ -111,9 +116,9 @@
 		reading = true;
 		trackBookUse(data.level, c.id, 'listen');
 		feedback.moment(data.level);
-		for (const line of c.reading.lines) {
+		for (const [j, line] of c.reading.lines.entries()) {
 			if (!reading) break;
-			await tts.speak(plain(line.de), { locale: 'de-DE' });
+			await tts.speak(plain(line.de), { locale: 'de-DE', voice: lineVoices[j] });
 		}
 		reading = false;
 	}
@@ -278,7 +283,7 @@
 						{#if l.who}<b>{l.who}</b>{/if}
 						<p>
 							<span>{@html rich(l.de)}</span>
-							<SpeakButton text={plain(l.de)} locale="de-DE" label="Listen to this line" />
+							<SpeakButton text={plain(l.de)} locale="de-DE" label="Listen to this line" voice={lineVoices[j]} />
 						</p>
 					</div>
 				{/each}

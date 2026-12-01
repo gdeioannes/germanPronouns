@@ -29,6 +29,7 @@ import { STORY_EPISODES } from '$lib/domain/stories';
 import { ALL_QUESTIONS, JA_NEIN_CATEGORIES } from '$lib/domain/janeinRounds';
 import { loadBook2 } from '$lib/domain/book2';
 import { plain } from '$lib/domain/companion';
+import { bookLineVoices, voicedKey } from '$lib/audio/bookVoices';
 
 const nouns = (nounData as { nouns: unknown[] }).nouns as SharedNoun[];
 
@@ -46,6 +47,12 @@ export interface SpokenText {
 	 * that gender and joins them into the one clip filed under `text`.
 	 */
 	dialogue?: DialogueLine[];
+	/**
+	 * A line recorded in a particular voice (a book dialogue's speaker): `text`
+	 * is then its voicedKey, and `say` the words the voice actually reads.
+	 */
+	voice?: string;
+	say?: string;
 }
 
 export interface DialogueLine {
@@ -165,7 +172,16 @@ export async function spokenTexts(): Promise<SpokenText[]> {
 		for (const level of new Set(course.quizzes.map((q) => q.level ?? ''))) {
 			const book = level ? loadBook2(catalog.defaultCourseId, level) : null;
 			for (const c of book?.chapters ?? []) {
-				for (const line of c.reading.lines) add(plain(line.de), WORDS_LOCALE, 'book reading', level);
+				// A speaker's line in their own voice (audio/bookVoices), narration
+				// in the usual one.
+				const voices = bookLineVoices(catalog.defaultCourseId, c.reading.lines);
+				for (const [j, line] of c.reading.lines.entries()) {
+					const say = plain(line.de).trim();
+					const voice = voices[j];
+					if (!voice) add(say, WORDS_LOCALE, 'book reading', level);
+					else if (/[\p{L}\p{N}]/u.test(say))
+						out.push({ text: voicedKey(say, voice), say, voice, locale: WORDS_LOCALE, source: 'book dialogue', level });
+				}
 				// Word cards speak through forSpeech, so a note like "(+ gen.)"
 				// or an arrowed pair is recorded as it is actually said.
 				for (const g of c.words.groups) for (const w of g.items) add(forSpeech(w.de), WORDS_LOCALE, 'book word', level);

@@ -12,3 +12,6 @@ export function audioShard(text: string): string {
 	for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 16777619);
 	return ((h >>> 0) % SHARDS).toString(16);
 }
+
+/** The manifest key of a text recorded in a particular voice (a book dialogue's speaker). */
+export const voicedKey = (text: string, voice: string) => `voice:${voice}|${text.trim()}`;

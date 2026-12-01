@@ -10,7 +10,7 @@
 // Versions are dates: the release day as year.month.day. A second release on
 // one day adds a letter (2026.11.25b).
 
-export const APP_VERSION = '2026.12.01';
+export const APP_VERSION = '2026.12.02';
 
 export const BOOK_EDITION = {
 	/** Counted from the first full set of twelve books (1 = November 2026 originals). */

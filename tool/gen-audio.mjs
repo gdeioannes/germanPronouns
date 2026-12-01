@@ -28,6 +28,10 @@
 // line, each speaker in a voice of their gender (VOICES), and joined into the
 // one clip the passage's text maps to; recasting re-records it.
 //
+// A book dialogue line comes with a `voice` (its speaker's, cast by
+// src/lib/audio/bookVoices.ts): its text is the voicedKey ("voice:Leda|…"),
+// the words read are `say`, and the chapter page asks for that same key.
+//
 // With --engine gemini each clip is transcribed back and re-recorded when the
 // transcript does not match — that model sometimes voices extra words, or
 // answers a lone word ("null") instead of reading it; SAY_AS covers those.
@@ -191,6 +195,8 @@ if (failed) process.exitCode = 1;
 async function worker() {
 	for (let item = queue.shift(); item !== undefined; item = queue.shift()) {
 		const { text, locale } = item;
+		// A voiced book line: the key is its voicedKey, the words are `say`.
+		const words = item.say ?? text;
 		const files = (manifest[locale] ??= {});
 		const cast = item.dialogue ? castVoices(item.dialogue) : null;
 		// The cast is part of the name, so recasting a dialogue re-records it.
@@ -198,7 +204,7 @@ async function worker() {
 		const file = `${createHash('sha1').update(`${engine.id}|${VOICE}|${locale}|${text}${casting}`).digest('hex').slice(0, 16)}.mp3`;
 		// A clip far too short for its text (Chirp sometimes cuts a lone word
 		// down to a click: "Tschüss!", "bis", "es") counts as not recorded.
-		const cut = !cast && existsSync(join(OUT_DIR, file)) && speechSeconds(statSync(join(OUT_DIR, file)).size / (KBPS * 125)) < minSpeechSeconds(text);
+		const cut = !cast && existsSync(join(OUT_DIR, file)) && speechSeconds(statSync(join(OUT_DIR, file)).size / (KBPS * 125)) < minSpeechSeconds(words);
 		if (cut) console.log(`cut  ${file}  ${text.slice(0, 50)} — recording again`);
 		if (existsSync(join(OUT_DIR, file)) && !force && !cut) {
 			files[text] = file;
@@ -208,9 +214,9 @@ async function worker() {
 		try {
 			const mp3 = cast
 				? await recordDialogue(item.dialogue, locale, cast)
-				: Buffer.byteLength(text, 'utf8') > LONG_TEXT_BYTES
-					? await recordLong(text, locale)
-					: encodeMp3(trimSilence(readWav(await generate(text, locale))));
+				: Buffer.byteLength(words, 'utf8') > LONG_TEXT_BYTES
+					? await recordLong(words, locale)
+					: encodeMp3(trimSilence(readWav(await generate(words, locale, item.voice ?? VOICE))));
 			writeFileSync(join(OUT_DIR, file), mp3);
 			files[text] = file;
 			// Saved per clip, so an interrupted run keeps what it recorded.

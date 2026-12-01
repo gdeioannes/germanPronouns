@@ -15,7 +15,7 @@
 
 import { env } from '$env/dynamic/public';
 import { isMuted } from './mute';
-import { audioShard } from '$lib/audio/shard';
+import { audioShard, voicedKey } from '$lib/audio/shard';
 import { mediaUrl } from '$lib/media';
 
 /**
@@ -37,6 +37,13 @@ export interface SpeakOptions {
 	 * luxury.
 	 */
 	skipCloud?: boolean;
+	/**
+	 * A recorded voice for this line (a book dialogue's speaker, see
+	 * audio/bookVoices). Only the recordings know it: they play the clip
+	 * filed under voicedKey(text, voice), else the usual one; the cloud and
+	 * device voices ignore it.
+	 */
+	voice?: string;
 }
 
 export interface TtsProvider {
@@ -334,7 +341,8 @@ export class RecordedTtsProvider implements TtsProvider {
 		const generation = this.generation;
 		if (!(await this.isAvailable())) return false;
 		const key = text.trim();
-		const file = (await this.load(audioShard(key)))[options.locale]?.[key];
+		const lookup = async (k: string) => (await this.load(audioShard(k)))[options.locale]?.[k];
+		const file = (options.voice ? await lookup(voicedKey(key, options.voice)) : undefined) ?? (await lookup(key));
 		// stop() while the manifest loaded (e.g. the learner left the page):
 		// report handled so the chain does not fall through to another voice.
 		if (generation !== this.generation) return true;

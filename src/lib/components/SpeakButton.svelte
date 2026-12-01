@@ -9,15 +9,16 @@
 		text,
 		locale,
 		rate = 1,
-		label = 'Listen'
-	}: { text: string; locale: string; rate?: number; label?: string } = $props();
+		label = 'Listen',
+		voice
+	}: { text: string; locale: string; rate?: number; label?: string; voice?: string } = $props();
 
 	let busy = $state(false);
 
 	async function play() {
 		if (busy) return;
 		busy = true;
-		await tts.speak(text, { locale, rate });
+		await tts.speak(text, { locale, rate, voice });
 		busy = false;
 	}
 </script>
