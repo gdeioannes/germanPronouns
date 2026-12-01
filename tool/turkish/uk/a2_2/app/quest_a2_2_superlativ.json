@@ -1,5 +1,5 @@
 {
- "help.intro": "Найвищий ступінь називає вершину групи. Його прислівникова форма (після дієслова чи з sein) це am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Прикметники на -t, -d, -z, -s чи -sch беруть -esten, щоб закінчення було чути (am ältesten, am kürzesten, am leichtesten), з одним відомим винятком: groß → am größten; короткі прикметники з a/o/u беруть умлаут, як у вищому ступені (am größten, am wärmsten, am jüngsten); а неправильна четвірка йде за своїми вищими ступенями: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten, як українські «добрий – кращий – найкращий». Перед іменником найвищий ступінь бере der/die/das і закінчення (der schnellste Zug, das größte Haus), які ти тут зустрічаєш як готові шматки, а будуватимеш пізніше в курсі.",
+ "help.intro": "Найвищий ступінь називає вершину групи. Його прислівникова форма, після дієслова чи з sein, це am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Прикметники на -t, -d, -z, -s чи -sch беруть -esten, щоб закінчення було чути (am ältesten, am kürzesten, am leichtesten), з одним відомим винятком: groß → am größten; короткі прикметники з a/o/u мають умлаут, як і в вищому ступені (am größten, am wärmsten, am jüngsten); а неправильні йдуть за своїми вищими ступенями: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten, nah → näher → am nächsten. Перед іменником найвищий ступінь бере der/die/das і закінчення: der schnellste Zug, das größte Haus; тут ти зустрічаєш їх як готові шматки (der älteste Bruder), а будувати їх навчишся далі в курсі.",
  "help.tips[0].title": "am …-sten",
  "help.tips[0].text": "schnell → am schnellsten, klein → am kleinsten, schön → am schönsten. Після -t/-d/-z/-s/-sch додавай -esten, щоб закінчення було чути: am ältesten, am kürzesten, am weitesten, am leichtesten. Виняток: groß → am größten (без додаткового e).",
  "help.tips[0].examples[0].en": "Анна бігає найшвидше.",
@@ -69,7 +69,6 @@
  "help.table.caption": "Три ступені",
  "help.table.columns[2]": "am …-sten",
  "help.table.columns[3]": "der / die / das …-ste",
- "help.table.rows[1].cells[2]": "am teuersten",
  "sentences[0].english": "Слон найбільший.",
  "sentences[0].options[0]": "großten",
  "sentences[0].options[1]": "größesten",
@@ -92,6 +91,7 @@
  "sentences[5].english": "Еверест найвищий.",
  "sentences[5].options[0]": "hochsten",
  "sentences[5].options[1]": "höhesten",
+ "sentences[5].why": "hoch → am höchsten: c, яке випадає в höher, повертається: höch-.",
  "sentences[6].english": "Мій дідусь найстарший у родині.",
  "sentences[6].options[0]": "altesten",
  "sentences[6].options[1]": "ältsten",
@@ -144,9 +144,10 @@
  "sentences[16].options[1]": "nähesten",
  "sentences[16].options[2]": "näheren",
  "sentences[16].why": "nah → am nächsten: знову неправильний найвищий ступінь.",
- "sentences[17].english": "Моєму найстаршому братові вже п’ятдесят.",
- "sentences[17].options[2]": "altester",
- "sentences[17].why": "Перед іменником: ältest- плюс закінчення прикметника: mein ältester Bruder.",
+ "sentences[17].english": "Найстарший брат уже має п’ятдесят років.",
+ "sentences[17].options[0]": "ältester",
+ "sentences[17].options[2]": "alteste",
+ "sentences[17].why": "Перед іменником після der: ältest- плюс закінчення прикметника: der älteste Bruder.",
  "sentences[18].english": "Найбільше я люблю їздити на роботу велосипедом.",
  "sentences[18].options[0]": "gernsten",
  "sentences[18].options[1]": "liebesten",
@@ -168,8 +169,7 @@
  "sentences[6].options[2]": "älteren",
  "sentences[10].options[1]": "weiteren",
  "sentences[15].options[0]": "besten",
- "sentences[17].options[0]": "älteste",
  "sentences[17].options[1]": "ältesten",
  "sentences[18].options[2]": "lieber",
- "sentences[5].why": "hoch → am höchsten: c, яке випадає в höher, повертається: höch-."
+ "help.table.rows[1].cells[2]": "am teuersten"
 }

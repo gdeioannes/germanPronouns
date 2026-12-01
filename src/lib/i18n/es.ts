@@ -3332,6 +3332,8 @@ export const ES: Record<string, string> = {
 		"El alemán revisado y corregido.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Edición guiada: un plan de cinco días y un quinto día en cada capítulo, con más palabras, escritura y repaso.",
+	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":
+		"Maquetación corregida: nada cortado en la última página de soluciones, espacio sobre los recuadros de datos y transcripciones de audio limpias.",
 	"The download is always the newest edition.":
 		"La descarga es siempre la edición más reciente.",
 	"Free.":

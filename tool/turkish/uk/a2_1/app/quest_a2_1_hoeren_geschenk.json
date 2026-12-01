@@ -1,5 +1,5 @@
 {
- "help.intro": "Сцена приблизно на дві хвилини в маленькій крамниці: Леон шукає подарунок на вісімдесятий день народження бабусі, продавчиня показує йому шарфи, рукавички й книжку, і вони вирішують, що саме, якого кольору і чи загорнути. Сцена вигадана. Ти чуєш те, що щойно вивчив чи вивчила: дієслова з двома додатками та їхній порядок (Ich schenke ihr einen Schal: спершу особа в давальному, потім річ у знахідному; з двома займенниками знахідний іде першим: Ich zeige ihn Ihnen) і питальні слова welcher? dieser? (Welchen Schal nehmen Sie? Diesen hier). Послухай раз усю сцену, потім ще раз заради вибору: який подарунок, який колір, яка ціна.",
+ "help.intro": "Сцена приблизно на дві хвилини в маленькій крамниці: Leon шукає подарунок до вісімдесятиріччя бабусі, продавець показує шарфи, рукавички й книжку, і вони вирішують, який саме подарунок, якого кольору й чи загортати. Сцена вигадана. Ти чуєш те, що щойно вивчено: дієслова з двома додатками та їхній порядок (Ich schenke ihr einen Schal: спочатку особа в Dativ, потім річ в Akkusativ; з двома займенниками Akkusativ іде першим: Ich zeige sie Ihnen) і питальні слова welcher? dieser? (Welchen Schal empfehlen Sie mir? Diesen hier). Послухай один раз усю сцену, потім ще раз заради вибору: який подарунок, який колір, яка ціна.",
  "help.tips[0].title": "Wem? Was? Два додатки в одному реченні",
  "help.tips[0].text": "geben, schenken, zeigen, bringen, empfehlen, kaufen беруть особу (давальний) і річ (знахідний). Порядок з іменниками: спершу особа, потім річ: Ich schenke meiner Oma einen Schal. Ich zeige Ihnen die Handschuhe. Якщо річ є займенником, вона йде першою: Ich zeige sie Ihnen. Ich schenke ihn ihr. Якщо займенником є лише особа, вона лишається першою: Ich schenke ihr einen Schal.",
  "help.tips[0].examples[0].en": "Я дарую бабусі шарф. Я дарую їй шарф. Я дарую його їй.",
@@ -80,11 +80,6 @@
  "questions[7].optionsTranslation[1]": "двадцять євро",
  "questions[7].optionsTranslation[2]": "п’ятдесят дев’ять євро",
  "questions[7].optionsTranslation[3]": "вісімдесят євро",
- "questions[2].options[1]": "den grünen, weil Grün älteren Damen gut steht",
- "questions[2].options[2]": "den roten, weil er billig ist",
- "questions[7].options[1]": "zwanzig Euro",
- "questions[7].options[3]": "achtzig Euro",
- "help.tips[1].title": "welcher? dieser!",
  "questions[8].explanation": "\"Sie wird am Sonntag achtzig.\"",
  "questions[8].questionTranslation": "Коли бабусі Леона виповнюється вісімдесят?",
  "questions[8].optionsTranslation[0]": "у понеділок",
@@ -138,6 +133,10 @@
  "questions[15].optionsTranslation[1]": "Бо продавчиня його радить.",
  "questions[15].optionsTranslation[2]": "Бо вісімдесят майже як золото.",
  "questions[15].optionsTranslation[3]": "Бо він дешевший.",
+ "questions[2].options[1]": "den grünen, weil Grün älteren Damen gut steht",
+ "questions[2].options[2]": "den roten, weil er billig ist",
+ "questions[7].options[1]": "zwanzig Euro",
+ "questions[7].options[3]": "achtzig Euro",
  "questions[11].options[0]": "etwas kürzer",
  "questions[11].options[1]": "etwas wärmer",
  "questions[11].options[3]": "etwas teurer",
@@ -148,5 +147,6 @@
  "questions[14].options[3]": "Der Schal ist zu dünn.",
  "questions[15].options[0]": "Weil seine Oma Rot nicht mag.",
  "questions[15].options[1]": "Weil die Verkäuferin es empfiehlt.",
- "questions[15].options[2]": "Weil achtzig fast Gold ist."
+ "questions[15].options[2]": "Weil achtzig fast Gold ist.",
+ "help.tips[1].title": "welcher? dieser!"
 }

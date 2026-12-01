@@ -1,5 +1,5 @@
 {
- "help.intro": "El superlativo nombra lo más alto de un grupo. Su forma adverbial, después de un verbo o con sein, es am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Los adjetivos (Adjektive) que terminan en -t, -d, -z, -s o -sch llevan -esten para que se oiga la terminación (am ältesten, am kürzesten, am leichtesten), con una excepción famosa: groß → am größten. Los adjetivos cortos con a/o/u llevan diéresis (Umlaut) como en el comparativo (am größten, am wärmsten, am jüngsten), y los cuatro irregulares siguen a sus comparativos: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten. Delante de un sustantivo, el superlativo lleva der/die/das y una terminación (der schnellste Zug, das größte Haus): aquí lo ves como bloques fijos y aprendes a construirlo más adelante en el curso. A diferencia del español («el más rápido»), el alemán no usa una palabra como «más»: cambia el propio adjetivo.",
+ "help.intro": "El superlativo nombra lo más alto de un grupo. Su forma adverbial (después de un verbo o con sein) es am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Los adjetivos que terminan en -t, -d, -z, -s o -sch llevan -esten para que se oiga la terminación (am ältesten, am kürzesten, am leichtesten), con una famosa excepción, groß → am größten; los adjetivos cortos con a/o/u llevan diéresis como en el comparativo (am größten, am wärmsten, am jüngsten); y los irregulares siguen a sus comparativos: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten, nah → näher → am nächsten. Delante de un sustantivo el superlativo lleva der/die/das y una terminación (der schnellste Zug, das größte Haus), que aquí encuentras como bloques (der älteste Bruder) y construirás más adelante en el curso.",
  "help.tips[0].title": "am …-sten",
  "help.tips[0].text": "schnell → am schnellsten, klein → am kleinsten, schön → am schönsten. Después de -t/-d/-z/-s/-sch se añade -esten para que se oiga la terminación: am ältesten, am kürzesten, am weitesten, am leichtesten. Excepción: groß → am größten (sin e extra).",
  "help.tips[0].examples[0].en": "Anna es la que corre más rápido.",
@@ -69,7 +69,6 @@
  "help.table.caption": "Tres peldaños",
  "help.table.columns[2]": "am …-sten",
  "help.table.columns[3]": "der / die / das …-ste",
- "help.table.rows[1].cells[2]": "am teuersten",
  "sentences[0].english": "El elefante es el más grande.",
  "sentences[0].options[0]": "großten",
  "sentences[0].options[1]": "größesten",
@@ -92,6 +91,7 @@
  "sentences[5].english": "El Everest es el más alto.",
  "sentences[5].options[0]": "hochsten",
  "sentences[5].options[1]": "höhesten",
+ "sentences[5].why": "hoch → am höchsten: vuelve la c que höher pierde: höch-.",
  "sentences[6].english": "Mi abuelo es el mayor de la familia.",
  "sentences[6].options[0]": "altesten",
  "sentences[6].options[1]": "ältsten",
@@ -144,9 +144,10 @@
  "sentences[16].options[1]": "nähesten",
  "sentences[16].options[2]": "näheren",
  "sentences[16].why": "nah → am nächsten: otra vez el superlativo irregular.",
- "sentences[17].english": "Mi hermano mayor ya tiene cincuenta años.",
- "sentences[17].options[2]": "altester",
- "sentences[17].why": "Delante de un sustantivo: ältest- más la terminación del adjetivo: mein ältester Bruder.",
+ "sentences[17].english": "El hermano mayor ya tiene cincuenta años.",
+ "sentences[17].options[0]": "ältester",
+ "sentences[17].options[2]": "alteste",
+ "sentences[17].why": "Delante de un sustantivo y después de der: ältest- más la terminación del adjetivo: der älteste Bruder.",
  "sentences[18].english": "Lo que más me gusta es ir en bici al trabajo.",
  "sentences[18].options[0]": "gernsten",
  "sentences[18].options[1]": "liebesten",
@@ -168,8 +169,7 @@
  "sentences[6].options[2]": "älteren",
  "sentences[10].options[1]": "weiteren",
  "sentences[15].options[0]": "besten",
- "sentences[17].options[0]": "älteste",
  "sentences[17].options[1]": "ältesten",
  "sentences[18].options[2]": "lieber",
- "sentences[5].why": "hoch → am höchsten: vuelve la c que höher pierde: höch-."
+ "help.table.rows[1].cells[2]": "am teuersten"
 }

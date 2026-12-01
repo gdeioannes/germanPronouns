@@ -11,7 +11,7 @@
 // (German nouns are); everything else is 'word'. Missing articles and plurals
 // are filled from the shared noun library where the noun is known.
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -77,6 +77,8 @@ const OVERRIDES = {
 	Berlin: { kind: 'name' },
 	Anna: { kind: 'name' },
 	Folgendes: { kind: 'word' },
+	// "Excuse me" on a book word page: an interjection, not the noun.
+	'Entschuldigung|excuse me, sorry': { kind: 'word' },
 	Liebe: { kind: 'word' },
 	Lieber: { kind: 'word' },
 	'Klempner-Witz': { drop: true },
@@ -286,7 +288,8 @@ function add(raw, sourceQuizId) {
 	const word = inline ? inline[2] : de;
 	let article = raw.article ?? (inline ? inline[1] : undefined);
 	let plural = raw.plural;
-	const override = OVERRIDES[word];
+	// An override may name one meaning ("word|gloss") where the same word is a noun elsewhere.
+	const override = OVERRIDES[`${word}|${en}`] ?? OVERRIDES[word];
 	if (override?.drop) return;
 	if (DROP_PAIRS.has(`${word}|${en}`)) return;
 	if (override?.article) article = override.article;
@@ -384,6 +387,38 @@ for (const [key, c] of cards) {
 	}
 }
 
+// The printed book's word pages (A levels): what a chapter teaches on paper is
+// on its level's deck too, credited to the chapter's quiz. They come after the
+// quizzes' own cards, so the card order the tr/ar/uk/fr/es overlays are keyed
+// by (`cards[46].en`) does not move; a new card shows English until translated.
+const bookPath = join(root, 'assets/content/book2', courseId, `${level.toLowerCase().replace('.', '_')}.json`);
+/** The book's drawing of a word (same /img/<id>.webp pool as the decks), for cards that have none. */
+const bookArt = new Map();
+/** The cards the quizzes gave; every later one comes from the book and follows the book. */
+const fromQuizzes = new Set(cards.values());
+if (/^A/.test(level) && existsSync(bookPath)) {
+	const book = JSON.parse(readFileSync(bookPath, 'utf8'));
+	const known = new Set(bundle.quizzes.map((q) => q.id));
+	for (const c of book.chapters) {
+		if (!known.has(c.quiz)) continue;
+		const items = [...c.words.groups.flatMap((g) => g.items), ...(c.more?.words ?? []).flatMap((g) => g.items)];
+		for (const w of items) {
+			let { de, en } = w;
+			// "hoch · höher", "der Nachbar · die Nachbarin": ask the first, show the rest.
+			// A pair glossed as a pair ("links · rechts" = "left · right") is two cards.
+			const des = de.split(/\s*·\s*/);
+			const ens = en.split(/\s*·\s*/);
+			const pairs = des.length > 1 && des.length === ens.length ? des.map((d, i) => [d, ens[i]]) : [[des.length > 1 ? des.join(' – ') : de, en]];
+			for (const [d, e] of pairs) {
+				// The book writes the plural as an ending, a whole "die Züge", or "–" for none.
+				const pl = w.pl === undefined || w.pl === '' || pairs.length > 1 ? undefined : w.pl === '–' ? '—' : w.pl.replace(/^die /, '');
+				add({ de: d, en: e, plural: pl, example: w.eg?.replace(/\*/g, '') }, c.quiz);
+				if (w.image && pairs.length === 1) bookArt.set(d.replace(/^(der|die|das) /, '').split(' – ')[0], w.image);
+			}
+		}
+	}
+}
+
 const deck = [...cards.values()];
 const nouns = deck.filter((c) => c.kind === 'noun');
 const missingArticle = nouns.filter((c) => !c.article);
@@ -401,6 +436,12 @@ if (write) {
 	const slug = level.toLowerCase().replace('.', '_');
 	const id = `quest_${slug}_wortschatz`;
 	const existing = bundle.quizzes.find((q) => q.id === id);
+	// A card corrected by hand in the bundle (a gloss, a plural) keeps its
+	// correction: where the rebuilt deck has the same word in the same place,
+	// the stored card wins.
+	(existing?.cards ?? []).forEach((old, i) => {
+		if (deck[i] && fromQuizzes.has(deck[i]) && deck[i].de === old.de && deck[i].sourceQuizId === old.sourceQuizId) deck[i] = old;
+	});
 	// Pictures are attached to a card after the deck is built (see
 	// tool/gen-images.mjs), so a rebuild must carry them over or every
 	// level's "words in pictures" page comes back empty.
@@ -410,8 +451,18 @@ if (write) {
 			.map((c) => [c.de, { image: c.image, imageHint: c.imageHint }])
 	);
 	for (const card of deck) {
+		// A book card shows the book's current drawing (a redrawn word changes there first).
+		const own = !fromQuizzes.has(card) && bookArt.get(card.de);
+		if (own && existsSync(join(root, 'static/img', `${own}.webp`))) {
+			card.image = own;
+			continue;
+		}
 		const found = art.get(card.de);
-		if (!found) continue;
+		if (!found) {
+			const drawn = !card.image && bookArt.get(card.de);
+			if (drawn && existsSync(join(root, 'static/img', `${drawn}.webp`))) card.image = drawn;
+			continue;
+		}
 		card.image = found.image;
 		if (found.imageHint !== undefined) card.imageHint = found.imageHint;
 	}
@@ -425,7 +476,21 @@ if (write) {
 		storageKeyPrefix: `${id}_`,
 		level,
 		cards: deck,
-		...(existing?.help ? { help: existing.help } : {}),
+		// The intro states the deck's size; keep its numbers true after a rebuild.
+		...(existing?.help
+			? {
+					help: Object.fromEntries(
+						Object.entries(existing.help).map(([k, v]) => [
+							k,
+							typeof v === 'string'
+								? v
+										.replace(/\d+ cards, \d+ of them nouns/, `${deck.length} cards, ${nouns.length} of them nouns`)
+										.replace(/\d+ Karten, davon \d+ Nomen/, `${deck.length} Karten, davon ${nouns.length} Nomen`)
+								: v
+						])
+					)
+				}
+			: {}),
 		...(existing?.covers ? { covers: existing.covers } : {})
 	};
 	if (existing) Object.assign(existing, quiz);

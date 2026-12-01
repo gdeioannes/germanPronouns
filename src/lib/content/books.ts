@@ -28,6 +28,8 @@ export interface BookEntry {
 	pages?: number;
 	/** Its own edition, when the book was reprinted after the set (BOOK_EDITION). */
 	edition?: typeof BOOK_EDITION & { note: string };
+	/** Its own editions before `edition`, oldest first (a book reprinted more than once after the set). */
+	earlier?: BookPrinting[];
 }
 
 /** One printing of a book, as its page lists it. */
@@ -55,11 +57,24 @@ const GUIDED = {
 	note: tk('Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.')
 };
 
+/** A1.1 and A1.2 again: the layout corrections found while the A2 books were checked (docs/a2_guided_edition.md). */
+const A1_LAYOUT = {
+	n: 4,
+	label: '4. Auflage, Dezember 2026',
+	date: '2026-12-01',
+	note: tk('Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.')
+};
+const A1_EARLIER: BookPrinting[] = [{ n: GUIDED.n, date: GUIDED.date, pages: 172, note: GUIDED.note }];
+
+/** The guided edition of A2.1 and A2.2: the same five days per chapter (docs/a2_guided_edition.md). */
+// Spelled out, not spread from GUIDED: tool/book-pdf-meta.mjs reads n and date from this text.
+const GUIDED_A2 = { n: 3, label: '3. Auflage, Dezember 2026', date: '2026-12-01', note: GUIDED.note };
+
 export const BOOKS: BookEntry[] = [
-	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 51, pages: 172, edition: GUIDED, local: { tr: 52, ar: 55, uk: 53, fr: 52, es: 52 } },
-	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 172, edition: GUIDED, local: { tr: 49, ar: 52, uk: 50, fr: 50, es: 49 } },
-	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 33, local: { tr: 33, ar: 36, uk: 34, fr: 33, es: 33 } },
-	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 35, local: { tr: 35, ar: 38, uk: 36, fr: 36, es: 35 } },
+	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 172, edition: A1_LAYOUT, earlier: A1_EARLIER, local: { tr: 52, ar: 55, uk: 53, fr: 52, es: 52 } },
+	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 172, edition: A1_LAYOUT, earlier: A1_EARLIER, local: { tr: 49, ar: 52, uk: 50, fr: 50, es: 49 } },
+	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 172, edition: GUIDED_A2, local: { tr: 47, ar: 50, uk: 48, fr: 47, es: 47 } },
+	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 47, pages: 172, edition: GUIDED_A2, local: { tr: 48, ar: 50, uk: 48, fr: 47, es: 47 } },
 	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 32 },
 	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 33 },
 	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 30 },
@@ -88,7 +103,7 @@ export const bookEdition = (book: BookEntry, _l: UiLang = 'en') => book.edition 
 /** Every printing of the PDF bookPdf() gives, oldest first. */
 export const bookPrintings = (book: BookEntry, _l: UiLang = 'en'): BookPrinting[] =>
 	book.edition
-		? [...SET_PRINTINGS, { n: book.edition.n, date: book.edition.date, pages: book.pages ?? BOOK_PAGES, note: book.edition.note }]
+		? [...SET_PRINTINGS, ...(book.earlier ?? []), { n: book.edition.n, date: book.edition.date, pages: book.pages ?? BOOK_PAGES, note: book.edition.note }]
 		: SET_PRINTINGS;
 /** The edition printed in the book of `level`, as the reader shows it. */
 export const levelEdition = (level: string) => BOOKS.find((b) => b.level === level)?.edition ?? BOOK_EDITION;

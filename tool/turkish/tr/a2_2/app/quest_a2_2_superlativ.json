@@ -1,5 +1,5 @@
 {
- "help.intro": "Superlativ (en üstünlük derecesi) bir grubun zirvesini adlandırır. Türkçede bu tek bir kelimedir: 'en'. Almancada ise sıfat değişir. Zarf biçimi, yani bir fiilden sonra ya da sein ile, am …-sten'dir: Er läuft am schnellsten (en hızlı o koşuyor). Im Winter sind die Tage am kürzesten (kışın günler en kısadır). -t, -d, -z, -s ya da -sch ile biten sıfatlar, ek duyulsun diye -esten alır (am ältesten, am kürzesten, am leichtesten); ünlü bir istisna var: groß → am größten. Kısa a/o/u'lu sıfatlar Komparativ'deki gibi umlaut alır (am größten, am wärmsten, am jüngsten); düzensiz dörtlü de Komparativ'lerini izler: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten. İsimden önce Superlativ der/die/das ve bir ek alır (der schnellste Zug, das größte Haus); bunlarla burada kalıp olarak tanışıyorsun, kursta daha sonra kendin kuracaksın.",
+ "help.intro": "En üstünlük bir grubun zirvesini adlandırır. Zarf biçimi, yani bir fiilden sonra ya da sein ile, am …-sten'dir: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. -t, -d, -z, -s ya da -sch ile biten sıfatlar, ekin duyulması için -esten alır (am ältesten, am kürzesten, am leichtesten), bir meşhur istisnayla: groß → am größten; kısa a/o/u'lu sıfatlar karşılaştırmadaki gibi umlaut alır (am größten, am wärmsten, am jüngsten); düzensizler karşılaştırmalarını izler: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten, nah → näher → am nächsten. İsimden önce en üstünlük der/die/das ve bir ek alır: der schnellste Zug, das größte Haus; bunlarla burada hazır kalıp olarak karşılaşıyorsun (der älteste Bruder), kursta ilerde kurmayı öğreneceksin. Türkçede \"en\" sözcüğü sıfatın önüne gelir (en hızlı); Almancada ise sıfata bir ek eklenir.",
  "help.tips[0].title": "am …-sten",
  "help.tips[0].text": "schnell → am schnellsten, klein → am kleinsten, schön → am schönsten. -t/-d/-z/-s/-sch'ten sonra ek duyulsun diye -esten ekle: am ältesten, am kürzesten, am weitesten, am leichtesten. İstisna: groß → am größten (fazladan e yok).",
  "help.tips[0].examples[0].en": "En hızlı Anna koşuyor.",
@@ -69,7 +69,6 @@
  "help.table.caption": "Üç basamak",
  "help.table.columns[2]": "am …-sten",
  "help.table.columns[3]": "der / die / das …-ste",
- "help.table.rows[1].cells[2]": "am teuersten",
  "sentences[0].english": "En büyük fil.",
  "sentences[0].options[0]": "großten",
  "sentences[0].options[1]": "größesten",
@@ -92,6 +91,7 @@
  "sentences[5].english": "En yüksek Everest.",
  "sentences[5].options[0]": "hochsten",
  "sentences[5].options[1]": "höhesten",
+ "sentences[5].why": "hoch → am höchsten: höher'in düşürdüğü c geri gelir, höch-.",
  "sentences[6].english": "Ailede en yaşlı dedem.",
  "sentences[6].options[0]": "altesten",
  "sentences[6].options[1]": "ältsten",
@@ -144,9 +144,10 @@
  "sentences[16].options[1]": "nähesten",
  "sentences[16].options[2]": "näheren",
  "sentences[16].why": "nah → am nächsten: yine düzensiz Superlativ.",
- "sentences[17].english": "En büyük ağabeyim elli yaşında bile.",
- "sentences[17].options[2]": "altester",
- "sentences[17].why": "İsimden önce: ältest- artı sıfat eki, mein ältester Bruder.",
+ "sentences[17].english": "En büyük erkek kardeş zaten elli yaşında.",
+ "sentences[17].options[0]": "ältester",
+ "sentences[17].options[2]": "alteste",
+ "sentences[17].why": "İsimden önce der'den sonra: ältest- artı sıfat eki: der älteste Bruder.",
  "sentences[18].english": "En çok işe bisikletle gitmeyi severim.",
  "sentences[18].options[0]": "gernsten",
  "sentences[18].options[1]": "liebesten",
@@ -168,8 +169,7 @@
  "sentences[6].options[2]": "älteren",
  "sentences[10].options[1]": "weiteren",
  "sentences[15].options[0]": "besten",
- "sentences[17].options[0]": "älteste",
  "sentences[17].options[1]": "ältesten",
  "sentences[18].options[2]": "lieber",
- "sentences[5].why": "hoch → am höchsten: höher'in düşürdüğü c geri gelir, höch-."
+ "help.table.rows[1].cells[2]": "am teuersten"
 }

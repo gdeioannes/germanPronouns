@@ -172,7 +172,10 @@
 		if (page.classList.contains('key')) {
 			const cols = page.querySelector<HTMLElement>('.keycols');
 			if (!cols) return null;
-			for (const pt of [8.4, 8, 7.6, 7.3]) {
+			// Below 7 pt only where 7 pt itself runs over: the last answers page of a
+			// guided book also carries the longer texts' answers, and at 7 pt its
+			// last column (the writing model of the last chapter) was cut off.
+			for (const pt of [8.4, 8, 7.6, 7.3, 7, 6.8, 6.6, 6.4]) {
 				cols.style.fontSize = `${pt}pt`;
 				// A column too many shows as sideways overflow (the box is cut, not scrolled).
 				if (cols.scrollWidth <= cols.clientWidth + 1 && cols.getBoundingClientRect().bottom <= foot.getBoundingClientRect().top - 2 * MM) return `key ${pt} pt`;
@@ -926,7 +929,7 @@
 							<ul class="plain">
 								{#each g.items as w (w.de)}
 									<li>
-										<span class="de" lang="de">{w.de}</span> <span class="en">{w.en}</span>
+										<span class="de" lang="de">{w.de}</span>{#if plural(w.pl)}<span class="pl" lang="de"> ({plural(w.pl)})</span>{/if} <span class="en">{w.en}</span>
 										{#if w.eg}<span class="eg" lang="de">{@html rich(w.eg)}</span>{/if}
 									</li>
 								{/each}
@@ -1088,7 +1091,8 @@
 				<div class="extra-text talk" lang="de">
 					{#each x.passage.split(/\n+/) as line, j (j)}
 						{@const l = speakerLine(line)}
-						<p>{#if l.who}<b>{l.who}</b> {/if}{l.de}</p>
+						<!-- The space is an expression: Svelte trims a bare one before the block's end, and the name ran into the line. -->
+						<p>{#if l.who}<b>{l.who}</b>{' '}{/if}{l.de}</p>
 					{/each}
 				</div>
 			{:else}
@@ -1530,6 +1534,7 @@
 	.plain { list-style: none; margin: 0; padding: 0; font-size: 9pt; line-height: 1.25; }
 	.plain li { margin-bottom: 1.5mm; break-inside: avoid; }
 	.plain .de { font-weight: 700; color: var(--ink); }
+	.plain .pl { font-size: 0.85em; color: var(--muted); }
 	.plain .en { font-size: 8pt; color: var(--muted); }
 	.plain .eg { display: block; font-family: var(--serif); font-size: 8.8pt; color: var(--navy); }
 	.more .verbs { margin-bottom: 3.5mm; }
@@ -1598,6 +1603,9 @@
 
 	/* Mehr lesen und hören: a long text set in two columns under a low photo. */
 	.photo.band { margin-bottom: 4mm; }
+	/* The page code keeps its size when a full page is zoomed, and its label then sat on the photo's corner. */
+	.extra.coded .photo.band { margin-top: 4mm; }
+	.extra.coded .photo.band img { aspect-ratio: 10 / 3; }
 	.photo.band img { aspect-ratio: 3 / 1; object-fit: cover; }
 	.photo.band.drawn img { aspect-ratio: 3 / 1; object-fit: contain; background: #fbf5e6; }
 	.extra-text { columns: 2; column-gap: 7mm; font-family: var(--serif); font-size: 9.6pt; line-height: 1.36; hyphens: auto; }
@@ -1630,6 +1638,8 @@
 	/* A fact box never sits on the last answer line. */
 	.guided .page > .fact { margin-top: 2.5mm; }
 	.guided .page.no-fill > .fact { margin-top: auto; }
+	/* On a full page the auto margin is nothing, and the last exercise line sat on the box. */
+	.guided .page.no-fill > .flow:has(~ .fact) { margin-bottom: 2.5mm; }
 	.model .model-en { margin-top: 1.2mm; font-family: var(--sans); font-size: 7.6pt; line-height: 1.3; color: var(--muted); white-space: normal; }
 	.guided .fill.bare > :not(.fill-lines) { display: none; }
 	/* "Meine Notizen" without its lines is a label for nothing. */

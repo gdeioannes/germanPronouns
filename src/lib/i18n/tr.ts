@@ -3051,6 +3051,8 @@ export const TR: Record<string, string> = {
 		"Almanca metinler gözden geçirildi ve düzeltildi.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Rehberli baskı: beş günlük plan ve her bölümde beşinci gün; daha çok kelime, yazma ve tekrar.",
+	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":
+		"Sayfa düzeni düzeltildi: son cevap sayfasında eksik kalan bir şey yok, bilgi kutularının üstünde boşluk var, dinleme metinleri temiz.",
 	"The download is always the newest edition.":
 		"İndirilen dosya her zaman en yeni baskıdır.",
 	"Free.":

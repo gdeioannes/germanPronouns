@@ -1,5 +1,5 @@
 {
- "help.intro": "Jan, Lisa'ya cumartesi için bir plan öneren sesli mesaj bırakıyor: ne, ne zaman, neden, ne kadar tutuyor, nerede buluşulacak ve ne getirilecek. Yalnızca dinleyeceksin. Öneri içeren bir sesli mesaj, bir arkadaşın sana bıraktığı en yaygın mesajlardan biridir ve sorular onun parçalarına denk gelir: etkinlik (bir sergi), gerekçe (weil … fiil sonda), fiyat (onu değiştiren bir aber ile), buluşma yeri (vor dem Museum: iki yönlü bir edat, bir konum olduğu için Dativ) ve sondaki rica (bring bitte … mit). Bir önerinin biçimine kulak ver (Wir können …, Treffen wir uns …?) ve her weil cümlesini sonuna kadar yakala, çünkü onu kapatan fiil gerekçeyi söyler.",
+ "help.intro": "Jan, Lisa'ya cumartesi için bir plan öneren bir sesli mesaj bırakıyor: ne, ne zaman, neden, kaça mal olacağı, nerede buluşacakları ve ne getirecekleri. Yalnızca dinliyorsun. Öneri içeren bir sesli mesaj, bir arkadaşın sana bırakabileceği en yaygın mesajlardandır ve sorular onun bölümlerine denk düşer: etkinlik (bir sergi), neden (weil … fiil sonda), fiyat (onu değiştiren bir aber ile), buluşma yeri (vor dem Museum: iki yönlü bir edat, konum olduğu için Dativ) ve sondaki rica (bring bitte … mit). Bir önerinin kalıbına kulak ver: Wir können …, Treffen wir uns …? Her weil cümlesini sonuna kadar yakala, çünkü onu kapatan fiil nedeni söyler. weil = çünkü, dass = ki (-diğini), ob = -ip -mediğini: fiilin sonda olmasını 3. ve 4. bölümler açıklıyor; burada yalnızca onlara kulak ver.",
  "help.tips[0].title": "Gerekçe weil'dan sonra, yan cümlenin sonuna kadar",
  "help.tips[0].text": "…, weil es dann nicht so voll ist: gerekçe 'o kadar kalabalık değil', ve onu ist fiili kapatıyor. Yan cümleyi son kelimesine kadar aklında tut.",
  "help.tips[0].examples[0].en": "Saat üçte gidebiliriz, çünkü o zaman o kadar kalabalık olmuyor.",
@@ -67,10 +67,6 @@
  "questions[5].optionsTranslation[0]": "saat üçte",
  "questions[5].optionsTranslation[1]": "üçe çeyrek kala",
  "questions[5].optionsTranslation[2]": "üçü çeyrek geçe",
- "help.tips[1].check.options[0]": "Treffen",
- "help.tips[1].check.answer": "Treffen",
- "questions[1].options[2]": "weil es dann nicht so voll ist",
- "help.tips[2].title": "vor dem Museum: dışarıda, Dativ",
  "questions[6].explanation": "\"Ich wollte dich fragen, ob du am Samstag Zeit hast.\"",
  "questions[6].questionTranslation": "Jan, Lisa'yla müzeye ne zaman gitmek istiyor?",
  "questions[6].optionsTranslation[0]": "cuma günü",
@@ -127,10 +123,14 @@
  "questions[14].optionsTranslation[1]": "Geri aramalı ya da mesaj yazmalı.",
  "questions[14].optionsTranslation[2]": "Müzeye gelmeli.",
  "questions[14].optionsTranslation[3]": "Yarın aramalı.",
+ "help.tips[1].check.options[0]": "Treffen",
+ "help.tips[1].check.answer": "Treffen",
+ "questions[1].options[2]": "weil es dann nicht so voll ist",
  "questions[7].options[1]": "im Café",
  "questions[7].options[2]": "in der Schule",
  "questions[7].options[3]": "am Bahnhof",
  "questions[14].options[0]": "Sie soll nur eine E-Mail schreiben.",
  "questions[14].options[2]": "Sie soll zum Museum kommen.",
- "questions[14].options[3]": "Sie soll morgen anrufen."
+ "questions[14].options[3]": "Sie soll morgen anrufen.",
+ "help.tips[2].title": "vor dem Museum: dışarıda, Dativ"
 }

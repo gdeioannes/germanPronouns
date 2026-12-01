@@ -28,7 +28,8 @@ export function bookEditionOf(level, lang) {
 	const pick = (src) => ({ n: Number(src.match(/\bn:\s*(\d+)/)[1]), date: src.match(/date:\s*'([^']+)'/)[1] });
 	const set = pick(version.slice(version.indexOf('export const BOOK_EDITION')));
 	const line = books.split('\n').find((l) => l.includes(`level: '${level}'`)) ?? '';
-	const own = line.match(/edition:\s*([A-Z_]+)/)?.[1];
+	// Constant names may hold digits (A1_LAYOUT); [A-Z_]+ stopped at the 1 and read "A".
+	const own = line.match(/edition:\s*([A-Z][A-Z0-9_]*)/)?.[1];
 	if (!own) return set;
 	return pick(books.slice(books.indexOf(`const ${own} =`)));
 }

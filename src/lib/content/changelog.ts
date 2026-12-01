@@ -18,6 +18,21 @@ export type ChangelogEntry = {
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-01",
+    title: "The A1 corrections continue: A2.1 and A2.2, guided, with 479 new words",
+    highlight: true,
+    items: [
+      "This continues the work that began with A1.1 and A1.2 on 29 November: the same review, the same five-day chapters and the same checks, now for the two A2 books. With it, all four beginner books have been rebuilt and corrected the same way.",
+      "The goal: the A2 books had the same short chapters as the old A1 books, and they repeated many words you already knew. Now they work like the guided A1 books: every chapter is five days of about 20 minutes, and the fifth day brings about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a text to write after a model, and a chapter check that tells you whether to go on. Both books are now the third edition, 172 pages each.",
+      "More words: every new word was checked against all four A books, so none of the 479 repeats one you have met. Together the A books now teach about 1,660 different words on their word pages, up from about 1,180. Nouns on the new pages show their plural, and nouns that keep the same form in the plural (das Fenster, die Fenster) now say so instead of 'no plural'.",
+      "How it was checked: a teacher read every new line, a learner worked through every page of both books, and another worked through every A2 exercise in the app. Together that fixed about 300 things: exercises that pointed to a picture that was not there, gaps with two right answers, words asked before a page had taught them, a few wrong facts (Richard Benz was 13, not 14), and one wrong accepted answer. Twenty-one drawings that showed a different word were redrawn, from die Erde to die Seilbahn.",
+      "In the app, the flashcard decks of A1.1 to A2.2 now hold every word of their book, with the book's pictures: A1.1 has 716 cards, A1.2 711, A2.1 749 and A2.2 878. A book page now sends you only to exercises whose grammar you have already had.",
+      "The A2 check also found faults in the A1 books, so A1.1 and A1.2 are reprinted as the fourth edition: the last answers page no longer cuts off its last answer, the exercises no longer touch the fact boxes, and the speakers' names in the listening transcripts are no longer glued to the text. Nothing else changed in them.",
+      "All four books and the new exercises are in Arabic, Spanish, French, Turkish and Ukrainian too, and every new word and sentence is recorded in the studio voice. The download addresses stay the same; earlier printings are kept.",
+    ],
+    link: { href: "/books", label: "The books" },
+  },
+  {
     date: "2026-11-30",
     title: "Trying counts: fix your mistakes and learn from them",
     highlight: true,

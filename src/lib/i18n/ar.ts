@@ -3332,6 +3332,8 @@ export const AR: Record<string, string> = {
 		"روجعت النصوص الألمانية وصُحّحت.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"طبعة موجَّهة: خطة من خمسة أيام ويوم خامس في كل فصل، مع كلمات أكثر وكتابة ومراجعة.",
+	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":
+		"تصحيح تنسيق الصفحات: لا شيء مقطوع في آخر صفحة إجابات، ومسافة فوق مربعات المعلومات، ونصوص استماع واضحة.",
 	"The download is always the newest edition.":
 		"ملف التنزيل هو دائماً أحدث طبعة.",
 	"Free.":

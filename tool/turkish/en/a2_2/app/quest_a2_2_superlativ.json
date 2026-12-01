@@ -1,5 +1,5 @@
 {
- "help.intro": "The superlative names the top of a group. Its adverbial form — after a verb, or with sein — is am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Adjectives ending in -t, -d, -z, -s or -sch take -esten so that you can hear the ending (am ältesten, am kürzesten, am leichtesten) — with one famous exception, groß → am größten; short a/o/u adjectives take the umlaut as in the comparative (am größten, am wärmsten, am jüngsten); and the irregular four follow their comparatives: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten. Before a noun the superlative takes der/die/das and an ending — der schnellste Zug, das größte Haus — which you meet here as chunks and build later in the course.",
+ "help.intro": "The superlative names the top of a group. Its adverbial form — after a verb, or with sein — is am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. Adjectives ending in -t, -d, -z, -s or -sch take -esten so that you can hear the ending (am ältesten, am kürzesten, am leichtesten) — with one famous exception, groß → am größten; short a/o/u adjectives take the umlaut as in the comparative (am größten, am wärmsten, am jüngsten); and the irregular ones follow their comparatives: gut → besser → am besten, viel → mehr → am meisten, gern → lieber → am liebsten, hoch → höher → am höchsten, nah → näher → am nächsten. Before a noun the superlative takes der/die/das and an ending — der schnellste Zug, das größte Haus — which you meet here as chunks (der älteste Bruder) and build later in the course.",
  "help.tips[0].title": "am …-sten",
  "help.tips[0].text": "schnell → am schnellsten, klein → am kleinsten, schön → am schönsten. After -t/-d/-z/-s/-sch add -esten so the ending can be heard: am ältesten, am kürzesten, am weitesten, am leichtesten. Exception: groß → am größten (no extra e).",
  "help.tips[0].examples[0].en": "Anna runs the fastest.",
@@ -69,7 +69,6 @@
  "help.table.caption": "Three steps",
  "help.table.columns[2]": "am …-sten",
  "help.table.columns[3]": "der / die / das …-ste",
- "help.table.rows[1].cells[2]": "am teuersten",
  "sentences[0].english": "The elephant is the biggest.",
  "sentences[0].options[0]": "großten",
  "sentences[0].options[1]": "größesten",
@@ -145,9 +144,10 @@
  "sentences[16].options[1]": "nähesten",
  "sentences[16].options[2]": "näheren",
  "sentences[16].why": "nah → am nächsten — the irregular superlative again.",
- "sentences[17].english": "My oldest brother is already fifty.",
- "sentences[17].options[2]": "altester",
- "sentences[17].why": "Before a noun: ältest- plus the adjective ending — mein ältester Bruder.",
+ "sentences[17].english": "The oldest brother is already fifty.",
+ "sentences[17].options[0]": "ältester",
+ "sentences[17].options[2]": "alteste",
+ "sentences[17].why": "Before a noun after der: ältest- plus the adjective ending — der älteste Bruder.",
  "sentences[18].english": "Best of all I like cycling to work.",
  "sentences[18].options[0]": "gernsten",
  "sentences[18].options[1]": "liebesten",
@@ -169,7 +169,6 @@
  "sentences[6].options[2]": "älteren",
  "sentences[10].options[1]": "weiteren",
  "sentences[15].options[0]": "besten",
- "sentences[17].options[0]": "älteste",
  "sentences[17].options[1]": "ältesten",
  "sentences[18].options[2]": "lieber"
 }

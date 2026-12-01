@@ -3334,6 +3334,8 @@ export const UK: Record<string, string> = {
 		"Німецькі тексти перевірено й виправлено.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Видання з супроводом: план на п’ять днів і п’ятий день у кожному розділі — більше слів, письмо й повторення.",
+	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":
+		"Виправлено верстку: на останній сторінці відповідей нічого не обрізано, над інформаційними блоками є відступ, тексти для аудіювання чисті.",
 	"The download is always the newest edition.":
 		"Завантажується завжди найновіше видання.",
 	"Free.":

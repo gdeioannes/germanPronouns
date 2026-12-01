@@ -1,5 +1,5 @@
 {
- "help.intro": "صيغة التفضيل العليا تسمّي الأعلى في مجموعة، كـ «الأسرع» و«الأكبر» في العربية. وصيغتها الظرفية، بعد فعل أو مع sein، هي am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. والصفات المنتهية بـ -t أو -d أو -z أو -s أو -sch تأخذ -esten لتُسمع النهاية (am ältesten، am kürzesten، am leichtesten)، مع استثناء شهير واحد، groß → am größten؛ والصفات القصيرة ذات a/o/u تأخذ الـ Umlaut كما في صيغة المقارنة (am größten، am wärmsten، am jüngsten)؛ والأربع الشاذة تتبع صيغ مقارنتها: gut → besser → am besten، viel → mehr → am meisten، gern → lieber → am liebsten، hoch → höher → am höchsten. وقبل الاسم تأخذ صيغة التفضيل der/die/das ونهاية، der schnellste Zug، das größte Haus، تلتقيها هنا كقطع وتبنيها لاحقًا في الدورة.",
+ "help.intro": "صيغة التفضيل (Superlativ) تسمّي القمة في مجموعة. وصيغتها الظرفية، بعد الفعل أو مع sein، هي am …-sten: Er läuft am schnellsten. Im Winter sind die Tage am kürzesten. الصفات المنتهية بـ -t أو -d أو -z أو -s أو -sch تأخذ -esten لتسمع النهاية (am ältesten، am kürzesten، am leichtesten)، مع استثناء مشهور واحد، groß ← am größten؛ والصفات القصيرة ذات a/o/u تأخذ النقطتين كما في المقارنة (am größten، am wärmsten، am jüngsten)؛ وغير المنتظمة تتبع مقارناتها: gut ← besser ← am besten، viel ← mehr ← am meisten، gern ← lieber ← am liebsten، hoch ← höher ← am höchsten، nah ← näher ← am nächsten. وقبل الاسم تأخذ صيغة التفضيل der/die/das ونهاية: der schnellste Zug، das größte Haus، وتقابلها هنا كعبارات جاهزة (der älteste Bruder) وتتعلم بناءها لاحقا في الدورة.",
  "help.tips[0].title": "am …-sten",
  "help.tips[0].text": "schnell → am schnellsten، klein → am kleinsten، schön → am schönsten. وبعد -t/-d/-z/-s/-sch أضف -esten لتُسمع النهاية: am ältesten، am kürzesten، am weitesten، am leichtesten. والاستثناء: groß → am größten (دون e إضافية).",
  "help.tips[0].examples[0].en": "Anna تركض الأسرع.",
@@ -69,7 +69,6 @@
  "help.table.caption": "ثلاث درجات",
  "help.table.columns[2]": "am …-sten",
  "help.table.columns[3]": "der / die / das …-ste",
- "help.table.rows[1].cells[2]": "am teuersten",
  "sentences[0].english": "الفيل هو الأكبر.",
  "sentences[0].options[0]": "großten",
  "sentences[0].options[1]": "größesten",
@@ -92,6 +91,7 @@
  "sentences[5].english": "جبل إيفرست هو الأعلى.",
  "sentences[5].options[0]": "hochsten",
  "sentences[5].options[1]": "höhesten",
+ "sentences[5].why": "hoch → am höchsten، والـ c التي يُسقطها höher تعود: höch-.",
  "sentences[6].english": "جدي هو الأكبر سنًا في العائلة.",
  "sentences[6].options[0]": "altesten",
  "sentences[6].options[1]": "ältsten",
@@ -144,9 +144,10 @@
  "sentences[16].options[1]": "nähesten",
  "sentences[16].options[2]": "näheren",
  "sentences[16].why": "nah → am nächsten، صيغة التفضيل الشاذة مرة أخرى.",
- "sentences[17].english": "أخي الأكبر عمره خمسون سنة بالفعل.",
- "sentences[17].options[2]": "altester",
- "sentences[17].why": "قبل الاسم: ältest- مع نهاية الصفة، mein ältester Bruder.",
+ "sentences[17].english": "الأخ الأكبر عمره خمسون سنة بالفعل.",
+ "sentences[17].options[0]": "ältester",
+ "sentences[17].options[2]": "alteste",
+ "sentences[17].why": "قبل الاسم وبعد der: ältest- مع نهاية الصفة، der älteste Bruder.",
  "sentences[18].english": "أكثر ما أحب أن أذهب إلى العمل بالدراجة.",
  "sentences[18].options[0]": "gernsten",
  "sentences[18].options[1]": "liebesten",
@@ -168,8 +169,7 @@
  "sentences[6].options[2]": "älteren",
  "sentences[10].options[1]": "weiteren",
  "sentences[15].options[0]": "besten",
- "sentences[17].options[0]": "älteste",
  "sentences[17].options[1]": "ältesten",
  "sentences[18].options[2]": "lieber",
- "sentences[5].why": "hoch → am höchsten، والـ c التي يُسقطها höher تعود: höch-."
+ "help.table.rows[1].cells[2]": "am teuersten"
 }

@@ -52,6 +52,8 @@ export interface PlainWord {
 	en: string;
 	/** The word at work, in German the chapter's reader can follow. */
 	eg?: string;
+	/** A noun's plural, as on the word pages (ending, "die …", or "–" for none); A2 books print it. */
+	pl?: string;
 }
 
 /**

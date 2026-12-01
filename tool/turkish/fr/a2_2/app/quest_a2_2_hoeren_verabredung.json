@@ -1,5 +1,5 @@
 {
- "help.intro": "Jan laisse un message vocal à Lisa pour lui proposer un programme pour samedi : quoi, quand, pourquoi, combien ça coûte, où se retrouver et quoi apporter. À l'écoute seulement. Un message vocal avec une proposition est un des messages les plus courants qu'un ami vous laisse, et les questions suivent ses parties : l'activité (une exposition), la raison (weil … verbe à la fin), le prix (avec un aber qui le change), le lieu de rendez-vous (vor dem Museum : une préposition mixte, au datif parce que c'est une position) et la demande à la fin (bring bitte … mit). Écoutez la forme d'une proposition, Wir können …, Treffen wir uns …?, et suivez chaque subordonnée avec weil jusqu'au bout, car le verbe qui la ferme donne la raison.",
+ "help.intro": "Jan laisse à Lisa un message vocal pour proposer un programme pour samedi : quoi, quand, pourquoi, combien ça coûte, où se retrouver et quoi apporter. À écouter seulement. Un message vocal avec une proposition est l'un des messages les plus courants qu'un ami vous laisse, et les questions suivent ses parties : l'activité (une exposition), la raison (weil … verbe à la fin), le prix (avec un aber qui le change), le lieu de rendez-vous (vor dem Museum : une préposition mixte, au datif parce que c'est un lieu où l'on est), et la demande à la fin (bring bitte … mit). Écoutez la forme d'une suggestion (Wir können …, Treffen wir uns …?) et suivez chaque subordonnée en weil jusqu'au bout, car le verbe qui la ferme nomme la raison. Weil = parce que, dass = que, ob = si (interrogatif) : les chapitres 3 et 4 expliquent le verbe à la fin ; ici, écoutez-les simplement.",
  "help.tips[0].title": "La raison suit weil, jusqu'à la fin de la subordonnée",
  "help.tips[0].text": "…, weil es dann nicht so voll ist : la raison est « pas tellement de monde », et le verbe ist la ferme. Tenez la subordonnée jusqu'à son dernier mot.",
  "help.tips[0].examples[0].en": "On peut y aller à trois heures, parce qu'il n'y a pas trop de monde à ce moment-là.",
@@ -67,10 +67,6 @@
  "questions[5].optionsTranslation[0]": "à trois heures",
  "questions[5].optionsTranslation[1]": "à trois heures moins le quart",
  "questions[5].optionsTranslation[2]": "à trois heures et quart",
- "help.tips[1].check.options[0]": "Treffen",
- "help.tips[1].check.answer": "Treffen",
- "questions[1].options[2]": "weil es dann nicht so voll ist",
- "help.tips[2].title": "vor dem Museum : devant, au datif",
  "questions[6].explanation": "\"Ich wollte dich fragen, ob du am Samstag Zeit hast.\"",
  "questions[6].questionTranslation": "Quand Jan veut-il aller au musée avec Lisa ?",
  "questions[6].optionsTranslation[0]": "vendredi",
@@ -127,10 +123,14 @@
  "questions[14].optionsTranslation[1]": "Elle doit rappeler ou écrire un message.",
  "questions[14].optionsTranslation[2]": "Elle doit venir au musée.",
  "questions[14].optionsTranslation[3]": "Elle doit appeler demain.",
+ "help.tips[1].check.options[0]": "Treffen",
+ "help.tips[1].check.answer": "Treffen",
+ "questions[1].options[2]": "weil es dann nicht so voll ist",
  "questions[7].options[1]": "im Café",
  "questions[7].options[2]": "in der Schule",
  "questions[7].options[3]": "am Bahnhof",
  "questions[14].options[0]": "Sie soll nur eine E-Mail schreiben.",
  "questions[14].options[2]": "Sie soll zum Museum kommen.",
- "questions[14].options[3]": "Sie soll morgen anrufen."
+ "questions[14].options[3]": "Sie soll morgen anrufen.",
+ "help.tips[2].title": "vor dem Museum : devant, au datif"
 }

@@ -1,5 +1,5 @@
 {
- "help.intro": "Une scène d'environ deux minutes dans une petite boutique : Leon cherche un cadeau pour les quatre-vingts ans de sa grand-mère, la vendeuse lui montre des écharpes, des gants et un livre, et ils se mettent d'accord : lequel, de quelle couleur, et faut-il un paquet cadeau. La scène est inventée. Vous entendez ce que vous venez d'apprendre : les verbes à deux compléments et leur ordre (Ich schenke ihr einen Schal : la personne au datif d'abord, la chose à l'accusatif ensuite ; avec deux pronoms, l'accusatif vient d'abord : Ich zeige ihn Ihnen), et les mots interrogatifs welcher? dieser? (Welchen Schal nehmen Sie? Diesen hier). Écoutez une fois toute la scène, puis une fois pour les choix : quel cadeau, quelle couleur, quel prix.",
+ "help.intro": "Une scène d'environ deux minutes dans une petite boutique : Leon cherche un cadeau pour les quatre-vingts ans de sa grand-mère, la vendeuse lui montre des écharpes, des gants et un livre, et ils choisissent lequel, de quelle couleur et s'il faut l'emballer. La scène est inventée. Vous entendez ce que vous venez d'apprendre : les verbes à deux compléments et leur ordre (Ich schenke ihr einen Schal : la personne au datif d'abord, la chose à l'accusatif ; avec deux pronoms, l'accusatif vient en premier : Ich zeige sie Ihnen), et les mots interrogatifs welcher ? dieser ? (Welchen Schal empfehlen Sie mir? Diesen hier). Écoutez une première fois la scène entière, puis une seconde fois pour les choix : quel cadeau, quelle couleur, quel prix.",
  "help.tips[0].title": "Wem? Was? Deux compléments dans une phrase",
  "help.tips[0].text": "geben, schenken, zeigen, bringen, empfehlen, kaufen prennent une personne (datif) et une chose (accusatif). Ordre avec des noms : la personne d'abord, puis la chose : Ich schenke meiner Oma einen Schal. Ich zeige Ihnen die Handschuhe. Si la chose est un pronom, elle passe devant : Ich zeige sie Ihnen. Ich schenke ihn ihr. Si seule la personne est un pronom, elle reste en premier : Ich schenke ihr einen Schal. Attention : le français dit « je vous les montre », l'allemand Ich zeige sie Ihnen.",
  "help.tips[0].examples[0].en": "J'offre une écharpe à ma grand-mère. Je lui offre une écharpe. Je la lui offre.",
@@ -80,11 +80,6 @@
  "questions[7].optionsTranslation[1]": "vingt euros",
  "questions[7].optionsTranslation[2]": "cinquante-neuf euros",
  "questions[7].optionsTranslation[3]": "quatre-vingts euros",
- "questions[2].options[1]": "den grünen, weil Grün älteren Damen gut steht",
- "questions[2].options[2]": "den roten, weil er billig ist",
- "questions[7].options[1]": "zwanzig Euro",
- "questions[7].options[3]": "achtzig Euro",
- "help.tips[1].title": "welcher? dieser!",
  "questions[8].explanation": "\"Sie wird am Sonntag achtzig.\"",
  "questions[8].questionTranslation": "Quand la grand-mère de Leon fête-t-elle ses quatre-vingts ans ?",
  "questions[8].optionsTranslation[0]": "lundi",
@@ -138,6 +133,10 @@
  "questions[15].optionsTranslation[1]": "Parce que la vendeuse le recommande.",
  "questions[15].optionsTranslation[2]": "Parce que quatre-vingts ans, c'est presque de l'or.",
  "questions[15].optionsTranslation[3]": "Parce que c'est moins cher.",
+ "questions[2].options[1]": "den grünen, weil Grün älteren Damen gut steht",
+ "questions[2].options[2]": "den roten, weil er billig ist",
+ "questions[7].options[1]": "zwanzig Euro",
+ "questions[7].options[3]": "achtzig Euro",
  "questions[11].options[0]": "etwas kürzer",
  "questions[11].options[1]": "etwas wärmer",
  "questions[11].options[3]": "etwas teurer",
@@ -148,5 +147,6 @@
  "questions[14].options[3]": "Der Schal ist zu dünn.",
  "questions[15].options[0]": "Weil seine Oma Rot nicht mag.",
  "questions[15].options[1]": "Weil die Verkäuferin es empfiehlt.",
- "questions[15].options[2]": "Weil achtzig fast Gold ist."
+ "questions[15].options[2]": "Weil achtzig fast Gold ist.",
+ "help.tips[1].title": "welcher? dieser!"
 }
