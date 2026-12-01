@@ -53,6 +53,9 @@
 	const ed = $derived(bookEdition(book, lang.current));
 	const printings = $derived([...bookPrintings(book, lang.current)].reverse());
 	const coverImg = $derived(bookCover(book, lang.current));
+	// The link preview: a wide PNG with the cover on it (tool/og-images.mjs), not
+	// the tall WebP cover, which previews cropped or skip altogether.
+	const shareImg = $derived(coverImg.replace(/^\/img\/book-(.+)-front(-[a-z]{2})?\.webp$/, '/og/book-$1$2.png'));
 	const readHref = $derived(bookReadHref(courseHref, book));
 
 	const places = $derived(chapters.slice(0, 4).map((c) => c.world).join('; '));
@@ -140,7 +143,7 @@
 	title={titleWithSite(t('Deutsch {level}: Free German {cefr} Textbook (PDF)', { level, cefr }))}
 	{description}
 	{path}
-	image={absoluteUrl(coverImg)}
+	image={absoluteUrl(shareImg)}
 	imageAlt={t('The cover of {name}', { name })}
 	{jsonLd}
 />

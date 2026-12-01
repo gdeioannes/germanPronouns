@@ -9,7 +9,8 @@
 // display, sans body. Rendered by resvg with the system's fonts.
 
 import { Resvg } from '@resvg/resvg-js';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import sharp from 'sharp';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { markShapes } from './logo.mjs';
 
@@ -94,6 +95,39 @@ images.push({
 	name: 'words-verbs',
 	svg: card({ kicker: 'Word library', title: 'German verbs', sub: 'Full conjugation tables, every form with audio', accent: NAVY })
 });
+
+// One card per book cover (static/img/book-<level>-front[-<lang>].webp →
+// static/og/book-<level>[-<lang>].png): the cover is tall, a share card is
+// wide, so the cover stands on the card instead of being cropped by the
+// preview. PNG, because many preview fetchers (chat apps, AI answers) skip WebP.
+// The text is German and the level only, so it fits every language edition.
+const bookSubs = Object.fromEntries(
+	[...readFileSync(`${root}src/lib/content/books.ts`, 'utf8').matchAll(/cover: '([a-z0-9-]+)', sub: '([^']+)'/g)].map((m) => [m[1], m[2]])
+);
+for (const file of readdirSync(`${root}static/img`)) {
+	const m = file.match(/^book-([a-c][12]-[12])-front(?:-([a-z]{2}))?\.webp$/);
+	if (!m) continue;
+	const [, stem, lang] = m;
+	const level = stem.toUpperCase().replace('-', '.');
+	const coverPng = await sharp(`${root}static/img/${file}`).resize({ height: 540 }).png().toBuffer();
+	const { width: w } = await sharp(coverPng).metadata();
+	const sub = bookSubs[stem] ?? '';
+	images.push({
+		name: `book-${stem}${lang ? `-${lang}` : ''}`,
+		svg: `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="${PAPER}"/>
+  <rect x="0" y="0" width="18" height="630" fill="${TERRACOTTA}"/>
+  <circle cx="1000" cy="120" r="240" fill="${TERRACOTTA}" opacity="0.10"/>
+  <rect x="${1110 - w + 8}" y="53" width="${w}" height="540" fill="${INK}" opacity="0.18"/>
+  <image x="${1110 - w}" y="45" width="${w}" height="540" xlink:href="data:image/png;base64,${coverPng.toString('base64')}"/>
+  <text x="90" y="150" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3" fill="${TERRACOTTA}">PDF · A4 · ${esc(level)}</text>
+  <text x="90" y="270" font-family="Georgia, 'Source Serif 4', serif" font-size="96" font-weight="700" fill="${NAVY}">Deutsch ${esc(level)}</text>
+  <text x="90" y="350" font-family="Georgia, 'Source Serif 4', serif" font-size="44" font-style="italic" fill="${INK}">${esc(sub)}</text>
+  <text x="90" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="${NAVY}">Language Quiz</text>
+  <text x="90" y="600" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="${MUTED}">languagequiz.org</text>
+</svg>`
+	});
+}
 
 mkdirSync(`${root}static/og`, { recursive: true });
 for (const { name, svg } of images) {
