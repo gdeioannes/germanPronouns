@@ -31,22 +31,6 @@ export const changelog: ChangelogEntry[] = [
     link: { href: "/books", label: "The books" },
   },
   {
-    date: "2026-12-02",
-    title: "B1.1 and B1.2, guided: five days per chapter and 480 new words",
-    highlight: true,
-    items: [
-      "This continues the work on the four A books: B1.1 and B1.2 are rebuilt the same way. Every chapter is five days of about 20 minutes, and the fifth day is new: about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fourth edition, 174 pages each (they had 150).",
-      "From B1 the books explain in German, so everything new is in German too: the instructions, the model texts, the checklists and the day plan. The words keep their English meaning. Nouns show their plural, and nouns that keep the same form (der Drucker, die Drucker) now say so instead of 'no plural'.",
-      "480 new words: each one was checked against every word page from A1.1 to B1.2, so none repeats a word you have met. Together the six books now teach about 2,540 different words on their word pages.",
-      "How it was checked: a teacher read every new line, a learner worked through every page of both books, another worked through all 84 B1 exercises in the app, and then every change was read once more. Together that fixed about 500 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, numbers that were wrong in a listening text (Mara is five minutes late, not ten), a wrong fact (Robert Koch got his microscope for his 28th birthday), right answers the app did not accept, and intros that quoted sentences the text does not say.",
-      "Pictures and documents: about sixty drawings showed a different thing than their word (a hard hat for the knight's Helm, a globe for the Glaskugel, a picture frame for die Mauer). They are redrawn or replaced. The CV in B1.2 is set new, large and dark, and the old law page and the rail form are printed bigger, so you can read what the exercises ask about.",
-      "Listening: every B1 chapter now has its own Hören code. Before, several chapters shared one recording. The eleven new ones fit their chapter's grammar: the phone call about holidays for polite questions, the radio feature on parental leave for the genitive, the MP3 feature for the passive with modal verbs, and so on.",
-      "In the app: the B1 flashcard decks now hold every word of their book (B1.1 has 816 cards, B1.2 856), and a book page sends you only to exercises whose grammar you have already had. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, and every new word and sentence is recorded in the studio voice.",
-      "All the other books are reprinted as well, with one small change: on the big photo pages the page number now sits on a dark label, so you can read it on every photo. That makes A1.1 and A1.2 the sixth edition, A2.1 and A2.2 the fifth, and B2.1 to C2.2 the fourth, in every language. The download addresses stay the same; earlier printings are kept.",
-    ],
-    link: { href: "/books", label: "The books" },
-  },
-  {
     date: "2026-12-01",
     title: "Our Instagram, on the site and in every book",
     items: [
