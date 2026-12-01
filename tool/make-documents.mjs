@@ -154,39 +154,41 @@ function anzeige() {
 
 // ── B1.2 · Abschied: a typed CV, the last lines by hand ─────────────────────
 function lebenslauf() {
-	const W = 2000, H = 2828;
+	// Shorter than A4 and set large and dark: printed at a third of a page, the first version (A4, 46 px, grey) could not be read.
+	const W = 2000, H = 2560;
 	const M = 'Courier New';
+	const D = '#111';
 	let b = '';
-	b += t(220, 300, 'Lebenslauf', 76, { font: M, weight: 700 });
-	b += t(220, 380, 'Dipl.-Ing. Klaus-Peter Hensel, Architekt', 50, { font: M });
-	b += `<line x1="220" y1="420" x2="${W - 220}" y2="420" stroke="#333" stroke-width="3"/>`;
+	b += t(160, 230, 'Lebenslauf', 104, { font: M, weight: 700, fill: D });
+	b += t(160, 330, 'Dipl.-Ing. Klaus-Peter Hensel, Architekt', 62, { font: M, weight: 700, fill: D });
+	b += `<line x1="160" y1="375" x2="${W - 160}" y2="375" stroke="#222" stroke-width="5"/>`;
 	const rows = [
 		['7.11.1930', 'geboren in Berlin'],
 		['Juni 1949', 'Abitur, Oberschule Berlin-Friedenau'],
 		['Okt. 1949', 'TU Berlin: Studium der Architektur'],
 		['1955', 'Diplom-Ingenieur, TU Berlin'],
-		['1955 - 1960', 'Assistent am Lehrstuhl für Städtebau, TU Berlin'],
-		['ab 1960', 'freier Architekt in Berlin: Wohnungsbau, Schulen, Umbauten'],
+		['1955-1960', 'Assistent an der TU Berlin'],
+		['ab 1960', 'freier Architekt in Berlin: Wohnungen, Schulen'],
 		['1963', 'Preis für junge Architekten der Stadt Berlin'],
-		['1968 - 1975', 'Lehrauftrag an der Hochschule der Künste'],
+		['1968-1975', 'Lehrauftrag, Hochschule der Künste'],
 		['Studienreisen', 'Westeuropa, USA, Moskau']
 	];
-	let y = 560;
+	let y = 500;
 	for (const [d, what] of rows) {
-		b += t(220, y, d, 46, { font: M });
-		const p = para(what, { x: 720, y, n: 40, size: 46, lh: 62, font: M });
+		b += t(160, y, d, 60, { font: M, weight: 700, fill: D });
+		const p = para(what, { x: 700, y, n: 32, size: 60, lh: 76, font: M, weight: 700, fill: D });
 		b += p.svg;
-		y = p.y + 50;
+		y = p.y + 40;
 	}
 	// The last lines were added later, by hand.
-	y += 20;
-	b += t(220, y, '1979 - 80', 54, { font: HAND, fill: INK, rotate: -1 });
-	b += t(720, y, 'Gastprofessur in Wien', 54, { font: HAND, fill: INK, rotate: -1 });
-	y += 110;
-	b += t(220, y, 'seit 1980', 54, { font: HAND, fill: INK, rotate: -1 });
-	b += t(720, y, 'eigenes Büro, Berlin-Schöneberg', 54, { font: HAND, fill: INK, rotate: -1 });
-	b += t(220, H - 360, 'Berlin, den 14. März 1980', 46, { font: M });
-	b += t(1180, H - 250, 'K.-P. Hensel', 80, { font: HAND, fill: INK, rotate: -4 });
+	y += 30;
+	b += t(160, y, '1979-80', 72, { font: HAND, fill: INK, rotate: -1 });
+	b += t(700, y, 'Gastprofessur in Wien', 72, { font: HAND, fill: INK, rotate: -1 });
+	y += 120;
+	b += t(160, y, 'seit 1980', 72, { font: HAND, fill: INK, rotate: -1 });
+	b += t(700, y, 'eigenes Büro, Berlin-Schöneberg', 72, { font: HAND, fill: INK, rotate: -1 });
+	b += t(160, H - 170, 'Berlin, den 14. März 1980', 60, { font: M, weight: 700, fill: D });
+	b += t(1250, H - 120, 'K.-P. Hensel', 96, { font: HAND, fill: INK, rotate: -4 });
 	return { w: W, h: H, svg: svgDoc(W, H, b, '#f8f6f0') };
 }
 

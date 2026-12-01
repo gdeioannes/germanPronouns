@@ -3423,4 +3423,6 @@ export const UK: Record<string, string> = {
 		"Фото",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Дві нові сторінки в кінці: наш Instagram, де першими з'являються нові книжки, нові видання та новий вміст, і сторінка для ваших нотаток.",
+	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
+		"Верстка: номер сторінки на великих сторінках із фото тепер стоїть на темній плашці, тож його видно на будь-якому фото; назви у вступах до текстів надруковано курсивом.",
 };

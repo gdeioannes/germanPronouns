@@ -3140,4 +3140,6 @@ export const TR: Record<string, string> = {
 		"Fotoğraf",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Sonda iki yeni sayfa: yeni kitapların, yeni baskıların ve yeni içeriklerin ilk göründüğü Instagram hesabımız ve notların için bir sayfa.",
+	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
+		"Düzen: büyük fotoğraf sayfalarındaki sayfa numarası artık koyu bir etiketin üzerinde, böylece her fotoğrafta okunuyor; okuma metinlerinin girişindeki başlıklar italik basılıyor.",
 };

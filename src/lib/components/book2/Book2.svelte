@@ -501,7 +501,7 @@
 <!-- Which of the chapter's five days a page belongs to (guided books): a
      reader alone needs to know where today ends. -->
 {#snippet day(n: number)}
-	{#if guided}<span class="day">{t('Tag {n} · day {n} of 5', { n })}</span>{/if}
+	{#if guided}<span class="day">{hidesEnglish(book.level) ? `Tag ${n} von 5` : t('Tag {n} · day {n} of 5', { n })}</span>{/if}
 {/snippet}
 
 {#snippet foot(page: number, c: Chapter)}
@@ -657,11 +657,17 @@
 					<li><b>Grammatik.</b> Zwei Seiten, zwei Regeln, jeweils mit Mini-Check.</li>
 					<li><b>Lesen im Alltag.</b> Ein echtes Schild, ein Formular oder ein Plakat.</li>
 					<li><b>Übungen.</b> Schreib ins Buch. Die Lösungen stehen hinten.</li>
+					{#if guided}<li><b>Mehr Wörter und ein eigener Text.</b> Die Wörter, die kein Foto zeigt, ein Blick zurück auf frühere Kapitel und ein kurzer Text nach einem Muster.</li>{/if}
 					<li><b>Hören, sprechen, ich kann.</b> Die QR-Codes und was du jetzt kannst.</li>
 					<li><b>Bildwörterbuch.</b> Alle Wörter mit Bild auf einer Seite.</li>
 				</ol>
 				<p><b>Die Codes.</b> Oben auf jeder Seite mit Übungen steht ein kleiner Code. Scann ihn und wähl Buch oder App. Buch zeigt die Seite im Web: Sie prüft deine Antworten, macht aus den Wörtern Wortkarten und liest dir den Text vor. App zeigt dieselbe Seite als kurze Quizze. Deine Wahl wird gespeichert, wechseln kannst du immer. Die großen Codes am Ende des Kapitels haben eine Adresse darunter. Die kannst du auch in den Browser eintippen.</p>
 				<p><b>Regeln auf Englisch.</b> Alle Erklärungen sind hier auf Deutsch. In der App steht bei jeder Regel ein Knopf „English“. Dort findest du sie auch auf Englisch.</p>
+				{#if guided}
+					<p><b>Fünf Tage pro Kapitel.</b> Auf jeder Seite steht, zu welchem Tag sie gehört. Ein Tag dauert etwa 20 Minuten und bringt höchstens eine neue Regel: Hör dann auf, auch wenn du mehr willst. Zwölf Kapitel, je fünf Tage: In zehn Wochen bist du durch.</p>
+					<p><b>Deine Punkte.</b> Am Ende jedes Kapitels zählst du deine Punkte und weißt sofort: weiter, oder eine Seite wiederholen. Ein ganzes Kapitel wiederholst du nie.</p>
+					<p><b>Plural.</b> „pl. -e“ ist die Endung im Plural (der Tisch, die Tische). „pl. die Häuser“ ist der ganze Plural, wenn sich das Wort selbst ändert.</p>
+				{/if}
 				<p><b>Drei Farben.</b> <b class="art der">der</b> ist blau, <b class="art die">die</b> ist rot, <b class="art das">das</b> ist grün.</p>
 				<p class="name">Dieses Buch gehört <span></span></p>
 			</div>
@@ -723,15 +729,22 @@
 			<p class="eyebrow">{book.level}</p>
 			<h2>{hidesEnglish(book.level) ? 'Inhalt' : t('Contents')}</h2>
 		</header>
-		{#if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * SITTINGS.length, weeks: Math.ceil((book.chapters.length * SITTINGS.length) / 6) })}</p>{/if}
+		{#if guided && hidesEnglish(book.level)}<p class="toc-plan">Jedes Kapitel hat fünf Tage mit je etwa 20 Minuten. Mach nach jedem Tag ein Häkchen: {book.chapters.length * SITTINGS.length} Kästchen. Mit einem Kästchen pro Tag bist du in {Math.ceil((book.chapters.length * SITTINGS.length) / 6)} Wochen durch.</p>
+		{:else if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * SITTINGS.length, weeks: Math.ceil((book.chapters.length * SITTINGS.length) / 6) })}</p>{/if}
 		<ol class="toc" class:guided>
 			{#if guided}
 				<!-- The five days, named once: each line below is then a row of boxes to tick. -->
 				<li class="toc-head" aria-hidden="true">
 					<span></span>
-					<span>{t('Chapter')}</span>
-					<span class="days">{#each SITTINGS as s (s.n)}<span><b>{t('Day {n}', { n: s.n })}</b><small>{t(DAY_EN[s.n])}</small></span>{/each}</span>
-					<span class="pg">{t('Page')}</span>
+					{#if hidesEnglish(book.level)}
+						<span>Kapitel</span>
+						<span class="days">{#each SITTINGS as s (s.n)}<span><b>Tag {s.n}</b><small lang="de">{s.de}</small></span>{/each}</span>
+						<span class="pg">Seite</span>
+					{:else}
+						<span>{t('Chapter')}</span>
+						<span class="days">{#each SITTINGS as s (s.n)}<span><b>{t('Day {n}', { n: s.n })}</b><small>{t(DAY_EN[s.n])}</small></span>{/each}</span>
+						<span class="pg">{t('Page')}</span>
+					{/if}
 				</li>
 			{/if}
 			{#each book.chapters as c, i (c.id)}
@@ -775,8 +788,8 @@
 				</div>
 				{#if guided}
 					<p class="path">
-						<b>{t('Five days, about 20 minutes each')}</b>
-						{#each SITTINGS as s (s.n)}<span><i></i><em>{s.n}</em> <span lang="de">{s.de}</span> <small>· {t(DAY_EN[s.n])}</small></span>{/each}
+						<b>{c.german ? 'Fünf Tage, je etwa 20 Minuten' : t('Five days, about 20 minutes each')}</b>
+						{#each SITTINGS as s (s.n)}<span><i></i><em>{s.n}</em> <span lang="de">{s.de}</span>{#if !c.german} <small>· {t(DAY_EN[s.n])}</small>{/if}</span>{/each}
 					</p>
 				{/if}
 				<p class="strip-title">{c.words.more ?? (c.german ? 'Auch hier' : t('Auch hier · also here'))}</p>
@@ -832,7 +845,7 @@
 				<p class="eyebrow">{c.german ? 'Lesen' : t('Lesen · reading')}{@render day(1)}</p>
 				<h2 lang="de">{c.reading.title}</h2>
 			</header>
-			<p class="intro">{c.reading.intro}</p>
+			<p class="intro">{@html rich(c.reading.intro)}</p>
 			<div class="read-cols">
 				<div class="dialogue" lang="de">
 					{#each c.reading.lines as l, j (j)}
@@ -919,10 +932,10 @@
 			<section class="page {side(p + 8)} more" class:coded={pages[c.id]?.mehr} data-accent={c.accent} data-at="{c.id}/mehr">
 				{@render pageCode(c, 'mehr', 'Prüfen')}
 				<header class="head small">
-					<p class="eyebrow">{t('Mehr Wörter · more words')}{@render day(5)}</p>
+					<p class="eyebrow">{c.german ? 'Mehr Wörter' : t('Mehr Wörter · more words')}{@render day(5)}</p>
 					<h2 lang="de">Wörter in Aktion</h2>
 				</header>
-				<p class="intro">{t('The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.')}</p>
+				<p class="intro">{c.german ? 'Die Wörter, die kein Foto zeigen kann: was Menschen tun, wie Dinge sind, und kleine Wörter, die einen Satz zusammenhalten. Jedes Wort steht in einem Satz. Deck das Englische zu und teste dich.' : t('The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.')}</p>
 				<div class="plain-groups">
 					{#each m.words as g (g.title)}
 						<section>
@@ -930,7 +943,7 @@
 							<ul class="plain">
 								{#each g.items as w (w.de)}
 									<li>
-										<span class="de" lang="de">{w.de}</span>{#if plural(w.pl)}<span class="pl" lang="de"> ({plural(w.pl)})</span>{/if} <span class="en">{w.en}</span>
+										<span class="de" lang="de">{w.de}</span>{#if plural(w.pl)}{' '}<span class="pl" lang="de">({plural(w.pl)})</span>{/if} <span class="en">{w.en}</span>
 										{#if w.eg}<span class="eg" lang="de">{@html rich(w.eg)}</span>{/if}
 									</li>
 								{/each}
@@ -939,25 +952,25 @@
 					{/each}
 				</div>
 				{#if c.words.verbs?.length}
-					<p class="strip-title">{t('Sätze zum Mitnehmen · sentences to take away')}</p>
+					<p class="strip-title">{c.german ? 'Sätze zum Mitnehmen' : t('Sätze zum Mitnehmen · sentences to take away')}</p>
 					<ul class="verbs">
 						{#each c.words.verbs as v (v.de)}<li><b lang="de">{v.de}</b><span class="en">{v.en}</span></li>{/each}
 					</ul>
 				{/if}
 				<div class="flow"><ExerciseBlock ex={m.use} n={1} german={c.german} /></div>
 				{@render challenge(c, 'mehr')}
-				{@render filler(t('Write three sentences of your own with words from this page.'), c.german)}
+				{@render filler(c.german ? 'Schreib drei eigene Sätze mit Wörtern von dieser Seite.' : t('Write three sentences of your own with words from this page.'), c.german)}
 				{@render foot(p + 8, c)}
 			</section>
 
 			<section class="page {side(p + 9)} more" data-accent={c.accent} data-at="{c.id}/mehr-2">
 				<header class="head small">
-					<p class="eyebrow">{t('Wiederholen · look back and write')}{@render day(5)}</p>
+					<p class="eyebrow">{c.german ? 'Wiederholen und schreiben' : t('Wiederholen · look back and write')}{@render day(5)}</p>
 					<h2 lang="de">{c.title}</h2>
 				</header>
 				<div class="flow"><ExerciseBlock ex={m.recall} n={2} german={c.german} /></div>
 				<div class="write-task">
-					<p class="strip-title">{t('Schreiben · write')}</p>
+					<p class="strip-title">{c.german ? 'Schreiben' : t('Schreiben · write')}</p>
 					<p class="intro">{@html rich(m.write.intro)}</p>
 					<blockquote class="model" lang="de">
 						<span class="by">{m.write.model.by}</span>
@@ -966,18 +979,18 @@
 					</blockquote>
 					<ExerciseBlock ex={m.write.task} n={3} german={c.german} />
 					<ul class="checklist">
-						<li class="lead">{t('Read your text aloud, then check:')}</li>
+						<li class="lead">{c.german ? 'Lies deinen Text laut und prüf dann:' : t('Read your text aloud, then check:')}</li>
 						{#each m.write.checklist as line (line)}<li><span class="box"></span><span>{@html rich(line)}</span></li>{/each}
 					</ul>
 				</div>
-				{@render filler(t('Now cover the model and your own text, and write it once more from memory. Then add one sentence.'), c.german)}
+				{@render filler(c.german ? 'Deck jetzt das Muster und deinen Text zu und schreib ihn noch einmal aus dem Kopf. Schreib dann einen Satz dazu.' : t('Now cover the model and your own text, and write it once more from memory. Then add one sentence.'), c.german)}
 				<div class="score">
-					<p class="eyebrow">{t('Kapitel-Check · your score')}</p>
+					<p class="eyebrow">{c.german ? 'Kapitel-Check · deine Punkte' : t('Kapitel-Check · your score')}</p>
 					<p class="score-row">
 						{#each lines as l (l.label)}<span><b lang="de">{l.label}</b><i></i>/ {l.max}</span>{/each}
-						<span class="sum"><b>{t('Total')}</b><i></i>/ {max}</span>
+						<span class="sum"><b>{c.german ? 'Gesamt' : t('Total')}</b><i></i>/ {max}</span>
 					</p>
-					<p class="rule">{t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage, pass: Math.ceil(max * 0.75) })}</p>
+					<p class="rule">{c.german ? `Zähl deine richtigen Antworten mit den Lösungen auf Seite ${keyPage}. ${Math.ceil(max * 0.75)} oder mehr: weiter. Weniger: Wiederhol morgen nur den Teil, in dem du die meisten Punkte verloren hast, auf Papier oder in der App, und mach dann trotzdem weiter. Wiederhol nie ein ganzes Kapitel.` : t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage, pass: Math.ceil(max * 0.75) })}</p>
 				</div>
 				{@render foot(p + 9, c)}
 			</section>
@@ -1525,7 +1538,9 @@
 	.strip { position: absolute; left: 10mm; right: 14mm; bottom: 16mm; padding: 3.5mm 4mm 3mm; background: rgb(251 248 243 / 0.95); border-radius: 2mm; box-shadow: 0 2mm 8mm rgb(0 0 0 / 0.2); }
 	.strip-title { margin: 0 0 1.2mm; padding-top: 1.5mm; border-top: 0.3mm solid var(--accent); font-size: 7.5pt; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
 	.words .foot { left: 10mm; right: 14mm; border-top: 0; color: transparent; }
-	.words .foot .tnum { color: #fff; }
+	/* On the photo the folio and the edition sit on a navy label, like the eyebrow at the top: bare white text vanished on bright photos. */
+	.words .foot .tnum { color: #fff; background: var(--navy); padding: 0.7mm 2.2mm; border-radius: 1mm; }
+	.words .foot .tnum::before, .words .foot .tnum::after { color: rgb(255 255 255 / 0.8); }
 	.plate-cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 6mm; align-items: end; margin-bottom: 2.5mm; }
 	.phrases { list-style: none; margin: 0; padding: 0; font-size: 8.5pt; line-height: 1.3; columns: 1; }
 	.phrases .en { color: var(--muted); font-size: 7.5pt; }

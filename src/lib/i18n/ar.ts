@@ -3421,4 +3421,6 @@ export const AR: Record<string, string> = {
 		"صورة",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"صفحتان جديدتان في النهاية: حسابنا على إنستغرام، حيث تظهر الكتب الجديدة والطبعات الجديدة والمحتوى الجديد أولًا، وصفحة لملاحظاتك.",
+	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
+		"التنسيق: رقم الصفحة في صفحات الصور الكبيرة موضوع الآن على ملصق داكن ليُقرأ بوضوح فوق أي صورة، وعناوين الأعمال في مقدمات نصوص القراءة تُطبع بخط مائل.",
 };

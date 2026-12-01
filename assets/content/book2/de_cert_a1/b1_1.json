@@ -87,6 +87,18 @@
 						"for": "Übung 5 · Mein Lebenslauf",
 						"note": "Arbeiten von zu Hause, Traum oder Problem? Lies und beantworte 6 Fragen."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_arbeit",
+						"for": "Weißt du noch?",
+						"note": "Die Regel dieses Kapitels noch einmal als kurzes Quiz."
+					}
 				]
 			},
 			"words": {
@@ -106,7 +118,7 @@
 								"de": "der Lebenslauf",
 								"pl": "die Lebensläufe",
 								"en": "CV",
-								"image": "lebenslauf"
+								"image": "bk_lebenslauf"
 							},
 							{
 								"de": "die Anzeige",
@@ -189,13 +201,13 @@
 								"de": "die Chefin",
 								"pl": "-nen",
 								"en": "boss",
-								"image": "chefin"
+								"image": "bk_chefin"
 							},
 							{
 								"de": "der Kollege",
 								"pl": "-n",
 								"en": "colleague",
-								"image": "kollege"
+								"image": "bk_kollege"
 							},
 							{
 								"de": "die Kollegin",
@@ -223,7 +235,7 @@
 							},
 							{
 								"de": "der Drucker",
-								"pl": "–",
+								"pl": "die Drucker",
 								"en": "printer",
 								"image": "drucker"
 							},
@@ -255,6 +267,40 @@
 								"en": "to earn"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich melde mich bis Freitag.",
+						"en": "I will get back to you by Friday."
+					},
+					{
+						"de": "Ich bewerbe mich als Verkäufer.",
+						"en": "I am applying as a sales assistant."
+					},
+					{
+						"de": "Darf ich kurz etwas fragen?",
+						"en": "May I ask something quickly?"
+					},
+					{
+						"de": "Das habe ich leider nicht verstanden.",
+						"en": "Unfortunately I did not understand that."
+					},
+					{
+						"de": "Vielen Dank für Ihre Zeit.",
+						"en": "Thank you for your time."
+					},
+					{
+						"de": "Ich freue mich auf Ihre Antwort.",
+						"en": "I look forward to your reply."
+					},
+					{
+						"de": "Wann bekomme ich eine Rückmeldung?",
+						"en": "When will I get an answer?"
+					},
+					{
+						"de": "Ich kann ab dem ersten März anfangen.",
+						"en": "I can start from the first of March."
 					}
 				]
 			},
@@ -525,7 +571,7 @@
 									"Ja. Wie sieht ein normaler Arbeitstag aus?"
 								]
 							],
-							"note": "Hab immer eine Frage bereit. *Nein* am Ende klingt, als ob dir alles egal ist."
+							"note": "Hab immer eine Frage bereit. Auf *Haben Sie noch Fragen?* sag nicht einfach *Nein*: Das klingt, als ob dir alles egal ist."
 						},
 						{
 							"kind": "words",
@@ -646,12 +692,12 @@
 					"items": [
 						{
 							"before": "Ich suche eine neue",
-							"after": ".",
+							"after": "als Verkäuferin.",
 							"answer": "Stelle"
 						},
 						{
 							"before": "Ich schicke meine",
-							"after": "an die Firma.",
+							"after": "an die Firma. (application)",
 							"answer": "Bewerbung"
 						},
 						{
@@ -751,7 +797,7 @@
 							"answer": "Ich arbeite Teilzeit, zwanzig Stunden pro Woche."
 						},
 						{
-							"prompt": "The meeting is at ten o’clock.",
+							"prompt": "The meeting is at ten o’clock. (die Besprechung)",
 							"answer": "Die Besprechung ist um zehn Uhr."
 						}
 					],
@@ -777,7 +823,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Herr Brandt spricht mit Frau Wagner. Hör zu: Was hat sie gemacht, was kann sie, und was fragt sie am Ende?"
+				"intro": "Ein Chef von einer kleinen Firma spricht mit Frau Wagner. Sie verkauft Möbel und möchte ins Büro wechseln. Hör zu: Was hat sie gemacht, was kann sie, und was fragt sie am Ende?"
 			},
 			"speak": {
 				"intro": "Höfliche Bitten im Job, Satz für Satz. Sprich sie nach und probier sie beim nächsten Kollegen aus."
@@ -847,7 +893,7 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 50,
 						"y": 92,
 						"side": "right"
@@ -966,13 +1012,13 @@
 								"answer": "3.000 Euro"
 							},
 							{
-								"before": "Am Ende",
+								"before": "Am Ende fragt Frau Brandt: Wann können Sie",
 								"options": [
-									"bekommt er die Stelle",
-									"geht er nach Hause"
+									"anfangen",
+									"bezahlen"
 								],
-								"after": ".",
-								"answer": "bekommt er die Stelle"
+								"after": "?",
+								"answer": "anfangen"
 							}
 						]
 					},
@@ -1008,7 +1054,7 @@
 				"photo": "b2b11_bewerbung_anzeige",
 				"caption": "Eine Stellenanzeige wie in der DDR",
 				"tall": true,
-				"intro": "Eine Stellenanzeige, wie sie vor fünfzig Jahren in ostdeutschen Zeitungen stand, für Seeleute auf staatlichen Frachtschiffen. Wir haben sie für das Buch nachgebaut, die Reederei ist erfunden. Ihre Liste passt noch heute: Schau, was du schicken sollst.",
+				"intro": "Eine Stellenanzeige, wie sie vor fünfzig Jahren in ostdeutschen Zeitungen stand, für Seeleute auf staatlichen Frachtschiffen. Wir haben sie für das Buch nachgebaut, die Reederei ist erfunden. Ihre Liste passt noch heute: Schau, was du schicken sollst. Wörter: das Einsatzgebiet = wo man arbeitet · die Reederei = die Schiffsfirma · das Frachtschiff = ein Schiff für Waren · in doppelter Ausführung = zweimal, als Kopie.",
 				"fact": "Im Osten waren solche Jobs nicht nur wegen des Geldes beliebt: Ein Seemann hat die Welt gesehen. Nicht jeder hat die Papiere dafür bekommen. Die Bewerbungen hat man sehr genau gelesen.",
 				"tasks": [
 					{
@@ -1084,7 +1130,7 @@
 						"title": "Was kann ich werden?",
 						"instruction": "Ergänze: ein Job aus der Anzeige oder dein Wunsch.",
 						"kind": "gaps",
-						"note": "Deine Wahl: Steward, Decksmann, Motorenhelfer …",
+						"note": "Deine Wahl: Steward, Matrose, Motorenhelfer …",
 						"items": [
 							{
 								"before": "Auf dem Schiff kann ich",
@@ -1094,7 +1140,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben rund um die Bewerbung",
+						"items": [
+							{
+								"de": "verhandeln",
+								"en": "to negotiate",
+								"eg": "Max möchte über sein Gehalt *verhandeln*."
+							},
+							{
+								"de": "einreichen",
+								"en": "to hand in",
+								"eg": "Ich *reiche* die Unterlagen morgen *ein*."
+							},
+							{
+								"de": "sich einarbeiten",
+								"en": "to get into a job",
+								"eg": "Max *arbeitet* sich in die Aufgabe *ein*."
+							},
+							{
+								"de": "befördern",
+								"en": "to promote",
+								"eg": "Nach zwei Jahren wurde Lena zur Chefin *befördert*."
+							},
+							{
+								"de": "beilegen",
+								"en": "to enclose",
+								"eg": "Bitte *legen* Sie ein Foto *bei*."
+							},
+							{
+								"de": "ablehnen",
+								"en": "to turn down",
+								"eg": "Die Firma hat meine Bewerbung *abgelehnt*."
+							},
+							{
+								"de": "nachreichen",
+								"en": "to send in later",
+								"eg": "Das Zeugnis kann ich später *nachreichen*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist die Stelle?",
+						"items": [
+							{
+								"de": "befristet",
+								"en": "limited in time",
+								"eg": "Der Vertrag ist auf zwei Jahre *befristet*."
+							},
+							{
+								"de": "unbefristet",
+								"en": "permanent",
+								"eg": "Lena hat jetzt einen *unbefristeten* Vertrag."
+							},
+							{
+								"de": "flexibel",
+								"en": "flexible",
+								"eg": "Die Arbeitszeit ist *flexibel*."
+							},
+							{
+								"de": "anspruchsvoll",
+								"en": "demanding",
+								"eg": "Die Stelle ist *anspruchsvoll*, aber spannend."
+							},
+							{
+								"de": "abwechslungsreich",
+								"en": "varied",
+								"eg": "Mein Job ist sehr *abwechslungsreich*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Qualifikation",
+								"en": "qualification",
+								"eg": "Für die Stelle brauchst du eine gute *Qualifikation*.",
+								"pl": "die Qualifikationen"
+							},
+							{
+								"de": "die Referenz",
+								"en": "reference",
+								"eg": "Max gibt zwei *Referenzen* an.",
+								"pl": "die Referenzen"
+							},
+							{
+								"de": "das Bewerbungsschreiben",
+								"en": "covering letter",
+								"eg": "Das *Bewerbungsschreiben* hat nur eine Seite.",
+								"pl": "die Bewerbungsschreiben"
+							},
+							{
+								"de": "der Arbeitgeber",
+								"en": "employer",
+								"eg": "Der *Arbeitgeber* zahlt am Monatsende.",
+								"pl": "die Arbeitgeber"
+							},
+							{
+								"de": "der Arbeitnehmer",
+								"en": "employee (in law)",
+								"eg": "Jeder *Arbeitnehmer* hat Anspruch auf Urlaub.",
+								"pl": "die Arbeitnehmer"
+							},
+							{
+								"de": "die Probezeit",
+								"en": "trial period",
+								"eg": "Die *Probezeit* dauert sechs Monate.",
+								"pl": "die Probezeiten"
+							},
+							{
+								"de": "die Kündigungsfrist",
+								"en": "notice period",
+								"eg": "Die *Kündigungsfrist* beträgt drei Monate.",
+								"pl": "die Kündigungsfristen"
+							},
+							{
+								"de": "das Betriebsklima",
+								"en": "working atmosphere",
+								"eg": "Das *Betriebsklima* ist hier sehr gut.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: befristet · Probezeit · Betriebsklima · verhandeln · abgelehnt · Arbeitgeber.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Vertrag endet nach einem Jahr. Er ist",
+							"after": ".",
+							"answer": "befristet"
+						},
+						{
+							"before": "In den ersten sechs Monaten ist Max in der",
+							"after": ".",
+							"answer": "Probezeit"
+						},
+						{
+							"before": "Alle sind nett und helfen sich. Das",
+							"after": "ist super.",
+							"answer": "Betriebsklima"
+						},
+						{
+							"before": "Max will mehr Geld und möchte über das Gehalt",
+							"after": ".",
+							"answer": "verhandeln"
+						},
+						{
+							"before": "Die Firma will Max nicht. Sie hat seine Bewerbung",
+							"after": ".",
+							"answer": "abgelehnt"
+						},
+						{
+							"before": "Max arbeitet bei einer Bank. Die Bank ist sein",
+							"after": ".",
+							"answer": "Arbeitgeber"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus A2.2, Kapitel 1 bis 6, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das Bild hängt an",
+							"options": [
+								"der",
+								"die"
+							],
+							"after": "Wand.",
+							"answer": "der"
+						},
+						{
+							"before": "Ich lege das Buch auf",
+							"options": [
+								"den",
+								"dem"
+							],
+							"after": "Tisch.",
+							"answer": "den"
+						},
+						{
+							"before": "Ich bewerbe mich,",
+							"options": [
+								"weil",
+								"denn"
+							],
+							"after": "die Stelle spannend ist.",
+							"answer": "weil"
+						},
+						{
+							"before": "Ich warte",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "den Bus.",
+							"answer": "auf"
+						},
+						{
+							"before": "Frag ihn,",
+							"options": [
+								"ob",
+								"dass"
+							],
+							"after": "er Zeit hat.",
+							"answer": "ob"
+						},
+						{
+							"before": "Ich arbeite mit einem",
+							"options": [
+								"netten",
+								"nette"
+							],
+							"after": "Kollegen.",
+							"answer": "netten"
+						},
+						{
+							"before": "Max freut",
+							"options": [
+								"sich",
+								"mich"
+							],
+							"after": "auf den Urlaub.",
+							"answer": "sich"
+						},
+						{
+							"before": "Du",
+							"options": [
+								"solltest",
+								"solltet"
+							],
+							"after": "mehr schlafen.",
+							"answer": "solltest"
+						}
+					]
+				},
+				"write": {
+					"title": "Meine Bewerbung in vier Sätzen",
+					"intro": "Du antwortest auf eine Einladung zum Vorstellungsgespräch. Lies zuerst den Brief von Max, dann schreib deinen eigenen.",
+					"model": {
+						"by": "Max schreibt an Frau Brandt",
+						"de": "Sehr geehrte Frau Brandt, vielen Dank für die Einladung zum Vorstellungsgespräch. Die Stelle interessiert mich, weil sie abwechslungsreich ist. Ich habe drei Jahre bei einem Möbelhaus gearbeitet und kenne mich mit Kunden gut aus. Ab dem ersten März kann ich anfangen. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Max"
+					},
+					"task": {
+						"title": "Deine Antwort an die Firma",
+						"instruction": "Schreib vier Sätze: warum die Stelle dich interessiert, wo du gearbeitet hast und wann du anfangen kannst.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Die Stelle interessiert mich, weil sie abwechslungsreich ist. Ich habe zwei Jahre bei einer Bank gearbeitet. Ich kann ab dem ersten April anfangen. Ich freue mich auf Ihre Antwort.",
+						"items": [
+							{
+								"before": "Die Stelle interessiert mich, weil",
+								"after": ""
+							},
+							{
+								"before": "Ich habe zwei Jahre bei",
+								"after": ""
+							},
+							{
+								"before": "Ich kann ab dem",
+								"after": ""
+							},
+							{
+								"before": "Ich freue mich",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Im Gespräch und im Brief gilt *Sie*: *Können Sie* mir bitte mehr sagen?",
+						"Nach *weil* steht das Verb am Ende: …, *weil* sie abwechslungsreich *ist*.",
+						"Das Perfekt: *haben* an Position 2, das Partizip am Ende: Ich *habe* drei Jahre bei einer Bank *gearbeitet*."
+					]
+				}
+			}
 		},
 		{
 			"id": "garten",
@@ -1115,9 +1443,9 @@
 				],
 				"lesen": [
 					{
-						"quiz": "quest_b1_1_lesen_kleingarten",
+						"quiz": "quest_b1_1_adj_unbestimmt",
 						"for": "Der rote Zwerg",
-						"note": "Kleingärten in Deutschland, mit Regeln: Lies und beantworte 8 Fragen."
+						"note": "Endungen nach ein und kein, Satz für Satz."
 					}
 				],
 				"grammatik-1": [
@@ -1155,9 +1483,21 @@
 						"note": "Noch mehr Endungen nach ein, eine, kein."
 					},
 					{
-						"quiz": "quest_b1_1_sprechen_kurzcheck",
+						"quiz": "quest_b1_1_adj_bestimmt",
 						"for": "Übung 6 · Finde den Fehler",
-						"note": "Ein kurzer Sprech-Check mit deinem eigenen KI-Assistenten."
+						"note": "Noch mehr Endungen nach der, die, das: Finde die richtige Form."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_arbeit",
+						"for": "Weißt du noch? · Kapitel 1",
+						"note": "Die Regel aus Kapitel 1 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -1202,13 +1542,13 @@
 								"de": "der Rasen",
 								"pl": "–",
 								"en": "lawn",
-								"image": "rasenmaeher"
+								"image": "bk_rasen"
 							},
 							{
 								"de": "die Laube",
 								"pl": "-n",
 								"en": "garden hut",
-								"image": "pavillon"
+								"image": "bk_laube"
 							},
 							{
 								"de": "die Bank",
@@ -1238,7 +1578,7 @@
 								"de": "der Vogel",
 								"pl": "die Vögel",
 								"en": "bird",
-								"image": "vogelhaus"
+								"image": "bk_vogel"
 							},
 							{
 								"de": "der Zwerg",
@@ -1249,7 +1589,7 @@
 								"de": "der Apfelbaum",
 								"pl": "die Apfelbäume",
 								"en": "apple tree",
-								"image": "apfel"
+								"image": "bk_apfelbaum"
 							}
 						]
 					},
@@ -1264,7 +1604,7 @@
 							},
 							{
 								"de": "der Rasenmäher",
-								"pl": "–",
+								"pl": "die Rasenmäher",
 								"en": "lawn mower",
 								"image": "rasenmaeher"
 							},
@@ -1335,6 +1675,40 @@
 								"en": "strict"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Darf ich den Rasen mähen?",
+						"en": "May I mow the lawn?"
+					},
+					{
+						"de": "Die Hecke ist zu hoch.",
+						"en": "The hedge is too high."
+					},
+					{
+						"de": "Wann ist die Versammlung im Verein?",
+						"en": "When is the meeting of the club?"
+					},
+					{
+						"de": "Hast du Tomaten für mich?",
+						"en": "Do you have tomatoes for me?"
+					},
+					{
+						"de": "Ich gieße immer am Abend.",
+						"en": "I always water in the evening."
+					},
+					{
+						"de": "Möchtest du einen Apfel aus meinem Garten?",
+						"en": "Would you like an apple from my garden?"
+					},
+					{
+						"de": "Pass auf, das ist ein Beet!",
+						"en": "Careful, that is a flower bed!"
+					},
+					{
+						"de": "Das Wetter ist ideal für den Garten.",
+						"en": "The weather is ideal for the garden."
 					}
 				]
 			},
@@ -1645,7 +2019,7 @@
 						},
 						{
 							"kind": "table",
-							"title": "Alles andere: wie nach der",
+							"title": "Nach ein, kein, mein, dein …: sonst -e oder -en wie nach der",
 							"genders": true,
 							"head": [
 								{
@@ -1967,10 +2341,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Meinungen, Satz für Satz: Hör jeden Satz, sprich ihn nach und sag dann, was du über Gartenzwerge denkst."
+				"intro": "Zwölf Sätze, mit denen man seine Meinung sagt (es geht um Homeoffice). Hör jeden Satz, sprich ihn nach und sag ihn dann noch einmal über Gartenzwerge."
 			},
 			"speak": {
-				"intro": "Was würdest du mit einem Garten machen? Beschreib dem Tutor deine Straße oder deine Wohnung und achte auf die Endungen."
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was würdest du mit einem Garten machen? Beschreib deinen Traumgarten und achte auf die Endungen."
 			},
 			"canDo": [
 				"die richtige Endung nach der, die, das schreiben",
@@ -2010,7 +2384,7 @@
 						"de": "die Laube",
 						"pl": "-n",
 						"en": "garden hut",
-						"image": "pavillon",
+						"image": "bk_laube",
 						"x": 48,
 						"y": 50,
 						"side": "right"
@@ -2046,7 +2420,7 @@
 						"de": "die Erde",
 						"pl": "–",
 						"en": "soil",
-						"image": "boden",
+						"image": "bk_erde",
 						"x": 22,
 						"y": 92,
 						"side": "right"
@@ -2252,7 +2626,7 @@
 					},
 					{
 						"title": "Die Endungen von damals",
-						"instruction": "Diese Wörter stehen auf der Seite. Ergänze die Endungen.",
+						"instruction": "Diese Wörter stehen so oder ähnlich auf der Seite. Ergänze die Endungen.",
 						"kind": "gaps",
 						"items": [
 							{
@@ -2261,8 +2635,8 @@
 								"answer": "-en"
 							},
 							{
-								"before": "in ruhig",
-								"after": "Stunde",
+								"before": "ein ruhig",
+								"after": "Abend",
 								"answer": "-er"
 							},
 							{
@@ -2279,7 +2653,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben im Beet",
+						"items": [
+							{
+								"de": "jäten",
+								"en": "to weed",
+								"eg": "Am Samstag *jäte* ich das Unkraut im Beet."
+							},
+							{
+								"de": "säen",
+								"en": "to sow",
+								"eg": "Im Frühling *säen* wir Salat."
+							},
+							{
+								"de": "ernten",
+								"en": "to harvest",
+								"eg": "Im Herbst *ernten* wir viele Äpfel."
+							},
+							{
+								"de": "umgraben",
+								"en": "to dig over",
+								"eg": "Lena *gräbt* das Beet im März *um*."
+							},
+							{
+								"de": "düngen",
+								"en": "to fertilise",
+								"eg": "Man soll die Tomaten nicht zu stark *düngen*."
+							},
+							{
+								"de": "wachsen",
+								"en": "to grow",
+								"eg": "Tomaten *wachsen* in der Sonne am besten."
+							},
+							{
+								"de": "verwelken",
+								"en": "to wilt",
+								"eg": "Ohne Wasser *verwelken* die Blumen schnell."
+							}
+						]
+					},
+					{
+						"title": "Wie ist der Garten?",
+						"items": [
+							{
+								"de": "schattig",
+								"en": "shady",
+								"eg": "Unter dem Baum ist es *schattig*."
+							},
+							{
+								"de": "ungepflegt",
+								"en": "neglected",
+								"eg": "Der Garten sieht *ungepflegt* aus."
+							},
+							{
+								"de": "giftig",
+								"en": "poisonous",
+								"eg": "Manche Pilze sind *giftig*."
+							},
+							{
+								"de": "fruchtbar",
+								"en": "fertile",
+								"eg": "Der Boden hier ist sehr *fruchtbar*."
+							},
+							{
+								"de": "pflegeleicht",
+								"en": "easy to look after",
+								"eg": "Kräuter sind *pflegeleicht*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Dünger",
+								"en": "fertiliser",
+								"eg": "Für die Tomaten brauchen wir *Dünger*.",
+								"pl": "die Dünger"
+							},
+							{
+								"de": "die Ernte",
+								"en": "harvest",
+								"eg": "Die *Ernte* war dieses Jahr sehr gut.",
+								"pl": "die Ernten"
+							},
+							{
+								"de": "der Spaten",
+								"en": "spade",
+								"eg": "Max gräbt mit dem *Spaten* ein Loch.",
+								"pl": "die Spaten"
+							},
+							{
+								"de": "der Kompost",
+								"en": "compost",
+								"eg": "Obstreste kommen auf den *Kompost*.",
+								"pl": "–"
+							},
+							{
+								"de": "der Schädling",
+								"en": "pest",
+								"eg": "Die Blattlaus ist ein großer *Schädling*.",
+								"pl": "die Schädlinge"
+							},
+							{
+								"de": "die Schnecke",
+								"en": "snail",
+								"eg": "Eine *Schnecke* frisst den Salat.",
+								"pl": "die Schnecken"
+							},
+							{
+								"de": "das Gewächshaus",
+								"en": "greenhouse",
+								"eg": "Im *Gewächshaus* wachsen die Gurken.",
+								"pl": "die Gewächshäuser"
+							},
+							{
+								"de": "das Unkraut",
+								"en": "weeds",
+								"eg": "Das *Unkraut* wächst schneller als der Salat.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Ernte · schattig · Spaten · Kompost · giftig · Schnecke.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Wir haben zwanzig Kilo Äpfel gepflückt. Das war eine gute",
+							"after": ".",
+							"answer": "Ernte"
+						},
+						{
+							"before": "Hinter dem Haus ist nie Sonne. Der Garten ist",
+							"after": ".",
+							"answer": "schattig"
+						},
+						{
+							"before": "Max gräbt den Boden mit dem",
+							"after": "um.",
+							"answer": "Spaten"
+						},
+						{
+							"before": "Gemüsereste werfen wir auf den",
+							"after": ".",
+							"answer": "Kompost"
+						},
+						{
+							"before": "Diese Beeren darfst du nicht essen! Sie sind",
+							"after": ".",
+							"answer": "giftig"
+						},
+						{
+							"before": "Auf dem Salat sitzt eine kleine",
+							"after": ".",
+							"answer": "Schnecke"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 und aus A2.2, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich warte",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "dich.",
+							"answer": "auf"
+						},
+						{
+							"before": "Er stellt die Lampe neben",
+							"options": [
+								"das",
+								"dem"
+							],
+							"after": "Sofa.",
+							"answer": "das"
+						},
+						{
+							"before": "Ich bewerbe mich,",
+							"options": [
+								"weil",
+								"denn"
+							],
+							"after": "die Stelle spannend ist.",
+							"answer": "weil"
+						},
+						{
+							"before": "Ich glaube,",
+							"options": [
+								"dass",
+								"ob"
+							],
+							"after": "er recht hat.",
+							"answer": "dass"
+						},
+						{
+							"before": "Der Mann,",
+							"options": [
+								"der",
+								"den"
+							],
+							"after": "dort steht, ist mein Chef.",
+							"answer": "der"
+						},
+						{
+							"before": "Ich sehe den",
+							"options": [
+								"netten",
+								"nette"
+							],
+							"after": "Mann.",
+							"answer": "netten"
+						},
+						{
+							"before": "Ich habe Kopfschmerzen",
+							"options": [
+								"seit",
+								"vor"
+							],
+							"after": "gestern.",
+							"answer": "seit"
+						},
+						{
+							"before": "Max freut",
+							"options": [
+								"sich",
+								"mich"
+							],
+							"after": "auf den Urlaub.",
+							"answer": "sich"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein kleiner Garten",
+					"intro": "Du schreibst dem Vorstand vom Gartenverein. Lies zuerst Lenas Nachricht, dann schreib deine eigene.",
+					"model": {
+						"by": "Lena schreibt an Herrn Kunze",
+						"de": "Lieber Herr Kunze, unser kleiner Garten ist fast fertig. Ich habe den alten Zaun repariert, und die roten Rosen wachsen schon. Im Gewächshaus steht ein neues Regal. Am Samstag möchte ich einen großen Baum pflanzen. Haben Sie noch einen guten Spaten für mich? Viele Grüße, Lena"
+					},
+					"task": {
+						"title": "Dein Garten, in vier Sätzen",
+						"instruction": "Schreib vier Sätze: was du im Garten hast und was du noch brauchst.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich habe einen kleinen Garten. Im Beet wachsen die roten Tomaten. Ich suche ein neues Gewächshaus. Ich möchte mit dem alten Spaten das Beet umgraben.",
+						"items": [
+							{
+								"before": "Ich habe einen",
+								"after": ""
+							},
+							{
+								"before": "Im Beet wachsen die",
+								"after": ""
+							},
+							{
+								"before": "Ich suche ein",
+								"after": ""
+							},
+							{
+								"before": "Ich möchte mit dem",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Nach *der, die, das* meist -en: Ich sehe *den* alt*en* Zaun. Nur fünfmal -e: *der* alt*e* Zaun.",
+						"Nach *ein* zeigt das Adjektiv das Geschlecht: *ein* groß*er* Baum, *ein* neu*es* Regal.",
+						"Im Plural nach *die* oder *meine*: immer -en: *die* rot*en* Rosen."
+					]
+				}
+			}
 		},
 		{
 			"id": "baeckerei",
@@ -2288,7 +2944,7 @@
 			"subtitle": "Kein Artikel, und -er und -st vor dem Nomen",
 			"accent": "mustard",
 			"quiz": "quest_b1_1_adj_nullartikel",
-			"listenQuiz": "quest_b1_1_sprechen_bitten",
+			"listenQuiz": "quest_b1_1_lesen_viertage",
 			"speakQuiz": "quest_b1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -2321,9 +2977,9 @@
 				],
 				"alltag": [
 					{
-						"quiz": "quest_b1_1_sprechen_bitten",
+						"quiz": "quest_b1_1_adj_nullartikel",
 						"for": "Schreib die Anzeige",
-						"note": "Höfliche Bitten an der Theke laut: Hör und sprich nach."
+						"note": "Endungen ohne Artikel, wie in einer Anzeige: Satz für Satz, sofort korrigiert."
 					}
 				],
 				"uebungen-1": [
@@ -2340,9 +2996,21 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_b1_1_bigtext_wohnung",
+						"quiz": "quest_b1_1_adj_komparativ",
 						"for": "Übung 5 · Vergleiche die Wohnungen",
-						"note": "Eine neue Wohnung, ein Text mit 12 Lücken."
+						"note": "Größer, schöner, am billigsten: Vergleichen in Sätzen."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_adj_bestimmt",
+						"for": "Weißt du noch? · Kapitel 2",
+						"note": "Die Regel aus Kapitel 2 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -2361,9 +3029,9 @@
 							},
 							{
 								"de": "der Bäcker",
-								"pl": "–",
+								"pl": "die Bäcker",
 								"en": "baker",
-								"image": "baecker"
+								"image": "bk_baecker"
 							},
 							{
 								"de": "das Brot",
@@ -2373,7 +3041,7 @@
 							},
 							{
 								"de": "das Brötchen",
-								"pl": "–",
+								"pl": "die Brötchen",
 								"en": "bread roll",
 								"image": "broetchen"
 							},
@@ -2385,7 +3053,7 @@
 							},
 							{
 								"de": "der Kuchen",
-								"pl": "–",
+								"pl": "die Kuchen",
 								"en": "cake",
 								"image": "kuchen"
 							},
@@ -2500,9 +3168,43 @@
 								"de": "das Roggenbrot",
 								"pl": "-e",
 								"en": "rye bread",
-								"image": "brot"
+								"image": "bk_roggenbrot"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Zwei Brötchen, bitte.",
+						"en": "Two bread rolls, please."
+					},
+					{
+						"de": "Ist das Brot noch frisch?",
+						"en": "Is the bread still fresh?"
+					},
+					{
+						"de": "Haben Sie ein Brot ohne Körner?",
+						"en": "Do you have a loaf without seeds?"
+					},
+					{
+						"de": "Darf es sonst noch etwas sein?",
+						"en": "Anything else?"
+					},
+					{
+						"de": "Das ist alles, danke.",
+						"en": "That is all, thank you."
+					},
+					{
+						"de": "Bitte in Scheiben schneiden.",
+						"en": "Please cut it in slices."
+					},
+					{
+						"de": "Ich nehme das da.",
+						"en": "I will take that one."
+					},
+					{
+						"de": "Kann ich mit Karte zahlen?",
+						"en": "Can I pay by card?"
 					}
 				]
 			},
@@ -2535,6 +3237,26 @@
 									],
 									"result": "starker Kaffee",
 									"en": "der Kaffee"
+								},
+								{
+									"parts": [
+										{
+											"text": "d",
+											"role": "cut"
+										},
+										{
+											"text": "en"
+										},
+										{
+											"text": "→ stark"
+										},
+										{
+											"text": "en",
+											"role": "suffix"
+										}
+									],
+									"result": "starken Kaffee",
+									"en": "den Kaffee (wen?)"
 								},
 								{
 									"parts": [
@@ -2595,6 +3317,26 @@
 									],
 									"result": "bei schönem Wetter",
 									"en": "dem Wetter"
+								},
+								{
+									"parts": [
+										{
+											"text": "d",
+											"role": "cut"
+										},
+										{
+											"text": "er"
+										},
+										{
+											"text": "→ kalt"
+										},
+										{
+											"text": "er",
+											"role": "suffix"
+										}
+									],
+									"result": "mit kalter Milch",
+									"en": "mit der Milch"
 								}
 							]
 						},
@@ -2673,6 +3415,18 @@
 								{
 									"de": "kennengelernt",
 									"en": "got to know"
+								},
+								{
+									"de": "heiß",
+									"en": "hot"
+								},
+								{
+									"de": "jeden Tag",
+									"en": "every day"
+								},
+								{
+									"de": "ab",
+									"en": "from (time)"
 								}
 							],
 							"cols": 3
@@ -3075,7 +3829,7 @@
 						},
 						{
 							"before": "Berlin ist die",
-							"after": "Stadt Deutschlands. (groß + t)",
+							"after": "Stadt Deutschlands. (groß → größt)",
 							"answer": "größte"
 						},
 						{
@@ -3156,10 +3910,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Höfliche Bitten, Satz für Satz: Könnten Sie mir …, Ich hätte gern … Sprich sie nach, bis du sie an jeder Theke kannst."
+				"intro": "Der Text über das deutsche Experiment mit der Vier-Tage-Woche, vorgelesen. Hör zu und achte auf die Adjektive vor den Nomen: Welche Endung hörst du, wenn kein Artikel davorsteht?"
 			},
 			"speak": {
-				"intro": "Sag dem Tutor, was du bei dir ändern möchtest: eine größere Wohnung, eine bessere Straße, einen leiseren Nachbarn."
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Fang mit deiner Wohnung an: Was möchtest du ändern? Eine größere Wohnung, eine bessere Straße, einen leiseren Nachbarn?"
 			},
 			"canDo": [
 				"ohne Artikel die richtige Endung schreiben",
@@ -3181,14 +3935,14 @@
 						"de": "die Mauer",
 						"pl": "-n",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_mauer",
 						"x": 72,
 						"y": 7,
 						"side": "left"
 					},
 					{
 						"de": "der Kuchen",
-						"pl": "–",
+						"pl": "die Kuchen",
 						"en": "cake",
 						"image": "kuchen",
 						"x": 28,
@@ -3199,14 +3953,14 @@
 						"de": "das Schild",
 						"pl": "-er",
 						"en": "sign",
-						"image": "schild",
+						"image": "bk_schild",
 						"x": 70,
 						"y": 25,
 						"side": "left"
 					},
 					{
 						"de": "das Brötchen",
-						"pl": "–",
+						"pl": "die Brötchen",
 						"en": "bread roll",
 						"image": "broetchen",
 						"x": 24,
@@ -3468,7 +4222,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für Brot und Teig",
+						"items": [
+							{
+								"de": "kneten",
+								"en": "to knead",
+								"eg": "Der Bäcker *knetet* den Teig mit den Händen."
+							},
+							{
+								"de": "aufgehen",
+								"en": "to rise",
+								"eg": "Der Kuchen ist im Ofen schön *aufgegangen*."
+							},
+							{
+								"de": "belegen",
+								"en": "to top, to put on",
+								"eg": "Ich *belege* das Brot mit Käse."
+							},
+							{
+								"de": "abwiegen",
+								"en": "to weigh out",
+								"eg": "Er *wiegt* das Mehl genau *ab*."
+							},
+							{
+								"de": "aufbacken",
+								"en": "to crisp up in the oven",
+								"eg": "Zu Hause *backe* ich die Brötchen *auf*."
+							},
+							{
+								"de": "bestreichen",
+								"en": "to spread on",
+								"eg": "Maya *bestreicht* das Brot mit Butter."
+							},
+							{
+								"de": "einfrieren",
+								"en": "to freeze",
+								"eg": "Du kannst das Brot *einfrieren*."
+							}
+						]
+					},
+					{
+						"title": "Wie schmeckt das Brot?",
+						"items": [
+							{
+								"de": "knusprig",
+								"en": "crispy",
+								"eg": "Frische Brötchen sind außen *knusprig*."
+							},
+							{
+								"de": "herzhaft",
+								"en": "hearty, savoury",
+								"eg": "Ich mag *herzhaftes* Brot mit Käse."
+							},
+							{
+								"de": "saftig",
+								"en": "juicy, moist",
+								"eg": "Der Kuchen ist schön *saftig*."
+							},
+							{
+								"de": "altbacken",
+								"en": "stale",
+								"eg": "Das Brot von gestern ist schon *altbacken*."
+							},
+							{
+								"de": "luftig",
+								"en": "light, airy",
+								"eg": "Das Brötchen ist innen weich und *luftig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Teig",
+								"en": "dough",
+								"eg": "Der *Teig* muss eine Stunde ruhen.",
+								"pl": "die Teige"
+							},
+							{
+								"de": "die Kruste",
+								"en": "crust",
+								"eg": "Die *Kruste* vom Brot ist dunkel.",
+								"pl": "die Krusten"
+							},
+							{
+								"de": "der Sauerteig",
+								"en": "sourdough",
+								"eg": "Roggenbrot braucht *Sauerteig*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Semmel",
+								"en": "bread roll (Bavaria)",
+								"eg": "In Bayern sagt man *Semmel* zum Brötchen.",
+								"pl": "die Semmeln"
+							},
+							{
+								"de": "das Gebäck",
+								"en": "pastries",
+								"eg": "Zum Kaffee gibt es süßes *Gebäck*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Backstube",
+								"en": "bakehouse",
+								"eg": "In der *Backstube* ist es früh am Morgen warm.",
+								"pl": "die Backstuben"
+							},
+							{
+								"de": "das Vollkornbrot",
+								"en": "wholemeal bread",
+								"eg": "Ich esse am liebsten *Vollkornbrot*.",
+								"pl": "die Vollkornbrote"
+							},
+							{
+								"de": "der Laib",
+								"en": "loaf",
+								"eg": "Der Bäcker schneidet den *Laib* in Scheiben.",
+								"pl": "die Laibe"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: aufgegangen · altbacken · Sauerteig · knusprig · Backstube · abwiegen.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Der Teig ruht, und nach einer Stunde ist er",
+							"after": ".",
+							"answer": "aufgegangen"
+						},
+						{
+							"before": "Das Brot von gestern ist hart und trocken. Es ist",
+							"after": ".",
+							"answer": "altbacken"
+						},
+						{
+							"before": "Das Brot schmeckt leicht sauer. Der Bäcker hat dafür",
+							"after": "benutzt.",
+							"answer": "Sauerteig"
+						},
+						{
+							"before": "Die Brötchen sind außen hart und",
+							"after": ".",
+							"answer": "knusprig"
+						},
+						{
+							"before": "Der Bäcker arbeitet nachts in der",
+							"after": ".",
+							"answer": "Backstube"
+						},
+						{
+							"before": "Für das Rezept müssen wir 500 Gramm Mehl",
+							"after": ".",
+							"answer": "abwiegen"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 und 2 und aus A2, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das ist der",
+							"options": [
+								"große",
+								"großen"
+							],
+							"after": "Mann.",
+							"answer": "große"
+						},
+						{
+							"before": "Ich sehe den",
+							"options": [
+								"kleinen",
+								"kleine"
+							],
+							"after": "Hund.",
+							"answer": "kleinen"
+						},
+						{
+							"before": "Das ist ein",
+							"options": [
+								"neues",
+								"neue"
+							],
+							"after": "Haus.",
+							"answer": "neues"
+						},
+						{
+							"before": "Diese Wohnung ist klein, aber meine ist größer",
+							"options": [
+								"als",
+								"wie"
+							],
+							"after": "sie.",
+							"answer": "als"
+						},
+						{
+							"before": "Wie geht es",
+							"options": [
+								"Ihnen",
+								"dir"
+							],
+							"after": "heute, Frau Brandt?",
+							"answer": "Ihnen"
+						},
+						{
+							"before": "Ich möchte mit",
+							"options": [
+								"der",
+								"die"
+							],
+							"after": "Chefin sprechen.",
+							"answer": "der"
+						},
+						{
+							"before": "Wir bleiben zu Hause,",
+							"options": [
+								"weil",
+								"deshalb"
+							],
+							"after": "es regnet.",
+							"answer": "weil"
+						},
+						{
+							"before": "Am Wochenende",
+							"options": [
+								"habe",
+								"bin"
+							],
+							"after": "ich Brötchen gekauft.",
+							"answer": "habe"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Frühstück für zwei",
+					"intro": "Du schreibst einer Freundin von der neuen Bäckerei. Lies zuerst Mayas Nachricht, dann schreib deine eigene.",
+					"model": {
+						"by": "Maya schreibt an Lena",
+						"de": "Liebe Lena, heute war ich in der neuen Bäckerei am Markt. Dort gibt es frisches Brot und warme Brezeln. Ich habe das beste Vollkornbrot der Stadt gekauft, und es hat eine knusprige Kruste. Die größeren Brötchen waren schon aus. Kommst du morgen zum Frühstück? Ich bringe frischen Käse mit. Liebe Grüße, Maya"
+					},
+					"task": {
+						"title": "Dein Frühstückstisch",
+						"instruction": "Schreib vier Sätze: was du in der Bäckerei kaufst und was du gern isst.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "In der Bäckerei kaufe ich frisches Brot. Ich esse gern warme Brötchen mit Butter. Das beste Gebäck kommt aus der Backstube am Markt. Am Sonntag gibt es frischen Kuchen.",
+						"items": [
+							{
+								"before": "In der Bäckerei kaufe ich",
+								"after": ""
+							},
+							{
+								"before": "Ich esse gern",
+								"after": ""
+							},
+							{
+								"before": "Das beste",
+								"after": ""
+							},
+							{
+								"before": "Am Sonntag gibt es",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Ohne Artikel trägt das Adjektiv das Signal: *frisches* Brot, *frische* Milch, *starker* Kaffee.",
+						"Vor dem Nomen kommen zwei Endungen: *größer* + e: die *größere* Wohnung; *best* + e: die *beste* Bäckerei.",
+						"Im Dativ Plural: -en am Adjektiv, -n am Nomen: mit *netten* Leute*n*."
+					]
+				}
+			}
 		},
 		{
 			"id": "silvester",
@@ -3477,7 +4513,7 @@
 			"subtitle": "Adjektive werden Nomen, und kleine Sätze mit es",
 			"accent": "blue",
 			"quiz": "quest_b1_1_adjektive_als_nomen",
-			"listenQuiz": "quest_b1_1_hoeren_umfrage",
+			"listenQuiz": "quest_b1_1_lesen_ausbildung",
 			"speakQuiz": "quest_b1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -3489,9 +4525,9 @@
 				],
 				"lesen": [
 					{
-						"quiz": "quest_b1_1_hoeren_umfrage",
+						"quiz": "quest_b1_1_adjektive_als_nomen",
 						"for": "Etwas Neues",
-						"note": "Eine Radio-Umfrage zur Freizeit: Hör zu und beantworte 6 Fragen."
+						"note": "Etwas Neues, die Deutschen: Adjektive als Nomen, Satz für Satz."
 					}
 				],
 				"grammatik-1": [
@@ -3532,6 +4568,18 @@
 						"quiz": "quest_b1_1_sprechen_meinung",
 						"for": "Übung 5 · Was sagst du?",
 						"note": "Deine Meinung laut sagen: Hör jeden Satz und sprich ihn nach."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_adj_nullartikel",
+						"for": "Weißt du noch? · Kapitel 3",
+						"note": "Die Regel aus Kapitel 3 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -3576,7 +4624,7 @@
 							},
 							{
 								"de": "der Berliner",
-								"pl": "–",
+								"pl": "die Berliner",
 								"en": "doughnut"
 							},
 							{
@@ -3597,7 +4645,7 @@
 							},
 							{
 								"de": "der Fernseher",
-								"pl": "–",
+								"pl": "die Fernseher",
 								"en": "TV set",
 								"image": "fernseher"
 							},
@@ -3615,7 +4663,7 @@
 							},
 							{
 								"de": "die Feuerwehr",
-								"pl": "–",
+								"pl": "die Feuerwehren",
 								"en": "fire brigade",
 								"image": "feuerwehrzufahrt"
 							}
@@ -3627,14 +4675,12 @@
 							{
 								"de": "der Deutsche",
 								"pl": "-n",
-								"en": "German man",
-								"image": "deutschland"
+								"en": "German man"
 							},
 							{
 								"de": "die Deutsche",
 								"pl": "-n",
-								"en": "German woman",
-								"image": "deutschland"
+								"en": "German woman"
 							},
 							{
 								"de": "der Bekannte",
@@ -3699,6 +4745,40 @@
 								"en": "to clink glasses"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Frohes neues Jahr!",
+						"en": "Happy New Year!"
+					},
+					{
+						"de": "Prost!",
+						"en": "Cheers!"
+					},
+					{
+						"de": "Guten Rutsch!",
+						"en": "Have a good start into the new year!"
+					},
+					{
+						"de": "Noch zehn Minuten bis Mitternacht!",
+						"en": "Ten minutes to midnight!"
+					},
+					{
+						"de": "Wo feiern wir dieses Jahr?",
+						"en": "Where are we celebrating this year?"
+					},
+					{
+						"de": "Hast du einen guten Vorsatz?",
+						"en": "Do you have a good resolution?"
+					},
+					{
+						"de": "Alles Gute fürs neue Jahr!",
+						"en": "All the best for the new year!"
+					},
+					{
+						"de": "Es ist so laut hier!",
+						"en": "It is so loud here!"
 					}
 				]
 			},
@@ -3826,7 +4906,7 @@
 							"kind": "box",
 							"tone": "tip",
 							"title": "alles Gute!",
-							"text": "Neutrale Formen sind Ideen: *das Gute, das Wichtigste, alles Gute* (all the best). Nach etwas, nichts, viel: -es, also *nichts Besonderes*."
+							"text": "Neutrale Formen sind Ideen: *das Gute, das Wichtigste, alles Gute* (all the best). Nach etwas, nichts, viel: -es, also *nichts Besonderes*. Nach alles: -e, also *alles Gute, alles Neue*."
 						},
 						{
 							"kind": "words",
@@ -3998,6 +5078,21 @@
 										}
 									],
 									"en": "I feel sick."
+								},
+								{
+									"cells": [
+										{
+											"de": "Mir"
+										},
+										{
+											"de": "geht",
+											"hot": true
+										},
+										{
+											"de": "es gut."
+										}
+									],
+									"en": "I’m fine."
 								},
 								{
 									"cells": [
@@ -4275,7 +5370,7 @@
 						},
 						{
 							"before": "Mach bitte das Fenster zu,",
-							"after": "ist kalt!",
+							"after": "ist kalt! (I’m cold)",
 							"answer": "mir"
 						},
 						{
@@ -4291,11 +5386,11 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "You are cold.",
+							"prompt": "I am cold.",
 							"answer": "Mir ist kalt."
 						},
 						{
-							"prompt": "You are sorry.",
+							"prompt": "I am sorry.",
 							"answer": "Es tut mir leid."
 						},
 						{
@@ -4337,10 +5432,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Eine Radio-Umfrage über Freizeit: Leute auf der Straße sagen, was sie machen. Achte auf es gibt, es lohnt sich und ihre Meinungen."
+				"intro": "Der Text über die duale Ausbildung, vorgelesen: ein paar Tage im Betrieb, ein paar in der Berufsschule. Hör zu und achte auf die Auszubildenden: ein Nomen mit Adjektiv-Endung, wie die Deutschen."
 			},
 			"speak": {
-				"intro": "Sag dem Tutor deine Vorsätze fürs neue Jahr. Was würdest du ändern? Welche lohnen sich?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch von deinen Vorsätzen fürs neue Jahr: Was würdest du ändern, und was lohnt sich?"
 			},
 			"canDo": [
 				"der Deutsche, die Deutschen richtig benutzen",
@@ -4532,7 +5627,7 @@
 								"answer": "ein kleines Schwein"
 							},
 							{
-								"before": "Ein Berliner ist",
+								"before": "Einer von tausend Berlinern ist",
 								"options": [
 									"mit Senf",
 									"mit Sekt"
@@ -4641,7 +5736,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben zum Jahreswechsel",
+						"items": [
+							{
+								"de": "sich vornehmen",
+								"en": "to resolve",
+								"eg": "Ich *nehme* mir *vor*: weniger Zucker."
+							},
+							{
+								"de": "abbrennen",
+								"en": "to set off",
+								"eg": "Max *brennt* ein kleines Feuerwerk *ab*."
+							},
+							{
+								"de": "verschlafen",
+								"en": "to oversleep",
+								"eg": "Max hat den ganzen Morgen *verschlafen*."
+							},
+							{
+								"de": "zurückblicken",
+								"en": "to look back",
+								"eg": "Zu Silvester *blickt* man aufs Jahr *zurück*."
+							},
+							{
+								"de": "durchfeiern",
+								"en": "to party all night",
+								"eg": "Die jungen Leute *feiern* die ganze Nacht *durch*."
+							},
+							{
+								"de": "zuprosten",
+								"en": "to raise a glass",
+								"eg": "Um Mitternacht *prosten* sich alle *zu*."
+							},
+							{
+								"de": "knallen",
+								"en": "to bang",
+								"eg": "Überall *knallen* die Böller."
+							}
+						]
+					},
+					{
+						"title": "Wie war die Nacht?",
+						"items": [
+							{
+								"de": "ausgelassen",
+								"en": "exuberant",
+								"eg": "Die Gäste sind *ausgelassen*."
+							},
+							{
+								"de": "abergläubisch",
+								"en": "superstitious",
+								"eg": "Frau Huber ist sehr *abergläubisch*."
+							},
+							{
+								"de": "besinnlich",
+								"en": "contemplative",
+								"eg": "Weihnachten ist ruhig und *besinnlich*."
+							},
+							{
+								"de": "kitschig",
+								"en": "kitschy",
+								"eg": "Der Glitzer ist ein bisschen *kitschig*."
+							},
+							{
+								"de": "verkatert",
+								"en": "hung over",
+								"eg": "Am Morgen sind alle *verkatert*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Glücksbringer",
+								"en": "lucky charm",
+								"eg": "Ein Kleeblatt ist ein *Glücksbringer*.",
+								"pl": "die Glücksbringer"
+							},
+							{
+								"de": "die Wunderkerze",
+								"en": "sparkler",
+								"eg": "Die Kinder halten eine *Wunderkerze*.",
+								"pl": "die Wunderkerzen"
+							},
+							{
+								"de": "der Jahreswechsel",
+								"en": "turn of the year",
+								"eg": "Zum *Jahreswechsel* fahren wir nach Wien.",
+								"pl": "die Jahreswechsel"
+							},
+							{
+								"de": "der Rückblick",
+								"en": "review, look back",
+								"eg": "Im Fernsehen läuft ein *Rückblick* auf das Jahr.",
+								"pl": "die Rückblicke"
+							},
+							{
+								"de": "der Böller",
+								"en": "banger",
+								"eg": "Ein *Böller* ist sehr laut.",
+								"pl": "die Böller"
+							},
+							{
+								"de": "der Kater",
+								"en": "hangover",
+								"eg": "Nach der Party hat Max einen *Kater*.",
+								"pl": "die Kater"
+							},
+							{
+								"de": "die Stimmung",
+								"en": "mood, atmosphere",
+								"eg": "Die *Stimmung* ist toll.",
+								"pl": "die Stimmungen"
+							},
+							{
+								"de": "das Konfetti",
+								"en": "confetti",
+								"eg": "Überall liegt *Konfetti*.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Glücksbringer · Wunderkerze · ausgelassen · verkatert · abbrennen · Rückblick.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Frau Huber hat immer ein Hufeisen dabei. Es ist ihr",
+							"after": ".",
+							"answer": "Glücksbringer"
+						},
+						{
+							"before": "Die Kinder lieben die kleine, helle",
+							"after": ".",
+							"answer": "Wunderkerze"
+						},
+						{
+							"before": "Alle tanzen und lachen. Die Gäste sind",
+							"after": ".",
+							"answer": "ausgelassen"
+						},
+						{
+							"before": "Max hat zu viel Sekt getrunken. Heute ist er",
+							"after": ".",
+							"answer": "verkatert"
+						},
+						{
+							"before": "Wir wollen um Mitternacht ein Feuerwerk",
+							"after": ".",
+							"answer": "abbrennen"
+						},
+						{
+							"before": "Am 31. Dezember zeigt das Fernsehen einen",
+							"after": ".",
+							"answer": "Rückblick"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2 und 3 und aus A2, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich spreche mit dem",
+							"options": [
+								"großen",
+								"große"
+							],
+							"after": "Mann.",
+							"answer": "großen"
+						},
+						{
+							"before": "Ich möchte",
+							"options": [
+								"frisches",
+								"frische"
+							],
+							"after": "Brot.",
+							"answer": "frisches"
+						},
+						{
+							"before": "Diese Wohnung ist klein, die andere ist",
+							"options": [
+								"größer",
+								"größere"
+							],
+							"after": ".",
+							"answer": "größer"
+						},
+						{
+							"before": "Das ist der",
+							"options": [
+								"kürzeste",
+								"kürzesten"
+							],
+							"after": "Weg.",
+							"answer": "kürzeste"
+						},
+						{
+							"before": "Ich schenke",
+							"options": [
+								"es ihm",
+								"ihm es"
+							],
+							"after": ".",
+							"answer": "es ihm"
+						},
+						{
+							"before": "Als Kind",
+							"options": [
+								"war",
+								"bin"
+							],
+							"after": "ich schüchtern.",
+							"answer": "war"
+						},
+						{
+							"before": "Ich gehe",
+							"options": [
+								"nach",
+								"zu"
+							],
+							"after": "Hause.",
+							"answer": "nach"
+						},
+						{
+							"before": "Wir gehen spazieren,",
+							"options": [
+								"wenn",
+								"deshalb"
+							],
+							"after": "die Sonne scheint.",
+							"answer": "wenn"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Nachricht zu Silvester",
+					"intro": "Du schreibst einer Freundin zum Jahreswechsel. Lies zuerst die Nachricht von Max, dann schreib deine eigene.",
+					"model": {
+						"by": "Max schreibt an Maya",
+						"de": "Liebe Maya, frohes neues Jahr! Ich hoffe, du hast gut gefeiert. Auf unserer Party war die Stimmung super, und wir haben ein kleines Feuerwerk abgebrannt. Es lohnt sich, einmal in Berlin zu feiern. Mir ist heute noch ein bisschen schlecht, aber alles Gute für dich! Ich nehme mir vor: mehr Schlaf, weniger Zucker. Dein Max"
+					},
+					"task": {
+						"title": "Wünsche und Vorsätze",
+						"instruction": "Schreib vier Sätze an eine Freundin: ein Wunsch, ein Gefühl, ein fester Satz mit es und ein Vorsatz.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich wünsche dir alles Gute fürs neue Jahr. Mir ist heute Nacht ein bisschen kalt. Es lohnt sich, bis Mitternacht zu warten. Ich nehme mir vor: mehr Schlaf, weniger Zucker.",
+						"items": [
+							{
+								"before": "Ich wünsche dir",
+								"after": ""
+							},
+							{
+								"before": "Mir ist",
+								"after": ""
+							},
+							{
+								"before": "Es lohnt sich",
+								"after": ""
+							},
+							{
+								"before": "Ich nehme mir vor:",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Adjektive werden Nomen: Denk dir ein Nomen dazu: *der Deutsche*, *ein Deutscher*, *die Deutschen*.",
+						"Nach *etwas* und *nichts* steht -es: *etwas Neues*, *nichts Besonderes*. Und: *alles Gute*.",
+						"Gefühle beginnen mit *mir*: *Mir* ist kalt. Feste Sätze lernst du als Ganzes: *Es lohnt sich*."
+					]
+				}
+			}
 		},
 		{
 			"id": "hotel",
@@ -4695,9 +6072,9 @@
 						"note": "Noch mehr Sätze mit würde."
 					},
 					{
-						"quiz": "quest_b1_1_hoeren_urlaub",
+						"quiz": "quest_b1_1_sprechen_bitten",
 						"for": "Übung 2 · Was möchten sie gern?",
-						"note": "Yasmin fragt höflich nach: Hör das Telefonat und beantworte 8 Fragen."
+						"note": "Höfliche Wünsche laut: Hör jeden Satz und sprich ihn nach."
 					}
 				],
 				"uebungen-2": [
@@ -4705,6 +6082,18 @@
 						"quiz": "quest_b1_1_sprechen_bitten",
 						"for": "Übung 5 · Auf Deutsch",
 						"note": "Höflich bitten und beschweren, laut."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_adjektive_als_nomen",
+						"for": "Weißt du noch? · Kapitel 4",
+						"note": "Die Regel aus Kapitel 4 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -4735,7 +6124,7 @@
 							},
 							{
 								"de": "das Zimmer",
-								"pl": "–",
+								"pl": "die Zimmer",
 								"en": "room",
 								"image": "zimmer"
 							},
@@ -4747,13 +6136,13 @@
 							},
 							{
 								"de": "der Schlüssel",
-								"pl": "–",
+								"pl": "die Schlüssel",
 								"en": "key",
 								"image": "schluessel"
 							},
 							{
 								"de": "der Koffer",
-								"pl": "–",
+								"pl": "die Koffer",
 								"en": "suitcase",
 								"image": "koffer"
 							},
@@ -4812,8 +6201,7 @@
 							{
 								"de": "das Problem",
 								"pl": "-e",
-								"en": "problem",
-								"image": "problem"
+								"en": "problem"
 							},
 							{
 								"de": "die Aussicht",
@@ -4878,6 +6266,40 @@
 								"en": "to change"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich hätte da ein Problem.",
+						"en": "I have a problem here."
+					},
+					{
+						"de": "Könnten Sie das bitte prüfen?",
+						"en": "Could you check that, please?"
+					},
+					{
+						"de": "Ich habe ein Zimmer auf den Namen Huber reserviert.",
+						"en": "I have booked a room in the name of Huber."
+					},
+					{
+						"de": "Um wie viel Uhr gibt es Frühstück?",
+						"en": "What time is breakfast?"
+					},
+					{
+						"de": "Können wir später auschecken?",
+						"en": "Can we check out later?"
+					},
+					{
+						"de": "Das Zimmer ist leider zu laut.",
+						"en": "Unfortunately the room is too loud."
+					},
+					{
+						"de": "Würden Sie mir ein Taxi rufen?",
+						"en": "Would you call me a taxi?"
+					},
+					{
+						"de": "Ich würde gern das Zimmer wechseln.",
+						"en": "I would like to change rooms."
 					}
 				]
 			},
@@ -5109,10 +6531,10 @@
 							"title": "würde oder ein Wort?",
 							"note": "Mehr dazu im nächsten Kapitel.",
 							"root": {
-								"q": "haben, sein, können, müssen …?",
+								"q": "haben, sein, können, sollen …?",
 								"yes": {
 									"answer": "ein Wort",
-									"example": "hätte · wäre · könnte"
+									"example": "hätte · wäre · könnte · solltest"
 								},
 								"no": {
 									"answer": "würde + Verb",
@@ -5168,7 +6590,7 @@
 									"You should sleep more."
 								]
 							],
-							"note": "Bei sein, haben und können, müssen …: ein Wort, *wäre, hätte, könnte*. Sonst immer *würde*."
+							"note": "Bei haben, sein, können, sollen: ein Wort, *hätte, wäre, könnte, solltest* (müssen: *müsste*, mehr dazu in Kapitel 6). Sonst immer *würde*."
 						},
 						{
 							"kind": "box",
@@ -5276,37 +6698,46 @@
 					]
 				},
 				{
-					"title": "Was möchten sie gern?",
-					"instruction": "Hör die Radio-Umfrage. Kreise ein, was du hörst.",
+					"title": "Höfliche Bitten",
+					"instruction": "Hör die Bitten. Kreise ein, was du hörst.",
 					"kind": "circle",
 					"cols": 1,
 					"items": [
 						{
-							"before": "Die junge Frau würde gern einen",
+							"before": "Entschuldigung,",
 							"options": [
-								"Tanzkurs",
-								"Kochkurs"
+								"hätten",
+								"hatten"
 							],
-							"after": "machen.",
-							"answer": "Tanzkurs"
+							"after": "Sie einen Moment Zeit?",
+							"answer": "hätten"
 						},
 						{
-							"before": "Der Mann würde gern mehr",
+							"before": "Könnten Sie mir bitte sagen, wo das",
 							"options": [
-								"reisen",
-								"lesen"
+								"Büro",
+								"Zimmer"
 							],
-							"after": ".",
-							"answer": "reisen"
+							"after": "von Frau Weber ist?",
+							"answer": "Büro"
 						},
 						{
-							"before": "Der Student trifft am liebsten",
+							"before": "",
 							"options": [
-								"Freunde",
-								"seine Eltern"
+								"Würden",
+								"Wurden"
 							],
-							"after": ".",
-							"answer": "Freunde"
+							"after": "Sie mir den Weg auf dem Plan zeigen?",
+							"answer": "Würden"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"hätte",
+								"würde"
+							],
+							"after": "gern eine Kopie von meinem Vertrag.",
+							"answer": "hätte"
 						}
 					],
 					"listen": true
@@ -5364,10 +6795,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Höfliche Bitten, Satz für Satz. Hör jede Bitte, sprich sie nach und probier sie an einem Hotel aus, das du kennst."
+				"intro": "Zwölf höfliche Bitten, Satz für Satz, aus einem neuen Büro: Könnten Sie …? Würden Sie …? Ich hätte gern … Hör jede Bitte, sprich sie nach und probier sie an einem Hotel aus, das du kennst."
 			},
 			"speak": {
-				"intro": "Was möchtest du, was würdest du ändern? Erzähl dem Tutor mit würde von deinem Traumurlaub."
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch von deinem Traumurlaub: Was möchtest du, was würdest du ändern? Sag es mit würde."
 			},
 			"canDo": [
 				"mit würde sagen, was ich gern möchte",
@@ -5577,11 +7008,11 @@
 								"answer": "Ich würde gern das Zimmer wechseln."
 							},
 							{
-								"prompt": "Sagen Sie mir das!",
+								"prompt": "Sagen Sie mir das! (können)",
 								"answer": "Könnten Sie mir das bitte sagen?"
 							},
 							{
-								"prompt": "Ich will ein Zimmer zum Parkplatz.",
+								"prompt": "Ich will ein Zimmer zum Parkplatz. (haben)",
 								"answer": "Ich hätte gern ein Zimmer zum Parkplatz."
 							}
 						]
@@ -5636,8 +7067,8 @@
 						"cols": 1,
 						"items": [
 							{
-								"prompt": "Wo ist der Bierkeller?",
-								"answer": "Könnten Sie mir sagen, wo der Bierkeller ist?"
+								"prompt": "Zeigen Sie mir den Bierkeller!",
+								"answer": "Würden Sie mir bitte den Bierkeller zeigen?"
 							},
 							{
 								"prompt": "Ich will ein Glas Wein.",
@@ -5651,7 +7082,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben im Hotel",
+						"items": [
+							{
+								"de": "stornieren",
+								"en": "to cancel",
+								"eg": "Max *storniert* die Reservierung für Samstag."
+							},
+							{
+								"de": "einchecken",
+								"en": "to check in",
+								"eg": "Wir *checken* um drei Uhr *ein*."
+							},
+							{
+								"de": "auschecken",
+								"en": "to check out",
+								"eg": "Bis elf Uhr müssen wir *auschecken*."
+							},
+							{
+								"de": "reklamieren",
+								"en": "to complain about",
+								"eg": "Maya *reklamiert* den kalten Kaffee."
+							},
+							{
+								"de": "bemängeln",
+								"en": "to find fault with",
+								"eg": "Frau Huber *bemängelt* den Lärm im Flur."
+							},
+							{
+								"de": "erstatten",
+								"en": "to refund",
+								"eg": "Das Hotel *erstattet* uns die Hälfte des Preises."
+							},
+							{
+								"de": "hinterlassen",
+								"en": "to leave behind",
+								"eg": "Ich *hinterlasse* eine Nachricht an der Rezeption."
+							}
+						]
+					},
+					{
+						"title": "Wie ist das Hotel?",
+						"items": [
+							{
+								"de": "verschmutzt",
+								"en": "dirty",
+								"eg": "Das Bad ist *verschmutzt*."
+							},
+							{
+								"de": "komfortabel",
+								"en": "comfortable",
+								"eg": "Das Bett ist sehr *komfortabel*."
+							},
+							{
+								"de": "überteuert",
+								"en": "overpriced",
+								"eg": "Der Kaffee an der Bar ist *überteuert*."
+							},
+							{
+								"de": "unfreundlich",
+								"en": "unfriendly",
+								"eg": "Der Kellner war *unfreundlich*."
+							},
+							{
+								"de": "hellhörig",
+								"en": "thin-walled",
+								"eg": "Das Zimmer ist sehr *hellhörig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Übernachtung",
+								"en": "overnight stay",
+								"eg": "Eine *Übernachtung* kostet 120 Euro.",
+								"pl": "die Übernachtungen"
+							},
+							{
+								"de": "der Meerblick",
+								"en": "sea view",
+								"eg": "Wir haben ein Zimmer mit *Meerblick*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Halbpension",
+								"en": "half board",
+								"eg": "Mit *Halbpension* ist das Abendessen dabei.",
+								"pl": "–"
+							},
+							{
+								"de": "der Zimmerservice",
+								"en": "room service",
+								"eg": "Der *Zimmerservice* bringt das Frühstück.",
+								"pl": "–"
+							},
+							{
+								"de": "der Portier",
+								"en": "porter, concierge",
+								"eg": "Der *Portier* ruft ein Taxi.",
+								"pl": "die Portiers"
+							},
+							{
+								"de": "der Mangel",
+								"en": "defect",
+								"eg": "Das Hotel hat mehrere *Mängel*.",
+								"pl": "die Mängel"
+							},
+							{
+								"de": "die Minibar",
+								"en": "minibar",
+								"eg": "Die Getränke in der *Minibar* sind teuer.",
+								"pl": "die Minibars"
+							},
+							{
+								"de": "das Gästebuch",
+								"en": "guest book",
+								"eg": "Lena schreibt etwas ins *Gästebuch*.",
+								"pl": "die Gästebücher"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Übernachtung · stornieren · Halbpension · Mängel · überteuert · einchecken.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Wir zahlen für das Zimmer 90 Euro pro",
+							"after": ".",
+							"answer": "Übernachtung"
+						},
+						{
+							"before": "Wir wollen am Samstag nicht kommen. Wir müssen das Zimmer",
+							"after": ".",
+							"answer": "stornieren"
+						},
+						{
+							"before": "Das Frühstück und das Abendessen sind im Preis. Wir haben",
+							"after": ".",
+							"answer": "Halbpension"
+						},
+						{
+							"before": "Die Dusche ist kaputt, und das Fenster klemmt. Das sind zwei",
+							"after": ".",
+							"answer": "Mängel"
+						},
+						{
+							"before": "Alles im Zimmer ist viel teurer als im Supermarkt. Es ist",
+							"after": ".",
+							"answer": "überteuert"
+						},
+						{
+							"before": "An der Rezeption wollen wir jetzt",
+							"after": ".",
+							"answer": "einchecken"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2 bis 4 und aus A2.2, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Mir",
+							"options": [
+								"ist",
+								"bin"
+							],
+							"after": "kalt.",
+							"answer": "ist"
+						},
+						{
+							"before": "In der Stadt",
+							"options": [
+								"gibt",
+								"geben"
+							],
+							"after": "es einen Park.",
+							"answer": "gibt"
+						},
+						{
+							"before": "Das ist etwas",
+							"options": [
+								"Neues",
+								"Neue"
+							],
+							"after": ".",
+							"answer": "Neues"
+						},
+						{
+							"before": "Wir haben ein",
+							"options": [
+								"großes",
+								"große"
+							],
+							"after": "Fenster.",
+							"answer": "großes"
+						},
+						{
+							"before": "Ich trinke",
+							"options": [
+								"kaltes",
+								"kalte"
+							],
+							"after": "Wasser.",
+							"answer": "kaltes"
+						},
+						{
+							"before": "Das ist der",
+							"options": [
+								"beste",
+								"besten"
+							],
+							"after": "Kaffee der Stadt.",
+							"answer": "beste"
+						},
+						{
+							"before": "Frau Brandt, können",
+							"options": [
+								"Sie",
+								"du"
+							],
+							"after": "mir helfen?",
+							"answer": "Sie"
+						},
+						{
+							"before": "Ich möchte wissen,",
+							"options": [
+								"ob",
+								"dass"
+							],
+							"after": "er kommt.",
+							"answer": "ob"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine höfliche Beschwerde",
+					"intro": "Du schreibst an ein Hotel, weil etwas nicht gut war. Lies zuerst Mayas Brief, dann schreib deinen eigenen.",
+					"model": {
+						"by": "Maya schreibt an das Hotel Seeblick",
+						"de": "Sehr geehrte Damen und Herren, wir waren letzte Woche bei Ihnen und hatten da ein Problem. Das Zimmer war sehr laut, und die Dusche war kaputt. Könnten Sie uns einen Teil des Preises erstatten? Wir würden gern wiederkommen, aber nur mit einem ruhigen Zimmer. Vielen Dank! Mit freundlichen Grüßen, Maya"
+					},
+					"task": {
+						"title": "Brief an das Hotel",
+						"instruction": "Schreib vier Sätze: was nicht gut war und worum du höflich bittest.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich hätte da ein Problem mit dem Zimmer. Das Zimmer war leider sehr laut. Könnten Sie mir ein anderes Zimmer geben? Ich würde gern bis Sonntag bleiben.",
+						"items": [
+							{
+								"before": "Ich hätte da",
+								"after": ""
+							},
+							{
+								"before": "Das Zimmer war",
+								"after": ""
+							},
+							{
+								"before": "Könnten Sie",
+								"after": ""
+							},
+							{
+								"before": "Ich würde gern",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*würde* steht an Position 2, das andere Verb am Ende: Ich *würde* gern bis Sonntag *bleiben*.",
+						"Bei *haben, sein, können* nimmst du ein Wort: Ich *hätte* gern …, *Könnten* Sie …?",
+						"Eine höfliche Bitte: *Würden* Sie mir bitte *helfen*? Das Verb steht am Ende."
+					]
+				}
+			}
 		},
 		{
 			"id": "koenig",
@@ -5716,6 +7429,18 @@
 						"for": "Übung 4 · Finde den Fehler",
 						"note": "Ein kurzer Sprech-Check zum Konjunktiv II mit deinem KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_konj2_wuerde",
+						"for": "Weißt du noch? · Kapitel 5",
+						"note": "Die Regel aus Kapitel 5 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -5753,7 +7478,7 @@
 								"de": "die Mauer",
 								"pl": "-n",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_mauer"
 							},
 							{
 								"de": "der Thron",
@@ -5769,15 +7494,15 @@
 							},
 							{
 								"de": "der Kronleuchter",
-								"pl": "–",
+								"pl": "die Kronleuchter",
 								"en": "chandelier",
 								"image": "kronleuchter"
 							},
 							{
 								"de": "der Spiegel",
-								"pl": "–",
+								"pl": "die Spiegel",
 								"en": "mirror",
-								"image": "spiegel"
+								"image": "bk_spiegel"
 							},
 							{
 								"de": "der Schwan",
@@ -5888,6 +7613,40 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Wenn ich nur mehr Zeit hätte!",
+						"en": "If only I had more time!"
+					},
+					{
+						"de": "Das wäre schön.",
+						"en": "That would be nice."
+					},
+					{
+						"de": "Ich würde so gern ein Schloss haben.",
+						"en": "I would so love to have a castle."
+					},
+					{
+						"de": "Könnten Sie das bitte wiederholen?",
+						"en": "Could you repeat that, please?"
+					},
+					{
+						"de": "Wie lange dauert die Führung?",
+						"en": "How long does the tour last?"
+					},
+					{
+						"de": "Gibt es noch Karten für heute?",
+						"en": "Are there still tickets for today?"
+					},
+					{
+						"de": "Darf man hier Fotos machen?",
+						"en": "Are you allowed to take photos here?"
+					},
+					{
+						"de": "Das hätte ich nicht gedacht.",
+						"en": "I would not have thought that."
+					}
 				]
 			},
 			"grammar": [
@@ -5962,7 +7721,7 @@
 										}
 									],
 									"result": "müsste",
-									"en": "musste → ought to"
+									"en": "musste → should, would have to"
 								}
 							]
 						},
@@ -6005,7 +7764,7 @@
 					"fact": "In den 1880er-Jahren hatte Neuschwanstein Telefone, eine Zentralheizung und warmes und kaltes Wasser. Hinter dem alten Look wollte Ludwig die neueste Technik: eine elektrische Klingel für die Diener und einen Aufzug für sein Essen.",
 					"check": {
 						"title": "Mini-Check",
-						"instruction": "Kreise das richtige Wort ein.",
+						"instruction": "Kreise das richtige Wort ein. (Wunsch = I wish · höflich = polite request · jetzt = now, not the past)",
 						"kind": "circle",
 						"cols": 2,
 						"items": [
@@ -6131,7 +7890,7 @@
 							"kind": "box",
 							"tone": "tip",
 							"title": "Ein Seufzer: nur, doch",
-							"text": "So seufzt man auf Deutsch: *Wenn ich nur mehr Zeit hätte!* *Wäre ich doch zu Hause geblieben!*"
+							"text": "So seufzt man auf Deutsch: *Wenn ich nur mehr Zeit hätte!* (jetzt) *Wäre ich doch zu Hause geblieben!* (= If only I had stayed at home: Vergangenheit, wäre/hätte + Partizip)."
 						}
 					],
 					"fact": "Es gibt ein schönes Wort dafür: *Fernweh*, die Sehnsucht nach fernen Orten, das Gegenteil von *Heimweh*. Und es gibt *Torschlusspanik*: die Angst, dass die Chancen im Leben zu Ende gehen. Ludwig hatte beides.",
@@ -6181,7 +7940,7 @@
 								"before": "Wäre ich",
 								"options": [
 									"doch",
-									"noch"
+									"und"
 								],
 								"after": "zu Hause!",
 								"answer": "doch"
@@ -6202,7 +7961,7 @@
 			"practise": [
 				{
 					"title": "Zwei Punkte",
-					"instruction": "Schreib die Traumform des Verbs in Klammern.",
+					"instruction": "Schreib das Verb mit zwei Punkten (hätte, wäre …).",
 					"kind": "gaps",
 					"items": [
 						{
@@ -6303,7 +8062,7 @@
 					],
 					"right": [
 						"würde ich dich besuchen.",
-						"würde ich dort wohnen.",
+						"würde ich darin wohnen.",
 						"hätte ich eine Krone.",
 						"könnten wir draußen essen.",
 						"solltest du schlafen gehen."
@@ -6318,10 +8077,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Diktat mit Wünschen und Was-wäre-wenn. Hör Satz für Satz und schreib jedes hätte und wäre auf."
+				"intro": "Ein Diktat mit fünfzehn Sätzen: Wünsche und höfliche Bitten mit hätte, wäre, könnte, würde. Hör Satz für Satz und schreib jeden Satz auf. Achte auf den Umlaut: hätte, nicht hatte."
 			},
 			"speak": {
-				"intro": "Schnelle Fragen vom Tutor: Was würdest du machen mit einem Schloss, einer Million, einem freien Jahr?"
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was würdest du machen mit einem Schloss, einer Million, einem freien Jahr?"
 			},
 			"canDo": [
 				"hätte, wäre, könnte aus dem Präteritum bilden",
@@ -6361,7 +8120,7 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 10,
 						"y": 50,
 						"side": "right"
@@ -6406,11 +8165,11 @@
 			},
 			"reading": {
 				"title": "172 Tage",
-				"intro": "Lena und Maya machen eine Führung durch Neuschwanstein: 35 Minuten, mit sechzig Leuten. Ihr Führer heißt Korbinian. Er hat heute schon siebenmal dasselbe gesagt. Im Thronsaal flüstert Maya etwas, und er hört es.",
+				"intro": "Lena und Maya machen eine Führung durch Neuschwanstein: 35 Minuten, mit sechzig Leuten. Ihr Führer heißt Korbinian. Er hat heute schon siebenmal dasselbe gesagt. Im Thronsaal flüstert Maya etwas, und er hört es. Im Text: hätte gelebt = if he had lived (Vergangenheit).",
 				"photos": [
 					{
 						"photo": "b2b11_koenig_ludwig",
-						"caption": "König Ludwig II. von Bayern: Er hat nie viel regiert."
+						"caption": "König Ludwig II. von Bayern: Er hat lieber gebaut als regiert."
 					},
 					{
 						"photo": "b2b11_koenig_linderhof",
@@ -6610,7 +8369,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben rund um den König",
+						"items": [
+							{
+								"de": "herrschen",
+								"en": "to rule",
+								"eg": "Im 19. Jahrhundert *herrschte* in Bayern ein König."
+							},
+							{
+								"de": "regieren",
+								"en": "to govern",
+								"eg": "Ludwig II. *regierte* Bayern von 1864 bis 1886."
+							},
+							{
+								"de": "krönen",
+								"en": "to crown",
+								"eg": "In London wurde der König in einer Kirche *gekrönt*."
+							},
+							{
+								"de": "verschwenden",
+								"en": "to waste",
+								"eg": "Er *verschwendet* sein Geld für Schlösser."
+							},
+							{
+								"de": "sich zurückziehen",
+								"en": "to withdraw",
+								"eg": "Nach dem Streit hat sich Lena in ihr Zimmer *zurückgezogen*."
+							},
+							{
+								"de": "verwirklichen",
+								"en": "to make come true",
+								"eg": "Er wollte seinen Traum *verwirklichen*."
+							},
+							{
+								"de": "abdanken",
+								"en": "to abdicate",
+								"eg": "Der König musste *abdanken*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist das Schloss?",
+						"items": [
+							{
+								"de": "prunkvoll",
+								"en": "magnificent",
+								"eg": "Der Thronsaal ist *prunkvoll*."
+							},
+							{
+								"de": "verschwenderisch",
+								"en": "lavish, wasteful",
+								"eg": "Er lebte *verschwenderisch*."
+							},
+							{
+								"de": "märchenhaft",
+								"en": "fairy-tale like",
+								"eg": "Das Schloss sieht *märchenhaft* aus."
+							},
+							{
+								"de": "exzentrisch",
+								"en": "eccentric",
+								"eg": "Ludwig galt als *exzentrisch*."
+							},
+							{
+								"de": "rätselhaft",
+								"en": "mysterious",
+								"eg": "Sein Tod ist bis heute *rätselhaft*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Reichtum",
+								"en": "wealth",
+								"eg": "Der *Reichtum* machte ihn nicht glücklich.",
+								"pl": "die Reichtümer"
+							},
+							{
+								"de": "die Einsamkeit",
+								"en": "loneliness",
+								"eg": "Der König liebte die *Einsamkeit*.",
+								"pl": "–"
+							},
+							{
+								"de": "der Prunk",
+								"en": "splendour",
+								"eg": "Im Schloss gibt es viel *Prunk*.",
+								"pl": "–"
+							},
+							{
+								"de": "der Prinz",
+								"en": "prince",
+								"eg": "Der junge *Prinz* wurde mit 18 König.",
+								"pl": "die Prinzen"
+							},
+							{
+								"de": "der Saal",
+								"en": "hall",
+								"eg": "Im großen *Saal* war ein Konzert.",
+								"pl": "die Säle"
+							},
+							{
+								"de": "das Märchen",
+								"en": "fairy tale",
+								"eg": "Als Kind liest Lena gern *Märchen*.",
+								"pl": "die Märchen"
+							},
+							{
+								"de": "der Herrscher",
+								"en": "ruler",
+								"eg": "Ein *Herrscher* hat viel Macht.",
+								"pl": "die Herrscher"
+							},
+							{
+								"de": "das Königreich",
+								"en": "kingdom",
+								"eg": "Bayern war einmal ein *Königreich*.",
+								"pl": "die Königreiche"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Prunk · Einsamkeit · verschwendet · Königreich · zurückgezogen · märchenhaft.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Im Thronsaal gibt es viel Gold und Samt, überall ist",
+							"after": ".",
+							"answer": "Prunk"
+						},
+						{
+							"before": "Ludwig liebte die",
+							"after": "und mochte keine Menschen.",
+							"answer": "Einsamkeit"
+						},
+						{
+							"before": "Er hat sein ganzes Geld für Schlösser",
+							"after": ".",
+							"answer": "verschwendet"
+						},
+						{
+							"before": "Ludwig II. war König. Sein Land war ein",
+							"after": ".",
+							"answer": "Königreich"
+						},
+						{
+							"before": "Der König wollte Ruhe und hat sich in die Berge",
+							"after": ".",
+							"answer": "zurückgezogen"
+						},
+						{
+							"before": "Neuschwanstein im Nebel sieht",
+							"after": "aus.",
+							"answer": "märchenhaft"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2, 4 und 5 und aus A2.2, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich",
+							"options": [
+								"hätte",
+								"würde"
+							],
+							"after": "gern ein Zimmer mit Meerblick.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"würde",
+								"würdest"
+							],
+							"after": "gern mehr reisen.",
+							"answer": "würde"
+						},
+						{
+							"before": "",
+							"options": [
+								"Würden",
+								"Würde"
+							],
+							"after": "Sie bitte das Fenster schließen?",
+							"answer": "Würden"
+						},
+						{
+							"before": "Es lohnt",
+							"options": [
+								"sich",
+								"mich"
+							],
+							"after": "nicht.",
+							"answer": "sich"
+						},
+						{
+							"before": "Das ist die",
+							"options": [
+								"beste",
+								"besten"
+							],
+							"after": "Bäckerei der Stadt.",
+							"answer": "beste"
+						},
+						{
+							"before": "Wir gehen mit den",
+							"options": [
+								"kleinen",
+								"kleine"
+							],
+							"after": "Kindern spazieren.",
+							"answer": "kleinen"
+						},
+						{
+							"before": "Max ist ein",
+							"options": [
+								"Angestellter",
+								"Angestellte"
+							],
+							"after": ".",
+							"answer": "Angestellter"
+						},
+						{
+							"before": "Er wartet",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "den Bus.",
+							"answer": "auf"
+						}
+					]
+				},
+				"write": {
+					"title": "Wenn ich König wäre",
+					"intro": "Du träumst einen Tag lang. Lies zuerst Lenas Nachricht, dann schreib deine eigene.",
+					"model": {
+						"by": "Lena schreibt an Maya",
+						"de": "Liebe Maya, stell dir vor: Wenn ich König wäre, hätte ich ein Schloss auf einem Berg. Ich könnte jeden Tag in einem prunkvollen Saal frühstücken. Aber ich wäre wohl auch einsam, wie Ludwig. Wenn du bei mir wärst, würde ich dich zum Tee einladen. Was würdest du tun? Deine Lena"
+					},
+					"task": {
+						"title": "Ein Traum in vier Sätzen",
+						"instruction": "Schreib vier Sätze mit Wenn: Was wäre, wenn du etwas hättest oder wärst?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Wenn ich König wäre, würde ich viel reisen. Wenn ich ein Schloss hätte, könnte ich viele Gäste einladen. Wenn ich mehr Geld hätte, würde ich es nicht verschwenden. Wenn ich nur mehr Zeit hätte!",
+						"items": [
+							{
+								"before": "Wenn ich König wäre,",
+								"after": ""
+							},
+							{
+								"before": "Wenn ich ein Schloss hätte,",
+								"after": ""
+							},
+							{
+								"before": "Wenn ich mehr Geld hätte,",
+								"after": ""
+							},
+							{
+								"before": "Wenn ich nur",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"In der Wenn-Zeile steht das Verb am Ende: *Wenn* ich Zeit *hätte*, …",
+						"Zwei Punkte statt Präteritum: *hatte* → *hätte*, *war* → *wäre*, *konnte* → *könnte*.",
+						"Die zweite Zeile: *würde* + Verb oder ein Wort: …, *würde* ich reisen. …, *könnte* ich reisen."
+					]
+				}
+			}
 		},
 		{
 			"id": "kirmes",
@@ -6666,9 +8707,21 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_b1_1_sprechen_dialog",
+						"quiz": "quest_b1_1_futur",
 						"for": "Übung 5 · Auf Deutsch",
-						"note": "Meinungen und Wünsche laut, mit deinem eigenen KI-Assistenten."
+						"note": "Was wird passieren? Das Futur in Sätzen."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_konj2_haette",
+						"for": "Weißt du noch? · Kapitel 6",
+						"note": "Die Regel aus Kapitel 6 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -6730,7 +8783,7 @@
 								"de": "die Wurst",
 								"pl": "die Würste",
 								"en": "sausage",
-								"image": "wurst"
+								"image": "bk_wurst"
 							},
 							{
 								"de": "das Bier",
@@ -6780,7 +8833,7 @@
 								"de": "die Glaskugel",
 								"pl": "-n",
 								"en": "crystal ball",
-								"image": "globus"
+								"image": "bk_glaskugel"
 							},
 							{
 								"de": "die Reise",
@@ -6833,6 +8886,40 @@
 								"en": "It’ll be fine!"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Zwei Lose, bitte.",
+						"en": "Two raffle tickets, please."
+					},
+					{
+						"de": "Was kostet eine Runde?",
+						"en": "What does one ride cost?"
+					},
+					{
+						"de": "Wollen wir Riesenrad fahren?",
+						"en": "Shall we go on the Ferris wheel?"
+					},
+					{
+						"de": "Halt mal kurz meine Tasche.",
+						"en": "Hold my bag for a moment."
+					},
+					{
+						"de": "Ich lade dich ein.",
+						"en": "It is my treat."
+					},
+					{
+						"de": "Hier ist es ganz schön voll!",
+						"en": "It is really crowded here!"
+					},
+					{
+						"de": "Stellen wir uns an?",
+						"en": "Shall we join the queue?"
+					},
+					{
+						"de": "Ich bin gespannt, was kommt.",
+						"en": "I am curious what is coming."
 					}
 				]
 			},
@@ -7092,7 +9179,7 @@
 								"before": "Ich",
 								"options": [
 									"werde",
-									"will"
+									"wurde"
 								],
 								"after": "dich bestimmt anrufen. (Versprechen)",
 								"answer": "werde"
@@ -7160,11 +9247,11 @@
 						},
 						{
 							"before": "Wir",
-							"after": "bald umziehen.",
+							"after": "bald umziehen, das verspreche ich.",
 							"answer": "werden"
 						},
 						{
-							"before": "Sie",
+							"before": "Madame Olga sagt: Lena",
 							"after": "nächstes Jahr heiraten.",
 							"answer": "wird"
 						},
@@ -7253,12 +9340,12 @@
 							"answer": "Morgen wird es regnen."
 						},
 						{
-							"prompt": "He’s probably at the office.",
+							"prompt": "He’s probably at the office. (werden)",
 							"answer": "Er wird wohl im Büro sein."
 						},
 						{
 							"prompt": "Next year we will move house.",
-							"answer": "Nächstes Jahr werden wir umziehen."
+							"answer": "Nächstes Jahr werden wir umziehen. (auch richtig: Nächstes Jahr ziehen wir um.)"
 						}
 					],
 					"cols": 1,
@@ -7267,10 +9354,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Bericht über Homeoffice, laut gelesen. Was ist heute wahr, und was wird wohl passieren?"
+				"intro": "Ein Text über Homeoffice (= Arbeit von zu Hause), laut gelesen, mit sechs Fragen. Achte auf werden: Was sagen die Experten, was wird in Zukunft passieren?"
 			},
 			"speak": {
-				"intro": "Sag dem Tutor, was du dieses Jahr machst: Pläne im Präsens, Versprechen mit werden, Vermutungen mit wohl."
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch, was du dieses Jahr vorhast: Pläne, Versprechen, Vermutungen."
 			},
 			"canDo": [
 				"die drei Jobs von werden unterscheiden",
@@ -7496,7 +9583,7 @@
 				"photo": "b2b11_kirmes_fisch",
 				"caption": "Am Stand: Was steht auf der Tafel?",
 				"tall": true,
-				"intro": "Eine echte Tafel auf einem Fest, mit Kreide, ein Wort pro Brett. Der Fisch gart direkt daneben am offenen Feuer. *Gegart* heißt cooked, *geräuchert* heißt smoked, *Buchenholz* ist beech wood.",
+				"intro": "Eine echte Tafel auf einem Fest, mit Kreide, ein Satzstück pro Brett. Der Fisch gart direkt daneben am offenen Feuer. *Gegart* heißt cooked, *geräuchert* heißt smoked, *Buchenholz* ist beech wood.",
 				"fact": "Deutsche Feste sind auch Essensmärkte. *gebrannte Mandeln* riechst du auf jedem. Und ein *Lebkuchenherz* am Band sagt mit Zuckerschrift etwas Freches oder Romantisches.",
 				"tasks": [
 					{
@@ -7572,7 +9659,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben auf dem Fest",
+						"items": [
+							{
+								"de": "schlendern",
+								"en": "to stroll",
+								"eg": "Wir *schlendern* über das ganze Volksfest."
+							},
+							{
+								"de": "wetten",
+								"en": "to bet",
+								"eg": "Max *wettet* mit Lena um ein Eis."
+							},
+							{
+								"de": "vorhersagen",
+								"en": "to predict",
+								"eg": "Die Frau *sagt* dir die Zukunft *vorher*."
+							},
+							{
+								"de": "sich amüsieren",
+								"en": "to enjoy oneself",
+								"eg": "Die Kinder *amüsieren* sich auf dem Karussell."
+							},
+							{
+								"de": "anstehen",
+								"en": "to queue",
+								"eg": "Wir müssen lange *anstehen*."
+							},
+							{
+								"de": "naschen",
+								"en": "to nibble sweets",
+								"eg": "Maya *nascht* gern gebrannte Mandeln."
+							},
+							{
+								"de": "verlosen",
+								"en": "to raffle",
+								"eg": "Der Verein *verlost* drei Fahrräder."
+							}
+						]
+					},
+					{
+						"title": "Wie ist das Fest?",
+						"items": [
+							{
+								"de": "aufregend",
+								"en": "exciting",
+								"eg": "Die Achterbahn ist *aufregend*."
+							},
+							{
+								"de": "gruselig",
+								"en": "creepy",
+								"eg": "Das Geisterhaus ist *gruselig*."
+							},
+							{
+								"de": "heiter",
+								"en": "cheerful",
+								"eg": "Die Stimmung auf dem Fest ist *heiter*."
+							},
+							{
+								"de": "überfüllt",
+								"en": "overcrowded",
+								"eg": "Der Bus zum Fest ist *überfüllt*."
+							},
+							{
+								"de": "ungewiss",
+								"en": "uncertain",
+								"eg": "Die Zukunft ist *ungewiss*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "das Gedränge",
+								"en": "crush, crowd",
+								"eg": "Im *Gedränge* verliert man schnell einen Freund.",
+								"pl": "–"
+							},
+							{
+								"de": "die Losbude",
+								"en": "raffle stall",
+								"eg": "An der *Losbude* gibt es einen Teddy.",
+								"pl": "die Losbuden"
+							},
+							{
+								"de": "die Schlange",
+								"en": "queue",
+								"eg": "An der Kasse steht eine lange *Schlange*.",
+								"pl": "die Schlangen"
+							},
+							{
+								"de": "der Gewinn",
+								"en": "prize, win",
+								"eg": "Der *Gewinn* ist ein großer Teddy.",
+								"pl": "die Gewinne"
+							},
+							{
+								"de": "die Prophezeiung",
+								"en": "prophecy",
+								"eg": "Die *Prophezeiung* war leider falsch.",
+								"pl": "die Prophezeiungen"
+							},
+							{
+								"de": "der Aberglaube",
+								"en": "superstition",
+								"eg": "Der *Aberglaube* ist sehr alt.",
+								"pl": "–"
+							},
+							{
+								"de": "die Zuckerwatte",
+								"en": "candy floss",
+								"eg": "Die Kinder essen rosa *Zuckerwatte*.",
+								"pl": "–"
+							},
+							{
+								"de": "das Schicksal",
+								"en": "fate",
+								"eg": "Glaubst du an das *Schicksal*?",
+								"pl": "die Schicksale"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: schlendern · Schlange · heiter · Gewinn · Zuckerwatte · Gedränge.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Am Sonntag wollen wir über das Fest",
+							"after": ".",
+							"answer": "schlendern"
+						},
+						{
+							"before": "Vor dem Riesenrad warten wir in einer langen",
+							"after": ".",
+							"answer": "Schlange"
+						},
+						{
+							"before": "Die Kinder lachen und tanzen. Die Stimmung ist sehr",
+							"after": ".",
+							"answer": "heiter"
+						},
+						{
+							"before": "Das Los war eine Niete (= a blank ticket). Es gibt keinen",
+							"after": ".",
+							"answer": "Gewinn"
+						},
+						{
+							"before": "Maya kauft eine große Tüte rosa",
+							"after": "und teilt sie mit Max.",
+							"answer": "Zuckerwatte"
+						},
+						{
+							"before": "Auf dem Fest ist viel los. Im",
+							"after": "sieht man kaum etwas.",
+							"answer": "Gedränge"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2, 3, 5 und 6, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Der",
+							"options": [
+								"kleine",
+								"kleinen"
+							],
+							"after": "Garten ist ruhig.",
+							"answer": "kleine"
+						},
+						{
+							"before": "Ich sehe den",
+							"options": [
+								"kleine",
+								"kleinen"
+							],
+							"after": "Hund.",
+							"answer": "kleinen"
+						},
+						{
+							"before": "Ich möchte",
+							"options": [
+								"frisches",
+								"frische"
+							],
+							"after": "Brot.",
+							"answer": "frisches"
+						},
+						{
+							"before": "Das ist ein",
+							"options": [
+								"großer",
+								"große"
+							],
+							"after": "Mann.",
+							"answer": "großer"
+						},
+						{
+							"before": "Ich würde gern ins Kino",
+							"options": [
+								"gehen",
+								"gegangen"
+							],
+							"after": ".",
+							"answer": "gehen"
+						},
+						{
+							"before": "Wenn ich mehr Zeit",
+							"options": [
+								"hätte",
+								"hatte"
+							],
+							"after": ", würde ich reisen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Wenn ich reich",
+							"options": [
+								"wäre",
+								"war"
+							],
+							"after": ", würde ich viel reisen.",
+							"answer": "wäre"
+						},
+						{
+							"before": "Ich suche eine",
+							"options": [
+								"größere",
+								"größer"
+							],
+							"after": "Wohnung.",
+							"answer": "größere"
+						}
+					]
+				},
+				"write": {
+					"title": "Mein Wochenende",
+					"intro": "Du schreibst einer Freundin, was du am Wochenende tun wirst und was du vermutest. Lies zuerst Mayas Nachricht.",
+					"model": {
+						"by": "Maya schreibt an Lena",
+						"de": "Hallo Lena, am Samstag gehe ich aufs Volksfest. Ich werde bestimmt lange in der Schlange stehen, aber das ist mir egal. Ich werde Zuckerwatte essen und mit dem Riesenrad fahren. Dort wird es wohl sehr voll sein. Ich verspreche dir: Ich werde dich um acht Uhr anrufen! Kommst du mit? Bis bald, Maya"
+					},
+					"task": {
+						"title": "Dein Wochenende",
+						"instruction": "Vier Sätze: ein Plan (im Präsens), eine Vermutung und ein Versprechen.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Am Samstag besuche ich Freunde. Dort wird es wohl viel Pizza geben. Bestimmt werde ich zu viel essen. Ich verspreche dir: Ich werde dich anrufen.",
+						"items": [
+							{
+								"before": "Am Samstag",
+								"after": ""
+							},
+							{
+								"before": "Dort wird es wohl",
+								"after": ""
+							},
+							{
+								"before": "Bestimmt werde ich",
+								"after": ""
+							},
+							{
+								"before": "Ich verspreche dir: Ich werde",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*werden* steht an zweiter Stelle, das andere Verb am Ende: Ich *werde* viel *lachen*.",
+						"Eine Vermutung sagst du mit *wohl*, *bestimmt* oder *wahrscheinlich*: Es *wird* *wohl* regnen.",
+						"Ein Versprechen: *ich werde* + Infinitiv am Ende: Ich *werde* dich *anrufen*."
+					]
+				}
+			}
 		},
 		{
 			"id": "verein",
@@ -7637,6 +10006,18 @@
 						"for": "Übung 6 · Ding oder Person?",
 						"note": "darauf oder auf ihn? Noch mehr Verben mit Präposition."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_futur",
+						"for": "Weißt du noch? · Kapitel 7",
+						"note": "Die Regel aus Kapitel 7 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -7686,7 +10067,7 @@
 							},
 							{
 								"de": "die Feuerwehr",
-								"pl": "–",
+								"pl": "die Feuerwehren",
 								"en": "fire brigade",
 								"image": "feuerwehrzufahrt"
 							},
@@ -7704,13 +10085,13 @@
 								"de": "die Kasse",
 								"pl": "-n",
 								"en": "cash box",
-								"image": "kasse"
+								"image": "bk_kasse"
 							},
 							{
 								"de": "das Protokoll",
 								"pl": "-e",
 								"en": "minutes",
-								"image": "notizbuch"
+								"image": "bk_protokoll"
 							},
 							{
 								"de": "der Sport",
@@ -7803,6 +10184,40 @@
 								"en": "from whom"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich möchte gern eintreten.",
+						"en": "I would like to join."
+					},
+					{
+						"de": "Wann ist die nächste Sitzung?",
+						"en": "When is the next meeting?"
+					},
+					{
+						"de": "Wer schreibt das Protokoll?",
+						"en": "Who writes the minutes?"
+					},
+					{
+						"de": "Ich kümmere mich darum.",
+						"en": "I will take care of it."
+					},
+					{
+						"de": "Ich bin dafür!",
+						"en": "I am for it!"
+					},
+					{
+						"de": "Wie hoch ist der Beitrag?",
+						"en": "How high is the fee?"
+					},
+					{
+						"de": "Wir suchen noch Leute.",
+						"en": "We are still looking for people."
+					},
+					{
+						"de": "Das schaffen wir zusammen.",
+						"en": "We will manage that together."
 					}
 				]
 			},
@@ -8087,7 +10502,7 @@
 									"text": "Verb"
 								},
 								{
-									"text": "+"
+									"text": "Präposition + Fall"
 								},
 								{
 									"text": "",
@@ -8097,28 +10512,43 @@
 							"rows": [
 								[
 									"sich bewerben",
-									"um + den",
+									"um + Akk.",
 									"apply for"
 								],
 								[
 									"Angst haben",
-									"vor + dem",
+									"vor + Dat.",
 									"be afraid of"
 								],
 								[
 									"teilnehmen",
-									"an + dem",
+									"an + Dat.",
 									"take part in"
 								],
 								[
 									"sich beschweren",
-									"über + den",
+									"über + Akk.",
 									"complain about"
 								],
 								[
 									"sich kümmern",
-									"um + den",
+									"um + Akk.",
 									"look after"
+								],
+								[
+									"sich interessieren",
+									"für + Akk.",
+									"be interested in"
+								],
+								[
+									"achten",
+									"auf + Akk.",
+									"pay attention to"
+								],
+								[
+									"sich erinnern",
+									"an + Akk.",
+									"remember"
 								]
 							],
 							"note": "Du kennst schon: warten auf, denken an, sich freuen auf."
@@ -8183,7 +10613,8 @@
 									"result": "daran",
 									"en": "of it, on it"
 								}
-							]
+							],
+							"note": "Beginnt die Präposition mit einem Vokal (a, e, i, o, u), kommt ein r: da + r + auf = darauf; da + für = dafür. Genauso: wo + r + an = woran; wo + für = wofür."
 						},
 						{
 							"kind": "words",
@@ -8378,7 +10809,7 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "That’s the colleague I work with.",
+							"prompt": "That’s the colleague I work with. (arbeiten)",
 							"answer": "Das ist der Kollege, mit dem ich arbeite."
 						}
 					],
@@ -8467,8 +10898,8 @@
 							"answer": "Er hat Angst vor dem Hund."
 						},
 						{
-							"prompt": "Hast du dich für die Stelle beworben?",
-							"answer": "Hast du dich um die Stelle beworben?"
+							"prompt": "Sie kümmert sich für die Kinder.",
+							"answer": "Sie kümmert sich um die Kinder."
 						},
 						{
 							"prompt": "Der Nachbar beschwert sich für den Lärm.",
@@ -8484,10 +10915,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Eine Radio-Umfrage: Was machen die Leute in der Freizeit? Wer ist in einem Verein, und was sagen sie dazu?"
+				"intro": "Eine Radio-Umfrage auf der Straße: Drei Leute sagen, was sie in ihrer Freizeit machen und was sie gern öfter machen würden. Wer macht was, und warum klappt es nicht?"
 			},
 			"speak": {
-				"intro": "Deine Meinungen, Satz für Satz. Hör jeden Satz, sprich ihn nach und sag ihn über einen Verein, ein Team, einen Kollegen."
+				"intro": "Zwölf Sätze, mit denen man seine Meinung sagt (es geht um Homeoffice). Hör jeden Satz, sprich ihn nach und sag ihn dann noch einmal über einen Verein, ein Team oder einen Kollegen."
 			},
 			"canDo": [
 				"dem, der, denen im Relativsatz benutzen",
@@ -8509,7 +10940,7 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 40,
 						"y": 8,
 						"side": "right"
@@ -8536,7 +10967,7 @@
 						"de": "das Schild",
 						"pl": "-er",
 						"en": "sign",
-						"image": "schild",
+						"image": "bk_schild",
 						"x": 80,
 						"y": 46,
 						"side": "left"
@@ -8722,7 +11153,7 @@
 				"photo": "b2b11_verein_recht",
 				"caption": "Das Wichtigste vom „Vereinsrecht“",
 				"tall": true,
-				"intro": "Eine echte Seite aus einem alten Buch, das Beamten das Vereinsrecht erklärt. Sie ist schwer, in alter Schrift. Aber du brauchst nur vier Fakten. Schau ans Ende des Textes und such die Zahlwörter.",
+				"intro": "Eine echte Seite aus einem alten Buch, das Beamten das Vereinsrecht erklärt. Sie ist schwer, in alter Schrift. Aber du brauchst nur vier Fakten. Such im Text die Zahlwörter. Wörter: die Satzung = die Regeln vom Verein · das Amtsgericht = das Gericht in der Stadt (local court).",
 				"fact": "Die Buchstaben *e.V.* hinter dem Namen bedeuten noch immer, was hier steht: *eingetragener Verein*. Das Bürgerliche Gesetzbuch von 1900 hat das geregelt. Noch heute brauchst du sieben Unterschriften, und drei Mitglieder können einen Verein weiterführen.",
 				"tasks": [
 					{
@@ -8791,7 +11222,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben im Verein",
+						"items": [
+							{
+								"de": "gründen",
+								"en": "to found",
+								"eg": "Paula hat letztes Jahr einen Laufclub *gegründet*."
+							},
+							{
+								"de": "beitreten",
+								"en": "to join",
+								"eg": "Maya *tritt* dem Verein *bei*."
+							},
+							{
+								"de": "sich engagieren",
+								"en": "to get involved",
+								"eg": "Jonas *engagiert* sich für die Jugend."
+							},
+							{
+								"de": "sich versammeln",
+								"en": "to gather",
+								"eg": "Die Mitglieder *versammeln* sich im Vereinsheim."
+							},
+							{
+								"de": "unterstützen",
+								"en": "to support",
+								"eg": "Die Stadt *unterstützt* den Verein."
+							},
+							{
+								"de": "ausscheiden",
+								"en": "to leave (a group)",
+								"eg": "Max *scheidet* aus dem Verein *aus*."
+							},
+							{
+								"de": "sich einigen",
+								"en": "to agree",
+								"eg": "Wir *einigen* uns auf einen Termin."
+							}
+						]
+					},
+					{
+						"title": "Wie sind die Leute?",
+						"items": [
+							{
+								"de": "ehrenamtlich",
+								"en": "voluntary",
+								"eg": "Frau Huber arbeitet *ehrenamtlich*."
+							},
+							{
+								"de": "gesellig",
+								"en": "sociable",
+								"eg": "Max ist sehr *gesellig*."
+							},
+							{
+								"de": "gemeinnützig",
+								"en": "non-profit",
+								"eg": "Der Verein ist *gemeinnützig*."
+							},
+							{
+								"de": "tatkräftig",
+								"en": "energetic, hands-on",
+								"eg": "Paula ist immer *tatkräftig*."
+							},
+							{
+								"de": "engagiert",
+								"en": "committed",
+								"eg": "Der Trainer ist sehr *engagiert*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Mitgliedschaft",
+								"en": "membership",
+								"eg": "Die *Mitgliedschaft* kostet zehn Euro im Monat.",
+								"pl": "die Mitgliedschaften"
+							},
+							{
+								"de": "die Satzung",
+								"en": "statutes",
+								"eg": "In der *Satzung* stehen die Regeln.",
+								"pl": "die Satzungen"
+							},
+							{
+								"de": "die Hauptversammlung",
+								"en": "general meeting",
+								"eg": "Die *Hauptversammlung* ist im März.",
+								"pl": "die Hauptversammlungen"
+							},
+							{
+								"de": "das Ehrenamt",
+								"en": "voluntary post",
+								"eg": "Das *Ehrenamt* macht mir Freude.",
+								"pl": "die Ehrenämter"
+							},
+							{
+								"de": "der Kassenwart",
+								"en": "treasurer",
+								"eg": "Der *Kassenwart* zählt jeden Euro.",
+								"pl": "die Kassenwarte"
+							},
+							{
+								"de": "das Vereinsheim",
+								"en": "clubhouse",
+								"eg": "Im *Vereinsheim* gibt es Kaffee und Kuchen.",
+								"pl": "die Vereinsheime"
+							},
+							{
+								"de": "die Gemeinschaft",
+								"en": "community",
+								"eg": "Im Verein spürt man die *Gemeinschaft*.",
+								"pl": "die Gemeinschaften"
+							},
+							{
+								"de": "der Nachwuchs",
+								"en": "young members",
+								"eg": "Der Verein sucht *Nachwuchs*.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: gegründet · beitreten · Ehrenamt · Hauptversammlung · Kassenwart · gesellig.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Vor fünfzig Jahren hat Max’ Opa den Chor",
+							"after": ".",
+							"answer": "gegründet"
+						},
+						{
+							"before": "Lena möchte dem Verein",
+							"after": ".",
+							"answer": "beitreten"
+						},
+						{
+							"before": "Jonas hilft ohne Bezahlung. Er hat ein",
+							"after": ".",
+							"answer": "Ehrenamt"
+						},
+						{
+							"before": "Einmal im Jahr kommen alle Mitglieder zur",
+							"after": ".",
+							"answer": "Hauptversammlung"
+						},
+						{
+							"before": "Der",
+							"after": "verwaltet das Geld des Vereins.",
+							"answer": "Kassenwart"
+						},
+						{
+							"before": "Max ist sehr",
+							"after": ": Er feiert gern mit vielen Leuten.",
+							"answer": "gesellig"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2, 3, 5, 6 und 7, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich",
+							"options": [
+								"werde",
+								"wurde"
+							],
+							"after": "morgen früh aufstehen.",
+							"answer": "werde"
+						},
+						{
+							"before": "Er",
+							"options": [
+								"wird",
+								"werden"
+							],
+							"after": "wohl krank sein.",
+							"answer": "wird"
+						},
+						{
+							"before": "Wenn ich mehr Geld",
+							"options": [
+								"hätte",
+								"hatte"
+							],
+							"after": ", würde ich ein Haus kaufen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Wenn Max hier",
+							"options": [
+								"wäre",
+								"war"
+							],
+							"after": ", würde er helfen.",
+							"answer": "wäre"
+						},
+						{
+							"before": "Ich würde gern nach Wien",
+							"options": [
+								"fahren",
+								"gefahren"
+							],
+							"after": ".",
+							"answer": "fahren"
+						},
+						{
+							"before": "Die",
+							"options": [
+								"kleine",
+								"kleinen"
+							],
+							"after": "Katze schläft.",
+							"answer": "kleine"
+						},
+						{
+							"before": "Ich trinke gern",
+							"options": [
+								"kalte",
+								"kalten"
+							],
+							"after": "Milch.",
+							"answer": "kalte"
+						},
+						{
+							"before": "Ich kenne den",
+							"options": [
+								"netten",
+								"nette"
+							],
+							"after": "Mann.",
+							"answer": "netten"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Nachricht an den Chor",
+					"intro": "Du möchtest in einen Verein eintreten und schreibst dem Vorstand. Lies zuerst Mayas Nachricht.",
+					"model": {
+						"by": "Maya schreibt an Frau Huber",
+						"de": "Liebe Frau Huber, ich möchte gern in den Chor eintreten. Ich singe schon lange mit einer Freundin, mit der ich auch Gitarre spiele. Ich freue mich auf die Proben und interessiere mich für die Konzerte. Worauf muss ich bei der Anmeldung achten? Über eine Antwort würde ich mich freuen. Viele Grüße, Maya"
+					},
+					"task": {
+						"title": "Dein Brief an einen Verein",
+						"instruction": "Vier Sätze: Du willst eintreten, du nennst eine Person und zwei Dinge, die dich interessieren.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich möchte gern in den Verein eintreten. Ich kenne einen Mann, mit dem ich schon lange Fußball spiele. Ich freue mich auf das Training. Ich interessiere mich für die Jugendarbeit.",
+						"items": [
+							{
+								"before": "Ich möchte gern in den Verein",
+								"after": ""
+							},
+							{
+								"before": "Ich kenne einen Mann, mit dem",
+								"after": ""
+							},
+							{
+								"before": "Ich freue mich auf",
+								"after": ""
+							},
+							{
+								"before": "Ich interessiere mich für",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Das Relativpronomen steht wie der Artikel im Fall: der Mann, mit *dem* ich spreche; die Frau, mit *der* ich spreche.",
+						"Die Präposition steht vor dem Pronomen: eine Freundin, *mit der* ich singe.",
+						"Verben mit Präposition: für Dinge *da-/wo-*, für Personen *auf wen*: Ich freue mich *darauf*. Ich warte *auf dich*."
+					]
+				}
+			}
 		},
 		{
 			"id": "wegen",
@@ -8800,7 +11513,7 @@
 			"subtitle": "Wessen: der Genitiv und die Präpositionen dazu",
 			"accent": "terracotta",
 			"quiz": "quest_b1_1_genitiv",
-			"listenQuiz": "quest_b1_1_lesen_studium",
+			"listenQuiz": "quest_b1_1_hoeren_elternzeit",
 			"speakQuiz": "quest_b1_1_sprechen_kurzcheck",
 			"appQuizzes": {
 				"woerter": [
@@ -8847,9 +11560,21 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_b1_1_sprechen_kurzcheck",
+						"quiz": "quest_b1_1_genitiv",
 						"for": "Übung 4 · Sag es anders",
-						"note": "Ein kurzer Sprech-Check mit deinem eigenen KI-Assistenten."
+						"note": "Wegen, trotz, während: der Genitiv in Sätzen."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_relativ_praep",
+						"for": "Weißt du noch? · Kapitel 8",
+						"note": "Die Regel aus Kapitel 8 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -8873,7 +11598,7 @@
 							},
 							{
 								"de": "der Bagger",
-								"pl": "–",
+								"pl": "die Bagger",
 								"en": "digger",
 								"image": "bagger"
 							},
@@ -8891,7 +11616,7 @@
 							},
 							{
 								"de": "der Bauarbeiter",
-								"pl": "–",
+								"pl": "die Bauarbeiter",
 								"en": "builder"
 							},
 							{
@@ -8904,7 +11629,7 @@
 								"de": "das Absperrband",
 								"pl": "die Absperrbänder",
 								"en": "barrier tape",
-								"image": "absperrband"
+								"image": "bk_absperrband"
 							},
 							{
 								"de": "das Geschäft",
@@ -8920,11 +11645,11 @@
 								"de": "das Schild",
 								"pl": "-er",
 								"en": "sign",
-								"image": "schild"
+								"image": "bk_schild"
 							},
 							{
 								"de": "der Bürgermeister",
-								"pl": "–",
+								"pl": "die Bürgermeister",
 								"en": "mayor"
 							},
 							{
@@ -8974,7 +11699,7 @@
 								"de": "das Wetter",
 								"pl": "–",
 								"en": "weather",
-								"image": "wetter"
+								"image": "bk_wetter"
 							},
 							{
 								"de": "wegen",
@@ -9018,16 +11743,50 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Hier ist leider gesperrt.",
+						"en": "Sorry, it is closed here."
+					},
+					{
+						"de": "Wie komme ich an der Baustelle vorbei?",
+						"en": "How do I get past the roadworks?"
+					},
+					{
+						"de": "Wie lange dauert das noch?",
+						"en": "How much longer will this take?"
+					},
+					{
+						"de": "Gibt es eine Umleitung?",
+						"en": "Is there a diversion?"
+					},
+					{
+						"de": "Der Bus fällt aus.",
+						"en": "The bus is cancelled."
+					},
+					{
+						"de": "Das ist ja nervig!",
+						"en": "That is really annoying!"
+					},
+					{
+						"de": "Ich komme leider zu spät.",
+						"en": "Sorry, I will be late."
+					},
+					{
+						"de": "Das Geschäft ist vorübergehend zu.",
+						"en": "The shop is closed for the time being."
+					}
 				]
 			},
 			"grammar": [
 				{
 					"heading": "Wessen?",
-					"subheading": "Die vierte Zeile: des …-s, der",
+					"subheading": "Der vierte Fall: des …-s, der",
 					"blocks": [
 						{
 							"kind": "table",
-							"title": "Die vierte Zeile: wessen?",
+							"title": "Der vierte Fall: wessen?",
 							"genders": true,
 							"head": [
 								{
@@ -9342,7 +12101,7 @@
 			],
 			"practise": [
 				{
-					"title": "Whose?",
+					"title": "Wessen?",
 					"instruction": "Schreib es mit dem Genitiv.",
 					"kind": "gaps",
 					"items": [
@@ -9455,7 +12214,7 @@
 					"items": [
 						{
 							"prompt": "closed because of illness",
-							"answer": "Wegen Krankheit geschlossen"
+							"answer": "Wegen Krankheit geschlossen (auch richtig: Wegen der Krankheit geschlossen)"
 						},
 						{
 							"prompt": "closed because of the holiday",
@@ -9469,10 +12228,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Text über ein Semester im Ausland. Achte auf wegen, trotz und während, und darauf, warum Studenten gehen."
+				"intro": "Ein Radiofeature über die Elternzeit: Mütter und Väter dürfen nach der Geburt zu Hause bleiben. Hör zu und achte auf den Genitiv, zum Beispiel während der Elternzeit."
 			},
 			"speak": {
-				"intro": "Warum ist etwas ausgefallen? Beschreib dem Tutor deine Straße: Was bauen sie, und warum dauert es so lange?"
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was wird in deiner Straße gebaut, und was würdest du ändern?"
 			},
 			"canDo": [
 				"mit dem Genitiv sagen, wem etwas gehört",
@@ -9503,14 +12262,14 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 66,
 						"y": 24,
 						"side": "left"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 62,
@@ -9521,7 +12280,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 52,
 						"y": 52,
 						"side": "right"
@@ -9776,7 +12535,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben an der Baustelle",
+						"items": [
+							{
+								"de": "absperren",
+								"en": "to cordon off",
+								"eg": "Die Polizei *sperrt* die Straße *ab*."
+							},
+							{
+								"de": "abreißen",
+								"en": "to tear down",
+								"eg": "Man *reißt* das alte Haus *ab*."
+							},
+							{
+								"de": "sanieren",
+								"en": "to renovate (a building)",
+								"eg": "Die Stadt *saniert* die Schule."
+							},
+							{
+								"de": "umleiten",
+								"en": "to divert",
+								"eg": "Man *leitet* den Verkehr *um*."
+							},
+							{
+								"de": "renovieren",
+								"en": "to redecorate",
+								"eg": "Wir *renovieren* die Wohnung im Sommer."
+							},
+							{
+								"de": "behindern",
+								"en": "to obstruct",
+								"eg": "Der Bagger *behindert* die Fußgänger."
+							},
+							{
+								"de": "genehmigen",
+								"en": "to approve",
+								"eg": "Das Amt *genehmigt* den Umbau."
+							}
+						]
+					},
+					{
+						"title": "Wie ist es dort?",
+						"items": [
+							{
+								"de": "unpassierbar",
+								"en": "impassable",
+								"eg": "Die Straße ist *unpassierbar*."
+							},
+							{
+								"de": "baufällig",
+								"en": "dilapidated",
+								"eg": "Das alte Haus ist *baufällig*."
+							},
+							{
+								"de": "vorübergehend",
+								"en": "temporary",
+								"eg": "Die Ampel ist nur *vorübergehend* hier."
+							},
+							{
+								"de": "wacklig",
+								"en": "wobbly",
+								"eg": "Das Gerüst sieht *wacklig* aus."
+							},
+							{
+								"de": "staubig",
+								"en": "dusty",
+								"eg": "Die Straße ist ganz *staubig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Schutt",
+								"en": "rubble",
+								"eg": "Der *Schutt* liegt auf dem Gehweg.",
+								"pl": "–"
+							},
+							{
+								"de": "der Staub",
+								"en": "dust",
+								"eg": "Überall liegt *Staub*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Genehmigung",
+								"en": "permit",
+								"eg": "Für den Umbau braucht man eine *Genehmigung*.",
+								"pl": "die Genehmigungen"
+							},
+							{
+								"de": "der Anwohner",
+								"en": "resident",
+								"eg": "Die *Anwohner* beschweren sich.",
+								"pl": "die Anwohner"
+							},
+							{
+								"de": "der Gehweg",
+								"en": "pavement",
+								"eg": "Auf dem *Gehweg* liegen Steine.",
+								"pl": "die Gehwege"
+							},
+							{
+								"de": "die Sperrung",
+								"en": "closure",
+								"eg": "Die *Sperrung* dauert eine Woche.",
+								"pl": "die Sperrungen"
+							},
+							{
+								"de": "die Störung",
+								"en": "disruption, fault",
+								"eg": "Die *Störung* dauert noch eine Stunde.",
+								"pl": "die Störungen"
+							},
+							{
+								"de": "das Hindernis",
+								"en": "obstacle",
+								"eg": "Ein Auto ist ein *Hindernis* auf dem Gehweg.",
+								"pl": "die Hindernisse"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: umleiten · Schutt · Anwohner · Störung · baufällig · Genehmigung.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Wegen der Baustelle muss die Polizei den Verkehr",
+							"after": ".",
+							"answer": "umleiten"
+						},
+						{
+							"before": "Auf der Baustelle liegt viel",
+							"after": ".",
+							"answer": "Schutt"
+						},
+						{
+							"before": "Die",
+							"after": "sind müde, denn der Bagger ist schon früh am Morgen laut.",
+							"answer": "Anwohner"
+						},
+						{
+							"before": "Die Ampel funktioniert nicht, wir haben eine",
+							"after": ".",
+							"answer": "Störung"
+						},
+						{
+							"before": "Das alte Haus ist",
+							"after": ": Man darf nicht hinein.",
+							"answer": "baufällig"
+						},
+						{
+							"before": "Ohne eine",
+							"after": "darf hier niemand bauen.",
+							"answer": "Genehmigung"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2 und 5 bis 8, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das ist der Kollege,",
+							"options": [
+								"mit dem",
+								"mit der"
+							],
+							"after": "ich arbeite.",
+							"answer": "mit dem"
+						},
+						{
+							"before": "Die Frau,",
+							"options": [
+								"mit der",
+								"mit dem"
+							],
+							"after": "ich spreche, ist nett.",
+							"answer": "mit der"
+						},
+						{
+							"before": "Ich warte",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "den Bus.",
+							"answer": "auf"
+						},
+						{
+							"before": "Ich ärgere mich",
+							"options": [
+								"über",
+								"auf"
+							],
+							"after": "das Wetter.",
+							"answer": "über"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"werde",
+								"wird"
+							],
+							"after": "dich anrufen.",
+							"answer": "werde"
+						},
+						{
+							"before": "Wenn ich Zeit",
+							"options": [
+								"hätte",
+								"hatte"
+							],
+							"after": ", würde ich helfen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"würde",
+								"wurde"
+							],
+							"after": "gern ein Eis essen.",
+							"answer": "würde"
+						},
+						{
+							"before": "Die",
+							"options": [
+								"neue",
+								"neuen"
+							],
+							"after": "Straße ist breit.",
+							"answer": "neue"
+						}
+					]
+				},
+				"write": {
+					"title": "Warum ich zu spät komme",
+					"intro": "Du schreibst einer Freundin, warum du zu spät kommst. Lies zuerst die Nachricht von Max.",
+					"model": {
+						"by": "Max schreibt an Lena",
+						"de": "Hallo Lena, ich komme leider später. Wegen der Baustelle ist unsere Straße gesperrt, und der Bus hat Verspätung. Trotz des Lärms habe ich gut geschlafen, aber jetzt warte ich schon eine Stunde. Während der Sperrung fährt der Bus über die Umleitung. Das Auto meines Nachbarn steht auch im Stau. Bis gleich, Max"
+					},
+					"task": {
+						"title": "Warum ich zu spät komme",
+						"instruction": "Vier Sätze mit wegen, trotz, während und einem Besitzer.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Wegen des Staus komme ich später. Trotz der Verspätung bin ich gut gelaunt. Während des Wartens lese ich ein Buch. Das Auto meines Bruders steht auch im Stau.",
+						"items": [
+							{
+								"before": "Wegen des",
+								"after": ""
+							},
+							{
+								"before": "Trotz der",
+								"after": ""
+							},
+							{
+								"before": "Während des",
+								"after": ""
+							},
+							{
+								"before": "Das Auto meines",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Nach *wegen*, *trotz*, *während* und *statt* steht der Genitiv: *wegen der* Baustelle.",
+						"Maskulin und neutral bekommen -s oder -es: der Lärm → *des Lärms*, das Haus → *des Hauses*.",
+						"Beim Sprechen sagt man oft *von* + Dativ: das Auto *von meinem* Nachbarn = das Auto *meines* Nachbarn."
+					]
+				}
+			}
 		},
 		{
 			"id": "grenze",
@@ -9785,7 +12826,7 @@
 			"subtitle": "Einmal oder jedes Mal, obwohl und falls",
 			"accent": "mustard",
 			"quiz": "quest_b1_1_konjunktionen",
-			"listenQuiz": "quest_b1_1_lesen_arbeit",
+			"listenQuiz": "quest_b1_1_hoeren_fachkraft",
 			"speakQuiz": "quest_b1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -9797,9 +12838,9 @@
 				],
 				"lesen": [
 					{
-						"quiz": "quest_b1_1_hoeren_fachkraft",
+						"quiz": "quest_b1_1_konjunktionen",
 						"for": "Tante Gerda und die Bananen",
-						"note": "Rafael erzählt, warum er geblieben ist: Hör zu und beantworte 8 Fragen."
+						"note": "Als, wenn, obwohl: Satz für Satz, sofort korrigiert."
 					}
 				],
 				"grammatik-1": [
@@ -9841,6 +12882,18 @@
 						"for": "Übung 5 · Welches Wort?",
 						"note": "Erzählen und meinen, laut, mit deinem eigenen KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_genitiv",
+						"for": "Weißt du noch? · Kapitel 9",
+						"note": "Die Regel aus Kapitel 9 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -9872,7 +12925,7 @@
 								"de": "der Soldat",
 								"pl": "-en",
 								"en": "soldier",
-								"image": "polizist"
+								"image": "bk_soldat"
 							},
 							{
 								"de": "der Pass",
@@ -9932,7 +12985,7 @@
 								"de": "die Mauer",
 								"pl": "-n",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_mauer"
 							}
 						]
 					},
@@ -9943,7 +12996,7 @@
 								"de": "die Kindheit",
 								"pl": "–",
 								"en": "childhood",
-								"image": "kindheit"
+								"image": "bk_kindheit"
 							},
 							{
 								"de": "die Tante",
@@ -9953,7 +13006,7 @@
 							},
 							{
 								"de": "der Onkel",
-								"pl": "–",
+								"pl": "die Onkel",
 								"en": "uncle",
 								"image": "onkel"
 							},
@@ -10016,6 +13069,40 @@
 								"en": "secretly"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Damals war das anders.",
+						"en": "Back then it was different."
+					},
+					{
+						"de": "Weißt du noch?",
+						"en": "Do you remember?"
+					},
+					{
+						"de": "Das habe ich nie vergessen.",
+						"en": "I have never forgotten that."
+					},
+					{
+						"de": "Erzähl mal, wie war das?",
+						"en": "Tell me, what was that like?"
+					},
+					{
+						"de": "Das durfte man nicht.",
+						"en": "You were not allowed to."
+					},
+					{
+						"de": "Zum Glück ist das vorbei.",
+						"en": "Luckily that is over."
+					},
+					{
+						"de": "Ich erinnere mich genau.",
+						"en": "I remember exactly."
+					},
+					{
+						"de": "Das ist lange her.",
+						"en": "That was a long time ago."
 					}
 				]
 			},
@@ -10231,7 +13318,7 @@
 									"example": "…, falls es regnet."
 								},
 								"no": {
-									"answer": "trotzdem · deshalb",
+									"answer": "trotzdem · deshalb · denn",
 									"example": "Trotzdem gehen wir."
 								}
 							}
@@ -10261,6 +13348,11 @@
 									"obwohl",
 									"trotzdem",
 									"although — all the same"
+								],
+								[
+									"–",
+									"denn",
+									"because (das Verb bleibt an Position 2, wie nach und, aber)"
 								],
 								[
 									"da",
@@ -10393,7 +13485,7 @@
 					"items": [
 						{
 							"before": "",
-							"after": "ich Zeit habe, lese ich.",
+							"after": "ich Zeit habe, lese ich. (jedes Mal)",
 							"answer": "Wenn"
 						},
 						{
@@ -10403,7 +13495,7 @@
 						},
 						{
 							"before": "Wir gehen spazieren,",
-							"after": "es kalt ist.",
+							"after": "es regnet. (Gegensatz)",
 							"answer": "obwohl"
 						},
 						{
@@ -10483,12 +13575,12 @@
 					"items": [
 						{
 							"before": "Nimm einen Schirm mit,",
-							"after": "es später regnet.",
+							"after": "es später regnet. (in case)",
 							"answer": "falls"
 						},
 						{
 							"before": "",
-							"after": "ich kein Auto habe, fahre ich mit dem Rad.",
+							"after": "ich kein Auto habe, fahre ich mit dem Rad. (as)",
 							"answer": "Da"
 						},
 						{
@@ -10570,10 +13662,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Text über Homeoffice. Achte auf als, wenn und obwohl, und sag jeden Grund mit deinen Worten."
+				"intro": "Ein Radiointerview mit Rafael, einem Elektriker aus Spanien. Er erzählt, wie er nach Deutschland kam und wie es ihm geht. Hör zu und achte auf als und obwohl."
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor aus deiner Kindheit: Was ist einmal passiert, und was jedes Mal?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch aus deiner Kindheit: Was ist einmal passiert, und was jedes Mal?"
 			},
 			"canDo": [
 				"als und wenn unterscheiden",
@@ -10762,7 +13854,7 @@
 						]
 					},
 					{
-						"title": "Als oder wenn?",
+						"title": "Als, wenn, obwohl, trotzdem",
 						"instruction": "Ergänze aus dem Text.",
 						"kind": "gaps",
 						"items": [
@@ -10805,7 +13897,7 @@
 						"items": [
 							{
 								"prompt": "military area",
-								"answer": "militaerischer Bereich"
+								"answer": "militaerischer Bereich (oder: militärischer Bereich)"
 							},
 							{
 								"prompt": "unauthorized entry is prohibited",
@@ -10864,7 +13956,7 @@
 							},
 							{
 								"before": "",
-								"after": "das verboten war, habe ich fotografiert.",
+								"after": "es verboten war, habe ich fotografiert. (Gegensatz)",
 								"answer": "Obwohl"
 							},
 							{
@@ -10876,7 +13968,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben an der Grenze",
+						"items": [
+							{
+								"de": "passieren",
+								"en": "to pass through",
+								"eg": "Wir durften die Grenze nicht *passieren*."
+							},
+							{
+								"de": "ausreisen",
+								"en": "to leave the country",
+								"eg": "Viele wollten aus dem Land *ausreisen*."
+							},
+							{
+								"de": "bewachen",
+								"en": "to guard",
+								"eg": "Soldaten *bewachen* den Zaun."
+							},
+							{
+								"de": "abriegeln",
+								"en": "to seal off",
+								"eg": "Soldaten *riegeln* die Straße *ab*."
+							},
+							{
+								"de": "zurückkehren",
+								"en": "to return",
+								"eg": "Nach vielen Jahren *kehrte* er *zurück*."
+							},
+							{
+								"de": "schmuggeln",
+								"en": "to smuggle",
+								"eg": "Niemand darf Waren *schmuggeln*."
+							},
+							{
+								"de": "sich trauen",
+								"en": "to dare",
+								"eg": "Ich *traute* mich nicht, ihn zu fragen."
+							}
+						]
+					},
+					{
+						"title": "Wie war das?",
+						"items": [
+							{
+								"de": "bedrohlich",
+								"en": "threatening",
+								"eg": "Der Turm sah *bedrohlich* aus."
+							},
+							{
+								"de": "wachsam",
+								"en": "watchful",
+								"eg": "Die Soldaten waren immer *wachsam*."
+							},
+							{
+								"de": "furchtlos",
+								"en": "fearless",
+								"eg": "Der Junge war *furchtlos*."
+							},
+							{
+								"de": "öde",
+								"en": "bleak",
+								"eg": "Das Land hinter dem Zaun war *öde*."
+							},
+							{
+								"de": "schaurig",
+								"en": "eerie",
+								"eg": "Nachts war der Wald *schaurig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Grenzkontrolle",
+								"en": "border check",
+								"eg": "Die *Grenzkontrolle* dauerte zwei Stunden.",
+								"pl": "die Grenzkontrollen"
+							},
+							{
+								"de": "die Flucht",
+								"en": "escape, flight",
+								"eg": "Die *Flucht* war gefährlich.",
+								"pl": "–"
+							},
+							{
+								"de": "der Grenzübergang",
+								"en": "border crossing",
+								"eg": "Am *Grenzübergang* warteten viele Autos.",
+								"pl": "die Grenzübergänge"
+							},
+							{
+								"de": "der Stacheldraht",
+								"en": "barbed wire",
+								"eg": "Der *Stacheldraht* ist scharf.",
+								"pl": "–"
+							},
+							{
+								"de": "die Sehnsucht",
+								"en": "longing",
+								"eg": "Er hatte *Sehnsucht* nach seiner Familie.",
+								"pl": "–"
+							},
+							{
+								"de": "die Ausreise",
+								"en": "leaving the country",
+								"eg": "Die *Ausreise* war lange verboten.",
+								"pl": "die Ausreisen"
+							},
+							{
+								"de": "das Versteck",
+								"en": "hiding place",
+								"eg": "Das *Versteck* lag im Wald.",
+								"pl": "die Verstecke"
+							},
+							{
+								"de": "der Schlagbaum",
+								"en": "barrier",
+								"eg": "Der *Schlagbaum* ging langsam hoch.",
+								"pl": "die Schlagbäume"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: passieren · bewacht · Grenzkontrolle · schaurig · Versteck · Stacheldraht.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ohne Papiere konnte man die Grenze nicht",
+							"after": ".",
+							"answer": "passieren"
+						},
+						{
+							"before": "Tag und Nacht standen Soldaten da und haben den Zaun",
+							"after": ".",
+							"answer": "bewacht"
+						},
+						{
+							"before": "An der",
+							"after": "mussten alle Autos warten.",
+							"answer": "Grenzkontrolle"
+						},
+						{
+							"before": "Im Dunkeln hörte man seltsame Geräusche. Der Wald war",
+							"after": ".",
+							"answer": "schaurig"
+						},
+						{
+							"before": "Im Wald hatten die Kinder ein",
+							"after": ".",
+							"answer": "Versteck"
+						},
+						{
+							"before": "Auf dem Zaun lag scharfer",
+							"after": ".",
+							"answer": "Stacheldraht"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 5 bis 9, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Wegen",
+							"options": [
+								"des Staus",
+								"dem Stau"
+							],
+							"after": "komme ich später.",
+							"answer": "des Staus"
+						},
+						{
+							"before": "Das Haus",
+							"options": [
+								"meines",
+								"meinem"
+							],
+							"after": "Onkels ist groß.",
+							"answer": "meines"
+						},
+						{
+							"before": "Das ist der Mann,",
+							"options": [
+								"mit dem",
+								"mit den"
+							],
+							"after": "ich arbeite.",
+							"answer": "mit dem"
+						},
+						{
+							"before": "Ich warte",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "den Bus.",
+							"answer": "auf"
+						},
+						{
+							"before": "Ich freue mich",
+							"options": [
+								"auf",
+								"für"
+							],
+							"after": "die Ferien.",
+							"answer": "auf"
+						},
+						{
+							"before": "Es",
+							"options": [
+								"wird",
+								"werden"
+							],
+							"after": "wohl regnen.",
+							"answer": "wird"
+						},
+						{
+							"before": "Wenn ich Zeit",
+							"options": [
+								"hätte",
+								"hatte"
+							],
+							"after": ", würde ich helfen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"würde",
+								"wurde"
+							],
+							"after": "gern ein Eis essen.",
+							"answer": "würde"
+						}
+					]
+				},
+				"write": {
+					"title": "Meine Kindheit",
+					"intro": "Du erzählst einem Freund von deiner Kindheit. Lies zuerst Lenas Nachricht: Sie erzählt von der Kindheit ihrer Oma. Dann schreib über dich.",
+					"model": {
+						"by": "Lena schreibt an Max",
+						"de": "Als meine Oma klein war, hat sie in einem Dorf an der Grenze gewohnt. Immer wenn sie ihre Schwester sehen wollte, ist sie auf den Berg gegangen. Obwohl es verboten war, hat sie ihr gewinkt. Falls du mich besuchst, zeige ich dir das Dorf. Da es dort so ruhig ist, bleibst du bestimmt gern. Liebe Grüße, Lena"
+					},
+					"task": {
+						"title": "Meine Kindheit",
+						"instruction": "Vier Sätze: ein Mal, jedes Mal, ein Gegensatz und eine Bedingung.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Als ich klein war, habe ich in einem Dorf gewohnt. Wenn ich Ferien hatte, bin ich zu meiner Oma gefahren. Obwohl es verboten war, haben wir im Wald gespielt. Falls du mich besuchst, zeige ich dir das Dorf.",
+						"items": [
+							{
+								"before": "Als ich klein war,",
+								"after": ""
+							},
+							{
+								"before": "Wenn ich Ferien hatte,",
+								"after": ""
+							},
+							{
+								"before": "Obwohl es verboten war,",
+								"after": ""
+							},
+							{
+								"before": "Falls du mich besuchst,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*Als* für ein Mal, *wenn* für jedes Mal: *Als* ich zehn war, … / Immer *wenn* ich Zeit hatte, …",
+						"*Obwohl* schickt das Verb ans Ende, *trotzdem* nicht: *Obwohl* es regnet, gehe ich. / Es regnet, *trotzdem gehe* ich.",
+						"Nach *falls* und *da* steht das Verb am Ende: *Falls* du Zeit *hast*, … / *Da* es so ruhig *ist*, …"
+					]
+				}
+			}
 		},
 		{
 			"id": "studium",
@@ -10936,6 +14310,18 @@
 						"for": "Übung 5 · Auf Deutsch",
 						"note": "Über Pläne und Wünsche sprechen, laut, mit deinem KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_konjunktionen",
+						"for": "Weißt du noch? · Kapitel 10",
+						"note": "Die Regel aus Kapitel 10 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -10981,7 +14367,7 @@
 							},
 							{
 								"de": "das Semester",
-								"pl": "–",
+								"pl": "die Semester",
 								"en": "semester",
 								"image": "kalender"
 							},
@@ -11105,6 +14491,40 @@
 								"en": "without … -ing"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Was studierst du?",
+						"en": "What do you study?"
+					},
+					{
+						"de": "Wann ist die Prüfung?",
+						"en": "When is the exam?"
+					},
+					{
+						"de": "Ich schreibe gerade meine Hausarbeit.",
+						"en": "I am just writing my term paper."
+					},
+					{
+						"de": "Ich bin im dritten Semester.",
+						"en": "I am in my third semester."
+					},
+					{
+						"de": "Hast du die Vorlesung verpasst?",
+						"en": "Did you miss the lecture?"
+					},
+					{
+						"de": "Kann ich deine Notizen haben?",
+						"en": "Can I have your notes?"
+					},
+					{
+						"de": "Ich habe keine Lust, zu lernen.",
+						"en": "I do not feel like studying."
+					},
+					{
+						"de": "Viel Glück bei der Prüfung!",
+						"en": "Good luck with the exam!"
 					}
 				]
 			},
@@ -11300,7 +14720,7 @@
 								},
 								{
 									"kind": "slots",
-									"title": "um … zu: das Ziel",
+									"title": "um … zu: das Ziel · ohne … zu: etwas fehlt",
 									"rows": [
 										{
 											"cells": [
@@ -11317,7 +14737,23 @@
 													"de": "zu arbeiten.",
 													"hot": true
 												}
-											]
+											],
+											"en": "um … zu = in order to"
+										},
+										{
+											"cells": [
+												{
+													"de": "Er geht,"
+												},
+												{
+													"de": "ohne"
+												},
+												{
+													"de": "zu grüßen.",
+													"hot": true
+												}
+											],
+											"en": "ohne … zu = without …-ing"
 										}
 									]
 								}
@@ -11370,11 +14806,11 @@
 							{
 								"before": "Sie ging, ohne",
 								"options": [
-									"etwas",
-									"etwas zu"
+									"etwas zu sagen",
+									"etwas sagen"
 								],
-								"after": "zu sagen.",
-								"answer": "etwas"
+								"after": ".",
+								"answer": "etwas zu sagen"
 							},
 							{
 								"before": "Ich fahre hin, um dich",
@@ -11502,7 +14938,7 @@
 						},
 						{
 							"prompt": "Ich habe vergessen, zu anrufen.",
-							"answer": "Ich habe vergessen anzurufen."
+							"answer": "Ich habe vergessen, anzurufen. (Das Komma ist hier frei.)"
 						}
 					],
 					"cols": 1,
@@ -11528,10 +14964,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Was macht das International Office für Studenten, die ins Ausland wollen? Achte darauf: Was planen, versuchen, brauchen sie?"
+				"intro": "Ein Text über ein Semester im Ausland (Vorteile und Schwierigkeiten), mit sechs Fragen. Die Universität hilft den Studenten: Das passt zum International Office in diesem Kapitel. Achte am Ende auf Lenas Meinung."
 			},
 			"speak": {
-				"intro": "Sag dem Tutor deine Pläne: Ich habe vor, … Was hast du schon angefangen, was hast du vergessen?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Sag auch deine Pläne: Ich habe vor, … Was hast du schon angefangen, was hast du vergessen?"
 			},
 			"canDo": [
 				"zu nach Plänen und Versuchen benutzen",
@@ -11553,14 +14989,14 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 70,
 						"y": 4,
 						"side": "left"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 16,
@@ -11571,7 +15007,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 50,
 						"y": 30,
 						"side": "right"
@@ -11837,7 +15273,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben an der Uni",
+						"items": [
+							{
+								"de": "sich einschreiben",
+								"en": "to enrol",
+								"eg": "Maya hofft, sich bald für Medizin *einzuschreiben*."
+							},
+							{
+								"de": "bestehen",
+								"en": "to pass",
+								"eg": "Lena hat die Prüfung *bestanden*."
+							},
+							{
+								"de": "durchfallen",
+								"en": "to fail",
+								"eg": "Max ist beim ersten Versuch *durchgefallen*."
+							},
+							{
+								"de": "schwänzen",
+								"en": "to skip (class)",
+								"eg": "Man sollte die Vorlesung nicht *schwänzen*."
+							},
+							{
+								"de": "mitschreiben",
+								"en": "to take notes",
+								"eg": "Ich *schreibe* in der Vorlesung alles *mit*."
+							},
+							{
+								"de": "pauken",
+								"en": "to cram",
+								"eg": "Vor der Prüfung *paukt* Max Vokabeln."
+							},
+							{
+								"de": "vortragen",
+								"en": "to present",
+								"eg": "Maya *trägt* ihr Referat *vor*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist das Studium?",
+						"items": [
+							{
+								"de": "theoretisch",
+								"en": "theoretical",
+								"eg": "Die Vorlesung ist sehr *theoretisch*."
+							},
+							{
+								"de": "motiviert",
+								"en": "motivated",
+								"eg": "Paula ist eine sehr *motivierte* Studentin."
+							},
+							{
+								"de": "wissenschaftlich",
+								"en": "academic",
+								"eg": "Die Hausarbeit ist eine *wissenschaftliche* Arbeit."
+							},
+							{
+								"de": "überfordert",
+								"en": "overwhelmed",
+								"eg": "Im ersten Semester fühlt man sich oft *überfordert*."
+							},
+							{
+								"de": "selbstständig",
+								"en": "independent",
+								"eg": "Im Studium lernt man *selbstständig*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Abschluss",
+								"en": "degree, graduation",
+								"eg": "Nach dem *Abschluss* sucht Max einen Job.",
+								"pl": "die Abschlüsse"
+							},
+							{
+								"de": "das Seminar",
+								"en": "seminar",
+								"eg": "Das *Seminar* beginnt um zehn Uhr.",
+								"pl": "die Seminare"
+							},
+							{
+								"de": "die Klausur",
+								"en": "written exam",
+								"eg": "Nächste Woche schreibe ich eine *Klausur*.",
+								"pl": "die Klausuren"
+							},
+							{
+								"de": "der Studiengang",
+								"en": "degree programme",
+								"eg": "Der *Studiengang* dauert sechs Semester.",
+								"pl": "die Studiengänge"
+							},
+							{
+								"de": "das Referat",
+								"en": "presentation",
+								"eg": "Maya hält ein *Referat* über das Klima.",
+								"pl": "die Referate"
+							},
+							{
+								"de": "der Stundenplan",
+								"en": "timetable",
+								"eg": "Mein *Stundenplan* ist voll.",
+								"pl": "die Stundenpläne"
+							},
+							{
+								"de": "der Studienplatz",
+								"en": "place at university",
+								"eg": "Max hat einen *Studienplatz* in Köln bekommen.",
+								"pl": "die Studienplätze"
+							},
+							{
+								"de": "die Abgabe",
+								"en": "submission",
+								"eg": "Die *Abgabe* ist nur online möglich.",
+								"pl": "die Abgaben"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: einzuschreiben · bestanden · Referat · Klausur · theoretisch · Abgabe.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Max hat vergessen, sich rechtzeitig",
+							"after": ".",
+							"answer": "einzuschreiben"
+						},
+						{
+							"before": "Max hat gelernt und die Klausur gestern",
+							"after": ".",
+							"answer": "bestanden"
+						},
+						{
+							"before": "Jonas bereitet ein",
+							"after": "für das Seminar vor.",
+							"answer": "Referat"
+						},
+						{
+							"before": "Am Ende des Semesters schreiben wir in Statistik eine",
+							"after": ".",
+							"answer": "Klausur"
+						},
+						{
+							"before": "Die Vorlesung ist sehr",
+							"after": ": Es gibt kaum Beispiele.",
+							"answer": "theoretisch"
+						},
+						{
+							"before": "Die",
+							"after": "der Hausarbeit ist am Freitag.",
+							"answer": "Abgabe"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 2 und 6 bis 10, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "",
+							"options": [
+								"Als",
+								"Wenn"
+							],
+							"after": "ich zehn war, sind wir umgezogen.",
+							"answer": "Als"
+						},
+						{
+							"before": "Immer",
+							"options": [
+								"als",
+								"wenn"
+							],
+							"after": "ich Zeit habe, lese ich.",
+							"answer": "wenn"
+						},
+						{
+							"before": "",
+							"options": [
+								"Obwohl",
+								"Trotzdem"
+							],
+							"after": "es regnet, gehe ich spazieren.",
+							"answer": "Obwohl"
+						},
+						{
+							"before": "Wegen",
+							"options": [
+								"des",
+								"dem"
+							],
+							"after": "Regens bleiben wir zu Hause.",
+							"answer": "des"
+						},
+						{
+							"before": "Das ist der Kollege,",
+							"options": [
+								"mit dem",
+								"mit der"
+							],
+							"after": "ich arbeite.",
+							"answer": "mit dem"
+						},
+						{
+							"before": "Ich",
+							"options": [
+								"werde",
+								"wurde"
+							],
+							"after": "dich anrufen.",
+							"answer": "werde"
+						},
+						{
+							"before": "Wenn ich mehr Zeit",
+							"options": [
+								"hätte",
+								"hatte"
+							],
+							"after": ", würde ich reisen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Die",
+							"options": [
+								"alte",
+								"alten"
+							],
+							"after": "Frau wohnt nebenan.",
+							"answer": "alte"
+						}
+					]
+				},
+				"write": {
+					"title": "Meine Pläne fürs Studium",
+					"intro": "Du erzählst einer Freundin, was du vorhast und was du versuchst. Lies zuerst die Nachricht von Max.",
+					"model": {
+						"by": "Max schreibt an Maya",
+						"de": "Ich habe vor, im Herbst Informatik zu studieren. Ich versuche, vorher noch einen Kurs zu machen. Es ist nicht leicht, einen Platz zu bekommen. Ich habe leider vergessen, mich rechtzeitig anzumelden. Um den Studienplatz zu bekommen, schreibe ich morgen eine E-Mail, ohne lange zu warten. Drück mir die Daumen! Max"
+					},
+					"task": {
+						"title": "Meine Pläne",
+						"instruction": "Vier Sätze: ein Plan, ein Versuch, etwas Vergessenes und ein Ziel.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich habe vor, im Herbst nach Berlin zu ziehen. Ich versuche, eine Wohnung zu finden. Ich habe vergessen, den Vermieter anzurufen. Um besser zu lernen, gehe ich jeden Tag in die Bibliothek.",
+						"items": [
+							{
+								"before": "Ich habe vor,",
+								"after": ""
+							},
+							{
+								"before": "Ich versuche,",
+								"after": ""
+							},
+							{
+								"before": "Ich habe vergessen,",
+								"after": ""
+							},
+							{
+								"before": "Um besser zu lernen,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"*zu* steht vor dem Infinitiv am Ende: Ich habe vor, früh *zu* lernen.",
+						"Bei trennbaren Verben steht *zu* in der Mitte: Ich vergesse, dich *anzurufen*.",
+						"*um … zu* sagt wozu, *ohne … zu* sagt, was fehlt: *Um* Deutsch *zu* lernen, übe ich viel. Nach *müssen* und *wollen* kein *zu*: Ich will lernen."
+					]
+				}
+			}
 		},
 		{
 			"id": "wahl",
@@ -11846,7 +15564,7 @@
 			"subtitle": "E-Mails, formell und informell, und höfliche Fragen",
 			"accent": "blue",
 			"quiz": "quest_b1_1_email_redemittel",
-			"listenQuiz": "quest_b1_1_sprechen_meinung",
+			"listenQuiz": "quest_b1_1_hoeren_urlaub",
 			"speakQuiz": "quest_b1_1_sprechen_meinung",
 			"appQuizzes": {
 				"woerter": [
@@ -11897,6 +15615,18 @@
 						"for": "Übung 5 · Ein Brief an die Stadt",
 						"note": "Schreib deine eigene formelle E-Mail und lass sie von deinem KI-Assistenten prüfen."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_b1_1_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von B1.1: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_b1_1_infinitiv_zu",
+						"for": "Weißt du noch? · Kapitel 11",
+						"note": "Die Regel aus Kapitel 11 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -11910,13 +15640,12 @@
 								"de": "der Bundestag",
 								"pl": "–",
 								"en": "German parliament",
-								"image": "parlament"
+								"image": "bk_bundestag"
 							},
 							{
 								"de": "die Regierung",
 								"pl": "-en",
-								"en": "government",
-								"image": "regierung"
+								"en": "government"
 							},
 							{
 								"de": "die Partei",
@@ -11937,7 +15666,7 @@
 							},
 							{
 								"de": "der Stimmzettel",
-								"pl": "–",
+								"pl": "die Stimmzettel",
 								"en": "ballot paper",
 								"image": "cpd_stimmzettel"
 							},
@@ -11975,7 +15704,7 @@
 								"de": "die Mehrheit",
 								"pl": "-en",
 								"en": "majority",
-								"image": "mehrheit"
+								"image": "bk_mehrheit"
 							},
 							{
 								"de": "das Plakat",
@@ -12066,6 +15795,40 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Meiner Meinung nach stimmt das nicht.",
+						"en": "In my opinion that is not right."
+					},
+					{
+						"de": "Da bin ich anderer Meinung.",
+						"en": "I disagree."
+					},
+					{
+						"de": "Da haben Sie recht.",
+						"en": "You are right there."
+					},
+					{
+						"de": "Ich bin dafür.",
+						"en": "I am for it."
+					},
+					{
+						"de": "Ich habe eine Frage.",
+						"en": "I have a question."
+					},
+					{
+						"de": "Darf ich kurz etwas sagen?",
+						"en": "May I say something briefly?"
+					},
+					{
+						"de": "Das sehe ich genauso.",
+						"en": "I see it the same way."
+					},
+					{
+						"de": "Können Sie das bitte wiederholen?",
+						"en": "Could you repeat that, please?"
+					}
 				]
 			},
 			"grammar": [
@@ -12102,7 +15865,7 @@
 									"Vielen Dank im Voraus."
 								],
 								[
-									"Liebe Grüße · Dein Tom",
+									"Liebe Grüße · Viele Grüße · Dein Tom",
 									"Mit freundlichen Grüßen · Tomás Ruiz"
 								]
 							],
@@ -12417,20 +16180,20 @@
 				},
 				{
 					"title": "Höflich fragen",
-					"instruction": "Verpack die Frage: Können Sie mir sagen, …?",
+					"instruction": "Verpack die Frage: Könnten Sie mir sagen, …?",
 					"kind": "write",
 					"items": [
 						{
 							"prompt": "Wann fährt der Zug nach Köln ab?",
-							"answer": "Können Sie mir sagen, wann der Zug nach Köln abfährt?"
+							"answer": "Könnten Sie mir sagen, wann der Zug nach Köln abfährt?"
 						},
 						{
 							"prompt": "Ist das Museum am Montag geöffnet?",
-							"answer": "Können Sie mir sagen, ob das Museum am Montag geöffnet ist?"
+							"answer": "Könnten Sie mir sagen, ob das Museum am Montag geöffnet ist?"
 						},
 						{
 							"prompt": "Wie funktioniert der Fahrkartenautomat?",
-							"answer": "Können Sie mir sagen, wie der Fahrkartenautomat funktioniert?"
+							"answer": "Könnten Sie mir sagen, wie der Fahrkartenautomat funktioniert?"
 						}
 					],
 					"cols": 1
@@ -12501,10 +16264,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Meinungen, Satz für Satz. Hör jeden Satz, sprich ihn nach und gib dann deinen eigenen Grund."
+				"intro": "Yasmin ruft in der Personalabteilung an und stellt höfliche Fragen: „Könnten Sie mir sagen, wie viele Urlaubstage mir zustehen?“ Hör zu und achte auf die indirekten Fragen mit ob und mit wie, wann, was: Das Verb steht am Ende."
 			},
 			"speak": {
-				"intro": "Dieselben Sätze, aus deinem Mund: Sag, was du über etwas aus den Nachrichten denkst, und warum."
+				"intro": "Zwölf Sätze, mit denen man seine Meinung sagt: Hör jeden Satz und sprich ihn nach, bis er dir gehört. Sag dann, was du über etwas aus den Nachrichten denkst, und warum."
 			},
 			"canDo": [
 				"formelle und informelle Mails schreiben",
@@ -12533,7 +16296,7 @@
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 56,
@@ -12696,12 +16459,12 @@
 						"cols": 1,
 						"items": [
 							{
-								"prompt": "Hallo Frau Lang!",
+								"prompt": "Hallo Frau Dr. Lang!",
 								"answer": "Sehr geehrte Frau Dr. Lang,"
 							},
 							{
 								"prompt": "Wann machen Sie das?",
-								"answer": "Könnten Sie mir bitte mitteilen, wann das geändert wird?"
+								"answer": "Könnten Sie mir bitte mitteilen, wann Sie das machen?"
 							},
 							{
 								"prompt": "Tschüss!",
@@ -12714,7 +16477,7 @@
 			"document": {
 				"photo": "b2b11_wahl_zettel",
 				"caption": "Ein Stimmzettel: Wie wählt man?",
-				"intro": "Der Kopf eines echten Muster-Stimmzettels, Bezirkswahl in Sachsen 2025. *Amtlich* heißt offiziell. Offizieller wird Deutsch nicht. Diese Zeilen sagen genau, was du tun musst.",
+				"intro": "Der Kopf eines echten Muster-Stimmzettels, Landratswahl in Sachsen 2025. *Amtlich* heißt offiziell. Offizieller wird Deutsch nicht. Diese Zeilen sagen genau, was du tun musst.",
 				"fact": "Der Stimmzettel ist aus Papier. Abends zählen ihn Freiwillige aus der Nachbarschaft mit der Hand, öffentlich. Alle dürfen zuschauen. Das dauert ein paar Stunden und ist sehr schwer zu fälschen.",
 				"tasks": [
 					{
@@ -12784,7 +16547,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für den Brief",
+						"items": [
+							{
+								"de": "mitteilen",
+								"en": "to inform",
+								"eg": "Bitte *teilen* Sie mir den Termin *mit*."
+							},
+							{
+								"de": "anfragen",
+								"en": "to enquire",
+								"eg": "Ich *frage* beim Amt *an*."
+							},
+							{
+								"de": "sich bedanken",
+								"en": "to say thanks",
+								"eg": "Max *bedankt* sich für die Hilfe."
+							},
+							{
+								"de": "zustimmen",
+								"en": "to agree",
+								"eg": "Ich *stimme* dem Vorschlag *zu*."
+							},
+							{
+								"de": "widersprechen",
+								"en": "to contradict",
+								"eg": "Maya *widerspricht* dem Bürgermeister."
+							},
+							{
+								"de": "fordern",
+								"en": "to demand",
+								"eg": "Die Bürger *fordern* mehr Busse."
+							},
+							{
+								"de": "begründen",
+								"en": "to give reasons",
+								"eg": "Du musst deine Meinung *begründen*."
+							}
+						]
+					},
+					{
+						"title": "Wie schreibt man?",
+						"items": [
+							{
+								"de": "sachlich",
+								"en": "factual, calm",
+								"eg": "Die E-Mail ist kurz und *sachlich*."
+							},
+							{
+								"de": "respektvoll",
+								"en": "respectful",
+								"eg": "Max schreibt immer *respektvoll*."
+							},
+							{
+								"de": "knapp",
+								"en": "brief",
+								"eg": "Der Brief ist *knapp*."
+							},
+							{
+								"de": "ausführlich",
+								"en": "detailed",
+								"eg": "Sie hat *ausführlich* geantwortet."
+							},
+							{
+								"de": "überzeugend",
+								"en": "convincing",
+								"eg": "Das Argument ist *überzeugend*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "der Briefkopf",
+								"en": "letterhead",
+								"eg": "Name und Adresse stehen im *Briefkopf*.",
+								"pl": "die Briefköpfe"
+							},
+							{
+								"de": "die Grußformel",
+								"en": "closing phrase",
+								"eg": "„Mit freundlichen Grüßen“ ist eine *Grußformel*.",
+								"pl": "die Grußformeln"
+							},
+							{
+								"de": "das Anliegen",
+								"en": "concern, request",
+								"eg": "Ich habe ein *Anliegen*.",
+								"pl": "die Anliegen"
+							},
+							{
+								"de": "die Forderung",
+								"en": "demand",
+								"eg": "Die *Forderung* ist klar und sachlich.",
+								"pl": "die Forderungen"
+							},
+							{
+								"de": "die Begründung",
+								"en": "reasoning",
+								"eg": "Zu deiner Meinung gehört eine *Begründung*.",
+								"pl": "die Begründungen"
+							},
+							{
+								"de": "die Stellungnahme",
+								"en": "statement",
+								"eg": "Die Stadt schreibt eine *Stellungnahme*.",
+								"pl": "die Stellungnahmen"
+							},
+							{
+								"de": "die Rückmeldung",
+								"en": "feedback, reply",
+								"eg": "Ich warte auf Ihre *Rückmeldung*.",
+								"pl": "die Rückmeldungen"
+							},
+							{
+								"de": "der Adressat",
+								"en": "addressee",
+								"eg": "Der *Adressat* ist die Stadtverwaltung.",
+								"pl": "die Adressaten"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: mitteilen · Briefkopf · Anliegen · Begründung · respektvoll · widersprechen.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Könnten Sie mir bitte bis Freitag",
+							"after": ", ob der Termin stimmt?",
+							"answer": "mitteilen"
+						},
+						{
+							"before": "Oben auf dem Brief steht der Absender, im",
+							"after": ".",
+							"answer": "Briefkopf"
+						},
+						{
+							"before": "Ich habe ein",
+							"after": ": Die Straße ist zu laut.",
+							"answer": "Anliegen"
+						},
+						{
+							"before": "Du bist dagegen? Dann brauchst du eine gute",
+							"after": ".",
+							"answer": "Begründung"
+						},
+						{
+							"before": "Die E-Mail ist ruhig und",
+							"after": ".",
+							"answer": "respektvoll"
+						},
+						{
+							"before": "Maya sieht das ganz anders. Darum möchte sie",
+							"after": ".",
+							"answer": "widersprechen"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 8 bis 11, ohne nachzusehen: Kreis das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Ich habe vor, nach Berlin",
+							"options": [
+								"zu fahren",
+								"fahren"
+							],
+							"after": ".",
+							"answer": "zu fahren"
+						},
+						{
+							"before": "Er hat vergessen, mich",
+							"options": [
+								"anzurufen",
+								"zu anrufen"
+							],
+							"after": ".",
+							"answer": "anzurufen"
+						},
+						{
+							"before": "",
+							"options": [
+								"Um",
+								"Für"
+							],
+							"after": "Deutsch zu lernen, besuche ich einen Kurs.",
+							"answer": "Um"
+						},
+						{
+							"before": "Ich möchte jetzt",
+							"options": [
+								"gehen",
+								"zu gehen"
+							],
+							"after": ".",
+							"answer": "gehen"
+						},
+						{
+							"before": "",
+							"options": [
+								"Als",
+								"Wenn"
+							],
+							"after": "ich klein war, wohnte ich in einem Dorf.",
+							"answer": "Als"
+						},
+						{
+							"before": "Falls du Zeit",
+							"options": [
+								"hast",
+								"du hast"
+							],
+							"after": ", komm vorbei.",
+							"answer": "hast"
+						},
+						{
+							"before": "Trotz",
+							"options": [
+								"des",
+								"dem"
+							],
+							"after": "Regens gehe ich spazieren.",
+							"answer": "des"
+						},
+						{
+							"before": "Das ist die Frau,",
+							"options": [
+								"mit der",
+								"mit dem"
+							],
+							"after": "ich arbeite.",
+							"answer": "mit der"
+						}
+					]
+				},
+				"write": {
+					"title": "Meine Meinung an die Stadt",
+					"intro": "Du schreibst an die Stadt: formell, mit deiner Meinung und einer höflichen Frage. Lies zuerst Mayas E-Mail.",
+					"model": {
+						"by": "Maya schreibt an die Stadtverwaltung",
+						"de": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen der Baustelle in meiner Straße. Meiner Meinung nach dauert sie zu lange. Ich finde, dass die Anwohner mehr Informationen brauchen. Könnten Sie mir mitteilen, wie lange die Arbeiten noch dauern? Ich wäre Ihnen dankbar für eine Antwort. Mit freundlichen Grüßen, Maya"
+					},
+					"task": {
+						"title": "Meine E-Mail an die Stadt",
+						"instruction": "Vier Sätze: Anlass, Meinung, höfliche Frage und Dank.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich schreibe Ihnen wegen des Spielplatzes. Meiner Meinung nach ist er zu klein. Könnten Sie mir mitteilen, ob ein neuer Spielplatz geplant ist? Ich wäre Ihnen dankbar für eine Antwort.",
+						"items": [
+							{
+								"before": "Ich schreibe Ihnen wegen",
+								"after": ""
+							},
+							{
+								"before": "Meiner Meinung nach",
+								"after": ""
+							},
+							{
+								"before": "Könnten Sie mir mitteilen, ob",
+								"after": ""
+							},
+							{
+								"before": "Ich wäre Ihnen dankbar für",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Formell und informell: *Sehr geehrte Damen und Herren* und *Mit freundlichen Grüßen* – *Hallo Lena* und *Liebe Grüße*.",
+						"Eine höfliche Frage mit *ob*, das Verb am Ende: Könnten Sie mir mitteilen, *ob* der Termin *stimmt*?",
+						"Deine Meinung: *Meiner Meinung nach* … oder *Ich finde, dass* …, Verb am Ende: Ich finde, *dass* es zu lange *dauert*."
+					]
+				}
+			}
 		}
 	],
 	"extras": [

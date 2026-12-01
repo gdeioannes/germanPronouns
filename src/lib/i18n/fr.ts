@@ -3419,4 +3419,6 @@ export const FR: Record<string, string> = {
 		"Photo",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Deux nouvelles pages à la fin : notre Instagram, où les nouveaux livres, les nouvelles éditions et les nouveaux contenus apparaissent en premier, et une page pour vos notes.",
+	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
+		"Mise en page : sur les grandes pages photo, le numéro de page est posé sur une étiquette sombre et se lit sur toutes les photos ; les titres cités dans les introductions des lectures sont en italique.",
 };

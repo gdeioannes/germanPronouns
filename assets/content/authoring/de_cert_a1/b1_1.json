@@ -3000,14 +3000,14 @@
             ]
           },
           "en": {
-            "text": "Erzählen Sie etwas über sich. · Ich habe … als … gearbeitet. · Ich würde gern …, weil … · Welche Sprachen sprechen Sie? · Haben Sie noch Fragen an uns? · Könnten Sie mir sagen, …? Each line opens a question slot.",
+            "text": "Erzählen Sie etwas über sich. · Ich habe … als … gearbeitet. · Ich würde gern …, weil … · Welche Sprachen sprechen Sie? · Haben Sie noch Fragen an uns? · Könnten Sie mir sagen, …? There is a question for each line.",
             "title": "The interview script"
           }
         },
         {
           "kind": "rule",
-          "title": "Gründe kommen nach weil und nach deshalb",
-          "text": "weil schickt den Grund ans Ende vom Nebensatz: …, weil ich gut organisieren kann. deshalb nennt die Folge, das Verb steht an zweiter Stelle: …, deshalb ist Englisch für uns wichtiger. Zwei Fragen nach dem Grund, zwei Signalwörter.",
+          "title": "weil nennt den Grund, deshalb die Folge",
+          "text": "weil schickt den Grund ans Ende vom Nebensatz: …, weil ich gut organisieren kann. deshalb nennt die Folge, das Verb steht an zweiter Stelle: …, deshalb ist Englisch für uns wichtiger. Zwei Signalwörter, zwei Richtungen.",
           "examples": [
             {
               "de": "Ich würde gern im Büro arbeiten, weil ich gut organisieren kann.",
@@ -3036,8 +3036,8 @@
             "whyEn": "The reason is the clause after weil: meine Tochter ist noch klein."
           },
           "en": {
-            "text": "weil sends the reason to the end of its clause: …, weil ich gut organisieren kann. deshalb gives the consequence with the verb second: …, deshalb ist Englisch für uns wichtiger. Two reason questions, two signal words.",
-            "title": "Reasons come after weil — and after deshalb"
+            "text": "weil sends the reason to the end of its clause: …, weil ich gut organisieren kann. deshalb gives the consequence with the verb second: …, deshalb ist Englisch für uns wichtiger. Two signal words, two directions.",
+            "title": "weil gives the reason, deshalb the result"
           }
         },
         {
@@ -3194,7 +3194,7 @@
           "en": {
             "text": "hatte → hätte, war → wäre, konnte → könnte, musste → müsste, durfte → dürfte, wusste → wüsste. No umlaut possible: sollte, wollte (identical to the past). Endings: -e, -est, -e, -en, -et, -en.",
             "title": "Präteritum + umlaut = Konjunktiv II",
-            "trap": "hatte/hätte, war/wäre, konnte/könnte: one dot makes the difference between 'I had' and 'I would have'. Write it, say it."
+            "trap": "hatte/hätte, war/wäre, konnte/könnte: two dots make the difference between 'I had' and 'I would have'. Write it, say it."
           }
         },
         {
@@ -3920,7 +3920,7 @@
             "whyEn": "werden + infinitive is for promises, predictions and warnings: Ich werde dich nie vergessen. A plain plan stays in the present: Heute Abend gehe ich ins Kino."
           },
           "en": {
-            "text": "Prediction: Es wird bald kalt. Promise: Ich werde anrufen. Intention: Nächstes Jahr werde ich mehr lesen. Warning: Du wirst zu spät kommen! Plain plans stay in the present: Morgen gehe ich ins Kino.",
+            "text": "Prediction: Es wird bald regnen. Promise: Ich werde anrufen. Intention: Nächstes Jahr werde ich mehr lesen. Warning: Du wirst zu spät kommen! Plain plans stay in the present: Morgen gehe ich ins Kino.",
             "title": "When to use it instead of the present",
             "trap": "English needs 'will' for almost every future; German mostly doesn't. Overusing werden sounds like a weather forecast. Default to the present + time word."
           }
@@ -4193,7 +4193,7 @@
               ]
             }
           ],
-          "trap": "Das englische „that“ ändert sich nicht. Darum kopieren viele den Fall vom Hauptsatz. Frag nur: Macht es im Relativsatz die Handlung (der) oder bekommt es sie ab (den)?",
+          "trap": "Das englische „that“ ändert sich nicht. Darum kopieren viele den Fall vom Hauptsatz. Frag nur: Macht es im Relativsatz die Handlung (der) oder ist es das Objekt (den)?",
           "check": {
             "q": "Ich rufe den Techniker an, ____ die Heizung repariert. (der Techniker)",
             "options": [
@@ -4266,7 +4266,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Der Bus, der zum Bahnhof fährt, kommt gleich.",
               "Der Bus, der zum Bahnhof fährt kommt gleich.",
@@ -4916,7 +4916,7 @@
         },
         {
           "kind": "mnemonic",
-          "title": "Komma vor dem wenn-Satz, Komma danach",
+          "title": "Das Komma nach dem wenn-Satz",
           "text": "Wenn ich mehr Geld hätte, würde ich ein Auto kaufen. Die Pause nach hätte ist das Komma. Die Verben stehen links und rechts davon.",
           "examples": [
             {
@@ -4949,7 +4949,7 @@
           },
           "en": {
             "text": "Wenn ich mehr Geld hätte, würde ich ein Auto kaufen. The pause after hätte is the comma; the verbs sit on either side of it.",
-            "title": "Comma before wenn-clause, comma after"
+            "title": "The comma after the wenn-clause"
           }
         }
       ],
@@ -4975,7 +4975,7 @@
     ],
     "title": "Genitiv",
     "help": {
-      "intro": "Der Genitiv ist der vierte Fall. Er antwortet auf die Frage wessen? und zeigt, zu wem etwas gehört: das Auto des Mannes (the man's car), die Farbe des Hauses, die Tasche der Frau, die Meinung der Leute. Von den vier Fällen hat er die wenigsten Formen. Maskulin und neutral: des, und das Nomen bekommt -s oder -es (des Mannes, des Films, des Autos, des Hauses). -es steht nach einer Silbe oder nach einem s-Laut. Feminin und Plural: der, und das Nomen bleibt gleich (der Frau, der Straße, der Kinder). Nach ein-Wörtern (ein, kein, mein): eines Mannes, einer Frau, meines Bruders. Namen bekommen einfach -s, ohne Apostroph: Annas Auto, Peters Buch. Beim Sprechen sagen viele statt Genitiv von + Dativ (das Auto von dem Mann). Das ist in Ordnung. Aber in Zeitungen, Briefen und Mitteilungen von Ämtern ist der Genitiv überall, und auch die Präpositionen wegen, während und trotz brauchen ihn. In dieser Übung schreibst du die ganze Gruppe mit Artikel und Nomen. Denn beim -(e)s am Nomen passieren die meisten Fehler.",
+      "intro": "Der Genitiv ist der vierte Fall. Er antwortet auf die Frage wessen? und zeigt, zu wem etwas gehört: das Auto des Mannes (the man's car), die Farbe des Hauses, die Tasche der Frau, die Meinung der Leute. Von den vier Fällen hat er die wenigsten Formen. Maskulin und neutral: des, und das Nomen bekommt -s oder -es (des Mannes, des Films, des Autos, des Hauses). -es steht oft bei kurzen Nomen und nach einem s-Laut. Feminin und Plural: der, und das Nomen bleibt gleich (der Frau, der Straße, der Kinder). Nach ein-Wörtern (ein, kein, mein): eines Mannes, einer Frau, meines Bruders. Namen bekommen einfach -s, ohne Apostroph: Annas Auto, Peters Buch. Beim Sprechen sagen viele statt Genitiv von + Dativ (das Auto von dem Mann). Das ist in Ordnung. Aber in Zeitungen, Briefen und Mitteilungen von Ämtern ist der Genitiv überall, und auch die Präpositionen wegen, während und trotz brauchen ihn. In dieser Übung schreibst du die ganze Gruppe mit Artikel und Nomen. Denn beim -(e)s am Nomen passieren die meisten Fehler.",
       "tips": [
         {
           "kind": "rule",
@@ -5318,7 +5318,7 @@
       ],
       "hook": "Mit dem Genitiv schreibst du auf Deutsch „the man's car“ und „because of the weather“. Die kleinen Formen siehst du in jeder Zeitung.",
       "hookEn": "The genitive is how German writes 'the man's car' and 'because of the weather' — small forms you'll see in every newspaper.",
-      "introEn": "The genitive is the fourth case, the case of belonging and of 'of': das Auto des Mannes (the man's car), die Farbe des Hauses, die Tasche der Frau, die Meinung der Leute. Its forms are the smallest set of the four: masculine and neuter take des and add -s or -es to the noun (des Mannes, des Films, des Autos, des Hauses — -es after one syllable or a hissing sound), feminine and plural take der and leave the noun alone (der Frau, der Straße, der Kinder). After ein-words: eines Mannes, einer Frau, meines Bruders. Names simply add -s without an apostrophe: Annas Auto, Peters Buch. In speech the genitive is often replaced by von + dative (das Auto von dem Mann), which is fine — but in writing — newspapers, letters, official notices — the genitive is everywhere, and the prepositions wegen, während and trotz take it. In this quiz you write the whole genitive phrase — article and noun — because the -(e)s on the noun is where most mistakes happen.",
+      "introEn": "The genitive is the fourth case, the case of belonging and of 'of': das Auto des Mannes (the man's car), die Farbe des Hauses, die Tasche der Frau, die Meinung der Leute. Its forms are the smallest set of the four: masculine and neuter take des and add -s or -es to the noun (des Mannes, des Films, des Autos, des Hauses — -es often with short nouns and after a hissing sound), feminine and plural take der and leave the noun alone (der Frau, der Straße, der Kinder). After ein-words: eines Mannes, einer Frau, meines Bruders. Names simply add -s without an apostrophe: Annas Auto, Peters Buch. In speech the genitive is often replaced by von + dative (das Auto von dem Mann), which is fine — but in writing — newspapers, letters, official notices — the genitive is everywhere, and the prepositions wegen, während and trotz take it. In this quiz you write the whole genitive phrase — article and noun — because the -(e)s on the noun is where most mistakes happen.",
       "rememberEn": [
         "des + noun-s (m/n), der + noun (f/Pl).",
         "wegen – während – trotz take the genitive."
@@ -5334,7 +5334,7 @@
     "title": "Sprechen: Meinung äußern",
     "help": {
       "hook": "Sag, was du denkst, warum, und wo du zustimmst. So denkst du in jeder Diskussion über Ideen nach und suchst nicht nach Wörtern.",
-      "intro": "Zwölf Sätze aus einer Diskussion über die Arbeit zu Hause. Mit ihnen sagst du deine Meinung, wägst ab und begründest sie. Du hörst sie und sprichst sie nach, bis sie dir gehören. Ich finde, dass … · Meiner Meinung nach … (kein dass, Verb an zweiter Stelle!) · Ich bin der Meinung, dass … · Da hast du recht, aber … · Einerseits …, andererseits … · Das sehe ich auch so · Da bin ich anderer Meinung · Ich glaube nicht, dass … · Für mich ist es wichtig, dass … · Ich stimme dir zu · Und wie siehst du das? Diese Redemittel (feste Sätze für das Sprechen) sind das Skelett jeder Diskussion mit Freunden oder Kollegen und von jedem Meinungsbeitrag im Internet. Du sollst sie nicht mitten im Gespräch erfinden. Du sollst sie im Mund haben, damit du über den Inhalt nachdenken kannst. Sprich jeden Satz mit seiner Wortstellung: dass schickt das Verb ans Ende. Meiner Meinung nach steht auf Position 1, und das Verb kommt sofort danach.",
+      "intro": "Zwölf Sätze aus einer Diskussion über die Arbeit zu Hause. Mit ihnen sagst du deine Meinung, sagst, was dafür und dagegen spricht, und begründest sie. Du hörst sie und sprichst sie nach, bis sie dir gehören. Ich finde, dass … · Meiner Meinung nach … (kein dass, Verb an zweiter Stelle!) · Ich bin der Meinung, dass … · Da hast du recht, aber … · Einerseits …, andererseits … · Das sehe ich auch so · Da bin ich anderer Meinung · Ich glaube nicht, dass … · Für mich ist es wichtig, dass … · Ich stimme dir zu · Und wie siehst du das? Diese Redemittel (feste Sätze für das Sprechen) sind das Skelett jeder Diskussion mit Freunden oder Kollegen und von jedem Meinungsbeitrag im Internet. Du sollst sie nicht mitten im Gespräch erfinden. Du sollst sie im Mund haben, damit du über den Inhalt nachdenken kannst. Sprich jeden Satz mit seiner Wortstellung: dass schickt das Verb ans Ende. Meiner Meinung nach steht auf Position 1, und das Verb kommt sofort danach.",
       "tips": [
         {
           "kind": "rule",
@@ -5897,7 +5897,7 @@
         },
         {
           "kind": "rule",
-          "title": "Die drei Auslöser",
+          "title": "Die drei Signale",
           "text": "Verb: vorhaben, versuchen, anfangen, aufhören, vergessen, hoffen, empfehlen, vorschlagen, sich freuen. Nomen + haben: Lust / Zeit / Angst / die Möglichkeit haben. es ist + Adjektiv: wichtig, schön, leicht, schwer, möglich, verboten.",
           "examples": [
             {
@@ -6514,7 +6514,7 @@
     ],
     "title": "Lesen: Im Ausland studieren",
     "help": {
-      "hook": "Lies einen Artikel über das Studium im Ausland und wäge Pro und Contra ab wie der Text selbst, von Wegweiser zu Wegweiser.",
+      "hook": "Lies einen Artikel über das Studium im Ausland und vergleiche Pro und Contra wie der Text selbst, von Wegweiser zu Wegweiser.",
       "intro": "Ein Text aus einer Zeitschrift über ein Semester im Ausland. Er hat drei Absätze und zeigt beide Seiten: Vorteile (eine Sprache im Alltag lernen, Freunde, selbstständig werden), Schwierigkeiten (am Anfang allein sein, alles ist fremd, die Sprache in den Vorlesungen, die Kosten) und das Ergebnis, zu dem die meisten Studenten kommen, mit einem kurzen Zitat von einer Studentin namens Lena. Solche Texte findest du in Zeitschriften für Studenten und in Ratgebern von Universitäten. Du lernst hier die Wörter zum Studium: das Studium, das Semester, das Stipendium, die Vorlesung, selbstständig. Dazu kommt der Genitiv in natürlichen Sätzen: am Anfang des Semesters, die beste Entscheidung meines Lebens. Die sechs Fragen wollen wissen: Wer hilft? Warum wirst du selbstständig? Was ist eine Schwierigkeit? Was ist das Problem am Anfang vom Semester? Wie waren Lenas erste Wochen? Was ist das Ergebnis? Achte auf die Wegweiser (Wörter, die dir den Weg durch den Text zeigen): … hat viele Vorteile, Natürlich gibt es auch …, Aber die meisten …",
       "tips": [
         {
@@ -7074,7 +7074,7 @@
           "kurzfristig",
           "ich würde gern",
           "könnten Sie mir bitte",
-          "im Voraus vielen Dank"
+          "vielen Dank im Voraus"
         ],
         "passScore": 60
       }
@@ -7287,7 +7287,7 @@
           "en": "to inform, to let someone know"
         },
         {
-          "de": "im Voraus vielen Dank",
+          "de": "vielen Dank im Voraus",
           "en": "thank you in advance"
         }
       ],
@@ -7451,7 +7451,7 @@
               "würde"
             ],
             "answer": "hätte",
-            "why": "Ist der wenn-Satz nicht wirklich, steht der Konjunktiv auf beiden Seiten: hätte im wenn-Satz, würde im Hauptsatz.",
+            "why": "Wenn etwas nur gedacht ist und nicht wirklich so ist, steht der Konjunktiv auf beiden Seiten: hätte im wenn-Satz, würde im Hauptsatz.",
             "whyEn": "An unreal wenn-sentence uses the Konjunktiv on both sides: hätte in the wenn-clause, würde in the main clause."
           },
           "en": {
@@ -7529,7 +7529,7 @@
           "kind": "rule",
           "title": "Verb + Präposition = eine Einheit zum Lernen",
           "text": "Lerne sie als Block, mit dem Fall: warten auf + Akk · sich freuen auf + Akk (Zukunft) / über + Akk (jetzt oder Vergangenheit) · sich interessieren für + Akk · denken an + Akk · sprechen über + Akk · sich bewerben um + Akk · Angst haben vor + Dat · teilnehmen an + Dat.",
-          "trap": "Das englische „wait for“, „interested in“, „think of“ verführt zu warten für, interessiert in, denken von. Du musst die deutsche Präposition mit dem Verb lernen. Übersetzen geht hier nicht.",
+          "trap": "Das englische „wait for“, „interested in“, „think of“ lockt dich zu warten für, interessiert in, denken von. Du musst die deutsche Präposition mit dem Verb lernen. Übersetzen geht hier nicht.",
           "examples": [
             {
               "de": "Wir freuen uns sehr auf den Urlaub im Sommer.",
@@ -8514,7 +8514,7 @@
     ],
     "title": "Wortschatz",
     "help": {
-      "intro": "Alle Wörter aus den Übungen von diesem Modul auf einem Kartenstapel: 332 Karten, davon 178 Nomen. Die Wörter von diesem Modul handeln von Arbeit, Studium, Medien und Meinungen. Dazu kommen Verben und Verbindungswörter, mit denen du argumentieren kannst, aus den Themen Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Schreib das deutsche Wort, wähle es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt später in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+      "intro": "Alle Wörter aus den Übungen von diesem Modul auf einem Kartenstapel: 816 Karten, davon 468 Nomen. Die Wörter von diesem Modul handeln von Arbeit, Studium, Medien und Meinungen. Dazu kommen Verben und Verbindungswörter, mit denen du argumentieren kannst, aus den Themen Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Schreib das deutsche Wort, wähle es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt später in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
       "tips": [
         {
           "kind": "rule",
@@ -9449,7 +9449,7 @@
         {
           "kind": "warning",
           "title": "Instrumente auf -skop sind neutral",
-          "text": "Instrumente zum Sehen auf -skop haben immer das: das Stethoskop, das Mikroskop. In diesem Zimmer gibt es noch zwei neutrale Familien: Wörter mit das Gerät (das Blutdruckmessgerät) und mit das Mittel (das Desinfektionsmittel).",
+          "text": "Instrumente auf -skop haben immer das: das Stethoskop, das Mikroskop. In diesem Zimmer gibt es noch zwei neutrale Familien: Wörter mit das Gerät (das Blutdruckmessgerät) und mit das Mittel (das Desinfektionsmittel).",
           "examples": [
             {
               "de": "das Mikroskop, Plural: -e",
@@ -9478,7 +9478,7 @@
             "whyEn": "Instruments in -skop are neuter: das Stethoskop, das Mikroskop, das Teleskop."
           },
           "en": {
-            "text": "Viewing instruments ending in -skop are always das: das Stethoskop, das Mikroskop. Two more neuter families in this room: words built on das Gerät (das Blutdruckmessgerät) and on das Mittel (das Desinfektionsmittel).",
+            "text": "Instruments ending in -skop are always das: das Stethoskop, das Mikroskop. Two more neuter families in this room: words built on das Gerät (das Blutdruckmessgerät) and on das Mittel (das Desinfektionsmittel).",
             "title": "Instruments in -skop are neuter"
           }
         },
@@ -10161,8 +10161,8 @@
       "subjectColumnLabel": "Frage",
       "level": "B1.1",
       "help": {
-        "intro": "Ein Text von etwa 350 Wörtern über das größte deutsche Experiment zur Vier-Tage-Woche: Von Februar bis August 2024 haben 45 Unternehmen ihre Beschäftigten einen Tag weniger arbeiten lassen, bei vollem Gehalt. Die Universität Münster hat die Firmen begleitet, Stress gemessen und sogar Haare untersucht. Der Text erklärt, wie das Experiment funktionierte, was dabei herauskam, warum trotzdem nicht alle Firmen weitermachen und welche Argumente Befürworter und Gegner haben. Die Fakten sind real und geprüft. Du liest dabei den Wortschatz der Arbeitswelt, den du gerade gelernt hast: die Beschäftigten, das Gehalt, die Arbeitszeit, die Produktivität, die Überstunden, der Betrieb, die Fachkräfte, kündigen, einstellen. Und du liest die Redemittel der Meinung, mit denen Menschen im Text für und gegen die Idee argumentieren: Ich bin der Meinung, dass …; Meiner Ansicht nach …; Ich halte das für …; Dagegen spricht, dass …; Einerseits …, andererseits …. Die Fragen prüfen Zahlen, Ergebnisse und wer welche Meinung vertritt.",
-        "introEn": "A text of about 350 words on Germany's biggest experiment with the four-day week: from February to August 2024, 45 companies let their employees work one day less on full pay. The University of Münster accompanied the firms, measured stress and even analysed hair. The text explains how the experiment worked, what came out of it, why not all firms are continuing anyway, and which arguments supporters and opponents have. The facts are real and checked. You read the vocabulary of the world of work you have just learnt: die Beschäftigten, das Gehalt, die Arbeitszeit, die Produktivität, die Überstunden, der Betrieb, die Fachkräfte, kündigen, einstellen. And you read the phrases of opinion with which people in the text argue for and against the idea: Ich bin der Meinung, dass …; Meiner Ansicht nach …; Ich halte das für …; Dagegen spricht, dass …; Einerseits …, andererseits …. The questions test figures, results and who holds which opinion.",
+        "intro": "Ein Text von etwa 350 Wörtern über das größte deutsche Experiment zur Vier-Tage-Woche: Von Februar bis August 2024 haben 45 Unternehmen ihre Beschäftigten einen Tag weniger arbeiten lassen, bei vollem Gehalt. Die Universität Münster hat die Firmen begleitet, Stress gemessen und sogar Haare untersucht. Der Text erklärt, wie das Experiment funktionierte, was dabei herauskam, warum trotzdem nicht alle Firmen weitermachen und welche Argumente Befürworter und Gegner haben. Die Fakten sind real und geprüft. Du liest dabei den Wortschatz der Arbeitswelt, den du gerade gelernt hast: die Beschäftigten, das Gehalt, die Arbeitszeit, die Produktivität, die Überstunden, der Betrieb, die Fachkräfte, kündigen, einstellen. Und du liest die Redemittel der Meinung, mit denen Menschen im Text für und gegen die Idee argumentieren: Meiner Ansicht nach …; Ich halte das für …; Dafür spricht, dass …; Einerseits …, andererseits …. Die Fragen prüfen Zahlen, Ergebnisse und wer welche Meinung vertritt.",
+        "introEn": "A text of about 350 words on Germany's biggest experiment with the four-day week: from February to August 2024, 45 companies let their employees work one day less on full pay. The University of Münster accompanied the firms, measured stress and even analysed hair. The text explains how the experiment worked, what came out of it, why not all firms are continuing anyway, and which arguments supporters and opponents have. The facts are real and checked. You read the vocabulary of the world of work you have just learnt: die Beschäftigten, das Gehalt, die Arbeitszeit, die Produktivität, die Überstunden, der Betrieb, die Fachkräfte, kündigen, einstellen. And you read the phrases of opinion with which people in the text argue for and against the idea: Meiner Ansicht nach …; Ich halte das für …; Dafür spricht, dass …; Einerseits …, andererseits …. The questions test figures, results and who holds which opinion.",
         "tips": [
           {
             "kind": "rule",
@@ -10289,7 +10289,7 @@
       },
       "category": "Work",
       "passageTitle": "Vier Tage arbeiten, fünf bezahlt",
-      "passage": "Montag bis Donnerstag arbeiten, Freitag frei, und das Gehalt bleibt gleich: Für viele Beschäftigte klingt das wie ein Traum. 45 deutsche Unternehmen haben diesen Traum ein halbes Jahr lang ausprobiert. Von Februar bis August 2024 lief in Deutschland das größte Experiment zur Vier-Tage-Woche, organisiert von einer Berliner Beratungsfirma und wissenschaftlich begleitet von der Universität Münster.\n\nDie Regel war einfach: 100 Prozent Gehalt, 80 Prozent Arbeitszeit, 100 Prozent Leistung. Die Firmen kamen aus ganz verschiedenen Branchen, von der Werbeagentur bis zum Handwerksbetrieb, die meisten mit weniger als fünfzig Beschäftigten. Jede Firma durfte selbst entscheiden, wie sie den freien Tag organisiert: Manche schlossen am Freitag, andere teilten die Teams, damit immer jemand erreichbar war. Die Forscher befragten die Beschäftigten regelmäßig, maßen ihren Schlaf mit Fitnessarmbändern und untersuchten sogar Haarproben, denn im Haar kann man das Stresshormon Cortisol über Monate nachweisen.\n\nDie Ergebnisse überraschten selbst Skeptiker. Die Beschäftigten schliefen länger, bewegten sich mehr und fühlten sich deutlich weniger gestresst. Die Produktivität blieb gleich oder stieg sogar, weil die Teams Meetings kürzten und Pausen besser planten. Der Krankenstand ging zurück. Fast drei Viertel der Unternehmen wollten die Vier-Tage-Woche nach dem Experiment beibehalten.\n\nUnd die anderen? Ein Viertel kehrte zur alten Woche zurück. Ein Geschäftsführer aus dem Handwerk sagte: „Ich halte die Idee für gut, aber bei uns funktioniert sie nicht. Wenn der Kunde am Freitag ein Problem hat, kann ich ihm nicht sagen, dass wir erst am Montag kommen.“ Kritiker aus der Wirtschaft meinen außerdem, Deutschland habe schon jetzt zu wenige Fachkräfte und arbeite im europäischen Vergleich wenig; weniger Arbeit könne sich das Land nicht leisten.\n\nDie Befürworter sehen es genau umgekehrt. „Meiner Ansicht nach ist die Vier-Tage-Woche kein Geschenk, sondern eine Investition“, sagte eine Unternehmerin aus Hamburg. „Dafür spricht, dass unsere Leute gesünder sind und niemand mehr kündigt. Wegen des Fachkräftemangels ist das heute wichtiger als alles andere.“ Einerseits also weniger Stunden, andererseits weniger Kündigungen und weniger Kranke: Welche Rechnung aufgeht, hängt vom Betrieb ab. Das Experiment hat gezeigt, dass die Antwort nicht für alle gleich ist, aber dass man die Frage ernsthaft stellen kann.",
+      "passage": "Montag bis Donnerstag arbeiten, Freitag frei, und das Gehalt bleibt gleich: Für viele Beschäftigte klingt das wie ein Traum. 45 deutsche Unternehmen haben diesen Traum ein halbes Jahr lang ausprobiert. Von Februar bis August 2024 lief in Deutschland das größte Experiment zur Vier-Tage-Woche, organisiert von einer Berliner Beratungsfirma und wissenschaftlich begleitet von der Universität Münster.\n\nDie Regel war einfach: 100 Prozent Gehalt, 80 Prozent Arbeitszeit, 100 Prozent Leistung. Die Firmen kamen aus ganz verschiedenen Branchen, von der Werbeagentur bis zum Handwerksbetrieb, die meisten mit weniger als fünfzig Beschäftigten. Jede Firma durfte selbst entscheiden, wie sie den freien Tag organisiert: Manche schlossen am Freitag, andere teilten die Teams, damit immer jemand erreichbar war. Die Forscher befragten die Beschäftigten regelmäßig, maßen ihren Schlaf mit Fitnessarmbändern und untersuchten sogar Haarproben, denn im Haar kann man das Stresshormon Cortisol über Monate nachweisen.\n\nDie Ergebnisse überraschten selbst Skeptiker. Die Beschäftigten schliefen länger, bewegten sich mehr und fühlten sich deutlich weniger gestresst. Die Produktivität blieb gleich oder stieg sogar, weil die Teams Meetings kürzten und Pausen besser planten. Der Krankenstand ging zurück. Fast drei Viertel der Unternehmen wollten die Vier-Tage-Woche nach dem Experiment beibehalten.\n\nUnd die anderen? Ein Viertel kehrte zur alten Woche zurück. Ein Geschäftsführer aus dem Handwerk sagte: „Ich halte die Idee für gut, aber bei uns funktioniert sie nicht. Wenn der Kunde am Freitag ein Problem hat, kann ich ihm nicht sagen, dass wir erst am Montag kommen.“ Kritiker aus der Wirtschaft meinen außerdem: Deutschland hat schon jetzt zu wenige Fachkräfte und arbeitet im europäischen Vergleich wenig; weniger Arbeit kann sich das Land nicht leisten.\n\nDie Befürworter sehen es genau umgekehrt. „Meiner Ansicht nach ist die Vier-Tage-Woche kein Geschenk, sondern eine Investition“, sagte eine Unternehmerin aus Hamburg. „Dafür spricht, dass unsere Leute gesünder sind und niemand mehr kündigt. Wegen des Fachkräftemangels ist das heute wichtiger als alles andere.“ Einerseits also weniger Stunden, andererseits weniger Kündigungen und weniger Kranke: Welche Rechnung aufgeht, hängt vom Betrieb ab. Das Experiment hat gezeigt, dass die Antwort nicht für alle gleich ist, aber dass man die Frage ernsthaft stellen kann.",
       "passageTranslation": "Working Monday to Thursday, Friday off, and the salary stays the same: for many employees that sounds like a dream. 45 German companies tried this dream out for half a year. From February to August 2024 Germany's biggest experiment with the four-day week ran, organised by a Berlin consultancy and scientifically accompanied by the University of Münster.\n\nThe rule was simple: 100 per cent salary, 80 per cent working time, 100 per cent performance. The firms came from very different sectors, from the advertising agency to the craft business, most with fewer than fifty employees. Each firm could decide for itself how to organise the free day: some closed on Friday, others split the teams so that someone was always reachable. The researchers surveyed the employees regularly, measured their sleep with fitness trackers and even analysed hair samples, because the stress hormone cortisol can be traced in hair over months.\n\nThe results surprised even sceptics. The employees slept longer, exercised more and felt clearly less stressed. Productivity stayed the same or even rose, because the teams shortened meetings and planned breaks better. Sick leave went down. Almost three quarters of the companies wanted to keep the four-day week after the experiment.\n\nAnd the others? A quarter returned to the old week. A managing director from the crafts said: 'I think the idea is good, but it does not work for us. If the customer has a problem on Friday, I cannot tell him we will only come on Monday.' Critics from business also argue that Germany already has too few skilled workers and works little by European comparison; the country cannot afford less work.\n\nThe supporters see it exactly the other way round. 'In my view the four-day week is not a gift but an investment,' said a businesswoman from Hamburg. 'In its favour is that our people are healthier and nobody resigns any more. Because of the skills shortage that is more important today than anything else.' So on the one hand fewer hours, on the other fewer resignations and fewer sick people: which calculation works out depends on the firm. The experiment has shown that the answer is not the same for everyone, but that the question can be asked seriously.",
       "questions": [
         {
@@ -10512,8 +10512,8 @@
       "subjectColumnLabel": "Frage",
       "level": "B1.1",
       "help": {
-        "intro": "Ein Text von etwa 330 Wörtern über eine deutsche Besonderheit, die Ausländer oft erst verstehen, wenn sie in einem Dorf wohnen: den Verein. Es gibt etwa 600.000 davon, vom Fußballverein bis zum Karnevalsverein, und fast 29 Millionen Menschen engagieren sich ehrenamtlich, also freiwillig und ohne Bezahlung. Der Text erklärt, warum die Feuerwehr in den meisten Orten aus Freiwilligen besteht, was ein eingetragener Verein ist, warum man sieben Gründer braucht, welche Rolle das Vereinsheim spielt und warum die Vereine Nachwuchssorgen haben. Die Fakten sind real und geprüft. Grammatisch liest du, was du zuletzt geübt hast: Relativsätze im Nominativ und Akkusativ (der Verein, der …; die Mitglieder, die man braucht) und Relativsätze mit Präposition (der Verein, in dem ich bin; die Menschen, mit denen man die Freizeit teilt; der Ort, an dem …). Die Fragen prüfen Zahlen, Regeln und worauf sich ein Relativsatz bezieht.",
-        "introEn": "A text of about 330 words on a German peculiarity that foreigners often only understand once they live in a village: the Verein, the club. There are about 600,000 of them, from the football club to the carnival club, and almost 29 million people volunteer, that is, work freely and unpaid. The text explains why the fire brigade in most places consists of volunteers, what a registered club is, why you need seven founders, what role the clubhouse plays and why the clubs worry about young members. The facts are real and checked. Grammatically you read what you practised last: relative clauses in the nominative and accusative (der Verein, der …; die Mitglieder, die man braucht) and relative clauses with a preposition (der Verein, in dem ich bin; die Menschen, mit denen man die Freizeit teilt; der Ort, an dem …). The questions test figures, rules and what a relative clause refers to.",
+        "intro": "Ein Text von etwa 330 Wörtern über eine deutsche Besonderheit, die Ausländer oft erst verstehen, wenn sie in einem Dorf wohnen: den Verein. Es gibt etwa 600.000 davon, vom Fußballverein bis zum Karnevalsverein, und fast 29 Millionen Menschen engagieren sich ehrenamtlich, also freiwillig und ohne Bezahlung. Der Text erklärt, warum die Feuerwehr in den meisten Orten aus Freiwilligen besteht, was ein eingetragener Verein ist, was man für einen eingetragenen Verein braucht, welche Rolle das Vereinsheim spielt und warum die Vereine Nachwuchssorgen haben. Die Fakten sind real und geprüft. Grammatisch liest du, was du zuletzt geübt hast: Relativsätze im Nominativ und Akkusativ (der Verein, der …; die Mitglieder, die man braucht) und Relativsätze mit Präposition (der Verein, in dem ich bin; die Menschen, mit denen man die Freizeit teilt; der Ort, an dem …). Die Fragen prüfen Zahlen, Regeln und worauf sich ein Relativsatz bezieht.",
+        "introEn": "A text of about 330 words on a German peculiarity that foreigners often only understand once they live in a village: the Verein, the club. There are about 600,000 of them, from the football club to the carnival club, and almost 29 million people volunteer, that is, work freely and unpaid. The text explains why the fire brigade in most places consists of volunteers, what a registered club is, what you need for a registered club, what role the clubhouse plays and why the clubs worry about young members. The facts are real and checked. Grammatically you read what you practised last: relative clauses in the nominative and accusative (der Verein, der …; die Mitglieder, die man braucht) and relative clauses with a preposition (der Verein, in dem ich bin; die Menschen, mit denen man die Freizeit teilt; der Ort, an dem …). The questions test figures, rules and what a relative clause refers to.",
         "tips": [
           {
             "kind": "rule",
@@ -10709,20 +10709,20 @@
           ]
         },
         {
-          "question": "„Der Beitrag, den die Mitglieder zahlen, ist oft niedriger als eine Kinokarte.“ Warum den?",
+          "question": "„Die Mitglieder zahlen einen Beitrag, der oft niedriger ist als eine Kinokarte im Monat.“ Warum der und nicht den?",
           "options": [
-            "weil Beitrag im Relativsatz Akkusativobjekt ist (die Mitglieder zahlen ihn)",
+            "weil Beitrag im Relativsatz das Subjekt ist (der Beitrag ist niedrig)",
             "weil Beitrag Plural ist",
-            "weil nach dem Verb zahlen immer den steht, egal, welches Nomen davor kommt",
+            "weil der immer nach dem Wort Beitrag steht, egal, welche Rolle es spielt",
             "weil es ein Dativ ist"
           ],
           "correctIndex": 0,
-          "explanation": "Maskulines Bezugswort, im Relativsatz Objekt von zahlen: Akkusativ den.",
-          "questionTranslation": "'The fee the members pay is often lower than a cinema ticket.' Why den?",
+          "explanation": "Maskulines Bezugswort, im Relativsatz Subjekt von ist: Nominativ der.",
+          "questionTranslation": "'The members pay a fee that is often lower than a cinema ticket a month.' Why der and not den?",
           "optionsTranslation": [
-            "because Beitrag is the accusative object in the relative clause (the members pay it)",
+            "because Beitrag is the subject in the relative clause (the fee is low)",
             "because Beitrag is plural",
-            "because den always follows the verb zahlen, whatever noun comes before",
+            "because der always follows the word Beitrag, whatever role it plays",
             "because it is a dative"
           ]
         },
@@ -10855,8 +10855,8 @@
       "subjectColumnLabel": "Frage",
       "level": "B1.1",
       "help": {
-        "intro": "Ein Text von etwa 350 Wörtern über das, was andere Länder an Deutschland am meisten kopieren wollen: die duale Ausbildung. Etwa 1,2 Millionen junge Menschen lernen ihren Beruf gleichzeitig im Betrieb und in der Berufsschule, bekommen dafür Geld und haben am Ende einen Abschluss, den jeder Arbeitgeber kennt. Der Text erklärt, wie das System funktioniert, welche 320 Berufe es gibt, was ein Azubi verdient, warum viele Jugendliche trotzdem lieber studieren und warum 2024 zehntausende Ausbildungsplätze leer blieben. Die Fakten sind real und geprüft. Grammatisch liest du, was du zuletzt geübt hast: Adjektive mit Endungen nach bestimmtem und unbestimmtem Artikel (die duale Ausbildung, ein praktischer Beruf, der erste Tag, eine gute Stelle) und den Infinitiv mit zu (Es ist nicht leicht, einen Platz zu finden. Viele haben vor, zu studieren. Er hat Lust, etwas Praktisches zu machen). Die Fragen prüfen Zahlen, Abläufe und Grammatik.",
-        "introEn": "A text of about 350 words on what other countries most want to copy from Germany: dual vocational training. About 1.2 million young people learn their trade at the same time in a company and at a vocational school, get paid for it and end up with a qualification every employer knows. The text explains how the system works, which 320 trades there are, what an apprentice earns, why many young people still prefer to study and why tens of thousands of training places stayed empty in 2024. The facts are real and checked. Grammatically you read what you practised last: adjectives with endings after the definite and indefinite article (die duale Ausbildung, ein praktischer Beruf, der erste Tag, eine gute Stelle) and the infinitive with zu (Es ist nicht leicht, einen Platz zu finden. Viele haben vor, zu studieren. Er hat Lust, etwas Praktisches zu machen). The questions test figures, procedures and grammar.",
+        "intro": "Ein Text von etwa 350 Wörtern über das, was ausländische Delegationen in Deutschland am häufigsten besichtigen: die duale Ausbildung. Etwa 1,2 Millionen junge Menschen lernen ihren Beruf gleichzeitig im Betrieb und in der Berufsschule, bekommen dafür Geld und haben am Ende einen Abschluss, den jeder Arbeitgeber kennt. Der Text erklärt, wie das System funktioniert, welche 320 Berufe es gibt, was ein Azubi verdient, warum viele Jugendliche trotzdem lieber studieren und warum 2024 zehntausende Ausbildungsplätze leer blieben. Die Fakten sind real und geprüft. Grammatisch liest du, was du zuletzt geübt hast: Adjektive mit Endungen nach bestimmtem und unbestimmtem Artikel (die duale Ausbildung, ein praktischer Beruf, der erste Tag, eine gute Stelle) und den Infinitiv mit zu (Es ist nicht leicht, einen Platz zu finden. Viele haben vor, zu studieren. Er hat Lust, etwas Praktisches zu machen). Die Fragen prüfen Zahlen, Abläufe und Grammatik.",
+        "introEn": "A text of about 350 words on what foreign delegations most often come to see in Germany: dual vocational training. About 1.2 million young people learn their trade at the same time in a company and at a vocational school, get paid for it and end up with a qualification every employer knows. The text explains how the system works, which 320 trades there are, what an apprentice earns, why many young people still prefer to study and why tens of thousands of training places stayed empty in 2024. The facts are real and checked. Grammatically you read what you practised last: adjectives with endings after the definite and indefinite article (die duale Ausbildung, ein praktischer Beruf, der erste Tag, eine gute Stelle) and the infinitive with zu (Es ist nicht leicht, einen Platz zu finden. Viele haben vor, zu studieren. Er hat Lust, etwas Praktisches zu machen). The questions test figures, procedures and grammar.",
         "tips": [
           {
             "kind": "rule",
@@ -10977,8 +10977,8 @@
         ],
         "exam": "Sachtexte über Bildung und Beruf, die ein System erklären und Vor- und Nachteile nennen, sind ein typischer Lesetext in der B1-Prüfung.",
         "examEn": "Factual texts about education and work that explain a system and name its pros and cons are a typical reading text in the B1 exam.",
-        "hook": "Drei Tage im Betrieb, zwei in der Schule, dazu ein Gehalt und am Ende ein Abschluss, den jeder kennt. Lies, warum die Welt das deutsche Ausbildungssystem kopieren will und warum trotzdem Plätze leer bleiben.",
-        "hookEn": "Three days in the company, two at school, a salary on top and in the end a qualification everyone knows. Read why the world wants to copy Germany's training system and why places still stay empty.",
+        "hook": "Drei Tage im Betrieb, zwei in der Schule, dazu ein Gehalt und am Ende ein Abschluss, den jeder kennt. Lies, warum ausländische Delegationen das deutsche Ausbildungssystem besichtigen und warum trotzdem Plätze leer bleiben.",
+        "hookEn": "Three days in the company, two at school, a salary on top and in the end a qualification everyone knows. Read why foreign delegations come to see Germany's training system and why places still stay empty.",
         "german": true
       },
       "category": "Work",

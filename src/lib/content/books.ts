@@ -78,20 +78,34 @@ const INSTA_A2 = { n: 4, label: '4. Auflage, Dezember 2026', date: '2026-12-01',
 const INSTA_BC = { n: 3, label: '3. Auflage, Dezember 2026', date: '2026-12-01', note: INSTA_NOTE };
 const A1_EARLIER_5: BookPrinting[] = [...A1_EARLIER, { n: A1_LAYOUT.n, date: A1_LAYOUT.date, pages: 172, note: A1_LAYOUT.note }];
 const A2_EARLIER: BookPrinting[] = [{ n: GUIDED_A2.n, date: GUIDED_A2.date, pages: 172, note: GUIDED_A2.note }];
+/** The guided edition of B1.1 and B1.2: the same five days per chapter, its new parts in German (docs/b1_guided_edition.md). */
+// Spelled out, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const GUIDED_B1 = { n: 4, label: '4. Auflage, Dezember 2026', date: '2026-12-02', note: GUIDED.note };
+const B1_EARLIER: BookPrinting[] = [{ n: INSTA_BC.n, date: INSTA_BC.date, pages: 150, note: INSTA_BC.note }];
+
+/** Every book again, 2 December 2026: the page number on the photo pages sits on a label, small layout corrections. */
+const LABEL_NOTE = tk('Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.');
+// Spelled out per group, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const LABEL_A1 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-02', note: LABEL_NOTE };
+const LABEL_A2 = { n: 5, label: '5. Auflage, Dezember 2026', date: '2026-12-02', note: LABEL_NOTE };
+const LABEL_BC = { n: 4, label: '4. Auflage, Dezember 2026', date: '2026-12-02', note: LABEL_NOTE };
+const A1_EARLIER_6: BookPrinting[] = [...A1_EARLIER_5, { n: INSTA_A1.n, date: INSTA_A1.date, pages: 174, note: INSTA_A1.note }];
+const A2_EARLIER_5: BookPrinting[] = [...A2_EARLIER, { n: INSTA_A2.n, date: INSTA_A2.date, pages: 174, note: INSTA_A2.note }];
+const BC_EARLIER: BookPrinting[] = [{ n: INSTA_BC.n, date: INSTA_BC.date, pages: 150, note: INSTA_BC.note }];
 
 export const BOOKS: BookEntry[] = [
-	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: INSTA_A1, earlier: A1_EARLIER_5, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
-	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 174, edition: INSTA_A1, earlier: A1_EARLIER_5, local: { tr: 50, ar: 53, uk: 51, fr: 50, es: 50 } },
-	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 174, edition: INSTA_A2, earlier: A2_EARLIER, local: { tr: 48, ar: 50, uk: 49, fr: 48, es: 48 } },
-	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: INSTA_A2, earlier: A2_EARLIER, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
-	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 43, pages: 150, edition: INSTA_BC },
-	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 44, pages: 150, edition: INSTA_BC },
-	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 40, pages: 150, edition: INSTA_BC },
-	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 43, pages: 150, edition: INSTA_BC },
-	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 42, pages: 150, edition: INSTA_BC },
-	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 40, pages: 150, edition: INSTA_BC },
-	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 39, pages: 150, edition: INSTA_BC },
-	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 40, pages: 150, edition: INSTA_BC }
+	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: LABEL_A1, earlier: A1_EARLIER_6, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
+	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 174, edition: LABEL_A1, earlier: A1_EARLIER_6, local: { tr: 50, ar: 53, uk: 51, fr: 50, es: 50 } },
+	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 174, edition: LABEL_A2, earlier: A2_EARLIER_5, local: { tr: 48, ar: 50, uk: 49, fr: 48, es: 48 } },
+	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: LABEL_A2, earlier: A2_EARLIER_5, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
+	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 46, pages: 174, edition: GUIDED_B1, earlier: B1_EARLIER },
+	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: GUIDED_B1, earlier: B1_EARLIER },
+	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 40, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 43, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 42, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 40, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 39, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 39, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER }
 ];
 
 /** The length of a book that names no `pages` of its own. */
