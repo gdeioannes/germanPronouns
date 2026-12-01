@@ -3381,4 +3381,42 @@ export const FR: Record<string, string> = {
 		"Une nouvelle phrase sur le même point.",
 	"Show the rule":
 		"Voir la règle",
+	// Instagram: today's post on the site (InstaCard, the side tip)
+	"Today on Instagram":
+		"Aujourd'hui sur Instagram",
+	"Follow {handle}":
+		"Suivre {handle}",
+	"One funny bit of German a day, and the news when something new lands here.":
+		"Un peu d'allemand drôle chaque jour, et les nouveautés dès qu'elles arrivent ici.",
+	"Learn something fun every day":
+		"Apprenez quelque chose d'amusant chaque jour",
+	"Play the video":
+		"Lire la vidéo",
+	// The books' Instagram page (Book2)
+	"Notizen · notes":
+		"Notizen · notes",
+	"See what's new. Learn something new.":
+		"Voyez ce qui est nouveau. Apprenez quelque chose de nouveau.",
+	"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+		"Sur Instagram, nous montrons d'abord les nouveautés : nouveaux livres, nouvelles éditions de celui-ci, nouveaux exercices et textes sur le site. Et chaque jour, un petit bout d'allemand qui reste en tête.",
+	"New books":
+		"Nouveaux livres",
+	"The next book, the day it is out.":
+		"Le livre suivant, dès sa sortie.",
+	"When this book is corrected or grows.":
+		"Quand ce livre est corrigé ou s'agrandit.",
+	"New on the site":
+		"Nouveau sur le site",
+	"Exercises, reading and listening texts, games.":
+		"Exercices, textes à lire et à écouter, jeux.",
+	"A word every day":
+		"Un mot par jour",
+	"Short, funny, and you will not forget it.":
+		"Court, drôle, et vous ne l'oublierez pas.",
+	"Scan the code with your phone camera.":
+		"Scannez le code avec l'appareil photo de votre téléphone.",
+	"Photo":
+		"Photo",
+	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
+		"Deux nouvelles pages à la fin : notre Instagram, où les nouveaux livres, les nouvelles éditions et les nouveaux contenus apparaissent en premier, et une page pour vos notes.",
 };

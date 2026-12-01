@@ -8,6 +8,7 @@
 	import { lang } from '$lib/i18n/lang.svelte';
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
+	import InstaCard from '$lib/components/InstaCard.svelte';
 
 	// The course and its version come from the root layout's
 	// load (see +layout.server.ts), so every page shows the same footer
@@ -36,6 +37,10 @@
 	<!-- In every interface language; the form says where the emails are in English. -->
 	{#if !compact && !page.route.id?.startsWith('/newsletter') && page.route.id !== '/changelog'}
 		<div class="newsletter"><NewsletterSignup where="footer" band /></div>
+	{/if}
+	<!-- Today's Instagram post in one row; the home page shows it big instead. -->
+	{#if !compact && page.route.id !== '/'}
+		<div class="insta-row"><InstaCard where="footer" slim /></div>
 	{/if}
 	<div class="about">
 		<a class="brand" href="/">
@@ -113,9 +118,15 @@
 	}
 
 	.pass-on,
-	.newsletter {
+	.newsletter,
+	.insta-row {
 		grid-column: 1 / -1;
 		font-size: 1rem;
+	}
+
+	/* Until the post is picked in the browser, the row takes no gap. */
+	.insta-row:not(:has(:global(a))) {
+		display: none;
 	}
 
 	.about {

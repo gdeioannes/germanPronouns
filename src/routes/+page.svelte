@@ -30,6 +30,7 @@
 	import { SettingsKeys } from '$lib/domain/keys';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import WortArcade from '$lib/components/WortArcade.svelte';
+	import InstaCard from '$lib/components/InstaCard.svelte';
 	import type { PageData } from './$types';
 
 	const kafka = LITERATURE[0];
@@ -354,6 +355,9 @@
 
 	<!-- The word game: an arcade cabinet that plays itself (WortArcade). -->
 	<WortArcade />
+
+	<!-- Today's Instagram post, the joke itself, with the follow button (InstaCard). -->
+	<div class="insta-spot"><InstaCard where="home" /></div>
 
 	<section class="block faq-block">
 		<header class="block-head">
@@ -887,6 +891,11 @@
 
 	.block {
 		padding-top: 5rem;
+	}
+
+	/* Empty until the page is live (the post is picked in the browser). */
+	.insta-spot:has(:global(section)) {
+		margin-top: 5rem;
 	}
 
 	.block-head {

@@ -10,7 +10,7 @@ import { storage } from '$lib/services/storage';
 import { progress } from '$lib/state/progress.svelte';
 import { track } from '$lib/services/analytics';
 
-export type SideTipId = 'wait-after-miss' | 'newsletter' | 'save-place' | 'save-offline';
+export type SideTipId = 'wait-after-miss' | 'newsletter' | 'save-place' | 'save-offline' | 'instagram';
 
 export const sideTip = $state<{ id: SideTipId | null }>({ id: null });
 
@@ -50,12 +50,15 @@ export const NEWSLETTER_FROM = 5;
 export const SAVE_PLACE_FROM = 2;
 /** From this many: "take this level with you" (save offline). */
 export const SAVE_OFFLINE_FROM = 3;
+/** From this many: today's Instagram post, "one funny bit of German a day". */
+export const INSTAGRAM_FROM = 4;
 
 /**
  * An exercise was just finished. By how many the learner has finished so far
  * (all visits), at most ONE ask comes up, each only once ever: sign in from
  * the 2nd (where signing in exists), save the level offline from the 3rd
- * (unless it is saved), the weekly email from the 5th. A chapter-based
+ * (unless it is saved), today's Instagram post from the 4th (when there is
+ * one), the weekly email from the 5th. A chapter-based
  * trigger was tried first: in the November export only 2 of 675 visitor-days
  * finished a whole chapter, while 37 finished two exercises. `busy` is
  * anything else already asking in that corner (the star card); then the asks
@@ -64,10 +67,11 @@ export const SAVE_OFFLINE_FROM = 3;
 export async function noteFinishedRun(
 	finishedSoFar: number,
 	busy: boolean,
-	o: { canSignIn: boolean; offlineReady: () => Promise<boolean> }
+	o: { canSignIn: boolean; offlineReady: () => Promise<boolean>; instaReady?: boolean }
 ): Promise<void> {
 	if (busy) return;
 	if (finishedSoFar >= SAVE_PLACE_FROM && o.canSignIn && (await offerTip('save-place'))) return;
 	if (finishedSoFar >= SAVE_OFFLINE_FROM && (await o.offlineReady()) && (await offerTip('save-offline'))) return;
+	if (finishedSoFar >= INSTAGRAM_FROM && o.instaReady && (await offerTip('instagram'))) return;
 	if (finishedSoFar >= NEWSLETTER_FROM) await offerTip('newsletter');
 }

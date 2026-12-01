@@ -19,6 +19,18 @@ export type ChangelogEntry = {
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-01",
+    title: "Our Instagram, on the site and in every book",
+    items: [
+      "Why: @language.quiz is where we show first what is new: new books, new editions, new exercises and texts. And every day there is one short, funny bit of German, like die Glühbirne, the 'glow pear'. Until now it was a small link under the newsletter form that hardly anyone saw.",
+      "On the home page you now see today's post itself, with its picture and its joke. Tap the picture to play the short video right there, without leaving the site. The footer of every page shows the same post in one line.",
+      "After your fourth finished exercise, a small note shows today's post once. Close it and it does not come back.",
+      "The site shows the post from our own server: nothing is loaded from Instagram, and Instagram sets no cookie.",
+      "Every book has two new pages at the end: a page about our Instagram, with a real post from it (a different one in each book) and a big code to follow, and a lined page for your own notes. The books are reprinted in every language: A1.1 and A1.2 as the fifth edition, A2.1 and A2.2 as the fourth, B1.1 to C2.2 as the third.",
+    ],
+    link: { href: "https://www.instagram.com/language.quiz/", label: "@language.quiz on Instagram" },
+  },
+  {
+    date: "2026-12-01",
     title: "The A1 corrections continue: A2.1 and A2.2, guided, with 479 new words",
     highlight: true,
     items: [

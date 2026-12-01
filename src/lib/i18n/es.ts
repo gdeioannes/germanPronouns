@@ -3383,4 +3383,42 @@ export const ES: Record<string, string> = {
 		"Una frase nueva sobre el mismo punto.",
 	"Show the rule":
 		"Ver la regla",
+	// Instagram: today's post on the site (InstaCard, the side tip)
+	"Today on Instagram":
+		"Hoy en Instagram",
+	"Follow {handle}":
+		"Seguir a {handle}",
+	"One funny bit of German a day, and the news when something new lands here.":
+		"Un poco de alemán divertido cada día, y las novedades en cuanto llegan aquí.",
+	"Learn something fun every day":
+		"Aprende algo divertido cada día",
+	"Play the video":
+		"Reproducir el vídeo",
+	// The books' Instagram page (Book2)
+	"Notizen · notes":
+		"Notizen · notas",
+	"See what's new. Learn something new.":
+		"Mira qué hay de nuevo. Aprende algo nuevo.",
+	"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+		"En Instagram mostramos primero lo nuevo: libros nuevos, nuevas ediciones de este, nuevos ejercicios y textos en la web. Y cada día, un poco de alemán que se queda.",
+	"New books":
+		"Libros nuevos",
+	"The next book, the day it is out.":
+		"El siguiente libro, el día que sale.",
+	"When this book is corrected or grows.":
+		"Cuando este libro se corrige o crece.",
+	"New on the site":
+		"Nuevo en la web",
+	"Exercises, reading and listening texts, games.":
+		"Ejercicios, textos para leer y escuchar, juegos.",
+	"A word every day":
+		"Una palabra al día",
+	"Short, funny, and you will not forget it.":
+		"Corto, divertido, y no lo olvidarás.",
+	"Scan the code with your phone camera.":
+		"Escanea el código con la cámara del móvil.",
+	"Photo":
+		"Foto",
+	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
+		"Dos páginas nuevas al final: nuestro Instagram, donde aparecen primero los libros nuevos, las nuevas ediciones y los contenidos nuevos, y una página para tus notas.",
 };

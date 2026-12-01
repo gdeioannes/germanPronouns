@@ -3102,4 +3102,42 @@ export const TR: Record<string, string> = {
 		"Aynı konuda yeni bir cümle.",
 	"Show the rule":
 		"Kuralı göster",
+	// Instagram: today's post on the site (InstaCard, the side tip)
+	"Today on Instagram":
+		"Bugün Instagram'da",
+	"Follow {handle}":
+		"{handle} hesabını takip et",
+	"One funny bit of German a day, and the news when something new lands here.":
+		"Her gün biraz eğlenceli Almanca ve burada yeni bir şey çıktığında haberi.",
+	"Learn something fun every day":
+		"Her gün eğlenceli bir şey öğren",
+	"Play the video":
+		"Videoyu oynat",
+	// The books' Instagram page (Book2)
+	"Notizen · notes":
+		"Notizen · notlar",
+	"See what's new. Learn something new.":
+		"Yenilikleri gör. Yeni bir şey öğren.",
+	"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+		"Instagram'da yenilikleri ilk biz gösteriyoruz: yeni kitaplar, bu kitabın yeni baskıları, sitede yeni alıştırmalar ve metinler. Ve her gün, akılda kalan kısa bir parça Almanca.",
+	"New books":
+		"Yeni kitaplar",
+	"The next book, the day it is out.":
+		"Bir sonraki kitap, çıktığı gün.",
+	"When this book is corrected or grows.":
+		"Bu kitap düzeltildiğinde ya da büyüdüğünde.",
+	"New on the site":
+		"Sitede yeni",
+	"Exercises, reading and listening texts, games.":
+		"Alıştırmalar, okuma ve dinleme metinleri, oyunlar.",
+	"A word every day":
+		"Her gün bir kelime",
+	"Short, funny, and you will not forget it.":
+		"Kısa, komik ve unutmayacaksın.",
+	"Scan the code with your phone camera.":
+		"Kodu telefonunun kamerasıyla tara.",
+	"Photo":
+		"Fotoğraf",
+	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
+		"Sonda iki yeni sayfa: yeni kitapların, yeni baskıların ve yeni içeriklerin ilk göründüğü Instagram hesabımız ve notların için bir sayfa.",
 };

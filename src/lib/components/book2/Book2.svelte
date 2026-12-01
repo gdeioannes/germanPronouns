@@ -15,6 +15,7 @@
 	import { levelEdition } from '$lib/content/books';
 	import { rich } from '$lib/domain/companion';
 	import { untrack } from 'svelte';
+	import { bookInstaImage, bookInstaPost } from '$lib/domain/bookInsta';
 	import { INSTAGRAM, NEWS_TERMS, NEWS_TEXT, newsIdAt, newsUrl, type NewsId, type NewsSpot } from '$lib/domain/bookNews';
 	import { SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseOf, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
 
@@ -1153,13 +1154,72 @@
 			<footer class="foot"><span class="tnum">{keyPage + k}</span><span>{book.title} · {book.subtitle}</span></footer>
 		</section>
 	{/each}
+	<!-- A lined page for the reader's own notes: it also keeps the last two
+	     pages a facing spread (Instagram left, newsletter right) and the back
+	     cover a left-hand page. -->
+	<section class="page {side(keyPage + keyPages.length)} notes-page">
+		<header class="head small">
+			<p class="eyebrow">{hidesEnglish(book.level) ? 'Notizen' : t('Notizen · notes')}</p>
+			<h2 lang="de">Meine Notizen</h2>
+		</header>
+		<div class="notes-lines" aria-hidden="true"></div>
+		<footer class="foot"><span class="tnum">{keyPage + keyPages.length}</span><span>{book.title} · {book.subtitle}</span></footer>
+	</section>
+	<!-- Instagram, on a page of its own: where new books, new editions and
+	     new things on the site show first, and a bit of German every day.
+	     Its facing page is the newsletter. The phone is drawn, not a photo,
+	     in the Reels' own night blue and gold. -->
+	{#if true}
+		{@const de = hidesEnglish(book.level)}
+		{@const post = bookInstaPost(book.level)}
+		<section class="page {side(keyPage + keyPages.length + 1)} insta-page">
+			<p class="ip-kick"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" class="dot" /></svg> Instagram · @language.quiz</p>
+			<h2>{de ? 'Sieh, was neu ist. Lern etwas Neues.' : t("See what's new. Learn something new.")}</h2>
+			<p class="ip-lede">{de ? 'Auf Instagram zeigen wir zuerst, was es Neues gibt: neue Bücher, neue Ausgaben von diesem Buch, neue Übungen und Texte auf der Website. Und jeden Tag ein kurzes Stück Deutsch, das hängen bleibt.' : t("On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.")}</p>
+			<div class="ip-mid">
+				<!-- A real post, as it went out: a different one per level (domain/bookInsta). -->
+				<figure class="ip-shot">
+					<div class="ip-phone" class:square={post.square} aria-hidden="true">
+						{#if post.square}
+							<span class="ip-feedhead"><span class="ip-avatar">Q</span> language.quiz</span>
+							<img src={bookInstaImage(post)} alt="" width="720" height="720" />
+							<span class="ip-feedfoot">♡ &nbsp;💬 &nbsp;➤<span>🔖</span></span>
+						{:else}
+							<img src={bookInstaImage(post)} alt="" width="720" height="1280" />
+						{/if}
+						<span class="ip-notch"></span>
+					</div>
+					{#if post.credit}<figcaption>{de ? 'Foto' : t('Photo')}: {post.credit}, Wikimedia Commons</figcaption>{/if}
+				</figure>
+				<ul class="ip-list">
+					{#each [
+						['📚', de ? 'Neue Bücher' : t('New books'), de ? 'Das nächste Buch, sobald es da ist.' : t('The next book, the day it is out.')],
+						['✏️', de ? 'Neue Ausgaben' : t('New editions'), de ? 'Wenn dieses Buch korrigiert wird oder wächst.' : t('When this book is corrected or grows.')],
+						['✨', de ? 'Neu auf der Website' : t('New on the site'), de ? 'Übungen, Lese- und Hörtexte, Spiele.' : t('Exercises, reading and listening texts, games.')],
+						['💡', de ? 'Jeden Tag ein Wort' : t('A word every day'), de ? 'Kurz, lustig, und du vergisst es nicht.' : t('Short, funny, and you will not forget it.')]
+					] as [icon, head, line] (head)}
+						<li><span class="ip-ico" aria-hidden="true">{icon}</span><b>{head}</b><span>{line}</span></li>
+					{/each}
+				</ul>
+			</div>
+			<a class="ip-cta" href={INSTAGRAM}>
+				<span class="ip-qr">{@html instaQr}</span>
+				<span class="ip-go">
+					<span class="ip-free">{de ? 'Gratis' : t('Free')}</span>
+					<b>{de ? 'Folge @language.quiz' : t('Follow {handle}', { handle: '@language.quiz' })}</b>
+					<span class="ip-url">instagram.com/language.quiz</span>
+					<small>{de ? 'Scann den Code mit der Handykamera.' : t('Scan the code with your phone camera.')}</small>
+				</span>
+			</a>
+		</section>
+	{/if}
 	<!-- The last page before the back cover: the reader has just finished the
 	     book, and this whole sheet asks for one thing. All four figures, the
 	     reasons in a line each, one big code. -->
 	{#if true}
 		{@const de = hidesEnglish(book.level)}
 		{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, 'end')}
-		<section class="page {side(keyPage + keyPages.length)} news-page">
+		<section class="page {side(keyPage + keyPages.length + 2)} news-page">
 			<p class="np-kick">{de ? `Geschafft! · ${book.level} ist fertig` : t('Geschafft! · You finished {level}', { level: book.level })}</p>
 			<h2>{de ? 'Hör hier nicht auf.' : t("Don't stop here.")}</h2>
 			<p class="np-lede">{de ? 'Dein Deutsch fängt gerade erst an. Jede Woche kommt bei uns etwas Neues dazu, und alles ist kostenlos. Eine kurze E-Mail sagt dir, was neu ist.' : t('Your German is just getting started. Every week we add something new, and all of it is free. One short email tells you what arrived.')}</p>
@@ -1188,11 +1248,7 @@
 					<a class="np-url" {href}>languagequiz.org/newsletter</a>
 					<p>{de ? 'Scann den Code oder tipp die Adresse ein. ' + NEWS_TERMS.de : t('Scan the code or type the address.') + ' ' + t(NEWS_TERMS.en)}</p>
 				</div>
-				<a class="np-insta" href={INSTAGRAM}>
-					<span class="news-qr">{@html instaQr}</span>
-					<b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" class="dot" /></svg> Instagram</b>
-					<small>@language.quiz</small>
-				</a>
+				<!-- Instagram has the facing page to itself. -->
 			</div>
 		</section>
 	{/if}
@@ -2023,6 +2079,42 @@
 
 	/* The newsletter's own page, the last before the back cover: the whole
 	   sheet in the band's terracotta, the four figures, one big code. */
+	/* The reader's own notes: ruled to the foot. */
+	.notes-lines { flex: 1; margin: 4mm 0 6mm; background: repeating-linear-gradient(to bottom, transparent 0 calc(8.2mm - 0.25mm), var(--rule) calc(8.2mm - 0.25mm) 8.2mm); }
+	/* Instagram's page: the Reels' night blue and gold, facing the terracotta newsletter page. */
+	.insta-page { --night: #18223a; --gold: #f0bf4c; padding: 20mm 18mm 16mm; background: var(--night); color: #fff; }
+	.insta-page::before { display: none; }
+	.ip-kick { display: inline-flex; align-items: center; gap: 2mm; margin: 0; color: var(--gold); font-size: 9pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+	.ip-kick svg { width: 4mm; height: 4mm; fill: none; stroke: currentColor; stroke-width: 2.2; }
+	.ip-kick svg .dot { fill: currentColor; stroke: none; }
+	.insta-page h2 { margin: 3mm 0 0; max-width: 174mm; font-family: var(--serif); font-size: 40pt; line-height: 1; color: #fff; }
+	.ip-lede { margin: 6mm 0 0; max-width: 160mm; font-family: var(--serif); font-size: 14pt; line-height: 1.4; color: rgb(255 255 255 / 0.88); }
+	.ip-mid { display: grid; grid-template-columns: 62mm minmax(0, 1fr); gap: 12mm; align-items: center; margin: auto 0; padding: 8mm 0; }
+	.ip-shot { margin: 0; display: grid; justify-items: center; gap: 4mm; }
+	.ip-shot figcaption { font-size: 6.5pt; color: rgb(255 255 255 / 0.6); text-align: center; }
+	.ip-phone { position: relative; aspect-ratio: 9 / 16; width: 62mm; border-radius: 8mm; overflow: hidden; background: #0b1120; box-shadow: 0 0 0 2.2mm #0b1120, 0 0 0 2.8mm rgb(255 255 255 / 0.25), 0 4mm 8mm rgb(0 0 0 / 0.4); transform: rotate(-3deg); }
+	.ip-phone img { display: block; width: 100%; height: 100%; object-fit: cover; }
+	/* A picture post: square, in the feed, with the account above and the icons below. */
+	.ip-phone.square { display: flex; flex-direction: column; justify-content: center; background: #fff; }
+	.ip-phone.square img { height: auto; aspect-ratio: 1; }
+	.ip-feedhead { display: flex; align-items: center; gap: 1.6mm; padding: 2mm 2.5mm; color: #111; font-size: 6.5pt; font-weight: 700; }
+	.ip-avatar { display: grid; place-items: center; width: 5mm; height: 5mm; border-radius: 50%; background: var(--night); color: var(--gold); font-size: 6pt; font-weight: 800; }
+	.ip-feedfoot { display: flex; gap: 1mm; padding: 2mm 2.5mm; color: #111; font-size: 8pt; }
+	.ip-feedfoot span { margin-inline-start: auto; }
+	.ip-notch { position: absolute; top: 2.5mm; left: 50%; width: 16mm; height: 2.4mm; border-radius: 2mm; background: #0b1120; transform: translateX(-50%); }
+	.ip-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 7mm; }
+	.ip-list li { display: grid; grid-template-columns: 11mm minmax(0, 1fr); column-gap: 3mm; align-items: center; }
+	.ip-ico { grid-row: span 2; display: grid; place-items: center; width: 11mm; height: 11mm; border-radius: 3mm; background: rgb(255 255 255 / 0.1); font-size: 14pt; }
+	.ip-list b { font-family: var(--serif); font-size: 15pt; line-height: 1.1; color: var(--gold); }
+	.ip-list li > span:last-child { font-size: 10pt; line-height: 1.4; color: rgb(255 255 255 / 0.85); }
+	.ip-cta { margin-top: auto; display: grid; grid-template-columns: 46mm minmax(0, 1fr); gap: 8mm; align-items: center; padding: 7mm; border-radius: 4mm; background: var(--gold); color: var(--night); text-decoration: none; box-shadow: 0 3mm 0 rgb(0 0 0 / 0.3); }
+	.ip-qr { display: block; width: 46mm; height: 46mm; padding: 2mm; box-sizing: border-box; border-radius: 2mm; background: #fff; }
+	.ip-qr :global(svg) { display: block; width: 100%; height: 100%; }
+	.ip-go { display: grid; gap: 1.6mm; justify-items: start; }
+	.ip-free { padding: 1.2mm 4mm; border-radius: 50mm; background: var(--night); color: #fff; font-size: 9pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; transform: rotate(-4deg); }
+	.ip-go b { margin-top: 1mm; font-family: var(--serif); font-size: 24pt; line-height: 1.05; }
+	.ip-url { padding: 1.6mm 3.5mm; border-radius: 2mm; background: var(--night); color: #fff; font-size: 11pt; font-weight: 800; }
+	.ip-go small { font-size: 9pt; line-height: 1.4; }
 	.news-page { --disc: 34mm; --fig: 47mm; --sink: 2.5mm; padding: 20mm 18mm 16mm; background: #c9683b; color: #fff; }
 	.news-page::before { display: none; }
 	.np-kick { margin: 0; font-size: 9pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
@@ -2032,7 +2124,7 @@
 	.np-why li { display: grid; justify-items: center; gap: 1.2mm; text-align: center; font-size: 9pt; line-height: 1.35; }
 	.np-why .news-art { margin: 0 0 3mm; }
 	.np-why b { font-family: var(--serif); font-size: 13pt; line-height: 1.15; }
-	.np-cta { margin-top: auto; display: grid; grid-template-columns: 54mm minmax(0, 1fr) 30mm; gap: 7mm; align-items: center; padding: 8mm; border-radius: 4mm; background: #fbf8f3; color: var(--navy); box-shadow: 0 3mm 0 rgb(0 0 0 / 0.18); }
+	.np-cta { margin-top: auto; display: grid; grid-template-columns: 54mm minmax(0, 1fr); gap: 9mm; align-items: center; padding: 8mm; border-radius: 4mm; background: #fbf8f3; color: var(--navy); box-shadow: 0 3mm 0 rgb(0 0 0 / 0.18); }
 	.np-qr { display: block; width: 54mm; height: 54mm; }
 	.np-qr :global(svg) { display: block; width: 100%; height: 100%; }
 	.np-go { display: grid; gap: 1.5mm; justify-items: start; }
@@ -2040,12 +2132,6 @@
 	.np-big { margin-top: 1mm; font-family: var(--serif); font-size: 24pt; font-weight: 700; line-height: 1.05; color: var(--navy); text-decoration: none; }
 	.np-url { padding: 1.8mm 3.5mm; border-radius: 2mm; background: #c9683b; color: #fff; font-size: 11pt; white-space: nowrap; font-weight: 800; text-decoration: none; }
 	.np-go p { margin: 1mm 0 0; font-size: 9pt; line-height: 1.4; color: var(--muted); }
-	.np-insta { display: grid; justify-items: center; gap: 0.6mm; color: var(--navy); text-decoration: none; text-align: center; }
-	.np-insta .news-qr { width: 28mm; height: 28mm; box-shadow: 0 0 0 0.3mm var(--rule); }
-	.np-insta b { display: inline-flex; align-items: center; gap: 1mm; margin-top: 1mm; font-size: 9pt; }
-	.np-insta small { font-size: 7.5pt; color: var(--muted); }
-	.np-insta svg { width: 3.4mm; height: 3.4mm; fill: none; stroke: currentColor; stroke-width: 2.2; }
-	.np-insta svg .dot { fill: currentColor; stroke: none; }
 
 	/* One line about the app on a chapter's end page. */
 	.app-line {

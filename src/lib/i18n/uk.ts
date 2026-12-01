@@ -3385,4 +3385,42 @@ export const UK: Record<string, string> = {
 		"Нове речення на те саме правило.",
 	"Show the rule":
 		"Показати правило",
+	// Instagram: today's post on the site (InstaCard, the side tip)
+	"Today on Instagram":
+		"Сьогодні в Instagram",
+	"Follow {handle}":
+		"Стежити за {handle}",
+	"One funny bit of German a day, and the news when something new lands here.":
+		"Щодня трохи кумедної німецької та новини, щойно тут з'являється щось нове.",
+	"Learn something fun every day":
+		"Щодня дізнавайтеся щось цікаве",
+	"Play the video":
+		"Відтворити відео",
+	// The books' Instagram page (Book2)
+	"Notizen · notes":
+		"Notizen · нотатки",
+	"See what's new. Learn something new.":
+		"Дивіться, що нового. Дізнавайтеся нове.",
+	"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+		"В Instagram ми першими показуємо, що нового: нові книжки, нові видання цієї книжки, нові вправи й тексти на сайті. А щодня — коротенький шматочок німецької, який запам'ятовується.",
+	"New books":
+		"Нові книжки",
+	"The next book, the day it is out.":
+		"Наступна книжка — в день виходу.",
+	"When this book is corrected or grows.":
+		"Коли цю книжку виправляють або доповнюють.",
+	"New on the site":
+		"Нове на сайті",
+	"Exercises, reading and listening texts, games.":
+		"Вправи, тексти для читання й слухання, ігри.",
+	"A word every day":
+		"Щодня одне слово",
+	"Short, funny, and you will not forget it.":
+		"Коротко, смішно, і ви його не забудете.",
+	"Scan the code with your phone camera.":
+		"Відскануйте код камерою телефона.",
+	"Photo":
+		"Фото",
+	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
+		"Дві нові сторінки в кінці: наш Instagram, де першими з'являються нові книжки, нові видання та новий вміст, і сторінка для ваших нотаток.",
 };

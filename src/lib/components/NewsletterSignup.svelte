@@ -117,10 +117,13 @@
 			<img class="out" src="/img/news/news_{msg}.webp" alt="" />
 			<span class="free">{t('Free')}</span>
 		</div>
-		<a class="insta" href={INSTAGRAM} target="_blank" rel="noopener" onclick={() => track('instagram_open', { where })}>
-			<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" class="dot" /></svg>
-			Instagram · @language.quiz
-		</a>
+		<!-- The footer shows today's post in a row of its own (InstaCard) instead. -->
+		{#if !band}
+			<a class="insta" href={INSTAGRAM} target="_blank" rel="noopener" onclick={() => track('instagram_open', { where })}>
+				<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" class="dot" /></svg>
+				Instagram · @language.quiz
+			</a>
+		{/if}
 	{/if}
 
 	<!-- Brevo's bot trap: real people never see or fill it. -->
@@ -324,7 +327,6 @@
 	/* The footer strip: the text keeps clear of the figure, the fields sit beside it. */
 	.loud.band { padding: 1.4rem 1.6rem; padding-inline-end: calc(var(--disc) + 3.4rem); }
 	.loud.band .text { padding-inline-end: 0; min-height: 0; }
-	.loud.band .insta { grid-column: 1; justify-self: start; }
 	@media (max-width: 48rem) {
 		.loud.band { padding-inline-end: 1.6rem; }
 		.loud.band .text { padding-inline-end: calc(var(--disc) + 1.5rem); min-height: 4.2rem; }

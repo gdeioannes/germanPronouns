@@ -18,6 +18,8 @@
 		actionHref,
 		onaction,
 		dismissLabel,
+		image,
+		external = false,
 		ondismiss
 	}: {
 		open: boolean;
@@ -29,6 +31,10 @@
 		onaction?: () => void;
 		/** The plain way out, when "Got it" is the wrong word (an offer, not a notice). */
 		dismissLabel?: string;
+		/** A picture to show instead of the info icon (today's Instagram post). */
+		image?: string;
+		/** The action leaves the site: it opens in a new tab. */
+		external?: boolean;
 		/** Closing and taking the action both end here: the tip is done. `acted` says which. */
 		ondismiss: (acted: boolean) => void;
 	} = $props();
@@ -47,13 +53,17 @@
 			aria-label={title}
 			transition:fly={{ y: prefersReducedMotion() ? 0 : 24, duration: 260, easing: cubicOut }}
 		>
-			<Icon name="info" size="1.2em" />
+			{#if image}
+				<img class="pic" src={image} alt="" width="64" height="64" />
+			{:else}
+				<Icon name="info" size="1.2em" />
+			{/if}
 			<div class="body">
 				<strong>{title}</strong>
 				<p>{text}</p>
 				<div class="actions">
 					{#if actionLabel && actionHref}
-						<a class="action" href={actionHref} onclick={() => ondismiss(true)}>{actionLabel}</a>
+						<a class="action" href={actionHref} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined} onclick={() => ondismiss(true)}>{actionLabel}</a>
 					{:else if actionLabel && onaction}
 						<button type="button" class="action" onclick={() => { ondismiss(true); onaction(); }}>{actionLabel}</button>
 					{/if}
@@ -95,6 +105,15 @@
 		flex: none;
 		margin-top: 0.1rem;
 		color: var(--accent-ink);
+	}
+
+	.pic {
+		flex: none;
+		width: 4rem;
+		height: 4rem;
+		object-fit: cover;
+		object-position: 50% 45%;
+		border-radius: var(--radius-sm);
 	}
 
 	.body {

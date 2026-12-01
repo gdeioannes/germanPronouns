@@ -70,19 +70,28 @@ const A1_EARLIER: BookPrinting[] = [{ n: GUIDED.n, date: GUIDED.date, pages: 172
 // Spelled out, not spread from GUIDED: tool/book-pdf-meta.mjs reads n and date from this text.
 const GUIDED_A2 = { n: 3, label: '3. Auflage, Dezember 2026', date: '2026-12-01', note: GUIDED.note };
 
+/** Every book again: an Instagram page and a notes page at the end (two pages more). */
+const INSTA_NOTE = tk('Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.');
+// Spelled out per group, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const INSTA_A1 = { n: 5, label: '5. Auflage, Dezember 2026', date: '2026-12-01', note: INSTA_NOTE };
+const INSTA_A2 = { n: 4, label: '4. Auflage, Dezember 2026', date: '2026-12-01', note: INSTA_NOTE };
+const INSTA_BC = { n: 3, label: '3. Auflage, Dezember 2026', date: '2026-12-01', note: INSTA_NOTE };
+const A1_EARLIER_5: BookPrinting[] = [...A1_EARLIER, { n: A1_LAYOUT.n, date: A1_LAYOUT.date, pages: 172, note: A1_LAYOUT.note }];
+const A2_EARLIER: BookPrinting[] = [{ n: GUIDED_A2.n, date: GUIDED_A2.date, pages: 172, note: GUIDED_A2.note }];
+
 export const BOOKS: BookEntry[] = [
-	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 172, edition: A1_LAYOUT, earlier: A1_EARLIER, local: { tr: 52, ar: 55, uk: 53, fr: 52, es: 52 } },
-	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 172, edition: A1_LAYOUT, earlier: A1_EARLIER, local: { tr: 49, ar: 52, uk: 50, fr: 50, es: 49 } },
-	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 172, edition: GUIDED_A2, local: { tr: 47, ar: 50, uk: 48, fr: 47, es: 47 } },
-	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 47, pages: 172, edition: GUIDED_A2, local: { tr: 48, ar: 50, uk: 48, fr: 47, es: 47 } },
-	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 32 },
-	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 33 },
-	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 30 },
-	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 34 },
-	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 31 },
-	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 31 },
-	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 27 },
-	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 27 }
+	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: INSTA_A1, earlier: A1_EARLIER_5, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
+	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 174, edition: INSTA_A1, earlier: A1_EARLIER_5, local: { tr: 50, ar: 53, uk: 51, fr: 50, es: 50 } },
+	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 174, edition: INSTA_A2, earlier: A2_EARLIER, local: { tr: 48, ar: 50, uk: 49, fr: 48, es: 48 } },
+	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: INSTA_A2, earlier: A2_EARLIER, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
+	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 43, pages: 150, edition: INSTA_BC },
+	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 44, pages: 150, edition: INSTA_BC },
+	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 40, pages: 150, edition: INSTA_BC },
+	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 43, pages: 150, edition: INSTA_BC },
+	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 42, pages: 150, edition: INSTA_BC },
+	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 40, pages: 150, edition: INSTA_BC },
+	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 39, pages: 150, edition: INSTA_BC },
+	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 40, pages: 150, edition: INSTA_BC }
 ];
 
 /** The length of a book that names no `pages` of its own. */

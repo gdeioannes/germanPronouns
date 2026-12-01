@@ -98,6 +98,21 @@
 		{
 			"pattern": "^static/img/bk_(norden|osten|sueden|westen).webp$",
 			"note": "The four compass points for the books, drawn in code (SVG rendered by tool/draw-compass.mjs): a dial, one arm and a letter, nothing from elsewhere."
+		},
+		{
+			"pattern": "^static/img/book/ig_[a-z-]+_post\\.webp$",
+			"note": "Instagram posts of @language.quiz, made by this project (text and layout drawn by tool/social-render.mjs and tool/social-reel.mjs); the word posts lay that text over a Commons photo, whose credit is in social/photos/_credits.json and printed under the post in the book.",
+			"from": [
+				"ig_gluehbirne",
+				"ig_handschuh",
+				"ig_faultier",
+				"ig_schildkroete",
+				"ig_stinktier",
+				"ig_wasserhahn",
+				"ig_staubsauger",
+				"ig_nacktschnecke",
+				"ig_durchfall"
+			]
 		}
 	]
 }

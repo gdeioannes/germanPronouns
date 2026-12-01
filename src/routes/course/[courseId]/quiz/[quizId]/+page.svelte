@@ -27,6 +27,7 @@
 	import SideTip from '$lib/components/SideTip.svelte';
 	import PinButton from '$lib/components/PinButton.svelte';
 	import { dismissTip, noteFinishedRun, sideTip } from '$lib/state/sideTip.svelte';
+	import { INSTAGRAM, INSTAGRAM_HANDLE, latestPost, type InstaPost } from '$lib/domain/instagram';
 	import { account } from '$lib/state/account.svelte';
 	import { openSignIn } from '$lib/state/signin.svelte';
 	import { offlineSupported, savedLevels } from '$lib/offline/saveLevel';
@@ -545,10 +546,14 @@
 			void noteFinishedRun(progress.questCount, feedback.card, {
 				// Signing in is English-only (AccountCard), like the strip under the deck.
 				canSignIn: account.available && !account.signedIn && !lang.limited,
-				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level]
+				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level],
+				instaReady: !!(instaPost = latestPost())
 			});
 		}, 3000);
 	}
+
+	/** Today's Instagram post, for its one-time tip (picked when the tip may come up). */
+	let instaPost = $state<InstaPost | null>(null);
 
 	/** The level a "save offline" tip offers: this exercise's book level. */
 	const offlineLevel = $derived(bookPlace?.level ?? quiz.level ?? '');
@@ -1014,6 +1019,23 @@
 	actionHref={`/course/${course.id}/level/${offlineLevel}#offline`}
 	dismissLabel={t('Not now')}
 	ondismiss={(acted) => dismissTip(acted)}
+/>
+
+<!-- Once, from the 4th finished exercise: today's Instagram post, a reason
+     to come back tomorrow. -->
+<SideTip
+	open={sideTip.id === 'instagram' && !!instaPost}
+	title={t('Learn something fun every day')}
+	text={(instaPost?.word ? `${instaPost.word}: ${instaPost.text} ` : '') + t('One funny bit of German a day, and the news when something new lands here.')}
+	image={instaPost?.image}
+	actionLabel={t('Follow {handle}', { handle: INSTAGRAM_HANDLE })}
+	actionHref={INSTAGRAM}
+	external
+	dismissLabel={t('Not now')}
+	ondismiss={(acted) => {
+		if (acted) track('instagram_open', { where: 'tip', slug: instaPost?.slug ?? '' });
+		void dismissTip(acted);
+	}}
 />
 
 {#if finished && !doneDismissed}

@@ -3383,4 +3383,42 @@ export const AR: Record<string, string> = {
 		"جملة جديدة على النقطة نفسها.",
 	"Show the rule":
 		"اعرض القاعدة",
+	// Instagram: today's post on the site (InstaCard, the side tip)
+	"Today on Instagram":
+		"اليوم على إنستغرام",
+	"Follow {handle}":
+		"تابِع {handle}",
+	"One funny bit of German a day, and the news when something new lands here.":
+		"قليل من الألمانية المضحكة كل يوم، وأخبار كل جديد يصل إلى هنا.",
+	"Learn something fun every day":
+		"تعلّم شيئًا ممتعًا كل يوم",
+	"Play the video":
+		"شغّل الفيديو",
+	// The books' Instagram page (Book2)
+	"Notizen · notes":
+		"Notizen · ملاحظات",
+	"See what's new. Learn something new.":
+		"شاهِد الجديد. تعلّم شيئًا جديدًا.",
+	"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+		"على إنستغرام نعرض الجديد أولًا: كتب جديدة، وطبعات جديدة من هذا الكتاب، وتمارين ونصوص جديدة على الموقع. وكل يوم، جزء قصير من الألمانية يبقى في الذاكرة.",
+	"New books":
+		"كتب جديدة",
+	"The next book, the day it is out.":
+		"الكتاب التالي، يوم صدوره.",
+	"When this book is corrected or grows.":
+		"عندما يُصحَّح هذا الكتاب أو يكبر.",
+	"New on the site":
+		"جديد على الموقع",
+	"Exercises, reading and listening texts, games.":
+		"تمارين، ونصوص للقراءة والاستماع، وألعاب.",
+	"A word every day":
+		"كلمة كل يوم",
+	"Short, funny, and you will not forget it.":
+		"قصيرة ومضحكة، ولن تنساها.",
+	"Scan the code with your phone camera.":
+		"امسح الرمز بكاميرا هاتفك.",
+	"Photo":
+		"صورة",
+	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
+		"صفحتان جديدتان في النهاية: حسابنا على إنستغرام، حيث تظهر الكتب الجديدة والطبعات الجديدة والمحتوى الجديد أولًا، وصفحة لملاحظاتك.",
 };
