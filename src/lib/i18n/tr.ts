@@ -2643,8 +2643,8 @@ export const TR: Record<string, string> = {
 		"Neler değişti",
 	"New editions":
 		"Yeni baskılar",
-	"Current edition: {edition} ({date}). The German in every book was reviewed and corrected; if your PDF is older, download it again.":
-		"Güncel baskı: {edition} ({date}). Her kitaptaki Almanca gözden geçirildi ve düzeltildi; PDF dosyan daha eskiyse yeniden indir.",
+	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
+		"Güncel baskı: {edition} ({date}). Her kitaptaki Almanca yapay zekâyla (Claude) gözden geçirildi ve düzeltildi; PDF dosyan daha eskiyse yeniden indir.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
 	"What is inside":
 		"İçinde ne var",
@@ -3047,8 +3047,8 @@ export const TR: Record<string, string> = {
 		"{n} sayfa",
 	"First printing.":
 		"İlk baskı.",
-	"The German reviewed and corrected.":
-		"Almanca metinler gözden geçirildi ve düzeltildi.",
+	"The German checked and corrected with AI (Claude).":
+		"Almanca metinler yapay zekâyla (Claude) gözden geçirildi ve düzeltildi.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Rehberli baskı: beş günlük plan ve her bölümde beşinci gün; daha çok kelime, yazma ve tekrar.",
 	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":

@@ -2926,8 +2926,8 @@ export const UK: Record<string, string> = {
 		"Що змінилося",
 	"New editions":
 		"Нові видання",
-	"Current edition: {edition} ({date}). The German in every book was reviewed and corrected; if your PDF is older, download it again.":
-		"Поточне видання: {edition} ({date}). Німецьку в кожній книжці перевірено й виправлено; якщо твій PDF старіший, завантаж його ще раз.",
+	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
+		"Поточне видання: {edition} ({date}). Німецьку в кожній книжці перевірено й виправлено за допомогою ШІ (Claude); якщо твій PDF старіший, завантаж його ще раз.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
 	"What is inside":
 		"Що всередині",
@@ -3330,8 +3330,8 @@ export const UK: Record<string, string> = {
 		"{n} стор.",
 	"First printing.":
 		"Перше видання.",
-	"The German reviewed and corrected.":
-		"Німецькі тексти перевірено й виправлено.",
+	"The German checked and corrected with AI (Claude).":
+		"Німецькі тексти перевірено й виправлено за допомогою ШІ (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Видання з супроводом: план на п’ять днів і п’ятий день у кожному розділі — більше слів, письмо й повторення.",
 	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":

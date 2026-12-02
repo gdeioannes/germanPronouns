@@ -34,8 +34,8 @@
 	<section id="made">
 		<h2>What we made</h2>
 		<ul>
-			<li><b>Word pictures, story and game pictures:</b> made with AI (Google’s Gemini image model) for Language Quiz.</li>
-			<li><b>Texts, exercises and explanations:</b> written for Language Quiz, with the help of AI (Anthropic’s Claude). German literature quoted in the course is in the public domain.</li>
+			<li><b>Word pictures, story and game pictures:</b> made with AI (Google’s Gemini image model, Gemini 2.5 Flash Image) for Language Quiz.</li>
+			<li><b>Texts, exercises and explanations:</b> written for Language Quiz with AI: Anthropic’s Claude Fable 5.2 and Claude Opus write them, Claude Sonnet agents proofread and translate them. No teacher or native speaker has proofread them yet. German literature quoted in the course is in the public domain.</li>
 			<li><b>Spoken audio:</b> generated with Google Cloud Text-to-Speech. Sound effects are made in code.</li>
 			<li><b>Diagrams, icons, logo, covers and layout:</b> Language Quiz.</li>
 			<li><b>Fonts:</b> Inter, Source Serif 4, Noto Sans Arabic and Noto Naskh Arabic, under the SIL Open Font License 1.1.</li>

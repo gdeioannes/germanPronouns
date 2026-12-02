@@ -39,7 +39,7 @@
 	<h1>Content review, November 2026</h1>
 	<p class="version">Version {APP_VERSION} · books: {BOOK_EDITION.label}</p>
 	<p class="lede">
-		The German in the whole course was read line by line: all twelve levels of the app, the twelve books, the chats,
+		The German in the whole course was read line by line by AI (Claude Sonnet proofreading agents, with Claude Fable 5.2 or Claude Opus checking every finding before it was applied, no human proofreader): all twelve levels of the app, the twelve books, the chats,
 		the games, the grammar charts and the word library. This is the list of what was changed: {report.total} corrections,
 		each with the old wording, the new one and the reason. Many are small (a comma, a capital letter); some are rules
 		that were stated wrongly or answer keys that accepted a wrong form. The books carry every fix in their

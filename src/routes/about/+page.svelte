@@ -104,8 +104,8 @@
 				<ul>
 					<li><strong>Resimler</strong>: her çizim, benim yazdığım ve seçtiğim tarif ve stille Google’ın Gemini görsel modeliyle üretiliyor.</li>
 					<li><strong>Ses</strong>: duyduğun Almanca, kayıtlı insan sesleri değil, Google Cloud Text-to-Speech yapay sinir ağı sesleri.</li>
-					<li><strong>Dersler ve alıştırmalar</strong>: Anthropic’in Claude’u açıklamaları, örnek cümleleri ve soruları taslak olarak yazmama yardım ediyor; neyin gireceğine ben karar veriyorum, kontrol edip düzeltiyorum.</li>
-					<li><strong>Türkçe</strong>: Türkçe açıklamalar ve arayüz Claude ile çevrildi ve Türkçe konuşanlar için yeniden yazıldı. Henüz anadili Türkçe olan biri tarafından tamamen kontrol edilmedi: bir hata görürsen lütfen yaz.</li>
+					<li><strong>Dersler ve alıştırmalar</strong>: açıklamalar, örnek cümleler, sorular ve kitaplar Anthropic’in Claude Fable 5.2 ve Claude Opus modelleriyle yazılıyor. Neyin yapılacağına ben karar veriyorum ve sonucu, özellikle düzeni ve tasarımı gözden geçiriyorum; her satırı kendim okumuyorum. Kontrolü de yapay zekâ yapıyor: Almancayı Claude Sonnet ajanları düzeltiyor, Claude Fable 5.2 ya da Claude Opus her bulguyu uygulamadan önce kontrol ediyor. <strong class="key">Kursu henüz hiçbir öğretmen, anadili Almanca olan biri ya da dışarıdan bir öğrenci kontrol etmedi.</strong></li>
+					<li><strong>Türkçe</strong>: Türkçe açıklamalar ve arayüz Claude Sonnet ajanlarıyla çevrildi ve Türkçe konuşanlar için yeniden yazıldı. Henüz anadili Türkçe olan biri tarafından kontrol edilmedi: bir hata görürsen lütfen yaz.</li>
 					<li><strong>Kod</strong>: uygulamayı bir yapay zekâ kodlama asistanı olan Claude Code ile yazıyorum.</li>
 				</ul>
 				<p>
@@ -238,8 +238,8 @@
 				<ul>
 					<li><strong>الصور</strong>: كل رسم مولَّد بنموذج الصور Gemini من Google، من أوصاف وأسلوب أكتبها وأختارها بنفسي.</li>
 					<li><strong>الصوت</strong>: الألمانية التي تسمعها تنطقها أصوات عصبية من Google Cloud Text-to-Speech، لا أشخاص مسجَّلون.</li>
-					<li><strong>الدروس والتمارين</strong>: يساعدني Claude من Anthropic في كتابة مسودات الشروح والجمل الأمثلة والأسئلة؛ وأنا أقرر ما يدخل، وأراجعه وأصححه.</li>
-					<li><strong>العربية</strong>: الشروح والواجهة بالعربية ترجمها Claude وأعاد كتابتها للناطقين بالعربية. لم يراجعها بعدُ متحدث أصلي بالعربية مراجعة كاملة: إن رأيت خطأ فاكتب لي من فضلك.</li>
+					<li><strong>الدروس والتمارين</strong>: تُكتب الشروح والجمل الأمثلة والأسئلة والكتب بنموذجَي Claude Fable 5.2 وClaude Opus من Anthropic. أنا أقرر ما يُصنع، وأراجع النتيجة، خصوصًا التنسيق والتصميم؛ ولا أقرأ كل سطر بنفسي. والمراجعة أيضًا بالذكاء الاصطناعي: وكلاء Claude Sonnet يدققون الألمانية، وClaude Fable 5.2 أو Claude Opus يتحقق من كل ملاحظة قبل تطبيقها. <strong class="key">لم يراجع الدورةَ بعدُ أيُّ معلم أو متحدث أصلي أو متعلم من الخارج.</strong></li>
+					<li><strong>العربية</strong>: الشروح والواجهة بالعربية ترجمها وكلاء Claude Sonnet وأعادوا كتابتها للناطقين بالعربية. لم يراجعها بعدُ متحدث أصلي بالعربية: إن رأيت خطأ فاكتب لي من فضلك.</li>
 					<li><strong>البرمجة</strong>: أكتب التطبيق مع Claude Code، وهو مساعد برمجة بالذكاء الاصطناعي.</li>
 				</ul>
 				<p>
@@ -372,8 +372,8 @@
 				<ul>
 					<li><strong>Зображення</strong>: кожен малюнок згенеровано моделлю зображень Gemini від Google за описами і стилем, які пишу і вибираю я.</li>
 					<li><strong>Аудіо</strong>: німецьку, яку ти чуєш, озвучують нейронні голоси Google Cloud Text-to-Speech, а не записані люди.</li>
-					<li><strong>Уроки і вправи</strong>: Claude від Anthropic допомагає мені писати чернетки пояснень, прикладів речень і запитань; я вирішую, що до курсу потрапить, перевіряю і виправляю.</li>
-					<li><strong>Українська</strong>: пояснення та інтерфейс українською переклав Claude і переписав для україномовних. Носій мови ще не перевірив їх повністю: якщо бачиш помилку, напиши мені, будь ласка.</li>
+					<li><strong>Уроки і вправи</strong>: пояснення, приклади речень, запитання і книжки написано за допомогою Claude Fable 5.2 і Claude Opus від Anthropic. Я вирішую, що робити, і переглядаю результат, переважно верстку й дизайн; кожен рядок я сам не читаю. Перевірку теж робить ШІ: агенти Claude Sonnet вичитують німецьку, а Claude Fable 5.2 або Claude Opus перевіряє кожну знахідку, перш ніж її внести. <strong class="key">Жоден викладач, носій мови чи сторонній учень курс ще не перевіряв.</strong></li>
+					<li><strong>Українська</strong>: пояснення та інтерфейс українською переклали агенти Claude Sonnet і переписали для україномовних. Носій мови їх ще не перевіряв: якщо бачиш помилку, напиши мені, будь ласка.</li>
 					<li><strong>Код</strong>: я пишу застосунок разом із Claude Code, помічником з програмування на основі ШІ.</li>
 				</ul>
 				<p>
@@ -510,8 +510,8 @@
 				<ul>
 					<li><strong>Images</strong> : chaque illustration est générée par le modèle d'images Gemini de Google, à partir de descriptions et d'un style que j'écris et que je choisis.</li>
 					<li><strong>Audio</strong> : l'allemand que vous entendez est lu par les voix neuronales de Google Cloud Text-to-Speech, pas par des personnes enregistrées.</li>
-					<li><strong>Leçons et exercices</strong> : Claude, d'Anthropic, m'aide à rédiger les explications, les phrases d'exemple et les questions ; je décide de ce qui entre dans le cours, je relis et je corrige.</li>
-					<li><strong>Français</strong> : les explications et l'interface en français ont été traduites par Claude et réécrites pour les francophones. Une personne de langue maternelle française ne les a pas encore entièrement relues : si vous voyez une erreur, écrivez-moi, s'il vous plaît.</li>
+					<li><strong>Leçons et exercices</strong> : les explications, les phrases d'exemple, les questions et les livres sont rédigés avec Claude Fable 5.2 et Claude Opus, d'Anthropic. Je décide de ce qui est fait et je regarde le résultat, surtout la mise en page et le design ; je ne relis pas chaque ligne moi-même. La relecture est faite par l'IA aussi : des agents Claude Sonnet relisent l'allemand, et Claude Fable 5.2 ou Claude Opus vérifie chaque remarque avant de l'appliquer. <strong class="key">Aucun enseignant, aucun locuteur natif ni aucun apprenant extérieur n'a encore relu le cours.</strong></li>
+					<li><strong>Français</strong> : les explications et l'interface en français ont été traduites par des agents Claude Sonnet et réécrites pour les francophones. Aucune personne de langue maternelle française ne les a encore relues : si vous voyez une erreur, écrivez-moi, s'il vous plaît.</li>
 					<li><strong>Code</strong> : j'écris l'application avec Claude Code, un assistant de programmation basé sur l'IA.</li>
 				</ul>
 				<p>
@@ -653,8 +653,8 @@
 				<ul>
 					<li><strong>Imágenes</strong>: cada ilustración la genera el modelo de imágenes Gemini de Google, a partir de descripciones y de un estilo que yo escribo y elijo.</li>
 					<li><strong>Audio</strong>: el alemán que escuchas lo leen las voces neuronales de Google Cloud Text-to-Speech, no personas grabadas.</li>
-					<li><strong>Lecciones y ejercicios</strong>: Claude, de Anthropic, me ayuda a redactar las explicaciones, las frases de ejemplo y las preguntas; yo decido qué entra en el curso, lo reviso y lo corrijo.</li>
-					<li><strong>Español</strong>: las explicaciones y la interfaz en español las tradujo Claude y se reescribieron para hispanohablantes. Todavía no las ha revisado por completo una persona nativa: si ves un error, escríbeme, por favor.</li>
+					<li><strong>Lecciones y ejercicios</strong>: las explicaciones, las frases de ejemplo, las preguntas y los libros se escriben con Claude Fable 5.2 y Claude Opus, de Anthropic. Yo decido qué se hace y reviso el resultado, sobre todo la maquetación y el diseño; no leo cada línea yo mismo. La revisión también la hace la IA: agentes de Claude Sonnet corrigen el alemán y Claude Fable 5.2 o Claude Opus comprueba cada hallazgo antes de aplicarlo. <strong class="key">Ningún profesor, hablante nativo ni estudiante externo ha revisado todavía el curso.</strong></li>
+					<li><strong>Español</strong>: las explicaciones y la interfaz en español las tradujeron agentes de Claude Sonnet y se reescribieron para hispanohablantes. Todavía no las ha revisado ninguna persona nativa: si ves un error, escríbeme, por favor.</li>
 					<li><strong>Código</strong>: escribo la aplicación con Claude Code, un asistente de programación basado en IA.</li>
 				</ul>
 				<p>
@@ -803,27 +803,40 @@
 			</p>
 			<ul>
 				<li>
-					<strong>Pictures</strong> — every illustration is generated with
-					Google's Gemini image model, from prompts and a style I write and choose.
+					<strong>Lessons, exercises, books and texts</strong> are written with Anthropic's
+					Claude Fable 5.2 and Claude Opus, in Claude Code. I decide what gets made, set the direction and look over the
+					result, mostly the layout and the design. I do not read every line myself.
 				</li>
 				<li>
-					<strong>Audio</strong> — the German you hear is spoken by Google Cloud
-					Text-to-Speech neural voices, not by recorded human speakers.
+					<strong>Checking</strong> is done by AI too. Claude Sonnet agents proofread the German,
+					read screenshots of the book pages the way a learner would, and work through the app
+					exercises; Claude Fable 5.2 or Claude Opus checks each finding before it is applied. Facts in the reading
+					texts are checked by Claude against web sources. <strong class="key">No teacher, native
+					speaker or outside learner has proofread the course yet.</strong>
 				</li>
 				<li>
-					<strong>Lessons and exercises</strong> — Anthropic's Claude helps me draft
-					explanations, example sentences and questions; I decide what goes
-					in, and check and correct it.
+					<strong>Translations</strong> into Turkish, Arabic, Ukrainian, French and Spanish are
+					done by Claude Sonnet agents and reviewed by another Sonnet agent, not by native speakers.
 				</li>
 				<li>
-					<strong>Code</strong> — I write the app with Claude Code, an AI coding assistant.
+					<strong>Pictures</strong>: every drawing is generated with Google's Gemini image model
+					(Gemini 2.5 Flash Image), from prompts and a style I write and choose. The photos are real
+					photos from Wikimedia Commons, credited on the <a href="/credits">Picture credits</a> page.
+				</li>
+				<li>
+					<strong>Audio</strong>: the German you hear is spoken by Google Cloud Text-to-Speech
+					(Chirp 3 HD voices), not by recorded human speakers.
+				</li>
+				<li>
+					<strong>Code</strong>: I build the app with Claude Code, an AI coding assistant.
 				</li>
 			</ul>
 			<p>
 				<strong class="key">None of it runs on you</strong>: no AI reads your answers or your progress,
 				and the speaking exercise hands off to an assistant <em>you</em>
-				choose. AI still gets things wrong, and some slips will get past me
-				— if you spot one, please tell me.
+				choose. AI still gets things wrong, and with no human proofreader yet, some
+				slips are still in the course. If you spot one, please tell me: your reports are
+				the only human check the course has had so far.
 			</p>
 		</div>
 	</section>

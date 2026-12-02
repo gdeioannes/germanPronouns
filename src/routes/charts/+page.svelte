@@ -78,8 +78,8 @@
 		<strong>This is a test edition.</strong> The charts are still being tested with learners and more
 		are on the way. If something on a chart is unclear or wrong, please
 		<a href="#feedback">tell us</a>: it will be fixed in the next edition. The charts, their texts and
-		their pictures were made with the help of AI and a lot of human work: every chart was planned, read,
-		corrected and redrawn by a person.
+		their pictures were made with AI: the text with Claude, the drawings with Google's Gemini image model. I chose
+		the topics and the layout over several proofs; the charts have not been checked by a teacher yet.
 	</p>
 
 	<h2 class="list-title">The {book.charts.length} charts</h2>

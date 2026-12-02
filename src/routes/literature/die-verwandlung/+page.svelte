@@ -115,8 +115,8 @@
 	<p class="credit">
 		Kafka's text is in the public domain. It follows the 1917 Kurt Wolff edition, in the
 		transcription by Jana Srna, Alexander Bauer and the Online Distributed Proofreading Team.
-		The stages, glossaries and notes are Language Quiz's own, prepared with the help of AI
-		tools and reviewed by the editor.
+		The stages, glossaries and notes are Language Quiz's own, written with Claude (Anthropic)
+		and checked by Claude, not yet by a teacher.
 	</p>
 </main>
 

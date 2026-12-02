@@ -83,7 +83,7 @@
 
 	<!-- Which printing this is: a reader with an older PDF can tell at a glance. -->
 	<p class="edition">
-		{t('Current edition: {edition} ({date}). The German in every book was reviewed and corrected; if your PDF is older, download it again.', {
+		{t('Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.', {
 			edition: `${BOOK_EDITION.n}`,
 			date: BOOK_EDITION.date
 		})}

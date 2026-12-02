@@ -2924,8 +2924,8 @@ export const AR: Record<string, string> = {
 		"ما الذي تغيّر",
 	"New editions":
 		"الطبعات الجديدة",
-	"Current edition: {edition} ({date}). The German in every book was reviewed and corrected; if your PDF is older, download it again.":
-		"الطبعة الحالية: {edition} ({date}). تمّت مراجعة الألمانية في كل كتاب وتصحيحها؛ إذا كان ملف PDF لديك أقدم، فنزّله من جديد.",
+	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
+		"الطبعة الحالية: {edition} ({date}). تمّت مراجعة الألمانية في كل كتاب وتصحيحها بالذكاء الاصطناعي (Claude)؛ إذا كان ملف PDF لديك أقدم، فنزّله من جديد.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
 	"What is inside":
 		"ماذا في الكتاب",
@@ -3328,8 +3328,8 @@ export const AR: Record<string, string> = {
 		"{n} صفحة",
 	"First printing.":
 		"الطبعة الأولى.",
-	"The German reviewed and corrected.":
-		"روجعت النصوص الألمانية وصُحّحت.",
+	"The German checked and corrected with AI (Claude).":
+		"روجعت النصوص الألمانية وصُحّحت بالذكاء الاصطناعي (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"طبعة موجَّهة: خطة من خمسة أيام ويوم خامس في كل فصل، مع كلمات أكثر وكتابة ومراجعة.",
 	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":

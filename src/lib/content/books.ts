@@ -46,7 +46,7 @@ export interface BookPrinting {
 // in books-archive/ by tool/gen-book2.mjs; the download is always the newest.
 const SET_PRINTINGS: BookPrinting[] = [
 	{ n: 1, date: '2026-11-06', pages: 131, note: tk('First printing.') },
-	{ n: BOOK_EDITION.n, date: BOOK_EDITION.date, pages: 131, note: tk('The German reviewed and corrected.') }
+	{ n: BOOK_EDITION.n, date: BOOK_EDITION.date, pages: 131, note: tk('The German checked and corrected with AI (Claude).') }
 ];
 
 /** The guided edition of A1.1 and A1.2: a fifth day per chapter (docs/a1_1_second_edition.md). */

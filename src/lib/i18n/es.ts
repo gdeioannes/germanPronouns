@@ -2924,8 +2924,8 @@ export const ES: Record<string, string> = {
 		"Qué ha cambiado",
 	"New editions":
 		"Nuevas ediciones",
-	"Current edition: {edition} ({date}). The German in every book was reviewed and corrected; if your PDF is older, download it again.":
-		"Edición actual: {edition} ({date}). El alemán de cada libro se ha revisado y corregido; si tu PDF es más antiguo, descárgalo de nuevo.",
+	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
+		"Edición actual: {edition} ({date}). El alemán de cada libro se ha revisado y corregido con IA (Claude); si tu PDF es más antiguo, descárgalo de nuevo.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
 	"What is inside":
 		"Qué hay dentro",
@@ -3328,8 +3328,8 @@ export const ES: Record<string, string> = {
 		"{n} páginas",
 	"First printing.":
 		"Primera impresión.",
-	"The German reviewed and corrected.":
-		"El alemán revisado y corregido.",
+	"The German checked and corrected with AI (Claude).":
+		"El alemán revisado y corregido con IA (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
 		"Edición guiada: un plan de cinco días y un quinto día en cada capítulo, con más palabras, escritura y repaso.",
 	"Layout corrected: nothing cut off on the last answers page, room above the fact boxes, clean listening transcripts.":
