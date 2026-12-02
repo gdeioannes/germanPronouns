@@ -10,7 +10,19 @@
 
 import { defaultName, unreadThreads, type ForumThread } from '$lib/domain/forum';
 import { getProfile, isAdmin, listThreads, markSeen, saveProfile } from '$lib/services/forum';
+import { firebase } from '$lib/services/firebase';
+import { storage } from '$lib/services/storage';
 import { account } from '$lib/state/account.svelte';
+
+/** Set once this browser has posted without an account (its anonymous id is then worth restoring). */
+const ANON_KEY = 'forum_anon';
+/** The name a learner without an account last posted under. */
+const ANON_NAME_KEY = 'forum_anon_name';
+
+export interface ForumIdentity {
+	uid: string;
+	anon: boolean;
+}
 
 class ForumStore {
 	/** The learner's topics, newest activity first. */
@@ -22,6 +34,11 @@ class ForumStore {
 	admin = $state(false);
 	loaded = $state(false);
 	busy = $state(false);
+
+	/** The anonymous poster's id on this browser, once known. */
+	anonUid = $state<string | null>(null);
+	/** The name a learner without an account posts under, remembered here. */
+	anonName = $state('');
 
 	private seen: Record<string, number> = {};
 	private loadedFor: string | null = null;
@@ -53,6 +70,40 @@ class ForumStore {
 		} finally {
 			this.busy = false;
 		}
+	}
+
+	/**
+	 * Who is posting. Signed in: the account. Otherwise a silent anonymous
+	 * Firebase id, created on the first post (`create`) and restored after
+	 * that, so the learner sees and can delete their own posts on this
+	 * browser. Null when there is none and `create` is false.
+	 */
+	async identity(create: boolean): Promise<ForumIdentity | null> {
+		if (account.userId) return { uid: account.userId, anon: false };
+		const known = (await storage.get(ANON_KEY)) === '1';
+		if (!known && !create) return null;
+		const { auth, authApi } = await firebase();
+		await auth.authStateReady();
+		let user = auth.currentUser;
+		if (user && !user.isAnonymous) return { uid: user.uid, anon: false };
+		if (!user) {
+			if (!create) return null;
+			user = (await authApi.signInAnonymously(auth)).user;
+		}
+		await storage.set(ANON_KEY, '1');
+		this.anonUid = user.uid;
+		this.anonName ||= (await storage.get(ANON_NAME_KEY)) ?? '';
+		return { uid: user.uid, anon: true };
+	}
+
+	/** Restores the remembered name without touching Firebase. */
+	async loadAnonName(): Promise<void> {
+		this.anonName ||= (await storage.get(ANON_NAME_KEY)) ?? '';
+	}
+
+	async rememberAnonName(name: string): Promise<void> {
+		this.anonName = name.trim();
+		await storage.set(ANON_NAME_KEY, this.anonName);
 	}
 
 	/** The learner opened a topic: its replies so far count as read. */

@@ -15,6 +15,34 @@ service cloud.firestore {
       return request.auth != null;
     }
 
+    // A real account (email link), not the silent anonymous id a forum post
+    // without an account gets. Anonymous ids count as signedIn() above, so
+    // every forum write that needs a person who can be answered asks for this.
+    function realUser() {
+      return signedIn() && request.auth.token.firebase.sign_in_provider != 'anonymous';
+    }
+
+    // The moderator's switch for posting without an account
+    // (forum_config/settings.anonOpen, set from /backoffice/forum). Missing = off.
+    function anonOpen() {
+      return get(/databases/$(database)/documents/forum_config/settings).data.get('anonOpen', false) == true;
+    }
+
+    // No web address of any kind: links are what forum spam is for. Mirrors
+    // hasLink() in src/lib/domain/forum.ts.
+    function noLinks(value) {
+      return !value.lower().matches('(?s).*(https?:|www[.]|[.](com|net|org|ru|io|xyz|info|top|biz|cn|me|ly|co)([^a-z]|$)).*');
+    }
+
+    // One post without an account per two minutes per anonymous id: the post
+    // stamps forum_rate/{uid} in the same batch, and the stamp before it must
+    // be older than that.
+    function rateOk() {
+      let path = /databases/$(database)/documents/forum_rate/$(request.auth.uid);
+      return getAfter(path).data.at == request.time
+        && (!exists(path) || request.time > get(path).data.at + duration.value(2, 'm'));
+    }
+
     // A moderator is anyone with a forum_admins/{uid} document. Create yours
     // by hand in the console (any content, e.g. { role: "owner" }).
     function isAdmin() {
@@ -43,37 +71,60 @@ service cloud.firestore {
     }
 
     // -- forum -----------------------------------------------------------------
-    // Everyone reads. Signed-in learners write their own topics and replies;
-    // a reply may bump the parent's counters by exactly one; authors and
-    // moderators change status and delete.
+    // Everyone reads what is approved (`visible`); a topic waiting for a
+    // moderator is readable only by its author and the moderators. Topics from
+    // before approval existed have no flag; /backoffice/forum sets it once.
+    // Learners with an account post at once and reply; without an account a
+    // post is short, link-free, rate-limited and hidden until approved.
     match /forum_threads/{threadId} {
-      allow read: if true;
+      allow read: if resource.data.get('visible', false) == true
+        || (signedIn() && resource.data.authorUid == request.auth.uid)
+        || isAdmin();
 
       allow create: if signedIn()
         && request.resource.data.authorUid == request.auth.uid
         && text(request.resource.data.title, 140)
-        && text(request.resource.data.body, 4000)
         && text(request.resource.data.authorName, 40)
-        && request.resource.data.category in ['report', 'question', 'idea', 'general']
+        && request.resource.data.category in ['question', 'tip', 'report', 'idea', 'general']
         && request.resource.data.status == 'open'
         && request.resource.data.replyCount == 0
         && request.resource.data.notify is bool
         && request.resource.data.createdAt is number
-        && request.resource.data.updatedAt is number;
+        && request.resource.data.updatedAt is number
+        && (
+          (realUser()
+            && text(request.resource.data.body, 4000)
+            && request.resource.data.visible == true
+            && request.resource.data.anon == false)
+          || (!realUser()
+            && anonOpen()
+            && text(request.resource.data.body, 600)
+            && request.resource.data.visible == false
+            && request.resource.data.anon == true
+            && request.resource.data.category in ['question', 'tip', 'report']
+            && noLinks(request.resource.data.title)
+            && noLinks(request.resource.data.body)
+            && noLinks(request.resource.data.authorName)
+            && rateOk())
+        );
 
       allow update: if signedIn() && (
-        // The author: their own text, the notify switch, the status.
-        (resource.data.authorUid == request.auth.uid
+        // The author with an account: their own text, the notify switch, the status.
+        (realUser()
+          && resource.data.authorUid == request.auth.uid
           && changedOnly(['title', 'body', 'notify', 'status', 'updatedAt'])
           && text(request.resource.data.title, 140)
           && text(request.resource.data.body, 4000)
           && request.resource.data.status in ['open', 'answered', 'fixed'])
-        // A moderator: the status.
+        // The author without one: only the notify switch (an edit after
+        // approval could otherwise slip a link in).
+        || (resource.data.authorUid == request.auth.uid && changedOnly(['notify']))
+        // A moderator: the status, and approval.
         || (isAdmin()
-          && changedOnly(['status', 'updatedAt'])
+          && changedOnly(['status', 'visible', 'updatedAt'])
           && request.resource.data.status in ['open', 'answered', 'fixed'])
-        // Anyone replying: the counters, by exactly one, in their own name.
-        || (changedOnly(['replyCount', 'lastReplyAt', 'lastReplyBy', 'lastReplyName', 'updatedAt'])
+        // Anyone with an account replying: the counters, by exactly one, in their own name.
+        || (realUser() && changedOnly(['replyCount', 'lastReplyAt', 'lastReplyBy', 'lastReplyName', 'updatedAt'])
           && request.resource.data.replyCount == resource.data.replyCount + 1
           && request.resource.data.lastReplyBy == request.auth.uid
           && text(request.resource.data.lastReplyName, 40))
@@ -100,7 +151,7 @@ service cloud.firestore {
 
       match /posts/{postId} {
         allow read: if true;
-        allow create: if signedIn()
+        allow create: if realUser()
           && request.resource.data.authorUid == request.auth.uid
           && text(request.resource.data.body, 4000)
           && text(request.resource.data.authorName, 40)
@@ -141,6 +192,21 @@ service cloud.firestore {
       allow read, delete: if signedIn() && request.auth.uid == uid;
       allow create, update: if signedIn() && request.auth.uid == uid
         && (!('name' in request.resource.data) || text(request.resource.data.name, 40));
+    }
+
+    // The poster's last post time without an account (see rateOk): theirs
+    // alone, and only ever the server's clock.
+    match /forum_rate/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['at'])
+        && request.resource.data.at == request.time;
+    }
+
+    // The forum's switches (anonOpen): everyone reads, moderators write.
+    match /forum_config/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
     }
 
     // Moderators: readable by the person themselves (so the UI can show the

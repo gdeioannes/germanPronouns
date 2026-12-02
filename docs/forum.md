@@ -1,8 +1,45 @@
-# Forum and "Report a problem"
+# Forum and the exercise posts
 
-A small forum on Firestore, read by anyone, written by signed-in learners, and a
-flag button on every exercise that files a problem report with the exercise and
-the question already filled in.
+A small forum on Firestore, read by anyone. Every exercise has a chat button in
+its header that opens its posts in a side panel (`ExercisePosts.svelte`):
+questions, tips and problem reports from learners, plus the course's notes (the
+exercise's written common mistakes, signed "From the course", never a made-up
+learner). A post from the panel is filed with the exercise and the question
+already filled in, and also appears on /forum. After a wrong fill-in answer the
+button says "Ask" until the next question. In all six interface languages.
+
+## One forum, your language first
+
+There is one forum for every language; each post records the interface language
+it was written in (`lang`; none = English). The exercise panel and /forum show
+the reader's language plus English first (`splitByLang`); other languages fold
+under "In other languages (n)" in the panel, and behind "All languages" on
+/forum. A search looks everywhere. The moderator gets a Google Translate link
+(`translateHref`) on posts not in English, in the queue and on the topic page.
+Nothing is machine-translated for learners: posts are full of German on purpose.
+
+## Posting without an account (2026-12-02)
+
+When the moderator's switch is on (`forum_config/settings.anonOpen`, set at
+/backoffice/forum), a learner without an account can post from an exercise. On
+the first post the browser signs in to Firebase anonymously (silent; the account
+store ignores anonymous users, so no progress sync and no "signed in"). The
+rules force such a post to be: `visible: false` until a moderator approves it,
+600 characters at most, free of web addresses (`noLinks` ⇔ `hasLink`), one per
+two minutes per anonymous id (`forum_rate/{uid}`, stamped with the server clock
+in the same batch), and only question / tip / report. Replies still need an
+account. The privacy notice (/legal#forum) describes the anonymous id.
+
+The quiz page's count is one REST aggregation call (`countForQuiz`), so a visitor
+who never opens the panel downloads none of the Firebase SDK.
+
+### Going live (owner's steps)
+
+1. `npx firebase-tools deploy --only firestore` (new rules + three indexes).
+2. Firebase console → Authentication → Sign-in method → enable **Anonymous**.
+3. /backoffice/forum → **Mark old topics as approved** (topics from before have
+   no `visible` flag and are hidden until then).
+4. /backoffice/forum → switch posting without an account **on**.
 
 ## What is where
 
@@ -11,7 +48,8 @@ the question already filled in.
 | Vocabulary: boards, report subjects, titles, unread rule | `src/lib/domain/forum.ts` (+ `forum.test.ts`) |
 | Firestore calls | `src/lib/services/forum.ts` |
 | Inbox store: my topics, my name, unread replies, am I a moderator | `src/lib/state/forum.svelte.ts` |
-| In-quiz panel | `src/lib/components/forum/ReportPanel.svelte` |
+| In-quiz panel | `src/lib/components/forum/ExercisePosts.svelte` |
+| Moderator's desk (approval queue, switch, backfill) | `src/routes/backoffice/forum/+page.svelte` |
 | Forum pages | `src/routes/forum/` (`+page`, `new/`, `[id]/`) |
 | Rules and indexes | `firestore.rules`, `firestore.indexes.json` |
 
@@ -27,6 +65,8 @@ forum_threads/{id}             a topic — report, question, idea or general
 forum_threads/{id}/posts/{id}  its replies
 forum_profiles/{uid}           posting name + seen: { threadId: replyCount }
 forum_admins/{uid}             exists ⇒ moderator
+forum_rate/{uid}               last post time without an account (server clock)
+forum_config/settings          { anonOpen } — the switch
 ```
 
 A report carries `courseId, quizId, quizTitle, level, questionNumber,
@@ -61,6 +101,12 @@ and the forum pages pass their own path, so after signing in the learner is back
 where they asked.
 
 ## Not done yet
+
+- Email when an answer lands (an anonymous poster only sees it on the same
+  browser, in the exercise's panel).
+- Posts about one question are folded behind "Show" rather than hidden until
+  the learner has answered that question.
+- The forum pages themselves (/forum, topics) are still English-only.
 
 - Email to the author or to you when a reply or report lands (needs Cloud
   Functions or a scheduled job; the data model already has what it would read).

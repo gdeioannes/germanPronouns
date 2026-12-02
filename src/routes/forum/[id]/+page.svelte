@@ -18,12 +18,15 @@
 		categoryLabel,
 		defaultName,
 		reportKindLabel,
+		postLang,
+		translateHref,
 		type ForumPost,
 		type ForumThread,
 		type ThreadStatus
 	} from '$lib/domain/forum';
 	import {
 		addPost,
+		approveThread,
 		deletePost,
 		deleteThread,
 		describeForumError,
@@ -160,6 +163,17 @@
 		}
 	}
 
+	async function approve() {
+		if (!thread) return;
+		try {
+			await approveThread(thread.id);
+			thread = { ...thread, visible: true };
+			announce('Approved: everyone can see it now.');
+		} catch (cause) {
+			replyError = describeForumError(cause);
+		}
+	}
+
 	async function toggleNotify() {
 		if (!thread) return;
 		const next = !thread.notify;
@@ -255,7 +269,7 @@ Why it should be looked at: `
 		<p class="lede" role="status">Loading…</p>
 	{:else if phase === 'missing'}
 		<h1>Not here</h1>
-		<p class="lede">That topic does not exist, or was deleted.</p>
+		<p class="lede">That topic does not exist, was deleted, or is still waiting for a moderator's check.</p>
 		<a class="btn" href="/forum">Back to the forum</a>
 	{:else if phase === 'failed'}
 		<p class="notice">{error}</p>
@@ -265,6 +279,12 @@ Why it should be looked at: `
 				<a href="/forum?category={thread.category}">{categoryLabel(thread.category)}</a>
 				<span class="chip status">{STATUS_LABELS[thread.status] ?? 'Open'}</span>
 			</p>
+			{#if !thread.visible}
+				<p class="waiting">
+					<strong>Waiting for a check.</strong> Only its author and the moderators can see this topic until it is approved.
+					{#if forum.admin}<button type="button" class="pill" onclick={approve}><Icon name="check" size="1em" /> Approve</button>{/if}
+				</p>
+			{/if}
 			<h1>{thread.title}</h1>
 			<p class="meta">
 				<strong>{thread.authorName}</strong> · {ago(thread.createdAt)}
@@ -287,7 +307,10 @@ Why it should be looked at: `
 				</aside>
 			{/if}
 
-			<div class="body">{thread.body}</div>
+			<div class="body" dir="auto">{thread.body}</div>
+			{#if forum.admin && postLang(thread) !== 'en'}
+				<p class="translate"><a href={translateHref(thread.body)} target="_blank" rel="noopener noreferrer">Translate into English ↗</a></p>
+			{/if}
 
 			{@render likeButton(null, thread.likeCount)}
 
@@ -325,7 +348,7 @@ Why it should be looked at: `
 						{/if}
 						· <a class="report" href={reportHref(p)}>Report</a>
 					</p>
-					<div class="body">{p.body}</div>
+					<div class="body" dir="auto">{p.body}</div>
 					{@render likeButton(p.id, p.likeCount)}
 				</article>
 			{/each}
@@ -613,5 +636,25 @@ Why it should be looked at: `
 		border-color: var(--line);
 		background: var(--surface-alt);
 		color: var(--ink-muted);
+	}
+
+	.waiting {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.6rem;
+		max-width: none;
+		margin: 0 0 1rem;
+		padding: 0.7rem 0.9rem;
+		border: 1px dashed var(--line-strong);
+		border-radius: var(--radius-sm);
+		background: var(--surface-alt);
+		font-size: var(--step--1);
+		color: var(--ink-muted);
+	}
+
+	.translate {
+		margin: 0.4rem 0 0;
+		font-size: var(--step--1);
 	}
 </style>

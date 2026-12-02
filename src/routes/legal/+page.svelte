@@ -221,6 +221,16 @@
 			<a href="/forum">house rules</a>. Likes are stored with your user ID so that you can take
 			them back.
 		</p>
+		<p>
+			You can also post a question, a tip or a problem from an exercise without an account. Then,
+			and only then, Firebase Authentication gives this browser a random technical ID, with no
+			email, name or password behind it, so that you can see your own posts and the likes you
+			gave. It is kept in your browser's storage until you clear it. The post stores that ID, the
+			name you typed, the text, the exercise it is about, your interface language and the time. It
+			stays hidden until a moderator has checked it, and is then public like any other post. To
+			have a post without an account deleted, write to the address above with the exercise and
+			the text.
+		</p>
 	</section>
 
 	<section id="rights">

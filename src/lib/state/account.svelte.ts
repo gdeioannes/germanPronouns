@@ -119,7 +119,11 @@ class AccountStore {
 		try {
 			const { auth, authApi } = await firebase();
 			authApi.onAuthStateChanged(auth, (user) => {
-				void this.onUser(user?.uid ?? null, user?.email ?? null);
+				// A forum post without an account signs the browser in anonymously
+				// (state/forum.svelte.ts). That is not the learner's account: no
+				// progress sync, no "signed in".
+				const real = user && !user.isAnonymous ? user : null;
+				void this.onUser(real?.uid ?? null, real?.email ?? null);
 			});
 		} catch {
 			// Offline, or a blocked SDK: the app carries on from localStorage.

@@ -7,18 +7,100 @@
 // exercise and the question already filled in. Everything else — questions
 // about German, ideas — hangs off the same structure.
 
-/** The boards. `report` is the one the in-quiz button posts to. */
-export type ForumCategory = 'report' | 'question' | 'idea' | 'general';
+import { tk } from '$lib/i18n/t';
+
+/** The boards. `report`, `question` and `tip` are what an exercise's panel posts. */
+export type ForumCategory = 'question' | 'tip' | 'report' | 'idea' | 'general';
 
 export const FORUM_CATEGORIES: { id: ForumCategory; label: string; blurb: string }[] = [
-	{ id: 'report', label: 'Problem reports', blurb: 'A wrong answer, a typo, a clip that will not play.' },
-	{ id: 'question', label: 'Questions about German', blurb: 'Why is it "dem" here? Ask, and help others.' },
-	{ id: 'idea', label: 'Ideas and requests', blurb: 'What should the course do next?' },
+	{ id: 'question', label: 'Questions', blurb: 'Why is it "dem" here? Ask, and help others.' },
+	{ id: 'tip', label: 'Tips', blurb: 'How you remember a rule, a word, an ending.' },
+	{ id: 'report', label: 'Problems', blurb: 'A wrong answer, a typo, a clip that will not play.' },
+	{ id: 'idea', label: 'Ideas', blurb: 'What should the course do next?' },
 	{ id: 'general', label: 'General', blurb: 'Everything else.' }
 ];
 
+/** What a post written from inside an exercise can be. */
+export type ExercisePostKind = 'question' | 'tip' | 'report';
+export const EXERCISE_POST_KINDS: ExercisePostKind[] = ['question', 'tip', 'report'];
+
+/**
+ * Posting without an account: shorter, link-free, and hidden until a
+ * moderator approves it. firestore.rules enforces the same numbers and the
+ * same link pattern; keep the two in step.
+ */
+export const ANON_LIMITS = { body: 600, gapMinutes: 2 } as const;
+
+/** Mirrors `noLinks()` in firestore.rules: a web address of any kind. */
+const LINK = /(https?:|www[.]|[.](com|net|org|ru|io|xyz|info|top|biz|cn|me|ly|co)([^a-z]|$))/;
+
+export function hasLink(text: string): boolean {
+	return LINK.test(text.toLowerCase());
+}
+
+/** The language a post was written in. Posts from before languages were recorded are English. */
+export function postLang(thread: Pick<ForumThread, 'lang'>): string {
+	return thread.lang || 'en';
+}
+
+/** Each interface language by its own name, for the chip on a post in another language. */
+export const LANG_NAMES: Record<string, string> = {
+	en: 'English',
+	tr: 'Türkçe',
+	ar: 'العربية',
+	uk: 'Українська',
+	fr: 'Français',
+	es: 'Español'
+};
+
+/**
+ * One shared forum, read in your own language first: `near` holds the posts
+ * in the reader's language and in English (which most learners read, and the
+ * forum's common ground); `far` the rest, shown folded below. Order is kept.
+ */
+export function splitByLang<T extends Pick<ForumThread, 'lang'>>(threads: T[], reader: string): { near: T[]; far: T[] } {
+	const near: T[] = [];
+	const far: T[] = [];
+	for (const t of threads) {
+		const l = postLang(t);
+		(l === reader || l === 'en' ? near : far).push(t);
+	}
+	return { near, far };
+}
+
+/** A Google Translate page for a post, into `to` (the moderator's queue links it). */
+export function translateHref(text: string, to = 'en'): string {
+	const params = new URLSearchParams({ sl: 'auto', tl: to, text: text.slice(0, 2000), op: 'translate' });
+	return `https://translate.google.com/?${params}`;
+}
+
+/** A title for a question or tip: its first line, trimmed to fit. */
+export function postTitle(text: string): string {
+	const first = text.trim().split(/\n/)[0] ?? '';
+	const clipped = clip(first, LIMITS.title);
+	return clipped.length < first.trim().length ? `${clipped.slice(0, LIMITS.title - 1).trimEnd()}…` : clipped;
+}
+
 export function categoryLabel(id: string | null | undefined): string {
 	return FORUM_CATEGORIES.find((c) => c.id === id)?.label ?? 'General';
+}
+
+/**
+ * The course's own notes on an exercise, shown in its panel beside what
+ * learners post: each common mistake the exercise's notes list, as the
+ * question a learner would ask. Signed by the course, never by a made-up
+ * learner.
+ */
+export interface CourseNote {
+	wrong: string;
+	right: string;
+	why: string;
+}
+
+export function courseNotes(help: { mistakes?: { wrong?: string; right?: string; why?: string }[] } | undefined): CourseNote[] {
+	return (help?.mistakes ?? [])
+		.filter((m) => m.wrong && m.right)
+		.map((m) => ({ wrong: m.wrong!, right: m.right!, why: m.why ?? '' }));
 }
 
 export function isCategory(value: unknown): value is ForumCategory {
@@ -42,16 +124,16 @@ export type ReportKind =
 	| 'other';
 
 export const REPORT_KINDS: { id: ReportKind; label: string }[] = [
-	{ id: 'wrong_answer', label: 'My answer was right but marked wrong' },
-	{ id: 'bad_key', label: 'The expected answer is wrong' },
-	{ id: 'typo', label: 'Typo or grammar mistake in the text' },
-	{ id: 'unclear', label: 'The question is unclear or ambiguous' },
-	{ id: 'notes', label: 'The study notes or explanation are wrong or confusing' },
-	{ id: 'audio', label: 'Audio problem (missing, wrong, mispronounced)' },
-	{ id: 'picture', label: 'Picture problem' },
-	{ id: 'translation', label: 'Translation or word help is wrong' },
-	{ id: 'broken', label: "Something doesn't work (technical)" },
-	{ id: 'other', label: 'Something else' }
+	{ id: 'wrong_answer', label: tk('My answer was right but marked wrong') },
+	{ id: 'bad_key', label: tk('The expected answer is wrong') },
+	{ id: 'typo', label: tk('Typo or grammar mistake in the text') },
+	{ id: 'unclear', label: tk('The question is unclear or ambiguous') },
+	{ id: 'notes', label: tk('The study notes or explanation are wrong or confusing') },
+	{ id: 'audio', label: tk('Audio problem (missing, wrong, mispronounced)') },
+	{ id: 'picture', label: tk('Picture problem') },
+	{ id: 'translation', label: tk('Translation or word help is wrong') },
+	{ id: 'broken', label: tk("Something doesn't work (technical)") },
+	{ id: 'other', label: tk('Something else') }
 ];
 
 export function reportKindLabel(id: string | null | undefined): string {
@@ -114,6 +196,12 @@ export interface ForumThread {
 	/** The author wants to hear about replies. Off = "don't notify me". */
 	notify: boolean;
 	likeCount: number;
+	/** Shown to everyone. False = waiting for a moderator (a post made without an account). */
+	visible: boolean;
+	/** Written without an account. */
+	anon: boolean;
+	/** The interface language it was written in ('en', 'tr', 'ar', …). */
+	lang?: string;
 	// -- the report's target, when it is one --
 	courseId?: string;
 	quizId?: string;

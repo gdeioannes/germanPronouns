@@ -2,7 +2,7 @@
 	// One topic in a list: the forum index, the "reports on this exercise"
 	// list in the quiz, the learner's own topics.
 	import Icon from '$lib/icons/Icon.svelte';
-	import { ago, categoryLabel, STATUS_LABELS, type ForumThread } from '$lib/domain/forum';
+	import { ago, categoryLabel, LANG_NAMES, postLang, STATUS_LABELS, type ForumThread } from '$lib/domain/forum';
 	import { forum } from '$lib/state/forum.svelte';
 
 	let {
@@ -17,13 +17,14 @@
 </script>
 
 <li class="row" data-status={thread.status}>
-	<a class="title" href="/forum/{thread.id}">
+	<a class="title" href="/forum/{thread.id}" dir="auto">
 		{thread.title}
 		{#if unread}<span class="new">New reply</span>{/if}
 	</a>
 	<p class="meta">
 		{#if showCategory}<span class="chip cat">{categoryLabel(thread.category)}</span>{/if}
 		<span class="chip status">{STATUS_LABELS[thread.status] ?? 'Open'}</span>
+		{#if postLang(thread) !== 'en'}<span class="chip" lang={postLang(thread)}>{LANG_NAMES[postLang(thread)] ?? postLang(thread)}</span>{/if}
 		<span>{thread.authorName}</span>
 		<span aria-hidden="true">·</span>
 		<span>{ago(thread.updatedAt)}</span>
@@ -33,7 +34,7 @@
 	</p>
 	{#if showTarget && thread.quizTitle}
 		<p class="target">
-			<Icon name="flag" size="0.95em" />
+			<Icon name={thread.category === 'report' ? 'flag' : 'chat'} size="0.95em" />
 			<span>
 				{thread.quizTitle}{#if thread.level}{` (${thread.level})`}{/if}{#if thread.questionNumber}, question {thread.questionNumber}{/if}
 			</span>

@@ -191,6 +191,7 @@
 			</div>
 			<div class="actions">
 				<a class="btn ghost link" href="/backoffice/analytics/analysis">Analytics</a>
+				<a class="btn ghost link" href="/backoffice/forum">Forum desk</a>
 				<button type="button" class="btn ghost" onclick={load} disabled={loading}>
 					{loading ? 'Loading…' : 'Refresh'}
 				</button>

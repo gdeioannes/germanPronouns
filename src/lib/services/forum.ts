@@ -31,6 +31,8 @@ const THREADS = 'forum_threads';
 const POSTS = 'posts';
 const PROFILES = 'forum_profiles';
 const ADMINS = 'forum_admins';
+const RATE = 'forum_rate';
+const CONFIG = 'forum_config';
 
 /** How many topics a list page shows. */
 export const PAGE = 30;
@@ -56,6 +58,10 @@ function toThread(snap: Snap): ForumThread {
 		status: (str('status') as ThreadStatus) ?? 'open',
 		notify: d.notify !== false,
 		likeCount: num('likeCount') ?? 0,
+		// Topics from before approval existed carry no flag: they were public.
+		visible: d.visible !== false,
+		anon: d.anon === true,
+		lang: str('lang'),
 		courseId: str('courseId'),
 		quizId: str('quizId'),
 		quizTitle: str('quizTitle'),
@@ -87,6 +93,12 @@ export interface ListFilter {
 	quizId?: string;
 	authorUid?: string;
 	limit?: number;
+	/**
+	 * true (the default): only approved topics, which is all the rules let a
+	 * visitor list. false: the moderator's queue. 'any': no filter — one
+	 * author's own topics, or the moderator's look at everything.
+	 */
+	visible?: boolean | 'any';
 }
 
 /** The newest-activity-first list, optionally one board, one quiz or one author. */
@@ -96,6 +108,8 @@ export async function listThreads(filter: ListFilter = {}): Promise<ForumThread[
 	if (filter.category) parts.push(s.where('category', '==', filter.category));
 	if (filter.quizId) parts.push(s.where('quizId', '==', filter.quizId));
 	if (filter.authorUid) parts.push(s.where('authorUid', '==', filter.authorUid));
+	const visible = filter.visible ?? (filter.authorUid ? 'any' : true);
+	if (visible !== 'any') parts.push(s.where('visible', '==', visible));
 	parts.push(s.orderBy('updatedAt', 'desc'), s.limit(filter.limit ?? PAGE));
 	const result = await s.getDocs(s.query(s.collection(db, THREADS), ...parts));
 	return result.docs.map(toThread);
@@ -103,8 +117,60 @@ export async function listThreads(filter: ListFilter = {}): Promise<ForumThread[
 
 export async function getThread(id: string): Promise<ForumThread | null> {
 	const { db, storeApi: s } = await firebase();
-	const snap = await s.getDoc(s.doc(db, THREADS, id));
-	return snap.exists() ? toThread(snap) : null;
+	try {
+		const snap = await s.getDoc(s.doc(db, THREADS, id));
+		return snap.exists() ? toThread(snap) : null;
+	} catch (cause) {
+		// A topic waiting for approval is refused to everyone but its author and
+		// the moderators: to a visitor it simply isn't there yet.
+		if ((cause as { code?: string } | null)?.code === 'permission-denied') return null;
+		throw cause;
+	}
+}
+
+/**
+ * How many approved topics an exercise has, without the Firebase SDK: one
+ * small REST call, so a quiz page can show the count on its chat button and
+ * a visitor who never opens the panel downloads none of Firebase. Counting
+ * costs one read per thousand topics. Null when it can't tell.
+ */
+export async function countForQuiz(quizId: string): Promise<number | null> {
+	const env = import.meta.env as Record<string, string | undefined>;
+	const project = env.PUBLIC_FIREBASE_PROJECT_ID;
+	const key = env.PUBLIC_FIREBASE_API_KEY;
+	if (!project || !key) return null;
+	const eq = (field: string, value: Record<string, unknown>) => ({
+		fieldFilter: { field: { fieldPath: field }, op: 'EQUAL', value }
+	});
+	try {
+		const res = await fetch(
+			`https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents:runAggregationQuery?key=${key}`,
+			{
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({
+					structuredAggregationQuery: {
+						structuredQuery: {
+							from: [{ collectionId: THREADS }],
+							where: {
+								compositeFilter: {
+									op: 'AND',
+									filters: [eq('quizId', { stringValue: quizId }), eq('visible', { booleanValue: true })]
+								}
+							}
+						},
+						aggregations: [{ alias: 'n', count: {} }]
+					}
+				})
+			}
+		);
+		if (!res.ok) return null;
+		const rows = (await res.json()) as { result?: { aggregateFields?: { n?: { integerValue?: string } } } }[];
+		const n = Number(rows[0]?.result?.aggregateFields?.n?.integerValue);
+		return Number.isFinite(n) ? n : null;
+	} catch {
+		return null;
+	}
 }
 
 export async function listPosts(threadId: string): Promise<ForumPost[]> {
@@ -122,9 +188,13 @@ export interface NewThread {
 	title: string;
 	body: string;
 	notify: boolean;
-	/** Set for a report filed from an exercise. */
+	/** Set for a post filed from an exercise. */
 	target?: ReportTarget;
 	reportKind?: ReportKind;
+	/** Posted without an account: hidden until approved, and rate-limited. */
+	anon?: boolean;
+	/** The interface language it was written in. */
+	lang?: string;
 }
 
 /** Files a topic. Returns its id, for the link to it. */
@@ -132,6 +202,7 @@ export async function createThread(uid: string, name: string, input: NewThread):
 	const { db, storeApi: s } = await firebase();
 	const now = Date.now();
 	const t = input.target;
+	const anon = input.anon === true;
 	const data = compact({
 		category: input.category,
 		title: clip(input.title, LIMITS.title),
@@ -153,10 +224,56 @@ export async function createThread(uid: string, name: string, input: NewThread):
 		level: t?.level,
 		questionNumber: t?.question?.number,
 		questionText: t?.question?.text ? clip(t.question.text, 200) : undefined,
-		reportKind: input.reportKind
+		reportKind: input.reportKind,
+		visible: !anon,
+		anon,
+		lang: input.lang
 	});
-	const ref = await s.addDoc(s.collection(db, THREADS), data);
+	const ref = s.doc(s.collection(db, THREADS));
+	const batch = s.writeBatch(db);
+	batch.set(ref, data);
+	// Without an account, each post stamps the poster's clock in the same
+	// batch; the rules refuse a second post within ANON_LIMITS.gapMinutes.
+	if (anon) batch.set(s.doc(db, RATE, uid), { at: s.serverTimestamp() });
+	await batch.commit();
 	return ref.id;
+}
+
+// -- moderation ---------------------------------------------------------------
+
+/** A moderator lets a waiting topic be seen. */
+export async function approveThread(threadId: string): Promise<void> {
+	const { db, storeApi: s } = await firebase();
+	await s.updateDoc(s.doc(db, THREADS, threadId), { visible: true });
+}
+
+/**
+ * Topics written before approval existed have no `visible` flag, so the
+ * public lists (which ask for visible == true) skip them. A moderator's
+ * one-time pass sets it. Returns how many it touched.
+ */
+export async function backfillVisible(): Promise<number> {
+	const { db, storeApi: s } = await firebase();
+	const all = await s.getDocs(s.query(s.collection(db, THREADS), s.limit(500)));
+	const missing = all.docs.filter((d) => typeof d.data().visible !== 'boolean');
+	for (const d of missing) await s.updateDoc(d.ref, { visible: true });
+	return missing.length;
+}
+
+/** The switch for posting without an account. Missing = off. */
+export async function anonPostingOpen(): Promise<boolean> {
+	try {
+		const { db, storeApi: s } = await firebase();
+		const snap = await s.getDoc(s.doc(db, CONFIG, 'settings'));
+		return snap.exists() && snap.data().anonOpen === true;
+	} catch {
+		return false;
+	}
+}
+
+export async function setAnonPosting(open: boolean): Promise<void> {
+	const { db, storeApi: s } = await firebase();
+	await s.setDoc(s.doc(db, CONFIG, 'settings'), { anonOpen: open }, { merge: true });
 }
 
 /**
@@ -288,7 +405,7 @@ export function describeForumError(cause: unknown): string {
 	console.error('[forum]', code || 'no code', cause);
 	switch (code) {
 		case 'permission-denied':
-			return 'That was not allowed. Are you still signed in?';
+			return 'That was not allowed. Posts without an account need two minutes between them and may not contain links.';
 		case 'unavailable':
 			return 'No connection. Try again when you are back online.';
 		case 'failed-precondition':

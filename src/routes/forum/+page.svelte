@@ -15,7 +15,8 @@
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
 	import ThreadRow from '$lib/components/forum/ThreadRow.svelte';
 	import { openSignIn } from '$lib/state/signin.svelte';
-	import { FORUM_CATEGORIES, isCategory, matchesSearch, type ForumCategory, type ForumThread } from '$lib/domain/forum';
+	import { FORUM_CATEGORIES, LANG_NAMES, isCategory, matchesSearch, splitByLang, type ForumCategory, type ForumThread } from '$lib/domain/forum';
+	import { lang } from '$lib/i18n/lang.svelte';
 	import { describeForumError, listThreads } from '$lib/services/forum';
 	import { cloudConfigured } from '$lib/services/firebase';
 	import { account } from '$lib/state/account.svelte';
@@ -34,7 +35,15 @@
 	let search = $state('');
 	let deep = $state(false);
 	const SEARCH_LIMIT = 300;
-	const shown = $derived(search.trim() ? threads.filter((t) => matchesSearch(t, search)) : threads);
+	const matched = $derived(search.trim() ? threads.filter((t) => matchesSearch(t, search)) : threads);
+
+	// One forum for every language, read in yours first: by default the list
+	// holds topics in the reader's language and in English (the common ground);
+	// "All languages" shows the rest too. A search always looks everywhere.
+	const reader = $derived(lang.local ?? 'en');
+	let allLangs = $state(false);
+	const shown = $derived(allLangs || search.trim() ? matched : splitByLang(matched, reader).near);
+	const otherLangs = $derived(matched.length - shown.length);
 
 	// Answered and fixed topics leave the main list and wait, folded, at the
 	// bottom: the list stays about what still needs a reply, and what got
@@ -128,9 +137,9 @@
 		<div>
 			<h1>Forum</h1>
 			<p class="lede">
-				Found a wrong answer or a typo? Stuck on a rule? Say so here. Everyone
-				can read; posting takes a one-email sign-in, so a reply has someone to
-				go to.
+				What learners ask, share and report, exercise by exercise. Every
+				exercise has a chat button at the top: a question, a tip or a problem
+				posted there lands here too, with a link back to the exercise.
 			</p>
 		</div>
 		{#if available && account.signedIn}
@@ -180,6 +189,12 @@
 				</button>
 			{/each}
 		</nav>
+		<div class="langs" role="group" aria-label="Languages">
+			<button type="button" class="board" aria-pressed={!allLangs} onclick={() => (allLangs = false)}>
+				{reader === 'en' ? 'English' : `${LANG_NAMES[reader] ?? reader} + English`}
+			</button>
+			<button type="button" class="board" aria-pressed={allLangs} onclick={() => (allLangs = true)}>All languages</button>
+		</div>
 		<label class="search">
 			<Icon name="search" size="1em" />
 			<input type="search" bind:value={search} placeholder="Search topics" aria-label="Search topics" />
@@ -209,6 +224,12 @@
 			{/if}
 			{@render fold('answered', 'Answered', 'chat', answered, answeredOpen, toggleAnswered)}
 			{@render fold('fixed', 'Fixed', 'check', fixed, fixedOpen, toggleFixed)}
+			{#if !allLangs && otherLangs > 0 && !search.trim()}
+				<p class="muted more-langs">
+					{otherLangs} more topic{otherLangs === 1 ? '' : 's'} in other languages.
+					<button type="button" class="link" onclick={() => (allLangs = true)}>Show all languages</button>
+				</p>
+			{/if}
 		{/if}
 	{/if}
 </main>
@@ -338,6 +359,17 @@
 	.search:focus-within {
 		border-color: var(--accent);
 		box-shadow: 0 0 0 3px var(--accent-soft);
+	}
+
+	.langs {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+
+	.more-langs {
+		margin-top: 1rem;
+		font-size: var(--step--1);
 	}
 
 	.board {

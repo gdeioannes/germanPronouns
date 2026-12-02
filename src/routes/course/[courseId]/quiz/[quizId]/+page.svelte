@@ -23,7 +23,7 @@
 		type Crumb
 	} from '$lib/seo';
 	import Sheet from '$lib/components/Sheet.svelte';
-	import ReportPanel from '$lib/components/forum/ReportPanel.svelte';
+	import ExercisePosts from '$lib/components/forum/ExercisePosts.svelte';
 	import SideTip from '$lib/components/SideTip.svelte';
 	import PinButton from '$lib/components/PinButton.svelte';
 	import { dismissTip, noteFinishedRun, sideTip } from '$lib/state/sideTip.svelte';
@@ -48,7 +48,8 @@
 	import { fade, fly } from 'svelte/transition';
 	import { cubicOut } from 'svelte/easing';
 	import { isInlineCloze, type VocabularyQuiz as VocabularyQuizData } from '$lib/content/types';
-	import type { QuestionRef, ReportTarget } from '$lib/domain/forum';
+	import { courseNotes, type ExercisePostKind, type QuestionRef, type ReportTarget } from '$lib/domain/forum';
+	import { countForQuiz } from '$lib/services/forum';
 	import { cloudConfigured } from '$lib/services/firebase';
 	import { SettingsKeys } from '$lib/domain/keys';
 	import { celebrate, celebrateMedal } from '$lib/motion/fx.svelte';
@@ -146,13 +147,34 @@
 	let notesOpen = $state(false);
 	let moreOpen = $state(false);
 
-	// "Report a problem": the exercise tells the page which question is up,
-	// and the panel files it on the forum with that already written in. The
-	// button only shows when the build has a Firebase project to post to.
-	// Reports go to the forum, which is English-only: not offered in Turkish mode.
-	const canReport = $derived(cloudConfigured() && !lang.limited);
-	let reportOpen = $state(false);
+	// The exercise's posts: questions, tips and problem reports, in a panel
+	// (ExercisePosts). The exercise tells the page which question is up, and a
+	// post is filed with that already written in. Shown when the build has a
+	// Firebase project to post to, in every interface language.
+	const canPost = cloudConfigured();
+	let postsOpen = $state(false);
+	/** What the panel's form opens on: 'report' from "Report a problem", else the list. */
+	let postsStart = $state<ExercisePostKind | null>(null);
 	let question = $state<QuestionRef | null>(null);
+	/** The course's notes on this exercise (its written common mistakes). */
+	const notes = $derived(courseNotes(quiz.help));
+	/** Approved learner posts here, from one light REST count; null until known. */
+	let learnerPosts = $state<number | null>(null);
+	const postCount = $derived((learnerPosts ?? 0) + notes.length);
+	/** The last answer was wrong: the chat button offers "Ask" until the next question. */
+	let missed = $state(false);
+	$effect(() => {
+		const id = quiz.id;
+		learnerPosts = null;
+		if (!canPost || !browser) return;
+		void countForQuiz(id).then((n) => {
+			if (quiz.id === id) learnerPosts = n;
+		});
+	});
+	function openPosts(start: ExercisePostKind | null = null) {
+		postsStart = start;
+		postsOpen = true;
+	}
 	const reportTarget = $derived<ReportTarget>({
 		courseId: course.id,
 		courseName: course.name,
@@ -272,6 +294,10 @@
 	}
 
 	function onQuestion(q: QuestionRef | null) {
+		// The exercise calls this from inside its own effect: reading `question`
+		// tracked would make that effect depend on what it writes, and loop.
+		const before = untrack(() => question);
+		if (q?.number !== before?.number || q?.text !== before?.text) missed = false;
 		question = q;
 		if (!q) return;
 		const v = visitNow();
@@ -335,7 +361,8 @@
 		);
 		notesOpen = false;
 		moreOpen = false;
-		reportOpen = false;
+		postsOpen = false;
+		missed = false;
 		question = null;
 		// Reports the exercise just left, and opens this one's record.
 		untrack(visitNow);
@@ -783,19 +810,24 @@
 				}}
 				question={question?.text ?? null}
 			/>
-			{#if canReport}
+			{#if canPost}
+				<!-- Questions, tips and problems about this exercise. The count is
+				     there only when there is something to read; after a wrong
+				     answer the button says "Ask" until the next question. -->
 				<button
 					type="button"
-					class="tool"
+					class="tool posts-tool"
+					class:asking={missed}
 					aria-haspopup="dialog"
-					aria-expanded={reportOpen}
-					aria-controls="report-{quiz.id}"
-					aria-label={t('Report a problem')}
-					title={t('Report a problem with this exercise')}
-					onclick={() => (reportOpen = true)}
+					aria-expanded={postsOpen}
+					aria-controls="posts-{quiz.id}"
+					aria-label={postCount ? t('Questions and tips about this exercise ({n})', { n: postCount }) : t('Questions and tips about this exercise')}
+					title={t('Questions and tips about this exercise')}
+					onclick={() => openPosts()}
 				>
-					<Icon name="flag" size="1.1em" />
-					<span class="tool-label">{t('Report')}</span>
+					<Icon name="chat" size="1.1em" />
+					{#if missed}<span class="ask" aria-hidden="true">{t('Ask')}</span>
+					{:else if postCount}<span class="count tnum" aria-hidden="true">{postCount}</span>{/if}
 				</button>
 			{/if}
 			<!-- On a phone the header is full: sharing is in the More panel there. -->
@@ -846,7 +878,7 @@
 			<FillBlankQuiz
 				{quiz}
 				locale={course.learnLocale}
-				onAnswer={() => {}}
+				onAnswer={(correct) => (missed = !correct)}
 				onRunFinished={runFinished}
 				onTryAgain={tryAgain}
 				onClimbOffer={(o) => (ladderOffer = o)}
@@ -1202,8 +1234,8 @@
 			<a href={levelPath}><Icon name="book" size="1.05em" /> {levelTitle ?? quiz.level}</a>
 		{/if}
 		<a href="/settings" rel="nofollow"><Icon name="settings" size="1.05em" /> {t('Settings')}</a>
-		{#if canReport}
-			<button type="button" onclick={() => { moreOpen = false; reportOpen = true; }}>
+		{#if canPost}
+			<button type="button" onclick={() => { moreOpen = false; openPosts('report'); }}>
 				<Icon name="flag" size="1.05em" /> {t('Report a problem')}
 			</button>
 		{/if}
@@ -1237,11 +1269,17 @@
 	<SiteFooter share={false} />
 </Sheet>
 
-{#if canReport}
-	<!-- Filed from here rather than on the forum page, so the exercise and the
+{#if canPost}
+	<!-- Posted from here rather than on the forum page, so the exercise and the
 	     question on screen are already written in. -->
-	<Sheet bind:open={reportOpen} title={t('Report a problem')} id="report-{quiz.id}">
-		<ReportPanel target={reportTarget} open={reportOpen} />
+	<Sheet bind:open={postsOpen} title={t('About this exercise')} id="posts-{quiz.id}">
+		<ExercisePosts
+			target={reportTarget}
+			open={postsOpen}
+			{notes}
+			startWith={postsStart}
+			onCount={(n) => (learnerPosts = Math.max(0, n - notes.length))}
+		/>
 	</Sheet>
 {/if}
 
@@ -1467,6 +1505,42 @@
 
 	/* The Learn ⇄ Practise switch keeps its words (it is the page's main
 	   choice); only on a phone does it drop to its two icons, below. */
+	/* The chat button: an icon with a count, or "Ask" after a miss. */
+	.tool.posts-tool {
+		width: auto;
+		min-width: 2.5rem;
+		gap: 0.25rem;
+		padding: 0 0.55rem;
+	}
+
+	.posts-tool .count {
+		font-size: 0.8rem;
+		font-weight: 800;
+	}
+
+	.posts-tool.asking {
+		border-color: var(--accent);
+		background: var(--accent-soft);
+		color: var(--accent-ink);
+	}
+
+	.posts-tool .ask {
+		font-size: 0.8rem;
+		font-weight: 800;
+	}
+
+	@media (prefers-reduced-motion: no-preference) {
+		.posts-tool.asking {
+			animation: ask-in var(--medium) var(--ease-spring);
+		}
+	}
+
+	@keyframes ask-in {
+		from {
+			transform: scale(0.85);
+		}
+	}
+
 	.tool-label {
 		/* Not display:none — the words stay for a screen reader. */
 		position: absolute;
