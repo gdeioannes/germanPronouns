@@ -15,9 +15,9 @@
 	import { BOOK_EDITION } from '$lib/version';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { levelTranslated } from '$lib/i18n/available';
-	import { withLang } from '$lib/i18n/paths';
+	import { PREFIX_LANGS, withLang } from '$lib/i18n/paths';
 	import { trackBookDownload } from '$lib/services/analytics';
-	import { bookShelfLd, breadcrumbLd } from '$lib/seo';
+	import { absoluteUrl, bookShelfLd, breadcrumbLd } from '$lib/seo';
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
 	import { listBookQuotes, type BookQuote } from '$lib/services/feedback';
@@ -38,6 +38,8 @@
 	title={t('Free German Books A1–C2: 12 PDF Textbooks | Language Quiz')}
 	description={t('Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.')}
 	path="/books"
+	image={absoluteUrl((PREFIX_LANGS as readonly string[]).includes(lang.current) ? `/og/books-${lang.current}.png` : '/og/books.png')}
+	imageAlt={t('The twelve book covers, A1.1 to C2.2')}
 	jsonLd={[
 		// Each book with its free PDF in this page's language (A1–A2 editions explained in it).
 		bookShelfLd(

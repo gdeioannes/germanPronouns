@@ -13,6 +13,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
+	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { BOOKS, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookReadHref, bookSlug, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
@@ -193,6 +194,10 @@
 		</ol>
 		<p>{t('The download is always the newest edition.')}</p>
 	</details>
+
+	<!-- The same ask as the shelf's (where most shares start), for the visitors a
+	     search or an AI answer sends straight to this book: this book, by name. -->
+	<ShareNudge where="book_page" text={t('I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.', { book: `Deutsch ${level}` })} />
 
 	<section aria-labelledby="inside-title">
 		<h2 id="inside-title">{t('What is in the book')}</h2>

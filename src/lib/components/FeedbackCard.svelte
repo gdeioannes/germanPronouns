@@ -27,6 +27,7 @@
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import { shareLink, trackShare, whatsappLink } from '$lib/services/share';
 	import { withLang } from '$lib/i18n/paths';
+	import { BOOKS, bookPageHref, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
 
 	const STARS = [1, 2, 3, 4, 5];
@@ -202,16 +203,23 @@
 
 <!-- Under a started download: the sign-up itself, not a link to it, in the
      loud band the books carry. An email is the only way a reader who leaves
-     now hears of a new edition. -->
+     now hears of a new edition. It comes LAST: placed first (27 Nov 2026) it
+     cut "Open chapter 1" from 23% to 8% of downloaders, while still bringing
+     about four sign-ups a day from here. -->
 {#snippet news()}
 	<NewsletterSignup where="download" />
 {/snippet}
 
 <!-- The book is on its way: the one moment a reader has something worth
-     passing on. The books page, in their language, to whoever they choose. -->
+     passing on. The book they just took, by name, on its own page (cover,
+     chapters, download) in their language where it has that edition; a
+     classic, or anything else, sends the whole shelf. -->
 {#snippet sendOn()}
-	{@const booksPath = withLang(lang.local, '/books')}
-	{@const words = t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
+	{@const course = BOOKS.find((b) => b.level === feedback.dl?.book)}
+	{@const booksPath = course ? withLang(hasLocalPdf(course, lang.current) ? lang.local : null, bookPageHref(course)) : withLang(lang.local, '/books')}
+	{@const words = course
+		? t('I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.', { book: bookName(course.level) })
+		: t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
 	<div class="send-on">
 		<p class="send-on-q">{t('Know someone who is learning German?')}</p>
 		<div class="row">
@@ -259,9 +267,9 @@
 					<span>{t('{book} is downloading.', { book: bookName(feedback.dl.book) })}</span>
 					<a href={feedback.dl.href} download={feedback.dl.filename ?? ''}>{t('Not starting?')}</a>
 				</p>
-				{@render news()}
 				{@render bridge()}
 				{@render sendOn()}
+				{@render news()}
 				<button type="button" class="later" onclick={() => (feedback.dlOpen = false)}>{t('Not now')}</button>
 			{:else if feedback.dlPromo}
 				{@const p = feedback.dlPromo}
@@ -272,7 +280,6 @@
 					<span>{t('{book} is downloading.', { book: bookName(feedback.dl.book) })}</span>
 					<a href={feedback.dl.href} download={feedback.dl.filename ?? ''}>{t('Not starting?')}</a>
 				</p>
-				{@render news()}
 				<a class="promo" href={p.href} onclick={() => feedback.promoClicked()}>
 					<span class="pic" class:dark={typeof p.visual !== 'object' || p.visual.book} aria-hidden="true">
 						{#if typeof p.visual === 'object'}
@@ -311,6 +318,7 @@
 					</span>
 				</a>
 				{@render sendOn()}
+				{@render news()}
 				<button type="button" class="later" onclick={() => (feedback.dlOpen = false)}>{t('Not now')}</button>
 			{:else if !feedback.dlAnswered}
 				<p class="dl-q">{t('Who is this book for?')}</p>
@@ -342,13 +350,13 @@
 						</div>
 					</form>
 				{:else if feedback.dlCompanion}
-					{@render news()}
 					{@render bridge()}
 					{@render sendOn()}
+					{@render news()}
 					<button type="button" class="later" onclick={() => (feedback.dlOpen = false)}>{t('Not now')}</button>
 				{:else}
-					{@render news()}
 					{@render sendOn()}
+					{@render news()}
 					<button type="button" class="pill" onclick={() => (feedback.dlOpen = false)}>{t('Back to the page')}</button>
 				{/if}
 				<p class="note">
@@ -942,26 +950,38 @@
 	}
 
 	/* Its own tinted card, so it reads as a second thing to do, not a footnote. */
+	/* One quiet row between two rules, not a card of its own: the newsletter band
+	   under it is the panel's one loud ask (about four sign-ups a day from here,
+	   against about one share). GDI: the tinted share card "competed" with it. */
 	.send-on {
 		display: flex;
-		flex-direction: column;
-		gap: 0.7rem;
-		padding: 1rem 1.1rem 1.1rem;
-		border-radius: calc(var(--radius) + 4px);
-		background: var(--accent-soft);
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem 0.9rem;
+		padding: 0.65rem 0;
+		border-block: 1px solid var(--line);
 	}
 
 	.send-on-q {
+		flex: 1 1 11rem;
 		margin: 0;
-		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
-		font-size: 1.2rem;
+		font-size: 0.95rem;
 		font-weight: 600;
-		line-height: 1.25;
+		line-height: 1.3;
 		color: var(--heading);
 	}
 
-	.send-on .row > :global(*) {
-		flex: 1 1 8rem;
+	.send-on .row {
+		flex: 0 0 auto;
+		gap: 0.45rem;
+	}
+
+	.send-on .row > :global(a),
+	.send-on .row > :global(button) {
+		min-height: 2.3rem;
+		padding-block: 0;
+		padding-inline: 0.85rem;
+		font-size: 0.9rem;
 	}
 
 	/* The green of WhatsApp, with dark text: white on it is too faint to read. */

@@ -17,6 +17,7 @@ export type ShareWhere =
 	| 'nav' // the top bar's button, or the Menu's "Share this page"
 	| 'footer' // the band above the footer links
 	| 'books' // the ask at the top of the books page
+	| 'book_page' // the ask on one book's own page (/books/a1-1)
 	| 'home' // the ask on the home page's book shelf
 	| 'reader' // the book reader's toolbar
 	| 'quiz' // an exercise's header or its More panel

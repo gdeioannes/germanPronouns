@@ -129,6 +129,72 @@ for (const file of readdirSync(`${root}static/img`)) {
 	});
 }
 
+// The books page's card (static/og/books[-<lang>].png): the page people share
+// most, so its preview is the shelf itself, all twelve covers, with the offer
+// in the sharer's language. A1–A2 show that language's edition where it has one.
+const SHELF_TEXT = {
+	en: { kicker: 'PDF · A1 to C2 · with audio', title: ['12 free', 'German books'], sub: ['One for every level.', 'No sign-up, nothing to pay.'] },
+	fr: { kicker: 'PDF · A1 à C2 · avec audio', title: ["12 livres d'allemand", 'gratuits'], sub: ['Un pour chaque niveau.', 'Sans inscription, sans rien payer.'] },
+	es: { kicker: 'PDF · A1 a C2 · con audio', title: ['12 libros de', 'alemán gratis'], sub: ['Uno para cada nivel.', 'Sin registro y sin pagar nada.'] },
+	tr: { kicker: "PDF · A1'den C2'ye · sesli", title: ['12 ücretsiz', 'Almanca kitap'], sub: ['Her seviye için bir kitap.', 'Kayıt yok, ücret yok.'] },
+	uk: { kicker: 'PDF · від A1 до C2 · з аудіо', title: ['12 безкоштовних', 'книжок з німецької'], sub: ['Одна на кожен рівень.', 'Без реєстрації, без оплати.'] },
+	ar: { kicker: 'PDF · من A1 إلى C2 · مع الصوت', title: ['12 كتابًا مجانيًا', 'لتعلم الألمانية'], sub: ['كتاب لكل مستوى', 'بلا تسجيل وبلا أي مقابل'] }
+};
+const SHELF = ['a1-1', 'a1-2', 'a2-1', 'a2-2', 'b1-1', 'b1-2', 'b2-1', 'b2-2', 'c1-1', 'c1-2', 'c2-1', 'c2-2'];
+const coverCache = new Map();
+async function shelfCover(stem, lang, h) {
+	const own = `${root}static/img/book-${stem}-front-${lang}.webp`;
+	const file = lang !== 'en' && readdirSync(`${root}static/img`).includes(`book-${stem}-front-${lang}.webp`) ? own : `${root}static/img/book-${stem}-front.webp`;
+	if (!coverCache.has(file)) {
+		const png = await sharp(file).resize({ height: h }).png().toBuffer();
+		const { width } = await sharp(png).metadata();
+		coverCache.set(file, { b64: png.toString('base64'), w: width });
+	}
+	return coverCache.get(file);
+}
+for (const [lang, tx] of Object.entries(SHELF_TEXT)) {
+	const H = 262;
+	const rtl = lang === 'ar';
+	// Two rows of six, overlapping like books laid out on a table, the second row
+	// set half a step in. Each cover after the first sits on the one before it.
+	const LEFT = 600, RIGHT = 1165, ROWS = [42, 318];
+	let covers = '';
+	for (let r = 0; r < 2; r++) {
+		// One soft shadow under the whole row, not one per cover (they showed as stripes).
+		covers += `<rect x="${LEFT + (r ? 48 : 0) + 6}" y="${ROWS[r] + 8}" width="${RIGHT - LEFT - 48}" height="${H}" fill="${INK}" opacity="0.18"/>`;
+		for (let i = 0; i < 6; i++) {
+			const c = await shelfCover(SHELF[r * 6 + i], lang, H);
+			const step = (RIGHT - LEFT - c.w - 48) / 5;
+			const x = Math.round(LEFT + (r ? 48 : 0) + i * step);
+			const y = ROWS[r];
+			covers += `<image x="${x}" y="${y}" width="${c.w}" height="${H}" xlink:href="data:image/png;base64,${c.b64}"/>`;
+		}
+	}
+	const tSize = Math.min(60, Math.floor(470 / (Math.max(...tx.title.map((l) => l.length)) * 0.56)));
+	const X = rtl ? 550 : 90;
+	const anchor = rtl ? ` text-anchor="end" direction="rtl"` : '';
+	const sans = `font-family="Segoe UI, Inter, Arial, sans-serif"`;
+	const serif = rtl ? sans : `font-family="Georgia, 'Source Serif 4', serif"`;
+	images.push({
+		name: lang === 'en' ? 'books' : `books-${lang}`,
+		svg: `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="${PAPER}"/>
+  <rect x="0" y="0" width="18" height="630" fill="${TERRACOTTA}"/>
+  <circle cx="860" cy="300" r="300" fill="${TERRACOTTA}" opacity="0.08"/>
+  ${covers}
+  <text x="${X}" y="130" ${sans} font-size="24" font-weight="700" letter-spacing="${rtl ? 0 : 2}" fill="${TERRACOTTA}"${anchor}>${esc(rtl ? tx.kicker : tx.kicker.toUpperCase())}</text>
+  ${tx.title.map((l, i) => `<text x="${X}" y="${205 + i * (tSize + 8)}" ${serif} font-size="${tSize}" font-weight="700" fill="${NAVY}"${anchor}>${esc(l)}</text>`).join('\n  ')}
+  ${tx.sub.map((l, i) => `<text x="${X}" y="${205 + 2 * (tSize + 8) + 30 + i * 40}" ${sans} font-size="28" fill="${INK}"${anchor}>${esc(l)}</text>`).join('\n  ')}
+  <text x="${X}" y="560" ${sans} font-size="28" font-weight="700" fill="${NAVY}"${anchor}>Language Quiz</text>
+  <text x="${X}" y="598" ${sans} font-size="26" fill="${MUTED}"${anchor}>languagequiz.org/books</text>
+</svg>`
+	});
+}
+
+// `npm run og -- books`: only the cards whose name starts with that.
+const only = process.argv[2];
+if (only) images.splice(0, images.length, ...images.filter((i) => i.name.startsWith(only)));
+
 mkdirSync(`${root}static/og`, { recursive: true });
 for (const { name, svg } of images) {
 	const png = new Resvg(svg, {
@@ -137,6 +203,8 @@ for (const { name, svg } of images) {
 	})
 		.render()
 		.asPng();
-	writeFileSync(`${root}static/og/${name}.png`, png);
-	console.log(`static/og/${name}.png (${(png.length / 1024).toFixed(0)} KB)`);
+	// The shelf cards are photos: a palette PNG keeps them under WhatsApp's ~300 KB preview limit.
+	const out = name.startsWith('books') ? await sharp(png).png({ palette: true, quality: 85, effort: 10 }).toBuffer() : png;
+	writeFileSync(`${root}static/og/${name}.png`, out);
+	console.log(`static/og/${name}.png (${(out.length / 1024).toFixed(0)} KB)`);
 }

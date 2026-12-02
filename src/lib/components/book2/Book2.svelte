@@ -9,6 +9,8 @@
 	import LearnBlock from '$lib/components/companion/LearnBlock.svelte';
 	import RibbonBadge from '$lib/components/RibbonBadge.svelte';
 	import { SITE_URL } from '$lib/seo';
+	import { lang } from '$lib/i18n/lang.svelte';
+	import { withLang } from '$lib/i18n/paths';
 	import { creditLine } from '$lib/domain/credits';
 	import { OPERATOR } from '$lib/operator';
 	import { APP_VERSION } from '$lib/version';
@@ -146,6 +148,8 @@
 	/** The cities the chapters visit, in a fixed order, for the front's route line. */
 	const CITIES = ['Berlin', 'München', 'Hamburg', 'Köln', 'Frankfurt', 'Leipzig', 'Dresden', 'Freiburg', 'Münster', 'Nürnberg', 'Heidelberg', 'Ulm', 'Rügen', 'Stuttgart', 'Göttingen', 'Sylt', 'Rothenburg', 'Passau', 'Karlsruhe', 'Wiesbaden', 'Papenburg', 'Wittenberg', 'Essen', 'Wien', 'Zürich'];
 	const coverCities = $derived(CITIES.filter((city) => book.chapters.some((c) => c.world.includes(city))));
+	/** The cover's "free to share" link: the shelf in this edition's language, tagged as arriving from a PDF. */
+	const passOnUrl = $derived(`${SITE_URL}${withLang(lang.current === 'en' ? null : lang.current, '/books')}?ref=share-pdf-${book.level.toLowerCase().replace('.', '-')}`);
 
 	// Fit pass. A page is a fixed A4 sheet with overflow hidden, so a chapter
 	// whose words, fact box or exercises run long was simply cut off at the
@@ -478,6 +482,16 @@
 				<small>@language.quiz</small>
 			</a>
 		</span>
+		<!-- On the book's first page only: the PDF travels by WhatsApp more than by
+		     our share button, so the first thing a forwarded copy shows says it may
+		     be passed on, and where its eleven siblings are. The link says it came
+		     from a PDF (source share-pdf-<level>). -->
+		{#if spot === 'cover'}
+			<a class="news-pass" href={passOnUrl}>
+				<b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6v1" /></svg>{de ? 'Gratis zum Weitergeben' : t('Free to share')}</b>
+				<span>{de ? 'Weitergeleitet bekommen? Alle zwölf Bücher, mit Audio:' : t('Got this from a friend? All twelve books, with audio:')} <u>languagequiz.org/books</u></span>
+			</a>
+		{/if}
 		<!-- The figure twice: inside the disc, cut by its rim, and above the disc's
 		     middle uncut, so it rises out of the circle. -->
 		<span class="news-art {id}">
@@ -2084,13 +2098,19 @@
 
 	/* The same band along the foot of the book's first page: the title panel
 	   grows upward over the photo to make room (the pinned words end above it). */
-	.page.cover .fc-plate { height: 121mm; padding-top: 10mm; }
+	.page.cover .fc-plate { height: 133mm; padding-top: 10mm; }
 	.page.cover .fc-blurb { margin-top: 4mm; }
 	.page.cover .fc-route { margin-top: 4mm; }
 	/* In the cover's own colour, the level badge's. The figure 5% smaller than in a chapter and standing on the band's foot,
 	   so the sheet's edge cuts neither the disc nor the sticker. */
 	.news-card.on-cover { --disc: 40mm; --fig: 55mm; --news: var(--accent-ink); position: absolute; left: 0; right: 0; bottom: 0; margin: 0; padding: 4.5mm 18mm; }
-	.news-card.on-cover .news-art { align-self: end; margin: -14mm 0 0; }
+	.news-card.on-cover .news-art { grid-row: 1 / span 2; align-self: end; margin: -14mm 0 0; }
+	/* "Free to share": the band's last line, under the newsletter and its codes, set off by a rule. */
+	.news-pass { grid-column: 1 / 3; grid-row: 2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5mm 2.5mm; margin-top: -3mm; padding-top: 2mm; border-top: 0.3mm solid rgb(255 255 255 / 0.4); color: #fff; font-size: 8pt; line-height: 1.35; text-decoration: none; }
+	.news-pass b { display: inline-flex; align-items: center; gap: 1.2mm; color: #f5c443; font-weight: 800; white-space: nowrap; }
+	.news-pass svg { width: 3.4mm; height: 3.4mm; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+	.news-pass u { font-weight: 800; text-decoration: none; white-space: nowrap; }
+	:global([dir='rtl']) .news-pass svg { transform: scaleX(-1); }
 
 	/* The newsletter's own page, the last before the back cover: the whole
 	   sheet in the band's terracotta, the four figures, one big code. */

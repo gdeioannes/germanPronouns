@@ -236,13 +236,17 @@
 		font-weight: 600;
 	}
 
-	/* Off-screen rather than display:none, as Brevo's own form does. */
+	/* Hidden but in the form (not display:none), as Brevo's own form does. Clipped
+	   where it stands, not pushed to left: -9999px: on an Arabic (right-to-left)
+	   page that side scrolls, and every page with the form was ~10,000 px wide. */
 	.trap {
 		position: absolute;
-		left: -9999px;
 		width: 1px;
 		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
 		opacity: 0;
+		pointer-events: none;
 	}
 
 	.sr-only {
