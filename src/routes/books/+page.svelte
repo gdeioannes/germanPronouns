@@ -11,7 +11,7 @@
 	import ChartsBanner from '$lib/components/ChartsBanner.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
-	import { BOOKS, BOOK_PAGES, bookCover, bookMb, bookPageHref, bookPdf, bookReadHref, hasLocalPdf, pdfOffered } from '$lib/content/books';
+	import { BOOKS, BOOK_PAGES, bookCover, bookMb, bookPageHref, bookPdf, bookPdfCanonical, bookReadHref, hasLocalPdf, pdfOffered } from '$lib/content/books';
 	import { BOOK_EDITION } from '$lib/version';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { levelTranslated } from '$lib/i18n/available';
@@ -49,7 +49,7 @@
 				anchor: b.file,
 				// Its own page, in this page's language where the book has that edition.
 				page: withLang(hasLocalPdf(b, lang.current) ? lang.current : null, bookPageHref(b)),
-				pdf: bookPdf(b, lang.current),
+				pdf: bookPdfCanonical(b, lang.current),
 				cover: bookCover(b, lang.current),
 				languages: hasLocalPdf(b, lang.current) ? ['de', lang.current] : levelTranslated(b.level) ? ['de', 'en'] : ['de']
 			})),

@@ -15,7 +15,7 @@
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
-	import { BOOKS, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookReadHref, bookSlug, hasLocalPdf } from '$lib/content/books';
+	import { BOOKS, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookPdfCanonical, bookReadHref, bookSlug, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
 	import { levelTranslated } from '$lib/i18n/available';
@@ -113,7 +113,7 @@
 			author: ORGANIZATION,
 			publisher: ORGANIZATION,
 			isAccessibleForFree: true,
-			encoding: { '@type': 'MediaObject', contentUrl: absoluteUrl(pdf), encodingFormat: 'application/pdf' },
+			encoding: { '@type': 'MediaObject', contentUrl: absoluteUrl(bookPdfCanonical(book, lang.current)), encodingFormat: 'application/pdf' },
 			offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', availability: 'https://schema.org/InStock' },
 			hasPart: chapters.map((c) => ({
 				'@type': 'Chapter',

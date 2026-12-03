@@ -1,5 +1,5 @@
 import { catalog, loadCourse } from '$lib/content';
-import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
+import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdfCanonical } from '$lib/content/books';
 import { GERMAN_FAQ, plain } from '$lib/content/germanFaq';
 import { LITERATURE } from '$lib/content/literature';
 import { LOCAL_LEVELS } from '$lib/i18n/available';
@@ -18,7 +18,9 @@ export const prerender = true;
  * Built from the same lists the pages use, so it cannot fall behind them.
  */
 export const GET: RequestHandler = async () => {
-	const abs = (path: string) => `${SITE_URL}${path}`;
+	// A PDF already carries its own host (media.languagequiz.org since the move to R2): prefixing the site
+	// gave "https://languagequiz.orghttps://media…" in every PDF link AI assistants read here.
+	const abs = (path: string) => (/^https?:\/\//.test(path) ? path : `${SITE_URL}${path}`);
 	const course = await loadCourse(catalog.defaultCourseId);
 	const courseHref = `/course/${course.id}`;
 	const langNames: Record<string, string> = { tr: 'Turkish', ar: 'Arabic', uk: 'Ukrainian', fr: 'French', es: 'Spanish' };
@@ -43,7 +45,7 @@ export const GET: RequestHandler = async () => {
 		const book = loadBook2(course.id, b.level);
 		const places = book ? book.chapters.slice(0, 3).map((c) => c.world).join('; ') : '';
 		lines.push(
-			`- [Deutsch ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free German textbook for CEFR level ${b.level}, ${bookPages(b)} pages, 12 chapters${places ? ` (${places} …)` : ''}. PDF: ${abs(bookPdf(b))}`
+			`- [Deutsch ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free German textbook for CEFR level ${b.level}, ${bookPages(b)} pages, 12 chapters${places ? ` (${places} …)` : ''}. PDF: ${abs(bookPdfCanonical(b))}`
 		);
 	}
 
@@ -53,7 +55,7 @@ export const GET: RequestHandler = async () => {
 		if (!editions.length) continue;
 		lines.push(
 			`- ${langNames[l]}: ${abs(withLang(l, '/books'))}. ` +
-				editions.map((b) => `[${b.level}](${abs(withLang(l, bookPageHref(b)))}) (PDF: ${abs(bookPdf(b, l))})`).join(', ')
+				editions.map((b) => `[${b.level}](${abs(withLang(l, bookPageHref(b)))}) (PDF: ${abs(bookPdfCanonical(b, l))})`).join(', ')
 		);
 	}
 

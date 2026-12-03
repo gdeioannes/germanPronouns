@@ -118,8 +118,20 @@ export const BOOK_PAGES = 131;
 /** The edition in `l`, when it is printed; else null (English). */
 const edition = (book: BookEntry, l: UiLang): LocalLang | null =>
 	l !== 'en' && book.local?.[l] !== undefined ? l : null;
-/** The PDF in `l` (English when that edition is not printed). */
-export const bookPdf = (book: BookEntry, l: UiLang = 'en') => {
+/**
+ * The PDF in `l` (English when that edition is not printed). The edition rides
+ * along as ?v=N: the file keeps its address, but the CDN in front of the bucket
+ * caches by full URL for a day, so without it a reprint stayed hidden behind
+ * the old copy (B2, 2026-12-03). Added after mediaUrl(), whose routing to the
+ * bucket matches paths that end in .pdf.
+ */
+export const bookPdf = (book: BookEntry, l: UiLang = 'en') => `${bookPdfCanonical(book, l)}?v=${bookEdition(book, l).n}`;
+/**
+ * The same PDF at its plain, permanent address, for what other sites and AI
+ * assistants read and link to (llms.txt, structured data): ChatGPT answers
+ * send many readers there, so that address never changes shape.
+ */
+export const bookPdfCanonical = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);
 	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };
