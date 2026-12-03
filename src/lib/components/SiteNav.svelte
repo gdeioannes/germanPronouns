@@ -131,7 +131,7 @@
 	// "You are here": the link, or the dropdown holding the page, is marked.
 	const GROUP_PATHS: Record<Menu, string[]> = {
 		library: ['/words', '/books', '/literature', '/charts', '/german-faq', '/stories', '/play'],
-		about: ['/about', '/changelog', '/forum', '/contact']
+		about: ['/about', '/changelog', '/contact']
 	};
 	const under = (path: string) => bare === path || bare.startsWith(`${path}/`);
 	const here = $derived<Record<Menu, boolean>>({
@@ -210,15 +210,20 @@
 	</a>
 {/snippet}
 
-<!-- The forum lives under About; its dot (a reply to your topic) also shows
-     on the About button, so a learner still sees they were answered. -->
-{#snippet forumLink()}
-	{#if !lang.limited}
-	<a class="forum-link" href="/forum" aria-label={forum.unread.length ? 'Forum — new replies to your topics' : undefined}>
-		<Icon name="forum" size="1em" /> Forum
+<!-- The forum: its own item in the bar since every exercise feeds it, with
+     the dot for a reply to one of your topics on it. In every language: each
+     reader sees posts in their own language first. -->
+{#snippet forumLink(icon = true)}
+	<a
+		class="forum-link level-link"
+		href="/forum"
+		aria-current={under('/forum') ? 'page' : undefined}
+		aria-label={forum.unread.length ? `${t('Forum')} — ${t('new updates')}` : undefined}
+	>
+		{#if icon}<Icon name="forum" size="1em" />{/if}
+		{t('Forum')}
 		{#if forum.unread.length}<span class="dot inline" aria-hidden="true"></span>{/if}
 	</a>
-	{/if}
 {/snippet}
 
 <!-- In the About dropdown the first link names the site, so it does not just
@@ -235,7 +240,6 @@
 		{#if whatsNew.unseen}<span class="dot inline" aria-hidden="true"></span>{/if}
 	</a>
 	{/if}
-	{@render forumLink()}
 	<a href="/contact">{t('Contact')}</a>
 {/snippet}
 
@@ -346,6 +350,7 @@
 	<div class="menu-links">
 		<div class="root-row">
 			{@render levelCheckLink()}
+			{@render forumLink()}
 			<!-- The slim bar shows the pins and the account itself. -->
 			{#if !compact || !pins.items.length}
 				<a href="/pinned">
@@ -390,7 +395,7 @@
 	<button
 		type="button"
 		class="menu"
-		aria-label={!lang.limited && (whatsNew.unseen || forum.unread.length) ? `${t('Menu')} — ${t('new updates')}` : t('Menu')}
+		aria-label={(whatsNew.unseen && !lang.limited) || forum.unread.length ? `${t('Menu')} — ${t('new updates')}` : t('Menu')}
 		bind:this={menuButton}
 		aria-expanded={open}
 		aria-controls="site-menu"
@@ -398,7 +403,7 @@
 	>
 		<Icon name={open ? 'close' : 'menu'} size="1.1em" />
 		<span>{t('Menu')}</span>
-		{#if !lang.limited && (whatsNew.unseen || forum.unread.length) && !open}<span class="dot" aria-hidden="true"></span>{/if}
+		{#if ((whatsNew.unseen && !lang.limited) || forum.unread.length) && !open}<span class="dot" aria-hidden="true"></span>{/if}
 	</button>
 {/snippet}
 
@@ -419,6 +424,10 @@
 						<Icon name="words" size="1.15em" />
 					</a>
 				{/if}
+				<a class="icon-link forum-icon" href="/forum" aria-label={t('Forum')} title={t('Forum')}>
+					<Icon name="forum" size="1.15em" />
+					{#if forum.unread.length}<span class="dot" aria-hidden="true"></span>{/if}
+				</a>
 				<!-- "?": how this screen works (content/pageHelp), on pages that have an entry. -->
 				<PageHelp topic={page.route.id} />
 				{#if feedback.available && !lang.limited}
@@ -466,7 +475,8 @@
 			<nav class="wide" aria-label={t('Main')}>
 				{@render levelCheckLink(false)}
 				{@render drop('library', t('Library'), libraryLinks)}
-				{@render drop('about', t('About'), aboutDrop, false, (whatsNew.unseen || forum.unread.length > 0) && !lang.limited)}
+				{@render forumLink(false)}
+				{@render drop('about', t('About'), aboutDrop, false, whatsNew.unseen && !lang.limited)}
 				{#if canShare}<span class="share-slot"><ShareButton where="nav" look="tag" label={t('Share')} /></span>{/if}
 			</nav>
 			<div class="bar-end">

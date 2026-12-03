@@ -8,6 +8,21 @@ learner). A post from the panel is filed with the exercise and the question
 already filled in, and also appears on /forum. After a wrong fill-in answer the
 button says "Ask" until the next question. In all six interface languages.
 
+## Videos ("Watch")
+
+181 of the 227 grammar exercises have one hand-checked YouTube explainer in
+`assets/content/videos/de_cert_a1.json`, shown first in the exercise panel,
+signed "From the course". Links only, never an embedded player (no cookies).
+English channels for A1–A2, German ones preferred from B1 (German first).
+
+How they were found: `tool/youtube-catalog.mjs` lists every upload of eleven
+German-teaching channels (cheap on quota); `tool/youtube-match.mjs` matches them
+to the topics in `tool/videos/topics.mjs`; the picks in `tool/videos/picks.mjs`
+were chosen by hand (the ranking alone picked off-level videos too often) and
+`tool/youtube-apply.mjs` writes them. A1.1 came from `tool/youtube-pick.mjs`
+(real searches). Needs `YOUTUBE_API_KEY` in .env. No exam-brand titles or
+channels (`videos.test.ts`).
+
 ## One forum, your language first
 
 There is one forum for every language; each post records the interface language

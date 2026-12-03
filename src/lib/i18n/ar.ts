@@ -3492,4 +3492,7 @@ export const AR: Record<string, string> = {
 	"I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.":
 		"تذكرتك: {book}، كتاب مجاني لتعلم الألمانية مع تسجيلات صوتية. بلا تسجيل وبلا مقابل.",
 	"In other languages ({n})": "بلغات أخرى ({n})",
+	"Forum": "المنتدى",
+	"A video that explains this": "فيديو يشرح هذا",
+	"{n} min on YouTube": "{n} دقيقة على YouTube",
 };

@@ -26,6 +26,7 @@
 		reportTitle,
 		validName,
 		type CourseNote,
+		type ExerciseVideo,
 		type ExercisePostKind,
 		type ForumPost,
 		type ForumThread,
@@ -58,6 +59,8 @@
 		open,
 		/** The exercise's written common mistakes, shown as the course's notes. */
 		notes = [],
+		/** Explainer videos the owner picked for this exercise: links out, never embedded. */
+		videos = [],
 		/** What the form starts on when the panel opens on it ("Report a problem"). */
 		startWith = null,
 		/** Tells the page how many posts there are, for the count on its button. */
@@ -66,6 +69,7 @@
 		target: ReportTarget;
 		open: boolean;
 		notes?: CourseNote[];
+		videos?: ExerciseVideo[];
 		startWith?: ExercisePostKind | null;
 		onCount?: (n: number) => void;
 	} = $props();
@@ -125,7 +129,7 @@
 			if (id !== quizId) return;
 			threads = got;
 			phase = 'ready';
-			onCount?.(got.length + notes.length);
+			onCount?.(got.length + notes.length + videos.length);
 			// Only a browser that posted before has an id to look for.
 			const me = await forum.identity(false).catch(() => null);
 			if (me && id === quizId) {
@@ -138,7 +142,7 @@
 	}
 
 	const counts = $derived({
-		all: threads.length + notes.length,
+		all: threads.length + notes.length + videos.length,
 		question: threads.filter((t) => t.category === 'question').length + notes.length,
 		tip: threads.filter((t) => t.category === 'tip').length,
 		report: threads.filter((t) => t.category === 'report').length
@@ -251,7 +255,7 @@
 			else {
 				threads = [thread, ...threads];
 				forum.filed(thread);
-				onCount?.(threads.length + notes.length);
+				onCount?.(threads.length + notes.length + videos.length);
 			}
 			sent = thread;
 			view = 'sent';
@@ -403,6 +407,23 @@
 			<p class="muted" role="status">{t('Loading…')}</p>
 		{:else if phase === 'failed'}
 			<p class="muted">{t("Couldn't load the posts right now.")}</p>
+		{/if}
+
+		{#if filter === 'all' && videos.length}
+			<ul class="list">
+				{#each videos as v (v.id)}
+					<li class="post video">
+						<p class="top"><span class="tag course">{t('From the course')}</span><span>{t('A video that explains this')}</span></p>
+						<a class="watch" href="https://www.youtube.com/watch?v={v.id}" target="_blank" rel="noopener noreferrer">
+							<span class="play" aria-hidden="true">▶</span>
+							<span class="watch-text">
+								<span class="watch-title" lang={v.lang ?? 'en'}>{v.title}</span>
+								<span class="watch-meta">{v.channel} · {t('{n} min on YouTube', { n: v.minutes })} ↗</span>
+							</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
 		{/if}
 
 		<ul class="list">
@@ -643,6 +664,51 @@
 	.tag.course {
 		background: var(--accent-soft);
 		color: var(--accent-ink);
+	}
+
+	.watch {
+		display: flex;
+		align-items: center;
+		gap: 0.75rem;
+		padding: 0.6rem 0.75rem;
+		border: 1px solid var(--line);
+		border-radius: 8px;
+		background: var(--surface);
+		color: var(--ink);
+		text-decoration: none;
+		transition: border-color var(--fast) var(--ease-out);
+	}
+
+	.watch:hover {
+		border-color: var(--accent);
+	}
+
+	.play {
+		display: inline-grid;
+		place-items: center;
+		flex: none;
+		width: 2.2rem;
+		height: 2.2rem;
+		border-radius: 50%;
+		background: var(--accent-soft);
+		color: var(--accent-ink);
+		font-size: 0.85rem;
+	}
+
+	.watch-text {
+		display: grid;
+		gap: 0.1rem;
+		min-width: 0;
+	}
+
+	.watch-title {
+		font-weight: 700;
+		color: var(--heading);
+	}
+
+	.watch-meta {
+		font-size: var(--step--1);
+		color: var(--ink-muted);
 	}
 
 	.far {

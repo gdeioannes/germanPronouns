@@ -3211,4 +3211,7 @@ export const TR: Record<string, string> = {
 	"I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.":
 		"Aklıma sen geldin: {book}, sesli ve ücretsiz bir Almanca ders kitabı. Kayıt yok, ücret yok.",
 	"In other languages ({n})": "Diğer dillerde ({n})",
+	"Forum": "Forum",
+	"A video that explains this": "Bunu anlatan bir video",
+	"{n} min on YouTube": "YouTube'da {n} dk",
 };

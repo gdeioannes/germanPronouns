@@ -3490,4 +3490,7 @@ export const FR: Record<string, string> = {
 	"I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.":
 		"J'ai pensé à toi : {book}, un manuel d'allemand gratuit avec audio. Sans inscription, sans rien payer.",
 	"In other languages ({n})": "Dans d'autres langues ({n})",
+	"Forum": "Forum",
+	"A video that explains this": "Une vidéo qui explique cela",
+	"{n} min on YouTube": "{n} min sur YouTube",
 };

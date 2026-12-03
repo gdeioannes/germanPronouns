@@ -70,3 +70,7 @@ newsletter-preview.html
 social/out
 # Earlier printings of the book PDFs, kept by tool/gen-book2.mjs (private).
 books-archive/
+
+# YouTube tool caches (rebuilt by tool/youtube-catalog.mjs / youtube-match.mjs)
+tool/videos/catalog.json
+tool/videos/match*.json

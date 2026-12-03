@@ -48,8 +48,9 @@
 	import { fade, fly } from 'svelte/transition';
 	import { cubicOut } from 'svelte/easing';
 	import { isInlineCloze, type VocabularyQuiz as VocabularyQuizData } from '$lib/content/types';
-	import { courseNotes, type ExercisePostKind, type QuestionRef, type ReportTarget } from '$lib/domain/forum';
+	import { courseNotes, type ExercisePostKind, type ExerciseVideo, type QuestionRef, type ReportTarget } from '$lib/domain/forum';
 	import { countForQuiz } from '$lib/services/forum';
+	import VIDEOS from '$content/videos/de_cert_a1.json';
 	import { cloudConfigured } from '$lib/services/firebase';
 	import { SettingsKeys } from '$lib/domain/keys';
 	import { celebrate, celebrateMedal } from '$lib/motion/fx.svelte';
@@ -160,7 +161,9 @@
 	const notes = $derived(courseNotes(quiz.help));
 	/** Approved learner posts here, from one light REST count; null until known. */
 	let learnerPosts = $state<number | null>(null);
-	const postCount = $derived((learnerPosts ?? 0) + notes.length);
+	/** Explainer videos picked for this exercise (assets/content/videos). */
+	const videos = $derived(((VIDEOS as Record<string, unknown>)[quiz.id] as ExerciseVideo[] | undefined) ?? []);
+	const postCount = $derived((learnerPosts ?? 0) + notes.length + videos.length);
 	/** The last answer was wrong: the chat button offers "Ask" until the next question. */
 	let missed = $state(false);
 	$effect(() => {
@@ -1277,8 +1280,9 @@
 			target={reportTarget}
 			open={postsOpen}
 			{notes}
+			{videos}
 			startWith={postsStart}
-			onCount={(n) => (learnerPosts = Math.max(0, n - notes.length))}
+			onCount={(n) => (learnerPosts = Math.max(0, n - notes.length - videos.length))}
 		/>
 	</Sheet>
 {/if}

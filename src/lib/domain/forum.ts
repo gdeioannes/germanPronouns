@@ -97,6 +97,15 @@ export interface CourseNote {
 	why: string;
 }
 
+/** An explainer video the owner picked for an exercise (assets/content/videos): a link out, never embedded. */
+export interface ExerciseVideo {
+	id: string;
+	title: string;
+	channel: string;
+	minutes: number;
+	lang?: string;
+}
+
 export function courseNotes(help: { mistakes?: { wrong?: string; right?: string; why?: string }[] } | undefined): CourseNote[] {
 	return (help?.mistakes ?? [])
 		.filter((m) => m.wrong && m.right)

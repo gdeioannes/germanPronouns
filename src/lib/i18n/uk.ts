@@ -3494,4 +3494,7 @@ export const UK: Record<string, string> = {
 	"I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.":
 		"Це для тебе: {book}, безкоштовний підручник з німецької з аудіо. Без реєстрації, нічого платити не треба.",
 	"In other languages ({n})": "Іншими мовами ({n})",
+	"Forum": "Форум",
+	"A video that explains this": "Відео, яке це пояснює",
+	"{n} min on YouTube": "{n} хв на YouTube",
 };
