@@ -3,6 +3,8 @@
 // day it shipped. The /changelog page renders this list, so adding a release
 // here is all it takes to publish one.
 
+import { tk } from '$lib/i18n/t';
+
 export type ChangelogEntry = {
   /** ISO date, used for <time datetime> and sorting. */
   date: string;
@@ -14,9 +16,40 @@ export type ChangelogEntry = {
   highlight?: boolean;
   /** A page with more about this release, linked under its list. */
   link?: { href: string; label: string };
+  /**
+   * The one-line notice at the top of every page after this release
+   * (ReleaseBanner.svelte): a short title and one specific sentence that
+   * names what changed, so a reader knows whether it concerns their book.
+   * Both go through t(): add them to tr/ar/uk/fr/es. Without it the banner
+   * falls back to its generic line.
+   */
+  banner?: { title: string; text: string };
 };
 
+/** The newest release that brought its own banner line, if any. */
+export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e) => e.banner);
+
 export const changelog: ChangelogEntry[] = [
+  {
+    date: "2026-12-03",
+    title: "B2.1 and B2.2, guided: five days per chapter and 480 new words",
+    highlight: true,
+    banner: {
+      title: tk('B2.1 and B2.2 reprinted'),
+      text: tk('Both B2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded B2.1 or B2.2, download them again. The other books did not change.'),
+    },
+    items: [
+      "This continues the guided editions of the A and B1 books: B2.1 and B2.2 are rebuilt the same way. Every chapter is five days of about 20 minutes, and the fifth day is new: about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). From B2 the books explain in German, so everything new is in German too; the words keep their English meaning.",
+      "480 new words, each one checked by script against every word page from A1.1 to B2.2, so none repeats a word you have met. Together the eight A–B2 books now teach about 3,300 different words on their word pages. Nouns that keep the same form in the plural (der Fehler, die Fehler) now say so instead of 'no plural', and der Hammer has its real plural, die Hämmer.",
+      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. A Claude Sonnet agent proofread every new line the way a German teacher would; six Sonnet agents read screenshots of every page the way a learner would; eight more worked through all 89 B2 exercises in the app; two more checked every new flashcard; and the main model that built the edition (Claude Fable or Claude Opus) read every finding before it was applied. Together that fixed about 420 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, a wrong rule (nicht at the end of the sentence; welche for Wasser and Geld), a wrong fact (the Bürgerrat handed over its report in February 2024, not January), right answers the app did not accept (sich bewerben auf, Anstelle, Mit guter Planung), a reading text that said 'Hätte der Sommer anders gewettert', and intros that promised seven questions where there are sixteen.",
+      "Then the corrections themselves were checked: every chapter, exercise and flashcard that had changed was read again from start to end by fresh agents, 1.7 million characters, with no list of what the first round had found. That read found 44 more things, and 31 were real. Most were half-done corrections: the German had been fixed, but the English explanation beside it still said the old thing (a farmer still called Rainer, a baker still leaving at four, a rule still with the verb before auch). One was a slip no line-by-line check can see: a hut built in 1892, by its own sign on the document page, that the dialogue three pages later said could not have existed in 1938. All of it is corrected in this edition.",
+      "Pictures and photos: 35 words showed another word's drawing (a school building for das Klassenzimmer, a sausage for das Fleisch, a house for die Hütte). They are redrawn or swapped for the corrected ones. Three photo pages still carried the word pins of a photo that had been replaced in November: a laptop and an office chair pinned on a plywood café bench. They are pinned on what the photos show.",
+      "Listening: every B2 chapter now has its own Hören code. Before, only five chapters of B2.1 had one; the others pointed at a speaking exercise or a picture hunt, and one debate served three chapters. The box under each code describes that chapter's recording.",
+      "In the app: the B2 flashcard decks now hold every word of their book (B2.1 has 979 cards, B2.2 908), each card reviewed. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too (translated by Claude Sonnet agents and reviewed by a second agent per language, not by native speakers), and 1,069 new words and sentences are recorded in the studio voice.",
+      "In all the books: a long speaker name in a conversation (Bürgermeisterin, Journalistin) no longer breaks across two lines; the other books get that at their next reprint. The download addresses stay the same; earlier printings are kept.",
+    ],
+    link: { href: "/books", label: "The books" },
+  },
   {
     date: "2026-12-02",
     title: "Every conversation now has a voice for each speaker",

@@ -2643,6 +2643,10 @@ export const TR: Record<string, string> = {
 		"Neler değişti",
 	"New editions":
 		"Yeni baskılar",
+	"B2.1 and B2.2 reprinted":
+		"B2.1 ve B2.2 yeniden basıldı",
+	"Both B2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded B2.1 or B2.2, download them again. The other books did not change.":
+		"Her iki B2 kitabı artık rehberli baskı: her bölümde beşinci bir gün, 480 yeni kelime, düzeltilmiş alıştırmalar. B2.1 veya B2.2 indirdiysen yeniden indir. Diğer kitaplar değişmedi.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Güncel baskı: {edition} ({date}). Her kitaptaki Almanca yapay zekâyla (Claude) gözden geçirildi ve düzeltildi; PDF dosyan daha eskiyse yeniden indir.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.

@@ -13,7 +13,11 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { t } from '$lib/i18n/t';
 	import { APP_VERSION } from '$lib/version';
+	import { bannerRelease } from '$lib/content/changelog';
 	import { track } from '$lib/services/analytics';
+	// The newest release that says in one line what it changed; without one
+	// the generic line stands in.
+	const release = bannerRelease();
 
 	const KEY = 'releaseBannerSeen';
 	let shown = $state(false);
@@ -43,10 +47,11 @@
 {#if shown && !hiddenHere}
 	<aside class="release" aria-label={t('News about this release')}>
 		<p>
-			<strong>{t('Content review')}</strong>
+			<strong>{t(release?.banner?.title ?? 'Content review')}</strong>
 			<span>
 				{t(
-					'The German in the app and in the books has been checked and corrected. If you downloaded a book, download the new edition.'
+					release?.banner?.text ??
+						'The German in the app and in the books has been checked and corrected. If you downloaded a book, download the new edition.'
 				)}
 			</span>
 			<a href="/changelog" onclick={() => track('release_banner_click', { to: 'changelog' })}>{t('What changed')}</a>

@@ -108,7 +108,7 @@
               "fallen"
             ],
             "answer": "senken",
-            "why": "senken hat ein Objekt: Jemand senkt die Steuern. sinken und fallen tun die Steuern von selbst, darum können diese Verben kein Objekt haben.",
+            "why": "senken hat ein Objekt: Jemand senkt die Steuern. sinken und fallen geschehen von selbst (die Steuern sinken), darum haben diese Verben kein Objekt.",
             "whyEn": "senken is transitive: someone lowers the taxes. sinken and fallen are what the taxes do by themselves, so they cannot take an object."
           },
           "en": {
@@ -149,7 +149,7 @@
               "gegen"
             ],
             "answer": "vor",
-            "why": "warnen steht immer mit vor + Dativ: Vor einer Gefahr warnst du mit vor.",
+            "why": "warnen steht immer mit vor + Dativ: Du warnst vor einer Gefahr.",
             "whyEn": "warnen always takes vor + Dative: you warn of a danger with vor."
           },
           "en": {
@@ -507,7 +507,7 @@
         {
           "kind": "mnemonic",
           "title": "Stamm + -e: er habe, er komme, er könne",
-          "text": "Für die 3. Person nimmst du das Präsens, entfernst das -t und hängst -e an. er macht → er mache, er kann → er könne (Stamm des Infinitivs), er ist → er sei (die Ausnahme). Diese eine Umformung deckt 95 % von dem ab, was du brauchst.",
+          "text": "Für die 3. Person nimmst du den Stamm des Infinitivs und hängst -e an. er macht → er mache, er kann → er könne (Stamm des Infinitivs), er ist → er sei (die Ausnahme). Diese eine Umformung deckt 95 % von dem ab, was du brauchst.",
           "examples": [
             {
               "de": "er weiß → er wisse · er darf → er dürfe · er will → er wolle",
@@ -562,7 +562,7 @@
             ]
           },
           "en": {
-            "text": "For the third person, take the present, remove the -t, add -e. er macht → er mache, er kann → er könne (infinitive stem), er ist → er sei (the exception). One transformation covers 95 % of what you need.",
+            "text": "For the third person, take the infinitive stem and add -e. er macht → er mache, er kann → er könne (infinitive stem), er ist → er sei (the exception). One transformation covers 95 % of what you need.",
             "title": "Stem + -e: er habe, er komme, er könne"
           }
         }
@@ -1220,7 +1220,7 @@
         {
           "kind": "mnemonic",
           "title": "wissen wollen, sich fragen, fragen, bitten",
-          "text": "Vier Satzanfänge reichen für jede indirekte Frage: Er wollte wissen, … · Sie fragte (sich), … · Er bat (mich), … Lern sie mit ihrem Komma.",
+          "text": "Drei Satzanfänge reichen für jede indirekte Frage: Er wollte wissen, … · Sie fragte (sich), … · Er bat (mich), … Lern sie mit ihrem Komma.",
           "examples": [
             {
               "de": "Ich frage mich, ob das wirklich stimmt.",
@@ -1252,7 +1252,7 @@
             "whyEn": "'to wonder' is sich fragen with an accusative reflexive: ich frage mich."
           },
           "en": {
-            "text": "Four openers cover every indirect question: Er wollte wissen, … · Sie fragte (sich), … · Er bat (mich), … Learn them with their comma.",
+            "text": "Three openers cover every indirect question: Er wollte wissen, … · Sie fragte (sich), … · Er bat (mich), … Learn them with their comma.",
             "title": "wissen wollen, sich fragen, fragen, bitten"
           }
         }
@@ -1466,11 +1466,10 @@
           "text": "„Kommst du mit?“ → Sie fragte, ob ich mitkomme (mitkäme). „Wann fährt der Zug?“ → Er fragte, wann der Zug fahre. „Warte bitte!“ → Sie bat, ich möge warten. „Schließen Sie die Tür!“ → Er forderte, ich solle die Tür schließen.",
           "examples": [
             {
-              "de": "Der Arzt sagte, ich solle mehr schlafen und möge das Rauchen aufgeben.",
+              "de": "Der Arzt sagte, ich solle mehr schlafen und das Rauchen aufgeben.",
               "en": "The doctor told me to sleep more and asked me to give up smoking.",
               "focus": [
-                "solle",
-                "möge"
+                "solle"
               ]
             },
             {
@@ -1540,15 +1539,14 @@
         "Fragen: ob / W-Wort + Konjunktiv; Bitten: solle (Anweisung) / möge (bitte)."
       ],
       "context": {
-        "de": "Die Polizei berichtete, der Fahrer habe die rote Ampel übersehen und sei deshalb mit dem Radfahrer zusammengestoßen. Er habe nicht bremsen können, weil die Straße nass gewesen sei. Ein Zeuge fragte, ob der Radfahrer verletzt worden sei; die Beamten sagten, er habe ins Krankenhaus gebracht werden müssen. Sie forderten alle Anwesenden auf, sie sollten als Zeugen zur Verfügung stehen.",
+        "de": "Die Polizei berichtete, der Fahrer habe die rote Ampel übersehen und sei deshalb mit dem Radfahrer zusammengestoßen. Er habe nicht bremsen können, weil die Straße nass gewesen sei. Ein Zeuge fragte, ob der Radfahrer verletzt worden sei; die Beamten sagten, er habe ins Krankenhaus gebracht werden müssen. Sie forderten alle Anwesenden auf, sich als Zeugen zur Verfügung zu stellen.",
         "en": "The police reported that the driver had missed the red light and had therefore collided with the cyclist. He had not been able to brake because the road had been wet. A witness asked whether the cyclist had been injured; the officers said he had had to be taken to hospital. They asked everyone present to make themselves available as witnesses.",
         "focus": [
           "habe",
           "sei",
           "können",
           "ob",
-          "müssen",
-          "sollten"
+          "müssen"
         ]
       },
       "mistakes": [
@@ -2148,7 +2146,7 @@
     ],
     "title": "Verben mit Präposition",
     "help": {
-      "intro": "Verben mit fester Präposition kennst du schon. Jetzt festigst du einen Kernbestand von etwa vierzig und erweiterst ihn so, wie geschriebene Texte ihn benutzen: mit einem dass-Satz oder Infinitiv, der an einem da(r)-Wort hängt. Ich freue mich darauf, dass du kommst. Er ärgert sich darüber, zu spät gekommen zu sein. Sie interessiert sich dafür, wie das funktioniert. Die Präposition entscheidet weiterhin über den Fall: auf, über, für, um stehen mit Akkusativ, an meistens auch; von, mit, bei, nach, zu, vor stehen mit Dativ. Und das Verb lernst du weiterhin zusammen mit ihr: warten auf, sich interessieren für, denken an, sich freuen über / auf, teilnehmen an, sich ärgern über, träumen von, sprechen über, sich entschuldigen für, abhängen von, sich erinnern an, sich bedanken bei … für, sich beschäftigen mit, sich bewerben um, sich kümmern um, sich verlassen auf, leiden unter, sich wundern über. Zeitungsartikel, formelle Briefe und Berichte stützen sich genau auf diese Verben.",
+      "intro": "Verben mit fester Präposition kennst du schon. Jetzt festigst du einen Kernbestand von etwa vierzig und erweiterst ihn so, wie geschriebene Texte ihn benutzen: mit einem dass-Satz oder Infinitiv, der an einem da(r)-Wort hängt. Ich freue mich darauf, dass du kommst. Er ärgert sich darüber, zu spät gekommen zu sein. Sie interessiert sich dafür, wie das funktioniert. Die Präposition entscheidet weiterhin über den Fall: auf, über, für, um stehen mit Akkusativ; an steht je nach Verb mit Akkusativ (denken an) oder Dativ (teilnehmen an); von, mit, bei, nach, zu, vor stehen mit Dativ. Und das Verb lernst du weiterhin zusammen mit ihr: warten auf, sich interessieren für, denken an, sich freuen über / auf, teilnehmen an, sich ärgern über, träumen von, sprechen über, sich entschuldigen für, abhängen von, sich erinnern an, sich bedanken bei … für, sich beschäftigen mit, sich bewerben um, sich kümmern um, sich verlassen auf, leiden unter, sich wundern über. Zeitungsartikel, formelle Briefe und Berichte stützen sich genau auf diese Verben.",
       "tips": [
         {
           "kind": "rule",
@@ -2769,7 +2767,7 @@
         {
           "kind": "rule",
           "title": "Die wichtigsten, nach Präposition sortiert",
-          "text": "an + Dat: Interesse, Teilnahme, Kritik, Zweifel, Mangel, Schuld · an + Akk: Erinnerung, Gedanke · auf + Akk: Einfluss, Lust, Hoffnung, Antwort, Recht, Anspruch · für + Akk: Grund, Verantwortung, Beweis, Bedarf · vor + Dat: Angst, Furcht, Schutz · von + Dat: Abhängigkeit, Trennung · über + Akk: Freude, Ärger, Diskussion, Bericht · um + Akk: Bitte, Sorge, Streit, Kampf · nach + Dat: Frage, Suche, Sehnsucht · mit + Dat: Zufriedenheit, Streit, Kontakt · in + Akk: Vertrauen, Einführung.",
+          "text": "an + Dat: Interesse, Teilnahme, Kritik, Zweifel, Mangel, Schuld · an + Akk: Erinnerung, Gedanke · auf + Akk: Einfluss, Lust, Hoffnung, Antwort, Recht, Anspruch · für + Akk: Grund, Verantwortung, Beweis · an + Dat: Bedarf · vor + Dat: Angst, Furcht, Schutz · von + Dat: Abhängigkeit, Trennung · über + Akk: Freude, Ärger, Diskussion, Bericht · um + Akk: Bitte, Sorge, Streit, Kampf · nach + Dat: Frage, Suche, Sehnsucht · mit + Dat: Zufriedenheit, Streit, Kontakt · in + Akk: Vertrauen, Einführung.",
           "examples": [
             {
               "de": "Die Kritik an der Regierung wächst; der Grund für den Ärger ist ihr Einfluss auf die Medien.",
@@ -2802,7 +2800,7 @@
             "whyEn": "Mangel takes an + Dative: der Mangel an Zeit, an Geld, an Fachkräften."
           },
           "en": {
-            "text": "an + Dat: Interesse, Teilnahme, Kritik, Zweifel, Mangel, Schuld · an + Akk: Erinnerung, Gedanke · auf + Akk: Einfluss, Lust, Hoffnung, Antwort, Recht, Anspruch · für + Akk: Grund, Verantwortung, Beweis, Bedarf · vor + Dat: Angst, Furcht, Schutz · von + Dat: Abhängigkeit, Trennung · über + Akk: Freude, Ärger, Diskussion, Bericht · um + Akk: Bitte, Sorge, Streit, Kampf · nach + Dat: Frage, Suche, Sehnsucht · mit + Dat: Zufriedenheit, Streit, Kontakt · in + Akk: Vertrauen, Einführung.",
+            "text": "an + Dat: Interesse, Teilnahme, Kritik, Zweifel, Mangel, Schuld · an + Akk: Erinnerung, Gedanke · auf + Akk: Einfluss, Lust, Hoffnung, Antwort, Recht, Anspruch · für + Akk: Grund, Verantwortung, Beweis · an + Dat: Bedarf · vor + Dat: Angst, Furcht, Schutz · von + Dat: Abhängigkeit, Trennung · über + Akk: Freude, Ärger, Diskussion, Bericht · um + Akk: Bitte, Sorge, Streit, Kampf · nach + Dat: Frage, Suche, Sehnsucht · mit + Dat: Zufriedenheit, Streit, Kontakt · in + Akk: Vertrauen, Einführung.",
             "title": "The core set, by preposition",
             "trap": "'interest in' is Interesse an, 'reason for' is Grund für, 'criticism of' is Kritik an, 'influence on' is Einfluss auf. The noun's preposition is a fact, not a translation."
           }
@@ -3573,12 +3571,12 @@
     "title": "Lesen: Pro & Contra Homeoffice",
     "help": {
       "hook": "Folge einer Zeitungsdebatte über das Arbeiten von zu Hause und erkenne genau, wo das Argument kippt und wo der Autor selbst spricht.",
-      "intro": "Ein Text mit Pro und Contra zum Arbeiten von zu Hause, etwa 320 Wörter, geschrieben wie Meinungstexte in deutschen Zeitungen und Zeitschriften: Befürworter betonen … Kritiker weisen jedoch darauf hin, dass … Beide Seiten haben gute Argumente … Entscheidend ist … Der Aufbau ist eine vollständige Stellungnahme, also ein Text, der eine Meinung begründet. Zuerst kommt die verbreitete Sicht, dann das Argument der Befürworter mit einer Umfrage. Danach folgt das Argument der Kritiker mit derselben Umfrage, nur anders gelesen. Dann kommt der Kompromiss, den die meisten Firmen gewählt haben, und zum Schluss das Fazit des Autors. Die Sprache ist typisch für diese Textsorte: Konjunktiv I für die wiedergegebenen Positionen (Termine könnten besser vereinbart werden; die Grenze verschwimme; wer ständig erreichbar sei, arbeite mehr), Verben mit Präposition (hinweisen auf, vereinbaren mit) und die Konnektoren jedoch, hinzu kommt, daher, die die Wendepunkte markieren. Lies einmal für den Aufbau und einmal für die Antworten. Schau dann, wie der Text das macht, was du selbst tust, wenn du einen Forumsbeitrag oder Kommentar schreibst.",
+      "intro": "Ein Text mit Pro und Contra zum Arbeiten von zu Hause, etwa 280 Wörter, geschrieben wie Meinungstexte in deutschen Zeitungen und Zeitschriften: Befürworter betonen … Kritiker weisen jedoch darauf hin, dass … Beide Seiten haben gute Argumente … Entscheidend ist … Der Aufbau ist eine vollständige Stellungnahme, also ein Text, der eine Meinung begründet. Zuerst kommt die verbreitete Sicht, dann das Argument der Befürworter mit einer Umfrage. Danach folgt das Argument der Kritiker mit derselben Umfrage, nur anders gelesen. Dann kommt der Kompromiss, den die meisten Firmen gewählt haben, und zum Schluss das Fazit des Autors. Die Sprache ist typisch für diese Textsorte: Konjunktiv I für die wiedergegebenen Positionen (Termine könnten besser vereinbart werden; die Grenze verschwimme; wer ständig erreichbar sei, arbeite mehr), Verben mit Präposition (hinweisen auf, vereinbaren mit) und die Konnektoren jedoch, hinzu kommt, daher, die die Wendepunkte markieren. Lies einmal für den Aufbau und einmal für die Antworten. Schau dann, wie der Text das macht, was du selbst tust, wenn du einen Forumsbeitrag oder Kommentar schreibst.",
       "tips": [
         {
           "kind": "rule",
           "title": "Der Aufbau der Stellungnahme",
-          "text": "Einleitung (das Thema, wie es oft dargestellt wird) → Pro (Befürworter betonen …, mit der Umfrage) → Contra (Kritiker weisen jedoch darauf hin, dass …, mit derselben Umfrage und einem zweiten Problem) → der Kompromiss (eine Mischung) → Fazit (Entscheidend ist …; weder Fluch noch Segen). Fünf Schritte, sieben Fragen zielen darauf.",
+          "text": "Einleitung (das Thema, wie es oft dargestellt wird) → Pro (Befürworter betonen …, mit der Umfrage) → Contra (Kritiker weisen jedoch darauf hin, dass …, mit derselben Umfrage und einem zweiten Problem) → der Kompromiss (eine Mischung) → Fazit (Entscheidend ist …; weder Fluch noch Segen). Fünf Schritte, und viele der Fragen zielen darauf.",
           "examples": [
             {
               "de": "Kritiker weisen jedoch darauf hin, dass die Grenze zwischen Arbeit und Freizeit verschwimmt.",
@@ -3639,7 +3637,7 @@
             ]
           },
           "en": {
-            "text": "Introduction (the topic as often presented) → pro (Befürworter betonen …, with the survey) → contra (Kritiker weisen jedoch darauf hin, dass …, with the same survey and a second problem) → the compromise (eine Mischung) → conclusion (Entscheidend ist …; weder Fluch noch Segen). Five moves, seven question targets.",
+            "text": "Introduction (the topic as often presented) → pro (Befürworter betonen …, with the survey) → contra (Kritiker weisen jedoch darauf hin, dass …, with the same survey and a second problem) → the compromise (eine Mischung) → conclusion (Entscheidend ist …; weder Fluch noch Segen). Five moves, and many of the questions target them.",
             "title": "The Stellungnahme shape"
           }
         },
@@ -3722,7 +3720,7 @@
       ],
       "exam": "Meinungsartikel mit Pro und Contra sind ein typischer Lesetext in der B2-Prüfung, und sie stehen in der Wochenendausgabe jeder deutschen Zeitung.",
       "hookEn": "Follow a newspaper debate on working from home and spot exactly where the argument turns and where the author speaks.",
-      "introEn": "A pro-and-contra text on working from home, about 320 words, written the way opinion pieces in German newspapers and magazines are written: Befürworter betonen … Kritiker weisen jedoch darauf hin, dass … Beide Seiten haben gute Argumente … Entscheidend ist … The structure is the Stellungnahme in full — the common view, the supporters’ argument with survey evidence, the critics’ argument with the same survey read the other way, the compromise most companies have chosen, and the author’s conclusion. The language is typical of the genre: Konjunktiv I for the reported positions (Termine könnten besser vereinbart werden; die Grenze verschwimme; wer ständig erreichbar sei, arbeite mehr), verbs with prepositions (hinweisen auf, aufgeben), and the connectors jedoch, hinzu kommt, daher marking the turns. Read once for the shape, once for the answers; then look at how the text does what you will do yourself when you write a forum post or a comment.",
+      "introEn": "A pro-and-contra text on working from home, about 280 words, written the way opinion pieces in German newspapers and magazines are written: Befürworter betonen … Kritiker weisen jedoch darauf hin, dass … Beide Seiten haben gute Argumente … Entscheidend ist … The structure is the Stellungnahme in full — the common view, the supporters’ argument with survey evidence, the critics’ argument with the same survey read the other way, the compromise most companies have chosen, and the author’s conclusion. The language is typical of the genre: Konjunktiv I for the reported positions (Termine könnten besser vereinbart werden; die Grenze verschwimme; wer ständig erreichbar sei, arbeite mehr), verbs with prepositions (hinweisen auf, vereinbaren mit), and the connectors jedoch, hinzu kommt, daher marking the turns. Read once for the shape, once for the answers; then look at how the text does what you will do yourself when you write a forum post or a comment.",
       "rememberEn": [
         "Pro – jedoch – contra – Mischung – entscheidend: the five-beat text.",
         "Reported positions in the Konjunktiv (verschwimme, sei, arbeite); the author’s own claims in the indicative."
@@ -4083,7 +4081,7 @@
     ],
     "title": "Mittelfeld: TeKaMoLo & Objektstellung",
     "help": {
-      "intro": "Das Mittelfeld ist alles zwischen dem Verb auf Position 2 und dem Verbteil am Ende, und es hat eine Ordnung. Angaben folgen dem Muster Te-Ka-Mo-Lo: temporal (wann?), kausal (warum?), modal (wie?), lokal (wo/wohin?): Sie fährt morgen wegen einer Besprechung mit dem Zug nach Rom. Bei den Objekten steht ein Nomen im Dativ vor einem Nomen im Akkusativ (Ich gebe meinem Bruder das Buch). Pronomen stehen vor Nomen (Ich gebe es meinem Bruder; Ich gebe ihm das Buch). Sind beide Pronomen, steht der Akkusativ vor dem Dativ (Ich gebe es ihm). Pronomen kommen so früh wie möglich, direkt nach dem Verb und vor jeder Angabe: Sie hat uns gestern die Fotos gezeigt. Zur Verneinung: Gilt nicht für den ganzen Satz, steht es am Ende, vor dem letzten Verbteil (Er ist gestern nicht gekommen; Wir haben das Museum nicht besucht). Wird nur ein Element verneint, steht nicht direkt davor (nicht das Museum, sondern den Zoo). Nichts davon ist absolut, denn für eine Betonung stellt das Deutsche Dinge um. Aber das ist die neutrale Reihenfolge. Und wer von ihr abweicht, lässt einen sonst guten Satz fremd klingen.",
+      "intro": "Das Mittelfeld ist alles zwischen dem Verb auf Position 2 und dem Verbteil am Ende, und es hat eine Ordnung. Angaben folgen dem Muster Te-Ka-Mo-Lo: temporal (wann?), kausal (warum?), modal (wie?), lokal (wo/wohin?): Sie fährt morgen wegen einer Besprechung mit dem Zug nach Rom. Bei den Objekten steht ein Nomen im Dativ vor einem Nomen im Akkusativ (Ich gebe meinem Bruder das Buch). Pronomen stehen vor Nomen (Ich gebe es meinem Bruder; Ich gebe ihm das Buch). Sind beide Pronomen, steht der Akkusativ vor dem Dativ (Ich gebe es ihm). Pronomen kommen so früh wie möglich, direkt nach dem Verb und vor jeder Angabe: Sie hat uns gestern die Fotos gezeigt. Zur Verneinung: Gilt sie für den ganzen Satz, steht nicht am Ende, vor dem letzten Verbteil (Er ist gestern nicht gekommen; Wir haben das Museum nicht besucht). Wird nur ein Element verneint, steht nicht direkt davor (nicht das Museum, sondern den Zoo). Nichts davon ist absolut, denn für eine Betonung stellt das Deutsche Dinge um. Aber das ist die neutrale Reihenfolge. Und wer von ihr abweicht, lässt einen sonst guten Satz fremd klingen.",
       "tips": [
         {
           "kind": "rule",
@@ -5262,7 +5260,7 @@
         {
           "kind": "rule",
           "title": "dass-Satz als Subjekt; es als Platzhalter",
-          "text": "Dass er kommt, freut mich. = Es freut mich, dass er kommt. Dass du das geschafft hast, ist großartig. = Es ist großartig, dass … Das es fällt weg, wenn der dass-Satz am Anfang steht.",
+          "text": "Dass er kommt, freut mich. = Es freut mich, dass er kommt. Dass du das geschafft hast, ist großartig. = Es ist großartig, dass … Das Platzhalter-es fällt weg, wenn der dass-Satz am Anfang steht.",
           "examples": [
             {
               "de": "Es ist mir wichtig, dass alle pünktlich sind. — Dass alle pünktlich sind, ist mir wichtig.",
@@ -6151,7 +6149,7 @@
     "title": "Diktat: Argumentieren",
     "help": {
       "hook": "Schreib gesprochene Argumente genau auf: Fang den Konnektor, das leise -e von sei und habe und das werden ganz am Ende ein.",
-      "intro": "Zwölf Sätze aus einer Argumentation als Diktat. In jedem steckt eines von drei Dingen, die dein Ohr erkennen muss. Erstens: Konnektoren (Verbindungswörter) am Satzanfang, direkt danach das Verb: trotzdem haben, daher sollte, außerdem müsse, dennoch bleibt, folglich wurde. Zweitens: Konjunktiv I, die Form für wiedergegebene Aussagen: die Lage sei ernst, man habe einen Plan, die Politik müsse handeln, die Kosten seien zu hoch, das Gesetz werde beschlossen. Diese Endungen unterscheiden sich vom Indikativ nur durch einen Laut (habe/hat, sei/ist, werde/wird, müsse/muss). Drittens: Passiv mit Modalverb oder im Perfekt: muss gelöst werden, sollte verschoben werden, darf nicht geparkt werden, ist veröffentlicht worden, wurde abgelehnt. Dazu kommt das Komma vor dass, ob und obwohl. Tipp jeden Satz erst, wenn du ihn ganz gehört hast. Der Konnektor legt den Bau des Satzes fest, und der Bau verrät dir die Reihenfolge des Rests.",
+      "intro": "Dreißig Sätze aus einer Argumentation als Diktat. In jedem steckt eines von drei Dingen, die dein Ohr erkennen muss. Erstens: Konnektoren (Verbindungswörter) am Satzanfang, direkt danach das Verb: trotzdem haben, daher sollte, außerdem müsse, dennoch bleibt, folglich wurde. Zweitens: Konjunktiv I, die Form für wiedergegebene Aussagen: die Lage sei ernst, man habe einen Plan, die Politik müsse handeln, die Kosten seien zu hoch, das Gesetz werde beschlossen. Diese Endungen unterscheiden sich vom Indikativ nur durch einen Laut (habe/hat, sei/ist, werde/wird, müsse/muss). Drittens: Passiv mit Modalverb oder im Perfekt: muss gelöst werden, sollte verschoben werden, darf nicht geparkt werden, ist veröffentlicht worden, wurde abgelehnt. Dazu kommt das Komma vor dass, ob und obwohl. Tipp jeden Satz erst, wenn du ihn ganz gehört hast. Der Konnektor legt den Bau des Satzes fest, und der Bau verrät dir die Reihenfolge des Rests.",
       "tips": [
         {
           "kind": "rule",
@@ -6291,7 +6289,7 @@
       ],
       "exam": "Richtige Konnektoren und der Konjunktiv I zählen beim Schreiben in der B2-Prüfung, und in jeder E-Mail und jedem Kommentar, in dem du etwas begründest.",
       "hookEn": "Write spoken arguments down exactly: catch the connector, the quiet -e of sei and habe, and the werden at the very end.",
-      "introEn": "Twelve sentences of argument, dictated, and every one carries one of three things the ear must catch. Connectors at the front with the verb right after them: trotzdem haben, daher sollte, außerdem müsse, dennoch bleibt, folglich wurde. Konjunktiv I in the reported clauses: die Lage sei ernst, man habe einen Plan, die Politik müsse handeln, die Kosten seien zu hoch, das Gesetz werde beschlossen — endings that differ from the indicative by one sound (habe/hat, sei/ist, werde/wird, müsse/muss). And passives with modals or in the Perfekt: muss gelöst werden, sollte verschoben werden, darf nicht geparkt werden, ist veröffentlicht worden, wurde abgelehnt. Also the comma before dass, ob and obwohl. Type each sentence after hearing it whole — the connector fixes the structure, and the structure tells you the order of the rest.",
+      "introEn": "Thirty sentences of argument, dictated, and every one carries one of three things the ear must catch. Connectors at the front with the verb right after them: trotzdem haben, daher sollte, außerdem müsse, dennoch bleibt, folglich wurde. Konjunktiv I in the reported clauses: die Lage sei ernst, man habe einen Plan, die Politik müsse handeln, die Kosten seien zu hoch, das Gesetz werde beschlossen — endings that differ from the indicative by one sound (habe/hat, sei/ist, werde/wird, müsse/muss). And passives with modals or in the Perfekt: muss gelöst werden, sollte verschoben werden, darf nicht geparkt werden, ist veröffentlicht worden, wurde abgelehnt. Also the comma before dass, ob and obwohl. Type each sentence after hearing it whole — the connector fixes the structure, and the structure tells you the order of the rest.",
       "rememberEn": [
         "Connector → verb → rest.",
         "habe / sei / werde: the -e that marks a report."
@@ -7613,7 +7611,7 @@
               "Der Bezug auf den Artikel"
             ],
             "answer": "Ein Zugeständnis",
-            "why": "Ich habe Verständnis dafür, dass … gibt der anderen Seite in einem Punkt recht, bevor aber den Einwand bringt.",
+            "why": "Ich habe Verständnis dafür, dass … gibt der anderen Seite in einem Punkt recht, bevor der Einwand mit aber folgt.",
             "whyEn": "Ich habe Verständnis dafür, dass … grants the other side a point before aber brings the writer's objection."
           },
           "visual": {
@@ -9510,7 +9508,7 @@
     ],
     "title": "Wortschatz",
     "help": {
-      "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 510 Karten, davon 234 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+      "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 979 Karten, davon 501 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
       "tips": [
         {
           "kind": "rule",
@@ -9673,7 +9671,7 @@
       ],
       "hook": "Lern die Wörter aus Nachrichten, Arbeit und Gesellschaft mit ihren Artikeln. Dann sind abstrakte Nomen kein Ratespiel mehr.",
       "hookEn": "Learn the words of news, work and society with their articles, so abstract nouns stop being a guessing game.",
-      "introEn": "Every word this module’s exercises use, on one deck of flashcards: 510 cards, 234 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+      "introEn": "Every word this module’s exercises use, on one deck of flashcards: 979 cards, 501 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
       "rememberEn": [
         "Never say a noun without its article, not even in your head.",
         "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -11519,8 +11517,8 @@
       "subjectColumnLabel": "Frage",
       "level": "B2.1",
       "help": {
-        "intro": "Ein Radiogespräch von etwa drei Minuten über eine Frage, die in Deutschland seit Jahrzehnten gestellt wird: Soll auf der Autobahn eine Höchstgeschwindigkeit gelten? Eine Moderatorin, eine Verkehrsforscherin und ein Vertreter eines Autofahrerverbands. Beide Gäste nennen Zahlen aus echten Studien, und genau darum geht der Streit: Die eine Studie rechnet mit Tempo 120 und kommt auf eine große Ersparnis, die andere rechnet mit Tempo 130 und kommt auf eine kleine. Höre deshalb nicht nur auf die Zahl, sondern darauf, wozu sie gehört. Achte außerdem auf die Verben mit fester Präposition, mit denen man in einer Diskussion Stellung nimmt: sich für etwas aussprechen, auf etwas hinweisen, von etwas abhängen, an etwas zweifeln, sich auf etwas einigen. Am Schluss fragt die Moderatorin, worin sich beide einig sind. Diese Stelle ist leise, aber wichtig.",
-        "introEn": "A radio conversation of about three minutes on a question that has been asked in Germany for decades: should there be a maximum speed on the motorway? A presenter, a transport researcher and a representative of a drivers' association. Both guests quote figures from real studies, and that is what the argument is about: one study assumes 120 km/h and finds a large saving, the other assumes 130 km/h and finds a small one. So do not listen only for the number, listen for what it belongs to. Also watch the verbs with a fixed preposition that people use to take a position in a discussion: sich für etwas aussprechen, auf etwas hinweisen, von etwas abhängen, an etwas zweifeln, sich auf etwas einigen. At the end the presenter asks what the two agree on. That passage is quiet but important.",
+        "intro": "Ein Radiogespräch von etwa drei Minuten über eine Frage, die in Deutschland seit Jahrzehnten gestellt wird: Soll auf der Autobahn eine Höchstgeschwindigkeit gelten? Eine Moderatorin, eine Verkehrsforscherin und ein Vertreter eines Autofahrerverbands. Beide Gäste nennen Zahlen aus echten Studien, und genau darum geht der Streit: Die eine Studie rechnet mit Tempo 120 und kommt auf eine große Ersparnis, die andere rechnet mit Tempo 130 und kommt auf eine kleine. Höre deshalb nicht nur auf die Zahl, sondern darauf, wozu sie gehört. Achte außerdem auf die Verben mit fester Präposition, mit denen man in einer Diskussion Stellung nimmt: sich für etwas aussprechen, auf etwas hinweisen, von etwas abhängen, an etwas zweifeln, sich auf etwas einigen. Am Schluss fasst die Moderatorin zusammen, worin sich beide einig sind. Diese Stelle ist leise, aber wichtig.",
+        "introEn": "A radio conversation of about three minutes on a question that has been asked in Germany for decades: should there be a maximum speed on the motorway? A presenter, a transport researcher and a representative of a drivers' association. Both guests quote figures from real studies, and that is what the argument is about: one study assumes 120 km/h and finds a large saving, the other assumes 130 km/h and finds a small one. So do not listen only for the number, listen for what it belongs to. Also watch the verbs with a fixed preposition that people use to take a position in a discussion: sich für etwas aussprechen, auf etwas hinweisen, von etwas abhängen, an etwas zweifeln, sich auf etwas einigen. At the end the presenter sums up what the two agree on. That passage is quiet but important.",
         "tips": [
           {
             "kind": "rule",
@@ -13503,7 +13501,7 @@
               }
             ],
             "check": {
-              "q": "Die Empfehlungen ____ im Januar 2024 an den Bundestag übergeben ____.",
+              "q": "Die Empfehlungen ____ im Februar 2024 an den Bundestag übergeben ____.",
               "options": [
                 "sind … worden",
                 "sind … geworden",
@@ -13606,8 +13604,8 @@
       },
       "category": "Society",
       "passageTitle": "Regieren per Los: Der erste Bürgerrat des Bundestages",
-      "passage": "Im Herbst 2023 trafen sich in Berlin 160 Menschen, die einander nie zuvor gesehen hatten: junge Leute in der Ausbildung ebenso wie Rentnerinnen und Rentner, Menschen aus Großstädten ebenso wie aus Dörfern. Keiner von ihnen war in ein Amt gewählt worden, keiner hatte sich beworben. Sie waren ausgelost worden. Der Bundestag hatte zum ersten Mal in seiner Geschichte einen Bürgerrat eingesetzt, und seine Aufgabe lautete: Was soll der Staat beim Thema Ernährung tun und was nicht?\n\nDas Verfahren ist aufwendiger, als das Wort Los vermuten lässt. Zunächst wurden rund 20.000 Briefe an zufällig ausgewählte Einwohner in zufällig ausgewählten Gemeinden verschickt. Mehr als 2.000 Menschen antworteten, dass sie teilnehmen würden. Aus ihnen wurden die 160 so gezogen, dass die Gruppe die Bevölkerung im Kleinen abbildet: nach Alter, Geschlecht, Bundesland, Größe des Wohnorts und Bildungsabschluss. Weil es um Ernährung ging, wurde sogar darauf geachtet, dass der Anteil der Vegetarier stimmt.\n\nÜber mehrere Monate hinweg hörte die Gruppe Fachleute an, diskutierte in kleinen Runden und stimmte schließlich ab. Im Januar 2024 sind dem Parlament neun Empfehlungen übergeben worden. An erster Stelle stand ein kostenloses Mittagessen für alle Kinder in Kitas und Schulen. Außerdem sollten Supermärkte verpflichtet werden, noch essbare Lebensmittel weiterzugeben, statt sie wegzuwerfen, und für Energydrinks wurde eine Altersgrenze gefordert.\n\nDie Idee ist alt. Im antiken Athen wurden die meisten Ämter durch das Los vergeben, weil man Wahlen misstraute: Gewählt werde, wer reich, bekannt oder ein guter Redner sei. In jüngerer Zeit hat vor allem Irland Aufsehen erregt. Dort hat eine ausgeloste Versammlung über Fragen beraten, an denen die Politik jahrzehntelang gescheitert war, und ihre Vorschläge sind später in Volksabstimmungen angenommen worden.\n\nDas irische Beispiel wird oft genannt, weil es so unwahrscheinlich war. In dem lange streng katholischen Land galt eines der strengsten Abtreibungsverbote Europas, und keine Regierung wagte, daran zu rühren. 2016 wurden 99 zufällig ausgewählte Bürgerinnen und Bürger unter dem Vorsitz einer Richterin beauftragt, die Frage zu beraten. Sie hörten Ärztinnen, Juristen und betroffene Frauen an und empfahlen mit klarer Mehrheit, das Verbot zu lockern. 2018 stimmten in der Volksabstimmung rund zwei Drittel der Wähler dafür. Viele Beobachter meinen, erst die Versammlung habe gezeigt, dass die Bevölkerung weiter war als ihre Politiker.\n\nDie Befürworter sehen darin ein Mittel gegen den Verdruss an der Politik. Ausgeloste müssten nicht wiedergewählt werden, sie seien keiner Partei verpflichtet und könnten deshalb unbequeme Kompromisse schließen. Wer Zeit habe, sich zu informieren, entscheide zudem anders als jemand, der in einer Umfrage spontan antworte.\n\nDie Kritiker halten das für eine Illusion. Ein Gremium, das niemand gewählt habe, könne auch niemand abwählen. Entscheidend sei außerdem, wer die Fachleute aussuche und die Fragen formuliere, denn damit werde das Ergebnis gelenkt. Der wichtigste Einwand ist jedoch ein praktischer: Die Empfehlungen sind nicht verbindlich. Im Bundestag ist über sie debattiert worden, umgesetzt worden ist bisher kaum etwas.\n\nGenau darin liegt das Risiko. Ein Bürgerrat, dessen Arbeit folgenlos bleibt, heilt den Verdruss nicht, sondern vergrößert ihn. Wer Menschen um Rat bittet, muss ihnen wenigstens erklären, warum er ihn nicht befolgt.",
-      "passageTranslation": "In autumn 2023, 160 people who had never seen one another before met in Berlin: young people in training as well as pensioners, people from big cities as well as from villages. None of them had been elected to an office, none had applied. They had been drawn by lot. For the first time in its history the Bundestag had set up a citizens' assembly, and its task was: what should the state do about food and nutrition, and what not?\n\nThe procedure is more elaborate than the word lottery suggests. First, around 20,000 letters were sent to randomly selected residents in randomly selected municipalities. More than 2,000 people replied that they would take part. From them the 160 were drawn in such a way that the group mirrors the population in miniature: by age, sex, federal state, size of home town and level of education. Because the subject was food, care was even taken that the proportion of vegetarians was right.\n\nOver several months the group listened to experts, discussed in small rounds and finally voted. In January 2024 nine recommendations were handed to parliament. In first place was a free lunch for all children in nurseries and schools. In addition, supermarkets were to be obliged to pass on food that is still edible instead of throwing it away, and an age limit was demanded for energy drinks.\n\nThe idea is old. In ancient Athens most offices were filled by lot because people distrusted elections: the one who gets elected, it was said, is whoever is rich, well known or a good speaker. More recently Ireland above all has attracted attention. There an assembly drawn by lot deliberated on questions at which politics had failed for decades, and its proposals were later adopted in referendums.\n\nThe Irish example is often cited because it was so unlikely. In this long strictly Catholic country one of the strictest abortion bans in Europe was in force, and no government dared to touch it. In 2016, 99 randomly selected citizens, chaired by a judge, were asked to deliberate on the question. They listened to doctors, lawyers and women affected and recommended by a clear majority that the ban be relaxed. In 2018 around two thirds of voters backed this in the referendum. Many observers think it took the assembly to show that the population was further ahead than its politicians.\n\nThe supporters see in it a remedy for disenchantment with politics. Those drawn by lot do not have to be re-elected, they say, they are bound to no party and can therefore make uncomfortable compromises. Besides, someone who has time to inform themselves decides differently from someone who answers spontaneously in a survey.\n\nThe critics consider that an illusion. A body that nobody elected, they say, cannot be voted out by anybody either. What also matters is who chooses the experts and frames the questions, because that steers the result. The most important objection, however, is a practical one: the recommendations are not binding. They have been debated in the Bundestag; so far hardly anything has been implemented.\n\nThat is exactly where the risk lies. A citizens' assembly whose work remains without consequences does not cure the disenchantment but increases it. Whoever asks people for advice must at least explain to them why he is not following it.",
+      "passage": "Im Herbst 2023 trafen sich in Berlin 160 Menschen, die einander nie zuvor gesehen hatten: junge Leute in der Ausbildung ebenso wie Rentnerinnen und Rentner, Menschen aus Großstädten ebenso wie aus Dörfern. Keiner von ihnen war in ein Amt gewählt worden, keiner hatte sich beworben. Sie waren ausgelost worden. Der Bundestag hatte zum ersten Mal in seiner Geschichte einen Bürgerrat eingesetzt, und seine Aufgabe lautete: Was soll der Staat beim Thema Ernährung tun und was nicht?\n\nDas Verfahren ist aufwendiger, als das Wort Los vermuten lässt. Zunächst wurden rund 20.000 Briefe an zufällig ausgewählte Einwohner in zufällig ausgewählten Gemeinden verschickt. Mehr als 2.000 Menschen antworteten, dass sie teilnehmen würden. Aus ihnen wurden die 160 so gezogen, dass die Gruppe die Bevölkerung im Kleinen abbildet: nach Alter, Geschlecht, Bundesland, Größe des Wohnorts und Bildungsabschluss. Weil es um Ernährung ging, wurde sogar darauf geachtet, dass der Anteil der Vegetarier stimmt.\n\nÜber mehrere Monate hinweg hörte die Gruppe Fachleute an, diskutierte in kleinen Runden und stimmte schließlich ab. Im Februar 2024 sind dem Parlament neun Empfehlungen übergeben worden. An erster Stelle stand ein kostenloses Mittagessen für alle Kinder in Kitas und Schulen. Außerdem sollten Supermärkte verpflichtet werden, noch essbare Lebensmittel weiterzugeben, statt sie wegzuwerfen, und für Energydrinks wurde eine Altersgrenze gefordert.\n\nDie Idee ist alt. Im antiken Athen wurden die meisten Ämter durch das Los vergeben, weil man Wahlen misstraute: Gewählt werde, wer reich, bekannt oder ein guter Redner sei. In jüngerer Zeit hat vor allem Irland Aufsehen erregt. Dort hat eine ausgeloste Versammlung über Fragen beraten, an denen die Politik jahrzehntelang gescheitert war, und ihre Vorschläge sind später in Volksabstimmungen angenommen worden.\n\nDas irische Beispiel wird oft genannt, weil es so unwahrscheinlich war. In dem lange streng katholischen Land galt eines der strengsten Abtreibungsverbote Europas, und keine Regierung wagte, daran zu rühren. 2016 wurden 99 zufällig ausgewählte Bürgerinnen und Bürger unter dem Vorsitz einer Richterin beauftragt, die Frage zu beraten. Sie hörten Ärztinnen, Juristen und betroffene Frauen an und empfahlen mit klarer Mehrheit, das Verbot zu lockern. 2018 stimmten in der Volksabstimmung rund zwei Drittel der Wähler dafür. Viele Beobachter meinen, erst die Versammlung habe gezeigt, dass die Bevölkerung weiter war als ihre Politiker.\n\nDie Befürworter sehen darin ein Mittel gegen den Verdruss an der Politik. Ausgeloste müssten nicht wiedergewählt werden, sie seien keiner Partei verpflichtet und könnten deshalb unbequeme Kompromisse schließen. Wer Zeit habe, sich zu informieren, entscheide zudem anders als jemand, der in einer Umfrage spontan antworte.\n\nDie Kritiker halten das für eine Illusion. Ein Gremium, das niemand gewählt habe, könne auch niemand abwählen. Entscheidend sei außerdem, wer die Fachleute aussuche und die Fragen formuliere, denn damit werde das Ergebnis gelenkt. Der wichtigste Einwand ist jedoch ein praktischer: Die Empfehlungen sind nicht verbindlich. Im Bundestag ist über sie debattiert worden, umgesetzt worden ist bisher kaum etwas.\n\nGenau darin liegt das Risiko. Ein Bürgerrat, dessen Arbeit folgenlos bleibt, heilt den Verdruss nicht, sondern vergrößert ihn. Wer Menschen um Rat bittet, muss ihnen wenigstens erklären, warum er ihn nicht befolgt.",
+      "passageTranslation": "In autumn 2023, 160 people who had never seen one another before met in Berlin: young people in training as well as pensioners, people from big cities as well as from villages. None of them had been elected to an office, none had applied. They had been drawn by lot. For the first time in its history the Bundestag had set up a citizens' assembly, and its task was: what should the state do about food and nutrition, and what not?\n\nThe procedure is more elaborate than the word lottery suggests. First, around 20,000 letters were sent to randomly selected residents in randomly selected municipalities. More than 2,000 people replied that they would take part. From them the 160 were drawn in such a way that the group mirrors the population in miniature: by age, sex, federal state, size of home town and level of education. Because the subject was food, care was even taken that the proportion of vegetarians was right.\n\nOver several months the group listened to experts, discussed in small rounds and finally voted. In February 2024 nine recommendations were handed to parliament. In first place was a free lunch for all children in nurseries and schools. In addition, supermarkets were to be obliged to pass on food that is still edible instead of throwing it away, and an age limit was demanded for energy drinks.\n\nThe idea is old. In ancient Athens most offices were filled by lot because people distrusted elections: the one who gets elected, it was said, is whoever is rich, well known or a good speaker. More recently Ireland above all has attracted attention. There an assembly drawn by lot deliberated on questions at which politics had failed for decades, and its proposals were later adopted in referendums.\n\nThe Irish example is often cited because it was so unlikely. In this long strictly Catholic country one of the strictest abortion bans in Europe was in force, and no government dared to touch it. In 2016, 99 randomly selected citizens, chaired by a judge, were asked to deliberate on the question. They listened to doctors, lawyers and women affected and recommended by a clear majority that the ban be relaxed. In 2018 around two thirds of voters backed this in the referendum. Many observers think it took the assembly to show that the population was further ahead than its politicians.\n\nThe supporters see in it a remedy for disenchantment with politics. Those drawn by lot do not have to be re-elected, they say, they are bound to no party and can therefore make uncomfortable compromises. Besides, someone who has time to inform themselves decides differently from someone who answers spontaneously in a survey.\n\nThe critics consider that an illusion. A body that nobody elected, they say, cannot be voted out by anybody either. What also matters is who chooses the experts and frames the questions, because that steers the result. The most important objection, however, is a practical one: the recommendations are not binding. They have been debated in the Bundestag; so far hardly anything has been implemented.\n\nThat is exactly where the risk lies. A citizens' assembly whose work remains without consequences does not cure the disenchantment but increases it. Whoever asks people for advice must at least explain to them why he is not following it.",
       "questions": [
         {
           "question": "Was hatten die 160 Menschen gemeinsam?",
@@ -14003,7 +14001,7 @@
         ],
         "exam": "Mehrere kurze Meinungstexte zu einem Thema, bei denen man Aussagen den Personen zuordnet, sind ein typischer Lesetext in der B2-Prüfung.",
         "examEn": "Several short opinion texts on one topic, where you match statements to people, are a typical reading text in the B2 exam.",
-        "hook": "Soll jeder ein Jahr für die Gemeinschaft arbeiten müssen? Ein früherer Zivildienstleistender sagt Ja, eine Abiturientin antwortet ihm.",
+        "hook": "Soll jeder ein Jahr für die Gemeinschaft arbeiten müssen? Ein früherer Zivildienstleistender sagt Ja, eine junge Frau antwortet ihm.",
         "hookEn": "Should everyone have to work for the community for a year? A former civilian-service worker says yes, and a school leaver answers him.",
         "german": true
       },

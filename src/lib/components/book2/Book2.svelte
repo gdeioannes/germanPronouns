@@ -861,7 +861,9 @@
 			</header>
 			<p class="intro">{@html rich(c.reading.intro)}</p>
 			<div class="read-cols">
-				<div class="dialogue" lang="de">
+				<!-- A long speaker name (Bürgermeister, Journalistin) broke across two lines in the 22 mm column:
+					     the whole dialogue gets a wider column, so its lines still start at one edge. -->
+					<div class="dialogue" class:long-names={c.reading.lines.some((l) => (l.who ?? '').length > 10)} lang="de">
 					{#each c.reading.lines as l, j (j)}
 						<p class:a={l.who === c.reading.lines[0].who} class:prose={!l.who}>
 							{#if l.who}<b>{l.who}</b>{/if}
@@ -1671,6 +1673,7 @@
 	.read-cols { display: grid; grid-template-columns: 1fr 46mm; gap: 5mm; margin-bottom: 2mm; }
 	.dialogue { font-family: var(--serif); font-size: 10pt; line-height: 1.3; }
 	.dialogue p { margin: 0 0 0.9mm; display: grid; grid-template-columns: 22mm 1fr; gap: 2mm; }
+	.dialogue.long-names p { grid-template-columns: 31mm 1fr; }
 	.dialogue p.prose { display: block; margin-bottom: 2.2mm; }
 	.dialogue b { font-family: var(--sans); font-size: 8pt; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-ink); padding-top: 0.8mm; }
 	.dialogue p.a b { color: var(--navy); }
