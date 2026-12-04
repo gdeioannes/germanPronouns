@@ -3498,5 +3498,6 @@ export const ES: Record<string, string> = {
 	"In other languages ({n})": "En otros idiomas ({n})",
 	"Forum": "Foro",
 	"A video that explains this": "Un vídeo que explica esto",
+	"A video on the same topic": "Un vídeo sobre el mismo tema",
 	"{n} min on YouTube": "{n} min en YouTube",
 };

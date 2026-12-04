@@ -413,7 +413,7 @@
 			<ul class="list">
 				{#each videos as v (v.id)}
 					<li class="post video">
-						<p class="top"><span class="tag course">{t('From the course')}</span><span>{t('A video that explains this')}</span></p>
+						<p class="top"><span class="tag course">{t('From the course')}</span><span>{v.kind === 'topic' ? t('A video on the same topic') : t('A video that explains this')}</span></p>
 						<a class="watch" href="https://www.youtube.com/watch?v={v.id}" target="_blank" rel="noopener noreferrer">
 							<span class="play" aria-hidden="true">▶</span>
 							<span class="watch-text">

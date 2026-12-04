@@ -3498,5 +3498,6 @@ export const AR: Record<string, string> = {
 	"In other languages ({n})": "بلغات أخرى ({n})",
 	"Forum": "المنتدى",
 	"A video that explains this": "فيديو يشرح هذا",
+	"A video on the same topic": "فيديو عن الموضوع نفسه",
 	"{n} min on YouTube": "{n} دقيقة على YouTube",
 };

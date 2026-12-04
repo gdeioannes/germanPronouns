@@ -104,6 +104,8 @@ export interface ExerciseVideo {
 	channel: string;
 	minutes: number;
 	lang?: string;
+	/** "topic": a real German video on the exercise's theme, not an explainer. */
+	kind?: 'topic';
 }
 
 export function courseNotes(help: { mistakes?: { wrong?: string; right?: string; why?: string }[] } | undefined): CourseNote[] {

@@ -3217,5 +3217,6 @@ export const TR: Record<string, string> = {
 	"In other languages ({n})": "Diğer dillerde ({n})",
 	"Forum": "Forum",
 	"A video that explains this": "Bunu anlatan bir video",
+	"A video on the same topic": "Aynı konuda bir video",
 	"{n} min on YouTube": "YouTube'da {n} dk",
 };

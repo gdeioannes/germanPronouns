@@ -3500,5 +3500,6 @@ export const UK: Record<string, string> = {
 	"In other languages ({n})": "Іншими мовами ({n})",
 	"Forum": "Форум",
 	"A video that explains this": "Відео, яке це пояснює",
+	"A video on the same topic": "Відео на ту саму тему",
 	"{n} min on YouTube": "{n} хв на YouTube",
 };
