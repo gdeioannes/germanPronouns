@@ -242,6 +242,7 @@ export function pictureCheck(c: Chapter): Exercise {
 			? 'Schreib jedes Wort mit der, die oder das. Nicht auf der Wörterseite nachsehen!'
 			: t('Write each word with der, die or das. No peeking at the word page.'),
 		kind: 'tags',
+		beside: true,
 		items: picked.map((w) => ({ image: w.image!, label: '', answer: w.de }))
 	};
 }

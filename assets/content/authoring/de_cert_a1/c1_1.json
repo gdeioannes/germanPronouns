@@ -980,7 +980,7 @@
               ]
             }
           ],
-          "trap": "Die Nominalgruppe hat keine Zeitform; die lieferst du. Nach nachdem steht in einem Text in der Vergangenheit das Plusquamperfekt; nach bevor / als dieselbe Vergangenheit wie im Hauptsatz; nach seit das Präsens.",
+          "trap": "Die Nominalgruppe hat keine Zeitform; die lieferst du. Nach nachdem steht in einem Text in der Vergangenheit das Plusquamperfekt; nach bevor / als dieselbe Vergangenheit wie im Hauptsatz; nach seit das Präsens, wenn der Zustand andauert (seit sie in Wien wohnt), das Perfekt bei einem Ereignis (seit sie umgezogen ist).",
           "check": {
             "q": "Nach der Abreise der Gäste räumten wir auf. → Nachdem die Gäste ____, räumten wir auf.",
             "options": [
@@ -1007,7 +1007,7 @@
           "en": {
             "text": "nach seiner Ankunft → nachdem er angekommen war (subject from the possessive; Plusquamperfekt after nachdem in a past narrative). bei Regen → wenn es regnet (impersonal es). wegen der Verspätung des Zuges → weil der Zug Verspätung hatte (subject from the genitive).",
             "title": "Restore subject and tense",
-            "trap": "the noun phrase has no tense; you supply it. After nachdem in a past text it is the Plusquamperfekt; after bevor / als it is the same past as the main clause; after seit it is the present."
+            "trap": "the noun phrase has no tense; you supply it. After nachdem in a past text it is the Plusquamperfekt; after bevor / als it is the same past as the main clause; after seit the present if the state goes on (seit sie in Wien wohnt), the Perfekt for an event (seit sie umgezogen ist)."
           }
         },
         {
@@ -1091,7 +1091,7 @@
       ],
       "remember": [
         "Präposition → ihre Konjunktion; Genitiv/Possessivartikel → Subjekt; Nomen → Verb; Zeitform ergänzen.",
-        "nachdem → Plusquamperfekt; seit → Präsens."
+        "nachdem → Plusquamperfekt; seit → Präsens (Zustand) oder Perfekt (Ereignis)."
       ],
       "vocab": [
         {
@@ -1178,7 +1178,7 @@
       "introEn": "The reverse of nominalisation: unpacking a dense noun phrase into a clause. Wegen des Regens → weil es regnete; nach dem Essen → nachdem wir gegessen hatten; trotz der Kälte → obwohl es kalt war; vor dem Abflug → bevor das Flugzeug abflog; durch tägliches Üben → indem man täglich übt; bei seiner Ankunft → als er ankam; seit ihrem Umzug → seitdem sie umgezogen ist; im Falle eines Brandes → falls ein Brand ausbricht; zur Verbesserung → um … zu verbessern; ohne Rücksicht → ohne Rücksicht zu nehmen. Each preposition has a conjunction twin, and the noun has a verb inside it; verbalising means restoring the subject (from the genitive or possessive), the tense (from context — nachdem takes the Plusquamperfekt), and the word order (verb last). Reading dense formal German is largely this operation done silently and fast, and it hinges on the conjunction or the preposition. Each item here gives you the nominal sentence and asks for the two decisive parts of the clause: the conjunction and the restored verb form — the hint names the verb; you choose its tense and place it last.",
       "rememberEn": [
         "Preposition → its conjunction; genitive/possessive → subject; noun → verb; add the tense.",
-        "nachdem → Plusquamperfekt; seit → Präsens."
+        "nachdem → Plusquamperfekt; seit → Präsens (a state) or Perfekt (an event)."
       ],
       "german": true
     }
@@ -1654,7 +1654,7 @@
         {
           "kind": "rule",
           "title": "Das reflexive Medium: verkauft sich, öffnet sich, liest sich",
-          "text": "Das Buch verkauft sich gut (es wird gut gekauft). Die Tür öffnet sich automatisch. Der Roman liest sich leicht. Das Problem erledigt sich von selbst. Eine kleine Gruppe von Verben; dem Subjekt geschieht die Handlung, ohne dass jemand Handelndes mitgedacht wird.",
+          "text": "Das Buch verkauft sich gut (es wird gut verkauft). Die Tür öffnet sich automatisch. Der Roman liest sich leicht. Das Problem erledigt sich von selbst. Eine kleine Gruppe von Verben; dem Subjekt geschieht die Handlung, ohne dass jemand Handelndes mitgedacht wird.",
           "examples": [
             {
               "de": "Der Text liest sich flüssig, und die Software installiert sich fast von allein.",
@@ -1986,7 +1986,7 @@
     "title": "Hören: Vorlesung",
     "help": {
       "hook": "Folge dem Gedankengang einer Vorlesung, während er sich entfaltet: die alte Sicht, die neuen Belege, das eigene Urteil des Redners, und das nach einmaligem Hören.",
-      "intro": "Der Beginn einer Vorlesung an der Universität, einmal gehört, zu der Frage, ob Sprache das Denken formt: die Frage (inwiefern …), die traditionelle Annahme (lange nahm man an, Sprache sei lediglich ein Werkzeug, im Konjunktiv I), die neueren Belege (neuere Studien legen jedoch nahe, dass …) mit drei nummerierten Beispielen, die eigene Einschätzung des Redners (ich halte diesen Einfluss für real, aber …) und der Plan für den zweiten Teil. Bei einer Vorlesung oder einem Vortrag kommt es darauf an, dem Gerüst der Argumentation zu folgen: Frage, Annahme, Gegenposition, Bewertung, Ausblick. Dazu gehört, die Verben zu hören, die jeden Schritt markieren: annehmen, nahelegen (vermuten lassen), vermuten, belegen, bewerten, ankündigen. Der Konjunktiv I markiert die wiedergegebene Ansicht (sei lediglich ein Werkzeug); der Indikativ, also die normale Verbform, markiert, was der Redner selbst vertritt; jedoch markiert die Wende.",
+      "intro": "Der Beginn einer Vorlesung an der Universität, einmal gehört, zu der Frage, ob Sprache das Denken formt: die Frage (inwiefern …), die traditionelle Annahme (lange nahm man an, Sprache sei lediglich ein Werkzeug, im Konjunktiv I), die neueren Belege (neuere Studien legen jedoch nahe, dass …) mit drei nummerierten Beispielen, die eigene Einschätzung des Redners (ich halte diesen Einfluss für real, aber …) und der Plan für den zweiten Teil. Bei einer Vorlesung oder einem Vortrag kommt es darauf an, dem Gerüst der Argumentation zu folgen: Frage, Annahme, Gegenposition, Bewertung, Ausblick. Dazu gehört, die Verben zu hören, die jeden Schritt markieren: annehmen, nahelegen (vermuten lassen), halten für, bewerten, eingehen auf. Der Konjunktiv I markiert die wiedergegebene Ansicht (sei lediglich ein Werkzeug); der Indikativ, also die normale Verbform, markiert, was der Redner selbst vertritt; jedoch markiert die Wende.",
       "tips": [
         {
           "kind": "rule",
@@ -2125,14 +2125,14 @@
       ],
       "remember": [
         "Frage, Annahme (Konjunktiv), jedoch, Bewertung, Ausblick.",
-        "nahelegen, vermuten, halten für: Nach dem Grad der Sicherheit des Redners wird gefragt."
+        "nahelegen, annehmen, halten für: Nach dem Grad der Sicherheit des Redners wird gefragt."
       ],
       "exam": "Ausschnitte aus Vorlesungen mit Detailfragen sind ein üblicher Hörtext in der C1-Prüfung, und an jeder deutschen Universität sowieso.",
       "hookEn": "Follow a lecture's argument as it unfolds — the old view, the new evidence, the speaker's own verdict — after hearing it once.",
-      "introEn": "A university lecture opening — heard once — on whether language shapes thought: the question (inwiefern …), the traditional assumption (lange nahm man an, Sprache sei lediglich ein Werkzeug — Konjunktiv I), the newer evidence (neuere Studien legen jedoch nahe, dass …) with three numbered examples, the speaker's own assessment (ich halte diesen Einfluss für real, aber …), and the plan for the second part. In a lecture or a talk the skill is following the argument's scaffolding — Frage, Annahme, Gegenposition, Bewertung, Ausblick — and hearing the verbs that mark each: annehmen, nahelegen (suggest), vermuten, belegen, bewerten, ankündigen. The Konjunktiv I marks the view being reported (sei lediglich ein Werkzeug); the indicative marks what the speaker holds; jedoch marks the turn.",
+      "introEn": "A university lecture opening — heard once — on whether language shapes thought: the question (inwiefern …), the traditional assumption (lange nahm man an, Sprache sei lediglich ein Werkzeug — Konjunktiv I), the newer evidence (neuere Studien legen jedoch nahe, dass …) with three numbered examples, the speaker's own assessment (ich halte diesen Einfluss für real, aber …), and the plan for the second part. In a lecture or a talk the skill is following the argument's scaffolding — Frage, Annahme, Gegenposition, Bewertung, Ausblick — and hearing the verbs that mark each: annehmen, nahelegen (suggest), halten für, bewerten, eingehen auf. The Konjunktiv I marks the view being reported (sei lediglich ein Werkzeug); the indicative marks what the speaker holds; jedoch marks the turn.",
       "rememberEn": [
         "Frage – Annahme (Konjunktiv) – jedoch – Bewertung – Ausblick.",
-        "nahelegen, vermuten, halten für: the speaker's degree of certainty is a question."
+        "nahelegen, annehmen, halten für: the speaker's degree of certainty is a question."
       ],
       "examEn": "Lecture excerpts with detail questions are a standard listening text in the C1 exam — and at any German university.",
       "german": true
@@ -2619,7 +2619,7 @@
     ],
     "title": "Konnektoren (insofern/sofern/zumal/geschweige denn)",
     "help": {
-      "intro": "Konnektoren, also Verbindungswörter, die für präzises, formelles Deutsch stehen. sofern (vorausgesetzt, dass; formell): Ich helfe dir, sofern ich Zeit habe; es nennt eine Bedingung als Voraussetzung. soweit (in dem Umfang, wie): soweit ich weiß; soweit die Daten reichen. zumal (vor allem weil, umso mehr, als): Wir sollten das Angebot annehmen, zumal es günstig ist: Es fügt einen weiteren Grund hinzu, der einen schon genannten Punkt verstärkt. insofern (in dieser Hinsicht), allein als Adverb (Insofern hast du recht) oder im Paar insofern …, als … (in dem Maße, wie): Die Studie ist wichtig, insofern sie als Erste diese Frage stellt: als leitet die Hinsicht ein, in der die Aussage gilt. geschweige denn (und schon gar nicht) folgt auf eine Verneinung oder ein „kaum“ und nennt das Größere, das noch weniger der Fall ist: Er kann kaum Deutsch lesen, geschweige denn schreiben: Es hat kein eigenes Verb und wiederholt den Bau des Vorangehenden. Und indem, zur Festigung: Man lernt eine Sprache, indem man sie benutzt (dadurch, dass). Alle schicken das Verb ans Ende, außer dem Adverb insofern. Zeitungskommentare, wissenschaftliche Texte und formelle Briefe stützen sich auf genau diese Wörter.",
+      "intro": "Konnektoren, also Verbindungswörter, die für präzises, formelles Deutsch stehen. sofern (vorausgesetzt, dass; formell): Ich helfe dir, sofern ich Zeit habe; es nennt eine Bedingung als Voraussetzung. soweit (in dem Umfang, wie): soweit ich weiß; soweit die Daten reichen. zumal (vor allem weil, umso mehr, als): Wir sollten das Angebot annehmen, zumal es günstig ist: Es fügt einen weiteren Grund hinzu, der einen schon genannten Punkt verstärkt. insofern (in dieser Hinsicht), allein als Adverb (Insofern hast du recht) oder im Paar insofern …, als … (in dem Maße, wie): Die Studie ist wichtig, insofern sie als Erste diese Frage stellt: als leitet die Hinsicht ein, in der die Aussage gilt. geschweige denn (und schon gar nicht) folgt auf eine Verneinung oder ein „kaum“ und nennt das Größere, das noch weniger der Fall ist: Er kann kaum Deutsch lesen, geschweige denn schreiben: Es hat kein eigenes Verb und wiederholt den Bau des Vorangehenden. Und indem, zur Festigung: Man lernt eine Sprache, indem man sie benutzt (dadurch, dass). Alle mit eigenem Verb schicken es ans Ende, außer dem Adverb insofern. Zeitungskommentare, wissenschaftliche Texte und formelle Briefe stützen sich auf genau diese Wörter.",
       "tips": [
         {
           "kind": "rule",
@@ -2846,7 +2846,7 @@
       ],
       "remember": [
         "sofern = vorausgesetzt; soweit = in dem Umfang, wie; zumal = vor allem weil; insofern (als) = in dem Maße, wie; geschweige denn = und schon gar nicht.",
-        "Alle mit dem Verb am Ende, außer dem Adverb insofern."
+        "Alle mit eigenem Verb: Verb am Ende, außer dem Adverb insofern."
       ],
       "vocab": [
         {
@@ -2929,10 +2929,10 @@
       ],
       "hook": "Mit sofern, zumal und geschweige denn stellst du Bedingungen, stapelst Gründe und sagst „und schon gar nicht“ so, wie es anspruchsvolle deutsche Prosa tut.",
       "hookEn": "Sofern, zumal and geschweige denn let you set conditions, stack reasons and say 'let alone' the way serious German prose does.",
-      "introEn": "Four connectors that mark precise, formal German. sofern (provided that, if — formal): Ich helfe dir, sofern ich Zeit habe; it states a condition as a requirement. soweit (as far as, insofar as): soweit ich weiß; soweit die Daten reichen. zumal (especially since, all the more because): Wir sollten das Angebot annehmen, zumal es günstig ist — it adds a further reason that strengthens a point already made. insofern (in that respect), used alone as an adverb (Insofern hast du recht) or in the pair insofern …, als … (in so far as): Die Studie ist wichtig, insofern sie als Erste diese Frage stellt — als introduces the respect in which the claim holds. geschweige denn (let alone) follows a negative or a \"kaum\" and names the bigger thing that is even less the case: Er kann kaum Deutsch lesen, geschweige denn schreiben — it takes no verb of its own and repeats the structure of what precedes. And indem, consolidated: Man lernt eine Sprache, indem man sie benutzt (by). All send the verb to the end except adverbial insofern. Newspaper commentary, academic texts and formal letters lean on exactly these.",
+      "introEn": "Connectors, that is linking words, that mark precise, formal German. sofern (provided that, if — formal): Ich helfe dir, sofern ich Zeit habe; it states a condition as a requirement. soweit (as far as, insofar as): soweit ich weiß; soweit die Daten reichen. zumal (especially since, all the more because): Wir sollten das Angebot annehmen, zumal es günstig ist — it adds a further reason that strengthens a point already made. insofern (in that respect), used alone as an adverb (Insofern hast du recht) or in the pair insofern …, als … (in so far as): Die Studie ist wichtig, insofern sie als Erste diese Frage stellt — als introduces the respect in which the claim holds. geschweige denn (let alone) follows a negative or a \"kaum\" and names the bigger thing that is even less the case: Er kann kaum Deutsch lesen, geschweige denn schreiben — it takes no verb of its own and repeats the structure of what precedes. And indem, consolidated: Man lernt eine Sprache, indem man sie benutzt (by). All that take a verb of their own send it to the end, except adverbial insofern. Newspaper commentary, academic texts and formal letters lean on exactly these.",
       "rememberEn": [
         "sofern = provided; soweit = as far as; zumal = especially since; insofern (als) = in so far as; geschweige denn = let alone.",
-        "All verb-last, except adverbial insofern."
+        "All with a verb of their own: verb-last, except adverbial insofern."
       ],
       "german": true
     }
@@ -3715,8 +3715,8 @@
           "text": "Frag dich bei jeder Verknüpfung: Welche der neun ist es? Und dann: Nebensatz, Adverb oder Nominalgruppe? Wechsle die Spalte von Satz zu Satz: Genau dieser Wechsel klingt nach geschliffener Prosa.",
           "examples": [
             {
-              "de": "Obwohl … / Dennoch … / Trotz … — three sentences, three columns, one idea.",
-              "en": "vary the form",
+              "de": "Obwohl … / Dennoch … / Trotz …: drei Sätze, drei Spalten, ein Gedanke.",
+              "en": "Obwohl … / Dennoch … / Trotz …: three sentences, three columns, one idea.",
               "focus": [
                 "Obwohl",
                 "Dennoch",
@@ -4014,7 +4014,7 @@
             "whyEn": "zufolge stands after its noun and takes the dative: dem Wetterbericht zufolge."
           },
           "en": {
-            "text": "seitens / vonseiten der Regierung (on the part of) · angesichts der Lage (in view of) · hinsichtlich / bezüglich / in Bezug auf (+Akk) der Kosten (regarding) · laut Bericht / gemäß den Vorschriften (+Dat) / dem Bericht zufolge (according to).",
+            "text": "seitens / vonseiten der Regierung (on the part of) · angesichts der Lage (in view of) · hinsichtlich / bezüglich der Kosten, in Bezug auf die Kosten (+Akk) (regarding) · laut Bericht / gemäß den Vorschriften (+Dat) / dem Bericht zufolge (according to).",
             "title": "Source, view, regard",
             "trap": "Three \"according to\"s, three grammars: laut takes the dative or the genitive and usually a bare noun (laut Bericht, laut dem Bericht / laut des Berichts); gemäß takes the dative (gemäß den Vorschriften); zufolge comes after its noun with the dative (dem Bericht zufolge). Hinsichtlich and bezüglich are interchangeable; bezüglich is the letter-writer's choice."
           }
@@ -4629,7 +4629,7 @@
     "title": "Lesen: Wissenschaft",
     "help": {
       "hook": "Lies einen populärwissenschaftlichen Artikel darüber, warum Musik uns bewegt, und unterscheide, was die Forschung gezeigt hat und was sie nur vermutet.",
-      "intro": "Ein populärwissenschaftlicher Text darüber, warum Musik uns bewegt: Vermutungen der Forschenden (Forscher vermuten, dass …), ein Mechanismus (das Gehirn schüttet Dopamin aus), ein Vergleich (ähnlich wie beim Essen), eine weitere Überraschung (erstaunlicherweise …), praktische Anwendungen und ein Vorbehalt zum Stand der Forschung (die Forschung steht erst am Anfang). Wissenschaftsseiten sind voll von solchen Texten; es kommt darauf an, das Behauptete vom Vermuteten zu trennen (vermuten, nahelegen, es scheint) und den Vergleich und den Vorbehalt zu erfassen, denn die tragen die eigentliche Information. Der Wortschatz ist der dieses Abschnitts: vermuten, aktivieren, zuständig für, ausschütten, vergleichbar mit, am Anfang stehen, dazu das Satzadverb interessanterweise, ein Adverb also, das den ganzen Satz bewertet und die Tatsache anzeigt, die der Autor am bemerkenswertesten findet.",
+      "intro": "Ein populärwissenschaftlicher Text darüber, warum Musik uns bewegt: Vermutungen der Forschenden (Forscher vermuten, dass …), ein Mechanismus (das Gehirn schüttet Dopamin aus), ein Vergleich (ähnlich wie beim Essen), eine weitere Überraschung (erstaunlicherweise …), praktische Anwendungen und ein Vorbehalt zum Stand der Forschung (die Forschung steht erst am Anfang). Wissenschaftsseiten sind voll von solchen Texten; es kommt darauf an, das Behauptete vom Vermuteten zu trennen (vermuten, es scheint, offenbar) und den Vergleich und den Vorbehalt zu erfassen, denn die tragen die eigentliche Information. Der Wortschatz ist der dieses Abschnitts: vermuten, aktivieren, zuständig für, ausschütten, ähnlich wie, am Anfang stehen, dazu das Satzadverb interessanterweise, ein Adverb also, das den ganzen Satz bewertet und die Tatsache anzeigt, die der Autor am bemerkenswertesten findet.",
       "tips": [
         {
           "kind": "rule",
@@ -4760,7 +4760,7 @@
       ],
       "exam": "Populärwissenschaftliche Texte mit Detailfragen sind ein üblicher Lesetext in der C1-Prüfung, und in jeder Wochenendzeitung sowieso.",
       "hookEn": "Read a popular-science article on why music moves us and tell what researchers have shown from what they only suspect.",
-      "introEn": "A popular-science text on why music moves us — researchers' suppositions (Forscher vermuten, dass …), a mechanism (das Gehirn schüttet Dopamin aus), a comparison (ähnlich wie beim Essen), a further surprise (erstaunlicherweise …), practical applications, and a caveat about the state of research (die Forschung steht erst am Anfang). Science pages are full of texts like this; the skill is separating what is asserted from what is supposed (vermuten, nahelegen, es scheint) and catching the comparison and the caveat, which carry the real information. The vocabulary is the module's: vermuten, aktivieren, zuständig für, ausschütten, vergleichbar mit, am Anfang stehen — and the sentence adverb interessanterweise, which signals the fact the author finds most notable.",
+      "introEn": "A popular-science text on why music moves us — researchers' suppositions (Forscher vermuten, dass …), a mechanism (das Gehirn schüttet Dopamin aus), a comparison (ähnlich wie beim Essen), a further surprise (erstaunlicherweise …), practical applications, and a caveat about the state of research (die Forschung steht erst am Anfang). Science pages are full of texts like this; the skill is separating what is asserted from what is supposed (vermuten, es scheint, offenbar) and catching the comparison and the caveat, which carry the real information. The vocabulary is the module's: vermuten, aktivieren, zuständig für, ausschütten, ähnlich wie, am Anfang stehen — and the sentence adverb interessanterweise, which signals the fact the author finds most notable.",
       "rememberEn": [
         "vermuten ≠ belegen: sort every claim by its verb.",
         "Comparison (ähnlich wie) and caveat (am Anfang stehen) are the question targets."
@@ -5557,7 +5557,7 @@
     "title": "Diktat: Wissenschaftssprache",
     "help": {
       "hook": "Schule dein Ohr für das Deutsch der Wissenschaft, von langen Genitivketten bis zu riesigen Komposita, damit du einen Satz aus der Vorlesung richtig aufschreiben kannst.",
-      "intro": "Zwölf Sätze wissenschaftliches Deutsch als Diktat. Sie enthalten genau das, woran das Ohr bei formellen Texten scheitert: Genitivketten (die Auswertung der Ergebnisse der Untersuchung; die Kosten des Verfahrens; die Zahl der Teilnehmenden; der Bericht des Forschungsteams), Komposita, also zusammengesetzte Nomen, mit und ohne Fugen-s (Forschungsergebnisse, Prüfungsordnung, Auswertungsverfahren, Universitätsleitung, Semesterende), die formellen Präpositionen, die einen Genitiv ankündigen (hinsichtlich, angesichts, mangels, seitens, zwecks) sowie laut mit bloßem Nomen (laut Prüfungsordnung), Formen des Passiversatzes, die also das Passiv ersetzen (ist einzureichen, sind vorzulegen, lässt sich überprüfen, lässt sich erkennen), und zwei Partizipialgruppen, die durch ein Komma abgetrennt sind (Von den Ergebnissen überrascht, …; Kurz vor Semesterende veröffentlicht, …). Tipp jeden Satz erst, wenn du ihn ganz gehört hast; der Artikel am Anfang einer Nominalgruppe verrät dir den Kasus von allem, was folgt.",
+      "intro": "Dreißig Sätze wissenschaftliches Deutsch als Diktat. Sie enthalten genau das, woran das Ohr bei formellen Texten scheitert: Genitivketten (die Auswertung der Ergebnisse der Untersuchung; die Kosten des Verfahrens; die Zahl der Teilnehmenden; der Bericht des Forschungsteams), Komposita, also zusammengesetzte Nomen, mit und ohne Fugen-s (Forschungsergebnisse, Prüfungsordnung, Auswertungsverfahren, Universitätsleitung, Semesterende), die formellen Präpositionen, die einen Genitiv ankündigen (hinsichtlich, angesichts, mangels, seitens, zwecks) sowie laut mit bloßem Nomen (laut Prüfungsordnung), Formen des Passiversatzes, die also das Passiv ersetzen (ist einzureichen, sind vorzulegen, lässt sich überprüfen, lässt sich erkennen), und zwei Partizipialgruppen, die durch ein Komma abgetrennt sind (Von den Ergebnissen überrascht, …; Kurz vor Semesterende veröffentlicht, …). Tipp jeden Satz erst, wenn du ihn ganz gehört hast; der Artikel am Anfang einer Nominalgruppe verrät dir den Kasus von allem, was folgt.",
       "tips": [
         {
           "kind": "rule",
@@ -5752,7 +5752,7 @@
       ],
       "exam": "In der C1-Prüfung zählen beim Schreiben korrekte Genitive, Komposita und formelle Präpositionen: Das Diktat übt genau diese Schreibung.",
       "hookEn": "Train your ear for academic German, from long genitive chains to giant compounds, so you can write down a lecture sentence correctly.",
-      "introEn": "Twelve sentences of academic German, dictated. They contain exactly the features that trip up the ear in formal texts: genitive chains (die Auswertung der Ergebnisse der Untersuchung; die Kosten des Verfahrens; die Zahl der Teilnehmenden; der Bericht des Forschungsteams), compounds with and without a linking -s- (Forschungsergebnisse, Prüfungsordnung, Auswertungsverfahren, Universitätsleitung, Semesterende), the formal prepositions that announce a genitive (hinsichtlich, angesichts, mangels, seitens, zwecks) and laut with a bare noun (laut Prüfungsordnung), passive substitutes (ist einzureichen, sind vorzulegen, lässt sich überprüfen, lässt sich erkennen) and two participial clauses set off by a comma (Von den Ergebnissen überrascht, …; Kurz vor Semesterende veröffentlicht, …). Type each sentence after hearing it whole; the article at the start of a noun phrase tells you the case of everything that follows.",
+      "introEn": "Thirty sentences of academic German, dictated. They contain exactly the features that trip up the ear in formal texts: genitive chains (die Auswertung der Ergebnisse der Untersuchung; die Kosten des Verfahrens; die Zahl der Teilnehmenden; der Bericht des Forschungsteams), compounds with and without a linking -s- (Forschungsergebnisse, Prüfungsordnung, Auswertungsverfahren, Universitätsleitung, Semesterende), the formal prepositions that announce a genitive (hinsichtlich, angesichts, mangels, seitens, zwecks) and laut with a bare noun (laut Prüfungsordnung), passive substitutes (ist einzureichen, sind vorzulegen, lässt sich überprüfen, lässt sich erkennen) and two participial clauses set off by a comma (Von den Ergebnissen überrascht, …; Kurz vor Semesterende veröffentlicht, …). Type each sentence after hearing it whole; the article at the start of a noun phrase tells you the case of everything that follows.",
       "rememberEn": [
         "Article first, case follows; -s / -es on masculine and neuter genitives.",
         "Compounds are one word; formal prepositions take the genitive; a participial group is followed by a comma."
@@ -6422,7 +6422,7 @@
     "title": "Lesen: Sprachbausteine-Cloze",
     "help": {
       "hook": "Füll Lücken in anspruchsvollem Wissenschaftsdeutsch, indem du zuerst die Form und dann die Bedeutung prüfst: eine Methode, die dich selten im Stich lässt.",
-      "intro": "Ein Lückentext zu einem wissenschaftlichen Text in voller Länge: acht Lücken mit je vier Möglichkeiten. Die Lücken sitzen dort, wo formelles Deutsch am schwersten ist: Verben (Bedeutung, Zeit, Modus), Modalverben, Konnektoren, Angaben der Zeit, des Grundes, der Art und Weise und des Ortes, Pronomen. Jede Lücke löst du in zwei Schritten: zuerst die Grammatik (welche Wortart und Form verlangt die Stelle: ein Verb im Präteritum passend zu seinen Nachbarn? eine Konjunktion, weil das Verb am Ende steht? ein Gradadverb in einem Relativsatz?), dann die Bedeutung (welche der übrig gebliebenen Möglichkeiten passt zur Argumentation: ein Zugeständnis, weil der nächste Satz „bleibt offen“ sagt?). Funktionsverbgefüge, also feste Verbindungen aus Nomen und einem bedeutungsarmen Verb, sind besonders beliebt (legen … nahe, stellen … in Frage, ziehen … in Betracht): Lern das Funktionsverb. Auch die Einheit der Zeit wird oft geprüft: Eine Erzählung im Präteritum will Präteritum, das Plusquamperfekt nur für den früheren Schritt. Und der Konjunktiv markiert wiedergegebene Behauptungen (man vermutet, dass … sei / werde): Achte darauf.",
+      "intro": "Ein Lückentext zu einem wissenschaftlichen Text in voller Länge: acht Lücken mit je vier Möglichkeiten. Die Lücken sitzen dort, wo formelles Deutsch am schwersten ist: Verben (Bedeutung, Zeit), Funktionsverbgefüge, Konnektoren und ein Gradadverb. Jede Lücke löst du in zwei Schritten: zuerst die Grammatik (welche Wortart und Form verlangt die Stelle: ein Verb im Präteritum passend zu seinen Nachbarn? eine Konjunktion, weil das Verb am Ende steht? ein Gradadverb in einem Relativsatz?), dann die Bedeutung (welche der übrig gebliebenen Möglichkeiten passt zur Argumentation: ein Zugeständnis, weil der Hauptsatz danach „bleibt … offen“ sagt?). Funktionsverbgefüge, also feste Verbindungen aus Nomen und einem bedeutungsarmen Verb, sind besonders beliebt (legen … nahe, stellen … in Frage, ziehen … in Betracht): Lern das Funktionsverb. Auch die Einheit der Zeit wird oft geprüft: Eine Erzählung im Präteritum will Präteritum, das Plusquamperfekt nur für den früheren Schritt. Und nach „man vermutet, dass“ steht für einen allgemeinen Mechanismus das Präsens: Achte darauf.",
       "tips": [
         {
           "kind": "rule",
@@ -6529,7 +6529,7 @@
         {
           "kind": "rule",
           "title": "Dann die Bedeutung: die Beziehung zu den Nachbarn",
-          "text": "„bleibt die Frage offen“ nach der Lücke → Zugeständnis (wenngleich), nicht Bedingung (sofern) oder Verstärkung (zumal). „jedoch“ im Satz → die Lücke ist nicht noch ein Wort für den Gegensatz. Lies auf jeder Seite einen Satz.",
+          "text": "„bleibt die Frage nach dem Mechanismus offen“ nach der Lücke → Zugeständnis (wenngleich), nicht Bedingung (sofern) oder Verstärkung (zumal). „jedoch“ im Satz → die Lücke ist nicht noch ein Wort für den Gegensatz. Lies auf jeder Seite einen Satz.",
           "examples": [
             {
               "de": "Die Theorie galt lange als gesichert. Neuere Daten zeigen jedoch, dass sie nur für Erwachsene gilt.",
@@ -6558,14 +6558,14 @@
             "whyEn": "The second clause limits the first, so you need a concession (although); zumal would strengthen and sofern would set a condition."
           },
           "en": {
-            "text": "'bleibt die Frage offen' after the gap → concession (wenngleich), not condition (sofern) or strengthening (zumal). 'jedoch' in the sentence → the gap is not another contrast word. Read one sentence on each side.",
+            "text": "'bleibt die Frage nach dem Mechanismus offen' after the gap → concession (wenngleich), not condition (sofern) or strengthening (zumal). 'jedoch' in the sentence → the gap is not another contrast word. Read one sentence on each side.",
             "title": "Then meaning: the relation to the neighbours"
           }
         },
         {
           "kind": "mnemonic",
           "title": "Zeit: Folge den Nachbarn",
-          "text": "lasen … kannten (beide Präteritum); lesen gelernt hatten (Plusquamperfekt: Sie hatten es vorher gelernt). Eine Zeit für die Linie, einen Schritt zurück für das frühere Ereignis. Und nach „man vermutet, dass“ bleibt ein allgemeiner Mechanismus im Präsens.",
+          "text": "schliefen … erinnerten sich … (beide Präteritum); wach geblieben waren (Plusquamperfekt: Sie waren vorher wach geblieben). Eine Zeit für die Linie, einen Schritt zurück für das frühere Ereignis. Und nach „man vermutet, dass“ bleibt ein allgemeiner Mechanismus im Präsens.",
           "examples": [
             {
               "de": "Kinder, die früh lasen, kannten später mehr Wörter als jene, die erst spät lesen gelernt hatten.",
@@ -6596,7 +6596,7 @@
             "whyEn": "The line is in the Präteritum, and the earlier step goes one tense back: Plusquamperfekt."
           },
           "en": {
-            "text": "lasen … kannten (both Präteritum); lesen gelernt hatten (Plusquamperfekt: they had learnt it before). One tense for the line, one step back for the earlier event. And after \"man vermutet, dass\" a general mechanism stays in the Präsens.",
+            "text": "schliefen … erinnerten sich … (both Präteritum); wach geblieben waren (Plusquamperfekt: they had stayed awake before). One tense for the line, one step back for the earlier event. And after \"man vermutet, dass\" a general mechanism stays in the Präsens.",
             "title": "Tense: follow the neighbours"
           }
         }
@@ -6607,7 +6607,7 @@
       ],
       "exam": "Ein wissenschaftlicher Lückentext zu Verben, Konnektoren und festen Wendungen ist eine übliche Leseaufgabe in der C1-Prüfung.",
       "hookEn": "Fill gaps in demanding academic German by checking the form first and the meaning second, a method that rarely lets you down.",
-      "introEn": "A cloze on a full-length academic text: eight gaps, four options each. The gaps sit where formal German is hardest: verbs (meaning, tense, mood), modal verbs, connectors, temporal/causal/modal/local phrases, pronouns. Each gap is solved in two steps: grammar first (what word class and form does the slot demand — a verb in the Präteritum to match its neighbours? a subordinating conjunction because the verb is at the end? an adverb of degree inside a relative clause?), then meaning (which of the survivors fits the argument — concession because the next clause says 'bleibt offen'?). Funktionsverbgefüge are a favourite (legen … nahe, stellen … in Frage, ziehen … in Betracht): learn the light verb. Tense consistency is another: a Präteritum narrative wants Präteritum, with the Plusquamperfekt only for the earlier step. And the Konjunktiv marks reported claims (man vermutet, dass … sei / werde) — watch for it.",
+      "introEn": "A cloze on a full-length academic text: eight gaps, four options each. The gaps sit where formal German is hardest: verbs (meaning, tense), light-verb phrases, connectors and an adverb of degree. Each gap is solved in two steps: grammar first (what word class and form does the slot demand — a verb in the Präteritum to match its neighbours? a subordinating conjunction because the verb is at the end? an adverb of degree inside a relative clause?), then meaning (which of the survivors fits the argument — concession because the main clause after it says 'bleibt … offen'?). Funktionsverbgefüge are a favourite (legen … nahe, stellen … in Frage, ziehen … in Betracht): learn the light verb. Tense consistency is another: a Präteritum narrative wants Präteritum, with the Plusquamperfekt only for the earlier step. And after „man vermutet, dass“ a general mechanism takes the present tense — watch for it.",
       "rememberEn": [
         "Form first (verb position, tense, word class), then sense.",
         "nahelegen = legen … nahe; the cloze loves light verbs."
@@ -7013,7 +7013,7 @@
         "Nominalisiere, wo es kürzt; lös den dritten Genitiv einer Kette auf.",
         "Thema, Behauptung, Belege, Schluss, und nichts Eigenes."
       ],
-      "exam": "Eine schriftliche Quelle zusammenzufassen ist die Aufgabe, auf der das Schreiben auf C1 aufbaut, und die eine Fähigkeit, die jeder Bürojob in Deutschland stillschweigend voraussetzt.",
+      "exam": "Eine schriftliche Quelle zusammenzufassen ist die Aufgabe, auf der das Schreiben auf C1 aufbaut, und eine Fähigkeit, die jeder Bürojob in Deutschland stillschweigend voraussetzt.",
       "mistakes": [
         {
           "wrong": "Der Autor sagt, die Maßnahme ist wirkungslos. Das finde ich auch.",
@@ -7470,7 +7470,7 @@
         {
           "kind": "rule",
           "title": "Position 1 oder Position 0?",
-          "text": "zwar, einerseits/andererseits, weder/noch, entweder (wahlweise), zum einen/zum anderen und desto besetzen Position 1: Das Verb kommt als Nächstes. aber, oder, sondern und sowohl … als auch stehen auf Position 0: Subjekt und Verb behalten ihre normale Reihenfolge.",
+          "text": "zwar, einerseits/andererseits, weder/noch, zum einen/zum anderen und desto besetzen Position 1: Das Verb kommt als Nächstes. aber, oder, sondern und meist auch entweder stehen auf Position 0: Subjekt und Verb behalten ihre normale Reihenfolge.",
           "examples": [
             {
               "de": "Weder hat die Firma reagiert, noch hat sie die Unterlagen zurückgeschickt.",
@@ -7521,7 +7521,7 @@
             ]
           },
           "en": {
-            "text": "zwar, einerseits/andererseits, weder/noch, entweder (optionally), zum einen/zum anderen and desto occupy position 1: the verb comes next. aber, oder, sondern and sowohl … als auch stand at position 0: subject and verb keep their normal order.",
+            "text": "zwar, einerseits/andererseits, weder/noch, zum einen/zum anderen and desto occupy position 1: the verb comes next. aber, oder, sondern and usually entweder stand at position 0: subject and verb keep their normal order.",
             "title": "Position 1 or position 0?",
             "trap": "aber cannot take position 1 of a clause: *aber lässt sie Fragen offen. Put it in the middle (sie lässt aber Fragen offen) or use jedoch / allerdings, which can stand at position 1."
           }
@@ -7822,7 +7822,7 @@
         "today": "Die Wortstellung jedes Paars und welches Verb sich nach weder … noch richtet."
       },
       "hookEn": "Master zwar … aber, weder … noch and je … desto, including the word order that trips up even advanced speakers.",
-      "introEn": "Two-part connectors (zweiteilige Konnektoren) frame a pair of words, phrases or clauses and make the relation between them explicit: zwar … aber (concession), einerseits … andererseits (weighing), nicht nur … sondern auch and sowohl … als auch (addition), weder … noch (double negation), entweder … oder (alternative), je … desto/umso (proportion), teils … teils, bald … bald, mal … mal (alternation), zum einen … zum anderen (listing reasons). Here the difficulty is not the meaning but the word order: zwar, einerseits, weder, je and desto count as the first position of their clause, so the verb follows immediately (Weder hat die Firma reagiert, noch hat sie …), whereas aber, oder and sondern stand outside the clause and leave normal order intact (…, oder Ihr Antrag wird nicht bearbeitet). The je-part is a subordinate clause with the verb at the end; the desto-part is a main clause with the verb right after the comparative.",
+      "introEn": "Two-part connectors (zweiteilige Konnektoren) frame a pair of words, phrases or clauses and make the relation between them explicit: zwar … aber (concession), einerseits … andererseits (weighing), nicht nur … sondern auch and sowohl … als auch (addition), weder … noch (double negation), entweder … oder (alternative), je … desto/umso (proportion), teils … teils, bald … bald, mal … mal (alternation), zum einen … zum anderen (listing reasons). Here the difficulty is not the meaning but the word order: zwar, einerseits, weder and desto count as the first position of their clause, so the verb follows immediately (Weder hat die Firma reagiert, noch hat sie …), whereas aber, oder and sondern stand outside the clause and leave normal order intact (…, oder Ihr Antrag wird nicht bearbeitet). The je-part is a subordinate clause with the verb at the end; the desto-part is a main clause with the verb right after the comparative.",
       "rememberEn": [
         "weder, einerseits, zwar, zum einen, desto + comparative: the verb comes right after them.",
         "aber, oder, sondern: normal word order after them.",
@@ -8185,7 +8185,7 @@
         {
           "wrong": "eine Entscheidung machen",
           "right": "eine Entscheidung treffen",
-          "why": "Englisch heißt es „make a decision“; das Deutsche nimmt treffen (formell auch fällen).",
+          "why": "Im Englischen heißt es „make a decision“; das Deutsche nimmt treffen (formell auch fällen).",
           "whyEn": "English make a decision; German uses treffen (formally also fällen)."
         }
       ],
@@ -8269,7 +8269,7 @@
     ],
     "title": "Wortschatz",
     "help": {
-      "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 406 Karten, davon 226 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+      "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 889 Karten, davon 492 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
       "tips": [
         {
           "kind": "rule",
@@ -8406,7 +8406,7 @@
       ],
       "hook": "Lern die Sprache der Forschung und des formellen Schreibens, mit Artikeln, Pluralformen und den Verben, die zu jedem Nomen gehören.",
       "hookEn": "Learn the language of research and formal writing with articles, plurals and the verbs each noun goes with.",
-      "introEn": "Every word this module's exercises use, on one deck of flashcards: 406 cards, 226 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+      "introEn": "Every word this module's exercises use, on one deck of flashcards: 889 cards, 492 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
       "rememberEn": [
         "Never say a noun without its article, not even in your head.",
         "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -8499,7 +8499,7 @@
         {
           "kind": "warning",
           "title": "Gleicher letzter Teil, gleicher Artikel, auch wenn es seltsam aussieht",
-          "text": "die Wärmflasche ist ein Gummibeutel und gar keine Flasche, aber sie endet auf die Flasche und ist deshalb feminin. das Kopfkissen und das Klemmbrett richten sich nach das Kissen und das Brett. Vertrau dem letzten Wort, nicht dem Aussehen des Gegenstands.",
+          "text": "die Wärmflasche ist ein Gummibeutel und gar keine Flasche, aber sie endet auf „-flasche“ und ist deshalb feminin. das Kopfkissen und das Klemmbrett richten sich nach dem Kissen und dem Brett. Vertrau dem letzten Wort, nicht dem Aussehen des Gegenstands.",
           "examples": [
             {
               "de": "die Wärmflasche",
@@ -8528,7 +8528,7 @@
             "whyEn": "The last part is die Tasse, so it is die Schnabeltasse."
           },
           "en": {
-            "text": "die Wärmflasche is a rubber bag, not a bottle at all, but it ends in die Flasche, so it is feminine. das Kopfkissen and das Klemmbrett follow das Kissen and das Brett. Trust the last word, not what the object looks like.",
+            "text": "die Wärmflasche is a rubber bag, not a bottle at all, but it ends in -flasche, so it is feminine. das Kopfkissen and das Klemmbrett follow das Kissen and das Brett. Trust the last word, not what the object looks like.",
             "title": "Same last part, same article — even when it looks odd"
           }
         },
@@ -9953,8 +9953,8 @@
         ],
         "exam": "Kulturgeschichtliche Essays mit Fragen zu Argumentation und Textaufbau sind ein typischer Lesetext in der C1-Prüfung.",
         "examEn": "Cultural-history essays with questions on argument and structure are a typical reading text in the C1 exam.",
-        "hook": "Die Grimms sammelten ihre Märchen nicht bei Bauern am Herd, sondern bei jungen Frauen im Wohnzimmer, und manche erzählten auf Französisch. Lies, wie die Legende entstand.",
-        "hookEn": "The Grimms did not collect their tales from peasants by the hearth but from young women in the living room, and some told them in French. Read how the legend arose.",
+        "hook": "Die Grimms sammelten ihre Märchen nicht bei Bauern am Herd, sondern bei jungen Frauen im Wohnzimmer, und in manchem Haus sprach man noch Französisch. Lies, wie die Legende entstand.",
+        "hookEn": "The Grimms did not collect their tales from peasants by the hearth but from young women in the living room, and in some of those houses French was still spoken. Read how the legend arose.",
         "german": true
       },
       "category": "Culture",
@@ -10240,8 +10240,8 @@
       "subjectColumnLabel": "Frage",
       "level": "C1.1",
       "help": {
-        "intro": "Ein wissenschaftsgeschichtlicher Essay von etwa 740 Wörtern über die Idee, die jede deutsche Universität für sich in Anspruch nimmt: die Einheit von Forschung und Lehre, Bildung durch Wissenschaft, Einsamkeit und Freiheit. Sie trägt den Namen Wilhelm von Humboldts, der 1810 die Berliner Universität gründete. Der Text zeigt, dass diese Idee in ihrer heutigen Form erst hundert Jahre später erfunden wurde, als eine vergessene Denkschrift Humboldts wieder auftauchte, und fragt, warum ein Mythos so wirksam sein kann. Sprachlich ist er ein Lehrstück für die Konjunktionaladverbien der Schriftsprache: gleichwohl, indes, mithin, demnach, allerdings, freilich, insofern. Sie stehen im Hauptsatz, meist an erster Stelle oder nach dem Verb, und sagen dem Leser, wie der neue Satz zum vorigen steht: Gegensatz, Folge, Einschränkung. Dazu kommen die Genitivpräpositionen der Schriftsprache: angesichts, ungeachtet, zugunsten, seitens, vermöge, kraft. Wer sie kennt, liest den Text in seinem eigenen Rhythmus.",
-        "introEn": "An essay in the history of science of about 740 words on the idea that every German university claims for itself: the unity of research and teaching, education through scholarship, solitude and freedom. It bears the name of Wilhelm von Humboldt, who founded the Berlin university in 1810. The text shows that this idea in its present form was invented only a hundred years later, when a forgotten memorandum by Humboldt resurfaced, and asks why a myth can be so effective. Its language is a lesson in the conjunctional adverbs of written German: gleichwohl, indes, mithin, demnach, allerdings, freilich, insofern. They stand in a main clause, usually first or after the verb, and tell the reader how the new sentence relates to the previous one: contrast, consequence, qualification. Then there are the genitive prepositions of written German: angesichts, ungeachtet, zugunsten, seitens, vermöge, kraft. Whoever knows them reads the text in its own rhythm.",
+        "intro": "Ein wissenschaftsgeschichtlicher Essay von etwa 740 Wörtern über die Idee, die jede deutsche Universität für sich in Anspruch nimmt: die Einheit von Forschung und Lehre, Bildung durch Wissenschaft, Einsamkeit und Freiheit. Sie trägt den Namen Wilhelm von Humboldts, der 1810 die Berliner Universität gründete. Der Text zeigt, dass diese Idee in ihrer heutigen Form erst hundert Jahre später erfunden wurde, als eine vergessene Denkschrift Humboldts wieder auftauchte, und fragt, warum ein Mythos so wirksam sein kann. Sprachlich ist er ein Lehrstück für die Konjunktionaladverbien der Schriftsprache: mithin, freilich, insofern. Sie stehen im Hauptsatz, meist an erster Stelle oder nach dem Verb, und sagen dem Leser, wie der neue Satz zum vorigen steht: Gegensatz, Folge, Einschränkung. Dazu kommen die Genitivpräpositionen der Schriftsprache: angesichts, ungeachtet, seitens. Wer sie kennt, liest den Text in seinem eigenen Rhythmus.",
+        "introEn": "An essay in the history of science of about 740 words on the idea that every German university claims for itself: the unity of research and teaching, education through scholarship, solitude and freedom. It bears the name of Wilhelm von Humboldt, who founded the Berlin university in 1810. The text shows that this idea in its present form was invented only a hundred years later, when a forgotten memorandum by Humboldt resurfaced, and asks why a myth can be so effective. Its language is a lesson in the conjunctional adverbs of written German: mithin, freilich, insofern. They stand in a main clause, usually first or after the verb, and tell the reader how the new sentence relates to the previous one: contrast, consequence, qualification. Then there are the genitive prepositions of written German: angesichts, ungeachtet, seitens. Whoever knows them reads the text in its own rhythm.",
         "tips": [
           {
             "kind": "rule",
@@ -10357,7 +10357,7 @@
       "passageTranslation": "Anyone in Germany who opens a university, celebrates an anniversary or protests against a higher-education reform sooner or later invokes Wilhelm von Humboldt. Unity of research and teaching, education through scholarship, solitude and freedom: with these formulas the Prussian reformer counts as the inventor of the modern university, and the institution founded in Berlin in 1810, which today bears his name, as its mother. The formulas are so familiar that hardly anyone asks where they come from. The answer is more surprising than the legend.\n\nFirst the facts. Humboldt headed the Section for Religion and Education in the Prussian Ministry of the Interior from February 1809 to June 1810, that is sixteen months. In view of the defeat by Napoleon, which had cost Prussia half its territory and the University of Halle, the state was, as the king put it, to replace through intellectual strength what it had lost in physical strength. Humboldt pushed through the founding of a university in Berlin, secured its funding and appointed the first professors. Then he handed in his resignation. When the first lectures began in October 1810 he was already envoy in Vienna. The university whose idea is attributed to him he never saw in operation.\n\nThe famous memorandum 'On the Internal and External Organisation of the Higher Scientific Institutions in Berlin', from which the formulas come, Humboldt wrote probably in 1809 or 1810. It remained a fragment, was never submitted and lay unnoticed in his papers for almost a century. Only in 1896 was it discovered, only in 1903 printed. Consequently nobody in the whole 19th century could appeal to it, and indeed nobody did. The professors who made Berlin great, Fichte, Schleiermacher, later Ranke and Helmholtz, spoke of scholarship, of the state, of freedom of teaching; the name Humboldt hardly came up in this connection.\n\nThe myth arose when it was needed. Around 1910, at the centenary of the Berlin university, the German university was in a crisis not unlike today's: student numbers had multiplied, the natural sciences demanded large laboratories and institutes, industry asked for applicable knowledge, and the state for control. Against all this the rediscovered memorandum could wonderfully be brought into position. Its author was an unsuspicious classic, its tone lofty, its demands so general that every party could appeal to it. Within a few years an unfinished administrative draft became the founding charter of the German university, and Humboldt its father.\n\nHistoriography has worked through this piece by piece since the eighties. It shows that the reforms attributed to Humboldt had largely been prepared in Halle and Göttingen, that the combination of research and teaching had long been practised there, and that the Berlin university in its first decades was anything but free of the state; on the part of the ministry, appointments and teaching content were decided as everywhere in Prussia. The historian Mitchell Ash coined the term for this that has governed the debate since: the Humboldt myth.\n\nAdmittedly it would be too simple to dismiss the myth as mere error. A myth that survives a century serves a function. The formula of the unity of research and teaching has in fact shaped how work is done at German universities: whoever teaches is to do research, and whoever does research is to teach. That distinguishes the system to this day from countries where research institutes and teaching institutions are separate. Regardless of its dubious origin, the myth has thus created a reality that authenticates it in retrospect.\n\nAnyone who reads the memorandum today understands why it was suited to this. It is short, not twenty printed pages, and it does not argue, it proclaims. Scholarship is something not yet quite found and never quite to be found; the state should equip the university and otherwise keep out; teacher and student are both there for scholarship. Sentences of this kind can be put into any ceremonial speech because they hurt nobody. What the memorandum does not contain is equally revealing: not a word about examinations, degree programmes or vocational training, nothing about female students, who would not exist for another century, and nothing about money, except that the state should provide it.\n\nExactly therein lies its danger. Whoever invokes Humboldt does not argue but cites an authority, and one that can serve for almost anything: against tuition fees as well as for elite universities, against bachelor's programmes as well as for excellence initiatives. The memorandum is so indeterminate that it ennobles every purpose. In this respect the university would be better served if it justified its principles from the present rather than from a fragment its author did not even consider finished. Humboldt himself, who was a sober civil servant, would probably have been the first to insist on it.",
       "questions": [
         {
-          "question": "Was ist für den Autor das Überraschende an den Humboldt-Formeln?",
+          "question": "Was stellt der Autor am Anfang über die Humboldt-Formeln fest?",
           "options": [
             "dass sie aus dem Englischen übersetzt wurden",
             "dass kaum jemand nach ihrer Herkunft fragt, obwohl sie jeder kennt",
@@ -10366,7 +10366,7 @@
           ],
           "correctIndex": 1,
           "explanation": "„Die Formeln sind so vertraut, dass kaum jemand fragt, woher sie stammen. Die Antwort ist überraschender als die Legende.“",
-          "questionTranslation": "What does the author find surprising about the Humboldt formulas?",
+          "questionTranslation": "What does the author note about the Humboldt formulas at the start?",
           "optionsTranslation": [
             "that they were translated from English",
             "that hardly anyone asks about their origin although everyone knows them",
@@ -10637,8 +10637,8 @@
       "subjectColumnLabel": "Frage",
       "level": "C1.1",
       "help": {
-        "intro": "Ein Wissenschaftsessay von etwa 710 Wörtern über eine Erschütterung, die die Psychologie seit 2015 verarbeitet: Als 270 Forscher hundert veröffentlichte Experimente wiederholten, ließ sich nur ein gutes Drittel der Ergebnisse bestätigen. Der Text erklärt, was eine Replikation ist, warum so viele scheiterten, welche Mechanismen des Wissenschaftsbetriebs dahinterstehen und was sich seither geändert hat. Er argumentiert in der Sprache, die über Wissenschaft spricht, ohne Handelnde zu nennen: Ergebnisse lassen sich nicht wiederholen, Daten sind nachprüfbar, Hypothesen sind vorab festzulegen, Effekte erweisen sich als nicht haltbar. Diese Formen des Passiversatzes, mit sich lassen, mit -bar und -lich, mit sein + zu, mit sich erweisen und sich zeigen, hast du zuletzt geübt; hier trägt ein ganzer Text sie. Dazu kommen die Konnektoren, die eine Begründung abstufen: insofern, sofern, zumal, geschweige denn. Mehrere Fragen prüfen, ob du erkennst, was ein Satz behauptet und was er nur einräumt.",
-        "introEn": "A science essay of about 710 words on a shock that psychology has been digesting since 2015: when 270 researchers repeated a hundred published experiments, only a good third of the results could be confirmed. The text explains what a replication is, why so many failed, what mechanisms of the research business lie behind it and what has changed since. It argues in the language that speaks about science without naming agents: Ergebnisse lassen sich nicht wiederholen, Daten sind nachprüfbar, Hypothesen sind vorab festzulegen, Effekte erweisen sich als nicht haltbar. These forms of passive substitute, with sich lassen, with -bar and -lich, with sein + zu, with sich erweisen and sich zeigen, you practised last; here a whole text carries them. Then there are the connectors that grade a justification: insofern, sofern, zumal, geschweige denn. Several questions test whether you recognise what a sentence claims and what it merely concedes.",
+        "intro": "Ein Wissenschaftsessay von etwa 710 Wörtern über eine Erschütterung, die die Psychologie seit 2015 verarbeitet: Als 270 Forscher hundert veröffentlichte Experimente wiederholten, ließ sich nur ein gutes Drittel der Ergebnisse bestätigen. Der Text erklärt, was eine Replikation ist, warum so viele scheiterten, welche Mechanismen des Wissenschaftsbetriebs dahinterstehen und was sich seither geändert hat. Er argumentiert in der Sprache, die über Wissenschaft spricht, ohne Handelnde zu nennen: Ergebnisse lassen sich nicht wiederholen, Daten werden offengelegt, Hypothesen sind vorab festzulegen, Effekte erweisen sich als nicht haltbar. Diese Formen des Passiversatzes, mit sich lassen, mit -bar und -lich, mit sein + zu, mit sich erweisen und sich zeigen, hast du zuletzt geübt; hier trägt ein ganzer Text sie. Dazu kommen die Konnektoren, die eine Begründung abstufen: insofern, sofern, zumal, geschweige denn. Mehrere Fragen prüfen, ob du erkennst, was ein Satz behauptet und was er nur einräumt.",
+        "introEn": "A science essay of about 710 words on a shock that psychology has been digesting since 2015: when 270 researchers repeated a hundred published experiments, only a good third of the results could be confirmed. The text explains what a replication is, why so many failed, what mechanisms of the research business lie behind it and what has changed since. It argues in the language that speaks about science without naming agents: Ergebnisse lassen sich nicht wiederholen, Daten werden offengelegt, Hypothesen sind vorab festzulegen, Effekte erweisen sich als nicht haltbar. These forms of passive substitute, with sich lassen, with -bar and -lich, with sein + zu, with sich erweisen and sich zeigen, you practised last; here a whole text carries them. Then there are the connectors that grade a justification: insofern, sofern, zumal, geschweige denn. Several questions test whether you recognise what a sentence claims and what it merely concedes.",
         "tips": [
           {
             "kind": "rule",
@@ -10646,8 +10646,8 @@
             "text": "sich lassen + Infinitiv: Das Ergebnis lässt sich nicht wiederholen (kann nicht). -bar / -lich: nachprüfbar, messbar, unerklärlich (kann … werden). sein + zu: Die Hypothese ist vorab festzulegen (muss). sich erweisen als / sich zeigen / sich herausstellen: Der Effekt erwies sich als nicht haltbar. Diese Formen sagen, was möglich oder nötig ist, nicht wer es tut, und genau das will Wissenschaftssprache.",
             "examples": [
               {
-                "de": "Nur 36 der 100 Ergebnisse ließen sich bestätigen.",
-                "en": "Only 36 of the 100 results could be confirmed.",
+                "de": "Nur 36 der 97 Ergebnisse ließen sich bestätigen.",
+                "en": "Only 36 of the 97 results could be confirmed.",
                 "focus": [
                   "ließen sich bestätigen"
                 ]
@@ -11042,8 +11042,8 @@
       "subjectColumnLabel": "Frage",
       "level": "C1.1",
       "help": {
-        "intro": "Ein Essay von etwa 760 Wörtern über eine Frage, die jeden betrifft, der eine zweite Sprache lernt: Denkt man in einer anderen Sprache anders? Die Antwort der Forschung hat sich in hundert Jahren zweimal gedreht. Erst galt die Sprache als Gefängnis des Denkens, dann als bloße Oberfläche, und heute zeigen Experimente mit Sprechern australischer Sprachen, mit Zeitlinien und mit dem grammatischen Geschlecht einer Brücke, dass die Wahrheit dazwischen liegt. Der Text ist ein Argument in Stufen, und seine Stufen sind Nebensätze: temporal (nachdem, seit, sobald), kausal (da, zumal), konditional (sofern, falls), konzessiv (obgleich, wenngleich), konsekutiv (sodass), modal (indem, ohne dass), komparativ (je … desto, als ob). Dazu kommen die zweiteiligen Konnektoren, mit denen ein Gedanke abgewogen wird: nicht nur …, sondern auch; weder … noch; zwar …, aber; einerseits …, andererseits; sowohl … als auch. Lies jeden Nebensatz als Frage: Wann? Warum? Unter welcher Bedingung? Trotz wessen?",
-        "introEn": "An essay of about 760 words on a question that concerns everyone learning a second language: do you think differently in another language? The answer of research has turned twice in a hundred years. First language counted as the prison of thought, then as mere surface, and today experiments with speakers of Australian languages, with timelines and with the grammatical gender of a bridge show that the truth lies in between. The text is an argument in steps, and its steps are subordinate clauses: temporal (nachdem, seit, sobald), causal (da, zumal), conditional (sofern, falls), concessive (obgleich, wenngleich), consecutive (sodass), modal (indem, ohne dass), comparative (je … desto, als ob). Then there are the two-part connectors with which a thought is weighed: nicht nur …, sondern auch; weder … noch; zwar …, aber; einerseits …, andererseits; sowohl … als auch. Read every subordinate clause as a question: When? Why? On what condition? Despite what?",
+        "intro": "Ein Essay von etwa 760 Wörtern über eine Frage, die jeden betrifft, der eine zweite Sprache lernt: Denkt man in einer anderen Sprache anders? Die Antwort der Forschung hat sich in hundert Jahren zweimal gedreht. Erst galt die Sprache als Gefängnis des Denkens, dann als bloße Oberfläche, und heute zeigen Experimente mit Sprechern australischer Sprachen, mit Zeitlinien und mit dem grammatischen Geschlecht einer Brücke, dass die Wahrheit dazwischen liegt. Der Text ist ein Argument in Stufen, und seine Stufen sind Nebensätze: temporal (nachdem, seit, sobald), kausal (da), konditional (sofern), konzessiv (wenngleich), konsekutiv (sodass), komparativ (je … desto, als ob). Dazu kommen die zweiteiligen Konnektoren, mit denen ein Gedanke abgewogen wird: weder … noch; zwar …, aber; nicht …, sondern. Lies jeden Nebensatz als Frage: Wann? Warum? Unter welcher Bedingung? Trotz wessen?",
+        "introEn": "An essay of about 760 words on a question that concerns everyone learning a second language: do you think differently in another language? The answer of research has turned twice in a hundred years. First language counted as the prison of thought, then as mere surface, and today experiments with speakers of Australian languages, with timelines and with the grammatical gender of a bridge show that the truth lies in between. The text is an argument in steps, and its steps are subordinate clauses: temporal (nachdem, seit, sobald), causal (da), conditional (sofern), concessive (wenngleich), consecutive (sodass), comparative (je … desto, als ob). Then there are the two-part connectors with which a thought is weighed: weder … noch; zwar …, aber; nicht …, sondern. Read every subordinate clause as a question: When? Why? On what condition? Despite what?",
         "tips": [
           {
             "kind": "rule",
@@ -11440,8 +11440,8 @@
       "subjectColumnLabel": "Frage",
       "level": "C1.1",
       "help": {
-        "intro": "Eine Reportage von etwa 680 Wörtern aus einer Redaktion, die darüber entscheidet, welche Wörter als deutsch gelten: der des bekanntesten deutschen Wörterbuchs. Alle paar Jahre erscheint eine neue Auflage mit rund dreitausend neuen Einträgen, und jedes Mal fragt das Land, wer das eigentlich bestimmt. Der Text erklärt, wie ein Korpus aus Milliarden Wörtern beobachtet wird, warum ein Wort erst nach Jahren aufgenommen wird, warum Wörter auch wieder verschwinden und welche Macht ein Wörterbuch hat, das offiziell keine hat. Sprachlich ist er dicht an den Formen, die du zuletzt geübt hast: Partizipialsätze, die einen Nebensatz ersetzen (Von Lesern bedrängt, nahm die Redaktion … auf; Einmal aufgenommen, bleibt ein Wort …), und erweiterte Partizipialattribute, die ein Nomen mit einem ganzen Satz beladen (das seit 1880 in 29 Auflagen erschienene Wörterbuch; die aus sieben Milliarden Wortformen bestehende Sammlung). Beide lassen sich in Nebensätze zurückverwandeln, und genau das verlangen mehrere Fragen.",
-        "introEn": "A report of about 680 words from an editorial office that decides which words count as German: that of the best-known German dictionary. Every few years a new edition appears with around three thousand new entries, and every time the country asks who actually decides that. The text explains how a corpus of billions of words is monitored, why a word is admitted only after years, why words also disappear again, and what power a dictionary has that officially has none. Its language is close to the forms you practised last: participial clauses that replace a subordinate clause (Von Lesern bedrängt, nahm die Redaktion … auf; Einmal aufgenommen, bleibt ein Wort …), and extended participial attributes that load a noun with a whole clause (das seit 1880 in 29 Auflagen erschienene Wörterbuch; die aus sieben Milliarden Wortformen bestehende Sammlung). Both can be turned back into subordinate clauses, and that is exactly what several questions demand.",
+        "intro": "Eine Reportage von etwa 680 Wörtern aus einer Redaktion, die darüber entscheidet, welche Wörter als deutsch gelten: der des bekanntesten deutschen Wörterbuchs. Alle paar Jahre erscheint eine neue Auflage mit rund dreitausend neuen Einträgen, und jedes Mal fragt das Land, wer das eigentlich bestimmt. Der Text erklärt, wie ein Korpus aus Milliarden Wörtern beobachtet wird, warum ein Wort erst nach Jahren aufgenommen wird, warum Wörter auch wieder verschwinden und welche Macht ein Wörterbuch hat, das offiziell keine hat. Sprachlich ist er dicht an den Formen, die du zuletzt geübt hast: Partizipialsätze, die einen Nebensatz ersetzen (Von Lesern bedrängt, die ein Modewort vermissen, verweist die Redaktion regelmäßig auf sie; Einmal aufgenommen, bleibt ein Wort …), und erweiterte Partizipialattribute, die ein Nomen mit einem ganzen Satz beladen (das seither in 29 Auflagen erschienene Wörterbuch; eine aus rund sieben Milliarden Wortformen bestehende Sammlung). Beide lassen sich in Nebensätze zurückverwandeln, und genau das verlangen mehrere Fragen.",
+        "introEn": "A report of about 680 words from an editorial office that decides which words count as German: that of the best-known German dictionary. Every few years a new edition appears with around three thousand new entries, and every time the country asks who actually decides that. The text explains how a corpus of billions of words is monitored, why a word is admitted only after years, why words also disappear again, and what power a dictionary has that officially has none. Its language is close to the forms you practised last: participial clauses that replace a subordinate clause (Von Lesern bedrängt, die ein Modewort vermissen, verweist die Redaktion regelmäßig auf sie; Einmal aufgenommen, bleibt ein Wort …), and extended participial attributes that load a noun with a whole clause (das seither in 29 Auflagen erschienene Wörterbuch; eine aus rund sieben Milliarden Wortformen bestehende Sammlung). Both can be turned back into subordinate clauses, and that is exactly what several questions demand.",
         "tips": [
           {
             "kind": "rule",
@@ -12245,8 +12245,8 @@
       "subjectColumnLabel": "Frage",
       "level": "C1.1",
       "help": {
-        "intro": "Ein Vortrag von etwa vier Minuten, gehalten von einer erfundenen Sprachwissenschaftlerin vor Deutschlehrern, über einen echten Kulturkampf: die Rechtschreibreform von 1996. Eine vergleichsweise bescheidene Änderung der Regeln, vor allem beim ß, bei der Getrenntschreibung und bei der Kommasetzung, brachte Schriftsteller, Zeitungen und Gerichte gegeneinander auf, führte zu einem Volksentscheid und wurde zehn Jahre später zum Teil zurückgenommen. Die Rednerin fragt, warum Menschen über Schreibregeln in Wut geraten, und erklärt nebenbei die ß-Regel so, dass man sie nie wieder vergisst. Sprachlich hörst du zwei Dinge aus den letzten Übungen. Erstens Adjektive und Nomen mit festem Kasus oder fester Präposition, aus denen Fachsprache besteht: einer Sache mächtig sein, sich einer Sache bewusst sein, zu etwas bereit, auf etwas angewiesen, die Kritik an, der Verzicht auf, das Vertrauen in. Zweitens die Adjektive auf -bar und -lich, die sagen, was möglich oder angemessen ist: nachvollziehbar, verzichtbar, unverständlich, erheblich, bekömmlich. Höre darauf, wie die Rednerin die Gegner beschreibt, ohne sie lächerlich zu machen.",
-        "introEn": "A talk of about four minutes, given by an invented linguist to German teachers, about a real culture war: the spelling reform of 1996. A comparatively modest change to the rules, above all for the ß, for writing words separately and for commas, set writers, newspapers and courts against one another, led to a referendum and was partly reversed ten years later. The speaker asks why people fly into a rage over spelling rules, and along the way explains the ß rule so that you never forget it again. In language terms you hear two things from the last exercises. First adjectives and nouns with a fixed case or preposition, of which academic language is made: einer Sache mächtig sein, sich einer Sache bewusst sein, zu etwas bereit, auf etwas angewiesen, die Kritik an, der Verzicht auf, das Vertrauen in. Second the adjectives in -bar and -lich that say what is possible or appropriate: nachvollziehbar, verzichtbar, unverständlich, erheblich, bekömmlich. Listen for how the speaker describes the opponents without ridiculing them.",
+        "intro": "Ein Vortrag von etwa vier Minuten, gehalten von einer erfundenen Sprachwissenschaftlerin vor Deutschlehrern, über einen echten Kulturkampf: die Rechtschreibreform von 1996. Eine vergleichsweise bescheidene Änderung der Regeln, vor allem beim ß, bei der Getrenntschreibung und bei der Kommasetzung, brachte Schriftsteller, Zeitungen und Gerichte gegeneinander auf, führte zu einem Volksentscheid und wurde zehn Jahre später zum Teil zurückgenommen. Die Rednerin fragt, warum Menschen über Schreibregeln in Wut geraten, und erklärt nebenbei die ß-Regel so, dass man sie nie wieder vergisst. Sprachlich hörst du zwei Dinge aus den letzten Übungen. Erstens Adjektive und Nomen mit festem Kasus oder fester Präposition, aus denen Fachsprache besteht: einer Sache mächtig sein, sich einer Sache bewusst sein, auf etwas angewiesen, die Kritik an. Zweitens die Adjektive auf -bar und -lich, die sagen, was möglich oder angemessen ist: nachvollziehbar, erheblich, verständlich, lächerlich. Höre darauf, wie die Rednerin die Gegner beschreibt, ohne sie lächerlich zu machen.",
+        "introEn": "A talk of about four minutes, given by an invented linguist to German teachers, about a real culture war: the spelling reform of 1996. A comparatively modest change to the rules, above all for the ß, for writing words separately and for commas, set writers, newspapers and courts against one another, led to a referendum and was partly reversed ten years later. The speaker asks why people fly into a rage over spelling rules, and along the way explains the ß rule so that you never forget it again. In language terms you hear two things from the last exercises. First adjectives and nouns with a fixed case or preposition, of which academic language is made: einer Sache mächtig sein, sich einer Sache bewusst sein, auf etwas angewiesen, die Kritik an. Second the adjectives in -bar and -lich that say what is possible or appropriate: nachvollziehbar, erheblich, verständlich, lächerlich. Listen for how the speaker describes the opponents without ridiculing them.",
         "tips": [
           {
             "kind": "rule",
@@ -12749,8 +12749,8 @@
                 "Insofern"
               ],
               "answer": "Immerhin",
-              "why": "Nach einer enttäuschenden Zahl wertet immerhin das Positive auf. Demnach zöge eine Folgerung, insofern nennt eine Hinsicht.",
-              "whyEn": "After a disappointing figure, immerhin highlights the positive. Demnach would draw a conclusion, insofern names a respect."
+              "why": "Nach einer enttäuschenden Zahl wertet immerhin das Positive auf. Demnach leitet eine Folgerung ein, insofern nennt eine Hinsicht.",
+              "whyEn": "After a disappointing figure, immerhin highlights the positive. Demnach introduces a conclusion, insofern names a respect."
             },
             "visual": {
               "kind": "pairs",
@@ -12791,8 +12791,8 @@
         ],
         "exam": "Podiumsdiskussionen mit drei Fachleuten, deren Positionen man zuordnen muss, sind ein typischer Hörtext in der C1-Prüfung.",
         "examEn": "Panel discussions with three experts whose positions you have to assign are a typical listening text in the C1 exam.",
-        "hook": "1999 schafften 29 Minister das Diplom ab. Hör zu, wie eine Rektorin, ein Student und ein Forscher 25 Jahre später Bilanz ziehen, und worin sie sich wider Erwarten einig sind.",
-        "hookEn": "In 1999, 29 ministers abolished the Diplom. Listen to a rector, a student and a researcher take stock 25 years later, and to what they unexpectedly agree on.",
+        "hook": "1999 unterzeichneten 29 Minister die Erklärung von Bologna. Hör zu, wie eine Rektorin, ein Student und ein Forscher 25 Jahre später Bilanz ziehen, und worin sie sich wider Erwarten einig sind.",
+        "hookEn": "In 1999, 29 ministers signed the Bologna Declaration. Listen to a rector, a student and a researcher take stock 25 years later, and to what they unexpectedly agree on.",
         "german": true
       },
       "category": "Science",

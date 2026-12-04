@@ -188,6 +188,8 @@ export type Exercise = {
 	instruction: string;
 	/** Prints the spread's Listen code beside the exercise. */
 	listen?: boolean;
+	/** The recording the exercise is built on, when it is not the chapter's own (its code is printed instead). */
+	listenQuiz?: string;
 	/** A picture beside the exercise (the room for Wo?), or above it for a colouring page. */
 	image?: string;
 } & (
@@ -213,6 +215,8 @@ export type Exercise = {
 			kind: 'tags';
 			/** Printed at the end of each tag (€ for prices). */
 			unit?: string;
+			/** Picture beside its tag, four to a row: room to write article and noun (the book's Bilder-Check). */
+			beside?: boolean;
 			items: { image: string; label: string; answer: string }[];
 	  }
 	| {

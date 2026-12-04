@@ -2928,6 +2928,10 @@ export const AR: Record<string, string> = {
 		"أُعيد طبع B2.1 وB2.2",
 	"Both B2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded B2.1 or B2.2, download them again. The other books did not change.":
 		"كتابا B2 صارا الآن طبعتين موجَّهتين: يوم خامس في كل فصل، و480 كلمة جديدة، وتمارين مصحَّحة. إذا كنت قد نزّلت B2.1 أو B2.2، فنزّلهما من جديد. الكتب الأخرى لم تتغيّر.",
+	"C1.1 and C1.2 reprinted":
+		"أُعيد طبع C1.1 وC1.2",
+	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
+		"كتابا C1 صارا الآن طبعتين موجَّهتين: يوم خامس في كل فصل، و480 كلمة جديدة، وتمارين مصحَّحة. إذا كنت قد نزّلت C1.1 أو C1.2، فنزّلهما من جديد. الكتب الأخرى لم تتغيّر.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"الطبعة الحالية: {edition} ({date}). تمّت مراجعة الألمانية في كل كتاب وتصحيحها بالذكاء الاصطناعي (Claude)؛ إذا كان ملف PDF لديك أقدم، فنزّله من جديد.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.

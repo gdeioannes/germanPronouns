@@ -31,6 +31,26 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-04",
+    title: "C1.1 and C1.2, guided: five days per chapter and 480 new words",
+    highlight: true,
+    banner: {
+      title: tk('C1.1 and C1.2 reprinted'),
+      text: tk('Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.'),
+    },
+    items: [
+      "C1.1 and C1.2 are rebuilt like the A, B1 and B2 books: every chapter is five days of about 20 minutes, and the fifth day is new. It has about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). The books explain in German, so everything new is in German too; the words keep their English meaning.",
+      "480 new words, each one checked by script against every word page from A1.1 to C1.2, so none repeats a word you have met. 72 nouns that keep the same form in the plural (das Fenster, die Fenster) now say so instead of 'no plural', and der Hammer has its real plural, die Hämmer.",
+      "Listening: every C1 chapter now has its own Hören code, chosen for the chapter's grammar. Before, 13 chapters pointed at a speaking exercise, a picture hunt or a recording another chapter used too. A listening exercise built on another recording now prints that recording's code; before, 11 of them played a different text than the one they asked about.",
+      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 82 C1 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things: gap sentences that copied their own example, items with two right answers, instructions that did not fit their exercise, words asked before a page had taught them, intros that promised phrases their text does not contain (gleichwohl, indes, demnach in an essay that has none of them), dictation intros that said twelve sentences where there are thirty, and right answers the app did not accept.",
+      "Then everything that had changed was read again from start to end by fresh agents, 1.9 million characters, with no list of what the earlier rounds had found, and the corrections of that round were checked once more. That found real-world facts (there are now over 100,000 Stolpersteine, not tens of thousands; Dessau housed the Bauhaus for seven years, not fourteen; the 2022 Benin agreement was signed by the German foreign minister and her Nigerian counterpart), stories that contradicted themselves (Opa Heinz turned down retraining at sixty but was 49 when his pit closed; Maya passed on her third attempt in the chapter where her third test fails), and English explanations a German fix had left behind.",
+      "Pictures and photos: 22 new drawings where a word showed another word's picture (a palace for die Burg, a cinema screen for die Bühne, a park bench for die Bank as a bank), and 52 words now use the corrected drawings of the earlier books. One photo page still carried the word pins of a photo replaced in November (wallpaper pinned on a tree): it is pinned on what the photo shows.",
+      "In the app: the C1 flashcard decks now hold every word of their book (C1.1 has 889 cards, C1.2 887). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 990 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language (not by native speakers); the second review still found 70 real errors, among them the Bible translated as the Gospel and replication as simulation. 1,090 new words and sentences are recorded in the studio voice.",
+      "In all the guided books, at their next reprint: listening pages with many questions get a flatter picture instead of smaller type, the picture check puts each picture beside a longer line so article and noun fit, and the German writing prompts no longer name a number of sentences the page may not have room for. The download addresses stay the same; earlier printings are kept.",
+    ],
+    link: { href: "/books", label: "The books" },
+  },
+  {
     date: "2026-12-03",
     title: "B2.1 and B2.2, guided: five days per chapter and 480 new words",
     highlight: true,

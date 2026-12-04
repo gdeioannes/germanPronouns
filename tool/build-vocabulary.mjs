@@ -393,7 +393,7 @@ for (const [key, c] of cards) {
 	}
 }
 
-// The printed book's word pages (A, B1 and B2 levels, the guided editions): what a chapter teaches on paper is
+// The printed book's word pages (A, B1, B2 and C1 levels, the guided editions): what a chapter teaches on paper is
 // on its level's deck too, credited to the chapter's quiz. They come after the
 // quizzes' own cards, so the card order the tr/ar/uk/fr/es overlays are keyed
 // by (`cards[46].en`) does not move; a new card shows English until translated.
@@ -402,7 +402,7 @@ const bookPath = join(root, 'assets/content/book2', courseId, `${level.toLowerCa
 const bookArt = new Map();
 /** The cards the quizzes gave; every later one comes from the book and follows the book. */
 const fromQuizzes = new Set(cards.values());
-if (/^(A|B1|B2)/.test(level) && existsSync(bookPath)) {
+if (/^(A|B1|B2|C1)/.test(level) && existsSync(bookPath)) {
 	const book = JSON.parse(readFileSync(bookPath, 'utf8'));
 	const known = new Set(bundle.quizzes.map((q) => q.id));
 	for (const c of book.chapters) {

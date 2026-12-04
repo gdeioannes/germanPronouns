@@ -33,6 +33,7 @@
 		book,
 		credits,
 		qr,
+		audioQr = {},
 		pages = {},
 		extras = [],
 		cover = false,
@@ -65,6 +66,8 @@
 		pdf?: boolean;
 		/** Per chapter id: the app, Listen and Speak codes, when registered. */
 		qr: Record<string, { app: Qr | null; listen: Qr | null; speak: Qr | null }>;
+		/** Per quiz id: the Listen code of an exercise built on another recording than its chapter's. */
+		audioQr?: Record<string, Qr | null>;
 		/** Per chapter id and page part: the small code that opens that part in the app (domain/bookStudy). */
 		pages?: Record<string, Partial<Record<string, Qr | null>>>;
 		/** "Mehr lesen und hören": the level's longer texts, two pages each, after the last chapter. */
@@ -159,7 +162,7 @@
 	// result lands on <html data-book-fit> for tool/gen-book2.mjs to wait for
 	// and report: which pages shrank, and any that still overflow at MIN.
 	const STEPS = [0.96, 0.92, 0.88, 0.84, 0.8, 0.77, 0.75];
-	/** A "Schreib mit!" block worth printing: its label, its prompt and three ruled lines (mm). */
+	/** A "Schreib mit!" block worth printing: its label, its prompt and three ruled lines (mm). Its German prompts name no number of sentences: the lines left on a page vary (C1 read-through, 2026-12-03). */
 	const MIN_FILL = 33;
 	/** Room for two ruled lines with nothing above them (mm). */
 	const BARE_FILL = 18;
@@ -192,10 +195,17 @@
 		const body = [...page.children].filter((el): el is HTMLElement => el instanceof HTMLElement && el !== foot && !el.classList.contains('fill') && getComputedStyle(el).position !== 'absolute');
 		const fill = page.querySelector<HTMLElement>(':scope > .fill');
 		const fits = () => Math.max(...body.map((el) => el.getBoundingClientRect().bottom)) <= foot.getBoundingClientRect().top - (fill ? MIN_FILL : 3) * MM;
+		page.classList.remove('tight');
 		for (const step of ['roomy-3', 'roomy-2', 'roomy-1']) {
 			page.classList.add(step);
 			if (fits()) return step;
 			page.classList.remove(step);
+		}
+		// Sixteen questions under a full picture band ran into the footer (C1.2 p. 158): a flatter band first,
+		// before the page's type is made smaller.
+		if (!fits() && page.querySelector('.photo.band') && page.querySelector('.mcq')) {
+			page.classList.add('tight');
+			if (fits()) return 'tight';
 		}
 		return null;
 	}
@@ -879,7 +889,7 @@
 			<div class="flow">
 				{#each c.reading.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
 			</div>
-			{@render filler(c.german ? 'Schreib die zwei Sätze aus dem Text ab, die du dir merken möchtest. Schreib dann einen eigenen Satz in der gleichen Form.' : t('Copy the two sentences of the text you want to remember, then write one of your own in the same shape.'), c.german)}
+			{@render filler(c.german ? 'Schreib einen Satz aus dem Text ab, den du dir merken möchtest. Schreib dann einen eigenen Satz in der gleichen Form.' : t('Copy the two sentences of the text you want to remember, then write one of your own in the same shape.'), c.german)}
 			{@render fact(c.reading.fact)}
 			{@render foot(p + 2, c)}
 		</section>
@@ -898,7 +908,7 @@
 					{#each g.blocks as block, b (b)}<LearnBlock {block} german={c.german} />{/each}
 					{#if g.check}<div class="check"><ExerciseBlock ex={g.check} n={gi + 1} german={c.german} /></div>{/if}
 				</div>
-				{@render filler(c.german ? 'Schreib drei eigene Sätze mit der Regel von dieser Seite. Benutze Wörter von der Wörterseite.' : t('Write three sentences of your own with the rule of this page. Use words from the word page.'), c.german)}
+				{@render filler(c.german ? 'Schreib eigene Sätze mit der Regel von dieser Seite. Benutze Wörter aus diesem Kapitel.' : t('Write three sentences of your own with the rule of this page. Use words from the word page.'), c.german)}
 				{@render fact(g.fact)}
 				{@render foot(p + 3 + gi, c)}
 			</section>
@@ -930,10 +940,10 @@
 					<h2 lang="de">{c.title}</h2>
 				</header>
 				<div class="flow">
-					{#each exs as ex, e (e)}<ExerciseBlock {ex} n={pi * prac1.length + e + 1} listen={qr[c.id]?.listen ?? null} german={c.german} />{/each}
+					{#each exs as ex, e (e)}<ExerciseBlock {ex} n={pi * prac1.length + e + 1} listen={(ex.listenQuiz ? audioQr[ex.listenQuiz] : null) ?? qr[c.id]?.listen ?? null} german={c.german} />{/each}
 				</div>
 				{@render challenge(c, `uebungen-${pi + 1}`)}
-				{@render filler(c.german ? (pi === 0 ? 'Such dir fünf Wörter aus diesem Kapitel aus und schreib mit jedem einen Satz.' : 'Schreib auf, was auf diesen Seiten falsch war, und schreib es dann richtig.') : (pi === 0 ? t('Pick five words from this chapter and write one sentence with each.') : t('Write what you got wrong on these two pages, correctly, once each.')), c.german)}
+				{@render filler(c.german ? (pi === 0 ? 'Such dir Wörter aus diesem Kapitel aus und schreib mit jedem einen Satz.' : 'Schreib auf, was auf diesen Seiten falsch war, und schreib es dann richtig.') : (pi === 0 ? t('Pick five words from this chapter and write one sentence with each.') : t('Write what you got wrong on these two pages, correctly, once each.')), c.german)}
 				{@render foot(p + 6 + pi, c)}
 			</section>
 		{/each}
@@ -975,7 +985,7 @@
 				{/if}
 				<div class="flow"><ExerciseBlock ex={m.use} n={1} german={c.german} /></div>
 				{@render challenge(c, 'mehr')}
-				{@render filler(c.german ? 'Schreib drei eigene Sätze mit Wörtern von dieser Seite.' : t('Write three sentences of your own with words from this page.'), c.german)}
+				{@render filler(c.german ? 'Schreib eigene Sätze mit Wörtern von dieser Seite.' : t('Write three sentences of your own with words from this page.'), c.german)}
 				{@render foot(p + 8, c)}
 			</section>
 
@@ -1128,7 +1138,7 @@
 			{:else}
 				<p class="intro" lang="de">Kreuze an. Zu jeder Frage passt genau eine Antwort. Such die Stelle im Text und unterstreiche sie.</p>
 				{@render mcq(x)}
-				{@render filler('Fass den Text in drei Sätzen zusammen. Schreib dann einen Satz dazu, was du selbst darüber denkst.', true)}
+				{@render filler('Fass den Text in wenigen Sätzen zusammen. Schreib dann einen Satz dazu, was du selbst darüber denkst.', true)}
 			{/if}
 			<footer class="foot"><span class="tnum">{p + 1}</span><span lang="de">Mehr lesen und hören · <i>{x.title}</i></span></footer>
 		</section>
@@ -1743,6 +1753,8 @@
 	.guided .extra.roomy-3 .extra-text p { margin-bottom: 3.2mm; }
 	.guided .extra.roomy-3 .mcq { font-size: 11.4pt; line-height: 1.45; }
 	.guided .extra.roomy-3 .photo.band img { aspect-ratio: 2 / 1; }
+	.extra.tight .photo.band img { aspect-ratio: 6 / 1; }
+	.extra.tight .photo.band { margin-bottom: 2.5mm; }
 	.guided .toc li { padding: 1.15mm 0; }
 	.flow.with-photo { display: block; }
 	.flow.with-photo > :global(*) { margin-bottom: 3mm; }

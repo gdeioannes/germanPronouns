@@ -598,7 +598,7 @@
 		onpointercancel={panEnd}
 		ondragstart={(e) => pannable && e.preventDefault()}
 	>
-		<Book2 {book} credits={data.credits} qr={data.qr} pages={data.pages} extras={data.extras} siteQr={data.siteQr} newsQr={data.newsQr} instaQr={data.instaQr} {pdf} {cover} spineMm={spine} {hd} {wide} spread={!cover && spread} scale={cover ? 1 : scale} />
+		<Book2 {book} credits={data.credits} qr={data.qr} audioQr={data.audioQr} pages={data.pages} extras={data.extras} siteQr={data.siteQr} newsQr={data.newsQr} instaQr={data.instaQr} {pdf} {cover} spineMm={spine} {hd} {wide} spread={!cover && spread} scale={cover ? 1 : scale} />
 	</div>
 </main>
 

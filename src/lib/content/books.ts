@@ -96,6 +96,10 @@ const BC_EARLIER: BookPrinting[] = [{ n: INSTA_BC.n, date: INSTA_BC.date, pages:
 // Spelled out, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
 const GUIDED_B2 = { n: 5, label: '5. Auflage, Dezember 2026', date: '2026-12-03', note: GUIDED.note };
 const B2_EARLIER: BookPrinting[] = [...BC_EARLIER, { n: LABEL_BC.n, date: LABEL_BC.date, pages: 150, note: LABEL_NOTE }];
+/** The guided edition of C1.1 and C1.2: the same five days per chapter, its new parts in German (docs/c1_guided_edition.md). */
+// Spelled out, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const GUIDED_C1 = { n: 5, label: '5. Auflage, Dezember 2026', date: '2026-12-04', note: GUIDED.note };
+const C1_EARLIER: BookPrinting[] = [...BC_EARLIER, { n: LABEL_BC.n, date: LABEL_BC.date, pages: 150, note: LABEL_NOTE }];
 
 export const BOOKS: BookEntry[] = [
 	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: LABEL_A1, earlier: A1_EARLIER_6, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
@@ -106,8 +110,8 @@ export const BOOKS: BookEntry[] = [
 	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: GUIDED_B1, earlier: B1_EARLIER },
 	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 45, pages: 174, edition: GUIDED_B2, earlier: B2_EARLIER },
 	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 46, pages: 174, edition: GUIDED_B2, earlier: B2_EARLIER },
-	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 42, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
-	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 40, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
+	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 51, pages: 174, edition: GUIDED_C1, earlier: C1_EARLIER },
+	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 45, pages: 174, edition: GUIDED_C1, earlier: C1_EARLIER },
 	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 39, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER },
 	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 39, pages: 150, edition: LABEL_BC, earlier: BC_EARLIER }
 ];

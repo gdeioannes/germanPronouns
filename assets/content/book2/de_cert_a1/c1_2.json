@@ -26,7 +26,7 @@
 			"subtitle": "Bessere Wörter als interessant, und die richtige Stärke",
 			"accent": "terracotta",
 			"quiz": "quest_c1_2_kultur",
-			"listenQuiz": "quest_c1_2_lesen_kolumne",
+			"listenQuiz": "quest_c1_2_lesen_bauhaus",
 			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
 			"appQuizzes": {
 				"woerter": [
@@ -40,7 +40,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_kolumne",
 						"for": "Ein gewagtes Werk",
-						"note": "Die Kunst des Wartens: eine Kolumne. Lies und beantworte 8 Fragen."
+						"note": "Die Kunst des Wartens: eine Kolumne. Lies und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -82,6 +82,18 @@
 						"for": "Übung 6 · Schwäche es ab",
 						"note": "Noch mehr Abschwächungen, laut."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_kultur",
+						"for": "Weißt du noch?",
+						"note": "Die Regel dieses Kapitels noch einmal als kurzes Quiz."
+					}
 				]
 			},
 			"words": {
@@ -93,7 +105,7 @@
 						"items": [
 							{
 								"de": "das Gemälde",
-								"pl": "–",
+								"pl": "die Gemälde",
 								"en": "painting",
 								"image": "cpd_gemaelde"
 							},
@@ -101,11 +113,11 @@
 								"de": "die Leinwand",
 								"pl": "die Leinwände",
 								"en": "canvas",
-								"image": "leinwand"
+								"image": "bk_leinwand"
 							},
 							{
 								"de": "der Pinsel",
-								"pl": "–",
+								"pl": "die Pinsel",
 								"en": "brush",
 								"image": "pinsel"
 							},
@@ -117,7 +129,7 @@
 							},
 							{
 								"de": "der Künstler",
-								"pl": "–",
+								"pl": "die Künstler",
 								"en": "artist",
 								"image": "cpd_kuenstler"
 							},
@@ -129,7 +141,7 @@
 							},
 							{
 								"de": "der Scheinwerfer",
-								"pl": "–",
+								"pl": "die Scheinwerfer",
 								"en": "spotlight",
 								"image": "scheinwerfer"
 							},
@@ -149,7 +161,7 @@
 								"de": "die Wand",
 								"pl": "die Wände",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_wand"
 							},
 							{
 								"de": "die Treppe",
@@ -252,6 +264,40 @@
 								"en": "to engage with"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Das Werk hinterlässt einen zwiespältigen Eindruck.",
+						"en": "The work leaves a mixed impression."
+					},
+					{
+						"de": "Das ist letztlich Geschmackssache.",
+						"en": "That is ultimately a matter of taste."
+					},
+					{
+						"de": "Mich überzeugt vor allem die Farbwahl.",
+						"en": "What convinces me most is the choice of colours."
+					},
+					{
+						"de": "Mit Verlaub, das halte ich für überschätzt.",
+						"en": "With respect, I think it is overrated."
+					},
+					{
+						"de": "Man kann es durchaus so sehen, aber …",
+						"en": "One can certainly see it that way, but …"
+					},
+					{
+						"de": "Das Gesamtbild wirkt stimmig.",
+						"en": "The overall picture feels coherent."
+					},
+					{
+						"de": "Hut ab vor so viel Mut zur Leere!",
+						"en": "Hats off to so much courage for emptiness!"
+					},
+					{
+						"de": "Ich muss gestehen, dass es mich nicht erreicht.",
+						"en": "I must admit that it does not reach me."
 					}
 				]
 			},
@@ -452,7 +498,7 @@
 							"cols": 4
 						}
 					],
-					"fact": "Deutsche Kunsthochschulen und Galerien werden großenteils von Städten und Ländern finanziert, und jede größere Stadt hat einen *Kunstverein*. Viele entstanden im 19. Jahrhundert, als Bürger zusammenlegten, um Bilder zu kaufen, die die Fürsten nicht hatten.",
+					"fact": "Deutsche Kunsthochschulen und Museen werden großenteils von Städten und Ländern finanziert, und jede größere Stadt hat einen *Kunstverein*. Viele entstanden im 19. Jahrhundert, als Bürger zusammenlegten, um Bilder zu kaufen, die die Fürsten nicht hatten.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Kreise das richtige Wort ein.",
@@ -518,7 +564,7 @@
 				},
 				{
 					"heading": "Gelinde gesagt",
-					"subheading": "Direkt → abgeschwächt, einmal oder zweimal",
+					"subheading": "Direkt → abgeschwächt, aber nur einmal",
 					"blocks": [
 						{
 							"kind": "table",
@@ -552,7 +598,7 @@
 						},
 						{
 							"kind": "flow",
-							"title": "Einmal abschwächen oder zweimal?",
+							"title": "Wie oft abschwächen?",
 							"note": "Nicht: Vermutlich dürfte das stimmen.",
 							"root": {
 								"q": "Steht schon ein Modalverb wie dürfte da?",
@@ -642,7 +688,7 @@
 							"cols": 4
 						}
 					],
-					"fact": "Den Deutschen sagt man Direktheit nach, und privat stimmt das auch. Schriftlich und öffentlich schwächen sie mehr ab, als du denkst: *eher*, *durchaus*, *gewissermaßen*. Zwei davon in einem Satz sind höflich. Vier heißen: Du verbirgst etwas.",
+					"fact": "Den Deutschen sagt man Direktheit nach, und privat stimmt das auch. Schriftlich und öffentlich schwächen sie mehr ab, als du denkst: *eher*, *durchaus*, *gewissermaßen*. Zwei davon in einem Text sind höflich. Vier in einem Satz heißen: Du verbirgst etwas.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Was klingt weicher?",
@@ -692,13 +738,13 @@
 			"practise": [
 				{
 					"title": "Das genaue Wort",
-					"instruction": "Schreib das Wort von der linken Seite.",
+					"instruction": "Schreib das Wort von den Grammatikseiten, bei Adjektiven mit der richtigen Endung.",
 					"kind": "gaps",
 					"items": [
 						{
-							"before": "Der Film setzt sich mit der Frage",
-							"after": ", wie Medien unsere Sicht prägen.",
-							"answer": "auseinander"
+							"before": "Die Kritik",
+							"after": "dem Gemälde war scharf.",
+							"answer": "an"
 						},
 						{
 							"before": "Die Begeisterung",
@@ -712,12 +758,12 @@
 						},
 						{
 							"before": "Eine vielschichtige, wenn auch nicht immer",
-							"after": "Inszenierung. (≠ schwer zu verstehen)",
+							"after": "Inszenierung. (= leicht zu verstehen)",
 							"answer": "zugängliche"
 						},
 						{
 							"before": "Insgesamt: eine",
-							"after": "Inszenierung. (≈ gut gemacht)",
+							"after": "Inszenierung. (≈ gut gemacht, von gelingen)",
 							"answer": "gelungene"
 						}
 					]
@@ -765,7 +811,8 @@
 							"answer": "Mittelweg"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_lesen_experten"
 				},
 				{
 					"title": "Finde den Fehler",
@@ -794,7 +841,7 @@
 				},
 				{
 					"title": "Das genaue Wort",
-					"instruction": "Schreib es mit einem genaueren Wort von der linken Seite.",
+					"instruction": "Schreib es mit einem genaueren Wort von den Grammatikseiten.",
 					"kind": "write",
 					"items": [
 						{
@@ -836,7 +883,8 @@
 							"answer": "festlegen"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_sprechen_abschwaechen"
 				},
 				{
 					"title": "Schwäche es ab",
@@ -889,7 +937,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Eine Zeitungskolumne, vorgelesen. Achte auf jedes Wort, das stärker oder schwächer ist, als es aussieht."
+				"intro": "Ein Essay über das Bauhaus, eine Kunstschule, die nur vierzehn Jahre bestand. Der Text wird dir vorgelesen. Notiere, mit welchen Wörtern der Autor die Schule bewertet, und sag, wie stark jedes ist."
 			},
 			"speak": {
 				"intro": "Sag es Zeile für Zeile in der richtigen Stärke. Dann sag dem Tutor ehrlich und sanft deine Meinung zu einem Film."
@@ -914,7 +962,7 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 50,
 						"y": 12,
 						"side": "right"
@@ -932,7 +980,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 25,
 						"y": 44,
 						"side": "right"
@@ -948,7 +996,7 @@
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 92,
@@ -968,7 +1016,7 @@
 			},
 			"reading": {
 				"title": "Ein gewagtes Werk",
-				"intro": "Lenas Cousine zeigt ihre erste Ausstellung: zwölf große graue Leinwände. Frau Huber ist wegen des Weins gekommen. Max soll etwas Nettes sagen. Er hat dieses Kapitel gelernt, und die Künstlerin Sina steht mit hoffnungsvollem Blick direkt neben ihm.",
+				"intro": "Lenas Cousine zeigt ihre erste Ausstellung: zwölf große graue Leinwände. Frau Huber ist wegen des Weins gekommen. Max soll etwas Nettes sagen. Er hat die Sprache der Kritik gelernt, und die Künstlerin Sina steht mit hoffnungsvollem Blick direkt neben ihm.",
 				"photos": [
 					{
 						"photo": "b2c12_galerie_a",
@@ -1082,7 +1130,7 @@
 					},
 					{
 						"title": "Weniger hart",
-						"instruction": "Schwäche jeden Satz ab, wie Max es täte.",
+						"instruction": "Schwäche jeden Satz ab, wie Max es täte. Nimm Max’ Sätze im Text als Muster.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -1174,7 +1222,292 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "In der Ausstellung",
+						"items": [
+							{
+								"de": "das Exponat",
+								"en": "exhibit",
+								"eg": "Jedes *Exponat* steht unter einem eigenen Scheinwerfer.",
+								"pl": "die Exponate"
+							},
+							{
+								"de": "die Installation",
+								"en": "installation (art)",
+								"eg": "Die *Installation* im Treppenhaus besteht aus tausend Gläsern.",
+								"pl": "die Installationen"
+							},
+							{
+								"de": "der Betrachter",
+								"en": "viewer, beholder",
+								"eg": "Der *Betrachter* soll selbst entscheiden, was er sieht.",
+								"pl": "die Betrachter"
+							},
+							{
+								"de": "die Retrospektive",
+								"en": "retrospective",
+								"eg": "Das Museum widmet Sinas Lehrer eine große *Retrospektive*.",
+								"pl": "die Retrospektiven"
+							},
+							{
+								"de": "der Kunstkritiker",
+								"en": "art critic",
+								"eg": "Der *Kunstkritiker* der Zeitung hat die Eröffnung nicht besucht.",
+								"pl": "die Kunstkritiker"
+							},
+							{
+								"de": "der Galerist",
+								"en": "gallery owner",
+								"eg": "Der *Galerist* verkauft nur Bilder, an die er glaubt.",
+								"pl": "die Galeristen"
+							},
+							{
+								"de": "die Anerkennung",
+								"en": "recognition, appreciation",
+								"eg": "Für ihren Mut erntet Sina viel *Anerkennung*.",
+								"pl": "die Anerkennungen"
+							}
+						]
+					},
+					{
+						"title": "Wie wirkt das Werk?",
+						"items": [
+							{
+								"de": "durchwachsen",
+								"en": "mixed, so-so",
+								"eg": "Die Kritiken zur neuen Ausstellung waren *durchwachsen*."
+							},
+							{
+								"de": "mittelmäßig",
+								"en": "mediocre",
+								"eg": "Technisch ist das Bild gut, inhaltlich eher *mittelmäßig*."
+							},
+							{
+								"de": "wegweisend",
+								"en": "groundbreaking, pioneering",
+								"eg": "Dr. Blum nennt diese Arbeit *wegweisend* für die junge Kunst."
+							},
+							{
+								"de": "unausgegoren",
+								"en": "half-baked, not fully worked out",
+								"eg": "Die Idee ist gut, das Konzept aber noch *unausgegoren*."
+							},
+							{
+								"de": "überspitzt",
+								"en": "exaggerated, pointed",
+								"eg": "Die Kritik von Frau Huber war etwas *überspitzt*."
+							}
+						]
+					},
+					{
+						"title": "Urteilen und abschwächen",
+						"items": [
+							{
+								"de": "schönreden",
+								"en": "to gloss over, to talk up",
+								"eg": "Max will das Werk nicht *schönreden*."
+							},
+							{
+								"de": "sich abgrenzen von",
+								"en": "to set oneself apart from",
+								"eg": "Die Künstlerin *grenzt* sich von der Pop-Art *ab*."
+							},
+							{
+								"de": "entkräften",
+								"en": "to refute, to weaken (an argument)",
+								"eg": "Das Argument des Kritikers lässt sich kaum *entkräften*."
+							},
+							{
+								"de": "beipflichten",
+								"en": "to agree with, to concur",
+								"eg": "Frau Huber *pflichtet* der Künstlerin ausnahmsweise *bei*."
+							},
+							{
+								"de": "das Understatement",
+								"en": "understatement",
+								"eg": "Für die Britin ist *Understatement* eine Frage des Stils.",
+								"pl": "die Understatements"
+							},
+							{
+								"de": "die Geschmackssache",
+								"en": "matter of taste",
+								"eg": "Ob Grau eine Farbe ist, bleibt *Geschmackssache*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Beurteilung",
+								"en": "assessment, judgement",
+								"eg": "Die *Beurteilung* eines Kunstwerks fällt nie ganz objektiv aus.",
+								"pl": "die Beurteilungen"
+							},
+							{
+								"de": "die Einschätzung",
+								"en": "estimate, assessment",
+								"eg": "Nach meiner *Einschätzung* wird die Ausstellung ein Erfolg.",
+								"pl": "die Einschätzungen"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Retrospektive · Exponat · durchwachsen · Geschmackssache · wegweisend · schönreden.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Zum 70. Geburtstag zeigt die Stadt eine große",
+							"after": "des Malers.",
+							"answer": "Retrospektive"
+						},
+						{
+							"before": "Dieses",
+							"after": "darf man nicht anfassen, es steht hinter Glas.",
+							"answer": "Exponat"
+						},
+						{
+							"before": "Die Kritiken waren",
+							"after": ": Manche lobten, andere spotteten.",
+							"answer": "durchwachsen"
+						},
+						{
+							"before": "Ob man graue Bilder schön findet, ist reine",
+							"after": ".",
+							"answer": "Geschmackssache"
+						},
+						{
+							"before": "Ihr Aufsatz gilt bis heute als",
+							"after": "für die Forschung.",
+							"answer": "wegweisend"
+						},
+						{
+							"before": "Du musst das Ergebnis nicht",
+							"after": ", sei ehrlich.",
+							"answer": "schönreden"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus dem C1.1-Buch (Kapitel 3 bis 10), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Wir sind uns der Folgen",
+							"options": [
+								"bewusst",
+								"wichtig"
+							],
+							"after": ".",
+							"answer": "bewusst"
+						},
+						{
+							"before": "Der Umsatz stieg",
+							"options": [
+								"von",
+								"um"
+							],
+							"after": "40 auf 60 Prozent.",
+							"answer": "von"
+						},
+						{
+							"before": "Wir fahren oft Bahn,",
+							"options": [
+								"zumal",
+								"damit"
+							],
+							"after": "sie günstig ist.",
+							"answer": "zumal"
+						},
+						{
+							"before": "Das neue Gesetz",
+							"options": [
+								"kommt",
+								"bringt"
+							],
+							"after": "im Mai zur Anwendung.",
+							"answer": "kommt"
+						},
+						{
+							"before": "Er bekam das Buch",
+							"options": [
+								"geschenkt",
+								"schenkt"
+							],
+							"after": ".",
+							"answer": "geschenkt"
+						},
+						{
+							"before": "Der noch",
+							"options": [
+								"zu prüfende",
+								"prüfende"
+							],
+							"after": "Antrag liegt auf dem Tisch.",
+							"answer": "zu prüfende"
+						},
+						{
+							"before": "Es regnete in Strömen;",
+							"options": [
+								"dennoch",
+								"deshalb"
+							],
+							"after": "gingen wir spazieren.",
+							"answer": "dennoch"
+						},
+						{
+							"before": "Weder hat die Firma reagiert,",
+							"options": [
+								"noch",
+								"oder"
+							],
+							"after": "hat die Behörde geantwortet.",
+							"answer": "noch"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Kurzkritik",
+					"intro": "Du schreibst für ein Stadtmagazin eine kurze Kritik zu einer Ausstellung. Lies zuerst Maxens Text, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Max schreibt eine Kurzkritik",
+						"de": "Die Ausstellung „Leere Räume“ zeigt zwölf große graue Leinwände. Ihre Wirkung ist durchwachsen: Einerseits setzt sich die Künstlerin gewissermaßen mit der Stille auseinander, andererseits bleibt der Betrachter ratlos zurück. Gelungen finde ich die Beleuchtung, die jedes Exponat ruhig hervorhebt. Weniger überzeugend ist die Auswahl der Farben, die auf Dauer eintönig wirkt. Gelinde gesagt: ein anspruchsvolles Experiment, das nicht jedem gefallen dürfte. Ob es wegweisend ist, wird sich zeigen. Zur Würdigung ihres Mutes lohnt sich der Besuch dennoch."
+					},
+					"task": {
+						"title": "Deine Kritik",
+						"instruction": "Vier Sätze: Wie wirkt die Ausstellung, was ist gelungen, was überzeugt weniger, und wie fällt dein Gesamturteil aus?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Die Ausstellung wirkt auf mich durchwachsen. Gelungen finde ich die Auswahl der Exponate. Weniger überzeugend ist die Beleuchtung. Insgesamt dürfte sie nicht jedem gefallen.",
+						"items": [
+							{
+								"before": "Die Ausstellung wirkt",
+								"after": ""
+							},
+							{
+								"before": "Gelungen finde ich",
+								"after": ""
+							},
+							{
+								"before": "Weniger überzeugend ist",
+								"after": ""
+							},
+							{
+								"before": "Insgesamt dürfte",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Nutze statt „interessant“ ein genaueres Wort: Die Ausstellung ist *durchwachsen*, *anspruchsvoll* oder *wegweisend*.",
+						"Schwäche einmal ab, nicht doppelt: *dürfte* genügt, ein zusätzliches *vermutlich* ist zu viel: Sie *dürfte* nicht jedem gefallen.",
+						"Aus einem Verb wird ein Nomen mit Präposition: Die *Auseinandersetzung mit* der Stille, die *Kritik an* der Farbwahl."
+					]
+				}
+			}
 		},
 		{
 			"id": "tatort",
@@ -1183,7 +1516,7 @@
 			"subtitle": "Modalverben dafür, wie sicher du bist, und Kritik im Nachhinein",
 			"accent": "mustard",
 			"quiz": "quest_c1_2_modal_vermutung",
-			"listenQuiz": "quest_c1_2_hoeren_hoerspiel",
+			"listenQuiz": "quest_c1_2_hoeren_tagebuecher",
 			"speakQuiz": "quest_c1_2_sprechen_kurzcheck",
 			"appQuizzes": {
 				"woerter": [
@@ -1197,7 +1530,7 @@
 					{
 						"quiz": "quest_c1_2_hoeren_hoerspiel",
 						"for": "20:40 Uhr",
-						"note": "Ein Hörspiel: Der späte Gast. Hör zu und beantworte 8 Fragen."
+						"note": "Ein Hörspiel: Der späte Gast. Hör zu und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -1239,6 +1572,18 @@
 						"for": "Übung 6 · Erst Kritik, dann Empfehlung",
 						"note": "Ein kurzer Sprech-Check zu den Modalverben mit deinem KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_kultur",
+						"for": "Weißt du noch? · Kapitel 1",
+						"note": "Die Regel aus Kapitel 1 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -1256,7 +1601,7 @@
 							},
 							{
 								"de": "der Täter",
-								"pl": "–",
+								"pl": "die Täter",
 								"en": "culprit",
 								"image": "taeter"
 							},
@@ -1282,17 +1627,17 @@
 								"de": "das Absperrband",
 								"pl": "die Absperrbänder",
 								"en": "police tape",
-								"image": "absperrband"
+								"image": "bk_absperrband"
 							},
 							{
 								"de": "der Schlüssel",
-								"pl": "–",
+								"pl": "die Schlüssel",
 								"en": "key",
 								"image": "schluessel"
 							},
 							{
 								"de": "das Fenster",
-								"pl": "–",
+								"pl": "die Fenster",
 								"en": "window",
 								"image": "fenster"
 							},
@@ -1316,7 +1661,7 @@
 							},
 							{
 								"de": "der Fernseher",
-								"pl": "–",
+								"pl": "die Fernseher",
 								"en": "TV set",
 								"image": "fernseher"
 							},
@@ -1408,6 +1753,40 @@
 								"en": "to solve"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Das spricht eindeutig dagegen.",
+						"en": "That clearly speaks against it."
+					},
+					{
+						"de": "Es dürfte sich um einen Irrtum handeln.",
+						"en": "It is probably a mistake."
+					},
+					{
+						"de": "Daraus lässt sich schließen, dass er gelogen hat.",
+						"en": "One can conclude from this that he lied."
+					},
+					{
+						"de": "Das kann er unmöglich gewusst haben.",
+						"en": "He cannot possibly have known that."
+					},
+					{
+						"de": "Wir sollten keine voreiligen Schlüsse ziehen.",
+						"en": "We should not jump to conclusions."
+					},
+					{
+						"de": "Das hätte man früher merken müssen.",
+						"en": "One should have noticed that earlier."
+					},
+					{
+						"de": "Es spricht einiges dafür, dass sie recht hat.",
+						"en": "There is a good deal to suggest that she is right."
+					},
+					{
+						"de": "Darauf deutet nichts hin.",
+						"en": "Nothing points to that."
 					}
 				]
 			},
@@ -1891,7 +2270,7 @@
 			"practise": [
 				{
 					"title": "Wie sicher?",
-					"instruction": "Schreib muss, dürfte, könnte oder kann (nicht).",
+					"instruction": "Schreib muss, müsste, dürfte, könnte oder kann (nicht).",
 					"kind": "gaps",
 					"items": [
 						{
@@ -1928,17 +2307,17 @@
 					"items": [
 						{
 							"before": "Die Straße ist nass – es",
-							"after": "geregnet",
+							"after": "geregnet (fast sicher)",
 							"answer": "muss … haben"
 						},
 						{
 							"before": "Er ist nicht da – er",
-							"after": "den Bus verpasst",
+							"after": "den Bus verpasst (wahrscheinlich)",
 							"answer": "dürfte … haben"
 						},
 						{
-							"before": "Die Fenster sind dunkel – sie",
-							"after": "verreist",
+							"before": "Die Fenster sind dunkel – die Nachbarn",
+							"after": "verreist (möglich)",
 							"answer": "könnten … sein"
 						}
 					],
@@ -1988,7 +2367,7 @@
 				},
 				{
 					"title": "Der Verbblock",
-					"instruction": "Schreib die beiden Wörter ans Ende.",
+					"instruction": "Schreib das fehlende Wort oder die fehlenden Wörter.",
 					"kind": "gaps",
 					"items": [
 						{
@@ -2008,7 +2387,7 @@
 						},
 						{
 							"before": "Es wäre ratsam",
-							"after": ", die Frist vorher zu klären.",
+							"after": ", die Frist vorher zu klären. (Partizip von sein)",
 							"answer": "gewesen"
 						}
 					]
@@ -2052,7 +2431,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Hörspiel, vorgelesen. Sag bei jedem Szenenwechsel, wer es sein könnte, wer es sein muss und wer es nicht sein kann."
+				"intro": "Ein Radiofeature über die gefälschten Tagebücher von 1983. Achte auf muss, dürfte, könnte und mag: Wie sicher ist sich die Sprecherin an jeder Stelle?"
 			},
 			"speak": {
 				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor, jede so vorsichtig, wie du es wirklich glaubst."
@@ -2099,16 +2478,16 @@
 					},
 					{
 						"de": "das Schaufenster",
-						"pl": "–",
+						"pl": "die Schaufenster",
 						"en": "shop window",
-						"image": "fenster",
+						"image": "bk_schaufenster",
 						"x": 86,
 						"y": 62,
 						"side": "left"
 					},
 					{
 						"de": "der Leitkegel",
-						"pl": "–",
+						"pl": "die Leitkegel",
 						"en": "traffic cone",
 						"image": "leitkegel",
 						"x": 46,
@@ -2128,7 +2507,7 @@
 			},
 			"reading": {
 				"title": "20:40 Uhr",
-				"intro": "Sonntagabend bei Lena. Der Krimi läuft, wie jeden Sonntag. Niemand darf sprechen, und alle sprechen. Max hat nur die ersten zehn Minuten gesehen. Frau Huber hat ihr eigenes Sesselkissen mitgebracht und lag noch nie daneben.",
+				"intro": "Sonntagabend bei Lena. Der Krimi läuft, wie jeden Sonntag. Niemand darf sprechen, und alle sprechen. Max hat nur die ersten zehn Minuten gesehen. Frau Huber hat ihr eigenes Sesselkissen mitgebracht und hat bisher immer richtig getippt.",
 				"photos": [
 					{
 						"photo": "b2c12_tatort_a",
@@ -2187,7 +2566,7 @@
 					}
 				],
 				"en": "Max: It’s probably the gardener. He has no alibi. · Lena: The gardener can’t have done it. He was in Hamburg. · Max: Then it might have been the daughter. She ought to have the key. · Lena: Shh! The detective should have asked the brother! Why doesn’t she ask him? · Frau Huber isn’t looking at the screen. She’s eating crisps. · Frau Huber: It was the neighbour. · Max: What neighbour? There’s no neighbour. · Frau Huber: In minute eleven. The curtain moved. Someone must have been standing at the window. You should have seen that. · 21.44. The detective rings the neighbour’s bell. The neighbour opens the door. She saw everything, and she did it. · Lena: How did you know? · Frau Huber: I’d have done the same. She waited far too long. She could have poisoned him as early as minute eleven. · It’s quiet for a moment. Max slowly puts his teacup back on the table.",
-				"fact": "Das gemeinsame Schauen von großem Spiel oder Krimi heißt auf Deutsch *Public Viewing*, was englisch aussieht, im Englischen aber etwas ganz anderes bedeutet. Jede Stadt hat ihr Team, die Sendung läuft seit 1970. Viele Kneipen zeigen sie auf der Leinwand, und wehe dem, der redet.",
+				"fact": "Das gemeinsame Schauen von großem Spiel oder Krimi heißt auf Deutsch *Public Viewing*, was englisch aussieht, im Englischen aber etwas ganz anderes bedeutet. Beim Sonntagskrimi hat jede Stadt ihr Ermittlerteam, die Reihe läuft seit 1970. Viele Kneipen zeigen ihn auf der Leinwand, und wehe dem, der redet.",
 				"tasks": [
 					{
 						"title": "Was steht im Text?",
@@ -2244,7 +2623,7 @@
 					},
 					{
 						"title": "Wie sicher?",
-						"instruction": "Sag es mit dem richtigen Modalverb.",
+						"instruction": "Sag es mit dem richtigen Modalverb, in der Vergangenheit: Modalverb + Partizip + sein.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -2268,7 +2647,7 @@
 				"photo": "b2c12_tatort_doc",
 				"caption": "Ein Steckbrief aus Magdeburg, 1818",
 				"tall": true,
-				"intro": "Ein echter Steckbrief aus einer Zeitung von 1818, in Fraktur. Ein Maschinenbauer ist mit der Kutsche seines Arbeitgebers durchgebrannt. Such das Wort *angeblich*, das du aus diesem Buch kennst. Zweihundert Jahre später leistet es genau dasselbe.",
+				"intro": "Ein echter Steckbrief aus einer Zeitung von 1818, in Fraktur. Ein Maschinenbauer ist mit der Kutsche seines Arbeitgebers durchgebrannt. Such das Wort *angeblich* (= wie man sagt, ohne Beweis). Zweihundert Jahre später leistet es genau dasselbe.",
 				"fact": "Solche Anzeigen waren die hauseigene Krimiserie einer Zeitung. Diese nennt Größe, Haar und sogar den Mantel, bis zum englischen Schnitt. Ob man Ernst Neubauer je gefasst hat, steht hier nicht.",
 				"tasks": [
 					{
@@ -2326,7 +2705,7 @@
 					},
 					{
 						"title": "Wie sicher?",
-						"instruction": "Sag es mit soll oder dürfte.",
+						"instruction": "Sag es mit soll (= man sagt, es heißt) oder dürfte.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -2346,7 +2725,288 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Ermittlungen im Krimi",
+						"items": [
+							{
+								"de": "der Tatverdächtige",
+								"en": "suspect",
+								"eg": "Der *Tatverdächtige* hat für den Abend kein Alibi.",
+								"pl": "die Tatverdächtigen"
+							},
+							{
+								"de": "das Indiz",
+								"en": "indication, piece of circumstantial evidence",
+								"eg": "Ein nasser Schirm im Flur ist für Max schon ein *Indiz*.",
+								"pl": "die Indizien"
+							},
+							{
+								"de": "der Ermittler",
+								"en": "investigator",
+								"eg": "Die *Ermittler* sperren die Straße vor dem Haus ab.",
+								"pl": "die Ermittler"
+							},
+							{
+								"de": "das Geständnis",
+								"en": "confession",
+								"eg": "Nach drei Stunden legt der Gärtner ein *Geständnis* ab.",
+								"pl": "die Geständnisse"
+							},
+							{
+								"de": "der Tathergang",
+								"en": "course of events (of a crime)",
+								"eg": "Die Kommissarin lässt den *Tathergang* noch einmal nachstellen.",
+								"pl": "–"
+							},
+							{
+								"de": "die Mutmaßung",
+								"en": "conjecture, speculation",
+								"eg": "Lenas *Mutmaßungen* über den Täter sind meist falsch.",
+								"pl": "die Mutmaßungen"
+							},
+							{
+								"de": "die Unschuldsvermutung",
+								"en": "presumption of innocence",
+								"eg": "Bis zum Urteil gilt für alle die *Unschuldsvermutung*.",
+								"pl": "–"
+							}
+						]
+					},
+					{
+						"title": "Wie überzeugend ist das?",
+						"items": [
+							{
+								"de": "widersprüchlich",
+								"en": "contradictory",
+								"eg": "Die Aussagen der beiden Zeugen sind *widersprüchlich*."
+							},
+							{
+								"de": "fadenscheinig",
+								"en": "flimsy, thin (excuse)",
+								"eg": "Seine Ausrede klingt reichlich *fadenscheinig*."
+							},
+							{
+								"de": "haltlos",
+								"en": "unfounded",
+								"eg": "Die Vorwürfe gegen den Nachbarn sind völlig *haltlos*."
+							},
+							{
+								"de": "vage",
+								"en": "vague",
+								"eg": "Die Zeugin konnte nur *vage* Angaben machen."
+							},
+							{
+								"de": "plausibel",
+								"en": "plausible",
+								"eg": "Für Lena klingt die Geschichte durchaus *plausibel*."
+							}
+						]
+					},
+					{
+						"title": "Schlüsse ziehen",
+						"items": [
+							{
+								"de": "ermitteln",
+								"en": "to investigate, to establish",
+								"eg": "Die Polizei *ermittelt* in alle Richtungen."
+							},
+							{
+								"de": "ausschließen",
+								"en": "to rule out",
+								"eg": "Man kann einen Zufall nicht ganz *ausschließen*."
+							},
+							{
+								"de": "mutmaßen",
+								"en": "to speculate, to surmise",
+								"eg": "Es hilft nichts, nur zu *mutmaßen*; wir brauchen Fakten."
+							},
+							{
+								"de": "schlussfolgern",
+								"en": "to conclude",
+								"eg": "Max *schlussfolgert* aus den Spuren, dass jemand das Fenster geöffnet hat."
+							},
+							{
+								"de": "rekonstruieren",
+								"en": "to reconstruct",
+								"eg": "Die Ermittler *rekonstruieren* den Abend Minute für Minute."
+							},
+							{
+								"de": "zurückverfolgen",
+								"en": "to trace back",
+								"eg": "Man kann den Anruf bis zu einer Telefonzelle *zurückverfolgen*."
+							},
+							{
+								"de": "belasten",
+								"en": "to incriminate",
+								"eg": "Die Aussage der Nachbarin *belastet* den Tatverdächtigen schwer."
+							},
+							{
+								"de": "vorgeben",
+								"en": "to pretend, to claim",
+								"eg": "Der Mann *gibt* *vor*, den Täter nicht zu kennen."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Indiz · Geständnis · haltlos · ausschließen · rekonstruieren · Tatverdächtige.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ein Fingerabdruck am Glas ist ein wichtiges",
+							"after": "für die Polizei.",
+							"answer": "Indiz"
+						},
+						{
+							"before": "Plötzlich legt der Mann ein",
+							"after": "ab und weint.",
+							"answer": "Geständnis"
+						},
+						{
+							"before": "Ohne Zeugen sind die Vorwürfe völlig",
+							"after": ".",
+							"answer": "haltlos"
+						},
+						{
+							"before": "Einen Unfall kann man bei diesen Spuren nicht",
+							"after": ".",
+							"answer": "ausschließen"
+						},
+						{
+							"before": "Die Experten wollen den Hergang des Abends",
+							"after": ".",
+							"answer": "rekonstruieren"
+						},
+						{
+							"before": "Der",
+							"after": "wurde nach dem Verhör wieder freigelassen.",
+							"answer": "Tatverdächtige"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 und aus dem C1.1-Buch (Kapitel 3 bis 5 und 9), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das Bild",
+							"options": [
+								"dürfte",
+								"dürfen"
+							],
+							"after": "kaum jedem gefallen.",
+							"answer": "dürfte"
+						},
+						{
+							"before": "Sie ist sich ihrer Rolle voll",
+							"options": [
+								"bewusst",
+								"bewusste"
+							],
+							"after": ".",
+							"answer": "bewusst"
+						},
+						{
+							"before": "Die Preise stiegen",
+							"options": [
+								"von",
+								"bis"
+							],
+							"after": "zehn auf zwölf Euro.",
+							"answer": "von"
+						},
+						{
+							"before": "Das Projekt",
+							"options": [
+								"kommt",
+								"bringt"
+							],
+							"after": "im Herbst zur Ausführung.",
+							"answer": "kommt"
+						},
+						{
+							"before": "Er bekam den Preis",
+							"options": [
+								"verliehen",
+								"verleiht"
+							],
+							"after": ".",
+							"answer": "verliehen"
+						},
+						{
+							"before": "Sollte es morgen regnen,",
+							"options": [
+								"fällt",
+								"fallen"
+							],
+							"after": "das Fest aus.",
+							"answer": "fällt"
+						},
+						{
+							"before": "Die Kritik war",
+							"options": [
+								"überspitzt",
+								"überspitzte"
+							],
+							"after": ", aber nicht unfair.",
+							"answer": "überspitzt"
+						},
+						{
+							"before": "Das Werk wirkt,",
+							"options": [
+								"gelinde",
+								"glatt"
+							],
+							"after": "gesagt, etwas unfertig.",
+							"answer": "gelinde"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Kommentar zum Krimi",
+					"intro": "Du schreibst in einem Forum zu einem Krimi, was der Täter getan haben könnte. Lies zuerst Lenas Beitrag, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Lena schreibt im Forum",
+						"de": "Zum Sonntagskrimi: Der Gärtner kann es nicht gewesen sein, denn er war nachweislich in Hamburg. Die Tochter dürfte den Schlüssel gehabt haben, und sie muss das Haus am Abend verlassen haben. Das alles ist natürlich nur eine Mutmaßung, ein stichhaltiger Beweis fehlt noch. Gestört hat mich aber die Arbeit der Kommissarin: Sie hätte den Bruder viel früher befragen müssen. Dieser Fehler hätte vermieden werden können. Vielleicht klärt die nächste Folge, wer den Schlüssel wirklich benutzt hat. Ich bleibe gespannt."
+					},
+					"task": {
+						"title": "Dein Beitrag",
+						"instruction": "Vier Sätze: Wer war es nicht, wer war es vermutlich, was war nicht gut gelöst, und was fehlt noch?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Der Gärtner kann es nicht gewesen sein. Die Tochter dürfte den Schlüssel gehabt haben. Die Kommissarin hätte sie früher befragen müssen. Ein stichhaltiger Beweis fehlt noch.",
+						"items": [
+							{
+								"before": "Der Gärtner kann",
+								"after": ""
+							},
+							{
+								"before": "Die Tochter dürfte",
+								"after": ""
+							},
+							{
+								"before": "Die Kommissarin hätte",
+								"after": ""
+							},
+							{
+								"before": "Ein stichhaltiger Beweis",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Über damals sprichst du mit Modalverb und Infinitiv Perfekt am Ende: Er *dürfte* den Schlüssel *gehabt haben*.",
+						"Der Verbblock steht am Satzende, bei Kritik im Nachhinein mit *hätte*: Sie *hätte* ihn früher *befragen müssen*.",
+						"Kritik ohne Person klingt höflicher, mit Passiv: Das *hätte vermieden werden können*."
+					]
+				}
+			}
 		},
 		{
 			"id": "boulevard",
@@ -2355,7 +3015,7 @@
 			"subtitle": "Man sagt, er behauptet, und Berichte im Konjunktiv I",
 			"accent": "sage",
 			"quiz": "quest_c1_2_modal_hoerensagen",
-			"listenQuiz": "quest_c1_2_hoeren_reportage",
+			"listenQuiz": "quest_c1_2_lesen_benin",
 			"speakQuiz": "quest_c1_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -2369,7 +3029,7 @@
 					{
 						"quiz": "quest_c1_2_hoeren_tagebuecher",
 						"for": "Der Kuchenklau",
-						"note": "Die gefälschten Hitler-Tagebücher, April 1983: Hör zu und beantworte 8 Fragen."
+						"note": "Die gefälschten Hitler-Tagebücher, April 1983: Hör zu und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -2389,8 +3049,8 @@
 				"alltag": [
 					{
 						"quiz": "quest_c1_2_lesen_benin",
-						"for": "Wer sagt das?",
-						"note": "Wem gehören die Benin-Bronzen? Lies und beantworte 8 Fragen."
+						"for": "soll oder will?",
+						"note": "Wem gehören die Benin-Bronzen? Lies und beantworte die Fragen."
 					}
 				],
 				"uebungen-1": [
@@ -2409,7 +3069,19 @@
 					{
 						"quiz": "quest_c1_2_hoeren_reportage",
 						"for": "Übung 6 · Ein Samstag im Nordviertel",
-						"note": "Eine Reportage zum Hören: Hör zu und beantworte 8 Fragen."
+						"note": "Eine Reportage zum Hören: Hör zu und beantworte die Fragen."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_modal_vermutung",
+						"for": "Weißt du noch? · Kapitel 2",
+						"note": "Die Regel aus Kapitel 2 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -2476,13 +3148,13 @@
 							},
 							{
 								"de": "das Gemälde",
-								"pl": "–",
+								"pl": "die Gemälde",
 								"en": "painting",
 								"image": "cpd_gemaelde"
 							},
 							{
 								"de": "der Rahmen",
-								"pl": "–",
+								"pl": "die Rahmen",
 								"en": "frame",
 								"image": "bild"
 							},
@@ -2496,7 +3168,7 @@
 								"de": "die Mauer",
 								"pl": "-n",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_mauer"
 							},
 							{
 								"de": "die Münze",
@@ -2533,7 +3205,7 @@
 							},
 							{
 								"de": "der Sprecher",
-								"pl": "–",
+								"pl": "die Sprecher",
 								"en": "spokesman"
 							},
 							{
@@ -2582,6 +3254,40 @@
 								"en": "to comment on"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Dem Bericht zufolge soll er das Bild gestohlen haben.",
+						"en": "According to the report, he is said to have stolen the painting."
+					},
+					{
+						"de": "Das lässt sich bislang nicht bestätigen.",
+						"en": "That cannot be confirmed so far."
+					},
+					{
+						"de": "Laut Angaben des Sprechers ist das nicht der Fall.",
+						"en": "According to the spokesman, this is not the case."
+					},
+					{
+						"de": "Ich gebe nur wieder, was ich gehört habe.",
+						"en": "I am only repeating what I heard."
+					},
+					{
+						"de": "Dafür gibt es keinen Beleg.",
+						"en": "There is no evidence for that."
+					},
+					{
+						"de": "Ich würde zuerst die Quelle prüfen.",
+						"en": "I would check the source first."
+					},
+					{
+						"de": "Wie es heißt, werden morgen weitere Einzelheiten bekannt.",
+						"en": "Reportedly, more details will emerge tomorrow."
+					},
+					{
+						"de": "Er will davon nichts gewusst haben.",
+						"en": "He claims to have known nothing about it."
 					}
 				]
 			},
@@ -2796,7 +3502,7 @@
 									"Angeblich",
 									"Wirklich"
 								],
-								"after": "war er dort.",
+								"after": "war er dort, aber niemand hat ihn gesehen.",
 								"answer": "Angeblich"
 							}
 						]
@@ -2812,7 +3518,7 @@
 							"root": {
 								"q": "Sieht er aus wie die normale Form?",
 								"yes": {
-									"answer": "nimm den Konjunktiv II",
+									"answer": "nimm den Konjunktiv II (die Ersatzform)",
 									"example": "sie haben → sie hätten"
 								},
 								"no": {
@@ -3093,7 +3799,7 @@
 				},
 				{
 					"title": "Finde den Fehler",
-					"instruction": "Jeder Satz hat einen Fehler. Schreib ihn richtig.",
+					"instruction": "Der Satz hat einen Fehler. Schreib ihn richtig.",
 					"kind": "write",
 					"items": [
 						{
@@ -3174,7 +3880,8 @@
 							"answer": "ersetzen"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_hoeren_reportage"
 				},
 				{
 					"title": "Finde den Fehler",
@@ -3203,7 +3910,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Reporter vor Ort. Hör zu und gib den Bericht wieder wie eine Zeitung: mit soll, will und sei."
+				"intro": "Ein Bericht über die Benin-Bronzen und ihre Rückgabe. Der Text wird dir vorgelesen. Achte auf soll, will und den Konjunktiv I und sag bei jedem Satz: Wer behauptet das?"
 			},
 			"speak": {
 				"intro": "Sprich mit dem Tutor über Kultur und Medien und sag, wie sicher du bist, woher du es hast und was du nur vermutest."
@@ -3226,7 +3933,7 @@
 				"labels": [
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 55,
@@ -3271,7 +3978,7 @@
 					},
 					{
 						"de": "das Pflaster",
-						"pl": "–",
+						"pl": "die Pflaster",
 						"en": "paving",
 						"image": "fahrbahnbelag",
 						"x": 50,
@@ -3390,7 +4097,7 @@
 						]
 					},
 					{
-						"title": "Wer sagt das?",
+						"title": "soll oder will?",
 						"instruction": "Sag es mit soll oder will.",
 						"kind": "write",
 						"cols": 1,
@@ -3473,7 +4180,7 @@
 					},
 					{
 						"title": "Wer sagt das?",
-						"instruction": "Gib jeden Satz im Konjunktiv I wieder.",
+						"instruction": "Gib jeden Satz wieder: im Konjunktiv I (er stehe, er müsse) oder mit soll.",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -3493,7 +4200,288 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Medien und Quellen",
+						"items": [
+							{
+								"de": "der Pressesprecher",
+								"en": "press spokesman",
+								"eg": "Der *Pressesprecher* der Stadt äußert sich erst am Nachmittag.",
+								"pl": "die Pressesprecher"
+							},
+							{
+								"de": "die Enthüllung",
+								"en": "revelation, exposé",
+								"eg": "Die *Enthüllung* im Lokalblatt kam für den Bürgermeister überraschend.",
+								"pl": "die Enthüllungen"
+							},
+							{
+								"de": "die Recherche",
+								"en": "research, investigation (journalistic)",
+								"eg": "Vroni verbringt eine Woche mit der *Recherche* zum Kuchenklau.",
+								"pl": "die Recherchen"
+							},
+							{
+								"de": "der Informant",
+								"en": "informant, source",
+								"eg": "Der *Informant* möchte seinen Namen nicht in der Zeitung lesen.",
+								"pl": "die Informanten"
+							},
+							{
+								"de": "die Sensationslust",
+								"en": "craving for sensation",
+								"eg": "Aus *Sensationslust* drucken manche Blätter jedes Gerücht.",
+								"pl": "–"
+							},
+							{
+								"de": "die Glaubwürdigkeit",
+								"en": "credibility",
+								"eg": "Eine einzige Falschmeldung kann die *Glaubwürdigkeit* einer Zeitung ruinieren.",
+								"pl": "–"
+							},
+							{
+								"de": "der Wahrheitsgehalt",
+								"en": "truth content, degree of truth",
+								"eg": "Den *Wahrheitsgehalt* der Geschichte prüft Dr. Blum zuerst.",
+								"pl": "–"
+							}
+						]
+					},
+					{
+						"title": "Wie seriös ist das?",
+						"items": [
+							{
+								"de": "reißerisch",
+								"en": "sensationalist, lurid",
+								"eg": "Die Schlagzeile des Boulevardblatts war *reißerisch* und übertrieben."
+							},
+							{
+								"de": "tendenziös",
+								"en": "biased, slanted",
+								"eg": "Der Bericht über das Fest ist *tendenziös* geschrieben."
+							},
+							{
+								"de": "seriös",
+								"en": "reputable, serious",
+								"eg": "Ein *seriöses* Blatt nennt immer seine Quellen."
+							},
+							{
+								"de": "vermeintlich",
+								"en": "supposed, alleged",
+								"eg": "Der *vermeintliche* Dieb war nur ein hungriger Hund."
+							},
+							{
+								"de": "dubios",
+								"en": "dubious, shady",
+								"eg": "Die Informationen stammen aus einer *dubiosen* Quelle."
+							}
+						]
+					},
+					{
+						"title": "Berichten und zurücknehmen",
+						"items": [
+							{
+								"de": "bekräftigen",
+								"en": "to reaffirm, to confirm emphatically",
+								"eg": "Der Sprecher *bekräftigt*, dass die Angaben stimmen."
+							},
+							{
+								"de": "beteuern",
+								"en": "to protest, to assert (innocence)",
+								"eg": "Der Bäcker *beteuert*, den Kuchen nie angerührt zu haben."
+							},
+							{
+								"de": "kolportieren",
+								"en": "to spread (a rumour)",
+								"eg": "Das Boulevardblatt *kolportiert* ein altes Gerücht über den Bürgermeister."
+							},
+							{
+								"de": "aufbauschen",
+								"en": "to blow up, to exaggerate",
+								"eg": "Manche Medien *bauschen* einen kleinen Streit zum Skandal *auf*."
+							},
+							{
+								"de": "vermelden",
+								"en": "to report, to announce",
+								"eg": "Die Zeitung *vermeldet* einen Rekord bei den Besucherzahlen."
+							},
+							{
+								"de": "zurückweisen",
+								"en": "to reject, to dismiss",
+								"eg": "Der Sprecher hat den Vorwurf *zurückgewiesen*."
+							},
+							{
+								"de": "bezichtigen + Gen.",
+								"en": "to accuse (of)",
+								"eg": "Das Blatt *bezichtigt* den Bäcker des Diebstahls."
+							},
+							{
+								"de": "abstreiten",
+								"en": "to deny",
+								"eg": "Frau Huber *streitet* jede Schuld *ab*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Recherche · Informant · Pressesprecher · reißerisch · bezichtigt · zurückgewiesen.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Für den Artikel braucht die Reporterin monatelange",
+							"after": ".",
+							"answer": "Recherche"
+						},
+						{
+							"before": "Die Journalistin schützt ihren",
+							"after": "und nennt keinen Namen.",
+							"answer": "Informant"
+						},
+						{
+							"before": "Der",
+							"after": "des Ministeriums gab keinen Kommentar ab.",
+							"answer": "Pressesprecher"
+						},
+						{
+							"before": "Die Schlagzeile war",
+							"after": "und schürte Panik.",
+							"answer": "reißerisch"
+						},
+						{
+							"before": "Die Zeitung",
+							"after": "den Bürgermeister, Geld genommen zu haben.",
+							"answer": "bezichtigt"
+						},
+						{
+							"before": "Das Gericht hat die Klage",
+							"after": ".",
+							"answer": "zurückgewiesen"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 und 2 und aus dem C1.1-Buch (Kapitel 3, 6 und 9), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Sie",
+							"options": [
+								"hätte",
+								"wäre"
+							],
+							"after": "früher kommen sollen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Der Gärtner kann es nicht",
+							"options": [
+								"gewesen sein",
+								"sein gewesen"
+							],
+							"after": ".",
+							"answer": "gewesen sein"
+						},
+						{
+							"before": "Das ist, gelinde",
+							"options": [
+								"gesagt",
+								"sagen"
+							],
+							"after": ", überraschend.",
+							"answer": "gesagt"
+						},
+						{
+							"before": "Angesichts",
+							"options": [
+								"der Lage",
+								"die Lage"
+							],
+							"after": "bleiben wir zu Hause.",
+							"answer": "der Lage"
+						},
+						{
+							"before": "Er verließ das Haus,",
+							"options": [
+								"ohne",
+								"um"
+							],
+							"after": "die Tür zu schließen.",
+							"answer": "ohne"
+						},
+						{
+							"before": "Die zur Feier",
+							"options": [
+								"eingeladenen",
+								"einladenden"
+							],
+							"after": "Gäste warten schon.",
+							"answer": "eingeladenen"
+						},
+						{
+							"before": "Es kam anders,",
+							"options": [
+								"als",
+								"wie"
+							],
+							"after": "wir dachten.",
+							"answer": "als"
+						},
+						{
+							"before": "Der Fehler hätte vermieden",
+							"options": [
+								"werden können",
+								"können werden"
+							],
+							"after": ".",
+							"answer": "werden können"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Leserbrief",
+					"intro": "Eine Zeitung hat etwas Falsches über dich geschrieben. Du schreibst der Redaktion einen Leserbrief. Lies zuerst den Brief von Frau Huber, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Frau Huber schreibt an die Redaktion",
+						"de": "Sehr geehrte Damen und Herren, in Ihrem Artikel vom Montag heißt es, ich hätte den Kuchen vom Fest gestohlen. Der Autor behauptet, mehrere Gäste hätten mich gesehen. Ich soll ihn sogar in meiner Tasche versteckt haben. Das stimmt nicht, denn ich habe den Kuchen nur probiert. Dafür gibt es einen Augenzeugen: Max. Eine gründliche Recherche hätte das schnell gezeigt. Ich bestreite die Vorwürfe ausdrücklich und bitte Sie, die Meldung zu widerrufen. Mit freundlichen Grüßen, Frau Huber"
+					},
+					"task": {
+						"title": "Dein Leserbrief",
+						"instruction": "Vier Sätze: Was steht im Artikel, was behauptet der Autor, was stimmt nicht, und was verlangst du?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "In Ihrem Artikel heißt es, ich sei mit dem Kuchen verschwunden. Der Autor behauptet, ich hätte die Feier früh verlassen. Das stimmt nicht, denn ich war bis Mitternacht dort. Bitte widerrufen Sie die Meldung.",
+						"items": [
+							{
+								"before": "In Ihrem Artikel heißt es, ich",
+								"after": ""
+							},
+							{
+								"before": "Der Autor behauptet, ich",
+								"after": ""
+							},
+							{
+								"before": "Das stimmt nicht, denn",
+								"after": ""
+							},
+							{
+								"before": "Bitte",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Was andere sagen, steht im Konjunktiv I: Es heißt, ich *sei* nicht erschienen. Der Autor behauptet, er *habe* mich gesehen.",
+						"Ist die Form gleich dem Indikativ, nimmst du den Konjunktiv II: Er behauptet, mehrere Gäste *hätten* mich gesehen, nicht *haben*.",
+						"*soll* heißt: andere sagen es. *will* heißt: er sagt es selbst: Ich *soll* es gestohlen haben. Er *will* nichts gesehen haben."
+					]
+				}
+			}
 		},
 		{
 			"id": "kabarett",
@@ -3502,7 +4490,7 @@
 			"subtitle": "Partikeln, Ton und Ironie, und Redewendungen im Kommentar",
 			"accent": "blue",
 			"quiz": "quest_c1_2_modalpartikeln",
-			"listenQuiz": "quest_c1_2_sprechen_ironie",
+			"listenQuiz": "quest_c1_2_lesen_tatort",
 			"speakQuiz": "quest_c1_2_sprechen_ironie",
 			"appQuizzes": {
 				"woerter": [
@@ -3516,7 +4504,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_tatort",
 						"for": "Sehr witzig",
-						"note": "Sonntag, 20.15 Uhr: ein Land sieht fern. Lies und beantworte 8 Fragen."
+						"note": "Sonntag, 20.15 Uhr: ein Land sieht fern. Lies und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -3563,6 +4551,18 @@
 						"for": "Übung 6 · Gehört?",
 						"note": "Nuancen als Diktat: Hör zu und schreib."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_modal_hoerensagen",
+						"for": "Weißt du noch? · Kapitel 3",
+						"note": "Die Regel aus Kapitel 3 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -3576,7 +4576,7 @@
 								"de": "die Bühne",
 								"pl": "-n",
 								"en": "stage",
-								"image": "leinwand"
+								"image": "bk_buehne"
 							},
 							{
 								"de": "der Vorhang",
@@ -3592,7 +4592,7 @@
 							},
 							{
 								"de": "der Scheinwerfer",
-								"pl": "–",
+								"pl": "die Scheinwerfer",
 								"en": "spotlight",
 								"image": "scheinwerfer"
 							},
@@ -3694,7 +4694,7 @@
 							{
 								"de": "Das hast du ja super gemacht.",
 								"pl": "",
-								"en": "Well done, you."
+								"en": "Well done, you. (ironic)"
 							},
 							{
 								"de": "etwas auf die lange Bank schieben",
@@ -3733,6 +4733,40 @@
 								"en": "to make fun of"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Das war ironisch gemeint.",
+						"en": "That was meant ironically."
+					},
+					{
+						"de": "Das meinst du nicht ernst, oder?",
+						"en": "You are not serious, are you?"
+					},
+					{
+						"de": "Der Witz ist leider nicht angekommen.",
+						"en": "Unfortunately the joke did not land."
+					},
+					{
+						"de": "Verstehst du keinen Spaß?",
+						"en": "Can't you take a joke?"
+					},
+					{
+						"de": "Da bleibt mir die Spucke weg.",
+						"en": "That leaves me speechless."
+					},
+					{
+						"de": "Das ist leichter gesagt als getan.",
+						"en": "That is easier said than done."
+					},
+					{
+						"de": "Das war nicht böse gemeint, nur ein Scherz.",
+						"en": "I did not mean it nastily, it was only a joke."
+					},
+					{
+						"de": "Das nehme ich dir nicht übel.",
+						"en": "I do not hold that against you."
 					}
 				]
 			},
@@ -3940,7 +4974,7 @@
 									"text": "Redewendung"
 								},
 								{
-									"text": "",
+									"text": "Meaning",
 									"en": true
 								}
 							],
@@ -3984,14 +5018,14 @@
 							"title": "Geht das im Meeting?",
 							"note": "Eine Redewendung pro Vortrag wirkt souverän, drei wirken angeberisch.",
 							"root": {
-								"q": "Ist es eine Wendung des Kommentars?",
+								"q": "Passt die Wendung auch in ein Meeting?",
 								"yes": {
 									"answer": "ja",
-									"example": "auf den Punkt bringen · ins Rollen bringen"
+									"example": "etwas ins Rollen bringen · den Nagel auf den Kopf treffen"
 								},
 								"no": {
 									"answer": "nur unter Freunden",
-									"example": "Das ist nicht mein Bier."
+									"example": "Tomaten auf den Augen haben · ins Fettnäpfchen treten"
 								}
 							}
 						},
@@ -4174,13 +5208,13 @@
 							"answer": "denn"
 						},
 						{
-							"before": "Komm doch",
+							"before": "Lass das",
 							"options": [
-								"mal",
-								"etwa"
+								"bloß",
+								"mal"
 							],
-							"after": "vorbei!",
-							"answer": "mal"
+							"after": "nicht fallen!",
+							"answer": "bloß"
 						},
 						{
 							"before": "Wenn ich",
@@ -4192,13 +5226,13 @@
 							"answer": "nur"
 						},
 						{
-							"before": "Das Problem ist",
+							"before": "Warum antwortest du",
 							"options": [
-								"ja",
-								"etwa"
+								"denn",
+								"mal"
 							],
-							"after": "seit Jahren bekannt.",
-							"answer": "ja"
+							"after": "nicht?",
+							"answer": "denn"
 						}
 					]
 				},
@@ -4236,7 +5270,8 @@
 							"answer": "ernst gemeint"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_sprechen_ironie"
 				},
 				{
 					"title": "Was es wirklich heißt",
@@ -4269,11 +5304,11 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "Where on earth are you?",
+							"prompt": "Where on earth are you? (mit denn)",
 							"answer": "Wo bleibst du denn?"
 						},
 						{
-							"prompt": "Don’t you DARE touch that!",
+							"prompt": "Don’t you DARE touch that! (mit JA)",
 							"answer": "Fass das JA nicht an!"
 						}
 					],
@@ -4329,11 +5364,12 @@
 							"answer": "Boot"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_diktat_idiom"
 				},
 				{
 					"title": "Sag es mit einer Redewendung",
-					"instruction": "Schreib es mit einer Redewendung von der linken Seite.",
+					"instruction": "Schreib es mit einer Redewendung aus der Tabelle „Das Bild und sein Sinn“.",
 					"kind": "write",
 					"items": [
 						{
@@ -4375,7 +5411,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Ironische Sätze, einer nach dem anderen. Hör jeden, sprich ihn nach und sag, was er wirklich meint."
+				"intro": "Eine Reportage über den Sonntagskrimi im Ersten. Der Text wird dir vorgelesen. Achte auf die Tonwörter doch (Widerspruch), eben (so ist es nun mal) und wohl (Vermutung) und sag bei jedem, was es am Satz ändert."
 			},
 			"speak": {
 				"intro": "Dieselben Sätze in deinem eigenen Ton. Sag jeden zweimal: einmal ernst, einmal nicht."
@@ -4407,7 +5443,7 @@
 					},
 					{
 						"de": "der Scheinwerfer",
-						"pl": "–",
+						"pl": "die Scheinwerfer",
 						"en": "spotlight",
 						"image": "scheinwerfer",
 						"x": 34,
@@ -4436,7 +5472,7 @@
 						"de": "die Bühne",
 						"pl": "-n",
 						"en": "stage",
-						"image": "leinwand",
+						"image": "bk_buehne",
 						"x": 42,
 						"y": 64,
 						"side": "right"
@@ -4454,7 +5490,7 @@
 			},
 			"reading": {
 				"title": "Sehr witzig",
-				"intro": "Max ist Engländer und lebt seit Jahren in Deutschland. Wann Deutsche scherzen, weiß er nie ganz. Heute hat Lena ihn in ein kleines Kabarett im Kneipenkeller mitgenommen. Herr Rolle auf der Bühne hat ihn in der ersten Reihe bemerkt, und Max hat einen Fehler gemacht: Er hat als Erster gelacht.",
+				"intro": "Max ist Engländer und lebt seit Jahren in Deutschland. Wann Deutsche scherzen, weiß er nie ganz. Heute hat Lena ihn in ein kleines Kabarett im Kneipenkeller mitgenommen. Herr Rolle auf der Bühne hat ihn in der ersten Reihe bemerkt, und Max hat einen Fehler gemacht: Er hat die Ironie ernst genommen.",
 				"photos": [
 					{
 						"photo": "b2c12_kabarett_a",
@@ -4499,11 +5535,11 @@
 					},
 					{
 						"who": "Herr Rolle",
-						"de": "Sie haben ja Tomaten auf den Augen, wenn Sie glauben, dass wir Sie noch nehmen. Sie lachen an den richtigen Stellen!"
+						"de": "Sie haben ja Tomaten auf den Augen: Wir nehmen Sie längst, Sie lachen ja an den richtigen Stellen!"
 					},
 					{
 						"who": "Max",
-						"de": "Na toll. Das habt ihr ja wirklich großartig organisiert. Vierzig Euro für einen Keller ohne Stühle, und der Herr auf der Bühne erklärt mir die Bahn. Ich komme gern wieder."
+						"de": "Na toll. Das habt ihr ja wirklich großartig organisiert. Vierzig Euro für einen Keller voller Klappstühle, und der Herr auf der Bühne erklärt mir die Bahn. Ich komme gern wieder."
 					},
 					{
 						"de": "Es wird still im Keller. Dann steht Herr Rolle langsam auf und zieht den Hut."
@@ -4513,7 +5549,7 @@
 						"de": "Meine Damen und Herren. Er ist da. Er ist angekommen."
 					}
 				],
-				"en": "Herr Rolle: Ah, an Englishman! Great. You must find Germany just wonderful. The trains, the weather … · Max: Yes, really! The trains are very good. · Silence. Then the whole cellar laughs. Herr Rolle puts his hand on his heart. · Herr Rolle: Now that’s what I call humour! That’s the best joke of the evening. And he means it! · Max: Lena, what did I say? · Lena: You’ve really put your foot in it. He meant that ironically. · Herr Rolle: Tell me, you’re not by any chance putting off your naturalisation? · Max: Yes, a little. How do you know? · Herr Rolle: You must have tomatoes on your eyes if you think we’ll still have you. You laugh in the right places! · Max: Oh, great. You really have organised that splendidly. Forty euros for a cellar without chairs, and the gentleman on stage explains the railway to me. I’ll gladly come again. · The cellar goes quiet. Then Herr Rolle slowly stands up and takes off his hat. · Herr Rolle: Ladies and gentlemen. He’s here. He has arrived.",
+				"en": "Herr Rolle: Ah, an Englishman! Great. You must find Germany just wonderful. The trains, the weather … · Max: Yes, really! The trains are very good. · Silence. Then the whole cellar laughs. Herr Rolle puts his hand on his heart. · Herr Rolle: Now that’s what I call humour! That’s the best joke of the evening. And he means it! · Max: Lena, what did I say? · Lena: You’ve really put your foot in it. He meant that ironically. · Herr Rolle: Tell me, you’re not by any chance putting off your naturalisation? · Max: Yes, a little. How do you know? · Herr Rolle: You must have tomatoes on your eyes: we’ve long had you, you laugh in the right places! · Max: Oh, great. You really have organised that splendidly. Forty euros for a cellar full of folding chairs, and the gentleman on stage explains the railway to me. I’ll gladly come again. · The cellar goes quiet. Then Herr Rolle slowly stands up and takes off his hat. · Herr Rolle: Ladies and gentlemen. He’s here. He has arrived.",
 				"fact": "Das deutsche *Kabarett* hat eine lange, politische Geschichte: riskant in den 1930ern, scharf im geteilten Deutschland. Heute läuft es abends im Fernsehen. *Die heute-show*, eine Nachrichtensatire, hat ein sehr großes Publikum.",
 				"tasks": [
 					{
@@ -4620,16 +5656,16 @@
 								"answer": "Mittwoch"
 							},
 							{
-								"before": "Die „Junggesellen-Wirthschaft“ ist",
+								"before": "Das Schauspiel „Wald bey Hermannstadt“ ist",
 								"options": [
-									"komisch",
-									"romantisch"
+									"romantisch",
+									"komisch"
 								],
 								"after": ".",
-								"answer": "komisch"
+								"answer": "romantisch"
 							},
 							{
-								"before": "Das Stück hat",
+								"before": "Die „Junggesellen-Wirthschaft“ hat",
 								"options": [
 									"einen Aufzug",
 									"vier Aufzüge"
@@ -4638,7 +5674,7 @@
 								"answer": "einen Aufzug"
 							},
 							{
-								"before": "Der Anfang ist um",
+								"before": "Die Vorstellung beginnt um",
 								"options": [
 									"7 Uhr",
 									"9 Uhr"
@@ -4659,7 +5695,7 @@
 					},
 					{
 						"title": "Mit Ton",
-						"instruction": "Sag jeden Satz ironisch, mit ja.",
+						"instruction": "Sag jeden Satz ironisch, mit unbetontem ja (Das ist ja …).",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -4679,7 +5715,288 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Auf der Bühne",
+						"items": [
+							{
+								"de": "der Kabarettist",
+								"en": "cabaret artist",
+								"eg": "Der *Kabarettist* erklärt das Rentensystem mit ernstem Gesicht.",
+								"pl": "die Kabarettisten"
+							},
+							{
+								"de": "die Zugabe",
+								"en": "encore",
+								"eg": "Nach der *Zugabe* klatscht das Publikum noch fünf Minuten.",
+								"pl": "die Zugaben"
+							},
+							{
+								"de": "das Ensemble",
+								"en": "ensemble, company",
+								"eg": "Das *Ensemble* besteht aus vier Schauspielern und einem Pianisten.",
+								"pl": "die Ensembles"
+							},
+							{
+								"de": "die Parodie",
+								"en": "parody",
+								"eg": "Herr Rolle zeigt eine *Parodie* auf eine Fernsehansprache.",
+								"pl": "die Parodien"
+							},
+							{
+								"de": "der Sarkasmus",
+								"en": "sarcasm",
+								"eg": "In seiner Stimme liegt ein Hauch von *Sarkasmus*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Satire",
+								"en": "satire",
+								"eg": "Die *Satire* nimmt die Politik ebenso aufs Korn wie die Presse.",
+								"pl": "die Satiren"
+							},
+							{
+								"de": "der Spott",
+								"en": "mockery",
+								"eg": "Den Stoff für den *Spott* des Publikums liefert meist der Politiker selbst.",
+								"pl": "–"
+							}
+						]
+					},
+					{
+						"title": "Wie ist der Ton?",
+						"items": [
+							{
+								"de": "hintergründig",
+								"en": "subtle, with a hidden meaning",
+								"eg": "Hinter seinem Witz steckt eine *hintergründige* Kritik."
+							},
+							{
+								"de": "augenzwinkernd",
+								"en": "with a wink",
+								"eg": "Er sagt das *augenzwinkernd*, also nicht ganz ernst."
+							},
+							{
+								"de": "doppeldeutig",
+								"en": "ambiguous, with a double meaning",
+								"eg": "Der Titel des Stücks ist absichtlich *doppeldeutig*."
+							},
+							{
+								"de": "bissig",
+								"en": "biting, cutting",
+								"eg": "Die Kommentare der Kabarettistin sind *bissig*, aber fair."
+							},
+							{
+								"de": "spöttisch",
+								"en": "mocking",
+								"eg": "Mit einem *spöttischen* Lächeln sieht Lena zu Max."
+							}
+						]
+					},
+					{
+						"title": "Redewendungen",
+						"items": [
+							{
+								"de": "jemanden auf den Arm nehmen",
+								"en": "to pull someone's leg",
+								"eg": "Max glaubt, Lena *nimmt* ihn *auf den Arm*."
+							},
+							{
+								"de": "etwas auf die leichte Schulter nehmen",
+								"en": "to take something lightly",
+								"eg": "Man sollte die Steuererklärung nicht *auf die leichte Schulter nehmen*."
+							},
+							{
+								"de": "Öl ins Feuer gießen",
+								"en": "to add fuel to the fire",
+								"eg": "Mit dieser Bemerkung *gießt* Max nur noch *Öl ins Feuer*."
+							},
+							{
+								"de": "ein Auge zudrücken",
+								"en": "to turn a blind eye",
+								"eg": "Beim ersten Fehler *drückt* der Prüfer manchmal *ein Auge zu*."
+							},
+							{
+								"de": "aus einer Mücke einen Elefanten machen",
+								"en": "to make a mountain out of a molehill",
+								"eg": "Du *machst aus einer Mücke einen Elefanten*."
+							},
+							{
+								"de": "auf dem Schlauch stehen",
+								"en": "to be slow on the uptake",
+								"eg": "Entschuldige, ich *stehe* heute völlig *auf dem Schlauch*."
+							},
+							{
+								"de": "kein Blatt vor den Mund nehmen",
+								"en": "to speak frankly",
+								"eg": "Frau Huber *nimmt* *kein Blatt vor den Mund*."
+							},
+							{
+								"de": "den Ton treffen",
+								"en": "to strike the right tone",
+								"eg": "Herr Rolle *trifft* mit seinen Witzen *den Ton* des Publikums."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Zugabe · Sarkasmus · doppeldeutig · bissig · Parodie · Blatt.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Das Publikum klatscht, bis es eine",
+							"after": "bekommt.",
+							"answer": "Zugabe"
+						},
+						{
+							"before": "Seine Antwort war purer",
+							"after": ": Er meinte das Gegenteil.",
+							"answer": "Sarkasmus"
+						},
+						{
+							"before": "Das Wort hat zwei Bedeutungen, der Satz ist also",
+							"after": ".",
+							"answer": "doppeldeutig"
+						},
+						{
+							"before": "Ihre Kritik an der Regierung ist",
+							"after": ", aber nie unfair.",
+							"answer": "bissig"
+						},
+						{
+							"before": "Er imitiert den Minister so gut, dass es eine perfekte",
+							"after": "wird.",
+							"answer": "Parodie"
+						},
+						{
+							"before": "Der Kabarettist nimmt kein",
+							"after": "vor den Mund.",
+							"answer": "Blatt"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 3 und aus dem C1.1-Buch (Kapitel 4, 6 und 10), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Der Minister",
+							"options": [
+								"will",
+								"soll"
+							],
+							"after": "von nichts gewusst haben, sagt er selbst.",
+							"answer": "will"
+						},
+						{
+							"before": "Der Minister hat jede Schuld",
+							"options": [
+								"abgestritten",
+								"abgestreitet"
+							],
+							"after": ".",
+							"answer": "abgestritten"
+						},
+						{
+							"before": "Es ist schon elf Uhr: Er",
+							"options": [
+								"dürfte",
+								"durfte"
+							],
+							"after": "längst zu Hause sein.",
+							"answer": "dürfte"
+						},
+						{
+							"before": "Das hätte man früher",
+							"options": [
+								"merken müssen",
+								"müssen merken"
+							],
+							"after": ".",
+							"answer": "merken müssen"
+						},
+						{
+							"before": "Ob man Grau mag, ist reine",
+							"options": [
+								"Geschmackssache",
+								"Geschmacksache"
+							],
+							"after": ".",
+							"answer": "Geschmackssache"
+						},
+						{
+							"before": "Der Test war schwer;",
+							"options": [
+								"dennoch",
+								"deswegen"
+							],
+							"after": "haben alle bestanden.",
+							"answer": "dennoch"
+						},
+						{
+							"before": "Der bis morgen",
+							"options": [
+								"abzugebende",
+								"abgebende"
+							],
+							"after": "Antrag liegt auf dem Tisch.",
+							"answer": "abzugebende"
+						},
+						{
+							"before": "Die Zahl der Besucher stieg",
+							"options": [
+								"von",
+								"bis"
+							],
+							"after": "40 auf 60 Prozent.",
+							"answer": "von"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Kommentar zum Kabarett",
+					"intro": "Du schreibst in einem Forum, wie du einen Abend im Kabarett erlebt hast. Lies zuerst Max' Beitrag, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Max schreibt im Forum",
+						"de": "Gestern war ich zum ersten Mal im Kabarett, und ich habe die Ironie ernst genommen, leider vor dem ganzen Keller. Der Kabarettist hat die Bahn so ernst gelobt, dass ich ihm geglaubt habe. Lena nimmt kein Blatt vor den Mund: Das Publikum habe nicht über mich gelacht, sondern mit mir. Seine Ironie ist hintergründig, und man muss zwischen den Zeilen lesen. Na toll, dachte ich, ich stehe mal wieder auf dem Schlauch. Aber am Ende gab es eine Zugabe, und da habe ich im richtigen Moment gelacht. Ich komme wieder."
+					},
+					"task": {
+						"title": "Dein Beitrag",
+						"instruction": "Vier Sätze: Wo warst du, wie war der Ton, wo hast du etwas nicht verstanden, und was machst du als Nächstes?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Gestern war ich zum ersten Mal im Kabarett. Der Ton war ironisch und bissig. Ich stand auf dem Schlauch, als alle über die Pointe lachten. Nächstes Mal höre ich zwischen den Zeilen genauer zu.",
+						"items": [
+							{
+								"before": "Gestern war ich",
+								"after": ""
+							},
+							{
+								"before": "Der Ton war",
+								"after": ""
+							},
+							{
+								"before": "Ich stand auf dem Schlauch, als",
+								"after": ""
+							},
+							{
+								"before": "Nächstes Mal",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Ironie erkennst du am Ton und an kleinen Wörtern: Das hast du *ja* super gemacht! heißt oft das Gegenteil.",
+						"Eine Redewendung bleibt fest, nur das Verb ändert sich: Er *schiebt* es auf die lange Bank. Er hat es *auf die lange Bank geschoben*.",
+						"Zitiere, was jemand sagte, im Konjunktiv I: Lena sagte, ich *solle* nicht so viel grübeln."
+					]
+				}
+			}
 		},
 		{
 			"id": "fahrschule",
@@ -4688,7 +6005,7 @@
 			"subtitle": "Vorsilben, die nie abfallen, und zwei Verben in einer Schreibung",
 			"accent": "terracotta",
 			"quiz": "quest_c1_2_wortbildung_vor",
-			"listenQuiz": "quest_c1_2_lesen_experten",
+			"listenQuiz": "quest_c1_2_hoeren_traeume",
 			"speakQuiz": "quest_c1_2_sprechen_kurzcheck",
 			"appQuizzes": {
 				"woerter": [
@@ -4742,17 +6059,29 @@
 					{
 						"quiz": "quest_c1_2_hoeren_traeume",
 						"for": "Übung 5 · Welches Partizip?",
-						"note": "Der Abend, an dem das Radio Angst machte: Hör zu und beantworte 8 Fragen."
+						"note": "Der Abend, an dem das Radio Angst machte: Hör zu und beantworte die Fragen."
 					},
 					{
 						"quiz": "quest_c1_2_sprechen_kurzcheck",
 						"for": "Übung 7 · Übersetze",
 						"note": "Ein kurzer Sprech-Check mit deinem KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_modalpartikeln",
+						"for": "Weißt du noch? · Kapitel 4",
+						"note": "Die Regel aus Kapitel 4 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
-				"intro": "Ein deutscher Führerschein kostet einige Tausend Euro, dauert Monate und ist ein Initiationsritus. Dazu enthält er eine berühmte Grammatikfalle: *umfahren* heißt um etwas herumfahren oder es überfahren.",
+				"intro": "Ein deutscher Führerschein kostet einige Tausend Euro, dauert Monate und ist ein Initiationsritus. Dazu gehört eine berühmte Grammatikfalle: *umfahren* heißt um etwas herumfahren oder es überfahren.",
 				"more": "Auch in der Fahrschule",
 				"groups": [
 					{
@@ -4778,15 +6107,15 @@
 							},
 							{
 								"de": "der Reifen",
-								"pl": "–",
+								"pl": "die Reifen",
 								"en": "tyre",
 								"image": "reifen"
 							},
 							{
 								"de": "der Spiegel",
-								"pl": "–",
+								"pl": "die Spiegel",
 								"en": "mirror",
-								"image": "spiegel"
+								"image": "bk_spiegel"
 							},
 							{
 								"de": "die Ampel",
@@ -4798,23 +6127,23 @@
 								"de": "die Straße",
 								"pl": "-n",
 								"en": "road",
-								"image": "strasse"
+								"image": "bk_strasse"
 							},
 							{
 								"de": "der Stau",
 								"pl": "-s",
 								"en": "traffic jam",
-								"image": "stau"
+								"image": "bk_stau"
 							},
 							{
 								"de": "der Poller",
-								"pl": "–",
+								"pl": "die Poller",
 								"en": "bollard",
 								"image": "poller"
 							},
 							{
 								"de": "der Pfosten",
-								"pl": "–",
+								"pl": "die Pfosten",
 								"en": "post",
 								"image": "cpd_pfosten"
 							},
@@ -4828,17 +6157,17 @@
 								"de": "das Schild",
 								"pl": "-er",
 								"en": "sign",
-								"image": "schild"
+								"image": "bk_schild"
 							},
 							{
 								"de": "der Leitkegel",
-								"pl": "–",
+								"pl": "die Leitkegel",
 								"en": "traffic cone",
 								"image": "leitkegel"
 							},
 							{
 								"de": "der Fahrer",
-								"pl": "–",
+								"pl": "die Fahrer",
 								"en": "driver",
 								"image": "fahrer"
 							}
@@ -4855,7 +6184,7 @@
 							},
 							{
 								"de": "der Fahrlehrer",
-								"pl": "–",
+								"pl": "die Fahrlehrer",
 								"en": "driving instructor"
 							},
 							{
@@ -4867,7 +6196,7 @@
 								"de": "der Unfall",
 								"pl": "die Unfälle",
 								"en": "accident",
-								"image": "verletzte"
+								"image": "bk_unfall"
 							},
 							{
 								"de": "umfahren (um-)",
@@ -4895,7 +6224,7 @@
 								"en": "to answer"
 							},
 							{
-								"de": "verlaufen",
+								"de": "sich verlaufen",
 								"pl": "",
 								"en": "to get lost"
 							},
@@ -4920,6 +6249,40 @@
 								"en": "to pass"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Ich habe die Theorieprüfung auf Anhieb bestanden.",
+						"en": "I passed the theory test at the first attempt."
+					},
+					{
+						"de": "Beim Einparken war ich noch unsicher.",
+						"en": "I was still unsure when parking."
+					},
+					{
+						"de": "Du hast die Vorfahrt nicht beachtet.",
+						"en": "You did not respect the right of way."
+					},
+					{
+						"de": "Ich habe den toten Winkel übersehen.",
+						"en": "I overlooked the blind spot."
+					},
+					{
+						"de": "Er ist viel zu dicht aufgefahren.",
+						"en": "He tailgated far too closely."
+					},
+					{
+						"de": "Halt bitte mehr Abstand zum Vordermann.",
+						"en": "Please keep more distance from the car in front."
+					},
+					{
+						"de": "Die Fahrstunde fällt heute aus.",
+						"en": "Today's driving lesson is cancelled."
+					},
+					{
+						"de": "Beim vierten Anlauf hat es endlich geklappt.",
+						"en": "It finally worked on the fourth attempt."
 					}
 				]
 			},
@@ -5089,8 +6452,8 @@
 									"en": "city"
 								},
 								{
-									"de": "das Hotel",
-									"en": "hotel"
+									"de": "bewohnen",
+									"en": "to live in"
 								},
 								{
 									"de": "verbessern",
@@ -5565,7 +6928,7 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "He knocked the post down.",
+							"prompt": "He knocked the post down with his car.",
 							"answer": "Er hat den Pfosten umgefahren."
 						},
 						{
@@ -5583,7 +6946,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Expertenmeinungen, vorgelesen. Achte auf Verben mit Vorsilbe: Welche ließen sich trennen, welche nie?"
+				"intro": "Ein Radiofeature über ein Hörspiel, das 1951 viele Hörer empörte. Achte auf „schrieb … nicht um“ und „umschrieb“: Wo liegt die Betonung, und was heißt das Verb jeweils?"
 			},
 			"speak": {
 				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor. Versuch eine mit Vorsilbenverb im Perfekt."
@@ -5592,7 +6955,7 @@
 				"be-, ver-, ent-, er-, zer- nutzen",
 				"trennbare und feste Verben an der Betonung erkennen",
 				"das Partizip ohne ge- bilden",
-				"den Pfosten nicht umfahren"
+				"den Pfosten nicht UMfahren, sondern umFAHren"
 			],
 			"world": "Die Fahrschule",
 			"opener": {
@@ -5617,14 +6980,14 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 44,
 						"y": 28,
 						"side": "right"
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 38,
@@ -5635,7 +6998,7 @@
 						"de": "das Schild",
 						"pl": "-er",
 						"en": "sign",
-						"image": "schild",
+						"image": "bk_schild",
 						"x": 54,
 						"y": 58,
 						"side": "right"
@@ -5662,7 +7025,7 @@
 						"de": "die Straße",
 						"pl": "-n",
 						"en": "road",
-						"image": "strasse",
+						"image": "bk_strasse",
 						"x": 50,
 						"y": 88,
 						"side": "right"
@@ -5788,27 +7151,27 @@
 					},
 					{
 						"title": "Getrennt oder nicht?",
-						"instruction": "Ergänze mit dem Perfekt.",
+						"instruction": "Ergänze das Partizip mit Vorsilbe. Die Klammer sagt, was gemeint ist.",
 						"kind": "gaps",
 						"items": [
 							{
 								"before": "Ich habe den Pfosten",
-								"after": ". (umgestoßen)",
+								"after": ". (= mit dem Auto umgestoßen)",
 								"answer": "umgefahren"
 							},
 							{
 								"before": "Ich habe den Pfosten",
-								"after": ". (herumgefahren)",
+								"after": ". (= außen herum gefahren)",
 								"answer": "umfahren"
 							},
 							{
 								"before": "Ich habe mich",
-								"after": ". (falsch gefahren)",
+								"after": ". (= falsch gefahren)",
 								"answer": "verfahren"
 							},
 							{
 								"before": "Sie hat die Prüfung",
-								"after": ". (geschafft)",
+								"after": ". (= geschafft)",
 								"answer": "bestanden"
 							}
 						]
@@ -5892,7 +7255,288 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Im Straßenverkehr",
+						"items": [
+							{
+								"de": "der Fahrschüler",
+								"en": "learner driver",
+								"eg": "Der *Fahrschüler* sitzt zum ersten Mal hinter dem Lenkrad.",
+								"pl": "die Fahrschüler"
+							},
+							{
+								"de": "der Gegenverkehr",
+								"en": "oncoming traffic",
+								"eg": "Bei dichtem *Gegenverkehr* darf man hier nicht überholen.",
+								"pl": "–"
+							},
+							{
+								"de": "die Vollbremsung",
+								"en": "emergency stop",
+								"eg": "Maya macht eine *Vollbremsung*, als ein Kind auf die Straße läuft.",
+								"pl": "die Vollbremsungen"
+							},
+							{
+								"de": "der Beifahrer",
+								"en": "front passenger",
+								"eg": "Als *Beifahrer* liest Max die Karte vor.",
+								"pl": "die Beifahrer"
+							},
+							{
+								"de": "der Verkehrsteilnehmer",
+								"en": "road user",
+								"eg": "Radfahrer sind *Verkehrsteilnehmer* wie alle anderen.",
+								"pl": "die Verkehrsteilnehmer"
+							},
+							{
+								"de": "die Ordnungswidrigkeit",
+								"en": "administrative offence",
+								"eg": "Falsch parken ist eine *Ordnungswidrigkeit*, keine Straftat.",
+								"pl": "die Ordnungswidrigkeiten"
+							},
+							{
+								"de": "der Kreisverkehr",
+								"en": "roundabout",
+								"eg": "Im *Kreisverkehr* blinkt man erst beim Verlassen.",
+								"pl": "die Kreisverkehre"
+							}
+						]
+					},
+					{
+						"title": "Vorsilben, die nie abfallen",
+						"items": [
+							{
+								"de": "beeinträchtigen",
+								"en": "to impair, to affect negatively",
+								"eg": "Nebel *beeinträchtigt* die Sicht erheblich."
+							},
+							{
+								"de": "verkennen",
+								"en": "to misjudge, to fail to recognise",
+								"eg": "Man sollte die Gefahr nicht *verkennen*."
+							},
+							{
+								"de": "entgleisen",
+								"en": "to derail",
+								"eg": "Der Zug *entgleist* nach einem Erdrutsch."
+							},
+							{
+								"de": "erlangen",
+								"en": "to obtain, to attain",
+								"eg": "Wer die Fahrerlaubnis *erlangen* will, muss zwei Prüfungen bestehen."
+							},
+							{
+								"de": "zerschlagen",
+								"en": "to smash, to shatter (sich ~: to fall through)",
+								"eg": "Alle Hoffnungen auf einen schnellen Führerschein haben sich *zerschlagen*."
+							}
+						]
+					},
+					{
+						"title": "Gleich geschrieben, zwei Verben",
+						"items": [
+							{
+								"de": "umgehen",
+								"en": "to bypass (insep.) / to circulate (sep.)",
+								"eg": "Maya *umgeht* den Stau über die Landstraße."
+							},
+							{
+								"de": "durchschauen",
+								"en": "to see through (insep.) / to look through (sep.)",
+								"eg": "Der Prüfer *durchschaut* sofort, dass Maya nervös ist."
+							},
+							{
+								"de": "durchbrechen",
+								"en": "to break through (insep.) / to break in two (sep.)",
+								"eg": "Der Lkw *durchbricht* die Absperrung."
+							},
+							{
+								"de": "umstellen",
+								"en": "to rearrange (sep.) / to surround (insep.)",
+								"eg": "Max *stellt* die Möbel in der Küche *um*."
+							},
+							{
+								"de": "überlaufen",
+								"en": "to overflow, to defect (sep.) / to overrun (insep.)",
+								"eg": "Die Suppe *läuft* *über*."
+							},
+							{
+								"de": "übertreten",
+								"en": "to step over (sep.) / to violate (insep.)",
+								"eg": "Wer die Regeln *übertritt*, riskiert die Fahrerlaubnis."
+							},
+							{
+								"de": "durchfahren",
+								"en": "to go straight through without stopping (sep.) / to travel through (insep.)",
+								"eg": "Der Zug *fährt* in Köln *durch*."
+							},
+							{
+								"de": "umschreiben",
+								"en": "to rewrite (sep.) / to paraphrase (insep.)",
+								"eg": "Lena *umschreibt* das Wort, weil sie das richtige nicht kennt."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Vollbremsung · Gegenverkehr · Ordnungswidrigkeit · Kreisverkehr · beeinträchtigt · umgeht.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Ein Reh springt vor das Auto. Der Fahrer macht eine",
+							"after": ".",
+							"answer": "Vollbremsung"
+						},
+						{
+							"before": "Wegen des",
+							"after": "darf man auf dieser engen Straße nicht überholen.",
+							"answer": "Gegenverkehr"
+						},
+						{
+							"before": "Falsches Parken im Halteverbot ist eine",
+							"after": ".",
+							"answer": "Ordnungswidrigkeit"
+						},
+						{
+							"before": "An der nächsten Ausfahrt verlässt du den",
+							"after": ".",
+							"answer": "Kreisverkehr"
+						},
+						{
+							"before": "Starker Regen",
+							"after": "die Sicht auf der Autobahn.",
+							"answer": "beeinträchtigt"
+						},
+						{
+							"before": "Um Staus zu vermeiden,",
+							"after": "Max die Innenstadt weiträumig.",
+							"answer": "umgeht"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 4 und aus dem C1.1-Buch (Kapitel 8 und 9), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Bitte gieß nicht noch",
+							"options": [
+								"Öl",
+								"Wasser"
+							],
+							"after": "ins Feuer!",
+							"answer": "Öl"
+						},
+						{
+							"before": "Frau Huber nimmt kein Blatt vor den",
+							"options": [
+								"Mund",
+								"Kopf"
+							],
+							"after": ".",
+							"answer": "Mund"
+						},
+						{
+							"before": "Sie",
+							"options": [
+								"hätte",
+								"wäre"
+							],
+							"after": "den Brief früher schicken sollen.",
+							"answer": "hätte"
+						},
+						{
+							"before": "Es",
+							"options": [
+								"muss",
+								"musste"
+							],
+							"after": "gestern geregnet haben, die Straße ist noch nass.",
+							"answer": "muss"
+						},
+						{
+							"before": "Das Gemälde",
+							"options": [
+								"soll",
+								"will"
+							],
+							"after": "gestohlen worden sein, so die Zeitung.",
+							"answer": "soll"
+						},
+						{
+							"before": "Die Auseinandersetzung",
+							"options": [
+								"mit",
+								"von"
+							],
+							"after": "dem Thema war lang.",
+							"answer": "mit"
+						},
+						{
+							"before": "Sollte es regnen,",
+							"options": [
+								"bleiben wir",
+								"wir bleiben"
+							],
+							"after": "zu Hause.",
+							"answer": "bleiben wir"
+						},
+						{
+							"before": "Als ich ankam,",
+							"options": [
+								"hatte",
+								"hat"
+							],
+							"after": "der Film schon begonnen.",
+							"answer": "hatte"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Dankesmail",
+					"intro": "Du hast eine schwierige Prüfung bestanden und schreibst deinem Lehrer eine formelle E-Mail. Lies zuerst Mayas Mail, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Maya schreibt an ihren Fahrlehrer",
+						"de": "Sehr geehrter Herr Sommer, vielen Dank für Ihre Geduld in den letzten Wochen. Gestern habe ich die praktische Prüfung bestanden, beim vierten Anlauf. Anfangs habe ich die Gefahr im Kreisverkehr verkannt und bin bei der Vollbremsung erschrocken. Dank Ihrer Hilfe habe ich die Fahrerlaubnis erlangt, auf die ich so lange gewartet habe. Ich werde die Regeln nie wieder übertreten, nicht einmal, um einen Stau zu umgehen. Bitte richten Sie dem Prüfer, Herrn Kolb, meinen Dank aus. Mit freundlichen Grüßen, Maya"
+					},
+					"task": {
+						"title": "Deine E-Mail",
+						"instruction": "Vier Sätze: Wofür dankst du, was ist dir gelungen, was hast du früher falsch eingeschätzt, und was versprichst du?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Vielen Dank für Ihre Geduld im Unterricht. Gestern habe ich die Prüfung bestanden. Früher habe ich die Gefahr im Kreisverkehr verkannt. Ich werde die Regeln nie wieder übertreten.",
+						"items": [
+							{
+								"before": "Vielen Dank für",
+								"after": ""
+							},
+							{
+								"before": "Gestern habe ich",
+								"after": ""
+							},
+							{
+								"before": "Früher habe ich",
+								"after": ""
+							},
+							{
+								"before": "Ich werde",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Verben mit *be-, ver-, ent-, er-, zer-* bilden das Partizip ohne *ge-*: Ich habe bestanden, *verkannt*, *erlangt*, nicht *gebestanden*.",
+						"Trennbar oder nicht? Ist die Vorsilbe getrennt, steht sie am Ende: Die Suppe *läuft über*. Sonst bleibt sie vorn: Er *übertritt* die Regel.",
+						"Eine formelle Mail beginnt mit *Sehr geehrter Herr …* und bleibt beim *Sie*: *Ihre* Geduld, *Bitte richten Sie* aus."
+					]
+				}
+			}
 		},
 		{
 			"id": "gender",
@@ -5901,7 +7545,7 @@
 			"subtitle": "Wortfamilien und ihre Endungen, und Wörter für alle",
 			"accent": "mustard",
 			"quiz": "quest_c1_2_numerus_gender",
-			"listenQuiz": "quest_c1_2_hoeren_interview_stimmt",
+			"listenQuiz": "quest_c1_2_lesen_anglizismen",
 			"speakQuiz": "quest_c1_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -5936,7 +7580,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_anglizismen",
 						"for": "Andere Formen",
-						"note": "Wie sich das Deutsche verändert: Lies und beantworte 8 Fragen."
+						"note": "Wie sich das Deutsche verändert: Lies und beantworte die Fragen."
 					}
 				],
 				"uebungen-1": [
@@ -5956,6 +7600,18 @@
 						"quiz": "quest_c1_2_sprechen_dialog",
 						"for": "Übung 8 · Wörter für alle",
 						"note": "Nuancieren, laut, mit deinem eigenen KI-Assistenten."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_wortbildung_vor",
+						"for": "Weißt du noch? · Kapitel 5",
+						"note": "Die Regel aus Kapitel 5 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -5986,13 +7642,13 @@
 							},
 							{
 								"de": "der Lehrer",
-								"pl": "–",
+								"pl": "die Lehrer",
 								"en": "teacher",
 								"image": "lehrer"
 							},
 							{
 								"de": "der Schüler",
-								"pl": "–",
+								"pl": "die Schüler",
 								"en": "pupil",
 								"image": "schueler"
 							},
@@ -6046,9 +7702,9 @@
 							},
 							{
 								"de": "der Bürger",
-								"pl": "–",
+								"pl": "die Bürger",
 								"en": "citizen",
-								"image": "buerger"
+								"image": "bk_buerger"
 							}
 						]
 					},
@@ -6121,7 +7777,7 @@
 							{
 								"de": "die Sprachregelung",
 								"pl": "-en",
-								"en": "language policy"
+								"en": "agreed wording, language guidelines"
 							},
 							{
 								"de": "gendern",
@@ -6129,6 +7785,40 @@
 								"en": "to use inclusive forms"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Wie hältst du es mit dem Gendern?",
+						"en": "How do you feel about gendering?"
+					},
+					{
+						"de": "Darüber lässt sich trefflich streiten.",
+						"en": "That is a good subject for an argument."
+					},
+					{
+						"de": "Das klingt für mich noch ungewohnt.",
+						"en": "That still sounds unfamiliar to me."
+					},
+					{
+						"de": "Alle sollen sich angesprochen fühlen.",
+						"en": "Everyone should feel addressed."
+					},
+					{
+						"de": "Ich möchte niemandem etwas vorschreiben.",
+						"en": "I don't want to dictate anything to anyone."
+					},
+					{
+						"de": "Das ist vor allem eine Frage der Gewohnheit.",
+						"en": "It is mostly a matter of habit."
+					},
+					{
+						"de": "Das hängt vom Zusammenhang ab.",
+						"en": "That depends on the context."
+					},
+					{
+						"de": "Hauptsache, niemand fühlt sich übergangen.",
+						"en": "The main thing is that nobody feels overlooked."
 					}
 				]
 			},
@@ -6370,13 +8060,13 @@
 								"answer": "die Durchführbarkeit"
 							},
 							{
-								"before": "gerecht →",
+								"before": "ehrlich →",
 								"options": [
-									"die Gerechtigkeit",
-									"die Gerechtheit"
+									"die Ehrlichkeit",
+									"die Ehrlichheit"
 								],
 								"after": "",
-								"answer": "die Gerechtigkeit"
+								"answer": "die Ehrlichkeit"
 							}
 						]
 					}
@@ -6682,7 +8372,7 @@
 				},
 				{
 					"title": "Ein Wort",
-					"instruction": "Schreib es als ein Adjektiv.",
+					"instruction": "Schreib es als ein Adjektiv, mit der Endung, wo sie nötig ist.",
 					"kind": "write",
 					"items": [
 						{
@@ -6796,8 +8486,8 @@
 							"answer": "Das Gepäck ist sehr schwer."
 						},
 						{
-							"prompt": "Ich habe ein Möbel gekauft.",
-							"answer": "Ich habe ein Möbelstück gekauft."
+							"prompt": "Die Lebensmittel ist teuer.",
+							"answer": "Die Lebensmittel sind teuer."
 						},
 						{
 							"prompt": "Die Leute ist sehr nett.",
@@ -6813,7 +8503,7 @@
 				},
 				{
 					"title": "Wörter für alle",
-					"instruction": "Schreib es mit einem Wort für alle.",
+					"instruction": "Schreib es für alle: mit einem Wort oder einer Paarform.",
 					"kind": "write",
 					"items": [
 						{
@@ -6834,7 +8524,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Interview mit Aussagen zum Prüfen. Sag zu jeder, ob sie stimmt und wie sicher du bist."
+				"intro": "Ein Essay über die Angst vor englischen Wörtern im Deutschen. Der Text wird dir vorgelesen. Achte darauf, wie ein fremdes Wort deutsche Endungen bekommt: der Download, downloadbar …"
 			},
 			"speak": {
 				"intro": "Sprich mit dem Tutor über Sprache, mit abgeschwächten Urteilen: wie sicher du bist, woher du es hast, was du nur vermutest."
@@ -6857,7 +8547,7 @@
 				"labels": [
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 50,
@@ -6868,14 +8558,14 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 40,
 						"y": 27,
 						"side": "right"
 					},
 					{
 						"de": "das Poster",
-						"pl": "–",
+						"pl": "die Poster",
 						"en": "poster",
 						"x": 25,
 						"y": 52,
@@ -6885,7 +8575,7 @@
 						"de": "die Heizung",
 						"pl": "-en",
 						"en": "radiator",
-						"image": "heizung",
+						"image": "bk_heizung",
 						"x": 88,
 						"y": 62,
 						"side": "left"
@@ -6912,7 +8602,7 @@
 			},
 			"reading": {
 				"title": "Die E-Mail an alle",
-				"intro": "Jonas hat endlich eine Stelle, als Assistent in der Pressestelle einer Uni. Am ersten Tag soll er einen Satz an alle schreiben: Die Mensa schließt am Freitag. Um halb zehn hat er sieben Antworten, und keine erwähnt die Mensa.",
+				"intro": "Jonas hat endlich eine Stelle, als Assistent in der Pressestelle einer Uni. Am ersten Tag soll er einen Satz an alle schreiben: Die Mensa bleibt am Freitag geschlossen. Um halb zehn hat er vier Antworten, und keine erwähnt die Mensa.",
 				"photos": [
 					{
 						"photo": "b2c12_gender_a",
@@ -6957,13 +8647,13 @@
 						"de": "Darf ich etwas vorschlagen? Ich lasse die Anrede weg."
 					},
 					{
-						"de": "**Entwurf 7:** Die Mensa bleibt am Freitag geschlossen."
+						"de": "**Entwurf 5:** Die Mensa bleibt am Freitag geschlossen."
 					},
 					{
 						"de": "Um 15:20 Uhr schreibt die Mensa selbst: „Wir sind am Freitag doch offen. Wer hat denn das behauptet?“"
 					}
 				],
-				"en": "**Draft 1:** Dear students! The canteen will remain closed on Friday. · Frau Prof. Lange: Mr Jonas, there are also female students. Please correct it. · **Draft 2:** Dear students (f.) and students (m.)! The canteen will remain closed. · Herr Dr. Fuchs: Why the women first? And it’s far too long. · **Draft 3:** Dear students (gender-neutral)! The canteen will remain closed. · Herr Dr. Fuchs: But they don’t study in the canteen. Studierende are people who are studying at this moment. It’s grammatically wrong. · **Draft 4:** Dear Student*innen! The canteen will remain closed. · Pressestelle: The state has banned the asterisk in public offices. You need a statement from the legal department. · Jonas: May I suggest something? I’ll leave out the greeting. · **Draft 7:** The canteen will remain closed on Friday. · At 3.20 p.m. the canteen itself writes: \"We are open on Friday after all. Who on earth said we weren’t?\"",
+				"en": "**Draft 1:** Dear students! The canteen will remain closed on Friday. · Frau Prof. Lange: Mr Jonas, there are also female students. Please correct it. · **Draft 2:** Dear students (f.) and students (m.)! The canteen will remain closed. · Herr Dr. Fuchs: Why the women first? And it’s far too long. · **Draft 3:** Dear students (gender-neutral)! The canteen will remain closed. · Herr Dr. Fuchs: But they don’t study in the canteen. Studierende are people who are studying at this moment. It’s grammatically wrong. · **Draft 4:** Dear Student*innen! The canteen will remain closed. · Pressestelle: The state has banned the asterisk in public offices. You need a statement from the legal department. · Jonas: May I suggest something? I’ll leave out the greeting. · **Draft 5:** The canteen will remain closed on Friday. · At 3.20 p.m. the canteen itself writes: \"We are open on Friday after all. Who on earth said we weren’t?\"",
 				"fact": "Das ist wirklich umstritten, und dir begegnen alle Formen: *Studentinnen und Studenten*, *Studierende*, *Student:innen* und dieselbe Form mit Sternchen. Einige Länder haben den Stern in Schulen und Ämtern verboten, manche Unis fördern ihn. Du brauchst keine Meinung. Lesen können musst du alle.",
 				"tasks": [
 					{
@@ -7035,7 +8725,7 @@
 							},
 							{
 								"prompt": "die Mitarbeiter",
-								"answer": "das Team"
+								"answer": "die Mitarbeitenden"
 							},
 							{
 								"prompt": "die Zuschauer",
@@ -7117,7 +8807,298 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Sprache und Gleichstellung",
+						"items": [
+							{
+								"de": "die Gleichstellung",
+								"en": "equality (of status), equal treatment",
+								"eg": "Die *Gleichstellung* von Frauen und Männern steht im Leitbild der Uni.",
+								"pl": "–"
+							},
+							{
+								"de": "die Gleichberechtigung",
+								"en": "equal rights",
+								"eg": "Die *Gleichberechtigung* steht im Grundgesetz.",
+								"pl": "–"
+							},
+							{
+								"de": "die Sprachpolitik",
+								"en": "language policy",
+								"eg": "Die *Sprachpolitik* der Uni sorgt für lange Diskussionen.",
+								"pl": "–"
+							},
+							{
+								"de": "die Teilhabe",
+								"en": "participation, inclusion",
+								"eg": "Verständliche Texte fördern die *Teilhabe* aller.",
+								"pl": "–"
+							},
+							{
+								"de": "die Bezeichnung",
+								"en": "term, designation",
+								"eg": "Für diesen Beruf gibt es zwei *Bezeichnungen*.",
+								"pl": "die Bezeichnungen"
+							},
+							{
+								"de": "der Genderstern",
+								"en": "gender asterisk",
+								"eg": "Jonas verwendet den *Genderstern* nur in internen Mails.",
+								"pl": "die Gendersterne"
+							},
+							{
+								"de": "die Akzeptanz",
+								"en": "acceptance",
+								"eg": "Die *Akzeptanz* neuer Wörter wächst oft erst nach Jahren.",
+								"pl": "–"
+							}
+						]
+					},
+					{
+						"title": "Wörter auf -keit und -barkeit",
+						"items": [
+							{
+								"de": "die Verständlichkeit",
+								"en": "comprehensibility",
+								"eg": "Bei Formularen zählt die *Verständlichkeit* mehr als der Stil.",
+								"pl": "–"
+							},
+							{
+								"de": "die Lesbarkeit",
+								"en": "readability",
+								"eg": "Zu viele Sonderzeichen schaden der *Lesbarkeit* eines Textes.",
+								"pl": "–"
+							},
+							{
+								"de": "die Zumutbarkeit",
+								"en": "reasonableness, acceptability (of a burden)",
+								"eg": "Das Gericht prüft die *Zumutbarkeit* der Auflage.",
+								"pl": "–"
+							},
+							{
+								"de": "die Verfügbarkeit",
+								"en": "availability",
+								"eg": "Die *Verfügbarkeit* der Räume wird vorab geprüft.",
+								"pl": "–"
+							},
+							{
+								"de": "die Sichtbarkeit",
+								"en": "visibility",
+								"eg": "Mit dem Doppelpunkt soll die *Sichtbarkeit* aller Personen steigen.",
+								"pl": "–"
+							}
+						]
+					},
+					{
+						"title": "Nur Plural, und Wörter für alle",
+						"items": [
+							{
+								"de": "die Einkünfte",
+								"en": "income (plural only)",
+								"eg": "Die *Einkünfte* der Familie reichen für die Miete.",
+								"pl": "die Einkünfte"
+							},
+							{
+								"de": "die Hinterbliebenen",
+								"en": "the bereaved",
+								"eg": "Der Rektor kondoliert den *Hinterbliebenen* persönlich.",
+								"pl": "die Hinterbliebenen"
+							},
+							{
+								"de": "die Beteiligten",
+								"en": "those involved (plural)",
+								"eg": "Alle *Beteiligten* müssen dem Plan zustimmen.",
+								"pl": "die Beteiligten"
+							},
+							{
+								"de": "die Gliedmaßen",
+								"en": "limbs (plural only)",
+								"eg": "Nach dem Unfall konnte er alle *Gliedmaßen* bewegen.",
+								"pl": "die Gliedmaßen"
+							},
+							{
+								"de": "die Gezeiten",
+								"en": "tides (plural only)",
+								"eg": "An der Nordsee richtet sich der Tag nach den *Gezeiten*.",
+								"pl": "die Gezeiten"
+							},
+							{
+								"de": "berücksichtigen",
+								"en": "to take into account",
+								"eg": "Der Text soll alle Leserinnen und Leser *berücksichtigen*."
+							},
+							{
+								"de": "einbeziehen",
+								"en": "to include, to involve",
+								"eg": "Die Pressestelle hat alle Fachbereiche in die Entscheidung *einbezogen*."
+							},
+							{
+								"de": "ausgrenzen",
+								"en": "to exclude, to marginalise",
+								"eg": "Eine Sprache soll niemanden *ausgrenzen*."
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Einkünfte · Beteiligten · Zumutbarkeit · Akzeptanz · einbezogen · Gezeiten.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Die Steuererklärung nennt alle",
+							"after": "des Jahres.",
+							"answer": "Einkünfte"
+						},
+						{
+							"before": "Ob ein Umzug in die Stadt möglich ist, hängt von der",
+							"after": "für die Familie ab.",
+							"answer": "Zumutbarkeit"
+						},
+						{
+							"before": "Der Plan wurde allen",
+							"after": "vorgestellt.",
+							"answer": "Beteiligten"
+						},
+						{
+							"before": "Neue Wörter brauchen Zeit, bis sie breite",
+							"after": "finden.",
+							"answer": "Akzeptanz"
+						},
+						{
+							"before": "Die Kinder wurden in die Planung",
+							"after": ".",
+							"answer": "einbezogen"
+						},
+						{
+							"before": "Die Fischer richten sich nach den",
+							"after": ".",
+							"answer": "Gezeiten"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 5 und aus dem C1.1-Buch (Kapitel 3 und 7), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Maya hat die Prüfung",
+							"options": [
+								"bestanden",
+								"gebestanden"
+							],
+							"after": ".",
+							"answer": "bestanden"
+						},
+						{
+							"before": "Er hat die Gefahr",
+							"options": [
+								"verkannt",
+								"verkennt"
+							],
+							"after": ".",
+							"answer": "verkannt"
+						},
+						{
+							"before": "Er will uns nur auf den",
+							"options": [
+								"Arm",
+								"Fuß"
+							],
+							"after": "nehmen.",
+							"answer": "Arm"
+						},
+						{
+							"before": "Entschuldige, ich stehe heute auf dem",
+							"options": [
+								"Schlauch",
+								"Draht"
+							],
+							"after": ".",
+							"answer": "Schlauch"
+						},
+						{
+							"before": "Das Fenster war offen: Er",
+							"options": [
+								"muss",
+								"musste"
+							],
+							"after": "es vergessen haben.",
+							"answer": "muss"
+						},
+						{
+							"before": "Das ist, gelinde",
+							"options": [
+								"gesagt",
+								"gesprochen"
+							],
+							"after": ", ein Fehler.",
+							"answer": "gesagt"
+						},
+						{
+							"before": "In Berlin",
+							"options": [
+								"angekommen",
+								"ankommend"
+							],
+							"after": ", rief sie ihre Mutter an.",
+							"answer": "angekommen"
+						},
+						{
+							"before": "Angesichts",
+							"options": [
+								"der",
+								"die"
+							],
+							"after": "hohen Kosten verzichten wir.",
+							"answer": "der"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Rundmail",
+					"intro": "Du arbeitest an einer Uni und schreibst eine Mail an alle und achtest auf die Sprache. Lies zuerst Jonas' Mail, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Jonas schreibt an alle Studierenden",
+						"de": "Liebe Studierende, die Mensa schließt am Freitag um 14 Uhr. Alle Gäste bitten wir, die Öffnungszeiten des Cafés zu berücksichtigen, dessen Verfügbarkeit an diesem Tag begrenzt ist. Wer Fragen hat, kann sich an das Team der Pressestelle wenden. Uns ist wichtig, dass sich niemand ausgegrenzt fühlt; deshalb achten wir auf eine verständliche Sprache. Die Akzeptanz neuer Formen wächst, aber wir wollen niemandem etwas vorschreiben. Ihre Rückmeldungen nehmen wir gern entgegen. Mit freundlichen Grüßen, Jonas, Pressestelle"
+					},
+					"task": {
+						"title": "Deine Rundmail",
+						"instruction": "Vier Sätze: Worüber informierst du, wen sprichst du an, was ist dir bei der Sprache wichtig, und wie schließt du?",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Die Mensa schließt am Freitag um 14 Uhr. Alle Studierenden und Lehrkräfte sind betroffen. Uns ist wichtig, dass sich niemand ausgegrenzt fühlt. Ihre Rückmeldungen nehmen wir gern entgegen.",
+						"items": [
+							{
+								"before": "Die Mensa",
+								"after": ""
+							},
+							{
+								"before": "Alle",
+								"after": ""
+							},
+							{
+								"before": "Uns ist wichtig, dass",
+								"after": ""
+							},
+							{
+								"before": "Ihre",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Aus einem Adjektiv wird mit *-keit* oder *-barkeit* ein Nomen, immer feminin: *verständlich* → die *Verständlichkeit*, *zumutbar* → die *Zumutbarkeit*.",
+						"Manche Nomen gibt es nur im Plural: *die Einkünfte*, *die Gezeiten*. Du sagst nicht „ein Einkunft“.",
+						"Sprich alle an, ohne jemanden auszuschließen: *die Studierenden*, *die Lehrkräfte*, *das Team* statt *die Studenten*, *die Lehrer*."
+					]
+				}
+			}
 		},
 		{
 			"id": "stammtisch",
@@ -7140,7 +9121,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_bauhaus",
 						"for": "Der Antrag",
-						"note": "Vierzehn Jahre Bauhaus: Lies und beantworte 8 Fragen."
+						"note": "Vierzehn Jahre Bauhaus: Lies und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -7182,10 +9163,22 @@
 						"for": "Übung 5 · Nicht wiederholen",
 						"note": "Nuancieren, laut, mit deinem eigenen KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_numerus_gender",
+						"for": "Weißt du noch? · Kapitel 6",
+						"note": "Die Regel aus Kapitel 6 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
-				"intro": "Ein *Stammtisch* ist der Tisch in der Kneipe, an dem seit vierzig Jahren dieselben Leute sitzen, unter einem Schild. Hier wird jede Frage geklärt, jeden Donnerstag gleich, und nie folgt etwas daraus.",
+				"intro": "Ein *Stammtisch* ist der Tisch in der Kneipe, an dem seit Jahrzehnten dieselben Leute sitzen, unter einem Schild. Hier wird jede Frage geklärt, jeden Donnerstag gleich, und nie folgt etwas daraus.",
 				"more": "Auch am Stammtisch",
 				"groups": [
 					{
@@ -7219,13 +9212,13 @@
 								"de": "das Schild",
 								"pl": "-er",
 								"en": "sign",
-								"image": "schild"
+								"image": "bk_schild"
 							},
 							{
 								"de": "die Wand",
 								"pl": "die Wände",
 								"en": "wall",
-								"image": "wand"
+								"image": "bk_wand"
 							},
 							{
 								"de": "der Stuhl",
@@ -7241,7 +9234,7 @@
 							},
 							{
 								"de": "der Kellner",
-								"pl": "–",
+								"pl": "die Kellner",
 								"en": "waiter",
 								"image": "kellner"
 							},
@@ -7249,7 +9242,7 @@
 								"de": "die Wurst",
 								"pl": "die Würste",
 								"en": "sausage",
-								"image": "wurst"
+								"image": "bk_wurst"
 							},
 							{
 								"de": "die Zeitung",
@@ -7349,9 +9342,43 @@
 							{
 								"de": "im Übrigen",
 								"pl": "",
-								"en": "moreover"
+								"en": "besides; by the way"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Dazu möchte ich Folgendes anmerken.",
+						"en": "I would like to note the following on this."
+					},
+					{
+						"de": "Ein solcher Schritt wäre nicht vertretbar.",
+						"en": "A step of this kind would not be justifiable."
+					},
+					{
+						"de": "Darüber hinaus gibt es noch einen Punkt.",
+						"en": "In addition, there is one more point."
+					},
+					{
+						"de": "Im Übrigen sehe ich das anders.",
+						"en": "Incidentally, I see it differently."
+					},
+					{
+						"de": "Ersteres ist verständlich, Letzteres nicht.",
+						"en": "The former is understandable, the latter is not."
+					},
+					{
+						"de": "Das Schild, dessen Entfernung Sie planen, hängt seit 1961 dort.",
+						"en": "The sign whose removal you are planning has hung there since 1961."
+					},
+					{
+						"de": "Dagegen ließe sich einwenden, dass …",
+						"en": "One could object to this that …"
+					},
+					{
+						"de": "Der Punkt, auf den es mir ankommt, ist ein anderer.",
+						"en": "The point that matters to me is a different one."
 					}
 				]
 			},
@@ -7415,7 +9442,7 @@
 									"text": "Nebensatz"
 								},
 								{
-									"text": "weil"
+									"text": "Bezug"
 								}
 							],
 							"rows": [
@@ -7877,7 +9904,7 @@
 					"items": [
 						{
 							"before": "Man schlug vor, die Prüfung zu verschieben. Ein",
-							"after": "Schritt wäre allerdings teuer.",
+							"after": "Schritt wäre allerdings teuer. (solch-)",
 							"answer": "solcher"
 						},
 						{
@@ -7904,7 +9931,7 @@
 				},
 				{
 					"title": "Nicht wiederholen",
-					"instruction": "Schreib den zweiten Satz, ohne „der Tunnel“ zu wiederholen.",
+					"instruction": "Schreib den zweiten Satz mit einem Oberbegriff, ohne „der Tunnel“ zu wiederholen.",
 					"kind": "write",
 					"items": [
 						{
@@ -7916,7 +9943,7 @@
 				},
 				{
 					"title": "Nicht wiederholen",
-					"instruction": "Schreib den zweiten Satz, ohne das Nomen zu wiederholen.",
+					"instruction": "Schreib die Sätze neu, ohne das Nomen zu wiederholen.",
 					"kind": "write",
 					"items": [
 						{
@@ -7928,7 +9955,7 @@
 							"answer": "Man will die Prüfung verschieben. Ein solcher Schritt wäre teuer."
 						},
 						{
-							"prompt": "Zwei Vorschläge: A ist teuer. B ist billig.",
+							"prompt": "Zwei Vorschläge: Vorschlag A ist teuer. Vorschlag B ist billig.",
 							"answer": "Ersterer ist teuer, Letzterer ist billig."
 						}
 					],
@@ -8035,7 +10062,7 @@
 			},
 			"reading": {
 				"title": "Der Antrag",
-				"intro": "Donnerstag, Tisch vier. Opa Heinz’ alte Freunde haben ein Problem: Der neue Wirt will das Schild abnehmen und den Tisch versetzen. Dr. Brummer, dessen Briefe du kennst, soll einen Protest schreiben. Er liest ihn vor. Er besteht aus einem Satz, und alle warten auf dessen Ende.",
+				"intro": "Donnerstag, Tisch vier. Opa Heinz’ alte Freunde haben ein Problem: Der neue Wirt will das Schild abnehmen und den Tisch erneuern lassen. Dr. Horst Brummer, dessen Briefe du kennst, soll einen Protest schreiben, und Karl-Heinz sitzt dabei. Der Doktor liest ihn vor. Der Protest besteht aus einem Satz, und alle warten auf dessen Ende.",
 				"photos": [
 					{
 						"photo": "b2c12_stammtisch_a",
@@ -8083,10 +10110,10 @@
 					},
 					{
 						"who": "Opa Heinz",
-						"de": "Der Letztere von uns beiden. Bring ihm ein Bier."
+						"de": "Das ist Horst, der Letztere von uns beiden: erst Heinz, dann Horst. Bring ihm ein Bier."
 					}
 				],
-				"en": "Dr. Brummer: \"Dear Mr Yildiz, the table at which we, whose fathers already sat there, have met every Thursday since 1961, and whose sign, on which our names stand, you intend to remove …\" · Karl-Heinz: Who’s removing what? · Dr. Brummer: Wait. \"… represents a place, which ought to be known to you, of which we are proud.\" · Karl-Heinz: What are we proud of? · Dr. Brummer: Of the table. Such a step, I continue, would be a mistake. A measure of this kind would be, which we do not wish to hope, … · Opa Heinz: Horst. Give it here. · Opa Heinz takes the sheet and a beer mat. He writes for a long time, with a short pencil. Then he goes to the bar. · On the beer mat it says: \"The table stays. So do we. Heinz.\" · Herr Yildiz: That’s the best letter I’ve ever had. I only wanted to have the table sanded. Who’s this gentleman, whose letter is still lying on the floor? · Opa Heinz: The latter of us two. Bring him a beer.",
+				"en": "Dr. Brummer: \"Dear Mr Yildiz, the table at which we, whose fathers already sat there, have met every Thursday since 1961, and whose sign, on which our names stand, you intend to remove …\" · Karl-Heinz: Who’s removing what? · Dr. Brummer: Wait. \"… represents a place, which ought to be known to you, of which we are proud.\" · Karl-Heinz: What are we proud of? · Dr. Brummer: Of the table. Such a step, I continue, would be a mistake. A measure of this kind would be, which we do not wish to hope, … · Opa Heinz: Horst. Give it here. · Opa Heinz takes the sheet and a beer mat. He writes for a long time, with a short pencil. Then he goes to the bar. · On the beer mat it says: \"The table stays. So do we. Heinz.\" · Herr Yildiz: That’s the best letter I’ve ever had. I only wanted to have the table sanded. Who’s this gentleman, whose letter is still lying on the floor? · Opa Heinz: That’s Horst, the latter of us two: first Heinz, then Horst. Bring him a beer.",
 				"fact": "Der *Stammtisch* ist eine echte Institution, mit dem Schild *Stammtisch* mitten auf dem Tisch. Er ist auch ein Begriff: *Stammtischparolen* sind die lauten, schlichten Behauptungen beim dritten Bier. Politiker meiden das Wort und den Tisch.",
 				"tasks": [
 					{
@@ -8178,7 +10205,7 @@
 						"cols": 1,
 						"items": [
 							{
-								"before": "Das NEPA kostet klein",
+								"before": "Das NEPA (0,3 l) kostet",
 								"options": [
 									"€ 4,30",
 									"€ 6,10"
@@ -8237,7 +10264,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für Protest und Tradition",
+						"items": [
+							{
+								"de": "monieren",
+								"en": "to criticise, to find fault with",
+								"eg": "Dr. Brummer *moniert* die geplante Änderung der Öffnungszeiten."
+							},
+							{
+								"de": "aufbegehren gegen + Akk.",
+								"en": "to rise up against",
+								"eg": "Die Gäste *begehren* gegen die neue Hausordnung *auf*."
+							},
+							{
+								"de": "beharren auf + Dat.",
+								"en": "to insist on",
+								"eg": "Der Wirt *beharrt* auf seinem Recht, das Schild abzunehmen."
+							},
+							{
+								"de": "sich verwahren gegen + Akk.",
+								"en": "to resist, to reject firmly",
+								"eg": "Karl-Heinz *verwahrt* sich gegen den Vorwurf, nur zu schimpfen."
+							},
+							{
+								"de": "unterzeichnen",
+								"en": "to sign (formally)",
+								"eg": "Alle Stammgäste *unterzeichnen* den Brief an die Brauerei."
+							},
+							{
+								"de": "bewahren",
+								"en": "to preserve",
+								"eg": "Der Verein will den Charakter des Viertels *bewahren*."
+							},
+							{
+								"de": "abwenden",
+								"en": "to avert",
+								"eg": "Mit einem klaren Brief lässt sich der Streit vielleicht noch *abwenden*."
+							}
+						]
+					},
+					{
+						"title": "Wie ist der Stammtisch?",
+						"items": [
+							{
+								"de": "traditionsreich",
+								"en": "rich in tradition",
+								"eg": "Die Gaststätte ist ein *traditionsreiches* Haus mitten in Essen."
+							},
+							{
+								"de": "alteingesessen",
+								"en": "long-established",
+								"eg": "Die *alteingesessenen* Familien kennen jeden Wirt der Straße."
+							},
+							{
+								"de": "beharrlich",
+								"en": "persistent, unrelenting",
+								"eg": "Frau Huber bleibt *beharrlich* und fragt dreimal nach."
+							},
+							{
+								"de": "ortsansässig",
+								"en": "local, resident in the area",
+								"eg": "Der Verein wird von *ortsansässigen* Handwerkern getragen."
+							},
+							{
+								"de": "langjährig",
+								"en": "of many years’ standing",
+								"eg": "Er ist ein *langjähriges* Mitglied des Stammtischs."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Gepflogenheit",
+								"en": "custom, usual practice",
+								"eg": "Es ist hier eine alte *Gepflogenheit*, am Donnerstag zu kommen.",
+								"pl": "die Gepflogenheiten"
+							},
+							{
+								"de": "die Unterschriftenliste",
+								"en": "list of signatures, petition list",
+								"eg": "Vroni legt eine *Unterschriftenliste* auf den Tisch.",
+								"pl": "die Unterschriftenlisten"
+							},
+							{
+								"de": "der Pächter",
+								"en": "tenant (of a business)",
+								"eg": "Der neue *Pächter* hat große Pläne für das Haus.",
+								"pl": "die Pächter"
+							},
+							{
+								"de": "die Bürgerinitiative",
+								"en": "citizens’ action group",
+								"eg": "Eine *Bürgerinitiative* sammelt Stimmen für den Erhalt des Schilds.",
+								"pl": "die Bürgerinitiativen"
+							},
+							{
+								"de": "das Gewohnheitsrecht",
+								"en": "customary right",
+								"eg": "Auf ein *Gewohnheitsrecht* kann sich der Stammtisch kaum berufen.",
+								"pl": "–"
+							},
+							{
+								"de": "der Vorbehalt",
+								"en": "reservation",
+								"eg": "Max hat einen *Vorbehalt*: Der Tisch ist zu groß.",
+								"pl": "die Vorbehalte"
+							},
+							{
+								"de": "die Stammkundschaft",
+								"en": "regular customers",
+								"eg": "Die *Stammkundschaft* bleibt dem Haus seit Jahren treu.",
+								"pl": "–"
+							},
+							{
+								"de": "der Rückhalt",
+								"en": "backing, support",
+								"eg": "Der Verein hat im Viertel großen *Rückhalt*.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Pächter · Vorbehalt · beharrlich · Unterschriftenliste · beharrt · Gepflogenheit.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Wer ein Lokal nicht besitzt, sondern pachtet, ist der",
+							"after": ".",
+							"answer": "Pächter"
+						},
+						{
+							"before": "Gegen den Plan habe ich einen grundsätzlichen",
+							"after": ".",
+							"answer": "Vorbehalt"
+						},
+						{
+							"before": "Sie gibt nie auf und fragt immer wieder nach. Sie ist sehr",
+							"after": ".",
+							"answer": "beharrlich"
+						},
+						{
+							"before": "Alle Nachbarn tragen sich in die",
+							"after": "ein.",
+							"answer": "Unterschriftenliste"
+						},
+						{
+							"before": "Der Mieter lehnt jede Änderung ab und",
+							"after": "auf dem Vertrag.",
+							"answer": "beharrt"
+						},
+						{
+							"before": "Es ist dort eine alte",
+							"after": ", sich donnerstags zu treffen.",
+							"answer": "Gepflogenheit"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 6 und aus dem C1.1-Buch (Kapitel 3 und 6), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das ist, gelinde",
+							"options": [
+								"gesagt",
+								"sagend"
+							],
+							"after": ", überraschend.",
+							"answer": "gesagt"
+						},
+						{
+							"before": "Der Gärtner kann es nicht gewesen",
+							"options": [
+								"sein",
+								"haben"
+							],
+							"after": ".",
+							"answer": "sein"
+						},
+						{
+							"before": "Sie hätten früher kommen",
+							"options": [
+								"sollen",
+								"gesollt"
+							],
+							"after": ".",
+							"answer": "sollen"
+						},
+						{
+							"before": "Er",
+							"options": [
+								"soll",
+								"will"
+							],
+							"after": "reich sein, sagt man.",
+							"answer": "soll"
+						},
+						{
+							"before": "Die Zeugen sagten, sie",
+							"options": [
+								"hätten",
+								"habe"
+							],
+							"after": "nichts gesehen.",
+							"answer": "hätten"
+						},
+						{
+							"before": "Der noch zu",
+							"options": [
+								"prüfende",
+								"geprüfte"
+							],
+							"after": "Antrag liegt auf dem Tisch.",
+							"answer": "prüfende"
+						},
+						{
+							"before": "Er ist müde,",
+							"options": [
+								"dennoch",
+								"deshalb"
+							],
+							"after": "arbeitet er weiter.",
+							"answer": "dennoch"
+						},
+						{
+							"before": "Er",
+							"options": [
+								"dürfte",
+								"darf"
+							],
+							"after": "im Stau stehen, vermute ich.",
+							"answer": "dürfte"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Brief an den Wirt",
+					"intro": "Du schreibst im Namen einer Gruppe an den Wirt. Lies zuerst Dr. Brummers Brief, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Dr. Brummer schreibt an den Wirt",
+						"de": "Sehr geehrter Herr Yildiz, seit 1961 trifft sich unser Stammtisch, dessen Mitglieder alle im Viertel wohnen, jeden Donnerstag in Ihrem Haus. Das Schild, auf dem unsere Namen stehen, hängt dort seit dem ersten Abend. Nun denken Sie daran, es abzunehmen. Ein solcher Schritt würde viele von uns tief treffen. Darüber hinaus bleibt Ihre Stammkundschaft, mit deren Hilfe Sie das Haus führen, gewiss nicht unberührt. Im Übrigen bin ich überzeugt, dass sich der Streit abwenden lässt. Ich bitte Sie daher um ein Gespräch. Mit freundlichen Grüßen, Dr. Brummer"
+					},
+					"task": {
+						"title": "Dein Brief",
+						"instruction": "Schreib vier Sätze: wer ihr seid, was ihr beanstandet, was darüber hinaus wichtig ist und worum ihr bittet.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Seit Jahren trifft sich unser Verein, dessen Mitglieder alle hier wohnen, in Ihrem Haus. Ein solcher Umbau wie der geplante würde uns sehr stören. Darüber hinaus fällt der Parkplatz weg, auf den viele Gäste angewiesen sind. Im Übrigen bitten wir Sie um ein Gespräch.",
+						"items": [
+							{
+								"before": "Seit Jahren trifft sich unser Verein, dessen",
+								"after": ""
+							},
+							{
+								"before": "Ein solcher",
+								"after": ""
+							},
+							{
+								"before": "Darüber hinaus",
+								"after": ""
+							},
+							{
+								"before": "Im Übrigen bitten wir Sie",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Das Relativpronomen richtet sich nach dem Bezugswort, der Fall nach dem Satz: das Schild, *dessen* Entfernung · die Gäste, *deren* Namen · der Tisch, *an dem* wir sitzen.",
+						"Mit *ein solcher* weist du auf etwas Genanntes zurück, ohne es zu wiederholen: *Ein solcher Schritt* wäre unklug.",
+						"Setz Verbindungswörter sparsam und passend: *darüber hinaus* fügt hinzu, *im Übrigen* leitet eine Nebenbemerkung ein, *dagegen* stellt gegenüber."
+					]
+				}
+			}
 		},
 		{
 			"id": "bescheid",
@@ -8246,7 +10555,7 @@
 			"subtitle": "Ein Sinn, eine andere Grammatik und ein Bericht im Nominalstil",
 			"accent": "blue",
 			"quiz": "quest_c1_2_umformung_1",
-			"listenQuiz": "quest_c1_2_diktat_idiom",
+			"listenQuiz": "quest_c1_2_lesen_kino",
 			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
 			"appQuizzes": {
 				"woerter": [
@@ -8260,7 +10569,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_kino",
 						"for": "Drei Fassungen",
-						"note": "Das Kino nach dem Streaming: Lies und beantworte 8 Fragen."
+						"note": "Das Kino nach dem Streaming: Lies und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -8302,6 +10611,18 @@
 						"for": "Übung 6 · Sag es im Berichtsstil",
 						"note": "Andeuten und abschwächen, laut."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_relativ_advanced",
+						"for": "Weißt du noch? · Kapitel 7",
+						"note": "Die Regel aus Kapitel 7 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -8331,7 +10652,7 @@
 							},
 							{
 								"de": "der Stempel",
-								"pl": "–",
+								"pl": "die Stempel",
 								"en": "stamp",
 								"image": "stempel"
 							},
@@ -8339,7 +10660,7 @@
 								"de": "die Akte",
 								"pl": "-n",
 								"en": "file",
-								"image": "cpd_ordner"
+								"image": "bk_akte"
 							},
 							{
 								"de": "der Aktenschrank",
@@ -8367,13 +10688,13 @@
 							},
 							{
 								"de": "der Drucker",
-								"pl": "–",
+								"pl": "die Drucker",
 								"en": "printer",
 								"image": "drucker"
 							},
 							{
 								"de": "der Kalender",
-								"pl": "–",
+								"pl": "die Kalender",
 								"en": "calendar",
 								"image": "kalender"
 							},
@@ -8387,7 +10708,7 @@
 								"de": "der Beamte",
 								"pl": "-n",
 								"en": "civil servant",
-								"image": "beamtin"
+								"image": "bk_beamter"
 							},
 							{
 								"de": "das Telefon",
@@ -8415,7 +10736,7 @@
 								"de": "der Antrag",
 								"pl": "die Anträge",
 								"en": "application",
-								"image": "cpd_formular"
+								"image": "bk_antrag"
 							},
 							{
 								"de": "die Gebühr",
@@ -8474,6 +10795,40 @@
 								"en": "to grant"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Die Anmeldung ist innerhalb von zwei Wochen vorzunehmen.",
+						"en": "Registration is to be carried out within two weeks."
+					},
+					{
+						"de": "Der Antrag ist in dreifacher Ausfertigung einzureichen.",
+						"en": "The application is to be submitted in triplicate."
+					},
+					{
+						"de": "Wegen fehlender Unterlagen kann der Antrag nicht bearbeitet werden.",
+						"en": "Owing to missing documents, the application cannot be processed."
+					},
+					{
+						"de": "Nach Prüfung des Sachverhalts ergibt sich Folgendes.",
+						"en": "After examination of the facts, the following emerges."
+					},
+					{
+						"de": "Die Frist beginnt mit der Zustellung des Bescheids.",
+						"en": "The deadline starts with delivery of the decision."
+					},
+					{
+						"de": "Der Widerspruch ist schriftlich zu begründen.",
+						"en": "The objection must be justified in writing."
+					},
+					{
+						"de": "Das lässt sich nach der Satzung nicht ändern.",
+						"en": "Under the statutes, that cannot be changed."
+					},
+					{
+						"de": "Die Gebühr wird mit Zustellung des Bescheids fällig.",
+						"en": "The fee falls due on delivery of the decision."
 					}
 				]
 			},
@@ -8640,7 +10995,7 @@
 					"fact": "Umformulieren gehört in jedem deutschen Amt zum Alltag. Wozu? Ein guter Amtssatz muss vor Gericht standhalten, ein einfacher muss von dem verstanden werden, für den er gedacht ist. Selten ist das derselbe Satz.",
 					"check": {
 						"title": "Mini-Check",
-						"instruction": "Was heißt dasselbe wie: Man muss die Regeln beachten?",
+						"instruction": "Kreise in jeder Zeile den Satz ein, der dasselbe heißt wie: Man muss die Regeln beachten.",
 						"kind": "circle",
 						"cols": 1,
 						"items": [
@@ -8924,7 +11279,7 @@
 					]
 				},
 				{
-					"title": "Anders gesagt",
+					"title": "Mit anderer Grammatik",
 					"instruction": "Schreib es anders: Partizip, sein + zu, sich lassen oder trotz.",
 					"kind": "write",
 					"items": [
@@ -9011,8 +11366,8 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "Die Kosten sind gestiegen, weil die Materialpreise gestiegen sind.",
-							"answer": "Die Kostenüberschreitung ist auf den Anstieg der Materialpreise zurückzuführen."
+							"prompt": "Die Kosten sind gestiegen, weil die Materialpreise gestiegen sind. (Beginn: Die Kostensteigerung …)",
+							"answer": "Die Kostensteigerung ist auf die gestiegenen Materialpreise zurückzuführen."
 						}
 					],
 					"cols": 1
@@ -9048,10 +11403,10 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Diktat mit Redewendungen. Schreib jede auf und sag dasselbe dann in Amtssprache."
+				"intro": "Ein Bericht über das Kino in Zeiten des Streamings. Der Text wird dir vorgelesen. Hör auf Wendungen wie zum Erliegen kommen oder in Vergessenheit geraten und sag sie mit einem einfachen Verb."
 			},
 			"speak": {
-				"intro": "Sag es Zeile für Zeile in der richtigen Stärke. Dann erkläre dem Tutor eine Regel zweimal: als Amt und als Freund."
+				"intro": "Sag die Sätze aus „Drei Grammatiken“ einmal amtlich, einmal freundlich. Dann erkläre dem Tutor eine Regel zweimal: als Amt und als Freund."
 			},
 			"canDo": [
 				"eine Regel in drei Grammatiken sagen",
@@ -9073,7 +11428,7 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 40,
 						"y": 4,
 						"side": "right"
@@ -9091,7 +11446,7 @@
 						"de": "die Wand",
 						"pl": "die Wände",
 						"en": "wall",
-						"image": "wand",
+						"image": "bk_wand",
 						"x": 84,
 						"y": 22,
 						"side": "left"
@@ -9127,7 +11482,7 @@
 			},
 			"reading": {
 				"title": "Drei Fassungen",
-				"intro": "Vronis Freund Timo hat eine Stelle im Rathaus. Erste Aufgabe: ein Aushang, dass Hundehalter ihre Hunde anmelden müssen. Seine Chefin, Frau Amtmann Weigel, hat ihn grün markiert. Timo hat nun drei Fassungen geschrieben, und alle drei sagen dasselbe.",
+				"intro": "Vronis Freund Timo hat eine Stelle im Rathaus. Erste Aufgabe: ein Aushang, dass Hundehalter ihre Hunde anmelden müssen. Seine Chefin, Frau Amtmann Weigel, hat seinen Entwurf grün markiert. Timo hat nun drei Fassungen geschrieben, und alle drei sagen dasselbe.",
 				"photos": [
 					{
 						"photo": "b2c12_bescheid_a",
@@ -9343,7 +11698,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für Behörde und Regel",
+						"items": [
+							{
+								"de": "erlassen",
+								"en": "to enact, to issue (a rule)",
+								"eg": "Der Stadtrat *erlässt* eine neue Satzung für den Marktplatz."
+							},
+							{
+								"de": "entrichten",
+								"en": "to pay (a fee, formally)",
+								"eg": "Die Gebühr ist bis zum Monatsende zu *entrichten*."
+							},
+							{
+								"de": "obliegen + Dat.",
+								"en": "to be incumbent on",
+								"eg": "Die Prüfung der Unterlagen *obliegt* dem Bürgerbüro."
+							},
+							{
+								"de": "ahnden",
+								"en": "to punish, to penalise",
+								"eg": "Ein Verstoß wird mit einem Bußgeld *geahndet*."
+							},
+							{
+								"de": "zuwiderhandeln + Dat.",
+								"en": "to contravene",
+								"eg": "Wer dem Verbot *zuwiderhandelt*, muss zahlen."
+							},
+							{
+								"de": "entsprechen + Dat.",
+								"en": "to correspond to, to meet",
+								"eg": "Der Antrag *entspricht* nicht den Vorgaben des Amts."
+							},
+							{
+								"de": "unterliegen + Dat.",
+								"en": "to be subject to",
+								"eg": "Die Hundehaltung *unterliegt* strengen Regeln."
+							}
+						]
+					},
+					{
+						"title": "Wie ist die Regel?",
+						"items": [
+							{
+								"de": "unzulässig",
+								"en": "inadmissible, not permitted",
+								"eg": "Parken auf dem Gehweg ist *unzulässig*."
+							},
+							{
+								"de": "fristgemäß",
+								"en": "within the deadline",
+								"eg": "Die Unterlagen sind *fristgemäß* eingegangen."
+							},
+							{
+								"de": "ordnungswidrig",
+								"en": "in breach of regulations",
+								"eg": "Wer hier wild parkt, handelt *ordnungswidrig*."
+							},
+							{
+								"de": "gesetzwidrig",
+								"en": "contrary to law",
+								"eg": "Das Fällen des Baumes ohne Genehmigung ist *gesetzwidrig*."
+							},
+							{
+								"de": "einschlägig",
+								"en": "relevant, applicable",
+								"eg": "Die *einschlägigen* Vorschriften stehen im Anhang."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Verordnung",
+								"en": "ordinance, regulation",
+								"eg": "Die *Verordnung* tritt am ersten Januar in Kraft.",
+								"pl": "die Verordnungen"
+							},
+							{
+								"de": "das Verwarngeld",
+								"en": "fixed penalty (small fine)",
+								"eg": "Das *Verwarngeld* beträgt in diesem Fall zwanzig Euro.",
+								"pl": "die Verwarngelder"
+							},
+							{
+								"de": "die Anmeldepflicht",
+								"en": "duty to register",
+								"eg": "Für Hunde besteht eine *Anmeldepflicht*.",
+								"pl": "die Anmeldepflichten"
+							},
+							{
+								"de": "die Vorschrift",
+								"en": "rule, regulation",
+								"eg": "Frau Weigel kennt jede *Vorschrift* auswendig.",
+								"pl": "die Vorschriften"
+							},
+							{
+								"de": "der Geltungsbereich",
+								"en": "scope, area of application",
+								"eg": "Der *Geltungsbereich* der Satzung endet an der Stadtgrenze.",
+								"pl": "die Geltungsbereiche"
+							},
+							{
+								"de": "die Verwarnung",
+								"en": "warning (official)",
+								"eg": "Beim ersten Mal gibt es nur eine *Verwarnung*.",
+								"pl": "die Verwarnungen"
+							},
+							{
+								"de": "die Ausnahmeregelung",
+								"en": "exemption, special arrangement",
+								"eg": "Eine *Ausnahmeregelung* gilt für Blindenhunde.",
+								"pl": "die Ausnahmeregelungen"
+							},
+							{
+								"de": "die Obliegenheit",
+								"en": "duty, obligation",
+								"eg": "Die Anmeldung ist eine *Obliegenheit* des Halters.",
+								"pl": "die Obliegenheiten"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Verordnung · Verwarngeld · fristgemäß · unzulässig · Anmeldepflicht · erlässt.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Die Stadt",
+							"after": "eine neue Satzung für alle Hundehalter.",
+							"answer": "erlässt"
+						},
+						{
+							"before": "Wer zu schnell fährt, muss ein",
+							"after": "zahlen.",
+							"answer": "Verwarngeld"
+						},
+						{
+							"before": "Das Formular kam am letzten Tag an. Es war also",
+							"after": "eingereicht.",
+							"answer": "fristgemäß"
+						},
+						{
+							"before": "Das Abstellen von Rädern im Treppenhaus ist",
+							"after": ".",
+							"answer": "unzulässig"
+						},
+						{
+							"before": "Wer einen Hund hat, muss ihn melden. Das ist die",
+							"after": ".",
+							"answer": "Anmeldepflicht"
+						},
+						{
+							"before": "Das Ministerium hat dazu eine neue",
+							"after": "herausgegeben.",
+							"answer": "Verordnung"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 7 und aus dem C1.1-Buch (Kapitel 5 und 10), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Die Regeln sind zu",
+							"options": [
+								"beachten",
+								"beachtet"
+							],
+							"after": ".",
+							"answer": "beachten"
+						},
+						{
+							"before": "Das Problem lässt sich leicht",
+							"options": [
+								"lösen",
+								"gelöst"
+							],
+							"after": ".",
+							"answer": "lösen"
+						},
+						{
+							"before": "Das Schild,",
+							"options": [
+								"dessen",
+								"deren"
+							],
+							"after": "Entfernung geplant ist, hängt seit 1961 dort.",
+							"answer": "dessen"
+						},
+						{
+							"before": "Die Stammgäste, mit",
+							"options": [
+								"deren",
+								"dessen"
+							],
+							"after": "Hilfe das Fest gelang, bekamen Applaus.",
+							"answer": "deren"
+						},
+						{
+							"before": "Ein",
+							"options": [
+								"solcher",
+								"solche"
+							],
+							"after": "Schritt wäre unklug.",
+							"answer": "solcher"
+						},
+						{
+							"before": "Er will den Unfall nicht gesehen",
+							"options": [
+								"haben",
+								"sein"
+							],
+							"after": ".",
+							"answer": "haben"
+						},
+						{
+							"before": "Das hätte vermieden werden",
+							"options": [
+								"können",
+								"gekonnt"
+							],
+							"after": ".",
+							"answer": "können"
+						},
+						{
+							"before": "Angesichts",
+							"options": [
+								"der",
+								"den"
+							],
+							"after": "Lage wurde die Sitzung verschoben.",
+							"answer": "der"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Aushang im Nominalstil",
+					"intro": "Du schreibst einen Aushang für ein Haus oder eine Behörde. Lies zuerst den Text der Stadtverwaltung, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Die Stadt Lindenau hängt aus",
+						"de": "Bekanntmachung. Hunde sind innerhalb von zwei Wochen nach der Anschaffung bei der Stadtverwaltung anzumelden. Die Anmeldepflicht ergibt sich aus der Hundesteuersatzung. Nach Prüfung der Unterlagen erhält der Halter eine Hundemarke, die sich am Halsband befestigen lässt. Wegen fehlender Anmeldung wird ein Bußgeld verhängt. Ausnahmen sind nur auf schriftlichen Antrag möglich. Wer dieser Vorschrift zuwiderhandelt, muss mit einer Verwarnung oder einem Bußgeld rechnen. Die Hundemarke ist sichtbar zu tragen. Diese Regeln gelten im gesamten Stadtgebiet und sind zu beachten. Auskunft erteilt das Bürgerbüro. Stadtverwaltung Lindenau"
+					},
+					"task": {
+						"title": "Dein Aushang",
+						"instruction": "Schreib vier Sätze für einen Aushang zu Fahrrädern im Hof: eine Pflicht, einen Grund, eine Frist und einen Hinweis.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Fahrräder sind im Hof nur an den Ständern abzustellen. Wegen fehlender Plätze wird der Keller mitgenutzt. Nach Ablauf der Frist werden abgestellte Räder entfernt. Die Regeln lassen sich im Treppenhaus nachlesen.",
+						"items": [
+							{
+								"before": "Fahrräder sind im Hof",
+								"after": ""
+							},
+							{
+								"before": "Wegen",
+								"after": ""
+							},
+							{
+								"before": "Nach",
+								"after": ""
+							},
+							{
+								"before": "Die Regeln lassen sich",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Eine Pflicht ohne handelnde Person: *sein* + *zu* + Infinitiv: Hunde *sind anzumelden*. · Das *lässt sich* ändern.",
+						"Aus einem Nebensatz wird eine Wortgruppe: *Weil Unterlagen fehlen* → *wegen fehlender Unterlagen* (Genitiv, Adjektiv mit Endung).",
+						"Nach einer Präposition kein Artikel nötig, wenn der Sinn klar ist: *nach Prüfung*, *mit Zustellung*, *auf Antrag*."
+					]
+				}
+			}
 		},
 		{
 			"id": "hausgruppe",
@@ -9352,7 +11989,7 @@
 			"subtitle": "Chat, förmliche E-Mail, Forenbeitrag und Beschwerde",
 			"accent": "terracotta",
 			"quiz": "quest_c1_2_register_formell",
-			"listenQuiz": "quest_c1_2_suchbild_redaktion",
+			"listenQuiz": "quest_c1_2_hoeren_uebersetzerin",
 			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
 			"appQuizzes": {
 				"woerter": [
@@ -9408,6 +12045,18 @@
 						"for": "Übung 9 · Bilder-Check",
 						"note": "Eine Redaktion im Bild: Finde jedes Ding, das die App nennt."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_umformung_1",
+						"for": "Weißt du noch? · Kapitel 8",
+						"note": "Die Regel aus Kapitel 8 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -9449,7 +12098,7 @@
 							},
 							{
 								"de": "der Keller",
-								"pl": "–",
+								"pl": "die Keller",
 								"en": "cellar",
 								"image": "keller"
 							},
@@ -9481,11 +12130,11 @@
 								"de": "das Schild",
 								"pl": "-er",
 								"en": "sign",
-								"image": "schild"
+								"image": "bk_schild"
 							},
 							{
 								"de": "der Zettel",
-								"pl": "–",
+								"pl": "die Zettel",
 								"en": "note",
 								"image": "zettel"
 							},
@@ -9578,6 +12227,40 @@
 								"en": "expressly"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Wäre es Ihnen möglich, den Termin zu verschieben?",
+						"en": "Would it be possible for you to move the appointment?"
+					},
+					{
+						"de": "Ich möchte Sie bitten, die Fahrräder nicht im Flur abzustellen.",
+						"en": "I would like to ask you not to leave the bikes in the hallway."
+					},
+					{
+						"de": "Vielen Dank im Voraus für Ihre Rückmeldung.",
+						"en": "Many thanks in advance for your reply."
+					},
+					{
+						"de": "Dem möchte ich entgegenhalten, dass …",
+						"en": "To this I would counter that …"
+					},
+					{
+						"de": "Ich erwarte eine Antwort bis Freitag.",
+						"en": "I expect an answer by Friday."
+					},
+					{
+						"de": "Hiermit möchte ich mich über die Lärmbelästigung beschweren.",
+						"en": "I hereby wish to complain about the noise disturbance."
+					},
+					{
+						"de": "Kein Problem, ich kümmere mich drum.",
+						"en": "No problem, I will take care of it."
+					},
+					{
+						"de": "Ich bitte um Verständnis für meine Lage.",
+						"en": "I ask for understanding for my situation."
 					}
 				]
 			},
@@ -9677,7 +12360,7 @@
 								},
 								{
 									"de": "unverhältnismäßig",
-									"en": "disproportionately"
+									"en": "disproportionate"
 								},
 								{
 									"de": "die Kapazitäten",
@@ -10042,7 +12725,7 @@
 				},
 				{
 					"title": "Mit freundlichen Grüßen",
-					"instruction": "Kreise die richtige Form ein.",
+					"instruction": "Kreise ein: Gruß mit Komma oder ohne?",
 					"kind": "circle",
 					"cols": 1,
 					"items": [
@@ -10052,7 +12735,7 @@
 								"Grüßen",
 								"Grüßen,"
 							],
-							"after": "(dann: Anna Berger)",
+							"after": "(in der nächsten Zeile: Anna Berger)",
 							"answer": "Grüßen"
 						}
 					]
@@ -10088,7 +12771,7 @@
 					"kind": "write",
 					"items": [
 						{
-							"prompt": "Sehr geehrte Frau Roth, kannst du mir helfen?",
+							"prompt": "Sehr geehrte Frau Roth, kannst du mir helfen? (Die Anrede bleibt förmlich.)",
 							"answer": "Sehr geehrte Frau Roth, können Sie mir helfen?"
 						},
 						{
@@ -10178,7 +12861,8 @@
 							"answer": "Wartens"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_lesen_kolumne"
 				},
 				{
 					"title": "Bestimmt, nicht grob",
@@ -10217,7 +12901,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Ein Bild aus einer Redaktion, jedes Wort vorgelesen. Finde und sag jedes Ding, dann nutze es im Chat und in der E-Mail."
+				"intro": "Ein Radiointerview mit einer Übersetzerin. Achte darauf, wann sie förmlich spricht (die Vergütung, die Normseite) und wann alltäglich (Ich hab … gehangen), und notiere je zwei Beispiele."
 			},
 			"speak": {
 				"intro": "Sag es Zeile für Zeile in der richtigen Stärke. Dann erzähl dem Tutor von einem Problem: einmal im Chat-Ton, einmal im Amtston."
@@ -10242,7 +12926,7 @@
 						"de": "das Dach",
 						"pl": "die Dächer",
 						"en": "roof",
-						"image": "dach",
+						"image": "bk_dach",
 						"x": 40,
 						"y": 12,
 						"side": "right"
@@ -10257,7 +12941,7 @@
 					},
 					{
 						"de": "das Fenster",
-						"pl": "–",
+						"pl": "die Fenster",
 						"en": "window",
 						"image": "fenster",
 						"x": 20,
@@ -10285,7 +12969,6 @@
 						"de": "die Stufe",
 						"pl": "-n",
 						"en": "step",
-						"image": "treppe",
 						"x": 25,
 						"y": 93,
 						"side": "right"
@@ -10505,7 +13188,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für Bitte und Beschwerde",
+						"items": [
+							{
+								"de": "anmahnen",
+								"en": "to remind (of an overdue matter)",
+								"eg": "Die Hausverwaltung *mahnt* die ausstehende Antwort *an*."
+							},
+							{
+								"de": "klarstellen",
+								"en": "to make clear, to set straight",
+								"eg": "Maya will in der Gruppe kurz etwas *klarstellen*."
+							},
+							{
+								"de": "nachhaken",
+								"en": "to follow up, to press",
+								"eg": "Lena *hakt* bei der Post *nach*, wo das Paket bleibt."
+							},
+							{
+								"de": "vertrösten",
+								"en": "to put off (with promises)",
+								"eg": "Der Techniker *vertröstet* die Mieter schon seit Wochen."
+							},
+							{
+								"de": "sich verbitten",
+								"en": "to refuse to tolerate",
+								"eg": "Frau Huber *verbittet* sich diesen Ton."
+							},
+							{
+								"de": "ersuchen um",
+								"en": "to request formally",
+								"eg": "Der Mieterverein *ersucht* die Stadt um eine Stellungnahme."
+							},
+							{
+								"de": "ansprechen",
+								"en": "to raise, to broach",
+								"eg": "Max *spricht* das Problem beim nächsten Treffen *an*."
+							}
+						]
+					},
+					{
+						"title": "Wie klingt der Ton?",
+						"items": [
+							{
+								"de": "unverbindlich",
+								"en": "non-binding, noncommittal",
+								"eg": "Die Auskunft am Telefon war freundlich, aber *unverbindlich*."
+							},
+							{
+								"de": "nachdrücklich",
+								"en": "emphatic, insistent",
+								"eg": "Dr. Blum bittet *nachdrücklich* um mehr Rücksicht."
+							},
+							{
+								"de": "unmissverständlich",
+								"en": "unmistakable, unambiguous",
+								"eg": "Die Antwort der Verwaltung war *unmissverständlich*."
+							},
+							{
+								"de": "kulant",
+								"en": "accommodating, generous",
+								"eg": "Der Vermieter zeigt sich *kulant* und verzichtet auf die Gebühr."
+							},
+							{
+								"de": "schroff",
+								"en": "curt, abrupt",
+								"eg": "Der Ton der Nachricht war ziemlich *schroff*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Rücksichtnahme",
+								"en": "consideration (for others)",
+								"eg": "Das Leben im Haus beruht auf gegenseitiger *Rücksichtnahme*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Hausordnung",
+								"en": "house rules",
+								"eg": "Die *Hausordnung* hängt im Flur neben den Briefkästen.",
+								"pl": "die Hausordnungen"
+							},
+							{
+								"de": "der Verteiler",
+								"en": "distribution list",
+								"eg": "Maya setzt alle Nachbarn auf den *Verteiler*.",
+								"pl": "die Verteiler"
+							},
+							{
+								"de": "die Lärmbelästigung",
+								"en": "noise nuisance",
+								"eg": "Wegen der *Lärmbelästigung* schreibt sie an die Verwaltung.",
+								"pl": "die Lärmbelästigungen"
+							},
+							{
+								"de": "der Aushang",
+								"en": "notice (posted)",
+								"eg": "Am Briefkasten hängt ein neuer *Aushang*.",
+								"pl": "die Aushänge"
+							},
+							{
+								"de": "die Ermahnung",
+								"en": "admonition, reprimand",
+								"eg": "Nach der *Ermahnung* war es zwei Wochen ruhig.",
+								"pl": "die Ermahnungen"
+							},
+							{
+								"de": "die Ruhezeit",
+								"en": "quiet hours",
+								"eg": "Während der *Ruhezeit* ist laute Musik verboten.",
+								"pl": "die Ruhezeiten"
+							},
+							{
+								"de": "der Tonfall",
+								"en": "tone (of voice, of writing)",
+								"eg": "Der *Tonfall* der E-Mail war überraschend freundlich.",
+								"pl": "die Tonfälle"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Rücksichtnahme · Ermahnung · Lärmbelästigung · nachdrücklich · unverbindlich · nachhaken.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Nach dem dritten Verstoß schickt der Vermieter eine",
+							"after": ".",
+							"answer": "Ermahnung"
+						},
+						{
+							"before": "Laute Musik um zwei Uhr nachts ist eine",
+							"after": ".",
+							"answer": "Lärmbelästigung"
+						},
+						{
+							"before": "Das Zusammenleben im Haus braucht gegenseitige",
+							"after": ".",
+							"answer": "Rücksichtnahme"
+						},
+						{
+							"before": "Er hat die Bitte mehrfach und sehr",
+							"after": "wiederholt.",
+							"answer": "nachdrücklich"
+						},
+						{
+							"before": "Das ist nur eine Idee, ohne Pflicht. Das Angebot ist",
+							"after": ".",
+							"answer": "unverbindlich"
+						},
+						{
+							"before": "Wenn niemand antwortet, werde ich bei der Verwaltung",
+							"after": ".",
+							"answer": "nachhaken"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 8 und aus dem C1.1-Buch (Kapitel 5 und 10), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Das Bild soll gestohlen worden",
+							"options": [
+								"sein",
+								"haben"
+							],
+							"after": ".",
+							"answer": "sein"
+						},
+						{
+							"before": "Es muss gestern geregnet",
+							"options": [
+								"haben",
+								"sein"
+							],
+							"after": ".",
+							"answer": "haben"
+						},
+						{
+							"before": "Die Nachbarn,",
+							"options": [
+								"deren",
+								"dessen"
+							],
+							"after": "Fahrräder im Flur stehen, sind verreist.",
+							"answer": "deren"
+						},
+						{
+							"before": "Der Tisch, an",
+							"options": [
+								"dem",
+								"den"
+							],
+							"after": "wir sitzen, ist viel zu klein.",
+							"answer": "dem"
+						},
+						{
+							"before": "Der Antrag ist in dreifacher Ausfertigung",
+							"options": [
+								"einzureichen",
+								"einreichen"
+							],
+							"after": ".",
+							"answer": "einzureichen"
+						},
+						{
+							"before": "Nach",
+							"options": [
+								"Prüfung",
+								"Prüfen"
+							],
+							"after": "des Antrags erhalten Sie Bescheid.",
+							"answer": "Prüfung"
+						},
+						{
+							"before": "Er hat weder Zeit",
+							"options": [
+								"noch",
+								"oder"
+							],
+							"after": "Lust.",
+							"answer": "noch"
+						},
+						{
+							"before": "Das Formular lässt sich online",
+							"options": [
+								"ausfüllen",
+								"ausgefüllt"
+							],
+							"after": ".",
+							"answer": "ausfüllen"
+						}
+					]
+				},
+				"write": {
+					"title": "Eine Beschwerde an die Verwaltung",
+					"intro": "Du schreibst förmlich an die Hausverwaltung. Lies zuerst Frau Hubers E-Mail, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Frau Huber schreibt an die Hausverwaltung",
+						"de": "Betreff: Lärmbelästigung in der Hofstraße 12. Sehr geehrte Damen und Herren, ich möchte mich ausdrücklich über die wiederholte Lärmbelästigung im zweiten Stock beschweren. Die Ruhezeiten, die in der Hausordnung stehen, werden fast täglich missachtet. Ich habe die Nachbarn bereits höflich angesprochen, doch es hat sich nichts geändert. Ich bitte Sie daher nachdrücklich, die Bewohner zur Rücksichtnahme anzuhalten. Wäre es Ihnen möglich, einen Aushang im Treppenhaus anzubringen? Vielen Dank im Voraus. Mit freundlichen Grüßen, E. Huber"
+					},
+					"task": {
+						"title": "Deine E-Mail",
+						"instruction": "Schreib vier Sätze an die Verwaltung: worüber du dich beschwerst, was du schon getan hast, worum du bittest und was du dir wünschst.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Ich möchte mich über den defekten Aufzug beschweren. Ich habe das Problem bereits zweimal telefonisch gemeldet. Ich bitte Sie, einen Techniker zu schicken. Wäre es Ihnen möglich, mir bis Freitag zu antworten?",
+						"items": [
+							{
+								"before": "Ich möchte mich über",
+								"after": ""
+							},
+							{
+								"before": "Ich habe",
+								"after": ""
+							},
+							{
+								"before": "Ich bitte Sie,",
+								"after": ""
+							},
+							{
+								"before": "Wäre es Ihnen möglich,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Eine förmliche Mail braucht *Betreff*, *Sehr geehrte Damen und Herren* und *Mit freundlichen Grüßen*; im Chat reicht *hey* und *vg*.",
+						"Höflich bitten mit Konjunktiv II oder *Ich möchte Sie bitten*: *Wäre es Ihnen möglich*, … · *Könnten Sie* …",
+						"Bleib sachlich und nenn Fakten: *Die Musik war bis zwei Uhr zu hören.* statt *Ihr Lärm ist eine Frechheit.*"
+					]
+				}
+			}
 		},
 		{
 			"id": "festrede",
@@ -10528,7 +13493,7 @@
 					{
 						"quiz": "quest_c1_2_hoeren_reportage",
 						"for": "Die siebte Rede",
-						"note": "Samstags im Nordviertel: eine Reportage. Hör zu und beantworte 8 Fragen."
+						"note": "Samstags im Nordviertel: eine Reportage. Hör zu und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -10549,7 +13514,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_kolumne",
 						"for": "Einfacher",
-						"note": "Die Kunst des Wartens: eine Kolumne. Lies und beantworte 8 Fragen."
+						"note": "Die Kunst des Wartens: eine Kolumne. Lies und beantworte die Fragen."
 					}
 				],
 				"uebungen-1": [
@@ -10570,6 +13535,18 @@
 						"for": "Übung 4 · Dein Standpunkt",
 						"note": "Nuancieren, laut, mit deinem eigenen KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_register_formell",
+						"for": "Weißt du noch? · Kapitel 9",
+						"note": "Die Regel aus Kapitel 9 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -10588,7 +13565,7 @@
 								"de": "die Bühne",
 								"pl": "-n",
 								"en": "stage",
-								"image": "leinwand"
+								"image": "bk_buehne"
 							},
 							{
 								"de": "das Mikrofon",
@@ -10598,7 +13575,7 @@
 							},
 							{
 								"de": "der Beamer",
-								"pl": "–",
+								"pl": "die Beamer",
 								"en": "projector",
 								"image": "beamer"
 							},
@@ -10627,7 +13604,7 @@
 							},
 							{
 								"de": "der Bürgermeister",
-								"pl": "–",
+								"pl": "die Bürgermeister",
 								"en": "mayor"
 							},
 							{
@@ -10737,6 +13714,40 @@
 							}
 						]
 					}
+				],
+				"verbs": [
+					{
+						"de": "Lassen Sie mich mit einem Beispiel beginnen.",
+						"en": "Let me begin with an example."
+					},
+					{
+						"de": "Wie die Grafik zeigt, ist die Zahl deutlich gestiegen.",
+						"en": "As the chart shows, the number has risen clearly."
+					},
+					{
+						"de": "Es fällt auf, dass die Kurve ab 2015 abflacht.",
+						"en": "It is striking that the curve flattens from 2015."
+					},
+					{
+						"de": "Dies dürfte darauf zurückzuführen sein, dass …",
+						"en": "This is probably due to the fact that …"
+					},
+					{
+						"de": "Ich vertrete die Ansicht, dass wir handeln müssen.",
+						"en": "I hold the view that we must act."
+					},
+					{
+						"de": "Im Vergleich zum Vorjahr hat sich kaum etwas geändert.",
+						"en": "Compared with last year, hardly anything has changed."
+					},
+					{
+						"de": "In diesem Zusammenhang möchte ich Folgendes erwähnen.",
+						"en": "In this context I would like to mention the following."
+					},
+					{
+						"de": "Abschließend lässt sich sagen, dass …",
+						"en": "In conclusion, it can be said that …"
+					}
 				]
 			},
 			"grammar": [
@@ -10836,7 +13847,7 @@
 								},
 								{
 									"de": "die Gemeinden",
-									"en": "small towns"
+									"en": "municipalities"
 								},
 								{
 									"de": "stimmt",
@@ -11141,7 +14152,7 @@
 						},
 						{
 							"before": "Zwar lässt sich einwenden, dass die Kosten hoch sind,",
-							"after": "langfristig wird gespart.",
+							"after": "langfristig wird gespart. (d…)",
 							"answer": "doch"
 						}
 					]
@@ -11193,7 +14204,8 @@
 							"answer": "stimmt"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_hoeren_interview_stimmt"
 				},
 				{
 					"title": "Finde den Fehler",
@@ -11218,7 +14230,7 @@
 				},
 				{
 					"title": "Dein Standpunkt",
-					"instruction": "Nimm Stellung zum Homeoffice. Ergänze die Sätze.",
+					"instruction": "Nimm Stellung zum Homeoffice. Ergänze den Satz.",
 					"kind": "gaps",
 					"items": [
 						{
@@ -11237,7 +14249,7 @@
 					"notGerman": true,
 					"items": [
 						{
-							"prompt": "I don’t know that.",
+							"prompt": "I’d have to look that up again.",
 							"answer": "Das müsste ich noch einmal nachschauen."
 						},
 						{
@@ -11277,14 +14289,14 @@
 						"de": "die Decke",
 						"pl": "-n",
 						"en": "ceiling",
-						"image": "decke",
+						"image": "bk_decke",
 						"x": 50,
 						"y": 10,
 						"side": "right"
 					},
 					{
 						"de": "der Kronleuchter",
-						"pl": "–",
+						"pl": "die Kronleuchter",
 						"en": "chandelier",
 						"image": "kronleuchter",
 						"x": 62,
@@ -11293,7 +14305,7 @@
 					},
 					{
 						"de": "das Gemälde",
-						"pl": "–",
+						"pl": "die Gemälde",
 						"en": "painting",
 						"image": "cpd_gemaelde",
 						"x": 30,
@@ -11322,7 +14334,7 @@
 						"de": "der Boden",
 						"pl": "die Böden",
 						"en": "floor",
-						"image": "boden",
+						"image": "bk_boden",
 						"x": 30,
 						"y": 90,
 						"side": "right"
@@ -11470,7 +14482,7 @@
 				"photo": "b2c12_festrede_doc",
 				"caption": "Eine Einladung, 1932",
 				"tall": true,
-				"intro": "Eine echte Einladung einer freiwilligen Feuerwehr in Österreich. Sie wurde sechzig, hatte ein neues Löschauto und lud einen Vizekanzler und einen Fürsten ein. Lies die lange Wortgruppe *zu der am Samstag … stattfindenden Feier* und schau dir das Wort *Autospritze* an.",
+				"intro": "Eine echte Einladung einer freiwilligen Feuerwehr in Österreich. Sie wurde sechzig, hatte ein neues Löschauto und lud einen Vizekanzler und einen Fürsten ein (Anrede für einen Fürsten: *Durchlaucht*). Lies die lange Wortgruppe *zu der am Samstag … stattfindenden Feier* und schau dir das Wort *Autospritze* an.",
 				"fact": "Freiwillige Feuerwehren sind in vielen Kleinstädten Österreichs und Deutschlands noch immer das Herz: mit eigenem Haus, Festen und Reden. Ein neues Auto wird weiterhin geweiht und ist ein Grund, alle einzuladen, die einem einfallen.",
 				"tasks": [
 					{
@@ -11528,7 +14540,7 @@
 					},
 					{
 						"title": "Einfacher",
-						"instruction": "Sag jede Wortgruppe mit einem Verb.",
+						"instruction": "Sag jede Wortgruppe mit einem Verb (Relativsatz oder ganzer Satz).",
 						"kind": "write",
 						"cols": 1,
 						"items": [
@@ -11548,7 +14560,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben für Vortrag und Grafik",
+						"items": [
+							{
+								"de": "veranschaulichen",
+								"en": "to illustrate",
+								"eg": "Dr. Blum *veranschaulicht* die Zahlen mit einem Balkendiagramm."
+							},
+							{
+								"de": "zurückführen auf + Akk.",
+								"en": "to trace back to",
+								"eg": "Er *führt* den Anstieg auf die neue Buslinie *zurück*."
+							},
+							{
+								"de": "hochrechnen",
+								"en": "to extrapolate, to project",
+								"eg": "Die Forscherin *rechnet* die Zahlen auf das ganze Jahr *hoch*."
+							},
+							{
+								"de": "bilanzieren",
+								"en": "to sum up, to take stock",
+								"eg": "Zum Schluss *bilanziert* der Bürgermeister das vergangene Jahr."
+							},
+							{
+								"de": "aufgliedern",
+								"en": "to break down, to itemise",
+								"eg": "Die Kosten lassen sich in drei Posten *aufgliedern*."
+							},
+							{
+								"de": "überleiten zu",
+								"en": "to lead over to",
+								"eg": "Mit einem Scherz *leitet* der Bürgermeister zum Buffet *über*."
+							},
+							{
+								"de": "skizzieren",
+								"en": "to outline",
+								"eg": "Zu Beginn *skizziert* sie kurz den Plan für das Stadtfest."
+							}
+						]
+					},
+					{
+						"title": "Wie ist die Rede, wie ist die Zahl?",
+						"items": [
+							{
+								"de": "sprunghaft",
+								"en": "erratic, by leaps",
+								"eg": "Die Entwicklung der Preise verläuft *sprunghaft*."
+							},
+							{
+								"de": "prägnant",
+								"en": "concise, pithy",
+								"eg": "Seine *prägnante* Rede dauert nur vier Minuten."
+							},
+							{
+								"de": "gleichbleibend",
+								"en": "constant, steady",
+								"eg": "Die Qualität der Redner ist seit Jahren *gleichbleibend*."
+							},
+							{
+								"de": "einleuchtend",
+								"en": "plausible, evident",
+								"eg": "Der Gedankengang der Rednerin ist *einleuchtend*."
+							},
+							{
+								"de": "belastbar",
+								"en": "reliable, robust",
+								"eg": "Frau Huber findet die Zahlen nicht *belastbar*."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Kernaussage",
+								"en": "core message",
+								"eg": "Die *Kernaussage* der Rede passt auf einen Zettel.",
+								"pl": "die Kernaussagen"
+							},
+							{
+								"de": "die Tendenz",
+								"en": "trend, tendency",
+								"eg": "Die *Tendenz* ist seit zehn Jahren dieselbe.",
+								"pl": "die Tendenzen"
+							},
+							{
+								"de": "der Höchststand",
+								"en": "peak, record level",
+								"eg": "Im August erreicht die Zahl der Gäste ihren *Höchststand*.",
+								"pl": "die Höchststände"
+							},
+							{
+								"de": "der Vorredner",
+								"en": "previous speaker",
+								"eg": "Der *Vorredner* hat die Zeit um zehn Minuten überzogen.",
+								"pl": "die Vorredner"
+							},
+							{
+								"de": "der Ausblick",
+								"en": "outlook, view ahead",
+								"eg": "Zum Schluss gibt er einen kurzen *Ausblick* auf das nächste Jahr.",
+								"pl": "die Ausblicke"
+							},
+							{
+								"de": "der Tiefpunkt",
+								"en": "low point",
+								"eg": "Im Februar liegt der *Tiefpunkt* der Kurve.",
+								"pl": "die Tiefpunkte"
+							},
+							{
+								"de": "die Zunahme",
+								"en": "increase",
+								"eg": "Die *Zunahme* an Mitgliedern war im Frühjahr am größten.",
+								"pl": "die Zunahmen"
+							},
+							{
+								"de": "der Überblick",
+								"en": "overview",
+								"eg": "Der Redner gibt zuerst einen *Überblick* über das Programm.",
+								"pl": "die Überblicke"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Tendenz · Höchststand · Ausblick · einleuchtend · sprunghaft · veranschaulicht.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Die Zahlen steigen seit Jahren. Die",
+							"after": "ist eindeutig.",
+							"answer": "Tendenz"
+						},
+						{
+							"before": "Im Sommer erreichte die Zahl der Besucher ihren",
+							"after": ".",
+							"answer": "Höchststand"
+						},
+						{
+							"before": "Die Chefin gibt in der Sitzung einen",
+							"after": "auf die kommenden Monate.",
+							"answer": "Ausblick"
+						},
+						{
+							"before": "Die Kurve geht mal hoch, mal runter. Die Entwicklung ist",
+							"after": ".",
+							"answer": "sprunghaft"
+						},
+						{
+							"before": "Die Erklärung ist logisch aufgebaut und",
+							"after": ".",
+							"answer": "einleuchtend"
+						},
+						{
+							"before": "Eine Grafik",
+							"after": "die Zahlen besser als eine Liste.",
+							"answer": "veranschaulicht"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 9 und aus dem C1.1-Buch (Kapitel 4 und 11), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Wie die Grafik",
+							"options": [
+								"zeigt",
+								"zeigen"
+							],
+							"after": ", ist die Zahl gestiegen.",
+							"answer": "zeigt"
+						},
+						{
+							"before": "Hiermit möchte ich mich über den Lärm",
+							"options": [
+								"beschweren",
+								"beschwere"
+							],
+							"after": ".",
+							"answer": "beschweren"
+						},
+						{
+							"before": "Ich möchte Sie",
+							"options": [
+								"bitten",
+								"bitte"
+							],
+							"after": ", leiser zu sein.",
+							"answer": "bitten"
+						},
+						{
+							"before": "Vielen Dank",
+							"options": [
+								"im",
+								"in"
+							],
+							"after": "Voraus.",
+							"answer": "im"
+						},
+						{
+							"before": "Der Widerspruch ist schriftlich zu",
+							"options": [
+								"begründen",
+								"begründet"
+							],
+							"after": ".",
+							"answer": "begründen"
+						},
+						{
+							"before": "Der Wirt,",
+							"options": [
+								"dessen",
+								"deren"
+							],
+							"after": "Haus seit 1961 steht, will umbauen.",
+							"answer": "dessen"
+						},
+						{
+							"before": "Das hätte nicht passieren",
+							"options": [
+								"dürfen",
+								"gedurft"
+							],
+							"after": ".",
+							"answer": "dürfen"
+						},
+						{
+							"before": "Sie will das Auto nicht gesehen",
+							"options": [
+								"haben",
+								"sein"
+							],
+							"after": ".",
+							"answer": "haben"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein kurzer Vortrag zu einer Grafik",
+					"intro": "Du hältst eine kurze Rede und beschreibst eine Grafik. Lies zuerst Dr. Blums Rede, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Dr. Blum spricht beim Festakt",
+						"de": "Sehr geehrte Damen und Herren, lassen Sie mich mit einem Überblick beginnen. Wie die Grafik zeigt, ist die Zahl der Besucher im Stadtmuseum von Lindenau seit 2015 um etwa ein Drittel gestiegen. Es fällt auf, dass die Zunahme im Sommer am größten ist. Dies dürfte darauf zurückzuführen sein, dass mehr Touristen in unsere Stadt kommen. Ich vertrete die Ansicht, dass wir diese Tendenz nutzen sollten. In diesem Zusammenhang möchte ich zwei Vorschläge machen. Abschließend lässt sich sagen: Das Museum hat Zukunft. Ich danke Ihnen für Ihre Aufmerksamkeit."
+					},
+					"task": {
+						"title": "Deine Rede",
+						"instruction": "Schreib vier Sätze zu einer Grafik: was sie zeigt, was auffällt, woran es liegen dürfte und was du meinst.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Wie die Grafik zeigt, nutzen immer mehr Menschen das Rad. Es fällt auf, dass die Zahl im Winter sinkt. Dies dürfte darauf zurückzuführen sein, dass die Radwege nicht geräumt werden. Ich vertrete die Ansicht, dass die Stadt hier handeln muss.",
+						"items": [
+							{
+								"before": "Wie die Grafik zeigt,",
+								"after": ""
+							},
+							{
+								"before": "Es fällt auf, dass",
+								"after": ""
+							},
+							{
+								"before": "Dies dürfte darauf zurückzuführen sein, dass",
+								"after": ""
+							},
+							{
+								"before": "Ich vertrete die Ansicht, dass",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Gliedere die Rede mit festen Wendungen: *Lassen Sie mich … beginnen* · *In diesem Zusammenhang* · *Abschließend*.",
+						"Beschreibe die Grafik zuerst, bevor du sie deutest: *Wie die Grafik zeigt, …* · *Es fällt auf, dass …*",
+						"Vermute vorsichtig mit *dürfte* und sag deine Meinung klar: *Dies dürfte darauf zurückzuführen sein, dass …* · *Ich vertrete die Ansicht, dass …*"
+					]
+				}
+			}
 		},
 		{
 			"id": "literatur",
@@ -11571,7 +14865,7 @@
 					{
 						"quiz": "quest_c1_2_lesen_literatur",
 						"for": "Der Brief",
-						"note": "Ein literarischer Text: Der Brief. Lies und beantworte 8 Fragen."
+						"note": "Ein literarischer Text: Der Brief. Lies und beantworte die Fragen."
 					}
 				],
 				"grammatik-1": [
@@ -11599,7 +14893,7 @@
 					{
 						"quiz": "quest_c1_2_hoeren_hoerspiel",
 						"for": "Übung 2 · Es klopft um Mitternacht",
-						"note": "Der späte Gast: ein Hörspiel. Hör zu und beantworte 8 Fragen."
+						"note": "Der späte Gast: ein Hörspiel. Hör zu und beantworte die Fragen."
 					}
 				],
 				"uebungen-2": [
@@ -11607,6 +14901,18 @@
 						"quiz": "quest_c1_2_redewendungen",
 						"for": "Übung 5 · Was bedeutet das?",
 						"note": "Redewendungen und ihre Bedeutung."
+					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_redemittel_vortrag",
+						"for": "Weißt du noch? · Kapitel 10",
+						"note": "Die Regel aus Kapitel 10 noch einmal, eine Woche später."
 					}
 				]
 			},
@@ -11631,7 +14937,7 @@
 							},
 							{
 								"de": "der Bücherstapel",
-								"pl": "–",
+								"pl": "die Bücherstapel",
 								"en": "pile of books",
 								"image": "buecherstapel"
 							},
@@ -11649,7 +14955,7 @@
 							},
 							{
 								"de": "der Sessel",
-								"pl": "–",
+								"pl": "die Sessel",
 								"en": "armchair",
 								"image": "sessel"
 							},
@@ -11685,9 +14991,9 @@
 							},
 							{
 								"de": "der Spiegel",
-								"pl": "–",
+								"pl": "die Spiegel",
 								"en": "mirror",
-								"image": "spiegel"
+								"image": "bk_spiegel"
 							},
 							{
 								"de": "die Tür",
@@ -11779,6 +15085,40 @@
 								"en": "he shivers"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Die Autorin spielt auf ein altes Märchen an.",
+						"en": "The author alludes to an old fairy tale."
+					},
+					{
+						"de": "Zwischen den Zeilen steht mehr, als gesagt wird.",
+						"en": "Between the lines there is more than is said."
+					},
+					{
+						"de": "Die Figur hält den Atem an.",
+						"en": "The character holds her breath."
+					},
+					{
+						"de": "Er runzelte die Stirn und schwieg.",
+						"en": "He frowned and said nothing."
+					},
+					{
+						"de": "Sie zuckte mit den Achseln.",
+						"en": "She shrugged her shoulders."
+					},
+					{
+						"de": "Die Handlung nimmt eine überraschende Wendung.",
+						"en": "The plot takes a surprising turn."
+					},
+					{
+						"de": "Es überlief ihn kalt.",
+						"en": "A chill ran down his spine."
+					},
+					{
+						"de": "Mir hat die Erzählperspektive besonders gut gefallen.",
+						"en": "I particularly liked the narrative perspective."
 					}
 				]
 			},
@@ -12079,7 +15419,7 @@
 									"Sie schwieg."
 								],
 								[
-									"Er ging langsam.",
+									"Er ging gemessen und würdevoll.",
 									"Er schritt."
 								],
 								[
@@ -12266,7 +15606,8 @@
 							"answer": "Lehrer"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_c1_2_hoeren_hoerspiel"
 				},
 				{
 					"title": "Sag es mit Partizip",
@@ -12299,7 +15640,7 @@
 							"answer": "Den Umschlag in der Hand haltend, trat sie ans Fenster."
 						},
 						{
-							"prompt": "Lächelnd, öffnete der Fremde die Tür.",
+							"prompt": "Lächelt öffnete der Fremde die Tür.",
 							"answer": "Lächelnd öffnete der Fremde die Tür."
 						},
 						{
@@ -12325,7 +15666,7 @@
 						"Er wusste es nicht.",
 						"Sie sagte nichts.",
 						"Sie war nicht einverstanden.",
-						"Es wurde dunkel.",
+						"Es wurde Abend.",
 						"Er hatte Angst und wartete."
 					],
 					"answers": [
@@ -12380,36 +15721,47 @@
 				],
 				"labels": [
 					{
-						"de": "die Tapete",
-						"pl": "-n",
-						"en": "wallpaper",
-						"x": 15,
-						"y": 8,
+						"de": "der Baum",
+						"pl": "die Bäume",
+						"en": "tree",
+						"x": 6,
+						"y": 30,
 						"side": "right"
 					},
 					{
-						"de": "die Tür",
-						"pl": "-en",
-						"en": "door",
-						"image": "tuer",
-						"x": 60,
-						"y": 30,
+						"de": "die Mauer",
+						"pl": "die Mauern",
+						"en": "wall",
+						"image": "bk_mauer",
+						"x": 80,
+						"y": 26,
 						"side": "left"
 					},
 					{
-						"de": "die Autorin",
-						"pl": "-nen",
-						"en": "author",
-						"x": 8,
-						"y": 38,
+						"de": "das Fenster",
+						"pl": "die Fenster",
+						"en": "window",
+						"image": "fenster",
+						"x": 33,
+						"y": 40,
 						"side": "right"
 					},
 					{
-						"de": "das Papier",
-						"pl": "-e",
-						"en": "paper",
-						"x": 8,
-						"y": 54,
+						"de": "der Sonnenschirm",
+						"pl": "die Sonnenschirme",
+						"en": "parasol",
+						"image": "bk_sonnenschirm",
+						"x": 28,
+						"y": 70,
+						"side": "right"
+					},
+					{
+						"de": "die Hecke",
+						"pl": "die Hecken",
+						"en": "hedge",
+						"image": "hecke",
+						"x": 60,
+						"y": 80,
 						"side": "right"
 					},
 					{
@@ -12417,18 +15769,9 @@
 						"pl": "die Stühle",
 						"en": "chair",
 						"image": "stuhl",
-						"x": 38,
-						"y": 66,
+						"x": 16,
+						"y": 91,
 						"side": "right"
-					},
-					{
-						"de": "der Boden",
-						"pl": "die Böden",
-						"en": "floor",
-						"image": "boden",
-						"x": 62,
-						"y": 88,
-						"side": "left"
 					}
 				]
 			},
@@ -12627,7 +15970,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben der Erzählung",
+						"items": [
+							{
+								"de": "innehalten",
+								"en": "to pause, to stop short",
+								"eg": "Maya *hält* beim Lesen kurz *inne* und sieht ins Publikum."
+							},
+							{
+								"de": "erahnen",
+								"en": "to sense, to guess at",
+								"eg": "Man *erahnt* früh, dass der Brief schlechte Nachrichten bringt."
+							},
+							{
+								"de": "verharren",
+								"en": "to remain motionless, to linger",
+								"eg": "Die alte Frau *verharrt* lange am Fenster."
+							},
+							{
+								"de": "erschaudern",
+								"en": "to shudder",
+								"eg": "Das Publikum *erschaudert* bei der Stelle im Keller."
+							},
+							{
+								"de": "durchzucken",
+								"en": "to flash through",
+								"eg": "Ein Gedanke *durchzuckt* die Figur wie ein Blitz."
+							},
+							{
+								"de": "sich entziehen + Dat.",
+								"en": "to elude, to escape",
+								"eg": "Die Bedeutung des Titels *entzieht* sich zunächst jeder Erklärung."
+							},
+							{
+								"de": "anklingen",
+								"en": "to be hinted at, to resonate",
+								"eg": "Im ersten Kapitel *klingt* der Abschied schon *an*."
+							}
+						]
+					},
+					{
+						"title": "Wie wirkt der Text?",
+						"items": [
+							{
+								"de": "wortkarg",
+								"en": "taciturn, laconic",
+								"eg": "Die Hauptfigur ist ein *wortkarger* Mann vom Land."
+							},
+							{
+								"de": "bedrückend",
+								"en": "oppressive, depressing",
+								"eg": "Die Szene im Treppenhaus wirkt *bedrückend*."
+							},
+							{
+								"de": "verhalten",
+								"en": "restrained, subdued",
+								"eg": "Der Applaus nach der Lesung blieb *verhalten*."
+							},
+							{
+								"de": "beiläufig",
+								"en": "casual, in passing",
+								"eg": "Die Autorin erwähnt den Tod nur ganz *beiläufig*."
+							},
+							{
+								"de": "eindringlich",
+								"en": "vivid, urgent",
+								"eg": "Maya liest die letzten Sätze *eindringlich* vor."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Wehmut",
+								"en": "wistfulness, melancholy",
+								"eg": "Eine leise *Wehmut* liegt über dem ganzen Buch.",
+								"pl": "–"
+							},
+							{
+								"de": "der Erzählstrang",
+								"en": "narrative strand",
+								"eg": "Der zweite *Erzählstrang* spielt in den Fünfzigerjahren.",
+								"pl": "die Erzählstränge"
+							},
+							{
+								"de": "die Wendung",
+								"en": "turn (of events); phrase",
+								"eg": "Nach hundert Seiten nimmt die Geschichte eine neue *Wendung*.",
+								"pl": "die Wendungen"
+							},
+							{
+								"de": "die Vorahnung",
+								"en": "premonition",
+								"eg": "Schon auf der ersten Seite weckt sie eine *Vorahnung*.",
+								"pl": "die Vorahnungen"
+							},
+							{
+								"de": "die Metapher",
+								"en": "metaphor",
+								"eg": "Der Winter ist hier eine *Metapher* für das Alter.",
+								"pl": "die Metaphern"
+							},
+							{
+								"de": "die Erzählperspektive",
+								"en": "narrative perspective",
+								"eg": "Die *Erzählperspektive* bleibt ganz bei der alten Frau.",
+								"pl": "die Erzählperspektiven"
+							},
+							{
+								"de": "die Kulisse",
+								"en": "backdrop, scenery",
+								"eg": "Die Stadt Leipzig ist nur die *Kulisse* der Handlung.",
+								"pl": "die Kulissen"
+							},
+							{
+								"de": "die Sprachlosigkeit",
+								"en": "speechlessness",
+								"eg": "Die *Sprachlosigkeit* zwischen Mutter und Tochter bestimmt das Buch.",
+								"pl": "–"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Wehmut · Wendung · Metapher · wortkarg · bedrückend · verharrt.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Beim Anblick des alten Fotos spürt sie leise",
+							"after": ".",
+							"answer": "Wehmut"
+						},
+						{
+							"before": "Im letzten Kapitel nimmt die Geschichte eine überraschende",
+							"after": ".",
+							"answer": "Wendung"
+						},
+						{
+							"before": "Das Herz aus Stein ist eine",
+							"after": "für Kälte.",
+							"answer": "Metapher"
+						},
+						{
+							"before": "Er antwortet nur mit einem Wort. Er ist sehr",
+							"after": ".",
+							"answer": "wortkarg"
+						},
+						{
+							"before": "Die Stille im Raum war fast",
+							"after": ".",
+							"answer": "bedrückend"
+						},
+						{
+							"before": "Der Hund",
+							"after": "regungslos vor der Tür und wartet.",
+							"answer": "verharrt"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 10 und aus dem C1.1-Buch (Kapitel 6 und 7), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Mit Dr. Weber,",
+							"options": [
+								"der",
+								"die"
+							],
+							"after": "Leiterin des Instituts, sprach ich lange.",
+							"answer": "der"
+						},
+						{
+							"before": "Es fällt",
+							"options": [
+								"auf",
+								"an"
+							],
+							"after": ", dass die Kurve abflacht.",
+							"answer": "auf"
+						},
+						{
+							"before": "Ich vertrete die Ansicht,",
+							"options": [
+								"dass",
+								"ob"
+							],
+							"after": "wir handeln müssen.",
+							"answer": "dass"
+						},
+						{
+							"before": "Wäre es Ihnen möglich, den Termin",
+							"options": [
+								"zu",
+								"um"
+							],
+							"after": "verschieben?",
+							"answer": "zu"
+						},
+						{
+							"before": "Ich erwarte eine Antwort",
+							"options": [
+								"bis",
+								"ab"
+							],
+							"after": "Freitag.",
+							"answer": "bis"
+						},
+						{
+							"before": "Im",
+							"options": [
+								"Übrigen",
+								"Übrige"
+							],
+							"after": "sehe ich das anders.",
+							"answer": "Übrigen"
+						},
+						{
+							"before": "Sie hätte ihn fragen",
+							"options": [
+								"müssen",
+								"gemusst"
+							],
+							"after": ".",
+							"answer": "müssen"
+						},
+						{
+							"before": "Das lässt sich nicht mehr",
+							"options": [
+								"ändern",
+								"geändert"
+							],
+							"after": ".",
+							"answer": "ändern"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Romananfang mit Bildern",
+					"intro": "Du schreibst die ersten Sätze einer Erzählung. Lies zuerst Mayas Anfang, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Maya liest aus ihrem Roman",
+						"de": "Den Umschlag noch in der Hand haltend, trat sie ans Fenster. Der Hof lag still, und im Treppenhaus verharrte jemand regungslos. Zögernd öffnete sie den Brief, den ihr niemand hatte erklären wollen. Schon an den ersten Zeilen erahnte sie, was darin stand. Sie hielt den Atem an und runzelte die Stirn. Es überlief sie kalt, als sie den Namen las, den sie vierzig Jahre lang nicht gehört hatte. Wehmut stieg in ihr auf, leise und bedrückend zugleich. Schweigend faltete sie das Papier wieder zusammen und blickte hinaus in den Regen."
+					},
+					"task": {
+						"title": "Dein Romananfang",
+						"instruction": "Schreib vier Sätze für den Anfang einer Geschichte: einen Satz mit Partizip, eine Geste oder ein Zögern, ein Gefühl als Bild und einen Hinweis zwischen den Zeilen.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Den Hörer noch in der Hand haltend, starrte er aus dem Fenster. Zögernd nahm er den Zettel vom Tisch. Es überlief ihn kalt, als er den Namen las. Zwischen den Zeilen stand, dass sie nie zurückkommen würde.",
+						"items": [
+							{
+								"before": "Den Hörer noch in der Hand haltend,",
+								"after": ""
+							},
+							{
+								"before": "Zögernd",
+								"after": ""
+							},
+							{
+								"before": "Es überlief ihn kalt, als",
+								"after": ""
+							},
+							{
+								"before": "Zwischen den Zeilen",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Ein Partizip eröffnet den Satz, und wer es tut, ist auch das Subjekt des Hauptsatzes: *Den Brief in der Hand haltend, trat sie ans Fenster.*",
+						"Ein Bild sagt, was kein Satz sagt: *Es überlief ihn kalt* statt *Er hatte Angst*.",
+						"Zeig Gefühle durch Gesten, nicht durch Namen: *die Stirn runzeln*, *mit den Achseln zucken*, *den Atem anhalten*."
+					]
+				}
+			}
 		},
 		{
 			"id": "trauer",
@@ -12687,6 +16312,18 @@
 						"for": "Übung 4 · Das ganze Buch",
 						"note": "Ein kurzer Sprech-Check mit deinem KI-Assistenten."
 					}
+				],
+				"mehr": [
+					{
+						"quiz": "quest_c1_2_wortschatz",
+						"for": "Wörter in Aktion",
+						"note": "Der Wortstapel von C1.2: Jede Karte ist ein Wort aus diesem Buch. Dreh sie um, bis du sie kannst."
+					},
+					{
+						"quiz": "quest_c1_2_lesen_literatur",
+						"for": "Weißt du noch? · Kapitel 11",
+						"note": "Die Regel aus Kapitel 11 noch einmal, eine Woche später."
+					}
 				]
 			},
 			"words": {
@@ -12740,7 +16377,7 @@
 							},
 							{
 								"de": "der Kuchen",
-								"pl": "–",
+								"pl": "die Kuchen",
 								"en": "cake",
 								"image": "kuchen"
 							},
@@ -12853,9 +16490,43 @@
 							{
 								"de": "Glück auf",
 								"pl": "",
-								"en": "miners’ farewell"
+								"en": "miners’ greeting, also a farewell"
 							}
 						]
+					}
+				],
+				"verbs": [
+					{
+						"de": "Mein herzliches Beileid.",
+						"en": "My heartfelt condolences."
+					},
+					{
+						"de": "Es tut mir so leid.",
+						"en": "I am so sorry."
+					},
+					{
+						"de": "Mir fehlen die Worte.",
+						"en": "I am lost for words."
+					},
+					{
+						"de": "Wir werden ihn sehr vermissen.",
+						"en": "We will miss him very much."
+					},
+					{
+						"de": "Ich bin in Gedanken bei Ihnen.",
+						"en": "I am thinking of you."
+					},
+					{
+						"de": "Er ist im Kreise der Familie friedlich entschlafen.",
+						"en": "He passed away peacefully in the circle of his family."
+					},
+					{
+						"de": "Wenn du etwas brauchst, melde dich bitte.",
+						"en": "If you need anything, please get in touch."
+					},
+					{
+						"de": "In stiller Trauer gedenken wir seiner.",
+						"en": "In quiet grief we remember him."
 					}
 				]
 			},
@@ -13012,7 +16683,7 @@
 					"blocks": [
 						{
 							"kind": "table",
-							"title": "Aus diesem Buch",
+							"title": "Aus diesem Buch (Auswahl)",
 							"head": [
 								{
 									"text": "Kapitel",
@@ -13174,7 +16845,7 @@
 				},
 				{
 					"title": "Wie sicher?",
-					"instruction": "Sag es mit dem richtigen Wort.",
+					"instruction": "Sag es mit einem Modalverb: könnte, soll oder will (will = er behauptet es).",
 					"kind": "write",
 					"cols": 1,
 					"notGerman": true,
@@ -13205,7 +16876,7 @@
 						},
 						{
 							"before": "es tut mir so",
-							"after": ".",
+							"after": ". (l…)",
 							"answer": "leid"
 						},
 						{
@@ -13468,13 +17139,13 @@
 							"zur Familie, an der Tür",
 							"zu einem Freund, der jemanden verloren hat",
 							"wenn dir nichts einfällt",
-							"auf einer Karte",
+							"als Schlusszeile auf einer Karte",
 							"über die Person, danach"
 						],
 						"right": [
 							"Mir fehlen die Worte.",
 							"Mein herzliches Beileid.",
-							"In stiller Anteilnahme",
+							"In stiller Trauer",
 							"Es tut mir so leid.",
 							"Wir werden ihn sehr vermissen."
 						],
@@ -13493,7 +17164,7 @@
 				"caption": "Eine Friedhofsordnung",
 				"tall": true,
 				"intro": "Eine echte Ordnung von einem Soldatenfriedhof, mit dem sorgfältigsten Deutsch, das du lesen wirst: *Es wird gebeten*, *abzusehen*, *zu achten*. Niemand wird gerügt, nichts bleibt ungesagt. Lies zuerst Regel 2.",
-				"fact": "Der Volksbund, dessen Name auf dieser Tafel steht, ist ein Verein, der die Gräber deutscher Kriegstoter in vielen Ländern pflegt. Er lebt großteils von Spenden. Noch immer helfen Schulgruppen bei der Grabpflege, manchmal mit Jugendlichen von der anderen Seite.",
+				"fact": "Der Volksbund, dessen Name auf dieser Tafel steht, ist ein Verein, der die Gräber deutscher Kriegstoter in vielen Ländern pflegt. Er lebt großteils von Spenden. Noch immer helfen Schulgruppen bei der Grabpflege, manchmal mit Jugendlichen aus Frankreich oder Polen.",
 				"tasks": [
 					{
 						"title": "Lies die Tafel",
@@ -13570,7 +17241,289 @@
 					}
 				]
 			},
-			"german": true
+			"german": true,
+			"more": {
+				"words": [
+					{
+						"title": "Verben rund um Abschied und Trauer",
+						"items": [
+							{
+								"de": "kondolieren",
+								"en": "to offer condolences",
+								"eg": "Max *kondoliert* der Familie am Eingang der Kapelle."
+							},
+							{
+								"de": "bestatten",
+								"en": "to bury, to lay to rest",
+								"eg": "Man *bestattet* ihn im engsten Familienkreis."
+							},
+							{
+								"de": "trauern um",
+								"en": "to mourn",
+								"eg": "Der ganze Stammtisch *trauert* um seinen ältesten Gast."
+							},
+							{
+								"de": "beisetzen",
+								"en": "to bury, to inter",
+								"eg": "Man *setzt* ihn auf dem Friedhof in Essen *bei*."
+							},
+							{
+								"de": "beistehen + Dat.",
+								"en": "to stand by, to support",
+								"eg": "Die Nachbarn *stehen* der Familie in diesen Tagen *bei*."
+							},
+							{
+								"de": "bekunden",
+								"en": "to express, to declare",
+								"eg": "Viele Gäste *bekunden* ihre Anteilnahme mit einer Karte."
+							},
+							{
+								"de": "mittragen",
+								"en": "to share (a burden), to bear together",
+								"eg": "Die ganze Familie *trägt* die Entscheidung *mit*."
+							}
+						]
+					},
+					{
+						"title": "Wie sind Worte und Menschen?",
+						"items": [
+							{
+								"de": "tröstlich",
+								"en": "comforting",
+								"eg": "Es ist ein *tröstlicher* Gedanke, dass er nicht allein war."
+							},
+							{
+								"de": "pietätvoll",
+								"en": "respectful, reverent",
+								"eg": "Die Gäste verhalten sich *pietätvoll* und leise."
+							},
+							{
+								"de": "unersetzlich",
+								"en": "irreplaceable",
+								"eg": "Für die Familie ist er *unersetzlich*."
+							},
+							{
+								"de": "schmerzlich",
+								"en": "painful",
+								"eg": "Der Abschied von Heinz ist ein *schmerzlicher* Moment für alle."
+							},
+							{
+								"de": "bleibend",
+								"en": "lasting",
+								"eg": "Er hinterlässt einen *bleibenden* Eindruck."
+							}
+						]
+					},
+					{
+						"title": "Kurz und wichtig",
+						"items": [
+							{
+								"de": "die Beisetzung",
+								"en": "burial, funeral service",
+								"eg": "Die *Beisetzung* findet am Freitag um elf Uhr statt.",
+								"pl": "die Beisetzungen"
+							},
+							{
+								"de": "der Nachruf",
+								"en": "obituary",
+								"eg": "Die Zeitung druckt einen *Nachruf* auf den langjährigen Wirt.",
+								"pl": "die Nachrufe"
+							},
+							{
+								"de": "das Mitgefühl",
+								"en": "compassion, sympathy",
+								"eg": "Wir danken allen für ihr herzliches *Mitgefühl*.",
+								"pl": "–"
+							},
+							{
+								"de": "die Trauerrede",
+								"en": "funeral address",
+								"eg": "Max hält bei der Beisetzung die *Trauerrede*.",
+								"pl": "die Trauerreden"
+							},
+							{
+								"de": "die Trauergemeinde",
+								"en": "those gathered in mourning",
+								"eg": "Die *Trauergemeinde* versammelt sich vor der Kapelle.",
+								"pl": "die Trauergemeinden"
+							},
+							{
+								"de": "der Weggefährte",
+								"en": "companion (over many years)",
+								"eg": "Dr. Brummer war ein *Weggefährte* von Opa Heinz.",
+								"pl": "die Weggefährten"
+							},
+							{
+								"de": "das Vermächtnis",
+								"en": "legacy, bequest",
+								"eg": "Sein *Vermächtnis* ist der Stammtisch, den er gründete.",
+								"pl": "die Vermächtnisse"
+							},
+							{
+								"de": "das Lebenswerk",
+								"en": "life’s work",
+								"eg": "Das Café war das *Lebenswerk* seiner Frau.",
+								"pl": "die Lebenswerke"
+							}
+						]
+					}
+				],
+				"use": {
+					"title": "Wörter in Aktion",
+					"instruction": "Schreib das fehlende Wort: Beisetzung · Nachruf · Mitgefühl · Trauerrede · tröstlicher · kondolieren.",
+					"kind": "gaps",
+					"items": [
+						{
+							"before": "Die",
+							"after": "des Wirts ist für Samstag angesetzt.",
+							"answer": "Beisetzung"
+						},
+						{
+							"before": "Am Wochenende erschien in der Zeitung ein",
+							"after": "auf den Dichter.",
+							"answer": "Nachruf"
+						},
+						{
+							"before": "Viele Nachbarn zeigen großes",
+							"after": "und schicken Blumen.",
+							"answer": "Mitgefühl"
+						},
+						{
+							"before": "Am Grab hält der Bruder eine bewegende",
+							"after": ".",
+							"answer": "Trauerrede"
+						},
+						{
+							"before": "Dass sie in Ruhe einschlafen konnte, ist ein",
+							"after": "Gedanke.",
+							"answer": "tröstlicher"
+						},
+						{
+							"before": "Ich möchte der Familie persönlich",
+							"after": ".",
+							"answer": "kondolieren"
+						}
+					]
+				},
+				"recall": {
+					"title": "Weißt du noch?",
+					"instruction": "Aus Kapitel 1 bis 11 und aus dem C1.1-Buch (Kapitel 9 und 12), ohne nachzusehen: Kreise das richtige Wort ein.",
+					"kind": "circle",
+					"cols": 2,
+					"items": [
+						{
+							"before": "Den Umschlag noch in der Hand",
+							"options": [
+								"haltend",
+								"gehalten"
+							],
+							"after": ", trat sie ans Fenster.",
+							"answer": "haltend"
+						},
+						{
+							"before": "Sie zuckte mit den",
+							"options": [
+								"Achseln",
+								"Achsel"
+							],
+							"after": ".",
+							"answer": "Achseln"
+						},
+						{
+							"before": "Dies dürfte darauf zurückzuführen sein,",
+							"options": [
+								"dass",
+								"ob"
+							],
+							"after": "die Zahl gestiegen ist.",
+							"answer": "dass"
+						},
+						{
+							"before": "Mit freundlichen",
+							"options": [
+								"Grüßen",
+								"Gruß"
+							],
+							"after": ", Ihre Anna Weigel",
+							"answer": "Grüßen"
+						},
+						{
+							"before": "Die Gebühr ist bis Freitag zu",
+							"options": [
+								"zahlen",
+								"gezahlt"
+							],
+							"after": ".",
+							"answer": "zahlen"
+						},
+						{
+							"before": "Das Schild, auf",
+							"options": [
+								"dem",
+								"das"
+							],
+							"after": "unsere Namen stehen, hängt dort seit 1961.",
+							"answer": "dem"
+						},
+						{
+							"before": "Der Täter dürfte schon lange weg",
+							"options": [
+								"sein",
+								"haben"
+							],
+							"after": ".",
+							"answer": "sein"
+						},
+						{
+							"before": "Trotz",
+							"options": [
+								"der",
+								"die"
+							],
+							"after": "Warnung ging er weiter.",
+							"answer": "der"
+						}
+					]
+				},
+				"write": {
+					"title": "Ein Kondolenzbrief",
+					"intro": "Du schreibst einem Menschen, dessen Angehöriger gestorben ist. Lies zuerst Dr. Brummers Brief, dann schreib vier eigene Sätze.",
+					"model": {
+						"by": "Dr. Brummer schreibt an Lena",
+						"de": "Liebe Lena, mein herzliches Beileid zum Tod deines Großvaters. Heinz war mir über vierzig Jahre ein treuer Weggefährte, und die Erinnerung an ihn bleibt. Mir fehlen die Worte, doch ich möchte dir sagen, dass meine Anteilnahme dir und deiner Familie gilt. Dass er friedlich im Kreise der Familie entschlafen ist, ist ein tröstlicher Gedanke. Wir werden ihn am Stammtisch sehr vermissen. Wenn du etwas brauchst, melde dich bitte, ich helfe gern. In stiller Trauer, dein Dr. Brummer"
+					},
+					"task": {
+						"title": "Dein Brief",
+						"instruction": "Schreib vier Sätze: dein Beileid, eine Erinnerung, dass dir die Worte fehlen, und ein Angebot.",
+						"kind": "gaps",
+						"note": "Dein eigener Text: Lies ihn mit den drei Punkten unter den Linien noch einmal.",
+						"model": "Mein herzliches Beileid zum Tod deiner Mutter. Sie war mir viele Jahre eine gute Nachbarin. Mir fehlen die Worte, aber ich denke an dich. Wenn du etwas brauchst, melde dich bitte.",
+						"items": [
+							{
+								"before": "Mein herzliches Beileid zum Tod",
+								"after": ""
+							},
+							{
+								"before": "Sie war mir",
+								"after": ""
+							},
+							{
+								"before": "Mir fehlen die Worte,",
+								"after": ""
+							},
+							{
+								"before": "Wenn du etwas brauchst,",
+								"after": ""
+							}
+						]
+					},
+					"checklist": [
+						"Bleib schlicht und warm: *Mein herzliches Beileid* sagt genug; lange Floskeln wirken kalt.",
+						"Eine persönliche Erinnerung tröstet mehr als ein allgemeiner Satz: *Er war mir über vierzig Jahre ein treuer Weggefährte.*",
+						"Ein Angebot ist konkret und freiwillig: *Wenn du etwas brauchst, melde dich.* Bleib bei *du* oder bei *Sie*, im ganzen Brief."
+					]
+				}
+			}
 		}
 	],
 	"extras": [

@@ -2930,6 +2930,10 @@ export const UK: Record<string, string> = {
 		"B2.1 і B2.2 перевидано",
 	"Both B2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded B2.1 or B2.2, download them again. The other books did not change.":
 		"Обидві книжки B2 тепер у керованому виданні: п’ятий день у кожному розділі, 480 нових слів, виправлені вправи. Якщо ти завантажив B2.1 або B2.2, завантаж їх ще раз. Інші книжки не змінилися.",
+	"C1.1 and C1.2 reprinted":
+		"C1.1 і C1.2 перевидано",
+	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
+		"Обидві книжки C1 тепер у керованому виданні: п’ятий день у кожному розділі, 480 нових слів, виправлені вправи. Якщо C1.1 або C1.2 уже є у тебе, завантаж їх ще раз. Інші книжки не змінилися.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Поточне видання: {edition} ({date}). Німецьку в кожній книжці перевірено й виправлено за допомогою ШІ (Claude); якщо твій PDF старіший, завантаж його ще раз.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.

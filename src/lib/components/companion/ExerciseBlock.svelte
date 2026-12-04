@@ -71,7 +71,7 @@
 			</ol>
 		</div>
 	{:else if ex.kind === 'tags'}
-		<ol class="tags">
+		<ol class="tags" class:beside={ex.beside}>
 			{#each ex.items as item, i (i)}
 				<li>
 					<img src="/img/{item.image}.webp" alt="" width="1024" height="1024" />
@@ -332,6 +332,12 @@
 		height: 5mm;
 		border-bottom: 0.25mm dotted var(--ink);
 	}
+
+	/* The Bilder-Check: "der Sonnenschirm" did not fit a sixth of the line (C1 read-through, 2026-12-03). */
+	.tags.beside { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5mm 3mm; }
+	.tags.beside li { grid-template-columns: 13mm 1fr; align-items: end; justify-items: stretch; gap: 1.5mm; }
+	.tags.beside img { width: 13mm; height: 13mm; }
+	.tags.beside .label { display: none; }
 
 	.tags .label {
 		font-size: 8pt;

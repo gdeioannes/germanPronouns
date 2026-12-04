@@ -38,6 +38,9 @@ export const load: PageServerLoad = async ({ params }) => {
 		pages[c.id] = {};
 		for (const part of PART_IDS) pages[c.id][part] = await code('chapter', `${book.level}/${c.id}/${part}`);
 	}
+	// A Listen exercise built on another recording than its chapter's prints that recording's code.
+	const audioQr: Record<string, Awaited<ReturnType<typeof code>>> = {};
+	for (const c of book.chapters) for (const ex of c.practise) if (ex.listenQuiz && !(ex.listenQuiz in audioQr)) audioQr[ex.listenQuiz] = await code('audio', ex.listenQuiz);
 	// "Mehr lesen und hören": the level's longer texts, printed from the bundle.
 	const credits = photoCredits(params.courseId);
 	const extras: BookExtra[] = [];
@@ -63,5 +66,5 @@ export const load: PageServerLoad = async ({ params }) => {
 	for (const [i, c] of book.chapters.entries()) newsQr[c.id] = await qrSvg(newsUrl('qr', book.level, i));
 	newsQr.cover = await qrSvg(newsUrl('qr', book.level, 'cover'));
 	newsQr.end = await qrSvg(newsUrl('qr', book.level, 'end'));
-	return { book, credits, qr, pages, extras, siteQr: await qrSvg('https://languagequiz.org'), newsQr, instaQr: await qrSvg(INSTAGRAM) };
+	return { book, credits, qr, audioQr, pages, extras, siteQr: await qrSvg('https://languagequiz.org'), newsQr, instaQr: await qrSvg(INSTAGRAM) };
 };

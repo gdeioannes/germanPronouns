@@ -2928,6 +2928,10 @@ export const ES: Record<string, string> = {
 		"B2.1 y B2.2 reimpresos",
 	"Both B2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded B2.1 or B2.2, download them again. The other books did not change.":
 		"Los dos libros de B2 son ahora ediciones guiadas: un quinto día en cada capítulo, 480 palabras nuevas, ejercicios corregidos. Si descargaste B2.1 o B2.2, descárgalos de nuevo. Los demás libros no cambiaron.",
+	"C1.1 and C1.2 reprinted":
+		"C1.1 y C1.2 reimpresos",
+	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
+		"Los dos libros de C1 son ahora ediciones guiadas: un quinto día en cada capítulo, 480 palabras nuevas, ejercicios corregidos. Si descargaste C1.1 o C1.2, descárgalos de nuevo. Los demás libros no cambiaron.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Edición actual: {edition} ({date}). El alemán de cada libro se ha revisado y corregido con IA (Claude); si tu PDF es más antiguo, descárgalo de nuevo.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
