@@ -1166,12 +1166,18 @@
 	}
 
 	.status .nudge,
-	.status .verdict {
+	.status .verdict,
+	.status .rule {
 		padding: 0.25rem 0.7rem;
 		border-radius: 999px;
 		background: rgb(255 250 240 / 0.94);
 		box-shadow: 0 1px 4px rgb(31 58 95 / 0.18);
 		text-align: center;
+	}
+
+	/* The tip can run to two lines: a pill that tall looks odd. */
+	.status .rule {
+		border-radius: 10px;
 	}
 
 	.q {
