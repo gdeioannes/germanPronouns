@@ -3,7 +3,8 @@
 	// numbers say, read once and written down, and what was changed in the
 	// tracking and on the site because of it.
 	//
-	// It is STATIC: a snapshot of one export (1–26 November 2026), written by
+	// It is STATIC: a snapshot of one export (1–26 November 2026), with a dated
+	// follow-up on top (9 December 2026, Oct–8 Dec exports), written by
 	// hand from tool/analytics-report.mjs and a few one-off sums. When a new
 	// export is analysed, this page is rewritten (or a dated section is added
 	// on top); nothing here updates by itself. The live report answers "what
@@ -373,6 +374,142 @@
 		}
 	];
 
+
+	// ── Follow-up of 9 December 2026: weeks compared ─────────────────────────
+	// From the October, November and 1–8 December exports, own visits left out
+	// with the same rules. October is not in the table: it predates the
+	// download and exercise events, and a bot wave (239 "people" from one
+	// island state) and an Instagram burst (10–14 Oct) fill it.
+	type WeekRow = { label: string; values: [string, string, string]; better?: boolean; worse?: boolean };
+	const WEEKS = ['17–23 Nov', '24–30 Nov', '1–8 Dec'];
+	const WEEK_ROWS: WeekRow[] = [
+		{ label: 'People a day', values: ['54', '111', '142'], better: true },
+		{ label: 'Share from ChatGPT', values: ['74%', '67%', '63%'], better: true },
+		{ label: 'People from search engines', values: ['8', '17', '51'], better: true },
+		{ label: 'People from a book code', values: ['24', '74', '136'], better: true },
+		{ label: 'Landed on one book’s page (/books/a1-1 …)', values: ['0', '250', '609'] },
+		{ label: 'Downloaded a book', values: ['52%', '50%', '52%'] },
+		{ label: 'Opened an exercise', values: ['25%', '20%', '20%'], worse: true },
+		{ label: 'Finished an exercise', values: ['11%', '8%', '10%'] },
+		{ label: 'Exercises finished a day', values: ['20', '31', '43'], better: true },
+		{ label: 'People who finished 3 or more', values: ['12', '25', '48'], better: true },
+		{ label: 'Came back on a later day', values: ['10%', '13%', '19%'], better: true },
+		{ label: 'Downloaders who went on to a chapter page or exercise', values: ['14%', '19%', '23%'], better: true },
+		{ label: 'Panel after a download tapped', values: ['25%', '14%', '18%'] }
+	];
+
+	const DEC_FINDINGS: Finding[] = [
+		{
+			id: 'd-volume',
+			title: 'Growth is volume, not conversion',
+			claim:
+				'Twice the people a day of late November, and steady, but the share who open and finish an exercise has not moved. Everything that grew grew because more people came.',
+			barsTitle: 'Of everyone, 1–8 December (1,139 people)',
+			bars: [
+				{ label: 'Downloaded a book', value: 589, of: 1139 },
+				{ label: 'Opened an exercise', value: 229, of: 1139 },
+				{ label: 'Finished one', value: 118, of: 1139 }
+			],
+			evidence: [
+				'Between 115 and 175 people every day from 1 to 8 December: no spike, no fall.',
+				'Finished exercises a day: 20 → 31 → 43 over three weeks; people finishing three or more: 12 → 25 → 48.',
+				'After a first score of 8/10 or better, 145 of 185 finished another exercise.'
+			],
+			meaning: 'The course keeps whoever starts it. The work is at the door, not inside.',
+			action: 'Effort goes to the step from the book page into a first exercise (next finding), not to more content.'
+		},
+		{
+			id: 'd-bookpage',
+			title: 'The single book page is now the front door, and it leaks most',
+			claim:
+				'ChatGPT now links straight to a book’s own page. Half of all visitors arrive there, take the PDF, and almost none practise.',
+			barsTitle: 'Finished an exercise, by landing page (1–8 Dec)',
+			bars: [
+				{ label: 'Reader or chapter page', value: 28, of: 93 },
+				{ label: 'A code in a book', value: 11, of: 51 },
+				{ label: 'Home page', value: 17, of: 96 },
+				{ label: 'Books page', value: 5, of: 167 },
+				{ label: 'One book’s page', value: 12, of: 609 }
+			],
+			evidence: [
+				'609 of 1,139 people (53%) landed on /books/<book>: 74% downloaded, 6% opened an exercise, 2% finished one.',
+				'Only 14 of 477 people who downloaded an A1 book finished an exercise that day.',
+				'A2 and B1 downloaders went on to a chapter page or exercise in 10% of cases; A1 downloaders in 24%.',
+				'82% of all exercise starts are A1.1.'
+			],
+			meaning:
+				'This is the biggest group and the biggest loss. The panel after the download helps (18% tap it), but a chapter page is still one step short of practising.',
+			action:
+				'Next feature: a two-minute first exercise of the book’s own level, offered on the book page and in the panel after the download, starting at once without the lesson’s opening screen.'
+		},
+		{
+			id: 'd-sources',
+			title: 'Search and book codes are growing into a second leg',
+			claim: 'ChatGPT’s share is falling for the first time, because the other channels grow faster.',
+			barsTitle: 'People a week (1–8 December has eight days)',
+			bars: [
+				{ label: 'Search engines, 24–30 Nov', value: 17, of: 136 },
+				{ label: 'Search engines, 1–8 Dec', value: 51, of: 136 },
+				{ label: 'Book codes, 24–30 Nov', value: 74, of: 136 },
+				{ label: 'Book codes, 1–8 Dec', value: 136, of: 136 }
+			],
+			evidence: [
+				'Google 33 and Bing 15 in eight days; in all of November Google sent 19.',
+				'The rise follows the 26 November changes: a page per book, PDFs in the sitemap, titles inside the PDFs, book data, llms.txt.',
+				'Book-code visitors still behave best: 55% open an exercise, 22% finish one.'
+			],
+			meaning: 'The site is less dependent on one assistant’s recommendation than two weeks ago.',
+			action:
+				'Finish the open search items: the B1–C2 book pages’ cover texts in every language, and Google Search Console / Bing Webmaster Tools set up.'
+		},
+		{
+			id: 'd-return',
+			title: 'People come back, and the asks after finishing work',
+			claim:
+				'A fifth of visitors had been here on an earlier day. The one-time tips after a finished exercise are taken up often; the one after a wrong answer is not.',
+			barsTitle: 'Tip shown → its button used (1–8 Dec)',
+			bars: [
+				{ label: 'Save this level offline', value: 13, of: 30 },
+				{ label: 'Save your place (sign in)', value: 7, of: 16 },
+				{ label: 'Instagram post', value: 4, of: 26 },
+				{ label: 'Weekly email', value: 1, of: 15 },
+				{ label: 'Waiting after a wrong answer', value: 1, of: 54 }
+			],
+			evidence: [
+				'First visit 8 or more days earlier: 1 → 12 → 39 people a week.',
+				'11 sign-ins in eight days, against 10 in all of November.',
+				'The fix round (mistakes drilled back): 74 offered it, 22 started, 20 finished.',
+				'17 star ratings: 13 five stars, 2 one star. All came from the English interface, the only one that asked.'
+			],
+			meaning: 'There is now a group of returning learners to build for. The wrong-answer tip interrupts the first exercise and is closed 40 times in 54.',
+			action:
+				'Done 9 December: the wrong-answer tip waits for the third held miss of someone who has finished an exercise before; the star card and the feedback form now speak all six languages.'
+		},
+		{
+			id: 'd-languages',
+			title: 'By language: Turkish best, Spanish lowest, and why',
+			claim:
+				'Spanish visitors finished least (2 of 51) in December after 6 of 27 in late November. Nothing is broken; the mix changed.',
+			barsTitle: 'Finished an exercise, by interface language (1–8 Dec)',
+			bars: [
+				{ label: 'Turkish', value: 15, of: 77 },
+				{ label: 'English', value: 70, of: 656 },
+				{ label: 'French', value: 9, of: 92 },
+				{ label: 'Arabic', value: 19, of: 226 },
+				{ label: 'Ukrainian', value: 3, of: 37 },
+				{ label: 'Spanish', value: 2, of: 51 }
+			],
+			evidence: [
+				'In late November Spanish visitors came mostly through the home page and “Where to start”, which leads into the first exercise.',
+				'In December they came from Spain (20 of 51) by ChatGPT and Bing, landed on the Spanish book pages (28 of 51), downloaded, and read in the online reader (21, as often as other languages) without opening an exercise.',
+				'Spanish PDFs, book pages and A1–A2 exercises are all in place; the reader leaves the language prefix out of its addresses in every language alike.'
+			],
+			meaning: 'Spanish shows the book-page leak at its purest, because nearly all Spanish visitors now enter by a book page.',
+			action: 'No Spanish-only fix. The first-exercise-on-the-book-page feature is the fix; check Spanish again after it.',
+			caveat: '51 people and 2 finishers: one or two learners either way change the picture.'
+		}
+	];
+
 	const width = (b: Bar) => `${Math.round((100 * b.value) / b.of)}%`;
 </script>
 
@@ -390,6 +527,87 @@
 	<h1>What the analytics say</h1>
 
 	<OwnerGate>
+		<section class="followup" aria-labelledby="dec-head">
+			<h2 id="dec-head" class="part">Follow-up, 9 December 2026</h2>
+			<p class="basis">
+				<strong>From the exports of October, November and 1–8 December.</strong> 1,139 people in eight December
+				days, compared week by week with late November. October is left out: it has no download or exercise events
+				yet, and a bot wave and a short Instagram burst fill it.
+			</p>
+
+			<div class="table-wrap">
+				<table class="weeks">
+					<thead>
+						<tr>
+							<th scope="col">Week</th>
+							{#each WEEKS as w (w)}<th scope="col" class="num">{w}</th>{/each}
+						</tr>
+					</thead>
+					<tbody>
+						{#each WEEK_ROWS as r (r.label)}
+							<tr class:better={r.better} class:worse={r.worse}>
+								<th scope="row">{r.label}{#if r.better}<span class="tag up">better</span>{:else if r.worse}<span class="tag down">worse</span>{/if}</th>
+								{#each r.values as v, i (i)}<td class="num tnum">{v}</td>{/each}
+							</tr>
+						{/each}
+					</tbody>
+				</table>
+			</div>
+
+			{#each DEC_FINDINGS as f, i (f.id)}
+				<article class="finding" aria-labelledby="f-{f.id}">
+					<h3 id="f-{f.id}"><span class="n tnum">{i + 1}</span>{f.title}</h3>
+					<p class="claim">{f.claim}</p>
+					{#if f.bars}
+						<figure>
+							<figcaption>{f.barsTitle}</figcaption>
+							<ul class="bars">
+								{#each f.bars as b (b.label)}
+									<li>
+										<span class="b-label">{b.label}</span>
+										<span class="b-track"><span style:width={width(b)}></span></span>
+										<span class="b-value tnum"><strong>{width(b)}</strong> {b.value} of {b.of}</span>
+									</li>
+								{/each}
+							</ul>
+						</figure>
+					{/if}
+					<ul class="evidence">
+						{#each f.evidence as e (e)}<li>{e}</li>{/each}
+					</ul>
+					<dl>
+						<div>
+							<dt>What it means</dt>
+							<dd>{f.meaning}</dd>
+						</div>
+						<div>
+							<dt>What to do</dt>
+							<dd>{f.action}</dd>
+						</div>
+						{#if f.caveat}
+							<div class="caveat">
+								<dt>How far to trust it</dt>
+								<dd>{f.caveat}</dd>
+							</div>
+						{/if}
+					</dl>
+				</article>
+			{/each}
+
+			<section class="changes" aria-labelledby="dec-site-head">
+				<h3 id="dec-site-head">Where the effort goes next</h3>
+				<ol class="plain-ol">
+					<li><strong>The book page into a first exercise:</strong> a two-minute exercise of the book’s own level on the book page and in the download panel, starting without the opening screen.</li>
+					<li><strong>The exercise entrance:</strong> shorter opening screens and first rules; copy the Pronomen matching-game start to Länder, W-Fragen and Präsens once a week of its numbers confirms it.</li>
+					<li><strong>Search and book codes:</strong> the remaining book-page translations, Search Console and Bing Webmaster Tools.</li>
+					<li><strong>Returning learners:</strong> show where they stopped, quietly; the offline and sign-in asks already convert at 40–45%.</li>
+					<li><strong>Not now:</strong> more B and C content in the app, until the A-level download turns into practice.</li>
+				</ol>
+			</section>
+
+			<h2 class="part earlier">The analysis of 26 November</h2>
+		</section>
+
 		<p class="basis">
 			<strong>Written on 26 November 2026</strong> from the export of 1–26 November: 629 people, 7,325 events.
 			A “person” is one visitor on one day. Your own visits are left out. This page is a snapshot and does not
@@ -424,6 +642,7 @@
 		</section>
 
 		<nav class="toc" aria-label="On this page">
+			<a href="#dec-head">Follow-up, 9 December</a>
 			<a href="#findings">Ten findings</a>
 			<a href="#tracking">What changed in the tracking</a>
 			<a href="#next">What to check next</a>
@@ -544,6 +763,53 @@
 </main>
 
 <style>
+
+	.weeks th[scope='row'] {
+		font-weight: 500;
+		text-align: start;
+	}
+
+	.weeks .num {
+		text-align: end;
+		white-space: nowrap;
+	}
+
+	.weeks td:last-child {
+		font-weight: 700;
+	}
+
+	.tag {
+		margin-inline-start: 0.5rem;
+		padding: 0.05rem 0.45rem;
+		border-radius: 999px;
+		font-size: 0.72rem;
+		font-weight: 700;
+		vertical-align: 0.1em;
+	}
+
+	.tag.up {
+		background: color-mix(in srgb, var(--right) 16%, transparent);
+		color: var(--right);
+	}
+
+	.tag.down {
+		background: color-mix(in srgb, var(--wrong) 14%, transparent);
+		color: var(--wrong);
+	}
+
+	.plain-ol {
+		max-width: 78ch;
+		padding-inline-start: 1.25rem;
+		line-height: 1.6;
+	}
+
+	.plain-ol li + li {
+		margin-top: 0.4rem;
+	}
+
+	.earlier {
+		margin-top: 3rem;
+	}
 	h1 {
 		margin: 0.75rem 0 0.75rem;
 	}

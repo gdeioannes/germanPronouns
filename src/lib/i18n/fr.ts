@@ -3554,4 +3554,110 @@ export const FR: Record<string, string> = {
 	"A video that explains this": "Une vidéo qui explique cela",
 	"A video on the same topic": "Une vidéo sur le même sujet",
 	"{n} min on YouTube": "{n} min sur YouTube",
+
+	// ── Added by tool/turkish/ui-merge.mjs ───────────────────
+	"Not good":
+		"Pas bien",
+	"Okay":
+		"Moyen",
+	"Good":
+		"Bien",
+	"Very good":
+		"Très bien",
+	"Love it":
+		"J'adore",
+	"How is the {book} book going?":
+		"Comment se passe le livre {book} ?",
+	"How do you like the site so far?":
+		"Que pensez-vous du site jusqu'ici ?",
+	"Sorry to hear that. What could be better?":
+		"Désolé. Qu'est-ce qui pourrait être mieux ?",
+	"Tell us what you need :)":
+		"Dites-nous ce dont vous avez besoin :)",
+	"Rate the site":
+		"Noter le site",
+	"What would make the {book} book better?":
+		"Qu'est-ce qui améliorerait le livre {book} ?",
+	"Can we quote you?":
+		"Pouvons-nous vous citer ?",
+	"Answer with one tap, or close.":
+		"Répondez d'un clic, ou fermez.",
+	"Thank you. Your feedback was sent.":
+		"Merci. Votre avis a été envoyé.",
+	"We read every message. Mistakes you report get fixed in the next edition.":
+		"Nous lisons chaque message. Les erreurs signalées sont corrigées dans la prochaine édition.",
+	"Glad the book helps.":
+		"Ravis que le livre vous aide.",
+	"Share the books":
+		"Partager les livres",
+	"Can we quote you on the website?":
+		"Pouvons-nous vous citer sur le site ?",
+	"We read every message. Wishes that come up often get built first.":
+		"Nous lisons chaque message. Les souhaits qui reviennent souvent sont réalisés en premier.",
+	"Glad you like it. Your rating is saved.":
+		"Ravis que cela vous plaise. Votre note est enregistrée.",
+	"Tell us what you need to learn better":
+		"Dites-nous ce qui vous aiderait à mieux apprendre",
+	"One tap. It helps us make the next books better.":
+		"Un clic. Cela nous aide à améliorer les prochains livres.",
+	"One tap. It's made by one person, and your rating really helps.":
+		"Un clic. Le site est fait par une seule personne, et votre note aide vraiment.",
+	"Your rating":
+		"Votre note",
+	"{n} of 5 stars — {word}":
+		"{n} étoiles sur 5 — {word}",
+	"Also free on Language Quiz":
+		"Aussi gratuit sur Language Quiz",
+	"How do you like the site?":
+		"Que pensez-vous du site ?",
+	"Stars":
+		"Étoiles",
+	"Your rating:":
+		"Votre note :",
+	"{n} of 5":
+		"{n} sur 5",
+	"saved.":
+		"enregistrée.",
+	"One or two sentences about the book":
+		"Une ou deux phrases sur le livre",
+	"What did it do for your German?":
+		"Qu'a-t-il apporté à votre allemand ?",
+	"Your first name":
+		"Votre prénom",
+	"(optional — empty shows \"a reader\")":
+		"(facultatif — vide, on affiche « un lecteur »)",
+	"You may show this sentence, with my first name, on the website.":
+		"Vous pouvez afficher cette phrase, avec mon prénom, sur le site.",
+	"What's missing in the book, or could be better?":
+		"Que manque-t-il au livre, ou qu'est-ce qui pourrait être mieux ?",
+	"(optional)":
+		"(facultatif)",
+	"Too hard, too easy, a topic you need…":
+		"Trop difficile, trop facile, un thème qui vous manque…",
+	"Found a mistake? Tell us what's wrong":
+		"Vous avez trouvé une erreur ? Dites-nous ce qui ne va pas",
+	"We know which page you came from (code {code}), so just say what's wrong.":
+		"Nous savons de quelle page vous venez (code {code}) : dites simplement ce qui ne va pas.",
+	"Exercise 3: the answer key says…":
+		"Exercice 3 : le corrigé dit…",
+	"What didn't work for you?":
+		"Qu'est-ce qui n'a pas marché pour vous ?",
+	"Anything you want to tell us?":
+		"Quelque chose à nous dire ?",
+	"Something confusing, broken, boring… or something you love":
+		"Quelque chose de confus, cassé, ennuyeux… ou que vous adorez",
+	"What would help you learn German better? Tell us what you need :)":
+		"Qu'est-ce qui vous aiderait à mieux apprendre l'allemand ? Dites-nous ce dont vous avez besoin :)",
+	"More listening? A topic? A game?":
+		"Plus d'écoute ? Un thème ? Un jeu ?",
+	"Nothing is shown before the person who makes the site reads it and chooses it.":
+		"Rien n'est affiché avant que la personne qui fait le site l'ait lu et choisi.",
+	"Anonymous. No login needed. Only the person who makes the site reads it.":
+		"Anonyme. Sans compte. Seule la personne qui fait le site le lit.",
+	"That didn't go through. Are you online? Try once more.":
+		"L'envoi a échoué. Êtes-vous en ligne ? Réessayez.",
+	"Pick the stars first.":
+		"Choisissez d'abord les étoiles.",
+	"Feedback":
+		"Votre avis",
 };

@@ -3556,4 +3556,110 @@ export const AR: Record<string, string> = {
 	"A video that explains this": "فيديو يشرح هذا",
 	"A video on the same topic": "فيديو عن الموضوع نفسه",
 	"{n} min on YouTube": "{n} دقيقة على YouTube",
+
+	// ── Added by tool/turkish/ui-merge.mjs ───────────────────
+	"Not good":
+		"ليس جيدًا",
+	"Okay":
+		"مقبول",
+	"Good":
+		"جيد",
+	"Very good":
+		"جيد جدًا",
+	"Love it":
+		"أحببته",
+	"How is the {book} book going?":
+		"كيف تسير مع كتاب {book}؟",
+	"How do you like the site so far?":
+		"ما رأيك في الموقع حتى الآن؟",
+	"Sorry to hear that. What could be better?":
+		"يؤسفنا ذلك. ما الذي يمكن تحسينه؟",
+	"Tell us what you need :)":
+		"أخبرنا بما تحتاجه :)",
+	"Rate the site":
+		"قيّم الموقع",
+	"What would make the {book} book better?":
+		"ما الذي يجعل كتاب {book} أفضل؟",
+	"Can we quote you?":
+		"هل يمكننا الاقتباس منك؟",
+	"Answer with one tap, or close.":
+		"أجب بنقرة واحدة، أو أغلق.",
+	"Thank you. Your feedback was sent.":
+		"شكرًا. أُرسل رأيك.",
+	"We read every message. Mistakes you report get fixed in the next edition.":
+		"نقرأ كل رسالة. الأخطاء التي تبلغ عنها تُصحَّح في الطبعة القادمة.",
+	"Glad the book helps.":
+		"يسعدنا أن الكتاب يساعدك.",
+	"Share the books":
+		"شارك الكتب",
+	"Can we quote you on the website?":
+		"هل يمكننا الاقتباس منك على الموقع؟",
+	"We read every message. Wishes that come up often get built first.":
+		"نقرأ كل رسالة. الطلبات المتكررة تُنفَّذ أولًا.",
+	"Glad you like it. Your rating is saved.":
+		"يسعدنا أنه أعجبك. حُفظ تقييمك.",
+	"Tell us what you need to learn better":
+		"أخبرنا بما تحتاجه لتتعلم بشكل أفضل",
+	"One tap. It helps us make the next books better.":
+		"نقرة واحدة. تساعدنا على تحسين الكتب القادمة.",
+	"One tap. It's made by one person, and your rating really helps.":
+		"نقرة واحدة. يصنع الموقع شخص واحد، وتقييمك يساعد حقًا.",
+	"Your rating":
+		"تقييمك",
+	"{n} of 5 stars — {word}":
+		"{n} من 5 نجوم — {word}",
+	"Also free on Language Quiz":
+		"مجانًا أيضًا على Language Quiz",
+	"How do you like the site?":
+		"ما رأيك في الموقع؟",
+	"Stars":
+		"النجوم",
+	"Your rating:":
+		"تقييمك:",
+	"{n} of 5":
+		"{n} من 5",
+	"saved.":
+		"محفوظ.",
+	"One or two sentences about the book":
+		"جملة أو جملتان عن الكتاب",
+	"What did it do for your German?":
+		"ماذا أضاف إلى ألمانيتك؟",
+	"Your first name":
+		"اسمك الأول",
+	"(optional — empty shows \"a reader\")":
+		"(اختياري — إذا تُرك فارغًا يظهر «قارئ»)",
+	"You may show this sentence, with my first name, on the website.":
+		"يمكنكم عرض هذه الجملة مع اسمي الأول على الموقع.",
+	"What's missing in the book, or could be better?":
+		"ما الذي ينقص الكتاب، أو يمكن أن يكون أفضل؟",
+	"(optional)":
+		"(اختياري)",
+	"Too hard, too easy, a topic you need…":
+		"صعب جدًا، سهل جدًا، موضوع تحتاجه…",
+	"Found a mistake? Tell us what's wrong":
+		"وجدت خطأ؟ أخبرنا ما الخطأ",
+	"We know which page you came from (code {code}), so just say what's wrong.":
+		"نعرف من أي صفحة جئت (الرمز {code})، فقط قل ما الخطأ.",
+	"Exercise 3: the answer key says…":
+		"التمرين 3: مفتاح الإجابات يقول…",
+	"What didn't work for you?":
+		"ما الذي لم ينجح معك؟",
+	"Anything you want to tell us?":
+		"هل تريد أن تخبرنا بشيء؟",
+	"Something confusing, broken, boring… or something you love":
+		"شيء مربك، معطّل، ممل… أو شيء تحبه",
+	"What would help you learn German better? Tell us what you need :)":
+		"ما الذي يساعدك على تعلم الألمانية بشكل أفضل؟ أخبرنا بما تحتاجه :)",
+	"More listening? A topic? A game?":
+		"استماع أكثر؟ موضوع؟ لعبة؟",
+	"Nothing is shown before the person who makes the site reads it and chooses it.":
+		"لا يُعرض شيء قبل أن يقرأه صاحب الموقع ويختاره.",
+	"Anonymous. No login needed. Only the person who makes the site reads it.":
+		"دون اسم. لا حاجة لتسجيل الدخول. لا يقرؤه إلا صاحب الموقع.",
+	"That didn't go through. Are you online? Try once more.":
+		"لم يُرسل. هل أنت متصل بالإنترنت؟ حاول مرة أخرى.",
+	"Pick the stars first.":
+		"اختر النجوم أولًا.",
+	"Feedback":
+		"رأيك",
 };

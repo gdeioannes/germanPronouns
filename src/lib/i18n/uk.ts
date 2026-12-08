@@ -3558,4 +3558,110 @@ export const UK: Record<string, string> = {
 	"A video that explains this": "Відео, яке це пояснює",
 	"A video on the same topic": "Відео на ту саму тему",
 	"{n} min on YouTube": "{n} хв на YouTube",
+
+	// ── Added by tool/turkish/ui-merge.mjs ───────────────────
+	"Not good":
+		"Погано",
+	"Okay":
+		"Так собі",
+	"Good":
+		"Добре",
+	"Very good":
+		"Дуже добре",
+	"Love it":
+		"У захваті",
+	"How is the {book} book going?":
+		"Як вам книжка {book}?",
+	"How do you like the site so far?":
+		"Як вам сайт досі?",
+	"Sorry to hear that. What could be better?":
+		"Шкода це чути. Що можна зробити краще?",
+	"Tell us what you need :)":
+		"Скажіть, що вам потрібно :)",
+	"Rate the site":
+		"Оцінити сайт",
+	"What would make the {book} book better?":
+		"Що зробило б книжку {book} кращою?",
+	"Can we quote you?":
+		"Можна вас процитувати?",
+	"Answer with one tap, or close.":
+		"Відповідайте одним дотиком або закрийте.",
+	"Thank you. Your feedback was sent.":
+		"Дякуємо. Ваш відгук надіслано.",
+	"We read every message. Mistakes you report get fixed in the next edition.":
+		"Ми читаємо кожне повідомлення. Помилки, про які ви повідомите, виправимо в наступному виданні.",
+	"Glad the book helps.":
+		"Раді, що книжка допомагає.",
+	"Share the books":
+		"Поділитися книжками",
+	"Can we quote you on the website?":
+		"Можна процитувати вас на сайті?",
+	"We read every message. Wishes that come up often get built first.":
+		"Ми читаємо кожне повідомлення. Те, про що просять часто, робимо першим.",
+	"Glad you like it. Your rating is saved.":
+		"Раді, що вам подобається. Вашу оцінку збережено.",
+	"Tell us what you need to learn better":
+		"Скажіть, що допомогло б вам вчитися краще",
+	"One tap. It helps us make the next books better.":
+		"Один дотик. Це допомагає зробити наступні книжки кращими.",
+	"One tap. It's made by one person, and your rating really helps.":
+		"Один дотик. Сайт робить одна людина, і ваша оцінка справді допомагає.",
+	"Your rating":
+		"Ваша оцінка",
+	"{n} of 5 stars — {word}":
+		"{n} з 5 зірок — {word}",
+	"Also free on Language Quiz":
+		"Також безкоштовно на Language Quiz",
+	"How do you like the site?":
+		"Як вам сайт?",
+	"Stars":
+		"Зірки",
+	"Your rating:":
+		"Ваша оцінка:",
+	"{n} of 5":
+		"{n} з 5",
+	"saved.":
+		"збережено.",
+	"One or two sentences about the book":
+		"Одне-два речення про книжку",
+	"What did it do for your German?":
+		"Що вона дала вашій німецькій?",
+	"Your first name":
+		"Ваше ім'я",
+	"(optional — empty shows \"a reader\")":
+		"(необов'язково — якщо порожньо, буде «читач»)",
+	"You may show this sentence, with my first name, on the website.":
+		"Ви можете показати це речення з моїм іменем на сайті.",
+	"What's missing in the book, or could be better?":
+		"Чого бракує в книжці або що можна зробити краще?",
+	"(optional)":
+		"(необов'язково)",
+	"Too hard, too easy, a topic you need…":
+		"Надто складно, надто легко, потрібна тема…",
+	"Found a mistake? Tell us what's wrong":
+		"Знайшли помилку? Скажіть, що не так",
+	"We know which page you came from (code {code}), so just say what's wrong.":
+		"Ми знаємо, з якої сторінки ви прийшли (код {code}), тож просто скажіть, що не так.",
+	"Exercise 3: the answer key says…":
+		"Вправа 3: у відповідях написано…",
+	"What didn't work for you?":
+		"Що вам не підійшло?",
+	"Anything you want to tell us?":
+		"Хочете щось нам сказати?",
+	"Something confusing, broken, boring… or something you love":
+		"Щось незрозуміле, зламане, нудне… або те, що вам дуже подобається",
+	"What would help you learn German better? Tell us what you need :)":
+		"Що допомогло б вам краще вчити німецьку? Скажіть, що вам потрібно :)",
+	"More listening? A topic? A game?":
+		"Більше аудіювання? Тема? Гра?",
+	"Nothing is shown before the person who makes the site reads it and chooses it.":
+		"Нічого не показується, доки людина, що робить сайт, не прочитає й не вибере.",
+	"Anonymous. No login needed. Only the person who makes the site reads it.":
+		"Анонімно. Без входу. Читає лише людина, що робить сайт.",
+	"That didn't go through. Are you online? Try once more.":
+		"Не вдалося надіслати. Ви в мережі? Спробуйте ще раз.",
+	"Pick the stars first.":
+		"Спершу виберіть зірки.",
+	"Feedback":
+		"Відгук",
 };

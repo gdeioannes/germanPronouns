@@ -3275,4 +3275,110 @@ export const TR: Record<string, string> = {
 	"A video that explains this": "Bunu anlatan bir video",
 	"A video on the same topic": "Aynı konuda bir video",
 	"{n} min on YouTube": "YouTube'da {n} dk",
+
+	// ── Added by tool/turkish/ui-merge.mjs ───────────────────
+	"Not good":
+		"İyi değil",
+	"Okay":
+		"Fena değil",
+	"Good":
+		"İyi",
+	"Very good":
+		"Çok iyi",
+	"Love it":
+		"Bayıldım",
+	"How is the {book} book going?":
+		"{book} kitabı nasıl gidiyor?",
+	"How do you like the site so far?":
+		"Siteyi şimdiye kadar nasıl buldun?",
+	"Sorry to hear that. What could be better?":
+		"Bunu duyduğumuza üzüldük. Ne daha iyi olabilirdi?",
+	"Tell us what you need :)":
+		"Neye ihtiyacın olduğunu söyle :)",
+	"Rate the site":
+		"Siteyi puanla",
+	"What would make the {book} book better?":
+		"{book} kitabını ne daha iyi yapardı?",
+	"Can we quote you?":
+		"Sözlerini alıntılayabilir miyiz?",
+	"Answer with one tap, or close.":
+		"Tek dokunuşla cevap ver ya da kapat.",
+	"Thank you. Your feedback was sent.":
+		"Teşekkürler. Geri bildirimin gönderildi.",
+	"We read every message. Mistakes you report get fixed in the next edition.":
+		"Her mesajı okuyoruz. Bildirdiğin hatalar bir sonraki baskıda düzeltilir.",
+	"Glad the book helps.":
+		"Kitabın işine yaramasına sevindik.",
+	"Share the books":
+		"Kitapları paylaş",
+	"Can we quote you on the website?":
+		"Sözlerini sitede alıntılayabilir miyiz?",
+	"We read every message. Wishes that come up often get built first.":
+		"Her mesajı okuyoruz. Sık gelen istekler önce yapılır.",
+	"Glad you like it. Your rating is saved.":
+		"Beğenmene sevindik. Puanın kaydedildi.",
+	"Tell us what you need to learn better":
+		"Daha iyi öğrenmek için neye ihtiyacın olduğunu söyle",
+	"One tap. It helps us make the next books better.":
+		"Tek dokunuş. Sonraki kitapları daha iyi yapmamıza yardımcı olur.",
+	"One tap. It's made by one person, and your rating really helps.":
+		"Tek dokunuş. Siteyi tek bir kişi yapıyor, puanın gerçekten yardımcı oluyor.",
+	"Your rating":
+		"Puanın",
+	"{n} of 5 stars — {word}":
+		"5 üzerinden {n} yıldız — {word}",
+	"Also free on Language Quiz":
+		"Language Quiz'de bu da ücretsiz",
+	"How do you like the site?":
+		"Siteyi nasıl buldun?",
+	"Stars":
+		"Yıldızlar",
+	"Your rating:":
+		"Puanın:",
+	"{n} of 5":
+		"5 üzerinden {n}",
+	"saved.":
+		"kaydedildi.",
+	"One or two sentences about the book":
+		"Kitap hakkında bir iki cümle",
+	"What did it do for your German?":
+		"Almancana ne kattı?",
+	"Your first name":
+		"Adın",
+	"(optional — empty shows \"a reader\")":
+		"(isteğe bağlı — boş bırakırsan \"bir okur\" yazar)",
+	"You may show this sentence, with my first name, on the website.":
+		"Bu cümleyi adımla birlikte sitede gösterebilirsiniz.",
+	"What's missing in the book, or could be better?":
+		"Kitapta ne eksik ya da ne daha iyi olabilir?",
+	"(optional)":
+		"(isteğe bağlı)",
+	"Too hard, too easy, a topic you need…":
+		"Çok zor, çok kolay, ihtiyacın olan bir konu…",
+	"Found a mistake? Tell us what's wrong":
+		"Bir hata mı buldun? Neyin yanlış olduğunu söyle",
+	"We know which page you came from (code {code}), so just say what's wrong.":
+		"Hangi sayfadan geldiğini biliyoruz (kod {code}), sadece neyin yanlış olduğunu söyle.",
+	"Exercise 3: the answer key says…":
+		"Alıştırma 3: cevap anahtarında…",
+	"What didn't work for you?":
+		"Senin için ne işe yaramadı?",
+	"Anything you want to tell us?":
+		"Bize söylemek istediğin bir şey var mı?",
+	"Something confusing, broken, boring… or something you love":
+		"Kafa karıştıran, bozuk, sıkıcı bir şey… ya da çok sevdiğin bir şey",
+	"What would help you learn German better? Tell us what you need :)":
+		"Almancayı daha iyi öğrenmene ne yardımcı olurdu? Neye ihtiyacın olduğunu söyle :)",
+	"More listening? A topic? A game?":
+		"Daha çok dinleme mi? Bir konu mu? Bir oyun mu?",
+	"Nothing is shown before the person who makes the site reads it and chooses it.":
+		"Siteyi yapan kişi okuyup seçmeden hiçbir şey gösterilmez.",
+	"Anonymous. No login needed. Only the person who makes the site reads it.":
+		"Anonim. Hesap gerekmez. Sadece siteyi yapan kişi okur.",
+	"That didn't go through. Are you online? Try once more.":
+		"Gönderilemedi. İnternete bağlı mısın? Bir kez daha dene.",
+	"Pick the stars first.":
+		"Önce yıldızları seç.",
+	"Feedback":
+		"Geri bildirim",
 };

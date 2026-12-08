@@ -31,7 +31,7 @@
 	import { lang } from '$lib/i18n/lang.svelte';
 
 	const STARS = [1, 2, 3, 4, 5];
-	const WORDS = ['', 'Not good', 'Okay', 'Good', 'Very good', 'Love it'];
+	const WORDS = ['', tk('Not good'), tk('Okay'), tk('Good'), tk('Very good'), tk('Love it')];
 	const WHO: { id: Audience; label: string }[] = [
 		{ id: 'me', label: tk('Me') },
 		{ id: 'class', label: tk('My class') },
@@ -49,16 +49,16 @@
 	let hover = $state(0);
 
 	const cardTitle = $derived(
-		feedback.kind === 'book' ? `How is the ${feedback.book} book going?` : 'How do you like the site so far?'
+		feedback.kind === 'book' ? t('How is the {book} book going?', { book: feedback.book }) : t('How do you like the site so far?')
 	);
 
 	const panelTitle = $derived(
 		{
-			low: 'Sorry to hear that. What could be better?',
-			wish: 'Tell us what you need :)',
-			menu: 'Rate the site',
-			bookLow: `What would make the ${feedback.book} book better?`,
-			quote: 'Can we quote you?'
+			low: t('Sorry to hear that. What could be better?'),
+			wish: t('Tell us what you need :)'),
+			menu: t('Rate the site'),
+			bookLow: t('What would make the {book} book better?', { book: feedback.book }),
+			quote: t('Can we quote you?')
 		}[feedback.mode]
 	);
 
@@ -83,7 +83,7 @@
 
 	$effect(() => {
 		if (!feedback.card || feedback.thanked || feedback.askSchool) return;
-		const words = `${cardTitle} Answer with one tap, or close.`;
+		const words = `${cardTitle} ${t('Answer with one tap, or close.')}`;
 		// Untracked: announce() reads and bumps its own counter, which would
 		// make this effect re-run itself without end.
 		untrack(() => announce(words));
@@ -91,7 +91,7 @@
 
 	async function submit(event: SubmitEvent) {
 		event.preventDefault();
-		if (await feedback.send({ comment, wish, mistake, quote, name, quoteOk })) announce('Thank you. Your feedback was sent.');
+		if (await feedback.send({ comment, wish, mistake, quote, name, quoteOk })) announce(t('Thank you. Your feedback was sent.'));
 	}
 
 	function sendSchool(event: SubmitEvent) {
@@ -125,7 +125,7 @@
 </script>
 
 {#snippet closeButton(onclick: () => void)}
-	<button type="button" class="x" aria-label="Close" {onclick}>
+	<button type="button" class="x" aria-label={t('Close')} {onclick}>
 		<Icon name="close" size="1em" />
 	</button>
 {/snippet}
@@ -144,29 +144,29 @@
 			{#if feedback.kind === 'book'}
 				<p class="sub">
 					{feedback.sent
-						? 'We read every message. Mistakes you report get fixed in the next edition.'
-						: 'Glad the book helps.'}
+						? t('We read every message. Mistakes you report get fixed in the next edition.')
+						: t('Glad the book helps.')}
 				</p>
 				<div class="row">
 					<button type="button" class="pill" onclick={() => void feedback.share()}>
 						<Icon name="external" size="1em" />
-						{feedback.copied ? 'Link copied' : 'Share the books'}
+						{feedback.copied ? t('Link copied') : t('Share the books')}
 					</button>
 				</div>
 				{#if !feedback.sent}
 					<button type="button" class="link" onclick={() => feedback.openQuote()}>
-						Can we quote you on the website?
+						{t('Can we quote you on the website?')}
 					</button>
 				{/if}
 			{:else}
 				<p class="sub">
 					{feedback.sent
-						? 'We read every message. Wishes that come up often get built first.'
-						: 'Glad you like it. Your rating is saved.'}
+						? t('We read every message. Wishes that come up often get built first.')
+						: t('Glad you like it. Your rating is saved.')}
 				</p>
 				{#if !feedback.sent}
 					<button type="button" class="link" onclick={() => feedback.openWish()}>
-						Tell us what you need to learn better
+						{t('Tell us what you need to learn better')}
 					</button>
 				{/if}
 			{/if}
@@ -177,16 +177,16 @@
 			</div>
 			<p class="sub">
 					{feedback.kind === 'book'
-						? 'One tap. It helps us make the next books better.'
-						: "One tap. It's made by one person, and your rating really helps."}
+						? t('One tap. It helps us make the next books better.')
+						: t("One tap. It's made by one person, and your rating really helps.")}
 				</p>
-				<div class="stars" role="group" aria-label="Your rating" onpointerleave={() => (hover = 0)}>
+				<div class="stars" role="group" aria-label={t('Your rating')} onpointerleave={() => (hover = 0)}>
 					{#each STARS as n (n)}
 						<button
 							type="button"
 							class="star"
 							class:on={n <= hover}
-							aria-label="{n} of 5 stars — {WORDS[n]}"
+							aria-label={t('{n} of 5 stars — {word}', { n, word: t(WORDS[n]) })}
 							onpointerenter={() => (hover = n)}
 							onfocus={() => (hover = n)}
 							onblur={() => (hover = 0)}
@@ -196,7 +196,7 @@
 						</button>
 					{/each}
 				</div>
-				<div class="ends" aria-hidden="true"><span>Not good</span><span>Love it</span></div>
+				<div class="ends" aria-hidden="true"><span>{t('Not good')}</span><span>{t('Love it')}</span></div>
 		{/if}
 	</aside>
 {/if}
@@ -255,7 +255,7 @@
 
 <!-- Every PDF button opens this first: the question, and the download one
      tap away whether they answer or not. The panel is in the interface
-     language; the star card and the text boxes below are English only. -->
+     language, like the star card and the text boxes below. -->
 <Sheet bind:open={feedback.dlOpen} title={t('Your free PDF')} id="download-panel">
 	{#if feedback.dl}
 		<div class="dl">
@@ -311,7 +311,7 @@
 						{/if}
 					</span>
 					<span class="promo-body">
-						<span class="promo-k">Also free on Language Quiz</span>
+						<span class="promo-k">{t('Also free on Language Quiz')}</span>
 						<strong class="promo-hook">{p.hook}</strong>
 						<span class="promo-line">{p.line}</span>
 						<span class="promo-btn">{p.cta} <Icon name="arrowRight" size="1em" /></span>
@@ -371,14 +371,14 @@
 	<form class="form" onsubmit={submit}>
 		{#if feedback.mode === 'menu'}
 			<fieldset class="pick">
-				<legend>How do you like the site?</legend>
-				<div class="stars big" role="group" aria-label="Stars" onpointerleave={() => (hover = 0)}>
+				<legend>{t('How do you like the site?')}</legend>
+				<div class="stars big" role="group" aria-label={t('Stars')} onpointerleave={() => (hover = 0)}>
 					{#each STARS as n (n)}
 						<button
 							type="button"
 							class="star"
 							class:on={n <= (hover || feedback.rating)}
-							aria-label="{n} of 5 stars — {WORDS[n]}"
+							aria-label={t('{n} of 5 stars — {word}', { n, word: t(WORDS[n]) })}
 							aria-pressed={feedback.rating === n}
 							onpointerenter={() => (hover = n)}
 							onclick={() => (feedback.rating = n)}
@@ -386,90 +386,90 @@
 							<Icon name="star" size="2em" />
 						</button>
 					{/each}
-					<span class="word">{WORDS[hover || feedback.rating]}</span>
+					<span class="word">{WORDS[hover || feedback.rating] ? t(WORDS[hover || feedback.rating]) : ''}</span>
 				</div>
 			</fieldset>
 		{:else if feedback.rating && feedback.mode !== 'quote'}
 			<p class="given">
-				Your rating: <strong class="tnum">{feedback.rating} of 5</strong> — saved.
+				{t('Your rating:')} <strong class="tnum">{t('{n} of 5', { n: feedback.rating })}</strong> — {t('saved.')}
 			</p>
 		{/if}
 
 		{#if feedback.mode === 'quote'}
-			<label for="feedback-quote">One or two sentences about the book</label>
+			<label for="feedback-quote">{t('One or two sentences about the book')}</label>
 			<textarea
 				id="feedback-quote"
 				rows="3"
 				maxlength={QUOTE_MAX}
-				placeholder="What did it do for your German?"
+				placeholder={t('What did it do for your German?')}
 				bind:value={quote}
 			></textarea>
-			<label for="feedback-name">Your first name <span class="opt">(optional — empty shows "a reader")</span></label>
+			<label for="feedback-name">{t('Your first name')} <span class="opt">{t('(optional — empty shows "a reader")')}</span></label>
 			<input id="feedback-name" type="text" maxlength={NAME_MAX} autocomplete="given-name" bind:value={name} />
 			<label class="agree">
 				<input type="checkbox" bind:checked={quoteOk} />
-				<span>You may show this sentence, with my first name, on the website.</span>
+				<span>{t('You may show this sentence, with my first name, on the website.')}</span>
 			</label>
 		{:else if feedback.mode === 'bookLow'}
-			<label for="feedback-comment">What's missing in the book, or could be better? <span class="opt">(optional)</span></label>
+			<label for="feedback-comment">{t("What's missing in the book, or could be better?")} <span class="opt">{t('(optional)')}</span></label>
 			<textarea
 				id="feedback-comment"
 				rows="4"
 				maxlength={TEXT_MAX}
-				placeholder="Too hard, too easy, a topic you need…"
+				placeholder={t('Too hard, too easy, a topic you need…')}
 				bind:value={comment}
 			></textarea>
-			<label for="feedback-mistake">Found a mistake? Tell us what's wrong <span class="opt">(optional)</span></label>
+			<label for="feedback-mistake">{t("Found a mistake? Tell us what's wrong")} <span class="opt">{t('(optional)')}</span></label>
 			{#if feedback.code}
-				<p class="note">We know which page you came from (code {feedback.code}), so just say what's wrong.</p>
+				<p class="note">{t("We know which page you came from (code {code}), so just say what's wrong.", { code: feedback.code })}</p>
 			{/if}
 			<textarea
 				id="feedback-mistake"
 				rows="3"
 				maxlength={TEXT_MAX}
-				placeholder="Exercise 3: the answer key says…"
+				placeholder={t('Exercise 3: the answer key says…')}
 				bind:value={mistake}
 			></textarea>
 		{:else}
 			{#if feedback.mode !== 'wish'}
 				<label for="feedback-comment">
-					{feedback.mode === 'low' ? "What didn't work for you?" : 'Anything you want to tell us?'}
-					<span class="opt">(optional)</span>
+					{feedback.mode === 'low' ? t("What didn't work for you?") : t('Anything you want to tell us?')}
+					<span class="opt">{t('(optional)')}</span>
 				</label>
 				<textarea
 					id="feedback-comment"
 					rows="4"
 					maxlength={TEXT_MAX}
-					placeholder="Something confusing, broken, boring… or something you love"
+					placeholder={t('Something confusing, broken, boring… or something you love')}
 					bind:value={comment}
 				></textarea>
 			{/if}
 			<label for="feedback-wish">
-				What would help you learn German better? Tell us what you need :)
-				<span class="opt">(optional)</span>
+				{t('What would help you learn German better? Tell us what you need :)')}
+				<span class="opt">{t('(optional)')}</span>
 			</label>
 			<textarea
 				id="feedback-wish"
 				rows="4"
 				maxlength={TEXT_MAX}
-				placeholder="More listening? A topic? A game?"
+				placeholder={t('More listening? A topic? A game?')}
 				bind:value={wish}
 			></textarea>
 		{/if}
 
 		<p class="note">
 			{feedback.mode === 'quote'
-				? 'Nothing is shown before the person who makes the site reads it and chooses it.'
-				: 'Anonymous. No login needed. Only the person who makes the site reads it.'}
+				? t('Nothing is shown before the person who makes the site reads it and chooses it.')
+				: t('Anonymous. No login needed. Only the person who makes the site reads it.')}
 		</p>
 		{#if feedback.failed}
-			<p class="err" role="alert">That didn't go through. Are you online? Try once more.</p>
+			<p class="err" role="alert">{t("That didn't go through. Are you online? Try once more.")}</p>
 		{/if}
 		<button type="submit" class="send" disabled={!canSend}>
-			{feedback.sending ? 'Sending…' : 'Send'}
+			{feedback.sending ? t('Sending…') : t('Send')}
 		</button>
 		{#if feedback.mode === 'menu' && !feedback.rating}
-			<p class="note">Pick the stars first.</p>
+			<p class="note">{t('Pick the stars first.')}</p>
 		{/if}
 	</form>
 </Sheet>

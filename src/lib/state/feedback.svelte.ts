@@ -182,11 +182,12 @@ class FeedbackStore {
 	}
 
 	/**
-	 * The card's text is English only: a learner in Turkish, Arabic or
-	 * Ukrainian mode is not asked by it (yet).
+	 * The card and its panel speak every interface language (since Dec 2026;
+	 * until then only English, so all ratings came from English mode). The
+	 * rating carries `lang`, so the back office can tell them apart.
 	 */
 	private get mayShowCard(): boolean {
-		return this.available && !lang.limited && !this.card && !this.panel;
+		return this.available && !this.card && !this.panel;
 	}
 
 	/** This page load came from a printed book's code (utm_source=book). */

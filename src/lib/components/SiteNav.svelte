@@ -247,9 +247,9 @@
      the same panel (the full bar has no Feedback button of its own). -->
 {#snippet aboutDrop()}
 	{@render aboutLinks()}
-	{#if feedback.available && !lang.limited}
+	{#if feedback.available}
 		<button type="button" class="panel-row" aria-haspopup="dialog" aria-controls="feedback-panel" onclick={openFeedback}>
-			<Icon name="star" size="1em" /> Feedback
+			<Icon name="star" size="1em" /> {t('Feedback')}
 		</button>
 	{/if}
 {/snippet}
@@ -258,10 +258,10 @@
      a word under Menu; the full bar keeps it in the About dropdown
      (aboutDrop). -->
 {#snippet feedbackLink()}
-	{#if feedback.available && !lang.limited}
+	{#if feedback.available}
 		<button type="button" class="sign-in" aria-haspopup="dialog" aria-controls="feedback-panel" onclick={openFeedback}>
 			<Icon name="star" size="1em" />
-			<span class="sign-in-label">Feedback</span>
+			<span class="sign-in-label">{t('Feedback')}</span>
 		</button>
 	{/if}
 {/snippet}
@@ -430,14 +430,14 @@
 				</a>
 				<!-- "?": how this screen works (content/pageHelp), on pages that have an entry. -->
 				<PageHelp topic={page.route.id} />
-				{#if feedback.available && !lang.limited}
+				{#if feedback.available}
 					<button
 						type="button"
 						class="icon-link"
 						aria-haspopup="dialog"
 						aria-controls="feedback-panel"
-						aria-label="Feedback"
-						title="Feedback"
+						aria-label={t('Feedback')}
+						title={t('Feedback')}
 						onclick={openFeedback}
 					>
 						<Icon name="star" size="1.15em" />
