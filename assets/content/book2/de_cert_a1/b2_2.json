@@ -1299,8 +1299,8 @@
 								"answer": "Es gibt Daten. Damit arbeiten die Forscher."
 							},
 							{
-								"prompt": "Der Wetterdienst braucht die Daten. Er schreibt Warnungen. (dafür)",
-								"answer": "Der Wetterdienst braucht die Daten. Dafür schreibt er Warnungen."
+								"prompt": "Der Wetterdienst schreibt Warnungen. Er braucht die Daten. (dafür)",
+								"answer": "Der Wetterdienst schreibt Warnungen. Dafür braucht er die Daten."
 							}
 						]
 					}
@@ -1555,7 +1555,7 @@
 					"intro": "Du schreibst an eine Zeitung, weil dir in einem Artikel etwas fehlt. Lies zuerst Lenas Brief, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Lena schreibt an die Redaktion",
-						"de": "Sehr geehrte Damen und Herren, in Ihrem Artikel über das Klima fehlt mir ein wichtiger Punkt: Die Erderwärmung führt zu Dürren, und das trägt dazu bei, dass die Lebensmittel teurer werden. Darauf sollten Sie hinweisen. Bei uns im Dorf bezweifeln viele die Zahlen. Dadurch entsteht Streit. Könnten Sie die Studie noch einmal erklären? Dafür wäre ich Ihnen dankbar. Mit freundlichen Grüßen, Lena"
+						"de": "Sehr geehrte Damen und Herren, in Ihrem Artikel über das Klima fehlt mir ein wichtiger Punkt: Die Erderwärmung führt zu Dürren, und das trägt dazu bei, dass die Lebensmittel teurer werden. Darauf sollten Sie hinweisen. Bei uns im Dorf bezweifeln viele die Zahlen. Dadurch entsteht Streit. Könnten Sie die Studie noch einmal erklären? Dafür wäre ich Ihnen dankbar. Mit freundlichen Grüßen – Lena"
 					},
 					"task": {
 						"title": "Dein Leserbrief",
@@ -1584,7 +1584,7 @@
 					},
 					"checklist": [
 						"*führen zu* und *beitragen zu* verlangen den Dativ: Das führt *zu* mehr Müll, das trägt *zum* Klimaschutz bei.",
-						"*da(r)* + Präposition zeigt zurück auf den letzten Satz: Darauf, *dafür*, *dadurch* stehen oft am Satzanfang, danach folgt direkt das Verb.",
+						"*da(r)* + Präposition zeigt zurück auf den letzten Satz: *Darauf*, *dafür*, *dadurch* stehen oft am Satzanfang, danach folgt direkt das Verb.",
 						"Nach *dass* steht das Verb am Ende: …, *dass* die Meere verschmutzt *werden*."
 					]
 				}
@@ -3040,7 +3040,7 @@
 					"intro": "Du schreibst in einem Forum, was du mit viel Geld tun würdest. Lies zuerst Max’ Beitrag, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Max schreibt im Forum",
-						"de": "Hallo zusammen, wenn ich im Lotto gewinnen würde, würde ich nicht gleich kündigen. Ich würde erst einmal ein Konto für meine Eltern einrichten. Hätte ich schon früher gespielt, wäre ich heute vielleicht reich. Aber ich tue nur so, als ob ich es wüsste. Meine Wette mit Lena zeigt, dass ich meistens verliere. Trotzdem träume ich weiter. Was würdet ihr tun, wenn ihr plötzlich Millionen hättet? Viele Grüße, Max"
+						"de": "Hallo zusammen, wenn ich im Lotto gewinnen würde, würde ich nicht gleich kündigen. Ich würde erst einmal ein Konto für meine Eltern einrichten. Hätte ich schon früher gespielt, wäre ich heute vielleicht reich. Aber ich tue nur so, als ob ich es wüsste. Meine Wette mit Lena zeigt, dass ich meistens verliere. Trotzdem träume ich weiter. Was würdet ihr tun, wenn ihr plötzlich Millionen hättet? Viele Grüße – Max"
 					},
 					"task": {
 						"title": "Dein Beitrag",
@@ -4561,7 +4561,7 @@
 					"intro": "Du schreibst einer Freundin, was beim Ausflug schiefgegangen ist. Lies zuerst Lenas Nachricht, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Lena schreibt an Maya",
-						"de": "Liebe Maya, gestern war ein langer Abend. Max ist erst um halb neun auf der Hütte angekommen, nass und erschöpft. Er hätte früher anrufen sollen, aber hier gibt es keinen Empfang. Er wird sich wohl verlaufen haben, denn er hatte nur eine alte Karte. Frau Moser hat gesagt, wir hätten um drei umkehren müssen. Heute ist alles gut. Max schläft noch, und die Sonne scheint. Bis bald, deine Lena"
+						"de": "Liebe Maya, gestern war ein langer Abend. Max ist erst um halb neun auf der Hütte angekommen, nass und erschöpft. Er hätte früher anrufen sollen, aber hier gibt es keinen Empfang. Er wird sich wohl verlaufen haben, denn er hatte nur eine alte Karte. Frau Moser hat gesagt, er hätte um drei umkehren müssen. Heute ist alles gut. Max schläft noch, und die Sonne scheint. Bis bald, deine Lena"
 					},
 					"task": {
 						"title": "Deine Nachricht",
@@ -6095,7 +6095,7 @@
 					"intro": "Du erzählst einer Freundin, was man im Ort über jemanden sagt. Lies zuerst Mayas Nachricht, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Maya schreibt an Lena",
-						"de": "Liebe Lena, du glaubst nicht, was ich heute in der Bäckerei gehört habe! Der neue Nachbar soll Schriftsteller sein, aber er soll nie ein Buch geschrieben haben. Seine Frau soll weggelaufen sein. Das erzählt man sich eben im Dorf. Er selbst will nur seine Ruhe haben. Ich kenne ihn halt noch nicht. Aber ich finde, wir sollten vorsichtig sein: Er wird es schon nicht leicht gehabt haben. Hast du schon etwas gehört? Liebe Grüße, Maya"
+						"de": "Liebe Lena, du glaubst nicht, was ich heute in der Bäckerei gehört habe! Der neue Nachbar soll Schriftsteller sein, aber er soll nie ein Buch geschrieben haben. Seine Frau soll weggelaufen sein. Das erzählt man sich eben im Dorf. Er selbst will nur seine Ruhe haben. Ich kenne ihn halt noch nicht. Aber ich finde, wir sollten vorsichtig sein: Er wird es schon nicht leicht gehabt haben. Hast du schon etwas gehört? Liebe Grüße – Maya"
 					},
 					"task": {
 						"title": "Deine Nachricht",
@@ -7702,7 +7702,7 @@
 					"intro": "Du schreibst an die Stadt wegen eines Sturmschadens. Lies zuerst Frau Hubers E-Mail, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Frau Huber schreibt an die Stadtverwaltung",
-						"de": "Sehr geehrte Damen und Herren, aufgrund des Sturms am Montag liegt ein Baum auf dem Gehweg vor meinem Haus. Infolge der Sperrung der Hofstraße kommt der Bus nicht mehr bis zur Haltestelle. Anlässlich des Marktes am Samstag bitte ich um schnelle Räumung. Innerhalb dieser Woche sollte der Baum beseitigt sein. Mithilfe der Feuerwehr geht das sicher schnell. Vielen Dank für Ihre Bemühungen. Mit freundlichen Grüßen, Berta Huber"
+						"de": "Sehr geehrte Damen und Herren, aufgrund des Sturms am Montag liegt ein Baum auf dem Gehweg vor meinem Haus. Infolge der Sperrung der Hofstraße kommt der Bus nicht mehr bis zur Haltestelle. Anlässlich des Marktes am Samstag bitte ich um schnelle Räumung. Innerhalb dieser Woche sollte der Baum beseitigt sein. Mithilfe der Feuerwehr geht das sicher schnell. Vielen Dank für Ihre Bemühungen. Mit freundlichen Grüßen – Berta Huber"
 					},
 					"task": {
 						"title": "Deine E-Mail",
@@ -9201,10 +9201,10 @@
 				},
 				"write": {
 					"title": "Eine Schadensmeldung",
-					"intro": "Du schreibst an deine Versicherung, weil etwas kaputtgegangen ist. Lies zuerst Maxens Meldung, dann schreib vier eigene Sätze.",
+					"intro": "Du schreibst an deine Versicherung, weil etwas kaputtgegangen ist. Lies zuerst Max’ Meldung, dann schreib vier eigene Sätze.",
 					"model": {
 						"by": "Max schreibt an die Versicherung",
-						"de": "Sehr geehrte Damen und Herren, ich möchte einen Schaden melden. Beim Waschen kam es zu einem Wasseraustritt. Durch sofortiges Abstellen des Hahns konnte ein größerer Schaden verhindert werden. Ich stelle einen Antrag auf Erstattung der Kosten. Bei Fragen stehe ich Ihnen gern zur Verfügung. Bitte geben Sie mir Bescheid, sobald Sie entschieden haben. Mit freundlichen Grüßen, Max"
+						"de": "Sehr geehrte Damen und Herren, ich möchte einen Schaden melden. Beim Waschen kam es zu einem Wasseraustritt. Durch sofortiges Abstellen des Hahns konnte ein größerer Schaden verhindert werden. Ich stelle einen Antrag auf Erstattung der Kosten. Bei Fragen stehe ich Ihnen gern zur Verfügung. Bitte geben Sie mir Bescheid, sobald Sie entschieden haben. Mit freundlichen Grüßen – Max"
 					},
 					"task": {
 						"title": "Deine Meldung",
@@ -9317,7 +9317,7 @@
 				]
 			},
 			"words": {
-				"intro": "In Papenburg, weit im Binnenland, baut eine Werft die größten Kreuzfahrtschiffe der Welt. Jedes ist zu groß für den Fluss. Also wird er gestaut, ausgebaggert und gesperrt, und die ganze Region schaut zu.",
+				"intro": "In Papenburg, weit im Binnenland, baut eine Werft einige der größten Kreuzfahrtschiffe der Welt. Jedes ist zu groß für den Fluss. Also wird er gestaut, ausgebaggert und gesperrt, und die ganze Region schaut zu.",
 				"more": "Auch auf der Werft",
 				"groups": [
 					{
@@ -10690,7 +10690,7 @@
 					"intro": "Du leitest ein Projekt und informierst dein Team per Mail. Lies erst Jans Mail, dann schreib deine eigene.",
 					"model": {
 						"by": "Jan schreibt an das Team",
-						"de": "Liebe Kolleginnen und Kollegen, die gestern gelieferten Stahlteile lassen sich leider nicht verwenden, denn sie sind beschädigt. Der Termin für die Überführung ist deshalb kaum noch zu halten. Alle bis morgen eingehenden Rückmeldungen sammle ich in einer Liste. Das Problem lässt sich lösen, wenn wir den Zeitplan ändern. Der Auftraggeber ist informiert. Bitte schickt mir bis Donnerstag eure Vorschläge. Danke, Jan"
+						"de": "Liebe Kolleginnen und Kollegen, die gestern gelieferten Stahlteile lassen sich leider nicht verwenden, denn sie sind beschädigt. Der Termin für die Überführung ist deshalb kaum noch zu halten. Alle bis morgen eingehenden Rückmeldungen sammle ich in einer Liste. Das Problem lässt sich lösen, wenn wir den Zeitplan ändern. Der Auftraggeber ist informiert. Bitte schickt mir bis Donnerstag eure Vorschläge. Danke – Jan"
 					},
 					"task": {
 						"title": "Deine Mail",
@@ -12327,10 +12327,10 @@
 				},
 				"write": {
 					"title": "Ein Beitrag im Forum",
-					"intro": "Du schreibst in einem Forum über Schlaf. Lies erst Maxens Beitrag, dann schreib deinen eigenen.",
+					"intro": "Du schreibst in einem Forum über Schlaf. Lies erst Max’ Beitrag, dann schreib deinen eigenen.",
 					"model": {
 						"by": "Max schreibt im Schlaf-Forum",
-						"de": "Hallo zusammen, wer abends lange am Bildschirm sitzt, schläft meist schlechter. Das habe ich selbst erlebt. Was mir geholfen hat, war ein fester Rhythmus: Ich gehe jeden Abend um elf ins Bett, ob ich müde bin oder nicht. Wer das ausprobieren möchte, sollte mindestens zwei Wochen durchhalten. Ich schlafe seitdem deutlich besser. Hat jemand von euch eine andere Methode? Viele Grüße, Max"
+						"de": "Hallo zusammen, wer abends lange am Bildschirm sitzt, schläft meist schlechter. Das habe ich selbst erlebt. Was mir geholfen hat, war ein fester Rhythmus: Ich gehe jeden Abend um elf ins Bett, ob ich müde bin oder nicht. Wer das ausprobieren möchte, sollte mindestens zwei Wochen durchhalten. Ich schlafe seitdem deutlich besser. Hat jemand von euch eine andere Methode? Viele Grüße – Max"
 					},
 					"task": {
 						"title": "Dein Beitrag",
@@ -12927,7 +12927,7 @@
 				},
 				{
 					"heading": "Der Süden dagegen ist trocken",
-					"subheading": "Gegensatz oder Einräumung, und drei Formen",
+					"subheading": "Gegensatz oder Einräumung, und vier Formen",
 					"blocks": [
 						{
 							"kind": "flow",
@@ -15206,7 +15206,7 @@
 							{
 								"de": "die Gewährleistung",
 								"en": "statutory warranty",
-								"eg": "Dank der *Gewährleistung* repariert die Firma den Fön kostenlos.",
+								"eg": "Dank der *Gewährleistung* repariert die Firma den Föhn kostenlos.",
 								"pl": "die Gewährleistungen"
 							},
 							{
@@ -15352,7 +15352,7 @@
 					"intro": "Du hast ein kaputtes Gerät und fragst nach Hilfe. Lies erst Mayas Nachricht, dann schreib deine eigene.",
 					"model": {
 						"by": "Maya schreibt an das Repair Café",
-						"de": "Guten Tag, mein Toaster bräunt immer nur eine Seite. Ich habe ihn selbst nicht aufgemacht, denn ich kenne mich damit nicht aus. Hat jemand von Ihnen Zeit, sich das anzusehen? Ich habe auch ein Radio, aber das ist wohl nicht mehr zu retten. Haben Sie noch Termine frei? Falls welche da sind, komme ich am Samstag. Kuchen bringe ich gern mit. Mit freundlichen Grüßen, Maya Weber"
+						"de": "Guten Tag, mein Toaster bräunt immer nur eine Seite. Ich habe ihn selbst nicht aufgemacht, denn ich kenne mich damit nicht aus. Hat jemand von Ihnen Zeit, sich das anzusehen? Ich habe auch ein Radio, aber das ist wohl nicht mehr zu retten. Haben Sie noch Termine frei? Falls welche da sind, komme ich am Samstag. Kuchen bringe ich gern mit. Mit freundlichen Grüßen – Maya Weber"
 					},
 					"task": {
 						"title": "Deine Nachricht",
@@ -16241,7 +16241,7 @@
 						"de": "Ich fordere Sie daher auf, den Aufzug bis spätestens 15. Mai reparieren zu lassen. Andernfalls behalte ich mir vor, die Miete zu mindern."
 					},
 					{
-						"de": "Mit freundlichen Grüßen, B. Huber"
+						"de": "Mit freundlichen Grüßen – B. Huber"
 					},
 					{
 						"who": "Maya",
@@ -16681,7 +16681,7 @@
 					"intro": "Du schreibst eine formelle Beschwerde. Lies erst Frau Hubers Brief, dann schreib deinen eigenen.",
 					"model": {
 						"by": "Frau Huber schreibt an die Hausverwaltung",
-						"de": "Sehr geehrte Damen und Herren, hiermit beschwere ich mich über den defekten Aufzug in der Hofstraße 12. Trotz mehrfacher Zusagen ist er seit elf Wochen nicht repariert worden. Das ist für ältere Mieter eine Zumutung. Ich fordere Sie auf, den Mangel bis spätestens 15. Dezember zu beheben. Andernfalls behalte ich mir vor, die Miete zu mindern. Ich bitte um eine schriftliche Antwort. Mit freundlichen Grüßen, Berta Huber"
+						"de": "Sehr geehrte Damen und Herren, hiermit beschwere ich mich über den defekten Aufzug in der Hofstraße 12. Trotz mehrfacher Zusagen ist er seit elf Wochen nicht repariert worden. Das ist für ältere Mieter eine Zumutung. Ich fordere Sie auf, den Mangel bis spätestens 15. Mai zu beheben. Andernfalls behalte ich mir vor, die Miete zu mindern. Ich bitte um eine schriftliche Antwort. Mit freundlichen Grüßen – Berta Huber"
 					},
 					"task": {
 						"title": "Deine Beschwerde",

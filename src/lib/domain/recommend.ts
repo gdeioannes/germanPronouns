@@ -135,13 +135,13 @@ function practise(
 			ranked.push({
 				quiz,
 				weight: 1.5,
-				reason: t('Finished, no medal yet — eight in a row earns bronze.')
+				reason: t('Finished, no medal yet — eight right in a run of ten earns bronze.')
 			});
 		} else if (f.done && f.tier === 'bronze') {
 			ranked.push({
 				quiz,
 				weight: 1,
-				reason: t('Finished with bronze — a longer streak lifts it to silver.')
+				reason: t('Finished with bronze — pass the next step for silver.')
 			});
 		} else if (f.done && f.tier === 'silver') {
 			ranked.push({

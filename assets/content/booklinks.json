@@ -3169,7 +3169,7 @@
 			"code": "c2-11",
 			"kind": "quiz",
 			"target": "quest_c2_1_bigtext_vorstand",
-			"note": "C2 Großer Text: Aus der Vorstandssitzung",
+			"note": "C2 Großer Text: Aus der Aufsichtsratssitzung",
 			"since": "2026-10-25"
 		},
 		{
@@ -12537,6 +12537,265 @@
 			"target": "quest_c1_2_hoeren_uebersetzerin",
 			"note": "C1 Hören: Die Unsichtbare audio",
 			"since": "2026-12-03"
+		},
+		{
+			"code": "c2-85",
+			"kind": "audio",
+			"target": "quest_c2_1_lesen_wirecard",
+			"note": "C2 Lesen: Die Milliarden, die es nie gab audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-86",
+			"kind": "audio",
+			"target": "quest_c2_1_hoeren_mitbestimmung",
+			"note": "C2 Hören: Die Arbeiter im Aufsichtsrat audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-87",
+			"kind": "audio",
+			"target": "quest_c2_1_lesen_urteil",
+			"note": "C2 Lesen: Sechzig Milliarden und ein Satz audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-88",
+			"kind": "audio",
+			"target": "quest_c2_1_hoeren_plaedoyer",
+			"note": "C2 Hören: Das Plädoyer audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-89",
+			"kind": "audio",
+			"target": "quest_c2_1_lesen_champions",
+			"note": "C2 Lesen: Die Weltmarktführer, die niemand kennt audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-90",
+			"kind": "audio",
+			"target": "quest_c2_1_lesen_inflation",
+			"note": "C2 Lesen: Das Jahr, in dem Geld nichts wog audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-91",
+			"kind": "audio",
+			"target": "quest_c2_1_hoeren_karlsruhe",
+			"note": "C2 Hören: Die Richter in Rot audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-92",
+			"kind": "audio",
+			"target": "quest_c2_2_lesen_arendt",
+			"note": "C2 Lesen: Die Banalität des Bösen audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-93",
+			"kind": "audio",
+			"target": "quest_c2_2_hoeren_amtsdeutsch",
+			"note": "C2 Hören: Der Bescheid, den niemand versteht audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-94",
+			"kind": "audio",
+			"target": "quest_c2_2_lesen_fremdwort",
+			"note": "C2 Lesen: Die Männer, die den Bahnsteig erfanden audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-95",
+			"kind": "audio",
+			"target": "quest_c2_2_hoeren_kleist",
+			"note": "C2 Hören: Denken beim Reden audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-96",
+			"kind": "audio",
+			"target": "quest_c2_2_lesen_reform",
+			"note": "C2 Lesen: Der Streit um das scharfe S audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c2-97",
+			"kind": "audio",
+			"target": "quest_c2_2_lesen_dach",
+			"note": "C2 Lesen: Dreiundzwanzig Wörter für Europa audio",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-93",
+			"kind": "chapter",
+			"target": "C2.1/gericht/mehr",
+			"note": "C2.1 Ich habe Einspruch eingelegt · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-94",
+			"kind": "chapter",
+			"target": "C2.1/kreisliga/mehr",
+			"note": "C2.1 Eine herbe Niederlage · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-95",
+			"kind": "chapter",
+			"target": "C2.1/zeugnis/mehr",
+			"note": "C2.1 Er war stets bemüht · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-96",
+			"kind": "chapter",
+			"target": "C2.1/schrebergarten/mehr",
+			"note": "C2.1 Wer im Glashaus sitzt · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-97",
+			"kind": "chapter",
+			"target": "C2.1/verein/mehr",
+			"note": "C2.1 Das bedarf einer Erklärung · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-98",
+			"kind": "chapter",
+			"target": "C2.1/autobahn/mehr",
+			"note": "C2.1 Die Geschwindigkeitsbegrenzung · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-99",
+			"kind": "chapter",
+			"target": "C2.1/werkstatt/mehr",
+			"note": "C2.1 Ich habe mich verschrieben · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-100",
+			"kind": "chapter",
+			"target": "C2.1/bauernhof/mehr",
+			"note": "C2.1 So der Landwirt · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-101",
+			"kind": "chapter",
+			"target": "C2.1/hochzeit/mehr",
+			"note": "C2.1 Die Ehe ist ein Kartenhaus · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-102",
+			"kind": "chapter",
+			"target": "C2.1/talkshow/mehr",
+			"note": "C2.1 In einem Satz · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-103",
+			"kind": "chapter",
+			"target": "C2.1/digital/mehr",
+			"note": "C2.1 Unsere Stadt ist digital · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c21-104",
+			"kind": "chapter",
+			"target": "C2.1/tasse/mehr",
+			"note": "C2.1 Die blaue Tasse · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-93",
+			"kind": "chapter",
+			"target": "C2.2/philosophie/mehr",
+			"note": "C2.2 Ausgerechnet heute · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-94",
+			"kind": "chapter",
+			"target": "C2.2/anspielung/mehr",
+			"note": "C2.2 Es ist schon spät · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-95",
+			"kind": "chapter",
+			"target": "C2.2/schlagloch/mehr",
+			"note": "C2.2 In Angriff nehmen · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-96",
+			"kind": "chapter",
+			"target": "C2.2/berater/mehr",
+			"note": "C2.2 De facto obsolet · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-97",
+			"kind": "chapter",
+			"target": "C2.2/studie/mehr",
+			"note": "C2.2 Es ist davon auszugehen · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-98",
+			"kind": "chapter",
+			"target": "C2.2/knoellchen/mehr",
+			"note": "C2.2 Ist binnen zwei Wochen zu entrichten · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-99",
+			"kind": "chapter",
+			"target": "C2.2/antiquitaeten/mehr",
+			"note": "C2.2 Er soll es gewusst haben · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-100",
+			"kind": "chapter",
+			"target": "C2.2/hafen/mehr",
+			"note": "C2.2 Das lässt sich lösen · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-101",
+			"kind": "chapter",
+			"target": "C2.2/streit/mehr",
+			"note": "C2.2 Da irren Sie sich gewaltig · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-102",
+			"kind": "chapter",
+			"target": "C2.2/wien/mehr",
+			"note": "C2.2 Marillen im Jänner · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-103",
+			"kind": "chapter",
+			"target": "C2.2/rezension/mehr",
+			"note": "C2.2 Lässt sich als Warnung deuten · mehr",
+			"since": "2026-12-04"
+		},
+		{
+			"code": "c22-104",
+			"kind": "chapter",
+			"target": "C2.2/einbuergerung/mehr",
+			"note": "C2.2 Zwischen den Zeilen · mehr",
+			"since": "2026-12-04"
 		}
 	]
 }

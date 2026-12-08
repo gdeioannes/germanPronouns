@@ -1016,7 +1016,7 @@
 						{#each lines as l (l.label)}<span><b lang="de">{l.label}</b><i></i>/ {l.max}</span>{/each}
 						<span class="sum"><b>{c.german ? 'Gesamt' : t('Total')}</b><i></i>/ {max}</span>
 					</p>
-					<p class="rule">{c.german ? `Zähl deine richtigen Antworten mit den Lösungen auf Seite ${keyPage}. ${Math.ceil(max * 0.75)} oder mehr: weiter. Weniger: Wiederhol morgen nur den Teil, in dem du die meisten Punkte verloren hast, auf Papier oder in der App, und mach dann trotzdem weiter. Wiederhol nie ein ganzes Kapitel.` : t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage, pass: Math.ceil(max * 0.75) })}</p>
+					<p class="rule">{c.german ? `Zähl deine richtigen Antworten mit den Lösungen auf Seite ${keyPage + Math.floor(i / 2)}. ${Math.ceil(max * 0.75)} oder mehr: weiter. Weniger: Wiederhol morgen nur den Teil, in dem du die meisten Punkte verloren hast, auf Papier oder in der App, und mach dann trotzdem weiter. Wiederhol nie ein ganzes Kapitel.` : t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage: keyPage + Math.floor(i / 2), pass: Math.ceil(max * 0.75) })}</p>
 				</div>
 				{@render foot(p + 9, c)}
 			</section>
@@ -1055,7 +1055,7 @@
 				</ul>
 			</div>
 			<div class="next">
-				<p>{c.german ? t('Fertig? Hak ab, was du kannst. Prüf jede Seite mit ihrem Code oder mit den Lösungen auf Seite {keyPage}. Kreise ein, was falsch war, und übe es in einer Woche noch einmal.', { keyPage }) : t('Done? Tick what you can. Check each page with its code, or with the answers on page {keyPage}. Circle what you got wrong and come back to it in a week.', { keyPage })}</p>
+				<p>{c.german ? t('Fertig? Hak ab, was du kannst. Prüf jede Seite mit ihrem Code oder mit den Lösungen auf Seite {keyPage}. Kreise ein, was falsch war, und übe es in einer Woche noch einmal.', { keyPage: keyPage + Math.floor(i / 2) }) : t('Done? Tick what you can. Check each page with its code, or with the answers on page {keyPage}. Circle what you got wrong and come back to it in a week.', { keyPage: keyPage + Math.floor(i / 2) })}</p>
 				<p class="app-line"><span class="phone" aria-hidden="true"></span>{c.german ? 'Alle Übungen dieses Kapitels gibt es auch als kurze Quizze in der App: Scann einen Seiten-Code und wähl App.' : t('Every exercise of this chapter is also a short quiz in the app: scan any page code and choose App.')}</p>
 				{#if pages[c.id]?.woerter}<p class="chapter-url">{c.german ? 'Das ganze Kapitel in der App' : t('The whole chapter in the app')}: <a href={pages[c.id]!.woerter!.url}>{shortUrl(pages[c.id]!.woerter!.url)}</a></p>{/if}
 			</div>
@@ -1755,6 +1755,8 @@
 	.guided .extra.roomy-3 .photo.band img { aspect-ratio: 2 / 1; }
 	.extra.tight .photo.band img { aspect-ratio: 6 / 1; }
 	.extra.tight .photo.band { margin-bottom: 2.5mm; }
+	/* The flat band starts higher on the page: keep the code's label off its top edge. */
+	.extra.coded.tight .photo.band { margin-top: 6mm; }
 	.guided .toc li { padding: 1.15mm 0; }
 	.flow.with-photo { display: block; }
 	.flow.with-photo > :global(*) { margin-bottom: 3mm; }

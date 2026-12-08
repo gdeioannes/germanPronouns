@@ -207,7 +207,7 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 			},
 			{
 				title: 'Read online or download',
-				text: '"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 25 to 36 MB.'
+				text: '"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 45 to 55 MB.'
 			},
 			{
 				title: 'Book and app together',
@@ -305,8 +305,8 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 				text: 'Every check is kept here, newest first, with how many words you gained since the one before. One a month shows your progress best.'
 			},
 			{
-				title: 'Coming later',
-				text: 'A placement test of grammar, reading and listening will join the word check on this page.'
+				title: 'The placement test',
+				text: 'Words, grammar, reading and listening, each part adapting as you go. You get the sub-level to start at, and one tap sets your deck there.'
 			}
 		]
 	},

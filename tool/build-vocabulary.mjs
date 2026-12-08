@@ -81,6 +81,13 @@ const OVERRIDES = {
 	'Entschuldigung|excuse me, sorry': { kind: 'word' },
 	Liebe: { kind: 'word' },
 	Lieber: { kind: 'word' },
+	// A Swiss greeting (C2.2 country variants), not a noun.
+	Grüezi: { kind: 'word' },
+	// "die Bank · die Bank" (bench · bank) is a pair, so the book's plural is not read: the bench is Bänke.
+	'Bank|bench': { article: 'die', plural: 'Bänke' },
+	// A step of the C2.2 apposition diagram (mit Dr. Weber, der Leiterin), not a word to learn.
+	'der mit Dr. Weber': { drop: true },
+	'mit Dr. Weber': { drop: true },
 	'Klempner-Witz': { drop: true },
 	einen: { drop: true },
 	Antecedent: { drop: true },
@@ -402,7 +409,7 @@ const bookPath = join(root, 'assets/content/book2', courseId, `${level.toLowerCa
 const bookArt = new Map();
 /** The cards the quizzes gave; every later one comes from the book and follows the book. */
 const fromQuizzes = new Set(cards.values());
-if (/^(A|B1|B2|C1)/.test(level) && existsSync(bookPath)) {
+if (/^(A|B1|B2|C1|C2)/.test(level) && existsSync(bookPath)) {
 	const book = JSON.parse(readFileSync(bookPath, 'utf8'));
 	const known = new Set(bundle.quizzes.map((q) => q.id));
 	for (const c of book.chapters) {

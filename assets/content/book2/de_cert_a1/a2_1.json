@@ -2484,7 +2484,7 @@
 					"intro": "A postcard is short: where you are, how you got there, one thing that happened. Read Maya’s card to Max, then write your own from a trip.",
 					"model": {
 						"by": "Maya schreibt an Max",
-						"de": "Lieber Max, ich bin jetzt in Binz! Ich bin mit dem Zug gefahren, aber in Stralsund bin ich eingeschlafen. Jetzt bin ich am Meer. Heute bin ich geschwommen. Das Wasser ist kalt! Viele Grüße, Maya",
+						"de": "Lieber Max, ich bin jetzt in Binz! Ich bin mit dem Zug gefahren, aber in Stralsund bin ich eingeschlafen. Jetzt bin ich am Meer. Heute bin ich geschwommen. Das Wasser ist kalt! Viele Grüße – Maya",
 						"en": "Dear Max, I am in Binz now! I came by train, but in Stralsund I fell asleep. Now I am by the sea. Today I went swimming. The water is cold! Best wishes, Maya"
 					},
 					"task": {
@@ -2492,7 +2492,7 @@
 						"instruction": "A card from a trip, five lines.",
 						"kind": "gaps",
 						"note": "Your own text: read it against the three points under the lines.",
-						"model": "Liebe Anna, ich bin jetzt in Hamburg! Ich bin mit dem Bus gefahren. Heute bin ich am Hafen spazieren gegangen. Viele Grüße, Tom",
+						"model": "Liebe Anna, ich bin jetzt in Hamburg! Ich bin mit dem Bus gefahren. Heute bin ich am Hafen spazieren gegangen. Viele Grüße – Tom",
 						"items": [
 							{
 								"before": "Liebe / Lieber",
@@ -2689,7 +2689,7 @@
 						"de": "Keine Ahnung. Aber du kannst ja herkommen. Hier ist es sehr schön."
 					}
 				],
-				"en": "Lena: Maya! Where are you? I’ve arrived in Binz. You’re not here! · Maya: I don’t know. I got on the train, we set off, and I went for a coffee. · Lena: And then? · Maya: Then I fell asleep. I woke up in Stralsund. I went back, but our carriage was gone! · Lena: Oh no. The train splits in Stralsund. One part goes to Binz, one part goes to Sassnitz. · Maya: A train can do that? Why didn’t you say so? · Lena: I did say so! You didn’t listen. Where are you now? · Maya: By the sea. I got off and ran to the beach. I’m sitting in a beach chair. With a fish roll. · Lena: And my suitcase? My suitcase travelled with you too! · Maya: Yes. It’s here as well. Luckily there were sunglasses in your suitcase. · Lena: Maya. How far is it from Sassnitz to Binz? · Maya: No idea. But you can make the trip yourself. It’s lovely here.",
+				"en": "Lena: Maya! Where are you? I’ve arrived in Binz. You’re not here! · Maya: I don’t know. I got on the train, we set off, and I went for a coffee. · Lena: And then? · Maya: Then I fell asleep. I woke up in Stralsund. I went back, but our carriage was gone! · Lena: Oh no. The train splits in Stralsund. One part goes to Binz, one part goes to Sassnitz. · Maya: A train can do that? Why didn’t you say so? · Lena: I did say so! You didn’t listen. Where are you now? · Maya: By the sea. I got off and ran to the beach. I’m sitting in a beach chair. With a fish roll. · Lena: And my suitcase? My suitcase travelled with you too! · Maya: Yes. It’s here as well. Luckily there were sunglasses in your suitcase. · Lena: Maya. How far is it from Sassnitz to Binz? · Maya: No idea. But you can just come here. It’s lovely here.",
 				"fact": "The *Strandkorb* was invented in 1882 in Rostock, for a lady who wanted to sit on the beach out of the wind. It has been the Baltic’s furniture ever since, with a little hood, footrests, and a key from the man at the kiosk.",
 				"tasks": [
 					{
@@ -3258,7 +3258,7 @@
 							"text": "In every short past form, *ich* and *er* look the same, with no ending: ich *war*, er *war*; ich *hatte*, sie *hatte*."
 						}
 					],
-					"fact": "Nuremberg’s toy fair, the *Spielwarenmesse*, is the largest of its kind in the world. The toy trade there goes back to the Middle Ages, when the city’s craftsmen were making tin soldiers for half of Europe.",
+					"fact": "Nuremberg’s toy fair, the *Spielwarenmesse*, is the largest of its kind in the world. The toy trade there goes back to the Middle Ages, when the city already had its own doll makers; centuries later its tin soldiers went to half of Europe.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -4756,7 +4756,7 @@
 						},
 						{
 							"kind": "table",
-							"title": "Wer? Wem? Was?",
+							"title": "Wer? Wen? Wem?",
 							"head": [
 								{
 									"text": "question",
@@ -5269,7 +5269,7 @@
 					"intro": "At the lost-property office you have to say what you lost, where, when, what it looks like and whose it is. Read Max’s message, then write one for something you have lost.",
 					"model": {
 						"by": "Max schreibt an das Fundbüro",
-						"de": "Guten Tag, ich habe am Montag einen Regenschirm verloren, in der Straßenbahn, Linie 4. Er ist schwarz und sehr groß. Er gehört meinem Vater. Haben Sie ihn gefunden? Viele Grüße, Max",
+						"de": "Guten Tag, ich habe am Montag einen Regenschirm verloren, in der Straßenbahn, Linie 4. Er ist schwarz und sehr groß. Er gehört meinem Vater. Haben Sie ihn gefunden? Viele Grüße – Max",
 						"en": "Hello, on Monday I lost an umbrella, on the tram, line 4. It is black and very big. It belongs to my father. Have you found it? Best wishes, Max"
 					},
 					"task": {
@@ -9056,7 +9056,7 @@
 							"cols": 3
 						}
 					],
-					"fact": "A *Wunschzettel* is the list a German child writes to the Christkind and leaves on the windowsill. It disappears during the night, and in the post office of the village of Himmelpfort, volunteers answer the letters that arrive from all over the country.",
+					"fact": "A *Wunschzettel* is the list a German child writes to the Christkind and leaves on the windowsill. It disappears during the night, and in the post office of the village of Himmelstadt, volunteers answer the letters that arrive from all over the country.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right sentence.",
@@ -12105,7 +12105,7 @@
 						},
 						{
 							"before": "Inge hat Berlin 1961 verlassen.",
-							"after": "hat Frau Huber sie nicht gesehen.",
+							"after": "wohnt sie in Wien.",
 							"answer": "Seitdem"
 						},
 						{
@@ -15341,7 +15341,7 @@
 					},
 					{
 						"who": "Mann",
-						"de": "Köln hat früher angefangen. Aber Ulm war schneller fertig. Vier Jahre! Das sagt man jedenfalls in Ulm."
+						"de": "Köln hat früher angefangen. Aber Ulm war schneller fertig. Über hundert Jahre schneller! Das sagt man jedenfalls in Ulm."
 					},
 					{
 						"de": "Oben. Die Stadt ist klein, der Wind ist stark, und Max kann nicht mehr sprechen."
@@ -15374,7 +15374,7 @@
 						"de": "Komm, Max. Wir gehen, bevor der Mann das hört."
 					}
 				],
-				"en": "Max: 768 steps, and two hundred still to go! Cologne Cathedral is much nicer. And bigger. · Mann: Bigger? This tower is higher! A hundred and sixty-one metres! Cologne Cathedral only has a hundred and fifty-seven. · Max: But Cologne has two towers. · Mann: Yes, because one wasn’t enough. · Maya: Which is older? · Mann: Cologne started earlier. But Ulm was finished quicker. Four years! That’s what they say in Ulm, anyway. · At the top. The town is small, the wind is strong, and Max can’t speak any more. · Maya: Well? Is that as nice as Cologne? · Max: It’s … just as high … as a heart attack. · Maya: Which house is that down there, the little one? · Max: That one? That’s the café. There’s cake there. It’s better than any tower. · A child comes up the last flight, not tired at all. · Kind: Daddy, the towers in Cologne were higher, though. · Maya: Come on, Max. Let’s go, before the man hears that.",
+				"en": "Max: 768 steps, and two hundred still to go! Cologne Cathedral is much nicer. And bigger. · Mann: Bigger? This tower is higher! A hundred and sixty-one metres! Cologne Cathedral only has a hundred and fifty-seven. · Max: But Cologne has two towers. · Mann: Yes, because one wasn’t enough. · Maya: Which is older? · Mann: Cologne started earlier. But Ulm was finished quicker. More than a hundred years quicker! That’s what they say in Ulm, anyway. · At the top. The town is small, the wind is strong, and Max can’t speak any more. · Maya: Well? Is that as nice as Cologne? · Max: It’s … just as high … as a heart attack. · Maya: Which house is that down there, the little one? · Max: That one? That’s the café. There’s cake there. It’s better than any tower. · A child comes up the last flight, not tired at all. · Kind: Daddy, the towers in Cologne were higher, though. · Maya: Come on, Max. Let’s go, before the man hears that.",
 				"fact": "Ulm’s minster tower is 161.5 metres, and it only reached that height in 1890, after building had stopped for three hundred years. The town’s other pride is a sparrow on the roof: the *Ulmer Spatz*, who taught its builders to carry a beam lengthways through the gate.",
 				"tasks": [
 					{
@@ -16014,7 +16014,7 @@
 							"cols": 3
 						}
 					],
-					"fact": "Hamburg’s *Hafenrundfahrt* leaves from the Landungsbrücken every few minutes. The harbour has been a free port for centuries, and its founding date, 7 May 1189, comes from a document known to be a fake. Hamburg throws the birthday party anyway.",
+					"fact": "Hamburg’s *Hafenrundfahrt* leaves from the Landungsbrücken every few minutes. The harbour counts its birthday from 7 May 1189, the date on a charter that is known to be a fake. Hamburg throws the birthday party anyway.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -16782,7 +16782,7 @@
 					"intro": "Maya’s e-mail went to everyone, her boss too. Answer it as a friend: your weekend in order, and why it was good.",
 					"model": {
 						"by": "Lena antwortet",
-						"de": "Liebe Maya, dein Wochenende war toll! Aber du hast die E-Mail an alle geschickt, auch an deinen Chef. Ich war am Samstag zu Hause, weil es geregnet hat. Zuerst habe ich gelesen, dann habe ich gekocht. Bist du jetzt wirklich krank? Liebe Grüße, Lena",
+						"de": "Liebe Maya, dein Wochenende war toll! Aber du hast die E-Mail an alle geschickt, auch an deinen Chef. Ich war am Samstag zu Hause, weil es geregnet hat. Zuerst habe ich gelesen, dann habe ich gekocht. Bist du jetzt wirklich krank? Liebe Grüße – Lena",
 						"en": "Dear Maya, your weekend was great! But you sent the e-mail to everyone, your boss too. I was at home on Saturday because it rained. First I read, then I cooked. Are you really ill now? Love, Lena"
 					},
 					"task": {
@@ -16939,10 +16939,10 @@
 						"de": "Von: Maya. An: Alle. Betreff: Mein Wochenende!"
 					},
 					{
-						"de": "Liebe Lena, das Wochenende war toll! Zuerst sind wir am Samstag zum Fischmarkt gegangen, weil man dort so gut frühstücken kann. Dann haben wir eine Hafenrundfahrt gemacht."
+						"de": "Liebe Lena, das Wochenende war toll! Zuerst sind wir am Samstag ins Konzert gegangen. Dann sind wir am Sonntag ganz früh zum Fischmarkt gegangen, weil man dort so gut frühstücken kann."
 					},
 					{
-						"de": "Danach sind wir ins Konzert gegangen. Am Montag gehe ich nicht ins Büro, weil ich krank bin. Das stimmt natürlich nicht! Aber niemand merkt etwas. Mein Chef weiß nichts, er ist nie da. Alle machen hier, was sie wollen. Bis bald, Maya."
+						"de": "Danach haben wir eine Hafenrundfahrt gemacht. Am Montag gehe ich nicht ins Büro, weil ich krank bin. Das stimmt natürlich nicht! Aber niemand merkt etwas. Mein Chef weiß nichts, er ist nie da. Alle machen hier, was sie wollen. Bis bald – Maya."
 					},
 					{
 						"de": "Zwei Minuten später, Antwort von Nora:"
@@ -16970,7 +16970,7 @@
 						"de": "P.S. Ich war am Samstag auch im Konzert. Reihe 5. Ich habe Sie gesehen."
 					}
 				],
-				"en": "From: Maya. To: Everyone. Subject: My weekend! · Dear Lena, the weekend was great! First on Saturday we went to the fish market, because you can have such a good breakfast there. Then we took a harbour tour. · After that we went to a concert. On Monday I’m not going to the office, because I’m ill. That’s not true, of course! But no one notices anything. My boss knows nothing, he’s never there. Everyone here does as they please. See you soon, Maya. · Two minutes later, a reply from Nora: · Nora: Maya? You’ve sent that to everyone. To EVERYONE. Including the boss. · Five minutes later, a reply from Jan in accounting: · Jan: Which concert? Is the Elbphilharmonie good? Just asking. · And then, at nine in the evening, the reply from the boss: · Chef: Dear Maya, get well soon! Since you’ll be ill on Monday, please come in early on Tuesday. You’ll then do something new: from now on, you’ll write all our emails to everyone. You have talent. · Chef: P.S. I was at the concert on Saturday too. Row 5. I saw you.",
+				"en": "From: Maya. To: Everyone. Subject: My weekend! · Dear Lena, the weekend was great! First on Saturday we went to a concert. Then very early on Sunday we went to the fish market, because you can have such a good breakfast there. · After that we took a harbour tour. On Monday I’m not going to the office, because I’m ill. That’s not true, of course! But no one notices anything. My boss knows nothing, he’s never there. Everyone here does as they please. See you soon, Maya. · Two minutes later, a reply from Nora: · Nora: Maya? You’ve sent that to everyone. To EVERYONE. Including the boss. · Five minutes later, a reply from Jan in accounting: · Jan: Which concert? Is the Elbphilharmonie good? Just asking. · And then, at nine in the evening, the reply from the boss: · Chef: Dear Maya, get well soon! Since you’ll be ill on Monday, please come in early on Tuesday. You’ll then do something new: from now on, you’ll write all our emails to everyone. You have talent. · Chef: P.S. I was at the concert on Saturday too. Row 5. I saw you.",
 				"fact": "The Elbphilharmonie opened in 2017 on top of an old harbour warehouse. It was seven years late and cost about ten times the first plan, and Hamburg complained loudly until the first concert, then queued for tickets.",
 				"tasks": [
 					{
@@ -16995,7 +16995,7 @@
 									"ins Konzert"
 								],
 								"after": "gegangen.",
-								"answer": "zum Fischmarkt"
+								"answer": "ins Konzert"
 							},
 							{
 								"before": "Am Montag ist Maya",

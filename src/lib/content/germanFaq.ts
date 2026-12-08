@@ -528,7 +528,7 @@ const FIRST_FAQ: FaqEntry[] = [
 				h: 'Is there a reason?',
 				p: [
 					'The verb-at-the-end order is old: it is how Germanic clauses were built long ago, and German kept it in its subordinate clauses where English gave it up. The upside is that a German listener always knows where the verb will be.',
-					'Mark Twain joked in 1880 that a German writer dives into a sentence and is not seen again “till he emerges on the other side of his Atlantic with his verb in his mouth”. Interpreters really do wait for it: translating German live, they often have to hold a whole sentence in their heads until the verb arrives.'
+					'Mark Twain joked in 1889 that a German writer dives into a sentence and is not seen again “till he emerges on the other side of his Atlantic with his verb in his mouth”. Interpreters really do wait for it: translating German live, they often have to hold a whole sentence in their heads until the verb arrives.'
 				]
 			}
 		],

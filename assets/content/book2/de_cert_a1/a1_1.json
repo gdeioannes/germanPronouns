@@ -3861,7 +3861,7 @@
 					},
 					{
 						"de": "der Verkäufer",
-						"pl": "-",
+						"pl": "die Verkäufer",
 						"en": "seller",
 						"x": 14,
 						"y": 31,
@@ -6132,7 +6132,7 @@
 							]
 						}
 					],
-					"fact": "*Wohngemeinschaft*, WG for short: a flat shared by people who are not a family. Half of all students in Germany live in one, and the fridge has a shelf per person.",
+					"fact": "*Wohngemeinschaft*, WG for short: a flat shared by people who are not a family. About a third of all students in Germany live in one, and the fridge has a shelf per person.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -7874,9 +7874,9 @@
 							"answer": "Bruder"
 						},
 						{
-							"before": "Mia ist meine",
+							"before": "Gisela ist meine",
 							"after": ".",
-							"answer": "Schwester"
+							"answer": "Oma"
 						},
 						{
 							"before": "Peter ist mein",
@@ -10372,7 +10372,7 @@
 					},
 					{
 						"who": "Frau",
-						"de": "Die Brauhäuser sind in der Altstadt, am Fluss. Gehen Sie über die Brücke und dann links. Sind Sie aus England?"
+						"de": "Die Brauhäuser sind in der Altstadt, am Fluss. Gehen Sie zum Rhein und dann rechts. Sind Sie aus England?"
 					},
 					{
 						"who": "Maya",
@@ -10394,7 +10394,7 @@
 						"de": "Am Abend schreibt Maya an Lena: „Ich bin im Brauhaus. Der Dom ist groß, die Brücke ist voll, und das Bier ist wirklich klein. Das dritte Glas ist auf dem Tisch. Oder das vierte.“"
 					}
 				],
-				"en": "Maya: Excuse me, where is the cathedral? · Woman: The cathedral? You're at the station. The cathedral is right here, behind the station. Do you see the towers? · Maya: Oh. Yes. Thanks! And the bridge with the padlocks? · Woman: The Hohenzollern Bridge. It's next to the cathedral, on the Rhine. Five minutes. · Maya: And a brewery pub? Lena says I have to drink Kölsch. · Woman: The brewery pubs are in the old town, by the river. Go over the bridge and then left. Are you from England? · Maya: From Canada. I live in Berlin. · Woman: Berlin! Then you know: in Cologne the beer is small, but the people are big. · Maya: Pardon? · Woman: A joke. The glass holds only 0.2 litres. Have fun in Cologne! · In the evening Maya writes to Lena: “I'm in the brewery pub. The cathedral is big, the bridge is full, and the beer really is small. The third glass is on the table. Or the fourth.”",
+				"en": "Maya: Excuse me, where is the cathedral? · Woman: The cathedral? You're at the station. The cathedral is right here, behind the station. Do you see the towers? · Maya: Oh. Yes. Thanks! And the bridge with the padlocks? · Woman: The Hohenzollern Bridge. It's next to the cathedral, on the Rhine. Five minutes. · Maya: And a brewery pub? Lena says I have to drink Kölsch. · Woman: The brewery pubs are in the old town, by the river. Go to the Rhine and then right. Are you from England? · Maya: From Canada. I live in Berlin. · Woman: Berlin! Then you know: in Cologne the beer is small, but the people are big. · Maya: Pardon? · Woman: A joke. The glass holds only 0.2 litres. Have fun in Cologne! · In the evening Maya writes to Lena: “I'm in the brewery pub. The cathedral is big, the bridge is full, and the beer really is small. The third glass is on the table. Or the fourth.”",
 				"fact": "The cathedral took 632 years to build, from 1248 to 1880. The station was then built right next to it, so the first thing every traveller sees in Cologne is the Dom, whether they want to or not.",
 				"tasks": [
 					{
@@ -10557,7 +10557,7 @@
 							]
 						}
 					],
-					"fact": "*Kölsch* is the beer and the dialect. A real Cologne local greets you with *Jot* for *gut*, and the carnival in February is the one week the whole city is *jeck*, crazy.",
+					"fact": "*Kölsch* is the beer and the dialect. A real Cologne local says *Jot* for *gut*, and the carnival in February is the one week the whole city is *jeck*, crazy.",
 					"check": {
 						"title": "Mini-Check",
 						"instruction": "Circle the right word.",
@@ -11309,7 +11309,7 @@
 				}
 			},
 			"listen": {
-				"intro": "The market seller's prices and every line of Maya's day in Cologne, read aloud. Listen to the directions, then say them back: über die Brücke, dann links."
+				"intro": "The market seller's prices and every line of Maya's day in Cologne, read aloud. Listen to the directions, then say them back: zum Rhein, dann rechts."
 			},
 			"speak": {
 				"intro": "Open the code and tell the tutor where you are right now and where you were today: five places, with im, in der, am, beim. Then ask it the way to the station."
@@ -11744,7 +11744,7 @@
 				"tasks": [
 					{
 						"title": "Wer ist das?",
-						"instruction": "Maya or the man? Write M or the man's country.",
+						"instruction": "Maya or the man? Circle the right one.",
 						"kind": "circle",
 						"cols": 1,
 						"items": [
@@ -13568,7 +13568,7 @@
 								[
 									"S",
 									"Samuel",
-									"Stuttgart"
+									"Salzwedel"
 								],
 								[
 									"Z",
@@ -13641,7 +13641,7 @@
 							}
 						]
 					},
-					"fact": "The spelling alphabet was changed in 2022 because the old one, from 1934, still carried the Nazi-era edits: *N wie Nordpol* had replaced *N wie Nathan*. The new list uses city names and offends nobody."
+					"fact": "The spelling alphabet was changed in 2022 because the old one still carried changes made in 1934, under the Nazis: *N wie Nordpol* had replaced *N wie Nathan*. The new list uses city names and offends nobody."
 				}
 			],
 			"document": {
@@ -13833,7 +13833,7 @@
 				},
 				{
 					"title": "Am Telefon",
-					"instruction": "Spell each name the phone way, with the new city list (Aachen, Berlin, Chemnitz, Düsseldorf, Essen, Frankfurt, Hamburg, Köln, Leipzig, München, Nürnberg, Rostock, Stuttgart, Unna).",
+					"instruction": "Spell each name the phone way, with the new city list (Aachen, Berlin, Chemnitz, Düsseldorf, Essen, Frankfurt, Hamburg, Köln, Leipzig, München, Nürnberg, Rostock, Tübingen, Unna, Xanten).",
 					"kind": "write",
 					"cols": 1,
 					"items": [
@@ -13847,7 +13847,7 @@
 						},
 						{
 							"prompt": "KURT",
-							"answer": "Köln – Unna – Rostock – Stuttgart"
+							"answer": "Köln – Unna – Rostock – Tübingen"
 						}
 					]
 				},
@@ -14115,7 +14115,7 @@
 				}
 			},
 			"listen": {
-				"intro": "A dictation: twelve sentences about a person, read slowly, and every line of the Bürgeramt scene. Write the sentences, then check them against the key."
+				"intro": "A dictation: short sentences about a person, read slowly, and every line of the Bürgeramt scene. Write the sentences, then check them against the key."
 			},
 			"speak": {
 				"intro": "Open the code and spell your name, your street and your city to the tutor, letter by letter and then the phone way. It spells a name back and you write it."
@@ -14518,7 +14518,7 @@
 			},
 			"reading": {
 				"title": "Zwei Kaffee, eine Torte, ein Problem",
-				"intro": "Maya is in Leipzig for the day. In the oldest café in town she meets the one thing nobody warned her about: the cake counter.",
+				"intro": "Maya is in Leipzig for the day. In one of the best-known cafés in town she meets the one thing nobody warned her about: the cake counter.",
 				"photos": [
 					{
 						"photo": "b2_cafe_quiche",
@@ -14532,7 +14532,7 @@
 				"lines": [
 					{
 						"who": "Kellner",
-						"de": "Guten Tag. Ist hier noch frei? Ja? Bitte sehr. Was möchten Sie?"
+						"de": "Guten Tag. Ein Platz am Fenster ist noch frei. Bitte sehr. Was möchten Sie?"
 					},
 					{
 						"who": "Maya",
@@ -14582,7 +14582,7 @@
 						"de": "Sehr gut. Ich komme morgen wieder. Für die Schokoladentorte."
 					}
 				],
-				"en": "Waiter: Hello. Is this seat free? Yes? Here you are. What would you like? · Maya: A coffee, please. With milk, no sugar. · Waiter: A Milchkaffee. And something to eat? The cakes are at the front, at the counter. · Maya: I see them. Twelve cakes. I have a problem. · Waiter: Everyone has that problem. My tip: the cheesecake. Or the chocolate cake. Or both. · Maya: A slice of cheesecake, please. And a glass of water. · Waiter: Certainly. The water costs nothing, this is Leipzig. · Twenty minutes later. · Maya: The bill, please! · Waiter: One Milchkaffee, three fifty. One slice of cheesecake, three fifty. That comes to seven euros. · Maya: Eight, please. Keep the change. · Waiter: Thank you! And? The cake? · Maya: Very good. I'll come back tomorrow. For the chocolate cake.",
+				"en": "Waiter: Hello. A seat by the window is still free. Here you are. What would you like? · Maya: A coffee, please. With milk, no sugar. · Waiter: A Milchkaffee. And something to eat? The cakes are at the front, at the counter. · Maya: I see them. Twelve cakes. I have a problem. · Waiter: Everyone has that problem. My tip: the cheesecake. Or the chocolate cake. Or both. · Maya: A slice of cheesecake, please. And a glass of water. · Waiter: Certainly. The water costs nothing, this is Leipzig. · Twenty minutes later. · Maya: The bill, please! · Waiter: One Milchkaffee, three fifty. One slice of cheesecake, three fifty. That comes to seven euros. · Maya: Eight, please. Keep the change. · Waiter: Thank you! And? The cake? · Maya: Very good. I'll come back tomorrow. For the chocolate cake.",
 				"fact": "In Germany you say the total you want to pay, tip included: *Acht, bitte* on a bill of seven. Five to ten per cent is normal. Leaving coins on the table is not done.",
 				"tasks": [
 					{
@@ -15344,7 +15344,7 @@
 							},
 							{
 								"de": "Hunger haben · Durst haben",
-								"en": "to be hungry · thirsty",
+								"en": "to be hungry · to be thirsty",
 								"eg": "Ich *habe Hunger* und *Durst*."
 							}
 						]
@@ -15929,7 +15929,7 @@
 				"lines": [
 					{
 						"who": "Maya",
-						"de": "Lena, das ist nicht ein Laden. Das ist eine Stadt."
+						"de": "Lena, das ist kein Laden. Das ist eine Stadt."
 					},
 					{
 						"who": "Lena",
@@ -17325,7 +17325,7 @@
 				],
 				"lines": [
 					{
-						"de": "VERMISST! Unsere Katze Mimi. Mimi ist drei Jahre alt, klein und grau. Sie hat grüne Augen und einen weißen Fuß. Sie ist sehr freundlich, aber sie hat Angst vor Hunden. Mimi wohnt in der Husemannstraße 12, vierter Stock. Sie ist seit Montag weg. Ihr Lieblingsessen ist Fisch. Haben Sie Mimi gesehen? Bitte melden: Lena, 0176 23 18 90. Danke!"
+						"de": "VERMISST! Unsere Katze Mimi. Mimi ist drei Jahre alt, klein und grau. Sie hat grüne Augen und einen weißen Fuß. Sie ist sehr freundlich, aber sie hat Angst vor Hunden. Mimi wohnt in der Hofstraße 12, vierter Stock. Sie ist seit Montag weg. Ihr Lieblingsessen ist Fisch. Haben Sie Mimi gesehen? Bitte melden: Maya, 0176 23 18 90. Danke!"
 					},
 					{
 						"who": "Nachbar",
@@ -17356,7 +17356,7 @@
 						"de": "Und unter dem Sofa. Und im Bett. Und in Herrn Zieglers Küche."
 					}
 				],
-				"en": "MISSING! Our cat Mimi. Mimi is three years old, small and grey. She has green eyes and one white paw. She is very friendly, but she is afraid of dogs. Mimi lives at Husemannstraße 12, fourth floor. She has been gone since Monday. Her favourite food is fish. Have you seen Mimi? Please get in touch: Lena, 0176 23 18 90. Thank you! · Neighbour: Hello, I'm Mr Ziegler, second floor. A grey cat with green eyes? She is in my kitchen. Since Monday. She's eating my fish. · Lena: Mimi! Mr Ziegler, thank you so much! · Mr Ziegler: You're welcome. But I have a question too. Who is Maya? The note is very well written. German isn't her language, is it? · Maya: No. I come from Canada. I've been learning German for twelve weeks. · Mr Ziegler: Twelve weeks! And already a Steckbrief. My English after twelve years of school: “The cat is on the table.” That's all. · Maya: The cat is on the table. I can do that too. · Lena: And under the sofa. And in the bed. And in Mr Ziegler's kitchen.",
+				"en": "MISSING! Our cat Mimi. Mimi is three years old, small and grey. She has green eyes and one white paw. She is very friendly, but she is afraid of dogs. Mimi lives at Hofstraße 12, fourth floor. She has been gone since Monday. Her favourite food is fish. Have you seen Mimi? Please get in touch: Maya, 0176 23 18 90. Thank you! · Neighbour: Hello, I'm Mr Ziegler, second floor. A grey cat with green eyes? She is in my kitchen. Since Monday. She's eating my fish. · Lena: Mimi! Mr Ziegler, thank you so much! · Mr Ziegler: You're welcome. But I have a question too. Who is Maya? The note is very well written. German isn't her language, is it? · Maya: No. I come from Canada. I've been learning German for twelve weeks. · Mr Ziegler: Twelve weeks! And already a Steckbrief. My English after twelve years of school: “The cat is on the table.” That's all. · Maya: The cat is on the table. I can do that too. · Lena: And under the sofa. And in the bed. And in Mr Ziegler's kitchen.",
 				"fact": "*Steckbrief* once meant a wanted poster for a criminal. Today it is the word for any profile: a lost cat, a new colleague on the notice board, a pupil on the first day of school.",
 				"tasks": [
 					{
@@ -17387,7 +17387,7 @@
 							{
 								"before": "Wohnt in:",
 								"after": "",
-								"answer": "Husemannstraße 12, vierter Stock"
+								"answer": "Hofstraße 12, vierter Stock"
 							},
 							{
 								"before": "Weg seit:",
@@ -17485,7 +17485,7 @@
 								],
 								[
 									"Lieblings…",
-									"Mein Lieblingsessen ist Käsetorte. Meine Lieblingsfarbe ist grün.",
+									"Mein Lieblingsessen ist Käsetorte. Meine Lieblingsfarbe ist Grün.",
 									"10"
 								],
 								[
@@ -18332,7 +18332,7 @@
 						"instruction": "A greeting, four sentences, a goodbye.",
 						"kind": "gaps",
 						"note": "Your own text: read it against the three points under the lines.",
-						"model": "Lieber Karim, ich bin jetzt seit drei Monaten in Hamburg. Mein Zimmer ist klein, aber hell. Ich arbeite im Hotel und ich lerne Deutsch. Meine Nachbarin heißt Inge und sie ist sehr nett. Viele Grüße, Samir",
+						"model": "Lieber Karim, ich bin jetzt seit drei Monaten in Hamburg. Mein Zimmer ist klein, aber hell. Ich arbeite im Hotel und ich lerne Deutsch. Meine Nachbarin heißt Inge und sie ist sehr nett. Viele Grüße – Samir",
 						"items": [
 							{
 								"before": "Liebe / Lieber",
@@ -18368,7 +18368,7 @@
 				}
 			},
 			"listen": {
-				"intro": "A dictation of twelve profile sentences, and the whole lost-cat story read aloud. Write the dictation, then read your own Steckbrief to the mirror."
+				"intro": "A dictation of profile sentences, and the whole lost-cat story read aloud. Write the dictation, then read your own Steckbrief to the mirror."
 			},
 			"speak": {
 				"intro": "Open the code for the closing conversation: seven minutes with the tutor about you, from your name to your favourite food. Everything in this book, out loud."

@@ -145,7 +145,7 @@
 		},
 		{
 			q: 'How is AI used?',
-			a: 'Illustrations and the audio voices are generated; the lessons and exercises are written and checked by a person. Nothing you do is sent to an AI. More on the About page.'
+			a: "Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page."
 		}
 	];
 	// In Turkish the course stops at A2, so the level answers say so; signing in is English-only.
@@ -249,7 +249,7 @@
 			<p class="kicker">{t('New · the book · free PDF')}</p>
 			<h2 id="book-offer-title" lang="de">Deutsch A1.1 · Erste Schritte</h2>
 			<p>
-				{t('Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 131 pages.')}
+				{t('Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.')}
 			</p>
 			<!-- Turkish: the Turkish edition once it is printed; until then no download. -->
 			{#if pdfOffered(firstBook, lang.current)}
@@ -262,7 +262,7 @@
 	</section>
 	<section class="book-shelf" aria-labelledby="book-shelf-title">
 		<h2 id="book-shelf-title">{lang.limited ? t('The twelve books, A1.1 to C2.2') : 'All twelve books, A1.1 to C2.2'}</h2>
-		<p>{t('Each one has twelve new places, twelve stories and real German documents. All free, 131 pages each.')}</p>
+		<p>{t('Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.')}</p>
 		<ShareNudge
 			where="home"
 			text={t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}

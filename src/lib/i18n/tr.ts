@@ -121,12 +121,12 @@ export const TR: Record<string, string> = {
 	'Your course, your order': 'Senin kursun, senin sıran',
 	'Try it': 'Dene',
 	'New · the book · free PDF': 'Yeni · kitap · ücretsiz PDF',
-	'Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 131 pages.':
-		'On iki bölüm, her biri Almanya’da gerçek bir yer: önce kelimeler, bir fotoğraf, bir hikâye, iki kural, gerçek bir belge ve alıştırmalar. Her sayfadaki kod o bölümü uygulamada açar: cevaplarını kontrol et, kelimeleri kartlarla öğren, metinleri dinle. 131 sayfa.',
+	'Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.':
+		'On iki bölüm, her biri Almanya’da gerçek bir yer: önce kelimeler, bir fotoğraf, bir hikâye, iki kural, gerçek bir belge ve alıştırmalar. Her sayfadaki kod o bölümü uygulamada açar: cevaplarını kontrol et, kelimeleri kartlarla öğren, metinleri dinle. 174 sayfa.',
 	'Download the PDF · {mb} MB': 'PDF’yi indir · {mb} MB',
 	'Look inside first': 'Önce içine göz at',
-	'Each one has twelve new places, twelve stories and real German documents. All free, 131 pages each.':
-		'Her birinde on iki yeni yer, on iki hikâye ve gerçek Almanca belgeler var. Hepsi ücretsiz, her biri 131 sayfa.',
+	'Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.':
+		'Her birinde on iki yeni yer, on iki hikâye ve gerçek Almanca belgeler var. Hepsi ücretsiz, her biri 174 sayfa.',
 	'Look inside': 'İçine göz at',
 	FAQ: 'SSS',
 	'Good to know': 'Bilmekte fayda var',
@@ -146,8 +146,8 @@ export const TR: Record<string, string> = {
 		'Evet. Bir web sitesi olduğu için telefonda, tablette ya da bilgisayarda her tarayıcıda çalışır, bir şey kurman gerekmez.',
 	'Does it prepare me for an exam?': 'Beni bir sınava hazırlar mı?',
 	'How is AI used?': 'Yapay zekâ nasıl kullanılıyor?',
-	'Illustrations and the audio voices are generated; the lessons and exercises are written and checked by a person. Nothing you do is sent to an AI. More on the About page.':
-		'Resimler ve ses kayıtlarındaki sesler yapay zekâyla üretilir; dersleri ve alıştırmaları bir insan yazar ve kontrol eder. Türkçe açıklamalar yapay zekâyla çevrildi. Yaptığın hiçbir şey bir yapay zekâya gönderilmez. Ayrıntılar Hakkında sayfasında.',
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
+		'Resimler ve ses kayıtlarındaki sesler yapay zekâyla üretilir; dersler, alıştırmalar ve kitaplar da yapay zekâyla (Anthropic’in Claude modelleri) yazılır ve kontrol edilir. Kursu henüz hiçbir öğretmen ya da anadili Almanca olan biri gözden geçirmedi. Türkçe açıklamalar yapay zekâyla çevrildi. Yaptığın hiçbir şey bir yapay zekâya gönderilmez. Ayrıntılar Hakkında sayfasında.',
 
 	// ── Start ────────────────────────────────────────────────
 	'Before your first card': 'İlk kartından önce',
@@ -323,8 +323,8 @@ export const TR: Record<string, string> = {
 	'You started this one — finish it off.': 'Buna başlamıştın. Bitir onu.',
 	'You missed {percent}% of answers here — another run will make it stick.':
 		'Burada cevapların %{percent}’ini kaçırdın. Bir tur daha yaparsan oturur.',
-	'Finished, no medal yet — eight in a row earns bronze.': 'Bitti ama henüz madalya yok. Art arda sekiz doğru bronz kazandırır.',
-	'Finished with bronze — a longer streak lifts it to silver.': 'Bronzla bitti. Daha uzun bir seri gümüşe çıkarır.',
+	"Finished, no medal yet — eight right in a run of ten earns bronze.": 'Bitti ama henüz madalya yok. On soruluk bir turda sekiz doğru bronz kazandırır.',
+	"Finished with bronze — pass the next step for silver.": 'Bronzla bitti. Gümüş için bir sonraki adımı geç.',
 	'Silver so far — one strong run takes it to gold.': 'Şimdilik gümüş. Güçlü bir tur altına çıkarır.',
 	'Done a while back — a quick pass keeps it from fading.': 'Bir süre önce yapıldı. Kısa bir tekrar unutulmasını önler.',
 	'earlier today': 'bugün erken saatte',
@@ -2193,8 +2193,8 @@ export const TR: Record<string, string> = {
 		"On iki bölüm, her biri Almanya’da gerçek bir yer: önce kelimeler, bir fotoğraf, bir hikâye, iki dil bilgisi kuralı, gerçek bir belge ve alıştırmalar. Her sayfadaki bir kod o bölümü uygulamada açar: cevap anahtarı, kelime kartları ve sesli okunan metinler.",
 	"Read online or download":
 		"Çevrimiçi oku ya da indir",
-	"\"Read online\" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 25 to 36 MB.":
-		"\"Çevrimiçi oku\" aynı kitabı tarayıcıda bölüm bölüm açar. PDF yazdırılabilir sürümdür, yaklaşık 25 ile 36 MB arası.",
+	'"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 45 to 55 MB.':
+		"\"Çevrimiçi oku\" aynı kitabı tarayıcıda bölüm bölüm açar. PDF yazdırılabilir sürümdür, yaklaşık 45 ile 55 MB arası.",
 	"Book and app together":
 		"Kitap ve uygulama birlikte",
 	"Every page you write on has a small code at the top. Scan it when the page is done and the app checks your answers. The words page turns into flashcards, the reading page is read aloud, and the course home remembers which chapter you are on.":
@@ -2231,8 +2231,8 @@ export const TR: Record<string, string> = {
 		"Testlerin",
 	"Every check is kept here, newest first, with how many words you gained since the one before. One a month shows your progress best.":
 		"Her test burada saklanır, en yenisi en üstte, bir öncekinden bu yana kaç kelime kazandığınla birlikte. Ayda bir test ilerlemeni en iyi gösterir.",
-	"Coming later":
-		"Daha sonra gelecek",
+	"The placement test":
+		"Seviye testi",
 	"A placement test of grammar, reading and listening will join the word check on this page.":
 		"Bu sayfada kelime testine bir dil bilgisi, okuma ve dinleme seviye testi eklenecek.",
 
@@ -2651,6 +2651,10 @@ export const TR: Record<string, string> = {
 		"C1.1 ve C1.2 yeniden basıldı",
 	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
 		"Her iki C1 kitabı artık rehberli baskı: her bölümde beşinci bir gün, 480 yeni kelime, düzeltilmiş alıştırmalar. C1.1 veya C1.2 indirdiysen yeniden indir. Diğer kitaplar değişmedi.",
+	"C2.1 and C2.2 reprinted":
+		"C2.1 ve C2.2 yeniden basıldı",
+	"Both C2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C2.1 or C2.2, download them again. The other books did not change.":
+		"Her iki C2 kitabı artık rehberli baskı: her bölümde beşinci bir gün, 480 yeni kelime, düzeltilmiş alıştırmalar. C2.1 veya C2.2 indirdiysen yeniden indir. Diğer kitaplar değişmedi.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Güncel baskı: {edition} ({date}). Her kitaptaki Almanca yapay zekâyla (Claude) gözden geçirildi ve düzeltildi; PDF dosyan daha eskiyse yeniden indir.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
@@ -3148,6 +3152,12 @@ export const TR: Record<string, string> = {
 		"Fotoğraf",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Sonda iki yeni sayfa: yeni kitapların, yeni baskıların ve yeni içeriklerin ilk göründüğü Instagram hesabımız ve notların için bir sayfa.",
+	"All twelve books reprinted":
+		"On iki kitabın hepsi yeniden basıldı",
+	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
+		"A1.1'den C2.2'ye bütün kitaplar baştan sona yeniden okundu ve gözden geçirildi. Bir kitap indirdiysen yeniden indir.",
+	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
+		"Baştan sona yeniden okundu ve yapay zekâ (Claude Fable 5.2) ile gözden geçirildi.",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
 		"Düzen: büyük fotoğraf sayfalarındaki sayfa numarası artık koyu bir etiketin üzerinde, böylece her fotoğrafta okunuyor; okuma metinlerinin girişindeki başlıklar italik basılıyor.",
 	"Free to share":

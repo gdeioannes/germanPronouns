@@ -1825,10 +1825,10 @@ export const AR: Record<string, string> = {
 		"بدأت هذا، أكمله.",
 	"You missed {percent}% of answers here — another run will make it stick.":
 		"أخطأت هنا في {percent}% من الإجابات، وجولة أخرى ستثبّته.",
-	"Finished, no medal yet — eight in a row earns bronze.":
-		"انتهى، دون ميدالية بعد. ثماني إجابات متتالية تكسبك البرونزية.",
-	"Finished with bronze — a longer streak lifts it to silver.":
-		"انتهى بالبرونزية. سلسلة أطول ترفعها إلى الفضية.",
+	"Finished, no medal yet — eight right in a run of ten earns bronze.":
+		"انتهى، دون ميدالية بعد. ثماني إجابات صحيحة في جولة من عشر تكسبك البرونزية.",
+	"Finished with bronze — pass the next step for silver.":
+		"انتهى بالبرونزية. اجتز الخطوة التالية لتنال الفضية.",
 	"Silver so far — one strong run takes it to gold.":
 		"فضية حتى الآن. جولة قوية واحدة تأخذها إلى الذهبية.",
 	"Builds on “{topicOf}”, which you’ve finished.":
@@ -1895,14 +1895,14 @@ export const AR: Record<string, string> = {
 		"جرّبه",
 	"New · the book · free PDF":
 		"جديد · الكتاب · PDF مجاني",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 131 pages.":
-		"اثنا عشر فصلًا، كل فصل مكان حقيقي في ألمانيا: الكلمات أولًا، وصورة، وقصة، وقاعدتان، ووثيقة حقيقية، والتمرين. رمز في كل صفحة يفتح ذلك الفصل في التطبيق: صحّح إجاباتك، وتعلّم الكلمات كبطاقات، واسمع النصوص. 131 صفحة.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
+		"اثنا عشر فصلًا، كل فصل مكان حقيقي في ألمانيا: الكلمات أولًا، وصورة، وقصة، وقاعدتان، ووثيقة حقيقية، والتمرين. رمز في كل صفحة يفتح ذلك الفصل في التطبيق: صحّح إجاباتك، وتعلّم الكلمات كبطاقات، واسمع النصوص. 174 صفحة.",
 	"Download the PDF · {mb} MB":
 		"نزّل ملف PDF · {mb} MB",
 	"Look inside first":
 		"ألقِ نظرة في الداخل أولًا",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 131 pages each.":
-		"في كل منها اثنا عشر مكانًا جديدًا، واثنتا عشرة قصة، ووثائق ألمانية حقيقية. كلها مجانية، 131 صفحة لكل كتاب.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
+		"في كل منها اثنا عشر مكانًا جديدًا، واثنتا عشرة قصة، ووثائق ألمانية حقيقية. كلها مجانية، 174 صفحة لكل كتاب.",
 	"Look inside":
 		"ألقِ نظرة في الداخل",
 	"FAQ":
@@ -2411,8 +2411,8 @@ export const AR: Record<string, string> = {
 		"اثنا عشر فصلًا، كل فصل مكان حقيقي في ألمانيا: الكلمات أولًا، وصورة، وقصة، وقاعدتان نحويتان، ووثيقة حقيقية، والتمرين. رمز في كل صفحة يفتح ذلك الفصل في التطبيق: الحل، والبطاقات، والنصوص بصوت عالٍ.",
 	"Read online or download":
 		"اقرأ على الإنترنت أو نزّل",
-	"\"Read online\" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 25 to 36 MB.":
-		"«اقرأ على الإنترنت» يفتح الكتاب نفسه في المتصفح، فصلًا بعد فصل. ملف PDF هو النسخة القابلة للطباعة، حوالي 25 إلى 36 MB.",
+	'"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 45 to 55 MB.':
+		"«اقرأ على الإنترنت» يفتح الكتاب نفسه في المتصفح، فصلًا بعد فصل. ملف PDF هو النسخة القابلة للطباعة، حوالي 45 إلى 55 MB.",
 	"Book and app together":
 		"الكتاب والتطبيق معًا",
 	"Every page you write on has a small code at the top. Scan it when the page is done and the app checks your answers. The words page turns into flashcards, the reading page is read aloud, and the course home remembers which chapter you are on.":
@@ -2449,8 +2449,8 @@ export const AR: Record<string, string> = {
 		"اختباراتك",
 	"Every check is kept here, newest first, with how many words you gained since the one before. One a month shows your progress best.":
 		"كل اختبار محفوظ هنا، الأحدث أولًا، مع عدد الكلمات التي كسبتها منذ الاختبار السابق. اختبار في الشهر يُظهر تقدّمك أفضل.",
-	"Coming later":
-		"قريبًا",
+	"The placement test":
+		"اختبار تحديد المستوى",
 	"A placement test of grammar, reading and listening will join the word check on this page.":
 		"اختبار تحديد مستوى للقواعد والقراءة والاستماع سينضم إلى اختبار الكلمات في هذه الصفحة.",
 	'In Germany': 'في ألمانيا',
@@ -2476,8 +2476,8 @@ export const AR: Record<string, string> = {
 		"هل يحضّرني لامتحان؟",
 	"How is AI used?":
 		"كيف يُستعمل الذكاء الاصطناعي؟",
-	"Illustrations and the audio voices are generated; the lessons and exercises are written and checked by a person. Nothing you do is sent to an AI. More on the About page.":
-		"الرسوم والأصوات مولَّدة؛ أما الدروس والتمارين فيكتبها شخص ويراجعها. ولا يُرسل أي شيء تفعله إلى ذكاء اصطناعي. المزيد في صفحة «عن الموقع».",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
+		"الرسوم والأصوات مولَّدة، والدروس والتمارين والكتب تُكتب وتُراجَع بالذكاء الاصطناعي (Claude من Anthropic). لم يراجع الدورةَ بعدُ أي معلّم أو متحدث أصلي. ولا يُرسل أي شيء تفعله إلى ذكاء اصطناعي. المزيد في صفحة «عن الموقع».",
 	"You are at the very start: greetings, numbers, family and the words around the house. Every new word counts double here.":
 		"أنت في البداية تمامًا: التحيات، والأعداد، والعائلة، وكلمات البيت. كل كلمة جديدة هنا تُحسب مرتين.",
 	"You know the first basics. Next come the words for a day: shopping, getting around town, the time, the weather and how you feel.":
@@ -2932,6 +2932,10 @@ export const AR: Record<string, string> = {
 		"أُعيد طبع C1.1 وC1.2",
 	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
 		"كتابا C1 صارا الآن طبعتين موجَّهتين: يوم خامس في كل فصل، و480 كلمة جديدة، وتمارين مصحَّحة. إذا كنت قد نزّلت C1.1 أو C1.2، فنزّلهما من جديد. الكتب الأخرى لم تتغيّر.",
+	"C2.1 and C2.2 reprinted":
+		"أُعيد طبع C2.1 وC2.2",
+	"Both C2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C2.1 or C2.2, download them again. The other books did not change.":
+		"كتابا C2 صارا الآن طبعتين موجَّهتين: يوم خامس في كل فصل، و480 كلمة جديدة، وتمارين مصحَّحة. إذا كنت قد نزّلت C2.1 أو C2.2، فنزّلهما من جديد. الكتب الأخرى لم تتغيّر.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"الطبعة الحالية: {edition} ({date}). تمّت مراجعة الألمانية في كل كتاب وتصحيحها بالذكاء الاصطناعي (Claude)؛ إذا كان ملف PDF لديك أقدم، فنزّله من جديد.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
@@ -3429,6 +3433,12 @@ export const AR: Record<string, string> = {
 		"صورة",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"صفحتان جديدتان في النهاية: حسابنا على إنستغرام، حيث تظهر الكتب الجديدة والطبعات الجديدة والمحتوى الجديد أولًا، وصفحة لملاحظاتك.",
+	"All twelve books reprinted":
+		"أُعيدت طباعة الكتب الاثني عشر كلها",
+	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
+		"أُعيدت قراءة كل الكتب من A1.1 إلى C2.2 من أولها إلى آخرها ونُقّحت. إذا كنت قد نزّلت كتابًا فنزّله من جديد.",
+	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
+		"أُعيدت قراءته من أوله إلى آخره ونُقّح بالذكاء الاصطناعي (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
 		"التنسيق: رقم الصفحة في صفحات الصور الكبيرة موضوع الآن على ملصق داكن ليُقرأ بوضوح فوق أي صورة، وعناوين الأعمال في مقدمات نصوص القراءة تُطبع بخط مائل.",
 	"Free to share":

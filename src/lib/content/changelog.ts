@@ -31,6 +31,51 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-08",
+    title: "Every book and every exercise read again",
+    highlight: true,
+    banner: {
+      title: tk('All twelve books reprinted'),
+      text: tk('Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.'),
+    },
+    items: [
+      "The whole course was read again, line by line: all 501 exercises, the word decks and the twelve books from A1.1 to C2.2, then the chats, Ja oder Nein, the stories and the word lists. About 330 lines changed: German wording, facts and dates in the reading texts, explanations that did not match their example, and answer keys.",
+      "The five translations (Turkish, Arabic, Ukrainian, French, Spanish) were compared with the English line by line by script. About 220 lines were brought up to date, among them book tables in Spanish and reading texts whose paragraphs had run together.",
+      "The books are reprinted: A1.1 and A1.2 are the 7th edition, A2.1, A2.2, B2.1, B2.2, C1.1 and C1.2 the 6th, B1.1 and B1.2 the 5th. C2.1 and C2.2 carry the changes in their 5th edition. Your edition is in the footer of every page.",
+      "How it was done: by AI, not by people. Claude Fable 5.2 read the German and English text and made the changes; the translations were checked by script, not read in full. No teacher or native speaker has reviewed the course yet.",
+    ],
+  },
+  {
+    date: "2026-12-08",
+    title: "Pronomen starts with a matching game",
+    items: [
+      "The pronoun exercise (ich, du, er, sie …) now opens on its idea in one line and the nine pronouns: tap a German word to hear it, press GO, and the German side is shuffled for you to match.",
+      "The matching game is the exercise's bronze step, in place of choosing from four: every try counts, right or wrong, ten tries to a run, and eight right earns bronze, as on every other step. Typing with a hint (silver) and with no help (gold) are unchanged.",
+      "A medal you already won in this exercise stays yours.",
+    ],
+  },
+  {
+    date: "2026-12-05",
+    title: "C2.1 and C2.2, guided: five days per chapter and 480 new words",
+    highlight: true,
+    banner: {
+      title: tk('C2.1 and C2.2 reprinted'),
+      text: tk('Both C2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C2.1 or C2.2, download them again. The other books did not change.'),
+    },
+    items: [
+      "C2.1 and C2.2 are rebuilt like the A, B1, B2 and C1 books, so now every book from A1.1 to C2.2 is a guided edition: every chapter is five days of about 20 minutes, and the fifth day is new. It has about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). The books explain in German, so everything new is in German too; the words keep their English meaning.",
+      "480 new words, each one checked by script against every word page from A1.1 to C2.2, so none repeats a word you have met. 91 nouns that keep the same form in the plural now say so instead of 'no plural'.",
+      "Listening: every C2 chapter now has its own Hören code, chosen for the chapter's grammar. Before, 19 of the 24 chapters pointed at a speaking exercise, a picture hunt or a recording another chapter used too. Six listening exercises built on another recording now print that recording's code.",
+      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 80 C2 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things, among them real facts: the dollar cost 4.20 marks in 1914, not four years before 1923; the world economic crisis came six years after 1923, not ten; Karlsruhe is about 500 km from Berlin; suspending the debt brake needs the majority of the Bundestag's members; Fernsprecher has three syllables, like Telefon. 37 explanations in reading and listening exercises that were still in English are in German now.",
+      "Then everything that had changed was read again from start to end by fresh agents, 2 million characters, with no list of what the earlier rounds had found, and the corrections of that round were checked once more. That found more: the Second Senate was chaired by a woman when it read the 2023 budget ruling; Kant, not Arendt, coined 'das radikal Böse'; a letter dated before the hours it bills; a caption that contradicted its own story; Einspruch, not Widerspruch, against a fine. The check of the checks found three of the main model's own fixes applied twice by a re-run; they are corrected, and the tool now refuses to apply a fix twice.",
+      "A last read before release, by a stronger model (Claude Fable 5.2) than the earlier readers: all of it once more, German and the five translations. About 75 more corrections in German, among them example sentences that contradicted the books' own story (Max looking back on ten years in Hamburg, where he has never lived; the cup as an heirloom, though chapter 12 of C2.1 says it was a present), a 'find the mistake' sentence that had no mistake, an intro that listed five prepositions its text does not contain, and facts: Wirecard's chief executive was out on bail on the day of the insolvency filing, the Bundestag's inquiry took about nine months, about 1,600 complaints (not hundreds of thousands) went to Karlsruhe against the 1983 census, Twain's verb 'in his mouth' is from 1889. 95 more corrections in the translations (fr 14, es 16, tr 29, uk 17, ar 19).",
+      "Pictures and photos: five new drawings where a word showed another word's picture (a wrought-iron gate for the football goal, a fountain pen for der Kuli), 42 words now use the corrected drawings of the earlier books (a framed picture had stood for die Mauer, a ceiling lamp for die Decke), and the two chapter-10 photos replaced in November are pinned on what they show.",
+      "In the app: the C2 flashcard decks now hold every word of their book (C2.1 has 850 cards, C2.2 840). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 1,000 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language (not by native speakers); the two reviews corrected 310 translations, among them women turned into men again, Patina translated as rust, an understatement turned into a euphemism, and an intro that said Germans trust their constitutional court less, not more. 1,110 new words and sentences are recorded in the studio voice.",
+      "In all the guided books, at their next reprint: a gap inside a sentence now flows with the sentence, so a long sentence no longer prints its words around the gap in the wrong order; each chapter check names the page with its own answers instead of the first answer page; and the code label on the listening pages at the back no longer touches the picture. The download addresses stay the same; earlier printings are kept.",
+    ],
+    link: { href: "/books", label: "The books" },
+  },
+  {
     date: "2026-12-04",
     title: "C1.1 and C1.2, guided: five days per chapter and 480 new words",
     highlight: true,

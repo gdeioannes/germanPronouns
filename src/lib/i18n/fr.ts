@@ -199,14 +199,14 @@ export const FR: Record<string, string> = {
 		"Essayer",
 	"New · the book · free PDF":
 		"Nouveau · le livre · PDF gratuit",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 131 pages.":
-		"Douze chapitres, chacun un vrai lieu en Allemagne : d'abord les mots, une photo, une histoire, deux règles, un vrai document, et la pratique. Un code sur chaque page ouvre ce chapitre dans l'appli : corrigez vos réponses, apprenez les mots en cartes mémoire, écoutez les textes. 131 pages.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
+		"Douze chapitres, chacun un vrai lieu en Allemagne : d'abord les mots, une photo, une histoire, deux règles, un vrai document, et la pratique. Un code sur chaque page ouvre ce chapitre dans l'appli : corrigez vos réponses, apprenez les mots en cartes mémoire, écoutez les textes. 174 pages.",
 	"Download the PDF · {mb} MB":
 		"Télécharger le PDF · {mb} Mo",
 	"Look inside first":
 		"Feuilleter d'abord",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 131 pages each.":
-		"Chacun a douze nouveaux lieux, douze histoires et de vrais documents allemands. Tous gratuits, 131 pages chacun.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
+		"Chacun a douze nouveaux lieux, douze histoires et de vrais documents allemands. Tous gratuits, 174 pages chacun.",
 	"Look inside":
 		"Feuilleter",
 	"FAQ":
@@ -237,8 +237,8 @@ export const FR: Record<string, string> = {
 		"Est-ce que ça prépare à un examen ?",
 	"How is AI used?":
 		"Comment l'IA est-elle utilisée ?",
-	"Illustrations and the audio voices are generated; the lessons and exercises are written and checked by a person. Nothing you do is sent to an AI. More on the About page.":
-		"Les illustrations et les voix audio sont générées ; les leçons et les exercices sont écrits et vérifiés par une personne. Rien de ce que vous faites n'est envoyé à une IA. Plus d'informations sur la page À propos.",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
+		"Les illustrations et les voix audio sont générées, et les leçons, les exercices et les livres sont rédigés et relus avec l'IA (Claude, d'Anthropic). Aucun enseignant ni locuteur natif n'a encore relu le cours. Rien de ce que vous faites n'est envoyé à une IA. Plus d'informations sur la page À propos.",
 	"Before your first card":
 		"Avant votre première carte",
 	"Where do you start?":
@@ -531,10 +531,10 @@ export const FR: Record<string, string> = {
 		"Vous avez commencé celui-ci : terminez-le.",
 	"You missed {percent}% of answers here — another run will make it stick.":
 		"Vous avez raté {percent} % des réponses ici : une nouvelle série fixera tout ça.",
-	"Finished, no medal yet — eight in a row earns bronze.":
-		"Terminé, pas encore de médaille : huit de suite rapportent le bronze.",
-	"Finished with bronze — a longer streak lifts it to silver.":
-		"Terminé avec le bronze : une série plus longue le fait passer à l'argent.",
+	"Finished, no medal yet — eight right in a run of ten earns bronze.":
+		"Terminé, pas encore de médaille : huit justes sur une série de dix rapportent le bronze.",
+	"Finished with bronze — pass the next step for silver.":
+		"Terminé avec le bronze : réussissez l'étape suivante pour l'argent.",
 	"Silver so far — one strong run takes it to gold.":
 		"L'argent pour l'instant : une bonne série le fait passer à l'or.",
 	"Done a while back — a quick pass keeps it from fading.":
@@ -2485,8 +2485,8 @@ export const FR: Record<string, string> = {
 		"Douze chapitres, chacun un vrai lieu en Allemagne : d'abord les mots, une photo, une histoire, deux règles de grammaire, un vrai document, et la pratique. Un code sur chaque page ouvre ce chapitre dans l'appli : le corrigé, les cartes mémoire et les textes lus à voix haute.",
 	"Read online or download":
 		"Lire en ligne ou télécharger",
-	"\"Read online\" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 25 to 36 MB.":
-		"« Lire en ligne » ouvre le même livre dans le navigateur, chapitre par chapitre. Le PDF est la version à imprimer, environ 25 à 36 Mo.",
+	'"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 45 to 55 MB.':
+		"« Lire en ligne » ouvre le même livre dans le navigateur, chapitre par chapitre. Le PDF est la version à imprimer, environ 45 à 55 Mo.",
 	"Book and app together":
 		"Le livre et l'appli ensemble",
 	"Every page you write on has a small code at the top. Scan it when the page is done and the app checks your answers. The words page turns into flashcards, the reading page is read aloud, and the course home remembers which chapter you are on.":
@@ -2523,8 +2523,8 @@ export const FR: Record<string, string> = {
 		"Vos tests",
 	"Every check is kept here, newest first, with how many words you gained since the one before. One a month shows your progress best.":
 		"Chaque test est gardé ici, le plus récent en premier, avec le nombre de mots gagnés depuis le précédent. Un par mois montre le mieux votre progression.",
-	"Coming later":
-		"Plus tard",
+	"The placement test":
+		"Le test de positionnement",
 	"A placement test of grammar, reading and listening will join the word check on this page.":
 		"Un test de positionnement en grammaire, lecture et écoute rejoindra le test de mots sur cette page.",
 	"checks right — you are ready.":
@@ -2686,7 +2686,7 @@ export const FR: Record<string, string> = {
 	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
 		"L'histoire de Language Quiz : un cours d'allemand gratuit et accessible de A1 à C2, créé en Allemagne par une personne qui apprend l'allemand, pour celles et ceux qui ont du mal avec les cours linéaires. Sans compte, sans publicité.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
-		"Douze livres d'allemand, un par niveau de A1.1 à C2.2 : de vrais lieux, des histoires, de vrais documents et de la pratique, 131 pages chacun. Lisez-les en ligne ou téléchargez le PDF gratuit.",
+		"Douze livres d'allemand, un par niveau de A1.1 à C2.2 : de vrais lieux, des histoires, de vrais documents et de la pratique, 174 pages chacun. Lisez-les en ligne ou téléchargez le PDF gratuit.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Contactez la personne derrière Language Quiz : retours, corrections, questions. Une petite vérification anti-robot, puis l'adresse e-mail.",
 	"German A1–A2: {n} free exercises with audio | Language Quiz":
@@ -2930,6 +2930,10 @@ export const FR: Record<string, string> = {
 		"C1.1 et C1.2 réimprimés",
 	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
 		"Les deux livres C1 sont maintenant des éditions guidées : un cinquième jour dans chaque chapitre, 480 mots nouveaux, des exercices corrigés. Si vous avez téléchargé C1.1 ou C1.2, téléchargez-les à nouveau. Les autres livres n’ont pas changé.",
+	"C2.1 and C2.2 reprinted":
+		"C2.1 et C2.2 réimprimés",
+	"Both C2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C2.1 or C2.2, download them again. The other books did not change.":
+		"Les deux livres C2 sont maintenant des éditions guidées : un cinquième jour dans chaque chapitre, 480 mots nouveaux, des exercices corrigés. Si vous avez téléchargé C2.1 ou C2.2, téléchargez-les à nouveau. Les autres livres n’ont pas changé.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Édition actuelle : {edition} ({date}). L'allemand de chaque livre a été relu et corrigé avec l'IA (Claude) ; si votre PDF est plus ancien, téléchargez-le de nouveau.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
@@ -3427,6 +3431,12 @@ export const FR: Record<string, string> = {
 		"Photo",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Deux nouvelles pages à la fin : notre Instagram, où les nouveaux livres, les nouvelles éditions et les nouveaux contenus apparaissent en premier, et une page pour vos notes.",
+	"All twelve books reprinted":
+		"Les douze livres réimprimés",
+	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
+		"Tous les livres, de A1.1 à C2.2, ont été relus d'un bout à l'autre et révisés. Si vous avez téléchargé un livre, téléchargez-le à nouveau.",
+	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
+		"Relu d'un bout à l'autre et révisé avec l'IA (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
 		"Mise en page : sur les grandes pages photo, le numéro de page est posé sur une étiquette sombre et se lit sur toutes les photos ; les titres cités dans les introductions des lectures sont en italique.",
 	"Free to share":

@@ -1,0 +1,25 @@
+{
+	"_comment": "Pictures for C2.1/C2.2 book words whose drawing showed another thing (guided-edition review 2026-12-04): new ids, so the decks and exercises that use the old drawings do not change. node tool/gen-images.mjs --manifest assets/images/book_fix_c2_manifest.json --no-link",
+	"images": [
+		{
+			"id": "bk_anzeigetafel",
+			"prompt": "a large electronic scoreboard on two metal posts at the edge of a small amateur football pitch, two big dark display panels side by side for the scores, green grass in front; no people; NO letters, words or digits anywhere"
+		},
+		{
+			"id": "bk_kuli",
+			"prompt": "one simple plastic ballpoint pen with a push button on top and a clip, lying diagonally, next to a short scribbled blue line on a small sheet of paper; not a fountain pen; NO letters or words anywhere"
+		},
+		{
+			"id": "bk_roman",
+			"prompt": "one thick hardback novel lying closed on a small table next to a pair of reading glasses, a red ribbon bookmark hanging out of the pages; plain cover; NO letters or words anywhere"
+		},
+		{
+			"id": "bk_buchumschlag",
+			"prompt": "one hardback book standing upright, its colourful paper dust jacket half slipped off the book so the plain cloth binding underneath shows; NO letters or words anywhere"
+		},
+		{
+			"id": "bk_fussballtor",
+			"prompt": "a football goal on a grass pitch seen from the front: white posts and crossbar with a net behind, a football lying in front of the goal line; no people; NO letters or words anywhere"
+		}
+	]
+}

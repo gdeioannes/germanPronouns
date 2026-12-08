@@ -199,14 +199,14 @@ export const UK: Record<string, string> = {
 		"Спробувати",
 	"New · the book · free PDF":
 		"Нове · книжка · безкоштовний PDF",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 131 pages.":
-		"Дванадцять розділів, кожен є справжнім місцем у Німеччині: спершу слова, фото, історія, два правила, справжній документ і практика. Код на кожній сторінці відкриває цей розділ у застосунку: перевір відповіді, вчи слова з карток, слухай тексти. 131 сторінка.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
+		"Дванадцять розділів, кожен є справжнім місцем у Німеччині: спершу слова, фото, історія, два правила, справжній документ і практика. Код на кожній сторінці відкриває цей розділ у застосунку: перевір відповіді, вчи слова з карток, слухай тексти. 174 сторінки.",
 	"Download the PDF · {mb} MB":
 		"Завантажити PDF · {mb} МБ",
 	"Look inside first":
 		"Спершу зазирнути всередину",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 131 pages each.":
-		"У кожній дванадцять нових місць, дванадцять історій і справжні німецькі документи. Усі безкоштовні, по 131 сторінці.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
+		"У кожній дванадцять нових місць, дванадцять історій і справжні німецькі документи. Усі безкоштовні, по 174 сторінки.",
 	"Look inside":
 		"Зазирнути всередину",
 	"FAQ":
@@ -237,8 +237,8 @@ export const UK: Record<string, string> = {
 		"Чи готує це до іспиту?",
 	"How is AI used?":
 		"Як використовується ШІ?",
-	"Illustrations and the audio voices are generated; the lessons and exercises are written and checked by a person. Nothing you do is sent to an AI. More on the About page.":
-		"Ілюстрації та голоси для аудіо згенеровані; уроки й вправи пише і перевіряє людина. Нічого з того, що ти робиш, не надсилається до ШІ. Більше на сторінці «Про проєкт».",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
+		"Ілюстрації та голоси для аудіо згенеровані, а уроки, вправи й книжки написано і перевірено за допомогою ШІ (Claude від Anthropic). Жоден учитель чи носій мови курс іще не перевіряв. Нічого з того, що ти робиш, не надсилається до ШІ. Більше на сторінці «Про проєкт».",
 	"Before your first card":
 		"Перед першою карткою",
 	"Where do you start?":
@@ -531,10 +531,10 @@ export const UK: Record<string, string> = {
 		"Цю вправу розпочато: доведи її до кінця.",
 	"You missed {percent}% of answers here — another run will make it stick.":
 		"Тут {percent}% відповідей були з помилками: ще один раунд допоможе закріпити.",
-	"Finished, no medal yet — eight in a row earns bronze.":
-		"Виконано, медалі ще немає: вісім правильних поспіль дають бронзу.",
-	"Finished with bronze — a longer streak lifts it to silver.":
-		"Виконано з бронзою: довша серія підніме її до срібла.",
+	"Finished, no medal yet — eight right in a run of ten earns bronze.":
+		"Виконано, медалі ще немає: вісім правильних у раунді з десяти дають бронзу.",
+	"Finished with bronze — pass the next step for silver.":
+		"Виконано з бронзою: пройди наступний крок, щоб отримати срібло.",
 	"Silver so far — one strong run takes it to gold.":
 		"Поки що срібло: один сильний раунд принесе золото.",
 	"Done a while back — a quick pass keeps it from fading.":
@@ -2485,8 +2485,8 @@ export const UK: Record<string, string> = {
 		"Дванадцять розділів, кожен є справжнім місцем у Німеччині: спершу слова, фото, історія, два граматичні правила, справжній документ і практика. Код на кожній сторінці відкриває цей розділ у застосунку: ключ, картки і тексти вголос.",
 	"Read online or download":
 		"Читати онлайн чи завантажити",
-	"\"Read online\" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 25 to 36 MB.":
-		"«Читати онлайн» відкриває ту саму книжку в браузері, розділ за розділом. PDF є версією для друку, приблизно від 25 до 36 МБ.",
+	'"Read online" opens the same book in the browser, chapter by chapter. The PDF is the printable version, about 45 to 55 MB.':
+		"«Читати онлайн» відкриває ту саму книжку в браузері, розділ за розділом. PDF є версією для друку, приблизно від 45 до 55 МБ.",
 	"Book and app together":
 		"Книжка і застосунок разом",
 	"Every page you write on has a small code at the top. Scan it when the page is done and the app checks your answers. The words page turns into flashcards, the reading page is read aloud, and the course home remembers which chapter you are on.":
@@ -2523,8 +2523,8 @@ export const UK: Record<string, string> = {
 		"Твої перевірки",
 	"Every check is kept here, newest first, with how many words you gained since the one before. One a month shows your progress best.":
 		"Кожна перевірка зберігається тут, найновіші вгорі, разом із тим, скільки нових слів додалося від попередньої. Одна на місяць найкраще показує прогрес.",
-	"Coming later":
-		"Згодом",
+	"The placement test":
+		"Тест на рівень",
 	"A placement test of grammar, reading and listening will join the word check on this page.":
 		"Тест на рівень із граматики, читання і слухання з’явиться на цій сторінці поряд із перевіркою слів.",
 	"checks right — you are ready.":
@@ -2686,7 +2686,7 @@ export const UK: Record<string, string> = {
 	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
 		"Історія Language Quiz: безкоштовний доступний курс німецької A1–C2 від людини, яка вчить мову в Німеччині, для тих, кому важко з лінійними курсами. Без облікового запису, без реклами.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
-		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, по 131 сторінці. Читай онлайн або завантаж безкоштовний PDF.",
+		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, по 174 сторінки. Читай онлайн або завантаж безкоштовний PDF.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Зв’яжися з автором Language Quiz: відгуки, виправлення, запитання. Одна коротка перевірка на людяність, і ось адреса електронної пошти.",
 	"German A1–A2: {n} free exercises with audio | Language Quiz":
@@ -2934,6 +2934,10 @@ export const UK: Record<string, string> = {
 		"C1.1 і C1.2 перевидано",
 	"Both C1 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C1.1 or C1.2, download them again. The other books did not change.":
 		"Обидві книжки C1 тепер у керованому виданні: п’ятий день у кожному розділі, 480 нових слів, виправлені вправи. Якщо C1.1 або C1.2 уже є у тебе, завантаж їх ще раз. Інші книжки не змінилися.",
+	"C2.1 and C2.2 reprinted":
+		"C2.1 і C2.2 перевидано",
+	"Both C2 books are now guided editions: a fifth day in every chapter, 480 new words, corrected exercises. If you downloaded C2.1 or C2.2, download them again. The other books did not change.":
+		"Обидві книжки C2 тепер у керованому виданні: п’ятий день у кожному розділі, 480 нових слів, виправлені вправи. Якщо C2.1 або C2.2 уже є у тебе, завантаж їх ще раз. Інші книжки не змінилися.",
 	"Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.":
 		"Поточне видання: {edition} ({date}). Німецьку в кожній книжці перевірено й виправлено за допомогою ШІ (Claude); якщо твій PDF старіший, завантаж його ще раз.",
 	// The book pages (/books/a1-1): src/routes/books/[book]/+page.svelte.
@@ -3431,6 +3435,12 @@ export const UK: Record<string, string> = {
 		"Фото",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Дві нові сторінки в кінці: наш Instagram, де першими з'являються нові книжки, нові видання та новий вміст, і сторінка для ваших нотаток.",
+	"All twelve books reprinted":
+		"Усі дванадцять книжок передруковано",
+	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
+		"Усі книжки від A1.1 до C2.2 перечитано від початку до кінця й переглянуто. Якщо ти завантажив(-ла) книжку, завантаж її знову.",
+	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
+		"Перечитано від початку до кінця й переглянуто за допомогою ШІ (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
 		"Верстка: номер сторінки на великих сторінках із фото тепер стоїть на темній плашці, тож його видно на будь-якому фото; назви у вступах до текстів надруковано курсивом.",
 	"Free to share":

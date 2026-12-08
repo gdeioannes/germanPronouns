@@ -92,7 +92,7 @@
 	{:else if ex.kind === 'gaps'}
 		<ol class="gaps">
 			{#each ex.items as item, i (i)}
-				<li lang="de">{item.before} <span class="line" class:short={item.answer}></span> {item.after ?? ''}</li>
+				<li lang="de" class:flow={item.answer}>{item.before} <span class="line" class:short={item.answer}></span> {item.after ?? ''}</li>
 			{/each}
 		</ol>
 	{/if}
@@ -488,5 +488,16 @@
 	   reader's own answers keep the long one. */
 	.gaps .line.short {
 		flex: 0 0 38mm;
+	}
+
+	/* A gap inside a sentence flows with its words: a sentence that wraps keeps its
+	   reading order (as flex items, the text before and after wrapped separately). */
+	.gaps li.flow {
+		display: block;
+	}
+
+	.gaps li.flow .line.short {
+		width: 38mm;
+		vertical-align: baseline;
 	}
 </style>
