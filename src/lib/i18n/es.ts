@@ -1347,6 +1347,10 @@ export const ES: Record<string, string> = {
 		"Elegir",
 	"pick the answer from four.":
 		"elige la respuesta entre cuatro.",
+	"Match":
+		"Emparejar",
+	"match each German word to its meaning.":
+		"empareja cada palabra alemana con su significado.",
 	"Type":
 		"Escribir",
 	"type it, with the word in brackets to help.":
@@ -2237,6 +2241,44 @@ export const ES: Record<string, string> = {
 		"Cambiar al ejercicio",
 	"Switch to the lesson":
 		"Cambiar a la lección",
+	"New to this? The short lesson explains it first.":
+		"¿Es nuevo para ti? La lección corta lo explica primero.",
+	"Open the lesson":
+		"Abrir la lección",
+	"Warm-up · {n} words":
+		"Calentamiento · {n} palabras",
+	"Meet the words":
+		"Conoce las palabras",
+	"Tap a word to hear it. When you are ready, the German side gets mixed up.":
+		"Toca una palabra para oírla. Cuando estés listo, las palabras en alemán se mezclan.",
+	"All {n} pairs":
+		"Las {n} parejas",
+	"Perfect!":
+		"¡Perfecto!",
+	"Done!":
+		"¡Hecho!",
+	"Now use them in sentences.":
+		"Ahora úsalas en frases.",
+	"{n} of {total} pairs":
+		"{n} de {total} parejas",
+	"Find the pairs":
+		"Encuentra las parejas",
+	"Tap a word, then its partner.":
+		"Toca una palabra y luego su pareja.",
+	"Meaning":
+		"Significado",
+	"GO!":
+		"¡VAMOS!",
+	"I know these":
+		"Ya las conozco",
+	"To the sentences":
+		"A las frases",
+	"Skip to the sentences":
+		"Saltar a las frases",
+	"Read the lesson":
+		"Leer la lección",
+	"{en} is {de}":
+		"{en} es {de}",
 	"Notes":
 		"Notas",
 	"Report a problem":

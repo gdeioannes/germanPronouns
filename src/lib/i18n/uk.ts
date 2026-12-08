@@ -1345,6 +1345,10 @@ export const UK: Record<string, string> = {
 		"Вибір",
 	"pick the answer from four.":
 		"вибери відповідь із чотирьох.",
+	"Match":
+		"Пари",
+	"match each German word to its meaning.":
+		"з'єднай кожне німецьке слово з його значенням.",
 	"Type":
 		"Введення",
 	"type it, with the word in brackets to help.":
@@ -2235,6 +2239,44 @@ export const UK: Record<string, string> = {
 		"Перейти до вправи",
 	"Switch to the lesson":
 		"Перейти до уроку",
+	"New to this? The short lesson explains it first.":
+		"Це для вас нове? Короткий урок спочатку все пояснить.",
+	"Open the lesson":
+		"Відкрити урок",
+	"Warm-up · {n} words":
+		"Розминка · {n} слів",
+	"Meet the words":
+		"Знайомтеся зі словами",
+	"Tap a word to hear it. When you are ready, the German side gets mixed up.":
+		"Торкніться слова, щоб почути його. Коли будете готові, німецькі слова перемішаються.",
+	"All {n} pairs":
+		"Усі {n} пар",
+	"Perfect!":
+		"Чудово!",
+	"Done!":
+		"Готово!",
+	"Now use them in sentences.":
+		"Тепер використайте їх у реченнях.",
+	"{n} of {total} pairs":
+		"{n} з {total} пар",
+	"Find the pairs":
+		"Знайдіть пари",
+	"Tap a word, then its partner.":
+		"Торкніться слова, а потім його пари.",
+	"Meaning":
+		"Значення",
+	"GO!":
+		"ВПЕРЕД!",
+	"I know these":
+		"Я їх знаю",
+	"To the sentences":
+		"До речень",
+	"Skip to the sentences":
+		"Перейти до речень",
+	"Read the lesson":
+		"Прочитати урок",
+	"{en} is {de}":
+		"{en} — це {de}",
 	"Notes":
 		"Нотатки",
 	"Report a problem":

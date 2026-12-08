@@ -194,6 +194,12 @@
 	const lessonSteps = $derived(hasLesson(quiz) ? buildLesson(quiz, vocab) : null);
 	let mode = $state<'learn' | 'practise'>('learn');
 	const learning = $derived(!!lessonSteps && mode === 'learn');
+	/**
+	 * The exercise opened on its first question (QuizBase.opensOn) and its
+	 * lesson has not been read: a line above the question offers it. Gone
+	 * once the lesson is opened, and once the run is finished.
+	 */
+	let lessonOffer = $state(false);
 
 	// -- how far a visit to this exercise got ------------------------------------
 	// One record per exercise opened, kept in memory and reported ONCE: on
@@ -251,10 +257,22 @@
 		return Math.min(3600, Math.round(ms / 1000));
 	}
 
-	/** Reports an unfinished visit, if it got anywhere and further than last reported. */
+	/**
+	 * Seconds on the opening screen before leaving it counts as a visit: less
+	 * is a mis-tap or passing through, and would only add noise.
+	 */
+	const LEFT_MIN_SECONDS = 5;
+
+	/**
+	 * Reports an unfinished visit, if it got further than last reported. A
+	 * visit that did nothing is reported too (lesson 0, answered 0) once it
+	 * stayed LEFT_MIN_SECONDS: the opening screen is where most leave, and
+	 * without it they were invisible.
+	 */
 	function sendLeft() {
 		const v = visit;
-		if (!v || v.done || (v.lesson === 0 && v.answered === 0)) return;
+		if (!v || v.done) return;
+		if (v.lesson === 0 && v.answered === 0 && visitSeconds(v) < LEFT_MIN_SECONDS) return;
 		const state = `${v.lesson}|${v.answered}|${v.how}`;
 		if (state === v.sent) return;
 		v.sent = state;
@@ -367,6 +385,7 @@
 		postsOpen = false;
 		missed = false;
 		question = null;
+		lessonOffer = false;
 		// Reports the exercise just left, and opens this one's record.
 		untrack(visitNow);
 		mode = 'learn';
@@ -379,6 +398,21 @@
 			// reader came to check themselves. The lesson stays under Learn.
 			if (browser && page.url.searchParams.has(BOOK_PARAM)) {
 				mode = 'practise';
+				return;
+			}
+			// An exercise that opens on its first question (QuizBase.opensOn):
+			// the lesson is offered in a line above it until it has been read.
+			// With a matching game as its first medal step (QuizBase.warmup), the
+			// game opens on "the idea" and links the lesson itself: no offer line.
+			if (untrack(() => quiz.opensOn === 'practise' || !!quiz.warmup)) {
+				mode = 'practise';
+				untrack(visitNow).how = 'offered';
+				if (untrack(() => !!quiz.warmup)) return;
+				(async () => {
+					const seen = await readSeen();
+					if (seen.includes(id) || id !== notesCheckedFor) return;
+					lessonOffer = true;
+				})();
 				return;
 			}
 			(async () => {
@@ -659,8 +693,14 @@
 
 	/** Too many mistakes to fix: back to the lesson, or the notes. */
 	function learnAgain() {
-		if (lessonSteps) mode = 'learn';
+		if (lessonSteps) openLesson();
 		else notesOpen = true;
+	}
+
+	/** To the lesson; whoever opens it needs no further offer of it. */
+	function openLesson() {
+		mode = 'learn';
+		lessonOffer = false;
 	}
 
 	/**
@@ -779,7 +819,7 @@
 					aria-checked={!learning}
 					aria-label="Practise mode"
 					title={learning ? t('Switch to the exercise') : t('Switch to the lesson')}
-					onclick={() => (learning ? practise() : (mode = 'learn'))}
+					onclick={() => (learning ? practise() : openLesson())}
 				>
 					<span class="side" class:on={learning}>
 						<Icon name="book" size="1em" /><span class="side-label">{t('Learn')}</span>
@@ -864,6 +904,14 @@
 		<p class="challenge">
 			<Icon name="trophy" size="1em" />
 			<span>{t('A friend got {right} of {total} here. Your turn.', { right: friend.right, total: friend.total })}</span>
+		</p>
+	{/if}
+
+	{#if lessonOffer && lessonSteps && !learning && !finished}
+		<p class="challenge lesson-offer">
+			<Icon name="book" size="1em" />
+			<span>{t('New to this? The short lesson explains it first.')}</span>
+			<button type="button" class="offer-go" onclick={openLesson}>{t('Open the lesson')}</button>
 		</p>
 	{/if}
 
@@ -1646,6 +1694,28 @@
 		color: var(--accent-ink);
 		font-size: var(--step--1);
 		font-weight: 700;
+	}
+
+	/* The lesson, offered above an exercise that opened on its first question. */
+	.lesson-offer {
+		flex-wrap: wrap;
+		font-weight: 600;
+	}
+	.lesson-offer .offer-go {
+		margin-inline-start: auto;
+		padding: 0.25rem 0.7rem;
+		border: 1px solid currentColor;
+		border-radius: var(--radius-sm);
+		background: var(--paper);
+		color: inherit;
+		font: inherit;
+		font-weight: 700;
+		cursor: pointer;
+	}
+	.lesson-offer .offer-go:hover {
+		background: var(--accent);
+		border-color: var(--accent);
+		color: var(--paper);
 	}
 
 	.share-tool {

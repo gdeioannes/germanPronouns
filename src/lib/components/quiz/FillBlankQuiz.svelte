@@ -44,6 +44,8 @@
 	import { splitGapAnswer } from '$lib/domain/answers';
 	import { LadderRun, type ClimbOffer } from '$lib/state/ladderRun.svelte';
 	import MedalLadder from './MedalLadder.svelte';
+	import PairWarmup from './PairWarmup.svelte';
+	import { warmupPairs } from '$lib/domain/pairWarmup';
 	import QuizChoices from './QuizChoices.svelte';
 	import { tick, untrack } from 'svelte';
 	import { drawFromShuffleBag } from '$lib/domain/shuffleBag';
@@ -93,9 +95,19 @@
 		onFixing?: (on: boolean) => void;
 	} = $props();
 
+	/**
+	 * A drill with a matching game (QuizBase.warmup) plays it as its first,
+	 * bronze step instead of choosing from four: the words of the exercise,
+	 * heard, shuffled and paired. Pronomen only, for now.
+	 */
+	const pairs = untrack(() => warmupPairs(quiz));
+	const matching = pairs.length > 0;
+
 	/** The ladder, easiest first: the step's index is its medal's. */
 	const STEPS = [
-		{ label: t('Choose'), hint: t('pick the answer from four.') },
+		matching
+			? { label: t('Match'), hint: t('match each German word to its meaning.') }
+			: { label: t('Choose'), hint: t('pick the answer from four.') },
 		{ label: t('Type'), hint: t('type it, with the word in brackets to help.') },
 		{ label: t('No help'), hint: t('type it with no brackets and no hint, on the harder sentences.') }
 	];
@@ -527,6 +539,9 @@
 				// Opened on another step than the page was drawn for: deal for it.
 				if (run.step !== before && !locked) next();
 				run.restore(await loadSpot<Spot>(quiz.storageKeyPrefix));
+				// The matching game always starts on a fresh board: a saved bronze
+				// run is from the old choose step, or a game left half-way.
+				if (matching) run.runs = run.runs.map((r, i) => (i === 0 ? { results: [], counted: 0, bestInRun: 0, missed: [] } : r));
 				// A fresh run opens on what went wrong on an earlier day.
 				if (run.current.results.length === 0) {
 					// Only sentences this step's pool plays can come back.
@@ -539,6 +554,27 @@
 			})();
 		});
 	});
+
+	/** The matching game is on the stage: the bronze step of a drill that has one. */
+	const onMatch = $derived(matching && step === 0);
+
+	/**
+	 * A try in the matching game is one answer on the run, as a sentence is:
+	 * right or wrong, ten to a run, eight right for the medal (mid-run, as on
+	 * every step). A wrong try is listed under its word, "du — you (friend)".
+	 * Returns false once the run is over.
+	 */
+	let matchStreak = 0;
+	function matchTry(id: string, correct: boolean): boolean {
+		if (runDone) return false;
+		const pair = pairs.find((p) => p.id === id);
+		matchStreak = correct ? matchStreak + 1 : 0;
+		void run.answer(correct, matchStreak, { miss: pair ? `${pair.de} — ${pair.en}` : id });
+		if (run.current.results.length < RUN_LENGTH) return true;
+		// The last pair slides home first; then the summary takes the board.
+		timers.push(setTimeout(finishRun, 700));
+		return false;
+	}
 
 	/** The run is over: log it, mark the exercise done, show the card. */
 	function finishRun() {
@@ -553,7 +589,8 @@
 		if (left) saveSpot<Spot>(quiz.storageKeyPrefix, left);
 		else clearSpot(quiz.storageKeyPrefix);
 		const passed = runPassed(right, RUN_LENGTH);
-		fix.finish(right, RUN_LENGTH, savedMisses(), run.step);
+		// The matching game has no sentences to fix.
+		if (!onMatch) fix.finish(right, RUN_LENGTH, savedMisses(), run.step);
 		onRunFinished(passed, right, RUN_LENGTH);
 		announce(
 			t('Run finished: {right} of {n} right — {result}. Your streak is {streak}.', { right, n: RUN_LENGTH, result: passed ? t('exercise done') : t('not this time'), streak })
@@ -815,7 +852,17 @@
 		{locale}
 		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(true, climb)}
-		fix={fix.summary(startFix, onLearn)}
+		fix={onMatch ? null : fix.summary(startFix, onLearn)}
+	/>
+{:else if onMatch}
+	<PairWarmup
+		quizId={quiz.id}
+		{pairs}
+		{locale}
+		idea={quiz.help?.hook}
+		onTry={matchTry}
+		onNext={() => climb(1)}
+		onLesson={onLearn}
 	/>
 {:else if current}
 	<section class="card" bind:this={cardEl} use:freshen={current} use:shakeOn={missKey}>

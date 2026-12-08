@@ -369,6 +369,19 @@ export interface QuizBase {
 	 * (quiz/NumberTasks — the call task and the number board).
 	 */
 	game?: 'numberTasks';
+	/**
+	 * Open a first visit on the exercise, not on the lesson: the first screen
+	 * is a question to tap, and the lesson is offered beside it. For early
+	 * exercises whose lesson lost newcomers before the first question (the
+	 * pronoun quiz: most who left did so on the lesson's opening screens).
+	 */
+	opensOn?: 'practise';
+	/**
+	 * A pairing game played once before the first question (domain/pairWarmup,
+	 * quiz/PairWarmup): `pairs` are subject keys of this fillBlank quiz, their
+	 * English beside their German. Implies opening on the exercise.
+	 */
+	warmup?: { pairs: string[] };
 }
 
 // -- fillBlank --------------------------------------------------------------

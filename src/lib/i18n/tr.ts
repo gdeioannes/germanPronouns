@@ -1056,6 +1056,10 @@ export const TR: Record<string, string> = {
 		"Seç",
 	"pick the answer from four.":
 		"dört seçenekten cevabı seç.",
+	"Match":
+		"Eşleştir",
+	"match each German word to its meaning.":
+		"her Almanca kelimeyi anlamıyla eşleştir.",
 	"Type":
 		"Yaz",
 	"type it, with the word in brackets to help.":
@@ -1943,6 +1947,44 @@ export const TR: Record<string, string> = {
 		"Alıştırmaya geç",
 	"Switch to the lesson":
 		"Derse geç",
+	"New to this? The short lesson explains it first.":
+		"Bu konu yeni mi? Kısa ders önce açıklıyor.",
+	"Open the lesson":
+		"Dersi aç",
+	"Warm-up · {n} words":
+		"Isınma · {n} kelime",
+	"Meet the words":
+		"Kelimelerle tanış",
+	"Tap a word to hear it. When you are ready, the German side gets mixed up.":
+		"Duymak için bir kelimeye dokun. Hazır olduğunda Almanca kelimeler karışır.",
+	"All {n} pairs":
+		"{n} çiftin hepsi",
+	"Perfect!":
+		"Mükemmel!",
+	"Done!":
+		"Bitti!",
+	"Now use them in sentences.":
+		"Şimdi onları cümlelerde kullan.",
+	"{n} of {total} pairs":
+		"{n}/{total} çift",
+	"Find the pairs":
+		"Çiftleri bul",
+	"Tap a word, then its partner.":
+		"Bir kelimeye, sonra eşine dokun.",
+	"Meaning":
+		"Anlam",
+	"GO!":
+		"BAŞLA!",
+	"I know these":
+		"Bunları biliyorum",
+	"To the sentences":
+		"Cümlelere geç",
+	"Skip to the sentences":
+		"Cümlelere atla",
+	"Read the lesson":
+		"Dersi oku",
+	"{en} is {de}":
+		"{en} = {de}",
 	"Notes":
 		"Notlar",
 	"Report a problem":

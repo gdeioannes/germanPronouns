@@ -771,6 +771,10 @@ export const AR: Record<string, string> = {
 		"اختر",
 	"pick the answer from four.":
 		"اختر الإجابة من أربع.",
+	"Match":
+		"طابِق",
+	"match each German word to its meaning.":
+		"طابِق كل كلمة ألمانية مع معناها.",
 	"Type":
 		"اكتب",
 	"type it, with the word in brackets to help.":
@@ -2041,6 +2045,44 @@ export const AR: Record<string, string> = {
 		"انتقل إلى التمرين",
 	"Switch to the lesson":
 		"انتقل إلى الدرس",
+	"New to this? The short lesson explains it first.":
+		"جديد عليك؟ الدرس القصير يشرحه أولاً.",
+	"Open the lesson":
+		"افتح الدرس",
+	"Warm-up · {n} words":
+		"إحماء · {n} كلمات",
+	"Meet the words":
+		"تعرّف على الكلمات",
+	"Tap a word to hear it. When you are ready, the German side gets mixed up.":
+		"اضغط على كلمة لتسمعها. عندما تكون جاهزًا، تُخلط الكلمات الألمانية.",
+	"All {n} pairs":
+		"كل الأزواج الـ{n}",
+	"Perfect!":
+		"ممتاز!",
+	"Done!":
+		"انتهيت!",
+	"Now use them in sentences.":
+		"والآن استخدمها في جمل.",
+	"{n} of {total} pairs":
+		"{n} من {total} أزواج",
+	"Find the pairs":
+		"اعثر على الأزواج",
+	"Tap a word, then its partner.":
+		"اضغط على كلمة، ثم على شريكتها.",
+	"Meaning":
+		"المعنى",
+	"GO!":
+		"انطلق!",
+	"I know these":
+		"أعرف هذه الكلمات",
+	"To the sentences":
+		"إلى الجمل",
+	"Skip to the sentences":
+		"انتقل إلى الجمل",
+	"Read the lesson":
+		"اقرأ الدرس",
+	"{en} is {de}":
+		"{en} هي {de}",
 	"Notes":
 		"ملاحظات",
 	"Report a problem":
