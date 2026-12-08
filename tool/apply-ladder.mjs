@@ -148,6 +148,7 @@ for (const file of files) {
 				else if (norm(e.cue) === norm(b.answer)) fail(at, 'the cue is the answer');
 				if (e.hint !== undefined && (typeof e.hint !== 'string' || !e.hint.trim())) fail(at, '"hint" must be text');
 				if (e.why !== undefined && (typeof e.why !== 'string' || !e.why.trim())) fail(at, '"why" must be text');
+				if (e.whyEn !== undefined && (typeof e.whyEn !== 'string' || !e.whyEn.trim())) fail(at, '"whyEn" must be text');
 				if (b.kind === 'input') checkOptions(at, e.options, [b.answer, ...(b.accepted ?? [])]);
 				else if (e.options) fail(at, 'a dropdown gap has its own options');
 			});
@@ -253,6 +254,8 @@ for (const { quiz, entry, kind } of plan) {
 			gap.cue = b.cue;
 			if (b.hint) gap.hint = b.hint;
 			if (b.why) gap.why = b.why;
+			// From B1 the why is German; its English waits behind the English button.
+			if (b.whyEn) gap.whyEn = b.whyEn;
 		}
 		continue;
 	}

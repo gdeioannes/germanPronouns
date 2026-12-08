@@ -18,6 +18,8 @@ export interface ClozeMiss {
 	hint?: string;
 	/** The authored reason, where there is one. */
 	why?: string;
+	/** `why` in English, when the reason is German (B1 on). */
+	whyEn?: string;
 }
 
 const MARKER = /\{\{(\d+)\}\}/g;
@@ -66,6 +68,7 @@ export function clozeMisses(
 			given: (answers[i] ?? '').trim(),
 			answer: blanks[i].answer,
 			hint: blanks[i].hint,
-			why: blanks[i].why
+			why: blanks[i].why,
+			whyEn: blanks[i].whyEn
 		}));
 }

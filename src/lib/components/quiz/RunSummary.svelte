@@ -15,6 +15,8 @@
 	import { pop } from '$lib/motion';
 	import { nextMedal, RUN_PASS_MARK, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
 	import type { FixOffer } from '$lib/domain/fixRound';
+	import EnglishToggle from '../EnglishToggle.svelte';
+	import EnglishPanel from '../EnglishPanel.svelte';
 
 	let {
 		right,
@@ -24,6 +26,7 @@
 		earned,
 		medal,
 		missed = [],
+		reasons = {},
 		locale,
 		passed,
 		ladder = null,
@@ -42,6 +45,11 @@
 		medal: RibbonTier | null;
 		/** The answers that were missed, in the learner's own language order. */
 		missed?: string[];
+		/**
+		 * Why each slip was wrong, keyed by its text: the sentence's authored
+		 * why, German from B1 with its English (`en`) behind the button.
+		 */
+		reasons?: Record<string, { text: string; en?: string; german: boolean }>;
 		locale: string;
 		/** Eight of ten or better: the exercise is done. Otherwise it was a try. */
 		passed: boolean;
@@ -79,6 +87,8 @@
 	const next = $derived(nextMedal(streak));
 	/** A sentence missed twice (it came back round) is listed once. */
 	const slips = $derived([...new Set(missed)]);
+	/** Which slips' German reasons show their English. */
+	let reasonEnOpen = $state<Record<string, boolean>>({});
 	const title = $derived(
 		right === total ? t('Every one right!') : passed ? t('Exercise done.') : t('Not this time — try again.')
 	);
@@ -207,7 +217,19 @@
 			<p class="missed-head">{t('Worth another look')}</p>
 			<ul lang={locale}>
 				{#each slips as text (text)}
-					<li>{text}</li>
+					{@const why = reasons[text]}
+					<li>
+						{text}
+						{#if why}
+							<!-- The reason, as the card gave it after the miss: a slip
+							     listed with nothing to learn from is only a score. -->
+							<span class="slip-why-row">
+								<span class="slip-why" lang={why.german ? locale : lang.current}>{why.text}</span>
+								{#if why.en}<EnglishToggle bind:open={reasonEnOpen[text]} />{/if}
+							</span>
+							{#if why.en && reasonEnOpen[text]}<EnglishPanel lines={[why.en]} />{/if}
+						{/if}
+					</li>
 				{/each}
 			</ul>
 		</div>
@@ -390,6 +412,21 @@
 		font-size: var(--step-0);
 		font-weight: 600;
 		color: var(--ink);
+	}
+
+	.slip-why-row {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.5rem;
+		margin-top: 0.1rem;
+	}
+
+	.slip-why {
+		flex: 1;
+		font-family: 'Inter Variable', 'Inter', system-ui, sans-serif;
+		font-size: var(--step--1);
+		font-weight: 400;
+		color: var(--ink-muted);
 	}
 
 	.missed li + li {

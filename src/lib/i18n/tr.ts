@@ -54,7 +54,7 @@ export const TR: Record<string, string> = {
 	// ── Home page ────────────────────────────────────────────
 	'Friends at an outdoor café on a summer evening in Berlin-Kreuzberg':
 		'Berlin-Kreuzberg’de bir yaz akşamı, açık hava kafesinde arkadaşlar',
-	'German explained in your language · A1 to A2': 'Türkçe konuşanlar için Almanca · A1’den A2’ye',
+	'German from A1 to C2 · up to A2 in your language': 'Almanca A1’den C2’ye · A2’ye kadar Türkçe',
 	'Learn German. Live better in Germany.': 'Almanca öğren. Almanya’da daha rahat yaşa.',
 	'The German you need for the café, the flat, the doctor and the neighbours.':
 		'Kafede, evde, doktorda ve komşularla ihtiyacın olan Almanca.',
@@ -2435,23 +2435,23 @@ export const TR: Record<string, string> = {
 	'Column for {w}': '{w} için sütun',
 	// Search titles and descriptions (the /tr/ and /ar/ pages)
 	"Language Quiz: Free German Course, Books (PDF) & App, A1–C2":
-		"Almanca Öğren: Türkçe Açıklamalı Ücretsiz Kurs, A1–A2 | Language Quiz",
+		"Almanca Öğren: Türkçe Açıklamalı Ücretsiz Kurs, A1–C2 | Language Quiz",
 	"Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.":
-		"Türkçe konu anlatımıyla Almanca öğren: A1 ve A2 için {n} kısa ders ve alıştırma, her cümle sesli, ücretsiz PDF kitaplar. Üyelik yok.",
+		"Türkçe konu anlatımıyla Almanca öğren: A1’den C2’ye {n} kısa ders ve alıştırma, her cümle sesli, on iki ücretsiz PDF kitap. Üyelik yok.",
 	"Language Quiz — Swipe your way to German, free":
 		"Language Quiz — Türkçe açıklamalı Almanca, ücretsiz",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
-		"Almanya’da yaşayan ya da Almanya’ya taşınan Türkçe konuşanlar için Almanca kursu: beş dakikalık kartlarla dersler ve alıştırmalar, her cümle sesli, her seviye için uygulamaya bağlı bir kitap. A1–A2, hesap gerekmez.",
+		"Almanya’da yaşayan ya da Almanya’ya taşınan Türkçe konuşanlar için Almanca kursu: beş dakikalık kartlarla dersler ve alıştırmalar, her cümle sesli, her seviye için uygulamaya bağlı bir kitap. A1–C2, hesap gerekmez.",
 	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
 		"Language Quiz’in hikâyesi: Almanya’da yaşayan bir öğrencinin, klasik kurslarda zorlananlar için hazırladığı ücretsiz ve erişilebilir Almanca kursu. Hesap yok, reklam yok.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
-		"A1.1’den A2.2’ye dört Almanca kitap, Türkçe açıklamalı: gerçek yerler, hikâyeler, gerçek belgeler ve alıştırmalar. Ücretsiz PDF olarak indir.",
+		"A1.1’den C2.2’ye on iki Almanca kitap, ilk dördü Türkçe açıklamalı: gerçek yerler, hikâyeler, gerçek belgeler ve alıştırmalar. Ücretsiz PDF olarak indir.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Language Quiz’i hazırlayan kişiyle iletişime geç: görüş, düzeltme, soru. Kısa bir doğrulama, ardından e-posta adresi.",
-	"German A1–A2: {n} free exercises with audio | Language Quiz":
-		"Almanca A1–A2: {n} ücretsiz sesli alıştırma, Türkçe açıklamalı",
-	"Free German exercises A1 to A2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
-		"Türkçe açıklamalı ücretsiz Almanca A1–A2 alıştırmaları: dil bilgisi, okuma, dinleme, dikte ve konuşma, toplam {n} alıştırma, her cümle sesli. Üyelik yok.",
+	"German A1–C2: {n} free exercises with audio | Language Quiz":
+		"Almanca A1–C2: {n} ücretsiz sesli alıştırma, Türkçe açıklamalı",
+	"Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
+		"Türkçe açıklamalı ücretsiz Almanca A1–C2 alıştırmaları: dil bilgisi, okuma, dinleme, dikte ve konuşma, toplam {n} alıştırma, her cümle sesli. Üyelik yok.",
 	"What is my German level? Free word check | Language Quiz":
 		"Almanca seviyem ne? Ücretsiz kelime testi | Language Quiz",
 	"Find your German level from A1 to C2 in about two minutes: tap the words you know, see about how many German words you know, and where to start learning.":

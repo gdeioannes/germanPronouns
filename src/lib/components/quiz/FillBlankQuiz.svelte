@@ -268,6 +268,21 @@
 		);
 	}
 
+	/**
+	 * The summary's slips with their sentence's why, keyed by the filled-in
+	 * text the run keeps: what the card said after the miss, again at the end.
+	 */
+	const missReasons = $derived.by(() => {
+		if (!runDone) return {};
+		const german = quiz.help?.german === true;
+		const out: Record<string, { text: string; en?: string; german: boolean }> = {};
+		for (const text of missed) {
+			const s = allSentences.find((x) => filledSentence(x.sentence, revealedParts(x, strict)) === text);
+			if (s?.why) out[text] = { text: s.why, en: german ? s.whyEn : undefined, german };
+		}
+		return out;
+	});
+
 	function startFix() {
 		const first = fix.start();
 		if (!first) return;
@@ -849,6 +864,7 @@
 		earned={run.earned}
 		medal={run.medal}
 		{missed}
+		reasons={missReasons}
 		{locale}
 		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(true, climb)}

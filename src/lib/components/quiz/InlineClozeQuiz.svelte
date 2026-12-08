@@ -20,6 +20,8 @@
 	// it and, the first time, earns its medal.
 	import Burst from '../Burst.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
+	import EnglishToggle from '../EnglishToggle.svelte';
+	import EnglishPanel from '../EnglishPanel.svelte';
 	import Sheet from '../Sheet.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
 	import Steps, { type StepMark } from './Steps.svelte';
@@ -232,6 +234,8 @@
 		checked ? clozeMisses(quiz.inlineTemplate, quiz.inlineBlanks, answers, results) : []
 	);
 	let showCorrected = $state(false);
+	/** Which German reasons in the correction show their English, by gap. */
+	let whyEnOpen = $state<Record<number, boolean>>({});
 
 	/** The result panel: the Check button it replaces held focus. */
 	let resultEl = $state<HTMLElement>();
@@ -425,7 +429,16 @@
 											<strong class="answer"><span class="sr-only" lang={lang.current}>{t('Correct:')} </span>{miss.answer}</strong>{miss.after}
 										</p>
 										{#if miss.why}
-											<p class="miss-why" lang={lang.current}>{miss.why}</p>
+											{#if miss.whyEn}
+												<!-- From B1 the reason is German, its English behind the button. -->
+												<div class="miss-why-row">
+													<p class="miss-why" lang={locale}>{miss.why}</p>
+													<EnglishToggle bind:open={whyEnOpen[miss.index]} />
+												</div>
+												{#if whyEnOpen[miss.index]}<EnglishPanel lines={[miss.whyEn]} />{/if}
+											{:else}
+												<p class="miss-why" lang={lang.current}>{miss.why}</p>
+											{/if}
 										{:else if miss.hint}
 											<p class="miss-why">{miss.hint}</p>
 										{/if}
@@ -601,6 +614,14 @@
 		color: var(--right);
 	}
 
+	.miss-why-row {
+		display: flex;
+		align-items: flex-start;
+		gap: 0.5rem;
+	}
+	.miss-why-row .miss-why {
+		flex: 1;
+	}
 	.miss-why {
 		margin: 0.25rem 0 0;
 		font-size: var(--step--1);

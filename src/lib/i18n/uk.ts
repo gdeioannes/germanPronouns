@@ -81,8 +81,8 @@ export const UK: Record<string, string> = {
 		"Мова, якою сайт пояснює німецьку. Усі рівні відкриті будь-якою мовою; під назвою кожної мови видно, які рівні пояснено нею.",
 	"Friends at an outdoor café on a summer evening in Berlin-Kreuzberg":
 		"Друзі в кафе просто неба літнього вечора в Берліні-Кройцберзі",
-	"German explained in your language · A1 to A2":
-		"Німецька з поясненнями твоєю мовою · від A1 до A2",
+	"German from A1 to C2 · up to A2 in your language":
+		"Німецька від A1 до C2 · до A2 українською",
 	"Learn German. Live better in Germany.":
 		"Вчи німецьку. Живи в Німеччині краще.",
 	"The German you need for the café, the flat, the doctor and the neighbours.":
@@ -2718,23 +2718,23 @@ export const UK: Record<string, string> = {
 	"Column for {w}":
 		"Стовпчик для {w}",
 	"Language Quiz: Free German Course, Books (PDF) & App, A1–C2":
-		"Вчи німецьку безкоштовно: курс у картках, від A1 до A2 | Language Quiz",
+		"Вчи німецьку безкоштовно: курс у картках, від A1 до C2 | Language Quiz",
 	"Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.":
-		"Вчи німецьку з поясненнями українською: {n} безкоштовних п’ятихвилинних карток з уроками, вікторинами й пошуком на малюнку, кожне речення озвучене. Від A1 до A2, без реєстрації.",
+		"Вчи німецьку з поясненнями українською: {n} безкоштовних п’ятихвилинних карток з уроками, вікторинами й пошуком на малюнку, кожне речення озвучене. Від A1 до C2, без реєстрації.",
 	"Language Quiz — Swipe your way to German, free":
 		"Language Quiz: гортай картки й вчи німецьку безкоштовно",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
-		"Курс німецької для україномовних, які живуть у Німеччині або переїжджають туди: п’ятихвилинні картки з уроками, вікторинами й пошуком на малюнку, кожне речення озвучене, і книжка для кожного рівня, пов’язана із застосунком. Від A1 до A2, без облікового запису.",
+		"Курс німецької для україномовних, які живуть у Німеччині або переїжджають туди: п’ятихвилинні картки з уроками, вікторинами й пошуком на малюнку, кожне речення озвучене, і книжка для кожного рівня, пов’язана із застосунком. Від A1 до C2, без облікового запису.",
 	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
 		"Історія Language Quiz: безкоштовний доступний курс німецької A1–C2 від людини, яка вчить мову в Німеччині, для тих, кому важко з лінійними курсами. Без облікового запису, без реклами.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, по 174 сторінки. Читай онлайн або завантаж безкоштовний PDF.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Зв’яжися з автором Language Quiz: відгуки, виправлення, запитання. Одна коротка перевірка на людяність, і ось адреса електронної пошти.",
-	"German A1–A2: {n} free exercises with audio | Language Quiz":
-		"Німецька A1–A2: {n} безкоштовних вправ з аудіо | Language Quiz",
-	"Free German exercises A1 to A2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
-		"Безкоштовні вправи з німецької від A1 до A2 з аудіо: граматика, читання, слухання, диктант і говоріння, усього {n}. Без реєстрації.",
+	"German A1–C2: {n} free exercises with audio | Language Quiz":
+		"Німецька A1–C2: {n} безкоштовних вправ з аудіо | Language Quiz",
+	"Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
+		"Безкоштовні вправи з німецької від A1 до C2 з аудіо: граматика, читання, слухання, диктант і говоріння, усього {n}. Без реєстрації.",
 	"What is my German level? Free word check | Language Quiz":
 		"Який у мене рівень німецької? Безкоштовна перевірка слів",
 	"Find your German level from A1 to C2 in about two minutes: tap the words you know, see about how many German words you know, and where to start learning.":

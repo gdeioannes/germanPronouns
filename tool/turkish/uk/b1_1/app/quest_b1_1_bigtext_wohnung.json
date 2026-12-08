@@ -18,5 +18,17 @@
  "help.hookEn": "Опиши квартиру німецькою, від дивана й великого вікна до старого дерева надворі, з кожним закінченням прикметника правильно і без вгадування.",
  "help.introEn": "Квартира, описана в тексті приблизно на 170 слів, з дванадцятьма прикметниками, які треба доповнити, і всі три таблиці, які ти щойно вивчив(-ла), тут перемішані. Після слів типу der: Das große Wohnzimmer, auf dem bequemen Sofa, der junge Mann. Після слів типу ein: in einer neuen Wohnung, ein großes Fenster, einen kleinen Park, ein schönes Bild, einen neuen Herd, einen modernen Kühlschrank, ein alter Baum. Зовсім без артикля (передсмак Nullartikel): nette Nachbarn, mit heißem Tee. Кожен пропуск дає тобі лише прикметник. Іди по трьох питаннях по черзі: який артикль (слово типу der, типу ein, жодного)? який рід і число? який відмінок? І тоді зчитуй закінчення з таблиці. Саме ця звичка робить закінчення надійними: без вгадування, три питання.",
  "help.rememberEn[0]": "Тип артикля → рід/число → відмінок → закінчення. Завжди в такому порядку.",
- "help.rememberEn[1]": "Давальний після артикля = -en; давальний без артикля = -em / -er / -en."
+ "help.rememberEn[1]": "Давальний після артикля = -en; давальний без артикля = -em / -er / -en.",
+ "inlineBlanks[0].whyEn": "in + де? вимагає давального відмінка. Після einer (жіночий рід, давальний відмінок) прикметник має закінчення -en: einer neuen Wohnung.",
+ "inlineBlanks[1].whyEn": "Після der/die/das у називному відмінку однини прикметник має закінчення -e: das große Wohnzimmer.",
+ "inlineBlanks[2].whyEn": "ein не показує роду, тому його має показати прикметник: середній рід у знахідному відмінку після ein дає -es: ein großes Fenster.",
+ "inlineBlanks[3].whyEn": "auf einen Park це знахідний відмінок чоловічого роду. Після einen прикметник має закінчення -en: einen kleinen Park.",
+ "inlineBlanks[4].whyEn": "Bild це підмет до hängt (називний відмінок, середній рід). Після ein прикметник показує це закінченням -es: ein schönes Bild.",
+ "inlineBlanks[5].whyEn": "auf + де? вимагає давального відмінка. Після dem прикметник завжди має закінчення -en: auf dem bequemen Sofa.",
+ "inlineBlanks[6].whyEn": "Herd це додаток до hat (знахідний відмінок, чоловічий рід). Після einen прикметник має закінчення -en: einen neuen Herd.",
+ "inlineBlanks[7].whyEn": "Kühlschrank це знахідний відмінок чоловічого роду (додаток до hat). Після einen закінчення -en: einen modernen Kühlschrank.",
+ "inlineBlanks[8].whyEn": "Baum це підмет (називний відмінок, чоловічий рід). ein не показує роду, тому прикметник бере -er: ein alter Baum.",
+ "inlineBlanks[9].whyEn": "Артикля немає, тому відмінок показує прикметник: знахідний відмінок множини має -e, як die: nette Nachbarn.",
+ "inlineBlanks[10].whyEn": "Після der у називному відмінку однини прикметник має закінчення -e: der junge Mann.",
+ "inlineBlanks[11].whyEn": "mit вимагає давального відмінка. Артикля немає, тому прикметник бере закінчення артикля (dem → -em): mit heißem Tee."
 }

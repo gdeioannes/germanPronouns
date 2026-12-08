@@ -81,8 +81,8 @@ export const FR: Record<string, string> = {
 		"La langue dans laquelle le site explique l'allemand. Tous les niveaux sont ouverts dans chaque langue ; sous chaque nom, vous voyez les niveaux expliqués dans cette langue.",
 	"Friends at an outdoor café on a summer evening in Berlin-Kreuzberg":
 		"Des amis en terrasse un soir d'été à Berlin-Kreuzberg",
-	"German explained in your language · A1 to A2":
-		"L'allemand expliqué dans votre langue · A1 à A2",
+	"German from A1 to C2 · up to A2 in your language":
+		"L'allemand de A1 à C2 · jusqu'à A2 en français",
 	"Learn German. Live better in Germany.":
 		"Apprendre l'allemand. Mieux vivre en Allemagne.",
 	"The German you need for the café, the flat, the doctor and the neighbours.":
@@ -2718,23 +2718,23 @@ export const FR: Record<string, string> = {
 	"Column for {w}":
 		"Colonne pour {w}",
 	"Language Quiz: Free German Course, Books (PDF) & App, A1–C2":
-		"Apprendre l'allemand gratuitement, de A1 à A2 | Language Quiz",
+		"Apprendre l'allemand gratuitement, de A1 à C2 | Language Quiz",
 	"Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.":
-		"Apprenez l'allemand avec des explications en français : {n} cartes gratuites de cinq minutes, avec leçons, quiz et chasses à l'image, chaque phrase lue à voix haute. De A1 à A2, sans inscription.",
+		"Apprenez l'allemand avec des explications en français : {n} cartes gratuites de cinq minutes, avec leçons, quiz et chasses à l'image, chaque phrase lue à voix haute. De A1 à C2, sans inscription.",
 	"Language Quiz — Swipe your way to German, free":
 		"Language Quiz : l'allemand gratuit, carte après carte",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
-		"Un cours d'allemand pour francophones qui vivent en Allemagne ou s'apprêtent à s'y installer : des cartes de cinq minutes avec leçons, quiz et chasses à l'image, chaque phrase lue à voix haute, et un livre par niveau lié à l'appli. De A1 à A2, sans compte.",
+		"Un cours d'allemand pour francophones qui vivent en Allemagne ou s'apprêtent à s'y installer : des cartes de cinq minutes avec leçons, quiz et chasses à l'image, chaque phrase lue à voix haute, et un livre par niveau lié à l'appli. De A1 à C2, sans compte.",
 	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
 		"L'histoire de Language Quiz : un cours d'allemand gratuit et accessible de A1 à C2, créé en Allemagne par une personne qui apprend l'allemand, pour celles et ceux qui ont du mal avec les cours linéaires. Sans compte, sans publicité.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"Douze livres d'allemand, un par niveau de A1.1 à C2.2 : de vrais lieux, des histoires, de vrais documents et de la pratique, 174 pages chacun. Lisez-les en ligne ou téléchargez le PDF gratuit.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Contactez la personne derrière Language Quiz : retours, corrections, questions. Une petite vérification anti-robot, puis l'adresse e-mail.",
-	"German A1–A2: {n} free exercises with audio | Language Quiz":
-		"Allemand A1–A2 : {n} exercices gratuits avec audio | Language Quiz",
-	"Free German exercises A1 to A2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
-		"Exercices d'allemand gratuits de A1 à A2 avec audio : grammaire, lecture, écoute, dictée et expression orale, {n} en tout. Sans inscription.",
+	"German A1–C2: {n} free exercises with audio | Language Quiz":
+		"Allemand A1–C2 : {n} exercices gratuits avec audio | Language Quiz",
+	"Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
+		"Exercices d'allemand gratuits de A1 à C2 avec audio : grammaire, lecture, écoute, dictée et expression orale, {n} en tout. Sans inscription.",
 	"What is my German level? Free word check | Language Quiz":
 		"Quel est mon niveau d'allemand ? Test de mots gratuit | Language Quiz",
 	"Find your German level from A1 to C2 in about two minutes: tap the words you know, see about how many German words you know, and where to start learning.":

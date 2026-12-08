@@ -81,8 +81,8 @@ export const ES: Record<string, string> = {
 		"El idioma en el que el sitio explica el alemán. Todos los niveles están abiertos en cada idioma; bajo cada nombre ves qué niveles se explican en él.",
 	"Friends at an outdoor café on a summer evening in Berlin-Kreuzberg":
 		"Amigos en una terraza una tarde de verano en Berlín-Kreuzberg",
-	"German explained in your language · A1 to A2":
-		"El alemán explicado en español · de A1 a A2",
+	"German from A1 to C2 · up to A2 in your language":
+		"Alemán de A1 a C2 · hasta A2 en español",
 	"Learn German. Live better in Germany.":
 		"Aprende alemán. Vive mejor en Alemania.",
 	"The German you need for the café, the flat, the doctor and the neighbours.":
@@ -2733,10 +2733,10 @@ export const ES: Record<string, string> = {
 		"Doce libros de alemán, uno por nivel de A1.1 a C2.2: lugares reales, historias, documentos auténticos y práctica, 174 páginas cada uno. Léelos en línea o descarga el PDF gratis.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Ponte en contacto con la persona que hay detrás de Language Quiz: comentarios, correcciones, preguntas. Una comprobación rápida de que eres una persona y luego la dirección de correo.",
-	"German A1–A2: {n} free exercises with audio | Language Quiz":
-		"Alemán A1–A2: {n} ejercicios gratis con audio | Language Quiz",
-	"Free German exercises A1 to A2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
-		"Ejercicios de alemán gratis de A1 a A2 con audio: gramática, lectura, comprensión auditiva, dictado y expresión oral, {n} en total. Sin registro.",
+	"German A1–C2: {n} free exercises with audio | Language Quiz":
+		"Alemán A1–C2: {n} ejercicios gratis con audio | Language Quiz",
+	"Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.":
+		"Ejercicios de alemán gratis de A1 a C2 con audio: gramática, lectura, comprensión auditiva, dictado y expresión oral, {n} en total. Sin registro.",
 	"What is my German level? Free word check | Language Quiz":
 		"¿Cuál es mi nivel de alemán? Prueba de palabras gratis | Language Quiz",
 	"Find your German level from A1 to C2 in about two minutes: tap the words you know, see about how many German words you know, and where to start learning.":

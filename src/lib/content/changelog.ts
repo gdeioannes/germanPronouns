@@ -31,6 +31,17 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-09",
+    title: "Every mistake explained, also at the end of a run",
+    items: [
+      "At the end of a run of ten, the sentences you got wrong are listed with the reason, as the card gave it after the mistake. From B1 the reason is in German, with the English (or your language) behind the button.",
+      "In the long gap texts from B1 to C2, the reasons under your mistakes are now in German too, like every other explanation at those levels, and the English is one tap away. The button shows them in Turkish, Arabic, Ukrainian, French or Spanish when you study in one of those languages.",
+      "In Turkish, Arabic, Ukrainian, French and Spanish, the search results and the home page now say what the course really covers: A1 to C2, with A1 and A2 explained in your language.",
+      "Tapping a word that only exists in the plural (die Ferien, die Daten, die Unterlagen, die Geschwister, die Nebenkosten and 12 more) now says plural, no longer feminine or neuter.",
+      "Two example sentences about Max in the A2.2 and B1.1 word lists no longer contradict his story: he settled in Hamburg, not Leipzig, and the university place in Köln is his sister's. The printed books get this with their next edition.",
+    ],
+  },
+  {
     date: "2026-12-08",
     title: "Every book and every exercise read again",
     highlight: true,

@@ -192,7 +192,7 @@
 
 <Seo
 	title={t('Language Quiz: Free German Course, Books (PDF) & App, A1–C2')}
-	description={t('Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.', { n: lang.limited ? data.localTotal : data.total })}
+	description={t('Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.', { n: data.total })}
 	path="/"
 	ogTitle={t('Language Quiz — Swipe your way to German, free')}
 	ogDescription={t('A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.')}

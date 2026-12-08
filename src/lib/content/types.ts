@@ -488,10 +488,13 @@ export interface InlineBlank {
 	 */
 	cue?: string;
 	/**
-	 * Why the answer is what it is, in one English line: what the correction
-	 * shows under a miss. Authored in assets/content/ladder; optional.
+	 * Why the answer is what it is, in one line: what the correction shows
+	 * under a miss. English to A2, German from B1 (`help.german`). Authored in
+	 * assets/content/ladder; optional.
 	 */
 	why?: string;
+	/** `why` in English when it is German: behind the English button. */
+	whyEn?: string;
 	/**
 	 * Choices, when `kind` is 'select'. A typed gap may carry three wrong
 	 * ones too, for the medal ladder's "choose" step.

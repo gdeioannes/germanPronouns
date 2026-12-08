@@ -114,6 +114,16 @@ const OVERRIDES = {
 };
 
 /**
+ * Row labels that make a poor card as they stand, keyed `de|en`, with the
+ * card the deck carries instead. The B1.2 infinitive drill labels a row
+ * "erholen" (the answer is "sich erholen", which the deck already has from
+ * the damit/um…zu drill), so that card is "sich ausruhen".
+ */
+const RENAME = {
+	'erholen|to relax': { de: 'sich ausruhen', en: 'to rest' }
+};
+
+/**
  * Cards a bad split of a grammar entry produces ("wo? – in / bei / an" →
  * "an = where?", "die da" → "da = that one"), keyed `de|en` because the same
  * word is a fine card elsewhere.
@@ -234,6 +244,8 @@ function add(raw, sourceQuizId) {
 	let de = (raw.de ?? '').trim();
 	const en = (raw.en ?? '').trim();
 	if (!de || !en) return;
+	const renamed = RENAME[`${de}|${en}`];
+	if (renamed) return add({ ...raw, ...renamed }, sourceQuizId);
 	// A case form shown as vocabulary ("der Frau" = "of the woman") is not a
 	// word to learn; its "der" would be read as the noun's article.
 	if (/^of the /.test(en)) return;

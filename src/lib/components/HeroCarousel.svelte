@@ -42,14 +42,14 @@
 
 	// Slide one says why; the others say what the course gives you, each on a
 	// moment of life in Germany.
-	// In Turkish the course is A1–A2, so the level and book slides say so.
+	// In a second language A1–A2 are explained in it, B1–C2 in German; the slides say so.
 	const SLIDES: Slide[] = $derived([
 		{
 			img: 'bergmannstrasse',
 			alt: t('Friends at an outdoor café on a summer evening in Berlin-Kreuzberg'),
 			focus: '60% 60%',
 			place: 'Bergmannstraße, Berlin',
-			kicker: lang.limited ? t('German explained in your language · A1 to A2') : 'German for English speakers · A1 to C2',
+			kicker: lang.limited ? t('German from A1 to C2 · up to A2 in your language') : 'German for English speakers · A1 to C2',
 			title: t('Learn German. Live better in Germany.'),
 			text: t('The German you need for the café, the flat, the doctor and the neighbours.'),
 			pins: [
