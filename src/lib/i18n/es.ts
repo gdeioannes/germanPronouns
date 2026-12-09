@@ -3551,7 +3551,6 @@ export const ES: Record<string, string> = {
 	"Translation or word help is wrong": "La traducción o la ayuda de la palabra es incorrecta",
 	"Something doesn't work (technical)": "Algo no funciona (técnico)",
 	"Something else": "Otra cosa",
-	"Questions and tips about this exercise ({n})": "Preguntas y consejos sobre este ejercicio ({n})",
 	"Questions and tips about this exercise": "Preguntas y consejos sobre este ejercicio",
 	"Ask": "Preguntar",
 	"About this exercise": "Sobre este ejercicio",

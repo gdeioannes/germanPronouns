@@ -14,11 +14,11 @@ if (html.includes('id="nf"')) process.exit(0);
 const head = `<title>Page not found — Language Quiz</title>
 		<meta name="robots" content="noindex" />`;
 
-const body = `<div id="nf" style="font-family: system-ui, sans-serif; max-width: 34rem; margin: 18vh auto 0; padding: 0 16px; line-height: 1.5">
+const body = `<main id="nf" style="font-family: system-ui, sans-serif; max-width: 34rem; margin: 18vh auto 0; padding: 0 16px; line-height: 1.5">
 			<h1 style="font-size: 1.6rem; margin: 0 0 0.5rem">Page not found</h1>
 			<p style="margin: 0 0 1rem">This address does not lead to a page. The start page lists everything the site has.</p>
 			<p style="margin: 0"><a href="/" style="color: inherit">Back to the start</a></p>
-		</div>
+		</main>
 		<script>
 			// The app mounts into the same container; once anything else
 			// appears beside the placeholder, the placeholder goes.

@@ -464,8 +464,10 @@
 		align-self: center;
 		margin-top: 0.2rem;
 	}
+	/* Quieter until three numbers are heard, but still a live button: a
+	   desaturated fill keeps the white label at 4.5:1 (opacity did not). */
 	.meet .start:not(.ready) {
-		opacity: 0.75;
+		filter: saturate(0.45);
 	}
 	.meet .meta {
 		justify-content: center;

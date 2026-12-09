@@ -124,7 +124,7 @@
 		bind:this={button}
 		aria-haspopup="menu"
 		aria-expanded={open}
-		aria-label="{t('Language')}: {current.name}"
+		aria-label="{t('Language')}: {current.name}{bar ? `, ${current.code.toUpperCase()}` : ''}"
 		onclick={toggle}
 	>
 		<Icon name="globe" size="1.1em" />

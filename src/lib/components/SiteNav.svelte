@@ -708,6 +708,23 @@
 		.narrow .bar-cta.books {
 			padding-inline: 0.6rem;
 		}
+		/* 320 px (WCAG reflow): the course button takes two short lines and
+		   the gaps close up, so the bar never scrolls sideways. */
+		.bar-row {
+			gap: 0.35rem;
+			padding-inline: 0.6rem;
+		}
+		.bar-end,
+		.narrow {
+			gap: 0.25rem;
+		}
+		.narrow .bar-cta:not(.books) {
+			max-width: 6.5rem;
+			padding-inline: 0.5rem;
+			line-height: 1.15;
+			text-align: center;
+			white-space: normal;
+		}
 	}
 
 	.forum-link,

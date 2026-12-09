@@ -167,7 +167,8 @@
 		padding: 0 calc(var(--arrow) + 0.15rem) 0 calc(var(--arrow) + 0.3rem);
 		background: var(--paper-highest, var(--surface-alt));
 		box-shadow: inset 0 0 0 1px var(--line);
-		color: var(--ink-muted);
+		/* A shade under --ink-muted: plain muted ink reads 4.4:1 on this grey. */
+		color: color-mix(in srgb, var(--ink-muted) 70%, var(--ink));
 		font-size: 0.7rem;
 		font-weight: 800;
 		letter-spacing: 0.07em;

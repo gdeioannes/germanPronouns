@@ -524,7 +524,7 @@
 				</button>
 			</div>
 			{#if pageCount}
-				<form class="seg pager" role="group" aria-label={t('Page')} onsubmit={(e) => { e.preventDefault(); submitPage(); }}>
+				<form class="seg pager" aria-label={t('Page')} onsubmit={(e) => { e.preventDefault(); submitPage(); }}>
 					<button type="button" aria-label={t('Previous page')} title={t('Previous page')} disabled={pageNow <= 1} onclick={() => stepPage(-1)}>
 						<svg viewBox="0 0 20 16" aria-hidden="true"><path d="M12.5 3l-5 5 5 5" /></svg>
 					</button>

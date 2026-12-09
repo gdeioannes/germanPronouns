@@ -3270,7 +3270,6 @@ export const TR: Record<string, string> = {
 	"Translation or word help is wrong": "Çeviri ya da kelime yardımı yanlış",
 	"Something doesn't work (technical)": "Bir şey çalışmıyor (teknik)",
 	"Something else": "Başka bir şey",
-	"Questions and tips about this exercise ({n})": "Bu alıştırmayla ilgili sorular ve ipuçları ({n})",
 	"Questions and tips about this exercise": "Bu alıştırmayla ilgili sorular ve ipuçları",
 	"Ask": "Sor",
 	"About this exercise": "Bu alıştırma hakkında",

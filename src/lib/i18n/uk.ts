@@ -3553,7 +3553,6 @@ export const UK: Record<string, string> = {
 	"Translation or word help is wrong": "Неправильний переклад або підказка до слова",
 	"Something doesn't work (technical)": "Щось не працює (технічна проблема)",
 	"Something else": "Щось інше",
-	"Questions and tips about this exercise ({n})": "Запитання й поради до цієї вправи ({n})",
 	"Questions and tips about this exercise": "Запитання й поради до цієї вправи",
 	"Ask": "Спитати",
 	"About this exercise": "Про цю вправу",

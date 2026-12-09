@@ -2124,7 +2124,8 @@
 	.news-card.on-cover .news-art { grid-row: 1 / span 2; align-self: end; margin: -14mm 0 0; }
 	/* "Free to share": the band's last line, under the newsletter and its codes, set off by a rule. */
 	.news-pass { grid-column: 1 / 3; grid-row: 2; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5mm 2.5mm; margin-top: -3mm; padding-top: 2mm; border-top: 0.3mm solid rgb(255 255 255 / 0.4); color: #fff; font-size: 8pt; line-height: 1.35; text-decoration: none; }
-	.news-pass b { display: inline-flex; align-items: center; gap: 1.2mm; color: #f5c443; font-weight: 800; white-space: nowrap; }
+	/* Pale gold: 4.6:1 or more on all four band colours (the brighter #f5c443 was 3.5–4.5). */
+	.news-pass b { display: inline-flex; align-items: center; gap: 1.2mm; color: #ffe7a3; font-weight: 800; white-space: nowrap; }
 	.news-pass svg { width: 3.4mm; height: 3.4mm; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 	.news-pass u { font-weight: 800; text-decoration: none; white-space: nowrap; }
 	:global([dir='rtl']) .news-pass svg { transform: scaleX(-1); }
@@ -2167,7 +2168,8 @@
 	.ip-go b { margin-top: 1mm; font-family: var(--serif); font-size: 24pt; line-height: 1.05; }
 	.ip-url { padding: 1.6mm 3.5mm; border-radius: 2mm; background: var(--night); color: #fff; font-size: 11pt; font-weight: 800; }
 	.ip-go small { font-size: 9pt; line-height: 1.4; }
-	.news-page { --disc: 34mm; --fig: 47mm; --sink: 2.5mm; padding: 20mm 18mm 16mm; background: #c9683b; color: #fff; }
+	.news-page { --disc: 34mm; --fig: 47mm; --sink: 2.5mm; padding: 20mm 18mm 16mm; background: #b0532a; color: #fff; }
+	/* A shade deeper than the terracotta accent: white text needs 4.5:1 (#c9683b gave 3.8). */
 	.news-page::before { display: none; }
 	.np-kick { margin: 0; font-size: 9pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
 	.news-page h2 { margin: 3mm 0 0; font-family: var(--serif); font-size: 60pt; line-height: 0.95; color: #fff; }
@@ -2182,7 +2184,7 @@
 	.np-go { display: grid; gap: 1.5mm; justify-items: start; }
 	.np-free { padding: 1.2mm 4mm; border-radius: 50mm; background: var(--navy); color: #fff; font-size: 9pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; transform: rotate(-4deg); }
 	.np-big { margin-top: 1mm; font-family: var(--serif); font-size: 24pt; font-weight: 700; line-height: 1.05; color: var(--navy); text-decoration: none; }
-	.np-url { padding: 1.8mm 3.5mm; border-radius: 2mm; background: #c9683b; color: #fff; font-size: 11pt; white-space: nowrap; font-weight: 800; text-decoration: none; }
+	.np-url { padding: 1.8mm 3.5mm; border-radius: 2mm; background: #b0532a; color: #fff; font-size: 11pt; white-space: nowrap; font-weight: 800; text-decoration: none; }
 	.np-go p { margin: 1mm 0 0; font-size: 9pt; line-height: 1.4; color: var(--muted); }
 
 	/* One line about the app on a chapter's end page. */

@@ -169,6 +169,7 @@
 	}
 
 	.quick a {
+		overflow-wrap: anywhere;
 		color: var(--ink-muted);
 		text-decoration: none;
 		font-weight: 600;
@@ -180,8 +181,10 @@
 	}
 
 	@media (max-width: 48rem) {
+		/* minmax(0, …): a long word (French, Ukrainian) wraps instead of
+		   widening the page past a 320 px screen. */
 		.foot:not(.compact) {
-			grid-template-columns: 1fr;
+			grid-template-columns: minmax(0, 1fr);
 		}
 		.about {
 			order: 2;

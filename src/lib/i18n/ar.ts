@@ -3551,7 +3551,6 @@ export const AR: Record<string, string> = {
 	"Translation or word help is wrong": "الترجمة أو مساعدة الكلمة خاطئة",
 	"Something doesn't work (technical)": "شيء لا يعمل (مشكلة تقنية)",
 	"Something else": "شيء آخر",
-	"Questions and tips about this exercise ({n})": "أسئلة ونصائح حول هذا التمرين ({n})",
 	"Questions and tips about this exercise": "أسئلة ونصائح حول هذا التمرين",
 	"Ask": "اسأل",
 	"About this exercise": "عن هذا التمرين",

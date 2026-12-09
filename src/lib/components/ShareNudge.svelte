@@ -27,7 +27,9 @@
 	}
 </script>
 
-<aside class="nudge">
+<!-- A plain block, not an <aside>: a page can carry two (books + footer),
+     and two identical landmarks only add noise to a screen reader's list. -->
+<div class="nudge">
 	<!-- Decoration: what passing it on looks like, in two lines of German. -->
 	<div class="talk" aria-hidden="true" lang="de" dir="ltr">
 		<span class="b out">Schau mal: gratis!</span>
@@ -40,7 +42,7 @@
 			<Icon name="share" size="1.05em" /> {t('More ways')}
 		</button>
 	</div>
-</aside>
+</div>
 
 <style>
 	.nudge {

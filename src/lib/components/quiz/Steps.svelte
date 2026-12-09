@@ -310,30 +310,33 @@
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
-		gap: 0.3rem;
 	}
 
 	/* A pill for the current section, dots for the rest: the counter's
-	   number, drawn. */
-	/* The button is a 24px-tall strip so a finger finds it; the dot is drawn
-	   inside it. Prev/Next are the full-size way through. */
+	   number, drawn. Every button is a full 24px square (WCAG 2.5.8) with
+	   the small dot drawn in its middle, so the row looks as before but a
+	   finger finds each one. */
 	.dot {
-		width: 0.55rem;
+		display: grid;
+		place-items: center;
+		width: 1.5rem;
 		height: 1.5rem;
 		padding: 0;
 		border: 0;
 		background: none;
 		cursor: pointer;
-		transition: width var(--medium) var(--ease-out);
 	}
 
 	.dot::before {
 		content: '';
 		display: block;
+		width: 0.55rem;
 		height: 0.55rem;
 		border-radius: 999px;
 		background: var(--outline);
-		transition: background var(--medium) var(--ease-out);
+		transition:
+			width var(--medium) var(--ease-out),
+			background var(--medium) var(--ease-out);
 	}
 
 	.dot[data-mark='done']::before {
@@ -348,16 +351,24 @@
 		background: var(--wrong);
 	}
 
-	.dot.current {
-		width: 1.5rem;
-	}
-
 	.dot.current::before {
+		width: 1.25rem;
 		background: var(--accent);
 	}
 
 	@media (max-width: 36rem) {
 		.label {
+			display: none;
+		}
+		/* When the 24px dots would stack into rows on a phone, the row goes:
+		   the counter and Prev/Next carry the way through there. */
+		.dots:has(.dot:nth-child(13)) {
+			display: none;
+		}
+	}
+
+	@media (max-width: 22rem) {
+		.dots:has(.dot:nth-child(8)) {
 			display: none;
 		}
 	}

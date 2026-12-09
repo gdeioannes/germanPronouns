@@ -10,6 +10,7 @@
 	import { page } from '$app/state';
 	import report from '$lib/content/reviewReport.json';
 	import { APP_VERSION, BOOK_EDITION } from '$lib/version';
+	import { ORGANIZATION, absoluteUrl, breadcrumbLd } from '$lib/seo';
 
 	const CATEGORY: Record<string, string> = {
 		'false-claim': 'wrong rule',
@@ -30,6 +31,24 @@
 	title="Content review, November 2026 — Language Quiz"
 	description="Every correction of the November 2026 review of the German in the Language Quiz app and books, with the old and the new wording."
 	path="/changelog/review-2026-11"
+	type="article"
+	jsonLd={[
+		{
+			'@context': 'https://schema.org',
+			'@type': 'Article',
+			headline: 'Content review, November 2026',
+			url: absoluteUrl('/changelog/review-2026-11'),
+			datePublished: '2026-11-25',
+			inLanguage: 'en',
+			author: ORGANIZATION,
+			publisher: ORGANIZATION
+		},
+		breadcrumbLd([
+			{ name: 'Home', path: '/' },
+			{ name: "What's new", path: '/changelog' },
+			{ name: 'Content review, November 2026', path: '/changelog/review-2026-11' }
+		])
+	]}
 />
 
 <SiteNav courseHref={page.data.site?.courseHref ?? '/'} />

@@ -864,7 +864,11 @@
 					aria-haspopup="dialog"
 					aria-expanded={postsOpen}
 					aria-controls="posts-{quiz.id}"
-					aria-label={postCount ? t('Questions and tips about this exercise ({n})', { n: postCount }) : t('Questions and tips about this exercise')}
+					aria-label={missed
+						? `${t('Ask')}: ${t('Questions and tips about this exercise')}`
+						: postCount
+							? `${t('Questions and tips about this exercise')}: ${postCount}`
+							: t('Questions and tips about this exercise')}
 					title={t('Questions and tips about this exercise')}
 					onclick={() => openPosts()}
 				>
