@@ -3194,10 +3194,16 @@ export const TR: Record<string, string> = {
 		"Fotoğraf",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Sonda iki yeni sayfa: yeni kitapların, yeni baskıların ve yeni içeriklerin ilk göründüğü Instagram hesabımız ve notların için bir sayfa.",
+	"B2.1 reprinted":
+		"B2.1 yeniden basıldı",
+	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
+		"B2.1 artık 7. baskı: bir çizgi roman düzeltildi. Diğer on bir kitap değişmedi.",
 	"All twelve books reprinted":
 		"On iki kitabın hepsi yeniden basıldı",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
 		"A1.1'den C2.2'ye bütün kitaplar baştan sona yeniden okundu ve gözden geçirildi. Bir kitap indirdiysen yeniden indir.",
+	"One comic corrected so that Max’s story matches the other books.":
+		"Max’in hikâyesi diğer kitaplarla uyuşsun diye bir çizgi roman düzeltildi.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Baştan sona yeniden okundu ve yapay zekâ (Claude Fable 5.2) ile gözden geçirildi.",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

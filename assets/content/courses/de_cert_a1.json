@@ -441,7 +441,19 @@
       "title": "Personalpronomen",
       "storageKeyPrefix": "quest_a1_1_pronomen_",
       "opensOn": "practise",
-      "warmup": { "pairs": ["s0", "s1", "s2", "s3", "s4", "s5", "s6", "s7", "s8"] },
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
       "promptLabel": "Welches Pronomen?",
       "subjectsLabel": "Pronomen",
       "subjectColumnLabel": "English",
@@ -3285,10 +3297,10 @@
             "text": "Question 1 is answered early, question 5 late. If you have not heard an answer yet, it is still coming — do not panic and do not rewind.",
             "examples": [
               {
-                "de": "Ich heiße Max. Ich bin Student und komme aus England.",
+                "de": "Ich heiße Max. Ich arbeite im Büro und komme aus England.",
                 "en": "The first two facts arrive in the first two sentences.",
                 "focus": [
-                  "Student",
+                  "Büro",
                   "England"
                 ]
               },
@@ -3352,8 +3364,8 @@
       },
       "category": "Daily Life",
       "passageTitle": "Max stellt sich vor",
-      "passage": "Hallo! Ich heiße Max. Ich bin Student und komme aus England. Jetzt wohne ich in München und lerne Deutsch. Ich bin zwanzig Jahre alt. Ich habe einen Hund. Mein Hund heißt Rocky. Er ist klein und braun. Ich wohne mit zwei Freunden in einer Wohnung. Am Wochenende spiele ich Fußball und höre gern Musik. Am Abend koche ich oft Pasta. Und wer bist du?",
-      "passageTranslation": "Hello! My name is Max. I am a student and come from England. Now I live in Munich and I am learning German. I am twenty years old. I have a dog. My dog is called Rocky. He is small and brown. I live with two friends in a flat. At the weekend I play football and like listening to music. In the evening I often cook pasta. And who are you?",
+      "passage": "Hallo! Ich heiße Max. Ich arbeite im Büro und komme aus England. Jetzt wohne ich in Hamburg und lerne Deutsch. Ich bin zwanzig Jahre alt. Ich habe einen Hund. Mein Hund heißt Rocky. Er ist klein und braun. Ich wohne mit zwei Freunden in einer Wohnung. Am Wochenende spiele ich Fußball und höre gern Musik. Am Abend koche ich oft Pasta. Und wer bist du?",
+      "passageTranslation": "Hello! My name is Max. I work in an office and come from England. Now I live in Hamburg and I am learning German. I am twenty years old. I have a dog. My dog is called Rocky. He is small and brown. I live with two friends in a flat. At the weekend I play football and like listening to music. In the evening I often cook pasta. And who are you?",
       "questions": [
         {
           "question": "Woher kommt Max?",
@@ -3363,7 +3375,7 @@
             "aus Österreich"
           ],
           "correctIndex": 1,
-          "explanation": "\"… und komme aus England.\" — he lives in Munich now, but he comes from England.",
+          "explanation": "\"… und komme aus England.\" — he lives in Hamburg now, but he comes from England.",
           "questionTranslation": "Where is Max from?",
           "optionsTranslation": [
             "from Germany",
@@ -3376,15 +3388,15 @@
           "options": [
             "Er ist Lehrer.",
             "Er ist Arzt.",
-            "Er ist Student."
+            "Er arbeitet im Büro."
           ],
           "correctIndex": 2,
-          "explanation": "\"Ich bin Student …\" — he studies; he is not a teacher or a doctor.",
+          "explanation": "\"Ich arbeite im Büro …\" — he works in an office; he is not a teacher or a doctor.",
           "questionTranslation": "What does Max do?",
           "optionsTranslation": [
             "He is a teacher.",
             "He is a doctor.",
-            "He is a student."
+            "He works in an office."
           ]
         },
         {
@@ -3443,15 +3455,15 @@
           "question": "Wo wohnt Max jetzt?",
           "options": [
             "in London",
-            "in München",
+            "in Hamburg",
             "in Berlin"
           ],
           "correctIndex": 1,
-          "explanation": "\"Jetzt wohne ich in München\" — he lives in Munich now.",
+          "explanation": "\"Jetzt wohne ich in Hamburg\" — he lives in Hamburg now.",
           "questionTranslation": "Where does Max live now?",
           "optionsTranslation": [
             "in London",
-            "in Munich",
+            "in Hamburg",
             "in Berlin"
           ]
         },
@@ -3510,7 +3522,7 @@
           ]
         },
         {
-          "question": "Was lernt Max in München?",
+          "question": "Was lernt Max in Hamburg?",
           "options": [
             "Englisch",
             "Deutsch",
@@ -3518,8 +3530,8 @@
             "Pasta"
           ],
           "correctIndex": 1,
-          "explanation": "\"Jetzt wohne ich in München und lerne Deutsch.\"",
-          "questionTranslation": "What does Max learn in Munich?",
+          "explanation": "\"Jetzt wohne ich in Hamburg und lerne Deutsch.\"",
+          "questionTranslation": "What does Max learn in Hamburg?",
           "optionsTranslation": [
             "English",
             "German",
@@ -6125,7 +6137,7 @@
         "a1.sein-haben"
       ],
       "image": "quest_a1_1_hoeren_vorstellung",
-      "imageDescription": "a young student waving hello with a small brown dog at his feet, a Munich skyline with towers behind"
+      "imageDescription": "a young man waving hello with a small brown dog at his feet, the Hamburg harbour with cranes behind"
     },
     {
       "type": "fillBlank",
@@ -21312,7 +21324,9 @@
           "en": "tomorrow",
           "kind": "word",
           "sourceQuizId": "quest_a1_1_zahlen",
-          "example": "Heute Wasser, morgen Wein."
+          "example": "Heute Wasser, morgen Wein.",
+          "image": "morgen",
+          "imageHint": true
         },
         {
           "de": "gestern",
@@ -21491,7 +21505,8 @@
           "sourceQuizId": "quest_a1_1_zahlen_gross",
           "article": "der",
           "plural": "-n",
-          "image": "kunde"
+          "image": "kunde",
+          "imageHint": true
         },
         {
           "de": "Waage",
@@ -22088,7 +22103,8 @@
           "sourceQuizId": "quest_a1_1_praesens",
           "article": "der",
           "plural": "Morgen",
-          "image": "morgen"
+          "image": "morgen",
+          "imageHint": true
         },
         {
           "de": "Brötchen",
@@ -22106,7 +22122,8 @@
           "sourceQuizId": "quest_a1_1_praesens",
           "article": "die",
           "plural": "-en",
-          "image": "arbeit"
+          "image": "arbeit",
+          "imageHint": true
         },
         {
           "de": "Mittagessen",
@@ -22124,7 +22141,8 @@
           "sourceQuizId": "quest_a1_1_praesens",
           "article": "der",
           "plural": "-e",
-          "image": "abend"
+          "image": "abend",
+          "imageHint": true
         },
         {
           "de": "Abendessen",
@@ -22839,7 +22857,8 @@
           "sourceQuizId": "quest_a1_1_alphabet",
           "article": "die",
           "plural": "-en",
-          "image": "anmeldung"
+          "image": "anmeldung",
+          "imageHint": true
         },
         {
           "de": "Wartezimmer",
@@ -23138,7 +23157,8 @@
           "sourceQuizId": "quest_a1_1_sein_haben",
           "article": "die",
           "plural": "-en",
-          "image": "rechnung"
+          "image": "rechnung",
+          "imageHint": true
         },
         {
           "de": "Trinkgeld",
@@ -23342,7 +23362,8 @@
           "sourceQuizId": "quest_a1_1_wortbildung",
           "article": "die",
           "plural": "-n",
-          "image": "leiter"
+          "image": "leiter",
+          "imageHint": true
         },
         {
           "de": "Farbe",
@@ -23511,7 +23532,9 @@
           "sourceQuizId": "quest_a1_1_wortbildung",
           "article": "die",
           "plural": "-n",
-          "example": "Die Größe ist vier mal vierzig."
+          "example": "Die Größe ist vier mal vierzig.",
+          "image": "groesse",
+          "imageHint": true
         },
         {
           "de": "Gang",
@@ -23689,7 +23712,8 @@
           "en": "gone, away",
           "kind": "word",
           "sourceQuizId": "quest_a1_1_wortschatz",
-          "example": "Die Katze ist weg."
+          "example": "Die Katze ist weg.",
+          "image": "weg"
         },
         {
           "de": "stolz",
@@ -49019,7 +49043,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "der",
           "plural": "-e",
-          "image": "kurs"
+          "image": "kurs",
+          "imageHint": true
         },
         {
           "de": "Lehrer",
@@ -49045,7 +49070,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "der",
           "plural": "Schüler",
-          "image": "schueler"
+          "image": "schueler",
+          "imageHint": true
         },
         {
           "de": "Schule",
@@ -49090,7 +49116,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "die",
           "plural": "-en",
-          "image": "anmeldung"
+          "image": "anmeldung",
+          "imageHint": true
         },
         {
           "de": "Gebühr",
@@ -49099,7 +49126,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "die",
           "plural": "-en",
-          "image": "gebuehr"
+          "image": "gebuehr",
+          "imageHint": true
         },
         {
           "de": "Pause",
@@ -49108,7 +49136,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "die",
           "plural": "-n",
-          "image": "pause"
+          "image": "pause",
+          "imageHint": true
         },
         {
           "de": "Gitarre",
@@ -49144,7 +49173,8 @@
           "sourceQuizId": "quest_a1_2_modalverben",
           "article": "der",
           "plural": "—",
-          "image": "sport"
+          "image": "sport",
+          "imageHint": true
         },
         {
           "de": "Fußball",
@@ -49438,7 +49468,8 @@
           "sourceQuizId": "quest_a1_2_uhrzeit",
           "article": "die",
           "plural": "Ankünfte",
-          "image": "ankunft"
+          "image": "ankunft",
+          "imageHint": true
         },
         {
           "de": "Verspätung",
@@ -49447,7 +49478,8 @@
           "sourceQuizId": "quest_a1_2_uhrzeit",
           "article": "die",
           "plural": "-en",
-          "image": "verspaetung"
+          "image": "verspaetung",
+          "imageHint": true
         },
         {
           "de": "Durchsage",
@@ -49492,7 +49524,8 @@
           "sourceQuizId": "quest_a1_2_uhrzeit",
           "article": "der",
           "plural": "-e",
-          "image": "abend"
+          "image": "abend",
+          "imageHint": true
         },
         {
           "de": "pünktlich",
@@ -49668,7 +49701,8 @@
           "sourceQuizId": "quest_a1_2_datum",
           "article": "der",
           "plural": "Kalender",
-          "image": "kalender"
+          "image": "kalender",
+          "imageHint": true
         },
         {
           "de": "Tag",
@@ -49709,7 +49743,8 @@
           "kind": "noun",
           "sourceQuizId": "quest_a1_2_datum",
           "article": "die",
-          "image": "ferien"
+          "image": "ferien",
+          "imageHint": true
         },
         {
           "de": "Urlaub",
@@ -49754,7 +49789,8 @@
           "sourceQuizId": "quest_a1_2_datum",
           "article": "der",
           "plural": "-e",
-          "image": "freund"
+          "image": "freund",
+          "imageHint": true
         },
         {
           "de": "Freundin",
@@ -49763,7 +49799,8 @@
           "sourceQuizId": "quest_a1_2_datum",
           "article": "die",
           "plural": "-nen",
-          "image": "freundin"
+          "image": "freundin",
+          "imageHint": true
         },
         {
           "de": "heute",
@@ -49775,7 +49812,9 @@
           "de": "morgen",
           "en": "tomorrow",
           "kind": "word",
-          "sourceQuizId": "quest_a1_2_datum"
+          "sourceQuizId": "quest_a1_2_datum",
+          "image": "morgen",
+          "imageHint": true
         },
         {
           "de": "frei haben",
@@ -49848,7 +49887,8 @@
           "en": "poor",
           "kind": "word",
           "sourceQuizId": "quest_a1_2_datum",
-          "example": "Arme Lena!"
+          "example": "Arme Lena!",
+          "image": "arm"
         },
         {
           "de": "ganz",
@@ -49982,7 +50022,8 @@
           "sourceQuizId": "quest_a1_2_trennbare",
           "article": "das",
           "plural": "Dächer",
-          "image": "dach"
+          "image": "dach",
+          "imageHint": true
         },
         {
           "de": "Haustür",
@@ -50591,7 +50632,8 @@
           "sourceQuizId": "quest_a1_2_hoeflich",
           "article": "der",
           "plural": "Gäste",
-          "image": "gast"
+          "image": "gast",
+          "imageHint": true
         },
         {
           "de": "Rechnung",
@@ -50600,7 +50642,8 @@
           "sourceQuizId": "quest_a1_2_hoeflich",
           "article": "die",
           "plural": "-en",
-          "image": "rechnung"
+          "image": "rechnung",
+          "imageHint": true
         },
         {
           "de": "Trinkgeld",
@@ -50618,7 +50661,8 @@
           "sourceQuizId": "quest_a1_2_hoeflich",
           "article": "der",
           "plural": "—",
-          "image": "hunger"
+          "image": "hunger",
+          "imageHint": true
         },
         {
           "de": "Durst",
@@ -50627,7 +50671,8 @@
           "sourceQuizId": "quest_a1_2_hoeflich",
           "article": "der",
           "plural": "—",
-          "image": "durst"
+          "image": "durst",
+          "imageHint": true
         },
         {
           "de": "lecker",
@@ -50815,7 +50860,8 @@
           "sourceQuizId": "quest_a1_2_koerper",
           "article": "die",
           "plural": "Praxen",
-          "image": "praxis"
+          "image": "praxis",
+          "imageHint": true
         },
         {
           "de": "Medikament",
@@ -50833,7 +50879,8 @@
           "sourceQuizId": "quest_a1_2_koerper",
           "article": "das",
           "plural": "Thermometer",
-          "image": "thermometer"
+          "image": "thermometer",
+          "imageHint": true
         },
         {
           "de": "Schnupfen",
@@ -50842,7 +50889,8 @@
           "sourceQuizId": "quest_a1_2_koerper",
           "article": "der",
           "plural": "—",
-          "image": "schnupfen"
+          "image": "schnupfen",
+          "imageHint": true
         },
         {
           "de": "Krankenkasse",
@@ -50851,7 +50899,8 @@
           "sourceQuizId": "quest_a1_2_koerper",
           "article": "die",
           "plural": "-n",
-          "image": "krankenkasse"
+          "image": "krankenkasse",
+          "imageHint": true
         },
         {
           "de": "Gute Besserung!",
@@ -50864,7 +50913,9 @@
           "en": "to cough",
           "kind": "word",
           "sourceQuizId": "quest_a1_2_koerper",
-          "example": "Ich huste seit drei Tagen."
+          "example": "Ich huste seit drei Tagen.",
+          "image": "husten",
+          "imageHint": true
         },
         {
           "de": "atmen",
@@ -50990,7 +51041,9 @@
           "article": "der",
           "plural": "-s",
           "note": "die Chefin",
-          "example": "Mein Chef sitzt im Wartezimmer."
+          "example": "Mein Chef sitzt im Wartezimmer.",
+          "image": "chef",
+          "imageHint": true
         },
         {
           "de": "Flohmarkt",
@@ -51095,7 +51148,8 @@
           "sourceQuizId": "quest_a1_2_perfekt_intro",
           "article": "die",
           "plural": "-n",
-          "image": "geschichte"
+          "image": "geschichte",
+          "imageHint": true
         },
         {
           "de": "Familie",
@@ -51113,7 +51167,8 @@
           "sourceQuizId": "quest_a1_2_perfekt_intro",
           "article": "die",
           "plural": "-s",
-          "image": "oma"
+          "image": "oma",
+          "imageHint": true
         },
         {
           "de": "Opa",
@@ -51122,7 +51177,8 @@
           "sourceQuizId": "quest_a1_2_perfekt_intro",
           "article": "der",
           "plural": "-s",
-          "image": "opa"
+          "image": "opa",
+          "imageHint": true
         },
         {
           "de": "früher",
@@ -51529,7 +51585,8 @@
           "sourceQuizId": "quest_a1_2_satzbau",
           "article": "die",
           "plural": "-en",
-          "image": "nachricht"
+          "image": "nachricht",
+          "imageHint": true
         },
         {
           "de": "E-Mail",
@@ -51547,7 +51604,8 @@
           "sourceQuizId": "quest_a1_2_satzbau",
           "article": "das",
           "plural": "Passwörter",
-          "image": "passwort"
+          "image": "passwort",
+          "imageHint": true
         },
         {
           "de": "Computer",
@@ -51729,7 +51787,9 @@
           "kind": "noun",
           "sourceQuizId": "quest_a1_2_satzbau",
           "article": "der",
-          "example": "Das ist ein guter Vorschlag."
+          "example": "Das ist ein guter Vorschlag.",
+          "image": "vorschlag",
+          "imageHint": true
         }
       ],
       "help": {
@@ -65339,7 +65399,7 @@
       "subjectColumnLabel": "Deutsch",
       "level": "A2.1",
       "help": {
-        "intro": "Fifteen sentences at a time, from a pool of thirty, in the Perfekt, heard and typed. Two things are being trained: hearing the helper — habe / hast / hat / bin / bist / ist / sind — at the start, and writing the participle correctly at the end, ge- and all. The helper gives away the verb's type before you have heard the verb: bin / ist / sind mean a movement or change verb is coming (gefahren, gekommen, aufgestanden). Write the sentence whole, and check the two ends against each other: a sein-helper with a haben-participle means you misheard one of them.",
+        "intro": "Ten sentences at a time, from a pool of thirty, in the Perfekt, heard and typed. Two things are being trained: hearing the helper — habe / hast / hat / bin / bist / ist / sind — at the start, and writing the participle correctly at the end, ge- and all. The helper gives away the verb's type before you have heard the verb: bin / ist / sind mean a movement or change verb is coming (gefahren, gekommen, aufgestanden). Write the sentence whole, and check the two ends against each other: a sein-helper with a haben-participle means you misheard one of them.",
         "tips": [
           {
             "kind": "rule",
@@ -72561,7 +72621,8 @@
           "sourceQuizId": "quest_a2_1_perfekt_haben",
           "article": "die",
           "plural": "-nen",
-          "image": "kollegin"
+          "image": "kollegin",
+          "imageHint": true
         },
         {
           "de": "Kaffeemaschine",
@@ -73096,7 +73157,8 @@
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "der",
           "plural": "Drachen",
-          "image": "drachen"
+          "image": "drachen",
+          "imageHint": true
         },
         {
           "de": "Puppenhaus",
@@ -73193,7 +73255,8 @@
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "die",
           "plural": "-",
-          "image": "eltern"
+          "image": "eltern",
+          "imageHint": true
         },
         {
           "de": "Schwester",
@@ -73202,7 +73265,8 @@
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "die",
           "plural": "-n",
-          "image": "schwester"
+          "image": "schwester",
+          "imageHint": true
         },
         {
           "de": "Bruder",
@@ -73211,7 +73275,8 @@
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "der",
           "plural": "Brüder",
-          "image": "bruder"
+          "image": "bruder",
+          "imageHint": true
         },
         {
           "de": "streng",
@@ -73335,7 +73400,8 @@
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "der",
           "plural": "Kindergärten",
-          "example": "Mit drei war ich im Kindergarten."
+          "example": "Mit drei war ich im Kindergarten.",
+          "image": "kindergarten"
         },
         {
           "de": "Geschwister",
@@ -73343,7 +73409,9 @@
           "kind": "noun",
           "sourceQuizId": "quest_a2_1_war_hatte",
           "article": "die",
-          "example": "Hast du Geschwister?"
+          "example": "Hast du Geschwister?",
+          "image": "geschwister",
+          "imageHint": true
         },
         {
           "de": "Taschengeld",
@@ -73514,7 +73582,8 @@
           "sourceQuizId": "quest_a2_1_dativ_artikel",
           "article": "die",
           "plural": "-",
-          "image": "leute"
+          "image": "leute",
+          "imageHint": true
         },
         {
           "de": "Formular",
@@ -73830,7 +73899,8 @@
           "sourceQuizId": "quest_a2_1_dativ_praep",
           "article": "die",
           "plural": "-n",
-          "image": "pumpe"
+          "image": "pumpe",
+          "imageHint": true
         },
         {
           "de": "Radweg",
@@ -73866,7 +73936,8 @@
           "sourceQuizId": "quest_a2_1_dativ_praep",
           "article": "die",
           "plural": "-nen",
-          "image": "freundin"
+          "image": "freundin",
+          "imageHint": true
         },
         {
           "de": "Oma",
@@ -73875,7 +73946,8 @@
           "sourceQuizId": "quest_a2_1_dativ_praep",
           "article": "die",
           "plural": "-s",
-          "image": "oma"
+          "image": "oma",
+          "imageHint": true
         },
         {
           "de": "mit dem Rad",
@@ -73972,7 +74044,9 @@
           "sourceQuizId": "quest_a2_1_dativ_praep",
           "article": "der",
           "plural": "Kilometer",
-          "example": "Noch zehn Kilometer bis Konstanz!"
+          "example": "Noch zehn Kilometer bis Konstanz!",
+          "image": "kilometer",
+          "imageHint": true
         },
         {
           "de": "Zoll",
@@ -74160,7 +74234,8 @@
           "sourceQuizId": "quest_a2_1_pronomen_dativ",
           "article": "die",
           "plural": "-n",
-          "image": "groesse"
+          "image": "groesse",
+          "imageHint": true
         },
         {
           "de": "Verkäufer",
@@ -74178,7 +74253,8 @@
           "sourceQuizId": "quest_a2_1_pronomen_dativ",
           "article": "der",
           "plural": "Vorhänge",
-          "image": "vorhang"
+          "image": "vorhang",
+          "imageHint": true
         },
         {
           "de": "Farbe",
@@ -74464,7 +74540,8 @@
           "sourceQuizId": "quest_a2_1_dativ_akkusativ",
           "article": "der",
           "plural": "Kalender",
-          "image": "kalender"
+          "image": "kalender",
+          "imageHint": true
         },
         {
           "de": "Blumen",
@@ -74683,7 +74760,8 @@
           "sourceQuizId": "quest_a2_1_woher_wo_wohin",
           "article": "das",
           "plural": "-e",
-          "image": "tor"
+          "image": "tor",
+          "imageHint": true
         },
         {
           "de": "Weg",
@@ -74969,7 +75047,8 @@
           "sourceQuizId": "quest_a2_1_temporal_2",
           "article": "die",
           "plural": "-n",
-          "image": "geschichte"
+          "image": "geschichte",
+          "imageHint": true
         },
         {
           "de": "Land",
@@ -75799,7 +75878,8 @@
           "sourceQuizId": "quest_a2_1_schreiben_wochenende",
           "article": "die",
           "plural": "-en",
-          "image": "nachricht"
+          "image": "nachricht",
+          "imageHint": true
         },
         {
           "de": "weil",
@@ -89291,7 +89371,7 @@
       "subjectColumnLabel": "Deutsch",
       "level": "A2.2",
       "help": {
-        "intro": "Fifteen sentences at a time, from a pool of thirty from this module, heard and typed: two-way prepositions (auf dem Tisch, in den Kühlschrank, vor dem Kino), weil- and dass-clauses with the verb at the end, two imperative sentences (Trink viel und bleib im Bett! Nimm bitte deine Tabletten!), two reflexive verbs (Wir treffen uns …, Ich freue mich auf …), a health sentence (Mein Hals tut weh) and one superlative (die beste Schülerin). Two things are being trained by ear. The case after the preposition — dem / der for a position, den / die / das for a movement — which you can only get right if you also hear the verb (liegt vs lege, hängt vs stell). And the verb at the end of a weil- or dass-clause, after the comma. Write the comma when you hear the pause before weil / dass, and write the verb as the last word. Umlauts and ß are checked leniently; the case endings are not.",
+        "intro": "Ten sentences at a time, from a pool of thirty from this module, heard and typed: two-way prepositions (auf dem Tisch, in den Kühlschrank, vor dem Kino), weil- and dass-clauses with the verb at the end, two imperative sentences (Trink viel und bleib im Bett! Nimm bitte deine Tabletten!), two reflexive verbs (Wir treffen uns …, Ich freue mich auf …), a health sentence (Mein Hals tut weh) and one superlative (die beste Schülerin). Two things are being trained by ear. The case after the preposition — dem / der for a position, den / die / das for a movement — which you can only get right if you also hear the verb (liegt vs lege, hängt vs stell). And the verb at the end of a weil- or dass-clause, after the comma. Write the comma when you hear the pause before weil / dass, and write the verb as the last word. Umlauts and ß are checked leniently; the case endings are not.",
         "tips": [
           {
             "kind": "rule",
@@ -102352,7 +102432,8 @@
           "sourceQuizId": "quest_a2_2_reflexiv",
           "article": "der",
           "plural": "-e",
-          "image": "freund"
+          "image": "freund",
+          "imageHint": true
         },
         {
           "de": "Freundin",
@@ -102361,7 +102442,8 @@
           "sourceQuizId": "quest_a2_2_reflexiv",
           "article": "die",
           "plural": "-nen",
-          "image": "freundin"
+          "image": "freundin",
+          "imageHint": true
         },
         {
           "de": "Handy",
@@ -102492,7 +102574,8 @@
           "sourceQuizId": "quest_a2_2_reflexiv",
           "article": "der",
           "plural": "Blumensträuße",
-          "example": "Max kauft einen Blumenstrauß für Sophie."
+          "example": "Max kauft einen Blumenstrauß für Sophie.",
+          "image": "blumenstrauss"
         },
         {
           "de": "Absage",
@@ -102501,7 +102584,9 @@
           "sourceQuizId": "quest_a2_2_reflexiv",
           "article": "die",
           "plural": "-n",
-          "example": "Sophie schickt eine Absage."
+          "example": "Sophie schickt eine Absage.",
+          "image": "absage",
+          "imageHint": true
         },
         {
           "de": "hoffentlich",
@@ -102889,7 +102974,8 @@
           "sourceQuizId": "quest_a2_2_indirekte_fragen",
           "article": "der",
           "plural": "—",
-          "image": "eintritt"
+          "image": "eintritt",
+          "imageHint": true
         },
         {
           "de": "Führung",
@@ -102915,7 +103001,8 @@
           "sourceQuizId": "quest_a2_2_indirekte_fragen",
           "article": "die",
           "plural": "-nen",
-          "image": "kollegin"
+          "image": "kollegin",
+          "imageHint": true
         },
         {
           "de": "Formular",
@@ -103229,7 +103316,8 @@
           "sourceQuizId": "quest_a2_2_gesundheit",
           "article": "der",
           "plural": "—",
-          "image": "schlaf"
+          "image": "schlaf",
+          "imageHint": true
         },
         {
           "de": "Pause",
@@ -103238,7 +103326,8 @@
           "sourceQuizId": "quest_a2_2_gesundheit",
           "article": "die",
           "plural": "-n",
-          "image": "pause"
+          "image": "pause",
+          "imageHint": true
         },
         {
           "de": "Stress",
@@ -103720,7 +103809,8 @@
           "sourceQuizId": "quest_a2_2_kleidung",
           "article": "die",
           "plural": "-nen",
-          "example": "Die Verkäuferin bringt ein Dirndl."
+          "example": "Die Verkäuferin bringt ein Dirndl.",
+          "image": "verkaeuferin"
         },
         {
           "de": "Sonderangebot",
@@ -103756,7 +103846,8 @@
           "sourceQuizId": "quest_a2_2_relativ_intro",
           "article": "der",
           "plural": "Täter",
-          "image": "taeter"
+          "image": "taeter",
+          "imageHint": true
         },
         {
           "de": "Zeuge",
@@ -103765,7 +103856,8 @@
           "sourceQuizId": "quest_a2_2_relativ_intro",
           "article": "der",
           "plural": "-n",
-          "image": "zeuge"
+          "image": "zeuge",
+          "imageHint": true
         },
         {
           "de": "Zeugin",
@@ -103774,7 +103866,8 @@
           "sourceQuizId": "quest_a2_2_relativ_intro",
           "article": "die",
           "plural": "-nen",
-          "image": "zeugin"
+          "image": "zeugin",
+          "imageHint": true
         },
         {
           "de": "Dieb",
@@ -104196,7 +104289,8 @@
           "sourceQuizId": "quest_a2_2_praeteritum_intro",
           "article": "die",
           "plural": "-n",
-          "image": "geschichte"
+          "image": "geschichte",
+          "imageHint": true
         },
         {
           "de": "Stadt",
@@ -105135,7 +105229,8 @@
           "sourceQuizId": "quest_a2_2_wortbildung",
           "article": "die",
           "plural": "-en",
-          "image": "zeitschrift"
+          "image": "zeitschrift",
+          "imageHint": true
         },
         {
           "de": "Ausweis",
@@ -105180,7 +105275,8 @@
           "sourceQuizId": "quest_a2_2_wortbildung",
           "article": "die",
           "plural": "-en",
-          "image": "erzaehlung"
+          "image": "erzaehlung",
+          "imageHint": true
         },
         {
           "de": "Wörter",
@@ -105213,7 +105309,8 @@
           "sourceQuizId": "quest_a2_2_wortbildung",
           "article": "der",
           "plural": "Schüler",
-          "image": "schueler"
+          "image": "schueler",
+          "imageHint": true
         },
         {
           "de": "unmöglich",
@@ -105368,7 +105465,9 @@
           "kind": "noun",
           "sourceQuizId": "quest_a2_2_wortbildung",
           "article": "die",
-          "example": "Die Frist für das Buch ist vier Wochen."
+          "example": "Die Frist für das Buch ist vier Wochen.",
+          "image": "frist",
+          "imageHint": true
         },
         {
           "de": "Autor",
@@ -105474,7 +105573,8 @@
           "sourceQuizId": "quest_a2_2_genitiv_s_datum",
           "article": "der",
           "plural": "-e",
-          "image": "fuehrerschein"
+          "image": "fuehrerschein",
+          "imageHint": true
         },
         {
           "de": "Versicherung",
@@ -105491,7 +105591,8 @@
           "sourceQuizId": "quest_a2_2_genitiv_s_datum",
           "article": "die",
           "plural": "-en",
-          "image": "rechnung"
+          "image": "rechnung",
+          "imageHint": true
         },
         {
           "de": "Vertrag",
@@ -105500,7 +105601,8 @@
           "sourceQuizId": "quest_a2_2_genitiv_s_datum",
           "article": "der",
           "plural": "Verträge",
-          "image": "vertrag"
+          "image": "vertrag",
+          "imageHint": true
         },
         {
           "de": "Betreff",
@@ -120015,7 +120117,7 @@
       "subjectColumnLabel": "Deutsch",
       "level": "B1.1",
       "help": {
-        "intro": "Fünfzehn Sätze mit Wünschen und Bitten im Konjunktiv II (die Form für Wünsche und höfliche Bitten). Du hörst sie und tippst sie. Dein Ohr muss zwei Dinge hören, die dein Auge leicht sieht. Erstens der Umlaut: hätte/hatte, wäre/war, könnte/konnte, müsste/musste unterscheiden sich nur in einem Vokal. Achte auf den hellen Laut (ä, ö, ü) und schreib die Punkte, denn Wenn ich Zeit hatte ist ein anderer Satz. Zweitens der Rahmen: würde oder die kurze Form steht an Position 2, der Infinitiv ganz am Ende: Ich würde gern mehr reisen. Hör also nach der Pause weiter, bis das letzte Wort kommt. In diesem Diktat prüfen wir die Umlaute streng, denn genau darum geht es. hatte statt hätte ist falsch, also tippe die Punkte.",
+        "intro": "Dreißig Sätze mit Wünschen und Bitten im Konjunktiv II (die Form für Wünsche und höfliche Bitten). Du hörst sie und tippst sie. Dein Ohr muss zwei Dinge hören, die dein Auge leicht sieht. Erstens der Umlaut: hätte/hatte, wäre/war, könnte/konnte, müsste/musste unterscheiden sich nur in einem Vokal. Achte auf den hellen Laut (ä, ö, ü) und schreib die Punkte, denn Wenn ich Zeit hatte ist ein anderer Satz. Zweitens der Rahmen: würde oder die kurze Form steht an Position 2, der Infinitiv ganz am Ende: Ich würde gern mehr reisen. Hör also nach der Pause weiter, bis das letzte Wort kommt. In diesem Diktat prüfen wir die Umlaute streng, denn genau darum geht es. hatte statt hätte ist falsch, also tippe die Punkte.",
         "tips": [
           {
             "kind": "rule",
@@ -120154,7 +120256,7 @@
         "exam": "hätte, wäre und könnte richtig zu schreiben ist bei jeder höflichen schriftlichen Bitte wichtig: in den Schreibaufgaben der B1-Prüfung und in deinen eigenen E-Mails.",
         "hook": "Zwei kleine Punkte machen aus „I had“ ein „I'd like“. Trainiere also dein Ohr, damit du hätte, wäre und könnte immer hörst.",
         "hookEn": "Two little dots turn 'I had' into 'I'd like', so train your ear to catch hätte, wäre and könnte every time.",
-        "introEn": "Fifteen sentences of wishes and requests in the Konjunktiv II, heard and typed. The ear must catch two things the eye finds easy. First, the umlaut: hätte/hatte, wäre/war, könnte/konnte, müsste/musste differ by one vowel — listen for the front vowel (ä, ö, ü) and write the dots, because 'Wenn ich Zeit hatte' is a different sentence. Second, the frame: würde or the one-word form in position 2, and the infinitive at the very end — Ich würde gern mehr reisen — so keep listening past the pause for the last word. In this dictation the umlauts are checked strictly, because they are the whole point: hatte for hätte is marked wrong, so type the dots.",
+        "introEn": "Thirty sentences of wishes and requests in the Konjunktiv II, heard and typed. The ear must catch two things the eye finds easy. First, the umlaut: hätte/hatte, wäre/war, könnte/konnte, müsste/musste differ by one vowel — listen for the front vowel (ä, ö, ü) and write the dots, because 'Wenn ich Zeit hatte' is a different sentence. Second, the frame: würde or the one-word form in position 2, and the infinitive at the very end — Ich würde gern mehr reisen — so keep listening past the pause for the last word. In this dictation the umlauts are checked strictly, because they are the whole point: hatte for hätte is marked wrong, so type the dots.",
         "rememberEn": [
           "ä ö ü: front vowel heard → dots written.",
           "Verb at the end; comma at the pause."
@@ -132136,7 +132238,8 @@
           "sourceQuizId": "quest_b1_1_arbeit",
           "article": "die",
           "plural": "-en",
-          "image": "erfahrung"
+          "image": "erfahrung",
+          "imageHint": true
         },
         {
           "de": "Praktikum",
@@ -132145,7 +132248,8 @@
           "sourceQuizId": "quest_b1_1_arbeit",
           "article": "das",
           "plural": "Praktika",
-          "image": "praktikum"
+          "image": "praktikum",
+          "imageHint": true
         },
         {
           "de": "Büro",
@@ -132400,7 +132504,8 @@
           "sourceQuizId": "quest_b1_1_adj_bestimmt",
           "article": "die",
           "plural": "-n",
-          "image": "flagge"
+          "image": "flagge",
+          "imageHint": true
         },
         {
           "de": "Vogel",
@@ -132489,7 +132594,8 @@
           "sourceQuizId": "quest_b1_1_adj_bestimmt",
           "article": "der",
           "plural": "-n",
-          "image": "nachbar"
+          "image": "nachbar",
+          "imageHint": true
         },
         {
           "de": "Regel",
@@ -133084,7 +133190,8 @@
           "sourceQuizId": "quest_b1_1_adjektive_als_nomen",
           "article": "die",
           "plural": "—",
-          "image": "mitternacht"
+          "image": "mitternacht",
+          "imageHint": true
         },
         {
           "de": "Party",
@@ -133379,7 +133486,8 @@
           "sourceQuizId": "quest_b1_1_konj2_wuerde",
           "article": "der",
           "plural": "Gäste",
-          "image": "gast"
+          "image": "gast",
+          "imageHint": true
         },
         {
           "de": "Zimmer",
@@ -133468,7 +133576,8 @@
           "sourceQuizId": "quest_b1_1_konj2_wuerde",
           "article": "das",
           "plural": "-e",
-          "image": "problem"
+          "image": "problem",
+          "imageHint": true
         },
         {
           "de": "Aussicht",
@@ -133690,7 +133799,8 @@
           "sourceQuizId": "quest_b1_1_konj2_wuerde",
           "article": "das",
           "plural": "Gästebücher",
-          "example": "Lena schreibt etwas ins Gästebuch."
+          "example": "Lena schreibt etwas ins Gästebuch.",
+          "image": "gaestebuch"
         },
         {
           "de": "Schloss",
@@ -134464,7 +134574,8 @@
           "sourceQuizId": "quest_b1_1_relativ",
           "article": "der",
           "plural": "—",
-          "image": "sport"
+          "image": "sport",
+          "imageHint": true
         },
         {
           "de": "Kneipe",
@@ -134987,7 +135098,9 @@
           "sourceQuizId": "quest_b1_1_genitiv",
           "article": "die",
           "plural": "Genehmigungen",
-          "example": "Für den Umbau braucht man eine Genehmigung."
+          "example": "Für den Umbau braucht man eine Genehmigung.",
+          "image": "genehmigung",
+          "imageHint": true
         },
         {
           "de": "Anwohner",
@@ -135129,14 +135242,16 @@
           "en": "the West",
           "kind": "noun",
           "sourceQuizId": "quest_b1_1_konjunktionen",
-          "article": "der"
+          "article": "der",
+          "image": "westen"
         },
         {
           "de": "Osten",
           "en": "the East",
           "kind": "noun",
           "sourceQuizId": "quest_b1_1_konjunktionen",
-          "article": "der"
+          "article": "der",
+          "image": "osten"
         },
         {
           "de": "Kindheit",
@@ -135172,7 +135287,8 @@
           "sourceQuizId": "quest_b1_1_konjunktionen",
           "article": "die",
           "plural": "-s",
-          "image": "oma"
+          "image": "oma",
+          "imageHint": true
         },
         {
           "de": "Schule",
@@ -135370,7 +135486,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "der",
           "plural": "-en",
-          "image": "student"
+          "image": "student",
+          "imageHint": true
         },
         {
           "de": "Studentin",
@@ -135404,7 +135521,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "die",
           "plural": "-en",
-          "image": "pruefung"
+          "image": "pruefung",
+          "imageHint": true
         },
         {
           "de": "Semester",
@@ -135422,7 +135540,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "das",
           "plural": "Stipendien",
-          "image": "stipendium"
+          "image": "stipendium",
+          "imageHint": true
         },
         {
           "de": "Mensa",
@@ -135492,7 +135611,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "der",
           "plural": "-e",
-          "image": "termin"
+          "image": "termin",
+          "imageHint": true
         },
         {
           "de": "Lust",
@@ -135501,7 +135621,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "die",
           "plural": "—",
-          "image": "lust"
+          "image": "lust",
+          "imageHint": true
         },
         {
           "de": "Zeit",
@@ -135510,7 +135631,8 @@
           "sourceQuizId": "quest_b1_1_infinitiv_zu",
           "article": "die",
           "plural": "—",
-          "image": "zeit"
+          "image": "zeit",
+          "imageHint": true
         },
         {
           "de": "sich einschreiben",
@@ -135675,7 +135797,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "die",
           "plural": "-en",
-          "image": "regierung"
+          "image": "regierung",
+          "imageHint": true
         },
         {
           "de": "Partei",
@@ -135692,7 +135815,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "der",
           "plural": "-n",
-          "image": "abgeordnete"
+          "image": "abgeordnete",
+          "imageHint": true
         },
         {
           "de": "Wahl",
@@ -135737,7 +135861,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "der",
           "plural": "-en",
-          "image": "praesident"
+          "image": "praesident",
+          "imageHint": true
         },
         {
           "de": "Gesetz",
@@ -135755,7 +135880,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "die",
           "plural": "-n",
-          "image": "demokratie"
+          "image": "demokratie",
+          "imageHint": true
         },
         {
           "de": "Mehrheit",
@@ -135789,7 +135915,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "der",
           "plural": "Vorschläge",
-          "image": "vorschlag"
+          "image": "vorschlag",
+          "imageHint": true
         },
         {
           "de": "Umfrage",
@@ -135798,7 +135925,8 @@
           "sourceQuizId": "quest_b1_1_email_redemittel",
           "article": "die",
           "plural": "-n",
-          "image": "umfrage"
+          "image": "umfrage",
+          "imageHint": true
         },
         {
           "de": "Betreff",
@@ -163271,7 +163399,8 @@
           "sourceQuizId": "quest_b1_2_technik",
           "article": "die",
           "plural": "Mäuse",
-          "image": "maus"
+          "image": "maus",
+          "imageHint": true
         },
         {
           "de": "Drucker",
@@ -163524,7 +163653,8 @@
           "sourceQuizId": "quest_b1_2_praet_reg",
           "article": "das",
           "plural": "-e",
-          "image": "tor"
+          "image": "tor",
+          "imageHint": true
         },
         {
           "de": "Turm",
@@ -163817,7 +163947,9 @@
           "sourceQuizId": "quest_b1_2_praet_reg",
           "article": "der",
           "plural": "Bürger",
-          "example": "Jeder Bürger kannte die Geschichte."
+          "example": "Jeder Bürger kannte die Geschichte.",
+          "image": "buerger",
+          "imageHint": true
         },
         {
           "de": "Wehrgang",
@@ -164203,7 +164335,8 @@
           "sourceQuizId": "quest_b1_2_passiv",
           "article": "die",
           "plural": "-n",
-          "image": "pumpe"
+          "image": "pumpe",
+          "imageHint": true
         },
         {
           "de": "Schaufel",
@@ -164254,7 +164387,8 @@
           "sourceQuizId": "quest_b1_2_passiv",
           "article": "der",
           "plural": "-e",
-          "image": "bericht"
+          "image": "bericht",
+          "imageHint": true
         },
         {
           "de": "retten",
@@ -164534,7 +164668,8 @@
           "sourceQuizId": "quest_b1_2_passiv_modal_intro",
           "article": "der",
           "plural": "—",
-          "image": "klimaschutz"
+          "image": "klimaschutz",
+          "imageHint": true
         },
         {
           "de": "Energie",
@@ -164957,7 +165092,9 @@
           "sourceQuizId": "quest_b1_2_n_deklination",
           "article": "die",
           "plural": "Quellen",
-          "example": "Jede Quelle muss klar sein."
+          "example": "Jede Quelle muss klar sein.",
+          "image": "quelle",
+          "imageHint": true
         },
         {
           "de": "Abonnent",
@@ -165047,7 +165184,8 @@
           "sourceQuizId": "quest_b1_2_damit_umzu",
           "article": "die",
           "plural": "-n",
-          "image": "kruecke"
+          "image": "kruecke",
+          "imageHint": true
         },
         {
           "de": "Pflaster",
@@ -165136,7 +165274,8 @@
           "sourceQuizId": "quest_b1_2_damit_umzu",
           "article": "der",
           "plural": "—",
-          "image": "schlaf"
+          "image": "schlaf",
+          "imageHint": true
         },
         {
           "de": "Schicht",
@@ -165447,7 +165586,8 @@
           "sourceQuizId": "quest_b1_2_konnektoren_zweiteilig",
           "article": "die",
           "plural": "-n",
-          "image": "waage"
+          "image": "waage",
+          "imageHint": true
         },
         {
           "de": "Siegel",
@@ -166351,7 +166491,8 @@
           "sourceQuizId": "quest_b1_2_schreiben_geschichte",
           "article": "das",
           "plural": "Gespenster",
-          "example": "Nachts geht ein Gespenst durch den Turm."
+          "example": "Nachts geht ein Gespenst durch den Turm.",
+          "image": "gespenst"
         },
         {
           "de": "Knappe",
@@ -166396,7 +166537,8 @@
           "sourceQuizId": "quest_b1_2_modalpartikeln_intro",
           "article": "der",
           "plural": "Vorhänge",
-          "image": "vorhang"
+          "image": "vorhang",
+          "imageHint": true
         },
         {
           "de": "Schauspieler",
@@ -166476,7 +166618,8 @@
           "sourceQuizId": "quest_b1_2_modalpartikeln_intro",
           "article": "die",
           "plural": "-en",
-          "image": "inszenierung"
+          "image": "inszenierung",
+          "imageHint": true
         },
         {
           "de": "Stück",
@@ -166738,7 +166881,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "das",
           "plural": "-e",
-          "image": "abitur"
+          "image": "abitur",
+          "imageHint": true
         },
         {
           "de": "Ausbildung",
@@ -166756,7 +166900,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "das",
           "plural": "Studien",
-          "image": "studium"
+          "image": "studium",
+          "imageHint": true
         },
         {
           "de": "Beruf",
@@ -166791,7 +166936,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "die",
           "plural": "-en",
-          "image": "pruefung"
+          "image": "pruefung",
+          "imageHint": true
         },
         {
           "de": "Anmeldung",
@@ -166800,7 +166946,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "die",
           "plural": "-en",
-          "image": "anmeldung"
+          "image": "anmeldung",
+          "imageHint": true
         },
         {
           "de": "Visum",
@@ -166809,7 +166956,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "das",
           "plural": "Visa",
-          "image": "visum"
+          "image": "visum",
+          "imageHint": true
         },
         {
           "de": "Abschied",
@@ -166869,7 +167017,8 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "der",
           "plural": "-e",
-          "image": "freund"
+          "image": "freund",
+          "imageHint": true
         },
         {
           "de": "vermissen",
@@ -167010,7 +167159,9 @@
           "sourceQuizId": "quest_b1_2_wortschatz",
           "article": "die",
           "plural": "—",
-          "example": "Die Abreise ist am Montag um sieben Uhr."
+          "example": "Die Abreise ist am Montag um sieben Uhr.",
+          "image": "abreise",
+          "imageHint": true
         },
         {
           "de": "Andenken",
@@ -196485,7 +196636,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "der",
           "plural": "-en",
-          "image": "praesident"
+          "image": "praesident",
+          "imageHint": true
         },
         {
           "de": "Abgeordnete",
@@ -196494,7 +196646,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "der",
           "plural": "-n",
-          "image": "abgeordnete"
+          "image": "abgeordnete",
+          "imageHint": true
         },
         {
           "de": "Steuer",
@@ -196503,7 +196656,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-n",
-          "image": "steuer"
+          "image": "steuer",
+          "imageHint": true
         },
         {
           "de": "Rente",
@@ -196512,7 +196666,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-n",
-          "image": "rente"
+          "image": "rente",
+          "imageHint": true
         },
         {
           "de": "Umfrage",
@@ -196530,7 +196685,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-en",
-          "image": "gewerkschaft"
+          "image": "gewerkschaft",
+          "imageHint": true
         },
         {
           "de": "Vorschlag",
@@ -196539,7 +196695,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "der",
           "plural": "Vorschläge",
-          "image": "vorschlag"
+          "image": "vorschlag",
+          "imageHint": true
         },
         {
           "de": "Entscheidung",
@@ -196548,7 +196705,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-en",
-          "image": "entscheidung"
+          "image": "entscheidung",
+          "imageHint": true
         },
         {
           "de": "Nachricht",
@@ -196557,7 +196715,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-en",
-          "image": "nachricht"
+          "image": "nachricht",
+          "imageHint": true
         },
         {
           "de": "Zeitung",
@@ -196575,7 +196734,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "der",
           "plural": "-e",
-          "image": "bericht"
+          "image": "bericht",
+          "imageHint": true
         },
         {
           "de": "Mikrofon",
@@ -196602,7 +196762,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "die",
           "plural": "-n",
-          "image": "quelle"
+          "image": "quelle",
+          "imageHint": true
         },
         {
           "de": "Gerücht",
@@ -196611,7 +196772,8 @@
           "sourceQuizId": "quest_b2_1_konj1",
           "article": "das",
           "plural": "-e",
-          "image": "geruecht"
+          "image": "geruecht",
+          "imageHint": true
         },
         {
           "de": "bestätigen",
@@ -196820,7 +196982,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "die",
           "plural": "-nen",
-          "image": "zeugin"
+          "image": "zeugin",
+          "imageHint": true
         },
         {
           "de": "Angeklagte",
@@ -196829,7 +196992,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "der",
           "plural": "-n",
-          "image": "angeklagte"
+          "image": "angeklagte",
+          "imageHint": true
         },
         {
           "de": "Klage",
@@ -196838,7 +197002,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "die",
           "plural": "-n",
-          "image": "klage"
+          "image": "klage",
+          "imageHint": true
         },
         {
           "de": "Urteil",
@@ -196864,7 +197029,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "der",
           "plural": "Täter",
-          "image": "taeter"
+          "image": "taeter",
+          "imageHint": true
         },
         {
           "de": "Geldbuße",
@@ -196873,7 +197039,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "die",
           "plural": "-n",
-          "image": "geldbusse"
+          "image": "geldbusse",
+          "imageHint": true
         },
         {
           "de": "Vertrag",
@@ -196882,7 +197049,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "der",
           "plural": "Verträge",
-          "image": "vertrag"
+          "image": "vertrag",
+          "imageHint": true
         },
         {
           "de": "Streit",
@@ -196899,7 +197067,8 @@
           "sourceQuizId": "quest_b2_1_konj1_vergangenheit",
           "article": "der",
           "plural": "-n",
-          "image": "nachbar"
+          "image": "nachbar",
+          "imageHint": true
         },
         {
           "de": "Hecke",
@@ -197164,7 +197333,8 @@
           "sourceQuizId": "quest_b2_1_verben_praep",
           "article": "der",
           "plural": "Schüler",
-          "image": "schueler"
+          "image": "schueler",
+          "imageHint": true
         },
         {
           "de": "Eltern",
@@ -197174,7 +197344,8 @@
           "article": "die",
           "plural": "—",
           "image": "eltern",
-          "note": "nur Plural"
+          "note": "nur Plural",
+          "imageHint": true
         },
         {
           "de": "Tafel",
@@ -197227,7 +197398,8 @@
           "sourceQuizId": "quest_b2_1_verben_praep",
           "article": "die",
           "plural": "-n",
-          "image": "pause"
+          "image": "pause",
+          "imageHint": true
         },
         {
           "de": "Pausenbrot",
@@ -197777,7 +197949,8 @@
           "sourceQuizId": "quest_b2_1_modalpassiv",
           "article": "die",
           "plural": "-en",
-          "image": "genehmigung"
+          "image": "genehmigung",
+          "imageHint": true
         },
         {
           "de": "Fehler",
@@ -197803,7 +197976,8 @@
           "sourceQuizId": "quest_b2_1_modalpassiv",
           "article": "der",
           "plural": "-e",
-          "image": "termin"
+          "image": "termin",
+          "imageHint": true
         },
         {
           "de": "bauen",
@@ -198430,7 +198604,8 @@
           "sourceQuizId": "quest_b2_1_lassen",
           "article": "die",
           "plural": "-en",
-          "image": "rechnung"
+          "image": "rechnung",
+          "imageHint": true
         },
         {
           "de": "Mechaniker",
@@ -198728,7 +198903,8 @@
           "sourceQuizId": "quest_b2_1_partizip_adj",
           "article": "die",
           "plural": "-en",
-          "image": "frist"
+          "image": "frist",
+          "imageHint": true
         },
         {
           "de": "Beamte",
@@ -198773,7 +198949,8 @@
           "sourceQuizId": "quest_b2_1_partizip_adj",
           "article": "das",
           "plural": "Gehälter",
-          "image": "gehalt"
+          "image": "gehalt",
+          "imageHint": true
         },
         {
           "de": "Bescheid",
@@ -199101,7 +199278,8 @@
           "sourceQuizId": "quest_b2_1_mittelfeld",
           "article": "die",
           "plural": "-en",
-          "image": "verspaetung"
+          "image": "verspaetung",
+          "imageHint": true
         },
         {
           "de": "Laptop",
@@ -199379,7 +199557,8 @@
           "sourceQuizId": "quest_b2_1_konnektoren",
           "article": "die",
           "plural": "—",
-          "image": "teilzeit"
+          "image": "teilzeit",
+          "imageHint": true
         },
         {
           "de": "Büro",
@@ -199397,7 +199576,8 @@
           "sourceQuizId": "quest_b2_1_konnektoren",
           "article": "der",
           "plural": "-n",
-          "image": "kollege"
+          "image": "kollege",
+          "imageHint": true
         },
         {
           "de": "Überstunden",
@@ -199405,7 +199585,8 @@
           "kind": "noun",
           "sourceQuizId": "quest_b2_1_konnektoren",
           "article": "die",
-          "image": "ueberstunden"
+          "image": "ueberstunden",
+          "imageHint": true
         },
         {
           "de": "Vorteil",
@@ -199593,7 +199774,9 @@
           "sourceQuizId": "quest_b2_1_konnektoren",
           "article": "der",
           "plural": "—",
-          "example": "Im Homeoffice fehlt der Austausch mit den Kollegen."
+          "example": "Im Homeoffice fehlt der Austausch mit den Kollegen.",
+          "image": "austausch",
+          "imageHint": true
         },
         {
           "de": "Gleichgewicht",
@@ -199629,7 +199812,8 @@
           "sourceQuizId": "quest_b2_1_stellungnahme",
           "article": "die",
           "plural": "-n",
-          "image": "kohle"
+          "image": "kohle",
+          "imageHint": true
         },
         {
           "de": "Solaranlage",
@@ -199665,7 +199849,8 @@
           "sourceQuizId": "quest_b2_1_stellungnahme",
           "article": "der",
           "plural": "—",
-          "image": "klimaschutz"
+          "image": "klimaschutz",
+          "imageHint": true
         },
         {
           "de": "Erderwärmung",
@@ -199674,7 +199859,8 @@
           "sourceQuizId": "quest_b2_1_stellungnahme",
           "article": "die",
           "plural": "—",
-          "image": "erderwaermung"
+          "image": "erderwaermung",
+          "imageHint": true
         },
         {
           "de": "Dürre",
@@ -199692,7 +199878,8 @@
           "sourceQuizId": "quest_b2_1_stellungnahme",
           "article": "das",
           "plural": "Hochwasser",
-          "image": "hochwasser"
+          "image": "hochwasser",
+          "imageHint": true
         },
         {
           "de": "Wald",
@@ -199710,7 +199897,8 @@
           "sourceQuizId": "quest_b2_1_stellungnahme",
           "article": "die",
           "plural": "-en",
-          "image": "sanierung"
+          "image": "sanierung",
+          "imageHint": true
         },
         {
           "de": "Dorf",
@@ -199932,7 +200120,8 @@
           "sourceQuizId": "quest_b2_1_schreiben_stellungnahme",
           "article": "der",
           "plural": "Gäste",
-          "image": "gast"
+          "image": "gast",
+          "imageHint": true
         },
         {
           "de": "Sendung",
@@ -199967,7 +200156,8 @@
           "sourceQuizId": "quest_b2_1_schreiben_stellungnahme",
           "article": "die",
           "plural": "Leinwände",
-          "image": "leinwand"
+          "image": "leinwand",
+          "imageHint": true
         },
         {
           "de": "Behauptung",
@@ -230209,7 +230399,8 @@
           "sourceQuizId": "quest_b2_2_umwelt",
           "article": "die",
           "plural": "-en",
-          "image": "wissenschaft"
+          "image": "wissenschaft",
+          "imageHint": true
         },
         {
           "de": "Labor",
@@ -230271,7 +230462,8 @@
           "sourceQuizId": "quest_b2_2_umwelt",
           "article": "die",
           "plural": "-n",
-          "image": "stichprobe"
+          "image": "stichprobe",
+          "imageHint": true
         },
         {
           "de": "Globus",
@@ -230289,7 +230481,8 @@
           "sourceQuizId": "quest_b2_2_umwelt",
           "article": "der",
           "plural": "-e",
-          "image": "bericht"
+          "image": "bericht",
+          "imageHint": true
         },
         {
           "de": "Eis",
@@ -230540,7 +230733,8 @@
           "sourceQuizId": "quest_b2_2_irreal",
           "article": "der",
           "plural": "—",
-          "image": "eintritt"
+          "image": "eintritt",
+          "imageHint": true
         },
         {
           "de": "Gewinn",
@@ -230557,7 +230751,8 @@
           "sourceQuizId": "quest_b2_2_irreal",
           "article": "der",
           "plural": "-e",
-          "image": "verlust"
+          "image": "verlust",
+          "imageHint": true
         },
         {
           "de": "Glück",
@@ -230626,7 +230821,8 @@
           "sourceQuizId": "quest_b2_2_irreal",
           "article": "das",
           "plural": "Risiken",
-          "image": "risiko"
+          "image": "risiko",
+          "imageHint": true
         },
         {
           "de": "Chance",
@@ -230635,7 +230831,8 @@
           "sourceQuizId": "quest_b2_2_irreal",
           "article": "die",
           "plural": "-n",
-          "image": "chance"
+          "image": "chance",
+          "imageHint": true
         },
         {
           "de": "gewinnen",
@@ -231235,7 +231432,8 @@
           "sourceQuizId": "quest_b2_2_sollen_subjektiv",
           "article": "der",
           "plural": "-n",
-          "image": "nachbar"
+          "image": "nachbar",
+          "imageHint": true
         },
         {
           "de": "Nachbarin",
@@ -231574,7 +231772,8 @@
           "sourceQuizId": "quest_b2_2_genitiv_praep",
           "article": "die",
           "plural": "-n",
-          "image": "behoerde"
+          "image": "behoerde",
+          "imageHint": true
         },
         {
           "de": "Mitteilung",
@@ -231824,7 +232023,8 @@
           "sourceQuizId": "quest_b2_2_konditional_nominal",
           "article": "die",
           "plural": "-en",
-          "image": "rechnung"
+          "image": "rechnung",
+          "imageHint": true
         },
         {
           "de": "Vertrag",
@@ -231833,7 +232033,8 @@
           "sourceQuizId": "quest_b2_2_konditional_nominal",
           "article": "der",
           "plural": "Verträge",
-          "image": "vertrag"
+          "image": "vertrag",
+          "imageHint": true
         },
         {
           "de": "Unterschrift",
@@ -231869,7 +232070,8 @@
           "sourceQuizId": "quest_b2_2_konditional_nominal",
           "article": "der",
           "plural": "-n",
-          "image": "zeuge"
+          "image": "zeuge",
+          "imageHint": true
         },
         {
           "de": "Verfügung",
@@ -232219,7 +232421,8 @@
           "sourceQuizId": "quest_b2_2_partizip_attribut",
           "article": "die",
           "plural": "-en",
-          "image": "genehmigung"
+          "image": "genehmigung",
+          "imageHint": true
         },
         {
           "de": "Zeitplan",
@@ -232783,7 +232986,8 @@
           "sourceQuizId": "quest_b2_2_konzessiv",
           "article": "die",
           "plural": "-en",
-          "image": "rezension"
+          "image": "rezension",
+          "imageHint": true
         },
         {
           "de": "Zeitschrift",
@@ -232792,7 +232996,8 @@
           "sourceQuizId": "quest_b2_2_konzessiv",
           "article": "die",
           "plural": "-en",
-          "image": "zeitschrift"
+          "image": "zeitschrift",
+          "imageHint": true
         },
         {
           "de": "Bücherstapel",
@@ -232819,7 +233024,8 @@
           "sourceQuizId": "quest_b2_2_konzessiv",
           "article": "die",
           "plural": "-n",
-          "image": "seite"
+          "image": "seite",
+          "imageHint": true
         },
         {
           "de": "Mikrofon",
@@ -233343,7 +233549,8 @@
           "sourceQuizId": "quest_b2_2_indefinit",
           "article": "die",
           "plural": "Werkbänke",
-          "example": "Auf der Werkbank liegen Zange und Schrauben."
+          "example": "Auf der Werkbank liegen Zange und Schrauben.",
+          "image": "werkbank"
         },
         {
           "de": "Wegwerfgesellschaft",
@@ -233379,7 +233586,8 @@
           "sourceQuizId": "quest_b2_2_schreiben_beschwerde",
           "article": "die",
           "plural": "-n",
-          "image": "miete"
+          "image": "miete",
+          "imageHint": true
         },
         {
           "de": "Heizung",
@@ -233764,7 +233972,8 @@
           "sourceQuizId": "quest_b2_2_wortschatz",
           "article": "die",
           "plural": "-s",
-          "image": "oma"
+          "image": "oma",
+          "imageHint": true
         },
         {
           "de": "Debatte",
@@ -233790,7 +233999,8 @@
           "sourceQuizId": "quest_b2_2_wortschatz",
           "article": "die",
           "plural": "-n",
-          "image": "steuer"
+          "image": "steuer",
+          "imageHint": true
         },
         {
           "de": "Massentierhaltung",
@@ -261392,7 +261602,8 @@
           "sourceQuizId": "quest_c1_1_genitiv_schriftsprache",
           "article": "der",
           "plural": "Verträge",
-          "image": "vertrag"
+          "image": "vertrag",
+          "imageHint": true
         },
         {
           "de": "Klausel",
@@ -261462,7 +261673,8 @@
           "sourceQuizId": "quest_c1_1_genitiv_schriftsprache",
           "article": "die",
           "plural": "-n",
-          "image": "waage"
+          "image": "waage",
+          "imageHint": true
         },
         {
           "de": "hinsichtlich",
@@ -261723,7 +261935,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "die",
           "plural": "-en",
-          "image": "konjunktur"
+          "image": "konjunktur",
+          "imageHint": true
         },
         {
           "de": "Inflation",
@@ -261732,7 +261945,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "die",
           "plural": "-en",
-          "image": "inflation"
+          "image": "inflation",
+          "imageHint": true
         },
         {
           "de": "Leitzins",
@@ -261741,7 +261955,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "der",
           "plural": "-en",
-          "image": "leitzins"
+          "image": "leitzins",
+          "imageHint": true
         },
         {
           "de": "Rezession",
@@ -261750,7 +261965,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "die",
           "plural": "-en",
-          "image": "rezession"
+          "image": "rezession",
+          "imageHint": true
         },
         {
           "de": "Einkommen",
@@ -261759,7 +261975,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "das",
           "plural": "Einkommen",
-          "image": "einkommen"
+          "image": "einkommen",
+          "imageHint": true
         },
         {
           "de": "Steuer",
@@ -261768,7 +261985,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "die",
           "plural": "-n",
-          "image": "steuer"
+          "image": "steuer",
+          "imageHint": true
         },
         {
           "de": "Gehalt",
@@ -261777,7 +261995,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_grafik",
           "article": "das",
           "plural": "Gehälter",
-          "image": "gehalt"
+          "image": "gehalt",
+          "imageHint": true
         },
         {
           "de": "Sparschwein",
@@ -262093,7 +262312,8 @@
           "sourceQuizId": "quest_c1_1_funktionsverbgefuege",
           "article": "die",
           "plural": "-en",
-          "image": "gewerkschaft"
+          "image": "gewerkschaft",
+          "imageHint": true
         },
         {
           "de": "Tarifvertrag",
@@ -262102,7 +262322,8 @@
           "sourceQuizId": "quest_c1_1_funktionsverbgefuege",
           "article": "der",
           "plural": "Tarifverträge",
-          "image": "tarifvertrag"
+          "image": "tarifvertrag",
+          "imageHint": true
         },
         {
           "de": "Mitarbeiter",
@@ -262120,7 +262341,8 @@
           "sourceQuizId": "quest_c1_1_funktionsverbgefuege",
           "article": "die",
           "plural": "-n",
-          "image": "pause"
+          "image": "pause",
+          "imageHint": true
         },
         {
           "de": "zur Verfügung stellen",
@@ -263353,7 +263575,8 @@
           "sourceQuizId": "quest_c1_1_adverbialsaetze",
           "article": "das",
           "plural": "-e",
-          "image": "geraet"
+          "image": "geraet",
+          "imageHint": true
         },
         {
           "de": "Mikroskop",
@@ -263664,7 +263887,8 @@
           "sourceQuizId": "quest_c1_1_konjunktionaladverbien",
           "article": "die",
           "plural": "-n",
-          "image": "kohle"
+          "image": "kohle",
+          "imageHint": true
         },
         {
           "de": "Stahl",
@@ -263752,7 +263976,8 @@
           "sourceQuizId": "quest_c1_1_konjunktionaladverbien",
           "article": "die",
           "plural": "-n",
-          "image": "rente"
+          "image": "rente",
+          "imageHint": true
         },
         {
           "de": "Strukturwandel",
@@ -263966,7 +264191,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_darstellen",
           "article": "das",
           "plural": "Visa",
-          "image": "visum"
+          "image": "visum",
+          "imageHint": true
         },
         {
           "de": "Ausweis",
@@ -264010,7 +264236,8 @@
           "sourceQuizId": "quest_c1_1_sprechen_darstellen",
           "article": "die",
           "plural": "-n",
-          "image": "behoerde"
+          "image": "behoerde",
+          "imageHint": true
         },
         {
           "de": "Formular",
@@ -291375,7 +291602,8 @@
           "sourceQuizId": "quest_c1_2_modal_vermutung",
           "article": "der",
           "plural": "Täter",
-          "image": "taeter"
+          "image": "taeter",
+          "imageHint": true
         },
         {
           "de": "Taschenlampe",
@@ -291670,7 +291898,8 @@
           "sourceQuizId": "quest_c1_2_modal_hoerensagen",
           "article": "die",
           "plural": "-en",
-          "image": "zeitschrift"
+          "image": "zeitschrift",
+          "imageHint": true
         },
         {
           "de": "Tageszeitung",
@@ -291724,7 +291953,8 @@
           "sourceQuizId": "quest_c1_2_modal_hoerensagen",
           "article": "die",
           "plural": "-n",
-          "image": "leiter"
+          "image": "leiter",
+          "imageHint": true
         },
         {
           "de": "Mauer",
@@ -291976,7 +292206,8 @@
           "sourceQuizId": "quest_c1_2_modalpartikeln",
           "article": "der",
           "plural": "Vorhänge",
-          "image": "vorhang"
+          "image": "vorhang",
+          "imageHint": true
         },
         {
           "de": "Klavier",
@@ -292021,7 +292252,8 @@
           "sourceQuizId": "quest_c1_2_modalpartikeln",
           "article": "die",
           "plural": "-n",
-          "image": "maske"
+          "image": "maske",
+          "imageHint": true
         },
         {
           "de": "Perücke",
@@ -292158,7 +292390,9 @@
           "sourceQuizId": "quest_c1_2_modalpartikeln",
           "article": "die",
           "plural": "Zugaben",
-          "example": "Nach der Zugabe klatscht das Publikum noch fünf Minuten."
+          "example": "Nach der Zugabe klatscht das Publikum noch fünf Minuten.",
+          "image": "zugabe",
+          "imageHint": true
         },
         {
           "de": "Ensemble",
@@ -292298,7 +292532,8 @@
           "sourceQuizId": "quest_c1_2_wortbildung_vor",
           "article": "der",
           "plural": "-e",
-          "image": "fuehrerschein"
+          "image": "fuehrerschein",
+          "imageHint": true
         },
         {
           "de": "Motor",
@@ -292406,7 +292641,8 @@
           "sourceQuizId": "quest_c1_2_wortbildung_vor",
           "article": "die",
           "plural": "-en",
-          "image": "pruefung"
+          "image": "pruefung",
+          "imageHint": true
         },
         {
           "de": "Fahrlehrer",
@@ -292595,7 +292831,8 @@
           "sourceQuizId": "quest_c1_2_numerus_gender",
           "article": "der",
           "plural": "-en",
-          "image": "student"
+          "image": "student",
+          "imageHint": true
         },
         {
           "de": "Studentin",
@@ -292622,7 +292859,8 @@
           "sourceQuizId": "quest_c1_2_numerus_gender",
           "article": "der",
           "plural": "Schüler",
-          "image": "schueler"
+          "image": "schueler",
+          "imageHint": true
         },
         {
           "de": "Tafel",
@@ -292723,7 +292961,8 @@
           "sourceQuizId": "quest_c1_2_numerus_gender",
           "article": "die",
           "plural": "-",
-          "image": "leute"
+          "image": "leute",
+          "imageHint": true
         },
         {
           "de": "Eltern",
@@ -292732,7 +292971,8 @@
           "sourceQuizId": "quest_c1_2_numerus_gender",
           "article": "die",
           "plural": "-",
-          "image": "eltern"
+          "image": "eltern",
+          "imageHint": true
         },
         {
           "de": "Ferien",
@@ -292740,7 +292980,8 @@
           "kind": "noun",
           "sourceQuizId": "quest_c1_2_numerus_gender",
           "article": "die",
-          "image": "ferien"
+          "image": "ferien",
+          "imageHint": true
         },
         {
           "de": "Möglichkeit",
@@ -293270,7 +293511,8 @@
           "sourceQuizId": "quest_c1_2_umformung_1",
           "article": "der",
           "plural": "Kalender",
-          "image": "kalender"
+          "image": "kalender",
+          "imageHint": true
         },
         {
           "de": "Lampe",
@@ -293314,7 +293556,8 @@
           "sourceQuizId": "quest_c1_2_umformung_1",
           "article": "die",
           "plural": "-en",
-          "image": "gebuehr"
+          "image": "gebuehr",
+          "imageHint": true
         },
         {
           "de": "Widerspruch",
@@ -293573,7 +293816,8 @@
           "sourceQuizId": "quest_c1_2_register_formell",
           "article": "der",
           "plural": "-n",
-          "image": "nachbar"
+          "image": "nachbar",
+          "imageHint": true
         },
         {
           "de": "Nachbarin",
@@ -293600,7 +293844,8 @@
           "sourceQuizId": "quest_c1_2_register_formell",
           "article": "der",
           "plural": "Verträge",
-          "image": "vertrag"
+          "image": "vertrag",
+          "imageHint": true
         },
         {
           "de": "Betreff",
@@ -294391,7 +294636,9 @@
           "sourceQuizId": "quest_c1_2_lesen_literatur",
           "article": "die",
           "plural": "Kulissen",
-          "example": "Die Stadt Leipzig ist nur die Kulisse der Handlung."
+          "example": "Die Stadt Leipzig ist nur die Kulisse der Handlung.",
+          "image": "kulisse",
+          "imageHint": true
         },
         {
           "de": "Sprachlosigkeit",
@@ -320399,7 +320646,8 @@
           "sourceQuizId": "quest_c2_1_wirtschaft",
           "article": "der",
           "plural": "-n",
-          "image": "zeuge"
+          "image": "zeuge",
+          "imageHint": true
         },
         {
           "de": "Akte",
@@ -320489,7 +320737,8 @@
           "sourceQuizId": "quest_c2_1_wirtschaft",
           "article": "die",
           "plural": "-n",
-          "image": "klage"
+          "image": "klage",
+          "imageHint": true
         },
         {
           "de": "Urteil",
@@ -321144,7 +321393,8 @@
           "sourceQuizId": "quest_c2_1_konnotation",
           "article": "der",
           "plural": "Kalender",
-          "image": "kalender"
+          "image": "kalender",
+          "imageHint": true
         },
         {
           "de": "Pflanze",
@@ -353775,7 +354025,8 @@
           "sourceQuizId": "quest_c2_2_anspielung",
           "article": "der",
           "plural": "Gäste",
-          "image": "gast"
+          "image": "gast",
+          "imageHint": true
         },
         {
           "de": "Teller",
@@ -353906,7 +354157,9 @@
           "kind": "noun",
           "sourceQuizId": "quest_c2_2_anspielung",
           "article": "die",
-          "plural": "Bänke"
+          "plural": "Bänke",
+          "image": "bank",
+          "imageHint": true
         },
         {
           "de": "umsonst",
@@ -354461,7 +354714,8 @@
           "sourceQuizId": "quest_c2_2_fremdwoerter",
           "article": "die",
           "plural": "Leinwände",
-          "image": "leinwand"
+          "image": "leinwand",
+          "imageHint": true
         },
         {
           "de": "Laptop",
@@ -355163,7 +355417,8 @@
           "sourceQuizId": "quest_c2_2_behoerdensprache",
           "article": "die",
           "plural": "-en",
-          "image": "frist"
+          "image": "frist",
+          "imageHint": true
         },
         {
           "de": "Halter",
@@ -357092,7 +357347,9 @@
           "sourceQuizId": "quest_c2_2_wortschatz",
           "article": "der",
           "plural": "Aufbrüche",
-          "example": "Der Aufbruch in ein neues Land verlangt Mut."
+          "example": "Der Aufbruch in ein neues Land verlangt Mut.",
+          "image": "aufbruch",
+          "imageHint": true
         },
         {
           "de": "Schwelle",
@@ -357110,7 +357367,9 @@
           "sourceQuizId": "quest_c2_2_wortschatz",
           "article": "die",
           "plural": "—",
-          "example": "Die Mehrsprachigkeit der Kinder wurde im Haus bewundert."
+          "example": "Die Mehrsprachigkeit der Kinder wurde im Haus bewundert.",
+          "image": "mehrsprachigkeit",
+          "imageHint": true
         },
         {
           "de": "Gelöbnis",

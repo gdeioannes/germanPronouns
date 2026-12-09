@@ -32,6 +32,21 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-09",
+    title: "Max's story fits together, and the counts are right",
+    banner: {
+      title: tk('B2.1 reprinted'),
+      text: tk('B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.'),
+    },
+    items: [
+      "In the A1.1 listening \"Max stellt sich vor\", Max now works in an office in Hamburg, as in the books, not as a student in Munich. The recording, the questions, the picture and all five translations follow.",
+      "In the B2.1 home-office comic, Max works from Portugal for three weeks instead of living there; he lives in Hamburg in every book. B2.1 is reprinted as the 7th edition, and the line is recorded again.",
+      "The book's \"In the app\" notes now give the real number of questions: every reading and listening text asks 8 per attempt, and the next attempt asks others. The size shown on the app page says 8 too.",
+      "Three dictation intros (A2.1, A2.2, B1.1) said fifteen sentences; a run is ten, from a pool of thirty, and they now say so.",
+      "How it was done: by AI (Claude), not by people.",
+    ],
+  },
+  {
+    date: "2026-12-09",
     title: "Every mistake explained, also at the end of a run",
     items: [
       "At the end of a run of ten, the sentences you got wrong are listed with the reason, as the card gave it after the mistake. From B1 the reason is in German, with the English (or your language) behind the button.",

@@ -144,7 +144,14 @@ const DROP_PAIRS = new Set([
 	'was|what, that which',
 	'von|by',
 	'mit dessen|with whose help',
-	'deren Hilfe|with whose help'
+	'deren Hilfe|with whose help',
+	// The B2.1 book's noun + preposition pairs repeat quiz cards the deck already
+	// has ("Kritik an" with its article); dropped in the B2 review (docs/b2_guided_edition.md).
+	'die Kritik an|criticism of',
+	'der Grund für|reason for',
+	'die Angst vor|fear of',
+	'der Einfluss auf|influence on',
+	'die Teilnahme an|participation in'
 ]);
 
 /**
@@ -464,9 +471,27 @@ if (write) {
 	// A card corrected by hand in the bundle (a gloss, a plural) keeps its
 	// correction: where the rebuilt deck has the same word in the same place,
 	// the stored card wins.
-	(existing?.cards ?? []).forEach((old, i) => {
-		if (deck[i] && fromQuizzes.has(deck[i]) && deck[i].de === old.de && deck[i].sourceQuizId === old.sourceQuizId) deck[i] = old;
-	});
+	// The stored order wins too: the tr/ar/uk/fr/es overlays are keyed by card
+	// index (`cards[46].en`), so a card the deck already had keeps its place,
+	// a card that is gone leaves, and a new card goes at the end.
+	{
+		const keyOf = (c) => `${c.de}|${c.sourceQuizId}`;
+		const pool = new Map();
+		for (const c of deck) {
+			const k = keyOf(c);
+			if (!pool.has(k)) pool.set(k, []);
+			pool.get(k).push(c);
+		}
+		const ordered = [];
+		for (const old of existing?.cards ?? []) {
+			const c = pool.get(keyOf(old))?.shift();
+			if (!c) continue;
+			ordered.push(fromQuizzes.has(c) ? old : c);
+		}
+		// Whatever the stored deck did not claim is new.
+		for (const rest of pool.values()) ordered.push(...rest);
+		deck.splice(0, deck.length, ...ordered);
+	}
 	// Pictures are attached to a card after the deck is built (see
 	// tool/gen-images.mjs), so a rebuild must carry them over or every
 	// level's "words in pictures" page comes back empty.

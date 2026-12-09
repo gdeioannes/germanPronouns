@@ -34,6 +34,16 @@ const MODEL = 'gemini-2.5-flash-image';
 const PAPER = [0xfb, 0xf5, 0xe4];
 
 const args = process.argv.slice(2);
+const KNOWN = new Set(['--story', '--force', '--link', '--shrink', '--no-link', '--manifest']);
+// An unknown flag (--help, a typo) prints the usage instead of running: a run
+// generates pictures on a paid API and rewrites the course bundles.
+const unknown = args.filter((a) => a.startsWith('--') && !KNOWN.has(a));
+if (unknown.length) {
+	const head = readFileSync(new URL(import.meta.url), 'utf8').split(/\r?\n/);
+	console.log(head.slice(0, head.findIndex((l) => !l.startsWith('//'))).map((l) => l.slice(3)).join('\n'));
+	if (!unknown.includes('--help')) console.error(`unknown option ${unknown.join(' ')}`);
+	process.exit(unknown.includes('--help') ? 0 : 1);
+}
 // Story mode: npm run images -- --story  — uses assets/images/story_manifest.json
 // (its own style preamble: scenes, props and mood lighting allowed, see
 // docs/story_bible.md) and writes to static/img/story/. Scenes keep their
@@ -188,16 +198,32 @@ function linkImages() {
 			if (quiz.type !== 'vocabulary') continue;
 			for (const card of quiz.cards) {
 				const id = slug(card.de);
+				// A card that already shows another picture got it from somewhere
+				// else on purpose (the book's drawing via tool/build-vocabulary.mjs,
+				// a shared one like "leute" for Mensch): leave it alone. Only a card
+				// with no picture, or with its own word's picture, is ours to set.
+				if (card.image && card.image !== id) {
+					linked++;
+					continue;
+				}
 				const img = byId.get(id);
 				const has = !!img && existsSync(join(OUT_DIR, `${id}.webp`));
-				const image = has ? id : undefined;
-				const imageHint = has && img.hint ? true : undefined;
-				if (card.image !== image || card.imageHint !== imageHint) changed = true;
-				delete card.image;
-				delete card.imageHint;
-				if (image) card.image = image;
-				if (imageHint) card.imageHint = true;
-				if (image) linked++;
+				if (!has) {
+					if (card.image) {
+						delete card.image;
+						delete card.imageHint;
+						changed = true;
+					}
+					continue;
+				}
+				const imageHint = img.hint ? true : undefined;
+				if (card.image !== id || card.imageHint !== imageHint) {
+					card.image = id;
+					if (imageHint) card.imageHint = true;
+					else delete card.imageHint;
+					changed = true;
+				}
+				linked++;
 			}
 		}
 		if (changed) writeFileSync(path, JSON.stringify(bundle, null, 2) + '\n');

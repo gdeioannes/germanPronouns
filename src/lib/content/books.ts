@@ -112,11 +112,14 @@ const REVISED_A1 = { n: 7, label: '7. Auflage, Dezember 2026', date: '2026-12-08
 const REVISED_A2 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-08', note: REVISED_NOTE };
 const REVISED_B1 = { n: 5, label: '5. Auflage, Dezember 2026', date: '2026-12-08', note: REVISED_NOTE };
 const REVISED_B2 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-08', note: REVISED_NOTE };
+/** B2.1 alone, 9 December 2026: Max works from Portugal for a few weeks in the home-office comic (he lives in Hamburg in every other book). */
+const MAX_B2_1 = { n: 7, label: '7. Auflage, Dezember 2026', date: '2026-12-09', note: tk('One comic corrected so that Max’s story matches the other books.') };
 const REVISED_C1 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-08', note: REVISED_NOTE };
 const A1_EARLIER_7: BookPrinting[] = [...A1_EARLIER_6, { n: LABEL_A1.n, date: LABEL_A1.date, pages: 174, note: LABEL_A1.note }];
 const A2_EARLIER_6: BookPrinting[] = [...A2_EARLIER_5, { n: LABEL_A2.n, date: LABEL_A2.date, pages: 174, note: LABEL_A2.note }];
 const B1_EARLIER_5: BookPrinting[] = [...B1_EARLIER, { n: GUIDED_B1.n, date: GUIDED_B1.date, pages: 174, note: GUIDED_B1.note }];
 const B2_EARLIER_6: BookPrinting[] = [...B2_EARLIER, { n: GUIDED_B2.n, date: GUIDED_B2.date, pages: 174, note: GUIDED_B2.note }];
+const B2_1_EARLIER_7: BookPrinting[] = [...B2_EARLIER_6, { n: REVISED_B2.n, date: REVISED_B2.date, pages: 174, note: REVISED_B2.note }];
 const C1_EARLIER_6: BookPrinting[] = [...C1_EARLIER, { n: GUIDED_C1.n, date: GUIDED_C1.date, pages: 174, note: GUIDED_C1.note }];
 
 export const BOOKS: BookEntry[] = [
@@ -126,7 +129,7 @@ export const BOOKS: BookEntry[] = [
 	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: REVISED_A2, earlier: A2_EARLIER_6, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
 	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 46, pages: 174, edition: REVISED_B1, earlier: B1_EARLIER_5 },
 	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: REVISED_B1, earlier: B1_EARLIER_5 },
-	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 45, pages: 174, edition: REVISED_B2, earlier: B2_EARLIER_6 },
+	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 44, pages: 174, edition: MAX_B2_1, earlier: B2_1_EARLIER_7 },
 	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 46, pages: 174, edition: REVISED_B2, earlier: B2_EARLIER_6 },
 	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 47, pages: 174, edition: REVISED_C1, earlier: C1_EARLIER_6 },
 	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 45, pages: 174, edition: REVISED_C1, earlier: C1_EARLIER_6 },

@@ -3473,10 +3473,16 @@ export const FR: Record<string, string> = {
 		"Photo",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Deux nouvelles pages à la fin : notre Instagram, où les nouveaux livres, les nouvelles éditions et les nouveaux contenus apparaissent en premier, et une page pour vos notes.",
+	"B2.1 reprinted":
+		"B2.1 réimprimé",
+	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
+		"B2.1 est maintenant la 7e édition : une bande dessinée a été corrigée. Les onze autres livres n’ont pas changé.",
 	"All twelve books reprinted":
 		"Les douze livres réimprimés",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
 		"Tous les livres, de A1.1 à C2.2, ont été relus d'un bout à l'autre et révisés. Si vous avez téléchargé un livre, téléchargez-le à nouveau.",
+	"One comic corrected so that Max’s story matches the other books.":
+		"Une bande dessinée corrigée pour que l’histoire de Max corresponde aux autres livres.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Relu d'un bout à l'autre et révisé avec l'IA (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

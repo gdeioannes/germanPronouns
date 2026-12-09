@@ -3,6 +3,7 @@ import { courses, loadCourse } from '$lib/content';
 import { loadBook2 } from '$lib/domain/book2';
 import type { Quiz } from '$lib/content/types';
 import { creditShort } from '$lib/domain/credits';
+import { PASSAGE_ASK } from '$lib/domain/passagePick';
 import type { EntryGenerator, PageServerLoad } from './$types';
 
 // The "App" side of one printed page: the app's quizzes for that page, each
@@ -35,7 +36,8 @@ function size(q: Quiz): { n: number; unit: Unit } | null {
 			return of(n('sentences'), 'sentences');
 		case 'listening':
 		case 'reading':
-			return n('inlineBlanks') ? of(n('inlineBlanks'), 'gaps') : of(n('questions'), 'questions');
+			// One attempt asks PASSAGE_ASK of the questions (the rest come on a retry).
+			return n('inlineBlanks') ? of(n('inlineBlanks'), 'gaps') : of(Math.min(n('questions'), PASSAGE_ASK), 'questions');
 		case 'dictation':
 			return of(n('items'), 'sentences');
 		case 'speakRepeat':

@@ -3475,10 +3475,16 @@ export const AR: Record<string, string> = {
 		"صورة",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"صفحتان جديدتان في النهاية: حسابنا على إنستغرام، حيث تظهر الكتب الجديدة والطبعات الجديدة والمحتوى الجديد أولًا، وصفحة لملاحظاتك.",
+	"B2.1 reprinted":
+		"أُعيدت طباعة B2.1",
+	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
+		"أصبح B2.1 الآن في طبعته السابعة: صُحّحت قصة مصوّرة واحدة. الكتب الأحد عشر الأخرى لم تتغيّر.",
 	"All twelve books reprinted":
 		"أُعيدت طباعة الكتب الاثني عشر كلها",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
 		"أُعيدت قراءة كل الكتب من A1.1 إلى C2.2 من أولها إلى آخرها ونُقّحت. إذا كنت قد نزّلت كتابًا فنزّله من جديد.",
+	"One comic corrected so that Max’s story matches the other books.":
+		"صُحّحت قصة مصوّرة واحدة لتتّفق قصة Max مع الكتب الأخرى.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"أُعيدت قراءته من أوله إلى آخره ونُقّح بالذكاء الاصطناعي (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

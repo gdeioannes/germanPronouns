@@ -3477,10 +3477,16 @@ export const UK: Record<string, string> = {
 		"Фото",
 	"Two new pages at the end: our Instagram, where new books, new editions and new content show first, and a page for your notes.":
 		"Дві нові сторінки в кінці: наш Instagram, де першими з'являються нові книжки, нові видання та новий вміст, і сторінка для ваших нотаток.",
+	"B2.1 reprinted":
+		"B2.1 перевидано",
+	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
+		"B2.1 тепер у 7-му виданні: виправлено один комікс. Інші одинадцять книжок не змінилися.",
 	"All twelve books reprinted":
 		"Усі дванадцять книжок передруковано",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":
 		"Усі книжки від A1.1 до C2.2 перечитано від початку до кінця й переглянуто. Якщо ти завантажив(-ла) книжку, завантаж її знову.",
+	"One comic corrected so that Max’s story matches the other books.":
+		"Виправлено один комікс, щоб історія Макса збігалася з іншими книжками.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Перечитано від початку до кінця й переглянуто за допомогою ШІ (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
