@@ -139,3 +139,24 @@ const byL = {}; for (const x of ext) { const l = x[1].at(-1).p.ui_lang || '(none
 for (const [l, xs] of Object.entries(byL)) console.log(`${l.padEnd(7)} n=${String(xs.length).padStart(3)}  dl ${pct(xs.filter(([, es]) => has(es, 'book_download')).length, xs.length)}  quiz ${pct(xs.filter(([, es]) => has(es, 'quiz_started')).length, xs.length)}  done ${pct(xs.filter(([, es]) => has(es, 'quiz_completed')).length, xs.length)}`);
 console.log('\n## behaviour by OS'); const byO = {}; for (const x of ext) (byO[x[1][0].os_name] ??= []).push(x);
 for (const [l, xs] of Object.entries(byO)) console.log(`${l.padEnd(8)} n=${String(xs.length).padStart(3)}  dl ${pct(xs.filter(([, es]) => has(es, 'book_download')).length, xs.length)}  quiz ${pct(xs.filter(([, es]) => has(es, 'quiz_started')).length, xs.length)}  done ${pct(xs.filter(([, es]) => has(es, 'quiz_completed')).length, xs.length)}`);
+
+// Since 2026-12-08: the matching game (quiz/PairWarmup) as the bronze step. Per quiz:
+// starts, finished (median misses and seconds), skipped (at which phase), and how the
+// exercise fared after it (quiz_completed / quiz_left on the same visitor-day).
+const wm = ev.filter(e => !internal.has(e.user_id) && e.event_name.startsWith('warmup_'));
+if (wm.length) {
+  console.log('\n## matching game (warmup_*), per quiz');
+  const med = a => { const s = [...a].sort((x, y) => x - y); return s.length ? s[s.length >> 1] : '-'; };
+  for (const q of [...new Set(wm.map(e => e.p.quiz))].sort()) {
+    const es = wm.filter(e => e.p.quiz === q);
+    const started = new Set(es.filter(e => e.event_name === 'warmup_start').map(e => e.user_id));
+    const done = es.filter(e => e.event_name === 'warmup_done');
+    const skipped = es.filter(e => e.event_name === 'warmup_skipped');
+    const players = new Set(es.map(e => e.user_id));
+    const after = (name) => [...players].filter(u => users.get(u).some(e => e.event_name === name && e.p.quiz === q)).length;
+    console.log(`${q}: started ${started.size}, finished ${new Set(done.map(e => e.user_id)).size}` +
+      ` (median misses ${med(done.map(e => +e.n.misses))}, seconds ${med(done.map(e => +e.n.seconds))}),` +
+      ` skipped ${skipped.length} [${cnt(skipped, e => e.p.at).map(([k, v]) => `${k} ${v}`).join(', ') || '-'}];` +
+      ` then completed the exercise ${after('quiz_completed')}, left it ${after('quiz_left')}`);
+  }
+}
