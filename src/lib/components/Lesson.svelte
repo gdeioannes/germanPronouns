@@ -250,6 +250,10 @@
 					<h2 class="question" lang={c.question.includes('____') ? locale : undefined}>
 						{@render gapped(c.question)}
 					</h2>
+					{#if germanNotes && c.questionEn?.length}
+						<div class="en-row"><EnglishToggle bind:open={openEnglish[`q${i}`]} /></div>
+						{#if openEnglish[`q${i}`]}<EnglishPanel lines={c.questionEn} />{/if}
+					{/if}
 
 					{#if c.listen}
 						<button type="button" class="listen" onclick={() => say(c.listen!)}>

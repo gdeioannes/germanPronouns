@@ -414,7 +414,7 @@
             }
           ],
           "check": {
-            "q": "Du hättest mir das früher ____. (you should have told me)",
+            "q": "Du hättest mir das früher ____. (Es war deine Pflicht, es mir früher zu sagen.)",
             "options": [
               "sagen sollen",
               "gesagt sollen",
@@ -423,7 +423,8 @@
             ],
             "answer": "sagen sollen",
             "why": "Mit Modalverb heißt der Konjunktiv der Vergangenheit hätte + Infinitiv + Infinitiv des Modalverbs: hättest sagen sollen. Das Modalverb steht zuletzt und bleibt ein Infinitiv.",
-            "whyEn": "With a modal the past Konjunktiv is hätte + infinitive + modal infinitive: hättest sagen sollen. The modal stands last and stays an infinitive."
+            "whyEn": "With a modal the past Konjunktiv is hätte + infinitive + modal infinitive: hättest sagen sollen. The modal stands last and stays an infinitive.",
+            "qEn": "Du hättest mir das früher ____. (you should have told me)"
           },
           "visual": {
             "kind": "bracket",
@@ -844,7 +845,7 @@
             }
           ],
           "check": {
-            "q": "The forecast says it might be sunny tomorrow. Wenn morgen die Sonne ____, gehen wir an den See.",
+            "q": "Laut Wettervorhersage kann morgen vielleicht die Sonne scheinen. Wenn morgen die Sonne ____, gehen wir an den See.",
             "options": [
               "scheint",
               "schiene",
@@ -852,7 +853,8 @@
             ],
             "answer": "scheint",
             "why": "Sonne morgen ist noch möglich, also ist es eine reale Bedingung: normale Verbform scheint, passend zu gehen.",
-            "whyEn": "Sun tomorrow is still possible, so it's a real condition: indicative scheint, matching the indicative gehen."
+            "whyEn": "Sun tomorrow is still possible, so it's a real condition: indicative scheint, matching the indicative gehen.",
+            "qEn": "The forecast says it might be sunny tomorrow. Wenn morgen die Sonne ____, gehen wir an den See."
           },
           "visual": {
             "kind": "tree",
@@ -994,7 +996,7 @@
           ],
           "trap": "Das Englische nimmt oft die normale Verbform („as if he is the boss“). Das Deutsche braucht den Konjunktiv. „als ob er der Chef ist“ gilt in sorgfältigem Deutsch als Fehler, auch wenn du es auf der Straße hörst.",
           "check": {
-            "q": "‘He acts as if he were ill.’ Which sentence is correct?",
+            "q": "Er ist gesund, aber er spielt den Kranken. Welcher Satz ist richtig?",
             "options": [
               "Er tut so, als ob er krank wäre.",
               "Er tut so, als ob er wäre krank.",
@@ -1002,7 +1004,8 @@
             ],
             "answer": "Er tut so, als ob er krank wäre.",
             "why": "als ob leitet einen Nebensatz ein, also steht das Verb im Konjunktiv II, wäre, ganz am Ende.",
-            "whyEn": "als ob opens a subordinate clause, so the Konjunktiv II verb wäre goes to the very end."
+            "whyEn": "als ob opens a subordinate clause, so the Konjunktiv II verb wäre goes to the very end.",
+            "qEn": "‘He acts as if he were ill.’ Which sentence is correct?"
           },
           "visual": {
             "kind": "pairs",
@@ -1048,7 +1051,7 @@
             }
           ],
           "check": {
-            "q": "‘He looks at me as if I were mad.’ Which sentence is correct?",
+            "q": "Er schaut mich seltsam an, so, wie man jemanden anschaut, den man für verrückt hält. Welcher Satz ist richtig?",
             "options": [
               "Er sieht mich an, als wäre ich verrückt.",
               "Er sieht mich an, als ich wäre verrückt.",
@@ -1056,7 +1059,8 @@
             ],
             "answer": "Er sieht mich an, als wäre ich verrückt.",
             "why": "Ohne ob springt das Verb im Konjunktiv direkt hinter als, und das Subjekt folgt danach.",
-            "whyEn": "Without ob, the Konjunktiv verb jumps straight after als, and the subject follows it."
+            "whyEn": "Without ob, the Konjunktiv verb jumps straight after als, and the subject follows it.",
+            "qEn": "‘He looks at me as if I were mad.’ Which sentence is correct?"
           },
           "en": {
             "text": "Er redet, als wüsste er alles. Du siehst aus, als hättest du ein Gespenst gesehen. Es sieht aus, als hätten wir gewonnen. Drop the ob and the verb jumps to right after als. Same meaning, higher register.",
@@ -1350,7 +1354,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is a resolution, not a regret?",
+            "q": "Welcher Satz ist ein Vorsatz und kein Bedauern?",
             "options": [
               "Nächstes Jahr werde ich mehr üben.",
               "Ich hätte mehr üben sollen.",
@@ -1358,7 +1362,8 @@
             ],
             "answer": "Nächstes Jahr werde ich mehr üben.",
             "why": "Das Bedauern braucht den Konjunktiv (hätte). Ein Vorsatz geht zurück zum normalen Futur mit werde.",
-            "whyEn": "Regret uses the Konjunktiv (hätte); a resolution goes back to the indicative future with werde."
+            "whyEn": "Regret uses the Konjunktiv (hätte); a resolution goes back to the indicative future with werde.",
+            "qEn": "Which sentence is a resolution, not a regret?"
           },
           "en": {
             "text": "Regret is Konjunktiv; resolution is indicative future: Nächstes Mal werde ich früher anfangen. The mood change marks the end of the 'what if'.",
@@ -1571,7 +1576,7 @@
           ],
           "trap": "Das englische „will have missed“ stellt „have“ vor das Partizip. Das Deutsche stellt haben dahinter: verpasst haben. Und Verben mit sein behalten sein: gegangen sein, nicht gegangen haben.",
           "check": {
-            "q": "(He'll have left the key at the office.) Er wird den Schlüssel im Büro ____.",
+            "q": "(Vermutlich hat er den Schlüssel im Büro vergessen.) Er wird den Schlüssel im Büro ____.",
             "options": [
               "vergessen haben",
               "haben vergessen",
@@ -1579,7 +1584,8 @@
             ],
             "answer": "vergessen haben",
             "why": "Das Partizip kommt zuerst, das Hilfsverb steht zuletzt als Infinitiv. vergessen bildet das Perfekt mit haben, also vergessen haben.",
-            "whyEn": "The participle comes first and the helper goes last as an infinitive; vergessen takes haben in the Perfekt, so vergessen haben."
+            "whyEn": "The participle comes first and the helper goes last as an infinitive; vergessen takes haben in the Perfekt, so vergessen haben.",
+            "qEn": "(He'll have left the key at the office.) Er wird den Schlüssel im Büro ____."
           },
           "visual": {
             "kind": "bracket",
@@ -2374,7 +2380,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence tells you the advice has begun?",
+            "q": "Welcher Satz zeigt dir, dass jetzt der Ratschlag beginnt?",
             "options": [
               "Ein kühles Schlafzimmer wäre für viele besser.",
               "Viele Menschen schlafen schlecht.",
@@ -2382,7 +2388,8 @@
             ],
             "answer": "Ein kühles Schlafzimmer wäre für viele besser.",
             "why": "Der Wechsel zum Konjunktiv (wäre) zeigt die Empfehlung. Die anderen Sätze sind Behauptung und Beleg.",
-            "whyEn": "The switch to the Konjunktiv (wäre) marks the recommendation; the others are claim and evidence."
+            "whyEn": "The switch to the Konjunktiv (wäre) marks the recommendation; the others are claim and evidence.",
+            "qEn": "Which sentence tells you the advice has begun?"
           },
           "en": {
             "text": "würde … bringen, wäre … besser, könnte … helfen — when the speaker switches to würde / wäre / könnte, the advice has begun.",
@@ -2436,7 +2443,7 @@
           ],
           "trap": "„the by the government planned measures“ ist im Englischen unmöglich, darum stockt das Auge bei „die von“. Trainier es: Artikel, dann zum Nomen springen, dann die Mitte lesen.",
           "check": {
-            "q": "‘the plan presented by the team’ — which phrase is correct?",
+            "q": "„der Plan, den das Team vorgestellt hat“: Welche Wortgruppe ist richtig, wenn das Partizip vor dem Nomen steht?",
             "options": [
               "der vom Team vorgestellte Plan",
               "der Plan vom Team vorgestellte",
@@ -2444,7 +2451,8 @@
             ],
             "answer": "der vom Team vorgestellte Plan",
             "why": "Alles, was zum Partizip gehört, steht zwischen Artikel und Partizip. Das Nomen kommt zuletzt.",
-            "whyEn": "Everything that belongs to the participle sits between the article and the participle; the noun comes last."
+            "whyEn": "Everything that belongs to the participle sits between the article and the participle; the noun comes last.",
+            "qEn": "‘the plan presented by the team’ — which phrase is correct?"
           },
           "visual": {
             "kind": "bracket",
@@ -2901,7 +2909,7 @@
             }
           ],
           "check": {
-            "q": "Keine Sorge, du findest ____ eine Wohnung. (don't worry, you will)",
+            "q": "Keine Sorge, du findest ____ eine Wohnung. (Ich bin sicher, dass es klappt.)",
             "options": [
               "schon",
               "eben",
@@ -2909,7 +2917,8 @@
             ],
             "answer": "schon",
             "why": "schon beruhigt: Es wird klappen. eben zeigt Resignation, und denn färbt nur Fragen.",
-            "whyEn": "schon reassures: it will work out. eben signals resignation, and denn only colours questions."
+            "whyEn": "schon reassures: it will work out. eben signals resignation, and denn only colours questions.",
+            "qEn": "Keine Sorge, du findest ____ eine Wohnung. (don't worry, you will)"
           },
           "visual": {
             "kind": "pairs",
@@ -3040,7 +3049,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Ruf doch mal an!",
               "Ruf mal doch an!",
@@ -3048,7 +3057,8 @@
             ],
             "answer": "Ruf doch mal an!",
             "why": "Partikeln stehen im Mittelfeld in fester Reihenfolge: doch vor mal, nie auf Position 1.",
-            "whyEn": "Particles sit in the middle field in a fixed order: doch before mal, never in first position."
+            "whyEn": "Particles sit in the middle field in a fixed order: doch before mal, never in first position.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "After the verb and the pronouns, before the rest: Komm doch mal her. Das ist ja wohl nicht dein Ernst. Fixed orders: ja doch, doch mal, eben mal, ja wohl. Always unstressed — stress the particle and it becomes its adverb again.",
@@ -3505,7 +3515,7 @@
             }
           ],
           "check": {
-            "q": "Which is the formal version of 'Die Ärztin hat ihr Können bewiesen'?",
+            "q": "Welcher Satz ist die förmliche Version von „Die Ärztin hat ihr Können bewiesen“?",
             "options": [
               "Die Ärztin hat ihr Können unter Beweis gestellt.",
               "Die Ärztin hat ihr Können unter Beweis genommen.",
@@ -3513,7 +3523,8 @@
             ],
             "answer": "Die Ärztin hat ihr Können unter Beweis gestellt.",
             "why": "beweisen wird zu unter Beweis stellen: Das leichte Verb ist stellen, und die Präposition unter ist fest.",
-            "whyEn": "beweisen becomes unter Beweis stellen; the light verb is stellen, and the preposition unter is fixed."
+            "whyEn": "beweisen becomes unter Beweis stellen; the light verb is stellen, and the preposition unter is fixed.",
+            "qEn": "Which is the formal version of 'Die Ärztin hat ihr Können bewiesen'?"
           },
           "visual": {
             "kind": "pairs",
@@ -3819,7 +3830,7 @@
           ],
           "trap": "„with it“, „through it“ sind im Englischen zwei Wörter, im Deutschen eins. Und das deutsche Wort steht vorn, das Verb direkt dahinter: Damit kaufte er …, nicht 'Damit er kaufte'.",
           "check": {
-            "q": "Sie gewann im Lotto. Which sentence continues correctly?",
+            "q": "Sie gewann im Lotto. Welcher Satz setzt richtig fort?",
             "options": [
               "Damit kaufte sie ein Haus.",
               "Damit sie kaufte ein Haus.",
@@ -3827,7 +3838,8 @@
             ],
             "answer": "Damit kaufte sie ein Haus.",
             "why": "„with it“ ist ein Wort: damit. Am Anfang eines Hauptsatzes steht es auf Position 1, und das Verb folgt sofort.",
-            "whyEn": "'with it' is one word, damit; at the start of a main clause it takes position one and the verb follows immediately."
+            "whyEn": "'with it' is one word, damit; at the start of a main clause it takes position one and the verb follows immediately.",
+            "qEn": "Sie gewann im Lotto. Which sentence continues correctly?"
           },
           "visual": {
             "kind": "textMap",
@@ -3921,7 +3933,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence links best to „Die Firma hat eine neue Kantine eröffnet.“?",
+            "q": "Welcher Satz knüpft am besten an „Die Firma hat eine neue Kantine eröffnet.“ an?",
             "options": [
               "Diese bietet täglich drei Gerichte an.",
               "Eine Kantine bietet täglich drei Gerichte an.",
@@ -3929,7 +3941,8 @@
             ],
             "answer": "Diese bietet täglich drei Gerichte an.",
             "why": "Diese zeigt direkt zurück auf die neue Kantine, also hängt sich der zweite Satz an den ersten. Die anderen beginnen ohne Verbindung.",
-            "whyEn": "Diese points straight back to the new canteen, so the second sentence hooks onto the first. The others start with no link."
+            "whyEn": "Diese points straight back to the new canteen, so the second sentence hooks onto the first. The others start with no link.",
+            "qEn": "Which sentence links best to „Die Firma hat eine neue Kantine eröffnet.“?"
           },
           "en": {
             "text": "Start each new sentence with something that points to the last: a pronoun, a da-word, a connector. If a sentence starts with a brand-new noun and no link, the reader has to work — and the text reads like a list.",
@@ -4132,7 +4145,7 @@
           ],
           "trap": "Dasselbe Verb kann mehrere Nomen mit verschiedener Bedeutung ergeben: laufen → der Lauf (a run), das Laufen (running), das Gelaufe (all that running about). Die Endung wählt die Bedeutung.",
           "check": {
-            "q": "‘Running (as an activity) is healthy.’ — ____ ist gesund.",
+            "q": "„Laufen (als Tätigkeit) ist gesund.“ ____ ist gesund.",
             "options": [
               "Das Laufen",
               "Der Lauf",
@@ -4140,7 +4153,8 @@
             ],
             "answer": "Das Laufen",
             "why": "Der großgeschriebene Infinitiv nennt die Tätigkeit selbst. Der Lauf ist ein einzelner Lauf, und das Gelaufe ist nerviges Herumlaufen.",
-            "whyEn": "The capitalised infinitive names the activity itself; der Lauf is one run and das Gelaufe is annoying running about."
+            "whyEn": "The capitalised infinitive names the activity itself; der Lauf is one run and das Gelaufe is annoying running about.",
+            "qEn": "‘Running (as an activity) is healthy.’ — ____ ist gesund."
           },
           "en": {
             "text": "Infinitive = the activity, always possible: das Lesen, das Schwimmen, das Warten. -e = the act or thing: die Hilfe, die Frage, die Bitte, die Suche, die Reise. -ung = process or result, the most common: die Prüfung, die Entscheidung, die Lösung, die Übung, die Bedeutung.",
@@ -4172,7 +4186,7 @@
             }
           ],
           "check": {
-            "q": "‘the search for a flat’ — which compound is correct?",
+            "q": "Wie heißt „die Suche nach einer Wohnung“ als zusammengesetztes Nomen?",
             "options": [
               "die Wohnungssuche",
               "die Wohnungsuche",
@@ -4180,7 +4194,8 @@
             ],
             "answer": "die Wohnungssuche",
             "why": "Nach -ung bekommt eine Zusammensetzung das Fugen-s: Wohnung + s + Suche.",
-            "whyEn": "After -ung a compound takes the Fugen-s: Wohnung + s + Suche."
+            "whyEn": "After -ung a compound takes the Fugen-s: Wohnung + s + Suche.",
+            "qEn": "‘the search for a flat’ — which compound is correct?"
           },
           "en": {
             "text": "After -ung / -heit / -keit / -schaft / -ion / -tät the compound takes -s-: Prüfungsangst, Entscheidungsfreiheit, Freundschaftsdienst, Universitätsstadt. Participles as nouns: der Angestellte, die Reisenden, das Gesagte, das Erreichte.",
@@ -4904,7 +4919,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is written correctly?",
+            "q": "Welcher Satz ist richtig geschrieben?",
             "options": [
               "Hätte ich Zeit, käme ich mit.",
               "Hätte ich Zeit käme ich mit.",
@@ -4912,7 +4927,8 @@
             ],
             "answer": "Hätte ich Zeit, käme ich mit.",
             "why": "Eine Bedingung ohne wenn beginnt mit ihrem Verb, dann kommt ein Komma, und der Hauptsatz beginnt wieder mit seinem Verb.",
-            "whyEn": "A wenn-less condition starts with its verb, then a comma, and the main clause starts with its verb again."
+            "whyEn": "A wenn-less condition starts with its verb, then a comma, and the main clause starts with its verb again.",
+            "qEn": "Which sentence is written correctly?"
           },
           "en": {
             "text": "Wenn … → wenn-clause, verb cluster before the comma, main verb right after. Hätte / Wäre … → wenn-less, verb first, comma, verb first again.",
@@ -5210,7 +5226,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "So spät es auch war, wir blieben noch.",
               "So spät war es auch, wir blieben noch.",
@@ -5218,7 +5234,8 @@
             ],
             "answer": "So spät es auch war, wir blieben noch.",
             "why": "Das Muster ist so + Adjektiv + Subjekt + auch + Verb am Ende, dann der Hauptsatz in normaler Reihenfolge.",
-            "whyEn": "The pattern is so + adjective + subject + auch + verb at the end, then the main clause in normal order."
+            "whyEn": "The pattern is so + adjective + subject + auch + verb at the end, then the main clause in normal order.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "So teuer das Hotel auch war, wir haben es gebucht (however expensive it was). so + adjective, subject, auch, verb — then the main clause, often without inversion. Rare, formal, and a mark of a very confident writer.",
@@ -5386,7 +5403,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Falls der Zug ausfällt, nehmen wir ein Taxi.",
               "Falls fällt der Zug aus, nehmen wir ein Taxi.",
@@ -5394,7 +5411,8 @@
             ],
             "answer": "Falls der Zug ausfällt, nehmen wir ein Taxi.",
             "why": "falls schickt das Verb ans Ende seines Nebensatzes, und der Hauptsatz danach beginnt mit seinem Verb.",
-            "whyEn": "falls sends the verb to the end of its clause, and the main clause that follows starts with its verb."
+            "whyEn": "falls sends the verb to the end of its clause, and the main clause that follows starts with its verb.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Wenn es regnet, … (if / when) · Falls ein Unfall passiert, … (in case — less likely) · Sofern alle zustimmen, … (provided that — formal) · Im Fall, dass … / Unter der Bedingung, dass … (explicit condition). All verb-last.",
@@ -6516,7 +6534,7 @@
             }
           ],
           "check": {
-            "q": "(People say the mayor resigned yesterday.) Der Bürgermeister soll gestern ____.",
+            "q": "(Man sagt, der Bürgermeister ist gestern zurückgetreten.) Der Bürgermeister soll gestern ____.",
             "options": [
               "zurückgetreten sein",
               "zurückgetreten haben",
@@ -6524,7 +6542,8 @@
             ],
             "answer": "zurückgetreten sein",
             "why": "Ein Gerücht über früher braucht soll + Partizip II + Hilfsverb, und zurücktreten bildet das Perfekt mit sein.",
-            "whyEn": "A past rumour takes soll + Partizip II + helper, and zurücktreten forms its Perfekt with sein."
+            "whyEn": "A past rumour takes soll + Partizip II + helper, and zurücktreten forms its Perfekt with sein.",
+            "qEn": "(People say the mayor resigned yesterday.) Der Bürgermeister soll gestern ____."
           },
           "en": {
             "text": "Sie soll gewonnen haben. Er soll nach Kanada gegangen sein. Er soll den Unfall verursacht haben. Passive: Das Restaurant soll geschlossen worden sein.",
@@ -6555,7 +6574,7 @@
             }
           ],
           "check": {
-            "q": "(He claims he paid the bill.) Er ____ die Rechnung bezahlt haben.",
+            "q": "(Er behauptet, er habe die Rechnung bezahlt.) Er ____ die Rechnung bezahlt haben.",
             "options": [
               "will",
               "soll",
@@ -6563,7 +6582,8 @@
             ],
             "answer": "will",
             "why": "Wenn das Subjekt es über sich selbst behauptet, nimmt das Deutsche will. soll würde heißen, dass andere es sagen.",
-            "whyEn": "When the subject makes the claim about himself, German uses will; soll would mean other people say so."
+            "whyEn": "When the subject makes the claim about himself, German uses will; soll would mean other people say so.",
+            "qEn": "(He claims he paid the bill.) Er ____ die Rechnung bezahlt haben."
           },
           "en": {
             "text": "Er will nicht dort gewesen sein (he claims he wasn't). Sie will den Minister kennen (she claims to know him). The subject makes the claim about themselves; the speaker is sceptical.",
@@ -7784,7 +7804,7 @@
             }
           ],
           "check": {
-            "q": "Which phrase signals only partial agreement?",
+            "q": "Welche Wendung zeigt nur teilweise Zustimmung?",
             "options": [
               "Das trifft nur zum Teil zu.",
               "Das trifft voll und ganz zu.",
@@ -7792,7 +7812,8 @@
             ],
             "answer": "Das trifft nur zum Teil zu.",
             "why": "nur zum Teil bedeutet wie nur teilweise oder nur bedingt: „ja, aber nur zum Teil“.",
-            "whyEn": "nur zum Teil, like nur teilweise or nur bedingt, means 'yes, but only partly'."
+            "whyEn": "nur zum Teil, like nur teilweise or nur bedingt, means 'yes, but only partly'.",
+            "qEn": "Which phrase signals only partial agreement?"
           },
           "en": {
             "text": "Dem kann ich nur teilweise zustimmen. · Da bin ich nur bedingt Ihrer Meinung. · Das trifft nur zum Teil zu. — the phrases for 'yes, but' without the 'but'.",
@@ -7952,7 +7973,7 @@
             }
           ],
           "check": {
-            "q": "‘The critic finds fault with the style.’ Der Kritiker ____ den Stil.",
+            "q": "Der Kritiker sagt, dass am Stil etwas nicht gut ist. Der Kritiker ____ den Stil.",
             "options": [
               "bemängelt",
               "lobt",
@@ -7960,7 +7981,8 @@
             ],
             "answer": "bemängelt",
             "why": "bemängeln bedeutet „find fault with“. loben ist „praise“, empfehlen ist „recommend“.",
-            "whyEn": "bemängeln means to find fault with; loben is to praise and empfehlen to recommend."
+            "whyEn": "bemängeln means to find fault with; loben is to praise and empfehlen to recommend.",
+            "qEn": "‘The critic finds fault with the style.’ Der Kritiker ____ den Stil."
           },
           "en": {
             "text": "die Rezension, der Rezensent, bemängeln (find fault with), loben, empfehlenswert, beeindruckend, in ihren Bann ziehen (captivate), die Figur (character), die Handlung (plot), der Stil, entschädigen für (make up for), insgesamt.",
@@ -8330,7 +8352,7 @@
             }
           ],
           "check": {
-            "q": "Which conclusion is balanced, with a concession inside it?",
+            "q": "Welcher Schluss ist ausgewogen und enthält ein Zugeständnis?",
             "options": [
               "Insgesamt bin ich dafür, auch wenn das Projekt teuer ist.",
               "Insgesamt bin ich dafür, weil das Projekt teuer ist.",
@@ -8338,7 +8360,8 @@
             ],
             "answer": "Insgesamt bin ich dafür, auch wenn das Projekt teuer ist.",
             "why": "auch wenn räumt einen Punkt ein und behält das Urteil bei. Als Konjunktion schickt es ist ans Ende.",
-            "whyEn": "auch wenn concedes a point while keeping the verdict, and as a subordinating conjunction it sends ist to the end."
+            "whyEn": "auch wenn concedes a point while keeping the verdict, and as a subordinating conjunction it sends ist to the end.",
+            "qEn": "Which conclusion is balanced, with a concession inside it?"
           },
           "en": {
             "text": "Insgesamt überwiegen für mich die Vorteile, auch wenn die Kosten nicht zu unterschätzen sind. — concession inside the conclusion.",
@@ -8503,7 +8526,7 @@
             }
           ],
           "check": {
-            "q": "Which belongs in a complaint?",
+            "q": "Was gehört in eine Beschwerde?",
             "options": [
               "Die Lieferung kam 25 Tage zu spät.",
               "Die Lieferung war eine Katastrophe.",
@@ -8511,7 +8534,8 @@
             ],
             "answer": "Die Lieferung kam 25 Tage zu spät.",
             "why": "Eine Zahl kann man prüfen, ein Urteil nicht.",
-            "whyEn": "A figure is checkable; a judgement is not."
+            "whyEn": "A figure is checkable; a judgement is not.",
+            "qEn": "Which belongs in a complaint?"
           },
           "en": {
             "text": "Unacceptable and terrible can be waved away; a date and an amount cannot. Give the order number, the dates, the sums, and what was promised against what happened. Let the reader draw the conclusion you have made unavoidable.",
@@ -8540,7 +8564,7 @@
             }
           ],
           "check": {
-            "q": "Which closes a complaint most effectively?",
+            "q": "Welcher Satz beendet eine Beschwerde am wirkungsvollsten?",
             "options": [
               "Bitte melden Sie sich bis zum 15. Juni.",
               "Bitte melden Sie sich bald.",
@@ -8548,7 +8572,8 @@
             ],
             "answer": "Bitte melden Sie sich bis zum 15. Juni.",
             "why": "Nur ein Datum kann ablaufen, und das gibt der Bitte ihre Kraft.",
-            "whyEn": "Only a date can pass, which is what gives the request force."
+            "whyEn": "Only a date can pass, which is what gives the request force.",
+            "qEn": "Which closes a complaint most effectively?"
           },
           "visual": {
             "kind": "moves",
@@ -9787,7 +9812,7 @@
             }
           ],
           "check": {
-            "q": "The opposite of die Ursache (the cause) is …",
+            "q": "Das Gegenteil von „die Ursache“ (der Grund) ist …",
             "options": [
               "die Folge",
               "die Maßnahme",
@@ -9795,7 +9820,8 @@
             ],
             "answer": "die Folge",
             "why": "Ursache ist der Grund, Folge das, was daraus entsteht.",
-            "whyEn": "Ursache is the cause, Folge the consequence."
+            "whyEn": "Ursache is the cause, Folge the consequence.",
+            "qEn": "The opposite of die Ursache (the cause) is …"
           },
           "en": {
             "text": "die Ursache – die Folge, führen zu, zurückführen auf: the environment vocabulary is built for explaining why something happens and what follows.",
@@ -9957,7 +9983,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Thermometer?",
+            "q": "Welcher Artikel passt zu „Thermometer“?",
             "options": [
               "das",
               "der",
@@ -9965,7 +9991,8 @@
             ],
             "answer": "das",
             "why": "Messgeräte auf -meter sind neutral: das Thermometer, das Barometer.",
-            "whyEn": "Measuring instruments in -meter are neuter: das Thermometer, das Barometer."
+            "whyEn": "Measuring instruments in -meter are neuter: das Thermometer, das Barometer.",
+            "qEn": "Which article goes with Thermometer?"
           },
           "en": {
             "text": "A thing that does a job, named with -er, is masculine: der Rauchmelder, der Lichtschalter, der Heizkörper. Words ending in -meter that measure something are the exception you see on every wall: das Thermometer.",
@@ -9993,7 +10020,7 @@
             }
           ],
           "check": {
-            "q": "‘the wind turbine’ in German:",
+            "q": "Wie sagt man „the wind turbine“ auf Deutsch?",
             "options": [
               "das Windrad",
               "der Windrad",
@@ -10001,7 +10028,8 @@
             ],
             "answer": "das Windrad",
             "why": "Der letzte Teil ist das Rad, also heißt die Zusammensetzung das Windrad.",
-            "whyEn": "The last part is das Rad, so the compound is das Windrad."
+            "whyEn": "The last part is das Rad, so the compound is das Windrad.",
+            "qEn": "‘the wind turbine’ in German:"
           },
           "en": {
             "text": "When the label appears, read it aloud with its article: der Heizkörper, die Gießkanne. The colour on the label is the same one the deck and the Word Library use — blue der, red die, green das — so the picture trains your eye as well as your ear.",
@@ -10656,7 +10684,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Bunsenbrenner?",
+            "q": "Welcher Artikel passt zu „Bunsenbrenner“?",
             "options": [
               "der",
               "die",
@@ -10664,7 +10692,8 @@
             ],
             "answer": "der",
             "why": "Ein Brenner ist ein Gerät, das brennt, gebaut aus brennen + -er, also der Bunsenbrenner.",
-            "whyEn": "Brenner is a device that burns, built on brennen + -er, so it is der Bunsenbrenner."
+            "whyEn": "Brenner is a device that burns, built on brennen + -er, so it is der Bunsenbrenner.",
+            "qEn": "Which article goes with Bunsenbrenner?"
           },
           "en": {
             "text": "A thing that does a job, named with -er, is masculine: der Bunsenbrenner, der Feuerlöscher, der Trichter, der Hocker. Not every word ending in -er is a tool, though: das Fenster is neuter, and so is das Waschbecken, because das Becken is neuter.",
@@ -10692,7 +10721,7 @@
             }
           ],
           "check": {
-            "q": "‘the centrifuge’ in German:",
+            "q": "Wie sagt man „the centrifuge“ auf Deutsch?",
             "options": [
               "die Zentrifuge",
               "der Zentrifuge",
@@ -10700,7 +10729,8 @@
             ],
             "answer": "die Zentrifuge",
             "why": "Wörter auf -uge wie die Zentrifuge sind feminin.",
-            "whyEn": "Words ending in -uge, like die Zentrifuge, are feminine."
+            "whyEn": "Words ending in -uge, like die Zentrifuge, are feminine.",
+            "qEn": "‘the centrifuge’ in German:"
           },
           "en": {
             "text": "Many science words come from Latin, Greek or French, and their endings carry the gender. -ie, -ette and -uge are feminine: die Batterie, die Pinzette, die Zentrifuge. -ium, -op, -iv and -il are neuter: das Aquarium, das Teleskop, das Stativ, das Fossil.",

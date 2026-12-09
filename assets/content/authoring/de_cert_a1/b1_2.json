@@ -33,7 +33,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Ich lade die App herunter.",
               "Ich herunterlade die App.",
@@ -41,7 +41,8 @@
             ],
             "answer": "Ich lade die App herunter.",
             "why": "herunterladen ist trennbar: lade steht auf Position 2, und herunter geht ganz ans Ende.",
-            "whyEn": "herunterladen is separable: lade sits in position 2 and herunter goes to the very end."
+            "whyEn": "herunterladen is separable: lade sits in position 2 and herunter goes to the very end.",
+            "qEn": "Which sentence is correct?"
           },
           "visual": {
             "kind": "bracket",
@@ -475,14 +476,15 @@
             }
           ],
           "check": {
-            "q": "You're chatting with a friend about yesterday. Which sounds natural?",
+            "q": "Du sprichst mit einer Freundin über gestern. Was klingt natürlich?",
             "options": [
               "Ich habe gestern Tennis gespielt.",
               "Ich spielte gestern Tennis."
             ],
             "answer": "Ich habe gestern Tennis gespielt.",
             "why": "Im Alltag benutzen Deutsche beim Sprechen bei den meisten Verben das Perfekt. spielte gehört in geschriebene Geschichten und Berichte.",
-            "whyEn": "In everyday speech Germans use the Perfekt for most verbs; spielte belongs in written stories and reports."
+            "whyEn": "In everyday speech Germans use the Perfekt for most verbs; spielte belongs in written stories and reports.",
+            "qEn": "You're chatting with a friend about yesterday. Which sounds natural?"
           },
           "visual": {
             "kind": "pairs",
@@ -905,7 +907,7 @@
             }
           ],
           "check": {
-            "q": "Complete the triple: trinken – ____ – getrunken",
+            "q": "Ergänze die drei Formen: trinken – ____ – getrunken",
             "options": [
               "trank",
               "trunk",
@@ -913,7 +915,8 @@
             ],
             "answer": "trank",
             "why": "Der mittlere Ton ist das Präteritum: trinken – trank – getrunken, das Muster i → a → u.",
-            "whyEn": "The middle note is the Präteritum: trinken – trank – getrunken, the i → a → u pattern."
+            "whyEn": "The middle note is the Präteritum: trinken – trank – getrunken, the i → a → u pattern.",
+            "qEn": "Complete the triple: trinken – ____ – getrunken"
           },
           "en": {
             "text": "gehen – ging – gegangen. finden – fand – gefunden. trinken – trank – getrunken. Say the three together; the Präteritum is always the middle note, and the participle usually shows the same family.",
@@ -1667,7 +1670,7 @@
             }
           ],
           "check": {
-            "q": "Take „Ich bin früh aufgestanden.“ one step further back. Which is right?",
+            "q": "Nimm den Satz „Ich bin früh aufgestanden.“ und geh einen Schritt weiter zurück in die Vergangenheit. Was ist richtig?",
             "options": [
               "Ich war früh aufgestanden.",
               "Ich hatte früh aufgestanden.",
@@ -1675,7 +1678,8 @@
             ],
             "answer": "Ich war früh aufgestanden.",
             "why": "Nur das Hilfsverb geht in die Vergangenheit: Aus bin wird war. aufstehen behält sein.",
-            "whyEn": "Only the helper moves into the past: bin becomes war. aufstehen keeps sein."
+            "whyEn": "Only the helper moves into the past: bin becomes war. aufstehen keeps sein.",
+            "qEn": "Take „Ich bin früh aufgestanden.“ one step further back. Which is right?"
           },
           "en": {
             "text": "Perfekt = one step back (habe gegessen). Plusquamperfekt = two steps back: the helper itself goes into the past (hatte gegessen). Count the steps.",
@@ -2418,7 +2422,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Plötzlich hat es angefangen zu regnen.",
               "Plötzlich es hat angefangen zu regnen.",
@@ -2426,7 +2430,8 @@
             ],
             "answer": "Plötzlich hat es angefangen zu regnen.",
             "why": "Nach einem Wegweiser auf Position 1 kommt direkt das Verb, dann das Subjekt.",
-            "whyEn": "A signpost in position 1 is followed directly by the verb, then the subject."
+            "whyEn": "A signpost in position 1 is followed directly by the verb, then the subject.",
+            "qEn": "Which sentence is correct?"
           },
           "visual": {
             "kind": "timeline",
@@ -2486,7 +2491,7 @@
             }
           ],
           "check": {
-            "q": "Which line works best as the opening of a story?",
+            "q": "Welcher Satz passt am besten als Anfang einer Geschichte?",
             "options": [
               "Neulich ist mir etwas Peinliches passiert.",
               "Am Ende war alles gut.",
@@ -2494,7 +2499,8 @@
             ],
             "answer": "Neulich ist mir etwas Peinliches passiert.",
             "why": "Eine gute Geschichte beginnt mit einem Satz, der etwas verspricht. Am Ende und Seitdem sind Sätze für den Schluss.",
-            "whyEn": "A good story opens with a hook that promises something; Am Ende and Seitdem are closing lines."
+            "whyEn": "A good story opens with a hook that promises something; Am Ende and Seitdem are closing lines.",
+            "qEn": "Which line works best as the opening of a story?"
           },
           "en": {
             "text": "Mir ist neulich etwas Lustiges / Peinliches / Seltsames passiert … — and end with a one-line point or a Seitdem-sentence.",
@@ -2550,7 +2556,7 @@
           ],
           "trap": "Das englische Passiv benutzt „be“ (is repaired). Wenn etwas gerade getan wird, benutzt das Deutsche werden. „Das Auto ist repariert“ ist ein Zustand (es ist fertig). „wird repariert“ ist die Handlung (es passiert gerade).",
           "check": {
-            "q": "The car is being washed right now: Das Auto ____ gerade gewaschen.",
+            "q": "Das Auto ____ gerade gewaschen. (Jemand wäscht das Auto, jetzt, in diesem Moment.)",
             "options": [
               "wird",
               "ist",
@@ -2558,7 +2564,8 @@
             ],
             "answer": "wird",
             "why": "Eine Handlung, die gerade läuft, braucht werden + Partizip II. ist gewaschen beschreibt den Zustand, wenn es fertig ist.",
-            "whyEn": "An action in progress uses werden + Partizip II; ist gewaschen would describe the finished state."
+            "whyEn": "An action in progress uses werden + Partizip II; ist gewaschen would describe the finished state.",
+            "qEn": "The car is being washed right now: Das Auto ____ gerade gewaschen."
           },
           "visual": {
             "kind": "bracket",
@@ -2603,7 +2610,7 @@
             }
           ],
           "check": {
-            "q": "Der Koch bereitet den Salat vor. Which passive sentence is correct?",
+            "q": "Der Koch bereitet den Salat vor. Welcher Passivsatz ist richtig?",
             "options": [
               "Der Salat wird vorbereitet.",
               "Den Salat wird vorbereitet.",
@@ -2611,7 +2618,8 @@
             ],
             "answer": "Der Salat wird vorbereitet.",
             "why": "Das Akkusativ-Objekt den Salat wird zum Subjekt im Nominativ: der Salat. wird bleibt auf Position 2, und das Partizip steht am Ende.",
-            "whyEn": "The accusative object den Salat becomes the nominative subject der Salat, wird stays in position 2 and the participle goes last."
+            "whyEn": "The accusative object den Salat becomes the nominative subject der Salat, wird stays in position 2 and the participle goes last.",
+            "qEn": "Der Koch bereitet den Salat vor. Which passive sentence is correct?"
           },
           "visual": {
             "kind": "pairs",
@@ -2655,7 +2663,7 @@
             }
           ],
           "check": {
-            "q": "The food is cooked by my mother: Das Essen wird ____ meiner Mutter gekocht.",
+            "q": "Das Essen wird ____ meiner Mutter gekocht. (Meine Mutter kocht das Essen.)",
             "options": [
               "von",
               "durch",
@@ -2663,7 +2671,8 @@
             ],
             "answer": "von",
             "why": "Die Person, die es tut, steht nach von + Dativ. Nach durch und für steht der Akkusativ.",
-            "whyEn": "The person doing the action follows von + dative; durch and für would need the accusative."
+            "whyEn": "The person doing the action follows von + dative; durch and für would need the accusative.",
+            "qEn": "The food is cooked by my mother: Das Essen wird ____ meiner Mutter gekocht."
           },
           "en": {
             "text": "Die Rechnung wird von meinem Chef bezahlt (by whom). Die Stadt wurde durch ein Erdbeben zerstört (by what means). Most passives name no doer at all — that is their point.",
@@ -5219,7 +5228,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is written correctly?",
+            "q": "Welcher Satz ist richtig geschrieben?",
             "options": [
               "Der Hund war müde, aber er wollte spielen.",
               "Der Hund war müde aber er wollte spielen.",
@@ -5227,7 +5236,8 @@
             ],
             "answer": "Der Hund war müde, aber er wollte spielen.",
             "why": "aber beginnt einen neuen Satz mit eigenem Subjekt. Darum steht direkt davor immer ein Komma.",
-            "whyEn": "aber opens a new clause with its own subject, so a comma always goes right before it."
+            "whyEn": "aber opens a new clause with its own subject, so a comma always goes right before it.",
+            "qEn": "Which sentence is written correctly?"
           },
           "en": {
             "text": "When und or aber starts a new clause with its own subject and verb, a comma goes before it (optional with und, always with aber). The pause you hear is the comma.",
@@ -5724,7 +5734,7 @@
           ],
           "trap": "Bei „the more … the better“ bewegt sich im Englischen kein Verb. Im Deutschen ist der je-Satz ein Nebensatz (Verb am Ende). Der desto-Satz ist ein Hauptsatz, das Verb steht direkt nach dem Komparativ.",
           "check": {
-            "q": "'The warmer it is, the more I like swimming.' Which sentence is correct?",
+            "q": "Du willst sagen: Wenn es wärmer wird, schwimmst du lieber. Welcher Satz ist richtig?",
             "options": [
               "Je wärmer es ist, desto lieber schwimme ich.",
               "Je wärmer es ist, desto ich schwimme lieber.",
@@ -5732,7 +5742,8 @@
             ],
             "answer": "Je wärmer es ist, desto lieber schwimme ich.",
             "why": "Im je-Satz steht das Verb am Ende. Nach desto + Komparativ kommt das Verb sofort.",
-            "whyEn": "The je-clause puts its verb last; after desto + comparative the verb comes immediately."
+            "whyEn": "The je-clause puts its verb last; after desto + comparative the verb comes immediately.",
+            "qEn": "'The warmer it is, the more I like swimming.' Which sentence is correct?"
           },
           "visual": {
             "kind": "bracket",
@@ -5973,14 +5984,15 @@
             }
           ],
           "check": {
-            "q": "Which sentence is a wish, not a question?",
+            "q": "Welcher Satz ist ein Wunsch und keine Frage?",
             "options": [
               "Hätte er doch angerufen!",
               "Hätte er angerufen?"
             ],
             "answer": "Hätte er doch angerufen!",
             "why": "doch (oder nur, bloß) und das Ausrufezeichen machen aus dem Satz mit dem Verb vorn einen Wunsch.",
-            "whyEn": "doch (or nur, bloß) plus the exclamation mark turns the verb-first sentence into a wish."
+            "whyEn": "doch (or nur, bloß) plus the exclamation mark turns the verb-first sentence into a wish.",
+            "qEn": "Which sentence is a wish, not a question?"
           },
           "en": {
             "text": "Hätte ich mehr Zeit gehabt? (a question) — Hätte ich doch mehr Zeit gehabt! (a wish). nur, doch, doch nur, bloß: any of them, right after the subject.",
@@ -6012,7 +6024,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Wenn ich doch mehr geübt hätte!",
               "Wenn ich doch hätte mehr geübt!",
@@ -6020,7 +6032,8 @@
             ],
             "answer": "Wenn ich doch mehr geübt hätte!",
             "why": "Mit wenn steht das Hilfsverb ganz am Ende, nach dem Partizip: geübt hätte.",
-            "whyEn": "With wenn the helper goes to the very end, after the participle: geübt hätte."
+            "whyEn": "With wenn the helper goes to the very end, after the participle: geübt hätte.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Wenn ich doch mehr Zeit gehabt hätte! = Hätte ich doch mehr Zeit gehabt! The verb-first version is more emotional and more common in speech. An exclamation mark closes both.",
@@ -6290,14 +6303,15 @@
             }
           ],
           "check": {
-            "q": "You are writing a formal e-mail. Which sentence fits?",
+            "q": "Du schreibst eine formelle E-Mail. Welcher Satz passt?",
             "options": [
               "Wegen des Wetters fällt der Ausflug aus.",
               "Wegen dem Wetter fällt der Ausflug aus."
             ],
             "answer": "Wegen des Wetters fällt der Ausflug aus.",
             "why": "wegen dem geht beim Sprechen. Beim Schreiben braucht wegen aber den Genitiv: des Wetters.",
-            "whyEn": "wegen dem is fine when speaking, but in writing wegen takes the genitive: des Wetters."
+            "whyEn": "wegen dem is fine when speaking, but in writing wegen takes the genitive: des Wetters.",
+            "qEn": "You are writing a formal e-mail. Which sentence fits?"
           },
           "en": {
             "text": "wegen mir / wegen dir are colloquial; formal is meinetwegen, deinetwegen. In speech wegen dem Wetter (dative) is common and accepted; write wegen des Wetters.",
@@ -6906,7 +6920,7 @@
             }
           ],
           "check": {
-            "q": "You want to ask 'Wo wohnst du?' in a friendly, interested way. Which is natural?",
+            "q": "Du willst „Wo wohnst du?“ freundlich und interessiert fragen. Was klingt natürlich?",
             "options": [
               "Wo wohnst du denn?",
               "Denn wo wohnst du?",
@@ -6914,7 +6928,8 @@
             ],
             "answer": "Wo wohnst du denn?",
             "why": "denn macht eine Frage weicher und steht nach dem Verb und dem Pronomen, nie davor.",
-            "whyEn": "denn softens a question and sits after the verb and the pronoun, never in front."
+            "whyEn": "denn softens a question and sits after the verb and the pronoun, never in front.",
+            "qEn": "You want to ask 'Wo wohnst du?' in a friendly, interested way. Which is natural?"
           },
           "en": {
             "text": "Was machst du denn? Wo warst du denn? Warum denn nicht? Without denn the question can sound like an interrogation; with it, like curiosity.",
@@ -6981,7 +6996,7 @@
             }
           ],
           "check": {
-            "q": "Make the request casual: Gib mir ____ den Stift.",
+            "q": "Mach die Bitte lockerer: Gib mir ____ den Stift.",
             "options": [
               "mal",
               "denn",
@@ -6989,7 +7004,8 @@
             ],
             "answer": "mal",
             "why": "mal macht eine Bitte leicht. denn und eigentlich gehören in Fragen, nicht in Aufforderungen.",
-            "whyEn": "mal makes a request light; denn and eigentlich belong in questions, not commands."
+            "whyEn": "mal makes a request light; denn and eigentlich belong in questions, not commands.",
+            "qEn": "Make the request casual: Gib mir ____ den Stift."
           },
           "en": {
             "text": "eigentlich (by the way / actually): Kommst du eigentlich mit? · ja (as you know / indeed): Das ist ja toll! Du weißt ja, dass … · mal (just, casually): Schau mal! Warte mal. Komm mal her.",
@@ -7018,7 +7034,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is natural?",
+            "q": "Welcher Satz klingt natürlich?",
             "options": [
               "Kannst du mal kurz warten?",
               "Mal kannst du kurz warten?",
@@ -7026,7 +7042,8 @@
             ],
             "answer": "Kannst du mal kurz warten?",
             "why": "Partikeln stehen in der Mitte: nach dem Verb und dem Pronomen, vor dem Rest vom Satz.",
-            "whyEn": "Particles sit in the middle, after the verb and the pronoun, before the rest of the sentence."
+            "whyEn": "Particles sit in the middle, after the verb and the pronoun, before the rest of the sentence.",
+            "qEn": "Which sentence is natural?"
           },
           "visual": {
             "kind": "pairs",
@@ -7136,14 +7153,15 @@
             }
           ],
           "check": {
-            "q": "A podcast says: „Heute geht es um Schlaf. … In der nächsten Folge sprechen wir über Sport.“ What is today's topic?",
+            "q": "In einem Podcast hörst du: „Heute geht es um Schlaf. … In der nächsten Folge sprechen wir über Sport.“ Was ist heute das Thema?",
             "options": [
               "Schlaf",
               "Sport"
             ],
             "answer": "Schlaf",
             "why": "Heute geht es um … nennt das Thema von heute. Das Thema der nächsten Folge am Ende ist die Falle.",
-            "whyEn": "Heute geht es um … names today's topic; the next episode's topic at the end is the trap."
+            "whyEn": "Heute geht es um … names today's topic; the next episode's topic at the end is the trap.",
+            "qEn": "A podcast says: „Heute geht es um Schlaf. … In der nächsten Folge sprechen wir über Sport.“ What is today's topic?"
           },
           "visual": {
             "kind": "moves",
@@ -7719,15 +7737,21 @@
             }
           ],
           "check": {
-            "q": "„Das Ticket kostete zwanzig Euro, aber ich bezahlte nur zwölf.“ How much did the speaker pay?",
+            "q": "„Das Ticket kostete zwanzig Euro, aber ich bezahlte nur zwölf.“ Wie viel hat die Person bezahlt?",
             "options": [
+              "12 Euro",
+              "20 Euro",
+              "32 Euro"
+            ],
+            "answer": "12 Euro",
+            "why": "zwanzig ist der Preis, zwölf ist das, was man bezahlt hat. Jede Zahl ist entweder die Antwort oder eine Falle.",
+            "whyEn": "zwanzig is the price, zwölf is what was paid: every number is either the answer or a distractor.",
+            "qEn": "„Das Ticket kostete zwanzig Euro, aber ich bezahlte nur zwölf.“ How much did the speaker pay?",
+            "optionsEn": [
               "12 euros",
               "20 euros",
               "32 euros"
-            ],
-            "answer": "12 euros",
-            "why": "zwanzig ist der Preis, zwölf ist das, was man bezahlt hat. Jede Zahl ist entweder die Antwort oder eine Falle.",
-            "whyEn": "zwanzig is the price, zwölf is what was paid: every number is either the answer or a distractor."
+            ]
           },
           "en": {
             "text": "dreihundert Euro in the wallet; fünfzig Euro offered; zwölf years old. Underline every number on the first read — each one is a question or a distractor.",
@@ -7790,14 +7814,19 @@
             }
           ],
           "check": {
-            "q": "„Mein Vater war zuerst skeptisch, doch als er das Essen probierte, war er begeistert.“ How did he feel in the end?",
+            "q": "„Mein Vater war zuerst skeptisch, doch als er das Essen probierte, war er begeistert.“ Wie fühlte er sich am Ende?",
             "options": [
+              "begeistert",
+              "skeptisch"
+            ],
+            "answer": "begeistert",
+            "why": "zuerst nennt die erste Reaktion, doch als … bringt die Veränderung. Das Gefühl am Ende ist begeistert.",
+            "whyEn": "zuerst gives the first reaction; doch als … brings the change, and the final feeling is begeistert.",
+            "qEn": "„Mein Vater war zuerst skeptisch, doch als er das Essen probierte, war er begeistert.“ How did he feel in the end?",
+            "optionsEn": [
               "enthusiastic",
               "sceptical"
-            ],
-            "answer": "enthusiastic",
-            "why": "zuerst nennt die erste Reaktion, doch als … bringt die Veränderung. Das Gefühl am Ende ist begeistert.",
-            "whyEn": "zuerst gives the first reaction; doch als … brings the change, and the final feeling is begeistert."
+            ]
           },
           "visual": {
             "kind": "timeline",
@@ -8206,7 +8235,7 @@
             }
           ],
           "check": {
-            "q": "Which word signals the turn in a story?",
+            "q": "Welches Wort zeigt in einer Geschichte die Wendung?",
             "options": [
               "plötzlich",
               "außerdem",
@@ -8214,7 +8243,8 @@
             ],
             "answer": "plötzlich",
             "why": "plötzlich zeigt den Moment, in dem der Plan kaputtgeht. Die anderen ergänzen oder erklären nur.",
-            "whyEn": "plötzlich marks the moment the plan breaks; the others add or explain."
+            "whyEn": "plötzlich marks the moment the plan breaks; the others add or explain.",
+            "qEn": "Which word signals the turn in a story?"
           },
           "en": {
             "text": "Plan, then the turn, then what you did, then the end. The turn is what makes it a story: plötzlich, auf einmal, doch dann. Without it you have written a timetable.",
@@ -8485,7 +8515,7 @@
             }
           ],
           "check": {
-            "q": "„Der Bericht ist erledigt.“ Which sentence means the same?",
+            "q": "„Der Bericht ist erledigt.“ Welcher Satz bedeutet das Gleiche?",
             "options": [
               "Der Bericht ist fertig.",
               "Der Bericht ist offen.",
@@ -8493,7 +8523,8 @@
             ],
             "answer": "Der Bericht ist fertig.",
             "why": "erledigt beschreibt einen fertigen Zustand, und fertig passt. Das beweist: Es ist das sein-Passiv.",
-            "whyEn": "erledigt describes a finished state, and fertig fits, which proves it is the sein-passive."
+            "whyEn": "erledigt describes a finished state, and fertig fits, which proves it is the sein-passive.",
+            "qEn": "„Der Bericht ist erledigt.“ Which sentence means the same?"
           },
           "en": {
             "text": "If fertig, offen or zu would fit, it is the state passive with sein: Die Tür ist geschlossen = Die Tür ist zu. Das Fenster ist geöffnet = Das Fenster ist offen. If not, it is werden.",
@@ -8750,7 +8781,7 @@
             }
           ],
           "check": {
-            "q": "The Präteritum of trinken is …",
+            "q": "Das Präteritum von „trinken“ ist …",
             "options": [
               "trank",
               "trinkte",
@@ -8758,7 +8789,8 @@
             ],
             "answer": "trank",
             "why": "trinken – trank – getrunken: die Vokal-Familie i – a – u.",
-            "whyEn": "trinken – trank – getrunken: the vowel family i – a – u."
+            "whyEn": "trinken – trank – getrunken: the vowel family i – a – u.",
+            "qEn": "The Präteritum of trinken is …"
           },
           "en": {
             "text": "gehen – ging – gegangen, kommen – kam – gekommen, sehen – sah – gesehen. Say the three forms as one chant; the middle one is the storytelling past.",
@@ -8884,7 +8916,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Leiter?",
+            "q": "Welcher Artikel passt zu „Leiter“?",
             "options": [
               "die",
               "der",
@@ -8892,7 +8924,8 @@
             ],
             "answer": "die",
             "why": "Leiter kommt nicht von einem Verb und macht keine Arbeit. Das Wort ist einfach feminin: die Leiter.",
-            "whyEn": "Leiter is not a doer made from a verb; it is simply feminine: die Leiter."
+            "whyEn": "Leiter is not a doer made from a verb; it is simply feminine: die Leiter.",
+            "qEn": "Which article goes with Leiter?"
           },
           "en": {
             "text": "A machine or tool that does a job, named after its verb with -er, is masculine: der Rasenmäher (mähen), der Feuerlöscher (löschen), der Schraubenzieher (ziehen). An -er ending on its own proves nothing, though: die Leiter and das Fenster are in this garage too.",
@@ -8920,7 +8953,7 @@
             }
           ],
           "check": {
-            "q": "‘the saw’ in German:",
+            "q": "Wie sagt man „the saw“ auf Deutsch?",
             "options": [
               "die Säge",
               "der Säge",
@@ -8928,7 +8961,8 @@
             ],
             "answer": "die Säge",
             "why": "Säge endet auf -e und ist wie die meisten dieser Nomen feminin.",
-            "whyEn": "Säge ends in -e, and like most such nouns it is feminine."
+            "whyEn": "Säge ends in -e, and like most such nouns it is feminine.",
+            "qEn": "‘the saw’ in German:"
           },
           "en": {
             "text": "Listen for the final -e: die Säge, die Zange, die Schubkarre, die Luftpumpe. Most two-syllable nouns ending in -e are die, so when a tool ends in -e, try die first and say it aloud with every find.",
@@ -9593,7 +9627,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Hecke?",
+            "q": "Welcher Artikel passt zu „Hecke“?",
             "options": [
               "die",
               "der",
@@ -9601,7 +9635,8 @@
             ],
             "answer": "die",
             "why": "Hecke endet auf -e und ist wie die meisten dieser Nomen feminin.",
-            "whyEn": "Hecke ends in -e, and like most such nouns it is feminine."
+            "whyEn": "Hecke ends in -e, and like most such nouns it is feminine.",
+            "qEn": "Which article goes with Hecke?"
           },
           "en": {
             "text": "Rutsche, Wippe, Hecke, Brücke, Laterne, Ente, Sonne: all end in -e and all are die. When a two-syllable noun ends in -e, die is the best first guess.",
@@ -9629,7 +9664,7 @@
             }
           ],
           "check": {
-            "q": "‘the squirrel’ in German:",
+            "q": "Wie sagt man „the squirrel“ auf Deutsch?",
             "options": [
               "das Eichhörnchen",
               "der Eichhörnchen",
@@ -9637,7 +9672,8 @@
             ],
             "answer": "das Eichhörnchen",
             "why": "Nomen auf -chen sind immer neutral.",
-            "whyEn": "Nouns ending in -chen are always neuter."
+            "whyEn": "Nouns ending in -chen are always neuter.",
+            "qEn": "‘the squirrel’ in German:"
           },
           "en": {
             "text": "The ending -chen always gives das, whatever the animal or thing: das Eichhörnchen. And watch the boat: das Ruder is the oar, das Ruderboot the boat — both neuter, but two different things to tap.",

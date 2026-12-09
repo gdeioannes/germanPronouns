@@ -3481,6 +3481,12 @@ export const UK: Record<string, string> = {
 		"B2.1 перевидано",
 	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
 		"B2.1 тепер у 7-му виданні: виправлено один комікс. Інші одинадцять книжок не змінилися.",
+	"Eight books reprinted":
+		"Перевидано вісім книжок",
+	"B1.1 to C2.2: old documents in Fraktur or handwriting are now typed out under the photo. A1.1 to A2.2 did not change.":
+		"B1.1–C2.2: старі документи, написані фрактурою чи від руки, тепер передруковано під фото сучасними літерами. A1.1–A2.2 не змінилися.",
+	"Old documents in Fraktur or handwriting are now typed out under the photo.":
+		"Старі документи, написані фрактурою чи від руки, тепер передруковано під фото сучасними літерами.",
 	"All twelve books reprinted":
 		"Усі дванадцять книжок передруковано",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":

@@ -3479,6 +3479,12 @@ export const ES: Record<string, string> = {
 		"B2.1 reimpreso",
 	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
 		"B2.1 es ahora la 7.ª edición: se corrigió un cómic. Los otros once libros no cambiaron.",
+	"Eight books reprinted":
+		"Ocho libros reimpresos",
+	"B1.1 to C2.2: old documents in Fraktur or handwriting are now typed out under the photo. A1.1 to A2.2 did not change.":
+		"De B1.1 a C2.2: los documentos antiguos en Fraktur o escritos a mano ahora aparecen transcritos bajo la foto. De A1.1 a A2.2 no hay cambios.",
+	"Old documents in Fraktur or handwriting are now typed out under the photo.":
+		"Los documentos antiguos en Fraktur o escritos a mano ahora aparecen transcritos bajo la foto.",
 	"All twelve books reprinted":
 		"Los doce libros reimpresos",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":

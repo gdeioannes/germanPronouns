@@ -32,6 +32,8 @@ export interface LessonCheck {
 	answer: string;
 	why?: string;
 	whyEn?: string;
+	/** The question (and its options, when they were English) behind the English button. */
+	questionEn?: string[];
 	/** Whether the options are German (set in the serif, read aloud on tap). */
 	germanOptions: boolean;
 }
@@ -227,6 +229,9 @@ export function buildLesson(quiz: Quiz, derivedVocab?: VocabEntry[]): LessonStep
 					answer: tip.check.answer,
 					why: tip.check.why,
 					whyEn: tip.check.whyEn,
+					questionEn: tip.check.qEn
+						? [tip.check.qEn, ...(tip.check.optionsEn?.length ? [tip.check.optionsEn.join(' · ')] : [])]
+						: undefined,
 					germanOptions: true
 				}
 			});

@@ -721,7 +721,7 @@
             }
           ],
           "check": {
-            "q": "A speech opened with „Stellen Sie sich ein Dorf ohne Schule vor.“ Which line closes the ring?",
+            "q": "Eine Rede begann mit „Stellen Sie sich ein Dorf ohne Schule vor.“ Welcher Satz schließt den Ring?",
             "options": [
               "Stellen Sie sich dieses Dorf also noch einmal vor – mit einer Schule.",
               "Vielen Dank für Ihre Aufmerksamkeit.",
@@ -729,7 +729,8 @@
             ],
             "answer": "Stellen Sie sich dieses Dorf also noch einmal vor – mit einer Schule.",
             "why": "Der Ring kehrt zum Eröffnungsbild zurück, nun verändert; der Dank und eine neue Frage sind kein Echo des Anfangs.",
-            "whyEn": "The ring returns to the opening image, now changed; the thanks and a new question don't echo the start."
+            "whyEn": "The ring returns to the opening image, now changed; the thanks and a new question don't echo the start.",
+            "qEn": "A speech opened with „Stellen Sie sich ein Dorf ohne Schule vor.“ Which line closes the ring?"
           },
           "en": {
             "text": "Stellen Sie sich vor, … / Wer von uns hätte … für möglich gehalten? — and at the end: Stellen Sie sich also vor, … / Die Antwort, meine Damen und Herren, kennen Sie nun. The ring gives the speech shape.",
@@ -759,7 +760,7 @@
             }
           ],
           "check": {
-            "q": "Complete the anaphora: „Wir brauchen Mut. Wir brauchen Geduld. ____ einander.“",
+            "q": "Vervollständige die Anapher: „Wir brauchen Mut. Wir brauchen Geduld. ____ einander.“",
             "options": [
               "Wir brauchen",
               "Und auch",
@@ -767,7 +768,8 @@
             ],
             "answer": "Wir brauchen",
             "why": "Eine Anapher wiederholt in jedem Satz dieselben Anfangswörter, also beginnt auch der dritte mit Wir brauchen.",
-            "whyEn": "An anaphora repeats the same opening words in each sentence, so the third one starts with Wir brauchen too."
+            "whyEn": "An anaphora repeats the same opening words in each sentence, so the third one starts with Wir brauchen too.",
+            "qEn": "Complete the anaphora: „Wir brauchen Mut. Wir brauchen Geduld. ____ einander.“"
           },
           "visual": {
             "kind": "pairs",
@@ -1277,7 +1279,7 @@
           ],
           "trap": "Für das englische „accuse someone of“ steht nicht von, sondern der bloße Genitiv. Und die reinen Dativverben (widersprechen, begegnen, ausweichen) nehmen keinen Akkusativ, auch wenn das Englische ein direktes Objekt hat.",
           "check": {
-            "q": "The court accused the man of lying: Das Gericht bezichtigte den Mann ____ Lüge.",
+            "q": "Das Gericht warf dem Mann vor, gelogen zu haben: Das Gericht bezichtigte den Mann ____ Lüge.",
             "options": [
               "der",
               "die",
@@ -1285,7 +1287,8 @@
             ],
             "answer": "der",
             "why": "Bei bezichtigen steht die Person im Akkusativ und die Sache im bloßen Genitiv, ohne von: der Lüge.",
-            "whyEn": "With bezichtigen the person is accusative and the thing is a bare genitive, with no von: der Lüge."
+            "whyEn": "With bezichtigen the person is accusative and the thing is a bare genitive, with no von: der Lüge.",
+            "qEn": "The court accused the man of lying: Das Gericht bezichtigte den Mann ____ Lüge."
           },
           "visual": {
             "kind": "bracket",
@@ -3003,7 +3006,7 @@
           ],
           "trap": "wie entscheidet: Mit Vergleichswort ist es ein Vergleich, ohne eine Metapher.",
           "check": {
-            "q": "'Unser Lehrer ist ein wandelndes Lexikon.' Which device is this?",
+            "q": "„Unser Lehrer ist ein wandelndes Lexikon.“ Welches Stilmittel ist das?",
             "options": [
               "Metapher",
               "Vergleich",
@@ -3011,7 +3014,8 @@
             ],
             "answer": "Metapher",
             "why": "Das Bild wird direkt übertragen, ohne wie oder als ob, also ist es eine Metapher, kein Vergleich.",
-            "whyEn": "The image is transferred directly, without wie or als ob, so it is a Metapher, not a Vergleich."
+            "whyEn": "The image is transferred directly, without wie or als ob, so it is a Metapher, not a Vergleich.",
+            "qEn": "'Unser Lehrer ist ein wandelndes Lexikon.' Which device is this?"
           },
           "en": {
             "text": "Metapher: an image transferred without a comparison word (die Koalition ist ein Kartenhaus). Vergleich: the link is explicit with wie / als ob (zäh wie Kaugummi). Personifikation: something non-human feels or acts (die Märkte strafen ab). Pars pro toto: a part stands for the whole (zweihundert Seelen = two hundred people); the wider family is the Metonymie (das Weiße Haus schweigt).",
@@ -3044,7 +3048,7 @@
           ],
           "trap": "Ein Chiasmus enthält oft eine Antithese, und eine Anapher ist oft Teil eines Parallelismus, also gleich gebauter Sätze. Benenne das Merkmal, das der Hinweis beschreibt: kreuzweise Ordnung = Chiasmus; gleiche Anfangswörter = Anapher.",
           "check": {
-            "q": "'Sie nahm ihren Hut und Abschied.' Which device is this?",
+            "q": "„Sie nahm ihren Hut und Abschied.“ Welches Stilmittel ist das?",
             "options": [
               "Zeugma",
               "Chiasmus",
@@ -3052,7 +3056,8 @@
             ],
             "answer": "Zeugma",
             "why": "Ein Verb, nehmen, regiert zwei Objekte in verschiedenem Sinn (den Hut nehmen, Abschied nehmen): Das ist ein Zeugma.",
-            "whyEn": "One verb, nehmen, governs two objects in different senses (take a hat, take one's leave): that is a Zeugma."
+            "whyEn": "One verb, nehmen, governs two objects in different senses (take a hat, take one's leave): that is a Zeugma.",
+            "qEn": "'Sie nahm ihren Hut und Abschied.' Which device is this?"
           },
           "en": {
             "text": "Anapher: the same words open successive clauses. Antithese: opposed ideas set against each other. Klimax: a series that rises in intensity. Alliteration: the same initial sound. Chiasmus: crosswise mirroring A–B / B–A. Zeugma: one verb governs two objects in different senses. Ellipse: words left out that the reader supplies.",
@@ -3973,7 +3978,7 @@
             }
           ],
           "check": {
-            "q": "Die Firma entließ 200 Mitarbeiter. Which version keeps meaning, tense and agent?",
+            "q": "Die Firma entließ 200 Mitarbeiter. Welche Fassung behält Bedeutung, Zeit und Handelnden bei?",
             "options": [
               "200 Mitarbeiter wurden von der Firma entlassen.",
               "200 Mitarbeiter werden von der Firma entlassen.",
@@ -3981,7 +3986,8 @@
             ],
             "answer": "200 Mitarbeiter wurden von der Firma entlassen.",
             "why": "Aktiv im Präteritum wird zum Passiv im Präteritum (wurden … entlassen); werden verschiebt die Zeitform, und sind … zu fügt eine Pflicht hinzu, die nicht da war.",
-            "whyEn": "Präteritum active becomes Präteritum passive (wurden … entlassen); werden shifts the tense, and sind … zu adds an obligation that was not there."
+            "whyEn": "Präteritum active becomes Präteritum passive (wurden … entlassen); werden shifts the tense, and sind … zu adds an obligation that was not there.",
+            "qEn": "Die Firma entließ 200 Mitarbeiter. Which version keeps meaning, tense and agent?"
           },
           "visual": {
             "kind": "moves",
@@ -4248,7 +4254,7 @@
             }
           ],
           "check": {
-            "q": "Which line sounds like everyday speech to a friend?",
+            "q": "Welcher Satz klingt wie Alltagssprache unter Freunden?",
             "options": [
               "Klappt halt nicht so, wie wir dachten.",
               "Die Umsetzung gestaltet sich schwieriger als erwartet.",
@@ -4256,7 +4262,8 @@
             ],
             "answer": "Klappt halt nicht so, wie wir dachten.",
             "why": "Das weggelassene Subjekt und die Partikel halt kennzeichnen gesprochenes Deutsch; die anderen beiden sind nominal und formell.",
-            "whyEn": "The dropped subject and the particle halt mark spoken German; the other two are nominal and formal."
+            "whyEn": "The dropped subject and the particle halt mark spoken German; the other two are nominal and formal.",
+            "qEn": "Which line sounds like everyday speech to a friend?"
           },
           "en": {
             "text": "Speech drops the subject or the article where the context carries it (Weiß ich nicht. Wird später.), adds modal particles (halt, eben, ja, mal) and strings short main clauses together instead of subordinating.",
@@ -4287,7 +4294,7 @@
           ],
           "trap": "Die Umsetzung erfolgt halt zeitnah: Ein formeller Satz mit umgangssprachlicher Partikel gehört zu keinem der beiden Register.",
           "check": {
-            "q": "Which sentence keeps one register throughout?",
+            "q": "Welcher Satz bleibt durchgehend in einem Register?",
             "options": [
               "Die Sitzung wird auf nächste Woche verschoben.",
               "Die Sitzung wird halt auf nächste Woche verschoben.",
@@ -4295,7 +4302,8 @@
             ],
             "answer": "Die Sitzung wird auf nächste Woche verschoben.",
             "why": "Die anderen beiden mischen einen formellen Rahmen mit Sprechpartikeln (halt, eben, weißt du) und gehören zu keinem der beiden Register.",
-            "whyEn": "The other two mix a formal frame with spoken particles (halt, eben, weißt du), which is neither register."
+            "whyEn": "The other two mix a formal frame with spoken particles (halt, eben, weißt du), which is neither register.",
+            "qEn": "Which sentence keeps one register throughout?"
           },
           "visual": {
             "kind": "pairs",
@@ -4959,7 +4967,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence shades the claim the way a careful writer would?",
+            "q": "Welcher Satz schwächt die Aussage so ab, wie es ein sorgfältiger Schreiber tut?",
             "options": [
               "Das Argument ist durchaus überzeugend.",
               "Das Argument ist durchaus ausgesprochen überzeugend.",
@@ -4967,7 +4975,8 @@
             ],
             "answer": "Das Argument ist durchaus überzeugend.",
             "why": "Ein Abtönungswort pro Aussage stellt ihre Temperatur ein; zwei oder drei übereinander klingen manieriert.",
-            "whyEn": "One shading word per claim sets its temperature; piling up two or three sounds mannered."
+            "whyEn": "One shading word per claim sets its temperature; piling up two or three sounds mannered.",
+            "qEn": "Which sentence shades the claim the way a careful writer would?"
           },
           "en": {
             "text": "Give every evaluative sentence exactly one: it sets the temperature of the judgement. Three in one sentence sound mannered.",
@@ -5380,7 +5389,7 @@
           ],
           "trap": "Korrigier die Verdrehung nicht zum Original zurück, wenn du eine Schlagzeile zitierst, und verdreh ein Sprichwort nicht selbst aus Versehen: „Viele Köche verderben die Suppe“ ist einfach falsch zitiert.",
           "check": {
-            "q": "A headline reads „Wer den Cent nicht ehrt …“. Which word of the original proverb has been swapped?",
+            "q": "Eine Schlagzeile lautet „Wer den Cent nicht ehrt …“. Welches Wort des ursprünglichen Sprichworts wurde ausgetauscht?",
             "options": [
               "Pfennig",
               "Taler",
@@ -5388,7 +5397,8 @@
             ],
             "answer": "Pfennig",
             "why": "Das Original heißt Wer den Pfennig nicht ehrt, ist des Talers nicht wert; die Schlagzeile aktualisiert die kleine Münze zum Cent.",
-            "whyEn": "The original is Wer den Pfennig nicht ehrt, ist des Talers nicht wert; the headline updates the small coin to the Cent."
+            "whyEn": "The original is Wer den Pfennig nicht ehrt, ist des Talers nicht wert; the headline updates the small coin to the Cent.",
+            "qEn": "A headline reads „Wer den Cent nicht ehrt …“. Which word of the original proverb has been swapped?"
           },
           "en": {
             "text": "Headlines change one word to fit the story: Viele Köche, kein Brei (the dish never gets made); Ein Glück kommt selten allein (from Ein Unglück …); Wer den Cent nicht ehrt (from Pfennig). The joke only works if you know the original.",
@@ -5477,7 +5487,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence uses a proverb well in a formal presentation?",
+            "q": "Welcher Satz setzt ein Sprichwort in einem förmlichen Vortrag gut ein?",
             "options": [
               "Die Zahlen sind erfreulich, doch man soll den Tag nicht vor dem Abend loben.",
               "Die Zahlen sind erfreulich, doch man soll den Tag nicht vor dem Abend loben, eine Schwalbe macht noch keinen Sommer, und Hochmut kommt vor dem Fall.",
@@ -5485,7 +5495,8 @@
             ],
             "answer": "Die Zahlen sind erfreulich, doch man soll den Tag nicht vor dem Abend loben.",
             "why": "Ein gut platziertes Sprichwort gibt Farbe; eine Reihe von dreien klingt wie eine Predigt, und vor dem Morgen ist einfach falsch zitiert.",
-            "whyEn": "One well-placed proverb adds colour; a string of three sounds like a sermon, and vor dem Morgen is simply a misquote."
+            "whyEn": "One well-placed proverb adds colour; a string of three sounds like a sermon, and vor dem Morgen is simply a misquote.",
+            "qEn": "Which sentence uses a proverb well in a formal presentation?"
           },
           "en": {
             "text": "Proverbs are folksy. In a formal text or presentation one well-placed allusion shows command of the language; a string of them sounds old-fashioned. The ironic, twisted allusion is more typical of educated writing than the full proverb.",
@@ -5706,7 +5717,7 @@
           ],
           "trap": "Das Komma steht außerhalb des schließenden Anführungszeichens: „…“, sagt sie, niemals „…,“ sagt sie.",
           "check": {
-            "q": "Which sentence is punctuated correctly?",
+            "q": "Welcher Satz ist richtig gesetzt?",
             "options": [
               "„Das ist doch Unsinn“, sagt der Wirt.",
               "„Das ist doch Unsinn,“ sagt der Wirt.",
@@ -5715,7 +5726,8 @@
             ],
             "answer": "„Das ist doch Unsinn“, sagt der Wirt.",
             "why": "Deutsche Anführungszeichen öffnen unten und schließen oben, und das Komma steht nach dem schließenden Zeichen, vor dem Verb des Sagens.",
-            "whyEn": "German quotes open low and close high, and the comma comes after the closing mark, before the verb of saying."
+            "whyEn": "German quotes open low and close high, and the comma comes after the closing mark, before the verb of saying.",
+            "qEn": "Which sentence is punctuated correctly?"
           },
           "en": {
             "text": "When the register drops — doch, ein Witz, die for ‘they’, was for etwas, an idiom like jemandem was vom Pferd erzählen — the reporter is quoting. German opens low („) and closes high (“); the comma comes after the closing mark, before the verb of saying.",
@@ -5829,7 +5841,7 @@
             }
           ],
           "check": {
-            "q": "Which closing line judges the project by understatement?",
+            "q": "Welcher Schlusssatz bewertet das Projekt durch Untertreibung?",
             "options": [
               "Eine Meisterleistung der Planung war das nicht.",
               "Das Projekt ist ein totaler Reinfall.",
@@ -5837,7 +5849,8 @@
             ],
             "answer": "Eine Meisterleistung der Planung war das nicht.",
             "why": "Die Untertreibung benennt den Misserfolg nicht; sie sagt, was das Projekt nicht war, und den Schluss zieht der Leser.",
-            "whyEn": "Understatement does not name the failure; it says what the project was not, and the reader draws the conclusion."
+            "whyEn": "Understatement does not name the failure; it says what the project was not, and the reader draws the conclusion.",
+            "qEn": "Which closing line judges the project by understatement?"
           },
           "en": {
             "text": "The allusion keeps its old genitive word order — des Kaisers neue Kleider, not die neuen Kleider des Kaisers. The last line judges by understatement: it does not say ‘failure’, it says what a flagship project would look like.",
@@ -5897,7 +5910,7 @@
             }
           ],
           "check": {
-            "q": "Which line gives the floor the way a moderator should: by name, with a direct question?",
+            "q": "Welche Zeile erteilt das Wort so, wie ein Moderator es tun sollte: mit Namen und direkter Frage?",
             "options": [
               "Frau Lenz, wie sehen Sie das?",
               "Wie sieht man das denn so?",
@@ -5905,7 +5918,8 @@
             ],
             "answer": "Frau Lenz, wie sehen Sie das?",
             "why": "Ein Moderator nennt zuerst die Person und stellt ihr dann eine direkte Frage, so ist klar, wer als Nächstes spricht.",
-            "whyEn": "A moderator names the person first and then asks them one direct question, so it is clear who speaks next."
+            "whyEn": "A moderator names the person first and then asks them one direct question, so it is clear who speaks next.",
+            "qEn": "Which line gives the floor the way a moderator should: by name, with a direct question?"
           },
           "visual": {
             "kind": "moves",
@@ -6046,7 +6060,7 @@
             }
           ],
           "check": {
-            "q": "Which question follows the pattern 'name, shortest question, stop'?",
+            "q": "Welche Frage folgt dem Muster „Name, kürzeste Frage, Schluss“?",
             "options": [
               "Herr Albers – Ihre Antwort in einem Satz?",
               "Herr Albers, ich würde jetzt gern, wenn es Ihnen recht ist, auch kurz von Ihnen hören, wie Sie das alles so sehen?",
@@ -6054,7 +6068,8 @@
             ],
             "answer": "Herr Albers – Ihre Antwort in einem Satz?",
             "why": "Der Name und wenige Wörter genügen; die Pause danach legt den Druck auf den Gast, nicht auf den Moderator.",
-            "whyEn": "The name plus a few words is enough; the pause afterwards puts the pressure on the guest, not on the moderator."
+            "whyEn": "The name plus a few words is enough; the pause afterwards puts the pressure on the guest, not on the moderator.",
+            "qEn": "Which question follows the pattern 'name, shortest question, stop'?"
           },
           "en": {
             "text": "Say the name, ask the shortest possible question, stop. The moderator’s power is the pause after the question; don’t fill it.",
@@ -6201,7 +6216,7 @@
             }
           ],
           "check": {
-            "q": "'Die Stadt hat endlich ein modernes Online-Formular. Zum Ausdrucken.' Which word delivers the hit?",
+            "q": "„Die Stadt hat endlich ein modernes Online-Formular. Zum Ausdrucken.“ Welches Wort liefert den Hieb?",
             "options": [
               "Ausdrucken",
               "modernes",
@@ -6209,7 +6224,8 @@
             ],
             "answer": "Ausdrucken",
             "why": "Die kurze zweite Hälfte widerspricht dem digitalen Versprechen: ein Online-Formular, das man ausdrucken muss.",
-            "whyEn": "The short second half contradicts the digital promise: an online form you have to print out."
+            "whyEn": "The short second half contradicts the digital promise: an online form you have to print out.",
+            "qEn": "'Die Stadt hat endlich ein modernes Online-Formular. Zum Ausdrucken.' Which word delivers the hit?"
           },
           "en": {
             "text": "Collect the pairs that cancel each other out: digital promise vs. paper reality. The shorter the second half, the harder the hit – note the one- and two-word sentences that follow a long, official-sounding one.",
@@ -6669,7 +6685,7 @@
             }
           ],
           "check": {
-            "q": "You report the other side at a distance: Die Gegner behaupten, die Reform sei teuer und ____ niemandem.",
+            "q": "Du gibst die Meinung der Gegenseite mit Abstand wieder: Die Gegner behaupten, die Reform sei teuer und ____ niemandem.",
             "options": [
               "helfe",
               "hilft",
@@ -6677,7 +6693,8 @@
             ],
             "answer": "helfe",
             "why": "Der Konjunktiv I trägt jeden Satz des Berichts, also heißt auch das zweite Verb helfe. hilft machte die Behauptung zu deiner eigenen.",
-            "whyEn": "The Konjunktiv I carries every clause of the report, so the second verb is helfe too. hilft would make the claim your own."
+            "whyEn": "The Konjunktiv I carries every clause of the report, so the second verb is helfe too. hilft would make the claim your own.",
+            "qEn": "You report the other side at a distance: Die Gegner behaupten, die Reform sei teuer und ____ niemandem."
           },
           "en": {
             "text": "Before you answer a position, restate it at a distance: Die Befürworter argumentieren, … sei / habe / werde … Keep the Konjunktiv for every clause of the report, then switch to the indicative for your own view.",
@@ -6756,7 +6773,7 @@
             }
           ],
           "check": {
-            "q": "Salopp gesagt: which line is the casual version of „Der Plan ist nicht umsetzbar.“?",
+            "q": "Salopp gesagt: Welche Zeile ist die lockere Version von „Der Plan ist nicht umsetzbar.“?",
             "options": [
               "Das klappt so nie im Leben.",
               "Die Umsetzung erscheint fraglich.",
@@ -6764,7 +6781,8 @@
             ],
             "answer": "Das klappt so nie im Leben.",
             "why": "Ein Registerwechsel baut den ganzen Satz in Alltagswörtern um. Die anderen beiden bleiben förmlich.",
-            "whyEn": "A register shift rebuilds the whole sentence in everyday words. The other two stay formal."
+            "whyEn": "A register shift rebuilds the whole sentence in everyday words. The other two stay formal.",
+            "qEn": "Salopp gesagt: which line is the casual version of „Der Plan ist nicht umsetzbar.“?"
           },
           "en": {
             "text": "When the tutor switches tone, rebuild the whole sentence in the new register and signal it if you like (salopp gesagt, um es mal locker zu sagen); then return just as cleanly.",
@@ -6928,7 +6946,7 @@
             }
           ],
           "check": {
-            "q": "Which belongs to the formal version?",
+            "q": "Was gehört zur förmlichen Version?",
             "options": [
               "Die Entscheidung wurde getroffen.",
               "Wir haben das entschieden.",
@@ -6936,7 +6954,8 @@
             ],
             "answer": "Die Entscheidung wurde getroffen.",
             "why": "Das Passiv und die Nominalisierung (ein Nomen statt eines Verbs) tragen das förmliche Register.",
-            "whyEn": "The passive and the nominalisation carry the formal register."
+            "whyEn": "The passive and the nominalisation carry the formal register.",
+            "qEn": "Which belongs to the formal version?"
           },
           "trap": "Übertriebene Förmlichkeit in einer Nachricht an eine Freundin ist ebenfalls ein Registerfehler, und zwar der, den die meisten machen, sobald sie die förmlichen Wörter gelernt haben.",
           "visual": {
@@ -6983,7 +7002,7 @@
             }
           ],
           "check": {
-            "q": "Which word is neutral, fitting both versions?",
+            "q": "Welches Wort ist neutral und passt in beide Fassungen?",
             "options": [
               "bekommen",
               "kriegen",
@@ -6991,7 +7010,8 @@
             ],
             "answer": "bekommen",
             "why": "kriegen ist informell und erhalten förmlich; bekommen liegt dazwischen.",
-            "whyEn": "kriegen is informal and erhalten formal; bekommen sits between them."
+            "whyEn": "kriegen is informal and erhalten formal; bekommen sits between them.",
+            "qEn": "Which word is neutral, fitting both versions?"
           },
           "en": {
             "text": "Most German words are neutral: Geld, beginnen, sagen, bekommen. They fit both versions, and they are the backbone of each. Only a few words are genuinely marked: kriegen is informal, erhalten is formal, bekommen is neither. Hunt for the marked ones; leave the rest alone.",
@@ -7019,7 +7039,7 @@
             }
           ],
           "check": {
-            "q": "Which is formal without hiding the agent?",
+            "q": "Welcher Satz ist förmlich, ohne den Handelnden zu verstecken?",
             "options": [
               "Die Verzögerung ist auf unseren Planungsfehler zurückzuführen.",
               "Es ist zu Verzögerungen gekommen.",
@@ -7027,7 +7047,8 @@
             ],
             "answer": "Die Verzögerung ist auf unseren Planungsfehler zurückzuführen.",
             "why": "Der Satz bleibt förmlich und nennt trotzdem, wessen Fehler es war.",
-            "whyEn": "It stays formal and still names whose error it was."
+            "whyEn": "It stays formal and still names whose error it was.",
+            "qEn": "Which is formal without hiding the agent?"
           },
           "en": {
             "text": "The formal version may drop the personal subject, but it must not lose who is responsible. „Es wurden Fehler gemacht“ hides the agent; „Die Abteilung hat den Termin versäumt“ is just as formal and still says who. The difference is noticed.",
@@ -7145,7 +7166,7 @@
           ],
           "trap": "„…, dass er es wissen müssen hätte“ ist falsch; „…, dass er es wissen hätte müssen“ hört man in Österreich und Süddeutschland, es ist aber kein geschriebenes Standarddeutsch.",
           "check": {
-            "q": "I know I should have called you earlier: Ich weiß, dass ich dich früher ____.",
+            "q": "Ich weiß, dass es besser gewesen wäre, dich früher anzurufen: Ich weiß, dass ich dich früher ____.",
             "options": [
               "hätte anrufen sollen",
               "anrufen sollen hätte",
@@ -7153,7 +7174,8 @@
             ],
             "answer": "hätte anrufen sollen",
             "why": "Das Modalverb in der Vergangenheit bildet sich mit hätte + Infinitiv + Infinitiv des Modalverbs, und im dass-Satz rückt hätte vor die beiden Infinitive, statt ans Ende zu gehen.",
-            "whyEn": "The past modal uses hätte + infinitive + modal infinitive, and in a dass-clause hätte moves in front of the two infinitives instead of going to the end."
+            "whyEn": "The past modal uses hätte + infinitive + modal infinitive, and in a dass-clause hätte moves in front of the two infinitives instead of going to the end.",
+            "qEn": "I know I should have called you earlier: Ich weiß, dass ich dich früher ____."
           },
           "visual": {
             "kind": "bracket",
@@ -7253,7 +7275,7 @@
           ],
           "trap": "Nach dem bloßen als muss das Verb sofort folgen: „als sie hätte mich …“ ist falsch.",
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Er tat, als hätte er nichts gehört.",
               "Er tat, als er hätte nichts gehört.",
@@ -7261,7 +7283,8 @@
             ],
             "answer": "Er tat, als hätte er nichts gehört.",
             "why": "Nach dem bloßen als kommt direkt das finite Verb; mit als ob ginge es ans Ende: als ob er nichts gehört hätte.",
-            "whyEn": "After bare als the finite verb comes straight next; with als ob it would go to the end: als ob er nichts gehört hätte."
+            "whyEn": "After bare als the finite verb comes straight next; with als ob it would go to the end: als ob er nichts gehört hätte.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Three equivalent frames: als ob and als wenn send the verb to the end; bare als pulls it up directly behind als. Present time: wäre, hätte, wüsste (or Konjunktiv I sei, habe, wisse in writing). Past time: hätte / wäre + participle.",
@@ -7332,7 +7355,7 @@
             }
           ],
           "check": {
-            "q": "Were it not for all the appointments, I'd gladly come along: ____ da nicht die vielen Termine, käme ich gern mit.",
+            "q": "Die vielen Termine sind der einzige Grund, warum ich nicht mitkomme: ____ da nicht die vielen Termine, käme ich gern mit.",
             "options": [
               "Wären",
               "Wäre",
@@ -7340,7 +7363,8 @@
             ],
             "answer": "Wären",
             "why": "In Wäre da nicht … richtet sich das Verb nach dem folgenden Nomen; die vielen Termine ist Plural, und die Bedingung braucht den Konjunktiv II, nicht den Indikativ waren.",
-            "whyEn": "In Wäre da nicht … the verb agrees with the noun that follows; die vielen Termine is plural, and the condition needs the Konjunktiv II, not the indicative waren."
+            "whyEn": "In Wäre da nicht … the verb agrees with the noun that follows; die vielen Termine is plural, and the condition needs the Konjunktiv II, not the indicative waren.",
+            "qEn": "Were it not for all the appointments, I'd gladly come along: ____ da nicht die vielen Termine, käme ich gern mit."
           },
           "en": {
             "text": "zu + adjective, als dass states a consequence that does not follow, so the als dass-clause normally takes the Konjunktiv II: zu komplex, als dass man es erklären könnte. “Wäre da nicht …” is an elevated verb-first condition meaning “were it not for …”; the verb agrees with the noun that follows (Wären da nicht die Kosten …).",
@@ -8046,7 +8070,7 @@
           ],
           "trap": "„auf eine Frage beantworten“ vermischt beide Konstruktionen: entweder antworten auf + Akk oder beantworten + Akk.",
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Sie beantwortete die E-Mail sofort.",
               "Sie beantwortete auf die E-Mail sofort.",
@@ -8054,7 +8078,8 @@
             ],
             "answer": "Sie beantwortete die E-Mail sofort.",
             "why": "be- macht das Verb transitiv: beantworten nimmt ein direktes Akkusativobjekt, antworten dagegen braucht auf.",
-            "whyEn": "be- makes the verb transitive: beantworten takes a direct accusative object, while antworten needs auf."
+            "whyEn": "be- makes the verb transitive: beantworten takes a direct accusative object, while antworten needs auf.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "be- turns an intransitive or prepositional verb into a transitive one: auf eine Frage antworten → eine Frage beantworten; an etwas arbeiten → etwas bearbeiten; über etwas klagen → etwas beklagen. The preposition disappears and the object becomes accusative.",
@@ -8535,7 +8560,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Schraubstock?",
+            "q": "Welcher Artikel passt zu „Schraubstock“?",
             "options": [
               "der",
               "die",
@@ -8543,7 +8568,8 @@
             ],
             "answer": "der",
             "why": "Der letzte Teil ist der Stock, also heißt es der Schraubstock; der erste Teil, die Schraube, zählt nicht.",
-            "whyEn": "The last part is der Stock, so it is der Schraubstock — the first part, die Schraube, does not count."
+            "whyEn": "The last part is der Stock, so it is der Schraubstock — the first part, die Schraube, does not count.",
+            "qEn": "Which article goes with Schraubstock?"
           },
           "en": {
             "text": "Säge, Hobel and Schraube all start compounds here, but the ending sets the gender each time: die Bandsäge but der Sägebock and das Sägeblatt; der Hobel but die Hobelbank. Never copy the article of the first word.",
@@ -8571,7 +8597,7 @@
             }
           ],
           "check": {
-            "q": "‘the oil can’ in German:",
+            "q": "Wie sagt man „the oil can“ auf Deutsch?",
             "options": [
               "das Ölkännchen",
               "die Ölkännchen",
@@ -8579,7 +8605,8 @@
             ],
             "answer": "das Ölkännchen",
             "why": "Jedes Nomen auf -chen ist neutral, egal von welchem Wort es kommt (die Kanne → das Kännchen).",
-            "whyEn": "Every noun in -chen is neuter, whatever the word it comes from (die Kanne → das Kännchen)."
+            "whyEn": "Every noun in -chen is neuter, whatever the word it comes from (die Kanne → das Kännchen).",
+            "qEn": "‘the oil can’ in German:"
           },
           "en": {
             "text": "A device in -er or -el is usually masculine: der Akkuschrauber (named after what it does), der Hobel, der Klüpfel. Words built on das Eisen stay neuter: das Stemmeisen. Little things in -chen are always das: das Ölkännchen.",
@@ -9213,7 +9240,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Ferkel?",
+            "q": "Welcher Artikel passt zu „Ferkel“?",
             "options": [
               "das",
               "der",
@@ -9221,7 +9248,8 @@
             ],
             "answer": "das",
             "why": "Jungtiere sind neutral: das Ferkel, das Kalb, das Fohlen.",
-            "whyEn": "Young animals are neuter: das Ferkel, das Kalb, das Fohlen."
+            "whyEn": "Young animals are neuter: das Ferkel, das Kalb, das Fohlen.",
+            "qEn": "Which article goes with Ferkel?"
           },
           "visual": {
             "kind": "caseGrid",
@@ -9297,7 +9325,7 @@
             }
           ],
           "check": {
-            "q": "‘the hay rack’ in German:",
+            "q": "Wie sagt man „the hay rack“ auf Deutsch?",
             "options": [
               "die Raufe",
               "der Raufe",
@@ -9305,7 +9333,8 @@
             ],
             "answer": "die Raufe",
             "why": "Nomen auf -e sind meist feminin: die Raufe, die Egge, die Sense.",
-            "whyEn": "Nouns ending in -e are usually feminine: die Raufe, die Egge, die Sense."
+            "whyEn": "Nouns ending in -e are usually feminine: die Raufe, die Egge, die Sense.",
+            "qEn": "‘the hay rack’ in German:"
           },
           "en": {
             "text": "Many of the hand tools here end in -e, and nouns in -e are usually feminine: die Sense, die Egge, die Raufe, die Laterne, die Pumpe. Picture them in a row along the barn wall, all wearing red labels.",

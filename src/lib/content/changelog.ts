@@ -32,6 +32,19 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-09",
+    title: "Old documents typed out, and every quick check in German",
+    banner: {
+      title: tk('Eight books reprinted'),
+      text: tk('B1.1 to C2.2: old documents in Fraktur or handwriting are now typed out under the photo. A1.1 to A2.2 did not change.'),
+    },
+    items: [
+      "From B1.1 to C2.2, 23 real old documents in the books (a lease from 1932, a wanted notice from 1818, a newspaper from 1914, a handwritten poem and more) now have their text typed out in today's letters under the photo, so you can read them even if Fraktur or old handwriting is new to you. The eight books are reprinted.",
+      "The quick checks after each rule, from B1 to C2, are now all in German. 286 of them were still in English; the English (or your language) is behind the English button, like the rest of the explanation.",
+      "How it was done: by AI (Claude), not by people.",
+    ],
+  },
+  {
+    date: "2026-12-09",
     title: "Max's story fits together, and the counts are right",
     banner: {
       title: tk('B2.1 reprinted'),

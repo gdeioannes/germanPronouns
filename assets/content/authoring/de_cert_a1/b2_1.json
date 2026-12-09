@@ -31,7 +31,7 @@
             }
           ],
           "check": {
-            "q": "Tomorrow parliament votes on the law: Morgen ____ das Parlament über das Gesetz ab.",
+            "q": "Morgen entscheidet das Parlament per Abstimmung über das Gesetz: Morgen ____ das Parlament über das Gesetz ab.",
             "options": [
               "stimmt",
               "wählt",
@@ -39,7 +39,8 @@
             ],
             "answer": "stimmt",
             "why": "abstimmen über heißt „to vote on“. Es ist trennbar, also steht ab am Ende. wählen benutzt du für Personen oder Parteien, die du wählst.",
-            "whyEn": "abstimmen über means 'to vote on' something; it is separable, so ab goes to the end. wählen is for electing people or parties."
+            "whyEn": "abstimmen über means 'to vote on' something; it is separable, so ab goes to the end. wählen is for electing people or parties.",
+            "qEn": "Tomorrow parliament votes on the law: Morgen ____ das Parlament über das Gesetz ab."
           },
           "visual": {
             "kind": "moves",
@@ -389,7 +390,7 @@
           ],
           "trap": "Das Englische rückt die Zeit in der indirekten Rede nach hinten („said the situation was serious“). Das Deutsche behält die Zeit und ändert nur die Verbform: sei (Präsens), nicht war.",
           "check": {
-            "q": "News report, in the Konjunktiv I: Der Bürgermeister sagte, die Stadt ____ genug Geld für den Neubau. (haben, present)",
+            "q": "Nachrichtenbericht im Konjunktiv I: Der Bürgermeister sagte, die Stadt ____ genug Geld für den Neubau. (haben, Präsens)",
             "options": [
               "habe",
               "hatte",
@@ -397,7 +398,8 @@
             ],
             "answer": "habe",
             "why": "Die 3. Person Singular im Konjunktiv I ist Stamm + -e: hab- + -e = habe. Das Deutsche behält die Zeit und ändert nur die Verbform, also nicht hatte.",
-            "whyEn": "Third person singular Konjunktiv I is the stem plus -e: hab- + -e = habe. German keeps the reported tense and changes only the mood, so not hatte."
+            "whyEn": "Third person singular Konjunktiv I is the stem plus -e: hab- + -e = habe. German keeps the reported tense and changes only the mood, so not hatte.",
+            "qEn": "News report, in the Konjunktiv I: Der Bürgermeister sagte, die Stadt ____ genug Geld für den Neubau. (haben, present)"
           },
           "en": {
             "text": "er komme, er habe, er mache, er könne, er müsse, er wolle, er werde, er wisse — and the irregular sei. Er sagt, er komme morgen. Sie meint, sie habe keine Zeit. Der Chef sagt, er müsse noch arbeiten.",
@@ -429,7 +431,7 @@
             }
           ],
           "check": {
-            "q": "Reported in the Konjunktiv I: Die Polizei meldete, der Fahrer ____ nach dem Unfall geflohen.",
+            "q": "In der indirekten Rede, im Konjunktiv I: Die Polizei meldete, der Fahrer ____ nach dem Unfall geflohen.",
             "options": [
               "sei",
               "habe",
@@ -437,7 +439,8 @@
             ],
             "answer": "sei",
             "why": "fliehen ist ein Verb der Bewegung und bildet das Perfekt mit sein. Die wiedergegebene Vergangenheit ist also sei + geflohen; ist wäre der normale Indikativ.",
-            "whyEn": "fliehen is a verb of movement and takes sein in the Perfekt, so the reported past is sei + geflohen; ist would be the plain indicative."
+            "whyEn": "fliehen is a verb of movement and takes sein in the Perfekt, so the reported past is sei + geflohen; ist would be the plain indicative.",
+            "qEn": "Reported in the Konjunktiv I: Die Polizei meldete, der Fahrer ____ nach dem Unfall geflohen."
           },
           "en": {
             "text": "ich sei, du seist, er sei, wir seien, ihr seiet, sie seien. Past reported: Er sagte, er habe das nicht gewusst. Sie sagte, sie sei gestern angekommen. Future: Er sagte, er werde kommen.",
@@ -841,7 +844,7 @@
           ],
           "trap": "Subjekt im Plural: sie sollen / sie können sehen im Konjunktiv I genauso aus wie im Indikativ. Darum wechselt der Bericht zum Konjunktiv II: sollten, könnten. Das Signal muss hörbar bleiben.",
           "check": {
-            "q": "Der Minister sagte, man ____ schneller handeln. Which form is the Konjunktiv I?",
+            "q": "Der Minister sagte, man ____ schneller handeln. Welche Form ist der Konjunktiv I?",
             "options": [
               "müsse",
               "muss",
@@ -849,7 +852,8 @@
             ],
             "answer": "müsse",
             "why": "Konjunktiv I ist der Stamm + -e: müssen → müss- → müsse. muss ist Indikativ, und musste ist Vergangenheit.",
-            "whyEn": "Konjunktiv I is the stem + -e: müssen → müss- → müsse. muss is the indicative and musste the past."
+            "whyEn": "Konjunktiv I is the stem + -e: müssen → müss- → müsse. muss is the indicative and musste the past.",
+            "qEn": "Der Minister sagte, man ____ schneller handeln. Which form is the Konjunktiv I?"
           },
           "en": {
             "text": "The modal and impersonal forms are the ones that catch people: es gebe, man müsse, es könne, die Zahl werde sinken. Stem + -e, always.",
@@ -880,7 +884,7 @@
             }
           ],
           "check": {
-            "q": "Der Firmenchef ____, man habe keine Fehler gemacht. (He claims it, but the paper doubts it.)",
+            "q": "Der Firmenchef ____, man habe keine Fehler gemacht. (Er sagt es, aber die Zeitung zweifelt daran.)",
             "options": [
               "behauptete",
               "begrüßte",
@@ -888,7 +892,8 @@
             ],
             "answer": "behauptete",
             "why": "behaupten heißt „to claim“. Es zeigt, dass die Zeitung nicht für die Aussage bürgt. begrüßen heißt „to welcome“, fordern heißt „to demand“.",
-            "whyEn": "behaupten means to claim, and it signals that the paper is not vouching for the statement. begrüßen is to welcome, fordern is to demand."
+            "whyEn": "behaupten means to claim, and it signals that the paper is not vouching for the statement. begrüßen is to welcome, fordern is to demand.",
+            "qEn": "Der Firmenchef ____, man habe keine Fehler gemacht. (He claims it, but the paper doubts it.)"
           },
           "en": {
             "text": "sagen, erklären, betonen, hinzufügen, fordern, kritisieren, versichern, behaupten (claim), mitteilen. Vary them — a good report never says 'sagte' five times.",
@@ -1042,7 +1047,7 @@
             }
           ],
           "check": {
-            "q": "You disagree with a colleague you call Sie. Which reply is polite but firm?",
+            "q": "Du bist anderer Meinung als ein Kollege, den du siezt. Welche Antwort ist höflich, aber klar?",
             "options": [
               "Da muss ich Ihnen leider widersprechen.",
               "Sie haben unrecht.",
@@ -1050,7 +1055,8 @@
             ],
             "answer": "Da muss ich Ihnen leider widersprechen.",
             "why": "Guter Widerspruch ist im Deutschen indirekt, aber klar: Du kündigst an, dass du widersprichst, statt dem anderen zu sagen, dass er falsch liegt.",
-            "whyEn": "Good disagreement in German is indirect but clear: you announce that you disagree, rather than telling the other person they are wrong."
+            "whyEn": "Good disagreement in German is indirect but clear: you announce that you disagree, rather than telling the other person they are wrong.",
+            "qEn": "You disagree with a colleague you call Sie. Which reply is polite but firm?"
           },
           "en": {
             "text": "Da muss ich Ihnen widersprechen — never 'Sie haben unrecht'. Good disagreement in German is formal, indirect, and still firm.",
@@ -1518,7 +1524,7 @@
             }
           ],
           "check": {
-            "q": "„Wir haben den Zug verpasst.“ Which form makes it clearly reported speech? Sie sagten, sie ____ den Zug verpasst.",
+            "q": "„Wir haben den Zug verpasst.“ Welche Form zeigt deutlich, dass es indirekte Rede ist? Sie sagten, sie ____ den Zug verpasst.",
             "options": [
               "hätten",
               "haben",
@@ -1526,7 +1532,8 @@
             ],
             "answer": "hätten",
             "why": "Der Konjunktiv I sie haben sieht genauso aus wie der Indikativ, also wechselt das Deutsche zum Konjunktiv II hätten. habe passt nicht zum Plural sie.",
-            "whyEn": "Konjunktiv I sie haben looks exactly like the indicative, so German switches to Konjunktiv II hätten. habe does not agree with plural sie."
+            "whyEn": "Konjunktiv I sie haben looks exactly like the indicative, so German switches to Konjunktiv II hätten. habe does not agree with plural sie.",
+            "qEn": "„Wir haben den Zug verpasst.“ Which form makes it clearly reported speech? Sie sagten, sie ____ den Zug verpasst."
           },
           "en": {
             "text": "sie haben = sie haben → sie hätten. wir kommen = wir kommen → wir kämen / würden kommen. ich habe = ich habe → ich hätte. The report must sound reported.",
@@ -1665,7 +1672,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct? (The door had to be closed immediately.)",
+            "q": "Welcher Satz ist richtig? (Jemand musste die Tür sofort schließen; Passiv mit Modalverb, Präteritum.)",
             "options": [
               "Die Tür musste sofort geschlossen werden.",
               "Die Tür musste sofort werden geschlossen.",
@@ -1673,7 +1680,8 @@
             ],
             "answer": "Die Tür musste sofort geschlossen werden.",
             "why": "Nur das Modalverb steht auf Position 2 und trägt die Zeit. Partizip und werden bleiben am Ende zusammen, das Partizip zuerst.",
-            "whyEn": "Only the modal sits in position 2 and carries the tense; the participle and werden stay together at the end, participle first."
+            "whyEn": "Only the modal sits in position 2 and carries the tense; the participle and werden stay together at the end, participle first.",
+            "qEn": "Which sentence is correct? (The door had to be closed immediately.)"
           },
           "visual": {
             "kind": "bracket",
@@ -1821,7 +1829,7 @@
             }
           ],
           "check": {
-            "q": "Das Paket kann abgeholt werden. In the Präteritum: Das Paket ____.",
+            "q": "Das Paket kann abgeholt werden. Im Präteritum: Das Paket ____.",
             "options": [
               "konnte abgeholt werden",
               "wurde abgeholt können",
@@ -1829,7 +1837,8 @@
             ],
             "answer": "konnte abgeholt werden",
             "why": "Lass abgeholt werden als Einheit zusammen und ändere nur das Modalverb: aus kann wird konnte.",
-            "whyEn": "Keep abgeholt werden together as one unit and change only the modal: kann becomes konnte."
+            "whyEn": "Keep abgeholt werden together as one unit and change only the modal: kann becomes konnte.",
+            "qEn": "Das Paket kann abgeholt werden. In the Präteritum: Das Paket ____."
           },
           "en": {
             "text": "gelöst werden — treat it as one unit, the passive infinitive. Then everything else — muss, musste, hat … müssen — arranges itself around that unit.",
@@ -2108,7 +2117,7 @@
             }
           ],
           "check": {
-            "q": "„Sie sind sich also einig, dass mehr Radwege nötig sind. Uneinig bleiben Sie beim Zeitplan.“ Which part of the debate is this?",
+            "q": "„Sie sind sich also einig, dass mehr Radwege nötig sind. Uneinig bleiben Sie beim Zeitplan.“ Welcher Teil der Debatte ist das?",
             "options": [
               "Bilanz",
               "Eröffnung",
@@ -2116,7 +2125,8 @@
             ],
             "answer": "Bilanz",
             "why": "Festhalten, worin beide Seiten einig und uneinig sind: Das ist die Zusammenfassung der Moderatorin am Schluss, die Bilanz.",
-            "whyEn": "Recording what both sides agree and disagree on is the moderator's closing summary, the Bilanz."
+            "whyEn": "Recording what both sides agree and disagree on is the moderator's closing summary, the Bilanz.",
+            "qEn": "„Sie sind sich also einig, dass mehr Radwege nötig sind. Uneinig bleiben Sie beim Zeitplan.“ Which part of the debate is this?"
           },
           "en": {
             "text": "The debate’s structure: what is demanded first (Eröffnung), what the other side objects (Einwand), what is offered (Kompromiss), what the moderator records as agreed and not agreed (Bilanz). Map the questions to these four.",
@@ -2319,7 +2329,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence means 'I'm looking forward to the weekend'?",
+            "q": "Du denkst mit Vorfreude an das Wochenende. Welcher Satz sagt das richtig?",
             "options": [
               "Ich freue mich auf das Wochenende.",
               "Ich freue mich über das Wochenende.",
@@ -2327,7 +2337,8 @@
             ],
             "answer": "Ich freue mich auf das Wochenende.",
             "why": "Auf etwas, das noch kommt, freust du dich mit sich freuen auf. sich freuen über heißt, dass du dich über etwas freust, das schon da ist.",
-            "whyEn": "Looking forward to something still ahead is sich freuen auf; sich freuen über is being glad about something already here."
+            "whyEn": "Looking forward to something still ahead is sich freuen auf; sich freuen über is being glad about something already here.",
+            "qEn": "Which sentence means 'I'm looking forward to the weekend'?"
           },
           "visual": {
             "kind": "timeline",
@@ -2648,7 +2659,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct? (She is satisfied with her new job.)",
+            "q": "Welcher Satz ist richtig? (Ihr neuer Job gefällt ihr; sie ist damit glücklich.)",
             "options": [
               "Sie ist mit ihrem neuen Job zufrieden.",
               "Sie ist mit zufrieden ihrem neuen Job.",
@@ -2656,7 +2667,8 @@
             ],
             "answer": "Sie ist mit ihrem neuen Job zufrieden.",
             "why": "Die ganze Wortgruppe mit ihrem neuen Job bleibt in der Satzmitte zusammen, und das Adjektiv schließt den Satz ab.",
-            "whyEn": "The whole prepositional phrase mit ihrem neuen Job stays together in the middle, and the adjective closes the sentence."
+            "whyEn": "The whole prepositional phrase mit ihrem neuen Job stays together in the middle, and the adjective closes the sentence.",
+            "qEn": "Which sentence is correct? (She is satisfied with her new job.)"
           },
           "en": {
             "text": "Sie ist mit dem Ergebnis zufrieden. Er ist auf seine Tochter stolz. The prepositional phrase goes in the middle field; the adjective closes the sentence (or comes right after sein in short sentences).",
@@ -2789,7 +2801,7 @@
           ],
           "trap": "„interest in“ heißt Interesse an, „reason for“ heißt Grund für, „criticism of“ heißt Kritik an, „influence on“ heißt Einfluss auf. Die Präposition des Nomens musst du lernen, übersetzen hilft nicht.",
           "check": {
-            "q": "There is a shortage of skilled workers: Der Mangel ____ Fachkräften wird größer.",
+            "q": "Es fehlen Fachkräfte: Der Mangel ____ Fachkräften wird größer.",
             "options": [
               "an",
               "von",
@@ -2797,7 +2809,8 @@
             ],
             "answer": "an",
             "why": "Mangel steht mit an + Dativ: der Mangel an Zeit, an Geld, an Fachkräften.",
-            "whyEn": "Mangel takes an + Dative: der Mangel an Zeit, an Geld, an Fachkräften."
+            "whyEn": "Mangel takes an + Dative: der Mangel an Zeit, an Geld, an Fachkräften.",
+            "qEn": "There is a shortage of skilled workers: Der Mangel ____ Fachkräften wird größer."
           },
           "en": {
             "text": "an + Dat: Interesse, Teilnahme, Kritik, Zweifel, Mangel, Schuld · an + Akk: Erinnerung, Gedanke · auf + Akk: Einfluss, Lust, Hoffnung, Antwort, Recht, Anspruch · für + Akk: Grund, Verantwortung, Beweis · an + Dat: Bedarf · vor + Dat: Angst, Furcht, Schutz · von + Dat: Abhängigkeit, Trennung · über + Akk: Freude, Ärger, Diskussion, Bericht · um + Akk: Bitte, Sorge, Streit, Kampf · nach + Dat: Frage, Suche, Sehnsucht · mit + Dat: Zufriedenheit, Streit, Kontakt · in + Akk: Vertrauen, Einführung.",
@@ -2887,7 +2900,7 @@
             }
           ],
           "check": {
-            "q": "The fear of losing the job is great: Die Angst ____, den Job zu verlieren, ist groß.",
+            "q": "Die Angst, den Job zu verlieren, ist groß: Die Angst ____, den Job zu verlieren, ist groß.",
             "options": [
               "davor",
               "dafür",
@@ -2895,7 +2908,8 @@
             ],
             "answer": "davor",
             "why": "Angst steht mit vor. Vor einem Nebensatz wird daraus davor: da(r)- + die Präposition des Nomens.",
-            "whyEn": "Angst takes vor, so before a clause it becomes davor: da(r)- + the noun's own preposition."
+            "whyEn": "Angst takes vor, so before a clause it becomes davor: da(r)- + the noun's own preposition.",
+            "qEn": "The fear of losing the job is great: Die Angst ____, den Job zu verlieren, ist groß."
           },
           "en": {
             "text": "die Angst davor, dass es regnet · die Hoffnung darauf, bald fertig zu sein · die Frage danach, ob es sich lohnt · der Grund dafür, dass er fehlt.",
@@ -2927,7 +2941,7 @@
             }
           ],
           "check": {
-            "q": "Unpack the noun phrase: die Suche der Polizei nach dem Täter",
+            "q": "Löse die Nominalgruppe auf: die Suche der Polizei nach dem Täter",
             "options": [
               "Die Polizei sucht nach dem Täter.",
               "Der Täter sucht nach der Polizei.",
@@ -2935,7 +2949,8 @@
             ],
             "answer": "Die Polizei sucht nach dem Täter.",
             "why": "Der Genitiv (der Polizei) ist das Subjekt, aus Suche wird wieder das Verb suchen, und nach dem Täter bleibt, wie es ist.",
-            "whyEn": "The genitive (der Polizei) is the subject, Suche gives back the verb suchen, and nach dem Täter stays as it is."
+            "whyEn": "The genitive (der Polizei) is the subject, Suche gives back the verb suchen, and nach dem Täter stays as it is.",
+            "qEn": "Unpack the noun phrase: die Suche der Polizei nach dem Täter"
           },
           "en": {
             "text": "die Teilnahme der Schüler an dem Kurs = Die Schüler nehmen an dem Kurs teil. Unpack the genitive (who) and the prepositional phrase (at what) and you have the verb sentence back — the skill of reading dense nominal German starts here.",
@@ -3084,7 +3099,7 @@
             }
           ],
           "check": {
-            "q": "Your friend said: 'Ich bin krank und komme nicht.' Report it with the Konjunktiv I: Sie sagte, sie ____ krank und komme nicht.",
+            "q": "Deine Freundin hat gesagt: „Ich bin krank und komme nicht.“ Gib es im Konjunktiv I weiter: Sie sagte, sie ____ krank und komme nicht.",
             "options": [
               "sei",
               "ist",
@@ -3092,7 +3107,8 @@
             ],
             "answer": "sei",
             "why": "sein hat den unregelmäßigen Konjunktiv I sei, und die wiedergegebene Zeit bleibt Präsens, also nicht war.",
-            "whyEn": "sein has the irregular Konjunktiv I sei, and the reported tense stays present, so not war."
+            "whyEn": "sein has the irregular Konjunktiv I sei, and the reported tense stays present, so not war.",
+            "qEn": "Your friend said: 'Ich bin krank und komme nicht.' Report it with the Konjunktiv I: Sie sagte, sie ____ krank und komme nicht."
           },
           "visual": {
             "kind": "pairs",
@@ -3135,7 +3151,7 @@
             }
           ],
           "check": {
-            "q": "The heating is broken. Was muss gemacht werden? – Die Heizung muss ____.",
+            "q": "Die Heizung ist kaputt. Was muss gemacht werden? – Die Heizung muss ____.",
             "options": [
               "repariert werden",
               "werden repariert",
@@ -3143,7 +3159,8 @@
             ],
             "answer": "repariert werden",
             "why": "Beim Passiv mit Modalverb steht das Modalverb auf 2 und Partizip + werden am Ende, das Partizip zuerst.",
-            "whyEn": "The modal passive puts the modal at 2 and participle + werden at the end, participle first."
+            "whyEn": "The modal passive puts the modal at 2 and participle + werden at the end, participle first.",
+            "qEn": "The heating is broken. Was muss gemacht werden? – Die Heizung muss ____."
           },
           "en": {
             "text": "Das Fenster muss repariert werden. Die Gäste müssen informiert werden. Modal at 2, participle + werden at the end.",
@@ -3271,7 +3288,7 @@
             }
           ],
           "check": {
-            "q": "Leise! Weck das ____ Baby nicht! (the sleeping baby; schlafen)",
+            "q": "Leise! Weck das ____ Baby nicht! (schlafen)",
             "options": [
               "schlafende",
               "schlafenden",
@@ -3280,7 +3297,8 @@
             ],
             "answer": "schlafende",
             "why": "Was gerade passiert, ist Partizip I, schlafend. Nach das im Akkusativ Neutrum bekommt es die Endung -e: das schlafende Baby.",
-            "whyEn": "Something happening right now is Partizip I, schlafend, and after das in the accusative neuter it takes the ending -e: das schlafende Baby."
+            "whyEn": "Something happening right now is Partizip I, schlafend, and after das in the accusative neuter it takes the ending -e: das schlafende Baby.",
+            "qEn": "Leise! Weck das ____ Baby nicht! (the sleeping baby; schlafen)"
           },
           "en": {
             "text": "lachen → lachend: das lachende Kind · untergehen → die untergehende Sonne · ankommen → der ankommende Zug · blühen → die blühenden Blumen · bellen → der bellende Hund. = a relative clause with the present: der Hund, der bellt.",
@@ -3446,7 +3464,7 @@
             }
           ],
           "check": {
-            "q": "Im Herbst sieht man die ____ Blätter. (the leaves that are falling right now; fallen)",
+            "q": "Im Herbst sieht man die ____ Blätter. (Die Blätter fallen gerade; fallen)",
             "options": [
               "fallenden",
               "gefallenen",
@@ -3454,7 +3472,8 @@
             ],
             "answer": "fallenden",
             "why": "-end ist das englische -ing: fallend = falling. Gefallen wäre „fallen“, die Blätter lägen also schon am Boden. Nach die im Plural ist die Endung -en.",
-            "whyEn": "-end is the English -ing: fallend = falling. Gefallen would be 'fallen', already on the ground. After die in the plural the ending is -en."
+            "whyEn": "-end is the English -ing: fallend = falling. Gefallen would be 'fallen', already on the ground. After die in the plural the ending is -en.",
+            "qEn": "Im Herbst sieht man die ____ Blätter. (the leaves that are falling right now; fallen)"
           },
           "en": {
             "text": "kochend = boiling, gekocht = boiled; add the adjective ending and you have both German forms.",
@@ -3698,7 +3717,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence gives the author's own view?",
+            "q": "Welcher Satz gibt die eigene Meinung des Autors wieder?",
             "options": [
               "Entscheidend ist, dass alle klare Regeln haben.",
               "Befürworter betonen die Flexibilität.",
@@ -3706,7 +3725,8 @@
             ],
             "answer": "Entscheidend ist, dass alle klare Regeln haben.",
             "why": "Der Autor spricht am Ende mit Entscheidend ist …, im Indikativ. Die anderen Sätze geben die Positionen anderer Leute wieder.",
-            "whyEn": "The author steps in at the end with Entscheidend ist …, in the indicative; the others report other people's positions."
+            "whyEn": "The author steps in at the end with Entscheidend ist …, in the indicative; the others report other people's positions.",
+            "qEn": "Which sentence gives the author's own view?"
           },
           "en": {
             "text": "The author steps in only at the end — Entscheidend ist, dass … / Letztlich kommt es darauf an, … That sentence answers 'Was ist laut Text entscheidend?'.",
@@ -3762,7 +3782,7 @@
           ],
           "trap": "„Trotzdem wir haben …“ ist englische Wortstellung („nevertheless we have“). Nach einem Konnektor am Satzanfang kommt sofort das Verb.",
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Es regnete. Deshalb blieben wir zu Hause.",
               "Es regnete. Deshalb wir blieben zu Hause.",
@@ -3770,7 +3790,8 @@
             ],
             "answer": "Es regnete. Deshalb blieben wir zu Hause.",
             "why": "Ein Konnektor am Anfang besetzt Position 1. Das Verb folgt also sofort auf Position 2, vor dem Subjekt.",
-            "whyEn": "A fronted connector takes position 1, so the verb follows immediately in position 2, before the subject."
+            "whyEn": "A fronted connector takes position 1, so the verb follows immediately in position 2, before the subject.",
+            "qEn": "Which sentence is correct?"
           },
           "visual": {
             "kind": "bracket",
@@ -3865,7 +3886,7 @@
             }
           ],
           "check": {
-            "q": "In a formal written report: 'Die Mieten sind stark gestiegen. ____ ziehen viele Familien aus der Stadt weg.' Which connector belongs to the careful written register?",
+            "q": "In einem formellen schriftlichen Bericht: „Die Mieten sind stark gestiegen. ____ ziehen viele Familien aus der Stadt weg.“ Welches Verbindungswort gehört in die sorgfältige Schriftsprache?",
             "options": [
               "Folglich",
               "Deswegen",
@@ -3873,7 +3894,8 @@
             ],
             "answer": "Folglich",
             "why": "folglich ist wie daher die geschriebene Wahl für eine Folge. deswegen und also sind die alltäglichen gesprochenen.",
-            "whyEn": "folglich, like daher, is the written choice for a consequence; deswegen and also are the everyday spoken ones."
+            "whyEn": "folglich, like daher, is the written choice for a consequence; deswegen and also are the everyday spoken ones.",
+            "qEn": "In a formal written report: 'Die Mieten sind stark gestiegen. ____ ziehen viele Familien aus der Stadt weg.' Which connector belongs to the careful written register?"
           },
           "visual": {
             "kind": "scale",
@@ -4109,7 +4131,7 @@
           ],
           "trap": "Das Englische endet mit der Zeit („to work by bike every day“), das Deutsche beginnt damit. Zeit zuerst: Das ist die wichtigste Gewohnheit überhaupt.",
           "check": {
-            "q": "Choose the neutral word order: Ich fahre ____.",
+            "q": "Wähle die neutrale Wortstellung: Ich fahre ____.",
             "options": [
               "morgen mit dem Zug nach Hamburg",
               "nach Hamburg morgen mit dem Zug",
@@ -4117,7 +4139,8 @@
             ],
             "answer": "morgen mit dem Zug nach Hamburg",
             "why": "Te-Ka-Mo-Lo: Zeit (morgen), dann Art und Weise (mit dem Zug), dann Ort (nach Hamburg).",
-            "whyEn": "Te-Ka-Mo-Lo: time (morgen), then manner (mit dem Zug), then place (nach Hamburg)."
+            "whyEn": "Te-Ka-Mo-Lo: time (morgen), then manner (mit dem Zug), then place (nach Hamburg).",
+            "qEn": "Choose the neutral word order: Ich fahre ____."
           },
           "visual": {
             "kind": "bracket",
@@ -4253,7 +4276,7 @@
             }
           ],
           "check": {
-            "q": "Sie hat ____ gezeigt. (She showed me the photos yesterday.)",
+            "q": "Sie hat ____ gezeigt. (Sie zeigt: an mich, gestern, die Fotos.)",
             "options": [
               "mir gestern die Fotos",
               "die Fotos gestern mir",
@@ -4261,7 +4284,8 @@
             ],
             "answer": "mir gestern die Fotos",
             "why": "Objekte als Pronomen stehen direkt nach dem Verb, dann kommen die Angaben, und das Nomen im Akkusativ kommt spät.",
-            "whyEn": "Pronoun objects come right after the verb, then adverbials, and the noun accusative comes late."
+            "whyEn": "Pronoun objects come right after the verb, then adverbials, and the noun accusative comes late.",
+            "qEn": "Sie hat ____ gezeigt. (She showed me the photos yesterday.)"
           },
           "en": {
             "text": "Sie hat | uns | gestern | die Fotos | gezeigt. Ich erkläre | den Studenten | heute | die Regel. Pronoun objects hug the verb; a noun accusative tends to come late, near the end verb.",
@@ -4290,7 +4314,7 @@
             }
           ],
           "check": {
-            "q": "Plain negation, no contrast: 'He didn't read the book.'",
+            "q": "Einfache Verneinung ohne Kontrast: „Er hat das Buch nicht gelesen.“",
             "options": [
               "Er hat das Buch nicht gelesen.",
               "Er hat nicht das Buch gelesen.",
@@ -4298,7 +4322,8 @@
             ],
             "answer": "Er hat das Buch nicht gelesen.",
             "why": "Verneinst du den ganzen Satz, steht nicht am Ende, direkt vor dem Partizip. nicht das Buch verneint nur das Buch und verlangt ein sondern.",
-            "whyEn": "Negating the whole sentence puts nicht at the end, just before the participle; nicht das Buch denies only the book and calls for a sondern."
+            "whyEn": "Negating the whole sentence puts nicht at the end, just before the participle; nicht das Buch denies only the book and calls for a sondern.",
+            "qEn": "Plain negation, no contrast: 'He didn't read the book.'"
           },
           "en": {
             "text": "Er ist gestern nicht gekommen (whole sentence; nicht before the participle). Wir haben das Museum nicht besucht. — Wir haben nicht das Museum, sondern den Zoo besucht (only the museum is denied). Ich wohne nicht in Berlin (nicht before a place/manner phrase).",
@@ -4501,7 +4526,7 @@
           ],
           "trap": "„because of the rain“ zeigt keinen Fall, wegen des Regens schon. Und das Nomen muss es auch geben: weil es regnete → Regen; weil sie half → Hilfe; weil es teuer war → die hohen Kosten.",
           "check": {
-            "q": "Aufgrund ____ wurde die Straße gesperrt. (the heavy snowfall; der Schneefall)",
+            "q": "Aufgrund ____ wurde die Straße gesperrt. (starker Schneefall; der Schneefall)",
             "options": [
               "des starken Schneefalls",
               "dem starken Schneefall",
@@ -4509,7 +4534,8 @@
             ],
             "answer": "des starken Schneefalls",
             "why": "aufgrund steht mit Genitiv: maskulin des, Adjektiv auf -en, und das Nomen bekommt -s.",
-            "whyEn": "aufgrund takes the genitive: masculine des, adjective -en, and the noun adds -s."
+            "whyEn": "aufgrund takes the genitive: masculine des, adjective -en, and the noun adds -s.",
+            "qEn": "Aufgrund ____ wurde die Straße gesperrt. (the heavy snowfall; der Schneefall)"
           },
           "en": {
             "text": "wegen des Regens (neutral) · aufgrund der hohen Kosten (formal, on the basis of) · dank ihrer Hilfe (positive cause). All three take the genitive in writing (dank also dative). The noun is usually the -ung / -heit / -keit form of the verb or adjective.",
@@ -4941,7 +4967,7 @@
             }
           ],
           "check": {
-            "q": "Which is the clause version of 'nach dem Unterricht'?",
+            "q": "Wie heißt „nach dem Unterricht“ als Nebensatz?",
             "options": [
               "nachdem der Unterricht zu Ende war",
               "nach der Unterricht zu Ende war",
@@ -4949,7 +4975,8 @@
             ],
             "answer": "nachdem der Unterricht zu Ende war",
             "why": "Ein Nebensatz braucht die Konjunktion nachdem, ein Subjekt im Nominativ und das Verb am Ende.",
-            "whyEn": "A clause needs the conjunction nachdem, a subject in the Nominative and the verb at the end."
+            "whyEn": "A clause needs the conjunction nachdem, a subject in the Nominative and the verb at the end.",
+            "qEn": "Which is the clause version of 'nach dem Unterricht'?"
           },
           "en": {
             "text": "Nominal: preposition + article/possessive + noun (vor dem Essen). Verbal: conjunction + subject + … + verb (bevor wir essen). If you see a verb at the end, it's the clause; if you see an article, it's the phrase.",
@@ -5140,7 +5167,7 @@
           ],
           "trap": "Im Englischen gehen „I hope to pass“ und „I hope that you pass“ gleich leicht. Das Deutsche erlaubt den Infinitiv nur, wenn die Subjekte gleich sind. „Ich hoffe, dich zu bestehen“ ist Unsinn.",
           "check": {
-            "q": "Which sentence is correct? (I hope you get the job.)",
+            "q": "Welcher Satz ist richtig? (Du hast dich beworben; ich wünsche mir eine Zusage für dich.)",
             "options": [
               "Ich hoffe, dass du die Stelle bekommst.",
               "Ich hoffe, dich die Stelle zu bekommen.",
@@ -5148,7 +5175,8 @@
             ],
             "answer": "Ich hoffe, dass du die Stelle bekommst.",
             "why": "Ich hoffe, aber du bekommst die Stelle: Die Subjekte sind verschieden. Ein zu-Infinitiv ist also unmöglich, und der dass-Satz bleibt.",
-            "whyEn": "I hope, but you get the job: the subjects differ, so a zu-infinitive is impossible and the dass-clause stays."
+            "whyEn": "I hope, but you get the job: the subjects differ, so a zu-infinitive is impossible and the dass-clause stays.",
+            "qEn": "Which sentence is correct? (I hope you get the job.)"
           },
           "visual": {
             "kind": "tree",
@@ -5202,7 +5230,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct? (The doctor advises him to stop smoking.)",
+            "q": "Welcher Satz ist richtig? (Der Arzt empfiehlt ihm: Hör mit dem Rauchen auf.)",
             "options": [
               "Der Arzt rät ihm, mit dem Rauchen aufzuhören.",
               "Der Arzt rät ihm, mit dem Rauchen zu aufhören.",
@@ -5210,7 +5238,8 @@
             ],
             "answer": "Der Arzt rät ihm, mit dem Rauchen aufzuhören.",
             "why": "ihm, die beratene Person, hört auch selbst auf, also passt der zu-Infinitiv. raten steht mit Dativ, und bei einem trennbaren Verb steht zu in der Mitte: aufzuhören.",
-            "whyEn": "ihm, the person advised, is also the one who stops, so the zu-infinitive works; raten takes the dative, and with a separable verb zu goes inside: aufzuhören."
+            "whyEn": "ihm, the person advised, is also the one who stops, so the zu-infinitive works; raten takes the dative, and with a separable verb zu goes inside: aufzuhören.",
+            "qEn": "Which sentence is correct? (The doctor advises him to stop smoking.)"
           },
           "en": {
             "text": "Ich bitte dich, mir zu helfen (dich = du). Sie erlaubt ihm auszugehen (ihm = er). Er rät mir, früher zu gehen. Der Arzt empfiehlt ihr, mehr zu schlafen. bitten, erlauben, raten, empfehlen, verbieten, auffordern, überzeugen.",
@@ -5475,7 +5504,7 @@
             }
           ],
           "check": {
-            "q": "Wir haben das Dach neu decken ____. (We had the roof redone.)",
+            "q": "Wir haben das Dach neu decken ____. (Jemand anderes hat das Dach neu gedeckt.)",
             "options": [
               "lassen",
               "gelassen",
@@ -5483,7 +5512,8 @@
             ],
             "answer": "lassen",
             "why": "Steht davor ein Infinitiv, nimmt das Perfekt den Doppelinfinitiv: decken lassen. gelassen steht nur für „zurückgelassen“.",
-            "whyEn": "With an infinitive in front, the Perfekt uses the double infinitive: decken lassen. gelassen is only for 'left behind'."
+            "whyEn": "With an infinitive in front, the Perfekt uses the double infinitive: decken lassen. gelassen is only for 'left behind'.",
+            "qEn": "Wir haben das Dach neu decken ____. (We had the roof redone.)"
           },
           "visual": {
             "kind": "bracket",
@@ -6210,7 +6240,7 @@
             }
           ],
           "check": {
-            "q": "You hear a reported sentence that ends in a short -e sound: 'Er meinte, das ____ zu teuer.' Which word did you hear?",
+            "q": "Du hörst einen Satz in indirekter Rede: „Er meinte, das ____ zu teuer.“ Welches Wort hast du gehört?",
             "options": [
               "sei",
               "ist",
@@ -6218,7 +6248,8 @@
             ],
             "answer": "sei",
             "why": "In der indirekten Rede wird aus sein die Form sei, der Konjunktiv I. Der kurze Vokal am Ende ist dein Signal; ist endet auf -t.",
-            "whyEn": "In reported speech, sein becomes sei, the Konjunktiv I. The short final vowel is your signal; ist ends in -t."
+            "whyEn": "In reported speech, sein becomes sei, the Konjunktiv I. The short final vowel is your signal; ist ends in -t.",
+            "qEn": "You hear a reported sentence that ends in a short -e sound: 'Er meinte, das ____ zu teuer.' Which word did you hear?"
           },
           "visual": {
             "kind": "pairs",
@@ -6392,7 +6423,7 @@
             }
           ],
           "check": {
-            "q": "When the police came, the thief had already been arrested: Als die Polizei kam, ____ der Täter schon festgenommen worden.",
+            "q": "Als die Polizei kam, war der Dieb schon verhaftet: Als die Polizei kam, ____ der Täter schon festgenommen worden.",
             "options": [
               "war",
               "hat",
@@ -6400,7 +6431,8 @@
             ],
             "answer": "war",
             "why": "Einen Schritt weiter zurück als die Vergangenheit der Geschichte liegt das Plusquamperfekt im Passiv: war + Partizip II + worden.",
-            "whyEn": "One step further back than the story's past is the Plusquamperfekt passive: war + Partizip II + worden."
+            "whyEn": "One step further back than the story's past is the Plusquamperfekt passive: war + Partizip II + worden.",
+            "qEn": "When the police came, the thief had already been arrested: Als die Polizei kam, ____ der Täter schon festgenommen worden."
           },
           "en": {
             "text": "Als wir ankamen, war das Haus schon gebaut worden. Die Rechnung war bereits bezahlt worden. One step further back than the story's past.",
@@ -6470,7 +6502,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is the spoken version of 'Der Termin wurde verschoben'?",
+            "q": "Welcher Satz ist die gesprochene Version von „Der Termin wurde verschoben“?",
             "options": [
               "Der Termin ist verschoben worden.",
               "Der Termin hat verschoben worden.",
@@ -6478,7 +6510,8 @@
             ],
             "answer": "Der Termin ist verschoben worden.",
             "why": "wurde + Partizip II beim Schreiben entspricht ist + Partizip II + worden beim Sprechen. Das Hilfsverb ist immer sein, und das Partizip ist worden, nicht geworden.",
-            "whyEn": "wurde + Partizip II in writing equals ist + Partizip II + worden in speech; the helper is always sein, and the participle is worden, not geworden."
+            "whyEn": "wurde + Partizip II in writing equals ist + Partizip II + worden in speech; the helper is always sein, and the participle is worden, not geworden.",
+            "qEn": "Which sentence is the spoken version of 'Der Termin wurde verschoben'?"
           },
           "visual": {
             "kind": "pairs",
@@ -6793,7 +6826,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence describes a state (you could swap in zu)?",
+            "q": "Welcher Satz beschreibt einen Zustand? (Du könntest „zu“ einsetzen.)",
             "options": [
               "Das Restaurant ist heute geschlossen.",
               "Das Restaurant wird heute geschlossen.",
@@ -6801,7 +6834,8 @@
             ],
             "answer": "Das Restaurant ist heute geschlossen.",
             "why": "ist geschlossen funktioniert wie ist zu, ein Zustand wie bei einem Adjektiv. wird und wurde beschreiben die Handlung des Schließens.",
-            "whyEn": "ist geschlossen works like ist zu, an adjective-like state; wird and wurde describe the act of closing."
+            "whyEn": "ist geschlossen works like ist zu, an adjective-like state; wird and wurde describe the act of closing.",
+            "qEn": "Which sentence describes a state (you could swap in zu)?"
           },
           "en": {
             "text": "ist geöffnet works like ist offen; ist repariert like ist heil. If you can replace the participle with a plain adjective, it's the Zustandspassiv — and it takes sein.",
@@ -7059,7 +7093,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Heute wird viel gelacht.",
               "Heute wird es viel gelacht.",
@@ -7067,7 +7101,8 @@
             ],
             "answer": "Heute wird viel gelacht.",
             "why": "es besetzt nur Position 1. Sobald heute dort steht, verschwindet es.",
-            "whyEn": "es only fills position 1; once heute stands there, es disappears."
+            "whyEn": "es only fills position 1; once heute stands there, es disappears.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Es wird getanzt. / Hier wird getanzt. (no es) · Es wurde viel gelacht. / Gestern wurde viel gelacht. · Es wird über Politik gesprochen. / Über Politik wird gesprochen. Move something forward and es vanishes.",
@@ -7427,7 +7462,7 @@
             }
           ],
           "check": {
-            "q": "You are wrapping up your talk. Which phrase introduces the summary?",
+            "q": "Du kommst in deinem Vortrag zum Schluss. Welche Wendung leitet die Zusammenfassung ein?",
             "options": [
               "Zusammenfassend lässt sich sagen, dass …",
               "Zunächst einmal möchte ich …",
@@ -7435,7 +7470,8 @@
             ],
             "answer": "Zusammenfassend lässt sich sagen, dass …",
             "why": "Zusammenfassend zeigt den Abschluss an. zunächst beginnt die Gliederung, und ein Beispiel stützt einen Punkt in der Mitte.",
-            "whyEn": "Zusammenfassend signals the close; zunächst opens the structure and ein Beispiel supports a point in the middle."
+            "whyEn": "Zusammenfassend signals the close; zunächst opens the structure and ein Beispiel supports a point in the middle.",
+            "qEn": "You are wrapping up your talk. Which phrase introduces the summary?"
           },
           "visual": {
             "kind": "moves",
@@ -7774,7 +7810,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence belongs at the very start of a forum post about school uniforms?",
+            "q": "Welcher Satz gehört ganz an den Anfang eines Forumsbeitrags über Schuluniformen?",
             "options": [
               "In letzter Zeit wird viel darüber diskutiert, ob Schuluniformen sinnvoll sind.",
               "Zusammenfassend lässt sich sagen, dass Schuluniformen sinnvoll sind.",
@@ -7782,7 +7818,8 @@
             ],
             "answer": "In letzter Zeit wird viel darüber diskutiert, ob Schuluniformen sinnvoll sind.",
             "why": "Die Einleitung nennt die Frage. Dagegen gehört in den Contra-Absatz, und Zusammenfassend eröffnet den Schluss.",
-            "whyEn": "The introduction names the question. Dagegen belongs to the contra paragraph, and Zusammenfassend opens the conclusion."
+            "whyEn": "The introduction names the question. Dagegen belongs to the contra paragraph, and Zusammenfassend opens the conclusion.",
+            "qEn": "Which sentence belongs at the very start of a forum post about school uniforms?"
           },
           "visual": {
             "kind": "moves",
@@ -7849,7 +7886,7 @@
           ],
           "trap": "„Meiner Ansicht nach, dass …“ und „Meiner Meinung nach, die Vorteile überwiegen“ sind die zwei klassischen Fehler: kein dass, und das Verb kommt direkt nach nach.",
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Meiner Ansicht nach sind Schuluniformen unnötig.",
               "Meiner Ansicht nach, dass Schuluniformen unnötig sind.",
@@ -7857,7 +7894,8 @@
             ],
             "answer": "Meiner Ansicht nach sind Schuluniformen unnötig.",
             "why": "Meiner Ansicht nach besetzt allein Position 1. Das Verb folgt also sofort, ohne dass und ohne Komma.",
-            "whyEn": "Meiner Ansicht nach fills position 1 by itself, so the verb follows straight away, with no dass and no comma."
+            "whyEn": "Meiner Ansicht nach fills position 1 by itself, so the verb follows straight away, with no dass and no comma.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "…, dass + verb last (Dafür spricht, dass …; Zusammenfassend lässt sich sagen, dass …) · Meiner Ansicht nach + verb second (no dass!) · Ich würde vorschlagen, + zu-infinitive · Zwar …, aber … · Es bleibt abzuwarten, ob + verb last.",
@@ -7926,7 +7964,7 @@
             }
           ],
           "check": {
-            "q": "Which closing fits a letter to the editor of a newspaper?",
+            "q": "Welcher Schluss passt zu einem Leserbrief an eine Zeitung?",
             "options": [
               "Mit freundlichen Grüßen",
               "Liebe Grüße",
@@ -7934,7 +7972,8 @@
             ],
             "answer": "Mit freundlichen Grüßen",
             "why": "Ein Leserbrief ist ein formeller Brief, also endet er auch so: Mit freundlichen Grüßen. Die anderen beiden sind für Freunde.",
-            "whyEn": "A Leserbrief is a formal letter, so it ends like one: Mit freundlichen Grüßen. The other two are for friends."
+            "whyEn": "A Leserbrief is a formal letter, so it ends like one: Mit freundlichen Grüßen. The other two are for friends.",
+            "qEn": "Which closing fits a letter to the editor of a newspaper?"
           },
           "en": {
             "text": "Sehr geehrte Damen und Herren, / Sehr geehrte Redaktion, → Mit großem Interesse habe ich Ihren Artikel … gelesen. → the Stellungnahme → Mit freundlichen Grüßen. The letter frame adds three lines; the argument is the same.",
@@ -8133,7 +8172,7 @@
             }
           ],
           "check": {
-            "q": "Someone says: 'Im Homeoffice ist man einsam.' Which reply grants the point and then answers it?",
+            "q": "Jemand sagt: „Im Homeoffice ist man einsam.“ Welche Antwort lässt den Punkt gelten und antwortet dann darauf?",
             "options": [
               "Das mag sein, allerdings spart man jeden Tag viel Zeit.",
               "Ich bin der Ansicht, dass Homeoffice gut ist.",
@@ -8141,7 +8180,8 @@
             ],
             "answer": "Das mag sein, allerdings spart man jeden Tag viel Zeit.",
             "why": "Das mag sein gibt der anderen Seite recht, allerdings bringt deine Antwort. Die anderen Sätze sind der Schritt Position und der Schluss.",
-            "whyEn": "Das mag sein concedes, allerdings brings your answer. The other lines are the position move and the conclusion."
+            "whyEn": "Das mag sein concedes, allerdings brings your answer. The other lines are the position move and the conclusion.",
+            "qEn": "Someone says: 'Im Homeoffice ist man einsam.' Which reply grants the point and then answers it?"
           },
           "visual": {
             "kind": "moves",
@@ -8592,7 +8632,7 @@
             }
           ],
           "check": {
-            "q": "I'll explain it again so that you understand it: Ich erkläre es noch einmal, ____ du es verstehst.",
+            "q": "Du sollst es verstehen, das ist der Zweck: Ich erkläre es noch einmal, ____ du es verstehst.",
             "options": [
               "damit",
               "um",
@@ -8600,7 +8640,8 @@
             ],
             "answer": "damit",
             "why": "Die zweite Handlung hat ein neues Subjekt (du), sie braucht also einen damit-Satz mit konjugiertem Verb. um … zu kann nur das Subjekt des Hauptsatzes ausleihen.",
-            "whyEn": "The second action has a new subject (du), so it needs a finite damit-clause; um … zu can only borrow the main clause's subject."
+            "whyEn": "The second action has a new subject (du), so it needs a finite damit-clause; um … zu can only borrow the main clause's subject.",
+            "qEn": "I'll explain it again so that you understand it: Ich erkläre es noch einmal, ____ du es verstehst."
           },
           "visual": {
             "kind": "pairs",
@@ -8650,7 +8691,7 @@
             }
           ],
           "check": {
-            "q": "He took the car without his wife knowing: Er hat das Auto genommen, ____ seine Frau es wusste.",
+            "q": "Seine Frau hatte keine Ahnung davon: Er hat das Auto genommen, ____ seine Frau es wusste.",
             "options": [
               "ohne dass",
               "ohne zu",
@@ -8658,7 +8699,8 @@
             ],
             "answer": "ohne dass",
             "why": "Jemand anderes (seine Frau) ist das Subjekt der fehlenden Handlung, also braucht es ohne dass + konjugiertes Verb.",
-            "whyEn": "Someone else (seine Frau) is the subject of the missing action, so it takes ohne dass + a finite clause."
+            "whyEn": "Someone else (seine Frau) is the subject of the missing action, so it takes ohne dass + a finite clause.",
+            "qEn": "He took the car without his wife knowing: Er hat das Auto genommen, ____ seine Frau es wusste."
           },
           "en": {
             "text": "ohne … zu = without doing (same subject): Er ging, ohne zu grüßen. ohne dass = without someone else doing: Er ging, ohne dass ihn jemand sah. statt / anstatt … zu = instead of doing: Statt zu lernen, spielte er. statt dass = instead of someone else doing: Statt dass er hilft, sieht er fern (also same subject, when the infinitive would be awkward).",
@@ -8688,7 +8730,7 @@
             }
           ],
           "check": {
-            "q": "I'm going to the station to pick up my mother: Ich gehe zum Bahnhof, um meine Mutter ____.",
+            "q": "Der Zweck ist, die Mutter zu holen: Ich gehe zum Bahnhof, um meine Mutter ____.",
             "options": [
               "abzuholen",
               "zu abholen",
@@ -8696,7 +8738,8 @@
             ],
             "answer": "abzuholen",
             "why": "Bei einem trennbaren Verb steht zu zwischen Vorsilbe und Verb, und alles wird in einem Wort geschrieben: abzuholen.",
-            "whyEn": "With a separable verb, zu goes between the prefix and the verb and is written as one word: abzuholen."
+            "whyEn": "With a separable verb, zu goes between the prefix and the verb and is written as one word: abzuholen.",
+            "qEn": "I'm going to the station to pick up my mother: Ich gehe zum Bahnhof, um meine Mutter ____."
           },
           "en": {
             "text": "zu stands directly before the infinitive at the end: um den Zug zu erreichen. In separable verbs it moves inside: einzuladen, aufzustehen, abzuholen. With modal or perfect infinitives it goes before the last verb: um mitfahren zu können, ohne gefragt zu haben.",
@@ -8726,7 +8769,7 @@
             }
           ],
           "check": {
-            "q": "'I'm working late so that my colleague can go home.' Which sentence is correct?",
+            "q": "Du arbeitest länger, weil deine Kollegin früher nach Hause gehen soll. Welcher Satz sagt das richtig?",
             "options": [
               "Ich arbeite länger, damit meine Kollegin nach Hause gehen kann.",
               "Ich arbeite länger, um meine Kollegin nach Hause gehen zu können.",
@@ -8734,7 +8777,8 @@
             ],
             "answer": "Ich arbeite länger, damit meine Kollegin nach Hause gehen kann.",
             "why": "Die Kollegin macht die zweite Handlung, nicht ich. Also braucht es damit mit eigenem Subjekt und dem Verb am Ende.",
-            "whyEn": "The colleague, not I, does the second action, so it needs damit with its own subject and the verb at the end."
+            "whyEn": "The colleague, not I, does the second action, so it needs damit with its own subject and the verb at the end.",
+            "qEn": "'I'm working late so that my colleague can go home.' Which sentence is correct?"
           },
           "en": {
             "text": "If the answer is \"the same person\", reach for um / ohne / statt … zu. If it is \"someone else\", reach for damit / ohne dass / statt dass. Then check that the finite verb of the dass-clause is at the end.",
@@ -8905,7 +8949,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence correctly says 'You have to work tomorrow'?",
+            "q": "Welcher Satz sagt richtig: „Du musst morgen arbeiten“?",
             "options": [
               "Du musst morgen arbeiten.",
               "Du brauchst morgen zu arbeiten.",
@@ -8913,7 +8957,8 @@
             ],
             "answer": "Du musst morgen arbeiten.",
             "why": "brauchen + zu funktioniert nur mit einem einschränkenden Wort wie nicht, kein, nur oder erst. Eine einfache Pflicht ist immer müssen.",
-            "whyEn": "brauchen + zu only works with a restricting word like nicht, kein, nur or erst; a plain obligation is always müssen."
+            "whyEn": "brauchen + zu only works with a restricting word like nicht, kein, nur or erst; a plain obligation is always müssen.",
+            "qEn": "Which sentence correctly says 'You have to work tomorrow'?"
           },
           "en": {
             "text": "brauchen with an infinitive needs a restriction: nicht, kein, nur, erst, bloß. Du brauchst nicht zu kommen. Sie brauchen keine Angst zu haben. Sie brauchen nur zu unterschreiben. Without such a word, use müssen: Du musst kommen.",
@@ -9648,7 +9693,7 @@
             }
           ],
           "check": {
-            "q": "The plural of das Gesetz is …",
+            "q": "Der Plural von „das Gesetz“ ist …",
             "options": [
               "die Gesetze",
               "die Gesetzen",
@@ -9656,7 +9701,8 @@
             ],
             "answer": "die Gesetze",
             "why": "das Gesetz, die Gesetze: Die Pluralendung ist -e.",
-            "whyEn": "das Gesetz, die Gesetze: the plural ending is -e."
+            "whyEn": "das Gesetz, die Gesetze: the plural ending is -e.",
+            "qEn": "The plural of das Gesetz is …"
           },
           "en": {
             "text": "die Steuern is usually plural (taxes); die Mehrheit and die Minderheit have regular -en plurals; das Gesetz takes -e: die Gesetze.",
@@ -9778,7 +9824,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Blumentopf?",
+            "q": "Welcher Artikel passt zu „Blumentopf“?",
             "options": [
               "der",
               "die",
@@ -9786,7 +9832,8 @@
             ],
             "answer": "der",
             "why": "Der letzte Teil ist der Topf, also heißt es der Blumentopf, auch wenn die Blume vorn steht.",
-            "whyEn": "The last part is der Topf, so it is der Blumentopf, even though die Blume comes first."
+            "whyEn": "The last part is der Topf, so it is der Blumentopf, even though die Blume comes first.",
+            "qEn": "Which article goes with Blumentopf?"
           },
           "en": {
             "text": "Two words can start the same way and still differ: das Klavier but die Klavierbank, die Blume but der Blumentopf. The front part never passes its article on, so learn each compound by its last part.",
@@ -9814,7 +9861,7 @@
             }
           ],
           "check": {
-            "q": "‘the chandelier’ in German:",
+            "q": "Wie sagt man „the chandelier“ auf Deutsch?",
             "options": [
               "der Kronleuchter",
               "die Kronleuchter",
@@ -9822,7 +9869,8 @@
             ],
             "answer": "der Kronleuchter",
             "why": "Der Leuchter ist ein Gerät auf -er, also heißt das ganze Wort der Kronleuchter.",
-            "whyEn": "Der Leuchter is a device ending in -er, so the compound is der Kronleuchter."
+            "whyEn": "Der Leuchter is a device ending in -er, so the compound is der Kronleuchter.",
+            "qEn": "‘the chandelier’ in German:"
           },
           "en": {
             "text": "A thing that does a job and ends in -er is nearly always der: der Feuerlöscher, der Wasserspender, der Kronleuchter, der Schirmständer. Picture a porter in the lobby holding each one, and the der sticks.",
@@ -10448,7 +10496,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Kabeltrommel?",
+            "q": "Welcher Artikel passt zu „Kabeltrommel“?",
             "options": [
               "die",
               "der",
@@ -10456,7 +10504,8 @@
             ],
             "answer": "die",
             "why": "Der letzte Teil ist die Trommel, also heißt es die Kabeltrommel, auch wenn das Kabel vorn steht.",
-            "whyEn": "The last part is die Trommel, so it is die Kabeltrommel, even though das Kabel comes first."
+            "whyEn": "The last part is die Trommel, so it is die Kabeltrommel, even though das Kabel comes first.",
+            "qEn": "Which article goes with Kabeltrommel?"
           },
           "visual": {
             "kind": "blocks",
@@ -10528,7 +10577,7 @@
             }
           ],
           "check": {
-            "q": "‘the scaffolding’ in German:",
+            "q": "Wie sagt man „the scaffolding“ auf Deutsch?",
             "options": [
               "das Gerüst",
               "der Gerüst",
@@ -10536,7 +10585,8 @@
             ],
             "answer": "das Gerüst",
             "why": "Gerüst beginnt mit Ge-, einem typisch neutralen Anfang: das Gerüst.",
-            "whyEn": "Gerüst starts with Ge-, a typical neuter beginning: das Gerüst."
+            "whyEn": "Gerüst starts with Ge-, a typical neuter beginning: das Gerüst.",
+            "qEn": "‘the scaffolding’ in German:"
           },
           "en": {
             "text": "Nouns that start with Ge- are very often das: das Gerüst, das Gerät, das Gewicht. So it is das Gerüst and das Funkgerät, even though the scaffolding is huge and feels like it should be der.",

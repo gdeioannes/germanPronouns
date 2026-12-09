@@ -3198,6 +3198,12 @@ export const TR: Record<string, string> = {
 		"B2.1 yeniden basıldı",
 	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
 		"B2.1 artık 7. baskı: bir çizgi roman düzeltildi. Diğer on bir kitap değişmedi.",
+	"Eight books reprinted":
+		"Sekiz kitap yeniden basıldı",
+	"B1.1 to C2.2: old documents in Fraktur or handwriting are now typed out under the photo. A1.1 to A2.2 did not change.":
+		"B1.1’den C2.2’ye: Fraktur ya da el yazısıyla yazılmış eski belgeler artık fotoğrafın altında bugünkü harflerle yazılı. A1.1–A2.2 değişmedi.",
+	"Old documents in Fraktur or handwriting are now typed out under the photo.":
+		"Fraktur ya da el yazısıyla yazılmış eski belgeler artık fotoğrafın altında bugünkü harflerle yazılı.",
 	"All twelve books reprinted":
 		"On iki kitabın hepsi yeniden basıldı",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":

@@ -227,7 +227,7 @@
             }
           ],
           "check": {
-            "q": "At five o'clock a colleague leaves and says „Schönen Feierabend!“ What is the natural reply?",
+            "q": "Um fünf Uhr geht eine Kollegin und sagt: „Schönen Feierabend!“ Was ist die natürliche Antwort?",
             "options": [
               "Danke, gleichfalls!",
               "Guten Morgen!",
@@ -235,7 +235,8 @@
             ],
             "answer": "Danke, gleichfalls!",
             "why": "Schönen Feierabend wünscht dir einen schönen Abend nach der Arbeit. Mit gleichfalls gibst du den Wunsch zurück (you too).",
-            "whyEn": "Schönen Feierabend wishes you a nice evening after work; gleichfalls returns the wish (you too)."
+            "whyEn": "Schönen Feierabend wishes you a nice evening after work; gleichfalls returns the wish (you too).",
+            "qEn": "At five o'clock a colleague leaves and says „Schönen Feierabend!“ What is the natural reply?"
           },
           "en": {
             "text": "Feier (celebration) + Abend: the end of the working day is a small party. 'Schönen Feierabend!' is what colleagues say at five.",
@@ -865,7 +866,7 @@
             }
           ],
           "check": {
-            "q": "„Könnten Sie mir kurz helfen?“ Which reply is natural?",
+            "q": "„Könnten Sie mir kurz helfen?“ Welche Antwort ist natürlich?",
             "options": [
               "Ja, gern.",
               "Ja, ich könnte.",
@@ -873,7 +874,8 @@
             ],
             "answer": "Ja, gern.",
             "why": "Die Antwort auf eine höfliche Bitte ist kurz und steht nicht im Konjunktiv: Ja, gern. / Natürlich.",
-            "whyEn": "The answer to a polite request is short and not in the Konjunktiv: Ja, gern. / Natürlich."
+            "whyEn": "The answer to a polite request is short and not in the Konjunktiv: Ja, gern. / Natürlich.",
+            "qEn": "„Könnten Sie mir kurz helfen?“ Which reply is natural?"
           },
           "en": {
             "text": "Ja, gern. / Natürlich. / Selbstverständlich. — Es tut mir leid, das geht leider nicht. / Leider nicht, aber … The reply to a Konjunktiv request is usually not in the Konjunktiv.",
@@ -904,14 +906,15 @@
           ],
           "trap": "Das englische „could“ versteckt beides. Im Deutschen macht nur der Umlaut den ganzen Unterschied.",
           "check": {
-            "q": "You want someone to open the window now. Which do you say?",
+            "q": "Du möchtest, dass jemand jetzt das Fenster öffnet. Was sagst du?",
             "options": [
               "Könnten Sie das Fenster öffnen?",
               "Konnten Sie das Fenster öffnen?"
             ],
             "answer": "Könnten Sie das Fenster öffnen?",
             "why": "Mit Umlaut ist könnten eine höfliche Bitte. Ohne Umlaut fragt konnten, ob sie es in der Vergangenheit tun konnten.",
-            "whyEn": "With the umlaut, könnten is a polite request. Without it, konnten asks whether they were able to do it in the past."
+            "whyEn": "With the umlaut, könnten is a polite request. Without it, konnten asks whether they were able to do it in the past.",
+            "qEn": "You want someone to open the window now. Which do you say?"
           },
           "en": {
             "text": "Konnten Sie mir helfen? asks whether they were able to (past). Könnten Sie mir helfen? asks whether they would. Say the ö.",
@@ -1407,7 +1410,7 @@
             }
           ],
           "check": {
-            "q": "Die Katze schläft unter ____ Tisch. (the old table; der Tisch)",
+            "q": "Die Katze schläft unter ____ Tisch. (alt; der Tisch)",
             "options": [
               "dem alten",
               "den alten",
@@ -1415,7 +1418,8 @@
             ],
             "answer": "dem alten",
             "why": "unter + wo? braucht den Dativ: dem. Nach dem endet das Adjektiv auf -en.",
-            "whyEn": "unter + where? takes the dative: dem, and after dem the adjective ends in -en."
+            "whyEn": "unter + where? takes the dative: dem, and after dem the adjective ends in -en.",
+            "qEn": "Die Katze schläft unter ____ Tisch. (the old table; der Tisch)"
           },
           "en": {
             "text": "auf dem Sofa, vor dem Haus, in einer Wohnung, mit Tee: positions and mit take the dative, and the dative makes the adjective -en after any article. Two rules stack: first the case from the preposition, then the ending from the case.",
@@ -1868,7 +1872,7 @@
             }
           ],
           "check": {
-            "q": "Wir nehmen den ____ Weg. (the fastest)",
+            "q": "Wir nehmen den ____ Weg. (schnell, Superlativ)",
             "options": [
               "schnellsten",
               "schnellste",
@@ -1876,7 +1880,8 @@
             ],
             "answer": "schnellsten",
             "why": "schnell + st, dann die normale Endung. den ist maskulin und Akkusativ, also endet das Adjektiv auf -en.",
-            "whyEn": "schnell + st, then the normal ending: den is masculine accusative, so after a der-word the ending is -en."
+            "whyEn": "schnell + st, then the normal ending: den is masculine accusative, so after a der-word the ending is -en.",
+            "qEn": "Wir nehmen den ____ Weg. (the fastest)"
           },
           "visual": {
             "kind": "blocks",
@@ -2017,7 +2022,7 @@
             }
           ],
           "check": {
-            "q": "Die Zugspitze ist der ____ Berg in Deutschland. (the highest)",
+            "q": "Die Zugspitze ist der ____ Berg in Deutschland. (hoch, Superlativ)",
             "options": [
               "höchste",
               "höheste",
@@ -2025,7 +2030,8 @@
             ],
             "answer": "höchste",
             "why": "hoch hat einen unregelmäßigen Superlativ mit Umlaut: höchst-. Nach der ist die Endung -e: der höchste Berg.",
-            "whyEn": "hoch has an irregular superlative stem höchst- with umlaut; after der the ending is -e: der höchste Berg."
+            "whyEn": "hoch has an irregular superlative stem höchst- with umlaut; after der the ending is -e: der höchste Berg.",
+            "qEn": "Die Zugspitze ist der ____ Berg in Deutschland. (the highest)"
           },
           "en": {
             "text": "gut → besser / best- · viel → mehr / meist- · hoch → höher / höchst- · nah → näher / nächst- · groß → größer / größt- (no -est). teuer → teurer, dunkel → dunkler. After t/d/s/z: -est-: der älteste, der kürzeste, der heißeste.",
@@ -2597,7 +2603,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Ich würde morgen gern kommen.",
               "Ich würde kommen morgen gern.",
@@ -2605,7 +2611,8 @@
             ],
             "answer": "Ich würde morgen gern kommen.",
             "why": "würde funktioniert wie ein Modalverb: Es steht auf Position 2, und der Infinitiv geht ganz ans Ende.",
-            "whyEn": "würde works like a modal verb: it takes position 2 and the infinitive goes to the very end."
+            "whyEn": "würde works like a modal verb: it takes position 2 and the infinitive goes to the very end.",
+            "qEn": "Which sentence is correct?"
           },
           "visual": {
             "kind": "bracket",
@@ -2656,7 +2663,7 @@
             }
           ],
           "check": {
-            "q": "A friend can't decide whether to take a new flat. Which line gives advice?",
+            "q": "Ein Freund kann sich nicht entscheiden, ob er eine neue Wohnung nehmen soll. Welcher Satz gibt einen Rat?",
             "options": [
               "An deiner Stelle würde ich die Wohnung nehmen.",
               "Würden Sie mir die Wohnung zeigen?",
@@ -2664,7 +2671,8 @@
             ],
             "answer": "An deiner Stelle würde ich die Wohnung nehmen.",
             "why": "An deiner Stelle würde ich … ist das Muster für einen Rat. Die anderen beiden sind eine höfliche Bitte und ein Wunsch.",
-            "whyEn": "An deiner Stelle würde ich … is the advice pattern. The other two are a polite request and a wish."
+            "whyEn": "An deiner Stelle würde ich … is the advice pattern. The other two are a polite request and a wish.",
+            "qEn": "A friend can't decide whether to take a new flat. Which line gives advice?"
           },
           "visual": {
             "kind": "pairs",
@@ -2718,7 +2726,7 @@
           ],
           "trap": "Das englische „would“ ist ein Wort für alle Verben, und mit würde ist es im Deutschen genauso. Die Falle liegt woanders: Bau „would have“ nicht mit würde. Dafür gibt es hätte …, das kommt später im Kurs.",
           "check": {
-            "q": "You want to say 'I'd like to go by train.' What does everyone say in everyday German?",
+            "q": "Du möchtest sagen: „Ich würde gern mit dem Zug fahren.“ Was sagt man im Alltag?",
             "options": [
               "Ich würde gern mit dem Zug fahren.",
               "Ich führe gern mit dem Zug.",
@@ -2726,7 +2734,8 @@
             ],
             "answer": "Ich würde gern mit dem Zug fahren.",
             "why": "führe gibt es, aber es klingt nach Literatur. Bei normalen Verben ist würde + Infinitiv die normale Form. Ich fahre gern … bedeutet „I like going“, nicht „I'd like to go“.",
-            "whyEn": "führe exists but sounds literary; for ordinary verbs würde + infinitive is the normal form. Ich fahre gern … means 'I like going', not 'I'd like to go'."
+            "whyEn": "führe exists but sounds literary; for ordinary verbs würde + infinitive is the normal form. Ich fahre gern … means 'I like going', not 'I'd like to go'.",
+            "qEn": "You want to say 'I'd like to go by train.' What does everyone say in everyday German?"
           },
           "en": {
             "text": "Ich käme, ich ginge, ich schriebe exist but sound literary. Ich würde kommen / gehen / schreiben is what everyone says. Use the one-word form only for haben, sein, the modals, wissen and a few others.",
@@ -2758,7 +2767,7 @@
             }
           ],
           "check": {
-            "q": "In a café, which is the polite way to say 'I'd like to pay'?",
+            "q": "Du bist im Café. Wie sagst du höflich, dass du bezahlen möchtest?",
             "options": [
               "Ich würde gern bezahlen.",
               "Ich will bezahlen.",
@@ -2766,7 +2775,8 @@
             ],
             "answer": "Ich würde gern bezahlen.",
             "why": "würde gern + Infinitiv ist der höfliche Wunsch. Ich will klingt direkt, und Ich würde bezahlen ohne gern bedeutet „I would pay (if …)“.",
-            "whyEn": "würde gern + infinitive is the polite wish. Ich will sounds blunt, and Ich würde bezahlen without gern means 'I would pay (if …)'."
+            "whyEn": "würde gern + infinitive is the polite wish. Ich will sounds blunt, and Ich würde bezahlen without gern means 'I would pay (if …)'.",
+            "qEn": "In a café, which is the polite way to say 'I'd like to pay'?"
           },
           "en": {
             "text": "Ich würde gern … is the fuller way to say what you'd like; Ich möchte … is the beginner's way. Both are right; würde gern sounds more grown-up and works with any verb.",
@@ -3128,7 +3138,7 @@
           ],
           "trap": "hatte/hätte, war/wäre, konnte/könnte: Die Punkte machen den Unterschied zwischen „I had“ und „I would have“. Schreib sie und sprich sie.",
           "check": {
-            "q": "____ du morgen Zeit? (Would you have time tomorrow?)",
+            "q": "____ du morgen Zeit? (Hättest du morgen Zeit?)",
             "options": [
               "Hättest",
               "Hattest",
@@ -3136,7 +3146,8 @@
             ],
             "answer": "Hättest",
             "why": "hattest + Umlaut = hättest, die Form für „would have“ bei du. Hattest ist Vergangenheit, hättet ist für ihr.",
-            "whyEn": "hattest + umlaut = hättest, the 'would have' form for du. Hattest is the past; hättet is for ihr."
+            "whyEn": "hattest + umlaut = hättest, the 'would have' form for du. Hattest is the past; hättet is for ihr.",
+            "qEn": "____ du morgen Zeit? (Would you have time tomorrow?)"
           },
           "visual": {
             "kind": "blocks",
@@ -3325,7 +3336,7 @@
             }
           ],
           "check": {
-            "q": "Ich ____ gern, wann der Zug fährt. (I'd like to know when the train leaves.)",
+            "q": "Ich ____ gern, wann der Zug fährt. (Ich möchte gern wissen, wann der Zug fährt.)",
             "options": [
               "wüsste",
               "wusste",
@@ -3333,7 +3344,8 @@
             ],
             "answer": "wüsste",
             "why": "wusste + Umlaut = wüsste, „would know“. Ich wüsste gern … ist eine höfliche Frage nach einer Information.",
-            "whyEn": "wusste + umlaut = wüsste, 'would know'. Ich wüsste gern … is a polite way to ask for information."
+            "whyEn": "wusste + umlaut = wüsste, 'would know'. Ich wüsste gern … is a polite way to ask for information.",
+            "qEn": "Ich ____ gern, wann der Zug fährt. (I'd like to know when the train leaves.)"
           },
           "en": {
             "text": "Six one-word forms with an umlaut (hätte, wäre, könnte, müsste, dürfte, wüsste), two without (sollte, wollte), and würde for everything else. Nine words cover almost all the Konjunktiv II of everyday speech.",
@@ -4937,7 +4949,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence has the comma in the right place?",
+            "q": "Bei welchem Satz steht das Komma an der richtigen Stelle?",
             "options": [
               "Wenn ich Zeit hätte, würde ich dich besuchen.",
               "Wenn ich Zeit, hätte würde ich dich besuchen.",
@@ -4945,7 +4957,8 @@
             ],
             "answer": "Wenn ich Zeit hätte, würde ich dich besuchen.",
             "why": "Das Komma steht zwischen den zwei Verben: hätte beendet den wenn-Satz, würde beginnt den Hauptsatz.",
-            "whyEn": "The comma sits between the two verbs: hätte ends the wenn-clause, würde opens the main clause."
+            "whyEn": "The comma sits between the two verbs: hätte ends the wenn-clause, würde opens the main clause.",
+            "qEn": "Which sentence has the comma in the right place?"
           },
           "en": {
             "text": "Wenn ich mehr Geld hätte, würde ich ein Auto kaufen. The pause after hätte is the comma; the verbs sit on either side of it.",
@@ -5002,7 +5015,7 @@
           ],
           "trap": "Im Englischen steht der Besitzer vorne („the man's car“). Im Deutschen steht er hinten (das Auto des Mannes). Namen sind die Ausnahme: Annas Auto, ohne Apostroph.",
           "check": {
-            "q": "Die Tür ____ ist offen. (the door of the room; das Zimmer)",
+            "q": "Die Tür ____ ist offen. (Die Tür von dem Zimmer; das Zimmer)",
             "options": [
               "des Zimmers",
               "des Zimmer",
@@ -5010,7 +5023,8 @@
             ],
             "answer": "des Zimmers",
             "why": "Neutral im Genitiv: des + Nomen mit -s. Zimmer hat mehr als eine Silbe, also nur -s.",
-            "whyEn": "Neuter genitive: des + noun with -s. Zimmer has more than one syllable, so just -s."
+            "whyEn": "Neuter genitive: des + noun with -s. Zimmer has more than one syllable, so just -s.",
+            "qEn": "Die Tür ____ ist offen. (the door of the room; das Zimmer)"
           },
           "visual": {
             "kind": "caseGrid",
@@ -5082,7 +5096,7 @@
             }
           ],
           "check": {
-            "q": "How do you write 'Klaus's car' in German?",
+            "q": "Wie schreibt man auf Deutsch „das Auto von Klaus“?",
             "options": [
               "Klaus' Auto",
               "Klauss Auto",
@@ -5090,7 +5104,8 @@
             ],
             "answer": "Klaus' Auto",
             "why": "Namen auf s, z oder x bekommen im Genitiv nur einen Apostroph: Klaus' Auto.",
-            "whyEn": "Names ending in s, z or x take only an apostrophe in the genitive: Klaus' Auto."
+            "whyEn": "Names ending in s, z or x take only an apostrophe in the genitive: Klaus' Auto.",
+            "qEn": "How do you write 'Klaus's car' in German?"
           },
           "en": {
             "text": "Annas Auto, Peters Buch, Frau Müllers Büro. Only names ending in s/z/x take an apostrophe: Hans' Auto, Max' Fahrrad.",
@@ -5121,7 +5136,7 @@
             }
           ],
           "check": {
-            "q": "Which means the same as „das Haus meiner Eltern“?",
+            "q": "Was bedeutet das Gleiche wie „das Haus meiner Eltern“?",
             "options": [
               "das Haus von meinen Eltern",
               "das Haus von meiner Eltern",
@@ -5129,7 +5144,8 @@
             ],
             "answer": "das Haus von meinen Eltern",
             "why": "von braucht den Dativ, und der Dativ Plural von meine ist meinen.",
-            "whyEn": "von takes the dative, and the dative plural of meine is meinen."
+            "whyEn": "von takes the dative, and the dative plural of meine is meinen.",
+            "qEn": "Which means the same as „das Haus meiner Eltern“?"
           },
           "visual": {
             "kind": "pairs",
@@ -5172,7 +5188,7 @@
             }
           ],
           "check": {
-            "q": "Während ____ hat niemand gesprochen. (during the film; der Film)",
+            "q": "Während ____ hat niemand gesprochen. (der Film)",
             "options": [
               "des Films",
               "des Film",
@@ -5180,7 +5196,8 @@
             ],
             "answer": "des Films",
             "why": "während braucht den Genitiv: maskulin des, und das Nomen bekommt -s.",
-            "whyEn": "während takes the genitive: masculine des, and the noun adds -s."
+            "whyEn": "während takes the genitive: masculine des, and the noun adds -s.",
+            "qEn": "Während ____ hat niemand gesprochen. (during the film; der Film)"
           },
           "en": {
             "text": "wegen des Wetters (because of the weather), während des Konzerts (during), trotz des Regens (despite). Also (an)statt. In speech: wegen dem Wetter — but careful writing prefers the genitive.",
@@ -5362,7 +5379,7 @@
           ],
           "trap": "Meiner Meinung nach beginnt keinen Nebensatz mit dass: Das Verb kommt direkt danach. Meiner Meinung nach, das ist … ist der klassische Fehler.",
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Meiner Meinung nach ist das zu teuer.",
               "Meiner Meinung nach das ist zu teuer.",
@@ -5370,7 +5387,8 @@
             ],
             "answer": "Meiner Meinung nach ist das zu teuer.",
             "why": "Meiner Meinung nach steht auf Position 1, also kommt das Verb direkt danach. Kein dass.",
-            "whyEn": "Meiner Meinung nach fills position 1, so the verb comes straight after it. No dass."
+            "whyEn": "Meiner Meinung nach fills position 1, so the verb comes straight after it. No dass.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Ich finde, dass … · Ich meine, dass … · Ich bin der Meinung, dass … · Meiner Meinung nach + verb · Ich glaube (nicht), dass … · Für mich ist es wichtig, dass …",
@@ -5466,7 +5484,7 @@
             }
           ],
           "check": {
-            "q": "Someone asks: „Wie findest du Homeoffice?“ Which answer gives a real opinion?",
+            "q": "Jemand fragt: „Wie findest du Homeoffice?“ Welche Antwort gibt wirklich eine Meinung?",
             "options": [
               "Ich finde es gut, weil man Zeit spart.",
               "Ich finde es gut.",
@@ -5474,7 +5492,8 @@
             ],
             "answer": "Ich finde es gut, weil man Zeit spart.",
             "why": "Eine Meinung braucht ihren Grund im selben Atemzug. Ohne einen Nebensatz mit weil ist sie nur ein Urteil.",
-            "whyEn": "An opinion needs its reason in the same breath. Without a weil-clause it is just a verdict."
+            "whyEn": "An opinion needs its reason in the same breath. Without a weil-clause it is just a verdict.",
+            "qEn": "Someone asks: „Wie findest du Homeoffice?“ Which answer gives a real opinion?"
           },
           "en": {
             "text": "Every opinion needs its reason in the same breath: Ich finde das gut, weil … Without the weil-clause it's just a verdict, and people will ask 'Warum?'.",
@@ -6193,7 +6212,7 @@
           ],
           "trap": "„I am cold / hot / bored“ heißt Mir ist kalt / heiß / langweilig. Ich bin kalt = Ich bin ein kalter Mensch. Ich bin langweilig = I am boring.",
           "check": {
-            "q": "You're freezing. What do you say?",
+            "q": "Dir ist sehr kalt. Was sagst du?",
             "options": [
               "Mir ist kalt.",
               "Ich bin kalt.",
@@ -6201,7 +6220,8 @@
             ],
             "answer": "Mir ist kalt.",
             "why": "Bei Gefühlen wie kalt steht die Person im Dativ: Mir ist kalt. Ich bin kalt heißt, dass du ein kalter Mensch bist.",
-            "whyEn": "Feelings like cold take the person in the dative: Mir ist kalt. Ich bin kalt means you're a cold person."
+            "whyEn": "Feelings like cold take the person in the dative: Mir ist kalt. Ich bin kalt means you're a cold person.",
+            "qEn": "You're freezing. What do you say?"
           },
           "visual": {
             "kind": "pairs",
@@ -6291,7 +6311,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Heute schneit es.",
               "Heute schneit.",
@@ -6299,7 +6319,8 @@
             ],
             "answer": "Heute schneit es.",
             "why": "Beim Wetter ist es das echte Subjekt und fällt nie weg. Steht ein anderes Wort vorne, geht es hinter das Verb.",
-            "whyEn": "With the weather, es is the real subject and never drops; when another word comes first, es moves behind the verb."
+            "whyEn": "With the weather, es is the real subject and never drops; when another word comes first, es moves behind the verb.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "With feelings, the natural sentence starts with the person: Mir ist kalt. Mir ist schlecht. Mir ist langweilig. (Es ist mir kalt is grammatical but sounds stiff — avoid it.) With es gibt and the weather, es is a real subject and never drops: In der Stadt gibt es …, Heute regnet es.",
@@ -6387,7 +6408,7 @@
             }
           ],
           "check": {
-            "q": "Three people answer. Anna: „Ich lese viel.“ Ben: „Ich spiele Fußball.“ Clara: „Ich koche gern.“ Who does sport?",
+            "q": "Drei Personen antworten. Anna: „Ich lese viel.“ Ben: „Ich spiele Fußball.“ Clara: „Ich koche gern.“ Wer macht Sport?",
             "options": [
               "Anna",
               "Ben",
@@ -6395,7 +6416,8 @@
             ],
             "answer": "Ben",
             "why": "Ein Stichwort pro Person: Anna → lesen, Ben → Fußball, Clara → kochen. Fußball ist der Sport.",
-            "whyEn": "One keyword per speaker: Anna → lesen, Ben → Fußball, Clara → kochen. Fußball is the sport."
+            "whyEn": "One keyword per speaker: Anna → lesen, Ben → Fußball, Clara → kochen. Fußball is the sport.",
+            "qEn": "Three people answer. Anna: „Ich lese viel.“ Ben: „Ich spiele Fußball.“ Clara: „Ich koche gern.“ Who does sport?"
           },
           "en": {
             "text": "As each person speaks, fix one word: junge Frau → schwimmen (dreimal pro Woche). älterer Mann → reisen (würde gern, aber wenig Geld). Student → Freunde treffen. Then every question is a lookup.",
@@ -6475,15 +6497,21 @@
             }
           ],
           "check": {
-            "q": "You hear: „Ich jogge jeden Morgen. Manchmal spiele ich auch Tennis.“ What does she do regularly?",
+            "q": "Du hörst: „Ich jogge jeden Morgen. Manchmal spiele ich auch Tennis.“ Was macht sie regelmäßig?",
             "options": [
+              "Joggen",
+              "Tennis",
+              "beides gleich viel"
+            ],
+            "answer": "Joggen",
+            "why": "jeden Morgen bedeutet: jeden Tag. manchmal (sometimes) zeigt die Nebensache.",
+            "whyEn": "jeden Morgen means every day; manchmal (sometimes) marks the side activity.",
+            "qEn": "You hear: „Ich jogge jeden Morgen. Manchmal spiele ich auch Tennis.“ What does she do regularly?",
+            "optionsEn": [
               "jogging",
               "tennis",
               "both equally"
-            ],
-            "answer": "jogging",
-            "why": "jeden Morgen bedeutet: jeden Tag. manchmal (sometimes) zeigt die Nebensache.",
-            "whyEn": "jeden Morgen means every day; manchmal (sometimes) marks the side activity."
+            ]
           },
           "en": {
             "text": "dreimal pro Woche, meistens, manchmal, am liebsten, eigentlich: what someone does manchmal or würde gern is not what they do regularly. The wrong options are built from exactly these side remarks.",
@@ -6710,7 +6738,7 @@
           ],
           "trap": "Nach Sehr geehrte Frau Weber, beginnt der Text mit einem kleinen Buchstaben (leider, ich). Und Sie/Ihnen/Ihr schreibst du in der formellen E-Mail immer groß.",
           "check": {
-            "q": "Which line correctly follows „Sehr geehrter Herr Braun,“?",
+            "q": "Welche Zeile passt nach „Sehr geehrter Herr Braun,“?",
             "options": [
               "vielen Dank für Ihre schnelle Antwort.",
               "Vielen Dank für Ihre schnelle Antwort.",
@@ -6718,7 +6746,8 @@
             ],
             "answer": "vielen Dank für Ihre schnelle Antwort.",
             "why": "Nach dem Komma der Anrede geht der Text klein weiter, und eine formelle E-Mail benutzt Ihre.",
-            "whyEn": "After the greeting comma the text goes on in lowercase, and a formal mail uses Ihre."
+            "whyEn": "After the greeting comma the text goes on in lowercase, and a formal mail uses Ihre.",
+            "qEn": "Which line correctly follows „Sehr geehrter Herr Braun,“?"
           },
           "visual": {
             "kind": "moves",
@@ -6857,7 +6886,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence fits a formal e-mail to Frau Klein?",
+            "q": "Welcher Satz passt in eine formelle E-Mail an Frau Klein?",
             "options": [
               "Könnten Sie mir bitte den Termin bestätigen?",
               "Kannst du mir bitte den Termin bestätigen?",
@@ -6865,7 +6894,8 @@
             ],
             "answer": "Könnten Sie mir bitte den Termin bestätigen?",
             "why": "Eine formelle E-Mail benutzt immer Sie. Auch ein höfliches könntest ist noch du.",
-            "whyEn": "A formal mail uses Sie all the way through. Even a polite könntest is still du."
+            "whyEn": "A formal mail uses Sie all the way through. Even a polite könntest is still du.",
+            "qEn": "Which sentence fits a formal e-mail to Frau Klein?"
           },
           "visual": {
             "kind": "pairs",
@@ -7099,7 +7129,7 @@
           ],
           "trap": "Nach der Anrede kommt ein Komma, und dann geht es klein weiter: „Sehr geehrte Frau Weber,“ dann „ich wende mich …“, nicht „Ich“.",
           "check": {
-            "q": "Which sign-off is right in a formal e-mail?",
+            "q": "Welcher Schluss ist in einer formellen E-Mail richtig?",
             "options": [
               "Mit freundlichen Grüßen",
               "Mit freundlichen Grüßen,",
@@ -7107,7 +7137,8 @@
             ],
             "answer": "Mit freundlichen Grüßen",
             "why": "Nach dem formellen Gruß steht kein Komma, und Liebe Grüße ist für Leute, die du kennst.",
-            "whyEn": "No comma follows the formal sign-off, and Liebe Grüße is for people you know."
+            "whyEn": "No comma follows the formal sign-off, and Liebe Grüße is for people you know.",
+            "qEn": "Which sign-off is right in a formal e-mail?"
           },
           "en": {
             "text": "A formal e-mail is recognised by its frame before anyone reads the content. Sehr geehrte Damen und Herren when you do not know the name, Sehr geehrte Frau Weber when you do. Mit freundlichen Grüßen at the end, and no comma after it — the next line is your name. Sie, Ihnen and Ihr are capitalised all the way through.",
@@ -7131,7 +7162,7 @@
           ],
           "trap": "„Geben Sie mir mein Geld zurück“ ist grammatisch richtig, aber der Ton ist falsch. „Ich würde gern eine Rückerstattung beantragen“ bittet um dasselbe.",
           "check": {
-            "q": "Which is the formal way to ask?",
+            "q": "Wie fragt man formell?",
             "options": [
               "Könnten Sie mir bitte antworten?",
               "Antworten Sie mir!",
@@ -7139,7 +7170,8 @@
             ],
             "answer": "Könnten Sie mir bitte antworten?",
             "why": "Könnten mit bitte ist eine Bitte. Die anderen beiden sind Befehle.",
-            "whyEn": "Könnten with bitte is a request; the other two are orders."
+            "whyEn": "Könnten with bitte is a request; the other two are orders.",
+            "qEn": "Which is the formal way to ask?"
           },
           "en": {
             "text": "The request is where the register is won or lost. A bare imperative or a flat present tense reads as an order. Soften it with the Konjunktiv II: ich würde gern, ich hätte eine Frage, könnten Sie, wäre es möglich. The content stays exactly as firm; only the tone changes.",
@@ -7340,7 +7372,7 @@
             }
           ],
           "check": {
-            "q": "Which turn keeps the discussion going best?",
+            "q": "Welcher Beitrag hält das Gespräch am besten in Gang?",
             "options": [
               "Ich finde Kochen wichtig, weil es gesund ist. Und du?",
               "Ich finde Kochen wichtig.",
@@ -7348,7 +7380,8 @@
             ],
             "answer": "Ich finde Kochen wichtig, weil es gesund ist. Und du?",
             "why": "Hier sind alle drei Schritte: eine Meinung, ein Grund mit weil und eine Frage zurück an deinen Partner.",
-            "whyEn": "It has all three moves: an opinion, a reason with weil, and a question back to your partner."
+            "whyEn": "It has all three moves: an opinion, a reason with weil, and a question back to your partner.",
+            "qEn": "Which turn keeps the discussion going best?"
           },
           "visual": {
             "kind": "moves",
@@ -7405,7 +7438,7 @@
             }
           ],
           "check": {
-            "q": "Your partner says life in the city is better. You disagree. Which reply is the polite one?",
+            "q": "Dein Gesprächspartner sagt, das Leben in der Stadt ist besser. Du bist anderer Meinung. Welche Antwort ist höflich?",
             "options": [
               "Das stimmt, aber auf dem Land ist es ruhiger.",
               "Nein, das ist falsch.",
@@ -7413,7 +7446,8 @@
             ],
             "answer": "Das stimmt, aber auf dem Land ist es ruhiger.",
             "why": "Widersprich mit einem Kissen: Gib dem anderen erst zum Teil recht (Das stimmt, aber …), dann sag deine Meinung.",
-            "whyEn": "Disagree with a cushion: accept part of the point first (Das stimmt, aber …), then give your view."
+            "whyEn": "Disagree with a cushion: accept part of the point first (Das stimmt, aber …), then give your view.",
+            "qEn": "Your partner says life in the city is better. You disagree. Which reply is the polite one?"
           },
           "en": {
             "text": "Das stimmt, aber … · Da bin ich nicht ganz deiner Meinung, weil … · Einerseits hast du recht, andererseits … Never a bare 'Nein'.",
@@ -7940,7 +7974,7 @@
             }
           ],
           "check": {
-            "q": "Ich weiß nicht, ____ er heute kommt. (I don't know whether he is coming today.)",
+            "q": "Ich weiß nicht, ____ er heute kommt. (Vielleicht kommt er, vielleicht nicht.)",
             "options": [
               "ob",
               "wenn",
@@ -7948,7 +7982,8 @@
             ],
             "answer": "ob",
             "why": "Aus einer Ja/Nein-Frage wird ein Nebensatz mit ob. ob bedeutet „whether“. wenn steht nur bei Bedingungen und bei der Zeit.",
-            "whyEn": "A yes/no question becomes an ob-clause; ob means 'whether', while wenn is only for conditions and time."
+            "whyEn": "A yes/no question becomes an ob-clause; ob means 'whether', while wenn is only for conditions and time.",
+            "qEn": "Ich weiß nicht, ____ er heute kommt. (I don't know whether he is coming today.)"
           },
           "en": {
             "text": "Gibt es hier eine Apotheke? → Wissen Sie, ob es hier eine Apotheke gibt? Hast du morgen Zeit? → Sie hat mich gefragt, ob ich morgen Zeit habe. ob = whether. The person changes when you report someone else’s question: du → ich.",
@@ -8058,7 +8093,7 @@
             }
           ],
           "check": {
-            "q": "Which polite question is correct?",
+            "q": "Welche höfliche Frage ist richtig?",
             "options": [
               "Könnten Sie mir sagen, wo die Toilette ist?",
               "Könnten Sie mir sagen, wo ist die Toilette?",
@@ -8066,7 +8101,8 @@
             ],
             "answer": "Könnten Sie mir sagen, wo die Toilette ist?",
             "why": "Ein Anfang, dann die Frage als Nebensatz: Das W-Wort wo bleibt, das Verb ist steht am Ende.",
-            "whyEn": "One opener, then the question as a subordinate clause: keep the W-word wo and put the verb ist last."
+            "whyEn": "One opener, then the question as a subordinate clause: keep the W-word wo and put the verb ist last.",
+            "qEn": "Which polite question is correct?"
           },
           "en": {
             "text": "Könnten Sie mir sagen, …? · Wissen Sie, …? · Darf ich fragen, …? · Ich hätte gern gewusst, … — one opener, then the question as a subordinate clause. It sounds far more polite than a bare Wo ist …?",
@@ -8279,7 +8315,7 @@
             }
           ],
           "check": {
-            "q": "____ mein Handy kaputt ist, kann ich dich nicht anrufen. (As my phone is broken …)",
+            "q": "____ mein Handy kaputt ist, kann ich dich nicht anrufen. (Weil mein Handy kaputt ist …)",
             "options": [
               "Da",
               "Falls",
@@ -8287,7 +8323,8 @@
             ],
             "answer": "Da",
             "why": "da nennt einen bekannten Grund („as / since“). Es schickt ist ans Ende, und der Hauptsatz beginnt mit seinem Verb.",
-            "whyEn": "da gives a known reason ('as / since'). It sends ist to the end, and the main clause starts with its verb."
+            "whyEn": "da gives a known reason ('as / since'). It sends ist to the end, and the main clause starts with its verb.",
+            "qEn": "____ mein Handy kaputt ist, kann ich dich nicht anrufen. (As my phone is broken …)"
           },
           "en": {
             "text": "Da ich kein Auto habe, fahre ich mit dem Rad. da gives a known reason and is more written than weil. A da-clause normally comes first; the main clause then starts with its verb.",
@@ -8592,7 +8629,7 @@
             }
           ],
           "check": {
-            "q": "The person who employs you is …",
+            "q": "Die Person, die dich anstellt und dir Arbeit gibt, ist …",
             "options": [
               "der Arbeitgeber",
               "der Arbeitnehmer",
@@ -8600,7 +8637,8 @@
             ],
             "answer": "der Arbeitgeber",
             "why": "der Arbeitgeber gibt (geben) die Arbeit, der Arbeitnehmer nimmt (nehmen) sie.",
-            "whyEn": "der Arbeitgeber gives (geben) the work; der Arbeitnehmer takes (nehmen) it."
+            "whyEn": "der Arbeitgeber gives (geben) the work; der Arbeitnehmer takes (nehmen) it.",
+            "qEn": "The person who employs you is …"
           },
           "en": {
             "text": "Most work words grow from a handful of stems: die Arbeit, der Arbeitgeber, der Arbeitnehmer, arbeitslos; sich bewerben, die Bewerbung, der Bewerber.",
@@ -8758,7 +8796,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Klimaanlage?",
+            "q": "Welcher Artikel passt zu „Klimaanlage“?",
             "options": [
               "die",
               "der",
@@ -8766,7 +8804,8 @@
             ],
             "answer": "die",
             "why": "Es ist eine Maschine, aber der letzte Teil ist die Anlage, mit -e am Ende: die Klimaanlage.",
-            "whyEn": "It is a machine, but the last part is die Anlage, ending in -e: die Klimaanlage."
+            "whyEn": "It is a machine, but the last part is die Anlage, ending in -e: die Klimaanlage.",
+            "qEn": "Which article goes with Klimaanlage?"
           },
           "en": {
             "text": "A thing that does a job, named with -er, is masculine: der Drucker, der Ordner, der Taschenrechner, der Klebebandabroller. The ending decides, not the idea of a machine: when the last part ends in -e, the -e rule wins and the word is feminine: die Kaffeemaschine, die Klimaanlage.",
@@ -8794,7 +8833,7 @@
             }
           ],
           "check": {
-            "q": "‘the headset’ in German:",
+            "q": "Wie sagt man „the headset“ auf Deutsch?",
             "options": [
               "das Headset",
               "der Headset",
@@ -8802,7 +8841,8 @@
             ],
             "answer": "das Headset",
             "why": "Die meisten englischen Wörter für Dinge werden im Deutschen neutral: das Headset, das Handy, das Whiteboard.",
-            "whyEn": "Most English loanwords for things become neuter in German: das Headset, das Handy, das Whiteboard."
+            "whyEn": "Most English loanwords for things become neuter in German: das Headset, das Handy, das Whiteboard.",
+            "qEn": "‘the headset’ in German:"
           },
           "en": {
             "text": "German borrows a lot of office English, and most of these loanwords for things become neuter: das Headset, das Whiteboard, das Sideboard, das Handy. When an English thing turns up in a German office and you are unsure, das is the best first guess. The label colours help: blue der, red die, green das.",
@@ -9467,7 +9507,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Stethoskop?",
+            "q": "Welcher Artikel passt zu „Stethoskop“?",
             "options": [
               "das",
               "der",
@@ -9475,7 +9515,8 @@
             ],
             "answer": "das",
             "why": "Instrumente auf -skop sind neutral: das Stethoskop, das Mikroskop, das Teleskop.",
-            "whyEn": "Instruments in -skop are neuter: das Stethoskop, das Mikroskop, das Teleskop."
+            "whyEn": "Instruments in -skop are neuter: das Stethoskop, das Mikroskop, das Teleskop.",
+            "qEn": "Which article goes with Stethoskop?"
           },
           "en": {
             "text": "Instruments ending in -skop are always das: das Stethoskop, das Mikroskop. Two more neuter families in this room: words built on das Gerät (das Blutdruckmessgerät) and on das Mittel (das Desinfektionsmittel).",
@@ -9503,7 +9544,7 @@
             }
           ],
           "check": {
-            "q": "‘the scales’ in German:",
+            "q": "Wie sagt man „the scales“ auf Deutsch?",
             "options": [
               "die Waage",
               "der Waage",
@@ -9511,7 +9552,8 @@
             ],
             "answer": "die Waage",
             "why": "Waage endet auf -e, und wie die meisten Nomen auf -e ist es feminin: die Waage.",
-            "whyEn": "Waage ends in -e, and like most nouns in -e it is feminine: die Waage."
+            "whyEn": "Waage ends in -e, and like most nouns in -e it is feminine: die Waage.",
+            "qEn": "‘the scales’ in German:"
           },
           "en": {
             "text": "Most nouns ending in -e are feminine, and this room is full of them: die Spritze, die Krücke, die Waage, die Mullbinde, die Arzttasche. When you find one, say it aloud with die; the red label shows you were right.",

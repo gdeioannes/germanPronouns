@@ -860,7 +860,7 @@
             }
           ],
           "check": {
-            "q": "Your opponent says: „Weil die Mieten steigen, fehlen Wohnungen.“ But it is the shortage that drives the rents. Which reply names the fault?",
+            "q": "Dein Gegner sagt: „Weil die Mieten steigen, fehlen Wohnungen.“ Aber in Wahrheit treibt der Mangel die Mieten hoch. Welche Antwort benennt den Fehler?",
             "options": [
               "Sie verwechseln Ursache und Wirkung.",
               "Ihr Argument ist ein Zirkelschluss.",
@@ -868,7 +868,8 @@
             ],
             "answer": "Sie verwechseln Ursache und Wirkung.",
             "why": "Die Behauptung vertauscht Ursache und Wirkung, also nennst du genau diesen Fehler.",
-            "whyEn": "The claim turns cause and effect around, so you name exactly that fault."
+            "whyEn": "The claim turns cause and effect around, so you name exactly that fault.",
+            "qEn": "Your opponent says: „Weil die Mieten steigen, fehlen Wohnungen.“ But it is the shortage that drives the rents. Which reply names the fault?"
           },
           "en": {
             "text": "Name the fault in the argument: Ursache und Wirkung verwechseln · ein Zirkelschluss · Einzelfälle verallgemeinern · Meinung vs. Zahlen. Reject an insinuation with Ich lasse mir nicht unterstellen, dass … — the Konjunktiv I (seien) keeps the insinuation at a distance.",
@@ -1042,15 +1043,21 @@
           ],
           "trap": "Interessant und bei Gelegenheit sind nicht immer negativ: Tonfall und Situation entscheiden. Nimm sie als Signale, die du prüfst, nicht als feste Übersetzungen.",
           "check": {
-            "q": "A job reference says: „Er erledigte die Aufgaben zu unserer Zufriedenheit.“ How good is this rating?",
+            "q": "In einem Arbeitszeugnis steht: „Er erledigte die Aufgaben zu unserer Zufriedenheit.“ Wie gut ist diese Bewertung?",
             "options": [
+              "Nur durchschnittlich",
+              "Sehr gut",
+              "Hervorragend"
+            ],
+            "answer": "Nur durchschnittlich",
+            "why": "In der Geheimsprache der Zeugnisse ist das schlichte zu unserer Zufriedenheit eine schwache Note; für sehr gut braucht es stets und vollsten.",
+            "whyEn": "In the coded language of references, plain zu unserer Zufriedenheit is a weak grade; very good needs stets and vollsten.",
+            "qEn": "A job reference says: „Er erledigte die Aufgaben zu unserer Zufriedenheit.“ How good is this rating?",
+            "optionsEn": [
               "Only adequate",
               "Very good",
               "Excellent"
-            ],
-            "answer": "Only adequate",
-            "why": "In der Geheimsprache der Zeugnisse ist das schlichte zu unserer Zufriedenheit eine schwache Note; für sehr gut braucht es stets und vollsten.",
-            "whyEn": "In the coded language of references, plain zu unserer Zufriedenheit is a weak grade; very good needs stets and vollsten."
+            ]
           },
           "visual": {
             "kind": "pairs",
@@ -1396,7 +1403,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Der Dichter starb mit 90 Jahren friedlich im Schlaf.",
               "Der Dichter kam mit 90 Jahren friedlich im Schlaf ums Leben.",
@@ -1404,7 +1411,8 @@
             ],
             "answer": "Der Dichter starb mit 90 Jahren friedlich im Schlaf.",
             "why": "ums Leben kommen gilt nur für Unfälle, Katastrophen oder Gewalt; ein friedlicher natürlicher Tod heißt sterben. Und ums Leben kommen ist aktiv, nie passiv.",
-            "whyEn": "ums Leben kommen is only for accidents, disasters or violence; a peaceful natural death is sterben. And ums Leben kommen is active, never passive."
+            "whyEn": "ums Leben kommen is only for accidents, disasters or violence; a peaceful natural death is sterben. And ums Leben kommen is active, never passive.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "ums Leben kommen = to lose one’s life in an accident, a disaster or through violence; it is neutral, news-register German. For natural death it is wrong: Er kam bei einem Verkehrsunfall ums Leben, but Er starb an Krebs. The syntactic gain is that the paraphrase needs no agent: Drei Menschen wurden getötet → Drei Menschen kamen ums Leben.",
@@ -1469,7 +1477,7 @@
             }
           ],
           "check": {
-            "q": "Which is an exact, grammatical paraphrase of 'Er benutzte ein Wörterbuch'?",
+            "q": "Welche Umschreibung von „Er benutzte ein Wörterbuch“ ist genau und grammatisch richtig?",
             "options": [
               "Er bediente sich eines Wörterbuchs.",
               "Er bediente sich ein Wörterbuch.",
@@ -1477,7 +1485,8 @@
             ],
             "answer": "Er bediente sich eines Wörterbuchs.",
             "why": "sich bedienen nimmt den Genitiv, und den Anfang machen heißt: als Erster an der Reihe sein, was die Bedeutung ändert.",
-            "whyEn": "sich bedienen takes the genitive, and den Anfang machen means to go first, which changes the meaning."
+            "whyEn": "sich bedienen takes the genitive, and den Anfang machen means to go first, which changes the meaning.",
+            "qEn": "Which is an exact, grammatical paraphrase of 'Er benutzte ein Wörterbuch'?"
           },
           "visual": {
             "kind": "pairs",
@@ -1724,14 +1733,15 @@
           ],
           "trap": "„Korrigiere“ darauf hindeuten, dass … wird nicht zu … werde: Ein vorsichtig abschwächendes Verb ist kein Verb des Sagens. Der Konjunktiv I würde den Befund jemand anderem zuschreiben und den Sprecher davon abrücken.",
           "check": {
-            "q": "Die Daten deuten darauf hin, dass Schlaf das Gedächtnis ____. (the speaker’s own, hedged finding)",
+            "q": "Die Daten deuten darauf hin, dass Schlaf das Gedächtnis ____. (die eigene, vorsichtig formulierte Aussage des Sprechers)",
             "options": [
               "stärkt",
               "stärke"
             ],
             "answer": "stärkt",
             "why": "darauf hindeuten ist ein vorsichtig abschwächendes Verb, kein Verb des Sagens, also bleibt die eigene Behauptung des Sprechers im Indikativ.",
-            "whyEn": "darauf hindeuten is a hedging verb, not a reporting verb, so the speaker’s own claim stays in the indicative."
+            "whyEn": "darauf hindeuten is a hedging verb, not a reporting verb, so the speaker’s own claim stays in the indicative.",
+            "qEn": "Die Daten deuten darauf hin, dass Schlaf das Gedächtnis ____. (the speaker’s own, hedged finding)"
           },
           "en": {
             "text": "After darauf hindeuten, dass / dafür sprechen, dass the speaker states what he himself takes to be the case (hedged, but his own claim) – so the verb is indicative: wird, muss, ist. Konjunktiv I appears only where he reports the position of a named researcher (Bartlett, Nader): sei, fülle, erscheine, müsse. The mood tells you whose claim you are hearing.",
@@ -1930,7 +1940,7 @@
           ],
           "trap": "Auch die Plurale unterscheiden sich: die Leitern (zum Hochsteigen) gegenüber die Leiter (Chefs), die Bände (Bücher) gegenüber die Bänder (Streifen), die Steuern (Abgaben) gegenüber die Steuer (Lenkräder).",
           "check": {
-            "q": "Im Urlaub segelten wir zwei Wochen auf ____ offenen See. (on the open sea)",
+            "q": "Im Urlaub segelten wir zwei Wochen auf ____ offenen See. (Meer; die See)",
             "options": [
               "der",
               "dem",
@@ -1938,7 +1948,8 @@
             ],
             "answer": "der",
             "why": "Das Meer ist die See, und auf nimmt bei einem Ort den Dativ: auf der offenen See. auf dem See hieße auf einem Binnengewässer.",
-            "whyEn": "The sea is die See, and auf for a location takes the dative: auf der offenen See. auf dem See would be on a lake."
+            "whyEn": "The sea is die See, and auf for a location takes the dative: auf der offenen See. auf dem See would be on a lake.",
+            "qEn": "Im Urlaub segelten wir zwei Wochen auf ____ offenen See. (on the open sea)"
           },
           "visual": {
             "kind": "pictures",
@@ -2068,7 +2079,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is NOT ambiguous about who does what to whom?",
+            "q": "Welcher Satz ist NICHT mehrdeutig, wer was mit wem macht?",
             "options": [
               "Der Vater liebt die Tochter.",
               "Die Mutter liebt die Tochter.",
@@ -2077,7 +2088,8 @@
             ],
             "answer": "Der Vater liebt die Tochter.",
             "why": "der markiert einen maskulinen Nominativ, also muss der Vater das Subjekt sein; bei die, das und Pluralen sehen Nominativ und Akkusativ gleich aus.",
-            "whyEn": "der marks a masculine nominative, so der Vater must be the subject; with die, das and plurals nominative and accusative look the same."
+            "whyEn": "der marks a masculine nominative, so der Vater must be the subject; with die, das and plurals nominative and accusative look the same.",
+            "qEn": "Which sentence is NOT ambiguous about who does what to whom?"
           },
           "en": {
             "text": "Some sentences are ambiguous because of their structure. A prepositional phrase can belong to the verb or to the noun: Sie beobachtete den Mann mit dem Fernglas. Where nominative and accusative look alike (feminine and neuter nouns, plurals), subject and object can swap: Die Mutter liebt die Tochter. Context, word order and stress decide.",
@@ -2105,7 +2117,7 @@
             }
           ],
           "check": {
-            "q": "Flyer of a hardware store: „Jede Mutter findet bei uns die passende Schraube.“ Which word carries the second reading?",
+            "q": "Werbezettel eines Baumarkts: „Jede Mutter findet bei uns die passende Schraube.“ Welches Wort trägt die zweite Lesart?",
             "options": [
               "Mutter",
               "Schraube",
@@ -2114,7 +2126,8 @@
             ],
             "answer": "Mutter",
             "why": "die Mutter ist sowohl das Gegenstück zur Schraube als auch eine Mutter; der Laden meint das Bauteil, die Leser hören auch die Mutter.",
-            "whyEn": "die Mutter is both the nut on a bolt and a mother; the shop means the nut, the reader also hears the mother."
+            "whyEn": "die Mutter is both the nut on a bolt and a mother; the shop means the nut, the reader also hears the mother.",
+            "qEn": "Flyer of a hardware store: „Jede Mutter findet bei uns die passende Schraube.“ Which word carries the second reading?"
           },
           "en": {
             "text": "When a headline or slogan seems oddly phrased, look for the second reading – that is the joke, and usually the whole point of the headline. Ask: which word could mean something else here, and does the article or the context allow both?",
@@ -2368,7 +2381,7 @@
             }
           ],
           "check": {
-            "q": "A visitor in a stuffy meeting room sighs: „Hier ist es aber stickig.“ Name the job of the utterance.",
+            "q": "Ein Besucher in einem stickigen Besprechungsraum seufzt: „Hier ist es aber stickig.“ Welche Aufgabe hat diese Äußerung?",
             "options": [
               "Bitte",
               "Lob",
@@ -2377,7 +2390,8 @@
             ],
             "answer": "Bitte",
             "why": "Eine Bemerkung über den Raum ist für sich genommen sinnlos; ihre Aufgabe ist eine Bitte: Machen Sie bitte das Fenster auf.",
-            "whyEn": "A remark about the room is pointless on its own; its job is a request: Machen Sie bitte das Fenster auf."
+            "whyEn": "A remark about the room is pointless on its own; its job is a request: Machen Sie bitte das Fenster auf.",
+            "qEn": "A visitor in a stuffy meeting room sighs: „Hier ist es aber stickig.“ Name the job of the utterance."
           },
           "en": {
             "text": "Say the function first (Bitte, Absage, Vorwurf, Einwand), then the plain meaning. „Es zieht hier“ → Bitte: Mach das Fenster zu. „Bei Gelegenheit“ → Absage. „Sie sind ja früh dran“ (to a latecomer) → Vorwurf.",
@@ -2416,7 +2430,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence criticises the result only by understatement?",
+            "q": "Welcher Satz kritisiert das Ergebnis nur durch Untertreibung?",
             "options": [
               "Das Ergebnis ist nicht gerade überzeugend.",
               "Das Ergebnis ist schlecht.",
@@ -2424,7 +2438,8 @@
             ],
             "answer": "Das Ergebnis ist nicht gerade überzeugend.",
             "why": "nicht gerade + ein positives Wort lässt den Hörer den negativen Schluss selbst ziehen, ohne dass er ausgesprochen wird.",
-            "whyEn": "nicht gerade + a positive word lets the listener draw the negative conclusion without it being named."
+            "whyEn": "nicht gerade + a positive word lets the listener draw the negative conclusion without it being named.",
+            "qEn": "Which sentence criticises the result only by understatement?"
           },
           "visual": {
             "kind": "pairs",
@@ -2470,7 +2485,7 @@
             }
           ],
           "check": {
-            "q": "Your train has been stuck for an hour. Which line is clearly marked as ironic?",
+            "q": "Dein Zug steht seit einer Stunde still. Welcher Satz ist deutlich als ironisch gekennzeichnet?",
             "options": [
               "Das hat ja wunderbar geklappt – wir stehen seit einer Stunde hier.",
               "Das hat leider nicht geklappt – wir stehen seit einer Stunde hier.",
@@ -2478,7 +2493,8 @@
             ],
             "answer": "Das hat ja wunderbar geklappt – wir stehen seit einer Stunde hier.",
             "why": "Erst die Partikel ja und ein Lob, dem die folgende Tatsache widerspricht, lassen die Ironie ankommen.",
-            "whyEn": "The particle ja plus praise that the following fact contradicts is what makes the irony land."
+            "whyEn": "The particle ja plus praise that the following fact contradicts is what makes the irony land.",
+            "qEn": "Your train has been stuck for an hour. Which line is clearly marked as ironic?"
           },
           "en": {
             "text": "Irony needs a marker, or it is heard as a plain statement: the particle ja, an exaggeration the facts contradict, or man könnte meinen + Konjunktiv. Say the ironic line, then let the fact follow.",
@@ -2546,7 +2562,7 @@
             }
           ],
           "check": {
-            "q": "Raise the register: Sie hat das Problem gelöst. → Sie hat das Problem einer Lösung ____.",
+            "q": "Heb das Register an: Sie hat das Problem gelöst. → Sie hat das Problem einer Lösung ____.",
             "options": [
               "zugeführt",
               "gegeben",
@@ -2554,7 +2570,8 @@
             ],
             "answer": "zugeführt",
             "why": "Die gehobene Verbindung aus Nomen und Verb heißt etwas einer Lösung zuführen: Sie behält die Bedeutung von lösen, in einem höheren Register.",
-            "whyEn": "The elevated noun–verb pair is etwas einer Lösung zuführen: it keeps the meaning of lösen at a higher register."
+            "whyEn": "The elevated noun–verb pair is etwas einer Lösung zuführen: it keeps the meaning of lösen at a higher register.",
+            "qEn": "Raise the register: Sie hat das Problem gelöst. → Sie hat das Problem einer Lösung ____."
           },
           "en": {
             "text": "Keep the meaning, raise the register — and keep it raised to the end of the sentence. An elevated noun–verb pair usually does the work.",
@@ -2690,7 +2707,7 @@
           ],
           "trap": "Die erste Hälfte eines Satzes mit nicht …, sondern … ist die Sicht, die der Autor ablehnt. Eine Antwort, die sie umschreibt, ist falsch, so treu sie den Text auch zitiert.",
           "check": {
-            "q": "„Bildung ist nicht, wie oft behauptet, eine Ware, sondern vielmehr ein Gemeingut.“ Which view does the author reject?",
+            "q": "„Bildung ist nicht, wie oft behauptet, eine Ware, sondern vielmehr ein Gemeingut.“ Welche Ansicht lehnt der Autor ab?",
             "options": [
               "Bildung ist eine Ware.",
               "Bildung ist ein Gemeingut.",
@@ -2698,7 +2715,8 @@
             ],
             "answer": "Bildung ist eine Ware.",
             "why": "Die erste Hälfte eines Satzes mit nicht …, sondern vielmehr … ist die abgelehnte Sicht; die eigene des Autors steht nach sondern.",
-            "whyEn": "The first half of a nicht …, sondern vielmehr … sentence is the rejected view; the author’s own is after sondern."
+            "whyEn": "The first half of a nicht …, sondern vielmehr … sentence is the rejected view; the author’s own is after sondern.",
+            "qEn": "„Bildung ist nicht, wie oft behauptet, eine Ware, sondern vielmehr ein Gemeingut.“ Which view does the author reject?"
           },
           "en": {
             "text": "The essayist’s core move: name the usual reading of a concept, deny it, and supply his own. The text does this twice – for forgetting and for the right to be forgotten. The rejected reading often turns up as a distractor, so check which half of the sentence an option paraphrases.",
@@ -2986,7 +3004,7 @@
             }
           ],
           "check": {
-            "q": "Which is the academic version of 'Ich glaube, das Modell funktioniert nicht'?",
+            "q": "Welche Fassung ist die wissenschaftssprachliche Version von „Ich glaube, das Modell funktioniert nicht“?",
             "options": [
               "Es ist davon auszugehen, dass das Modell nicht funktioniert.",
               "Ich bin der Meinung, dass das Modell nicht funktioniert.",
@@ -2994,7 +3012,8 @@
             ],
             "answer": "Es ist davon auszugehen, dass das Modell nicht funktioniert.",
             "why": "Der akademische Stil streicht das Ich und setzt die Behauptung in eine unpersönliche Konstruktion.",
-            "whyEn": "Academic style removes the I and puts the claim into an impersonal construction."
+            "whyEn": "Academic style removes the I and puts the claim into an impersonal construction.",
+            "qEn": "Which is the academic version of 'Ich glaube, das Modell funktioniert nicht'?"
           },
           "en": {
             "text": "Not „Ich glaube, die Zahlen steigen“ but „Es ist davon auszugehen, dass die Zahlen steigen“. Remove the I, add the es or the passive, hedge the verb. Three moves, and any claim reads academic.",
@@ -3252,7 +3271,7 @@
             }
           ],
           "check": {
-            "q": "____ der Zustimmung des Vorstands wird der Vertrag zum 1. März wirksam. (= only if the board agrees)",
+            "q": "____ der Zustimmung des Vorstands wird der Vertrag zum 1. März wirksam. (= nur dann, wenn der Vorstand zustimmt)",
             "options": [
               "Vorbehaltlich",
               "Ungeachtet",
@@ -3260,7 +3279,8 @@
             ],
             "answer": "Vorbehaltlich",
             "why": "vorbehaltlich bedeutet „nur wenn“: Es macht die Zustimmung zur Bedingung. ungeachtet bedeutet „ohne Rücksicht auf“, unbeschadet „ohne Nachteil für“.",
-            "whyEn": "vorbehaltlich means subject to: it makes the agreement a condition. ungeachtet means regardless of, unbeschadet without prejudice to."
+            "whyEn": "vorbehaltlich means subject to: it makes the agreement a condition. ungeachtet means regardless of, unbeschadet without prejudice to.",
+            "qEn": "____ der Zustimmung des Vorstands wird der Vertrag zum 1. März wirksam. (= only if the board agrees)"
           },
           "en": {
             "text": "vorbehaltlich der Zustimmung (subject to = only if) · unbeschadet der Rechte Dritter (without prejudice to = these rights remain untouched) · ungeachtet der Einwände (regardless of = although there are objections) · eingedenk der Tatsache, dass … (mindful of — solemn) · entgegen den Erwartungen (contrary to, + Dat) · zugunsten der Klägerin (in favour of, + Gen).",
@@ -3290,7 +3310,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct? (meaning 'according to the report')",
+            "q": "Welcher Satz ist richtig? (Gemeint ist: laut dem Bericht)",
             "options": [
               "Dem Bericht zufolge ist der Umsatz gestiegen.",
               "Zufolge dem Bericht ist der Umsatz gestiegen.",
@@ -3298,7 +3318,8 @@
             ],
             "answer": "Dem Bericht zufolge ist der Umsatz gestiegen.",
             "why": "Im Sinn von „wie … sagt“ folgt zufolge seinem Nomen, das im Dativ steht.",
-            "whyEn": "In the sense 'according to', zufolge follows its noun, which stands in the dative."
+            "whyEn": "In the sense 'according to', zufolge follows its noun, which stands in the dative.",
+            "qEn": "Which sentence is correct? (meaning 'according to the report')"
           },
           "en": {
             "text": "zufolge in the sense ‘according to’ always follows its dative noun: dem Bericht zufolge. ungeachtet may follow its genitive noun (aller Warnungen ungeachtet), gemäß and entgegen their dative noun (den Vorschriften gemäß, allen Prognosen entgegen). The postposed order sounds more formal and puts weight on the noun.",
@@ -3329,7 +3350,7 @@
             }
           ],
           "check": {
-            "q": "'Ungeachtet der Einwände wurde das Gesetz verabschiedet.' Which clause unpacks the phrase?",
+            "q": "„Ungeachtet der Einwände wurde das Gesetz verabschiedet.“ Welcher Nebensatz löst die Wendung auf?",
             "options": [
               "Obwohl es Einwände gab, …",
               "Weil es Einwände gab, …",
@@ -3337,7 +3358,8 @@
             ],
             "answer": "Obwohl es Einwände gab, …",
             "why": "ungeachtet verdichtet eine Einräumung, löst sich also in einen obwohl-Satz auf.",
-            "whyEn": "ungeachtet compresses a concession, so it unpacks into an obwohl-clause."
+            "whyEn": "ungeachtet compresses a concession, so it unpacks into an obwohl-clause.",
+            "qEn": "'Ungeachtet der Einwände wurde das Gesetz verabschiedet.' Which clause unpacks the phrase?"
           },
           "visual": {
             "kind": "pairs",
@@ -3768,7 +3790,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Die Sitzung des Ausschusses findet am Montag statt.",
               "Die Sitzung des Ausschusses erfolgt am Montag.",
@@ -3776,7 +3798,8 @@
             ],
             "answer": "Die Sitzung des Ausschusses findet am Montag statt.",
             "why": "Eine Sitzung ist ein Ereignis, sie verlangt also stattfinden; erfolgen bleibt Vorgängen wie Zahlung oder Prüfung vorbehalten.",
-            "whyEn": "A Sitzung is an event, so it takes stattfinden; erfolgen is reserved for processes such as Zahlung or Prüfung."
+            "whyEn": "A Sitzung is an event, so it takes stattfinden; erfolgen is reserved for processes such as Zahlung or Prüfung.",
+            "qEn": "Which sentence is correct?"
           },
           "visual": {
             "kind": "pairs",
@@ -3863,7 +3886,7 @@
             }
           ],
           "check": {
-            "q": "Which version best breaks the chain „die Kontrolle der Einhaltung der Vorschriften des Hauses“?",
+            "q": "Welche Fassung löst die Kette „die Kontrolle der Einhaltung der Vorschriften des Hauses“ am besten auf?",
             "options": [
               "die Kontrolle der Einhaltung der Hausvorschriften",
               "die Kontrolle der Einhaltung von den Vorschriften des Hauses",
@@ -3871,7 +3894,8 @@
             ],
             "answer": "die Kontrolle der Einhaltung der Hausvorschriften",
             "why": "Das Kompositum Hausvorschriften beseitigt einen Genitiv und lässt zwei übrig, was noch lesbar ist.",
-            "whyEn": "The compound Hausvorschriften removes one genitive and leaves two, which is still readable."
+            "whyEn": "The compound Hausvorschriften removes one genitive and leaves two, which is still readable.",
+            "qEn": "Which version best breaks the chain „die Kontrolle der Einhaltung der Vorschriften des Hauses“?"
           },
           "en": {
             "text": "Two genitives in a row are readable; three are not. Break the chain with a compound (die Daten der Befragung → die Befragungsdaten) or a preposition. Nominal style belongs in headings, minutes and notices; in a paragraph of argument, unpack.",
@@ -4271,7 +4295,7 @@
             }
           ],
           "check": {
-            "q": "„Andernfalls wird ein Zwangsgeld in Höhe von 300 Euro festgesetzt.“ Which of the three questions does this sentence answer?",
+            "q": "„Andernfalls wird ein Zwangsgeld in Höhe von 300 Euro festgesetzt.“ Welche der drei Fragen beantwortet dieser Satz?",
             "options": [
               "Was wirft man mir vor?",
               "Was muss ich bis wann tun?",
@@ -4279,7 +4303,8 @@
             ],
             "answer": "Was passiert sonst?",
             "why": "andernfalls leitet die Folge ein, wenn du nicht nachkommst, antwortet also auf „Was passiert sonst?“.",
-            "whyEn": "andernfalls introduces the consequence if you do not comply, so it answers 'Was passiert sonst?'."
+            "whyEn": "andernfalls introduces the consequence if you do not comply, so it answers 'Was passiert sonst?'.",
+            "qEn": "„Andernfalls wird ein Zwangsgeld in Höhe von 300 Euro festgesetzt.“ Which of the three questions does this sentence answer?"
           },
           "visual": {
             "kind": "moves",
@@ -4895,7 +4920,7 @@
             }
           ],
           "check": {
-            "q": "Which phrase is correct?",
+            "q": "Welche Wendung ist richtig?",
             "options": [
               "mit einer Tasse heißem Kaffee",
               "mit einer Tasse heißen Kaffee",
@@ -4903,7 +4928,8 @@
             ],
             "answer": "mit einer Tasse heißem Kaffee",
             "why": "Der Stoff stimmt mit dem Maßnomen überein: einer Tasse steht im Dativ, also ergibt die starke Dativendung heißem Kaffee.",
-            "whyEn": "The material agrees with the measure noun: einer Tasse is dative, so the strong dative ending gives heißem Kaffee."
+            "whyEn": "The material agrees with the measure noun: einer Tasse is dative, so the strong dative ending gives heißem Kaffee.",
+            "qEn": "Which phrase is correct?"
           },
           "en": {
             "text": "Dates after a weekday: am Montag, dem 3. März (dative apposition) or am Montag, den 3. März (accusative of time) — both are standard. Measures: the material agrees with the measure noun — ein Glas roter Wein (Nom), mit einem Glas rotem Wein (Dat), zwei Kilo frische Äpfel (Akk) — or stands in the elevated genitive: ein Glas roten Weins, zwei Kilo frischer Äpfel. Without an adjective there is no ending: ein Glas Rotwein.",
@@ -5747,7 +5773,7 @@
             }
           ],
           "check": {
-            "q": "Focus on the obligation ('must be checked'): Alle Angaben ____ zu prüfen.",
+            "q": "Betone die Pflicht („muss geprüft werden“): Alle Angaben ____ zu prüfen.",
             "options": [
               "sind",
               "werden",
@@ -5755,7 +5781,8 @@
             ],
             "answer": "sind",
             "why": "Pflicht heißt sein + zu + Infinitiv: Alle Angaben sind zu prüfen = müssen geprüft werden.",
-            "whyEn": "Obligation is sein + zu + infinitive: Alle Angaben sind zu prüfen = müssen geprüft werden."
+            "whyEn": "Obligation is sein + zu + infinitive: Alle Angaben sind zu prüfen = müssen geprüft werden.",
+            "qEn": "Focus on the obligation ('must be checked'): Alle Angaben ____ zu prüfen."
           },
           "visual": {
             "kind": "pairs",
@@ -6114,7 +6141,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Kaum hatte er aufgelegt, da klingelte das Telefon erneut.",
               "Kaum hatte er aufgelegt, das Telefon klingelte erneut.",
@@ -6122,7 +6149,8 @@
             ],
             "answer": "Kaum hatte er aufgelegt, da klingelte das Telefon erneut.",
             "why": "Im kaum-Satz folgt das Verb direkt auf kaum, und der Hauptsatz setzt sein Verb direkt hinter da (oder an den Anfang).",
-            "whyEn": "In the kaum-clause the verb follows kaum directly, and the main clause puts its verb right after da (or first)."
+            "whyEn": "In the kaum-clause the verb follows kaum directly, and the main clause puts its verb right after da (or first).",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "A conditional clause can drop wenn and put the verb first: Hast du Zeit, (dann) komm vorbei. The formal version is Sollten Sie Fragen haben, … . A negative condition becomes an imperative plus sonst / andernfalls. For sudden succession, literary German uses kaum followed directly by the verb, and an optional da: Kaum war er angekommen, da rief er an. A sequence with nachdem can also be split into two main clauses with danach or anschließend.",
@@ -6588,15 +6616,21 @@
             }
           ],
           "check": {
-            "q": "„Seit neunzehn Jahren hing das Bild im Flur.“ How long had the picture been hanging there?",
+            "q": "„Seit neunzehn Jahren hing das Bild im Flur.“ Wie lange hing das Bild schon dort?",
             "options": [
+              "19 Jahre",
+              "90 Jahre",
+              "9 Jahre"
+            ],
+            "answer": "19 Jahre",
+            "why": "neunzehn ist 19 (neunzig ist 90); erfasse Zahlen beim ersten Mal, denn ein literarischer Text wiederholt sie selten.",
+            "whyEn": "neunzehn is 19 (neunzig is 90); catch numbers the first time, because a literary text rarely repeats them.",
+            "qEn": "„Seit neunzehn Jahren hing das Bild im Flur.“ How long had the picture been hanging there?",
+            "optionsEn": [
               "19 years",
               "90 years",
               "9 years"
-            ],
-            "answer": "19 years",
-            "why": "neunzehn ist 19 (neunzig ist 90); erfasse Zahlen beim ersten Mal, denn ein literarischer Text wiederholt sie selten.",
-            "whyEn": "neunzehn is 19 (neunzig is 90); catch numbers the first time, because a literary text rarely repeats them."
+            ]
           },
           "en": {
             "text": "The factual questions come from the first two paragraphs: how long, when, what was packed, what happened at the moves, how Ruth reacted. Note them before the images take over – a literary text rarely repeats its facts.",
@@ -7137,7 +7171,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence belongs at the very end of a review?",
+            "q": "Welcher Satz gehört ganz ans Ende einer Rezension?",
             "options": [
               "Ein Buch, das man gelesen haben sollte.",
               "Die Handlung setzt ein, als der Krieg beginnt.",
@@ -7145,7 +7179,8 @@
             ],
             "answer": "Ein Buch, das man gelesen haben sollte.",
             "why": "Eine Rezension endet mit Urteil und Empfehlung; der Beginn der Handlung und die Perspektive gehören viel weiter nach vorn.",
-            "whyEn": "A review ends with verdict and recommendation; the start of the plot and the perspective belong much earlier."
+            "whyEn": "A review ends with verdict and recommendation; the start of the plot and the perspective belong much earlier.",
+            "qEn": "Which sentence belongs at the very end of a review?"
           },
           "visual": {
             "kind": "moves",
@@ -7798,7 +7833,7 @@
             }
           ],
           "check": {
-            "q": "„Nach drei Stunden Regen war das Picknick ein wenig feucht.“ Which device is „ein wenig feucht“?",
+            "q": "„Nach drei Stunden Regen war das Picknick ein wenig feucht.“ Welches Stilmittel ist „ein wenig feucht“?",
             "options": [
               "Untertreibung",
               "Übertreibung",
@@ -7806,7 +7841,8 @@
             ],
             "answer": "Untertreibung",
             "why": "Drei Stunden Regen durchnässen alles; das „ein wenig feucht“ zu nennen, sagt weit weniger, als gemeint ist.",
-            "whyEn": "Three hours of rain leave everything soaked; calling it a little damp says far less than is meant."
+            "whyEn": "Three hours of rain leave everything soaked; calling it a little damp says far less than is meant.",
+            "qEn": "„Nach drei Stunden Regen war das Picknick ein wenig feucht.“ Which device is „ein wenig feucht“?"
           },
           "en": {
             "text": "„weise“ – the ants are not wise; they failed and call it a decision (irony). „den letzten Teil der Reise“ – the last part is almost all of it (understatement). An interpretation names the word and says what it does.",
@@ -7838,7 +7874,7 @@
             }
           ],
           "check": {
-            "q": "Line endings: Haus – Baum – Maus – Traum. Which rhyme scheme is this?",
+            "q": "Die Zeilen enden auf: Haus – Baum – Maus – Traum. Welches Reimschema ist das?",
             "options": [
               "Kreuzreim",
               "Paarreim",
@@ -7847,7 +7883,8 @@
             ],
             "answer": "Kreuzreim",
             "why": "Haus/Maus und Baum/Traum wechseln sich ab: abab ist ein Kreuzreim.",
-            "whyEn": "Haus/Maus and Baum/Traum alternate: abab is a Kreuzreim."
+            "whyEn": "Haus/Maus and Baum/Traum alternate: abab is a Kreuzreim.",
+            "qEn": "Line endings: Haus – Baum – Maus – Traum. Which rhyme scheme is this?"
           },
           "en": {
             "text": "Mark the last word of every line and give each new sound a letter. Ringelnatz: Ameisen/reisen, Chaussee/weh, weise/Reise = aabbcc (Paarreim), one stanza. Morgenstern: Wiesel/Kiesel/Bachgeriesel = aaa; later the rhymes jump across stanza breaks (ihr – mir – raffinier- – Tier, weshalb – Mondkalb, Stillen – willen), and a word is split at the line end to make a rhyme.",
@@ -7877,7 +7914,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence states a reading, not the device or the form?",
+            "q": "Welcher Satz gibt eine Deutung wieder, weder das Stilmittel noch die Form?",
             "options": [
               "So lässt sich das Gedicht als Spott auf große Pläne deuten.",
               "Das Gedicht besteht aus einer Strophe im Paarreim.",
@@ -7885,7 +7922,8 @@
             ],
             "answer": "So lässt sich das Gedicht als Spott auf große Pläne deuten.",
             "why": "Der dritte Schritt sagt, was das Gedicht bedeutet (als … deuten); die anderen benennen die Form und das Stilmittel.",
-            "whyEn": "The third step says what the poem means (als … deuten); the others name the form and the device."
+            "whyEn": "The third step says what the poem means (als … deuten); the others name the form and the device.",
+            "qEn": "Which sentence states a reading, not the device or the form?"
           },
           "visual": {
             "kind": "moves",
@@ -8086,7 +8124,7 @@
             }
           ],
           "check": {
-            "q": "Er ____ das Manuskript im Zug verloren haben. (He is said to have lost it – people say so.)",
+            "q": "Er ____ das Manuskript im Zug verloren haben. (Man sagt, er habe es im Zug verloren.)",
             "options": [
               "soll",
               "will",
@@ -8094,7 +8132,8 @@
             ],
             "answer": "soll",
             "why": "soll gibt weiter, was andere sagen, ohne dafür einzustehen; will hieße, dass er es selbst behauptet, dürfte wäre deine eigene Schätzung.",
-            "whyEn": "soll passes on what others say without vouching for it; will would mean he claims it himself, dürfte would be your own estimate."
+            "whyEn": "soll passes on what others say without vouching for it; will would mean he claims it himself, dürfte would be your own estimate.",
+            "qEn": "Er ____ das Manuskript im Zug verloren haben. (He is said to have lost it – people say so.)"
           },
           "visual": {
             "kind": "scale",
@@ -8182,7 +8221,7 @@
             }
           ],
           "check": {
-            "q": "Which closing line puts the point into focus?",
+            "q": "Welcher Schlusssatz rückt den Kernpunkt in den Fokus?",
             "options": [
               "Genau darum geht es.",
               "Es geht darum.",
@@ -8190,7 +8229,8 @@
             ],
             "answer": "Genau darum geht es.",
             "why": "Der Punkt steht mit der Fokuspartikel genau im Vorfeld, also behält ihn der Zuhörer als Letztes im Ohr.",
-            "whyEn": "The point stands in the Vorfeld with the focus particle genau, so it is the last thing the listener keeps."
+            "whyEn": "The point stands in the Vorfeld with the focus particle genau, so it is the last thing the listener keeps.",
+            "qEn": "Which closing line puts the point into focus?"
           },
           "en": {
             "text": "Put the point in the Vorfeld with a particle: Gerade das ist die Frage. Genau darum geht es. Allein das zählt. The last sentence of a turn, focused, is what the listener keeps.",
@@ -8357,7 +8397,7 @@
             }
           ],
           "check": {
-            "q": "Which is a steelmanned objection?",
+            "q": "Welcher Einwand ist in seiner stärksten Form formuliert („steelmanned“)?",
             "options": [
               "Der gewichtigste Einwand lautet, dass die Autonomie ausgehöhlt wird.",
               "Manche sagen einfach, sie wollen das nicht.",
@@ -8365,7 +8405,8 @@
             ],
             "answer": "Der gewichtigste Einwand lautet, dass die Autonomie ausgehöhlt wird.",
             "why": "Er nennt den Einwand in seiner stärksten Form und mit seinen eigenen Begriffen.",
-            "whyEn": "It states the objection at its strongest and in its own terms."
+            "whyEn": "It states the objection at its strongest and in its own terms.",
+            "qEn": "Which is a steelmanned objection?"
           },
           "trap": "Wer einen Punkt einräumt, verliert das Argument nicht; wer einen offensichtlichen nicht einräumen will, schon.",
           "visual": {
@@ -8599,7 +8640,7 @@
             }
           ],
           "check": {
-            "q": "Which idiom fits a sober, formal leading article best?",
+            "q": "Welche Redewendung passt am besten in einen nüchternen, förmlichen Leitartikel?",
             "options": [
               "etwas auf die lange Bank schieben",
               "die Flinte ins Korn werfen",
@@ -8607,7 +8648,8 @@
             ],
             "answer": "etwas auf die lange Bank schieben",
             "why": "auf die lange Bank schieben ist neutral bis formell; die anderen beiden sind umgangssprachlich und nur für die Farbe da.",
-            "whyEn": "auf die lange Bank schieben is neutral to formal; the other two are colloquial and used only for colour."
+            "whyEn": "auf die lange Bank schieben is neutral to formal; the other two are colloquial and used only for colour.",
+            "qEn": "Which idiom fits a sober, formal leading article best?"
           },
           "en": {
             "text": "Neutral to formal, fine in essays and commentaries: jemandem den Rang ablaufen, etwas auf die lange Bank schieben, ins Hintertreffen geraten, auf verlorenem Posten stehen, das Kind mit dem Bade ausschütten, sich etwas nicht nehmen lassen, einen Bärendienst erweisen. More colloquial, used in the press for colour: die Flinte ins Korn werfen, etwas aus dem Ärmel schütteln, Oberwasser bekommen. In an academic paper even the neutral ones are used sparingly.",
@@ -9474,7 +9516,7 @@
             }
           ],
           "check": {
-            "q": "How does a Swiss newspaper spell ‘street’?",
+            "q": "Wie schreibt eine Schweizer Zeitung das Wort für „street“?",
             "options": [
               "Strasse",
               "Straße",
@@ -9482,7 +9524,8 @@
             ],
             "answer": "Strasse",
             "why": "Das Schweizer Standarddeutsch verwendet nie ß und schreibt stattdessen ss.",
-            "whyEn": "Swiss Standard German never uses ß and writes ss instead."
+            "whyEn": "Swiss Standard German never uses ß and writes ss instead.",
+            "qEn": "How does a Swiss newspaper spell ‘street’?"
           },
           "en": {
             "text": "In Austria, Switzerland and southern Germany sitzen, stehen and liegen form the perfect with sein: Ich bin gesessen, Das Auto ist vor dem Haus gestanden, Er ist im Bett gelegen. Swiss Standard German writes ss wherever Germany and Austria write ß: Strasse, Grüsse, schliesslich, gross. Some genders differ too: in Austria das Cola and das E-Mail are common, and in Switzerland das Tram.",
@@ -9510,14 +9553,15 @@
             }
           ],
           "check": {
-            "q": "Which line is Swiss Standard German, fit for an official notice?",
+            "q": "Welche Zeile ist Schweizer Standarddeutsch, geeignet für einen amtlichen Aushang?",
             "options": [
               "Bitte lösen Sie vor der Fahrt ein Billett.",
               "Bitte lösed Sie vor de Fahrt es Billett."
             ],
             "answer": "Bitte lösen Sie vor der Fahrt ein Billett.",
             "why": "Billett ist in der Schweiz geschriebener Standard; die Dialektformen lösed, de und es gehören zum gesprochenen Schweizerdeutsch, nicht in formelles Schreiben.",
-            "whyEn": "Billett is written standard in Switzerland; the dialect forms lösed, de and es belong to spoken Swiss German, not to formal writing."
+            "whyEn": "Billett is written standard in Switzerland; the dialect forms lösed, de and es belong to spoken Swiss German, not to formal writing.",
+            "qEn": "Which line is Swiss Standard German, fit for an official notice?"
           },
           "en": {
             "text": "Everything in this quiz is written standard language: it appears in newspapers, laws, school books and official letters in Austria or Switzerland. Dialect is something else — Swiss German dialects (Schweizerdeutsch) and Austrian dialects are spoken varieties you are not expected to write. So Velo and Jänner belong in a formal written text; dialect spellings do not.",
@@ -9970,7 +10014,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Pendel?",
+            "q": "Welcher Artikel passt zu „Pendel“?",
             "options": [
               "das",
               "der",
@@ -9978,7 +10022,8 @@
             ],
             "answer": "das",
             "why": "Pendel ist neutral: das Pendel, Plural die Pendel.",
-            "whyEn": "Pendel is neuter: das Pendel, plural die Pendel."
+            "whyEn": "Pendel is neuter: das Pendel, plural die Pendel.",
+            "qEn": "Which article goes with Pendel?"
           },
           "en": {
             "text": "Two clocks, one last part: die Standuhr and die Sanduhr both end in die Uhr, but das Pendel inside the clock is neuter. And a desk is der Tisch, yet the bureau is der Sekretär, while the counter is die Ladentheke. Learn each word with its own article, never by the meaning.",
@@ -10006,7 +10051,7 @@
             }
           ],
           "check": {
-            "q": "‘the globe’ in German:",
+            "q": "Wie sagt man „the globe“ auf Deutsch?",
             "options": [
               "der Globus",
               "die Globus",
@@ -10014,7 +10059,8 @@
             ],
             "answer": "der Globus",
             "why": "Globus ist maskulin; sein Plural heißt die Globen.",
-            "whyEn": "Globus is masculine; its plural is die Globen."
+            "whyEn": "Globus is masculine; its plural is die Globen.",
+            "qEn": "‘the globe’ in German:"
           },
           "visual": {
             "kind": "blocks",
@@ -10696,7 +10742,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Fischernetz?",
+            "q": "Welcher Artikel passt zu „Fischernetz“?",
             "options": [
               "das",
               "der",
@@ -10704,7 +10750,8 @@
             ],
             "answer": "das",
             "why": "Der letzte Teil ist das Netz, also heißt es das Fischernetz.",
-            "whyEn": "The last part is das Netz, so it is das Fischernetz."
+            "whyEn": "The last part is das Netz, so it is das Fischernetz.",
+            "qEn": "Which article goes with Fischernetz?"
           },
           "en": {
             "text": "Steuer- makes no promise about gender: das Steuerrad (das Rad) and das Steuerhaus (das Haus) are neuter, but on land die Steuer is a tax. Likewise: die Fischkiste, but das Fischernetz. Only the last part counts.",
@@ -10732,7 +10779,7 @@
             }
           ],
           "check": {
-            "q": "‘the anchor’ in German:",
+            "q": "Wie sagt man „the anchor“ auf Deutsch?",
             "options": [
               "der Anker",
               "die Anker",
@@ -10740,7 +10787,8 @@
             ],
             "answer": "der Anker",
             "why": "Anker ist maskulin; der Plural sieht genauso aus: die Anker.",
-            "whyEn": "Anker is masculine; the plural is the same: die Anker."
+            "whyEn": "Anker is masculine; the plural is the same: die Anker.",
+            "qEn": "‘the anchor’ in German:"
           },
           "en": {
             "text": "Things in -er that work or hold something tend to be masculine here: der Poller, der Fender, der Anker, der Kutter, der Eimer, der Kanister. Read each label aloud with its article — the blue ticks pile up along the quay edge.",
@@ -11528,7 +11576,7 @@
           ],
           "trap": "Komposita sind ein Wort: Tiefschlafphasen, Stichprobengröße, Ausgangswerte, Mittagsschlaf. Ein Leerzeichen darin ist der häufigste Diktatfehler in diesem Abschnitt.",
           "check": {
-            "q": "Which is written correctly?",
+            "q": "Was ist richtig geschrieben?",
             "options": [
               "die Stichprobengröße",
               "die Stichproben Größe",
@@ -11536,7 +11584,8 @@
             ],
             "answer": "die Stichprobengröße",
             "why": "Ein deutsches Kompositum ist ein Wort, ohne Leerzeichen und ohne Bindestrich.",
-            "whyEn": "A German compound noun is one word, no space and no hyphen."
+            "whyEn": "A German compound noun is one word, no space and no hyphen.",
+            "qEn": "Which is written correctly?"
           },
           "en": {
             "text": "Where speech says “man festigt, was man neu gelernt hat”, the abstract says die Festigung neu erworbenen Wissens. The noun group carries a genitive attribute (erworbenen Wissens, Erwachsener) or a prepositional one (die Wiedergabe von Vokabeln, die Übertragbarkeit auf den Spracherwerb). When you take it down, the capital letters are yours to place: every nominalised verb is a noun.",

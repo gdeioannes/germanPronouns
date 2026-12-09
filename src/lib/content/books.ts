@@ -122,19 +122,33 @@ const B2_EARLIER_6: BookPrinting[] = [...B2_EARLIER, { n: GUIDED_B2.n, date: GUI
 const B2_1_EARLIER_7: BookPrinting[] = [...B2_EARLIER_6, { n: REVISED_B2.n, date: REVISED_B2.date, pages: 174, note: REVISED_B2.note }];
 const C1_EARLIER_6: BookPrinting[] = [...C1_EARLIER, { n: GUIDED_C1.n, date: GUIDED_C1.date, pages: 174, note: GUIDED_C1.note }];
 
+/** B1.1 to C2.2, 9 December 2026: the old documents in Fraktur, handwriting or tiny print are typed out under their photo. */
+const TRANSCRIPT_NOTE = tk('Old documents in Fraktur or handwriting are now typed out under the photo.');
+// Spelled out per group, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const TRANSCRIPT_B1 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-09', note: TRANSCRIPT_NOTE };
+const TRANSCRIPT_B2_1 = { n: 8, label: '8. Auflage, Dezember 2026', date: '2026-12-09', note: TRANSCRIPT_NOTE };
+const TRANSCRIPT_B2_2 = { n: 7, label: '7. Auflage, Dezember 2026', date: '2026-12-09', note: TRANSCRIPT_NOTE };
+const TRANSCRIPT_C1 = { n: 7, label: '7. Auflage, Dezember 2026', date: '2026-12-09', note: TRANSCRIPT_NOTE };
+const TRANSCRIPT_C2 = { n: 6, label: '6. Auflage, Dezember 2026', date: '2026-12-09', note: TRANSCRIPT_NOTE };
+const B1_EARLIER_6: BookPrinting[] = [...B1_EARLIER_5, { n: REVISED_B1.n, date: REVISED_B1.date, pages: 174, note: REVISED_B1.note }];
+const B2_1_EARLIER_8: BookPrinting[] = [...B2_1_EARLIER_7, { n: MAX_B2_1.n, date: MAX_B2_1.date, pages: 174, note: MAX_B2_1.note }];
+const B2_2_EARLIER_7: BookPrinting[] = [...B2_EARLIER_6, { n: REVISED_B2.n, date: REVISED_B2.date, pages: 174, note: REVISED_B2.note }];
+const C1_EARLIER_7: BookPrinting[] = [...C1_EARLIER_6, { n: REVISED_C1.n, date: REVISED_C1.date, pages: 174, note: REVISED_C1.note }];
+const C2_EARLIER_6: BookPrinting[] = [...C2_EARLIER, { n: GUIDED_C2.n, date: GUIDED_C2.date, pages: 174, note: GUIDED_C2.note }];
+
 export const BOOKS: BookEntry[] = [
 	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: REVISED_A1, earlier: A1_EARLIER_7, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
 	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 174, edition: REVISED_A1, earlier: A1_EARLIER_7, local: { tr: 50, ar: 53, uk: 51, fr: 50, es: 50 } },
 	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 174, edition: REVISED_A2, earlier: A2_EARLIER_6, local: { tr: 48, ar: 50, uk: 49, fr: 48, es: 48 } },
 	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: REVISED_A2, earlier: A2_EARLIER_6, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
-	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 46, pages: 174, edition: REVISED_B1, earlier: B1_EARLIER_5 },
-	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: REVISED_B1, earlier: B1_EARLIER_5 },
-	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 44, pages: 174, edition: MAX_B2_1, earlier: B2_1_EARLIER_7 },
-	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 46, pages: 174, edition: REVISED_B2, earlier: B2_EARLIER_6 },
-	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 47, pages: 174, edition: REVISED_C1, earlier: C1_EARLIER_6 },
-	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 45, pages: 174, edition: REVISED_C1, earlier: C1_EARLIER_6 },
-	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 44, pages: 174, edition: GUIDED_C2, earlier: C2_EARLIER },
-	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 44, pages: 174, edition: GUIDED_C2, earlier: C2_EARLIER }
+	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 46, pages: 174, edition: TRANSCRIPT_B1, earlier: B1_EARLIER_6 },
+	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: TRANSCRIPT_B1, earlier: B1_EARLIER_6 },
+	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 44, pages: 174, edition: TRANSCRIPT_B2_1, earlier: B2_1_EARLIER_8 },
+	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 46, pages: 174, edition: TRANSCRIPT_B2_2, earlier: B2_2_EARLIER_7 },
+	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 47, pages: 174, edition: TRANSCRIPT_C1, earlier: C1_EARLIER_7 },
+	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 45, pages: 174, edition: TRANSCRIPT_C1, earlier: C1_EARLIER_7 },
+	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 44, pages: 174, edition: TRANSCRIPT_C2, earlier: C2_EARLIER_6 },
+	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 44, pages: 174, edition: TRANSCRIPT_C2, earlier: C2_EARLIER_6 }
 ];
 
 /** The length of a book that names no `pages` of its own. */

@@ -361,7 +361,7 @@
           ],
           "trap": "dürfte heißt hier nicht „hätte die Erlaubnis“, sondern „wahrscheinlich“; könnte bezeichnet keine Fähigkeit, sondern eine Möglichkeit. Subjektiv gemeint ist es, wenn danach sein, haben oder ein Zustand folgt und niemandem etwas erlaubt wird.",
           "check": {
-            "q": "His car is outside and the office light is on. You are almost certain: Er ____ im Büro sein.",
+            "q": "Sein Auto steht draußen und im Büro brennt Licht. Du bist dir fast sicher: Er ____ im Büro sein.",
             "options": [
               "muss",
               "könnte",
@@ -369,7 +369,8 @@
             ],
             "answer": "muss",
             "why": "muss steht ganz oben auf der Sicherheitsskala (etwa 95 %); könnte heißt nur „möglicherweise“, und kann nicht schließt es aus.",
-            "whyEn": "muss sits at the top of the certainty scale (about 95 %); könnte only means 'might', and kann nicht rules it out."
+            "whyEn": "muss sits at the top of the certainty scale (about 95 %); könnte only means 'might', and kann nicht rules it out.",
+            "qEn": "His car is outside and the office light is on. You are almost certain: Er ____ im Büro sein."
           },
           "visual": {
             "kind": "scale",
@@ -434,7 +435,7 @@
             }
           ],
           "check": {
-            "q": "His coat is gone, so you infer he left early: Er muss früher gegangen ____.",
+            "q": "Sein Mantel ist weg, also schließt du daraus, dass er früher gegangen ist: Er muss früher gegangen ____.",
             "options": [
               "sein",
               "haben",
@@ -442,7 +443,8 @@
             ],
             "answer": "sein",
             "why": "Eine Vermutung über die Vergangenheit besteht aus Modalverb + Partizip II + Hilfsverb im Infinitiv; gehen bildet das Perfekt mit sein, also gegangen sein.",
-            "whyEn": "A past supposition is modal + Partizip II + the auxiliary in the infinitive; gehen forms its perfect with sein, so it is gegangen sein."
+            "whyEn": "A past supposition is modal + Partizip II + the auxiliary in the infinitive; gehen forms its perfect with sein, so it is gegangen sein.",
+            "qEn": "His coat is gone, so you infer he left early: Er muss früher gegangen ____."
           },
           "visual": {
             "kind": "bracket",
@@ -722,7 +724,7 @@
           ],
           "trap": "Eine Abschwächung genügt: „Vermutlich dürfte das stimmen“ sagt zweimal „wahrscheinlich“. Nimm das Adverb (vermutlich) oder das Modalverb (dürfte), nicht beides.",
           "check": {
-            "q": "Which sentence uses exactly one hedge, as it should?",
+            "q": "Welcher Satz enthält genau eine Abschwächung, wie es sein soll?",
             "options": [
               "Das dürfte kaum zutreffen.",
               "Vermutlich dürfte das kaum zutreffen.",
@@ -730,7 +732,8 @@
             ],
             "answer": "Das dürfte kaum zutreffen.",
             "why": "Das Modalverb im Konjunktiv dürfte schwächt die Behauptung schon ab; vermutlich oder vielleicht dazu sagt zweimal „wahrscheinlich“ und macht sie schwach.",
-            "whyEn": "The Konjunktiv modal dürfte already softens the claim; adding vermutlich or vielleicht says 'probably' twice and weakens it."
+            "whyEn": "The Konjunktiv modal dürfte already softens the claim; adding vermutlich or vielleicht says 'probably' twice and weakens it.",
+            "qEn": "Which sentence uses exactly one hedge, as it should?"
           },
           "visual": {
             "kind": "scale",
@@ -961,7 +964,7 @@
             }
           ],
           "check": {
-            "q": "Es wäre klüger ____, den Vertrag vorher zu lesen. (It would have been wiser to read the contract first.)",
+            "q": "Es wäre klüger ____, den Vertrag vorher zu lesen. (Es war klüger, den Vertrag vorher zu lesen, aber man hat es nicht getan.)",
             "options": [
               "gewesen",
               "geworden",
@@ -969,7 +972,8 @@
             ],
             "answer": "gewesen",
             "why": "Die abschwächende Formel heißt Es wäre besser / klüger gewesen, … zu …: wäre plus gewesen rückt sie in die Vergangenheit.",
-            "whyEn": "The softening frame is Es wäre besser / klüger gewesen, … zu …: wäre plus gewesen moves it into the past."
+            "whyEn": "The softening frame is Es wäre besser / klüger gewesen, … zu …: wäre plus gewesen moves it into the past.",
+            "qEn": "Es wäre klüger ____, den Vertrag vorher zu lesen. (It would have been wiser to read the contract first.)"
           },
           "en": {
             "text": "An Ihrer / deiner Stelle hätte ich … · Es wäre besser / ratsam / sinnvoll / klüger gewesen, … zu … · Ich hätte (mir) mehr erwartet / gewünscht · Vielleicht hätte man … sollen. The impersonal man and the wäre-frame keep the criticism off the person.",
@@ -1040,7 +1044,7 @@
             }
           ],
           "check": {
-            "q": "'Die Rechnung hätte früher bezahlt werden müssen;' Which second half adds the recommendation?",
+            "q": "„Die Rechnung hätte früher bezahlt werden müssen;“ Welche zweite Satzhälfte fügt eine Empfehlung für die Zukunft hinzu?",
             "options": [
               "künftig sollten wir Zahlungen sofort anweisen.",
               "damals hätten wir Zahlungen sofort anweisen sollen.",
@@ -1048,7 +1052,8 @@
             ],
             "answer": "künftig sollten wir Zahlungen sofort anweisen.",
             "why": "Die Kritik blickt mit hätte … müssen zurück; die Empfehlung blickt mit künftig plus sollten nach vorn.",
-            "whyEn": "The criticism looks back with hätte … müssen; the recommendation looks forward with künftig plus sollten."
+            "whyEn": "The criticism looks back with hätte … müssen; the recommendation looks forward with künftig plus sollten.",
+            "qEn": "'Die Rechnung hätte früher bezahlt werden müssen;' Which second half adds the recommendation?"
           },
           "visual": {
             "kind": "pairs",
@@ -1914,7 +1919,7 @@
             }
           ],
           "check": {
-            "q": "People say the new museum is wonderful: Das neue Museum ____ wunderbar sein.",
+            "q": "Man sagt, das neue Museum sei wunderbar: Das neue Museum ____ wunderbar sein.",
             "options": [
               "soll",
               "will",
@@ -1922,7 +1927,8 @@
             ],
             "answer": "soll",
             "why": "sollen gibt wieder, was andere sagen (= man sagt); muss wäre deine eigene Schlussfolgerung, und ein Museum kann nichts über sich selbst behaupten.",
-            "whyEn": "sollen reports what others say (= man sagt); muss would be your own conclusion, and a museum can't claim anything about itself."
+            "whyEn": "sollen reports what others say (= man sagt); muss would be your own conclusion, and a museum can't claim anything about itself.",
+            "qEn": "People say the new museum is wonderful: Das neue Museum ____ wunderbar sein."
           },
           "en": {
             "text": "Er soll sehr reich sein. Das Medikament soll gut wirken. Der Chef soll die Firma verkaufen wollen (reportedly wants to). Past: Sie soll den Unfall gesehen haben. Er soll als Kind in Wien gelebt haben. = Man sagt / Es heißt / Angeblich …",
@@ -1953,7 +1959,7 @@
           ],
           "trap": "„Er will gewonnen haben“ drückt keinen Wunsch aus. Mit einem Infinitiv der Vergangenheit bedeutet wollen fast immer „behaupten“. Achte auf die Form.",
           "check": {
-            "q": "The pupil claims he did his homework (you doubt it): Er ____ die Hausaufgaben gemacht haben.",
+            "q": "Der Schüler behauptet, er habe die Hausaufgaben gemacht (du zweifelst daran): Er ____ die Hausaufgaben gemacht haben.",
             "options": [
               "will",
               "soll",
@@ -1961,7 +1967,8 @@
             ],
             "answer": "will",
             "why": "wollen + Infinitiv der Vergangenheit gibt eine Behauptung des Subjekts über sich selbst wieder, mit Abstand des Sprechers; soll hieße, dass andere es sagen.",
-            "whyEn": "wollen + past infinitive relays a claim the subject makes about himself, with the speaker's distance; soll would mean other people say so."
+            "whyEn": "wollen + past infinitive relays a claim the subject makes about himself, with the speaker's distance; soll would mean other people say so.",
+            "qEn": "The pupil claims he did his homework (you doubt it): Er ____ die Hausaufgaben gemacht haben."
           },
           "en": {
             "text": "Sie will den Unfall gesehen haben. Er will von nichts gewusst haben. Der Zeuge will den Täter erkannt haben. Niemand will etwas gehört haben. The subject makes the claim; wollen signals the speaker's distance.",
@@ -1993,7 +2000,7 @@
             }
           ],
           "check": {
-            "q": "Reportedly the bridge was built in 1890: Die Brücke soll 1890 gebaut ____ sein.",
+            "q": "Angeblich wurde die Brücke 1890 gebaut: Die Brücke soll 1890 gebaut ____ sein.",
             "options": [
               "worden",
               "geworden",
@@ -2001,7 +2008,8 @@
             ],
             "answer": "worden",
             "why": "Der Infinitiv des Passivs der Vergangenheit lautet Partizip II + worden + sein: gebaut worden sein. geworden gibt es nur bei werden als Vollverb („Arzt geworden“).",
-            "whyEn": "The past passive infinitive is Partizip II + worden + sein: gebaut worden sein. geworden is only for werden as a full verb ('become')."
+            "whyEn": "The past passive infinitive is Partizip II + worden + sein: gebaut worden sein. geworden is only for werden as a full verb ('become').",
+            "qEn": "Reportedly the bridge was built in 1890: Die Brücke soll 1890 gebaut ____ sein."
           },
           "visual": {
             "kind": "pairs",
@@ -2047,7 +2055,7 @@
           ],
           "trap": "Ohne Infinitiv der Vergangenheit ist „Der Minister soll zurücktreten“ mehrdeutig und meist objektiv gemeint: Jemand fordert seinen Rücktritt. Für das Gerücht nimm den Infinitiv der Vergangenheit (soll zurückgetreten sein) oder soll … wollen (soll zurücktreten wollen).",
           "check": {
-            "q": "Es heißt, die Firma sei verkauft worden. Which sentence says the same?",
+            "q": "Es heißt, die Firma sei verkauft worden. Welcher Satz sagt das Gleiche?",
             "options": [
               "Die Firma soll verkauft worden sein.",
               "Die Firma will verkauft worden sein.",
@@ -2055,7 +2063,8 @@
             ],
             "answer": "Die Firma soll verkauft worden sein.",
             "why": "Es heißt + Konjunktiv I und subjektives sollen geben beide Hörensagen wieder; muss wäre eine Schlussfolgerung und will eine Behauptung der Firma selbst.",
-            "whyEn": "Es heißt + Konjunktiv I and subjective sollen both report hearsay; muss would be an inference and will a claim by the company itself."
+            "whyEn": "Es heißt + Konjunktiv I and subjective sollen both report hearsay; muss would be an inference and will a claim by the company itself.",
+            "qEn": "Es heißt, die Firma sei verkauft worden. Which sentence says the same?"
           },
           "en": {
             "text": "Man sagt, er sei reich = Er soll reich sein. The reported-speech Konjunktiv and subjective sollen do the same work; sollen is shorter and works without an introducing verb. Both belong to the journalist's toolbox.",
@@ -2348,7 +2357,7 @@
           ],
           "trap": "Nicht „Er hat im Ausland verbringen können“: Das ist eine tatsächliche Fähigkeit (er war dazu in der Lage). Die Vermutung braucht den Infinitiv II.",
           "check": {
-            "q": "It is possible that he was a diplomat. → Er könnte Diplomat ____.",
+            "q": "Vielleicht war er Diplomat. → Er könnte Diplomat ____.",
             "options": [
               "gewesen sein",
               "sein gewesen",
@@ -2357,7 +2366,8 @@
             ],
             "answer": "gewesen sein",
             "why": "Eine Vermutung über die Vergangenheit lässt das Modalverb in der Gegenwart und setzt Partizip II + sein ans Ende: gewesen sein (sein bildet das Perfekt mit sein).",
-            "whyEn": "A guess about the past keeps the modal now and puts Partizip II + sein at the end: gewesen sein (sein takes sein)."
+            "whyEn": "A guess about the past keeps the modal now and puts Partizip II + sein at the end: gewesen sein (sein takes sein).",
+            "qEn": "It is possible that he was a diplomat. → Er könnte Diplomat ____."
           },
           "en": {
             "text": "The supposition is made now, about then: the modal stays in the present (or the Konjunktiv II for dürfte / könnte), and the past moves into the infinitive — Partizip II + haben / sein at the very end.",
@@ -2509,7 +2519,7 @@
           ],
           "trap": "Derselbe Stamm kann gegensätzliche Bedeutungen tragen: verlaufen = ablaufen (Die Sitzung verlief gut) und sich verlaufen = sich verirren. Das Reflexivpronomen entscheidet.",
           "check": {
-            "q": "Ohne Karte haben wir uns im Wald ____. (Without a map we got lost in the forest.)",
+            "q": "Ohne Karte haben wir uns im Wald ____. (Wir haben den Weg verloren.)",
             "options": [
               "verlaufen",
               "erlaufen",
@@ -2518,7 +2528,8 @@
             ],
             "answer": "verlaufen",
             "why": "ver- kann „falsch“ bedeuten, und mit dem Reflexivpronomen heißt sich verlaufen: sich verirren.",
-            "whyEn": "ver- can mean 'wrongly', and with the reflexive sich verlaufen means to get lost."
+            "whyEn": "ver- can mean 'wrongly', and with the reflexive sich verlaufen means to get lost.",
+            "qEn": "Ohne Karte haben wir uns im Wald ____. (Without a map we got lost in the forest.)"
           },
           "visual": {
             "kind": "blocks",
@@ -2593,7 +2604,7 @@
             }
           ],
           "check": {
-            "q": "Das Glas ist auf den Boden gefallen und ____. (The glass fell to the floor and shattered.)",
+            "q": "Das Glas ist auf den Boden gefallen und ____. (Es ist in Stücke gegangen.)",
             "options": [
               "zerbrochen",
               "entbrochen",
@@ -2601,7 +2612,8 @@
             ],
             "answer": "zerbrochen",
             "why": "zer- bedeutet, dass etwas auseinanderfällt oder zerstört wird: zerbrechen, zerreißen, zerstören.",
-            "whyEn": "zer- means falling apart or being destroyed: zerbrechen, zerreißen, zerstören."
+            "whyEn": "zer- means falling apart or being destroyed: zerbrechen, zerreißen, zerstören.",
+            "qEn": "Das Glas ist auf den Boden gefallen und ____. (The glass fell to the floor and shattered.)"
           },
           "visual": {
             "kind": "blocks",
@@ -2673,7 +2685,7 @@
             }
           ],
           "check": {
-            "q": "Der Dieb ist der Polizei ____. (The thief escaped from the police.)",
+            "q": "Der Dieb ist der Polizei ____. (Er ist ihr gelungen zu fliehen.)",
             "options": [
               "entkommen",
               "geentkommen",
@@ -2681,7 +2693,8 @@
             ],
             "answer": "entkommen",
             "why": "ent- ist ein untrennbares, unbetontes Präfix, also nimmt das Partizip überhaupt kein ge-.",
-            "whyEn": "ent- is an inseparable, unstressed prefix, so the participle takes no ge- at all."
+            "whyEn": "ent- is an inseparable, unstressed prefix, so the participle takes no ge- at all.",
+            "qEn": "Der Dieb ist der Polizei ____. (The thief escaped from the police.)"
           },
           "en": {
             "text": "beANTwortet, verLAUfen, erREICHT, entKOMmen, zerBROchen, missverSTANden. If you hear stress on the first syllable (ÁNgekommen), it's a separable prefix and takes ge-.",
@@ -2921,7 +2934,7 @@
             }
           ],
           "check": {
-            "q": "A feature ends: '… doch wer den Laden im nächsten Jahr übernimmt, weiß noch niemand.' Which question does this line answer?",
+            "q": "Ein Bericht endet mit dem Satz: „… doch wer den Laden im nächsten Jahr übernimmt, weiß noch niemand.“ Welche Frage beantwortet dieser Satz?",
             "options": [
               "Welches Problem bleibt offen?",
               "Wann wurde der Laden gegründet?",
@@ -2929,7 +2942,8 @@
             ],
             "answer": "Welches Problem bleibt offen?",
             "why": "Features schließen beim ungelösten Problem, hier bei der Frage, wer den Laden übernimmt; die letzten Zeilen beantworten also die Frage nach dem offenen Problem.",
-            "whyEn": "Features close on the unsolved problem, here who will take over the shop, so the last lines answer the question about the open problem."
+            "whyEn": "Features close on the unsolved problem, here who will take over the shop, so the last lines answer the question about the open problem.",
+            "qEn": "A feature ends: '… doch wer den Laden im nächsten Jahr übernimmt, weiß noch niemand.' Which question does this line answer?"
           },
           "en": {
             "text": "Features move from scene to people to expert, and close on the unsolved problem. \"Welche Sorge …?\" and \"Welches Problem …?\" are answered in the last thirty seconds.",
@@ -2989,7 +3003,7 @@
           ],
           "trap": "Markier nicht stimmt nicht, nur weil die Sprecherin skeptisch klingt. Skepsis ohne Aussage bleibt nicht gesagt.",
           "check": {
-            "q": "She says: „Ob das Programm verlängert wird, kann ich nicht sagen.“ Statement: ‘The programme will be extended.’",
+            "q": "Sie sagt: „Ob das Programm verlängert wird, kann ich nicht sagen.“ Aussage: „Das Programm wird verlängert.“",
             "options": [
               "stimmt",
               "stimmt nicht",
@@ -2997,7 +3011,8 @@
             ],
             "answer": "nicht gesagt",
             "why": "Sie lässt die Frage offen und bestreitet nichts, also ist die Aussage nicht gesagt.",
-            "whyEn": "She leaves the question open and denies nothing, so the statement is not said."
+            "whyEn": "She leaves the question open and denies nothing, so the statement is not said.",
+            "qEn": "She says: „Ob das Programm verlängert wird, kann ich nicht sagen.“ Statement: ‘The programme will be extended.’"
           },
           "visual": {
             "kind": "tree",
@@ -3047,7 +3062,7 @@
             }
           ],
           "check": {
-            "q": "She says: „Die Maßnahme wirkt, allerdings nur in der Innenstadt.“ Statement: ‘The measure works everywhere in the city.’",
+            "q": "Sie sagt: „Die Maßnahme wirkt, allerdings nur in der Innenstadt.“ Aussage: „Die Maßnahme wirkt überall in der Stadt.“",
             "options": [
               "stimmt",
               "stimmt nicht",
@@ -3055,7 +3070,8 @@
             ],
             "answer": "stimmt nicht",
             "why": "allerdings nur beschränkt die Behauptung auf die Innenstadt, und das widerspricht „überall“.",
-            "whyEn": "allerdings nur limits the claim to the city centre, which contradicts ‘everywhere’."
+            "whyEn": "allerdings nur limits the claim to the city centre, which contradicts ‘everywhere’.",
+            "qEn": "She says: „Die Maßnahme wirkt, allerdings nur in der Innenstadt.“ Statement: ‘The measure works everywhere in the city.’"
           },
           "en": {
             "text": "zumindest auf dem Papier (only on paper) · allerdings weniger (less) · solange (only as long as) · ich will nicht behaupten, dass … (I am not claiming). Each qualifier limits or reverses a claim, and the statement is built on exactly that limit.",
@@ -3083,7 +3099,7 @@
             }
           ],
           "check": {
-            "q": "She says: „Die ersten Zahlen deuten auf einen Rückgang hin.“ Statement: ‘It has been proven that the numbers have fallen.’",
+            "q": "Sie sagt: „Die ersten Zahlen deuten auf einen Rückgang hin.“ Aussage: „Es ist bewiesen, dass die Zahlen gesunken sind.“",
             "options": [
               "stimmt",
               "stimmt nicht",
@@ -3091,7 +3107,8 @@
             ],
             "answer": "nicht gesagt",
             "why": "Ein Hinweis ist kein Beweis, und sie bestreitet es auch nicht; die Behauptung eines Beweises kommt schlicht nicht vor.",
-            "whyEn": "An indication is not proof, and she does not deny it either; the claim of proof is simply not made."
+            "whyEn": "An indication is not proof, and she does not deny it either; the claim of proof is simply not made.",
+            "qEn": "She says: „Die ersten Zahlen deuten auf einen Rückgang hin.“ Statement: ‘It has been proven that the numbers have fallen.’"
           },
           "en": {
             "text": "If you catch yourself thinking \"that is probably true\", stop: the question is whether SHE said it. Encouraging is not proven; high acceptance under a condition is not general approval.",
@@ -3616,14 +3633,15 @@
             }
           ],
           "check": {
-            "q": "Which sentence says that the ferryman took the travellers across the river?",
+            "q": "Welcher Satz sagt, dass der Fährmann die Reisenden ans andere Ufer gebracht hat?",
             "options": [
               "Der Fährmann setzte die Reisenden über.",
               "Der Fährmann übersetzte die Reisenden."
             ],
             "answer": "Der Fährmann setzte die Reisenden über.",
             "why": "Das Übersetzen mit der Fähre ist eine echte Bewegung, also ist übersetzen hier trennbar; das untrennbare übersetzen heißt, in eine andere Sprache zu bringen.",
-            "whyEn": "Ferrying across is a physical movement, so übersetzen is separable here; the inseparable übersetzen means to translate."
+            "whyEn": "Ferrying across is a physical movement, so übersetzen is separable here; the inseparable übersetzen means to translate.",
+            "qEn": "Which sentence says that the ferryman took the travellers across the river?"
           },
           "visual": {
             "kind": "pairs",
@@ -3824,7 +3842,7 @@
             }
           ],
           "check": {
-            "q": "Überall liegen Scherben. Your own conclusion, and you are certain: Jemand ____ eine Vase fallen gelassen haben.",
+            "q": "Überall liegen Scherben. Das ist dein eigener Schluss, und du bist sicher: Jemand ____ eine Vase fallen gelassen haben.",
             "options": [
               "muss",
               "soll",
@@ -3832,7 +3850,8 @@
             ],
             "answer": "muss",
             "why": "Für deine eigene, fast sichere Schlussfolgerung nimm muss + Infinitiv II; soll gibt wieder, was andere sagen, und will eine Behauptung über sich selbst.",
-            "whyEn": "For your own near-certain conclusion use muss + Infinitiv II; soll reports what others say and will reports a self-claim."
+            "whyEn": "For your own near-certain conclusion use muss + Infinitiv II; soll reports what others say and will reports a self-claim.",
+            "qEn": "Überall liegen Scherben. Your own conclusion, and you are certain: Jemand ____ eine Vase fallen gelassen haben."
           },
           "en": {
             "text": "Nasse Straße → Es muss geregnet haben. Kein Auto → Er könnte verreist sein. Volle Mailbox → Er dürfte länger weg sein. Match the modal to how sure the evidence makes you.",
@@ -4089,7 +4108,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence fits a formal report to the city council?",
+            "q": "Welcher Satz passt in einen förmlichen Bericht an den Stadtrat?",
             "options": [
               "Die Studie hat die Debatte ins Rollen gebracht.",
               "Das ist nicht mein Bier.",
@@ -4097,7 +4116,8 @@
             ],
             "answer": "Die Studie hat die Debatte ins Rollen gebracht.",
             "why": "etwas ins Rollen bringen ist in formellen Texten unbedenklich; nicht mein Bier und aus allen Wolken fallen sind umgangssprachlich.",
-            "whyEn": "etwas ins Rollen bringen is safe in formal writing; nicht mein Bier and aus allen Wolken fallen are colloquial."
+            "whyEn": "etwas ins Rollen bringen is safe in formal writing; nicht mein Bier and aus allen Wolken fallen are colloquial.",
+            "qEn": "Which sentence fits a formal report to the city council?"
           },
           "en": {
             "text": "Safe in formal speech and writing: etwas auf den Punkt bringen, den Nagel auf den Kopf treffen, etwas ins Rollen bringen, auf die lange Bank schieben, Öl ins Feuer gießen. Colloquial: das ist nicht mein Bier, ins Fettnäpfchen treten, aus allen Wolken fallen. One idiom per talk, well placed, reads as command; three read as showing off.",
@@ -4488,7 +4508,7 @@
             }
           ],
           "check": {
-            "q": "An expert writes: 'Der Eintritt ist nicht das Problem – viele Ausstellungen sind schlicht langweilig geworden.' Which one-line summary fits?",
+            "q": "Ein Experte schreibt: „Der Eintritt ist nicht das Problem – viele Ausstellungen sind schlicht langweilig geworden.“ Welche Zusammenfassung in einer Zeile passt?",
             "options": [
               "Inhalte wichtiger als Preis",
               "Eintritt sofort abschaffen",
@@ -4496,7 +4516,8 @@
             ],
             "answer": "Inhalte wichtiger als Preis",
             "why": "Der Preis wird abgetan und die Qualität der Ausstellungen verantwortlich gemacht, die Kernhaltung lautet also: Der Inhalt zählt mehr als der Preis.",
-            "whyEn": "The price is dismissed and the quality of the exhibitions blamed, so the core stance is: content matters more than the price."
+            "whyEn": "The price is dismissed and the quality of the exhibitions blamed, so the core stance is: content matters more than the price.",
+            "qEn": "An expert writes: 'Der Eintritt ist nicht das Problem – viele Ausstellungen sind schlicht langweilig geworden.' Which one-line summary fits?"
           },
           "en": {
             "text": "A: Publikum bleibt gleich → Vermittlung. B: eigene Erfahrung, Erstbesucher verdoppelt → Ausgleich. C: Preis zweitrangig → Inhalte. D: Einnahmen nötig → Mittelweg. With these in hand, the claims become look-ups.",
@@ -4526,14 +4547,15 @@
           ],
           "trap": "Zwei Personen können dasselbe Thema von entgegengesetzten Enden her berühren; das Verb der Aussage (ersetzen oder verwenden, beschränken oder abschaffen) zeigt dir, wer gemeint ist.",
           "check": {
-            "q": "Claim: 'Wer erklärt, wofür die Einnahmen aus dem Eintritt verwendet werden?' Which statement matches?",
+            "q": "Behauptung: „Wer erklärt, wofür die Einnahmen aus dem Eintritt verwendet werden?“ Welche Aussage passt dazu?",
             "options": [
               "Mit den Eintrittsgeldern bezahlen wir unsere Restauratoren.",
               "Fehlende Einnahmen ersetzen wir durch Spenden."
             ],
             "answer": "Mit den Eintrittsgeldern bezahlen wir unsere Restauratoren.",
             "why": "Beide Zeilen handeln von Geld, aber die Aussage fragt, wofür das Geld verwendet wird (verwenden), nicht, wie fehlendes Geld ersetzt wird (ersetzen).",
-            "whyEn": "Both lines talk about money, but the claim asks what the money is used for (verwenden), not how missing money is replaced (ersetzen)."
+            "whyEn": "Both lines talk about money, but the claim asks what the money is used for (verwenden), not how missing money is replaced (ersetzen).",
+            "qEn": "Claim: 'Wer erklärt, wofür die Einnahmen aus dem Eintritt verwendet werden?' Which statement matches?"
           },
           "visual": {
             "kind": "pairs",
@@ -4578,7 +4600,7 @@
             }
           ],
           "check": {
-            "q": "The text says: 'Die meisten Gäste gehen ohnehin regelmäßig ins Museum.' Which claim paraphrases it?",
+            "q": "Im Text steht: „Die meisten Gäste gehen ohnehin regelmäßig ins Museum.“ Welche Behauptung gibt das mit anderen Worten wieder?",
             "options": [
               "Die meisten Gäste sind sowieso Stammbesucher.",
               "Die meisten Gäste kommen zum ersten Mal.",
@@ -4586,7 +4608,8 @@
             ],
             "answer": "Die meisten Gäste sind sowieso Stammbesucher.",
             "why": "ohnehin = sowieso, und regelmäßig gehen = Stammbesucher sein; die Aussage sagt dasselbe mit anderen Worten.",
-            "whyEn": "ohnehin = sowieso, and regelmäßig gehen = Stammbesucher sein; the claim says the same thing in different words."
+            "whyEn": "ohnehin = sowieso, and regelmäßig gehen = Stammbesucher sein; the claim says the same thing in different words.",
+            "qEn": "The text says: 'Die meisten Gäste gehen ohnehin regelmäßig ins Museum.' Which claim paraphrases it?"
           },
           "en": {
             "text": "nebensächlich = zweitrangig · ausgleichen = ersetzen / kompensieren · Erstbesucher = Menschen, die zum ersten Mal kommen · Vermittlung = Bildungsarbeit · ohnehin kulturaffin = gehen sowieso ins Museum · langweilig geworden = Qualität des Angebots. The claims are paraphrases, never quotations.",
@@ -4738,7 +4761,7 @@
           ],
           "trap": "Das Englische duldet es, wenn ein Nomen sich wiederholt; deutsche Prosa erwartet Abwechslung (Synonym, Hyperonym, also Oberbegriff, oder Pronomen). Drei Sätze, die mit „Das Gesetz“ beginnen, wirken unbeholfen.",
           "check": {
-            "q": "'Der Konzern hat in Leipzig ein neues Werk eröffnet.' Which follow-up takes up the noun without repeating it?",
+            "q": "„Der Konzern hat in Leipzig ein neues Werk eröffnet.“ Welcher Folgesatz greift das Nomen auf, ohne es zu wiederholen?",
             "options": [
               "Die Anlage beschäftigt 500 Menschen.",
               "Das Werk beschäftigt 500 Menschen.",
@@ -4746,7 +4769,8 @@
             ],
             "answer": "Die Anlage beschäftigt 500 Menschen.",
             "why": "Deutsche Prosa nimmt ein Nomen lieber mit einem Synonym wieder auf (Werk → Anlage), als es wörtlich zu wiederholen.",
-            "whyEn": "German prose prefers to take a noun up again with a synonym (Werk → Anlage) rather than repeat it word for word."
+            "whyEn": "German prose prefers to take a noun up again with a synonym (Werk → Anlage) rather than repeat it word for word.",
+            "qEn": "'Der Konzern hat in Leipzig ein neues Werk eröffnet.' Which follow-up takes up the noun without repeating it?"
           },
           "en": {
             "text": "Don't repeat the noun: das Problem → diese Schwierigkeit → der Punkt → die Frage. Start the next sentence with the previous one's new information: '… ein neues Gesetz. Dieses Gesetz / Es / Die Neuregelung sieht vor, dass …'",
@@ -5678,7 +5702,7 @@
             }
           ],
           "check": {
-            "q": "Which is the right formal version of 'Sorry, die Info kommt erst morgen!'?",
+            "q": "Welches ist die richtige förmliche Version von „Sorry, die Info kommt erst morgen!“?",
             "options": [
               "Bitte entschuldigen Sie: Die Information folgt erst morgen.",
               "Sorry, die Information folgt erst morgen.",
@@ -5686,7 +5710,8 @@
             ],
             "answer": "Bitte entschuldigen Sie: Die Information folgt erst morgen.",
             "why": "Streiche Sorry, Info, Partikeln und Ausrufezeichen; ergänze Sie und das vollständige Wort Information.",
-            "whyEn": "Delete Sorry, Info, particles and exclamation marks; add Sie and the full word Information."
+            "whyEn": "Delete Sorry, Info, particles and exclamation marks; add Sie and the full word Information.",
+            "qEn": "Which is the right formal version of 'Sorry, die Info kommt erst morgen!'?"
           },
           "en": {
             "text": "Delete: du, mal / echt / einfach, contractions, Sorry / Info, exclamation marks. Add: Sie, Konjunktiv II, nominal phrases, sein + zu / bedürfen + Gen, Mit freundlichen Grüßen. Run both lists over any informal text.",
@@ -5927,7 +5952,7 @@
           ],
           "trap": "„Andernfalls sehe ich mich gezwungen“ ist bestimmt, aber nicht unhöflich; „Sonst gehe ich zum Anwalt!“ ist unhöflich. Formelle Beschwerden drohen im nominalen, passivnahen Register (rechtliche Schritte einleiten), nie im Imperativ.",
           "check": {
-            "q": "Which closing line suits a formal complaint?",
+            "q": "Welcher Schlusssatz passt zu einer förmlichen Beschwerde?",
             "options": [
               "Andernfalls sehe ich mich gezwungen, den Vertrag zu kündigen.",
               "Sonst kündige ich sofort!",
@@ -5935,7 +5960,8 @@
             ],
             "answer": "Andernfalls sehe ich mich gezwungen, den Vertrag zu kündigen.",
             "why": "Eine formelle Beschwerde nennt die Folge bestimmt, aber ruhig mit andernfalls … sehe ich mich gezwungen; Drohungen mit Ausrufezeichen klingen unhöflich.",
-            "whyEn": "A formal complaint states the consequence firmly but calmly with andernfalls … sehe ich mich gezwungen; threats with exclamation marks sound rude."
+            "whyEn": "A formal complaint states the consequence firmly but calmly with andernfalls … sehe ich mich gezwungen; threats with exclamation marks sound rude.",
+            "qEn": "Which closing line suits a formal complaint?"
           },
           "visual": {
             "kind": "moves",
@@ -6001,7 +6027,7 @@
             }
           ],
           "check": {
-            "q": "Your last paragraph sums up. Which opener fits? '____ möchte ich betonen, dass …'",
+            "q": "Dein letzter Absatz fasst zusammen. Welcher Anfang passt? „____ möchte ich betonen, dass …“",
             "options": [
               "Abschließend",
               "Zunächst",
@@ -6009,7 +6035,8 @@
             ],
             "answer": "Abschließend",
             "why": "Jeder Absatz beginnt mit einem sichtbaren Konnektor; abschließend kündigt den letzten an, zunächst den ersten, und darüber hinaus fügt etwas hinzu.",
-            "whyEn": "Each paragraph opens with a visible connector; abschließend signals the closing one, zunächst the first and darüber hinaus an addition."
+            "whyEn": "Each paragraph opens with a visible connector; abschließend signals the closing one, zunächst the first and darüber hinaus an addition.",
+            "qEn": "Your last paragraph sums up. Which opener fits? '____ möchte ich betonen, dass …'"
           },
           "en": {
             "text": "Keep it compact. A forum post needs about five short paragraphs of two or three sentences, a formal e-mail about four. Too short looks dismissive; too long buries your point and leaves no time for checking. Open each paragraph with a visible connector.",
@@ -6226,7 +6253,7 @@
             }
           ],
           "check": {
-            "q": "Mit dieser Annahme ist er auf dem ____. (With this assumption he is on the wrong track.)",
+            "q": "Mit dieser Annahme ist er auf dem ____. (Er liegt mit dieser Annahme falsch.)",
             "options": [
               "Holzweg",
               "Holzwerk",
@@ -6234,7 +6261,8 @@
             ],
             "answer": "Holzweg",
             "why": "Die Redewendung steht fest: auf dem Holzweg sein heißt, sich gründlich zu irren, und kein anderes Wort kann Holzweg ersetzen.",
-            "whyEn": "The idiom is fixed: auf dem Holzweg sein means to be on the wrong track, and no other word can replace Holzweg."
+            "whyEn": "The idiom is fixed: auf dem Holzweg sein means to be on the wrong track, and no other word can replace Holzweg.",
+            "qEn": "Mit dieser Annahme ist er auf dem ____. (With this assumption he is on the wrong track.)"
           },
           "en": {
             "text": "ins Rollen bringen, auf dem Holzweg sein, sich kein Bein ausreißen, im selben Boot sitzen — if the words you heard do not match the idiom, you misheard. Use the idiom to correct the ear.",
@@ -6316,7 +6344,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence is correct?",
+            "q": "Welcher Satz ist richtig?",
             "options": [
               "Tatsächlich hat der Rat das Budget erhöht.",
               "Tatsächlich der Rat hat das Budget erhöht.",
@@ -6324,7 +6352,8 @@
             ],
             "answer": "Tatsächlich hat der Rat das Budget erhöht.",
             "why": "Ein Konnektor wie tatsächlich besetzt Position 1, also folgt gleich das Verb und danach das Subjekt.",
-            "whyEn": "A connector like tatsächlich fills position 1, so the verb follows straight away, then the subject."
+            "whyEn": "A connector like tatsächlich fills position 1, so the verb follows straight away, then the subject.",
+            "qEn": "Which sentence is correct?"
           },
           "en": {
             "text": "Gleichwohl | bleibt | die Frage … Tatsächlich | haben | sich die Baukosten … Hear the connector, expect the verb immediately.",
@@ -6439,7 +6468,7 @@
             }
           ],
           "check": {
-            "q": "A project went badly. In a formal meeting with people you don't know well, which is the safe way to criticise it?",
+            "q": "Ein Projekt ist schlecht gelaufen. In einer förmlichen Besprechung mit Leuten, die du kaum kennst: Welche Kritik ist die sichere?",
             "options": [
               "Das Ergebnis ist nicht ganz überzeugend.",
               "Na toll, das ist ja super gelaufen.",
@@ -6447,7 +6476,8 @@
             ],
             "answer": "Das Ergebnis ist nicht ganz überzeugend.",
             "why": "Untertreibung ist kritisch, aber höflich; ironisches Lob oder trockene Begeisterung können leicht herablassend klingen.",
-            "whyEn": "Understatement is critical but polite; ironic praise or deadpan enthusiasm can easily sound dismissive."
+            "whyEn": "Understatement is critical but polite; ironic praise or deadpan enthusiasm can easily sound dismissive.",
+            "qEn": "A project went badly. In a formal meeting with people you don't know well, which is the safe way to criticise it?"
           },
           "en": {
             "text": "Nicht ganz optimal (a disaster) · Wie überaus freundlich von Ihnen (how very kind — not) · Ich bin begeistert (deadpan). Politeness at the wrong temperature is irony. Understatement is the one form of it that is safe in a formal discussion.",
@@ -6876,7 +6906,7 @@
             }
           ],
           "check": {
-            "q": "Der Minister ____ von dem Skandal gewusst haben. (The minister is said to have known about the scandal.)",
+            "q": "Der Minister ____ von dem Skandal gewusst haben. (Man sagt, der Minister habe von dem Skandal gewusst.)",
             "options": [
               "soll",
               "will",
@@ -6884,7 +6914,8 @@
             ],
             "answer": "soll",
             "why": "soll mit Infinitiv der Vergangenheit gibt Hörensagen wieder (es heißt, dass); will heißt, das Subjekt behauptet es selbst, muss ist eine feste Schlussfolgerung.",
-            "whyEn": "soll with a past infinitive relays hearsay (is said to); will means the subject claims it himself, muss is a firm conclusion."
+            "whyEn": "soll with a past infinitive relays hearsay (is said to); will means the subject claims it himself, muss is a firm conclusion.",
+            "qEn": "Der Minister ____ von dem Skandal gewusst haben. (The minister is said to have known about the scandal.)"
           },
           "visual": {
             "kind": "moves",
@@ -6939,7 +6970,7 @@
             }
           ],
           "check": {
-            "q": "The conversation has switched to Sie. Which request fits?",
+            "q": "Das Gespräch ist zum Sie gewechselt. Welche Bitte passt?",
             "options": [
               "Wäre es Ihnen möglich, ein Beispiel zu nennen?",
               "Kannst du mal ein Beispiel nennen?",
@@ -6947,7 +6978,8 @@
             ],
             "answer": "Wäre es Ihnen möglich, ein Beispiel zu nennen?",
             "why": "Ein Registerwechsel muss vollständig sein: das Pronomen der Sie-Form (Ihnen) und der formelle Konjunktiv-Rahmen zusammen.",
-            "whyEn": "A register switch has to be complete: Sie-form pronoun (Ihnen) and the formal Konjunktiv frame together."
+            "whyEn": "A register switch has to be complete: Sie-form pronoun (Ihnen) and the formal Konjunktiv frame together.",
+            "qEn": "The conversation has switched to Sie. Which request fits?"
           },
           "en": {
             "text": "Informal: Kannst du mal …? Ich find's gut. Formal: Wäre es Ihnen möglich, …? Ich halte das für gelungen. When the tutor switches to Sie, switch everything — pronouns, verbs, idioms, particles.",
@@ -6976,7 +7008,7 @@
             }
           ],
           "check": {
-            "q": "Your partner has just raised an objection about the costs. Which opening ties your turn to it?",
+            "q": "Dein Gesprächspartner hat gerade einen Einwand zu den Kosten gebracht. Welcher Anfang knüpft deinen Beitrag daran an?",
             "options": [
               "Ein derartiger Einwand greift allerdings zu kurz.",
               "Kosten sind generell ein Thema.",
@@ -6984,7 +7016,8 @@
             ],
             "answer": "Ein derartiger Einwand greift allerdings zu kurz.",
             "why": "Ein derartiger Einwand verweist direkt auf das eben Gesagte zurück, also hält die Diskussion zusammen.",
-            "whyEn": "Ein derartiger Einwand points straight back to what was just said, so the discussion holds together."
+            "whyEn": "Ein derartiger Einwand points straight back to what was just said, so the discussion holds together.",
+            "qEn": "Your partner has just raised an objection about the costs. Which opening ties your turn to it?"
           },
           "en": {
             "text": "Tatsächlich …, Ein solcher Einwand …, Dabei …, Gleichwohl … — start with something that refers to what was just said, and the discussion holds together.",
@@ -8012,7 +8045,7 @@
             }
           ],
           "check": {
-            "q": "Which sentence reads best in a report?",
+            "q": "Welcher Satz liest sich in einem Bericht am besten?",
             "options": [
               "Nach Abschluss der Prüfung wurde der Zustand der Brücke als kritisch eingestuft.",
               "Nach Abschluss der Durchführung der Prüfung des Zustands der Brücke erfolgte eine Einstufung als kritisch.",
@@ -8020,7 +8053,8 @@
             ],
             "answer": "Nach Abschluss der Prüfung wurde der Zustand der Brücke als kritisch eingestuft.",
             "why": "Er mischt eine Nominalgruppe mit einem gewöhnlichen Verb; der zweite Satz stapelt Genitive, der dritte plaudert und klingt nicht nach Bericht.",
-            "whyEn": "It mixes one nominal phrase with an ordinary verb; the second piles up genitives, the third is chatty and not report style."
+            "whyEn": "It mixes one nominal phrase with an ordinary verb; the second piles up genitives, the third is chatty and not report style.",
+            "qEn": "Which sentence reads best in a report?"
           },
           "en": {
             "text": "A good report mixes nominal phrases with ordinary verbs. Two or three nominal chains per paragraph are enough; a sentence with four genitives in a row is hard to read and loses the reader.",
@@ -8271,7 +8305,7 @@
             }
           ],
           "check": {
-            "q": "Which is the most confident guess?",
+            "q": "Welche Vermutung ist die sicherste?",
             "options": [
               "Das dürfte stimmen.",
               "Das könnte stimmen.",
@@ -8279,7 +8313,8 @@
             ],
             "answer": "Das dürfte stimmen.",
             "why": "dürfte ist eine sichere Schätzung; könnte und mag lassen es offen.",
-            "whyEn": "dürfte is a confident estimate; könnte and mag leave it open."
+            "whyEn": "dürfte is a confident estimate; könnte and mag leave it open.",
+            "qEn": "Which is the most confident guess?"
           },
           "trap": "Alles abzuschwächen ist ein eigener Fehler: Ein Text ohne einen einzigen festen Satz wirkt, als hätte er nichts zu sagen.",
           "visual": {
@@ -8367,7 +8402,7 @@
             }
           ],
           "check": {
-            "q": "Which disagrees without attacking?",
+            "q": "Welcher Satz widerspricht, ohne anzugreifen?",
             "options": [
               "Da würde ich widersprechen.",
               "Das ist doch Unsinn.",
@@ -8375,7 +8410,8 @@
             ],
             "answer": "Da würde ich widersprechen.",
             "why": "Der Konjunktiv II schwächt den Rahmen ab; die Behauptung darunter bleibt fest.",
-            "whyEn": "The Konjunktiv II softens the frame; the claim underneath stays firm."
+            "whyEn": "The Konjunktiv II softens the frame; the claim underneath stays firm.",
+            "qEn": "Which disagrees without attacking?"
           },
           "en": {
             "text": "A softened opening lets you contradict hard. Da wäre ich vorsichtig, Ich würde eher sagen, Das sehe ich anders. The disagreement itself can then be direct, and nobody reads it as an attack.",
@@ -8719,7 +8755,7 @@
             }
           ],
           "check": {
-            "q": "Which article goes with Mikrofon?",
+            "q": "Welcher Artikel passt zu „Mikrofon“?",
             "options": [
               "das",
               "der",
@@ -8727,7 +8763,8 @@
             ],
             "answer": "das",
             "why": "Die Wörter auf -fon sind neutral: das Telefon, das Mikrofon, das Megafon.",
-            "whyEn": "The -fon words are neuter: das Telefon, das Mikrofon, das Megafon."
+            "whyEn": "The -fon words are neuter: das Telefon, das Mikrofon, das Megafon.",
+            "qEn": "Which article goes with Mikrofon?"
           },
           "en": {
             "text": "A device named after what it does with -er is masculine: der Drucker, der Beamer, der Wasserspender, der Aktenvernichter. Words built on Greek -fon (sound) are neuter instead: das Telefon, das Mikrofon, das Megafon.",
@@ -8755,7 +8792,7 @@
             }
           ],
           "check": {
-            "q": "‘the tripod’ in German:",
+            "q": "Wie sagt man „the tripod“ auf Deutsch?",
             "options": [
               "das Stativ",
               "der Stativ",
@@ -8763,7 +8800,8 @@
             ],
             "answer": "das Stativ",
             "why": "Viele Lehnwörter auf -iv sind neutral: das Stativ, das Archiv.",
-            "whyEn": "Many -iv loanwords are neuter: das Stativ, das Archiv."
+            "whyEn": "Many -iv loanwords are neuter: das Stativ, das Archiv.",
+            "qEn": "‘the tripod’ in German:"
           },
           "en": {
             "text": "Nouns borrowed from Latin with -ium are nearly always neuter, and so are many with -iv (das Stativ, das Archiv; grammar terms such as der Genitiv, however, are masculine), and -ium words swap it for -ien in the plural: das Aquarium, die Aquarien. Picture the goldfish and the tripod standing together in a green das corner of the room.",
@@ -9448,7 +9486,7 @@
             }
           ],
           "check": {
-            "q": "‘the pram’ in German:",
+            "q": "Wie sagt man „the pram“ auf Deutsch?",
             "options": [
               "der Kinderwagen",
               "das Kinderwagen",
@@ -9456,7 +9494,8 @@
             ],
             "answer": "der Kinderwagen",
             "why": "Der letzte Teil ist der Wagen, also heißt die Zusammensetzung der Kinderwagen.",
-            "whyEn": "The last part is der Wagen, so the compound is der Kinderwagen."
+            "whyEn": "The last part is der Wagen, so the compound is der Kinderwagen.",
+            "qEn": "‘the pram’ in German:"
           },
           "en": {
             "text": "Der Wagen is masculine, and it lends its gender to every cart on wheels: der Gepäckwagen, der Kinderwagen. The plural stays the same: die Kinderwagen. Imagine both carts racing across the hall under a blue der flag.",

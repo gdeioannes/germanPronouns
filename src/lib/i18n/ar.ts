@@ -3479,6 +3479,12 @@ export const AR: Record<string, string> = {
 		"أُعيدت طباعة B2.1",
 	"B2.1 is now the 7th edition: one comic was corrected. The other eleven books did not change.":
 		"أصبح B2.1 الآن في طبعته السابعة: صُحّحت قصة مصوّرة واحدة. الكتب الأحد عشر الأخرى لم تتغيّر.",
+	"Eight books reprinted":
+		"أُعيدت طباعة ثمانية كتب",
+	"B1.1 to C2.2: old documents in Fraktur or handwriting are now typed out under the photo. A1.1 to A2.2 did not change.":
+		"من B1.1 إلى C2.2: الوثائق القديمة المكتوبة بخط Fraktur أو بخط اليد صارت مكتوبة بحروف اليوم تحت الصورة. الكتب من A1.1 إلى A2.2 لم تتغيّر.",
+	"Old documents in Fraktur or handwriting are now typed out under the photo.":
+		"الوثائق القديمة المكتوبة بخط Fraktur أو بخط اليد صارت مكتوبة بحروف اليوم تحت الصورة.",
 	"All twelve books reprinted":
 		"أُعيدت طباعة الكتب الاثني عشر كلها",
 	"Every book from A1.1 to C2.2 was read again from cover to cover and revised. If you downloaded a book, download it again.":

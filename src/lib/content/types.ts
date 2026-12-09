@@ -88,6 +88,10 @@ export interface HelpCheck {
 	why?: string;
 	/** `why` in English, when the notes are in German (`QuizHelp.german`). */
 	whyEn?: string;
+	/** `q` in English, behind the English button, when the notes are in German. */
+	qEn?: string;
+	/** `options` in English, in the same order, when they were English before the German. */
+	optionsEn?: string[];
 }
 
 /** One rule card in a quiz's Help Memory panel. */

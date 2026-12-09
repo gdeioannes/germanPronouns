@@ -926,7 +926,14 @@
 			<div class="flow">
 				{#each c.document.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
 			</div>
-			{@render filler(c.german ? 'Schreib jedes deutsche Wort auf, das du auf dem Foto lesen kannst, bei Nomen mit Artikel.' : t('Write down every German word you can read on the photo, with its article if it is a noun.'), c.german)}
+			{#if c.document.transcript}
+				<div class="transcript" lang="de">
+					<p class="eyebrow">Abschrift</p>
+					<p class="transcript-text" class:two={c.document.transcript.length > 260}>{c.document.transcript}</p>
+				</div>
+			{:else}
+				{@render filler(c.german ? 'Schreib jedes deutsche Wort auf, das du auf dem Foto lesen kannst, bei Nomen mit Artikel.' : t('Write down every German word you can read on the photo, with its article if it is a noun.'), c.german)}
+			{/if}
 			{@render fact(c.document.fact)}
 			{@render foot(p + 5, c)}
 		</section>
@@ -1804,6 +1811,12 @@
 	.lines.short { gap: 7.5mm; margin-top: 2mm; }
 	.notes-title { margin-top: 6mm; }
 	.check { margin-top: 2mm; padding-top: 2mm; border-top: 0.3mm solid var(--accent); }
+	/* The document photo typed out: small, set off by a rule, in two columns when long. */
+	.transcript { margin-top: 3mm; padding: 2mm 3mm; border-left: 0.6mm solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
+	.transcript .eyebrow { margin: 0 0 1mm; }
+	.transcript-text { margin: 0; max-width: none; font-size: 8pt; line-height: 1.3; white-space: pre-line; }
+	/* Print fills the first column to the page bottom unless told to balance. */
+	.transcript-text.two { column-count: 2; column-gap: 6mm; column-fill: balance; }
 	.grid.big { grid-template-columns: repeat(var(--cols, 5), 1fr); gap: 3mm 3mm; margin-top: 3mm; }
 	.grid.big img { width: var(--tile, 24mm); height: var(--tile, 24mm); }
 	.grid.big li { font-size: 9.5pt; }

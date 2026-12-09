@@ -131,6 +131,12 @@ export interface Chapter {
 		tasks: Exercise[];
 		/** A portrait document: print the whole sheet instead of a 3:2 crop. */
 		tall?: boolean;
+		/**
+		 * The lines the tasks need, typed in today's letters, for a photo in
+		 * Fraktur, old handwriting or print too small to read. Printed in place
+		 * of the page's writing space; one line per `\n`.
+		 */
+		transcript?: string;
 	};
 	practise: Exercise[];
 	/** The extra spread; a book has it in every chapter or in none (the page count depends on it). */
