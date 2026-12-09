@@ -344,3 +344,31 @@ SOURCE:
 
 - a2_2 hoeren_wohnung example (kept "about the flat"), a1_2 lesen_anzeigen German field (nicht 60 … nicht 2), a1_2 lesen_brot intro (no "ten names"), b2_2 sprechen_kurzcheck and diktat_irreal examples (follow the German), c2_2 suchbild_antiquitaeten ("one last part"). The check whys flagged in c1_2/c2_1/c2_2 refer to the check sentence and are right. B1.2: the hand-turned arrows were set back; the app now turns arrows in Arabic text itself (bidi.ts turnArrows).
 
+
+## C2 full read, line by line (2026-12-09)
+
+Every line of the C2.1 + C2.2 Arabic button layer (76 files, 5,378 lines) read against its German and English, in 10 batches by a Sonnet reviewer, each finding checked before applying. 254 findings: **227 Arabic edits applied**, source notes fixed below, the rest rejected (taste, or the current Arabic was right).
+
+Decisions (apply in any later Arabic work):
+
+- German Partikel = «أداة / أدوات», never «جزيئة» (a physics word; it was in register, schreiben_register, sprechen_kurzcheck).
+- Heu = «دريس» (hay), not «تبن» (straw); ferry = «العبّارة», ferryman = «ملّاح» (not المعدّية / المعدّاوي); Hobel = «فارة».
+- erst recht = «من باب أولى» (not «بالأحرى» = rather); noch + comparative = «حتى», not «أكثر».
+- zuletzt geübt = «تدربت عليه مؤخرا» (not «أخيرا» = finally).
+- Genitivattribut = «مضاف إليه», not «نعت».
+- German numbers keep the German format (1.500, 4,2), never the English one.
+- German text inside parentheses keeps its German commas; «،» between German items in Arabic prose is fine.
+- Names stay in Latin letters where the file uses them so (Brenner, Ruth, Katrin); Eichmann = «أيخمان».
+- Litotes: «نفي الضد» in C2.1, «التلطيف بالنفي» in C2.2 (each level consistent in itself).
+
+Main meaning fixes: kollokationen trap (the Arabic said "never einen großen Verlust erleiden", the German allows it); "zu lange" losing "too"; Untertreibung as mockery; "So berechtigt …, so wenig …" reversed; Bandenbetrug without the gang; Umbau as "transfer"; Prämisse as hypothesis; a German sentence cut and half translated (stilmittel); dauerhaft as "always"; Kontrollpunkt as a security checkpoint; "Gerade weil" focus moved.
+
+### Fixed in the source on 2026-12-09 (German/English + all five languages)
+
+- c2_1 kollokationen trap: English said "never ‘ein großer Verlust erleiden’"; now "einen großen Verlust erleiden is correct too, but herb and schwer are the more precise collocations" (as the German).
+- c2_1 adjektivbildung: the -würdig trap (merkwürdig, fragwürdig) moved from the -mäßig/-gerecht tip to the -fähig/-würdig tip.
+- c2_1 komposita: intro listed Arbeitsmarkt, Liebesbrief under masculine/neuter -s- nouns (Arbeit, Liebe are feminine) → Staatsvertrag, Bahnhofsuhr; context called the headline "ein Kompositum" → "zwei Komposita" (help.context.de re-recorded).
+- c2_1 hoeren_plaedoyer: English lacked "anklagen (veraltet)" among the genitive verbs.
+- c2_1 konj2_nuancen context: "too late for her to have changed anything" → "too late to change anything" (sie = die Antwort).
+- c2_1 register, c2_2 schreiben_eroerterung: exam framing ("raters", "an examiner") → as the German ("stands out fastest", "attentive readers").
+- c2_2 anspielung: the English left four German predicates untranslated mid-sentence (verstehen den Wink, spielt auf etwas an, unterstellt …, fällt ein vernichtendes Urteil …).
