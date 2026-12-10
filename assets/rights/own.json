@@ -113,6 +113,19 @@
 				"ig_nacktschnecke",
 				"ig_durchfall"
 			]
+		},
+		{
+			"pattern": "^static/newsletter/\\d{4}-\\d{2}/hero\\.jpg$",
+			"note": "Newsletter header photo: the Viktualienmarkt photo of the A1.1 market chapter, cropped, with German word labels drawn over it in the books' pin style. The photo's credit is printed in the email's footer and under the issue's page.",
+			"from": "b2_markt_opener"
+		},
+		{
+			"pattern": "^static/newsletter/\\d{4}-\\d{2}/(fix-round|charts|cafe)\\.(png|jpg)$",
+			"note": "Newsletter story pictures composed by this project: pieces of screenshots of this project's own app (fix-round), the grammar charts book's cover and two of its pages (charts, see static/img/charts), and the café drawing of the A1.2 listening exercise, made for this project with Google's Gemini image model (cafe)."
+		},
+		{
+			"pattern": "^static/newsletter/wordmark(-white)?\\.png$",
+			"note": "The Language Quiz logo and name for the newsletter's header, drawn in code from the site's own mark (Logo.svelte) and set in Inter."
 		}
 	]
 }
