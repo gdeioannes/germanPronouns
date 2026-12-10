@@ -15,6 +15,8 @@
 	import { page } from '$app/state';
 	import { t } from '$lib/i18n/t';
 	import { track } from '$lib/services/analytics';
+	import { lang } from '$lib/i18n/lang.svelte';
+	import { ISSUES } from '$lib/content/newsletter';
 
 	const FROM = new Set(['download', 'book-page', 'results', 'book']);
 	let where = $state('page');
@@ -60,6 +62,23 @@
 			<a href="/legal#newsletter">{t('Privacy notice')}</a>
 		</p>
 	</section>
+
+	<!-- The issues so far, each with its stories at full length. English only, like the newsletter. -->
+	{#if !lang.limited && ISSUES.length}
+		<section>
+			<h2>Past issues</h2>
+			<ul class="issues">
+				{#each ISSUES as issue (issue.slug)}
+					<li>
+						<a href="/newsletter/{issue.slug}">
+							<span class="when">{issue.number} · {issue.month}</span>
+							<strong>{issue.headlineEn}</strong>
+						</a>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
 </main>
 
 <SiteFooter />
@@ -88,5 +107,29 @@
 		margin: 0 0 1rem;
 		padding-inline-start: 1.2rem;
 		line-height: 1.6;
+	}
+
+	.issues {
+		list-style: none;
+		padding: 0;
+	}
+
+	.issues a {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 0.9rem;
+		padding: 0.8rem 0;
+		border-top: 1px solid var(--line);
+		text-decoration: none;
+		color: var(--heading);
+	}
+
+	.issues .when {
+		font-size: var(--step--1);
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--ink-muted);
 	}
 </style>

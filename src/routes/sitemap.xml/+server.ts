@@ -7,6 +7,7 @@ import { nouns, verbs } from '$lib/server/words';
 import { wordSlug } from '$lib/domain/words';
 import { LITERATURE } from '$lib/content/literature';
 import { CHARTS_BOOK } from '$lib/content/charts';
+import { ISSUES } from '$lib/content/newsletter';
 import { GERMAN_FAQ } from '$lib/content/germanFaq';
 import { BOOKS, bookPageHref, bookPdf } from '$lib/content/books';
 import type { LocalLang, UiLang } from '$lib/i18n/lang.svelte';
@@ -32,6 +33,7 @@ export const GET: RequestHandler = async () => {
 		{ loc: '/about', lastmod: lastModified('src/routes/about'), priority: '0.5' },
 		{ loc: '/contact', lastmod: lastModified('src/routes/contact'), priority: '0.3' },
 		{ loc: '/newsletter', lastmod: lastModified('src/routes/newsletter/+page.svelte'), priority: '0.3' },
+		...ISSUES.map((i) => ({ loc: `/newsletter/${i.slug}`, lastmod: lastModified(`src/lib/content/newsletter/${i.slug}.json`), priority: '0.5' })),
 		{ loc: '/legal', lastmod: lastModified('src/routes/legal'), priority: '0.2' },
 		{ loc: '/stories', lastmod: lastModified('src/lib/domain/stories.ts'), priority: '0.6' },
 		{ loc: '/literature', lastmod: lastModified('src/lib/content/literature.ts'), priority: '0.6' },

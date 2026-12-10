@@ -40,7 +40,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "From B1.1 to C2.2, 23 real old documents in the books (a lease from 1932, a wanted notice from 1818, a newspaper from 1914, a handwritten poem and more) now have their text typed out in today's letters under the photo, so you can read them even if Fraktur or old handwriting is new to you. The eight books are reprinted.",
       "The quick checks after each rule, from B1 to C2, are now all in German. 286 of them were still in English; the English (or your language) is behind the English button, like the rest of the explanation.",
-      "How it was done: by AI (Claude), not by people.",
+      "How it was done: by AI (Claude Fable 5.2; the five translations by Claude Sonnet agents).",
     ],
   },
   {
@@ -55,7 +55,7 @@ export const changelog: ChangelogEntry[] = [
       "In the B2.1 home-office comic, Max works from Portugal for three weeks instead of living there; he lives in Hamburg in every book. B2.1 is reprinted as the 7th edition, and the line is recorded again.",
       "The book's \"In the app\" notes now give the real number of questions: every reading and listening text asks 8 per attempt, and the next attempt asks others. The size shown on the app page says 8 too.",
       "Three dictation intros (A2.1, A2.2, B1.1) said fifteen sentences; a run is ten, from a pool of thirty, and they now say so.",
-      "How it was done: by AI (Claude), not by people.",
+      "How it was done: by AI (Claude Fable 5.2).",
     ],
   },
   {

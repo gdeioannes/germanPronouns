@@ -5,6 +5,9 @@
 //   node tool/newsletter.mjs                 this week's entries → a draft in Brevo
 //   node tool/newsletter.mjs --since 2026-11-20   entries from that day on
 //   node tool/newsletter.mjs --dry           no Brevo call: writes newsletter-preview.html
+//   node tool/newsletter.mjs --issue 2026-12   a hand-written issue instead of the changelog:
+//                                            src/lib/content/newsletter/<slug>.json, the file the
+//                                            site shows at /newsletter/<slug> with longer texts
 //   node tool/newsletter.mjs --test me@example.com   also mails the draft to that address
 //                                            (it must be a contact in Brevo)
 //   node tool/newsletter.mjs --send --expect 12   really sends to the list, but only if
@@ -119,6 +122,136 @@ ${sections}${rest}
 </html>`;
 }
 
+// -- a hand-written issue ----------------------------------------------------
+// tool/newsletter-issues/<name>.json: one photo, a headline, a lead with one
+// button, and a few stories, each with one link. It follows the app: a light
+// grey page, white cards with a thin border and 8px corners, Source Serif 4
+// bold headings, Inter text, the deep terracotta for links and the button.
+// Mail programs that cannot load the web fonts fall back to Georgia and the
+// system sans. Pictures are JPG/PNG under static/newsletter/, so they must be
+// deployed before the issue is sent.
+const C = {
+	bg: '#fafafa', surface: '#ffffff', line: '#e5e5e5', navy: '#1f3a5f',
+	ink: '#2a2a28', body: '#4d4a44', muted: '#6e6458', accentInk: '#a24c26', accentSoft: '#f7e6dd'
+};
+const SERIF = "'Source Serif 4',Georgia,'Times New Roman',serif";
+const SANS = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const FONTS = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Source+Serif+4:opsz,wght@8..60,700&display=swap';
+function renderIssue(issue, imgBase) {
+	// A link into the site says it came from this issue (analytics reads the
+	// utm tags and takes them off the address); a link elsewhere stays as it is.
+	const TAG = `utm_source=newsletter&utm_medium=email&utm_campaign=${issue.slug}`;
+	const url = (h) => {
+		if (h.startsWith('http')) return esc(h);
+		const [path, hash] = h.split('#');
+		return esc(`${SITE}${path}${path.includes('?') ? '&' : '?'}${TAG}${hash ? `#${hash}` : ''}`);
+	};
+	/** A story's longer text on the issue's page on the site. */
+	const story = (id) => url(`/newsletter/${issue.slug}#${id}`);
+	const READ = `font-family:${SANS};font-size:14px;font-weight:600;color:${C.accentInk};text-decoration:none;white-space:nowrap;`;
+	const img = (h) => esc(`${imgBase}${h}`);
+	const card = `background:${C.surface};border:1px solid ${C.line};border-radius:8px;`;
+	const items = issue.items
+		.map(
+			(it) => `
+    <tr><td style="padding:0 0 14px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="${card}overflow:hidden;">
+        <tr><td style="background:${C.navy};padding:20px 28px 22px;border-radius:7px 7px 0 0;">
+          ${it.badge ? `<p style="margin:0 0 12px;"><span style="display:inline-block;padding:7px 14px;background:#f5c443;color:${C.navy};font-family:${SANS};font-size:13px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;border-radius:40px;">&#9733; ${esc(it.badge)}</span></p>` : ''}
+          ${it.kicker ? `<p style="margin:0 0 6px;font-family:${SANS};font-size:12px;font-weight:800;letter-spacing:0.09em;text-transform:uppercase;color:${it.kickerColor ?? '#f0b89c'};">${esc(it.kicker)}</p>` : ''}
+          <h2 style="margin:0;font-family:${SERIF};font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;color:#ffffff;"><a href="${story(it.id)}" style="color:#ffffff;text-decoration:none;">${esc(it.title)}</a></h2>
+        </td></tr>
+        <tr><td style="padding:22px 28px 24px;">
+          ${it.summary ? `<p style="margin:0 0 12px;font-family:${SANS};font-size:17px;line-height:1.5;font-weight:600;color:${C.ink};">${esc(it.summary)}</p>` : ''}
+          <p style="margin:0 0 18px;font-family:${SANS};font-size:15px;line-height:1.65;color:${C.body};">${esc(it.text)}</p>
+          <a href="${url(it.link.href)}" style="display:inline-block;padding:10px 18px;background:${C.accentInk};color:#ffffff;font-family:${SANS};font-size:14px;font-weight:600;text-decoration:none;border-radius:6px;">${esc(it.link.label)} &rarr;</a>
+          <a href="${story(it.id)}" style="${READ}margin-left:14px;">Read more</a>
+        </td></tr>${it.img ? `
+        <tr><td style="border-top:1px solid ${C.line};"><a href="${url(it.link.href)}"><img src="${img(it.img)}" width="598" alt="${esc(it.alt ?? '')}" style="display:block;width:100%;height:auto;border:0;border-radius:0 0 7px 7px;"></a></td></tr>` : ''}
+      </table>
+    </td></tr>`
+		)
+		.join('');
+	// "Also new": a short list of linked headlines, one line each.
+	const more = issue.more
+		? `
+    <tr><td style="padding:0 0 14px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="${card}overflow:hidden;">
+        <tr><td style="background:${C.navy};padding:20px 28px 22px;border-radius:7px 7px 0 0;">
+          ${issue.more.kicker ? `<p style="margin:0 0 6px;font-family:${SANS};font-size:12px;font-weight:800;letter-spacing:0.09em;text-transform:uppercase;color:#f0b89c;">${esc(issue.more.kicker)}</p>` : ''}
+          <h2 style="margin:0;font-family:${SERIF};font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-0.5px;color:#ffffff;">${esc(issue.more.title)}</h2>
+        </td></tr>
+        <tr><td style="padding:6px 28px 10px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0">${issue.more.items
+						.map(
+							(m, i) => `
+            <tr><td style="padding:14px 0;${i ? `border-top:1px solid ${C.line};` : ''}">
+              <a href="${url(m.href)}" style="display:block;font-family:${SANS};font-size:16px;line-height:1.4;font-weight:600;color:${C.navy};text-decoration:none;">${esc(m.label)} <span style="color:${C.accentInk};">&rarr;</span></a>
+            </td></tr>`
+						)
+						.join('')}
+          </table>
+        </td></tr>
+      </table>
+    </td></tr>`
+		: '';
+	return `<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<link href="${FONTS}" rel="stylesheet"><title>${esc(issue.subject)}</title></head>
+<body style="margin:0;padding:0;background:${C.bg};">
+<div style="display:none;max-height:0;overflow:hidden;">${esc(issue.preview)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.bg};">
+<tr><td align="center" style="padding:28px 12px 40px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;">
+
+    <tr><td style="padding:0 0 14px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="${card}overflow:hidden;">
+        <tr><td style="background:${C.navy};padding:18px 24px;border-radius:7px 7px 0 0;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+            <td><a href="${SITE}" style="text-decoration:none;"><img src="${img('/newsletter/wordmark-white.png')}" width="170" height="33" alt="Language Quiz" style="display:block;border:0;"></a></td>
+            <td align="right"><span style="display:inline-block;padding:6px 12px;background:#f5c443;color:${C.navy};font-family:${SANS};font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;border-radius:40px;white-space:nowrap;">${esc(issue.number)}</span></td>
+          </tr></table>
+        </td></tr>
+        <tr><td><img src="${img(issue.hero.img)}" width="598" alt="${esc(issue.hero.alt)}" style="display:block;width:100%;height:auto;border:0;"></td></tr>
+        <tr><td style="background:${C.navy};padding:28px 28px 28px;">
+          ${issue.kicker ? `<p style="margin:0 0 10px;font-family:${SANS};font-size:12px;font-weight:800;letter-spacing:0.09em;text-transform:uppercase;color:#f0b89c;">${esc(issue.kicker)} · ${esc(issue.month)}</p>` : ''}
+          <h1 style="margin:0;font-family:${SERIF};font-size:46px;line-height:1.04;font-weight:700;letter-spacing:-1.2px;color:#ffffff;">${esc(issue.headline)}</h1>
+          <p style="margin:8px 0 0;font-family:${SERIF};font-style:italic;font-size:19px;color:#c9d4e3;">${esc(issue.headlineEn)}</p>
+        </td></tr>
+        <tr><td style="padding:26px 28px 30px;">
+          ${issue.summary ? `<p style="margin:0 0 12px;font-family:${SANS};font-size:18px;line-height:1.5;font-weight:600;color:${C.ink};">${esc(issue.summary)}</p>` : ''}
+          <p style="margin:0;font-family:${SANS};font-size:15px;line-height:1.65;color:${C.body};">${esc(issue.lead)}</p>${issue.cta ? `
+          <p style="margin:22px 0 0;"><a href="${url(issue.cta.href)}" style="display:inline-block;padding:12px 22px;background:${C.accentInk};color:#ffffff;font-family:${SANS};font-size:15px;font-weight:600;text-decoration:none;border-radius:6px;">${esc(issue.cta.label)} &rarr;</a><a href="${story(issue.id)}" style="${READ}margin-left:16px;">Read more</a></p>` : ''}
+        </td></tr>
+      </table>
+    </td></tr>
+${items}${more}
+    <tr><td style="padding:0;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.navy};border-radius:8px;"><tr><td style="padding:30px 28px 32px;">
+        <p style="margin:0;font-family:${SERIF};font-size:30px;line-height:1.1;font-weight:700;letter-spacing:-0.5px;color:#ffffff;">${esc(issue.outro.de)}</p>
+        <p style="margin:6px 0 0;font-family:${SANS};font-size:15px;line-height:1.6;color:#c9d4e3;">${esc(issue.outro.en)}</p>${issue.outro.link ? `
+        <p style="margin:20px 0 0;"><a href="${url(issue.outro.link.href)}" style="display:inline-block;padding:11px 20px;background:#ffffff;color:${C.navy};font-family:${SANS};font-size:15px;font-weight:600;text-decoration:none;border-radius:6px;">${esc(issue.outro.link.label)} &rarr;</a></p>` : ''}
+      </td></tr></table>
+    </td></tr>
+
+    <tr><td style="padding:22px 4px 0;font-family:${SANS};font-size:12px;line-height:1.8;color:${C.muted};border-top:0;">
+      <div>
+      You get this because you signed up at languagequiz.org.<br>
+      <a href="{{ unsubscribe }}" style="color:${C.muted};">Unsubscribe</a> &nbsp;·&nbsp;
+      <a href="${url(`/newsletter/${issue.slug}`)}" style="color:${C.muted};">Read it on the site</a> &nbsp;·&nbsp;
+      <a href="${SITE}/legal" style="color:${C.muted};">Imprint and privacy</a> &nbsp;·&nbsp;
+      <a href="https://www.instagram.com/language.quiz/" style="color:${C.muted};">Instagram</a><br>
+      Photo: ${issue.credits.map(esc).join(' · ')}
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+</table>
+</body>
+</html>`;
+}
+
 // -- Brevo -------------------------------------------------------------------
 async function brevo(path, body) {
 	const res = await fetch(`${API}${path}`, {
@@ -132,19 +265,25 @@ async function brevo(path, body) {
 }
 
 // -- run ---------------------------------------------------------------------
-const all = readChangelog().filter((e) => e.date >= since);
+// --issue takes the slug (2026-12) or a path to the file.
+const issueArg = value('--issue');
+const issueFile = issueArg ? (issueArg.endsWith('.json') ? issueArg : `src/lib/content/newsletter/${issueArg}.json`) : undefined;
+const issue = issueFile ? JSON.parse(readFileSync(issueFile, 'utf8')) : null;
+const all = issue ? [] : readChangelog().filter((e) => e.date >= since);
 // Highlights first, the file's own order (newest first) otherwise.
 const ranked = [...all.filter((e) => e.highlight), ...all.filter((e) => !e.highlight)];
 const entries = ranked.slice(0, FULL);
 const more = ranked.slice(FULL);
-if (!entries.length) {
+if (!issue && !entries.length) {
 	console.log(`Nothing in the changelog since ${since}: no issue this week.`);
 	process.exit(0);
 }
 
-const html = render(entries, more);
-const subject = `New in Language Quiz: ${entries[0].title}`;
-console.log(`${all.length} changelog ${all.length === 1 ? 'entry' : 'entries'} since ${since}: ${entries.length} in full, ${more.length} by title`);
+// The preview reads the pictures from static/, the email from the live site.
+const html = issue ? renderIssue(issue, flag('--dry') ? 'static' : SITE) : render(entries, more);
+const subject = issue ? issue.subject : `New in Language Quiz: ${entries[0].title}`;
+if (issue) console.log(`Issue: ${issueFile}`);
+else console.log(`${all.length} changelog ${all.length === 1 ? 'entry' : 'entries'} since ${since}: ${entries.length} in full, ${more.length} by title`);
 console.log(`Subject: ${subject}`);
 
 if (flag('--dry')) {
@@ -176,9 +315,9 @@ if (flag('--send')) {
 }
 
 const campaign = await brevo('/emailCampaigns', {
-	name: `Weekly update ${iso(new Date())}`,
+	name: issue ? issue.name : `Weekly update ${iso(new Date())}`,
 	subject,
-	previewText: entries[0].items[0].slice(0, 120),
+	previewText: issue ? issue.preview : entries[0].items[0].slice(0, 120),
 	sender: SENDER,
 	replyTo: SENDER.email,
 	htmlContent: html,
