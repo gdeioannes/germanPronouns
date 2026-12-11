@@ -11,6 +11,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from './SpeakButton.svelte';
 	import GermanText from './GermanText.svelte';
+	import { learning } from '$lib/domain/learning';
 	import type { HelpTip } from '$lib/content/types';
 	import EnglishLine from '$lib/components/EnglishLine.svelte';
 	import EnglishToggle from '$lib/components/EnglishToggle.svelte';
@@ -107,7 +108,7 @@
 		react(right, event.currentTarget as Element);
 		announce(
 			right
-				? [{ text: 'Richtig!', lang: locale }, ...(check.why ? [{ text: check.why }] : [])]
+				? [{ text: learning(locale).right, lang: locale }, ...(check.why ? [{ text: check.why }] : [])]
 				: [{ text: t('Not quite — it\'s') }, { text: check.answer, lang: check.germanOptions ? locale : undefined }, ...(check.why ? [{ text: check.why }] : [])]
 		);
 		// The options just went disabled; focus moves on to the feedback.
@@ -290,7 +291,7 @@
 
 					{#if answer !== undefined}
 						<div class="feedback" class:ok={answer === c.answer} tabindex="-1" data-focus-target>
-							<p class="verdict">{#if answer === c.answer}<span lang={locale}>Richtig!</span>{:else}{t('Not quite — it’s')} <span lang={c.germanOptions ? locale : undefined}>{c.answer}</span>.{/if}</p>
+							<p class="verdict">{#if answer === c.answer}<span lang={locale}>{learning(locale).right}</span>{:else}{t('Not quite — it’s')} <span lang={c.germanOptions ? locale : undefined}>{c.answer}</span>.{/if}</p>
 							{#if c.why}<p class="why">{@render prose(c.why)}</p>{/if}
 							{#if germanNotes && c.whyEn}
 								<div class="en-row"><EnglishToggle bind:open={openEnglish[`why${i}`]} /></div>

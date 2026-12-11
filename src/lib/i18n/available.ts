@@ -31,6 +31,13 @@ export const LOCAL_ROUTES = new Set<string>([
 	// mode hides signing in (a signed-in learner keeps syncing in the background).
 	'/level-check',
 	'/level-check/test',
+	// The English course's front page: Spanish only (paths.ts onlyLang).
+	'/ingles',
+	// Its book shelf and one page per printed English book (also Spanish only).
+	'/ingles/libros',
+	'/ingles/libros/[book]',
+	// What changed in the English course (Spanish only).
+	'/ingles/novedades',
 	'/course/[courseId]',
 	'/course/[courseId]/level/[levelId]',
 	'/course/[courseId]/quiz/[quizId]',

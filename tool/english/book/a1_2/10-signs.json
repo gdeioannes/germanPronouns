@@ -1,0 +1,1570 @@
+{
+	"id": "signs",
+	"n": 10,
+	"title": "And, but, so",
+	"subtitle": "Unir ideas con and, but, or, so y because, y leer los letreros y avisos de una estación",
+	"world": "Union Square subway station, New York",
+	"accent": "mustard",
+	"quiz": "en_a1_2_connectors",
+	"listenQuiz": "en_a1_2_listen_signs",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "In the station · Signs · People and things",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_listen_signs",
+				"for": "Which train?",
+				"note": "Los mismos letreros y avisos, ahora en una grabación."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_connectors",
+				"for": "And, but, or, so, because",
+				"note": "Elige la palabra que une las dos ideas."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_imperative",
+				"for": "Don't, please",
+				"note": "Completa órdenes con Don't y con el verbo solo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_signs",
+				"for": "Station signs",
+				"note": "Avisos de una tienda, una estación y un aeropuerto."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_connectors",
+				"for": "Exercises 1, 2 and 5 · Connectors",
+				"note": "Más frases con and, but, so y because, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_imperative",
+				"for": "Exercises 4 and 7 · Don't and please",
+				"note": "Más órdenes y letreros."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Why? Because …",
+				"note": "Habla con una IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una estación de metro: el tren, los letreros y la gente. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the station · en la estación",
+				"items": [
+					{
+						"de": "turnstile",
+						"en": "torniquete",
+						"image": "enb_turnstile"
+					},
+					{
+						"de": "fare card",
+						"en": "tarjeta del pasaje",
+						"image": "fahrkarte"
+					},
+					{
+						"de": "subway car",
+						"en": "vagón",
+						"image": "enb_subway_car"
+					},
+					{
+						"de": "seat",
+						"en": "asiento",
+						"image": "enb_seat"
+					},
+					{
+						"de": "subway line",
+						"en": "línea de metro"
+					},
+					{
+						"de": "transfer",
+						"en": "transbordo"
+					},
+					{
+						"de": "express train",
+						"en": "tren expreso"
+					},
+					{
+						"de": "local train",
+						"en": "tren local"
+					},
+					{
+						"de": "tunnel",
+						"en": "túnel",
+						"image": "enb_tunnel"
+					},
+					{
+						"de": "gap",
+						"en": "hueco entre el andén y el tren"
+					}
+				]
+			},
+			{
+				"title": "Signs · letreros",
+				"items": [
+					{
+						"de": "fire extinguisher",
+						"en": "extintor",
+						"image": "cpd_feuerloescher"
+					},
+					{
+						"de": "security camera",
+						"en": "cámara de seguridad",
+						"image": "cpd_ueberwachungskamera"
+					},
+					{
+						"de": "emergency exit",
+						"en": "salida de emergencia"
+					},
+					{
+						"de": "out of order",
+						"en": "fuera de servicio"
+					},
+					{
+						"de": "wet floor",
+						"en": "piso mojado"
+					},
+					{
+						"de": "danger",
+						"en": "peligro"
+					},
+					{
+						"de": "caution",
+						"en": "precaución"
+					},
+					{
+						"de": "rule",
+						"en": "regla"
+					},
+					{
+						"de": "fine",
+						"en": "multa"
+					},
+					{
+						"de": "loudspeaker",
+						"en": "altavoz",
+						"image": "enb_loudspeaker"
+					}
+				]
+			},
+			{
+				"title": "People and things · personas y cosas",
+				"items": [
+					{
+						"de": "rider",
+						"en": "pasajero habitual"
+					},
+					{
+						"de": "stranger",
+						"en": "desconocido"
+					},
+					{
+						"de": "wheelchair",
+						"en": "silla de ruedas",
+						"image": "cpd_rollstuhl"
+					},
+					{
+						"de": "headphones",
+						"en": "audífonos",
+						"image": "cpd_kopfhoerer"
+					},
+					{
+						"de": "service dog",
+						"en": "perro de servicio",
+						"image": "enb_service_dog"
+					},
+					{
+						"de": "vending machine",
+						"en": "máquina expendedora",
+						"image": "enb_vending_machine"
+					},
+					{
+						"de": "security guard",
+						"en": "guardia de seguridad",
+						"image": "enb_security_guard"
+					},
+					{
+						"de": "police officer",
+						"en": "agente de policía",
+						"image": "polizist"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Please stand behind the yellow line.",
+				"en": "Por favor, permanezca detrás de la línea amarilla."
+			},
+			{
+				"de": "Don't lean on the doors.",
+				"en": "No se apoye en las puertas."
+			},
+			{
+				"de": "No smoking.",
+				"en": "Prohibido fumar."
+			},
+			{
+				"de": "The elevator is out of order.",
+				"en": "El ascensor no funciona."
+			},
+			{
+				"de": "Attention, please.",
+				"en": "Atención, por favor."
+			},
+			{
+				"de": "There is a delay.",
+				"en": "Hay un retraso."
+			},
+			{
+				"de": "Excuse me, is this the express?",
+				"en": "Disculpe, ¿este es el expreso?"
+			},
+			{
+				"de": "We have to transfer.",
+				"en": "Tenemos que hacer transbordo."
+			},
+			{
+				"de": "I like trains, but I don't like buses.",
+				"en": "Me gustan los trenes, pero no los autobuses."
+			},
+			{
+				"de": "I'm tired, so I take a seat.",
+				"en": "Estoy cansado, así que me siento."
+			},
+			{
+				"de": "I take the local because it stops here.",
+				"en": "Tomo el local porque para aquí."
+			},
+			{
+				"de": "Do you want the express or the local?",
+				"en": "¿Quieres el expreso o el local?"
+			}
+		],
+		"more": "Also in the station · también en la estación"
+	},
+	"opener": {
+		"photo": "b2en12_signs_opener",
+		"caption": "A subway platform in New York, with a big sign.",
+		"questions": [
+			"Is the column green or blue?",
+			"Is there a train?",
+			"Is the sign black and white?"
+		],
+		"fact": "Union Square es una de las estaciones más concurridas de Nueva York. Las letras en círculos amarillos (N, Q) son los nombres de las líneas. Fíjate en el cartel de la columna: repite el aviso en español. Muchos avisos del metro de Nueva York se publican en inglés y en español.",
+		"en": {
+			"caption": "Un andén del metro de Nueva York, con un letrero grande.",
+			"questions": [
+				"¿La columna es verde o azul?",
+				"¿Hay un tren?",
+				"¿El letrero es negro y blanco?"
+			]
+		},
+		"labels": [
+			{
+				"de": "pipe",
+				"x": 13,
+				"y": 11,
+				"en": "tubería"
+			},
+			{
+				"de": "light",
+				"x": 26,
+				"y": 17,
+				"en": "luz (tubo fluorescente)"
+			},
+			{
+				"de": "sign",
+				"x": 46,
+				"y": 27,
+				"en": "letrero"
+			},
+			{
+				"de": "poster",
+				"x": 45,
+				"y": 45,
+				"en": "aviso impreso"
+			},
+			{
+				"de": "column",
+				"x": 45,
+				"y": 75,
+				"en": "columna"
+			},
+			{
+				"de": "trash can",
+				"x": 55,
+				"y": 47,
+				"en": "bote de basura",
+				"image": "cpd_muell"
+			},
+			{
+				"de": "rail",
+				"x": 12,
+				"y": 54,
+				"en": "riel"
+			},
+			{
+				"de": "yellow strip",
+				"x": 14,
+				"y": 76,
+				"en": "franja amarilla"
+			},
+			{
+				"de": "handrail",
+				"x": 86,
+				"y": 30,
+				"side": "left",
+				"en": "pasamanos"
+			},
+			{
+				"de": "tile",
+				"x": 92,
+				"y": 57,
+				"side": "left",
+				"en": "azulejo"
+			}
+		]
+	},
+	"reading": {
+		"title": "The express train",
+		"intro": "Ana, Tom y Ben están en la estación Union Square y quieren volver a casa. Tom elige el tren; Ana lee los letreros. Un tren *local* para en todas las estaciones; un *express* se salta muchas.",
+		"photos": [
+			{
+				"photo": "b2en12_signs_read1",
+				"caption": "Turnstiles in a subway station, with red lights."
+			},
+			{
+				"photo": "b2en12_signs_read2",
+				"caption": "Inside a subway car: seats and handrails."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "We're late, so we have to hurry."
+			},
+			{
+				"who": "Tom",
+				"de": "Look, an express! I want the express because it's fast."
+			},
+			{
+				"who": "Ana",
+				"de": "The express is fast, but it doesn't stop at our station."
+			},
+			{
+				"who": "Tom",
+				"de": "I don't read signs, but I know the subway."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, look at the sign. Our station is on the local line."
+			},
+			{
+				"who": "Loudspeaker",
+				"de": "Attention, please. The express train is here. Please stand behind the yellow line."
+			},
+			{
+				"who": "Tom",
+				"de": "The express! Hurry!"
+			},
+			{
+				"who": "Ben",
+				"de": "Don't run, Tom!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, this is the express. It doesn't stop at our station."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, we can transfer at the next station."
+			},
+			{
+				"who": "Ben",
+				"de": "The next station is far, so we are going to be very late."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. Now I read the signs."
+			},
+			{
+				"who": "Ana",
+				"de": "Look, a sign: “Local trains”. It's across from this platform."
+			},
+			{
+				"who": "Tom",
+				"de": "Great! Look, I am reading a sign!"
+			},
+			{
+				"who": "Ben",
+				"de": "Very good, Tom. Now read the next one."
+			}
+		],
+		"en": "Ben: Llegamos tarde, así que tenemos que darnos prisa. · Tom: ¡Mira, un expreso! Quiero el expreso porque es rápido. · Ana: El expreso es rápido, pero no para en nuestra estación. · Tom: Yo no leo letreros, pero conozco el metro. · Ana: Tom, mira el letrero. Nuestra estación está en la línea local. · Altavoz: Atención, por favor. El tren expreso está aquí. Por favor, permanezcan detrás de la línea amarilla. · Tom: ¡El expreso! ¡Rápido! · Ben: ¡No corras, Tom! · Ana: Tom, este es el expreso. No para en nuestra estación. · Tom: Bueno, podemos hacer transbordo en la próxima estación. · Ben: La próxima estación queda lejos, así que vamos a llegar muy tarde. · Tom: Bueno, bueno. Ahora leo los letreros. · Ana: Mira, un letrero: «Local trains». Está enfrente de este andén. · Tom: ¡Genial! ¡Mira, estoy leyendo un letrero! · Ben: Muy bien, Tom. Ahora lee el siguiente.",
+		"fact": "En el metro de Nueva York hay trenes locales, que paran en todas las estaciones, y expresos, que se saltan muchas. Por eso es importante leer los letreros del andén.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom wants the express because it is",
+						"options": [
+							"fast",
+							"cheap"
+						],
+						"after": ".",
+						"answer": "fast"
+					},
+					{
+						"before": "The express does not stop at",
+						"options": [
+							"the airport",
+							"their station"
+						],
+						"after": ".",
+						"answer": "their station"
+					},
+					{
+						"before": "Loudspeaker: “Please stand behind the",
+						"options": [
+							"yellow line",
+							"red door"
+						],
+						"after": ".”",
+						"answer": "yellow line"
+					},
+					{
+						"before": "They are going to be very",
+						"options": [
+							"late",
+							"early"
+						],
+						"after": ".",
+						"answer": "late"
+					},
+					{
+						"before": "Tom: “I don’t read",
+						"options": [
+							"signs",
+							"trains"
+						],
+						"after": ".”",
+						"answer": "signs"
+					}
+				]
+			},
+			{
+				"title": "The little words",
+				"instruction": "Completa cada frase con una palabra del texto.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Tom wants the express because it is ...",
+						"answer": "fast"
+					},
+					{
+						"prompt": "Ben: “We're late, ... we have to hurry.”",
+						"answer": "so"
+					},
+					{
+						"prompt": "The express is fast, ... it doesn't stop at our station.",
+						"answer": "but"
+					},
+					{
+						"prompt": "They are going to be late because the next station is ...",
+						"answer": "far"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "And, but, or, so, because",
+			"subheading": "Cinco palabras pequeñas que unen casi todas tus frases",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Five little words · cinco palabritas",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "para qué"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*and*",
+							"sumar",
+							"I like trains *and* buses."
+						],
+						[
+							"*or*",
+							"elegir",
+							"The express *or* the local?"
+						],
+						[
+							"*but*",
+							"contrastar",
+							"It is fast, *but* it is full."
+						],
+						[
+							"*so*",
+							"el resultado",
+							"I'm late, *so* I run."
+						],
+						[
+							"*because*",
+							"la razón",
+							"I run *because* I'm late."
+						]
+					],
+					"note": "Delante de *but* y de *so* se escribe una coma."
+				},
+				{
+					"kind": "slots",
+					"title": "Two ideas, one word · dos ideas, una palabra",
+					"head": [
+						"idea 1",
+						"palabra",
+						"idea 2"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I like trains,"
+								},
+								{
+									"de": "but"
+								},
+								{
+									"de": "I don't like buses."
+								}
+							],
+							"en": "Me gustan los trenes, pero no los autobuses."
+						},
+						{
+							"cells": [
+								{
+									"de": "It's hot,"
+								},
+								{
+									"de": "so"
+								},
+								{
+									"de": "I open the window."
+								}
+							],
+							"en": "Hace calor, así que abro la ventana."
+						},
+						{
+							"cells": [
+								{
+									"de": "I open the window"
+								},
+								{
+									"de": "because"
+								},
+								{
+									"de": "it's hot."
+								}
+							],
+							"en": "Abro la ventana porque hace calor."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Why? Because …",
+					"rows": [
+						{
+							"a": "Why are you late?",
+							"b": "¿Por qué llegas tarde?"
+						},
+						{
+							"a": "*Because* the train is late.",
+							"b": "Porque el tren llega tarde."
+						},
+						{
+							"a": "It's late, *so* I take a taxi.",
+							"b": "Es tarde, así que tomo un taxi."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Porque y por qué son dos palabras",
+					"text": "Para preguntar usa **Why**: *Why are you late?* Para contestar usa **Because**: *Because the train is late.* No mezcles: *Because are you late?* ✗. Y no pongas dos conectores juntos: *Because it is hot, so …* ✗. Elige uno: **it is hot, so I open the window**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I like trains,",
+						"options": [
+							"but",
+							"so"
+						],
+						"after": "I don't like buses.",
+						"answer": "but"
+					},
+					{
+						"before": "It's late,",
+						"options": [
+							"so",
+							"because"
+						],
+						"after": "I take a taxi.",
+						"answer": "so"
+					},
+					{
+						"before": "I take a taxi",
+						"options": [
+							"so",
+							"because"
+						],
+						"after": "I'm late.",
+						"answer": "because"
+					},
+					{
+						"before": "Do you want tea",
+						"options": [
+							"and",
+							"or"
+						],
+						"after": "coffee?",
+						"answer": "or"
+					},
+					{
+						"before": "Tom is a cook",
+						"options": [
+							"and",
+							"or"
+						],
+						"after": "Ana is a student.",
+						"answer": "and"
+					},
+					{
+						"before": "Why are you late?",
+						"options": [
+							"So",
+							"Because"
+						],
+						"after": "the train is late.",
+						"answer": "Because"
+					}
+				]
+			},
+			"fact": "En español «pero» y «sino» son dos palabras; en inglés las dos se dicen *but*: *It isn't a bus, but a train.*"
+		},
+		{
+			"heading": "Signs and announcements",
+			"subheading": "Don't, No + -ing y Please: lo que dicen los letreros de la calle",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three ways to say it · tres modos de decirlo",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "español"
+						}
+					],
+					"rows": [
+						[
+							"*Don't* + verbo",
+							"Don't lean on the doors.",
+							"No se apoye en las puertas."
+						],
+						[
+							"*No* + -ing",
+							"No smoking.",
+							"Prohibido fumar."
+						],
+						[
+							"*Please* + verbo",
+							"Please stand behind the line.",
+							"Por favor, permanezca detrás de la línea."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "What the sign says · lo que dice el letrero",
+					"rows": [
+						{
+							"a": "*Exit*",
+							"b": "Salida"
+						},
+						{
+							"a": "*Out of order*",
+							"b": "Fuera de servicio"
+						},
+						{
+							"a": "*Wet floor*",
+							"b": "Piso mojado"
+						},
+						{
+							"a": "*Danger*",
+							"b": "Peligro"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Please + verb",
+					"head": [
+						"",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Please"
+								},
+								{
+									"de": "stand"
+								},
+								{
+									"de": "behind the yellow line."
+								}
+							],
+							"en": "Por favor, permanezca detrás de la línea amarilla."
+						},
+						{
+							"cells": [
+								{
+									"de": "Please"
+								},
+								{
+									"de": "hold"
+								},
+								{
+									"de": "the handrail."
+								}
+							],
+							"en": "Por favor, sujétese del pasamanos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Please"
+								},
+								{
+									"de": "wait"
+								},
+								{
+									"de": "here."
+								}
+							],
+							"en": "Por favor, espere aquí."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No smoking, no «No to smoke»",
+					"text": "En un letrero el español dice «Prohibido fumar». En inglés: **No smoking** (con -ing), o **Don't smoke** (con el verbo solo). Mal: *No to smoke*, *Don't smoking*, *Please to stand*. Después de **please** y de **don't** el verbo va simple, sin **to**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"No",
+							"Don't"
+						],
+						"after": "smoking.",
+						"answer": "No"
+					},
+					{
+						"before": "",
+						"options": [
+							"No",
+							"Don't"
+						],
+						"after": "lean on the door.",
+						"answer": "Don't"
+					},
+					{
+						"before": "Please",
+						"options": [
+							"stand",
+							"standing"
+						],
+						"after": "behind the yellow line.",
+						"answer": "stand"
+					},
+					{
+						"before": "No",
+						"options": [
+							"eating",
+							"eat"
+						],
+						"after": "here.",
+						"answer": "eating"
+					},
+					{
+						"before": "",
+						"options": [
+							"Please",
+							"No"
+						],
+						"after": "wait here.",
+						"answer": "Please"
+					},
+					{
+						"before": "No",
+						"options": [
+							"parking",
+							"park"
+						],
+						"after": "here.",
+						"answer": "parking"
+					}
+				]
+			},
+			"fact": "Los avisos de un aeropuerto o de una estación empiezan con *Attention*, y después dan la orden con *please*: así los reconoces entre el ruido."
+		}
+	],
+	"document": {
+		"photo": "b2en12_signs_doc",
+		"caption": "Station signs",
+		"intro": "Seis letreros de una estación, cada uno de un color. Lee lo que dicen y mira de qué color son. *Sign* es «letrero»; *station* es «estación».",
+		"fact": "Los letreros de seguridad usan los mismos colores casi en todas partes: rojo para prohibir, amarillo para avisar, verde para la salida y azul para dar una instrucción.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "What does it say?",
+				"instruction": "Mira los letreros y completa cada frase.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The green sign says:",
+						"after": ".",
+						"answer": "Exit"
+					},
+					{
+						"before": "The yellow sign says: Wet",
+						"after": ".",
+						"answer": "floor"
+					},
+					{
+						"before": "The elevator is out of",
+						"after": ".",
+						"answer": "order"
+					},
+					{
+						"before": "The red sign says: No",
+						"after": ".",
+						"answer": "smoking"
+					},
+					{
+						"before": "Don't",
+						"after": "on the doors.",
+						"answer": "lean"
+					}
+				]
+			},
+			{
+				"title": "What color?",
+				"instruction": "Mira los letreros y rodea el color.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The Exit sign is",
+						"options": [
+							"green",
+							"blue"
+						],
+						"after": ".",
+						"answer": "green"
+					},
+					{
+						"before": "The Wet floor sign is",
+						"options": [
+							"yellow",
+							"red"
+						],
+						"after": ".",
+						"answer": "yellow"
+					},
+					{
+						"before": "The No smoking sign is",
+						"options": [
+							"red",
+							"green"
+						],
+						"after": ".",
+						"answer": "red"
+					},
+					{
+						"before": "The sign about the yellow line is",
+						"options": [
+							"blue",
+							"orange"
+						],
+						"after": ".",
+						"answer": "blue"
+					},
+					{
+						"before": "The sign about the doors is",
+						"options": [
+							"orange",
+							"blue"
+						],
+						"after": ".",
+						"answer": "orange"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "And, but, or?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I like tea,",
+					"options": [
+						"but",
+						"and"
+					],
+					"after": "I don't like coffee.",
+					"answer": "but"
+				},
+				{
+					"before": "Do you want the express",
+					"options": [
+						"and",
+						"or"
+					],
+					"after": "the local?",
+					"answer": "or"
+				},
+				{
+					"before": "Ben is a driver",
+					"options": [
+						"and",
+						"but"
+					],
+					"after": "Tom is a cook.",
+					"answer": "and"
+				},
+				{
+					"before": "It's late,",
+					"options": [
+						"so",
+						"because"
+					],
+					"after": "we take the express.",
+					"answer": "so"
+				},
+				{
+					"before": "We take the express",
+					"options": [
+						"so",
+						"because"
+					],
+					"after": "it's fast.",
+					"answer": "because"
+				},
+				{
+					"before": "Why do you take the local?",
+					"options": [
+						"So",
+						"Because"
+					],
+					"after": "it stops here.",
+					"answer": "Because"
+				},
+				{
+					"before": "I'm tired,",
+					"options": [
+						"but",
+						"so"
+					],
+					"after": "I can't sleep.",
+					"answer": "but"
+				},
+				{
+					"before": "I'm hungry,",
+					"options": [
+						"so",
+						"but"
+					],
+					"after": "I want a pretzel.",
+					"answer": "so"
+				}
+			]
+		},
+		{
+			"title": "Join the ideas",
+			"instruction": "Une las dos ideas con la palabra entre paréntesis. Escribe la frase entera.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "It's hot. I open the window. (so)",
+					"answer": "It's hot, so I open the window."
+				},
+				{
+					"prompt": "I open the window. It's hot. (because)",
+					"answer": "I open the window because it's hot."
+				},
+				{
+					"prompt": "The express is fast. It's full. (but)",
+					"answer": "The express is fast, but it's full."
+				},
+				{
+					"prompt": "I like trains. I like buses. (and)",
+					"answer": "I like trains and buses."
+				},
+				{
+					"prompt": "We're late. We take a taxi. (so)",
+					"answer": "We're late, so we take a taxi."
+				},
+				{
+					"prompt": "We take a taxi. We are late. (because)",
+					"answer": "We take a taxi because we are late."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_feuerloescher",
+					"label": "",
+					"answer": "a fire extinguisher"
+				},
+				{
+					"image": "cpd_ueberwachungskamera",
+					"label": "",
+					"answer": "a security camera"
+				},
+				{
+					"image": "cpd_rollstuhl",
+					"label": "",
+					"answer": "a wheelchair"
+				},
+				{
+					"image": "polizist",
+					"label": "",
+					"answer": "a police officer"
+				},
+				{
+					"image": "cpd_muell",
+					"label": "",
+					"answer": "a trash can"
+				},
+				{
+					"image": "rolltreppe",
+					"label": "",
+					"answer": "an escalator"
+				},
+				{
+					"image": "cpd_zug",
+					"label": "",
+					"answer": "a train"
+				}
+			]
+		},
+		{
+			"title": "What does the sign say?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"No",
+						"Don't"
+					],
+					"after": "push the door.",
+					"answer": "Don't"
+				},
+				{
+					"before": "No",
+					"options": [
+						"swimming",
+						"swim"
+					],
+					"after": "here.",
+					"answer": "swimming"
+				},
+				{
+					"before": "Please",
+					"options": [
+						"swipe",
+						"swiping"
+					],
+					"after": "your card.",
+					"answer": "swipe"
+				},
+				{
+					"before": "",
+					"options": [
+						"Don't",
+						"No"
+					],
+					"after": "block the door.",
+					"answer": "Don't"
+				},
+				{
+					"before": "No",
+					"options": [
+						"run",
+						"running"
+					],
+					"after": "on the stairs.",
+					"answer": "running"
+				},
+				{
+					"before": "Elevator: out of",
+					"options": [
+						"order",
+						"work"
+					],
+					"after": ".",
+					"answer": "order"
+				},
+				{
+					"before": "Wet",
+					"options": [
+						"floor",
+						"door"
+					],
+					"after": ".",
+					"answer": "floor"
+				},
+				{
+					"before": "Please",
+					"options": [
+						"step",
+						"stepping"
+					],
+					"after": "back.",
+					"answer": "step"
+				}
+			]
+		},
+		{
+			"title": "Because, so, but, or",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"I take the express train",
+				"I'm tired,",
+				"The elevator is out of order,",
+				"I want a pretzel,",
+				"Ana likes the subway",
+				"Is it a local train"
+			],
+			"right": [
+				"but I don't have any money.",
+				"so I take a seat.",
+				"or an express train?",
+				"because I am late.",
+				"and she likes the bus.",
+				"so I take the stairs."
+			],
+			"answers": [
+				3,
+				1,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "Announcements",
+			"instruction": "Escucha la grabación del código Listen. Atención: es otra historia, la de un viajero llamado Tim (no es Tom), con avisos en una tienda, una estación y un aeropuerto. Ayuda: *flight* es «vuelo», *row* es «fila». Escribe cada número o palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The store closes at ... p.m.",
+					"answer": "5"
+				},
+				{
+					"prompt": "Bananas are fifty ... a pound.",
+					"answer": "cents"
+				},
+				{
+					"prompt": "The train to the airport leaves from Track ...",
+					"answer": "4"
+				},
+				{
+					"prompt": "The train leaves at 6:... p.m.",
+					"answer": "15"
+				},
+				{
+					"prompt": "Flight 482 is boarding at Gate ...",
+					"answer": "12"
+				},
+				{
+					"prompt": "Tim is in row ...",
+					"answer": "24"
+				},
+				{
+					"prompt": "Please stand behind the ... line.",
+					"answer": "yellow"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "It's hot, because I open the window.",
+					"answer": "It's hot, so I open the window."
+				},
+				{
+					"prompt": "No to smoke.",
+					"answer": "No smoking."
+				},
+				{
+					"prompt": "Please to stand behind the line.",
+					"answer": "Please stand behind the line."
+				},
+				{
+					"prompt": "Why are you late? Because the train late.",
+					"answer": "Because the train is late."
+				},
+				{
+					"prompt": "Don't to lean on the doors.",
+					"answer": "Don't lean on the doors."
+				},
+				{
+					"prompt": "I like trains, and I don't like buses.",
+					"answer": "I like trains, but I don't like buses."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "lean",
+						"en": "apoyarse",
+						"eg": "Don't lean on the doors."
+					},
+					{
+						"de": "push",
+						"en": "empujar",
+						"eg": "Push the door."
+					},
+					{
+						"de": "pull",
+						"en": "jalar",
+						"eg": "Pull the door."
+					},
+					{
+						"de": "swipe",
+						"en": "pasar la tarjeta",
+						"eg": "Swipe your card here."
+					},
+					{
+						"de": "press",
+						"en": "presionar",
+						"eg": "Press the green button."
+					},
+					{
+						"de": "step",
+						"en": "dar un paso",
+						"eg": "Step back, please."
+					},
+					{
+						"de": "hurry",
+						"en": "darse prisa",
+						"eg": "Hurry! The express is here."
+					},
+					{
+						"de": "change",
+						"en": "cambiar de tren",
+						"eg": "I change trains at Union Square."
+					}
+				]
+			},
+			{
+				"title": "Describing words · palabras para describir",
+				"items": [
+					{
+						"de": "wet",
+						"en": "mojado",
+						"eg": "The floor is wet."
+					},
+					{
+						"de": "slippery",
+						"en": "resbaloso",
+						"eg": "A wet floor is slippery."
+					},
+					{
+						"de": "allowed",
+						"en": "permitido",
+						"eg": "Smoking is not allowed."
+					},
+					{
+						"de": "loud",
+						"en": "fuerte (el sonido)",
+						"eg": "The announcement is very loud."
+					},
+					{
+						"de": "instead",
+						"en": "en lugar de eso",
+						"eg": "Take the local instead."
+					}
+				]
+			},
+			{
+				"title": "Station talk · en la estación",
+				"items": [
+					{
+						"de": "direction",
+						"en": "dirección",
+						"eg": "The train goes in this direction."
+					},
+					{
+						"de": "next stop",
+						"en": "próxima parada",
+						"eg": "The next stop is Union Square."
+					},
+					{
+						"de": "uptown",
+						"en": "hacia el norte de la ciudad",
+						"eg": "I go uptown by subway."
+					},
+					{
+						"de": "service",
+						"en": "servicio",
+						"eg": "There is no service tonight."
+					},
+					{
+						"de": "nobody",
+						"en": "nadie",
+						"eg": "Nobody is on the platform."
+					},
+					{
+						"de": "anyone",
+						"en": "alguien, cualquiera",
+						"eg": "Is anyone here?"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: lean · wet · allowed · swipe · nobody · direction.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Don't",
+					"after": "on the doors.",
+					"answer": "lean"
+				},
+				{
+					"before": "Careful! The floor is",
+					"after": ".",
+					"answer": "wet"
+				},
+				{
+					"before": "Smoking is not",
+					"after": "in the station.",
+					"answer": "allowed"
+				},
+				{
+					"before": "Please",
+					"after": "your card here.",
+					"answer": "swipe"
+				},
+				{
+					"before": "The platform is empty. ",
+					"after": "is here.",
+					"answer": "Nobody"
+				},
+				{
+					"before": "The train goes in this",
+					"after": ".",
+					"answer": "direction"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, los días, always, can, me y her, would like, el presente continuo y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "8:15 → a quarter after ...",
+					"answer": "eight"
+				},
+				{
+					"prompt": "The day after Tuesday:",
+					"answer": "Wednesday"
+				},
+				{
+					"prompt": "Ana gets up at six on 7 days of 7. She ___ gets up at six.",
+					"answer": "always"
+				},
+				{
+					"prompt": "Can Tom skate? (no)",
+					"answer": "No, he can't."
+				},
+				{
+					"prompt": "Tom helps Ana. Tom helps ...",
+					"answer": "her"
+				},
+				{
+					"prompt": "___ you like some tea? (Would / Do)",
+					"answer": "Would"
+				},
+				{
+					"prompt": "Ben ___ driving now. (is / are)",
+					"answer": "is"
+				},
+				{
+					"prompt": "Ana is from Colombia. She is ...",
+					"answer": "Colombian."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Rules for my kitchen",
+			"intro": "Tom pega una nota en la cocina de la casa. Léela y escribe cinco frases con las reglas de un lugar que conoces: tu casa, tu clase o tu trabajo.",
+			"model": {
+				"by": "Tom, on the kitchen door",
+				"de": "Rules for the kitchen\nPlease wash your plate.\nDon't eat my cookies.\nNo shoes, please.\nI like a clean kitchen because I love to cook.",
+				"en": "Reglas de la cocina: Por favor, lava tu plato. No te comas mis galletas. Sin zapatos, por favor. Me gusta una cocina limpia porque me encanta cocinar."
+			},
+			"task": {
+				"title": "Rules for your place",
+				"instruction": "Cinco frases con reglas.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Please",
+						"after": ""
+					},
+					{
+						"before": "Don't",
+						"after": ""
+					},
+					{
+						"before": "No",
+						"after": ""
+					},
+					{
+						"before": "I like a clean room because",
+						"after": ""
+					},
+					{
+						"before": "It is a small room, so",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Please open the window. Don't eat in the room. No shoes. I like a clean room because I work here. It is a small room, so please don't run."
+			},
+			"checklist": [
+				"*Please* y *Don't* con el verbo simple, y *No* con -ing",
+				"*because* para la razón y *so* para el resultado",
+				"una coma antes de *so* y de *but*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA sobre las reglas de un lugar: pídele que te pregunte por qué y contesta con because y so. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Una tienda, una estación y un aeropuerto: escucha los tres avisos una vez enteros y apunta cada hora y cada número de andén o de puerta."
+	},
+	"canDo": [
+		"Puedo unir ideas con and, but, or, so y because",
+		"Puedo contestar a Why? con Because …",
+		"Puedo leer letreros como No smoking, Don't lean on the doors y Please stand behind the line",
+		"Puedo entender un aviso corto en una estación"
+	]
+}

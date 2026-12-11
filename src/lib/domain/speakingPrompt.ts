@@ -186,7 +186,7 @@ export function renderSpeakingPrompt(options: RenderOptions): string {
 		scoringCriteria: (exercise.scoringCriteria ?? []).join(', '),
 		priorityErrors: (exercise.priorityErrors ?? []).join(', '),
 		closingLine: template.closingLine,
-		levelGuide: manifest.levelGuides?.[band] ?? '',
+		levelGuide: manifest.levelGuides?.[`${learn}-${band}`] ?? manifest.levelGuides?.[band] ?? '',
 		turnLength: manifest.turnLengths?.[band] ?? '',
 		// An exercise's own scoring rule rides with the band's note.
 		scoringNote: [manifest.scoringNotes?.[band] ?? '', exercise.scoringNote ?? '']

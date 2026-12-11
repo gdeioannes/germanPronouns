@@ -37,7 +37,7 @@ function size(q: Quiz): { n: number; unit: Unit } | null {
 		case 'listening':
 		case 'reading':
 			// One attempt asks PASSAGE_ASK of the questions (the rest come on a retry).
-			return n('inlineBlanks') ? of(n('inlineBlanks'), 'gaps') : of(Math.min(n('questions'), PASSAGE_ASK), 'questions');
+			return n('inlineBlanks') ? of(n('inlineBlanks'), 'gaps') : of(Math.min(n('questions'), (q as { ask?: number }).ask ?? PASSAGE_ASK), 'questions');
 		case 'dictation':
 			return of(n('items'), 'sentences');
 		case 'speakRepeat':

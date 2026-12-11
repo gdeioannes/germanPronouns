@@ -36,6 +36,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
 	import { GENDER_COLORS } from '$lib/domain/gender';
+	import { learning } from '$lib/domain/learning';
 	import { react, shakeOn } from '$lib/motion/fx.svelte';
 	import MedalLadder from './MedalLadder.svelte';
 	import RunSummary from './RunSummary.svelte';
@@ -96,18 +97,24 @@
 		onFixing?: (on: boolean) => void;
 	} = $props();
 
+	/** The language being learnt: its articles and its "Where is …?". */
+	const lang_ = untrack(() => learning(locale));
+	const german = lang_.code === 'de';
+
 	type Mode = 'find' | 'name' | 'listen';
 	/** The ladder, easiest first: the step's index is its medal's. */
 	const STEPS: { id: Mode; label: string; hint: string }[] = [
 		{ id: 'find', label: t('Read'), hint: t('find what the question names.') },
-		{ id: 'name', label: t('Article'), hint: t('find it, then choose der, die or das.') },
+		{ id: 'name', label: t('Article'), hint: lang_.ui?.huntHint ?? t('find it, then choose der, die or das.') },
 		{ id: 'listen', label: t('Listen'), hint: t('hear the noun, find it, then write it with its article.') }
 	];
-	const ARTICLES = ['der', 'die', 'das'] as const;
+	const ARTICLES = lang_.articles;
 	/** Misses on one question before the right object is shown. */
 	const MAX_MISSES = 3;
-	const GENDER: Record<string, 'm' | 'f' | 'n'> = { der: 'm', die: 'f', das: 'n' };
+	const GENDER = lang_.gender;
 	const full = (s: SuchbildSpot) => `${s.article} ${s.de}`;
+	const where = (s: SuchbildSpot) => lang_.where(s.article);
+	const ask = (s: SuchbildSpot) => `${where(s)[0]} ${full(s)}${where(s)[1]}`;
 	const colour = (s: SuchbildSpot) => GENDER_COLORS[GENDER[s.article]];
 
 	const run = new LadderRun(untrack(() => quiz.storageKeyPrefix), STEPS);
@@ -269,7 +276,7 @@
 		}
 		announce(
 			mode === 'find'
-				? [{ text: `Wo ist ${full(spot)}?`, lang: locale }]
+				? [{ text: ask(spot), lang: locale }]
 				: [{ text: 'Find' }, { text: spot.de, lang: locale }, { text: t(', then choose its article.') }]
 		);
 	}
@@ -289,7 +296,7 @@
 	async function speakQuestion(spot: SuchbildSpot, auto = false) {
 		const asking = mode;
 		if (auto && asking !== 'listen' && !progress.autoSpeak) return;
-		const spoken = await tts.speak(asking === 'find' ? `Wo ist ${full(spot)}?` : spot.de, { locale });
+		const spoken = await tts.speak(asking === 'find' ? ask(spot) : spot.de, { locale });
 		if (spot !== current || asking !== 'listen') return;
 		silent = !spoken;
 		if (silent) announce([{ text: t('No voice is available, so the word is written:') }, { text: spot.de, lang: locale }]);
@@ -383,7 +390,7 @@
 		} else if (mode === 'name') {
 			tappedWrong = null;
 			phase = 'article';
-			announce(t('Found it. Now the article: der, die or das?'));
+			announce(lang_.ui?.huntFound ?? t('Found it. Now the article: der, die or das?'));
 		} else if (mode === 'listen') {
 			tappedWrong = null;
 			phase = 'write';
@@ -755,16 +762,16 @@
 			</p>
 		{:else if mode === 'find'}
 			<p class="q" lang={locale}>
-				Wo ist <span class="article">{current.article}</span>
-				{current.de}?
-				<SpeakButton text={`Wo ist ${full(current)}?`} {locale} />
+				{where(current)[0]} <span class="article">{current.article}</span>
+				{current.de}{where(current)[1]}
+				<SpeakButton text={ask(current)} {locale} />
 			</p>
 		{:else if mode === 'name'}
 			<!-- The article is the question: a gap, and no speak button, which
 			     would say it. -->
 			<p class="q" lang={locale}>
-				Wo ist <span class="gap" class:asking={phase === 'article'} aria-label="which article?">___</span>
-				{current.de}?
+				{where(current)[0]} <span class="gap" class:asking={phase === 'article'} aria-label="which article?">___</span>
+				{current.de}{where(current)[1]}
 			</p>
 		{:else}
 			<!-- The listen step: the question is only heard. -->
@@ -812,7 +819,7 @@
 					bind:value={written}
 					lang={locale}
 					aria-label={t('Write it, with its article')}
-					placeholder="der / die / das …"
+					placeholder="{ARTICLES.join(' / ')} …"
 					autocomplete="off"
 					autocapitalize="off"
 					autocorrect="off"
@@ -824,7 +831,7 @@
 				</button>
 			</form>
 		{:else if verdict === 'right'}
-			<p class="verdict right"><Icon name="check" size="1em" /> Richtig!</p>
+			<p class="verdict right"><Icon name="check" size="1em" /> <span lang={locale}>{lang_.right}</span></p>
 		{:else if verdict === 'half'}
 			<p class="verdict half"><Icon name="check" size="1em" /> {t('Found on try {n}: half a point.', { n: misses + 1 })}</p>
 		{:else if verdict === 'wrong'}

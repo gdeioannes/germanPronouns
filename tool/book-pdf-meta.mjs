@@ -22,12 +22,13 @@ const MARK = '%lq-meta';
  * or the set's (BOOK_EDITION in version.ts); every language edition of a book is
  * reprinted together.
  */
-export function bookEditionOf(level, lang) {
+export function bookEditionOf(level, lang, course = 'de_cert_a1') {
 	const books = readFileSync(`${root}src/lib/content/books.ts`, 'utf8');
 	const version = readFileSync(`${root}src/lib/version.ts`, 'utf8');
 	const pick = (src) => ({ n: Number(src.match(/\bn:\s*(\d+)/)[1]), date: src.match(/date:\s*'([^']+)'/)[1] });
 	const set = pick(version.slice(version.indexOf('export const BOOK_EDITION')));
-	const line = books.split('\n').find((l) => l.includes(`level: '${level}'`)) ?? '';
+	// An entry with no course is the German course's book.
+	const line = books.split('\n').find((l) => l.includes(`level: '${level}'`) && (course === 'de_cert_a1' ? !l.includes('course:') : l.includes(`course: '${course}'`))) ?? '';
 	// Constant names may hold digits (A1_LAYOUT); [A-Z_]+ stopped at the 1 and read "A".
 	const own = line.match(/edition:\s*([A-Z][A-Z0-9_]*)/)?.[1];
 	if (!own) return set;
@@ -43,15 +44,28 @@ export function stampedEdition(buf) {
 
 const LANG_NAMES = { ar: 'Arabic', tr: 'Turkish', uk: 'Ukrainian', fr: 'French', es: 'Spanish' };
 
-/** Level → German subtitle, read from the one list (src/lib/content/books.ts). */
-function subtitles() {
+/** Level → subtitle of a course's book, read from the one list (src/lib/content/books.ts). */
+function subtitles(course = 'de_cert_a1') {
 	const src = readFileSync(`${root}src/lib/content/books.ts`, 'utf8');
-	return Object.fromEntries([...src.matchAll(/level: '([ABC][12]\.[12])'[^}]*?sub: '([^']+)'/g)].map((m) => [m[1], m[2]]));
+	return Object.fromEntries(
+		[...src.matchAll(/\{ (?:course: '([a-z0-9_]+)', )?level: '([ABC][12]\.[12])'[^}]*?sub: '([^']+)'/g)].filter((m) => (m[1] ?? 'de_cert_a1') === course).map((m) => [m[2], m[3]])
+	);
 }
 
 /** The info for one book: `level` like "A1.1", `lang` a second-language edition or null. */
-export function bookInfo(level, lang, sub = subtitles()[level]) {
+export function bookInfo(level, lang, sub = subtitles()[level], course = 'de_cert_a1') {
 	const cefr = level.slice(0, 2);
+	if (course === 'en_cert_a1') {
+		const ed = bookEditionOf(level, lang, course);
+		return {
+			Edition: `${ed.n} (${ed.date})`,
+			Title: `English ${level} · ${sub}: Free English Textbook for Spanish Speakers, CEFR ${cefr} (PDF)`,
+			Author: 'Language Quiz (languagequiz.org)',
+			Subject: `Free English course book for Spanish speakers, level ${level} (CEFR ${cefr}), explained in Spanish: each chapter a real place in the United States, with words, a story, grammar, a real document and exercises. Audio, flashcards and answer checks free at languagequiz.org.`,
+			Keywords: `English textbook, free English book PDF, inglés para hispanohablantes, ${level}, CEFR ${cefr}, American English, English exercises, English course`,
+			Creator: 'languagequiz.org'
+		};
+	}
 	const edition = lang ? `, explained in ${LANG_NAMES[lang] ?? lang}` : '';
 	const ed = bookEditionOf(level, lang);
 	return {
@@ -146,8 +160,10 @@ export function stampBookPdf(file) {
 	const m = file.match(/([ABC][12]\.[12])[\\/]([a-z]{2})\.pdf$/);
 	if (!m) throw new Error(`not a book PDF path (books/v2/<level>/<lang>.pdf): ${file}`);
 	const level = m[1];
+	// books/v2/<course>/<level>/es.pdf is another course's book.
+	const course = file.match(/v2[\\/]([a-z]{2}_[a-z]+_[a-z0-9]+)[\\/][ABC][12]\.[12][\\/]/)?.[1] ?? 'de_cert_a1';
 	const buf = readFileSync(file);
-	const out = stampPdf(buf, bookInfo(level, m[2] === 'en' ? null : m[2]));
+	const out = stampPdf(buf, bookInfo(level, m[2] === 'en' ? null : m[2], course === 'de_cert_a1' ? undefined : subtitles(course)[level], course));
 	if (out === buf) return false;
 	writeFileSync(file, out);
 	return true;

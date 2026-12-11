@@ -9,24 +9,35 @@
 // here, so the clip a line asks for is the one that was recorded.
 
 import voicesDe from '$content/book2/de_cert_a1/_voices.json';
+import voicesEn from '$content/book2/en_cert_a1/_voices.json';
 
 type Gender = 'male' | 'female';
 
 const GENDERS: Record<string, Record<string, Gender>> = {
-	de_cert_a1: voicesDe as Record<string, Gender>
+	de_cert_a1: voicesDe as Record<string, Gender>,
+	en_cert_a1: voicesEn as Record<string, Gender>
 };
 
-/** The recurring cast: the same voice in every chapter they speak in. */
-const FIXED: Record<string, string> = {
-	Maya: 'Leda',
-	Lena: 'Zephyr',
-	'Frau Huber': 'Gacrux',
-	Vroni: 'Aoede',
-	Paula: 'Despina',
-	Max: 'Puck',
-	Jonas: 'Orus',
-	'Dr. Brummer': 'Charon',
-	Timo: 'Fenrir'
+/** The recurring cast of each course: the same voice in every chapter they speak in. */
+const FIXED_BY_COURSE: Record<string, Record<string, string>> = {
+	de_cert_a1: {
+		Maya: 'Leda',
+		Lena: 'Zephyr',
+		'Frau Huber': 'Gacrux',
+		Vroni: 'Aoede',
+		Paula: 'Despina',
+		Max: 'Puck',
+		Jonas: 'Orus',
+		'Dr. Brummer': 'Charon',
+		Timo: 'Fenrir'
+	},
+	en_cert_a1: {
+		Ana: 'Leda',
+		Tom: 'Puck',
+		Ben: 'Orus',
+		'Ms. Grant': 'Gacrux',
+		Omar: 'Charon'
+	}
 };
 
 /** Everyone else takes the first voice of their gender not yet heard in the chapter. */
@@ -46,7 +57,7 @@ export function castBookVoices(courseId: string, lines: { who?: string | null }[
 	const speakers = [...new Set(lines.map((l) => l.who).filter((w): w is string => !!w))];
 	// The recurring cast first, so a stranger never takes their voice.
 	for (const who of speakers) {
-		const fixed = FIXED[person(who)];
+		const fixed = (FIXED_BY_COURSE[courseId] ?? {})[person(who)];
 		if (fixed) {
 			cast.set(who, fixed);
 			used.add(fixed);

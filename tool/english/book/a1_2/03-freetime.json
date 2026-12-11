@@ -1,0 +1,1577 @@
+{
+	"id": "freetime",
+	"n": 3,
+	"title": "Free time",
+	"subtitle": "Lo que sabes hacer y lo que te gusta: can, can't, like, love y hate con -ing",
+	"world": "The boardwalk at Venice Beach, Los Angeles",
+	"accent": "sage",
+	"quiz": "en_a1_2_can",
+	"listenQuiz": "en_a1_2_listen_free_time",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "Games · On the beach · Fun",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_can",
+				"for": "Can Tom skate?",
+				"note": "Completa frases con can y can't como las del texto."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_can",
+				"for": "Can and can't",
+				"note": "Elige can o can't y el verbo sin to."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_like_ing",
+				"for": "Like, love, hate + -ing",
+				"note": "Escribe el verbo con -ing después de like, love o hate."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_free_time",
+				"for": "The class flyer",
+				"note": "Un diálogo de tiempo libre."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_can",
+				"for": "Exercises 1 to 3 · Can",
+				"note": "Más frases con can, can't y Can I …?, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_like_ing",
+				"for": "Exercises 4 and 5 · -ing",
+				"note": "Más frases con like, love y hate, y el -ing bien escrito."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Your free time",
+				"note": "Habla con una IA de lo que sabes hacer y lo que te gusta hacer los fines de semana."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintinueve palabras para un paseo por la playa. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Games and sports · juegos y deportes",
+				"items": [
+					{
+						"de": "skateboard",
+						"en": "patineta, monopatín",
+						"image": "skateboard"
+					},
+					{
+						"de": "surfboard",
+						"en": "tabla de surf",
+						"image": "surfbrett"
+					},
+					{
+						"de": "fishing rod",
+						"en": "caña de pescar",
+						"image": "angelrute"
+					},
+					{
+						"de": "piano",
+						"en": "piano",
+						"image": "klavier"
+					},
+					{
+						"de": "chess",
+						"en": "ajedrez",
+						"image": "cpd_schachbrett"
+					},
+					{
+						"de": "table tennis",
+						"en": "ping-pong",
+						"image": "tischtennisplatte"
+					},
+					{
+						"de": "typewriter",
+						"en": "máquina de escribir",
+						"image": "schreibmaschine"
+					},
+					{
+						"de": "roller skates",
+						"en": "patines",
+						"image": "enb_roller_skates"
+					},
+					{
+						"de": "helmet",
+						"en": "casco",
+						"image": "enb_helmet"
+					},
+					{
+						"de": "soccer ball",
+						"en": "balón de fútbol",
+						"image": "fussball"
+					}
+				]
+			},
+			{
+				"title": "On the beach · en la playa",
+				"items": [
+					{
+						"de": "ocean",
+						"en": "océano",
+						"image": "cpd_meer"
+					},
+					{
+						"de": "beach",
+						"en": "playa",
+						"image": "enb_beach"
+					},
+					{
+						"de": "sand",
+						"en": "arena",
+						"image": "enb_sand"
+					},
+					{
+						"de": "wave",
+						"en": "ola",
+						"image": "enb_wave"
+					},
+					{
+						"de": "sunglasses",
+						"en": "lentes de sol",
+						"image": "sonnenbrille"
+					},
+					{
+						"de": "lifeguard",
+						"en": "salvavidas",
+						"image": "enb_lifeguard"
+					},
+					{
+						"de": "seagull",
+						"en": "gaviota",
+						"image": "enb_seagull"
+					},
+					{
+						"de": "sunscreen",
+						"en": "bloqueador solar",
+						"image": "enb_sunscreen"
+					},
+					{
+						"de": "boardwalk",
+						"en": "paseo marítimo de tablas",
+						"image": "enb_boardwalk"
+					}
+				]
+			},
+			{
+				"title": "Fun · diversión",
+				"items": [
+					{
+						"de": "movie",
+						"en": "película",
+						"image": "film"
+					},
+					{
+						"de": "concert",
+						"en": "concierto",
+						"image": "konzert"
+					},
+					{
+						"de": "music",
+						"en": "música",
+						"image": "musik"
+					},
+					{
+						"de": "song",
+						"en": "canción"
+					},
+					{
+						"de": "game",
+						"en": "juego, partido"
+					},
+					{
+						"de": "artist",
+						"en": "artista",
+						"image": "cpd_kuenstler"
+					},
+					{
+						"de": "team",
+						"en": "equipo",
+						"image": "mannschaft"
+					},
+					{
+						"de": "street performer",
+						"en": "artista callejero",
+						"image": "enb_street_performer"
+					},
+					{
+						"de": "skater",
+						"en": "patinador, patinadora",
+						"image": "enb_skater"
+					},
+					{
+						"de": "dancer",
+						"en": "bailarín, bailarina",
+						"image": "enb_dancer"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Can you swim? · Yes, I can. · No, I can't.",
+				"en": "¿Sabes nadar? · Sí. · No."
+			},
+			{
+				"de": "I can play the guitar.",
+				"en": "Sé tocar la guitarra."
+			},
+			{
+				"de": "I can't skate.",
+				"en": "No sé patinar."
+			},
+			{
+				"de": "Can I sit here?",
+				"en": "¿Puedo sentarme aquí?"
+			},
+			{
+				"de": "I like swimming.",
+				"en": "Me gusta nadar."
+			},
+			{
+				"de": "I love dancing.",
+				"en": "Me encanta bailar."
+			},
+			{
+				"de": "I hate skating.",
+				"en": "Odio patinar."
+			},
+			{
+				"de": "Do you like cooking?",
+				"en": "¿Te gusta cocinar?"
+			},
+			{
+				"de": "What do you do for fun?",
+				"en": "¿Qué haces por diversión?"
+			},
+			{
+				"de": "Of course I can!",
+				"en": "¡Claro que sí!"
+			},
+			{
+				"de": "Ouch!",
+				"en": "¡Ay! (de dolor)"
+			}
+		],
+		"more": "Also on the boardwalk · también en el paseo"
+	},
+	"opener": {
+		"photo": "b2en12_freetime_opener",
+		"caption": "The boardwalk at Venice Beach: palm trees, tall white houses and a path.",
+		"questions": [
+			"Are there palm trees?",
+			"Are there people on the path?",
+			"Is the house old or new?"
+		],
+		"fact": "El Venice Beach Boardwalk, también llamado Ocean Front Walk, mide unas dos millas (unos 3 km) y es famoso por sus patinadores y artistas callejeros. Esta foto muestra un tramo tranquilo, con casas junto al camino.",
+		"en": {
+			"caption": "El paseo de Venice Beach: palmeras, casas blancas altas y un camino.",
+			"questions": [
+				"¿Hay palmeras?",
+				"¿Hay gente en el camino?",
+				"¿La casa es vieja o nueva?"
+			]
+		},
+		"labels": [
+			{
+				"de": "window",
+				"x": 45,
+				"y": 10,
+				"en": "ventana",
+				"image": "fenster"
+			},
+			{
+				"de": "balcony",
+				"x": 18,
+				"y": 33,
+				"en": "balcón",
+				"image": "balkon"
+			},
+			{
+				"de": "door",
+				"x": 26,
+				"y": 47,
+				"en": "puerta",
+				"image": "tuer"
+			},
+			{
+				"de": "railing",
+				"x": 50,
+				"y": 56,
+				"en": "barandal"
+			},
+			{
+				"de": "palm tree",
+				"x": 73.5,
+				"y": 44,
+				"en": "palmera",
+				"image": "palme"
+			},
+			{
+				"de": "wall",
+				"x": 62,
+				"y": 76,
+				"en": "muro"
+			},
+			{
+				"de": "plant",
+				"x": 25,
+				"y": 67,
+				"en": "planta",
+				"image": "pflanze"
+			},
+			{
+				"de": "bush",
+				"x": 86,
+				"y": 72,
+				"side": "left",
+				"en": "arbusto"
+			},
+			{
+				"de": "post",
+				"x": 39,
+				"y": 79,
+				"en": "poste"
+			},
+			{
+				"de": "path",
+				"x": 35,
+				"y": 90,
+				"en": "camino",
+				"image": "weg"
+			}
+		]
+	},
+	"reading": {
+		"title": "Can Tom skate?",
+		"intro": "Tom, Ana y Ben pasean por Venice Beach. Tom habla de todo lo que sabe hacer. Ben, tranquilo, sabe la verdad. *Ouch* es lo que dices cuando te duele algo.",
+		"photos": [
+			{
+				"photo": "b2en12_freetime_read1",
+				"caption": "A skater at the beach, at sunset."
+			},
+			{
+				"photo": "b2en12_freetime_read2",
+				"caption": "The sunset at the ocean."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "I love Venice Beach! I love walking here and swimming here and eating here!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, look at those skateboards. Can you skate?"
+			},
+			{
+				"who": "Tom",
+				"de": "Of course I can! I can skate, I can surf, and I can play the guitar."
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, you can't skate. You never skate."
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, I can! Here is a skateboard."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, please, no!"
+			},
+			{
+				"who": "Tom",
+				"de": "Look! I can skate! I can ... Ouch!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom! Are you OK?"
+			},
+			{
+				"who": "Tom",
+				"de": "I am OK. I hate skating!"
+			},
+			{
+				"who": "Ben",
+				"de": "I like skating. I skate every Sunday."
+			},
+			{
+				"who": "Tom",
+				"de": "You can skate? I don't know that!"
+			},
+			{
+				"who": "Ben",
+				"de": "You never ask."
+			},
+			{
+				"who": "Ana",
+				"de": "I can't skate, but I love dancing. Music, please!"
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. I can't skate. But I can talk!"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, you can."
+			}
+		],
+		"en": "Tom: ¡Me encanta Venice Beach! ¡Me encanta caminar aquí, nadar aquí y comer aquí! · Ana: Tom, mira esas patinetas. ¿Sabes patinar? · Tom: ¡Claro que sí! Sé patinar, sé surfear y sé tocar la guitarra. · Ben: Tom, no sabes patinar. Nunca patinas. · Tom: ¡Sí sé! Aquí hay una patineta. · Ana: Tom, por favor, ¡no! · Tom: ¡Mira! ¡Sé patinar! Puedo... ¡Ay! · Ana: ¡Tom! ¿Estás bien? · Tom: Estoy bien. ¡Odio patinar! · Ben: A mí me gusta patinar. Patino todos los domingos. · Tom: ¿Sabes patinar? ¡Yo no sabía eso! · Ben: Tú nunca preguntas. · Ana: Yo no sé patinar, pero me encanta bailar. ¡Música, por favor! · Tom: Bueno, bueno. No sé patinar. ¡Pero sé hablar! · Ben: Sí, eso sí.",
+		"fact": "Venice Beach tiene un skatepark grande junto al mar, con curvas de cemento, abierto al público. Se ve en la foto de la izquierda.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom says he can",
+						"options": [
+							"skate",
+							"cook"
+						],
+						"after": ".",
+						"answer": "skate"
+					},
+					{
+						"before": "Ben says Tom",
+						"options": [
+							"can't skate",
+							"can't talk"
+						],
+						"after": ".",
+						"answer": "can't skate"
+					},
+					{
+						"before": "After the skateboard, Tom",
+						"options": [
+							"hates skating",
+							"loves skating"
+						],
+						"after": ".",
+						"answer": "hates skating"
+					},
+					{
+						"before": "Ben skates every",
+						"options": [
+							"Sunday",
+							"Saturday"
+						],
+						"after": ".",
+						"answer": "Sunday"
+					},
+					{
+						"before": "Ana can't skate, but she loves",
+						"options": [
+							"dancing",
+							"swimming"
+						],
+						"after": ".",
+						"answer": "dancing"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Escribe el nombre: Tom, Ana o Ben.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "Who says \"Ouch!\"?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who hates skating?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who skates every Sunday?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who loves dancing?",
+						"answer": "Ana"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Can and can't",
+			"subheading": "Saber o poder hacer algo: una sola palabra para todas las personas",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Can for everyone",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "sí"
+						},
+						{
+							"text": "no"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"I · you · we · they",
+							"*can* swim",
+							"*can't* swim",
+							"*Can* you swim?"
+						],
+						[
+							"he · she · it",
+							"*can* swim",
+							"*can't* swim",
+							"*Can* she swim?"
+						]
+					],
+					"note": "*Can't* se escribe también *cannot*, una sola palabra. Con *he*, *she* e *it* no hay -s: **she can**, nunca *she cans*."
+				},
+				{
+					"kind": "slots",
+					"title": "Question and answer",
+					"head": [
+						"",
+						"quién",
+						""
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Can"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "skate?"
+								}
+							],
+							"en": "¿Sabes patinar?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Yes,"
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "can."
+								}
+							],
+							"en": "Sí."
+						},
+						{
+							"cells": [
+								{
+									"de": "No,"
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "can't."
+								}
+							],
+							"en": "No."
+						},
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "can you"
+								},
+								{
+									"de": "do?"
+								}
+							],
+							"en": "¿Qué sabes hacer?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Three jobs of can",
+					"rows": [
+						{
+							"a": "I *can* swim.",
+							"b": "Sé nadar. (saber hacer algo)"
+						},
+						{
+							"a": "*Can* I sit here?",
+							"b": "¿Puedo sentarme aquí? (permiso)"
+						},
+						{
+							"a": "*Can* you open the window?",
+							"b": "¿Puedes abrir la ventana? (un favor)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin to y sin -s",
+					"text": "Después de *can* va el verbo solo: **I can cook**, no *I can to cook*. Y *can* no cambia: **he can play**, no *he cans* ni *he can plays*. Se oye distinto: *can* es corto, casi «ken»; *can't* es largo y fuerte, «cant»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She",
+						"options": [
+							"can",
+							"cans"
+						],
+						"after": "swim.",
+						"answer": "can"
+					},
+					{
+						"before": "I can",
+						"options": [
+							"speak",
+							"to speak"
+						],
+						"after": "Spanish.",
+						"answer": "speak"
+					},
+					{
+						"before": "",
+						"options": [
+							"Can",
+							"Do"
+						],
+						"after": "you cook?",
+						"answer": "Can"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"can't",
+							"don't can"
+						],
+						"after": "skate.",
+						"answer": "can't"
+					},
+					{
+						"before": "",
+						"options": [
+							"Can",
+							"Are"
+						],
+						"after": "I open the window?",
+						"answer": "Can"
+					},
+					{
+						"before": "He can",
+						"options": [
+							"play",
+							"plays"
+						],
+						"after": "the guitar.",
+						"answer": "play"
+					}
+				]
+			},
+			"fact": "En español usas dos verbos: *saber* (sé nadar) y *poder* (puedo entrar). En inglés los dos son *can*: *I can swim*, *I can come*."
+		},
+		{
+			"heading": "Like, love, hate + -ing",
+			"subheading": "Lo que te gusta hacer: después de like, love y hate, el verbo termina en -ing",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "From love to hate",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*love*",
+							"me encanta",
+							"I love dancing."
+						],
+						[
+							"*like*",
+							"me gusta",
+							"I like swimming."
+						],
+						[
+							"*don't like*",
+							"no me gusta",
+							"I don't like cooking."
+						],
+						[
+							"*hate*",
+							"odio",
+							"I hate skating."
+						]
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Spelling the -ing",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "con -ing"
+						},
+						{
+							"text": "regla"
+						}
+					],
+					"rows": [
+						[
+							"play",
+							"*playing*",
+							"+ -ing"
+						],
+						[
+							"make · dance",
+							"*making* · *dancing*",
+							"se quita la -e"
+						],
+						[
+							"swim · run · sit",
+							"*swimming* · *running* · *sitting*",
+							"la consonante se dobla"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Say it",
+					"head": [
+						"quién",
+						"verbo",
+						"-ing"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "love"
+								},
+								{
+									"de": "dancing."
+								}
+							],
+							"en": "Me encanta bailar."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "doesn't like"
+								},
+								{
+									"de": "cooking."
+								}
+							],
+							"en": "No le gusta cocinar."
+						},
+						{
+							"cells": [
+								{
+									"de": "Do you"
+								},
+								{
+									"de": "like"
+								},
+								{
+									"de": "swimming?"
+								}
+							],
+							"en": "¿Te gusta nadar?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El español usa el infinitivo",
+					"text": "En español dices «me gusta nadar», con infinitivo. En inglés va el verbo con **-ing**: **I like swimming**, no *I like swim*. Y con *he*, *she*, *it*: *he likes swimming*, *she loves dancing*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Short answers",
+					"rows": [
+						{
+							"a": "Do you like cooking?",
+							"b": "*Yes, I do.* · *No, I don't.*"
+						},
+						{
+							"a": "Does she like dancing?",
+							"b": "*Yes, she does.* · *No, she doesn't.*"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I love",
+						"options": [
+							"swimming",
+							"swim"
+						],
+						"after": ".",
+						"answer": "swimming"
+					},
+					{
+						"before": "She",
+						"options": [
+							"likes",
+							"like"
+						],
+						"after": "dancing.",
+						"answer": "likes"
+					},
+					{
+						"before": "Do you",
+						"options": [
+							"like",
+							"likes"
+						],
+						"after": "running?",
+						"answer": "like"
+					},
+					{
+						"before": "He doesn't",
+						"options": [
+							"like",
+							"likes"
+						],
+						"after": "cooking.",
+						"answer": "like"
+					},
+					{
+						"before": "We hate",
+						"options": [
+							"making",
+							"make"
+						],
+						"after": "beds.",
+						"answer": "making"
+					},
+					{
+						"before": "They love",
+						"options": [
+							"playing",
+							"plays"
+						],
+						"after": "chess.",
+						"answer": "playing"
+					}
+				]
+			},
+			"fact": "*Like*, *love* y *hate* van también con un nombre: *I like music*, *I love pizza*, *I hate Mondays*. Con un verbo, siempre -ing."
+		}
+	],
+	"document": {
+		"photo": "b2en12_freetime_doc",
+		"caption": "A community center class flyer",
+		"intro": "Un centro comunitario (*community center*) anuncia clases para el tiempo libre. Busca el día, la hora y el precio de cada una. *Class* es «clase» y *free* es «gratis».",
+		"fact": "Los centros comunitarios (*community centers*) de las ciudades estadounidenses suelen ofrecer clases baratas de deporte, baile y música para todas las edades.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "How much?",
+				"instruction": "Lee el volante y escribe el precio de cada clase.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A guitar class is",
+						"after": "dollars.",
+						"answer": "20"
+					},
+					{
+						"before": "A swimming class is",
+						"after": "dollars.",
+						"answer": "15"
+					},
+					{
+						"before": "A dance class is",
+						"after": "dollars.",
+						"answer": "12"
+					},
+					{
+						"before": "A soccer class is",
+						"after": "dollars.",
+						"answer": "5"
+					},
+					{
+						"before": "The chess class is",
+						"after": ".",
+						"answer": "free"
+					}
+				]
+			},
+			{
+				"title": "Read the flyer",
+				"instruction": "Rodea lo que dice el volante.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Swimming is on",
+						"options": [
+							"Saturday",
+							"Sunday"
+						],
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "The dance class starts at",
+						"options": [
+							"7:30 p.m.",
+							"7:30 a.m."
+						],
+						"after": ".",
+						"answer": "7:30 p.m."
+					},
+					{
+						"before": "Chess is on",
+						"options": [
+							"Thursday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "The soccer class is at",
+						"options": [
+							"10:00 a.m.",
+							"10:00 p.m."
+						],
+						"after": ".",
+						"answer": "10:00 a.m."
+					},
+					{
+						"before": "The phone number is 310-555-",
+						"options": [
+							"0123",
+							"0132"
+						],
+						"after": ".",
+						"answer": "0123"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Can or not?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ben",
+					"options": [
+						"can",
+						"cans"
+					],
+					"after": "skate.",
+					"answer": "can"
+				},
+				{
+					"before": "I",
+					"options": [
+						"can",
+						"can to"
+					],
+					"after": "speak Spanish.",
+					"answer": "can"
+				},
+				{
+					"before": "",
+					"options": [
+						"Can",
+						"Do"
+					],
+					"after": "you cook? Yes, I can.",
+					"answer": "Can"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"can't",
+						"don't can"
+					],
+					"after": "skate.",
+					"answer": "can't"
+				},
+				{
+					"before": "She",
+					"options": [
+						"can",
+						"is can"
+					],
+					"after": "sing.",
+					"answer": "can"
+				},
+				{
+					"before": "They can",
+					"options": [
+						"dance",
+						"dances"
+					],
+					"after": ".",
+					"answer": "dance"
+				},
+				{
+					"before": "",
+					"options": [
+						"Can",
+						"Are"
+					],
+					"after": "I sit here?",
+					"answer": "Can"
+				},
+				{
+					"before": "We",
+					"options": [
+						"can't",
+						"not can"
+					],
+					"after": "swim.",
+					"answer": "can't"
+				}
+			]
+		},
+		{
+			"title": "Who can do what?",
+			"instruction": "El signo ✓ quiere decir «puede» y ✗ «no puede». Escribe una frase con can o can't.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Tom ✓ talk",
+					"answer": "Tom can talk."
+				},
+				{
+					"prompt": "Tom ✗ skate",
+					"answer": "Tom can't skate."
+				},
+				{
+					"prompt": "Ben ✓ skate",
+					"answer": "Ben can skate."
+				},
+				{
+					"prompt": "Ana ✓ dance",
+					"answer": "Ana can dance."
+				},
+				{
+					"prompt": "Ana ✗ skate",
+					"answer": "Ana can't skate."
+				},
+				{
+					"prompt": "Ben ✓ drive a bus",
+					"answer": "Ben can drive a bus."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe el nombre de cada dibujo, con *a* o *an* si hace falta.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "skateboard",
+					"label": "",
+					"answer": "a skateboard"
+				},
+				{
+					"image": "klavier",
+					"label": "",
+					"answer": "a piano"
+				},
+				{
+					"image": "gitarre",
+					"label": "",
+					"answer": "a guitar"
+				},
+				{
+					"image": "angelrute",
+					"label": "",
+					"answer": "a fishing rod"
+				},
+				{
+					"image": "cpd_schachbrett",
+					"label": "",
+					"answer": "chess"
+				},
+				{
+					"image": "surfbrett",
+					"label": "",
+					"answer": "a surfboard"
+				},
+				{
+					"image": "schreibmaschine",
+					"label": "",
+					"answer": "a typewriter"
+				},
+				{
+					"image": "fussball",
+					"label": "",
+					"answer": "a soccer ball"
+				}
+			]
+		},
+		{
+			"title": "Question and answer",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Can you skate?",
+				"Do you like swimming?",
+				"Can I sit here?",
+				"What do you do for fun?",
+				"Can Tom skate?",
+				"Does Ana like dancing?"
+			],
+			"right": [
+				"No, he can't.",
+				"Yes, I do.",
+				"Yes, you can.",
+				"I love playing chess.",
+				"Yes, I can.",
+				"Yes, she does."
+			],
+			"answers": [
+				4,
+				1,
+				2,
+				3,
+				0,
+				5
+			]
+		},
+		{
+			"title": "The -ing form",
+			"instruction": "Escribe el verbo con -ing.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "I like (swim) ...",
+					"answer": "I like swimming."
+				},
+				{
+					"prompt": "She loves (dance) ...",
+					"answer": "She loves dancing."
+				},
+				{
+					"prompt": "We hate (run) ...",
+					"answer": "We hate running."
+				},
+				{
+					"prompt": "He likes (make) ...",
+					"answer": "He likes making."
+				},
+				{
+					"prompt": "I love (play) chess.",
+					"answer": "I love playing chess."
+				},
+				{
+					"prompt": "They like (cook) ...",
+					"answer": "They like cooking."
+				},
+				{
+					"prompt": "Tom hates (sit) ...",
+					"answer": "Tom hates sitting."
+				},
+				{
+					"prompt": "Ben likes (write) ...",
+					"answer": "Ben likes writing."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Typewriters and roller skates",
+			"instruction": "Escucha la grabación del código: Mia y Ben, dos compañeros de trabajo, hablan de su tiempo libre (es otra conversación; este Ben no es el amigo de Tom). Ayuda: *roller derby* es un deporte sobre patines, *night* es «noche» y *letter* es «carta». Escribe cada dato. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Ben has ... typewriters.",
+					"answer": "12"
+				},
+				{
+					"prompt": "Mia plays roller derby on ... nights.",
+					"answer": "Thursday"
+				},
+				{
+					"prompt": "They play at ...",
+					"answer": "7:30 p.m."
+				},
+				{
+					"prompt": "Ben's favorite typewriter is from ...",
+					"answer": "1952"
+				},
+				{
+					"prompt": "Ben writes a letter to his grandmother every ...",
+					"answer": "month"
+				},
+				{
+					"prompt": "Mia hates writing ...",
+					"answer": "letters"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "She cans swim.",
+					"answer": "She can swim."
+				},
+				{
+					"prompt": "I can to cook.",
+					"answer": "I can cook."
+				},
+				{
+					"prompt": "Tom don't can skate.",
+					"answer": "Tom can't skate."
+				},
+				{
+					"prompt": "I like swim.",
+					"answer": "I like swimming."
+				},
+				{
+					"prompt": "He likes dance.",
+					"answer": "He likes dancing."
+				},
+				{
+					"prompt": "Do you can sing?",
+					"answer": "Can you sing?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Doing things · hacer cosas",
+				"items": [
+					{
+						"de": "skate",
+						"en": "patinar",
+						"eg": "Ben can *skate*."
+					},
+					{
+						"de": "surf",
+						"en": "surfear",
+						"eg": "Tom says he can *surf*."
+					},
+					{
+						"de": "swim",
+						"en": "nadar",
+						"eg": "I can *swim* in the ocean."
+					},
+					{
+						"de": "sing",
+						"en": "cantar",
+						"eg": "She can *sing*."
+					},
+					{
+						"de": "dance",
+						"en": "bailar",
+						"eg": "Ana can *dance*."
+					},
+					{
+						"de": "ride",
+						"en": "montar, andar en",
+						"eg": "I can *ride* a bike."
+					},
+					{
+						"de": "play",
+						"en": "jugar, tocar",
+						"eg": "Ben can *play* the piano."
+					},
+					{
+						"de": "paint",
+						"en": "pintar",
+						"eg": "I can *paint*."
+					},
+					{
+						"de": "draw",
+						"en": "dibujar",
+						"eg": "She can *draw* a cat."
+					},
+					{
+						"de": "fall",
+						"en": "caerse",
+						"eg": "Careful! You can *fall*."
+					},
+					{
+						"de": "laugh",
+						"en": "reírse",
+						"eg": "We *laugh* and dance."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "dangerous",
+						"en": "peligroso",
+						"eg": "Skating is *dangerous*."
+					},
+					{
+						"de": "fun",
+						"en": "divertido",
+						"eg": "Dancing is *fun*."
+					},
+					{
+						"de": "boring",
+						"en": "aburrido",
+						"eg": "The movie is *boring*."
+					},
+					{
+						"de": "terrible",
+						"en": "terrible, malísimo",
+						"eg": "My song is *terrible*."
+					},
+					{
+						"de": "careful",
+						"en": "cuidadoso",
+						"eg": "Please be *careful*."
+					},
+					{
+						"de": "popular",
+						"en": "popular",
+						"eg": "This beach is *popular*."
+					},
+					{
+						"de": "Great!",
+						"en": "¡Genial!",
+						"eg": "*Great*! You can swim!"
+					},
+					{
+						"de": "Wow!",
+						"en": "¡Guau!",
+						"eg": "*Wow*! You can skate!"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: skate · dangerous · fun · sing · fall · draw.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ben has a skateboard. He can",
+					"after": ".",
+					"answer": "skate"
+				},
+				{
+					"before": "Skating is",
+					"after": ". You can fall.",
+					"answer": "dangerous"
+				},
+				{
+					"before": "I love dancing. It is",
+					"after": ".",
+					"answer": "fun"
+				},
+				{
+					"before": "She can",
+					"after": "a song and play the guitar.",
+					"answer": "sing"
+				},
+				{
+					"before": "Tom can",
+					"after": "and say \"Ouch!\"",
+					"answer": "fall"
+				},
+				{
+					"before": "I can",
+					"after": "a dog, but not a cat.",
+					"answer": "draw"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, los días, la rutina y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "7:15 →",
+					"answer": "a quarter after seven"
+				},
+				{
+					"prompt": "always: I get up at six.",
+					"answer": "I always get up at six."
+				},
+				{
+					"prompt": "never: Tom is late.",
+					"answer": "Tom is never late."
+				},
+				{
+					"prompt": "The day after Friday:",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "My birthday is ___ August. (in / on)",
+					"answer": "in"
+				},
+				{
+					"prompt": "___ umbrella (a / an)",
+					"answer": "an"
+				},
+				{
+					"prompt": "two ___ (child)",
+					"answer": "children"
+				},
+				{
+					"prompt": "Ben ___ a bus driver. (am / is / are)",
+					"answer": "is"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My free time",
+			"intro": "Lee cómo Ben cuenta su tiempo libre y escribe cinco frases sobre el tuyo: lo que te gusta, lo que odias y lo que sabes hacer.",
+			"model": {
+				"by": "Ben, on Sunday",
+				"de": "I like skating.\nI love playing chess.\nI hate waiting.\nI can play the piano.\nI can't sing.",
+				"en": "Me gusta patinar. Me encanta jugar ajedrez. Odio esperar. Sé tocar el piano. No sé cantar."
+			},
+			"task": {
+				"title": "Your free time",
+				"instruction": "Cinco frases con like, love, hate, can y can't.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I like",
+						"after": ""
+					},
+					{
+						"before": "I love",
+						"after": ""
+					},
+					{
+						"before": "I hate",
+						"after": ""
+					},
+					{
+						"before": "I can",
+						"after": ""
+					},
+					{
+						"before": "I can't",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I like swimming. I love dancing. I hate running. I can cook. I can't skate."
+			},
+			"checklist": [
+				"después de *like*, *love* y *hate* va el verbo con -ing: *swimming*, *making*",
+				"después de *can* y *can't* va el verbo solo, sin *to* y sin -s",
+				"*I can* y *I can't* con el mismo verbo, no con *do*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA de tu tiempo libre: lo que sabes hacer y lo que te gusta. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Dos compañeros de trabajo hablan de su tiempo libre: escúchalos una vez enteros y después apunta los datos."
+	},
+	"canDo": [
+		"Puedo decir lo que sé hacer con can y lo que no sé hacer con can't",
+		"Puedo pedir permiso o un favor con Can I …? y Can you …?",
+		"Puedo decir lo que me gusta con like, love y hate más un verbo con -ing",
+		"Puedo preguntar Do you like …? y contestar Yes, I do o No, I don't"
+	]
+}

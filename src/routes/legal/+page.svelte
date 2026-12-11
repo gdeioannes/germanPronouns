@@ -11,7 +11,7 @@
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
 	import { breadcrumbLd } from '$lib/seo';
 	import { page } from '$app/state';
-	import { OPERATOR } from '$lib/operator';
+	import { OPERATOR, hasAddress } from '$lib/operator';
 
 	// The operator's name and address live in $lib/operator (the books print them too).
 
@@ -49,8 +49,7 @@
 		<p>Information according to §&nbsp;5 DDG (Digitale-Dienste-Gesetz):</p>
 		<address>
 			{OPERATOR.name}<br />
-			{OPERATOR.street}<br />
-			{OPERATOR.city}<br />
+			{#if hasAddress}{OPERATOR.street}<br />{OPERATOR.city}<br />{/if}
 			{OPERATOR.country}
 		</address>
 		<p>

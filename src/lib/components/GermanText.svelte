@@ -27,6 +27,8 @@
 	import { GENDER_COLORS } from '$lib/domain/gender';
 	import { dictionary } from '$lib/state/dictionary.svelte';
 	import { progress } from '$lib/state/progress.svelte';
+	import { page } from '$app/state';
+	import { learning } from '$lib/domain/learning';
 	import { headlineFor, POS_LABELS, wordHref, type WordInfo } from '$lib/domain/dictionary';
 	import SpeakButton from '$lib/components/SpeakButton.svelte';
 	import { announce } from '$lib/a11y.svelte';
@@ -40,7 +42,9 @@
 	// from storage the defaults are in force, and a learner who turned word help
 	// off would watch it flick on and off again — which reads as "it didn't
 	// save". Plain text until we actually know.
-	const on = $derived(help && progress.loaded && progress.wordHelp);
+	// The dictionary is German: in another course (Spanish) the text stays plain.
+	const german = $derived(learning(page.params?.courseId).code === 'de');
+	const on = $derived(german && help && progress.loaded && progress.wordHelp);
 
 	// A page opened from a link (a chat, a story) may never load the settings,
 	// and word help would stay off for good: fetch them if no one has.

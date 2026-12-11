@@ -37,7 +37,7 @@ export function commonsCredits() {
 	const all = {};
 	// The social credits cover photos only Instagram posts use (social/photos/):
 	// they never ship on the site, but their licences are checked all the same.
-	for (const f of ['assets/content/book2/de_cert_a1/_photos.json', 'assets/content/chapters/de_cert_a1/_photos.json', 'social/photos/_credits.json']) Object.assign(all, read(f));
+	for (const f of ['assets/content/book2/de_cert_a1/_photos.json', 'assets/content/book2/en_cert_a1/_photos.json', 'assets/content/chapters/de_cert_a1/_photos.json', 'social/photos/_credits.json']) Object.assign(all, read(f));
 	return all;
 }
 

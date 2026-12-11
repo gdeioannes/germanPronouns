@@ -1,0 +1,1608 @@
+{
+	"id": "moving",
+	"n": 1,
+	"title": "Moving day",
+	"subtitle": "Will y won't para prometer, ofrecer y predecir, y cuándo usar will o going to",
+	"world": "A brick house in Denver, Colorado",
+	"accent": "terracotta",
+	"quiz": "en_a2_2_will",
+	"listenQuiz": "en_a2_2_listen_move",
+	"speakQuiz": "en_a2_2_speak_contractions",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "Boxes, tools, cleaning",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_listen_move",
+				"for": "Moving day",
+				"note": "Este capítulo no tiene un texto aparte para el código: este ejercicio es de escuchar. Es otra mudanza, la de Sam y Lena: escucha y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_will",
+				"for": "Will and won't",
+				"note": "Completa frases con will o won't y el verbo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_will_going_to",
+				"for": "Will or going to",
+				"note": "Elige will o going to según sea un plan o una decisión del momento."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_will_going_to",
+				"for": "The moving checklist",
+				"note": "Más frases con planes y ofrecimientos, como los de una mudanza."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_will",
+				"for": "Exercises 1 to 2",
+				"note": "Más práctica de will y won't, con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_will_going_to",
+				"for": "Exercises 3 to 7",
+				"note": "Más práctica de will y going to."
+			},
+			{
+				"quiz": "en_a2_2_speak_contractions",
+				"for": "Say it aloud",
+				"note": "Di en voz alta I'll, we'll y won't: la forma corta es la que se oye."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para el camión de mudanza, la caja de herramientas y la limpieza de la casa nueva. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "On the truck · en el camión",
+				"items": [
+					{
+						"de": "moving truck",
+						"en": "camión de mudanza",
+						"image": "enb_moving_truck"
+					},
+					{
+						"de": "mover",
+						"en": "cargador, persona de mudanzas",
+						"image": "enb_mover"
+					},
+					{
+						"de": "furniture",
+						"en": "muebles",
+						"image": "moebel"
+					},
+					{
+						"de": "mattress",
+						"en": "colchón",
+						"image": "enb_mattress"
+					},
+					{
+						"de": "bubble wrap",
+						"en": "plástico de burbujas",
+						"image": "enb_bubble_wrap"
+					},
+					{
+						"de": "hand truck",
+						"en": "carretilla (diablito)",
+						"image": "sackkarre"
+					},
+					{
+						"de": "marker",
+						"en": "marcador",
+						"image": "enb_marker"
+					},
+					{
+						"de": "trash bag",
+						"en": "bolsa de basura",
+						"image": "enb_trash_bag"
+					},
+					{
+						"de": "cardboard",
+						"en": "cartón",
+						"image": "enb_cardboard"
+					},
+					{
+						"de": "checklist",
+						"en": "lista de tareas",
+						"image": "enb_checklist"
+					}
+				]
+			},
+			{
+				"title": "Tools · herramientas",
+				"items": [
+					{
+						"de": "hammer",
+						"en": "martillo",
+						"image": "cpd_hammer"
+					},
+					{
+						"de": "nail",
+						"en": "clavo",
+						"image": "nagel"
+					},
+					{
+						"de": "screw",
+						"en": "tornillo",
+						"image": "schraube"
+					},
+					{
+						"de": "screwdriver",
+						"en": "destornillador",
+						"image": "schraubenzieher"
+					},
+					{
+						"de": "drill",
+						"en": "taladro",
+						"image": "bohrmaschine"
+					},
+					{
+						"de": "pliers",
+						"en": "alicates",
+						"image": "zange"
+					},
+					{
+						"de": "toolbox",
+						"en": "caja de herramientas",
+						"image": "werkzeugkasten"
+					},
+					{
+						"de": "tape measure",
+						"en": "cinta métrica",
+						"image": "enb_tape_measure"
+					},
+					{
+						"de": "wrench",
+						"en": "llave inglesa",
+						"image": "enb_wrench"
+					}
+				]
+			},
+			{
+				"title": "Cleaning · limpieza",
+				"items": [
+					{
+						"de": "broom",
+						"en": "escoba",
+						"image": "besen"
+					},
+					{
+						"de": "dustpan",
+						"en": "recogedor",
+						"image": "enb_dustpan"
+					},
+					{
+						"de": "mop",
+						"en": "trapeador",
+						"image": "enb_mop"
+					},
+					{
+						"de": "bucket",
+						"en": "balde, cubeta",
+						"image": "eimer"
+					},
+					{
+						"de": "rag",
+						"en": "trapo",
+						"image": "enb_rag"
+					},
+					{
+						"de": "vacuum cleaner",
+						"en": "aspiradora",
+						"image": "staubsauger"
+					},
+					{
+						"de": "paper towels",
+						"en": "toallas de papel",
+						"image": "enb_paper_towels"
+					},
+					{
+						"de": "dust",
+						"en": "polvo",
+						"image": "enb_dust"
+					},
+					{
+						"de": "cleaning supplies",
+						"en": "productos de limpieza",
+						"image": "enb_cleaning_supplies"
+					},
+					{
+						"de": "stain",
+						"en": "mancha",
+						"image": "enb_stain"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I'll help you. · I will help you.",
+				"en": "Te ayudo. · Te ayudaré."
+			},
+			{
+				"de": "I'll carry the heavy boxes.",
+				"en": "Yo cargo las cajas pesadas."
+			},
+			{
+				"de": "I think it will rain.",
+				"en": "Creo que lloverá."
+			},
+			{
+				"de": "It won't rain. It's sunny!",
+				"en": "No va a llover. ¡Hay sol!"
+			},
+			{
+				"de": "Will you help me? · Yes, I will.",
+				"en": "¿Me ayudas? · Sí."
+			},
+			{
+				"de": "Will it fit? · No, it won't.",
+				"en": "¿Cabrá? · No."
+			},
+			{
+				"de": "I promise I won't be late.",
+				"en": "Prometo que no llegaré tarde."
+			},
+			{
+				"de": "The phone is ringing. I'll get it.",
+				"en": "Suena el teléfono. Yo contesto."
+			},
+			{
+				"de": "I'm going to move on Saturday.",
+				"en": "Me voy a mudar el sábado."
+			},
+			{
+				"de": "Look at the clouds! It's going to rain.",
+				"en": "¡Mira las nubes! Va a llover."
+			},
+			{
+				"de": "Don't worry. We'll be on time.",
+				"en": "No te preocupes. Llegaremos a tiempo."
+			},
+			{
+				"de": "I'll probably stay home.",
+				"en": "Probablemente me quedaré en casa."
+			}
+		],
+		"more": "Also in the house · también en la casa"
+	},
+	"opener": {
+		"photo": "b2en22_moving_opener",
+		"caption": "A brick house on a street in Denver.",
+		"questions": [
+			"What color is the house?",
+			"Is there a balcony on the house?",
+			"Are there trees next to the house?"
+		],
+		"fact": "Denver tiene barrios enteros de casas de ladrillo de hace más de cien años. La ciudad está a una milla de altura (unos 1,600 metros) y por eso la llaman «Mile High City».",
+		"en": {
+			"caption": "Una casa de ladrillo en una calle de Denver.",
+			"questions": [
+				"¿De qué color es la casa?",
+				"¿Hay un balcón en la casa?",
+				"¿Hay árboles junto a la casa?"
+			]
+		},
+		"labels": [
+			{
+				"de": "gable",
+				"x": 18,
+				"y": 19,
+				"en": "frontón (de un techo)"
+			},
+			{
+				"de": "stained glass",
+				"x": 30,
+				"y": 49,
+				"en": "vitral"
+			},
+			{
+				"de": "brick",
+				"x": 50,
+				"y": 56,
+				"en": "ladrillo"
+			},
+			{
+				"de": "arch",
+				"x": 18,
+				"y": 71,
+				"en": "arco"
+			},
+			{
+				"de": "shingle",
+				"x": 40,
+				"y": 33,
+				"en": "teja plana (de madera o asfalto)"
+			},
+			{
+				"de": "bush",
+				"x": 62,
+				"y": 79,
+				"en": "arbusto"
+			},
+			{
+				"de": "lamppost",
+				"x": 53,
+				"y": 91,
+				"en": "poste de luz, farol"
+			},
+			{
+				"de": "fence",
+				"x": 93,
+				"y": 86,
+				"side": "left",
+				"en": "cerca, valla"
+			},
+			{
+				"de": "tree",
+				"x": 80,
+				"y": 58,
+				"side": "left",
+				"en": "árbol"
+			}
+		]
+	},
+	"reading": {
+		"title": "It won't rain!",
+		"intro": "Ana, Tom y Ben llegan con un camión de mudanza a su casa nueva en Denver. Tom está seguro de que hará buen tiempo. *Raindrop* es «gota de lluvia».",
+		"photos": [
+			{
+				"photo": "b2en22_moving_read1",
+				"caption": "Denver and the mountains, with a big yellow tree."
+			},
+			{
+				"photo": "b2en22_moving_read2",
+				"caption": "Cardboard for boxes."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Good morning! The moving truck is here."
+			},
+			{
+				"who": "Tom",
+				"de": "Great! I'll carry the heavy boxes."
+			},
+			{
+				"who": "Ana",
+				"de": "And I'll write on the boxes with this marker. Then we won't lose anything."
+			},
+			{
+				"who": "Ben",
+				"de": "Look at the sky. The clouds are gray. I think it will rain."
+			},
+			{
+				"who": "Tom",
+				"de": "No, it won't. It's sunny!"
+			},
+			{
+				"who": "Ana",
+				"de": "Maybe. But let's put the mattress in the house first."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. I'll take the mattress. Ben, you take the lamps."
+			},
+			{
+				"who": "Ben",
+				"de": "I'll take the lamps. Look! A raindrop!"
+			},
+			{
+				"who": "Tom",
+				"de": "It's only one raindrop. That's nothing."
+			},
+			{
+				"who": "Ana",
+				"de": "Now there are ten! Hurry! The sofa is still in the truck."
+			},
+			{
+				"who": "Tom",
+				"de": "I'll get the blanket! We'll put it on the sofa."
+			},
+			{
+				"who": "Ben",
+				"de": "And I'll sit in the truck and say nothing."
+			},
+			{
+				"who": "Tom",
+				"de": "I'm sorry, Ben. You were right. I promise I won't say \"it won't rain\" again."
+			},
+			{
+				"who": "Ana",
+				"de": "I'll remember that promise, Tom."
+			}
+		],
+		"en": "Ben: ¡Buenos días! El camión de mudanza ya está aquí. · Tom: ¡Genial! Yo cargo las cajas pesadas. · Ana: Y yo escribo en las cajas con este marcador. Así no perderemos nada. · Ben: Mira el cielo. Las nubes están grises. Creo que lloverá. · Tom: No, no lloverá. ¡Hay sol! · Ana: Quizá. Pero primero metamos el colchón a la casa. · Tom: Bueno, bueno. Yo llevo el colchón. Ben, tú llevas las lámparas. · Ben: Yo llevo las lámparas. ¡Mira! ¡Una gota! · Tom: Es solo una gota. No es nada. · Ana: ¡Ahora hay diez! ¡Rápido! El sofá todavía está en el camión. · Tom: ¡Yo traigo la cobija! La pondremos sobre el sofá. · Ben: Y yo me siento en el camión y no digo nada. · Tom: Lo siento, Ben. Tenías razón. Prometo que no volveré a decir «no va a llover». · Ana: Me acordaré de esa promesa, Tom.",
+		"fact": "Se dice que Denver tiene 300 días de sol al año, pero esa cuenta incluye los días con solo una hora de sol. Con otros criterios son unos 245 a 250 días, y aun así es una de las ciudades más soleadas del país. Las tormentas de la tarde pueden llegar rápido, sobre todo en verano.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ben says it will",
+						"options": [
+							"rain",
+							"snow"
+						],
+						"after": ".",
+						"answer": "rain"
+					},
+					{
+						"before": "Tom will carry the heavy",
+						"options": [
+							"boxes",
+							"lamps"
+						],
+						"after": ".",
+						"answer": "boxes"
+					},
+					{
+						"before": "Ana will write on the boxes with a",
+						"options": [
+							"marker",
+							"hammer"
+						],
+						"after": ".",
+						"answer": "marker"
+					},
+					{
+						"before": "First, Tom takes the",
+						"options": [
+							"mattress",
+							"sofa"
+						],
+						"after": ".",
+						"answer": "mattress"
+					},
+					{
+						"before": "Ben takes the",
+						"options": [
+							"lamps",
+							"blanket"
+						],
+						"after": ".",
+						"answer": "lamps"
+					},
+					{
+						"before": "Tom gets a",
+						"options": [
+							"blanket",
+							"bucket"
+						],
+						"after": "for the sofa.",
+						"answer": "blanket"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Ben.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who thinks it will rain?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who writes on the boxes?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says \"It's sunny!\"?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who gets the blanket?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who makes a promise to Ben?",
+						"answer": "Tom"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Will and won't",
+			"subheading": "Para prometer, ofrecer ayuda y decir lo que crees que pasará: will + el verbo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Will + verb",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · you · he · she · it · we · they*",
+							"I **will** help",
+							"I **won't** help",
+							"**Will** you help?"
+						],
+						[
+							"forma corta · respuesta corta",
+							"I**'ll** · she**'ll** · we**'ll**",
+							"will not → **won't**",
+							"Yes, I **will**. · No, I **won't**."
+						]
+					],
+					"note": "Es igual para todas las personas: nunca *wills*. Después va el verbo sin *to*. En la conversación casi siempre se oye la forma corta."
+				},
+				{
+					"kind": "pairs",
+					"title": "Three jobs for will",
+					"rows": [
+						{
+							"a": "I think it will rain.",
+							"b": "Creo que lloverá. (predicción)"
+						},
+						{
+							"a": "I'll carry that box.",
+							"b": "Yo cargo esa caja. (ofrecimiento)"
+						},
+						{
+							"a": "I won't be late.",
+							"b": "No llegaré tarde. (promesa)"
+						},
+						{
+							"a": "Will you come? · Of course I will!",
+							"b": "¿Vendrás? · ¡Claro que sí!"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Where does it go?",
+					"head": [
+						"quién",
+						"will / won't",
+						"verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "carry the lamps."
+								}
+							],
+							"en": "Ben cargará las lámparas."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "won't"
+								},
+								{
+									"de": "forget the keys."
+								}
+							],
+							"en": "No olvidaremos las llaves."
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "be a great day."
+								}
+							],
+							"en": "Será un gran día."
+						}
+					],
+					"note": "En una pregunta, *will* pasa al principio: *Will it rain?*"
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin -s y sin to",
+					"text": "En español el futuro cambia la palabra (*iré*, *irás*). En inglés *will* no cambia nunca. Mal: *I will to go*, *she wills call*, *I no will go*. Bien: **I will go**, **she will call**, **I won't go**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I think it",
+						"options": [
+							"will",
+							"wills"
+						],
+						"after": "rain.",
+						"answer": "will"
+					},
+					{
+						"before": "She promises. She",
+						"options": [
+							"won't",
+							"don't"
+						],
+						"after": "be late.",
+						"answer": "won't"
+					},
+					{
+						"before": "",
+						"options": [
+							"Will",
+							"Are"
+						],
+						"after": "you help me?",
+						"answer": "Will"
+					},
+					{
+						"before": "Tom will",
+						"options": [
+							"carry",
+							"to carry"
+						],
+						"after": "the boxes.",
+						"answer": "carry"
+					},
+					{
+						"before": "We",
+						"options": [
+							"won't",
+							"not will"
+						],
+						"after": "forget the keys.",
+						"answer": "won't"
+					},
+					{
+						"before": "will not =",
+						"options": [
+							"won't",
+							"willn't"
+						],
+						"after": "",
+						"answer": "won't"
+					}
+				],
+				"fact": "En inglés hablado, *I will* se dice casi siempre *I'll*, que suena «ail». *Won't* suena «uónt», con una *o* larga: no suena como *want*."
+			},
+			"fact": "En inglés hablado, *I will* se dice casi siempre *I'll*, que suena «ail». *Won't* suena «uónt»: la vocal es larga, no se parece a *want*."
+		},
+		{
+			"heading": "Will or going to",
+			"subheading": "Una decisión del momento (will) o un plan que ya tenías (going to)",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two ways to talk about tomorrow",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "going to"
+						},
+						{
+							"text": "will"
+						}
+					],
+					"rows": [
+						[
+							"cuándo",
+							"un plan que ya tienes; algo que ves venir ahora",
+							"una decisión en el momento; una oferta; una promesa; una opinión"
+						],
+						[
+							"ejemplo",
+							"I'm going to move on Saturday. · Look at the clouds! It's going to rain.",
+							"The phone is ringing. I'll get it. · I think it will rain."
+						],
+						[
+							"señales",
+							"ya tengo el boleto · lo veo ahora",
+							"I think · maybe · probably · I promise"
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Plan or decision?",
+					"rows": [
+						{
+							"a": "I'm going to buy a mattress. I have the money.",
+							"b": "Voy a comprar un colchón. (ya lo decidí)"
+						},
+						{
+							"a": "This box is heavy. I'll help you.",
+							"b": "Esta caja pesa. Te ayudo. (lo decido ahora)"
+						},
+						{
+							"a": "Look! That box is going to fall!",
+							"b": "¡Mira! ¡Esa caja se va a caer! (lo veo venir)"
+						},
+						{
+							"a": "I think Denver will be cold in January.",
+							"b": "Creo que Denver será frío en enero. (opinión)"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Probably and definitely",
+					"head": [
+						"quién",
+						"palabra",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I will"
+								},
+								{
+									"de": "probably"
+								},
+								{
+									"de": "stay home."
+								}
+							],
+							"en": "Probablemente me quedaré en casa."
+						},
+						{
+							"cells": [
+								{
+									"de": "We will"
+								},
+								{
+									"de": "definitely"
+								},
+								{
+									"de": "help you."
+								}
+							],
+							"en": "Sin duda te ayudaremos."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "probably won't"
+								},
+								{
+									"de": "go."
+								}
+							],
+							"en": "Probablemente no iré."
+						}
+					],
+					"note": "Con *will*, *probably* va después. Con *won't*, va antes: *I probably won't go*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Ya tienes el plan",
+					"text": "Si ya tienes el boleto, di **I'm going to leave on Friday**. *I'll leave on Friday* suena a que lo decides en este momento. Y para ayudar a alguien, *will* es lo normal: **I'll help you**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I have a ticket. I",
+						"options": [
+							"am going to",
+							"will"
+						],
+						"after": "leave on Friday.",
+						"answer": "am going to"
+					},
+					{
+						"before": "The phone is ringing. I",
+						"options": [
+							"will",
+							"am going to"
+						],
+						"after": "get it.",
+						"answer": "will"
+					},
+					{
+						"before": "Look at those clouds! It",
+						"options": [
+							"is going to",
+							"will"
+						],
+						"after": "rain.",
+						"answer": "is going to"
+					},
+					{
+						"before": "Maybe it",
+						"options": [
+							"will",
+							"is going to"
+						],
+						"after": "rain tomorrow.",
+						"answer": "will"
+					},
+					{
+						"before": "We have the boxes. We",
+						"options": [
+							"are going to",
+							"will"
+						],
+						"after": "pack on Friday.",
+						"answer": "are going to"
+					},
+					{
+						"before": "Oh, I'm cold. I",
+						"options": [
+							"will",
+							"am going to"
+						],
+						"after": "close the window.",
+						"answer": "will"
+					}
+				]
+			},
+			"fact": "Los hablantes nativos mezclan *will* y *going to* más de lo que dicen los libros. Si dudas, usa *going to* para planes y *will* para ofrecer ayuda o prometer: casi nunca te equivocarás."
+		}
+	],
+	"document": {
+		"photo": "b2en22_moving_doc",
+		"caption": "A moving checklist",
+		"intro": "Una lista de mudanza escrita a mano. Los cuadros con una marca están hechos. La lista es inventada. *Plates* es «platos».",
+		"fact": "En Estados Unidos es muy común alquilar un camión y pedir ayuda a los amigos. A cambio, se les invita a comer.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the list",
+				"instruction": "Lee la lista y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "They will pick up the truck at",
+						"after": ".",
+						"answer": "8:30"
+					},
+					{
+						"before": "They will carry the mattress at",
+						"after": ".",
+						"answer": "9:00"
+					},
+					{
+						"before": "They will eat",
+						"after": "for lunch.",
+						"answer": "sandwiches"
+					},
+					{
+						"before": "They need",
+						"after": "boxes.",
+						"answer": "30"
+					},
+					{
+						"before": "Ana will pack the",
+						"after": ".",
+						"answer": "kitchen"
+					}
+				]
+			},
+			{
+				"title": "Done or not yet?",
+				"instruction": "Rodea lo que dice la lista.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The boxes are",
+						"options": [
+							"done",
+							"not done"
+						],
+						"after": ".",
+						"answer": "done"
+					},
+					{
+						"before": "The plates are",
+						"options": [
+							"done",
+							"not done"
+						],
+						"after": ".",
+						"answer": "not done"
+					},
+					{
+						"before": "The tape and the marker are",
+						"options": [
+							"done",
+							"not done"
+						],
+						"after": ".",
+						"answer": "done"
+					},
+					{
+						"before": "The job \"Ask Ben about the truck\" is",
+						"options": [
+							"done",
+							"not done"
+						],
+						"after": ".",
+						"answer": "not done"
+					},
+					{
+						"before": "Tom will carry the heavy boxes and the",
+						"options": [
+							"sofa",
+							"lamps"
+						],
+						"after": ".",
+						"answer": "sofa"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Will or won't?",
+			"instruction": "Rodea will o won't.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ben has a truck. He",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "bring the boxes.",
+					"answer": "will"
+				},
+				{
+					"before": "Tom is on vacation. He",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "come to work.",
+					"answer": "won't"
+				},
+				{
+					"before": "It's a nice day. It",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "rain.",
+					"answer": "won't"
+				},
+				{
+					"before": "The clouds are very gray. It",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "rain.",
+					"answer": "will"
+				},
+				{
+					"before": "I promise I",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "be late. I'll be on time.",
+					"answer": "won't"
+				},
+				{
+					"before": "The mattress is heavy. I",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "carry it alone. I'll ask Ben.",
+					"answer": "won't"
+				},
+				{
+					"before": "Tom is strong. He",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "carry the sofa.",
+					"answer": "will"
+				},
+				{
+					"before": "The sky is blue. It",
+					"options": [
+						"will",
+						"won't"
+					],
+					"after": "rain today.",
+					"answer": "won't"
+				}
+			]
+		},
+		{
+			"title": "With the verb",
+			"instruction": "Escribe will o won't y el verbo (el verbo va entre paréntesis). No uses la forma corta I'll, we'll.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ben is a great friend. He",
+					"after": "the truck on Saturday. (bring)",
+					"answer": "will bring"
+				},
+				{
+					"before": "I promise: I",
+					"after": "you tomorrow. (call)",
+					"answer": "will call"
+				},
+				{
+					"before": "Ben is always on time. He",
+					"after": "late. (be)",
+					"answer": "won't be"
+				},
+				{
+					"before": "They are careful. They",
+					"after": "the tape. (lose)",
+					"answer": "won't lose"
+				},
+				{
+					"before": "We love sandwiches. We",
+					"after": "sandwiches for lunch. (eat)",
+					"answer": "will eat"
+				},
+				{
+					"before": "Don't worry. I",
+					"after": "you with the lamps. (help)",
+					"answer": "will help"
+				},
+				{
+					"before": "It is warm. It",
+					"after": "today. (snow)",
+					"answer": "won't snow"
+				}
+			]
+		},
+		{
+			"title": "Will or going to?",
+			"instruction": "Rodea la forma que encaja mejor.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ana has a plan. She",
+					"options": [
+						"is going to",
+						"will"
+					],
+					"after": "buy a lamp on Saturday.",
+					"answer": "is going to"
+				},
+				{
+					"before": "Oh, no! I don't have tape. I",
+					"options": [
+						"will",
+						"am going to"
+					],
+					"after": "go to the store.",
+					"answer": "will"
+				},
+				{
+					"before": "Look at that box! It",
+					"options": [
+						"is going to",
+						"will"
+					],
+					"after": "fall!",
+					"answer": "is going to"
+				},
+				{
+					"before": "I think Tom",
+					"options": [
+						"will",
+						"is going to"
+					],
+					"after": "like the new house.",
+					"answer": "will"
+				},
+				{
+					"before": "We have a truck. We",
+					"options": [
+						"are going to",
+						"will"
+					],
+					"after": "move on Sunday.",
+					"answer": "are going to"
+				},
+				{
+					"before": "Wait! I",
+					"options": [
+						"will",
+						"am going to"
+					],
+					"after": "open the door for you.",
+					"answer": "will"
+				},
+				{
+					"before": "Don't worry. I",
+					"options": [
+						"will",
+						"am going to"
+					],
+					"after": "help you with the boxes.",
+					"answer": "will"
+				},
+				{
+					"before": "My brother has a ticket. He",
+					"options": [
+						"is going to",
+						"will"
+					],
+					"after": "visit us next month.",
+					"answer": "is going to"
+				}
+			]
+		},
+		{
+			"title": "What do you say?",
+			"instruction": "Une cada situación con lo que ofreces.",
+			"kind": "match",
+			"left": [
+				"The window is dirty.",
+				"The bag is very heavy.",
+				"I'm hungry.",
+				"The door is open.",
+				"I can't find my keys.",
+				"It's dark in here."
+			],
+			"right": [
+				"I'll carry it.",
+				"I'll close it.",
+				"I'll find a lamp.",
+				"I'll clean it.",
+				"I'll help you look.",
+				"I'll make a sandwich."
+			],
+			"answers": [
+				3,
+				0,
+				5,
+				1,
+				4,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "sackkarre",
+					"label": "",
+					"answer": "a hand truck"
+				},
+				{
+					"image": "hammer",
+					"label": "",
+					"answer": "a hammer"
+				},
+				{
+					"image": "schraubenzieher",
+					"label": "",
+					"answer": "a screwdriver"
+				},
+				{
+					"image": "werkzeugkasten",
+					"label": "",
+					"answer": "a toolbox"
+				},
+				{
+					"image": "besen",
+					"label": "",
+					"answer": "a broom"
+				},
+				{
+					"image": "eimer",
+					"label": "",
+					"answer": "a bucket"
+				},
+				{
+					"image": "staubsauger",
+					"label": "",
+					"answer": "a vacuum cleaner"
+				},
+				{
+					"image": "bohrmaschine",
+					"label": "",
+					"answer": "a drill"
+				}
+			]
+		},
+		{
+			"title": "Sam and Lena",
+			"instruction": "Escucha la grabación del código. Es otra mudanza, con otras personas: Sam y Lena, no Ana. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Sam is moving on ___.",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "He still has a hundred ___.",
+					"answer": "boxes"
+				},
+				{
+					"prompt": "Sam's brother Dan is very ___.",
+					"answer": "strong"
+				},
+				{
+					"prompt": "Lena will bring ___ for everybody.",
+					"answer": "coffee"
+				},
+				{
+					"prompt": "Lena will bring a ___ to the party.",
+					"answer": "cake"
+				},
+				{
+					"prompt": "The party is next ___.",
+					"answer": "Sunday"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I will to help you.",
+					"answer": "I will help you."
+				},
+				{
+					"prompt": "She wills call you.",
+					"answer": "She will call you."
+				},
+				{
+					"prompt": "I no will go.",
+					"answer": "I won't go."
+				},
+				{
+					"prompt": "Will you to come?",
+					"answer": "Will you come?"
+				},
+				{
+					"prompt": "He won't comes.",
+					"answer": "He won't come."
+				},
+				{
+					"prompt": "I'm going buy a mattress.",
+					"answer": "I'm going to buy a mattress."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "lock",
+						"en": "cerrar con llave",
+						"eg": "Please *lock* the door when you leave."
+					},
+					{
+						"de": "worry",
+						"en": "preocuparse",
+						"eg": "Don't *worry*. We'll be on time."
+					},
+					{
+						"de": "unpack",
+						"en": "desempacar",
+						"eg": "We will *unpack* the kitchen first."
+					},
+					{
+						"de": "unload",
+						"en": "descargar",
+						"eg": "Ben will *unload* the truck."
+					},
+					{
+						"de": "stack",
+						"en": "apilar",
+						"eg": "Please *stack* the boxes by the door."
+					},
+					{
+						"de": "hang",
+						"en": "colgar",
+						"eg": "I'll *hang* the pictures on Sunday."
+					},
+					{
+						"de": "tie",
+						"en": "atar",
+						"eg": "Ana will *tie* the trash bag."
+					}
+				]
+			},
+			{
+				"title": "The house · la casa",
+				"items": [
+					{
+						"de": "doorknob",
+						"en": "perilla de la puerta",
+						"eg": "Turn the *doorknob* slowly."
+					},
+					{
+						"de": "driveway",
+						"en": "entrada para carros",
+						"eg": "Ben's truck is in the *driveway*."
+					},
+					{
+						"de": "doorbell",
+						"en": "timbre",
+						"eg": "The *doorbell* is broken."
+					},
+					{
+						"de": "doormat",
+						"en": "tapete de entrada",
+						"eg": "The key is under the *doormat*."
+					},
+					{
+						"de": "spare",
+						"en": "de repuesto",
+						"eg": "Tom has a *spare* key."
+					},
+					{
+						"de": "fragile",
+						"en": "frágil",
+						"eg": "Be careful. This box is *fragile*."
+					},
+					{
+						"de": "loose",
+						"en": "flojo, suelto",
+						"eg": "The screw is *loose*."
+					},
+					{
+						"de": "stuck",
+						"en": "atascado",
+						"eg": "The sofa is *stuck* in the door."
+					},
+					{
+						"de": "brand-new",
+						"en": "nuevo, a estrenar",
+						"eg": "The mattress is *brand-new*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "perhaps",
+						"en": "quizá",
+						"eg": "*Perhaps* it will rain."
+					},
+					{
+						"de": "certainly",
+						"en": "por supuesto",
+						"eg": "Will you help? – *Certainly*."
+					},
+					{
+						"de": "someday",
+						"en": "algún día",
+						"eg": "I'll have a big house *someday*."
+					},
+					{
+						"de": "in the future",
+						"en": "en el futuro",
+						"eg": "I'll buy a house *in the future*."
+					},
+					{
+						"de": "in a few days",
+						"en": "en unos días",
+						"eg": "We will unpack *in a few days*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: lock · unload · fragile · loose · spare · perhaps.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "the door when you leave.",
+					"answer": "lock"
+				},
+				{
+					"before": "Please",
+					"after": "the truck before lunch.",
+					"answer": "unload"
+				},
+				{
+					"before": "This vase is very",
+					"after": ". Don't drop it.",
+					"answer": "fragile"
+				},
+				{
+					"before": "The screw is",
+					"after": ". Use the screwdriver.",
+					"answer": "loose"
+				},
+				{
+					"before": "I can't find my key. Do you have a",
+					"after": "key?",
+					"answer": "spare"
+				},
+				{
+					"before": "Will Ben come? –",
+					"after": ". I'm not sure.",
+					"answer": "Perhaps"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, al libro anterior: el pasado, el present perfect y *for / since*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Last night I ___ a movie. (see)",
+					"answer": "saw"
+				},
+				{
+					"prompt": "Have you ever ___ to Utah? (be)",
+					"answer": "been"
+				},
+				{
+					"prompt": "She ___ coffee when I called. (drink)",
+					"answer": "was drinking"
+				},
+				{
+					"prompt": "We have lived here ___ 2020.",
+					"answer": "since"
+				},
+				{
+					"prompt": "This is Ana's bag. It is ___.",
+					"answer": "hers"
+				},
+				{
+					"prompt": "How ___ have you lived here?",
+					"answer": "long"
+				},
+				{
+					"prompt": "They ___ to the park yesterday. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "I haven't eaten ___.",
+					"answer": "yet"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The plan for Saturday",
+			"intro": "Lee el plan de Ana y escribe cinco frases sobre una mudanza (real o inventada): qué van a hacer, qué harás tú, qué no pasará y qué prometes.",
+			"model": {
+				"by": "Ana, to Ms. Grant",
+				"de": "On Saturday we are going to move to Denver.\nBen will bring the truck at nine.\nI'll pack the kitchen, and Tom will carry the heavy boxes.\nI think it won't rain.\nI promise I will unpack the kitchen on Sunday.",
+				"en": "El sábado nos vamos a mudar a Denver. Ben traerá el camión a las nueve. Yo empacaré la cocina y Tom cargará las cajas pesadas. Creo que no lloverá. Prometo que desempacaré la cocina el domingo."
+			},
+			"task": {
+				"title": "Your plan",
+				"instruction": "Cinco frases: un plan, algo que hará otra persona, lo que harás tú, lo que crees que pasará, una promesa.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "On Saturday we are going to",
+						"after": ""
+					},
+					{
+						"before": "Ben will",
+						"after": ""
+					},
+					{
+						"before": "I'll",
+						"after": ""
+					},
+					{
+						"before": "I think it",
+						"after": ""
+					},
+					{
+						"before": "I promise",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "On Sunday we are going to visit my aunt. My brother will drive the car. I'll bring a cake. I think it will be sunny. I promise I won't be late."
+			},
+			"checklist": [
+				"*will* + verbo sin *to*, sin -s: *Ben will bring* (no *Ben wills bring*)",
+				"plan que ya tienes: *going to*; ofrecimiento, promesa u opinión: *will*",
+				"la forma negativa es *won't*: *I think it won't rain*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y di frases con la forma corta: I'll help you, we'll be late, I won't forget. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Sam y Lena organizan una mudanza y una fiesta: escúchalos una vez entera y después contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo prometer y ofrecer ayuda con will: I'll help you, I won't be late",
+		"Puedo decir lo que creo que pasará: I think it will rain",
+		"Puedo elegir entre will y going to según sea un plan o una decisión del momento",
+		"Puedo nombrar herramientas y cosas de una mudanza"
+	]
+}

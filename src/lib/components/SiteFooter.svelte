@@ -8,14 +8,21 @@
 	import { lang } from '$lib/i18n/lang.svelte';
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
+	import { englishHere, myCourses } from '$lib/state/courses.svelte';
+	import { ENGLISH_COURSE, onlyLang } from '$lib/i18n/paths';
 	import InstaCard from '$lib/components/InstaCard.svelte';
 
 	// The course and its version come from the root layout's
 	// load (see +layout.server.ts), so every page shows the same footer
 	// without having to pass anything down.
 	const site = $derived(page.data.site);
-	const courseHref = $derived(site?.courseHref ?? '/');
+	// The course the learner is on (state/courses); the default one until that is read.
+	const courseHref = $derived(
+		onlyLang(page.url.pathname) ? `/es/course/${ENGLISH_COURSE}` : myCourses.loaded && myCourses.list.length > 1 ? myCourses.href : (site?.courseHref ?? '/')
+	);
 	const version = $derived(site?.version);
+	/** On the English course the German course's sections (its library, games, newsletter, Instagram) are left out. */
+	const english = $derived(englishHere(page.url.pathname));
 
 	/**
 	 * `compact`: one slim row, for pages that must fit a phone screen without
@@ -32,7 +39,7 @@
 
 <footer class="foot" class:compact>
 	{#if canShare}
-		<div class="pass-on"><ShareNudge where="footer" /></div>
+		<div class="pass-on"><ShareNudge where="footer" {english} /></div>
 	{/if}
 	<!-- In every interface language; the form says where the emails are in English. -->
 	{#if !compact && !page.route.id?.startsWith('/newsletter') && page.route.id !== '/changelog'}
@@ -57,7 +64,8 @@
 		<div class="group">
 			<h2>{t('Learn')}</h2>
 			<a href={courseHref}>{t('The course')}</a>
-			<a href="/level-check">{t('Your level')}</a>
+			{#if lang.es && !english}<a href="/es/ingles">Curso de inglés</a>{/if}
+			{#if !english}<a href="/level-check">{t('Your level')}</a>{/if}
 			{#if !lang.limited}
 				<a href="/words">Word library</a>
 				<a href="/words/nouns">German nouns</a>
@@ -67,7 +75,7 @@
 		</div>
 		<div class="group">
 			<h2>{t('Read')}</h2>
-			<a href="/books">{t('The books')}</a>
+			<a href={english ? '/es/ingles/libros' : '/books'}>{t('The books')}</a>
 			{#if !lang.limited}
 				<a href="/literature">Literature</a>
 				<a href="/charts">Grammar charts</a>
@@ -90,6 +98,11 @@
 			{#if !lang.limited}
 				<a href="/changelog">What's new</a>
 				<a href="/forum">Forum</a>
+			{/if}
+			<!-- The English course's own two, in Spanish: what changed, and its room of the forum. -->
+			{#if english}
+				<a href="/es/ingles/novedades">Novedades</a>
+				<a href="/forum">Foro</a>
 			{/if}
 			<a href="/newsletter">{t('Newsletter')}</a>
 			<a href="/contact">{t('Contact')}</a>

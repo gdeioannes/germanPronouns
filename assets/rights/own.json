@@ -26,8 +26,12 @@
 			"note": "Made with Google's Gemini image model, a pose of the story character Maya (assets/images/story_manifest.json, maya_ref_clue)."
 		},
 		{
-			"pattern": "^static/img/book-[a-c]\\d(-\\d)?-front(-(tr|ar|uk|fr|es))?\\.webp$",
+			"pattern": "^static/img/book-(en-)?[a-c]\\d(-\\d)?-front(-(tr|ar|uk|fr|es))?\\.webp$",
 			"note": "Book cover images, composed by this project from the book's own credited Commons photos and its own typography."
+		},
+		{
+			"pattern": "^static/img/book-en-a\\d-\\d-front\\.webp$",
+			"note": "Cover images of the English books, composed by this project from each book's own credited Commons photo and its own typography."
 		},
 		{
 			"pattern": "^static/img/book-kafka-front\\.webp$",
@@ -90,6 +94,10 @@
 		{
 			"pattern": "^static/img/photo/(web/)?(b2a12_woche_plan|b2a22_verabredung_kino|b2b11_bewerbung_anzeige|b2b12_abschied_cv|b2b21_interview_plakat|b2b22_forschung_zettel|b2c22_anspielung_doc)\\.jpg$",
 			"note": "Documents typeset for the books by tool/make-documents.mjs (timetable, cinema listing, job advert, CV, poster, flyer, job reference); people, firms and schools in them are made up."
+		},
+		{
+			"pattern": "^static/img/photo/(web/)?b2en[0-9][0-9]_[a-z0-9_]+_doc[.]jpg$",
+			"note": "Documents typeset for the English books by tool/english/book/documents.mjs (menus, schedules, forms, flyers); people, firms and schools in them are made up."
 		},
 		{
 			"pattern": "^static/img/charts/",

@@ -1,0 +1,1562 @@
+{
+	"id": "fourth",
+	"n": 3,
+	"title": "Did you see it?",
+	"subtitle": "Didn't y did you…? en pasado, las palabras ago, last y yesterday, y las fechas: July fourth",
+	"world": "The Fourth of July parade, Bristol, Rhode Island",
+	"accent": "sage",
+	"quiz": "en_a2_1_past_negative_questions",
+	"listenQuiz": "en_a2_1_listen_weekend",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Parade, Independence Day, town",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_fourth",
+				"for": "The Fourth of July",
+				"note": "Lee la historia del 4 de julio y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_past_negative_questions",
+				"for": "Didn't and did you…?",
+				"note": "Completa frases negativas y preguntas con did."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_time_past",
+				"for": "Ago, last, yesterday",
+				"note": "Elige la palabra de tiempo correcta."
+			},
+			{
+				"quiz": "en_a2_1_ordinals_dates",
+				"for": "First, second, third",
+				"note": "Escribe y lee fechas y ordinales."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_ordinals_dates",
+				"for": "The parade program",
+				"note": "Más fechas y horas, como las de un programa."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_past_negative_questions",
+				"for": "Exercises 1 to 2",
+				"note": "Más práctica de didn't y did you…?, con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_time_past",
+				"for": "Exercises 3 to 7",
+				"note": "Más práctica de ago, last y las fechas."
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Cuenta tu último viaje en voz alta, con el pasado."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un desfile y una fiesta de pueblo. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The parade · el desfile",
+				"items": [
+					{
+						"de": "parade",
+						"en": "desfile",
+						"image": "enb_parade"
+					},
+					{
+						"de": "soldier",
+						"en": "soldado",
+						"image": "enb_soldier"
+					},
+					{
+						"de": "drum",
+						"en": "tambor",
+						"image": "cpd_trommel"
+					},
+					{
+						"de": "drummer",
+						"en": "tamborilero",
+						"image": "enb_drummer"
+					},
+					{
+						"de": "band",
+						"en": "banda de música",
+						"image": "enb_band"
+					},
+					{
+						"de": "accordion",
+						"en": "acordeón",
+						"image": "cpd_akkordeon"
+					},
+					{
+						"de": "float",
+						"en": "carro alegórico",
+						"image": "enb_float"
+					},
+					{
+						"de": "costume",
+						"en": "disfraz, traje",
+						"image": "enb_costume"
+					},
+					{
+						"de": "musket",
+						"en": "mosquete"
+					},
+					{
+						"de": "firework",
+						"en": "fuego artificial",
+						"image": "enb_firework"
+					},
+					{
+						"de": "spectator",
+						"en": "espectador"
+					}
+				]
+			},
+			{
+				"title": "Independence Day · el Día de la Independencia",
+				"items": [
+					{
+						"de": "independence",
+						"en": "independencia"
+					},
+					{
+						"de": "freedom",
+						"en": "libertad"
+					},
+					{
+						"de": "tradition",
+						"en": "tradición"
+					},
+					{
+						"de": "celebration",
+						"en": "celebración"
+					},
+					{
+						"de": "ceremony",
+						"en": "ceremonia"
+					},
+					{
+						"de": "speech",
+						"en": "discurso",
+						"image": "enb_speech"
+					},
+					{
+						"de": "microphone",
+						"en": "micrófono",
+						"image": "cpd_mikrofon"
+					},
+					{
+						"de": "megaphone",
+						"en": "megáfono",
+						"image": "cpd_megafon"
+					},
+					{
+						"de": "king",
+						"en": "rey",
+						"image": "cpd_koenig"
+					},
+					{
+						"de": "crown",
+						"en": "corona",
+						"image": "cpd_krone"
+					}
+				]
+			},
+			{
+				"title": "A day in town · un día en el pueblo",
+				"items": [
+					{
+						"de": "T-shirt",
+						"en": "camiseta",
+						"image": "cpd_tshirt"
+					},
+					{
+						"de": "fire truck",
+						"en": "camión de bomberos",
+						"image": "enb_fire_truck"
+					},
+					{
+						"de": "sparkler",
+						"en": "bengala",
+						"image": "enb_sparkler"
+					},
+					{
+						"de": "ribbon",
+						"en": "cinta, listón",
+						"image": "enb_ribbon"
+					},
+					{
+						"de": "confetti",
+						"en": "confeti",
+						"image": "enb_confetti"
+					},
+					{
+						"de": "sunburn",
+						"en": "quemadura de sol",
+						"image": "enb_sunburn"
+					},
+					{
+						"de": "bandstand",
+						"en": "quiosco de música",
+						"image": "enb_bandstand"
+					},
+					{
+						"de": "barbecue",
+						"en": "barbacoa, parrillada",
+						"image": "enb_barbecue"
+					},
+					{
+						"de": "hand",
+						"en": "mano",
+						"image": "hand"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Did you see it? · Yes, I did. · No, I didn't.",
+				"en": "¿Lo viste? · Sí. · No."
+			},
+			{
+				"de": "I didn't go to the parade.",
+				"en": "No fui al desfile."
+			},
+			{
+				"de": "What did you do? · I watched the parade.",
+				"en": "¿Qué hiciste? · Vi el desfile."
+			},
+			{
+				"de": "Where did you go? · I went downtown.",
+				"en": "¿Adónde fuiste? · Fui al centro."
+			},
+			{
+				"de": "Did you like it? · Yes, I loved it!",
+				"en": "¿Te gustó? · ¡Sí, me encantó!"
+			},
+			{
+				"de": "two years ago · last summer · yesterday morning",
+				"en": "hace dos años · el verano pasado · ayer por la mañana"
+			},
+			{
+				"de": "It's July fourth.",
+				"en": "Es el cuatro de julio."
+			},
+			{
+				"de": "My birthday is on May twelfth.",
+				"en": "Mi cumpleaños es el doce de mayo."
+			},
+			{
+				"de": "The parade started at eleven.",
+				"en": "El desfile empezó a las once."
+			},
+			{
+				"de": "We watched the fireworks.",
+				"en": "Vimos los fuegos artificiales."
+			}
+		],
+		"more": "Also on the street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en21_fourth_opener",
+		"caption": "A house with American flags and two white chairs in a small town.",
+		"questions": [
+			"How many flags can you see?",
+			"What color are the chairs?",
+			"Is there a palm tree?"
+		],
+		"fact": "Para el 4 de julio muchas casas de Estados Unidos cuelgan banderas en el porche y banderines en la cerca. Bristol, en Rhode Island, celebra el 4 de julio con un desfile desde 1785. Se dice que es la celebración más antigua del país.",
+		"en": {
+			"caption": "Una casa con banderas de Estados Unidos y dos sillas blancas en un pueblo pequeño.",
+			"questions": [
+				"¿Cuántas banderas ves?",
+				"¿De qué color son las sillas?",
+				"¿Hay una palmera?"
+			]
+		},
+		"labels": [
+			{
+				"de": "flag",
+				"x": 25,
+				"y": 68,
+				"en": "bandera",
+				"image": "flagge"
+			},
+			{
+				"de": "palm tree",
+				"x": 36,
+				"y": 38,
+				"en": "palmera"
+			},
+			{
+				"de": "window",
+				"x": 55,
+				"y": 66,
+				"en": "ventana",
+				"image": "cpd_fenster"
+			},
+			{
+				"de": "roof",
+				"x": 82,
+				"y": 28,
+				"en": "techo"
+			},
+			{
+				"de": "stone wall",
+				"x": 62,
+				"y": 87,
+				"en": "muro de piedra"
+			},
+			{
+				"de": "lawn chair",
+				"x": 8,
+				"y": 84,
+				"en": "silla de jardín"
+			}
+		]
+	},
+	"reading": {
+		"title": "Tom in the parade",
+		"intro": "Es el 4 de julio en Bristol, Rhode Island. Ana y Ben ven el desfile. Después, Ben cuenta dónde estuvo Tom. *Soldier* es «soldado» y *lemonade* «limonada».",
+		"photos": [
+			{
+				"photo": "b2en21_fourth_read1",
+				"caption": "Fireworks on the night of the Fourth of July."
+			},
+			{
+				"photo": "b2en21_fourth_read2",
+				"caption": "Red, white and green fireworks in the night sky."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Ana, did you see the parade this morning?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I did! I saw soldiers in red coats. They marched and played drums."
+			},
+			{
+				"who": "Ben",
+				"de": "Did you see Tom?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, I didn't. Where was he?"
+			},
+			{
+				"who": "Ben",
+				"de": "He was in the parade!"
+			},
+			{
+				"who": "Ana",
+				"de": "What? Tom? Why?"
+			},
+			{
+				"who": "Ben",
+				"de": "He went to buy a lemonade. He didn't look. He walked behind the drummers."
+			},
+			{
+				"who": "Ana",
+				"de": "Did he know?"
+			},
+			{
+				"who": "Ben",
+				"de": "No, he didn't. He thought it was a line for lemonade."
+			},
+			{
+				"who": "Ana",
+				"de": "Did the soldiers say anything?"
+			},
+			{
+				"who": "Ben",
+				"de": "No, they didn't. One man put a flag in Tom's hand."
+			},
+			{
+				"who": "Ana",
+				"de": "Ha! Did Tom like it?"
+			},
+			{
+				"who": "Ben",
+				"de": "He loved it! He waved to the people for ten minutes. I took a photo. Look!"
+			},
+			{
+				"who": "Tom",
+				"de": "It was my first parade. And I didn't get a lemonade!"
+			}
+		],
+		"en": "Ben: Ana, ¿viste el desfile esta mañana? · Ana: ¡Sí! Vi soldados con abrigos rojos. Marcharon y tocaron tambores. · Ben: ¿Viste a Tom? · Ana: No. ¿Dónde estaba? · Ben: ¡Estaba en el desfile! · Ana: ¿Qué? ¿Tom? ¿Por qué? · Ben: Fue a comprar una limonada. No miró. Caminó detrás de los tamborileros. · Ana: ¿Lo sabía? · Ben: No. Pensó que era una fila para la limonada. · Ana: ¿Los soldados dijeron algo? · Ben: No. Un hombre le puso una bandera en la mano. · Ana: ¡Ja! ¿Le gustó a Tom? · Ben: ¡Le encantó! Saludó a la gente durante diez minutos. Yo saqué una foto. ¡Mira! · Tom: Fue mi primer desfile. ¡Y no conseguí mi limonada!",
+		"fact": "Muchos grupos de los desfiles del 4 de julio se visten como los soldados de hace más de doscientos años. Es una forma de recordar la historia del país.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana saw soldiers in",
+						"options": [
+							"red coats",
+							"blue coats"
+						],
+						"after": ".",
+						"answer": "red coats"
+					},
+					{
+						"before": "Tom went to buy a",
+						"options": [
+							"flag",
+							"lemonade"
+						],
+						"after": ".",
+						"answer": "lemonade"
+					},
+					{
+						"before": "Tom thought the parade was a",
+						"options": [
+							"line",
+							"party"
+						],
+						"after": "for lemonade.",
+						"answer": "line"
+					},
+					{
+						"before": "A man put a",
+						"options": [
+							"drum",
+							"flag"
+						],
+						"after": "in Tom's hand.",
+						"answer": "flag"
+					},
+					{
+						"before": "Tom waved to the people for",
+						"options": [
+							"ten minutes",
+							"ten hours"
+						],
+						"after": ".",
+						"answer": "ten minutes"
+					},
+					{
+						"before": "Ben took a",
+						"options": [
+							"lemonade",
+							"photo"
+						],
+						"after": ".",
+						"answer": "photo"
+					}
+				]
+			},
+			{
+				"title": "Yes or no?",
+				"instruction": "Escribe la respuesta corta (*Yes, … did.* o *No, … didn't.*), según el texto.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Did Ana see the soldiers?",
+						"answer": "Yes, she did."
+					},
+					{
+						"prompt": "Did Tom know about the parade?",
+						"answer": "No, he didn't."
+					},
+					{
+						"prompt": "Did the soldiers say anything?",
+						"answer": "No, they didn't."
+					},
+					{
+						"prompt": "Did Tom like it?",
+						"answer": "Yes, he did."
+					},
+					{
+						"prompt": "Did Tom get a lemonade?",
+						"answer": "No, he didn't."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Didn't and did you…?",
+			"subheading": "En pasado, quien lleva el pasado es did: después de didn't y de did, el verbo vuelve a su forma simple",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three shapes",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*go*",
+							"I went",
+							"I **didn't go**",
+							"**Did** you **go**?"
+						],
+						[
+							"*call*",
+							"She called",
+							"She **didn't call**",
+							"**Did** she **call**?"
+						],
+						[
+							"*to be*",
+							"It was good",
+							"It wasn't good",
+							"Was it good?"
+						]
+					],
+					"note": "Con **didn't** y **did** el verbo es el simple: *didn't go*, nunca *didn't went*. Con *to be* no se usa *did*."
+				},
+				{
+					"kind": "slots",
+					"title": "Questions with did",
+					"head": [
+						"empieza con",
+						"sujeto",
+						"verbo simple + resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Did"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "see the parade?"
+								}
+							],
+							"en": "¿Viste el desfile?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Did"
+								},
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "like it?"
+								}
+							],
+							"en": "¿Le gustó a Tom?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What did"
+								},
+								{
+									"de": "he"
+								},
+								{
+									"de": "say?"
+								}
+							],
+							"en": "¿Qué dijo?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Where did"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "go?"
+								}
+							],
+							"en": "¿Adónde fuiste?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Short answers",
+					"note": "Se contesta con *did* o *didn't*, sin repetir el verbo.",
+					"rows": [
+						{
+							"a": "Did you see it? – *Yes, I did.*",
+							"b": "¿Lo viste? – Sí."
+						},
+						{
+							"a": "Did Tom know? – *No, he didn't.*",
+							"b": "¿Lo sabía Tom? – No."
+						},
+						{
+							"a": "Did they say anything? – *No, they didn't.*",
+							"b": "¿Dijeron algo? – No."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Un solo verbo lleva el pasado",
+					"text": "En español el verbo cambia: «no vi», «¿viste?». En inglés el pasado va en **did** y el verbo se queda simple. Mal: *I didn't saw it*, *Did you saw it?*, *I not went*. Bien: **I didn't see it. Did you see it?**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She didn't",
+						"options": [
+							"go",
+							"went"
+						],
+						"after": "to the parade.",
+						"answer": "go"
+					},
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Did"
+						],
+						"after": "you see the soldiers?",
+						"answer": "Did"
+					},
+					{
+						"before": "Tom didn't",
+						"options": [
+							"like",
+							"liked"
+						],
+						"after": "the soup.",
+						"answer": "like"
+					},
+					{
+						"before": "Did he",
+						"options": [
+							"knew",
+							"know"
+						],
+						"after": "about the parade?",
+						"answer": "know"
+					},
+					{
+						"before": "Did you see it? – Yes, I",
+						"options": [
+							"did",
+							"saw"
+						],
+						"after": ".",
+						"answer": "did"
+					},
+					{
+						"before": "It",
+						"options": [
+							"didn't",
+							"wasn't"
+						],
+						"after": "cold last night.",
+						"answer": "wasn't"
+					}
+				]
+			},
+			"fact": "En una conversación rápida, *Did you…?* suena como una sola palabra, «dídya»: *Did you see it?* es casi «dídya si it?». Escúchalo en el audio del capítulo."
+		},
+		{
+			"heading": "Ago, last, yesterday, and dates",
+			"subheading": "Hace dos años es two years ago, y el 4 de julio se dice July fourth",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Words for the past",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "español"
+						}
+					],
+					"rows": [
+						[
+							"*ago*",
+							"two years ago",
+							"hace dos años"
+						],
+						[
+							"*last*",
+							"last night · last week · last year",
+							"anoche · la semana pasada · el año pasado"
+						],
+						[
+							"*yesterday*",
+							"yesterday morning",
+							"ayer por la mañana"
+						],
+						[
+							"*in*",
+							"in 1998",
+							"en 1998"
+						],
+						[
+							"*for*",
+							"for two hours",
+							"durante dos horas"
+						]
+					],
+					"note": "**Ago** va **al final**: *two years ago*. Con *last* y *yesterday* no se pone *the* ni *in*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Hace» va al final",
+					"text": "El español pone «hace» antes: «hace dos años». El inglés lo pone detrás. Mal: *ago two years*, *in last week*, *the last year*. Bien: **two years ago**, **last week**, **last year**."
+				},
+				{
+					"kind": "table",
+					"title": "Ordinals",
+					"head": [
+						{
+							"text": "se escribe"
+						},
+						{
+							"text": "se dice"
+						}
+					],
+					"rows": [
+						[
+							"1st · 2nd · 3rd",
+							"*first · second · third*"
+						],
+						[
+							"4th",
+							"*fourth*"
+						],
+						[
+							"5th · 8th · 9th",
+							"*fifth* «fifz» · *eighth* «eitz» · *ninth* «náinz»"
+						],
+						[
+							"12th · 20th",
+							"*twelfth* «tuélfz» · *twentieth* «tuéntiez»"
+						],
+						[
+							"21st · 22nd",
+							"*twenty-first · twenty-second*"
+						]
+					],
+					"note": "Desde el cuatro: número + **th**. Excepciones: *fifth, eighth, ninth, twelfth, twentieth*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Dates in the U.S.",
+					"rows": [
+						{
+							"a": "December 25th",
+							"b": "December twenty-fifth"
+						},
+						{
+							"a": "March 12th, 2005",
+							"b": "March twelfth, two thousand five"
+						},
+						{
+							"a": "7/4",
+							"b": "July fourth (no el 7 de abril)"
+						}
+					],
+					"note": "En Estados Unidos va primero el mes y después el día. Con una fecha se dice *on*: *on July fourth*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We went to Rhode Island two years",
+						"options": [
+							"ago",
+							"before"
+						],
+						"after": ".",
+						"answer": "ago"
+					},
+					{
+						"before": "I saw the parade",
+						"options": [
+							"the last",
+							"last"
+						],
+						"after": "year.",
+						"answer": "last"
+					},
+					{
+						"before": "She called me",
+						"options": [
+							"yesterday",
+							"in yesterday"
+						],
+						"after": ".",
+						"answer": "yesterday"
+					},
+					{
+						"before": "July 4th is July",
+						"options": [
+							"four",
+							"fourth"
+						],
+						"after": ".",
+						"answer": "fourth"
+					},
+					{
+						"before": "May 12th is May",
+						"options": [
+							"twelfth",
+							"twelveth"
+						],
+						"after": ".",
+						"answer": "twelfth"
+					},
+					{
+						"before": "He worked there",
+						"options": [
+							"ago",
+							"for"
+						],
+						"after": "three years.",
+						"answer": "for"
+					}
+				]
+			},
+			"fact": "En EE. UU. «7/4» es el 4 de julio, pero en América Latina es el 7 de abril. Si escribes a alguien de otro país, escribe el mes con letras."
+		}
+	],
+	"document": {
+		"photo": "b2en21_fourth_doc",
+		"caption": "A parade program",
+		"intro": "Un programa dice qué pasa en una fiesta, hora por hora. Este es inventado. *Program* es «programa», *breakfast* «desayuno», *noon* «mediodía» y *fireworks* «fuegos artificiales». *a.m.* es de la mañana y *p.m.* de la tarde o la noche.",
+		"fact": "Los fuegos artificiales cierran el día, ya de noche.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "What time?",
+				"instruction": "Lee el programa y escribe la hora.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The parade starts at",
+						"after": "a.m.",
+						"answer": "11:00"
+					},
+					{
+						"before": "The soldiers in red coats march at",
+						"after": "a.m.",
+						"answer": "11:20"
+					},
+					{
+						"before": "The fire trucks come at",
+						"after": "a.m.",
+						"answer": "11:40"
+					},
+					{
+						"before": "The barbecue is at",
+						"after": "p.m.",
+						"answer": "1:00"
+					},
+					{
+						"before": "The fireworks are at",
+						"after": "p.m.",
+						"answer": "9:15"
+					}
+				]
+			},
+			{
+				"title": "Read the program",
+				"instruction": "Rodea lo que dice el programa.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The pancake breakfast is at the",
+						"options": [
+							"church",
+							"school"
+						],
+						"after": ".",
+						"answer": "church"
+					},
+					{
+						"before": "The parade starts on",
+						"options": [
+							"Pine Street",
+							"Main Street"
+						],
+						"after": ".",
+						"answer": "Main Street"
+					},
+					{
+						"before": "The parade ends at the",
+						"options": [
+							"park",
+							"town hall"
+						],
+						"after": ".",
+						"answer": "park"
+					},
+					{
+						"before": "The music is at the",
+						"options": [
+							"church",
+							"bandstand"
+						],
+						"after": ".",
+						"answer": "bandstand"
+					},
+					{
+						"before": "The dancers come at",
+						"options": [
+							"noon",
+							"11:00"
+						],
+						"after": ".",
+						"answer": "noon"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Did or didn't?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Did you",
+					"options": [
+						"saw",
+						"see"
+					],
+					"after": "the parade?",
+					"answer": "see"
+				},
+				{
+					"before": "I didn't",
+					"options": [
+						"see",
+						"saw"
+					],
+					"after": "the soldiers.",
+					"answer": "see"
+				},
+				{
+					"before": "Ben didn't",
+					"options": [
+						"went",
+						"go"
+					],
+					"after": "to work yesterday.",
+					"answer": "go"
+				},
+				{
+					"before": "",
+					"options": [
+						"Did",
+						"Was"
+					],
+					"after": "Tom like the parade?",
+					"answer": "Did"
+				},
+				{
+					"before": "We didn't",
+					"options": [
+						"took",
+						"take"
+					],
+					"after": "a photo.",
+					"answer": "take"
+				},
+				{
+					"before": "Did they",
+					"options": [
+						"have",
+						"had"
+					],
+					"after": "lunch?",
+					"answer": "have"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"wasn't",
+						"didn't"
+					],
+					"after": "know about the parade.",
+					"answer": "didn't"
+				},
+				{
+					"before": "Where did you",
+					"options": [
+						"go",
+						"went"
+					],
+					"after": "last night?",
+					"answer": "go"
+				}
+			]
+		},
+		{
+			"title": "Not me!",
+			"instruction": "Escribe la frase negativa con *didn't* y el verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana saw the soldiers. Tom",
+					"after": "them. (see)",
+					"answer": "didn't see"
+				},
+				{
+					"before": "Ben took a photo. Ana",
+					"after": "a photo. (take)",
+					"answer": "didn't take"
+				},
+				{
+					"before": "Tom bought a lemonade. Ben",
+					"after": "a lemonade. (buy)",
+					"answer": "didn't buy"
+				},
+				{
+					"before": "We went to the parade. They",
+					"after": "to the parade. (go)",
+					"answer": "didn't go"
+				},
+				{
+					"before": "She liked the music. He",
+					"after": "the music. (like)",
+					"answer": "didn't like"
+				},
+				{
+					"before": "I knew about it. Tom",
+					"after": "about it. (know)",
+					"answer": "didn't know"
+				},
+				{
+					"before": "Ana had a hot dog. Ben",
+					"after": "a hot dog. (have)",
+					"answer": "didn't have"
+				}
+			]
+		},
+		{
+			"title": "Ago, last or yesterday?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ana was in Boston two days",
+					"options": [
+						"last",
+						"ago"
+					],
+					"after": ".",
+					"answer": "ago"
+				},
+				{
+					"before": "Omar arrived in New York",
+					"options": [
+						"last",
+						"ago"
+					],
+					"after": "year.",
+					"answer": "last"
+				},
+				{
+					"before": "I called Tom",
+					"options": [
+						"ago",
+						"yesterday"
+					],
+					"after": "morning.",
+					"answer": "yesterday"
+				},
+				{
+					"before": "Ana studied English",
+					"options": [
+						"for",
+						"ago"
+					],
+					"after": "two years.",
+					"answer": "for"
+				},
+				{
+					"before": "They arrived",
+					"options": [
+						"yesterday",
+						"last"
+					],
+					"after": "night.",
+					"answer": "last"
+				},
+				{
+					"before": "She lived in Ohio",
+					"options": [
+						"in",
+						"ago"
+					],
+					"after": "2015.",
+					"answer": "in"
+				},
+				{
+					"before": "I didn't see Tom three hours",
+					"options": [
+						"yesterday",
+						"ago"
+					],
+					"after": ".",
+					"answer": "ago"
+				}
+			]
+		},
+		{
+			"title": "Dates",
+			"instruction": "Une cada fecha con cómo se dice.",
+			"kind": "match",
+			"left": [
+				"October 5th",
+				"May 1st",
+				"March 3rd",
+				"June 12th",
+				"April 20th",
+				"August 9th"
+			],
+			"right": [
+				"June twelfth",
+				"October fifth",
+				"August ninth",
+				"May first",
+				"April twentieth",
+				"March third"
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_trommel",
+					"label": "",
+					"answer": "a drum"
+				},
+				{
+					"image": "cpd_akkordeon",
+					"label": "",
+					"answer": "an accordion"
+				},
+				{
+					"image": "cpd_mikrofon",
+					"label": "",
+					"answer": "a microphone"
+				},
+				{
+					"image": "cpd_megafon",
+					"label": "",
+					"answer": "a megaphone"
+				},
+				{
+					"image": "flagge",
+					"label": "",
+					"answer": "a flag"
+				},
+				{
+					"image": "cpd_regenschirm",
+					"label": "",
+					"answer": "an umbrella"
+				},
+				{
+					"image": "cpd_tshirt",
+					"label": "",
+					"answer": "a T-shirt"
+				},
+				{
+					"image": "cpd_krone",
+					"label": "",
+					"answer": "a crown"
+				}
+			]
+		},
+		{
+			"title": "Did they or didn't they?",
+			"instruction": "Escucha otra vez la grabación del código, la de Dan y Ruth del primer capítulo (no es la historia de Ana). Escribe la respuesta corta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Did it rain on Saturday?",
+					"answer": "No, it didn't."
+				},
+				{
+					"prompt": "Did Dan clean the kitchen on Sunday?",
+					"answer": "Yes, he did."
+				},
+				{
+					"prompt": "Did Dan like the red paint better?",
+					"answer": "No, he didn't."
+				},
+				{
+					"prompt": "Was Ruth at home when Dan called?",
+					"answer": "No, she wasn't."
+				},
+				{
+					"prompt": "Were there a lot of fish?",
+					"answer": "No, there weren't."
+				},
+				{
+					"prompt": "Did Ruth work on Sunday?",
+					"answer": "Yes, she did."
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Did Ana called you yesterday?",
+					"answer": "Did Ana call you yesterday?"
+				},
+				{
+					"prompt": "I didn't went to the park.",
+					"answer": "I didn't go to the park."
+				},
+				{
+					"prompt": "He didn't liked it.",
+					"answer": "He didn't like it."
+				},
+				{
+					"prompt": "We saw it ago two days.",
+					"answer": "We saw it two days ago."
+				},
+				{
+					"prompt": "I went there in last year.",
+					"answer": "I went there last year."
+				},
+				{
+					"prompt": "Today is May fiveth.",
+					"answer": "Today is May fifth."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "march",
+						"en": "marchar",
+						"eg": "The soldiers *marched* down the street."
+					},
+					{
+						"de": "cheer",
+						"en": "vitorear, animar",
+						"eg": "Everybody *cheered*."
+					},
+					{
+						"de": "clap",
+						"en": "aplaudir",
+						"eg": "The people *clapped* for the band."
+					},
+					{
+						"de": "celebrate",
+						"en": "celebrar",
+						"eg": "We *celebrate* on July fourth."
+					},
+					{
+						"de": "decorate",
+						"en": "decorar",
+						"eg": "They *decorated* the street with flags."
+					},
+					{
+						"de": "throw",
+						"en": "lanzar, tirar",
+						"eg": "People *throw* confetti."
+					},
+					{
+						"de": "perform",
+						"en": "actuar, tocar",
+						"eg": "The band *performed* at noon."
+					},
+					{
+						"de": "lead",
+						"en": "guiar, ir delante",
+						"eg": "A soldier *leads* the parade."
+					}
+				]
+			},
+			{
+				"title": "Describing words · para describir",
+				"items": [
+					{
+						"de": "patriotic",
+						"en": "patriótico",
+						"eg": "The music was *patriotic*."
+					},
+					{
+						"de": "historic",
+						"en": "histórico",
+						"eg": "It is a *historic* town."
+					},
+					{
+						"de": "lively",
+						"en": "animado",
+						"eg": "The street was *lively*."
+					},
+					{
+						"de": "traditional",
+						"en": "tradicional",
+						"eg": "It is a *traditional* parade."
+					},
+					{
+						"de": "colonial",
+						"en": "colonial",
+						"eg": "The soldiers marched in *colonial* coats."
+					},
+					{
+						"de": "polite",
+						"en": "educado",
+						"eg": "Ben is *polite*."
+					},
+					{
+						"de": "shy",
+						"en": "tímido",
+						"eg": "Omar is a little *shy*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "even",
+						"en": "incluso",
+						"eg": "Everybody came, *even* Tom."
+					},
+					{
+						"de": "during",
+						"en": "durante",
+						"eg": "We clapped *during* the parade."
+					},
+					{
+						"de": "at least",
+						"en": "al menos",
+						"eg": "We stayed *at least* an hour."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: marched · cheered · celebrate · historic · lively · even.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The soldiers",
+					"after": "down Main Street.",
+					"answer": "marched"
+				},
+				{
+					"before": "The people",
+					"after": "and clapped.",
+					"answer": "cheered"
+				},
+				{
+					"before": "Americans",
+					"after": "on the Fourth of July.",
+					"answer": "celebrate"
+				},
+				{
+					"before": "The old buildings in Bristol are very",
+					"after": ".",
+					"answer": "historic"
+				},
+				{
+					"before": "The street was full of music. It was",
+					"after": ".",
+					"answer": "lively"
+				},
+				{
+					"before": "Everybody had a flag,",
+					"after": "the dog!",
+					"answer": "even"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: *was*, *were*, los verbos regulares y los irregulares.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Ana and Omar ___ at Ellis Island. (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Last week we ___ to the museum. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "Dr. Kim ___ a new glue. (make)",
+					"answer": "made"
+				},
+				{
+					"prompt": "Angus ___ in New York in 1910. (arrive)",
+					"answer": "arrived"
+				},
+				{
+					"prompt": "She ___ her keys last night. (lose)",
+					"answer": "lost"
+				},
+				{
+					"prompt": "I ___ yellow paper. (buy)",
+					"answer": "bought"
+				},
+				{
+					"prompt": "Ben ___ us a story. (tell)",
+					"answer": "told"
+				},
+				{
+					"prompt": "In *played*, the -ed sounds like t, d or id?",
+					"answer": "d"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My first parade",
+			"intro": "Lee cómo Tom cuenta su día en el desfile y escribe cinco frases sobre algo que hiciste, o no hiciste, hace tiempo, real o inventado.",
+			"model": {
+				"by": "Tom, after the parade",
+				"de": "This morning I was in a parade!\nI went to buy a lemonade.\nI didn't know about the parade.\nI walked for ten minutes and waved to the people.\nIt was my first parade.",
+				"en": "¡Esta mañana estuve en un desfile! Fui a comprar una limonada. No sabía lo del desfile. Caminé diez minutos y saludé a la gente. Fue mi primer desfile."
+			},
+			"task": {
+				"title": "Your story",
+				"instruction": "Cinco frases: qué hiciste ayer, qué no hiciste, qué hiciste hace dos días, el año pasado y cuándo es tu cumpleaños.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Yesterday I",
+						"after": ""
+					},
+					{
+						"before": "I didn't",
+						"after": ""
+					},
+					{
+						"before": "Two days ago I",
+						"after": ""
+					},
+					{
+						"before": "Last summer I",
+						"after": ""
+					},
+					{
+						"before": "My birthday is on",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Yesterday I cleaned my room. I didn't watch TV. Two days ago I went to the park. Last summer I visited my aunt. My birthday is on May twelfth."
+			},
+			"checklist": [
+				"*didn't* + el verbo simple: *I didn't go* (nunca *didn't went*)",
+				"*ago* al final: *two days ago*; *last* sin *in*: *last summer*",
+				"la fecha con el mes primero y el ordinal: *on May twelfth*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I didn't see, two years ago. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Dan y Ruth se cuentan el fin de semana: escúchalos una vez entera y después contesta con respuestas cortas."
+	},
+	"canDo": [
+		"Puedo decir lo que no hice: I didn't go, she didn't see it",
+		"Puedo preguntar y contestar con did: Did you see it? Yes, I did",
+		"Puedo decir cuándo pasó algo: two days ago, last year, yesterday",
+		"Puedo leer y decir fechas: July fourth, May twelfth"
+	]
+}

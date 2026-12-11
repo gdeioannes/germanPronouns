@@ -8,6 +8,7 @@
 // and pull the whole course bundle in just to count its quizzes.
 
 import { catalog, courseCard, loadCourse } from '$lib/content';
+import { ENGLISH_COURSE } from '$lib/content/englishHome';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = async () => {
@@ -18,6 +19,10 @@ export const load: PageServerLoad = async () => {
 	const counts: Record<string, number> = {};
 	for (const quiz of course.quizzes) counts[quiz.type] = (counts[quiz.type] ?? 0) + 1;
 
+	// The English course's front page (EnglishHome): its levels' sizes.
+	const english: Record<string, number> = {};
+	for (const q of (await loadCourse(ENGLISH_COURSE)).quizzes) if (q.level) english[q.level] = (english[q.level] ?? 0) + 1;
+
 	// Sub-levels as authored in the nav (A1.1, A1.2, …), grouped under the CEFR
 	// letters a learner actually recognises.
 	const subLevels = course.nav.groups
@@ -27,6 +32,7 @@ export const load: PageServerLoad = async () => {
 
 	return {
 		card,
+		english,
 		firstQuizId: course.quizzes[0]?.id,
 		total: course.quizzes.length,
 		// What the Turkish and Arabic pages count: A1–A2.

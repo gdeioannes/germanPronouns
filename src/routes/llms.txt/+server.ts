@@ -1,5 +1,6 @@
 import { catalog, loadCourse } from '$lib/content';
-import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdfCanonical } from '$lib/content/books';
+import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdfCanonical, printedBooksOf } from '$lib/content/books';
+import { ENGLISH_COURSE } from '$lib/domain/learning';
 import { GERMAN_FAQ, plain } from '$lib/content/germanFaq';
 import { LITERATURE } from '$lib/content/literature';
 import { LOCAL_LEVELS } from '$lib/i18n/available';
@@ -60,6 +61,9 @@ export const GET: RequestHandler = async () => {
 	}
 
 	lines.push('', '## The course (web app)', '', `- [German course A1–C2](${abs(courseHref)}): ${course.quizzes.length} five-minute lessons and exercises with audio`);
+	lines.push(`- [English course A1–A2 for Spanish speakers](${abs('/es/ingles')}): American English explained in Spanish, lessons and exercises with audio`);
+	for (const b of printedBooksOf(ENGLISH_COURSE))
+		lines.push(`- [English ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free English textbook for Spanish speakers, CEFR level ${b.level}, ${bookPages(b)} pages, explained in Spanish. PDF: ${abs(bookPdfCanonical(b, 'es'))}`);
 	for (const group of course.nav.groups) {
 		if (group.type === 'questChain' && group.level) {
 			lines.push(`- [Level ${group.level}](${abs(`${courseHref}/level/${group.level}`)}): what the level teaches, with every lesson and exercise`);

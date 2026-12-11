@@ -2311,6 +2311,8 @@ export const FR: Record<string, string> = {
 		"Photo : {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Vos données sont en cours de téléchargement.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Seul votre cours « {course} » est effacé. Votre autre cours garde tout.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"Progression effacée. Tous les scores, séries et médailles ont disparu.",
 	"Answer checking":
@@ -2400,6 +2402,9 @@ export const FR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Ce que vous avez gardé pour y revenir. Dans n'importe quel exercice, touchez Épingler en haut pour garder l'exercice entier ou la question à l'écran.",
 	"Unpinned.": "Désépinglé.",
+	"{course} it is.": "Va pour {course}.",
+	"Your {course} pins": "Vos épingles {course}",
+	"{n} in {course}": "{n} en {course}",
 	"Undo": "Annuler",
 	"Pinned again.": "Épinglé à nouveau.",
 	"Nothing pinned yet": "Rien d'épinglé pour l'instant",
@@ -3692,4 +3697,7 @@ export const FR: Record<string, string> = {
 		"C'était une autre phrase. Réécoutez-la.",
 	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
 		"Le micro à côté d'une ligne ou d'une carte de mot vous écoute pendant que vous la dites. Si votre navigateur comprend la parole, les mots reviennent marqués : normaux s'ils sont passés, soulignés s'ils sont sortis autrement, et chacun se joue seul quand vous le touchez. Votre essai est aussi enregistré, pour écouter le modèle puis vous-même. Rien ne quitte votre appareil.",
+	"Text {n}": "Texte {n}",
+	"Text": "Texte",
+	"Slower": "Plus lent",
 };

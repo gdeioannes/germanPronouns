@@ -9,6 +9,16 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { announce } from '$lib/a11y.svelte';
 	import { account } from '$lib/state/account.svelte';
+	import { page } from '$app/state';
+	import { englishLearner } from '$lib/state/courses.svelte';
+	import { accountT } from '$lib/domain/accountWording';
+	import { lang } from '$lib/i18n/lang.svelte';
+
+	// A learner of the English course asked for the link in Spanish, and lands
+	// in Spanish. This page has no bar, so nothing has loaded their course yet:
+	// the saved language says it (signing in is offered in English and, for
+	// that course, Spanish; in no other language).
+	const f = $derived(accountT(lang.es || englishLearner(page.url.pathname)));
 
 	type Stage = 'working' | 'needsEmail' | 'done' | 'failed';
 
@@ -26,7 +36,7 @@
 		if (ok) {
 			stage = 'done';
 			message = 'Signed in. Your progress is being saved to your account.';
-			announce(message);
+			announce(f(message));
 			// Nothing on this page is worth keeping in the history: send them on —
 			// back to where they asked from (a forum topic, say), else settings.
 			const next = new URLSearchParams(window.location.search).get('next');
@@ -43,7 +53,7 @@
 		}
 		stage = 'failed';
 		message = account.error ?? 'That link could not be used.';
-		announce(message);
+		announce(f(message));
 	}
 </script>
 
@@ -55,26 +65,24 @@
 />
 
 <main class="page">
-	<h1>Signing in</h1>
+	<h1>{f('Signing in')}</h1>
 
 	{#if !account.available}
 		<p class="lede">
-			Accounts aren't switched on for this site. Your progress is saved in this
-			browser, as it always has been.
+			{f("Accounts aren't switched on for this site. Your progress is saved in this browser, as it always has been.")}
 		</p>
-		<a class="btn" href="/">Back to the course</a>
+		<a class="btn" href="/">{f('Back to the course')}</a>
 	{:else if stage === 'working'}
-		<p class="lede" role="status">One moment — checking your link…</p>
+		<p class="lede" role="status">{f('One moment — checking your link…')}</p>
 	{:else if stage === 'done'}
 		<p class="ok">
 			<Icon name="check" size="1.1em" />
-			<span>{message}</span>
+			<span>{f(message)}</span>
 		</p>
-		<a class="btn" href="/settings">Go to settings</a>
+		<a class="btn" href="/settings">{f('Go to settings')}</a>
 	{:else if stage === 'needsEmail'}
 		<p class="lede">
-			This link was opened in a different browser from the one that asked for
-			it. Type the address you asked from, to confirm it's you.
+			{f("This link was opened in a different browser from the one that asked for it. Type the address you asked from, to confirm it's you.")}
 		</p>
 		<form
 			onsubmit={(event) => {
@@ -83,21 +91,20 @@
 			}}
 		>
 			<label>
-				<span>Your email address</span>
+				<span>{f('Your email address')}</span>
 				<input type="email" bind:value={email} required autocomplete="email" />
 			</label>
-			<button class="btn" type="submit" disabled={account.busy}>Confirm</button>
+			<button class="btn" type="submit" disabled={account.busy}>{f('Confirm')}</button>
 		</form>
 	{:else}
 		<p class="bad">
 			<Icon name="info" size="1.1em" />
-			<span>{message}</span>
+			<span>{f(message)}</span>
 		</p>
 		<p class="lede">
-			Nothing is lost: your progress is in this browser either way. You can ask
-			for a fresh link from settings.
+			{f('Nothing is lost: your progress is in this browser either way. You can ask for a fresh link from settings.')}
 		</p>
-		<a class="btn" href="/settings">Back to settings</a>
+		<a class="btn" href="/settings">{f('Back to settings')}</a>
 	{/if}
 </main>
 

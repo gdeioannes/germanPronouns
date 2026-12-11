@@ -1,0 +1,1595 @@
+{
+	"id": "doctor",
+	"n": 3,
+	"title": "At the doctor's",
+	"subtitle": "Must, have to, mustn't y don't have to, y el cuerpo y la salud: I have a headache, my leg hurts",
+	"world": "A family clinic",
+	"accent": "sage",
+	"quiz": "en_a2_2_body",
+	"listenQuiz": "en_a2_2_listen_doctor",
+	"speakQuiz": "en_a2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The body, the clinic",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_bones",
+				"for": "206 bones",
+				"note": "Un texto sobre los huesos del cuerpo: léelo y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_must",
+				"for": "Must, have to, mustn't, don't have to",
+				"note": "Elige la forma que dice si algo es obligatorio, prohibido o innecesario."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_body",
+				"for": "The body and health",
+				"note": "Completa frases sobre el cuerpo y lo que te duele."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_listen_doctor",
+				"for": "The appointment card and the medicine label",
+				"note": "Una consulta de verdad: escucha cuántas veces al día y cuántos días."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_must",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de must, have to y mustn't."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_body",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica del cuerpo y de la salud."
+			},
+			{
+				"quiz": "en_a2_2_listen_doctor",
+				"for": "Listen again",
+				"note": "Es la visita de Mark, no la de Tom: escucha los consejos de la doctora."
+			},
+			{
+				"quiz": "en_a2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Cuenta en voz alta qué te duele y qué debes hacer."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para el cuerpo y para una visita a la clínica. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Head and neck · cabeza y cuello",
+				"items": [
+					{
+						"de": "head",
+						"en": "cabeza",
+						"image": "kopf"
+					},
+					{
+						"de": "hair",
+						"en": "pelo",
+						"image": "enb_hair"
+					},
+					{
+						"de": "face",
+						"en": "cara",
+						"image": "enb_face"
+					},
+					{
+						"de": "eye",
+						"en": "ojo",
+						"image": "auge"
+					},
+					{
+						"de": "ear",
+						"en": "oreja, oído",
+						"image": "ohr"
+					},
+					{
+						"de": "nose",
+						"en": "nariz",
+						"image": "nase"
+					},
+					{
+						"de": "mouth",
+						"en": "boca",
+						"image": "mund"
+					},
+					{
+						"de": "tooth",
+						"en": "diente",
+						"pl": "teeth",
+						"image": "zahn"
+					},
+					{
+						"de": "throat",
+						"en": "garganta",
+						"image": "enb_throat"
+					}
+				]
+			},
+			{
+				"title": "The body · el cuerpo",
+				"items": [
+					{
+						"de": "shoulder",
+						"en": "hombro",
+						"image": "enb_shoulder"
+					},
+					{
+						"de": "arm",
+						"en": "brazo",
+						"image": "arm"
+					},
+					{
+						"de": "elbow",
+						"en": "codo",
+						"image": "enb_elbow"
+					},
+					{
+						"de": "finger",
+						"en": "dedo (de la mano)",
+						"image": "enb_finger"
+					},
+					{
+						"de": "chest",
+						"en": "pecho",
+						"image": "enb_chest"
+					},
+					{
+						"de": "back",
+						"en": "espalda",
+						"image": "ruecken"
+					},
+					{
+						"de": "stomach",
+						"en": "estómago",
+						"image": "bauch"
+					},
+					{
+						"de": "leg",
+						"en": "pierna",
+						"image": "bein"
+					},
+					{
+						"de": "knee",
+						"en": "rodilla",
+						"image": "enb_knee"
+					},
+					{
+						"de": "ankle",
+						"en": "tobillo",
+						"image": "enb_ankle"
+					},
+					{
+						"de": "toe",
+						"en": "dedo del pie",
+						"image": "enb_toe"
+					}
+				]
+			},
+			{
+				"title": "At the clinic · en la clínica",
+				"items": [
+					{
+						"de": "patient",
+						"en": "paciente",
+						"image": "enb_patient"
+					},
+					{
+						"de": "symptom",
+						"en": "síntoma"
+					},
+					{
+						"de": "fever",
+						"en": "fiebre",
+						"image": "fieber"
+					},
+					{
+						"de": "cough",
+						"en": "tos",
+						"image": "husten"
+					},
+					{
+						"de": "flu",
+						"en": "gripe",
+						"image": "enb_flu"
+					},
+					{
+						"de": "headache",
+						"en": "dolor de cabeza",
+						"image": "kopfschmerzen"
+					},
+					{
+						"de": "pill",
+						"en": "pastilla",
+						"image": "bk_tablette"
+					},
+					{
+						"de": "prescription",
+						"en": "receta médica",
+						"image": "enb_prescription"
+					},
+					{
+						"de": "bandage",
+						"en": "venda, curita",
+						"image": "enb_bandage"
+					},
+					{
+						"de": "crutches",
+						"en": "muletas",
+						"image": "enb_crutches"
+					},
+					{
+						"de": "stethoscope",
+						"en": "estetoscopio",
+						"image": "cpd_stethoskop"
+					},
+					{
+						"de": "cough syrup",
+						"en": "jarabe para la tos",
+						"image": "enb_cough_syrup"
+					},
+					{
+						"de": "teaspoon",
+						"en": "cucharadita",
+						"image": "enb_teaspoon"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What's the matter? · I have a fever.",
+				"en": "¿Qué te pasa? · Tengo fiebre."
+			},
+			{
+				"de": "I have a headache.",
+				"en": "Me duele la cabeza."
+			},
+			{
+				"de": "My throat hurts.",
+				"en": "Me duele la garganta."
+			},
+			{
+				"de": "My feet hurt.",
+				"en": "Me duelen los pies."
+			},
+			{
+				"de": "You must stay in bed.",
+				"en": "Tienes que quedarte en cama."
+			},
+			{
+				"de": "You mustn't go to work.",
+				"en": "No debes ir a trabajar."
+			},
+			{
+				"de": "You don't have to take pills.",
+				"en": "No hace falta que tomes pastillas."
+			},
+			{
+				"de": "I have to see a doctor.",
+				"en": "Tengo que ver a un médico."
+			},
+			{
+				"de": "I had to wait for an hour.",
+				"en": "Tuve que esperar una hora."
+			},
+			{
+				"de": "Do I have to pay now?",
+				"en": "¿Tengo que pagar ahora?"
+			},
+			{
+				"de": "Take two pills, twice a day.",
+				"en": "Toma dos pastillas, dos veces al día."
+			},
+			{
+				"de": "Get well soon!",
+				"en": "¡Que te mejores!"
+			}
+		],
+		"more": "Also at the clinic · también en la clínica"
+	},
+	"opener": {
+		"photo": "b2en22_doctor_opener",
+		"caption": "A small room at the doctor's.",
+		"questions": [
+			"Is there a chair in the room?",
+			"What color is the floor?",
+			"Is the room big or small?"
+		],
+		"fact": "En Estados Unidos, el número para una emergencia es el 911. Para una consulta normal, se pide una cita (*appointment*) en la clínica y se llega unos minutos antes.",
+		"en": {
+			"caption": "Una sala pequeña en el consultorio.",
+			"questions": [
+				"¿Hay una silla en la sala?",
+				"¿De qué color es el piso?",
+				"¿La sala es grande o pequeña?"
+			]
+		},
+		"labels": [
+			{
+				"de": "exam table",
+				"x": 46,
+				"y": 58,
+				"en": "camilla de exploración"
+			},
+			{
+				"de": "paper",
+				"x": 22,
+				"y": 57,
+				"en": "papel (de la camilla)"
+			},
+			{
+				"de": "drawer",
+				"x": 11,
+				"y": 77,
+				"en": "cajón"
+			},
+			{
+				"de": "baseboard",
+				"x": 52,
+				"y": 71,
+				"en": "zócalo, rodapié"
+			},
+			{
+				"de": "chair",
+				"x": 66,
+				"y": 62,
+				"en": "silla"
+			},
+			{
+				"de": "armrest",
+				"x": 91.5,
+				"y": 70.5,
+				"side": "left",
+				"en": "brazo de la silla"
+			},
+			{
+				"de": "floor",
+				"x": 42,
+				"y": 90,
+				"en": "piso"
+			},
+			{
+				"de": "ceiling light",
+				"x": 37,
+				"y": 6,
+				"en": "lámpara de techo"
+			},
+			{
+				"de": "corner",
+				"x": 30,
+				"y": 19,
+				"en": "esquina"
+			}
+		]
+	},
+	"reading": {
+		"title": "Tom mustn't talk",
+		"intro": "Tom tiene fiebre y mucha tos. Ana lo lleva a la clínica, a ver a la doctora Rivera. Tom es cocinero y habla sin parar. *Rest* es «descanso».",
+		"photos": [
+			{
+				"photo": "b2en22_doctor_read1",
+				"caption": "A stethoscope. Doctors listen to the chest with it."
+			},
+			{
+				"photo": "b2en22_doctor_read2",
+				"caption": "A thermometer. It tells you if you have a fever."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Tom, you have a fever. We have to go to the doctor."
+			},
+			{
+				"who": "Tom",
+				"de": "I don't have to go. I'm fine. I only have a little cough."
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "Good morning, Tom. What's the matter?"
+			},
+			{
+				"who": "Tom",
+				"de": "My throat hurts, my head hurts, my back hurts, and yesterday I made two hundred pancakes at the diner, so my arm hurts too, and..."
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "Open your mouth, please. Say \"ah.\""
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "You have a fever and a red throat. I think you have the flu."
+			},
+			{
+				"who": "Tom",
+				"de": "The flu? I can't have the flu. I have to work on Friday!"
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "You must stay in bed for three days. You mustn't go to work."
+			},
+			{
+				"who": "Tom",
+				"de": "Three days in bed? I must call my boss. I must tell Ben. I must..."
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "Tom, you mustn't talk. Your throat needs rest."
+			},
+			{
+				"who": "Ana",
+				"de": "I think that is a very good prescription."
+			},
+			{
+				"who": "Dr. Rivera",
+				"de": "You don't have to take pills. You have to sleep and drink water."
+			},
+			{
+				"who": "Tom",
+				"de": "OK. I won't say a word. Can I text?"
+			},
+			{
+				"who": "Ana",
+				"de": "No!"
+			}
+		],
+		"en": "Ana: Tom, tienes fiebre. Tenemos que ir al médico. · Tom: No tengo que ir. Estoy bien. Solo tengo un poco de tos. · Dra. Rivera: Buenos días, Tom. ¿Qué te pasa? · Tom: Me duele la garganta, me duele la cabeza, me duele la espalda, y ayer hice doscientos panqueques en el restaurante, así que también me duele el brazo, y... · Dra. Rivera: Abre la boca, por favor. Di «ah». · Dra. Rivera: Tienes fiebre y la garganta muy roja. Creo que tienes gripe. · Tom: ¿Gripe? No puedo tener gripe. ¡Tengo que trabajar el viernes! · Dra. Rivera: Tienes que quedarte en cama tres días. No debes ir a trabajar. · Tom: ¿Tres días en cama? Tengo que llamar a mi jefe. Tengo que decírselo a Ben. Tengo que... · Dra. Rivera: Tom, no debes hablar. Tu garganta necesita descanso. · Ana: Creo que es una receta muy buena. · Dra. Rivera: No tienes que tomar pastillas. Tienes que dormir y beber agua. · Tom: Bueno. No diré ni una palabra. ¿Puedo mandar mensajes? · Ana: ¡No!",
+		"fact": "En Estados Unidos se habla de fiebre cuando la temperatura llega a 100.4 °F, unos 38 °C. Los termómetros de la farmacia suelen mostrar grados Fahrenheit.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom's throat is",
+						"options": [
+							"red",
+							"white"
+						],
+						"after": ".",
+						"answer": "red"
+					},
+					{
+						"before": "Tom has",
+						"options": [
+							"the flu",
+							"a broken arm"
+						],
+						"after": ".",
+						"answer": "the flu"
+					},
+					{
+						"before": "Yesterday Tom made two hundred",
+						"options": [
+							"pancakes",
+							"sandwiches"
+						],
+						"after": ".",
+						"answer": "pancakes"
+					},
+					{
+						"before": "Tom must stay in bed for",
+						"options": [
+							"three days",
+							"one day"
+						],
+						"after": ".",
+						"answer": "three days"
+					},
+					{
+						"before": "Tom doesn't have to take",
+						"options": [
+							"pills",
+							"water"
+						],
+						"after": ".",
+						"answer": "pills"
+					},
+					{
+						"before": "Tom asks Ana and Dr. Rivera if he can",
+						"options": [
+							"text",
+							"call"
+						],
+						"after": ".",
+						"answer": "text"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Dr. Rivera.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who has a fever?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says \"We have to go to the doctor\"?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says \"Open your mouth\"?",
+						"answer": "Dr. Rivera"
+					},
+					{
+						"prompt": "Who made two hundred pancakes?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says \"You mustn't talk\"?",
+						"answer": "Dr. Rivera"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Must, have to, mustn't, don't have to",
+			"subheading": "Obligación, prohibición y lo que no hace falta: cuatro formas que no significan lo mismo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four forms",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"must · have to",
+							"es obligatorio",
+							"You **must** stay in bed. · You **have to** stay in bed."
+						],
+						[
+							"mustn't",
+							"está prohibido",
+							"You **mustn't** go to work."
+						],
+						[
+							"don't have to",
+							"no hace falta (se puede, pero no es obligatorio)",
+							"You **don't have to** take pills."
+						]
+					],
+					"note": "*Must* y *have to* se parecen mucho. Pero *mustn't* y *don't have to* son muy distintos."
+				},
+				{
+					"kind": "table",
+					"title": "Have to",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · you · we · they*",
+							"I **have to** go",
+							"I **don't have to** go",
+							"**Do** you **have to** go?"
+						],
+						[
+							"*he · she · it*",
+							"She **has to** go",
+							"She **doesn't have to** go",
+							"**Does** she **have to** go?"
+						]
+					],
+					"note": "*Have to* cambia como *have*: *has to* con he, she, it. *Must* no cambia nunca."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same or different?",
+					"rows": [
+						{
+							"a": "You mustn't go.",
+							"b": "No puedes ir. (está prohibido)"
+						},
+						{
+							"a": "You don't have to go.",
+							"b": "No hace falta que vayas. (puedes ir, si quieres)"
+						},
+						{
+							"a": "I had to wait for an hour.",
+							"b": "Tuve que esperar una hora. (el pasado de *must* y *have to*)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mustn't no es don't have to",
+					"text": "En español «no tienes que» puede significar dos cosas. En inglés son dos formas: **You mustn't drive** = no debes conducir (prohibido). **You don't have to drive** = no hace falta que conduzcas. Y *must* no tiene pasado: usa **had to**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "You",
+						"options": [
+							"must",
+							"mustn't"
+						],
+						"after": "arrive on time. It is the rule.",
+						"answer": "must"
+					},
+					{
+						"before": "You",
+						"options": [
+							"mustn't",
+							"don't have to"
+						],
+						"after": "go to work. It is not allowed.",
+						"answer": "mustn't"
+					},
+					{
+						"before": "You",
+						"options": [
+							"don't have to",
+							"mustn't"
+						],
+						"after": "take pills. It is OK if you don't.",
+						"answer": "don't have to"
+					},
+					{
+						"before": "She",
+						"options": [
+							"has to",
+							"have to"
+						],
+						"after": "rest.",
+						"answer": "has to"
+					},
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Does"
+						],
+						"after": "you have to wait?",
+						"answer": "Do"
+					},
+					{
+						"before": "Yesterday I",
+						"options": [
+							"had to",
+							"must"
+						],
+						"after": "wait for an hour.",
+						"answer": "had to"
+					}
+				]
+			},
+			"fact": "*Mustn't* se pronuncia casi «másnt»: la primera *t* casi no se oye. *Have to* suena «jaf tu» y *has to* suena «jas tu»."
+		},
+		{
+			"heading": "The body and health",
+			"subheading": "Para decir qué te duele y qué tienes: I have a headache, my leg hurts",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Ache words",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "dolor"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"head",
+							"**headache**",
+							"I have a headache."
+						],
+						[
+							"stomach",
+							"**stomachache**",
+							"He has a stomachache."
+						],
+						[
+							"tooth",
+							"**toothache**",
+							"She has a toothache."
+						],
+						[
+							"back",
+							"**backache**",
+							"I have a backache."
+						],
+						[
+							"throat",
+							"**sore throat**",
+							"We have a sore throat."
+						]
+					],
+					"note": "Con *-ache* se hace el nombre del dolor. Se dice *a headache*, con *a*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Two ways to say it",
+					"rows": [
+						{
+							"a": "I have a headache. · My head hurts.",
+							"b": "Me duele la cabeza."
+						},
+						{
+							"a": "I have a sore throat. · My throat hurts.",
+							"b": "Me duele la garganta."
+						},
+						{
+							"a": "My feet hurt. · My eyes hurt.",
+							"b": "Me duelen los pies. · Me duelen los ojos. (plural: *hurt*)"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "What's the matter?",
+					"head": [
+						"quién",
+						"have / has",
+						"qué tiene"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "a fever."
+								}
+							],
+							"en": "Tengo fiebre."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "has"
+								},
+								{
+									"de": "a cough."
+								}
+							],
+							"en": "Ella tiene tos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "has"
+								},
+								{
+									"de": "the flu."
+								}
+							],
+							"en": "Tom tiene gripe."
+						}
+					],
+					"note": "Se dice *a fever*, *a cough*, *a cold*, pero **the flu**."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mi cabeza, no la cabeza",
+					"text": "En español: «me duele la cabeza». En inglés el cuerpo es de alguien: **my head hurts**, no *the head hurts me*. Y con *have* no falta el *a*: mal *I have headache*; bien **I have a headache**. Con una sola parte: *hurts*; con varias: *hurt*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My head",
+						"options": [
+							"hurts",
+							"hurt"
+						],
+						"after": ".",
+						"answer": "hurts"
+					},
+					{
+						"before": "My feet",
+						"options": [
+							"hurt",
+							"hurts"
+						],
+						"after": ".",
+						"answer": "hurt"
+					},
+					{
+						"before": "I have",
+						"options": [
+							"a",
+							"the"
+						],
+						"after": "headache.",
+						"answer": "a"
+					},
+					{
+						"before": "I have",
+						"options": [
+							"the",
+							"a"
+						],
+						"after": "flu.",
+						"answer": "the"
+					},
+					{
+						"before": "He has a",
+						"options": [
+							"toothache",
+							"backache"
+						],
+						"after": ". His tooth hurts.",
+						"answer": "toothache"
+					},
+					{
+						"before": "What's the",
+						"options": [
+							"matter",
+							"name"
+						],
+						"after": "? – I have a fever.",
+						"answer": "matter"
+					}
+				]
+			},
+			"fact": "En inglés se dice *the flu*, con *the*, pero *a cold*, con *a*. Son dos formas de decir «gripe» y «resfriado»: no se pueden cambiar."
+		}
+	],
+	"document": {
+		"photo": "b2en22_doctor_doc",
+		"caption": "An appointment card and a medicine label",
+		"intro": "Arriba, la tarjeta de una cita en una clínica. Abajo, la etiqueta de un jarabe. Las dos son inventadas. *Times a day* es «veces al día».",
+		"fact": "En EE. UU. la etiqueta de una medicina dice cuántas veces al día debes tomarla y qué no debes hacer. Algunas etiquetas de jarabes para la tos advierten que no conduzcas.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the card and the label",
+				"instruction": "Lee y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The doctor is Dr.",
+						"after": ".",
+						"answer": "Rivera"
+					},
+					{
+						"before": "The appointment is on",
+						"after": "at 2:30 p.m.",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Tom must arrive",
+						"after": "minutes early.",
+						"answer": "10"
+					},
+					{
+						"before": "He must take",
+						"after": "teaspoons each time.",
+						"answer": "2"
+					},
+					{
+						"before": "He must take the syrup",
+						"after": "times a day.",
+						"answer": "3"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dicen la tarjeta y la etiqueta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The phone number of the clinic is",
+						"options": [
+							"555-0142",
+							"555-0124"
+						],
+						"after": ".",
+						"answer": "555-0142"
+					},
+					{
+						"before": "The clinic is on",
+						"options": [
+							"Maple Street",
+							"Main Street"
+						],
+						"after": ".",
+						"answer": "Maple Street"
+					},
+					{
+						"before": "Tom mustn't",
+						"options": [
+							"drive",
+							"sleep"
+						],
+						"after": ".",
+						"answer": "drive"
+					},
+					{
+						"before": "Keep the syrup away from",
+						"options": [
+							"children",
+							"doctors"
+						],
+						"after": ".",
+						"answer": "children"
+					},
+					{
+						"before": "If you can't come, you should",
+						"options": [
+							"call the clinic",
+							"come early"
+						],
+						"after": ".",
+						"answer": "call the clinic"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Must, mustn't or don't have to?",
+			"instruction": "Rodea la forma que encaja.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "In the clinic you",
+					"options": [
+						"mustn't",
+						"don't have to"
+					],
+					"after": "talk loudly. It is a rule.",
+					"answer": "mustn't"
+				},
+				{
+					"before": "The food is free. You",
+					"options": [
+						"don't have to",
+						"mustn't"
+					],
+					"after": "pay.",
+					"answer": "don't have to"
+				},
+				{
+					"before": "You have a fever. You",
+					"options": [
+						"must",
+						"don't have to"
+					],
+					"after": "stay home.",
+					"answer": "must"
+				},
+				{
+					"before": "It is an easy test. You",
+					"options": [
+						"don't have to",
+						"mustn't"
+					],
+					"after": "study a lot.",
+					"answer": "don't have to"
+				},
+				{
+					"before": "The sign says: You",
+					"options": [
+						"mustn't",
+						"don't have to"
+					],
+					"after": "run.",
+					"answer": "mustn't"
+				},
+				{
+					"before": "It is Sunday. I",
+					"options": [
+						"don't have to",
+						"mustn't"
+					],
+					"after": "work.",
+					"answer": "don't have to"
+				},
+				{
+					"before": "You",
+					"options": [
+						"mustn't",
+						"don't have to"
+					],
+					"after": "drive with the flu. It is dangerous.",
+					"answer": "mustn't"
+				},
+				{
+					"before": "Tom has a fever. He",
+					"options": [
+						"must",
+						"mustn't"
+					],
+					"after": "drink a lot of water.",
+					"answer": "must"
+				}
+			]
+		},
+		{
+			"title": "Have to in all its forms",
+			"instruction": "Escribe la forma correcta. Lo que va entre paréntesis dice qué significa.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Last week Tom",
+					"after": "go to the doctor. (pasado)",
+					"answer": "had to"
+				},
+				{
+					"before": "Tom has the flu. He",
+					"after": "stay in bed. (es obligatorio, él)",
+					"answer": "has to"
+				},
+				{
+					"before": "We can pay later. We",
+					"after": "pay now. (no hace falta)",
+					"answer": "don't have to"
+				},
+				{
+					"before": "Ana feels fine. She",
+					"after": "take pills. (no hace falta, ella)",
+					"answer": "doesn't have to"
+				},
+				{
+					"before": "You",
+					"after": "drive. It is very dangerous. (prohibido)",
+					"answer": "mustn't"
+				},
+				{
+					"before": "They",
+					"after": "arrive early. (es obligatorio, ellos)",
+					"answer": "have to"
+				}
+			]
+		},
+		{
+			"title": "What should I do?",
+			"instruction": "Une cada problema con el consejo que mejor encaja.",
+			"kind": "match",
+			"left": [
+				"I have a fever.",
+				"My eyes hurt.",
+				"I have a toothache.",
+				"I have a cough.",
+				"I have a stomachache.",
+				"My back hurts."
+			],
+			"right": [
+				"You should wear glasses.",
+				"You should take cough syrup.",
+				"You shouldn't carry heavy boxes.",
+				"You must stay in bed.",
+				"You have to see a dentist.",
+				"You mustn't eat now."
+			],
+			"answers": [
+				3,
+				0,
+				4,
+				1,
+				5,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "kopf",
+					"label": "",
+					"answer": "a head"
+				},
+				{
+					"image": "auge",
+					"label": "",
+					"answer": "an eye"
+				},
+				{
+					"image": "ohr",
+					"label": "",
+					"answer": "an ear"
+				},
+				{
+					"image": "nase",
+					"label": "",
+					"answer": "a nose"
+				},
+				{
+					"image": "mund",
+					"label": "",
+					"answer": "a mouth"
+				},
+				{
+					"image": "zahn",
+					"label": "",
+					"answer": "a tooth"
+				},
+				{
+					"image": "arm",
+					"label": "",
+					"answer": "an arm"
+				},
+				{
+					"image": "fuss",
+					"label": "",
+					"answer": "a foot"
+				}
+			]
+		},
+		{
+			"title": "Hurt, hurts, a or the?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "My arm",
+					"options": [
+						"hurts",
+						"hurt"
+					],
+					"after": ".",
+					"answer": "hurts"
+				},
+				{
+					"before": "My eyes",
+					"options": [
+						"hurt",
+						"hurts"
+					],
+					"after": ".",
+					"answer": "hurt"
+				},
+				{
+					"before": "I have",
+					"options": [
+						"a",
+						"the"
+					],
+					"after": "cold.",
+					"answer": "a"
+				},
+				{
+					"before": "I have",
+					"options": [
+						"a",
+						"the"
+					],
+					"after": "cough.",
+					"answer": "a"
+				},
+				{
+					"before": "He has",
+					"options": [
+						"a",
+						"the"
+					],
+					"after": "stomachache.",
+					"answer": "a"
+				},
+				{
+					"before": "Her knees",
+					"options": [
+						"hurt",
+						"hurts"
+					],
+					"after": ".",
+					"answer": "hurt"
+				},
+				{
+					"before": "She has",
+					"options": [
+						"a",
+						"the"
+					],
+					"after": "sore throat.",
+					"answer": "a"
+				},
+				{
+					"before": "Her back",
+					"options": [
+						"hurts",
+						"hurt"
+					],
+					"after": ".",
+					"answer": "hurts"
+				}
+			]
+		},
+		{
+			"title": "Mark and Dr. Hall",
+			"instruction": "Escucha la grabación del código. Es otra visita, con otras personas: Mark y la doctora Hall, no Tom. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Mark has a sore throat and a bad ___.",
+					"answer": "cough"
+				},
+				{
+					"prompt": "He has had it since ___.",
+					"answer": "Sunday"
+				},
+				{
+					"prompt": "His temperature was one hundred and ___ degrees.",
+					"answer": "one"
+				},
+				{
+					"prompt": "He must stay home for ___ days.",
+					"answer": "two"
+				},
+				{
+					"prompt": "He should drink a lot of ___.",
+					"answer": "water"
+				},
+				{
+					"prompt": "Take two teaspoons, ___ times a day.",
+					"answer": "three"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "You must to stay in bed.",
+					"answer": "You must stay in bed."
+				},
+				{
+					"prompt": "She must goes home.",
+					"answer": "She must go home."
+				},
+				{
+					"prompt": "He doesn't has to pay.",
+					"answer": "He doesn't have to pay."
+				},
+				{
+					"prompt": "Does she has to wait?",
+					"answer": "Does she have to wait?"
+				},
+				{
+					"prompt": "I have headache.",
+					"answer": "I have a headache."
+				},
+				{
+					"prompt": "My head hurt.",
+					"answer": "My head hurts."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "sneeze",
+						"en": "estornudar",
+						"eg": "Dust makes me *sneeze*."
+					},
+					{
+						"de": "rest",
+						"en": "descansar",
+						"eg": "You must *rest* for two days."
+					},
+					{
+						"de": "breathe",
+						"en": "respirar",
+						"eg": "Take a deep breath and *breathe* slowly."
+					},
+					{
+						"de": "recover",
+						"en": "recuperarse",
+						"eg": "It takes a week to *recover* from the flu."
+					},
+					{
+						"de": "swallow",
+						"en": "tragar",
+						"eg": "It hurts when I *swallow*."
+					},
+					{
+						"de": "sprain",
+						"en": "torcerse",
+						"eg": "Don't run. You can *sprain* your ankle."
+					},
+					{
+						"de": "burn",
+						"en": "quemar",
+						"eg": "Be careful. Hot water can *burn* you."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "exhausted",
+						"en": "agotado",
+						"eg": "After the long night I am *exhausted*."
+					},
+					{
+						"de": "dizzy",
+						"en": "mareado",
+						"eg": "When I get up fast, I feel *dizzy*."
+					},
+					{
+						"de": "sick",
+						"en": "enfermo",
+						"eg": "Tom is *sick* today."
+					},
+					{
+						"de": "healthy",
+						"en": "sano",
+						"eg": "Eat well and stay *healthy*."
+					},
+					{
+						"de": "painful",
+						"en": "doloroso",
+						"eg": "A burn is *painful*."
+					},
+					{
+						"de": "pale",
+						"en": "pálido",
+						"eg": "Your face is *pale*. Are you OK?"
+					},
+					{
+						"de": "serious",
+						"en": "grave, serio",
+						"eg": "It is not *serious*."
+					},
+					{
+						"de": "awake",
+						"en": "despierto",
+						"eg": "I can't sleep. I am *awake* at night."
+					}
+				]
+			},
+			{
+				"title": "Phrases · frases",
+				"items": [
+					{
+						"de": "get well soon",
+						"en": "que te mejores pronto",
+						"eg": "*Get well soon*, Tom!"
+					},
+					{
+						"de": "Bless you!",
+						"en": "¡Salud! (al estornudar)",
+						"eg": "Achoo! – *Bless you!*"
+					},
+					{
+						"de": "take a deep breath",
+						"en": "respirar hondo",
+						"eg": "*Take a deep breath*, please."
+					},
+					{
+						"de": "feel better",
+						"en": "sentirse mejor",
+						"eg": "I *feel better* today."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: sneeze · rest · breathe · recover · exhausted · dizzy.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Dust makes me",
+					"after": ".",
+					"answer": "sneeze"
+				},
+				{
+					"before": "You need to",
+					"after": "for two days. Stay in bed.",
+					"answer": "rest"
+				},
+				{
+					"before": "Take a deep breath. Now",
+					"after": "slowly.",
+					"answer": "breathe"
+				},
+				{
+					"before": "It takes a week to",
+					"after": "from the flu.",
+					"answer": "recover"
+				},
+				{
+					"before": "I worked all night. I am so",
+					"after": ".",
+					"answer": "exhausted"
+				},
+				{
+					"before": "When I get up too fast, I feel",
+					"after": ".",
+					"answer": "dizzy"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores de este libro: will, going to, if y should.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If you ___ the bus, you will be late. (miss)",
+					"answer": "miss"
+				},
+				{
+					"prompt": "It is cold. You ___ wear a hat.",
+					"answer": "should"
+				},
+				{
+					"prompt": "It is very dark in here. I ___ turn on the light.",
+					"answer": "will"
+				},
+				{
+					"prompt": "My sister has a plan. She ___ move to Denver.",
+					"answer": "is going to"
+				},
+				{
+					"prompt": "If the geyser erupts, I ___ take a photo.",
+					"answer": "will"
+				},
+				{
+					"prompt": "I promise I ___ forget your birthday.",
+					"answer": "won't"
+				},
+				{
+					"prompt": "We sweep the floor with a ___.",
+					"answer": "broom"
+				},
+				{
+					"prompt": "Last week I ___ to the doctor. (go)",
+					"answer": "went"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A note to the teacher",
+			"intro": "Lee la nota de Ana y escribe cinco frases sobre un día en que no puedes ir a clase o al trabajo: qué te duele, qué tienes que hacer y qué no debes hacer.",
+			"model": {
+				"by": "Ana, to Ms. Grant",
+				"de": "I can't come to class today. I have a fever.\nMy throat hurts and I have a bad cough.\nI have to stay in bed for two days.\nI mustn't go out.\nI'll call you on Friday.",
+				"en": "Hoy no puedo ir a clase. Tengo fiebre. Me duele la garganta y tengo mucha tos. Tengo que quedarme en cama dos días. No debo salir. La llamaré el viernes."
+			},
+			"task": {
+				"title": "Your note",
+				"instruction": "Cinco frases: qué tienes, qué te duele, qué tienes que hacer, qué no debes hacer y qué no hace falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Today I have",
+						"after": ""
+					},
+					{
+						"before": "My",
+						"after": ""
+					},
+					{
+						"before": "I have to",
+						"after": ""
+					},
+					{
+						"before": "I mustn't",
+						"after": ""
+					},
+					{
+						"before": "I don't have to",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Today I have a headache. My back hurts too. I have to stay home. I mustn't go to work. I don't have to take pills."
+			},
+			"checklist": [
+				"*must* y *have to* + verbo sin *to*; *has to* con he, she, it",
+				"*mustn't* es prohibido; *don't have to* es que no hace falta",
+				"*I have a headache* (con *a*) · *my head hurts* (con *my*)"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta en voz alta qué te duele y qué tienes que hacer: My head hurts. I have to rest. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Mark va al médico con tos y dolor de garganta: escucha la consulta una vez entera y después contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo decir qué me duele y qué tengo: My throat hurts, I have a fever",
+		"Puedo decir qué es obligatorio, prohibido o innecesario: must, mustn't, don't have to",
+		"Puedo entender una tarjeta de cita y una etiqueta de medicina",
+		"Puedo nombrar las partes del cuerpo"
+	]
+}

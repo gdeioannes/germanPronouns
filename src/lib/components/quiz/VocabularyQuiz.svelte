@@ -21,6 +21,7 @@
 	import SayIt from '../SayIt.svelte';
 	import { checkWritten, chooseOptions, clearsNeeded, fullForm, genderRule, isWeak } from '$lib/domain/flashcards';
 	import { GENDER_COLORS } from '$lib/domain/gender';
+	import { ARTICLE_GENDERS, learning } from '$lib/domain/learning';
 	import { forSpeech } from '$lib/domain/spoken';
 	import { sayAnswer } from '$lib/services/sayAnswer';
 	import { drawFromShuffleBag } from '$lib/domain/shuffleBag';
@@ -75,15 +76,17 @@
 		onFixing?: (on: boolean) => void;
 	} = $props();
 
+	const german = untrack(() => learning(locale).code === 'de');
+	const taughtUi = untrack(() => learning(locale).ui);
 	type Mode = 'write' | 'choose' | 'flip';
 	/** The ladder, easiest first: the step's index is its medal's. */
 	const STEPS: { id: Mode; label: string; hint: string }[] = [
 		{ id: 'flip', label: t('Remember'), hint: t('turn the card and say whether you knew it.') },
-		{ id: 'choose', label: t('Choose'), hint: t('pick the German from four.') },
+		{ id: 'choose', label: t('Choose'), hint: taughtUi?.chooseHint ?? t('pick the German from four.') },
 		{ id: 'write', label: t('Write'), hint: t('write the article and the noun yourself.') }
 	];
 
-	const ARTICLE_GENDER: Record<string, 'm' | 'f' | 'n'> = { der: 'm', die: 'f', das: 'n' };
+	const ARTICLE_GENDER = ARTICLE_GENDERS;
 
 	/** The medal ladder: the step in play, its record, and this run's count per step. */
 	const run = new LadderRun(untrack(() => quiz.storageKeyPrefix), STEPS);
@@ -584,9 +587,9 @@
 								readonly={locked}
 								size={fieldSize}
 								lang={locale}
-								aria-label={t('The German word')}
+								aria-label={taughtUi?.theWord ?? t('The German word')}
 								aria-invalid={verdict === 'wrong' ? 'true' : undefined}
-								placeholder={current.kind === 'noun' ? 'der / die / das …' : '…'}
+								placeholder={current.kind === 'noun' ? `${learning(locale).articles.join(' / ')} …` : '…'}
 								autocomplete="off"
 								autocapitalize="off"
 								autocorrect="off"
@@ -597,7 +600,7 @@
 							</button>
 						</p>
 						<p class="nudge">
-							{current.kind === 'noun' ? t('Type the article too, then Enter.') : t('Type the German, then Enter.')}
+							{current.kind === 'noun' ? (taughtUi?.typeArticle ?? t('Type the article too, then Enter.')) : (taughtUi?.typeIt ?? t('Type the German, then Enter.'))}
 						</p>
 					{:else if mode === 'choose'}
 						<div class="options">

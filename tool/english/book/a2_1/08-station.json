@@ -1,0 +1,1610 @@
+{
+	"id": "station",
+	"n": 8,
+	"title": "Give it to me",
+	"subtitle": "Dos objetos: give me the ticket, give it to me; y into, out of, across, along",
+	"world": "Union Station, Chicago",
+	"accent": "blue",
+	"quiz": "en_a2_1_two_objects",
+	"listenQuiz": "en_a2_1_listen_interview",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "At the station · What you carry · Places and moves",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_a2_1_hunt_train_station",
+				"for": "The train station",
+				"note": "Busca y toca cada cosa en el dibujo de una estación."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_two_objects",
+				"for": "Give it to me",
+				"note": "Frases como las del texto: elige la forma que va con dos objetos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_two_objects",
+				"for": "Give me the ticket · Give it to me",
+				"note": "Elige el orden de las palabras y to o for."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_movement",
+				"for": "Into, out of, across, along",
+				"note": "Elige la palabra de movimiento que va en cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_interview",
+				"for": "A job interview",
+				"note": "Una entrevista en un hotel: otra historia; apunta los datos de Omar."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_two_objects",
+				"for": "Exercises 1 to 3 · Two objects",
+				"note": "Más frases con dos objetos, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_movement",
+				"for": "Exercise 6 · Into, out of, across, along",
+				"note": "Más frases con into, out of, across y along."
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "At the station",
+				"note": "Habla con una IA: compras un boleto y pides que te lo den."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una gran estación de trenes, de lo que llevas contigo y de los movimientos por el edificio. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At the station · en la estación",
+				"items": [
+					{
+						"de": "baggage",
+						"en": "equipaje",
+						"image": "gepaeck"
+					},
+					{
+						"de": "window seat",
+						"en": "asiento junto a la ventana",
+						"image": "enb_window_seat"
+					},
+					{
+						"de": "aisle",
+						"en": "pasillo (entre asientos)",
+						"image": "enb_aisle"
+					},
+					{
+						"de": "coach",
+						"en": "vagón de clase turista"
+					},
+					{
+						"de": "sleeping car",
+						"en": "vagón cama",
+						"image": "enb_sleeping_car"
+					},
+					{
+						"de": "dining car",
+						"en": "vagón comedor",
+						"image": "enb_dining_car"
+					},
+					{
+						"de": "locomotive",
+						"en": "locomotora",
+						"image": "enb_locomotive"
+					},
+					{
+						"de": "railroad",
+						"en": "ferrocarril",
+						"image": "enb_railroad"
+					},
+					{
+						"de": "engineer",
+						"en": "maquinista",
+						"image": "enb_engineer"
+					},
+					{
+						"de": "whistle",
+						"en": "silbato",
+						"image": "enb_whistle"
+					},
+					{
+						"de": "freight train",
+						"en": "tren de carga",
+						"image": "enb_freight_train"
+					},
+					{
+						"de": "reservation",
+						"en": "reserva"
+					},
+					{
+						"de": "refund",
+						"en": "reembolso"
+					},
+					{
+						"de": "first class",
+						"en": "primera clase"
+					}
+				]
+			},
+			{
+				"title": "What you carry · lo que llevas",
+				"items": [
+					{
+						"de": "carry-on",
+						"en": "equipaje de mano",
+						"image": "enb_carry_on"
+					},
+					{
+						"de": "luggage tag",
+						"en": "etiqueta de equipaje",
+						"image": "enb_luggage_tag"
+					},
+					{
+						"de": "luggage cart",
+						"en": "carrito de equipaje",
+						"image": "gepaeckwagen"
+					},
+					{
+						"de": "ID card",
+						"en": "identificación",
+						"image": "ausweis"
+					},
+					{
+						"de": "coin purse",
+						"en": "monedero",
+						"image": "enb_coin_purse"
+					},
+					{
+						"de": "handle",
+						"en": "asa, manija",
+						"image": "enb_handle"
+					},
+					{
+						"de": "duffel bag",
+						"en": "bolso de viaje",
+						"image": "reisetasche"
+					}
+				]
+			},
+			{
+				"title": "Places and moves · lugares y movimientos",
+				"items": [
+					{
+						"de": "waiting room",
+						"en": "sala de espera",
+						"image": "enb_waiting_room"
+					},
+					{
+						"de": "concourse",
+						"en": "explanada interior"
+					},
+					{
+						"de": "doorway",
+						"en": "entrada, hueco de la puerta",
+						"image": "enb_doorway"
+					},
+					{
+						"de": "ramp",
+						"en": "rampa",
+						"image": "enb_ramp"
+					},
+					{
+						"de": "corridor",
+						"en": "pasillo (de un edificio)"
+					},
+					{
+						"de": "shortcut",
+						"en": "atajo"
+					},
+					{
+						"de": "detour",
+						"en": "desvío"
+					},
+					{
+						"de": "crossing",
+						"en": "cruce",
+						"image": "enb_crossing"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Give me the ticket, please. ",
+				"en": " Dame el boleto, por favor."
+			},
+			{
+				"de": "Give it to me. ",
+				"en": " Dámelo."
+			},
+			{
+				"de": "Show me your ticket. ",
+				"en": " Muéstrame tu boleto."
+			},
+			{
+				"de": "He sent her a postcard. ",
+				"en": " Él le mandó una postal."
+			},
+			{
+				"de": "I bought him a coffee. ",
+				"en": " Le compré un café."
+			},
+			{
+				"de": "Ben gave Tom the tickets. · He gave them to Tom. ",
+				"en": " Ben le dio los boletos a Tom. · Se los dio a Tom."
+			},
+			{
+				"de": "Walk across the hall. ",
+				"en": " Camina por el vestíbulo, de un lado al otro."
+			},
+			{
+				"de": "Walk along the platform. ",
+				"en": " Camina a lo largo del andén."
+			},
+			{
+				"de": "Go into the station. ",
+				"en": " Entra en la estación."
+			},
+			{
+				"de": "Take it out of your pocket. ",
+				"en": " Sácalo del bolsillo."
+			},
+			{
+				"de": "Here you are. ",
+				"en": " Aquí tiene."
+			},
+			{
+				"de": "Hurry! The train leaves now. ",
+				"en": " ¡Rápido! El tren sale ya."
+			}
+		],
+		"more": "Also at the station · también en la estación"
+	},
+	"opener": {
+		"photo": "b2en21_station_opener",
+		"caption": "The Great Hall of a big train station.",
+		"questions": [
+			"Is there a flag in the hall?",
+			"Are there any benches?",
+			"Is there a window in the ceiling?"
+		],
+		"fact": "Chicago Union Station se terminó en 1925. La Great Hall, el gran vestíbulo de la foto, tiene una claraboya de 219 pies de largo (unos 67 metros). Hoy salen de esta estación los trenes de larga distancia y los de cercanías.",
+		"en": {
+			"caption": "El Great Hall, el gran vestíbulo de una estación grande.",
+			"questions": [
+				"¿Hay una bandera en el vestíbulo?",
+				"¿Hay bancas?",
+				"¿Hay una ventana en el techo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "skylight",
+				"x": 40,
+				"y": 11,
+				"en": "claraboya"
+			},
+			{
+				"de": "ceiling",
+				"x": 44,
+				"y": 32,
+				"en": "techo",
+				"image": "bk_decke"
+			},
+			{
+				"de": "window",
+				"x": 26,
+				"y": 48,
+				"en": "ventana",
+				"image": "cpd_fenster"
+			},
+			{
+				"de": "star",
+				"x": 19,
+				"y": 58,
+				"en": "estrella"
+			},
+			{
+				"de": "flag",
+				"x": 26,
+				"y": 70,
+				"en": "bandera",
+				"image": "cpd_fahne"
+			},
+			{
+				"de": "column",
+				"x": 48,
+				"y": 67,
+				"en": "columna"
+			},
+			{
+				"de": "lamp",
+				"x": 58,
+				"y": 78,
+				"en": "lámpara",
+				"image": "laterne"
+			},
+			{
+				"de": "bench",
+				"x": 12,
+				"y": 89,
+				"en": "banca",
+				"image": "cpd_parkbank"
+			},
+			{
+				"de": "bag",
+				"x": 37,
+				"y": 91,
+				"en": "bolsa"
+			},
+			{
+				"de": "marble",
+				"x": 72,
+				"y": 90,
+				"side": "left",
+				"en": "mármol"
+			}
+		]
+	},
+	"reading": {
+		"title": "The tickets are in my hat",
+		"intro": "Ana, Tom y Ben llegan a la estación Union de Chicago. Su tren a Milwaukee, donde vive la abuela Rosa, sale en pocos minutos, y nadie encuentra los boletos.",
+		"photos": [
+			{
+				"photo": "b2en21_station_read1",
+				"caption": "The stairs in Chicago’s Union Station."
+			},
+			{
+				"photo": "b2en21_station_read2",
+				"caption": "The outside of Union Station in Chicago."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "We’re at Union Station. Let’s go into the Great Hall."
+			},
+			{
+				"who": "Ben",
+				"de": "Our train to Milwaukee leaves at ten after four. Tom, give me the tickets, please."
+			},
+			{
+				"who": "Tom",
+				"de": "I gave them to Ana at the hotel."
+			},
+			{
+				"who": "Ana",
+				"de": "No, Tom. You didn’t give them to me. Ben bought them, and he gave them to you in the taxi."
+			},
+			{
+				"who": "Ben",
+				"de": "That’s right. I gave them to you."
+			},
+			{
+				"who": "Tom",
+				"de": "Oh. Maybe they are in my jacket."
+			},
+			{
+				"who": "Ana",
+				"de": "Hurry! It’s three fifty-five."
+			},
+			{
+				"who": "Tom",
+				"de": "I can’t find them!"
+			},
+			{
+				"who": "Ben",
+				"de": "Look in your pockets."
+			},
+			{
+				"who": "Tom",
+				"de": "Here they are! They were in my hat."
+			},
+			{
+				"who": "Ben",
+				"de": "Take them out of your hat. Now follow me across the hall and along the platform!"
+			},
+			{
+				"who": "Conductor",
+				"de": "Tickets, please. Show me your tickets."
+			},
+			{
+				"who": "Ben",
+				"de": "Here you are. Three tickets to Milwaukee."
+			},
+			{
+				"who": "Conductor",
+				"de": "Go, go! The train leaves now."
+			},
+			{
+				"who": "Tom",
+				"de": "Whew! Ana, you keep the tickets from now on."
+			}
+		],
+		"en": "Ana: Estamos en la estación Union. Entremos en el Great Hall. · Ben: Nuestro tren a Milwaukee sale a las cuatro y diez. Tom, dame los boletos, por favor. · Tom: Se los di a Ana en el hotel. · Ana: No, Tom. No me los diste a mí. Ben los compró y te los dio a ti en el taxi. · Ben: Así es. Te los di a ti. · Tom: Ah. Quizás están en mi chaqueta. · Ana: ¡Rápido! Son las cuatro menos cinco. · Tom: ¡No los encuentro! · Ben: Mira en tus bolsillos. · Tom: ¡Aquí están! Estaban en mi sombrero. · Ben: Sácalos del sombrero. Ahora sígueme por el vestíbulo y a lo largo del andén. · Conductor: Boletos, por favor. Muéstrenme sus boletos. · Ben: Aquí tiene. Tres boletos a Milwaukee. · Conductor: ¡Vamos, vamos! El tren sale ya. · Tom: ¡Uf! Ana, tú guardas los boletos de ahora en adelante.",
+		"fact": "En inglés *Give me a hand* no habla de manos que se regalan: significa «échame una mano», ayúdame. Y *Hand me the ticket* quiere decir «pásame el boleto».",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The train goes to",
+						"options": [
+							"Milwaukee",
+							"Boston"
+						],
+						"after": ".",
+						"answer": "Milwaukee"
+					},
+					{
+						"before": "The train leaves at",
+						"options": [
+							"ten after four",
+							"ten to four"
+						],
+						"after": ".",
+						"answer": "ten after four"
+					},
+					{
+						"before": "Ben",
+						"options": [
+							"bought",
+							"found"
+						],
+						"after": "the tickets.",
+						"answer": "bought"
+					},
+					{
+						"before": "Tom finds the tickets in his",
+						"options": [
+							"hat",
+							"bag"
+						],
+						"after": ".",
+						"answer": "hat"
+					},
+					{
+						"before": "From now on",
+						"options": [
+							"Ana",
+							"Tom"
+						],
+						"after": "keeps the tickets.",
+						"answer": "Ana"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who bought the tickets?",
+						"answer": "Ben."
+					},
+					{
+						"prompt": "Where does Tom find the tickets?",
+						"answer": "In his hat."
+					},
+					{
+						"prompt": "What time does the train leave?",
+						"answer": "At ten after four."
+					},
+					{
+						"prompt": "Where is the train going?",
+						"answer": "To Milwaukee."
+					},
+					{
+						"prompt": "Who is going to keep the tickets?",
+						"answer": "Ana."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Give me the ticket · Give it to me",
+			"subheading": "Dos objetos: a quién y qué, en dos órdenes",
+			"blocks": [
+				{
+					"kind": "slots",
+					"title": "Order 1: the person first",
+					"head": [
+						"verbo",
+						"a quién",
+						"qué"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Give"
+								},
+								{
+									"de": "me"
+								},
+								{
+									"de": "the ticket."
+								}
+							],
+							"en": "Dame el boleto."
+						},
+						{
+							"cells": [
+								{
+									"de": "Show"
+								},
+								{
+									"de": "him"
+								},
+								{
+									"de": "your passport."
+								}
+							],
+							"en": "Muéstrale tu pasaporte."
+						},
+						{
+							"cells": [
+								{
+									"de": "Send"
+								},
+								{
+									"de": "her"
+								},
+								{
+									"de": "a postcard."
+								}
+							],
+							"en": "Mándale una postal."
+						},
+						{
+							"cells": [
+								{
+									"de": "Buy"
+								},
+								{
+									"de": "us"
+								},
+								{
+									"de": "a coffee."
+								}
+							],
+							"en": "Cómpranos un café."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Order 2: what first, then to / for",
+					"head": [
+						"verbo",
+						"qué",
+						"to / for + a quién"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Give"
+								},
+								{
+									"de": "the ticket"
+								},
+								{
+									"de": "to me."
+								}
+							],
+							"en": "Dale el boleto a mí."
+						},
+						{
+							"cells": [
+								{
+									"de": "Show"
+								},
+								{
+									"de": "your passport"
+								},
+								{
+									"de": "to him."
+								}
+							],
+							"en": "Muestra tu pasaporte a él."
+						},
+						{
+							"cells": [
+								{
+									"de": "Send"
+								},
+								{
+									"de": "a postcard"
+								},
+								{
+									"de": "to her."
+								}
+							],
+							"en": "Manda una postal a ella."
+						},
+						{
+							"cells": [
+								{
+									"de": "Buy"
+								},
+								{
+									"de": "a coffee"
+								},
+								{
+									"de": "for us."
+								}
+							],
+							"en": "Compra un café para nosotros."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "With it and them: the thing comes first",
+					"rows": [
+						{
+							"a": "Give me the key. → Give *it to me*.",
+							"b": "Dame la llave. → Dámela."
+						},
+						{
+							"a": "Show her the tickets. → Show *them to her*.",
+							"b": "Enséñale los boletos. → Enséñaselos."
+						},
+						{
+							"a": "Send him the photo. → Send *it to him*.",
+							"b": "Mándale la foto. → Mándasela."
+						}
+					],
+					"note": "Con *it* y *them* siempre va primero la cosa: **Give it to me**, no *Give me it*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Dámelo no es «give me it»",
+					"text": "En español «dámelo» pone la persona primero (*me*, *lo*). En inglés, con *it* o *them*, la cosa va primero y la persona después con *to*: **Give it to me**. Con *buy* y *cook* se usa *for*: **Buy a coffee for me**, **Cook dinner for us**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Please give",
+						"options": [
+							"me",
+							"I"
+						],
+						"after": "the key.",
+						"answer": "me"
+					},
+					{
+						"before": "Show your ticket",
+						"options": [
+							"to",
+							"for"
+						],
+						"after": "the conductor.",
+						"answer": "to"
+					},
+					{
+						"before": "Tom bought coffee",
+						"options": [
+							"for",
+							"to"
+						],
+						"after": "us.",
+						"answer": "for"
+					},
+					{
+						"before": "Give it",
+						"options": [
+							"to",
+							"for"
+						],
+						"after": "me.",
+						"answer": "to"
+					},
+					{
+						"before": "Send",
+						"options": [
+							"her",
+							"she"
+						],
+						"after": "a postcard.",
+						"answer": "her"
+					},
+					{
+						"before": "Ben gave",
+						"options": [
+							"Tom",
+							"to Tom"
+						],
+						"after": "the tickets.",
+						"answer": "Tom"
+					}
+				]
+			},
+			"fact": "*Give me a hand* significa «échame una mano». Y *Hand me the key* es «pásame la llave»: *hand* también es un verbo con dos objetos."
+		},
+		{
+			"heading": "Into, out of, across, along",
+			"subheading": "Palabras de movimiento: adentro, afuera, al otro lado y a lo largo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four words of movement",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*into*",
+							"hacia dentro",
+							"Let’s go **into** the Great Hall."
+						],
+						[
+							"*out of*",
+							"hacia fuera",
+							"Take it **out of** your hat."
+						],
+						[
+							"*across*",
+							"de un lado al otro",
+							"Walk **across** the hall."
+						],
+						[
+							"*along*",
+							"a lo largo de",
+							"Walk **along** the platform."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Verb + word + place",
+					"head": [
+						"verbo",
+						"palabra",
+						"lugar"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Go"
+								},
+								{
+									"de": "into"
+								},
+								{
+									"de": "the station."
+								}
+							],
+							"en": "Entra en la estación."
+						},
+						{
+							"cells": [
+								{
+									"de": "Come"
+								},
+								{
+									"de": "out of"
+								},
+								{
+									"de": "the station."
+								}
+							],
+							"en": "Sal de la estación."
+						},
+						{
+							"cells": [
+								{
+									"de": "Walk"
+								},
+								{
+									"de": "across"
+								},
+								{
+									"de": "the hall."
+								}
+							],
+							"en": "Cruza el vestíbulo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Walk"
+								},
+								{
+									"de": "along"
+								},
+								{
+									"de": "the platform."
+								}
+							],
+							"en": "Camina por el andén."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "In or into?",
+					"rows": [
+						{
+							"a": "Tom is *in* the hall.",
+							"b": "estar dentro (lugar)"
+						},
+						{
+							"a": "Tom goes *into* the hall.",
+							"b": "entrar (movimiento)"
+						},
+						{
+							"a": "The tickets are *in* his hat.",
+							"b": "dentro (lugar)"
+						},
+						{
+							"a": "He takes them *out of* his hat.",
+							"b": "sacar (movimiento)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "In es un lugar, into es un movimiento",
+					"text": "Para estar dentro, *in*: **The tickets are in my hat**. Para entrar, *into*, y para salir, *out of*: **Walk into the hall**, **Walk out of the hall**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Walk",
+						"options": [
+							"along",
+							"into"
+						],
+						"after": "the long platform.",
+						"answer": "along"
+					},
+					{
+						"before": "The bridge goes",
+						"options": [
+							"across",
+							"out of"
+						],
+						"after": "the river.",
+						"answer": "across"
+					},
+					{
+						"before": "We arrive. We get",
+						"options": [
+							"out of",
+							"into"
+						],
+						"after": "the taxi.",
+						"answer": "out of"
+					},
+					{
+						"before": "It’s raining. Let’s go",
+						"options": [
+							"into",
+							"along"
+						],
+						"after": "the café.",
+						"answer": "into"
+					},
+					{
+						"before": "Tom takes his phone",
+						"options": [
+							"out of",
+							"across"
+						],
+						"after": "his pocket.",
+						"answer": "out of"
+					},
+					{
+						"before": "Look left and right. Then walk",
+						"options": [
+							"across",
+							"out of"
+						],
+						"after": "the street.",
+						"answer": "across"
+					}
+				]
+			},
+			"fact": "En un vehículo grande, donde puedes caminar, se dice *get on* y *get off*: **get on the train**, **get off the bus**. En uno pequeño se dice *get into* y *get out of*: **get into the taxi**, **get out of the car**."
+		}
+	],
+	"document": {
+		"photo": "b2en21_station_doc",
+		"caption": "A train ticket",
+		"intro": "El boleto de tren de Ana. *Passenger* es el pasajero, *departs* la salida, *track* la vía (el andén) de donde sale el tren, *car* el vagón, *fare* el precio y *one way* solo ida. Lee el boleto y contesta.",
+		"fact": "En Estados Unidos muchos boletos de tren van en el celular, pero en una estación grande todavía se imprimen. Casi siempre piden también una identificación con foto (*photo ID*) cuando subes.",
+		"tasks": [
+			{
+				"title": "About the ticket",
+				"instruction": "Mira el boleto y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The train leaves at",
+						"after": ".",
+						"answer": "4:10"
+					},
+					{
+						"before": "The train goes to",
+						"after": ".",
+						"answer": "Milwaukee"
+					},
+					{
+						"before": "The seat number is",
+						"after": ".",
+						"answer": "14B"
+					},
+					{
+						"before": "The track is number",
+						"after": ".",
+						"answer": "9"
+					},
+					{
+						"before": "The ticket costs $",
+						"after": ".",
+						"answer": "27.00"
+					}
+				]
+			},
+			{
+				"title": "Read the ticket",
+				"instruction": "Rodea lo que dice el boleto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The ticket is",
+						"options": [
+							"one way",
+							"round trip"
+						],
+						"after": ".",
+						"answer": "one way"
+					},
+					{
+						"before": "The passenger is",
+						"options": [
+							"Ana",
+							"Tom"
+						],
+						"after": "Morales.",
+						"answer": "Ana"
+					},
+					{
+						"before": "The train number is",
+						"options": [
+							"329",
+							"392"
+						],
+						"after": ".",
+						"answer": "329"
+					},
+					{
+						"before": "The train leaves from",
+						"options": [
+							"Chicago",
+							"Milwaukee"
+						],
+						"after": ".",
+						"answer": "Chicago"
+					},
+					{
+						"before": "The car number is",
+						"options": [
+							"2",
+							"4"
+						],
+						"after": ".",
+						"answer": "2"
+					}
+				]
+			}
+		],
+		"tall": true
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Send",
+					"options": [
+						"me",
+						"I"
+					],
+					"after": "a text.",
+					"answer": "me"
+				},
+				{
+					"before": "Show",
+					"options": [
+						"him",
+						"he"
+					],
+					"after": "your passport.",
+					"answer": "him"
+				},
+				{
+					"before": "Tom gave",
+					"options": [
+						"Ana",
+						"to Ana"
+					],
+					"after": "a coffee.",
+					"answer": "Ana"
+				},
+				{
+					"before": "Give the keys",
+					"options": [
+						"to",
+						"for"
+					],
+					"after": "him.",
+					"answer": "to"
+				},
+				{
+					"before": "Ben bought a gift",
+					"options": [
+						"for",
+						"to"
+					],
+					"after": "her.",
+					"answer": "for"
+				},
+				{
+					"before": "Hand",
+					"options": [
+						"me",
+						"I"
+					],
+					"after": "the map.",
+					"answer": "me"
+				},
+				{
+					"before": "Cook dinner",
+					"options": [
+						"for",
+						"to"
+					],
+					"after": "us.",
+					"answer": "for"
+				},
+				{
+					"before": "Pass the salt",
+					"options": [
+						"to",
+						"for"
+					],
+					"after": "me.",
+					"answer": "to"
+				}
+			]
+		},
+		{
+			"title": "To or for?",
+			"instruction": "Escribe to o for.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Give the tickets",
+					"after": "the conductor.",
+					"answer": "to"
+				},
+				{
+					"before": "Buy a coffee",
+					"after": "me.",
+					"answer": "for"
+				},
+				{
+					"before": "Show the map",
+					"after": "Ben.",
+					"answer": "to"
+				},
+				{
+					"before": "Cook dinner",
+					"after": "your friends.",
+					"answer": "for"
+				},
+				{
+					"before": "Send the postcard",
+					"after": "Mom.",
+					"answer": "to"
+				},
+				{
+					"before": "Buy a gift",
+					"after": "Ana.",
+					"answer": "for"
+				},
+				{
+					"before": "Pass the salt",
+					"after": "him.",
+					"answer": "to"
+				},
+				{
+					"before": "Buy flowers",
+					"after": "your mother.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "Verbs with to, verbs with for",
+			"instruction": "Escribe cada verbo en su columna: ¿con to o con for?",
+			"kind": "sort",
+			"columns": [
+				"…to me",
+				"…for me"
+			],
+			"words": [
+				"give",
+				"buy",
+				"show",
+				"cook",
+				"send",
+				"pass",
+				"lend"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				0,
+				0
+			]
+		},
+		{
+			"title": "Into, out of, across or along?",
+			"instruction": "Escribe into, out of, across o along.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Look at the long platform. Walk",
+					"after": "it to the train.",
+					"answer": "along"
+				},
+				{
+					"before": "The river is wide. A bridge goes",
+					"after": "it.",
+					"answer": "across"
+				},
+				{
+					"before": "It’s cold outside. Let’s go",
+					"after": "the station.",
+					"answer": "into"
+				},
+				{
+					"before": "The taxi stops at the station. Ana gets",
+					"after": "the taxi.",
+					"answer": "out of"
+				},
+				{
+					"before": "Ana opens her bag and takes her ticket",
+					"after": "it.",
+					"answer": "out of"
+				},
+				{
+					"before": "Ben walks",
+					"after": "the busy street. He uses the crosswalk.",
+					"answer": "across"
+				},
+				{
+					"before": "There is a path",
+					"after": "the lake. We walk next to the water.",
+					"answer": "along"
+				},
+				{
+					"before": "The kitchen door is open. A cat goes",
+					"after": "the kitchen and sits on the table.",
+					"answer": "into"
+				}
+			]
+		},
+		{
+			"title": "The interview again",
+			"instruction": "Escucha la grabación del código: es la misma del capítulo anterior, la entrevista de Omar con la señora Grant (no son Ana, Tom y Ben), con otras preguntas. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "A guest lost his ...",
+					"answer": "passport"
+				},
+				{
+					"prompt": "They found the passport in his ...",
+					"answer": "coat"
+				},
+				{
+					"prompt": "Omar’s ... has a new job here.",
+					"answer": "wife"
+				},
+				{
+					"prompt": "Ms. Grant: “Come back tomorrow at ...”",
+					"answer": "ten"
+				},
+				{
+					"prompt": "Omar speaks Spanish and ...",
+					"answer": "English"
+				},
+				{
+					"prompt": "Ms. Grant: “Welcome to the ...”",
+					"answer": "hotel"
+				}
+			],
+			"listen": true,
+			"notGerman": true
+		},
+		{
+			"title": "Say it another way",
+			"instruction": "Une cada frase con la misma frase en el otro orden.",
+			"kind": "match",
+			"left": [
+				"Give me the ticket.",
+				"Show her the map.",
+				"Send them a postcard.",
+				"Buy him a coffee.",
+				"Give Ana the keys.",
+				"Cook us dinner."
+			],
+			"right": [
+				"Give the keys to Ana.",
+				"Give the ticket to me.",
+				"Buy a coffee for him.",
+				"Cook dinner for us.",
+				"Show the map to her.",
+				"Send a postcard to them."
+			],
+			"answers": [
+				1,
+				4,
+				5,
+				2,
+				0,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Give me it.",
+					"answer": "Give it to me."
+				},
+				{
+					"prompt": "Show them me.",
+					"answer": "Show them to me."
+				},
+				{
+					"prompt": "She bought a gift to him.",
+					"answer": "She bought a gift for him."
+				},
+				{
+					"prompt": "Buy it him.",
+					"answer": "Buy it for him."
+				},
+				{
+					"prompt": "He took the key of his pocket.",
+					"answer": "He took the key out of his pocket."
+				},
+				{
+					"prompt": "Send it me.",
+					"answer": "Send it to me."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "pack",
+						"en": "empacar, hacer la maleta",
+						"eg": "I *pack* a small bag for the trip."
+					},
+					{
+						"de": "lend",
+						"en": "prestar",
+						"eg": "Can you *lend* me your pen?"
+					},
+					{
+						"de": "offer",
+						"en": "ofrecer",
+						"eg": "He *offers* his seat to an old man."
+					},
+					{
+						"de": "hand",
+						"en": "pasar, entregar",
+						"eg": "*Hand* me the map, please."
+					},
+					{
+						"de": "board",
+						"en": "subir (a un tren, avión)",
+						"eg": "We *board* the train at four."
+					},
+					{
+						"de": "rush",
+						"en": "apresurarse",
+						"eg": "We have to *rush*!"
+					},
+					{
+						"de": "drag",
+						"en": "arrastrar",
+						"eg": "Tom *drags* his suitcase across the hall."
+					},
+					{
+						"de": "roll",
+						"en": "rodar",
+						"eg": "The suitcase *rolls* on four wheels."
+					}
+				]
+			},
+			{
+				"title": "How do you feel? · cómo te sientes",
+				"items": [
+					{
+						"de": "grand",
+						"en": "grandioso, majestuoso",
+						"eg": "The hall is *grand*."
+					},
+					{
+						"de": "impatient",
+						"en": "impaciente",
+						"eg": "Ben is *impatient*."
+					},
+					{
+						"de": "exhausted",
+						"en": "agotado",
+						"eg": "After the long trip Ana is *exhausted*."
+					},
+					{
+						"de": "confused",
+						"en": "confundido",
+						"eg": "Tom is *confused*. Where are the tickets?"
+					},
+					{
+						"de": "relieved",
+						"en": "aliviado",
+						"eg": "Tom is *relieved*. He has the tickets."
+					},
+					{
+						"de": "silent",
+						"en": "silencioso",
+						"eg": "The station is *silent* at night."
+					},
+					{
+						"de": "enormous",
+						"en": "enorme",
+						"eg": "The hall is *enormous*."
+					}
+				]
+			},
+			{
+				"title": "Small phrases · frases útiles",
+				"items": [
+					{
+						"de": "at last",
+						"en": "por fin",
+						"eg": "*At last* we are on the train!"
+					},
+					{
+						"de": "just in time",
+						"en": "justo a tiempo",
+						"eg": "We arrive *just in time*."
+					},
+					{
+						"de": "from now on",
+						"en": "de ahora en adelante",
+						"eg": "*From now on* Ana keeps the tickets."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: pack · lend · offer · rush · exhausted · relieved. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Can you",
+					"after": "me your pen? I need one.",
+					"answer": "lend"
+				},
+				{
+					"before": "Tonight I",
+					"after": "my suitcase for the trip.",
+					"answer": "pack"
+				},
+				{
+					"before": "A man wants to help. He wants to",
+					"after": "his seat to me.",
+					"answer": "offer"
+				},
+				{
+					"before": "We are late. We have to",
+					"after": "!",
+					"answer": "rush"
+				},
+				{
+					"before": "After the long trip Ana is",
+					"after": ". She wants to sleep.",
+					"answer": "exhausted"
+				},
+				{
+					"before": "The tickets are in my hat. I am so",
+					"after": "!",
+					"answer": "relieved"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: el presente perfecto, el pasado y el tiempo de los capítulos anteriores, y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "My brother has worked here ___ three years. (for / since)",
+					"answer": "for"
+				},
+				{
+					"prompt": "It has rained ___ Monday. (for / since)",
+					"answer": "since"
+				},
+				{
+					"prompt": "We have never ___ in a canoe. (be)",
+					"answer": "been"
+				},
+				{
+					"prompt": "She hasn’t called me ___. (yet / just)",
+					"answer": "yet"
+				},
+				{
+					"prompt": "I ___ my homework last night. (do)",
+					"answer": "did"
+				},
+				{
+					"prompt": "___ left at the corner. (turn)",
+					"answer": "Turn"
+				},
+				{
+					"prompt": "Can I have ___ water, please? (some / any)",
+					"answer": "some"
+				},
+				{
+					"prompt": "It’s going ___ snow tomorrow. (to / for)",
+					"answer": "to"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The tickets",
+			"intro": "Lee cómo Tom cuenta lo de los boletos y escribe cinco frases con dos objetos y con across, along, into y out of.",
+			"model": {
+				"by": "Tom",
+				"de": "My friends bought the tickets.\nBen gave them to me.\nI can’t find them.\nI found them in my hat.\nI gave them to the conductor.",
+				"en": "Mis amigos compraron los boletos. Ben me los dio. No los encuentro. Los encontré en mi sombrero. Se los di al conductor."
+			},
+			"task": {
+				"title": "Your tickets",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Ben gave",
+						"after": ""
+					},
+					{
+						"before": "I showed",
+						"after": ""
+					},
+					{
+						"before": "Please give",
+						"after": ""
+					},
+					{
+						"before": "Can you send",
+						"after": ""
+					},
+					{
+						"before": "I walked along",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Ben gave me a coffee. I showed my ticket to the conductor. Please give me the map. Can you send me a text? I walked along the river."
+			},
+			"checklist": [
+				"persona + cosa (*give me the ticket*) o cosa + *to* + persona (*give it to me*)",
+				"con *it* o *them*, primero la cosa: *give it to me*",
+				"*to* con give, show y send; *for* con buy y cook"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de empleado de una estación. Pídele un boleto, pregunta por la vía y di a quién le das el boleto. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Vuelve a escuchar a Omar con la señora Grant: él pide un puesto en un hotel (no son Ana, Tom y Ben). Escúchalo una vez entero y apunta los datos que dice."
+	},
+	"canDo": [
+		"Puedo pedir algo con dos objetos: give me the ticket, show me your passport",
+		"Puedo decir give it to me, show it to him y buy a coffee for her",
+		"Puedo usar into, out of, across y along para decir cómo me muevo",
+		"Puedo entender un boleto de tren: hora, destino, vía y asiento"
+	]
+}

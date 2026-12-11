@@ -1,0 +1,1562 @@
+{
+	"id": "grandpa",
+	"n": 10,
+	"title": "When Grandpa was young",
+	"subtitle": "Used to: cómo eran las cosas antes; y mine, yours, hers: ¿de quién es?",
+	"world": "A small town on Route 66, Oklahoma",
+	"accent": "mustard",
+	"quiz": "en_a2_1_used_to",
+	"listenQuiz": "en_a2_1_listen_grandpa",
+	"speakQuiz": "en_a2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Main Street · Long ago · A treat",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_route66",
+				"for": "Route 66",
+				"note": "Un texto sobre la Ruta 66: lee y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_used_to",
+				"for": "Used to",
+				"note": "Elige used to o use to en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_possessive_pronouns",
+				"for": "Mine, yours, his, hers",
+				"note": "Elige el pronombre que va en cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_grandpa",
+				"for": "When Grandpa was young",
+				"note": "Una conversación entre una nieta y su abuelo, con otra historia; apunta los datos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_used_to",
+				"for": "Exercises 1, 2 and 7 · Used to",
+				"note": "Más frases con used to, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_possessive_pronouns",
+				"for": "Exercises 3, 5 and 6 · Mine, yours",
+				"note": "Más frases con mine, yours, hers y ours."
+			},
+			{
+				"quiz": "en_a2_1_speak_conversation",
+				"for": "When I was a child",
+				"note": "Habla con una IA: cuenta cómo eras de niño y cómo era tu barrio."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Repasa las palabras de las dos páginas con las tarjetas."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una calle principal de antes, de los recuerdos y de las golosinas. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Main Street · la calle principal",
+				"items": [
+					{
+						"de": "drugstore",
+						"en": "farmacia (tienda)",
+						"image": "enb_drugstore"
+					},
+					{
+						"de": "general store",
+						"en": "tienda de todo un poco",
+						"image": "enb_general_store"
+					},
+					{
+						"de": "soda fountain",
+						"en": "mostrador de refrescos",
+						"image": "enb_soda_fountain"
+					},
+					{
+						"de": "gas pump",
+						"en": "surtidor de gasolina",
+						"image": "enb_gas_pump"
+					},
+					{
+						"de": "neon sign",
+						"en": "letrero de neón",
+						"image": "enb_neon_sign"
+					},
+					{
+						"de": "water tower",
+						"en": "torre de agua",
+						"image": "enb_water_tower"
+					},
+					{
+						"de": "town square",
+						"en": "plaza del pueblo",
+						"image": "enb_town_square"
+					},
+					{
+						"de": "jukebox",
+						"en": "rocola, máquina de discos",
+						"image": "enb_jukebox"
+					},
+					{
+						"de": "old-timer",
+						"en": "veterano, anciano del lugar"
+					},
+					{
+						"de": "barber pole",
+						"en": "poste de barbería",
+						"image": "enb_barber_pole"
+					}
+				]
+			},
+			{
+				"title": "Long ago · hace mucho",
+				"items": [
+					{
+						"de": "childhood",
+						"en": "infancia"
+					},
+					{
+						"de": "grandchild",
+						"en": "nieto, nieta"
+					},
+					{
+						"de": "generation",
+						"en": "generación"
+					},
+					{
+						"de": "antique",
+						"en": "antigüedad"
+					},
+					{
+						"de": "record player",
+						"en": "tocadiscos",
+						"image": "enb_record_player"
+					},
+					{
+						"de": "rotary phone",
+						"en": "teléfono de disco",
+						"image": "enb_rotary_phone"
+					},
+					{
+						"de": "scrapbook",
+						"en": "álbum de recortes",
+						"image": "enb_scrapbook"
+					},
+					{
+						"de": "photo album",
+						"en": "álbum de fotos",
+						"image": "enb_photo_album"
+					},
+					{
+						"de": "wagon",
+						"en": "carreta, carro de mano",
+						"image": "enb_wagon"
+					},
+					{
+						"de": "yearbook",
+						"en": "anuario escolar",
+						"image": "enb_yearbook"
+					},
+					{
+						"de": "postmark",
+						"en": "matasellos"
+					}
+				]
+			},
+			{
+				"title": "A treat · un gusto",
+				"items": [
+					{
+						"de": "milkshake",
+						"en": "malteada",
+						"image": "enb_milkshake"
+					},
+					{
+						"de": "root beer",
+						"en": "refresco de raíces",
+						"image": "enb_root_beer"
+					},
+					{
+						"de": "candy",
+						"en": "dulces, caramelos",
+						"image": "enb_candy"
+					},
+					{
+						"de": "ice cream cone",
+						"en": "cono de helado",
+						"image": "cpd_eis"
+					},
+					{
+						"de": "popcorn",
+						"en": "palomitas",
+						"image": "enb_popcorn"
+					},
+					{
+						"de": "lollipop",
+						"en": "paleta, chupete",
+						"image": "enb_lollipop"
+					},
+					{
+						"de": "hamburger",
+						"en": "hamburguesa",
+						"image": "enb_hamburger"
+					},
+					{
+						"de": "sundae",
+						"en": "copa de helado",
+						"image": "enb_sundae"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "We used to play outside. ",
+				"en": " Antes jugábamos afuera."
+			},
+			{
+				"de": "I didn’t use to like coffee. ",
+				"en": " Antes no me gustaba el café."
+			},
+			{
+				"de": "Did you use to live here? ",
+				"en": " ¿Antes vivías aquí?"
+			},
+			{
+				"de": "There used to be a theater. ",
+				"en": " Antes había un cine."
+			},
+			{
+				"de": "Whose hat is this? ",
+				"en": " ¿De quién es este sombrero?"
+			},
+			{
+				"de": "It is mine. ",
+				"en": " Es mío."
+			},
+			{
+				"de": "Yours is on the table. ",
+				"en": " El tuyo está en la mesa."
+			},
+			{
+				"de": "That bag is hers. ",
+				"en": " Esa bolsa es de ella."
+			},
+			{
+				"de": "Those keys are ours. ",
+				"en": " Esas llaves son nuestras."
+			},
+			{
+				"de": "The car is theirs. ",
+				"en": " El carro es de ellos."
+			},
+			{
+				"de": "A friend of mine. ",
+				"en": " Un amigo mío."
+			}
+		],
+		"more": "Also on Main Street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en21_grandpa_opener",
+		"caption": "The main street of a small town on Route 66.",
+		"questions": [
+			"Are there any cars?",
+			"What color are the old buildings?",
+			"Is the street busy?"
+		],
+		"fact": "La Ruta 66 se creó en 1926 y unía Chicago con el sur de California, en unas 2,400 millas. Dejó de ser carretera oficial en 1985, pero muchos pueblos todavía guardan su calle principal y sus letreros de antes.",
+		"en": {
+			"caption": "La calle principal de un pueblo pequeño de la Ruta 66.",
+			"questions": [
+				"¿Hay carros?",
+				"¿De qué color son los edificios viejos?",
+				"¿Hay mucho movimiento en la calle?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 58,
+				"y": 13,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 27,
+				"y": 22,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "awning",
+				"x": 7,
+				"y": 57,
+				"en": "toldo"
+			},
+			{
+				"de": "storefront",
+				"x": 33,
+				"y": 61,
+				"en": "fachada de tienda"
+			},
+			{
+				"de": "planter",
+				"x": 10,
+				"y": 67,
+				"side": "left",
+				"en": "maceta grande"
+			},
+			{
+				"de": "hydrant",
+				"x": 18,
+				"y": 66,
+				"en": "hidrante"
+			},
+			{
+				"de": "yellow line",
+				"x": 20,
+				"y": 74,
+				"en": "línea amarilla"
+			},
+			{
+				"de": "shadow",
+				"x": 94,
+				"y": 90,
+				"side": "left",
+				"en": "sombra"
+			}
+		]
+	},
+	"reading": {
+		"title": "Whose hat is this?",
+		"intro": "Ana, Tom y Ben vuelven al este por la Ruta 66 y paran en la calle principal de un pueblo pequeño. Allí conocen a Mr. Ray, un señor que vive en el pueblo desde siempre.",
+		"photos": [
+			{
+				"photo": "b2en21_grandpa_read1",
+				"caption": "The Route 66 sign on the road."
+			},
+			{
+				"photo": "b2en21_grandpa_read2",
+				"caption": "A wagon wheel in a small town on Route 66."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Look at this street! The buildings are so old."
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "Welcome to Main Street. It used to be the busiest street on Route 66."
+			},
+			{
+				"who": "Ben",
+				"de": "Did you use to work here, Mr. Ray?"
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "Yes, I did. I used to fix cars at that gas station."
+			},
+			{
+				"who": "Tom",
+				"de": "What was the town like?"
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "There used to be a movie theater and a bakery. We didn’t use to have a traffic light, but we had a lot of cars."
+			},
+			{
+				"who": "Ana",
+				"de": "And now?"
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "Now the cars use the new road. This street is quiet."
+			},
+			{
+				"who": "Tom",
+				"de": "I’m hungry. Let’s have lunch at the diner. Where is my hat?"
+			},
+			{
+				"who": "Ben",
+				"de": "Is that your hat on the bench?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, it’s mine!"
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "No, young man. That hat is mine. Yours is on the table."
+			},
+			{
+				"who": "Tom",
+				"de": "Sorry! They look the same."
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "Look, a postcard came out of my hat. I wrote it in 1958 for my mom."
+			},
+			{
+				"who": "Ana",
+				"de": "Whose is it now?"
+			},
+			{
+				"who": "Mr. Ray",
+				"de": "Now it is mine."
+			}
+		],
+		"en": "Ana: ¡Mira esta calle! Los edificios son muy viejos. · Mr. Ray: Bienvenidos a Main Street. Antes era la calle más concurrida de la Ruta 66. · Ben: ¿Antes trabajaba aquí, Mr. Ray? · Mr. Ray: Sí. Antes arreglaba carros en esa gasolinera. · Tom: ¿Cómo era el pueblo? · Mr. Ray: Antes había un cine y una panadería. No teníamos semáforo, pero teníamos muchos carros. · Ana: ¿Y ahora? · Mr. Ray: Ahora los carros usan el camino nuevo. Esta calle está tranquila. · Tom: Tengo hambre. Almorcemos en el restaurante. ¿Dónde está mi sombrero? · Ben: ¿Es ese tu sombrero, el que está en la banca? · Tom: ¡Sí, es mío! · Mr. Ray: No, jovencito. Ese sombrero es mío. El tuyo está en la mesa. · Tom: ¡Perdón! Se parecen. · Mr. Ray: Mira, una postal salió de mi sombrero. La escribí en 1958 para mi mamá. · Ana: ¿De quién es ahora? · Mr. Ray: Ahora es mía.",
+		"fact": "En inglés, *a friend of mine* significa «un amigo mío». Mr. Ray podría decir: *This postcard is a memory of mine*, «es un recuerdo mío».",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Mr. Ray used to fix",
+						"options": [
+							"cars",
+							"buses"
+						],
+						"after": ".",
+						"answer": "cars"
+					},
+					{
+						"before": "There used to be a movie theater and a",
+						"options": [
+							"bakery",
+							"school"
+						],
+						"after": ".",
+						"answer": "bakery"
+					},
+					{
+						"before": "Tom thinks the hat on the bench is",
+						"options": [
+							"his",
+							"Mr. Ray’s"
+						],
+						"after": ".",
+						"answer": "his"
+					},
+					{
+						"before": "Tom’s hat is on the",
+						"options": [
+							"table",
+							"bench"
+						],
+						"after": ".",
+						"answer": "table"
+					},
+					{
+						"before": "The postcard is from",
+						"options": [
+							"1958",
+							"1985"
+						],
+						"after": ".",
+						"answer": "1958"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who used to fix cars?",
+						"answer": "Mr. Ray."
+					},
+					{
+						"prompt": "What used to be on Main Street?",
+						"answer": "A movie theater and a bakery."
+					},
+					{
+						"prompt": "Whose hat is on the bench?",
+						"answer": "Mr. Ray’s."
+					},
+					{
+						"prompt": "Where is Tom’s hat?",
+						"answer": "On the table."
+					},
+					{
+						"prompt": "Who wrote the postcard?",
+						"answer": "Mr. Ray."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Used to",
+			"subheading": "Algo que pasaba antes y ya no pasa",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Used to + verb",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"+",
+							"We **used to** play baseball.",
+							"antes jugábamos"
+						],
+						[
+							"−",
+							"We **didn’t use to** have a TV.",
+							"antes no teníamos"
+						],
+						[
+							"?",
+							"**Did** you **use to** live here?",
+							"¿antes vivías aquí?"
+						],
+						[
+							"sí / no",
+							"Yes, I **did**. · No, I **didn’t**.",
+							"sí, vivía · no vivía"
+						]
+					],
+					"note": "El verbo que sigue va siempre en forma base: *used to **live***, nunca *used to lived*."
+				},
+				{
+					"kind": "slots",
+					"title": "Used to: antes sí, ahora no",
+					"head": [
+						"quién",
+						"used to",
+						"verbo y resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "used to"
+								},
+								{
+									"de": "walk to school."
+								}
+							],
+							"en": "Antes iba caminando a la escuela."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "used to"
+								},
+								{
+									"de": "work at the gas station."
+								}
+							],
+							"en": "Antes trabajaba en la gasolinera."
+						},
+						{
+							"cells": [
+								{
+									"de": "There"
+								},
+								{
+									"de": "used to be"
+								},
+								{
+									"de": "a bakery here."
+								}
+							],
+							"en": "Antes había una panadería aquí."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "didn’t use to"
+								},
+								{
+									"de": "have a traffic light."
+								}
+							],
+							"en": "Antes no tenían semáforo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Then and now",
+					"rows": [
+						{
+							"a": "I *used to* take the bus.",
+							"b": "Antes tomaba el autobús (ahora ya no)."
+						},
+						{
+							"a": "I *take* the bus.",
+							"b": "Lo tomo ahora, cada día."
+						},
+						{
+							"a": "He *didn’t use to* drink coffee.",
+							"b": "Antes no tomaba café (ahora sí)."
+						},
+						{
+							"a": "He *drinks* coffee.",
+							"b": "Ahora toma café."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Used to no es el imperfecto de todo",
+					"text": "El imperfecto español sirve para mucho; *used to* solo para lo que **era así antes y ya no lo es**. Para algo que pasó una sola vez, el pasado simple: *I went to Texas in 1958*. Y en la pregunta y la negación se pierde la **-d**: *Did you **use** to…?*, no *Did you used to…?*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We",
+						"options": [
+							"used to",
+							"use to"
+						],
+						"after": "play baseball.",
+						"answer": "used to"
+					},
+					{
+						"before": "I didn’t",
+						"options": [
+							"use to",
+							"used to"
+						],
+						"after": "like fish.",
+						"answer": "use to"
+					},
+					{
+						"before": "Did you",
+						"options": [
+							"use to",
+							"used to"
+						],
+						"after": "walk to school?",
+						"answer": "use to"
+					},
+					{
+						"before": "There",
+						"options": [
+							"used to be",
+							"used to is"
+						],
+						"after": "a theater here.",
+						"answer": "used to be"
+					},
+					{
+						"before": "She",
+						"options": [
+							"used to",
+							"use to"
+						],
+						"after": "live in Chicago.",
+						"answer": "used to"
+					},
+					{
+						"before": "He",
+						"options": [
+							"didn’t use to",
+							"not used to"
+						],
+						"after": "drink tea.",
+						"answer": "didn’t use to"
+					}
+				]
+			},
+			"fact": "Otra forma parecida es *be used to + -ing*: **I am used to getting up early** significa «estoy acostumbrado a levantarme temprano». No es lo mismo que *used to get up*, que habla del pasado."
+		},
+		{
+			"heading": "Mine, yours, hers",
+			"subheading": "Posesivos sin sustantivo: ¿de quién es?",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "My book → mine",
+					"head": [
+						{
+							"text": "con sustantivo"
+						},
+						{
+							"text": "solo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"my",
+							"**mine**",
+							"That hat is mine."
+						],
+						[
+							"your",
+							"**yours**",
+							"Yours is on the table."
+						],
+						[
+							"his · her",
+							"**his** · **hers**",
+							"The bag is hers."
+						],
+						[
+							"our",
+							"**ours**",
+							"The car is ours."
+						],
+						[
+							"their",
+							"**theirs**",
+							"The keys are theirs."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Whose is it?",
+					"head": [
+						"pregunta",
+						"cosa",
+						"respuesta"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Whose"
+								},
+								{
+									"de": "hat is this?"
+								},
+								{
+									"de": "It’s mine."
+								}
+							],
+							"en": "¿De quién es este sombrero? Es mío."
+						},
+						{
+							"cells": [
+								{
+									"de": "Whose"
+								},
+								{
+									"de": "keys are these?"
+								},
+								{
+									"de": "They’re hers."
+								}
+							],
+							"en": "¿De quién son estas llaves? Son de ella."
+						},
+						{
+							"cells": [
+								{
+									"de": "Whose"
+								},
+								{
+									"de": "car is that?"
+								},
+								{
+									"de": "It’s ours."
+								}
+							],
+							"en": "¿De quién es ese carro? Es nuestro."
+						},
+						{
+							"cells": [
+								{
+									"de": "Whose"
+								},
+								{
+									"de": "bag is this?"
+								},
+								{
+									"de": "It’s Tom’s."
+								}
+							],
+							"en": "¿De quién es esta bolsa? Es de Tom."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "With the noun or without it",
+					"rows": [
+						{
+							"a": "It is *my* hat.",
+							"b": "Con sustantivo: my hat."
+						},
+						{
+							"a": "It is *mine*.",
+							"b": "Sin sustantivo: mine."
+						},
+						{
+							"a": "That is *her* coat.",
+							"b": "Con sustantivo: her coat."
+						},
+						{
+							"a": "That coat is *hers*.",
+							"b": "Sin sustantivo: hers."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin «the», sin apóstrofo",
+					"text": "En español dices «el mío». En inglés no hay artículo: **Mine is here**, no *The mine is here*. Y no se escribe apóstrofo: **yours**, no *your’s*. Solo un nombre lleva *’s*: **It’s Tom’s**. Para «un amigo mío»: **a friend of mine**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "This is not my bag. It is",
+						"options": [
+							"your",
+							"yours"
+						],
+						"after": ".",
+						"answer": "yours"
+					},
+					{
+						"before": "Whose keys are these? They are",
+						"options": [
+							"hers",
+							"her"
+						],
+						"after": ".",
+						"answer": "hers"
+					},
+					{
+						"before": "That car is",
+						"options": [
+							"ours",
+							"our"
+						],
+						"after": ".",
+						"answer": "ours"
+					},
+					{
+						"before": "",
+						"options": [
+							"Whose",
+							"Who’s"
+						],
+						"after": "hat is this?",
+						"answer": "Whose"
+					},
+					{
+						"before": "Is this book",
+						"options": [
+							"your",
+							"yours"
+						],
+						"after": "?",
+						"answer": "yours"
+					},
+					{
+						"before": "The idea was",
+						"options": [
+							"their",
+							"theirs"
+						],
+						"after": ".",
+						"answer": "theirs"
+					}
+				]
+			},
+			"fact": "*Whose* y *who’s* suenan igual, pero *who’s* es la forma corta de *who is*: **Who’s that man?** significa «¿quién es ese hombre?». *Whose* pregunta de quién es algo."
+		}
+	],
+	"document": {
+		"photo": "b2en21_grandpa_doc",
+		"caption": "An old postcard",
+		"intro": "La postal que cayó del sombrero de Mr. Ray (el texto es inventado). A la izquierda está el mensaje y a la derecha el sello, el matasellos y la dirección. *Postmark* es el sello de correos con la fecha. Lee la postal y contesta.",
+		"fact": "En los años cincuenta muchas familias viajaban en carro por la Ruta 66 y dormían en moteles pequeños. Una postal era la manera más barata de avisar en casa que todo iba bien.",
+		"tasks": [
+			{
+				"title": "About the postcard",
+				"instruction": "Mira la postal y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The postcard is from",
+						"after": ".",
+						"answer": "Ray"
+					},
+					{
+						"before": "The woman’s first name is",
+						"after": ".",
+						"answer": "Edna"
+					},
+					{
+						"before": "They are in",
+						"after": "now.",
+						"answer": "Texas"
+					},
+					{
+						"before": "The motel room costs $",
+						"after": "a night.",
+						"answer": "4"
+					},
+					{
+						"before": "The postmark year is",
+						"after": ".",
+						"answer": "1958"
+					}
+				]
+			},
+			{
+				"title": "Read the postcard",
+				"instruction": "Rodea lo que dice la postal.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ray looks at the",
+						"options": [
+							"cows",
+							"trucks"
+						],
+						"after": ".",
+						"answer": "cows"
+					},
+					{
+						"before": "Tonight they eat at a",
+						"options": [
+							"diner",
+							"motel"
+						],
+						"after": ".",
+						"answer": "diner"
+					},
+					{
+						"before": "They see Mom on",
+						"options": [
+							"Sunday",
+							"Saturday"
+						],
+						"after": ".",
+						"answer": "Sunday"
+					},
+					{
+						"before": "The father",
+						"options": [
+							"drives",
+							"sleeps"
+						],
+						"after": "all day.",
+						"answer": "drives"
+					},
+					{
+						"before": "The postmark month is",
+						"options": [
+							"JUL",
+							"JUN"
+						],
+						"after": ".",
+						"answer": "JUL"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Used to or use to?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "We",
+					"options": [
+						"used to",
+						"use to"
+					],
+					"after": "live in a small town.",
+					"answer": "used to"
+				},
+				{
+					"before": "I didn’t",
+					"options": [
+						"use to",
+						"used to"
+					],
+					"after": "drink milk.",
+					"answer": "use to"
+				},
+				{
+					"before": "Did they",
+					"options": [
+						"use to",
+						"used to"
+					],
+					"after": "stop here?",
+					"answer": "use to"
+				},
+				{
+					"before": "She",
+					"options": [
+						"used to",
+						"use to"
+					],
+					"after": "play the piano.",
+					"answer": "used to"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"didn’t use to",
+						"didn’t used to"
+					],
+					"after": "cook.",
+					"answer": "didn’t use to"
+				},
+				{
+					"before": "There",
+					"options": [
+						"used to be",
+						"use to be"
+					],
+					"after": "a school here.",
+					"answer": "used to be"
+				},
+				{
+					"before": "Did you",
+					"options": [
+						"use to",
+						"used to"
+					],
+					"after": "have a dog?",
+					"answer": "use to"
+				},
+				{
+					"before": "My father",
+					"options": [
+						"used to",
+						"use to"
+					],
+					"after": "drive a truck.",
+					"answer": "used to"
+				}
+			]
+		},
+		{
+			"title": "Then and now",
+			"instruction": "Escribe used to y el verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Now Ana lives in New York. Before, she",
+					"after": "in Bogotá. (live)",
+					"answer": "used to live"
+				},
+				{
+					"before": "Now I take the bus. Before, I",
+					"after": "to work. (walk)",
+					"answer": "used to walk"
+				},
+				{
+					"before": "Now there is a bank. Before, there",
+					"after": "a bakery. (be)",
+					"answer": "used to be"
+				},
+				{
+					"before": "Now Ben drives a bus. Before, he",
+					"after": "a truck. (drive)",
+					"answer": "used to drive"
+				},
+				{
+					"before": "Now we have cell phones. Before, we",
+					"after": "letters. (write)",
+					"answer": "used to write"
+				},
+				{
+					"before": "Now Tom talks a lot. Before, he",
+					"after": "shy. (be)",
+					"answer": "used to be"
+				},
+				{
+					"before": "Now the street is quiet. Before, it",
+					"after": "busy. (be)",
+					"answer": "used to be"
+				}
+			]
+		},
+		{
+			"title": "My or mine?",
+			"instruction": "Escribe cada palabra en su columna: con sustantivo (*my hat*) o solo (*it is mine*).",
+			"kind": "sort",
+			"columns": [
+				"con sustantivo",
+				"solo"
+			],
+			"words": [
+				"mine",
+				"my",
+				"yours",
+				"her",
+				"hers",
+				"our",
+				"ours",
+				"their",
+				"theirs"
+			],
+			"answers": [
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "The grandfather again",
+			"instruction": "Escucha la grabación del código: es la misma del capítulo anterior, la de Mia y su abuelo Walt (no son Ana, Tom y Ben), con otras preguntas. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "There used to be a movie theater on ... Street.",
+					"answer": "Main"
+				},
+				{
+					"prompt": "They used to go every ...",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "The telephone was in the ...",
+					"answer": "hall"
+				},
+				{
+					"prompt": "His sisters talked for ...",
+					"answer": "hours"
+				},
+				{
+					"prompt": "Walt used to ... two miles to school.",
+					"answer": "walk"
+				},
+				{
+					"prompt": "He walked even in the ...",
+					"answer": "snow"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Say it without the noun",
+			"instruction": "Une cada frase con la misma frase sin el sustantivo.",
+			"kind": "match",
+			"left": [
+				"This is my hat.",
+				"That is your key.",
+				"This is her coat.",
+				"That is our house.",
+				"These are their bags.",
+				"This is his book."
+			],
+			"right": [
+				"That key is yours.",
+				"This book is his.",
+				"These bags are theirs.",
+				"That house is ours.",
+				"This hat is mine.",
+				"This coat is hers."
+			],
+			"answers": [
+				4,
+				0,
+				5,
+				3,
+				2,
+				1
+			]
+		},
+		{
+			"title": "Whose is it?",
+			"instruction": "Escribe el pronombre que corresponde a la persona entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Is this your bag? No, it isn’t",
+					"after": ". (I)",
+					"answer": "mine"
+				},
+				{
+					"before": "Is that Ana’s phone? Yes, it is",
+					"after": ". (she)",
+					"answer": "hers"
+				},
+				{
+					"before": "Those keys are Tom’s. They are",
+					"after": ". (he)",
+					"answer": "his"
+				},
+				{
+					"before": "This is not our table. It is",
+					"after": ". (they)",
+					"answer": "theirs"
+				},
+				{
+					"before": "This coat is Ben’s and mine. It is",
+					"after": ". (we)",
+					"answer": "ours"
+				},
+				{
+					"before": "Whose pen is this? Is it",
+					"after": "? (you)",
+					"answer": "yours"
+				},
+				{
+					"before": "I don’t have my book. Can I use",
+					"after": "? (you)",
+					"answer": "yours"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I use to live in Miami.",
+					"answer": "I used to live in Miami."
+				},
+				{
+					"prompt": "Did you used to play?",
+					"answer": "Did you use to play?"
+				},
+				{
+					"prompt": "The red car is your’s.",
+					"answer": "The red car is yours."
+				},
+				{
+					"prompt": "Is this the mine?",
+					"answer": "Is this mine?"
+				},
+				{
+					"prompt": "She didn’t used to like tea.",
+					"answer": "She didn’t use to like tea."
+				},
+				{
+					"prompt": "Those keys are her.",
+					"answer": "Those keys are hers."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "grow up",
+						"en": "crecer",
+						"eg": "Children *grow up* fast."
+					},
+					{
+						"de": "move away",
+						"en": "mudarse lejos",
+						"eg": "Many people *move away*."
+					},
+					{
+						"de": "tear down",
+						"en": "derribar",
+						"eg": "They *tear down* the old building."
+					},
+					{
+						"de": "build",
+						"en": "construir",
+						"eg": "They *build* a new bank."
+					},
+					{
+						"de": "fix",
+						"en": "arreglar",
+						"eg": "Mr. Ray can *fix* any car."
+					},
+					{
+						"de": "replace",
+						"en": "reemplazar",
+						"eg": "A new sign will *replace* the old one."
+					},
+					{
+						"de": "disappear",
+						"en": "desaparecer",
+						"eg": "The old stores *disappear*."
+					}
+				]
+			},
+			{
+				"title": "Old and new · viejo y nuevo",
+				"items": [
+					{
+						"de": "old-fashioned",
+						"en": "anticuado",
+						"eg": "It is an *old-fashioned* diner."
+					},
+					{
+						"de": "abandoned",
+						"en": "abandonado",
+						"eg": "The station is *abandoned*."
+					},
+					{
+						"de": "rusty",
+						"en": "oxidado",
+						"eg": "The sign is *rusty*."
+					},
+					{
+						"de": "faded",
+						"en": "desteñido",
+						"eg": "The photo is *faded*."
+					},
+					{
+						"de": "familiar",
+						"en": "conocido, familiar",
+						"eg": "This street looks *familiar*."
+					},
+					{
+						"de": "ordinary",
+						"en": "común, normal",
+						"eg": "It was an *ordinary* day."
+					},
+					{
+						"de": "modern",
+						"en": "moderno",
+						"eg": "The new road is *modern*."
+					}
+				]
+			},
+			{
+				"title": "Small phrases · frases útiles",
+				"items": [
+					{
+						"de": "long ago",
+						"en": "hace mucho tiempo",
+						"eg": "Long ago, this was a farm."
+					},
+					{
+						"de": "back then",
+						"en": "en aquel entonces",
+						"eg": "*Back then*, I was a boy."
+					},
+					{
+						"de": "in those days",
+						"en": "en aquellos días",
+						"eg": "*In those days*, cars were slow."
+					},
+					{
+						"de": "all the time",
+						"en": "todo el tiempo",
+						"eg": "Cars stopped here *all the time*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o la frase que falta: grow up · move away · rusty · faded · back then · abandoned. Usa cada una una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I want to",
+					"after": "in a small town, like my father.",
+					"answer": "grow up"
+				},
+				{
+					"before": "Be careful with that old pot. It is",
+					"after": ".",
+					"answer": "rusty"
+				},
+				{
+					"before": "The photo is very",
+					"after": ". I can’t see the people.",
+					"answer": "faded"
+				},
+				{
+					"before": "Nobody lives in that house. It is",
+					"after": ".",
+					"answer": "abandoned"
+				},
+				{
+					"before": "The young people",
+					"after": "to the big city.",
+					"answer": "move away"
+				},
+				{
+					"before": "There was no TV",
+					"after": ". We listened to the radio.",
+					"answer": "back then"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: lo que aprendiste en los capítulos anteriores y en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "My sister drives ___. (careful)",
+					"answer": "carefully"
+				},
+				{
+					"prompt": "It is the ___ mountain in the park. (high)",
+					"answer": "the highest"
+				},
+				{
+					"prompt": "We have never ___ the ocean. (see)",
+					"answer": "seen"
+				},
+				{
+					"prompt": "Ben gave ___ a card. (she / her)",
+					"answer": "her"
+				},
+				{
+					"prompt": "They went ___ the station. (into / in)",
+					"answer": "into"
+				},
+				{
+					"prompt": "I was reading ___ my friend called. (when / while)",
+					"answer": "when"
+				},
+				{
+					"prompt": "We ___ to the parade last year. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "How long ___ you lived here? (have / did)",
+					"answer": "have"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My grandfather",
+			"intro": "Lee cómo Ben habla de su abuelo y escribe cinco frases con used to y con mine, yours, ours.",
+			"model": {
+				"by": "Ben",
+				"de": "My grandfather used to drive a truck.\nHe used to drive on Route 66 every week.\nHe didn’t use to sleep much.\nNow the old truck is mine.\nThe stories are ours.",
+				"en": "Mi abuelo antes manejaba un camión. Antes manejaba por la Ruta 66 cada semana. Antes no dormía mucho. Ahora el camión viejo es mío. Las historias son nuestras."
+			},
+			"task": {
+				"title": "Then and now",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "When I was a child, I used to",
+						"after": ""
+					},
+					{
+						"before": "I didn’t use to",
+						"after": ""
+					},
+					{
+						"before": "There used to be",
+						"after": "in my town."
+					},
+					{
+						"before": "My grandmother used to",
+						"after": ""
+					},
+					{
+						"before": "This book is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "When I was a child, I used to play in the street. I didn’t use to like soup. There used to be a big tree in my town. My grandmother used to make bread. This book is mine."
+			},
+			"checklist": [
+				"*used to* + verbo en forma base: *used to live*; con *did* se pierde la -d: *did you use to*",
+				"*used to* solo para lo que ya no es así; un hecho único, pasado simple",
+				"*mine, yours, hers, ours, theirs* sin artículo y sin apóstrofo"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale cómo eras de niño y cómo era tu barrio. Usa used to y didn’t use to. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Es la grabación del capítulo anterior: Mia le pregunta a su abuelo Walt cómo era su pueblo cuando él era joven (no son Ana, Tom y Ben). Esta vez atiende a used to y a los lugares y las cosas de su casa."
+	},
+	"canDo": [
+		"Puedo decir cómo eran las cosas antes con used to y didn’t use to",
+		"Puedo preguntar Did you use to…? y contestar",
+		"Puedo decir de quién es algo con mine, yours, his, hers, ours y theirs",
+		"Puedo leer una postal antigua: quién escribe, a quién y cuándo"
+	]
+}

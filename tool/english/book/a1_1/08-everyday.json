@@ -1,0 +1,1701 @@
+{
+	"id": "everyday",
+	"n": 8,
+	"title": "Every day",
+	"subtitle": "El presente simple: I work, she works, y no trabajo con don’t y doesn’t",
+	"world": "A bus stop in San Francisco",
+	"accent": "blue",
+	"quiz": "en_a1_1_present_affirmative",
+	"listenQuiz": "en_a1_1_listen_routines",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: gira las de los trabajos y los lugares hasta que las sepas."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_present_affirmative",
+				"for": "I work, she works",
+				"note": "Más frases como las de Ben y Ana: elige el verbo, con *-s* o sin *-s*."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_present_affirmative",
+				"for": "Present simple: I work, she works",
+				"note": "La *-s* de *he, she, it*, y cómo se escribe: *works, watches, studies*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_present_negative",
+				"for": "Present simple: don’t and doesn’t",
+				"note": "Negar con *don’t* o *doesn’t* y el verbo sin *-s*: *She doesn’t work*."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_present_affirmative",
+				"for": "The bus schedule",
+				"note": "Más frases de la vida diaria, como las que dice el horario: el autobús *stops*, *starts*, *goes*."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_present_affirmative",
+				"for": "Exercises 1 to 4 · work or works?",
+				"note": "Trabajos, lugares y la *-s* de *he, she, it*."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_present_negative",
+				"for": "Exercises 5 and 6 · not",
+				"note": "*Don’t* y *doesn’t* delante del verbo simple."
+			},
+			{
+				"quiz": "en_a1_1_listen_routines",
+				"for": "Exercise 7 · Listen",
+				"note": "La grabación de la parada de autobús: escucha qué hace cada persona en su día."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it out loud",
+				"note": "Conversa en voz alta con la tutora: dónde vives, dónde trabajas y qué haces."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha frases cortas del día a día y escríbelas, con su *-s* cuando toca."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintinueve palabras para contar tu día: los trabajos, los lugares donde se trabaja y las partes del día. Tapa el español, di cada palabra en inglés y pasa la página. Las de la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "Jobs · trabajos",
+				"items": [
+					{
+						"de": "driver",
+						"en": "conductor, conductora",
+						"image": "fahrer"
+					},
+					{
+						"de": "cook",
+						"en": "cocinero, cocinera",
+						"image": "koch"
+					},
+					{
+						"de": "baker",
+						"en": "panadero, panadera",
+						"image": "cpd_baecker"
+					},
+					{
+						"de": "nurse",
+						"en": "enfermero, enfermera",
+						"image": "bk_pflegerin"
+					},
+					{
+						"de": "doctor",
+						"en": "médico, médica",
+						"image": "arzt"
+					},
+					{
+						"de": "waiter",
+						"en": "mesero, mesera",
+						"image": "kellner"
+					},
+					{
+						"de": "mechanic",
+						"en": "mecánico, mecánica",
+						"image": "enb_mechanic"
+					},
+					{
+						"de": "boss",
+						"pl": "bosses",
+						"en": "jefe, jefa",
+						"image": "chef"
+					},
+					{
+						"de": "cleaner",
+						"en": "persona de limpieza",
+						"image": "enb_cleaner"
+					}
+				]
+			},
+			{
+				"title": "Places to work · lugares de trabajo",
+				"items": [
+					{
+						"de": "restaurant",
+						"en": "restaurante",
+						"image": "restaurant"
+					},
+					{
+						"de": "hospital",
+						"en": "hospital",
+						"image": "krankenhaus"
+					},
+					{
+						"de": "bakery",
+						"pl": "bakeries",
+						"en": "panadería",
+						"image": "baeckerei"
+					},
+					{
+						"de": "hotel",
+						"en": "hotel",
+						"image": "cpd_hotel"
+					},
+					{
+						"de": "bank",
+						"en": "banco",
+						"image": "bk_bank"
+					},
+					{
+						"de": "store",
+						"en": "tienda",
+						"image": "enb_store"
+					},
+					{
+						"de": "office",
+						"en": "oficina",
+						"image": "buero"
+					},
+					{
+						"de": "garage",
+						"en": "taller, garaje",
+						"image": "garagentor"
+					},
+					{
+						"de": "airport",
+						"en": "aeropuerto",
+						"image": "flughafen"
+					},
+					{
+						"de": "gym",
+						"en": "gimnasio",
+						"image": "enb_gym"
+					}
+				]
+			},
+			{
+				"title": "The day · el día",
+				"items": [
+					{
+						"de": "morning",
+						"en": "mañana"
+					},
+					{
+						"de": "afternoon",
+						"en": "tarde (después del mediodía)"
+					},
+					{
+						"de": "evening",
+						"en": "tarde-noche"
+					},
+					{
+						"de": "night",
+						"en": "noche"
+					},
+					{
+						"de": "day",
+						"en": "día"
+					},
+					{
+						"de": "breakfast",
+						"en": "desayuno",
+						"image": "fruehstueck"
+					},
+					{
+						"de": "lunch",
+						"pl": "lunches",
+						"en": "almuerzo",
+						"image": "mittagessen"
+					},
+					{
+						"de": "coffee",
+						"en": "café",
+						"image": "cpd_kaffee"
+					},
+					{
+						"de": "schedule",
+						"en": "horario"
+					},
+					{
+						"de": "route",
+						"en": "ruta, línea"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I work in a restaurant.",
+				"en": "Trabajo en un restaurante."
+			},
+			{
+				"de": "She works in a hospital.",
+				"en": "Ella trabaja en un hospital."
+			},
+			{
+				"de": "He drives a bus.",
+				"en": "Él maneja un autobús."
+			},
+			{
+				"de": "They live in San Francisco.",
+				"en": "Viven en San Francisco."
+			},
+			{
+				"de": "I start at seven.",
+				"en": "Empiezo a las siete."
+			},
+			{
+				"de": "The bus stops here.",
+				"en": "El autobús para aquí."
+			},
+			{
+				"de": "Ana takes the bus every day.",
+				"en": "Ana toma el autobús todos los días."
+			},
+			{
+				"de": "I don’t work at night.",
+				"en": "No trabajo de noche."
+			},
+			{
+				"de": "He doesn’t drive a car.",
+				"en": "Él no maneja un carro."
+			},
+			{
+				"de": "She doesn’t talk at work.",
+				"en": "Ella no habla en el trabajo."
+			},
+			{
+				"de": "I go to class in the evening.",
+				"en": "Voy a clase por la tarde-noche."
+			},
+			{
+				"de": "My day starts at six.",
+				"en": "Mi día empieza a las seis."
+			}
+		],
+		"more": "More words for the day · más palabras para el día"
+	},
+	"opener": {
+		"photo": "b2en11_everyday_opener",
+		"caption": "A city bus in San Francisco.",
+		"questions": [
+			"Is the bus big or small?",
+			"Is there a traffic light?",
+			"What is there? Say three words."
+		],
+		"en": {
+			"caption": "Un autobús de la ciudad en San Francisco.",
+			"questions": [
+				"¿El autobús es grande o pequeño?",
+				"¿Hay un semáforo?",
+				"¿Qué hay? Di tres palabras."
+			]
+		},
+		"fact": "En San Francisco muchas líneas de autobús son eléctricas y toman la corriente de cables que cuelgan sobre la calle. Por eso en sus calles se ven redes de cables como las de la foto.",
+		"labels": [
+			{
+				"de": "bus",
+				"pl": "buses",
+				"en": "autobús",
+				"image": "bus",
+				"x": 30,
+				"y": 78
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"image": "fenster",
+				"x": 30,
+				"y": 67
+			},
+			{
+				"de": "wheel",
+				"en": "rueda",
+				"image": "bk_rad",
+				"x": 33,
+				"y": 88
+			},
+			{
+				"de": "traffic light",
+				"en": "semáforo",
+				"image": "cpd_ampel",
+				"x": 41,
+				"y": 47
+			},
+			{
+				"de": "pole",
+				"en": "poste",
+				"x": 20,
+				"y": 45
+			},
+			{
+				"de": "banner",
+				"en": "estandarte, pancarta",
+				"x": 28,
+				"y": 37
+			},
+			{
+				"de": "street sign",
+				"en": "letrero de la calle",
+				"image": "bk_schild",
+				"x": 61,
+				"y": 44
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"image": "cpd_baum",
+				"x": 7,
+				"y": 47
+			},
+			{
+				"de": "balcony",
+				"pl": "balconies",
+				"en": "balcón",
+				"image": "cpd_balkon",
+				"x": 45,
+				"y": 30
+			},
+			{
+				"de": "building",
+				"en": "edificio",
+				"x": 47,
+				"y": 20
+			},
+			{
+				"de": "wire",
+				"en": "cable",
+				"x": 40,
+				"y": 14
+			},
+			{
+				"de": "sidewalk",
+				"en": "acera, banqueta",
+				"x": 62,
+				"y": 89
+			}
+		]
+	},
+	"reading": {
+		"title": "The bus to school",
+		"intro": "Es de mañana en San Francisco. Ana espera el autobús para ir a su escuela de inglés, y el conductor resulta ser Ben, el amigo de Tom.",
+		"photos": [
+			{
+				"photo": "b2en11_everyday_read1",
+				"caption": "A bus at a stop in San Francisco."
+			},
+			{
+				"photo": "b2en11_everyday_read2",
+				"caption": "A bus stop on a big street in San Francisco."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Good morning! Is this the bus to the English school?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, it is. It stops at the library. The school is next to the library."
+			},
+			{
+				"who": "Ana",
+				"de": "Great! Thank you. I don’t have a car, so I take the bus every day."
+			},
+			{
+				"who": "Ben",
+				"de": "Good. I drive this bus every day. Are you Ana, Tom’s friend?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I am! Are you Ben?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, I am. Tom talks and talks."
+			},
+			{
+				"who": "Ana",
+				"de": "Yes! He talks at breakfast and he talks at dinner."
+			},
+			{
+				"who": "Ben",
+				"de": "I am different. I work all day and I don’t talk."
+			},
+			{
+				"who": "Ben",
+				"de": "Oh, my phone! It is Tom. He calls every morning."
+			},
+			{
+				"who": "Ana",
+				"de": "Every morning! You are a good friend, Ben."
+			},
+			{
+				"who": "Ben",
+				"de": "No. I don’t answer the phone at work."
+			},
+			{
+				"who": "Ana",
+				"de": "Here is my stop. Thank you, Ben!"
+			},
+			{
+				"who": "Ben",
+				"de": "You are welcome, Ana. Goodbye!"
+			},
+			{
+				"who": "Ben",
+				"de": "Oh, the phone again. It is Tom, and he doesn’t stop!"
+			}
+		],
+		"en": "Ana: ¡Buenos días! ¿Este es el autobús a la escuela de inglés? · Ben: Sí. Para en la biblioteca. La escuela está al lado de la biblioteca. · Ana: ¡Qué bien! Gracias. No tengo carro, así que tomo el autobús todos los días. · Ben: Bien. Yo manejo este autobús todos los días. ¿Eres Ana, la amiga de Tom? · Ana: ¡Sí! ¿Eres Ben? · Ben: Sí. Tom habla y habla. · Ana: ¡Sí! Habla en el desayuno y habla en la cena. · Ben: Yo soy diferente. Trabajo todo el día y no hablo. · Ben: ¡Ay, mi teléfono! Es Tom. Llama todas las mañanas. · Ana: ¡Todas las mañanas! Eres un buen amigo, Ben. · Ben: No. No contesto el teléfono en el trabajo. · Ana: Aquí está mi parada. ¡Gracias, Ben! · Ben: De nada, Ana. ¡Adiós! · Ben: Ay, otra vez el teléfono. ¡Es Tom, y no para!",
+		"fact": "En inglés *to drive* sirve para casi todo lo que se conduce: *drive a car*, *drive a bus*, *drive a truck*. Y en Estados Unidos, la persona que maneja el autobús es el *bus driver*.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The bus stops at the",
+						"options": [
+							"library",
+							"airport"
+						],
+						"after": ".",
+						"answer": "library"
+					},
+					{
+						"before": "Ana doesn’t have a",
+						"options": [
+							"car",
+							"phone"
+						],
+						"after": ".",
+						"answer": "car"
+					},
+					{
+						"before": "Ben drives a",
+						"options": [
+							"bus",
+							"taxi"
+						],
+						"after": ".",
+						"answer": "bus"
+					},
+					{
+						"before": "Ben doesn’t",
+						"options": [
+							"talk at work",
+							"drive a bus"
+						],
+						"after": ".",
+						"answer": "talk at work"
+					},
+					{
+						"before": "Tom calls Ben every",
+						"options": [
+							"morning",
+							"evening"
+						],
+						"after": ".",
+						"answer": "morning"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe de quién se habla: Ana, Ben o Tom.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "… drives a bus.",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "… takes the bus every day.",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "… talks at breakfast and at dinner.",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "… calls Ben every morning.",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "… doesn’t have a car.",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "… doesn’t answer the phone at work.",
+						"answer": "Ben"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "I work, she works",
+			"subheading": "Trabajo, trabaja: solo *he, she, it* llevan -s",
+			"photo": {
+				"photo": "b2en11_everyday_gram",
+				"caption": "A clock and a phone on a table."
+			},
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "El verbo work con cada persona",
+					"head": [
+						{
+							"text": "persona",
+							"en": true
+						},
+						{
+							"text": "English"
+						},
+						{
+							"text": "en español",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"yo",
+							"I work",
+							"trabajo"
+						],
+						[
+							"tú",
+							"you work",
+							"trabajas"
+						],
+						[
+							"él, ella",
+							"he *works* · she *works* · it *works*",
+							"trabaja"
+						],
+						[
+							"nosotros",
+							"we work",
+							"trabajamos"
+						],
+						[
+							"ellos",
+							"they work",
+							"trabajan"
+						]
+					],
+					"note": "En español casi cada persona cambia su terminación. En inglés cambia una sola: con *he, she, it* se añade **-s**."
+				},
+				{
+					"kind": "slots",
+					"title": "Quién, verbo, qué o dónde",
+					"head": [
+						"quién",
+						"verbo",
+						"qué o dónde"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "work"
+								},
+								{
+									"de": "in a restaurant."
+								}
+							],
+							"en": "Trabajo en un restaurante."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "works"
+								},
+								{
+									"de": "in a hospital."
+								}
+							],
+							"en": "Ella trabaja en un hospital."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "drives"
+								},
+								{
+									"de": "a bus."
+								}
+							],
+							"en": "Ben maneja un autobús."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana and Tom"
+								},
+								{
+									"de": "live"
+								},
+								{
+									"de": "in San Francisco."
+								}
+							],
+							"en": "Ana y Tom viven en San Francisco."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Cómo se escribe la -s",
+					"head": [
+						{
+							"text": "I, you, we, they"
+						},
+						{
+							"text": "he, she, it"
+						},
+						{
+							"text": "la regla",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"work · start · stop",
+							"works · starts · stops",
+							"solo -s"
+						],
+						[
+							"drive · live",
+							"drives · lives",
+							"solo -s (ya terminan en e)"
+						],
+						[
+							"watch · go",
+							"watches · goes",
+							"-es después de ch, sh, s, x, o"
+						],
+						[
+							"study",
+							"studies",
+							"consonante + y: -ies"
+						],
+						[
+							"have",
+							"has",
+							"irregular"
+						]
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "Cuándo",
+							"note": "Las rutinas llevan palabras de tiempo.",
+							"rows": [
+								{
+									"a": "todos los días",
+									"b": "every day"
+								},
+								{
+									"a": "a las siete",
+									"b": "at seven"
+								},
+								{
+									"a": "por la mañana",
+									"b": "in the morning"
+								},
+								{
+									"a": "de noche",
+									"b": "at night"
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "La -s que se olvida",
+							"text": "*She work* ✗ → **She works** ✓. Y el sujeto no se calla: *Works in a hospital* ✗ → **She works** ✓. En español dices «trabaja» y basta; en inglés siempre va *I, you, he, she…*."
+						}
+					]
+				}
+			],
+			"fact": "En español cambias casi todas las terminaciones: trabajo, trabajas, trabaja, trabajamos, trabajan. En inglés cambias una sola, la *-s* de *he, she, it*, y por eso es la que más se olvida.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My brother",
+						"options": [
+							"work",
+							"works"
+						],
+						"after": "in a bank.",
+						"answer": "works"
+					},
+					{
+						"before": "I",
+						"options": [
+							"drive",
+							"drives"
+						],
+						"after": "a bus.",
+						"answer": "drive"
+					},
+					{
+						"before": "They",
+						"options": [
+							"live",
+							"lives"
+						],
+						"after": "in San Francisco.",
+						"answer": "live"
+					},
+					{
+						"before": "Ana",
+						"options": [
+							"take",
+							"takes"
+						],
+						"after": "the bus every day.",
+						"answer": "takes"
+					},
+					{
+						"before": "He",
+						"options": [
+							"go",
+							"goes"
+						],
+						"after": "to class in the evening.",
+						"answer": "goes"
+					},
+					{
+						"before": "My mother",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a small bakery.",
+						"answer": "has"
+					}
+				]
+			}
+		},
+		{
+			"heading": "Don’t and doesn’t",
+			"subheading": "No trabajo, no trabaja: *don’t* con I, you, we, they; *doesn’t* con he, she, it",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "El negativo",
+					"head": [
+						{
+							"text": "persona",
+							"en": true
+						},
+						{
+							"text": "short"
+						},
+						{
+							"text": "long"
+						}
+					],
+					"rows": [
+						[
+							"yo",
+							"I *don’t* work",
+							"I do not work"
+						],
+						[
+							"tú",
+							"you *don’t* work",
+							"you do not work"
+						],
+						[
+							"él, ella",
+							"he *doesn’t* work · she *doesn’t* work",
+							"he does not work"
+						],
+						[
+							"nosotros",
+							"we *don’t* work",
+							"we do not work"
+						],
+						[
+							"ellos",
+							"they *don’t* work",
+							"they do not work"
+						]
+					],
+					"note": "Detrás de *don’t* y *doesn’t* el verbo vuelve a su forma simple: **work**, nunca *works*."
+				},
+				{
+					"kind": "slots",
+					"title": "Sujeto, don’t o doesn’t, verbo",
+					"head": [
+						"quién",
+						"don’t / doesn’t",
+						"verbo",
+						"qué o dónde"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "don’t"
+								},
+								{
+									"de": "work"
+								},
+								{
+									"de": "at night."
+								}
+							],
+							"en": "No trabajo de noche."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "doesn’t"
+								},
+								{
+									"de": "talk"
+								},
+								{
+									"de": "at work."
+								}
+							],
+							"en": "Ben no habla en el trabajo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "doesn’t"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "a car."
+								}
+							],
+							"en": "Ana no tiene carro."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "don’t"
+								},
+								{
+									"de": "live"
+								},
+								{
+									"de": "here."
+								}
+							],
+							"en": "No viven aquí."
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "«No» se convierte en don’t o doesn’t",
+							"rows": [
+								{
+									"a": "No trabajo.",
+									"b": "I don’t work."
+								},
+								{
+									"a": "Ella no trabaja.",
+									"b": "She doesn’t work."
+								},
+								{
+									"a": "No tengo carro.",
+									"b": "I don’t have a car."
+								},
+								{
+									"a": "Tom no contesta.",
+									"b": "Tom doesn’t answer."
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "La -s ya está en doesn’t",
+							"text": "*She doesn’t works* ✗ → **She doesn’t work** ✓. La -s de la tercera persona ya la lleva *does*: el verbo no la repite."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Con to be no se usa don’t",
+					"text": "*I am not tired* ✓ — *I don’t am tired* ✗. *He isn’t a cook* ✓ — *He doesn’t a cook* ✗. *Don’t* y *doesn’t* son para los demás verbos: *work, drive, live, have*."
+				}
+			],
+			"fact": "*Doesn’t* es *does not*. *Does* es la forma de *do* para he, she, it, y ya lleva la -s. Se pronuncia «dásnt», y *don’t* se pronuncia «dount».",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"don’t",
+							"doesn’t"
+						],
+						"after": "work at night.",
+						"answer": "don’t"
+					},
+					{
+						"before": "She",
+						"options": [
+							"don’t",
+							"doesn’t"
+						],
+						"after": "drive a car.",
+						"answer": "doesn’t"
+					},
+					{
+						"before": "Ben doesn’t",
+						"options": [
+							"talk",
+							"talks"
+						],
+						"after": "at work.",
+						"answer": "talk"
+					},
+					{
+						"before": "They",
+						"options": [
+							"don’t",
+							"doesn’t"
+						],
+						"after": "live here.",
+						"answer": "don’t"
+					},
+					{
+						"before": "My brother",
+						"options": [
+							"isn’t",
+							"doesn’t"
+						],
+						"after": "a cook.",
+						"answer": "isn’t"
+					},
+					{
+						"before": "We don’t",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a car.",
+						"answer": "have"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_everyday_doc",
+		"caption": "A bus schedule.",
+		"intro": "El horario de la ruta 12, de lunes a viernes. *Stop* es la parada y *Bus A*, *Bus B*… son los viajes del día; cada columna es un autobús. Las horas se leen como números: 6:20, 7:00. *Saturday* es sábado y *Sunday* domingo. Lee el horario y responde.",
+		"fact": "En Estados Unidos las horas se escriben con dos puntos: 7:15, no 7.15 ni 7h15. En la parada casi siempre hay un horario impreso, y la gente lo mira antes de que llegue el autobús.",
+		"tasks": [
+			{
+				"title": "Read the schedule",
+				"instruction": "Busca cada hora en el horario y escríbela con números.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Bus A is at Hill Street at",
+						"after": ".",
+						"answer": "6:20"
+					},
+					{
+						"before": "Bus B is at Oak Street at",
+						"after": ".",
+						"answer": "7:00"
+					},
+					{
+						"before": "Bus C is at City Hall at",
+						"after": ".",
+						"answer": "7:50"
+					},
+					{
+						"before": "Bus D is at Harbor Station at",
+						"after": ".",
+						"answer": "8:40"
+					},
+					{
+						"before": "Bus E is at Hill Street at",
+						"after": ".",
+						"answer": "8:20"
+					}
+				]
+			},
+			{
+				"title": "Does it stop?",
+				"instruction": "Rodea lo que dice el horario.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The bus",
+						"options": [
+							"stops",
+							"doesn’t stop"
+						],
+						"after": "at the Library.",
+						"answer": "stops"
+					},
+					{
+						"before": "The bus",
+						"options": [
+							"stops",
+							"doesn’t stop"
+						],
+						"after": "at the airport.",
+						"answer": "doesn’t stop"
+					},
+					{
+						"before": "The bus",
+						"options": [
+							"goes",
+							"doesn’t go"
+						],
+						"after": "on Sunday.",
+						"answer": "doesn’t go"
+					},
+					{
+						"before": "The bus starts at",
+						"options": [
+							"Hill Street",
+							"Harbor Station"
+						],
+						"after": ".",
+						"answer": "Hill Street"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Jobs",
+			"instruction": "Une con una línea cada trabajo con su significado.",
+			"kind": "match",
+			"left": [
+				"cook",
+				"baker",
+				"nurse",
+				"doctor",
+				"waiter",
+				"driver"
+			],
+			"right": [
+				"mesero",
+				"conductor",
+				"panadero",
+				"médico",
+				"cocinero",
+				"enfermero"
+			],
+			"answers": [
+				4,
+				2,
+				5,
+				3,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Work or works?",
+			"instruction": "Escribe cada sujeto en la columna del verbo que le toca: *work* o *works*.",
+			"kind": "sort",
+			"columns": [
+				"… work",
+				"… works"
+			],
+			"words": [
+				"I",
+				"she",
+				"we",
+				"Ben",
+				"they",
+				"you",
+				"my mother",
+				"the bus",
+				"Ana and Tom"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Jobs and places",
+			"instruction": "Escribe en cada etiqueta la palabra en inglés. No mires la página de palabras.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "koch",
+					"label": "",
+					"answer": "cook"
+				},
+				{
+					"image": "cpd_baecker",
+					"label": "",
+					"answer": "baker"
+				},
+				{
+					"image": "arzt",
+					"label": "",
+					"answer": "doctor"
+				},
+				{
+					"image": "kellner",
+					"label": "",
+					"answer": "waiter"
+				},
+				{
+					"image": "fahrer",
+					"label": "",
+					"answer": "driver"
+				},
+				{
+					"image": "krankenhaus",
+					"label": "",
+					"answer": "hospital"
+				},
+				{
+					"image": "baeckerei",
+					"label": "",
+					"answer": "bakery"
+				},
+				{
+					"image": "restaurant",
+					"label": "",
+					"answer": "restaurant"
+				}
+			]
+		},
+		{
+			"title": "With -s or without?",
+			"instruction": "Rodea la forma correcta del verbo.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "My sister",
+					"options": [
+						"work",
+						"works"
+					],
+					"after": "in a hotel.",
+					"answer": "works"
+				},
+				{
+					"before": "We",
+					"options": [
+						"live",
+						"lives"
+					],
+					"after": "in San Francisco.",
+					"answer": "live"
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"drive",
+						"drives"
+					],
+					"after": "a bus.",
+					"answer": "drives"
+				},
+				{
+					"before": "I",
+					"options": [
+						"start",
+						"starts"
+					],
+					"after": "at seven.",
+					"answer": "start"
+				},
+				{
+					"before": "The bus",
+					"options": [
+						"stop",
+						"stops"
+					],
+					"after": "at the library.",
+					"answer": "stops"
+				},
+				{
+					"before": "Ana and Tom",
+					"options": [
+						"take",
+						"takes"
+					],
+					"after": "the bus.",
+					"answer": "take"
+				},
+				{
+					"before": "He",
+					"options": [
+						"study",
+						"studies"
+					],
+					"after": "English.",
+					"answer": "studies"
+				},
+				{
+					"before": "She",
+					"options": [
+						"go",
+						"goes"
+					],
+					"after": "to class in the evening.",
+					"answer": "goes"
+				}
+			]
+		},
+		{
+			"title": "Not true",
+			"instruction": "Escribe la frase en negativo, con *don’t* o *doesn’t*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "She drives a bus.",
+					"answer": "She doesn’t drive a bus."
+				},
+				{
+					"prompt": "They live here.",
+					"answer": "They don’t live here."
+				},
+				{
+					"prompt": "Ben talks at work.",
+					"answer": "Ben doesn’t talk at work."
+				},
+				{
+					"prompt": "We have a car.",
+					"answer": "We don’t have a car."
+				},
+				{
+					"prompt": "Ana takes the bus.",
+					"answer": "Ana doesn’t take the bus."
+				},
+				{
+					"prompt": "It stops here.",
+					"answer": "It doesn’t stop here."
+				},
+				{
+					"prompt": "I work at night.",
+					"answer": "I don’t work at night."
+				},
+				{
+					"prompt": "Tom and Ben work in a hospital.",
+					"answer": "Tom and Ben don’t work in a hospital."
+				}
+			]
+		},
+		{
+			"title": "Ben’s day",
+			"instruction": "Completa con el verbo entre paréntesis. Si dice *not*, escríbelo en negativo con *don’t* o *doesn’t*.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ben is a driver. He",
+					"after": "a bus. (drive)",
+					"answer": "drives"
+				},
+				{
+					"before": "He",
+					"after": "work at five. (start)",
+					"answer": "starts"
+				},
+				{
+					"before": "Tom is a cook. He",
+					"after": "in a restaurant. (work)",
+					"answer": "works"
+				},
+				{
+					"before": "I",
+					"after": "the bus every day. (take)",
+					"answer": "take"
+				},
+				{
+					"before": "Ben",
+					"after": "at work. (not talk)",
+					"answer": "doesn’t talk"
+				},
+				{
+					"before": "Ana and Tom",
+					"after": "a car. (not have)",
+					"answer": "don’t have"
+				}
+			]
+		},
+		{
+			"title": "Listen again",
+			"instruction": "Escucha otra vez a los dos vecinos en la parada del autobús (Nina y otro Omar, que no es el compañero de Ana) y completa. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Nina works at a",
+					"after": ".",
+					"answer": "bakery"
+				},
+				{
+					"before": "She starts at",
+					"after": ".",
+					"answer": "7"
+				},
+				{
+					"before": "Her husband is a night",
+					"after": ".",
+					"answer": "nurse"
+				},
+				{
+					"before": "The children start school at",
+					"after": ".",
+					"answer": "8"
+				},
+				{
+					"before": "Omar is a",
+					"after": ".",
+					"answer": "teacher"
+				},
+				{
+					"before": "Omar goes to the",
+					"after": "before work.",
+					"answer": "gym"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "drive",
+						"en": "manejar, conducir",
+						"eg": "Ben *drives* a bus."
+					},
+					{
+						"de": "answer",
+						"en": "contestar",
+						"eg": "Ben doesn’t *answer* at work."
+					},
+					{
+						"de": "start",
+						"en": "empezar",
+						"eg": "I *start* at seven."
+					},
+					{
+						"de": "finish",
+						"en": "terminar",
+						"eg": "Ben *finishes* at one."
+					},
+					{
+						"de": "stop",
+						"en": "parar",
+						"eg": "The bus *stops* here."
+					},
+					{
+						"de": "take",
+						"en": "tomar, llevar",
+						"eg": "Ana *takes* the bus."
+					},
+					{
+						"de": "talk",
+						"en": "hablar, conversar",
+						"eg": "Tom *talks* all day."
+					},
+					{
+						"de": "live",
+						"en": "vivir",
+						"eg": "They *live* in San Francisco."
+					}
+				]
+			},
+			{
+				"title": "When · cuándo",
+				"items": [
+					{
+						"de": "early",
+						"en": "temprano",
+						"eg": "Ben starts *early*."
+					},
+					{
+						"de": "today",
+						"en": "hoy",
+						"eg": "Ana has class *today*."
+					},
+					{
+						"de": "tomorrow",
+						"en": "mañana (el día siguiente)",
+						"eg": "I work *tomorrow*."
+					},
+					{
+						"de": "every",
+						"en": "cada, todos",
+						"eg": "I take the bus *every* day."
+					},
+					{
+						"de": "before",
+						"en": "antes de",
+						"eg": "Ana has breakfast *before* class."
+					},
+					{
+						"de": "after",
+						"en": "después de",
+						"eg": "Ana has coffee *after* class."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "different",
+						"en": "diferente",
+						"eg": "Tom and Ben are *different*."
+					},
+					{
+						"de": "calm",
+						"en": "tranquilo, calmado",
+						"eg": "Ben is *calm*."
+					},
+					{
+						"de": "slow",
+						"en": "lento",
+						"eg": "The old bus is *slow*."
+					},
+					{
+						"de": "fast",
+						"en": "rápido",
+						"eg": "The new bus is *fast*."
+					},
+					{
+						"de": "far",
+						"en": "lejos",
+						"eg": "The airport is *far*."
+					},
+					{
+						"de": "near",
+						"en": "cerca",
+						"eg": "The library is *near* the school."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: calm · different · slow · early · today · every.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ben is",
+					"after": ". (tranquilo)",
+					"answer": "calm"
+				},
+				{
+					"before": "Tom talks, but Ben is",
+					"after": ". (diferente)",
+					"answer": "different"
+				},
+				{
+					"before": "The old bus is",
+					"after": ". (lento)",
+					"answer": "slow"
+				},
+				{
+					"before": "I start work",
+					"after": ", at five. (temprano)",
+					"answer": "early"
+				},
+				{
+					"before": "Ana has class",
+					"after": ". (hoy)",
+					"answer": "today"
+				},
+				{
+					"before": "Tom calls",
+					"after": "morning. (cada)",
+					"answer": "every"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 7. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Spell: Ben",
+					"answer": "B-E-N"
+				},
+				{
+					"prompt": "Ana ___ a sister. (have)",
+					"answer": "has"
+				},
+				{
+					"prompt": "There ___ two chairs. (is / are)",
+					"answer": "are"
+				},
+				{
+					"prompt": "El libro está debajo de la silla.",
+					"answer": "The book is under the chair."
+				},
+				{
+					"prompt": "dos mapas viejos",
+					"answer": "two old maps"
+				},
+				{
+					"prompt": "Omar is from Egypt. He is …",
+					"answer": "Egyptian."
+				},
+				{
+					"prompt": "This is a pen. (plural)",
+					"answer": "These are pens."
+				},
+				{
+					"prompt": "It is a red bag. (pregunta)",
+					"answer": "Is it a red bag?"
+				}
+			]
+		},
+		"write": {
+			"title": "My day",
+			"intro": "Lee cómo Ben cuenta su trabajo. Después escribe tú: cómo te llamas, qué haces, dónde trabajas, a qué hora empiezas y una cosa que *no* haces.",
+			"model": {
+				"by": "Ben, bus driver",
+				"de": "My name is Ben. I am a bus driver.\nI work in San Francisco.\nI start at five in the morning.\nI don’t talk at work.\nI go home at one.",
+				"en": "Me llamo Ben. Soy conductor de autobús. · Trabajo en San Francisco. · Empiezo a las cinco de la mañana. · No hablo en el trabajo. · Voy a casa a la una."
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases sobre tu día.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "My name is Luis. I am a cook. I work in a restaurant. I start at ten. I don’t work on Saturday.",
+				"items": [
+					{
+						"before": "My name is",
+						"after": "."
+					},
+					{
+						"before": "I am a",
+						"after": "."
+					},
+					{
+						"before": "I work in",
+						"after": "."
+					},
+					{
+						"before": "I start at",
+						"after": "."
+					},
+					{
+						"before": "I don’t",
+						"after": "."
+					}
+				]
+			},
+			"checklist": [
+				"Con *he, she, it* el verbo lleva *-s*: *he drives, she works*.",
+				"Para negar: *don’t* con I, you, we, they y *doesn’t* con he, she, it, y el verbo sin *-s*.",
+				"Di siempre el sujeto: *I work*, no *work*."
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: te presentas, dices dónde vives, dónde trabajas y qué haces. Las respuestas cortas valen y *Slower, please* siempre está permitido. Siete minutos."
+	},
+	"listen": {
+		"intro": "Dos vecinos se encuentran a las seis de la mañana en la parada del autobús: Nina trabaja en una panadería y su marido en un hospital. Escucha una vez para saber quién hace qué y otra para atrapar las horas. Después haz el ejercicio 7."
+	},
+	"canDo": [
+		"Puedo decir qué hago y dónde trabajo: I work in a restaurant.",
+		"Puedo hablar de otra persona con la -s: she works, he drives.",
+		"Puedo decir que no hago algo con don’t y doesn’t.",
+		"Puedo leer un horario de autobús y decir las horas con números."
+	]
+}

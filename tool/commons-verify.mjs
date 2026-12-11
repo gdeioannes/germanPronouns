@@ -4,6 +4,7 @@
 // one the author asked for, not a hand-copied one.
 //
 //   node tool/commons-verify.mjs     writes assets/rights/commons.json
+//   node tool/commons-verify.mjs --only en_   only the ids starting so, added to the file
 //
 // Per photo: the artist as plain text, the licence and its URL, whether the
 // author asks for a specific attribution (Commons' "Attribution" field) and
@@ -15,6 +16,7 @@ const root = new URL('..', import.meta.url);
 const read = (p) => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
 const credits = {
 	...read('assets/content/book2/de_cert_a1/_photos.json'),
+	...read('assets/content/book2/en_cert_a1/_photos.json'),
 	...read('assets/content/chapters/de_cert_a1/_photos.json'),
 	...read('social/photos/_credits.json')
 };
@@ -30,9 +32,10 @@ const strip = (html) =>
 		.replace(/\s+/g, ' ')
 		.trim();
 
-const ids = Object.keys(credits);
-const out = {};
-const UA = 'GermanCourseRightsAudit/1.0 (rights audit of credited photos; contact via languagequiz.org)';
+const only = process.argv.includes('--only') ? process.argv[process.argv.indexOf('--only') + 1] : null;
+const ids = Object.keys(credits).filter((id) => !only || id.startsWith(only));
+const out = only ? read('assets/rights/commons.json') : {};
+const UA = process.env.COMMONS_UA ?? 'GermanCourseRightsAudit/1.0 (rights audit of credited photos; contact via languagequiz.org)';
 for (let i = 0; i < ids.length; i += 40) {
 	const batch = ids.slice(i, i + 40);
 	const titles = batch.map((id) => 'File:' + fileOf(credits[id].source));

@@ -22,6 +22,8 @@ const mint = (kind, target, note) => {
 };
 
 for (const card of read('assets/content/catalog.json').courses) {
+	// The German course only: another course's codes carry a `course` and are minted by tool/mint-book2-codes.mjs --course.
+	if (card.id !== 'de_cert_a1') continue;
 	const course = read(`assets/content/courses/${card.id}.json`);
 	if (!course.quizzes.some((q) => q.level === `${bookId}.1`)) continue;
 	mint('book', bookId, `Book ${bookId}`);

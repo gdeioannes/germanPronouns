@@ -2,7 +2,8 @@ import { error } from '@sveltejs/kit';
 import registry from '$content/booklinks.json';
 import { courses, loadCourse } from '$lib/content';
 import type { BookLinkRegistry, LinkKind } from '$lib/domain/booklinks';
-import { codeUrl } from '$lib/domain/booklinks';
+import { codeUrl, linkCourse } from '$lib/domain/booklinks';
+import { bookWording } from '$lib/domain/bookWording';
 import { loadBook2, photoCredits, type BookExtra } from '$lib/domain/book2';
 import { qrSvg } from '$lib/server/qr';
 import { INSTAGRAM, newsUrl } from '$lib/domain/bookNews';
@@ -26,7 +27,8 @@ export const load: PageServerLoad = async ({ params }) => {
 	const links = registry as unknown as BookLinkRegistry;
 	// Codes are the printed book's permanent ones; one not yet minted is left off.
 	const code = async (kind: LinkKind, target?: string) => {
-		const link = target ? links.links.find((l) => l.kind === kind && l.target === target) : undefined;
+		// Targets repeat across courses ("A1.1/markt/woerter"): a code is looked up in this book's own course.
+		const link = target ? links.links.find((l) => l.kind === kind && l.target === target && linkCourse(l) === params.courseId) : undefined;
 		return link ? { svg: await qrSvg(codeUrl(link.code)), code: link.code, url: codeUrl(link.code) } : null;
 	};
 	const qr: Record<string, { app: Awaited<ReturnType<typeof code>>; listen: Awaited<ReturnType<typeof code>>; speak: Awaited<ReturnType<typeof code>> }> = {};
@@ -62,9 +64,13 @@ export const load: PageServerLoad = async ({ params }) => {
 		}
 	}
 	// The newsletter card at each chapter's end: its code, tagged like its link (domain/bookNews).
+	// A course with no newsletter band prints none of these codes (domain/bookWording).
+	const news = bookWording(params.courseId).newsletter;
 	const newsQr: Record<string, string> = {};
-	for (const [i, c] of book.chapters.entries()) newsQr[c.id] = await qrSvg(newsUrl('qr', book.level, i));
-	newsQr.cover = await qrSvg(newsUrl('qr', book.level, 'cover'));
-	newsQr.end = await qrSvg(newsUrl('qr', book.level, 'end'));
-	return { book, credits, qr, audioQr, pages, extras, siteQr: await qrSvg('https://languagequiz.org'), newsQr, instaQr: await qrSvg(INSTAGRAM) };
+	if (news) {
+		for (const [i, c] of book.chapters.entries()) newsQr[c.id] = await qrSvg(newsUrl('qr', book.level, i, params.courseId));
+		newsQr.cover = await qrSvg(newsUrl('qr', book.level, 'cover', params.courseId));
+		newsQr.end = await qrSvg(newsUrl('qr', book.level, 'end', params.courseId));
+	}
+	return { book, credits, qr, audioQr, pages, extras, siteQr: await qrSvg('https://languagequiz.org'), newsQr, instaQr: news ? await qrSvg(INSTAGRAM) : '' };
 };

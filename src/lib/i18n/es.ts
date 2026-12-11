@@ -2313,6 +2313,8 @@ export const ES: Record<string, string> = {
 		"Foto: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Tus datos se están descargando.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Solo se borra tu curso de {course}. Tu otro curso conserva todo.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"Progreso borrado. Todas las puntuaciones, rachas y medallas han desaparecido.",
 	"Answer checking":
@@ -2402,6 +2404,9 @@ export const ES: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Lo que guardaste para volver a ello. En cualquier ejercicio, toca Fijar arriba para guardar el ejercicio entero o la pregunta en pantalla.",
 	"Unpinned.": "Quitado de fijados.",
+	"{course} it is.": "{course}, entonces.",
+	"Your {course} pins": "Tus fijados de {course}",
+	"{n} in {course}": "{n} en {course}",
 	"Undo": "Deshacer",
 	"Pinned again.": "Fijado de nuevo.",
 	"Nothing pinned yet": "Todavía no has fijado nada",
@@ -3694,4 +3699,7 @@ export const ES: Record<string, string> = {
 		"Era otra frase. Escúchala de nuevo.",
 	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
 		"El micrófono junto a una línea o una tarjeta de palabra te escucha mientras la dices. Si tu navegador entiende el habla, las palabras vuelven marcadas: normales si llegaron, subrayadas si salieron distintas, y cada una suena sola al tocarla. Tu intento también se graba, para oír el modelo y después a ti. Nada sale de tu dispositivo.",
+	"Text {n}": "Texto {n}",
+	"Text": "Texto",
+	"Slower": "Más lento",
 };

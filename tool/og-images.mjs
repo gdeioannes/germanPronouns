@@ -32,7 +32,7 @@ const esc = (s) =>
 	String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
 /** The card: a kicker, a big title, a line under it, and the site name. */
-function card({ kicker, title, sub, accent = TERRACOTTA }) {
+function card({ kicker, title, sub, accent = TERRACOTTA, foot = 'languagequiz.org · free German course, A1 to C2' }) {
 	const size = title.length > 26 ? 64 : title.length > 18 ? 80 : 96;
 	return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="${PAPER}"/>
@@ -43,7 +43,7 @@ function card({ kicker, title, sub, accent = TERRACOTTA }) {
   <text x="90" y="${150 + size + 30}" font-family="Georgia, 'Source Serif 4', serif" font-size="${size}" font-weight="700" fill="${NAVY}">${esc(title)}</text>
   <text x="90" y="${150 + size + 100}" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="36" fill="${INK}">${esc(sub)}</text>
   <text x="90" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="${NAVY}">Language Quiz</text>
-  <text x="330" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="${MUTED}">languagequiz.org · free German course, A1 to C2</text>
+  <text x="330" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="${MUTED}">${esc(foot)}</text>
 </svg>`;
 }
 
@@ -52,18 +52,18 @@ function card({ kicker, title, sub, accent = TERRACOTTA }) {
  * somebody passes the site on. It leads with the mark rather than a kicker,
  * because here the brand is the subject.
  */
-function defaultCard() {
+function defaultCard({ title = 'Learn German, free.', sub = 'A1 to C2 · grammar, reading, listening and speaking, with audio', more = 'No sign-up. No ads. Start on the first exercise.', site = 'languagequiz.org' } = {}) {
 	return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <rect width="1200" height="630" fill="${PAPER}"/>
   <rect x="0" y="0" width="18" height="630" fill="${TERRACOTTA}"/>
   <circle cx="1060" cy="120" r="220" fill="${TERRACOTTA}" opacity="0.10"/>
   <circle cx="1120" cy="560" r="120" fill="${NAVY}" opacity="0.08"/>
   <g transform="translate(90 96) scale(1.75)">${markShapes({ ring: NAVY, tail: TERRACOTTA })}</g>
-  <text x="90" y="330" font-family="Georgia, 'Source Serif 4', serif" font-size="92" font-weight="700" fill="${NAVY}">Learn German, free.</text>
-  <text x="90" y="400" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" fill="${INK}">A1 to C2 · grammar, reading, listening and speaking, with audio</text>
-  <text x="90" y="470" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" fill="${MUTED}">No sign-up. No ads. Start on the first exercise.</text>
+  <text x="90" y="330" font-family="Georgia, 'Source Serif 4', serif" font-size="92" font-weight="700" fill="${NAVY}">${esc(title)}</text>
+  <text x="90" y="400" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" fill="${INK}">${esc(sub)}</text>
+  <text x="90" y="470" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" fill="${MUTED}">${esc(more)}</text>
   <text x="90" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="${NAVY}">Language Quiz</text>
-  <text x="330" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="${MUTED}">languagequiz.org</text>
+  <text x="330" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" fill="${MUTED}">${esc(site)}</text>
 </svg>`;
 }
 
@@ -105,10 +105,12 @@ const bookSubs = Object.fromEntries(
 	[...readFileSync(`${root}src/lib/content/books.ts`, 'utf8').matchAll(/cover: '([a-z0-9-]+)', sub: '([^']+)'/g)].map((m) => [m[1], m[2]])
 );
 for (const file of readdirSync(`${root}static/img`)) {
-	const m = file.match(/^book-([a-c][12]-[12])-front(?:-([a-z]{2}))?\.webp$/);
+	// German books, and the English course's ("book-en-a1-1-front.webp", read in Spanish only).
+	const m = file.match(/^book-((?:en-)?[a-c][12]-[12])-front(?:-([a-z]{2}))?\.webp$/);
 	if (!m) continue;
 	const [, stem, lang] = m;
-	const level = stem.toUpperCase().replace('-', '.');
+	const english = stem.startsWith('en-');
+	const level = stem.replace(/^en-/, '').toUpperCase().replace('-', '.');
 	const coverPng = await sharp(`${root}static/img/${file}`).resize({ height: 540 }).png().toBuffer();
 	const { width: w } = await sharp(coverPng).metadata();
 	const sub = bookSubs[stem] ?? '';
@@ -121,12 +123,72 @@ for (const file of readdirSync(`${root}static/img`)) {
   <rect x="${1110 - w + 8}" y="53" width="${w}" height="540" fill="${INK}" opacity="0.18"/>
   <image x="${1110 - w}" y="45" width="${w}" height="540" xlink:href="data:image/png;base64,${coverPng.toString('base64')}"/>
   <text x="90" y="150" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="3" fill="${TERRACOTTA}">PDF · A4 · ${esc(level)}</text>
-  <text x="90" y="270" font-family="Georgia, 'Source Serif 4', serif" font-size="96" font-weight="700" fill="${NAVY}">Deutsch ${esc(level)}</text>
+  <text x="90" y="270" font-family="Georgia, 'Source Serif 4', serif" font-size="96" font-weight="700" fill="${NAVY}">${english ? 'English' : 'Deutsch'} ${esc(level)}</text>
   <text x="90" y="350" font-family="Georgia, 'Source Serif 4', serif" font-size="44" font-style="italic" fill="${INK}">${esc(sub)}</text>
   <text x="90" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="${NAVY}">Language Quiz</text>
-  <text x="90" y="600" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="${MUTED}">languagequiz.org</text>
+  <text x="90" y="600" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="${MUTED}">${english ? 'languagequiz.org · libro de inglés gratis' : 'languagequiz.org'}</text>
 </svg>`
 	});
+}
+
+// The English course (for Spanish speakers, so its cards are in Spanish):
+// the course's own default card, one per level, and the shelf of its books.
+{
+	const english = read('../assets/content/courses/en_cert_a1.json');
+	const modules = read('../assets/content/syllabus/en_cert_a1.json').modules;
+	images.push({
+		name: 'default-en',
+		svg: defaultCard({
+			title: 'Aprende inglés gratis.',
+			sub: 'A1 y A2 · gramática, lectura, escucha y conversación, con audio',
+			more: 'Explicado en español. Sin registro y sin anuncios.',
+			site: 'languagequiz.org/es/ingles'
+		})
+	});
+	for (const group of english.nav.groups) {
+		if (group.type !== 'questChain' || !group.level) continue;
+		const module = modules.find((m) => m.level === group.level);
+		const count = english.quizzes.filter((q) => q.level === group.level).length;
+		images.push({
+			name: `level-en-${group.level.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+			svg: card({
+				kicker: `Inglés ${group.level}`,
+				title: module?.title ?? group.title.replace(/^[ABC][12](\.\d)?\s*·\s*/, ''),
+				sub: `${count} ejercicios gratis con audio · ${module?.subtitle ?? 'explicados en español'}`,
+				foot: 'languagequiz.org · curso de inglés gratis, A1–A2'
+			})
+		});
+	}
+	const stems = readdirSync(`${root}static/img`).map((f) => f.match(/^book-(en-[a-c][12]-[12])-front\.webp$/)?.[1]).filter(Boolean).sort();
+	if (stems.length) {
+		const H = 262;
+		const covers = [];
+		for (const stem of stems) {
+			const png = await sharp(`${root}static/img/book-${stem}-front.webp`).resize({ height: H }).png().toBuffer();
+			covers.push({ b64: png.toString('base64'), w: (await sharp(png).metadata()).width });
+		}
+		// Two rows of two, side by side: four covers overlapped hid each other's level.
+		const GAP = 34, ROWS = [42, 318];
+		const LEFT = Math.round(1165 - 2 * covers[0].w - GAP - 60);
+		const at = (i) => ({ x: LEFT + (i % 2) * (covers[0].w + GAP), y: ROWS[Math.floor(i / 2)] });
+		const sans = `font-family="Segoe UI, Inter, Arial, sans-serif"`;
+		images.push({
+			name: 'books-en',
+			svg: `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="${PAPER}"/>
+  <rect x="0" y="0" width="18" height="630" fill="${TERRACOTTA}"/>
+  <circle cx="880" cy="310" r="300" fill="${TERRACOTTA}" opacity="0.08"/>
+  ${covers.map((c, i) => `<rect x="${at(i).x + 6}" y="${at(i).y + 8}" width="${c.w}" height="${H}" fill="${INK}" opacity="0.18"/><image x="${at(i).x}" y="${at(i).y}" width="${c.w}" height="${H}" xlink:href="data:image/png;base64,${c.b64}"/>`).join('\n  ')}
+  <text x="90" y="130" ${sans} font-size="24" font-weight="700" letter-spacing="2" fill="${TERRACOTTA}">PDF · A1 Y A2 · A4</text>
+  <text x="90" y="205" font-family="Georgia, 'Source Serif 4', serif" font-size="60" font-weight="700" fill="${NAVY}">${stems.length} libros de</text>
+  <text x="90" y="273" font-family="Georgia, 'Source Serif 4', serif" font-size="60" font-weight="700" fill="${NAVY}">inglés gratis</text>
+  <text x="90" y="371" ${sans} font-size="28" fill="${INK}">Explicados en español.</text>
+  <text x="90" y="411" ${sans} font-size="28" fill="${INK}">Sin registro y sin pagar nada.</text>
+  <text x="90" y="560" ${sans} font-size="28" font-weight="700" fill="${NAVY}">Language Quiz</text>
+  <text x="90" y="598" ${sans} font-size="26" fill="${MUTED}">languagequiz.org/es/ingles/libros</text>
+</svg>`
+		});
+	}
 }
 
 // The books page's card (static/og/books[-<lang>].png): the page people share

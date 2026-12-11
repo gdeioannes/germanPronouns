@@ -1,0 +1,1550 @@
+{
+	"id": "geyser",
+	"n": 2,
+	"title": "If it rains",
+	"subtitle": "If + presente, will + verbo para decir qué pasará si…, y should / shouldn't para dar consejos",
+	"world": "Old Faithful, Yellowstone National Park, Wyoming",
+	"accent": "mustard",
+	"quiz": "en_a2_2_first_conditional",
+	"listenQuiz": "en_a2_2_listen_move",
+	"speakQuiz": "en_a2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "Safety, rain gear, the geyser",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_geyser",
+				"for": "The geyser that is almost always on time",
+				"note": "Otro texto sobre Old Faithful, con predicciones y frases con if: léelo y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_first_conditional",
+				"for": "If it rains, we will stay home",
+				"note": "Completa frases con if y el tiempo correcto."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_should",
+				"for": "Should and shouldn't",
+				"note": "Elige should o shouldn't para dar un consejo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_should",
+				"for": "The park safety sign",
+				"note": "Más consejos y normas, como los de un cartel de parque."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_first_conditional",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de if + presente, will + verbo."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_should",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica de should y shouldn't."
+			},
+			{
+				"quiz": "en_a2_2_listen_move",
+				"for": "Listen again",
+				"note": "Es la mudanza de Sam y Lena, no la de Ana: escucha los planes y las condiciones."
+			},
+			{
+				"quiz": "en_a2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Da consejos en voz alta: You should…, You shouldn't…"
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un parque con géiseres: seguridad, equipo para la lluvia y el hotel de troncos. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Safety · seguridad",
+				"items": [
+					{
+						"de": "warning",
+						"en": "advertencia"
+					},
+					{
+						"de": "warning sign",
+						"en": "letrero de advertencia",
+						"image": "enb_warning_sign"
+					},
+					{
+						"de": "emergency",
+						"en": "emergencia"
+					},
+					{
+						"de": "herd",
+						"en": "manada",
+						"image": "enb_herd"
+					},
+					{
+						"de": "thermal area",
+						"en": "zona termal",
+						"image": "enb_thermal_area"
+					},
+					{
+						"de": "injury",
+						"en": "lesión, herida",
+						"image": "enb_injury"
+					},
+					{
+						"de": "edge",
+						"en": "borde",
+						"image": "enb_edge"
+					},
+					{
+						"de": "safety",
+						"en": "seguridad"
+					},
+					{
+						"de": "ranger station",
+						"en": "puesto de guardaparques",
+						"image": "enb_ranger_station"
+					},
+					{
+						"de": "mud pot",
+						"en": "pozo de lodo hirviendo",
+						"image": "enb_mud_pot"
+					}
+				]
+			},
+			{
+				"title": "Rain gear and camping · lluvia y campamento",
+				"items": [
+					{
+						"de": "poncho",
+						"en": "poncho",
+						"image": "enb_poncho"
+					},
+					{
+						"de": "tarp",
+						"en": "lona",
+						"image": "enb_tarp"
+					},
+					{
+						"de": "drizzle",
+						"en": "llovizna",
+						"image": "enb_drizzle"
+					},
+					{
+						"de": "matches",
+						"en": "fósforos",
+						"image": "enb_matches"
+					},
+					{
+						"de": "compass",
+						"en": "brújula",
+						"image": "enb_compass"
+					},
+					{
+						"de": "camping stove",
+						"en": "estufa de campamento",
+						"image": "enb_camping_stove"
+					},
+					{
+						"de": "firewood",
+						"en": "leña",
+						"image": "enb_firewood"
+					},
+					{
+						"de": "bear spray",
+						"en": "spray para osos",
+						"image": "enb_bear_spray"
+					},
+					{
+						"de": "walking stick",
+						"en": "bastón",
+						"image": "enb_walking_stick"
+					}
+				]
+			},
+			{
+				"title": "The geyser and the inn · el géiser y la posada",
+				"items": [
+					{
+						"de": "eruption",
+						"en": "erupción",
+						"image": "enb_geyser"
+					},
+					{
+						"de": "prediction",
+						"en": "predicción"
+					},
+					{
+						"de": "interval",
+						"en": "intervalo"
+					},
+					{
+						"de": "plume",
+						"en": "columna de vapor",
+						"image": "enb_plume"
+					},
+					{
+						"de": "vent",
+						"en": "abertura, boca",
+						"image": "enb_vent"
+					},
+					{
+						"de": "log",
+						"en": "tronco",
+						"image": "enb_log"
+					},
+					{
+						"de": "fireplace",
+						"en": "chimenea (hogar)",
+						"image": "enb_fireplace"
+					},
+					{
+						"de": "rocking chair",
+						"en": "mecedora",
+						"image": "enb_rocking_chair"
+					},
+					{
+						"de": "dining room",
+						"en": "comedor",
+						"image": "enb_dining_room"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "If it rains, we will stay home.",
+				"en": "Si llueve, nos quedaremos en casa."
+			},
+			{
+				"de": "If it doesn't rain, we'll go to the lake.",
+				"en": "Si no llueve, iremos al lago."
+			},
+			{
+				"de": "What will you do if it rains?",
+				"en": "¿Qué harás si llueve?"
+			},
+			{
+				"de": "If you leave the path, you will be in danger.",
+				"en": "Si te sales del camino, estarás en peligro."
+			},
+			{
+				"de": "If I see a bear, I'll stay away.",
+				"en": "Si veo un oso, me alejaré."
+			},
+			{
+				"de": "You should take a raincoat.",
+				"en": "Deberías llevar un impermeable."
+			},
+			{
+				"de": "You shouldn't feed the animals.",
+				"en": "No deberías dar de comer a los animales."
+			},
+			{
+				"de": "Should I take a jacket? · Yes, you should.",
+				"en": "¿Debo llevar una chaqueta? · Sí."
+			},
+			{
+				"de": "What should I do?",
+				"en": "¿Qué debo hacer?"
+			},
+			{
+				"de": "I think you should stay on the boardwalk.",
+				"en": "Creo que deberías quedarte en la pasarela."
+			},
+			{
+				"de": "If it's cold, you should wear a jacket.",
+				"en": "Si hace frío, deberías ponerte una chaqueta."
+			}
+		],
+		"more": "Also at the geyser · también en el géiser"
+	},
+	"opener": {
+		"photo": "b2en22_geyser_opener",
+		"caption": "Old Faithful sends steam and hot water into a blue sky.",
+		"questions": [
+			"What color is the sky?",
+			"Are there trees?",
+			"Is there steam?"
+		],
+		"fact": "Old Faithful entra en erupción casi cada hora y media y lanza el agua caliente a más de 30 metros de altura. Por eso su nombre quiere decir «el viejo fiel»: casi nunca falla.",
+		"en": {
+			"caption": "Old Faithful lanza vapor y agua caliente a un cielo azul.",
+			"questions": [
+				"¿De qué color es el cielo?",
+				"¿Hay árboles?",
+				"¿Hay vapor?"
+			]
+		},
+		"labels": [
+			{
+				"de": "geyser",
+				"x": 22,
+				"y": 58,
+				"en": "géiser"
+			},
+			{
+				"de": "steam",
+				"x": 30,
+				"y": 24,
+				"en": "vapor"
+			},
+			{
+				"de": "forest",
+				"x": 8,
+				"y": 68,
+				"en": "bosque"
+			},
+			{
+				"de": "hill",
+				"x": 82,
+				"y": 67,
+				"en": "colina"
+			},
+			{
+				"de": "sky",
+				"x": 65,
+				"y": 38,
+				"en": "cielo"
+			},
+			{
+				"de": "ground",
+				"x": 65,
+				"y": 85,
+				"en": "suelo"
+			}
+		]
+	},
+	"reading": {
+		"title": "Wait for the geyser",
+		"intro": "Ana, Omar y Ms. Grant esperan a Old Faithful, un géiser. Omar tiene frío. *Erupt* es «entrar en erupción»; la *eruption* es la erupción.",
+		"photos": [
+			{
+				"photo": "b2en22_geyser_read1",
+				"caption": "Old Faithful erupts. The sky is blue."
+			},
+			{
+				"photo": "b2en22_geyser_read2",
+				"caption": "A geyser in front of a forest."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "The ranger's sign says the next eruption will be between 3:05 and 3:25."
+			},
+			{
+				"who": "Omar",
+				"de": "It's 2:45 now, and I'm cold. I'll get a hot chocolate at the inn."
+			},
+			{
+				"who": "Ana",
+				"de": "If you go now, you'll be back before three."
+			},
+			{
+				"who": "Omar",
+				"de": "I know. But if I leave, it will erupt right away!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It won't. The ranger's prediction is very good. If you hurry, you'll have time."
+			},
+			{
+				"who": "Omar",
+				"de": "OK. If it erupts without me, please take a photo, Ana."
+			},
+			{
+				"who": "Ana",
+				"de": "I promise I will."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Look at the clouds. If it rains, we'll all go to the inn."
+			},
+			{
+				"who": "Ana",
+				"de": "Ms. Grant! It's starting! Look at the steam!"
+			},
+			{
+				"who": "Omar",
+				"de": "I'm back! Did I miss it?"
+			},
+			{
+				"who": "Ana",
+				"de": "It started two minutes ago. You didn't miss it!"
+			},
+			{
+				"who": "Omar",
+				"de": "Wow! It's very tall. I'll never forget this."
+			},
+			{
+				"who": "Ana",
+				"de": "I took a photo of you. You're in the corner with three hot chocolates."
+			},
+			{
+				"who": "Omar",
+				"de": "Great! If anyone asks, I was very brave."
+			}
+		],
+		"en": "Ms. Grant: El letrero del guardaparques dice que la próxima erupción será entre las 3:05 y las 3:25. · Omar: Ahora son las 2:45 y tengo frío. Voy a comprar un chocolate caliente en la posada. · Ana: Si vas ahora, volverás antes de las tres. · Omar: Ya lo sé. Pero si me voy, ¡entrará en erupción enseguida! · Ms. Grant: No lo hará. La predicción del guardaparques es muy buena. Si te das prisa, tendrás tiempo. · Omar: Bueno. Si entra en erupción sin mí, saca una foto, por favor, Ana. · Ana: Te lo prometo. · Ms. Grant: Mira las nubes. Si llueve, iremos todos a la posada. · Ana: ¡Ms. Grant! ¡Empieza! ¡Mira el vapor! · Omar: ¡Ya volví! ¿Me la perdí? · Ana: Empezó hace dos minutos. ¡No te la perdiste! · Omar: ¡Guau! Es muy alto. Nunca lo olvidaré. · Ana: Te saqué una foto. Estás en la esquina con tres chocolates calientes. · Omar: ¡Genial! Si alguien pregunta, fui muy valiente.",
+		"fact": "El parque calcula cuándo será la próxima erupción de Old Faithful, y según el servicio de parques, alrededor de nueve de cada diez veces acierta con un margen de diez minutos. Entre una erupción y la siguiente pasa más o menos una hora y media.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The next eruption will be between 3:05 and",
+						"options": [
+							"3:25",
+							"3:45"
+						],
+						"after": ".",
+						"answer": "3:25"
+					},
+					{
+						"before": "Omar will get a",
+						"options": [
+							"hot chocolate",
+							"sandwich"
+						],
+						"after": "at the inn.",
+						"answer": "hot chocolate"
+					},
+					{
+						"before": "Omar asks Ana to take a",
+						"options": [
+							"photo",
+							"map"
+						],
+						"after": ".",
+						"answer": "photo"
+					},
+					{
+						"before": "If it rains, they will go to the",
+						"options": [
+							"inn",
+							"truck"
+						],
+						"after": ".",
+						"answer": "inn"
+					},
+					{
+						"before": "The eruption started",
+						"options": [
+							"two minutes ago",
+							"an hour ago"
+						],
+						"after": "when Omar came back.",
+						"answer": "two minutes ago"
+					},
+					{
+						"before": "In Ana's photo, Omar has three",
+						"options": [
+							"hot chocolates",
+							"hats"
+						],
+						"after": ".",
+						"answer": "hot chocolates"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Omar o Ms. Grant.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who is cold?",
+						"answer": "Omar"
+					},
+					{
+						"prompt": "Who takes the photo?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who reads the ranger's sign?",
+						"answer": "Ms. Grant"
+					},
+					{
+						"prompt": "Who says \"I was very brave\"?",
+						"answer": "Omar"
+					},
+					{
+						"prompt": "Who says \"If it rains, we'll all go to the inn\"?",
+						"answer": "Ms. Grant"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "If it rains, we will stay home",
+			"subheading": "Una condición posible y su resultado: if + presente, will + verbo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "If + present, will + verb",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "condición (presente)"
+						},
+						{
+							"text": "resultado (will)"
+						}
+					],
+					"rows": [
+						[
+							"afirmativo",
+							"If it **rains**,",
+							"we **will** stay home."
+						],
+						[
+							"negativo",
+							"If it **doesn't** rain,",
+							"we **will** go to the lake."
+						],
+						[
+							"pregunta",
+							"What **will** you do",
+							"**if** it rains?"
+						],
+						[
+							"al revés",
+							"We'll stay home",
+							"**if** it rains. (sin coma)"
+						]
+					],
+					"note": "Después de *if* va el presente, nunca *will*. *Will* va solo en el resultado. Si la frase empieza con *if*, lleva una coma entre las dos partes."
+				},
+				{
+					"kind": "slots",
+					"title": "Two parts",
+					"head": [
+						"if + presente",
+						"will + verbo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "If you leave the path,"
+								},
+								{
+									"de": "you will be in danger."
+								}
+							],
+							"en": "Si te sales del camino, estarás en peligro."
+						},
+						{
+							"cells": [
+								{
+									"de": "If I see a bear,"
+								},
+								{
+									"de": "I will stay away."
+								}
+							],
+							"en": "Si veo un oso, me alejaré."
+						},
+						{
+							"cells": [
+								{
+									"de": "If it doesn't rain,"
+								},
+								{
+									"de": "we will take a walk."
+								}
+							],
+							"en": "Si no llueve, daremos un paseo."
+						},
+						{
+							"cells": [
+								{
+									"de": "If Omar hurries,"
+								},
+								{
+									"de": "he will have time."
+								}
+							],
+							"en": "Si Omar se apura, tendrá tiempo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Same idea in Spanish",
+					"rows": [
+						{
+							"a": "If it rains, we will stay home.",
+							"b": "Si llueve, nos quedamos. (en español: presente + presente)"
+						},
+						{
+							"a": "If you help me, I will finish today.",
+							"b": "Si me ayudas, termino hoy."
+						},
+						{
+							"a": "We will go if the weather is nice.",
+							"b": "Iremos si hace buen tiempo."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nunca will después de if",
+					"text": "Mal: *If it will rain, we will stay home*. Bien: **If it rains, we will stay home**. En español también dices «si llueve» (presente), no «si lloverá». En inglés es igual: presente después de *if*, y *will* en el resultado."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If it rains, we",
+						"options": [
+							"will",
+							"are"
+						],
+						"after": "stay home.",
+						"answer": "will"
+					},
+					{
+						"before": "If it",
+						"options": [
+							"doesn't rain",
+							"won't rain"
+						],
+						"after": "tomorrow, we will go.",
+						"answer": "doesn't rain"
+					},
+					{
+						"before": "If you leave the path, you",
+						"options": [
+							"will be",
+							"be"
+						],
+						"after": "in danger.",
+						"answer": "will be"
+					},
+					{
+						"before": "We will go to the park if it",
+						"options": [
+							"doesn't",
+							"won't"
+						],
+						"after": "rain.",
+						"answer": "doesn't"
+					},
+					{
+						"before": "If he hurries, he",
+						"options": [
+							"will have",
+							"will has"
+						],
+						"after": "time.",
+						"answer": "will have"
+					},
+					{
+						"before": "What will you do if it",
+						"options": [
+							"rains",
+							"will rain"
+						],
+						"after": "?",
+						"answer": "rains"
+					}
+				]
+			},
+			"fact": "La coma ayuda a leer: *If it rains, we'll stay home.* lleva coma; *We'll stay home if it rains.* no la lleva. Así se escribe en las dos direcciones."
+		},
+		{
+			"heading": "Should and shouldn't",
+			"subheading": "Para dar un consejo: should + verbo, sin to y sin -s",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Should + verb",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · you · he · she · it · we · they*",
+							"You **should** take a raincoat.",
+							"You **shouldn't** feed the animals.",
+							"**Should** I take a jacket?"
+						],
+						[
+							"respuesta corta · pregunta con *what*",
+							"Yes, you **should**.",
+							"No, you **shouldn't**.",
+							"What **should** I do?"
+						]
+					],
+					"note": "Es igual para todas las personas, como *will*: nunca *shoulds*. Equivale a «deberías»."
+				},
+				{
+					"kind": "pairs",
+					"title": "Advice",
+					"rows": [
+						{
+							"a": "You should stay on the boardwalk.",
+							"b": "Deberías quedarte en la pasarela."
+						},
+						{
+							"a": "You shouldn't go alone.",
+							"b": "No deberías ir solo."
+						},
+						{
+							"a": "I think you should take a map.",
+							"b": "Creo que deberías llevar un mapa."
+						},
+						{
+							"a": "What should I do?",
+							"b": "¿Qué debo hacer?"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Advice with if",
+					"head": [
+						"if + presente",
+						"should + verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "If it's cold,"
+								},
+								{
+									"de": "you should wear a jacket."
+								}
+							],
+							"en": "Si hace frío, deberías ponerte una chaqueta."
+						},
+						{
+							"cells": [
+								{
+									"de": "If you are tired,"
+								},
+								{
+									"de": "you should sleep."
+								}
+							],
+							"en": "Si estás cansado, deberías dormir."
+						},
+						{
+							"cells": [
+								{
+									"de": "If the water is hot,"
+								},
+								{
+									"de": "you shouldn't touch it."
+								}
+							],
+							"en": "Si el agua está caliente, no deberías tocarla."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin to y sin don't",
+					"text": "Mal: *You should to go*, *he shoulds wear*, *you should don't go*. Bien: **You should go**, **he should wear**, **you shouldn't go**. Para sonar amable, di *I think you should…*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "You",
+						"options": [
+							"should",
+							"should to"
+						],
+						"after": "stay on the boardwalk.",
+						"answer": "should"
+					},
+					{
+						"before": "You",
+						"options": [
+							"shouldn't",
+							"should"
+						],
+						"after": "feed the bison. It is dangerous.",
+						"answer": "shouldn't"
+					},
+					{
+						"before": "",
+						"options": [
+							"Should",
+							"Are"
+						],
+						"after": "I take a jacket? – Yes, you should.",
+						"answer": "Should"
+					},
+					{
+						"before": "She should",
+						"options": [
+							"take",
+							"takes"
+						],
+						"after": "a raincoat.",
+						"answer": "take"
+					},
+					{
+						"before": "If you are cold, you",
+						"options": [
+							"should",
+							"shouldn't"
+						],
+						"after": "wear a jacket.",
+						"answer": "should"
+					},
+					{
+						"before": "You shouldn't",
+						"options": [
+							"go",
+							"to go"
+						],
+						"after": "alone.",
+						"answer": "go"
+					}
+				]
+			},
+			"fact": "*Should* da un consejo, no una orden: suena a «yo en tu lugar lo haría». Para hablar de una obligación de verdad, el siguiente capítulo trae *must* y *have to*."
+		}
+	],
+	"document": {
+		"photo": "b2en22_geyser_doc",
+		"caption": "A park safety sign",
+		"intro": "Un cartel de seguridad como los de un parque con aguas termales. Es inventado. En el cartel, *yard* es una medida de largo: un poco menos de un metro. *Wolves* es «lobos».",
+		"fact": "En los parques con aguas termales, el suelo cerca del agua puede ser una capa fina sobre agua muy caliente. Por eso las pasarelas de madera están hechas para andar por ellas, y salirse del camino es peligroso.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the sign",
+				"instruction": "Lee el cartel y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Stay",
+						"after": "yards from animals.",
+						"answer": "25"
+					},
+					{
+						"before": "Stay",
+						"after": "yards from bears and wolves.",
+						"answer": "100"
+					},
+					{
+						"before": "Keep your pet in the",
+						"after": ".",
+						"answer": "car"
+					},
+					{
+						"before": "In an emergency, call",
+						"after": ".",
+						"answer": "911"
+					},
+					{
+						"before": "The water under the ground is very",
+						"after": ".",
+						"answer": "hot"
+					}
+				]
+			},
+			{
+				"title": "What does the sign say?",
+				"instruction": "Rodea lo que dice el cartel.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Pets are",
+						"options": [
+							"not allowed",
+							"allowed"
+						],
+						"after": "on the boardwalk.",
+						"answer": "not allowed"
+					},
+					{
+						"before": "You should stay on the",
+						"options": [
+							"boardwalk",
+							"lawn"
+						],
+						"after": ".",
+						"answer": "boardwalk"
+					},
+					{
+						"before": "The sign says: don't touch the",
+						"options": [
+							"water",
+							"boardwalk"
+						],
+						"after": ".",
+						"answer": "water"
+					},
+					{
+						"before": "If you need help, go to the",
+						"options": [
+							"ranger station",
+							"gift shop"
+						],
+						"after": ".",
+						"answer": "ranger station"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "If Ana",
+					"options": [
+						"takes",
+						"will take"
+					],
+					"after": "a photo, Omar will be happy.",
+					"answer": "takes"
+				},
+				{
+					"before": "If the geyser erupts, I",
+					"options": [
+						"will take",
+						"take"
+					],
+					"after": "a photo.",
+					"answer": "will take"
+				},
+				{
+					"before": "We'll go to the lake if the weather",
+					"options": [
+						"is",
+						"will be"
+					],
+					"after": "nice.",
+					"answer": "is"
+				},
+				{
+					"before": "If we",
+					"options": [
+						"take",
+						"will take"
+					],
+					"after": "a taxi, we will be on time.",
+					"answer": "take"
+				},
+				{
+					"before": "If it's cold, I",
+					"options": [
+						"will wear",
+						"wear"
+					],
+					"after": "a jacket.",
+					"answer": "will wear"
+				},
+				{
+					"before": "If Omar",
+					"options": [
+						"hurries",
+						"will hurry"
+					],
+					"after": "now, he'll have time.",
+					"answer": "hurries"
+				},
+				{
+					"before": "I'll call you if I",
+					"options": [
+						"am",
+						"will be"
+					],
+					"after": "late.",
+					"answer": "am"
+				},
+				{
+					"before": "If they",
+					"options": [
+						"miss",
+						"will miss"
+					],
+					"after": "the bus, they will be late.",
+					"answer": "miss"
+				}
+			]
+		},
+		{
+			"title": "Put the verb in",
+			"instruction": "Escribe la forma correcta del verbo que va entre paréntesis (will + verbo, o el presente).",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "If the sun",
+					"after": ", we will take a walk. (shine)",
+					"answer": "shines"
+				},
+				{
+					"before": "If you",
+					"after": "you will have time. (hurry)",
+					"answer": "hurry"
+				},
+				{
+					"before": "We",
+					"after": "to the museum if it rains. (go)",
+					"answer": "will go"
+				},
+				{
+					"before": "If I",
+					"after": "a bear, I will stay away. (see)",
+					"answer": "see"
+				},
+				{
+					"before": "She",
+					"after": "a photo if the geyser erupts. (take)",
+					"answer": "will take"
+				},
+				{
+					"before": "If they",
+					"after": "they will miss it. (not hurry)",
+					"answer": "don't hurry"
+				},
+				{
+					"before": "If the weather",
+					"after": "nice, we will have a picnic. (be)",
+					"answer": "is"
+				}
+			]
+		},
+		{
+			"title": "If … then …",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"If it rains,",
+				"If you leave the path,",
+				"If Omar goes to the inn,",
+				"If the eruption is late,",
+				"If you don't take a jacket,",
+				"If I am lost,"
+			],
+			"right": [
+				"you will be in danger.",
+				"I will ask the ranger.",
+				"you will be cold.",
+				"we will use our umbrellas.",
+				"we will wait.",
+				"he will get a hot chocolate."
+			],
+			"answers": [
+				3,
+				0,
+				5,
+				4,
+				2,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "enb_raincoat",
+					"label": "",
+					"answer": "a raincoat"
+				},
+				{
+					"image": "regenschirm",
+					"label": "",
+					"answer": "an umbrella"
+				},
+				{
+					"image": "enb_tent",
+					"label": "",
+					"answer": "a tent"
+				},
+				{
+					"image": "enb_sleeping_bag",
+					"label": "",
+					"answer": "a sleeping bag"
+				},
+				{
+					"image": "taschenlampe",
+					"label": "",
+					"answer": "a flashlight"
+				},
+				{
+					"image": "enb_thermos",
+					"label": "",
+					"answer": "a thermos"
+				},
+				{
+					"image": "enb_water_bottle",
+					"label": "",
+					"answer": "a water bottle"
+				},
+				{
+					"image": "enb_whistle",
+					"label": "",
+					"answer": "a whistle"
+				}
+			]
+		},
+		{
+			"title": "Should or shouldn't?",
+			"instruction": "Rodea should o shouldn't.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It is raining. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "take an umbrella.",
+					"answer": "should"
+				},
+				{
+					"before": "The bison is close. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "go near it.",
+					"answer": "shouldn't"
+				},
+				{
+					"before": "The boardwalk is wet. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "run.",
+					"answer": "shouldn't"
+				},
+				{
+					"before": "It's sunny. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "use sunscreen.",
+					"answer": "should"
+				},
+				{
+					"before": "You are hungry. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "eat lunch.",
+					"answer": "should"
+				},
+				{
+					"before": "The water is hot. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "touch it.",
+					"answer": "shouldn't"
+				},
+				{
+					"before": "The park is big. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "take a map.",
+					"answer": "should"
+				},
+				{
+					"before": "The trail is dangerous. You",
+					"options": [
+						"should",
+						"shouldn't"
+					],
+					"after": "go alone.",
+					"answer": "shouldn't"
+				}
+			]
+		},
+		{
+			"title": "Sam and Lena",
+			"instruction": "Escucha la grabación del código. Es otra mudanza, con otras personas: Sam y Lena, no Ana. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Dan is going to come at ___.",
+					"answer": "ten"
+				},
+				{
+					"prompt": "The TV will be in front of the ___.",
+					"answer": "window"
+				},
+				{
+					"prompt": "Sam lives on the ___ floor.",
+					"answer": "third"
+				},
+				{
+					"prompt": "Lena says she won't be ___.",
+					"answer": "late"
+				},
+				{
+					"prompt": "Sam is going to pick up the ___ at eight-thirty.",
+					"answer": "truck"
+				},
+				{
+					"prompt": "Lena will bring her ___ too.",
+					"answer": "car"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "If it will rain, we will stay home.",
+					"answer": "If it rains, we will stay home."
+				},
+				{
+					"prompt": "You should to take a jacket.",
+					"answer": "You should take a jacket."
+				},
+				{
+					"prompt": "He shoulds wear a hat.",
+					"answer": "He should wear a hat."
+				},
+				{
+					"prompt": "If you won't hurry, you will miss it.",
+					"answer": "If you don't hurry, you will miss it."
+				},
+				{
+					"prompt": "You should don't go alone.",
+					"answer": "You shouldn't go alone."
+				},
+				{
+					"prompt": "Should I to take a map?",
+					"answer": "Should I take a map?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "erupt",
+						"en": "entrar en erupción",
+						"eg": "The geyser will *erupt* soon."
+					},
+					{
+						"de": "predict",
+						"en": "predecir",
+						"eg": "Rangers *predict* the next eruption."
+					},
+					{
+						"de": "warn",
+						"en": "avisar, advertir",
+						"eg": "The sign will *warn* you about the hot water."
+					},
+					{
+						"de": "obey",
+						"en": "obedecer",
+						"eg": "Please *obey* the rules of the park."
+					},
+					{
+						"de": "slip",
+						"en": "resbalar",
+						"eg": "Don't run. You will *slip*."
+					},
+					{
+						"de": "stretch",
+						"en": "estirarse",
+						"eg": "I will *stretch* after the long walk."
+					},
+					{
+						"de": "gather",
+						"en": "reunirse, juntar",
+						"eg": "Let's *gather* at the fireplace."
+					},
+					{
+						"de": "cover",
+						"en": "cubrir",
+						"eg": "*Cover* the food, please."
+					},
+					{
+						"de": "avoid",
+						"en": "evitar",
+						"eg": "Please *avoid* the crowd. Go by the lake."
+					},
+					{
+						"de": "ignore",
+						"en": "ignorar",
+						"eg": "Never *ignore* a warning sign."
+					},
+					{
+						"de": "shiver",
+						"en": "temblar de frío",
+						"eg": "I *shiver* when it is cold."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "waterproof",
+						"en": "impermeable",
+						"eg": "This jacket is *waterproof*."
+					},
+					{
+						"de": "soaked",
+						"en": "empapado",
+						"eg": "My shoes are *soaked*."
+					},
+					{
+						"de": "punctual",
+						"en": "puntual",
+						"eg": "The bus is very *punctual*."
+					},
+					{
+						"de": "predictable",
+						"en": "predecible",
+						"eg": "The weather is not always *predictable*."
+					},
+					{
+						"de": "cautious",
+						"en": "prudente",
+						"eg": "Be *cautious* near the hot water."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "unless",
+						"en": "a menos que",
+						"eg": "We will go *unless* it rains."
+					},
+					{
+						"de": "otherwise",
+						"en": "si no, de lo contrario",
+						"eg": "Hurry. *Otherwise* you will miss it."
+					},
+					{
+						"de": "in case",
+						"en": "por si acaso",
+						"eg": "Take a jacket *in case* it rains."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: erupt · predict · warn · avoid · waterproof · unless.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The geyser will",
+					"after": "at 3:15.",
+					"answer": "erupt"
+				},
+				{
+					"before": "Rangers",
+					"after": "the time of the next eruption.",
+					"answer": "predict"
+				},
+				{
+					"before": "The sign will",
+					"after": "you about the hot water.",
+					"answer": "warn"
+				},
+				{
+					"before": "Please",
+					"after": "the crowd. Go by the lake.",
+					"answer": "avoid"
+				},
+				{
+					"before": "This jacket is",
+					"after": ". The rain won't come in.",
+					"answer": "waterproof"
+				},
+				{
+					"before": "We will go to the lake",
+					"after": "it rains.",
+					"answer": "unless"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, al capítulo anterior y al libro anterior: will, going to, el pasado y el present perfect.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Oh, no! I do not have my wallet. I ___ go back for it.",
+					"answer": "will"
+				},
+				{
+					"prompt": "Tom bought tickets. He ___ visit his mother.",
+					"answer": "is going to"
+				},
+				{
+					"prompt": "I promise I ___ tell anyone.",
+					"answer": "won't"
+				},
+				{
+					"prompt": "Have you ever ___ a bison? (see)",
+					"answer": "seen"
+				},
+				{
+					"prompt": "What ___ she doing when you called?",
+					"answer": "was"
+				},
+				{
+					"prompt": "She has lived here ___ two years.",
+					"answer": "for"
+				},
+				{
+					"prompt": "They ___ to the lake yesterday. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "I haven't seen the geyser ___.",
+					"answer": "yet"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A trip to Yellowstone",
+			"intro": "Lee la nota de Omar y escribe cinco frases sobre un viaje o un paseo (real o inventado): qué harás si llueve, qué harás si no llueve y qué consejos darías.",
+			"model": {
+				"by": "Omar, to a friend",
+				"de": "I'm going to visit Yellowstone next week.\nIf it rains, I will take a raincoat.\nIf it doesn't rain, I will walk to the geyser.\nYou should take a map.\nYou shouldn't feed the animals.",
+				"en": "Voy a visitar Yellowstone la próxima semana. Si llueve, llevaré un impermeable. Si no llueve, caminaré hasta el géiser. Deberías llevar un mapa. No deberías dar de comer a los animales."
+			},
+			"task": {
+				"title": "Your trip",
+				"instruction": "Cinco frases: un plan, qué harás si llueve, qué harás si no llueve, un consejo y algo que no se debe hacer.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I'm going to",
+						"after": ""
+					},
+					{
+						"before": "If it rains, I will",
+						"after": ""
+					},
+					{
+						"before": "If it doesn't rain, I will",
+						"after": ""
+					},
+					{
+						"before": "You should",
+						"after": ""
+					},
+					{
+						"before": "You shouldn't",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I'm going to visit my aunt on Saturday. If it rains, I will stay at her house. If it doesn't rain, we will walk in the park. You should visit my aunt too. You shouldn't bring a dog."
+			},
+			"checklist": [
+				"*if* + presente, *will* + verbo: *If it rains, I will stay* (nunca *If it will rain*)",
+				"una coma si la frase empieza con *if*",
+				"*should* y *shouldn't* + verbo sin *to*: *You should take a map*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y da consejos a un amigo que va de viaje: You should…, You shouldn't…, If it rains, take… Cinco minutos."
+	},
+	"listen": {
+		"intro": "Es otra vez la mudanza de Sam y Lena: escúchala una vez entera y después contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo decir qué pasará si ocurre algo: If it rains, we will stay home",
+		"Puedo preguntar: What will you do if it rains?",
+		"Puedo dar consejos con should y shouldn't: You should take a jacket",
+		"Puedo entender un cartel de seguridad de un parque"
+	]
+}

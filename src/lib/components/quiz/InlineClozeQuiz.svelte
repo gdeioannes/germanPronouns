@@ -217,7 +217,7 @@
 
 	const count = $derived(pages.length + 1);
 	const labels = $derived([
-		...pages.map((_, i) => (pages.length > 1 ? `Text ${i + 1}` : 'Text')),
+		...pages.map((_, i) => (pages.length > 1 ? t('Text {n}', { n: i + 1 }) : t('Text'))),
 		t('Check')
 	]);
 	const marks = $derived<StepMark[]>([

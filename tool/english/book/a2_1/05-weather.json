@@ -1,0 +1,1561 @@
+{
+	"id": "weather",
+	"n": 5,
+	"title": "Is the picnic on?",
+	"subtitle": "El tiempo y las estaciones, y el sujeto it: it rains, it is snowing, it was cold",
+	"world": "A lake in Minnesota",
+	"accent": "terracotta",
+	"quiz": "en_a2_1_weather",
+	"listenQuiz": "en_a2_1_listen_picnic",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "The weather · What to wear · At the lake",
+				"note": "Las tarjetas de palabras del nivel: tapa el español y di la palabra."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_weather",
+				"for": "Is the picnic on?",
+				"note": "Frases con el tiempo, como las del texto: elige la palabra que falta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_weather",
+				"for": "It’s sunny, it’s fifty degrees",
+				"note": "Elige el adjetivo, la estación o el verbo que va en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_weather",
+				"for": "It rains, it is snowing, it was cold",
+				"note": "Elige it + la forma del verbo: hábito, ahora, ayer y mañana."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_picnic",
+				"for": "A phone call about a picnic",
+				"note": "Dos amigos hablan por teléfono del pronóstico: apunta los días y los grados."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_weather",
+				"for": "Exercises 1 to 4 · Weather words and it",
+				"note": "Más frases con el tiempo, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "The weather today",
+				"note": "Habla con una IA: cuéntale qué tiempo hace hoy y qué te vas a poner."
+			},
+			{
+				"quiz": "en_a2_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha frases y escríbelas."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del tiempo, de la ropa para cada día y de un lago. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The weather · el tiempo",
+				"items": [
+					{
+						"de": "weather",
+						"en": "tiempo (clima)",
+						"image": "wetter"
+					},
+					{
+						"de": "forecast",
+						"en": "pronóstico",
+						"image": "enb_forecast"
+					},
+					{
+						"de": "thunderstorm",
+						"en": "tormenta eléctrica",
+						"image": "gewitter"
+					},
+					{
+						"de": "thunder",
+						"en": "trueno",
+						"image": "enb_thunder"
+					},
+					{
+						"de": "lightning",
+						"en": "relámpago, rayo",
+						"image": "enb_lightning"
+					},
+					{
+						"de": "rainbow",
+						"en": "arcoíris",
+						"image": "enb_rainbow"
+					},
+					{
+						"de": "raindrop",
+						"en": "gota de lluvia",
+						"image": "enb_raindrop"
+					},
+					{
+						"de": "breeze",
+						"en": "brisa"
+					},
+					{
+						"de": "hail",
+						"en": "granizo",
+						"image": "enb_hail"
+					},
+					{
+						"de": "snowflake",
+						"en": "copo de nieve",
+						"image": "enb_snowflake"
+					},
+					{
+						"de": "downpour",
+						"en": "aguacero",
+						"image": "enb_downpour"
+					},
+					{
+						"de": "flood",
+						"en": "inundación",
+						"image": "ueberschwemmung"
+					}
+				]
+			},
+			{
+				"title": "What to wear · qué ponerse",
+				"items": [
+					{
+						"de": "raincoat",
+						"en": "impermeable",
+						"image": "enb_raincoat"
+					},
+					{
+						"de": "rain boots",
+						"en": "botas de lluvia",
+						"image": "enb_rain_boots"
+					},
+					{
+						"de": "shorts",
+						"en": "pantalones cortos",
+						"image": "enb_shorts"
+					},
+					{
+						"de": "sandals",
+						"en": "sandalias",
+						"image": "enb_sandals"
+					},
+					{
+						"de": "swimsuit",
+						"en": "traje de baño",
+						"image": "enb_swimsuit"
+					},
+					{
+						"de": "sweatshirt",
+						"en": "sudadera",
+						"image": "enb_sweatshirt"
+					},
+					{
+						"de": "windbreaker",
+						"en": "rompevientos",
+						"image": "enb_windbreaker"
+					},
+					{
+						"de": "sunhat",
+						"en": "sombrero para el sol",
+						"image": "enb_sunhat"
+					}
+				]
+			},
+			{
+				"title": "At the lake · en el lago",
+				"items": [
+					{
+						"de": "picnic",
+						"en": "picnic",
+						"image": "enb_picnic"
+					},
+					{
+						"de": "picnic table",
+						"en": "mesa de picnic",
+						"image": "enb_picnic_table"
+					},
+					{
+						"de": "paddle",
+						"en": "remo corto (de canoa)",
+						"image": "enb_paddle"
+					},
+					{
+						"de": "life jacket",
+						"en": "chaleco salvavidas",
+						"image": "enb_life_jacket"
+					},
+					{
+						"de": "campfire",
+						"en": "fogata",
+						"image": "enb_campfire"
+					},
+					{
+						"de": "marshmallow",
+						"en": "malvavisco",
+						"image": "enb_marshmallow"
+					},
+					{
+						"de": "mosquito",
+						"en": "mosquito",
+						"image": "enb_mosquito"
+					},
+					{
+						"de": "bug spray",
+						"en": "repelente de insectos",
+						"image": "enb_bug_spray"
+					},
+					{
+						"de": "dock",
+						"en": "muelle",
+						"image": "enb_dock"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What’s the weather like? ",
+				"en": " ¿Qué tiempo hace?"
+			},
+			{
+				"de": "It’s sunny. · It’s cloudy. ",
+				"en": " Hace sol. · Está nublado."
+			},
+			{
+				"de": "It’s raining. · It’s snowing. ",
+				"en": " Está lloviendo. · Está nevando."
+			},
+			{
+				"de": "It’s fifty degrees. ",
+				"en": " Hay cincuenta grados."
+			},
+			{
+				"de": "What’s the forecast? ",
+				"en": " ¿Cuál es el pronóstico?"
+			},
+			{
+				"de": "It’s going to rain tomorrow. ",
+				"en": " Mañana va a llover."
+			},
+			{
+				"de": "It was cold yesterday. ",
+				"en": " Ayer hizo frío."
+			},
+			{
+				"de": "It rains a lot in the spring. ",
+				"en": " En primavera llueve mucho."
+			},
+			{
+				"de": "Take an umbrella. ",
+				"en": " Lleva un paraguas."
+			},
+			{
+				"de": "Look at the rainbow! ",
+				"en": " ¡Mira el arcoíris!"
+			},
+			{
+				"de": "Is the picnic still on? ",
+				"en": " ¿Sigue en pie el picnic?"
+			},
+			{
+				"de": "There’s an 80 percent chance of rain. ",
+				"en": " Hay un 80 por ciento de probabilidad de lluvia."
+			}
+		],
+		"more": "Also at the lake · también en el lago"
+	},
+	"opener": {
+		"photo": "b2en21_weather_opener",
+		"caption": "A quiet lake in Minnesota in the fall. The weather is nice.",
+		"questions": [
+			"What is next to the dock?",
+			"What color are the leaves?",
+			"Are there any people in the picture?"
+		],
+		"fact": "A Minnesota se le llama «la tierra de los 10 000 lagos». El departamento de recursos naturales del estado cuenta unos 11 800 lagos de más de diez acres (unas cuatro hectáreas), así que la gente de allí vive con un lago a pocos minutos.",
+		"en": {
+			"caption": "Un lago tranquilo en Minnesota, en otoño. El tiempo es bueno.",
+			"questions": [
+				"¿Qué hay junto al muelle?",
+				"¿De qué color son las hojas?",
+				"¿Hay personas en la foto?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 42,
+				"y": 24,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 81,
+				"y": 17,
+				"side": "left",
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "foliage",
+				"x": 68,
+				"y": 36,
+				"en": "follaje"
+			},
+			{
+				"de": "shore",
+				"x": 34,
+				"y": 42,
+				"en": "orilla"
+			},
+			{
+				"de": "ripples",
+				"x": 21,
+				"y": 49,
+				"en": "ondas en el agua"
+			},
+			{
+				"de": "canoe",
+				"x": 17,
+				"y": 66,
+				"en": "canoa"
+			},
+			{
+				"de": "stern",
+				"x": 28,
+				"y": 77,
+				"en": "popa"
+			},
+			{
+				"de": "cord",
+				"x": 13,
+				"y": 87,
+				"en": "cordón"
+			},
+			{
+				"de": "reeds",
+				"x": 81,
+				"y": 58,
+				"side": "left",
+				"en": "juncos"
+			},
+			{
+				"de": "lake",
+				"x": 47,
+				"y": 86,
+				"en": "lago"
+			}
+		]
+	},
+	"reading": {
+		"title": "The forecast was wrong",
+		"intro": "Ana, Tom y Ben quieren hacer un picnic en un lago cerca de Mineápolis, donde vive Ben. El pronóstico cambia de un día para otro, y Tom olvida algo importante.",
+		"photos": [
+			{
+				"photo": "b2en21_weather_read1",
+				"caption": "A picnic table with water all around it."
+			},
+			{
+				"photo": "b2en21_weather_read2",
+				"caption": "A rainbow over a big lake after a storm."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "It’s Saturday, and the picnic is at the lake."
+			},
+			{
+				"who": "Tom",
+				"de": "I’m checking the forecast. Yesterday it said sunny, but today it says rain!"
+			},
+			{
+				"who": "Ana",
+				"de": "What’s the weather like now?"
+			},
+			{
+				"who": "Tom",
+				"de": "It’s cloudy and windy, and it’s only fifty-five degrees."
+			},
+			{
+				"who": "Ben",
+				"de": "That’s cool. Take a jacket and an umbrella."
+			},
+			{
+				"who": "Ana",
+				"de": "Is the picnic still on?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes. The forecast says the rain is coming at four o’clock. We have time."
+			},
+			{
+				"who": "Ana",
+				"de": "The lake is beautiful! The leaves are red and yellow."
+			},
+			{
+				"who": "Tom",
+				"de": "I have sandwiches, lemonade and a blanket. We can eat now!"
+			},
+			{
+				"who": "Ben",
+				"de": "Look at the sky. It’s dark now, and it’s only two o’clock."
+			},
+			{
+				"who": "Tom",
+				"de": "Was that thunder?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes! Run to the car!"
+			},
+			{
+				"who": "Ben",
+				"de": "The rain is here! Tom, where is the umbrella?"
+			},
+			{
+				"who": "Tom",
+				"de": "I didn’t bring it. It’s on the table at home."
+			},
+			{
+				"who": "Ana",
+				"de": "Look at the lake! A rainbow!"
+			},
+			{
+				"who": "Ben",
+				"de": "The forecast was wrong, but the rainbow is beautiful."
+			}
+		],
+		"en": "Ben: Es sábado, y el picnic es en el lago. · Tom: Estoy mirando el pronóstico. Ayer decía soleado, ¡pero hoy dice lluvia! · Ana: ¿Qué tiempo hace ahora? · Tom: Está nublado y hay viento, y solo hay cincuenta y cinco grados. · Ben: Hace fresco. Lleva una chaqueta y un paraguas. · Ana: ¿Sigue en pie el picnic? · Ben: Sí. El pronóstico dice que la lluvia llega a las cuatro. Tenemos tiempo. · Ana: ¡El lago es precioso! Las hojas son rojas y amarillas. · Tom: Tengo sándwiches, limonada y una manta. ¡Ya podemos comer! · Ben: Mira el cielo. Ya está oscuro, y son solo las dos. · Tom: ¿Fue eso un trueno? · Ana: ¡Sí! ¡Corre al carro! · Ben: ¡Ya llueve! Tom, ¿dónde está el paraguas? · Tom: No lo traje. Está en la mesa de la casa. · Ana: ¡Mira el lago! ¡Un arcoíris! · Ben: El pronóstico se equivocó, pero el arcoíris es precioso.",
+		"fact": "En un pronóstico de Estados Unidos oirás *a 40 percent chance of rain*: «un 40 % de probabilidad de lluvia». Quiere decir que hay cuatro posibilidades de diez de que llueva, no que vaya a llover el 40 % del día.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Yesterday the forecast said",
+						"options": [
+							"sunny",
+							"rain"
+						],
+						"after": ".",
+						"answer": "sunny"
+					},
+					{
+						"before": "Today it is",
+						"options": [
+							"fifty-five",
+							"fifteen"
+						],
+						"after": "degrees.",
+						"answer": "fifty-five"
+					},
+					{
+						"before": "The forecast says the rain is coming at",
+						"options": [
+							"four",
+							"two"
+						],
+						"after": "o’clock.",
+						"answer": "four"
+					},
+					{
+						"before": "The leaves are red and",
+						"options": [
+							"yellow",
+							"green"
+						],
+						"after": ".",
+						"answer": "yellow"
+					},
+					{
+						"before": "Tom didn’t bring the",
+						"options": [
+							"umbrella",
+							"blanket"
+						],
+						"after": ".",
+						"answer": "umbrella"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "What does Tom check?",
+						"answer": "the forecast"
+					},
+					{
+						"prompt": "What is on the table at home?",
+						"answer": "the umbrella"
+					},
+					{
+						"prompt": "What color are the leaves? (two colors)",
+						"answer": "red and yellow"
+					},
+					{
+						"prompt": "What is over the lake after the rain?",
+						"answer": "a rainbow"
+					},
+					{
+						"prompt": "What time is it when the sky is dark?",
+						"answer": "two o’clock"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The weather and the seasons",
+			"subheading": "Hablar del tiempo: en inglés se usa to be, no hacer",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "What’s the weather like?",
+					"head": [
+						{
+							"text": "pregunta"
+						},
+						{
+							"text": "respuesta"
+						}
+					],
+					"rows": [
+						[
+							"What’s the weather like?",
+							"It’s *sunny*. · It’s *cloudy*."
+						],
+						[
+							"What’s the temperature?",
+							"It’s *fifty-five degrees*."
+						],
+						[
+							"What’s the forecast?",
+							"It’s going to *rain* tomorrow."
+						],
+						[
+							"What was the weather like yesterday?",
+							"It *was* windy."
+						]
+					],
+					"note": "En español el tiempo «hace» (*hace frío*). En inglés es *it is* + adjetivo: **It’s cold**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Add -y: the adjective",
+					"rows": [
+						{
+							"a": "sun → *sunny*",
+							"b": "sol → soleado"
+						},
+						{
+							"a": "cloud → *cloudy*",
+							"b": "nube → nublado"
+						},
+						{
+							"a": "wind → *windy*",
+							"b": "viento → ventoso"
+						},
+						{
+							"a": "rain → *rainy*",
+							"b": "lluvia → lluvioso"
+						},
+						{
+							"a": "snow → *snowy*",
+							"b": "nieve → nevado"
+						},
+						{
+							"a": "storm → *stormy*",
+							"b": "tormenta → tormentoso"
+						},
+						{
+							"a": "fog → *foggy*",
+							"b": "niebla → con niebla"
+						}
+					],
+					"note": "Se añade -y. Con una sola vocal antes, se duplica la consonante final: *sun → sunny*, *fog → foggy*."
+				},
+				{
+					"kind": "table",
+					"title": "Fahrenheit and Celsius",
+					"head": [
+						{
+							"text": "°F"
+						},
+						{
+							"text": "°C"
+						},
+						{
+							"text": "se dice"
+						}
+					],
+					"rows": [
+						[
+							"32",
+							"0",
+							"freezing"
+						],
+						[
+							"50",
+							"10",
+							"cool"
+						],
+						[
+							"70",
+							"21",
+							"warm"
+						],
+						[
+							"90",
+							"32",
+							"hot"
+						]
+					],
+					"note": "En Estados Unidos la temperatura va en grados Fahrenheit (*degrees*)."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No digas «it makes cold»",
+					"text": "El tiempo no «hace»: **It’s hot**, no *It makes hot* ni *It does hot*. Con las estaciones se usa *in the*: **in the summer**, **in the fall**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Today it",
+						"options": [
+							"is",
+							"makes"
+						],
+						"after": "hot.",
+						"answer": "is"
+					},
+					{
+						"before": "It’s 32 degrees Fahrenheit. It’s",
+						"options": [
+							"freezing",
+							"hot"
+						],
+						"after": ".",
+						"answer": "freezing"
+					},
+					{
+						"before": "The sky is full of clouds. It’s",
+						"options": [
+							"cloudy",
+							"sunny"
+						],
+						"after": ".",
+						"answer": "cloudy"
+					},
+					{
+						"before": "Spring, summer,",
+						"options": [
+							"fall",
+							"rain"
+						],
+						"after": "and winter.",
+						"answer": "fall"
+					},
+					{
+						"before": "I need an umbrella. It’s",
+						"options": [
+							"rainy",
+							"sunny"
+						],
+						"after": ".",
+						"answer": "rainy"
+					},
+					{
+						"before": "We have picnics",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "the summer.",
+						"answer": "in"
+					}
+				]
+			},
+			"fact": "Para pasar de °F a °C sin calculadora: resta 30 y divide entre 2. 70 °F → 70 − 30 = 40, la mitad es 20: casi 21 °C. Sirve para cualquier día normal de picnic."
+		},
+		{
+			"heading": "It rains, it is snowing, it was cold",
+			"subheading": "El sujeto it nunca falta: hábito, ahora, ayer y mañana",
+			"blocks": [
+				{
+					"kind": "slots",
+					"title": "It + verb",
+					"head": [
+						"sujeto",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "rains"
+								},
+								{
+									"de": "a lot in Seattle."
+								}
+							],
+							"en": "Llueve mucho en Seattle. (siempre)"
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "is raining"
+								},
+								{
+									"de": "now."
+								}
+							],
+							"en": "Está lloviendo ahora."
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "was"
+								},
+								{
+									"de": "cold yesterday."
+								}
+							],
+							"en": "Ayer hizo frío."
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "is going to"
+								},
+								{
+									"de": "snow tomorrow."
+								}
+							],
+							"en": "Mañana va a nevar."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "The verb snow",
+					"head": [
+						{
+							"text": "cuándo"
+						},
+						{
+							"text": "inglés"
+						}
+					],
+					"rows": [
+						[
+							"siempre",
+							"It *snows* in January."
+						],
+						[
+							"ahora",
+							"It’s *snowing* now."
+						],
+						[
+							"ayer",
+							"It *snowed* yesterday."
+						],
+						[
+							"mañana",
+							"It’s going to *snow* tomorrow."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Falta el «it»",
+					"text": "En español *llueve* no lleva sujeto. En inglés siempre: **It is raining**, no *Is raining*. Pasa lo mismo con **It is late**, **It is Monday**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Yesterday: was",
+					"rows": [
+						{
+							"a": "It *was* sunny.",
+							"b": "Estuvo soleado."
+						},
+						{
+							"a": "It *was* very cold.",
+							"b": "Hizo mucho frío."
+						},
+						{
+							"a": "It *wasn’t* windy.",
+							"b": "No hubo viento."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"It",
+							"Is"
+						],
+						"after": "is raining.",
+						"answer": "It"
+					},
+					{
+						"before": "It",
+						"options": [
+							"rains",
+							"rain"
+						],
+						"after": "a lot in Seattle in the fall.",
+						"answer": "rains"
+					},
+					{
+						"before": "Yesterday it",
+						"options": [
+							"was",
+							"is"
+						],
+						"after": "cold and cloudy.",
+						"answer": "was"
+					},
+					{
+						"before": "Look! It’s",
+						"options": [
+							"snowing",
+							"snows"
+						],
+						"after": ".",
+						"answer": "snowing"
+					},
+					{
+						"before": "Tomorrow it’s going to",
+						"options": [
+							"rain",
+							"rains"
+						],
+						"after": ".",
+						"answer": "rain"
+					},
+					{
+						"before": "",
+						"options": [
+							"It was",
+							"Was"
+						],
+						"after": "very windy yesterday.",
+						"answer": "It was"
+					}
+				]
+			},
+			"fact": "*It* en este caso no se refiere a nada: es solo el sujeto que el inglés exige. Lo mismo en *It’s Monday*, *It’s five o’clock* o *It’s me*."
+		}
+	],
+	"document": {
+		"photo": "b2en21_weather_doc",
+		"caption": "A five-day forecast",
+		"intro": "Un pronóstico de cinco días. *High* es la temperatura máxima del día y *low* la mínima; *chance of rain* es la probabilidad de lluvia. Los grados son Fahrenheit. Lee la hoja y contesta.",
+		"fact": "Las aplicaciones del tiempo en Estados Unidos dan casi siempre grados Fahrenheit. Si viajas, cambia la unidad en los ajustes del celular o apunta la regla de la página de gramática.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the forecast",
+				"instruction": "Mira la hoja y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "On Saturday it is going to",
+						"after": ".",
+						"answer": "rain"
+					},
+					{
+						"before": "The high on Sunday is",
+						"after": "degrees.",
+						"answer": "72"
+					},
+					{
+						"before": "The low on Friday is",
+						"after": "degrees.",
+						"answer": "44"
+					},
+					{
+						"before": "Monday is going to be",
+						"after": ".",
+						"answer": "windy"
+					},
+					{
+						"before": "The chance of rain on Saturday is",
+						"after": "percent.",
+						"answer": "80"
+					}
+				]
+			},
+			{
+				"title": "Read the forecast",
+				"instruction": "Rodea lo que dice la hoja.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Sunday is",
+						"options": [
+							"warmer",
+							"colder"
+						],
+						"after": "than Monday.",
+						"answer": "warmer"
+					},
+					{
+						"before": "Tuesday is",
+						"options": [
+							"foggy",
+							"sunny"
+						],
+						"after": ".",
+						"answer": "foggy"
+					},
+					{
+						"before": "The first day is",
+						"options": [
+							"Friday",
+							"Sunday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "There is",
+						"options": [
+							"no rain",
+							"a lot of rain"
+						],
+						"after": "on Sunday.",
+						"answer": "no rain"
+					},
+					{
+						"before": "The low on Tuesday is",
+						"options": [
+							"38",
+							"58"
+						],
+						"after": "degrees.",
+						"answer": "38"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It is 20 degrees. It’s",
+					"options": [
+						"cold",
+						"hot"
+					],
+					"after": ".",
+					"answer": "cold"
+				},
+				{
+					"before": "There is a lot of snow. It’s",
+					"options": [
+						"snowy",
+						"windy"
+					],
+					"after": ".",
+					"answer": "snowy"
+				},
+				{
+					"before": "The wind is strong. It’s",
+					"options": [
+						"windy",
+						"rainy"
+					],
+					"after": ".",
+					"answer": "windy"
+				},
+				{
+					"before": "I can’t see the street. It’s",
+					"options": [
+						"foggy",
+						"sunny"
+					],
+					"after": ".",
+					"answer": "foggy"
+				},
+				{
+					"before": "There is thunder and lightning. It’s",
+					"options": [
+						"stormy",
+						"sunny"
+					],
+					"after": ".",
+					"answer": "stormy"
+				},
+				{
+					"before": "It’s 95 degrees. It’s",
+					"options": [
+						"hot",
+						"freezing"
+					],
+					"after": ".",
+					"answer": "hot"
+				},
+				{
+					"before": "Take a sweater. It’s",
+					"options": [
+						"chilly",
+						"hot"
+					],
+					"after": "tonight.",
+					"answer": "chilly"
+				},
+				{
+					"before": "It’s raining. Take an",
+					"options": [
+						"umbrella",
+						"swimsuit"
+					],
+					"after": ".",
+					"answer": "umbrella"
+				}
+			]
+		},
+		{
+			"title": "Rain or sun?",
+			"instruction": "Escribe cada palabra en su columna: ¿para qué tiempo es?",
+			"kind": "sort",
+			"columns": [
+				"In the rain",
+				"In the sun"
+			],
+			"words": [
+				"raincoat",
+				"sunglasses",
+				"umbrella",
+				"shorts",
+				"rain boots",
+				"sandals",
+				"swimsuit",
+				"sunscreen"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "thermometer",
+					"label": "",
+					"answer": "a thermometer"
+				},
+				{
+					"image": "cpd_wolke",
+					"label": "",
+					"answer": "a cloud"
+				},
+				{
+					"image": "cpd_regenschirm",
+					"label": "",
+					"answer": "an umbrella"
+				},
+				{
+					"image": "steg",
+					"label": "",
+					"answer": "a dock"
+				},
+				{
+					"image": "cpd_tshirt",
+					"label": "",
+					"answer": "a T-shirt"
+				},
+				{
+					"image": "picknickdecke",
+					"label": "",
+					"answer": "a blanket"
+				},
+				{
+					"image": "ueberschwemmung",
+					"label": "",
+					"answer": "a flood"
+				}
+			]
+		},
+		{
+			"title": "It, it, it",
+			"instruction": "Escribe la palabra que falta o la forma del verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "is snowing in Minnesota today.",
+					"answer": "It"
+				},
+				{
+					"before": "Yesterday it",
+					"after": "very cold. (be)",
+					"answer": "was"
+				},
+				{
+					"before": "In Boston it",
+					"after": "a lot in the winter. (snow)",
+					"answer": "snows"
+				},
+				{
+					"before": "Look! It",
+					"after": "now. (rain)",
+					"answer": "is raining"
+				},
+				{
+					"before": "Tomorrow it",
+					"after": "cloudy. (be going to)",
+					"answer": "is going to be"
+				},
+				{
+					"before": "Yesterday it",
+					"after": "all day. (rain)",
+					"answer": "rained"
+				},
+				{
+					"before": "Last winter it",
+					"after": "every day. (snow)",
+					"answer": "snowed"
+				},
+				{
+					"before": "Last Sunday it",
+					"after": "sunny and warm. (be)",
+					"answer": "was"
+				}
+			]
+		},
+		{
+			"title": "Another call, another picnic",
+			"instruction": "Escucha la grabación del código: es otra historia. Dos amigos, Tara y Luis, hablan por teléfono de un picnic. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "On Saturday morning it is going to be ...",
+					"answer": "cloudy"
+				},
+				{
+					"prompt": "Today it is foggy and only ... degrees.",
+					"answer": "fifty-eight"
+				},
+				{
+					"prompt": "Sunday is going to be sunny and ... degrees.",
+					"answer": "seventy-two"
+				},
+				{
+					"prompt": "Tara and Luis need a jacket for the ...",
+					"answer": "evening"
+				},
+				{
+					"prompt": "Luis loves the ... here. The leaves are red and yellow.",
+					"answer": "fall"
+				},
+				{
+					"prompt": "Tara: “See you on Sunday at the ...”",
+					"answer": "lake"
+				}
+			],
+			"listen": true,
+			"notGerman": true
+		},
+		{
+			"title": "What do you do?",
+			"instruction": "Une cada tiempo con lo que haces. Usa cada frase una vez.",
+			"kind": "match",
+			"left": [
+				"It’s raining.",
+				"It’s very sunny.",
+				"It’s foggy.",
+				"It’s very cold.",
+				"It’s windy.",
+				"There’s a rainbow."
+			],
+			"right": [
+				"Wear a warm coat.",
+				"Take an umbrella.",
+				"Take a picture.",
+				"Use sunscreen.",
+				"Drive slowly.",
+				"Hold your hat."
+			],
+			"answers": [
+				1,
+				3,
+				4,
+				0,
+				5,
+				2
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Is raining now.",
+					"answer": "It is raining now."
+				},
+				{
+					"prompt": "It makes cold today.",
+					"answer": "It is cold today."
+				},
+				{
+					"prompt": "It was sun yesterday.",
+					"answer": "It was sunny yesterday."
+				},
+				{
+					"prompt": "Yesterday it rains.",
+					"answer": "Yesterday it rained."
+				},
+				{
+					"prompt": "It has 70 degrees.",
+					"answer": "It is 70 degrees."
+				},
+				{
+					"prompt": "Tomorrow it is going to snows.",
+					"answer": "Tomorrow it is going to snow."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "pour",
+						"en": "llover a cántaros",
+						"eg": "It *pours* in the spring."
+					},
+					{
+						"de": "melt",
+						"en": "derretirse",
+						"eg": "The snow *melts* in April."
+					},
+					{
+						"de": "shine",
+						"en": "brillar",
+						"eg": "The sun *shines* on the lake."
+					},
+					{
+						"de": "blow",
+						"en": "soplar",
+						"eg": "The wind *blows* all day."
+					},
+					{
+						"de": "hope",
+						"en": "esperar, ojalá",
+						"eg": "I *hope* it’s sunny tomorrow."
+					},
+					{
+						"de": "bring",
+						"en": "traer, llevar",
+						"eg": "*Bring* a jacket, please."
+					},
+					{
+						"de": "check",
+						"en": "revisar",
+						"eg": "I *check* the forecast every morning."
+					}
+				]
+			},
+			{
+				"title": "What’s it like? · cómo está",
+				"items": [
+					{
+						"de": "cloudy",
+						"en": "nublado",
+						"eg": "It’s *cloudy* today."
+					},
+					{
+						"de": "windy",
+						"en": "ventoso",
+						"eg": "It’s *windy* at the lake."
+					},
+					{
+						"de": "rainy",
+						"en": "lluvioso",
+						"eg": "It’s a *rainy* day."
+					},
+					{
+						"de": "snowy",
+						"en": "nevado",
+						"eg": "It’s a *snowy* night."
+					},
+					{
+						"de": "stormy",
+						"en": "tormentoso",
+						"eg": "It’s *stormy* in the afternoon."
+					},
+					{
+						"de": "foggy",
+						"en": "con niebla",
+						"eg": "It’s *foggy* in the morning."
+					},
+					{
+						"de": "chilly",
+						"en": "fresco, frío suave",
+						"eg": "It’s *chilly* tonight."
+					},
+					{
+						"de": "humid",
+						"en": "húmedo",
+						"eg": "It’s hot and *humid* in July."
+					},
+					{
+						"de": "mild",
+						"en": "templado",
+						"eg": "It’s a *mild* day in April."
+					},
+					{
+						"de": "clear",
+						"en": "despejado",
+						"eg": "The sky is *clear* tonight."
+					},
+					{
+						"de": "damp",
+						"en": "húmedo, mojado",
+						"eg": "The blanket is *damp*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "except",
+						"en": "excepto",
+						"eg": "Everything is wet *except* the blanket."
+					},
+					{
+						"de": "until",
+						"en": "hasta",
+						"eg": "We wait *until* five o’clock."
+					},
+					{
+						"de": "anymore",
+						"en": "ya no",
+						"eg": "It isn’t raining *anymore*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: pour · shine · bring · cloudy · chilly · until. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Take your umbrella. It’s going to",
+					"after": "tonight.",
+					"answer": "pour"
+				},
+				{
+					"before": "After the storm the sun can",
+					"after": "again.",
+					"answer": "shine"
+				},
+				{
+					"before": "Please",
+					"after": "a blanket to the lake.",
+					"answer": "bring"
+				},
+				{
+					"before": "There are a lot of gray clouds. It’s",
+					"after": "today.",
+					"answer": "cloudy"
+				},
+				{
+					"before": "Take a sweater. It’s",
+					"after": "tonight.",
+					"answer": "chilly"
+				},
+				{
+					"before": "We wait here",
+					"after": "the rain stops.",
+					"answer": "until"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: *was, were*, el pasado y *didn’t* de los capítulos anteriores, y la hora, los planes y *has* del libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "My parents ___ in Colombia last year. (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Yesterday Tom ___ breakfast at seven. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "We ___ a dog in the park. (see)",
+					"answer": "saw"
+				},
+				{
+					"prompt": "Ben ___ his keys in the car. (find)",
+					"answer": "found"
+				},
+				{
+					"prompt": "Tom ___ call me yesterday. (not)",
+					"answer": "didn’t"
+				},
+				{
+					"prompt": "We eat dinner ___ 7:30. (at / on / in)",
+					"answer": "at"
+				},
+				{
+					"prompt": "Tomorrow we ___ visit a friend. (going to)",
+					"answer": "are going to"
+				},
+				{
+					"prompt": "She ___ a car. (have)",
+					"answer": "has"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The weather and me",
+			"intro": "Lee cómo Ana cuenta el tiempo y escribe cinco frases sobre el tuyo: hoy, ayer y mañana.",
+			"model": {
+				"by": "Ana",
+				"de": "Today it is cloudy and windy.\nIt is fifty-five degrees.\nYesterday it was sunny.\nTomorrow it is going to rain.\nI like the fall, but I don’t like the rain.",
+				"en": "Hoy está nublado y hay viento. Hay cincuenta y cinco grados. Ayer hizo sol. Mañana va a llover. Me gusta el otoño, pero no me gusta la lluvia."
+			},
+			"task": {
+				"title": "Your weather",
+				"instruction": "Cinco frases sobre el tiempo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Today it is",
+						"after": ""
+					},
+					{
+						"before": "It is",
+						"after": ""
+					},
+					{
+						"before": "Yesterday it was",
+						"after": ""
+					},
+					{
+						"before": "Tomorrow it is going to",
+						"after": ""
+					},
+					{
+						"before": "I like the",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Today it is sunny and warm. It is seventy degrees. Yesterday it was cloudy. Tomorrow it is going to be windy. I like the summer."
+			},
+			"checklist": [
+				"*it* al principio de cada frase del tiempo: *It is raining*",
+				"*was* para ayer, *is going to* para mañana",
+				"adjetivos con -y: *sunny*, *rainy*, *windy*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que te pregunta por el tiempo. Cuéntale qué tiempo hace hoy, qué hizo ayer y qué dice el pronóstico para mañana. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Tara y Luis, dos amigos, hablan por teléfono de un picnic en un lago (no son Ana, Tom y Ben). Escúchalos una vez entera y apunta los días, los grados y el tiempo."
+	},
+	"canDo": [
+		"Puedo decir qué tiempo hace: It’s sunny, it’s cold, it’s fifty degrees",
+		"Puedo nombrar las cuatro estaciones y decir in the fall, in the summer",
+		"Puedo hablar del tiempo de hoy, de ayer y de mañana con it: it rains, it was cold, it’s going to snow",
+		"Puedo entender un pronóstico con días, grados y probabilidad de lluvia"
+	]
+}

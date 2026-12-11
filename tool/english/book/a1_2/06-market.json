@@ -1,0 +1,1586 @@
+{
+	"id": "market",
+	"n": 6,
+	"title": "At the market",
+	"subtitle": "How much, how many y a lot of, a little, a few: cuánto y cuántos",
+	"world": "Reading Terminal Market, Philadelphia",
+	"accent": "mustard",
+	"quiz": "en_a1_2_quantity",
+	"listenQuiz": "en_a1_2_listen_diner",
+	"speakQuiz": "en_a1_2_speaking_diner",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "Fruit and vegetables · Things you buy",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_a1_2_hunt_supermarket",
+				"for": "The supermarket",
+				"note": "Busca y toca cada cosa en el dibujo de un supermercado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_market",
+				"for": "A market under the trains",
+				"note": "La misma idea en otro texto: un mercado cubierto."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_quantity",
+				"for": "How much, how many",
+				"note": "Elige how much o how many, y a lot of, a little o a few."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_quantity",
+				"for": "A lot of, a little, a few",
+				"note": "Elige la cantidad que va en cada hueco."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_diner",
+				"for": "Prices and change",
+				"note": "Un diálogo con precios, propina y cambio."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_quantity",
+				"for": "Exercises 1 to 3 · How much, how many",
+				"note": "Más frases con how much y how many, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_quantity",
+				"for": "Exercises 4 and 7 · A lot of, a few",
+				"note": "Más frases con a lot of, a few y a little, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_diner",
+				"for": "Ask for the price",
+				"note": "Habla con una IA: preguntas precios y pides cantidades."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un mercado cubierto: frutas, verduras, lo que compras y cómo se pesa y se paga. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Fruit and vegetables · frutas y verduras",
+				"items": [
+					{
+						"de": "broccoli",
+						"en": "brócoli",
+						"image": "enb_broccoli"
+					},
+					{
+						"de": "spinach",
+						"en": "espinaca",
+						"image": "enb_spinach"
+					},
+					{
+						"de": "celery",
+						"en": "apio",
+						"image": "enb_celery"
+					},
+					{
+						"de": "cauliflower",
+						"en": "coliflor",
+						"image": "enb_cauliflower"
+					},
+					{
+						"de": "eggplant",
+						"en": "berenjena",
+						"image": "enb_eggplant"
+					},
+					{
+						"de": "avocado",
+						"en": "aguacate",
+						"image": "enb_avocado"
+					},
+					{
+						"de": "pineapple",
+						"en": "piña",
+						"image": "enb_pineapple"
+					},
+					{
+						"de": "watermelon",
+						"en": "sandía",
+						"image": "enb_watermelon"
+					},
+					{
+						"de": "mango",
+						"en": "mango",
+						"pl": "mangoes",
+						"image": "enb_mango"
+					}
+				]
+			},
+			{
+				"title": "Things you buy · lo que compras",
+				"items": [
+					{
+						"de": "pretzel",
+						"en": "pretzel, pan salado trenzado",
+						"image": "brezel"
+					},
+					{
+						"de": "loaf",
+						"en": "barra de pan",
+						"pl": "loaves",
+						"image": "cpd_brot"
+					},
+					{
+						"de": "flour",
+						"en": "harina",
+						"image": "enb_flour"
+					},
+					{
+						"de": "rice",
+						"en": "arroz",
+						"image": "enb_rice"
+					},
+					{
+						"de": "pasta",
+						"en": "pasta",
+						"image": "enb_pasta"
+					},
+					{
+						"de": "oil",
+						"en": "aceite",
+						"image": "bk_oel"
+					},
+					{
+						"de": "meat",
+						"en": "carne",
+						"image": "bk_fleisch"
+					},
+					{
+						"de": "chicken",
+						"en": "pollo",
+						"image": "enb_chicken"
+					},
+					{
+						"de": "beef",
+						"en": "carne de res",
+						"image": "bk_fleisch"
+					},
+					{
+						"de": "shrimp",
+						"en": "camarón",
+						"image": "enb_shrimp"
+					}
+				]
+			},
+			{
+				"title": "Weights, bags and money · pesos, bolsas y dinero",
+				"items": [
+					{
+						"de": "ounce",
+						"en": "onza"
+					},
+					{
+						"de": "gallon",
+						"en": "galón"
+					},
+					{
+						"de": "carton",
+						"en": "caja de cartón",
+						"image": "enb_carton"
+					},
+					{
+						"de": "can",
+						"en": "lata",
+						"image": "enb_can"
+					},
+					{
+						"de": "bunch",
+						"en": "manojo",
+						"pl": "bunches",
+						"image": "enb_bunch"
+					},
+					{
+						"de": "paper bag",
+						"en": "bolsa de papel",
+						"image": "papiertuete"
+					},
+					{
+						"de": "receipt",
+						"en": "recibo, ticket",
+						"image": "bk_quittung"
+					},
+					{
+						"de": "shopping list",
+						"en": "lista de compras",
+						"image": "enb_shopping_list"
+					},
+					{
+						"de": "cashier",
+						"en": "cajero, cajera",
+						"image": "enb_cashier"
+					},
+					{
+						"de": "cash",
+						"en": "efectivo",
+						"image": "enb_cash"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "How much is it?",
+				"en": "¿Cuánto cuesta?"
+			},
+			{
+				"de": "How much are they?",
+				"en": "¿Cuánto cuestan?"
+			},
+			{
+				"de": "How many do you want?",
+				"en": "¿Cuántos quiere?"
+			},
+			{
+				"de": "two dollars a pound",
+				"en": "dos dólares la libra"
+			},
+			{
+				"de": "a dozen eggs",
+				"en": "una docena de huevos"
+			},
+			{
+				"de": "a gallon of milk",
+				"en": "un galón de leche"
+			},
+			{
+				"de": "a loaf of bread",
+				"en": "una barra de pan"
+			},
+			{
+				"de": "a can of beans",
+				"en": "una lata de frijoles"
+			},
+			{
+				"de": "a lot of apples",
+				"en": "muchas manzanas"
+			},
+			{
+				"de": "a few tomatoes",
+				"en": "unos pocos tomates"
+			},
+			{
+				"de": "a little cheese",
+				"en": "un poco de queso"
+			},
+			{
+				"de": "Here is your change.",
+				"en": "Aquí tiene su cambio."
+			}
+		],
+		"more": "Also at the market · también en el mercado"
+	},
+	"opener": {
+		"photo": "b2en12_market_opener",
+		"caption": "A market with a lot of vegetables, a cart and a cash register.",
+		"questions": [
+			"Are there apples?",
+			"Is the market big or small?",
+			"What color are the tomatoes?"
+		],
+		"fact": "El Reading Terminal Market está en el centro de Filadelfia, en Pensilvania. Es un mercado cubierto con decenas de puestos: verduras, quesos, panes, carnes y comida para tomar allí mismo.",
+		"en": {
+			"caption": "Un mercado con muchas verduras, un carrito y una caja registradora.",
+			"questions": [
+				"¿Hay manzanas?",
+				"¿El mercado es grande o pequeño?",
+				"¿De qué color son los tomates?"
+			]
+		},
+		"labels": [
+			{
+				"de": "wreath",
+				"x": 85,
+				"y": 36,
+				"side": "left",
+				"en": "corona de hojas"
+			},
+			{
+				"de": "container",
+				"x": 47,
+				"y": 50,
+				"en": "envase"
+			},
+			{
+				"de": "cash register",
+				"x": 34,
+				"y": 57,
+				"en": "caja registradora",
+				"image": "bk_kasse"
+			},
+			{
+				"de": "squash",
+				"x": 71,
+				"y": 59,
+				"side": "left",
+				"en": "calabacita"
+			},
+			{
+				"de": "cabbage",
+				"x": 90,
+				"y": 69,
+				"side": "left",
+				"en": "repollo"
+			},
+			{
+				"de": "bean",
+				"x": 20,
+				"y": 76,
+				"en": "ejote, habichuela verde"
+			},
+			{
+				"de": "cart",
+				"x": 29,
+				"y": 86,
+				"en": "carretilla, carrito"
+			},
+			{
+				"de": "okra",
+				"x": 57,
+				"y": 90,
+				"en": "quimbombó"
+			},
+			{
+				"de": "tile",
+				"x": 86,
+				"y": 85,
+				"side": "left",
+				"en": "baldosa"
+			},
+			{
+				"de": "beam",
+				"x": 20,
+				"y": 11,
+				"en": "viga"
+			},
+			{
+				"de": "spotlight",
+				"x": 66,
+				"y": 7,
+				"en": "foco"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ten pounds of tomatoes",
+		"intro": "Ana y Tom hacen las compras para la cena del domingo en el Reading Terminal Market de Filadelfia. Ana lleva la lista. Tom lleva mucha hambre.",
+		"photos": [
+			{
+				"photo": "b2en12_market_read1",
+				"caption": "The market building, from the street."
+			},
+			{
+				"photo": "b2en12_market_read2",
+				"caption": "Apples in wooden boxes at the market."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "This is Reading Terminal Market. I love it!"
+			},
+			{
+				"who": "Ana",
+				"de": "It's big! Here is the list: tomatoes, apples, cheese, bread."
+			},
+			{
+				"who": "Tom",
+				"de": "How many tomatoes do we need?"
+			},
+			{
+				"who": "Ana",
+				"de": "A few. Four."
+			},
+			{
+				"who": "Tom",
+				"de": "And how much cheese?"
+			},
+			{
+				"who": "Ana",
+				"de": "A little. One pound."
+			},
+			{
+				"who": "Seller",
+				"de": "Hello! Tomatoes? Two dollars a pound."
+			},
+			{
+				"who": "Tom",
+				"de": "I want ten pounds, please."
+			},
+			{
+				"who": "Ana",
+				"de": "Ten pounds? We need a few tomatoes, not a lot!"
+			},
+			{
+				"who": "Tom",
+				"de": "I like tomatoes. And I'd like a lot of apples."
+			},
+			{
+				"who": "Seller",
+				"de": "How many apples?"
+			},
+			{
+				"who": "Tom",
+				"de": "Twenty!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, we need four apples."
+			},
+			{
+				"who": "Seller",
+				"de": "That's twenty-eight dollars."
+			},
+			{
+				"who": "Ana",
+				"de": "I have the money. But look, Tom: where is the bread?"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no. We have a lot of tomatoes and no bread."
+			}
+		],
+		"en": "Tom: Este es el Reading Terminal Market. ¡Me encanta! · Ana: ¡Es grande! Aquí está la lista: tomates, manzanas, queso, pan. · Tom: ¿Cuántos tomates necesitamos? · Ana: Pocos. Cuatro. · Tom: ¿Y cuánto queso? · Ana: Un poco. Una libra. · Vendedor: ¡Hola! ¿Tomates? Dos dólares la libra. · Tom: Quiero diez libras, por favor. · Ana: ¿Diez libras? Necesitamos unos pocos tomates, ¡no muchos! · Tom: Me gustan los tomates. Y quisiera muchas manzanas. · Vendedor: ¿Cuántas manzanas? · Tom: ¡Veinte! · Ana: Tom, necesitamos cuatro manzanas. · Vendedor: Son veintiocho dólares. · Ana: Yo tengo el dinero. Pero mira, Tom: ¿dónde está el pan? · Tom: Ay, no. Tenemos muchos tomates y nada de pan.",
+		"fact": "Reading se pronuncia «rédin», no como el verbo *reading*. El nombre viene de la compañía de ferrocarril Reading, cuya estación terminal estaba justo encima del mercado.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The tomatoes cost",
+						"options": [
+							"two dollars a pound",
+							"ten dollars a pound"
+						],
+						"after": ".",
+						"answer": "two dollars a pound"
+					},
+					{
+						"before": "Tom wants ten",
+						"options": [
+							"pounds of tomatoes",
+							"apples"
+						],
+						"after": ".",
+						"answer": "pounds of tomatoes"
+					},
+					{
+						"before": "They need",
+						"options": [
+							"four apples",
+							"twenty apples"
+						],
+						"after": ".",
+						"answer": "four apples"
+					},
+					{
+						"before": "The seller wants",
+						"options": [
+							"twenty-eight",
+							"eighteen"
+						],
+						"after": "dollars.",
+						"answer": "twenty-eight"
+					},
+					{
+						"before": "They don't have any",
+						"options": [
+							"bread",
+							"apples"
+						],
+						"after": ".",
+						"answer": "bread"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona o cosa con lo que dice el texto.",
+				"kind": "match",
+				"left": [
+					"Ana",
+					"Tom",
+					"The seller",
+					"The tomatoes"
+				],
+				"right": [
+					"wants twenty apples",
+					"cost two dollars a pound",
+					"has the list and the money",
+					"wants twenty-eight dollars"
+				],
+				"answers": [
+					2,
+					0,
+					3,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "How much, how many",
+			"subheading": "Cuánto y cuántos: dos palabras, según se pueda contar o no",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "How many or how much?",
+					"head": [
+						{
+							"text": "pregunta"
+						},
+						{
+							"text": "con"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*How many*",
+							"lo que se cuenta (plural)",
+							"How many apples do you want?"
+						],
+						[
+							"*How much*",
+							"lo que no se cuenta",
+							"How much cheese do you want?"
+						],
+						[
+							"*How much* is / are",
+							"el precio",
+							"How much are the tomatoes?"
+						]
+					],
+					"note": "Es lo que viste en el capítulo anterior: *apples* se cuentan, *cheese* no."
+				},
+				{
+					"kind": "slots",
+					"title": "Ask about amounts",
+					"head": [
+						"pregunta",
+						"cosa",
+						"resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "How many"
+								},
+								{
+									"de": "tomatoes"
+								},
+								{
+									"de": "do we need?"
+								}
+							],
+							"en": "¿Cuántos tomates necesitamos?"
+						},
+						{
+							"cells": [
+								{
+									"de": "How much"
+								},
+								{
+									"de": "cheese"
+								},
+								{
+									"de": "do you want?"
+								}
+							],
+							"en": "¿Cuánto queso quiere?"
+						},
+						{
+							"cells": [
+								{
+									"de": "How many"
+								},
+								{
+									"de": "apples"
+								},
+								{
+									"de": "do you have?"
+								}
+							],
+							"en": "¿Cuántas manzanas tiene?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Ask about the price",
+					"rows": [
+						{
+							"a": "*How much is* the bread?",
+							"b": "¿Cuánto cuesta el pan?"
+						},
+						{
+							"a": "*How much are* the tomatoes?",
+							"b": "¿Cuánto cuestan los tomates?"
+						},
+						{
+							"a": "*It is* four dollars.",
+							"b": "Cuesta cuatro dólares."
+						},
+						{
+							"a": "*They are* two dollars a pound.",
+							"b": "Cuestan dos dólares la libra."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Cuántos y cuánto",
+					"text": "En español «cuánto» y «cuántos» cambian con el nombre. En inglés hay dos palabras distintas: **how many** con el plural, **how much** con lo que no se cuenta. Mal: *How much apples?* Bien: **How many apples?** Para el precio siempre **how much**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "How",
+						"options": [
+							"many",
+							"much"
+						],
+						"after": "apples do we need?",
+						"answer": "many"
+					},
+					{
+						"before": "How",
+						"options": [
+							"much",
+							"many"
+						],
+						"after": "cheese do you want?",
+						"answer": "much"
+					},
+					{
+						"before": "How",
+						"options": [
+							"much",
+							"many"
+						],
+						"after": "are the tomatoes?",
+						"answer": "much"
+					},
+					{
+						"before": "How",
+						"options": [
+							"many",
+							"much"
+						],
+						"after": "eggs do you have?",
+						"answer": "many"
+					},
+					{
+						"before": "How",
+						"options": [
+							"much",
+							"many"
+						],
+						"after": "milk do you want?",
+						"answer": "much"
+					},
+					{
+						"before": "How much",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "the bread?",
+						"answer": "is"
+					}
+				]
+			},
+			"fact": "En Estados Unidos los precios de la comida suelen ir por libra (*pound*, abreviado *lb*): *two dollars a pound*. Una libra son unos 450 gramos, un galón son unos 3,8 litros y una onza, unos 28 gramos."
+		},
+		{
+			"heading": "A lot of, a little, a few",
+			"subheading": "Mucho, poco y unos pocos: la cantidad sin dar el número",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Say how much",
+					"head": [
+						{
+							"text": "cantidad"
+						},
+						{
+							"text": "con"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*a lot of*",
+							"plurales y lo que no se cuenta",
+							"a lot of apples · a lot of money"
+						],
+						[
+							"*a few*",
+							"lo que se cuenta",
+							"a few tomatoes"
+						],
+						[
+							"*a little*",
+							"lo que no se cuenta",
+							"a little cheese"
+						],
+						[
+							"*not much* · *not many*",
+							"negaciones y preguntas",
+							"We don't have much money."
+						]
+					],
+					"note": "*A few* y *a little* son pocos, pero suficientes: «unos pocos», «un poco»."
+				},
+				{
+					"kind": "slots",
+					"title": "Take it",
+					"head": [
+						"quién",
+						"cantidad",
+						"cosa"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I want"
+								},
+								{
+									"de": "a lot of"
+								},
+								{
+									"de": "apples."
+								}
+							],
+							"en": "Quiero muchas manzanas."
+						},
+						{
+							"cells": [
+								{
+									"de": "We need"
+								},
+								{
+									"de": "a few"
+								},
+								{
+									"de": "tomatoes."
+								}
+							],
+							"en": "Necesitamos unos pocos tomates."
+						},
+						{
+							"cells": [
+								{
+									"de": "I'd like"
+								},
+								{
+									"de": "a little"
+								},
+								{
+									"de": "cheese."
+								}
+							],
+							"en": "Quisiera un poco de queso."
+						},
+						{
+							"cells": [
+								{
+									"de": "We don't have"
+								},
+								{
+									"de": "much"
+								},
+								{
+									"de": "bread."
+								}
+							],
+							"en": "No tenemos mucho pan."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Units and containers",
+					"note": "Para contar lo que no se cuenta: una medida y *of*.",
+					"rows": [
+						{
+							"a": "a *pound* of cheese",
+							"b": "una libra de queso"
+						},
+						{
+							"a": "a *dozen* eggs",
+							"b": "una docena de huevos"
+						},
+						{
+							"a": "a *gallon* of milk",
+							"b": "un galón de leche"
+						},
+						{
+							"a": "a *bunch* of celery",
+							"b": "un manojo de apio"
+						},
+						{
+							"a": "a *can* of beans",
+							"b": "una lata de frijoles"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mucho se dice a lot of",
+					"text": "En español «mucho» sirve para todo. En inglés, en frases afirmativas se dice **a lot of**: **I have a lot of money**, no *I have much money*. *Much* y *many* se quedan para negaciones y preguntas. Y cuida el nombre: **a few tomatoes**, **a little cheese**; no *a little tomatoes*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I want",
+						"options": [
+							"a lot of",
+							"much"
+						],
+						"after": "apples.",
+						"answer": "a lot of"
+					},
+					{
+						"before": "We need",
+						"options": [
+							"a few",
+							"a little"
+						],
+						"after": "tomatoes.",
+						"answer": "a few"
+					},
+					{
+						"before": "I'd like",
+						"options": [
+							"a little",
+							"a few"
+						],
+						"after": "cheese.",
+						"answer": "a little"
+					},
+					{
+						"before": "We don't have",
+						"options": [
+							"much",
+							"a few"
+						],
+						"after": "money.",
+						"answer": "much"
+					},
+					{
+						"before": "We don't have",
+						"options": [
+							"many",
+							"much"
+						],
+						"after": "eggs.",
+						"answer": "many"
+					},
+					{
+						"before": "Do you have",
+						"options": [
+							"much",
+							"many"
+						],
+						"after": "bread?",
+						"answer": "much"
+					}
+				]
+			},
+			"fact": "En el habla *a lot of* suena casi «a lódov», y *lots of* quiere decir lo mismo, pero más informal. Las dos son comunes en el mercado, en la tienda y en la calle."
+		}
+	],
+	"document": {
+		"photo": "b2en12_market_doc",
+		"caption": "A receipt and a shopping list",
+		"intro": "A la izquierda, el recibo del puesto de verduras. A la derecha, la lista de Ana. *lb* es la abreviatura de *pound* (libra), *cash* es dinero en efectivo y *change* es el cambio.",
+		"fact": "En inglés *receipt* se dice «risít»: la *p* no suena. Guarda el recibo, porque en las tiendas lo piden para devolver algo.",
+		"tasks": [
+			{
+				"title": "The shopping list",
+				"instruction": "Mira la lista de Ana y escribe cuánto necesita.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Tomatoes:",
+						"after": ".",
+						"answer": "4"
+					},
+					{
+						"before": "Apples:",
+						"after": ".",
+						"answer": "4"
+					},
+					{
+						"before": "Cheese:",
+						"after": "pound.",
+						"answer": "1"
+					},
+					{
+						"before": "Bread:",
+						"after": "loaves.",
+						"answer": "2"
+					},
+					{
+						"before": "Milk:",
+						"after": "gallon.",
+						"answer": "1"
+					}
+				]
+			},
+			{
+				"title": "The receipt",
+				"instruction": "Rodea lo que dice el recibo.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tomatoes:",
+						"options": [
+							"10 lb",
+							"4 lb"
+						],
+						"after": ".",
+						"answer": "10 lb"
+					},
+					{
+						"before": "The apples cost",
+						"options": [
+							"$8.00",
+							"$4.00"
+						],
+						"after": ".",
+						"answer": "$8.00"
+					},
+					{
+						"before": "The total is",
+						"options": [
+							"$28.00",
+							"$30.00"
+						],
+						"after": ".",
+						"answer": "$28.00"
+					},
+					{
+						"before": "Ana pays with",
+						"options": [
+							"cash",
+							"a card"
+						],
+						"after": ".",
+						"answer": "cash"
+					},
+					{
+						"before": "The change is",
+						"options": [
+							"$2.00",
+							"$20.00"
+						],
+						"after": ".",
+						"answer": "$2.00"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "How much or how many?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "How",
+					"options": [
+						"many",
+						"much"
+					],
+					"after": "tomatoes do we need?",
+					"answer": "many"
+				},
+				{
+					"before": "How",
+					"options": [
+						"much",
+						"many"
+					],
+					"after": "cheese do you want?",
+					"answer": "much"
+				},
+				{
+					"before": "How",
+					"options": [
+						"many",
+						"much"
+					],
+					"after": "apples do you have?",
+					"answer": "many"
+				},
+				{
+					"before": "How",
+					"options": [
+						"much",
+						"many"
+					],
+					"after": "is the bread?",
+					"answer": "much"
+				},
+				{
+					"before": "How",
+					"options": [
+						"much",
+						"many"
+					],
+					"after": "money do you have?",
+					"answer": "much"
+				},
+				{
+					"before": "How",
+					"options": [
+						"many",
+						"much"
+					],
+					"after": "pounds do you want?",
+					"answer": "many"
+				},
+				{
+					"before": "How",
+					"options": [
+						"much",
+						"many"
+					],
+					"after": "milk do we need?",
+					"answer": "much"
+				},
+				{
+					"before": "How",
+					"options": [
+						"many",
+						"much"
+					],
+					"after": "eggs do you want?",
+					"answer": "many"
+				}
+			]
+		},
+		{
+			"title": "A few or a little?",
+			"instruction": "Escribe cada palabra en su columna: *a few* o *a little*.",
+			"kind": "sort",
+			"columns": [
+				"a few",
+				"a little"
+			],
+			"words": [
+				"apples",
+				"cheese",
+				"tomatoes",
+				"milk",
+				"eggs",
+				"money",
+				"bread",
+				"carrots",
+				"rice",
+				"bananas"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "papiertuete",
+					"label": "",
+					"answer": "a paper bag"
+				},
+				{
+					"image": "brezel",
+					"label": "",
+					"answer": "a pretzel"
+				},
+				{
+					"image": "bk_quittung",
+					"label": "",
+					"answer": "a receipt"
+				},
+				{
+					"image": "cpd_waage",
+					"label": "",
+					"answer": "a scale"
+				},
+				{
+					"image": "cpd_korb",
+					"label": "",
+					"answer": "a basket"
+				},
+				{
+					"image": "flasche",
+					"label": "",
+					"answer": "a bottle"
+				},
+				{
+					"image": "bk_kasse",
+					"label": "",
+					"answer": "a cash register"
+				},
+				{
+					"image": "cpd_brot",
+					"label": "",
+					"answer": "a loaf"
+				}
+			]
+		},
+		{
+			"title": "A lot of, a few or a little?",
+			"instruction": "Escribe a lot of, a few o a little.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tom buys",
+					"after": "apples. (20)",
+					"answer": "a lot of"
+				},
+				{
+					"before": "We need",
+					"after": "tomatoes. (4)",
+					"answer": "a few"
+				},
+				{
+					"before": "We need",
+					"after": "cheese. (1 pound)",
+					"answer": "a little"
+				},
+				{
+					"before": "I want",
+					"after": "sugar in my coffee. (1 spoon)",
+					"answer": "a little"
+				},
+				{
+					"before": "Omar has",
+					"after": "books in his bag. (3)",
+					"answer": "a few"
+				},
+				{
+					"before": "The market has",
+					"after": "stalls. (100)",
+					"answer": "a lot of"
+				},
+				{
+					"before": "Tom drinks",
+					"after": "coffee every morning. (7 cups)",
+					"answer": "a lot of"
+				},
+				{
+					"before": "Ana has",
+					"after": "friends in Philadelphia. (2)",
+					"answer": "a few"
+				}
+			]
+		},
+		{
+			"title": "Tom and Jo again",
+			"instruction": "Escucha la grabación del código. No es el mercado: es la conversación del capítulo anterior (Tom y la mesera Jo, en otro diner), ahora con otras preguntas. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Tom would like a coffee and a glass of ...",
+					"answer": "water"
+				},
+				{
+					"prompt": "Jo says: We have breakfast all ...",
+					"answer": "day"
+				},
+				{
+					"prompt": "Tom says: I love fries with ...",
+					"answer": "everything"
+				},
+				{
+					"prompt": "Jo asks: Do you want ...?",
+					"answer": "ketchup"
+				},
+				{
+					"prompt": "The check is fourteen ...",
+					"answer": "fifty"
+				},
+				{
+					"prompt": "Tom says: Keep the ...",
+					"answer": "change"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "How much? How many?",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"How many apples do you want?",
+				"How much cheese do you want?",
+				"How many eggs do you want?",
+				"How much are the tomatoes?",
+				"How much is the bread?",
+				"How much money do you have?"
+			],
+			"right": [
+				"Only a few dollars.",
+				"A dozen eggs.",
+				"It is four dollars.",
+				"Four apples, please.",
+				"They are two dollars a pound.",
+				"A little. One pound."
+			],
+			"answers": [
+				3,
+				5,
+				1,
+				4,
+				2,
+				0
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "How much apples do you want?",
+					"answer": "How many apples do you want?"
+				},
+				{
+					"prompt": "How many cheese do you want?",
+					"answer": "How much cheese do you want?"
+				},
+				{
+					"prompt": "I want much apples.",
+					"answer": "I want a lot of apples."
+				},
+				{
+					"prompt": "We need a little tomatoes.",
+					"answer": "We need a few tomatoes."
+				},
+				{
+					"prompt": "I have a few money.",
+					"answer": "I have a little money."
+				},
+				{
+					"prompt": "How many is the bread?",
+					"answer": "How much is the bread?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "weigh",
+						"en": "pesar",
+						"eg": "The cashier *weighs* the cheese."
+					},
+					{
+						"de": "count",
+						"en": "contar",
+						"eg": "I *count* the apples: one, two, three, four."
+					},
+					{
+						"de": "spend",
+						"en": "gastar dinero",
+						"eg": "Tom *spends* a lot of money."
+					},
+					{
+						"de": "save",
+						"en": "ahorrar",
+						"eg": "Ana *saves* some money every week."
+					},
+					{
+						"de": "pick",
+						"en": "escoger, recoger",
+						"eg": "Ana *picks* four red apples."
+					},
+					{
+						"de": "fill",
+						"en": "llenar",
+						"eg": "I *fill* the bag with apples."
+					},
+					{
+						"de": "pack",
+						"en": "empacar",
+						"eg": "The seller *packs* the tomatoes."
+					},
+					{
+						"de": "lift",
+						"en": "levantar, cargar",
+						"eg": "Tom can *lift* ten pounds."
+					}
+				]
+			},
+			{
+				"title": "What is it like? · cómo es",
+				"items": [
+					{
+						"de": "rotten",
+						"en": "podrido",
+						"eg": "This tomato is *rotten*."
+					},
+					{
+						"de": "round",
+						"en": "redondo",
+						"eg": "Apples are *round*."
+					},
+					{
+						"de": "wooden",
+						"en": "de madera",
+						"eg": "The apples are in a *wooden* box."
+					},
+					{
+						"de": "whole",
+						"en": "entero",
+						"eg": "I want a *whole* loaf."
+					},
+					{
+						"de": "tiny",
+						"en": "diminuto",
+						"eg": "This is a *tiny* tomato."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "too much",
+						"en": "demasiado (no contable)",
+						"eg": "Ten pounds is *too much*."
+					},
+					{
+						"de": "too many",
+						"en": "demasiados (contable)",
+						"eg": "Twenty apples is *too many*."
+					},
+					{
+						"de": "nothing",
+						"en": "nada",
+						"eg": "There is *nothing* in the bag."
+					},
+					{
+						"de": "a couple of",
+						"en": "un par de",
+						"eg": "I want *a couple of* apples."
+					},
+					{
+						"de": "plenty of",
+						"en": "de sobra, bastante",
+						"eg": "There are *plenty of* tomatoes."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: weigh · count · spend · rotten · too many · save.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The cashier can",
+					"after": "the cheese.",
+					"answer": "weigh"
+				},
+				{
+					"before": "I can",
+					"after": "the apples: one, two, three, four.",
+					"answer": "count"
+				},
+				{
+					"before": "Tom likes to",
+					"after": "a lot of money.",
+					"answer": "spend"
+				},
+				{
+					"before": "One tomato is",
+					"after": ". Do not buy it.",
+					"answer": "rotten"
+				},
+				{
+					"before": "Twenty apples is",
+					"after": "for four people.",
+					"answer": "too many"
+				},
+				{
+					"before": "Ana wants to",
+					"after": "some money.",
+					"answer": "save"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: preposiciones de tiempo, los días, los pronombres, some y any y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "My birthday is ___ March. (at / on / in)",
+					"answer": "in"
+				},
+				{
+					"prompt": "The day after Friday:",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "Add usually: Ana drinks coffee.",
+					"answer": "Ana usually drinks coffee."
+				},
+				{
+					"prompt": "I like Tom. Tom likes ... (I / me)",
+					"answer": "me"
+				},
+				{
+					"prompt": "Would you like ___ tea? (some / any)",
+					"answer": "some"
+				},
+				{
+					"prompt": "We don't have ___ pancakes. (some / any)",
+					"answer": "any"
+				},
+				{
+					"prompt": "A ___ of pie. (slice / cup)",
+					"answer": "slice"
+				},
+				{
+					"prompt": "Omar ___ from Egypt. (is / are)",
+					"answer": "is"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Dear Tom",
+			"intro": "Lee la carta corta de Ana para Tom y escribe cinco frases sobre lo que necesitas comprar: cuántos, cuánto y qué no.",
+			"model": {
+				"by": "Ana",
+				"de": "Dear Tom,\nWe need a few tomatoes and four apples.\nWe need a little cheese and two loaves of bread.\nWe don't need a lot of tomatoes!\nLove, Ana",
+				"en": "Querido Tom: Necesitamos unos pocos tomates y cuatro manzanas. Necesitamos un poco de queso y dos barras de pan. ¡No necesitamos muchos tomates! Con cariño, Ana"
+			},
+			"task": {
+				"title": "Your letter",
+				"instruction": "Cinco frases para alguien que va al mercado por ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear",
+						"after": ","
+					},
+					{
+						"before": "We need a few",
+						"after": ""
+					},
+					{
+						"before": "We need a little",
+						"after": ""
+					},
+					{
+						"before": "We don't need a lot of",
+						"after": ""
+					},
+					{
+						"before": "Love,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Ben, We need a few apples. We need a little milk. We don't need a lot of bread. Love, Ana"
+			},
+			"checklist": [
+				"*a few* con plural y *a little* con lo que no se cuenta",
+				"*a lot of* en frases afirmativas, *much* y *many* en negaciones",
+				"la firma al final, como en una carta: *Love,* y tu nombre"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de vendedor en un mercado: pregunta How much is it? y pide algo con a few y a little. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Otra vez Tom y la mesera Jo, en el diner de carretera (no es el mercado). Escúchalos una vez enteros y apunta cuánto cuesta la cuenta y qué deja Tom."
+	},
+	"canDo": [
+		"Puedo preguntar How much is it? y How many do you want?",
+		"Puedo decir a lot of, a few y a little según lo que compro",
+		"Puedo pedir una libra, una docena, un galón o una lata de algo",
+		"Puedo leer un recibo y una lista de compras sencilla"
+	]
+}

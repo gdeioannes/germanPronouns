@@ -1,3 +1,4 @@
+import { ARTICLE_GENDERS } from './learning';
 import { t } from '$lib/i18n/t';
 // The study notes as a lesson: the quiz's Help Memory cut into one idea per
 // screen, with a question after each rule — so the notes are worked through
@@ -54,7 +55,7 @@ export type LessonStep =
 	| { kind: 'context'; label: string; context: Example }
 	| { kind: 'recap'; label: string; points: string[]; remember: string[]; rememberEn?: string[]; table?: HelpTable; derived?: DerivedTable; exam?: string; examEn?: string };
 
-const ARTICLE_GENDER: Record<string, string> = { der: 'm', die: 'f', das: 'n' };
+const ARTICLE_GENDER: Record<string, string> = ARTICLE_GENDERS;
 
 /** A small deterministic hash: the same quiz always deals the same order. */
 function hash(text: string): number {

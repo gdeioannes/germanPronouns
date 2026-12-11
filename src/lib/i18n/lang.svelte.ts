@@ -17,7 +17,7 @@
 
 import { browser } from '$app/environment';
 import { tick } from 'svelte';
-import { pathLang } from './paths';
+import { onlyLang, pathLang } from './paths';
 
 export type UiLang = 'en' | 'tr' | 'ar' | 'uk' | 'fr' | 'es';
 /** A second language: part of the site, A1–A2, translated by overlay. */
@@ -35,6 +35,12 @@ class Lang {
 	current = $state<UiLang>('en');
 	/** True once the stored choice has been applied (always true in English). */
 	ready = $state(false);
+	/**
+	 * Set while a learner of another language is looking at a page written in
+	 * one language only: their own saved language, which leaving that page
+	 * brings back (the root layout does it).
+	 */
+	visitorOf = $state<UiLang | null>(null);
 	get tr() {
 		return this.current === 'tr';
 	}
@@ -86,6 +92,9 @@ function stored(): UiLang | null {
  * a saved choice, then the first of the browser's languages the site speaks.
  */
 export function pickLang(search: string, saved: UiLang | null, browserLangs: readonly string[], pathname = '/'): UiLang {
+	// A page written in one language (the English course, in Spanish) decides.
+	const only = onlyLang(pathname);
+	if (only) return only;
 	const prefixed = pathLang(pathname);
 	if (prefixed) return prefixed;
 	const asked = new URLSearchParams(search).get('lang');
@@ -114,13 +123,21 @@ async function applyToDocument(l: UiLang) {
  * remembers the language and, for a second language, waits for `prepare`
  * (the page's content overlay) before showing the page.
  */
-export async function startLang(prepare?: () => Promise<void>) {
+export async function startLang(prepare?: () => Promise<void>, visiting?: () => Promise<boolean>) {
 	if (!browser) return;
 	const l = lang.current;
-	// An explicit ?lang= is a choice; the browser's language is only a guess
-	// until the learner picks one, but it is kept so the next visit does not
-	// flip if the browser changes.
-	if (pathLang(location.pathname) || new URLSearchParams(location.search).get('lang') || !stored()) save(l);
+	// A page written in one language (the English course, in Spanish) opened by
+	// a learner whose own language is another one, and whom `visiting` knows as
+	// in the middle of their course: Spanish is for this visit, their choice stays.
+	const mine = stored();
+	if (onlyLang(location.pathname) && mine && mine !== l && visiting && (await visiting())) {
+		lang.visitorOf = mine;
+	} else if (pathLang(location.pathname) || new URLSearchParams(location.search).get('lang') || !mine) {
+		// An explicit ?lang= is a choice; the browser's language is only a guess
+		// until the learner picks one, but it is kept so the next visit does not
+		// flip if the browser changes.
+		save(l);
+	}
 	if (l !== 'en' && prepare) {
 		try {
 			await prepare();
@@ -143,6 +160,7 @@ function save(l: UiLang) {
 /** The learner picked a language (Settings, the home picker). */
 export function setLang(l: UiLang) {
 	save(l);
+	lang.visitorOf = null;
 	lang.current = l;
 	lang.ready = true;
 	if (browser) void applyToDocument(l);

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { feedback } from '$lib/state/feedback.svelte';
-	import { t } from '$lib/i18n/t';
+	import { BOOK_CTX, bookWording, readerT } from '$lib/domain/bookWording';
 	// A chapter of the printed book, in the app. Each page code in the book
 	// lands here at its own part (#lesen, #uebungen-1 …): the words as
 	// flashcards, the reading spoken line by line, and every exercise of the
 	// chapter to check against the key. Opening it remembers the place in the
 	// book (domain/bookStudy BOOK_PLACE_KEY) for the course home's book strip.
-	import { onMount } from 'svelte';
+	import { onMount, setContext } from 'svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
 	import SpeakButton from '$lib/components/SpeakButton.svelte';
@@ -21,6 +21,7 @@
 	import { rich, plain } from '$lib/domain/companion';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
 	import { START_CHOSEN } from '$lib/domain/placement';
+	import { deckLevelKey, learning } from '$lib/domain/learning';
 	import {
 		BOOK_PLACE_KEY,
 		PART_IDS,
@@ -38,10 +39,15 @@
 
 	let { data }: { data: PageData } = $props();
 	// In Turkish the chapter comes through its level's overlay.
-	const c = $derived(inLangChapter(data.chapter, data.level));
+	// The course's wording (domain/bookWording): labels, locale, and a t() that knows its reader language.
+	const W = $derived(bookWording(data.courseId));
+	const t = $derived(readerT(W));
+	setContext(BOOK_CTX, { get w() { return W; }, get t() { return t; } });
+	// A book explained in another language than English has no translation overlay.
+	const c = $derived(W.reader === 'en' ? inLangChapter(data.chapter, data.level) : data.chapter);
 	const german = $derived(!!c.german);
 	const english = $derived(!hidesEnglish(data.level));
-	const parts = $derived(chapterParts(c));
+	const parts = $derived(chapterParts(c, W));
 	const exerciseParts = $derived(parts.filter((p) => p.exercises.length));
 	const total = $derived(exerciseParts.reduce((n, p) => n + p.exercises.length, 0));
 	const courseHref = $derived(`/course/${data.courseId}`);
@@ -77,17 +83,19 @@
 		const part = PART_IDS.includes(hash) ? hash : null;
 		await storage.set(
 			BOOK_PLACE_KEY,
-			JSON.stringify({ level: data.level, chapter: c.id, n: c.n, title: c.title, part, at: Date.now() })
+			JSON.stringify({ ...(data.courseId === 'de_cert_a1' ? {} : { course: data.courseId }), level: data.level, chapter: c.id, n: c.n, title: c.title, part, at: Date.now() })
 		);
 		// A reader who came from the book has chosen where to start: their book's
 		// level. The course home then deals from it instead of asking first.
-		if (!(await storage.get(START_CHOSEN))) await storage.set(START_CHOSEN, 'book');
-		if (!(await storage.get('deck_level'))) await storage.set('deck_level', data.level);
+		// (Each course keeps its own level; "where to start" is the German course's question.)
+		if (learning(data.courseId).code === 'de' && !(await storage.get(START_CHOSEN))) await storage.set(START_CHOSEN, 'book');
+		const levelKey = deckLevelKey(data.courseId);
+		if (!(await storage.get(levelKey))) await storage.set(levelKey, data.level);
 	}
 
 	onMount(() => {
 		void (async () => {
-			checks = parseChecks(await storage.get(checksKey(data.level, c.id)));
+			checks = parseChecks(await storage.get(checksKey(data.level, c.id, data.courseId)));
 		})();
 		void savePlace();
 		const onHash = () => void savePlace();
@@ -99,7 +107,7 @@
 		trackBookUse(data.level, c.id, 'check');
 		feedback.moment(data.level);
 		checks = { ...checks, [key]: { ...score, at: Date.now() } };
-		await storage.set(checksKey(data.level, c.id), JSON.stringify(checks));
+		await storage.set(checksKey(data.level, c.id, data.courseId), JSON.stringify(checks));
 	}
 
 	// Each speaker in their own recorded voice, cast from the German original
@@ -119,21 +127,12 @@
 		feedback.moment(data.level);
 		for (const [j, line] of c.reading.lines.entries()) {
 			if (!reading) break;
-			await tts.speak(plain(line.de), { locale: 'de-DE', voice: lineVoices[j] });
+			await tts.speak(plain(line.de), { locale: W.locale, voice: lineVoices[j] });
 		}
 		reading = false;
 	}
 
-	const partTitle: Record<PartId, string> = {
-		woerter: 'Wörter',
-		lesen: 'Lesen',
-		'grammatik-1': 'Grammatik 1',
-		'grammatik-2': 'Grammatik 2',
-		alltag: 'Alltag',
-		'uebungen-1': 'Übungen 1',
-		'uebungen-2': 'Übungen 2',
-		mehr: 'Mehr'
-	};
+	const partTitle = $derived(W.L.partTitle as Record<PartId, string>);
 
 	// Each part opens like a page of the book: a photo of the chapter's world
 	// (the ones the printed book already uses), never the same one twice.
@@ -186,8 +185,8 @@
 		{/if}
 		<div class="page-head-text">
 			<span class="kicker">{kicker}</span>
-			<h2 lang="de">{title}</h2>
-			{#if photo}<p class="caption" lang="de">{photo.caption}</p>{/if}
+			<h2 lang={W.lang}>{title}</h2>
+			{#if photo}<p class="caption" lang={W.lang}>{photo.caption}</p>{/if}
 			{#if photo && creditShort(photo.photo)}<a class="pcredit" href="/credits#{photo.photo}">{creditShort(photo.photo)}</a>{/if}
 		</div>
 		{#if partStats[id]?.n}
@@ -215,8 +214,8 @@
 	<div class="hero-shade"></div>
 	<div class="hero-in">
 		<a class="back" href={bookHref}><Icon name="arrowLeft" size="1em" /> {data.bookTitle}</a>
-		<p class="eyebrow">{german ? `Kapitel ${c.n} von ${data.count}` : t('Chapter {n} of {count}', { n: c.n, count: data.count })} · <span lang="de">{c.world}</span></p>
-		<h1 lang="de">{c.title}</h1>
+		<p class="eyebrow">{german ? `Kapitel ${c.n} von ${data.count}` : t('Chapter {n} of {count}', { n: c.n, count: data.count })} · <span lang={W.lang}>{c.world}</span></p>
+		<h1 lang={W.lang}>{c.title}</h1>
 		<p class="sub">
 			{german
 				? 'Das Kapitel aus deinem Buch: Wortkarten, der Text zum Hören und jede Übung zum Prüfen.'
@@ -249,20 +248,21 @@
 
 <div class="page-body">
 	<section id="woerter" class="part">
-		{@render pageHead('woerter', german ? 'Seite · Wörter' : t('Page · Words'), german ? 'Wortkarten' : 'Wörter zuerst', null)}
+		{@render pageHead('woerter', german ? 'Seite · Wörter' : t('Page · Words'), german ? 'Wortkarten' : W.L.words, null)}
 		{#if pictureWords.length}
-			<ul class="word-strip" lang="de">
+			<!-- svelte-ignore a11y_no_noninteractive_tabindex: the strip scrolls sideways on a phone, so the keyboard must reach it -->
+			<ul class="word-strip" lang={W.lang} tabindex="0">
 				{#each pictureWords as w (w.de)}
 					<li>
 						<img src="/img/{w.image}.webp" alt="" loading="lazy" />
 						<b>{w.de}</b>
-						{#if english}<span lang="en">{w.en}</span>{/if}
+						{#if english}<span lang={W.reader}>{w.en}</span>{/if}
 					</li>
 				{/each}
 			</ul>
 		{/if}
 		<div class="sheet">
-			<WordCards {words} level={data.level} {german} onused={() => {
+			<WordCards {words} level={data.level} course={data.courseId} {german} onused={() => {
 				trackBookUse(data.level, c.id, 'cards');
 				feedback.moment(data.level);
 			}} />
@@ -277,15 +277,15 @@
 				<Icon name={reading ? 'volumeOff' : 'volume'} size="1.1em" />
 				{reading ? (german ? 'Stopp' : t('Stop')) : german ? 'Alles hören' : t('Listen to it all')}
 			</button>
-			<div class="dialogue" lang="de">
+			<div class="dialogue" lang={W.lang}>
 				{#each c.reading.lines as l, j (j)}
 					{@const side = l.who && speakers.indexOf(l.who) % 2 === 1 ? 'right' : 'left'}
 					<div class="bubble {side}" style:--who={whoColor(l.who)}>
 						{#if l.who}<b>{l.who}</b>{/if}
 						<p>
 							<span>{@html rich(l.de)}</span>
-							<SpeakButton text={plain(l.de)} locale="de-DE" label="Listen to this line" voice={lineVoices[j]} />
-							<SayIt compact text={plain(l.de)} locale="de-DE" voice={lineVoices[j]} {german} where="book" />
+							<SpeakButton text={plain(l.de)} locale={W.locale} label="Listen to this line" voice={lineVoices[j]} />
+							<SayIt compact text={plain(l.de)} locale={W.locale} voice={lineVoices[j]} {german} where="book" />
 						</p>
 					</div>
 				{/each}
@@ -303,8 +303,8 @@
 		{@const part = parts.find((p) => p.id === `grammatik-${gi + 1}`)}
 		{#if part?.exercises.length}
 			<section id="grammatik-{gi + 1}" class="part">
-				{@render pageHead(part.id, `${german ? 'Seite' : t('Page')} · Grammatik ${gi + 1}`, g.heading, photoFor[part.id])}
-				{#if g.subheading}<p class="lede">{g.subheading}</p>{/if}
+				{@render pageHead(part.id, `${german ? 'Seite' : t('Page')} · ${W.L.grammar} ${gi + 1}`, g.heading, photoFor[part.id])}
+				{#if g.subheading}<p class="lede">{@html rich(g.subheading)}</p>{/if}
 				{#each part.exercises as e (e.key)}
 					<CheckExercise ex={e.ex} n={e.n} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 				{/each}
@@ -329,7 +329,7 @@
 		{@const part = parts.find((p) => p.id === id)}
 		{#if part?.exercises.length}
 			<section {id} class="part">
-				{@render pageHead(part.id, `${german ? 'Seite' : t('Page')} · Übungen ${pi + 1}`, `Übungen ${pi + 1} ${german ? 'von' : t('of')} 2`, photoFor[part.id])}
+				{@render pageHead(part.id, `${german ? 'Seite' : t('Page')} · ${W.L.practise} ${pi + 1}`, `${W.L.practise} ${pi + 1} ${german ? 'von' : t('of')} 2`, photoFor[part.id])}
 				{#each part.exercises as e (e.key)}
 					<CheckExercise ex={e.ex} n={e.n} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 				{/each}
@@ -344,18 +344,18 @@
 		{@const m = c.more}
 		{@const part = parts.find((p) => p.id === 'mehr')}
 		<section id="mehr" class="part">
-			{@render pageHead('mehr', `${german ? 'Seite' : t('Page')} · Mehr Wörter`, 'Wörter in Aktion', photoFor.mehr)}
+			{@render pageHead('mehr', `${german ? 'Seite' : t('Page')} · ${W.L.moreWords}`, W.L.wordsInAction, photoFor.mehr)}
 			<div class="sheet plain-words">
 				{#each m.words as g (g.title)}
 					<h3>{g.title}</h3>
-					<ul lang="de">
+					<ul lang={W.lang}>
 						{#each g.items as w (w.de)}
 							<li>
-								<p><b>{w.de}</b> {#if english}<span lang="en">{w.en}</span>{/if}</p>
+								<p><b>{w.de}</b> {#if english}<span lang={W.reader}>{w.en}</span>{/if}</p>
 								{#if w.eg}
 									<p class="eg">
 										<span>{@html rich(w.eg)}</span>
-										<SpeakButton text={plain(w.eg)} locale="de-DE" label="Listen to this sentence" />
+										<SpeakButton text={plain(w.eg)} locale={W.locale} label="Listen to this sentence" />
 									</p>
 								{/if}
 							</li>
@@ -367,7 +367,7 @@
 				{#if e.ex === m.write.task}
 					<div class="sheet model-text">
 						{#if english}<p class="intro">{@html rich(m.write.intro)}</p>{/if}
-						<blockquote lang="de"><b>{m.write.model.by}</b><p>{@html rich(m.write.model.de)}</p></blockquote>
+						<blockquote lang={W.lang}><b>{m.write.model.by}</b><p>{@html rich(m.write.model.de)}</p></blockquote>
 						{#if english && m.write.model.en}<details class="en"><summary>{t('English')}</summary><p>{m.write.model.en}</p></details>{/if}
 					</div>
 				{/if}
@@ -380,18 +380,18 @@
 		<h2>{german ? 'Mehr in der App' : t('More in the app')}</h2>
 		<ul>
 			{#if data.more.quiz}
-				<li><a href="{courseHref}/quiz/{data.more.quiz.id}"><b>{german ? 'Üben' : t('Practise')}</b> <span lang="de">{data.more.quiz.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
+				<li><a href="{courseHref}/quiz/{data.more.quiz.id}"><b>{german ? 'Üben' : t('Practise')}</b> <span lang={W.lang}>{data.more.quiz.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
 			{/if}
 			{#if data.more.listen}
-				<li><a href="/play/{data.more.listen.id}"><b>{german ? 'Hören' : t('Listen')}</b> <span lang="de">{data.more.listen.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
+				<li><a href="/play/{data.more.listen.id}"><b>{german ? 'Hören' : t('Listen')}</b> <span lang={W.lang}>{data.more.listen.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
 			{/if}
 			{#if data.more.speak}
-				<li><a href="{courseHref}/quiz/{data.more.speak.id}"><b>{german ? 'Sprechen' : t('Speak')}</b> <span lang="de">{data.more.speak.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
+				<li><a href="{courseHref}/quiz/{data.more.speak.id}"><b>{german ? 'Sprechen' : t('Speak')}</b> <span lang={W.lang}>{data.more.speak.title}</span> <Icon name="arrowRight" size="1em" /></a></li>
 			{/if}
 		</ul>
 		<nav class="pager">
-			{#if data.prev}<a href={chapterHref(data.prev.id)}><Icon name="arrowLeft" size="1em" /> <span lang="de">{data.prev.title}</span></a>{:else}<span></span>{/if}
-			{#if data.next}<a href={chapterHref(data.next.id)}><span lang="de">{data.next.title}</span> <Icon name="arrowRight" size="1em" /></a>{/if}
+			{#if data.prev}<a href={chapterHref(data.prev.id)}><Icon name="arrowLeft" size="1em" /> <span lang={W.lang}>{data.prev.title}</span></a>{:else}<span></span>{/if}
+			{#if data.next}<a href={chapterHref(data.next.id)}><span lang={W.lang}>{data.next.title}</span> <Icon name="arrowRight" size="1em" /></a>{/if}
 		</nav>
 	</section>
 </div>

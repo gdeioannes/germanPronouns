@@ -1,0 +1,1619 @@
+{
+	"id": "week",
+	"n": 2,
+	"title": "My week",
+	"subtitle": "Los días, los meses, las fechas y cuántas veces haces algo: always, usually, never",
+	"world": "A Saturday farmers' market in Portland, Oregon",
+	"accent": "mustard",
+	"quiz": "en_a1_2_dates",
+	"listenQuiz": "en_a1_2_listen_appointment",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "The year · Fresh from the farm",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_dates",
+				"for": "Is it 3/5 or 5/3?",
+				"note": "Completa frases con días y fechas, como las del texto."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_dates",
+				"for": "Days, months, dates",
+				"note": "Escribe el día o la fecha que falta, con mayúscula y ordinal, y mira la regla de cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_routine",
+				"for": "Always, usually, never",
+				"note": "Pon el adverbio en su sitio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_appointment",
+				"for": "The wall calendar",
+				"note": "Una llamada con días y horas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_dates",
+				"for": "Exercises 1 to 3 · Days and dates",
+				"note": "Más días, meses y fechas para completar, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_routine",
+				"for": "Exercises 4 and 7 · Routine",
+				"note": "Más frases con always, usually y never, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Your day",
+				"note": "Habla con una IA de tu día."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintinueve palabras para un sábado de mercado. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Fresh from the farm · fresco del campo",
+				"items": [
+					{
+						"de": "honey",
+						"en": "miel",
+						"image": "honig"
+					},
+					{
+						"de": "jam",
+						"en": "mermelada",
+						"image": "marmelade"
+					},
+					{
+						"de": "mushroom",
+						"en": "hongo, champiñón",
+						"image": "enb_mushroom"
+					},
+					{
+						"de": "pumpkin",
+						"en": "calabaza",
+						"image": "enb_pumpkin"
+					},
+					{
+						"de": "peach",
+						"en": "durazno",
+						"image": "enb_peach"
+					},
+					{
+						"de": "blueberry",
+						"en": "arándano",
+						"image": "enb_blueberry"
+					},
+					{
+						"de": "garlic",
+						"en": "ajo",
+						"image": "enb_garlic"
+					},
+					{
+						"de": "lettuce",
+						"en": "lechuga",
+						"image": "enb_lettuce"
+					},
+					{
+						"de": "salmon",
+						"en": "salmón",
+						"image": "enb_salmon"
+					},
+					{
+						"de": "plum",
+						"en": "ciruela",
+						"image": "enb_plum"
+					},
+					{
+						"de": "bell pepper",
+						"en": "pimiento",
+						"image": "paprika"
+					}
+				]
+			},
+			{
+				"title": "Flowers and farms · flores y granjas",
+				"items": [
+					{
+						"de": "apron",
+						"en": "delantal",
+						"image": "schuerze"
+					},
+					{
+						"de": "bouquet",
+						"en": "ramo de flores",
+						"image": "blumenstrauss"
+					},
+					{
+						"de": "farm",
+						"en": "granja",
+						"image": "enb_farm"
+					},
+					{
+						"de": "farmer",
+						"en": "agricultor, agricultora",
+						"image": "enb_farmer"
+					},
+					{
+						"de": "seed",
+						"en": "semilla",
+						"image": "enb_seed"
+					},
+					{
+						"de": "crowd",
+						"en": "multitud",
+						"image": "enb_crowd"
+					},
+					{
+						"de": "shopper",
+						"en": "comprador, compradora"
+					},
+					{
+						"de": "sample",
+						"en": "muestra para probar"
+					}
+				]
+			},
+			{
+				"title": "The year · el año",
+				"items": [
+					{
+						"de": "spring",
+						"en": "primavera",
+						"image": "fruehling"
+					},
+					{
+						"de": "summer",
+						"en": "verano",
+						"image": "sommer"
+					},
+					{
+						"de": "fall",
+						"en": "otoño",
+						"image": "herbst"
+					},
+					{
+						"de": "winter",
+						"en": "invierno",
+						"image": "winter"
+					},
+					{
+						"de": "season",
+						"en": "estación del año"
+					},
+					{
+						"de": "week",
+						"en": "semana"
+					},
+					{
+						"de": "weekend",
+						"en": "fin de semana",
+						"image": "wochenende"
+					},
+					{
+						"de": "date",
+						"en": "fecha"
+					},
+					{
+						"de": "calendar",
+						"en": "calendario",
+						"image": "cpd_kalender"
+					},
+					{
+						"de": "holiday",
+						"en": "día festivo",
+						"image": "feiertag"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What day is it today? · It's Monday.",
+				"en": "¿Qué día es hoy? · Es lunes."
+			},
+			{
+				"de": "What's the date today? · It's March fifth.",
+				"en": "¿Qué fecha es hoy? · Es 5 de marzo."
+			},
+			{
+				"de": "My birthday is on May third.",
+				"en": "Mi cumpleaños es el 3 de mayo."
+			},
+			{
+				"de": "on Saturday · in March",
+				"en": "el sábado · en marzo"
+			},
+			{
+				"de": "next Friday",
+				"en": "el viernes que viene"
+			},
+			{
+				"de": "I always get up at seven.",
+				"en": "Siempre me levanto a las siete."
+			},
+			{
+				"de": "I never get up early.",
+				"en": "Nunca me levanto temprano."
+			},
+			{
+				"de": "I have breakfast at eight.",
+				"en": "Desayuno a las ocho."
+			},
+			{
+				"de": "Have a nice weekend!",
+				"en": "¡Buen fin de semana!"
+			},
+			{
+				"de": "I need honey for Omar.",
+				"en": "Necesito miel para Omar."
+			},
+			{
+				"de": "A jar of honey, please.",
+				"en": "Un frasco de miel, por favor."
+			}
+		],
+		"more": "Also at the market · también en el mercado"
+	},
+	"opener": {
+		"photo": "b2en12_week_opener",
+		"caption": "A farmers' market table: tomatoes, green beans, broccoli and cabbage in red baskets.",
+		"questions": [
+			"Are the tomatoes red?",
+			"Is there broccoli?",
+			"Are there many baskets?"
+		],
+		"fact": "En los mercados de agricultores de Estados Unidos cada puesto pone un cartel con el precio por libra (*lb.*). Una libra son unos 450 gramos. En el mercado de Portland, los sábados, pasa lo mismo.",
+		"en": {
+			"caption": "Una mesa de un mercado de agricultores: tomates, judías verdes, brócoli y repollo en cestas rojas.",
+			"questions": [
+				"¿Los tomates son rojos?",
+				"¿Hay brócoli?",
+				"¿Hay muchas cestas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "broccoli",
+				"x": 23,
+				"y": 40,
+				"en": "brócoli"
+			},
+			{
+				"de": "cabbage",
+				"x": 41,
+				"y": 33,
+				"en": "repollo"
+			},
+			{
+				"de": "carrots",
+				"x": 74,
+				"y": 39,
+				"en": "zanahorias"
+			},
+			{
+				"de": "potatoes",
+				"x": 80,
+				"y": 30,
+				"en": "papas"
+			},
+			{
+				"de": "basket",
+				"x": 82,
+				"y": 72,
+				"en": "cesta",
+				"image": "cpd_korb"
+			},
+			{
+				"de": "table",
+				"x": 36,
+				"y": 64,
+				"en": "mesa"
+			}
+		]
+	},
+	"reading": {
+		"title": "Is it 3/5 or 5/3?",
+		"intro": "Es sábado y Ana despierta a Tom para ir al mercado: necesita un regalo para Omar. Pero Tom entiende mal una fecha. Ojo, que ahí está la trampa: en Estados Unidos el mes va primero.",
+		"photos": [
+			{
+				"photo": "b2en12_week_read1",
+				"caption": "Apples at the market."
+			},
+			{
+				"photo": "b2en12_week_read2",
+				"caption": "Red tomatoes at the market."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Tom, wake up! It's Saturday, and it's seven o'clock."
+			},
+			{
+				"who": "Tom",
+				"de": "Seven? I never get up at seven on Saturday!"
+			},
+			{
+				"who": "Ana",
+				"de": "Today is February twenty-seventh. The market opens at eight."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. I always sleep late, but I love honey."
+			},
+			{
+				"who": "Ana",
+				"de": "Good. Omar's birthday is on 3/5. I need honey and flowers for Omar."
+			},
+			{
+				"who": "Tom",
+				"de": "3/5? That's May third. We have time."
+			},
+			{
+				"who": "Ana",
+				"de": "No, Tom. In the United States, 3/5 is March fifth. It is next Friday!"
+			},
+			{
+				"who": "Tom",
+				"de": "Next Friday! Oh no!"
+			},
+			{
+				"who": "Vendor",
+				"de": "Good morning! Honey? Flowers? Everything is fresh."
+			},
+			{
+				"who": "Ana",
+				"de": "A jar of honey and a bouquet, please. How much?"
+			},
+			{
+				"who": "Vendor",
+				"de": "The honey is eight dollars. The bouquet is twelve. That is twenty dollars."
+			},
+			{
+				"who": "Tom",
+				"de": "Here you are."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, you are a good friend."
+			},
+			{
+				"who": "Tom",
+				"de": "I am a good friend, but I never know the date!"
+			}
+		],
+		"en": "Ana: ¡Tom, despierta! Es sábado y son las siete. · Tom: ¿Las siete? ¡Los sábados nunca me levanto a las siete! · Ana: Hoy es 27 de febrero. El mercado abre a las ocho. · Tom: Bueno, bueno. Siempre duermo hasta tarde, pero me encanta la miel. · Ana: Bien. El cumpleaños de Omar es el 3/5. Necesito miel y flores para Omar. · Tom: ¿3/5? Es el 3 de mayo. Tenemos tiempo. · Ana: No, Tom. En Estados Unidos 3/5 es el 5 de marzo. ¡Es el viernes que viene! · Tom: ¡El viernes que viene! ¡Ay, no! · Vendor: ¡Buenos días! ¿Miel? ¿Flores? Todo es fresco. · Ana: Un frasco de miel y un ramo, por favor. ¿Cuánto es? · Vendor: La miel cuesta ocho dólares. El ramo, doce. Son veinte dólares. · Tom: Aquí tienes. · Ana: Tom, eres un buen amigo. · Tom: Soy un buen amigo, ¡pero nunca sé la fecha!",
+		"fact": "Los mercados de agricultores (*farmers' markets*) son muy populares en Estados Unidos: muchas ciudades tienen uno, y muchos abren solo un día de la semana, a menudo el sábado.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "At the start of the text, it is",
+						"options": [
+							"seven",
+							"eight"
+						],
+						"after": "o'clock.",
+						"answer": "seven"
+					},
+					{
+						"before": "Tom never gets up at seven on",
+						"options": [
+							"Saturday",
+							"Friday"
+						],
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "Omar's birthday is on March",
+						"options": [
+							"fifth",
+							"third"
+						],
+						"after": ".",
+						"answer": "fifth"
+					},
+					{
+						"before": "For Tom, 3/5 is",
+						"options": [
+							"May third",
+							"March fifth"
+						],
+						"after": ".",
+						"answer": "May third"
+					},
+					{
+						"before": "The honey is",
+						"options": [
+							"eight dollars",
+							"twelve dollars"
+						],
+						"after": ".",
+						"answer": "eight dollars"
+					}
+				]
+			},
+			{
+				"title": "How much?",
+				"instruction": "Escribe cada precio con el signo $.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "the honey",
+						"answer": "$8"
+					},
+					{
+						"prompt": "the bouquet",
+						"answer": "$12"
+					},
+					{
+						"prompt": "the honey and the bouquet",
+						"answer": "$20"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Days, months, dates",
+			"subheading": "Siete días, doce meses y una regla: el mes va primero",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The days · los días",
+					"head": [
+						{
+							"text": "día"
+						},
+						{
+							"text": "se dice"
+						},
+						{
+							"text": "español"
+						}
+					],
+					"rows": [
+						[
+							"*Monday*",
+							"«mándei»",
+							"lunes"
+						],
+						[
+							"*Tuesday*",
+							"«tiúsdei»",
+							"martes"
+						],
+						[
+							"*Wednesday*",
+							"«uénsdei»",
+							"miércoles"
+						],
+						[
+							"*Thursday*",
+							"«zérsdei»",
+							"jueves"
+						],
+						[
+							"*Friday*",
+							"«fráidei»",
+							"viernes"
+						],
+						[
+							"*Saturday*",
+							"«sáterdei»",
+							"sábado"
+						],
+						[
+							"*Sunday*",
+							"«sándei»",
+							"domingo"
+						]
+					],
+					"note": "En los calendarios de Estados Unidos la semana empieza el domingo. *Saturday* y *Sunday* son el *weekend*."
+				},
+				{
+					"kind": "table",
+					"title": "The months · los meses",
+					"head": [
+						{
+							"text": "month"
+						},
+						{
+							"text": "mes"
+						},
+						{
+							"text": "month"
+						},
+						{
+							"text": "mes"
+						}
+					],
+					"rows": [
+						[
+							"*January*",
+							"enero",
+							"*July*",
+							"julio"
+						],
+						[
+							"*February*",
+							"febrero",
+							"*August*",
+							"agosto"
+						],
+						[
+							"*March*",
+							"marzo",
+							"*September*",
+							"septiembre"
+						],
+						[
+							"*April*",
+							"abril",
+							"*October*",
+							"octubre"
+						],
+						[
+							"*May*",
+							"mayo",
+							"*November*",
+							"noviembre"
+						],
+						[
+							"*June*",
+							"junio",
+							"*December*",
+							"diciembre"
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "The date: first, second, third",
+					"note": "March 5th se lee «March fifth». Casi todos acaban en **-th**.",
+					"rows": [
+						{
+							"a": "1st · 2nd · 3rd",
+							"b": "first · second · third"
+						},
+						{
+							"a": "4th · 5th · 9th",
+							"b": "fourth · fifth · ninth"
+						},
+						{
+							"a": "12th",
+							"b": "twelfth (no *twelveth*)"
+						},
+						{
+							"a": "20th",
+							"b": "twentieth"
+						},
+						{
+							"a": "21st · 22nd · 23rd",
+							"b": "twenty-first · twenty-second · twenty-third"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mayúscula, y el mes primero",
+					"text": "En español *lunes* y *marzo* van con minúscula; en inglés siempre con mayúscula: **Monday**, **March**. Y la fecha empieza por el mes: **3/5 es March 5th**, no el 3 de mayo. Se pregunta *What's the date today?* y se contesta *It's March fifth.*"
+				},
+				{
+					"kind": "pairs",
+					"title": "on or in?",
+					"rows": [
+						{
+							"a": "*on* Monday · *on* March 5th",
+							"b": "un día o una fecha"
+						},
+						{
+							"a": "*in* March · *in* the summer",
+							"b": "un mes o una estación"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My birthday is in",
+						"options": [
+							"May",
+							"may"
+						],
+						"after": ".",
+						"answer": "May"
+					},
+					{
+						"before": "I work",
+						"options": [
+							"on",
+							"in"
+						],
+						"after": "Monday.",
+						"answer": "on"
+					},
+					{
+						"before": "The party is",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "July.",
+						"answer": "in"
+					},
+					{
+						"before": "March 5th is March",
+						"options": [
+							"fifth",
+							"five"
+						],
+						"after": ".",
+						"answer": "fifth"
+					},
+					{
+						"before": "What",
+						"options": [
+							"day",
+							"hour"
+						],
+						"after": "is it today? It's Tuesday.",
+						"answer": "day"
+					},
+					{
+						"before": "In the United States, 3/5 is",
+						"options": [
+							"March 5",
+							"May 3"
+						],
+						"after": ".",
+						"answer": "March 5"
+					}
+				]
+			},
+			"fact": "Estados Unidos escribe la fecha con el mes primero; en la mayor parte de Latinoamérica empieza por el día. Por eso un 3/5 confunde tanto a quien viaja."
+		},
+		{
+			"heading": "Always, usually, never",
+			"subheading": "Cuántas veces haces algo: la palabra va antes del verbo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "How often?",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "cuántas veces"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*always*",
+							"siempre (todas las veces)",
+							"I always get up at seven."
+						],
+						[
+							"*usually*",
+							"normalmente",
+							"I usually have breakfast at eight."
+						],
+						[
+							"*often*",
+							"a menudo",
+							"She often goes to the market."
+						],
+						[
+							"*sometimes*",
+							"a veces",
+							"We sometimes sleep late."
+						],
+						[
+							"*never*",
+							"nunca (ninguna vez)",
+							"Tom never gets up early."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "With most verbs: before the verb",
+					"head": [
+						"quién",
+						"cuántas veces",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "usually"
+								},
+								{
+									"de": "get up"
+								},
+								{
+									"de": "at seven."
+								}
+							],
+							"en": "Normalmente me levanto a las siete."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "often"
+								},
+								{
+									"de": "takes"
+								},
+								{
+									"de": "a shower."
+								}
+							],
+							"en": "Ella a menudo se ducha."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "With am, is, are: after the verb",
+					"head": [
+						"quién",
+						"be",
+						"cuántas veces",
+						"resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "always"
+								},
+								{
+									"de": "late."
+								}
+							],
+							"en": "Tom siempre llega tarde."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "am"
+								},
+								{
+									"de": "never"
+								},
+								{
+									"de": "early."
+								}
+							],
+							"en": "Nunca llego temprano."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "My day",
+					"rows": [
+						{
+							"a": "I *get up* at seven.",
+							"b": "Me levanto a las siete."
+						},
+						{
+							"a": "I *take a shower*.",
+							"b": "Me ducho."
+						},
+						{
+							"a": "I *have breakfast* at eight.",
+							"b": "Desayuno a las ocho."
+						},
+						{
+							"a": "I *go to work* at nine.",
+							"b": "Voy al trabajo a las nueve."
+						},
+						{
+							"a": "I *have lunch* at noon.",
+							"b": "Almuerzo al mediodía."
+						},
+						{
+							"a": "I *go to bed* at eleven.",
+							"b": "Me acuesto a las once."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Never ya es negativo",
+					"text": "En español dices «no voy nunca». En inglés *never* ya es la negación: **I never go**, no *I don't never go*. Y el adverbio no se va al final: mal *I drink always coffee*, bien **I always drink coffee**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la frase correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"always get up",
+							"get always up"
+						],
+						"after": "at six.",
+						"answer": "always get up"
+					},
+					{
+						"before": "She is",
+						"options": [
+							"never",
+							"not never"
+						],
+						"after": "late.",
+						"answer": "never"
+					},
+					{
+						"before": "We",
+						"options": [
+							"sometimes have",
+							"have sometimes"
+						],
+						"after": "lunch at noon.",
+						"answer": "sometimes have"
+					},
+					{
+						"before": "He",
+						"options": [
+							"never eats",
+							"doesn't never eat"
+						],
+						"after": "breakfast.",
+						"answer": "never eats"
+					},
+					{
+						"before": "They",
+						"options": [
+							"are usually",
+							"usually are"
+						],
+						"after": "at home.",
+						"answer": "are usually"
+					},
+					{
+						"before": "I go to the market",
+						"options": [
+							"every Saturday",
+							"in every Saturday"
+						],
+						"after": ".",
+						"answer": "every Saturday"
+					}
+				]
+			},
+			"fact": "En inglés *breakfast*, *lunch* y *dinner* van sin artículo: **I have breakfast**, no *I have a breakfast*."
+		}
+	],
+	"document": {
+		"photo": "b2en12_week_doc",
+		"caption": "A wall calendar",
+		"intro": "Un calendario de pared lleva las citas de todo el mes. Mira el mes y el día de cada cita. *Party* es «fiesta» y *rent* es «renta». Cada columna lleva el día de la semana.",
+		"fact": "En los calendarios de pared de Estados Unidos la primera columna es *Sunday*. Por eso el calendario empieza en domingo y los fines de semana quedan en las dos columnas de los extremos.",
+		"tasks": [
+			{
+				"title": "On which day?",
+				"instruction": "Lee el calendario y escribe el día de la semana de cada cita.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The doctor is on",
+						"after": ".",
+						"answer": "Wednesday"
+					},
+					{
+						"before": "Tom's party is on",
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "The rent is on",
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Omar's birthday is on",
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "English class is on",
+						"after": ".",
+						"answer": "Monday"
+					}
+				]
+			},
+			{
+				"title": "Read the calendar",
+				"instruction": "Rodea lo que dice el calendario.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Omar's birthday is on March",
+						"options": [
+							"5th",
+							"15th"
+						],
+						"after": ".",
+						"answer": "5th"
+					},
+					{
+						"before": "The doctor is at",
+						"options": [
+							"3:30",
+							"3:15"
+						],
+						"after": "p.m.",
+						"answer": "3:30"
+					},
+					{
+						"before": "Tom's party is at",
+						"options": [
+							"7 p.m.",
+							"7 a.m."
+						],
+						"after": ".",
+						"answer": "7 p.m."
+					},
+					{
+						"before": "Ana calls her mom on March",
+						"options": [
+							"27th",
+							"17th"
+						],
+						"after": ".",
+						"answer": "27th"
+					},
+					{
+						"before": "The market is at",
+						"options": [
+							"8 a.m.",
+							"8 p.m."
+						],
+						"after": ".",
+						"answer": "8 a.m."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which day?",
+			"instruction": "Escribe el día de la semana que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Monday, Tuesday, ...",
+					"answer": "Wednesday"
+				},
+				{
+					"prompt": "Wednesday, Thursday, ...",
+					"answer": "Friday"
+				},
+				{
+					"prompt": "Friday, ... , Sunday",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "Saturday and ... are the weekend.",
+					"answer": "Sunday"
+				},
+				{
+					"prompt": "The day after Sunday:",
+					"answer": "Monday"
+				},
+				{
+					"prompt": "The day before Thursday:",
+					"answer": "Wednesday"
+				},
+				{
+					"prompt": "The day before Saturday:",
+					"answer": "Friday"
+				},
+				{
+					"prompt": "The day after Tuesday:",
+					"answer": "Wednesday"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Say the date",
+			"instruction": "Une cada fecha con la frase que la dice.",
+			"kind": "match",
+			"left": [
+				"March 5th",
+				"April 1st",
+				"May 3rd",
+				"June 12th",
+				"July 4th",
+				"August 21st"
+			],
+			"right": [
+				"June twelfth",
+				"August twenty-first",
+				"April first",
+				"July fourth",
+				"March fifth",
+				"May third"
+			],
+			"answers": [
+				4,
+				2,
+				5,
+				0,
+				3,
+				1
+			]
+		},
+		{
+			"title": "On, in or at?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The market is",
+					"options": [
+						"on",
+						"in"
+					],
+					"after": "Saturday.",
+					"answer": "on"
+				},
+				{
+					"before": "My birthday is",
+					"options": [
+						"in",
+						"on"
+					],
+					"after": "May.",
+					"answer": "in"
+				},
+				{
+					"before": "The class is",
+					"options": [
+						"at",
+						"on"
+					],
+					"after": "6 p.m.",
+					"answer": "at"
+				},
+				{
+					"before": "The party is",
+					"options": [
+						"on",
+						"in"
+					],
+					"after": "March 13th.",
+					"answer": "on"
+				},
+				{
+					"before": "I get up",
+					"options": [
+						"in",
+						"at"
+					],
+					"after": "the morning.",
+					"answer": "in"
+				},
+				{
+					"before": "It is cold",
+					"options": [
+						"in",
+						"on"
+					],
+					"after": "the winter.",
+					"answer": "in"
+				},
+				{
+					"before": "We sleep",
+					"options": [
+						"at",
+						"in"
+					],
+					"after": "night.",
+					"answer": "at"
+				},
+				{
+					"before": "The doctor is",
+					"options": [
+						"on",
+						"at"
+					],
+					"after": "Wednesday.",
+					"answer": "on"
+				}
+			]
+		},
+		{
+			"title": "Where does it go?",
+			"instruction": "Rodea la frase correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"I always get up early.",
+						"I get always up early."
+					],
+					"after": "",
+					"answer": "I always get up early."
+				},
+				{
+					"before": "",
+					"options": [
+						"Tom is never late.",
+						"Tom never is late."
+					],
+					"after": "",
+					"answer": "Tom is never late."
+				},
+				{
+					"before": "",
+					"options": [
+						"She often goes to the market.",
+						"She goes often to the market."
+					],
+					"after": "",
+					"answer": "She often goes to the market."
+				},
+				{
+					"before": "",
+					"options": [
+						"We sometimes sleep late.",
+						"We sleep sometimes late."
+					],
+					"after": "",
+					"answer": "We sometimes sleep late."
+				},
+				{
+					"before": "",
+					"options": [
+						"They usually have lunch at noon.",
+						"They have usually lunch at noon."
+					],
+					"after": "",
+					"answer": "They usually have lunch at noon."
+				},
+				{
+					"before": "",
+					"options": [
+						"I am always hungry.",
+						"I always am hungry."
+					],
+					"after": "",
+					"answer": "I am always hungry."
+				}
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe el nombre de cada dibujo, con *a* o *an* si hace falta.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "fruehling",
+					"label": "",
+					"answer": "spring"
+				},
+				{
+					"image": "sommer",
+					"label": "",
+					"answer": "summer"
+				},
+				{
+					"image": "herbst",
+					"label": "",
+					"answer": "fall"
+				},
+				{
+					"image": "winter",
+					"label": "",
+					"answer": "winter"
+				},
+				{
+					"image": "cpd_kalender",
+					"label": "",
+					"answer": "a calendar"
+				},
+				{
+					"image": "blumenstrauss",
+					"label": "",
+					"answer": "a bouquet"
+				},
+				{
+					"image": "honig",
+					"label": "",
+					"answer": "honey"
+				},
+				{
+					"image": "marmelade",
+					"label": "",
+					"answer": "jam"
+				}
+			]
+		},
+		{
+			"title": "A call about a parrot",
+			"instruction": "Escucha la grabación del código: Carlos llama a una clínica veterinaria (es otra historia, con otro calendario y un loro). Escribe cada día, hora o palabra. Ayuda: *clinic* es «clínica», *closed* «cerrado», *closes* «cierra» y *full* «lleno». Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The clinic is closed on",
+					"answer": "Sunday"
+				},
+				{
+					"prompt": "The appointment is on",
+					"answer": "Wednesday"
+				},
+				{
+					"prompt": "Tuesday morning is",
+					"answer": "full"
+				},
+				{
+					"prompt": "Lola is ... years old.",
+					"answer": "9"
+				},
+				{
+					"prompt": "On Saturday the clinic opens at nine and closes at",
+					"answer": "noon"
+				},
+				{
+					"prompt": "Monday to Friday it closes at",
+					"answer": "5"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "monday is a day.",
+					"answer": "Monday is a day."
+				},
+				{
+					"prompt": "My birthday is on May.",
+					"answer": "My birthday is in May."
+				},
+				{
+					"prompt": "I get always up at six.",
+					"answer": "I always get up at six."
+				},
+				{
+					"prompt": "She is late never.",
+					"answer": "She is never late."
+				},
+				{
+					"prompt": "The market is in Saturday.",
+					"answer": "The market is on Saturday."
+				},
+				{
+					"prompt": "March 5th is March five.",
+					"answer": "March 5th is March fifth."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "My day · mi día",
+				"items": [
+					{
+						"de": "wake up",
+						"en": "despertarse",
+						"eg": "I *wake up* at six."
+					},
+					{
+						"de": "brush",
+						"en": "cepillarse",
+						"eg": "I *brush* my teeth."
+					},
+					{
+						"de": "sleep",
+						"en": "dormir",
+						"eg": "Tom *sleeps* late."
+					},
+					{
+						"de": "wash",
+						"en": "lavar(se)",
+						"eg": "I *wash* my hands."
+					},
+					{
+						"de": "go home",
+						"en": "ir a casa",
+						"eg": "I *go home* at five."
+					},
+					{
+						"de": "have dinner",
+						"en": "cenar",
+						"eg": "We *have dinner* at seven."
+					},
+					{
+						"de": "go shopping",
+						"en": "ir de compras",
+						"eg": "We *go shopping* on Saturday."
+					},
+					{
+						"de": "day off",
+						"en": "día libre",
+						"eg": "Sunday is my *day off*."
+					},
+					{
+						"de": "weekday",
+						"en": "día de semana",
+						"eg": "Monday is a *weekday*."
+					}
+				]
+			},
+			{
+				"title": "Time words · palabras de tiempo",
+				"items": [
+					{
+						"de": "once",
+						"en": "una vez",
+						"eg": "I go to the market *once* a week."
+					},
+					{
+						"de": "twice",
+						"en": "dos veces",
+						"eg": "I eat fish *twice* a week."
+					},
+					{
+						"de": "next week",
+						"en": "la semana próxima",
+						"eg": "See you *next week*."
+					},
+					{
+						"de": "tonight",
+						"en": "esta noche",
+						"eg": "We have a party *tonight*."
+					},
+					{
+						"de": "later",
+						"en": "más tarde",
+						"eg": "See you *later*."
+					},
+					{
+						"de": "party",
+						"en": "fiesta",
+						"eg": "The *party* is on Saturday."
+					},
+					{
+						"de": "meeting",
+						"en": "reunión",
+						"eg": "The *meeting* is at nine."
+					},
+					{
+						"de": "dentist",
+						"en": "dentista",
+						"eg": "The *dentist* is on Thursday."
+					},
+					{
+						"de": "plan",
+						"en": "plan",
+						"eg": "I have a *plan* for Sunday."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: wake up · brush · sleep · twice · party · day off.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I",
+					"after": "my teeth every morning.",
+					"answer": "brush"
+				},
+				{
+					"before": "Please",
+					"after": ", Tom! It is seven.",
+					"answer": "wake up"
+				},
+				{
+					"before": "Tom likes to",
+					"after": "late.",
+					"answer": "sleep"
+				},
+				{
+					"before": "I eat fish",
+					"after": "a week.",
+					"answer": "twice"
+				},
+				{
+					"before": "Tom's",
+					"after": "is on Saturday.",
+					"answer": "party"
+				},
+				{
+					"before": "Sunday is my",
+					"after": ". I do not work.",
+					"answer": "day off"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, *at*, *on* e *in* y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "3:15 →",
+					"answer": "a quarter after three"
+				},
+				{
+					"prompt": "7:50 →",
+					"answer": "ten to eight"
+				},
+				{
+					"prompt": "The bank opens ___ 9 a.m. (at / on / in)",
+					"answer": "at"
+				},
+				{
+					"prompt": "I work ___ the morning. (at / on / in)",
+					"answer": "in"
+				},
+				{
+					"prompt": "Ana is from Colombia. She is ...",
+					"answer": "Colombian."
+				},
+				{
+					"prompt": "Two ___ (box)",
+					"answer": "boxes"
+				},
+				{
+					"prompt": "___ lamp is next to me. (This / That)",
+					"answer": "This"
+				},
+				{
+					"prompt": "How much is it? $5 →",
+					"answer": "It is five dollars."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My Saturday",
+			"intro": "Lee cómo Ana cuenta su sábado y escribe cinco frases sobre tu fin de semana: usa *always*, *usually* y *never*.",
+			"model": {
+				"by": "Ana, on Saturday",
+				"de": "On Saturday I get up at seven.\nI usually have breakfast at the market.\nI always buy flowers.\nTom never gets up early.\nHe sleeps late.",
+				"en": "Los sábados me levanto a las siete. Normalmente desayuno en el mercado. Siempre compro flores. Tom nunca se levanta temprano. Duerme hasta tarde."
+			},
+			"task": {
+				"title": "Your Saturday",
+				"instruction": "Cinco frases sobre un día de tu semana.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "On Saturday I",
+						"after": ""
+					},
+					{
+						"before": "I usually",
+						"after": ""
+					},
+					{
+						"before": "I always",
+						"after": ""
+					},
+					{
+						"before": "I never",
+						"after": ""
+					},
+					{
+						"before": "My day off is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "On Saturday I get up at eight. I usually have breakfast at home. I always go to the market. I never work. My day off is Sunday."
+			},
+			"checklist": [
+				"días y meses con mayúscula: *Saturday*, *March*",
+				"*always*, *usually*, *never* antes del verbo, y después de *am*, *is* y *are*",
+				"*on* con un día, *in* con un mes, *at* con una hora"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA de tu semana: qué día haces qué y a qué hora te levantas. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "La llamada a la clínica, ahora con los días: escúchala una vez entera y después apunta cada día de la semana."
+	},
+	"canDo": [
+		"Puedo decir los días y los meses, con mayúscula",
+		"Puedo decir una fecha con el mes primero: March fifth",
+		"Puedo usar on, in y at con días, meses y horas",
+		"Puedo contar mi rutina con always, usually, often, sometimes y never"
+	]
+}

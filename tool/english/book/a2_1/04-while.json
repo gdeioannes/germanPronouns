@@ -1,0 +1,1495 @@
+{
+	"id": "while",
+	"n": 4,
+	"title": "When and while",
+	"subtitle": "Was working y were playing, y when y while para decir qué pasaba cuando ocurrió otra cosa",
+	"world": "Boston Common, Boston",
+	"accent": "blue",
+	"quiz": "en_a2_1_past_continuous",
+	"listenQuiz": "en_a2_1_listen_wallet",
+	"speakQuiz": "en_a2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Park, lost and found, things people carry",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_listen_wallet",
+				"for": "The lost wallet",
+				"note": "Este capítulo no tiene un texto para leer aparte: este ejercicio es de escuchar. Es otra historia de algo perdido, la de Nora y su cartera: escucha y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_past_continuous",
+				"for": "Was working, were playing",
+				"note": "Completa frases con was o were y el verbo con -ing."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_past_simple_continuous",
+				"for": "When and while",
+				"note": "Elige when o while y el tiempo correcto."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_past_simple_continuous",
+				"for": "The lost-and-found notice",
+				"note": "Más frases sobre qué pasaba cuando ocurrió algo."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_past_continuous",
+				"for": "Exercises 1 to 2",
+				"note": "Más práctica de was y were con -ing, con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_past_simple_continuous",
+				"for": "Exercises 3 to 7",
+				"note": "Más práctica de when y while."
+			},
+			{
+				"quiz": "en_a2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Cuenta en voz alta qué estabas haciendo ayer a las ocho."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un parque grande, para la oficina de objetos perdidos y para lo que la gente lleva encima. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the park · en el parque",
+				"items": [
+					{
+						"de": "lawn",
+						"en": "césped",
+						"image": "bk_rasen"
+					},
+					{
+						"de": "leash",
+						"en": "correa (del perro)",
+						"image": "enb_leash"
+					},
+					{
+						"de": "monument",
+						"en": "monumento",
+						"image": "enb_monument"
+					},
+					{
+						"de": "statue",
+						"en": "estatua",
+						"image": "enb_statue"
+					},
+					{
+						"de": "goose",
+						"en": "ganso",
+						"image": "gans"
+					},
+					{
+						"de": "swan",
+						"en": "cisne",
+						"image": "schwan"
+					},
+					{
+						"de": "frog",
+						"en": "rana",
+						"image": "enb_frog"
+					},
+					{
+						"de": "seesaw",
+						"en": "balancín, subibaja",
+						"image": "wippe"
+					},
+					{
+						"de": "sandbox",
+						"en": "cajón de arena",
+						"image": "sandkasten"
+					},
+					{
+						"de": "merry-go-round",
+						"en": "carrusel",
+						"image": "karussell"
+					}
+				]
+			},
+			{
+				"title": "Lost and found · objetos perdidos",
+				"items": [
+					{
+						"de": "lost and found",
+						"en": "objetos perdidos",
+						"image": "enb_lost_and_found"
+					},
+					{
+						"de": "item",
+						"en": "objeto, artículo"
+					},
+					{
+						"de": "glasses",
+						"en": "gafas",
+						"image": "cpd_brille"
+					},
+					{
+						"de": "ring",
+						"en": "anillo",
+						"image": "enb_ring"
+					},
+					{
+						"de": "bracelet",
+						"en": "pulsera",
+						"image": "enb_bracelet"
+					},
+					{
+						"de": "necklace",
+						"en": "collar",
+						"image": "enb_necklace"
+					},
+					{
+						"de": "description",
+						"en": "descripción"
+					},
+					{
+						"de": "reward",
+						"en": "recompensa"
+					},
+					{
+						"de": "lunch box",
+						"en": "fiambrera",
+						"image": "enb_lunch_box"
+					}
+				]
+			},
+			{
+				"title": "Things people carry · lo que se lleva",
+				"items": [
+					{
+						"de": "water bottle",
+						"en": "botella de agua",
+						"image": "enb_water_bottle"
+					},
+					{
+						"de": "thermos",
+						"en": "termo",
+						"image": "enb_thermos"
+					},
+					{
+						"de": "pocket",
+						"en": "bolsillo",
+						"image": "enb_pocket"
+					},
+					{
+						"de": "zipper",
+						"en": "cremallera",
+						"image": "enb_zipper"
+					},
+					{
+						"de": "strap",
+						"en": "correa, tira",
+						"image": "enb_strap"
+					},
+					{
+						"de": "key chain",
+						"en": "llavero",
+						"image": "enb_key_chain"
+					},
+					{
+						"de": "padlock",
+						"en": "candado",
+						"image": "vorhaengeschloss"
+					},
+					{
+						"de": "sticker",
+						"en": "pegatina",
+						"image": "enb_sticker"
+					},
+					{
+						"de": "badge",
+						"en": "insignia, identificación",
+						"image": "enb_badge"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I was sitting on a bench.",
+				"en": "Estaba sentada en un banco."
+			},
+			{
+				"de": "We were walking in the park.",
+				"en": "Caminábamos por el parque."
+			},
+			{
+				"de": "What were you doing? · I was reading.",
+				"en": "¿Qué hacías? · Leía."
+			},
+			{
+				"de": "Was it raining? · No, it wasn't.",
+				"en": "¿Llovía? · No."
+			},
+			{
+				"de": "I was walking when it started to rain.",
+				"en": "Caminaba cuando empezó a llover."
+			},
+			{
+				"de": "I was cooking while he was working.",
+				"en": "Yo cocinaba mientras él trabajaba."
+			},
+			{
+				"de": "Where did you find it? · I found it on a bench.",
+				"en": "¿Dónde lo encontraste? · Lo encontré en un banco."
+			},
+			{
+				"de": "Can you describe it?",
+				"en": "¿Puedes describirlo?"
+			},
+			{
+				"de": "I put my keys in my pocket.",
+				"en": "Puse mis llaves en mi bolsillo."
+			}
+		],
+		"more": "Also in the park · también en el parque"
+	},
+	"opener": {
+		"photo": "b2en21_while_opener",
+		"caption": "A pond in a big park in Boston.",
+		"questions": [
+			"Are there tall buildings behind the trees?",
+			"What color are the trees?",
+			"Are there people in the park?"
+		],
+		"fact": "Boston Common es un parque desde 1634. La ciudad dice que es el parque público más antiguo de Estados Unidos. Hasta 1830 pastaban vacas en él.",
+		"en": {
+			"caption": "Un estanque en un parque grande de Boston.",
+			"questions": [
+				"¿Hay edificios altos detrás de los árboles?",
+				"¿De qué color son los árboles?",
+				"¿Hay gente en el parque?"
+			]
+		},
+		"labels": [
+			{
+				"de": "skyscraper",
+				"x": 86,
+				"y": 29,
+				"side": "left",
+				"en": "rascacielos"
+			},
+			{
+				"de": "high-rise",
+				"x": 56,
+				"y": 40,
+				"en": "edificio alto"
+			},
+			{
+				"de": "lamppost",
+				"x": 50,
+				"y": 60,
+				"en": "farola"
+			},
+			{
+				"de": "shelter",
+				"x": 92,
+				"y": 72,
+				"side": "left",
+				"en": "refugio, cobertizo"
+			},
+			{
+				"de": "table",
+				"x": 80,
+				"y": 82,
+				"side": "left",
+				"en": "mesa"
+			},
+			{
+				"de": "pond",
+				"x": 34,
+				"y": 90,
+				"en": "estanque",
+				"image": "teich"
+			},
+			{
+				"de": "reflection",
+				"x": 70,
+				"y": 90,
+				"side": "left",
+				"en": "reflejo"
+			},
+			{
+				"de": "tree",
+				"x": 24,
+				"y": 52,
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "sky",
+				"x": 60,
+				"y": 12,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 40,
+				"y": 25,
+				"en": "nube",
+				"image": "cpd_wolke"
+			}
+		]
+	},
+	"reading": {
+		"title": "The lost phone",
+		"intro": "Ana, Omar y Ms. Grant pasean por Boston Common. Ana busca su teléfono. *Clerk* es «empleado» y *squirrel* «ardilla».",
+		"photos": [
+			{
+				"photo": "b2en21_while_read1",
+				"caption": "A path with tall trees in the park."
+			},
+			{
+				"photo": "b2en21_while_read2",
+				"caption": "A tree with pink flowers."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Ms. Grant, I can't find my phone!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Where were you sitting?"
+			},
+			{
+				"who": "Ana",
+				"de": "I was sitting on a bench by the pond. I was taking photos of the ducks."
+			},
+			{
+				"who": "Omar",
+				"de": "And I was standing on the bridge. I was talking to the ducks."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Did you put it in your bag?"
+			},
+			{
+				"who": "Ana",
+				"de": "No. I put it on the bench. Then we went to the bridge."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "We can ask at the lost-and-found office."
+			},
+			{
+				"who": "Clerk",
+				"de": "Good morning! Yes, a woman found a phone. She was walking her dog when she saw it on a bench."
+			},
+			{
+				"who": "Ana",
+				"de": "That's mine! Is it OK?"
+			},
+			{
+				"who": "Clerk",
+				"de": "Yes. Next time, don't put it on a bench."
+			},
+			{
+				"who": "Ana",
+				"de": "Look! There is a new photo. A squirrel!"
+			},
+			{
+				"who": "Omar",
+				"de": "It was eating your cookie while your phone was lying on the bench."
+			},
+			{
+				"who": "Ana",
+				"de": "The squirrel took a photo of my cookie!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "That is a very good photo, Ana."
+			}
+		],
+		"en": "Ana: Ms. Grant, ¡no encuentro mi teléfono! · Ms. Grant: ¿Dónde estabas sentada? · Ana: Estaba sentada en un banco junto al estanque. Sacaba fotos de los patos. · Omar: Y yo estaba de pie en el puente. Hablaba con los patos. · Ms. Grant: ¿Lo pusiste en tu bolso? · Ana: No. Lo puse en el banco. Luego fuimos al puente. · Ms. Grant: Podemos preguntar en la oficina de objetos perdidos. · Clerk: ¡Buenos días! Sí, una mujer encontró un teléfono. Paseaba a su perro cuando lo vio en un banco. · Ana: ¡Es mío! ¿Está bien? · Clerk: Sí. La próxima vez, no lo pongas en un banco. · Ana: ¡Mira! Hay una foto nueva. ¡Una ardilla! · Omar: Se comía tu galleta mientras tu teléfono estaba en el banco. · Ana: ¡La ardilla sacó una foto de mi galleta! · Ms. Grant: Es una foto muy buena, Ana.",
+		"fact": "En muchos parques de EE. UU. las ardillas se acercan a la gente. Se acostumbran a las migas, y por eso a veces roban la comida.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana lost her",
+						"options": [
+							"bag",
+							"phone"
+						],
+						"after": ".",
+						"answer": "phone"
+					},
+					{
+						"before": "Ana was sitting by the",
+						"options": [
+							"bridge",
+							"pond"
+						],
+						"after": ".",
+						"answer": "pond"
+					},
+					{
+						"before": "Omar was standing on the",
+						"options": [
+							"bench",
+							"bridge"
+						],
+						"after": ".",
+						"answer": "bridge"
+					},
+					{
+						"before": "A woman found the phone with her",
+						"options": [
+							"dog",
+							"son"
+						],
+						"after": ".",
+						"answer": "dog"
+					},
+					{
+						"before": "The phone was lying on a",
+						"options": [
+							"bench",
+							"table"
+						],
+						"after": ".",
+						"answer": "bench"
+					},
+					{
+						"before": "The squirrel was eating a",
+						"options": [
+							"cookie",
+							"sandwich"
+						],
+						"after": ".",
+						"answer": "cookie"
+					}
+				]
+			},
+			{
+				"title": "Who was doing what?",
+				"instruction": "Une cada principio con su final.",
+				"kind": "match",
+				"left": [
+					"Ana was taking",
+					"Omar was standing",
+					"The woman was walking",
+					"The phone was lying",
+					"The squirrel was eating"
+				],
+				"right": [
+					"her dog.",
+					"a cookie.",
+					"photos of the ducks.",
+					"on the bench.",
+					"on the bridge."
+				],
+				"answers": [
+					2,
+					4,
+					0,
+					3,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Was working, were playing",
+			"subheading": "Para decir qué estaba pasando en un momento del pasado: was o were y el verbo con -ing",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Was or were + -ing",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · he · she · it*",
+							"I **was** sitting",
+							"I **wasn't** sitting",
+							"**Was** she sitting?"
+						],
+						[
+							"*you · we · they*",
+							"We **were** walking",
+							"We **weren't** walking",
+							"**Were** you walking?"
+						]
+					],
+					"note": "Dos piezas: **was/were** + el verbo con **-ing**. Respuesta corta: *Yes, I was. · No, we weren't.*"
+				},
+				{
+					"kind": "table",
+					"title": "Spelling with -ing",
+					"head": [
+						{
+							"text": "regla"
+						},
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "+ -ing"
+						}
+					],
+					"rows": [
+						[
+							"normal",
+							"*play · walk*",
+							"playing · walking"
+						],
+						[
+							"quita la **e**",
+							"*make · take*",
+							"making · taking"
+						],
+						[
+							"duplica la consonante",
+							"*sit · swim · run*",
+							"sitting · swimming · running"
+						],
+						[
+							"**ie** → **y**",
+							"*lie*",
+							"lying"
+						]
+					],
+					"note": "Un verbo corto con una vocal y una consonante duplica la consonante: *sit → sitting*."
+				},
+				{
+					"kind": "pairs",
+					"title": "What was happening?",
+					"rows": [
+						{
+							"a": "I was reading a book.",
+							"b": "Leía un libro."
+						},
+						{
+							"a": "They were playing in the sandbox.",
+							"b": "Jugaban en el cajón de arena."
+						},
+						{
+							"a": "What were you doing?",
+							"b": "¿Qué hacías?"
+						},
+						{
+							"a": "It wasn't raining.",
+							"b": "No llovía."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No todos los verbos llevan -ing",
+					"text": "Con los verbos de estado no se usa -ing: *I knew the answer*, no *I was knowing*. Con *like* y *want* pasa igual: *I wanted tea*. Y no olvides **was/were**: mal *I sitting*, *we walking*; bien **I was sitting**, **we were walking**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "sitting on a bench.",
+						"answer": "was"
+					},
+					{
+						"before": "They",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "playing in the park.",
+						"answer": "were"
+					},
+					{
+						"before": "She was",
+						"options": [
+							"takeing",
+							"taking"
+						],
+						"after": "photos.",
+						"answer": "taking"
+					},
+					{
+						"before": "We were",
+						"options": [
+							"swiming",
+							"swimming"
+						],
+						"after": "in the pond.",
+						"answer": "swimming"
+					},
+					{
+						"before": "",
+						"options": [
+							"Was",
+							"Were"
+						],
+						"after": "you walking your dog?",
+						"answer": "Were"
+					},
+					{
+						"before": "It",
+						"options": [
+							"didn't",
+							"wasn't"
+						],
+						"after": "raining.",
+						"answer": "wasn't"
+					}
+				]
+			},
+			"fact": "En inglés hablado, *was* se pronuncia casi «uos» muy flojo y *were* casi «uer»: *I was walking* suena «ai uos uókin». Escucha el ritmo en el audio del capítulo."
+		},
+		{
+			"heading": "When and while",
+			"subheading": "Una acción larga (was -ing) y una corta que la interrumpe (el pasado simple)",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Long action and short event",
+					"head": [
+						{
+							"text": "acción larga"
+						},
+						{
+							"text": "acción corta"
+						},
+						{
+							"text": "palabra"
+						}
+					],
+					"rows": [
+						[
+							"I **was walking** home",
+							"it **started** to rain",
+							"*when*"
+						],
+						[
+							"She **was walking** her dog",
+							"she **saw** a phone",
+							"*when*"
+						],
+						[
+							"I **was cooking**",
+							"he **was working**",
+							"*while*"
+						]
+					],
+					"note": "La acción larga va con **was/were + -ing**, la corta con el **pasado simple**. **While** + acción larga; **when** + acción corta."
+				},
+				{
+					"kind": "pairs",
+					"title": "Both orders",
+					"note": "Si la frase empieza con when o while, va una coma en el medio.",
+					"rows": [
+						{
+							"a": "I was reading when you called.",
+							"b": "Leía cuando llamaste."
+						},
+						{
+							"a": "When you called, I was reading.",
+							"b": "Cuando llamaste, leía."
+						},
+						{
+							"a": "While I was walking, I found a ring.",
+							"b": "Mientras caminaba, encontré un anillo."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Dos acciones largas",
+					"text": "Si las dos duran, las dos llevan -ing: **I was cooking while he was working**. Si una interrumpe, la que interrumpe va en pasado simple: **I was cooking when he called**."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No mezcles",
+					"text": "Mal: *I was finding a ring*, *I was walking while it started to rain*. Bien: **I was walking when it started to rain.** **While I was walking, I found a ring.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I was walking",
+						"options": [
+							"when",
+							"while"
+						],
+						"after": "it started to rain.",
+						"answer": "when"
+					},
+					{
+						"before": "She was reading",
+						"options": [
+							"when",
+							"while"
+						],
+						"after": "he was cooking.",
+						"answer": "while"
+					},
+					{
+						"before": "When Ana called, I",
+						"options": [
+							"read",
+							"was reading"
+						],
+						"after": "a book.",
+						"answer": "was reading"
+					},
+					{
+						"before": "I was walking when I",
+						"options": [
+							"found",
+							"was finding"
+						],
+						"after": "a wallet.",
+						"answer": "found"
+					},
+					{
+						"before": "While we",
+						"options": [
+							"walked",
+							"were walking"
+						],
+						"after": ", it rained.",
+						"answer": "were walking"
+					},
+					{
+						"before": "He was sleeping when Tom",
+						"options": [
+							"called",
+							"was calling"
+						],
+						"after": ".",
+						"answer": "called"
+					}
+				]
+			},
+			"fact": "La palabra *while* también se dice *as* en textos escritos: *As I was walking, I found a ring*. A veces oirás *when* con una acción larga (*When I was young…*); en este libro usa *while* para la acción larga, y así no te equivocas."
+		}
+	],
+	"document": {
+		"photo": "b2en21_while_doc",
+		"caption": "A lost-and-found notice",
+		"intro": "Una oficina de objetos perdidos pone una lista de lo que encontró. Esta es inventada. *Found* es «encontrado», *near* «cerca de», *playground* «parque infantil», *silver* «plateado» y *gold* «dorado». *Visitor Center* es el centro de visitantes.",
+		"fact": "En Estados Unidos las oficinas de objetos perdidos guardan las cosas pocas semanas. Después las dan a una organización.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Where did they find it?",
+				"instruction": "Lee el aviso y escribe el lugar.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "They found the water bottle on a",
+						"after": ".",
+						"answer": "bench"
+					},
+					{
+						"before": "They found the key chain near the",
+						"after": ".",
+						"answer": "bridge"
+					},
+					{
+						"before": "They found the glasses on the",
+						"after": ".",
+						"answer": "lawn"
+					},
+					{
+						"before": "They found the umbrella at the",
+						"after": ".",
+						"answer": "playground"
+					},
+					{
+						"before": "They found the ring near the",
+						"after": ".",
+						"answer": "pond"
+					}
+				]
+			},
+			{
+				"title": "Read the notice",
+				"instruction": "Rodea lo que dice el aviso.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The office opens at",
+						"options": [
+							"10:00",
+							"9:00"
+						],
+						"after": ".",
+						"answer": "9:00"
+					},
+					{
+						"before": "The water bottle is",
+						"options": [
+							"blue",
+							"green"
+						],
+						"after": ".",
+						"answer": "blue"
+					},
+					{
+						"before": "The glasses are",
+						"options": [
+							"black",
+							"brown"
+						],
+						"after": ".",
+						"answer": "black"
+					},
+					{
+						"before": "The ring was found on",
+						"options": [
+							"Friday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "To get an item, you need a",
+						"options": [
+							"description",
+							"reward"
+						],
+						"after": ".",
+						"answer": "description"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Was or were?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ms. Grant",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "talking to Ana.",
+					"answer": "was"
+				},
+				{
+					"before": "We",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "walking by the pond.",
+					"answer": "were"
+				},
+				{
+					"before": "She",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "taking photos.",
+					"answer": "was"
+				},
+				{
+					"before": "The ducks",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "swimming.",
+					"answer": "were"
+				},
+				{
+					"before": "",
+					"options": [
+						"Was",
+						"Were"
+					],
+					"after": "you reading?",
+					"answer": "Were"
+				},
+				{
+					"before": "He",
+					"options": [
+						"wasn't",
+						"weren't"
+					],
+					"after": "working.",
+					"answer": "wasn't"
+				},
+				{
+					"before": "They",
+					"options": [
+						"wasn't",
+						"weren't"
+					],
+					"after": "playing.",
+					"answer": "weren't"
+				},
+				{
+					"before": "What",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "she doing?",
+					"answer": "was"
+				}
+			]
+		},
+		{
+			"title": "With -ing",
+			"instruction": "Escribe *was/were* y el verbo con -ing (el verbo va entre paréntesis).",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana",
+					"after": "photos of the ducks. (take)",
+					"answer": "was taking"
+				},
+				{
+					"before": "Omar",
+					"after": "on the bridge. (stand)",
+					"answer": "was standing"
+				},
+				{
+					"before": "The children",
+					"after": "in the sandbox. (play)",
+					"answer": "were playing"
+				},
+				{
+					"before": "A woman",
+					"after": "her dog. (walk)",
+					"answer": "was walking"
+				},
+				{
+					"before": "We",
+					"after": "in the pond. (swim)",
+					"answer": "were swimming"
+				},
+				{
+					"before": "I",
+					"after": "on the lawn. (sit)",
+					"answer": "was sitting"
+				},
+				{
+					"before": "It",
+					"after": "at four. (rain)",
+					"answer": "was raining"
+				}
+			]
+		},
+		{
+			"title": "When or while?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Omar was standing on the bridge",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "a duck came.",
+					"answer": "when"
+				},
+				{
+					"before": "Ana was taking photos",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "Omar was talking.",
+					"answer": "while"
+				},
+				{
+					"before": "I found a ring",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "I was walking.",
+					"answer": "while"
+				},
+				{
+					"before": "They were eating",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "it rained.",
+					"answer": "when"
+				},
+				{
+					"before": "",
+					"options": [
+						"When",
+						"While"
+					],
+					"after": "I was sitting there, a squirrel came.",
+					"answer": "While"
+				},
+				{
+					"before": "We saw a frog",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "we were walking.",
+					"answer": "while"
+				},
+				{
+					"before": "I was cooking",
+					"options": [
+						"when",
+						"while"
+					],
+					"after": "you called.",
+					"answer": "when"
+				}
+			]
+		},
+		{
+			"title": "What happened?",
+			"instruction": "Une cada principio con su final. Piensa qué encaja mejor.",
+			"kind": "match",
+			"left": [
+				"I was walking home when",
+				"She was reading a book when",
+				"They were swimming in the pond when",
+				"He was cooking dinner when",
+				"We were sitting on the lawn when",
+				"Ana was looking at the ground when"
+			],
+			"right": [
+				"the lights went out.",
+				"she found a ring.",
+				"a squirrel jumped.",
+				"Tom called.",
+				"a goose came.",
+				"it started to rain."
+			],
+			"answers": [
+				5,
+				3,
+				4,
+				0,
+				2,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "gans",
+					"label": "",
+					"answer": "a goose"
+				},
+				{
+					"image": "schwan",
+					"label": "",
+					"answer": "a swan"
+				},
+				{
+					"image": "wippe",
+					"label": "",
+					"answer": "a seesaw"
+				},
+				{
+					"image": "sandkasten",
+					"label": "",
+					"answer": "a sandbox"
+				},
+				{
+					"image": "karussell",
+					"label": "",
+					"answer": "a merry-go-round"
+				},
+				{
+					"image": "vorhaengeschloss",
+					"label": "",
+					"answer": "a padlock"
+				},
+				{
+					"image": "teich",
+					"label": "",
+					"answer": "a pond"
+				}
+			]
+		},
+		{
+			"title": "What was happening?",
+			"instruction": "Escucha la grabación del código. Es otra historia, con otras personas: Nora y Sam, no Ana. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Last night Nora was ___ home. (walk)",
+					"answer": "walking"
+				},
+				{
+					"prompt": "She found a wallet on a ___.",
+					"answer": "bench"
+				},
+				{
+					"prompt": "There was about ___ dollars. (a number)",
+					"answer": "sixty"
+				},
+				{
+					"prompt": "When Nora called the number, she was making ___.",
+					"answer": "tea"
+				},
+				{
+					"prompt": "The man lived ten ___ away.",
+					"answer": "minutes"
+				},
+				{
+					"prompt": "Mr. Hayes was the new ___.",
+					"answer": "boss"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "She walking in the park.",
+					"answer": "She was walking in the park."
+				},
+				{
+					"prompt": "Were Omar standing on the bridge?",
+					"answer": "Was Omar standing on the bridge?"
+				},
+				{
+					"prompt": "He was runing in the park.",
+					"answer": "He was running in the park."
+				},
+				{
+					"prompt": "We were eating while it started to rain.",
+					"answer": "We were eating when it started to rain."
+				},
+				{
+					"prompt": "Omar was stand on the bridge.",
+					"answer": "Omar was standing on the bridge."
+				},
+				{
+					"prompt": "When it rained, we was sitting.",
+					"answer": "When it rained, we were sitting."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "drop",
+						"en": "dejar caer",
+						"eg": "I *dropped* my phone."
+					},
+					{
+						"de": "search",
+						"en": "buscar",
+						"eg": "We *searched* the whole park."
+					},
+					{
+						"de": "describe",
+						"en": "describir",
+						"eg": "Can you *describe* it?"
+					},
+					{
+						"de": "belong",
+						"en": "pertenecer",
+						"eg": "It *belongs* to Ana."
+					},
+					{
+						"de": "borrow",
+						"en": "pedir prestado",
+						"eg": "Omar *borrowed* a pen from Ana."
+					},
+					{
+						"de": "chase",
+						"en": "perseguir",
+						"eg": "The dog *chased* a squirrel."
+					},
+					{
+						"de": "feed",
+						"en": "dar de comer",
+						"eg": "Children *feed* the ducks."
+					},
+					{
+						"de": "bark",
+						"en": "ladrar",
+						"eg": "The dog *barked* at the squirrel."
+					}
+				]
+			},
+			{
+				"title": "In the park · en el parque",
+				"items": [
+					{
+						"de": "puppy",
+						"en": "cachorro",
+						"eg": "A *puppy* played on the lawn."
+					},
+					{
+						"de": "bubble",
+						"en": "burbuja",
+						"eg": "The children made *bubbles*."
+					},
+					{
+						"de": "cyclist",
+						"en": "ciclista",
+						"eg": "A *cyclist* stopped at the corner."
+					},
+					{
+						"de": "ground",
+						"en": "suelo",
+						"eg": "My phone is on the *ground*."
+					},
+					{
+						"de": "gravel",
+						"en": "grava",
+						"eg": "We walked on the *gravel* path."
+					},
+					{
+						"de": "muddy",
+						"en": "lleno de barro",
+						"eg": "The path was *muddy*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "right away",
+						"en": "enseguida",
+						"eg": "I looked for it *right away*."
+					},
+					{
+						"de": "everywhere",
+						"en": "en todas partes",
+						"eg": "We searched *everywhere*."
+					},
+					{
+						"de": "nearby",
+						"en": "cerca",
+						"eg": "A woman was *nearby*."
+					},
+					{
+						"de": "mine",
+						"en": "mío",
+						"eg": "That phone is *mine*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: dropped · searched · described · borrowed · right away · mine.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I",
+					"after": "my phone on the path.",
+					"answer": "dropped"
+				},
+				{
+					"before": "We",
+					"after": "the whole park.",
+					"answer": "searched"
+				},
+				{
+					"before": "Ana",
+					"after": "her phone to the clerk.",
+					"answer": "described"
+				},
+				{
+					"before": "Omar",
+					"after": "a pen from Ana.",
+					"answer": "borrowed"
+				},
+				{
+					"before": "I dropped my wallet. I looked for it",
+					"after": ".",
+					"answer": "right away"
+				},
+				{
+					"before": "Is this your phone? – Yes, it is",
+					"after": ".",
+					"answer": "mine"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores de este libro: *was, were*, el pasado y *didn't*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Last year we ___ in Boston. (be, we)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Ana ___ a note. (write)",
+					"answer": "wrote"
+				},
+				{
+					"prompt": "Ben ___ to the park. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "Tom didn't ___ the parade. (see)",
+					"answer": "see"
+				},
+				{
+					"prompt": "Did you ___ the phone? (find)",
+					"answer": "find"
+				},
+				{
+					"prompt": "I called Ana two days ___.",
+					"answer": "ago"
+				},
+				{
+					"prompt": "Omar ___ to the guide. (listen)",
+					"answer": "listened"
+				},
+				{
+					"prompt": "In *cooked*, the -ed sounds like t, d or id?",
+					"answer": "t"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The lost phone",
+			"intro": "Lee la nota de Ana para el empleado y escribe cinco frases sobre algo que perdiste, o que viste perder, real o inventado.",
+			"model": {
+				"by": "Ana, to the clerk",
+				"de": "I lost my phone on Tuesday.\nI was sitting by the pond.\nI was taking photos of the ducks.\nWhile I was talking to Omar, I put it on the bench.\nIt is black, and it has a green sticker.",
+				"en": "Perdí mi teléfono el martes. Estaba sentada junto al estanque. Sacaba fotos de los patos. Mientras hablaba con Omar, lo puse en el banco. Es negro y tiene una pegatina verde."
+			},
+			"task": {
+				"title": "Your note",
+				"instruction": "Cinco frases: qué perdiste y cuándo, dónde estabas, qué hacías, qué pasó mientras hacías algo, cómo es.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I lost",
+						"after": ""
+					},
+					{
+						"before": "I was",
+						"after": ""
+					},
+					{
+						"before": "I was",
+						"after": ""
+					},
+					{
+						"before": "While I was",
+						"after": ""
+					},
+					{
+						"before": "It is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I lost my keys on Friday. I was sitting in the park. I was reading a book. While I was reading, I put them on the bench. They are silver, and they have a red key chain."
+			},
+			"checklist": [
+				"*was/were* + -ing: *I was sitting* (nunca *I sitting*)",
+				"*when* con la acción corta, *while* con la larga: *While I was reading, I put it down*",
+				"una coma si la frase empieza con *when* o *while*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta qué estabas haciendo ayer a las ocho de la noche, y qué pasó mientras lo hacías: I was cooking when… Cinco minutos."
+	},
+	"listen": {
+		"intro": "Nora le cuenta a Sam cómo encontró una cartera: escúchala una vez entera y después contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo decir qué estaba haciendo: I was sitting, they were playing",
+		"Puedo preguntar y contestar: What were you doing? Were you reading?",
+		"Puedo contar qué pasó mientras hacía algo: I was walking when it rained",
+		"Puedo describir un objeto perdido en pocas frases"
+	]
+}

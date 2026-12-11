@@ -2217,6 +2217,8 @@ export const AR: Record<string, string> = {
 		"تخطَّ الباقي واختر مستواك",
 	"Your data is downloading.":
 		"بياناتك قيد التنزيل.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"تُمسح دورة {course} فقط. دورتك الأخرى تحتفظ بكل شيء.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"مُسح التقدّم. ذهبت كل الدرجات والسلاسل والميداليات.",
 	"The language the site explains German in. Every level is open in every language; under each name you see which levels are explained in it.":
@@ -2308,6 +2310,9 @@ export const AR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"ما حفظته لتعود إليه. في أي تمرين، اضغط «تثبيت» في الأعلى لتحفظ التمرين كله أو السؤال الظاهر على الشاشة.",
 	"Unpinned.": "أُلغي التثبيت.",
+	"{course} it is.": "اخترت {course}.",
+	"Your {course} pins": "مثبّتاتك في {course}",
+	"{n} in {course}": "{n} في {course}",
 	"Undo": "تراجع",
 	"Pinned again.": "ثُبّت من جديد.",
 	"Nothing pinned yet": "لا شيء مثبّت بعد",
@@ -3694,4 +3699,7 @@ export const AR: Record<string, string> = {
 		"كانت هذه جملة مختلفة. اسمعها مرة أخرى.",
 	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
 		"الميكروفون بجانب السطر أو بطاقة الكلمة يستمع إليك وأنت تقول الجملة. إذا كان متصفحك يفهم الكلام، تعود الكلمات معلَّمة: عادية إذا وصلت، ومسطَّرة إذا خرجت مختلفة، وكل كلمة تُنطق وحدها عند الضغط عليها. تُسجَّل محاولتك أيضًا، فتسمع النموذج ثم نفسك. لا شيء يخرج من جهازك.",
+	"Text {n}": "النص {n}",
+	"Text": "النص",
+	"Slower": "أبطأ",
 };

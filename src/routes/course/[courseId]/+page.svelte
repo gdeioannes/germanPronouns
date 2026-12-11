@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
-	import { breadcrumbLd, clip, courseLd } from '$lib/seo';
+	import { ENGLISH_IMAGE, ENGLISH_IMAGE_ALT, breadcrumbLd, clip, courseLd } from '$lib/seo';
 	// The course home: a swipe deck of exercises dealt from the learner's level
 	// and progress (the main event), a progress ring, and — folded away below —
 	// the full CEFR ladder for anyone who wants to browse rather than be dealt.
@@ -17,6 +17,8 @@
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { storage } from '$lib/services/storage';
+	import { learning } from '$lib/domain/learning';
+	import { myCourses } from '$lib/state/courses.svelte';
 	import { START_CHOSEN } from '$lib/domain/placement';
 	import { Tween } from 'svelte/motion';
 	import { cubicOut } from 'svelte/easing';
@@ -31,28 +33,40 @@
 	import type { QuizSummary } from '$lib/content/types';
 	import type { PageData } from './$types';
 	import { track } from '$lib/services/analytics';
-	import { BOOKS } from '$lib/content/books';
+	import { bookEntry } from '$lib/content/books';
 	import { t } from '$lib/i18n/t';
 	import { lang } from '$lib/i18n/lang.svelte';
 
 	// Each level's book (Book v2): opens the book to read, with download and print there.
-	const levelBook = (level: string) => BOOKS.find((b) => b.level === level) ?? null;
+	const levelBook = (level: string) => bookEntry(course.id, level) ?? null;
 
 	let { data }: { data: PageData } = $props();
 	// Every level is dealt in every language: A1–A2 come translated, B1–C2 as
 	// they are (German explanations, English button).
 	const course = $derived(data.course);
+	const taught = $derived(learning(course.id));
 
 	// Loading runs on mount, not in an $effect: hydrateStats both reads and
 	// writes the per-quiz stats state, so inside an effect each quiz it loaded
 	// would invalidate the effect and re-enter it — an update-depth crash that
 	// takes the whole page down. onMount has no reactive dependencies at all.
 	onMount(async () => {
+		// Opening a course makes it the one the home page and the bar lead to,
+		// except for a look at another course by someone in the middle of theirs:
+		// a learner with progress in their course and none here keeps their
+		// course (the picker and Settings still change it on purpose).
+		await myCourses.load();
+		const mine = myCourses.active;
+		if (course.id === mine || (await progress.hasProgressIn(course.id)) || !(await progress.hasProgressIn(mine))) {
+			void myCourses.pick(course.id, 'course');
+		}
 		// First session, nothing chosen: ask where to start before dealing A1.1.
+		// (The German course only: the English one starts at its first cards.)
 		if (
+			taught.code === 'de' &&
 			!(await storage.get(START_CHOSEN)) &&
 			!(await storage.get('deck_level')) &&
-			!(await progress.hasAnyProgress())
+			!(await progress.hasProgressIn(course.id))
 		) {
 			void goto('/start', { replaceState: true });
 			return;
@@ -110,13 +124,19 @@
 </script>
 
 <Seo
-	title={lang.limited
+	title={taught.code === 'en'
+		? `Inglés A1–A2: ${course.quizzes.length} ejercicios gratis con audio | Language Quiz`
+		: lang.limited
 		? t('German A1–C2: {n} free exercises with audio | Language Quiz', { n: course.quizzes.length })
 		: `${course.name}: ${course.quizzes.length} free exercises with audio | Language Quiz`}
-	description={lang.limited
+	description={taught.code === 'en'
+		? `Ejercicios de inglés gratis, A1 y A2, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, ${course.quizzes.length} en total. Sin registro.`
+		: lang.limited
 		? t('Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.', { n: course.quizzes.length })
-		: clip(`${course.tagline}. ${course.quizzes.length} free interactive German exercises — grammar, reading, listening, dictation and speaking, with audio. No sign-up.`)}
+		: clip(`${course.tagline}. ${course.quizzes.length} free interactive ${taught.name} exercises — grammar, reading, listening, dictation and speaking, with audio. No sign-up.`)}
 	path="/course/{course.id}"
+	image={taught.code === 'en' ? ENGLISH_IMAGE : undefined}
+	imageAlt={taught.code === 'en' ? ENGLISH_IMAGE_ALT : undefined}
 	jsonLd={[
 		breadcrumbLd([
 			{ name: 'Home', path: '/' },
@@ -174,7 +194,7 @@
 	     waved it away. It carries its own sign-in sheet. -->
 	<AccountStrip />
 	<!-- Where the reader is in the printed book, once a page code has been opened. -->
-	<BookStrip courseHref="/course/{course.id}" />
+	{#if taught.code === 'de' || taught.code === 'en'}<BookStrip courseHref="/course/{course.id}" courseId={course.id} />{/if}
 </main>
 
 <SiteFooter compact />

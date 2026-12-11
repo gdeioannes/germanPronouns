@@ -2019,6 +2019,8 @@ export const TR: Record<string, string> = {
 		"Fotoğraf: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Verilerin indiriliyor.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Yalnızca {course} kursunuz silinir. Diğer kursunuzda her şey kalır.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"İlerleme silindi. Bütün puanlar, seriler ve madalyalar gitti.",
 	"Answer checking":
@@ -2108,6 +2110,9 @@ export const TR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Geri dönmek için kaydettiklerin. Herhangi bir alıştırmada üstteki Sabitle'ye dokun; alıştırmanın tamamını ya da ekrandaki soruyu kaydet.",
 	"Unpinned.": "Sabitleme kaldırıldı.",
+	"{course} it is.": "{course} seçildi.",
+	"Your {course} pins": "{course} sabitlemelerin",
+	"{n} in {course}": "{course} kursunda {n}",
 	"Undo": "Geri al",
 	"Pinned again.": "Yeniden sabitlendi.",
 	"Nothing pinned yet": "Henüz sabitlenen bir şey yok",
@@ -3413,4 +3418,7 @@ export const TR: Record<string, string> = {
 		"Bu başka bir cümleydi. Tekrar dinle.",
 	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
 		"Bir satırın veya kelime kartının yanındaki mikrofon, sen söylerken dinler. Tarayıcın konuşmayı anlıyorsa kelimeler işaretli geri gelir: yerine oturanlar düz, farklı çıkanlar altı çizili; her birine dokununca tek başına çalınır. Denemen ayrıca kaydedilir, böylece önce örneği, sonra kendini dinleyebilirsin. Hiçbir şey cihazından çıkmaz.",
+	"Text {n}": "Metin {n}",
+	"Text": "Metin",
+	"Slower": "Daha yavaş",
 };

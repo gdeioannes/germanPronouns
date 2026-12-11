@@ -1,0 +1,1659 @@
+{
+	"id": "family",
+	"n": 5,
+	"title": "My family",
+	"subtitle": "Quién es quién en la cena de Acción de Gracias: have y has, my, your, his, her y el 's",
+	"world": "A Thanksgiving table in Ewing, New Jersey",
+	"accent": "terracotta",
+	"quiz": "en_a1_1_family",
+	"listenQuiz": "en_a1_1_listen_yardsale",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_family",
+				"for": "The family · At the table",
+				"note": "Las palabras de la familia y el 's: mother, father, my sister's car. Escribe y revisa la regla."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_read_thanksgiving",
+				"for": "Ana's first Thanksgiving",
+				"note": "Otra cena de Acción de Gracias, la de Maya y su familia: lee la historia y contesta las preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_have",
+				"for": "Have and has",
+				"note": "Elige have o has para cada persona. La edad se dice con to be, no con have."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_possessives",
+				"for": "My, your, his, her",
+				"note": "Mira quién es el dueño y elige el posesivo."
+			},
+			{
+				"quiz": "en_a1_1_family",
+				"for": "Ana's family tree",
+				"note": "De quién es qué: el dueño va delante con 's."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_dictation",
+				"for": "The Thanksgiving invitation",
+				"note": "Escucha un texto corto sobre la familia y escríbelo letra por letra."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_have",
+				"for": "Exercises 1 and 3 · Have or has?",
+				"note": "Más frases con have y has, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_possessives",
+				"for": "Exercises 4 and 7 · Whose is it?",
+				"note": "Más posesivos para elegir, y el 's de los dueños."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla de tu familia con una IA, como en una fiesta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta palabras para una mesa llena de gente: la familia, lo que hay sobre la mesa y la comida. Tapa el español y di cada palabra en voz alta. Las de la mesa están pegadas a la foto.",
+		"groups": [
+			{
+				"title": "The family · la familia",
+				"items": [
+					{
+						"de": "family",
+						"en": "familia",
+						"image": "familie"
+					},
+					{
+						"de": "mother",
+						"en": "madre",
+						"image": "mutter"
+					},
+					{
+						"de": "father",
+						"en": "padre",
+						"image": "vater"
+					},
+					{
+						"de": "parents",
+						"en": "padres",
+						"image": "eltern"
+					},
+					{
+						"de": "brother",
+						"en": "hermano",
+						"image": "bruder"
+					},
+					{
+						"de": "sister",
+						"en": "hermana",
+						"image": "schwester"
+					},
+					{
+						"de": "son",
+						"en": "hijo",
+						"image": "sohn"
+					},
+					{
+						"de": "daughter",
+						"en": "hija",
+						"image": "tochter"
+					},
+					{
+						"de": "grandmother",
+						"en": "abuela",
+						"image": "grossmutter"
+					},
+					{
+						"de": "grandfather",
+						"en": "abuelo",
+						"image": "grossvater"
+					},
+					{
+						"de": "aunt",
+						"en": "tía",
+						"image": "tante"
+					},
+					{
+						"de": "uncle",
+						"en": "tío",
+						"image": "onkel"
+					},
+					{
+						"de": "cousin",
+						"en": "primo, prima"
+					},
+					{
+						"de": "baby",
+						"en": "bebé",
+						"image": "baby"
+					},
+					{
+						"de": "child",
+						"pl": "children",
+						"en": "niño, niña, hijo",
+						"image": "kind"
+					}
+				]
+			},
+			{
+				"title": "At the table · en la mesa",
+				"items": [
+					{
+						"de": "fork",
+						"en": "tenedor",
+						"image": "gabel"
+					},
+					{
+						"de": "knife",
+						"en": "cuchillo",
+						"image": "enb_knife"
+					},
+					{
+						"de": "spoon",
+						"en": "cuchara",
+						"image": "loeffel"
+					},
+					{
+						"de": "bowl",
+						"en": "tazón, plato hondo",
+						"image": "enb_bowl"
+					},
+					{
+						"de": "napkin",
+						"en": "servilleta",
+						"image": "enb_napkin"
+					},
+					{
+						"de": "tablecloth",
+						"en": "mantel",
+						"image": "enb_tablecloth"
+					},
+					{
+						"de": "jar",
+						"en": "frasco",
+						"image": "cpd_einmachglas"
+					}
+				]
+			},
+			{
+				"title": "The dinner · la cena",
+				"items": [
+					{
+						"de": "turkey",
+						"en": "pavo",
+						"image": "enb_turkey"
+					},
+					{
+						"de": "pie",
+						"en": "pastel, tarta",
+						"image": "apfelkuchen"
+					},
+					{
+						"de": "salad",
+						"en": "ensalada",
+						"image": "salat"
+					},
+					{
+						"de": "bread",
+						"en": "pan",
+						"image": "brot"
+					},
+					{
+						"de": "butter",
+						"en": "mantequilla",
+						"image": "butter"
+					},
+					{
+						"de": "potato",
+						"en": "papa",
+						"image": "cp_markt_kartoffeln"
+					},
+					{
+						"de": "peas",
+						"en": "chícharos, arvejas",
+						"image": "enb_peas"
+					},
+					{
+						"de": "corn",
+						"en": "maíz, elote",
+						"image": "enb_corn"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "This is my family.",
+				"en": "Esta es mi familia."
+			},
+			{
+				"de": "I have a brother and a sister.",
+				"en": "Tengo un hermano y una hermana."
+			},
+			{
+				"de": "She has a baby.",
+				"en": "Ella tiene un bebé."
+			},
+			{
+				"de": "My mother has a sister.",
+				"en": "Mi madre tiene una hermana."
+			},
+			{
+				"de": "Ana's mother",
+				"en": "la madre de Ana"
+			},
+			{
+				"de": "my parents' house",
+				"en": "la casa de mis padres"
+			},
+			{
+				"de": "Is your family big?",
+				"en": "¿Es grande tu familia?"
+			},
+			{
+				"de": "a big family · a small family",
+				"en": "una familia grande · una familia pequeña"
+			},
+			{
+				"de": "Happy Thanksgiving!",
+				"en": "¡Feliz Día de Acción de Gracias!"
+			},
+			{
+				"de": "Thanksgiving dinner",
+				"en": "la cena de Acción de Gracias"
+			},
+			{
+				"de": "I am nineteen.",
+				"en": "Tengo diecinueve años."
+			},
+			{
+				"de": "Hello, everybody!",
+				"en": "¡Hola a todos!"
+			}
+		],
+		"more": "Also on the table · también en la mesa"
+	},
+	"opener": {
+		"photo": "b2en11_family_opener",
+		"caption": "A Thanksgiving table: it has plates, forks, cups, bowls and pie.",
+		"questions": [
+			"What is this? (the pie)",
+			"What are these? (the forks)",
+			"Is this a Thanksgiving dinner?"
+		],
+		"fact": "Thanksgiving, el Día de Acción de Gracias, es el cuarto jueves de noviembre y el plato clásico es el pavo. La mesa de la foto está en Ewing, en Nueva Jersey.",
+		"en": {
+			"caption": "Una mesa de Acción de Gracias: tiene platos, tenedores, vasos, tazones y pastel.",
+			"questions": [
+				"¿Qué es esto? (el pastel)",
+				"¿Qué son estos? (los tenedores)",
+				"¿Es esta una cena de Acción de Gracias?"
+			]
+		},
+		"labels": [
+			{
+				"de": "corn",
+				"x": 19,
+				"y": 14,
+				"en": "maíz"
+			},
+			{
+				"de": "jar",
+				"x": 19,
+				"y": 22,
+				"en": "frasco",
+				"image": "cpd_einmachglas"
+			},
+			{
+				"de": "pie",
+				"x": 80,
+				"y": 19,
+				"side": "left",
+				"en": "pastel",
+				"image": "apfelkuchen"
+			},
+			{
+				"de": "cup",
+				"x": 54,
+				"y": 24,
+				"en": "vaso",
+				"image": "cpd_tasse"
+			},
+			{
+				"de": "peas",
+				"x": 61,
+				"y": 38,
+				"en": "chícharos"
+			},
+			{
+				"de": "bowl",
+				"x": 51,
+				"y": 44,
+				"side": "left",
+				"en": "tazón"
+			},
+			{
+				"de": "salad",
+				"x": 13,
+				"y": 56,
+				"en": "ensalada",
+				"image": "salat"
+			},
+			{
+				"de": "spoon",
+				"x": 57,
+				"y": 50,
+				"en": "cuchara",
+				"image": "loeffel"
+			},
+			{
+				"de": "plate",
+				"x": 50,
+				"y": 63,
+				"en": "plato",
+				"image": "cpd_teller"
+			},
+			{
+				"de": "tablecloth",
+				"x": 85,
+				"y": 66,
+				"side": "left",
+				"en": "mantel"
+			},
+			{
+				"de": "fork",
+				"x": 24,
+				"y": 72,
+				"en": "tenedor",
+				"image": "gabel"
+			},
+			{
+				"de": "napkin",
+				"x": 38,
+				"y": 81,
+				"en": "servilleta"
+			},
+			{
+				"de": "chair",
+				"x": 88,
+				"y": 89,
+				"side": "left",
+				"en": "silla",
+				"image": "stuhl"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ana's first Thanksgiving",
+		"intro": "Ana pasa su primer Thanksgiving en Estados Unidos con la familia de Tom. Su propia familia está muy lejos, pero Tom tiene una idea y un teléfono.",
+		"photos": [
+			{
+				"photo": "b2en11_family_read1",
+				"caption": "A turkey for Thanksgiving. It is very big!"
+			},
+			{
+				"photo": "b2en11_family_read2",
+				"caption": "A Thanksgiving table: two pies, peas, bottles, plates and bowls."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Ana, this is my family. This is my grandmother, Rose."
+			},
+			{
+				"who": "Rose",
+				"de": "Hello, Ana! You are very welcome."
+			},
+			{
+				"who": "Tom",
+				"de": "That is my father, and that is my mother. They have three children: my sister, my brother and me."
+			},
+			{
+				"who": "Rose",
+				"de": "Is your family big, Ana?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, it is. I have a brother and a sister. My mother has a sister, too."
+			},
+			{
+				"who": "Rose",
+				"de": "Ah! You have an aunt!"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, Aunt Laura. But my family is not here, and this is my first Thanksgiving."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, look! I have a phone. Please call your mother!"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes! Thank you, Tom!"
+			},
+			{
+				"who": "Marta",
+				"de": "Hello, Ana! Hello, everybody! Is that Tom's grandmother?"
+			},
+			{
+				"who": "Rose",
+				"de": "Yes, I am Rose. Hello, Marta! You have a very nice daughter."
+			},
+			{
+				"who": "Marta",
+				"de": "Thank you, Rose! And you have a very big turkey!"
+			},
+			{
+				"who": "Rose",
+				"de": "It is not my turkey. It is Tom's turkey!"
+			},
+			{
+				"who": "Tom",
+				"de": "And it is very good!"
+			},
+			{
+				"who": "Ana",
+				"de": "Now my family is here, too."
+			}
+		],
+		"en": "Tom: Ana, esta es mi familia. Esta es mi abuela, Rose. · Rose: ¡Hola, Ana! Bienvenida, de verdad. · Tom: Aquel es mi padre y aquella es mi madre. Tienen tres hijos: mi hermana, mi hermano y yo. · Rose: ¿Es grande tu familia, Ana? · Ana: Sí. Tengo un hermano y una hermana. Mi madre también tiene una hermana. · Rose: ¡Ah! ¡Tienes una tía! · Ana: Sí, la tía Laura. Pero mi familia no está aquí, y este es mi primer Thanksgiving. · Tom: ¡Ana, mira! Tengo un teléfono. ¡Llama a tu madre, por favor! · Ana: ¡Sí! ¡Gracias, Tom! · Marta: ¡Hola, Ana! ¡Hola a todos! ¿Es aquella la abuela de Tom? · Rose: Sí, soy Rose. ¡Hola, Marta! Tienes una hija muy simpática. · Marta: ¡Gracias, Rose! ¡Y tienes un pavo muy grande! · Rose: No es mi pavo. ¡Es el pavo de Tom! · Tom: ¡Y está muy rico! · Ana: Ahora mi familia también está aquí.",
+		"fact": "Thanksgiving es una fiesta de familia: mucha gente viaja para estar junta ese jueves. Y cuando la familia está lejos, una videollamada también cuenta.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Rose is Tom's",
+						"options": [
+							"mother",
+							"grandmother"
+						],
+						"after": ".",
+						"answer": "grandmother"
+					},
+					{
+						"before": "Tom's parents have",
+						"options": [
+							"two",
+							"three"
+						],
+						"after": "children.",
+						"answer": "three"
+					},
+					{
+						"before": "Ana has",
+						"options": [
+							"a brother and a sister",
+							"two sisters"
+						],
+						"after": ".",
+						"answer": "a brother and a sister"
+					},
+					{
+						"before": "Ana's family is from",
+						"options": [
+							"Colombia",
+							"Mexico"
+						],
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "Marta is Ana's",
+						"options": [
+							"mother",
+							"sister"
+						],
+						"after": ".",
+						"answer": "mother"
+					}
+				]
+			},
+			{
+				"title": "Who is who?",
+				"instruction": "Escribe la palabra de la familia que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Rose is Tom's",
+						"after": ".",
+						"answer": "grandmother"
+					},
+					{
+						"before": "Tom's father and mother are his",
+						"after": ".",
+						"answer": "parents"
+					},
+					{
+						"before": "Marta is Ana's",
+						"after": ".",
+						"answer": "mother"
+					},
+					{
+						"before": "Laura is Marta's sister. She is Ana's",
+						"after": ".",
+						"answer": "aunt"
+					},
+					{
+						"before": "Ana's brother and sister are Marta's",
+						"after": ".",
+						"answer": "children"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Have and has",
+			"subheading": "Tener: *have*, pero con he, she e it: *has*",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "have · has",
+					"head": [
+						{
+							"text": "persona"
+						},
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"I",
+							"*have*",
+							"I have a brother.",
+							"Tengo un hermano."
+						],
+						[
+							"you",
+							"*have*",
+							"You have a phone.",
+							"Tienes un teléfono."
+						],
+						[
+							"he · she · it",
+							"*has*",
+							"She has a sister.",
+							"Ella tiene una hermana."
+						],
+						[
+							"we",
+							"*have*",
+							"We have a big family.",
+							"Tenemos una familia grande."
+						],
+						[
+							"they",
+							"*have*",
+							"They have two children.",
+							"Tienen dos hijos."
+						]
+					],
+					"note": "*Have* suena «jav» y *has* suena «jas». *Has* va con he, she, it y con cualquier nombre en singular: *Ana has*, *my father has*. Con dos personas o más, *have*: *Tom and Ana have*."
+				},
+				{
+					"kind": "slots",
+					"title": "Who + have + what",
+					"head": [
+						"quién",
+						"have / has",
+						"qué tiene"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "a sister."
+								}
+							],
+							"en": "Tengo una hermana."
+						},
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "has"
+								},
+								{
+									"de": "a grandmother."
+								}
+							],
+							"en": "Tom tiene una abuela."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana and Tom"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "a phone."
+								}
+							],
+							"en": "Ana y Tom tienen un teléfono."
+						},
+						{
+							"cells": [
+								{
+									"de": "The family"
+								},
+								{
+									"de": "has"
+								},
+								{
+									"de": "a big turkey."
+								}
+							],
+							"en": "La familia tiene un pavo grande."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "La edad no lleva *have*",
+					"text": "En español *tienes* veinte años. En inglés *eres* veinte: **I am nineteen. She is twenty.** Lo mismo pasa con el hambre y el frío: *I am hungry*, *I am cold* (tengo hambre, tengo frío). Mal: *I have nineteen years*."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Tener sí, hay no",
+					"text": "*Have* es «tener»: *I have a sister*. «Hay» no es *have*: se dice *there is* y lo verás en el capítulo 6. Para decir «no tengo…» y preguntar «¿tienes…?» hace falta un ayudante (*do*, *don't*): llega en los capítulos 8 y 9."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a sister.",
+						"answer": "have"
+					},
+					{
+						"before": "She",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a brother.",
+						"answer": "has"
+					},
+					{
+						"before": "My father",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a bike.",
+						"answer": "has"
+					},
+					{
+						"before": "Tom and Ana",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a phone.",
+						"answer": "have"
+					},
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"am"
+						],
+						"after": "nineteen.",
+						"answer": "am"
+					},
+					{
+						"before": "We",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "a baby.",
+						"answer": "have"
+					}
+				]
+			},
+			"fact": "En Canadá también hay Thanksgiving, pero se celebra en octubre, no en noviembre."
+		},
+		{
+			"heading": "My, your, his, her and 's",
+			"subheading": "De quién es: el dueño decide",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Whose is it?",
+					"head": [
+						{
+							"text": "dueño"
+						},
+						{
+							"text": "posesivo"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"I",
+							"*my*",
+							"my mother",
+							"mi madre"
+						],
+						[
+							"you",
+							"*your*",
+							"your father",
+							"tu padre"
+						],
+						[
+							"he",
+							"*his*",
+							"his sister",
+							"su hermana (de él)"
+						],
+						[
+							"she",
+							"*her*",
+							"her brother",
+							"su hermano (de ella)"
+						],
+						[
+							"it",
+							"*its*",
+							"its name",
+							"su nombre (de una cosa)"
+						],
+						[
+							"we",
+							"*our*",
+							"our family",
+							"nuestra familia"
+						],
+						[
+							"they",
+							"*their*",
+							"their children",
+							"sus hijos (de ellos)"
+						]
+					],
+					"note": "Van siempre antes del sustantivo y no cambian con él: *my friend*, *my friends*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Su» tiene cinco traducciones",
+					"text": "El español dice «su casa» para él, ella, ellos y usted. El inglés mira al **dueño**: Tom → **his**, Ana → **her**, Tom y Ana → **their**. No importa qué se posee: *his sister*, *his brothers*."
+				},
+				{
+					"kind": "pairs",
+					"title": "The owner comes first: 's",
+					"note": "El dueño va delante, con *'s*, y la cosa detrás. Suena como el plural: «s», «z» o «iz».",
+					"rows": [
+						{
+							"a": "*Ana's* mother",
+							"b": "la madre de Ana"
+						},
+						{
+							"a": "my *sister's* name",
+							"b": "el nombre de mi hermana"
+						},
+						{
+							"a": "*Tom's* turkey",
+							"b": "el pavo de Tom"
+						},
+						{
+							"a": "my *parents'* house",
+							"b": "la casa de mis padres (plural: el apóstrofo va después de la -s)"
+						},
+						{
+							"a": "the *children's* plates",
+							"b": "los platos de los niños (plural irregular: 's)"
+						}
+					]
+				},
+				{
+					"kind": "tree",
+					"title": "Ana's family",
+					"note": "Marta is Ana's mother. Laura is Marta's sister: she is Ana's aunt. Luis and Carmen are Marta's parents.",
+					"people": {
+						"opa": {
+							"name": "Luis",
+							"word": "grandfather"
+						},
+						"oma": {
+							"name": "Carmen",
+							"word": "grandmother"
+						},
+						"vater": {
+							"name": "Jorge",
+							"word": "father"
+						},
+						"mutter": {
+							"name": "Marta",
+							"word": "mother"
+						},
+						"tante": {
+							"name": "Laura",
+							"word": "aunt"
+						},
+						"bruder": {
+							"name": "Mateo",
+							"word": "brother"
+						},
+						"ich": {
+							"name": "Ana",
+							"word": "me"
+						},
+						"schwester": {
+							"name": "Sofía",
+							"word": "sister"
+						}
+					}
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin *the* y sin confundir *its* con *it's*",
+					"text": "Mal: *the my mother*. Bien: **my mother**. Y con *its* (sin apóstrofo): *its name* es «su nombre»; *it's* es *it is*: *It's a turkey.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "This is Tom.",
+						"options": [
+							"His",
+							"Her"
+						],
+						"after": "sister is Eva.",
+						"answer": "His"
+					},
+					{
+						"before": "This is Ana.",
+						"options": [
+							"His",
+							"Her"
+						],
+						"after": "brother is Mateo.",
+						"answer": "Her"
+					},
+					{
+						"before": "Tom and Ana have a phone.",
+						"options": [
+							"Their",
+							"Its"
+						],
+						"after": "phone is new.",
+						"answer": "Their"
+					},
+					{
+						"before": "This is",
+						"options": [
+							"Ana's",
+							"Anas"
+						],
+						"after": "mother.",
+						"answer": "Ana's"
+					},
+					{
+						"before": "My mother and father have a house. It is my",
+						"options": [
+							"parents'",
+							"parent's"
+						],
+						"after": "house.",
+						"answer": "parents'"
+					}
+				]
+			},
+			"fact": "En Estados Unidos los hijos dicen *Mom* y *Dad*. *Mother* y *Father* suenan formales, como en un formulario."
+		}
+	],
+	"document": {
+		"photo": "b2en11_family_doc",
+		"caption": "A Thanksgiving invitation",
+		"intro": "Una invitación de verdad dice cuándo, dónde y qué lleva cada uno. *Please bring* significa «por favor trae». *Road* es «calle, camino», *Thursday* es «jueves» y *November* es «noviembre». Las 4:00 son las cuatro.",
+		"fact": "En Estados Unidos es normal que cada invitado lleve un plato a la cena de Acción de Gracias, así la anfitriona no cocina sola.",
+		"tasks": [
+			{
+				"title": "Who has what?",
+				"instruction": "Lee la lista de la invitación y escribe la palabra que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The dinner is on",
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Tom: the",
+						"after": ".",
+						"answer": "turkey"
+					},
+					{
+						"before": "Ana: a",
+						"after": ".",
+						"answer": "salad"
+					},
+					{
+						"before": "Ben: two",
+						"after": ".",
+						"answer": "pies"
+					},
+					{
+						"before": "Aunt Kate:",
+						"after": ".",
+						"answer": "potatoes"
+					}
+				]
+			},
+			{
+				"title": "Read the card",
+				"instruction": "Rodea lo que dice la invitación.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The dinner is at",
+						"options": [
+							"Grandma Rose's",
+							"Aunt Kate's"
+						],
+						"after": ".",
+						"answer": "Grandma Rose's"
+					},
+					{
+						"before": "The address is 58",
+						"options": [
+							"Oak",
+							"Maple"
+						],
+						"after": "Road.",
+						"answer": "Oak"
+					},
+					{
+						"before": "The dinner is at",
+						"options": [
+							"4:00",
+							"5:00"
+						],
+						"after": ".",
+						"answer": "4:00"
+					},
+					{
+						"before": "The phone number is 555-",
+						"options": [
+							"0147",
+							"0174"
+						],
+						"after": ".",
+						"answer": "0147"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Have or has?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a brother.",
+					"answer": "have"
+				},
+				{
+					"before": "She",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a sister.",
+					"answer": "has"
+				},
+				{
+					"before": "My father",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a bike.",
+					"answer": "has"
+				},
+				{
+					"before": "We",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a big family.",
+					"answer": "have"
+				},
+				{
+					"before": "My parents",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a house.",
+					"answer": "have"
+				},
+				{
+					"before": "The table",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "four chairs.",
+					"answer": "has"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a very big turkey.",
+					"answer": "has"
+				},
+				{
+					"before": "You",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "a nice daughter.",
+					"answer": "have"
+				}
+			]
+		},
+		{
+			"title": "At the table",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_teller",
+					"label": "",
+					"answer": "plate"
+				},
+				{
+					"image": "gabel",
+					"label": "",
+					"answer": "fork"
+				},
+				{
+					"image": "loeffel",
+					"label": "",
+					"answer": "spoon"
+				},
+				{
+					"image": "cpd_tasse",
+					"label": "",
+					"answer": "cup"
+				},
+				{
+					"image": "glas",
+					"label": "",
+					"answer": "glass"
+				},
+				{
+					"image": "flasche",
+					"label": "",
+					"answer": "bottle"
+				},
+				{
+					"image": "brot",
+					"label": "",
+					"answer": "bread"
+				},
+				{
+					"image": "salat",
+					"label": "",
+					"answer": "salad"
+				}
+			]
+		},
+		{
+			"title": "Whose is it?",
+			"instruction": "Escribe my, your, his, her, our o their.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "This is Tom.",
+					"after": "sister is Eva.",
+					"answer": "His"
+				},
+				{
+					"before": "This is Ana.",
+					"after": "brother is Mateo.",
+					"answer": "Her"
+				},
+				{
+					"before": "I am Ana.",
+					"after": "mother is Marta.",
+					"answer": "My"
+				},
+				{
+					"before": "You have a phone.",
+					"after": "phone is new.",
+					"answer": "Your"
+				},
+				{
+					"before": "Tom and Ana have a turkey.",
+					"after": "turkey is very big.",
+					"answer": "Their"
+				},
+				{
+					"before": "Ana and I have a family.",
+					"after": "family is big.",
+					"answer": "Our"
+				},
+				{
+					"before": "Tom's mother has a sister.",
+					"after": "sister is Tom's aunt.",
+					"answer": "Her"
+				}
+			]
+		},
+		{
+			"title": "Say it with 's",
+			"instruction": "Escribe cada frase con 's, empezando por el dueño.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "the sister of Tom",
+					"answer": "Tom's sister"
+				},
+				{
+					"prompt": "the phone of Ana",
+					"answer": "Ana's phone"
+				},
+				{
+					"prompt": "the house of my parents",
+					"answer": "my parents' house"
+				},
+				{
+					"prompt": "the plates of the children",
+					"answer": "the children's plates"
+				},
+				{
+					"prompt": "the turkey of Tom",
+					"answer": "Tom's turkey"
+				},
+				{
+					"prompt": "the brother of my father",
+					"answer": "my father's brother"
+				},
+				{
+					"prompt": "the table of Rose",
+					"answer": "Rose's table"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Who is it?",
+			"instruction": "Une cada descripción con la palabra de la familia.",
+			"kind": "match",
+			"left": [
+				"my mother's mother",
+				"my father's brother",
+				"my mother's sister",
+				"my uncle's daughter",
+				"my parents' son (not me)",
+				"my father's father"
+			],
+			"right": [
+				"cousin",
+				"uncle",
+				"grandfather",
+				"brother",
+				"aunt",
+				"grandmother"
+			],
+			"answers": [
+				5,
+				1,
+				4,
+				0,
+				3,
+				2
+			]
+		},
+		{
+			"title": "At a yard sale",
+			"instruction": "Escucha la grabación del código y rodea la respuesta. Es la grabación de Lily y Ben, otra vez. Sin teléfono, lee las respuestas una vez en la clave, tápalas y rodea de memoria.",
+			"listen": true,
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "Ben: “It is my",
+					"options": [
+						"brother’s",
+						"father’s"
+					],
+					"after": "guitar.”",
+					"answer": "brother’s"
+				},
+				{
+					"before": "The camera is",
+					"options": [
+						"ten",
+						"twelve"
+					],
+					"after": "dollars.",
+					"answer": "ten"
+				},
+				{
+					"before": "The books are",
+					"options": [
+						"two",
+						"ten"
+					],
+					"after": "dollars each.",
+					"answer": "two"
+				},
+				{
+					"before": "The guitar is",
+					"options": [
+						"fifteen",
+						"twelve"
+					],
+					"after": "dollars.",
+					"answer": "fifteen"
+				},
+				{
+					"before": "Lily: “The guitar and this",
+					"options": [
+						"book",
+						"camera"
+					],
+					"after": ", please.”",
+					"answer": "book"
+				},
+				{
+					"before": "The total is",
+					"options": [
+						"seventeen",
+						"fifteen"
+					],
+					"after": "dollars.",
+					"answer": "seventeen"
+				},
+				{
+					"before": "The guitar is",
+					"options": [
+						"old",
+						"new"
+					],
+					"after": ".",
+					"answer": "old"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "He have a sister.",
+					"answer": "He has a sister."
+				},
+				{
+					"prompt": "I have twenty years.",
+					"answer": "I am twenty."
+				},
+				{
+					"prompt": "The my mother is Marta.",
+					"answer": "My mother is Marta."
+				},
+				{
+					"prompt": "This is the phone of Tom.",
+					"answer": "This is Tom's phone."
+				},
+				{
+					"prompt": "Ana has two brother.",
+					"answer": "Ana has two brothers."
+				},
+				{
+					"prompt": "Tom and Ana has a phone.",
+					"answer": "Tom and Ana have a phone."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "young",
+						"en": "joven",
+						"eg": "The baby is very *young*."
+					},
+					{
+						"de": "kind",
+						"en": "amable",
+						"eg": "Rose is very *kind*."
+					},
+					{
+						"de": "ready",
+						"en": "listo",
+						"eg": "Dinner is *ready*!"
+					},
+					{
+						"de": "hot",
+						"en": "caliente",
+						"eg": "The turkey is *hot*."
+					},
+					{
+						"de": "cold",
+						"en": "frío",
+						"eg": "The pie is *cold*."
+					},
+					{
+						"de": "delicious",
+						"en": "delicioso",
+						"eg": "The turkey is *delicious*."
+					}
+				]
+			},
+			{
+				"title": "People and days · personas y días",
+				"items": [
+					{
+						"de": "mom",
+						"en": "mamá",
+						"eg": "My *mom* is Marta."
+					},
+					{
+						"de": "dad",
+						"en": "papá",
+						"eg": "My *dad* is Jorge."
+					},
+					{
+						"de": "dinner",
+						"en": "cena",
+						"eg": "*Dinner* is at four."
+					},
+					{
+						"de": "invitation",
+						"en": "invitación",
+						"eg": "This is an *invitation*."
+					},
+					{
+						"de": "Thursday",
+						"en": "jueves",
+						"eg": "Thanksgiving is on *Thursday*."
+					},
+					{
+						"de": "grandma",
+						"en": "abuela (en familia)",
+						"eg": "*Grandma* Rose is kind."
+					},
+					{
+						"de": "husband",
+						"en": "esposo, marido",
+						"eg": "My aunt’s *husband* is my uncle."
+					},
+					{
+						"de": "wife",
+						"en": "esposa, mujer",
+						"eg": "My uncle’s *wife* is my aunt."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "everybody",
+						"en": "todos",
+						"eg": "Hello, *everybody*!"
+					},
+					{
+						"de": "now",
+						"en": "ahora",
+						"eg": "*Now* the family is here."
+					},
+					{
+						"de": "also",
+						"en": "también",
+						"eg": "Ana *also* has a sister."
+					},
+					{
+						"de": "with",
+						"en": "con",
+						"eg": "Ana is *with* Tom's family."
+					},
+					{
+						"de": "together",
+						"en": "juntos",
+						"eg": "The family is *together*."
+					},
+					{
+						"de": "first",
+						"en": "primero, primer",
+						"eg": "This is my *first* Thanksgiving."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: everybody · also · ready · first · kind · together.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Hello,",
+					"after": "!",
+					"answer": "everybody"
+				},
+				{
+					"before": "Tom has a sister. He",
+					"after": "has a brother.",
+					"answer": "also"
+				},
+				{
+					"before": "Dinner is",
+					"after": "! The turkey is hot.",
+					"answer": "ready"
+				},
+				{
+					"before": "This is Ana's",
+					"after": "Thanksgiving in the United States.",
+					"answer": "first"
+				},
+				{
+					"before": "Rose is very",
+					"after": ": Ana is welcome at her table.",
+					"answer": "kind"
+				},
+				{
+					"before": "Tom, Rose and Ana are",
+					"after": "at the table.",
+					"answer": "together"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 4: números, deletreo, países, *a* y *an*, plurales y *this* y *that*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "17 + 3 =",
+					"answer": "twenty"
+				},
+				{
+					"prompt": "Spell: Rose",
+					"answer": "R-O-S-E"
+				},
+				{
+					"prompt": "Tom is American. Ana is ...",
+					"answer": "Colombian."
+				},
+				{
+					"prompt": "Is Tom from Colombia? No, ...",
+					"answer": "No, he isn't."
+				},
+				{
+					"prompt": "I have ___ umbrella. (a or an)",
+					"answer": "an"
+				},
+				{
+					"prompt": "one box → two ...",
+					"answer": "boxes"
+				},
+				{
+					"prompt": "___ is a guitar. (it is far away)",
+					"answer": "That"
+				},
+				{
+					"prompt": "How much is the lamp? (five dollars)",
+					"answer": "It is five dollars."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My family",
+			"intro": "Lee cómo Ana habla de su familia y escribe cinco frases sobre la tuya. Si eres hijo único, escribe sobre una familia que conoces.",
+			"model": {
+				"by": "Ana, about her family",
+				"de": "My name is Ana. I am from Colombia.\nI have a brother and a sister.\nMy mother's name is Marta, and my father's name is Jorge.\nMy mother has a sister. Her name is Laura.\nMy family is big, and I am happy.",
+				"en": "Me llamo Ana. Soy de Colombia. Tengo un hermano y una hermana. Mi madre se llama Marta y mi padre se llama Jorge. Mi madre tiene una hermana. Se llama Laura. Mi familia es grande y soy feliz."
+			},
+			"task": {
+				"title": "Your family",
+				"instruction": "Cinco frases sobre tu familia.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My name is Eva. I have a brother and a sister. My mother's name is Marta. My father has a car. My family is small.",
+				"items": [
+					{
+						"before": "My name is",
+						"after": ""
+					},
+					{
+						"before": "I have",
+						"after": ""
+					},
+					{
+						"before": "My mother's name is",
+						"after": ""
+					},
+					{
+						"before": "My father has",
+						"after": ""
+					},
+					{
+						"before": "My family is",
+						"after": ""
+					}
+				]
+			},
+			"checklist": [
+				"*have* con *I* y *has* con *he* y *she*",
+				"*my*, *his*, *her* según el dueño, y al menos un *'s*: *Ana's mother*",
+				"la edad con *I am*, nunca con *have*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de vecino en una fiesta: tú hablas de tu familia y contestas sus preguntas. Cinco minutos."
+	},
+	"listen": {
+		"intro": "La venta de garaje de Lily y Ben otra vez, ahora con un oído en el 's: *my brother's guitar*. Escucha y rodea lo que oigas."
+	},
+	"canDo": [
+		"Puedo decir quién está en mi familia: I have a brother and a sister",
+		"Puedo usar have con I, you, we y they y has con he, she e it",
+		"Puedo decir de quién es algo con my, his, her, our, their y con 's",
+		"Puedo decir mi edad con I am y no con have"
+	]
+}

@@ -1,0 +1,1593 @@
+{
+	"id": "breakfast",
+	"n": 5,
+	"title": "Breakfast at midnight",
+	"subtitle": "Comida y pedidos, y some y any: lo que hay y lo que no hay",
+	"world": "A classic diner in New Jersey",
+	"accent": "terracotta",
+	"quiz": "en_a1_2_food",
+	"listenQuiz": "en_a1_2_listen_diner",
+	"speakQuiz": "en_a1_2_speaking_diner",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "On the plate · Drinks and extras",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_a1_2_hunt_kitchen",
+				"for": "The kitchen",
+				"note": "Busca y toca cada cosa en el dibujo de una cocina."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_food",
+				"for": "Food and ordering",
+				"note": "Las frases del texto, para pedir y contestar."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_food",
+				"for": "A cup of, a slice of, I’d like",
+				"note": "Elige la frase de restaurante que va en cada hueco."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_countable",
+				"for": "Some and any",
+				"note": "Elige some o any, y a, an o some."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_diner",
+				"for": "Breakfast at midnight",
+				"note": "Un diálogo en un diner: qué pide Tom y cuánto paga."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_food",
+				"for": "Exercises 1 to 3 · Food",
+				"note": "Más frases de menú y pedidos, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_countable",
+				"for": "Exercises 4 and 7 · Some and any",
+				"note": "Más frases con some y any, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_diner",
+				"for": "At the diner",
+				"note": "Habla con una IA: pides tu desayuno."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una mesa de diner a medianoche. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "On the plate · en el plato",
+				"items": [
+					{
+						"de": "waffle",
+						"en": "wafle",
+						"image": "enb_waffle"
+					},
+					{
+						"de": "omelet",
+						"en": "tortilla de huevos",
+						"image": "enb_omelet"
+					},
+					{
+						"de": "sausage",
+						"en": "salchicha",
+						"image": "bk_wurst"
+					},
+					{
+						"de": "ham",
+						"en": "jamón",
+						"image": "bk_schinken"
+					},
+					{
+						"de": "hash browns",
+						"en": "papas ralladas fritas",
+						"image": "enb_hash_browns"
+					},
+					{
+						"de": "bagel",
+						"en": "bagel, rosca de pan",
+						"image": "enb_bagel"
+					},
+					{
+						"de": "muffin",
+						"en": "muffin, panquecito",
+						"image": "enb_muffin"
+					},
+					{
+						"de": "roll",
+						"en": "panecillo",
+						"image": "broetchen"
+					},
+					{
+						"de": "croissant",
+						"en": "croissant, cuernito",
+						"image": "croissant"
+					},
+					{
+						"de": "oatmeal",
+						"en": "avena cocida",
+						"image": "enb_oatmeal"
+					},
+					{
+						"de": "yogurt",
+						"en": "yogur",
+						"image": "enb_yogurt"
+					},
+					{
+						"de": "syrup",
+						"en": "jarabe (de arce)",
+						"image": "enb_syrup"
+					}
+				]
+			},
+			{
+				"title": "Drinks and extras · bebidas y extras",
+				"items": [
+					{
+						"de": "soda",
+						"en": "refresco, gaseosa",
+						"image": "cola"
+					},
+					{
+						"de": "hot chocolate",
+						"en": "chocolate caliente",
+						"image": "kakao"
+					},
+					{
+						"de": "lemonade",
+						"en": "limonada",
+						"image": "limonade"
+					},
+					{
+						"de": "ice",
+						"en": "hielo",
+						"image": "enb_ice"
+					},
+					{
+						"de": "straw",
+						"en": "popote, pajilla",
+						"image": "enb_straw"
+					},
+					{
+						"de": "ketchup",
+						"en": "salsa de tomate",
+						"image": "enb_ketchup"
+					},
+					{
+						"de": "mustard",
+						"en": "mostaza",
+						"image": "enb_mustard"
+					},
+					{
+						"de": "cream",
+						"en": "crema",
+						"image": "sahne"
+					},
+					{
+						"de": "mug",
+						"en": "taza grande",
+						"image": "enb_mug"
+					}
+				]
+			},
+			{
+				"title": "At the diner · en el diner",
+				"items": [
+					{
+						"de": "appetizer",
+						"en": "entrada, aperitivo"
+					},
+					{
+						"de": "entrée",
+						"en": "plato principal"
+					},
+					{
+						"de": "dessert",
+						"en": "postre"
+					},
+					{
+						"de": "side",
+						"en": "guarnición"
+					},
+					{
+						"de": "slice",
+						"en": "rebanada, trozo"
+					},
+					{
+						"de": "portion",
+						"en": "porción"
+					},
+					{
+						"de": "tray",
+						"en": "bandeja",
+						"image": "tablett"
+					},
+					{
+						"de": "jukebox",
+						"en": "rocola, máquina de música",
+						"image": "enb_jukebox"
+					},
+					{
+						"de": "grill",
+						"en": "plancha de cocinar",
+						"image": "enb_grill"
+					},
+					{
+						"de": "money",
+						"en": "dinero"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I'd like a waffle, please.",
+				"en": "Quisiera un wafle, por favor."
+			},
+			{
+				"de": "What would you like?",
+				"en": "¿Qué le gustaría?"
+			},
+			{
+				"de": "Can I have some water?",
+				"en": "¿Me da un poco de agua?"
+			},
+			{
+				"de": "For here or to go?",
+				"en": "¿Para comer aquí o para llevar?"
+			},
+			{
+				"de": "Anything else?",
+				"en": "¿Algo más?"
+			},
+			{
+				"de": "Do you have any pancakes?",
+				"en": "¿Tiene panqueques?"
+			},
+			{
+				"de": "We don't have any eggs.",
+				"en": "No tenemos huevos."
+			},
+			{
+				"de": "a cup of coffee",
+				"en": "una taza de café"
+			},
+			{
+				"de": "a glass of milk",
+				"en": "un vaso de leche"
+			},
+			{
+				"de": "a slice of pie",
+				"en": "un trozo de pastel"
+			},
+			{
+				"de": "Here you go.",
+				"en": "Aquí tiene."
+			},
+			{
+				"de": "The check, please.",
+				"en": "La cuenta, por favor."
+			}
+		],
+		"more": "Also on the table · también en la mesa"
+	},
+	"opener": {
+		"photo": "b2en12_breakfast_opener",
+		"caption": "A diner with a door, steps and a sign. The stripes are blue and pink.",
+		"questions": [
+			"Is it day or night?",
+			"Are there clouds in the sky?",
+			"Is there a tree?"
+		],
+		"fact": "Los diners clásicos de acero brillante, como el de la foto, se construían en fábricas de Nueva Jersey (la ciudad de Paterson fue famosa por ellas) y se llevaban ya hechos hasta el lugar donde abrían.",
+		"en": {
+			"caption": "Un diner con una puerta, escalones y un letrero. Las rayas son azules y rosadas.",
+			"questions": [
+				"¿Es de día o de noche?",
+				"¿Hay nubes en el cielo?",
+				"¿Hay un árbol?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 9,
+				"y": 16,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 69,
+				"y": 10,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "leaf",
+				"x": 29,
+				"y": 19,
+				"en": "hoja"
+			},
+			{
+				"de": "tree",
+				"x": 76,
+				"y": 26,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "blind",
+				"x": 21,
+				"y": 38,
+				"en": "persiana"
+			},
+			{
+				"de": "door",
+				"x": 41,
+				"y": 43,
+				"en": "puerta",
+				"image": "cpd_tuer"
+			},
+			{
+				"de": "sign",
+				"x": 61,
+				"y": 41,
+				"en": "letrero"
+			},
+			{
+				"de": "window",
+				"x": 84,
+				"y": 45,
+				"side": "left",
+				"en": "ventana",
+				"image": "cpd_fenster"
+			},
+			{
+				"de": "stripe",
+				"x": 9,
+				"y": 50,
+				"en": "raya"
+			},
+			{
+				"de": "railing",
+				"x": 76,
+				"y": 52,
+				"side": "left",
+				"en": "barandal"
+			},
+			{
+				"de": "steps",
+				"x": 20,
+				"y": 61,
+				"en": "escalones"
+			},
+			{
+				"de": "brick",
+				"x": 29,
+				"y": 75,
+				"en": "ladrillo",
+				"image": "enb_brick"
+			}
+		]
+	},
+	"reading": {
+		"title": "Waffles at midnight",
+		"intro": "Es medianoche en Nueva Jersey. Ana, Tom y Ben vuelven a casa en carro y paran en un diner abierto. Rita es la mesera. Tom tiene hambre, y tiene un problema.",
+		"photos": [
+			{
+				"photo": "b2en12_breakfast_read1",
+				"caption": "A diner and a parking lot in New Jersey."
+			},
+			{
+				"photo": "b2en12_breakfast_read2",
+				"caption": "Inside a diner: a long counter, booths and a fan."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "It's midnight and I'm hungry."
+			},
+			{
+				"who": "Ben",
+				"de": "Look, a diner! It's open."
+			},
+			{
+				"who": "Rita",
+				"de": "Good evening! Sit here, please. Here are the menus."
+			},
+			{
+				"who": "Ana",
+				"de": "Breakfast at midnight? Can I have some coffee, please?"
+			},
+			{
+				"who": "Rita",
+				"de": "Of course. Would you like some milk?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, thank you. And I'd like a bagel with jam."
+			},
+			{
+				"who": "Tom",
+				"de": "I want pancakes with syrup, two eggs, bacon, sausage and hash browns."
+			},
+			{
+				"who": "Rita",
+				"de": "I'm sorry. We don't have any pancakes tonight."
+			},
+			{
+				"who": "Tom",
+				"de": "No pancakes? Do you have any waffles?"
+			},
+			{
+				"who": "Rita",
+				"de": "Yes, we have some waffles. Would you like them with syrup?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, please! And I’d like some ice cream."
+			},
+			{
+				"who": "Ben",
+				"de": "Ice cream on waffles? At midnight?"
+			},
+			{
+				"who": "Tom",
+				"de": "Why not?"
+			},
+			{
+				"who": "Rita",
+				"de": "Here you go. The check is thirty-one dollars."
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no. I don't have any money."
+			},
+			{
+				"who": "Ben",
+				"de": "I can pay tonight. You can pay tomorrow."
+			}
+		],
+		"en": "Tom: Es medianoche y tengo hambre. · Ben: ¡Mira, un diner! Está abierto. · Rita: ¡Buenas noches! Siéntense aquí, por favor. Aquí están las cartas. · Ana: ¿Desayuno a medianoche? ¿Me da un poco de café, por favor? · Rita: Claro. ¿Le gustaría un poco de leche? · Ana: No, gracias. Y quisiera un bagel con mermelada. · Tom: Quiero panqueques con jarabe, dos huevos, tocino, salchicha y papas ralladas fritas. · Rita: Lo siento. Esta noche no tenemos panqueques. · Tom: ¿No hay panqueques? ¿Tienen wafles? · Rita: Sí, tenemos wafles. ¿Los quiere con jarabe? · Tom: ¡Sí, por favor! Y quisiera un poco de helado. · Ben: ¿Helado sobre wafles? ¿A medianoche? · Tom: ¿Por qué no? · Rita: Aquí tiene. La cuenta son treinta y un dólares. · Tom: Ay, no. No tengo dinero. · Ben: Esta noche pago yo. Mañana pagas tú.",
+		"fact": "En muchos diners el café lleva *refills* gratis: la mesera pasa con la jarra y te sirve más sin cobrar. Por eso hay gente que se queda a hablar horas con una sola taza.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana wants a bagel with",
+						"options": [
+							"jam",
+							"syrup"
+						],
+						"after": ".",
+						"answer": "jam"
+					},
+					{
+						"before": "The diner doesn't have any",
+						"options": [
+							"pancakes",
+							"waffles"
+						],
+						"after": "tonight.",
+						"answer": "pancakes"
+					},
+					{
+						"before": "Tom wants some ice cream on his",
+						"options": [
+							"waffles",
+							"bagel"
+						],
+						"after": ".",
+						"answer": "waffles"
+					},
+					{
+						"before": "The check is",
+						"options": [
+							"thirty-one",
+							"thirteen"
+						],
+						"after": "dollars.",
+						"answer": "thirty-one"
+					},
+					{
+						"before": "Tom doesn't have any",
+						"options": [
+							"money",
+							"time"
+						],
+						"after": ".",
+						"answer": "money"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona con lo que dice el texto.",
+				"kind": "match",
+				"left": [
+					"Ana",
+					"Tom",
+					"Ben",
+					"Rita"
+				],
+				"right": [
+					"pays the check tonight",
+					"works at the diner",
+					"wants waffles with ice cream",
+					"wants a bagel with jam"
+				],
+				"answers": [
+					3,
+					2,
+					0,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Food and ordering",
+			"subheading": "Pedir en un diner: qué decir y cómo contar la comida",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Asking and answering",
+					"head": [
+						{
+							"text": "el mesero dice"
+						},
+						{
+							"text": "tú dices"
+						}
+					],
+					"rows": [
+						[
+							"What would you like?",
+							"*I'd like* a waffle, please."
+						],
+						[
+							"Anything to drink?",
+							"A coffee, please."
+						],
+						[
+							"For here or to go?",
+							"For here, please. · *To go*, please."
+						],
+						[
+							"Anything else?",
+							"No, thank you. The check, please."
+						]
+					],
+					"note": "Tú pides con *I’d like …* (quisiera) o con *Can I have …?* (¿me da …?). Siempre con *please*."
+				},
+				{
+					"kind": "pairs",
+					"title": "A cup of, a glass of, a slice of",
+					"note": "Siempre con *of*. Lo que va después, solo: no *a cup of a coffee*.",
+					"rows": [
+						{
+							"a": "a *cup of* coffee",
+							"b": "una taza de café"
+						},
+						{
+							"a": "a *glass of* milk",
+							"b": "un vaso de leche"
+						},
+						{
+							"a": "a *slice of* pie",
+							"b": "un trozo de pastel"
+						},
+						{
+							"a": "a *bowl of* soup",
+							"b": "un plato hondo de sopa"
+						},
+						{
+							"a": "a *side of* fries",
+							"b": "una guarnición de papas fritas"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Order it",
+					"head": [
+						"quién",
+						"verbo",
+						"qué"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I'd"
+								},
+								{
+									"de": "like"
+								},
+								{
+									"de": "a waffle, please."
+								}
+							],
+							"en": "Quisiera un wafle, por favor."
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "some water?"
+								}
+							],
+							"en": "¿Me da un poco de agua?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "the check, please?"
+								}
+							],
+							"en": "¿Me trae la cuenta, por favor?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "I like no es I’d like",
+					"text": "Ojo: *like* en español es «gustar», no «querer». **I like a waffle** dice «me gusta un wafle» y suena raro al pedir. Para pedir: **I’d like a waffle** (*I would like*) o, entre amigos, **I want a waffle**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Would",
+							"Do"
+						],
+						"after": "you like some coffee?",
+						"answer": "Would"
+					},
+					{
+						"before": "I'd",
+						"options": [
+							"like",
+							"likes"
+						],
+						"after": "a waffle, please.",
+						"answer": "like"
+					},
+					{
+						"before": "A",
+						"options": [
+							"slice",
+							"cup"
+						],
+						"after": "of pie.",
+						"answer": "slice"
+					},
+					{
+						"before": "Can I",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "the check, please?",
+						"answer": "have"
+					},
+					{
+						"before": "A",
+						"options": [
+							"glass",
+							"slice"
+						],
+						"after": "of milk.",
+						"answer": "glass"
+					},
+					{
+						"before": "For here or",
+						"options": [
+							"to",
+							"at"
+						],
+						"after": "go?",
+						"answer": "to"
+					}
+				]
+			},
+			"fact": "En un diner se deja *a tip*, una propina de de más o menos el 15 al 20 por ciento de la cuenta, o más. Quien te sirve (*the server*) cuenta con ella. Y ojo: *entrée* no es la «entrada», es el plato principal; la entrada es el *appetizer*."
+		},
+		{
+			"heading": "Some and any",
+			"subheading": "Cuánto hay: some en frases afirmativas, any en preguntas y negaciones",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Some or any?",
+					"head": [
+						{
+							"text": "frase"
+						},
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"+",
+							"*some*",
+							"We have **some** waffles."
+						],
+						[
+							"−",
+							"*not … any*",
+							"We don't have **any** pancakes."
+						],
+						[
+							"?",
+							"*any*",
+							"Do you have **any** syrup?"
+						]
+					],
+					"note": "Sirven con nombres contables en plural (*some waffles*) y con los que no se cuentan (*some milk*). Se leen «som» y «éni»."
+				},
+				{
+					"kind": "pairs",
+					"title": "Can you count it?",
+					"rows": [
+						{
+							"a": "a waffle · some waffles",
+							"b": "Se cuenta: uno o varios."
+						},
+						{
+							"a": "some milk · some coffee · some bacon",
+							"b": "No se cuenta: sin *a* y sin plural."
+						},
+						{
+							"a": "a glass of milk · a slice of bread",
+							"b": "Para contarlo, usa un vaso, una rebanada…"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Offers and questions",
+					"head": [
+						"empieza",
+						"some / any",
+						"cosa"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Would you like"
+								},
+								{
+									"de": "some"
+								},
+								{
+									"de": "coffee?"
+								}
+							],
+							"en": "¿Le gustaría un poco de café?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I have"
+								},
+								{
+									"de": "some"
+								},
+								{
+									"de": "water?"
+								}
+							],
+							"en": "¿Me da un poco de agua?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Do you have"
+								},
+								{
+									"de": "any"
+								},
+								{
+									"de": "syrup?"
+								}
+							],
+							"en": "¿Tienen jarabe?"
+						},
+						{
+							"cells": [
+								{
+									"de": "We don't have"
+								},
+								{
+									"de": "any"
+								},
+								{
+									"de": "eggs."
+								}
+							],
+							"en": "No tenemos huevos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Dos errores típicos",
+					"text": "En frases afirmativas no va *any*: **I have some milk**, no *I have any milk*. Y *bread* no se cuenta: no *two breads*, sino **two slices of bread**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We have",
+						"options": [
+							"some",
+							"any"
+						],
+						"after": "waffles.",
+						"answer": "some"
+					},
+					{
+						"before": "We don't have",
+						"options": [
+							"any",
+							"some"
+						],
+						"after": "pancakes.",
+						"answer": "any"
+					},
+					{
+						"before": "Do you have",
+						"options": [
+							"any",
+							"some"
+						],
+						"after": "syrup?",
+						"answer": "any"
+					},
+					{
+						"before": "Would you like",
+						"options": [
+							"some",
+							"any"
+						],
+						"after": "coffee?",
+						"answer": "some"
+					},
+					{
+						"before": "I'd like",
+						"options": [
+							"an",
+							"some"
+						],
+						"after": "egg.",
+						"answer": "an"
+					},
+					{
+						"before": "I'd like",
+						"options": [
+							"some",
+							"a"
+						],
+						"after": "milk.",
+						"answer": "some"
+					}
+				]
+			},
+			"fact": "En ofertas y pedidos se usa *some* aunque sea una pregunta: *Would you like some coffee?* Así suena a que esperas un sí. *Any* queda para cuando de verdad no sabes si hay."
+		}
+	],
+	"document": {
+		"photo": "b2en12_breakfast_doc",
+		"caption": "A breakfast menu",
+		"intro": "Un diner abierto de noche sirve el mismo desayuno a cualquier hora. Busca platos y precios. *Sides* son los acompañamientos. Los precios se leen con dos números: $8.25 es *eight twenty-five*.",
+		"fact": "En las cartas de Estados Unidos el precio no incluye la propina, y a menudo tampoco el impuesto (*tax*): se suman al pagar.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the menu",
+				"instruction": "Lee la carta y escribe cada precio o dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A waffle with syrup costs $",
+						"after": ".",
+						"answer": "8.25"
+					},
+					{
+						"before": "A cheese omelet costs $",
+						"after": ".",
+						"answer": "9.50"
+					},
+					{
+						"before": "Coffee costs $",
+						"after": ".",
+						"answer": "2.50"
+					},
+					{
+						"before": "A bagel with jam costs $",
+						"after": ".",
+						"answer": "3.50"
+					},
+					{
+						"before": "The diner is open",
+						"after": "hours.",
+						"answer": "24"
+					}
+				]
+			},
+			{
+				"title": "Read the menu",
+				"instruction": "Rodea lo que dice la carta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Hash browns are a",
+						"options": [
+							"side",
+							"drink"
+						],
+						"after": ".",
+						"answer": "side"
+					},
+					{
+						"before": "You can have",
+						"options": [
+							"three",
+							"five"
+						],
+						"after": "pancakes.",
+						"answer": "three"
+					},
+					{
+						"before": "The coffee has free",
+						"options": [
+							"refills",
+							"syrup"
+						],
+						"after": ".",
+						"answer": "refills"
+					},
+					{
+						"before": "Hot chocolate costs",
+						"options": [
+							"$3.50",
+							"$3.05"
+						],
+						"after": ".",
+						"answer": "$3.50"
+					},
+					{
+						"before": "Ham and eggs costs",
+						"options": [
+							"$8.75",
+							"$7.85"
+						],
+						"after": ".",
+						"answer": "$8.75"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "A cup, a glass, a slice or a bowl?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "A",
+					"options": [
+						"cup",
+						"slice"
+					],
+					"after": "of coffee.",
+					"answer": "cup"
+				},
+				{
+					"before": "A",
+					"options": [
+						"slice",
+						"glass"
+					],
+					"after": "of pie.",
+					"answer": "slice"
+				},
+				{
+					"before": "A",
+					"options": [
+						"glass",
+						"slice"
+					],
+					"after": "of water.",
+					"answer": "glass"
+				},
+				{
+					"before": "A",
+					"options": [
+						"bowl",
+						"slice"
+					],
+					"after": "of soup.",
+					"answer": "bowl"
+				},
+				{
+					"before": "A",
+					"options": [
+						"slice",
+						"cup"
+					],
+					"after": "of bread.",
+					"answer": "slice"
+				},
+				{
+					"before": "A",
+					"options": [
+						"glass",
+						"slice"
+					],
+					"after": "of orange juice.",
+					"answer": "glass"
+				},
+				{
+					"before": "A",
+					"options": [
+						"cup",
+						"slice"
+					],
+					"after": "of tea.",
+					"answer": "cup"
+				},
+				{
+					"before": "A",
+					"options": [
+						"bowl",
+						"slice"
+					],
+					"after": "of oatmeal.",
+					"answer": "bowl"
+				}
+			]
+		},
+		{
+			"title": "A / an or some?",
+			"instruction": "Escribe cada palabra en su columna: lo que se cuenta o lo que no se cuenta.",
+			"kind": "sort",
+			"columns": [
+				"a / an",
+				"some"
+			],
+			"words": [
+				"egg",
+				"milk",
+				"waffle",
+				"bacon",
+				"bagel",
+				"syrup",
+				"omelet",
+				"oatmeal",
+				"muffin",
+				"ice"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "A, an or some?",
+			"instruction": "Escribe *a*, *an* o *some* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_ei",
+					"label": "",
+					"answer": "an egg"
+				},
+				{
+					"image": "enb_bacon",
+					"label": "",
+					"answer": "some bacon"
+				},
+				{
+					"image": "enb_sandwich",
+					"label": "",
+					"answer": "a sandwich"
+				},
+				{
+					"image": "cpd_suppe",
+					"label": "",
+					"answer": "some soup"
+				},
+				{
+					"image": "enb_cheeseburger",
+					"label": "",
+					"answer": "a cheeseburger"
+				},
+				{
+					"image": "enb_fries",
+					"label": "",
+					"answer": "some fries"
+				},
+				{
+					"image": "butter",
+					"label": "",
+					"answer": "some butter"
+				},
+				{
+					"image": "zitrone",
+					"label": "",
+					"answer": "a lemon"
+				}
+			]
+		},
+		{
+			"title": "Some or any?",
+			"instruction": "Escribe some o any.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "We have",
+					"after": "waffles.",
+					"answer": "some"
+				},
+				{
+					"before": "We don't have",
+					"after": "pancakes.",
+					"answer": "any"
+				},
+				{
+					"before": "Do you have",
+					"after": "syrup?",
+					"answer": "any"
+				},
+				{
+					"before": "Would you like",
+					"after": "coffee?",
+					"answer": "some"
+				},
+				{
+					"before": "I don't want",
+					"after": "ketchup.",
+					"answer": "any"
+				},
+				{
+					"before": "Can I have",
+					"after": "water, please?",
+					"answer": "some"
+				},
+				{
+					"before": "There aren't",
+					"after": "eggs.",
+					"answer": "any"
+				},
+				{
+					"before": "We have",
+					"after": "ice cream.",
+					"answer": "some"
+				}
+			]
+		},
+		{
+			"title": "Another night, another diner",
+			"instruction": "Escucha la grabación del código: Tom está solo en otro diner (con otra mesera, Jo, y otro viaje: no es la noche de Ana y Ben). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Tom says: I’m tired and ...",
+					"answer": "hungry"
+				},
+				{
+					"prompt": "The coffee comes with free ...",
+					"answer": "refills"
+				},
+				{
+					"prompt": "Tom would like pancakes, two eggs and ...",
+					"answer": "bacon"
+				},
+				{
+					"prompt": "Tom wants a side of ...",
+					"answer": "fries"
+				},
+				{
+					"prompt": "Tom says: Here’s a ...",
+					"answer": "twenty"
+				},
+				{
+					"prompt": "Tom drives all night to the Grand ...",
+					"answer": "Canyon"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "What do you say?",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Would you like some syrup?",
+				"For here or to go?",
+				"How much is the waffle?",
+				"Do you have any pancakes?",
+				"Can I have the check, please?",
+				"I'd like a waffle, please."
+			],
+			"right": [
+				"No, we don't.",
+				"Here you go.",
+				"Yes, please.",
+				"Sure. Anything to drink?",
+				"For here, please.",
+				"It's eight twenty-five."
+			],
+			"answers": [
+				2,
+				4,
+				5,
+				0,
+				1,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I like a waffle, please.",
+					"answer": "I'd like a waffle, please."
+				},
+				{
+					"prompt": "We don't have some eggs.",
+					"answer": "We don't have any eggs."
+				},
+				{
+					"prompt": "Do you have some syrup?",
+					"answer": "Do you have any syrup?"
+				},
+				{
+					"prompt": "I have any milk.",
+					"answer": "I have some milk."
+				},
+				{
+					"prompt": "Two breads, please.",
+					"answer": "Two slices of bread, please."
+				},
+				{
+					"prompt": "A cup coffee, please.",
+					"answer": "A cup of coffee, please."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "pour",
+						"en": "servir un líquido",
+						"eg": "Rita *pours* more coffee in my cup."
+					},
+					{
+						"de": "serve",
+						"en": "servir, atender",
+						"eg": "The diner *serves* breakfast at midnight."
+					},
+					{
+						"de": "taste",
+						"en": "probar",
+						"eg": "*Taste* the syrup!"
+					},
+					{
+						"de": "fry",
+						"en": "freír",
+						"eg": "The cook *fries* the eggs."
+					},
+					{
+						"de": "bake",
+						"en": "hornear",
+						"eg": "They *bake* the muffins."
+					},
+					{
+						"de": "add",
+						"en": "añadir",
+						"eg": "Tom *adds* some ice cream."
+					},
+					{
+						"de": "mix",
+						"en": "mezclar",
+						"eg": "I *mix* the eggs."
+					},
+					{
+						"de": "cut",
+						"en": "cortar",
+						"eg": "I *cut* the waffle."
+					},
+					{
+						"de": "enjoy",
+						"en": "disfrutar",
+						"eg": "Tom *enjoys* his waffles."
+					}
+				]
+			},
+			{
+				"title": "How is the food? · cómo está la comida",
+				"items": [
+					{
+						"de": "salty",
+						"en": "salado",
+						"eg": "The fries are *salty*."
+					},
+					{
+						"de": "crispy",
+						"en": "crujiente",
+						"eg": "The bacon is *crispy*."
+					},
+					{
+						"de": "sticky",
+						"en": "pegajoso",
+						"eg": "The syrup is *sticky*."
+					},
+					{
+						"de": "tasty",
+						"en": "sabroso",
+						"eg": "The omelet is *tasty*."
+					},
+					{
+						"de": "plain",
+						"en": "natural, sin nada",
+						"eg": "I like *plain* yogurt."
+					},
+					{
+						"de": "spicy",
+						"en": "picante",
+						"eg": "The sausage is *spicy*."
+					},
+					{
+						"de": "burnt",
+						"en": "quemado",
+						"eg": "The toast is *burnt*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "another",
+						"en": "otro, otra",
+						"eg": "Can I have *another* coffee?"
+					},
+					{
+						"de": "enough",
+						"en": "suficiente",
+						"eg": "No more, thank you. That is *enough*."
+					},
+					{
+						"de": "else",
+						"en": "más, otro",
+						"eg": "What *else* do you want?"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: pour · serve · fry · crispy · another · enough. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The cook can",
+					"after": "the eggs.",
+					"answer": "fry"
+				},
+				{
+					"before": "Rita can",
+					"after": "more coffee in my cup.",
+					"answer": "pour"
+				},
+				{
+					"before": "The diner can",
+					"after": "breakfast at midnight.",
+					"answer": "serve"
+				},
+				{
+					"before": "The bacon is",
+					"after": ".",
+					"answer": "crispy"
+				},
+				{
+					"before": "Can I have",
+					"after": "coffee, please?",
+					"answer": "another"
+				},
+				{
+					"before": "No more, thank you. That is",
+					"after": ".",
+					"answer": "enough"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, los días, los pronombres, want y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "___ 7:30 (at / on / in)",
+					"answer": "at"
+				},
+				{
+					"prompt": "___ Monday (at / on / in)",
+					"answer": "on"
+				},
+				{
+					"prompt": "The month after March:",
+					"answer": "April"
+				},
+				{
+					"prompt": "Add never: Tom eats breakfast.",
+					"answer": "Tom never eats breakfast."
+				},
+				{
+					"prompt": "Ana is my friend. I like ... (her / she)",
+					"answer": "her"
+				},
+				{
+					"prompt": "She ___ a coffee. (want)",
+					"answer": "wants"
+				},
+				{
+					"prompt": "Can you swim? (yes)",
+					"answer": "Yes, I can."
+				},
+				{
+					"prompt": "We ___ from Mexico. (am / is / are)",
+					"answer": "are"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My breakfast",
+			"intro": "Lee cómo Tom describe su desayuno y escribe cinco frases sobre el tuyo: lo que pides y lo que no quieres.",
+			"model": {
+				"by": "Tom",
+				"de": "My breakfast is big.\nI'd like some waffles with syrup.\nI want some bacon and two eggs.\nI don't want any oatmeal.\nAnd I'd like a cup of coffee, please.",
+				"en": "Mi desayuno es grande. Quisiera unos wafles con jarabe. Quiero tocino y dos huevos. No quiero avena. Y quisiera una taza de café, por favor."
+			},
+			"task": {
+				"title": "Your breakfast",
+				"instruction": "Cinco frases sobre tu desayuno.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My breakfast is",
+						"after": ""
+					},
+					{
+						"before": "I'd like some",
+						"after": ""
+					},
+					{
+						"before": "I want",
+						"after": ""
+					},
+					{
+						"before": "I don't want any",
+						"after": ""
+					},
+					{
+						"before": "And I'd like a cup of",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My breakfast is small. I'd like some toast with jam. I want a glass of juice. I don't want any bacon. And I'd like a cup of tea."
+			},
+			"checklist": [
+				"*I’d like* para pedir, no *I like*",
+				"*some* en frases afirmativas, *any* en negaciones y preguntas",
+				"*a cup of*, *a glass of*, *a slice of* antes de lo que no se cuenta"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de mesera en un diner. Pide tu desayuno con I’d like y pregunta Do you have any …? Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Tom está solo en otro diner, a medianoche, con otra mesera. Escúchalo una vez entero y apunta qué pide y cuánto paga."
+	},
+	"canDo": [
+		"Puedo pedir comida con I’d like y Can I have …?",
+		"Puedo decir una taza de, un vaso de y un trozo de",
+		"Puedo usar some en frases afirmativas y any en negaciones y preguntas",
+		"Puedo contestar For here or to go? y pedir la cuenta"
+	]
+}

@@ -1,0 +1,1545 @@
+{
+	"id": "irregular",
+	"n": 2,
+	"title": "What happened?",
+	"subtitle": "Verbos irregulares para contar historias: went, had, did, saw… y bought, thought, found…",
+	"world": "The Science Museum of Minnesota, St. Paul",
+	"accent": "mustard",
+	"quiz": "en_a2_1_irregular_1",
+	"listenQuiz": "en_a2_1_listen_weekend",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Lab, glue, science fun",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_postit",
+				"for": "The glue that did not stick",
+				"note": "Una historia real, la de las notas adhesivas: lee y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_irregular_1",
+				"for": "Went, had, did, saw",
+				"note": "Completa frases con los diez verbos irregulares de la primera página."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_irregular_2",
+				"for": "Bought, thought, found",
+				"note": "Completa frases con los diez verbos de la segunda página."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_irregular_2",
+				"for": "The lab notebook",
+				"note": "Más frases como las de un cuaderno de laboratorio: made, took, put, wrote."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_irregular_1",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de went, had, did y saw, con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_irregular_2",
+				"for": "Exercises 6 and 7",
+				"note": "Más práctica de los verbos de la segunda página."
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Cuenta tu último viaje en voz alta, con el pasado."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un laboratorio y un museo de ciencias. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the lab · en el laboratorio",
+				"items": [
+					{
+						"de": "lab",
+						"en": "laboratorio",
+						"image": "bk_labor"
+					},
+					{
+						"de": "scientist",
+						"en": "científico",
+						"image": "enb_scientist"
+					},
+					{
+						"de": "experiment",
+						"en": "experimento",
+						"image": "enb_experiment"
+					},
+					{
+						"de": "test tube",
+						"en": "tubo de ensayo",
+						"image": "cpd_reagenzglas"
+					},
+					{
+						"de": "beaker",
+						"en": "vaso de precipitados",
+						"image": "enb_beaker"
+					},
+					{
+						"de": "flask",
+						"en": "matraz",
+						"image": "erlenmeyerkolben"
+					},
+					{
+						"de": "microscope",
+						"en": "microscopio",
+						"image": "cpd_mikroskop"
+					},
+					{
+						"de": "lab coat",
+						"en": "bata de laboratorio",
+						"image": "laborkittel"
+					},
+					{
+						"de": "goggles",
+						"en": "gafas de seguridad",
+						"image": "schutzbrille"
+					},
+					{
+						"de": "tweezers",
+						"en": "pinzas",
+						"image": "cpd_pinzette"
+					},
+					{
+						"de": "burner",
+						"en": "mechero",
+						"image": "bunsenbrenner"
+					}
+				]
+			},
+			{
+				"title": "Glue and sticky notes · pegamento y notas",
+				"items": [
+					{
+						"de": "glue",
+						"en": "pegamento",
+						"image": "enb_glue"
+					},
+					{
+						"de": "chemical",
+						"en": "sustancia química"
+					},
+					{
+						"de": "liquid",
+						"en": "líquido"
+					},
+					{
+						"de": "powder",
+						"en": "polvo",
+						"image": "enb_powder"
+					},
+					{
+						"de": "mistake",
+						"en": "error"
+					},
+					{
+						"de": "result",
+						"en": "resultado"
+					},
+					{
+						"de": "invention",
+						"en": "invento"
+					},
+					{
+						"de": "inventor",
+						"en": "inventor",
+						"image": "enb_inventor"
+					},
+					{
+						"de": "sticky note",
+						"en": "nota adhesiva",
+						"image": "enb_sticky_note"
+					},
+					{
+						"de": "discovery",
+						"en": "descubrimiento"
+					}
+				]
+			},
+			{
+				"title": "Science fun · ciencia divertida",
+				"items": [
+					{
+						"de": "fossil",
+						"en": "fósil",
+						"image": "cpd_fossil"
+					},
+					{
+						"de": "magnet",
+						"en": "imán",
+						"image": "magnet"
+					},
+					{
+						"de": "pendulum",
+						"en": "péndulo",
+						"image": "pendel"
+					},
+					{
+						"de": "light bulb",
+						"en": "bombilla, foco",
+						"image": "cpd_gluehbirne"
+					},
+					{
+						"de": "magnifying glass",
+						"en": "lupa",
+						"image": "lupe"
+					},
+					{
+						"de": "planet",
+						"en": "planeta",
+						"image": "enb_planet"
+					},
+					{
+						"de": "rocket",
+						"en": "cohete",
+						"image": "enb_rocket"
+					},
+					{
+						"de": "button",
+						"en": "botón",
+						"image": "enb_button"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What happened? · I lost my keys.",
+				"en": "¿Qué pasó? · Perdí mis llaves."
+			},
+			{
+				"de": "I went to the museum. · I saw a dinosaur.",
+				"en": "Fui al museo. · Vi un dinosaurio."
+			},
+			{
+				"de": "We had lunch at noon.",
+				"en": "Almorzamos al mediodía."
+			},
+			{
+				"de": "She put the glue on a card.",
+				"en": "Puso el pegamento en una tarjeta."
+			},
+			{
+				"de": "She made a new glue.",
+				"en": "Hizo un pegamento nuevo."
+			},
+			{
+				"de": "He took a photo.",
+				"en": "Sacó una foto."
+			},
+			{
+				"de": "I bought a notebook.",
+				"en": "Compré un cuaderno."
+			},
+			{
+				"de": "I thought it was easy.",
+				"en": "Pensé que era fácil."
+			},
+			{
+				"de": "They found a mistake.",
+				"en": "Encontraron un error."
+			},
+			{
+				"de": "Ben told us a story.",
+				"en": "Ben nos contó una historia."
+			},
+			{
+				"de": "Ana wrote a note.",
+				"en": "Ana escribió una nota."
+			},
+			{
+				"de": "I met Dr. Kim.",
+				"en": "Conocí a la doctora Kim."
+			},
+			{
+				"de": "It came off the wall.",
+				"en": "Se despegó de la pared."
+			},
+			{
+				"de": "Ben knew the story.",
+				"en": "Ben sabía la historia."
+			}
+		],
+		"more": "Also in the museum · también en el museo"
+	},
+	"opener": {
+		"photo": "b2en21_irregular_opener",
+		"caption": "A dinosaur in a big science museum in St. Paul.",
+		"questions": [
+			"Is the dinosaur big or small?",
+			"Is there a balcony?",
+			"Are there people?"
+		],
+		"fact": "El museo de ciencias de Minnesota está en St. Paul, a orillas del río Misisipi. En sus salas hay esqueletos de dinosaurios que puedes ver de cerca.",
+		"en": {
+			"caption": "Un dinosaurio en un gran museo de ciencias de St. Paul.",
+			"questions": [
+				"¿El dinosaurio es grande o pequeño?",
+				"¿Hay un balcón?",
+				"¿Hay gente?"
+			]
+		},
+		"labels": [
+			{
+				"de": "skull",
+				"x": 82,
+				"y": 19,
+				"side": "left",
+				"en": "cráneo"
+			},
+			{
+				"de": "neck",
+				"x": 44,
+				"y": 40,
+				"en": "cuello"
+			},
+			{
+				"de": "dinosaur",
+				"x": 14,
+				"y": 52,
+				"en": "dinosaurio"
+			},
+			{
+				"de": "camera",
+				"x": 16,
+				"y": 37,
+				"en": "cámara",
+				"image": "kamera"
+			},
+			{
+				"de": "bone",
+				"x": 10,
+				"y": 70,
+				"en": "hueso",
+				"image": "cpd_knochen"
+			},
+			{
+				"de": "skeleton",
+				"x": 62,
+				"y": 84,
+				"en": "esqueleto"
+			},
+			{
+				"de": "column",
+				"x": 83,
+				"y": 65,
+				"side": "left",
+				"en": "columna"
+			},
+			{
+				"de": "balcony",
+				"x": 60,
+				"y": 27,
+				"en": "balcón",
+				"image": "balkon"
+			},
+			{
+				"de": "railing",
+				"x": 56,
+				"y": 15,
+				"en": "barandilla"
+			},
+			{
+				"de": "bench",
+				"x": 86,
+				"y": 91,
+				"side": "left",
+				"en": "banca",
+				"image": "cpd_parkbank"
+			}
+		]
+	},
+	"reading": {
+		"title": "The glue that came off",
+		"intro": "Ana visita a Ben en Minnesota. Hoy fueron al museo de ciencias de St. Paul y conocieron a la doctora Kim, prima de Ben. Ana llama a Tom y le cuenta qué pasó. *Weak* es «débil»: lo contrario de *strong*.",
+		"photos": [
+			{
+				"photo": "b2en21_irregular_read1",
+				"caption": "A Triceratops skeleton in the museum."
+			},
+			{
+				"photo": "b2en21_irregular_read2",
+				"caption": "The science museum at night, with a crane next to it."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Ana! Your message was \"Call me now!\" What happened?"
+			},
+			{
+				"who": "Ana",
+				"de": "Ben and I went to the science museum in St. Paul today. We met Dr. Kim, Ben's cousin."
+			},
+			{
+				"who": "Tom",
+				"de": "A real scientist? Wow!"
+			},
+			{
+				"who": "Ana",
+				"de": "She made a new glue in her lab. She thought it was very strong."
+			},
+			{
+				"who": "Tom",
+				"de": "And?"
+			},
+			{
+				"who": "Ana",
+				"de": "She put a little glue on a card."
+			},
+			{
+				"who": "Ana",
+				"de": "I put the card on the wall. Five seconds later, it came off!"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no! So the glue was weak."
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. Dr. Kim was sad. But Ben knew a story about a weak glue."
+			},
+			{
+				"who": "Ana",
+				"de": "He told us the story of the sticky note. A scientist made a weak glue, and nobody wanted it. Then a man had an idea: a note for his book!"
+			},
+			{
+				"who": "Ana",
+				"de": "Dr. Kim was very excited. She wrote an idea in her notebook. Then we went to the museum shop, bought yellow paper and made sticky notes!"
+			},
+			{
+				"who": "Tom",
+				"de": "Sticky notes! That's a great idea!"
+			},
+			{
+				"who": "Ana",
+				"de": "I took the first note. It stayed on my coat all day."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, I lost my keys this morning. Is there a glue for that?"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, keys aren't paper!"
+			}
+		],
+		"en": "Tom: ¡Ana! Tu mensaje: «¡Llámame ya!». ¿Qué pasó? · Ana: Ben y yo fuimos hoy al museo de ciencias de St. Paul. Conocimos a la doctora Kim, la prima de Ben. · Tom: ¿Una científica de verdad? ¡Guau! · Ana: Hizo un pegamento nuevo en su laboratorio. Pensó que era muy fuerte. · Tom: ¿Y? · Ana: Puso un poco de pegamento en una tarjeta. · Ana: Puse la tarjeta en la pared. ¡Cinco segundos después, se despegó! · Tom: ¡Ay, no! Entonces el pegamento era débil. · Ana: Sí. La doctora Kim estaba triste. Pero Ben sabía una historia sobre un pegamento débil. · Ana: Nos contó la historia de la nota adhesiva. Un científico hizo un pegamento débil y nadie lo quiso. Luego un hombre tuvo una idea: ¡una nota para su libro! · Ana: La doctora Kim estaba muy emocionada. Escribió una idea en su cuaderno. Luego fuimos a la tienda del museo, compramos papel amarillo e hicimos notas adhesivas. · Tom: ¡Notas adhesivas! ¡Qué gran idea! · Ana: Yo tomé la primera nota. Se quedó en mi abrigo todo el día. · Tom: Ana, esta mañana perdí mis llaves. ¿Hay un pegamento para eso? · Ana: Tom, ¡las llaves no son papel!",
+		"fact": "Las notas adhesivas amarillas nacieron de verdad de un pegamento débil: un científico de una empresa de Minnesota lo hizo por error a finales de los años sesenta, y nadie lo quería. Hoy las usamos todos los días.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana went to the science museum in",
+						"options": [
+							"Boston",
+							"St. Paul"
+						],
+						"after": ".",
+						"answer": "St. Paul"
+					},
+					{
+						"before": "Dr. Kim is Ben's",
+						"options": [
+							"cousin",
+							"teacher"
+						],
+						"after": ".",
+						"answer": "cousin"
+					},
+					{
+						"before": "Dr. Kim thought the glue was",
+						"options": [
+							"strong",
+							"weak"
+						],
+						"after": ".",
+						"answer": "strong"
+					},
+					{
+						"before": "The card came off the wall after five",
+						"options": [
+							"minutes",
+							"seconds"
+						],
+						"after": ".",
+						"answer": "seconds"
+					},
+					{
+						"before": "At the museum shop they bought",
+						"options": [
+							"a notebook",
+							"yellow paper"
+						],
+						"after": ".",
+						"answer": "yellow paper"
+					},
+					{
+						"before": "Tom lost his",
+						"options": [
+							"keys",
+							"phone"
+						],
+						"after": ".",
+						"answer": "keys"
+					}
+				]
+			},
+			{
+				"title": "Who did it?",
+				"instruction": "Une cada persona con lo que hizo, según el texto.",
+				"kind": "match",
+				"left": [
+					"Dr. Kim",
+					"Ben",
+					"Ana",
+					"Tom"
+				],
+				"right": [
+					"took the first note",
+					"made a new glue",
+					"lost his keys",
+					"knew a story"
+				],
+				"answers": [
+					1,
+					3,
+					0,
+					2
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Went, had, did, saw",
+			"subheading": "Los verbos más usados no llevan -ed: go cambia a went, y se aprenden como palabras",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Ten verbs to know",
+					"head": [
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						},
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						}
+					],
+					"rows": [
+						[
+							"*go*",
+							"**went**",
+							"*have*",
+							"**had**"
+						],
+						[
+							"*do*",
+							"**did**",
+							"*see*",
+							"**saw**"
+						],
+						[
+							"*come*",
+							"**came**",
+							"*get*",
+							"**got**"
+						],
+						[
+							"*make*",
+							"**made**",
+							"*say*",
+							"**said**"
+						],
+						[
+							"*take*",
+							"**took**",
+							"*eat*",
+							"**ate**"
+						]
+					],
+					"note": "Una sola forma para todos: *I went, she went, they went*. Suenan: *said* «sed», *saw* «so», *ate* «eit», *took* «tuk», *went* «uent»."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nunca «goed»",
+					"text": "Es el error más común: añadir -ed a un verbo irregular. Mal: *I goed*, *she eated*, *we haved*, *Tom maked soup*. Bien: **I went**, **she ate**, **we had**, **Tom made soup**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Five in a sentence",
+					"rows": [
+						{
+							"a": "I *went* to the museum.",
+							"b": "Fui al museo."
+						},
+						{
+							"a": "We *saw* a dinosaur.",
+							"b": "Vimos un dinosaurio."
+						},
+						{
+							"a": "He *came* home at six.",
+							"b": "Llegó a casa a las seis."
+						},
+						{
+							"a": "She *had* lunch at noon.",
+							"b": "Almorzó al mediodía."
+						},
+						{
+							"a": "Ben *ate* a sandwich.",
+							"b": "Ben comió un sándwich."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Get tiene muchos sentidos",
+					"text": "*Got* es el pasado de *get* y cambia con la frase: *I got a message* (recibí), *We got home at six* (llegamos), *She got tired* (se cansó). Con *do*: *did* es el pasado de *do*: *I did my homework* (hice mi tarea)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Yesterday we",
+						"options": [
+							"goed",
+							"went"
+						],
+						"after": "to the museum.",
+						"answer": "went"
+					},
+					{
+						"before": "She",
+						"options": [
+							"had",
+							"haved"
+						],
+						"after": "a coffee at noon.",
+						"answer": "had"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"made",
+							"maked"
+						],
+						"after": "soup for dinner.",
+						"answer": "made"
+					},
+					{
+						"before": "I",
+						"options": [
+							"saw",
+							"seed"
+						],
+						"after": "a big dinosaur.",
+						"answer": "saw"
+					},
+					{
+						"before": "Ben",
+						"options": [
+							"ate",
+							"eated"
+						],
+						"after": "a sandwich.",
+						"answer": "ate"
+					},
+					{
+						"before": "She",
+						"options": [
+							"said",
+							"sayed"
+						],
+						"after": "hello to me.",
+						"answer": "said"
+					}
+				]
+			},
+			"fact": "*Said* se escribe con *ai*, pero suena «sed», como *red*. No es «seid»: es una de las palabras que más se pronuncian mal."
+		},
+		{
+			"heading": "Bought, thought, found",
+			"subheading": "Diez verbos más para contar historias, y cuatro que no cambian",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Ten more",
+					"head": [
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						},
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						}
+					],
+					"rows": [
+						[
+							"*buy*",
+							"**bought**",
+							"*write*",
+							"**wrote**"
+						],
+						[
+							"*think*",
+							"**thought**",
+							"*know*",
+							"**knew**"
+						],
+						[
+							"*find*",
+							"**found**",
+							"*leave*",
+							"**left**"
+						],
+						[
+							"*give*",
+							"**gave**",
+							"*meet*",
+							"**met**"
+						],
+						[
+							"*tell*",
+							"**told**",
+							"*lose*",
+							"**lost**"
+						]
+					],
+					"note": "Dos suenan casi igual: *bought* «bot» y *thought* «zot». *Knew* suena «niu», como *new*."
+				},
+				{
+					"kind": "table",
+					"title": "Four that do not change",
+					"head": [
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*put*",
+							"**put**",
+							"I put the glue on a card."
+						],
+						[
+							"*cut*",
+							"**cut**",
+							"She cut the paper."
+						],
+						[
+							"*hit*",
+							"**hit**",
+							"The ball hit the wall."
+						],
+						[
+							"*read*",
+							"**read**",
+							"I read a book. («red»)"
+						]
+					],
+					"note": "*Read* se escribe igual en pasado, pero suena «red»."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nunca «buyed»",
+					"text": "Mismo error que en la página anterior. Mal: *I buyed*, *she thinked*, *he finded*, *we putted*. Bien: **I bought**, **she thought**, **he found**, **we put**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Useful in a story",
+					"rows": [
+						{
+							"a": "I *lost* my keys last night.",
+							"b": "Anoche perdí mis llaves."
+						},
+						{
+							"a": "Ben *told* us a story.",
+							"b": "Ben nos contó una historia."
+						},
+						{
+							"a": "Ana *wrote* a note.",
+							"b": "Ana escribió una nota."
+						},
+						{
+							"a": "We *met* Dr. Kim.",
+							"b": "Conocimos a la doctora Kim."
+						},
+						{
+							"a": "He *left* at six.",
+							"b": "Salió a las seis."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Yesterday I",
+						"options": [
+							"bought",
+							"buyed"
+						],
+						"after": "a notebook.",
+						"answer": "bought"
+					},
+					{
+						"before": "She",
+						"options": [
+							"thinked",
+							"thought"
+						],
+						"after": "it was easy.",
+						"answer": "thought"
+					},
+					{
+						"before": "Ben",
+						"options": [
+							"finded",
+							"found"
+						],
+						"after": "a pen on the floor.",
+						"answer": "found"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"telled",
+							"told"
+						],
+						"after": "a long story.",
+						"answer": "told"
+					},
+					{
+						"before": "I",
+						"options": [
+							"losed",
+							"lost"
+						],
+						"after": "my keys last night.",
+						"answer": "lost"
+					},
+					{
+						"before": "Yesterday I",
+						"options": [
+							"put",
+							"putted"
+						],
+						"after": "the glue on the table.",
+						"answer": "put"
+					}
+				]
+			},
+			"fact": "Cuatro verbos no cambian nunca: *put, cut, hit, read*. Para saber si *I read* es presente o pasado, mira la palabra de tiempo: *every day* o *yesterday*."
+		}
+	],
+	"document": {
+		"photo": "b2en21_irregular_doc",
+		"caption": "A page of a lab notebook",
+		"intro": "Un científico escribe en su cuaderno de laboratorio lo que hizo, hora por hora. Esta es la página de la doctora Kim, inventada. *Powder* es «polvo», *beaker* «vaso de precipitados», *result* «resultado», *weak* «débil» y *sticky notes* «notas adhesivas».",
+		"fact": "Los científicos anotan cada paso, también los errores: así otras personas pueden repetir la prueba.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "What did she do?",
+				"instruction": "Lee el cuaderno y escribe la palabra o el número.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "At 9:00 Dr. Kim made a new",
+						"after": ".",
+						"answer": "glue"
+					},
+					{
+						"before": "She put the powder in the",
+						"after": ".",
+						"answer": "beaker"
+					},
+					{
+						"before": "The card stayed on the wall for",
+						"after": "seconds.",
+						"answer": "5"
+					},
+					{
+						"before": "Ben told her a",
+						"after": ".",
+						"answer": "story"
+					},
+					{
+						"before": "They bought yellow",
+						"after": ".",
+						"answer": "paper"
+					},
+					{
+						"before": "They made",
+						"after": "sticky notes.",
+						"answer": "20"
+					}
+				]
+			},
+			{
+				"title": "What does the notebook say?",
+				"instruction": "Rodea lo que dice el cuaderno.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The glue was",
+						"options": [
+							"strong",
+							"weak"
+						],
+						"after": ".",
+						"answer": "weak"
+					},
+					{
+						"before": "Dr. Kim took two spoons of",
+						"options": [
+							"powder",
+							"sugar"
+						],
+						"after": ".",
+						"answer": "powder"
+					},
+					{
+						"before": "She put the glue on a",
+						"options": [
+							"book",
+							"card"
+						],
+						"after": ".",
+						"answer": "card"
+					},
+					{
+						"before": "She wrote down a new",
+						"options": [
+							"idea",
+							"result"
+						],
+						"after": ".",
+						"answer": "idea"
+					},
+					{
+						"before": "At 11:15 they",
+						"options": [
+							"bought",
+							"found"
+						],
+						"after": "yellow paper.",
+						"answer": "bought"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Went or go?",
+			"instruction": "Rodea la palabra correcta. La palabra de tiempo te ayuda.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Yesterday we",
+					"options": [
+						"go",
+						"went"
+					],
+					"after": "to the museum.",
+					"answer": "went"
+				},
+				{
+					"before": "Last night I",
+					"options": [
+						"had",
+						"have"
+					],
+					"after": "a great dinner.",
+					"answer": "had"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"take",
+						"took"
+					],
+					"after": "a photo of the dinosaur.",
+					"answer": "took"
+				},
+				{
+					"before": "Ana",
+					"options": [
+						"saw",
+						"see"
+					],
+					"after": "a sticky note on her coat.",
+					"answer": "saw"
+				},
+				{
+					"before": "He",
+					"options": [
+						"came",
+						"come"
+					],
+					"after": "home at six last night.",
+					"answer": "came"
+				},
+				{
+					"before": "Last week they",
+					"options": [
+						"bought",
+						"buy"
+					],
+					"after": "yellow paper.",
+					"answer": "bought"
+				},
+				{
+					"before": "I",
+					"options": [
+						"lose",
+						"lost"
+					],
+					"after": "my keys yesterday.",
+					"answer": "lost"
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"tell",
+						"told"
+					],
+					"after": "us a story on Tuesday.",
+					"answer": "told"
+				}
+			]
+		},
+		{
+			"title": "Yesterday in the lab",
+			"instruction": "Escribe el verbo en pasado. Cada verbo está entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Dr. Kim",
+					"after": "a new glue. (make)",
+					"answer": "made"
+				},
+				{
+					"before": "Ana",
+					"after": "it was a good idea. (think)",
+					"answer": "thought"
+				},
+				{
+					"before": "Tom",
+					"after": "his keys on the table. (put)",
+					"answer": "put"
+				},
+				{
+					"before": "Ben",
+					"after": "a story about a weak glue. (know)",
+					"answer": "knew"
+				},
+				{
+					"before": "Ana",
+					"after": "the first note. (take)",
+					"answer": "took"
+				},
+				{
+					"before": "Dr. Kim",
+					"after": "a new idea in her notebook. (write)",
+					"answer": "wrote"
+				},
+				{
+					"before": "We",
+					"after": "the museum shop. (see)",
+					"answer": "saw"
+				},
+				{
+					"before": "I",
+					"after": "Dr. Kim on Tuesday. (meet)",
+					"answer": "met"
+				}
+			]
+		},
+		{
+			"title": "Today and yesterday",
+			"instruction": "Une cada verbo con su pasado.",
+			"kind": "match",
+			"left": [
+				"go",
+				"have",
+				"see",
+				"make",
+				"buy",
+				"think",
+				"tell",
+				"leave"
+			],
+			"right": [
+				"bought",
+				"saw",
+				"left",
+				"went",
+				"thought",
+				"had",
+				"made",
+				"told"
+			],
+			"answers": [
+				3,
+				5,
+				1,
+				6,
+				0,
+				4,
+				7,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "laborkittel",
+					"label": "",
+					"answer": "a lab coat"
+				},
+				{
+					"image": "cpd_reagenzglas",
+					"label": "",
+					"answer": "a test tube"
+				},
+				{
+					"image": "erlenmeyerkolben",
+					"label": "",
+					"answer": "a flask"
+				},
+				{
+					"image": "cpd_mikroskop",
+					"label": "",
+					"answer": "a microscope"
+				},
+				{
+					"image": "magnet",
+					"label": "",
+					"answer": "a magnet"
+				},
+				{
+					"image": "cpd_gluehbirne",
+					"label": "",
+					"answer": "a light bulb"
+				},
+				{
+					"image": "lupe",
+					"label": "",
+					"answer": "a magnifying glass"
+				},
+				{
+					"image": "cpd_fossil",
+					"label": "",
+					"answer": "a fossil"
+				}
+			]
+		},
+		{
+			"title": "More about last weekend",
+			"instruction": "Escucha otra vez la grabación del código, la de Dan y Ruth del primer capítulo (no es la historia de Ana). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Dan and his cousin watched a ___ game.",
+					"answer": "baseball"
+				},
+				{
+					"prompt": "Dan cooked dinner at his cousin's",
+					"answer": "apartment"
+				},
+				{
+					"prompt": "On Sunday Dan cleaned the",
+					"answer": "kitchen"
+				},
+				{
+					"prompt": "Dan wanted ___ paint.",
+					"answer": "red"
+				},
+				{
+					"prompt": "Ruth worked for only ___ hour on Sunday.",
+					"answer": "one"
+				},
+				{
+					"prompt": "Ruth listened to ___ all afternoon.",
+					"answer": "music"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Regular or irregular?",
+			"instruction": "Escribe cada verbo en su columna: el pasado de los regulares lleva -ed; el de los irregulares es otra palabra.",
+			"kind": "sort",
+			"columns": [
+				"regular",
+				"irregular"
+			],
+			"words": [
+				"walk",
+				"go",
+				"play",
+				"see",
+				"cook",
+				"make",
+				"visit",
+				"buy",
+				"listen"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Ana goed to Boston last week.",
+					"answer": "Ana went to Boston last week."
+				},
+				{
+					"prompt": "Tom eated all the soup.",
+					"answer": "Tom ate all the soup."
+				},
+				{
+					"prompt": "We buyed a red pen.",
+					"answer": "We bought a red pen."
+				},
+				{
+					"prompt": "Omar thinked it was a good idea.",
+					"answer": "Omar thought it was a good idea."
+				},
+				{
+					"prompt": "We finded the old photos.",
+					"answer": "We found the old photos."
+				},
+				{
+					"prompt": "Ben maked a card for Ana.",
+					"answer": "Ben made a card for Ana."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "test",
+						"en": "probar, hacer una prueba",
+						"eg": "Dr. Kim *tested* the glue."
+					},
+					{
+						"de": "invent",
+						"en": "inventar",
+						"eg": "A scientist *invented* a new glue."
+					},
+					{
+						"de": "measure",
+						"en": "medir",
+						"eg": "She *measured* the powder."
+					},
+					{
+						"de": "explain",
+						"en": "explicar",
+						"eg": "Ben *explained* the story."
+					},
+					{
+						"de": "stick",
+						"en": "pegarse",
+						"eg": "The note *sticks* to the wall."
+					},
+					{
+						"de": "discover",
+						"en": "descubrir",
+						"eg": "They *discovered* a mistake."
+					},
+					{
+						"de": "improve",
+						"en": "mejorar",
+						"eg": "Dr. Kim *improved* the glue."
+					},
+					{
+						"de": "fail",
+						"en": "fallar, fracasar",
+						"eg": "The first test *failed*."
+					},
+					{
+						"de": "succeed",
+						"en": "tener éxito",
+						"eg": "The second test *succeeded*."
+					},
+					{
+						"de": "imagine",
+						"en": "imaginar",
+						"eg": "Ana *imagined* a better note."
+					}
+				]
+			},
+			{
+				"title": "Describing words · para describir",
+				"items": [
+					{
+						"de": "weak",
+						"en": "débil",
+						"eg": "The first glue was *weak*."
+					},
+					{
+						"de": "useful",
+						"en": "útil",
+						"eg": "A sticky note is *useful*."
+					},
+					{
+						"de": "useless",
+						"en": "inútil",
+						"eg": "A weak glue seemed *useless*."
+					},
+					{
+						"de": "clever",
+						"en": "inteligente, ingenioso",
+						"eg": "Dr. Kim is a *clever* scientist."
+					},
+					{
+						"de": "strange",
+						"en": "extraño",
+						"eg": "It was a *strange* day."
+					},
+					{
+						"de": "curious",
+						"en": "curioso",
+						"eg": "Ana was *curious*."
+					}
+				]
+			},
+			{
+				"title": "Small phrases · frases útiles",
+				"items": [
+					{
+						"de": "by mistake",
+						"en": "por error",
+						"eg": "She made a weak glue *by mistake*."
+					},
+					{
+						"de": "on purpose",
+						"en": "a propósito",
+						"eg": "Nobody did it *on purpose*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: test · invented · measured · weak · useful · by mistake.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Dr. Kim wanted to",
+					"after": "the new glue.",
+					"answer": "test"
+				},
+				{
+					"before": "A scientist",
+					"after": "the sticky note.",
+					"answer": "invented"
+				},
+				{
+					"before": "She",
+					"after": "two spoons of powder.",
+					"answer": "measured"
+				},
+				{
+					"before": "The first glue was",
+					"after": ". It came off.",
+					"answer": "weak"
+				},
+				{
+					"before": "A sticky note is very",
+					"after": ". We use it every day.",
+					"answer": "useful"
+				},
+				{
+					"before": "I lost my keys",
+					"after": ". It wasn't my idea.",
+					"answer": "by mistake"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: *was*, *were* y el pasado con -ed.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Yesterday I ___ at the museum. (was / were)",
+					"answer": "was"
+				},
+				{
+					"prompt": "We ___ in New York last week. (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Tom ___ a big soup. (cook)",
+					"answer": "cooked"
+				},
+				{
+					"prompt": "Ms. Grant ___ and laughed. (cry)",
+					"answer": "cried"
+				},
+				{
+					"prompt": "We ___ to the guide. (listen)",
+					"answer": "listened"
+				},
+				{
+					"prompt": "The museum ___ at five. (close)",
+					"answer": "closed"
+				},
+				{
+					"prompt": "Tom was at home. He ___ at the museum. (was / wasn't)",
+					"answer": "wasn't"
+				},
+				{
+					"prompt": "In *called*, the -ed sounds like t, d or id?",
+					"answer": "d"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My day at the science museum",
+			"intro": "Lee cómo Ana cuenta su día en St. Paul y escribe cinco frases sobre un día en un museo o en otro lugar, real o inventado.",
+			"model": {
+				"by": "Ana, in her notebook",
+				"de": "We went to the science museum.\nWe met Dr. Kim and saw her lab.\nBen told us a story about a sticky note.\nWe bought yellow paper and made notes.\nI had a great day.",
+				"en": "Fuimos al museo de ciencias. Conocimos a la doctora Kim y vimos su laboratorio. Ben nos contó una historia sobre una nota adhesiva. Compramos papel amarillo e hicimos notas. Tuve un gran día."
+			},
+			"task": {
+				"title": "Your day",
+				"instruction": "Cinco frases: adónde fuiste, qué viste, qué compraste, qué hiciste y cómo fue.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Yesterday I went to",
+						"after": ""
+					},
+					{
+						"before": "I saw",
+						"after": ""
+					},
+					{
+						"before": "I bought",
+						"after": ""
+					},
+					{
+						"before": "I made",
+						"after": ""
+					},
+					{
+						"before": "I had a",
+						"after": "day."
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Yesterday I went to the park. I saw a big dog. I bought a coffee. I made a friend. I had a great day."
+			},
+			"checklist": [
+				"los verbos irregulares sin -ed: *went, saw, bought, made* (nunca *goed*)",
+				"todos los verbos en pasado, con una palabra de tiempo como *yesterday*",
+				"*had* o *got* para los sentidos de «tener» y «recibir»"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I saw, I bought. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Dan y Ruth se cuentan el fin de semana: escúchalos una vez entera y después apunta cada dato."
+	},
+	"canDo": [
+		"Puedo contar lo que hice con went, had, did, saw, came, got, made, said, took y ate",
+		"Puedo usar bought, thought, found, gave, told, wrote, knew, left, met y lost",
+		"Puedo evitar errores como goed, eated y buyed",
+		"Puedo leer una página de un cuaderno de laboratorio y contar qué pasó"
+	]
+}

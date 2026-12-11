@@ -1,0 +1,1608 @@
+{
+	"id": "mail",
+	"n": 4,
+	"title": "The mail goes by mule",
+	"subtitle": "Me, him, her, us, them y los dos modos de pedir lo que quieres: want y would like",
+	"world": "The post office of Supai, Arizona",
+	"accent": "blue",
+	"quiz": "en_a1_2_object_pronouns",
+	"listenQuiz": "en_a1_2_listen_free_time",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "At the post office · Mules and trails",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_mule_mail",
+				"for": "The mail goes by mule",
+				"note": "La misma idea en otro texto."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_object_pronouns",
+				"for": "Me, you, him, her, it, us, them",
+				"note": "Cambia el pronombre sujeto por el de objeto."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_want",
+				"for": "Want and would like",
+				"note": "Elige want, wants o would like, con to y un verbo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_free_time",
+				"for": "The package notice",
+				"note": "Un diálogo con pronombres."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_object_pronouns",
+				"for": "Exercises 1 to 3 · Pronouns",
+				"note": "Más frases con me, him, her, us y them, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_want",
+				"for": "Exercises 4 and 7 · Want",
+				"note": "Más frases con want y would like, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Ask for what you want",
+				"note": "Habla con una IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintiocho palabras para una oficina de correos al fondo de un cañón. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At the post office · en el correo",
+				"items": [
+					{
+						"de": "post office",
+						"en": "oficina de correos",
+						"image": "cpd_post"
+					},
+					{
+						"de": "mail carrier",
+						"en": "cartero, cartera",
+						"image": "paketbote"
+					},
+					{
+						"de": "package",
+						"en": "paquete",
+						"image": "enb_package"
+					},
+					{
+						"de": "postmaster",
+						"en": "jefe de la oficina de correos"
+					},
+					{
+						"de": "delivery",
+						"en": "entrega"
+					},
+					{
+						"de": "label",
+						"en": "etiqueta"
+					},
+					{
+						"de": "postage",
+						"en": "franqueo (el costo del envío)"
+					},
+					{
+						"de": "weight",
+						"en": "peso"
+					},
+					{
+						"de": "rope",
+						"en": "cuerda",
+						"image": "seil"
+					},
+					{
+						"de": "tape",
+						"en": "cinta adhesiva",
+						"image": "klebeband"
+					},
+					{
+						"de": "tracking number",
+						"en": "número de seguimiento"
+					}
+				]
+			},
+			{
+				"title": "Mules and trails · mulas y senderos",
+				"items": [
+					{
+						"de": "mule",
+						"en": "mula",
+						"image": "enb_mule"
+					},
+					{
+						"de": "horse",
+						"en": "caballo",
+						"image": "bk_pferd"
+					},
+					{
+						"de": "saddle",
+						"en": "silla de montar",
+						"image": "sattel"
+					},
+					{
+						"de": "hiker",
+						"en": "excursionista",
+						"image": "enb_hiker"
+					},
+					{
+						"de": "village",
+						"en": "pueblo pequeño",
+						"image": "dorf"
+					},
+					{
+						"de": "waterfall",
+						"en": "cascada",
+						"image": "enb_waterfall"
+					},
+					{
+						"de": "campground",
+						"en": "campamento",
+						"image": "enb_campground"
+					},
+					{
+						"de": "supplies",
+						"en": "provisiones"
+					},
+					{
+						"de": "load",
+						"en": "carga"
+					}
+				]
+			},
+			{
+				"title": "Things to send · cosas para enviar",
+				"items": [
+					{
+						"de": "gift",
+						"en": "regalo",
+						"image": "geschenk"
+					},
+					{
+						"de": "birthday card",
+						"en": "tarjeta de cumpleaños",
+						"image": "bk_gruesskarte"
+					},
+					{
+						"de": "medicine",
+						"en": "medicina",
+						"image": "medikament"
+					},
+					{
+						"de": "groceries",
+						"en": "víveres",
+						"image": "enb_groceries"
+					},
+					{
+						"de": "souvenir",
+						"en": "recuerdo",
+						"image": "enb_souvenir"
+					},
+					{
+						"de": "cookie",
+						"en": "galleta",
+						"image": "enb_cookie"
+					},
+					{
+						"de": "chocolate",
+						"en": "chocolate",
+						"image": "schokolade"
+					},
+					{
+						"de": "balloon",
+						"en": "globo",
+						"image": "enb_balloon"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I want a postcard.",
+				"en": "Quiero una postal."
+			},
+			{
+				"de": "I want to send a package.",
+				"en": "Quiero mandar un paquete."
+			},
+			{
+				"de": "He wants to go home.",
+				"en": "Quiere irse a casa."
+			},
+			{
+				"de": "I'd like a coffee, please.",
+				"en": "Quisiera un café, por favor."
+			},
+			{
+				"de": "Would you like a coffee?",
+				"en": "¿Quiere un café?"
+			},
+			{
+				"de": "Yes, please. · No, thank you.",
+				"en": "Sí, por favor. · No, gracias."
+			},
+			{
+				"de": "a package for me",
+				"en": "un paquete para mí"
+			},
+			{
+				"de": "I love her. · I like them.",
+				"en": "La quiero. · Me gustan."
+			},
+			{
+				"de": "The mule carries it.",
+				"en": "La mula lo lleva."
+			},
+			{
+				"de": "by mule · by helicopter",
+				"en": "en mula · en helicóptero"
+			},
+			{
+				"de": "Can I help you?",
+				"en": "¿En qué puedo ayudarlo?"
+			},
+			{
+				"de": "It's from my mom.",
+				"en": "Es de mi mamá."
+			}
+		],
+		"more": "Also in the village · también en el pueblo"
+	},
+	"opener": {
+		"photo": "b2en12_mail_opener",
+		"caption": "Supai: a village in a canyon, with a helicopter and red cliffs.",
+		"questions": [
+			"Is there a helicopter?",
+			"Are there trees?",
+			"Is the sky blue or gray?"
+		],
+		"fact": "Supai es un pueblo en el fondo del Gran Cañón, en Arizona, a unas 8 millas (13 km) de la carretera más cercana. No hay carros: el correo y los víveres llegan en mula. También hay vuelos en helicóptero. Se dice que es el único lugar de Estados Unidos donde aún se lleva el correo en mula.",
+		"en": {
+			"caption": "Supai: un pueblo en un cañón, con un helicóptero y acantilados rojos.",
+			"questions": [
+				"¿Hay un helicóptero?",
+				"¿Hay árboles?",
+				"¿El cielo es azul o gris?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cloud",
+				"x": 71,
+				"y": 10,
+				"side": "left",
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "sky",
+				"x": 22,
+				"y": 13,
+				"en": "cielo"
+			},
+			{
+				"de": "cliff",
+				"x": 68,
+				"y": 38,
+				"en": "acantilado"
+			},
+			{
+				"de": "helicopter",
+				"x": 7,
+				"y": 47,
+				"en": "helicóptero"
+			},
+			{
+				"de": "tree",
+				"x": 90,
+				"y": 52,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "bush",
+				"x": 40,
+				"y": 57,
+				"en": "arbusto"
+			},
+			{
+				"de": "cabin",
+				"x": 78,
+				"y": 62,
+				"side": "left",
+				"en": "cabaña"
+			},
+			{
+				"de": "landing pad",
+				"x": 10,
+				"y": 70,
+				"en": "helipuerto"
+			},
+			{
+				"de": "grass",
+				"x": 60,
+				"y": 72,
+				"en": "césped"
+			},
+			{
+				"de": "puddle",
+				"x": 45,
+				"y": 81,
+				"en": "charco"
+			},
+			{
+				"de": "mud",
+				"x": 60,
+				"y": 90,
+				"en": "lodo"
+			}
+		]
+	},
+	"reading": {
+		"title": "Mules, a postcard and a package",
+		"intro": "Ana y Omar caminan hasta Supai y entran en la oficina de correos del pueblo. El señor Cruz atiende. *Mr.* es «señor» y va con el apellido, como *Mrs.* y *Ms.*",
+		"photos": [
+			{
+				"photo": "b2en12_mail_read1",
+				"caption": "Mules carry packages on a trail."
+			},
+			{
+				"photo": "b2en12_mail_read2",
+				"caption": "A cabin and red cliffs in Supai."
+			}
+		],
+		"lines": [
+			{
+				"who": "Omar",
+				"de": "Ana, look! Mules! They carry the mail."
+			},
+			{
+				"who": "Ana",
+				"de": "Mules, not trucks? I like them!"
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "Good morning! This is the post office. Can I help you?"
+			},
+			{
+				"who": "Omar",
+				"de": "Yes. I want to send a postcard to my mom in Egypt."
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "OK. The postcard goes by mule tomorrow morning."
+			},
+			{
+				"who": "Omar",
+				"de": "Tomorrow? I want it now!"
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "The mules are on the trail now. They are here at four."
+			},
+			{
+				"who": "Ana",
+				"de": "Omar, please. We can wait."
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "Are you Ana Morales? There is a package for you. It's from Colombia."
+			},
+			{
+				"who": "Ana",
+				"de": "For me? It's from my mom! But how?"
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "By mule. Mules carry everything here."
+			},
+			{
+				"who": "Omar",
+				"de": "A package from Bogotá, by mule! I love it."
+			},
+			{
+				"who": "Ana",
+				"de": "I love her. Look, it's coffee! Mr. Cruz, would you like a coffee?"
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "Yes, please. Thank you!"
+			},
+			{
+				"who": "Omar",
+				"de": "And my postcard?"
+			},
+			{
+				"who": "Mr. Cruz",
+				"de": "It goes tomorrow, Omar. By mule."
+			}
+		],
+		"en": "Omar: ¡Ana, mira! ¡Mulas! Llevan el correo. · Ana: ¿Mulas, no camiones? ¡Me gustan! · Mr. Cruz: ¡Buenos días! Esta es la oficina de correos. ¿Puedo ayudarlos? · Omar: Sí. Quiero mandar una postal a mi mamá en Egipto. · Mr. Cruz: Bien. La postal sale en mula mañana por la mañana. · Omar: ¿Mañana? ¡La quiero ahora! · Mr. Cruz: Las mulas están en el sendero ahora. Estarán aquí a las cuatro. · Ana: Omar, por favor. Podemos esperar. · Mr. Cruz: ¿Usted es Ana Morales? Hay un paquete para usted. Viene de Colombia. · Ana: ¿Para mí? ¡Es de mi mamá! ¿Pero cómo? · Mr. Cruz: En mula. Aquí las mulas llevan todo. · Omar: ¡Un paquete de Bogotá, en mula! Me encanta. · Ana: La quiero mucho. ¡Mira, es café! Señor Cruz, ¿quiere un café? · Mr. Cruz: Sí, por favor. ¡Gracias! · Omar: ¿Y mi postal? · Mr. Cruz: Sale mañana, Omar. En mula.",
+		"fact": "Los paquetes viajan en mula porque no hay carretera hasta Supai. Para llegar a pie desde el camino más cercano se caminan unas ocho millas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Omar wants to send",
+						"options": [
+							"a postcard",
+							"a package"
+						],
+						"after": ".",
+						"answer": "a postcard"
+					},
+					{
+						"before": "The postcard goes",
+						"options": [
+							"tomorrow",
+							"now"
+						],
+						"after": ".",
+						"answer": "tomorrow"
+					},
+					{
+						"before": "Ana's package is from",
+						"options": [
+							"Colombia",
+							"Egypt"
+						],
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "The package comes by",
+						"options": [
+							"mule",
+							"truck"
+						],
+						"after": ".",
+						"answer": "mule"
+					},
+					{
+						"before": "In the package there is",
+						"options": [
+							"coffee",
+							"honey"
+						],
+						"after": ".",
+						"answer": "coffee"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona con lo que dice el texto.",
+				"kind": "match",
+				"left": [
+					"Omar",
+					"Mr. Cruz",
+					"Ana",
+					"The mules"
+				],
+				"right": [
+					"has a package from her mom",
+					"carry the mail",
+					"works at the post office",
+					"wants to send a postcard"
+				],
+				"answers": [
+					3,
+					2,
+					0,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Me, you, him, her, it, us, them",
+			"subheading": "Después del verbo, el pronombre cambia de forma",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Subject → object",
+					"head": [
+						{
+							"text": "sujeto"
+						},
+						{
+							"text": "objeto"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"I",
+							"*me*",
+							"Mr. Cruz helps me."
+						],
+						[
+							"you",
+							"*you*",
+							"I love you."
+						],
+						[
+							"he",
+							"*him*",
+							"I like him."
+						],
+						[
+							"she",
+							"*her*",
+							"I love her."
+						],
+						[
+							"it",
+							"*it*",
+							"The mule carries it."
+						],
+						[
+							"we",
+							"*us*",
+							"Come with us."
+						],
+						[
+							"they",
+							"*them*",
+							"I like them."
+						]
+					],
+					"note": "Solo cambian cinco: *me*, *him*, *her*, *us*, *them*. *You* e *it* quedan igual. Se leen «mi», «jim», «jer», «os», «dem»."
+				},
+				{
+					"kind": "slots",
+					"title": "After the verb",
+					"head": [
+						"quién",
+						"verbo",
+						"objeto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "love"
+								},
+								{
+									"de": "her."
+								}
+							],
+							"en": "La quiero."
+						},
+						{
+							"cells": [
+								{
+									"de": "Mr. Cruz"
+								},
+								{
+									"de": "helps"
+								},
+								{
+									"de": "us."
+								}
+							],
+							"en": "El señor Cruz nos ayuda."
+						},
+						{
+							"cells": [
+								{
+									"de": "The mules"
+								},
+								{
+									"de": "carry"
+								},
+								{
+									"de": "it."
+								}
+							],
+							"en": "Las mulas lo llevan."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "After for, from, with, to",
+					"rows": [
+						{
+							"a": "The package is *for* me.",
+							"b": "El paquete es para mí."
+						},
+						{
+							"a": "The mail is *from* them.",
+							"b": "El correo es de ellos."
+						},
+						{
+							"a": "Sit *with* us.",
+							"b": "Siéntate con nosotros."
+						},
+						{
+							"a": "I talk *to* her.",
+							"b": "Hablo con ella."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El español se calla, el inglés no",
+					"text": "«¿Te gusta el café? — Sí, me gusta.» En inglés el objeto no se puede quitar: **Yes, I like it.** Mal: *Yes, I like.* Y no mezcles las formas: mal *I like he*, *Tom helps I*; bien **I like him**, **Tom helps me**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I love",
+						"options": [
+							"her",
+							"she"
+						],
+						"after": ".",
+						"answer": "her"
+					},
+					{
+						"before": "Tom helps",
+						"options": [
+							"me",
+							"I"
+						],
+						"after": ".",
+						"answer": "me"
+					},
+					{
+						"before": "The package is for",
+						"options": [
+							"us",
+							"we"
+						],
+						"after": ".",
+						"answer": "us"
+					},
+					{
+						"before": "Do you like the mules? Yes, I like",
+						"options": [
+							"them",
+							"it"
+						],
+						"after": ".",
+						"answer": "them"
+					},
+					{
+						"before": "Ana is my friend. I call",
+						"options": [
+							"her",
+							"she"
+						],
+						"after": ".",
+						"answer": "her"
+					},
+					{
+						"before": "",
+						"options": [
+							"He",
+							"Him"
+						],
+						"after": "is a mail carrier.",
+						"answer": "He"
+					}
+				]
+			},
+			"fact": "Después de *Can I help …?* siempre va una persona en forma de objeto: *Can I help you?* es la frase que oyes en cualquier tienda o correo."
+		},
+		{
+			"heading": "Want and would like",
+			"subheading": "Pedir lo que quieres: directo con want, amable con would like",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Want",
+					"head": [
+						{
+							"text": "persona"
+						},
+						{
+							"text": "+ nombre"
+						},
+						{
+							"text": "+ to + verbo"
+						}
+					],
+					"rows": [
+						[
+							"I · you · we · they",
+							"*want* a coffee",
+							"*want to* send"
+						],
+						[
+							"he · she · it",
+							"*wants* a coffee",
+							"*wants to* send"
+						]
+					],
+					"note": "Con *he*, *she*, *it* hay -s: **he wants**. Y con un verbo siempre va **to**: *I want to send a postcard*."
+				},
+				{
+					"kind": "slots",
+					"title": "Ask for it, offer it",
+					"head": [
+						"",
+						"quién",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Do"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "want"
+								},
+								{
+									"de": "a coffee?"
+								}
+							],
+							"en": "¿Quieres un café?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Would"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "like"
+								},
+								{
+									"de": "a coffee?"
+								}
+							],
+							"en": "¿Le gustaría un café?"
+						},
+						{
+							"cells": [
+								{
+									"de": ""
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "would like"
+								},
+								{
+									"de": "a postcard, please."
+								}
+							],
+							"en": "Quisiera una postal, por favor."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Friends or the post office?",
+					"note": "*I'd* es lo mismo que *I would*.",
+					"rows": [
+						{
+							"a": "I *want* a coffee.",
+							"b": "Directo, con amigos."
+						},
+						{
+							"a": "I'd *like* a coffee, please.",
+							"b": "Educado: en una tienda o un café."
+						},
+						{
+							"a": "Do you *want* some tea?",
+							"b": "Entre amigos."
+						},
+						{
+							"a": "Would you *like* some tea?",
+							"b": "Una oferta amable."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Want va con to",
+					"text": "En español «quiero mandar» es un solo verbo y el infinitivo. En inglés hay un **to** en medio: **I want to send**, no *I want send*. Y en la tercera persona, la -s va en *want*: **she wants to go**, no *she want to go*."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Yes, please",
+					"text": "Si alguien te ofrece algo, acepta con **Yes, please.** y rechaza con **No, thank you.** Contestar solo *Yes* o *No* suena seco."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"want",
+							"wants"
+						],
+						"after": "a coffee.",
+						"answer": "want"
+					},
+					{
+						"before": "He",
+						"options": [
+							"wants",
+							"want"
+						],
+						"after": "to sleep.",
+						"answer": "wants"
+					},
+					{
+						"before": "I want",
+						"options": [
+							"to send",
+							"send"
+						],
+						"after": "a postcard.",
+						"answer": "to send"
+					},
+					{
+						"before": "",
+						"options": [
+							"Would",
+							"Do"
+						],
+						"after": "you like a coffee?",
+						"answer": "Would"
+					},
+					{
+						"before": "I'd",
+						"options": [
+							"like",
+							"likes"
+						],
+						"after": "a postcard, please.",
+						"answer": "like"
+					},
+					{
+						"before": "She",
+						"options": [
+							"doesn't want",
+							"don't want"
+						],
+						"after": "to wait.",
+						"answer": "doesn't want"
+					}
+				]
+			},
+			"fact": "En un café o en una tienda, *I want* suena brusco. Los estadounidenses dicen casi siempre *I'd like*… o *Can I have…?*"
+		}
+	],
+	"document": {
+		"photo": "b2en12_mail_doc",
+		"caption": "A package notice",
+		"intro": "Cuando llega un paquete y no estás, el correo deja un aviso como este. Busca quién, de dónde, cuánto pesa y cuándo está abierta la oficina. *Monday to Friday* es «de lunes a viernes»; *weight* es «peso» y *pounds* son «libras».",
+		"fact": "Con un aviso así vas a la oficina de correos a recoger el paquete. Muchas veces piden también un documento con foto.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the package",
+				"instruction": "Lee el aviso y completa cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The package is for",
+						"after": ".",
+						"answer": "Ana Morales"
+					},
+					{
+						"before": "It is from",
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "It is",
+						"after": "pounds.",
+						"answer": "3"
+					},
+					{
+						"before": "The post office is at 21",
+						"after": "Street.",
+						"answer": "Main"
+					},
+					{
+						"before": "The notice is for March",
+						"after": ".",
+						"answer": "9th"
+					}
+				]
+			},
+			{
+				"title": "Read the notice",
+				"instruction": "Rodea lo que dice el aviso.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "On Saturday the post office is open until",
+						"options": [
+							"noon",
+							"5 p.m."
+						],
+						"after": ".",
+						"answer": "noon"
+					},
+					{
+						"before": "On Sunday the post office is",
+						"options": [
+							"closed",
+							"open"
+						],
+						"after": ".",
+						"answer": "closed"
+					},
+					{
+						"before": "The apartment number is",
+						"options": [
+							"3",
+							"13"
+						],
+						"after": ".",
+						"answer": "3"
+					},
+					{
+						"before": "Monday to Friday it opens at",
+						"options": [
+							"9 a.m.",
+							"8 a.m."
+						],
+						"after": ".",
+						"answer": "9 a.m."
+					},
+					{
+						"before": "The time on the notice is",
+						"options": [
+							"2:15 p.m.",
+							"2:50 p.m."
+						],
+						"after": ".",
+						"answer": "2:15 p.m."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which pronoun?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I love",
+					"options": [
+						"her",
+						"she"
+					],
+					"after": ".",
+					"answer": "her"
+				},
+				{
+					"before": "Mr. Cruz helps",
+					"options": [
+						"us",
+						"we"
+					],
+					"after": ".",
+					"answer": "us"
+				},
+				{
+					"before": "The package is for",
+					"options": [
+						"me",
+						"I"
+					],
+					"after": ".",
+					"answer": "me"
+				},
+				{
+					"before": "I like the mules. I like",
+					"options": [
+						"them",
+						"they"
+					],
+					"after": ".",
+					"answer": "them"
+				},
+				{
+					"before": "Tom is my friend. I call",
+					"options": [
+						"him",
+						"he"
+					],
+					"after": ".",
+					"answer": "him"
+				},
+				{
+					"before": "This is my mom. I love",
+					"options": [
+						"her",
+						"she"
+					],
+					"after": ".",
+					"answer": "her"
+				},
+				{
+					"before": "Omar and I are here. Ben talks to",
+					"options": [
+						"us",
+						"we"
+					],
+					"after": ".",
+					"answer": "us"
+				},
+				{
+					"before": "Do you like coffee? Yes, I like",
+					"options": [
+						"it",
+						"them"
+					],
+					"after": ".",
+					"answer": "it"
+				}
+			]
+		},
+		{
+			"title": "Say it with a pronoun",
+			"instruction": "Escribe el pronombre de objeto que falta: me, you, him, her, it, us o them.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Ana loves her mom. → Ana loves ...",
+					"answer": "her"
+				},
+				{
+					"prompt": "Tom helps Ana. → Tom helps ...",
+					"answer": "her"
+				},
+				{
+					"prompt": "I like the mules. → I like ...",
+					"answer": "them"
+				},
+				{
+					"prompt": "Mr. Cruz helps Omar and me. → Mr. Cruz helps ...",
+					"answer": "us"
+				},
+				{
+					"prompt": "The package is for Ana. → The package is for ...",
+					"answer": "her"
+				},
+				{
+					"prompt": "Omar loves coffee. → Omar loves ...",
+					"answer": "it"
+				},
+				{
+					"prompt": "I call Ben. → I call ...",
+					"answer": "him"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_post",
+					"label": "",
+					"answer": "a post office"
+				},
+				{
+					"image": "paketbote",
+					"label": "",
+					"answer": "a mail carrier"
+				},
+				{
+					"image": "cpd_paket",
+					"label": "",
+					"answer": "a package"
+				},
+				{
+					"image": "bk_pferd",
+					"label": "",
+					"answer": "a horse"
+				},
+				{
+					"image": "sattel",
+					"label": "",
+					"answer": "a saddle"
+				},
+				{
+					"image": "dorf",
+					"label": "",
+					"answer": "a village"
+				},
+				{
+					"image": "geschenk",
+					"label": "",
+					"answer": "a gift"
+				},
+				{
+					"image": "enb_stamp",
+					"label": "",
+					"answer": "a stamp"
+				}
+			]
+		},
+		{
+			"title": "Want, wants or would like?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"want",
+						"wants"
+					],
+					"after": "a coffee.",
+					"answer": "want"
+				},
+				{
+					"before": "He",
+					"options": [
+						"wants",
+						"want"
+					],
+					"after": "to sleep.",
+					"answer": "wants"
+				},
+				{
+					"before": "I want",
+					"options": [
+						"to send",
+						"send"
+					],
+					"after": "a postcard.",
+					"answer": "to send"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "you want some tea?",
+					"answer": "Do"
+				},
+				{
+					"before": "Waiter:",
+					"options": [
+						"Would you like",
+						"Are you like"
+					],
+					"after": "some water?",
+					"answer": "Would you like"
+				},
+				{
+					"before": "Ana: I'd",
+					"options": [
+						"like",
+						"likes"
+					],
+					"after": "a coffee, please.",
+					"answer": "like"
+				},
+				{
+					"before": "She",
+					"options": [
+						"doesn't want",
+						"don't want"
+					],
+					"after": "to wait.",
+					"answer": "doesn't want"
+				},
+				{
+					"before": "Mr. Cruz: Would you like a coffee? — Omar: Yes,",
+					"options": [
+						"please",
+						"I want"
+					],
+					"after": ".",
+					"answer": "please"
+				}
+			]
+		},
+		{
+			"title": "Typewriters and roller skates",
+			"instruction": "Escucha la misma grabación del capítulo anterior: Mia y Ben, dos compañeros de trabajo, hablan de su tiempo libre (no son Ana y Omar). Ayuda: *get* es «recibir». Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Ben writes a letter to his ... every month.",
+					"answer": "grandmother"
+				},
+				{
+					"prompt": "His grandmother loves getting ... (the letters)",
+					"answer": "them"
+				},
+				{
+					"prompt": "Mia likes writing ...",
+					"answer": "emails"
+				},
+				{
+					"prompt": "Mia: \"Can I bring my ...?\"",
+					"answer": "laptop"
+				},
+				{
+					"prompt": "Ben: \"Only ...\"",
+					"answer": "typewriters"
+				},
+				{
+					"prompt": "Ben can't ...",
+					"answer": "skate"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Do you like …?",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Do you like Tom?",
+				"Do you like Ana?",
+				"Do you like mules?",
+				"Do you like coffee?",
+				"Does Tom like you?",
+				"Do they like you and Omar?"
+			],
+			"right": [
+				"Yes, I like them.",
+				"Yes, he likes me.",
+				"Yes, they like us.",
+				"Yes, I like it.",
+				"Yes, I like her.",
+				"Yes, I like him."
+			],
+			"answers": [
+				5,
+				4,
+				0,
+				3,
+				1,
+				2
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I like he.",
+					"answer": "I like him."
+				},
+				{
+					"prompt": "Tom helps I.",
+					"answer": "Tom helps me."
+				},
+				{
+					"prompt": "I want send a package.",
+					"answer": "I want to send a package."
+				},
+				{
+					"prompt": "She want a coffee.",
+					"answer": "She wants a coffee."
+				},
+				{
+					"prompt": "Do you like the mules? Yes, I like.",
+					"answer": "Do you like the mules? Yes, I like them."
+				},
+				{
+					"prompt": "This package is for we.",
+					"answer": "This package is for us."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "pick up",
+						"en": "recoger",
+						"eg": "I *pick up* the package at the post office."
+					},
+					{
+						"de": "unwrap",
+						"en": "desenvolver, abrir (un regalo)",
+						"eg": "I *unwrap* the gift."
+					},
+					{
+						"de": "deliver",
+						"en": "entregar",
+						"eg": "They *deliver* the mail every day."
+					},
+					{
+						"de": "receive",
+						"en": "recibir",
+						"eg": "Ana *receives* a package."
+					},
+					{
+						"de": "help",
+						"en": "ayudar",
+						"eg": "Can I *help* you?"
+					},
+					{
+						"de": "miss",
+						"en": "extrañar",
+						"eg": "Ana *misses* her mom."
+					},
+					{
+						"de": "keep",
+						"en": "guardar, quedarse con",
+						"eg": "You can *keep* the box."
+					},
+					{
+						"de": "wrap",
+						"en": "envolver",
+						"eg": "I *wrap* the gift."
+					},
+					{
+						"de": "believe",
+						"en": "creer",
+						"eg": "I can't *believe* it!"
+					},
+					{
+						"de": "thank",
+						"en": "agradecer",
+						"eg": "I *thank* Mr. Cruz."
+					}
+				]
+			},
+			{
+				"title": "Words about the village · palabras del pueblo",
+				"items": [
+					{
+						"de": "mail",
+						"en": "correo",
+						"eg": "The *mail* is here."
+					},
+					{
+						"de": "truck",
+						"en": "camión",
+						"eg": "A *truck* can't go there."
+					},
+					{
+						"de": "road",
+						"en": "carretera",
+						"eg": "There is no *road* to Supai."
+					},
+					{
+						"de": "strong",
+						"en": "fuerte",
+						"eg": "Mules are *strong*."
+					},
+					{
+						"de": "stubborn",
+						"en": "terco",
+						"eg": "A mule can be *stubborn*."
+					},
+					{
+						"de": "remote",
+						"en": "remoto, aislado",
+						"eg": "Supai is *remote*."
+					},
+					{
+						"de": "proud",
+						"en": "orgulloso",
+						"eg": "Ana is *proud* of her mom."
+					},
+					{
+						"de": "surprised",
+						"en": "sorprendido",
+						"eg": "Ana is *surprised*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: unwrap · deliver · strong · remote · pick up · mail.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I want to",
+					"after": "the gift. What is in it?",
+					"answer": "unwrap"
+				},
+				{
+					"before": "The mule can",
+					"after": "the mail to your door.",
+					"answer": "deliver"
+				},
+				{
+					"before": "A mule is very",
+					"after": ".",
+					"answer": "strong"
+				},
+				{
+					"before": "Supai is a",
+					"after": "village. There is no road.",
+					"answer": "remote"
+				},
+				{
+					"before": "I want to",
+					"after": "my package. Where is the post office?",
+					"answer": "pick up"
+				},
+				{
+					"before": "The",
+					"after": "goes by mule.",
+					"answer": "mail"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, la rutina, can, like -ing y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "5:45 →",
+					"answer": "a quarter to six"
+				},
+				{
+					"prompt": "usually: She has lunch at noon.",
+					"answer": "She usually has lunch at noon."
+				},
+				{
+					"prompt": "Can Tom skate? (no)",
+					"answer": "No, he can't."
+				},
+				{
+					"prompt": "I love (dance) ...",
+					"answer": "I love dancing."
+				},
+				{
+					"prompt": "The day before Sunday:",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "___ egg (a / an)",
+					"answer": "an"
+				},
+				{
+					"prompt": "Tom is from the United States. He is ...",
+					"answer": "American."
+				},
+				{
+					"prompt": "Ana ___ from Colombia. (am / is / are)",
+					"answer": "is"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A message to Mom",
+			"intro": "Lee la nota de Ana a su mamá y escribe cinco frases a alguien que quieres: un paquete, un regalo, una llamada.",
+			"model": {
+				"by": "Ana, to her mom",
+				"de": "Dear Mom,\nThank you for the package.\nI love the coffee.\nI want to call you on Sunday.\nI miss you. Love, Ana",
+				"en": "Querida mamá: Gracias por el paquete. Me encanta el café. Quiero llamarte el domingo. Te extraño. Con cariño, Ana"
+			},
+			"task": {
+				"title": "Your message",
+				"instruction": "Cinco frases para alguien que quieres.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear",
+						"after": ","
+					},
+					{
+						"before": "Thank you for",
+						"after": ""
+					},
+					{
+						"before": "I love",
+						"after": ""
+					},
+					{
+						"before": "I want to",
+						"after": ""
+					},
+					{
+						"before": "I miss",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Tom, Thank you for the coffee. I love it. I want to call you on Sunday. I miss you."
+			},
+			"checklist": [
+				"el pronombre de objeto después del verbo: *I love her*, *I miss you*",
+				"*want to* + verbo, y *wants* con he y she",
+				"al final *Love,* y tu nombre, como en una carta"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: pide algo con I'd like y ofrece algo con Would you like? Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Dos compañeros de trabajo hablan de lo que les gusta: escúchalos una vez enteros y apunta quién hace qué."
+	},
+	"canDo": [
+		"Puedo usar me, you, him, her, it, us y them después de un verbo",
+		"Puedo decir qué quiero con want y qué quiero hacer con want to",
+		"Puedo pedir con amabilidad con I'd like y ofrecer con Would you like …?",
+		"Puedo decir Yes, please y No, thank you cuando me ofrecen algo"
+	]
+}

@@ -39,7 +39,8 @@ export const load: PageServerLoad = async ({ params }) => {
 	// time, so the list is in the prerendered page, and only this quiz's few
 	// entries are serialised, not the whole 759-noun collection.
 	let vocab: VocabEntry[] | undefined;
-	if (!quiz.help?.vocab?.length && !helpTableFor(quiz)) {
+	// The noun collection is German.
+	if (course.learnLocale.startsWith('de') && !quiz.help?.vocab?.length && !helpTableFor(quiz)) {
 		const nouns = (await import('$content/shared/nouns/de.json')).default.nouns as SharedNoun[];
 		vocab = vocabFor(quiz, nouns);
 	}

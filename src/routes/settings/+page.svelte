@@ -7,6 +7,8 @@
 	// straight to the level that suits them.
 	import Icon from '$lib/icons/Icon.svelte';
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
+	import YourCourses from '$lib/components/YourCourses.svelte';
+	import { myCourses } from '$lib/state/courses.svelte';
 	import PracticeReminder from '$lib/components/PracticeReminder.svelte';
 	import { rise } from '$lib/motion';
 	import { playSound } from '$lib/services/sounds';
@@ -24,17 +26,23 @@
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
 	import { LANG_OPTIONS } from '$lib/i18n/languages';
-	import { addressIn, pathLang } from '$lib/i18n/paths';
+	import { learning } from '$lib/domain/learning';
+	import { ENGLISH_COURSE, addressIn, pathLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { tick } from 'svelte';
 
 	let course = $state<PopulatedCourse | null>(null);
+	// The settings are the same for every course; on the English one their
+	// texts speak of English, and what only German has is left out.
+	const english = $derived(myCourses.loaded && myCourses.active === ENGLISH_COURSE);
+	const tc = (text: string) => (english ? t(text).replaceAll('alemán', 'inglés') : t(text));
 	let confirmingReset = $state(false);
 	let message = $state('');
 	$effect(() => {
 		(async () => {
-			const loaded = await loadCourse(catalog.defaultCourseId);
+			await myCourses.load();
+			const loaded = await loadCourse(myCourses.active);
 			course = loaded;
 			if (!progress.loaded) await progress.load();
 			// Arrived from a tip (/settings#after-miss): the cards above have
@@ -87,8 +95,10 @@
 	}
 
 	async function resetEverything() {
-		await progress.reset();
-		forgetFirstSeen();
+		// Only the course the learner is on: their other course keeps everything.
+		await progress.reset(myCourses.active);
+		// The statistics marker goes once nothing is left in any course.
+		if (!(await progress.hasAnyProgress())) forgetFirstSeen();
 		confirmingReset = false;
 		message = t('Progress cleared. Every score, streak and medal is gone.');
 		announce(message);
@@ -112,6 +122,8 @@
 
 	<!-- Both names are shown in their own language, so whoever is lost in the
 	     other one can still find theirs. -->
+	<!-- The English course is explained in Spanish only. -->
+	{#if !english}
 	<section class="card">
 		<h2><bdi lang="en">Language</bdi> <span class="alt">· <bdi lang="fr">Langue</bdi> · <bdi lang="es">Idioma</bdi> · <bdi lang="tr">Dil</bdi> · <bdi lang="uk">Мова</bdi> · <bdi lang="ar">اللغة</bdi></span></h2>
 		<p class="lede">
@@ -139,6 +151,16 @@
 			{/each}
 		</div>
 	</section>
+	{/if}
+
+	<!-- The courses (Spanish only: the second course, English, is for Spanish speakers). -->
+	{#if myCourses.list.length > 1}
+		<section class="card" id="courses" lang="es">
+			<h2>Tus cursos</h2>
+			<p class="lede">Los idiomas que estás aprendiendo. La página de inicio abre el curso en el que estás. Si dejas un curso, tu progreso se guarda{#if account.signedIn} y la lista va con tu cuenta{/if}.</p>
+			<YourCourses />
+		</section>
+	{/if}
 
 	<section class="card">
 		<h2>{t('Answer checking')}</h2>
@@ -151,7 +173,7 @@
 			<span>
 				<strong>{t('Relaxed correction')}</strong>
 				<small>
-					{t("On by default: an answer still counts when it's only missing an umlaut, an accent, or punctuation like a full stop or apostrophe — your keyboard shouldn't decide whether you know the German. The correct spelling is still written into the gap afterwards. Turn this off to be marked on the exact spelling.")}
+					{tc("On by default: an answer still counts when it's only missing an umlaut, an accent, or punctuation like a full stop or apostrophe — your keyboard shouldn't decide whether you know the German. The correct spelling is still written into the gap afterwards. Turn this off to be marked on the exact spelling.")}
 				</small>
 			</span>
 		</label>
@@ -174,6 +196,8 @@
 		</label>
 		{/if}
 
+		<!-- Word help reads German: its dictionary and the gender colours. -->
+		{#if !english}
 		<label class="row">
 			<input
 				type="checkbox"
@@ -188,6 +212,7 @@
 			</span>
 		</label>
 
+		{/if}
 		<label class="row">
 			<input
 				type="checkbox"
@@ -229,7 +254,7 @@
 			<span>
 				<strong>{t('Mute the app')}</strong>
 				<small>
-					{t('Silences everything: the sound effects and the voice that reads German aloud. Listening and dictation exercises need that voice, so unmute before you do one of those.')}
+					{tc('Silences everything: the sound effects and the voice that reads German aloud. Listening and dictation exercises need that voice, so unmute before you do one of those.')}
 				</small>
 			</span>
 		</label>
@@ -289,7 +314,7 @@
 			<span>
 				<strong>{t('Say questions and answers aloud')}</strong>
 				<small>
-					{t('The voice reads the German question as it appears and the answer after you check. Turn it off if you use a screen reader, so two voices don’t talk at once. The play buttons still work, and a question you can only hear is still said.')}
+					{tc('The voice reads the German question as it appears and the answer after you check. Turn it off if you use a screen reader, so two voices don’t talk at once. The play buttons still work, and a question you can only hear is still said.')}
 				</small>
 			</span>
 		</label>
@@ -370,7 +395,7 @@
 	<section class="card">
 		<h2>{t('Start where you like')}</h2>
 		<p class="lede">
-			{t('Every level is open from the start — nothing has to be unlocked. Already speak some German? Jump straight in at your level.')}
+			{tc('Every level is open from the start — nothing has to be unlocked. Already speak some German? Jump straight in at your level.')}
 		</p>
 		<ul class="levels">
 			{#each ladder as level (level.id)}
@@ -384,9 +409,9 @@
 		</ul>
 	</section>
 
-	{#if account.available && !lang.limited}
+	{#if account.available && (!lang.limited || english)}
 		<section class="card">
-			<h2>Save your progress</h2>
+			<h2>{english ? 'Guarda tu progreso' : 'Save your progress'}</h2>
 			<AccountCard heading={false} />
 		</section>
 	{/if}
@@ -488,6 +513,9 @@
 		<h2>{t('Start over')}</h2>
 		<p class="lede">
 			{t('Clears every score, streak and medal in this browser. This cannot be undone.')}
+			{#if myCourses.loaded && myCourses.list.length > 1}
+				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : learning(myCourses.active).name })}
+			{/if}
 		</p>
 		{#if confirmingReset}
 			<button class="danger-btn" onclick={resetEverything}>

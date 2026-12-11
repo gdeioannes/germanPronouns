@@ -13,22 +13,29 @@
 	import { t } from '$lib/i18n/t';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { inLangBookFront, inLangChapter } from '$lib/i18n/content.svelte';
-	import { BOOKS, bookPdf, pdfOffered } from '$lib/content/books';
+	import { bookEntry, bookPdf, pdfOffered } from '$lib/content/books';
+	import { bookWording, readerT } from '$lib/domain/bookWording';
 	import { mediaUrl } from '$lib/media';
+	import { ENGLISH_COURSE } from '$lib/i18n/paths';
 
 	import { onMount, tick } from 'svelte';
 	let { data }: { data: PageData } = $props();
 	// In Turkish the book comes through its level's overlay: the explanations,
 	// the word meanings and the translations change; the German stays.
+	const W = $derived(bookWording(data.book.courseId));
+	// A book whose explanations are not in English (English for Spanish speakers) is written in its reader's language already: no overlay.
 	const book = $derived(
-		lang.limited
+		lang.limited && W.reader === 'en'
 			? {
 					...inLangBookFront(data.book, data.book.level),
 					chapters: data.book.chapters.map((c) => inLangChapter(c, data.book.level))
 				}
 			: data.book
 	);
-	const entry = $derived(BOOKS.find((b) => b.level === data.book.level));
+	const entry = $derived(bookEntry(data.book.courseId, data.book.level));
+	// An English book: its name and shelf are the English course's, not the German level's.
+	const englishBook = $derived(data.book.courseId === ENGLISH_COURSE);
+	const tr = $derived(readerT(W, data.book.names));
 	const pdfHref = $derived(
 		entry ? bookPdf(entry, lang.current) : mediaUrl(`/books/v2/${data.book.level}/en.pdf`)
 	);
@@ -61,7 +68,7 @@
 		fromQuiz
 			? { href: `/course/${data.book.courseId}/quiz/${fromQuiz}`, label: t('Back to the exercise') }
 			: fromBooks
-				? { href: '/books', label: t('The books') }
+				? { href: englishBook ? '/es/ingles/libros' : '/books', label: t('The books') }
 				: { href: returnTo.path, label: returnLabel(returnTo.path) }
 	);
 	onMount(() => {
@@ -497,7 +504,7 @@
 	{#if !cover}
 		<div class="title-row">
 			<a class="back-link" href={back.href}><Icon name="arrowLeft" size="1em" /> {back.label}</a>
-			<span class="book-title"><strong lang="de">{book.title}</strong> · <span lang="de">{book.subtitle}</span> · <span>{t('{n} chapters', { n: book.chapters.length })}</span></span>
+			<span class="book-title"><strong lang={W.lang}>{book.title}</strong> · <span lang={W.lang}>{book.subtitle}</span> · <span>{t('{n} chapters', { n: book.chapters.length })}</span></span>
 		</div>
 		<div class="dl-bar" bind:this={bar} bind:offsetHeight={barHeight}>
 			<div class="seg" role="group" aria-label={t('Page view')}>
@@ -557,7 +564,7 @@
 				onclick={() =>
 					openShare({
 						where: 'reader',
-						text: t('I thought of you: a free German book with audio, level {level}. No sign-up, nothing to pay.', { level: data.book.level }),
+						text: tr('I thought of you: a free German book with audio, level {level}. No sign-up, nothing to pay.', { level: data.book.level }),
 						props: { book: data.book.level }
 					})}
 			>
@@ -575,8 +582,8 @@
 					href={pdfHref}
 					download
 					onclick={(e) => {
-						trackBookDownload(data.book.level, 'reader');
-						feedback.beforeDownload(e, { href: pdfHref, book: data.book.level });
+						trackBookDownload(englishBook ? `English ${data.book.level}` : data.book.level, 'reader');
+						feedback.beforeDownload(e, { href: pdfHref, book: englishBook ? `English ${data.book.level}` : data.book.level });
 					}}
 				>
 					<Icon name="download" size="1em" /> <span class="lbl">{t('Download the PDF')}</span>

@@ -3,9 +3,10 @@
 import { browser } from '$app/environment';
 import { lang } from '$lib/i18n/lang.svelte';
 import { loadOverlay } from '$lib/i18n/content.svelte';
+import { bookWording } from '$lib/domain/bookWording';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = async ({ data, params }) => {
-	if (browser && lang.limited) await loadOverlay(params.levelId);
+	if (browser && lang.limited && bookWording(params.courseId).reader === 'en') await loadOverlay(params.levelId);
 	return data;
 };

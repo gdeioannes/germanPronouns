@@ -173,6 +173,28 @@ export const PATH_STEPS = [
 	}
 ] as const;
 
+/** The course before there were two: events sent before the `course` value existed are its. */
+export const FIRST_COURSE = 'de_cert_a1';
+
+/**
+ * The course an event belongs to. Every event says so since the English
+ * course; before that only the exercise events did, and everything was the
+ * German course's.
+ */
+export const courseOf = (e: AnalyticsEvent): string => e.p.course || FIRST_COURSE;
+
+/** The courses with events in an export, the busiest first. */
+export function coursesIn(events: AnalyticsEvent[]): { course: string; events: number }[] {
+	const counts = new Map<string, number>();
+	for (const e of events) counts.set(courseOf(e), (counts.get(courseOf(e)) ?? 0) + 1);
+	return [...counts].map(([course, n]) => ({ course, events: n })).sort((a, b) => b.events - a.events);
+}
+
+// The English course's own front door and book shelf (i18n/paths ENGLISH_HOME,
+// ENGLISH_BOOKS_PATH): the same two landings as "/" and "/books".
+const isHome = (route: string) => route === '/' || route === '/ingles';
+const isBooks = (route: string) => /^\/(books|ingles\/libros)(\/|$)/.test(route);
+
 const isBookOnline = (route: string | undefined) => /^\/course\/[^/]+\/book2\//.test(withoutLang(route));
 
 /** Where they landed, what they did first, and how it ended, for one visitor-day's events (in time order). */
@@ -182,9 +204,9 @@ function pathOf(es: AnalyticsEvent[], source: string): [string, string, string] 
 	const landing =
 		route.startsWith('/b/') || route.startsWith('/play/quest') || source === 'book'
 			? 'A book code'
-			: route === '/books' || route.startsWith('/books/')
+			: isBooks(route)
 				? 'Books page'
-				: route === '/'
+				: isHome(route)
 					? 'Home page'
 					: isBookOnline(route)
 						? 'The book online'
@@ -340,6 +362,12 @@ export function buildReport(
 		includeOwn?: boolean;
 		/** Only the people who came from this source (their first known one of the day). */
 		source?: string;
+		/**
+		 * Only this course's events: its people are whoever did something in it,
+		 * counted by what they did there. Left out, the courses count together and
+		 * a person who used two is one person.
+		 */
+		course?: string;
 	} = {}
 ): Report {
 	const first = all[0]?.day ?? '';
@@ -353,6 +381,7 @@ export function buildReport(
 	const byUser = new Map<string, AnalyticsEvent[]>();
 	for (const e of inRange) {
 		if (own.has(e.user)) continue;
+		if (options.course && courseOf(e) !== options.course) continue;
 		const list = byUser.get(e.user);
 		if (list) list.push(e);
 		else byUser.set(e.user, [e]);
@@ -475,7 +504,13 @@ export function buildReport(
 	const full = days.slice(-8, -1);
 	const monthlyPace =
 		full.length === 7
-			? Math.round((inRange.filter((e) => e.day >= full[0].day && e.day <= full[6].day).length / 7) * 30)
+			? Math.round(
+					(inRange.filter(
+						(e) => e.day >= full[0].day && e.day <= full[6].day && (!options.course || courseOf(e) === options.course)
+					).length /
+						7) *
+						30
+				)
 			: null;
 
 	return {

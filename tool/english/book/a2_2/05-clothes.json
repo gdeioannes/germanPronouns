@@ -1,0 +1,1617 @@
+{
+	"id": "clothes",
+	"n": 5,
+	"title": "What should I wear?",
+	"subtitle": "La ropa y las compras: a pair of, try on, fit y suit; y demasiado y suficiente con too y enough",
+	"world": "A thrift store in Austin, Texas",
+	"accent": "terracotta",
+	"quiz": "en_a2_2_clothes",
+	"listenQuiz": "en_a2_2_listen_clothes",
+	"speakQuiz": "en_a2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "Clothes, the store, materials",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_listen_clothes",
+				"for": "In a clothing store",
+				"note": "Este capítulo no tiene un texto aparte para el código: este ejercicio es de escuchar. Es otra tienda, con otra clienta: escucha y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_clothes",
+				"for": "Clothes and shopping",
+				"note": "Elige a pair of, fit, suit o try on para completar cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_too_enough",
+				"for": "Too and enough",
+				"note": "Elige too, enough, too much o too many y ponlo en su sitio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_clothes",
+				"for": "The store receipt",
+				"note": "Más frases de tienda: precio, talla, probador y devolución."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_clothes",
+				"for": "Exercises 1 to 4",
+				"note": "Más práctica de fit, suit, try on y a pair of, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_too_enough",
+				"for": "Exercises 2 and 7 · Too and enough",
+				"note": "Más frases con too y enough."
+			},
+			{
+				"quiz": "en_a2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA en un hotel (no en una tienda): pide con cortesía y di que algo es too noisy."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una tienda de ropa de segunda mano: prendas, cosas de la tienda y las partes y telas de la ropa. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Clothes · la ropa",
+				"items": [
+					{
+						"de": "skirt",
+						"en": "falda",
+						"image": "cpd_rock"
+					},
+					{
+						"de": "blouse",
+						"en": "blusa",
+						"image": "enb_blouse"
+					},
+					{
+						"de": "socks",
+						"en": "calcetines",
+						"image": "cpd_socken"
+					},
+					{
+						"de": "vest",
+						"en": "chaleco",
+						"image": "enb_vest"
+					},
+					{
+						"de": "belt",
+						"en": "cinturón"
+					},
+					{
+						"de": "sneakers",
+						"en": "tenis, zapatillas deportivas",
+						"image": "enb_sneakers"
+					},
+					{
+						"de": "flip-flops",
+						"en": "chancletas",
+						"image": "enb_flip_flops"
+					},
+					{
+						"de": "hoodie",
+						"en": "sudadera con capucha",
+						"image": "enb_sweatshirt"
+					},
+					{
+						"de": "pajamas",
+						"en": "pijama",
+						"image": "enb_pajamas"
+					},
+					{
+						"de": "cowboy hat",
+						"en": "sombrero vaquero",
+						"image": "enb_cowboy_hat"
+					},
+					{
+						"de": "cowboy boots",
+						"en": "botas vaqueras",
+						"image": "enb_cowboy_boots"
+					},
+					{
+						"de": "sleeve",
+						"en": "manga",
+						"image": "enb_sleeve"
+					},
+					{
+						"de": "collar",
+						"en": "cuello de la camisa",
+						"image": "enb_collar"
+					}
+				]
+			},
+			{
+				"title": "In the store · en la tienda",
+				"items": [
+					{
+						"de": "thrift store",
+						"en": "tienda de segunda mano",
+						"image": "enb_thrift_store"
+					},
+					{
+						"de": "rack",
+						"en": "perchero, exhibidor",
+						"image": "enb_rack"
+					},
+					{
+						"de": "fitting room",
+						"en": "probador",
+						"image": "enb_fitting_room"
+					},
+					{
+						"de": "mannequin",
+						"en": "maniquí",
+						"image": "enb_mannequin"
+					},
+					{
+						"de": "pair",
+						"en": "par",
+						"image": "enb_pair"
+					},
+					{
+						"de": "salesperson",
+						"en": "vendedor, vendedora",
+						"image": "enb_salesperson"
+					},
+					{
+						"de": "bargain",
+						"en": "ganga",
+						"image": "enb_bargain"
+					},
+					{
+						"de": "discount",
+						"en": "descuento",
+						"image": "enb_discount"
+					},
+					{
+						"de": "store credit",
+						"en": "saldo a favor en la tienda"
+					},
+					{
+						"de": "return policy",
+						"en": "política de devoluciones"
+					},
+					{
+						"de": "shopping bag",
+						"en": "bolsa de compras",
+						"image": "enb_shopping_bag"
+					}
+				]
+			},
+			{
+				"title": "Parts and materials · partes y telas",
+				"items": [
+					{
+						"de": "wool",
+						"en": "lana",
+						"image": "enb_wool"
+					},
+					{
+						"de": "leather",
+						"en": "cuero",
+						"image": "enb_leather"
+					},
+					{
+						"de": "silk",
+						"en": "seda",
+						"image": "enb_silk"
+					},
+					{
+						"de": "fabric",
+						"en": "tela",
+						"image": "enb_fabric"
+					},
+					{
+						"de": "lining",
+						"en": "forro",
+						"image": "enb_lining"
+					},
+					{
+						"de": "sole",
+						"en": "suela",
+						"image": "enb_sole"
+					},
+					{
+						"de": "heel",
+						"en": "tacón",
+						"image": "enb_heel"
+					},
+					{
+						"de": "laces",
+						"en": "cordones",
+						"image": "enb_laces"
+					},
+					{
+						"de": "buckle",
+						"en": "hebilla",
+						"image": "enb_buckle"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Can I try this on?",
+				"en": "¿Puedo probármelo?"
+			},
+			{
+				"de": "What size are you?",
+				"en": "¿Qué talla eres?"
+			},
+			{
+				"de": "Do you have this in a large?",
+				"en": "¿Lo tiene en talla grande?"
+			},
+			{
+				"de": "It fits me. · It doesn't fit.",
+				"en": "Me queda bien (la talla). · No me queda."
+			},
+			{
+				"de": "Blue suits you.",
+				"en": "El azul te favorece."
+			},
+			{
+				"de": "How much are they?",
+				"en": "¿Cuánto cuestan?"
+			},
+			{
+				"de": "It's on sale. · It's half price.",
+				"en": "Está en oferta. · Está a mitad de precio."
+			},
+			{
+				"de": "It's too expensive.",
+				"en": "Es demasiado caro."
+			},
+			{
+				"de": "They're too small for you.",
+				"en": "Te quedan demasiado pequeños."
+			},
+			{
+				"de": "I don't have enough money.",
+				"en": "No tengo suficiente dinero."
+			},
+			{
+				"de": "I'll take it.",
+				"en": "Me lo llevo."
+			},
+			{
+				"de": "Keep the receipt.",
+				"en": "Guarda el recibo."
+			},
+			{
+				"de": "Can I return it?",
+				"en": "¿Puedo devolverlo?"
+			}
+		],
+		"more": "Also in the store · también en la tienda"
+	},
+	"opener": {
+		"photo": "b2en22_clothes_opener",
+		"caption": "Dresses on a rack and bags on a shelf in a secondhand store.",
+		"questions": [
+			"Are there bags on the shelf?",
+			"Is there a blue dress?",
+			"Are the hangers black?"
+		],
+		"fact": "En Estados Unidos se calcula que hay más de 25.000 tiendas de segunda mano (*thrift stores*, de ropa y de todo un poco), y muchas pertenecen a organizaciones que usan lo que ganan para ayudar a otras personas. La foto es de una tienda de segunda mano en Praga; la tienda del capítulo está en Austin.",
+		"en": {
+			"caption": "Vestidos en una barra y bolsos en un estante en una tienda de segunda mano.",
+			"questions": [
+				"¿Hay bolsos en el estante?",
+				"¿Hay un vestido azul?",
+				"¿Son negras las perchas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "handbag",
+				"x": 45,
+				"y": 27,
+				"en": "bolso"
+			},
+			{
+				"de": "straw bag",
+				"x": 69,
+				"y": 27,
+				"en": "bolso de paja"
+			},
+			{
+				"de": "flower",
+				"x": 88,
+				"y": 28,
+				"side": "left",
+				"en": "flor"
+			},
+			{
+				"de": "shelf",
+				"x": 78,
+				"y": 38,
+				"side": "left",
+				"en": "estante"
+			},
+			{
+				"de": "rack",
+				"x": 35,
+				"y": 43.5,
+				"en": "barra de ropa"
+			},
+			{
+				"de": "hook",
+				"x": 60,
+				"y": 43,
+				"en": "gancho de pared"
+			},
+			{
+				"de": "hanger",
+				"x": 86,
+				"y": 52,
+				"side": "left",
+				"en": "percha"
+			},
+			{
+				"de": "dress",
+				"x": 22,
+				"y": 80,
+				"en": "vestido"
+			}
+		]
+	},
+	"reading": {
+		"title": "The cowboy boots",
+		"intro": "Esta noche va a hacer frío en Austin, Texas, y Ana necesita una chaqueta. Tom y ella entran en una tienda de segunda mano. Ruth, la vendedora, los ayuda, y Tom mira otra cosa: unas botas vaqueras.",
+		"photos": [
+			{
+				"photo": "b2en22_clothes_read1",
+				"caption": "A warm wool coat."
+			},
+			{
+				"photo": "b2en22_clothes_read2",
+				"caption": "A pair of cowboy boots."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "It will be cold tonight. I need a warm jacket."
+			},
+			{
+				"who": "Tom",
+				"de": "This thrift store is cheap! Look, this coat is ten dollars."
+			},
+			{
+				"who": "Ana",
+				"de": "It's too big, Tom. Look at the sleeves!"
+			},
+			{
+				"who": "Ana",
+				"de": "Excuse me, do you have a jacket in a small?"
+			},
+			{
+				"who": "Ruth",
+				"de": "Try this blue one. The fitting room is next to the shoes."
+			},
+			{
+				"who": "Ana",
+				"de": "It fits well. Does it suit me, Tom?"
+			},
+			{
+				"who": "Tom",
+				"de": "Blue suits you! How much is it?"
+			},
+			{
+				"who": "Ruth",
+				"de": "Forty dollars, but today it's half price."
+			},
+			{
+				"who": "Tom",
+				"de": "Could I try on these cowboy boots, Ruth? I'm an eleven."
+			},
+			{
+				"who": "Ruth",
+				"de": "They're size ten. They're too small for you."
+			},
+			{
+				"who": "Tom",
+				"de": "I'll wear two pairs of socks!"
+			},
+			{
+				"who": "Ruth",
+				"de": "I have a pair in size eleven. They're eighty dollars."
+			},
+			{
+				"who": "Tom",
+				"de": "Eighty? I don't have enough money."
+			},
+			{
+				"who": "Ruth",
+				"de": "Keep your receipt, Ana. You can return the jacket in ten days."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, could you lend me sixty dollars?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, Tom. You have enough socks."
+			}
+		],
+		"en": "Ana: Esta noche hará frío. Necesito una chaqueta abrigadora. · Tom: ¡Esta tienda de segunda mano es barata! Mira, este abrigo cuesta diez dólares. · Ana: Es demasiado grande, Tom. ¡Mira las mangas! · Ana: Disculpe, ¿tiene una chaqueta en talla small? · Ruth: Pruébese esta azul. El probador está junto a los zapatos. · Ana: Me queda bien. ¿Me favorece, Tom? · Tom: ¡El azul te favorece! ¿Cuánto cuesta? · Ruth: Cuarenta dólares, pero hoy está a mitad de precio. · Tom: ¿Podría probarme estas botas vaqueras, Ruth? Soy talla once. · Ruth: Son talla diez. Te quedan demasiado pequeñas. · Tom: ¡Me pondré dos pares de calcetines! · Ruth: Tengo un par en talla once. Cuestan ochenta dólares. · Tom: ¿Ochenta? No tengo suficiente dinero. · Ruth: Guarde su recibo, Ana. Puede devolver la chaqueta dentro de diez días. · Tom: Ana, ¿podrías prestarme sesenta dólares? · Ana: No, Tom. Ya tienes suficientes calcetines.",
+		"fact": "*Thrift* quiere decir «ahorro». A estas tiendas va gente que busca precios bajos y también gente que busca ropa de otras épocas, y las dos cosas se encuentran en el mismo estante.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana needs a warm",
+						"options": [
+							"jacket",
+							"sweater"
+						],
+						"after": ".",
+						"answer": "jacket"
+					},
+					{
+						"before": "The first coat is too",
+						"options": [
+							"big",
+							"small"
+						],
+						"after": ".",
+						"answer": "big"
+					},
+					{
+						"before": "The blue jacket is forty dollars, but today it is",
+						"options": [
+							"half price",
+							"free"
+						],
+						"after": ".",
+						"answer": "half price"
+					},
+					{
+						"before": "The cowboy boots are size",
+						"options": [
+							"ten",
+							"eleven"
+						],
+						"after": ".",
+						"answer": "ten"
+					},
+					{
+						"before": "The boots in size eleven are",
+						"options": [
+							"eighty dollars",
+							"sixty dollars"
+						],
+						"after": ".",
+						"answer": "eighty dollars"
+					},
+					{
+						"before": "Ana can return the jacket in",
+						"options": [
+							"ten days",
+							"ten weeks"
+						],
+						"after": ".",
+						"answer": "ten days"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Ruth.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who says \"Blue suits you!\"?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says \"They're too small for you.\"?",
+						"answer": "Ruth"
+					},
+					{
+						"prompt": "Who needs a warm jacket?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who asks for sixty dollars?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says \"You have enough socks.\"?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says \"Keep your receipt.\"?",
+						"answer": "Ruth"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Clothes and shopping",
+			"subheading": "En una tienda de ropa: a pair of, try on, fit y suit",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Fit, suit and try on",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*fit*",
+							"la talla es la correcta",
+							"It **fits** me. · It doesn't **fit**."
+						],
+						[
+							"*suit*",
+							"te favorece, te queda bien de estilo",
+							"Blue **suits** you."
+						],
+						[
+							"*try on*",
+							"probarse",
+							"Can I **try** this **on**?"
+						],
+						[
+							"*size*",
+							"talla",
+							"What **size** are you? – I'm a medium."
+						]
+					],
+					"note": "*Fit* habla de la talla; *suit* habla de si te favorece. Una camisa puede *fit* y no *suit*."
+				},
+				{
+					"kind": "pairs",
+					"title": "A pair of …",
+					"rows": [
+						{
+							"a": "I need *a pair of* jeans.",
+							"b": "Necesito unos jeans."
+						},
+						{
+							"a": "These pants *are* new.",
+							"b": "Estos pantalones son nuevos."
+						},
+						{
+							"a": "two *pairs* of socks",
+							"b": "dos pares de calcetines"
+						},
+						{
+							"a": "a shirt · a skirt · a coat",
+							"b": "una camisa, una falda, un abrigo (una sola pieza)"
+						}
+					],
+					"note": "Jeans, pants, shorts, glasses y scissors tienen dos partes: son siempre plurales. Para contarlos se usa *a pair of*."
+				},
+				{
+					"kind": "slots",
+					"title": "In the store",
+					"head": [
+						"frase",
+						"clave",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Can I"
+								},
+								{
+									"de": "try on"
+								},
+								{
+									"de": "these boots?"
+								}
+							],
+							"en": "¿Puedo probarme estas botas?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Do you have"
+								},
+								{
+									"de": "this jacket"
+								},
+								{
+									"de": "in a small?"
+								}
+							],
+							"en": "¿Tiene esta chaqueta en talla small?"
+						},
+						{
+							"cells": [
+								{
+									"de": "How much"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "these jeans?"
+								}
+							],
+							"en": "¿Cuánto cuestan estos jeans?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "size"
+								},
+								{
+									"de": "are you?"
+								}
+							],
+							"en": "¿Qué talla eres?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Te queda bien» tiene dos caras",
+					"text": "En español *te queda bien* sirve para todo. En inglés eliges: **It fits me** (la talla es la correcta) o **It suits me** (me favorece). Y *jeans*, *pants* y *shoes* son plurales: **These jeans are**, no *This jeans is*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I need a",
+						"options": [
+							"pair",
+							"set"
+						],
+						"after": "of jeans.",
+						"answer": "pair"
+					},
+					{
+						"before": "These pants",
+						"options": [
+							"are",
+							"is"
+						],
+						"after": "new.",
+						"answer": "are"
+					},
+					{
+						"before": "It fits me. It is the right",
+						"options": [
+							"size",
+							"suit"
+						],
+						"after": ".",
+						"answer": "size"
+					},
+					{
+						"before": "Blue",
+						"options": [
+							"suits",
+							"fits"
+						],
+						"after": "you! It is a great color.",
+						"answer": "suits"
+					},
+					{
+						"before": "Can I try these shoes",
+						"options": [
+							"on",
+							"in"
+						],
+						"after": "?",
+						"answer": "on"
+					},
+					{
+						"before": "What",
+						"options": [
+							"size",
+							"number"
+						],
+						"after": "are you? – I'm a large.",
+						"answer": "size"
+					}
+				]
+			},
+			"fact": "En Estados Unidos los pantalones se miden en pulgadas y las tallas de zapatos no son las europeas. Por eso casi nadie compra ropa sin probársela: para eso está el *fitting room*."
+		},
+		{
+			"heading": "Too and enough",
+			"subheading": "Demasiado y suficiente: too, enough, too much y too many",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Too and enough",
+					"head": [
+						{
+							"text": "estructura"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*too* + adjetivo",
+							"demasiado (hay un problema)",
+							"The boots are **too small**."
+						],
+						[
+							"adjetivo + *enough*",
+							"lo bastante",
+							"The coat is **big enough**."
+						],
+						[
+							"*enough* + nombre",
+							"suficiente",
+							"I have **enough money**."
+						],
+						[
+							"*too much* + nombre que no se cuenta",
+							"demasiado",
+							"**too much** sugar"
+						],
+						[
+							"*too many* + nombre que se cuenta",
+							"demasiados",
+							"**too many** shoes"
+						]
+					],
+					"note": "*Too* siempre trae un problema. *Enough* va DESPUÉS del adjetivo y ANTES del nombre."
+				},
+				{
+					"kind": "pairs",
+					"title": "Very or too?",
+					"rows": [
+						{
+							"a": "The boots are *very* nice.",
+							"b": "Las botas son muy bonitas. (un dato)"
+						},
+						{
+							"a": "The boots are *too* small.",
+							"b": "Las botas son demasiado pequeñas. (no me sirven)"
+						},
+						{
+							"a": "The boots are too small *to wear*.",
+							"b": "Son demasiado pequeñas para usarlas."
+						},
+						{
+							"a": "The coat is big enough *to wear*.",
+							"b": "El abrigo es lo bastante grande para usarlo."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Where does enough go?",
+					"head": [
+						"sujeto",
+						"enough",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The coat is"
+								},
+								{
+									"de": "big enough"
+								},
+								{
+									"de": "for Ana."
+								}
+							],
+							"en": "El abrigo es lo bastante grande para Ana."
+						},
+						{
+							"cells": [
+								{
+									"de": "Is it"
+								},
+								{
+									"de": "warm enough"
+								},
+								{
+									"de": "for winter?"
+								}
+							],
+							"en": "¿Es lo bastante abrigado para el invierno?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I don't have"
+								},
+								{
+									"de": "enough money"
+								},
+								{
+									"de": "for the boots."
+								}
+							],
+							"en": "No tengo suficiente dinero para las botas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Enough va al revés que en español",
+					"text": "En español *suficiente* va antes: *suficientemente grande*. En inglés va después del adjetivo: **big enough** (no *enough big*). Con nombres sí va antes: **enough money**. Y *too* no es «muy»: **too tired** es «demasiado cansado»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The boots are",
+						"options": [
+							"too small",
+							"small too"
+						],
+						"after": "for me.",
+						"answer": "too small"
+					},
+					{
+						"before": "The coat is",
+						"options": [
+							"big enough",
+							"enough big"
+						],
+						"after": "for Tom.",
+						"answer": "big enough"
+					},
+					{
+						"before": "I don't have",
+						"options": [
+							"enough",
+							"too"
+						],
+						"after": "money.",
+						"answer": "enough"
+					},
+					{
+						"before": "There are",
+						"options": [
+							"too many",
+							"too much"
+						],
+						"after": "shoes!",
+						"answer": "too many"
+					},
+					{
+						"before": "There is",
+						"options": [
+							"too much",
+							"too many"
+						],
+						"after": "sugar in my coffee.",
+						"answer": "too much"
+					},
+					{
+						"before": "He is",
+						"options": [
+							"too",
+							"enough"
+						],
+						"after": "young to drive.",
+						"answer": "too"
+					}
+				]
+			},
+			"fact": "La frase *too good to be true* («demasiado bueno para ser verdad») se oye mucho en las compras: si un precio parece demasiado bajo, la gente desconfía."
+		}
+	],
+	"document": {
+		"photo": "b2en22_clothes_doc",
+		"caption": "A store receipt",
+		"intro": "El recibo de la tienda de Ruth: lo que compró Ana, lo que pagó y lo que dice la tienda sobre las devoluciones. La tienda y los precios son inventados. *Tax* es «impuesto» y *change* es «el cambio».",
+		"fact": "En Estados Unidos el impuesto sobre las ventas no está en el precio de la etiqueta: se suma al pagar, y cambia según el estado y la ciudad.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the receipt",
+				"instruction": "Lee el recibo y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The jacket is $",
+						"after": "before the sale.",
+						"answer": "40"
+					},
+					{
+						"before": "The sale takes off $",
+						"after": ".",
+						"answer": "20"
+					},
+					{
+						"before": "The total is $",
+						"after": ".",
+						"answer": "21.65"
+					},
+					{
+						"before": "Ana gives the cashier $",
+						"after": ".",
+						"answer": "25"
+					},
+					{
+						"before": "Her change is $",
+						"after": ".",
+						"answer": "3.35"
+					}
+				]
+			},
+			{
+				"title": "What does the receipt say?",
+				"instruction": "Rodea lo que dice el recibo.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The cashier is",
+						"options": [
+							"Ruth",
+							"Ana"
+						],
+						"after": ".",
+						"answer": "Ruth"
+					},
+					{
+						"before": "You have",
+						"options": [
+							"10 days",
+							"30 days"
+						],
+						"after": "to return clothes.",
+						"answer": "10 days"
+					},
+					{
+						"before": "Sale items get",
+						"options": [
+							"store credit",
+							"a refund"
+						],
+						"after": ".",
+						"answer": "store credit"
+					},
+					{
+						"before": "The jacket is size",
+						"options": [
+							"small",
+							"medium"
+						],
+						"after": ".",
+						"answer": "small"
+					},
+					{
+						"before": "The jacket is",
+						"options": [
+							"blue",
+							"black"
+						],
+						"after": ".",
+						"answer": "blue"
+					},
+					{
+						"before": "The store is called",
+						"options": [
+							"Cedar Street Thrift",
+							"Maple Street Thrift"
+						],
+						"after": ".",
+						"answer": "Cedar Street Thrift"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Fit, suit or size?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "This shirt is too small. It doesn't",
+					"options": [
+						"fit",
+						"suit"
+					],
+					"after": "me.",
+					"answer": "fit"
+				},
+				{
+					"before": "Green is a great color on you. It",
+					"options": [
+						"suits",
+						"fits"
+					],
+					"after": "you.",
+					"answer": "suits"
+				},
+				{
+					"before": "Excuse me, can I",
+					"options": [
+						"try",
+						"test"
+					],
+					"after": "on these boots?",
+					"answer": "try"
+				},
+				{
+					"before": "Where is the",
+					"options": [
+						"fitting room",
+						"trying room"
+					],
+					"after": "?",
+					"answer": "fitting room"
+				},
+				{
+					"before": "These jeans",
+					"options": [
+						"fit",
+						"fits"
+					],
+					"after": "very well.",
+					"answer": "fit"
+				},
+				{
+					"before": "Those shorts",
+					"options": [
+						"are",
+						"is"
+					],
+					"after": "on sale.",
+					"answer": "are"
+				},
+				{
+					"before": "I need two",
+					"options": [
+						"pairs",
+						"pair"
+					],
+					"after": "of socks.",
+					"answer": "pairs"
+				},
+				{
+					"before": "That hat is the wrong color. It doesn't",
+					"options": [
+						"suit",
+						"fit"
+					],
+					"after": "you.",
+					"answer": "suit"
+				}
+			]
+		},
+		{
+			"title": "Too or enough?",
+			"instruction": "Escribe too, enough, too much o too many.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The coat is",
+					"after": "big. It doesn't fit me.",
+					"answer": "too"
+				},
+				{
+					"before": "The boots aren't big",
+					"after": "for me.",
+					"answer": "enough"
+				},
+				{
+					"before": "I don't have",
+					"after": "money for the jacket.",
+					"answer": "enough"
+				},
+				{
+					"before": "There are",
+					"after": "people in the fitting room. I have to wait.",
+					"answer": "too many"
+				},
+				{
+					"before": "I drink",
+					"after": "coffee. I can't sleep.",
+					"answer": "too much"
+				},
+				{
+					"before": "Is the jacket warm",
+					"after": "for winter?",
+					"answer": "enough"
+				},
+				{
+					"before": "The store has",
+					"after": "sweaters for everybody. Nobody has to wait.",
+					"answer": "enough"
+				},
+				{
+					"before": "This coat is",
+					"after": "expensive. I can't buy it.",
+					"answer": "too"
+				}
+			],
+			"note": "Cada palabra puede repetirse."
+		},
+		{
+			"title": "A pair of … or a …?",
+			"instruction": "Escribe cada palabra en su columna.",
+			"kind": "sort",
+			"columns": [
+				"a pair of …",
+				"a …"
+			],
+			"words": [
+				"jeans",
+				"shirt",
+				"pants",
+				"skirt",
+				"shorts",
+				"jacket",
+				"scissors",
+				"scarf",
+				"glasses",
+				"hat"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *a pair of* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_brille",
+					"label": "",
+					"answer": "a pair of glasses"
+				},
+				{
+					"image": "cpd_rock",
+					"label": "",
+					"answer": "a skirt"
+				},
+				{
+					"image": "cpd_socken",
+					"label": "",
+					"answer": "a pair of socks"
+				},
+				{
+					"image": "cpd_krawatte",
+					"label": "",
+					"answer": "a tie"
+				},
+				{
+					"image": "cpd_kleid",
+					"label": "",
+					"answer": "a dress"
+				},
+				{
+					"image": "cpd_hemd",
+					"label": "",
+					"answer": "a shirt"
+				},
+				{
+					"image": "cpd_pullover",
+					"label": "",
+					"answer": "a sweater"
+				},
+				{
+					"image": "cpd_mantel",
+					"label": "",
+					"answer": "a coat"
+				}
+			]
+		},
+		{
+			"title": "Laura buys a jacket",
+			"instruction": "Escucha la grabación del código. Es otra tienda, con otra clienta, Laura, y un dependiente que también se llama Tom (no es el Tom de este libro). Escribe la palabra o el número que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Laura's first jacket is dark ___.",
+					"answer": "blue"
+				},
+				{
+					"prompt": "The jacket is a little small in the ___.",
+					"answer": "shoulders"
+				},
+				{
+					"prompt": "Now the jacket is ___ dollars.",
+					"answer": "seventy"
+				},
+				{
+					"prompt": "Laura wants sneakers, size ___.",
+					"answer": "eight"
+				},
+				{
+					"prompt": "The sneakers are ___ dollars.",
+					"answer": "forty"
+				},
+				{
+					"prompt": "She has ___ days to return the jacket.",
+					"answer": "thirty"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Can I try this on?",
+				"What size are you?",
+				"How much are they?",
+				"Does it fit?",
+				"Could I have a bag, please?",
+				"Can I return it?"
+			],
+			"right": [
+				"Yes, you have ten days.",
+				"I'm a medium.",
+				"Forty dollars.",
+				"Yes, it fits well.",
+				"Certainly. Here you are.",
+				"Of course. The fitting room is there."
+			],
+			"answers": [
+				5,
+				1,
+				2,
+				3,
+				4,
+				0
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "This jeans is new.",
+					"answer": "These jeans are new."
+				},
+				{
+					"prompt": "The jacket is enough warm.",
+					"answer": "The jacket is warm enough."
+				},
+				{
+					"prompt": "There are too much people here.",
+					"answer": "There are too many people here."
+				},
+				{
+					"prompt": "I need two pair of socks.",
+					"answer": "I need two pairs of socks."
+				},
+				{
+					"prompt": "I don't have money enough.",
+					"answer": "I don't have enough money."
+				},
+				{
+					"prompt": "Blue fits you. It is a great color.",
+					"answer": "Blue suits you. It is a great color."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "afford",
+						"en": "poder pagar",
+						"eg": "I can't *afford* a new coat."
+					},
+					{
+						"de": "exchange",
+						"en": "cambiar por otro",
+						"eg": "Can I *exchange* this shirt for a bigger one?"
+					},
+					{
+						"de": "match",
+						"en": "combinar con",
+						"eg": "Your socks don't *match* your shirt."
+					},
+					{
+						"de": "shrink",
+						"en": "encogerse",
+						"eg": "Wool can *shrink* in hot water."
+					}
+				]
+			},
+			{
+				"title": "How is it? · cómo es",
+				"items": [
+					{
+						"de": "tight",
+						"en": "apretado",
+						"eg": "These jeans are too *tight*."
+					},
+					{
+						"de": "baggy",
+						"en": "holgado, flojo",
+						"eg": "These pants are too *baggy*."
+					},
+					{
+						"de": "soft",
+						"en": "suave",
+						"eg": "The wool scarf is very *soft*."
+					},
+					{
+						"de": "thick",
+						"en": "grueso",
+						"eg": "I need a *thick* coat for the winter."
+					},
+					{
+						"de": "stylish",
+						"en": "elegante, a la moda",
+						"eg": "Her new hat is *stylish*."
+					},
+					{
+						"de": "casual",
+						"en": "informal, de diario",
+						"eg": "I wear *casual* clothes on Saturday."
+					},
+					{
+						"de": "formal",
+						"en": "formal, de vestir",
+						"eg": "She wears a *formal* dress to the party."
+					},
+					{
+						"de": "striped",
+						"en": "de rayas",
+						"eg": "She has a *striped* shirt."
+					},
+					{
+						"de": "fancy",
+						"en": "elegante, de lujo",
+						"eg": "It is a *fancy* restaurant."
+					},
+					{
+						"de": "secondhand",
+						"en": "de segunda mano",
+						"eg": "These boots are *secondhand*."
+					}
+				]
+			},
+			{
+				"title": "Phrases · frases",
+				"items": [
+					{
+						"de": "I'm just looking",
+						"en": "solo estoy mirando",
+						"eg": "No, thank you. *I'm just looking*."
+					},
+					{
+						"de": "Keep the change",
+						"en": "quédese con el cambio",
+						"eg": "Here is ten dollars. *Keep the change*."
+					},
+					{
+						"de": "a good deal",
+						"en": "una buena oferta",
+						"eg": "Twenty dollars is *a good deal*."
+					},
+					{
+						"de": "regular price",
+						"en": "precio normal",
+						"eg": "The *regular price* is forty dollars."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: afford · exchange · tight · soft · match · casual.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I can't",
+					"after": "a new coat. It is too expensive.",
+					"answer": "afford"
+				},
+				{
+					"before": "This shirt is too small. Can I",
+					"after": "it for a bigger one?",
+					"answer": "exchange"
+				},
+				{
+					"before": "These jeans are too",
+					"after": ". I can't sit.",
+					"answer": "tight"
+				},
+				{
+					"before": "The wool scarf is very",
+					"after": "on my neck.",
+					"answer": "soft"
+				},
+				{
+					"before": "Your socks don't",
+					"after": "your shirt.",
+					"answer": "match"
+				},
+				{
+					"before": "I wear",
+					"after": "clothes on Saturday: jeans and a T-shirt.",
+					"answer": "casual"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: if, should, have to y los planes.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If it ___ tomorrow, we will stay home. (rain)",
+					"answer": "rains"
+				},
+				{
+					"prompt": "I think you ___ rest. You look tired.",
+					"answer": "should"
+				},
+				{
+					"prompt": "You ___ wear a hat. It is OK if you don't.",
+					"answer": "don't have to"
+				},
+				{
+					"prompt": "Tom has a ___. He is very hot.",
+					"answer": "fever"
+				},
+				{
+					"prompt": "Tomorrow we ___ visit the geyser. (going to)",
+					"answer": "are going to"
+				},
+				{
+					"prompt": "I'd ___ have tea than coffee.",
+					"answer": "rather"
+				},
+				{
+					"prompt": "Ana ___ a jacket last week. (buy)",
+					"answer": "bought"
+				},
+				{
+					"prompt": "This bag is ___ than that bag. (cheap)",
+					"answer": "cheaper"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "In the store",
+			"intro": "Lee lo que dice Ana en la tienda y escribe cinco frases tuyas con *a pair of*, *try on*, *too* y *enough*. Completa cada frase como quieras.",
+			"model": {
+				"by": "Ana, in the store",
+				"de": "I need a warm jacket for the winter.\nCould I try this blue one on?\nIt fits well, and blue suits me.\nIt isn't expensive. I have enough money.\nThe sleeves are too long, but that is OK.",
+				"en": "Necesito una chaqueta abrigadora para el invierno. ¿Podría probarme esta azul? Me queda bien y el azul me favorece. No es cara. Tengo suficiente dinero. Las mangas son demasiado largas, pero está bien."
+			},
+			"task": {
+				"title": "Your store",
+				"instruction": "Cinco frases sobre ti en una tienda de ropa.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I need a pair of",
+						"after": ""
+					},
+					{
+						"before": "Could I try",
+						"after": ""
+					},
+					{
+						"before": "It is too",
+						"after": ""
+					},
+					{
+						"before": "It isn't",
+						"after": ""
+					},
+					{
+						"before": "I have enough",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I need a pair of boots. Could I try this jacket on? It is too big. It isn't warm enough. I have enough money."
+			},
+			"checklist": [
+				"*a pair of* con *jeans*, *pants* y *shoes*: *These jeans are…*",
+				"*fit* para la talla y *suit* para el estilo",
+				"*too* delante del adjetivo (*too big*), *enough* detrás (*warm enough*) o antes del nombre (*enough money*)"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de recepcionista de un hotel. No es una tienda, pero usas lo mismo: pedir con cortesía y decir que algo es *too* ruidoso o que no es *enough*. Siete minutos."
+	},
+	"listen": {
+		"intro": "Laura compra una chaqueta de invierno y unas zapatillas en otra tienda (no son Ana, Tom y Ruth). Escucha la conversación una vez entera y apunta los colores, las tallas y los precios."
+	},
+	"canDo": [
+		"Puedo preguntar en una tienda de ropa: Can I try this on? What size are you? How much is it?",
+		"Puedo decir si algo me queda bien: It fits me. Blue suits you",
+		"Puedo decir que algo es demasiado o suficiente: too small, big enough, enough money",
+		"Puedo leer un recibo con el precio, el impuesto y las reglas de devolución"
+	]
+}

@@ -6,10 +6,12 @@
 // Purely a per-browser convenience — storage can be blocked or wiped, and
 // then the dot simply stays dark.
 import { browser } from '$app/environment';
-import { changelog } from '$lib/content/changelog';
+import { germanChangelog } from '$lib/content/changelog';
 import { SettingsKeys } from '$lib/domain/keys';
 
-const latest = changelog[0]?.date ?? '';
+// The dot is the German course's page's: the English course's releases are
+// announced by the notice at the top of its own pages.
+const latest = germanChangelog()[0]?.date ?? '';
 
 export const whatsNew = $state({ unseen: false });
 

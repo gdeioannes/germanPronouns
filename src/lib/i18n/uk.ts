@@ -2311,6 +2311,8 @@ export const UK: Record<string, string> = {
 		"Фото: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Твої дані завантажуються.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Очищується лише ваш курс «{course}». В іншому курсі все залишається.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"Прогрес очищено. Усі оцінки, серії та медалі зникли.",
 	"Answer checking":
@@ -2400,6 +2402,9 @@ export const UK: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Збережене, щоб до нього повернутися. У будь-якій вправі натисни «Закріпити» вгорі, щоб зберегти всю вправу або запитання на екрані.",
 	"Unpinned.": "Відкріплено.",
+	"{course} it is.": "Обрано {course}.",
+	"Your {course} pins": "Ваші закріплення: {course}",
+	"{n} in {course}": "{n} у курсі {course}",
 	"Undo": "Скасувати",
 	"Pinned again.": "Знову закріплено.",
 	"Nothing pinned yet": "Поки нічого не закріплено",
@@ -3696,4 +3701,7 @@ export const UK: Record<string, string> = {
 		"Це було інше речення. Послухай його ще раз.",
 	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
 		"Мікрофон біля рядка чи картки слова слухає, поки ти говориш. Якщо браузер розуміє мовлення, слова повертаються позначеними: звичайні, якщо вдалися, підкреслені, якщо прозвучали інакше; кожне можна почути окремо дотиком. Твою спробу також записано, тож можна послухати зразок, а потім себе. Нічого не залишає твій пристрій.",
+	"Text {n}": "Текст {n}",
+	"Text": "Текст",
+	"Slower": "Повільніше",
 };

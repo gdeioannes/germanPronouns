@@ -54,7 +54,7 @@ export const load: PageServerLoad = async ({ params }) => {
 	const companion = loadCompanion(course.id, params.levelId);
 	const links = registry as unknown as BookLinkRegistry;
 	const code = async (kind: LinkKind, target?: string) => {
-		const link = target ? links.links.find((l) => l.kind === kind && l.target === target) : undefined;
+		const link = target ? links.links.find((l) => l.kind === kind && l.target === target && (l.course ?? 'de_cert_a1') === params.courseId) : undefined;
 		return link ? { svg: await qrSvg(codeUrl(link.code)), code: link.code } : null;
 	};
 	const qr: Record<string, { app: Awaited<ReturnType<typeof code>>; listen: Awaited<ReturnType<typeof code>> }> = {};

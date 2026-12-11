@@ -1,0 +1,1673 @@
+{
+	"id": "roommate",
+	"n": 9,
+	"title": "The new roommate",
+	"subtitle": "Preguntas con do y does, y las palabras what, where, who, when, how y why",
+	"world": "A shared house in Seattle",
+	"accent": "terracotta",
+	"quiz": "en_a1_1_present_questions",
+	"listenQuiz": "en_a1_1_listen_roommates",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: la casa, las mascotas y el aviso."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_present_questions",
+				"for": "Do you cook?",
+				"note": "Más preguntas como las de Ana y Tom: elige *do* o *does*."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_present_questions",
+				"for": "Questions with do and does",
+				"note": "Do / Does + sujeto + verbo simple, y las respuestas cortas."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_question_words",
+				"for": "What, where, who, when, how, why",
+				"note": "Las palabras de pregunta al principio: *Where do you live?*"
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_question_words",
+				"for": "The notice",
+				"note": "Preguntas para quien llama por un cuarto: ¿cuánto es?, ¿quién vive aquí?, ¿cuándo?"
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_present_questions",
+				"for": "Exercises 1 to 4 · do or does?",
+				"note": "Do, does, am, is, are y las respuestas cortas."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_question_words",
+				"for": "Exercises 5 and 6 · questions",
+				"note": "Haz tus propias preguntas con *what, where, who, when, how* y *why*."
+			},
+			{
+				"quiz": "en_a1_1_listen_roommates",
+				"for": "Exercise 7 · Listen",
+				"note": "La grabación de la casa nueva: Maya le enseña el cuarto a Lucía."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it out loud",
+				"note": "Conversa en voz alta con la tutora: haz y contesta preguntas sobre la casa, la familia y el trabajo."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha preguntas cortas y escríbelas con su *do* o *does*."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintinueve palabras para buscar un cuarto y preguntar por una casa: las partes de la casa, las personas y los animales, y las palabras de un aviso. Tapa el español, di cada palabra en inglés y pasa la página. Las de la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "The house · la casa",
+				"items": [
+					{
+						"de": "garden",
+						"en": "jardín",
+						"image": "garten"
+					},
+					{
+						"de": "stairs",
+						"en": "escalera",
+						"image": "treppe"
+					},
+					{
+						"de": "washing machine",
+						"en": "lavadora",
+						"image": "cpd_waschmaschine"
+					},
+					{
+						"de": "refrigerator",
+						"en": "refrigerador",
+						"image": "kuehlschrank"
+					},
+					{
+						"de": "stove",
+						"en": "estufa",
+						"image": "enb_stove"
+					},
+					{
+						"de": "bedroom",
+						"en": "recámara, cuarto",
+						"image": "schlafzimmer"
+					},
+					{
+						"de": "basement",
+						"en": "sótano"
+					},
+					{
+						"de": "attic",
+						"en": "ático, desván",
+						"image": "enb_attic"
+					},
+					{
+						"de": "closet",
+						"en": "clóset, armario",
+						"image": "schrank"
+					},
+					{
+						"de": "hall",
+						"en": "pasillo",
+						"image": "flur"
+					}
+				]
+			},
+			{
+				"title": "Pets and people · mascotas y personas",
+				"items": [
+					{
+						"de": "cat",
+						"en": "gato",
+						"image": "katze"
+					},
+					{
+						"de": "dog",
+						"en": "perro",
+						"image": "hund"
+					},
+					{
+						"de": "pet",
+						"en": "mascota",
+						"image": "haustier"
+					},
+					{
+						"de": "neighbor",
+						"en": "vecino, vecina",
+						"image": "nachbar"
+					},
+					{
+						"de": "roommate",
+						"en": "compañero de cuarto, compañera de cuarto"
+					},
+					{
+						"de": "visitor",
+						"en": "visita, visitante"
+					},
+					{
+						"de": "person",
+						"pl": "people",
+						"en": "persona"
+					},
+					{
+						"de": "owner",
+						"en": "dueño, dueña"
+					}
+				]
+			},
+			{
+				"title": "The notice · el aviso",
+				"items": [
+					{
+						"de": "notice",
+						"en": "aviso, anuncio",
+						"image": "enb_notice"
+					},
+					{
+						"de": "room",
+						"en": "cuarto, habitación",
+						"image": "zimmer"
+					},
+					{
+						"de": "rent",
+						"en": "renta, alquiler"
+					},
+					{
+						"de": "month",
+						"en": "mes"
+					},
+					{
+						"de": "address",
+						"pl": "addresses",
+						"en": "dirección",
+						"image": "adresse"
+					},
+					{
+						"de": "free",
+						"en": "gratis, libre"
+					},
+					{
+						"de": "bright",
+						"en": "luminoso, con mucha luz"
+					},
+					{
+						"de": "shared",
+						"en": "compartido"
+					},
+					{
+						"de": "private",
+						"en": "privado"
+					},
+					{
+						"de": "available",
+						"en": "disponible"
+					},
+					{
+						"de": "Wi-Fi",
+						"en": "internet inalámbrico, wifi"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Where do you live?",
+				"en": "¿Dónde vives?"
+			},
+			{
+				"de": "I live in Seattle.",
+				"en": "Vivo en Seattle."
+			},
+			{
+				"de": "What do you do?",
+				"en": "¿A qué te dedicas?"
+			},
+			{
+				"de": "Do you like cats? Yes, I do. No, I don’t.",
+				"en": "¿Te gustan los gatos? Sí. No."
+			},
+			{
+				"de": "Does she work at night? No, she doesn’t.",
+				"en": "¿Ella trabaja de noche? No."
+			},
+			{
+				"de": "How old are you? I am nineteen.",
+				"en": "¿Cuántos años tienes? Tengo diecinueve."
+			},
+			{
+				"de": "How much is the rent?",
+				"en": "¿Cuánto es la renta?"
+			},
+			{
+				"de": "When do you work?",
+				"en": "¿Cuándo trabajas?"
+			},
+			{
+				"de": "Who lives here?",
+				"en": "¿Quién vive aquí?"
+			},
+			{
+				"de": "Why do you like it? Because it is quiet.",
+				"en": "¿Por qué te gusta? Porque es tranquilo."
+			},
+			{
+				"de": "Do you have a bike?",
+				"en": "¿Tienes una bicicleta?"
+			},
+			{
+				"de": "Is the room free?",
+				"en": "¿El cuarto está libre?"
+			}
+		],
+		"more": "More words for the house · más palabras para la casa"
+	},
+	"opener": {
+		"photo": "b2en11_roommate_opener",
+		"caption": "A house in Seattle.",
+		"questions": [
+			"Is the house big or small?",
+			"Is there a fence?",
+			"What do you see? Say three words."
+		],
+		"en": {
+			"caption": "Una casa en Seattle.",
+			"questions": [
+				"¿La casa es grande o pequeña?",
+				"¿Hay una cerca?",
+				"¿Qué ves? Di tres palabras."
+			]
+		},
+		"fact": "En Estados Unidos mucha gente comparte casa con otras personas, porque la renta es cara. A cada una le toca su cuarto y todos usan la cocina y el jardín. Por eso hay tantos avisos de *roommate wanted*.",
+		"labels": [
+			{
+				"de": "house",
+				"en": "casa",
+				"image": "haus",
+				"x": 12,
+				"y": 45
+			},
+			{
+				"de": "roof",
+				"en": "techo",
+				"image": "dach",
+				"x": 30,
+				"y": 31
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"image": "fenster",
+				"x": 20,
+				"y": 55
+			},
+			{
+				"de": "porch",
+				"pl": "porches",
+				"en": "porche",
+				"x": 35,
+				"y": 63
+			},
+			{
+				"de": "mailbox",
+				"pl": "mailboxes",
+				"en": "buzón",
+				"x": 28,
+				"y": 70
+			},
+			{
+				"de": "fence",
+				"en": "cerca, reja",
+				"image": "zaun",
+				"x": 60,
+				"y": 77
+			},
+			{
+				"de": "gate",
+				"en": "portón",
+				"image": "tor",
+				"x": 16,
+				"y": 79
+			},
+			{
+				"de": "steps",
+				"en": "escalones",
+				"x": 5,
+				"y": 75
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"image": "cpd_baum",
+				"x": 70,
+				"y": 48
+			},
+			{
+				"de": "sky",
+				"en": "cielo",
+				"image": "himmel",
+				"x": 60,
+				"y": 18
+			},
+			{
+				"de": "sunflower",
+				"en": "girasol",
+				"x": 78,
+				"y": 64
+			},
+			{
+				"de": "sidewalk",
+				"en": "acera, banqueta",
+				"x": 50,
+				"y": 91
+			},
+			{
+				"de": "yard",
+				"en": "patio, jardín delantero",
+				"x": 40,
+				"y": 86
+			}
+		]
+	},
+	"reading": {
+		"title": "Do you like cats?",
+		"intro": "Ana visita una casa compartida en Seattle: el cuarto de un aviso está libre. Tom, el cocinero, abre la puerta y le enseña la casa. Tom habla, y habla, y habla.",
+		"photos": [
+			{
+				"photo": "b2en11_roommate_read1",
+				"caption": "A house with a yard in Seattle."
+			},
+			{
+				"photo": "b2en11_roommate_read2",
+				"caption": "A room with a bed and a desk."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Hello! I am Ana. Is the room free?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, it is! I am Tom. Welcome! Do you cook?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I do. Why?"
+			},
+			{
+				"who": "Tom",
+				"de": "I am a cook! I cook all day. Do you like coffee? Do you like cats?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I do. I like cats."
+			},
+			{
+				"who": "Tom",
+				"de": "Great! We have a cat. Her name is Biscuit. She is in the garden."
+			},
+			{
+				"who": "Ana",
+				"de": "Does the house have Wi-Fi?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, it does. Wi-Fi is free. The kitchen is big, and we share it."
+			},
+			{
+				"who": "Ana",
+				"de": "Who lives here now?"
+			},
+			{
+				"who": "Tom",
+				"de": "Sara and Jun. Sara is a nurse. She works at night. Jun is a student."
+			},
+			{
+				"who": "Ana",
+				"de": "Do you have a dog?"
+			},
+			{
+				"who": "Tom",
+				"de": "No, we don’t. The neighbor has a big dog. Where is your room? Next to the bathroom. It is small, but bright."
+			},
+			{
+				"who": "Ana",
+				"de": "OK. How much is the rent?"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh, the garden! Do you like gardens? I have a small tree, a table and two chairs…"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, how much is the rent?"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh! It is on the notice."
+			}
+		],
+		"en": "Ana: ¡Hola! Soy Ana. ¿El cuarto está libre? · Tom: ¡Sí! Soy Tom. ¡Bienvenida! ¿Cocinas? · Ana: Sí. ¿Por qué? · Tom: ¡Yo soy cocinero! Cocino todo el día. ¿Te gusta el café? ¿Te gustan los gatos? · Ana: Sí. Me gustan los gatos. · Tom: ¡Qué bien! Tenemos una gata. Se llama Biscuit. Está en el jardín. · Ana: ¿La casa tiene Wi-Fi? · Tom: Sí. El Wi-Fi es gratis. La cocina es grande y la compartimos. · Ana: ¿Quién vive aquí ahora? · Tom: Sara y Jun. Sara es enfermera. Trabaja de noche. Jun es estudiante. · Ana: ¿Tienen un perro? · Tom: No. El vecino tiene un perro grande. ¿Dónde está tu cuarto? Junto al baño. Es pequeño, pero luminoso. · Ana: Bien. ¿Cuánto es la renta? · Tom: ¡Ah, el jardín! ¿Te gustan los jardines? Tengo un árbol pequeño, una mesa y dos sillas… · Ana: Tom, ¿cuánto es la renta? · Tom: ¡Ah! Está en el aviso.",
+		"fact": "En cafeterías, bibliotecas y tiendas de Estados Unidos hay un tablero con avisos: cuartos para rentar, clases, cosas que se venden. Cada aviso trae tiras para arrancar con el teléfono de quien lo puso.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom is a",
+						"options": [
+							"cook",
+							"nurse"
+						],
+						"after": ".",
+						"answer": "cook"
+					},
+					{
+						"before": "The house has a",
+						"options": [
+							"cat",
+							"dog"
+						],
+						"after": ".",
+						"answer": "cat"
+					},
+					{
+						"before": "Sara works at",
+						"options": [
+							"night",
+							"home"
+						],
+						"after": ".",
+						"answer": "night"
+					},
+					{
+						"before": "The room is small, but",
+						"options": [
+							"bright",
+							"cheap"
+						],
+						"after": ".",
+						"answer": "bright"
+					},
+					{
+						"before": "The rent is on the",
+						"options": [
+							"notice",
+							"phone"
+						],
+						"after": ".",
+						"answer": "notice"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe de quién se habla: Ana, Tom, Sara o Jun.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "… lives in the house and is a student.",
+						"answer": "Jun"
+					},
+					{
+						"prompt": "… works at night.",
+						"answer": "Sara"
+					},
+					{
+						"prompt": "… is a cook.",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "… likes cats.",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "… asks about the rent.",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "… is a nurse.",
+						"answer": "Sara"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Do and does questions",
+			"subheading": "¿Trabajas? ¿Trabaja? Do you work? Does she work?",
+			"photo": {
+				"photo": "b2en11_roommate_gram",
+				"caption": "A house with a porch and a garden."
+			},
+			"blocks": [
+				{
+					"kind": "slots",
+					"title": "Do o does, sujeto, verbo",
+					"head": [
+						"do / does",
+						"quién",
+						"verbo",
+						"qué o dónde"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Do"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "cook"
+								},
+								{
+									"de": "every day?"
+								}
+							],
+							"en": "¿Cocinas todos los días?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Does"
+								},
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "talk"
+								},
+								{
+									"de": "a lot?"
+								}
+							],
+							"en": "¿Tom habla mucho?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Does"
+								},
+								{
+									"de": "the house"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "a garden?"
+								}
+							],
+							"en": "¿La casa tiene jardín?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Do"
+								},
+								{
+									"de": "they"
+								},
+								{
+									"de": "live"
+								},
+								{
+									"de": "here?"
+								}
+							],
+							"en": "¿Viven aquí?"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Las respuestas cortas",
+					"head": [
+						{
+							"text": "pregunta"
+						},
+						{
+							"text": "sí"
+						},
+						{
+							"text": "no"
+						}
+					],
+					"rows": [
+						[
+							"Do you work?",
+							"Yes, I do.",
+							"No, I don’t."
+						],
+						[
+							"Do they live here?",
+							"Yes, they do.",
+							"No, they don’t."
+						],
+						[
+							"Does she work?",
+							"Yes, she does.",
+							"No, she doesn’t."
+						],
+						[
+							"Does it have Wi-Fi?",
+							"Yes, it does.",
+							"No, it doesn’t."
+						]
+					],
+					"note": "La respuesta repite *do* o *does*, no el verbo: *Yes, I do* (no *Yes, I work*)."
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Dos errores comunes",
+							"text": "*Does she works?* ✗ → **Does she work?** ✓. La -s ya está en *does*. Y *You live here?* ✗ → **Do you live here?** ✓: en español basta la entonación, en inglés la pregunta lleva *do* o *does*."
+						},
+						{
+							"kind": "pairs",
+							"title": "¿Do o to be?",
+							"rows": [
+								{
+									"a": "Do you cook?",
+									"b": "con un verbo de acción"
+								},
+								{
+									"a": "Are you a cook?",
+									"b": "con am, is, are"
+								},
+								{
+									"a": "Does he work?",
+									"b": "con un verbo de acción"
+								},
+								{
+									"a": "Is he a nurse?",
+									"b": "con am, is, are"
+								}
+							]
+						}
+					]
+				}
+			],
+			"fact": "*Do* y *does* no significan nada solos: solo avisan de que viene una pregunta. En español la pregunta se nota en la voz; en inglés se nota al principio de la frase.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Does"
+						],
+						"after": "you like cats?",
+						"answer": "Do"
+					},
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Does"
+						],
+						"after": "Sara work at night?",
+						"answer": "Does"
+					},
+					{
+						"before": "Does Ana",
+						"options": [
+							"work",
+							"works"
+						],
+						"after": "here?",
+						"answer": "work"
+					},
+					{
+						"before": "Do they live here? Yes, they",
+						"options": [
+							"do",
+							"are"
+						],
+						"after": ".",
+						"answer": "do"
+					},
+					{
+						"before": "",
+						"options": [
+							"Are",
+							"Do"
+						],
+						"after": "you a student?",
+						"answer": "Are"
+					},
+					{
+						"before": "Does he have a car? No, he",
+						"options": [
+							"don’t",
+							"doesn’t"
+						],
+						"after": ".",
+						"answer": "doesn’t"
+					}
+				]
+			}
+		},
+		{
+			"heading": "Question words",
+			"subheading": "What, where, who, when, how, why: la palabra de pregunta va primero",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Siete palabras de pregunta",
+					"head": [
+						{
+							"text": "English"
+						},
+						{
+							"text": "significa",
+							"en": true
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"what",
+							"qué",
+							"What do you do?"
+						],
+						[
+							"where",
+							"dónde",
+							"Where do you live?"
+						],
+						[
+							"who",
+							"quién",
+							"Who lives here?"
+						],
+						[
+							"when",
+							"cuándo",
+							"When do you work?"
+						],
+						[
+							"how",
+							"cómo",
+							"How is the room?"
+						],
+						[
+							"how old",
+							"cuántos años",
+							"How old are you?"
+						],
+						[
+							"why",
+							"por qué",
+							"Why do you like it?"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Pregunta, do o does, sujeto, verbo",
+					"head": [
+						"pregunta",
+						"do / does",
+						"quién",
+						"verbo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Where"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "live?"
+								}
+							],
+							"en": "¿Dónde vives?"
+						},
+						{
+							"cells": [
+								{
+									"de": "When"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "Sara"
+								},
+								{
+									"de": "work?"
+								}
+							],
+							"en": "¿Cuándo trabaja Sara?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "they"
+								},
+								{
+									"de": "cook?"
+								}
+							],
+							"en": "¿Qué cocinan?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Why"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "like it?"
+								}
+							],
+							"en": "¿Por qué le gusta a Ana?"
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "La edad",
+							"text": "*How old are you?* ✓ — *How many years do you have?* ✗. En español «tienes 20 años»; en inglés *I am 20*, con *to be*: **I am twenty.**"
+						},
+						{
+							"kind": "pairs",
+							"title": "Why y because",
+							"rows": [
+								{
+									"a": "¿Por qué?",
+									"b": "Why?"
+								},
+								{
+									"a": "Porque es tranquilo.",
+									"b": "Because it is quiet."
+								}
+							]
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Who lives here? no lleva do",
+					"text": "Si *who* es el sujeto, no hay *do*: **Who lives here?** (Tom lives here.) Compara: *Where do you live?* — aquí *you* es el sujeto y sí hay *do*."
+				}
+			],
+			"fact": "*How* tiene muchos usos: *how old* (edad), *how much* (precio o cantidad) y *how many* (cuántos). Más adelante los verás todos; por ahora basta con *How old are you?* y *How much is the rent?*.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Where",
+							"Who"
+						],
+						"after": "do you live? In Seattle.",
+						"answer": "Where"
+					},
+					{
+						"before": "",
+						"options": [
+							"When",
+							"What"
+						],
+						"after": "do you work? In the evening.",
+						"answer": "When"
+					},
+					{
+						"before": "How",
+						"options": [
+							"old",
+							"years"
+						],
+						"after": "are you?",
+						"answer": "old"
+					},
+					{
+						"before": "Why",
+						"options": [
+							"do",
+							"does"
+						],
+						"after": "Sara work at night?",
+						"answer": "does"
+					},
+					{
+						"before": "Who",
+						"options": [
+							"lives",
+							"does live"
+						],
+						"after": "here? Tom does.",
+						"answer": "lives"
+					},
+					{
+						"before": "Why do you like it?",
+						"options": [
+							"Because",
+							"Why"
+						],
+						"after": "it is quiet.",
+						"answer": "Because"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_roommate_doc",
+		"caption": "A notice from a bulletin board.",
+		"intro": "Un aviso de cuarto para rentar, como los del tablero de una cafetería. Abajo hay tiras de papel para arrancar; cada una trae el nombre y el teléfono. Lee el aviso y responde. *Rent* es la renta y *a month* es «al mes».",
+		"fact": "Las tiras de abajo se llaman *tear-off tabs*: quien quiere el cuarto arranca una y se lleva el teléfono. El aviso es inventado, igual que el teléfono: en las películas de Estados Unidos los números empiezan con 555.",
+		"tasks": [
+			{
+				"title": "Read the notice",
+				"instruction": "Completa con lo que dice el aviso de Tom. Los números van con cifras.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The rent is $",
+						"after": "a month.",
+						"answer": "750"
+					},
+					{
+						"before": "",
+						"after": "people live in the house now.",
+						"answer": "3"
+					},
+					{
+						"before": "Call and ask for",
+						"after": ".",
+						"answer": "Tom"
+					},
+					{
+						"before": "The room is small, but",
+						"after": ".",
+						"answer": "bright"
+					},
+					{
+						"before": "The Wi-Fi is",
+						"after": ".",
+						"answer": "free"
+					},
+					{
+						"before": "The last four numbers of the phone are",
+						"after": ".",
+						"answer": "0147"
+					}
+				]
+			},
+			{
+				"title": "Does it say that?",
+				"instruction": "Rodea lo que dice el aviso.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Does the house have a garden?",
+						"options": [
+							"Yes, it does.",
+							"No, it doesn’t."
+						],
+						"after": "",
+						"answer": "Yes, it does."
+					},
+					{
+						"before": "Does a dog live there?",
+						"options": [
+							"Yes, it does.",
+							"No, it doesn’t."
+						],
+						"after": "",
+						"answer": "No, it doesn’t."
+					},
+					{
+						"before": "Does a cat live there?",
+						"options": [
+							"Yes, it does.",
+							"No, it doesn’t."
+						],
+						"after": "",
+						"answer": "Yes, it does."
+					},
+					{
+						"before": "Is the room big?",
+						"options": [
+							"Yes, it is.",
+							"No, it isn’t."
+						],
+						"after": "",
+						"answer": "No, it isn’t."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Questions and answers",
+			"instruction": "Une con una línea cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Where do you live?",
+				"Do you like cats?",
+				"How old are you?",
+				"Who lives here?",
+				"What do you do?",
+				"Why do you like it?"
+			],
+			"right": [
+				"I am a student.",
+				"Because it is quiet.",
+				"In Seattle.",
+				"Yes, I do.",
+				"Tom lives here.",
+				"I am nineteen."
+			],
+			"answers": [
+				2,
+				3,
+				5,
+				4,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Do or does?",
+			"instruction": "Escribe cada sujeto en la columna que le toca: *Do …?* o *Does …?*.",
+			"kind": "sort",
+			"columns": [
+				"Do … ?",
+				"Does … ?"
+			],
+			"words": [
+				"you",
+				"he",
+				"they",
+				"Ana",
+				"we",
+				"my roommate",
+				"it",
+				"I"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "The house and the pets",
+			"instruction": "Escribe en cada etiqueta la palabra en inglés. No mires la página de palabras.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "garten",
+					"label": "",
+					"answer": "garden"
+				},
+				{
+					"image": "treppe",
+					"label": "",
+					"answer": "stairs"
+				},
+				{
+					"image": "cpd_waschmaschine",
+					"label": "",
+					"answer": "washing machine"
+				},
+				{
+					"image": "kuehlschrank",
+					"label": "",
+					"answer": "refrigerator"
+				},
+				{
+					"image": "cpd_herd",
+					"label": "",
+					"answer": "stove"
+				},
+				{
+					"image": "katze",
+					"label": "",
+					"answer": "cat"
+				},
+				{
+					"image": "hund",
+					"label": "",
+					"answer": "dog"
+				},
+				{
+					"image": "haus",
+					"label": "",
+					"answer": "house"
+				}
+			]
+		},
+		{
+			"title": "Do, does, am, is or are?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "your mother work at night?",
+					"answer": "Does"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Are"
+					],
+					"after": "you a student?",
+					"answer": "Are"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Is"
+					],
+					"after": "the room free?",
+					"answer": "Is"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "they have a cat?",
+					"answer": "Do"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Am"
+					],
+					"after": "I a good cook?",
+					"answer": "Am"
+				},
+				{
+					"before": "",
+					"options": [
+						"Does",
+						"Is"
+					],
+					"after": "Tom a cook?",
+					"answer": "Is"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "the house have Wi-Fi?",
+					"answer": "Does"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "you like gardens?",
+					"answer": "Do"
+				}
+			]
+		},
+		{
+			"title": "Make a question",
+			"instruction": "Escribe la frase como pregunta, con *Do* o *Does* al principio.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "You live here.",
+					"answer": "Do you live here?"
+				},
+				{
+					"prompt": "She works at night.",
+					"answer": "Does she work at night?"
+				},
+				{
+					"prompt": "They have a cat.",
+					"answer": "Do they have a cat?"
+				},
+				{
+					"prompt": "Tom cooks every day.",
+					"answer": "Does Tom cook every day?"
+				},
+				{
+					"prompt": "The house has a garden.",
+					"answer": "Does the house have a garden?"
+				},
+				{
+					"prompt": "You take the bus.",
+					"answer": "Do you take the bus?"
+				},
+				{
+					"prompt": "Ana likes cats.",
+					"answer": "Does Ana like cats?"
+				},
+				{
+					"prompt": "We share the kitchen.",
+					"answer": "Do we share the kitchen?"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escribe en inglés la pregunta que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "¿Dónde vives?",
+					"answer": "Where do you live?"
+				},
+				{
+					"prompt": "¿Cuántos años tienes?",
+					"answer": "How old are you?"
+				},
+				{
+					"prompt": "¿Quién vive aquí?",
+					"answer": "Who lives here?"
+				},
+				{
+					"prompt": "¿Cuándo trabajas?",
+					"answer": "When do you work?"
+				},
+				{
+					"prompt": "¿Por qué te gusta?",
+					"answer": "Why do you like it?"
+				},
+				{
+					"prompt": "¿A qué te dedicas?",
+					"answer": "What do you do?"
+				},
+				{
+					"prompt": "¿Cuánto es la renta?",
+					"answer": "How much is the rent?"
+				},
+				{
+					"prompt": "¿Tienes un gato?",
+					"answer": "Do you have a cat?"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Listen again",
+			"instruction": "Escucha otra vez a Maya y a Lucía en su casa (otra casa, otra renta que la del aviso de Tom) y completa. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The new roommate is",
+					"after": ".",
+					"answer": "Lucía"
+				},
+				{
+					"before": "In her room there is a",
+					"after": "under the window.",
+					"answer": "desk"
+				},
+				{
+					"before": "Ben does not have a",
+					"after": ".",
+					"answer": "car"
+				},
+				{
+					"before": "The",
+					"after": "is $850 a month.",
+					"answer": "rent"
+				},
+				{
+					"before": "Ben has a big red",
+					"after": ".",
+					"answer": "bike"
+				},
+				{
+					"before": "The",
+					"after": "in the refrigerator is Ben’s.",
+					"answer": "milk"
+				},
+				{
+					"before": "Ben works at a",
+					"after": ".",
+					"answer": "restaurant"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "share",
+						"en": "compartir",
+						"eg": "We *share* the kitchen."
+					},
+					{
+						"de": "pay",
+						"en": "pagar",
+						"eg": "I *pay* the rent."
+					},
+					{
+						"de": "call",
+						"en": "llamar",
+						"eg": "*Call* and ask for Tom."
+					},
+					{
+						"de": "ask",
+						"en": "preguntar, pedir",
+						"eg": "Ana *asks* about the rent."
+					},
+					{
+						"de": "move",
+						"en": "mudarse",
+						"eg": "Ana *moves* to Seattle."
+					},
+					{
+						"de": "clean",
+						"en": "limpiar",
+						"eg": "Who *cleans* the kitchen?"
+					},
+					{
+						"de": "cook",
+						"en": "cocinar",
+						"eg": "Tom *cooks* every day."
+					}
+				]
+			},
+			{
+				"title": "People and rooms · personas y cuartos",
+				"items": [
+					{
+						"de": "friendly",
+						"en": "amable, simpático",
+						"eg": "Tom is *friendly*."
+					},
+					{
+						"de": "messy",
+						"en": "desordenado",
+						"eg": "The kitchen is *messy*."
+					},
+					{
+						"de": "tidy",
+						"en": "ordenado",
+						"eg": "My room is *tidy*."
+					},
+					{
+						"de": "noisy",
+						"en": "ruidoso",
+						"eg": "The street is *noisy*."
+					},
+					{
+						"de": "safe",
+						"en": "seguro",
+						"eg": "The house is *safe*."
+					},
+					{
+						"de": "lucky",
+						"en": "afortunado",
+						"eg": "Ana is *lucky*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "about",
+						"en": "sobre, acerca de",
+						"eg": "Tom talks *about* the garden."
+					},
+					{
+						"de": "for",
+						"en": "para, por",
+						"eg": "The room is *for* Ana."
+					},
+					{
+						"de": "maybe",
+						"en": "quizás, tal vez",
+						"eg": "*Maybe* the room is free."
+					},
+					{
+						"de": "please",
+						"en": "por favor",
+						"eg": "Call me, *please*."
+					},
+					{
+						"de": "of course",
+						"en": "claro, por supuesto",
+						"eg": "Do you like cats? *Of course!*"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: friendly · messy · share · pay · ask · maybe.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tom is",
+					"after": ". (amable)",
+					"answer": "friendly"
+				},
+				{
+					"before": "The kitchen is",
+					"after": ". (desordenado)",
+					"answer": "messy"
+				},
+				{
+					"before": "We",
+					"after": "the kitchen. (compartir)",
+					"answer": "share"
+				},
+				{
+					"before": "I",
+					"after": "the rent every month. (pagar)",
+					"answer": "pay"
+				},
+				{
+					"before": "Please",
+					"after": "for Tom. (preguntar)",
+					"answer": "ask"
+				},
+				{
+					"before": "",
+					"after": "the room is free. (quizás)",
+					"answer": "Maybe"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 8. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Spell: Ana",
+					"answer": "A-N-A"
+				},
+				{
+					"prompt": "Tom ___ a car. (not have)",
+					"answer": "doesn’t have"
+				},
+				{
+					"prompt": "dos ventanas grandes",
+					"answer": "two big windows"
+				},
+				{
+					"prompt": "El gato está sobre la mesa.",
+					"answer": "The cat is on the table."
+				},
+				{
+					"prompt": "This is a bag. (plural)",
+					"answer": "These are bags."
+				},
+				{
+					"prompt": "Ben ___ a bus. (drive)",
+					"answer": "drives"
+				},
+				{
+					"prompt": "Ana is from Colombia. She is …",
+					"answer": "Colombian."
+				},
+				{
+					"prompt": "Is it a red bag? Yes, …",
+					"answer": "it is."
+				}
+			]
+		},
+		"write": {
+			"title": "My house",
+			"intro": "Lee cómo Ana habla de la casa. Después escribe tú: con quién vives, cuántos cuartos hay y qué te gusta de tu casa.",
+			"model": {
+				"by": "Ana, a new roommate",
+				"de": "My name is Ana. I live in a big house in Seattle.\nTom, Sara and Jun live here, too.\nTom is a cook, Sara is a nurse and Jun is a student.\nThe kitchen is big, and we share it.\nWe have a cat. I like cats.",
+				"en": "Me llamo Ana. Vivo en una casa grande en Seattle. · Aquí también viven Tom, Sara y Jun. · Tom es cocinero, Sara es enfermera y Jun es estudiante. · La cocina es grande y la compartimos. · Tenemos una gata. Me gustan los gatos."
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases sobre tu casa.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "My name is Luis. I live in a small house in Denver. Two people live here. We have a dog. I like dogs.",
+				"items": [
+					{
+						"before": "My name is",
+						"after": "."
+					},
+					{
+						"before": "I live in",
+						"after": "."
+					},
+					{
+						"before": "",
+						"after": "people live here."
+					},
+					{
+						"before": "We have",
+						"after": "."
+					},
+					{
+						"before": "I like",
+						"after": "."
+					}
+				]
+			},
+			"checklist": [
+				"Para preguntar: *Do* con I, you, we, they; *Does* con he, she, it, y el verbo sin *-s*.",
+				"Con *to be* no hay *do*: *Are you a student?*, no *Do you are…?*.",
+				"En las preguntas la palabra de pregunta va primero: *Where do you live?*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: haces y contestas preguntas sobre la familia, la ciudad, el trabajo y los idiomas. Las respuestas cortas valen: *Yes, I do*. Si vas rápido, di *Slower, please*. Siete minutos."
+	},
+	"listen": {
+		"intro": "Maya recibe a Lucía en la casa compartida: le enseña el cuarto, habla del compañero Ben y de la renta. Escucha una vez para saber quién es quién y otra para atrapar los detalles. Después haz el ejercicio 7."
+	},
+	"canDo": [
+		"Puedo hacer preguntas con Do you…? y Does she…?.",
+		"Puedo contestar con Yes, I do o No, she doesn’t.",
+		"Puedo preguntar what, where, who, when, how y why.",
+		"Puedo leer un aviso de un cuarto y encontrar la renta y el teléfono."
+	]
+}

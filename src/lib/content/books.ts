@@ -10,14 +10,19 @@ import { levelTranslated } from '$lib/i18n/available';
 import { mediaUrl } from '$lib/media';
 import { BOOK_EDITION } from '$lib/version';
 import { tk } from '$lib/i18n/t';
+import { ENGLISH_BOOKS_PATH } from '$lib/i18n/paths';
 
 export interface BookEntry {
+	/** The course whose book it is; the German course when left out. */
+	course?: string;
 	/** The level as printed on the cover, e.g. "B1.1". */
 	level: string;
 	/** The content file stem (assets/content/book2/<course>/<file>.json). The PDF is static/books/v2/<level>/<lang>.pdf. */
 	file: string;
 	/** The cover image stem: /img/book-<cover>-front.webp. */
 	cover: string;
+	/** Raised when the cover picture is redrawn under the same name, so browsers and the CDN fetch the new one (?v=N). */
+	coverV?: number;
 	/** The German subtitle on the cover. */
 	sub: string;
 	/** PDF size in megabytes. */
@@ -151,6 +156,36 @@ export const BOOKS: BookEntry[] = [
 	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 44, pages: 174, edition: TRANSCRIPT_C2, earlier: C2_EARLIER_6 }
 ];
 
+/** The course the twelve German books above belong to. */
+export const GERMAN_BOOK_COURSE = 'de_cert_a1';
+
+/**
+ * The English books (English for Spanish speakers, course en_cert_a1): printed
+ * by the same engine from the page under /es/, one PDF per level at
+ * static/books/v2/en_cert_a1/<level>/es.pdf. Kept apart from BOOKS so no page
+ * of the German shelf, the sitemap or llms.txt lists them; the English course's
+ * own pages ask for them with booksOf('en_cert_a1'). `mb` and `pages` are
+ * placeholders until a level is printed (node tool/gen-book2.mjs --course
+ * en_cert_a1 <Level> --web).
+ */
+const ENGLISH_FIRST = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-11', note: tk('First printing.') };
+export const ENGLISH_BOOKS: BookEntry[] = [
+	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, edition: ENGLISH_FIRST }
+];
+
+// Which book files exist (keys only, nothing loaded): another course's shelf lists a level once its JSON is there.
+const BOOK_FILES = new Set(Object.keys(import.meta.glob('/assets/content/book2/*/*.json')));
+
+/** The books of one course (the German ones unless another course is named). */
+export const booksOf = (courseId: string = GERMAN_BOOK_COURSE): BookEntry[] =>
+	courseId === GERMAN_BOOK_COURSE ? BOOKS : ENGLISH_BOOKS.filter((b) => b.course === courseId && BOOK_FILES.has(`/assets/content/book2/${courseId}/${b.file}.json`));
+
+/** The entry of a course's book at a level. */
+export const bookEntry = (courseId: string, level: string): BookEntry | undefined => booksOf(courseId).find((b) => b.level === level);
+
 /** The length of a book that names no `pages` of its own. */
 export const BOOK_PAGES = 131;
 
@@ -171,6 +206,8 @@ export const bookPdf = (book: BookEntry, l: UiLang = 'en') => `${bookPdfCanonica
  * send many readers there, so that address never changes shape.
  */
 export const bookPdfCanonical = (book: BookEntry, l: UiLang = 'en') => {
+	// Another course's books sit in a folder of their own, in the one language they are explained in.
+	if (book.course && book.course !== GERMAN_BOOK_COURSE) return mediaUrl(`/books/v2/${book.course}/${book.level}/es.pdf`);
 	const e = edition(book, l);
 	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };
@@ -181,10 +218,10 @@ export const bookEdition = (book: BookEntry, _l: UiLang = 'en') => book.edition 
 /** Every printing of the PDF bookPdf() gives, oldest first. */
 export const bookPrintings = (book: BookEntry, _l: UiLang = 'en'): BookPrinting[] =>
 	book.edition
-		? [...SET_PRINTINGS, ...(book.earlier ?? []), { n: book.edition.n, date: book.edition.date, pages: book.pages ?? BOOK_PAGES, note: book.edition.note }]
+		? [...(isGermanBook(book) ? SET_PRINTINGS : []), ...(book.earlier ?? []), { n: book.edition.n, date: book.edition.date, pages: book.pages ?? BOOK_PAGES, note: book.edition.note }]
 		: SET_PRINTINGS;
 /** The edition printed in the book of `level`, as the reader shows it. */
-export const levelEdition = (level: string) => BOOKS.find((b) => b.level === level)?.edition ?? BOOK_EDITION;
+export const levelEdition = (level: string, courseId: string = GERMAN_BOOK_COURSE) => bookEntry(courseId, level)?.edition ?? BOOK_EDITION;
 /** The size of the PDF bookPdf() gives. */
 export const bookMb = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);
@@ -193,7 +230,7 @@ export const bookMb = (book: BookEntry, l: UiLang = 'en') => {
 /** The front cover picture, of the `l` edition when printed (tool/turkish/covers.mjs). */
 export const bookCover = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);
-	return `/img/book-${book.cover}-front${e ? `-${e}` : ''}.webp`;
+	return `/img/book-${book.cover}-front${e ? `-${e}` : ''}.webp${book.coverV ? `?v=${book.coverV}` : ''}`;
 };
 /** Has this book an edition in `l` to download? */
 export const hasLocalPdf = (book: BookEntry, l: UiLang) => edition(book, l) !== null;
@@ -202,10 +239,23 @@ export const hasLocalPdf = (book: BookEntry, l: UiLang) => edition(book, l) !== 
  * edition for A1–A2, and for B1–C2 (never translated) the book as it is.
  */
 export const pdfOffered = (book: BookEntry, l: UiLang) =>
-	l === 'en' || hasLocalPdf(book, l) || !levelTranslated(book.level);
+	(!!book.course && book.course !== GERMAN_BOOK_COURSE) || l === 'en' || hasLocalPdf(book, l) || !levelTranslated(book.level);
 /** The reader; `from` tells its back link where to return (the books list). */
 export const bookReadHref = (courseHref: string, book: BookEntry, from?: 'books') =>
 	`${courseHref}/book2/${book.level}${from ? `?from=${from}` : ''}`;
 /** The book's own page: /books/a1-1 (its slug is the level, "a1-1"). */
 export const bookSlug = (book: BookEntry) => book.level.toLowerCase().replace('.', '-');
-export const bookPageHref = (book: BookEntry) => `/books/${bookSlug(book)}`;
+/** Is this one of the twelve German books (the default course's)? */
+export const isGermanBook = (book: BookEntry) => !book.course || book.course === GERMAN_BOOK_COURSE;
+/**
+ * The book's page: /books/a1-1 for a German book; an English book's is Spanish
+ * only, at /es/ingles/libros/a1-1 (paths.ts onlyLang).
+ */
+export const bookPageHref = (book: BookEntry) => (isGermanBook(book) ? `/books/${bookSlug(book)}` : `/es${ENGLISH_BOOKS_PATH}/${bookSlug(book)}`);
+/** The books of a course that are printed, i.e. have a PDF, a page and a place on the shelf. */
+export const printedBooksOf = (courseId: string = GERMAN_BOOK_COURSE): BookEntry[] => booksOf(courseId).filter((b) => courseId === GERMAN_BOOK_COURSE || b.mb > 0);
+/** The English book a downloader's `book` name ("English A1.1") stands for, or undefined. */
+export const englishBookNamed = (name: string | undefined): BookEntry | undefined => {
+	const m = /^English ([ABC][12].[12])$/.exec(name ?? '');
+	return m ? printedBooksOf('en_cert_a1').find((b) => b.level === m[1]) : undefined;
+};

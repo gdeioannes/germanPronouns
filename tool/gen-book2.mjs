@@ -4,6 +4,8 @@
 //   node tool/gen-book2.mjs A1.1           …_print.pdf, the KDP interior (print originals, local only)
 //   node tool/gen-book2.mjs A1.1 --cover --pages 131   …_cover.pdf, the KDP wrap cover
 //   node tool/gen-book2.mjs A1.1 --web --lang ar   …_ar.pdf, a second-language edition (A1–A2; --tr = --lang tr)
+//   node tool/gen-book2.mjs A1.1 --web --course en_cert_a1   static/books/v2/en_cert_a1/A1.1/es.pdf: English for
+//                         Spanish speakers, printed from the page under /es/ (one language, no --lang)
 // Options: --url http://localhost:5173, --course de_cert_a1, --out <file>.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import sharp from 'sharp';
@@ -17,6 +19,11 @@ const flag = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
 const level = args.find((a) => /^[ABC][12]\.[12]$/.test(a)) ?? 'A1.1';
 const courseId = flag('--course', 'de_cert_a1');
 const base = flag('--url', 'http://localhost:5173');
+// A course read in one language only lives under that language's prefix (src/lib/i18n/paths.ts onlyLang);
+// its PDF sits in a folder of its own, named by that language. The German course has neither.
+const ONLY_LANG = { en_cert_a1: 'es' };
+const onlyLang = ONLY_LANG[courseId] ?? null;
+const courseDir = courseId === 'de_cert_a1' ? '' : `${courseId}/`;
 // --cover: the wraparound print cover (back + spine + front, KDP's 0.125 in = 3.175 mm
 // bleed). Spine: 0.0572 mm per page on KDP white or standard-colour paper, 0.0596 mm
 // on premium colour (--paper premium); --pages sets it.
@@ -33,7 +40,8 @@ const page = await browser.newPage();
 // Wide enough that the preview's narrow-screen zoom stays off while the pages are fitted.
 await page.setViewport({ width: 1400, height: 1000 });
 // --lang ar (or --tr): a second-language edition, printed from the page in that language.
-const tr = args.includes('--lang') ? args[args.indexOf('--lang') + 1] : args.includes('--tr') ? 'tr' : null;
+const tr = onlyLang ? null : args.includes('--lang') ? args[args.indexOf('--lang') + 1] : args.includes('--tr') ? 'tr' : null;
+if (onlyLang && (args.includes('--lang') || args.includes('--tr'))) throw new Error(`${courseId} has one edition, in ${onlyLang}: no --lang.`);
 // The download edition's big pictures: each chapter's opener runs across two A4
 // pages (and one is the cover), where the 1400 px web copy prints at 85 dpi. They
 // get a 2800 px copy (169 dpi) from the print original, about 6 MB more per book.
@@ -52,7 +60,7 @@ if (web) {
 	}
 }
 const query = [coverMode ? `cover&spine=${spine}` : '', web ? 'wide' : 'hd', tr ? `lang=${tr}` : ''].filter(Boolean).join('&');
-await page.goto(`${base}/course/${courseId}/book2/${level}${query ? `?${query}` : ''}`, { waitUntil: 'load', timeout: 120_000 });
+await page.goto(`${base}${onlyLang ? `/${onlyLang}` : ''}/course/${courseId}/book2/${level}${query ? `?${query}` : ''}`, { waitUntil: 'load', timeout: 120_000 });
 // The page reads its query in the browser; wait until it has.
 await page.waitForSelector('main[data-ready="true"]', { timeout: 60_000 });
 // Book2.svelte fits every page once fonts and pictures are in: an opener's word
@@ -72,17 +80,18 @@ const pdf = coverMode
 await browser.close();
 // One folder per book, one file per language: static/books/v2/A1.1/tr.pdf; the print
 // interior and the cover sheet beside them as en_print.pdf and en_cover.pdf.
-mkdirSync(`${root}static/books/v2/${level}`, { recursive: true });
-const out = flag('--out', `${root}static/books/v2/${level}/${tr || 'en'}${coverMode ? '_cover' : web ? '' : '_print'}.pdf`);
+const edLang = onlyLang ?? (tr || 'en');
+mkdirSync(`${root}static/books/v2/${courseDir}${level}`, { recursive: true });
+const out = flag('--out', `${root}static/books/v2/${courseDir}${level}/${edLang}${coverMode ? '_cover' : web ? '' : '_print'}.pdf`);
 // Versioning: the download keeps its name and is always the newest printing. The file
 // it replaces is kept once per edition in books-archive/ (private, not deployed), named
 // by the edition it says it is; a file from before editions were stamped is the set's.
 if (web && !coverMode && existsSync(out) && /[ABC][12]\.[12][\\/][a-z]{2}\.pdf$/.test(out)) {
-	const old = stampedEdition(readFileSync(out)) ?? bookEditionOf('', tr || 'set').n;
-	const keep = `${root}books-archive/${level}/${tr || 'en'}_e${old}.pdf`;
-	const now = bookEditionOf(level, tr).n;
+	const old = stampedEdition(readFileSync(out)) ?? bookEditionOf('', tr || 'set', courseId).n;
+	const keep = `${root}books-archive/${courseDir}${level}/${edLang}_e${old}.pdf`;
+	const now = bookEditionOf(level, tr, courseId).n;
 	if (old !== now && !existsSync(keep)) {
-		mkdirSync(`${root}books-archive/${level}`, { recursive: true });
+		mkdirSync(`${root}books-archive/${courseDir}${level}`, { recursive: true });
 		copyFileSync(out, keep);
 		console.log(`kept edition ${old}: ${keep}`);
 	}

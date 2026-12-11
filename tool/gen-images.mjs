@@ -136,7 +136,8 @@ function linkImages() {
 	const byId = new Map(manifest.images.map((img) => [img.id, img]));
 	const coursesDir = join(root, 'assets', 'content', 'courses');
 	for (const name of readdirSync(coursesDir)) {
-		if (!name.endsWith('.json')) continue;
+		// The English course names its own pictures (tool/english/build.mjs).
+		if (!name.endsWith('.json') || name.startsWith('en_')) continue;
 		const path = join(coursesDir, name);
 		const bundle = JSON.parse(readFileSync(path, 'utf8'));
 		let linked = 0;

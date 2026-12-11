@@ -4,10 +4,14 @@
 
 import type { Quiz, QuizType } from '$lib/content/types';
 import { lang, type LocalLang } from '$lib/i18n/lang.svelte';
+import { learning } from '$lib/domain/learning';
 
 export const SITE_URL = 'https://languagequiz.org';
 export const SITE_NAME = 'Language Quiz';
 export const DEFAULT_IMAGE = `${SITE_URL}/og/default.png`;
+/** The English course's own card (Spanish), for its home and course pages. */
+export const ENGLISH_IMAGE = `${SITE_URL}/og/default-en.png`;
+export const ENGLISH_IMAGE_ALT = 'Language Quiz: aprende inglés gratis, A1 y A2, con audio';
 export const DEFAULT_IMAGE_ALT =
 	'Language Quiz - learn German free, A1 to C2, with audio';
 
@@ -69,6 +73,9 @@ export function lead(text: string, max = 155): string {
 export function topicOf(title: string): string {
 	return title.replace(/^[ABC][12](?:\.\d)?\s*·\s*/, '').trim();
 }
+
+/** The language an exercise teaches: English exercise ids start "en_". */
+const taught = (quiz: { id: string }) => learning(quiz.id).name;
 
 /** "A1.1" → "A1". */
 export function cefrOf(level: string | undefined): string {
@@ -197,16 +204,38 @@ const LOCAL_SEO: Record<
 	}
 };
 
+/** The same words for the English course, which is read in Spanish only. */
+const ENGLISH_SEO: (typeof LOCAL_SEO)[LocalLang] = {
+	kind: {
+		fillBlank: 'gramática inglesa: explicación y ejercicios',
+		reading: 'ejercicio de comprensión lectora en inglés',
+		listening: 'ejercicio de comprensión auditiva en inglés',
+		dictation: 'dictado en inglés',
+		speakRepeat: 'ejercicio de pronunciación inglesa',
+		speaking: 'ejercicio de expresión oral en inglés',
+		writing: 'ejercicio de expresión escrita en inglés',
+		vocabulary: 'tarjetas de vocabulario inglés',
+		suchbild: 'juego de vocabulario inglés con imágenes'
+	},
+	german: 'inglés',
+	free: 'Explicado en español, con reglas, ejemplos y audio, gratis.',
+	level: 'inglés: explicaciones y ejercicios',
+	levelLine: (level, n) => `${n} ejercicios gratis de inglés ${level}, explicados en español, cada frase con audio.`
+};
+
+/** The words for this page's course in the reader's language. */
+const localWords = (l: LocalLang, id: string) => (learning(id).code === 'en' ? ENGLISH_SEO : LOCAL_SEO[l]);
+
 /** "A1: " — French puts a narrow no-break space (U+202F) before the colon and semicolon, as fr.ts does. */
 function levelLead(level: string, l: LocalLang | null): string {
 	return l === 'fr' ? `${level} : ` : `${level}: `;
 }
 
 /** The level page's title and description in a second language, or null in English. */
-export function localLevelSeo(title: string, level: string, canDo: string[] | undefined, n: number) {
+export function localLevelSeo(title: string, level: string, canDo: string[] | undefined, n: number, courseId = '') {
 	const l = lang.local;
 	if (!l) return null;
-	const words = LOCAL_SEO[l];
+	const words = localWords(l, courseId);
 	const sep = l === 'ar' ? '؛ ' : l === 'fr' ? ' ; ' : '; ';
 	return {
 		title: titleWithSite(`${title} (${level}) – ${words.level}`),
@@ -232,15 +261,16 @@ export function quizTitle(quiz: Quiz): string {
 	const local = lang.local;
 	if (local) {
 		const level = quiz.type === 'vocabulary' ? (quiz.level ?? '') : cefrOf(quiz.level);
-		const kind = `${LOCAL_SEO[local].kind[quiz.type]} ${level}`.trim();
-		const german = `${LOCAL_SEO[local].german} ${level}`.trim();
+		const words = localWords(local, quiz.id);
+		const kind = `${words.kind[quiz.type]} ${level}`.trim();
+		const german = `${words.german} ${level}`.trim();
 		const fits = [`${topic} – ${kind} | ${SITE_NAME}`, `${topic} – ${kind}`, `${topic} – ${german}`];
 		return fits.find((t) => t.length <= 70) ?? shortenTopic(topic, german);
 	}
 	// There is a deck per sub-level, all called "Wortschatz": the sub-level is
 	// what keeps the A1.1 and A1.2 decks from sharing one title.
 	const level = quiz.type === 'vocabulary' ? (quiz.level ?? '') : cefrOf(quiz.level);
-	const german = `German ${level}`.trim();
+	const german = `${taught(quiz)} ${level}`.trim();
 	const kind = `${german} ${KIND_LABEL[quiz.type]}`;
 	// Longest first; a long topic sheds the site name, then the kind.
 	const fits = [`${topic} – ${kind} | ${SITE_NAME}`, `${topic} – ${kind}`, `${topic} – ${german}`];
@@ -266,9 +296,9 @@ export function quizDescription(quiz: Quiz): string {
 	if (local) {
 		const opening = intro
 			? `${levelLead(cefr, local)}${lead(intro, 150)}`
-			: `${LOCAL_SEO[local].kind[quiz.type]} ${levelLead(cefr, local)}${topicOf(quiz.title)}.`;
+			: `${localWords(local, quiz.id).kind[quiz.type]} ${levelLead(cefr, local)}${topicOf(quiz.title)}.`;
 		if (opening.length >= 100) return clip(opening);
-		const padded = `${opening} ${LOCAL_SEO[local].free}`.replace(/\s+/g, ' ');
+		const padded = `${opening} ${localWords(local, quiz.id).free}`.replace(/\s+/g, ' ');
 		return padded.length <= 155 ? padded : clip(opening);
 	}
 	if (intro) {
@@ -280,7 +310,7 @@ export function quizDescription(quiz: Quiz): string {
 		return padded.length <= 155 ? padded : clip(opening);
 	}
 	return clip(
-		`Free German ${cefr} ${KIND_LABEL[quiz.type]}: ${topicOf(quiz.title)}. Rules, examples and audio, no sign-up.`
+		`Free ${taught(quiz)} ${cefr} ${KIND_LABEL[quiz.type]}: ${topicOf(quiz.title)}. Rules, examples and audio, no sign-up.`
 	);
 }
 
@@ -289,8 +319,10 @@ export function quizDescription(quiz: Quiz): string {
  * kind (tool/og-images.mjs writes them to static/og/), so a shared quiz link
  * previews as "A1 · Reading" rather than as the generic site card.
  */
-export function shareImage(kind: 'level' | 'type' | 'words', key: string): string {
-	return `${SITE_URL}/og/${kind}-${key.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.png`;
+export function shareImage(kind: 'level' | 'type' | 'words', key: string, courseId?: string): string {
+	// The English course has its own level cards (level-en-a1-1.png), in Spanish.
+	const own = kind === 'level' && courseId && learning(courseId).code === 'en' ? 'en-' : '';
+	return `${SITE_URL}/og/${kind}-${own}${key.toLowerCase().replace(/[^a-z0-9]+/g, '-')}.png`;
 }
 
 export type Crumb = { name: string; path: string };
@@ -347,11 +379,16 @@ const ACCESSIBILITY = {
 		'Aims at WCAG 2.2 AA. Works with a keyboard and screen readers: answers, corrections and results are announced, and German text is marked as German so it is read in a German voice. No time limits ("Wait for me" setting), optional text for listening exercises, reduced motion on request, and text that meets contrast guidelines.'
 };
 
+/** The same summary for the English course, whose pages are read in Spanish. */
+const ACCESSIBILITY_SUMMARY_EN =
+	'Busca cumplir WCAG 2.2 AA. Funciona con teclado y con lectores de pantalla: las respuestas, las correcciones y los resultados se anuncian, y el texto en inglés está marcado como inglés para que se lea con voz inglesa. Sin límites de tiempo (ajuste «Espérame»), texto opcional en los ejercicios de escucha, menos movimiento si se pide y texto con el contraste recomendado.';
+
 /** Exercises built on audio: the text is the alternative a learner can switch on. */
 const AUDIO_TYPES = new Set<QuizType>(['listening', 'dictation', 'speakRepeat']);
 
-function accessibilityOf(type?: QuizType) {
+function accessibilityOf(type: QuizType | undefined, courseOrQuizId: string) {
 	const audio = !!type && AUDIO_TYPES.has(type);
+	const english = learning(courseOrQuizId).code === 'en';
 	return {
 		accessMode: audio ? ['textual', 'auditory', 'visual'] : ['textual', 'visual'],
 		accessModeSufficient: audio
@@ -363,7 +400,8 @@ function accessibilityOf(type?: QuizType) {
 		...ACCESSIBILITY,
 		accessibilityFeature: audio
 			? [...ACCESSIBILITY.accessibilityFeature, 'transcript']
-			: ACCESSIBILITY.accessibilityFeature
+			: ACCESSIBILITY.accessibilityFeature,
+		accessibilitySummary: english ? ACCESSIBILITY_SUMMARY_EN : ACCESSIBILITY.accessibilitySummary
 	};
 }
 
@@ -374,14 +412,14 @@ export function courseLd(course: { id: string; name: string; tagline: string }, 
 		name: course.name,
 		description: course.tagline,
 		url: absoluteUrl(`/course/${course.id}`),
-		educationalLevel: lang.limited ? 'CEFR A1–A2' : 'CEFR A1–C2',
+		educationalLevel: lang.limited || course.id.startsWith('en_') ? 'CEFR A1–A2' : 'CEFR A1–C2',
 		inLanguage: lang.current,
-		teaches: 'German',
+		teaches: learning(course.id).name,
 		isAccessibleForFree: true,
 		provider: ORGANIZATION,
 		offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', category: 'Free' },
 		// The course as a whole includes listening, so it is described with audio.
-		...accessibilityOf('listening'),
+		...accessibilityOf('listening', course.id),
 		hasCourseInstance: {
 			'@type': 'CourseInstance',
 			courseMode: 'online',
@@ -403,15 +441,15 @@ export function learningResourceLd(quiz: Quiz, path: string, courseName: string,
 		name: topicOf(quiz.title),
 		description: quizDescription(quiz),
 		url: absoluteUrl(path),
-		inLanguage: [lang.current, 'de'],
+		inLanguage: [lang.current, learning(quiz.id).code],
 		learningResourceType: RESOURCE_TYPE[quiz.type],
 		educationalLevel: cefr ? `CEFR ${cefr}` : undefined,
 		teaches: topicOf(quiz.title),
-		about: { '@type': 'Thing', name: 'German language' },
+		about: { '@type': 'Thing', name: `${taught(quiz)} language` },
 		isAccessibleForFree: true,
 		interactivityType: 'active',
 		educationalUse: 'practice',
-		...accessibilityOf(quiz.type),
+		...accessibilityOf(quiz.type, quiz.id),
 		provider: ORGANIZATION,
 		isPartOf: { '@type': 'Course', name: courseName, url: absoluteUrl(coursePath) }
 	};
@@ -599,8 +637,8 @@ export function readingStageLd(stage: {
  * the file, rather than only knowing the page has a list.
  */
 export function bookShelfLd(
-	books: { level: string; sub: string; anchor: string; page?: string; pdf: string; cover: string; languages: string[] }[],
-	meta: { pages: number; edition: number; date: string; name: string }
+	books: { level: string; sub: string; anchor: string; page?: string; pdf: string; cover: string; languages: string[]; name?: string }[],
+	meta: { pages: number; edition: number; date: string; name: string; about?: string }
 ) {
 	return {
 		'@context': 'https://schema.org',
@@ -613,7 +651,7 @@ export function bookShelfLd(
 			item: {
 				'@type': ['Book', 'LearningResource'],
 				'@id': absoluteUrl(b.page ?? `/books#${b.anchor}`),
-				name: `Deutsch ${b.level} · ${b.sub}`,
+				name: b.name ?? `Deutsch ${b.level} · ${b.sub}`,
 				url: absoluteUrl(b.page ?? `/books#${b.anchor}`),
 				image: absoluteUrl(b.cover),
 				bookFormat: 'https://schema.org/EBook',
@@ -623,7 +661,7 @@ export function bookShelfLd(
 				inLanguage: b.languages,
 				educationalLevel: `CEFR ${b.level}`,
 				learningResourceType: 'Textbook',
-				about: { '@type': 'Thing', name: 'German language' },
+				about: { '@type': 'Thing', name: meta.about ?? 'German language' },
 				author: ORGANIZATION,
 				publisher: ORGANIZATION,
 				isAccessibleForFree: true,

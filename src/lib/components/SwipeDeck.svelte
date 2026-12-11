@@ -22,7 +22,7 @@
 	// The chip above the stack opens the deck chooser: how to learn (the pace)
 	// and where the learner is (the level). Both redeal the stack at once.
 	import Icon from '$lib/icons/Icon.svelte';
-	import { LOADING_TIPS, tipHtml } from '$lib/content/loadingTips';
+	import { ENGLISH_TIPS, LOADING_TIPS, tipHtml } from '$lib/content/loadingTips';
 	import { browser } from '$app/environment';
 	import { QUIZ_TYPE_ICONS, type IconName } from '$lib/icons/paths';
 	import DoneMark from '$lib/components/DoneMark.svelte';
@@ -32,6 +32,7 @@
 	import { tick } from 'svelte';
 	import { DURATION, prefersReducedMotion } from '$lib/motion';
 	import { storage } from '$lib/services/storage';
+	import { courseKey, deckLevelKey, learning } from '$lib/domain/learning';
 	import { track } from '$lib/services/analytics';
 	import { clearOpened, lastOpened } from '$lib/state/resume';
 	import { goto } from '$app/navigation';
@@ -119,8 +120,13 @@
 
 	// "quiz_" in the key puts the skips in the set that "start over" wipes.
 	// The level and pace are preferences, not progress, so they survive a reset.
-	const SKIPPED_KEY = 'quiz_recommend_skipped';
-	const LEVEL_KEY = 'deck_level';
+	// Kept per course, like the level: one course's deck never empties the other's skips.
+	const SKIPPED_KEY = untrack(() => courseKey('quiz_recommend_skipped', course.id));
+	const LEVEL_KEY = untrack(() => deckLevelKey(course.id));
+	/** The surprises, the odd words and the games are German: the English deck deals none. */
+	const taught = untrack(() => learning(course.id));
+	const german = taught.code === 'de';
+	const TIPS = german ? LOADING_TIPS : ENGLISH_TIPS;
 	const PACE_KEY = 'deck_pace';
 	/** "1" once the learner has swiped (or pressed) once: the coach never returns. */
 	const COACH_KEY = 'deck_swipe_coached';
@@ -178,7 +184,7 @@
 	// The intro card's tip. The prerendered page carries the first tip plus a
 	// tiny script that swaps in a random one before paint; in the browser the
 	// component picks its own for client-side visits.
-	const tipIndex = browser ? Math.floor(Math.random() * LOADING_TIPS.length) : 0;
+	const tipIndex = browser ? Math.floor(Math.random() * TIPS.length) : 0;
 	/** Flips once after mount in Turkish, so the tip's {@html} is made again in Turkish. */
 	let tipLang = $state(false);
 	$effect(() => {
@@ -290,7 +296,7 @@
 	const tipPicker =
 		'<scr' +
 		'ipt>try{var t=' +
-		JSON.stringify(LOADING_TIPS.map(tipHtml)).replace(/</g, '\\u003c') +
+		JSON.stringify(TIPS.map((tip) => tipHtml(tip, taught.code))).replace(/</g, '\\u003c') +
 		';document.getElementById("intro-tip").innerHTML=t[Math.floor(Math.random()*t.length)]}catch(e){}</scr' +
 		'ipt>';
 
@@ -304,7 +310,7 @@
 		}
 		const picked = await storage.get(LEVEL_KEY);
 		level = picked && levels.includes(picked) ? picked : null;
-		openId = await lastOpened();
+		openId = await lastOpened(course.id);
 		const savedPace = await storage.get(PACE_KEY);
 		pace = isDeckPace(savedPace) ? savedPace : 'steady';
 		coach = (await storage.get(COACH_KEY)) !== '1';
@@ -335,7 +341,7 @@
 		// Settings. One roll says whether a surprise comes, and then one kind is
 		// drawn among those with something to offer (domain/surprise).
 		// Turkish mode: the surprises (games, the word check) are English-only.
-		if (progress.surprises && !lang.limited) {
+		if (progress.surprises && !lang.limited && german) {
 			const candidates: SurpriseCandidate<() => DeckCard>[] = [
 				{ kind: 'play', card: skipped.includes(JA_NEIN_CARD_ID) ? null : playCard },
 				{ kind: 'check', card: checkDue(checkLog) && !skipped.includes(CHECK_CARD_ID) ? checkCard : null },
@@ -794,7 +800,7 @@
 							<span class="kind-label">{t(DECK_KIND_LABELS[card.kind])}</span>
 							<span class="left tnum">{isTop ? t('Card {i} of {n}', { i: handSize - deck.length + 1, n: handSize }) : ''}</span>
 						</p>
-						<h3 class="title" lang={course.learnLocale}>{card.quiz.title}</h3>
+						<h2 class="title" lang={course.learnLocale}>{card.quiz.title}</h2>
 						<p class="reason">{card.reason}</p>
 						{#if ph}
 							{@const score = lately(card)}
@@ -881,20 +887,20 @@
 				     hydration, so the two never fight. -->
 				<!-- {@html} is not patched at hydration: in Turkish the tip is re-made once mounted. -->
 				{#key tipLang}
-					<p class="intro-tip" id="intro-tip">{@html tipHtml(LOADING_TIPS[tipIndex])}</p>
+					<p class="intro-tip" id="intro-tip">{@html tipHtml(TIPS[tipIndex], taught.code)}</p>
 				{/key}
 				{@html tipPicker}
 				{#if introPinned}
-					<span class="intro-pin" aria-hidden="true"><Icon name="check" size="0.9em" /> <span lang="de">bleibt</span></span>
+					<span class="intro-pin" aria-hidden="true"><Icon name="check" size="0.9em" /> <span lang={taught.code}>{taught.deck.kept}</span></span>
 				{/if}
 				<div class="intro-foot">
 					{#if loaded}
 						<button type="button" class="intro-line ready" onclick={introContinue}>
-							<span lang="de">Fertig!</span> {introPinned ? t('Swipe it away when you are ready') : t('Swipe for your cards')} <span aria-hidden="true">→</span>
+							<span lang={taught.code}>{taught.deck.ready}</span> {introPinned ? t('Swipe it away when you are ready') : t('Swipe for your cards')} <span aria-hidden="true">→</span>
 						</button>
 					{:else}
 						<span class="intro-fan" aria-hidden="true"><span></span><span></span><span></span></span>
-						<p class="intro-line"><span lang="de">Dein Deck wird gemischt…</span> <span class="en">{t('putting your cards together')}</span></p>
+						<p class="intro-line"><span lang={taught.code}>{taught.deck.mixing}</span> <span class="en">{t('putting your cards together')}</span></p>
 					{/if}
 				</div>
 				<!-- Fills over the five seconds; holds still while the card is kept. -->
@@ -922,7 +928,6 @@
 			class="ctl yes"
 			onclick={() => fling('right')}
 			disabled={!top || !!leaving || !introDone}
-			aria-label={t('Start this exercise')}
 			title={t("Let's go (→)")}
 		>
 			<Icon name="check" size="1.2em" stroke={2.25} />

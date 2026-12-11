@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
+	import { bookContext } from './bookContext';
 	// One exercise of the printed book, to check in the app: the reader puts in
 	// what they wrote on paper and the app marks it against the book's key
 	// (domain/bookStudy). Typed answers are marked leniently (spaces, closing
@@ -10,6 +11,8 @@
 	import { rich, plain, type Exercise } from '$lib/domain/companion';
 	import { markExercise, scoreOf, type Answers, type ItemResult } from '$lib/domain/bookStudy';
 
+	// The course's labels (domain/bookWording); German outside a book.
+	const bk = bookContext();
 	let {
 		ex,
 		n,
@@ -65,10 +68,10 @@
 			{#if m === 'right'}
 				<Icon name="check" size="1em" stroke={2.5} /><span class="sr">{t('Right')}</span>
 			{:else if m === 'capitals'}
-				<Icon name="check" size="1em" stroke={2.5} /> <span>{t('Mind the capitals:')} <b lang="de">{results![i].expected}</b></span>
+				<Icon name="check" size="1em" stroke={2.5} /> <span>{t('Mind the capitals:')} <b lang={bk.w.lang}>{results![i].expected}</b></span>
 			{:else}
 				<Icon name="close" size="0.9em" stroke={2.5} />
-				<span><span class="sr">{t('Not quite.')} </span>{german ? 'Lösung' : t('Answer')}: <b lang="de">{results![i].expected}</b></span>
+				<span><span class="sr">{t('Not quite.')} </span>{german ? 'Lösung' : t('Answer')}: <b lang={bk.w.lang}>{results![i].expected}</b></span>
 				{#if typed && results![i].given}
 					<button type="button" class="own" onclick={() => countRight(i)}>{german ? 'Meine war auch richtig' : t('Mine was right too')}</button>
 				{/if}
@@ -79,11 +82,11 @@
 	{/if}
 {/snippet}
 
-<section class="ex" aria-labelledby="{uid}-title">
+<section class="ex" aria-labelledby="{uid}-n {uid}-title">
 	<header>
-		<span class="n">{n}</span>
+		<span class="n" id="{uid}-n">{n}</span>
 		<div>
-			<h3 id="{uid}-title" lang="de">{ex.title}</h3>
+			<h3 id="{uid}-title" lang={bk.w.lang}>{ex.title}</h3>
 			<p class="how">{@html rich(ex.instruction)}</p>
 		</div>
 		{#if score}
@@ -95,7 +98,7 @@
 
 	{#if ex.image}<img class="ex-img" src="/img/{ex.image}.webp" alt="" loading="lazy" />{/if}
 
-	<ol class="items" lang="de">
+	<ol class="items" lang={bk.w.lang}>
 		{#if ex.kind === 'write'}
 			{#each ex.items as it, i (i)}
 				<li>
@@ -127,7 +130,7 @@
 			{#each ex.items as it, i (i)}
 				<li>
 					<label><span class="prompt">{ex.draw ? it.de : it.time}</span>
-						<input type="text" bind:value={answers[i]} disabled={!!results} placeholder={ex.draw ? '00:00' : ''} autocomplete="off" aria-label={ex.draw ? t('The time for {de}', { de: it.de }) : t('The German for {time}', { time: it.time })} />
+						<input type="text" bind:value={answers[i]} disabled={!!results} placeholder={ex.draw ? '00:00' : ''} autocomplete="off" aria-label={ex.draw ? t('The time for {de}', { de: it.de }) : bk.t('The German for {time}', { time: it.time })} />
 					</label>
 					{@render verdict(i)}
 				</li>

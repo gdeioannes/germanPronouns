@@ -38,7 +38,9 @@ const RUN_LOG_LIMIT = 50;
  * learner on their phone back to whatever the laptop had open, and the
  * analytics first-seen date is deliberately per-device.
  */
-const DEVICE_LOCAL = new Set(['last_page', 'last_content_id', 'last_noun_progression_key']);
+// The interface language is this device's too: a phone in Turkish stays in
+// Turkish when the laptop is switched to Spanish.
+const DEVICE_LOCAL = new Set(['last_page', 'last_content_id', 'last_noun_progression_key', 'ui_lang']);
 
 /** Prefixes of device-local keys (analytics, service-worker bookkeeping). */
 const DEVICE_LOCAL_PREFIXES = ['aptabase', 'analytics_', 'sveltekit:', 'account_', 'feedback_', 'forum_'];

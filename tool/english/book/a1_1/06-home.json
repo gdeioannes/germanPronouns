@@ -1,0 +1,1668 @@
+{
+	"id": "home",
+	"n": 6,
+	"title": "Home sweet home",
+	"subtitle": "Qué hay en una casa y dónde está cada cosa: there is, there are, in, on, under y next to",
+	"world": "A brownstone in Brooklyn, New York",
+	"accent": "mustard",
+	"quiz": "en_a1_1_there_is",
+	"listenQuiz": "en_a1_1_listen_roommates",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_hunt_living_room",
+				"for": "The apartment",
+				"note": "Busca en un dibujo de una sala cada objeto que nombra la tarea."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_read_winchester",
+				"for": "The lost key",
+				"note": "Otra casa, otra historia: lee el texto y contesta las preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_there_is",
+				"for": "There is and there are",
+				"note": "Elige is o are, y practica la pregunta y la respuesta corta."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_prepositions",
+				"for": "In, on, under, next to",
+				"note": "Mira el dibujo y elige dónde está cada cosa."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_listen_roommates",
+				"for": "The new roommate",
+				"note": "Escucha a una chica que llega a su apartamento nuevo y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_there_is",
+				"for": "Exercises 1, 3 and 5 · There is or there are?",
+				"note": "Más frases con there is y there are, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_prepositions",
+				"for": "Exercises 2 and 6 · Where is it?",
+				"note": "Más palabras de lugar para elegir."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Describe tu casa a una IA, como a un amigo que la visita."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintiocho palabras para una casa: las habitaciones, los muebles y lo que hay en la cocina y el baño. Tapa el español y di cada palabra en voz alta. Las de la fachada están pegadas a la foto.",
+		"groups": [
+			{
+				"title": "The apartment · las habitaciones",
+				"items": [
+					{
+						"de": "apartment",
+						"en": "apartamento, departamento",
+						"image": "wohnung"
+					},
+					{
+						"de": "living room",
+						"en": "sala, salón",
+						"image": "wohnzimmer"
+					},
+					{
+						"de": "bedroom",
+						"en": "dormitorio, recámara",
+						"image": "schlafzimmer"
+					},
+					{
+						"de": "bathroom",
+						"en": "baño",
+						"image": "bad"
+					},
+					{
+						"de": "hall",
+						"en": "pasillo, entrada",
+						"image": "flur"
+					},
+					{
+						"de": "balcony",
+						"en": "balcón",
+						"image": "balkon"
+					}
+				]
+			},
+			{
+				"title": "Furniture · los muebles",
+				"items": [
+					{
+						"de": "sofa",
+						"en": "sofá",
+						"image": "sofa"
+					},
+					{
+						"de": "armchair",
+						"en": "sillón",
+						"image": "sessel"
+					},
+					{
+						"de": "shelf",
+						"pl": "shelves",
+						"en": "estante",
+						"image": "regal"
+					},
+					{
+						"de": "closet",
+						"en": "clóset, armario",
+						"image": "schrank"
+					},
+					{
+						"de": "dresser",
+						"en": "cómoda",
+						"image": "kommode"
+					},
+					{
+						"de": "nightstand",
+						"en": "mesita de noche",
+						"image": "nachttisch"
+					},
+					{
+						"de": "rug",
+						"en": "alfombra",
+						"image": "teppich"
+					},
+					{
+						"de": "curtain",
+						"en": "cortina",
+						"image": "vorhang"
+					},
+					{
+						"de": "mirror",
+						"en": "espejo",
+						"image": "bk_spiegel"
+					},
+					{
+						"de": "TV",
+						"en": "televisión, tele",
+						"image": "fernseher"
+					},
+					{
+						"de": "fan",
+						"en": "ventilador",
+						"image": "ventilator"
+					},
+					{
+						"de": "light switch",
+						"en": "interruptor de luz",
+						"image": "lichtschalter"
+					}
+				]
+			},
+			{
+				"title": "Kitchen and bathroom · cocina y baño",
+				"items": [
+					{
+						"de": "refrigerator",
+						"en": "refrigerador, nevera",
+						"image": "kuehlschrank"
+					},
+					{
+						"de": "stove",
+						"en": "estufa, cocina",
+						"image": "enb_stove"
+					},
+					{
+						"de": "microwave",
+						"en": "microondas",
+						"image": "enb_microwave"
+					},
+					{
+						"de": "cupboard",
+						"en": "alacena, armario de cocina",
+						"image": "enb_cupboard"
+					},
+					{
+						"de": "sink",
+						"en": "lavabo, lavamanos",
+						"image": "waschbecken"
+					},
+					{
+						"de": "shower",
+						"en": "ducha, regadera",
+						"image": "dusche"
+					},
+					{
+						"de": "bathtub",
+						"en": "bañera, tina",
+						"image": "enb_bathtub"
+					},
+					{
+						"de": "toilet",
+						"en": "inodoro, sanitario",
+						"image": "cpd_toilette"
+					},
+					{
+						"de": "milk",
+						"en": "leche",
+						"image": "cpd_milch"
+					},
+					{
+						"de": "cat",
+						"en": "gato",
+						"image": "katze"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "There is a sofa in the living room.",
+				"en": "Hay un sofá en la sala."
+			},
+			{
+				"de": "There are three bedrooms.",
+				"en": "Hay tres dormitorios."
+			},
+			{
+				"de": "Is there a balcony?",
+				"en": "¿Hay un balcón?"
+			},
+			{
+				"de": "Yes, there is. · No, there isn't.",
+				"en": "Sí, hay. · No, no hay."
+			},
+			{
+				"de": "How many bedrooms are there?",
+				"en": "¿Cuántos dormitorios hay?"
+			},
+			{
+				"de": "Where is the bathroom?",
+				"en": "¿Dónde está el baño?"
+			},
+			{
+				"de": "The key is in the bag.",
+				"en": "La llave está dentro del bolso."
+			},
+			{
+				"de": "The cat is under the sofa.",
+				"en": "El gato está debajo del sofá."
+			},
+			{
+				"de": "The closet is next to the door.",
+				"en": "El clóset está al lado de la puerta."
+			},
+			{
+				"de": "I am at home.",
+				"en": "Estoy en casa."
+			},
+			{
+				"de": "Home sweet home!",
+				"en": "¡Hogar, dulce hogar!"
+			},
+			{
+				"de": "Welcome to our apartment!",
+				"en": "¡Bienvenido a nuestro apartamento!"
+			}
+		],
+		"more": "Also on the street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en11_home_opener",
+		"caption": "A street in Brooklyn: there are big houses, steps, a tree and cars.",
+		"questions": [
+			"Is there a tree? (yes)",
+			"Are there steps? (yes)",
+			"Where is the car? (in front of the building)"
+		],
+		"fact": "Muchas casas de Brooklyn tienen la fachada de una piedra de color marrón rojizo, y por eso se llaman *brownstones*. Delante de la puerta tienen una escalera exterior, y los vecinos suelen sentarse allí cuando hace buen tiempo.",
+		"en": {
+			"caption": "Una calle de Brooklyn: hay casas grandes, escalones, un árbol y carros.",
+			"questions": [
+				"¿Hay un árbol? (sí)",
+				"¿Hay escalones? (sí)",
+				"¿Dónde está el carro? (delante del edificio)"
+			]
+		},
+		"labels": [
+			{
+				"de": "arch",
+				"x": 9,
+				"y": 28,
+				"en": "arco"
+			},
+			{
+				"de": "air conditioner",
+				"x": 28,
+				"y": 34,
+				"en": "aire acondicionado"
+			},
+			{
+				"de": "balcony",
+				"x": 37,
+				"y": 37,
+				"en": "balcón",
+				"image": "balkon"
+			},
+			{
+				"de": "bay window",
+				"x": 20,
+				"y": 47,
+				"en": "ventanal saliente"
+			},
+			{
+				"de": "apartment",
+				"x": 60,
+				"y": 57,
+				"en": "apartamento"
+			},
+			{
+				"de": "curtain",
+				"x": 52,
+				"y": 74,
+				"en": "cortina",
+				"image": "vorhang"
+			},
+			{
+				"de": "door",
+				"x": 41,
+				"y": 76,
+				"en": "puerta",
+				"image": "haustuer"
+			},
+			{
+				"de": "railing",
+				"x": 22,
+				"y": 80,
+				"en": "baranda"
+			},
+			{
+				"de": "steps",
+				"x": 51,
+				"y": 84,
+				"en": "escalones",
+				"image": "treppe"
+			},
+			{
+				"de": "car",
+				"x": 45,
+				"y": 93,
+				"en": "carro",
+				"image": "auto"
+			},
+			{
+				"de": "branch",
+				"x": 74,
+				"y": 12,
+				"en": "rama"
+			}
+		]
+	},
+	"reading": {
+		"title": "The lost key",
+		"intro": "Ana tiene un cuarto nuevo en el apartamento de Tom y Ben. Tom se lo enseña, y entonces Ana descubre que no tiene su llave. *Lost* significa «perdida».",
+		"photos": [
+			{
+				"photo": "b2en11_home_read1",
+				"caption": "A living room: there is a sofa, a TV and a lamp."
+			},
+			{
+				"photo": "b2en11_home_read2",
+				"caption": "A kitchen: there is a refrigerator, a microwave and a sink."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Welcome to our apartment, Ana! This is the living room. There is a sofa and a TV."
+			},
+			{
+				"who": "Ana",
+				"de": "It is very nice! How many bedrooms are there?"
+			},
+			{
+				"who": "Tom",
+				"de": "There are three. This is your bedroom. There is a desk under the window and a closet next to the door."
+			},
+			{
+				"who": "Ana",
+				"de": "It is great! Where is the bathroom?"
+			},
+			{
+				"who": "Tom",
+				"de": "It is next to the kitchen. There is a shower, but there isn't a bathtub."
+			},
+			{
+				"who": "Ana",
+				"de": "Oh no! Where is my key?"
+			},
+			{
+				"who": "Tom",
+				"de": "Is it in your bag?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, it isn't. Is it on the table?"
+			},
+			{
+				"who": "Tom",
+				"de": "No, it isn't. Is it under the sofa?"
+			},
+			{
+				"who": "Ana",
+				"de": "Look! There is a cat under the sofa!"
+			},
+			{
+				"who": "Tom",
+				"de": "That is Ben's cat."
+			},
+			{
+				"who": "Ben",
+				"de": "Hello, Ana! Your key is not under the sofa. It is in your jacket."
+			},
+			{
+				"who": "Ana",
+				"de": "In my jacket? Oh! Here it is. Sorry!"
+			},
+			{
+				"who": "Tom",
+				"de": "It is OK, Ana. Home sweet home!"
+			}
+		],
+		"en": "Tom: ¡Bienvenida a nuestro apartamento, Ana! Esta es la sala. Hay un sofá y una tele. · Ana: ¡Qué bonito! ¿Cuántos dormitorios hay? · Tom: Hay tres. Este es tu dormitorio. Hay un escritorio debajo de la ventana y un clóset al lado de la puerta. · Ana: ¡Qué bien! ¿Dónde está el baño? · Tom: Está al lado de la cocina. Hay una ducha, pero no hay bañera. · Ana: ¡Ay, no! ¿Dónde está mi llave? · Tom: ¿Está en tu bolso? · Ana: No. ¿Está sobre la mesa? · Tom: No. ¿Está debajo del sofá? · Ana: ¡Mira! ¡Hay un gato debajo del sofá! · Tom: Ese es el gato de Ben. · Ben: ¡Hola, Ana! Tu llave no está debajo del sofá. Está en tu chaqueta. · Ana: ¿En mi chaqueta? ¡Ah! Aquí está. ¡Perdón! · Tom: No pasa nada, Ana. ¡Hogar, dulce hogar!",
+		"fact": "En Estados Unidos es muy común compartir apartamento con otras personas: cada uno tiene su propio cuarto y todos comparten la cocina y el baño.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "There are",
+						"options": [
+							"two",
+							"three"
+						],
+						"after": "bedrooms.",
+						"answer": "three"
+					},
+					{
+						"before": "The desk is",
+						"options": [
+							"under",
+							"next to"
+						],
+						"after": "the window.",
+						"answer": "under"
+					},
+					{
+						"before": "The closet is next to the",
+						"options": [
+							"door",
+							"window"
+						],
+						"after": ".",
+						"answer": "door"
+					},
+					{
+						"before": "The bathroom is next to the",
+						"options": [
+							"kitchen",
+							"living room"
+						],
+						"after": ".",
+						"answer": "kitchen"
+					},
+					{
+						"before": "The cat is",
+						"options": [
+							"Ben's",
+							"Tom's"
+						],
+						"after": ".",
+						"answer": "Ben's"
+					}
+				]
+			},
+			{
+				"title": "Where is it?",
+				"instruction": "Escribe in, under o next to.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The desk is",
+						"after": "the window.",
+						"answer": "under"
+					},
+					{
+						"before": "The closet is",
+						"after": "the door.",
+						"answer": "next to"
+					},
+					{
+						"before": "The cat is",
+						"after": "the sofa.",
+						"answer": "under"
+					},
+					{
+						"before": "The key is",
+						"after": "Ana's jacket.",
+						"answer": "in"
+					},
+					{
+						"before": "The bathroom is",
+						"after": "the kitchen.",
+						"answer": "next to"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "There is and there are",
+			"subheading": "Hay: una cosa → *there is*, varias → *there are*",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "there is · there are",
+					"head": [
+						{
+							"text": "caso"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"una cosa",
+							"*there is*",
+							"There is a cat under the sofa.",
+							"Hay un gato debajo del sofá."
+						],
+						[
+							"dos o más",
+							"*there are*",
+							"There are three bedrooms.",
+							"Hay tres dormitorios."
+						],
+						[
+							"no, una",
+							"*there isn't*",
+							"There isn't a bathtub.",
+							"No hay bañera."
+						],
+						[
+							"no, varias",
+							"*there aren't*",
+							"There aren't three bathrooms.",
+							"No hay tres baños."
+						],
+						[
+							"pregunta, una",
+							"*Is there…?*",
+							"Is there a balcony?",
+							"¿Hay un balcón?"
+						],
+						[
+							"pregunta, varias",
+							"*Are there…?*",
+							"Are there two bathrooms?",
+							"¿Hay dos baños?"
+						]
+					],
+					"note": "Lo que viene después decide: una cosa → *is*, dos o más → *are*. En lengua hablada, *there is* se acorta: *There's a sofa.*"
+				},
+				{
+					"kind": "slots",
+					"title": "There is / are + what + where",
+					"head": [
+						"hay",
+						"qué",
+						"dónde"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "There is"
+								},
+								{
+									"de": "a sofa"
+								},
+								{
+									"de": "in the living room."
+								}
+							],
+							"en": "Hay un sofá en la sala."
+						},
+						{
+							"cells": [
+								{
+									"de": "There are"
+								},
+								{
+									"de": "three bedrooms"
+								},
+								{
+									"de": "in the apartment."
+								}
+							],
+							"en": "Hay tres dormitorios en el apartamento."
+						},
+						{
+							"cells": [
+								{
+									"de": "There is"
+								},
+								{
+									"de": "a cat"
+								},
+								{
+									"de": "under the sofa."
+								}
+							],
+							"en": "Hay un gato debajo del sofá."
+						},
+						{
+							"cells": [
+								{
+									"de": "There are"
+								},
+								{
+									"de": "two chairs"
+								},
+								{
+									"de": "next to the table."
+								}
+							],
+							"en": "Hay dos sillas al lado de la mesa."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Hay no es *have*",
+					"text": "*Have* es «tener» (capítulo 5). «Hay» es *there is* o *there are*. Mal: *Have a sofa in the room*. Bien: **There is a sofa in the room.**"
+				},
+				{
+					"kind": "pairs",
+					"title": "Questions and short answers",
+					"note": "La respuesta corta repite *there is* o *there are*: no se dice solo *Yes*.",
+					"rows": [
+						{
+							"a": "*Is there* a TV? *Yes, there is.*",
+							"b": "¿Hay una tele? Sí, hay."
+						},
+						{
+							"a": "*Is there* a bathtub? *No, there isn't.*",
+							"b": "¿Hay bañera? No, no hay."
+						},
+						{
+							"a": "*Are there* two bathrooms? *Yes, there are.*",
+							"b": "¿Hay dos baños? Sí, hay."
+						},
+						{
+							"a": "*How many* bedrooms *are there*? *There are three.*",
+							"b": "¿Cuántos dormitorios hay? Hay tres."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "There",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "a sofa.",
+						"answer": "is"
+					},
+					{
+						"before": "There",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "three bedrooms.",
+						"answer": "are"
+					},
+					{
+						"before": "",
+						"options": [
+							"Is",
+							"Are"
+						],
+						"after": "there a cat?",
+						"answer": "Is"
+					},
+					{
+						"before": "There",
+						"options": [
+							"isn't",
+							"aren't"
+						],
+						"after": "a bathtub.",
+						"answer": "isn't"
+					},
+					{
+						"before": "",
+						"options": [
+							"Is",
+							"Are"
+						],
+						"after": "there two bathrooms?",
+						"answer": "Are"
+					},
+					{
+						"before": "There",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "two beds.",
+						"answer": "are"
+					}
+				]
+			},
+			"fact": "En Estados Unidos el piso de la calle es el *first floor* (primer piso), no la planta baja. El de encima es el *second floor*."
+		},
+		{
+			"heading": "In, on, under, next to",
+			"subheading": "Dónde está: una palabra de lugar antes de *the…*",
+			"blocks": [
+				{
+					"kind": "pictures",
+					"title": "Where is the cat?",
+					"cols": 3,
+					"items": [
+						{
+							"image": "cp_a2_2_katze_in",
+							"de": "The cat is *in* the basket.",
+							"en": "dentro de"
+						},
+						{
+							"image": "cp_a2_2_katze_auf",
+							"de": "The cat is *on* the basket.",
+							"en": "sobre"
+						},
+						{
+							"image": "cp_a2_2_katze_unter",
+							"de": "The cat is *under* the basket.",
+							"en": "debajo de"
+						},
+						{
+							"image": "cp_a2_2_katze_neben",
+							"de": "The cat is *next to* the basket.",
+							"en": "al lado de"
+						},
+						{
+							"image": "cp_a2_2_katze_hinter",
+							"de": "The cat is *behind* the basket.",
+							"en": "detrás de"
+						},
+						{
+							"image": "cp_a2_2_katze_vor",
+							"de": "The cat is *in front of* the basket.",
+							"en": "delante de"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Where is the key?",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"*in*",
+							"The key is in the bag.",
+							"La llave está dentro del bolso."
+						],
+						[
+							"*on*",
+							"The book is on the table.",
+							"El libro está sobre la mesa."
+						],
+						[
+							"*under*",
+							"The cat is under the sofa.",
+							"El gato está debajo del sofá."
+						],
+						[
+							"*next to*",
+							"The closet is next to the door.",
+							"El clóset está al lado de la puerta."
+						],
+						[
+							"*between*",
+							"The desk is between the bed and the closet.",
+							"El escritorio está entre la cama y el clóset."
+						]
+					],
+					"note": "Después va *the* y la cosa: *in the bag*, *under the sofa*. No hace falta nada más."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«En» tiene tres palabras",
+					"text": "El español dice «en la caja» (dentro) y «en la mesa» (encima) con la misma palabra. El inglés distingue: **in the box**, **on the table**. Y para estar en casa se dice **at home**: *I am at home*. Mal: *I am in home*."
+				},
+				{
+					"kind": "slots",
+					"title": "What + is + where",
+					"head": [
+						"qué",
+						"dónde está",
+						"lugar"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The cat"
+								},
+								{
+									"de": "is under"
+								},
+								{
+									"de": "the sofa."
+								}
+							],
+							"en": "El gato está debajo del sofá."
+						},
+						{
+							"cells": [
+								{
+									"de": "The key"
+								},
+								{
+									"de": "is in"
+								},
+								{
+									"de": "the refrigerator."
+								}
+							],
+							"en": "La llave está en el refrigerador."
+						},
+						{
+							"cells": [
+								{
+									"de": "The shoes"
+								},
+								{
+									"de": "are next to"
+								},
+								{
+									"de": "the door."
+								}
+							],
+							"en": "Los zapatos están al lado de la puerta."
+						},
+						{
+							"cells": [
+								{
+									"de": "The TV"
+								},
+								{
+									"de": "is in front of"
+								},
+								{
+									"de": "the sofa."
+								}
+							],
+							"en": "La tele está delante del sofá."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Where…? Where…?",
+					"note": "*Where is* para una cosa y *Where are* para varias. La respuesta empieza con *It is* o *They are*.",
+					"rows": [
+						{
+							"a": "*Where is* the key? *It is in* the bag.",
+							"b": "¿Dónde está la llave? Está dentro del bolso."
+						},
+						{
+							"a": "*Where are* the shoes? *They are next to* the door.",
+							"b": "¿Dónde están los zapatos? Están al lado de la puerta."
+						},
+						{
+							"a": "*Is* the cat under the sofa? *Yes, it is.*",
+							"b": "¿Está el gato debajo del sofá? Sí, está."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Lee el español y rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "(La llave está dentro del bolso.) The key is",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "the bag.",
+						"answer": "in"
+					},
+					{
+						"before": "(El libro está sobre la mesa.) The book is",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "the table.",
+						"answer": "on"
+					},
+					{
+						"before": "(El gato está debajo del sofá.) The cat is",
+						"options": [
+							"under",
+							"behind"
+						],
+						"after": "the sofa.",
+						"answer": "under"
+					},
+					{
+						"before": "(El clóset está al lado de la puerta.) The closet is",
+						"options": [
+							"next to",
+							"in front of"
+						],
+						"after": "the door.",
+						"answer": "next to"
+					},
+					{
+						"before": "(La tele está delante del sofá.) The TV is",
+						"options": [
+							"in front of",
+							"behind"
+						],
+						"after": "the sofa.",
+						"answer": "in front of"
+					},
+					{
+						"before": "(Estoy en casa.) I am",
+						"options": [
+							"in",
+							"at"
+						],
+						"after": "home.",
+						"answer": "at"
+					}
+				]
+			},
+			"fact": "En inglés vives *on* una calle: *I live on Park Avenue*. Con el nombre de la calle va *on*; con el número de la casa, *at*: *I live at 58 Oak Road*."
+		}
+	],
+	"document": {
+		"photo": "b2en11_home_doc",
+		"caption": "An apartment for rent",
+		"intro": "Un anuncio de verdad dice cuántas habitaciones hay y qué hay en ellas. *For rent* significa «se alquila» (y *for sale*, «se vende»). *A month* es «al mes». *Sunny* es «con mucho sol». Los precios grandes llegan más adelante: aquí solo se leen, sin contestar.",
+		"fact": "En un anuncio de Nueva York el alquiler se da por mes, no por año: *$1,850 a month*.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the ad",
+				"instruction": "Lee el anuncio (no la historia de Tom) y rodea lo que dice.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The apartment is",
+						"options": [
+							"for rent",
+							"for sale"
+						],
+						"after": ".",
+						"answer": "for rent"
+					},
+					{
+						"before": "There are",
+						"options": [
+							"two",
+							"three"
+						],
+						"after": "bedrooms.",
+						"answer": "two"
+					},
+					{
+						"before": "There",
+						"options": [
+							"is",
+							"isn't"
+						],
+						"after": "a balcony.",
+						"answer": "is"
+					},
+					{
+						"before": "The bathroom has a shower and a",
+						"options": [
+							"bathtub",
+							"toilet"
+						],
+						"after": ".",
+						"answer": "bathtub"
+					},
+					{
+						"before": "The phone number is 555-",
+						"options": [
+							"0162",
+							"0126"
+						],
+						"after": ".",
+						"answer": "0162"
+					}
+				]
+			},
+			{
+				"title": "Fill in",
+				"instruction": "Lee el anuncio y escribe la palabra que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The apartment is next to the",
+						"after": ".",
+						"answer": "park"
+					},
+					{
+						"before": "The living room is",
+						"after": ".",
+						"answer": "sunny"
+					},
+					{
+						"before": "Call Mr.",
+						"after": ".",
+						"answer": "Davis"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "There is or there are?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "There",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "a TV in the living room.",
+					"answer": "is"
+				},
+				{
+					"before": "There",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "two chairs.",
+					"answer": "are"
+				},
+				{
+					"before": "There",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "a cat under the sofa.",
+					"answer": "is"
+				},
+				{
+					"before": "There",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "three bedrooms.",
+					"answer": "are"
+				},
+				{
+					"before": "",
+					"options": [
+						"Is",
+						"Are"
+					],
+					"after": "there a balcony?",
+					"answer": "Is"
+				},
+				{
+					"before": "",
+					"options": [
+						"Is",
+						"Are"
+					],
+					"after": "there two bathrooms?",
+					"answer": "Are"
+				},
+				{
+					"before": "There",
+					"options": [
+						"isn't",
+						"aren't"
+					],
+					"after": "a bathtub.",
+					"answer": "isn't"
+				},
+				{
+					"before": "There",
+					"options": [
+						"isn't",
+						"aren't"
+					],
+					"after": "two kitchens.",
+					"answer": "aren't"
+				}
+			]
+		},
+		{
+			"title": "Where is the cat?",
+			"instruction": "Mira dónde está el gato y escribe la palabra de lugar que falta.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cp_a2_2_katze_auf",
+					"label": "the basket",
+					"answer": "on"
+				},
+				{
+					"image": "cp_a2_2_katze_hinter",
+					"label": "the basket",
+					"answer": "behind"
+				},
+				{
+					"image": "cp_a2_2_katze_in",
+					"label": "the basket",
+					"answer": "in"
+				},
+				{
+					"image": "cp_a2_2_katze_neben",
+					"label": "the basket",
+					"answer": "next to"
+				},
+				{
+					"image": "cp_a2_2_katze_unter",
+					"label": "the basket",
+					"answer": "under"
+				},
+				{
+					"image": "cp_a2_2_katze_vor",
+					"label": "the basket",
+					"answer": "in front of"
+				}
+			]
+		},
+		{
+			"title": "Is, are, isn't, aren't",
+			"instruction": "Escribe is, are, isn't, aren't, Is o Are.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "There",
+					"after": "a TV in the living room.",
+					"answer": "is"
+				},
+				{
+					"before": "There",
+					"after": "three bedrooms.",
+					"answer": "are"
+				},
+				{
+					"before": "",
+					"after": "there a balcony? Yes, there is.",
+					"answer": "Is"
+				},
+				{
+					"before": "There",
+					"after": "a bathtub. There is only a shower.",
+					"answer": "isn't"
+				},
+				{
+					"before": "",
+					"after": "there two bathrooms? No, there aren't.",
+					"answer": "Are"
+				},
+				{
+					"before": "There",
+					"after": "two chairs next to the table.",
+					"answer": "are"
+				},
+				{
+					"before": "There",
+					"after": "a cat under the sofa.",
+					"answer": "is"
+				}
+			]
+		},
+		{
+			"title": "The new roommate",
+			"instruction": "Escucha la grabación del código y rodea la respuesta. Es otra casa compartida, con otras personas: Maya, Lucía y otro Ben. Sin teléfono, lee las respuestas una vez en la clave, tápalas y rodea de memoria.",
+			"listen": true,
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "There are",
+					"options": [
+						"two",
+						"three"
+					],
+					"after": "bedrooms.",
+					"answer": "three"
+				},
+				{
+					"before": "The desk is",
+					"options": [
+						"under",
+						"next to"
+					],
+					"after": "the window.",
+					"answer": "under"
+				},
+				{
+					"before": "The closet is next to the",
+					"options": [
+						"door",
+						"window"
+					],
+					"after": ".",
+					"answer": "door"
+				},
+				{
+					"before": "Ben is from",
+					"options": [
+						"Texas",
+						"Chicago"
+					],
+					"after": ".",
+					"answer": "Texas"
+				},
+				{
+					"before": "In the refrigerator, there are",
+					"options": [
+						"two",
+						"three"
+					],
+					"after": "shelves.",
+					"answer": "three"
+				},
+				{
+					"before": "The bike is in the",
+					"options": [
+						"hall",
+						"kitchen"
+					],
+					"after": ".",
+					"answer": "hall"
+				},
+				{
+					"before": "Maya: “That milk is",
+					"options": [
+						"Ben’s",
+						"Lucía’s"
+					],
+					"after": ".”",
+					"answer": "Ben’s"
+				}
+			]
+		},
+		{
+			"title": "One or more?",
+			"instruction": "Escribe cada palabra en su columna: *There is* o *There are*.",
+			"kind": "sort",
+			"columns": [
+				"There is…",
+				"There are…"
+			],
+			"words": [
+				"a sofa",
+				"two chairs",
+				"three bedrooms",
+				"a cat",
+				"a TV",
+				"two beds",
+				"a balcony",
+				"four windows"
+			],
+			"answers": [
+				0,
+				1,
+				1,
+				0,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe cada frase en inglés.",
+			"kind": "write",
+			"notGerman": true,
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "El gato está debajo del sofá.",
+					"answer": "The cat is under the sofa."
+				},
+				{
+					"prompt": "Hay tres dormitorios.",
+					"answer": "There are three bedrooms."
+				},
+				{
+					"prompt": "¿Hay una tele?",
+					"answer": "Is there a TV?"
+				},
+				{
+					"prompt": "La tele está al lado de la puerta.",
+					"answer": "The TV is next to the door."
+				},
+				{
+					"prompt": "El libro está sobre la mesa.",
+					"answer": "The book is on the table."
+				},
+				{
+					"prompt": "La llave está dentro del bolso.",
+					"answer": "The key is in the bag."
+				},
+				{
+					"prompt": "Hay dos baños.",
+					"answer": "There are two bathrooms."
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "Have a sofa in the room.",
+					"answer": "There is a sofa in the room."
+				},
+				{
+					"prompt": "There is three bedrooms.",
+					"answer": "There are three bedrooms."
+				},
+				{
+					"prompt": "I am in home.",
+					"answer": "I am at home."
+				},
+				{
+					"prompt": "Is there two bathrooms?",
+					"answer": "Are there two bathrooms?"
+				},
+				{
+					"prompt": "The book is in the table.",
+					"answer": "The book is on the table."
+				},
+				{
+					"prompt": "There aren't a bathtub.",
+					"answer": "There isn't a bathtub."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "dirty",
+						"en": "sucio",
+						"eg": "The rug is *dirty*."
+					},
+					{
+						"de": "empty",
+						"en": "vacío",
+						"eg": "The refrigerator is *empty*."
+					},
+					{
+						"de": "full",
+						"en": "lleno",
+						"eg": "The closet is *full*."
+					},
+					{
+						"de": "sunny",
+						"en": "soleado",
+						"eg": "The living room is *sunny*."
+					},
+					{
+						"de": "cozy",
+						"en": "acogedor",
+						"eg": "My bedroom is small, but *cozy*."
+					},
+					{
+						"de": "dark",
+						"en": "oscuro",
+						"eg": "The hall is *dark*."
+					},
+					{
+						"de": "bright",
+						"en": "luminoso",
+						"eg": "The kitchen is *bright*."
+					}
+				]
+			},
+			{
+				"title": "Where · dónde",
+				"items": [
+					{
+						"de": "near",
+						"en": "cerca de",
+						"eg": "The bathroom is *near* the kitchen."
+					},
+					{
+						"de": "inside",
+						"en": "dentro",
+						"eg": "The cat is *inside*."
+					},
+					{
+						"de": "outside",
+						"en": "fuera",
+						"eg": "The car is *outside*."
+					},
+					{
+						"de": "upstairs",
+						"en": "arriba, en el piso de arriba",
+						"eg": "The bedrooms are *upstairs*."
+					},
+					{
+						"de": "downstairs",
+						"en": "abajo, en el piso de abajo",
+						"eg": "The kitchen is *downstairs*."
+					},
+					{
+						"de": "over there",
+						"en": "allá",
+						"eg": "The bathroom is *over there*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "home",
+						"en": "casa, hogar",
+						"eg": "I am at *home*."
+					},
+					{
+						"de": "some",
+						"en": "unos, algunos",
+						"eg": "There are *some* books."
+					},
+					{
+						"de": "how many",
+						"en": "cuántos",
+						"eg": "*How many* bedrooms are there?"
+					},
+					{
+						"de": "lost",
+						"en": "perdido",
+						"eg": "My key is *lost*."
+					},
+					{
+						"de": "find",
+						"en": "encontrar",
+						"eg": "*Find* your key, Ana!"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: empty · near · inside · upstairs · dark · home.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The refrigerator is",
+					"after": ": there is only a jar.",
+					"answer": "empty"
+				},
+				{
+					"before": "The bathroom is",
+					"after": "the kitchen.",
+					"answer": "near"
+				},
+				{
+					"before": "There is a cat",
+					"after": "the box.",
+					"answer": "inside"
+				},
+				{
+					"before": "The living room is on the first floor. The bedrooms are",
+					"after": ".",
+					"answer": "upstairs"
+				},
+				{
+					"before": "The hall is very",
+					"after": "at night. There is no light.",
+					"answer": "dark"
+				},
+				{
+					"before": "I am not at the café. I am at",
+					"after": ".",
+					"answer": "home"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 5: deletreo, países, *a* y *an*, *this* y *that*, *have* y *has* y los posesivos.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Spell: key",
+					"answer": "K-E-Y"
+				},
+				{
+					"prompt": "I am from Mexico. I am ...",
+					"answer": "Mexican."
+				},
+				{
+					"prompt": "I have ___ egg. (a or an)",
+					"answer": "an"
+				},
+				{
+					"prompt": "___ is a lamp. (it is near)",
+					"answer": "This"
+				},
+				{
+					"prompt": "This is Tom. ___ sister is Eva.",
+					"answer": "His"
+				},
+				{
+					"prompt": "She ___ a brother. (have)",
+					"answer": "has"
+				},
+				{
+					"prompt": "How much is the radio? (ten dollars)",
+					"answer": "It is ten dollars."
+				},
+				{
+					"prompt": "12 - 5 =",
+					"answer": "seven"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My room",
+			"intro": "Lee cómo Ana describe su cuarto nuevo y escribe cinco frases sobre el tuyo.",
+			"model": {
+				"by": "Ana, about her bedroom",
+				"de": "This is my bedroom. It is small, but it is cozy.\nThere is a bed next to the window.\nThere is a desk under the window.\nThere are two lamps and a big closet.\nThe closet is next to the door.",
+				"en": "Este es mi dormitorio. Es pequeño, pero acogedor. Hay una cama al lado de la ventana. Hay un escritorio debajo de la ventana. Hay dos lámparas y un clóset grande. El clóset está al lado de la puerta."
+			},
+			"task": {
+				"title": "Your room",
+				"instruction": "Cinco frases sobre tu cuarto.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My room is small. There is a bed next to the window. There are two lamps. My desk is under the window. The closet is next to the door.",
+				"items": [
+					{
+						"before": "My room is",
+						"after": ""
+					},
+					{
+						"before": "There is",
+						"after": ""
+					},
+					{
+						"before": "There are",
+						"after": ""
+					},
+					{
+						"before": "My bed is next to",
+						"after": ""
+					},
+					{
+						"before": "My desk is under",
+						"after": ""
+					}
+				]
+			},
+			"checklist": [
+				"*there is* con una cosa y *there are* con dos o más",
+				"una palabra de lugar con cada cosa: *in*, *on*, *under*, *next to*",
+				"*at home*, no *in home*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que visita tu casa por primera vez: tú le enseñas las habitaciones y dices qué hay y dónde. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Una chica llega a su apartamento compartido y su compañera le enseña cada cuarto. Escucha una vez entera y después rodea lo que oigas."
+	},
+	"canDo": [
+		"Puedo decir qué hay en una habitación con There is y There are",
+		"Puedo preguntar Is there…? y Are there…? y contestar Yes, there is. o No, there isn't.",
+		"Puedo decir dónde está algo con in, on, under, next to, behind e in front of",
+		"Puedo nombrar las habitaciones y los muebles de una casa"
+	]
+}

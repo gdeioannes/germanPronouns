@@ -1,0 +1,1587 @@
+{
+	"id": "town",
+	"n": 9,
+	"title": "Around town",
+	"subtitle": "Dar y entender indicaciones (turn left, go straight) y los lugares y medios de transporte de una ciudad",
+	"world": "Lombard Street, San Francisco",
+	"accent": "terracotta",
+	"quiz": "en_a1_2_imperative",
+	"listenQuiz": "en_a1_2_listen_way",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "In town · On the street · Getting around",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_town",
+				"for": "Eight turns in one block",
+				"note": "Otro texto sobre una calle de San Francisco, con imperativos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_imperative",
+				"for": "Turn left, go straight",
+				"note": "Completa indicaciones con el verbo y con Don't."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_places",
+				"for": "Places and getting around",
+				"note": "Elige to, by u on con lugares y transportes."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_way",
+				"for": "The street map",
+				"note": "Alguien pregunta el camino y otra persona se lo explica."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_imperative",
+				"for": "Exercises 1, 2 and 7 · Directions",
+				"note": "Más indicaciones, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_places",
+				"for": "Exercises 3 to 5 · Places",
+				"note": "Más frases con lugares y con by bus, on foot."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Ask the way",
+				"note": "Habla con una IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una ciudad: lugares, calles y transportes. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In town · en la ciudad",
+				"items": [
+					{
+						"de": "pharmacy",
+						"en": "farmacia",
+						"image": "apotheke"
+					},
+					{
+						"de": "supermarket",
+						"en": "supermercado",
+						"image": "supermarkt"
+					},
+					{
+						"de": "bookstore",
+						"en": "librería",
+						"image": "buchhandlung"
+					},
+					{
+						"de": "movie theater",
+						"en": "cine",
+						"image": "kino"
+					},
+					{
+						"de": "church",
+						"en": "iglesia",
+						"image": "kirche"
+					},
+					{
+						"de": "barbershop",
+						"en": "peluquería",
+						"image": "enb_barbershop"
+					},
+					{
+						"de": "police station",
+						"en": "estación de policía",
+						"image": "enb_police_station"
+					},
+					{
+						"de": "fire station",
+						"en": "estación de bomberos",
+						"image": "enb_fire_station"
+					},
+					{
+						"de": "city hall",
+						"en": "ayuntamiento, alcaldía",
+						"image": "enb_city_hall"
+					},
+					{
+						"de": "laundromat",
+						"en": "lavandería de autoservicio",
+						"image": "enb_laundromat"
+					},
+					{
+						"de": "hardware store",
+						"en": "ferretería",
+						"image": "enb_hardware_store"
+					}
+				]
+			},
+			{
+				"title": "On the street · en la calle",
+				"items": [
+					{
+						"de": "corner",
+						"en": "esquina"
+					},
+					{
+						"de": "block",
+						"en": "cuadra"
+					},
+					{
+						"de": "avenue",
+						"en": "avenida"
+					},
+					{
+						"de": "intersection",
+						"en": "cruce"
+					},
+					{
+						"de": "stop sign",
+						"en": "señal de alto",
+						"image": "enb_stop_sign"
+					},
+					{
+						"de": "crosswalk",
+						"en": "paso de peatones"
+					},
+					{
+						"de": "downtown",
+						"en": "el centro de la ciudad"
+					},
+					{
+						"de": "bus stop",
+						"en": "parada de autobús"
+					},
+					{
+						"de": "one-way street",
+						"en": "calle de un solo sentido"
+					},
+					{
+						"de": "parking meter",
+						"en": "parquímetro",
+						"image": "enb_parking_meter"
+					}
+				]
+			},
+			{
+				"title": "Getting around · para moverse",
+				"items": [
+					{
+						"de": "plane",
+						"en": "avión",
+						"image": "cpd_flugzeug"
+					},
+					{
+						"de": "ferry",
+						"en": "transbordador (ferri)",
+						"image": "cpd_faehre"
+					},
+					{
+						"de": "bicycle",
+						"en": "bicicleta",
+						"image": "fahrrad"
+					},
+					{
+						"de": "streetcar",
+						"en": "tranvía",
+						"image": "strassenbahn"
+					},
+					{
+						"de": "cable car",
+						"en": "tranvía de cable",
+						"image": "enb_cable_car"
+					},
+					{
+						"de": "scooter",
+						"en": "patineta eléctrica",
+						"image": "enb_scooter"
+					},
+					{
+						"de": "bus pass",
+						"en": "pase de autobús",
+						"image": "enb_bus_pass"
+					},
+					{
+						"de": "fare",
+						"en": "tarifa del pasaje"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Turn left at the corner.",
+				"en": "Gira a la izquierda en la esquina."
+			},
+			{
+				"de": "to cross · Cross the street.",
+				"en": "cruzar · Cruza la calle."
+			},
+			{
+				"de": "Go straight for two blocks.",
+				"en": "Sigue recto dos cuadras."
+			},
+			{
+				"de": "Excuse me, how do I get to the bank?",
+				"en": "Disculpe, ¿cómo llego al banco?"
+			},
+			{
+				"de": "It's across from the park.",
+				"en": "Está enfrente del parque."
+			},
+			{
+				"de": "It's next to the library.",
+				"en": "Está al lado de la biblioteca."
+			},
+			{
+				"de": "It's on your left.",
+				"en": "Está a tu izquierda."
+			},
+			{
+				"de": "Don't turn here.",
+				"en": "No gires aquí."
+			},
+			{
+				"de": "I go to work by bus.",
+				"en": "Voy al trabajo en autobús."
+			},
+			{
+				"de": "I go home on foot.",
+				"en": "Voy a casa a pie."
+			},
+			{
+				"de": "Take the subway.",
+				"en": "Toma el metro."
+			},
+			{
+				"de": "Please wait here.",
+				"en": "Espera aquí, por favor."
+			}
+		],
+		"more": "Also on the street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en12_town_opener",
+		"caption": "Lombard Street in San Francisco: cars, trees and the bay.",
+		"questions": [
+			"Are there cars?",
+			"Is there a palm tree?",
+			"Is there water?"
+		],
+		"fact": "Lombard Street cruza San Francisco de lado a lado. Su tramo más famoso, el de las ocho curvas cerradas, tiene una velocidad recomendada de cinco millas por hora; la foto muestra otra parte de la calle, la que baja hacia la bahía, con la isla de Alcatraz al fondo. En San Francisco las colinas son tan empinadas que muchas calles tienen escaleras.",
+		"en": {
+			"caption": "Lombard Street, en San Francisco: carros, árboles y la bahía.",
+			"questions": [
+				"¿Hay carros?",
+				"¿Hay una palmera?",
+				"¿Hay agua?"
+			]
+		},
+		"labels": [
+			{
+				"de": "wire",
+				"x": 20,
+				"y": 34,
+				"en": "cable eléctrico"
+			},
+			{
+				"de": "antenna",
+				"x": 35,
+				"y": 53,
+				"en": "antena"
+			},
+			{
+				"de": "island",
+				"x": 8,
+				"y": 62,
+				"en": "isla"
+			},
+			{
+				"de": "bay",
+				"x": 15,
+				"y": 70,
+				"en": "bahía"
+			},
+			{
+				"de": "palm tree",
+				"x": 27,
+				"y": 70,
+				"en": "palmera",
+				"image": "palme"
+			},
+			{
+				"de": "pier",
+				"x": 8,
+				"y": 77,
+				"en": "muelle"
+			},
+			{
+				"de": "asphalt",
+				"x": 12,
+				"y": 91,
+				"en": "asfalto"
+			},
+			{
+				"de": "roof rack",
+				"x": 56,
+				"y": 71,
+				"en": "portaequipajes"
+			},
+			{
+				"de": "sedan",
+				"x": 62,
+				"y": 85,
+				"en": "sedán"
+			},
+			{
+				"de": "tree",
+				"x": 78,
+				"y": 40,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "SUV",
+				"x": 88,
+				"y": 88,
+				"side": "left",
+				"en": "camioneta (SUV)"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ask the way",
+		"intro": "Ana, Tom y Ben pasean por San Francisco. Ana quiere mandar una postal a su mamá y busca la oficina de correos. Tom dice que conoce el camino.",
+		"photos": [
+			{
+				"photo": "b2en12_town_read1",
+				"caption": "Cars on a street in San Francisco."
+			},
+			{
+				"photo": "b2en12_town_read2",
+				"caption": "A very steep street in San Francisco."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Tom, where is the post office? I want to send a postcard to my mom."
+			},
+			{
+				"who": "Tom",
+				"de": "I know the way! Follow me. Go straight."
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, this street is very steep. Are you sure?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes! Turn left at the corner. Then turn right."
+			},
+			{
+				"who": "Ana",
+				"de": "Stop, Tom. I see a church and a pharmacy. I don't see a post office."
+			},
+			{
+				"who": "Ben",
+				"de": "Look, a woman! Excuse me, how do I get to the post office?"
+			},
+			{
+				"who": "Ms. Park",
+				"de": "Go down the hill. Cross the street at the traffic light."
+			},
+			{
+				"who": "Ms. Park",
+				"de": "Then turn left and go straight for two blocks. It's across from the bank."
+			},
+			{
+				"who": "Tom",
+				"de": "Down? But I want to go up. The view is great."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, please. Follow Ms. Park."
+			},
+			{
+				"who": "Ana",
+				"de": "Oh no. The door is closed."
+			},
+			{
+				"who": "Ben",
+				"de": "It's Sunday. The post office is closed."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, I know a mailbox."
+			},
+			{
+				"who": "Ana",
+				"de": "Where?"
+			},
+			{
+				"who": "Ben",
+				"de": "There, Tom. It's next to you."
+			},
+			{
+				"who": "Tom",
+				"de": "Look, Ana! I know the way."
+			}
+		],
+		"en": "Ana: Tom, ¿dónde está la oficina de correos? Quiero mandar una postal a mi mamá. · Tom: ¡Yo sé el camino! Sígueme. Sigue recto. · Ben: Tom, esta calle es muy empinada. ¿Seguro? · Tom: ¡Sí! Gira a la izquierda en la esquina. Luego gira a la derecha. · Ana: Para, Tom. Veo una iglesia y una farmacia. No veo ninguna oficina de correos. · Ben: ¡Mira, una señora! Disculpe, ¿cómo llego a la oficina de correos? · Ms. Park: Baje la colina. Cruce la calle en el semáforo. · Ms. Park: Luego gire a la izquierda y siga recto dos cuadras. Está enfrente del banco. · Tom: ¿Bajar? Pero yo quiero subir. La vista es genial. · Ana: Tom, por favor. Sigue a la señora Park. · Ana: Ay, no. La puerta está cerrada. · Ben: Es domingo. La oficina de correos está cerrada. · Tom: Ana, yo conozco un buzón. · Ana: ¿Dónde? · Ben: Allí, Tom. Está a tu lado. · Tom: ¡Mira, Ana! Yo sé el camino.",
+		"fact": "San Francisco está construida sobre colinas, y por eso hay calles muy empinadas. Los tranvías de cable, que suben y bajan esas colinas, circulan desde el siglo XIX.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana wants to send",
+						"options": [
+							"a postcard",
+							"a package"
+						],
+						"after": ".",
+						"answer": "a postcard"
+					},
+					{
+						"before": "The street is very",
+						"options": [
+							"long",
+							"steep"
+						],
+						"after": ".",
+						"answer": "steep"
+					},
+					{
+						"before": "The post office is across from the",
+						"options": [
+							"bank",
+							"church"
+						],
+						"after": ".",
+						"answer": "bank"
+					},
+					{
+						"before": "The post office is closed because it is",
+						"options": [
+							"Sunday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Sunday"
+					},
+					{
+						"before": "The mailbox is next to",
+						"options": [
+							"Ben",
+							"Tom"
+						],
+						"after": ".",
+						"answer": "Tom"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Une cada frase con la persona que la dice en el texto.",
+				"kind": "match",
+				"left": [
+					"“Go down the hill.”",
+					"“I want to go up.”",
+					"“It’s Sunday.”",
+					"“I want to send a postcard.”"
+				],
+				"right": [
+					"Ana",
+					"Tom",
+					"Ben",
+					"Ms. Park"
+				],
+				"answers": [
+					3,
+					1,
+					2,
+					0
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Turn left, go straight",
+			"subheading": "Dar una indicación: el verbo solo, y Don't para decir que no",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The imperative · el imperativo",
+					"head": [
+						{
+							"text": "qué haces"
+						},
+						{
+							"text": "inglés"
+						},
+						{
+							"text": "español"
+						}
+					],
+					"rows": [
+						[
+							"mandar",
+							"*Turn* left.",
+							"Gira a la izquierda."
+						],
+						[
+							"prohibir",
+							"*Don't* turn left.",
+							"No gires a la izquierda."
+						],
+						[
+							"ser amable",
+							"*Please* wait here.",
+							"Espera aquí, por favor."
+						]
+					],
+					"note": "Es el verbo simple, **sin sujeto**, sin -s y sin -ing. No hay forma de *tú* y de *usted*: *Turn left* sirve para todos."
+				},
+				{
+					"kind": "slots",
+					"title": "Directions · cómo llegar",
+					"head": [
+						"verbo",
+						"dónde o cuánto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Go"
+								},
+								{
+									"de": "straight for two blocks."
+								}
+							],
+							"en": "Sigue recto dos cuadras."
+						},
+						{
+							"cells": [
+								{
+									"de": "Turn"
+								},
+								{
+									"de": "left at the corner."
+								}
+							],
+							"en": "Gira a la izquierda en la esquina."
+						},
+						{
+							"cells": [
+								{
+									"de": "Cross"
+								},
+								{
+									"de": "the street at the traffic light."
+								}
+							],
+							"en": "Cruza la calle en el semáforo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Where is it? · ¿dónde está?",
+					"rows": [
+						{
+							"a": "It's *across from* the bank.",
+							"b": "Está enfrente del banco."
+						},
+						{
+							"a": "It's *next to* the pharmacy.",
+							"b": "Está al lado de la farmacia."
+						},
+						{
+							"a": "It's *on the corner* of Pine and 3rd.",
+							"b": "Está en la esquina de Pine y la 3.ª."
+						},
+						{
+							"a": "It's *on your left*.",
+							"b": "Está a tu izquierda."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin the, sin to, sin sujeto",
+					"text": "En español dices «gira a **la** izquierda». En inglés: **Turn left**, no *Turn the left*. «Sigue recto» es **Go straight**, no *Go direct*. Para negar usa **Don't** + verbo: *Don't run*, no *No run* ni *Don't to run*. Y no pongas *you*: *You turn left* describe, no manda."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Turn",
+							"Turning"
+						],
+						"after": "left at the corner.",
+						"answer": "Turn"
+					},
+					{
+						"before": "Go",
+						"options": [
+							"direct",
+							"straight"
+						],
+						"after": "for two blocks.",
+						"answer": "straight"
+					},
+					{
+						"before": "",
+						"options": [
+							"No",
+							"Don't"
+						],
+						"after": "run!",
+						"answer": "Don't"
+					},
+					{
+						"before": "The bank is",
+						"options": [
+							"across",
+							"across from"
+						],
+						"after": "the church.",
+						"answer": "across from"
+					},
+					{
+						"before": "",
+						"options": [
+							"Crossing",
+							"Cross"
+						],
+						"after": "the street at the light.",
+						"answer": "Cross"
+					},
+					{
+						"before": "Please",
+						"options": [
+							"wait",
+							"waiting"
+						],
+						"after": "here.",
+						"answer": "wait"
+					}
+				]
+			},
+			"fact": "En muchas ciudades de Estados Unidos las calles forman una cuadrícula, y por eso las indicaciones cuentan cuadras: *Go straight for two blocks*. Una *block* es el tramo entre dos esquinas."
+		},
+		{
+			"heading": "Places and getting around",
+			"subheading": "Go to, by bus y on foot: cómo se dice ir a un lugar y cómo llegas",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Go to … · ir a …",
+					"head": [
+						{
+							"text": "dónde"
+						},
+						{
+							"text": "inglés"
+						},
+						{
+							"text": "español"
+						}
+					],
+					"rows": [
+						[
+							"un lugar",
+							"go *to the* bank",
+							"ir al banco"
+						],
+						[
+							"trabajo, escuela",
+							"go *to* work, go *to* school",
+							"ir al trabajo, a la escuela"
+						],
+						[
+							"casa",
+							"go *home*",
+							"ir a casa"
+						]
+					],
+					"note": "Con *home* no va **to**: *go home*, no *go to home*."
+				},
+				{
+					"kind": "slots",
+					"title": "How do you go? · ¿cómo vas?",
+					"head": [
+						"quién",
+						"verbo",
+						"cómo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "go to work"
+								},
+								{
+									"de": "by bus."
+								}
+							],
+							"en": "Voy al trabajo en autobús."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "goes to school"
+								},
+								{
+									"de": "by bike."
+								}
+							],
+							"en": "Ben va a la escuela en bicicleta."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "go downtown"
+								},
+								{
+									"de": "on foot."
+								}
+							],
+							"en": "Vamos al centro a pie."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "American words · palabras de EE. UU.",
+					"rows": [
+						{
+							"a": "I take the *subway*.",
+							"b": "Tomo el metro."
+						},
+						{
+							"a": "The *parking lot* is full.",
+							"b": "El estacionamiento está lleno."
+						},
+						{
+							"a": "The *crosswalk* is on the corner.",
+							"b": "El paso de peatones está en la esquina."
+						},
+						{
+							"a": "Where is the *gas station*?",
+							"b": "¿Dónde está la gasolinera?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "By bus, no in the bus",
+					"text": "El medio de transporte va con **by** y sin artículo: **by bus**, **by car**, **by train**. Mal: *in the bus*, *with the bus*. A pie es **on foot**. Con el verbo *take* sí hay artículo: **take the bus**, **take a taxi**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I go",
+						"options": [
+							"to",
+							"at"
+						],
+						"after": "the bank on Friday.",
+						"answer": "to"
+					},
+					{
+						"before": "She goes",
+						"options": [
+							"home",
+							"to home"
+						],
+						"after": "at six.",
+						"answer": "home"
+					},
+					{
+						"before": "We go to work",
+						"options": [
+							"by",
+							"with"
+						],
+						"after": "bus.",
+						"answer": "by"
+					},
+					{
+						"before": "Ben goes to school",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "foot.",
+						"answer": "on"
+					},
+					{
+						"before": "I",
+						"options": [
+							"take",
+							"go"
+						],
+						"after": "the subway to work.",
+						"answer": "take"
+					},
+					{
+						"before": "My dad goes to work",
+						"options": [
+							"in",
+							"by"
+						],
+						"after": "car.",
+						"answer": "by"
+					}
+				]
+			},
+			"fact": "En Estados Unidos el metro se llama *the subway*; en Londres, *the Underground* o *the Tube*."
+		}
+	],
+	"document": {
+		"photo": "b2en12_town_doc",
+		"caption": "A street map with a route",
+		"intro": "Un mapa del centro de una ciudad con la ruta a pie de la parada del autobús a la biblioteca. Mira el mapa y lee los cuatro pasos de la ruta. *Walk* es «caminar» y *minutes* son «minutos».",
+		"fact": "Muchas ciudades reparten mapas de rutas a pie como este en las estaciones y en las oficinas de turismo. Los mapas de teléfono dan las mismas indicaciones, con las mismas palabras: turn left, go straight.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "The route",
+				"instruction": "Lee los pasos y completa cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Start at the",
+						"after": ".",
+						"answer": "bus stop"
+					},
+					{
+						"before": "Go straight on",
+						"after": "Street.",
+						"answer": "Elm"
+					},
+					{
+						"before": "Go straight for",
+						"after": "blocks.",
+						"answer": "2"
+					},
+					{
+						"before": "Turn",
+						"after": "on 3rd Avenue.",
+						"answer": "left"
+					},
+					{
+						"before": "The walk is about",
+						"after": "minutes.",
+						"answer": "10"
+					}
+				]
+			},
+			{
+				"title": "Read the map",
+				"instruction": "Mira el mapa y rodea lo correcto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The library is on your",
+						"options": [
+							"left",
+							"right"
+						],
+						"after": "on 3rd Avenue.",
+						"answer": "left"
+					},
+					{
+						"before": "The bank is next to the",
+						"options": [
+							"pharmacy",
+							"school"
+						],
+						"after": ".",
+						"answer": "pharmacy"
+					},
+					{
+						"before": "The café is between the school and the",
+						"options": [
+							"library",
+							"church"
+						],
+						"after": ".",
+						"answer": "library"
+					},
+					{
+						"before": "The post office is across from the",
+						"options": [
+							"park",
+							"school"
+						],
+						"after": ".",
+						"answer": "park"
+					},
+					{
+						"before": "The library is across from the",
+						"options": [
+							"bank",
+							"church"
+						],
+						"after": ".",
+						"answer": "bank"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "The right word",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"Go",
+						"Going"
+					],
+					"after": "straight for one block.",
+					"answer": "Go"
+				},
+				{
+					"before": "Turn",
+					"options": [
+						"left",
+						"the left"
+					],
+					"after": "at the bank.",
+					"answer": "left"
+				},
+				{
+					"before": "",
+					"options": [
+						"No",
+						"Don't"
+					],
+					"after": "stop here.",
+					"answer": "Don't"
+				},
+				{
+					"before": "Please",
+					"options": [
+						"show",
+						"showing"
+					],
+					"after": "me the map.",
+					"answer": "show"
+				},
+				{
+					"before": "It's",
+					"options": [
+						"on",
+						"at"
+					],
+					"after": "your left.",
+					"answer": "on"
+				},
+				{
+					"before": "Turn",
+					"options": [
+						"right",
+						"to right"
+					],
+					"after": "at the church.",
+					"answer": "right"
+				},
+				{
+					"before": "The bank is",
+					"options": [
+						"across from",
+						"across of"
+					],
+					"after": "the church.",
+					"answer": "across from"
+				},
+				{
+					"before": "The pharmacy is",
+					"options": [
+						"next",
+						"next to"
+					],
+					"after": "the bank.",
+					"answer": "next to"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escribe cada indicación en inglés.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Gira a la derecha.",
+					"answer": "Turn right."
+				},
+				{
+					"prompt": "Sigue recto dos cuadras.",
+					"answer": "Go straight for two blocks."
+				},
+				{
+					"prompt": "Cruza la calle.",
+					"answer": "Cross the street."
+				},
+				{
+					"prompt": "No gires aquí.",
+					"answer": "Don't turn here."
+				},
+				{
+					"prompt": "Está a tu izquierda.",
+					"answer": "It's on your left."
+				},
+				{
+					"prompt": "Está al lado del banco.",
+					"answer": "It's next to the bank."
+				},
+				{
+					"prompt": "Está enfrente de la iglesia.",
+					"answer": "It's across from the church."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "apotheke",
+					"label": "",
+					"answer": "a pharmacy"
+				},
+				{
+					"image": "supermarkt",
+					"label": "",
+					"answer": "a supermarket"
+				},
+				{
+					"image": "cpd_faehre",
+					"label": "",
+					"answer": "a ferry"
+				},
+				{
+					"image": "kino",
+					"label": "",
+					"answer": "a movie theater"
+				},
+				{
+					"image": "kirche",
+					"label": "",
+					"answer": "a church"
+				},
+				{
+					"image": "fahrrad",
+					"label": "",
+					"answer": "a bicycle"
+				},
+				{
+					"image": "strassenbahn",
+					"label": "",
+					"answer": "a streetcar"
+				},
+				{
+					"image": "cpd_flugzeug",
+					"label": "",
+					"answer": "a plane"
+				}
+			]
+		},
+		{
+			"title": "Go to, by, on",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Mom goes to the",
+					"options": [
+						"pharmacy",
+						"bakery"
+					],
+					"after": "for medicine.",
+					"answer": "pharmacy"
+				},
+				{
+					"before": "I buy bread at the",
+					"options": [
+						"pharmacy",
+						"bakery"
+					],
+					"after": ".",
+					"answer": "bakery"
+				},
+				{
+					"before": "Ana goes",
+					"options": [
+						"home",
+						"to home"
+					],
+					"after": "at five.",
+					"answer": "home"
+				},
+				{
+					"before": "Omar goes to school",
+					"options": [
+						"by",
+						"with"
+					],
+					"after": "bus.",
+					"answer": "by"
+				},
+				{
+					"before": "Ms. Grant goes to work",
+					"options": [
+						"in",
+						"on"
+					],
+					"after": "foot.",
+					"answer": "on"
+				},
+				{
+					"before": "Ana",
+					"options": [
+						"takes",
+						"goes"
+					],
+					"after": "the streetcar to work.",
+					"answer": "takes"
+				},
+				{
+					"before": "Tom goes to work",
+					"options": [
+						"by",
+						"in"
+					],
+					"after": "car.",
+					"answer": "by"
+				},
+				{
+					"before": "We go",
+					"options": [
+						"to",
+						"at"
+					],
+					"after": "the supermarket on Friday.",
+					"answer": "to"
+				}
+			]
+		},
+		{
+			"title": "Where do you go?",
+			"instruction": "Une cada frase con el lugar adonde vas.",
+			"kind": "match",
+			"left": [
+				"I need medicine.",
+				"I need cash.",
+				"I want to see a movie.",
+				"I need a stamp.",
+				"I need books.",
+				"I need gas for my car."
+			],
+			"right": [
+				"Go to the bookstore.",
+				"Go to the movie theater.",
+				"Go to the pharmacy.",
+				"Go to the gas station.",
+				"Go to the bank.",
+				"Go to the post office."
+			],
+			"answers": [
+				2,
+				4,
+				1,
+				5,
+				0,
+				3
+			]
+		},
+		{
+			"title": "Two lions on Fifth Avenue",
+			"instruction": "Escucha la misma grabación del código Listen: Elena es una turista en Nueva York y pregunta el camino (no son Ana ni Tom). Ayuda: *stone* es «piedra» y *lion* es «león». Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Elena is at Grand Central ...",
+					"answer": "Terminal"
+				},
+				{
+					"prompt": "Walk ... on 42nd Street. (oeste)",
+					"answer": "west"
+				},
+				{
+					"prompt": "Go straight for three ...",
+					"answer": "blocks"
+				},
+				{
+					"prompt": "The library is on your ...",
+					"answer": "left"
+				},
+				{
+					"prompt": "It takes about five ... on foot.",
+					"answer": "minutes"
+				},
+				{
+					"prompt": "Don't take a ...",
+					"answer": "taxi"
+				},
+				{
+					"prompt": "Look for two big stone ...",
+					"answer": "lions"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Turn the left.",
+					"answer": "Turn left."
+				},
+				{
+					"prompt": "Go direct.",
+					"answer": "Go straight."
+				},
+				{
+					"prompt": "Don't to run.",
+					"answer": "Don't run."
+				},
+				{
+					"prompt": "No turn here.",
+					"answer": "Don't turn here."
+				},
+				{
+					"prompt": "I go to home at six.",
+					"answer": "I go home at six."
+				},
+				{
+					"prompt": "I go to work with the bus.",
+					"answer": "I go to work by bus."
+				},
+				{
+					"prompt": "She goes to school in foot.",
+					"answer": "She goes to school on foot."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "go past",
+						"en": "pasar de largo, pasar por",
+						"eg": "Go past the church."
+					},
+					{
+						"de": "get on",
+						"en": "subirse",
+						"eg": "I get on the bus at the corner."
+					},
+					{
+						"de": "get off",
+						"en": "bajarse",
+						"eg": "I get off here."
+					},
+					{
+						"de": "look for",
+						"en": "buscar",
+						"eg": "I look for the bank."
+					},
+					{
+						"de": "show",
+						"en": "mostrar",
+						"eg": "Please show me the map."
+					},
+					{
+						"de": "keep going",
+						"en": "seguir adelante",
+						"eg": "Keep going for two blocks."
+					},
+					{
+						"de": "point",
+						"en": "señalar",
+						"eg": "Point to the bank on the map."
+					},
+					{
+						"de": "reach",
+						"en": "llegar a",
+						"eg": "Walk two blocks and you reach the library."
+					}
+				]
+			},
+			{
+				"title": "Directions · direcciones",
+				"items": [
+					{
+						"de": "left",
+						"en": "izquierda",
+						"eg": "Turn left."
+					},
+					{
+						"de": "right",
+						"en": "derecha",
+						"eg": "Turn right."
+					},
+					{
+						"de": "in front of",
+						"en": "delante de",
+						"eg": "The bus stop is in front of the school."
+					},
+					{
+						"de": "behind",
+						"en": "detrás de",
+						"eg": "The garden is behind the house."
+					},
+					{
+						"de": "between",
+						"en": "entre",
+						"eg": "The bank is between the pharmacy and the post office."
+					},
+					{
+						"de": "north",
+						"en": "norte",
+						"eg": "Alaska is in the north."
+					},
+					{
+						"de": "south",
+						"en": "sur",
+						"eg": "Mexico is south of the United States."
+					},
+					{
+						"de": "east",
+						"en": "este",
+						"eg": "The sun comes up in the east."
+					},
+					{
+						"de": "west",
+						"en": "oeste",
+						"eg": "San Francisco is in the west."
+					},
+					{
+						"de": "up",
+						"en": "hacia arriba",
+						"eg": "Go up the hill."
+					},
+					{
+						"de": "down",
+						"en": "hacia abajo",
+						"eg": "Go down the hill."
+					},
+					{
+						"de": "around the corner",
+						"en": "a la vuelta de la esquina",
+						"eg": "The bank is around the corner."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: between · behind · east · reach · get off · keep going.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The bank is",
+					"after": "the pharmacy and the post office.",
+					"answer": "between"
+				},
+				{
+					"before": "I can't see the garden from the street. It's",
+					"after": "the house.",
+					"answer": "behind"
+				},
+				{
+					"before": "The sun comes up in the",
+					"after": ".",
+					"answer": "east"
+				},
+				{
+					"before": "Walk two blocks and you",
+					"after": "the library.",
+					"answer": "reach"
+				},
+				{
+					"before": "This is my stop. I",
+					"after": "the bus here.",
+					"answer": "get off"
+				},
+				{
+					"before": "Don't stop.",
+					"after": "for two more blocks.",
+					"answer": "Keep going"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, can, like -ing, me y him, some y any, el presente continuo y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "7:30 → half past ...",
+					"answer": "seven"
+				},
+				{
+					"prompt": "The bank opens ___ 9 a.m. (at / on / in)",
+					"answer": "at"
+				},
+				{
+					"prompt": "Can Ben swim? (yes)",
+					"answer": "Yes, he can."
+				},
+				{
+					"prompt": "She loves (dance) ...",
+					"answer": "dancing"
+				},
+				{
+					"prompt": "I like Tom. I like ...",
+					"answer": "him"
+				},
+				{
+					"prompt": "I don't have ___ milk. (some / any)",
+					"answer": "any"
+				},
+				{
+					"prompt": "Ana is ___ a postcard now. (write)",
+					"answer": "writing"
+				},
+				{
+					"prompt": "Two ___ (box)",
+					"answer": "boxes"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The way to my house",
+			"intro": "Lee la nota de Ana a Tom y escribe cinco frases para que un amigo llegue a tu casa o a tu trabajo.",
+			"model": {
+				"by": "Ana, to Tom",
+				"de": "Hi Tom,\nGo straight on Pine Street for two blocks.\nTurn left at the bank.\nMy building is next to the pharmacy.\nDon't turn right at the church!",
+				"en": "Hola, Tom: Sigue recto por Pine Street dos cuadras. Gira a la izquierda en el banco. Mi edificio está al lado de la farmacia. ¡No gires a la derecha en la iglesia!"
+			},
+			"task": {
+				"title": "The way to your place",
+				"instruction": "Cinco frases con indicaciones para un amigo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Go straight on",
+						"after": ""
+					},
+					{
+						"before": "Turn",
+						"after": ""
+					},
+					{
+						"before": "My building is next to",
+						"after": ""
+					},
+					{
+						"before": "It is across from",
+						"after": ""
+					},
+					{
+						"before": "Don't",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Go straight on Oak Street. Turn right at the church. My building is next to the bank. It is across from the park. Don't cross the street here!"
+			},
+			"checklist": [
+				"el verbo solo al empezar cada indicación: *Go*, *Turn*, *Cross*",
+				"*across from*, *next to*, *on your left* para decir dónde está",
+				"*Don't* + verbo para decir qué no hacer"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: pregúntale cómo llegar a un lugar y repite las indicaciones con tus palabras. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Elena, una turista en Nueva York, pregunta cómo llegar a la biblioteca: escúchala una vez entera y después apunta cada indicación."
+	},
+	"canDo": [
+		"Puedo dar una indicación con Turn left, Go straight y Cross the street",
+		"Puedo decir dónde está un lugar con across from, next to y on your left",
+		"Puedo pedir que no hagan algo con Don't y un verbo",
+		"Puedo decir cómo voy a un lugar: go to the bank, go home, by bus, on foot"
+	]
+}

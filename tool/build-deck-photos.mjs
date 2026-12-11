@@ -29,8 +29,13 @@ const lift = (img, photo) => (NIGHT.has(photo) ? img.normalise({ lower: 1, upper
 
 mkdirSync(OUT, { recursive: true });
 const photos = new Set();
-for (const f of readdirSync(BOOKS).filter((f) => /^[abc]\d_\d\.json$/.test(f))) {
-	for (const c of JSON.parse(readFileSync(BOOKS + f, 'utf8')).chapters) photos.add(c.opener.photo);
+// Every course's books: the German ones and any other course's beside them
+// (assets/content/book2/<course>/), whose decks show their own openers.
+const ALL = `${root}assets/content/book2/`;
+for (const course of readdirSync(ALL, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
+	for (const f of readdirSync(`${ALL}${course}/`).filter((f) => /^[abc]\d_\d\.json$/.test(f))) {
+		for (const c of JSON.parse(readFileSync(`${ALL}${course}/${f}`, 'utf8')).chapters) photos.add(c.opener.photo);
+	}
 }
 
 // An exercise's own photo: a credit filed under the exercise id
@@ -38,6 +43,16 @@ for (const f of readdirSync(BOOKS).filter((f) => /^[abc]\d_\d\.json$/.test(f))) 
 // cut to the exercise's scene picture, static/img/<quizId>.webp.
 const own = new Set(Object.keys(JSON.parse(readFileSync(BOOKS + '_photos.json', 'utf8'))).filter((id) => id.startsWith('quest_')));
 for (const id of own) photos.add(id);
+
+// The English course has no chapters in this format: every photo credited to it.
+const english = `${root}assets/content/book2/en_cert_a1/_photos.json`;
+if (existsSync(english)) {
+	for (const id of Object.keys(JSON.parse(readFileSync(english, 'utf8')))) {
+		photos.add(id);
+		// An exercise's own photo (its id is no pool photo) is its scene picture too.
+		if (!id.includes('_foto_') && id !== 'en_hero') own.add(id);
+	}
+}
 
 let made = 0;
 for (const photo of photos) {

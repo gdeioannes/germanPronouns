@@ -49,6 +49,7 @@
 	import { track } from '$lib/services/analytics';
 	import { t, tk, tn } from '$lib/i18n/t';
 	import { lang } from '$lib/i18n/lang.svelte';
+	import { learning } from '$lib/domain/learning';
 	import { account } from '$lib/state/account.svelte';
 	import { forum } from '$lib/state/forum.svelte';
 	import { untrack } from 'svelte';
@@ -73,6 +74,9 @@
 		startWith?: ExercisePostKind | null;
 		onCount?: (n: number) => void;
 	} = $props();
+
+	/** The language the exercise teaches: its sentences are read in that voice. */
+	const taughtLang = $derived(learning(target.courseId).code);
 
 	type Filter = 'all' | ExercisePostKind;
 	type View = 'list' | 'write' | 'sent';
@@ -438,7 +442,7 @@
 						<p class="text">{t('Why not “{wrong}”?', { wrong: n.wrong })}</p>
 						<div class="reply">
 							<span class="who">{t('The course')}</span>
-							<span><strong lang="de">{n.right}</strong>{#if n.why}{' '}{n.why}{/if}</span>
+							<span><strong lang={taughtLang}>{n.right}</strong>{#if n.why}{' '}{n.why}{/if}</span>
 						</div>
 					</li>
 				{/each}
@@ -490,7 +494,7 @@
 				<div class="about">
 					{#if onScreen}
 						<span class="muted tnum">{t('Question {i} of {n}', { i: onScreen.number, n: onScreen.total })}</span>
-						{#if onScreen.text}<span class="quote" lang="de">{onScreen.text}</span>{/if}
+						{#if onScreen.text}<span class="quote" lang={taughtLang}>{onScreen.text}</span>{/if}
 					{:else}
 						<span class="muted">{t('About the whole exercise')}</span>
 					{/if}

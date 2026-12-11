@@ -18,15 +18,17 @@
 	import { progress } from '$lib/state/progress.svelte';
 	import type { PageData } from './$types';
 	import { inLang } from '$lib/i18n/content.svelte';
-	import { BOOKS, bookPageHref } from '$lib/content/books';
+	import { learning } from '$lib/domain/learning';
+	import { BOOKS, bookPageHref, printedBooksOf } from '$lib/content/books';
 
 	let { data }: { data: PageData } = $props();
 	const { course, level, title, quizzes, previous, next } = $derived(data);
-	const levelBook = $derived(BOOKS.find((b) => b.level === level));
+	const taught = $derived(learning(course.id).name);
+	const levelBook = $derived(taught === 'German' ? BOOKS.find((b) => b.level === level) : printedBooksOf(course.id).find((b) => b.level === level));
 	// The syllabus card through the level's Turkish overlay (text map).
 	const module = $derived(inLang(data.module, data.level));
 	// Turkish and Arabic search wording (null in English).
-	const localSeo = $derived(localLevelSeo(module?.title ?? topicOf(title), level, module?.canDo, quizzes.length));
+	const localSeo = $derived(localLevelSeo(module?.title ?? topicOf(title), level, module?.canDo, quizzes.length, course.id));
 
 	onMount(async () => {
 		if (!progress.loaded) await progress.load();
@@ -51,14 +53,14 @@
 </script>
 
 <Seo
-	title={localSeo?.title ?? titleWithSite(`${module?.title ?? topicOf(title)} (${level}) – German exercises`)}
+	title={localSeo?.title ?? titleWithSite(`${module?.title ?? topicOf(title)} (${level}) – ${taught} exercises`)}
 	description={localSeo?.description ??
 		clip(
-			`German ${level}: ${module?.canDo?.slice(0, 2).join('; ') ?? title}. ${quizzes.length} free exercises mapped to the official ${level.slice(0, 2)} syllabus.`
+			`${taught} ${level}: ${module?.canDo?.slice(0, 2).join('; ') ?? title}. ${quizzes.length} free exercises${taught === 'German' ? ` mapped to the official ${level.slice(0, 2)} syllabus` : ''}.`
 		)}
 	path="/course/{course.id}/level/{level}"
-	image={shareImage('level', level)}
-	imageAlt="German {level}: {module?.title ?? title}"
+	image={shareImage('level', level, course.id)}
+	imageAlt="{taught === 'English' ? 'Inglés' : taught} {level}: {module?.title ?? title}"
 	jsonLd={[
 		breadcrumbLd([
 			{ name: 'Home', path: '/' },
@@ -91,7 +93,7 @@
 		<!-- The level's printed side: its book's own page (contents, the free PDF). -->
 		{#if levelBook}
 			<a class="level-book" href={bookPageHref(levelBook)}>
-				<Icon name="book" size="1em" /> {t('The free book for this level')}: <bdi lang="de">Deutsch {levelBook.level} · {levelBook.sub}</bdi>
+				<Icon name="book" size="1em" /> {t('The free book for this level')}: <bdi lang={taught === 'German' ? 'de' : 'en'}>{taught === 'German' ? 'Deutsch' : 'English'} {levelBook.level} · {levelBook.sub}</bdi>
 				<Icon name="arrowRight" size="1em" />
 			</a>
 		{/if}
@@ -121,24 +123,24 @@
 	{#if module?.structures.length}
 		<h2>{t('What it teaches')}</h2>
 		<p class="lede">
-			{t('Each line is a structure the official syllabus requires at this level, and the exercises that teach it.')}
+			{#if taught === 'German'}{t('Each line is a structure the official syllabus requires at this level, and the exercises that teach it.')}{:else}Each line is a structure of this level, and the exercises that teach it.{/if}
 		</p>
 		<div class="table-wrap">
 			<table class="structures">
 				<thead>
-					<tr><th>{t('Structure')}</th><th>{t('Official level')}</th><th>{t('Exercises')}</th></tr>
+					<tr><th>{t('Structure')}</th>{#if taught === 'German'}<th>{t('Official level')}</th>{/if}<th>{t('Exercises')}</th></tr>
 				</thead>
 				<tbody>
 					{#each module.structures as s (s.id)}
 						{@const qs = coveredBy(s.id)}
 						<tr class:uncovered={qs.length === 0}>
 							<td>{s.label}</td>
-							<td class="official">{s.official ?? ''}</td>
+							{#if taught === 'German'}<td class="official">{s.official ?? ''}</td>{/if}
 							<td>
 								{#if qs.length === 0}
 									<span class="soon">coming</span>
 								{:else}
-									{#each qs as q, i (q.id)}{#if i > 0}, {/if}<a href="/course/{course.id}/quiz/{q.id}">{q.title.replace(/^[A-C][12]\.[12] · /, '')}</a>{/each}
+									{#each qs as q, i (q.id)}{#if i > 0}{', '}{/if}<a href="/course/{course.id}/quiz/{q.id}">{q.title.replace(/^[A-C][12]\.[12] · /, '')}</a>{/each}
 								{/if}
 							</td>
 						</tr>

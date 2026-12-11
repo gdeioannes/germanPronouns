@@ -8,6 +8,7 @@
 	import RibbonBadge from '../RibbonBadge.svelte';
 	import { modal } from '$lib/a11y.svelte';
 	import { GENDER_COLORS } from '$lib/domain/gender';
+	import { learning } from '$lib/domain/learning';
 	import type { SuchbildSpot } from '$lib/content/types';
 
 	let {
@@ -62,7 +63,7 @@
 	/** The spot's centre, in percent of the room: where the zoomed view looks. */
 	const cx = $derived(spot.x + spot.w / 2);
 	const cy = $derived(spot.y + spot.h / 2);
-	const gender = $derived(GENDER_COLORS[({ der: 'm', die: 'f', das: 'n' } as const)[spot.article]]);
+	const gender = $derived(GENDER_COLORS[learning(locale).gender[spot.article]]);
 </script>
 
 <div class="backdrop">
@@ -94,7 +95,7 @@
 						></span>
 					</div>
 					{#if card.id === 'find'}
-						<p class="bubble" lang={locale}>Wo ist <b>{spot.article}</b> {spot.de}?</p>
+						<p class="bubble" lang={locale}>{learning(locale).where(spot.article)[0]} <b>{spot.article}</b> {spot.de}{learning(locale).where(spot.article)[1]}</p>
 					{:else}
 						<span class="chips"><span>−</span><span>+</span></span>
 					{/if}
@@ -108,8 +109,8 @@
 			{:else if card.id === 'medals'}
 				<ul class="medals">
 					<li><RibbonBadge tier="bronze" width={14} /><span><b>Read</b> {t('— the question shows the word.')}</span></li>
-					<li><RibbonBadge tier="silver" width={14} /><span><b>Article</b> {t('— find it, then pick der, die or das.')}</span></li>
-					<li><RibbonBadge tier="gold" width={14} /><span><b>{t('Listen')}</b> {t('— you only hear the word. Find it, then write it with der, die or das.')}</span></li>
+					<li><RibbonBadge tier="silver" width={14} /><span><b>Article</b> {learning(locale).ui ? `— ${learning(locale).ui!.huntHint}` : t('— find it, then pick der, die or das.')}</span></li>
+					<li><RibbonBadge tier="gold" width={14} /><span><b>{t('Listen')}</b> {learning(locale).ui?.huntListen ?? t('— you only hear the word. Find it, then write it with der, die or das.')}</span></li>
 				</ul>
 			{:else}
 				<div class="flip">
