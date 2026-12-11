@@ -18,8 +18,14 @@
 	import { account } from '$lib/state/account.svelte';
 	import { forum } from '$lib/state/forum.svelte';
 	import { BOOK_REQUEST_TITLE, bookRequestRule } from '$lib/content/literature';
+	import { englishHere } from '$lib/state/courses.svelte';
+	import { forumT, roomCourse } from '$lib/domain/forumWording';
 
 	const available = cloudConfigured();
+
+	// A topic written here is filed in the room of the learner's course.
+	const english = $derived(englishHere(page.url.pathname));
+	const f = $derived(forumT(english));
 
 	let category = $state<ForumCategory>('question');
 	let title = $state('');
@@ -57,9 +63,11 @@
 				category,
 				title,
 				body,
-				notify: !noNotify
+				notify: !noNotify,
+				courseId: roomCourse(english),
+				lang: english ? 'es' : undefined
 			});
-			track('forum_thread', { category });
+			track('forum_thread', { category, room: english ? 'english' : 'german' });
 			await forum.refresh(true);
 			await goto(`/forum/${id}`);
 		} catch (cause) {
@@ -70,20 +78,19 @@
 	}
 </script>
 
-<Seo title="New topic — Forum — Language Quiz" description="Start a new topic on the Language Quiz forum." path="/forum/new" noindex />
+<Seo title="{f('New topic')} — {f('Forum')} — Language Quiz" description="Start a new topic on the Language Quiz forum." path="/forum/new" noindex />
 
 <SiteNav courseHref={page.data.site?.courseHref ?? '/'} compact />
 
 <main class="page">
-	<a class="back-link" href="/forum"><Icon name="arrowLeft" size="1em" /> Forum</a>
-	<h1>New topic</h1>
+	<a class="back-link" href="/forum"><Icon name="arrowLeft" size="1em" /> {f('Forum')}</a>
+	<h1>{f('New topic')}</h1>
 
 	{#if !available}
-		<p class="lede">The forum is not switched on for this site yet.</p>
+		<p class="lede">{f('The forum is not switched on for this site yet.')}</p>
 	{:else if !account.signedIn}
 		<p class="lede">
-			Posting needs an account, so a reply has someone to go to. One email,
-			no password — and you come straight back here.
+			{f('Posting needs an account, so a reply has someone to go to. One email, no password — and you come straight back here.')}
 		</p>
 		<section class="card">
 			<AccountCard heading={false} reason="Sign in to post on the forum and to be told when someone replies." returnTo="/forum/new" />
@@ -91,23 +98,27 @@
 	{:else}
 		<form class="form" onsubmit={send}>
 			<label class="field">
-				<span>Board</span>
+				<span>{f('Board')}</span>
 				<select bind:value={category}>
 					{#each FORUM_CATEGORIES as c (c.id)}
-						<option value={c.id}>{c.label}</option>
+						<option value={c.id}>{f(c.label)}</option>
 					{/each}
 				</select>
 			</label>
-			<p class="hint">{FORUM_CATEGORIES.find((c) => c.id === category)?.blurb}</p>
+			<p class="hint">{f(FORUM_CATEGORIES.find((c) => c.id === category)?.blurb ?? '')}</p>
 
 			{#if category === 'report'}
 				<p class="tip">
 					<Icon name="flag" size="1em" />
-					<span>
-						Reporting a mistake in an exercise? The <strong>flag button on the
-						exercise itself</strong> files it with the question number already
-						filled in. This form works too — say which exercise it is.
-					</span>
+					{#if english}
+						<span>{f('Reporting a mistake in an exercise? The flag button on the exercise itself files it with the question number already filled in. This form works too — say which exercise it is.')}</span>
+					{:else}
+						<span>
+							Reporting a mistake in an exercise? The <strong>flag button on the
+							exercise itself</strong> files it with the question number already
+							filled in. This form works too — say which exercise it is.
+						</span>
+					{/if}
 				</p>
 			{/if}
 
@@ -119,29 +130,29 @@
 			{/if}
 
 			<label class="field">
-				<span>Title</span>
-				<input type="text" bind:value={title} maxlength={LIMITS.title} required placeholder="One line that says what it is about" />
+				<span>{f('Title')}</span>
+				<input type="text" bind:value={title} maxlength={LIMITS.title} required placeholder={f('One line that says what it is about')} />
 			</label>
 
 			<label class="field">
-				<span>Your post</span>
+				<span>{f('Your post')}</span>
 				<textarea bind:value={body} rows="8" maxlength={LIMITS.body} required></textarea>
 			</label>
 
 			<label class="check">
 				<input type="checkbox" bind:checked={noNotify} />
-				<span>I don't want to be notified about replies</span>
+				<span>{f("I don't want to be notified about replies")}</span>
 			</label>
 
-			<PostingAs />
+			<PostingAs {english} />
 
 			{#if error}
-				<p class="bad" role="alert"><Icon name="info" size="1.05em" /><span>{error}</span></p>
+				<p class="bad" role="alert"><Icon name="info" size="1.05em" /><span>{f(error)}</span></p>
 			{/if}
 
 			<div class="actions">
-				<button type="submit" class="btn" disabled={!canSend}>{busy ? 'Posting…' : 'Post the topic'}</button>
-				<a class="btn btn-ghost" href="/forum">Cancel</a>
+				<button type="submit" class="btn" disabled={!canSend}>{busy ? f('Posting…') : f('Post the topic')}</button>
+				<a class="btn btn-ghost" href="/forum">{f('Cancel')}</a>
 			</div>
 		</form>
 	{/if}

@@ -32,7 +32,7 @@
 	import { tick } from 'svelte';
 	import { DURATION, prefersReducedMotion } from '$lib/motion';
 	import { storage } from '$lib/services/storage';
-	import { deckLevelKey, learning } from '$lib/domain/learning';
+	import { courseKey, deckLevelKey, learning } from '$lib/domain/learning';
 	import { track } from '$lib/services/analytics';
 	import { clearOpened, lastOpened } from '$lib/state/resume';
 	import { goto } from '$app/navigation';
@@ -120,7 +120,8 @@
 
 	// "quiz_" in the key puts the skips in the set that "start over" wipes.
 	// The level and pace are preferences, not progress, so they survive a reset.
-	const SKIPPED_KEY = 'quiz_recommend_skipped';
+	// Kept per course, like the level: one course's deck never empties the other's skips.
+	const SKIPPED_KEY = untrack(() => courseKey('quiz_recommend_skipped', course.id));
 	const LEVEL_KEY = untrack(() => deckLevelKey(course.id));
 	/** The surprises, the odd words and the games are German: the English deck deals none. */
 	const taught = untrack(() => learning(course.id));
@@ -309,7 +310,7 @@
 		}
 		const picked = await storage.get(LEVEL_KEY);
 		level = picked && levels.includes(picked) ? picked : null;
-		openId = await lastOpened();
+		openId = await lastOpened(course.id);
 		const savedPace = await storage.get(PACE_KEY);
 		pace = isDeckPace(savedPace) ? savedPace : 'steady';
 		coach = (await storage.get(COACH_KEY)) !== '1';
@@ -324,8 +325,7 @@
 		const resume = continueCard(course.quizzes, known, openId);
 		if (!resume && openId) {
 			// Finished since, or gone: nothing to come back to.
-			// (One of the other course's exercises stays noted for that course.)
-			if (course.quizzes.some((q) => q.id === openId)) clearOpened(openId);
+			clearOpened(openId);
 			openId = null;
 		}
 		const exclude = new Set(resume ? [resume.quiz.id] : []);

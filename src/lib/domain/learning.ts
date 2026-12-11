@@ -1,4 +1,4 @@
-import { ENGLISH_COURSE } from '../i18n/paths';
+import { DEFAULT_COURSE, ENGLISH_COURSE } from '../i18n/paths';
 
 // What differs between the languages the site teaches, in one place: German
 // (the first course) and English. Components ask this instead of spelling
@@ -98,7 +98,25 @@ export function articleChoice(l: Learning): string {
  * it has always had, so nobody's choice is lost.
  */
 export function deckLevelKey(courseId: string): string {
-	return courseId.startsWith('de_') ? 'deck_level' : `deck_level_${courseId}`;
+	return courseKey('deck_level', courseId);
+}
+
+/**
+ * The course a saved progress key, or a finished exercise's id, belongs to.
+ * The English course's all begin "en_a1_…", "en_a2_…"; everything else is the
+ * German course's, which keeps the keys it has always had.
+ */
+export function progressCourse(keyOrId: string): string {
+	return /^en_[a-c]\d_/.test(keyOrId) || keyOrId.endsWith(`_${ENGLISH_COURSE}`) ? ENGLISH_COURSE : DEFAULT_COURSE;
+}
+
+/**
+ * A saved key that each course keeps for itself ("quiz_last_opened"). The
+ * German course keeps the plain key it has always had; another course's ends
+ * in its id, which is also how progressCourse() knows whose it is.
+ */
+export function courseKey(base: string, courseId: string): string {
+	return courseId.startsWith('de_') ? base : `${base}_${courseId}`;
 }
 
 /** The English course: for Spanish speakers, so it shows in Spanish only. */

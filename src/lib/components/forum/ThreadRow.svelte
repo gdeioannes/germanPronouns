@@ -4,6 +4,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { ago, categoryLabel, LANG_NAMES, postLang, STATUS_LABELS, type ForumThread } from '$lib/domain/forum';
 	import { forum } from '$lib/state/forum.svelte';
+	import { agoEs, englishTopic, forumT } from '$lib/domain/forumWording';
 
 	let {
 		thread,
@@ -14,20 +15,23 @@
 	}: { thread: ForumThread; showCategory?: boolean; showTarget?: boolean } = $props();
 
 	const unread = $derived(forum.unread.some((t) => t.id === thread.id));
+	// An English-course topic is read in Spanish wherever its row stands.
+	const english = $derived(englishTopic(thread));
+	const f = $derived(forumT(english));
 </script>
 
 <li class="row" data-status={thread.status}>
 	<a class="title" href="/forum/{thread.id}" dir="auto">
 		{thread.title}
-		{#if unread}<span class="new">New reply</span>{/if}
+		{#if unread}<span class="new">{f('New reply')}</span>{/if}
 	</a>
 	<p class="meta">
-		{#if showCategory}<span class="chip cat">{categoryLabel(thread.category)}</span>{/if}
-		<span class="chip status">{STATUS_LABELS[thread.status] ?? 'Open'}</span>
+		{#if showCategory}<span class="chip cat">{f(categoryLabel(thread.category))}</span>{/if}
+		<span class="chip status">{f(STATUS_LABELS[thread.status] ?? 'Open')}</span>
 		{#if postLang(thread) !== 'en'}<span class="chip" lang={postLang(thread)}>{LANG_NAMES[postLang(thread)] ?? postLang(thread)}</span>{/if}
 		<span>{thread.authorName}</span>
 		<span aria-hidden="true">·</span>
-		<span>{ago(thread.updatedAt)}</span>
+		<span>{english ? agoEs(thread.updatedAt) : ago(thread.updatedAt)}</span>
 		<span aria-hidden="true">·</span>
 		<span class="replies"><Icon name="chat" size="1em" /> {thread.replyCount}</span>
 		{#if thread.likeCount}<span class="replies"><Icon name="heart" size="1em" /> {thread.likeCount}</span>{/if}
@@ -36,7 +40,7 @@
 		<p class="target">
 			<Icon name={thread.category === 'report' ? 'flag' : 'chat'} size="0.95em" />
 			<span>
-				{thread.quizTitle}{#if thread.level}{` (${thread.level})`}{/if}{#if thread.questionNumber}, question {thread.questionNumber}{/if}
+				{thread.quizTitle}{#if thread.level}{` (${thread.level})`}{/if}{#if thread.questionNumber}{f(', question {n}', { n: thread.questionNumber })}{/if}
 			</span>
 		</p>
 	{/if}

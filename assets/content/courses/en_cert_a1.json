@@ -848,8 +848,8 @@
                 ]
               },
               {
-                "de": "ana dot lee at mail dot com",
-                "en": "ana.lee@mail.com",
+                "de": "ana dot lee at example dot com",
+                "en": "ana.lee@example.com",
                 "focus": [
                   "at",
                   "dot"
@@ -954,8 +954,8 @@
           ]
         },
         "context": {
-          "de": "How do you spell your last name? – G-O-M-E-Z. And my email is ana dot gomez at mail dot com.",
-          "en": "¿Cómo se escribe tu apellido? – G-O-M-E-Z. Y mi correo es ana.gomez@mail.com."
+          "de": "How do you spell your last name? – G-O-M-E-Z. And my email is ana dot gomez at example dot com.",
+          "en": "¿Cómo se escribe tu apellido? – G-O-M-E-Z. Y mi correo es ana.gomez@example.com."
         },
         "mistakes": [
           {
@@ -1251,11 +1251,11 @@
         {
           "subjectKey": "",
           "categoryLabel": "Por teléfono",
-          "sentence": "ana dot lee ____ mail dot com. (@)",
+          "sentence": "ana dot lee ____ example dot com. (@)",
           "acceptedAnswers": [
             "at"
           ],
-          "english": "ana.lee@mail.com",
+          "english": "ana.lee@example.com",
           "options": [
             "and",
             "in",
@@ -37492,7 +37492,7 @@
                 {
                   "label": "then",
                   "de": [
-                    "Texas: ten old Cadillacs."
+                    "Texas: ten old cars."
                   ]
                 },
                 {
@@ -37661,8 +37661,8 @@
         "en12.prepositions"
       ],
       "passageTitle": "Lena and the long road",
-      "passage": "Lena is going to drive Route 66 next month. The road starts in Chicago and ends in Santa Monica, California. It is about 2,400 miles long, and it crosses eight states. Lena is going to take two weeks. She isn't going to hurry.\n\nFirst, she is going to visit St. Louis. Then she is going to drive across Oklahoma. In Texas she is going to stop at a field with ten old Cadillacs. The cars stand nose-down in the ground, and visitors paint them with spray paint every day. They are never the same color.\n\nIn Kansas she is going to drive only thirteen miles, because Route 66 is very short there. In New Mexico and Arizona she is going to see red rocks and old gas stations.\n\nAt the end, she is going to eat an ice cream at the Santa Monica Pier. Her brother Max isn't going to come, because he works in an office. But she is going to call him from every state, and each time she is going to say, \"Guess where I am!\"",
-      "passageTranslation": "Lena va a conducir por la Ruta 66 el mes que viene. La carretera empieza en Chicago y termina en Santa Mónica, California. Mide unas 2.400 millas y atraviesa ocho estados. Lena va a tardar dos semanas. No va a darse prisa.\n\nPrimero va a visitar St. Louis. Luego va a conducir por Oklahoma. En Texas va a parar en un campo con diez Cadillacs viejos. Los carros están clavados en el suelo con el morro hacia abajo y los visitantes los pintan con pintura en espray todos los días. Nunca tienen el mismo color.\n\nEn Kansas va a conducir solo trece millas, porque la Ruta 66 es muy corta allí. En Arizona y Nuevo México va a ver rocas rojas y gasolineras antiguas.\n\nAl final, va a tomar un helado en el muelle de Santa Mónica. Su hermano Max no va a venir, porque trabaja en una oficina. Pero ella va a llamarlo desde cada estado y cada vez va a decir: «¡Adivina dónde estoy!».",
+      "passage": "Lena is going to drive Route 66 next month. The road starts in Chicago and ends in Santa Monica, California. It is about 2,400 miles long, and it crosses eight states. Lena is going to take two weeks. She isn't going to hurry.\n\nFirst, she is going to visit St. Louis. Then she is going to drive across Oklahoma. In Texas she is going to stop at a field with ten old cars. The cars stand nose-down in the ground, and visitors paint them with spray paint every day. They are never the same color.\n\nIn Kansas she is going to drive only thirteen miles, because Route 66 is very short there. In New Mexico and Arizona she is going to see red rocks and old gas stations.\n\nAt the end, she is going to eat an ice cream at the Santa Monica Pier. Her brother Max isn't going to come, because he works in an office. But she is going to call him from every state, and each time she is going to say, \"Guess where I am!\"",
+      "passageTranslation": "Lena va a conducir por la Ruta 66 el mes que viene. La carretera empieza en Chicago y termina en Santa Mónica, California. Mide unas 2.400 millas y atraviesa ocho estados. Lena va a tardar dos semanas. No va a darse prisa.\n\nPrimero va a visitar St. Louis. Luego va a conducir por Oklahoma. En Texas va a parar en un campo con diez carros viejos. Los carros están clavados en el suelo con el morro hacia abajo y los visitantes los pintan con pintura en espray todos los días. Nunca tienen el mismo color.\n\nEn Kansas va a conducir solo trece millas, porque la Ruta 66 es muy corta allí. En Arizona y Nuevo México va a ver rocas rojas y gasolineras antiguas.\n\nAl final, va a tomar un helado en el muelle de Santa Mónica. Su hermano Max no va a venir, porque trabaja en una oficina. Pero ella va a llamarlo desde cada estado y cada vez va a decir: «¡Adivina dónde estoy!».",
       "ask": 6,
       "questions": [
         {
@@ -37745,12 +37745,12 @@
         {
           "question": "What is in the field in Texas?",
           "options": [
-            "ten old Cadillacs",
+            "ten old cars",
             "a big lake",
             "red rocks"
           ],
           "correctIndex": 0,
-          "explanation": "«A field with ten old Cadillacs.»",
+          "explanation": "«A field with ten old cars.»",
           "questionTranslation": "¿Qué hay en el campo de Texas?"
         },
         {
@@ -45002,7 +45002,7 @@
       "subjectColumnLabel": "Inglés",
       "help": {
         "hook": "Escribe un mensaje a un amigo: dónde se ven, cuándo y qué vais a hacer juntos.",
-        "intro": "Vas a escribir un mensaje de WhatsApp a un amigo angloparlante para verse el fin de semana. Di qué vas a hacer, qué día y a qué hora, dónde se ven, qué te gusta y qué tienes que hacer antes. Escribe seis o siete frases en la aplicación; después un prompt ya preparado lleva tu texto a una IA de tu elección, que lo corrige y te da una puntuación. Usa las frases que has practicado y cambia solo las palabras.",
+        "intro": "Vas a escribir un mensaje de texto a un amigo angloparlante para verse el fin de semana. Di qué vas a hacer, qué día y a qué hora, dónde se ven, qué te gusta y qué tienes que hacer antes. Escribe seis o siete frases en la aplicación; después un prompt ya preparado lleva tu texto a una IA de tu elección, que lo corrige y te da una puntuación. Usa las frases que has practicado y cambia solo las palabras.",
         "tips": [
           {
             "kind": "rule",
@@ -45210,7 +45210,7 @@
       ],
       "writing": {
         "passScore": 50,
-        "topic": "Escribe un mensaje de WhatsApp a un amigo angloparlante para verse el fin de semana: qué vas a hacer, qué día y a qué hora, dónde se ven, algo que te gusta y algo que tienes que hacer antes. Haz una pregunta a tu amigo al final.",
+        "topic": "Escribe un mensaje de texto a un amigo angloparlante para verse el fin de semana: qué vas a hacer, qué día y a qué hora, dónde se ven, algo que te gusta y algo que tienes que hacer antes. Haz una pregunta a tu amigo al final.",
         "practisePoints": [
           "plan con going to + verbo",
           "día y hora: on Saturday, at seven",
@@ -52947,7 +52947,7 @@
       "subjectColumnLabel": "Inglés",
       "help": {
         "hook": "Un científico quiso hacer el pegamento más fuerte del mundo y le salió uno débil. Con él nacieron esas notas amarillas que ves en todas las oficinas.",
-        "intro": "Los pequeños papeles amarillos que se pegan y se despegan nacieron de un error, en una empresa estadounidense llamada 3M. El texto cuenta cómo pasó, paso a paso, y es una historia verdadera. Está todo en pasado: verbos regulares con -ed, irregulares como made o thought, y didn't para lo que no ocurrió. Lee primero la historia entera para ver el giro (hay un momento en que el error se convierte en idea) y después responde a las preguntas.",
+        "intro": "Los pequeños papeles amarillos que se pegan y se despegan nacieron de un error, en una gran empresa estadounidense. El texto cuenta cómo pasó, paso a paso, y es una historia verdadera. Está todo en pasado: verbos regulares con -ed, irregulares como made o thought, y didn't para lo que no ocurrió. Lee primero la historia entera para ver el giro (hay un momento en que el error se convierte en idea) y después responde a las preguntas.",
         "tips": [
           {
             "kind": "rule",
@@ -53140,20 +53140,20 @@
         "en21.was-were"
       ],
       "passageTitle": "The glue that did not stick",
-      "passage": "In 1968, a scientist named Spencer Silver worked at a big American company called 3M. He wanted to make a very strong glue, but he made a mistake. His new glue was weak. It was easy to take off paper, and it left no marks. Silver thought it was interesting, but nobody needed a weak glue. He talked about it at meetings and told his coworkers about it, but nobody had an idea.\n\nThen, in 1974, another man at 3M, Art Fry, was in his church choir. Every Sunday he marked the pages of his songbook with little pieces of paper. But the papers dropped out, and he lost his place. One day he thought about Silver's weak glue. \"This is the answer!\" he said. He put some glue on small yellow papers and he put them in his book. They stayed on the page, and they came off with no problem.\n\nFry made more of these notes and gave them to people in his office. Everybody loved them, and soon people asked for more. But the company didn't believe in the idea at first. They thought nobody wanted to pay for small pieces of paper.\n\nIn 1980, 3M sold the notes in stores across the United States under the name Post-it. People bought millions of them. Today we use them every day, and a weak glue became a big success.",
-      "passageTranslation": "En 1968, un científico llamado Spencer Silver trabajaba en una gran empresa estadounidense llamada 3M. Quería hacer un pegamento muy fuerte, pero cometió un error. Su pegamento nuevo era débil. Era fácil despegarlo del papel y no dejaba marcas. A Silver le pareció interesante, pero nadie necesitaba un pegamento débil. Habló de él en reuniones y se lo contó a sus compañeros, pero a nadie se le ocurrió nada.\n\nEntonces, en 1974, otro hombre de 3M, Art Fry, estaba en el coro de su iglesia. Cada domingo marcaba las páginas de su libro de canciones con trocitos de papel. Pero los papeles se caían y perdía la página. Un día pensó en el pegamento débil de Silver. «¡Esta es la respuesta!», dijo. Puso un poco de pegamento en papelitos amarillos y los metió en su libro. Se quedaban en la página y se quitaban sin problema.\n\nFry hizo más de estas notas y se las dio a la gente de su oficina. A todos les encantaron y pronto la gente pidió más. Pero la empresa no creyó en la idea al principio. Pensaban que nadie querría pagar por pequeños trozos de papel.\n\nEn 1980, 3M vendió las notas en tiendas de todo Estados Unidos con el nombre Post-it. La gente compró millones. Hoy las usamos todos los días, y un pegamento débil se convirtió en un gran éxito.",
+      "passage": "In 1968, a scientist named Spencer Silver worked at a big American company. He wanted to make a very strong glue, but he made a mistake. His new glue was weak. It was easy to take off paper, and it left no marks. Silver thought it was interesting, but nobody needed a weak glue. He talked about it at meetings and told his coworkers about it, but nobody had an idea.\n\nThen, in 1974, another man at the company, Art Fry, was in his church choir. Every Sunday he marked the pages of his songbook with little pieces of paper. But the papers dropped out, and he lost his place. One day he thought about Silver's weak glue. \"This is the answer!\" he said. He put some glue on small yellow papers and he put them in his book. They stayed on the page, and they came off with no problem.\n\nFry made more of these notes and gave them to people in his office. Everybody loved them, and soon people asked for more. But the company didn't believe in the idea at first. They thought nobody wanted to pay for small pieces of paper.\n\nIn 1980, the company sold the notes in stores across the United States. People bought millions of them. Today we use them every day, and a weak glue became a big success.",
+      "passageTranslation": "En 1968, un científico llamado Spencer Silver trabajaba en una gran empresa estadounidense. Quería hacer un pegamento muy fuerte, pero cometió un error. Su pegamento nuevo era débil. Era fácil despegarlo del papel y no dejaba marcas. A Silver le pareció interesante, pero nadie necesitaba un pegamento débil. Habló de él en reuniones y se lo contó a sus compañeros, pero a nadie se le ocurrió nada.\n\nEntonces, en 1974, otro hombre de la empresa, Art Fry, estaba en el coro de su iglesia. Cada domingo marcaba las páginas de su libro de canciones con trocitos de papel. Pero los papeles se caían y perdía la página. Un día pensó en el pegamento débil de Silver. «¡Esta es la respuesta!», dijo. Puso un poco de pegamento en papelitos amarillos y los metió en su libro. Se quedaban en la página y se quitaban sin problema.\n\nFry hizo más de estas notas y se las dio a la gente de su oficina. A todos les encantaron y pronto la gente pidió más. Pero la empresa no creyó en la idea al principio. Pensaban que nadie querría pagar por pequeños trozos de papel.\n\nEn 1980, la empresa vendió las notas en tiendas de todo Estados Unidos. La gente compró millones. Hoy las usamos todos los días, y un pegamento débil se convirtió en un gran éxito.",
       "ask": 6,
       "questions": [
         {
-          "question": "What company did Spencer Silver work for?",
+          "question": "Where did Spencer Silver work?",
           "options": [
-            "a church",
-            "3M",
-            "a school"
+            "at a church",
+            "at a big American company",
+            "at a school"
           ],
           "correctIndex": 1,
-          "explanation": "«A scientist named Spencer Silver worked at a big American company called 3M.»",
-          "questionTranslation": "¿En qué empresa trabajaba Spencer Silver?"
+          "explanation": "«A scientist named Spencer Silver worked at a big American company.»",
+          "questionTranslation": "¿Dónde trabajaba Spencer Silver?"
         },
         {
           "question": "What did Silver want to make?",
@@ -53277,15 +53277,15 @@
           "questionTranslation": "¿Qué pensaba la empresa al principio?"
         },
         {
-          "question": "When did 3M sell the notes across the United States?",
+          "question": "When did the company sell the notes across the United States?",
           "options": [
             "in 1968",
             "in 1974",
             "in 1980"
           ],
           "correctIndex": 2,
-          "explanation": "«In 1980, 3M sold the notes in stores across the United States.»",
-          "questionTranslation": "¿Cuándo vendió 3M las notas en todo el país?"
+          "explanation": "«In 1980, the company sold the notes in stores across the United States.»",
+          "questionTranslation": "¿Cuándo vendió la empresa las notas en todo el país?"
         },
         {
           "question": "“Weak” means…",

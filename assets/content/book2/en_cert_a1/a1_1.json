@@ -2194,7 +2194,7 @@
 					},
 					{
 						"who": "Ana",
-						"de": "ana dot morales at mail dot com."
+						"de": "ana dot morales at example dot com."
 					},
 					{
 						"who": "Mr. Brooks",
@@ -2251,7 +2251,7 @@
 									"at",
 									"dot"
 								],
-								"after": "mail dot com.",
+								"after": "example dot com.",
 								"answer": "at"
 							},
 							{
@@ -2523,8 +2523,8 @@
 											"en": "B de boy (un ejemplo por teléfono)"
 										},
 										{
-											"de": "ana dot lee at mail dot com",
-											"en": "ana.lee@mail.com"
+											"de": "ana dot lee at example dot com",
+											"en": "ana.lee@example.com"
 										}
 									]
 								}
@@ -2571,7 +2571,7 @@
 									"in",
 									"at"
 								],
-								"after": "mail dot com",
+								"after": "example dot com",
 								"answer": "at"
 							},
 							{
@@ -2929,7 +2929,7 @@
 									"and",
 									"at"
 								],
-								"after": "mail dot com",
+								"after": "example dot com",
 								"answer": "at"
 							}
 						]
@@ -3233,7 +3233,7 @@
 						},
 						{
 							"prompt": "ana punto lee arroba mail punto com",
-							"answer": "ana dot lee at mail dot com"
+							"answer": "ana dot lee at example dot com"
 						},
 						{
 							"prompt": "Lee se escribe L-E-E. Dilo con double.",
@@ -3345,7 +3345,7 @@
 							{
 								"de": "at",
 								"en": "arroba (@)",
-								"eg": "ana dot lee *at* mail dot com"
+								"eg": "ana dot lee *at* example dot com"
 							},
 							{
 								"de": "dot",
@@ -3443,7 +3443,7 @@
 					"intro": "Lee cómo Ana da sus datos en la biblioteca. Después escribe los tuyos, como si te pidieran una tarjeta: tu nombre, cómo se escribe tu apellido, tu teléfono y tu correo.",
 					"model": {
 						"by": "Ana, at the library",
-						"de": "Hello! My name is Ana Morales.\nMy last name is spelled M-O-R-A-L-E-S.\nMy phone number is five-five-five, oh-one-four-two.\nMy email is ana dot morales at mail dot com.\nI need a library card, please.",
+						"de": "Hello! My name is Ana Morales.\nMy last name is spelled M-O-R-A-L-E-S.\nMy phone number is five-five-five, oh-one-four-two.\nMy email is ana dot morales at example dot com.\nI need a library card, please.",
 						"en": "¡Hola! Me llamo Ana Morales. · Mi apellido se escribe M-O-R-A-L-E-S. · Mi teléfono es cinco-cinco-cinco, cero-uno-cuatro-dos. · Mi correo es ana punto morales arroba mail punto com. · Necesito una tarjeta de la biblioteca, por favor."
 					},
 					"task": {
@@ -3451,7 +3451,7 @@
 						"instruction": "Cinco frases para el mostrador.",
 						"kind": "gaps",
 						"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
-						"model": "Hello! My name is Eva Lopez. My last name is spelled L-O-P-E-Z. My phone number is five-five-five, oh-one-three-three. My email is eva dot lopez at mail dot com. I need a library card, please.",
+						"model": "Hello! My name is Eva Lopez. My last name is spelled L-O-P-E-Z. My phone number is five-five-five, oh-one-three-three. My email is eva dot lopez at example dot com. I need a library card, please.",
 						"items": [
 							{
 								"before": "Hello! My name is",
@@ -4914,7 +4914,7 @@
 						},
 						{
 							"prompt": "ana punto lee arroba mail punto com",
-							"answer": "ana dot lee at mail dot com"
+							"answer": "ana dot lee at example dot com"
 						},
 						{
 							"prompt": "Miller tiene doble L: M-I-___-E-R",
@@ -13692,7 +13692,7 @@
 				"photos": [
 					{
 						"photo": "b2en11_roommate_read1",
-						"caption": "A board with notices."
+						"caption": "A house with a yard in Seattle."
 					},
 					{
 						"photo": "b2en11_roommate_read2",

@@ -2,8 +2,17 @@
 // each release is a short story of what changed for them, grouped under the
 // day it shipped. The /changelog page renders this list, so adding a release
 // here is all it takes to publish one.
+//
+// One list, two readers. An entry belongs to the German course unless it
+// says otherwise (`course`): the English course's entries are written in
+// Spanish and show on /es/ingles/novedades only; an entry about the whole
+// site ('all': a feature every course gets) shows on both pages, in English
+// on /changelog and, from its `es` text, in Spanish on the English one.
 
 import { tk } from '$lib/i18n/t';
+
+/** The English course (i18n/paths ENGLISH_COURSE), named here so the content has no path imports. */
+const ENGLISH = 'en_cert_a1';
 
 export type ChangelogEntry = {
   /** ISO date, used for <time datetime> and sorting. */
@@ -24,12 +33,71 @@ export type ChangelogEntry = {
    * falls back to its generic line.
    */
   banner?: { title: string; text: string };
+  /**
+   * Whose release it is. Left out: the German course's (every entry before
+   * the second course). 'en_cert_a1': the English course's own, written in
+   * Spanish (title, items, link, banner). 'all': the whole site's.
+   */
+  course?: 'en_cert_a1' | 'all';
+  /** A whole-site entry in Spanish, for the English course's page; without it the entry stays off that page. */
+  es?: { title: string; items: string[]; link?: { href: string; label: string } };
 };
 
+/** What the German course's page shows: everything but the English course's own releases. */
+export const germanChangelog = (): ChangelogEntry[] => changelog.filter((e) => e.course !== ENGLISH);
+
+/**
+ * What the English course's page shows, in Spanish: its own releases, and
+ * the whole site's that carry a Spanish text.
+ */
+export function englishChangelog(): ChangelogEntry[] {
+  const out: ChangelogEntry[] = [];
+  for (const e of changelog) {
+    if (e.course === ENGLISH) out.push(e);
+    else if (e.course === 'all' && e.es) out.push({ ...e, title: e.es.title, items: e.es.items, link: e.es.link, banner: undefined });
+  }
+  return out;
+}
+
+/** The English course's newest release with a banner line: the notice at the top of its pages. */
+export const englishBannerRelease = (): ChangelogEntry | undefined => englishChangelog().find((e) => e.banner);
+
 /** The newest release that brought its own banner line, if any. */
-export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e) => e.banner);
+export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog().find((e) => e.banner);
 
 export const changelog: ChangelogEntry[] = [
+  {
+    date: "2026-12-12",
+    course: "en_cert_a1",
+    title: "Ejercicios más cortos, todo en español y fotos revisadas",
+    items: [
+      "Cada ejercicio se termina ahora en menos de seis minutos: las lecturas y las escuchas hacen seis preguntas, los textos con huecos tienen como máximo dieciséis y las conversaciones duran cinco minutos.",
+      "Los títulos de los ejercicios, los nombres de los niveles y las etiquetas están en español, y las explicaciones usan palabras de América Latina: carro, jugo, tarea, mesero, enojado.",
+      "Ocho ejercicios nuevos: una escritura y un dictado más en cada nivel. El curso tiene ahora 177 ejercicios.",
+      "Revisamos una por una las 169 fotos del curso y de los libros. Cambiamos doce y retocamos siete, para que no se reconozca a ninguna persona y no aparezca ninguna marca. En los textos ya no hay nombres de marcas, y los correos de ejemplo terminan en example.com.",
+      "El libro A2.2 tiene doce dibujos nuevos junto a sus palabras, en los capítulos 9 a 12.",
+      "Los cuatro libros están reimpresos con estos cambios. Si ya descargaste uno, descárgalo otra vez antes de imprimirlo.",
+      "Cómo se hizo: con IA (Claude Fable 5.2).",
+    ],
+    link: { href: "/es/ingles/libros", label: "Los libros" },
+  },
+  {
+    date: "2026-12-11",
+    course: "en_cert_a1",
+    title: "Versión 1: empieza el curso de inglés",
+    highlight: true,
+    banner: {
+      title: "Versión 1",
+      text: "Curso nuevo: este mes actualizaremos la app y los libros.",
+    },
+    items: [
+      "El curso de inglés para hispanohablantes ya está abierto: cuatro niveles, de A1.1 a A2.2, con lecciones cortas, ejercicios, lecturas, diálogos, dictados y tarjetas. Todo se lee en voz alta en inglés americano y se explica en español.",
+      "Cuatro libros gratuitos en PDF, uno por nivel, acompañan al curso. Cada página con ejercicios tiene un código que la abre en la app.",
+      "Esta es la primera versión. Durante este mes revisaremos y mejoraremos el contenido de la app y de los libros, y cada cambio aparecerá en esta página. Si descargaste un libro, descarga la edición más reciente antes de imprimirlo.",
+      "El foro tiene una sala propia para este curso, en español: ahí verás solo las preguntas y los reportes sobre el inglés.",
+    ],
+    link: { href: "/es/ingles/libros", label: "Los libros" },
+  },
   {
     date: "2026-12-11",
     title: "English for Spanish speakers: a second course, A1 to A2",

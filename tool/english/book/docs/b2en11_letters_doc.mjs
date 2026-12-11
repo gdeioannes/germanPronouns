@@ -25,7 +25,7 @@ export default (h) => {
 	b += field(mid, 960, fw, 'ZIP CODE', '02118', 1);
 	b += field(L, 1160, fw, 'PHONE', '617-555-0171', -1, 64);
 	b += field(mid, 1160, fw, 'AGE', '19', 1);
-	b += field(L, 1360, full, 'EMAIL', 'nora.keller@mail.com', -1, 64);
+	b += field(L, 1360, full, 'EMAIL', 'nora.keller@example.com', -1, 64);
 	b += field(L, 1560, fw, 'SIGNATURE', 'Nora Keller', -3, 62);
 	// library use box
 	b += `<rect x="190" y="1790" width="${W - 380}" height="230" fill="#f4ecd8" stroke="#bda97a" stroke-width="3"/>`;

@@ -103,6 +103,15 @@ export { courses };
  * notices then leave out what is the German course's (its books, its level
  * check, its newsletter, its release notes).
  */
+/**
+ * The visitor is a learner of the English course, wherever they are: on one
+ * of its pages, or anywhere while it is their course. What is theirs alone
+ * (signing in, in Spanish) follows them to pages that belong to no course.
+ */
+export function englishLearner(pathname: string): boolean {
+	return !!onlyLang(pathname) || (myCourses.loaded && myCourses.active === ENGLISH_COURSE);
+}
+
 export function englishHere(pathname: string): boolean {
 	if (onlyLang(pathname)) return true;
 	return myCourses.loaded && myCourses.active === ENGLISH_COURSE && sharedPage(pathname);

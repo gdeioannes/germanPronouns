@@ -1917,77 +1917,57 @@
 			},
 			"opener": {
 				"photo": "b2en22_geyser_opener",
-				"caption": "People watch the geyser from the inn.",
+				"caption": "Old Faithful sends steam and hot water into a blue sky.",
 				"questions": [
 					"What color is the sky?",
 					"Are there trees?",
-					"Are there many people?"
+					"Is there steam?"
 				],
-				"fact": "La posada Old Faithful Inn se construyó entre 1903 y 1904 con troncos y piedra de la zona. Suele llamarse el hotel de troncos más grande del mundo. Desde su terraza se ve el géiser.",
+				"fact": "Old Faithful entra en erupción casi cada hora y media y lanza el agua caliente a más de 30 metros de altura. Por eso su nombre quiere decir «el viejo fiel»: casi nunca falla.",
 				"en": {
-					"caption": "La gente mira el géiser desde la posada.",
+					"caption": "Old Faithful lanza vapor y agua caliente a un cielo azul.",
 					"questions": [
 						"¿De qué color es el cielo?",
 						"¿Hay árboles?",
-						"¿Hay mucha gente?"
+						"¿Hay vapor?"
 					]
 				},
 				"labels": [
 					{
+						"de": "geyser",
+						"x": 22,
+						"y": 58,
+						"en": "géiser"
+					},
+					{
 						"de": "steam",
-						"x": 3,
-						"y": 38,
+						"x": 30,
+						"y": 24,
 						"en": "vapor"
 					},
 					{
 						"de": "forest",
-						"x": 30,
-						"y": 40,
+						"x": 8,
+						"y": 68,
 						"en": "bosque"
 					},
 					{
-						"de": "crowd",
-						"x": 12,
-						"y": 56.5,
-						"en": "multitud"
+						"de": "hill",
+						"x": 82,
+						"y": 67,
+						"en": "colina"
 					},
 					{
-						"de": "boardwalk",
-						"x": 38,
-						"y": 60,
-						"side": "left",
-						"en": "pasarela de madera"
+						"de": "sky",
+						"x": 65,
+						"y": 38,
+						"en": "cielo"
 					},
 					{
-						"de": "cap",
-						"x": 51,
-						"y": 60.5,
-						"en": "gorra"
-					},
-					{
-						"de": "tree",
-						"x": 60,
-						"y": 46,
-						"en": "árbol"
-					},
-					{
-						"de": "railing",
-						"x": 70,
-						"y": 78,
-						"en": "baranda, barandal"
-					},
-					{
-						"de": "path",
-						"x": 38.5,
+						"de": "ground",
+						"x": 65,
 						"y": 85,
-						"en": "camino"
-					},
-					{
-						"de": "inn",
-						"x": 95,
-						"y": 47,
-						"side": "left",
-						"en": "posada, hotel de montaña"
+						"en": "suelo"
 					}
 				]
 			},
@@ -1997,11 +1977,11 @@
 				"photos": [
 					{
 						"photo": "b2en22_geyser_read1",
-						"caption": "People watch a geyser. There is a rainbow."
+						"caption": "Old Faithful erupts. The sky is blue."
 					},
 					{
 						"photo": "b2en22_geyser_read2",
-						"caption": "A geyser and a crowd of visitors."
+						"caption": "A geyser in front of a forest."
 					}
 				],
 				"lines": [
@@ -12680,7 +12660,8 @@
 							},
 							{
 								"de": "one-way ticket",
-								"en": "boleto de ida"
+								"en": "boleto de ida",
+								"image": "enb_one_way_ticket"
 							},
 							{
 								"de": "gangway",
@@ -12748,7 +12729,8 @@
 							},
 							{
 								"de": "robber",
-								"en": "ladrón"
+								"en": "ladrón",
+								"image": "enb_robber"
 							},
 							{
 								"de": "mess hall",
@@ -14256,7 +14238,8 @@
 							},
 							{
 								"de": "office supplies",
-								"en": "material de oficina"
+								"en": "material de oficina",
+								"image": "enb_office_supplies"
 							}
 						]
 					},
@@ -14296,7 +14279,8 @@
 							},
 							{
 								"de": "password",
-								"en": "contraseña"
+								"en": "contraseña",
+								"image": "enb_password"
 							},
 							{
 								"de": "recipient",
@@ -14336,7 +14320,8 @@
 							},
 							{
 								"de": "shipment",
-								"en": "envío"
+								"en": "envío",
+								"image": "enb_shipment"
 							},
 							{
 								"de": "defect",
@@ -15765,11 +15750,13 @@
 							},
 							{
 								"de": "assignment",
-								"en": "tarea, trabajo"
+								"en": "tarea, trabajo",
+								"image": "enb_assignment"
 							},
 							{
 								"de": "grade",
-								"en": "nota"
+								"en": "nota",
+								"image": "enb_grade"
 							},
 							{
 								"de": "scholarship",
@@ -15835,7 +15822,8 @@
 							},
 							{
 								"de": "festival",
-								"en": "festival"
+								"en": "festival",
+								"image": "enb_festival"
 							},
 							{
 								"de": "admission",
@@ -15852,7 +15840,8 @@
 							},
 							{
 								"de": "seminar",
-								"en": "seminario"
+								"en": "seminario",
+								"image": "enb_seminar"
 							},
 							{
 								"de": "fundraiser",
@@ -15931,7 +15920,7 @@
 					"Is there a lamppost in the middle?",
 					"Are the buildings made of brick?"
 				],
-				"fact": "El patio está en Cambridge, junto a Boston. Es la parte más antigua de una universidad fundada en 1636. En otoño las hojas se ponen rojas. En la foto hay muy pocas personas.",
+				"fact": "El patio está al lado de Boston, en Massachusetts. Es la parte más antigua de una universidad fundada en 1636. En otoño las hojas se ponen rojas. En la foto hay muy pocas personas.",
 				"en": {
 					"caption": "Un patio universitario en otoño.",
 					"questions": [
@@ -17299,7 +17288,8 @@
 							},
 							{
 								"de": "superintendent",
-								"en": "encargado del edificio"
+								"en": "encargado del edificio",
+								"image": "enb_superintendent"
 							},
 							{
 								"de": "thermostat",
@@ -17322,7 +17312,8 @@
 							},
 							{
 								"de": "faucet",
-								"en": "llave del agua, grifo"
+								"en": "llave del agua, grifo",
+								"image": "enb_faucet"
 							},
 							{
 								"de": "electricity",
@@ -17334,7 +17325,8 @@
 							},
 							{
 								"de": "heating",
-								"en": "calefacción"
+								"en": "calefacción",
+								"image": "enb_heating"
 							},
 							{
 								"de": "furnished",

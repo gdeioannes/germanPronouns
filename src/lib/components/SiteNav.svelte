@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME, onlyLang, stripLang } from '$lib/i18n/paths';
+	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME, ENGLISH_NEWS_PATH, onlyLang, stripLang } from '$lib/i18n/paths';
 	// The site's top bar: brand + main links. The landing page shows it in
 	// full. The course pages pass `compact`: a slim sticky bar — logo on the
 	// left, a Menu button on the right that drops the links down — which slips
@@ -263,6 +263,8 @@
 		{#if whatsNew.unseen}<span class="dot inline" aria-hidden="true"></span>{/if}
 	</a>
 	{/if}
+	<!-- The English course has a page of its own for what changed, in Spanish. -->
+	{#if english}<a href="/es{ENGLISH_NEWS_PATH}">Novedades</a>{/if}
 	<a href="/contact">{t('Contact')}</a>
 {/snippet}
 
@@ -296,8 +298,8 @@
      filled disc with the address's first letter. Under Menu (the slim bar's
      only place for it) it keeps its words. -->
 {#snippet signIn(labelled = false)}
-	{#if account.available && !lang.limited}
-		{@const label = account.signedIn ? t('Account') : t('Sign in')}
+	{#if account.available && (!lang.limited || english)}
+		{@const label = english ? (account.signedIn ? 'Cuenta' : 'Iniciar sesión') : account.signedIn ? t('Account') : t('Sign in')}
 		{#if labelled}
 			<button type="button" class="sign-in" aria-haspopup="dialog" aria-controls="sign-in-sheet" onclick={openSignIn}>
 				<Icon name="user" size="1em" />

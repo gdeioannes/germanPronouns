@@ -8,9 +8,13 @@
 //                 flashcards) need none: their streak is already saved.
 //
 // Both keys contain "quiz_", so "start over" wipes them with the rest.
+// Each course has its own "last opened": an exercise opened in one course
+// never takes the Continue card away from the other.
 import { storage } from '$lib/services/storage';
+import { courseKey, progressCourse } from '$lib/domain/learning';
+import { DEFAULT_COURSE } from '$lib/i18n/paths';
 
-const LAST_OPENED_KEY = 'quiz_last_opened';
+const lastOpenedKey = (courseId: string) => courseKey('quiz_last_opened', courseId);
 /** A spot older than this is stale: the learner has moved on. */
 const SPOT_MAX_AGE = 14 * 24 * 60 * 60 * 1000;
 
@@ -27,21 +31,22 @@ async function readJson(key: string): Promise<unknown> {
 
 /** Notes the exercise the learner just opened. */
 export function markOpened(quizId: string): void {
-	void storage.set(LAST_OPENED_KEY, JSON.stringify({ id: quizId, at: Date.now() }));
+	void storage.set(lastOpenedKey(progressCourse(quizId)), JSON.stringify({ id: quizId, at: Date.now() }));
 }
 
-/** The exercise the learner was last in, or null. */
-export async function lastOpened(): Promise<string | null> {
-	const value = await readJson(LAST_OPENED_KEY);
+/** The exercise the learner was last in, in one course, or null. */
+export async function lastOpened(courseId: string = DEFAULT_COURSE): Promise<string | null> {
+	const value = await readJson(lastOpenedKey(courseId));
 	const id = (value as { id?: unknown } | null)?.id;
 	return typeof id === 'string' ? id : null;
 }
 
-/** Forgets the last-opened exercise (finished, or swiped away). */
-export function clearOpened(quizId?: string): void {
+/** Forgets the last-opened exercise (finished, or swiped away), if it is this one. */
+export function clearOpened(quizId: string): void {
 	void (async () => {
-		if (quizId && (await lastOpened()) !== quizId) return;
-		await storage.remove(LAST_OPENED_KEY);
+		const courseId = progressCourse(quizId);
+		if ((await lastOpened(courseId)) !== quizId) return;
+		await storage.remove(lastOpenedKey(courseId));
 	})();
 }
 
@@ -72,7 +77,7 @@ export async function inProgressIds(
 	isDone: (quizId: string) => boolean
 ): Promise<Set<string>> {
 	const keys = new Set(await storage.keys());
-	const opened = await lastOpened();
+	const opened = quizzes.length ? await lastOpened(progressCourse(quizzes[0].id)) : null;
 	const out = new Set<string>();
 	for (const quiz of quizzes) {
 		if (isDone(quiz.id)) continue;

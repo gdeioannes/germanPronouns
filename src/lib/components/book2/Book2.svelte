@@ -13,7 +13,7 @@
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { withLang } from '$lib/i18n/paths';
 	import { creditLine } from '$lib/domain/credits';
-	import { OPERATOR } from '$lib/operator';
+	import { OPERATOR, hasAddress } from '$lib/operator';
 	import { APP_VERSION } from '$lib/version';
 	import { bookCover, bookEntry, levelEdition } from '$lib/content/books';
 	import { rich } from '$lib/domain/companion';
@@ -133,6 +133,8 @@
 	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided || W.wholePlurals ? `pl. ${pl}` : pl);
 	/** The five days' names in the reader's language (the keys are in domain/book2 SITTINGS). */
 	const DAY_EN: Record<number, string> = { 1: tk('words and story'), 2: tk('the first rule'), 3: tk('the second rule, real life'), 4: tk('practice'), 5: tk('writing and review') };
+	/** A word too long for its tile. Two short words ("reception desk") break at the space and keep their size, in a book without articles. */
+	const longWord = (de: string) => (W.articles ? bare(de).length : Math.max(...bare(de).split(/[s-]+/).map((x) => x.length))) > 12;
 	const split = <T,>(xs: T[], n: number): [T[], T[]] => [xs.slice(0, n), xs.slice(n)];
 	/**
 	 * The picture dictionary's grid for n words: three to five columns, the
@@ -244,6 +246,39 @@
 		if (w !== natural.w || h !== natural.h) natural = { w, h };
 	});
 
+	/**
+	 * An opener's word pictures, in a book whose words carry no article: 12 mm
+	 * in six columns left two thirds of every column empty and scenes (guest,
+	 * bank) unreadable. The short words stand in seven or eight columns too,
+	 * so the same panel holds fewer rows of larger pictures. Measured, not
+	 * computed: the largest picture that needs no more paper than the panel
+	 * has, or than six columns of 12 mm took where those already ran over.
+	 */
+	function growTiles(plate: HTMLElement, bottom: () => number, limit: () => number, MM: number) {
+		const grid = plate.querySelector<HTMLElement>(':scope > .grid');
+		if (!grid) return;
+		grid.style.removeProperty('--cols');
+		grid.style.removeProperty('--tile');
+		if (W.articles || !grid.children.length) return;
+		const room = Math.max(bottom(), limit()) + 0.5;
+		const width = grid.clientWidth / MM;
+		let best = { cols: 6, img: 12 };
+		for (const cols of [6, 7, 8]) {
+			grid.style.setProperty('--cols', String(cols));
+			for (let img = Math.min(22, Math.floor((width - (cols - 1) * 2) / cols - 1.5)); img > best.img; img--) {
+				grid.style.setProperty('--tile', `${img}mm`);
+				if (bottom() <= room) { best = { cols, img }; break; }
+			}
+		}
+		if (best.img > 12) {
+			grid.style.setProperty('--cols', String(best.cols));
+			grid.style.setProperty('--tile', `${best.img}mm`);
+		} else {
+			grid.style.removeProperty('--cols');
+			grid.style.removeProperty('--tile');
+		}
+	}
+
 	function fitPage(page: HTMLElement): { zoom: number; over: number; plate?: number } | null {
 		// Millimetres as drawn: the preview zooms the whole book on a narrow screen.
 		const MM = page.getBoundingClientRect().width / 210;
@@ -277,6 +312,7 @@
 			}
 			return b;
 		};
+		if (plate) growTiles(plate, bottom, limit, MM);
 		let over = bottom() - limit();
 		// A guided book keeps its type at full size where it can: the ruled
 		// "Schreib mit!" lines at the foot give way first. They come back below
@@ -534,8 +570,9 @@
 {#snippet imprint()}
 	<!-- German press law wants the publisher's name and address in every printed book. -->
 	<div class="imprint" lang={W.imprint.lang}>
+		{#if W.imprint.notice}<p class="notice"><b>{W.imprint.notice}</b></p>{/if}
 		<p><b>{W.imprint.title}</b> · © {new Date().getFullYear()} {OPERATOR.name}. {W.imprint.rights}</p>
-		<p>{W.imprint.publisher}: {OPERATOR.name}, {OPERATOR.street}, {OPERATOR.city}, {W.imprint.country(OPERATOR.country)} · {OPERATOR.email} · languagequiz.org</p>
+		<p>{W.imprint.publisher}: {OPERATOR.name}, {#if hasAddress}{OPERATOR.street}, {OPERATOR.city}, {/if}{W.imprint.country(OPERATOR.country)} · {OPERATOR.email} · languagequiz.org</p>
 		<p>{levelEdition(book.level, book.courseId).label} · {W.imprint.version} {APP_VERSION}. {W.imprint.current}</p>
 		<p>{W.imprint.ai}</p>
 	</div>
@@ -861,7 +898,7 @@
 						{@const a = article(w.de)}
 						<li>
 							<img src="/img/{w.image}.webp" alt="" />
-							<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+							<span class="de" class:long={longWord(w.de)} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 							{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 							<span class="en">{w.en}</span>
 						</li>
@@ -872,7 +909,7 @@
 						{#each strip.filter((w) => !w.image) as w (w.de)}
 							{@const a = article(w.de)}
 							<li>
-								<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
+								<span class="de" class:long={longWord(w.de)} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
 								<span class="en">{w.en}</span>
 							</li>
 						{/each}
@@ -1121,7 +1158,7 @@
 					{@const a = article(w.de)}
 					<li>
 						<img src="/img/{w.image}.webp" alt="" />
-						<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+						<span class="de" class:long={longWord(w.de)} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 						{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 						<span class="en">{w.en}</span>
 					</li>
@@ -1632,7 +1669,7 @@
 		margin: 0;
 		padding: 0;
 		display: grid;
-		grid-template-columns: repeat(6, 1fr);
+		grid-template-columns: repeat(var(--cols, 6), 1fr);
 		gap: 1.4mm 2mm;
 	}
 	/* One long word must break inside its column, not run off the page. */
@@ -1642,7 +1679,8 @@
 	.grid .de.long { font-size: 7.3pt; letter-spacing: -0.01em; }
 	.grid.big .de.long { font-size: 8.4pt; }
 	.grid li { display: flex; flex-direction: column; align-items: center; text-align: center; font-size: 8.5pt; line-height: 1.2; }
-	.grid img { width: 12mm; height: 12mm; object-fit: contain; margin-bottom: 0.8mm; background: #fff; border-radius: 2mm; }
+	/* The tile is the pictures' own cream: the cut-out ones (taxi, hotel) stood on white among them. */
+	.grid img { width: var(--tile, 12mm); height: var(--tile, 12mm); object-fit: contain; margin-bottom: 0.8mm; background: #fbf5e4; border-radius: 2mm; }
 	.grid .de { font-weight: 700; color: var(--ink); }
 	.grid .pl { font-size: 7pt; color: var(--muted); }
 	.grid .en { font-size: 7.5pt; color: var(--muted); }

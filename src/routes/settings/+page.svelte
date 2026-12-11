@@ -26,6 +26,7 @@
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
 	import { LANG_OPTIONS } from '$lib/i18n/languages';
+	import { learning } from '$lib/domain/learning';
 	import { ENGLISH_COURSE, addressIn, pathLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
@@ -94,8 +95,10 @@
 	}
 
 	async function resetEverything() {
-		await progress.reset();
-		forgetFirstSeen();
+		// Only the course the learner is on: their other course keeps everything.
+		await progress.reset(myCourses.active);
+		// The statistics marker goes once nothing is left in any course.
+		if (!(await progress.hasAnyProgress())) forgetFirstSeen();
 		confirmingReset = false;
 		message = t('Progress cleared. Every score, streak and medal is gone.');
 		announce(message);
@@ -406,9 +409,9 @@
 		</ul>
 	</section>
 
-	{#if account.available && !lang.limited}
+	{#if account.available && (!lang.limited || english)}
 		<section class="card">
-			<h2>Save your progress</h2>
+			<h2>{english ? 'Guarda tu progreso' : 'Save your progress'}</h2>
 			<AccountCard heading={false} />
 		</section>
 	{/if}
@@ -510,6 +513,9 @@
 		<h2>{t('Start over')}</h2>
 		<p class="lede">
 			{t('Clears every score, streak and medal in this browser. This cannot be undone.')}
+			{#if myCourses.loaded && myCourses.list.length > 1}
+				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : learning(myCourses.active).name })}
+			{/if}
 		</p>
 		{#if confirmingReset}
 			<button class="danger-btn" onclick={resetEverything}>

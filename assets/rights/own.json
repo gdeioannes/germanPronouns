@@ -26,8 +26,12 @@
 			"note": "Made with Google's Gemini image model, a pose of the story character Maya (assets/images/story_manifest.json, maya_ref_clue)."
 		},
 		{
-			"pattern": "^static/img/book-[a-c]\\d(-\\d)?-front(-(tr|ar|uk|fr|es))?\\.webp$",
+			"pattern": "^static/img/book-(en-)?[a-c]\\d(-\\d)?-front(-(tr|ar|uk|fr|es))?\\.webp$",
 			"note": "Book cover images, composed by this project from the book's own credited Commons photos and its own typography."
+		},
+		{
+			"pattern": "^static/img/book-en-a\\d-\\d-front\\.webp$",
+			"note": "Cover images of the English books, composed by this project from each book's own credited Commons photo and its own typography."
 		},
 		{
 			"pattern": "^static/img/book-kafka-front\\.webp$",

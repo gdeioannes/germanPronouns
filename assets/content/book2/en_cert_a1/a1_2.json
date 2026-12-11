@@ -308,7 +308,7 @@
 					"Is the station big or small?",
 					"Are there many people?"
 				],
-				"fact": "Grand Central Terminal, en Nueva York, se inauguró en 1913. Según el Guinness World Records es la estación con más plataformas del mundo: 44. El reloj de cuatro caras sobre la cabina de información es un lugar de cita famoso.",
+				"fact": "Grand Central Terminal, en Nueva York, se inauguró en 1913. Es la estación con más plataformas del mundo: 44. El reloj de cuatro caras sobre la cabina de información es un lugar de cita famoso.",
 				"en": {
 					"caption": "Una estación grande en Nueva York: un reloj, una bandera y mucha gente.",
 					"questions": [
@@ -1843,87 +1843,58 @@
 			},
 			"opener": {
 				"photo": "b2en12_week_opener",
-				"caption": "A Saturday market in Portland: white tents, baskets and many people.",
+				"caption": "A farmers' market table: tomatoes, green beans, broccoli and cabbage in red baskets.",
 				"questions": [
-					"Are there many tents?",
-					"Is the market big or small?",
-					"Is there a stroller?"
+					"Are the tomatoes red?",
+					"Is there broccoli?",
+					"Are there many baskets?"
 				],
-				"fact": "Este mercado se hace los sábados en los South Park Blocks, el parque con árboles del centro de Portland, junto a la universidad. Los agricultores de la región venden aquí su fruta, verduras, miel y flores.",
+				"fact": "En los mercados de agricultores de Estados Unidos cada puesto pone un cartel con el precio por libra (*lb.*). Una libra son unos 450 gramos. En el mercado de Portland, los sábados, pasa lo mismo.",
 				"en": {
-					"caption": "Un mercado de sábado en Portland: carpas blancas, cestas y mucha gente.",
+					"caption": "Una mesa de un mercado de agricultores: tomates, judías verdes, brócoli y repollo en cestas rojas.",
 					"questions": [
-						"¿Hay muchas carpas?",
-						"¿El mercado es grande o pequeño?",
-						"¿Hay un cochecito de bebé?"
+						"¿Los tomates son rojos?",
+						"¿Hay brócoli?",
+						"¿Hay muchas cestas?"
 					]
 				},
 				"labels": [
 					{
-						"de": "building",
-						"x": 40,
-						"y": 12,
-						"en": "edificio"
+						"de": "broccoli",
+						"x": 23,
+						"y": 40,
+						"en": "brócoli"
 					},
 					{
-						"de": "tree",
-						"x": 5,
-						"y": 28,
-						"en": "árbol",
-						"image": "cpd_baum"
+						"de": "cabbage",
+						"x": 41,
+						"y": 33,
+						"en": "repollo"
 					},
 					{
-						"de": "tent",
-						"x": 70,
-						"y": 35,
-						"en": "carpa"
+						"de": "carrots",
+						"x": 74,
+						"y": 39,
+						"en": "zanahorias"
 					},
 					{
-						"de": "vendor",
-						"x": 76,
-						"y": 55,
-						"side": "left",
-						"en": "vendedor",
-						"image": "verkaeufer"
-					},
-					{
-						"de": "tote bag",
-						"x": 27,
-						"y": 56,
-						"en": "bolsa de tela"
+						"de": "potatoes",
+						"x": 80,
+						"y": 30,
+						"en": "papas"
 					},
 					{
 						"de": "basket",
-						"x": 23,
-						"y": 67,
+						"x": 82,
+						"y": 72,
 						"en": "cesta",
 						"image": "cpd_korb"
 					},
 					{
-						"de": "stroller",
-						"x": 40,
-						"y": 75,
-						"en": "cochecito de bebé"
-					},
-					{
-						"de": "jar",
-						"x": 89,
-						"y": 61,
-						"side": "left",
-						"en": "frasco",
-						"image": "einmachglas"
-					},
-					{
-						"de": "cooler",
-						"x": 66,
-						"y": 71,
-						"en": "hielera"
-					},
-					{
-						"de": "pavement",
-						"x": 55,
-						"y": 91,
-						"en": "pavimento"
+						"de": "table",
+						"x": 36,
+						"y": 64,
+						"en": "mesa"
 					}
 				]
 			},

@@ -3,6 +3,11 @@
 	// never is, so this is the one place the learner decides what others see.
 	import { validName, LIMITS } from '$lib/domain/forum';
 	import { forum } from '$lib/state/forum.svelte';
+	import { forumT } from '$lib/domain/forumWording';
+
+	/** In the English course's room, where the forum is read in Spanish. */
+	let { english = false }: { english?: boolean } = $props();
+	const f = $derived(forumT(english));
 
 	let editing = $state(false);
 	let draft = $state('');
@@ -28,17 +33,17 @@
 {#if editing}
 	<form class="rename" onsubmit={save}>
 		<label>
-			<span>Your public name</span>
+			<span>{f('Your public name')}</span>
 			<input type="text" bind:value={draft} maxlength={LIMITS.name} autocomplete="nickname" required />
 		</label>
-		<button type="submit" class="btn">Save</button>
-		<button type="button" class="btn-quiet" onclick={() => (editing = false)}>Cancel</button>
-		{#if bad}<p class="bad">Two to {LIMITS.name} characters, and not an email address.</p>{/if}
+		<button type="submit" class="btn">{f('Save')}</button>
+		<button type="button" class="btn-quiet" onclick={() => (editing = false)}>{f('Cancel')}</button>
+		{#if bad}<p class="bad">{f('Two to {n} characters, and not an email address.', { n: LIMITS.name })}</p>{/if}
 	</form>
 {:else}
 	<p class="as">
-		Posting as <strong>{forum.name || '…'}</strong>
-		<button type="button" class="btn-quiet" onclick={start}>Change</button>
+		{f('Posting as')} <strong>{forum.name || '…'}</strong>
+		<button type="button" class="btn-quiet" onclick={start}>{f('Change')}</button>
 	</p>
 {/if}
 

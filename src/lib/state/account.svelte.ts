@@ -137,12 +137,16 @@ class AccountStore {
 	 * forum topic they were about to reply to, say — and must be a path on
 	 * this site.
 	 */
-	async sendLink(email: string, returnTo?: string): Promise<boolean> {
+	async sendLink(email: string, returnTo?: string, emailLang?: string): Promise<boolean> {
 		if (!this.available) return false;
 		this.busy = true;
 		this.error = null;
 		try {
 			const { auth, authApi } = await firebase();
+			// The email itself is Firebase's template, written in the language
+			// asked for here ('es' for a learner of the English course); left
+			// alone, it is English.
+			auth.languageCode = emailLang ?? 'en';
 			const next = returnTo && returnTo.startsWith('/') ? `?next=${encodeURIComponent(returnTo)}` : '';
 			await authApi.sendSignInLinkToEmail(auth, email, {
 				// Firebase requires an absolute URL, and its host must be listed

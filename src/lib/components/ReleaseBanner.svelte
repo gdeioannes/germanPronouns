@@ -13,16 +13,24 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { t } from '$lib/i18n/t';
 	import { APP_VERSION } from '$lib/version';
-	import { bannerRelease } from '$lib/content/changelog';
+	import { bannerRelease, englishBannerRelease } from '$lib/content/changelog';
 	import { track } from '$lib/services/analytics';
 	import { englishHere, myCourses } from '$lib/state/courses.svelte';
-	import { ENGLISH_COURSE } from '$lib/i18n/paths';
+	import { ENGLISH_COURSE, ENGLISH_NEWS_PATH } from '$lib/i18n/paths';
 	// The newest release that says in one line what it changed; without one
 	// the generic line stands in.
 	const release = bannerRelease();
 
 	const KEY = 'releaseBannerSeen';
 	let shown = $state(false);
+
+	// The English course has a notice of its own instead: the banner line of
+	// its newest release (content/changelog, course 'en_cert_a1'), in Spanish,
+	// the one language that course is read in, with a link to its page of
+	// changes. Closed once, it stays closed until a newer release brings one.
+	const englishRelease = englishBannerRelease();
+	const ENGLISH_KEY = 'englishNoticeSeen';
+	let englishShown = $state(false);
 
 	onMount(() => {
 		if (!browser) return;
@@ -35,12 +43,30 @@
 		} catch {
 			shown = true;
 		}
+		try {
+			// Releases are dated, so they compare as text.
+			englishShown = !!englishRelease && (localStorage.getItem(ENGLISH_KEY) ?? '') < englishRelease.date;
+		} catch {
+			englishShown = !!englishRelease;
+		}
 	});
 
 	// Nor on the English course, nor anywhere for someone whose course is
 	// English: these notes and these books are the German course's.
 	const learnsEnglish = $derived(myCourses.loaded && myCourses.active === ENGLISH_COURSE);
-	const hiddenHere = $derived(learnsEnglish || englishHere(page.url.pathname) || /\/book2\/|\/quiz\/|\/(b|play)\/|^\/dev\b/.test(page.url.pathname));
+	const english = $derived(learnsEnglish || englishHere(page.url.pathname));
+	const quietPage = $derived(/\/book2\/|\/quiz\/|\/(b|play)\/|^\/dev\b/.test(page.url.pathname));
+	const hiddenHere = $derived(english || quietPage);
+
+	function closeEnglish() {
+		englishShown = false;
+		try {
+			localStorage.setItem(ENGLISH_KEY, englishRelease?.date ?? '');
+		} catch {
+			// Blocked storage: the notice just comes back next time.
+		}
+		track('english_notice_close', { release: englishRelease?.date ?? '' });
+	}
 
 	function close() {
 		shown = false;
@@ -68,6 +94,17 @@
 			<a href="/books" onclick={() => track('release_banner_click', { to: 'books' })}>{t('New editions')}</a>
 		</p>
 		<button type="button" class="close" onclick={close} aria-label={t('Close')}><Icon name="close" size="1em" /></button>
+	</aside>
+{:else if english && englishShown && !quietPage && englishRelease?.banner}
+	<aside class="release" lang="es" aria-label="Aviso sobre este curso">
+		<p>
+			<strong>{englishRelease.banner.title}</strong>
+			<span>{englishRelease.banner.text}</span>
+			{#if !page.url.pathname.endsWith(ENGLISH_NEWS_PATH)}
+				<a href="/es{ENGLISH_NEWS_PATH}" onclick={() => track('english_notice_click', { to: 'novedades' })}>Novedades</a>
+			{/if}
+		</p>
+		<button type="button" class="close" onclick={closeEnglish} aria-label="Cerrar"><Icon name="close" size="1em" /></button>
 	</aside>
 {/if}
 

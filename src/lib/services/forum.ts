@@ -92,6 +92,8 @@ export interface ListFilter {
 	category?: ForumCategory | null;
 	quizId?: string;
 	authorUid?: string;
+	/** One course's room (domain/forumWording): only the topics filed under that course. */
+	courseId?: string;
 	limit?: number;
 	/**
 	 * true (the default): only approved topics, which is all the rules let a
@@ -103,8 +105,25 @@ export interface ListFilter {
 
 /** The newest-activity-first list, optionally one board, one quiz or one author. */
 export async function listThreads(filter: ListFilter = {}): Promise<ForumThread[]> {
+	try {
+		return await queryThreads(filter);
+	} catch (cause) {
+		// The course filter needs an index of its own (firestore.indexes.json).
+		// Until that is deployed, the room is picked out of the newest topics
+		// here instead: slower, and right for as long as the forum is small.
+		if (!filter.courseId || (cause as { code?: string } | null)?.code !== 'failed-precondition') throw cause;
+		const all = await queryThreads({ ...filter, courseId: undefined, limit: ROOM_SCAN });
+		return all.filter((t) => t.courseId === filter.courseId).slice(0, filter.limit ?? PAGE);
+	}
+}
+
+/** How many of the newest topics are looked through for a course's room while its index is missing. */
+const ROOM_SCAN = 300;
+
+async function queryThreads(filter: ListFilter): Promise<ForumThread[]> {
 	const { db, storeApi: s } = await firebase();
 	const parts = [];
+	if (filter.courseId) parts.push(s.where('courseId', '==', filter.courseId));
 	if (filter.category) parts.push(s.where('category', '==', filter.category));
 	if (filter.quizId) parts.push(s.where('quizId', '==', filter.quizId));
 	if (filter.authorUid) parts.push(s.where('authorUid', '==', filter.authorUid));
@@ -190,6 +209,8 @@ export interface NewThread {
 	notify: boolean;
 	/** Set for a post filed from an exercise. */
 	target?: ReportTarget;
+	/** The course a topic written by hand belongs to, when it has no exercise (domain/forumWording roomCourse). */
+	courseId?: string;
 	reportKind?: ReportKind;
 	/** Posted without an account: hidden until approved, and rate-limited. */
 	anon?: boolean;
@@ -217,7 +238,7 @@ export async function createThread(uid: string, name: string, input: NewThread):
 		status: 'open' as ThreadStatus,
 		notify: input.notify,
 		likeCount: 0,
-		courseId: t?.courseId,
+		courseId: t?.courseId ?? input.courseId,
 		quizId: t?.quizId,
 		quizTitle: t?.quizTitle,
 		quizType: t?.quizType,

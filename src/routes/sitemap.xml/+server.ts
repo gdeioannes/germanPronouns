@@ -12,7 +12,7 @@ import { ISSUES } from '$lib/content/newsletter';
 import { GERMAN_FAQ } from '$lib/content/germanFaq';
 import { BOOKS, bookPageHref, bookPdf, printedBooksOf } from '$lib/content/books';
 import { ENGLISH_COURSE } from '$lib/domain/learning';
-import { ENGLISH_BOOKS_PATH } from '$lib/i18n/paths';
+import { ENGLISH_BOOKS_PATH, ENGLISH_NEWS_PATH } from '$lib/i18n/paths';
 import type { LocalLang, UiLang } from '$lib/i18n/lang.svelte';
 import { kafkaStages } from '$lib/server/kafka';
 import type { RequestHandler } from './$types';
@@ -47,6 +47,7 @@ export const GET: RequestHandler = async () => {
 		{ loc: '/es/ingles', lastmod: lastModified('src/lib/content/englishHome.ts'), priority: '0.9' },
 		// The English books' shelf (Spanish only), once a book is printed.
 		...(printedBooksOf(ENGLISH_COURSE).length ? [{ loc: `/es${ENGLISH_BOOKS_PATH}`, lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2/en_cert_a1'), priority: '0.8' }] : []),
+		{ loc: `/es${ENGLISH_NEWS_PATH}`, lastmod: lastModified('src/lib/content/changelog.ts'), priority: '0.4' },
 		{ loc: '/level-check', lastmod: lastModified('src/routes/level-check'), priority: '0.7' },
 		{ loc: '/level-check/test', lastmod: lastModified('src/routes/level-check/test', 'src/lib/domain/placement.ts'), priority: '0.7' },
 		{ loc: '/level-check/words', lastmod: lastModified('src/routes/level-check', 'assets/content/wordcheck/de.json'), priority: '0.7' },

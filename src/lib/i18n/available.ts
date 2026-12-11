@@ -36,6 +36,8 @@ export const LOCAL_ROUTES = new Set<string>([
 	// Its book shelf and one page per printed English book (also Spanish only).
 	'/ingles/libros',
 	'/ingles/libros/[book]',
+	// What changed in the English course (Spanish only).
+	'/ingles/novedades',
 	'/course/[courseId]',
 	'/course/[courseId]/level/[levelId]',
 	'/course/[courseId]/quiz/[quizId]',

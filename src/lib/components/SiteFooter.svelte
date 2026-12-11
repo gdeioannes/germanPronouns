@@ -99,6 +99,11 @@
 				<a href="/changelog">What's new</a>
 				<a href="/forum">Forum</a>
 			{/if}
+			<!-- The English course's own two, in Spanish: what changed, and its room of the forum. -->
+			{#if english}
+				<a href="/es/ingles/novedades">Novedades</a>
+				<a href="/forum">Foro</a>
+			{/if}
 			<a href="/newsletter">{t('Newsletter')}</a>
 			<a href="/contact">{t('Contact')}</a>
 			<a href="/legal">{t('Legal & privacy')}</a>

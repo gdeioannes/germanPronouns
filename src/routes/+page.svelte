@@ -93,9 +93,10 @@
 	/** English is the course picked (a Spanish reader's choice): the page shows that course instead. */
 	const english = $derived(myCourses.active === ENGLISH_COURSE);
 	afterNavigate(async () => {
-		returning = await progress.hasAnyProgress();
+		// Each course answers for itself: English progress is not a German start.
+		returning = await progress.hasProgressIn(data.card.id);
 		await myCourses.load();
-		returningEnglish = (await storage.keys()).some((k) => k.startsWith('en_a') && k.includes('quiz_'));
+		returningEnglish = await progress.hasProgressIn(ENGLISH_COURSE);
 	});
 	// A newcomer chooses where to start first (/start): new to German, find my
 	// level, or pick it. Everyone used to land in A1.1 without knowing they could.

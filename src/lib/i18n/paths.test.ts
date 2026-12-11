@@ -87,7 +87,7 @@ describe('hasTwin', () => {
 
 describe('the English books pages', () => {
 	it('are Spanish only, at /es/ingles/libros', () => {
-		for (const p of ['/ingles/libros', '/es/ingles/libros', '/ingles/libros/a1-1', '/es/ingles/libros/a1-1']) expect(onlyLang(p), p).toBe('es');
+		for (const p of ['/ingles/libros', '/es/ingles/libros', '/ingles/libros/a1-1', '/es/ingles/libros/a1-1', '/es/ingles/novedades']) expect(onlyLang(p), p).toBe('es');
 		expect(onlyLang('/books/a1-1')).toBeNull();
 		expect(englishPages([])).toContain('/ingles/libros');
 		expect(hasTwin('/ingles/libros/a1-1')).toBe(true);

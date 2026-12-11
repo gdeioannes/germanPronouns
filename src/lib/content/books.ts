@@ -170,10 +170,10 @@ export const GERMAN_BOOK_COURSE = 'de_cert_a1';
  */
 const ENGLISH_FIRST = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-11', note: tk('First printing.') };
 export const ENGLISH_BOOKS: BookEntry[] = [
-	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 58, pages: 174, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 55, pages: 174, edition: ENGLISH_FIRST }
+	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, edition: ENGLISH_FIRST }
 ];
 
 // Which book files exist (keys only, nothing loaded): another course's shelf lists a level once its JSON is there.

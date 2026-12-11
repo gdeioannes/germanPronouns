@@ -13,6 +13,9 @@ import { getProfile, isAdmin, listThreads, markSeen, saveProfile } from '$lib/se
 import { firebase } from '$lib/services/firebase';
 import { storage } from '$lib/services/storage';
 import { account } from '$lib/state/account.svelte';
+import { myCourses } from '$lib/state/courses.svelte';
+import { inRoom } from '$lib/domain/forumWording';
+import { ENGLISH_COURSE } from '$lib/i18n/paths';
 
 /** Set once this browser has posted without an account (its anonymous id is then worth restoring). */
 const ANON_KEY = 'forum_anon';
@@ -29,8 +32,16 @@ class ForumStore {
 	mine = $state<ForumThread[]>([]);
 	/** The name they post under. */
 	name = $state('');
-	/** Topics of theirs with replies they have not seen (and notify on). */
-	unread = $state<ForumThread[]>([]);
+	/** Topics of theirs with replies they have not seen (and notify on), in every course. */
+	private unreadAll = $state<ForumThread[]>([]);
+	/**
+	 * The same, for the course the learner is on: the dot in the bar and the
+	 * "replies to your topics" box only speak of the room they are in.
+	 */
+	get unread(): ForumThread[] {
+		const english = myCourses.loaded && myCourses.active === ENGLISH_COURSE;
+		return this.unreadAll.filter((t) => inRoom(t, english));
+	}
 	admin = $state(false);
 	loaded = $state(false);
 	busy = $state(false);
@@ -62,7 +73,7 @@ class ForumStore {
 			this.name = profile?.name || defaultName(account.email);
 			this.mine = mine;
 			this.admin = admin;
-			this.unread = unreadThreads(mine, this.seen);
+			this.unreadAll = unreadThreads(mine, this.seen);
 			this.loadedFor = uid;
 			this.loaded = true;
 		} catch (cause) {
@@ -112,7 +123,7 @@ class ForumStore {
 		if (!uid || thread.authorUid !== uid) return;
 		if ((this.seen[thread.id] ?? 0) >= thread.replyCount) return;
 		this.seen = { ...this.seen, [thread.id]: thread.replyCount };
-		this.unread = this.unread.filter((t) => t.id !== thread.id);
+		this.unreadAll = this.unreadAll.filter((t) => t.id !== thread.id);
 		try {
 			await markSeen(uid, thread.id, thread.replyCount);
 		} catch {
@@ -134,7 +145,7 @@ class ForumStore {
 
 	private reset(): void {
 		this.mine = [];
-		this.unread = [];
+		this.unreadAll = [];
 		this.name = '';
 		this.admin = false;
 		this.seen = {};

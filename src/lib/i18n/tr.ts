@@ -2029,6 +2029,8 @@ export const TR: Record<string, string> = {
 		"Fotoğraf: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Verilerin indiriliyor.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Yalnızca {course} kursunuz silinir. Diğer kursunuzda her şey kalır.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"İlerleme silindi. Bütün puanlar, seriler ve madalyalar gitti.",
 	"Answer checking":

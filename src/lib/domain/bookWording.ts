@@ -72,6 +72,8 @@ export interface Labels {
 
 export interface Imprint {
 	lang: string;
+	/** A line above the imprint while a course's books are new: this is a first version, still being improved. */
+	notice?: string;
 	title: string;
 	rights: string;
 	publisher: string;
@@ -248,6 +250,7 @@ const ENGLISH: BookWording = {
 	},
 	imprint: {
 		lang: 'es',
+		notice: 'Versión 1, diciembre de 2026. Edición nueva, en revisión: descarga la más reciente antes de imprimir.',
 		title: 'Aviso legal',
 		rights: 'Todos los derechos reservados, salvo las fotos, que tienen sus propias licencias (los créditos de las imágenes están al final del libro).',
 		publisher: 'Editor',

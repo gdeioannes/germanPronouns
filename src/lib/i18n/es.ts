@@ -2323,6 +2323,8 @@ export const ES: Record<string, string> = {
 		"Foto: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Tus datos se están descargando.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Solo se borra tu curso de {course}. Tu otro curso conserva todo.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"Progreso borrado. Todas las puntuaciones, rachas y medallas han desaparecido.",
 	"Answer checking":

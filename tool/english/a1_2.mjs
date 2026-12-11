@@ -1294,7 +1294,7 @@ My parents ____ buy a new car next month. | are going to / 're going to | is goi
 		hook: "Lena va a conducir ocho estados en dos semanas. Su hermano no va a ir, pero va a recibir una llamada desde cada uno.",
 		intro: "La Ruta 66 es una de las carreteras más famosas de Estados Unidos: va de Chicago a Santa Mónica, cruza ocho estados y mide unas 2.400 millas. Lena, el personaje del texto, es inventada y hace planes para recorrerla; los lugares y los datos son reales. Lee el texto una vez para seguir el viaje y busca después los planes con going to y las palabras que ordenan el viaje: next month, first, then, at the end.",
 		tips: [
-			rule("Planes en un texto", "Cuando alguien cuenta un viaje con going to, cada frase es un plan. Fíjate en quién (she, he, they), en qué hará (verbo simple) y cuándo (next month, first, then). El orden: first, then, after that, at the end.", [["First, she is going to visit St. Louis.", 'Primero va a visitar St. Louis.', 'is going to visit'], ["Then she is going to drive to Texas.", 'Luego va a conducir hasta Texas.', 'is going to drive']], ["«Después» en una lista de planes: First, …; ____, …", 'then', 'before / now', "Then = luego: el paso siguiente."], { visual: { kind: 'moves', moves: [{ label: 'first', de: ['Chicago: the start.'] }, { label: 'then', de: ['Texas: ten old Cadillacs.'] }, { label: 'next', de: ['Arizona and California.'] }, { label: 'at the end', de: ['Santa Monica: the beach.'] }] } }),
+			rule("Planes en un texto", "Cuando alguien cuenta un viaje con going to, cada frase es un plan. Fíjate en quién (she, he, they), en qué hará (verbo simple) y cuándo (next month, first, then). El orden: first, then, after that, at the end.", [["First, she is going to visit St. Louis.", 'Primero va a visitar St. Louis.', 'is going to visit'], ["Then she is going to drive to Texas.", 'Luego va a conducir hasta Texas.', 'is going to drive']], ["«Después» en una lista de planes: First, …; ____, …", 'then', 'before / now', "Then = luego: el paso siguiente."], { visual: { kind: 'moves', moves: [{ label: 'first', de: ['Chicago: the start.'] }, { label: 'then', de: ['Texas: ten old cars.'] }, { label: 'next', de: ['Arizona and California.'] }, { label: 'at the end', de: ['Santa Monica: the beach.'] }] } }),
 			rule("Números y distancias", "Los números cuentan la historia: 2,400 miles, eight states, two weeks, thirteen miles. Una milla son 1,6 kilómetros. 2,400 miles son unos 3,900 kilómetros. Se escribe 2,400 con coma para los miles.", [["It is about 2,400 miles long.", 'Mide unas 2.400 millas.', '2,400 miles'], ["It crosses eight states.", 'Cruza ocho estados.', 'eight states']], ["Una milla son unos…", '1,6 km', '0,6 km / 16 km', "Una milla es aproximadamente 1,6 kilómetros."]),
 			rule("Palabras del texto", "A state es un estado; a field, un campo; spray paint, pintura en espray; a pier, un muelle; to cross, atravesar; alone, solo.", [["The road crosses eight states.", 'La carretera atraviesa ocho estados.', 'crosses'], ["She is going to drive alone.", 'Va a conducir sola.', 'alone']], ["Alone significa…", 'solo, sin compañía', 'a lo largo / a la vez', "Alone es solo, sin compañía."])
 		],
@@ -1317,14 +1317,14 @@ to call = llamar`,
 		passageTitle: 'Lena and the long road',
 		text: `Lena is going to drive Route 66 next month. The road starts in Chicago and ends in Santa Monica, California. It is about 2,400 miles long, and it crosses eight states. Lena is going to take two weeks. She isn't going to hurry.
 
-First, she is going to visit St. Louis. Then she is going to drive across Oklahoma. In Texas she is going to stop at a field with ten old Cadillacs. The cars stand nose-down in the ground, and visitors paint them with spray paint every day. They are never the same color.
+First, she is going to visit St. Louis. Then she is going to drive across Oklahoma. In Texas she is going to stop at a field with ten old cars. The cars stand nose-down in the ground, and visitors paint them with spray paint every day. They are never the same color.
 
 In Kansas she is going to drive only thirteen miles, because Route 66 is very short there. In New Mexico and Arizona she is going to see red rocks and old gas stations.
 
 At the end, she is going to eat an ice cream at the Santa Monica Pier. Her brother Max isn't going to come, because he works in an office. But she is going to call him from every state, and each time she is going to say, "Guess where I am!"`,
 		tr: `Lena va a conducir por la Ruta 66 el mes que viene. La carretera empieza en Chicago y termina en Santa Mónica, California. Mide unas 2.400 millas y atraviesa ocho estados. Lena va a tardar dos semanas. No va a darse prisa.
 
-Primero va a visitar St. Louis. Luego va a conducir por Oklahoma. En Texas va a parar en un campo con diez Cadillacs viejos. Los carros están clavados en el suelo con el morro hacia abajo y los visitantes los pintan con pintura en espray todos los días. Nunca tienen el mismo color.
+Primero va a visitar St. Louis. Luego va a conducir por Oklahoma. En Texas va a parar en un campo con diez carros viejos. Los carros están clavados en el suelo con el morro hacia abajo y los visitantes los pintan con pintura en espray todos los días. Nunca tienen el mismo color.
 
 En Kansas va a conducir solo trece millas, porque la Ruta 66 es muy corta allí. En Arizona y Nuevo México va a ver rocas rojas y gasolineras antiguas.
 
@@ -1336,7 +1336,7 @@ How long is the road? | about 240 miles | about 24,000 miles | *about 2,400 mile
 How many states does the road cross? | four | *eight | eighteen || «It crosses eight states.» || ¿Cuántos estados atraviesa?
 How long is Lena going to take? | two days | *two weeks | two months || «Lena is going to take two weeks.» || ¿Cuánto va a tardar Lena?
 What is the first city Lena is going to visit? | Chicago | Santa Monica | *St. Louis || «First, she is going to visit St. Louis.» || ¿Cuál es la primera ciudad que visitará Lena?
-What is in the field in Texas? | *ten old Cadillacs | a big lake | red rocks || «A field with ten old Cadillacs.» || ¿Qué hay en el campo de Texas?
+What is in the field in Texas? | *ten old cars | a big lake | red rocks || «A field with ten old cars.» || ¿Qué hay en el campo de Texas?
 How do visitors change the cars? | They clean them | *They paint them | They sell them || «Visitors paint them with spray paint every day.» || ¿Cómo cambian los visitantes los carros?
 How far is Lena going to drive in Kansas? | about thirty miles | about three miles | *only thirteen miles || «In Kansas she is going to drive only thirteen miles.» || ¿Cuánto va a conducir Lena en Kansas?
 Why is Lena going to drive only thirteen miles in Kansas? | The road is closed | *Route 66 is very short there | She is tired || «Route 66 is very short there.» || ¿Por qué va a conducir Lena solo trece millas en Kansas?
@@ -2217,7 +2217,7 @@ slowly = despacio`,
 	write('en_a1_2_write_message', "Un mensaje para verse", {
 		covers: ['en12.going-to', 'en12.time', 'en12.dates', 'en12.have-to'],
 		hook: "Escribe un mensaje a un amigo: dónde se ven, cuándo y qué vais a hacer juntos.",
-		intro: "Vas a escribir un mensaje de WhatsApp a un amigo angloparlante para verse el fin de semana. Di qué vas a hacer, qué día y a qué hora, dónde se ven, qué te gusta y qué tienes que hacer antes. Escribe seis o siete frases en la aplicación; después un prompt ya preparado lleva tu texto a una IA de tu elección, que lo corrige y te da una puntuación. Usa las frases que has practicado y cambia solo las palabras.",
+		intro: "Vas a escribir un mensaje de texto a un amigo angloparlante para verse el fin de semana. Di qué vas a hacer, qué día y a qué hora, dónde se ven, qué te gusta y qué tienes que hacer antes. Escribe seis o siete frases en la aplicación; después un prompt ya preparado lleva tu texto a una IA de tu elección, que lo corrige y te da una puntuación. Usa las frases que has practicado y cambia solo las palabras.",
 		tips: [
 			rule("Un mensaje en cinco pasos", "Saludo, plan, hora y lugar, razón y pregunta: Hi, Sam! On Saturday I'm going to see a movie. Do you want to come? Let's meet at seven. I have to work in the afternoon. What do you think?", [["On Saturday I'm going to see a movie.", 'El sábado voy a ver una película.', "I'm going to see"], ["Do you want to come?", '¿Quieres venir?', 'Do you want to']], ["«A las ocho y media»:", 'at eight thirty', 'in eight thirty / on 8:30', "Con una hora exacta se usa at."]),
 			rule("Revisa tres cosas", "Antes de enviar mira tres cosas: going to con un verbo, at / on / in con la hora, el día y el mes, y los días y meses con mayúscula (Saturday, March). También que cada frase tenga su sujeto (I, we) y su verbo.", [["We're going to meet on Saturday at seven.", 'Vamos a vernos el sábado a las siete.', "We're going to meet"], ["I have to work on Friday.", 'Tengo que trabajar el viernes.', 'have to work']], ["¿Cuál es correcta?", 'On Saturday at seven.', 'In Saturday at seven. / On saturday on seven.', "Con el día, on; con la hora, at."], { kind: 'warning' }),
@@ -2239,7 +2239,7 @@ to meet = quedar
 to see = ver`,
 		exam: "Un mensaje corto a un amigo sobre un plan, con un día, una hora y un lugar, es una tarea típica de una primera prueba de escritura."
 	}, {
-		topic: "Escribe un mensaje de WhatsApp a un amigo angloparlante para verse el fin de semana: qué vas a hacer, qué día y a qué hora, dónde se ven, algo que te gusta y algo que tienes que hacer antes. Haz una pregunta a tu amigo al final.",
+		topic: "Escribe un mensaje de texto a un amigo angloparlante para verse el fin de semana: qué vas a hacer, qué día y a qué hora, dónde se ven, algo que te gusta y algo que tienes que hacer antes. Haz una pregunta a tu amigo al final.",
 		practisePoints: ['plan con going to + verbo', 'día y hora: on Saturday, at seven', 'like / love + -ing', 'have to + verbo'],
 		scoringCriteria: ['al menos cinco de las informaciones pedidas', 'cada información es una frase completa', 'el día y la hora se dicen bien (on Saturday, at seven)', 'going to y have to llevan verbo en forma simple'],
 		targetVocabulary: ["I'm going to", 'on Saturday', 'at seven', "let's meet", 'I like', 'I have to', 'what do you think?'],

@@ -21,8 +21,15 @@
 	import { cloudConfigured } from '$lib/services/firebase';
 	import { account } from '$lib/state/account.svelte';
 	import { forum } from '$lib/state/forum.svelte';
+	import { englishHere, myCourses } from '$lib/state/courses.svelte';
+	import { forumT, inRoom, moreLangsLabel, repliesLabel, roomCourse } from '$lib/domain/forumWording';
 
 	const available = cloudConfigured();
+
+	// The room: the English course's topics, read in Spanish, for a learner on
+	// that course; everything else for everyone else (domain/forumWording).
+	const english = $derived(englishHere(page.url.pathname));
+	const f = $derived(forumT(english));
 
 	let category = $state<ForumCategory | null>(null);
 	let threads = $state<ForumThread[]>([]);
@@ -40,7 +47,7 @@
 	// One forum for every language, read in yours first: by default the list
 	// holds topics in the reader's language and in English (the common ground);
 	// "All languages" shows the rest too. A search always looks everywhere.
-	const reader = $derived(lang.local ?? 'en');
+	const reader = $derived(english ? 'es' : (lang.local ?? 'en'));
 	let allLangs = $state(false);
 	const shown = $derived(allLangs || search.trim() ? matched : splitByLang(matched, reader).near);
 	const otherLangs = $derived(matched.length - shown.length);
@@ -72,17 +79,22 @@
 	});
 
 	$effect(() => {
-		if (!available) return;
+		// Which room it is is known once the learner's course is.
+		if (!available || !myCourses.loaded) return;
 		const wanted = category;
+		void english;
 		void load(wanted);
 	});
 
 	async function load(wanted: ForumCategory | null) {
 		phase = 'loading';
+		const room = english;
 		try {
-			const got = await listThreads({ category: wanted, limit: deep ? SEARCH_LIMIT : undefined });
-			if (wanted !== category) return;
-			threads = got;
+			const got = await listThreads({ category: wanted, courseId: roomCourse(room), limit: deep ? SEARCH_LIMIT : undefined });
+			if (wanted !== category || room !== english) return;
+			// The German room is everything that is not the English course's:
+			// its own topics and the ones filed under no course.
+			threads = got.filter((t) => inRoom(t, room));
 			phase = 'ready';
 		} catch (cause) {
 			error = describeForumError(cause);
@@ -96,7 +108,7 @@
 		if (answeredOpen) params.set('answered', '1');
 		if (fixedOpen) params.set('fixed', '1');
 		const query = params.toString();
-		history.replaceState(history.state, '', query ? `/forum?${query}` : '/forum');
+		history.replaceState(history.state, '', query ? `${page.url.pathname}?${query}` : page.url.pathname);
 	}
 
 	function pick(next: ForumCategory | null) {
@@ -123,8 +135,10 @@
 </script>
 
 <Seo
-	title="German learners' forum: questions and reports | Language Quiz"
-	description="Report a problem with an exercise, ask a question about German, or suggest what the course should do next. Anyone can read; sign in to post."
+	title={english ? 'Foro de inglés: preguntas y reportes | Language Quiz' : "German learners' forum: questions and reports | Language Quiz"}
+	description={english
+		? 'Reporta un problema en un ejercicio, haz una pregunta sobre el inglés o propón qué debería traer el curso. Cualquiera puede leer; inicia sesión para publicar.'
+		: 'Report a problem with an exercise, ask a question about German, or suggest what the course should do next. Anyone can read; sign in to post.'}
 	path="/forum"
 	jsonLd={[breadcrumbLd([{ name: 'Home', path: '/' }, { name: 'Forum', path: '/forum' }])]}
 />
@@ -135,45 +149,48 @@
 	<a class="back-link" href={returnTo.path}><Icon name="arrowLeft" size="1em" /> {returnLabel(returnTo.path)}</a>
 	<header class="head">
 		<div>
-			<h1>Forum</h1>
+			<h1>{f('Forum')}</h1>
 			<p class="lede">
-				What learners ask, share and report, exercise by exercise. Every
-				exercise has a chat button at the top: a question, a tip or a problem
-				posted there lands here too, with a link back to the exercise.
+				{f('What learners ask, share and report, exercise by exercise. Every exercise has a chat button at the top: a question, a tip or a problem posted there lands here too, with a link back to the exercise.')}
 			</p>
 		</div>
 		{#if available && account.signedIn}
-			<a class="btn new" href={newHref}><Icon name="pen" size="1em" /> New topic</a>
+			<a class="btn new" href={newHref}><Icon name="pen" size="1em" /> {f('New topic')}</a>
 		{:else if available}
 			<button type="button" class="btn new" aria-haspopup="dialog" aria-controls="sign-in-sheet" onclick={openSignIn}>
-				<Icon name="cloud" size="1em" /> Sign in to post
+				<Icon name="cloud" size="1em" /> {f('Sign in to post')}
 			</button>
 		{/if}
 	</header>
 
 	<details class="rules">
-		<summary>House rules</summary>
+		<summary>{f('House rules')}</summary>
 		<ul>
-			<li>Be kind. Everyone here is learning, and a mistake in German is the whole point of asking.</li>
-			<li>Post in English or German, about German, the course or the site. No advertising, no politics, no personal data of other people.</li>
-			<li>Post only text you wrote yourself. Short quotes from the exercises are fine.</li>
-			<li>Anything insulting, discriminatory or illegal is removed, and the account that posted it is closed.</li>
-			<li>Every topic and reply has a <strong>Report</strong> link. Use it, and a moderator looks at the post.</li>
-			<li>Your posts show the name you chose and stay on the site until you delete them. The <a href="/legal">privacy notice</a> says what is stored.</li>
+			<li>{f('Be kind. Everyone here is learning, and a mistake in German is the whole point of asking.')}</li>
+			<li>{f('Post in English or German, about German, the course or the site. No advertising, no politics, no personal data of other people.')}</li>
+			<li>{f('Post only text you wrote yourself. Short quotes from the exercises are fine.')}</li>
+			<li>{f('Anything insulting, discriminatory or illegal is removed, and the account that posted it is closed.')}</li>
+			{#if english}
+				<li>{f('Every topic and reply has a Report link. Use it, and a moderator looks at the post.')}</li>
+				<li>{f('Your posts show the name you chose and stay on the site until you delete them.')} <a href="/legal">{f('The privacy notice says what is stored.')}</a></li>
+			{:else}
+				<li>Every topic and reply has a <strong>Report</strong> link. Use it, and a moderator looks at the post.</li>
+				<li>Your posts show the name you chose and stay on the site until you delete them. The <a href="/legal">privacy notice</a> says what is stored.</li>
+			{/if}
 		</ul>
 	</details>
 
 	{#if !available}
-		<p class="notice">The forum is not switched on for this site yet.</p>
+		<p class="notice">{f('The forum is not switched on for this site yet.')}</p>
 	{:else}
 		{#if forum.unread.length}
 			<section class="inbox" aria-labelledby="inbox-heading">
-				<h2 id="inbox-heading"><Icon name="bell" size="1em" /> Replies to your topics</h2>
+				<h2 id="inbox-heading"><Icon name="bell" size="1em" /> {f('Replies to your topics')}</h2>
 				<ul>
 					{#each forum.unread as t (t.id)}
 						<li>
 							<a href="/forum/{t.id}">{t.title}</a>
-							<span class="muted">· {t.replyCount} repl{t.replyCount === 1 ? 'y' : 'ies'}{t.lastReplyName ? `, last by ${t.lastReplyName}` : ''}</span>
+							<span class="muted">· {repliesLabel(t.replyCount, english)}{t.lastReplyName ? f(', last by {name}', { name: t.lastReplyName }) : ''}</span>
 						</li>
 					{/each}
 				</ul>
@@ -181,36 +198,36 @@
 		{/if}
 
 		<div class="filters">
-		<nav class="boards" aria-label="Boards">
-			<button type="button" class="board" aria-pressed={category === null} onclick={() => pick(null)}>All</button>
+		<nav class="boards" aria-label={f('Boards')}>
+			<button type="button" class="board" aria-pressed={category === null} onclick={() => pick(null)}>{f('All')}</button>
 			{#each FORUM_CATEGORIES as c (c.id)}
-				<button type="button" class="board" aria-pressed={category === c.id} title={c.blurb} onclick={() => pick(c.id)}>
-					{c.label}
+				<button type="button" class="board" aria-pressed={category === c.id} title={f(c.blurb)} onclick={() => pick(c.id)}>
+					{f(c.label)}
 				</button>
 			{/each}
 		</nav>
-		<div class="langs" role="group" aria-label="Languages">
+		<div class="langs" role="group" aria-label={f('Languages')}>
 			<button type="button" class="board" aria-pressed={!allLangs} onclick={() => (allLangs = false)}>
 				{reader === 'en' ? 'English' : `${LANG_NAMES[reader] ?? reader} + English`}
 			</button>
-			<button type="button" class="board" aria-pressed={allLangs} onclick={() => (allLangs = true)}>All languages</button>
+			<button type="button" class="board" aria-pressed={allLangs} onclick={() => (allLangs = true)}>{f('All languages')}</button>
 		</div>
 		<label class="search">
 			<Icon name="search" size="1em" />
-			<input type="search" bind:value={search} placeholder="Search topics" aria-label="Search topics" />
+			<input type="search" bind:value={search} placeholder={f('Search topics')} aria-label={f('Search topics')} />
 		</label>
 		</div>
 
 		{#if phase === 'loading'}
-			<p class="muted" role="status">Loading topics…</p>
+			<p class="muted" role="status">{f('Loading topics…')}</p>
 		{:else if phase === 'failed'}
-			<p class="notice">{error}</p>
+			<p class="notice">{f(error)}</p>
 		{:else if threads.length && shown.length === 0}
-			<p class="muted">Nothing matches “{search.trim()}”{threads.length >= SEARCH_LIMIT ? ' in the newest topics' : ''}.</p>
+			<p class="muted">{f('Nothing matches “{q}”', { q: search.trim() })}{threads.length >= SEARCH_LIMIT ? f(' in the newest topics') : ''}.</p>
 		{:else if threads.length === 0}
 			<p class="muted">
-				Nothing here yet.
-				{#if account.signedIn}<a href={newHref}>Start the first topic</a>.{:else}<button type="button" class="link" onclick={openSignIn}>Sign in</button> to start the first topic.{/if}
+				{f('Nothing here yet.')}
+				{#if account.signedIn}<a href={newHref}>{f('Start the first topic')}</a>.{:else}<button type="button" class="link" onclick={openSignIn}>{f('Sign in')}</button>{f(' to start the first topic.')}{/if}
 			</p>
 		{:else}
 			{#if active.length}
@@ -220,14 +237,14 @@
 					{/each}
 				</ul>
 			{:else}
-				<p class="muted">Nothing open here: every topic on this board has been answered or fixed.</p>
+				<p class="muted">{f('Nothing open here: every topic on this board has been answered or fixed.')}</p>
 			{/if}
-			{@render fold('answered', 'Answered', 'chat', answered, answeredOpen, toggleAnswered)}
-			{@render fold('fixed', 'Fixed', 'check', fixed, fixedOpen, toggleFixed)}
+			{@render fold('answered', f('Answered'), 'chat', answered, answeredOpen, toggleAnswered)}
+			{@render fold('fixed', f('Fixed'), 'check', fixed, fixedOpen, toggleFixed)}
 			{#if !allLangs && otherLangs > 0 && !search.trim()}
 				<p class="muted more-langs">
-					{otherLangs} more topic{otherLangs === 1 ? '' : 's'} in other languages.
-					<button type="button" class="link" onclick={() => (allLangs = true)}>Show all languages</button>
+					{moreLangsLabel(otherLangs, english)}
+					<button type="button" class="link" onclick={() => (allLangs = true)}>{f('Show all languages')}</button>
 				</p>
 			{/if}
 		{/if}

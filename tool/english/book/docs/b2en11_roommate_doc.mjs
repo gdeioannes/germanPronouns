@@ -29,7 +29,7 @@ export default (h) => {
 	b += `<rect x="170" y="1600" width="${W - 340}" height="270" fill="#fbf1c7" stroke="#c9b25f" stroke-width="3" transform="rotate(-1 800 1735)"/>`;
 	b += t(220, 1690, 'Call and ask for Tom!', 64, { font: HAND, fill: INK, rotate: -1 });
 	b += t(220, 1775, 'Phone: 206-555-0147', 56, { font: HAND, fill: INK, rotate: -1 });
-	b += t(220, 1840, 'Email: tom dot cook at mail dot com', 44, { font: HAND, fill: INK, rotate: -1 });
+	b += t(220, 1840, 'Email: tom dot cook at example dot com', 44, { font: HAND, fill: INK, rotate: -1 });
 	// tear-off tabs
 	const tabY = 1960, tabH = 340, n = 8, tx0 = 110, tw = (W - 220) / n;
 	b += `<line x1="${tx0}" y1="${tabY}" x2="${W - 110}" y2="${tabY}" stroke="#777" stroke-width="3" stroke-dasharray="14 10"/>`;

@@ -2321,6 +2321,8 @@ export const UK: Record<string, string> = {
 		"Фото: {credit}, Wikimedia Commons",
 	"Your data is downloading.":
 		"Твої дані завантажуються.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"Очищується лише ваш курс «{course}». В іншому курсі все залишається.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"Прогрес очищено. Усі оцінки, серії та медалі зникли.",
 	"Answer checking":

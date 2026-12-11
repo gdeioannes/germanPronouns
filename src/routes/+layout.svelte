@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { afterNavigate, beforeNavigate, goto, onNavigate, replaceState } from '$app/navigation';
-	import { hasTwin, onlyLang, pathLang, stripLang, withLang } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, hasTwin, onlyLang, pathLang, stripLang, withLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
 	import { cubicOut } from 'svelte/easing';
 	import { fade } from 'svelte/transition';
@@ -8,6 +8,8 @@
 	import { takeCampaignTags, trackScreenView } from '$lib/services/analytics';
 	import { account } from '$lib/state/account.svelte';
 	import { forum } from '$lib/state/forum.svelte';
+	import { myCourses } from '$lib/state/courses.svelte';
+	import { ENGLISH_COURSE } from '$lib/i18n/paths';
 	import { tts } from '$lib/services/speech';
 	import { noteVisit } from '$lib/state/returnTo.svelte';
 	import FxLayer from '$lib/components/FxLayer.svelte';
@@ -20,6 +22,7 @@
 	import FeedbackCard from '$lib/components/FeedbackCard.svelte';
 	import ReleaseBanner from '$lib/components/ReleaseBanner.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
+	import { progress } from '$lib/state/progress.svelte';
 	import { onMount } from 'svelte';
 	import { lang, setLang, startLang } from '$lib/i18n/lang.svelte';
 	import { routeOpenAsIs, routeTranslated } from '$lib/i18n/available';
@@ -48,10 +51,15 @@
 	let remount = $state(0);
 	onMount(
 		() =>
-			void startLang(async () => {
-				await loadOverlay(pageLevel);
-				remount++;
-			})
+			void startLang(
+				async () => {
+					await loadOverlay(pageLevel);
+					remount++;
+				},
+				// A learner with progress in the German course who opens an English
+				// (Spanish-only) page keeps their own language for everything else.
+				() => progress.hasProgressIn(DEFAULT_COURSE)
+			)
 	);
 
 	// In Turkish or Arabic, a page that has its own address in the language
@@ -68,6 +76,15 @@
 			if (pathLang(to.pathname) === only || nav.type === 'popstate') return;
 			nav.cancel();
 			void goto(withLang(only, stripLang(to.pathname)) + to.search + to.hash);
+			return;
+		}
+		// Back from a look at the English course: the learner's own language
+		// returns, with a fresh load so every text comes in it.
+		const own = lang.visitorOf;
+		if (own) {
+			nav.cancel();
+			const bare = stripLang(to.pathname);
+			location.assign((hasTwin(bare) ? withLang(own, bare) : bare) + to.search + to.hash);
 			return;
 		}
 		const l = lang.local;
@@ -94,8 +111,19 @@
 			(page.data as { bookLevel?: string }).bookLevel ??
 			null
 	);
+	// The forum is English in every second language but one: a learner of the
+	// English course reads their course's room in Spanish (domain/forumWording),
+	// so for them its pages open. Until the course is known the page is let
+	// through, not flashed away; the forum page itself waits for the course.
+	// The same for the page the emailed sign-in link lands on: they sign in in
+	// Spanish (domain/accountWording).
+	const englishRoom = $derived(
+		lang.es &&
+			(!!page.route.id?.startsWith('/forum') || page.route.id === '/signin') &&
+			(!myCourses.loaded || myCourses.active === ENGLISH_COURSE)
+	);
 	const hiddenInLanguage = $derived(
-		lang.limited && page.status < 400 && !routeTranslated(page.route.id) && !routeOpenAsIs(page.route.id)
+		lang.limited && page.status < 400 && !routeTranslated(page.route.id) && !routeOpenAsIs(page.route.id) && !englishRoom
 	);
 	// An untranslated page in a second language is English: marked so, so a
 	// screen reader reads it in an English voice and Arabic keeps it left to right.

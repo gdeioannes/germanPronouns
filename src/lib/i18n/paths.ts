@@ -105,6 +105,8 @@ export const ENGLISH_COURSE = 'en_cert_a1';
 export const ENGLISH_HOME = '/ingles';
 /** The English books' shelf, and (below it) one page per printed book: /es/ingles/libros/a1-1. */
 export const ENGLISH_BOOKS_PATH = `${ENGLISH_HOME}/libros`;
+/** What changed in the English course, in Spanish: /es/ingles/novedades (content/changelog englishChangelog). */
+export const ENGLISH_NEWS_PATH = `${ENGLISH_HOME}/novedades`;
 
 /** The one language a page is written in, if it has only one: "/es/ingles" → "es". */
 export function onlyLang(pathname: string): PrefixLang | null {
@@ -145,6 +147,7 @@ export function englishPages(quizzes: { id: string; level?: string | null }[]): 
 	return [
 		ENGLISH_HOME,
 		ENGLISH_BOOKS_PATH,
+		ENGLISH_NEWS_PATH,
 		`/course/${ENGLISH_COURSE}`,
 		...levels.map((l) => `/course/${ENGLISH_COURSE}/level/${l}`),
 		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`)

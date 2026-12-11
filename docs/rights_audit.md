@@ -152,9 +152,55 @@ Lanczos; the Real-ESRGAN ones were checked at print size for distorted faces (no
 - `tool/kdp-package.mjs` builds `kdp/`: one folder per book with interior.pdf, cover.pdf
   and listing.txt (every KDP field, including the AI disclosure).
 
+## The English course (`en_cert_a1`), checked 2026-12-12
+
+The same rule, applied to the English course for Spanish speakers and its four books.
+
+**Pictures.** 169 Commons photos (148 in the books, 21 in the app) were looked at one by
+one at full size, and `tool/commons-verify.mjs --only b2en` / `--only en_` was run again
+afterwards: every licence is on the allowed list and none carries a restriction flag.
+The four cover thumbnails are our own renderings (`assets/rights/own.json`).
+
+- Replaced (12; the id keeps its place, the old Commons file is named in
+  `review.json`): b2en11_roommate_read1, b2en11_home_read1, b2en12_week_opener,
+  b2en21_fourth_opener, b2en21_fourth_read1, b2en21_fourth_read2,
+  b2en21_irregular_read2, b2en21_story_read2, b2en22_geyser_opener,
+  b2en22_geyser_read1, en_a2_2_foto_sydney, en_a2_2_foto_seattle. Reasons: people who
+  can be recognised, a third party's poster or artwork filling the frame, readable
+  company lettering.
+- Kept after an edit (7; each credit says "modified"): b2en12_time_opener and
+  b2en12_now_opener (the crowd softened), b2en11_letters_opener (one face and a logo
+  softened), b2en12_market_opener (a shop sign painted out), b2en21_irregular_read1,
+  b2en22_cafe_read2 and b2en22_geyser_read2 (cropped). Two of the new photos were also
+  edited: a house number blurred, a margin cropped.
+- Kept as they are: landscapes, landmarks and skylines photographed from public ground;
+  subway platforms with the transit system's own way-finding signs; people only from
+  behind or too small to tell apart.
+- Twelve A2.2 word drawings are not drawn yet (the picture service had no credit); the
+  words show without a picture until then. Nothing was borrowed to fill the gap.
+
+**Texts.** All readings, dialogues, recordings and exercises were written for this
+project. Exact sentences from four texts were searched on the web: no source contains
+them (a spot check, not a full plagiarism scan). The level outline follows the public
+CEFR descriptors; no word list, model exam or task of any exam provider was used, and no
+exam name appears.
+
+**Names, brands, contact data.**
+- Product and company names were taken out of the texts ("ten old cars", "mensaje de
+  texto", "a big American company"). What stays is history told as fact: the Winchester
+  house, Levi Strauss and the first jeans, Spencer Silver and Art Fry and the sticky
+  note. One exercise id still contains `postit`; it is an internal slug, never shown.
+- Every email address in the course ends in `@example.com` (reserved for examples);
+  every phone number is a 555-01xx number (reserved for fiction).
+- People, firms, streets and prices in the typeset documents are made up; the imprint
+  of each book says so.
+
+**Voices.** The recordings are synthetic (Google Cloud Text-to-Speech, Chirp 3 HD),
+made under our own account; no recording of a real person is used.
+
 ## Open points for the lawyer and for GDI
 
-- **Publisher address**: the imprint on the site and in the books still has no postal
+- **Publisher address** (GDI decided on 2026-12-12 not to print one; the placeholder lines are no longer shown): the imprint on the site and in the books still has no postal
   address (`src/lib/operator.ts`). German law requires it on a commercial site (§5 DDG)
   and in printed books (Landespressegesetze). KDP files are built only as drafts until it
   is filled in.

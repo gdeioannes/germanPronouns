@@ -20,6 +20,7 @@
 	import { rich, plain } from '$lib/domain/companion';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
 	import { START_CHOSEN } from '$lib/domain/placement';
+	import { deckLevelKey, learning } from '$lib/domain/learning';
 	import {
 		BOOK_PLACE_KEY,
 		PART_IDS,
@@ -85,8 +86,10 @@
 		);
 		// A reader who came from the book has chosen where to start: their book's
 		// level. The course home then deals from it instead of asking first.
-		if (!(await storage.get(START_CHOSEN))) await storage.set(START_CHOSEN, 'book');
-		if (!(await storage.get('deck_level'))) await storage.set('deck_level', data.level);
+		// (Each course keeps its own level; "where to start" is the German course's question.)
+		if (learning(data.courseId).code === 'de' && !(await storage.get(START_CHOSEN))) await storage.set(START_CHOSEN, 'book');
+		const levelKey = deckLevelKey(data.courseId);
+		if (!(await storage.get(levelKey))) await storage.set(levelKey, data.level);
 	}
 
 	onMount(() => {

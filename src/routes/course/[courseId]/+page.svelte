@@ -51,15 +51,22 @@
 	// would invalidate the effect and re-enter it — an update-depth crash that
 	// takes the whole page down. onMount has no reactive dependencies at all.
 	onMount(async () => {
-		// Opening a course makes it the one the home page and the bar lead to.
-		void myCourses.pick(course.id, 'course');
+		// Opening a course makes it the one the home page and the bar lead to,
+		// except for a look at another course by someone in the middle of theirs:
+		// a learner with progress in their course and none here keeps their
+		// course (the picker and Settings still change it on purpose).
+		await myCourses.load();
+		const mine = myCourses.active;
+		if (course.id === mine || (await progress.hasProgressIn(course.id)) || !(await progress.hasProgressIn(mine))) {
+			void myCourses.pick(course.id, 'course');
+		}
 		// First session, nothing chosen: ask where to start before dealing A1.1.
 		// (The German course only: the English one starts at its first cards.)
 		if (
 			taught.code === 'de' &&
 			!(await storage.get(START_CHOSEN)) &&
 			!(await storage.get('deck_level')) &&
-			!(await progress.hasAnyProgress())
+			!(await progress.hasProgressIn(course.id))
 		) {
 			void goto('/start', { replaceState: true });
 			return;

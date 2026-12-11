@@ -95,7 +95,9 @@ const PARAGRAPH_GAP = 0.7;
  * only casing and punctuation may change.
  */
 const SAY_AS = {
-	null: 'Null.'
+	null: 'Null.',
+	// The en-US voice clips the exclaimed form to a rushed 0.4 s.
+	'Good night!': 'Good night.'
 };
 const OUT_DIR = join(root, 'static', 'audio');
 /** The manifest, split by audioShard(text) into <shard>.json files (src/lib/audio/shard.ts). */

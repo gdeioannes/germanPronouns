@@ -2227,6 +2227,8 @@ export const AR: Record<string, string> = {
 		"تخطَّ الباقي واختر مستواك",
 	"Your data is downloading.":
 		"بياناتك قيد التنزيل.",
+	"Only your {course} course is cleared. Your other course keeps everything.":
+		"تُمسح دورة {course} فقط. دورتك الأخرى تحتفظ بكل شيء.",
 	"Progress cleared. Every score, streak and medal is gone.":
 		"مُسح التقدّم. ذهبت كل الدرجات والسلاسل والميداليات.",
 	"The language the site explains German in. Every level is open in every language; under each name you see which levels are explained in it.":

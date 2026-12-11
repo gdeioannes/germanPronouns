@@ -29,7 +29,9 @@ describe('bookWording', () => {
 
 	it('gives the English table every label the German one has, and no more', () => {
 		expect(shape(english.L).sort()).toEqual(shape(german.L).sort());
-		expect(shape(english.imprint).sort()).toEqual(shape(german.imprint).sort());
+		// `notice` is the one line a course may add while its books are new ("Versión 1 …").
+		expect(shape(english.imprint).filter((k) => k !== 'notice').sort()).toEqual(shape(german.imprint).sort());
+		expect(english.imprint.notice).toContain('Versión 1');
 		expect(Object.keys(english.pictureCheck).sort()).toEqual(Object.keys(german.pictureCheck).sort());
 		expect(english.L.extrasCount(3)).toContain('3');
 		expect(english.sittings).toHaveLength(5);

@@ -33,6 +33,7 @@ import { setAutoSpeak, setMuted } from '$lib/services/mute';
 import { setSoundEffects } from '$lib/services/sounds';
 import { setVoiceOfflineOnly, tts } from '$lib/services/speech';
 import { storage } from '$lib/services/storage';
+import { progressCourse } from '$lib/domain/learning';
 import type { QuizType } from '$lib/content/types';
 
 /**
@@ -293,6 +294,20 @@ class ProgressStore {
 		for (const key of await storage.keys()) {
 			if (key.endsWith('quiz_answer_history')) return true;
 			if (key.endsWith('_completed_quizzes') && (await this.readList(key)).length > 0) return true;
+		}
+		return false;
+	}
+
+	/**
+	 * The same question for one course: has the learner answered or finished
+	 * anything in it? The home page's "Continue learning" and the course a
+	 * returning learner lands in go by this, so one course's progress never
+	 * speaks for the other.
+	 */
+	async hasProgressIn(courseId: string): Promise<boolean> {
+		for (const key of await storage.keys()) {
+			if (key.endsWith('quiz_answer_history') && progressCourse(key) === courseId) return true;
+			if (key.endsWith('_completed_quizzes') && (await this.readList(key)).some((id) => progressCourse(id) === courseId)) return true;
 		}
 		return false;
 	}
@@ -840,19 +855,28 @@ class ProgressStore {
 		return revealPauseFor(this.answerRevealMode, outcome, this);
 	}
 
-	/** Wipes every trace of progress — the "start over" path. */
-	async reset(): Promise<void> {
+	/**
+	 * Wipes every trace of progress in ONE course — the "start over" path. The
+	 * other course's scores, streaks and medals are not touched.
+	 */
+	async reset(courseId: string): Promise<void> {
 		for (const key of await storage.keys()) {
-			if (key.includes('quiz_') || key.endsWith('_completed_quizzes')) {
+			if (key.endsWith('_completed_quizzes')) {
+				// One list holds both courses' finished exercises: this course's leave it.
+				const kept = (await this.readList(key)).filter((id) => progressCourse(id) !== courseId);
+				if (kept.length) await this.writeList(key, kept);
+				else await storage.remove(key);
+			} else if (key.includes('quiz_') && progressCourse(key) === courseId) {
 				await storage.remove(key);
 			}
 		}
 		// Nothing reads this any more — levels are never locked — but a learner
 		// who used the gated build still has it, and "start over" should leave
 		// nothing behind. It matches neither filter above, hence by name.
-		await storage.remove(SettingsKeys.placementUnlockedQuizzes);
-		this.stats = {};
-		this.completed = {};
+		// (The gated build had the German course only.)
+		if (progressCourse('') === courseId) await storage.remove(SettingsKeys.placementUnlockedQuizzes);
+		// What is left is read again, so the other course's ribbons stay lit.
+		await this.load();
 	}
 }
 

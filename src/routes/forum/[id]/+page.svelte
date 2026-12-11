@@ -41,11 +41,19 @@
 	import { track } from '$lib/services/analytics';
 	import { account } from '$lib/state/account.svelte';
 	import { forum } from '$lib/state/forum.svelte';
+	import { englishHere } from '$lib/state/courses.svelte';
+	import { agoEs, englishTopic, forumT, repliesLabel } from '$lib/domain/forumWording';
 
 	const available = cloudConfigured();
 	const id = $derived(page.params.id ?? '');
 
 	let thread = $state<ForumThread | null>(null);
+
+	// An English-course topic is read in Spanish, whoever opens it; before the
+	// topic is known, the page follows the learner's course.
+	const english = $derived(thread ? englishTopic(thread) : englishHere(page.url.pathname));
+	const f = $derived(forumT(english));
+	const when = (at: number | null | undefined) => (english ? agoEs(at) : ago(at));
 	let posts = $state<ForumPost[]>([]);
 	let phase = $state<'loading' | 'ready' | 'missing' | 'failed'>('loading');
 	let error = $state('');
@@ -142,7 +150,7 @@
 			if (mine) void forum.read(thread);
 			reply = '';
 			track('forum_reply', { category: thread.category });
-			announce('Reply posted.');
+			announce(f('Reply posted.'));
 		} catch (cause) {
 			replyError = describeForumError(cause);
 		} finally {
@@ -156,7 +164,7 @@
 		thread = { ...thread, status };
 		try {
 			await setStatus(thread.id, status);
-			announce(`Marked ${STATUS_LABELS[status].toLowerCase()}.`);
+			announce(f('Marked {status}.', { status: f(STATUS_LABELS[status].toLowerCase()) }));
 		} catch (cause) {
 			thread = { ...thread, status: was };
 			replyError = describeForumError(cause);
@@ -168,7 +176,7 @@
 		try {
 			await approveThread(thread.id);
 			thread = { ...thread, visible: true };
-			announce('Approved: everyone can see it now.');
+			announce(f('Approved: everyone can see it now.'));
 		} catch (cause) {
 			replyError = describeForumError(cause);
 		}
@@ -217,23 +225,24 @@
 	 */
 	function reportHref(post: ForumPost | null): string {
 		if (!thread) return '/forum/new?category=report';
-		const where = post ? `a reply by ${post.authorName}` : `the topic by ${thread.authorName}`;
+		const where = post ? f('a reply by {name}', { name: post.authorName }) : f('the topic by {name}', { name: thread.authorName });
 		const quote = (post ? post.body : thread.body).slice(0, 200);
+		const link = `/forum/${thread.id}${post ? `#post-${post.id}` : ''}`;
 		const params = new URLSearchParams({
 			category: 'report',
-			title: `Report a forum post: ${thread.title}`.slice(0, 140),
-			body: `Reporting ${where} in /forum/${thread.id}${post ? `#post-${post.id}` : ''}.
+			title: f('Report a forum post: {title}', { title: thread.title }).slice(0, 140),
+			body: `${f('Reporting {where} in {link}.', { where, link })}
 
 “${quote}”
 
-Why it should be looked at: `
+${f('Why it should be looked at: ')}`
 		});
 		return `/forum/new?${params}`;
 	}
 </script>
 
 <Seo
-	title="{thread?.title ?? 'Topic'} — Forum — Language Quiz"
+	title="{thread?.title ?? f('Topic')} — {f('Forum')} — Language Quiz"
 	description={thread ? thread.body.slice(0, 160) : 'A topic on the Language Quiz forum.'}
 	path="/forum/{id}"
 	noindex
@@ -250,8 +259,8 @@ Why it should be looked at: `
 		class="like"
 		class:on
 		aria-pressed={on}
-		aria-label={on ? 'Unlike' : 'Like'}
-		title={account.signedIn ? (on ? 'Unlike' : 'Like') : 'Sign in to like'}
+		aria-label={on ? f('Unlike') : f('Like')}
+		title={account.signedIn ? (on ? f('Unlike') : f('Like')) : f('Sign in to like')}
 		disabled={!account.signedIn}
 		onclick={() => toggleLike(postId)}
 	>
@@ -261,46 +270,46 @@ Why it should be looked at: `
 {/snippet}
 
 <main class="page-wide">
-	<a class="back-link" href="/forum"><Icon name="arrowLeft" size="1em" /> Forum</a>
+	<a class="back-link" href="/forum"><Icon name="arrowLeft" size="1em" /> {f('Forum')}</a>
 
 	{#if !available}
-		<p class="lede">The forum is not switched on for this site yet.</p>
+		<p class="lede">{f('The forum is not switched on for this site yet.')}</p>
 	{:else if phase === 'loading'}
-		<p class="lede" role="status">Loading…</p>
+		<p class="lede" role="status">{f('Loading…')}</p>
 	{:else if phase === 'missing'}
-		<h1>Not here</h1>
-		<p class="lede">That topic does not exist, was deleted, or is still waiting for a moderator's check.</p>
-		<a class="btn" href="/forum">Back to the forum</a>
+		<h1>{f('Not here')}</h1>
+		<p class="lede">{f("That topic does not exist, was deleted, or is still waiting for a moderator's check.")}</p>
+		<a class="btn" href="/forum">{f('Back to the forum')}</a>
 	{:else if phase === 'failed'}
-		<p class="notice">{error}</p>
+		<p class="notice">{f(error)}</p>
 	{:else if thread}
 		<article class="topic" data-status={thread.status}>
 			<p class="crumbs">
-				<a href="/forum?category={thread.category}">{categoryLabel(thread.category)}</a>
-				<span class="chip status">{STATUS_LABELS[thread.status] ?? 'Open'}</span>
+				<a href="/forum?category={thread.category}">{f(categoryLabel(thread.category))}</a>
+				<span class="chip status">{f(STATUS_LABELS[thread.status] ?? 'Open')}</span>
 			</p>
 			{#if !thread.visible}
 				<p class="waiting">
-					<strong>Waiting for a check.</strong> Only its author and the moderators can see this topic until it is approved.
-					{#if forum.admin}<button type="button" class="pill" onclick={approve}><Icon name="check" size="1em" /> Approve</button>{/if}
+					<strong>{f('Waiting for a check.')}</strong> {f('Only its author and the moderators can see this topic until it is approved.')}
+					{#if forum.admin}<button type="button" class="pill" onclick={approve}><Icon name="check" size="1em" /> {f('Approve')}</button>{/if}
 				</p>
 			{/if}
 			<h1>{thread.title}</h1>
 			<p class="meta">
-				<strong>{thread.authorName}</strong> · {ago(thread.createdAt)}
-				{#if thread.replyCount}· {thread.replyCount} repl{thread.replyCount === 1 ? 'y' : 'ies'}{/if}
-				· <a class="report" href={reportHref(null)}>Report</a>
+				<strong>{thread.authorName}</strong> · {when(thread.createdAt)}
+				{#if thread.replyCount}· {repliesLabel(thread.replyCount, english)}{/if}
+				· <a class="report" href={reportHref(null)}>{f('Report')}</a>
 			</p>
 
 			{#if thread.quizTitle || thread.reportKind}
 				<aside class="about">
-					<p class="label">About</p>
-					{#if thread.reportKind}<p class="kind">{reportKindLabel(thread.reportKind)}</p>{/if}
+					<p class="label">{f('About')}</p>
+					{#if thread.reportKind}<p class="kind">{f(reportKindLabel(thread.reportKind))}</p>{/if}
 					{#if thread.quizTitle}
 						<p>
 							{#if quizHref}<a href={quizHref}>{thread.quizTitle}</a>{:else}{thread.quizTitle}{/if}
 							{#if thread.level}<span class="muted">{` · ${thread.level}`}</span>{/if}
-							{#if thread.questionNumber}<span class="muted">{` · question ${thread.questionNumber}`}</span>{/if}
+							{#if thread.questionNumber}<span class="muted">{f(' · question {n}', { n: thread.questionNumber })}</span>{/if}
 						</p>
 					{/if}
 					{#if thread.questionText}<p class="quote">“{thread.questionText}”</p>{/if}
@@ -309,44 +318,44 @@ Why it should be looked at: `
 
 			<div class="body" dir="auto">{thread.body}</div>
 			{#if forum.admin && postLang(thread) !== 'en'}
-				<p class="translate"><a href={translateHref(thread.body)} target="_blank" rel="noopener noreferrer">Translate into English ↗</a></p>
+				<p class="translate"><a href={translateHref(thread.body)} target="_blank" rel="noopener noreferrer">{f('Translate into English ↗')}</a></p>
 			{/if}
 
 			{@render likeButton(null, thread.likeCount)}
 
 			{#if canModerate}
 				<div class="tools">
-					<span class="muted">Mark as</span>
+					<span class="muted">{f('Mark as')}</span>
 					{#each STATUSES as s (s)}
-						<button type="button" class="pill" aria-pressed={thread.status === s} onclick={() => mark(s)}>{STATUS_LABELS[s]}</button>
+						<button type="button" class="pill" aria-pressed={thread.status === s} onclick={() => mark(s)}>{f(STATUS_LABELS[s])}</button>
 					{/each}
 					{#if mine}
 						<button type="button" class="pill" aria-pressed={!thread.notify} onclick={toggleNotify}>
-							<Icon name="bell" size="1em" /> {thread.notify ? 'Notify me about replies' : "Don't notify me"}
+							<Icon name="bell" size="1em" /> {thread.notify ? f('Notify me about replies') : f("Don't notify me")}
 						</button>
 					{/if}
 					{#if confirmingDelete}
-						<button type="button" class="pill danger" onclick={remove}><Icon name="trash" size="1em" /> Yes, delete the topic</button>
-						<button type="button" class="btn-quiet" onclick={() => (confirmingDelete = false)}>Cancel</button>
+						<button type="button" class="pill danger" onclick={remove}><Icon name="trash" size="1em" /> {f('Yes, delete the topic')}</button>
+						<button type="button" class="btn-quiet" onclick={() => (confirmingDelete = false)}>{f('Cancel')}</button>
 					{:else}
-						<button type="button" class="pill" onclick={() => (confirmingDelete = true)}><Icon name="trash" size="1em" /> Delete</button>
+						<button type="button" class="pill" onclick={() => (confirmingDelete = true)}><Icon name="trash" size="1em" /> {f('Delete')}</button>
 					{/if}
 				</div>
 			{/if}
 		</article>
 
 		<section class="replies" aria-labelledby="replies-heading">
-			<h2 id="replies-heading">{posts.length ? `${posts.length} repl${posts.length === 1 ? 'y' : 'ies'}` : 'No replies yet'}</h2>
+			<h2 id="replies-heading">{posts.length ? repliesLabel(posts.length, english) : f('No replies yet')}</h2>
 			{#each posts as p (p.id)}
 				<article class="post" id="post-{p.id}" class:author={p.authorUid === thread.authorUid}>
 					<p class="meta">
 						<strong>{p.authorName}</strong>
-						{#if p.authorUid === thread.authorUid}<span class="chip">author</span>{/if}
-						· {ago(p.createdAt)}
+						{#if p.authorUid === thread.authorUid}<span class="chip">{f('author')}</span>{/if}
+						· {when(p.createdAt)}
 						{#if (account.userId && p.authorUid === account.userId) || forum.admin}
-							<button type="button" class="btn-quiet x" onclick={() => removePost(p)}>Delete</button>
+							<button type="button" class="btn-quiet x" onclick={() => removePost(p)}>{f('Delete')}</button>
 						{/if}
-						· <a class="report" href={reportHref(p)}>Report</a>
+						· <a class="report" href={reportHref(p)}>{f('Report')}</a>
 					</p>
 					<div class="body" dir="auto">{p.body}</div>
 					{@render likeButton(p.id, p.likeCount)}
@@ -358,17 +367,17 @@ Why it should be looked at: `
 			{#if account.signedIn}
 				<form onsubmit={send}>
 					<label class="field">
-						<span>Your reply</span>
+						<span>{f('Your reply')}</span>
 						<textarea bind:value={reply} rows="5" maxlength={LIMITS.body} required></textarea>
 					</label>
-					<PostingAs />
+					<PostingAs {english} />
 					{#if replyError}
-						<p class="bad" role="alert"><Icon name="info" size="1.05em" /><span>{replyError}</span></p>
+						<p class="bad" role="alert"><Icon name="info" size="1.05em" /><span>{f(replyError)}</span></p>
 					{/if}
-					<button type="submit" class="btn" disabled={busy || reply.trim().length < 2}>{busy ? 'Posting…' : 'Post reply'}</button>
+					<button type="submit" class="btn" disabled={busy || reply.trim().length < 2}>{busy ? f('Posting…') : f('Post reply')}</button>
 				</form>
 			{:else}
-				<p class="lede">Sign in to reply. One email, no password — and you come straight back here.</p>
+				<p class="lede">{f('Sign in to reply. One email, no password — and you come straight back here.')}</p>
 				<div class="card">
 					<AccountCard heading={false} reason="Sign in to reply on the forum." returnTo="/forum/{id}" />
 				</div>

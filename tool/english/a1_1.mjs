@@ -102,7 +102,7 @@ Hello! ____ name is Luis. | My | I, Me, Mine | ¡Hola! Mi nombre es Luis. | Ante
 			rule(`Las vocales: a, e, i, o, u`, `Las cinco vocales se llaman distinto que en español: A = «ei», E = «i», I = «ai», O = «ou», U = «iu». Es la causa de casi todos los errores al deletrear: la E suena como nuestra «i» y la I como «ai».`, [[`A, E, I, O, U`, `A, E, I, O, U`, `A`], [`My name is Eva: E-V-A.`, `Me llamo Eva: E-V-A.`, `E-V-A`]], [`La letra I se llama como la palabra…`, `eye`, `ee / ay`, `I = «ai», igual que eye (ojo). E se dice «ee».`], { visual: pairs(`letra`, `suena como`, [[`A`, `«ei» (ay)`], [`E`, `«i» (ee)`], [`I`, `«ai» (eye)`], [`O`, `«ou» (oh)`], [`U`, `«iu» (you)`]], `Cinco nombres que no se parecen al español.`) }),
 			rule(`G y J, B y V`, `G se llama «yi» (gee) y J «yei» (jay): no las confundas. B es «bi» (bee) con los labios juntos; V es «vi» con los dientes sobre el labio inferior. Por teléfono se dice: «B as in boy, V as in victory».`, [[`G as in girl, J as in juice.`, `G de girl, J de juice.`, `G,J`], [`B-O-B, V-I-C.`, `B-O-B, V-I-C.`, `B-O-B`]], [`La letra J se llama…`, `jay`, `gee / hay`, `J = «yei» (jay); gee es la G.`]),
 			rule(`H, W, Y, Z y R`, `H = «eich» (aitch): sale aire, no es muda en la palabra. W = «dabl-iu» (double-u, «doble u»). Y = «uai» (why). Z = «zi» (zee) en Estados Unidos; en el inglés británico es «zed». R = «ar»: la lengua no vibra.`, [[`Double-u, why, zee.`, `W, Y, Z.`, `Double-u,why,zee`], [`H as in hotel.`, `H de hotel.`, `H`]], [`En Estados Unidos, la Z se llama…`, `zee`, `zed / zero`, `Zee en EE. UU.; zed es británico.`], { visual: pairs(`letra`, `nombre en inglés`, [[`H`, `aitch`], [`W`, `double-u`], [`Y`, `why`], [`Z`, `zee (EE. UU.)`], [`R`, `ar`], [`Q`, `cue`]], `Seis letras que merece la pena repasar.`) }),
-			rule(`Pedir y dar el deletreo`, `Para pedir un deletreo: How do you spell it? o Can you spell that, please? Para decir la repetición: double + letra (double L = LL). En un email, @ es «at» y el punto es «dot».`, [[`How do you spell your last name?`, `¿Cómo se escribe tu apellido?`, `How do you spell`], [`ana dot lee at mail dot com`, `ana.lee@mail.com`, `at,dot`]], [`@ en una dirección de email se dice…`, `at`, `dot / and`, `@ es «at»; el punto es «dot».`], { trap: `Un apellido como Miller se deletrea M-I-L-L-E-R: «double L» para la doble letra.` })
+			rule(`Pedir y dar el deletreo`, `Para pedir un deletreo: How do you spell it? o Can you spell that, please? Para decir la repetición: double + letra (double L = LL). En un email, @ es «at» y el punto es «dot».`, [[`How do you spell your last name?`, `¿Cómo se escribe tu apellido?`, `How do you spell`], [`ana dot lee at example dot com`, `ana.lee@example.com`, `at,dot`]], [`@ en una dirección de email se dice…`, `at`, `dot / and`, `@ es «at»; el punto es «dot».`], { trap: `Un apellido como Miller se deletrea M-I-L-L-E-R: «double L» para la doble letra.` })
 		],
 		remember: [`E = «i», I = «ai», G = «yi», J = «yei».`, `@ = at, punto = dot; la doble letra = double.`],
 		vocab: `letter = letra
@@ -116,7 +116,7 @@ double = doble
 email = correo electrónico
 phone = teléfono`,
 		table: { columns: [`Letras`, `Nombre (pronunciación)`], rows: [[`A B C D E`, `ei, bi, si, di, i`], [`F G H I J`, `ef, yi, eich, ai, yei`], [`K L M N O`, `quei, el, em, en, ou`], [`P Q R S T`, `pi, kiu, ar, es, ti`], [`U V W X Y Z`, `iu, vi, dabl-iu, eks, uai, zi`]] },
-		context: [`How do you spell your last name? – G-O-M-E-Z. And my email is ana dot gomez at mail dot com.`, `¿Cómo se escribe tu apellido? – G-O-M-E-Z. Y mi correo es ana.gomez@mail.com.`],
+		context: [`How do you spell your last name? – G-O-M-E-Z. And my email is ana dot gomez at example dot com.`, `¿Cómo se escribe tu apellido? – G-O-M-E-Z. Y mi correo es ana.gomez@example.com.`],
 		mistakes: [[`Miller: M-I-L-E-R`, `Miller: M-I-double L-E-R`, `La doble letra se dice con double.`], [`The letter J is «gee».`, `The letter J is «jay».`, `La J se dice «yei» (jay); gee es la G.`]],
 		s: {
 			'Los nombres de las letras': `The letter E is said “____”. | ee | ay, eye, oh | La letra E se dice «i». | E suena «i» (ee), no «e».
@@ -136,7 +136,7 @@ In “Lee”, we say “L-double ____”. | E | L, I, O | En «Lee» decimos L-d
 In “Ann”, we say “A-double ____”. | N | A, E, L | En «Ann» decimos A-doble N. | Ann: A-N-N, es decir, double N.`,
 			'Por teléfono': `How do you ____ your name? (letter by letter) | spell | speak, meet, sit | ¿Cómo se escribe tu nombre? | Para pedir las letras: spell.
 Can you ____ your last name, please? | spell | speak, meet, sit | ¿Puedes deletrear tu apellido, por favor? | Spell = deletrear.
-ana dot lee ____ mail dot com. (@) | at | and, in, of | ana.lee@mail.com | @ se dice at.
+ana dot lee ____ example dot com. (@) | at | and, in, of | ana.lee@example.com | @ se dice at.
 The dot in an email address is said “____”. | dot | comma, line, dash | El punto en un email se dice «dot». | El punto del email es dot.
 A name starts with a ____ letter: Ana, not ana. | capital | small, long, short | Un nombre empieza con mayúscula: Ana, no ana. | Capital letter = mayúscula.`
 		}
