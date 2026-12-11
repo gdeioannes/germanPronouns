@@ -6,19 +6,20 @@
 	// Chrome-leaning on the web and absent in some browsers entirely, so the
 	// quiz completes on play-through and never blocks on a microphone. That
 	// rule is inherited from the Dart page and matters — it is why this quiz
-	// can sit in a gated chain without trapping anyone.
+	// can sit in a gated chain without trapping anyone. The microphone itself
+	// is the shared SayIt control: word-by-word marks where recognition
+	// exists, record-and-compare everywhere else.
 	import Burst from '../Burst.svelte';
 	import { inDialog } from './keys';
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
+	import SayIt from '../SayIt.svelte';
 	import GermanText from '../GermanText.svelte';
 	import EnglishLine from '$lib/components/EnglishLine.svelte';
 	import { freshen, pop, rise } from '$lib/motion';
-	import { matchesSpoken } from '$lib/domain/answers';
-	import { stt, tts } from '$lib/services/speech';
+	import { tts } from '$lib/services/speech';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import type { SpeakRepeatQuiz } from '$lib/content/types';
-	import { announce } from '$lib/a11y.svelte';
 
 	let {
 		quiz,
@@ -35,11 +36,6 @@
 
 	let index = $state(0);
 	let done = $state(false);
-	let micAvailable = $state(false);
-	let listening = $state(false);
-	let heard = $state('');
-	let matched = $state<boolean | null>(null);
-	let stopListening: (() => void) | null = null;
 
 	const phrase = $derived(quiz.phrases[index]);
 	const total = $derived(quiz.phrases.length);
@@ -60,42 +56,10 @@
 	});
 
 	$effect(() => {
-		stt.isAvailable().then((ok) => (micAvailable = ok));
-	});
-
-	$effect(() => {
 		if (phrase && !done) tts.speak(phrase.text, { locale });
 	});
 
-	async function listen() {
-		if (!phrase || listening) return;
-		heard = '';
-		matched = null;
-		listening = true;
-		try {
-			stopListening = await stt.listen(locale, (result) => {
-				heard = result.transcript;
-				if (!result.isFinal) return;
-				matched = matchesSpoken(result.transcript, phrase.text);
-				listening = false;
-				announce([
-					{ text: 'Heard:' },
-					{ text: result.transcript, lang: locale },
-					{ text: matched ? t('— close enough.') : t('— try once more.') }
-				]);
-			});
-		} catch {
-			micAvailable = false;
-			listening = false;
-		}
-	}
-
 	function next() {
-		stopListening?.();
-		stopListening = null;
-		listening = false;
-		heard = '';
-		matched = null;
 		if (index + 1 >= total) {
 			done = true;
 			clearSpot(quiz.storageKeyPrefix);
@@ -120,8 +84,6 @@
 	function restart() {
 		index = 0;
 		done = false;
-		heard = '';
-		matched = null;
 	}
 </script>
 
@@ -157,29 +119,11 @@
 			<button class="chip" onclick={() => tts.speak(phrase.text, { locale, rate: 0.6 })}>
 				<Icon name="slow" size="0.95em" /> Slower
 			</button>
-			{#if micAvailable}
-				<button type="button" class="chip mic" class:listening onclick={listen} aria-disabled={listening}>
-					<Icon name="mic" size="0.95em" />
-					{listening ? t('Listening…') : t('Say it')}
-				</button>
-			{/if}
 		</div>
 
-		{#if heard}
-			<p class="heard" in:rise>
-				<span class="eyebrow">Heard</span>
-				<em>{heard}</em>
-				{#if matched === true}
-					<span class="ok"><Icon name="check" size="0.95em" /> {t('close enough')}</span>
-				{:else if matched === false}
-					<span class="off"><Icon name="close" size="0.95em" /> {t('try once more')}</span>
-				{/if}
-			</p>
-		{:else if !micAvailable}
-			<p class="no-mic">
-				{t('Speech recognition isn\'t available in this browser — say the phrase out loud and move on when you\'re happy with it.')}
-			</p>
-		{/if}
+		<div class="say">
+			<SayIt text={phrase.text} {locale} where="repeat" />
+		</div>
 
 		<button class="btn" onclick={next}>
 			{index + 1 >= total ? 'Finish' : 'Next phrase'}
@@ -252,59 +196,8 @@
 		transform: translateY(-1px);
 	}
 
-	/* While listening the mic pulses, so the live state is obvious without a
-	   separate indicator. */
-	.mic.listening {
-		border-color: var(--wrong);
-		color: var(--wrong);
-		animation: listening 1.3s var(--ease-out) infinite;
-	}
-
-	:global(html[data-effects='calm']) .mic.listening {
-		animation: none;
-		box-shadow: 0 0 0 3px rgba(180, 69, 47, 0.32);
-	}
-
-	@keyframes listening {
-		0%, 100% { box-shadow: 0 0 0 0 rgba(180, 69, 47, 0.32); }
-		70% { box-shadow: 0 0 0 7px rgba(180, 69, 47, 0); }
-	}
-
-	.heard {
-		display: flex;
-		align-items: center;
-		flex-wrap: wrap;
-		gap: 0.5rem;
+	.say {
 		margin: 0 0 1.1rem;
-		color: var(--ink-muted);
-	}
-
-	.heard em {
-		font-style: normal;
-		color: var(--ink);
-	}
-
-	.ok,
-	.off {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.28rem;
-		font-weight: 700;
-		font-size: var(--step--1);
-	}
-
-	.ok {
-		color: var(--right);
-	}
-
-	.off {
-		color: var(--wrong);
-	}
-
-	.no-mic {
-		margin: 0 0 1.1rem;
-		font-size: var(--step--1);
-		color: var(--ink-muted);
 	}
 
 	.verdict {

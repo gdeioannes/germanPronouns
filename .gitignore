@@ -74,3 +74,6 @@ books-archive/
 # YouTube tool caches (rebuilt by tool/youtube-catalog.mjs / youtube-match.mjs)
 tool/videos/catalog.json
 tool/videos/match*.json
+
+# Analytics exports dropped in the project folder
+languagequizorg*-release-*

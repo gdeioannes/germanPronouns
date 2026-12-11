@@ -1625,10 +1625,6 @@ export const ES: Record<string, string> = {
 		"Trabaja esto la próxima vez",
 	"Saved. Your next speaking or writing exercise will quietly bring one or two of them back.":
 		"Guardado. Tu próximo ejercicio de expresión oral o escrita volverá a traer, sin decirlo, uno o dos de ellos.",
-	"— close enough.":
-		": ¡casi perfecto!",
-	"— try once more.":
-		": inténtalo otra vez.",
 	"Go again":
 		"Otra vez",
 	"Phrase {i} of {n}":
@@ -1637,12 +1633,6 @@ export const ES: Record<string, string> = {
 		"Escuchando…",
 	"Say it":
 		"Dilo",
-	"close enough":
-		"casi perfecto",
-	"try once more":
-		"inténtalo otra vez",
-	"Speech recognition isn't available in this browser — say the phrase out loud and move on when you're happy with it.":
-		"El reconocimiento de voz no está disponible en este navegador: di la frase en voz alta y sigue cuando te guste cómo suena.",
 	"Exercise sections":
 		"Secciones del ejercicio",
 	"Previous section":
@@ -3673,4 +3663,35 @@ export const ES: Record<string, string> = {
 		"Elige primero las estrellas.",
 	"Feedback":
 		"Opinión",
+	// Say it (speaking control)
+	"Say it again":
+		"Dilo otra vez",
+	"Heard":
+		"Oído",
+	"Tap a word to hear it alone.":
+		"Toca una palabra para oírla sola.",
+	"Hear the model":
+		"Oír el modelo",
+	"Hear yourself":
+		"Oírte",
+	"The microphone is blocked. Allow it in your browser to practise speaking.":
+		"El micrófono está bloqueado. Permítelo en tu navegador para practicar el habla.",
+	"No microphone here.":
+		"Aquí no hay micrófono.",
+	"This browser cannot record. Say the line out loud and move on.":
+		"Este navegador no puede grabar. Di la frase en voz alta y sigue.",
+	"This browser has no speech recognition. Compare yourself with the model.":
+		"Este navegador no reconoce voz. Compárate con el modelo.",
+	"Nothing heard. Speak closer to the microphone, a little louder.":
+		"No se oyó nada. Habla más cerca del micrófono y un poco más alto.",
+	"Every word landed.":
+		"Cada palabra llegó.",
+	"Nearly. The marked words came out differently.":
+		"Casi. Las palabras marcadas salieron distintas.",
+	"The marked words once more, slowly.":
+		"Las palabras marcadas otra vez, despacio.",
+	"That was a different sentence. Hear it again.":
+		"Era otra frase. Escúchala de nuevo.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
+		"El micrófono junto a una línea o una tarjeta de palabra te escucha mientras la dices. Si tu navegador entiende el habla, las palabras vuelven marcadas: normales si llegaron, subrayadas si salieron distintas, y cada una suena sola al tocarla. Tu intento también se graba, para oír el modelo y después a ti. Nada sale de tu dispositivo.",
 };

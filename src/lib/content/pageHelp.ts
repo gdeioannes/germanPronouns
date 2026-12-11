@@ -232,6 +232,10 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 				text: 'The chapter’s text, every line with its own play button, or all of it in one go.'
 			},
 			{
+				title: 'Say it',
+				text: 'The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.'
+			},
+			{
 				title: 'Checking a page',
 				text: 'Put in what you wrote on paper and press Check. Typed answers are marked kindly: spaces, a closing full stop or the euro sign do not count. If your answer is right in a way the key does not know, "Mine was right too" counts it.'
 			},

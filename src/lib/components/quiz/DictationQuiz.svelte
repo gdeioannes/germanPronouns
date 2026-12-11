@@ -23,6 +23,7 @@
 	import { inDialog } from './keys';
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
+	import SayIt from '../SayIt.svelte';
 	import GermanText from '../GermanText.svelte';
 	import EnglishLine from '$lib/components/EnglishLine.svelte';
 	import RunSummary from './RunSummary.svelte';
@@ -595,6 +596,11 @@
 				<SpeakButton text={item.text} {locale} />
 			</p>
 			<p class="note">{bandNote(grade.band)}</p>
+			<!-- Heard it, wrote it: now say it. The mic is optional and never
+			     touches the run's score. -->
+			<div class="say">
+				<SayIt text={item.text} {locale} where="dictation" />
+			</div>
 			{#if item.translation}
 				<p class="translation"><EnglishLine text={item.translation} level={quiz.level} /></p>
 			{/if}

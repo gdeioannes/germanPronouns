@@ -141,6 +141,17 @@
 			browser's own voice is used instead and nothing is sent. Legal basis: Art.&nbsp;6(1)(f)
 			GDPR, providing audio for every exercise.
 		</p>
+		<p>
+			<strong>Microphone ("Say it").</strong> Speaking practice is optional and starts only when you
+			tap the microphone button. Your attempt is recorded in the browser so you can play it back
+			against the model line; that recording stays on your device, is never uploaded and is
+			discarded with the next attempt or when you leave the page. Where your browser offers
+			speech recognition, the words you say are also turned into text by the browser itself
+			(Chrome and Edge use Google's, Safari uses Apple's recognition service, under that
+			vendor's privacy policy); the text appears only on your screen and we store nothing. You
+			can withdraw the microphone permission in your browser at any time. Legal basis:
+			Art.&nbsp;6(1)(a) GDPR, your tap on the microphone.
+		</p>
 
 		<h3>6. Links to other sites</h3>
 		<p>

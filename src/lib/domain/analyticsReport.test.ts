@@ -47,6 +47,9 @@ describe('buildReport', () => {
 			// Day 2 — C: opens an exercise, answers two questions, leaves.
 			row('2026-11-21 09:00:00', 'C', 'quiz_started', { source: 'direct', quiz: 'q1', days_since_first: '0' }),
 			row('2026-11-21 09:02:00', 'C', 'quiz_left', { source: 'direct', quiz: 'q1' }, { answered: 2, seconds: 60 }),
+			// Day 2 — C tries the microphone twice on a book line: once understood, once blocked.
+			row('2026-11-21 09:03:00', 'C', 'speech_tried', { source: 'direct', where: 'book', how: 'heard', band: 'nearly' }, { score: 75 }),
+			row('2026-11-21 09:04:00', 'C', 'speech_tried', { source: 'direct', where: 'book', how: 'denied' }),
 			// Day 2 — the owner: opened the back office.
 			row('2026-11-21 12:00:00', 'ME', 'screen_view', { source: 'direct', route: '/backoffice' }, {}, 'DE')
 		])
@@ -56,7 +59,7 @@ describe('buildReport', () => {
 		const r = buildReport(events);
 		expect(r.total).toBe(3);
 		expect(r.ownLeftOut).toBe(1);
-		expect(r.events).toBe(7);
+		expect(r.events).toBe(9);
 		const count = (label: string) => r.funnel.find((f) => f.label.startsWith(label))?.count;
 		expect(count('Downloaded')).toBe(1);
 		expect(count('Opened an exercise')).toBe(2);
@@ -76,6 +79,12 @@ describe('buildReport', () => {
 		const q = buildReport(events).quizzes[0];
 		expect(q).toMatchObject({ quiz: 'q1', started: 2, answered: 2, completed: 1, seconds: 120 });
 		expect(q.score).toBeCloseTo(0.8);
+	});
+
+	it('sums the microphone per placement', () => {
+		expect(buildReport(events).speech).toEqual([
+			{ where: 'book', people: 1, heard: 1, recorded: 0, nothing: 0, refused: 1, ok: 1 }
+		]);
 	});
 
 	it('narrows to a date range, and lists every day in it', () => {

@@ -249,6 +249,24 @@ export type QuizRow = {
 
 export type EventRow = { name: string; events: number; people: number };
 
+/** The "Say it" microphone (speech_tried), per placement: where it sits, who tried, how it went. */
+export type SpeechRow = {
+	/** repeat, dictation, book, flashcard, bookcards. */
+	where: string;
+	/** People who tapped the microphone. */
+	people: number;
+	/** Attempts that came back with words (the browser understood speech). */
+	heard: number;
+	/** Attempts recorded for playback only (no recognition in that browser). */
+	recorded: number;
+	/** Attempts where nothing was captured. */
+	nothing: number;
+	/** Taps refused: the microphone was blocked, missing or the browser cannot record. */
+	refused: number;
+	/** Of the heard attempts, how many landed every word or nearly (band all/nearly). */
+	ok: number;
+};
+
 export type Report = {
 	from: string;
 	to: string;
@@ -264,6 +282,8 @@ export type Report = {
 	stages: { stage: string; people: number; downloaded: number; completed: number }[];
 	busiest: Person[];
 	byEvent: EventRow[];
+	/** The microphone, per placement; empty before the control shipped (2026-12-11). */
+	speech: SpeechRow[];
 	/** Share of all events sent by the three busiest people, 0–1. */
 	topThreeShare: number;
 	/** Events labelled "direct" although the same person arrived from a known source that day. */
@@ -346,6 +366,7 @@ export function buildReport(
 		return v;
 	};
 	const eventTally = new Map<string, { events: number; people: Set<string> }>();
+	const speechTally = new Map<string, { people: Set<string>; heard: number; recorded: number; nothing: number; refused: number; ok: number }>();
 	let drifted = 0;
 	let sourced = 0;
 
@@ -367,6 +388,20 @@ export function buildReport(
 			if (!row) eventTally.set(e.name, (row = { events: 0, people: new Set() }));
 			row.events++;
 			row.people.add(id);
+
+			if (e.name === 'speech_tried') {
+				const where = e.p.where || '?';
+				let sp = speechTally.get(where);
+				if (!sp) speechTally.set(where, (sp = { people: new Set(), heard: 0, recorded: 0, nothing: 0, refused: 0, ok: 0 }));
+				sp.people.add(id);
+				const how = e.p.how;
+				if (how === 'heard') {
+					sp.heard++;
+					if (e.p.band === 'all' || e.p.band === 'nearly') sp.ok++;
+				} else if (how === 'recorded') sp.recorded++;
+				else if (how === 'nothing') sp.nothing++;
+				else sp.refused++;
+			}
 
 			const quiz = e.p.quiz;
 			if (!quiz) continue;
@@ -487,6 +522,9 @@ export function buildReport(
 		byEvent: [...eventTally]
 			.map(([name, v]) => ({ name, events: v.events, people: v.people.size }))
 			.sort((a, b) => b.events - a.events),
+		speech: [...speechTally]
+			.map(([where, v]) => ({ where, people: v.people.size, heard: v.heard, recorded: v.recorded, nothing: v.nothing, refused: v.refused, ok: v.ok }))
+			.sort((a, b) => b.people - a.people),
 		topThreeShare: events ? busiest.slice(0, 3).reduce((s, p) => s + p.events, 0) / events : 0,
 		sourceDrift: { drifted, of: sourced },
 		monthlyPace,

@@ -18,6 +18,7 @@
 	import Burst from '../Burst.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
+	import SayIt from '../SayIt.svelte';
 	import { checkWritten, chooseOptions, clearsNeeded, fullForm, genderRule, isWeak } from '$lib/domain/flashcards';
 	import { GENDER_COLORS } from '$lib/domain/gender';
 	import { forSpeech } from '$lib/domain/spoken';
@@ -635,6 +636,7 @@
 						{#if current.article}<span class="article">{current.article}</span>{/if}
 						<span class="de">{current.de}</span>
 						<SpeakButton text={forSpeech(target)} {locale} />
+						<SayIt compact text={forSpeech(target)} {locale} where="flashcard" />
 					</p>
 					{#if current.plural}
 						<p class="plural" lang={locale}>Plural: <strong>{current.plural}</strong></p>

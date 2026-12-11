@@ -31,6 +31,16 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-11",
+    title: "Say it: word-by-word speaking feedback, everywhere German is shown",
+    items: [
+      "Tap the microphone beside a line and say it. Where your browser understands speech (Chrome, Edge, partly Safari), each word you said comes back marked: plain if it landed, underlined if it came out differently. Tap any word to hear it alone.",
+      "Your attempt is also recorded, so you can hear the model and then yourself, back to back. This works in every browser, needs no speech recognition, and the recording never leaves your device.",
+      "The microphone is now on dictation lines after the check, on every line of the book dialogues, on the flashcards and in the repeat-aloud exercises. Numbers you say as digits count, and words the recognizer runs together are still matched.",
+      "Nothing is sent to us and nothing is paid for: it all runs in your browser. See the privacy notice, section 5.",
+    ],
+  },
+  {
     date: "2026-12-09",
     title: "Old documents typed out, and every quick check in German",
     banner: {

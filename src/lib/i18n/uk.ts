@@ -1623,10 +1623,6 @@ export const UK: Record<string, string> = {
 		"Попрацюй над цим наступного разу",
 	"Saved. Your next speaking or writing exercise will quietly bring one or two of them back.":
 		"Збережено. Твоя наступна вправа з говоріння чи письма непомітно поверне одне-два з цього.",
-	"— close enough.":
-		": достатньо близько.",
-	"— try once more.":
-		": спробуй ще раз.",
 	"Go again":
 		"Ще раз",
 	"Phrase {i} of {n}":
@@ -1635,12 +1631,6 @@ export const UK: Record<string, string> = {
 		"Слухаю…",
 	"Say it":
 		"Скажи це",
-	"close enough":
-		"достатньо близько",
-	"try once more":
-		"спробуй ще раз",
-	"Speech recognition isn't available in this browser — say the phrase out loud and move on when you're happy with it.":
-		"Розпізнавання мовлення в цьому браузері недоступне: скажи фразу вголос і йди далі, коли результат тебе влаштовує.",
 	"Exercise sections":
 		"Розділи вправи",
 	"Previous section":
@@ -3675,4 +3665,35 @@ export const UK: Record<string, string> = {
 		"Спершу виберіть зірки.",
 	"Feedback":
 		"Відгук",
+	// Say it (speaking control)
+	"Say it again":
+		"Скажи ще раз",
+	"Heard":
+		"Почуто",
+	"Tap a word to hear it alone.":
+		"Торкнись слова, щоб почути його окремо.",
+	"Hear the model":
+		"Послухати зразок",
+	"Hear yourself":
+		"Послухати себе",
+	"The microphone is blocked. Allow it in your browser to practise speaking.":
+		"Мікрофон заблоковано. Дозволь його в браузері, щоб тренувати мовлення.",
+	"No microphone here.":
+		"Тут немає мікрофона.",
+	"This browser cannot record. Say the line out loud and move on.":
+		"Цей браузер не може записувати. Скажи речення вголос і йди далі.",
+	"This browser has no speech recognition. Compare yourself with the model.":
+		"Цей браузер не розпізнає мовлення. Порівняй себе зі зразком.",
+	"Nothing heard. Speak closer to the microphone, a little louder.":
+		"Нічого не почуто. Говори ближче до мікрофона й трохи гучніше.",
+	"Every word landed.":
+		"Кожне слово на місці.",
+	"Nearly. The marked words came out differently.":
+		"Майже. Позначені слова прозвучали інакше.",
+	"The marked words once more, slowly.":
+		"Позначені слова ще раз, повільно.",
+	"That was a different sentence. Hear it again.":
+		"Це було інше речення. Послухай його ще раз.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
+		"Мікрофон біля рядка чи картки слова слухає, поки ти говориш. Якщо браузер розуміє мовлення, слова повертаються позначеними: звичайні, якщо вдалися, підкреслені, якщо прозвучали інакше; кожне можна почути окремо дотиком. Твою спробу також записано, тож можна послухати зразок, а потім себе. Нічого не залишає твій пристрій.",
 };

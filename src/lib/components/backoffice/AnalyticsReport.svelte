@@ -432,6 +432,47 @@
 			{/if}
 		</section>
 
+		<section aria-labelledby="speech-head">
+			<h2 id="speech-head">The microphone (Say it)</h2>
+			<p class="muted">
+				Who tapped "Say it", per place it sits, and what came back. "Understood" means the browser turned the words into
+				text and marked them; "recorded only" is a browser without speech recognition, where the learner compares
+				their own recording with the model. "Landed" counts understood attempts with every word or nearly all right.
+			</p>
+			{#if report.speech.length}
+				<div class="table-wrap">
+					<table class="narrow">
+						<thead>
+							<tr>
+								<th scope="col">Where</th>
+								<th scope="col" class="end">People</th>
+								<th scope="col" class="end">Understood</th>
+								<th scope="col" class="end">Landed</th>
+								<th scope="col" class="end">Recorded only</th>
+								<th scope="col" class="end">Nothing heard</th>
+								<th scope="col" class="end">Refused</th>
+							</tr>
+						</thead>
+						<tbody>
+							{#each report.speech as s (s.where)}
+								<tr>
+									<th scope="row">{s.where}</th>
+									<td class="tnum end">{s.people}</td>
+									<td class="tnum end">{s.heard}</td>
+									<td class="tnum end">{s.ok}</td>
+									<td class="tnum end">{s.recorded}</td>
+									<td class="tnum end">{s.nothing}</td>
+									<td class="tnum end">{s.refused}</td>
+								</tr>
+							{/each}
+						</tbody>
+					</table>
+				</div>
+			{:else}
+				<p class="muted">Nobody tapped the microphone in this range. The control shipped on 11 December 2026.</p>
+			{/if}
+		</section>
+
 		<section aria-labelledby="stage-head">
 			<h2 id="stage-head">Passing by, or learning?</h2>
 			<p class="muted">How many exercises the visitor's browser had already finished, at their last event of the day.</p>

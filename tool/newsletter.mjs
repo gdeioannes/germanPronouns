@@ -12,6 +12,8 @@
 //                                            (it must be a contact in Brevo)
 //   node tool/newsletter.mjs --send --expect 12   really sends to the list, but only if
 //                                            the list has exactly that many subscribers
+//   node tool/newsletter.mjs --schedule 60 --expect 12   the same, but Brevo sends it in
+//                                            60 minutes (cancel it in Brevo until then)
 //
 // The issue is src/lib/content/changelog.ts, which is already written for
 // learners. The first FULL entries of the period (the highlighted ones, then
@@ -304,7 +306,7 @@ if (!process.env.BREVO_API_KEY) {
 
 // A real send names how many people it expects to reach, and stops before
 // anything is created if the list says otherwise.
-if (flag('--send')) {
+if (flag('--send') || flag('--schedule')) {
 	const list = await brevo(`/contacts/lists/${LIST_ID}`);
 	const n = list.uniqueSubscribers ?? list.totalSubscribers;
 	console.log(`List #${LIST_ID} "${list.name}": ${n} subscriber(s).`);
@@ -314,6 +316,13 @@ if (flag('--send')) {
 	}
 }
 
+const minutes = Number(value('--schedule'));
+if (flag('--schedule') && !(minutes >= 5)) {
+	console.error('--schedule needs the minutes from now, 5 or more.');
+	process.exit(1);
+}
+const scheduledAt = flag('--schedule') ? new Date(Date.now() + minutes * 60_000).toISOString() : undefined;
+
 const campaign = await brevo('/emailCampaigns', {
 	name: issue ? issue.name : `Weekly update ${iso(new Date())}`,
 	subject,
@@ -321,9 +330,15 @@ const campaign = await brevo('/emailCampaigns', {
 	sender: SENDER,
 	replyTo: SENDER.email,
 	htmlContent: html,
-	recipients: { listIds: [LIST_ID] }
+	recipients: { listIds: [LIST_ID] },
+	// With a time, Brevo holds the campaign and sends it then.
+	...(scheduledAt ? { scheduledAt } : {})
 });
-console.log(`Created in Brevo as a draft: campaign #${campaign.id}. Marketing → Campaigns.`);
+console.log(
+	scheduledAt
+		? `Scheduled in Brevo: campaign #${campaign.id} goes to list #${LIST_ID} at ${scheduledAt}. Cancel it under Marketing → Campaigns.`
+		: `Created in Brevo as a draft: campaign #${campaign.id}. Marketing → Campaigns.`
+);
 
 const testTo = value('--test');
 if (testTo) {

@@ -1081,10 +1081,6 @@ export const AR: Record<string, string> = {
 		"اعمل على هذه في المرة القادمة",
 	"Saved. Your next speaking or writing exercise will quietly bring one or two of them back.":
 		"حُفظ. تمرين الكلام أو الكتابة القادم سيعيد واحدًا أو اثنين منها بهدوء.",
-	"— close enough.":
-		"، قريب بما يكفي.",
-	"— try once more.":
-		"، حاول مرة أخرى.",
 	"Go again":
 		"مرة أخرى",
 	"Phrase {i} of {n}":
@@ -1093,12 +1089,6 @@ export const AR: Record<string, string> = {
 		"أستمع…",
 	"Say it":
 		"قلها",
-	"close enough":
-		"قريب بما يكفي",
-	"try once more":
-		"حاول مرة أخرى",
-	"Speech recognition isn't available in this browser — say the phrase out loud and move on when you're happy with it.":
-		"التعرّف على الكلام غير متوفر في هذا المتصفح. قل العبارة بصوت عالٍ وانتقل حين ترضى عنها.",
 	"Exercise sections":
 		"أقسام التمرين",
 	"Previous section":
@@ -3673,4 +3663,35 @@ export const AR: Record<string, string> = {
 		"اختر النجوم أولًا.",
 	"Feedback":
 		"رأيك",
+	// Say it (speaking control)
+	"Say it again":
+		"قلها مرة أخرى",
+	"Heard":
+		"ما سُمع",
+	"Tap a word to hear it alone.":
+		"اضغط على كلمة لتسمعها وحدها.",
+	"Hear the model":
+		"اسمع النموذج",
+	"Hear yourself":
+		"اسمع نفسك",
+	"The microphone is blocked. Allow it in your browser to practise speaking.":
+		"الميكروفون محظور. اسمح به في متصفحك لتتدرب على الكلام.",
+	"No microphone here.":
+		"لا يوجد ميكروفون هنا.",
+	"This browser cannot record. Say the line out loud and move on.":
+		"هذا المتصفح لا يمكنه التسجيل. قل الجملة بصوت عالٍ وتابع.",
+	"This browser has no speech recognition. Compare yourself with the model.":
+		"هذا المتصفح لا يتعرف على الكلام. قارن نفسك بالنموذج.",
+	"Nothing heard. Speak closer to the microphone, a little louder.":
+		"لم يُسمع شيء. تحدث أقرب إلى الميكروفون وبصوت أعلى قليلًا.",
+	"Every word landed.":
+		"كل كلمة وصلت.",
+	"Nearly. The marked words came out differently.":
+		"تقريبًا. الكلمات المعلَّمة خرجت مختلفة.",
+	"The marked words once more, slowly.":
+		"الكلمات المعلَّمة مرة أخرى، ببطء.",
+	"That was a different sentence. Hear it again.":
+		"كانت هذه جملة مختلفة. اسمعها مرة أخرى.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
+		"الميكروفون بجانب السطر أو بطاقة الكلمة يستمع إليك وأنت تقول الجملة. إذا كان متصفحك يفهم الكلام، تعود الكلمات معلَّمة: عادية إذا وصلت، ومسطَّرة إذا خرجت مختلفة، وكل كلمة تُنطق وحدها عند الضغط عليها. تُسجَّل محاولتك أيضًا، فتسمع النموذج ثم نفسك. لا شيء يخرج من جهازك.",
 };

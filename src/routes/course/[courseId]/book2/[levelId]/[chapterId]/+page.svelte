@@ -10,6 +10,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
 	import SpeakButton from '$lib/components/SpeakButton.svelte';
+	import SayIt from '$lib/components/SayIt.svelte';
 	import CheckExercise from '$lib/components/book2/CheckExercise.svelte';
 	import WordCards from '$lib/components/book2/WordCards.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
@@ -284,6 +285,7 @@
 						<p>
 							<span>{@html rich(l.de)}</span>
 							<SpeakButton text={plain(l.de)} locale="de-DE" label="Listen to this line" voice={lineVoices[j]} />
+							<SayIt compact text={plain(l.de)} locale="de-DE" voice={lineVoices[j]} {german} where="book" />
 						</p>
 					</div>
 				{/each}

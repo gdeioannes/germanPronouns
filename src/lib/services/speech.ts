@@ -504,3 +504,65 @@ export const tts: TtsProvider = new ChainedTtsProvider(
 	() => offlineOnly
 );
 export const stt: SttProvider = new WebSttProvider();
+
+// ---------------------------------------------------------------------------
+// Recording the learner (shadowing)
+// ---------------------------------------------------------------------------
+
+/** Why a recording could not start. */
+export type RecordRefusal = 'denied' | 'none' | 'unsupported';
+
+export interface Recorder {
+	/** Stops the microphone and hands back the clip; null when nothing was captured. */
+	stop(): Promise<Blob | null>;
+}
+
+/**
+ * Opens the microphone and records until stop(). The clip never leaves the
+ * device: it is held in memory for playback and dropped with the next attempt.
+ * Works wherever MediaRecorder does (every current browser, iOS 14.3 up), so
+ * a learner whose browser has no speech recognition can still hear themself
+ * against the model.
+ */
+export async function startRecording(): Promise<Recorder | RecordRefusal> {
+	if (
+		typeof navigator === 'undefined' ||
+		!navigator.mediaDevices?.getUserMedia ||
+		typeof MediaRecorder === 'undefined'
+	) {
+		return 'unsupported';
+	}
+	let stream: MediaStream;
+	try {
+		stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+	} catch (e) {
+		const name = (e as { name?: string })?.name ?? '';
+		if (name === 'NotAllowedError' || name === 'SecurityError') return 'denied';
+		if (name === 'NotFoundError' || name === 'OverconstrainedError') return 'none';
+		return 'unsupported';
+	}
+	const chunks: Blob[] = [];
+	let recorder: MediaRecorder;
+	try {
+		recorder = new MediaRecorder(stream);
+	} catch {
+		stream.getTracks().forEach((t) => t.stop());
+		return 'unsupported';
+	}
+	recorder.ondataavailable = (e) => {
+		if (e.data.size) chunks.push(e.data);
+	};
+	const stopped = new Promise<void>((resolve) => {
+		recorder.onstop = () => resolve();
+		recorder.onerror = () => resolve();
+	});
+	recorder.start();
+	return {
+		async stop() {
+			if (recorder.state !== 'inactive') recorder.stop();
+			await stopped;
+			stream.getTracks().forEach((t) => t.stop());
+			return chunks.length ? new Blob(chunks, { type: recorder.mimeType || 'audio/webm' }) : null;
+		}
+	};
+}

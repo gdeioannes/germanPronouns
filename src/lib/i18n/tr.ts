@@ -1331,10 +1331,6 @@ export const TR: Record<string, string> = {
 		"Bir dahaki sefere bunlara çalış",
 	"Saved. Your next speaking or writing exercise will quietly bring one or two of them back.":
 		"Kaydedildi. Sonraki konuşma ya da yazma alıştırman bunlardan birini ikisini sessizce geri getirecek.",
-	"— close enough.":
-		", yeterince yakın.",
-	"— try once more.":
-		", bir kez daha dene.",
 	"Go again":
 		"Tekrar",
 	"Phrase {i} of {n}":
@@ -1343,12 +1339,6 @@ export const TR: Record<string, string> = {
 		"Dinleniyor…",
 	"Say it":
 		"Söyle",
-	"close enough":
-		"yeterince yakın",
-	"try once more":
-		"bir kez daha dene",
-	"Speech recognition isn't available in this browser — say the phrase out loud and move on when you're happy with it.":
-		"Bu tarayıcıda konuşma tanıma yok. İfadeyi yüksek sesle söyle ve memnun olunca devam et.",
 	"Exercise sections":
 		"Alıştırma bölümleri",
 	"Previous section":
@@ -3392,4 +3382,35 @@ export const TR: Record<string, string> = {
 		"Önce yıldızları seç.",
 	"Feedback":
 		"Geri bildirim",
+	// Say it (speaking control)
+	"Say it again":
+		"Tekrar söyle",
+	"Heard":
+		"Duyulan",
+	"Tap a word to hear it alone.":
+		"Tek başına dinlemek için bir kelimeye dokun.",
+	"Hear the model":
+		"Örneği dinle",
+	"Hear yourself":
+		"Kendini dinle",
+	"The microphone is blocked. Allow it in your browser to practise speaking.":
+		"Mikrofon engelli. Konuşma alıştırması için tarayıcında izin ver.",
+	"No microphone here.":
+		"Burada mikrofon yok.",
+	"This browser cannot record. Say the line out loud and move on.":
+		"Bu tarayıcı kayıt yapamıyor. Cümleyi yüksek sesle söyle ve devam et.",
+	"This browser has no speech recognition. Compare yourself with the model.":
+		"Bu tarayıcıda konuşma tanıma yok. Kendini örnekle karşılaştır.",
+	"Nothing heard. Speak closer to the microphone, a little louder.":
+		"Hiçbir şey duyulmadı. Mikrofona daha yakın ve biraz daha yüksek sesle konuş.",
+	"Every word landed.":
+		"Her kelime yerine oturdu.",
+	"Nearly. The marked words came out differently.":
+		"Neredeyse. İşaretli kelimeler farklı çıktı.",
+	"The marked words once more, slowly.":
+		"İşaretli kelimeleri bir kez daha, yavaşça.",
+	"That was a different sentence. Hear it again.":
+		"Bu başka bir cümleydi. Tekrar dinle.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
+		"Bir satırın veya kelime kartının yanındaki mikrofon, sen söylerken dinler. Tarayıcın konuşmayı anlıyorsa kelimeler işaretli geri gelir: yerine oturanlar düz, farklı çıkanlar altı çizili; her birine dokununca tek başına çalınır. Denemen ayrıca kaydedilir, böylece önce örneği, sonra kendini dinleyebilirsin. Hiçbir şey cihazından çıkmaz.",
 };

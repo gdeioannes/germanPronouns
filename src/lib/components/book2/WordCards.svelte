@@ -8,6 +8,7 @@
 	import { onMount } from 'svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '$lib/components/SpeakButton.svelte';
+	import SayIt from '$lib/components/SayIt.svelte';
 	import { storage } from '$lib/services/storage';
 	import { tts } from '$lib/services/speech';
 	import { dueWords, learntCount, parseBoxes, review, wordsKey, type WordBoxes } from '$lib/domain/bookStudy';
@@ -86,6 +87,7 @@
 					{#if article(card.de)}<b class="art {article(card.de)}">{article(card.de)}</b>{/if}
 					{bare(card.de)}
 					<SpeakButton text={forSpeech(card.de)} locale="de-DE" label="Listen to {card.de}" />
+					<SayIt compact text={forSpeech(card.de)} locale="de-DE" {german} where="bookcards" />
 				</p>
 				{#if plural(card.pl)}<p class="pl" lang="de">{plural(card.pl)}</p>{/if}
 			{/if}
