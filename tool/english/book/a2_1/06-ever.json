@@ -1,0 +1,1577 @@
+{
+	"id": "ever",
+	"n": 6,
+	"title": "Have you ever …?",
+	"subtitle": "El presente perfecto con ever y never, y con already, yet y just",
+	"world": "Yellowstone National Park, Wyoming",
+	"accent": "mustard",
+	"quiz": "en_a2_1_perfect_ever_never",
+	"listenQuiz": "en_a2_1_listen_picnic",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Wild animals · Visiting a park · Trips",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_parks",
+				"for": "Carol and the national parks",
+				"note": "Otro texto sobre parques nacionales: lee y contesta las preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_perfect_ever_never",
+				"for": "Have you ever …? I have never …",
+				"note": "Elige have o has y el participio que va en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_perfect_already_yet_just",
+				"for": "Already, yet, just",
+				"note": "Elige already, yet o just y ponlo en su sitio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_picnic",
+				"for": "A phone call about a picnic",
+				"note": "Una llamada con el pronóstico del tiempo: vuelve a oírla y apunta los datos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_perfect_ever_never",
+				"for": "Exercises 1 to 4 · Have you ever?",
+				"note": "Más frases con ever y never, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_perfect_already_yet_just",
+				"for": "Exercises 6 and 7 · Already, yet, just",
+				"note": "Más frases con already, yet y just."
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "Have you ever …?",
+				"note": "Habla con una IA: pregúntale y contéstale qué has hecho alguna vez."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un gran parque nacional: animales, naturaleza y lo que se hace en una visita. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Wild animals and nature · animales y naturaleza",
+				"items": [
+					{
+						"de": "geyser",
+						"en": "géiser",
+						"image": "enb_geyser"
+					},
+					{
+						"de": "canyon",
+						"en": "cañón"
+					},
+					{
+						"de": "antler",
+						"en": "cornamenta, asta",
+						"image": "enb_antler"
+					},
+					{
+						"de": "wildlife",
+						"en": "fauna silvestre"
+					},
+					{
+						"de": "bison",
+						"en": "bisonte",
+						"image": "enb_bison"
+					},
+					{
+						"de": "elk",
+						"en": "wapití (alce americano)",
+						"image": "enb_elk"
+					},
+					{
+						"de": "wolf",
+						"en": "lobo",
+						"image": "enb_wolf"
+					},
+					{
+						"de": "deer",
+						"en": "venado",
+						"image": "enb_deer"
+					},
+					{
+						"de": "coyote",
+						"en": "coyote",
+						"image": "enb_coyote"
+					},
+					{
+						"de": "chipmunk",
+						"en": "ardilla listada",
+						"image": "enb_chipmunk"
+					},
+					{
+						"de": "trout",
+						"en": "trucha",
+						"image": "enb_trout"
+					},
+					{
+						"de": "meadow",
+						"en": "pradera",
+						"image": "bk_wiese"
+					},
+					{
+						"de": "cave",
+						"en": "cueva",
+						"image": "enb_cave"
+					}
+				]
+			},
+			{
+				"title": "Visiting a park · visitar un parque",
+				"items": [
+					{
+						"de": "national park",
+						"en": "parque nacional"
+					},
+					{
+						"de": "visitor center",
+						"en": "centro de visitantes",
+						"image": "enb_visitor_center"
+					},
+					{
+						"de": "campsite",
+						"en": "sitio para acampar",
+						"image": "enb_campground"
+					},
+					{
+						"de": "picnic area",
+						"en": "zona de picnic"
+					},
+					{
+						"de": "hiking boots",
+						"en": "botas de montaña",
+						"image": "enb_hiking_boots"
+					},
+					{
+						"de": "trail mix",
+						"en": "mezcla de frutos secos",
+						"image": "enb_trail_mix"
+					},
+					{
+						"de": "brochure",
+						"en": "folleto",
+						"image": "enb_brochure"
+					},
+					{
+						"de": "guidebook",
+						"en": "guía de viaje",
+						"image": "enb_guidebook"
+					}
+				]
+			},
+			{
+				"title": "Trips and adventures · viajes y aventuras",
+				"items": [
+					{
+						"de": "trip",
+						"en": "viaje"
+					},
+					{
+						"de": "vacation",
+						"en": "vacaciones"
+					},
+					{
+						"de": "adventure",
+						"en": "aventura"
+					},
+					{
+						"de": "experience",
+						"en": "experiencia"
+					},
+					{
+						"de": "journey",
+						"en": "travesía"
+					},
+					{
+						"de": "scenery",
+						"en": "paisaje"
+					},
+					{
+						"de": "destination",
+						"en": "destino"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Have you ever been to Alaska? ",
+				"en": " ¿Has estado alguna vez en Alaska?"
+			},
+			{
+				"de": "Yes, I have. · No, I haven’t. ",
+				"en": " Sí, he estado. · No, no he estado."
+			},
+			{
+				"de": "I’ve never seen a bear. ",
+				"en": " Nunca he visto un oso."
+			},
+			{
+				"de": "She has been to Utah. ",
+				"en": " Ella ha estado en Utah."
+			},
+			{
+				"de": "We’ve already eaten. ",
+				"en": " Ya comimos."
+			},
+			{
+				"de": "Have you eaten yet? · Not yet. ",
+				"en": " ¿Ya comiste? · Todavía no."
+			},
+			{
+				"de": "I’ve just arrived. ",
+				"en": " Acabo de llegar."
+			},
+			{
+				"de": "Have you ever camped? ",
+				"en": " ¿Has acampado alguna vez?"
+			},
+			{
+				"de": "It’s my first time. ",
+				"en": " Es mi primera vez."
+			},
+			{
+				"de": "Stay far from the animals. ",
+				"en": " Mantente lejos de los animales."
+			},
+			{
+				"de": "We have been here three times. ",
+				"en": " Hemos estado aquí tres veces."
+			},
+			{
+				"de": "Let’s hike the trail. ",
+				"en": " Hagamos la caminata por el sendero."
+			}
+		],
+		"more": "Also in the park · también en el parque"
+	},
+	"opener": {
+		"photo": "b2en21_ever_opener",
+		"caption": "A very big hot spring in a national park.",
+		"questions": [
+			"Is there any steam?",
+			"Are there trees?",
+			"What color is the water?"
+		],
+		"fact": "La Grand Prismatic Spring es la fuente termal más grande de Yellowstone: mide unos 370 pies (113 metros) de ancho. El agua del centro es azul; los anillos amarillos y naranjas de la orilla son colonias de bacterias que viven en el agua caliente. Yellowstone se creó en 1872 y suele considerarse el primer parque nacional del mundo.",
+		"en": {
+			"caption": "Una fuente termal muy grande en un parque nacional.",
+			"questions": [
+				"¿Hay vapor?",
+				"¿Hay árboles?",
+				"¿De qué color es el agua?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cloud",
+				"x": 62,
+				"y": 19,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "ridge",
+				"x": 55,
+				"y": 28,
+				"en": "cresta, loma"
+			},
+			{
+				"de": "forest",
+				"x": 20,
+				"y": 36,
+				"en": "bosque",
+				"image": "cpd_wald"
+			},
+			{
+				"de": "steam",
+				"x": 6,
+				"y": 46,
+				"en": "vapor"
+			},
+			{
+				"de": "visitor",
+				"x": 6,
+				"y": 52,
+				"en": "visitante"
+			},
+			{
+				"de": "boardwalk",
+				"x": 26,
+				"y": 54,
+				"en": "pasarela de madera",
+				"image": "enb_boardwalk"
+			},
+			{
+				"de": "hot spring",
+				"x": 22,
+				"y": 63,
+				"en": "fuente termal"
+			},
+			{
+				"de": "bacteria",
+				"x": 52,
+				"y": 66,
+				"en": "bacterias"
+			},
+			{
+				"de": "ground",
+				"x": 49,
+				"y": 80,
+				"en": "suelo"
+			},
+			{
+				"de": "pine",
+				"x": 65,
+				"y": 80,
+				"en": "pino",
+				"image": "kiefer"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ten times in Yellowstone",
+		"intro": "Ana, Tom y Ben llegan a Yellowstone. Tom dice que ya ha estado allí diez veces, pero Ben sabe la verdad, y un bisonte aparece en el camino.",
+		"photos": [
+			{
+				"photo": "b2en21_ever_read1",
+				"caption": "A bison in Yellowstone."
+			},
+			{
+				"photo": "b2en21_ever_read2",
+				"caption": "A waterfall in a canyon in Yellowstone."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "I’ve never been to Yellowstone. Have you, Tom?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, I have. I’ve been here ten times!"
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, you’ve never been here. You’ve only seen photos."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. But I’ve seen a lot of photos."
+			},
+			{
+				"who": "Ana",
+				"de": "Look! A bison, on the road!"
+			},
+			{
+				"who": "Tom",
+				"de": "Have you ever seen a bison, Ana?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, I haven’t. It’s very big!"
+			},
+			{
+				"who": "Ben",
+				"de": "Stay in the car. It’s going to cross the road."
+			},
+			{
+				"who": "Tom",
+				"de": "I’ve never been so close to a bison."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, your window is open!"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no! Window up, window up!"
+			},
+			{
+				"who": "Ranger",
+				"de": "Good morning! Have you been to the Grand Prismatic Spring yet?"
+			},
+			{
+				"who": "Ana",
+				"de": "Not yet. We’ve just arrived."
+			},
+			{
+				"who": "Ranger",
+				"de": "Go now. The colors are beautiful. And please stay far from the bison."
+			},
+			{
+				"who": "Tom",
+				"de": "OK. I’ve never been here before. I’m sorry."
+			},
+			{
+				"who": "Ben",
+				"de": "Welcome to Yellowstone, Tom!"
+			}
+		],
+		"en": "Ana: Nunca he estado en Yellowstone. ¿Y tú, Tom? · Tom: Sí. ¡He estado aquí diez veces! · Ben: Tom, tú nunca has estado aquí. Solo has visto fotos. · Tom: Bueno, bueno. Pero he visto muchas fotos. · Ana: ¡Mira! ¡Un bisonte, en el camino! · Tom: ¿Has visto alguna vez un bisonte, Ana? · Ana: No. ¡Es muy grande! · Ben: Quédate en el carro. Va a cruzar el camino. · Tom: Nunca he estado tan cerca de un bisonte. · Ana: ¡Tom, tu ventana está abierta! · Tom: ¡Ay, no! ¡Ventana arriba, ventana arriba! · Guardabosque: ¡Buenos días! ¿Ya han estado en la Grand Prismatic Spring? · Ana: Todavía no. Acabamos de llegar. · Guardabosque: Vayan ahora. Los colores son preciosos. Y por favor, manténganse lejos del bisonte. · Tom: Está bien. Nunca he estado aquí antes. Lo siento. · Ben: ¡Bienvenido a Yellowstone, Tom!",
+		"fact": "En Yellowstone las reglas son estrictas: hay que mantenerse al menos a 25 yardas (23 metros) de los bisontes y los alces, y a 100 yardas (91 metros) de los osos y los lobos. Los bisontes parecen tranquilos, pero son salvajes y peligrosos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana has never been to",
+						"options": [
+							"Yellowstone",
+							"Alaska"
+						],
+						"after": ".",
+						"answer": "Yellowstone"
+					},
+					{
+						"before": "Tom says he has been here",
+						"options": [
+							"ten times",
+							"two times"
+						],
+						"after": ".",
+						"answer": "ten times"
+					},
+					{
+						"before": "The bison is on the",
+						"options": [
+							"road",
+							"lake"
+						],
+						"after": ".",
+						"answer": "road"
+					},
+					{
+						"before": "Tom’s window is",
+						"options": [
+							"open",
+							"closed"
+						],
+						"after": ".",
+						"answer": "open"
+					},
+					{
+						"before": "The ranger asks about the",
+						"options": [
+							"Grand Prismatic Spring",
+							"visitor center"
+						],
+						"after": ".",
+						"answer": "Grand Prismatic Spring"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona con lo que dice el texto de ella.",
+				"kind": "match",
+				"left": [
+					"Ana",
+					"Tom",
+					"Ben",
+					"The ranger"
+				],
+				"right": [
+					"knows Tom has only seen photos",
+					"says “No, I haven’t.”",
+					"asks about the Grand Prismatic Spring",
+					"says he has been here ten times"
+				],
+				"answers": [
+					1,
+					3,
+					0,
+					2
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Have you ever …?",
+			"subheading": "El presente perfecto: have o has + participio, con ever y never",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Have / has + been, seen, eaten",
+					"head": [
+						{
+							"text": "quién"
+						},
+						{
+							"text": "have / has"
+						},
+						{
+							"text": "participio"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"I, you, we, they",
+							"*have*",
+							"been",
+							"I’ve been to Yellowstone."
+						],
+						[
+							"he, she, it",
+							"*has*",
+							"seen",
+							"She has seen a bison."
+						],
+						[
+							"(no)",
+							"*haven’t* · *hasn’t*",
+							"eaten",
+							"We haven’t eaten."
+						],
+						[
+							"(?)",
+							"*Have* · *Has* + sujeto",
+							"visited",
+							"Have you visited the park?"
+						]
+					],
+					"note": "Sirve para hablar de lo que has vivido hasta hoy, sin decir cuándo. Se contrae: *I’ve*, *she’s*, *haven’t*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Three forms of the verb",
+					"rows": [
+						{
+							"a": "walk → walked → *walked*",
+							"b": "caminar (regular: igual que el pasado)"
+						},
+						{
+							"a": "visit → visited → *visited*",
+							"b": "visitar"
+						},
+						{
+							"a": "be → was → *been*",
+							"b": "ser, estar"
+						},
+						{
+							"a": "see → saw → *seen*",
+							"b": "ver"
+						},
+						{
+							"a": "eat → ate → *eaten*",
+							"b": "comer"
+						},
+						{
+							"a": "do → did → *done*",
+							"b": "hacer"
+						},
+						{
+							"a": "take → took → *taken*",
+							"b": "tomar, llevar"
+						},
+						{
+							"a": "have · buy · find → *had · bought · found*",
+							"b": "igual que el pasado"
+						}
+					],
+					"note": "Los regulares terminan en -ed, como el pasado. Los irregulares hay que aprenderlos; *had*, *bought* y *found* ya los conoces."
+				},
+				{
+					"kind": "slots",
+					"title": "Ever and never",
+					"head": [
+						"pregunta / frase",
+						"ever / never",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Have you"
+								},
+								{
+									"de": "ever"
+								},
+								{
+									"de": "seen a bear?"
+								}
+							],
+							"en": "¿Has visto alguna vez un oso?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Has she"
+								},
+								{
+									"de": "ever"
+								},
+								{
+									"de": "been to Alaska?"
+								}
+							],
+							"en": "¿Ha estado alguna vez en Alaska?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I have"
+								},
+								{
+									"de": "never"
+								},
+								{
+									"de": "seen a bear."
+								}
+							],
+							"en": "Nunca he visto un oso."
+						},
+						{
+							"cells": [
+								{
+									"de": "No, she"
+								},
+								{
+									"de": "hasn’t"
+								},
+								{
+									"de": "."
+								}
+							],
+							"en": "No, no ha estado. (respuesta corta)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nunca dos negaciones",
+					"text": "*Never* ya es negativo: **I have never seen** (no *I haven’t never seen*). Y si dices cuándo pasó (*yesterday*, *last year*), usa el pasado: **I saw it yesterday**, no *I have seen it yesterday*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "never been to Alaska.",
+						"answer": "have"
+					},
+					{
+						"before": "She",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "seen a bear.",
+						"answer": "has"
+					},
+					{
+						"before": "Have you ever",
+						"options": [
+							"seen",
+							"saw"
+						],
+						"after": "a bison?",
+						"answer": "seen"
+					},
+					{
+						"before": "She has",
+						"options": [
+							"visited",
+							"visit"
+						],
+						"after": "Yellowstone.",
+						"answer": "visited"
+					},
+					{
+						"before": "We have never",
+						"options": [
+							"eaten",
+							"ate"
+						],
+						"after": "trout.",
+						"answer": "eaten"
+					},
+					{
+						"before": "I have",
+						"options": [
+							"never",
+							"ever"
+						],
+						"after": "been to Texas.",
+						"answer": "never"
+					}
+				]
+			},
+			"fact": "Yellowstone se creó en 1872 y suele considerarse el primer parque nacional del mundo. Hoy Estados Unidos tiene más de 60 parques nacionales; mucha gente colecciona sellos de cada uno."
+		},
+		{
+			"heading": "Already, yet, just",
+			"subheading": "Ya, todavía no y acabo de: tres palabras pequeñas del presente perfecto",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three small words",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*already*",
+							"ya (antes de lo esperado)",
+							"I’ve **already** eaten."
+						],
+						[
+							"*yet*",
+							"todavía (en negativas) · ya (en preguntas)",
+							"I haven’t eaten **yet**. · Have you eaten **yet**?"
+						],
+						[
+							"*just*",
+							"acabo de",
+							"We’ve **just** arrived."
+						]
+					],
+					"note": "*Already* y *just* van entre *have* y el participio. *Yet* va al final."
+				},
+				{
+					"kind": "pairs",
+					"title": "Ya in Spanish",
+					"rows": [
+						{
+							"a": "Ya comí. → I’ve *already* eaten.",
+							"b": "afirmación"
+						},
+						{
+							"a": "¿Ya comiste? → Have you eaten *yet*?",
+							"b": "pregunta"
+						},
+						{
+							"a": "Todavía no. → *Not yet.*",
+							"b": "respuesta corta"
+						},
+						{
+							"a": "Acabo de comer. → I’ve *just* eaten.",
+							"b": "hace un momento"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Where does it go?",
+					"head": [
+						"have",
+						"already / just",
+						"participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I have"
+								},
+								{
+									"de": "already"
+								},
+								{
+									"de": "seen it."
+								}
+							],
+							"en": "Ya lo vi."
+						},
+						{
+							"cells": [
+								{
+									"de": "She has"
+								},
+								{
+									"de": "just"
+								},
+								{
+									"de": "arrived."
+								}
+							],
+							"en": "Acaba de llegar."
+						},
+						{
+							"cells": [
+								{
+									"de": "We haven’t"
+								},
+								{
+									"de": "seen it"
+								},
+								{
+									"de": "yet."
+								}
+							],
+							"en": "Todavía no lo hemos visto."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Yet» siempre al final",
+					"text": "No se dice *I haven’t yet seen it*. Se dice **I haven’t seen it yet**. Y *yet* no se usa en frases afirmativas: ahí va *already*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We have",
+						"options": [
+							"already",
+							"yet"
+						],
+						"after": "seen the geyser.",
+						"answer": "already"
+					},
+					{
+						"before": "I haven’t eaten",
+						"options": [
+							"yet",
+							"already"
+						],
+						"after": ".",
+						"answer": "yet"
+					},
+					{
+						"before": "She has",
+						"options": [
+							"just",
+							"yet"
+						],
+						"after": "arrived. She is still here.",
+						"answer": "just"
+					},
+					{
+						"before": "I haven’t",
+						"options": [
+							"seen the geyser yet",
+							"yet seen the geyser"
+						],
+						"after": ".",
+						"answer": "seen the geyser yet"
+					},
+					{
+						"before": "They’ve",
+						"options": [
+							"just",
+							"yet"
+						],
+						"after": "called. Call them back.",
+						"answer": "just"
+					},
+					{
+						"before": "Not",
+						"options": [
+							"yet",
+							"already"
+						],
+						"after": ". I’m still waiting.",
+						"answer": "yet"
+					}
+				]
+			},
+			"fact": "En inglés americano hablado también se oye el pasado con *already* y *just*: *I already ate*. Es muy común, pero el presente perfecto (*I’ve already eaten*) siempre es correcto, y es el que usamos aquí."
+		}
+	],
+	"document": {
+		"photo": "b2en21_ever_doc",
+		"caption": "My park stamps",
+		"intro": "La hoja de un cuaderno donde Ana pega los sellos de los parques nacionales que ha visitado, con el de Yellowstone, el de hoy. Cada sello lleva el nombre del parque, el estado y la fecha, y Ana apunta una nota al lado. Los meses van abreviados (MAY, JUN, JUL, AUG, SEP). Lee la hoja y contesta.",
+		"fact": "En muchos parques nacionales hay un sello de tinta con el nombre y la fecha en el centro de visitantes. Pedirlo es gratis, y la fecha da una prueba bonita de cuándo estuviste.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the stamps",
+				"instruction": "Mira la hoja y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The Grand Canyon stamp has the date May",
+						"after": ".",
+						"answer": "2"
+					},
+					{
+						"before": "The Glacier stamp is from the state of",
+						"after": ".",
+						"answer": "Montana"
+					},
+					{
+						"before": "At Acadia, Ana wrote that it was",
+						"after": ".",
+						"answer": "foggy"
+					},
+					{
+						"before": "The park in Wyoming is",
+						"after": "National Park.",
+						"answer": "Yellowstone"
+					},
+					{
+						"before": "The Yosemite stamp has the date August",
+						"after": ".",
+						"answer": "18"
+					}
+				]
+			},
+			{
+				"title": "Read the page",
+				"instruction": "Rodea lo que dice la hoja.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana has a stamp from",
+						"options": [
+							"Utah",
+							"Texas"
+						],
+						"after": ".",
+						"answer": "Utah"
+					},
+					{
+						"before": "She has been to Maine in the",
+						"options": [
+							"fall",
+							"spring"
+						],
+						"after": ".",
+						"answer": "fall"
+					},
+					{
+						"before": "The Glacier stamp is from",
+						"options": [
+							"July",
+							"October"
+						],
+						"after": ".",
+						"answer": "July"
+					},
+					{
+						"before": "Ana has stamps from",
+						"options": [
+							"six",
+							"ten"
+						],
+						"after": "parks.",
+						"answer": "six"
+					},
+					{
+						"before": "The Grand Canyon stamp says",
+						"options": [
+							"Arizona",
+							"Utah"
+						],
+						"after": ".",
+						"answer": "Arizona"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I have",
+					"options": [
+						"seen",
+						"saw"
+					],
+					"after": "a moose.",
+					"answer": "seen"
+				},
+				{
+					"before": "She has",
+					"options": [
+						"been",
+						"was"
+					],
+					"after": "to Alaska.",
+					"answer": "been"
+				},
+				{
+					"before": "We have",
+					"options": [
+						"walked",
+						"walk"
+					],
+					"after": "the trail.",
+					"answer": "walked"
+				},
+				{
+					"before": "He has",
+					"options": [
+						"eaten",
+						"ate"
+					],
+					"after": "lunch.",
+					"answer": "eaten"
+				},
+				{
+					"before": "They have",
+					"options": [
+						"bought",
+						"buy"
+					],
+					"after": "a map.",
+					"answer": "bought"
+				},
+				{
+					"before": "I have",
+					"options": [
+						"done",
+						"did"
+					],
+					"after": "my homework.",
+					"answer": "done"
+				},
+				{
+					"before": "Tom has",
+					"options": [
+						"taken",
+						"took"
+					],
+					"after": "a photo.",
+					"answer": "taken"
+				},
+				{
+					"before": "We haven’t",
+					"options": [
+						"found",
+						"find"
+					],
+					"after": "the cave.",
+					"answer": "found"
+				}
+			]
+		},
+		{
+			"title": "Regular or irregular?",
+			"instruction": "Escribe cada participio en su columna.",
+			"kind": "sort",
+			"columns": [
+				"regular (-ed)",
+				"irregular"
+			],
+			"words": [
+				"visited",
+				"seen",
+				"walked",
+				"eaten",
+				"watched",
+				"been",
+				"done",
+				"climbed",
+				"taken",
+				"hiked"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Have, has, haven’t or hasn’t?",
+			"instruction": "Escribe have, has, haven’t o hasn’t.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "you ever been to a national park?",
+					"answer": "Have"
+				},
+				{
+					"before": "I",
+					"after": "never seen a geyser.",
+					"answer": "have"
+				},
+				{
+					"before": "Ana",
+					"after": "never eaten trout.",
+					"answer": "has"
+				},
+				{
+					"before": "",
+					"after": "Tom ever hiked in the mountains?",
+					"answer": "Has"
+				},
+				{
+					"before": "They",
+					"after": "been to Utah. (no)",
+					"answer": "haven’t"
+				},
+				{
+					"before": "Ben",
+					"after": "been to Alaska. (no)",
+					"answer": "hasn’t"
+				},
+				{
+					"before": "",
+					"after": "Ana and Tom ever camped?",
+					"answer": "Have"
+				},
+				{
+					"before": "I",
+					"after": "never been in a canoe.",
+					"answer": "have"
+				}
+			]
+		},
+		{
+			"title": "What have you seen?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "enb_bear",
+					"label": "",
+					"answer": "a bear"
+				},
+				{
+					"image": "enb_moose",
+					"label": "",
+					"answer": "a moose"
+				},
+				{
+					"image": "enb_eagle",
+					"label": "",
+					"answer": "an eagle"
+				},
+				{
+					"image": "enb_waterfall",
+					"label": "",
+					"answer": "a waterfall"
+				},
+				{
+					"image": "enb_volcano",
+					"label": "",
+					"answer": "a volcano"
+				},
+				{
+					"image": "enb_tent",
+					"label": "",
+					"answer": "a tent"
+				},
+				{
+					"image": "enb_hiker",
+					"label": "",
+					"answer": "a hiker"
+				},
+				{
+					"image": "enb_ranger",
+					"label": "",
+					"answer": "a ranger"
+				}
+			]
+		},
+		{
+			"title": "The picnic call again",
+			"instruction": "Escucha la grabación del código: es la misma del capítulo anterior, la llamada de Tara y Luis (no son Ana, Tom y Ben), con otras preguntas. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Tara: “Sunday looks ...”",
+					"answer": "better"
+				},
+				{
+					"prompt": "Last week it was eighty-five in the ...",
+					"answer": "afternoon"
+				},
+				{
+					"prompt": "At night it was only ... degrees.",
+					"answer": "fifty"
+				},
+				{
+					"prompt": "They need sandwiches, fruit, a blanket and an ...",
+					"answer": "umbrella"
+				},
+				{
+					"prompt": "Tara: “Winter is ... here.”",
+					"answer": "rainy"
+				},
+				{
+					"prompt": "Summer is ...",
+					"answer": "short"
+				}
+			],
+			"listen": true,
+			"notGerman": true
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Have you ever seen a bear?",
+				"Has Ana been to Alaska?",
+				"Have you eaten yet?",
+				"Have they arrived?",
+				"Has Tom ever camped?",
+				"Have you finished your homework?"
+			],
+			"right": [
+				"Yes, they’ve just arrived.",
+				"Yes, I’ve already finished it.",
+				"No, she hasn’t.",
+				"Yes, I have. Two of them.",
+				"No, he has never camped.",
+				"No, not yet. I’m hungry."
+			],
+			"answers": [
+				3,
+				2,
+				5,
+				0,
+				4,
+				1
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I have see a bison.",
+					"answer": "I have seen a bison."
+				},
+				{
+					"prompt": "He have visited Utah.",
+					"answer": "He has visited Utah."
+				},
+				{
+					"prompt": "I haven’t never seen a wolf.",
+					"answer": "I have never seen a wolf."
+				},
+				{
+					"prompt": "We have seen it yesterday.",
+					"answer": "We saw it yesterday."
+				},
+				{
+					"prompt": "Have you ever be to Alaska?",
+					"answer": "Have you ever been to Alaska?"
+				},
+				{
+					"prompt": "We have just arrive.",
+					"answer": "We have just arrived."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "hike",
+						"en": "hacer una caminata",
+						"eg": "We *hike* on the trail every Sunday."
+					},
+					{
+						"de": "camp",
+						"en": "acampar",
+						"eg": "We *camp* near the lake."
+					},
+					{
+						"de": "explore",
+						"en": "explorar",
+						"eg": "Let’s *explore* the cave."
+					},
+					{
+						"de": "climb",
+						"en": "escalar, subir",
+						"eg": "They *climb* the hill."
+					},
+					{
+						"de": "spot",
+						"en": "divisar, ver",
+						"eg": "I *spot* an elk in the meadow."
+					},
+					{
+						"de": "protect",
+						"en": "proteger",
+						"eg": "Rangers *protect* the animals."
+					},
+					{
+						"de": "wander",
+						"en": "vagar, pasear sin rumbo",
+						"eg": "We *wander* around the park."
+					}
+				]
+			},
+			{
+				"title": "How is it? · cómo es",
+				"items": [
+					{
+						"de": "amazing",
+						"en": "asombroso",
+						"eg": "The view is *amazing*!"
+					},
+					{
+						"de": "wild",
+						"en": "salvaje",
+						"eg": "A bison is a *wild* animal."
+					},
+					{
+						"de": "rare",
+						"en": "poco común",
+						"eg": "A white bison is *rare*."
+					},
+					{
+						"de": "scary",
+						"en": "que da miedo",
+						"eg": "The dark cave is *scary*."
+					},
+					{
+						"de": "unforgettable",
+						"en": "inolvidable",
+						"eg": "It is an *unforgettable* trip."
+					},
+					{
+						"de": "boiling",
+						"en": "hirviendo",
+						"eg": "The water is *boiling*."
+					},
+					{
+						"de": "mysterious",
+						"en": "misterioso",
+						"eg": "The cave is dark and *mysterious*."
+					},
+					{
+						"de": "natural",
+						"en": "natural",
+						"eg": "The park is a *natural* wonder."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "sometimes",
+						"en": "a veces",
+						"eg": "I *sometimes* camp in the summer."
+					},
+					{
+						"de": "recently",
+						"en": "hace poco",
+						"eg": "I have *recently* been to Utah."
+					},
+					{
+						"de": "so far",
+						"en": "hasta ahora",
+						"eg": "I haven’t seen a bear *so far*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: hike · explore · amazing · wild · boiling · protect. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "We walk on the trail. We",
+					"after": "for two hours.",
+					"answer": "hike"
+				},
+				{
+					"before": "Let’s",
+					"after": "the park with a map.",
+					"answer": "explore"
+				},
+				{
+					"before": "Wow! The view is",
+					"after": "!",
+					"answer": "amazing"
+				},
+				{
+					"before": "A bison is a",
+					"after": "animal.",
+					"answer": "wild"
+				},
+				{
+					"before": "The water in a hot spring is",
+					"after": ". Don’t touch it!",
+					"answer": "boiling"
+				},
+				{
+					"before": "Rangers",
+					"after": "the animals and the park.",
+					"answer": "protect"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: el pasado, *didn’t* y el tiempo de los capítulos anteriores.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Tom ___ coffee for everyone. (make)",
+					"answer": "made"
+				},
+				{
+					"prompt": "Omar ___ rice for lunch. (eat)",
+					"answer": "ate"
+				},
+				{
+					"prompt": "Ms. Grant ___ goodbye. (say)",
+					"answer": "said"
+				},
+				{
+					"prompt": "___ Ben and Ana at the lake on Saturday? (Was / Were)",
+					"answer": "Were"
+				},
+				{
+					"prompt": "Last night it ___. (snow)",
+					"answer": "snowed"
+				},
+				{
+					"prompt": "Did you ___ the fireworks? (see)",
+					"answer": "see"
+				},
+				{
+					"prompt": "Tomorrow it ___ be sunny. (going to)",
+					"answer": "is going to"
+				},
+				{
+					"prompt": "It’s 50 degrees. It’s ___. (cool / hot)",
+					"answer": "cool"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My adventures",
+			"intro": "Lee lo que Ana ha hecho y lo que no ha hecho todavía, y escribe cinco frases sobre ti con have, never, already, just y yet.",
+			"model": {
+				"by": "Ana",
+				"de": "I have never been to Alaska.\nI have already seen Yellowstone.\nI have just eaten lunch.\nI haven’t seen a bear yet.\nHave you ever been to a national park?",
+				"en": "Nunca he estado en Alaska. Ya he visto Yellowstone. Acabo de almorzar. Todavía no he visto un oso. ¿Has estado alguna vez en un parque nacional?"
+			},
+			"task": {
+				"title": "Your adventures",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I have never",
+						"after": ""
+					},
+					{
+						"before": "I have already",
+						"after": ""
+					},
+					{
+						"before": "I have just",
+						"after": ""
+					},
+					{
+						"before": "I haven’t",
+						"after": "yet."
+					},
+					{
+						"before": "Have you ever",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I have never been to Texas. I have already seen the ocean. I have just called my mother. I haven’t eaten yet. Have you ever been to Utah?"
+			},
+			"checklist": [
+				"*have* o *has* + participio: *I have seen*, *she has seen*",
+				"*never* sin otra negación; *ever* solo en preguntas",
+				"*already* y *just* en medio, *yet* al final"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que te hace preguntas con Have you ever …? Contesta con Yes, I have o No, I haven’t, y añade un detalle. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Vuelve a escuchar a Tara y Luis, dos amigos que hablan por teléfono de un picnic (no son Ana, Tom y Ben). Escúchalos una vez entera y apunta los días, los grados y el tiempo."
+	},
+	"canDo": [
+		"Puedo decir lo que he hecho en la vida: I have been to Utah, I have never seen a bear",
+		"Puedo preguntar Have you ever …? y contestar con Yes, I have o No, I haven’t",
+		"Puedo usar el participio regular (visited) y los irregulares más comunes (been, seen, eaten)",
+		"Puedo decir ya, todavía no y acabo de con already, yet y just"
+	]
+}

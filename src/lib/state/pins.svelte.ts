@@ -16,6 +16,7 @@ import {
 import { questionKey } from '$lib/domain/questionHistory';
 import { storage } from '$lib/services/storage';
 import { track } from '$lib/services/analytics';
+import { myCourses } from '$lib/state/courses.svelte';
 
 /** What a pin needs to know about the exercise it is in. */
 export interface PinSource {
@@ -30,13 +31,25 @@ class PinStore {
 	book = $state.raw<PinBook>(emptyBook());
 	loaded = $state(false);
 
-	readonly items = $derived(this.book.items);
-	readonly quizzes = $derived(this.book.items.filter((p) => p.kind === 'quiz'));
-	readonly questions = $derived(this.book.items.filter((p) => p.kind === 'question'));
+	/** Every pin, whichever course it is from (the sync and the counts per course). */
+	readonly all = $derived(this.book.items);
+	/** The active course's pins: what the Pinned page, the drill and the bar's count show. */
+	readonly items = $derived(this.book.items.filter((p) => p.courseId === myCourses.active));
+	readonly quizzes = $derived(this.items.filter((p) => p.kind === 'quiz'));
+	readonly questions = $derived(this.items.filter((p) => p.kind === 'question'));
+
+	/** How many pins each other course holds: { es_cert_a1: 3 }. */
+	readonly elsewhere = $derived.by(() => {
+		const counts: Record<string, number> = {};
+		for (const p of this.book.items)
+			if (p.courseId !== myCourses.active && myCourses.list.some((c) => c.id === p.courseId)) counts[p.courseId] = (counts[p.courseId] ?? 0) + 1;
+		return counts;
+	});
 
 	/** Re-read every time: a sync may have merged in pins from another device. */
 	async load(): Promise<void> {
-		this.book = parseBook(await storage.get(SettingsKeys.pins));
+		const [raw] = await Promise.all([storage.get(SettingsKeys.pins), myCourses.load()]);
+		this.book = parseBook(raw);
 		this.loaded = true;
 	}
 

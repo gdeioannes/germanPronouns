@@ -2410,6 +2410,9 @@ export const UK: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Збережене, щоб до нього повернутися. У будь-якій вправі натисни «Закріпити» вгорі, щоб зберегти всю вправу або запитання на екрані.",
 	"Unpinned.": "Відкріплено.",
+	"{course} it is.": "Обрано {course}.",
+	"Your {course} pins": "Ваші закріплення: {course}",
+	"{n} in {course}": "{n} у курсі {course}",
 	"Undo": "Скасувати",
 	"Pinned again.": "Знову закріплено.",
 	"Nothing pinned yet": "Поки нічого не закріплено",
@@ -3675,4 +3678,7 @@ export const UK: Record<string, string> = {
 		"Спершу виберіть зірки.",
 	"Feedback":
 		"Відгук",
+	"Text {n}": "Текст {n}",
+	"Text": "Текст",
+	"Slower": "Повільніше",
 };

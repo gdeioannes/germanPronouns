@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/t';
+	import { bookContext } from '$lib/components/book2/bookContext';
 	// One teaching block on a companion's left page: a grid of tiles, a
 	// word-building table, the backwards-number diagram, pairs, a box.
 	// Everything is drawn for paper — rules and outlines rather than fills,
@@ -8,6 +9,8 @@
 	import ClockFace from './ClockFace.svelte';
 	import Self from './LearnBlock.svelte';
 
+	// The course's labels (domain/bookWording); the German ones outside a book.
+	const bk = bookContext();
 	let { block, german = false }: { block: LearnBlock; german?: boolean } = $props();
 
 	/** der/die/das/plural heads → their gender colour class, for tables flagged `genders`. */
@@ -27,14 +30,14 @@
 		<div class="fl-q">
 			<p class="fl-ask">{@html rich(n.q)}</p>
 			<div class="fl-branches">
-				<div class="fl-branch"><span class="fl-yn">{german ? 'ja' : t('yes')}</span>{@render flowNode(n.yes)}</div>
-				<div class="fl-branch"><span class="fl-yn">{german ? 'nein' : t('no')}</span>{@render flowNode(n.no)}</div>
+				<div class="fl-branch"><span class="fl-yn">{german ? 'ja' : bk.t('yes')}</span>{@render flowNode(n.yes)}</div>
+				<div class="fl-branch"><span class="fl-yn">{german ? 'nein' : bk.t('no')}</span>{@render flowNode(n.no)}</div>
 			</div>
 		</div>
 	{:else}
 		<div class="fl-a">
-			<b lang="de">{@html rich(n.answer)}</b>
-			{#if n.example}<small lang="de">{@html rich(n.example)}</small>{/if}
+			<b lang={bk.w.lang}>{@html rich(n.answer)}</b>
+			{#if n.example}<small lang={bk.w.lang}>{@html rich(n.example)}</small>{/if}
 		</div>
 	{/if}
 {/snippet}
@@ -50,7 +53,7 @@
 			{#each block.tiles as t (t.big)}
 				<li class:mark={t.mark}>
 					<span class="big tnum">{t.big}</span>
-					<span class="word" lang="de">{@html rich(t.word)}</span>
+					<span class="word" lang={bk.w.lang}>{@html rich(t.word)}</span>
 					{#if t.say}<span class="say">“{t.say}”</span>{/if}
 					{#if t.swatch}<span class="swatch" style:background={t.swatch}></span>{/if}
 				</li>
@@ -64,11 +67,11 @@
 			<tbody>
 				{#each block.rows as row (row.result)}
 					<tr>
-						<td class="parts" lang="de">
+						<td class="parts" lang={bk.w.lang}>
 							{#each row.parts as p, i (i)}<span class="part {p.role ?? ''}">{p.text}</span>{/each}
 						</td>
 						<td class="eq">=</td>
-						<td class="result" lang="de">{row.result}</td>
+						<td class="result" lang={bk.w.lang}>{row.result}</td>
 						<td class="en tnum">{row.en}</td>
 					</tr>
 				{/each}
@@ -107,7 +110,7 @@
 				<p>{@html rich(block.text)}</p>
 				<ul class="flip-ex">
 					{#each block.examples as ex (ex.n)}
-						<li><b class="tnum">{ex.n}</b> <span lang="de">{@html rich(ex.de)}</span>{#if ex.note}<small>{ex.note}</small>{/if}</li>
+						<li><b class="tnum">{ex.n}</b> <span lang={bk.w.lang}>{@html rich(ex.de)}</span>{#if ex.note}<small>{ex.note}</small>{/if}</li>
 					{/each}
 				</ul>
 			</div>
@@ -118,8 +121,8 @@
 		<h3>{block.title}{#if block.note}<small>{@html rich(block.note)}</small>{/if}</h3>
 		<dl class="pairs">
 			{#each block.rows as row (row.a)}
-				<dt class="tnum">{row.a}</dt>
-				<dd lang="de">{@html rich(row.b)}</dd>
+				<dt class="tnum">{@html rich(row.a)}</dt>
+				<dd lang={bk.w.lang}>{@html rich(row.b)}</dd>
 			{/each}
 		</dl>
 	</section>
@@ -136,7 +139,7 @@
 				{#each block.rows as row, r (r)}
 					<tr>
 						{#each row as cell, i (i)}
-							<td class:en={block.head[i]?.en} lang={block.head[i]?.en ? 'en' : 'de'}>{@html rich(cell)}</td>
+							<td class:en={block.head[i]?.en} lang={block.head[i]?.en ? (bk.w.lang === 'de' ? 'en' : undefined) : bk.w.lang}>{@html rich(cell)}</td>
 						{/each}
 					</tr>
 				{/each}
@@ -148,7 +151,7 @@
 		<h3>{block.title}</h3>
 		<dl class="words" style:--cols={block.cols ?? 3}>
 			{#each block.items as w (w.de)}
-				<div><dt lang="de">{w.de}</dt><dd>{w.en}</dd></div>
+				<div><dt lang={bk.w.lang}>{w.de}</dt><dd>{w.en}</dd></div>
 			{/each}
 		</dl>
 	</section>
@@ -165,7 +168,7 @@
 				<g class="person" class:me={role === 'ich'}>
 					<rect x={(x as number) - 38} y={y} width="76" height="34" rx="4" />
 					<text x={x} y={(y as number) + 14} class="name">{person.name}</text>
-					<text x={x} y={(y as number) + 27} class="role" lang="de">{person.word}</text>
+					<text x={x} y={(y as number) + 27} class="role" lang={bk.w.lang}>{person.word}</text>
 				</g>
 				{/if}
 			{/each}
@@ -185,7 +188,7 @@
 					{@const cell = row.cells[i]}
 					{#if cell?.de}
 						<span class="slot" class:hot={cell.hot || block.hot?.includes(i)}>
-							<span lang="de">{@html rich(cell.de)}</span>
+							<span lang={bk.w.lang}>{@html rich(cell.de)}</span>
 							{#if cell.tag}<small>{cell.tag}</small>{/if}
 						</span>
 					{:else}
@@ -208,15 +211,15 @@
 			{#each block.rows as row, r (r)}
 				<div class="merge">
 					<span class="mg-label">{block.labels[0]}</span>
-					<span class="mg-in" lang="de">{@html rich(row.a)}</span>
+					<span class="mg-in" lang={bk.w.lang}>{@html rich(row.a)}</span>
 					<span class="mg-to">→</span>
-					<span class="mg-piece" lang="de">{@html rich(row.aTo)}</span>
+					<span class="mg-piece" lang={bk.w.lang}>{@html rich(row.aTo)}</span>
 					<span class="mg-join" aria-hidden="true"></span>
-					<span class="mg-result" lang="de">{@html rich(row.result)}{#if row.en}<small>{row.en}</small>{/if}</span>
+					<span class="mg-result" lang={bk.w.lang}>{@html rich(row.result)}{#if row.en}<small>{row.en}</small>{/if}</span>
 					<span class="mg-label">{block.labels[1]}</span>
-					<span class="mg-in" lang="de">{@html rich(row.b)}</span>
+					<span class="mg-in" lang={bk.w.lang}>{@html rich(row.b)}</span>
 					<span class="mg-to">→</span>
-					<span class="mg-piece suffix" lang="de">{@html rich(row.bTo)}</span>
+					<span class="mg-piece suffix" lang={bk.w.lang}>{@html rich(row.bTo)}</span>
 				</div>
 			{/each}
 		</div>
@@ -226,12 +229,12 @@
 		<h3>{block.title}{#if block.note}<small>{@html rich(block.note)}</small>{/if}</h3>
 		<div class="arrows">
 			{#if block.ask}
-				<span class="ar-ask" lang="de">{block.ask[0]}</span><span></span><span class="ar-ask" lang="de">{block.ask[1]}</span><span></span>
+				<span class="ar-ask" lang={bk.w.lang}>{block.ask[0]}</span><span></span><span class="ar-ask" lang={bk.w.lang}>{block.ask[1]}</span><span></span>
 			{/if}
 			{#each block.rows as row, r (r)}
-				<span class="ar-end" lang="de">{@html rich(row.who)}</span>
-				<span class="ar-line" lang="de">{@html rich(row.verb)}</span>
-				<span class="ar-end to" lang="de">{@html rich(row.whom)}</span>
+				<span class="ar-end" lang={bk.w.lang}>{@html rich(row.who)}</span>
+				<span class="ar-line" lang={bk.w.lang}>{@html rich(row.verb)}</span>
+				<span class="ar-end to" lang={bk.w.lang}>{@html rich(row.whom)}</span>
 				<span class="ar-en">{row.en ?? ''}</span>
 			{/each}
 		</div>
@@ -262,7 +265,7 @@
 					<li>
 						<span class="face-box"><ClockFace time={c.time} mark={c.mark} /></span>
 						<span class="digits tnum">{c.time}</span>
-						<span class="clock-de" lang="de">{@html rich(c.de)}</span>
+						<span class="clock-de" lang={bk.w.lang}>{@html rich(c.de)}</span>
 					</li>
 				{/each}
 			</ol>
@@ -275,7 +278,7 @@
 			{#each block.items as item (item.image)}
 				<li>
 					<img src="/img/{item.image}.webp" alt="" width="1024" height="1024" />
-					<b lang="de">{@html rich(item.de)}</b>
+					<b lang={bk.w.lang}>{@html rich(item.de)}</b>
 					{#if item.en}<small>{item.en}</small>{/if}
 				</li>
 			{/each}
@@ -293,7 +296,7 @@
 				<text x="192" y="7" class="tl-end" text-anchor="end">later →</text>
 			</svg>
 			{#each block.marks as m, i (i)}
-				<span class="tl-label"><b lang="de">{@html rich(m.de)}</b>{#if m.en}<small>{m.en}</small>{/if}</span>
+				<span class="tl-label"><b lang={bk.w.lang}>{@html rich(m.de)}</b>{#if m.en}<small>{m.en}</small>{/if}</span>
 				<svg viewBox="0 0 200 10" role="img" aria-label={m.en ?? m.de}>
 					<line x1="8" y1="5" x2="192" y2="5" class="tl-line" />
 					<line x1="100" y1="0" x2="100" y2="10" class="tl-nowline" />
@@ -308,8 +311,8 @@
 	</section>
 {:else if block.kind === 'box'}
 	<aside class="box {block.tone}" class:has-image={block.image}>
-		<p class="label">{block.label ?? (german ? (block.tone === 'watch' ? 'Achtung' : block.tone === 'culture' ? 'In Deutschland' : 'Tipp') : block.tone === 'watch' ? t('Watch out') : block.tone === 'culture' ? t('In Germany') : t('Tip'))}</p>
-		<h3 class="box-title">{block.title}</h3>
+		<p class="label">{block.label ?? (german ? (block.tone === 'watch' ? 'Achtung' : block.tone === 'culture' ? 'In Deutschland' : 'Tipp') : block.tone === 'watch' ? bk.t('Watch out') : block.tone === 'culture' ? bk.t('In Germany') : bk.t('Tip'))}</p>
+		<h3 class="box-title">{@html rich(block.title)}</h3>
 		<p>{@html rich(block.text)}</p>
 		{#if block.image}<img src="/img/{block.image}.webp" alt="" width="1024" height="1024" />{/if}
 	</aside>

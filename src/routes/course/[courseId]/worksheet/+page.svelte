@@ -305,7 +305,7 @@
 							<li>
 								<div class="prompt">
 									{#if item.secondary}<span class="secondary">{item.secondary}</span>{/if}
-									<span class="text" lang={section.kind === 'reading' ? undefined : 'de'}
+									<span class="text" lang={section.kind === 'reading' ? undefined : course.learnLocale}
 										>{#each (item.prompt || `Blank ${i + 1}`).split('____') as piece, g (g)}{#if g > 0}<span
 													class="gap"
 												></span>{/if}{piece}{/each}</span

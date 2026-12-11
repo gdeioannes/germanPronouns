@@ -124,16 +124,62 @@ export const LOADING_TIPS: LoadingTip[] = [
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 /**
+ * The same for the English deck (for Spanish speakers): odd words, sayings
+ * and small facts, told in Spanish.
+ */
+export const ENGLISH_TIPS: LoadingTip[] = [
+	{ kind: 'word', de: 'serendipity', en: 'Encontrar algo bueno por casualidad, cuando buscabas otra cosa.' },
+	{ kind: 'word', de: 'cozy', en: 'Cómodo, calentito y agradable: un sofá, una manta, un café.' },
+	{ kind: 'word', de: 'a couch potato', en: '“Una papa de sofá”: alguien que pasa el día delante de la tele.' },
+	{ kind: 'word', de: 'a rain check', en: '“Un vale por lluvia”: «hoy no puedo, pero otro día sí».' },
+	{ kind: 'word', de: 'a piece of cake', en: '“Un trozo de pastel”: algo muy fácil. Pan comido.' },
+	{ kind: 'word', de: 'to break the ice', en: '“Romper el hielo”: igual que en español.' },
+	{ kind: 'word', de: 'a night owl', en: '“Un búho nocturno”: alguien que vive de noche.' },
+	{ kind: 'word', de: 'an early bird', en: '“Un pájaro tempranero”: alguien que madruga.' },
+	{ kind: 'word', de: 'a butterfly', en: 'Una mariposa. Palabra por palabra: “mosca de mantequilla”.' },
+	{ kind: 'word', de: 'a ladybug', en: '“Bicho dama”: una mariquita.' },
+	{ kind: 'word', de: 'a skyscraper', en: '“Rasca cielos”: el español copió la palabra pieza por pieza.' },
+	{ kind: 'word', de: 'a firefly', en: '“Mosca de fuego”: una luciérnaga.' },
+	{ kind: 'word', de: 'brunch', en: 'Breakfast + lunch: un desayuno tardío que ya es almuerzo.' },
+	{ kind: 'word', de: 'a doggy bag', en: '“Bolsa para el perrito”: la caja para llevarte lo que sobró en el restaurante.' },
+	{ kind: 'word', de: 'a road trip', en: 'Un viaje largo en carro (coche), donde el camino es el viaje.' },
+	{ kind: 'word', de: 'to hang out', en: 'Pasar el rato con alguien, sin plan.' },
+	{ kind: 'word', de: 'to feel blue', en: '“Sentirse azul”: estar triste.' },
+	{ kind: 'word', de: 'it’s raining cats and dogs', en: '“Llueven gatos y perros”: llueve a cántaros.' },
+	{ kind: 'word', de: 'to cost an arm and a leg', en: '“Costar un brazo y una pierna”: costar un ojo de la cara.' },
+	{ kind: 'word', de: 'once in a blue moon', en: '“Una vez cada luna azul”: muy de vez en cuando.' },
+	{ kind: 'word', de: 'a hot dog', en: '“Perro caliente”: nadie sabe con certeza de dónde viene el nombre.' },
+	{ kind: 'word', de: 'a fortnight', en: 'Catorce noches: dos semanas. Se usa en inglés británico, no en el americano.' },
+	{ kind: 'word', de: 'a window', en: 'Viene del nórdico antiguo: “ojo del viento”.' },
+	{ kind: 'tip', en: '«I» (yo) se escribe siempre con mayúscula, también en mitad de la frase.' },
+	{ kind: 'tip', en: '«Embarrassed» no es embarazada: es avergonzado. Embarazada es «pregnant».' },
+	{ kind: 'tip', en: '«Actually» no significa actualmente: significa «en realidad».' },
+	{ kind: 'tip', en: 'Una «library» es una biblioteca. La librería es «a bookstore».' },
+	{ kind: 'tip', en: '«Constipated» no es resfriado: es estreñido. Resfriado es «I have a cold».' },
+	{ kind: 'tip', en: 'En Estados Unidos la fecha empieza por el mes: 7/4 es el 4 de julio.' },
+	{ kind: 'tip', en: 'En Estados Unidos el primer piso es la planta baja: «first floor».' },
+	{ kind: 'tip', en: 'La «e» es la letra más usada del inglés, y casi nunca suena como la «e» española.' },
+	{ kind: 'tip', en: 'El inglés no tiene tú y usted: «you» sirve para todos.' },
+	{ kind: 'tip', en: 'Los días y los meses se escriben con mayúscula: Monday, July.' },
+	{ kind: 'tip', en: 'En los precios de Estados Unidos casi nunca va incluido el impuesto: en la caja pagas un poco más.' },
+	{ kind: 'tip', en: 'El inglés tiene unos veinte sonidos de vocal. El español, cinco.' },
+	{ kind: 'tip', en: '«Tomato», «chocolate» y «avocado» llegaron al inglés desde el náhuatl, a través del español.' },
+	{ kind: 'tip', en: '«Goodbye» nació como «God be with ye»: que Dios esté contigo.' },
+	{ kind: 'tip', en: 'Más de 40 millones de personas hablan español en casa en Estados Unidos.' }
+];
+
+/**
  * One tip as the intro card's HTML. A word's gloss that opens with a literal
  * translation in quotes (“Grief bacon”: …) is split, so the literal reading
  * and the real meaning can be set apart. A faint watermark sits behind: the
  * word's first letter, or a German opening quote for a cultural fact.
  */
-export function tipHtml(tip: LoadingTip): string {
+export function tipHtml(tip: LoadingTip, code = 'de'): string {
+	const es = code === 'en';
 	if (tip.kind === 'tip') {
 		return (
-			`<span class="tip-mark" aria-hidden="true">ß</span>` +
-			`<span class="tip-kind">Gut zu wissen · ${esc(t('good to know'))}</span>` +
+			`<span class="tip-mark" aria-hidden="true">${es ? '&amp;' : 'ß'}</span>` +
+			`<span class="tip-kind">${es ? 'Good to know' : 'Gut zu wissen'} · ${esc(t('good to know'))}</span>` +
 			`<span class="tip-fact">${esc(t(tip.en))}</span>`
 		);
 	}
@@ -148,8 +194,8 @@ export function tipHtml(tip: LoadingTip): string {
 	const meaning = literal ? literal[2].charAt(0).toUpperCase() + literal[2].slice(1) : en;
 	return (
 		`<span class="tip-mark" aria-hidden="true">${esc(word.charAt(0).toUpperCase())}</span>` +
-		`<span class="tip-kind">Ein Wort · ${esc(t('a word'))}</span>` +
-		`<strong class="tip-de${size}" lang="de">${esc(tip.de)}</strong>` +
+		`<span class="tip-kind">${es ? 'Una palabra' : 'Ein Wort'} · ${esc(t('a word'))}</span>` +
+		`<strong class="tip-de${size}" lang="${code}">${esc(tip.de)}</strong>` +
 		(literal ? `<em class="tip-literal">${esc(literal[1])}</em>` : '') +
 		`<span class="tip-en">${esc(meaning)}</span>`
 	);

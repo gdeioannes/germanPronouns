@@ -1,5 +1,5 @@
 import registry from '$content/booklinks.json';
-import { findLink, fromBookHref, resolveLink, type BookLinkRegistry } from '$lib/domain/booklinks';
+import { coursePath, findLink, fromBookHref, linkCourse, resolveLink, type BookLinkRegistry } from '$lib/domain/booklinks';
 import { loadBook2 } from '$lib/domain/book2';
 import { appListHref } from '$lib/state/bookOpen';
 import { redirect } from '@sveltejs/kit';
@@ -26,8 +26,10 @@ export const load: PageServerLoad = ({ params }) => {
 	let german = false;
 	if (link.kind === 'chapter') {
 		const [level, chapter, part] = link.target.split('/');
-		const c = loadBook2('de_cert_a1', level)?.chapters.find((x) => x.id === chapter);
-		if (part && c?.appQuizzes?.[part]?.length) app = fromBookHref(appListHref('de_cert_a1', level, chapter, part), params.code);
+		const course = linkCourse(link);
+		const c = loadBook2(course, level)?.chapters.find((x) => x.id === chapter);
+		// The app list sits under the course's own path (/es/course/en_cert_a1/… for a course read in one language).
+		if (part && c?.appQuizzes?.[part]?.length) app = fromBookHref(coursePath(course) + appListHref(course, level, chapter, part).replace(`/course/${course}`, ''), params.code);
 		german = !!c?.german;
 	}
 	return { code: params.code, target, kind: link.kind, app, german };

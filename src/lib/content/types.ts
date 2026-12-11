@@ -476,6 +476,8 @@ export interface ReadingQuiz extends QuizBase {
 	passage: string;
 	passageTranslation?: string;
 	questions: PassageQuestion[];
+	/** Questions one attempt asks, where the course wants fewer than PASSAGE_ASK. */
+	ask?: number;
 }
 
 /** One typed gap inside a big-text passage. */
@@ -533,6 +535,8 @@ export interface ListeningQuiz extends QuizBase {
 	passage: string;
 	passageTranslation?: string;
 	questions: PassageQuestion[];
+	/** Questions one attempt asks, where the course wants fewer than PASSAGE_ASK. */
+	ask?: number;
 	voiceGender?: string;
 	/**
 	 * A dialogue's speakers by the label that opens their lines ("Frau Wagner: …"),
@@ -693,7 +697,8 @@ export interface VocabularyQuiz extends QuizBase {
  */
 export interface SuchbildSpot {
 	de: string;
-	article: 'der' | 'die' | 'das';
+	/** der, die, das; el, la, los, las in the Spanish course. */
+	article: string;
 	en: string;
 	plural?: string;
 	x: number;

@@ -15,6 +15,7 @@
 import type { Exercise } from './companion';
 import { plain } from './companion';
 import { moreExercises, practiseOf, type Chapter } from './book2';
+import { bookWording, type BookWording } from './bookWording';
 
 // ---- the parts of a chapter, as printed ------------------------------------
 
@@ -40,29 +41,29 @@ export interface ChapterPart {
 }
 
 /** The two practice pages split the exercises as the book does: first half on the first page. */
-export function practisePages(c: Chapter): [Exercise[], Exercise[]] {
-	const all = practiseOf(c);
+export function practisePages(c: Chapter, w: BookWording = bookWording(null)): [Exercise[], Exercise[]] {
+	const all = practiseOf(c, w);
 	const half = Math.ceil(all.length / 2);
 	return [all.slice(0, half), all.slice(half)];
 }
 
 /** Every part of a chapter with its exercises, numbered exactly as the printed page numbers them. */
-export function chapterParts(c: Chapter): ChapterPart[] {
-	const [p1, p2] = practisePages(c);
+export function chapterParts(c: Chapter, w: BookWording = bookWording(null)): ChapterPart[] {
+	const [p1, p2] = practisePages(c, w);
 	const list = (id: PartId, exs: Exercise[], first = 1): PartExercise[] =>
 		exs.map((ex, i) => ({ n: first + i, ex, key: `${id}-${first + i}` }));
 	const parts: ChapterPart[] = [
-		{ id: 'woerter', label: 'Wörter zuerst', exercises: [] },
-		{ id: 'lesen', label: 'Lesen', exercises: list('lesen', c.reading.tasks) }
+		{ id: 'woerter', label: w.L.words, exercises: [] },
+		{ id: 'lesen', label: w.L.parts.reading, exercises: list('lesen', c.reading.tasks) }
 	];
 	c.grammar.slice(0, 2).forEach((g, gi) => {
 		const id = `grammatik-${gi + 1}` as PartId;
-		parts.push({ id, label: `Grammatik · ${g.heading}`, exercises: g.check ? [{ n: gi + 1, ex: g.check, key: `${id}-${gi + 1}` }] : [] });
+		parts.push({ id, label: `${w.L.grammar} · ${g.heading}`, exercises: g.check ? [{ n: gi + 1, ex: g.check, key: `${id}-${gi + 1}` }] : [] });
 	});
-	parts.push({ id: 'alltag', label: 'Lesen im Alltag', exercises: list('alltag', c.document.tasks) });
-	parts.push({ id: 'uebungen-1', label: 'Übungen · 1', exercises: list('uebungen-1', p1) });
-	parts.push({ id: 'uebungen-2', label: 'Übungen · 2', exercises: list('uebungen-2', p2, p1.length + 1) });
-	if (c.more) parts.push({ id: 'mehr', label: 'Mehr Wörter, Schreiben', exercises: list('mehr', moreExercises(c)) });
+	parts.push({ id: 'alltag', label: w.L.parts.document, exercises: list('alltag', c.document.tasks) });
+	parts.push({ id: 'uebungen-1', label: `${w.L.practise} · 1`, exercises: list('uebungen-1', p1) });
+	parts.push({ id: 'uebungen-2', label: `${w.L.practise} · 2`, exercises: list('uebungen-2', p2, p1.length + 1) });
+	if (c.more) parts.push({ id: 'mehr', label: w.L.moreWriting, exercises: list('mehr', moreExercises(c)) });
 	return parts;
 }
 
@@ -187,6 +188,8 @@ export function scoreOf(results: ItemResult[]): { right: number; total: number }
 export const BOOK_PLACE_KEY = 'book2_place';
 
 export interface BookPlace {
+	/** The course the book belongs to; the German course when left out (places saved before there was another). */
+	course?: string;
 	level: string;
 	chapter: string;
 	/** Chapter number and title, so the course home needs no book file to say it. */
@@ -208,7 +211,7 @@ export function parsePlace(raw: string | null): BookPlace | null {
 const stem = (level: string) => level.toLowerCase().replace(/\./g, '_');
 
 /** The checked exercises of one chapter: { "<part>-<n>": { right, total, at } }. */
-export const checksKey = (level: string, chapter: string) => `book2_checks_${stem(level)}_${chapter}`;
+export const checksKey = (level: string, chapter: string, course?: string) => `book2_checks_${course && course !== 'de_cert_a1' ? `${course}_` : ''}${stem(level)}_${chapter}`;
 
 export type ChapterChecks = Record<string, { right: number; total: number; at: number }>;
 
@@ -224,7 +227,7 @@ export function parseChecks(raw: string | null): ChapterChecks {
 // ---- flashcards ----------------------------------------------------------------
 
 /** The flashcard boxes of one book: { "<German>": { box, due } }. */
-export const wordsKey = (level: string) => `book2_words_${stem(level)}`;
+export const wordsKey = (level: string, course?: string) => `book2_words_${course && course !== 'de_cert_a1' ? `${course}_` : ''}${stem(level)}`;
 
 export type WordBoxes = Record<string, { box: number; due: number }>;
 

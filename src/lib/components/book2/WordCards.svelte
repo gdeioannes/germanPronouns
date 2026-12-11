@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/t';
+	import { bookContext } from './bookContext';
 	// A chapter's words as flashcards, spaced over days (domain/bookStudy):
 	// the picture and the English first, then the German with its article and
 	// plural, spoken. "I knew it" sends a word further away each time; "not
@@ -20,12 +21,15 @@
 		image?: string;
 	}
 
+	// The course's labels and article switch (domain/bookWording); German outside a book.
+	const bk = bookContext();
 	let {
 		words,
 		level,
+		course,
 		german = false,
 		onused
-	}: { words: Word[]; level: string; german?: boolean; /** A card was turned (usage statistics). */ onused?: () => void } = $props();
+	}: { words: Word[]; level: string; /** The course, when it is not the German one (the schedule is kept per course). */ course?: string; german?: boolean; /** A card was turned (usage statistics). */ onused?: () => void } = $props();
 
 	/** A sitting is short: a handful of cards is what a phone break holds. */
 	const SITTING = 15;
@@ -38,12 +42,12 @@
 
 	const card = $derived(queue[0] ?? null);
 	const learnt = $derived(learntCount(words, boxes));
-	const article = (de: string) => /^(der|die|das) /.exec(de)?.[1] ?? '';
-	const bare = (de: string) => de.replace(/^(der|die|das) /, '');
-	const plural = (pl?: string) => (!pl ? '' : pl === '–' ? 'no plural' : pl);
+	const article = (de: string) => (bk.w.articles ? (/^(der|die|das) /.exec(de)?.[1] ?? '') : '');
+	const bare = (de: string) => (bk.w.articles ? de.replace(/^(der|die|das) /, '') : de);
+	const plural = (pl?: string) => (!pl ? '' : pl === '–' ? (bk.w.reader === 'es' ? 'sin plural' : 'no plural') : bk.w.wholePlurals ? `pl. ${pl}` : pl);
 
 	onMount(async () => {
-		boxes = parseBoxes(await storage.get(wordsKey(level)));
+		boxes = parseBoxes(await storage.get(wordsKey(level, course)));
 		queue = dueWords(words, boxes, Date.now()).slice(0, SITTING);
 		loaded = true;
 	});
@@ -51,13 +55,13 @@
 	function show() {
 		shown = true;
 		onused?.();
-		if (card) void tts.speak(forSpeech(card.de), { locale: 'de-DE' });
+		if (card) void tts.speak(forSpeech(card.de), { locale: bk.w.locale });
 	}
 
 	async function answer(known: boolean) {
 		if (!card) return;
 		boxes = review(boxes, card.de, known, Date.now());
-		await storage.set(wordsKey(level), JSON.stringify(boxes));
+		await storage.set(wordsKey(level, course), JSON.stringify(boxes));
 		const [first, ...rest] = queue;
 		// Not yet: the card comes back at the end of this sitting.
 		queue = known ? rest : [...rest, first];
@@ -82,17 +86,17 @@
 			{#if card.image}<img src="/img/{card.image}.webp" alt="" />{/if}
 			<p class="en">{card.en}</p>
 			{#if shown}
-				<p class="de" lang="de">
+				<p class="de" lang={bk.w.lang}>
 					{#if article(card.de)}<b class="art {article(card.de)}">{article(card.de)}</b>{/if}
 					{bare(card.de)}
-					<SpeakButton text={forSpeech(card.de)} locale="de-DE" label="Listen to {card.de}" />
+					<SpeakButton text={forSpeech(card.de)} locale={bk.w.locale} label="Listen to {card.de}" />
 				</p>
-				{#if plural(card.pl)}<p class="pl" lang="de">{plural(card.pl)}</p>{/if}
+				{#if plural(card.pl)}<p class="pl" lang={bk.w.lang}>{plural(card.pl)}</p>{/if}
 			{/if}
 		</div>
 		<div class="actions">
 			{#if !shown}
-				<button type="button" class="btn" onclick={show}>{german ? 'Zeigen' : t('Show the German')}</button>
+				<button type="button" class="btn" onclick={show}>{german ? 'Zeigen' : bk.t('Show the German')}</button>
 			{:else}
 				<button type="button" class="btn ghost" onclick={() => answer(false)}>{german ? 'Noch nicht' : t('Not yet')}</button>
 				<button type="button" class="btn" onclick={() => answer(true)}><Icon name="check" size="1em" stroke={2.5} /> {german ? 'Wusste ich' : t('I knew it')}</button>
@@ -101,7 +105,7 @@
 		<p class="left">{queue.length} {german ? 'Karten noch' : t('cards to go')}</p>
 	{:else}
 		<div class="card done">
-			<p class="en">{doneToday ? (german ? `${doneToday} Wörter für heute. Gut gemacht.` : `${doneToday} words for today. Well done.`) : german ? 'Heute ist kein Wort fällig.' : t('No words are due today.')}</p>
+			<p class="en">{doneToday ? (german ? `${doneToday} Wörter für heute. Gut gemacht.` : bk.w.reader === 'es' ? `${doneToday} palabras por hoy. Bien hecho.` : `${doneToday} words for today. Well done.`) : german ? 'Heute ist kein Wort fällig.' : t('No words are due today.')}</p>
 			<p class="pl">{german ? 'Die Karten kommen wieder, wenn du sie fast vergessen hast.' : t('The cards come back just before you would forget them.')}</p>
 		</div>
 		<div class="actions">

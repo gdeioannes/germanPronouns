@@ -1,0 +1,1595 @@
+{
+	"id": "plans",
+	"n": 8,
+	"title": "The long road",
+	"subtitle": "Going to para los planes y have to para lo que tienes que hacer",
+	"world": "Route 66 in Tucumcari, New Mexico",
+	"accent": "blue",
+	"quiz": "en_a1_2_going_to",
+	"listenQuiz": "en_a1_2_listen_phone",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "The car · On the road · Pack it",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_road_trip",
+				"for": "Lena and the long road",
+				"note": "La misma idea en otro texto: un viaje por carretera."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_going_to",
+				"for": "Going to: plans",
+				"note": "Completa la frase con am, is o are going to y el verbo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_have_to",
+				"for": "Have to and don’t have to",
+				"note": "Elige have to, has to o don’t have to."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_phone",
+				"for": "A phone call",
+				"note": "Una llamada: escucha qué hace cada uno y cómo termina."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_going_to",
+				"for": "Exercises 1 to 3 · Going to",
+				"note": "Más frases con going to, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_have_to",
+				"for": "Exercises 4 and 7 · Have to",
+				"note": "Más frases con have to y don’t have to, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "My plans",
+				"note": "Habla con una IA: cuentas tus planes y lo que tienes que hacer."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un viaje largo en carro: el carro, la carretera y lo que metes en la maleta. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The car · el carro",
+				"items": [
+					{
+						"de": "trunk",
+						"en": "maletero, cajuela",
+						"image": "enb_trunk"
+					},
+					{
+						"de": "tire",
+						"en": "llanta",
+						"image": "reifen"
+					},
+					{
+						"de": "engine",
+						"en": "motor",
+						"image": "motor"
+					},
+					{
+						"de": "seat belt",
+						"en": "cinturón de seguridad",
+						"image": "enb_seat_belt"
+					},
+					{
+						"de": "windshield",
+						"en": "parabrisas",
+						"image": "enb_windshield"
+					},
+					{
+						"de": "headlight",
+						"en": "faro",
+						"image": "enb_headlight"
+					},
+					{
+						"de": "horn",
+						"en": "bocina, claxon",
+						"image": "enb_horn"
+					},
+					{
+						"de": "steering wheel",
+						"en": "volante",
+						"image": "enb_steering_wheel"
+					},
+					{
+						"de": "dashboard",
+						"en": "tablero",
+						"image": "enb_dashboard"
+					},
+					{
+						"de": "brake",
+						"en": "freno"
+					},
+					{
+						"de": "gas pedal",
+						"en": "acelerador"
+					}
+				]
+			},
+			{
+				"title": "On the road · en la carretera",
+				"items": [
+					{
+						"de": "gas station",
+						"en": "gasolinera",
+						"image": "enb_gas_station"
+					},
+					{
+						"de": "gas",
+						"en": "gasolina"
+					},
+					{
+						"de": "motel",
+						"en": "motel, hotel de carretera",
+						"image": "enb_motel"
+					},
+					{
+						"de": "road trip",
+						"en": "viaje largo en carro"
+					},
+					{
+						"de": "license",
+						"en": "licencia de manejar",
+						"image": "fuehrerschein"
+					},
+					{
+						"de": "speed limit",
+						"en": "límite de velocidad"
+					},
+					{
+						"de": "traffic",
+						"en": "tráfico"
+					},
+					{
+						"de": "lane",
+						"en": "carril"
+					},
+					{
+						"de": "rest stop",
+						"en": "área de descanso",
+						"image": "enb_rest_stop"
+					}
+				]
+			},
+			{
+				"title": "Pack it · para la maleta",
+				"items": [
+					{
+						"de": "flashlight",
+						"en": "linterna",
+						"image": "taschenlampe"
+					},
+					{
+						"de": "first-aid kit",
+						"en": "botiquín",
+						"image": "verbandskasten"
+					},
+					{
+						"de": "sleeping bag",
+						"en": "bolsa de dormir",
+						"image": "enb_sleeping_bag"
+					},
+					{
+						"de": "toothbrush",
+						"en": "cepillo de dientes",
+						"pl": "toothbrushes",
+						"image": "enb_toothbrush"
+					},
+					{
+						"de": "toothpaste",
+						"en": "pasta de dientes",
+						"image": "enb_toothpaste"
+					},
+					{
+						"de": "soap",
+						"en": "jabón",
+						"image": "enb_soap"
+					},
+					{
+						"de": "wallet",
+						"en": "cartera",
+						"image": "geldbeutel"
+					},
+					{
+						"de": "passport",
+						"en": "pasaporte",
+						"image": "enb_passport"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I'm going to drive.",
+				"en": "Voy a manejar."
+			},
+			{
+				"de": "We're going to leave at six.",
+				"en": "Vamos a salir a las seis."
+			},
+			{
+				"de": "Are you going to sleep?",
+				"en": "¿Vas a dormir?"
+			},
+			{
+				"de": "He isn't going to come.",
+				"en": "Él no va a venir."
+			},
+			{
+				"de": "What are you going to do?",
+				"en": "¿Qué vas a hacer?"
+			},
+			{
+				"de": "I have to work.",
+				"en": "Tengo que trabajar."
+			},
+			{
+				"de": "You don't have to wait.",
+				"en": "No tienes que esperar."
+			},
+			{
+				"de": "We have to buy gas.",
+				"en": "Tenemos que comprar gasolina."
+			},
+			{
+				"de": "Do you have to go?",
+				"en": "¿Tienes que irte?"
+			},
+			{
+				"de": "tomorrow · next week",
+				"en": "mañana · la próxima semana"
+			},
+			{
+				"de": "Fill it up, please.",
+				"en": "Llénelo, por favor."
+			},
+			{
+				"de": "Have a safe trip!",
+				"en": "¡Buen viaje!"
+			}
+		],
+		"more": "Also on the road · también en la carretera"
+	},
+	"opener": {
+		"photo": "b2en12_plans_opener",
+		"caption": "Route 66 in New Mexico. There is a billboard, and there are a few umbrellas.",
+		"questions": [
+			"Is the road short or long?",
+			"Are there a lot of cars?",
+			"What color are the umbrellas?"
+		],
+		"fact": "La Ruta 66 se creó oficialmente en 1926 y unía Chicago con la costa de California (Santa Mónica, junto a Los Ángeles): unas 2,400 millas (unos 3,900 km) a través de ocho estados. Esta foto es de Tucumcari, en Nuevo México.",
+		"en": {
+			"caption": "La Ruta 66 en Nuevo México. Hay una valla publicitaria y hay unas pocas sombrillas.",
+			"questions": [
+				"¿El camino es corto o largo?",
+				"¿Hay muchos carros?",
+				"¿De qué color son las sombrillas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cloud",
+				"x": 14,
+				"y": 22,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "sky",
+				"x": 79,
+				"y": 12,
+				"side": "left",
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "horizon",
+				"x": 25,
+				"y": 53,
+				"en": "horizonte"
+			},
+			{
+				"de": "billboard",
+				"x": 55,
+				"y": 48,
+				"en": "valla publicitaria"
+			},
+			{
+				"de": "umbrella",
+				"x": 55,
+				"y": 55,
+				"en": "sombrilla",
+				"image": "bk_sonnenschirm"
+			},
+			{
+				"de": "car",
+				"x": 90,
+				"y": 57,
+				"side": "left",
+				"en": "carro",
+				"image": "auto"
+			},
+			{
+				"de": "curb",
+				"x": 69,
+				"y": 62,
+				"side": "left",
+				"en": "borde de la banqueta"
+			},
+			{
+				"de": "crack",
+				"x": 74,
+				"y": 77,
+				"side": "left",
+				"en": "grieta"
+			},
+			{
+				"de": "line",
+				"x": 25,
+				"y": 80,
+				"en": "línea"
+			},
+			{
+				"de": "highway",
+				"x": 43,
+				"y": 86,
+				"en": "carretera, autopista"
+			}
+		]
+	},
+	"reading": {
+		"title": "You have to read the map",
+		"intro": "Ana, Tom y Ben pasan la noche en Tucumcari, en la Ruta 66. Mañana van a manejar hasta el Gran Cañón. Ben maneja, Ana lee el mapa… y Tom habla.",
+		"photos": [
+			{
+				"photo": "b2en12_plans_read1",
+				"caption": "Old Route 66 in New Mexico: a road, a pine tree and hills."
+			},
+			{
+				"photo": "b2en12_plans_read2",
+				"caption": "A long road under a big sky."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Tomorrow we are going to drive to the Grand Canyon."
+			},
+			{
+				"who": "Tom",
+				"de": "I'm going to drive! I love Route 66."
+			},
+			{
+				"who": "Ben",
+				"de": "You aren't going to drive. You have to read the map."
+			},
+			{
+				"who": "Tom",
+				"de": "I don't have to read the map. I know the road."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, we have to leave at six. It is a long road."
+			},
+			{
+				"who": "Tom",
+				"de": "At six in the morning? I am going to sleep!"
+			},
+			{
+				"who": "Ben",
+				"de": "You can sleep in the car. You don't have to talk."
+			},
+			{
+				"who": "Tom",
+				"de": "I don't have to talk, but I want to talk!"
+			},
+			{
+				"who": "Ana",
+				"de": "What are we going to eat?"
+			},
+			{
+				"who": "Ben",
+				"de": "We're going to buy some snacks and a lot of water. We have to buy gas, too."
+			},
+			{
+				"who": "Tom",
+				"de": "Are we going to stop at a diner?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, we are. For breakfast."
+			},
+			{
+				"who": "Tom",
+				"de": "Waffles!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, do you have your license?"
+			},
+			{
+				"who": "Tom",
+				"de": "My license? Oh no. It is in New York."
+			},
+			{
+				"who": "Ben",
+				"de": "Good. Now you really don't have to drive."
+			}
+		],
+		"en": "Ben: Mañana vamos a manejar hasta el Gran Cañón. · Tom: ¡Voy a manejar yo! Me encanta la Ruta 66. · Ben: Tú no vas a manejar. Tienes que leer el mapa. · Tom: No tengo que leer el mapa. Conozco el camino. · Ana: Tom, tenemos que salir a las seis. Es un camino largo. · Tom: ¿A las seis de la mañana? ¡Voy a dormir! · Ben: Puedes dormir en el carro. No tienes que hablar. · Tom: No tengo que hablar, ¡pero quiero hablar! · Ana: ¿Qué vamos a comer? · Ben: Vamos a comprar algo de comer y mucha agua. También tenemos que comprar gasolina. · Tom: ¿Vamos a parar en un diner? · Ben: Sí. Para el desayuno. · Tom: ¡Wafles! · Ana: Tom, ¿tienes tu licencia? · Tom: ¿Mi licencia? Ay, no. Está en Nueva York. · Ben: Bien. Ahora de verdad no tienes que manejar.",
+		"fact": "En Estados Unidos se llama *a road trip* a un viaje largo en carro, y hacerlo por la Ruta 66 es un clásico. Para manejar hay que llevar siempre la licencia (*driver’s license*).",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tomorrow they are going to drive to the",
+						"options": [
+							"Grand Canyon",
+							"New York"
+						],
+						"after": ".",
+						"answer": "Grand Canyon"
+					},
+					{
+						"before": "They have to leave at",
+						"options": [
+							"six",
+							"eight"
+						],
+						"after": ".",
+						"answer": "six"
+					},
+					{
+						"before": "Ben says Tom has to read the",
+						"options": [
+							"map",
+							"menu"
+						],
+						"after": ".",
+						"answer": "map"
+					},
+					{
+						"before": "They are going to stop at a",
+						"options": [
+							"diner",
+							"school"
+						],
+						"after": ".",
+						"answer": "diner"
+					},
+					{
+						"before": "Tom's license is in",
+						"options": [
+							"New York",
+							"the car"
+						],
+						"after": ".",
+						"answer": "New York"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona o cosa con lo que dice el texto.",
+				"kind": "match",
+				"left": [
+					"Ana",
+					"Tom",
+					"Ben",
+					"Tom's license"
+				],
+				"right": [
+					"says: We have to leave at six.",
+					"wants waffles",
+					"is in New York",
+					"says: We have to buy gas."
+				],
+				"answers": [
+					0,
+					1,
+					3,
+					2
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Going to: plans",
+			"subheading": "Ir a + verbo: lo que vas a hacer, mañana o más adelante",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Be going to + verb",
+					"head": [
+						{
+							"text": "persona"
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						}
+					],
+					"rows": [
+						[
+							"I",
+							"I'm **going to** drive.",
+							"I'm **not** going to drive."
+						],
+						[
+							"he · she · it",
+							"He is **going to** sleep.",
+							"He **isn't** going to sleep."
+						],
+						[
+							"we · you · they",
+							"We are **going to** stop.",
+							"We **aren't** going to stop."
+						]
+					],
+					"note": "Es el «ir a + infinitivo» del español: **am / is / are** + *going to* + verbo sin cambios (sin -s, sin -ing)."
+				},
+				{
+					"kind": "slots",
+					"title": "Questions",
+					"head": [
+						"be",
+						"quién",
+						"going to + verbo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Are"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "going to drive?"
+								}
+							],
+							"en": "¿Vas a manejar?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Is"
+								},
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "going to buy gas?"
+								}
+							],
+							"en": "¿Ben va a comprar gasolina?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What are"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "going to eat?"
+								}
+							],
+							"en": "¿Qué vamos a comer?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Words for the future",
+					"rows": [
+						{
+							"a": "*tomorrow* morning",
+							"b": "mañana por la mañana"
+						},
+						{
+							"a": "*tonight*",
+							"b": "esta noche"
+						},
+						{
+							"a": "*next* week",
+							"b": "la próxima semana"
+						},
+						{
+							"a": "this *weekend*",
+							"b": "este fin de semana"
+						},
+						{
+							"a": "*in* two days",
+							"b": "dentro de dos días"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Falta el to",
+					"text": "En español «voy a manejar» es *voy a* + verbo. En inglés es lo mismo, pero con **to**: **I am going to drive**. Mal: *I am going drive* (sin to) y mal *I go to drive* (que quiere decir «voy para manejar»)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"am",
+							"is"
+						],
+						"after": "going to drive.",
+						"answer": "am"
+					},
+					{
+						"before": "She is going",
+						"options": [
+							"to",
+							"for"
+						],
+						"after": "sleep.",
+						"answer": "to"
+					},
+					{
+						"before": "We",
+						"options": [
+							"are",
+							"is"
+						],
+						"after": "going to leave at six.",
+						"answer": "are"
+					},
+					{
+						"before": "He isn't going to",
+						"options": [
+							"drive",
+							"drives"
+						],
+						"after": ".",
+						"answer": "drive"
+					},
+					{
+						"before": "",
+						"options": [
+							"Are",
+							"Do"
+						],
+						"after": "you going to stop at a diner?",
+						"answer": "Are"
+					},
+					{
+						"before": "What",
+						"options": [
+							"are",
+							"do"
+						],
+						"after": "we going to eat?",
+						"answer": "are"
+					}
+				]
+			},
+			"fact": "En el habla, *going to* suena casi «gonna»: *I’m gonna drive*. Lo oirás en canciones y películas; al escribir se usa *going to*."
+		},
+		{
+			"heading": "Have to, don’t have to",
+			"subheading": "Tener que: lo que es obligatorio y lo que no hace falta",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Have to + verb",
+					"head": [
+						{
+							"text": "persona"
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						}
+					],
+					"rows": [
+						[
+							"I · you · we · they",
+							"I **have to** drive.",
+							"I **don't have to** drive."
+						],
+						[
+							"he · she · it",
+							"He **has to** drive.",
+							"He **doesn't have to** drive."
+						]
+					],
+					"note": "*Have to* = tener que. Con he, she, it: **has to**. En el negativo, *don’t / doesn’t have to* quiere decir «no hace falta»."
+				},
+				{
+					"kind": "slots",
+					"title": "Questions",
+					"head": [
+						"do",
+						"quién",
+						"have to + verbo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Do"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "have to drive?"
+								}
+							],
+							"en": "¿Tienes que manejar?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Does"
+								},
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "have to read the map?"
+								}
+							],
+							"en": "¿Tom tiene que leer el mapa?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What do"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "have to buy?"
+								}
+							],
+							"en": "¿Qué tenemos que comprar?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Yes, I have to",
+					"rows": [
+						{
+							"a": "I *have to* buy gas.",
+							"b": "Tengo que comprar gasolina."
+						},
+						{
+							"a": "You *don't have to* read the map.",
+							"b": "No tienes que leer el mapa. (no hace falta)"
+						},
+						{
+							"a": "Ana *has to* leave at six.",
+							"b": "Ana tiene que salir a las seis."
+						},
+						{
+							"a": "Tom *doesn't have to* drive.",
+							"b": "Tom no tiene que manejar."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Has to con he, she, it",
+					"text": "Con he, she, it la -s va en *have*: **she has to work**, no *she have to work*. Y en preguntas y negaciones se queda **have**: **Does he have to go?**, no *Does he has to go?*"
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Don’t have to no es «prohibido»",
+					"text": "**You don’t have to drive** quiere decir «no hace falta que manejes»: puedes hacerlo, si quieres. Para «está prohibido» el inglés usa otras palabras (las verás en el capítulo de los letreros)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "to buy gas.",
+						"answer": "have"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "to read the map.",
+						"answer": "has"
+					},
+					{
+						"before": "We don't",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "to leave at six.",
+						"answer": "have"
+					},
+					{
+						"before": "She doesn't",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "to wait.",
+						"answer": "have"
+					},
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Are"
+						],
+						"after": "you have to drive?",
+						"answer": "Do"
+					},
+					{
+						"before": "Does he",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "to leave?",
+						"answer": "have"
+					}
+				]
+			},
+			"fact": "*Have to* y *must* se parecen. En la vida diaria los estadounidenses dicen casi siempre *have to*; *must* suena formal o severo."
+		}
+	],
+	"document": {
+		"photo": "b2en12_plans_doc",
+		"caption": "A road-trip plan and a packing list",
+		"intro": "Ben escribe el plan del viaje: lugares, horas y quién lleva qué. Una *road trip* es un viaje largo en carro y un *motel* es un hotel de carretera. Busca la hora de salida, las paradas y la lista de la maleta.",
+		"fact": "La palabra *motel* une *motor* y *hotel*. Nació junto a las carreteras, como la Ruta 66, para quienes viajaban en carro y querían dormir cerca.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "The plan",
+				"instruction": "Lee el plan y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "They leave Tucumcari at",
+						"after": "a.m.",
+						"answer": "6:00"
+					},
+					{
+						"before": "Breakfast is in",
+						"after": ".",
+						"answer": "Santa Rosa"
+					},
+					{
+						"before": "They buy gas in",
+						"after": ".",
+						"answer": "Albuquerque"
+					},
+					{
+						"before": "They sleep in a motel in",
+						"after": ".",
+						"answer": "Flagstaff"
+					},
+					{
+						"before": "The driver is",
+						"after": ".",
+						"answer": "Ben"
+					}
+				]
+			},
+			{
+				"title": "Read the plan",
+				"instruction": "Rodea lo que dice el plan.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana has the",
+						"options": [
+							"map",
+							"snacks"
+						],
+						"after": ".",
+						"answer": "map"
+					},
+					{
+						"before": "Tom has the",
+						"options": [
+							"snacks",
+							"map"
+						],
+						"after": ".",
+						"answer": "snacks"
+					},
+					{
+						"before": "Lunch is at",
+						"options": [
+							"2:00 p.m.",
+							"12:00 p.m."
+						],
+						"after": "in Gallup.",
+						"answer": "2:00 p.m."
+					},
+					{
+						"before": "On the list there is a",
+						"options": [
+							"first-aid kit",
+							"tent"
+						],
+						"after": ".",
+						"answer": "first-aid kit"
+					},
+					{
+						"before": "They bring",
+						"options": [
+							"sunscreen",
+							"a bike"
+						],
+						"after": ".",
+						"answer": "sunscreen"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Am, is or are going to?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"am",
+						"is"
+					],
+					"after": "going to drive.",
+					"answer": "am"
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "going to sleep.",
+					"answer": "is"
+				},
+				{
+					"before": "We",
+					"options": [
+						"are",
+						"is"
+					],
+					"after": "going to eat.",
+					"answer": "are"
+				},
+				{
+					"before": "They are going",
+					"options": [
+						"to",
+						"at"
+					],
+					"after": "stop.",
+					"answer": "to"
+				},
+				{
+					"before": "Tom isn't going to",
+					"options": [
+						"drive",
+						"drives"
+					],
+					"after": ".",
+					"answer": "drive"
+				},
+				{
+					"before": "",
+					"options": [
+						"Are",
+						"Do"
+					],
+					"after": "you going to read the map?",
+					"answer": "Are"
+				},
+				{
+					"before": "What",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "she going to buy?",
+					"answer": "is"
+				},
+				{
+					"before": "I'm not going",
+					"options": [
+						"to",
+						"for"
+					],
+					"after": "talk.",
+					"answer": "to"
+				}
+			]
+		},
+		{
+			"title": "Going to",
+			"instruction": "Escribe *am going*, *is going* o *are going*.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tomorrow I",
+					"after": "to drive.",
+					"answer": "am going"
+				},
+				{
+					"before": "Ben",
+					"after": "to buy gas.",
+					"answer": "is going"
+				},
+				{
+					"before": "We",
+					"after": "to eat at a diner.",
+					"answer": "are going"
+				},
+				{
+					"before": "Tom",
+					"after": "to sleep in the car.",
+					"answer": "is going"
+				},
+				{
+					"before": "Ana and Ben",
+					"after": "to read the map.",
+					"answer": "are going"
+				},
+				{
+					"before": "It",
+					"after": "to be a long day.",
+					"answer": "is going"
+				},
+				{
+					"before": "You",
+					"after": "to love the Grand Canyon.",
+					"answer": "are going"
+				},
+				{
+					"before": "Tom and I",
+					"after": "to stop at a diner.",
+					"answer": "are going"
+				}
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "reifen",
+					"label": "",
+					"answer": "a tire"
+				},
+				{
+					"image": "taschenlampe",
+					"label": "",
+					"answer": "a flashlight"
+				},
+				{
+					"image": "verbandskasten",
+					"label": "",
+					"answer": "a first-aid kit"
+				},
+				{
+					"image": "fuehrerschein",
+					"label": "",
+					"answer": "a license"
+				},
+				{
+					"image": "landkarte",
+					"label": "",
+					"answer": "a map"
+				},
+				{
+					"image": "auto",
+					"label": "",
+					"answer": "a car"
+				},
+				{
+					"image": "cpd_kamera",
+					"label": "",
+					"answer": "a camera"
+				},
+				{
+					"image": "koffer",
+					"label": "",
+					"answer": "a suitcase"
+				}
+			]
+		},
+		{
+			"title": "Have to, has to or don’t have to?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "to buy gas.",
+					"answer": "have"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"has",
+						"have"
+					],
+					"after": "to read the map.",
+					"answer": "has"
+				},
+				{
+					"before": "You",
+					"options": [
+						"don't have",
+						"doesn't have"
+					],
+					"after": "to drive. Ben can drive.",
+					"answer": "don't have"
+				},
+				{
+					"before": "She",
+					"options": [
+						"has",
+						"have"
+					],
+					"after": "to work today.",
+					"answer": "has"
+				},
+				{
+					"before": "We",
+					"options": [
+						"have",
+						"has"
+					],
+					"after": "to leave at six.",
+					"answer": "have"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"doesn't have",
+						"don't have"
+					],
+					"after": "to drive. He has no license.",
+					"answer": "doesn't have"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Does"
+					],
+					"after": "you have to go?",
+					"answer": "Do"
+				},
+				{
+					"before": "",
+					"options": [
+						"Does",
+						"Do"
+					],
+					"after": "Ben have to work?",
+					"answer": "Does"
+				}
+			]
+		},
+		{
+			"title": "A phone call, again",
+			"instruction": "Escucha la grabación del código. No es el viaje de Ana, Tom y Ben: es la llamada de Sara a su hermano Dan, la misma del capítulo anterior. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Lucy is bringing an apple ...",
+					"answer": "pie"
+				},
+				{
+					"prompt": "Sara says: You never ...!",
+					"answer": "cook"
+				},
+				{
+					"prompt": "Dan says: But today is ...",
+					"answer": "special"
+				},
+				{
+					"prompt": "Dan says: Wait! I'm ...!",
+					"answer": "coming"
+				},
+				{
+					"prompt": "Sara is not ...",
+					"answer": "hungry"
+				},
+				{
+					"prompt": "Dan says: Too late. It's ...",
+					"answer": "ready"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Is Ben going to drive?",
+				"Does Tom have to drive?",
+				"Do we have to leave at six?",
+				"Are they going to stop at a diner?",
+				"What are we going to eat?",
+				"Is Ana going to sleep in the car?"
+			],
+			"right": [
+				"Yes, they are.",
+				"Waffles!",
+				"No, she isn't.",
+				"Yes, we do.",
+				"No, he doesn't.",
+				"Yes, he is."
+			],
+			"answers": [
+				5,
+				4,
+				3,
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Tom is going drive.",
+					"answer": "Tom is going to drive."
+				},
+				{
+					"prompt": "We are going stop.",
+					"answer": "We are going to stop."
+				},
+				{
+					"prompt": "She have to work.",
+					"answer": "She has to work."
+				},
+				{
+					"prompt": "I don't has to drive.",
+					"answer": "I don't have to drive."
+				},
+				{
+					"prompt": "Does he has to leave?",
+					"answer": "Does he have to leave?"
+				},
+				{
+					"prompt": "Are you going stop?",
+					"answer": "Are you going to stop?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "fill up",
+						"en": "llenar el tanque",
+						"eg": "I *fill up* the car at the gas station."
+					},
+					{
+						"de": "park",
+						"en": "estacionar",
+						"eg": "Please *park* the car here."
+					},
+					{
+						"de": "turn",
+						"en": "girar, doblar",
+						"eg": "*Turn* at the next sign."
+					},
+					{
+						"de": "pass",
+						"en": "pasar, alcanzar",
+						"eg": "Please *pass* the water."
+					},
+					{
+						"de": "forget",
+						"en": "olvidar",
+						"eg": "Do not *forget* your license!"
+					},
+					{
+						"de": "remember",
+						"en": "recordar",
+						"eg": "I *remember* the road from the last trip."
+					},
+					{
+						"de": "lose",
+						"en": "perder",
+						"eg": "Do not *lose* the map!"
+					},
+					{
+						"de": "decide",
+						"en": "decidir",
+						"eg": "We *decide* to stop at a diner."
+					},
+					{
+						"de": "stay",
+						"en": "quedarse",
+						"eg": "We *stay* in a motel."
+					}
+				]
+			},
+			{
+				"title": "What is the road like? · cómo es el camino",
+				"items": [
+					{
+						"de": "straight",
+						"en": "recto",
+						"eg": "The road is long and *straight*."
+					},
+					{
+						"de": "narrow",
+						"en": "estrecho",
+						"eg": "The road is *narrow*."
+					},
+					{
+						"de": "dusty",
+						"en": "polvoriento",
+						"eg": "The car is *dusty*."
+					},
+					{
+						"de": "bumpy",
+						"en": "con baches",
+						"eg": "The road is *bumpy*."
+					},
+					{
+						"de": "worried",
+						"en": "preocupado",
+						"eg": "Ana is *worried*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "probably",
+						"en": "probablemente",
+						"eg": "Tom is *probably* asleep."
+					},
+					{
+						"de": "definitely",
+						"en": "sin duda",
+						"eg": "We are *definitely* going to the Grand Canyon."
+					},
+					{
+						"de": "ahead",
+						"en": "adelante",
+						"eg": "The motel is *ahead*."
+					},
+					{
+						"de": "away",
+						"en": "lejos",
+						"eg": "The Grand Canyon is far *away*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: fill up · forget · remember · straight · ahead · away.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "We have to",
+					"after": "the car with gas.",
+					"answer": "fill up"
+				},
+				{
+					"before": "Please do not",
+					"after": "your license.",
+					"answer": "forget"
+				},
+				{
+					"before": "I",
+					"after": "the road from the last trip.",
+					"answer": "remember"
+				},
+				{
+					"before": "The road is long and",
+					"after": ".",
+					"answer": "straight"
+				},
+				{
+					"before": "The motel is",
+					"after": ". We can see it.",
+					"answer": "ahead"
+				},
+				{
+					"before": "The Grand Canyon is far",
+					"after": ".",
+					"answer": "away"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: preposiciones de tiempo, presente simple y continuo, can, want y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "My class is ___ Tuesday. (at / on / in)",
+					"answer": "on"
+				},
+				{
+					"prompt": "Ben ___ a bus every day. (drive)",
+					"answer": "drives"
+				},
+				{
+					"prompt": "Right now Ben ___ a bus. (drive)",
+					"answer": "is driving"
+				},
+				{
+					"prompt": "Can Tom swim? (no)",
+					"answer": "No, he can't."
+				},
+				{
+					"prompt": "I want ___ the map. (read / to read)",
+					"answer": "to read"
+				},
+				{
+					"prompt": "Tom is my friend. I call ... (him / he)",
+					"answer": "him"
+				},
+				{
+					"prompt": "How ___ gas do we need? (much / many)",
+					"answer": "much"
+				},
+				{
+					"prompt": "We have a lot of ... (tomato)",
+					"answer": "tomatoes"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My plan for tomorrow",
+			"intro": "Lee el plan de Ben y escribe cinco frases sobre un plan tuyo: adónde vas a ir, qué tienes que hacer y qué no hace falta.",
+			"model": {
+				"by": "Ben",
+				"de": "Tomorrow I'm going to drive to the Grand Canyon.\nI have to leave at six.\nI'm going to buy gas and some water.\nI don't have to bring a map. Ana has one.\nI'm going to take a lot of photos.",
+				"en": "Mañana voy a manejar hasta el Gran Cañón. Tengo que salir a las seis. Voy a comprar gasolina y un poco de agua. No tengo que llevar mapa: Ana tiene uno. Voy a sacar muchas fotos."
+			},
+			"task": {
+				"title": "Your plan",
+				"instruction": "Cinco frases sobre tu plan para mañana o para el fin de semana.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Tomorrow I'm going to",
+						"after": ""
+					},
+					{
+						"before": "I have to",
+						"after": ""
+					},
+					{
+						"before": "I'm going to buy",
+						"after": ""
+					},
+					{
+						"before": "I don't have to",
+						"after": ""
+					},
+					{
+						"before": "I'm going to take",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Tomorrow I'm going to visit Omar. I have to work in the morning. I'm going to buy some flowers. I don't have to cook. I'm going to take a lot of photos."
+			},
+			"checklist": [
+				"*am / is / are going to* + verbo sin -s ni -ing",
+				"*have to* con I, you, we, they y *has to* con he, she, it",
+				"*don’t have to* quiere decir «no hace falta»"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale tus planes para el fin de semana con I’m going to… y qué tienes que hacer con I have to… Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Otra vez la llamada de Sara a su hermano Dan (no es el viaje de Ana, Tom y Ben): él cocina, el perro come pan y ella espera en la calle. Escúchala una vez entera y apunta cómo termina."
+	},
+	"canDo": [
+		"Puedo decir mis planes con am, is o are going to y un verbo",
+		"Puedo preguntar Are you going to …? y What are you going to do?",
+		"Puedo decir lo que tengo que hacer con have to y has to",
+		"Puedo decir don’t have to cuando algo no hace falta"
+	]
+}

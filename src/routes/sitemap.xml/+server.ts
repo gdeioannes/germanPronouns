@@ -1,3 +1,4 @@
+import { courseLang } from '$lib/domain/learning';
 import { MATCH_CHATS } from '$lib/domain/matchChat';
 import { courses, loadCourse } from '$lib/content';
 import { SITE_URL } from '$lib/seo';
@@ -9,7 +10,9 @@ import { LITERATURE } from '$lib/content/literature';
 import { CHARTS_BOOK } from '$lib/content/charts';
 import { ISSUES } from '$lib/content/newsletter';
 import { GERMAN_FAQ } from '$lib/content/germanFaq';
-import { BOOKS, bookPageHref, bookPdf } from '$lib/content/books';
+import { BOOKS, bookPageHref, bookPdf, printedBooksOf } from '$lib/content/books';
+import { ENGLISH_COURSE } from '$lib/domain/learning';
+import { ENGLISH_BOOKS_PATH } from '$lib/i18n/paths';
 import type { LocalLang, UiLang } from '$lib/i18n/lang.svelte';
 import { kafkaStages } from '$lib/server/kafka';
 import type { RequestHandler } from './$types';
@@ -41,6 +44,9 @@ export const GET: RequestHandler = async () => {
 		{ loc: CHARTS_BOOK.pdf, lastmod: lastModified('src/lib/content/charts.json'), priority: '0.5' },
 		{ loc: '/books', lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2'), priority: '0.7' },
 		{ loc: '/start', lastmod: lastModified('src/routes/start'), priority: '0.6' },
+		{ loc: '/es/ingles', lastmod: lastModified('src/lib/content/englishHome.ts'), priority: '0.9' },
+		// The English books' shelf (Spanish only), once a book is printed.
+		...(printedBooksOf(ENGLISH_COURSE).length ? [{ loc: `/es${ENGLISH_BOOKS_PATH}`, lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2/en_cert_a1'), priority: '0.8' }] : []),
 		{ loc: '/level-check', lastmod: lastModified('src/routes/level-check'), priority: '0.7' },
 		{ loc: '/level-check/test', lastmod: lastModified('src/routes/level-check/test', 'src/lib/domain/placement.ts'), priority: '0.7' },
 		{ loc: '/level-check/words', lastmod: lastModified('src/routes/level-check', 'assets/content/wordcheck/de.json'), priority: '0.7' },
@@ -77,6 +83,17 @@ export const GET: RequestHandler = async () => {
 		}
 	}
 
+	// The English books (Spanish only): each printed one's own page and its PDF.
+	for (const book of printedBooksOf(ENGLISH_COURSE)) {
+		urls.push({
+			loc: bookPageHref(book),
+			lastmod: lastModified('src/lib/components/BookPage.svelte', `assets/content/book2/${ENGLISH_COURSE}/${book.file}.json`),
+			priority: '0.8'
+		});
+		const href = bookPdf(book, 'es');
+		if (!/^https?:/.test(href)) urls.push({ loc: href, lastmod: lastModified(`static${href}`), priority: '0.6' });
+	}
+
 	// The annotated editions themselves: a search engine indexes a PDF's text,
 	// so "Die Verwandlung with English notes" can land straight on the book.
 	for (const book of LITERATURE) {
@@ -92,16 +109,18 @@ export const GET: RequestHandler = async () => {
 
 	for (const card of courses) {
 		const lastmod = lastModified(...coursePaths(card.id));
-		urls.push({ loc: `/course/${card.id}`, lastmod, priority: '0.9' });
+		// A course read in one language (English, in Spanish) lives under its prefix.
+		const at = `${courseLang(card.id) ? `/${courseLang(card.id)}` : ''}/course/${card.id}`;
+		urls.push({ loc: at, lastmod, priority: '0.9' });
 		const course = await loadCourse(card.id);
 		// The level syllabus pages: the densest overview text on the site.
 		for (const group of course.nav.groups) {
 			if (group.type === 'questChain' && group.level) {
-				urls.push({ loc: `/course/${card.id}/level/${group.level}`, lastmod, priority: '0.8' });
+				urls.push({ loc: `${at}/level/${group.level}`, lastmod, priority: '0.8' });
 			}
 		}
 		for (const quiz of course.quizzes) {
-			urls.push({ loc: `/course/${card.id}/quiz/${quiz.id}`, lastmod, priority: '0.7' });
+			urls.push({ loc: `${at}/quiz/${quiz.id}`, lastmod, priority: '0.7' });
 		}
 	}
 

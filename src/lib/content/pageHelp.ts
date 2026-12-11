@@ -370,6 +370,10 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 				text: 'A question you got right the last three times in the drill says so. Unpin it with the ✕; "Undo" brings it back if that was a slip.'
 			},
 			{
+				title: 'One list per course',
+				text: 'Pins belong to the course they were made in. The list shows the course you are on; a line under the title says how many wait in your other course, and one tap switches to it.'
+			},
+			{
 				title: 'On all your devices',
 				text: 'Pins are kept in this browser. Signed in, they come with you to your other devices too.'
 			}

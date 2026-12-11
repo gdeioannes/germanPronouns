@@ -2412,6 +2412,9 @@ export const ES: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Lo que guardaste para volver a ello. En cualquier ejercicio, toca Fijar arriba para guardar el ejercicio entero o la pregunta en pantalla.",
 	"Unpinned.": "Quitado de fijados.",
+	"{course} it is.": "{course}, entonces.",
+	"Your {course} pins": "Tus fijados de {course}",
+	"{n} in {course}": "{n} en {course}",
 	"Undo": "Deshacer",
 	"Pinned again.": "Fijado de nuevo.",
 	"Nothing pinned yet": "Todavía no has fijado nada",
@@ -3673,4 +3676,7 @@ export const ES: Record<string, string> = {
 		"Elige primero las estrellas.",
 	"Feedback":
 		"Opinión",
+	"Text {n}": "Texto {n}",
+	"Text": "Texto",
+	"Slower": "Más lento",
 };

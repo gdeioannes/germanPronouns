@@ -8,6 +8,10 @@
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
 	import { pins } from '$lib/state/pins.svelte';
 	import { progress } from '$lib/state/progress.svelte';
+	import { myCourses } from '$lib/state/courses.svelte';
+	import { lang } from '$lib/i18n/lang.svelte';
+	import { learning } from '$lib/domain/learning';
+	import CourseFlag from '$lib/components/CourseFlag.svelte';
 	import { learnt, practisable, PRACTICE_PREFIX } from '$lib/domain/pinPractice';
 	import type { Pin } from '$lib/domain/pins';
 	import { announce } from '$lib/a11y.svelte';
@@ -30,6 +34,16 @@
 	const practiceCount = $derived(pins.questions.filter(practisable).length);
 
 	const quizHref = (pin: Pin) => `/course/${pin.courseId}/quiz/${pin.quizId}`;
+
+	/** The other courses that hold pins, so the learner knows where they went. */
+	/** A course's language, named in the reader's. */
+	const named = (id: string) => (lang.es ? learning(id).nameEs : learning(id).name);
+	const others = $derived(Object.entries(pins.elsewhere).map(([id, n]) => ({ id, n, name: named(id) })));
+
+	async function switchTo(id: string) {
+		await myCourses.pick(id, 'pinned');
+		announce(t('{course} it is.', { course: named(id) }));
+	}
 
 	/** The last unpin, for "Undo". */
 	let undone = $state<Pin | null>(null);
@@ -64,6 +78,21 @@
 		{t('What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.')}
 	</p>
 
+	{#if pins.loaded && myCourses.list.length > 1}
+		<p class="course-line">
+			<span class="course-now">
+				<CourseFlag courseId={myCourses.active} size="1.1rem" />
+				{t('Your {course} pins', { course: named(myCourses.active) })}
+			</span>
+			{#each others as other (other.id)}
+				<button type="button" class="btn-quiet other" onclick={() => switchTo(other.id)}>
+					<CourseFlag courseId={other.id} size="1rem" />
+					{t('{n} in {course}', { n: other.n, course: other.name })}
+				</button>
+			{/each}
+		</p>
+	{/if}
+
 	{#if undone}
 		<p class="undo" role="status">
 			<span>{t('Unpinned.')}</span>
@@ -96,7 +125,7 @@
 				{#each pins.questions as pin (pin.id)}
 					<li class="item">
 						<div class="body">
-							<p class="sentence" lang="de">{pin.text}</p>
+							<p class="sentence" lang={learning(pin.courseId).code}>{pin.text}</p>
 							<p class="meta">
 								<a href={quizHref(pin)}>{pin.quizTitle}</a>
 								{#if pin.level}<span class="level">{pin.level}</span>{/if}
@@ -155,6 +184,30 @@
 	.lede {
 		color: var(--ink-muted);
 		max-width: var(--measure);
+	}
+
+	/* Which course's pins these are, and where the rest went. */
+	.course-line {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1rem;
+		align-items: center;
+		margin: 0.25rem 0 0;
+		font-size: var(--step--1);
+	}
+
+	.course-now {
+		display: inline-flex;
+		gap: 0.4rem;
+		align-items: center;
+		font-weight: 700;
+		color: var(--heading);
+	}
+
+	.other {
+		display: inline-flex;
+		gap: 0.35rem;
+		align-items: center;
 	}
 
 	.undo {

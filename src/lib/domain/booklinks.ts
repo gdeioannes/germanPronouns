@@ -16,6 +16,10 @@
 // The /b/[code] route resolves from the registry.
 
 import { SITE_URL } from '$lib/seo';
+import { onlyLang, withLang } from '$lib/i18n/paths';
+
+/** The course a registry link without a `course` belongs to: the German course, whose 1,008 codes are already printed. */
+export const DEFAULT_LINK_COURSE = 'de_cert_a1';
 
 export type LinkKind = 'quiz' | 'audio' | 'deck' | 'book' | 'level' | 'url' | 'chapter';
 
@@ -28,6 +32,8 @@ export interface BookLink {
 	note?: string;
 	/** ISO date the code was first printed. */
 	since: string;
+	/** The course the target is in; the German course when left out (its codes were minted before there was another). */
+	course?: string;
 }
 
 export interface BookLinkRegistry {
@@ -39,17 +45,23 @@ export function codeUrl(code: string): string {
 	return `${SITE_URL}/b/${code}`;
 }
 
+export const linkCourse = (link: Pick<BookLink, 'course'>): string => link.course ?? DEFAULT_LINK_COURSE;
+
+/** A course's own path: a course read in one language only lives under that language's prefix (/es/course/en_cert_a1). */
+export const coursePath = (courseId: string): string => withLang(onlyLang(`/course/${courseId}`), `/course/${courseId}`);
+
 /** Where a link goes today, as a site path. */
 export function resolveLink(link: BookLink): string {
+	const base = coursePath(linkCourse(link));
 	switch (link.kind) {
 		case 'quiz':
-			return `/course/de_cert_a1/quiz/${link.target}`;
+			return `${base}/quiz/${link.target}`;
 		case 'audio':
 			return `/play/${link.target}`;
 		case 'deck':
-			return `/course/de_cert_a1/quiz/${link.target}`;
+			return `${base}/quiz/${link.target}`;
 		case 'level':
-			return `/course/de_cert_a1/level/${link.target}`;
+			return `${base}/level/${link.target}`;
 		case 'book':
 			// The old whole-level book (A1 … C2) is gone: its codes open the shelf.
 			return '/books';
@@ -59,7 +71,7 @@ export function resolveLink(link: BookLink): string {
 			// "<level>/<chapter>/<part>": one page of a Book v2 chapter, opened at
 			// that part of the chapter's page in the app (domain/bookStudy).
 			const [level, chapter, part] = link.target.split('/');
-			return `/course/de_cert_a1/book2/${level}/${chapter}${part ? `#${part}` : ''}`;
+			return `${base}/book2/${level}/${chapter}${part ? `#${part}` : ''}`;
 		}
 	}
 }

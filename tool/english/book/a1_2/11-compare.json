@@ -1,0 +1,1553 @@
+{
+	"id": "compare",
+	"n": 11,
+	"title": "Bigger, colder, farther",
+	"subtitle": "Comparar con -er than y more … than, y los irregulares better y worse",
+	"world": "Anchorage, Alaska",
+	"accent": "sage",
+	"quiz": "en_a1_2_comparatives",
+	"listenQuiz": "en_a1_2_listen_signs",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "Weather · Wild Alaska · Comparing places",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_compare",
+				"for": "Alaska and Texas",
+				"note": "Otro texto sobre los dos estados, con comparaciones."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_comparatives",
+				"for": "Bigger than, colder than",
+				"note": "Pon el adjetivo corto en comparativo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_comparatives",
+				"for": "More … than, better, worse",
+				"note": "Elige entre -er, more, better y worse."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_signs",
+				"for": "Tim's flight",
+				"note": "Los avisos de un aeropuerto, otra vez, con otras preguntas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_comparatives",
+				"for": "Exercises 1, 2 and 4 · Comparing",
+				"note": "Más comparaciones, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_comparatives",
+				"for": "Exercises 5 and 7 · Than and mistakes",
+				"note": "Los errores típicos con than y more."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "Compare two places",
+				"note": "Habla con una IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del frío, de la naturaleza de Alaska y de los datos de un lugar. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Weather · el tiempo",
+				"items": [
+					{
+						"de": "temperature",
+						"en": "temperatura"
+					},
+					{
+						"de": "degree",
+						"en": "grado"
+					},
+					{
+						"de": "warm",
+						"en": "tibio, templado"
+					},
+					{
+						"de": "cool",
+						"en": "fresco"
+					},
+					{
+						"de": "freezing",
+						"en": "helado"
+					},
+					{
+						"de": "fog",
+						"en": "niebla",
+						"image": "bk_nebel"
+					},
+					{
+						"de": "storm",
+						"en": "tormenta",
+						"image": "cpd_sturm"
+					},
+					{
+						"de": "thermometer",
+						"en": "termómetro",
+						"image": "thermometer"
+					},
+					{
+						"de": "mittens",
+						"en": "mitones",
+						"image": "enb_mittens"
+					},
+					{
+						"de": "boots",
+						"en": "botas",
+						"image": "enb_boots"
+					},
+					{
+						"de": "scarf",
+						"en": "bufanda",
+						"image": "enb_scarf"
+					}
+				]
+			},
+			{
+				"title": "Wild Alaska · la naturaleza de Alaska",
+				"items": [
+					{
+						"de": "moose",
+						"en": "alce",
+						"image": "enb_moose"
+					},
+					{
+						"de": "bear",
+						"en": "oso",
+						"image": "enb_bear"
+					},
+					{
+						"de": "whale",
+						"en": "ballena",
+						"image": "enb_whale"
+					},
+					{
+						"de": "eagle",
+						"en": "águila",
+						"image": "enb_eagle"
+					},
+					{
+						"de": "glacier",
+						"en": "glaciar",
+						"image": "enb_glacier"
+					},
+					{
+						"de": "volcano",
+						"en": "volcán",
+						"image": "enb_volcano"
+					},
+					{
+						"de": "northern lights",
+						"en": "aurora boreal",
+						"image": "enb_northern_lights"
+					},
+					{
+						"de": "wilderness",
+						"en": "naturaleza salvaje"
+					}
+				]
+			},
+			{
+				"title": "Comparing places · para comparar lugares",
+				"items": [
+					{
+						"de": "state",
+						"en": "estado"
+					},
+					{
+						"de": "capital",
+						"en": "capital"
+					},
+					{
+						"de": "nickname",
+						"en": "apodo"
+					},
+					{
+						"de": "area",
+						"en": "superficie"
+					},
+					{
+						"de": "size",
+						"en": "tamaño"
+					},
+					{
+						"de": "distance",
+						"en": "distancia"
+					},
+					{
+						"de": "coast",
+						"en": "costa",
+						"image": "enb_coast"
+					},
+					{
+						"de": "record",
+						"en": "récord"
+					},
+					{
+						"de": "average",
+						"en": "promedio"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Alaska is bigger than Texas.",
+				"en": "Alaska es más grande que Texas."
+			},
+			{
+				"de": "It is colder than in Bogotá.",
+				"en": "Hace más frío que en Bogotá."
+			},
+			{
+				"de": "This coat is cheaper than that one.",
+				"en": "Este abrigo es más barato que ese."
+			},
+			{
+				"de": "A plane is faster than a bus.",
+				"en": "Un avión es más rápido que un autobús."
+			},
+			{
+				"de": "This coat is more expensive.",
+				"en": "Este abrigo es más caro."
+			},
+			{
+				"de": "Your idea is better than mine.",
+				"en": "Tu idea es mejor que la mía."
+			},
+			{
+				"de": "The weather is worse today.",
+				"en": "Hoy hace peor tiempo."
+			},
+			{
+				"de": "She is taller than me.",
+				"en": "Ella es más alta que yo."
+			},
+			{
+				"de": "He is older than her.",
+				"en": "Él es mayor que ella."
+			},
+			{
+				"de": "What is the temperature?",
+				"en": "¿Qué temperatura hace?"
+			},
+			{
+				"de": "It's ten degrees.",
+				"en": "Hay diez grados."
+			},
+			{
+				"de": "I'm not cold. I'm fine.",
+				"en": "No tengo frío. Estoy bien."
+			}
+		],
+		"more": "Also in the cold · también en el frío"
+	},
+	"opener": {
+		"photo": "b2en12_compare_opener",
+		"caption": "Anchorage, a city in Alaska, in winter.",
+		"questions": [
+			"Is there snow?",
+			"Are the mountains big or small?",
+			"Is the water hot or cold?"
+		],
+		"fact": "Anchorage es la ciudad más grande de Alaska. Detrás de la ciudad se ven los montes Chugach, y en invierno el agua del brazo de mar (Cook Inlet) lleva hielo. En la foto hay vapor sobre algunos edificios: es lo que sale de las calefacciones cuando hace mucho frío.",
+		"en": {
+			"caption": "Anchorage, una ciudad de Alaska, en invierno.",
+			"questions": [
+				"¿Hay nieve?",
+				"¿Las montañas son grandes o pequeñas?",
+				"¿El agua es caliente o fría?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 50,
+				"y": 10,
+				"en": "cielo"
+			},
+			{
+				"de": "snow",
+				"x": 18,
+				"y": 32,
+				"en": "nieve"
+			},
+			{
+				"de": "peak",
+				"x": 58,
+				"y": 26,
+				"en": "pico"
+			},
+			{
+				"de": "slope",
+				"x": 25,
+				"y": 45,
+				"en": "ladera"
+			},
+			{
+				"de": "steam",
+				"x": 41,
+				"y": 50,
+				"en": "vapor"
+			},
+			{
+				"de": "skyscraper",
+				"x": 43,
+				"y": 64,
+				"side": "left",
+				"en": "rascacielos"
+			},
+			{
+				"de": "office building",
+				"x": 57,
+				"y": 62,
+				"en": "edificio de oficinas"
+			},
+			{
+				"de": "parking garage",
+				"x": 22,
+				"y": 68,
+				"en": "estacionamiento de varios pisos"
+			},
+			{
+				"de": "frost",
+				"x": 10,
+				"y": 77,
+				"en": "escarcha"
+			},
+			{
+				"de": "shore",
+				"x": 72,
+				"y": 84,
+				"en": "orilla"
+			},
+			{
+				"de": "inlet",
+				"x": 45,
+				"y": 91,
+				"en": "brazo de mar"
+			}
+		]
+	},
+	"reading": {
+		"title": "The warm coat",
+		"intro": "Ana, Tom y Ben visitan Anchorage en pleno invierno. Tom dice que Texas es mejor, pero lleva solo una chaqueta. *Ms.* es «señora» y va con el apellido.",
+		"photos": [
+			{
+				"photo": "b2en12_compare_read1",
+				"caption": "A moose in the snow in Alaska."
+			},
+			{
+				"photo": "b2en12_compare_read2",
+				"caption": "A cabin in the snow, with mountains behind it."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "It's ten degrees today. Anchorage is much colder than Bogotá!"
+			},
+			{
+				"who": "Tom",
+				"de": "Texas is warmer. Texas is better!"
+			},
+			{
+				"who": "Ben",
+				"de": "Alaska is bigger than Texas."
+			},
+			{
+				"who": "Tom",
+				"de": "But my jacket is fine. I'm not cold."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, your hands are blue."
+			},
+			{
+				"who": "Tom",
+				"de": "They're a little cold."
+			},
+			{
+				"who": "Ben",
+				"de": "We need a warm coat for you. Look, a store!"
+			},
+			{
+				"who": "Ms. Dunn",
+				"de": "Welcome! This coat is warmer, but it's more expensive. That blue coat is cheaper."
+			},
+			{
+				"who": "Tom",
+				"de": "How much is the warm coat?"
+			},
+			{
+				"who": "Ms. Dunn",
+				"de": "Two hundred dollars."
+			},
+			{
+				"who": "Tom",
+				"de": "Two hundred? It is more expensive than my jacket!"
+			},
+			{
+				"who": "Ana",
+				"de": "The blue coat is cheaper, and it is warmer than your jacket."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, the blue coat. Now I am warm."
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, is Texas better now?"
+			},
+			{
+				"who": "Tom",
+				"de": "Texas is better. But Alaska has better coats."
+			}
+		],
+		"en": "Ana: Hoy hay diez grados. ¡Anchorage es mucho más fría que Bogotá! · Tom: Texas es más cálida. ¡Texas es mejor! · Ben: Alaska es más grande que Texas. · Tom: Pero mi chaqueta está bien. No tengo frío. · Ana: Tom, tus manos están azules. · Tom: Tienen un poco de frío. · Ben: Necesitamos un abrigo caliente para ti. ¡Mira, una tienda! · Ms. Dunn: ¡Bienvenidos! Este abrigo es más caliente, pero es más caro. Ese abrigo azul es más barato. · Tom: ¿Cuánto cuesta el abrigo caliente? · Ms. Dunn: Doscientos dólares. · Tom: ¿Doscientos? ¡Es más caro que mi chaqueta! · Ana: El abrigo azul es más barato y es más caliente que tu chaqueta. · Tom: Bueno, el abrigo azul. Ya no tengo frío. · Ben: Tom, ¿Texas es mejor ahora? · Tom: Texas es mejor. Pero Alaska tiene mejores abrigos.",
+		"fact": "En Estados Unidos la temperatura se da en grados Fahrenheit: 32 °F es el punto en que el agua se congela (0 °C), y 10 °F son unos −12 °C.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana: “Anchorage is much colder than",
+						"options": [
+							"Bogotá",
+							"Texas"
+						],
+						"after": "!”",
+						"answer": "Bogotá"
+					},
+					{
+						"before": "Ben: “Alaska is",
+						"options": [
+							"bigger",
+							"colder"
+						],
+						"after": "than Texas.”",
+						"answer": "bigger"
+					},
+					{
+						"before": "The warm coat costs",
+						"options": [
+							"two hundred dollars",
+							"twenty dollars"
+						],
+						"after": ".",
+						"answer": "two hundred dollars"
+					},
+					{
+						"before": "Ana: “The blue coat is",
+						"options": [
+							"cheaper",
+							"more expensive"
+						],
+						"after": ".”",
+						"answer": "cheaper"
+					},
+					{
+						"before": "Tom: “Alaska has better",
+						"options": [
+							"coats",
+							"mountains"
+						],
+						"after": ".”",
+						"answer": "coats"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Une cada frase con la persona que la dice en el texto.",
+				"kind": "match",
+				"left": [
+					"“Texas is better!”",
+					"“Alaska is bigger than Texas.”",
+					"“Your hands are blue.”",
+					"“That blue coat is cheaper.”"
+				],
+				"right": [
+					"Ms. Dunn",
+					"Ben",
+					"Tom",
+					"Ana"
+				],
+				"answers": [
+					2,
+					1,
+					3,
+					0
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Bigger than, colder than",
+			"subheading": "Con adjetivos cortos se añade -er, y después va than",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Short adjectives · adjetivos cortos",
+					"head": [
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "comparativo"
+						},
+						{
+							"text": "regla"
+						}
+					],
+					"rows": [
+						[
+							"old",
+							"*older* than",
+							"+ -er"
+						],
+						[
+							"cold",
+							"*colder* than",
+							"+ -er"
+						],
+						[
+							"nice",
+							"*nicer* than",
+							"ya termina en -e: solo +r"
+						],
+						[
+							"big",
+							"*bigger* than",
+							"se duplica la consonante"
+						],
+						[
+							"hot",
+							"*hotter* than",
+							"se duplica la consonante"
+						],
+						[
+							"easy",
+							"*easier* than",
+							"y → ier"
+						]
+					],
+					"note": "*Than* se lee «dan» con la lengua entre los dientes."
+				},
+				{
+					"kind": "slots",
+					"title": "A is -er than B",
+					"head": [
+						"quién",
+						"comparación",
+						"con qué"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Alaska"
+								},
+								{
+									"de": "is bigger than"
+								},
+								{
+									"de": "Texas."
+								}
+							],
+							"en": "Alaska es más grande que Texas."
+						},
+						{
+							"cells": [
+								{
+									"de": "Anchorage"
+								},
+								{
+									"de": "is colder than"
+								},
+								{
+									"de": "Bogotá."
+								}
+							],
+							"en": "Anchorage es más fría que Bogotá."
+						},
+						{
+							"cells": [
+								{
+									"de": "My coat"
+								},
+								{
+									"de": "is cheaper than"
+								},
+								{
+									"de": "your coat."
+								}
+							],
+							"en": "Mi abrigo es más barato que el tuyo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "After than · después de than",
+					"rows": [
+						{
+							"a": "She is taller than *me*.",
+							"b": "Ella es más alta que yo."
+						},
+						{
+							"a": "He is older than *her*.",
+							"b": "Él es mayor que ella."
+						},
+						{
+							"a": "They are faster than *us*.",
+							"b": "Ellos son más rápidos que nosotros."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Than, no that; -er, no more",
+					"text": "«Más grande que» es **bigger than**, no *bigger that*. Y no pongas dos comparaciones: *more bigger* ✗, *more colder* ✗. En español «más» va solo; en inglés, con un adjetivo corto, el «más» ya está en **-er**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Anchorage is",
+						"options": [
+							"colder",
+							"more cold"
+						],
+						"after": "than Bogotá.",
+						"answer": "colder"
+					},
+					{
+						"before": "My coat is",
+						"options": [
+							"cheaper",
+							"more cheap"
+						],
+						"after": "than your coat.",
+						"answer": "cheaper"
+					},
+					{
+						"before": "Texas is",
+						"options": [
+							"hotter",
+							"hoter"
+						],
+						"after": "than Alaska.",
+						"answer": "hotter"
+					},
+					{
+						"before": "Ana is taller",
+						"options": [
+							"than",
+							"that"
+						],
+						"after": "me.",
+						"answer": "than"
+					},
+					{
+						"before": "Ben is older than",
+						"options": [
+							"him",
+							"he"
+						],
+						"after": ".",
+						"answer": "him"
+					},
+					{
+						"before": "This book is",
+						"options": [
+							"easyer",
+							"easier"
+						],
+						"after": "than that one.",
+						"answer": "easier"
+					}
+				]
+			},
+			"fact": "Alaska es mucho más grande que Texas: dentro de Alaska cabrían más de dos Texas."
+		},
+		{
+			"heading": "More expensive, better, worse",
+			"subheading": "Los adjetivos largos usan more, y good y bad son irregulares",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Long adjectives · adjetivos largos",
+					"head": [
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "comparativo"
+						}
+					],
+					"rows": [
+						[
+							"expensive",
+							"*more expensive* than"
+						],
+						[
+							"interesting",
+							"*more interesting* than"
+						],
+						[
+							"beautiful",
+							"*more beautiful* than"
+						],
+						[
+							"difficult",
+							"*more difficult* than"
+						]
+					],
+					"note": "Con dos sílabas o más (y sin -y final) se pone **more** delante y el adjetivo no cambia."
+				},
+				{
+					"kind": "table",
+					"title": "Irregular · irregulares",
+					"head": [
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "comparativo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"good",
+							"*better*",
+							"Your idea is better than mine."
+						],
+						[
+							"bad",
+							"*worse*",
+							"The weather is worse today."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "More … than",
+					"head": [
+						"quién",
+						"comparación",
+						"con qué"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "This coat"
+								},
+								{
+									"de": "is more expensive than"
+								},
+								{
+									"de": "that coat."
+								}
+							],
+							"en": "Este abrigo es más caro que ese."
+						},
+						{
+							"cells": [
+								{
+									"de": "The map"
+								},
+								{
+									"de": "is more interesting than"
+								},
+								{
+									"de": "the book."
+								}
+							],
+							"en": "El mapa es más interesante que el libro."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Better, no «more good»",
+					"text": "«Mejor» es **better**, no *gooder* ni *more good*. «Peor» es **worse**, no *badder* ni *more bad*. Y con un adjetivo largo no añadas -er: **more expensive**, no *expensiver*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "This coat is",
+						"options": [
+							"more expensive",
+							"expensiver"
+						],
+						"after": "than that coat.",
+						"answer": "more expensive"
+					},
+					{
+						"before": "Your idea is",
+						"options": [
+							"better",
+							"gooder"
+						],
+						"after": "than my idea.",
+						"answer": "better"
+					},
+					{
+						"before": "The weather is",
+						"options": [
+							"worse",
+							"badder"
+						],
+						"after": "today.",
+						"answer": "worse"
+					},
+					{
+						"before": "Ben is",
+						"options": [
+							"taller",
+							"more tall"
+						],
+						"after": "than Tom.",
+						"answer": "taller"
+					},
+					{
+						"before": "The map is",
+						"options": [
+							"more interesting",
+							"interestinger"
+						],
+						"after": "than the book.",
+						"answer": "more interesting"
+					},
+					{
+						"before": "The coat is",
+						"options": [
+							"warmer",
+							"more warm"
+						],
+						"after": "than the jacket.",
+						"answer": "warmer"
+					}
+				]
+			},
+			"fact": "Al comparar, los estadounidenses dicen a menudo *much*: *Alaska is much bigger*. Y *a little* para una diferencia pequeña: *a little colder*."
+		}
+	],
+	"document": {
+		"photo": "b2en12_compare_doc",
+		"caption": "A fact card: two states",
+		"intro": "Una tarjeta con datos de dos estados, uno junto al otro. Los números están redondeados. *Capital* es «capital»; *biggest city* es «la ciudad más grande»; *people* es «gente»; *feet* es «pies».",
+		"fact": "Las tarjetas de datos como esta se usan en las escuelas de Estados Unidos para comparar dos estados. Los números se dan en millas y en pies, no en kilómetros ni en metros.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Two states",
+				"instruction": "Lee la tarjeta y completa cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The capital of Alaska is",
+						"after": ".",
+						"answer": "Juneau"
+					},
+					{
+						"before": "The capital of Texas is",
+						"after": ".",
+						"answer": "Austin"
+					},
+					{
+						"before": "The biggest city in Texas is",
+						"after": ".",
+						"answer": "Houston"
+					},
+					{
+						"before": "Denali is",
+						"after": "feet high.",
+						"answer": "20,310"
+					},
+					{
+						"before": "Texas has about",
+						"after": "people.",
+						"answer": "29 million"
+					}
+				]
+			},
+			{
+				"title": "Which one?",
+				"instruction": "Lee la tarjeta y rodea lo correcto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Alaska is",
+						"options": [
+							"bigger",
+							"smaller"
+						],
+						"after": "than Texas.",
+						"answer": "bigger"
+					},
+					{
+						"before": "",
+						"options": [
+							"Texas",
+							"Alaska"
+						],
+						"after": "has more people.",
+						"answer": "Texas"
+					},
+					{
+						"before": "Denali is",
+						"options": [
+							"higher",
+							"colder"
+						],
+						"after": "than Guadalupe Peak.",
+						"answer": "higher"
+					},
+					{
+						"before": "Anchorage is the biggest city in",
+						"options": [
+							"Alaska",
+							"Texas"
+						],
+						"after": ".",
+						"answer": "Alaska"
+					},
+					{
+						"before": "The Lone Star State is",
+						"options": [
+							"Texas",
+							"Alaska"
+						],
+						"after": ".",
+						"answer": "Texas"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "-er or more?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Alaska is",
+					"options": [
+						"bigger",
+						"more big"
+					],
+					"after": "than Texas.",
+					"answer": "bigger"
+				},
+				{
+					"before": "A plane is",
+					"options": [
+						"faster",
+						"more fast"
+					],
+					"after": "than a bus.",
+					"answer": "faster"
+				},
+				{
+					"before": "This coat is",
+					"options": [
+						"more expensive",
+						"expensiver"
+					],
+					"after": "than that coat.",
+					"answer": "more expensive"
+				},
+				{
+					"before": "The blue coat is",
+					"options": [
+						"cheaper",
+						"more cheap"
+					],
+					"after": "than the red coat.",
+					"answer": "cheaper"
+				},
+				{
+					"before": "Winter is",
+					"options": [
+						"colder",
+						"more cold"
+					],
+					"after": "than fall.",
+					"answer": "colder"
+				},
+				{
+					"before": "The map is",
+					"options": [
+						"more interesting",
+						"interestinger"
+					],
+					"after": "than the book.",
+					"answer": "more interesting"
+				},
+				{
+					"before": "My pie is",
+					"options": [
+						"better",
+						"gooder"
+					],
+					"after": "than your pie.",
+					"answer": "better"
+				},
+				{
+					"before": "The weather is",
+					"options": [
+						"worse",
+						"badder"
+					],
+					"after": "than on Monday.",
+					"answer": "worse"
+				}
+			]
+		},
+		{
+			"title": "Make a comparison",
+			"instruction": "Escribe una frase con el adjetivo entre paréntesis.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Alaska / Texas (big)",
+					"answer": "Alaska is bigger than Texas."
+				},
+				{
+					"prompt": "Texas / Alaska (hot)",
+					"answer": "Texas is hotter than Alaska."
+				},
+				{
+					"prompt": "a plane / a bus (fast)",
+					"answer": "A plane is faster than a bus."
+				},
+				{
+					"prompt": "the blue coat / the red coat (cheap)",
+					"answer": "The blue coat is cheaper than the red coat."
+				},
+				{
+					"prompt": "a coat / a jacket (expensive)",
+					"answer": "A coat is more expensive than a jacket."
+				},
+				{
+					"prompt": "my pie / your pie (good)",
+					"answer": "My pie is better than your pie."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "thermometer",
+					"label": "",
+					"answer": "a thermometer"
+				},
+				{
+					"image": "cpd_sturm",
+					"label": "",
+					"answer": "a storm"
+				},
+				{
+					"image": "wolke",
+					"label": "",
+					"answer": "a cloud"
+				},
+				{
+					"image": "flagge",
+					"label": "",
+					"answer": "a flag"
+				},
+				{
+					"image": "cpd_sonne",
+					"label": "",
+					"answer": "a sun"
+				},
+				{
+					"image": "insel",
+					"label": "",
+					"answer": "an island"
+				},
+				{
+					"image": "mantel",
+					"label": "",
+					"answer": "a coat"
+				}
+			]
+		},
+		{
+			"title": "Than me, than him",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "Ana is tall. I am shorter than",
+					"options": [
+						"her",
+						"she"
+					],
+					"after": ".",
+					"answer": "her"
+				},
+				{
+					"before": "Tom is a cook. Ben is a better driver than",
+					"options": [
+						"him",
+						"he"
+					],
+					"after": ".",
+					"answer": "him"
+				},
+				{
+					"before": "You are faster than",
+					"options": [
+						"me",
+						"I"
+					],
+					"after": ".",
+					"answer": "me"
+				},
+				{
+					"before": "We are old. Our parents are older than",
+					"options": [
+						"us",
+						"we"
+					],
+					"after": ".",
+					"answer": "us"
+				},
+				{
+					"before": "Tom and Ben are tall. Ana is shorter than",
+					"options": [
+						"them",
+						"they"
+					],
+					"after": ".",
+					"answer": "them"
+				},
+				{
+					"before": "Omar is old. I am older than",
+					"options": [
+						"him",
+						"he"
+					],
+					"after": ".",
+					"answer": "him"
+				},
+				{
+					"before": "Mom is cold. Dad is colder than",
+					"options": [
+						"her",
+						"she"
+					],
+					"after": ".",
+					"answer": "her"
+				}
+			]
+		},
+		{
+			"title": "Compare",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"Alaska is bigger than",
+				"Texas has more people than",
+				"Denali is higher than",
+				"Winter is colder than",
+				"A plane is faster than",
+				"A coat is warmer than"
+			],
+			"right": [
+				"summer.",
+				"Texas.",
+				"a jacket.",
+				"Alaska.",
+				"a bus.",
+				"Guadalupe Peak."
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "Tim at the airport",
+			"instruction": "Escucha la misma grabación del código Listen, ahora con otras preguntas. Atención: es otra historia, la de un viajero llamado Tim (no es Tom), con los avisos de una tienda y de un aeropuerto. Ayuda: *bag* es «maleta». Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Flight 482 goes to ...",
+					"answer": "Denver"
+				},
+				{
+					"prompt": "Rows 20 to ... board first.",
+					"answer": "30"
+				},
+				{
+					"prompt": "The gate closes in two ...",
+					"answer": "minutes"
+				},
+				{
+					"prompt": "The store closes in ... minutes.",
+					"answer": "ten"
+				},
+				{
+					"prompt": "Tim needs a sandwich and some ...",
+					"answer": "water"
+				},
+				{
+					"prompt": "Please do not leave your ... alone.",
+					"answer": "bags"
+				},
+				{
+					"prompt": "Tim: “Wait for me! I'm ...”",
+					"answer": "running"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Alaska is more big than Texas.",
+					"answer": "Alaska is bigger than Texas."
+				},
+				{
+					"prompt": "Texas is hotter that Alaska.",
+					"answer": "Texas is hotter than Alaska."
+				},
+				{
+					"prompt": "This coat is expensiver than that coat.",
+					"answer": "This coat is more expensive than that coat."
+				},
+				{
+					"prompt": "My pie is gooder than your pie.",
+					"answer": "My pie is better than your pie."
+				},
+				{
+					"prompt": "Ana is taller than he.",
+					"answer": "Ana is taller than him."
+				},
+				{
+					"prompt": "The weather is more bad today.",
+					"answer": "The weather is worse today."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "freeze",
+						"en": "congelarse",
+						"eg": "Water can freeze at 32 degrees."
+					},
+					{
+						"de": "melt",
+						"en": "derretirse",
+						"eg": "The ice can melt in the sun."
+					},
+					{
+						"de": "wear",
+						"en": "llevar puesto",
+						"eg": "In winter I wear a big coat."
+					},
+					{
+						"de": "feel",
+						"en": "sentir(se)",
+						"eg": "I feel warm now."
+					},
+					{
+						"de": "compare",
+						"en": "comparar",
+						"eg": "I compare two coats."
+					},
+					{
+						"de": "grow",
+						"en": "crecer",
+						"eg": "Trees grow slowly in the cold."
+					},
+					{
+						"de": "travel",
+						"en": "viajar",
+						"eg": "We travel by plane."
+					},
+					{
+						"de": "win",
+						"en": "ganar",
+						"eg": "Our team can win."
+					}
+				]
+			},
+			{
+				"title": "Comparing words · palabras para comparar",
+				"items": [
+					{
+						"de": "farther",
+						"en": "más lejos",
+						"eg": "Alaska is farther from Bogotá than Miami is."
+					},
+					{
+						"de": "closer",
+						"en": "más cerca",
+						"eg": "Miami is closer to Bogotá."
+					},
+					{
+						"de": "thinner",
+						"en": "más delgado",
+						"eg": "My jacket is thinner than your coat."
+					},
+					{
+						"de": "thicker",
+						"en": "más grueso",
+						"eg": "This coat is thicker."
+					},
+					{
+						"de": "lower",
+						"en": "más bajo",
+						"eg": "The temperature is lower today."
+					},
+					{
+						"de": "much",
+						"en": "mucho (con un comparativo)",
+						"eg": "Alaska is much bigger than Texas."
+					},
+					{
+						"de": "almost",
+						"en": "casi",
+						"eg": "It is almost freezing."
+					},
+					{
+						"de": "same",
+						"en": "mismo",
+						"eg": "We have the same coat."
+					}
+				]
+			},
+			{
+				"title": "In Alaska · en Alaska",
+				"items": [
+					{
+						"de": "daylight",
+						"en": "luz del día",
+						"eg": "In summer there is more daylight."
+					},
+					{
+						"de": "sled",
+						"en": "trineo",
+						"eg": "A dog pulls the sled."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: freeze · wear · much · closer · melt · daylight.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Water can",
+					"after": "at 32 degrees.",
+					"answer": "freeze"
+				},
+				{
+					"before": "In winter I",
+					"after": "a big coat.",
+					"answer": "wear"
+				},
+				{
+					"before": "Alaska is",
+					"after": "bigger than Texas.",
+					"answer": "much"
+				},
+				{
+					"before": "Bogotá is",
+					"after": "to Miami than to Alaska.",
+					"answer": "closer"
+				},
+				{
+					"before": "The ice can",
+					"after": "in the sun.",
+					"answer": "melt"
+				},
+				{
+					"before": "In summer Alaska has more",
+					"after": ": the sun stays up very late.",
+					"answer": "daylight"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, like -ing, me y us, much, some, going to, las indicaciones y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "6:45 →",
+					"answer": "a quarter to seven"
+				},
+				{
+					"prompt": "Tom loves (cook) ...",
+					"answer": "cooking"
+				},
+				{
+					"prompt": "Tom helps Omar and me. Tom helps ...",
+					"answer": "us"
+				},
+				{
+					"prompt": "How ___ cheese do you want? (much / many)",
+					"answer": "much"
+				},
+				{
+					"prompt": "I'd like ___ water, please. (some / any)",
+					"answer": "some"
+				},
+				{
+					"prompt": "We ___ going to leave at six. (is / are)",
+					"answer": "are"
+				},
+				{
+					"prompt": "Go ___ for two blocks. (straight / direct)",
+					"answer": "straight"
+				},
+				{
+					"prompt": "Two ___ (child)",
+					"answer": "children"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A postcard from the cold",
+			"intro": "Lee la postal de Ana a su mamá y escribe cinco frases comparando cosas de tu vida: tu ciudad, el verano, tu teléfono.",
+			"model": {
+				"by": "Ana, to her mom",
+				"de": "Dear Mom,\nAnchorage is much colder than Bogotá.\nThe coats here are more expensive.\nBut the mountains are more beautiful.\nI miss you. Love, Ana",
+				"en": "Querida mamá: Anchorage es mucho más fría que Bogotá. Los abrigos aquí son más caros. Pero las montañas son más bonitas. Te extraño. Con cariño, Ana"
+			},
+			"task": {
+				"title": "Five comparisons",
+				"instruction": "Cinco frases con comparativos.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My city is",
+						"after": "than Anchorage."
+					},
+					{
+						"before": "Summer is",
+						"after": "than winter."
+					},
+					{
+						"before": "My phone is",
+						"after": "than my friend's phone."
+					},
+					{
+						"before": "My room is",
+						"after": "than the kitchen."
+					},
+					{
+						"before": "English is",
+						"after": "than homework."
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My city is warmer than Anchorage. Summer is better than winter. My phone is cheaper than my friend's phone. My room is smaller than the kitchen. English is more interesting than homework."
+			},
+			"checklist": [
+				"*-er than* con adjetivos cortos, *more … than* con los largos",
+				"*better* y *worse*, nunca *gooder* ni *more bad*",
+				"*than* y no *that*, y después de *than*, *me*, *him*, *her*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: compara dos ciudades o dos estados con -er than y more … than. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Otra vez los avisos y Tim con su prisa: escucha la grabación entera y esta vez apunta lo que pasa en el aeropuerto."
+	},
+	"canDo": [
+		"Puedo comparar con -er than: bigger than, colder than, cheaper than",
+		"Puedo comparar con more … than: more expensive than",
+		"Puedo usar better y worse, y decir than me, than him",
+		"Puedo leer una tarjeta con datos de dos lugares y decir cuál es más grande"
+	]
+}

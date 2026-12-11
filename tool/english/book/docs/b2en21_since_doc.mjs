@@ -1,0 +1,32 @@
+// A résumé (made-up person and places; phone 555-01xx).
+export default (h) => {
+	const W = 1600, H = 2200;
+	const { t } = h;
+	const GREEN = '#3f6b4e';
+	let b = '';
+	b += `<rect x="60" y="60" width="${W - 120}" height="${H - 120}" fill="#fffefa" stroke="#bdbdb0" stroke-width="4"/>`;
+	b += t(150, 230, 'ANA MORALES', 118, { font: 'Georgia', weight: 700, fill: '#1f2d24', spacing: 4 });
+	b += `<rect x="150" y="262" width="${W - 300}" height="8" fill="${GREEN}"/>`;
+	b += t(150, 340, '14 Pine Street, Apt. 3 · Brooklyn, NY 11201', 46, { font: 'Arial', fill: '#333' });
+	b += t(150, 405, 'Phone: 718-555-0142 · Email: ana.morales@example.com', 46, { font: 'Arial', fill: '#333' });
+	const head = (y, s) => t(150, y, s, 44, { font: 'Arial', weight: 700, fill: GREEN, spacing: 5 }) + `<line x1="150" y1="${y + 16}" x2="${W - 150}" y2="${y + 16}" stroke="#c7d3ca" stroke-width="3"/>`;
+	b += head(520, 'JOB WANTED');
+	b += t(150, 595, 'Server at a café in Chicago', 56, { font: 'Georgia', fill: '#222' });
+	b += head(720, 'WORK');
+	b += t(150, 805, 'Server', 56, { font: 'Georgia', weight: 700, fill: '#222' });
+	b += t(420, 805, 'Café Luna, Bogotá, Colombia', 52, { font: 'Georgia', fill: '#222' });
+	b += t(150, 875, '2019 – 2023 (4 years)', 48, { font: 'Georgia', style: 'italic', fill: '#555' });
+	b += t(190, 945, '• took orders and served customers', 46, { font: 'Arial', fill: '#333' });
+	b += t(190, 1010, '• used a big coffee machine every day', 46, { font: 'Arial', fill: '#333' });
+	b += t(150, 1135, 'Cashier', 56, { font: 'Georgia', weight: 700, fill: '#222' });
+	b += t(470, 1135, 'Panadería Central, Bogotá, Colombia', 52, { font: 'Georgia', fill: '#222' });
+	b += t(150, 1205, '2017 – 2019 (2 years)', 48, { font: 'Georgia', style: 'italic', fill: '#555' });
+	b += t(190, 1275, '• worked with the cash register and the bakery orders', 46, { font: 'Arial', fill: '#333' });
+	b += head(1420, 'SCHOOL');
+	b += t(150, 1500, 'Instituto Comercial, Bogotá · 2016', 50, { font: 'Georgia', fill: '#222' });
+	b += head(1640, 'LANGUAGES');
+	b += t(150, 1720, 'Spanish · English', 54, { font: 'Georgia', fill: '#222' });
+	b += head(1860, 'SKILLS');
+	b += t(150, 1940, 'coffee machine · cash register · computer', 54, { font: 'Georgia', fill: '#222' });
+	return { w: W, h: H, svg: h.svgDoc(W, H, b, '#e4e8e1') };
+};

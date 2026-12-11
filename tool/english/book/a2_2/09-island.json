@@ -1,0 +1,1549 @@
+{
+	"id": "island",
+	"n": 9,
+	"title": "Do you know where …?",
+	"subtitle": "Una pregunta dentro de otra, con el orden normal (Do you know where the ferry leaves from?), y qué forma sigue a un verbo: enjoy reading, want to go",
+	"world": "Alcatraz Island, San Francisco Bay, California",
+	"accent": "terracotta",
+	"quiz": "en_a2_2_indirect",
+	"listenQuiz": "en_a2_2_listen_tourist",
+	"speakQuiz": "en_a2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The ferry, the prison, the visit",
+				"note": "Tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_alcatraz",
+				"for": "Visiting Alcatraz: advice for a first visit",
+				"note": "Otro texto sobre Alcatraz, con fechas y consejos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_indirect",
+				"for": "Do you know where the ferry leaves from?",
+				"note": "Preguntas indirectas: sujeto y luego verbo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_verb_patterns",
+				"for": "Enjoy reading, want to go",
+				"note": "Elige -ing o to + verbo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_indirect",
+				"for": "The ferry schedule",
+				"note": "Más preguntas corteses, como en un muelle."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_indirect",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de preguntas indirectas."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_verb_patterns",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica de -ing y to + verbo."
+			},
+			{
+				"quiz": "en_a2_2_listen_tourist",
+				"for": "Listen again",
+				"note": "Es otra ciudad, con una turista llamada Anna, no Ana: escucha las preguntas corteses."
+			},
+			{
+				"quiz": "en_a2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Haz preguntas corteses en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un ferry, una cárcel famosa y una visita guiada. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At the ferry · en el ferry",
+				"items": [
+					{
+						"de": "terminal",
+						"en": "terminal",
+						"image": "enb_ferry_terminal"
+					},
+					{
+						"de": "deck",
+						"en": "cubierta",
+						"image": "enb_deck"
+					},
+					{
+						"de": "crew",
+						"en": "tripulación",
+						"image": "enb_crew"
+					},
+					{
+						"de": "one-way ticket",
+						"en": "boleto de ida"
+					},
+					{
+						"de": "gangway",
+						"en": "pasarela de embarque",
+						"image": "enb_gangway"
+					},
+					{
+						"de": "departure gate",
+						"en": "puerta de salida",
+						"image": "enb_departure_gate"
+					},
+					{
+						"de": "ticket line",
+						"en": "fila para comprar boletos",
+						"image": "enb_ticket_line"
+					},
+					{
+						"de": "foghorn",
+						"en": "sirena de niebla",
+						"image": "enb_foghorn"
+					},
+					{
+						"de": "wheelhouse",
+						"en": "timonera",
+						"image": "enb_wheelhouse"
+					},
+					{
+						"de": "bag check",
+						"en": "revisión de bolsas",
+						"image": "enb_bag_check"
+					}
+				]
+			},
+			{
+				"title": "The prison · la cárcel",
+				"items": [
+					{
+						"de": "prison",
+						"en": "cárcel, prisión",
+						"image": "enb_prison"
+					},
+					{
+						"de": "prisoner",
+						"en": "preso",
+						"image": "enb_prisoner"
+					},
+					{
+						"de": "warden",
+						"en": "director de la cárcel",
+						"image": "enb_warden"
+					},
+					{
+						"de": "criminal",
+						"en": "criminal"
+					},
+					{
+						"de": "cell",
+						"en": "celda",
+						"image": "enb_cell"
+					},
+					{
+						"de": "bars",
+						"en": "barrotes",
+						"image": "enb_bars"
+					},
+					{
+						"de": "robber",
+						"en": "ladrón"
+					},
+					{
+						"de": "mess hall",
+						"en": "comedor de la cárcel",
+						"image": "enb_mess_hall"
+					},
+					{
+						"de": "exercise yard",
+						"en": "patio de ejercicio",
+						"image": "enb_exercise_yard"
+					},
+					{
+						"de": "handcuffs",
+						"en": "esposas",
+						"image": "enb_handcuffs"
+					}
+				]
+			},
+			{
+				"title": "The visit · la visita",
+				"items": [
+					{
+						"de": "audio guide",
+						"en": "audioguía",
+						"image": "enb_audio_guide"
+					},
+					{
+						"de": "recording",
+						"en": "grabación"
+					},
+					{
+						"de": "tour group",
+						"en": "grupo de visita"
+					},
+					{
+						"de": "mystery",
+						"en": "misterio"
+					},
+					{
+						"de": "history",
+						"en": "historia"
+					},
+					{
+						"de": "metal detector",
+						"en": "detector de metales",
+						"image": "enb_metal_detector"
+					},
+					{
+						"de": "crime",
+						"en": "delito"
+					},
+					{
+						"de": "escape",
+						"en": "fuga"
+					},
+					{
+						"de": "legend",
+						"en": "leyenda"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Do you know where the ferry leaves from?",
+				"en": "¿Sabes de dónde sale el ferry?"
+			},
+			{
+				"de": "Could you tell me what time it leaves?",
+				"en": "¿Podría decirme a qué hora sale?"
+			},
+			{
+				"de": "I don't know how long the trip takes.",
+				"en": "No sé cuánto dura el viaje."
+			},
+			{
+				"de": "Can you tell me if there is a restroom?",
+				"en": "¿Puede decirme si hay un baño?"
+			},
+			{
+				"de": "I wonder whether the tour is in English.",
+				"en": "Me pregunto si la visita es en inglés."
+			},
+			{
+				"de": "I'd like to know how much it costs.",
+				"en": "Quisiera saber cuánto cuesta."
+			},
+			{
+				"de": "I enjoy looking at the sea.",
+				"en": "Disfruto mirando el mar."
+			},
+			{
+				"de": "I want to see the cells.",
+				"en": "Quiero ver las celdas."
+			},
+			{
+				"de": "We decided to take the early ferry.",
+				"en": "Decidimos tomar el ferry temprano."
+			},
+			{
+				"de": "Do you mind waiting?",
+				"en": "¿Te importa esperar?"
+			}
+		],
+		"more": "Also on the island · también en la isla"
+	},
+	"opener": {
+		"photo": "b2en22_island_opener",
+		"caption": "A prison on a small island in warm light.",
+		"questions": [
+			"Is there a bridge on the right?",
+			"What color is the sea?",
+			"Is the prison on a hill?"
+		],
+		"fact": "La isla de Alcatraz está en la bahía de San Francisco, a unos dos kilómetros de la costa. La luz cálida de la foto es la de las primeras o las últimas horas del día. El edificio grande de arriba es el cellhouse, donde estaban las celdas. Al fondo, a la derecha, se ve un puente de la bahía.",
+		"en": {
+			"caption": "Una cárcel en una isla pequeña, con luz cálida.",
+			"questions": [
+				"¿Hay un puente a la derecha?",
+				"¿De qué color es el mar?",
+				"¿Está la cárcel en una colina?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cellhouse",
+				"x": 24,
+				"y": 46,
+				"en": "edificio de las celdas"
+			},
+			{
+				"de": "shrubs",
+				"x": 54,
+				"y": 52,
+				"en": "arbustos"
+			},
+			{
+				"de": "stone wall",
+				"x": 66,
+				"y": 56.5,
+				"en": "muro de piedra"
+			},
+			{
+				"de": "rock face",
+				"x": 20,
+				"y": 66,
+				"en": "pared de roca"
+			},
+			{
+				"de": "ledge",
+				"x": 45,
+				"y": 66,
+				"en": "repisa de roca"
+			},
+			{
+				"de": "boulder",
+				"x": 79,
+				"y": 75.5,
+				"side": "left",
+				"en": "peñasco, roca grande"
+			},
+			{
+				"de": "suspension bridge",
+				"x": 88,
+				"y": 60.5,
+				"side": "left",
+				"en": "puente colgante"
+			}
+		]
+	},
+	"reading": {
+		"title": "The last ferry",
+		"intro": "Ana, Tom y Ben van en ferry a la isla de Alcatraz. Dana trabaja en el ferry y contesta sus preguntas. Después, en la isla, Tom no puede dejar de sacar fotos.",
+		"photos": [
+			{
+				"photo": "b2en22_island_read1",
+				"caption": "The cells are empty today."
+			},
+			{
+				"photo": "b2en22_island_read2",
+				"caption": "Flowers grow in front of the old prison."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Excuse me, could you tell me where the ferry to the island leaves from?"
+			},
+			{
+				"who": "Dana",
+				"de": "It leaves from the pier on your left. Do you have your tickets?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, we do. Do you know if the ferry is on time?"
+			},
+			{
+				"who": "Dana",
+				"de": "It is. It leaves at ten o'clock. The last ferry back leaves at four-thirty."
+			},
+			{
+				"who": "Tom",
+				"de": "I'd like to know how long the trip takes. I want to take a lot of photos."
+			},
+			{
+				"who": "Dana",
+				"de": "Fifteen minutes. Please wait at the departure gate."
+			},
+			{
+				"who": "Ben",
+				"de": "Look at the cells! Do you know how many prisoners lived here?"
+			},
+			{
+				"who": "Ana",
+				"de": "I wonder if the audio guide knows."
+			},
+			{
+				"who": "Tom",
+				"de": "I enjoy listening to this recording. It's a mystery!"
+			},
+			{
+				"who": "Tom",
+				"de": "I decided to take one more photo of the cells."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom! It's four-ten. Do you know where the dock is?"
+			},
+			{
+				"who": "Ben",
+				"de": "I don't know! Run!"
+			},
+			{
+				"who": "Dana",
+				"de": "Hurry! I'm closing the gangway."
+			},
+			{
+				"who": "Tom",
+				"de": "Thank you! I promise to stop taking so many photos."
+			},
+			{
+				"who": "Ana",
+				"de": "I'll keep the camera until we are home."
+			}
+		],
+		"en": "Ana: Disculpe, ¿podría decirme de dónde sale el ferry a la isla? · Dana: Sale del muelle que está a su izquierda. ¿Tienen sus boletos? · Ben: Sí. ¿Sabe si el ferry sale a tiempo? · Dana: Sí. Sale a las diez. El último ferry de regreso sale a las cuatro y media. · Tom: Quisiera saber cuánto dura el viaje. Quiero sacar muchas fotos. · Dana: Quince minutos. Esperen en la puerta de salida, por favor. · Ben: ¡Miren las celdas! ¿Saben cuántos presos vivieron aquí? · Ana: Me pregunto si la audioguía lo sabe. · Tom: Disfruto escuchando esta grabación. ¡Es un misterio! · Tom: Decidí sacar una foto más de las celdas. · Ana: ¡Tom! Son las cuatro y diez. ¿Sabes dónde está el muelle? · Ben: ¡No sé! ¡Corran! · Dana: ¡Rápido! Voy a cerrar la pasarela. · Tom: ¡Gracias! Prometo dejar de sacar tantas fotos. · Ana: Me quedo con la cámara hasta que lleguemos a casa.",
+		"fact": "Alcatraz fue una cárcel federal de 1934 a 1963. Hoy es parte de un parque nacional, y se llega en ferry. La audioguía de la isla tiene las voces de antiguos guardias y presos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The ferry leaves at",
+						"options": [
+							"ten o'clock",
+							"four-thirty"
+						],
+						"after": ".",
+						"answer": "ten o'clock"
+					},
+					{
+						"before": "The trip takes",
+						"options": [
+							"fifteen minutes",
+							"an hour"
+						],
+						"after": ".",
+						"answer": "fifteen minutes"
+					},
+					{
+						"before": "Tom wants to take a lot of",
+						"options": [
+							"photos",
+							"tickets"
+						],
+						"after": ".",
+						"answer": "photos"
+					},
+					{
+						"before": "Ben asks how many",
+						"options": [
+							"prisoners",
+							"boats"
+						],
+						"after": "lived there.",
+						"answer": "prisoners"
+					},
+					{
+						"before": "At four-ten the friends are",
+						"options": [
+							"on the island",
+							"on the ferry"
+						],
+						"after": ".",
+						"answer": "on the island"
+					},
+					{
+						"before": "At the end, Dana is closing the",
+						"options": [
+							"gangway",
+							"cell"
+						],
+						"after": ".",
+						"answer": "gangway"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom, Ben o Dana.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who asks where the ferry leaves from?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who works on the ferry?",
+						"answer": "Dana"
+					},
+					{
+						"prompt": "Who enjoys the recording?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who asks if the ferry is on time?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who will keep the camera?",
+						"answer": "Ana"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Do you know where the ferry leaves from?",
+			"subheading": "Una pregunta dentro de otra: sujeto y verbo en su orden normal, sin do ni does",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Direct and indirect",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "pregunta directa"
+						},
+						{
+							"text": "pregunta indirecta"
+						}
+					],
+					"rows": [
+						[
+							"con palabra wh-",
+							"Where **is** the pier?",
+							"Could you tell me where the pier **is**?"
+						],
+						[
+							"con do / does",
+							"What time **does** it leave?",
+							"Do you know what time it **leaves**?"
+						],
+						[
+							"sí o no",
+							"**Is** the ferry on time?",
+							"Do you know **if** the ferry is on time?"
+						]
+					],
+					"note": "Después de *Could you tell me…?* o *Do you know…?* la pregunta vuelve al orden normal: primero el sujeto y luego el verbo. No hay *do*, *does* ni *did*. En las preguntas de sí o no se añade *if* (o *whether*)."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"fórmula",
+						"palabra wh-",
+						"sujeto",
+						"verbo"
+					],
+					"hot": [
+						2,
+						3
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Could you tell me"
+								},
+								{
+									"de": "where"
+								},
+								{
+									"de": "the ferry"
+								},
+								{
+									"de": "leaves from?"
+								}
+							],
+							"en": "¿Podría decirme de dónde sale el ferry?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Do you know"
+								},
+								{
+									"de": "what time"
+								},
+								{
+									"de": "the tour"
+								},
+								{
+									"de": "starts?"
+								}
+							],
+							"en": "¿Sabes a qué hora empieza la visita?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Can you tell me"
+								},
+								{
+									"de": "how long"
+								},
+								{
+									"de": "the trip"
+								},
+								{
+									"de": "takes?"
+								}
+							],
+							"en": "¿Puedes decirme cuánto dura el viaje?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I don't know"
+								},
+								{
+									"de": "where"
+								},
+								{
+									"de": "the exit"
+								},
+								{
+									"de": "is."
+								}
+							],
+							"en": "No sé dónde está la salida."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "If and whether",
+					"rows": [
+						{
+							"a": "Is the tour in English? → Do you know **if** the tour is in English?",
+							"b": "¿Sabes si la visita es en inglés?"
+						},
+						{
+							"a": "Can I take photos? → Could you tell me **if** I can take photos?",
+							"b": "¿Podría decirme si puedo sacar fotos?"
+						},
+						{
+							"a": "I wonder **whether** the ferry is full.",
+							"b": "Me pregunto si el ferry está lleno."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El verbo no va delante",
+					"text": "En español dices «¿Sabes dónde *está* el baño?», con el verbo antes del sujeto. Es fácil copiarlo al inglés, pero está mal: *Do you know where is the restroom?* Bien: **Do you know where the restroom is?** Tampoco se usa *does*: mal *what time does it leave*, bien **what time it leaves**. Lo mismo pasa después de *I don't know…*: *I don't know where it is.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Could you tell me where the pier",
+						"options": [
+							"is",
+							"is it"
+						],
+						"after": "?",
+						"answer": "is"
+					},
+					{
+						"before": "Do you know what time the ferry",
+						"options": [
+							"leaves",
+							"does leave"
+						],
+						"after": "?",
+						"answer": "leaves"
+					},
+					{
+						"before": "Can you tell me",
+						"options": [
+							"if",
+							"what"
+						],
+						"after": "the tour is in English?",
+						"answer": "if"
+					},
+					{
+						"before": "I don't know where",
+						"options": [
+							"he is",
+							"is he"
+						],
+						"after": ".",
+						"answer": "he is"
+					},
+					{
+						"before": "Do you know how long the trip",
+						"options": [
+							"takes",
+							"does take"
+						],
+						"after": "?",
+						"answer": "takes"
+					},
+					{
+						"before": "Could you tell me where",
+						"options": [
+							"I can buy",
+							"can I buy"
+						],
+						"after": "a ticket?",
+						"answer": "I can buy"
+					}
+				]
+			},
+			"fact": "Una pregunta indirecta suena más amable que una directa. En un lugar público es más cortés decir *Could you tell me where the restroom is?* que *Where is the restroom?*"
+		},
+		{
+			"heading": "I enjoy reading, I want to go",
+			"subheading": "Cada verbo pide su forma: -ing o to + verbo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Which form?",
+					"head": [
+						{
+							"text": "+ -ing"
+						},
+						{
+							"text": "+ to + verbo"
+						},
+						{
+							"text": "los dos"
+						}
+					],
+					"rows": [
+						[
+							"enjoy, finish, mind",
+							"want, need, hope",
+							"like, love, hate"
+						],
+						[
+							"keep, stop, avoid",
+							"plan, decide, promise",
+							"start"
+						],
+						[
+							"I enjoy **walking**.",
+							"I want **to see** the cells.",
+							"I love **walking** / **to walk**."
+						]
+					],
+					"note": "No se puede adivinar: cada verbo tiene su patrón y hay que aprenderlo con una frase corta. Los verbos de deseo y de plan (*want, hope, plan, decide, promise*) piden *to*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same idea in Spanish",
+					"rows": [
+						{
+							"a": "I enjoy listening to music.",
+							"b": "Disfruto escuchando música."
+						},
+						{
+							"a": "We decided to go.",
+							"b": "Decidimos ir."
+						},
+						{
+							"a": "I want you to come.",
+							"b": "Quiero que vengas. (en inglés no hay «que»)"
+						},
+						{
+							"a": "Do you mind waiting?",
+							"b": "¿Te importa esperar?"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Verb + verb",
+					"head": [
+						"sujeto",
+						"primer verbo",
+						"segundo verbo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "enjoys"
+								},
+								{
+									"de": "taking photos."
+								}
+							],
+							"en": "Tom disfruta sacando fotos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "wants"
+								},
+								{
+									"de": "to see the cells."
+								}
+							],
+							"en": "Ana quiere ver las celdas."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "decided"
+								},
+								{
+									"de": "to take the ferry."
+								}
+							],
+							"en": "Ben decidió tomar el ferry."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "finished"
+								},
+								{
+									"de": "looking at the cells."
+								}
+							],
+							"en": "Terminamos de mirar las celdas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No mezcles las formas",
+					"text": "Mal: *I enjoy to walk*, *I want walking*, *I want that you come*. Bien: **I enjoy walking**, **I want to walk**, **I want you to come**. Aprende cada verbo como una frase entera: *enjoy walking*, *want to go*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I enjoy",
+						"options": [
+							"taking",
+							"to take"
+						],
+						"after": "photos.",
+						"answer": "taking"
+					},
+					{
+						"before": "We want",
+						"options": [
+							"to see",
+							"seeing"
+						],
+						"after": "the cells.",
+						"answer": "to see"
+					},
+					{
+						"before": "She decided",
+						"options": [
+							"to stay",
+							"staying"
+						],
+						"after": "on the island.",
+						"answer": "to stay"
+					},
+					{
+						"before": "He finished",
+						"options": [
+							"looking",
+							"to look"
+						],
+						"after": "at the cells.",
+						"answer": "looking"
+					},
+					{
+						"before": "I want",
+						"options": [
+							"you to come",
+							"that you come"
+						],
+						"after": "with me.",
+						"answer": "you to come"
+					},
+					{
+						"before": "Do you mind",
+						"options": [
+							"waiting",
+							"to wait"
+						],
+						"after": "here?",
+						"answer": "waiting"
+					}
+				]
+			},
+			"fact": "*Like, love, hate* y *start* aceptan las dos formas sin cambiar el sentido: *I like walking* y *I like to walk*. Con *would like* va siempre *to*: *I would like to see the cells.*"
+		}
+	],
+	"document": {
+		"photo": "b2en22_island_doc",
+		"caption": "A ferry schedule",
+		"intro": "El horario de un ferry a una isla. Es inventado, como los precios. *Adult* es «adulto» y *child* es «niño»: ese precio es para niños de 5 a 11 años.",
+		"fact": "En los lugares muy visitados conviene reservar los boletos con tiempo, porque se agotan. Y mira siempre la hora del último ferry de regreso: perderlo es el peor final de una visita a una isla.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the schedule",
+				"instruction": "Lee el horario y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The trip takes",
+						"after": "minutes.",
+						"answer": "15"
+					},
+					{
+						"before": "The last ferry back leaves at",
+						"after": ".",
+						"answer": "4:30"
+					},
+					{
+						"before": "A child ticket costs $",
+						"after": ".",
+						"answer": "24"
+					},
+					{
+						"before": "Please arrive",
+						"after": "minutes early.",
+						"answer": "30"
+					},
+					{
+						"before": "The first ferry leaves at",
+						"after": "a.m.",
+						"answer": "9:00"
+					}
+				]
+			},
+			{
+				"title": "What does the schedule say?",
+				"instruction": "Rodea lo que dice el horario.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The ferry leaves from the",
+						"options": [
+							"city pier",
+							"island dock"
+						],
+						"after": "at 9:00.",
+						"answer": "city pier"
+					},
+					{
+						"before": "Pets are",
+						"options": [
+							"not allowed",
+							"allowed"
+						],
+						"after": "on the ferry.",
+						"answer": "not allowed"
+					},
+					{
+						"before": "The crew will check your",
+						"options": [
+							"bags",
+							"tickets"
+						],
+						"after": "at the gate.",
+						"answer": "bags"
+					},
+					{
+						"before": "On the island you can see the",
+						"options": [
+							"cells",
+							"museum"
+						],
+						"after": ".",
+						"answer": "cells"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Direct or indirect?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Do you know where",
+					"options": [
+						"the exit is",
+						"is the exit"
+					],
+					"after": "?",
+					"answer": "the exit is"
+				},
+				{
+					"before": "Could you tell me what time",
+					"options": [
+						"it opens",
+						"does it open"
+					],
+					"after": "?",
+					"answer": "it opens"
+				},
+				{
+					"before": "Can you tell me how much",
+					"options": [
+						"the ticket costs",
+						"does the ticket cost"
+					],
+					"after": "?",
+					"answer": "the ticket costs"
+				},
+				{
+					"before": "Do you know",
+					"options": [
+						"if",
+						"that"
+					],
+					"after": "the gift shop is open?",
+					"answer": "if"
+				},
+				{
+					"before": "Could you tell me",
+					"options": [
+						"how I get",
+						"how do I get"
+					],
+					"after": "to the dock?",
+					"answer": "how I get"
+				},
+				{
+					"before": "I'd like to know",
+					"options": [
+						"whether",
+						"what"
+					],
+					"after": "the tour is in English.",
+					"answer": "whether"
+				}
+			]
+		},
+		{
+			"title": "Make it polite",
+			"instruction": "Escribe las palabras que faltan. En las preguntas de sí o no, usa *if*.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Where is the dock? → Could you tell me where",
+					"after": "?",
+					"answer": "the dock is"
+				},
+				{
+					"before": "What time does the tour start? → Do you know what time",
+					"after": "?",
+					"answer": "the tour starts"
+				},
+				{
+					"before": "How much does the audio guide cost? → Can you tell me how much",
+					"after": "?",
+					"answer": "the audio guide costs"
+				},
+				{
+					"before": "Is the ferry full? → Do you know",
+					"after": "the ferry is full?",
+					"answer": "if"
+				},
+				{
+					"before": "How old is the prison? → Could you tell me how old",
+					"after": "?",
+					"answer": "the prison is"
+				},
+				{
+					"before": "Who is the warden? → Do you know who",
+					"after": "?",
+					"answer": "the warden is"
+				}
+			]
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Could you tell me where the ferry leaves from?",
+				"Do you know what time the last ferry leaves?",
+				"Can you tell me how long the trip takes?",
+				"Do you know if there is a restroom on the island?",
+				"Could you tell me where I can buy a souvenir?",
+				"Can you tell me how much a child ticket costs?"
+			],
+			"right": [
+				"Yes, there is.",
+				"From the pier.",
+				"Twenty-four dollars.",
+				"At four-thirty.",
+				"In the gift shop.",
+				"About fifteen minutes."
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "enb_ferry",
+					"label": "",
+					"answer": "a ferry"
+				},
+				{
+					"image": "enb_life_jacket",
+					"label": "",
+					"answer": "a life jacket"
+				},
+				{
+					"image": "enb_seagull",
+					"label": "",
+					"answer": "a seagull"
+				},
+				{
+					"image": "enb_postcard",
+					"label": "",
+					"answer": "a postcard"
+				},
+				{
+					"image": "kamera",
+					"label": "",
+					"answer": "a camera"
+				},
+				{
+					"image": "rucksack",
+					"label": "",
+					"answer": "a backpack"
+				},
+				{
+					"image": "ticket",
+					"label": "",
+					"answer": "a ticket"
+				}
+			]
+		},
+		{
+			"title": "-ing or to?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Tom enjoys",
+					"options": [
+						"listening",
+						"to listen"
+					],
+					"after": "to the audio guide.",
+					"answer": "listening"
+				},
+				{
+					"before": "Ana hopes",
+					"options": [
+						"to see",
+						"seeing"
+					],
+					"after": "the lighthouse.",
+					"answer": "to see"
+				},
+				{
+					"before": "Ben promised",
+					"options": [
+						"to wait",
+						"waiting"
+					],
+					"after": "at the gate.",
+					"answer": "to wait"
+				},
+				{
+					"before": "They keep",
+					"options": [
+						"taking",
+						"to take"
+					],
+					"after": "photos.",
+					"answer": "taking"
+				},
+				{
+					"before": "We plan",
+					"options": [
+						"to take",
+						"taking"
+					],
+					"after": "the early ferry.",
+					"answer": "to take"
+				},
+				{
+					"before": "She avoids",
+					"options": [
+						"standing",
+						"to stand"
+					],
+					"after": "near the edge.",
+					"answer": "standing"
+				}
+			]
+		},
+		{
+			"title": "Anna in a new city",
+			"instruction": "Escucha la grabación del código. Es otra ciudad, con otra turista: Anna (no Ana) y Ray, un empleado del centro de visitantes. No es San Francisco. Escribe la palabra o el número que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Anna has only ___ day in the city.",
+					"answer": "one"
+				},
+				{
+					"prompt": "The City Museum is on ___ Avenue.",
+					"answer": "Park"
+				},
+				{
+					"prompt": "Anna turns left at the ___.",
+					"answer": "bank"
+				},
+				{
+					"prompt": "The museum opens at ten and closes at ___.",
+					"answer": "five"
+				},
+				{
+					"prompt": "A ticket for an adult is ___ dollars.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "A soup and a sandwich cost about ___ dollars.",
+					"answer": "nine"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Do you know where is the pier?",
+					"answer": "Do you know where the pier is?"
+				},
+				{
+					"prompt": "Could you tell me what time does it open?",
+					"answer": "Could you tell me what time it opens?"
+				},
+				{
+					"prompt": "I enjoy to take photos.",
+					"answer": "I enjoy taking photos."
+				},
+				{
+					"prompt": "I want that you take a photo.",
+					"answer": "I want you to take a photo."
+				},
+				{
+					"prompt": "She decided going home.",
+					"answer": "She decided to go home."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "wonder",
+						"en": "preguntarse (aquí no es «maravilla»)",
+						"eg": "I *wonder* if the ferry is late."
+					},
+					{
+						"de": "whisper",
+						"en": "susurrar",
+						"eg": "Please *whisper* in the cell block."
+					},
+					{
+						"de": "depart",
+						"en": "salir, partir",
+						"eg": "The ferry will *depart* at ten."
+					},
+					{
+						"de": "stare",
+						"en": "mirar fijamente",
+						"eg": "Tom will *stare* at the cells."
+					},
+					{
+						"de": "recommend",
+						"en": "recomendar",
+						"eg": "I *recommend* the early ferry."
+					},
+					{
+						"de": "expect",
+						"en": "esperar, contar con",
+						"eg": "I *expect* to see a lot of seagulls."
+					},
+					{
+						"de": "mention",
+						"en": "mencionar",
+						"eg": "Dana did not *mention* the fog."
+					},
+					{
+						"de": "suggest",
+						"en": "sugerir",
+						"eg": "Ben will *suggest* taking the early ferry."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "frightening",
+						"en": "aterrador",
+						"eg": "The cell block is *frightening* at night."
+					},
+					{
+						"de": "strict",
+						"en": "estricto",
+						"eg": "The rules in the prison were *strict*."
+					},
+					{
+						"de": "rough",
+						"en": "agitado, picado",
+						"eg": "The sea is *rough* today."
+					},
+					{
+						"de": "rocky",
+						"en": "rocoso",
+						"eg": "The island is *rocky*."
+					},
+					{
+						"de": "impressive",
+						"en": "impresionante",
+						"eg": "The cellhouse is *impressive*."
+					},
+					{
+						"de": "guilty",
+						"en": "culpable",
+						"eg": "The man was *guilty* of a crime."
+					},
+					{
+						"de": "innocent",
+						"en": "inocente",
+						"eg": "She was *innocent*, so she went home."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "luckily",
+						"en": "por suerte",
+						"eg": "*Luckily*, the ferry was on time."
+					},
+					{
+						"de": "after that",
+						"en": "después de eso",
+						"eg": "First we saw the cells. *After that*, we had lunch."
+					},
+					{
+						"de": "in advance",
+						"en": "con anticipación",
+						"eg": "Buy your tickets *in advance*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una sola vez: wonder · recommend · frightening · rough · after that · luckily.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I",
+					"after": "if the tour is in English.",
+					"answer": "wonder"
+				},
+				{
+					"before": "I",
+					"after": "the early ferry. It is not full.",
+					"answer": "recommend"
+				},
+				{
+					"before": "The cell block is dark and",
+					"after": "at night.",
+					"answer": "frightening"
+				},
+				{
+					"before": "The sea is",
+					"after": "today, and the boat moves a lot.",
+					"answer": "rough"
+				},
+				{
+					"before": "First we saw the cells.",
+					"after": ", we had lunch.",
+					"answer": "After that"
+				},
+				{
+					"before": "",
+					"after": ", the ferry was late, so we did not miss it.",
+					"answer": "Luckily"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: if, mustn't, could, too, where, although y la pasiva. En dos frases hay letras para ayudarte.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If you ___ the ferry, you will be late. (miss)",
+					"answer": "miss"
+				},
+				{
+					"prompt": "It is free, so you ___ pay.",
+					"answer": "don't have to"
+				},
+				{
+					"prompt": "___ you open the door, please? (Co…)",
+					"answer": "Could"
+				},
+				{
+					"prompt": "This coat is ___ small for me.",
+					"answer": "too"
+				},
+				{
+					"prompt": "That is the town ___ Ana lives.",
+					"answer": "where"
+				},
+				{
+					"prompt": "___ it was cold, we walked on the deck. (Al…)",
+					"answer": "Although"
+				},
+				{
+					"prompt": "Jeans ___ made in the U.S.A.",
+					"answer": "are"
+				},
+				{
+					"prompt": "The photo ___ taken by Ana.",
+					"answer": "was"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A day on the island",
+			"intro": "Lee las frases de Ana y escribe cinco frases sobre un día en un lugar que visitas (real o inventado): preguntas corteses, lo que disfrutas y lo que quieres hacer.",
+			"model": {
+				"by": "Ana, to a friend",
+				"de": "Could you tell me where the museum is?\nI enjoy walking by the sea.\nI want to take a lot of photos.\nI wonder if the tour is in English.\nI'd like to know what time the last ferry leaves.",
+				"en": "Podría decirme dónde está el museo. Disfruto caminando junto al mar. Quiero sacar muchas fotos. Me pregunto si la visita es en inglés. Quisiera saber a qué hora sale el último ferry."
+			},
+			"task": {
+				"title": "Your day",
+				"instruction": "Cinco frases: una pregunta cortés, algo que disfrutas, algo que quieres hacer, algo que te preguntas y algo que quieres saber.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Could you tell me where",
+						"after": ""
+					},
+					{
+						"before": "I enjoy",
+						"after": ""
+					},
+					{
+						"before": "I want to",
+						"after": ""
+					},
+					{
+						"before": "I wonder if",
+						"after": ""
+					},
+					{
+						"before": "I'd like to know what time",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Could you tell me where the bus stop is? I enjoy listening to music. I want to visit my aunt. I wonder if she is at home. I'd like to know what time the bus leaves."
+			},
+			"checklist": [
+				"en la pregunta indirecta, sujeto y luego verbo, sin *do* ni *does*: *where the bus stop is*",
+				"*enjoy* + -ing; *want, decide, hope* + *to* + verbo",
+				"en las preguntas de sí o no, *if* o *whether*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y pregunta con cortesía a una IA que hace de empleado de un centro de visitantes: Could you tell me…? Do you know if…? Cuéntale también lo que disfrutas y lo que quieres hacer. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Es la turista Anna en un centro de visitantes, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo hacer una pregunta cortés: Could you tell me where the ferry leaves from?",
+		"Puedo preguntar si algo es verdad con if o whether: Do you know if it is open?",
+		"Puedo decir qué disfruto y qué quiero hacer: I enjoy walking, I want to see the cells",
+		"Puedo entender un horario de ferry y la hora del último regreso"
+	]
+}

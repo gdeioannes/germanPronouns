@@ -29,7 +29,9 @@ import { STORY_EPISODES } from '$lib/domain/stories';
 import { ALL_QUESTIONS, JA_NEIN_CATEGORIES } from '$lib/domain/janeinRounds';
 import { loadBook2 } from '$lib/domain/book2';
 import { plain } from '$lib/domain/companion';
+import { learning } from '$lib/domain/learning';
 import { bookLineVoices, voicedKey } from '$lib/audio/bookVoices';
+import { bookWording } from '$lib/domain/bookWording';
 
 const nouns = (nounData as { nouns: unknown[] }).nouns as SharedNoun[];
 
@@ -135,12 +137,12 @@ export async function spokenTexts(): Promise<SpokenText[]> {
 		const course = await loadCourse(card.id);
 		const locale = course.learnLocale;
 		for (const quiz of course.quizzes) {
-			for (const [text, source, dialogue] of quizTexts(quiz)) add(text, locale, source, quiz.level, dialogue);
+			for (const [text, source, dialogue] of quizTexts(quiz, locale)) add(text, locale, source, quiz.level, dialogue);
 			if (quiz.help?.context?.de) add(speakable(quiz.help.context.de), locale, 'help memory', quiz.level);
 			if (hasLesson(quiz)) {
 				// The word list the quiz page derives for a text quiz (+page.server.ts).
 				const vocab =
-					!quiz.help?.vocab?.length && !helpTableFor(quiz) ? vocabFor(quiz, nouns) : undefined;
+					locale.startsWith('de') && !quiz.help?.vocab?.length && !helpTableFor(quiz) ? vocabFor(quiz, nouns) : undefined;
 				for (const text of lessonSpokenTexts(buildLesson(quiz, vocab))) add(text, locale, 'lesson', quiz.level);
 			}
 		}
@@ -166,31 +168,33 @@ export async function spokenTexts(): Promise<SpokenText[]> {
 	}
 
 	// Book v2 chapters in the app: each reading line (and Read all) and each
-	// word card, as the chapter page and WordCards speak them.
-	{
-		const course = await loadCourse(catalog.defaultCourseId);
+	// word card, as the chapter page and WordCards speak them. Every course that
+	// prints books, in its own language (domain/bookWording locale).
+	for (const card of catalog.courses) {
+		const bookLocale = bookWording(card.id).locale;
+		const course = await loadCourse(card.id);
 		for (const level of new Set(course.quizzes.map((q) => q.level ?? ''))) {
-			const book = level ? loadBook2(catalog.defaultCourseId, level) : null;
+			const book = level ? loadBook2(card.id, level) : null;
 			for (const c of book?.chapters ?? []) {
 				// A speaker's line in their own voice (audio/bookVoices), narration
 				// in the usual one.
-				const voices = bookLineVoices(catalog.defaultCourseId, c.reading.lines);
+				const voices = bookLineVoices(card.id, c.reading.lines);
 				for (const [j, line] of c.reading.lines.entries()) {
 					const say = plain(line.de).trim();
 					const voice = voices[j];
-					if (!voice) add(say, WORDS_LOCALE, 'book reading', level);
+					if (!voice) add(say, bookLocale, 'book reading', level);
 					else if (/[\p{L}\p{N}]/u.test(say))
-						out.push({ text: voicedKey(say, voice), say, voice, locale: WORDS_LOCALE, source: 'book dialogue', level });
+						out.push({ text: voicedKey(say, voice), say, voice, locale: bookLocale, source: 'book dialogue', level });
 				}
 				// Word cards speak through forSpeech, so a note like "(+ gen.)"
 				// or an arrowed pair is recorded as it is actually said.
-				for (const g of c.words.groups) for (const w of g.items) add(forSpeech(w.de), WORDS_LOCALE, 'book word', level);
-				for (const v of c.words.verbs ?? []) add(forSpeech(v.de), WORDS_LOCALE, 'book word', level);
+				for (const g of c.words.groups) for (const w of g.items) add(forSpeech(w.de), bookLocale, 'book word', level);
+				for (const v of c.words.verbs ?? []) add(forSpeech(v.de), bookLocale, 'book word', level);
 				// The extra spread (second edition): its plain words as flashcards.
 				for (const g of c.more?.words ?? [])
 					for (const w of g.items) {
-						add(forSpeech(w.de), WORDS_LOCALE, 'book word', level);
-						if (w.eg) add(plain(w.eg), WORDS_LOCALE, 'book reading', level);
+						add(forSpeech(w.de), bookLocale, 'book word', level);
+						if (w.eg) add(plain(w.eg), bookLocale, 'book reading', level);
 					}
 			}
 		}
@@ -214,7 +218,7 @@ export async function spokenTexts(): Promise<SpokenText[]> {
 }
 
 /** [text, source, dialogue?] for everything one exercise can speak. */
-function quizTexts(quiz: Quiz): [string, string, DialogueLine[]?][] {
+function quizTexts(quiz: Quiz, locale: string): [string, string, DialogueLine[]?][] {
 	switch (quiz.type) {
 		case 'fillBlank': {
 			const strict = quiz.strictDiacritics === true;
@@ -244,8 +248,9 @@ function quizTexts(quiz: Quiz): [string, string, DialogueLine[]?][] {
 		case 'suchbild':
 			// The question's speak button and the answer's, as SuchbildQuiz builds
 			// them, and the listen step's bare noun (its article is the question).
+			const l = learning(locale);
 			return quiz.spots.flatMap((s): [string, string][] => [
-				[`Wo ist ${s.article} ${s.de}?`, 'picture hunt'],
+				[`${l.where(s.article)[0]} ${s.article} ${s.de}${l.where(s.article)[1]}`, 'picture hunt'],
 				[`${s.article} ${s.de}`, 'picture hunt'],
 				[s.de, 'picture hunt']
 			]);

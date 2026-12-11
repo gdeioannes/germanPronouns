@@ -31,6 +31,15 @@ export const bannerRelease = (): ChangelogEntry | undefined => changelog.find((e
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-11",
+    title: "English for Spanish speakers: a second course, A1 to A2",
+    items: [
+      "Un curso de inglés para hispanohablantes: an English course explained in Spanish, four levels from A1.1 to A2.2, with short lessons, drills, true stories, dialogues, dictations, picture hunts and flashcards, all read aloud in American English.",
+      "It shows when the site is in Spanish. Choose what you are learning with the small flag beside the course button in the bar: one tap changes between German and English, and each course keeps its own progress and its own pins. The courses you follow are also in Settings.",
+    ],
+    link: { href: "/es/ingles", label: "Curso de inglés" },
+  },
+  {
     date: "2026-12-09",
     title: "Old documents typed out, and every quick check in German",
     banner: {

@@ -1,0 +1,1543 @@
+{
+	"id": "myday",
+	"n": 12,
+	"title": "My day",
+	"subtitle": "El presente de dos maneras (I work, I am working) y el mapa de los planes: going to, can, have to y would like",
+	"world": "The skyway in Minneapolis, Minnesota",
+	"accent": "blue",
+	"quiz": "en_a1_2_cloze_baker",
+	"listenQuiz": "en_a1_2_listen_review",
+	"speakQuiz": "en_a1_2_speaking_diner",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "In the building · Office work · Cold-weather things",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_read_review",
+				"for": "Lunch in the skyway",
+				"note": "Otro texto sobre el skyway. Ojo: en ese texto Ben y Ana son hermanos; en este libro no lo son."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_simple_or_continuous",
+				"for": "I work or I am working?",
+				"note": "Elige entre el presente simple y el continuo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_going_to",
+				"for": "Plans and duties",
+				"note": "Completa planes con going to y obligaciones con have to."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_write_message",
+				"for": "A message to arrange a meeting",
+				"note": "Escribe un mensaje corto para quedar con alguien."
+			},
+			{
+				"quiz": "en_a1_2_listen_review",
+				"for": "Tacos for twelve",
+				"note": "Una llamada con planes, números y horas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_simple_or_continuous",
+				"for": "Exercises 1 and 7 · Simple or continuous?",
+				"note": "Más frases con el presente de dos maneras, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_have_to",
+				"for": "Exercises 2 and 4 · Have to, can, going to",
+				"note": "Más frases de planes y obligaciones."
+			},
+			{
+				"quiz": "en_a1_2_speaking_diner",
+				"for": "Order and make plans",
+				"note": "Habla con una IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			},
+			{
+				"quiz": "en_a1_2_dictation",
+				"for": "Write what you hear",
+				"note": "Escucha una frase y escríbela."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un día de trabajo en el centro, y de un invierno largo. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the building · en el edificio",
+				"items": [
+					{
+						"de": "lobby",
+						"en": "vestíbulo",
+						"image": "enb_lobby"
+					},
+					{
+						"de": "hallway",
+						"en": "pasillo",
+						"image": "flur"
+					},
+					{
+						"de": "revolving door",
+						"en": "puerta giratoria",
+						"image": "drehtuer"
+					},
+					{
+						"de": "meeting room",
+						"en": "sala de reuniones",
+						"image": "besprechung"
+					},
+					{
+						"de": "cubicle",
+						"en": "cubículo",
+						"image": "enb_cubicle"
+					},
+					{
+						"de": "copy machine",
+						"en": "fotocopiadora",
+						"image": "enb_copy_machine"
+					},
+					{
+						"de": "whiteboard",
+						"en": "pizarra blanca",
+						"image": "whiteboard"
+					},
+					{
+						"de": "coffee machine",
+						"en": "cafetera",
+						"image": "kaffeemaschine"
+					},
+					{
+						"de": "ID badge",
+						"en": "credencial",
+						"image": "ausweis"
+					},
+					{
+						"de": "security desk",
+						"en": "mesa de seguridad",
+						"image": "enb_security_desk"
+					},
+					{
+						"de": "directory",
+						"en": "directorio del edificio",
+						"image": "enb_directory"
+					},
+					{
+						"de": "stairway",
+						"en": "escalera",
+						"image": "enb_stairway"
+					}
+				]
+			},
+			{
+				"title": "Office work · el trabajo",
+				"items": [
+					{
+						"de": "coworker",
+						"en": "compañero de trabajo",
+						"image": "bk_kollege"
+					},
+					{
+						"de": "manager",
+						"en": "gerente",
+						"image": "chef"
+					},
+					{
+						"de": "client",
+						"en": "cliente (de una empresa)"
+					},
+					{
+						"de": "project",
+						"en": "proyecto"
+					},
+					{
+						"de": "task",
+						"en": "tarea de trabajo"
+					},
+					{
+						"de": "report",
+						"en": "informe"
+					},
+					{
+						"de": "deadline",
+						"en": "fecha límite"
+					},
+					{
+						"de": "lunch break",
+						"en": "pausa del almuerzo"
+					},
+					{
+						"de": "paycheck",
+						"en": "cheque del sueldo",
+						"image": "gehalt"
+					},
+					{
+						"de": "briefcase",
+						"en": "maletín",
+						"image": "aktentasche"
+					}
+				]
+			},
+			{
+				"title": "Cold-weather things · cosas del invierno",
+				"items": [
+					{
+						"de": "gloves",
+						"en": "guantes",
+						"image": "enb_gloves"
+					},
+					{
+						"de": "hood",
+						"en": "capucha",
+						"image": "enb_hood"
+					},
+					{
+						"de": "earmuffs",
+						"en": "orejeras",
+						"image": "enb_earmuffs"
+					},
+					{
+						"de": "radiator",
+						"en": "radiador",
+						"image": "heizkoerper"
+					},
+					{
+						"de": "blizzard",
+						"en": "ventisca",
+						"image": "enb_blizzard"
+					},
+					{
+						"de": "snowplow",
+						"en": "quitanieves",
+						"image": "enb_snowplow"
+					},
+					{
+						"de": "shovel",
+						"en": "pala",
+						"image": "schaufel"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Every day I walk to work.",
+				"en": "Todos los días camino al trabajo."
+			},
+			{
+				"de": "Right now I am working.",
+				"en": "Ahora estoy trabajando."
+			},
+			{
+				"de": "I have to go to a meeting.",
+				"en": "Tengo que ir a una reunión."
+			},
+			{
+				"de": "I can have lunch at noon.",
+				"en": "Puedo almorzar al mediodía."
+			},
+			{
+				"de": "I'm going to eat soup.",
+				"en": "Voy a comer sopa."
+			},
+			{
+				"de": "I'd like some soup, please.",
+				"en": "Quisiera sopa, por favor."
+			},
+			{
+				"de": "Are you free on Friday?",
+				"en": "¿Estás libre el viernes?"
+			},
+			{
+				"de": "I don't have to work today.",
+				"en": "Hoy no tengo que trabajar."
+			},
+			{
+				"de": "Where are you?",
+				"en": "¿Dónde estás?"
+			},
+			{
+				"de": "What are you doing?",
+				"en": "¿Qué estás haciendo?"
+			},
+			{
+				"de": "I'm in a meeting.",
+				"en": "Estoy en una reunión."
+			},
+			{
+				"de": "See you at noon.",
+				"en": "Nos vemos al mediodía."
+			}
+		],
+		"more": "Also at work · también en el trabajo"
+	},
+	"opener": {
+		"photo": "b2en12_myday_opener",
+		"caption": "The skyway in Minneapolis, Minnesota.",
+		"questions": [
+			"Is the traffic light red or green?",
+			"Are the buildings tall?",
+			"Is there snow?"
+		],
+		"fact": "El skyway de Minneapolis es una red de puentes de vidrio entre los edificios del centro: conecta unas 80 cuadras y mide casi diez millas. En invierno la gente va al trabajo, a comer y de compras sin salir a la calle, aunque haga mucho frío.",
+		"en": {
+			"caption": "El skyway de Minneapolis, Minnesota.",
+			"questions": [
+				"¿El semáforo está en rojo o en verde?",
+				"¿Los edificios son altos?",
+				"¿Hay nieve?"
+			]
+		},
+		"labels": [
+			{
+				"de": "tower",
+				"x": 12,
+				"y": 15,
+				"en": "torre"
+			},
+			{
+				"de": "skyway",
+				"x": 30,
+				"y": 42,
+				"en": "puente de vidrio entre edificios"
+			},
+			{
+				"de": "traffic light",
+				"x": 41,
+				"y": 50,
+				"en": "semáforo"
+			},
+			{
+				"de": "old building",
+				"x": 78,
+				"y": 57,
+				"side": "left",
+				"en": "edificio antiguo"
+			},
+			{
+				"de": "arrow",
+				"x": 37,
+				"y": 70,
+				"en": "flecha"
+			},
+			{
+				"de": "bollard",
+				"x": 51,
+				"y": 73,
+				"en": "poste de seguridad"
+			},
+			{
+				"de": "pillar",
+				"x": 88,
+				"y": 72,
+				"side": "left",
+				"en": "pilar"
+			},
+			{
+				"de": "snowbank",
+				"x": 32,
+				"y": 80,
+				"en": "montón de nieve"
+			},
+			{
+				"de": "bike lane",
+				"x": 8,
+				"y": 84,
+				"en": "carril para bicicletas"
+			},
+			{
+				"de": "street",
+				"x": 45,
+				"y": 89,
+				"en": "calle"
+			}
+		]
+	},
+	"reading": {
+		"title": "The wrong meeting",
+		"intro": "Ana visita a Ben en Minneapolis. Hace mucho frío afuera, y Ben trabaja en el centro. A mediodía Ana debe esperarlo en un café, pero se pierde en los pasillos.",
+		"photos": [
+			{
+				"photo": "b2en12_myday_read1",
+				"caption": "A skyway between two buildings in winter."
+			},
+			{
+				"photo": "b2en12_myday_read2",
+				"caption": "People walk in a skyway in winter."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Welcome to Minneapolis, Ana! It's very cold outside, so we walk in the skyway."
+			},
+			{
+				"who": "Ana",
+				"de": "A bridge between buildings? I love it!"
+			},
+			{
+				"who": "Ben",
+				"de": "I walk to work in the skyway every day. I never go outside in winter."
+			},
+			{
+				"who": "Ana",
+				"de": "Look! People are drinking coffee and talking."
+			},
+			{
+				"who": "Ben",
+				"de": "I have to go to a meeting at ten, but I can have lunch with you at noon."
+			},
+			{
+				"who": "Ana",
+				"de": "Great! I'm going to walk around the skyway."
+			},
+			{
+				"who": "Ben",
+				"de": "Wait for me at the café at noon. I'd like some soup."
+			},
+			{
+				"who": "Ben",
+				"de": "Ana, where are you? It's noon."
+			},
+			{
+				"who": "Ana",
+				"de": "I'm in a meeting room on the third floor!"
+			},
+			{
+				"who": "Ben",
+				"de": "A meeting? Why?"
+			},
+			{
+				"who": "Ana",
+				"de": "A man is here, and he has a coffee for me. He thinks I am his new coworker!"
+			},
+			{
+				"who": "Ben",
+				"de": "Ana, you are in the wrong building. Please leave now."
+			},
+			{
+				"who": "Ana",
+				"de": "I can't leave. We are going to have lunch here. They have soup!"
+			},
+			{
+				"who": "Ben",
+				"de": "I'm coming. Don't eat all the soup!"
+			}
+		],
+		"en": "Ben: ¡Bienvenida a Minneapolis, Ana! Hace mucho frío afuera, así que caminamos por el skyway. · Ana: ¿Un puente entre edificios? ¡Me encanta! · Ben: Voy caminando al trabajo por el skyway todos los días. Nunca salgo a la calle en invierno. · Ana: ¡Mira! La gente está tomando café y conversando. · Ben: Tengo que ir a una reunión a las diez, pero puedo almorzar contigo al mediodía. · Ana: ¡Genial! Voy a pasear por el skyway. · Ben: Espérame en el café al mediodía. Quisiera sopa. · Ben: Ana, ¿dónde estás? Es mediodía. · Ana: ¡Estoy en una sala de reuniones en el tercer piso! · Ben: ¿Una reunión? ¿Por qué? · Ana: ¡Aquí hay un señor y tiene un café para mí. Cree que soy su nueva compañera de trabajo! · Ben: Ana, estás en el edificio equivocado. Por favor, sal ahora. · Ana: No puedo salir. Vamos a almorzar aquí. ¡Tienen sopa! · Ben: Ya voy. ¡No te comas toda la sopa!",
+		"fact": "En Minneapolis hay inviernos largos y muy fríos, y por eso la ciudad construyó el skyway. Muchos edificios del centro se parecen por dentro, y es fácil entrar en el que no es.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "In winter Ben walks to work",
+						"options": [
+							"in the skyway",
+							"outside"
+						],
+						"after": ".",
+						"answer": "in the skyway"
+					},
+					{
+						"before": "Ben has to go to a meeting at",
+						"options": [
+							"ten",
+							"noon"
+						],
+						"after": ".",
+						"answer": "ten"
+					},
+					{
+						"before": "Ben would like some",
+						"options": [
+							"soup",
+							"coffee"
+						],
+						"after": ".",
+						"answer": "soup"
+					},
+					{
+						"before": "Ana is in a meeting room on the",
+						"options": [
+							"third floor",
+							"second floor"
+						],
+						"after": ".",
+						"answer": "third floor"
+					},
+					{
+						"before": "The man thinks Ana is his new",
+						"options": [
+							"coworker",
+							"boss"
+						],
+						"after": ".",
+						"answer": "coworker"
+					}
+				]
+			},
+			{
+				"title": "What is happening?",
+				"instruction": "Une cada principio con su final.",
+				"kind": "match",
+				"left": [
+					"Ben walks to work",
+					"Ana is in",
+					"A man has",
+					"Ben has to go"
+				],
+				"right": [
+					"a coffee for Ana.",
+					"in the skyway every day.",
+					"to a meeting at ten.",
+					"a meeting room."
+				],
+				"answers": [
+					1,
+					3,
+					0,
+					2
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "I work, I am working",
+			"subheading": "El presente de dos maneras: lo de cada día y lo de ahora",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two presents · dos presentes",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "Present simple"
+						},
+						{
+							"text": "Present continuous"
+						}
+					],
+					"rows": [
+						[
+							"cuándo",
+							"cada día, siempre",
+							"ahora, hoy, esta semana"
+						],
+						[
+							"palabras",
+							"*every day, always, never*",
+							"*right now, today, look!*"
+						],
+						[
+							"frase",
+							"Ben *walks* to work.",
+							"Ben *is walking* to work."
+						],
+						[
+							"pregunta",
+							"*Does* Ben *walk* to work?",
+							"*Is* Ben *walking* to work?"
+						],
+						[
+							"negativa",
+							"Ben *doesn't walk*.",
+							"Ben *isn't walking*."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Same verb, two ideas · el mismo verbo",
+					"rows": [
+						{
+							"a": "I *work* in an office. (every day)",
+							"b": "Trabajo en una oficina."
+						},
+						{
+							"a": "I *am working* now. (right now)",
+							"b": "Estoy trabajando ahora."
+						},
+						{
+							"a": "Tom *drinks* coffee. (every morning)",
+							"b": "Tom toma café."
+						},
+						{
+							"a": "Tom *is drinking* coffee. (look!)",
+							"b": "Tom está tomando café."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "En español es el mismo verbo",
+					"text": "En español «trabajo» sirve para los dos casos. En inglés eliges: **I work here** (siempre) o **I am working** (ahora). Y algunos verbos no van en -ing: *like*, *love*, *want*. Se dice **I want soup**, no *I am wanting soup*. Con *have* pasa igual si es «tener» (*I have a car*), pero con «comer» sí: *I am having lunch*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Ben",
+						"options": [
+							"walks",
+							"is walking"
+						],
+						"after": "to work in the skyway every day.",
+						"answer": "walks"
+					},
+					{
+						"before": "Look! Ana",
+						"options": [
+							"is drinking",
+							"drinks"
+						],
+						"after": "a coffee.",
+						"answer": "is drinking"
+					},
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"am having"
+						],
+						"after": "lunch at noon every day.",
+						"answer": "have"
+					},
+					{
+						"before": "Right now we",
+						"options": [
+							"are walking",
+							"walk"
+						],
+						"after": "in the skyway.",
+						"answer": "are walking"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"loves",
+							"is loving"
+						],
+						"after": "pancakes.",
+						"answer": "loves"
+					},
+					{
+						"before": "",
+						"options": [
+							"Are",
+							"Do"
+						],
+						"after": "you working now?",
+						"answer": "Are"
+					}
+				]
+			},
+			"fact": "Cuando alguien te pregunta *What are you doing?* por teléfono, la respuesta siempre va en continuo: *I'm waiting for the bus*."
+		},
+		{
+			"heading": "The plan map",
+			"subheading": "Going to, can, have to y would like: cuatro maneras de hablar de lo que viene",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four ideas · cuatro ideas",
+					"head": [
+						{
+							"text": "idea"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"un plan",
+							"*am / is / are going to*",
+							"I'm going to have lunch."
+						],
+						[
+							"poder, permiso",
+							"*can*",
+							"I can leave at five."
+						],
+						[
+							"obligación",
+							"*have to / has to*",
+							"I have to go to a meeting."
+						],
+						[
+							"un deseo amable",
+							"*would like*",
+							"I'd like some soup."
+						]
+					],
+					"note": "Después de todas estas formas va el verbo **simple**."
+				},
+				{
+					"kind": "slots",
+					"title": "One verb, four ideas · un verbo, cuatro ideas",
+					"head": [
+						"quién",
+						"forma",
+						"verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "am going to"
+								},
+								{
+									"de": "have lunch."
+								}
+							],
+							"en": "Voy a almorzar."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "can"
+								},
+								{
+									"de": "have lunch."
+								}
+							],
+							"en": "Puedo almorzar."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "have to"
+								},
+								{
+									"de": "have lunch."
+								}
+							],
+							"en": "Tengo que almorzar."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "would like to"
+								},
+								{
+									"de": "have lunch."
+								}
+							],
+							"en": "Quisiera almorzar."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Not · la forma negativa",
+					"rows": [
+						{
+							"a": "I'm *not going to* eat.",
+							"b": "No voy a comer."
+						},
+						{
+							"a": "She *can't* leave.",
+							"b": "No puede irse."
+						},
+						{
+							"a": "He *doesn't have to* work.",
+							"b": "No tiene que trabajar."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El verbo simple, sin -s ni -ing",
+					"text": "Después de **can**, **going to** y **have to** el verbo no cambia: *She can leaves* ✗, *I am going to eating* ✗. La -s va en **has to** y **doesn't have to**: **he has to work**. Y **don't have to** no es «prohibido», sino «no hace falta»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I'm",
+						"options": [
+							"going",
+							"go"
+						],
+						"after": "to have lunch at noon.",
+						"answer": "going"
+					},
+					{
+						"before": "She",
+						"options": [
+							"can",
+							"cans"
+						],
+						"after": "leave at five.",
+						"answer": "can"
+					},
+					{
+						"before": "Ben",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "to go to a meeting.",
+						"answer": "has"
+					},
+					{
+						"before": "I would",
+						"options": [
+							"like",
+							"likes"
+						],
+						"after": "some soup.",
+						"answer": "like"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"doesn't have",
+							"don't have"
+						],
+						"after": "to work today.",
+						"answer": "doesn't have"
+					},
+					{
+						"before": "We are going to",
+						"options": [
+							"eat",
+							"eats"
+						],
+						"after": "at the café.",
+						"answer": "eat"
+					}
+				]
+			},
+			"fact": "En la calle oirás *gonna* en lugar de *going to*: *I'm gonna eat*. Se dice, pero no se escribe en un texto formal."
+		}
+	],
+	"document": {
+		"photo": "b2en12_myday_doc",
+		"caption": "A message to arrange a meeting",
+		"intro": "Ben le escribe a Ana para quedar a almorzar. Lee el mensaje y busca la hora, el piso y lo que él quiere. *Free* es «libre»; *floor* es «piso».",
+		"fact": "Los mensajes para quedar suelen ser cortos: un saludo, una pregunta con *Can we …?* o *Would you like …?*, una hora y un lugar.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the lunch",
+				"instruction": "Lee el mensaje y completa cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Ben has to go to a meeting at",
+						"after": ".",
+						"answer": "10:00 a.m."
+					},
+					{
+						"before": "Ben is free at",
+						"after": ".",
+						"answer": "noon"
+					},
+					{
+						"before": "The café is on the",
+						"after": "floor.",
+						"answer": "second"
+					},
+					{
+						"before": "Ben would like some",
+						"after": ".",
+						"answer": "soup"
+					},
+					{
+						"before": "The café is next to the",
+						"after": ".",
+						"answer": "bookstore"
+					}
+				]
+			},
+			{
+				"title": "Read the message",
+				"instruction": "Lee el mensaje y rodea lo correcto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The message is for",
+						"options": [
+							"Ana",
+							"Tom"
+						],
+						"after": ".",
+						"answer": "Ana"
+					},
+					{
+						"before": "Ben writes the message on",
+						"options": [
+							"Friday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "The café is called",
+						"options": [
+							"Skyway Café",
+							"Union Café"
+						],
+						"after": ".",
+						"answer": "Skyway Café"
+					},
+					{
+						"before": "Ben's meeting is in the",
+						"options": [
+							"morning",
+							"afternoon"
+						],
+						"after": ".",
+						"answer": "morning"
+					},
+					{
+						"before": "Ben: “Please",
+						"options": [
+							"answer",
+							"wait"
+						],
+						"after": "soon.”",
+						"answer": "answer"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Simple or continuous?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"drink",
+						"am drinking"
+					],
+					"after": "coffee every morning.",
+					"answer": "drink"
+				},
+				{
+					"before": "Look! Ana",
+					"options": [
+						"is taking",
+						"takes"
+					],
+					"after": "a photo.",
+					"answer": "is taking"
+				},
+				{
+					"before": "Tom usually",
+					"options": [
+						"comes",
+						"is coming"
+					],
+					"after": "late.",
+					"answer": "arrives"
+				},
+				{
+					"before": "Right now Ben",
+					"options": [
+						"is talking",
+						"talks"
+					],
+					"after": "on the phone.",
+					"answer": "is talking"
+				},
+				{
+					"before": "We never",
+					"options": [
+						"go",
+						"are going"
+					],
+					"after": "outside in winter.",
+					"answer": "go"
+				},
+				{
+					"before": "What",
+					"options": [
+						"are",
+						"do"
+					],
+					"after": "you doing right now?",
+					"answer": "are"
+				},
+				{
+					"before": "She",
+					"options": [
+						"works",
+						"is working"
+					],
+					"after": "in an office. She is a manager.",
+					"answer": "works"
+				},
+				{
+					"before": "I",
+					"options": [
+						"like",
+						"am liking"
+					],
+					"after": "soup. It is my favorite.",
+					"answer": "like"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escribe cada frase en inglés.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Voy a comer sopa.",
+					"answer": "I'm going to eat soup."
+				},
+				{
+					"prompt": "Ben tiene que ir a una reunión.",
+					"answer": "Ben has to go to a meeting."
+				},
+				{
+					"prompt": "Ana puede salir a las cinco.",
+					"answer": "Ana can leave at five."
+				},
+				{
+					"prompt": "Quisiera un café, por favor.",
+					"answer": "I'd like a coffee, please."
+				},
+				{
+					"prompt": "Tom no tiene que trabajar hoy.",
+					"answer": "Tom doesn't have to work today."
+				},
+				{
+					"prompt": "Ahora estoy trabajando.",
+					"answer": "I'm working now."
+				},
+				{
+					"prompt": "Ben camina al trabajo todos los días.",
+					"answer": "Ben walks to work every day."
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "whiteboard",
+					"label": "",
+					"answer": "a whiteboard"
+				},
+				{
+					"image": "kaffeemaschine",
+					"label": "",
+					"answer": "a coffee machine"
+				},
+				{
+					"image": "aktentasche",
+					"label": "",
+					"answer": "a briefcase"
+				},
+				{
+					"image": "schaufel",
+					"label": "",
+					"answer": "a shovel"
+				},
+				{
+					"image": "heizkoerper",
+					"label": "",
+					"answer": "a radiator"
+				},
+				{
+					"image": "drehtuer",
+					"label": "",
+					"answer": "a revolving door"
+				}
+			]
+		},
+		{
+			"title": "Going to, can, have to, would like",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ben",
+					"options": [
+						"has to",
+						"have to"
+					],
+					"after": "go to a meeting.",
+					"answer": "has to"
+				},
+				{
+					"before": "Ana",
+					"options": [
+						"can",
+						"cans"
+					],
+					"after": "leave at five.",
+					"answer": "can"
+				},
+				{
+					"before": "I would",
+					"options": [
+						"like",
+						"likes"
+					],
+					"after": "some soup, please.",
+					"answer": "like"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"doesn't have to",
+						"don't have to"
+					],
+					"after": "work on Sunday.",
+					"answer": "doesn't have to"
+				},
+				{
+					"before": "We",
+					"options": [
+						"are going to",
+						"going to"
+					],
+					"after": "walk to the café.",
+					"answer": "are going to"
+				},
+				{
+					"before": "You",
+					"options": [
+						"can't",
+						"doesn't can"
+					],
+					"after": "park here.",
+					"answer": "can't"
+				},
+				{
+					"before": "She is going to",
+					"options": [
+						"meet",
+						"meets"
+					],
+					"after": "Ben at noon.",
+					"answer": "meet"
+				},
+				{
+					"before": "Do you have to",
+					"options": [
+						"work",
+						"works"
+					],
+					"after": "today?",
+					"answer": "work"
+				}
+			]
+		},
+		{
+			"title": "Which form?",
+			"instruction": "Une cada idea con la forma que la dice.",
+			"kind": "match",
+			"left": [
+				"un plan",
+				"poder, permiso",
+				"una obligación",
+				"un deseo amable",
+				"lo que pasa ahora",
+				"lo de cada día"
+			],
+			"right": [
+				"am working",
+				"going to",
+				"I work",
+				"have to",
+				"can",
+				"would like"
+			],
+			"answers": [
+				1,
+				4,
+				3,
+				5,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Tacos for twelve",
+			"instruction": "Escucha la grabación del código Listen: es otra historia, la de Rosa y Jack, que preparan una fiesta de tacos (no son Ana ni Tom). Escribe cada palabra o número. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Rosa is going to make ...",
+					"answer": "tacos"
+				},
+				{
+					"prompt": "About ... people are coming.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "Rosa doesn't have any ...",
+					"answer": "rice"
+				},
+				{
+					"prompt": "The farmers market is cheaper than the ...",
+					"answer": "supermarket"
+				},
+				{
+					"prompt": "On Saturdays it opens at ... a.m.",
+					"answer": "eight"
+				},
+				{
+					"prompt": "They meet at the bus stop at seven ...",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "The chicken is about eight dollars a ...",
+					"answer": "pound"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I am work now.",
+					"answer": "I am working now."
+				},
+				{
+					"prompt": "Ben works now.",
+					"answer": "Ben is working now."
+				},
+				{
+					"prompt": "She can to leave.",
+					"answer": "She can leave."
+				},
+				{
+					"prompt": "I want go home.",
+					"answer": "I want to go home."
+				},
+				{
+					"prompt": "Tom is going to eats.",
+					"answer": "Tom is going to eat."
+				},
+				{
+					"prompt": "He have to work.",
+					"answer": "He has to work."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "arrange",
+						"en": "organizar, quedar",
+						"eg": "I arrange a meeting with Ms. Grant."
+					},
+					{
+						"de": "invite",
+						"en": "invitar",
+						"eg": "I invite Ana to lunch."
+					},
+					{
+						"de": "cancel",
+						"en": "cancelar",
+						"eg": "I have to cancel the meeting."
+					},
+					{
+						"de": "reply",
+						"en": "responder",
+						"eg": "Please reply today."
+					},
+					{
+						"de": "think",
+						"en": "pensar, creer",
+						"eg": "I think it is a good idea."
+					},
+					{
+						"de": "join",
+						"en": "unirse",
+						"eg": "Please join us."
+					},
+					{
+						"de": "confirm",
+						"en": "confirmar",
+						"eg": "I confirm the time."
+					},
+					{
+						"de": "meet",
+						"en": "encontrarse, reunirse",
+						"eg": "We meet at noon."
+					}
+				]
+			},
+			{
+				"title": "Describing words · palabras para describir",
+				"items": [
+					{
+						"de": "wrong",
+						"en": "equivocado",
+						"eg": "This is the wrong building."
+					},
+					{
+						"de": "indoors",
+						"en": "adentro",
+						"eg": "We stay indoors in winter."
+					},
+					{
+						"de": "outdoors",
+						"en": "afuera, al aire libre",
+						"eg": "We work outdoors in summer."
+					},
+					{
+						"de": "convenient",
+						"en": "conveniente",
+						"eg": "Is Friday convenient for you?"
+					},
+					{
+						"de": "exactly",
+						"en": "exactamente",
+						"eg": "It is exactly noon."
+					},
+					{
+						"de": "anyway",
+						"en": "de todos modos",
+						"eg": "It is cold, but I go anyway."
+					}
+				]
+			},
+			{
+				"title": "Time and plans · tiempo y planes",
+				"items": [
+					{
+						"de": "on time",
+						"en": "a tiempo",
+						"eg": "Please be on time."
+					},
+					{
+						"de": "in a minute",
+						"en": "en un minuto",
+						"eg": "I am coming in a minute."
+					},
+					{
+						"de": "this afternoon",
+						"en": "esta tarde",
+						"eg": "I have a meeting this afternoon."
+					},
+					{
+						"de": "all day",
+						"en": "todo el día",
+						"eg": "I work all day."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: arrange · wrong · indoors · convenient · on time · cancel.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I want to",
+					"after": "a meeting with Ms. Grant.",
+					"answer": "arrange"
+				},
+				{
+					"before": "This is not my building. It is the",
+					"after": "building.",
+					"answer": "wrong"
+				},
+				{
+					"before": "It is very cold outside, so we stay",
+					"after": ".",
+					"answer": "indoors"
+				},
+				{
+					"before": "Is Friday",
+					"after": "for you?",
+					"answer": "convenient"
+				},
+				{
+					"before": "The train leaves at 6:15. Please be",
+					"after": ".",
+					"answer": "on time"
+				},
+				{
+					"before": "I'm sorry, I can't come. I have to",
+					"after": "the meeting.",
+					"answer": "cancel"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora, los días, can, me y her, any, -er than, but y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "11:30 → half past ...",
+					"answer": "eleven"
+				},
+				{
+					"prompt": "Today is Monday. Tomorrow is ...",
+					"answer": "Tuesday"
+				},
+				{
+					"prompt": "Can Ana swim? (no)",
+					"answer": "No, she can't."
+				},
+				{
+					"prompt": "I like Ana. I like ...",
+					"answer": "her"
+				},
+				{
+					"prompt": "Is there ___ soup? (some / any)",
+					"answer": "any"
+				},
+				{
+					"prompt": "Alaska is ___ than Texas. (big)",
+					"answer": "bigger"
+				},
+				{
+					"prompt": "I like trains, ___ I don't like buses. (but / so)",
+					"answer": "but"
+				},
+				{
+					"prompt": "Tom ___ a brother. (have / has)",
+					"answer": "has"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My day",
+			"intro": "Lee cómo Ana le cuenta su día a la señora Grant y escribe tu propio texto: lo que haces cada día, lo que haces ahora y lo que vas a hacer mañana.",
+			"model": {
+				"by": "Ana, to Ms. Grant",
+				"de": "Hi Ms. Grant!\nEvery day I get up at seven.\nRight now I am having breakfast.\nToday I have to go to class.\nTomorrow I am going to visit a friend.",
+				"en": "¡Hola, señora Grant! Todos los días me levanto a las siete. Ahora estoy desayunando. Hoy tengo que ir a clase. Mañana voy a visitar a una amiga."
+			},
+			"task": {
+				"title": "Your day",
+				"instruction": "Cinco frases sobre tu día.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Every day I",
+						"after": ""
+					},
+					{
+						"before": "Right now I am",
+						"after": ""
+					},
+					{
+						"before": "Today I have to",
+						"after": ""
+					},
+					{
+						"before": "Tomorrow I am going to",
+						"after": ""
+					},
+					{
+						"before": "I'd like to",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Every day I get up at six. Right now I am studying English. Today I have to work. Tomorrow I am going to see my friends. I'd like to learn more English."
+			},
+			"checklist": [
+				"el presente simple para lo de cada día y *-ing* para lo de ahora",
+				"*going to*, *can*, *have to* y *would like* con el verbo simple",
+				"una palabra de tiempo en cada frase: *every day*, *right now*, *tomorrow*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale tu día y tus planes para mañana, y pide algo en un diner. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Jack llama a Rosa para preparar tacos: escucha la llamada una vez entera y apunta cada hora, cada número y cada cosa de la lista."
+	},
+	"canDo": [
+		"Puedo decir lo que hago cada día y lo que estoy haciendo ahora",
+		"Puedo hablar de mis planes con going to y decir lo que puedo y tengo que hacer",
+		"Puedo pedir algo con I'd like y proponer una hora para vernos",
+		"Puedo escribir un mensaje corto para quedar con alguien"
+	]
+}

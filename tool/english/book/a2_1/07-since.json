@@ -1,0 +1,1539 @@
+{
+	"id": "since",
+	"n": 7,
+	"title": "How long?",
+	"subtitle": "Presente perfecto o pasado simple, y for y since para decir cuánto tiempo",
+	"world": "The Chicago River, Chicago",
+	"accent": "sage",
+	"quiz": "en_a2_1_for_since",
+	"listenQuiz": "en_a2_1_listen_interview",
+	"speakQuiz": "en_a2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Applying for a job · At the café · In the city",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_perfect_or_past",
+				"for": "A job interview",
+				"note": "Frases como las de la entrevista: elige el presente perfecto o el pasado."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_perfect_or_past",
+				"for": "Present perfect or past simple?",
+				"note": "Elige la forma que va en cada frase, según diga cuándo o no."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_for_since",
+				"for": "For and since",
+				"note": "Elige for o since y completa How long have you …?"
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_interview",
+				"for": "A job interview",
+				"note": "Una entrevista en un hotel: apunta cuánto tiempo y desde cuándo."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_perfect_or_past",
+				"for": "Exercises 1 to 3 · Perfect or past",
+				"note": "Más frases con presente perfecto y pasado, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_for_since",
+				"for": "Exercises 3 and 7 · For and since",
+				"note": "Más frases con for y since."
+			},
+			{
+				"quiz": "en_a2_1_speak_conversation",
+				"for": "A job interview",
+				"note": "Habla con una IA que te hace una entrevista: cuéntale qué has hecho y desde cuándo."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras para buscar trabajo, para un café y para una ciudad grande. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Applying for a job · buscar trabajo",
+				"items": [
+					{
+						"de": "interview",
+						"en": "entrevista",
+						"image": "enb_interview"
+					},
+					{
+						"de": "résumé",
+						"en": "currículum",
+						"image": "cpd_lebenslauf"
+					},
+					{
+						"de": "application",
+						"en": "solicitud"
+					},
+					{
+						"de": "skill",
+						"en": "habilidad"
+					},
+					{
+						"de": "reference",
+						"en": "referencia, recomendación"
+					},
+					{
+						"de": "position",
+						"en": "puesto"
+					},
+					{
+						"de": "salary",
+						"en": "sueldo"
+					},
+					{
+						"de": "applicant",
+						"en": "candidato"
+					},
+					{
+						"de": "employer",
+						"en": "empleador"
+					},
+					{
+						"de": "employee",
+						"en": "empleado"
+					},
+					{
+						"de": "shift",
+						"en": "turno"
+					},
+					{
+						"de": "career",
+						"en": "carrera profesional"
+					}
+				]
+			},
+			{
+				"title": "At the café · en el café",
+				"items": [
+					{
+						"de": "barista",
+						"en": "barista",
+						"image": "enb_barista"
+					},
+					{
+						"de": "espresso machine",
+						"en": "máquina de espresso",
+						"image": "enb_espresso_machine"
+					},
+					{
+						"de": "latte",
+						"en": "café con leche (latte)",
+						"image": "enb_latte"
+					},
+					{
+						"de": "cappuccino",
+						"en": "capuchino",
+						"image": "enb_cappuccino"
+					},
+					{
+						"de": "espresso",
+						"en": "espresso",
+						"image": "enb_espresso"
+					},
+					{
+						"de": "pastry",
+						"en": "pan dulce, pastelito",
+						"image": "enb_pastry"
+					},
+					{
+						"de": "lid",
+						"en": "tapa",
+						"image": "enb_lid"
+					},
+					{
+						"de": "tip jar",
+						"en": "frasco de propinas",
+						"image": "enb_tip_jar"
+					},
+					{
+						"de": "order pad",
+						"en": "libreta de pedidos",
+						"image": "enb_order_pad"
+					}
+				]
+			},
+			{
+				"title": "In the city · en la ciudad",
+				"items": [
+					{
+						"de": "skyline",
+						"en": "perfil de la ciudad (rascacielos)",
+						"image": "enb_skyline"
+					},
+					{
+						"de": "neighborhood",
+						"en": "barrio"
+					},
+					{
+						"de": "suburb",
+						"en": "suburbio, zona residencial"
+					},
+					{
+						"de": "tour boat",
+						"en": "barco turístico",
+						"image": "enb_tour_boat"
+					},
+					{
+						"de": "elevated train",
+						"en": "tren elevado",
+						"image": "enb_elevated_train"
+					},
+					{
+						"de": "landmark",
+						"en": "lugar emblemático"
+					},
+					{
+						"de": "lakefront",
+						"en": "orilla del lago"
+					},
+					{
+						"de": "riverbank",
+						"en": "orilla del río"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Have you ever worked in a café? ",
+				"en": " ¿Ha trabajado alguna vez en un café?"
+			},
+			{
+				"de": "I worked there for four years. ",
+				"en": " Trabajé allí cuatro años."
+			},
+			{
+				"de": "I have lived here for nine months. ",
+				"en": " Vivo aquí desde hace nueve meses."
+			},
+			{
+				"de": "I have studied English since January. ",
+				"en": " Estudio inglés desde enero."
+			},
+			{
+				"de": "How long have you lived here? ",
+				"en": " ¿Cuánto tiempo hace que vives aquí?"
+			},
+			{
+				"de": "For two years. · Since 2024. ",
+				"en": " Dos años. · Desde 2024."
+			},
+			{
+				"de": "When can you start? ",
+				"en": " ¿Cuándo puede empezar?"
+			},
+			{
+				"de": "I can start next Friday. ",
+				"en": " Puedo empezar el próximo viernes."
+			},
+			{
+				"de": "I’m looking for a job. ",
+				"en": " Busco trabajo."
+			},
+			{
+				"de": "Thank you for seeing me. ",
+				"en": " Gracias por recibirme."
+			},
+			{
+				"de": "Here is my résumé. ",
+				"en": " Aquí está mi currículum."
+			},
+			{
+				"de": "Welcome to the team! ",
+				"en": " ¡Bienvenido al equipo!"
+			}
+		],
+		"more": "Also in the city · también en la ciudad"
+	},
+	"opener": {
+		"photo": "b2en21_since_opener",
+		"caption": "The Chicago River and the tall buildings of Chicago.",
+		"questions": [
+			"Is there a boat on the river?",
+			"Are there tall buildings?",
+			"What color is the sky?"
+		],
+		"fact": "En 1900 los ingenieros de Chicago invirtieron el curso del río Chicago: hasta entonces desembocaba en el lago Míchigan, y desde entonces corre hacia el otro lado. Hoy sus orillas son un paseo para caminar, con cafés y barcos turísticos.",
+		"en": {
+			"caption": "El río Chicago y los edificios altos de Chicago.",
+			"questions": [
+				"¿Hay un barco en el río?",
+				"¿Hay edificios altos?",
+				"¿De qué color es el cielo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 59,
+				"y": 12,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "window",
+				"x": 4,
+				"y": 33,
+				"en": "ventana",
+				"image": "cpd_fenster"
+			},
+			{
+				"de": "skyscraper",
+				"x": 25,
+				"y": 18,
+				"en": "rascacielos"
+			},
+			{
+				"de": "truck",
+				"x": 81,
+				"y": 39,
+				"side": "left",
+				"en": "camión, camioneta"
+			},
+			{
+				"de": "tree",
+				"x": 32,
+				"y": 43,
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "overpass",
+				"x": 76,
+				"y": 51,
+				"side": "left",
+				"en": "paso elevado"
+			},
+			{
+				"de": "river",
+				"x": 15,
+				"y": 53,
+				"en": "río",
+				"image": "bk_fluss"
+			},
+			{
+				"de": "streetlight",
+				"x": 30,
+				"y": 65,
+				"en": "farola",
+				"image": "laterne"
+			},
+			{
+				"de": "pedestrian",
+				"x": 42,
+				"y": 71,
+				"en": "peatón"
+			},
+			{
+				"de": "hedge",
+				"x": 34,
+				"y": 78,
+				"en": "seto",
+				"image": "hecke"
+			},
+			{
+				"de": "flower",
+				"x": 53,
+				"y": 91,
+				"en": "flor",
+				"image": "cpd_blumen"
+			}
+		]
+	},
+	"reading": {
+		"title": "The broken coffee machine",
+		"intro": "Ana tiene una entrevista de trabajo en un café de Chicago. Tom y Ben la esperan afuera. La señora Reed, la dueña, tiene un problema con su máquina de café.",
+		"photos": [
+			{
+				"photo": "b2en21_since_read1",
+				"caption": "An elevated train in Chicago."
+			},
+			{
+				"photo": "b2en21_since_read2",
+				"caption": "The Chicago skyline and Lake Michigan."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Reed",
+				"de": "Good morning, Ana. Please sit down."
+			},
+			{
+				"who": "Ana",
+				"de": "Good morning. Thank you for seeing me."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "Have you ever worked in a café?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I have. I worked at Café Luna in Bogotá for four years."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "How long have you lived in the United States?"
+			},
+			{
+				"who": "Ana",
+				"de": "I have lived here for nine months. I have studied English since January."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "Good! Now, our coffee machine is broken. It has been broken since Monday."
+			},
+			{
+				"who": "Ana",
+				"de": "Can I look at it? I have used a big machine for four years."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "Please."
+			},
+			{
+				"who": "Ana",
+				"de": "There is no water in it!"
+			},
+			{
+				"who": "Ana",
+				"de": "Now it works. Here is your coffee."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "Four days, and nobody found that! When can you start?"
+			},
+			{
+				"who": "Ana",
+				"de": "I can start next Friday."
+			},
+			{
+				"who": "Ms. Reed",
+				"de": "Welcome to the team, Ana!"
+			}
+		],
+		"en": "Sra. Reed: Buenos días, Ana. Por favor, siéntese. · Ana: Buenos días. Gracias por recibirme. · Sra. Reed: ¿Ha trabajado alguna vez en un café? · Ana: Sí. Trabajé en el Café Luna, en Bogotá, durante cuatro años. · Sra. Reed: ¿Cuánto tiempo lleva viviendo en Estados Unidos? · Ana: Vivo aquí desde hace nueve meses. Estudio inglés desde enero. · Sra. Reed: ¡Bien! Ahora, nuestra máquina de café está rota. Está rota desde el lunes. · Ana: ¿Puedo mirarla? He usado una máquina grande durante cuatro años. · Sra. Reed: Por favor. · Ana: ¡No tiene agua! · Ana: Ya funciona. Aquí tiene su café. · Sra. Reed: ¡Cuatro días, y nadie lo encontró! ¿Cuándo puede empezar? · Ana: Puedo empezar el próximo viernes. · Sra. Reed: ¡Bienvenida al equipo, Ana!",
+		"fact": "En una entrevista en Estados Unidos te preguntan *Have you ever …?* y esperan un ejemplo. Contesta con *Yes, I have* y sigue con el pasado: *I worked at …*. Así muestras tu experiencia con datos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana worked at Café Luna for",
+						"options": [
+							"four",
+							"two"
+						],
+						"after": "years.",
+						"answer": "four"
+					},
+					{
+						"before": "Ana has lived in the United States for",
+						"options": [
+							"nine months",
+							"nine years"
+						],
+						"after": ".",
+						"answer": "nine months"
+					},
+					{
+						"before": "The coffee machine has been broken since",
+						"options": [
+							"Monday",
+							"Friday"
+						],
+						"after": ".",
+						"answer": "Monday"
+					},
+					{
+						"before": "The machine doesn’t work. It has no",
+						"options": [
+							"water",
+							"coffee"
+						],
+						"after": ".",
+						"answer": "water"
+					},
+					{
+						"before": "Ana can start next",
+						"options": [
+							"Friday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "How long has Ana studied English?",
+						"answer": "Since January."
+					},
+					{
+						"prompt": "How long did Ana work at Café Luna?",
+						"answer": "For four years."
+					},
+					{
+						"prompt": "How long has the machine been broken?",
+						"answer": "Since Monday."
+					},
+					{
+						"prompt": "Why doesn’t the machine work?",
+						"answer": "There is no water."
+					},
+					{
+						"prompt": "When can Ana start?",
+						"answer": "Next Friday."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Present perfect or past simple?",
+			"subheading": "Con una fecha terminada, pasado; sin fecha o hasta hoy, presente perfecto",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two tenses, two ideas",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "cuándo"
+						},
+						{
+							"text": "palabras"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*past simple*",
+							"terminado, con fecha",
+							"yesterday · last year · in 2019 · ago · when",
+							"I **worked** in Bogotá in 2020."
+						],
+						[
+							"*present perfect*",
+							"sin fecha, o hasta hoy",
+							"ever · never · already · yet · for · since",
+							"I **have worked** in cafés."
+						]
+					],
+					"note": "Si dices *cuándo* terminó, pasado. Si no dices cuándo, o sigue siendo verdad hoy, presente perfecto."
+				},
+				{
+					"kind": "pairs",
+					"title": "Finished or not?",
+					"rows": [
+						{
+							"a": "I *worked* here for a year.",
+							"b": "Ya no trabajo aquí."
+						},
+						{
+							"a": "I *have worked* here for a year.",
+							"b": "Sigo trabajando aquí."
+						},
+						{
+							"a": "I *lived* in Ohio for two years.",
+							"b": "Ya no vivo en Ohio."
+						},
+						{
+							"a": "I *have lived* in Ohio for two years.",
+							"b": "Sigo viviendo en Ohio."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Question, short answer, detail",
+					"head": [
+						"pregunta",
+						"respuesta corta",
+						"detalle (pasado)"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Have you ever worked in a café?"
+								},
+								{
+									"de": "Yes, I have."
+								},
+								{
+									"de": "I worked at Café Luna."
+								}
+							],
+							"en": "¿Ha trabajado en un café? Sí. Trabajé en el Café Luna."
+						},
+						{
+							"cells": [
+								{
+									"de": "Have you ever been to Chicago?"
+								},
+								{
+									"de": "Yes, I have."
+								},
+								{
+									"de": "I went there last year."
+								}
+							],
+							"en": "¿Ha estado en Chicago? Sí. Fui el año pasado."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con «yesterday», nunca presente perfecto",
+					"text": "Con una fecha pasada solo va el pasado: **I saw it yesterday**, no *I have seen it yesterday*. Y las preguntas con *when* también: **When did you start?**, no *When have you started?*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We",
+						"options": [
+							"went",
+							"have been"
+						],
+						"after": "to Utah in May.",
+						"answer": "went"
+					},
+					{
+						"before": "Have you",
+						"options": [
+							"ever",
+							"yesterday"
+						],
+						"after": "been to Chicago?",
+						"answer": "ever"
+					},
+					{
+						"before": "She",
+						"options": [
+							"worked",
+							"has worked"
+						],
+						"after": "at Café Luna in 2019.",
+						"answer": "worked"
+					},
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"did"
+						],
+						"after": "never seen a bison.",
+						"answer": "have"
+					},
+					{
+						"before": "When",
+						"options": [
+							"did",
+							"have"
+						],
+						"after": "you arrive?",
+						"answer": "did"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"arrived",
+							"has arrived"
+						],
+						"after": "two weeks ago.",
+						"answer": "arrived"
+					}
+				]
+			},
+			"fact": "Un *résumé* en Estados Unidos suele ocupar una sola página y normalmente no lleva foto, edad ni estado civil. Lo que cuenta es lo que has hecho y durante cuánto tiempo."
+		},
+		{
+			"heading": "For and since",
+			"subheading": "«Desde hace» y «desde»: for + cuánto tiempo, since + desde cuándo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "For or since?",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "va con"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"*for*",
+							"una cantidad de tiempo",
+							"for two years · for ten minutes · for a week"
+						],
+						[
+							"*since*",
+							"un punto de partida",
+							"since January · since 2019 · since Monday"
+						]
+					],
+					"note": "La pregunta es **How long have you …?** (¿cuánto tiempo hace que …?)."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish: desde hace / desde",
+					"rows": [
+						{
+							"a": "Vivo aquí *desde hace dos años*.",
+							"b": "I have lived here *for* two years."
+						},
+						{
+							"a": "Vivo aquí *desde 2024*.",
+							"b": "I have lived here *since* 2024."
+						},
+						{
+							"a": "Estudio inglés *desde enero*.",
+							"b": "I have studied English *since* January."
+						},
+						{
+							"a": "Trabajo aquí *desde hace seis meses*.",
+							"b": "I have worked here *for* six months."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "For or since",
+					"head": [
+						"frase",
+						"for / since",
+						"tiempo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I have lived here"
+								},
+								{
+									"de": "for"
+								},
+								{
+									"de": "nine months."
+								}
+							],
+							"en": "Llevo nueve meses."
+						},
+						{
+							"cells": [
+								{
+									"de": "I have studied English"
+								},
+								{
+									"de": "since"
+								},
+								{
+									"de": "January."
+								}
+							],
+							"en": "Estudio inglés desde enero."
+						},
+						{
+							"cells": [
+								{
+									"de": "She has worked here"
+								},
+								{
+									"de": "for"
+								},
+								{
+									"de": "two years."
+								}
+							],
+							"en": "Trabaja aquí desde hace dos años."
+						},
+						{
+							"cells": [
+								{
+									"de": "She has worked here"
+								},
+								{
+									"de": "since"
+								},
+								{
+									"de": "2019."
+								}
+							],
+							"en": "Trabaja aquí desde 2019."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No digas «I live here since»",
+					"text": "En español usas el presente (*vivo aquí desde hace dos años*). En inglés va el presente perfecto: **I have lived here for two years**, no *I live here since two years*. Y *since* nunca lleva una cantidad: no *since two years*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I have lived here",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "two years.",
+						"answer": "for"
+					},
+					{
+						"before": "She has worked here",
+						"options": [
+							"since",
+							"for"
+						],
+						"after": "2019.",
+						"answer": "since"
+					},
+					{
+						"before": "How",
+						"options": [
+							"long",
+							"much"
+						],
+						"after": "have you studied English?",
+						"answer": "long"
+					},
+					{
+						"before": "We have been here",
+						"options": [
+							"since",
+							"for"
+						],
+						"after": "Monday.",
+						"answer": "since"
+					},
+					{
+						"before": "He has had this job",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "ten years.",
+						"answer": "for"
+					},
+					{
+						"before": "I",
+						"options": [
+							"live",
+							"have lived"
+						],
+						"after": "here for a month.",
+						"answer": "have lived"
+					}
+				]
+			},
+			"fact": "Con una cantidad de tiempo en español dices «desde hace»; con una fecha, «desde». Ese «desde hace» es el *for* inglés, y «desde» es *since*. Si memorizas las dos frases de la tabla, ya no te equivocas."
+		}
+	],
+	"document": {
+		"photo": "b2en21_since_doc",
+		"caption": "A résumé",
+		"intro": "El currículum (*résumé*) de Ana para el café. En la parte de *experience* cada trabajo trae las fechas y, entre paréntesis, cuánto tiempo duró. Lee la hoja y contesta.",
+		"fact": "Un currículum estadounidense va en orden inverso: primero el trabajo más reciente y luego los anteriores. Normalmente no lleva foto, y la persona que lo lee solo le dedica unos segundos.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the résumé",
+				"instruction": "Mira la hoja y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Ana worked at Café Luna from 2019 to",
+						"after": ".",
+						"answer": "2023"
+					},
+					{
+						"before": "Her phone number is",
+						"after": ".",
+						"answer": "718-555-0142"
+					},
+					{
+						"before": "She lives on",
+						"after": "Street.",
+						"answer": "Pine"
+					},
+					{
+						"before": "She speaks Spanish and",
+						"after": ".",
+						"answer": "English"
+					},
+					{
+						"before": "She worked at Panadería Central for",
+						"after": "years.",
+						"answer": "2"
+					}
+				]
+			},
+			{
+				"title": "Read the résumé",
+				"instruction": "Rodea lo que dice la hoja.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana is looking for a job as a",
+						"options": [
+							"server",
+							"driver"
+						],
+						"after": ".",
+						"answer": "server"
+					},
+					{
+						"before": "Café Luna is in",
+						"options": [
+							"Bogotá",
+							"Chicago"
+						],
+						"after": ".",
+						"answer": "Bogotá"
+					},
+					{
+						"before": "She finished school in",
+						"options": [
+							"2016",
+							"2019"
+						],
+						"after": ".",
+						"answer": "2016"
+					},
+					{
+						"before": "Her email starts with",
+						"options": [
+							"ana",
+							"tom"
+						],
+						"after": ".",
+						"answer": "ana"
+					},
+					{
+						"before": "The job at Café Luna was for",
+						"options": [
+							"four",
+							"two"
+						],
+						"after": "years.",
+						"answer": "four"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Past or perfect?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "Tom",
+					"options": [
+						"visited",
+						"has visited"
+					],
+					"after": "Chicago last summer.",
+					"answer": "visited"
+				},
+				{
+					"before": "We",
+					"options": [
+						"have seen",
+						"saw"
+					],
+					"after": "that movie yesterday.",
+					"answer": "saw"
+				},
+				{
+					"before": "I have",
+					"options": [
+						"been",
+						"was"
+					],
+					"after": "to Boston twice.",
+					"answer": "been"
+				},
+				{
+					"before": "Where",
+					"options": [
+						"did you live",
+						"have you lived"
+					],
+					"after": "in 2018?",
+					"answer": "did you live"
+				},
+				{
+					"before": "She",
+					"options": [
+						"lived",
+						"has lived"
+					],
+					"after": "in Ohio two years ago.",
+					"answer": "lived"
+				},
+				{
+					"before": "Ben has",
+					"options": [
+						"never",
+						"yesterday"
+					],
+					"after": "met Ms. Grant.",
+					"answer": "never"
+				},
+				{
+					"before": "I",
+					"options": [
+						"didn’t go",
+						"haven’t been"
+					],
+					"after": "to the park last Sunday.",
+					"answer": "didn’t go"
+				},
+				{
+					"before": "Have you ever",
+					"options": [
+						"worked",
+						"work"
+					],
+					"after": "in a café?",
+					"answer": "worked"
+				}
+			]
+		},
+		{
+			"title": "Which tense?",
+			"instruction": "Escribe cada palabra en su columna: ¿con qué tiempo va?",
+			"kind": "sort",
+			"columns": [
+				"past simple",
+				"present perfect"
+			],
+			"words": [
+				"yesterday",
+				"ever",
+				"last year",
+				"never",
+				"in 2019",
+				"already",
+				"ago",
+				"yet",
+				"last night",
+				"just"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "For or since?",
+			"instruction": "Escribe for o since.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tom has been Ben’s friend",
+					"after": "ten years.",
+					"answer": "for"
+				},
+				{
+					"before": "Ana has been in Chicago",
+					"after": "Friday.",
+					"answer": "since"
+				},
+				{
+					"before": "We have waited",
+					"after": "an hour.",
+					"answer": "for"
+				},
+				{
+					"before": "Ms. Reed has worked here",
+					"after": "2015.",
+					"answer": "since"
+				},
+				{
+					"before": "I have had this phone",
+					"after": "last year.",
+					"answer": "since"
+				},
+				{
+					"before": "They have lived in Seattle",
+					"after": "six months.",
+					"answer": "for"
+				},
+				{
+					"before": "She has been a server",
+					"after": "2019.",
+					"answer": "since"
+				},
+				{
+					"before": "He has studied French",
+					"after": "three years.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_lebenslauf",
+					"label": "",
+					"answer": "a résumé"
+				},
+				{
+					"image": "kaffeemaschine",
+					"label": "",
+					"answer": "a coffee machine"
+				},
+				{
+					"image": "cpd_schreibtisch",
+					"label": "",
+					"answer": "a desk"
+				},
+				{
+					"image": "aktentasche",
+					"label": "",
+					"answer": "a briefcase"
+				},
+				{
+					"image": "empfangstresen",
+					"label": "",
+					"answer": "a reception desk"
+				},
+				{
+					"image": "telefon",
+					"label": "",
+					"answer": "a phone"
+				},
+				{
+					"image": "computer",
+					"label": "",
+					"answer": "a computer"
+				},
+				{
+					"image": "bk_kasse",
+					"label": "",
+					"answer": "a cash register"
+				}
+			]
+		},
+		{
+			"title": "Another interview",
+			"instruction": "Escucha la grabación del código: es otra historia. Omar habla con la señora Grant de un puesto en un hotel (no es Ana, ni el café). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "He wants to work at the front ...",
+					"answer": "desk"
+				},
+				{
+					"prompt": "Omar worked at a small hotel in ...",
+					"answer": "Houston"
+				},
+				{
+					"prompt": "He worked there for two ...",
+					"answer": "years"
+				},
+				{
+					"prompt": "He has worked at a gas station since ...",
+					"answer": "January"
+				},
+				{
+					"prompt": "He has studied French for a ...",
+					"answer": "year"
+				},
+				{
+					"prompt": "A guest shouted at him for ten ...",
+					"answer": "minutes"
+				}
+			],
+			"listen": true,
+			"notGerman": true
+		},
+		{
+			"title": "What do you say?",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"How long have you lived here?",
+				"How long has she worked here?",
+				"Have you ever worked in a café?",
+				"When did you start?",
+				"Have you finished?",
+				"Did you like the job?"
+			],
+			"right": [
+				"No, never.",
+				"Yes, I’ve just finished.",
+				"I have lived here for two years.",
+				"Yes, I did.",
+				"She has worked here since 2019.",
+				"Last Monday."
+			],
+			"answers": [
+				2,
+				4,
+				0,
+				5,
+				1,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I live here since two years.",
+					"answer": "I have lived here for two years."
+				},
+				{
+					"prompt": "She has worked here since five years.",
+					"answer": "She has worked here for five years."
+				},
+				{
+					"prompt": "I have worked there in 2019.",
+					"answer": "I worked there in 2019."
+				},
+				{
+					"prompt": "How long do you live here?",
+					"answer": "How long have you lived here?"
+				},
+				{
+					"prompt": "We have lived here for 2019.",
+					"answer": "We have lived here since 2019."
+				},
+				{
+					"prompt": "When have you started?",
+					"answer": "When did you start?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "apply",
+						"en": "solicitar un empleo",
+						"eg": "I *apply* for a job at a café."
+					},
+					{
+						"de": "hire",
+						"en": "contratar",
+						"eg": "The café wants to *hire* a barista."
+					},
+					{
+						"de": "earn",
+						"en": "ganar (dinero)",
+						"eg": "A server can *earn* tips."
+					},
+					{
+						"de": "manage",
+						"en": "dirigir, manejar",
+						"eg": "She *manages* the café."
+					},
+					{
+						"de": "train",
+						"en": "capacitar, entrenar",
+						"eg": "They *train* every new barista."
+					},
+					{
+						"de": "quit",
+						"en": "dejar (un trabajo)",
+						"eg": "He wants to *quit* his job."
+					},
+					{
+						"de": "shout",
+						"en": "gritar",
+						"eg": "A customer *shouts* when the coffee is cold."
+					}
+				]
+			},
+			{
+				"title": "What kind of person? · qué tipo de persona",
+				"items": [
+					{
+						"de": "experienced",
+						"en": "con experiencia",
+						"eg": "She is *experienced*. She has worked in cafés for ten years."
+					},
+					{
+						"de": "reliable",
+						"en": "confiable",
+						"eg": "He is *reliable*. He is on time every day."
+					},
+					{
+						"de": "organized",
+						"en": "ordenado, organizado",
+						"eg": "She is *organized*. Her desk is clean."
+					},
+					{
+						"de": "honest",
+						"en": "honesto",
+						"eg": "I am *honest*: I say what I think."
+					},
+					{
+						"de": "flexible",
+						"en": "flexible",
+						"eg": "He is *flexible*. He can work at night."
+					},
+					{
+						"de": "responsible",
+						"en": "responsable",
+						"eg": "She is *responsible* for the keys."
+					},
+					{
+						"de": "full-time",
+						"en": "de tiempo completo",
+						"eg": "It is a *full-time* job."
+					},
+					{
+						"de": "part-time",
+						"en": "de medio tiempo",
+						"eg": "It is a *part-time* job."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "especially",
+						"en": "sobre todo",
+						"eg": "I like pastries, *especially* in the morning."
+					},
+					{
+						"de": "lately",
+						"en": "últimamente",
+						"eg": "I have been busy *lately*."
+					},
+					{
+						"de": "nowadays",
+						"en": "hoy en día",
+						"eg": "*Nowadays* many people work from home."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: apply · hire · earn · reliable · organized · experienced. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I want to",
+					"after": "for a job at a café.",
+					"answer": "apply"
+				},
+				{
+					"before": "The café wants to",
+					"after": "a new barista.",
+					"answer": "hire"
+				},
+				{
+					"before": "A server can",
+					"after": "tips.",
+					"answer": "earn"
+				},
+				{
+					"before": "She is on time every day. She is",
+					"after": ".",
+					"answer": "reliable"
+				},
+				{
+					"before": "Her desk is clean and everything has a place. She is",
+					"after": ".",
+					"answer": "organized"
+				},
+				{
+					"before": "She has worked in cafés for ten years. She is",
+					"after": ".",
+					"answer": "experienced"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: el pasado, el presente perfecto y el tiempo de los capítulos anteriores.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Tom has ___ his lunch. (eat)",
+					"answer": "eaten"
+				},
+				{
+					"prompt": "We have ___ arrived. Come and see! (just / yet)",
+					"answer": "just"
+				},
+				{
+					"prompt": "Yesterday it ___ windy. (am / was / were)",
+					"answer": "was"
+				},
+				{
+					"prompt": "I haven’t seen the museum ___. (yet / already)",
+					"answer": "yet"
+				},
+				{
+					"prompt": "Tom ___ the bus yesterday. (take)",
+					"answer": "took"
+				},
+				{
+					"prompt": "What ___ you do last night? (did / do)",
+					"answer": "did"
+				},
+				{
+					"prompt": "Tomorrow it is ___ to rain. (going / will)",
+					"answer": "going"
+				},
+				{
+					"prompt": "I was ___ TV when you called. (watch)",
+					"answer": "watching"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My experience",
+			"intro": "Lee cómo Ana habla de su experiencia y escribe cinco frases sobre la tuya: trabajos, tiempo que llevas y lo que sabes hacer.",
+			"model": {
+				"by": "Ana",
+				"de": "I have worked in a café for four years.\nI have lived in the United States for nine months.\nI have studied English since January.\nI can use a big coffee machine.\nI am reliable and polite.",
+				"en": "He trabajado en un café durante cuatro años. Vivo en Estados Unidos desde hace nueve meses. Estudio inglés desde enero. Sé usar una máquina de café grande. Soy confiable y educada."
+			},
+			"task": {
+				"title": "Your experience",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I have worked",
+						"after": ""
+					},
+					{
+						"before": "I have lived",
+						"after": ""
+					},
+					{
+						"before": "I have studied",
+						"after": ""
+					},
+					{
+						"before": "I can",
+						"after": ""
+					},
+					{
+						"before": "I am",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I have worked in a store for two years. I have lived in this city for five years. I have studied English since March. I can cook. I am honest and flexible."
+			},
+			"checklist": [
+				"*for* con una cantidad, *since* con una fecha o un día",
+				"presente perfecto para lo que sigue siendo verdad: *I have lived here*",
+				"pasado simple si das la fecha: *I worked there in 2020*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de entrevistadora. Cuéntale qué trabajos has tenido y cuánto tiempo, con for y since. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Omar habla con la señora Grant para un puesto en un hotel (no es Ana, ni el café). Escúchalo una vez entero y apunta cuánto tiempo y desde cuándo."
+	},
+	"canDo": [
+		"Puedo contar mi experiencia: I have worked in a café for four years",
+		"Puedo decidir entre el presente perfecto y el pasado: I have lived here, I worked there in 2020",
+		"Puedo decir cuánto tiempo con for y desde cuándo con since",
+		"Puedo preguntar y contestar How long have you …?"
+	]
+}

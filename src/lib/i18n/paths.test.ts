@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { addressIn, hasTwin, localPages, pathLang, stripLang, withLang } from './paths';
+import { addressIn, englishPages, hasTwin, localPages, onlyLang, pageCourse, pathLang, stripLang, withLang } from './paths';
+import { bookPageHref, englishBookNamed, ENGLISH_BOOKS, BOOKS, printedBooksOf } from '../content/books';
 import { pickLang } from './lang.svelte';
 import { localizeLinks } from '../../hooks.server';
 
@@ -81,5 +82,41 @@ describe('hasTwin', () => {
 			'/course/de_cert_a1/worksheet'
 		];
 		expect(paths.filter((p) => hasTwin(p) !== twins.has(p))).toEqual([]);
+	});
+});
+
+describe('the English books pages', () => {
+	it('are Spanish only, at /es/ingles/libros', () => {
+		for (const p of ['/ingles/libros', '/es/ingles/libros', '/ingles/libros/a1-1', '/es/ingles/libros/a1-1']) expect(onlyLang(p), p).toBe('es');
+		expect(onlyLang('/books/a1-1')).toBeNull();
+		expect(englishPages([])).toContain('/ingles/libros');
+		expect(hasTwin('/ingles/libros/a1-1')).toBe(true);
+	});
+
+	it('link to their own page; the German books keep theirs', () => {
+		expect(bookPageHref(ENGLISH_BOOKS[0])).toBe('/es/ingles/libros/a1-1');
+		expect(bookPageHref(BOOKS[0])).toBe('/books/a1-1');
+		expect(printedBooksOf('en_cert_a1').every((b) => b.mb > 0)).toBe(true);
+		expect(englishBookNamed('English A1.1')?.level).toBe('A1.1');
+		expect(englishBookNamed('A1.1')).toBeUndefined();
+	});
+});
+
+describe('the course a page counts for', () => {
+	it("reads it from a course's own pages", () => {
+		expect(pageCourse('/course/de_cert_a1/quiz/quest_a1_1_zahlen')).toBe('de_cert_a1');
+		expect(pageCourse('/es/course/en_cert_a1/level/A1.1', 'de_cert_a1')).toBe('en_cert_a1');
+		expect(pageCourse('/es/ingles')).toBe('en_cert_a1');
+		expect(pageCourse('/es/ingles/libros/a1-1')).toBe('en_cert_a1');
+	});
+
+	it("follows the learner's course on the shared pages only", () => {
+		expect(pageCourse('/es/settings', 'en_cert_a1')).toBe('en_cert_a1');
+		expect(pageCourse('/forum/abc', 'en_cert_a1')).toBe('en_cert_a1');
+		expect(pageCourse('/es', 'en_cert_a1')).toBe('en_cert_a1');
+		expect(pageCourse('/settings')).toBe('de_cert_a1');
+		// The German course's own pages stay German whatever the learner is on.
+		expect(pageCourse('/es/books', 'en_cert_a1')).toBe('de_cert_a1');
+		expect(pageCourse('/level-check', 'en_cert_a1')).toBe('de_cert_a1');
 	});
 });

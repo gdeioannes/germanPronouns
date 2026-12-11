@@ -20,7 +20,7 @@ import { join } from 'node:path';
 import sharp from 'sharp';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
-const UA = 'LanguageQuizBooks/1.0 (https://languagequiz.org; book pictures)';
+const UA = process.env.COMMONS_UA ?? 'LanguageQuizBooks/1.0 (https://languagequiz.org; book pictures)';
 const OK_LICENCES = /^(Public domain|CC0|CC BY(?:-SA)? \d(?:\.\d)?)$/i;
 const API = 'https://commons.wikimedia.org/w/api.php';
 

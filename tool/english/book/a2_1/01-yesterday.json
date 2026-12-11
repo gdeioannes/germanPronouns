@@ -1,0 +1,1613 @@
+{
+	"id": "yesterday",
+	"n": 1,
+	"title": "Where were you?",
+	"subtitle": "Was y were, el pasado de to be, y el pasado con -ed y sus tres sonidos: worked, played, wanted",
+	"world": "Ellis Island, New York",
+	"accent": "terracotta",
+	"quiz": "en_a2_1_was_were",
+	"listenQuiz": "en_a2_1_listen_weekend",
+	"speakQuiz": "en_a2_1_speak_ed",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Harbor, museum, family history",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_listen_weekend",
+				"for": "Monday at the office",
+				"note": "Otra historia de fin de semana, ahora con los oídos: Dan y Ruth cuentan qué hicieron."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_was_were",
+				"for": "Was and were",
+				"note": "Completa frases con was, were, wasn't y weren't."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_past_regular",
+				"for": "The past with -ed",
+				"note": "Escribe el pasado de verbos regulares: worked, lived, studied, stopped."
+			},
+			{
+				"quiz": "en_a2_1_speak_ed",
+				"for": "The three sounds of -ed",
+				"note": "Repite frases en voz alta y vigila el final de cada verbo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_was_were",
+				"for": "The passenger list",
+				"note": "Más frases sobre quién era quién, de dónde era y cuántos años tenía."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_was_were",
+				"for": "Exercises 1 to 3 · Was and were",
+				"note": "Más práctica de was y were, con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_past_regular",
+				"for": "Exercises 4 to 7 · The past with -ed",
+				"note": "Más verbos regulares, con la ortografía de cada uno."
+			},
+			{
+				"quiz": "en_a2_1_speak_ed",
+				"for": "Say it aloud",
+				"note": "Los tres sonidos de -ed, frase por frase."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una isla de historia. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At the harbor · en el puerto",
+				"items": [
+					{
+						"de": "ship",
+						"en": "barco",
+						"image": "schiff"
+					},
+					{
+						"de": "sailboat",
+						"en": "velero",
+						"image": "segelboot"
+					},
+					{
+						"de": "anchor",
+						"en": "ancla",
+						"image": "anker"
+					},
+					{
+						"de": "life ring",
+						"en": "salvavidas (aro)",
+						"image": "rettungsring"
+					},
+					{
+						"de": "bell",
+						"en": "campana",
+						"image": "schiffsglocke"
+					},
+					{
+						"de": "lighthouse",
+						"en": "faro",
+						"image": "leuchtturm"
+					},
+					{
+						"de": "crane",
+						"en": "grúa",
+						"image": "cpd_kran"
+					},
+					{
+						"de": "telescope",
+						"en": "telescopio",
+						"image": "cpd_teleskop"
+					},
+					{
+						"de": "captain",
+						"en": "capitán",
+						"image": "enb_captain"
+					},
+					{
+						"de": "voyage",
+						"en": "viaje en barco"
+					},
+					{
+						"de": "immigrant",
+						"en": "inmigrante"
+					}
+				]
+			},
+			{
+				"title": "Museum and history · museo e historia",
+				"items": [
+					{
+						"de": "museum",
+						"en": "museo",
+						"image": "cpd_museum"
+					},
+					{
+						"de": "exhibit",
+						"en": "exposición, objeto expuesto",
+						"image": "enb_exhibit"
+					},
+					{
+						"de": "display case",
+						"en": "vitrina",
+						"image": "vitrine"
+					},
+					{
+						"de": "guide",
+						"en": "guía",
+						"image": "enb_guide"
+					},
+					{
+						"de": "tour",
+						"en": "visita guiada"
+					},
+					{
+						"de": "archive",
+						"en": "archivo",
+						"image": "enb_archive"
+					},
+					{
+						"de": "database",
+						"en": "base de datos"
+					},
+					{
+						"de": "volunteer",
+						"en": "voluntario"
+					},
+					{
+						"de": "visa",
+						"en": "visa"
+					},
+					{
+						"de": "interpreter",
+						"en": "intérprete"
+					}
+				]
+			},
+			{
+				"title": "Family history · historia de la familia",
+				"items": [
+					{
+						"de": "ancestor",
+						"en": "antepasado"
+					},
+					{
+						"de": "great-grandfather",
+						"en": "bisabuelo",
+						"image": "enb_great_grandfather"
+					},
+					{
+						"de": "great-grandmother",
+						"en": "bisabuela",
+						"image": "enb_great_grandmother"
+					},
+					{
+						"de": "relative",
+						"en": "pariente"
+					},
+					{
+						"de": "birthplace",
+						"en": "lugar de nacimiento"
+					},
+					{
+						"de": "homeland",
+						"en": "país de origen"
+					},
+					{
+						"de": "occupation",
+						"en": "ocupación"
+					},
+					{
+						"de": "memory",
+						"en": "recuerdo"
+					},
+					{
+						"de": "diary",
+						"en": "diario",
+						"image": "enb_diary"
+					},
+					{
+						"de": "story",
+						"en": "historia, cuento"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Where were you yesterday? · I was at home.",
+				"en": "¿Dónde estabas ayer? · Estaba en casa."
+			},
+			{
+				"de": "We were in New York last week.",
+				"en": "Estuvimos en Nueva York la semana pasada."
+			},
+			{
+				"de": "The ship was big. It wasn't small.",
+				"en": "El barco era grande. No era pequeño."
+			},
+			{
+				"de": "Were you ready? · Yes, I was.",
+				"en": "¿Estabas listo? · Sí."
+			},
+			{
+				"de": "I was born in Bogotá.",
+				"en": "Nací en Bogotá."
+			},
+			{
+				"de": "She arrived in 1910.",
+				"en": "Llegó en 1910."
+			},
+			{
+				"de": "He worked on a farm.",
+				"en": "Trabajó en una granja."
+			},
+			{
+				"de": "We looked for her name.",
+				"en": "Buscamos su nombre."
+			},
+			{
+				"de": "I listened to the guide.",
+				"en": "Escuché a la guía."
+			}
+		],
+		"more": "Also on the island · también en la isla"
+	},
+	"opener": {
+		"photo": "b2en21_yesterday_opener",
+		"caption": "A big museum on an island in New York.",
+		"questions": [
+			"How many big towers are there?",
+			"Is there a boat?",
+			"What color is the sky?"
+		],
+		"fact": "Entre 1892 y 1954 casi 12 millones de personas pasaron por la isla Ellis, en el puerto de Nueva York, antes de entrar en Estados Unidos. Hoy el edificio principal es un museo, y un ferry lleva a los visitantes.",
+		"en": {
+			"caption": "Un museo grande en una isla de Nueva York.",
+			"questions": [
+				"¿Cuántas torres grandes hay?",
+				"¿Hay un barco?",
+				"¿De qué color es el cielo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "tower",
+				"x": 36,
+				"y": 38,
+				"en": "torre"
+			},
+			{
+				"de": "spire",
+				"x": 36,
+				"y": 19,
+				"en": "aguja, chapitel"
+			},
+			{
+				"de": "dome",
+				"x": 36,
+				"y": 27,
+				"en": "cúpula"
+			},
+			{
+				"de": "roof",
+				"x": 14,
+				"y": 41,
+				"en": "techo",
+				"image": "dach"
+			},
+			{
+				"de": "arch",
+				"x": 19,
+				"y": 53,
+				"en": "arco"
+			},
+			{
+				"de": "canopy",
+				"x": 8,
+				"y": 66,
+				"en": "marquesina"
+			},
+			{
+				"de": "dock",
+				"x": 24,
+				"y": 79,
+				"en": "muelle"
+			},
+			{
+				"de": "ladder",
+				"x": 56,
+				"y": 77,
+				"en": "escalera de mano"
+			},
+			{
+				"de": "tree",
+				"x": 60,
+				"y": 45,
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "harbor",
+				"x": 50,
+				"y": 90,
+				"en": "puerto"
+			}
+		]
+	},
+	"reading": {
+		"title": "Where were you yesterday?",
+		"intro": "Ana volvió ayer de la isla Ellis con su clase. Tom se quedó en casa y quiere saber dónde estuvo.",
+		"photos": [
+			{
+				"photo": "b2en21_yesterday_read1",
+				"caption": "The main building of the museum, with a tower."
+			},
+			{
+				"photo": "b2en21_yesterday_read2",
+				"caption": "The entrance of the museum on a gray day."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Ana! Where were you yesterday? I was at home all day."
+			},
+			{
+				"who": "Ana",
+				"de": "I was at Ellis Island with Ms. Grant and Omar. It was cold, but it was great."
+			},
+			{
+				"who": "Tom",
+				"de": "Ellis Island? Why?"
+			},
+			{
+				"who": "Ana",
+				"de": "Ms. Grant's great-grandfather was an immigrant. He arrived in New York in 1910."
+			},
+			{
+				"who": "Tom",
+				"de": "Was he a cook?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, he wasn't. He was a farmer from Scotland. He was nineteen."
+			},
+			{
+				"who": "Ana",
+				"de": "We looked for his name on a computer in the museum. We looked for one hour."
+			},
+			{
+				"who": "Tom",
+				"de": "And?"
+			},
+			{
+				"who": "Ana",
+				"de": "Omar pointed at the screen: \"Angus Grant, nineteen, farmer, Scotland!\""
+			},
+			{
+				"who": "Ana",
+				"de": "Ms. Grant cried. Then she laughed. She wasn't sad. She was very happy."
+			},
+			{
+				"who": "Tom",
+				"de": "Aw. Were there more names?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes! There were a lot of names on the list."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, you were at home all day. What was your story?"
+			},
+			{
+				"who": "Tom",
+				"de": "I cooked a big soup. It was terrible!"
+			}
+		],
+		"en": "Tom: ¡Ana! ¿Dónde estabas ayer? Yo estuve en casa todo el día. · Ana: Estaba en la isla Ellis con la señorita Grant y Omar. Hacía frío, pero fue estupendo. · Tom: ¿La isla Ellis? ¿Por qué? · Ana: El bisabuelo de la señorita Grant fue inmigrante. Llegó a Nueva York en 1910. · Tom: ¿Era cocinero? · Ana: No. Era agricultor, de Escocia. Tenía diecinueve años. · Ana: Buscamos su nombre en una computadora del museo. Buscamos durante una hora. · Tom: ¿Y? · Ana: Omar señaló la pantalla: «Angus Grant, diecinueve años, agricultor, Escocia». · Ana: La señorita Grant lloró. Luego se rio. No estaba triste. Estaba muy feliz. · Tom: Ay. ¿Había más nombres? · Ana: ¡Sí! Había muchísimos nombres en la lista. · Ana: Tom, tú estuviste en casa todo el día. ¿Cuál fue tu historia? · Tom: Cociné una sopa grande. ¡Estaba terrible!",
+		"fact": "*Ms.* se dice «miz» y sirve para cualquier mujer, casada o no, con el apellido.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom was",
+						"options": [
+							"at home",
+							"at the museum"
+						],
+						"after": "all day.",
+						"answer": "at home"
+					},
+					{
+						"before": "Ms. Grant's great-grandfather was a",
+						"options": [
+							"cook",
+							"farmer"
+						],
+						"after": ".",
+						"answer": "farmer"
+					},
+					{
+						"before": "He was",
+						"options": [
+							"nineteen",
+							"ninety"
+						],
+						"after": ".",
+						"answer": "nineteen"
+					},
+					{
+						"before": "The name was on a",
+						"options": [
+							"computer",
+							"ship"
+						],
+						"after": ".",
+						"answer": "computer"
+					},
+					{
+						"before": "Ms. Grant was",
+						"options": [
+							"sad",
+							"very happy"
+						],
+						"after": ".",
+						"answer": "very happy"
+					},
+					{
+						"before": "Ana was at Ellis Island with Ms. Grant and",
+						"options": [
+							"Omar",
+							"Tom"
+						],
+						"after": ".",
+						"answer": "Omar"
+					}
+				]
+			},
+			{
+				"title": "Who or what?",
+				"instruction": "Une cada principio con su final, según el texto.",
+				"kind": "match",
+				"left": [
+					"Tom was",
+					"Angus Grant was",
+					"Ms. Grant was",
+					"The day was",
+					"Tom's soup was"
+				],
+				"right": [
+					"very happy",
+					"at home",
+					"cold",
+					"terrible",
+					"a farmer"
+				],
+				"answers": [
+					1,
+					4,
+					0,
+					2,
+					3
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Was and were",
+			"subheading": "El pasado de to be: una sola palabra para «fui, era, estuve, estaba»",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "to be: now and yesterday",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "ahora"
+						},
+						{
+							"text": "ayer"
+						}
+					],
+					"rows": [
+						[
+							"*I*",
+							"am",
+							"**was**"
+						],
+						[
+							"*you*",
+							"are",
+							"**were**"
+						],
+						[
+							"*he, she, it*",
+							"is",
+							"**was**"
+						],
+						[
+							"*we*",
+							"are",
+							"**were**"
+						],
+						[
+							"*they*",
+							"are",
+							"**were**"
+						]
+					],
+					"note": "Solo dos formas: **was** con *I, he, she, it* y **were** con *you, we, they*. Se dicen «uos» (suave dentro de la frase) y «uer»."
+				},
+				{
+					"kind": "pairs",
+					"title": "One word, four Spanish pasts",
+					"note": "El español separa fui, era, estuve y estaba. El inglés no: siempre *was* o *were*. La palabra de tiempo (*yesterday*, *last night*) y el contexto te dicen cuál.",
+					"rows": [
+						{
+							"a": "I *was* a student.",
+							"b": "Era estudiante."
+						},
+						{
+							"a": "I *was* in Mexico.",
+							"b": "Estuve en México."
+						},
+						{
+							"a": "It *was* cold.",
+							"b": "Hacía frío."
+						},
+						{
+							"a": "We *were* tired.",
+							"b": "Estábamos cansados."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nací = I was born",
+					"text": "En inglés *nacer* va en pasado y con *was*. Mal: *I born in Cali*, *I am born in Cali*. Bien: **I was born in Cali.** Y con *yesterday* nunca *am*: mal: *Yesterday I am at home.* Bien: **Yesterday I was at home.**"
+				},
+				{
+					"kind": "slots",
+					"title": "Not, and questions",
+					"head": [
+						"primero",
+						"segundo",
+						"resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "was"
+								},
+								{
+									"de": "at home."
+								}
+							],
+							"en": "Tom estaba en casa."
+						},
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "wasn't"
+								},
+								{
+									"de": "at the museum."
+								}
+							],
+							"en": "Tom no estaba en el museo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Was"
+								},
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "at home?"
+								}
+							],
+							"en": "¿Estaba Tom en casa?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Were"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "at the museum?"
+								}
+							],
+							"en": "¿Estabas en el museo?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Yes,"
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "was."
+								}
+							],
+							"en": "Sí."
+						},
+						{
+							"cells": [
+								{
+									"de": "No,"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "weren't."
+								}
+							],
+							"en": "No."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "There was, there were",
+					"text": "*Había* uno es **there was**; *había* varios es **there were**: *There was a ship. There were a lot of ships.* Contraídos: *wasn't* «uóznt», *weren't* «uérnt»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Yesterday I",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "at home.",
+						"answer": "was"
+					},
+					{
+						"before": "We",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "at the museum.",
+						"answer": "were"
+					},
+					{
+						"before": "Ana",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "tired last night.",
+						"answer": "was"
+					},
+					{
+						"before": "",
+						"options": [
+							"Was",
+							"Were"
+						],
+						"after": "you at Ellis Island?",
+						"answer": "Were"
+					},
+					{
+						"before": "It",
+						"options": [
+							"wasn't",
+							"weren't"
+						],
+						"after": "cold.",
+						"answer": "wasn't"
+					},
+					{
+						"before": "I",
+						"options": [
+							"born",
+							"was born"
+						],
+						"after": "in Bogotá.",
+						"answer": "was born"
+					}
+				]
+			},
+			"fact": "Al contestar con una respuesta corta, *was* sí suena fuerte: *Yes, I was.* («uos»)."
+		},
+		{
+			"heading": "The past with -ed",
+			"subheading": "Para contar lo que pasó: verbo + -ed, igual para todos, con tres sonidos",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "One form for everybody",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "hoy"
+						},
+						{
+							"text": "ayer"
+						}
+					],
+					"rows": [
+						[
+							"*I*",
+							"work",
+							"**worked**"
+						],
+						[
+							"*you*",
+							"work",
+							"**worked**"
+						],
+						[
+							"*he, she, it*",
+							"works",
+							"**worked**"
+						],
+						[
+							"*we, they*",
+							"work",
+							"**worked**"
+						]
+					],
+					"note": "Se acaban las personas: no hay **-s** en *he worked*. Con *yesterday*, *last night* o *last week* el verbo termina en -ed."
+				},
+				{
+					"kind": "table",
+					"title": "Spelling: four small rules",
+					"head": [
+						{
+							"text": "el verbo"
+						},
+						{
+							"text": "pasado"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"normal",
+							"+ -ed",
+							"*walk → walked*"
+						],
+						[
+							"termina en e",
+							"+ -d",
+							"*live → lived · arrive → arrived*"
+						],
+						[
+							"consonante + y",
+							"-ied",
+							"*study → studied · cry → cried*"
+						],
+						[
+							"vocal + y",
+							"+ -ed",
+							"*play → played*"
+						],
+						[
+							"corto: vocal + consonante",
+							"doble consonante + -ed",
+							"*stop → stopped*"
+						]
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Three sounds of -ed",
+					"head": [
+						{
+							"text": "suena"
+						},
+						{
+							"text": "después de"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"«t»",
+							"p, k, f, s, ch, sh",
+							"*worked* «uorkt» · *watched* «uocht»"
+						],
+						[
+							"«d»",
+							"vocal, b, g, l, m, n, r, v, z",
+							"*played* «pleid» · *cleaned* «clind»"
+						],
+						[
+							"«id»",
+							"t, d",
+							"*wanted* «uántid» · *needed* «nídid»"
+						]
+					],
+					"note": "Solo en el tercer caso **-ed** añade una sílaba: *want* tiene una, *wanted* dos."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No leas la e",
+					"text": "En *worked* y *played* la **e** no suena. Mal: *«uorkid»*, *«pleiid»*. Bien: **«uorkt»**, **«pleid»**. Y no pongas *-s*: mal: *she workeds*. Bien: **she worked.**"
+				},
+				{
+					"kind": "pairs",
+					"title": "Words for yesterday",
+					"rows": [
+						{
+							"a": "I worked *yesterday*.",
+							"b": "Ayer trabajé."
+						},
+						{
+							"a": "We cooked *last night*.",
+							"b": "Anoche cocinamos."
+						},
+						{
+							"a": "They arrived *last week*.",
+							"b": "Llegaron la semana pasada."
+						},
+						{
+							"a": "She studied English *last year*.",
+							"b": "El año pasado estudió inglés."
+						},
+						{
+							"a": "He lived in Ohio *in 2015*.",
+							"b": "Vivió en Ohio en 2015."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra o el sonido correcto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Yesterday I",
+						"options": [
+							"work",
+							"worked"
+						],
+						"after": "all day.",
+						"answer": "worked"
+					},
+					{
+						"before": "She",
+						"options": [
+							"studied",
+							"studyed"
+						],
+						"after": "English.",
+						"answer": "studied"
+					},
+					{
+						"before": "We",
+						"options": [
+							"stoped",
+							"stopped"
+						],
+						"after": "at the corner.",
+						"answer": "stopped"
+					},
+					{
+						"before": "He",
+						"options": [
+							"livd",
+							"lived"
+						],
+						"after": "in Ohio.",
+						"answer": "lived"
+					},
+					{
+						"before": "In *worked*, the -ed sounds like",
+						"options": [
+							"id",
+							"t"
+						],
+						"after": ".",
+						"answer": "t"
+					},
+					{
+						"before": "In *wanted*, the -ed sounds like",
+						"options": [
+							"d",
+							"id"
+						],
+						"after": ".",
+						"answer": "id"
+					}
+				]
+			},
+			"fact": "Muchos hispanohablantes dicen «uorkid» por *worked*, porque ven la e. Graba tu voz diciendo *worked, played, wanted* y escúchala."
+		}
+	],
+	"document": {
+		"photo": "b2en21_yesterday_doc",
+		"caption": "A ship's passenger list",
+		"intro": "Una lista de pasajeros dice quién llegó en un barco: nombre (*name*), edad (*age*), ocupación (*occupation*) y país (*country*). El barco y las personas son inventados. *Scotland* es Escocia, *Italy* Italia, *Poland* Polonia y *Greece* Grecia. *Arrived* es «llegó».",
+		"fact": "Cada barco llevaba una lista así. En la isla Ellis, los inspectores comprobaban a cada persona con ella.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Who was who?",
+				"instruction": "Lee la lista y escribe el número o la palabra.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Angus Grant was",
+						"after": "years old.",
+						"answer": "19"
+					},
+					{
+						"before": "Maria Rossi was a",
+						"after": ".",
+						"answer": "cook"
+					},
+					{
+						"before": "Eleni Pappas was from",
+						"after": ".",
+						"answer": "Greece"
+					},
+					{
+						"before": "Jan Nowak was a",
+						"after": ".",
+						"answer": "baker"
+					},
+					{
+						"before": "Anna Berg was",
+						"after": "years old.",
+						"answer": "17"
+					}
+				]
+			},
+			{
+				"title": "Read the list",
+				"instruction": "Rodea lo que dice la lista.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The ship was the",
+						"options": [
+							"Blue Star",
+							"Bright Harbor"
+						],
+						"after": ".",
+						"answer": "Bright Harbor"
+					},
+					{
+						"before": "The ship was from",
+						"options": [
+							"Boston",
+							"Liverpool"
+						],
+						"after": ".",
+						"answer": "Liverpool"
+					},
+					{
+						"before": "The ship arrived on",
+						"options": [
+							"May 2, 1910",
+							"May 20, 1910"
+						],
+						"after": ".",
+						"answer": "May 20, 1910"
+					},
+					{
+						"before": "The nurse was",
+						"options": [
+							"Eleni Pappas",
+							"Maria Rossi"
+						],
+						"after": ".",
+						"answer": "Eleni Pappas"
+					},
+					{
+						"before": "The mechanic was from",
+						"options": [
+							"Italy",
+							"Poland"
+						],
+						"after": ".",
+						"answer": "Italy"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Was or were?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Tom",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "at home yesterday.",
+					"answer": "was"
+				},
+				{
+					"before": "Ana and Omar",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "at Ellis Island.",
+					"answer": "were"
+				},
+				{
+					"before": "You",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "late last night.",
+					"answer": "were"
+				},
+				{
+					"before": "I",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "very tired last week.",
+					"answer": "was"
+				},
+				{
+					"before": "The museum",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "big.",
+					"answer": "was"
+				},
+				{
+					"before": "We",
+					"options": [
+						"was",
+						"were"
+					],
+					"after": "on the ferry.",
+					"answer": "were"
+				},
+				{
+					"before": "",
+					"options": [
+						"Was",
+						"Were"
+					],
+					"after": "she at the museum? – No, she wasn't.",
+					"answer": "Was"
+				}
+			]
+		},
+		{
+			"title": "Yesterday",
+			"instruction": "Escribe el verbo en pasado. Cada verbo está entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Yesterday Ana",
+					"after": "at the museum. (arrive)",
+					"answer": "arrived"
+				},
+				{
+					"before": "We",
+					"after": "at the old photos. (look)",
+					"answer": "looked"
+				},
+				{
+					"before": "Tom",
+					"after": "a big soup. (cook)",
+					"answer": "cooked"
+				},
+				{
+					"before": "Ms. Grant",
+					"after": "and laughed. (cry)",
+					"answer": "cried"
+				},
+				{
+					"before": "Omar",
+					"after": "at the screen. (point)",
+					"answer": "pointed"
+				},
+				{
+					"before": "Ana",
+					"after": "English in Bogotá. (study)",
+					"answer": "studied"
+				},
+				{
+					"before": "The bus",
+					"after": "at the museum. (stop)",
+					"answer": "stopped"
+				}
+			]
+		},
+		{
+			"title": "Three sounds",
+			"instruction": "Escribe cada verbo en su columna: cómo suena su -ed.",
+			"kind": "sort",
+			"columns": [
+				"t",
+				"d",
+				"id"
+			],
+			"words": [
+				"worked",
+				"played",
+				"wanted",
+				"watched",
+				"called",
+				"started",
+				"cooked",
+				"cleaned",
+				"needed"
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				0,
+				1,
+				2,
+				0,
+				1,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "schiff",
+					"label": "",
+					"answer": "a ship"
+				},
+				{
+					"image": "anker",
+					"label": "",
+					"answer": "an anchor"
+				},
+				{
+					"image": "cpd_museum",
+					"label": "",
+					"answer": "a museum"
+				},
+				{
+					"image": "leuchtturm",
+					"label": "",
+					"answer": "a lighthouse"
+				},
+				{
+					"image": "segelboot",
+					"label": "",
+					"answer": "a sailboat"
+				},
+				{
+					"image": "cpd_teleskop",
+					"label": "",
+					"answer": "a telescope"
+				},
+				{
+					"image": "vitrine",
+					"label": "",
+					"answer": "a display case"
+				},
+				{
+					"image": "rettungsring",
+					"label": "",
+					"answer": "a life ring"
+				}
+			]
+		},
+		{
+			"title": "Last weekend",
+			"instruction": "Escucha la grabación del código: Dan y Ruth, dos compañeros de trabajo, hablan de su fin de semana (es otra historia, no la de Ana). Escribe cada palabra o número. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "On Saturday Dan visited his cousin in",
+					"answer": "Pittsburgh"
+				},
+				{
+					"prompt": "The weather on Saturday was",
+					"answer": "warm"
+				},
+				{
+					"prompt": "Dan painted his front door",
+					"answer": "blue"
+				},
+				{
+					"prompt": "Ruth was at the lake with her",
+					"answer": "sister"
+				},
+				{
+					"prompt": "Ruth and her sister rented a small",
+					"answer": "boat"
+				},
+				{
+					"prompt": "Ruth answered ___ emails on Sunday.",
+					"answer": "ten"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta. Piensa en la historia de Ana.",
+			"kind": "match",
+			"left": [
+				"Was it cold?",
+				"Was Tom at Ellis Island?",
+				"Was Ms. Grant sad?",
+				"Was Omar at Ellis Island?",
+				"Were Ana and Omar at Ellis Island?",
+				"Were Tom and Ana at home?"
+			],
+			"right": [
+				"Yes, he was.",
+				"No, they weren't.",
+				"No, he wasn't.",
+				"Yes, it was.",
+				"Yes, they were.",
+				"No, she wasn't."
+			],
+			"answers": [
+				3,
+				2,
+				5,
+				0,
+				4,
+				1
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I am at home yesterday.",
+					"answer": "I was at home yesterday."
+				},
+				{
+					"prompt": "She workeds last night.",
+					"answer": "She worked last night."
+				},
+				{
+					"prompt": "I born in Colombia.",
+					"answer": "I was born in Colombia."
+				},
+				{
+					"prompt": "They was at the museum.",
+					"answer": "They were at the museum."
+				},
+				{
+					"prompt": "The ship stoped at the harbor.",
+					"answer": "The ship stopped at the harbor."
+				},
+				{
+					"prompt": "Ana studyed in Bogotá.",
+					"answer": "Ana studied in Bogotá."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Time · el tiempo",
+				"items": [
+					{
+						"de": "yesterday",
+						"en": "ayer",
+						"eg": "I was at home *yesterday*."
+					},
+					{
+						"de": "last night",
+						"en": "anoche",
+						"eg": "We were tired *last night*."
+					},
+					{
+						"de": "last week",
+						"en": "la semana pasada",
+						"eg": "They arrived *last week*."
+					},
+					{
+						"de": "last year",
+						"en": "el año pasado",
+						"eg": "Ana was in Bogotá *last year*."
+					}
+				]
+			},
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "cry",
+						"en": "llorar",
+						"eg": "Ms. Grant *cried* at the museum."
+					},
+					{
+						"de": "listen",
+						"en": "escuchar",
+						"eg": "We *listened* to the guide."
+					},
+					{
+						"de": "study",
+						"en": "estudiar",
+						"eg": "Omar *studied* English last year."
+					},
+					{
+						"de": "close",
+						"en": "cerrar",
+						"eg": "The museum *closed* at five."
+					},
+					{
+						"de": "learn",
+						"en": "aprender",
+						"eg": "Tom *learned* a new word."
+					},
+					{
+						"de": "practice",
+						"en": "practicar",
+						"eg": "Ana *practiced* her English."
+					},
+					{
+						"de": "return",
+						"en": "volver, devolver",
+						"eg": "They *returned* to Brooklyn."
+					},
+					{
+						"de": "hug",
+						"en": "abrazar",
+						"eg": "Ana *hugged* Ms. Grant."
+					},
+					{
+						"de": "touch",
+						"en": "tocar",
+						"eg": "Omar *touched* the old map."
+					}
+				]
+			},
+			{
+				"title": "Feelings · sentimientos",
+				"items": [
+					{
+						"de": "brave",
+						"en": "valiente",
+						"eg": "Angus was *brave*."
+					},
+					{
+						"de": "lonely",
+						"en": "solo, solitario",
+						"eg": "He was *lonely* on the ship."
+					},
+					{
+						"de": "scared",
+						"en": "asustado",
+						"eg": "The boy was *scared*."
+					},
+					{
+						"de": "nervous",
+						"en": "nervioso",
+						"eg": "Angus was *nervous* on the first day."
+					},
+					{
+						"de": "grateful",
+						"en": "agradecido",
+						"eg": "Ms. Grant was *grateful*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: yesterday · cried · listened · brave · lonely · returned.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I was at the museum",
+					"after": ".",
+					"answer": "yesterday"
+				},
+				{
+					"before": "Ms. Grant",
+					"after": "and laughed.",
+					"answer": "cried"
+				},
+				{
+					"before": "We",
+					"after": "to the guide.",
+					"answer": "listened"
+				},
+				{
+					"before": "Angus was only nineteen, but he was",
+					"after": ".",
+					"answer": "brave"
+				},
+				{
+					"before": "He was alone, and he was",
+					"after": ".",
+					"answer": "lonely"
+				},
+				{
+					"before": "After the tour, we",
+					"after": "to Brooklyn.",
+					"answer": "returned"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a las páginas de este capítulo: *was*, *were* y el pasado con -ed.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "I ___ at home. (was / were)",
+					"answer": "was"
+				},
+				{
+					"prompt": "You ___ late. (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Yesterday I ___ all day. (work)",
+					"answer": "worked"
+				},
+				{
+					"prompt": "Last week they ___ in Ohio. (live)",
+					"answer": "lived"
+				},
+				{
+					"prompt": "She ___ English. (study)",
+					"answer": "studied"
+				},
+				{
+					"prompt": "The bus ___. (stop)",
+					"answer": "stopped"
+				},
+				{
+					"prompt": "Tom wasn't at the museum. He ___ at home.",
+					"answer": "was"
+				},
+				{
+					"prompt": "In *wanted*, the -ed sounds like t, d or id?",
+					"answer": "id"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My day at the museum",
+			"intro": "Lee cómo Ana cuenta su día en la isla Ellis y escribe cinco frases sobre un lugar donde estuviste ayer o la semana pasada, real o inventado.",
+			"model": {
+				"by": "Ana, yesterday",
+				"de": "I was at Ellis Island yesterday.\nThe museum was big.\nWe looked at old photos and listened to the guide.\nMs. Grant cried, and then she laughed.\nIt was a great day.",
+				"en": "Ayer estuve en la isla Ellis. El museo era grande. Miramos fotos antiguas y escuchamos a la guía. La señorita Grant lloró, y luego se rio. Fue un gran día."
+			},
+			"task": {
+				"title": "Your day",
+				"instruction": "Cinco frases: dónde estabas, cómo era, qué hiciste y cómo fue el día.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Yesterday I was at",
+						"after": ""
+					},
+					{
+						"before": "It was",
+						"after": ""
+					},
+					{
+						"before": "I looked at",
+						"after": ""
+					},
+					{
+						"before": "I listened to",
+						"after": ""
+					},
+					{
+						"before": "It was a",
+						"after": "day."
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Yesterday I was at the park. It was sunny. I looked at the trees. I listened to music. It was a great day."
+			},
+			"checklist": [
+				"*was* con *I, he, she, it* y *were* con *you, we, they*: *I was*, *we were*",
+				"los verbos regulares terminan en *-ed* sin *-s*: *she worked*, *they arrived*",
+				"una palabra de tiempo: *yesterday*, *last night* o *last week*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y repite en voz alta frases con -ed, una por una. Vigila los tres sonidos: worked, played, wanted. Tres minutos."
+	},
+	"listen": {
+		"intro": "Dan y Ruth, dos compañeros de trabajo, se cuentan el fin de semana: escúchalos una vez entera y después apunta cada dato."
+	},
+	"canDo": [
+		"Puedo decir dónde estaba alguien con was y were: I was at home",
+		"Puedo preguntar y contestar: Were you at home? Yes, I was",
+		"Puedo contar lo que pasó con verbos en -ed: I worked, she cried",
+		"Puedo pronunciar los tres sonidos de -ed: worked, played, wanted"
+	]
+}

@@ -14,6 +14,10 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import StoreEditions from '$lib/components/StoreEditions.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
+	import EnglishHome from '$lib/components/EnglishHome.svelte';
+	import { ENGLISH_COURSE } from '$lib/content/englishHome';
+	import { myCourses } from '$lib/state/courses.svelte';
+	import { storage } from '$lib/services/storage';
 	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
 	import { progress } from '$lib/state/progress.svelte';
 	import { afterNavigate } from '$app/navigation';
@@ -85,8 +89,13 @@
 	// a returning learner straight into the course on arrival, and that was
 	// switched off on request (2026-11-20). "Continue learning" is one tap.
 	let returning = $state(false);
+	let returningEnglish = $state(false);
+	/** English is the course picked (a Spanish reader's choice): the page shows that course instead. */
+	const english = $derived(myCourses.active === ENGLISH_COURSE);
 	afterNavigate(async () => {
 		returning = await progress.hasAnyProgress();
+		await myCourses.load();
+		returningEnglish = (await storage.keys()).some((k) => k.startsWith('en_a') && k.includes('quiz_'));
 	});
 	// A newcomer chooses where to start first (/start): new to German, find my
 	// level, or pick it. Everyone used to land in A1.1 without knowing they could.
@@ -201,6 +210,9 @@
 
 <SiteNav {courseHref} />
 
+{#if english}
+	<EnglishHome returning={returningEnglish} counts={data.english} />
+{:else}
 <!-- The hero: life in Germany, slide by slide; the visitor moves it. -->
 <HeroCarousel {startHref} {returning} />
 
@@ -403,6 +415,7 @@
 		</a>
 	</section>
 </main>
+{/if}
 
 <SiteFooter />
 

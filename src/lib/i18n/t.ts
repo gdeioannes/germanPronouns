@@ -23,7 +23,7 @@ const shown = (l: LocalLang) =>
 
 export type Vars = Record<string, string | number>;
 
-function fill(s: string, vars?: Vars): string {
+export function fill(s: string, vars?: Vars): string {
 	if (!vars) return s;
 	return s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? String(vars[k]) : m));
 }

@@ -17,6 +17,7 @@
 import { browser, dev } from '$app/environment';
 import { env } from '$env/dynamic/public';
 import { lang } from '$lib/i18n/lang.svelte';
+import { pageCourse } from '$lib/i18n/paths';
 
 // The free plan has a monthly event quota, so the rule for adding an event is:
 // one per decision a person makes (start, finish, download, post, share, sign
@@ -453,6 +454,28 @@ function doneBucket(): '0' | '1-4' | '5-19' | '20-49' | '50+' {
 	return n === 0 ? '0' : n < 5 ? '1-4' : n < 20 ? '5-19' : n < 50 ? '20-49' : '50+';
 }
 
+// ---------------------------------------------------------------------------
+// Which course an event belongs to. The site has more than one, and without
+// this only the exercise events could be told apart. A course's own pages say
+// it in the address; on the pages the courses share it is the course the
+// learner is on, read from the choice their browser already keeps (state/
+// courses ACTIVE_KEY). Nothing new is stored. An event that names its own
+// course (the exercise events) keeps that one.
+// ---------------------------------------------------------------------------
+
+/** The saved course choice's storage key (state/courses ACTIVE_KEY). */
+const ACTIVE_COURSE_KEY = 'active_course';
+
+function eventCourse(): string {
+	let active = '';
+	try {
+		active = localStorage.getItem(ACTIVE_COURSE_KEY) ?? '';
+	} catch {
+		// Blocked storage: shared pages count for the default course.
+	}
+	return pageCourse(location.pathname, active);
+}
+
 let sessionId = '';
 let lastTouched = 0;
 
@@ -488,6 +511,7 @@ export function track(name: string, props: Record<string, string | number | bool
 			...(attribution ??= visitAttribution()),
 			...(tenure ??= resolveTenure()),
 			done_n: doneBucket(),
+			course: eventCourse(),
 			// The language the site is used in (not the browser's), so every
 			// event can be split English / Turkish.
 			ui_lang: lang.current,

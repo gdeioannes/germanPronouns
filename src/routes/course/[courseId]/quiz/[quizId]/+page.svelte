@@ -57,6 +57,7 @@
 	import { scoreMedal, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
 	import type { ClimbOffer } from '$lib/state/ladderRun.svelte';
 	import RibbonBadge from '$lib/components/RibbonBadge.svelte';
+	import { learning as taughtLanguage } from '$lib/domain/learning';
 	import { markGoodRun } from '$lib/domain/surprise';
 	import { playSound } from '$lib/services/sounds';
 	import { progress } from '$lib/state/progress.svelte';
@@ -473,7 +474,11 @@
 	});
 
 	const shareText = $derived(
-		myScore
+		taughtLanguage(course.id).code !== 'de'
+			? myScore
+				? `I got ${myScore.right} of ${myScore.total} on this ${taughtLanguage(course.id).name} exercise: “${topicOf(quiz.title)}”. Can you beat it?`
+				: `A free ${taughtLanguage(course.id).name} exercise: “${topicOf(quiz.title)}”`
+			: myScore
 			? t('I got {right} of {total} on this German exercise: “{topic}”. Can you beat it?', {
 					right: myScore.right,
 					total: myScore.total,
@@ -611,7 +616,8 @@
 				// Signing in is English-only (AccountCard), like the strip under the deck.
 				canSignIn: account.available && !account.signedIn && !lang.limited,
 				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level],
-				instaReady: !!(instaPost = latestPost())
+				// The post is a bit of German: the German course only.
+				instaReady: taughtLanguage(course.id).code === 'de' && !!(instaPost = latestPost())
 			});
 		}, 3000);
 	}
@@ -780,8 +786,8 @@
 	description={quizDescription(quiz)}
 	{path}
 	type="article"
-	image={quiz.level ? shareImage('level', quiz.level) : undefined}
-	imageAlt={quiz.level ? `German ${quiz.level}: ${topicOf(quiz.title)}` : undefined}
+	image={quiz.level ? shareImage('level', quiz.level, course.id) : undefined}
+	imageAlt={quiz.level ? `${taughtLanguage(course.id).code === 'en' ? 'Inglés' : taughtLanguage(course.id).name} ${quiz.level}: ${topicOf(quiz.title)}` : undefined}
 	jsonLd={[learningResourceLd(quiz, path, course.name, `/course/${course.id}`), breadcrumbLd(crumbs)]}
 />
 

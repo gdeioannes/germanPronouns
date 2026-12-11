@@ -1,0 +1,1519 @@
+{
+	"id": "cafe",
+	"n": 7,
+	"title": "Although, however",
+	"subtitle": "Cómo unir ideas: although, however, because of, so that; y somebody, anything, nowhere",
+	"world": "A café in Seattle",
+	"accent": "sage",
+	"quiz": "en_a2_2_connectors",
+	"listenQuiz": "en_a2_2_listen_review",
+	"speakQuiz": "en_a2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The café, the notice board, reasons",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_emails",
+				"for": "A broken lamp: two emails",
+				"note": "Este capítulo no tiene un texto aparte para el código. Es otro texto, con otras personas: dos correos con muchos although, however y because of."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_connectors",
+				"for": "Although, however, because of, so that",
+				"note": "Elige el conector que une bien las dos ideas."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_indefinite",
+				"for": "Somebody, anything, nowhere",
+				"note": "Elige some-, any-, no- o every- y el final correcto."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_hunt_cafe",
+				"for": "The café",
+				"note": "Busca los objetos de un café en el dibujo y di su nombre en inglés."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_connectors",
+				"for": "Exercises 1, 2 and 6",
+				"note": "Más práctica de although, however, because of y so that."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_indefinite",
+				"for": "Exercises 3 and 7 · Somebody, anything, nowhere",
+				"note": "Más frases con some-, any-, no- y every-."
+			},
+			{
+				"quiz": "en_a2_2_listen_review",
+				"for": "Exercise 5 · Listen",
+				"note": "La grabación del ejercicio 5: Chris y Lily hablan de un café nuevo."
+			},
+			{
+				"quiz": "en_a2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Es el mismo ejercicio oral del capítulo 2: aconseja y haz planes. Añade una frase con although."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una cafetería, de su tablero de avisos y de las razones. Tapa el español, di cada palabra en voz alta y pasa la página. Los nombres no llevan artículo en la lista.",
+		"groups": [
+			{
+				"title": "In the café · en la cafetería",
+				"items": [
+					{
+						"de": "scone",
+						"en": "bollo dulce",
+						"image": "enb_scone"
+					},
+					{
+						"de": "decaf",
+						"en": "descafeinado"
+					},
+					{
+						"de": "iced coffee",
+						"en": "café helado",
+						"image": "enb_iced_coffee"
+					},
+					{
+						"de": "drip coffee",
+						"en": "café de filtro",
+						"image": "enb_drip_coffee"
+					},
+					{
+						"de": "whipped cream",
+						"en": "crema batida",
+						"image": "enb_whipped_cream"
+					},
+					{
+						"de": "oat milk",
+						"en": "leche de avena",
+						"image": "enb_oat_milk"
+					},
+					{
+						"de": "cinnamon",
+						"en": "canela",
+						"image": "enb_cinnamon"
+					},
+					{
+						"de": "sweetener",
+						"en": "edulcorante",
+						"image": "enb_sweetener"
+					},
+					{
+						"de": "saucer",
+						"en": "platito",
+						"image": "enb_saucer"
+					},
+					{
+						"de": "grinder",
+						"en": "molinillo",
+						"image": "enb_grinder"
+					}
+				]
+			},
+			{
+				"title": "On the notice board · en el tablero de avisos",
+				"items": [
+					{
+						"de": "stage",
+						"en": "escenario",
+						"image": "bk_buehne"
+					},
+					{
+						"de": "open mic",
+						"en": "micrófono abierto",
+						"image": "enb_open_mic"
+					},
+					{
+						"de": "host",
+						"en": "presentador, anfitrión",
+						"image": "enb_host"
+					},
+					{
+						"de": "lyrics",
+						"en": "letra de una canción"
+					},
+					{
+						"de": "applause",
+						"en": "aplausos",
+						"image": "enb_applause"
+					},
+					{
+						"de": "sign-up list",
+						"en": "lista de inscripción",
+						"image": "enb_sign_up_list"
+					},
+					{
+						"de": "rehearsal",
+						"en": "ensayo"
+					},
+					{
+						"de": "comedian",
+						"en": "humorista",
+						"image": "enb_comedian"
+					},
+					{
+						"de": "audition",
+						"en": "audición"
+					},
+					{
+						"de": "book club",
+						"en": "club de lectura",
+						"image": "enb_book_club"
+					}
+				]
+			},
+			{
+				"title": "Reasons and opinions · motivos y opiniones",
+				"items": [
+					{
+						"de": "reason",
+						"en": "razón, motivo"
+					},
+					{
+						"de": "cause",
+						"en": "causa"
+					},
+					{
+						"de": "excuse",
+						"en": "excusa"
+					},
+					{
+						"de": "advantage",
+						"en": "ventaja"
+					},
+					{
+						"de": "disadvantage",
+						"en": "desventaja"
+					},
+					{
+						"de": "benefit",
+						"en": "beneficio"
+					},
+					{
+						"de": "obvious",
+						"en": "obvio"
+					},
+					{
+						"de": "relaxed",
+						"en": "tranquilo, relajado"
+					},
+					{
+						"de": "bitter",
+						"en": "amargo"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Although it was raining, we went out.",
+				"en": "Aunque llovía, salimos."
+			},
+			{
+				"de": "It was raining. However, we went out.",
+				"en": "Llovía. Sin embargo, salimos."
+			},
+			{
+				"de": "We stayed home because of the rain.",
+				"en": "Nos quedamos en casa a causa de la lluvia."
+			},
+			{
+				"de": "We stayed home because it was raining.",
+				"en": "Nos quedamos en casa porque llovía."
+			},
+			{
+				"de": "I speak slowly so that you can understand.",
+				"en": "Hablo despacio para que puedas entender."
+			},
+			{
+				"de": "Somebody is at the door.",
+				"en": "Alguien está en la puerta."
+			},
+			{
+				"de": "I don't see anybody.",
+				"en": "No veo a nadie."
+			},
+			{
+				"de": "There is nothing in the box.",
+				"en": "No hay nada en la caja."
+			},
+			{
+				"de": "Everybody is here.",
+				"en": "Todos están aquí."
+			},
+			{
+				"de": "I can't find my keys anywhere.",
+				"en": "No encuentro mis llaves en ninguna parte."
+			},
+			{
+				"de": "There is nowhere to sit.",
+				"en": "No hay ningún sitio donde sentarse."
+			},
+			{
+				"de": "Would you like something to drink?",
+				"en": "¿Quieres algo de beber?"
+			}
+		],
+		"more": "Also for reasons and plans · también para razones y planes"
+	},
+	"opener": {
+		"photo": "b2en22_cafe_opener",
+		"caption": "A small bakery and café in Seattle.",
+		"questions": [
+			"Is the wall brick?",
+			"Is there a chandelier?",
+			"Are there muffins in the case?"
+		],
+		"fact": "Seattle, en el estado de Washington, en el noroeste del país, tiene fama de ciudad de café: hay cafés pequeños en casi todos los barrios. La foto muestra el mostrador de una pastelería-café de la ciudad.",
+		"en": {
+			"caption": "Una pastelería-café pequeña en Seattle.",
+			"questions": [
+				"¿Es de ladrillo la pared?",
+				"¿Hay un candelabro?",
+				"¿Hay muffins en la vitrina?"
+			]
+		},
+		"labels": [
+			{
+				"de": "doorframe",
+				"x": 65,
+				"y": 45,
+				"en": "marco de la puerta"
+			},
+			{
+				"de": "brick wall",
+				"x": 30,
+				"y": 38,
+				"en": "pared de ladrillo"
+			},
+			{
+				"de": "takeout box",
+				"x": 35,
+				"y": 50,
+				"en": "caja para llevar"
+			},
+			{
+				"de": "wire basket",
+				"x": 33,
+				"y": 63,
+				"en": "cesta de alambre"
+			},
+			{
+				"de": "cake stand",
+				"x": 36,
+				"y": 79,
+				"en": "pedestal para pasteles"
+			},
+			{
+				"de": "chalk sign",
+				"x": 28,
+				"y": 84,
+				"en": "letrero de tiza"
+			},
+			{
+				"de": "pastry case",
+				"x": 20,
+				"y": 75,
+				"en": "vitrina de pasteles"
+			}
+		]
+	},
+	"reading": {
+		"title": "No table, no problem",
+		"intro": "Es un día de lluvia en un café de Seattle. Está lleno, y Ana, Tom y Ben buscan una mesa. Tom, además, ha visto un anuncio en el tablero y tiene un plan.",
+		"photos": [
+			{
+				"photo": "b2en22_cafe_read1",
+				"caption": "A cup of espresso."
+			},
+			{
+				"photo": "b2en22_cafe_read2",
+				"caption": "A table and a door in a small café."
+			}
+		],
+		"lines": [
+			{
+				"who": "Nora",
+				"de": "Welcome! What would you like?"
+			},
+			{
+				"who": "Ana",
+				"de": "Two coffees and a blueberry muffin, please. Is there anywhere to sit?"
+			},
+			{
+				"who": "Nora",
+				"de": "Sorry, everywhere is full today because of the rain."
+			},
+			{
+				"who": "Ben",
+				"de": "Look! Somebody is leaving. We can take that table."
+			},
+			{
+				"who": "Tom",
+				"de": "Although it is small, it is a good table. And I can see the notice board!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, why are you reading the board?"
+			},
+			{
+				"who": "Tom",
+				"de": "There is an open mic on Thursday. I want to sing so that everybody knows my name."
+			},
+			{
+				"who": "Ben",
+				"de": "But you can't sing, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "I know. However, I have a plan. I will sing a very short song."
+			},
+			{
+				"who": "Ana",
+				"de": "Although it is short, it will still be a problem."
+			},
+			{
+				"who": "Tom",
+				"de": "Don't worry. Nobody will remember it."
+			},
+			{
+				"who": "Ben",
+				"de": "Everybody will remember it. That is the problem."
+			},
+			{
+				"who": "Nora",
+				"de": "Here are your coffees. Do you want anything else?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes, please. Do you have anything for a nervous singer?"
+			},
+			{
+				"who": "Nora",
+				"de": "Try a muffin. It won't help your singing, but it is delicious."
+			}
+		],
+		"en": "Nora: ¡Bienvenidos! ¿Qué desean? · Ana: Dos cafés y un muffin de arándanos, por favor. ¿Hay algún sitio donde sentarse? · Nora: Lo siento, hoy todo está lleno a causa de la lluvia. · Ben: ¡Mira! Alguien se va. Podemos tomar esa mesa. · Tom: Aunque es pequeña, es una buena mesa. ¡Y veo el tablero de avisos! · Ana: Tom, ¿por qué lees el tablero? · Tom: El jueves hay un micrófono abierto. Quiero cantar para que todos sepan mi nombre. · Ben: Pero tú no sabes cantar, Tom. · Tom: Ya lo sé. Sin embargo, tengo un plan. Cantaré una canción muy corta. · Ana: Aunque sea corta, igual será un problema. · Tom: No te preocupes. Nadie la recordará. · Ben: Todos la recordarán. Ese es el problema. · Nora: Aquí tienen sus cafés. ¿Quieren algo más? · Tom: Sí, por favor. ¿Tiene algo para un cantante nervioso? · Nora: Pruebe un muffin. No ayudará a su canto, pero es delicioso.",
+		"fact": "Un *open mic* («micrófono abierto») es una noche en que cualquiera puede subir al escenario a cantar, tocar o leer unos minutos. En muchos cafés de Estados Unidos hay uno cada semana.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The café is full because of the",
+						"options": [
+							"rain",
+							"music"
+						],
+						"after": ".",
+						"answer": "rain"
+					},
+					{
+						"before": "Ana asks for two coffees and a",
+						"options": [
+							"blueberry muffin",
+							"cheese sandwich"
+						],
+						"after": ".",
+						"answer": "blueberry muffin"
+					},
+					{
+						"before": "Ben says: \"Somebody is",
+						"options": [
+							"leaving",
+							"singing"
+						],
+						"after": ".\"",
+						"answer": "leaving"
+					},
+					{
+						"before": "The open mic is on",
+						"options": [
+							"Thursday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Tom will sing a very",
+						"options": [
+							"short",
+							"long"
+						],
+						"after": "song.",
+						"answer": "short"
+					},
+					{
+						"before": "Nora says a muffin is",
+						"options": [
+							"delicious",
+							"cold"
+						],
+						"after": ".",
+						"answer": "delicious"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Nora says: \"Everywhere is full because of the",
+						"after": ".\"",
+						"answer": "rain"
+					},
+					{
+						"before": "Tom reads the",
+						"after": "board.",
+						"answer": "notice"
+					},
+					{
+						"before": "Tom wants to sing so that",
+						"after": "knows his name.",
+						"answer": "everybody"
+					},
+					{
+						"before": "Ben says Tom can't",
+						"after": ".",
+						"answer": "sing"
+					},
+					{
+						"before": "Tom says that",
+						"after": "will remember the song.",
+						"answer": "nobody"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Although, however, because of, so that",
+			"subheading": "Cuatro palabras que unen ideas: contraste, causa y objetivo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four linking words",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*although*",
+							"aunque",
+							"**Although** it was cold, we went out."
+						],
+						[
+							"*however*",
+							"sin embargo",
+							"It was cold. **However**, we went out."
+						],
+						[
+							"*because of*",
+							"a causa de (+ nombre)",
+							"We stayed home **because of** the rain."
+						],
+						[
+							"*so that*",
+							"para que",
+							"I speak slowly **so that** you can understand."
+						]
+					],
+					"note": "*Although* y *however* dicen lo contrario de lo que esperas. *Because of* da la causa; *so that* da el objetivo."
+				},
+				{
+					"kind": "pairs",
+					"title": "Because or because of?",
+					"rows": [
+						{
+							"a": "*because* + frase con sujeto y verbo: We stayed home *because* it was raining.",
+							"b": "Nos quedamos en casa porque llovía."
+						},
+						{
+							"a": "*because of* + nombre: We stayed home *because of* the rain.",
+							"b": "Nos quedamos en casa a causa de la lluvia."
+						},
+						{
+							"a": "*because of* + pronombre: We stayed home *because of* it.",
+							"b": "Nos quedamos en casa por eso."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Although or however?",
+					"head": [
+						"primero",
+						"conector",
+						"después"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It was late."
+								},
+								{
+									"de": "However,"
+								},
+								{
+									"de": "we kept talking."
+								}
+							],
+							"en": "Era tarde. Sin embargo, seguimos hablando."
+						},
+						{
+							"cells": [
+								{
+									"de": "We kept talking"
+								},
+								{
+									"de": "although"
+								},
+								{
+									"de": "it was late."
+								}
+							],
+							"en": "Seguimos hablando aunque era tarde."
+						},
+						{
+							"cells": [
+								{
+									"de": "I speak slowly"
+								},
+								{
+									"de": "so that"
+								},
+								{
+									"de": "you can understand."
+								}
+							],
+							"en": "Hablo despacio para que entiendas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Although y but nunca juntos",
+					"text": "*Although it was cold, but we went out* está mal: *although* y *but* hacen el mismo trabajo, y se usa solo uno. Di **Although it was cold, we went out**. Y *however* abre una frase nueva y lleva coma: **It was cold. However, we went out.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "It was cold.",
+						"options": [
+							"However",
+							"Although"
+						],
+						"after": ", we went swimming.",
+						"answer": "However"
+					},
+					{
+						"before": "We stayed home",
+						"options": [
+							"because of",
+							"because"
+						],
+						"after": "the rain.",
+						"answer": "because of"
+					},
+					{
+						"before": "We stayed home",
+						"options": [
+							"because of",
+							"because"
+						],
+						"after": "it was raining.",
+						"answer": "because"
+					},
+					{
+						"before": "I speak slowly",
+						"options": [
+							"so that",
+							"because of"
+						],
+						"after": "you can understand.",
+						"answer": "so that"
+					},
+					{
+						"before": "Although he was tired,",
+						"options": [
+							"but he worked",
+							"he worked"
+						],
+						"after": ".",
+						"answer": "he worked"
+					},
+					{
+						"before": "She was late",
+						"options": [
+							"because of",
+							"so that"
+						],
+						"after": "the bus.",
+						"answer": "because of"
+					}
+				]
+			},
+			"fact": "Por escrito, *however* suele ir al principio de la frase y con coma; el punto o el punto y coma van antes: **It was cold. However, we went out.** Al hablar se usa menos que *but*."
+		},
+		{
+			"heading": "Somebody, anything, nowhere",
+			"subheading": "Alguien, algo, ningún sitio: some-, any-, no- y every- con -body, -thing y -where",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Twelve words",
+					"head": [
+						{
+							"text": "some-"
+						},
+						{
+							"text": "any-"
+						},
+						{
+							"text": "no-"
+						},
+						{
+							"text": "every-"
+						}
+					],
+					"rows": [
+						[
+							"somebody",
+							"anybody",
+							"nobody",
+							"everybody"
+						],
+						[
+							"something",
+							"anything",
+							"nothing",
+							"everything"
+						],
+						[
+							"somewhere",
+							"anywhere",
+							"nowhere",
+							"everywhere"
+						]
+					],
+					"note": "-body es para personas, -thing para cosas y -where para lugares. *Somebody* y *someone* significan lo mismo."
+				},
+				{
+					"kind": "pairs",
+					"title": "Some- or any-?",
+					"rows": [
+						{
+							"a": "*some-* en frases afirmativas: There is *somebody* at the door.",
+							"b": "Hay alguien en la puerta."
+						},
+						{
+							"a": "*any-* en negativas y preguntas: I don't see *anybody*. Is there *anything* to eat?",
+							"b": "No veo a nadie. ¿Hay algo de comer?"
+						},
+						{
+							"a": "*no-* ya es negativa: I see *nobody*. There is *nothing* here.",
+							"b": "No veo a nadie. No hay nada aquí."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"verbo",
+						"palabra"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "don't see"
+								},
+								{
+									"de": "anybody."
+								}
+							],
+							"en": "No veo a nadie."
+						},
+						{
+							"cells": [
+								{
+									"de": "There"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "nowhere to sit."
+								}
+							],
+							"en": "No hay dónde sentarse."
+						},
+						{
+							"cells": [
+								{
+									"de": "Everybody"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "here."
+								}
+							],
+							"en": "Todos están aquí."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Una sola negación",
+					"text": "En español dices «no veo a nadie»: dos negaciones. En inglés solo una: **I don't see anybody** o **I see nobody**, nunca *I don't see nobody*. Y *everybody* lleva el verbo en singular: **Everybody is here**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "There is",
+						"options": [
+							"somebody",
+							"anybody"
+						],
+						"after": "at the door.",
+						"answer": "somebody"
+					},
+					{
+						"before": "I don't know",
+						"options": [
+							"anybody",
+							"nobody"
+						],
+						"after": "here.",
+						"answer": "anybody"
+					},
+					{
+						"before": "Is there",
+						"options": [
+							"anything",
+							"nothing"
+						],
+						"after": "in the box?",
+						"answer": "anything"
+					},
+					{
+						"before": "Everybody",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "happy.",
+						"answer": "is"
+					},
+					{
+						"before": "I can't find my keys",
+						"options": [
+							"anywhere",
+							"nowhere"
+						],
+						"after": ".",
+						"answer": "anywhere"
+					},
+					{
+						"before": "There is",
+						"options": [
+							"nothing",
+							"anything"
+						],
+						"after": "to eat. The plate is empty.",
+						"answer": "nothing"
+					}
+				]
+			},
+			"fact": "Al ofrecer algo se usa *some-*, aunque sea una pregunta: **Would you like something to drink?** Es una oferta, y se espera un sí."
+		}
+	],
+	"document": {
+		"photo": "b2en22_cafe_doc",
+		"caption": "A notice board in a café",
+		"intro": "El tablero de avisos de una cafetería: cada papel lo ha pegado alguien. Los nombres y los teléfonos son inventados. *Rent* es el alquiler, y *a room for rent* es una habitación que se alquila.",
+		"fact": "En muchos cafés de Estados Unidos hay un tablero así: clases, habitaciones, objetos perdidos y eventos del barrio, todo en papelitos con chinchetas.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the board",
+				"instruction": "Lee los avisos y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The open mic is on",
+						"after": "at 7 p.m.",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Guitar lessons cost $",
+						"after": "an hour.",
+						"answer": "20"
+					},
+					{
+						"before": "The room costs $",
+						"after": "a month.",
+						"answer": "700"
+					},
+					{
+						"before": "Call Maya at 555-",
+						"after": ".",
+						"answer": "0119"
+					},
+					{
+						"before": "The book club meets on the first",
+						"after": ".",
+						"answer": "Monday"
+					}
+				]
+			},
+			{
+				"title": "What does the board say?",
+				"instruction": "Rodea lo que dice el tablero.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Somebody lost a",
+						"options": [
+							"key",
+							"bag"
+						],
+						"after": "on Friday.",
+						"answer": "key"
+					},
+					{
+						"before": "Ben gives lessons on the",
+						"options": [
+							"guitar",
+							"piano"
+						],
+						"after": ".",
+						"answer": "guitar"
+					},
+					{
+						"before": "The room is near the",
+						"options": [
+							"bus stop",
+							"park"
+						],
+						"after": ".",
+						"answer": "bus stop"
+					},
+					{
+						"before": "At the open mic you sign up at the",
+						"options": [
+							"counter",
+							"door"
+						],
+						"after": ".",
+						"answer": "counter"
+					},
+					{
+						"before": "The book club starts at",
+						"options": [
+							"6 p.m.",
+							"7 p.m."
+						],
+						"after": ".",
+						"answer": "6 p.m."
+					},
+					{
+						"before": "The Wi-Fi is",
+						"options": [
+							"free",
+							"$2"
+						],
+						"after": "for customers.",
+						"answer": "free"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Although or however?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The test was hard.",
+					"options": [
+						"However",
+						"Although"
+					],
+					"after": ", I passed.",
+					"answer": "However"
+				},
+				{
+					"before": "The café is very cozy",
+					"options": [
+						"although",
+						"however"
+					],
+					"after": "it is small.",
+					"answer": "although"
+				},
+				{
+					"before": "I like coffee.",
+					"options": [
+						"However",
+						"Although"
+					],
+					"after": ", I never drink it at night.",
+					"answer": "However"
+				},
+				{
+					"before": "We went to the park",
+					"options": [
+						"although",
+						"however"
+					],
+					"after": "it was raining.",
+					"answer": "although"
+				},
+				{
+					"before": "He has a lot of money.",
+					"options": [
+						"However",
+						"Although"
+					],
+					"after": ", he never buys anything.",
+					"answer": "However"
+				},
+				{
+					"before": "Tom likes cold weather,",
+					"options": [
+						"although",
+						"however"
+					],
+					"after": "he never wears a coat.",
+					"answer": "although"
+				}
+			]
+		},
+		{
+			"title": "Because, because of or so that?",
+			"instruction": "Escribe because, because of o so that.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "We stayed inside",
+					"after": "the storm.",
+					"answer": "because of"
+				},
+				{
+					"before": "We stayed inside",
+					"after": "there was a storm.",
+					"answer": "because"
+				},
+				{
+					"before": "Ana writes a list",
+					"after": "she doesn't forget anything.",
+					"answer": "so that"
+				},
+				{
+					"before": "I am late",
+					"after": "I missed the bus.",
+					"answer": "because"
+				},
+				{
+					"before": "I am tired",
+					"after": "the noise.",
+					"answer": "because of"
+				},
+				{
+					"before": "Tom practices every day",
+					"after": "he sings better on Thursday.",
+					"answer": "so that"
+				},
+				{
+					"before": "The café is full",
+					"after": "the open mic.",
+					"answer": "because of"
+				},
+				{
+					"before": "Omar is happy",
+					"after": "he has a new job.",
+					"answer": "because"
+				}
+			],
+			"note": "Cada palabra puede repetirse."
+		},
+		{
+			"title": "Somebody, anything, nobody…",
+			"instruction": "Escribe la palabra completa: somebody, anybody, nobody, anything, nothing, everywhere, nowhere o somewhere.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "There is",
+					"after": "in the kitchen. She is singing.",
+					"answer": "somebody"
+				},
+				{
+					"before": "I don't have",
+					"after": "to wear. My closet is empty.",
+					"answer": "anything"
+				},
+				{
+					"before": "",
+					"after": "is here. The room is empty.",
+					"answer": "Nobody"
+				},
+				{
+					"before": "I looked",
+					"after": "for my phone.",
+					"answer": "everywhere"
+				},
+				{
+					"before": "I didn't see",
+					"after": "at the door.",
+					"answer": "anybody"
+				},
+				{
+					"before": "There is",
+					"after": "to park. All the spaces are full.",
+					"answer": "nowhere"
+				},
+				{
+					"before": "She said",
+					"after": ". She just smiled.",
+					"answer": "nothing"
+				},
+				{
+					"before": "I want to go",
+					"after": "warm this winter.",
+					"answer": "somewhere"
+				}
+			],
+			"note": "Cada palabra puede repetirse."
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_kaffeemuehle",
+					"label": "",
+					"answer": "a grinder"
+				},
+				{
+					"image": "kaffeekanne",
+					"label": "",
+					"answer": "a coffee pot"
+				},
+				{
+					"image": "cpd_mikrofon",
+					"label": "",
+					"answer": "a microphone"
+				},
+				{
+					"image": "cpd_gitarre",
+					"label": "",
+					"answer": "a guitar"
+				},
+				{
+					"image": "cpd_schluessel",
+					"label": "",
+					"answer": "a key"
+				},
+				{
+					"image": "croissant",
+					"label": "",
+					"answer": "a croissant"
+				},
+				{
+					"image": "enb_muffin",
+					"label": "",
+					"answer": "a muffin"
+				},
+				{
+					"image": "cpd_kronleuchter",
+					"label": "",
+					"answer": "a chandelier"
+				}
+			]
+		},
+		{
+			"title": "A new café",
+			"instruction": "Escucha la grabación del capítulo: Chris y Lily hablan de un café nuevo. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Lily went to the new café on ___ Street.",
+					"answer": "Lake"
+				},
+				{
+					"prompt": "Lily's sister works there as a ___.",
+					"answer": "cook"
+				},
+				{
+					"prompt": "The bread is baked next ___.",
+					"answer": "door"
+				},
+				{
+					"prompt": "Dinner for two cost ___ dollars.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "The man wants a table by the ___.",
+					"answer": "window"
+				},
+				{
+					"prompt": "On ___ you will hear live music.",
+					"answer": "Thursday"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "So that",
+			"instruction": "Une cada frase con su objetivo.",
+			"kind": "match",
+			"left": [
+				"I speak slowly",
+				"We took a map",
+				"She wears a coat",
+				"He saves money",
+				"Ben sets an alarm",
+				"Ana calls the café"
+			],
+			"right": [
+				"so that he can buy a guitar.",
+				"so that you can understand.",
+				"so that we don't get lost.",
+				"so that she is warm.",
+				"so that he wakes up early.",
+				"so that she gets a table."
+			],
+			"answers": [
+				1,
+				2,
+				3,
+				0,
+				4,
+				5
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Although I was tired, but I went to work.",
+					"answer": "Although I was tired, I went to work."
+				},
+				{
+					"prompt": "She is late because the traffic.",
+					"answer": "She is late because of the traffic."
+				},
+				{
+					"prompt": "Nobody don't know the answer.",
+					"answer": "Nobody knows the answer."
+				},
+				{
+					"prompt": "Everything are ready for the show.",
+					"answer": "Everything is ready for the show."
+				},
+				{
+					"prompt": "I speak slowly for you can understand.",
+					"answer": "I speak slowly so that you can understand."
+				},
+				{
+					"prompt": "I can't find my phone somewhere.",
+					"answer": "I can't find my phone anywhere."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Connectors · conectores",
+				"items": [
+					{
+						"de": "despite",
+						"en": "a pesar de (+ nombre)",
+						"eg": "*Despite* the rain, we went out."
+					},
+					{
+						"de": "in spite of",
+						"en": "a pesar de (+ nombre)",
+						"eg": "We went out *in spite of* the rain."
+					},
+					{
+						"de": "even though",
+						"en": "aunque, a pesar de que",
+						"eg": "We went out *even though* it was raining."
+					},
+					{
+						"de": "therefore",
+						"en": "por lo tanto",
+						"eg": "It was cold, *therefore* we put on coats."
+					},
+					{
+						"de": "unless",
+						"en": "a menos que",
+						"eg": "We won't go to the park *unless* the sun comes out."
+					},
+					{
+						"de": "otherwise",
+						"en": "si no, de lo contrario",
+						"eg": "Hurry up, *otherwise* we will miss the bus."
+					}
+				]
+			},
+			{
+				"title": "Somebody and friends · alguien y compañía",
+				"items": [
+					{
+						"de": "no one",
+						"en": "nadie (= nobody)",
+						"eg": "*No one* knows the answer."
+					},
+					{
+						"de": "anyone",
+						"en": "alguien, cualquiera",
+						"eg": "Is *anyone* here?"
+					},
+					{
+						"de": "whatever",
+						"en": "lo que sea",
+						"eg": "Order *whatever* you like."
+					}
+				]
+			},
+			{
+				"title": "At the counter · en el mostrador",
+				"items": [
+					{
+						"de": "for here or to go?",
+						"en": "¿para tomar aquí o para llevar?",
+						"eg": "*For here or to go?* – To go, please."
+					},
+					{
+						"de": "a double shot",
+						"en": "un espresso doble",
+						"eg": "I would like a latte with a *double shot*."
+					},
+					{
+						"de": "skim milk",
+						"en": "leche descremada",
+						"eg": "Can I have *skim milk*, please?"
+					},
+					{
+						"de": "on the house",
+						"en": "cortesía de la casa",
+						"eg": "The cookie is *on the house*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: despite · even though · therefore · whatever · otherwise · unless.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "He went out",
+					"after": "it was raining.",
+					"answer": "even though"
+				},
+				{
+					"before": "",
+					"after": "the rain, we walked home.",
+					"answer": "Despite"
+				},
+				{
+					"before": "It was cold,",
+					"after": "we put on coats.",
+					"answer": "therefore"
+				},
+				{
+					"before": "Order",
+					"after": "you like. I'm paying.",
+					"answer": "whatever"
+				},
+				{
+					"before": "Hurry up,",
+					"after": "we will miss the bus.",
+					"answer": "otherwise"
+				},
+				{
+					"before": "We won't go to the park",
+					"after": "the sun comes out.",
+					"answer": "unless"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: too, enough, who, where, would, should y will.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "This bag is ___ heavy. I can't carry it.",
+					"answer": "too"
+				},
+				{
+					"prompt": "Ben is the man ___ drives the bus.",
+					"answer": "who"
+				},
+				{
+					"prompt": "The soup is not hot ___ for me.",
+					"answer": "enough"
+				},
+				{
+					"prompt": "It is late. I think you ___ go to bed.",
+					"answer": "should"
+				},
+				{
+					"prompt": "A bakery is a place ___ people buy bread.",
+					"answer": "where"
+				},
+				{
+					"prompt": "___ you mind opening the window?",
+					"answer": "Would"
+				},
+				{
+					"prompt": "If I see the dog, I ___ call you.",
+					"answer": "will"
+				},
+				{
+					"prompt": "I'd love ___ visit Seattle someday.",
+					"answer": "to"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My favorite café",
+			"intro": "Lee cómo Ana habla de su café favorito y escribe cinco frases sobre un lugar que conoces, con *although*, *so that*, *because of*, *however* y *nowhere* o *nobody*.",
+			"model": {
+				"by": "Ana, about a café",
+				"de": "My favorite café is small and cozy.\nAlthough it is always crowded, the coffee comes fast.\nI go there on Saturdays so that I can read.\nBecause of the soft music, nobody talks loudly.\nHowever, there is nowhere to sit outside.",
+				"en": "Mi café favorito es pequeño y acogedor. Aunque siempre está lleno, el café llega rápido. Voy los sábados para poder leer. A causa de la música suave, nadie habla fuerte. Sin embargo, no hay dónde sentarse afuera."
+			},
+			"task": {
+				"title": "Your place",
+				"instruction": "Cinco frases sobre un lugar que conoces.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My favorite place is",
+						"after": ""
+					},
+					{
+						"before": "Although",
+						"after": ""
+					},
+					{
+						"before": "I go there so that",
+						"after": ""
+					},
+					{
+						"before": "Because of the",
+						"after": ""
+					},
+					{
+						"before": "However, there is nowhere",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My favorite place is a small park. Although it is cold, it is beautiful. I go there so that I can rest. Because of the trees, nobody can see me. However, there is nowhere to buy coffee."
+			},
+			"checklist": [
+				"*although* + frase completa, sin *but*; *however* abre una frase nueva y lleva coma",
+				"*because* + frase, *because of* + nombre, *so that* + sujeto y verbo",
+				"una sola negación: *nobody*, *nothing*, *nowhere*, o *don't* + *anybody*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código: es el mismo ejercicio oral del capítulo 2, con una IA que te cuenta un problema. Dale un consejo y un plan, y usa una vez *although* o *so that*. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Chris y Lily hablan de un café nuevo, y es la grabación del ejercicio 5. Escúchala una vez entera y contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo unir ideas con although, however, because of y so that: Although it was cold, we went out",
+		"Puedo decir because + frase y because of + nombre sin mezclarlos",
+		"Puedo usar somebody, anything, nobody y nowhere con una sola negación",
+		"Puedo leer un tablero de avisos de un café y decir quién ofrece qué"
+	]
+}

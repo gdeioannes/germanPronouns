@@ -1,0 +1,1687 @@
+{
+	"id": "diner",
+	"n": 10,
+	"title": "At the diner",
+	"subtitle": "Pedir comida, preguntar precios y entender los números del 20 al 100",
+	"world": "A diner on Route 66, Arizona",
+	"accent": "mustard",
+	"quiz": "en_a1_1_numbers_100",
+	"listenQuiz": "en_a1_1_listen_diner",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_read_money",
+				"for": "Money · dinero",
+				"note": "Un texto corto sobre billetes y monedas: penny, nickel, dime, quarter. Lo que ves en la lista de dinero, ahora en una historia."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_listen_diner",
+				"for": "At the diner",
+				"note": "Otro diner, ahora con los oídos: Sam pide panqueques con huevos y Kim le dice el total. Escucha una vez entera y después contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_numbers_100",
+				"for": "Numbers 20–100 and prices",
+				"note": "Completa números y precios, y mira la regla de cada frase: twenty, thirty, forty… y $3.50 = three fifty."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_listen_diner",
+				"for": "Ordering",
+				"note": "Escucha cómo se pide, cómo se pregunta el precio y cómo se paga: Here you are, please, thank you."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_numbers_100",
+				"for": "The diner menu",
+				"note": "Más precios en dólares y centavos, como los de una carta: elige el número que oyes o lees."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_numbers_100",
+				"for": "Exercises 2 to 4 · Numbers and prices",
+				"note": "Más números del 20 al 100 y más precios, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_listen_diner",
+				"for": "Exercise 5 · At Joe's diner",
+				"note": "La grabación de la tarea 5, con las preguntas de la app: precios, total y cambio."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA como en un mostrador: preséntate y pregunta. Usa I'd like … y Can I have …? cuando pidas algo."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y tres palabras para entrar a un diner, pedir y pagar. Tapa el español, di cada palabra en voz alta y pasa la página. Las palabras de la foto están sobre la foto. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "On the menu · en la carta",
+				"items": [
+					{
+						"de": "tea",
+						"en": "té",
+						"image": "tee"
+					},
+					{
+						"de": "juice",
+						"en": "jugo",
+						"image": "saft"
+					},
+					{
+						"de": "water",
+						"en": "agua",
+						"image": "cpd_wasser"
+					},
+					{
+						"de": "egg",
+						"en": "huevo",
+						"image": "cpd_ei"
+					},
+					{
+						"de": "bacon",
+						"en": "tocino, tocineta",
+						"image": "enb_bacon"
+					},
+					{
+						"de": "toast",
+						"en": "pan tostado",
+						"image": "enb_toast"
+					},
+					{
+						"de": "pancake",
+						"en": "panqueque",
+						"image": "enb_pancake"
+					},
+					{
+						"de": "sandwich",
+						"en": "sándwich",
+						"image": "enb_sandwich"
+					},
+					{
+						"de": "cheeseburger",
+						"en": "hamburguesa con queso",
+						"image": "enb_cheeseburger"
+					},
+					{
+						"de": "fries",
+						"en": "papas fritas",
+						"image": "enb_fries"
+					},
+					{
+						"de": "soup",
+						"en": "sopa",
+						"image": "cpd_suppe"
+					},
+					{
+						"de": "cheese",
+						"en": "queso",
+						"image": "cp_markt_kaese"
+					},
+					{
+						"de": "ice cream",
+						"en": "helado",
+						"image": "cpd_eis"
+					},
+					{
+						"de": "cake",
+						"en": "pastel, torta",
+						"image": "cpd_kuchen"
+					}
+				]
+			},
+			{
+				"title": "At the table · en la mesa",
+				"items": [
+					{
+						"de": "menu",
+						"en": "carta, menú",
+						"image": "speisekarte"
+					},
+					{
+						"de": "check",
+						"en": "cuenta",
+						"image": "rechnung"
+					},
+					{
+						"de": "tip",
+						"en": "propina",
+						"image": "trinkgeld"
+					},
+					{
+						"de": "server",
+						"en": "mesero, mesera",
+						"image": "kellner"
+					},
+					{
+						"de": "counter",
+						"en": "mostrador, barra",
+						"image": "ladentheke"
+					},
+					{
+						"de": "stool",
+						"en": "banco alto, taburete",
+						"image": "hocker"
+					},
+					{
+						"de": "booth",
+						"en": "mesa con asientos fijos",
+						"image": "enb_booth"
+					},
+					{
+						"de": "salt",
+						"en": "sal",
+						"image": "cpd_salz"
+					},
+					{
+						"de": "pepper",
+						"en": "pimienta",
+						"image": "enb_pepper"
+					},
+					{
+						"de": "sugar",
+						"en": "azúcar",
+						"image": "zucker"
+					},
+					{
+						"de": "coffee pot",
+						"en": "jarra de café",
+						"image": "kaffeekanne"
+					}
+				]
+			},
+			{
+				"title": "Money · dinero",
+				"items": [
+					{
+						"de": "cent",
+						"en": "centavo"
+					},
+					{
+						"de": "coin",
+						"en": "moneda",
+						"image": "enb_coin"
+					},
+					{
+						"de": "bill",
+						"en": "billete",
+						"image": "enb_dollar"
+					},
+					{
+						"de": "change",
+						"en": "cambio, vuelto"
+					},
+					{
+						"de": "penny",
+						"en": "moneda de 1 centavo"
+					},
+					{
+						"de": "nickel",
+						"en": "moneda de 5 centavos"
+					},
+					{
+						"de": "dime",
+						"en": "moneda de 10 centavos"
+					},
+					{
+						"de": "quarter",
+						"en": "moneda de 25 centavos"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I'd like a tea, please.",
+				"en": "Quisiera un té, por favor."
+			},
+			{
+				"de": "Can I have the menu, please?",
+				"en": "¿Me trae la carta, por favor?"
+			},
+			{
+				"de": "Here you are.",
+				"en": "Aquí tiene."
+			},
+			{
+				"de": "How much is it? · It is nine fifty.",
+				"en": "¿Cuánto cuesta? · Son nueve con cincuenta."
+			},
+			{
+				"de": "How much are the fries? · They are three dollars.",
+				"en": "¿Cuánto cuestan las papas fritas? · Cuestan tres dólares."
+			},
+			{
+				"de": "The check, please.",
+				"en": "La cuenta, por favor."
+			},
+			{
+				"de": "Thirteen or thirty?",
+				"en": "¿Trece o treinta?"
+			},
+			{
+				"de": "$4.50 · four fifty",
+				"en": "4,50 dólares · cuatro con cincuenta"
+			},
+			{
+				"de": "A table for two, please.",
+				"en": "Una mesa para dos, por favor."
+			},
+			{
+				"de": "Anything else? · That is all, thanks.",
+				"en": "¿Algo más? · Eso es todo, gracias."
+			},
+			{
+				"de": "A tea to go, please.",
+				"en": "Un té para llevar, por favor."
+			},
+			{
+				"de": "free refills",
+				"en": "recargas gratis (el café se rellena sin pagar)"
+			}
+		],
+		"more": "Also at the diner · también en el diner"
+	},
+	"opener": {
+		"photo": "b2en11_diner_opener",
+		"caption": "A diner with a red roof, big windows and a parking lot.",
+		"questions": [
+			"What color is the roof?",
+			"Is there a tree?",
+			"Are there flowers?"
+		],
+		"fact": "La Ruta 66 unía Chicago con Los Ángeles: unas 2,400 millas, casi 4,000 km. Se inauguró en 1926, y a lo largo de la carretera siguen abiertos muchos diners de los años cincuenta. Este está en Williams, Arizona, a una hora en carro del Gran Cañón.",
+		"en": {
+			"caption": "Un diner con el techo rojo, ventanas grandes y un estacionamiento.",
+			"questions": [
+				"¿De qué color es el techo?",
+				"¿Hay un árbol?",
+				"¿Hay flores?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 28,
+				"y": 12,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "tree",
+				"x": 80,
+				"y": 22,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "roof",
+				"x": 38,
+				"y": 45,
+				"en": "techo",
+				"image": "dach"
+			},
+			{
+				"de": "street light",
+				"x": 55,
+				"y": 38,
+				"en": "farol de la calle",
+				"image": "cpd_laterne"
+			},
+			{
+				"de": "window",
+				"x": 23,
+				"y": 54,
+				"en": "ventana",
+				"image": "fenster"
+			},
+			{
+				"de": "curtain",
+				"x": 47,
+				"y": 60,
+				"en": "cortina",
+				"image": "cpd_vorhang"
+			},
+			{
+				"de": "stone",
+				"x": 6,
+				"y": 62,
+				"en": "piedra"
+			},
+			{
+				"de": "bush",
+				"x": 24,
+				"y": 68,
+				"en": "arbusto"
+			},
+			{
+				"de": "flower",
+				"x": 87,
+				"y": 65,
+				"side": "left",
+				"en": "flor",
+				"image": "cpd_blumen"
+			},
+			{
+				"de": "pot",
+				"x": 66,
+				"y": 68,
+				"en": "maceta",
+				"image": "blumentopf"
+			},
+			{
+				"de": "sidewalk",
+				"x": 40,
+				"y": 75,
+				"en": "acera"
+			},
+			{
+				"de": "parking lot",
+				"x": 50,
+				"y": 88,
+				"en": "estacionamiento"
+			}
+		]
+	},
+	"reading": {
+		"title": "The check, please",
+		"intro": "Ana y Ben viajan por la Ruta 66 con Tom. Hoy Tom es el cocinero de un diner en Arizona, y Ana y Ben desayunan allí. Tom habla, y habla, y la cuenta trae una sorpresa.",
+		"photos": [
+			{
+				"photo": "en_a1_1_foto_diner",
+				"caption": "A small diner with a big sign, big windows and flowers."
+			},
+			{
+				"photo": "b2en11_diner_read2",
+				"caption": "A cheeseburger with fries on a white plate."
+			}
+		],
+		"lines": [
+			{
+				"who": "Lisa",
+				"de": "Good morning! Welcome to the diner. Here are two menus."
+			},
+			{
+				"who": "Ben",
+				"de": "Thank you. I'd like the eggs, bacon and toast, please. How much is it?"
+			},
+			{
+				"who": "Lisa",
+				"de": "It is nine fifty. A coffee is two fifty, with free refills."
+			},
+			{
+				"who": "Ben",
+				"de": "Great. And a coffee, please."
+			},
+			{
+				"who": "Ana",
+				"de": "Can I have a cheeseburger and fries, please?"
+			},
+			{
+				"who": "Lisa",
+				"de": "Of course. The cheeseburger is nine ninety-five. The fries are three dollars."
+			},
+			{
+				"who": "Ana",
+				"de": "OK. And a coffee for me, please."
+			},
+			{
+				"who": "Tom",
+				"de": "Hello, Ana! Hello, Ben! I am the cook today! My cheeseburgers are great!"
+			},
+			{
+				"who": "Lisa",
+				"de": "Tom, please! Ben's eggs!"
+			},
+			{
+				"who": "Ben",
+				"de": "The check, please."
+			},
+			{
+				"who": "Lisa",
+				"de": "Here you are. The total is twenty-seven forty-five."
+			},
+			{
+				"who": "Ana",
+				"de": "Seventeen forty-five? That is cheap!"
+			},
+			{
+				"who": "Lisa",
+				"de": "No, no. Twenty-seven forty-five. Not seventeen!"
+			},
+			{
+				"who": "Ben",
+				"de": "Here you are, thirty dollars. The change is for you, Lisa."
+			},
+			{
+				"who": "Lisa",
+				"de": "Thank you! And the pie is free. It is from Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "Free for friends!"
+			}
+		],
+		"en": "Lisa: ¡Buenos días! Bienvenidos al diner. Aquí tienen dos cartas. · Ben: Gracias. Quisiera los huevos con tocino y pan tostado, por favor. ¿Cuánto cuesta? · Lisa: Nueve con cincuenta. Un café cuesta dos con cincuenta, y los refills son gratis. · Ben: Genial. Y un café, por favor. · Ana: ¿Me trae una hamburguesa con queso y papas fritas, por favor? · Lisa: Claro. La hamburguesa con queso cuesta nueve con noventa y cinco. Las papas fritas, tres dólares. · Ana: Bien. Y un café para mí, por favor. · Tom: ¡Hola, Ana! ¡Hola, Ben! ¡Hoy soy el cocinero! ¡Mis hamburguesas con queso son geniales! · Lisa: ¡Tom, por favor! ¡Los huevos de Ben! · Ben: La cuenta, por favor. · Lisa: Aquí tienen. El total es veintisiete con cuarenta y cinco. · Ana: ¿Diecisiete con cuarenta y cinco? ¡Qué barato! · Lisa: No, no. Veintisiete con cuarenta y cinco. ¡No diecisiete! · Ben: Aquí tiene, treinta dólares. El cambio es para ti, Lisa. · Lisa: ¡Gracias! Y el pastel es gratis. Es de Tom. · Tom: ¡Gratis para los amigos!",
+		"fact": "En muchos diners de Estados Unidos el café se rellena gratis: la mesera pasa con la jarra y te sirve más sin cobrar. No en todos: si tienes dudas, pregunta antes (*Are refills free?*).",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ben orders",
+						"options": [
+							"eggs, bacon and toast",
+							"a cheeseburger"
+						],
+						"after": ".",
+						"answer": "eggs, bacon and toast"
+					},
+					{
+						"before": "The cheeseburger is",
+						"options": [
+							"nine ninety-five",
+							"nineteen ninety-five"
+						],
+						"after": ".",
+						"answer": "nine ninety-five"
+					},
+					{
+						"before": "Ana: “The total is",
+						"options": [
+							"seventeen forty-five",
+							"twenty-seven forty-five"
+						],
+						"after": "?”",
+						"answer": "seventeen forty-five"
+					},
+					{
+						"before": "Ben pays with",
+						"options": [
+							"thirty dollars",
+							"twenty dollars"
+						],
+						"after": ".",
+						"answer": "thirty dollars"
+					},
+					{
+						"before": "The pie is",
+						"options": [
+							"free",
+							"three dollars"
+						],
+						"after": ".",
+						"answer": "free"
+					}
+				]
+			},
+			{
+				"title": "How much is it?",
+				"instruction": "Escribe cada precio con el signo $.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "Ben's eggs, bacon and toast",
+						"answer": "$9.50"
+					},
+					{
+						"prompt": "one coffee",
+						"answer": "$2.50"
+					},
+					{
+						"prompt": "the fries",
+						"answer": "$3.00"
+					},
+					{
+						"prompt": "the cheeseburger",
+						"answer": "$9.95"
+					},
+					{
+						"prompt": "the total",
+						"answer": "$27.45"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Numbers 20–100 and prices",
+			"subheading": "Veinte, treinta, cuarenta… y los precios en dólares",
+			"blocks": [
+				{
+					"kind": "tiles",
+					"title": "The tens · las decenas",
+					"cols": 5,
+					"note": "Cuatro decenas cambian la raíz: *thirty* (no *threety*), *forty* (sin u), *fifty* y *eighty*.",
+					"tiles": [
+						{
+							"big": "20",
+							"word": "twenty",
+							"say": "«tuénti»"
+						},
+						{
+							"big": "30",
+							"word": "thirty",
+							"say": "«zérti»"
+						},
+						{
+							"big": "40",
+							"word": "forty",
+							"say": "«fórti»"
+						},
+						{
+							"big": "50",
+							"word": "fifty",
+							"say": "«fífti»"
+						},
+						{
+							"big": "60",
+							"word": "sixty",
+							"say": "«síksti»"
+						},
+						{
+							"big": "70",
+							"word": "seventy",
+							"say": "«séventi»"
+						},
+						{
+							"big": "80",
+							"word": "eighty",
+							"say": "«éiti»"
+						},
+						{
+							"big": "90",
+							"word": "ninety",
+							"say": "«náinti»"
+						},
+						{
+							"big": "100",
+							"word": "one hundred",
+							"say": "«uan jándred»"
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "-teen or -ty? Listen to the stress",
+							"note": "Con -teen el acento cae al final. Con -ty, al principio.",
+							"rows": [
+								{
+									"a": "thirTEEN 13",
+									"b": "THIRty 30"
+								},
+								{
+									"a": "fourTEEN 14",
+									"b": "FORty 40"
+								},
+								{
+									"a": "fifTEEN 15",
+									"b": "FIFty 50"
+								},
+								{
+									"a": "sixTEEN 16",
+									"b": "SIXty 60"
+								},
+								{
+									"a": "seventEEN 17",
+									"b": "SEVenty 70"
+								},
+								{
+									"a": "eighTEEN 18",
+									"b": "EIGHty 80"
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "La trampa del teléfono",
+							"text": "Un precio equivocado cuesta dinero: *thirteen fifty* es $13.50 y *thirty fifty* no existe. Si dudas, pregunta como Sam, el cliente de la grabación: **Thirteen or thirty?** Y escucha el acento: -TEEN al final, -ty al principio."
+						}
+					]
+				},
+				{
+					"kind": "build",
+					"title": "Twenty-one: the tens + the ones",
+					"note": "Se une con un guion. Nunca *and*, nunca *y*.",
+					"rows": [
+						{
+							"parts": [
+								{
+									"text": "twenty"
+								},
+								{
+									"text": "-",
+									"role": "joint"
+								},
+								{
+									"text": "one"
+								}
+							],
+							"result": "twenty-one",
+							"en": "21"
+						},
+						{
+							"parts": [
+								{
+									"text": "thirty"
+								},
+								{
+									"text": "-",
+									"role": "joint"
+								},
+								{
+									"text": "five"
+								}
+							],
+							"result": "thirty-five",
+							"en": "35"
+						},
+						{
+							"parts": [
+								{
+									"text": "sixty"
+								},
+								{
+									"text": "-",
+									"role": "joint"
+								},
+								{
+									"text": "eight"
+								}
+							],
+							"result": "sixty-eight",
+							"en": "68"
+						},
+						{
+							"parts": [
+								{
+									"text": "ninety"
+								},
+								{
+									"text": "-",
+									"role": "joint"
+								},
+								{
+									"text": "nine"
+								}
+							],
+							"result": "ninety-nine",
+							"en": "99"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Prices · los precios",
+					"note": "*One dollar*, pero *two dollars*: un dólar, en singular. Y el punto separa los centavos: $2.50.",
+					"head": [
+						{
+							"text": "$"
+						},
+						{
+							"text": "se dice"
+						},
+						{
+							"text": ""
+						}
+					],
+					"rows": [
+						[
+							"$2.50",
+							"*two fifty*",
+							"o *two dollars and fifty cents*"
+						],
+						[
+							"$9.95",
+							"*nine ninety-five*",
+							""
+						],
+						[
+							"$12.00",
+							"*twelve dollars*",
+							"los precios redondos solo llevan *dollars*"
+						],
+						[
+							"$0.75",
+							"*seventy-five cents*",
+							""
+						],
+						[
+							"$27.45",
+							"*twenty-seven forty-five*",
+							""
+						]
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra o el número correcto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The number 40 is",
+						"options": [
+							"forty",
+							"fourty"
+						],
+						"after": "",
+						"answer": "forty"
+					},
+					{
+						"before": "$1.00 is one",
+						"options": [
+							"dollar",
+							"dollars"
+						],
+						"after": "",
+						"answer": "dollar"
+					},
+					{
+						"before": "The number 30 is",
+						"options": [
+							"thirteen",
+							"thirty"
+						],
+						"after": "",
+						"answer": "thirty"
+					},
+					{
+						"before": "45 =",
+						"options": [
+							"forty-five",
+							"forty and five"
+						],
+						"after": "",
+						"answer": "forty-five"
+					},
+					{
+						"before": "$4.75 is four",
+						"options": [
+							"seventy-five",
+							"seventeen five"
+						],
+						"after": "",
+						"answer": "seventy-five"
+					},
+					{
+						"before": "80 =",
+						"options": [
+							"eighteen",
+							"eighty"
+						],
+						"after": "",
+						"answer": "eighty"
+					}
+				]
+			},
+			"fact": "El *dime* (10 centavos) es la moneda más pequeña de Estados Unidos, más pequeña que el *nickel* (5 centavos). Mucha gente se confunde: el tamaño no dice cuánto vale."
+		},
+		{
+			"heading": "Ordering food",
+			"subheading": "Frases hechas para pedir, preguntar el precio y pagar",
+			"blocks": [
+				{
+					"kind": "slots",
+					"title": "Ask for it · pídelo",
+					"note": "No es teoría: son frases hechas, aprende cada bloque entero. Después del bloque va lo que quieres.",
+					"head": [
+						"frase",
+						"la cosa",
+						"cortesía"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I'd like"
+								},
+								{
+									"de": "a tea"
+								},
+								{
+									"de": ", please."
+								}
+							],
+							"en": "Quisiera un té, por favor."
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I have"
+								},
+								{
+									"de": "the menu"
+								},
+								{
+									"de": ", please?"
+								}
+							],
+							"en": "¿Me trae la carta, por favor?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I have"
+								},
+								{
+									"de": "a cheeseburger and fries"
+								},
+								{
+									"de": ", please?"
+								}
+							],
+							"en": "¿Me trae una hamburguesa con queso y papas fritas?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Can I have"
+								},
+								{
+									"de": "a tea to go"
+								},
+								{
+									"de": ", please?"
+								}
+							],
+							"en": "¿Me da un té para llevar, por favor?"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Server and you · la mesera y tú",
+					"head": [
+						{
+							"text": "la mesera dice"
+						},
+						{
+							"text": "tú dices"
+						}
+					],
+					"rows": [
+						[
+							"*Welcome! A table for two?*",
+							"*Yes, please.*"
+						],
+						[
+							"*Here is the menu.*",
+							"*Thank you. I'd like …*"
+						],
+						[
+							"*Anything else?*",
+							"*No, thanks. That is all.*"
+						],
+						[
+							"*It is nine fifty.*",
+							"*Here you are.*"
+						],
+						[
+							"*Thank you!*",
+							"*You're welcome.*"
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No digas «I want»",
+					"text": "En español dices *quiero un café*. En inglés **I want a coffee** suena brusco, casi una orden. Para pedir usa **I'd like** o **Can I have …?** Y no confundas: *I like coffee* = me gusta el café; **I'd like a coffee** = quisiera un café."
+				},
+				{
+					"kind": "pairs",
+					"title": "Paying · pagar",
+					"rows": [
+						{
+							"a": "*How much is it?*",
+							"b": "¿Cuánto cuesta? (una cosa)"
+						},
+						{
+							"a": "*How much are they?*",
+							"b": "¿Cuánto cuestan? (varias cosas)"
+						},
+						{
+							"a": "*The check, please.*",
+							"b": "La cuenta, por favor."
+						},
+						{
+							"a": "*Here you are.*",
+							"b": "Aquí tiene. (cuando das dinero o algo)"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta. Estás en un diner y hablas con educación.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"I'd like",
+							"I want"
+						],
+						"after": "a tea, please.",
+						"answer": "I'd like"
+					},
+					{
+						"before": "Can I",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "the check, please?",
+						"answer": "have"
+					},
+					{
+						"before": "",
+						"options": [
+							"Can I have",
+							"I can have"
+						],
+						"after": "a cheeseburger, please?",
+						"answer": "Can I have"
+					},
+					{
+						"before": "How much",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "the fries?",
+						"answer": "are"
+					},
+					{
+						"before": "Here",
+						"options": [
+							"you are",
+							"are you"
+						],
+						"after": ". (das el dinero)",
+						"answer": "you are"
+					},
+					{
+						"before": "I'd like",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "egg, please.",
+						"answer": "an"
+					}
+				]
+			},
+			"fact": "En Estados Unidos es normal dejar propina (*a tip*) a quien te sirve en la mesa: lo habitual es entre el 15 % y el 20 % de la cuenta. Los sueldos de muchos meseros dependen de ella."
+		}
+	],
+	"document": {
+		"photo": "b2en11_diner_doc",
+		"caption": "A diner menu",
+		"intro": "Una carta de verdad: la comida a la izquierda y el precio a la derecha, en dólares y centavos. Busca cada precio y, con dos platos, suma. *Dessert* es «postre», *drinks* son «bebidas», *grilled cheese sandwich* es un sándwich de queso tostado y *apple pie* es pastel de manzana. Di cada precio en voz alta: *nine fifty*, *twelve ninety-five*.",
+		"fact": "Los precios de una carta casi nunca incluyen el impuesto (*tax*): se suma al pagar y cambia según el estado. Por eso la cuenta final es un poco más alta que la suma de la carta.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "How much is it?",
+				"instruction": "Mira la carta y escribe cada precio con el signo $.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "pancakes with eggs",
+						"answer": "$11.00"
+					},
+					{
+						"prompt": "a cheeseburger",
+						"answer": "$9.95"
+					},
+					{
+						"prompt": "fries",
+						"answer": "$3.00"
+					},
+					{
+						"prompt": "apple pie",
+						"answer": "$4.25"
+					},
+					{
+						"prompt": "juice",
+						"answer": "$3.75"
+					}
+				],
+				"notGerman": true
+			},
+			{
+				"title": "The total",
+				"instruction": "Suma las dos cosas y escribe el total con el signo $.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "a cheeseburger and fries",
+						"answer": "$12.95"
+					},
+					{
+						"prompt": "soup and a grilled cheese sandwich",
+						"answer": "$12.00"
+					},
+					{
+						"prompt": "pancakes and a coffee",
+						"answer": "$10.50"
+					},
+					{
+						"prompt": "apple pie and ice cream",
+						"answer": "$7.25"
+					},
+					{
+						"prompt": "two teas",
+						"answer": "$4.50"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_ei",
+					"label": "",
+					"answer": "an egg"
+				},
+				{
+					"image": "speisekarte",
+					"label": "",
+					"answer": "a menu"
+				},
+				{
+					"image": "hocker",
+					"label": "",
+					"answer": "a stool"
+				},
+				{
+					"image": "ladentheke",
+					"label": "",
+					"answer": "a counter"
+				},
+				{
+					"image": "kellner",
+					"label": "",
+					"answer": "a server"
+				},
+				{
+					"image": "trinkgeld",
+					"label": "",
+					"answer": "a tip"
+				},
+				{
+					"image": "cpd_tasse",
+					"label": "",
+					"answer": "a cup"
+				},
+				{
+					"image": "glas",
+					"label": "",
+					"answer": "a glass"
+				}
+			]
+		},
+		{
+			"title": "Say the number",
+			"instruction": "Escribe cada número con letras.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "30 =",
+					"after": "",
+					"answer": "thirty"
+				},
+				{
+					"before": "45 =",
+					"after": "",
+					"answer": "forty-five"
+				},
+				{
+					"before": "58 =",
+					"after": "",
+					"answer": "fifty-eight"
+				},
+				{
+					"before": "62 =",
+					"after": "",
+					"answer": "sixty-two"
+				},
+				{
+					"before": "77 =",
+					"after": "",
+					"answer": "seventy-seven"
+				},
+				{
+					"before": "84 =",
+					"after": "",
+					"answer": "eighty-four"
+				},
+				{
+					"before": "99 =",
+					"after": "",
+					"answer": "ninety-nine"
+				},
+				{
+					"before": "100 =",
+					"after": "",
+					"answer": "one hundred"
+				}
+			]
+		},
+		{
+			"title": "Thirteen or thirty?",
+			"instruction": "Rodea el número que dice la cifra.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "$14 is",
+					"options": [
+						"fourteen dollars",
+						"forty dollars"
+					],
+					"after": "",
+					"answer": "fourteen dollars"
+				},
+				{
+					"before": "$50 is",
+					"options": [
+						"fifteen dollars",
+						"fifty dollars"
+					],
+					"after": "",
+					"answer": "fifty dollars"
+				},
+				{
+					"before": "$16 is",
+					"options": [
+						"sixteen dollars",
+						"sixty dollars"
+					],
+					"after": "",
+					"answer": "sixteen dollars"
+				},
+				{
+					"before": "$70 is",
+					"options": [
+						"seventeen dollars",
+						"seventy dollars"
+					],
+					"after": "",
+					"answer": "seventy dollars"
+				},
+				{
+					"before": "$13.50 is",
+					"options": [
+						"thirteen fifty",
+						"thirty fifty"
+					],
+					"after": "",
+					"answer": "thirteen fifty"
+				},
+				{
+					"before": "$80 is",
+					"options": [
+						"eighteen dollars",
+						"eighty dollars"
+					],
+					"after": "",
+					"answer": "eighty dollars"
+				},
+				{
+					"before": "$19 is",
+					"options": [
+						"nineteen dollars",
+						"ninety dollars"
+					],
+					"after": "",
+					"answer": "nineteen dollars"
+				},
+				{
+					"before": "$30 is",
+					"options": [
+						"thirteen dollars",
+						"thirty dollars"
+					],
+					"after": "",
+					"answer": "thirty dollars"
+				}
+			]
+		},
+		{
+			"title": "Say the price",
+			"instruction": "Une cada precio con las palabras que lo dicen.",
+			"kind": "match",
+			"left": [
+				"$2.50",
+				"$9.95",
+				"$12.00",
+				"$0.75",
+				"$4.25",
+				"$100"
+			],
+			"right": [
+				"seventy-five cents",
+				"twelve dollars",
+				"one hundred dollars",
+				"nine ninety-five",
+				"four twenty-five",
+				"two fifty"
+			],
+			"answers": [
+				5,
+				3,
+				1,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "At Joe's Diner",
+			"instruction": "Escucha la grabación del código: es otro diner (Joe’s Diner, con Sam y Kim), no el de Lisa. Escribe cada precio con el signo $. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "the coffee",
+					"answer": "$2.50"
+				},
+				{
+					"prompt": "the pancakes",
+					"answer": "$8.00"
+				},
+				{
+					"prompt": "the pancakes with eggs",
+					"answer": "$11.00"
+				},
+				{
+					"prompt": "the total",
+					"answer": "$13.50"
+				},
+				{
+					"prompt": "Sam pays with",
+					"answer": "$20.00"
+				},
+				{
+					"prompt": "the change",
+					"answer": "$6.50"
+				},
+				{
+					"prompt": "the tip",
+					"answer": "$2.00"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Server or you?",
+			"instruction": "Escribe cada frase en su columna: la mesera (the server) o tú (you).",
+			"kind": "sort",
+			"columns": [
+				"the server",
+				"you"
+			],
+			"words": [
+				"Here is the menu.",
+				"I'd like a cheeseburger, please.",
+				"Anything else?",
+				"Can I have the check, please?",
+				"It is nine fifty.",
+				"How much are the fries?",
+				"Your change is two fifty.",
+				"A table for two, please."
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "Can I has the menu?",
+					"answer": "Can I have the menu?"
+				},
+				{
+					"prompt": "Fourty dollars, please.",
+					"answer": "Forty dollars, please."
+				},
+				{
+					"prompt": "The pancakes is eight dollars.",
+					"answer": "The pancakes are eight dollars."
+				},
+				{
+					"prompt": "It is thirty and five dollars.",
+					"answer": "It is thirty-five dollars."
+				},
+				{
+					"prompt": "How much are the coffee?",
+					"answer": "How much is the coffee?"
+				},
+				{
+					"prompt": "I'd like a egg, please.",
+					"answer": "I'd like an egg, please."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "order",
+						"en": "pedir (comida)",
+						"eg": "Ana *orders* a cheeseburger."
+					},
+					{
+						"de": "pay",
+						"en": "pagar",
+						"eg": "Ben *pays* thirty dollars."
+					},
+					{
+						"de": "eat",
+						"en": "comer",
+						"eg": "We *eat* breakfast at nine."
+					},
+					{
+						"de": "drink",
+						"en": "beber, tomar",
+						"eg": "I *drink* water every day."
+					},
+					{
+						"de": "cost",
+						"en": "costar",
+						"eg": "The pancakes *cost* eight dollars."
+					},
+					{
+						"de": "refill",
+						"en": "recarga, rellenar",
+						"eg": "A *refill* is free."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "sweet",
+						"en": "dulce",
+						"eg": "The pie is *sweet*."
+					},
+					{
+						"de": "fresh",
+						"en": "fresco",
+						"eg": "The juice is *fresh*."
+					},
+					{
+						"de": "ready",
+						"en": "listo",
+						"eg": "The eggs are *ready*."
+					},
+					{
+						"de": "thirsty",
+						"en": "con sed",
+						"eg": "I am *thirsty*. I'd like water."
+					},
+					{
+						"de": "full",
+						"en": "lleno, satisfecho",
+						"eg": "I am *full*. No pie, thanks."
+					},
+					{
+						"de": "special",
+						"en": "plato del día, especial",
+						"eg": "The *special* is soup and a sandwich."
+					},
+					{
+						"de": "large",
+						"en": "grande (tamaño)",
+						"eg": "A *large* juice, please."
+					},
+					{
+						"de": "medium",
+						"en": "mediano",
+						"eg": "A *medium* tea, please."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "diner",
+						"en": "restaurante de carretera",
+						"eg": "This *diner* is on Route 66."
+					},
+					{
+						"de": "tax",
+						"en": "impuesto",
+						"eg": "The menu price does not have *tax*."
+					},
+					{
+						"de": "sure",
+						"en": "claro, por supuesto",
+						"eg": "Can I have a tea? – *Sure*."
+					},
+					{
+						"de": "with",
+						"en": "con",
+						"eg": "Pancakes *with* eggs, please."
+					},
+					{
+						"de": "without",
+						"en": "sin",
+						"eg": "A tea *without* sugar, please."
+					},
+					{
+						"de": "plus",
+						"en": "más (suma)",
+						"eg": "Eight *plus* three is eleven."
+					},
+					{
+						"de": "both",
+						"en": "los dos, ambos",
+						"eg": "*Both* coffees are two fifty."
+					},
+					{
+						"de": "anything",
+						"en": "algo, cualquier cosa",
+						"eg": "Is there *anything* else? – No, thanks."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: orders · pays · ready · fresh · with · Both.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana",
+					"after": "a cheeseburger and fries.",
+					"answer": "orders"
+				},
+				{
+					"before": "Ben",
+					"after": "thirty dollars.",
+					"answer": "pays"
+				},
+				{
+					"before": "Is the table",
+					"after": "?",
+					"answer": "ready"
+				},
+				{
+					"before": "The juice is cold and",
+					"after": ".",
+					"answer": "fresh"
+				},
+				{
+					"before": "Pancakes",
+					"after": "eggs are eleven dollars.",
+					"answer": "with"
+				},
+				{
+					"before": "",
+					"after": "coffees are two fifty.",
+					"answer": "Both"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 9: números, to be, la casa, la familia, el presente simple y las preguntas.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "13 + 7 =",
+					"answer": "twenty"
+				},
+				{
+					"prompt": "Ana is from Colombia. (make it a question)",
+					"answer": "Is Ana from Colombia?"
+				},
+				{
+					"prompt": "Spell: Brooklyn",
+					"answer": "B-R-O-O-K-L-Y-N"
+				},
+				{
+					"prompt": "My mother's sister is my ...",
+					"answer": "aunt"
+				},
+				{
+					"prompt": "There is one sofa. (two ...)",
+					"answer": "There are two sofas."
+				},
+				{
+					"prompt": "Tom works in a kitchen. (negative)",
+					"answer": "Tom doesn't work in a kitchen."
+				},
+				{
+					"prompt": "___ shoes are new. (near, many)",
+					"answer": "These shoes are new."
+				},
+				{
+					"prompt": "What color is the sky?",
+					"answer": "It is blue."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My diner order",
+			"intro": "Imagina que entras a un diner. Lee cómo pide Ana y escribe cinco frases: qué pides, cuánto cuesta y la cuenta.",
+			"model": {
+				"by": "Ana, at the counter",
+				"de": "Good morning!\nI'd like a cheeseburger and fries, please.\nHow much is it?\nCan I have a tea to go, please?\nThe check, please.",
+				"en": "¡Buenos días! Quisiera una hamburguesa con queso y papas fritas, por favor. ¿Cuánto cuesta? ¿Me trae un té para llevar, por favor? La cuenta, por favor."
+			},
+			"task": {
+				"title": "Your order",
+				"instruction": "Cinco frases: lo que pides y lo que preguntas.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Good morning! I'd like a cheeseburger, please. How much is it? Can I have a tea, please? It is nine ninety-five. The check, please.",
+				"items": [
+					{
+						"before": "Good morning! I'd like",
+						"after": ""
+					},
+					{
+						"before": "How much is",
+						"after": ""
+					},
+					{
+						"before": "Can I have",
+						"after": ""
+					},
+					{
+						"before": "It is",
+						"after": ""
+					},
+					{
+						"before": "The check,",
+						"after": ""
+					}
+				]
+			},
+			"checklist": [
+				"*I'd like …* o *Can I have …?* para pedir, nunca *I want …*",
+				"el precio como lo dirías en voz alta: *nine ninety-five*, con -teen y -ty bien elegidos",
+				"*please* al pedir y *The check, please* al terminar"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: preséntate, pregunta algo y, si quieres, haz como en un diner: pide algo con I'd like … y pregunta How much is it? Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Un desayuno en Joe's Diner: escúchalo una vez entera y después apunta cada precio, el total y el cambio."
+	},
+	"canDo": [
+		"Puedo contar de veinte a cien y no confundir thirteen con thirty",
+		"Puedo decir y entender un precio en dólares y centavos: four fifty, nine ninety-five",
+		"Puedo pedir en un diner con I'd like … y Can I have …?",
+		"Puedo preguntar How much is it? y pedir The check, please"
+	]
+}

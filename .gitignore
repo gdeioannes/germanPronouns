@@ -48,6 +48,7 @@ static/img/photo/b2_*.jpg
 static/img/photo/b2a12_*.jpg
 static/img/photo/b2a[2-9]*_*.jpg
 static/img/photo/b2[bc][12]*_*.jpg
+static/img/photo/b2en*_*.jpg
 static/img/photo/quest_*.jpg
 # Instagram photo originals; the posted copies live in social/photos/
 static/img/photo/ig_*.jpg
@@ -74,3 +75,5 @@ books-archive/
 # YouTube tool caches (rebuilt by tool/youtube-catalog.mjs / youtube-match.mjs)
 tool/videos/catalog.json
 tool/videos/match*.json
+
+static/img/photo/es_*.jpg

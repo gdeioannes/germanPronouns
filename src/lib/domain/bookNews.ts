@@ -43,10 +43,13 @@ export function newsIdAt(level: string, spot: NewsSpot): NewsId {
  * The sign-up address a spot's band leads to. `via`: pdf (a link in the
  * download), reader (the book read on the site), qr (the code, scanned).
  */
-export function newsUrl(via: 'pdf' | 'reader' | 'qr', level: string, spot: NewsSpot): string {
-	const slug = level.toLowerCase().replace('.', '-');
+export function newsUrl(via: 'pdf' | 'reader' | 'qr', level: string, spot: NewsSpot, course = 'de_cert_a1'): string {
+	// The English course's books are read in Spanish: their tag says "en-", and the form opens in Spanish.
+	const english = course === 'en_cert_a1';
+	const slug = (english ? 'en-' : '') + level.toLowerCase().replace('.', '-');
+	const page = `https://languagequiz.org${english ? '/es' : ''}/newsletter`;
 	// The last page carries all four wordings at once.
-	if (spot === 'end') return `https://languagequiz.org/newsletter?from=${via}-${slug}-end-all`;
+	if (spot === 'end') return `${page}?from=${via}-${slug}-end-all`;
 	const where = spot === 'cover' ? 'cover' : `ch${String(spot + 1).padStart(2, '0')}`;
-	return `https://languagequiz.org/newsletter?from=${via}-${slug}-${where}-${newsIdAt(level, spot)}`;
+	return `${page}?from=${via}-${slug}-${where}-${newsIdAt(level, spot)}`;
 }

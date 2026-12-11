@@ -1,0 +1,1664 @@
+{
+	"id": "classroom",
+	"n": 7,
+	"title": "In the classroom",
+	"subtitle": "Colores y adjetivos: un bolígrafo rojo, dos bolígrafos rojos",
+	"world": "An English class in Los Angeles",
+	"accent": "sage",
+	"quiz": "en_a1_1_adjectives",
+	"listenQuiz": "en_a1_1_listen_roommates",
+	"speakQuiz": "en_a1_1_speak_sounds",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: gira las de la clase y las de los colores hasta que las sepas."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_hunt_classroom",
+				"for": "The classroom",
+				"note": "Un dibujo de un salón de clase: toca cada cosa que oyes nombrar, como la silla o el mapa."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_adjectives",
+				"for": "Colors and adjectives",
+				"note": "Elige el color o el adjetivo y la forma con *to be*: *The pen is red*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_adjectives",
+				"for": "The adjective comes first",
+				"note": "Ordena adjetivo y sustantivo y no pongas -s al adjetivo: *two red pens*."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_adjectives",
+				"for": "The supply list",
+				"note": "Más cosas con su color y su cantidad, como en la lista de la señora Grant."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_adjectives",
+				"for": "Exercises 1 to 4 · colors and order",
+				"note": "Colores, *a* o *an* y el adjetivo delante del sustantivo."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_listen_roommates",
+				"for": "Exercise 7 · Listen",
+				"note": "La grabación del apartamento nuevo: escucha cómo es cada cosa, qué color tiene y dónde está."
+			},
+			{
+				"quiz": "en_a1_1_speak_sounds",
+				"for": "Say it out loud",
+				"note": "Repite frases con los sonidos que el español no tiene: *th*, *v* y la *s* inicial."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha frases cortas y escríbelas: practica el orden *adjetivo + sustantivo*."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y tres palabras para la clase: las cosas, los colores y cómo es cada cosa. Tapa el español, di cada palabra en inglés y pasa la página. Las de la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "Things in the class · cosas de la clase",
+				"items": [
+					{
+						"de": "pen",
+						"en": "bolígrafo",
+						"image": "bk_kuli"
+					},
+					{
+						"de": "pencil",
+						"en": "lápiz",
+						"image": "enb_pencil"
+					},
+					{
+						"de": "eraser",
+						"en": "borrador",
+						"image": "enb_eraser"
+					},
+					{
+						"de": "ruler",
+						"en": "regla",
+						"image": "lineal"
+					},
+					{
+						"de": "scissors",
+						"en": "tijeras",
+						"image": "schere"
+					},
+					{
+						"de": "calculator",
+						"en": "calculadora",
+						"image": "taschenrechner"
+					},
+					{
+						"de": "dictionary",
+						"pl": "dictionaries",
+						"en": "diccionario",
+						"image": "enb_dictionary"
+					},
+					{
+						"de": "binder",
+						"en": "carpeta de argollas",
+						"image": "cpd_ordner"
+					},
+					{
+						"de": "paper",
+						"en": "papel",
+						"image": "papier"
+					},
+					{
+						"de": "book",
+						"en": "libro",
+						"image": "buch"
+					},
+					{
+						"de": "globe",
+						"en": "globo terráqueo",
+						"image": "cpd_globus"
+					},
+					{
+						"de": "map",
+						"en": "mapa",
+						"image": "landkarte"
+					}
+				]
+			},
+			{
+				"title": "Colors · colores",
+				"items": [
+					{
+						"de": "red",
+						"en": "rojo"
+					},
+					{
+						"de": "blue",
+						"en": "azul"
+					},
+					{
+						"de": "green",
+						"en": "verde"
+					},
+					{
+						"de": "yellow",
+						"en": "amarillo"
+					},
+					{
+						"de": "black",
+						"en": "negro"
+					},
+					{
+						"de": "white",
+						"en": "blanco"
+					},
+					{
+						"de": "orange",
+						"en": "naranja"
+					},
+					{
+						"de": "brown",
+						"en": "café, marrón"
+					},
+					{
+						"de": "pink",
+						"en": "rosa"
+					},
+					{
+						"de": "purple",
+						"en": "morado"
+					},
+					{
+						"de": "gray",
+						"en": "gris"
+					}
+				]
+			},
+			{
+				"title": "How is it? · cómo es",
+				"items": [
+					{
+						"de": "big",
+						"en": "grande"
+					},
+					{
+						"de": "small",
+						"en": "pequeño"
+					},
+					{
+						"de": "new",
+						"en": "nuevo"
+					},
+					{
+						"de": "old",
+						"en": "viejo"
+					},
+					{
+						"de": "tall",
+						"en": "alto"
+					},
+					{
+						"de": "short",
+						"en": "bajo, corto"
+					},
+					{
+						"de": "long",
+						"en": "largo"
+					},
+					{
+						"de": "nice",
+						"en": "bonito, agradable"
+					},
+					{
+						"de": "easy",
+						"en": "fácil"
+					},
+					{
+						"de": "difficult",
+						"en": "difícil"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What color is it? · It is red.",
+				"en": "¿De qué color es? · Es rojo."
+			},
+			{
+				"de": "It is a red pen.",
+				"en": "Es un bolígrafo rojo."
+			},
+			{
+				"de": "They are red pens.",
+				"en": "Son bolígrafos rojos."
+			},
+			{
+				"de": "The room is big.",
+				"en": "El salón es grande."
+			},
+			{
+				"de": "I have a new bag.",
+				"en": "Tengo una bolsa nueva."
+			},
+			{
+				"de": "My bag is blue and green.",
+				"en": "Mi bolsa es azul y verde."
+			},
+			{
+				"de": "Ms. Grant is tall.",
+				"en": "La señora Grant es alta."
+			},
+			{
+				"de": "This map is old.",
+				"en": "Este mapa es viejo."
+			},
+			{
+				"de": "It is not easy.",
+				"en": "No es fácil."
+			},
+			{
+				"de": "Is it big or small?",
+				"en": "¿Es grande o pequeño?"
+			},
+			{
+				"de": "What is your favorite color?",
+				"en": "¿Cuál es tu color favorito?"
+			},
+			{
+				"de": "My favorite color is green.",
+				"en": "Mi color favorito es el verde."
+			}
+		],
+		"more": "More words for the class · más palabras para la clase"
+	},
+	"opener": {
+		"photo": "b2en11_classroom_opener",
+		"caption": "An empty classroom with a rug, a table and chairs.",
+		"questions": [
+			"Is it a classroom or a kitchen?",
+			"Are the chairs big or small?",
+			"What colors are there? Say three."
+		],
+		"en": {
+			"caption": "Un salón de clase vacío, con una alfombra, una mesa y sillas.",
+			"questions": [
+				"¿Es un salón de clase o una cocina?",
+				"¿Las sillas son grandes o pequeñas?",
+				"¿Qué colores hay? Di tres."
+			]
+		},
+		"fact": "En Estados Unidos muchas bibliotecas y escuelas de adultos ofrecen clases de inglés gratis o muy baratas. Los alumnos de una misma clase suelen venir de países muy distintos, y en el salón todos usan el inglés.",
+		"labels": [
+			{
+				"de": "window",
+				"en": "ventana",
+				"image": "fenster",
+				"x": 3,
+				"y": 17
+			},
+			{
+				"de": "picture",
+				"en": "cuadro, imagen",
+				"image": "bild",
+				"x": 22,
+				"y": 9
+			},
+			{
+				"de": "wall",
+				"en": "pared",
+				"x": 36,
+				"y": 22
+			},
+			{
+				"de": "table",
+				"en": "mesa",
+				"image": "tisch",
+				"x": 30,
+				"y": 31
+			},
+			{
+				"de": "chair",
+				"en": "silla",
+				"image": "stuhl",
+				"x": 50,
+				"y": 34
+			},
+			{
+				"de": "microwave",
+				"en": "microondas",
+				"x": 62,
+				"y": 17
+			},
+			{
+				"de": "board",
+				"en": "pizarra",
+				"image": "cpd_tafel",
+				"x": 74,
+				"y": 30
+			},
+			{
+				"de": "shelf",
+				"pl": "shelves",
+				"en": "estante",
+				"image": "regal",
+				"x": 92,
+				"y": 35,
+				"side": "left"
+			},
+			{
+				"de": "doll",
+				"en": "muñeca",
+				"x": 12,
+				"y": 59
+			},
+			{
+				"de": "box",
+				"pl": "boxes",
+				"en": "caja",
+				"x": 31,
+				"y": 63
+			},
+			{
+				"de": "floor",
+				"en": "piso, suelo",
+				"x": 82,
+				"y": 62,
+				"side": "left"
+			},
+			{
+				"de": "rug",
+				"en": "alfombra",
+				"image": "teppich",
+				"x": 48,
+				"y": 70
+			},
+			{
+				"de": "circle",
+				"en": "círculo",
+				"x": 76,
+				"y": 80,
+				"side": "left"
+			},
+			{
+				"de": "toy",
+				"en": "juguete",
+				"x": 3,
+				"y": 83
+			}
+		]
+	},
+	"reading": {
+		"title": "Two big blue bags",
+		"intro": "Es la primera noche de Ana en su clase de inglés en Los Ángeles. La señora Grant recibe a los alumnos, y al final de la clase pasa algo con dos bolsas azules.",
+		"photos": [
+			{
+				"photo": "en_a1_1_foto_bus",
+				"caption": "A yellow school bus in Los Angeles."
+			},
+			{
+				"photo": "b2en11_classroom_read2",
+				"caption": "An old map."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Good evening, class! This is our classroom."
+			},
+			{
+				"who": "Ana",
+				"de": "It is big and nice, Ms. Grant!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Thank you, Ana. There are six tables and twelve chairs."
+			},
+			{
+				"who": "Omar",
+				"de": "And there is a map on the wall. It is an old map."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Yes, it is. Good night, everybody!"
+			},
+			{
+				"who": "Ana",
+				"de": "This is my bag. It is big and blue."
+			},
+			{
+				"who": "Omar",
+				"de": "Ana, that is my bag! My bag is big and blue, too."
+			},
+			{
+				"who": "Ana",
+				"de": "Is it? There is a yellow notebook in my bag."
+			},
+			{
+				"who": "Omar",
+				"de": "There is a green notebook in my bag. Is there a green notebook in that bag?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, there is! Oh no! This is not my bag. Here is your bag, Omar."
+			},
+			{
+				"who": "Omar",
+				"de": "Thank you, Ana. And there is a big blue bag under that table. Is it your bag?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, it is! There is a yellow notebook in it."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Two big blue bags! Ha, ha!"
+			},
+			{
+				"who": "Ana",
+				"de": "Ms. Grant, is your bag blue, too?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No, it is not. I have a small red bag."
+			}
+		],
+		"en": "Ms. Grant: ¡Buenas noches, clase! Este es nuestro salón. · Ana: ¡Es grande y bonito, señora Grant! · Ms. Grant: Gracias, Ana. Hay seis mesas y doce sillas. · Omar: Y hay un mapa en la pared. Es un mapa viejo. · Ms. Grant: Sí. ¡Buenas noches a todos! · Ana: Esta es mi bolsa. Es grande y azul. · Omar: ¡Ana, esa es mi bolsa! Mi bolsa también es grande y azul. · Ana: ¿Sí? En mi bolsa hay un cuaderno amarillo. · Omar: En mi bolsa hay un cuaderno verde. ¿Hay un cuaderno verde en esa bolsa? · Ana: ¡Sí, hay! ¡Ay, no! Esta no es mi bolsa. Aquí está tu bolsa, Omar. · Omar: Gracias, Ana. Y hay una bolsa grande y azul debajo de aquella mesa. ¿Es tu bolsa? · Ana: ¡Sí! Hay un cuaderno amarillo adentro. · Ms. Grant: ¡Dos bolsas grandes y azules! Ja, ja. · Ana: Señora Grant, ¿su bolsa también es azul? · Ms. Grant: No. Yo tengo una bolsa pequeña y roja.",
+		"fact": "*Ms.* (se lee «miz») es el tratamiento que se usa en Estados Unidos para una maestra o una mujer en general, sin decir si está casada o no. Por eso la clase la llama *Ms. Grant*.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The classroom is",
+						"options": [
+							"big and nice",
+							"small and old"
+						],
+						"after": ".",
+						"answer": "big and nice"
+					},
+					{
+						"before": "The map is",
+						"options": [
+							"new",
+							"old"
+						],
+						"after": ".",
+						"answer": "old"
+					},
+					{
+						"before": "Ana’s notebook is",
+						"options": [
+							"yellow",
+							"green"
+						],
+						"after": ".",
+						"answer": "yellow"
+					},
+					{
+						"before": "Omar’s notebook is",
+						"options": [
+							"yellow",
+							"green"
+						],
+						"after": ".",
+						"answer": "green"
+					},
+					{
+						"before": "Ms. Grant has a",
+						"options": [
+							"small red bag",
+							"big blue bag"
+						],
+						"after": ".",
+						"answer": "small red bag"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe quién lo dice: Ana, Omar o Ms. Grant.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "“There is a map on the wall.”",
+						"answer": "Omar"
+					},
+					{
+						"prompt": "“It is big and nice, Ms. Grant!”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“This is not my bag.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“I have a small red bag.”",
+						"answer": "Ms. Grant"
+					},
+					{
+						"prompt": "“Here is your bag, Omar.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“Two big blue bags! Ha, ha!”",
+						"answer": "Ms. Grant"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Colors and adjectives with to be",
+			"subheading": "Es rojo, es grande: después de *to be* el adjetivo va solo",
+			"photo": {
+				"photo": "b2en11_classroom_gram",
+				"caption": "Pencils: red, orange, yellow, green and blue."
+			},
+			"blocks": [
+				{
+					"kind": "tiles",
+					"title": "Los colores",
+					"note": "Un color es un adjetivo: no cambia nunca, ni con *a* ni con *s*.",
+					"cols": 6,
+					"small": true,
+					"tiles": [
+						{
+							"big": "red",
+							"word": "rojo",
+							"swatch": "#c8372d"
+						},
+						{
+							"big": "blue",
+							"word": "azul",
+							"swatch": "#2f5fa8"
+						},
+						{
+							"big": "yellow",
+							"word": "amarillo",
+							"swatch": "#f2c230"
+						},
+						{
+							"big": "green",
+							"word": "verde",
+							"swatch": "#4c8b4a"
+						},
+						{
+							"big": "orange",
+							"word": "naranja",
+							"swatch": "#e98a2e"
+						},
+						{
+							"big": "brown",
+							"word": "café",
+							"swatch": "#7a5232"
+						},
+						{
+							"big": "black",
+							"word": "negro",
+							"swatch": "#1d1d1d"
+						},
+						{
+							"big": "white",
+							"word": "blanco",
+							"swatch": "#ffffff"
+						},
+						{
+							"big": "gray",
+							"word": "gris",
+							"swatch": "#9a9a9a"
+						},
+						{
+							"big": "pink",
+							"word": "rosa",
+							"swatch": "#f2a7bf"
+						},
+						{
+							"big": "purple",
+							"word": "morado",
+							"swatch": "#7b4fa0"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Quién o qué, to be, cómo es",
+					"note": "El verbo *to be* ya lo conoces. Detrás va el adjetivo, solo, sin *a* y sin *-s*.",
+					"head": [
+						"qué o quién",
+						"to be",
+						"cómo es"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The pen"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "red."
+								}
+							],
+							"en": "El bolígrafo es rojo."
+						},
+						{
+							"cells": [
+								{
+									"de": "The pens"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "black."
+								}
+							],
+							"en": "Los bolígrafos son negros."
+						},
+						{
+							"cells": [
+								{
+									"de": "My bag"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "big and blue."
+								}
+							],
+							"en": "Mi bolsa es grande y azul."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ms. Grant"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "tall."
+								}
+							],
+							"en": "La señora Grant es alta."
+						},
+						{
+							"cells": [
+								{
+									"de": "The map"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "old."
+								}
+							],
+							"en": "El mapa es viejo."
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "Preguntar y responder",
+							"note": "Las preguntas con *to be* ya las sabes.",
+							"rows": [
+								{
+									"a": "¿De qué color es?",
+									"b": "What color is it?"
+								},
+								{
+									"a": "Es verde.",
+									"b": "It is green."
+								},
+								{
+									"a": "¿Es grande o pequeño?",
+									"b": "Is it big or small?"
+								},
+								{
+									"a": "Mi color favorito es el azul.",
+									"b": "My favorite color is blue."
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Un adjetivo solo no lleva a",
+							"text": "*It is red.* ✓ — *It is a red.* ✗. Sin sustantivo detrás, no hay artículo. Con sustantivo sí: *It is a red pen.*"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "a o an: lo decide el adjetivo",
+					"note": "Como en el capítulo 4: el sonido de la primera palabra manda.",
+					"rows": [
+						{
+							"a": "un mapa grande",
+							"b": "a big map"
+						},
+						{
+							"a": "un bolígrafo nuevo",
+							"b": "a new pen"
+						},
+						{
+							"a": "un mapa viejo",
+							"b": "an old map"
+						},
+						{
+							"a": "un libro fácil",
+							"b": "an easy book"
+						}
+					]
+				}
+			],
+			"fact": "En inglés de Estados Unidos el gris es *gray*, con *a*. En el Reino Unido se escribe *grey*. Lo mismo pasa con *color*: allá escriben *colour*.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The pen is",
+						"options": [
+							"red",
+							"a red"
+						],
+						"after": ".",
+						"answer": "red"
+					},
+					{
+						"before": "The pens",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "black.",
+						"answer": "are"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "old map.",
+						"answer": "an"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "new bag.",
+						"answer": "a"
+					},
+					{
+						"before": "The room",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "big.",
+						"answer": "is"
+					},
+					{
+						"before": "What color is it? — It",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "green.",
+						"answer": "is"
+					}
+				]
+			}
+		},
+		{
+			"heading": "The adjective comes first",
+			"subheading": "Un bolígrafo rojo, dos bolígrafos rojos: delante del sustantivo y sin -s",
+			"blocks": [
+				{
+					"kind": "pairs",
+					"title": "El orden se invierte",
+					"note": "En español el adjetivo va detrás. En inglés va **delante**.",
+					"rows": [
+						{
+							"a": "un bolígrafo rojo",
+							"b": "a red pen"
+						},
+						{
+							"a": "una mesa grande",
+							"b": "a big table"
+						},
+						{
+							"a": "un mapa viejo",
+							"b": "an old map"
+						},
+						{
+							"a": "una maestra alta",
+							"b": "a tall teacher"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Singular y plural: solo el sustantivo cambia",
+					"head": [
+						{
+							"text": "one"
+						},
+						{
+							"text": "two or more"
+						},
+						{
+							"text": "en español",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"a red pen",
+							"two red *pens*",
+							"dos bolígrafos rojos"
+						],
+						[
+							"a big table",
+							"two big *tables*",
+							"dos mesas grandes"
+						],
+						[
+							"an old map",
+							"three old *maps*",
+							"tres mapas viejos"
+						],
+						[
+							"a blue bag",
+							"four blue *bags*",
+							"cuatro bolsas azules"
+						]
+					],
+					"note": "En español el adjetivo cambia (rojo, rojos, roja, rojas). En inglés **nunca**: solo el sustantivo lleva la *-s*."
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Tres errores muy comunes",
+							"text": "*a pen red* ✗ → **a red pen** ✓. *two reds pens* ✗ → **two red pens** ✓. *pens reds* ✗ → **red pens** ✓. El adjetivo va delante y nunca lleva *-s*."
+						},
+						{
+							"kind": "slots",
+							"title": "Dos adjetivos",
+							"note": "Los dos van delante. Primero el tamaño y después el color.",
+							"head": [
+								"tamaño",
+								"color",
+								"qué"
+							],
+							"hot": [
+								2
+							],
+							"rows": [
+								{
+									"cells": [
+										{
+											"de": "a big"
+										},
+										{
+											"de": "red"
+										},
+										{
+											"de": "bag"
+										}
+									],
+									"en": "una bolsa roja y grande"
+								},
+								{
+									"cells": [
+										{
+											"de": "a small"
+										},
+										{
+											"de": "blue"
+										},
+										{
+											"de": "pen"
+										}
+									],
+									"en": "un bolígrafo azul pequeño"
+								}
+							]
+						}
+					]
+				}
+			],
+			"fact": "Hasta la casa del presidente de Estados Unidos sigue esta regla: en español es la «Casa Blanca», con el color detrás; en inglés es la *White House*, con el color delante.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I have",
+						"options": [
+							"a red pen",
+							"a pen red"
+						],
+						"after": ".",
+						"answer": "a red pen"
+					},
+					{
+						"before": "She has two",
+						"options": [
+							"blue bags",
+							"blues bags"
+						],
+						"after": ".",
+						"answer": "blue bags"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"an old map",
+							"a old map"
+						],
+						"after": ".",
+						"answer": "an old map"
+					},
+					{
+						"before": "They are",
+						"options": [
+							"small pens",
+							"pens small"
+						],
+						"after": ".",
+						"answer": "small pens"
+					},
+					{
+						"before": "The maps are",
+						"options": [
+							"olds",
+							"old"
+						],
+						"after": ".",
+						"answer": "old"
+					},
+					{
+						"before": "Ms. Grant has a",
+						"options": [
+							"black big bag",
+							"big black bag"
+						],
+						"after": ".",
+						"answer": "big black bag"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_classroom_doc",
+		"caption": "A school supply list.",
+		"intro": "La lista de útiles que la señora Grant le da a su clase de inglés en Los Ángeles. *Supply list* es «lista de útiles», *bring* es «traer» y *Monday* es «lunes». Lee la lista y responde.",
+		"fact": "En Estados Unidos muchas escuelas dan una lista como esta al empezar el curso, y las tiendas llenan los pasillos de bolígrafos, cuadernos y carpetas. A veces la lista pide hasta el color de cada cosa.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the list",
+				"instruction": "Busca cada dato en la lista y escríbelo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "There are",
+						"after": "black pens on the list.",
+						"answer": "2"
+					},
+					{
+						"before": "There are",
+						"after": "yellow pencils on the list.",
+						"answer": "3"
+					},
+					{
+						"before": "The notebook is",
+						"after": ".",
+						"answer": "blue"
+					},
+					{
+						"before": "The binder is",
+						"after": ".",
+						"answer": "green"
+					},
+					{
+						"before": "The dictionary is",
+						"after": ".",
+						"answer": "small"
+					}
+				]
+			},
+			{
+				"title": "Is it true?",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Is the eraser white?",
+						"options": [
+							"No, it isn’t.",
+							"Yes, it is."
+						],
+						"after": "",
+						"answer": "Yes, it is."
+					},
+					{
+						"before": "Is the notebook red?",
+						"options": [
+							"No, it isn’t.",
+							"Yes, it is."
+						],
+						"after": "",
+						"answer": "No, it isn’t."
+					},
+					{
+						"before": "Are the pens black?",
+						"options": [
+							"No, they aren’t.",
+							"Yes, they are."
+						],
+						"after": "",
+						"answer": "Yes, they are."
+					},
+					{
+						"before": "Are the pencils green?",
+						"options": [
+							"No, they aren’t.",
+							"Yes, they are."
+						],
+						"after": "",
+						"answer": "No, they aren’t."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Colors",
+			"instruction": "Une con una línea cada color con su significado.",
+			"kind": "match",
+			"left": [
+				"red",
+				"blue",
+				"green",
+				"yellow",
+				"black",
+				"white"
+			],
+			"right": [
+				"verde",
+				"blanco",
+				"rojo",
+				"negro",
+				"amarillo",
+				"azul"
+			],
+			"answers": [
+				2,
+				5,
+				0,
+				4,
+				3,
+				1
+			]
+		},
+		{
+			"title": "a or an?",
+			"instruction": "Escribe cada grupo de palabras en la columna que le toca: con *a* o con *an* delante.",
+			"kind": "sort",
+			"columns": [
+				"a …",
+				"an …"
+			],
+			"words": [
+				"old book",
+				"big map",
+				"orange pen",
+				"new ruler",
+				"easy book",
+				"small globe",
+				"old binder",
+				"green eraser"
+			],
+			"answers": [
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "In the class",
+			"instruction": "Escribe en cada etiqueta la palabra en inglés. No mires la página de palabras.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "lineal",
+					"label": "",
+					"answer": "ruler"
+				},
+				{
+					"image": "schere",
+					"label": "",
+					"answer": "scissors"
+				},
+				{
+					"image": "taschenrechner",
+					"label": "",
+					"answer": "calculator"
+				},
+				{
+					"image": "buch",
+					"label": "",
+					"answer": "book"
+				},
+				{
+					"image": "cpd_globus",
+					"label": "",
+					"answer": "globe"
+				},
+				{
+					"image": "landkarte",
+					"label": "",
+					"answer": "map"
+				},
+				{
+					"image": "papier",
+					"label": "",
+					"answer": "paper"
+				},
+				{
+					"image": "cpd_ordner",
+					"label": "",
+					"answer": "binder"
+				}
+			]
+		},
+		{
+			"title": "What color?",
+			"instruction": "Rodea la respuesta correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Grass is",
+					"options": [
+						"green",
+						"red"
+					],
+					"after": ".",
+					"answer": "green"
+				},
+				{
+					"before": "The sky is",
+					"options": [
+						"blue",
+						"brown"
+					],
+					"after": ".",
+					"answer": "blue"
+				},
+				{
+					"before": "A school bus is",
+					"options": [
+						"yellow",
+						"purple"
+					],
+					"after": ".",
+					"answer": "yellow"
+				},
+				{
+					"before": "Omar’s bag is",
+					"options": [
+						"big and blue",
+						"small and red"
+					],
+					"after": ".",
+					"answer": "big and blue"
+				},
+				{
+					"before": "Ms. Grant has a",
+					"options": [
+						"small red bag",
+						"big blue bag"
+					],
+					"after": ".",
+					"answer": "small red bag"
+				},
+				{
+					"before": "The binder on the list is",
+					"options": [
+						"green",
+						"red"
+					],
+					"after": ".",
+					"answer": "green"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escribe en inglés. El adjetivo va delante y no lleva -s.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "un bolígrafo rojo",
+					"answer": "a red pen"
+				},
+				{
+					"prompt": "dos libros azules",
+					"answer": "two blue books"
+				},
+				{
+					"prompt": "un mapa viejo",
+					"answer": "an old map"
+				},
+				{
+					"prompt": "tres reglas verdes",
+					"answer": "three green rulers"
+				},
+				{
+					"prompt": "una calculadora blanca",
+					"answer": "a white calculator"
+				},
+				{
+					"prompt": "La bolsa es grande.",
+					"answer": "The bag is big."
+				},
+				{
+					"prompt": "Los lápices son amarillos.",
+					"answer": "The pencils are yellow."
+				},
+				{
+					"prompt": "una bolsa negra pequeña",
+					"answer": "a small black bag"
+				}
+			]
+		},
+		{
+			"title": "Which word?",
+			"instruction": "Completa con una de estas palabras, una vez cada una: old · big · red · tall · new · small.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The table is",
+					"after": ". (pequeña)",
+					"answer": "small"
+				},
+				{
+					"before": "Ms. Grant is",
+					"after": ". (alta)",
+					"answer": "tall"
+				},
+				{
+					"before": "This is an",
+					"after": "map. (viejo)",
+					"answer": "old"
+				},
+				{
+					"before": "Ana has a",
+					"after": "pen. (rojo)",
+					"answer": "red"
+				},
+				{
+					"before": "The classroom is",
+					"after": ". (grande)",
+					"answer": "big"
+				},
+				{
+					"before": "Omar has a",
+					"after": "notebook. (nuevo)",
+					"answer": "new"
+				}
+			]
+		},
+		{
+			"title": "Listen again",
+			"instruction": "Escucha otra vez la visita al apartamento nuevo (otra casa, con otras personas: Maya, Lucía y Ben) y completa. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "There are",
+					"after": "bedrooms.",
+					"answer": "3"
+				},
+				{
+					"before": "Lucía: “It is",
+					"after": "!”",
+					"answer": "nice"
+				},
+				{
+					"before": "The desk is under the",
+					"after": ".",
+					"answer": "window"
+				},
+				{
+					"before": "Ben is from",
+					"after": ".",
+					"answer": "Texas"
+				},
+				{
+					"before": "Ben has a big",
+					"after": "bike.",
+					"answer": "red"
+				},
+				{
+					"before": "The milk is",
+					"after": "’s.",
+					"answer": "Ben"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "funny",
+						"en": "gracioso",
+						"eg": "Omar is *funny*."
+					},
+					{
+						"de": "interesting",
+						"en": "interesante",
+						"eg": "The old map is *interesting*."
+					},
+					{
+						"de": "quiet",
+						"en": "tranquilo, callado",
+						"eg": "The room is *quiet*."
+					},
+					{
+						"de": "busy",
+						"en": "ocupado",
+						"eg": "Ms. Grant is *busy*."
+					},
+					{
+						"de": "sad",
+						"en": "triste",
+						"eg": "Ana is *sad*. Her bag is not here."
+					},
+					{
+						"de": "happy",
+						"en": "contento",
+						"eg": "Omar is *happy*. He has his bag."
+					},
+					{
+						"de": "different",
+						"en": "diferente",
+						"eg": "A pen and a pencil are *different*."
+					},
+					{
+						"de": "favorite",
+						"en": "favorito",
+						"eg": "Blue is my *favorite* color."
+					}
+				]
+			},
+			{
+				"title": "In class · en clase",
+				"items": [
+					{
+						"de": "homework",
+						"en": "tarea",
+						"eg": "Here is your *homework*."
+					},
+					{
+						"de": "lesson",
+						"en": "lección",
+						"eg": "This is a good *lesson*."
+					},
+					{
+						"de": "question",
+						"en": "pregunta",
+						"eg": "I have a *question*, Ms. Grant."
+					},
+					{
+						"de": "answer",
+						"en": "respuesta",
+						"eg": "The *answer* is blue."
+					},
+					{
+						"de": "word",
+						"en": "palabra",
+						"eg": "This is a new *word*."
+					},
+					{
+						"de": "page",
+						"en": "página",
+						"eg": "The map is on this *page*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "here",
+						"en": "aquí",
+						"eg": "Your bag is *here*."
+					},
+					{
+						"de": "again",
+						"en": "otra vez",
+						"eg": "Ana is late *again*."
+					},
+					{
+						"de": "really",
+						"en": "de verdad",
+						"eg": "Is it *really* Omar’s bag?"
+					},
+					{
+						"de": "then",
+						"en": "luego",
+						"eg": "First the red pen, *then* the blue pen."
+					},
+					{
+						"de": "so",
+						"en": "así que",
+						"eg": "The pen is red, *so* it is not my pen."
+					},
+					{
+						"de": "sorry",
+						"en": "perdón, lo siento",
+						"eg": "*Sorry*, Omar. This is not my bag."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: sorry · favorite · quiet · funny · here · homework.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": ", Ms. Grant. I am late.",
+					"answer": "Sorry"
+				},
+				{
+					"before": "My",
+					"after": "color is green.",
+					"answer": "favorite"
+				},
+				{
+					"before": "Omar is",
+					"after": ". (gracioso)",
+					"answer": "funny"
+				},
+				{
+					"before": "The room is",
+					"after": ". (tranquilo)",
+					"answer": "quiet"
+				},
+				{
+					"before": "Your bag is",
+					"after": ". (aquí)",
+					"answer": "here"
+				},
+				{
+					"before": "",
+					"after": "is on this page. (tarea)",
+					"answer": "Homework"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 6. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Is Omar Mexican? No, …",
+					"answer": "No, he isn’t."
+				},
+				{
+					"prompt": "Ana ___ a brother. (have)",
+					"answer": "has"
+				},
+				{
+					"prompt": "one watch → two …",
+					"answer": "watches"
+				},
+				{
+					"prompt": "___ is my bag. (it is near me)",
+					"answer": "This"
+				},
+				{
+					"prompt": "There ___ three tables. (is / are)",
+					"answer": "are"
+				},
+				{
+					"prompt": "El libro está debajo de la mesa.",
+					"answer": "The book is under the table."
+				},
+				{
+					"prompt": "Ana has a bag. It is ___ bag.",
+					"answer": "her"
+				},
+				{
+					"prompt": "Spell: Grant",
+					"answer": "G-R-A-N-T"
+				}
+			]
+		},
+		"write": {
+			"title": "My class",
+			"intro": "Lee cómo Ana habla de su clase. Después escribe tú sobre la tuya: cómo es, quién enseña, qué hay en tu bolsa y cuál es tu color favorito.",
+			"model": {
+				"by": "Ana, about her class",
+				"de": "My class is big and nice.\nOur teacher is Ms. Grant. She is tall.\nThere is an old map on the wall.\nMy bag is big and blue.\nMy favorite color is yellow.",
+				"en": "Mi clase es grande y bonita. · Nuestra maestra es la señora Grant. Es alta. · Hay un mapa viejo en la pared. · Mi bolsa es grande y azul. · Mi color favorito es el amarillo."
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases sobre tu clase y tus cosas.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "My class is big. Our teacher is tall. In my bag there is a blue notebook. My favorite color is green. I have a red pen.",
+				"items": [
+					{
+						"before": "My class is",
+						"after": "."
+					},
+					{
+						"before": "Our teacher is",
+						"after": "."
+					},
+					{
+						"before": "In my bag there is a",
+						"after": "."
+					},
+					{
+						"before": "My favorite color is",
+						"after": "."
+					},
+					{
+						"before": "I have a",
+						"after": "pen."
+					}
+				]
+			},
+			"checklist": [
+				"El adjetivo va **antes** del sustantivo y no lleva *-s*: *a red pen, two red pens*.",
+				"Después de *to be* el adjetivo va solo: *The pen is red*.",
+				"*a* o *an* según el sonido del adjetivo: *an old map, a new map*."
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y repite catorce frases con los sonidos que el español no tiene: *th* (Thank you), *v* (very) y la *s* de *Spain* y *student*, sin una *e* delante. La tutora te corrige la pronunciación. Tres minutos."
+	},
+	"listen": {
+		"intro": "Maya enseña el apartamento nuevo a Lucía: los cuartos, el escritorio, la bicicleta grande y roja y el refrigerador. Escúchala una vez para saber quién habla y otra para atrapar cada dato. Después haz el ejercicio 7."
+	},
+	"canDo": [
+		"Puedo nombrar los colores y las cosas de la clase.",
+		"Puedo decir cómo es algo con to be: The map is old.",
+		"Puedo poner el adjetivo delante del sustantivo: a red pen.",
+		"Puedo hablar de varias cosas sin ponerle -s al adjetivo: two red pens."
+	]
+}

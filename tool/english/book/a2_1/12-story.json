@@ -1,0 +1,1515 @@
+{
+	"id": "story",
+	"n": 12,
+	"title": "Back from the trip",
+	"subtitle": "Los tres pasados en una página (did, was doing, have done) y cómo contar una historia: first, then, suddenly, in the end",
+	"world": "The Statue of Liberty, New York",
+	"accent": "blue",
+	"quiz": "en_a2_1_text_chicago",
+	"listenQuiz": "en_a2_1_listen_review",
+	"speakQuiz": "en_a2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "The statue · The journey · Telling a story",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_a2_1_hunt_train_station",
+				"for": "The train station",
+				"note": "Busca y toca cada cosa en el dibujo de una estación."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_liberty",
+				"for": "Lady Liberty’s long trip",
+				"note": "Un texto sobre la Estatua de la Libertad: lee y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_text_chicago",
+				"for": "The three pasts",
+				"note": "Un texto con huecos: elige el pasado que va en cada uno."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_write_trip",
+				"for": "First, then, suddenly",
+				"note": "Escribe la historia de un viaje con las palabras de la página."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_review",
+				"for": "Back from Seattle",
+				"note": "Una conversación entre dos amigos, con otra historia; apunta los datos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_text_chicago",
+				"for": "Exercises 1 to 3 · The three pasts",
+				"note": "Más frases con el pasado simple, el continuo y el perfecto."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_dictation",
+				"for": "Dictation",
+				"note": "Escribe lo que oyes: frases del nivel."
+			},
+			{
+				"quiz": "en_a2_1_speak_conversation",
+				"for": "My trip",
+				"note": "Habla con una IA: cuéntale tu último viaje, de principio a fin."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Repasa las palabras con las tarjetas."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una estatua famosa, de un viaje y de contar una historia. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The statue · la estatua",
+				"items": [
+					{
+						"de": "torch",
+						"en": "antorcha",
+						"image": "enb_torch"
+					},
+					{
+						"de": "flame",
+						"en": "llama",
+						"image": "enb_flame"
+					},
+					{
+						"de": "pedestal",
+						"en": "pedestal",
+						"image": "enb_pedestal"
+					},
+					{
+						"de": "tablet",
+						"en": "tabla (de la ley)",
+						"image": "enb_stone_tablet"
+					},
+					{
+						"de": "copper",
+						"en": "cobre"
+					},
+					{
+						"de": "robe",
+						"en": "túnica",
+						"image": "enb_robe"
+					},
+					{
+						"de": "symbol",
+						"en": "símbolo"
+					},
+					{
+						"de": "sculptor",
+						"en": "escultor",
+						"image": "enb_sculptor"
+					},
+					{
+						"de": "ray",
+						"en": "rayo (de luz)"
+					},
+					{
+						"de": "spiral staircase",
+						"en": "escalera de caracol",
+						"image": "enb_spiral_staircase"
+					}
+				]
+			},
+			{
+				"title": "The journey · el viaje",
+				"items": [
+					{
+						"de": "itinerary",
+						"en": "itinerario"
+					},
+					{
+						"de": "layover",
+						"en": "escala"
+					},
+					{
+						"de": "jet lag",
+						"en": "desfase horario"
+					},
+					{
+						"de": "sightseeing",
+						"en": "turismo, paseo turístico"
+					},
+					{
+						"de": "tour guide",
+						"en": "guía turístico",
+						"image": "enb_guide"
+					},
+					{
+						"de": "snapshot",
+						"en": "foto instantánea",
+						"image": "enb_snapshot"
+					},
+					{
+						"de": "travel journal",
+						"en": "diario de viaje",
+						"image": "enb_travel_journal"
+					},
+					{
+						"de": "road map",
+						"en": "mapa de carreteras",
+						"image": "landkarte"
+					},
+					{
+						"de": "boarding pass",
+						"en": "tarjeta de embarque",
+						"image": "cpd_bordkarte"
+					}
+				]
+			},
+			{
+				"title": "Telling a story · para contar",
+				"items": [
+					{
+						"de": "beginning",
+						"en": "comienzo"
+					},
+					{
+						"de": "middle",
+						"en": "parte del medio"
+					},
+					{
+						"de": "moment",
+						"en": "momento"
+					},
+					{
+						"de": "surprise",
+						"en": "sorpresa"
+					},
+					{
+						"de": "luck",
+						"en": "suerte"
+					},
+					{
+						"de": "detail",
+						"en": "detalle"
+					},
+					{
+						"de": "storyteller",
+						"en": "narrador"
+					},
+					{
+						"de": "audience",
+						"en": "público"
+					},
+					{
+						"de": "chapter",
+						"en": "capítulo"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "First we went to Chicago. ",
+				"en": " Primero fuimos a Chicago."
+			},
+			{
+				"de": "Then we took the train. ",
+				"en": " Luego tomamos el tren."
+			},
+			{
+				"de": "After that, we ate. ",
+				"en": " Después de eso, comimos."
+			},
+			{
+				"de": "Suddenly it started to rain. ",
+				"en": " De repente empezó a llover."
+			},
+			{
+				"de": "In the end, we were happy. ",
+				"en": " Al final estábamos contentos."
+			},
+			{
+				"de": "While I was walking, I saw it. ",
+				"en": " Mientras caminaba, lo vi."
+			},
+			{
+				"de": "I have never been there. ",
+				"en": " Nunca he estado allí."
+			},
+			{
+				"de": "I went there last year. ",
+				"en": " Fui allí el año pasado."
+			},
+			{
+				"de": "Have you ever been to Maine? ",
+				"en": " ¿Has estado alguna vez en Maine?"
+			},
+			{
+				"de": "Tell me everything! ",
+				"en": " ¡Cuéntamelo todo!"
+			}
+		],
+		"more": "Also on the trip · también en el viaje"
+	},
+	"opener": {
+		"photo": "b2en21_story_opener",
+		"caption": "The Statue of Liberty and Ellis Island from the ferry.",
+		"questions": [
+			"Is there a big city in the photo?",
+			"What color is the sky?",
+			"Is the water calm?"
+		],
+		"fact": "La Estatua de la Libertad está en una isla del puerto de Nueva York y se llega en ferry. En la foto la estatua queda a la izquierda. Los edificios de tejado rojo de la derecha son la isla Ellis, donde llegaron millones de inmigrantes (la del primer capítulo), y al fondo se ve el horizonte de Jersey City, en Nueva Jersey.",
+		"en": {
+			"caption": "La Estatua de la Libertad y la isla Ellis, vistas desde el ferry.",
+			"questions": [
+				"¿Hay una ciudad grande en la foto?",
+				"¿De qué color es el cielo?",
+				"¿Está tranquila el agua?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 60,
+				"y": 25,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 21,
+				"y": 46,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "skyscraper",
+				"x": 84,
+				"y": 56,
+				"side": "left",
+				"en": "rascacielos"
+			},
+			{
+				"de": "skyline",
+				"x": 45,
+				"y": 58,
+				"en": "horizonte de edificios"
+			},
+			{
+				"de": "tree",
+				"x": 5,
+				"y": 59,
+				"en": "árbol"
+			},
+			{
+				"de": "waterfront",
+				"x": 25,
+				"y": 65,
+				"en": "costanera"
+			},
+			{
+				"de": "pier",
+				"x": 72,
+				"y": 69,
+				"en": "muelle"
+			},
+			{
+				"de": "seawall",
+				"x": 12,
+				"y": 70,
+				"en": "dique, muro costero"
+			},
+			{
+				"de": "water",
+				"x": 50,
+				"y": 85,
+				"en": "agua"
+			}
+		]
+	},
+	"reading": {
+		"title": "Tell me everything!",
+		"intro": "La abuela Rosa, la abuela de Tom, viene de Milwaukee a Nueva York. Con Ana, Tom y Ben hace cola para el ferry de la Estatua de la Libertad y quiere saber cómo fue el viaje después de Milwaukee.",
+		"photos": [
+			{
+				"photo": "b2en21_story_read1",
+				"caption": "A ferry near Liberty Island."
+			},
+			{
+				"photo": "b2en21_story_read2",
+				"caption": "The line for the ferry on Liberty Island."
+			}
+		],
+		"lines": [
+			{
+				"who": "Rose",
+				"de": "What a big boat! Is this the ferry to the Statue of Liberty?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, Grandma Rose. Welcome to New York!"
+			},
+			{
+				"who": "Rose",
+				"de": "After Milwaukee you went on a long trip. Tell me everything!"
+			},
+			{
+				"who": "Tom",
+				"de": "First we went to Death Valley. It was ninety-five degrees, and my water was in the car."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom was walking very fast, and then he stayed in the shade, so tired."
+			},
+			{
+				"who": "Tom",
+				"de": "Then we went along Route 66. We met an old man, Mr. Ray."
+			},
+			{
+				"who": "Ben",
+				"de": "While we were talking to Mr. Ray, Tom took the wrong hat!"
+			},
+			{
+				"who": "Ana",
+				"de": "After that we went to a camp in Maine. Tom made breakfast."
+			},
+			{
+				"who": "Tom",
+				"de": "Suddenly the pancakes were black."
+			},
+			{
+				"who": "Rose",
+				"de": "And in the end?"
+			},
+			{
+				"who": "Ana",
+				"de": "In the end we ate bread and jam, and everybody was happy."
+			},
+			{
+				"who": "Rose",
+				"de": "I have never been to a camp, and I have never seen the Statue of Liberty."
+			},
+			{
+				"who": "Ben",
+				"de": "Look, Grandma Rose! There it is."
+			},
+			{
+				"who": "Rose",
+				"de": "Oh! It is the most beautiful statue I have seen."
+			},
+			{
+				"who": "Tom",
+				"de": "Grandma, do you have the tickets?"
+			},
+			{
+				"who": "Rose",
+				"de": "Of course. They are in my hat!"
+			}
+		],
+		"en": "Rose: ¡Qué barco tan grande! ¿Es este el ferry a la Estatua de la Libertad? · Ana: Sí, abuela Rosa. ¡Bienvenida a Nueva York! · Rose: Después de Milwaukee hicieron un viaje largo. ¡Cuéntenmelo todo! · Tom: Primero fuimos a Death Valley. Hacía noventa y cinco grados y mi agua estaba en el carro. · Ana: Tom caminaba muy rápido y luego se quedó en la sombra, muy cansado. · Tom: Luego fuimos por la Ruta 66. Conocimos a un señor mayor, Mr. Ray. · Ben: ¡Mientras hablábamos con Mr. Ray, Tom se llevó el sombrero equivocado! · Ana: Después fuimos a un campamento en Maine. Tom preparó el desayuno. · Tom: De repente los panqueques estaban negros. · Rose: ¿Y al final? · Ana: Al final comimos pan con mermelada y todos estaban contentos. · Rose: Yo nunca he estado en un campamento y nunca he visto la Estatua de la Libertad. · Ben: ¡Mira, abuela Rosa! Ahí está. · Rose: ¡Oh! Es la estatua más bonita que he visto. · Tom: Abuela, ¿tienes los boletos? · Rose: Claro. ¡Están en mi sombrero!",
+		"fact": "La estatua fue un regalo de Francia y se inauguró el 28 de octubre de 1886. Mide unos 305 pies (93 metros) del suelo a la antorcha. Era color cobre; el verde viene del paso del tiempo.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Grandma Rose is in",
+						"options": [
+							"New York",
+							"Milwaukee"
+						],
+						"after": ".",
+						"answer": "New York"
+					},
+					{
+						"before": "First they went to",
+						"options": [
+							"Death Valley",
+							"Maine"
+						],
+						"after": ".",
+						"answer": "Death Valley"
+					},
+					{
+						"before": "Tom took the wrong",
+						"options": [
+							"hat",
+							"bag"
+						],
+						"after": ".",
+						"answer": "hat"
+					},
+					{
+						"before": "The pancakes were",
+						"options": [
+							"black",
+							"white"
+						],
+						"after": ".",
+						"answer": "black"
+					},
+					{
+						"before": "Grandma Rose has",
+						"options": [
+							"never seen",
+							"already seen"
+						],
+						"after": "the Statue of Liberty.",
+						"answer": "never seen"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Where was Tom’s water?",
+						"answer": "In the car."
+					},
+					{
+						"prompt": "Who took the wrong hat?",
+						"answer": "Tom."
+					},
+					{
+						"prompt": "Who made breakfast at the camp?",
+						"answer": "Tom."
+					},
+					{
+						"prompt": "What did they eat in the end?",
+						"answer": "Bread and jam."
+					},
+					{
+						"prompt": "Where are the tickets?",
+						"answer": "In Grandma Rose’s hat."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Did, was doing, have done",
+			"subheading": "Los tres pasados del nivel en una página",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Which past?",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "cuándo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**past simple** (*did*)",
+							"un hecho terminado; *ago, last, yesterday, in 2019*",
+							"We **went** to Death Valley last year."
+						],
+						[
+							"**past continuous** (*was doing*)",
+							"la escena de fondo; *while*",
+							"Tom **was walking** fast."
+						],
+						[
+							"**present perfect** (*have done*)",
+							"la experiencia sin fecha; *ever, never, already, yet, for, since*",
+							"I **have never seen** a bison."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "One story, three pasts",
+					"rows": [
+						{
+							"a": "I *went* to Maine in July.",
+							"b": "Un hecho, con fecha: pasado simple."
+						},
+						{
+							"a": "I *was cooking* when he called.",
+							"b": "Fondo + hecho: continuo y simple."
+						},
+						{
+							"a": "I *have been* to Maine.",
+							"b": "Sin fecha, importa la experiencia: perfecto."
+						},
+						{
+							"a": "I *have lived* here since 2020.",
+							"b": "Empezó y sigue: perfecto con since."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The signal word decides",
+					"head": [
+						"señal",
+						"frase",
+						"tiempo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "two years ago"
+								},
+								{
+									"de": "I went to Chicago."
+								},
+								{
+									"de": "simple"
+								}
+							],
+							"en": "Hace dos años fui a Chicago."
+						},
+						{
+							"cells": [
+								{
+									"de": "while"
+								},
+								{
+									"de": "I was walking, it rained."
+								},
+								{
+									"de": "continuo"
+								}
+							],
+							"en": "Mientras caminaba, llovió."
+						},
+						{
+							"cells": [
+								{
+									"de": "never"
+								},
+								{
+									"de": "I have never been there."
+								},
+								{
+									"de": "perfecto"
+								}
+							],
+							"en": "Nunca he estado allí."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con una fecha, nunca el perfecto",
+					"text": "Si dices **cuándo** (*last year, yesterday, in 2019, two days ago*), usa el pasado simple: **I went to Maine last year**, no *I have been to Maine last year*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Two years ago, I",
+						"options": [
+							"went",
+							"have been"
+						],
+						"after": "to Chicago.",
+						"answer": "went"
+					},
+					{
+						"before": "I",
+						"options": [
+							"was walking",
+							"walk"
+						],
+						"after": "when I saw my teacher.",
+						"answer": "was walking"
+					},
+					{
+						"before": "Have you",
+						"options": [
+							"ever been",
+							"ever went"
+						],
+						"after": "to Maine?",
+						"answer": "ever been"
+					},
+					{
+						"before": "She",
+						"options": [
+							"has lived",
+							"lived"
+						],
+						"after": "here since 2020.",
+						"answer": "has lived"
+					},
+					{
+						"before": "We were eating lunch",
+						"options": [
+							"when",
+							"while"
+						],
+						"after": "the rain started.",
+						"answer": "when"
+					},
+					{
+						"before": "I",
+						"options": [
+							"didn’t see",
+							"haven’t seen"
+						],
+						"after": "him yesterday.",
+						"answer": "didn’t see"
+					}
+				]
+			},
+			"fact": "*I have lost my keys* (siguen perdidas); *I lost my keys yesterday* (cuándo, y ya está)."
+		},
+		{
+			"heading": "First, then, suddenly",
+			"subheading": "Cómo contar una historia, de principio a fin",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The words of a story",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "palabras"
+						},
+						{
+							"text": "significan"
+						}
+					],
+					"rows": [
+						[
+							"beginning",
+							"**first** · **one day**",
+							"primero · un día"
+						],
+						[
+							"middle",
+							"**then** · **after that** · **next** · **suddenly**",
+							"luego · después de eso · después · de repente"
+						],
+						[
+							"end",
+							"**finally** · **at last** · **in the end**",
+							"finalmente · por fin · al final"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Time word + comma + sentence",
+					"head": [
+						"palabra",
+						"frase",
+						"tiempo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "First,"
+								},
+								{
+									"de": "we went to Chicago."
+								},
+								{
+									"de": "simple"
+								}
+							],
+							"en": "Primero fuimos a Chicago."
+						},
+						{
+							"cells": [
+								{
+									"de": "Suddenly,"
+								},
+								{
+									"de": "it started to rain."
+								},
+								{
+									"de": "simple"
+								}
+							],
+							"en": "De repente empezó a llover."
+						},
+						{
+							"cells": [
+								{
+									"de": "While"
+								},
+								{
+									"de": "I was walking, I saw it."
+								},
+								{
+									"de": "continuo"
+								}
+							],
+							"en": "Mientras caminaba, lo vi."
+						},
+						{
+							"cells": [
+								{
+									"de": "In the end,"
+								},
+								{
+									"de": "we were happy."
+								},
+								{
+									"de": "simple"
+								}
+							],
+							"en": "Al final estábamos contentos."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Useful pairs",
+					"rows": [
+						{
+							"a": "*Suddenly*, the lights went out.",
+							"b": "De repente, se apagaron las luces."
+						},
+						{
+							"a": "*Finally*, the bus came.",
+							"b": "Por fin llegó el autobús. (después de esperar)"
+						},
+						{
+							"a": "*In the end*, everybody was happy.",
+							"b": "Al final, todos estaban contentos. (el resultado)"
+						},
+						{
+							"a": "*After that*, we ate lunch.",
+							"b": "Después de eso, almorzamos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Coma después, y «suddenly» + pasado simple",
+					"text": "Después de *first*, *then*, *suddenly*, *finally* va una coma: **Suddenly, the pancakes were black.** *Suddenly* trae el hecho corto, en pasado simple, y interrumpe una escena en continuo: *We were eating when, suddenly, it rained*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"First",
+							"In the end"
+						],
+						"after": ", we packed our bags. Then we left.",
+						"answer": "First"
+					},
+					{
+						"before": "We were eating when",
+						"options": [
+							"suddenly",
+							"slowly"
+						],
+						"after": "the lights went out.",
+						"answer": "suddenly"
+					},
+					{
+						"before": "I looked for my keys for an hour.",
+						"options": [
+							"Finally",
+							"First"
+						],
+						"after": ", I found them.",
+						"answer": "Finally"
+					},
+					{
+						"before": "We went to the museum.",
+						"options": [
+							"After that",
+							"Before"
+						],
+						"after": ", we had lunch.",
+						"answer": "After that"
+					},
+					{
+						"before": "The film was long, but",
+						"options": [
+							"in the end",
+							"first"
+						],
+						"after": "everybody was happy.",
+						"answer": "in the end"
+					},
+					{
+						"before": "We walked for two hours.",
+						"options": [
+							"At last",
+							"First"
+						],
+						"after": ", we arrived at the lake.",
+						"answer": "At last"
+					}
+				]
+			},
+			"fact": "En una historia casi todo va en pasado simple: es la línea del relato. El continuo pinta el fondo (*it was raining*)."
+		}
+	],
+	"document": {
+		"photo": "b2en21_story_doc",
+		"caption": "A page of a travel journal",
+		"intro": "Una página del diario de viaje de Ana (el texto es inventado). Cuenta el día en que llevaron a la abuela Rosa a la Estatua de la Libertad. *Line* es la cola. Lee la página y contesta.",
+		"fact": "Muchos viajeros apuntan cada día lo que pasó, con fechas, precios y detalles. Años después, es la mejor forma de recordar el viaje.",
+		"tasks": [
+			{
+				"title": "About the day",
+				"instruction": "Mira la página y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "This is day",
+						"after": "of the trip.",
+						"answer": "12"
+					},
+					{
+						"before": "They waited",
+						"after": "minutes in line.",
+						"answer": "45"
+					},
+					{
+						"before": "The ferry left at",
+						"after": ".",
+						"answer": "9:30"
+					},
+					{
+						"before": "A seagull took Tom’s",
+						"after": ".",
+						"answer": "cookie"
+					},
+					{
+						"before": "Tom bought a postcard for $",
+						"after": ".",
+						"answer": "2"
+					}
+				]
+			},
+			{
+				"title": "Read the page",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Grandma Rose was",
+						"options": [
+							"very happy",
+							"very tired"
+						],
+						"after": ".",
+						"answer": "very happy"
+					},
+					{
+						"before": "They ate hot dogs on a",
+						"options": [
+							"bench",
+							"boat"
+						],
+						"after": ".",
+						"answer": "bench"
+					},
+					{
+						"before": "First they",
+						"options": [
+							"waited in line",
+							"took a photo"
+						],
+						"after": ".",
+						"answer": "waited in line"
+					},
+					{
+						"before": "They are back in",
+						"options": [
+							"New York",
+							"Chicago"
+						],
+						"after": ".",
+						"answer": "New York"
+					},
+					{
+						"before": "Ana says it was the",
+						"options": [
+							"best",
+							"worst"
+						],
+						"after": "day of the trip.",
+						"answer": "best"
+					}
+				]
+			}
+		],
+		"tall": true
+	},
+	"practise": [
+		{
+			"title": "Which past?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Last summer we",
+					"options": [
+						"went",
+						"were going"
+					],
+					"after": "to Maine.",
+					"answer": "went"
+				},
+				{
+					"before": "I",
+					"options": [
+						"was reading",
+						"have read"
+					],
+					"after": "when Tom arrived.",
+					"answer": "was reading"
+				},
+				{
+					"before": "Have you ever",
+					"options": [
+						"seen",
+						"saw"
+					],
+					"after": "a moose?",
+					"answer": "seen"
+				},
+				{
+					"before": "She",
+					"options": [
+						"has worked",
+						"worked"
+					],
+					"after": "here for three years.",
+					"answer": "has worked"
+				},
+				{
+					"before": "We",
+					"options": [
+						"didn’t go",
+						"haven’t been"
+					],
+					"after": "to the parade last year.",
+					"answer": "didn’t go"
+				},
+				{
+					"before": "While Tom",
+					"options": [
+						"cooked",
+						"was cooking"
+					],
+					"after": ", Ana did the dishes.",
+					"answer": "was cooking"
+				},
+				{
+					"before": "They",
+					"options": [
+						"lived",
+						"have lived"
+					],
+					"after": "in Chicago in 2019.",
+					"answer": "lived"
+				}
+			]
+		},
+		{
+			"title": "Simple or continuous?",
+			"instruction": "Escribe el verbo entre paréntesis en pasado simple o continuo.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "While I",
+					"after": "(cook), Tom came.",
+					"answer": "was cooking"
+				},
+				{
+					"before": "We",
+					"after": "(see) a bear yesterday.",
+					"answer": "saw"
+				},
+				{
+					"before": "Ana",
+					"after": "(sleep) when Tom arrived.",
+					"answer": "was sleeping"
+				},
+				{
+					"before": "It",
+					"after": "(snow) when we left.",
+					"answer": "was snowing"
+				},
+				{
+					"before": "I",
+					"after": "(lose) my keys last week.",
+					"answer": "lost"
+				},
+				{
+					"before": "He",
+					"after": "(not, call) me yesterday.",
+					"answer": "didn’t call"
+				},
+				{
+					"before": "What",
+					"after": "you (do) at nine o’clock?",
+					"answer": "were doing"
+				}
+			]
+		},
+		{
+			"title": "Perfect or past?",
+			"instruction": "Escribe el verbo entre paréntesis en pasado simple o en presente perfecto.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I",
+					"after": "(never, be) to Alaska.",
+					"answer": "have never been"
+				},
+				{
+					"before": "She",
+					"after": "(go) to Utah in 2018.",
+					"answer": "went"
+				},
+				{
+					"before": "We",
+					"after": "(already, eat).",
+					"answer": "have already eaten"
+				},
+				{
+					"before": "They",
+					"after": "(be) here since Monday.",
+					"answer": "have been"
+				},
+				{
+					"before": "She",
+					"after": "(visit) Maine last summer.",
+					"answer": "visited"
+				},
+				{
+					"before": "Tom",
+					"after": "(lose) his hat last week.",
+					"answer": "lost"
+				}
+			]
+		},
+		{
+			"title": "Seattle again",
+			"instruction": "Escucha la grabación del código: es la misma del capítulo anterior, la de Elena y Jack (no son Ana, Tom y Ben), con otras preguntas. Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "It rained for ... days.",
+					"answer": "five"
+				},
+				{
+					"prompt": "Elena took the ... to Bainbridge Island.",
+					"answer": "ferry"
+				},
+				{
+					"prompt": "A fish almost hit her ...",
+					"answer": "head"
+				},
+				{
+					"prompt": "She bought a ...",
+					"answer": "scarf"
+				},
+				{
+					"prompt": "Jack’s brother lives in ...",
+					"answer": "Denver"
+				},
+				{
+					"prompt": "Elena has tickets for a ...",
+					"answer": "concert"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Beginning, middle or end?",
+			"instruction": "Escribe cada palabra de la historia en su columna.",
+			"kind": "sort",
+			"columns": [
+				"beginning",
+				"middle",
+				"end"
+			],
+			"words": [
+				"then",
+				"first",
+				"in the end",
+				"suddenly",
+				"one day",
+				"finally",
+				"after that"
+			],
+			"answers": [
+				1,
+				0,
+				2,
+				1,
+				0,
+				2,
+				1
+			]
+		},
+		{
+			"title": "A story",
+			"instruction": "Escribe la palabra que falta: First · Suddenly · After that · While · In the end · One day. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "we packed our bags. Then we took a taxi.",
+					"answer": "First"
+				},
+				{
+					"before": "We were walking in a quiet park.",
+					"after": "it started to rain.",
+					"answer": "Suddenly"
+				},
+				{
+					"before": "We ate dinner.",
+					"after": ", we watched a movie.",
+					"answer": "After that"
+				},
+				{
+					"before": "",
+					"after": "I was cooking, Tom was making the salad.",
+					"answer": "While"
+				},
+				{
+					"before": "The trip was hard, but",
+					"after": "everybody was happy.",
+					"answer": "In the end"
+				},
+				{
+					"before": "",
+					"after": ", I met a man on a bench.",
+					"answer": "One day"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I have been to Maine last year.",
+					"answer": "I went to Maine last year."
+				},
+				{
+					"prompt": "Did you ever been to Chicago?",
+					"answer": "Have you ever been to Chicago?"
+				},
+				{
+					"prompt": "She was cook when I arrived.",
+					"answer": "She was cooking when I arrived."
+				},
+				{
+					"prompt": "Suddenly, he has opened the door.",
+					"answer": "Suddenly, he opened the door."
+				},
+				{
+					"prompt": "We seen the Statue of Liberty yesterday.",
+					"answer": "We saw the Statue of Liberty yesterday."
+				},
+				{
+					"prompt": "I live here since 2020.",
+					"answer": "I have lived here since 2020."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "sail",
+						"en": "navegar",
+						"eg": "The ferry *sails* across the harbor."
+					},
+					{
+						"de": "pose",
+						"en": "posar",
+						"eg": "Tom *poses* for a photo."
+					},
+					{
+						"de": "wave",
+						"en": "saludar con la mano",
+						"eg": "Rose *waves* at the people on the boat."
+					},
+					{
+						"de": "squeeze",
+						"en": "apretarse",
+						"eg": "We *squeeze* onto the ferry."
+					},
+					{
+						"de": "glance",
+						"en": "echar un vistazo",
+						"eg": "Ana *glances* at her watch."
+					},
+					{
+						"de": "snap",
+						"en": "sacar una foto",
+						"eg": "Ben *snaps* a photo."
+					}
+				]
+			},
+			{
+				"title": "How was it? · cómo fue",
+				"items": [
+					{
+						"de": "breathtaking",
+						"en": "impresionante",
+						"eg": "The view is *breathtaking*."
+					},
+					{
+						"de": "majestic",
+						"en": "majestuoso",
+						"eg": "The statue is *majestic*."
+					},
+					{
+						"de": "thrilled",
+						"en": "emocionadísimo",
+						"eg": "Rose is *thrilled*."
+					},
+					{
+						"de": "jealous",
+						"en": "celoso, envidioso",
+						"eg": "Omar is *jealous*."
+					},
+					{
+						"de": "speechless",
+						"en": "sin palabras",
+						"eg": "We are *speechless*."
+					},
+					{
+						"de": "amazed",
+						"en": "asombrado",
+						"eg": "Ana is *amazed*."
+					},
+					{
+						"de": "unusual",
+						"en": "poco común",
+						"eg": "It is an *unusual* story."
+					}
+				]
+			},
+			{
+				"title": "Small phrases · frases útiles",
+				"items": [
+					{
+						"de": "at first",
+						"en": "al principio",
+						"eg": "*At first* the line was long."
+					},
+					{
+						"de": "meanwhile",
+						"en": "mientras tanto",
+						"eg": "*Meanwhile*, Tom was sleeping."
+					},
+					{
+						"de": "afterward",
+						"en": "después",
+						"eg": "*Afterward*, we ate hot dogs."
+					},
+					{
+						"de": "ever since",
+						"en": "desde entonces",
+						"eg": "I love trains *ever since*."
+					},
+					{
+						"de": "all of a sudden",
+						"en": "de pronto",
+						"eg": "*All of a sudden*, it rained."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: sail · wave · pose · breathtaking · speechless · meanwhile. Usa cada una una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The boat will",
+					"after": "across the harbor.",
+					"answer": "sail"
+				},
+				{
+					"before": "I can’t say anything. I am",
+					"after": ".",
+					"answer": "speechless"
+				},
+				{
+					"before": "The view is",
+					"after": ".",
+					"answer": "breathtaking"
+				},
+				{
+					"before": "Please",
+					"after": "for a photo, everybody!",
+					"answer": "pose"
+				},
+				{
+					"before": "Ana was in line.",
+					"after": ", Tom was buying a postcard.",
+					"answer": "Meanwhile"
+				},
+				{
+					"before": "Grandma Rose likes to",
+					"after": "at the people on the boat.",
+					"answer": "wave"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: lo que aprendiste en los capítulos anteriores y en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "We walked ___ the bridge to the island. (across / into)",
+					"answer": "across"
+				},
+				{
+					"prompt": "He ___ hello to everybody. (said / told)",
+					"answer": "said"
+				},
+				{
+					"prompt": "My brother ___ the dishes every night. (do)",
+					"answer": "does"
+				},
+				{
+					"prompt": "Is this your phone? Yes, it’s ___. (I)",
+					"answer": "mine"
+				},
+				{
+					"prompt": "Did you ___ to have a dog? (use)",
+					"answer": "use"
+				},
+				{
+					"prompt": "It is the ___ building in the city. (tall)",
+					"answer": "tallest"
+				},
+				{
+					"prompt": "I have ___ been to Alaska. (never / ago)",
+					"answer": "never"
+				},
+				{
+					"prompt": "Yesterday we ___ at the beach. (was / were)",
+					"answer": "were"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My trip",
+			"intro": "Lee cómo Ana cuenta su viaje y escribe cinco frases con first, then, while, suddenly y in the end.",
+			"model": {
+				"by": "Ana",
+				"de": "First we went to Chicago, and I got a job.\nThen we visited Death Valley.\nWhile we were driving on Route 66, we met Mr. Ray.\nSuddenly the pancakes were black.\nIn the end, I have a lot of stories.",
+				"en": "Primero fuimos a Chicago y conseguí un trabajo. Luego visitamos Death Valley. Mientras manejábamos por la Ruta 66, conocimos a Mr. Ray. De repente los panqueques estaban negros. Al final tengo muchas historias."
+			},
+			"task": {
+				"title": "Your story",
+				"instruction": "Cinco frases sobre tu último viaje.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "First",
+						"after": ""
+					},
+					{
+						"before": "Then",
+						"after": ""
+					},
+					{
+						"before": "While I was",
+						"after": ""
+					},
+					{
+						"before": "Suddenly",
+						"after": ""
+					},
+					{
+						"before": "In the end",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "First we went to the beach. Then we ate fish. While I was swimming, my friend took photos. Suddenly it started to rain. In the end, we were happy."
+			},
+			"checklist": [
+				"un hecho terminado, pasado simple; el fondo, continuo con *was/were -ing* y *while*",
+				"*first, then, after that, suddenly, in the end*, cada una con coma",
+				"con una fecha (*last year, yesterday*), nunca el presente perfecto"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale tu último viaje de principio a fin. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Es la grabación del capítulo anterior: Elena vuelve de Seattle y le cuenta su viaje a su amigo Jack en una cafetería (no son Ana, Tom y Ben). Esta vez apunta lo que pasó, paso a paso."
+	},
+	"canDo": [
+		"Puedo elegir entre did, was doing y have done según lo que cuento",
+		"Puedo contar una historia con first, then, after that, suddenly e in the end",
+		"Puedo hablar de lo que pasó mientras otra cosa estaba pasando: while y when",
+		"Puedo leer una página de un diario de viaje: quién, cuándo, cuánto y qué pasó"
+	]
+}

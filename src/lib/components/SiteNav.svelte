@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { stripLang } from '$lib/i18n/paths';
+	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME, onlyLang, stripLang } from '$lib/i18n/paths';
 	// The site's top bar: brand + main links. The landing page shows it in
 	// full. The course pages pass `compact`: a slim sticky bar — logo on the
 	// left, a Menu button on the right that drops the links down — which slips
@@ -25,9 +25,11 @@
 	import { openSignIn } from '$lib/state/signin.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
 	import { pins } from '$lib/state/pins.svelte';
+	import { englishHere, myCourses } from '$lib/state/courses.svelte';
 	import PageHelp from '$lib/components/PageHelp.svelte';
 	import LangSwitch from '$lib/components/LangSwitch.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
+	import CourseSwitch from '$lib/components/CourseSwitch.svelte';
 	import { openShare } from '$lib/state/sharePanel.svelte';
 	import { t } from '$lib/i18n/t';
 	import { lang } from '$lib/i18n/lang.svelte';
@@ -36,12 +38,13 @@
 		initWhatsNew();
 		// For the pin square beside the course button (pinnedSquare).
 		void pins.load();
+		void myCourses.load();
 	});
 
 	// `level`: inside the course, the sub-level on screen, for the language
 	// button's question (LangSwitch).
 	let {
-		courseHref,
+		courseHref: given,
 		compact = false,
 		level = null
 	}: { courseHref: string; compact?: boolean; level?: string | null } = $props();
@@ -49,6 +52,22 @@
 	// Inside the course "Open the course" would point at where you already are.
 	// (A /tr/ or /ar/ address is the same page.)
 	const bare = $derived(stripLang(page.url.pathname));
+	// Outside a course, the way in leads to the course the learner is on
+	// (state/courses), whichever one the page was built with.
+	const courseHref = $derived(
+		bare.startsWith('/course/') || bare === ENGLISH_HOME || myCourses.list.length < 2 || !myCourses.loaded ? given : myCourses.href
+	);
+	/** A page read in one language only (the English course): no language
+	 *  picker, and no German books. */
+	const oneLang = $derived(!!onlyLang(page.url.pathname));
+	/**
+	 * The page is the English course's, or a shared page while English is the
+	 * learner's course: the bar then leaves out what belongs to the German
+	 * course (its level check, its library) and its books are the English ones.
+	 */
+	const english = $derived(englishHere(page.url.pathname));
+	/** The course's own books. */
+	const booksHref = $derived(english ? `/es${ENGLISH_BOOKS_PATH}` : '/books');
 	const inCourse = $derived(bare === courseHref || bare.startsWith(`${courseHref}/`));
 
 	// The twelve levels used to be a menu here too; learners tapped them instead
@@ -151,7 +170,8 @@
 <svelte:window onkeydown={onWindowKey} onpointerdown={onWindowPointer} onscroll={compact ? onScroll : undefined} />
 
 {#snippet brand()}
-	<a class="brand" href="/">
+	<!-- Named here too: on a phone the words are hidden and only the mark is left. -->
+	<a class="brand" href="/" aria-label="Language Quiz">
 		<Logo tile size="1.75rem" />
 		<span>Language Quiz</span>
 	</a>
@@ -163,14 +183,14 @@
 	<!-- Three kinds of thing, three short groups: what you read on screen,
 	     what you print, what you play. A limited language lists only what
 	     exists in it (i18n/available), which is the books, so no heads. -->
-	{#if !lang.limited}
+	{#if !lang.limited && !english}
 		<a href="/words"><Icon name="words" size="1em" /> Word library</a>
 		<a href="/literature"><Icon name="feather" size="1em" /> Literature</a>
 		<a href="/german-faq"><Icon name="help" size="1em" /> German FAQ</a>
 		<p class="group-head">Print</p>
 	{/if}
-	<a href="/books"><Icon name="book" size="1em" /> {t('The books')}</a>
-	{#if !lang.limited}
+	<a href={booksHref}><Icon name="book" size="1em" /> {t('The books')}</a>
+	{#if !lang.limited && !english}
 		<a href="{courseHref}/worksheet"><Icon name="printer" size="1em" /> Printable sheets</a>
 		<a href="/charts"><Icon name="cards" size="1em" /> Grammar charts</a>
 		<!-- The games, story mode among them: there for whoever wants to play,
@@ -204,10 +224,13 @@
 <!-- "Your level": the word check (and later the placement test). A root link
      beside the levels, since it is how a learner finds which level is theirs. -->
 {#snippet levelCheckLink(icon = true)}
-	<a class="level-link" href="/level-check" aria-current={under('/level-check') ? 'page' : undefined}>
-		{#if icon}<Icon name="star" size="1em" />{/if}
-		{t('Your level')}
-	</a>
+	<!-- The word check is the German course's. -->
+	{#if !english}
+		<a class="level-link" href="/level-check" aria-current={under('/level-check') ? 'page' : undefined}>
+			{#if icon}<Icon name="star" size="1em" />{/if}
+			{t('Your level')}
+		</a>
+	{/if}
 {/snippet}
 
 <!-- The forum: its own item in the bar since every exercise feeds it, with
@@ -304,8 +327,8 @@
      most visitors come for the free books. On a phone the books button drops
      its icon, and on the tightest ones it is the icon alone. -->
 {#snippet cta(books = false)}
-	{#if books && bare !== '/books'}
-		<a class="bar-cta books" href="/books" aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
+	{#if books && bare !== booksHref && bare !== ENGLISH_HOME && !bare.startsWith(ENGLISH_BOOKS_PATH)}
+		<a class="bar-cta books" href={booksHref} aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
 	{/if}
 	{#if !inCourse}
 		<a class="bar-cta" href={courseHref}>{t('Open course app')}</a>
@@ -359,6 +382,7 @@
 				</a>
 			{/if}
 			<a href="/settings" rel="nofollow"><Icon name="settings" size="1em" /> {t('Settings')}</a>
+			<CourseSwitch row onpick={() => (open = false)} />
 			{#if !compact}{@render signIn(true)}{/if}
 			<!-- The slim bar has feedback, help and the language in it, except on
 			     a phone, where they are lines of this row (`phone`). -->
@@ -376,7 +400,7 @@
 			{#if compact}
 				<span class="phone">
 					<PageHelp topic={page.route.id} tone="row" />
-					<LangSwitch bar where="course" {level} />
+					{#if !oneLang}<LangSwitch bar where="course" {level} />{:else}<CourseSwitch />{/if}
 				</span>
 			{/if}
 		</div>
@@ -445,7 +469,7 @@
 				{/if}
 				<!-- The language, inside the course too: switching to one that does
 				     not explain this level asks first (LangSwitch). -->
-				<LangSwitch bar where="course" {level} />
+				{#if !oneLang}<LangSwitch bar where="course" {level} />{:else}<CourseSwitch />{/if}
 				<span class="hair" aria-hidden="true"></span>
 			</div>
 			{#if pins.items.length}
@@ -481,9 +505,8 @@
 			</nav>
 			<div class="bar-end">
 				<PageHelp topic={page.route.id} />
-				<!-- The language, from every page (the same picker as on the home
-				     photo, so not repeated there). -->
-				{#if bare !== '/'}<LangSwitch bar where="nav" />{/if}
+				<!-- My language and the course I am learning, from every page. -->
+				<CourseSwitch />
 				<div class="wide-end">
 					{@render pinnedSquare()}
 					{@render cta(true)}

@@ -61,9 +61,14 @@ const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
 const has = (es, n) => es.some((e) => e.name === n);
 const norm = (r) => (r ? r.replace(/^\/(ar|tr|uk|fr|es)(?=\/|$)/, '') || '/' : r);
 const pageGroup = (r) => { r = norm(r); if (!r) return null;
-  if (r.startsWith('/course/de_cert_a1/quiz/')) return '/quiz/*';
-  if (/^\/course\/de_cert_a1\/book2\/[A-C]\d\.\d$/.test(r)) return '/book2/<level> (reader)';
-  if (r.startsWith('/course/de_cert_a1/book2/')) return '/book2/<level>/<chapter>';
+  // The English course's pages get their own groups ("en /quiz/*"); the German ones keep the old names.
+  const m = r.match(/^\/course\/([^/]+)(\/.*)?$/);
+  if (m) { const c = m[1] === 'de_cert_a1' ? '' : m[1].slice(0, 2) + ' ', rest = m[2] ?? '';
+    if (rest.startsWith('/quiz/')) return c + '/quiz/*';
+    if (/^\/book2\/[A-C]\d\.\d$/.test(rest)) return c + '/book2/<level> (reader)';
+    if (rest.startsWith('/book2/')) return c + '/book2/<level>/<chapter>';
+    return c ? c + '/course' + rest.replace(/\/level\/.+/, '/level/<level>') : r; }
+  if (r.startsWith('/ingles/libros/')) return '/ingles/libros/<book>';
   if (r.startsWith('/books/')) return '/books/<book>';
   if (r.startsWith('/b/')) return '/b/<code>';
   if (r.startsWith('/forum/')) return '/forum/*';

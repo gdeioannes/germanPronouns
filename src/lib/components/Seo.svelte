@@ -10,6 +10,7 @@
 	import { page } from '$app/state';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { stripBidi } from '$lib/i18n/bidi';
+	import { courseLang } from '$lib/domain/learning';
 	import { INDEXED_LANGS, PREFIX_ROUTES, langIndexed, pathLang, withLang } from '$lib/i18n/paths';
 	import {
 		DEFAULT_IMAGE,
@@ -34,6 +35,7 @@
 		noindex = false,
 		lang: langProp,
 		alternates: alternatesProp,
+		only,
 		jsonLd = []
 	}: {
 		title: string;
@@ -52,16 +54,23 @@
 		 * hreflang pointing at a missing page does more harm than none.
 		 */
 		alternates?: Alternate[];
+		/**
+		 * The page exists in this one language (the English course is read in
+		 * Spanish): every address of it names the /es/ one as canonical, and it
+		 * has no twins. A course page finds this out by itself.
+		 */
+		only?: 'es';
 		jsonLd?: object[];
 	} = $props();
 
 	// The page's language is its address's; its own path carries the prefix.
 	const pre = $derived(pathLang(page.url.pathname));
-	const lang = $derived(langProp ?? pre ?? DEFAULT_LANG);
-	const here = $derived(withLang(pre, path));
+	const one = $derived(only ?? courseLang(page.params.courseId));
+	const lang = $derived(langProp ?? one ?? pre ?? DEFAULT_LANG);
+	const here = $derived(withLang(one ?? pre, path));
 	// A language still being translated builds its pages but keeps them out
 	// of search: they would show English under a French (or other) label.
-	const unready = $derived(!!pre && !langIndexed(pre));
+	const unready = $derived(!one && !!pre && !langIndexed(pre));
 	const hidden = $derived(noindex || unready);
 	// A level-bound page (a level, an exercise) has twins only for A1–A2.
 	const pageLevel = $derived(
@@ -75,7 +84,7 @@
 	);
 	const alternates = $derived<Alternate[]>(
 		alternatesProp ??
-			(twinned && !unready
+			(twinned && !unready && !one
 				? [{ lang: DEFAULT_LANG, path }, ...INDEXED_LANGS.map((l) => ({ lang: l, path: withLang(l, path) }))].filter(
 						(a) => a.lang !== lang
 					)

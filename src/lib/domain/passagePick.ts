@@ -35,10 +35,10 @@ export function pickQuestions(
 }
 
 /** A saved pick still fits a text of `total` questions. */
-export function validPick(pick: unknown, total: number): pick is number[] {
+export function validPick(pick: unknown, total: number, ask = PASSAGE_ASK): pick is number[] {
 	return (
 		Array.isArray(pick) &&
-		pick.length === Math.min(total, PASSAGE_ASK) &&
+		pick.length === Math.min(total, ask) &&
 		pick.every((i) => Number.isInteger(i) && i >= 0 && i < total) &&
 		new Set(pick).size === pick.length
 	);

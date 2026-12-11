@@ -2118,6 +2118,9 @@ export const TR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Geri dönmek için kaydettiklerin. Herhangi bir alıştırmada üstteki Sabitle'ye dokun; alıştırmanın tamamını ya da ekrandaki soruyu kaydet.",
 	"Unpinned.": "Sabitleme kaldırıldı.",
+	"{course} it is.": "{course} seçildi.",
+	"Your {course} pins": "{course} sabitlemelerin",
+	"{n} in {course}": "{course} kursunda {n}",
 	"Undo": "Geri al",
 	"Pinned again.": "Yeniden sabitlendi.",
 	"Nothing pinned yet": "Henüz sabitlenen bir şey yok",
@@ -3392,4 +3395,7 @@ export const TR: Record<string, string> = {
 		"Önce yıldızları seç.",
 	"Feedback":
 		"Geri bildirim",
+	"Text {n}": "Metin {n}",
+	"Text": "Metin",
+	"Slower": "Daha yavaş",
 };

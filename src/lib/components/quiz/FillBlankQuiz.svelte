@@ -32,6 +32,8 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
 	import GermanText from '../GermanText.svelte';
+	import { page } from '$app/state';
+	import { learning } from '$lib/domain/learning';
 	import { BLANK, canonicalGapAnswer, gapCount, matchesGaps } from '$lib/domain/answers';
 	import { filledSentence, fillBlankPool, revealedParts } from '$lib/domain/spoken';
 	import { answerTileIds, joinTiles, tileBank, type Tile } from '$lib/domain/tiles';
@@ -890,7 +892,7 @@
 		<div class="corner">
 			<HistoryDots {verdicts} />
 		<BookChip />
-		{#if step !== 2}
+		{#if step !== 2 && learning(page.params.courseId).code === 'de'}
 		<button
 			type="button"
 			class="word-help"

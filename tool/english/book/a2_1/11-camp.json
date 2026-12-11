@@ -1,0 +1,1548 @@
+{
+	"id": "camp",
+	"n": 11,
+	"title": "Make or do, say or tell",
+	"subtitle": "Make y do (dos «hacer»); say, tell, speak y talk (cuatro «decir» y «hablar»)",
+	"world": "A summer camp in Maine",
+	"accent": "sage",
+	"quiz": "en_a2_1_make_do",
+	"listenQuiz": "en_a2_1_listen_review",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "At camp · In the kitchen · Say it right",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_a2_1_hunt_bathroom",
+				"for": "Soap, towel, toothbrush",
+				"note": "Busca y toca cada cosa en el dibujo de un baño."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_say_tell",
+				"for": "Who makes breakfast?",
+				"note": "Frases como las del texto: elige say, tell, speak o talk."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_make_do",
+				"for": "Make or do",
+				"note": "Elige make o do en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_say_tell",
+				"for": "Say, tell, speak, talk",
+				"note": "Elige el verbo que va en cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_review",
+				"for": "Back from Seattle",
+				"note": "Una conversación entre dos amigos, con otra historia; apunta los datos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_make_do",
+				"for": "Exercises 1 to 3 · Make or do",
+				"note": "Más frases con make y do, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_say_tell",
+				"for": "Exercises 5 to 7 · Say or tell",
+				"note": "Más frases con say, tell, speak y talk."
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "At camp",
+				"note": "Habla con una IA: cuenta qué haces tú cada día en casa o en un viaje."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Repasa las palabras de las dos páginas con las tarjetas."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un campamento de verano, de su cocina y de decir las cosas. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At camp · en el campamento",
+				"items": [
+					{
+						"de": "counselor",
+						"en": "monitor, consejero",
+						"image": "enb_counselor"
+					},
+					{
+						"de": "camper",
+						"en": "campista",
+						"image": "enb_camper"
+					},
+					{
+						"de": "bunk bed",
+						"en": "litera",
+						"image": "enb_bunk_bed"
+					},
+					{
+						"de": "chore chart",
+						"en": "lista de tareas",
+						"image": "enb_chore_chart"
+					},
+					{
+						"de": "dining hall",
+						"en": "comedor",
+						"image": "enb_dining_hall"
+					},
+					{
+						"de": "flagpole",
+						"en": "asta de bandera",
+						"image": "enb_flagpole"
+					},
+					{
+						"de": "bulletin board",
+						"en": "tablón de anuncios",
+						"image": "pinnwand"
+					},
+					{
+						"de": "lantern",
+						"en": "linterna de gas, farol",
+						"image": "laterne"
+					},
+					{
+						"de": "hammock",
+						"en": "hamaca",
+						"image": "enb_hammock"
+					},
+					{
+						"de": "pine cone",
+						"en": "piña de pino",
+						"image": "enb_pine_cone"
+					}
+				]
+			},
+			{
+				"title": "In the kitchen · en la cocina",
+				"items": [
+					{
+						"de": "frying pan",
+						"en": "sartén",
+						"image": "enb_frying_pan"
+					},
+					{
+						"de": "kettle",
+						"en": "tetera, olla para hervir",
+						"image": "enb_kettle"
+					},
+					{
+						"de": "spatula",
+						"en": "espátula",
+						"image": "enb_spatula"
+					},
+					{
+						"de": "batter",
+						"en": "masa líquida"
+					},
+					{
+						"de": "sponge",
+						"en": "esponja",
+						"image": "enb_sponge"
+					},
+					{
+						"de": "dish soap",
+						"en": "jabón para platos",
+						"image": "enb_dish_soap"
+					},
+					{
+						"de": "dish towel",
+						"en": "paño de cocina",
+						"image": "enb_dish_towel"
+					},
+					{
+						"de": "oven mitt",
+						"en": "guante de horno",
+						"image": "enb_oven_mitt"
+					},
+					{
+						"de": "mess",
+						"en": "desorden, lío"
+					},
+					{
+						"de": "crumb",
+						"en": "migaja",
+						"image": "enb_crumb"
+					}
+				]
+			},
+			{
+				"title": "Say it right · cómo se dice",
+				"items": [
+					{
+						"de": "truth",
+						"en": "verdad"
+					},
+					{
+						"de": "lie",
+						"en": "mentira"
+					},
+					{
+						"de": "joke",
+						"en": "chiste"
+					},
+					{
+						"de": "secret",
+						"en": "secreto"
+					},
+					{
+						"de": "promise",
+						"en": "promesa"
+					},
+					{
+						"de": "news",
+						"en": "noticias"
+					},
+					{
+						"de": "accent",
+						"en": "acento"
+					},
+					{
+						"de": "complaint",
+						"en": "queja"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Make your bed. ",
+				"en": " Haz tu cama."
+			},
+			{
+				"de": "I do the dishes. ",
+				"en": " Yo lavo los platos."
+			},
+			{
+				"de": "Make breakfast. ",
+				"en": " Prepara el desayuno."
+			},
+			{
+				"de": "Don’t make a mess. ",
+				"en": " No hagas un desorden."
+			},
+			{
+				"de": "I made a mistake. ",
+				"en": " Cometí un error."
+			},
+			{
+				"de": "Do your best. ",
+				"en": " Haz lo mejor que puedas."
+			},
+			{
+				"de": "Say hello. ",
+				"en": " Di hola."
+			},
+			{
+				"de": "Tell me the truth. ",
+				"en": " Dime la verdad."
+			},
+			{
+				"de": "He told a joke. ",
+				"en": " Él contó un chiste."
+			},
+			{
+				"de": "She speaks Spanish. ",
+				"en": " Ella habla español."
+			},
+			{
+				"de": "Let’s talk. ",
+				"en": " Hablemos."
+			},
+			{
+				"de": "It is my turn. ",
+				"en": " Me toca a mí."
+			}
+		],
+		"more": "Also at camp · también en el campamento"
+	},
+	"opener": {
+		"photo": "b2en21_camp_opener",
+		"caption": "A summer camp by a lake in Maine.",
+		"questions": [
+			"Is there an island?",
+			"What color are the trees?",
+			"Are there any vans?"
+		],
+		"fact": "Maine tiene unos seis mil lagos y estanques, y muchos campamentos de verano están a la orilla de uno. Muchos niños de Estados Unidos pasan allí una o varias semanas de las vacaciones: duermen en cabañas, reman y ayudan en la cocina.",
+		"en": {
+			"caption": "Un campamento de verano junto a un lago de Maine.",
+			"questions": [
+				"¿Hay una isla?",
+				"¿De qué color son los árboles?",
+				"¿Hay camionetas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "island",
+				"x": 63,
+				"y": 8,
+				"en": "isla",
+				"image": "insel"
+			},
+			{
+				"de": "lake",
+				"x": 88,
+				"y": 18,
+				"side": "left",
+				"en": "lago",
+				"image": "see"
+			},
+			{
+				"de": "grass",
+				"x": 16,
+				"y": 21,
+				"en": "pasto, césped",
+				"image": "bk_rasen"
+			},
+			{
+				"de": "van",
+				"x": 39,
+				"y": 37,
+				"en": "camioneta",
+				"image": "enb_van"
+			},
+			{
+				"de": "field",
+				"x": 5,
+				"y": 47,
+				"en": "campo"
+			},
+			{
+				"de": "forest",
+				"x": 82,
+				"y": 48,
+				"side": "left",
+				"en": "bosque"
+			},
+			{
+				"de": "treetop",
+				"x": 58,
+				"y": 60,
+				"en": "copa de árbol"
+			},
+			{
+				"de": "shed",
+				"x": 15,
+				"y": 65,
+				"en": "cobertizo"
+			}
+		]
+	},
+	"reading": {
+		"title": "Who makes breakfast?",
+		"intro": "La clase de la señorita Grant pasa una semana en un campamento de verano en Maine, y Tom va como ayudante de cocina. En el tablón hay una lista de tareas.",
+		"photos": [
+			{
+				"photo": "b2en21_camp_read1",
+				"caption": "Canoes by a lake in Maine."
+			},
+			{
+				"photo": "b2en21_camp_read2",
+				"caption": "A lake in the mountains of Maine."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Good morning, everybody! Here is our chore chart. Ana, you make the beds."
+			},
+			{
+				"who": "Ana",
+				"de": "OK. I always make my bed."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Omar, you do the dishes. And Tom, you make breakfast."
+			},
+			{
+				"who": "Tom",
+				"de": "Great! I make the best pancakes in Maine."
+			},
+			{
+				"who": "Omar",
+				"de": "Please don’t make a mess in the kitchen, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "I never make a mess!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, the pancakes are black!"
+			},
+			{
+				"who": "Tom",
+				"de": "No, they are dark brown."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "What happened, Ana?"
+			},
+			{
+				"who": "Ana",
+				"de": "He said they are the best in Maine. I told him they are black."
+			},
+			{
+				"who": "Tom",
+				"de": "OK, OK. I made a mistake. I didn’t watch them for ten minutes."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Tell the truth next time, Tom. Now we make new pancakes."
+			},
+			{
+				"who": "Omar",
+				"de": "I do the dishes, and I speak to the cook. He has more flour."
+			},
+			{
+				"who": "Tom",
+				"de": "Thank you, Omar. This time I do it well."
+			}
+		],
+		"en": "Ms. Grant: ¡Buenos días a todos! Esta es nuestra lista de tareas. Ana, tú haces las camas. · Ana: Bien. Yo siempre hago mi cama. · Ms. Grant: Omar, tú lavas los platos. Y Tom, tú preparas el desayuno. · Tom: ¡Genial! Yo hago los mejores panqueques de Maine. · Omar: Por favor, Tom, no hagas un desorden en la cocina. · Tom: ¡Yo nunca hago desorden! · Ana: Tom, ¡los panqueques están negros! · Tom: No, son marrón oscuro. · Ms. Grant: Ana, ¿qué pasó, Ana? · Ana: Dijo que son los mejores de Maine. Yo le dije que están negros. · Tom: Bueno, bueno. Cometí un error. No los vigilé durante diez minutos. · Ms. Grant: La próxima vez di la verdad, Tom. Ahora hacemos panqueques nuevos. · Omar: Yo lavo los platos y hablo con el cocinero. Tiene más harina. · Tom: Gracias, Omar. Esta vez lo hago bien.",
+		"fact": "Los *pancakes* se comen con *maple syrup*, el jarabe de arce. Maine, en el noreste, es famoso por sus bosques, sus lagos y su langosta.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana makes the",
+						"options": [
+							"beds",
+							"pancakes"
+						],
+						"after": ".",
+						"answer": "beds"
+					},
+					{
+						"before": "Omar does the",
+						"options": [
+							"dishes",
+							"beds"
+						],
+						"after": ".",
+						"answer": "dishes"
+					},
+					{
+						"before": "Tom makes",
+						"options": [
+							"breakfast",
+							"lunch"
+						],
+						"after": ".",
+						"answer": "breakfast"
+					},
+					{
+						"before": "The pancakes are",
+						"options": [
+							"black",
+							"white"
+						],
+						"after": ".",
+						"answer": "black"
+					},
+					{
+						"before": "Tom didn’t watch the pancakes for",
+						"options": [
+							"ten minutes",
+							"one hour"
+						],
+						"after": ".",
+						"answer": "ten minutes"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who makes the beds?",
+						"answer": "Ana."
+					},
+					{
+						"prompt": "Who does the dishes?",
+						"answer": "Omar."
+					},
+					{
+						"prompt": "What does Tom make?",
+						"answer": "Breakfast."
+					},
+					{
+						"prompt": "What color are the pancakes?",
+						"answer": "Black."
+					},
+					{
+						"prompt": "Who says: Tell the truth?",
+						"answer": "Ms. Grant."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Make or do",
+			"subheading": "Dos verbos para «hacer»",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two verbs, two ideas",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"**make**",
+							"crear, preparar algo que antes no existía",
+							"make breakfast · make a bed · make coffee · make a plan · make a mistake · make a mess · make money · make friends · make a phone call · make noise · make a wish"
+						],
+						[
+							"**do**",
+							"una tarea o una actividad",
+							"do the dishes · do homework · do the laundry · do the shopping · do exercise · do your best · do a favor · do nothing"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Make + thing, do + task",
+					"head": [
+						"quién",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "makes"
+								},
+								{
+									"de": "breakfast."
+								}
+							],
+							"en": "Tom prepara el desayuno."
+						},
+						{
+							"cells": [
+								{
+									"de": "Omar"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "the dishes."
+								}
+							],
+							"en": "Omar lava los platos."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "made"
+								},
+								{
+									"de": "a mistake."
+								}
+							],
+							"en": "Cometí un error."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "our homework."
+								}
+							],
+							"en": "Hicimos la tarea."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Same Spanish, different English",
+					"rows": [
+						{
+							"a": "I *do* my homework.",
+							"b": "Hago la tarea."
+						},
+						{
+							"a": "I *make* a plan.",
+							"b": "Hago un plan."
+						},
+						{
+							"a": "I *make* a mistake.",
+							"b": "Cometo un error."
+						},
+						{
+							"a": "I *do* my best.",
+							"b": "Hago lo mejor que puedo."
+						}
+					],
+					"note": "El español usa **hacer** para todo. En inglés cada expresión tiene su verbo: hay que aprenderlas juntas."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Hacer la tarea» no es make",
+					"text": "Con *homework*, *the dishes* y *the laundry* se dice **do**: *I do my homework*, no *I make my homework*. Con *a mistake*, *a mess* y *a plan* se dice **make**: *I made a mistake*, no *I did a mistake*. El pasado de *make* es **made** y el de *do* es **did**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"make",
+							"do"
+						],
+						"after": "coffee every morning.",
+						"answer": "make"
+					},
+					{
+						"before": "We",
+						"options": [
+							"do",
+							"make"
+						],
+						"after": "the shopping on Saturday.",
+						"answer": "do"
+					},
+					{
+						"before": "Tom often",
+						"options": [
+							"makes",
+							"does"
+						],
+						"after": "mistakes.",
+						"answer": "makes"
+					},
+					{
+						"before": "Can you",
+						"options": [
+							"do",
+							"make"
+						],
+						"after": "me a favor?",
+						"answer": "do"
+					},
+					{
+						"before": "She",
+						"options": [
+							"does",
+							"makes"
+						],
+						"after": "the laundry on Monday.",
+						"answer": "does"
+					},
+					{
+						"before": "I want to",
+						"options": [
+							"make",
+							"do"
+						],
+						"after": "a plan.",
+						"answer": "make"
+					}
+				]
+			},
+			"fact": "*Do* también es el ayudante de las preguntas y de las negaciones: **Do you make breakfast? No, I don’t.** Ahí *do* no significa «hacer»: solo ayuda a formar la pregunta."
+		},
+		{
+			"heading": "Say, tell, speak, talk",
+			"subheading": "Cuatro verbos para «decir» y «hablar»",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Which one?",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "se usa con"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"**say**",
+							"las palabras que se dicen",
+							"say hello · say goodbye · say yes · say sorry"
+						],
+						[
+							"**tell**",
+							"una persona, una historia, la verdad",
+							"tell me · tell a story · tell the truth · tell a joke · tell a lie"
+						],
+						[
+							"**speak**",
+							"un idioma o una charla formal",
+							"speak English · speak Spanish · speak to the cook"
+						],
+						[
+							"**talk**",
+							"una charla entre personas",
+							"talk to a friend · talk about the weather"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Say + words, tell + person",
+					"head": [
+						"quién",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "said"
+								},
+								{
+									"de": "“hello.”"
+								}
+							],
+							"en": "Ella dijo «hola»."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "told"
+								},
+								{
+									"de": "me a joke."
+								}
+							],
+							"en": "Ben me contó un chiste."
+						},
+						{
+							"cells": [
+								{
+									"de": "Omar"
+								},
+								{
+									"de": "speaks"
+								},
+								{
+									"de": "Arabic and English."
+								}
+							],
+							"en": "Omar habla árabe e inglés."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "talked"
+								},
+								{
+									"de": "about the camp."
+								}
+							],
+							"en": "Hablamos del campamento."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Say or tell?",
+					"rows": [
+						{
+							"a": "He *said* hello.",
+							"b": "Dijo hola."
+						},
+						{
+							"a": "He *told* me the truth.",
+							"b": "Me dijo la verdad."
+						},
+						{
+							"a": "He *said* that he was tired.",
+							"b": "Dijo que estaba cansado."
+						},
+						{
+							"a": "He *told* me that he was tired.",
+							"b": "Me dijo que estaba cansado."
+						}
+					],
+					"note": "Con *say* no va la persona: *He said **to me***. Con *tell* va la persona enseguida: *He told **me***."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Me dijo» es told me, no said me",
+					"text": "En español «me dijo» siempre es igual. En inglés, **tell** lleva la persona (*He told me*) y **say** no (*He said hello*). *He said me* es un error. Y para los idiomas, **speak**: *We speak English in class*, no *We talk English*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Ana",
+						"options": [
+							"said",
+							"told"
+						],
+						"after": "“good morning.”",
+						"answer": "said"
+					},
+					{
+						"before": "Please",
+						"options": [
+							"tell",
+							"say"
+						],
+						"after": "me the news.",
+						"answer": "tell"
+					},
+					{
+						"before": "My grandfather",
+						"options": [
+							"speaks",
+							"says"
+						],
+						"after": "three languages.",
+						"answer": "speaks"
+					},
+					{
+						"before": "We",
+						"options": [
+							"talk",
+							"tell"
+						],
+						"after": "on the phone every day.",
+						"answer": "talk"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"told",
+							"said"
+						],
+						"after": "a joke.",
+						"answer": "told"
+					},
+					{
+						"before": "Don’t",
+						"options": [
+							"tell",
+							"say"
+						],
+						"after": "a lie.",
+						"answer": "tell"
+					}
+				]
+			},
+			"fact": "Para la hora, también se usa **tell**: *Can you tell the time?* significa «¿sabes decir la hora?». Y *say* sirve para leer algo en voz alta o citarlo: *The sign says: Drink water.*"
+		}
+	],
+	"document": {
+		"photo": "b2en21_camp_doc",
+		"caption": "A camp chore chart",
+		"intro": "La lista de tareas del campamento (inventada): cada día, cada persona tiene un trabajo distinto. Lee de izquierda a derecha: el día, la tarea y el nombre. Contesta.",
+		"fact": "En un campamento todos ayudan: los trabajos cambian cada día para que nadie haga siempre lo mismo. Esa regla se llama en inglés *taking turns*.",
+		"tasks": [
+			{
+				"title": "Who does it?",
+				"instruction": "Mira la lista y escribe el nombre.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "On Tuesday,",
+						"after": "does the dishes.",
+						"answer": "Tom"
+					},
+					{
+						"before": "On Wednesday,",
+						"after": "makes breakfast.",
+						"answer": "Omar"
+					},
+					{
+						"before": "On Thursday,",
+						"after": "makes the beds.",
+						"answer": "Omar"
+					},
+					{
+						"before": "On Monday,",
+						"after": "does the laundry.",
+						"answer": "Ms. Grant"
+					},
+					{
+						"before": "On Thursday,",
+						"after": "does the dishes.",
+						"answer": "Ana"
+					}
+				]
+			},
+			{
+				"title": "When?",
+				"instruction": "Rodea lo que dice la lista.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana makes breakfast on",
+						"options": [
+							"Tuesday",
+							"Wednesday"
+						],
+						"after": ".",
+						"answer": "Tuesday"
+					},
+					{
+						"before": "Tom does the laundry on",
+						"options": [
+							"Thursday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Omar does the dishes on",
+						"options": [
+							"Monday",
+							"Tuesday"
+						],
+						"after": ".",
+						"answer": "Monday"
+					},
+					{
+						"before": "Ms. Grant makes the beds on",
+						"options": [
+							"Tuesday",
+							"Thursday"
+						],
+						"after": ".",
+						"answer": "Tuesday"
+					},
+					{
+						"before": "Tom makes the beds on",
+						"options": [
+							"Wednesday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Wednesday"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Make or do?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Please",
+					"options": [
+						"make",
+						"do"
+					],
+					"after": "your bed.",
+					"answer": "make"
+				},
+				{
+					"before": "Omar",
+					"options": [
+						"does",
+						"makes"
+					],
+					"after": "the dishes.",
+					"answer": "does"
+				},
+				{
+					"before": "Don’t",
+					"options": [
+						"make",
+						"do"
+					],
+					"after": "a mess!",
+					"answer": "make"
+				},
+				{
+					"before": "I",
+					"options": [
+						"do",
+						"make"
+					],
+					"after": "my homework at night.",
+					"answer": "do"
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"makes",
+						"does"
+					],
+					"after": "a phone call.",
+					"answer": "makes"
+				},
+				{
+					"before": "We",
+					"options": [
+						"do",
+						"make"
+					],
+					"after": "exercise every day.",
+					"answer": "do"
+				},
+				{
+					"before": "She",
+					"options": [
+						"makes",
+						"does"
+					],
+					"after": "a lot of money.",
+					"answer": "makes"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Make"
+					],
+					"after": "your best!",
+					"answer": "Do"
+				}
+			]
+		},
+		{
+			"title": "Make, makes, do or does?",
+			"instruction": "Escribe make, makes, do o does.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My brother and I",
+					"after": "the laundry on Sunday.",
+					"answer": "do"
+				},
+				{
+					"before": "Tom",
+					"after": "lunch every day.",
+					"answer": "makes"
+				},
+				{
+					"before": "They",
+					"after": "a lot of noise.",
+					"answer": "make"
+				},
+				{
+					"before": "He",
+					"after": "the shopping.",
+					"answer": "does"
+				},
+				{
+					"before": "We",
+					"after": "friends easily.",
+					"answer": "make"
+				},
+				{
+					"before": "I",
+					"after": "nothing on Sunday.",
+					"answer": "do"
+				},
+				{
+					"before": "She",
+					"after": "a wish.",
+					"answer": "makes"
+				},
+				{
+					"before": "Ana",
+					"after": "a favor for Omar.",
+					"answer": "does"
+				}
+			]
+		},
+		{
+			"title": "Make or do?",
+			"instruction": "Escribe cada palabra en la columna del verbo que va con ella.",
+			"kind": "sort",
+			"columns": [
+				"make …",
+				"do …"
+			],
+			"words": [
+				"breakfast",
+				"homework",
+				"a mistake",
+				"the dishes",
+				"a plan",
+				"exercise",
+				"a mess"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Back from Seattle",
+			"instruction": "Escucha la grabación del código: es otra historia. Elena vuelve de Seattle y se lo cuenta a Jack (no son Ana, Tom y Omar). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Elena made a big ...: she left her wallet.",
+					"answer": "mistake"
+				},
+				{
+					"prompt": "Jack did the ... last weekend.",
+					"answer": "laundry"
+				},
+				{
+					"prompt": "Jack made ...",
+					"answer": "soup"
+				},
+				{
+					"prompt": "The woman told Elena she saw the wallet on a ...",
+					"answer": "table"
+				},
+				{
+					"prompt": "Elena says: Tell him to ...",
+					"answer": "go"
+				},
+				{
+					"prompt": "On the last day it was ... and fifty-five degrees.",
+					"answer": "sunny"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Which verb?",
+			"instruction": "Une cada verbo con lo que va con él.",
+			"kind": "match",
+			"left": [
+				"tell",
+				"say",
+				"speak",
+				"talk",
+				"make",
+				"do"
+			],
+			"right": [
+				"a mistake",
+				"the dishes",
+				"about the weather",
+				"Spanish",
+				"hello",
+				"the truth"
+			],
+			"answers": [
+				5,
+				4,
+				3,
+				2,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Say or tell?",
+			"instruction": "Escribe said, told, tell, speaks o talk (algunas se usan más de una vez).",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana",
+					"after": "hello to everybody.",
+					"answer": "said"
+				},
+				{
+					"before": "My dad",
+					"after": "me a story last night.",
+					"answer": "told"
+				},
+				{
+					"before": "She",
+					"after": "that she was tired.",
+					"answer": "said"
+				},
+				{
+					"before": "Please",
+					"after": "me the truth.",
+					"answer": "tell"
+				},
+				{
+					"before": "He",
+					"after": "goodbye and left.",
+					"answer": "said"
+				},
+				{
+					"before": "Can you",
+					"after": "me the time?",
+					"answer": "tell"
+				},
+				{
+					"before": "Omar",
+					"after": "Arabic and English.",
+					"answer": "speaks"
+				},
+				{
+					"before": "We",
+					"after": "about the weather.",
+					"answer": "talk"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I did a mistake.",
+					"answer": "I made a mistake."
+				},
+				{
+					"prompt": "She made her homework.",
+					"answer": "She did her homework."
+				},
+				{
+					"prompt": "He said me the truth.",
+					"answer": "He told me the truth."
+				},
+				{
+					"prompt": "I told hello to Ana.",
+					"answer": "I said hello to Ana."
+				},
+				{
+					"prompt": "We talk English in class.",
+					"answer": "We speak English in class."
+				},
+				{
+					"prompt": "Tom makes the dishes.",
+					"answer": "Tom does the dishes."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Chores · tareas",
+				"items": [
+					{
+						"de": "sweep",
+						"en": "barrer",
+						"eg": "Omar *sweeps* the floor."
+					},
+					{
+						"de": "scrub",
+						"en": "fregar",
+						"eg": "I *scrub* the pot."
+					},
+					{
+						"de": "wipe",
+						"en": "limpiar con un trapo",
+						"eg": "Please *wipe* the table."
+					},
+					{
+						"de": "fold",
+						"en": "doblar",
+						"eg": "Ana *folds* the towels."
+					},
+					{
+						"de": "hang up",
+						"en": "colgar",
+						"eg": "*Hang up* your jacket."
+					},
+					{
+						"de": "stir",
+						"en": "revolver",
+						"eg": "*Stir* the batter."
+					},
+					{
+						"de": "flip",
+						"en": "voltear",
+						"eg": "*Flip* the pancake now!"
+					}
+				]
+			},
+			{
+				"title": "People · personas",
+				"items": [
+					{
+						"de": "lazy",
+						"en": "perezoso",
+						"eg": "He is not *lazy*."
+					},
+					{
+						"de": "helpful",
+						"en": "servicial",
+						"eg": "Omar is very *helpful*."
+					},
+					{
+						"de": "fair",
+						"en": "justo",
+						"eg": "The chart is *fair*."
+					},
+					{
+						"de": "homesick",
+						"en": "con nostalgia de casa",
+						"eg": "A new camper is *homesick*."
+					},
+					{
+						"de": "sore",
+						"en": "dolorido",
+						"eg": "My arms are *sore*."
+					},
+					{
+						"de": "cheerful",
+						"en": "alegre",
+						"eg": "The cook is *cheerful*."
+					}
+				]
+			},
+			{
+				"title": "Small phrases · frases útiles",
+				"items": [
+					{
+						"de": "take turns",
+						"en": "turnarse",
+						"eg": "We *take turns*."
+					},
+					{
+						"de": "in charge",
+						"en": "a cargo",
+						"eg": "Ms. Grant is *in charge*."
+					},
+					{
+						"de": "on duty",
+						"en": "de turno",
+						"eg": "Who is *on duty* today?"
+					},
+					{
+						"de": "by hand",
+						"en": "a mano",
+						"eg": "We wash the pots *by hand*."
+					},
+					{
+						"de": "give it a try",
+						"en": "intentarlo",
+						"eg": "*Give it a try*!"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o la frase que falta: sweep · scrub · fold · stir · take turns · homesick. Usa cada una una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "the floor after lunch.",
+					"answer": "sweep"
+				},
+				{
+					"before": "The pot is dirty. I have to",
+					"after": "it.",
+					"answer": "scrub"
+				},
+				{
+					"before": "My clothes are clean. I",
+					"after": "them.",
+					"answer": "fold"
+				},
+				{
+					"before": "Ana wants to",
+					"after": "the soup.",
+					"answer": "stir"
+				},
+				{
+					"before": "We have one bike. We",
+					"after": ".",
+					"answer": "take turns"
+				},
+				{
+					"before": "The boy is far from home. He is",
+					"after": ".",
+					"answer": "homesick"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: lo que aprendiste en los capítulos anteriores y en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "She ___ to live in Spain. (use)",
+					"answer": "used"
+				},
+				{
+					"prompt": "The blue bag is ___. (they)",
+					"answer": "theirs"
+				},
+				{
+					"prompt": "They played ___ in the park. (happy)",
+					"answer": "happily"
+				},
+				{
+					"prompt": "Which is the ___ month of the year? (short)",
+					"answer": "shortest"
+				},
+				{
+					"prompt": "Can you give ___ the salt? (I / me)",
+					"answer": "me"
+				},
+				{
+					"prompt": "They have worked here ___ six months. (for / since)",
+					"answer": "for"
+				},
+				{
+					"prompt": "I ___ a great movie last night. (see)",
+					"answer": "saw"
+				},
+				{
+					"prompt": "She was cooking ___ I called. (when / while)",
+					"answer": "when"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A week at camp",
+			"intro": "Lee cómo Omar cuenta su semana y escribe cinco frases con make, do, say y tell.",
+			"model": {
+				"by": "Omar",
+				"de": "At camp I make my bed every morning.\nI do the dishes on Monday.\nI made a new friend.\nI told him a joke.\nHe said, “That is funny!”",
+				"en": "En el campamento hago mi cama cada mañana. Lavo los platos el lunes. Hice un amigo nuevo. Le conté un chiste. Dijo: «¡Qué gracioso!»"
+			},
+			"task": {
+				"title": "Your day",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I make",
+						"after": ""
+					},
+					{
+						"before": "I do",
+						"after": ""
+					},
+					{
+						"before": "Yesterday I made",
+						"after": ""
+					},
+					{
+						"before": "My friend told me",
+						"after": ""
+					},
+					{
+						"before": "I speak",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I make coffee every morning. I do my homework at night. Yesterday I made a cake. My friend told me a funny story. I speak Spanish and English."
+			},
+			"checklist": [
+				"*make* para crear o preparar algo; *do* para una tarea: *make breakfast*, *do the dishes*",
+				"*say* con las palabras, *tell* con la persona: *he said hello*, *he told me*",
+				"*speak* con un idioma; *talk* para charlar: *speak English*, *talk to a friend*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale qué haces tú cada día y qué le dijiste a un amigo ayer. Usa make, do, say y tell. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Elena vuelve de Seattle y le cuenta su viaje a su amigo Jack en una cafetería (no son Ana, Tom y Omar). Escúchalo una vez entero y apunta los datos que dice."
+	},
+	"canDo": [
+		"Puedo elegir make o do: make breakfast, do the dishes, do my homework",
+		"Puedo decir cometí un error y no hagas un desorden: I made a mistake, don’t make a mess",
+		"Puedo elegir say, tell, speak o talk: he said hello, he told me, I speak English",
+		"Puedo leer una lista de tareas y saber quién hace qué cada día"
+	]
+}

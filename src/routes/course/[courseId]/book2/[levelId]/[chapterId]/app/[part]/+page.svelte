@@ -96,7 +96,7 @@
 	$effect(() => {
 		void storage.set(
 			BOOK_PLACE_KEY,
-			JSON.stringify({ level: data.level, chapter: data.chapter.id, n: data.chapter.n, title: data.chapter.title, part, at: Date.now() })
+			JSON.stringify({ ...(data.courseId === 'de_cert_a1' ? {} : { course: data.courseId }), level: data.level, chapter: data.chapter.id, n: data.chapter.n, title: data.chapter.title, part, at: Date.now() })
 		);
 		saveList({
 			label: pageTitle,
@@ -170,8 +170,8 @@
 
 <div class="page-body">
 	<header class="top">
-		<p class="eyebrow">{data.bookTitle} · {g(`Kapitel ${data.chapter.n}`, t('Chapter {n}', { n: data.chapter.n }))} · <span lang="de">{data.chapter.title}</span></p>
-		<h1 lang="de">{pageTitle}</h1>
+		<p class="eyebrow">{data.bookTitle} · {g(`Kapitel ${data.chapter.n}`, t('Chapter {n}', { n: data.chapter.n }))} · <span lang={data.learnLocale}>{data.chapter.title}</span></p>
+		<h1 lang={data.learnLocale}>{pageTitle}</h1>
 		<p class="sub">{g('Zu jeder Übung auf dieser Buchseite gibt es ein Quiz in der App. Fang an, wo du willst; vor und zurück bleiben auf dieser Seite.', t('Each exercise on this page of your book has its practice in the app. Start with any of them; inside, previous and next stay on this page.'))}</p>
 		<div class="progress" aria-label={g(`${doneCount} von ${quizzes.length} geschafft`, t('{done} of {n} done', { done: doneCount, n: quizzes.length }))}>
 			<span class="bar"><span style:width="{(doneCount / quizzes.length) * 100}%"></span></span>

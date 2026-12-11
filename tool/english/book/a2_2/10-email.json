@@ -1,0 +1,1524 @@
+{
+	"id": "email",
+	"n": 10,
+	"title": "Dear Ms. Lee",
+	"subtitle": "Las fórmulas de un correo (Dear…, I am writing to…, I look forward to hearing…) y los verbos con partícula: turn it off, look for, pick up",
+	"world": "An old office building in Chicago, Illinois",
+	"accent": "mustard",
+	"quiz": "en_a2_2_email",
+	"listenQuiz": "en_a2_2_listen_hotel",
+	"speakQuiz": "en_a2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The office, the email, the complaint",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_emails",
+				"for": "A broken lamp: two emails",
+				"note": "Otra queja por correo, con su respuesta: léela y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_email",
+				"for": "Dear Ms. Lee, I am writing to…",
+				"note": "Elige la fórmula correcta para saludar, explicar, pedir y despedirte."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_phrasal",
+				"for": "Turn it off, look for, pick up",
+				"note": "Elige el verbo con partícula y el lugar del pronombre."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_email",
+				"for": "The complaint email",
+				"note": "Más fórmulas de correo formal."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_email",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de fórmulas de correo."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_phrasal",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica de verbos con partícula."
+			},
+			{
+				"quiz": "en_a2_2_listen_hotel",
+				"for": "Listen again",
+				"note": "Es la misma llamada al hotel del capítulo 4: escúchala otra vez y apunta otros datos."
+			},
+			{
+				"quiz": "en_a2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla en voz alta: pide algo con cortesía y cuenta un problema."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una oficina, un correo y una queja. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the office · en la oficina",
+				"items": [
+					{
+						"de": "receptionist",
+						"en": "recepcionista",
+						"image": "enb_receptionist"
+					},
+					{
+						"de": "assistant",
+						"en": "asistente"
+					},
+					{
+						"de": "supervisor",
+						"en": "supervisor"
+					},
+					{
+						"de": "staff",
+						"en": "personal"
+					},
+					{
+						"de": "stapler",
+						"en": "engrapadora",
+						"image": "cpd_tacker"
+					},
+					{
+						"de": "scanner",
+						"en": "escáner",
+						"image": "enb_scanner"
+					},
+					{
+						"de": "paperclip",
+						"en": "clip",
+						"image": "enb_paperclip"
+					},
+					{
+						"de": "filing cabinet",
+						"en": "archivador",
+						"image": "aktenschrank"
+					},
+					{
+						"de": "conference room",
+						"en": "sala de reuniones",
+						"image": "enb_conference_room"
+					},
+					{
+						"de": "office supplies",
+						"en": "material de oficina"
+					}
+				]
+			},
+			{
+				"title": "The email · el correo",
+				"items": [
+					{
+						"de": "subject line",
+						"en": "asunto",
+						"image": "enb_subject_line"
+					},
+					{
+						"de": "attachment",
+						"en": "archivo adjunto",
+						"image": "enb_attachment"
+					},
+					{
+						"de": "inbox",
+						"en": "bandeja de entrada",
+						"image": "enb_inbox"
+					},
+					{
+						"de": "draft",
+						"en": "borrador"
+					},
+					{
+						"de": "greeting",
+						"en": "saludo"
+					},
+					{
+						"de": "spam",
+						"en": "correo basura"
+					},
+					{
+						"de": "link",
+						"en": "enlace"
+					},
+					{
+						"de": "password",
+						"en": "contraseña"
+					},
+					{
+						"de": "recipient",
+						"en": "destinatario"
+					}
+				]
+			},
+			{
+				"title": "The complaint · la queja",
+				"items": [
+					{
+						"de": "replacement",
+						"en": "reemplazo, pieza nueva"
+					},
+					{
+						"de": "warranty",
+						"en": "garantía",
+						"image": "enb_warranty"
+					},
+					{
+						"de": "customer service",
+						"en": "servicio al cliente"
+					},
+					{
+						"de": "apology",
+						"en": "disculpa"
+					},
+					{
+						"de": "order number",
+						"en": "número de pedido",
+						"image": "enb_order_number"
+					},
+					{
+						"de": "invoice",
+						"en": "factura",
+						"image": "rechnung"
+					},
+					{
+						"de": "shipment",
+						"en": "envío"
+					},
+					{
+						"de": "defect",
+						"en": "defecto"
+					},
+					{
+						"de": "solution",
+						"en": "solución"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Dear Ms. Lee,",
+				"en": "Estimada señora Lee:"
+			},
+			{
+				"de": "I am writing to ask about the order.",
+				"en": "Le escribo para preguntar por el pedido."
+			},
+			{
+				"de": "Please find the invoice attached.",
+				"en": "Le envío adjunta la factura."
+			},
+			{
+				"de": "Could you please send a replacement?",
+				"en": "¿Podría enviar un reemplazo, por favor?"
+			},
+			{
+				"de": "I look forward to hearing from you.",
+				"en": "Espero tener noticias suyas."
+			},
+			{
+				"de": "Sincerely, Sam Reed",
+				"en": "Atentamente, Sam Reed"
+			},
+			{
+				"de": "I get up at seven.",
+				"en": "Me levanto a las siete."
+			},
+			{
+				"de": "Turn it off, please.",
+				"en": "Apágalo, por favor."
+			},
+			{
+				"de": "I am looking for the order number.",
+				"en": "Busco el número de pedido."
+			},
+			{
+				"de": "A driver will pick it up on Friday.",
+				"en": "Un repartidor lo recogerá el viernes."
+			},
+			{
+				"de": "Put on your badge.",
+				"en": "Ponte la credencial."
+			},
+			{
+				"de": "I'll find out the answer.",
+				"en": "Voy a averiguar la respuesta."
+			}
+		],
+		"more": "Also in the office · también en la oficina"
+	},
+	"opener": {
+		"photo": "b2en22_email_opener",
+		"caption": "The lobby of an old office building.",
+		"questions": [
+			"Are there elevator doors on the left?",
+			"What color is the floor?",
+			"Are there flowers near the doors?"
+		],
+		"fact": "Es el vestíbulo de un edificio de oficinas de Chicago, terminado en 1888. En 1905 el arquitecto Frank Lloyd Wright renovó el vestíbulo. En el piso hay un mosaico, y los ascensores están a los dos lados.",
+		"en": {
+			"caption": "El vestíbulo de un edificio de oficinas antiguo.",
+			"questions": [
+				"¿Hay puertas de ascensor a la izquierda?",
+				"¿De qué color es el piso?",
+				"¿Hay flores cerca de las puertas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sconce",
+				"x": 55.5,
+				"y": 13.5,
+				"en": "lámpara de pared"
+			},
+			{
+				"de": "light fixture",
+				"x": 17.6,
+				"y": 16.2,
+				"en": "lámpara de techo"
+			},
+			{
+				"de": "exit sign",
+				"x": 11,
+				"y": 20.4,
+				"en": "letrero de salida"
+			},
+			{
+				"de": "orchid",
+				"x": 25.3,
+				"y": 22.3,
+				"en": "orquídea"
+			},
+			{
+				"de": "glass door",
+				"x": 10.5,
+				"y": 30,
+				"en": "puerta de vidrio"
+			},
+			{
+				"de": "elevator door",
+				"x": 66.5,
+				"y": 40,
+				"en": "puerta del ascensor"
+			},
+			{
+				"de": "decoration",
+				"x": 86,
+				"y": 24,
+				"side": "left",
+				"en": "adorno dorado"
+			},
+			{
+				"de": "mosaic",
+				"x": 50,
+				"y": 70,
+				"en": "mosaico"
+			}
+		]
+	},
+	"reading": {
+		"title": "A broken printer",
+		"intro": "Una mañana en la oficina de la señora Lee. Llega un paquete con una impresora nueva, pero está rota. Sam, su asistente, escribe una queja, y la señora Lee le enseña a hacerla bien.",
+		"photos": [
+			{
+				"photo": "b2en22_email_read1",
+				"caption": "Flowers and a ceiling light in the lobby."
+			},
+			{
+				"photo": "b2en22_email_read2",
+				"caption": "The revolving door at the entrance."
+			}
+		],
+		"lines": [
+			{
+				"who": "Rita",
+				"de": "Good morning, Ms. Lee. A package came for you."
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Thank you, Rita. Please put it on my desk."
+			},
+			{
+				"who": "Sam",
+				"de": "Is it the new printer? Let me turn it on."
+			},
+			{
+				"who": "Sam",
+				"de": "It doesn't work! And the box is broken."
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Look for the order number. It is on the invoice."
+			},
+			{
+				"who": "Sam",
+				"de": "I found it. I'll write to customer service: Your printer is terrible. Give me my money back."
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Wait, Sam. Don't send that. It is too rude."
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Start with Dear Sir or Madam. Then write: I am writing to complain about a printer."
+			},
+			{
+				"who": "Sam",
+				"de": "Could I add: Could you please send a replacement?"
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Yes. Attach a photo of the box. End with: I look forward to hearing from you."
+			},
+			{
+				"who": "Sam",
+				"de": "I sign with your name: Sincerely, Ms. Lee. Now I press send."
+			},
+			{
+				"who": "Rita",
+				"de": "Ms. Lee, the reply is in your inbox!"
+			},
+			{
+				"who": "Ms. Lee",
+				"de": "Dear Ms. Lee, we are very sorry. A driver will pick up the printer on Friday."
+			},
+			{
+				"who": "Sam",
+				"de": "And they will send a replacement! I will find out which day."
+			}
+		],
+		"en": "Rita: Buenos días, señora Lee. Llegó un paquete para usted. · Ms. Lee: Gracias, Rita. Póngalo en mi escritorio, por favor. · Sam: ¿Es la impresora nueva? La enciendo. · Sam: ¡No funciona! Y la caja está rota. · Ms. Lee: Busca el número de pedido. Está en la factura. · Sam: Lo encontré. Voy a escribir a servicio al cliente: Su impresora es terrible. Devuélvanme mi dinero. · Ms. Lee: Espera, Sam. No envíes eso. Es muy grosero. · Ms. Lee: Empieza con Dear Sir or Madam. Después escribe: Le escribo para quejarme de una impresora. · Sam: ¿Puedo añadir: ¿Podrían enviar un reemplazo, por favor? · Ms. Lee: Sí. Adjunta una foto de la caja. Termina con: Espero tener noticias suyas. · Sam: Firmo con su nombre: Atentamente, señora Lee. Ahora pulso enviar. · Rita: Señora Lee, ¡la respuesta está en su bandeja de entrada! · Ms. Lee: Estimada señora Lee: lo sentimos mucho. Un repartidor recogerá la impresora el viernes. · Sam: ¡Y enviarán un reemplazo! Voy a averiguar qué día.",
+		"fact": "En un correo formal en inglés es normal pedir perdón y dar las gracias. La queja es firme, pero educada: se dice qué pasó y qué se pide, y se evita el tono grosero.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The new printer",
+						"options": [
+							"doesn't work",
+							"is very old"
+						],
+						"after": ".",
+						"answer": "doesn't work"
+					},
+					{
+						"before": "The order number is on the",
+						"options": [
+							"invoice",
+							"desk"
+						],
+						"after": ".",
+						"answer": "invoice"
+					},
+					{
+						"before": "Sam wants to write a",
+						"options": [
+							"rude",
+							"polite"
+						],
+						"after": "message.",
+						"answer": "rude"
+					},
+					{
+						"before": "Ms. Lee says to attach a",
+						"options": [
+							"photo",
+							"ticket"
+						],
+						"after": "of the box.",
+						"answer": "photo"
+					},
+					{
+						"before": "The reply is in the",
+						"options": [
+							"inbox",
+							"box"
+						],
+						"after": ".",
+						"answer": "inbox"
+					},
+					{
+						"before": "A driver will pick up the printer on",
+						"options": [
+							"Friday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Rita, Sam o Ms. Lee.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who brings the package?",
+						"answer": "Rita"
+					},
+					{
+						"prompt": "Who writes the first message?",
+						"answer": "Sam"
+					},
+					{
+						"prompt": "Who says the message is too rude?",
+						"answer": "Ms. Lee"
+					},
+					{
+						"prompt": "Who says the reply is in the inbox?",
+						"answer": "Rita"
+					},
+					{
+						"prompt": "Who will find out the day?",
+						"answer": "Sam"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Dear Ms. Lee, I am writing to …",
+			"subheading": "Cuatro partes: saludo, motivo, petición y despedida",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Formal and informal",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "formal"
+						},
+						{
+							"text": "informal"
+						}
+					],
+					"rows": [
+						[
+							"saludo",
+							"Dear Ms. Lee, / Dear Sir or Madam,",
+							"Hi Sam,"
+						],
+						[
+							"motivo",
+							"I am writing to ask about…",
+							"I'm writing to ask about…"
+						],
+						[
+							"petición",
+							"Could you please send…?",
+							"Can you send…?"
+						],
+						[
+							"despedida",
+							"Sincerely, / Best regards,",
+							"Take care, / See you soon!"
+						]
+					],
+					"note": "Con una persona o empresa que no conoces, usa la columna formal. Con un amigo, la informal. *Ms.* se usa para cualquier mujer, y *Mr.* para un hombre; los dos llevan el apellido. Si no sabes a quién escribes: *Dear Sir or Madam,*."
+				},
+				{
+					"kind": "slots",
+					"title": "The parts of an email",
+					"head": [
+						"parte",
+						"fórmula",
+						"después"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "saludo"
+								},
+								{
+									"de": "Dear"
+								},
+								{
+									"de": "Ms. Lee,"
+								}
+							],
+							"en": "Estimada señora Lee:"
+						},
+						{
+							"cells": [
+								{
+									"de": "motivo"
+								},
+								{
+									"de": "I am writing to"
+								},
+								{
+									"de": "ask about the order."
+								}
+							],
+							"en": "Le escribo para preguntar por el pedido."
+						},
+						{
+							"cells": [
+								{
+									"de": "petición"
+								},
+								{
+									"de": "Could you please"
+								},
+								{
+									"de": "send a replacement?"
+								}
+							],
+							"en": "¿Podría enviar un reemplazo, por favor?"
+						},
+						{
+							"cells": [
+								{
+									"de": "cierre"
+								},
+								{
+									"de": "I look forward to"
+								},
+								{
+									"de": "hearing from you."
+								}
+							],
+							"en": "Espero tener noticias suyas."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Short and polite",
+					"rows": [
+						{
+							"a": "Thank you for your email.",
+							"b": "Gracias por su correo."
+						},
+						{
+							"a": "Please find the invoice attached.",
+							"b": "Le envío adjunta la factura."
+						},
+						{
+							"a": "Please let me know if you have any questions.",
+							"b": "Avíseme si tiene alguna pregunta."
+						},
+						{
+							"a": "I am sorry for the delay.",
+							"b": "Lamento el retraso."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Look forward to + -ing",
+					"text": "Después de *look forward to* va -ing, no el verbo base: **I look forward to hearing from you.** Mal: *I look forward to hear*. Aquí *to* es una preposición, no la partícula del verbo."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "To a store you do not know, start with",
+						"options": [
+							"Dear Sir or Madam,",
+							"Hi there,"
+						],
+						"after": "",
+						"answer": "Dear Sir or Madam,"
+					},
+					{
+						"before": "I am writing",
+						"options": [
+							"to ask",
+							"asking"
+						],
+						"after": "about your classes.",
+						"answer": "to ask"
+					},
+					{
+						"before": "I look forward to",
+						"options": [
+							"hearing",
+							"hear"
+						],
+						"after": "from you.",
+						"answer": "hearing"
+					},
+					{
+						"before": "Could you",
+						"options": [
+							"please send",
+							"please sending"
+						],
+						"after": "me the price?",
+						"answer": "please send"
+					},
+					{
+						"before": "At the end of a formal email, write",
+						"options": [
+							"Sincerely,",
+							"Take care!"
+						],
+						"after": "",
+						"answer": "Sincerely,"
+					},
+					{
+						"before": "Thank you",
+						"options": [
+							"for",
+							"to"
+						],
+						"after": "your email.",
+						"answer": "for"
+					}
+				]
+			},
+			"fact": "En un correo muy formal se suelen evitar las contracciones: *I am writing*, no *I'm writing*. Un correo corto y claro, con una sola petición, es más fácil de contestar."
+		},
+		{
+			"heading": "Turn it off, look for, pick up",
+			"subheading": "Un verbo con una palabrita (on, off, up, for) y un significado nuevo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Common phrasal verbs",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"get up",
+							"levantarse",
+							"I get up at seven."
+						],
+						[
+							"turn on / off",
+							"encender / apagar",
+							"Turn on the light."
+						],
+						[
+							"put on / take off",
+							"ponerse / quitarse",
+							"Put on your coat."
+						],
+						[
+							"look for",
+							"buscar",
+							"I look for my keys."
+						],
+						[
+							"pick up",
+							"recoger",
+							"Pick up the package."
+						],
+						[
+							"find out",
+							"averiguar",
+							"I'll find out the time."
+						]
+					],
+					"note": "La palabrita cambia el significado: *look at* es mirar y *look for* es buscar. Aprende cada verbo con una frase."
+				},
+				{
+					"kind": "pairs",
+					"title": "With a noun or with it",
+					"rows": [
+						{
+							"a": "Turn off the light. / Turn the light off.",
+							"b": "Apaga la luz."
+						},
+						{
+							"a": "Turn it off. (never: turn off it)",
+							"b": "Apágala."
+						},
+						{
+							"a": "Pick up the children. / Pick them up.",
+							"b": "Recoge a los niños. / Recógelos."
+						},
+						{
+							"a": "Look for your keys. / Look for them.",
+							"b": "Busca tus llaves. / Búscalas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con it, la partícula va al final",
+					"text": "Con un nombre puedes poner la partícula antes o después. Con un pronombre (*it, them, him, me*) va siempre en medio: **turn it off**, **pick them up**. Pero *look for* y *look at* (verbo + preposición) no se separan nunca: **look for it**, no *look it for*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Please turn",
+						"options": [
+							"it off",
+							"off it"
+						],
+						"after": ".",
+						"answer": "it off"
+					},
+					{
+						"before": "I get",
+						"options": [
+							"up",
+							"at"
+						],
+						"after": "at seven.",
+						"answer": "up"
+					},
+					{
+						"before": "I am looking",
+						"options": [
+							"for",
+							"at"
+						],
+						"after": "my keys. I can't find them.",
+						"answer": "for"
+					},
+					{
+						"before": "It is cold. Put",
+						"options": [
+							"on your coat",
+							"your coat off"
+						],
+						"after": ".",
+						"answer": "on your coat"
+					},
+					{
+						"before": "The boxes are here. Pick",
+						"options": [
+							"them up",
+							"up them"
+						],
+						"after": ", please.",
+						"answer": "them up"
+					},
+					{
+						"before": "I'll find",
+						"options": [
+							"out",
+							"in"
+						],
+						"after": "the time.",
+						"answer": "out"
+					}
+				]
+			},
+			"fact": "Los phrasal verbs son muy frecuentes en el inglés de todos los días. En un correo formal a veces se prefiere un verbo más largo (*find out* → *discover*), pero en la oficina oirás *turn off*, *pick up* y *find out* todo el tiempo."
+		}
+	],
+	"document": {
+		"photo": "b2en22_email_doc",
+		"caption": "An email of complaint",
+		"intro": "Un correo de queja, escrito por la señora Lee. El número de pedido es inventado. *Attached* significa «adjunto».",
+		"fact": "Una queja eficaz dice qué pasó, da el número de pedido, adjunta una prueba (una foto) y pide una solución concreta. Un correo educado casi siempre funciona mejor que uno furioso.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the email",
+				"instruction": "Lee el correo y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The order number is",
+						"after": ".",
+						"answer": "48213"
+					},
+					{
+						"before": "The printer came on",
+						"after": ".",
+						"answer": "Monday"
+					},
+					{
+						"before": "Ms. Lee attached a",
+						"after": "of the box.",
+						"answer": "photo"
+					},
+					{
+						"before": "She asks for a",
+						"after": ".",
+						"answer": "replacement"
+					},
+					{
+						"before": "She ends with",
+						"after": ".",
+						"answer": "Sincerely"
+					}
+				]
+			},
+			{
+				"title": "What does the email say?",
+				"instruction": "Rodea lo que dice el correo.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The email is to",
+						"options": [
+							"Customer Service",
+							"a friend"
+						],
+						"after": ".",
+						"answer": "Customer Service"
+					},
+					{
+						"before": "The printer",
+						"options": [
+							"does not work",
+							"is in the lobby"
+						],
+						"after": ".",
+						"answer": "does not work"
+					},
+					{
+						"before": "The box is",
+						"options": [
+							"broken",
+							"new"
+						],
+						"after": ".",
+						"answer": "broken"
+					},
+					{
+						"before": "The email starts with",
+						"options": [
+							"Dear Sir or Madam",
+							"Hi Sam"
+						],
+						"after": ".",
+						"answer": "Dear Sir or Madam"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Formal or informal?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "«Hi, Sam!» is",
+					"options": [
+						"informal",
+						"formal"
+					],
+					"after": ".",
+					"answer": "informal"
+				},
+				{
+					"before": "«Dear Mr. Brown,» is",
+					"options": [
+						"formal",
+						"informal"
+					],
+					"after": ".",
+					"answer": "formal"
+				},
+				{
+					"before": "«See you soon!» is",
+					"options": [
+						"informal",
+						"formal"
+					],
+					"after": ".",
+					"answer": "informal"
+				},
+				{
+					"before": "«I am writing to ask about the room» is",
+					"options": [
+						"formal",
+						"informal"
+					],
+					"after": ".",
+					"answer": "formal"
+				},
+				{
+					"before": "«Best regards,» is",
+					"options": [
+						"formal",
+						"informal"
+					],
+					"after": ".",
+					"answer": "formal"
+				},
+				{
+					"before": "«Take care!» is",
+					"options": [
+						"informal",
+						"formal"
+					],
+					"after": ".",
+					"answer": "informal"
+				},
+				{
+					"before": "«Please find the form attached» is",
+					"options": [
+						"formal",
+						"informal"
+					],
+					"after": ".",
+					"answer": "formal"
+				},
+				{
+					"before": "«Can you send the file?» is",
+					"options": [
+						"informal",
+						"formal"
+					],
+					"after": ".",
+					"answer": "informal"
+				}
+			]
+		},
+		{
+			"title": "Build the email",
+			"instruction": "Escribe la palabra que falta. Usa solo una palabra.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "Ms. Lee,",
+					"answer": "Dear"
+				},
+				{
+					"before": "I am writing",
+					"after": "complain about my order.",
+					"answer": "to"
+				},
+				{
+					"before": "I look forward",
+					"after": "hearing from you.",
+					"answer": "to"
+				},
+				{
+					"before": "Could you",
+					"after": "send me a replacement?",
+					"answer": "please"
+				},
+				{
+					"before": "Please let me",
+					"after": "if you have any questions.",
+					"answer": "know"
+				},
+				{
+					"before": "Best",
+					"after": ",",
+					"answer": "regards"
+				},
+				{
+					"before": "Please find the photo",
+					"after": ".",
+					"answer": "attached"
+				},
+				{
+					"before": "I am sorry",
+					"after": "the delay.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "What do you do?",
+			"instruction": "Une cada situación con lo que dices.",
+			"kind": "match",
+			"left": [
+				"It is dark in the room.",
+				"You are very hot in your coat.",
+				"The children are at school.",
+				"You can't find your keys.",
+				"The TV is too loud at night.",
+				"You do not know the time."
+			],
+			"right": [
+				"Turn it off.",
+				"Pick them up at three.",
+				"Turn on the light.",
+				"I'll find out.",
+				"Take it off.",
+				"I am looking for them."
+			],
+			"answers": [
+				2,
+				4,
+				1,
+				5,
+				0,
+				3
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "enb_pencil",
+					"label": "",
+					"answer": "a pencil"
+				},
+				{
+					"image": "enb_badge",
+					"label": "",
+					"answer": "a badge"
+				},
+				{
+					"image": "schreibtischlampe",
+					"label": "",
+					"answer": "a desk lamp"
+				},
+				{
+					"image": "cpd_laptop",
+					"label": "",
+					"answer": "a laptop"
+				},
+				{
+					"image": "cpd_brief",
+					"label": "",
+					"answer": "an envelope"
+				},
+				{
+					"image": "enb_tape_measure",
+					"label": "",
+					"answer": "a tape measure"
+				},
+				{
+					"image": "enb_trash_bag",
+					"label": "",
+					"answer": "a trash bag"
+				},
+				{
+					"image": "enb_rotary_phone",
+					"label": "",
+					"answer": "a phone"
+				}
+			]
+		},
+		{
+			"title": "Turn it off",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It is dark. Please turn",
+					"options": [
+						"on",
+						"off"
+					],
+					"after": "the light.",
+					"answer": "on"
+				},
+				{
+					"before": "It is hot. Take",
+					"options": [
+						"off",
+						"up"
+					],
+					"after": "your sweater.",
+					"answer": "off"
+				},
+				{
+					"before": "Tom is sad. I'll find",
+					"options": [
+						"out",
+						"in"
+					],
+					"after": "why.",
+					"answer": "out"
+				},
+				{
+					"before": "The box is on the floor. Pick",
+					"options": [
+						"up",
+						"off"
+					],
+					"after": "the box, please.",
+					"answer": "up"
+				},
+				{
+					"before": "Please put",
+					"options": [
+						"on",
+						"off"
+					],
+					"after": "your badge.",
+					"answer": "on"
+				},
+				{
+					"before": "Sam turns",
+					"options": [
+						"on",
+						"at"
+					],
+					"after": "the printer.",
+					"answer": "on"
+				}
+			]
+		},
+		{
+			"title": "A call to the front desk",
+			"instruction": "Es la misma llamada al hotel del capítulo 4, otra vez: escucha la grabación del código y contesta otras preguntas. Escribe la palabra o el número que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The place for coffee in the lobby opens at five-___.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "Mr. Reed wants a taxi at six-___.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "The trip to the airport takes about ___ minutes.",
+					"answer": "forty"
+				},
+				{
+					"prompt": "The thing that does not work is the air ___.",
+					"answer": "conditioner"
+				},
+				{
+					"prompt": "Mr. Reed wants to pay by credit ___.",
+					"answer": "card"
+				},
+				{
+					"prompt": "At the end Maria says: Have a good ___.",
+					"answer": "evening"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I look forward to see you.",
+					"answer": "I look forward to seeing you."
+				},
+				{
+					"prompt": "Put on them, please.",
+					"answer": "Put them on, please."
+				},
+				{
+					"prompt": "Hi Sir or Madam,",
+					"answer": "Dear Sir or Madam,"
+				},
+				{
+					"prompt": "I am writing for complain.",
+					"answer": "I am writing to complain."
+				},
+				{
+					"prompt": "I am looking at my keys. I can't find them.",
+					"answer": "I am looking for my keys. I can't find them."
+				},
+				{
+					"prompt": "Please let me to know.",
+					"answer": "Please let me know."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "attach",
+						"en": "adjuntar",
+						"eg": "Please *attach* the photo."
+					},
+					{
+						"de": "forward",
+						"en": "reenviar",
+						"eg": "Please *forward* the email to Sam."
+					},
+					{
+						"de": "delete",
+						"en": "borrar",
+						"eg": "I will *delete* the old message."
+					},
+					{
+						"de": "upload",
+						"en": "subir un archivo",
+						"eg": "I will *upload* the form."
+					},
+					{
+						"de": "download",
+						"en": "descargar",
+						"eg": "You can *download* the invoice."
+					},
+					{
+						"de": "inform",
+						"en": "informar",
+						"eg": "I am writing to *inform* you."
+					},
+					{
+						"de": "print",
+						"en": "imprimir",
+						"eg": "I will *print* the form."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "urgent",
+						"en": "urgente",
+						"eg": "This is an *urgent* message."
+					},
+					{
+						"de": "impolite",
+						"en": "descortés",
+						"eg": "The first message is *impolite*."
+					},
+					{
+						"de": "disappointed",
+						"en": "decepcionado",
+						"eg": "I am *disappointed* with the printer."
+					},
+					{
+						"de": "professional",
+						"en": "profesional",
+						"eg": "The email sounds *professional*."
+					},
+					{
+						"de": "damaged",
+						"en": "dañado",
+						"eg": "The box was *damaged*."
+					},
+					{
+						"de": "angry",
+						"en": "enojado",
+						"eg": "Sam is *angry* about the printer."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "as soon as possible",
+						"en": "lo antes posible",
+						"eg": "Please reply *as soon as possible*."
+					},
+					{
+						"de": "unfortunately",
+						"en": "por desgracia",
+						"eg": "*Unfortunately*, it does not work."
+					},
+					{
+						"de": "in the meantime",
+						"en": "mientras tanto",
+						"eg": "*In the meantime*, please use the old printer."
+					},
+					{
+						"de": "for example",
+						"en": "por ejemplo",
+						"eg": "Use a polite word, *for example* please."
+					},
+					{
+						"de": "as well",
+						"en": "también, además",
+						"eg": "Please attach the invoice *as well*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una sola vez: attach · forward · urgent · impolite · unfortunately · in the meantime.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "a photo of the box.",
+					"answer": "attach"
+				},
+				{
+					"before": "Can you",
+					"after": "this email to Sam?",
+					"answer": "forward"
+				},
+				{
+					"before": "It is an",
+					"after": "problem. I need an answer today.",
+					"answer": "urgent"
+				},
+				{
+					"before": "Do not write that. It sounds",
+					"after": ".",
+					"answer": "impolite"
+				},
+				{
+					"before": "",
+					"after": ", the printer does not work.",
+					"answer": "Unfortunately"
+				},
+				{
+					"before": "The new printer comes on Friday.",
+					"after": ", use the old one.",
+					"answer": "In the meantime"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: will, should, mustn't, could, where, although, la pasiva y el pasado. En cuatro frases hay letras para ayudarte.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "It is cold. I think it ___ snow tomorrow.",
+					"answer": "will"
+				},
+				{
+					"prompt": "You look sick. You ___ see a doctor. (sh…)",
+					"answer": "should"
+				},
+				{
+					"prompt": "You ___ drive without a license. (mu…)",
+					"answer": "mustn't"
+				},
+				{
+					"prompt": "___ you help me, please? (Co…)",
+					"answer": "Could"
+				},
+				{
+					"prompt": "That is the building ___ Ms. Lee works.",
+					"answer": "where"
+				},
+				{
+					"prompt": "___ it rained, we went out. (Al…)",
+					"answer": "Although"
+				},
+				{
+					"prompt": "English ___ spoken here.",
+					"answer": "is"
+				},
+				{
+					"prompt": "The building ___ built in 1888.",
+					"answer": "was"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A short complaint",
+			"intro": "Lee el correo de Sam y escribe uno tuyo, de cinco frases, sobre algo que llegó roto o tarde (real o inventado).",
+			"model": {
+				"by": "Sam, to a store",
+				"de": "Dear Sir or Madam,\nI am writing to complain about a lamp.\nIt came on Monday, but it does not work.\nCould you please send a replacement?\nI look forward to hearing from you.",
+				"en": "Estimado señor o señora: Le escribo para quejarme de una lámpara. Llegó el lunes, pero no funciona. ¿Podría enviar un reemplazo, por favor? Espero tener noticias suyas."
+			},
+			"task": {
+				"title": "Your email",
+				"instruction": "Cinco frases: el saludo, el motivo, lo que pasó, la petición y la despedida.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear",
+						"after": ""
+					},
+					{
+						"before": "I am writing to",
+						"after": ""
+					},
+					{
+						"before": "It came on",
+						"after": ""
+					},
+					{
+						"before": "Could you please",
+						"after": ""
+					},
+					{
+						"before": "I look forward to",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Mr. Brown, I am writing to complain about a coat. It came on Friday, but it is too small. Could you please send a bigger one? I look forward to hearing from you."
+			},
+			"checklist": [
+				"saludo con *Dear* y despedida con *Sincerely* o *Best regards*",
+				"*I am writing to* + verbo; *I look forward to* + -ing",
+				"una petición con *Could you please…?*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de servicio al cliente: cuéntale que algo llegó roto, pide con cortesía un reemplazo y pregunta cuándo llegará. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Es la misma llamada al hotel que oíste en el capítulo 4, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta otras preguntas."
+	},
+	"canDo": [
+		"Puedo abrir y cerrar un correo formal: Dear Ms. Lee, … Sincerely",
+		"Puedo explicar el motivo y pedir con cortesía: I am writing to…, Could you please…?",
+		"Puedo usar verbos con partícula: turn it off, look for, pick them up",
+		"Puedo entender una queja por correo y qué pide"
+	]
+}

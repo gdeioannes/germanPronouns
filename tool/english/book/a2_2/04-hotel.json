@@ -1,0 +1,1611 @@
+{
+	"id": "hotel",
+	"n": 4,
+	"title": "Could you …?",
+	"subtitle": "Peticiones corteses con can, could, would you mind y may, y would: I'd like, I'd love to, I'd rather",
+	"world": "A hotel in New Orleans",
+	"accent": "blue",
+	"quiz": "en_a2_2_requests",
+	"listenQuiz": "en_a2_2_listen_hotel",
+	"speakQuiz": "en_a2_2_speak_contractions",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The front desk, the room, room service",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_listen_hotel",
+				"for": "A call to the front desk",
+				"note": "Este capítulo no tiene un texto aparte para el código: este ejercicio es de escuchar. Es otro hotel, con otras personas: escucha una llamada a la recepción y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_requests",
+				"for": "Polite requests",
+				"note": "Elige la forma más cortés para pedir algo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_would",
+				"for": "I'd like, I'd love to, I'd rather",
+				"note": "Completa frases con would y el verbo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_would",
+				"for": "The room service menu",
+				"note": "Más frases para pedir y elegir, como en un menú de hotel."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_requests",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de could, can, may y would you mind."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_would",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica de would."
+			},
+			{
+				"quiz": "en_a2_2_listen_hotel",
+				"for": "Listen again",
+				"note": "Es el hotel del señor Reed, no el de Ana y Tom: escucha las peticiones."
+			},
+			{
+				"quiz": "en_a2_2_speak_contractions",
+				"for": "Say it aloud",
+				"note": "Di en voz alta I'd like, I'd love to, I'd rather: la forma corta es la que se oye."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para la recepción de un hotel, para la habitación y para el servicio a la habitación, con algo de comida de Nueva Orleans. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "At the front desk · en la recepción",
+				"items": [
+					{
+						"de": "front desk",
+						"en": "recepción",
+						"image": "enb_front_desk"
+					},
+					{
+						"de": "check-in",
+						"en": "registro de llegada"
+					},
+					{
+						"de": "checkout",
+						"en": "salida del hotel"
+					},
+					{
+						"de": "key card",
+						"en": "tarjeta llave",
+						"image": "enb_key_card"
+					},
+					{
+						"de": "bellhop",
+						"en": "botones",
+						"image": "enb_bellhop"
+					},
+					{
+						"de": "wake-up call",
+						"en": "llamada para despertar",
+						"image": "enb_wake_up_call"
+					},
+					{
+						"de": "credit card",
+						"en": "tarjeta de crédito",
+						"image": "enb_credit_card"
+					},
+					{
+						"de": "suite",
+						"en": "suite",
+						"image": "enb_suite"
+					},
+					{
+						"de": "single room",
+						"en": "habitación individual",
+						"image": "enb_single_room"
+					},
+					{
+						"de": "double room",
+						"en": "habitación doble",
+						"image": "enb_double_room"
+					},
+					{
+						"de": "reservation",
+						"en": "reservación, reserva"
+					}
+				]
+			},
+			{
+				"title": "In the room · en la habitación",
+				"items": [
+					{
+						"de": "hair dryer",
+						"en": "secador de pelo",
+						"image": "enb_hair_dryer"
+					},
+					{
+						"de": "remote control",
+						"en": "control remoto",
+						"image": "enb_remote_control"
+					},
+					{
+						"de": "sheet",
+						"en": "sábana",
+						"image": "enb_sheet"
+					},
+					{
+						"de": "hanger",
+						"en": "gancho de ropa",
+						"image": "kleiderbuegel"
+					},
+					{
+						"de": "bathrobe",
+						"en": "bata de baño",
+						"image": "bademantel"
+					},
+					{
+						"de": "slippers",
+						"en": "pantuflas",
+						"image": "enb_slippers"
+					},
+					{
+						"de": "shampoo",
+						"en": "champú",
+						"image": "enb_shampoo"
+					},
+					{
+						"de": "minibar",
+						"en": "minibar",
+						"image": "enb_minibar"
+					},
+					{
+						"de": "iron",
+						"en": "plancha",
+						"image": "buegeleisen"
+					},
+					{
+						"de": "ironing board",
+						"en": "tabla de planchar",
+						"image": "buegelbrett"
+					},
+					{
+						"de": "ice machine",
+						"en": "máquina de hielo",
+						"image": "enb_ice_machine"
+					}
+				]
+			},
+			{
+				"title": "Room service · servicio a la habitación",
+				"items": [
+					{
+						"de": "room service",
+						"en": "servicio a la habitación",
+						"image": "enb_room_service"
+					},
+					{
+						"de": "crawfish",
+						"en": "langostino de río (cangrejo de río)",
+						"image": "enb_crawfish"
+					},
+					{
+						"de": "beignet",
+						"en": "beignet (masa frita)",
+						"image": "enb_beignet"
+					},
+					{
+						"de": "gumbo",
+						"en": "gumbo (guiso de Luisiana)",
+						"image": "enb_gumbo"
+					},
+					{
+						"de": "jambalaya",
+						"en": "jambalaya (arroz con carne o mariscos)",
+						"image": "enb_jambalaya"
+					},
+					{
+						"de": "po'boy",
+						"en": "po'boy (sándwich largo)",
+						"image": "enb_poboy"
+					},
+					{
+						"de": "powdered sugar",
+						"en": "azúcar glas",
+						"image": "enb_powdered_sugar"
+					},
+					{
+						"de": "bread pudding",
+						"en": "pudín de pan",
+						"image": "enb_bread_pudding"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Could I have a towel, please?",
+				"en": "¿Podría darme una toalla, por favor?"
+			},
+			{
+				"de": "Could you help me, please?",
+				"en": "¿Podría ayudarme, por favor?"
+			},
+			{
+				"de": "Can you call a taxi?",
+				"en": "¿Puedes llamar un taxi?"
+			},
+			{
+				"de": "Would you mind waiting a minute? · Not at all.",
+				"en": "¿Le importaría esperar un minuto? · Para nada."
+			},
+			{
+				"de": "May I pay by credit card?",
+				"en": "¿Puedo pagar con tarjeta de crédito?"
+			},
+			{
+				"de": "Could you say that again?",
+				"en": "¿Podría repetirlo?"
+			},
+			{
+				"de": "I'd like a double room.",
+				"en": "Quisiera una habitación doble."
+			},
+			{
+				"de": "I'd love to come! · I'd love to, but I can't.",
+				"en": "¡Me encantaría ir! · Me encantaría, pero no puedo."
+			},
+			{
+				"de": "I'd rather have a coffee.",
+				"en": "Prefiero un café."
+			},
+			{
+				"de": "Would you like some tea?",
+				"en": "¿Quieres té?"
+			},
+			{
+				"de": "Would you rather stay or go?",
+				"en": "¿Prefieres quedarte o irte?"
+			}
+		],
+		"more": "Also at the hotel · también en el hotel"
+	},
+	"opener": {
+		"photo": "b2en22_hotel_opener",
+		"caption": "Balconies with plants on a street in New Orleans.",
+		"questions": [
+			"Are there cars on the street?",
+			"Are there plants on the balconies?",
+			"Is the sky blue?"
+		],
+		"fact": "Nueva Orleans se fundó en 1718. En el Barrio Francés muchos balcones tienen barandas de hierro; los más elaborados son de hierro fundido y se hicieron a mediados del siglo XIX. En la foto, las banderas de la calle se ven muy pequeñas.",
+		"en": {
+			"caption": "Balcones con plantas en una calle de Nueva Orleans.",
+			"questions": [
+				"¿Hay carros en la calle?",
+				"¿Hay plantas en los balcones?",
+				"¿Está azul el cielo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "balcony",
+				"x": 67,
+				"y": 48,
+				"en": "balcón"
+			},
+			{
+				"de": "fern",
+				"x": 22,
+				"y": 47,
+				"en": "helecho"
+			},
+			{
+				"de": "hanging basket",
+				"x": 49,
+				"y": 34,
+				"en": "maceta colgante"
+			},
+			{
+				"de": "ceiling fan",
+				"x": 39,
+				"y": 26,
+				"en": "ventilador de techo"
+			},
+			{
+				"de": "ironwork",
+				"x": 45,
+				"y": 36.5,
+				"en": "herrería, hierro forjado"
+			},
+			{
+				"de": "flag",
+				"x": 56,
+				"y": 54,
+				"en": "bandera"
+			},
+			{
+				"de": "column",
+				"x": 47,
+				"y": 63,
+				"en": "columna"
+			},
+			{
+				"de": "car",
+				"x": 36,
+				"y": 84,
+				"en": "carro"
+			},
+			{
+				"de": "pole",
+				"x": 83.5,
+				"y": 64.5,
+				"side": "left",
+				"en": "poste"
+			},
+			{
+				"de": "sidewalk",
+				"x": 10,
+				"y": 86,
+				"en": "acera"
+			}
+		]
+	},
+	"reading": {
+		"title": "Twenty beignets",
+		"intro": "Ana y Tom llegan a un hotel de Nueva Orleans. Maria, la recepcionista, les da las llaves. Tom no está contento con su habitación y tiene hambre. *Beignet* se dice «beñé»: es una masa frita con azúcar.",
+		"photos": [
+			{
+				"photo": "b2en22_hotel_read1",
+				"caption": "A bed in a hotel room."
+			},
+			{
+				"photo": "b2en22_hotel_read2",
+				"caption": "Suitcases on an old luggage cart."
+			}
+		],
+		"lines": [
+			{
+				"who": "Maria",
+				"de": "Good evening! Welcome to the hotel. How can I help you?"
+			},
+			{
+				"who": "Ana",
+				"de": "Good evening. I have a reservation for two single rooms."
+			},
+			{
+				"who": "Maria",
+				"de": "Yes, Ana Morales and Tom. Here are your key cards. Rooms 112 and 114."
+			},
+			{
+				"who": "Tom",
+				"de": "112? That's next to the ice machine! Give me another room!"
+			},
+			{
+				"who": "Ana",
+				"de": "I'm sorry, Maria. Could we have a quiet room, please?"
+			},
+			{
+				"who": "Maria",
+				"de": "Certainly. Would you mind waiting five minutes?"
+			},
+			{
+				"who": "Tom",
+				"de": "Not at all. Maria, could I have a menu? I'd like some beignets."
+			},
+			{
+				"who": "Maria",
+				"de": "The kitchen is closed, but we have room service until midnight."
+			},
+			{
+				"who": "Tom",
+				"de": "Room service! I'd love that. Could I have twenty beignets, please?"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom! Twenty?"
+			},
+			{
+				"who": "Maria",
+				"de": "Would you like powdered sugar on them?"
+			},
+			{
+				"who": "Tom",
+				"de": "I'd love that!"
+			},
+			{
+				"who": "Ana",
+				"de": "I'd rather have a tea in my room, please."
+			},
+			{
+				"who": "Maria",
+				"de": "Of course. Your new rooms are 214 and 216. Enjoy your stay!"
+			}
+		],
+		"en": "Maria: ¡Buenas noches! Bienvenidos al hotel. ¿En qué puedo ayudarlos? · Ana: Buenas noches. Tengo una reservación para dos habitaciones individuales. · Maria: Sí, Ana Morales y Tom. Aquí están sus tarjetas llave. Habitaciones 112 y 114. · Tom: ¿112? ¡Está al lado de la máquina de hielo! ¡Deme otra habitación! · Ana: Lo siento, Maria. ¿Podríamos tener una habitación tranquila, por favor? · Maria: Por supuesto. ¿Les importaría esperar cinco minutos? · Tom: Para nada. Maria, ¿podría darme un menú? Quisiera unos beignets. · Maria: La cocina está cerrada, pero tenemos servicio a la habitación hasta la medianoche. · Tom: ¡Servicio a la habitación! Me encantaría. ¿Podría pedir veinte beignets, por favor? · Ana: ¡Tom! ¿Veinte? · Maria: ¿Quiere azúcar glas encima? · Tom: ¡Me encantaría! · Ana: Yo prefiero un té en mi habitación, por favor. · Maria: Claro. Sus nuevas habitaciones son la 214 y la 216. ¡Disfruten su estancia!",
+		"fact": "En los hoteles de Estados Unidos es costumbre dejar una propina al botones que sube las maletas y a la persona que limpia la habitación.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana has a reservation for two",
+						"options": [
+							"single rooms",
+							"double rooms"
+						],
+						"after": ".",
+						"answer": "single rooms"
+					},
+					{
+						"before": "The first rooms are 112 and",
+						"options": [
+							"114",
+							"124"
+						],
+						"after": ".",
+						"answer": "114"
+					},
+					{
+						"before": "Room 112 is next to the",
+						"options": [
+							"ice machine",
+							"elevator"
+						],
+						"after": ".",
+						"answer": "ice machine"
+					},
+					{
+						"before": "Maria asks them to wait",
+						"options": [
+							"five minutes",
+							"an hour"
+						],
+						"after": ".",
+						"answer": "five minutes"
+					},
+					{
+						"before": "Tom asks for",
+						"options": [
+							"twenty",
+							"two"
+						],
+						"after": "beignets.",
+						"answer": "twenty"
+					},
+					{
+						"before": "Ana would like a",
+						"options": [
+							"tea",
+							"coffee"
+						],
+						"after": "in her room.",
+						"answer": "tea"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Maria.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who says \"Give me another room!\"?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says \"I'm sorry\"?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says \"Would you mind waiting five minutes?\"?",
+						"answer": "Maria"
+					},
+					{
+						"prompt": "Who loves powdered sugar?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who would rather have a tea?",
+						"answer": "Ana"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Polite requests",
+			"subheading": "Para pedir algo con educación: can, could, may y would you mind",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Asking for things",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "respuesta"
+						}
+					],
+					"rows": [
+						[
+							"**Can** I / you",
+							"Can I have a towel? · Can you help me?",
+							"Sure. · Of course."
+						],
+						[
+							"**Could** I / you (más cortés)",
+							"Could I have a towel? · Could you help me?",
+							"Certainly. · Of course."
+						],
+						[
+							"**May** I (formal)",
+							"May I pay by credit card?",
+							"Yes, of course."
+						],
+						[
+							"**Would you mind** + -ing",
+							"Would you mind waiting?",
+							"Not at all."
+						]
+					],
+					"note": "*Could* y *would you mind* son más corteses que *can*. Con todas, *please* ayuda."
+				},
+				{
+					"kind": "slots",
+					"title": "Could I… ? Could you… ?",
+					"head": [
+						"could",
+						"quién",
+						"resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Could"
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "have a menu, please?"
+								}
+							],
+							"en": "¿Podría darme un menú, por favor?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Could"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "say that again?"
+								}
+							],
+							"en": "¿Podría repetirlo?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Could"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "have a quiet room?"
+								}
+							],
+							"en": "¿Podríamos tener una habitación tranquila?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Yes or no?",
+					"rows": [
+						{
+							"a": "Could you help me? – Certainly.",
+							"b": "¿Podría ayudarme? – Por supuesto."
+						},
+						{
+							"a": "Would you mind waiting? – Not at all.",
+							"b": "¿Le importaría esperar? – Para nada. (o sea: sí, espero)"
+						},
+						{
+							"a": "May I pay by card? – I'm sorry, you can't.",
+							"b": "¿Puedo pagar con tarjeta? – Lo siento, no."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Would you mind + -ing",
+					"text": "Después de *would you mind* va el verbo con -ing: mal *Would you mind to wait?*; bien **Would you mind waiting?** Y la respuesta «claro que no me importa» es **Not at all**. Si dices *Yes*, quieres decir que sí te molesta."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Could",
+							"Am"
+						],
+						"after": "I have a towel, please?",
+						"answer": "Could"
+					},
+					{
+						"before": "Would you mind",
+						"options": [
+							"opening",
+							"to open"
+						],
+						"after": "the window?",
+						"answer": "opening"
+					},
+					{
+						"before": "",
+						"options": [
+							"Could",
+							"Do"
+						],
+						"after": "you help me, please?",
+						"answer": "Could"
+					},
+					{
+						"before": "May I",
+						"options": [
+							"pay",
+							"paying"
+						],
+						"after": "by credit card?",
+						"answer": "pay"
+					},
+					{
+						"before": "Would you mind waiting? –",
+						"options": [
+							"Not at all.",
+							"Yes, of course."
+						],
+						"after": "",
+						"answer": "Not at all."
+					},
+					{
+						"before": "The most polite is:",
+						"options": [
+							"Give me a menu.",
+							"Could I have a menu, please?"
+						],
+						"after": "",
+						"answer": "Could I have a menu, please?"
+					}
+				]
+			},
+			"fact": "En la conversación, *could you* se junta y suena casi «cúdyu»; *would you* suena «uúdyu». Escucha cómo se juntan en el audio del capítulo."
+		},
+		{
+			"heading": "I'd like, I'd love to, I'd rather",
+			"subheading": "Would para pedir, ofrecer, aceptar y elegir con cortesía",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Would",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"I**'d like** + nombre",
+							"I'd like a double room.",
+							"quisiera"
+						],
+						[
+							"I**'d like to** + verbo",
+							"I'd like to pay now.",
+							"quisiera"
+						],
+						[
+							"**Would** you **like**…?",
+							"Would you like some tea?",
+							"¿quiere…?"
+						],
+						[
+							"I**'d love to**…",
+							"I'd love to come!",
+							"me encantaría"
+						],
+						[
+							"I**'d rather** + verbo",
+							"I'd rather have a coffee.",
+							"prefiero"
+						]
+					],
+					"note": "*I'd* es la forma corta de *I would*. Se junta con he, she, we, they: *she'd*, *we'd*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Say yes or no",
+					"rows": [
+						{
+							"a": "Would you like to come to dinner? – I'd love to!",
+							"b": "¿Quieres venir a cenar? – ¡Me encantaría!"
+						},
+						{
+							"a": "… – I'd love to, but I can't.",
+							"b": "… – Me encantaría, pero no puedo."
+						},
+						{
+							"a": "Would you rather have tea or coffee? – I'd rather have tea.",
+							"b": "¿Prefieres té o café? – Prefiero té."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "I'd rather",
+					"head": [
+						"quién",
+						"'d rather",
+						"verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "'d rather"
+								},
+								{
+									"de": "stay in."
+								}
+							],
+							"en": "Prefiero quedarme en casa."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "'d rather"
+								},
+								{
+									"de": "walk."
+								}
+							],
+							"en": "Ella prefiere caminar."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "'d rather not"
+								},
+								{
+									"de": "wait."
+								}
+							],
+							"en": "Preferimos no esperar."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin to después de rather",
+					"text": "*I'd rather* va con el verbo solo: mal *I'd rather to stay*; bien **I'd rather stay**. *I'd like* sí lleva *to* delante de un verbo: **I'd like to stay**. Y *Would you like…?* pregunta qué quieres; no es lo mismo que *Do you like…?*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I'd",
+						"options": [
+							"like",
+							"liking"
+						],
+						"after": "a double room, please.",
+						"answer": "like"
+					},
+					{
+						"before": "I'd",
+						"options": [
+							"love",
+							"loves"
+						],
+						"after": "to come, but I can't.",
+						"answer": "love"
+					},
+					{
+						"before": "I'd rather",
+						"options": [
+							"have",
+							"to have"
+						],
+						"after": "a coffee.",
+						"answer": "have"
+					},
+					{
+						"before": "",
+						"options": [
+							"Would",
+							"Are"
+						],
+						"after": "you like some tea?",
+						"answer": "Would"
+					},
+					{
+						"before": "I'd like",
+						"options": [
+							"to",
+							"for"
+						],
+						"after": "pay now.",
+						"answer": "to"
+					},
+					{
+						"before": "Would you rather have tea",
+						"options": [
+							"or",
+							"and"
+						],
+						"after": "coffee?",
+						"answer": "or"
+					}
+				]
+			},
+			"fact": "*I'd* se pronuncia «aid», igual que *I would*. Si ves *I'd* delante de *like*, *love* o *rather*, siempre es *would*."
+		}
+	],
+	"document": {
+		"photo": "b2en22_hotel_doc",
+		"caption": "A room service menu",
+		"intro": "El menú de servicio a la habitación de un hotel de Nueva Orleans. El hotel y los precios son inventados. *Fee* es «cargo».",
+		"fact": "El beignet, una masa frita con azúcar glas, es uno de los dulces más típicos de Nueva Orleans. El gumbo y el jambalaya también son platos típicos de Luisiana.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the menu",
+				"instruction": "Lee el menú y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The gumbo costs $",
+						"after": ".",
+						"answer": "14"
+					},
+					{
+						"before": "The beignets cost $",
+						"after": ".",
+						"answer": "8"
+					},
+					{
+						"before": "Breakfast is until",
+						"after": ".",
+						"answer": "11:00"
+					},
+					{
+						"before": "Call",
+						"after": "for room service.",
+						"answer": "5"
+					},
+					{
+						"before": "The tray fee is $",
+						"after": ".",
+						"answer": "3"
+					}
+				]
+			},
+			{
+				"title": "What does the menu say?",
+				"instruction": "Rodea lo que dice el menú.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The po'boy has",
+						"options": [
+							"shrimp",
+							"chicken"
+						],
+						"after": ".",
+						"answer": "shrimp"
+					},
+					{
+						"before": "The pancakes come with",
+						"options": [
+							"syrup",
+							"sugar"
+						],
+						"after": ".",
+						"answer": "syrup"
+					},
+					{
+						"before": "A coffee costs",
+						"options": [
+							"$4",
+							"$5"
+						],
+						"after": ".",
+						"answer": "$4"
+					},
+					{
+						"before": "They bring the tray in",
+						"options": [
+							"25 minutes",
+							"15 minutes"
+						],
+						"after": ".",
+						"answer": "25 minutes"
+					},
+					{
+						"before": "The bread pudding is a",
+						"options": [
+							"dessert",
+							"drink"
+						],
+						"after": ".",
+						"answer": "dessert"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Would you mind",
+					"options": [
+						"closing",
+						"to close"
+					],
+					"after": "the door?",
+					"answer": "closing"
+				},
+				{
+					"before": "",
+					"options": [
+						"Could",
+						"Are"
+					],
+					"after": "you tell me the time, please?",
+					"answer": "Could"
+				},
+				{
+					"before": "May I",
+					"options": [
+						"borrow",
+						"borrowing"
+					],
+					"after": "your pen?",
+					"answer": "borrow"
+				},
+				{
+					"before": "Would you mind",
+					"options": [
+						"calling",
+						"call"
+					],
+					"after": "a taxi?",
+					"answer": "calling"
+				},
+				{
+					"before": "Could you",
+					"options": [
+						"speak",
+						"speaking"
+					],
+					"after": "more slowly?",
+					"answer": "speak"
+				},
+				{
+					"before": "Can I",
+					"options": [
+						"have",
+						"having"
+					],
+					"after": "a coffee, please?",
+					"answer": "have"
+				},
+				{
+					"before": "Could I",
+					"options": [
+						"have",
+						"to have"
+					],
+					"after": "a double room?",
+					"answer": "have"
+				},
+				{
+					"before": "Would you mind",
+					"options": [
+						"taking",
+						"take"
+					],
+					"after": "a photo of us?",
+					"answer": "taking"
+				}
+			]
+		},
+		{
+			"title": "The right form of the verb",
+			"instruction": "Escribe la forma correcta del verbo que va entre paréntesis (a veces solo hace falta *to*).",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Would you mind",
+					"after": "the window? (open)",
+					"answer": "opening"
+				},
+				{
+					"before": "May I",
+					"after": "your phone? (borrow)",
+					"answer": "borrow"
+				},
+				{
+					"before": "Could you",
+					"after": "me a taxi? (call)",
+					"answer": "call"
+				},
+				{
+					"before": "Would you mind",
+					"after": "a photo? (take)",
+					"answer": "taking"
+				},
+				{
+					"before": "I'd like",
+					"after": "a coffee, please. (have)",
+					"answer": "to have"
+				},
+				{
+					"before": "I'd rather",
+					"after": "tea. (have)",
+					"answer": "have"
+				},
+				{
+					"before": "Would you like",
+					"after": "come with us? (to)",
+					"answer": "to"
+				}
+			]
+		},
+		{
+			"title": "Request and answer",
+			"instruction": "Une cada petición con la respuesta que mejor encaja.",
+			"kind": "match",
+			"left": [
+				"Could you help me, please?",
+				"Would you mind waiting a minute?",
+				"May I pay by credit card?",
+				"Would you like some tea?",
+				"Could you call a taxi?",
+				"Would you like to come to dinner?"
+			],
+			"right": [
+				"Of course. At what time?",
+				"I'd love some, thank you.",
+				"Not at all.",
+				"Certainly. What do you need?",
+				"Yes, of course.",
+				"I'd love to, but I can't."
+			],
+			"answers": [
+				3,
+				2,
+				4,
+				1,
+				0,
+				5
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "kleiderbuegel",
+					"label": "",
+					"answer": "a hanger"
+				},
+				{
+					"image": "bademantel",
+					"label": "",
+					"answer": "a bathrobe"
+				},
+				{
+					"image": "buegeleisen",
+					"label": "",
+					"answer": "an iron"
+				},
+				{
+					"image": "buegelbrett",
+					"label": "",
+					"answer": "an ironing board"
+				},
+				{
+					"image": "tablett",
+					"label": "",
+					"answer": "a tray"
+				},
+				{
+					"image": "gepaeckwagen",
+					"label": "",
+					"answer": "a luggage cart"
+				},
+				{
+					"image": "cpd_schluessel",
+					"label": "",
+					"answer": "a key"
+				},
+				{
+					"image": "cpd_telefon",
+					"label": "",
+					"answer": "a phone"
+				}
+			]
+		},
+		{
+			"title": "Would: which word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "We'd",
+					"options": [
+						"like",
+						"liking"
+					],
+					"after": "two single rooms, please.",
+					"answer": "like"
+				},
+				{
+					"before": "I'd rather",
+					"options": [
+						"stay",
+						"to stay"
+					],
+					"after": "at home tonight.",
+					"answer": "stay"
+				},
+				{
+					"before": "Ana would",
+					"options": [
+						"like",
+						"likes"
+					],
+					"after": "a tea in her room.",
+					"answer": "like"
+				},
+				{
+					"before": "She'd rather",
+					"options": [
+						"go",
+						"to go"
+					],
+					"after": "home.",
+					"answer": "go"
+				},
+				{
+					"before": "I'd rather",
+					"options": [
+						"take",
+						"taking"
+					],
+					"after": "a walk.",
+					"answer": "take"
+				},
+				{
+					"before": "",
+					"options": [
+						"Would",
+						"Do"
+					],
+					"after": "you like to see the view?",
+					"answer": "Would"
+				},
+				{
+					"before": "Tom would love",
+					"options": [
+						"to have",
+						"have"
+					],
+					"after": "more beignets.",
+					"answer": "to have"
+				},
+				{
+					"before": "They'd rather",
+					"options": [
+						"walk",
+						"to walk"
+					],
+					"after": "to the beach.",
+					"answer": "walk"
+				}
+			]
+		},
+		{
+			"title": "A call to the front desk",
+			"instruction": "Escucha la grabación del código. Es otro hotel, con otras personas: Maria, de la recepción, y el señor Reed, no Ana y Tom. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Mr. Reed's room number is three-___.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "A man will come in ___ minutes to repair the air conditioner.",
+					"answer": "ten"
+				},
+				{
+					"prompt": "Mr. Reed wants two more ___.",
+					"answer": "towels"
+				},
+				{
+					"prompt": "The wake-up call is at ___.",
+					"answer": "six"
+				},
+				{
+					"prompt": "He would rather have a coffee in the ___.",
+					"answer": "lobby"
+				},
+				{
+					"prompt": "His flight is at ___.",
+					"answer": "nine"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Would you mind to wait?",
+					"answer": "Would you mind waiting?"
+				},
+				{
+					"prompt": "Could you to help me?",
+					"answer": "Could you help me?"
+				},
+				{
+					"prompt": "I'd rather to stay home.",
+					"answer": "I'd rather stay home."
+				},
+				{
+					"prompt": "May I to pay by card?",
+					"answer": "May I pay by card?"
+				},
+				{
+					"prompt": "I'd like have a coffee.",
+					"answer": "I'd like to have a coffee."
+				},
+				{
+					"prompt": "Could you telling me the time?",
+					"answer": "Could you tell me the time?"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "apologize",
+						"en": "disculparse",
+						"eg": "Maria will *apologize* for the mistake."
+					},
+					{
+						"de": "complain",
+						"en": "quejarse",
+						"eg": "I want to *complain* about the noise."
+					},
+					{
+						"de": "repair",
+						"en": "reparar",
+						"eg": "A man will *repair* the air conditioner."
+					},
+					{
+						"de": "knock",
+						"en": "tocar a la puerta",
+						"eg": "Please *knock* before you enter."
+					},
+					{
+						"de": "disturb",
+						"en": "molestar, interrumpir",
+						"eg": "Please do not *disturb*."
+					},
+					{
+						"de": "unlock",
+						"en": "abrir (con llave)",
+						"eg": "The key card will *unlock* the door."
+					},
+					{
+						"de": "request",
+						"en": "pedir, solicitar",
+						"eg": "You can *request* more towels."
+					}
+				]
+			},
+			{
+				"title": "Describing and more · cómo es y más",
+				"items": [
+					{
+						"de": "comfortable",
+						"en": "cómodo",
+						"eg": "This bed is very *comfortable*."
+					},
+					{
+						"de": "spacious",
+						"en": "amplio",
+						"eg": "The suite is *spacious*."
+					},
+					{
+						"de": "rude",
+						"en": "grosero",
+						"eg": "He is not polite. He is *rude*."
+					},
+					{
+						"de": "included",
+						"en": "incluido",
+						"eg": "Breakfast is *included*."
+					},
+					{
+						"de": "extra",
+						"en": "adicional",
+						"eg": "Could I have an *extra* pillow?"
+					},
+					{
+						"de": "occupied",
+						"en": "ocupado",
+						"eg": "The room is *occupied*."
+					},
+					{
+						"de": "reserve",
+						"en": "reservar",
+						"eg": "I want to *reserve* a room for Friday."
+					}
+				]
+			},
+			{
+				"title": "Phrases · frases",
+				"items": [
+					{
+						"de": "Enjoy your stay!",
+						"en": "¡Disfrute su estancia!",
+						"eg": "Good night. *Enjoy your stay!*"
+					},
+					{
+						"de": "My pleasure",
+						"en": "con mucho gusto",
+						"eg": "Thank you! – *My pleasure*."
+					},
+					{
+						"de": "No problem",
+						"en": "no hay problema",
+						"eg": "Could you call a taxi? – *No problem*."
+					},
+					{
+						"de": "How can I help you?",
+						"en": "¿En qué puedo ayudarlo?",
+						"eg": "Good evening! *How can I help you?*"
+					},
+					{
+						"de": "Just a moment",
+						"en": "un momento",
+						"eg": "*Just a moment*, please."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: knock · complain · repair · apologize · comfortable · rude.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "before you enter the room.",
+					"answer": "knock"
+				},
+				{
+					"before": "I want to",
+					"after": "about the noise.",
+					"answer": "complain"
+				},
+				{
+					"before": "A man will",
+					"after": "the air conditioner.",
+					"answer": "repair"
+				},
+				{
+					"before": "Maria will",
+					"after": "for the mistake.",
+					"answer": "apologize"
+				},
+				{
+					"before": "This bed is very",
+					"after": ". I sleep well.",
+					"answer": "comfortable"
+				},
+				{
+					"before": "He never says please. He is",
+					"after": ".",
+					"answer": "rude"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores de este libro: will, going to, should, must y el cuerpo.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "You ___ run in the hospital. It is a rule.",
+					"answer": "mustn't"
+				},
+				{
+					"prompt": "Tomorrow is a holiday. I ___ work.",
+					"answer": "don't have to"
+				},
+				{
+					"prompt": "My feet ___. (hurt)",
+					"answer": "hurt"
+				},
+				{
+					"prompt": "Look at the clouds! It ___ rain.",
+					"answer": "is going to"
+				},
+				{
+					"prompt": "I think you ___ see a dentist.",
+					"answer": "should"
+				},
+				{
+					"prompt": "He has ___ stomachache.",
+					"answer": "a"
+				},
+				{
+					"prompt": "We sleep on a ___.",
+					"answer": "mattress"
+				},
+				{
+					"prompt": "Ana ___ to see a doctor last year. (have to)",
+					"answer": "had to"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "At the front desk",
+			"intro": "Lee lo que dice Tom en la recepción y escribe cinco frases para pedir cosas en un hotel (real o inventado): una petición, otra petición, una petición con *would you mind*, lo que quisieras y lo que preferirías.",
+			"model": {
+				"by": "Tom, at the front desk",
+				"de": "Good evening. I'm in room 214.\nCould I have two more towels, please?\nWould you mind calling a taxi for six-thirty?\nI'd like breakfast in my room.\nI'd rather have a quiet room.",
+				"en": "Buenas noches. Estoy en la habitación 214. ¿Podría darme dos toallas más, por favor? ¿Le importaría llamar un taxi para las seis y media? Quisiera el desayuno en mi habitación. Prefiero una habitación tranquila."
+			},
+			"task": {
+				"title": "Your requests",
+				"instruction": "Cinco frases para la recepción: pide algo, pide otra cosa, usa *would you mind*, di qué quisieras y qué preferirías.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Could I have",
+						"after": ""
+					},
+					{
+						"before": "Could you",
+						"after": ""
+					},
+					{
+						"before": "Would you mind",
+						"after": ""
+					},
+					{
+						"before": "I'd like",
+						"after": ""
+					},
+					{
+						"before": "I'd rather",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Could I have a key card, please? Could you help me with my suitcase? Would you mind calling a taxi? I'd like a room with a view. I'd rather have a quiet room, please."
+			},
+			"checklist": [
+				"*Could I have…?* y *Could you* + verbo; *please* al final",
+				"*Would you mind* + verbo con -ing: *Would you mind waiting?*",
+				"*I'd like* + nombre o *to* + verbo; *I'd rather* + verbo sin *to*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y practica las formas cortas: I'd like a double room, I'd love to, I'd rather have tea, I'll help you. Cinco minutos."
+	},
+	"listen": {
+		"intro": "El señor Reed llama a la recepción de su hotel con varias peticiones: escucha la llamada una vez entera y después contesta con una palabra o un número."
+	},
+	"canDo": [
+		"Puedo pedir cosas con cortesía: Could I have a towel, please?",
+		"Puedo pedir un favor: Would you mind waiting a minute?",
+		"Puedo ofrecer, aceptar y elegir: Would you like some tea? I'd love to. I'd rather have a coffee",
+		"Puedo entender el menú de servicio a la habitación de un hotel"
+	]
+}

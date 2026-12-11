@@ -1,0 +1,1616 @@
+{
+	"id": "yardsale",
+	"n": 4,
+	"title": "At the yard sale",
+	"subtitle": "Cosas usadas, precios bajos y dos reglas para todos los días: a, an, the y los plurales",
+	"world": "A front yard in Durham, North Carolina",
+	"accent": "blue",
+	"quiz": "en_a1_1_this_that",
+	"listenQuiz": "en_a1_1_listen_yardsale",
+	"speakQuiz": "en_a1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_articles",
+				"for": "The yard · For sale",
+				"note": "Elige a o an para cada palabra de la lista: un objeto, un artículo, y el sonido decide."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_listen_yardsale",
+				"for": "Everything is cheap!",
+				"note": "Otra venta de garaje, ahora con los oídos: Lily y Ben hablan de una cámara, unos libros y una guitarra."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_articles",
+				"for": "A, an and the",
+				"note": "Completa frases con a, an o the. Te dice por qué se elige cada una."
+			},
+			{
+				"quiz": "en_a1_1_plurals",
+				"for": "Plurals",
+				"note": "Uno o varios: books, boxes, cities, men. Escribe el plural y revisa la regla."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_this_that",
+				"for": "This, that, these, those",
+				"note": "Cerca o lejos, uno o varios: elige la palabra y mira la regla de cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_listen_yardsale",
+				"for": "The yard-sale flyer",
+				"note": "Precios en dólares: escucha cuánto cuesta cada cosa y apunta los números."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_articles",
+				"for": "Exercises 1 and 2 · A or an?",
+				"note": "Más frases con a y an, con la corrección al momento."
+			},
+			{
+				"quiz": "en_a1_1_plurals",
+				"for": "Exercise 3 · Plurals",
+				"note": "Más plurales para escribir, regulares e irregulares."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_this_that",
+				"for": "Exercise 4 · This or that?",
+				"note": "Más frases con this, that, these y those."
+			},
+			{
+				"quiz": "en_a1_1_speak_check",
+				"for": "Exercise 7 · Say it aloud",
+				"note": "Una ronda rápida en voz alta: tu nombre, tu edad, un número y un precio."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y dos palabras para un sábado de venta de garaje. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The yard · el jardín",
+				"items": [
+					{
+						"de": "yard",
+						"en": "jardín, patio",
+						"image": "enb_yard"
+					},
+					{
+						"de": "grass",
+						"en": "césped",
+						"image": "bk_rasen"
+					},
+					{
+						"de": "brick",
+						"en": "ladrillo",
+						"image": "enb_brick"
+					},
+					{
+						"de": "shutter",
+						"en": "postigo, contraventana",
+						"image": "enb_shutter"
+					},
+					{
+						"de": "light",
+						"en": "luz, farol",
+						"image": "laterne"
+					},
+					{
+						"de": "shadow",
+						"en": "sombra"
+					},
+					{
+						"de": "blanket",
+						"en": "manta",
+						"image": "wolldecke"
+					}
+				]
+			},
+			{
+				"title": "For sale · a la venta",
+				"items": [
+					{
+						"de": "camera",
+						"en": "cámara",
+						"image": "kamera"
+					},
+					{
+						"de": "guitar",
+						"en": "guitarra",
+						"image": "gitarre"
+					},
+					{
+						"de": "radio",
+						"en": "radio",
+						"image": "radio"
+					},
+					{
+						"de": "plate",
+						"en": "plato",
+						"image": "cpd_teller"
+					},
+					{
+						"de": "cup",
+						"en": "taza",
+						"image": "cpd_tasse"
+					},
+					{
+						"de": "glass",
+						"en": "vaso",
+						"image": "glas"
+					},
+					{
+						"de": "bottle",
+						"en": "botella",
+						"image": "flasche"
+					},
+					{
+						"de": "vase",
+						"en": "jarrón",
+						"image": "cpd_vase"
+					},
+					{
+						"de": "picture",
+						"en": "cuadro",
+						"image": "bild"
+					},
+					{
+						"de": "candle",
+						"en": "vela",
+						"image": "kerze"
+					},
+					{
+						"de": "basket",
+						"en": "cesta",
+						"image": "cpd_korb"
+					},
+					{
+						"de": "ball",
+						"en": "pelota",
+						"image": "cpd_ball"
+					},
+					{
+						"de": "box",
+						"en": "caja",
+						"image": "kiste"
+					}
+				]
+			},
+			{
+				"title": "Clothes and money · ropa y dinero",
+				"items": [
+					{
+						"de": "clothes",
+						"en": "ropa",
+						"image": "enb_clothes"
+					},
+					{
+						"de": "shirt",
+						"en": "camisa",
+						"image": "cpd_hemd"
+					},
+					{
+						"de": "sweater",
+						"en": "suéter",
+						"image": "pullover"
+					},
+					{
+						"de": "pants",
+						"en": "pantalón",
+						"image": "hose"
+					},
+					{
+						"de": "dress",
+						"en": "vestido",
+						"image": "kleid"
+					},
+					{
+						"de": "coat",
+						"en": "abrigo",
+						"image": "mantel"
+					},
+					{
+						"de": "hat",
+						"en": "sombrero",
+						"image": "cpd_hut"
+					},
+					{
+						"de": "shoe",
+						"en": "zapato",
+						"image": "schuh"
+					},
+					{
+						"de": "umbrella",
+						"en": "paraguas",
+						"image": "regenschirm"
+					},
+					{
+						"de": "watch",
+						"en": "reloj de pulsera",
+						"image": "cpd_uhr"
+					},
+					{
+						"de": "dollar",
+						"en": "dólar",
+						"image": "enb_dollar"
+					},
+					{
+						"de": "price",
+						"en": "precio",
+						"image": "preisschild"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "a yard sale",
+				"en": "una venta de garaje"
+			},
+			{
+				"de": "a front yard",
+				"en": "el jardín de enfrente de una casa"
+			},
+			{
+				"de": "How much is it? · It is five dollars.",
+				"en": "¿Cuánto cuesta? · Cuesta cinco dólares."
+			},
+			{
+				"de": "How much are they? · They are a dollar each.",
+				"en": "¿Cuánto cuestan? · Cuestan un dólar cada uno."
+			},
+			{
+				"de": "What is this? · It is a lamp.",
+				"en": "¿Qué es esto? · Es una lámpara."
+			},
+			{
+				"de": "What are those? · They are books.",
+				"en": "¿Qué son aquellos? · Son libros."
+			},
+			{
+				"de": "cheap · expensive",
+				"en": "barato · caro"
+			},
+			{
+				"de": "Everything is cheap.",
+				"en": "Todo es barato."
+			},
+			{
+				"de": "a dollar · five dollars",
+				"en": "un dólar · cinco dólares"
+			},
+			{
+				"de": "Here you are.",
+				"en": "Aquí tienes. · Aquí tiene."
+			},
+			{
+				"de": "Is that all?",
+				"en": "¿Es todo?"
+			},
+			{
+				"de": "Look!",
+				"en": "¡Mira!"
+			}
+		],
+		"more": "Also at the sale · también en la venta"
+	},
+	"opener": {
+		"photo": "b2en11_yardsale_opener",
+		"caption": "A yard sale: a table, a blanket, a bag and clothes.",
+		"questions": [
+			"What is this?",
+			"What is that? (the house)",
+			"What are those? (the clothes)"
+		],
+		"fact": "En Estados Unidos mucha gente vende sus cosas usadas delante de su casa durante un fin de semana. Según la región se llama *yard sale*, *garage sale* o *tag sale*. Esta foto es de una calle de Durham, en Carolina del Norte.",
+		"en": {
+			"caption": "Una venta de garaje: una mesa, una manta, una bolsa y ropa.",
+			"questions": [
+				"¿Qué es esto?",
+				"¿Qué es eso? (la casa)",
+				"¿Qué son aquellos? (la ropa)"
+			]
+		},
+		"labels": [
+			{
+				"de": "roof",
+				"x": 30,
+				"y": 22,
+				"en": "techo",
+				"image": "dach"
+			},
+			{
+				"de": "house",
+				"x": 62,
+				"y": 24,
+				"en": "casa",
+				"image": "haus"
+			},
+			{
+				"de": "shutter",
+				"x": 45,
+				"y": 36,
+				"en": "postigo"
+			},
+			{
+				"de": "light",
+				"x": 74,
+				"y": 36,
+				"side": "left",
+				"en": "farol"
+			},
+			{
+				"de": "brick",
+				"x": 25,
+				"y": 44,
+				"en": "ladrillo"
+			},
+			{
+				"de": "tree",
+				"x": 59,
+				"y": 10,
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "table",
+				"x": 27,
+				"y": 58,
+				"en": "mesa",
+				"image": "tisch"
+			},
+			{
+				"de": "bag",
+				"x": 37,
+				"y": 68,
+				"en": "bolsa",
+				"image": "tasche"
+			},
+			{
+				"de": "clothes",
+				"x": 45,
+				"y": 86,
+				"en": "ropa"
+			},
+			{
+				"de": "blanket",
+				"x": 86,
+				"y": 83,
+				"side": "left",
+				"en": "manta",
+				"image": "wolldecke"
+			},
+			{
+				"de": "grass",
+				"x": 68,
+				"y": 68,
+				"en": "césped"
+			},
+			{
+				"de": "shadow",
+				"x": 85,
+				"y": 61,
+				"side": "left",
+				"en": "sombra"
+			}
+		]
+	},
+	"reading": {
+		"title": "Everything is cheap!",
+		"intro": "Ana está en Estados Unidos desde hace poco y necesita una lámpara. Un sábado, Tom la lleva a una venta de garaje y habla, y habla, y habla. La vendedora es la señora Park: *Mrs.* es «señora» y va con el apellido, como *Ms.*",
+		"photos": [
+			{
+				"photo": "b2en11_yardsale_read1",
+				"caption": "Old plates, cups and bottles: a table at a yard sale. Everything is cheap!"
+			},
+			{
+				"photo": "b2en11_yardsale_read2",
+				"caption": "Tables, a chair, a suitcase and a bike: this is a yard sale."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Look, Ana! This is a yard sale."
+			},
+			{
+				"who": "Ana",
+				"de": "A yard sale? What is that?"
+			},
+			{
+				"who": "Tom",
+				"de": "It is a sale at a house. Everything is old, and everything is cheap!"
+			},
+			{
+				"who": "Ana",
+				"de": "Cheap? Good! I am new here. Is that a lamp?"
+			},
+			{
+				"who": "Mrs. Park",
+				"de": "Yes, it is. Good morning! The lamp is five dollars."
+			},
+			{
+				"who": "Ana",
+				"de": "Five dollars. OK. And what are those?"
+			},
+			{
+				"who": "Mrs. Park",
+				"de": "Those are plates. They are one dollar each."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, look! That is a camera! And those are books! And that is a guitar! This is a great yard sale!"
+			},
+			{
+				"who": "Mrs. Park",
+				"de": "The camera is twelve dollars, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "Twelve dollars! That is expensive!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, please. The lamp and two plates, please. Here you are."
+			},
+			{
+				"who": "Mrs. Park",
+				"de": "Thank you. That is seven dollars. And the bag is free!"
+			},
+			{
+				"who": "Ana",
+				"de": "Thank you, Mrs. Park. This is a good day."
+			},
+			{
+				"who": "Tom",
+				"de": "Is the camera free, too?"
+			},
+			{
+				"who": "Mrs. Park",
+				"de": "No, Tom. It is twelve dollars."
+			}
+		],
+		"en": "Tom: ¡Mira, Ana! Esto es una venta de garaje. · Ana: ¿Una venta de garaje? ¿Qué es eso? · Tom: Es una venta en una casa. ¡Todo es viejo y todo es barato! · Ana: ¿Barato? ¡Bien! Soy nueva aquí. ¿Eso es una lámpara? · Mrs. Park: Sí. ¡Buenos días! La lámpara cuesta cinco dólares. · Ana: Cinco dólares. Bueno. ¿Y qué son aquellos? · Mrs. Park: Aquellos son platos. Cuestan un dólar cada uno. · Tom: ¡Ana, mira! ¡Eso es una cámara! ¡Y aquellos son libros! ¡Y aquello es una guitarra! ¡Qué gran venta de garaje! · Mrs. Park: La cámara cuesta doce dólares, Tom. · Tom: ¡Doce dólares! ¡Es cara! · Ana: Tom, por favor. La lámpara y dos platos, por favor. Aquí tiene. · Mrs. Park: Gracias. Son siete dólares. ¡Y la bolsa es gratis! · Ana: Gracias, señora Park. Es un buen día. · Tom: ¿La cámara también es gratis? · Mrs. Park: No, Tom. Cuesta doce dólares.",
+		"fact": "En una venta de garaje casi todo es de segunda mano y los precios son muy bajos. Mucha gente pone un cartel con una flecha en la esquina de la calle para que los vecinos encuentren la venta.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The lamp is",
+						"options": [
+							"five dollars",
+							"fifteen dollars"
+						],
+						"after": ".",
+						"answer": "five dollars"
+					},
+					{
+						"before": "The plates are",
+						"options": [
+							"one dollar each",
+							"five dollars each"
+						],
+						"after": ".",
+						"answer": "one dollar each"
+					},
+					{
+						"before": "The camera is",
+						"options": [
+							"twelve",
+							"two"
+						],
+						"after": "dollars.",
+						"answer": "twelve"
+					},
+					{
+						"before": "Ana is",
+						"options": [
+							"new here",
+							"tired"
+						],
+						"after": ".",
+						"answer": "new here"
+					},
+					{
+						"before": "The",
+						"options": [
+							"bag",
+							"camera"
+						],
+						"after": "is free.",
+						"answer": "bag"
+					}
+				]
+			},
+			{
+				"title": "How much is it?",
+				"instruction": "Escribe cada precio con el signo $.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "the lamp",
+						"answer": "$5"
+					},
+					{
+						"prompt": "one plate",
+						"answer": "$1"
+					},
+					{
+						"prompt": "the camera",
+						"answer": "$12"
+					},
+					{
+						"prompt": "the lamp and two plates",
+						"answer": "$7"
+					},
+					{
+						"prompt": "the bag",
+						"answer": "free"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "A, an, the and plurals",
+			"subheading": "Un, una, el, la y más de uno",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "a or an? The sound decides",
+					"head": [
+						{
+							"text": "suena como…"
+						},
+						{
+							"text": "usa"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"consonante",
+							"*a*",
+							"a lamp · a guitar · a university"
+						],
+						[
+							"vocal",
+							"*an*",
+							"an umbrella · an egg · an hour"
+						],
+						[
+							"la palabra que sigue",
+							"*a* o *an*",
+							"a new lamp · an old lamp"
+						]
+					],
+					"note": "Manda el sonido, no la letra. *University* empieza con «iu» (consonante), y *hour* empieza con vocal porque la h no suena («áuer»). Con un adjetivo, cuenta la palabra que va justo después de *a*."
+				},
+				{
+					"kind": "pairs",
+					"title": "a: any one · the: the one we know",
+					"note": "Primera vez: *a*. Después: *the*.",
+					"rows": [
+						{
+							"a": "This is *a* lamp.",
+							"b": "Una lámpara cualquiera."
+						},
+						{
+							"a": "*The* lamp is old.",
+							"b": "La lámpara de la que hablamos."
+						},
+						{
+							"a": "It is *an* old camera.",
+							"b": "Una cámara vieja: *old* empieza con vocal."
+						},
+						{
+							"a": "*The* camera is twelve dollars.",
+							"b": "Esa cámara, la que vemos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El trabajo lleva *a*",
+					"text": "En español dices «soy profesor», sin artículo. En inglés: **Tom is a cook. Ben is a bus driver. I am a student.** Con más de uno no hay artículo: *They are cooks.*"
+				},
+				{
+					"kind": "table",
+					"title": "Plural: one → many",
+					"head": [
+						{
+							"text": "uno"
+						},
+						{
+							"text": "varios"
+						},
+						{
+							"text": "regla"
+						}
+					],
+					"rows": [
+						[
+							"a book",
+							"two *books*",
+							"+ -s (casi siempre)"
+						],
+						[
+							"a box",
+							"two *boxes*",
+							"+ -es después de s, x, ch, sh"
+						],
+						[
+							"a watch",
+							"two *watches*",
+							"+ -es («uóchiz»)"
+						],
+						[
+							"a city",
+							"two *cities*",
+							"consonante + y → -ies"
+						],
+						[
+							"a day",
+							"two *days*",
+							"vocal + y → solo -s"
+						]
+					],
+					"note": "*Watch* = reloj de pulsera, *city* = ciudad, *day* = día. Después de un número, el sustantivo va siempre en plural: Mal: *two book*. Bien: **two books**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Irregular: you have to learn them",
+					"note": "hombre · mujer («uímin») · niño · persona · pie. *People* ya es plural: *five people*.",
+					"rows": [
+						{
+							"a": "a man",
+							"b": "two **men**"
+						},
+						{
+							"a": "a woman",
+							"b": "two **women**"
+						},
+						{
+							"a": "a child",
+							"b": "two **children**"
+						},
+						{
+							"a": "a person",
+							"b": "two **people**"
+						},
+						{
+							"a": "a foot",
+							"b": "two **feet**"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "It is",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "umbrella.",
+						"answer": "an"
+					},
+					{
+						"before": "Tom is",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "cook.",
+						"answer": "a"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"a",
+							"an"
+						],
+						"after": "egg.",
+						"answer": "an"
+					},
+					{
+						"before": "two",
+						"options": [
+							"lamp",
+							"lamps"
+						],
+						"after": "",
+						"answer": "lamps"
+					},
+					{
+						"before": "three",
+						"options": [
+							"boxes",
+							"boxs"
+						],
+						"after": "",
+						"answer": "boxes"
+					},
+					{
+						"before": "two",
+						"options": [
+							"mans",
+							"men"
+						],
+						"after": "",
+						"answer": "men"
+					}
+				]
+			},
+			"fact": "*The* es la palabra más usada del inglés escrito. Con razón: aparece en casi todas las frases."
+		},
+		{
+			"heading": "This, that, these, those",
+			"subheading": "Este, ese, aquel: aquí el inglés solo tiene dos distancias",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Near or far?",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "cerca"
+						},
+						{
+							"text": "lejos"
+						}
+					],
+					"rows": [
+						[
+							"uno",
+							"*this* «dis»",
+							"*that* «dat»"
+						],
+						[
+							"varios",
+							"*these* «diiz»",
+							"*those* «dóus»"
+						]
+					],
+					"note": "Cerca: lo tienes en la mano o a tu lado. Lejos: lo señalas desde lejos."
+				},
+				{
+					"kind": "pairs",
+					"title": "Pointing",
+					"rows": [
+						{
+							"a": "*This* is a lamp.",
+							"b": "Esta es una lámpara. (en tu mano)"
+						},
+						{
+							"a": "*That* is a guitar.",
+							"b": "Aquella es una guitarra. (allá)"
+						},
+						{
+							"a": "*These* are plates.",
+							"b": "Estos son platos. (aquí)"
+						},
+						{
+							"a": "*Those* are books.",
+							"b": "Aquellos son libros. (allá)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Tres distancias en español, dos en inglés",
+					"text": "El español dice *este*, *ese* y *aquel*. El inglés junta *ese* y *aquel* en **that**. Y con varios, también cambia la palabra de la cosa: **this book → these books**, nunca *these book*."
+				},
+				{
+					"kind": "slots",
+					"title": "Question and answer",
+					"note": "En la conversación: *What's this?* · *It's a lamp.* · *That's a guitar.* · *They're plates.* (pero *this is* no se contrae).",
+					"head": [
+						"qué",
+						"verbo",
+						"la cosa"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "this?"
+								}
+							],
+							"en": "¿Qué es esto?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "those?"
+								}
+							],
+							"en": "¿Qué son aquellos?"
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "a lamp."
+								}
+							],
+							"en": "Es una lámpara."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "plates."
+								}
+							],
+							"en": "Son platos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Ask the price",
+					"text": "*How much is it?* (una cosa) · *How much are they?* (varias). La respuesta empieza con el número: *It is five dollars. They are one dollar each.* Un dólar: *a dollar* o *one dollar*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta. El paréntesis te dice dónde está.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"This",
+							"That"
+						],
+						"after": "is a lamp. (la tienes en la mano)",
+						"answer": "This"
+					},
+					{
+						"before": "",
+						"options": [
+							"These",
+							"Those"
+						],
+						"after": "are books. (están lejos)",
+						"answer": "Those"
+					},
+					{
+						"before": "What",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "those?",
+						"answer": "are"
+					},
+					{
+						"before": "How much",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "this lamp?",
+						"answer": "is"
+					},
+					{
+						"before": "",
+						"options": [
+							"This",
+							"These"
+						],
+						"after": "shoes are new. (los tienes en las manos)",
+						"answer": "These"
+					},
+					{
+						"before": "",
+						"options": [
+							"That",
+							"Those"
+						],
+						"after": "chair is old. (está lejos)",
+						"answer": "That"
+					}
+				]
+			},
+			"fact": "En inglés, *that is* se contrae a *that's*, pero *this is* no se contrae: no existe *this's*."
+		}
+	],
+	"document": {
+		"photo": "b2en11_yardsale_doc",
+		"caption": "A yard-sale flyer",
+		"intro": "Un volante de verdad dice cuándo, dónde y a cuánto. Busca el día, la calle y los precios. *Saturday* es «sábado», *Sunday* es «domingo», *each* es «cada uno» y *free* es «gratis».",
+		"fact": "El signo $ va delante del número, pero se dice al final: $5 es *five dollars* y $1 es *one dollar*, sin -s.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "How much?",
+				"instruction": "Lee el volante y escribe el precio de cada cosa.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A lamp is",
+						"after": "dollars.",
+						"answer": "5"
+					},
+					{
+						"before": "A book is",
+						"after": "dollars.",
+						"answer": "2"
+					},
+					{
+						"before": "A coat is",
+						"after": "dollars.",
+						"answer": "10"
+					},
+					{
+						"before": "A camera is",
+						"after": "dollars.",
+						"answer": "12"
+					},
+					{
+						"before": "A bike is",
+						"after": "dollars.",
+						"answer": "20"
+					}
+				]
+			},
+			{
+				"title": "Read the flyer",
+				"instruction": "Rodea lo que dice el volante.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The yard sale is on",
+						"options": [
+							"Saturday",
+							"Sunday"
+						],
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "It is at 12",
+						"options": [
+							"Maple",
+							"Oak"
+						],
+						"after": "Street.",
+						"answer": "Maple"
+					},
+					{
+						"before": "The",
+						"options": [
+							"boxes",
+							"chairs"
+						],
+						"after": "are free.",
+						"answer": "boxes"
+					},
+					{
+						"before": "Plates are",
+						"options": [
+							"one dollar",
+							"two dollars"
+						],
+						"after": "each.",
+						"answer": "one dollar"
+					},
+					{
+						"before": "The phone number is 555-",
+						"options": [
+							"0138",
+							"0183"
+						],
+						"after": ".",
+						"answer": "0138"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "A or an?",
+			"instruction": "Escribe cada palabra en su columna: *a* o *an*.",
+			"kind": "sort",
+			"columns": [
+				"a",
+				"an"
+			],
+			"words": [
+				"lamp",
+				"umbrella",
+				"guitar",
+				"egg",
+				"hour",
+				"university",
+				"radio",
+				"old camera",
+				"new camera",
+				"old guitar"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				1,
+				0,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "lampe",
+					"label": "",
+					"answer": "a lamp"
+				},
+				{
+					"image": "regenschirm",
+					"label": "",
+					"answer": "an umbrella"
+				},
+				{
+					"image": "kamera",
+					"label": "",
+					"answer": "a camera"
+				},
+				{
+					"image": "uhr",
+					"label": "",
+					"answer": "a clock"
+				},
+				{
+					"image": "flasche",
+					"label": "",
+					"answer": "a bottle"
+				},
+				{
+					"image": "mantel",
+					"label": "",
+					"answer": "a coat"
+				},
+				{
+					"image": "cpd_hut",
+					"label": "",
+					"answer": "a hat"
+				},
+				{
+					"image": "fahrrad",
+					"label": "",
+					"answer": "a bike"
+				}
+			]
+		},
+		{
+			"title": "One or many?",
+			"instruction": "Escribe el plural.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "one lamp → two ...",
+					"answer": "lamps"
+				},
+				{
+					"prompt": "one box → two ...",
+					"answer": "boxes"
+				},
+				{
+					"prompt": "one dress → two ...",
+					"answer": "dresses"
+				},
+				{
+					"prompt": "one watch → two ...",
+					"answer": "watches"
+				},
+				{
+					"prompt": "one glass → two ...",
+					"answer": "glasses"
+				},
+				{
+					"prompt": "one shoe → two ...",
+					"answer": "shoes"
+				},
+				{
+					"prompt": "one man → two ...",
+					"answer": "men"
+				},
+				{
+					"prompt": "one child → two ...",
+					"answer": "children"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "This or that?",
+			"instruction": "Rodea la palabra correcta. El paréntesis te dice dónde está.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"This",
+						"That"
+					],
+					"after": "is a lamp. (la tienes en la mano)",
+					"answer": "This"
+				},
+				{
+					"before": "",
+					"options": [
+						"These",
+						"Those"
+					],
+					"after": "are books. (están en la mesa, lejos de ti)",
+					"answer": "Those"
+				},
+				{
+					"before": "",
+					"options": [
+						"This",
+						"That"
+					],
+					"after": "is a guitar. (está al otro lado del jardín)",
+					"answer": "That"
+				},
+				{
+					"before": "",
+					"options": [
+						"These",
+						"Those"
+					],
+					"after": "are plates. (los tienes en las manos)",
+					"answer": "These"
+				},
+				{
+					"before": "What",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "those?",
+					"answer": "are"
+				},
+				{
+					"before": "",
+					"options": [
+						"This",
+						"These"
+					],
+					"after": "shoes are old. (los tienes en la mano)",
+					"answer": "These"
+				},
+				{
+					"before": "How much",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "that bike?",
+					"answer": "is"
+				},
+				{
+					"before": "",
+					"options": [
+						"That",
+						"Those"
+					],
+					"after": "chairs are cheap. (están lejos)",
+					"answer": "Those"
+				}
+			]
+		},
+		{
+			"title": "At a yard sale",
+			"instruction": "Escucha la grabación del código: Lily y Ben venden en otro jardín, con otros precios que Ana. Escribe cada precio con el signo $. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"listen": true,
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "the camera",
+					"answer": "$10"
+				},
+				{
+					"prompt": "one book",
+					"answer": "$2"
+				},
+				{
+					"prompt": "the guitar",
+					"answer": "$15"
+				},
+				{
+					"prompt": "the guitar and a book",
+					"answer": "$17"
+				},
+				{
+					"prompt": "two books",
+					"answer": "$4"
+				},
+				{
+					"prompt": "the camera and a book",
+					"answer": "$12"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "At the sale",
+			"instruction": "Pon la conversación en orden: une cada número con la frase que va en ese lugar.",
+			"kind": "match",
+			"left": [
+				"1",
+				"2",
+				"3",
+				"4",
+				"5",
+				"6"
+			],
+			"right": [
+				"It is eight dollars.",
+				"Good morning. What is that?",
+				"OK. Here you are.",
+				"That is a radio. It is old, but it is good.",
+				"Thank you!",
+				"How much is it?"
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				2,
+				4
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay una palabra mal o que falta en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "This is an lamp.",
+					"answer": "This is a lamp."
+				},
+				{
+					"prompt": "I am teacher.",
+					"answer": "I am a teacher."
+				},
+				{
+					"prompt": "Two book are old.",
+					"answer": "Two books are old."
+				},
+				{
+					"prompt": "These shoe are old.",
+					"answer": "These shoes are old."
+				},
+				{
+					"prompt": "What is those?",
+					"answer": "What are those?"
+				},
+				{
+					"prompt": "Three boxs are free.",
+					"answer": "Three boxes are free."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "cheap",
+						"en": "barato",
+						"eg": "The plates are *cheap*."
+					},
+					{
+						"de": "expensive",
+						"en": "caro",
+						"eg": "The bike is *expensive*."
+					},
+					{
+						"de": "good",
+						"en": "bueno",
+						"eg": "This is a *good* book."
+					},
+					{
+						"de": "bad",
+						"en": "malo",
+						"eg": "The radio is *bad*."
+					},
+					{
+						"de": "broken",
+						"en": "roto, descompuesto",
+						"eg": "The clock is *broken*."
+					},
+					{
+						"de": "used",
+						"en": "usado, de segunda mano",
+						"eg": "The coat is *used*, but it is good."
+					},
+					{
+						"de": "heavy",
+						"en": "pesado",
+						"eg": "The box is *heavy*."
+					},
+					{
+						"de": "clean",
+						"en": "limpio",
+						"eg": "The plate is *clean*."
+					}
+				]
+			},
+			{
+				"title": "Useful words · palabras útiles",
+				"items": [
+					{
+						"de": "look",
+						"en": "mirar",
+						"eg": "*Look*! That is a guitar."
+					},
+					{
+						"de": "very",
+						"en": "muy",
+						"eg": "The lamp is *very* old."
+					},
+					{
+						"de": "but",
+						"en": "pero",
+						"eg": "It is old, *but* it is good."
+					},
+					{
+						"de": "everything",
+						"en": "todo",
+						"eg": "*Everything* is cheap."
+					},
+					{
+						"de": "only",
+						"en": "solo",
+						"eg": "The books are *only* two dollars."
+					},
+					{
+						"de": "each",
+						"en": "cada uno",
+						"eg": "The plates are one dollar *each*."
+					},
+					{
+						"de": "total",
+						"en": "total",
+						"eg": "The *total* is seven dollars."
+					},
+					{
+						"de": "all",
+						"en": "todo, todos",
+						"eg": "That is *all*, thanks."
+					},
+					{
+						"de": "OK",
+						"en": "bueno, de acuerdo",
+						"eg": "*OK*. Here you are."
+					},
+					{
+						"de": "sale",
+						"en": "venta, rebaja",
+						"eg": "The *sale* is on Saturday."
+					},
+					{
+						"de": "Saturday",
+						"en": "sábado",
+						"eg": "The yard sale is on *Saturday*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: look · each · but · cheap · broken · only.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "! That is a camera.",
+					"answer": "Look"
+				},
+				{
+					"before": "Plates are one dollar",
+					"after": ".",
+					"answer": "each"
+				},
+				{
+					"before": "The lamp is old,",
+					"after": "it is good.",
+					"answer": "but"
+				},
+				{
+					"before": "Everything is",
+					"after": "at a yard sale.",
+					"answer": "cheap"
+				},
+				{
+					"before": "The radio is",
+					"after": ". It is not good.",
+					"answer": "broken"
+				},
+				{
+					"before": "The books are",
+					"after": "two dollars.",
+					"answer": "only"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 3: números, deletreo, países y el verbo *to be*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "7 + 9 =",
+					"answer": "sixteen"
+				},
+				{
+					"prompt": "20 − 3 =",
+					"answer": "seventeen"
+				},
+				{
+					"prompt": "12 + 7 =",
+					"answer": "nineteen"
+				},
+				{
+					"prompt": "Spell: Tom",
+					"answer": "T-O-M"
+				},
+				{
+					"prompt": "Tom is from the United States. He is ...",
+					"answer": "American."
+				},
+				{
+					"prompt": "Is Ana from Mexico? No, ...",
+					"answer": "No, she isn't."
+				},
+				{
+					"prompt": "I am from Colombia. (make it a question: you)",
+					"answer": "Are you from Colombia?"
+				},
+				{
+					"prompt": "I am from Peru. (make it negative)",
+					"answer": "I am not from Peru."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My yard sale",
+			"intro": "Imagina que haces tu propia venta de garaje. Lee cómo Ana presenta su mesa y escribe cinco frases sobre la tuya.",
+			"model": {
+				"by": "Ana, at her table",
+				"de": "Welcome to the yard sale!\nThis is a lamp. It is five dollars.\nThose are books. They are two dollars each.\nThat is a bike. It is old, but it is good.\nThe box is free!",
+				"en": "¡Bienvenidos a la venta de garaje! Esto es una lámpara. Cuesta cinco dólares. Aquellos son libros. Cuestan dos dólares cada uno. Aquella es una bicicleta. Es vieja, pero es buena. ¡La caja es gratis!"
+			},
+			"task": {
+				"title": "Your table",
+				"instruction": "Cinco frases: lo que vendes y cuánto cuesta.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "This is a lamp. That is a guitar. These are plates. Those are books. The box is free.",
+				"items": [
+					{
+						"before": "This is",
+						"after": ""
+					},
+					{
+						"before": "That is",
+						"after": ""
+					},
+					{
+						"before": "These are",
+						"after": ""
+					},
+					{
+						"before": "Those are",
+						"after": ""
+					},
+					{
+						"before": "The",
+						"after": "is free."
+					}
+				]
+			},
+			"checklist": [
+				"*a* o *an* delante de cada cosa en singular: *a lamp*, *an umbrella*",
+				"plural con -s o -es después de *these* y *those*",
+				"*this* y *these* para lo que está cerca, *that* y *those* para lo que está lejos"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: tu nombre, tu edad, un número y un precio en dólares. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "La venta de garaje de Lily y Ben: escúchala una vez entera y después apunta cada precio."
+	},
+	"canDo": [
+		"Puedo decir qué es algo con This is a … y That is a …",
+		"Puedo elegir a, an o the y hacer el plural: books, boxes, children",
+		"Puedo señalar cosas cercanas y lejanas con this, that, these y those",
+		"Puedo preguntar How much is it? y entender un precio hasta veinte dólares"
+	]
+}

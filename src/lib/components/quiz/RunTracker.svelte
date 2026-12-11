@@ -9,6 +9,8 @@
 	// one is navy. Then the streak with its flame, the next medal it is
 	// heading for, and the best. Shared by the fill-blank and flashcard
 	// quizzes so the two never drift.
+	import { page } from '$app/state';
+	import { learning } from '$lib/domain/learning';
 	import Icon from '$lib/icons/Icon.svelte';
 	import RibbonBadge from '../RibbonBadge.svelte';
 	import { medalForStreak, nextMedal, TIER_LABELS } from '$lib/domain/progress';
@@ -38,8 +40,9 @@
 
 	const answered = $derived(results.length);
 
-	/** The German number words a ten-step run counts in. */
-	const WORDS = ['eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn'];
+	/** The number words, in the language being learned, a ten-step run counts in. */
+	const taught = learning(page.params.courseId);
+	const WORDS = taught.numbers;
 	const word = (i: number) => WORDS[i] ?? String(i + 1);
 	/** The live step's word, for the eyebrow — on a phone the steps show digits. */
 	const nowWord = $derived(answered < total ? word(answered) : WORDS[total - 1] ?? String(total));
@@ -50,7 +53,7 @@
 <section class="tracker" class:bar-only={!showStreak} aria-label={t('Your run')}>
 	<div class="run">
 		<div class="run-top">
-			<span class="eyebrow tnum">{t('Question {i} of {n}', { i: Math.min(answered + 1, total), n: total })} <span class="now-word">· <span lang="de">{nowWord}</span></span></span>
+			<span class="eyebrow tnum">{t('Question {i} of {n}', { i: Math.min(answered + 1, total), n: total })} <span class="now-word">· <span lang={taught.code}>{nowWord}</span></span></span>
 			{#if aside}{@render aside()}{/if}
 		</div>
 		<div
@@ -69,7 +72,7 @@
 					class:wrong={results[i] === 'wrong'}
 					class:now={i === answered}
 					style:z-index={total - i}
-					lang="de"
+					lang={taught.code}
 					><span class="word">{word(i)}</span><span class="digit tnum">{i + 1}</span></span
 				>
 			{/each}
@@ -229,6 +232,7 @@
 	.step .word {
 		overflow: hidden;
 		text-overflow: clip;
+		letter-spacing: 0.01em;
 	}
 
 	.step .digit,

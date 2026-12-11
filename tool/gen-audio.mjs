@@ -10,6 +10,7 @@
 //   npm run audio -- --dry            only list what would be recorded
 //   npm run audio -- --dry --missing  only what has no recording yet
 //   npm run audio -- --level B2.1 --match "vor Kälte"   only texts containing that (repeatable)
+//   npm run audio -- --level A1.1 --locale en-US   only that language's texts
 //   npm run audio -- --force          re-record files that already exist
 //   npm run audio -- --engine gemini  record with Gemini TTS instead of Chirp 3 HD
 //
@@ -152,9 +153,12 @@ if (!key && !serviceAccount && !dry) {
 
 const { spoken, audioShard } = await collect();
 /** --match "vor Kälte": within the chosen levels, only texts that contain it (repeatable). */
+/** --locale en-US: one course's language (levels share their names). */
+const onlyLocale = args.flatMap((a, i) => (args[i - 1] === '--locale' ? [a] : []))[0];
 const matches = args.flatMap((a, i) => (args[i - 1] === '--match' ? [a] : []));
 const texts = spoken
 	.filter((t) => all || sources.includes(t.source) || (t.level && levels.includes(t.level)))
+	.filter((t) => !onlyLocale || t.locale === onlyLocale)
 	.filter((t) => !matches.length || matches.some((m) => t.text.includes(m)));
 const chars = texts.reduce((n, t) => n + t.text.length, 0);
 console.log(`${texts.length} distinct strings (${chars} characters) in ${all ? 'the whole app' : [...levels, ...sources].join(', ')}`);
@@ -371,6 +375,13 @@ function prune() {
 	if (removed) console.log(`pruned ${removed} clips the app no longer speaks`);
 }
 
+/** A lone English word the voice keeps cutting short: punctuation makes it say the whole word. */
+function wordRetake(text, locale, attempt) {
+	if (locale !== 'en-US' || attempt === 1 || /[.!?]$/.test(text)) return text;
+	const cap = text[0].toUpperCase() + text.slice(1);
+	return [`${cap}.`, `${cap}...`, `${cap}!`, `“${cap}.”`, `${cap}.`][attempt - 2];
+}
+
 /**
  * One WAV buffer for the text. The API occasionally answers without audio or
  * rate-limits, and Gemini sometimes voices something else, so retry.
@@ -378,7 +389,7 @@ function prune() {
 async function generate(text, locale, voice = VOICE, attempt = 1) {
 	try {
 		await ttsSlot();
-		const wav = await engine.synth(SAY_AS[text] ?? text, locale, voice);
+		const wav = await engine.synth(SAY_AS[text] ?? wordRetake(text, locale, attempt), locale, voice);
 		// Throws on an empty clip, which Chirp occasionally returns; retry it.
 		const heardPart = trimSilence(readWav(wav));
 		// A lone word cut down to a click is as bad as silence: retry that too.

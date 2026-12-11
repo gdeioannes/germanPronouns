@@ -42,9 +42,14 @@ show('ui_lang (last seen)', cnt(ext, ([, es]) => es.at(-1).p.ui_lang || '(none)'
 show('OS', cnt(ext, ([, es]) => es[0].os_name));
 const norm = r => r ? r.replace(/^\/(ar|tr|uk|fr|es)(?=\/|$)/, '') || '/' : r;
 const grp = r => { r = norm(r); if (!r) return null;
-  if (r.startsWith('/course/de_cert_a1/quiz/')) return '/quiz/*';
-  if (/^\/course\/de_cert_a1\/book2\/[A-C]\d\.\d$/.test(r)) return '/book2/<level> (reader)';
-  if (r.startsWith('/course/de_cert_a1/book2/')) return '/book2/<level>/<chapter> (book page)';
+  // The English course's pages get their own groups ("en /quiz/*"); the German ones keep the old names.
+  const m = r.match(/^\/course\/([^/]+)(\/.*)?$/);
+  if (m) { const c = m[1] === 'de_cert_a1' ? '' : m[1].slice(0, 2) + ' ', rest = m[2] ?? '';
+    if (rest.startsWith('/quiz/')) return c + '/quiz/*';
+    if (/^\/book2\/[A-C]\d\.\d$/.test(rest)) return c + '/book2/<level> (reader)';
+    if (rest.startsWith('/book2/')) return c + '/book2/<level>/<chapter> (book page)';
+    return c ? c + '/course' + rest.replace(/\/level\/.+/, '/level/<level>') : r; }
+  if (r.startsWith('/ingles/libros/')) return '/ingles/libros/<book>';
   if (r.startsWith('/b/')) return '/b/<code>'; if (r.startsWith('/play/quest')) return '/play/<quiz code>';
   if (r.startsWith('/forum/')) return '/forum/*'; if (r.startsWith('/words/')) return '/words/*';
   if (r.startsWith('/literature/')) return '/literature/*'; return r; };
@@ -66,9 +71,9 @@ console.log('download only       ', pct(dl.length - both, ext.length));
 console.log('quiz only           ', pct(qs.length - both, ext.length));
 console.log('neither             ', pct(ext.length - dl.length - qs.length + both, ext.length));
 console.log('of downloaders, also started quiz', pct(both, dl.length));
-const sawBooks = ext.filter(([, es]) => es.some(e => norm(e.p.route) === '/books'));
+const sawBooks = ext.filter(([, es]) => es.some(e => ['/books', '/ingles/libros'].includes(norm(e.p.route))));
 console.log('saw /books -> downloaded', pct(sawBooks.filter(([, es]) => has(es, 'book_download')).length, sawBooks.length));
-const sawHome = ext.filter(([, es]) => es.some(e => norm(e.p.route) === '/'));
+const sawHome = ext.filter(([, es]) => es.some(e => ['/', '/ingles'].includes(norm(e.p.route))));
 console.log('saw home -> downloaded  ', pct(sawHome.filter(([, es]) => has(es, 'book_download')).length, sawHome.length));
 console.log('saw home -> started quiz', pct(sawHome.filter(([, es]) => has(es, 'quiz_started')).length, sawHome.length));
 const reader = ext.filter(([, es]) => es.some(e => grp(e.p.route) === '/book2/<level> (reader)'));

@@ -49,7 +49,9 @@
 	 * else a set of PASSAGE_ASK — the first ones on the prerendered page and a
 	 * first attempt, new ones on the next.
 	 */
-	let picked = $state<number[]>(untrack(() => pickQuestions(quiz.questions.length, null)));
+	/** Questions one attempt asks: the text's own number, else PASSAGE_ASK. */
+	const ask = $derived(quiz.ask ?? PASSAGE_ASK);
+	let picked = $state<number[]>(untrack(() => pickQuestions(quiz.questions.length, null, quiz.ask ?? PASSAGE_ASK)));
 	const questions = $derived(picked.map((i) => quiz.questions[i]).filter(Boolean));
 	/** Where the last attempt's pick is kept, so the next one asks others. */
 	const pickKey = (prefix: string) => `lq_qpick_${prefix}`;
@@ -130,7 +132,7 @@
 		const total = untrack(() => quiz.questions.length);
 		// Untracked: retry() reads the pick, which the load below may change.
 		untrack(() => {
-			picked = pickQuestions(total, null);
+			picked = pickQuestions(total, null, untrack(() => ask));
 			retry();
 		});
 		restored = false;
@@ -138,15 +140,15 @@
 			if (id !== quiz.id) return;
 			const saved = spot?.chosen;
 			// A spot saved before picks existed asked the first questions.
-			const savedPick = validPick(spot?.picked, total) ? spot.picked : pickQuestions(total, null);
+			const savedPick = validPick(spot?.picked, total, untrack(() => ask)) ? spot.picked : pickQuestions(total, null, untrack(() => ask));
 			if (Array.isArray(saved) && saved.length === savedPick.length && saved.some((c) => c !== null)) {
 				picked = savedPick;
 				chosen = saved.map((c) => (typeof c === 'number' ? c : null));
 				const firstOpen = chosen.findIndex((c) => c === null);
 				index = lead + (firstOpen < 0 ? questionCount : firstOpen);
-			} else if (total > PASSAGE_ASK) {
+			} else if (total > untrack(() => ask)) {
 				// A fresh attempt: new questions where the text has them.
-				picked = pickQuestions(total, readLastPick(quiz.storageKeyPrefix, total));
+				picked = pickQuestions(total, readLastPick(quiz.storageKeyPrefix, total), untrack(() => ask));
 				chosen = picked.map(() => null);
 			}
 			writeLastPick(quiz.storageKeyPrefix, picked);
@@ -196,9 +198,9 @@
 	const labels = $derived(
 		Array.from({ length: count }, (_, i) => {
 			const page = pageAt(i);
-			if (page >= 0) return pages.length > 1 ? `Text ${page + 1}` : 'Text';
+			if (page >= 0) return pages.length > 1 ? t('Text {n}', { n: page + 1 }) : t('Text');
 			if (i < lead) return t('Listen');
-			if (i < checkIndex) return `Question ${i - lead + 1}`;
+			if (i < checkIndex) return t('Question {n}', { n: i - lead + 1 });
 			return t('Check');
 		})
 	);
@@ -279,8 +281,8 @@
 	/** Try again after a miss: a new set of questions, where the text has more. */
 	function tryAgain() {
 		const total = quiz.questions.length;
-		if (total > PASSAGE_ASK) {
-			picked = pickQuestions(total, picked);
+		if (total > ask) {
+			picked = pickQuestions(total, picked, ask);
 			writeLastPick(quiz.storageKeyPrefix, picked);
 		}
 		retry();
@@ -334,7 +336,7 @@
 								<Icon name="play" size="1em" /> {t('Play')}
 							</button>
 							<button type="button" class="btn btn-ghost" onclick={() => tts.speak(spoken, { locale, rate: 0.75 })}>
-								<Icon name="slow" size="1em" /> Slower
+								<Icon name="slow" size="1em" /> {t('Slower')}
 							</button>
 						</div>
 						<p class="hidden-note">

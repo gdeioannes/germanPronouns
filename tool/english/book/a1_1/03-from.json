@@ -1,0 +1,1488 @@
+{
+	"id": "from",
+	"n": 3,
+	"title": "Where are you from?",
+	"subtitle": "Países, nacionalidades, idiomas, y preguntar con to be",
+	"world": "The 7 train, Queens, New York",
+	"accent": "sage",
+	"quiz": "en_a1_1_countries",
+	"listenQuiz": "en_a1_1_listen_hostel",
+	"speakQuiz": "en_a1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: gira las de países y de la ciudad hasta que las sepas."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_countries",
+				"for": "Countries and languages",
+				"note": "Más personas que dicen de dónde son y qué idiomas hablan, como Ana y Omar en el tren."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_countries",
+				"for": "Countries, nationalities, languages",
+				"note": "Elige país, nacionalidad o idioma: Mexico, Mexican, Spanish, y todo con mayúscula."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_be_negative_questions",
+				"for": "To be: negatives and questions",
+				"note": "Negar con not y preguntar con el verbo delante, y las respuestas cortas."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_countries",
+				"for": "The class list",
+				"note": "Más de dónde es cada uno y qué habla, como en una lista de clase."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_countries",
+				"for": "Exercises 1 to 3 · countries and languages",
+				"note": "País, nacionalidad e idioma con mayúscula, y from, no of."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_be_negative_questions",
+				"for": "Exercises 4 to 6 · not and questions",
+				"note": "Isn’t, aren’t, y Are you…? con su respuesta corta."
+			},
+			{
+				"quiz": "en_a1_1_listen_hostel",
+				"for": "Exercise 7 · Listen",
+				"note": "La grabación del hostal una vez más: escucha de dónde es el viajero."
+			},
+			{
+				"quiz": "en_a1_1_speak_check",
+				"for": "Say it out loud",
+				"note": "Preséntate en voz alta: tu nombre, de dónde eres, tu edad."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_write_profile",
+				"for": "Writing · About you",
+				"note": "Escribe quién eres y de dónde eres, con las frases de este capítulo."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y dos palabras para presentarte: de dónde eres, qué hablas y qué hay en la clase. Tapa el español, di cada palabra en inglés y pasa la página. Las de la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "Countries · países",
+				"items": [
+					{
+						"de": "Mexico",
+						"en": "México"
+					},
+					{
+						"de": "Colombia",
+						"en": "Colombia"
+					},
+					{
+						"de": "Spain",
+						"en": "España"
+					},
+					{
+						"de": "Egypt",
+						"en": "Egipto"
+					},
+					{
+						"de": "Brazil",
+						"en": "Brasil"
+					},
+					{
+						"de": "Canada",
+						"en": "Canadá"
+					},
+					{
+						"de": "France",
+						"en": "Francia"
+					},
+					{
+						"de": "China",
+						"en": "China"
+					},
+					{
+						"de": "Japan",
+						"en": "Japón"
+					},
+					{
+						"de": "the United States",
+						"en": "Estados Unidos"
+					}
+				]
+			},
+			{
+				"title": "Nationalities and languages · nacionalidades e idiomas",
+				"items": [
+					{
+						"de": "Mexican",
+						"en": "mexicano, mexicana"
+					},
+					{
+						"de": "Colombian",
+						"en": "colombiano, colombiana"
+					},
+					{
+						"de": "Egyptian",
+						"en": "egipcio, egipcia"
+					},
+					{
+						"de": "American",
+						"en": "estadounidense"
+					},
+					{
+						"de": "Brazilian",
+						"en": "brasileño, brasileña"
+					},
+					{
+						"de": "Canadian",
+						"en": "canadiense"
+					},
+					{
+						"de": "English",
+						"en": "inglés (idioma)"
+					},
+					{
+						"de": "Spanish",
+						"en": "español (idioma y nacionalidad)"
+					},
+					{
+						"de": "Portuguese",
+						"en": "portugués"
+					},
+					{
+						"de": "Arabic",
+						"en": "árabe"
+					},
+					{
+						"de": "French",
+						"en": "francés (idioma y nacionalidad)"
+					},
+					{
+						"de": "Chinese",
+						"en": "chino (idioma y nacionalidad)"
+					}
+				]
+			},
+			{
+				"title": "In the city and the class · en la ciudad y en la clase",
+				"items": [
+					{
+						"de": "city",
+						"pl": "cities",
+						"en": "ciudad",
+						"image": "stadt"
+					},
+					{
+						"de": "station",
+						"en": "estación",
+						"image": "bk_bahnhof"
+					},
+					{
+						"de": "ticket",
+						"en": "boleto",
+						"image": "ticket"
+					},
+					{
+						"de": "bus",
+						"pl": "buses",
+						"en": "autobús",
+						"image": "bus"
+					},
+					{
+						"de": "suitcase",
+						"en": "maleta",
+						"image": "koffer"
+					},
+					{
+						"de": "classroom",
+						"en": "salón de clase",
+						"image": "bk_klassenzimmer"
+					},
+					{
+						"de": "teacher",
+						"en": "maestro, maestra",
+						"image": "lehrer"
+					},
+					{
+						"de": "student",
+						"en": "estudiante",
+						"image": "schueler"
+					},
+					{
+						"de": "friend",
+						"en": "amigo, amiga",
+						"image": "freund"
+					},
+					{
+						"de": "class",
+						"pl": "classes",
+						"en": "clase"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Where are you from?",
+				"en": "¿De dónde eres?"
+			},
+			{
+				"de": "I am from Egypt.",
+				"en": "Soy de Egipto."
+			},
+			{
+				"de": "I am Egyptian.",
+				"en": "Soy egipcio."
+			},
+			{
+				"de": "I speak Arabic.",
+				"en": "Hablo árabe."
+			},
+			{
+				"de": "She is not from Spain.",
+				"en": "Ella no es de España."
+			},
+			{
+				"de": "Are you a student?",
+				"en": "¿Eres estudiante?"
+			},
+			{
+				"de": "Yes, I am. · No, I am not.",
+				"en": "Sí, lo soy. · No, no lo soy."
+			},
+			{
+				"de": "Is he American? · No, he isn’t.",
+				"en": "¿Es estadounidense? · No."
+			},
+			{
+				"de": "Are they friends? · Yes, they are.",
+				"en": "¿Son amigos? · Sí."
+			},
+			{
+				"de": "Welcome to class!",
+				"en": "¡Bienvenidos a la clase!"
+			},
+			{
+				"de": "This is our station.",
+				"en": "Esta es nuestra estación."
+			},
+			{
+				"de": "And you?",
+				"en": "¿Y tú?"
+			}
+		],
+		"more": "More words for the class · más palabras para la clase"
+	},
+	"opener": {
+		"photo": "b2en11_from_opener",
+		"caption": "A 7 train at a station in New York.",
+		"questions": [
+			"Is it a bus or a train?",
+			"Do you see a flag? Yes or no?",
+			"What do you see? Say three words."
+		],
+		"en": {
+			"caption": "Un tren 7 en una estación de Nueva York.",
+			"questions": [
+				"¿Es un autobús o un tren?",
+				"¿Ves una bandera? ¿Sí o no?",
+				"¿Qué ves? Di tres palabras."
+			]
+		},
+		"fact": "El tren 7 va de Manhattan a Queens, y por eso la gente lo llama «International Express»: los barrios por los que pasa reúnen a personas de decenas de países. Solo en Nueva York se hablan cientos de idiomas.",
+		"labels": [
+			{
+				"de": "sky",
+				"en": "cielo",
+				"image": "himmel",
+				"x": 35,
+				"y": 22
+			},
+			{
+				"de": "roof",
+				"en": "techo, tejado",
+				"image": "dach",
+				"x": 78,
+				"y": 8,
+				"side": "left"
+			},
+			{
+				"de": "cable",
+				"en": "cable",
+				"x": 57,
+				"y": 14
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"image": "fenster",
+				"x": 42,
+				"y": 44
+			},
+			{
+				"de": "flag",
+				"en": "bandera",
+				"image": "flagge",
+				"x": 79,
+				"y": 38,
+				"side": "left"
+			},
+			{
+				"de": "passenger",
+				"en": "pasajero, pasajera",
+				"image": "bk_fahrgast",
+				"x": 12,
+				"y": 46
+			},
+			{
+				"de": "stripe",
+				"en": "franja, raya",
+				"x": 28,
+				"y": 53
+			},
+			{
+				"de": "train",
+				"en": "tren",
+				"image": "cpd_zug",
+				"x": 47,
+				"y": 61
+			},
+			{
+				"de": "door",
+				"en": "puerta",
+				"image": "tuer",
+				"x": 66,
+				"y": 56
+			},
+			{
+				"de": "wheel",
+				"en": "rueda",
+				"x": 6,
+				"y": 77
+			},
+			{
+				"de": "track",
+				"en": "vía",
+				"x": 40,
+				"y": 86
+			},
+			{
+				"de": "platform",
+				"en": "andén",
+				"image": "bk_bahnsteig",
+				"x": 85,
+				"y": 91,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ana meets Omar",
+		"intro": "Ana va en el tren 7 a su primera clase de inglés en Queens. Un chico sentado a su lado también va a la clase. Hablan, y los dos dicen de dónde son.",
+		"photos": [
+			{
+				"photo": "b2en11_from_read1",
+				"caption": "The platform at 33 St-Rawson, on the 7 line in Queens."
+			},
+			{
+				"photo": "b2en11_from_read2",
+				"caption": "A street in Jackson Heights, Queens."
+			}
+		],
+		"lines": [
+			{
+				"who": "Omar",
+				"de": "Hello! Are you a student at the English school?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I am. My name is Ana."
+			},
+			{
+				"who": "Omar",
+				"de": "I am Omar. Nice to meet you, Ana."
+			},
+			{
+				"who": "Ana",
+				"de": "Nice to meet you, Omar. Are you from New York?"
+			},
+			{
+				"who": "Omar",
+				"de": "No, I am not. I am from Egypt. And you?"
+			},
+			{
+				"who": "Ana",
+				"de": "I am from Colombia. I am Colombian."
+			},
+			{
+				"who": "Omar",
+				"de": "Colombia! Is Colombia a big country?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, it is. I speak Spanish. Is Arabic your language?"
+			},
+			{
+				"who": "Omar",
+				"de": "Yes, it is. I am Egyptian. I speak Arabic."
+			},
+			{
+				"who": "Ana",
+				"de": "Is our teacher American?"
+			},
+			{
+				"who": "Omar",
+				"de": "Yes, she is. She is from New York."
+			},
+			{
+				"who": "Ana",
+				"de": "Are we late?"
+			},
+			{
+				"who": "Omar",
+				"de": "No, we are not. This is our station!"
+			},
+			{
+				"who": "Ana",
+				"de": "Thank you, Omar!"
+			},
+			{
+				"who": "Omar",
+				"de": "You are welcome, Ana. Welcome to Queens!"
+			}
+		],
+		"en": "Omar: ¡Hola! ¿Eres estudiante de la escuela de inglés? · Ana: Sí. Me llamo Ana. · Omar: Yo soy Omar. Mucho gusto, Ana. · Ana: Mucho gusto, Omar. ¿Eres de Nueva York? · Omar: No. Soy de Egipto. ¿Y tú? · Ana: Soy de Colombia. Soy colombiana. · Omar: ¡Colombia! ¿Es Colombia un país grande? · Ana: Sí, lo es. Hablo español. ¿El árabe es tu idioma? · Omar: Sí. Soy egipcio. Hablo árabe. · Ana: ¿Nuestra maestra es estadounidense? · Omar: Sí. Es de Nueva York. · Ana: ¿Llegamos tarde? · Omar: No. ¡Esta es nuestra estación! · Ana: ¡Gracias, Omar! · Omar: De nada, Ana. ¡Bienvenida a Queens!",
+		"fact": "Más o menos uno de cada tres neoyorquinos nació en otro país. Preguntar *Where are you from?* es una forma normal y amable de empezar a hablar con alguien nuevo.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Omar is from",
+						"options": [
+							"Colombia",
+							"Egypt"
+						],
+						"after": ".",
+						"answer": "Egypt"
+					},
+					{
+						"before": "Ana is",
+						"options": [
+							"Colombian",
+							"Egyptian"
+						],
+						"after": ".",
+						"answer": "Colombian"
+					},
+					{
+						"before": "Omar speaks",
+						"options": [
+							"Spanish",
+							"Arabic"
+						],
+						"after": ".",
+						"answer": "Arabic"
+					},
+					{
+						"before": "Their teacher is",
+						"options": [
+							"American",
+							"Egyptian"
+						],
+						"after": ".",
+						"answer": "American"
+					},
+					{
+						"before": "They are",
+						"options": [
+							"late",
+							"not late"
+						],
+						"after": ".",
+						"answer": "not late"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe quién es: Ana, Omar o Ms. Grant.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "“I am from Egypt.”",
+						"answer": "Omar"
+					},
+					{
+						"prompt": "“I am from Colombia.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“I speak Arabic.”",
+						"answer": "Omar"
+					},
+					{
+						"prompt": "“I speak Spanish.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“She is from New York.” (Omar talks about her.)",
+						"answer": "Ms. Grant"
+					},
+					{
+						"prompt": "“Welcome to Queens!”",
+						"answer": "Omar"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Countries, nationalities, languages",
+			"subheading": "Mexico, Mexican, Spanish: siempre con mayúscula",
+			"photo": {
+				"photo": "b2en11_from_gram",
+				"caption": "Flags of many countries."
+			},
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "País, nacionalidad, idioma",
+					"head": [
+						{
+							"text": "country"
+						},
+						{
+							"text": "nationality"
+						},
+						{
+							"text": "language"
+						}
+					],
+					"rows": [
+						[
+							"*Mexico*",
+							"Mexican",
+							"Spanish"
+						],
+						[
+							"*Colombia*",
+							"Colombian",
+							"Spanish"
+						],
+						[
+							"*Egypt*",
+							"Egyptian",
+							"Arabic"
+						],
+						[
+							"*Brazil*",
+							"Brazilian",
+							"Portuguese"
+						],
+						[
+							"*France*",
+							"French",
+							"French"
+						],
+						[
+							"*the United States*",
+							"American",
+							"English"
+						]
+					],
+					"note": "En español van con minúscula (mexicano, inglés); en inglés, siempre con mayúscula."
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "De dónde eres",
+							"note": "Dos formas, el mismo sentido. Nunca *of*.",
+							"rows": [
+								{
+									"a": "¿De dónde eres?",
+									"b": "Where are you from?"
+								},
+								{
+									"a": "Soy de Egipto.",
+									"b": "I am from Egypt."
+								},
+								{
+									"a": "Soy egipcio.",
+									"b": "I am Egyptian."
+								},
+								{
+									"a": "Es de Canadá.",
+									"b": "She is from Canada."
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "tip",
+							"title": "Hablar un idioma",
+							"text": "**I speak** Arabic. · **I speak** English and Spanish. Sin *the*: *I speak English*, no *the English*. Aprende estas frases tal cual."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Dos cosas que cambian",
+					"text": "*the United States*, con **the**. Y *I am from of Egypt* ✗: el origen siempre se dice con **from**."
+				}
+			],
+			"fact": "En inglés *American* quiere decir casi siempre «de Estados Unidos». A alguien de Colombia se le dice *Colombian*, y a alguien de Canadá, *Canadian*.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I am from",
+						"options": [
+							"Mexico",
+							"Mexican"
+						],
+						"after": ".",
+						"answer": "Mexico"
+					},
+					{
+						"before": "She is",
+						"options": [
+							"brazilian",
+							"Brazilian"
+						],
+						"after": ".",
+						"answer": "Brazilian"
+					},
+					{
+						"before": "Where are you",
+						"options": [
+							"from",
+							"of"
+						],
+						"after": "?",
+						"answer": "from"
+					},
+					{
+						"before": "He speaks",
+						"options": [
+							"Egypt",
+							"Arabic"
+						],
+						"after": ".",
+						"answer": "Arabic"
+					},
+					{
+						"before": "They are from",
+						"options": [
+							"the United States",
+							"United States"
+						],
+						"after": ".",
+						"answer": "the United States"
+					},
+					{
+						"before": "In Brazil people speak",
+						"options": [
+							"Brazilian",
+							"Portuguese"
+						],
+						"after": ".",
+						"answer": "Portuguese"
+					}
+				]
+			}
+		},
+		{
+			"heading": "To be: not and questions",
+			"subheading": "No soy, no eres, y ¿Eres…?",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Tres formas del verbo",
+					"head": [
+						{
+							"text": "affirmative"
+						},
+						{
+							"text": "negative"
+						},
+						{
+							"text": "question"
+						}
+					],
+					"rows": [
+						[
+							"I am",
+							"I am not · *I’m not*",
+							"Am I?"
+						],
+						[
+							"you are",
+							"you are not · *aren’t*",
+							"Are you?"
+						],
+						[
+							"he / she / it is",
+							"is not · *isn’t*",
+							"Is he? Is she? Is it?"
+						],
+						[
+							"we / they are",
+							"are not · *aren’t*",
+							"Are we? Are they?"
+						]
+					],
+					"note": "Para preguntar, el verbo va primero: *You are a student* → *Are you a student?*"
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "Respuestas cortas",
+							"note": "Sí o no, el pronombre y el verbo.",
+							"rows": [
+								{
+									"a": "Are you Ana? · Sí.",
+									"b": "Yes, I am."
+								},
+								{
+									"a": "Is he Egyptian? · No.",
+									"b": "No, he isn’t."
+								},
+								{
+									"a": "Are they friends? · Sí.",
+									"b": "Yes, they are."
+								},
+								{
+									"a": "Are you from Spain? · No.",
+									"b": "No, I’m not."
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Sin contraer al final",
+							"text": "*Yes, I am.* ✓ — *Yes, I’m.* ✗. Después de **yes**, el verbo va entero. Con **I**, el negativo es *I’m not*; no existe *amn’t*."
+						}
+					]
+				}
+			],
+			"fact": "En español la pregunta se nota por el tono. En inglés se nota por el orden: el verbo va delante, y no hace falta nada más.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "He",
+						"options": [
+							"isn’t",
+							"aren’t"
+						],
+						"after": "from Spain.",
+						"answer": "isn’t"
+					},
+					{
+						"before": "",
+						"options": [
+							"Is",
+							"Are"
+						],
+						"after": "you a student?",
+						"answer": "Are"
+					},
+					{
+						"before": "",
+						"options": [
+							"Is",
+							"Are"
+						],
+						"after": "she Brazilian?",
+						"answer": "Is"
+					},
+					{
+						"before": "Are they friends? — Yes, they",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": ".",
+						"answer": "are"
+					},
+					{
+						"before": "I",
+						"options": [
+							"am not",
+							"amn’t"
+						],
+						"after": "from Japan.",
+						"answer": "am not"
+					},
+					{
+						"before": "We",
+						"options": [
+							"isn’t",
+							"aren’t"
+						],
+						"after": "late.",
+						"answer": "aren’t"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_from_doc",
+		"caption": "A class list.",
+		"intro": "La lista de la clase de la señora Grant: nombre, país e idioma de cada estudiante, y un recado de la profesora. Lee la lista y responde.",
+		"fact": "En las clases de inglés de Estados Unidos es muy normal que cada estudiante hable un idioma distinto. Por eso la clase se hace solo en inglés, y todos aprenden juntos.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the list",
+				"instruction": "Busca cada dato en la lista y escríbelo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Omar is from",
+						"after": "",
+						"answer": "Egypt"
+					},
+					{
+						"before": "Ana speaks",
+						"after": "",
+						"answer": "Spanish"
+					},
+					{
+						"before": "Kenji is from",
+						"after": "",
+						"answer": "Japan"
+					},
+					{
+						"before": "Camila speaks",
+						"after": "",
+						"answer": "Portuguese"
+					},
+					{
+						"before": "The teacher is",
+						"after": "",
+						"answer": "Ms. Grant"
+					}
+				]
+			},
+			{
+				"title": "Is it true?",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Is Omar Colombian?",
+						"options": [
+							"No, he isn’t.",
+							"Yes, he is."
+						],
+						"after": "",
+						"answer": "No, he isn’t."
+					},
+					{
+						"before": "Is Ana from Colombia?",
+						"options": [
+							"No, she isn’t.",
+							"Yes, she is."
+						],
+						"after": "",
+						"answer": "Yes, she is."
+					},
+					{
+						"before": "Is Camila from Mexico?",
+						"options": [
+							"No, she isn’t.",
+							"Yes, she is."
+						],
+						"after": "",
+						"answer": "No, she isn’t."
+					},
+					{
+						"before": "Are Ana and Omar students?",
+						"options": [
+							"No, they aren’t.",
+							"Yes, they are."
+						],
+						"after": "",
+						"answer": "Yes, they are."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Countries and languages",
+			"instruction": "Une con una línea cada país con su idioma.",
+			"kind": "match",
+			"left": [
+				"Mexico",
+				"Egypt",
+				"Brazil",
+				"France",
+				"China",
+				"the United States"
+			],
+			"right": [
+				"Chinese",
+				"Arabic",
+				"English",
+				"French",
+				"Spanish",
+				"Portuguese"
+			],
+			"answers": [
+				4,
+				1,
+				5,
+				3,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Capital letter",
+			"instruction": "Rodea la forma correcta, con mayúscula o con minúscula.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "She is",
+					"options": [
+						"Spanish",
+						"spanish"
+					],
+					"after": ".",
+					"answer": "Spanish"
+				},
+				{
+					"before": "He is",
+					"options": [
+						"egyptian",
+						"Egyptian"
+					],
+					"after": ".",
+					"answer": "Egyptian"
+				},
+				{
+					"before": "I speak",
+					"options": [
+						"English",
+						"english"
+					],
+					"after": ".",
+					"answer": "English"
+				},
+				{
+					"before": "They are from",
+					"options": [
+						"mexico",
+						"Mexico"
+					],
+					"after": ".",
+					"answer": "Mexico"
+				},
+				{
+					"before": "We are",
+					"options": [
+						"Canadian",
+						"canadian"
+					],
+					"after": ".",
+					"answer": "Canadian"
+				},
+				{
+					"before": "I am",
+					"options": [
+						"brazilian",
+						"Brazilian"
+					],
+					"after": ".",
+					"answer": "Brazilian"
+				}
+			]
+		},
+		{
+			"title": "Where from?",
+			"instruction": "Completa con la nacionalidad: Mexican · Colombian · Egyptian · Brazilian · American · Canadian.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana is from Colombia. She is",
+					"after": ".",
+					"answer": "Colombian"
+				},
+				{
+					"before": "Omar is from Egypt. He is",
+					"after": ".",
+					"answer": "Egyptian"
+				},
+				{
+					"before": "Luis is from Mexico. He is",
+					"after": ".",
+					"answer": "Mexican"
+				},
+				{
+					"before": "Camila is from Brazil. She is",
+					"after": ".",
+					"answer": "Brazilian"
+				},
+				{
+					"before": "Ms. Grant is from the United States. She is",
+					"after": ".",
+					"answer": "American"
+				},
+				{
+					"before": "Eva is from Canada. She is",
+					"after": ".",
+					"answer": "Canadian"
+				}
+			]
+		},
+		{
+			"title": "Not true",
+			"instruction": "Escribe la frase en negativo con *is not* o *are not*, sin contracciones.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Omar is from Colombia.",
+					"answer": "Omar is not from Colombia."
+				},
+				{
+					"prompt": "Ana is Egyptian.",
+					"answer": "Ana is not Egyptian."
+				},
+				{
+					"prompt": "We are from Spain.",
+					"answer": "We are not from Spain."
+				},
+				{
+					"prompt": "They are students.",
+					"answer": "They are not students."
+				},
+				{
+					"prompt": "You are late.",
+					"answer": "You are not late."
+				},
+				{
+					"prompt": "Ms. Grant is Japanese.",
+					"answer": "Ms. Grant is not Japanese."
+				}
+			]
+		},
+		{
+			"title": "Make a question",
+			"instruction": "Escribe la pregunta. Empieza con *Are* o *Is*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "You are a student. (pregunta)",
+					"answer": "Are you a student?"
+				},
+				{
+					"prompt": "She is Brazilian. (pregunta)",
+					"answer": "Is she Brazilian?"
+				},
+				{
+					"prompt": "They are friends. (pregunta)",
+					"answer": "Are they friends?"
+				},
+				{
+					"prompt": "Omar is from Egypt. (pregunta)",
+					"answer": "Is Omar from Egypt?"
+				},
+				{
+					"prompt": "It is a big city. (pregunta)",
+					"answer": "Is it a big city?"
+				},
+				{
+					"prompt": "We are late. (pregunta)",
+					"answer": "Are we late?"
+				}
+			]
+		},
+		{
+			"title": "Short answers",
+			"instruction": "Rodea la respuesta corta correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Are you Ana? — Yes,",
+					"options": [
+						"I am.",
+						"I’m."
+					],
+					"after": "",
+					"answer": "I am."
+				},
+				{
+					"before": "Is Omar Egyptian? — Yes,",
+					"options": [
+						"he’s.",
+						"he is."
+					],
+					"after": "",
+					"answer": "he is."
+				},
+				{
+					"before": "Are they Mexican? — No,",
+					"options": [
+						"they aren’t.",
+						"they isn’t."
+					],
+					"after": "",
+					"answer": "they aren’t."
+				},
+				{
+					"before": "Is she from Spain? — No,",
+					"options": [
+						"she aren’t.",
+						"she isn’t."
+					],
+					"after": "",
+					"answer": "she isn’t."
+				},
+				{
+					"before": "Are we late? — Yes,",
+					"options": [
+						"we are.",
+						"we’re."
+					],
+					"after": "",
+					"answer": "we are."
+				},
+				{
+					"before": "Are you Brazilian? — No,",
+					"options": [
+						"I amn’t.",
+						"I’m not."
+					],
+					"after": "",
+					"answer": "I’m not."
+				}
+			]
+		},
+		{
+			"title": "Listen again",
+			"instruction": "Escucha otra vez al viajero del hostal y completa. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The traveler’s name is",
+					"after": ".",
+					"answer": "Carlos"
+				},
+				{
+					"before": "His last name is M-E-N-D-E-",
+					"after": ".",
+					"answer": "Z"
+				},
+				{
+					"before": "He is from",
+					"after": ".",
+					"answer": "Mexico"
+				},
+				{
+					"before": "He is",
+					"after": "years old.",
+					"answer": "22"
+				},
+				{
+					"before": "His room is number",
+					"after": "on the second floor.",
+					"answer": "14"
+				},
+				{
+					"before": "Breakfast is at",
+					"after": "o’clock, in the kitchen.",
+					"answer": "8"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "The class · la clase",
+				"items": [
+					{
+						"de": "classmate",
+						"en": "compañero, compañera de clase",
+						"eg": "Omar is my *classmate*."
+					},
+					{
+						"de": "name",
+						"en": "nombre",
+						"eg": "My *name* is Ana."
+					},
+					{
+						"de": "country",
+						"en": "país",
+						"eg": "Colombia is a big *country*."
+					},
+					{
+						"de": "language",
+						"en": "idioma",
+						"eg": "Arabic is a *language*."
+					},
+					{
+						"de": "list",
+						"en": "lista",
+						"eg": "Ana is on the class *list*."
+					},
+					{
+						"de": "school",
+						"en": "escuela",
+						"eg": "This is our *school*."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "big",
+						"en": "grande",
+						"eg": "Colombia is a *big* country."
+					},
+					{
+						"de": "small",
+						"en": "pequeño",
+						"eg": "The classroom is *small*."
+					},
+					{
+						"de": "late",
+						"en": "tarde, con retraso",
+						"eg": "We are not *late*."
+					},
+					{
+						"de": "new",
+						"en": "nuevo",
+						"eg": "Ana is *new* in New York."
+					},
+					{
+						"de": "from",
+						"en": "de (origen)",
+						"eg": "I am *from* Egypt."
+					},
+					{
+						"de": "too",
+						"en": "también",
+						"eg": "Omar is a student *too*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "yes",
+						"en": "sí",
+						"eg": "*Yes*, I am."
+					},
+					{
+						"de": "no",
+						"en": "no",
+						"eg": "*No*, I am not."
+					},
+					{
+						"de": "and",
+						"en": "y",
+						"eg": "Ana *and* Omar are friends."
+					},
+					{
+						"de": "or",
+						"en": "o",
+						"eg": "Is it a bus *or* a train?"
+					},
+					{
+						"de": "our",
+						"en": "nuestro",
+						"eg": "This is *our* station."
+					},
+					{
+						"de": "welcome",
+						"en": "bienvenido",
+						"eg": "*Welcome* to Queens!"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: from · speak · not · classmate · Are · and.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I am",
+					"after": "Egypt.",
+					"answer": "from"
+				},
+				{
+					"before": "I",
+					"after": "Arabic.",
+					"answer": "speak"
+				},
+				{
+					"before": "Omar is",
+					"after": "Colombian.",
+					"answer": "not"
+				},
+				{
+					"before": "Omar is my",
+					"after": ".",
+					"answer": "classmate"
+				},
+				{
+					"before": "",
+					"after": "you a student?",
+					"answer": "Are"
+				},
+				{
+					"before": "Ana",
+					"after": "Omar are friends.",
+					"answer": "and"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De las páginas del capítulo 2. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "¿Cómo se escribe?",
+					"answer": "How do you spell it?"
+				},
+				{
+					"prompt": "Tengo diecisiete años.",
+					"answer": "I am seventeen."
+				},
+				{
+					"prompt": "Necesito una tarjeta de la biblioteca, por favor.",
+					"answer": "I need a library card, please."
+				},
+				{
+					"prompt": "13 (con letras)",
+					"answer": "thirteen"
+				},
+				{
+					"prompt": "40 es forty; 14 es…",
+					"answer": "fourteen"
+				},
+				{
+					"prompt": "ana punto lee arroba mail punto com",
+					"answer": "ana dot lee at mail dot com"
+				},
+				{
+					"prompt": "Miller tiene doble L: M-I-___-E-R",
+					"answer": "double L"
+				},
+				{
+					"prompt": "Más despacio, por favor.",
+					"answer": "Slower, please."
+				}
+			]
+		},
+		"write": {
+			"title": "About you",
+			"intro": "Lee cómo Omar se presenta a la clase. Después escribe tú: tu nombre, de dónde eres, qué idioma hablas y una cosa que *no* eres.",
+			"model": {
+				"by": "Omar, in class",
+				"de": "Hello! My name is Omar.\nI am from Egypt. I am Egyptian.\nI speak Arabic.\nI am a student. I am not American.\nNice to meet you!",
+				"en": "¡Hola! Me llamo Omar. · Soy de Egipto. Soy egipcio. · Hablo árabe. · Soy estudiante. No soy estadounidense. · ¡Mucho gusto!"
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases para presentarte a la clase.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "Hello! My name is Luis. I am from Mexico. I am Mexican. I speak Spanish. I am not Canadian.",
+				"items": [
+					{
+						"before": "Hello! My name is",
+						"after": "."
+					},
+					{
+						"before": "I am from",
+						"after": "."
+					},
+					{
+						"before": "I am",
+						"after": "."
+					},
+					{
+						"before": "I speak",
+						"after": "."
+					},
+					{
+						"before": "I am not",
+						"after": "."
+					}
+				]
+			},
+			"checklist": [
+				"País, nacionalidad e idioma llevan mayúscula: *Mexico, Mexican, Spanish*.",
+				"El origen se dice con *from*: *I am from…*; nunca con *of*.",
+				"El negativo lleva *not* detrás de *am / is / are*: *I am not American*."
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y preséntate en voz alta: quién eres, de dónde eres, cuántos años tienes, un teléfono y cómo se escribe tu nombre. La tutora te corrige la pronunciación. Tres minutos."
+	},
+	"listen": {
+		"intro": "El viajero del hostal dice su nombre, de dónde es y su habitación. Escúchalo una vez para saber quién habla y otra para atrapar cada dato. Después haz el ejercicio 7."
+	},
+	"canDo": [
+		"Puedo decir de dónde soy y qué idiomas hablo.",
+		"Puedo escribir países, nacionalidades e idiomas con mayúscula.",
+		"Puedo decir que algo *no* es así, con *isn’t* y *aren’t*.",
+		"Puedo preguntar *Are you…?* y dar la respuesta corta."
+	]
+}

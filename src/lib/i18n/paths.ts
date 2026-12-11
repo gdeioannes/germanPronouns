@@ -97,6 +97,60 @@ export function localPages(courseId: string, quizzes: { id: string; level?: stri
 	];
 }
 
+/**
+ * The English course is for Spanish speakers: its pages exist in Spanish
+ * only, at /es/…, whatever language the visitor had before.
+ */
+export const ENGLISH_COURSE = 'en_cert_a1';
+export const ENGLISH_HOME = '/ingles';
+/** The English books' shelf, and (below it) one page per printed book: /es/ingles/libros/a1-1. */
+export const ENGLISH_BOOKS_PATH = `${ENGLISH_HOME}/libros`;
+
+/** The one language a page is written in, if it has only one: "/es/ingles" → "es". */
+export function onlyLang(pathname: string): PrefixLang | null {
+	const bare = stripLang(pathname);
+	const course = `/course/${ENGLISH_COURSE}`;
+	return bare === ENGLISH_HOME || bare.startsWith(`${ENGLISH_HOME}/`) || bare === course || bare.startsWith(`${course}/`) ? 'es' : null;
+}
+
+/** The course a visitor has before they pick one. */
+export const DEFAULT_COURSE = 'de_cert_a1';
+
+// The pages every course shares: on them the bar, the footer, the notices and
+// the statistics follow the course the learner is on.
+const SHARED = ['/', '/settings', '/pinned', '/about', '/contact', '/legal', '/credits'];
+
+/** One of the pages every course shares ("/es/settings", "/forum/…"). */
+export function sharedPage(pathname: string): boolean {
+	const bare = stripLang(pathname);
+	return SHARED.includes(bare) || bare.startsWith('/forum');
+}
+
+/**
+ * The course a page belongs to, for the statistics: a course's own pages say
+ * it in the address; a shared page follows the course the learner is on
+ * (`active`, '' when unknown); everything else is the German course's (its
+ * books, its level check, its games).
+ */
+export function pageCourse(pathname: string, active = ''): string {
+	const own = stripLang(pathname).match(/^\/course\/([^/]+)/)?.[1];
+	if (own) return own;
+	if (onlyLang(pathname)) return ENGLISH_COURSE;
+	return sharedPage(pathname) && active ? active : DEFAULT_COURSE;
+}
+
+/** The English course's bare paths: each is published once, under /es/. */
+export function englishPages(quizzes: { id: string; level?: string | null }[]): string[] {
+	const levels = [...new Set(quizzes.map((q) => q.level).filter((l): l is string => !!l))];
+	return [
+		ENGLISH_HOME,
+		ENGLISH_BOOKS_PATH,
+		`/course/${ENGLISH_COURSE}`,
+		...levels.map((l) => `/course/${ENGLISH_COURSE}/level/${l}`),
+		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`)
+	];
+}
+
 /** Where the same page lives in another language: "/tr/about" in Arabic → "/ar/about", in English → "/about". */
 export function addressIn(l: string, pathname: string): string {
 	return withLang(l === 'en' ? null : l, stripLang(pathname));
@@ -112,7 +166,8 @@ const STATIC_TWINS = new Set(['/', '/about', '/contact', '/start', '/settings', 
  * localPages() for every exercise.
  */
 export function hasTwin(path: string): boolean {
-	if (STATIC_TWINS.has(path)) return true;
+	if (STATIC_TWINS.has(path) || path === ENGLISH_HOME || path === ENGLISH_BOOKS_PATH) return true;
+	if (path.startsWith(`${ENGLISH_BOOKS_PATH}/`)) return true;
 	const book = path.match(/^\/books\/([^/]+)$/);
 	if (book) return (LOCAL_LEVELS as readonly string[]).some((l) => bookSlug(l) === book[1]);
 	const m = path.match(/^\/course\/[^/]+(?:\/(level|quiz)\/([^/]+))?$/);

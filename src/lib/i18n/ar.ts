@@ -2318,6 +2318,9 @@ export const AR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"ما حفظته لتعود إليه. في أي تمرين، اضغط «تثبيت» في الأعلى لتحفظ التمرين كله أو السؤال الظاهر على الشاشة.",
 	"Unpinned.": "أُلغي التثبيت.",
+	"{course} it is.": "اخترت {course}.",
+	"Your {course} pins": "مثبّتاتك في {course}",
+	"{n} in {course}": "{n} في {course}",
 	"Undo": "تراجع",
 	"Pinned again.": "ثُبّت من جديد.",
 	"Nothing pinned yet": "لا شيء مثبّت بعد",
@@ -3673,4 +3676,7 @@ export const AR: Record<string, string> = {
 		"اختر النجوم أولًا.",
 	"Feedback":
 		"رأيك",
+	"Text {n}": "النص {n}",
+	"Text": "النص",
+	"Slower": "أبطأ",
 };

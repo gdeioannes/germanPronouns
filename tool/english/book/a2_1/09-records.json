@@ -1,0 +1,1535 @@
+{
+	"id": "records",
+	"n": 9,
+	"title": "The biggest, the fastest",
+	"subtitle": "Adverbios (quickly, carefully, well) y superlativos (the biggest, the most expensive)",
+	"world": "Death Valley, California",
+	"accent": "terracotta",
+	"quiz": "en_a2_1_superlatives",
+	"listenQuiz": "en_a2_1_listen_grandpa",
+	"speakQuiz": "en_a2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "Death Valley · At the fair · How big?",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_1_read_records",
+				"for": "The hottest place",
+				"note": "Lee y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_1_adverbs",
+				"for": "Quickly, carefully, well",
+				"note": "Elige el adverbio que va con cada verbo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_1_superlatives",
+				"for": "The biggest, the most expensive",
+				"note": "Elige the …-est o the most … en cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_1_listen_grandpa",
+				"for": "A grandfather remembers",
+				"note": "Una conversación con otro abuelo y otra historia; apunta los datos que oigas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_1_adverbs",
+				"for": "Exercises 1 and 2 · Adverbs",
+				"note": "Más frases con adverbios, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_1_superlatives",
+				"for": "Exercises 3, 5 and 6 · Superlatives",
+				"note": "Más frases con the biggest, the best, the most …"
+			},
+			{
+				"quiz": "en_a2_1_speak_check",
+				"for": "The biggest and the best",
+				"note": "Habla con una IA: cuenta el lugar más grande, más caluroso o más bonito que conoces."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_1_vocabulary",
+				"for": "More words",
+				"note": "Repasa las palabras de las dos páginas con las tarjetas."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un valle de récords, de una feria del condado y de las medidas. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Death Valley · el Valle de la Muerte",
+				"items": [
+					{
+						"de": "basin",
+						"en": "cuenca",
+						"image": "enb_basin"
+					},
+					{
+						"de": "below sea level",
+						"en": "bajo el nivel del mar"
+					},
+					{
+						"de": "dune",
+						"en": "duna",
+						"image": "enb_dune"
+					},
+					{
+						"de": "shade",
+						"en": "sombra",
+						"image": "enb_shade"
+					},
+					{
+						"de": "heat",
+						"en": "calor intenso"
+					},
+					{
+						"de": "cactus",
+						"en": "cactus",
+						"image": "enb_cactus"
+					},
+					{
+						"de": "lizard",
+						"en": "lagartija",
+						"image": "enb_lizard"
+					},
+					{
+						"de": "rattlesnake",
+						"en": "serpiente de cascabel",
+						"image": "enb_rattlesnake"
+					},
+					{
+						"de": "scorpion",
+						"en": "escorpión",
+						"image": "enb_scorpion"
+					},
+					{
+						"de": "thirst",
+						"en": "sed"
+					}
+				]
+			},
+			{
+				"title": "At the fair · en la feria",
+				"items": [
+					{
+						"de": "county fair",
+						"en": "feria del condado",
+						"image": "enb_county_fair"
+					},
+					{
+						"de": "contest",
+						"en": "concurso"
+					},
+					{
+						"de": "prize",
+						"en": "premio"
+					},
+					{
+						"de": "trophy",
+						"en": "trofeo",
+						"image": "enb_trophy"
+					},
+					{
+						"de": "winner",
+						"en": "ganador",
+						"image": "enb_winner"
+					},
+					{
+						"de": "judge",
+						"en": "juez",
+						"image": "enb_fair_judge"
+					},
+					{
+						"de": "quilt",
+						"en": "colcha de retazos",
+						"image": "enb_quilt"
+					},
+					{
+						"de": "tractor",
+						"en": "tractor",
+						"image": "traktor"
+					},
+					{
+						"de": "barn",
+						"en": "granero",
+						"image": "enb_barn"
+					},
+					{
+						"de": "pig",
+						"en": "cerdo",
+						"image": "enb_pig"
+					},
+					{
+						"de": "goat",
+						"en": "cabra",
+						"image": "ziege"
+					},
+					{
+						"de": "cow",
+						"en": "vaca",
+						"image": "enb_cow"
+					}
+				]
+			},
+			{
+				"title": "How big? · qué tan grande",
+				"items": [
+					{
+						"de": "depth",
+						"en": "profundidad"
+					},
+					{
+						"de": "height",
+						"en": "altura"
+					},
+					{
+						"de": "length",
+						"en": "largo, longitud"
+					},
+					{
+						"de": "width",
+						"en": "ancho"
+					},
+					{
+						"de": "speed",
+						"en": "velocidad"
+					},
+					{
+						"de": "inch",
+						"en": "pulgada"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She walks slowly. ",
+				"en": " Ella camina despacio."
+			},
+			{
+				"de": "He drives carefully. ",
+				"en": " Él maneja con cuidado."
+			},
+			{
+				"de": "I speak English well. ",
+				"en": " Hablo bien inglés."
+			},
+			{
+				"de": "Don’t run so fast. ",
+				"en": " No corras tan rápido."
+			},
+			{
+				"de": "It is the hottest place in the world. ",
+				"en": " Es el lugar más caluroso del mundo."
+			},
+			{
+				"de": "It is the lowest place in North America. ",
+				"en": " Es el lugar más bajo de América del Norte."
+			},
+			{
+				"de": "This is the best pie. ",
+				"en": " Este es el mejor pastel."
+			},
+			{
+				"de": "It is the most beautiful lake. ",
+				"en": " Es el lago más bonito."
+			},
+			{
+				"de": "He is the fastest runner. ",
+				"en": " Él es el corredor más rápido."
+			},
+			{
+				"de": "It is one of the biggest. ",
+				"en": " Es uno de los más grandes."
+			}
+		],
+		"more": "Also in the valley · también en el valle"
+	},
+	"opener": {
+		"photo": "b2en21_records_opener",
+		"caption": "Badwater Basin in Death Valley, California.",
+		"questions": [
+			"Are there mountains in the photo?",
+			"What color is the sky?",
+			"Are there trees?"
+		],
+		"fact": "Badwater Basin está a 282 pies (86 metros) bajo el nivel del mar: es el punto más bajo de América del Norte. Lo blanco del suelo es sal. El récord oficial de temperatura del aire más alta es de Death Valley: 134 °F (unos 57 °C), en 1913. Algunos expertos dudan de esa medición, pero sigue siendo el registro oficial.",
+		"en": {
+			"caption": "Badwater Basin en el Valle de la Muerte, California.",
+			"questions": [
+				"¿Hay montañas en la foto?",
+				"¿De qué color es el cielo?",
+				"¿Hay árboles?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 62,
+				"y": 14,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 20,
+				"y": 25,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "mountain",
+				"x": 55,
+				"y": 34,
+				"en": "montaña",
+				"image": "cpd_berg"
+			},
+			{
+				"de": "salt flat",
+				"x": 70,
+				"y": 47,
+				"en": "salar"
+			},
+			{
+				"de": "backpack",
+				"x": 18,
+				"y": 58,
+				"side": "left",
+				"en": "mochila",
+				"image": "rucksack"
+			},
+			{
+				"de": "walkway",
+				"x": 12,
+				"y": 62,
+				"en": "pasarela"
+			},
+			{
+				"de": "crust",
+				"x": 40,
+				"y": 86,
+				"en": "costra"
+			},
+			{
+				"de": "pool",
+				"x": 90,
+				"y": 72,
+				"side": "left",
+				"en": "charco, poza"
+			}
+		]
+	},
+	"reading": {
+		"title": "The hottest place",
+		"intro": "Ana, Tom y Ben visitan Death Valley, el Valle de la Muerte, en pleno desierto. Tom dice que él es el caminante más rápido del mundo. Hace noventa y cinco grados Fahrenheit, y Tom no tiene agua.",
+		"photos": [
+			{
+				"photo": "b2en21_records_read1",
+				"caption": "The dunes of Mesquite Flat in Death Valley."
+			},
+			{
+				"photo": "b2en21_records_read2",
+				"caption": "A road near the dunes and the mountains."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Look at this place! It is so quiet and so white."
+			},
+			{
+				"who": "Ben",
+				"de": "This is Badwater Basin. It is the lowest place in North America."
+			},
+			{
+				"who": "Ben",
+				"de": "We are two hundred eighty-two feet below sea level."
+			},
+			{
+				"who": "Tom",
+				"de": "And I am the fastest walker in the world. Watch me!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, walk slowly. It is ninety-five degrees."
+			},
+			{
+				"who": "Tom",
+				"de": "I am fine. I walk fast, and I walk well."
+			},
+			{
+				"who": "Ben",
+				"de": "Listen carefully, Tom. The sign says: Drink water. It is the first rule here."
+			},
+			{
+				"who": "Tom",
+				"de": "I don’t need water. I feel great."
+			},
+			{
+				"who": "Ben",
+				"de": "Look at that mountain. It is Telescope Peak, the highest mountain in the park."
+			},
+			{
+				"who": "Ana",
+				"de": "Wow! It is beautiful. Tom? Where is Tom?"
+			},
+			{
+				"who": "Tom",
+				"de": "I am here, in the shade. I walked very fast, and now I am so tired."
+			},
+			{
+				"who": "Ana",
+				"de": "And where is your water?"
+			},
+			{
+				"who": "Tom",
+				"de": "In the car."
+			},
+			{
+				"who": "Ana",
+				"de": "Here, take my bottle. Drink slowly."
+			},
+			{
+				"who": "Tom",
+				"de": "Thank you, Ana. You are the most careful person I know."
+			}
+		],
+		"en": "Ana: ¡Mira este lugar! Es muy silencioso y muy blanco. · Ben: Este es Badwater Basin. Es el lugar más bajo de América del Norte. · Ben: Estamos a doscientos ochenta y dos pies bajo el nivel del mar. · Tom: ¡Y yo soy el caminante más rápido del mundo! ¡Mírame! · Ana: Tom, camina despacio. Estamos a noventa y cinco grados. · Tom: Estoy bien. Camino rápido y camino bien. · Ben: Escucha con atención, Tom. El letrero dice: Toma agua. Es la primera regla aquí. · Tom: No necesito agua. Me siento genial. · Ben: Mira esa montaña. Es Telescope Peak, la montaña más alta del parque. · Ana: ¡Guau! Es preciosa. ¿Tom? ¿Dónde está Tom? · Tom: Aquí estoy, en la sombra. Caminé muy rápido y ahora estoy muy cansado. · Ana: ¿Y dónde está tu agua? · Tom: En el carro. · Ana: Toma, aquí está mi botella. Bebe despacio. · Tom: Gracias, Ana. Eres la persona más cuidadosa que conozco.",
+		"fact": "Telescope Peak mide unos 11,049 pies (unos 3,368 metros) y es el punto más alto del parque. En invierno puede tener nieve en la cima, mientras abajo, en el valle, hace calor.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Badwater Basin is the",
+						"options": [
+							"lowest",
+							"highest"
+						],
+						"after": "place in North America.",
+						"answer": "lowest"
+					},
+					{
+						"before": "Tom says he is the",
+						"options": [
+							"fastest",
+							"slowest"
+						],
+						"after": "walker in the world.",
+						"answer": "fastest"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"ninety-five",
+							"fifty"
+						],
+						"after": "degrees.",
+						"answer": "ninety-five"
+					},
+					{
+						"before": "Tom’s water is in the",
+						"options": [
+							"car",
+							"hotel"
+						],
+						"after": ".",
+						"answer": "car"
+					},
+					{
+						"before": "Ana gives Tom her",
+						"options": [
+							"bottle",
+							"hat"
+						],
+						"after": ".",
+						"answer": "bottle"
+					}
+				]
+			},
+			{
+				"title": "Questions about the text",
+				"instruction": "Lee el texto y contesta con pocas palabras.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Where are they?",
+						"answer": "In Death Valley."
+					},
+					{
+						"prompt": "How hot is it?",
+						"answer": "Ninety-five degrees."
+					},
+					{
+						"prompt": "What is the highest mountain in the park?",
+						"answer": "Telescope Peak."
+					},
+					{
+						"prompt": "Where is Tom?",
+						"answer": "In the shade."
+					},
+					{
+						"prompt": "Who gives water to Tom?",
+						"answer": "Ana."
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Quickly, carefully, well",
+			"subheading": "Adverbios: cómo se hace algo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Adjective + -ly = adverb",
+					"head": [
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "adverbio"
+						},
+						{
+							"text": "regla"
+						}
+					],
+					"rows": [
+						[
+							"slow",
+							"*slowly*",
+							"+ **-ly**"
+						],
+						[
+							"quick · careful · quiet · loud",
+							"*quickly* · *carefully* · *quietly* · *loudly*",
+							"+ **-ly**"
+						],
+						[
+							"easy · happy",
+							"*easily* · *happily*",
+							"**-y** pasa a **-ily**"
+						],
+						[
+							"good",
+							"*well*",
+							"irregular"
+						],
+						[
+							"fast · hard · late · early",
+							"*fast* · *hard* · *late* · *early*",
+							"no cambian"
+						]
+					],
+					"note": "Un adjetivo dice cómo **es** algo (*a slow bus*). Un adverbio dice cómo **se hace** algo (*He walks slowly*)."
+				},
+				{
+					"kind": "slots",
+					"title": "The adverb comes after the verb",
+					"head": [
+						"quién",
+						"verbo",
+						"cómo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "walks"
+								},
+								{
+									"de": "slowly."
+								}
+							],
+							"en": "Ana camina despacio."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "drives"
+								},
+								{
+									"de": "carefully."
+								}
+							],
+							"en": "Ben maneja con cuidado."
+						},
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "runs"
+								},
+								{
+									"de": "fast."
+								}
+							],
+							"en": "Tom corre rápido."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Adjective or adverb?",
+					"rows": [
+						{
+							"a": "She is a *careful* driver.",
+							"b": "Es una conductora cuidadosa. (cómo es)"
+						},
+						{
+							"a": "She drives *carefully*.",
+							"b": "Maneja con cuidado. (cómo maneja)"
+						},
+						{
+							"a": "He is a *good* cook.",
+							"b": "Es un buen cocinero."
+						},
+						{
+							"a": "He cooks *well*.",
+							"b": "Cocina bien."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "El adverbio no va entre el verbo y su objeto",
+					"text": "En español dices «habla bien inglés». En inglés el verbo y su objeto van juntos: **He speaks English well**, no *He speaks well English*. Y no digas *He speaks English good*: después del verbo hace falta el adverbio **well**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She sings",
+						"options": [
+							"happy",
+							"happily"
+						],
+						"after": ".",
+						"answer": "happily"
+					},
+					{
+						"before": "The music is",
+						"options": [
+							"loud",
+							"loudly"
+						],
+						"after": ".",
+						"answer": "loud"
+					},
+					{
+						"before": "Ben plays chess",
+						"options": [
+							"good",
+							"well"
+						],
+						"after": ".",
+						"answer": "well"
+					},
+					{
+						"before": "The cat sleeps",
+						"options": [
+							"quiet",
+							"quietly"
+						],
+						"after": ".",
+						"answer": "quietly"
+					},
+					{
+						"before": "Tom drives",
+						"options": [
+							"fast",
+							"fastly"
+						],
+						"after": ".",
+						"answer": "fast"
+					},
+					{
+						"before": "I read",
+						"options": [
+							"slowly books",
+							"books slowly"
+						],
+						"after": ".",
+						"answer": "books slowly"
+					}
+				]
+			},
+			"fact": "*Hard* es «con esfuerzo» (**He works hard**); *hardly* es «casi no» (**He hardly works**)."
+		},
+		{
+			"heading": "The biggest, the most expensive",
+			"subheading": "Superlativos: el más grande, el más caro",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three ways",
+					"head": [
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "superlativo"
+						},
+						{
+							"text": "regla"
+						}
+					],
+					"rows": [
+						[
+							"tall · long · cheap",
+							"**the tallest** · **the longest** · **the cheapest**",
+							"corto: the + **-est**"
+						],
+						[
+							"big · hot",
+							"**the biggest** · **the hottest**",
+							"una consonante: se duplica"
+						],
+						[
+							"dry · easy",
+							"**the driest** · **the easiest**",
+							"**-y** pasa a **-iest**"
+						],
+						[
+							"famous · expensive · beautiful",
+							"**the most famous** · **the most expensive**",
+							"largo: the **most** + adjetivo"
+						],
+						[
+							"good · bad · far",
+							"**the best** · **the worst** · **the farthest**",
+							"irregular"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The + superlative + noun + in …",
+					"head": [
+						"sujeto",
+						"verbo",
+						"superlativo",
+						"dónde"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Badwater"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "the lowest place"
+								},
+								{
+									"de": "in North America."
+								}
+							],
+							"en": "Badwater es el lugar más bajo de América del Norte."
+						},
+						{
+							"cells": [
+								{
+									"de": "Alaska"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "the biggest state"
+								},
+								{
+									"de": "in the U.S."
+								}
+							],
+							"en": "Alaska es el estado más grande de Estados Unidos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "the most careful"
+								},
+								{
+									"de": "in the class."
+								}
+							],
+							"en": "Ana es la más cuidadosa de la clase."
+						},
+						{
+							"cells": [
+								{
+									"de": "This"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "the best pie"
+								},
+								{
+									"de": "at the fair."
+								}
+							],
+							"en": "Este es el mejor pastel de la feria."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Compare two or compare all",
+					"rows": [
+						{
+							"a": "Alaska is *bigger* than Texas.",
+							"b": "Dos cosas: bigger **than**."
+						},
+						{
+							"a": "Alaska is *the biggest* state.",
+							"b": "Todas: the biggest."
+						},
+						{
+							"a": "This coat is *more expensive* than that one.",
+							"b": "Dos cosas."
+						},
+						{
+							"a": "This is *the most expensive* coat in the store.",
+							"b": "Todas: the most expensive."
+						}
+					],
+					"note": "Para dos cosas: **más … que** (*bigger than*). Para muchas: **el más …** (*the biggest*)."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con superlativo: in, no of",
+					"text": "En español dices «el lugar más bajo **del** mundo». En inglés, con un lugar o un grupo, se usa **in**: *the lowest place **in** North America*, *the best pie **in** the world*. Con una lista corta de personas o cosas, **of**: *the tallest **of** the three*. Y no se pone nunca *most* con *-est*: *the most tallest* es un error."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "This is the",
+						"options": [
+							"cheapest",
+							"cheaper"
+						],
+						"after": "hotel in town.",
+						"answer": "cheapest"
+					},
+					{
+						"before": "That was the",
+						"options": [
+							"most good",
+							"best"
+						],
+						"after": "pie of all.",
+						"answer": "best"
+					},
+					{
+						"before": "It is the",
+						"options": [
+							"most famous",
+							"famousest"
+						],
+						"after": "bridge in the city.",
+						"answer": "most famous"
+					},
+					{
+						"before": "He is the tallest boy",
+						"options": [
+							"in",
+							"of"
+						],
+						"after": "the class.",
+						"answer": "in"
+					},
+					{
+						"before": "We saw the",
+						"options": [
+							"worse",
+							"worst"
+						],
+						"after": "movie of the year.",
+						"answer": "worst"
+					},
+					{
+						"before": "She is the",
+						"options": [
+							"most young",
+							"youngest"
+						],
+						"after": "student.",
+						"answer": "youngest"
+					}
+				]
+			},
+			"fact": "Un récord se *sets* (se establece) y se *breaks* (se rompe): **She wants to set a new record**, **Can he break the record?** Y *a world record* es «un récord mundial»."
+		}
+	],
+	"document": {
+		"photo": "b2en21_records_doc",
+		"caption": "The results of a county fair",
+		"intro": "Los resultados de una feria del condado (inventada). *Lb* quiere decir libras (*pounds*) y *ft*, pies (*feet*). Cada fila es un concurso: primero, segundo y tercer lugar. Lee la hoja y contesta.",
+		"fact": "En las ferias del condado los vecinos llevan calabazas, tartas y animales para competir por un listón azul, el de primer lugar.",
+		"tasks": [
+			{
+				"title": "About the results",
+				"instruction": "Mira la hoja y escribe cada dato.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The heaviest pumpkin is",
+						"after": "pounds.",
+						"answer": "412"
+					},
+					{
+						"before": "The tallest sunflower is",
+						"after": "feet.",
+						"answer": "14"
+					},
+					{
+						"before": "The biggest watermelon is",
+						"after": "pounds.",
+						"answer": "52"
+					},
+					{
+						"before": "The best apple pie is by",
+						"after": "Greene.",
+						"answer": "Lois"
+					},
+					{
+						"before": "The most beautiful quilt is by",
+						"after": "Bell.",
+						"answer": "Nora"
+					}
+				]
+			},
+			{
+				"title": "Who is the winner?",
+				"instruction": "Rodea lo que dice la hoja.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Second place for the heaviest pumpkin is",
+						"options": [
+							"Jim Ortiz",
+							"Anna Weiss"
+						],
+						"after": ".",
+						"answer": "Jim Ortiz"
+					},
+					{
+						"before": "Second place for the tallest sunflower is",
+						"options": [
+							"Lucy Hart",
+							"Sam Cole"
+						],
+						"after": ".",
+						"answer": "Lucy Hart"
+					},
+					{
+						"before": "Third place for the best apple pie is",
+						"options": [
+							"Ellen Park",
+							"Tony Russo"
+						],
+						"after": ".",
+						"answer": "Ellen Park"
+					},
+					{
+						"before": "Second place for the biggest watermelon is",
+						"options": [
+							"47 lb",
+							"40 lb"
+						],
+						"after": ".",
+						"answer": "47 lb"
+					},
+					{
+						"before": "The third heaviest pumpkin is",
+						"options": [
+							"351 lb",
+							"388 lb"
+						],
+						"after": ".",
+						"answer": "351 lb"
+					}
+				]
+			}
+		],
+		"tall": true
+	},
+	"practise": [
+		{
+			"title": "Adjective or adverb?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ana walks",
+					"options": [
+						"slow",
+						"slowly"
+					],
+					"after": ".",
+					"answer": "slowly"
+				},
+				{
+					"before": "Ben is a",
+					"options": [
+						"careful",
+						"carefully"
+					],
+					"after": "driver.",
+					"answer": "careful"
+				},
+				{
+					"before": "Tom speaks",
+					"options": [
+						"quiet",
+						"quietly"
+					],
+					"after": ".",
+					"answer": "quietly"
+				},
+				{
+					"before": "Omar speaks English",
+					"options": [
+						"good",
+						"well"
+					],
+					"after": ".",
+					"answer": "well"
+				},
+				{
+					"before": "She is a",
+					"options": [
+						"good",
+						"well"
+					],
+					"after": "cook.",
+					"answer": "good"
+				},
+				{
+					"before": "He opens the box",
+					"options": [
+						"careful",
+						"carefully"
+					],
+					"after": ".",
+					"answer": "carefully"
+				}
+			]
+		},
+		{
+			"title": "Make the adverb",
+			"instruction": "Escribe el adverbio de la palabra entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ana walks",
+					"after": "(slow)",
+					"answer": "slowly"
+				},
+				{
+					"before": "Ben drives",
+					"after": "(careful)",
+					"answer": "carefully"
+				},
+				{
+					"before": "Tom talks",
+					"after": "(loud)",
+					"answer": "loudly"
+				},
+				{
+					"before": "The children play",
+					"after": "(happy)",
+					"answer": "happily"
+				},
+				{
+					"before": "She opens the door",
+					"after": "(quiet)",
+					"answer": "quietly"
+				},
+				{
+					"before": "He answers",
+					"after": "(quick)",
+					"answer": "quickly"
+				},
+				{
+					"before": "I can do it",
+					"after": "(easy)",
+					"answer": "easily"
+				},
+				{
+					"before": "My boss works",
+					"after": "(hard)",
+					"answer": "hard"
+				}
+			]
+		},
+		{
+			"title": "The + -est or the most?",
+			"instruction": "Escribe cada adjetivo en su columna.",
+			"kind": "sort",
+			"columns": [
+				"the … -est",
+				"the most …"
+			],
+			"words": [
+				"cold",
+				"interesting",
+				"heavy",
+				"dangerous",
+				"small",
+				"popular",
+				"old"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Another grandfather",
+			"instruction": "Escucha la grabación del código: es otra historia. Mia le pregunta a su abuelo Walt cómo era su pueblo (no son Ana, Tom y Ben). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "A movie ticket cost ... cents.",
+					"answer": "twenty-five"
+				},
+				{
+					"prompt": "Walt walked two ... to school.",
+					"answer": "miles"
+				},
+				{
+					"prompt": "His dog waited at the school ...",
+					"answer": "door"
+				},
+				{
+					"prompt": "At night they listened to stories on the ...",
+					"answer": "radio"
+				},
+				{
+					"prompt": "His mother made ... every Sunday.",
+					"answer": "bread"
+				},
+				{
+					"prompt": "They played ... in the street.",
+					"answer": "baseball"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Opposites",
+			"instruction": "Une cada palabra con su contrario.",
+			"kind": "match",
+			"left": [
+				"the hottest",
+				"the longest",
+				"the biggest",
+				"the best",
+				"the fastest",
+				"the cheapest"
+			],
+			"right": [
+				"the slowest",
+				"the most expensive",
+				"the coldest",
+				"the smallest",
+				"the shortest",
+				"the worst"
+			],
+			"answers": [
+				2,
+				4,
+				3,
+				5,
+				0,
+				1
+			]
+		},
+		{
+			"title": "The superlative",
+			"instruction": "Escribe el superlativo del adjetivo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Death Valley is one of",
+					"after": "places in the world. (hot)",
+					"answer": "the hottest"
+				},
+				{
+					"before": "Badwater is",
+					"after": "place in North America. (low)",
+					"answer": "the lowest"
+				},
+				{
+					"before": "This is",
+					"after": "pie at the fair. (good)",
+					"answer": "the best"
+				},
+				{
+					"before": "Ana is",
+					"after": "student in the class. (careful)",
+					"answer": "the most careful"
+				},
+				{
+					"before": "Alaska is",
+					"after": "state in the U.S. (big)",
+					"answer": "the biggest"
+				},
+				{
+					"before": "It was",
+					"after": "day of the trip. (bad)",
+					"answer": "the worst"
+				},
+				{
+					"before": "That is",
+					"after": "mountain in the park. (beautiful)",
+					"answer": "the most beautiful"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "She speaks quiet.",
+					"answer": "She speaks quietly."
+				},
+				{
+					"prompt": "Tom speaks well English.",
+					"answer": "Tom speaks English well."
+				},
+				{
+					"prompt": "She is the most tall girl.",
+					"answer": "She is the tallest girl."
+				},
+				{
+					"prompt": "It is the best place of the world.",
+					"answer": "It is the best place in the world."
+				},
+				{
+					"prompt": "Ana walks careful.",
+					"answer": "Ana walks carefully."
+				},
+				{
+					"prompt": "He is the goodest cook.",
+					"answer": "He is the best cook."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "compete",
+						"en": "competir",
+						"eg": "Ten farmers *compete* for the prize."
+					},
+					{
+						"de": "enter",
+						"en": "inscribirse, participar",
+						"eg": "I want to *enter* the contest."
+					},
+					{
+						"de": "harvest",
+						"en": "cosechar",
+						"eg": "Farmers *harvest* pumpkins in the fall."
+					},
+					{
+						"de": "break",
+						"en": "romper (un récord)",
+						"eg": "Can she *break* the record?"
+					},
+					{
+						"de": "set",
+						"en": "establecer (un récord)",
+						"eg": "He wants to *set* a new record."
+					},
+					{
+						"de": "survive",
+						"en": "sobrevivir",
+						"eg": "Animals *survive* in the heat."
+					}
+				]
+			},
+			{
+				"title": "How? · cómo",
+				"items": [
+					{
+						"de": "badly",
+						"en": "mal",
+						"eg": "He plays the guitar *badly*."
+					},
+					{
+						"de": "nervously",
+						"en": "con nervios",
+						"eg": "Ana waits *nervously*."
+					},
+					{
+						"de": "proudly",
+						"en": "con orgullo",
+						"eg": "She shows her prize *proudly*."
+					},
+					{
+						"de": "bravely",
+						"en": "con valentía",
+						"eg": "The boy answers *bravely*."
+					},
+					{
+						"de": "patiently",
+						"en": "con paciencia",
+						"eg": "We wait *patiently*."
+					}
+				]
+			},
+			{
+				"title": "Extremes · extremos",
+				"items": [
+					{
+						"de": "extreme",
+						"en": "extremo",
+						"eg": "The heat is *extreme*."
+					},
+					{
+						"de": "official",
+						"en": "oficial",
+						"eg": "This is the *official* result."
+					},
+					{
+						"de": "tough",
+						"en": "duro, difícil",
+						"eg": "The work is *tough*."
+					},
+					{
+						"de": "giant",
+						"en": "gigante",
+						"eg": "The *giant* pumpkin is orange."
+					},
+					{
+						"de": "unbelievable",
+						"en": "increíble",
+						"eg": "The heat is *unbelievable*."
+					},
+					{
+						"de": "by far",
+						"en": "con mucho, de lejos",
+						"eg": "It is *by far* the hottest place."
+					},
+					{
+						"de": "of all time",
+						"en": "de todos los tiempos",
+						"eg": "She is the best runner *of all time*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: compete · enter · harvest · set · survive · extreme. Usa cada palabra una vez.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I want to",
+					"after": "the pie contest.",
+					"answer": "enter"
+				},
+				{
+					"before": "Ten people",
+					"after": "for the first prize.",
+					"answer": "compete"
+				},
+				{
+					"before": "Farmers",
+					"after": "the pumpkins in the fall.",
+					"answer": "harvest"
+				},
+				{
+					"before": "Can a cactus",
+					"after": "in the desert? Yes, it can.",
+					"answer": "survive"
+				},
+				{
+					"before": "He wants to",
+					"after": "a new record.",
+					"answer": "set"
+				},
+				{
+					"before": "In summer the heat is",
+					"after": "in Death Valley.",
+					"answer": "extreme"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: lo que aprendiste en los capítulos anteriores y en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "I have lived here ___ 2020. (for / since)",
+					"answer": "since"
+				},
+				{
+					"prompt": "Have you ever ___ a bison? (see)",
+					"answer": "seen"
+				},
+				{
+					"prompt": "Ben gave the keys ___ Ana. (to / for)",
+					"answer": "to"
+				},
+				{
+					"prompt": "I ___ about you last night. (think)",
+					"answer": "thought"
+				},
+				{
+					"prompt": "We were ___ when it started to rain. (walk)",
+					"answer": "walking"
+				},
+				{
+					"prompt": "Where ___ you last night? (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "I called her three days ___. (ago / last)",
+					"answer": "ago"
+				},
+				{
+					"prompt": "She didn’t ___ to the party. (come)",
+					"answer": "come"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "The hottest place",
+			"intro": "Lee cómo Ana cuenta Death Valley y escribe cinco frases con adverbios y superlativos.",
+			"model": {
+				"by": "Ana",
+				"de": "Death Valley is the hottest place I have visited.\nTom walked quickly, but I walked carefully.\nBadwater is the lowest place in North America.\nThe salt was the whitest ground I ever saw.\nBen drives well, and I was happy.",
+				"en": "Death Valley es el lugar más caluroso que he visitado. Tom caminó rápido, pero yo caminé con cuidado. Badwater es el lugar más bajo de América del Norte. El suelo de sal era el más blanco que he visto. Ben maneja bien y yo estaba contenta."
+			},
+			"task": {
+				"title": "Your records",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The biggest",
+						"after": ""
+					},
+					{
+						"before": "The most beautiful place I have visited is",
+						"after": ""
+					},
+					{
+						"before": "My friend speaks English",
+						"after": ""
+					},
+					{
+						"before": "I walk",
+						"after": ""
+					},
+					{
+						"before": "The best food in my country is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "The biggest city I know is Bogotá. The most beautiful place I have visited is the beach. My friend speaks English well. I walk slowly in the heat. The best food in my country is rice with beans."
+			},
+			"checklist": [
+				"adverbio después del verbo o del objeto: *speaks English well*, nunca *speaks well English*",
+				"superlativo corto con *-est*, largo con *the most*: *the tallest*, *the most famous*",
+				"*in the world* y *in my country* (no *of*)"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale el lugar más caluroso, más grande o más bonito que has visitado. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Mia le pregunta a su abuelo Walt cómo era su pueblo cuando él era joven (no son Ana, Tom y Ben). Escúchalo una vez entero y apunta los datos que dice."
+	},
+	"canDo": [
+		"Puedo decir cómo se hace algo: walk slowly, drive carefully, speak English well",
+		"Puedo usar un adjetivo o un adverbio según lo que describo",
+		"Puedo decir the biggest, the fastest, the most expensive y the best",
+		"Puedo leer los resultados de un concurso: quién es el primero, el segundo y el tercero"
+	]
+}

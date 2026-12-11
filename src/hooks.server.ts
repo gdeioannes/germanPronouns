@@ -13,7 +13,7 @@
 import { catalog, loadCourse } from '$lib/content';
 import { serverLang } from '$lib/i18n/lang.svelte';
 import { preloadLanguage } from '$lib/i18n/content.svelte';
-import { localPages, pathLang, withLang } from '$lib/i18n/paths';
+import { ENGLISH_COURSE, englishPages, localPages, onlyLang, pathLang, withLang } from '$lib/i18n/paths';
 import type { Handle } from '@sveltejs/kit';
 
 /** "/tr/course/…" → "tr"; anything without a known prefix → "en". */
@@ -29,6 +29,16 @@ function localSet(): Promise<Set<string>> {
 	return twins;
 }
 
+let spanish: Promise<Set<string>> | null = null;
+
+/** In Spanish there is the English course as well. */
+function spanishSet(): Promise<Set<string>> {
+	spanish ??= Promise.all([localSet(), loadCourse(ENGLISH_COURSE)]).then(
+		([pages, english]) => new Set([...pages, ...englishPages(english.quizzes)])
+	);
+	return spanish;
+}
+
 /** Points every link at a page that exists in `l` at its prefixed address. */
 export function localizeLinks(html: string, l: string, pages: Set<string>): string {
 	return html.replace(/href="(\/[^"?#]*)([?#][^"]*)?"/g, (whole, path: string, rest = '') =>
@@ -37,11 +47,12 @@ export function localizeLinks(html: string, l: string, pages: Set<string>): stri
 }
 
 export const handle: Handle = async ({ event, resolve }) => {
-	const l = pathLang(event.url.pathname);
+	// The English course's pages are Spanish at either address.
+	const l = onlyLang(event.url.pathname) ?? pathLang(event.url.pathname);
 	// Pages are built one at a time, so the shared language state is this page's.
 	serverLang(l ?? 'en');
 	if (l) await preloadLanguage(l);
-	const pages = l ? await localSet() : null;
+	const pages = l === 'es' ? await spanishSet() : l ? await localSet() : null;
 	return resolve(event, {
 		transformPageChunk: ({ html }) => {
 			const out = html.replace('<html lang="%lang%"', l === 'ar' ? '<html lang="ar" dir="rtl"' : `<html lang="${l ?? 'en'}"`);

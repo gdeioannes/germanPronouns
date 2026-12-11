@@ -1,0 +1,1618 @@
+{
+	"id": "canyon",
+	"n": 11,
+	"title": "Big numbers",
+	"subtitle": "Cientos, miles y millones, y los años: lo que se dice en el Gran Cañón",
+	"world": "The Grand Canyon, Arizona",
+	"accent": "sage",
+	"quiz": "en_a1_1_big_numbers",
+	"listenQuiz": "en_a1_1_listen_diner",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_big_numbers",
+				"for": "Hundred, thousand, million",
+				"note": "Completa cifras grandes con las palabras de la lista: hundred, thousand, million, y mira la regla de cada frase."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_read_canyon",
+				"for": "The Grand Canyon in numbers",
+				"note": "Un texto corto sobre el mismo lugar, con millas, pies y millones. Léelo y contesta las preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_big_numbers",
+				"for": "Hundreds, thousands, millions",
+				"note": "Elige hundred, thousand o million sin -s, y escribe la coma de los miles como en inglés."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_big_numbers",
+				"for": "Years",
+				"note": "Años en dos mitades: nineteen nineteen, twenty twenty-four. Elige cómo se dice cada año."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_read_canyon",
+				"for": "The entrance sign",
+				"note": "Más cifras de un parque nacional: distancias, profundidad y visitantes."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_big_numbers",
+				"for": "Exercises 2 to 4 · Big numbers",
+				"note": "Más cifras grandes con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_listen_diner",
+				"for": "Exercise 6 · Amounts in words",
+				"note": "La grabación de la tarea 6: precios, total y cambio de un desayuno."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA: dile de dónde eres y cuántos habitantes tiene tu ciudad, en inglés."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y tres palabras para un parque nacional: el lugar, la naturaleza y las medidas. Tapa el español, di cada palabra en voz alta y pasa la página. Las palabras de la foto están sobre la foto.",
+		"groups": [
+			{
+				"title": "In the park · en el parque",
+				"items": [
+					{
+						"de": "park",
+						"en": "parque",
+						"image": "park"
+					},
+					{
+						"de": "ranger",
+						"en": "guardaparques",
+						"image": "enb_ranger"
+					},
+					{
+						"de": "visitor",
+						"en": "visitante"
+					},
+					{
+						"de": "trail",
+						"en": "sendero",
+						"image": "weg"
+					},
+					{
+						"de": "viewpoint",
+						"en": "mirador",
+						"image": "enb_viewpoint"
+					},
+					{
+						"de": "fee",
+						"en": "tarifa, cuota"
+					},
+					{
+						"de": "pass",
+						"en": "pase"
+					},
+					{
+						"de": "gate",
+						"en": "puerta de entrada, portón",
+						"image": "tor"
+					},
+					{
+						"de": "bench",
+						"en": "banca",
+						"image": "cpd_parkbank"
+					},
+					{
+						"de": "binoculars",
+						"en": "binoculares",
+						"image": "cpd_fernglas"
+					},
+					{
+						"de": "flag",
+						"en": "bandera",
+						"image": "cpd_fahne"
+					}
+				]
+			},
+			{
+				"title": "Nature · la naturaleza",
+				"items": [
+					{
+						"de": "river",
+						"en": "río",
+						"image": "bk_fluss"
+					},
+					{
+						"de": "mountain",
+						"en": "montaña",
+						"image": "cpd_berg"
+					},
+					{
+						"de": "lake",
+						"en": "lago",
+						"image": "see"
+					},
+					{
+						"de": "forest",
+						"en": "bosque",
+						"image": "cpd_wald"
+					},
+					{
+						"de": "desert",
+						"en": "desierto",
+						"image": "enb_desert"
+					},
+					{
+						"de": "hill",
+						"en": "colina",
+						"image": "enb_hill"
+					},
+					{
+						"de": "valley",
+						"en": "valle",
+						"image": "enb_valley"
+					},
+					{
+						"de": "sun",
+						"en": "sol",
+						"image": "cpd_sonne"
+					},
+					{
+						"de": "wind",
+						"en": "viento",
+						"image": "cpd_wind"
+					},
+					{
+						"de": "rain",
+						"en": "lluvia",
+						"image": "cpd_regen"
+					},
+					{
+						"de": "bridge",
+						"en": "puente",
+						"image": "cpd_bruecke"
+					}
+				]
+			},
+			{
+				"title": "Numbers and measures · números y medidas",
+				"items": [
+					{
+						"de": "hundred",
+						"en": "cien, cientos"
+					},
+					{
+						"de": "thousand",
+						"en": "mil"
+					},
+					{
+						"de": "million",
+						"en": "millón"
+					},
+					{
+						"de": "billion",
+						"en": "mil millones"
+					},
+					{
+						"de": "year",
+						"en": "año"
+					},
+					{
+						"de": "century",
+						"en": "siglo"
+					},
+					{
+						"de": "mile",
+						"en": "milla (1.6 km)"
+					},
+					{
+						"de": "foot",
+						"pl": "feet",
+						"en": "pie (30 cm)"
+					},
+					{
+						"de": "kilometer",
+						"en": "kilómetro"
+					},
+					{
+						"de": "meter",
+						"en": "metro"
+					},
+					{
+						"de": "population",
+						"en": "población"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "How long is it? · It is 277 miles long.",
+				"en": "¿Cuánto mide de largo? · Mide 277 millas de largo."
+			},
+			{
+				"de": "How deep is it? · It is six thousand feet deep.",
+				"en": "¿Qué profundidad tiene? · Tiene seis mil pies de profundidad."
+			},
+			{
+				"de": "How wide is it? · It is up to eighteen miles wide.",
+				"en": "¿Cuánto mide de ancho? · Mide hasta dieciocho millas de ancho."
+			},
+			{
+				"de": "two hundred · three thousand",
+				"en": "doscientos · tres mil (sin -s)"
+			},
+			{
+				"de": "four million people · more than four million",
+				"en": "cuatro millones de personas · más de cuatro millones"
+			},
+			{
+				"de": "hundreds of people",
+				"en": "cientos de personas"
+			},
+			{
+				"de": "1,000 · one thousand",
+				"en": "1.000 en español es 1,000 en inglés"
+			},
+			{
+				"de": "about six thousand feet",
+				"en": "unos seis mil pies"
+			},
+			{
+				"de": "The park is from nineteen nineteen.",
+				"en": "El parque es de 1919."
+			},
+			{
+				"de": "Your ticket is good for seven days.",
+				"en": "Tu boleto vale por siete días."
+			},
+			{
+				"de": "Children under sixteen are free.",
+				"en": "Los niños menores de dieciséis años no pagan."
+			},
+			{
+				"de": "The river makes the canyon. It needs millions of years.",
+				"en": "El río hace el cañón. Necesita millones de años."
+			},
+			{
+				"de": "Take a photo, please.",
+				"en": "Saca una foto, por favor."
+			}
+		],
+		"more": "Also at the canyon · también en el cañón"
+	},
+	"opener": {
+		"photo": "b2en11_canyon_opener",
+		"caption": "The Grand Canyon: red rocks, green trees and white clouds.",
+		"questions": [
+			"What is in the sky?",
+			"Is the canyon big or small?",
+			"What color are the rocks?"
+		],
+		"fact": "La foto es del South Rim, el borde sur, la parte del parque a la que va la mayoría de los visitantes. El Gran Cañón es parque nacional desde 1919: *nineteen nineteen*. Mide unas 277 millas de largo, casi 450 km.",
+		"en": {
+			"caption": "El Gran Cañón: rocas rojas, árboles verdes y nubes blancas.",
+			"questions": [
+				"¿Qué hay en el cielo?",
+				"¿El cañón es grande o pequeño?",
+				"¿De qué color son las rocas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"x": 62,
+				"y": 9,
+				"en": "cielo",
+				"image": "himmel"
+			},
+			{
+				"de": "cloud",
+				"x": 50,
+				"y": 14,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "rim",
+				"x": 72,
+				"y": 29,
+				"side": "left",
+				"en": "borde"
+			},
+			{
+				"de": "canyon",
+				"x": 28,
+				"y": 55,
+				"en": "cañón"
+			},
+			{
+				"de": "cliff",
+				"x": 13,
+				"y": 44,
+				"en": "acantilado, risco"
+			},
+			{
+				"de": "layer",
+				"x": 41,
+				"y": 39,
+				"en": "capa"
+			},
+			{
+				"de": "pine tree",
+				"x": 72,
+				"y": 60,
+				"side": "left",
+				"en": "pino",
+				"image": "kiefer"
+			},
+			{
+				"de": "branch",
+				"x": 90,
+				"y": 47,
+				"side": "left",
+				"en": "rama"
+			},
+			{
+				"de": "bush",
+				"x": 38,
+				"y": 78,
+				"en": "arbusto"
+			},
+			{
+				"de": "rock",
+				"x": 44,
+				"y": 89,
+				"en": "roca"
+			},
+			{
+				"de": "plant",
+				"x": 8,
+				"y": 86,
+				"en": "planta"
+			}
+		]
+	},
+	"reading": {
+		"title": "Four million, not four",
+		"intro": "Ana y Ben llegan al Gran Cañón en carro. En la entrada pagan, preguntan al guardaparques cuántas millas, cuántos pies y cuántos años, y entonces suena el teléfono: es Tom, que se quedó en el diner.",
+		"photos": [
+			{
+				"photo": "b2en11_canyon_read1",
+				"caption": "The canyon in the evening light, with pine trees on the rim."
+			},
+			{
+				"photo": "b2en11_canyon_read2",
+				"caption": "The river in the canyon."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Look, Ana! The Grand Canyon! Thirty-five dollars for a car."
+			},
+			{
+				"who": "Ana",
+				"de": "Thirty-five. Here you are."
+			},
+			{
+				"who": "Ranger Lee",
+				"de": "Thank you. Welcome! Your ticket is good for seven days."
+			},
+			{
+				"who": "Ana",
+				"de": "Excuse me. How long is the canyon?"
+			},
+			{
+				"who": "Ranger Lee",
+				"de": "It is two hundred seventy-seven miles long, and up to eighteen miles wide."
+			},
+			{
+				"who": "Ben",
+				"de": "And how deep is it?"
+			},
+			{
+				"who": "Ranger Lee",
+				"de": "About six thousand feet deep. That is more than a mile!"
+			},
+			{
+				"who": "Ana",
+				"de": "Wow. Is the park old?"
+			},
+			{
+				"who": "Ranger Lee",
+				"de": "The park is from nineteen nineteen. More than four million people visit it every year."
+			},
+			{
+				"who": "Ana",
+				"de": "Four million! And the river?"
+			},
+			{
+				"who": "Ranger Lee",
+				"de": "The river needs millions of years to make the canyon."
+			},
+			{
+				"who": "Ben",
+				"de": "My phone! It is Tom! Hello, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "Ben! How big is the canyon? Is it ten miles? Is it twenty miles?"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, it is two hundred seventy-seven miles!"
+			},
+			{
+				"who": "Tom",
+				"de": "Two hundred seventy-seven! Take a photo for me. I am at the diner. There are only four people."
+			},
+			{
+				"who": "Ben",
+				"de": "Four people, Tom. Not four million."
+			}
+		],
+		"en": "Ben: ¡Mira, Ana! ¡El Gran Cañón! Treinta y cinco dólares por carro. · Ana: Treinta y cinco. Aquí tiene. · Ranger Lee: Gracias. ¡Bienvenidos! Su boleto vale por siete días. · Ana: Disculpe. ¿Cuánto mide de largo el cañón? · Ranger Lee: Mide doscientas setenta y siete millas de largo y hasta dieciocho millas de ancho. · Ben: ¿Y qué profundidad tiene? · Ranger Lee: Unos seis mil pies de profundidad. ¡Es más de una milla! · Ana: Guau. ¿El parque es antiguo? · Ranger Lee: El parque es de 1919. Más de cuatro millones de personas lo visitan cada año. · Ana: ¡Cuatro millones! ¿Y el río? · Ranger Lee: El río necesita millones de años para hacer el cañón. · Ben: ¡Mi teléfono! ¡Es Tom! Hola, Tom. · Tom: ¡Ben! ¿Qué tan grande es el cañón? ¿Diez millas? ¿Veinte millas? · Ana: ¡Tom, son doscientas setenta y siete millas! · Tom: ¡Doscientas setenta y siete! Sácame una foto. Estoy en el diner. Solo hay cuatro personas. · Ben: Cuatro personas, Tom. No cuatro millones.",
+		"fact": "Una milla son unos 1.6 km, así que 277 millas son casi 450 km. Y 6,000 pies son unos 1,800 metros: casi dos kilómetros de profundidad. No hace falta convertir para entender que es enorme.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "A car pays",
+						"options": [
+							"thirty-five dollars",
+							"fifty-three dollars"
+						],
+						"after": ".",
+						"answer": "thirty-five dollars"
+					},
+					{
+						"before": "The canyon is",
+						"options": [
+							"277 miles",
+							"18 miles"
+						],
+						"after": "long.",
+						"answer": "277 miles"
+					},
+					{
+						"before": "It is about",
+						"options": [
+							"six thousand",
+							"six hundred"
+						],
+						"after": "feet deep.",
+						"answer": "six thousand"
+					},
+					{
+						"before": "The park is from",
+						"options": [
+							"nineteen nineteen",
+							"nineteen ninety"
+						],
+						"after": ".",
+						"answer": "nineteen nineteen"
+					},
+					{
+						"before": "Tom is at",
+						"options": [
+							"the diner",
+							"the canyon"
+						],
+						"after": ".",
+						"answer": "the diner"
+					}
+				]
+			},
+			{
+				"title": "How many?",
+				"instruction": "Escribe cada cifra.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "miles long",
+						"answer": "277"
+					},
+					{
+						"prompt": "miles wide (up to)",
+						"answer": "18"
+					},
+					{
+						"prompt": "feet deep (about)",
+						"answer": "6,000"
+					},
+					{
+						"prompt": "visitors every year (more than)",
+						"answer": "4,000,000"
+					},
+					{
+						"prompt": "days for the ticket",
+						"answer": "7"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Hundreds, thousands, millions",
+			"subheading": "Cien, mil, un millón: palabras que nunca llevan -s",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Big numbers · números grandes",
+					"note": "Después de un número, *hundred*, *thousand* y *million* se quedan en singular.",
+					"head": [
+						{
+							"text": "cifra"
+						},
+						{
+							"text": "se dice"
+						},
+						{
+							"text": "nota"
+						}
+					],
+					"rows": [
+						[
+							"100",
+							"*one hundred*",
+							"o *a hundred*"
+						],
+						[
+							"200",
+							"*two hundred*",
+							"sin -s"
+						],
+						[
+							"1,000",
+							"*one thousand*",
+							"coma después del 1"
+						],
+						[
+							"3,000",
+							"*three thousand*",
+							"sin -s"
+						],
+						[
+							"4,500",
+							"*four thousand five hundred*",
+							""
+						],
+						[
+							"1,000,000",
+							"*one million*",
+							""
+						],
+						[
+							"4,000,000",
+							"*four million*",
+							"sin -s"
+						]
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Sin -s",
+							"text": "En español dices *doscientos* y *dos millones*, y nadie añade una -s a *mil*. En inglés tampoco: **two hundred**, **three thousand**, **four million**. Y *two hundreds* ✗. Solo sin número: *hundreds of people* = cientos de personas."
+						},
+						{
+							"kind": "pairs",
+							"title": "Comma and point · coma y punto",
+							"note": "La coma y el punto cambian de oficio.",
+							"rows": [
+								{
+									"a": "1,000",
+									"b": "mil (español: 1.000)"
+								},
+								{
+									"a": "3.5",
+									"b": "tres y medio (español: 3,5)"
+								},
+								{
+									"a": "$2,500",
+									"b": "dos mil quinientos dólares"
+								},
+								{
+									"a": "$4.50",
+									"b": "cuatro con cincuenta"
+								}
+							]
+						}
+					]
+				},
+				{
+					"kind": "build",
+					"title": "One hundred (and) five",
+					"note": "En inglés americano el *and* es opcional, y casi no se usa. Se entiende igual con o sin él.",
+					"rows": [
+						{
+							"parts": [
+								{
+									"text": "one"
+								},
+								{
+									"text": "hundred"
+								},
+								{
+									"text": "(and)",
+									"role": "joint"
+								},
+								{
+									"text": "five"
+								}
+							],
+							"result": "one hundred five",
+							"en": "105"
+						},
+						{
+							"parts": [
+								{
+									"text": "three"
+								},
+								{
+									"text": "hundred"
+								},
+								{
+									"text": "(and)",
+									"role": "joint"
+								},
+								{
+									"text": "fifty"
+								}
+							],
+							"result": "three hundred fifty",
+							"en": "350"
+						},
+						{
+							"parts": [
+								{
+									"text": "one"
+								},
+								{
+									"text": "thousand"
+								},
+								{
+									"text": "two"
+								},
+								{
+									"text": "hundred"
+								}
+							],
+							"result": "one thousand two hundred",
+							"en": "1,200"
+						},
+						{
+							"parts": [
+								{
+									"text": "two"
+								},
+								{
+									"text": "thousand"
+								},
+								{
+									"text": "five"
+								},
+								{
+									"text": "hundred"
+								}
+							],
+							"result": "two thousand five hundred",
+							"en": "2,500"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra o la cifra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "200 = two",
+						"options": [
+							"hundred",
+							"hundreds"
+						],
+						"after": "",
+						"answer": "hundred"
+					},
+					{
+						"before": "3,000 = three",
+						"options": [
+							"thousand",
+							"thousands"
+						],
+						"after": "",
+						"answer": "thousand"
+					},
+					{
+						"before": "1,000,000 = one",
+						"options": [
+							"million",
+							"millions"
+						],
+						"after": "",
+						"answer": "million"
+					},
+					{
+						"before": "350 = three hundred",
+						"options": [
+							"fifty",
+							"fifteen"
+						],
+						"after": "",
+						"answer": "fifty"
+					},
+					{
+						"before": "One thousand =",
+						"options": [
+							"1,000",
+							"1.000"
+						],
+						"after": "",
+						"answer": "1,000"
+					},
+					{
+						"before": "4,500 people = four thousand five",
+						"options": [
+							"hundred",
+							"hundreds"
+						],
+						"after": "people",
+						"answer": "hundred"
+					}
+				]
+			},
+			"fact": "Cuidado con los falsos amigos: *a billion* en inglés americano son mil millones (1,000,000,000), no un billón. En español, un billón es un millón de millones."
+		},
+		{
+			"heading": "Years",
+			"subheading": "Los años se dicen en dos mitades: 1919 = nineteen nineteen",
+			"blocks": [
+				{
+					"kind": "slots",
+					"title": "Two halves · dos mitades",
+					"note": "Se parte el año por la mitad: 19|19, 17|76, 20|24. Dos cifras, dos palabras.",
+					"head": [
+						"primera mitad",
+						"segunda mitad"
+					],
+					"hot": [
+						0,
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "nineteen"
+								},
+								{
+									"de": "nineteen"
+								}
+							],
+							"en": "1919"
+						},
+						{
+							"cells": [
+								{
+									"de": "seventeen"
+								},
+								{
+									"de": "seventy-six"
+								}
+							],
+							"en": "1776"
+						},
+						{
+							"cells": [
+								{
+									"de": "nineteen"
+								},
+								{
+									"de": "ninety-nine"
+								}
+							],
+							"en": "1999"
+						},
+						{
+							"cells": [
+								{
+									"de": "twenty"
+								},
+								{
+									"de": "twenty-four"
+								}
+							],
+							"en": "2024"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Special years · años especiales",
+					"head": [
+						{
+							"text": "año"
+						},
+						{
+							"text": "se dice"
+						},
+						{
+							"text": ""
+						}
+					],
+					"rows": [
+						[
+							"1900",
+							"*nineteen hundred*",
+							"año redondo: *hundred*"
+						],
+						[
+							"2000",
+							"*two thousand*",
+							"desde el 2000 se cuenta distinto"
+						],
+						[
+							"2005",
+							"*two thousand five*",
+							"2001 a 2009: *two thousand …*"
+						],
+						[
+							"2010",
+							"*twenty ten*",
+							"desde 2010: dos mitades otra vez"
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mil novecientos… ✗",
+					"text": "El español dice *mil novecientos diecinueve*. El inglés **no**: dice **nineteen nineteen**. Y sin artículo: *en 1919* = **in nineteen nineteen**, nunca *in the nineteen nineteen*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Years in sentences · años en frases",
+					"rows": [
+						{
+							"a": "The park is *from nineteen nineteen*.",
+							"b": "El parque es de 1919."
+						},
+						{
+							"a": "The United States is *from seventeen seventy-six*.",
+							"b": "Estados Unidos es de 1776."
+						},
+						{
+							"a": "My bus is *from two thousand five*.",
+							"b": "Mi autobús es de 2005."
+						},
+						{
+							"a": "It is *twenty twenty-six*.",
+							"b": "Estamos en 2026."
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra o la cifra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "1919 = nineteen",
+						"options": [
+							"nineteen",
+							"ninety"
+						],
+						"after": "",
+						"answer": "nineteen"
+					},
+					{
+						"before": "2005 = two thousand",
+						"options": [
+							"five",
+							"fifty"
+						],
+						"after": "",
+						"answer": "five"
+					},
+					{
+						"before": "1999 = nineteen ninety-",
+						"options": [
+							"nine",
+							"nineteen"
+						],
+						"after": "",
+						"answer": "nine"
+					},
+					{
+						"before": "2024 = twenty twenty-",
+						"options": [
+							"four",
+							"forty"
+						],
+						"after": "",
+						"answer": "four"
+					},
+					{
+						"before": "1776 = seventeen seventy-",
+						"options": [
+							"six",
+							"sixteen"
+						],
+						"after": "",
+						"answer": "six"
+					},
+					{
+						"before": "The park is",
+						"options": [
+							"from",
+							"of"
+						],
+						"after": "nineteen nineteen.",
+						"answer": "from"
+					}
+				]
+			},
+			"fact": "1776 es el año de la declaración de independencia de Estados Unidos: en 2026 se cumplen 250 años. Se dice *seventeen seventy-six*, y 2026 se dice *twenty twenty-six*."
+		}
+	],
+	"document": {
+		"photo": "b2en11_canyon_doc",
+		"caption": "A national park entrance sign",
+		"intro": "Un cartel de entrada dice cuánto cuesta entrar, desde cuándo existe el parque y a qué velocidad se conduce. Este cartel es un ejemplo hecho para el libro: las tarifas cambian, así que mira las de hoy en la página oficial del parque. *Established* es «fundado», *elevation* es «altitud», *speed limit* es «velocidad máxima» y *by bike* es «en bicicleta».",
+		"fact": "En Estados Unidos la velocidad se mide en millas por hora (*mph*): 25 mph son unos 40 km/h. Y la altitud, en pies: 7,000 pies son unos 2,100 metros. Y ojo: desde 2026, quienes no viven en Estados Unidos pagan un recargo extra por persona en los parques más visitados, como este; infórmate antes de ir.",
+		"tasks": [
+			{
+				"title": "How much is it?",
+				"instruction": "Mira el cartel y escribe cada tarifa con el signo $.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "a car",
+						"answer": "$35"
+					},
+					{
+						"prompt": "a motorcycle",
+						"answer": "$30"
+					},
+					{
+						"prompt": "a person on foot",
+						"answer": "$20"
+					},
+					{
+						"prompt": "the annual pass",
+						"answer": "$70"
+					}
+				],
+				"notGerman": true
+			},
+			{
+				"title": "Read the sign",
+				"instruction": "Rodea lo que dice el cartel.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The park is from",
+						"options": [
+							"1919",
+							"1991"
+						],
+						"after": ".",
+						"answer": "1919"
+					},
+					{
+						"before": "The elevation is about",
+						"options": [
+							"7,000 feet",
+							"700 feet"
+						],
+						"after": ".",
+						"answer": "7,000 feet"
+					},
+					{
+						"before": "Children under 16",
+						"options": [
+							"are free",
+							"pay $20"
+						],
+						"after": ".",
+						"answer": "are free"
+					},
+					{
+						"before": "The speed limit is",
+						"options": [
+							"25",
+							"15"
+						],
+						"after": "miles per hour.",
+						"answer": "25"
+					},
+					{
+						"before": "The ticket is good for",
+						"options": [
+							"7 days",
+							"17 days"
+						],
+						"after": ".",
+						"answer": "7 days"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_berg",
+					"label": "",
+					"answer": "a mountain"
+				},
+				{
+					"image": "see",
+					"label": "",
+					"answer": "a lake"
+				},
+				{
+					"image": "cpd_bruecke",
+					"label": "",
+					"answer": "a bridge"
+				},
+				{
+					"image": "cpd_fahne",
+					"label": "",
+					"answer": "a flag"
+				},
+				{
+					"image": "kiefer",
+					"label": "",
+					"answer": "a pine tree"
+				},
+				{
+					"image": "cpd_parkbank",
+					"label": "",
+					"answer": "a bench"
+				},
+				{
+					"image": "bk_fluss",
+					"label": "",
+					"answer": "a river"
+				},
+				{
+					"image": "weg",
+					"label": "",
+					"answer": "a trail"
+				}
+			]
+		},
+		{
+			"title": "Hundred, thousand or million?",
+			"instruction": "Escribe cada número en la columna de la palabra que lleva al final.",
+			"kind": "sort",
+			"columns": [
+				"hundred",
+				"thousand",
+				"million"
+			],
+			"words": [
+				"300",
+				"25,000",
+				"8,000,000",
+				"700",
+				"14,000",
+				"2,000,000",
+				"500",
+				"60,000"
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				0,
+				1,
+				2,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Say the number",
+			"instruction": "Escribe cada número con letras.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "200",
+					"answer": "two hundred"
+				},
+				{
+					"prompt": "350",
+					"answer": "three hundred fifty"
+				},
+				{
+					"prompt": "1,000",
+					"answer": "one thousand"
+				},
+				{
+					"prompt": "4,500",
+					"answer": "four thousand five hundred"
+				},
+				{
+					"prompt": "12,000",
+					"answer": "twelve thousand"
+				},
+				{
+					"prompt": "277",
+					"answer": "two hundred seventy-seven"
+				},
+				{
+					"prompt": "1,000,000",
+					"answer": "one million"
+				},
+				{
+					"prompt": "4,000,000",
+					"answer": "four million"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Comma or point?",
+			"instruction": "Rodea la forma que se escribe en inglés.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "mil:",
+					"options": [
+						"1,000",
+						"1.000"
+					],
+					"after": "",
+					"answer": "1,000"
+				},
+				{
+					"before": "tres y medio:",
+					"options": [
+						"3.5",
+						"3,5"
+					],
+					"after": "",
+					"answer": "3.5"
+				},
+				{
+					"before": "dos mil quinientos dólares:",
+					"options": [
+						"$2,500",
+						"$2.500"
+					],
+					"after": "",
+					"answer": "$2,500"
+				},
+				{
+					"before": "cuatro dólares con cincuenta:",
+					"options": [
+						"$4.50",
+						"$4,50"
+					],
+					"after": "",
+					"answer": "$4.50"
+				},
+				{
+					"before": "un millón:",
+					"options": [
+						"1,000,000",
+						"1.000.000"
+					],
+					"after": "",
+					"answer": "1,000,000"
+				},
+				{
+					"before": "doce mil:",
+					"options": [
+						"12,000",
+						"12.000"
+					],
+					"after": "",
+					"answer": "12,000"
+				}
+			]
+		},
+		{
+			"title": "Say the year",
+			"instruction": "Escribe cada año con letras.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "1919",
+					"answer": "nineteen nineteen"
+				},
+				{
+					"prompt": "1776",
+					"answer": "seventeen seventy-six"
+				},
+				{
+					"prompt": "1999",
+					"answer": "nineteen ninety-nine"
+				},
+				{
+					"prompt": "2000",
+					"answer": "two thousand"
+				},
+				{
+					"prompt": "2005",
+					"answer": "two thousand five"
+				},
+				{
+					"prompt": "2024",
+					"answer": "twenty twenty-four"
+				},
+				{
+					"prompt": "1492",
+					"answer": "fourteen ninety-two"
+				},
+				{
+					"prompt": "1900",
+					"answer": "nineteen hundred"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Amounts in words",
+			"instruction": "Escucha la grabación del código: es otro desayuno, en Joe’s Diner, con Sam y Kim (no el de Lisa, Ana y Ben). Escribe cada cantidad con letras, como la dice Kim o Sam. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"kind": "write",
+			"cols": 1,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "the pancakes",
+					"answer": "eight dollars"
+				},
+				{
+					"prompt": "the pancakes with eggs",
+					"answer": "eleven dollars"
+				},
+				{
+					"prompt": "the total",
+					"answer": "thirteen fifty"
+				},
+				{
+					"prompt": "Sam pays with",
+					"answer": "twenty dollars"
+				},
+				{
+					"prompt": "the change",
+					"answer": "six fifty"
+				},
+				{
+					"prompt": "the tip",
+					"answer": "two dollars"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "It is two hundreds miles.",
+					"answer": "It is two hundred miles."
+				},
+				{
+					"prompt": "Three thousands people are here.",
+					"answer": "Three thousand people are here."
+				},
+				{
+					"prompt": "There are 1.000 people.",
+					"answer": "There are 1,000 people."
+				},
+				{
+					"prompt": "Four millions people visit the park.",
+					"answer": "Four million people visit the park."
+				},
+				{
+					"prompt": "It is six thousand foots deep.",
+					"answer": "It is six thousand feet deep."
+				},
+				{
+					"prompt": "The canyon is long two hundred seventy-seven miles.",
+					"answer": "The canyon is two hundred seventy-seven miles long."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "visit",
+						"en": "visitar",
+						"eg": "Four million people *visit* the park."
+					},
+					{
+						"de": "walk",
+						"en": "caminar",
+						"eg": "We *walk* to the viewpoint."
+					},
+					{
+						"de": "stand",
+						"en": "estar de pie",
+						"eg": "Ana *stands* on the rim."
+					},
+					{
+						"de": "make",
+						"en": "hacer, formar",
+						"eg": "The river *makes* the canyon."
+					},
+					{
+						"de": "need",
+						"en": "necesitar",
+						"eg": "The river *needs* millions of years."
+					},
+					{
+						"de": "take",
+						"en": "tomar, sacar (una foto)",
+						"eg": "I *take* a photo."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "wide",
+						"en": "ancho",
+						"eg": "The canyon is up to eighteen miles *wide*."
+					},
+					{
+						"de": "deep",
+						"en": "profundo",
+						"eg": "It is six thousand feet *deep*."
+					},
+					{
+						"de": "high",
+						"en": "alto (una montaña)",
+						"eg": "The mountain is very *high*."
+					},
+					{
+						"de": "huge",
+						"en": "enorme",
+						"eg": "The canyon is *huge*."
+					},
+					{
+						"de": "famous",
+						"en": "famoso",
+						"eg": "The park is *famous*."
+					},
+					{
+						"de": "beautiful",
+						"en": "hermoso",
+						"eg": "The view is *beautiful*."
+					},
+					{
+						"de": "steep",
+						"en": "empinado",
+						"eg": "The trail is *steep*."
+					},
+					{
+						"de": "dry",
+						"en": "seco",
+						"eg": "The desert is *dry*."
+					}
+				]
+			},
+			{
+				"title": "Useful words · palabras útiles",
+				"items": [
+					{
+						"de": "about",
+						"en": "unos, alrededor de",
+						"eg": "It is *about* six thousand feet deep."
+					},
+					{
+						"de": "more than",
+						"en": "más de",
+						"eg": "*More than* four million people visit it."
+					},
+					{
+						"de": "up to",
+						"en": "hasta",
+						"eg": "It is *up to* eighteen miles wide."
+					},
+					{
+						"de": "slowly",
+						"en": "despacio, poco a poco",
+						"eg": "The river makes the canyon *slowly*."
+					},
+					{
+						"de": "photo",
+						"en": "foto",
+						"eg": "Take a *photo*, please."
+					},
+					{
+						"de": "view",
+						"en": "vista",
+						"eg": "From the rim you have a great *view*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: deep · slowly · More than · view · visit · huge.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The canyon is six thousand feet",
+					"after": ".",
+					"answer": "deep"
+				},
+				{
+					"before": "The river makes the canyon",
+					"after": ".",
+					"answer": "slowly"
+				},
+				{
+					"before": "",
+					"after": "four million people visit the park.",
+					"answer": "More than"
+				},
+				{
+					"before": "From the rim, the",
+					"after": "is beautiful.",
+					"answer": "view"
+				},
+				{
+					"before": "A lot of people",
+					"after": "the park every year.",
+					"answer": "visit"
+				},
+				{
+					"before": "It is not small. It is",
+					"after": "!",
+					"answer": "huge"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 10: números, to be, la casa, la familia, el presente simple y los precios.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "20 + 30 =",
+					"answer": "fifty"
+				},
+				{
+					"prompt": "$2.50 + $2.50 =",
+					"answer": "five dollars"
+				},
+				{
+					"prompt": "There ___ three bedrooms. (is / are)",
+					"answer": "are"
+				},
+				{
+					"prompt": "Tom has a car. (negative)",
+					"answer": "Tom doesn't have a car."
+				},
+				{
+					"prompt": "Is Ben a cook? No, he is a bus ...",
+					"answer": "driver"
+				},
+				{
+					"prompt": "The cat is ___ the sofa. (debajo de)",
+					"answer": "under"
+				},
+				{
+					"prompt": "Ana's mother is Marta. Ana is Marta's ...",
+					"answer": "daughter"
+				},
+				{
+					"prompt": "Spell: Grand",
+					"answer": "G-R-A-N-D"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My city in numbers",
+			"intro": "Escribe cinco frases con números sobre tu ciudad o tu país: cuántas personas viven allí, de qué año es, qué altura tiene. Lee primero cómo lo hace Ana.",
+			"model": {
+				"by": "Ana, about her city",
+				"de": "Bogotá is a big city.\nAbout eight million people live there.\nThe city is from 1538.\nIt is about 2,600 meters high.\nBogotá is my city.",
+				"en": "Bogotá es una ciudad grande. Allí viven unos ocho millones de personas. La ciudad es de 1538. Está a unos 2,600 metros de altura. Bogotá es mi ciudad."
+			},
+			"task": {
+				"title": "Your city",
+				"instruction": "Cinco frases: una ciudad que conoces, con cifras.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My city is big. About two million people live there. The city is from 1850. It is about 500 meters high. More than 100,000 visitors come every year.",
+				"items": [
+					{
+						"before": "My city is",
+						"after": ""
+					},
+					{
+						"before": "About",
+						"after": ""
+					},
+					{
+						"before": "The city is from",
+						"after": ""
+					},
+					{
+						"before": "It is about",
+						"after": ""
+					},
+					{
+						"before": "More than",
+						"after": ""
+					}
+				]
+			},
+			"checklist": [
+				"*hundred*, *thousand* y *million* sin -s después de un número, y la coma de los miles",
+				"el año en dos mitades: *The city is from eighteen fifty*",
+				"*about* o *more than* delante de una cifra que no es exacta"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: preséntate y dile de dónde eres, cuántas personas viven en tu ciudad y de qué año es. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "El desayuno de Joe's Diner otra vez: escúchalo y escribe cada cantidad con letras, como la dice Kim o Sam."
+	},
+	"canDo": [
+		"Puedo decir cientos, miles y millones sin añadir una -s: two hundred, three thousand, four million",
+		"Puedo escribir 1,000 con coma y 3.5 con punto, como en inglés",
+		"Puedo decir un año en dos mitades: nineteen nineteen, twenty twenty-four",
+		"Puedo preguntar How long is it? y How deep is it? y entender la respuesta"
+	]
+}

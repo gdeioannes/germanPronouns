@@ -1,0 +1,1525 @@
+{
+	"id": "now",
+	"n": 7,
+	"title": "Right now",
+	"subtitle": "El presente continuo y cuándo usar el presente simple: lo que pasa ahora y lo que pasa siempre",
+	"world": "Central Park, New York",
+	"accent": "sage",
+	"quiz": "en_a1_2_present_continuous",
+	"listenQuiz": "en_a1_2_listen_phone",
+	"speakQuiz": "en_a1_2_speaking_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "In the park · People and things · On the phone",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_present_continuous",
+				"for": "Right now",
+				"note": "Las frases del texto con am, is, are y el verbo en -ing."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_present_continuous",
+				"for": "Am, is, are + -ing",
+				"note": "Completa la frase con la forma correcta del verbo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_simple_or_continuous",
+				"for": "Simple or continuous?",
+				"note": "Elige entre I work y I am working."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_listen_phone",
+				"for": "What are you doing?",
+				"note": "Una llamada: qué hace cada persona en este momento."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_present_continuous",
+				"for": "Exercises 1 to 3 · Am, is, are",
+				"note": "Más frases con el presente continuo, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_simple_or_continuous",
+				"for": "Exercises 4 and 7 · Simple or continuous?",
+				"note": "Más frases con los dos presentes, y los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_check",
+				"for": "What are you doing?",
+				"note": "Habla con una IA: cuentas qué haces ahora mismo."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un domingo en el parque: lo que ves, quién pasa y lo que hay en un teléfono. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "In the park · en el parque",
+				"items": [
+					{
+						"de": "boat",
+						"en": "bote, barco",
+						"image": "ruderboot"
+					},
+					{
+						"de": "bench",
+						"en": "banca",
+						"image": "cpd_parkbank",
+						"pl": "benches"
+					},
+					{
+						"de": "rowboat",
+						"en": "bote de remos",
+						"image": "ruderboot"
+					},
+					{
+						"de": "oar",
+						"en": "remo",
+						"image": "ruder"
+					},
+					{
+						"de": "pond",
+						"en": "estanque",
+						"image": "teich"
+					},
+					{
+						"de": "duck",
+						"en": "pato",
+						"image": "ente"
+					},
+					{
+						"de": "swan",
+						"en": "cisne",
+						"image": "schwan"
+					},
+					{
+						"de": "squirrel",
+						"en": "ardilla",
+						"image": "enb_squirrel"
+					},
+					{
+						"de": "pigeon",
+						"en": "paloma",
+						"image": "enb_pigeon"
+					},
+					{
+						"de": "swing",
+						"en": "columpio",
+						"image": "schaukel"
+					},
+					{
+						"de": "slide",
+						"en": "tobogán",
+						"image": "rutsche"
+					},
+					{
+						"de": "playground",
+						"en": "zona de juegos",
+						"image": "enb_playground"
+					},
+					{
+						"de": "kite",
+						"en": "papalote, cometa",
+						"image": "drachen"
+					},
+					{
+						"de": "gazebo",
+						"en": "glorieta, quiosco",
+						"image": "pavillon"
+					}
+				]
+			},
+			{
+				"title": "People and things · gente y cosas",
+				"items": [
+					{
+						"de": "jogger",
+						"en": "persona que corre",
+						"image": "enb_jogger"
+					},
+					{
+						"de": "couple",
+						"en": "pareja",
+						"image": "enb_couple"
+					},
+					{
+						"de": "musician",
+						"en": "músico, música",
+						"image": "enb_musician"
+					},
+					{
+						"de": "painter",
+						"en": "pintor, pintora",
+						"image": "cpd_kuenstler"
+					},
+					{
+						"de": "photographer",
+						"en": "fotógrafo, fotógrafa",
+						"image": "enb_photographer"
+					},
+					{
+						"de": "dog walker",
+						"en": "paseador de perros",
+						"image": "enb_dog_walker"
+					},
+					{
+						"de": "kid",
+						"en": "niño, niña (informal)"
+					},
+					{
+						"de": "hot dog",
+						"en": "hot dog, perro caliente",
+						"image": "enb_hot_dog"
+					}
+				]
+			},
+			{
+				"title": "On the phone · en el teléfono",
+				"items": [
+					{
+						"de": "text message",
+						"en": "mensaje de texto",
+						"image": "nachricht"
+					},
+					{
+						"de": "selfie",
+						"en": "selfi, autofoto",
+						"image": "enb_selfie"
+					},
+					{
+						"de": "screen",
+						"en": "pantalla",
+						"image": "bildschirm"
+					},
+					{
+						"de": "battery",
+						"en": "batería",
+						"image": "cpd_batterie"
+					},
+					{
+						"de": "charger",
+						"en": "cargador",
+						"image": "cpd_ladegeraet"
+					},
+					{
+						"de": "signal",
+						"en": "señal, cobertura"
+					},
+					{
+						"de": "app",
+						"en": "aplicación"
+					},
+					{
+						"de": "emoji",
+						"en": "emoji, carita"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What are you doing?",
+				"en": "¿Qué estás haciendo?"
+			},
+			{
+				"de": "I'm walking in the park.",
+				"en": "Estoy caminando por el parque."
+			},
+			{
+				"de": "He is sitting on a bench.",
+				"en": "Está sentado en una banca."
+			},
+			{
+				"de": "She isn't running.",
+				"en": "Ella no está corriendo."
+			},
+			{
+				"de": "Are you taking a photo?",
+				"en": "¿Estás sacando una foto?"
+			},
+			{
+				"de": "Yes, I am. · No, I am not.",
+				"en": "Sí. · No."
+			},
+			{
+				"de": "right now",
+				"en": "ahora mismo"
+			},
+			{
+				"de": "I'm coming!",
+				"en": "¡Ya voy!"
+			},
+			{
+				"de": "Wait for me!",
+				"en": "¡Espérame!"
+			},
+			{
+				"de": "Where are you going?",
+				"en": "¿Adónde vas?"
+			},
+			{
+				"de": "Send me a text.",
+				"en": "Mándame un mensaje."
+			},
+			{
+				"de": "Look at that!",
+				"en": "¡Mira eso!"
+			}
+		],
+		"more": "Also in the park · también en el parque"
+	},
+	"opener": {
+		"photo": "b2en12_now_opener",
+		"caption": "Central Park in New York. There is a fountain and a lake. The banners are yellow.",
+		"questions": [
+			"Is it summer or fall?",
+			"Are there people?",
+			"What color are the trees?"
+		],
+		"fact": "Central Park es un parque de 843 acres (unos 3,4 km²) en el centro de Manhattan, abierto a todos. La foto es de la terraza de Bethesda: su fuente, con la estatua del «Ángel de las Aguas», es de 1873. Es una foto de otoño y la fuente está vacía.",
+		"en": {
+			"caption": "Central Park en Nueva York. Hay una fuente y un lago. Los estandartes son amarillos.",
+			"questions": [
+				"¿Es verano u otoño?",
+				"¿Hay gente?",
+				"¿De qué color son los árboles?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cloud",
+				"x": 43,
+				"y": 10,
+				"en": "nube",
+				"image": "cpd_wolke"
+			},
+			{
+				"de": "banner",
+				"x": 56,
+				"y": 31,
+				"en": "estandarte"
+			},
+			{
+				"de": "tree",
+				"x": 80,
+				"y": 25,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "lake",
+				"x": 17,
+				"y": 43,
+				"en": "lago"
+			},
+			{
+				"de": "willow",
+				"x": 71,
+				"y": 42,
+				"side": "left",
+				"en": "sauce"
+			},
+			{
+				"de": "fountain",
+				"x": 6,
+				"y": 52,
+				"en": "fuente",
+				"image": "springbrunnen"
+			},
+			{
+				"de": "pickup truck",
+				"x": 58,
+				"y": 55,
+				"en": "camioneta de caja abierta"
+			},
+			{
+				"de": "pillar",
+				"x": 82,
+				"y": 62,
+				"side": "left",
+				"en": "pilar"
+			},
+			{
+				"de": "purse",
+				"x": 50,
+				"y": 76,
+				"en": "bolso"
+			},
+			{
+				"de": "pattern",
+				"x": 43,
+				"y": 86,
+				"en": "dibujo, patrón"
+			}
+		]
+	},
+	"reading": {
+		"title": "Tom is lost on the lake",
+		"intro": "Es domingo en Central Park. Ana y Ben esperan a Tom junto a la fuente. Ana lo llama por teléfono. Tom dice una cosa, pero en el lago pasa otra.",
+		"photos": [
+			{
+				"photo": "b2en12_now_read1",
+				"caption": "A bridge over the lake in the fall."
+			},
+			{
+				"photo": "b2en12_now_read2",
+				"caption": "Rowboats on the lake, and the city behind."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Hello, Tom! Where are you? What are you doing?"
+			},
+			{
+				"who": "Tom",
+				"de": "I'm walking in the park. I'm coming!"
+			},
+			{
+				"who": "Ben",
+				"de": "He is always late."
+			},
+			{
+				"who": "Ana",
+				"de": "Look, Ben! There are rowboats on the lake."
+			},
+			{
+				"who": "Ben",
+				"de": "A man is waving at us."
+			},
+			{
+				"who": "Ana",
+				"de": "It's Tom! He's sitting in a rowboat!"
+			},
+			{
+				"who": "Tom",
+				"de": "Hello! I'm here! I'm trying to stop!"
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, you aren't walking. You're rowing!"
+			},
+			{
+				"who": "Tom",
+				"de": "No, I'm not rowing. The boat is moving. I'm holding the oars!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, why are you smiling?"
+			},
+			{
+				"who": "Tom",
+				"de": "Because it's fun! Ana, are you taking a photo?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I am. Ben, are you laughing?"
+			},
+			{
+				"who": "Ben",
+				"de": "Yes, I am. Now he is rowing again!"
+			},
+			{
+				"who": "Tom",
+				"de": "Wait for me! I'm lost!"
+			},
+			{
+				"who": "Ana",
+				"de": "Wait there, Tom! We're coming!"
+			},
+			{
+				"who": "Ben",
+				"de": "We? I'm not going in a boat."
+			}
+		],
+		"en": "Ana: ¡Hola, Tom! ¿Dónde estás? ¿Qué estás haciendo? · Tom: Estoy caminando por el parque. ¡Ya voy! · Ben: Siempre llega tarde. · Ana: ¡Mira, Ben! Hay botes de remos en el lago. · Ben: Un hombre nos está saludando con la mano. · Ana: ¡Es Tom! ¡Está sentado en un bote! · Tom: ¡Hola! ¡Aquí estoy! ¡Estoy intentando parar! · Ben: Tom, no estás caminando. ¡Estás remando! · Tom: No, no estoy remando. El bote se mueve. ¡Estoy sosteniendo los remos! · Ana: Tom, ¿por qué sonríes? · Tom: ¡Porque es divertido! Ana, ¿estás sacando una foto? · Ana: Sí. Ben, ¿te estás riendo? · Ben: Sí. ¡Ahora está remando otra vez! · Tom: ¡Espérenme! ¡Estoy perdido! · Ana: ¡Espera ahí, Tom! ¡Ya vamos! · Ben: ¿Vamos? Yo no me subo a un bote.",
+		"fact": "En inglés *I’m coming!* quiere decir «¡ya voy!», aunque todavía no te hayas movido. Se oye todo el día, en casa y por teléfono.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "At first, Tom says he is",
+						"options": [
+							"walking",
+							"rowing"
+						],
+						"after": "in the park.",
+						"answer": "walking"
+					},
+					{
+						"before": "Tom is really sitting in a",
+						"options": [
+							"rowboat",
+							"taxi"
+						],
+						"after": ".",
+						"answer": "rowboat"
+					},
+					{
+						"before": "Tom is trying to",
+						"options": [
+							"stop",
+							"dance"
+						],
+						"after": ".",
+						"answer": "stop"
+					},
+					{
+						"before": "Ana is taking a",
+						"options": [
+							"photo",
+							"ticket"
+						],
+						"after": ".",
+						"answer": "photo"
+					},
+					{
+						"before": "Ben is not going in a",
+						"options": [
+							"boat",
+							"bus"
+						],
+						"after": ".",
+						"answer": "boat"
+					}
+				]
+			},
+			{
+				"title": "Who?",
+				"instruction": "Une cada persona o cosa con lo que dice el texto.",
+				"kind": "match",
+				"left": [
+					"Tom",
+					"Ana",
+					"Ben",
+					"The boat"
+				],
+				"right": [
+					"is laughing",
+					"is lost",
+					"is taking a photo",
+					"is moving"
+				],
+				"answers": [
+					1,
+					2,
+					0,
+					3
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Am, is, are + -ing",
+			"subheading": "El presente continuo: lo que pasa ahora, mientras hablas",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Be + verb + -ing",
+					"head": [
+						{
+							"text": "persona"
+						},
+						{
+							"text": "afirmativo"
+						},
+						{
+							"text": "negativo"
+						}
+					],
+					"rows": [
+						[
+							"I",
+							"I **am** walking. (*I'm*)",
+							"I'm **not** walking."
+						],
+						[
+							"he · she · it",
+							"He **is** walking.",
+							"He **isn't** walking."
+						],
+						[
+							"we · you · they",
+							"We **are** walking.",
+							"We **aren't** walking."
+						]
+					],
+					"note": "Siempre dos partes: *am*, *is* o *are* y el verbo con **-ing**. Se lee «uóquin»."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spelling: -ing",
+					"rows": [
+						{
+							"a": "walk → *walking*",
+							"b": "normal: solo añades -ing"
+						},
+						{
+							"a": "take → *taking* · wave → *waving*",
+							"b": "verbo en -e: se quita la -e"
+						},
+						{
+							"a": "sit → *sitting* · run → *running* · swim → *swimming*",
+							"b": "una vocal + una consonante: se duplica"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Questions",
+					"head": [
+						"be",
+						"quién",
+						"verbo + -ing"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Are"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "taking a photo?"
+								}
+							],
+							"en": "¿Estás sacando una foto?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Is"
+								},
+								{
+									"de": "he"
+								},
+								{
+									"de": "sitting in a boat?"
+								}
+							],
+							"en": "¿Está sentado en un bote?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What are"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "doing?"
+								}
+							],
+							"en": "¿Qué estás haciendo?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin be no hay presente continuo",
+					"text": "En español «estoy caminando» tiene dos palabras, y en inglés también: **I am walking**. Los hispanohablantes a veces olvidan *am / is / are*: mal *I walking*, mal *Tom rowing*. Bien: **I am walking**, **Tom is rowing**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"am",
+							"is"
+						],
+						"after": "walking in the park.",
+						"answer": "am"
+					},
+					{
+						"before": "He",
+						"options": [
+							"is",
+							"are"
+						],
+						"after": "sitting in a boat.",
+						"answer": "is"
+					},
+					{
+						"before": "They",
+						"options": [
+							"are",
+							"is"
+						],
+						"after": "waving.",
+						"answer": "are"
+					},
+					{
+						"before": "Tom is",
+						"options": [
+							"taking",
+							"takeing"
+						],
+						"after": "a photo.",
+						"answer": "taking"
+					},
+					{
+						"before": "Ben is",
+						"options": [
+							"sitting",
+							"siting"
+						],
+						"after": "on the bench.",
+						"answer": "sitting"
+					},
+					{
+						"before": "",
+						"options": [
+							"Are",
+							"Do"
+						],
+						"after": "you taking a photo?",
+						"answer": "Are"
+					}
+				]
+			},
+			"fact": "Para contestar se repite *am / is / are*, sin el verbo: **Yes, I am.** · **No, he isn’t.** Nunca se acorta al final: mal *Yes, I’m*."
+		},
+		{
+			"heading": "Simple or continuous?",
+			"subheading": "I work o I am working: lo de siempre y lo de ahora",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two presents",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "cuándo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*present simple*",
+							"siempre, todos los días, a menudo",
+							"Tom always walks."
+						],
+						[
+							"*present continuous*",
+							"ahora, ahora mismo, hoy",
+							"Today Tom is rowing."
+						]
+					],
+					"note": "Mira las palabras de tiempo: *always, usually, every day* piden el simple; *now, right now, at the moment, today* piden el continuo."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same verb, two ideas",
+					"rows": [
+						{
+							"a": "I *work* in a restaurant.",
+							"b": "Trabajo en un restaurante. (siempre)"
+						},
+						{
+							"a": "I'm *working* at home today.",
+							"b": "Hoy estoy trabajando en casa."
+						},
+						{
+							"a": "Ana *drinks* coffee every day.",
+							"b": "Ana toma café todos los días."
+						},
+						{
+							"a": "Ana *is drinking* tea now.",
+							"b": "Ana está tomando té ahora."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Not with -ing",
+					"note": "Verbos de estado (*know, want, like, love, need, have*): casi nunca llevan -ing.",
+					"rows": [
+						{
+							"a": "I *know* the answer.",
+							"b": "Sé la respuesta. (no *I am knowing*)"
+						},
+						{
+							"a": "I *want* a coffee.",
+							"b": "Quiero un café. (no *I am wanting*)"
+						},
+						{
+							"a": "I *like* the park.",
+							"b": "Me gusta el parque. (no *I am liking*)"
+						},
+						{
+							"a": "Tom *has* a rowboat.",
+							"b": "Tom tiene un bote. (*have* = tener: sin -ing)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Ahora no es presente simple",
+					"text": "En español dices «trabajo» para lo de siempre, pero a veces también para ahora. En inglés no: **I work every day** (costumbre), **I am working now** (ahora). Mal: *I work now*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Tom",
+						"options": [
+							"walks",
+							"is walking"
+						],
+						"after": "to work every day.",
+						"answer": "walks"
+					},
+					{
+						"before": "Look! Tom",
+						"options": [
+							"is sitting",
+							"sits"
+						],
+						"after": "in a boat!",
+						"answer": "is sitting"
+					},
+					{
+						"before": "I",
+						"options": [
+							"know",
+							"am knowing"
+						],
+						"after": "the answer.",
+						"answer": "know"
+					},
+					{
+						"before": "Ana usually",
+						"options": [
+							"drinks",
+							"is drinking"
+						],
+						"after": "coffee.",
+						"answer": "drinks"
+					},
+					{
+						"before": "Right now Ben",
+						"options": [
+							"is laughing",
+							"laughs"
+						],
+						"after": ".",
+						"answer": "is laughing"
+					},
+					{
+						"before": "I",
+						"options": [
+							"want",
+							"am wanting"
+						],
+						"after": "a coffee, please.",
+						"answer": "want"
+					}
+				]
+			},
+			"fact": "Con *always* el presente continuo suena a queja cariñosa: *Tom is always talking!* («¡Tom siempre está hablando!»). Ben lo diría de Tom sin parar."
+		}
+	],
+	"document": {
+		"photo": "b2en12_now_doc",
+		"caption": "Text messages",
+		"intro": "Estos son los mensajes de Ana y Tom el domingo. Las burbujas azules son de Ana y las grises de Tom. Lee quién hace qué y a qué hora escribe cada uno. *Text* es «mensaje de texto».",
+		"fact": "En Estados Unidos *to text* es mandar un mensaje de texto: *Text me!* quiere decir «mándame un mensaje». Una llamada es *a call*.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the messages",
+				"instruction": "Lee los mensajes y escribe la palabra que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Tom is in a",
+						"after": ".",
+						"answer": "boat"
+					},
+					{
+						"before": "A",
+						"after": "is looking at Tom.",
+						"answer": "swan"
+					},
+					{
+						"before": "Ben is buying",
+						"after": ".",
+						"answer": "hot dogs"
+					},
+					{
+						"before": "Tom: “Yes, please! I’m",
+						"after": ".”",
+						"answer": "hungry"
+					},
+					{
+						"before": "Ana and Ben are",
+						"after": "to the boats.",
+						"answer": "walking"
+					}
+				]
+			},
+			{
+				"title": "Read the messages",
+				"instruction": "Rodea lo que dicen los mensajes.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The first message is at",
+						"options": [
+							"2:15 p.m.",
+							"2:50 p.m."
+						],
+						"after": ".",
+						"answer": "2:15 p.m."
+					},
+					{
+						"before": "The last message is at",
+						"options": [
+							"2:19 p.m.",
+							"2:09 p.m."
+						],
+						"after": ".",
+						"answer": "2:19 p.m."
+					},
+					{
+						"before": "Tom is",
+						"options": [
+							"sitting",
+							"rowing"
+						],
+						"after": ".",
+						"answer": "sitting"
+					},
+					{
+						"before": "Ana: “Are you",
+						"options": [
+							"rowing",
+							"running"
+						],
+						"after": "?”",
+						"answer": "rowing"
+					},
+					{
+						"before": "Tom is",
+						"options": [
+							"waiting",
+							"walking"
+						],
+						"after": ".",
+						"answer": "waiting"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Am, is or are?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"am",
+						"is"
+					],
+					"after": "walking.",
+					"answer": "am"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "rowing.",
+					"answer": "is"
+				},
+				{
+					"before": "Ana and Ben",
+					"options": [
+						"are",
+						"is"
+					],
+					"after": "waiting.",
+					"answer": "are"
+				},
+				{
+					"before": "You",
+					"options": [
+						"are",
+						"am"
+					],
+					"after": "smiling.",
+					"answer": "are"
+				},
+				{
+					"before": "The swan",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "swimming.",
+					"answer": "is"
+				},
+				{
+					"before": "We",
+					"options": [
+						"are",
+						"is"
+					],
+					"after": "taking a photo.",
+					"answer": "are"
+				},
+				{
+					"before": "I",
+					"options": [
+						"am",
+						"are"
+					],
+					"after": "not running.",
+					"answer": "am"
+				},
+				{
+					"before": "It",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "moving.",
+					"answer": "is"
+				}
+			]
+		},
+		{
+			"title": "Add -ing",
+			"instruction": "Escribe el verbo con -ing.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "walk →",
+					"answer": "walking"
+				},
+				{
+					"prompt": "take →",
+					"answer": "taking"
+				},
+				{
+					"prompt": "sit →",
+					"answer": "sitting"
+				},
+				{
+					"prompt": "run →",
+					"answer": "running"
+				},
+				{
+					"prompt": "wave →",
+					"answer": "waving"
+				},
+				{
+					"prompt": "row →",
+					"answer": "rowing"
+				},
+				{
+					"prompt": "swim →",
+					"answer": "swimming"
+				},
+				{
+					"prompt": "smile →",
+					"answer": "smiling"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "pavillon",
+					"label": "",
+					"answer": "a gazebo"
+				},
+				{
+					"image": "ruder",
+					"label": "",
+					"answer": "an oar"
+				},
+				{
+					"image": "ente",
+					"label": "",
+					"answer": "a duck"
+				},
+				{
+					"image": "schwan",
+					"label": "",
+					"answer": "a swan"
+				},
+				{
+					"image": "cpd_parkbank",
+					"label": "",
+					"answer": "a bench"
+				},
+				{
+					"image": "drachen",
+					"label": "",
+					"answer": "a kite"
+				},
+				{
+					"image": "schaukel",
+					"label": "",
+					"answer": "a swing"
+				},
+				{
+					"image": "rutsche",
+					"label": "",
+					"answer": "a slide"
+				}
+			]
+		},
+		{
+			"title": "What are they doing?",
+			"instruction": "Escribe el verbo del paréntesis con am, is o are y -ing, como en la lección.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tom is",
+					"after": "in a boat. (sit)",
+					"answer": "sitting"
+				},
+				{
+					"before": "The man",
+					"after": "at us. (wave)",
+					"answer": "is waving"
+				},
+				{
+					"before": "I",
+					"after": "a text. (write)",
+					"answer": "am writing"
+				},
+				{
+					"before": "We",
+					"after": "to the park. (walk)",
+					"answer": "are walking"
+				},
+				{
+					"before": "Omar and Ana",
+					"after": "photos. (take)",
+					"answer": "are taking"
+				},
+				{
+					"before": "The swan",
+					"after": "on the lake. (swim)",
+					"answer": "is swimming"
+				},
+				{
+					"before": "Tom",
+					"after": "to stop. (try)",
+					"answer": "is trying"
+				},
+				{
+					"before": "You",
+					"after": "at me. (laugh)",
+					"answer": "are laughing"
+				}
+			]
+		},
+		{
+			"title": "A phone call",
+			"instruction": "Escucha la grabación del código: es otra llamada, de Sara a su hermano Dan (no de Ana y Tom). Escribe cada palabra. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Dan is cooking ...",
+					"answer": "dinner"
+				},
+				{
+					"prompt": "His friend ... is coming tonight.",
+					"answer": "Lucy"
+				},
+				{
+					"prompt": "The dog is eating his ...",
+					"answer": "bread"
+				},
+				{
+					"prompt": "The dog is sitting under the ...",
+					"answer": "table"
+				},
+				{
+					"prompt": "Sara is standing outside Dan's ...",
+					"answer": "building"
+				},
+				{
+					"prompt": "Sara has a ... for Dan.",
+					"answer": "gift"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"Is Tom rowing?",
+				"Are Ana and Ben laughing?",
+				"Are you waiting?",
+				"Is the boat moving?",
+				"Are we running?",
+				"What are you doing?"
+			],
+			"right": [
+				"No, we aren't.",
+				"Yes, I am.",
+				"I'm taking a photo.",
+				"Yes, they are.",
+				"Yes, it is.",
+				"No, he isn't."
+			],
+			"answers": [
+				5,
+				3,
+				1,
+				4,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Ana is take a photo.",
+					"answer": "Ana is taking a photo."
+				},
+				{
+					"prompt": "Tom is runing.",
+					"answer": "Tom is running."
+				},
+				{
+					"prompt": "Ben is smileing.",
+					"answer": "Ben is smiling."
+				},
+				{
+					"prompt": "I am knowing the answer.",
+					"answer": "I know the answer."
+				},
+				{
+					"prompt": "Are you wait?",
+					"answer": "Are you waiting?"
+				},
+				{
+					"prompt": "Yes, I'm.",
+					"answer": "Yes, I am."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "row",
+						"en": "remar",
+						"eg": "Tom can *row* a boat."
+					},
+					{
+						"de": "wave",
+						"en": "saludar con la mano",
+						"eg": "Ben and Ana *wave* at Tom."
+					},
+					{
+						"de": "try",
+						"en": "intentar",
+						"eg": "I *try* to stop the boat."
+					},
+					{
+						"de": "hold",
+						"en": "sostener, sujetar",
+						"eg": "I *hold* the oars."
+					},
+					{
+						"de": "smile",
+						"en": "sonreír",
+						"eg": "Please *smile*!"
+					},
+					{
+						"de": "shout",
+						"en": "gritar",
+						"eg": "Tom *shouts*: Wait for me!"
+					},
+					{
+						"de": "move",
+						"en": "moverse, mover",
+						"eg": "The boat *moves*."
+					},
+					{
+						"de": "follow",
+						"en": "seguir",
+						"eg": "*Follow* me!"
+					},
+					{
+						"de": "text",
+						"en": "mandar un mensaje",
+						"eg": "I *text* Ana."
+					}
+				]
+			},
+			{
+				"title": "How are you? · cómo estás",
+				"items": [
+					{
+						"de": "peaceful",
+						"en": "tranquilo, en paz",
+						"eg": "The lake is *peaceful*."
+					},
+					{
+						"de": "lovely",
+						"en": "precioso, encantador",
+						"eg": "It is a *lovely* park."
+					},
+					{
+						"de": "alone",
+						"en": "solo, sin nadie",
+						"eg": "Tom is *alone* in the boat."
+					},
+					{
+						"de": "sleepy",
+						"en": "con sueño",
+						"eg": "Ben is *sleepy*."
+					},
+					{
+						"de": "excited",
+						"en": "emocionado",
+						"eg": "Ana is *excited*."
+					}
+				]
+			},
+			{
+				"title": "Time words · palabras de tiempo",
+				"items": [
+					{
+						"de": "right now",
+						"en": "ahora mismo",
+						"eg": "Tom is rowing *right now*."
+					},
+					{
+						"de": "at the moment",
+						"en": "en este momento",
+						"eg": "Ben is laughing *at the moment*."
+					},
+					{
+						"de": "these days",
+						"en": "estos días",
+						"eg": "*These days* I work at night."
+					},
+					{
+						"de": "this week",
+						"en": "esta semana",
+						"eg": "I am busy *this week*."
+					},
+					{
+						"de": "still",
+						"en": "todavía",
+						"eg": "Tom is *still* in the boat."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: row · wave · smile · lost · right now · peaceful.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Tom can",
+					"after": "a boat.",
+					"answer": "row"
+				},
+				{
+					"before": "Ben and Ana can",
+					"after": "at Tom.",
+					"answer": "wave"
+				},
+				{
+					"before": "It is a nice photo. Please",
+					"after": "!",
+					"answer": "smile"
+				},
+				{
+					"before": "Tom is",
+					"after": ". He does not know the way.",
+					"answer": "lost"
+				},
+				{
+					"before": "Where is Tom",
+					"after": "?",
+					"answer": "right now"
+				},
+				{
+					"before": "The park is quiet and",
+					"after": ".",
+					"answer": "peaceful"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás: la hora y las fechas, can, los pronombres, some y any, cuánto y lo que aprendiste en el libro anterior.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "___ June 5th (at / on / in)",
+					"answer": "on"
+				},
+				{
+					"prompt": "The month before July:",
+					"answer": "June"
+				},
+				{
+					"prompt": "I like (swim) ...",
+					"answer": "I like swimming."
+				},
+				{
+					"prompt": "Tom and Ben are my friends. I like ... (them / they)",
+					"answer": "them"
+				},
+				{
+					"prompt": "I'd like ___ water. (some / any)",
+					"answer": "some"
+				},
+				{
+					"prompt": "How ___ money do you have? (much / many)",
+					"answer": "much"
+				},
+				{
+					"prompt": "We need ___ tomatoes. (a few / a little)",
+					"answer": "a few"
+				},
+				{
+					"prompt": "They ___ students. (is / are)",
+					"answer": "are"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A text to a friend",
+			"intro": "Lee el mensaje de Ana a una amiga y escribe cinco frases sobre lo que haces tú ahora mismo, y lo que hacen las personas que están contigo.",
+			"model": {
+				"by": "Ana, to Sara",
+				"de": "Hi Sara!\nI'm in Central Park with Ben and Tom.\nTom is sitting in a rowboat.\nBen is laughing and I'm taking photos.\nWhat are you doing right now?",
+				"en": "¡Hola, Sara! Estoy en Central Park con Ben y Tom. Tom está sentado en un bote de remos. Ben se ríe y yo estoy sacando fotos. ¿Qué estás haciendo ahora mismo?"
+			},
+			"task": {
+				"title": "Your text",
+				"instruction": "Cinco frases para un amigo: qué haces ahora y qué hacen los demás.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Hi",
+						"after": "!"
+					},
+					{
+						"before": "I'm",
+						"after": ""
+					},
+					{
+						"before": "My friend is",
+						"after": ""
+					},
+					{
+						"before": "We are",
+						"after": ""
+					},
+					{
+						"before": "What are you doing",
+						"after": "?"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Hi Tom! I'm at home. My friend is cooking. We are listening to music. What are you doing right now?"
+			},
+			"checklist": [
+				"*am / is / are* antes de cada verbo con -ing",
+				"la ortografía: *taking*, *sitting*, *swimming*",
+				"*right now* o *at the moment* para decir que es ahora"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: cuéntale qué estás haciendo ahora mismo y pregúntale qué hace ella. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Sara llama a su hermano Dan: él cocina, el perro come pan y ella espera en la calle. Escúchalos una vez enteros y apunta qué hace cada uno."
+	},
+	"canDo": [
+		"Puedo decir lo que hago ahora con am, is o are y el verbo en -ing",
+		"Puedo preguntar What are you doing? y contestar Yes, I am. o No, I am not.",
+		"Puedo escribir bien los verbos con -ing: taking, sitting, running",
+		"Puedo elegir entre I work (siempre) e I am working (ahora)"
+	]
+}

@@ -1,11 +1,14 @@
 <script lang="ts">
 	import { t } from '$lib/i18n/t';
+	import { bookContext } from '$lib/components/book2/bookContext';
 	// One exercise on a companion's right page, shaped for a pencil: lines to
 	// write on, dots to join, tags to fill. The answers are in the key at the
 	// back (domain/companion answerKey), never on the page.
 	import { rich, type Exercise } from '$lib/domain/companion';
 	import ClockFace from './ClockFace.svelte';
 
+	// The course's labels (domain/bookWording); the German ones outside a book.
+	const bk = bookContext();
 	let { ex, n, listen = null, german = false }: { ex: Exercise; n: number; listen?: { svg: string; code: string; url?: string } | null; german?: boolean } = $props();
 
 	/** When the prompt and the answer won't both fit on one row (in its column), the line goes underneath, full width. */
@@ -24,7 +27,7 @@
 		{#if ex.listen && listen}
 			<figure class="qr">
 				{#if listen.url}<a href={listen.url} aria-label={t('Open the recording')}>{@html listen.svg}</a>{:else}{@html listen.svg}{/if}
-				<figcaption>{german ? 'Hören' : t('Listen')}<br /><span>{listen.url ? listen.url.replace(/^https?:\/\//, '') : listen.code}</span></figcaption>
+				<figcaption>{german ? bk.w.L.listen : bk.t('Listen')}<br /><span>{listen.url ? listen.url.replace(/^https?:\/\//, '') : listen.code}</span></figcaption>
 			</figure>
 		{/if}
 	</header>
@@ -32,7 +35,7 @@
 	{#if ex.kind === 'colour'}
 		{#if ex.image}<img class="colour-pic" src="/img/{ex.image}.webp" alt="" width="1024" height="768" />{/if}
 		<ol class="colour">
-			{#each ex.sentences as line, i (i)}<li lang="de"><span class="tick"></span>{line}</li>{/each}
+			{#each ex.sentences as line, i (i)}<li lang={bk.w.lang}><span class="tick"></span>{line}</li>{/each}
 		</ol>
 	{:else}
 	<div class="body" class:with-pic={ex.image}>
@@ -40,7 +43,7 @@
 	{#if ex.kind === 'circle'}
 		<ol class="circle" style:--cols={ex.cols ?? 1}>
 			{#each ex.items as item, i (i)}
-				<li lang="de">
+				<li lang={bk.w.lang}>
 					{item.before}
 					<span class="choice">{#each item.options as o, j (j)}{#if j}<span class="slash">/</span>{/if}<span>{o}</span>{/each}</span>
 					{item.after ?? ''}
@@ -48,17 +51,17 @@
 			{/each}
 		</ol>
 	{:else if ex.kind === 'sort'}
-		<p class="bank" lang="de">{#each ex.words as w, i (i)}<span>{w}</span>{/each}</p>
+		<p class="bank" lang={bk.w.lang}>{#each ex.words as w, i (i)}<span>{w}</span>{/each}</p>
 		<div class="sort" style:--cols={ex.columns.length}>
 			{#each ex.columns as c, ci (ci)}
-				<div><b lang="de">{c}</b>{#each Array(Math.ceil(ex.words.length / ex.columns.length) + 1) as _, i (i)}<span class="line"></span>{/each}</div>
+				<div><b lang={bk.w.lang}>{c}</b>{#each Array(Math.ceil(ex.words.length / ex.columns.length) + 1) as _, i (i)}<span class="line"></span>{/each}</div>
 			{/each}
 		</div>
 	{:else if ex.kind === 'write'}
 		<ol class="write" style:--cols={ex.cols ?? 1}>
 			{#each ex.items as item, i (i)}
 				<!-- A whole sentence to write gets a full-width line under its prompt. -->
-				<li class:stack={stacked}><span class="prompt" lang="de">{@html rich(item.prompt)}</span><span class="line"></span></li>
+				<li class:stack={stacked}><span class="prompt" lang={bk.w.lang}>{@html rich(item.prompt)}</span><span class="line"></span></li>
 			{/each}
 		</ol>
 	{:else if ex.kind === 'match'}
@@ -67,7 +70,7 @@
 				{#each ex.left as l, i (i)}<li class="tnum">{l}<span class="dot"></span></li>{/each}
 			</ol>
 			<ol>
-				{#each ex.right as r, i (i)}<li lang="de"><span class="dot"></span>{r}</li>{/each}
+				{#each ex.right as r, i (i)}<li lang={bk.w.lang}><span class="dot"></span>{r}</li>{/each}
 			</ol>
 		</div>
 	{:else if ex.kind === 'tags'}
@@ -76,7 +79,7 @@
 				<li>
 					<img src="/img/{item.image}.webp" alt="" width="1024" height="1024" />
 					<span class="tag"><span class="hole"></span><span class="blank"></span>{ex.unit ?? ''}</span>
-					<span class="label" lang="de">{item.label}</span>
+					<span class="label" lang={bk.w.lang}>{item.label}</span>
 				</li>
 			{/each}
 		</ol>
@@ -85,14 +88,14 @@
 			{#each ex.items as item, i (i)}
 				<li>
 					<span class="face"><ClockFace time={ex.draw ? null : item.time} /></span>
-					{#if ex.draw}<span class="clock-de" lang="de">{item.de}</span>{:else}<span class="line"></span>{/if}
+					{#if ex.draw}<span class="clock-de" lang={bk.w.lang}>{item.de}</span>{:else}<span class="line"></span>{/if}
 				</li>
 			{/each}
 		</ol>
 	{:else if ex.kind === 'gaps'}
 		<ol class="gaps">
 			{#each ex.items as item, i (i)}
-				<li lang="de" class:flow={item.answer}>{item.before} <span class="line" class:short={item.answer}></span> {item.after ?? ''}</li>
+				<li lang={bk.w.lang} class:flow={item.answer}>{item.before} <span class="line" class:short={item.answer}></span> {item.after ?? ''}</li>
 			{/each}
 		</ol>
 	{/if}

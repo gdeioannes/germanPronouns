@@ -3,6 +3,8 @@
 	// edge, the sentence, and two ways on: WhatsApp straight away, or the share
 	// panel with the rest. Set early on a page (the books, before the list) and
 	// at the end of every page (SiteFooter).
+	import { myCourses } from '$lib/state/courses.svelte';
+	import { ENGLISH_COURSE } from '$lib/domain/learning';
 	import { t } from '$lib/i18n/t';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { openShare } from '$lib/state/sharePanel.svelte';
@@ -11,13 +13,16 @@
 	let {
 		where,
 		text,
-		path
+		path,
+		english: onEnglish = false
 	}: {
 		where: ShareWhere;
 		/** A line to send with the link. */
 		text?: string;
 		/** The page to share, when it is not this one. */
 		path?: string;
+		/** The page is about the English course (it is known when prerendering, unlike the active course). */
+		english?: boolean;
 	} = $props();
 
 	// Built on the tap: the address and the title are only known in the browser.
@@ -25,15 +30,16 @@
 		trackShare(where, 'whatsapp');
 		window.open(whatsappLink(text ?? document.title, shareLink(where, path)), '_blank', 'noopener');
 	}
+	const english = $derived(onEnglish || myCourses.active === ENGLISH_COURSE);
 </script>
 
 <!-- A plain block, not an <aside>: a page can carry two (books + footer),
      and two identical landmarks only add noise to a screen reader's list. -->
 <div class="nudge">
-	<!-- Decoration: what passing it on looks like, in two lines of German. -->
-	<div class="talk" aria-hidden="true" lang="de" dir="ltr">
-		<span class="b out">Schau mal: gratis!</span>
-		<span class="b in">Oh, danke! <Icon name="heart" size="0.95em" /></span>
+	<!-- Decoration: what passing it on looks like, in two lines of the learned language. -->
+	<div class="talk" aria-hidden="true" lang={english ? 'en' : 'de'} dir="ltr">
+		<span class="b out">{english ? 'Look, it’s free!' : 'Schau mal: gratis!'}</span>
+		<span class="b in">{english ? 'Oh, thanks!' : 'Oh, danke!'} <Icon name="heart" size="0.95em" /></span>
 	</div>
 	<p>{t('If you know a friend who needs this, please share it with them.')}</p>
 	<div class="go">

@@ -15,6 +15,8 @@
 	import Steps from './Steps.svelte';
 	import { pop } from '$lib/motion';
 	import manifest from '$content/speaking/manifest.json';
+	import { page } from '$app/state';
+	import { learning } from '$lib/domain/learning';
 	import template from '$content/speaking/template.en.json';
 	import {
 		parseSpeakingFixes,
@@ -36,7 +38,6 @@
 		countChars,
 		countWords,
 		fillOf,
-		GERMAN_KEYS,
 		ITALIC,
 		markersToHtml,
 		serialiseMarkers,
@@ -166,17 +167,18 @@
 		sync();
 	}
 
+	const taught = learning(page.params.courseId);
 	/** The strip, in order: the letters, then emphasis, then the bullet. */
 	const TOOLS = [
-		...GERMAN_KEYS.map((key) => ({
+		...taught.letters.map((key) => ({
 			text: key,
 			label: `Insert ${key}`,
 			run: () => insert(key),
 			kind: 'letter' as const
 		})),
-		{ text: 'F', label: t('Bold'), run: () => emphasise(BOLD), kind: 'bold' as const },
-		{ text: 'K', label: t('Italic'), run: () => emphasise(ITALIC), kind: 'italic' as const },
-		{ text: 'Punkt', label: t('Start a bullet point'), run: bullet, kind: 'wide' as const }
+		{ text: taught.code === 'de' ? 'F' : 'B', label: t('Bold'), run: () => emphasise(BOLD), kind: 'bold' as const },
+		{ text: taught.code === 'de' ? 'K' : 'I', label: t('Italic'), run: () => emphasise(ITALIC), kind: 'italic' as const },
+		{ text: taught.code === 'de' ? 'Punkt' : '• List', label: t('Start a bullet point'), run: bullet, kind: 'wide' as const }
 	];
 
 	/** Which key in the strip currently holds the toolbar's single tab stop. */
@@ -427,7 +429,7 @@
 						aria-multiline="true"
 						aria-label={t('Your text')}
 						aria-describedby="writing-count"
-						data-placeholder="Schreib hier, auf Deutsch …"
+						data-placeholder={taught.ui?.writeHere ?? 'Schreib hier, auf Deutsch …'}
 						spellcheck="false"
 						oninput={sync}
 						onpaste={onPaste}

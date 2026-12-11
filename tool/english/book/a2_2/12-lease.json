@@ -1,0 +1,1524 @@
+{
+	"id": "lease",
+	"n": 12,
+	"title": "A place of my own",
+	"subtitle": "El repaso final en dos páginas: el futuro y los consejos (will, going to, should, must) y el inglés educado (peticiones, preguntas indirectas, correos)",
+	"world": "An apartment building in Denver, Colorado",
+	"accent": "blue",
+	"quiz": "en_a2_2_text_denver",
+	"listenQuiz": "en_a2_2_listen_landlord",
+	"speakQuiz": "en_a2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "The lease, the apartment, moving in",
+				"note": "Tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_text_denver",
+				"for": "A letter to Sara",
+				"note": "Una carta con consejos de Denver, con huecos de todo el nivel."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_text_denver",
+				"for": "Will, going to, should, must",
+				"note": "Elige la forma del futuro, del consejo o de la obligación."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_speak_conversation",
+				"for": "Polite English",
+				"note": "Pide con cortesía en voz alta: Could you…? Do you know…?"
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_listen_landlord",
+				"for": "The lease summary",
+				"note": "Una conversación con un propietario: alquiler, depósito y normas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_text_denver",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica del nivel."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_text_denver",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica del nivel."
+			},
+			{
+				"quiz": "en_a2_2_listen_landlord",
+				"for": "Listen again",
+				"note": "Nora y el señor Price: escucha las normas del apartamento y apunta los datos."
+			},
+			{
+				"quiz": "en_a2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla en voz alta: pregunta por un apartamento, pide con cortesía y da tu opinión."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un contrato de alquiler, un apartamento y una mudanza. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "The lease · el contrato",
+				"items": [
+					{
+						"de": "lease",
+						"en": "contrato de alquiler",
+						"image": "enb_lease"
+					},
+					{
+						"de": "landlord",
+						"en": "propietario",
+						"image": "enb_landlord"
+					},
+					{
+						"de": "tenant",
+						"en": "inquilino"
+					},
+					{
+						"de": "deposit",
+						"en": "depósito",
+						"image": "enb_deposit"
+					},
+					{
+						"de": "utilities",
+						"en": "servicios (luz, agua)"
+					},
+					{
+						"de": "contract",
+						"en": "contrato"
+					},
+					{
+						"de": "clause",
+						"en": "cláusula"
+					},
+					{
+						"de": "payment",
+						"en": "pago"
+					},
+					{
+						"de": "late fee",
+						"en": "recargo por pagar tarde"
+					},
+					{
+						"de": "due date",
+						"en": "fecha de pago"
+					}
+				]
+			},
+			{
+				"title": "The apartment · el apartamento",
+				"items": [
+					{
+						"de": "studio",
+						"en": "estudio, apartamento de un ambiente",
+						"image": "enb_studio"
+					},
+					{
+						"de": "kitchenette",
+						"en": "cocina pequeña",
+						"image": "enb_kitchenette"
+					},
+					{
+						"de": "laundry room",
+						"en": "lavandería del edificio",
+						"image": "enb_laundry_room"
+					},
+					{
+						"de": "parking space",
+						"en": "lugar de estacionamiento",
+						"image": "enb_parking_space"
+					},
+					{
+						"de": "storage",
+						"en": "bodega, trastero",
+						"image": "enb_storage"
+					},
+					{
+						"de": "buzzer",
+						"en": "timbre de la puerta",
+						"image": "bk_klingel"
+					},
+					{
+						"de": "intercom",
+						"en": "interfono",
+						"image": "enb_intercom"
+					},
+					{
+						"de": "superintendent",
+						"en": "encargado del edificio"
+					},
+					{
+						"de": "thermostat",
+						"en": "termostato",
+						"image": "enb_thermostat"
+					},
+					{
+						"de": "smoke detector",
+						"en": "detector de humo",
+						"image": "cpd_rauchmelder"
+					}
+				]
+			},
+			{
+				"title": "Moving in · la mudanza",
+				"items": [
+					{
+						"de": "move-in",
+						"en": "entrada al apartamento"
+					},
+					{
+						"de": "faucet",
+						"en": "llave del agua, grifo"
+					},
+					{
+						"de": "electricity",
+						"en": "electricidad"
+					},
+					{
+						"de": "internet",
+						"en": "internet"
+					},
+					{
+						"de": "heating",
+						"en": "calefacción"
+					},
+					{
+						"de": "furnished",
+						"en": "amueblado",
+						"image": "enb_furnished"
+					},
+					{
+						"de": "deadbolt",
+						"en": "cerrojo",
+						"image": "enb_deadbolt"
+					},
+					{
+						"de": "peephole",
+						"en": "mirilla",
+						"image": "enb_peephole"
+					},
+					{
+						"de": "inspection",
+						"en": "inspección"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I am going to rent a studio.",
+				"en": "Voy a alquilar un estudio."
+			},
+			{
+				"de": "The rent is due on the first.",
+				"en": "El alquiler vence el día uno."
+			},
+			{
+				"de": "You must pay a deposit.",
+				"en": "Debes pagar un depósito."
+			},
+			{
+				"de": "You should read the lease.",
+				"en": "Deberías leer el contrato."
+			},
+			{
+				"de": "You mustn't smoke inside.",
+				"en": "No se puede fumar dentro."
+			},
+			{
+				"de": "You don't have to pay for water.",
+				"en": "No tienes que pagar el agua."
+			},
+			{
+				"de": "Could you fix the window?",
+				"en": "¿Podría arreglar la ventana?"
+			},
+			{
+				"de": "Do you know where the intercom is?",
+				"en": "¿Sabes dónde está el interfono?"
+			},
+			{
+				"de": "I am writing to ask about the lease.",
+				"en": "Le escribo para preguntar por el contrato."
+			},
+			{
+				"de": "I look forward to moving in.",
+				"en": "Tengo ganas de mudarme."
+			}
+		],
+		"more": "Also at home · también en casa"
+	},
+	"opener": {
+		"photo": "b2en22_lease_opener",
+		"caption": "An apartment building with green trees.",
+		"questions": [
+			"Is the building made of brick?",
+			"Is there a tree in front of the building?",
+			"What color is the sky?"
+		],
+		"fact": "Denver, en Colorado, se fundó en 1858. Está a una milla sobre el nivel del mar, unos 1.600 metros, y por eso la llaman la Mile High City. En la foto hay un edificio de apartamentos con muchos árboles delante.",
+		"en": {
+			"caption": "Un edificio de apartamentos con árboles verdes.",
+			"questions": [
+				"¿Es el edificio de ladrillo?",
+				"¿Hay un árbol delante del edificio?",
+				"¿De qué color es el cielo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "ivy",
+				"x": 38,
+				"y": 33,
+				"en": "hiedra"
+			},
+			{
+				"de": "open window",
+				"x": 50.5,
+				"y": 39,
+				"en": "ventana abierta"
+			},
+			{
+				"de": "windowsill",
+				"x": 57.5,
+				"y": 56.6,
+				"en": "alféizar"
+			},
+			{
+				"de": "brickwork",
+				"x": 80,
+				"y": 29.5,
+				"side": "left",
+				"en": "diseño de ladrillos"
+			},
+			{
+				"de": "evergreen",
+				"x": 94,
+				"y": 38,
+				"side": "left",
+				"en": "árbol de hoja perenne"
+			},
+			{
+				"de": "tree trunk",
+				"x": 32.6,
+				"y": 90,
+				"en": "tronco"
+			}
+		]
+	},
+	"reading": {
+		"title": "A place of my own",
+		"intro": "Nora ya tiene las llaves de su apartamento en Denver. Su amigo Dan lee el contrato con ella, le da consejos y la ayuda a escribir un correo educado al propietario.",
+		"photos": [
+			{
+				"photo": "b2en22_lease_read1",
+				"caption": "A red brick apartment building with two trees."
+			},
+			{
+				"photo": "b2en22_lease_read2",
+				"caption": "An old apartment building with balconies."
+			}
+		],
+		"lines": [
+			{
+				"who": "Nora",
+				"de": "I have a place of my own! Mr. Price gave me the keys."
+			},
+			{
+				"who": "Dan",
+				"de": "Great news! When are you going to move in?"
+			},
+			{
+				"who": "Nora",
+				"de": "On the first of the month. Could you help me?"
+			},
+			{
+				"who": "Dan",
+				"de": "Of course. I will bring the moving truck. Let me read the lease."
+			},
+			{
+				"who": "Dan",
+				"de": "The rent is nine hundred dollars a month. You must pay it on the first."
+			},
+			{
+				"who": "Nora",
+				"de": "And I will get the deposit back when I leave."
+			},
+			{
+				"who": "Dan",
+				"de": "Water is included, but you must pay for electricity."
+			},
+			{
+				"who": "Nora",
+				"de": "I should call the electric company. Do you know if it is open on Saturday?"
+			},
+			{
+				"who": "Dan",
+				"de": "I don't know. I'll find out. And pets are not allowed, by the way."
+			},
+			{
+				"who": "Nora",
+				"de": "That's fine. I'm going to buy a plant!"
+			},
+			{
+				"who": "Nora",
+				"de": "The window in the bedroom does not close well. I am going to write to Mr. Price."
+			},
+			{
+				"who": "Dan",
+				"de": "Start with Dear Mr. Price. Then say: I am writing to ask about the window."
+			},
+			{
+				"who": "Nora",
+				"de": "Could you please tell me when somebody will come? I look forward to hearing from you."
+			},
+			{
+				"who": "Dan",
+				"de": "Perfect! Send it now."
+			},
+			{
+				"who": "Nora",
+				"de": "Done. Now I have to buy a lamp."
+			}
+		],
+		"en": "Nora: ¡Tengo un lugar propio! El señor Price me dio las llaves. · Dan: ¡Qué buena noticia! ¿Cuándo te vas a mudar? · Nora: El primero del mes. ¿Podrías ayudarme? · Dan: Claro. Llevaré el camión de mudanzas. Déjame leer el contrato. · Dan: El alquiler es de novecientos dólares al mes. Debes pagarlo el día uno. · Nora: Y recuperaré el depósito cuando me vaya. · Dan: El agua está incluida, pero debes pagar la electricidad. · Nora: Debería llamar a la compañía de electricidad. ¿Sabes si abre los sábados? · Dan: No lo sé. Lo averiguaré. Y no se permiten mascotas, por cierto. · Nora: Está bien. ¡Voy a comprar una planta! · Nora: La ventana del dormitorio no cierra bien. Voy a escribir al señor Price. · Dan: Empieza con Dear Mr. Price. Después di: Le escribo para preguntar por la ventana. · Nora: ¿Podría decirme cuándo vendrá alguien? Espero tener noticias suyas. · Dan: ¡Perfecto! Envíalo ya. · Nora: Listo. Ahora tengo que comprar una lámpara.",
+		"fact": "Nora y el señor Price son los de la conversación que oirás al final. El contrato dice lo mismo que ella oyó: alquiler de 900 dólares, depósito de 900 y nada de mascotas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Nora is going to move in on the",
+						"options": [
+							"first",
+							"fifth"
+						],
+						"after": "of the month.",
+						"answer": "first"
+					},
+					{
+						"before": "Dan will bring the",
+						"options": [
+							"moving truck",
+							"plant"
+						],
+						"after": ".",
+						"answer": "moving truck"
+					},
+					{
+						"before": "Nora must pay for",
+						"options": [
+							"electricity",
+							"water"
+						],
+						"after": ".",
+						"answer": "electricity"
+					},
+					{
+						"before": "Pets are",
+						"options": [
+							"not allowed",
+							"allowed"
+						],
+						"after": ".",
+						"answer": "not allowed"
+					},
+					{
+						"before": "The window that does not close is in the",
+						"options": [
+							"bedroom",
+							"kitchen"
+						],
+						"after": ".",
+						"answer": "bedroom"
+					},
+					{
+						"before": "At the end Nora has to buy a",
+						"options": [
+							"lamp",
+							"cat"
+						],
+						"after": ".",
+						"answer": "lamp"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Nora o Dan.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Who has the keys?",
+						"answer": "Nora"
+					},
+					{
+						"prompt": "Who reads the lease?",
+						"answer": "Dan"
+					},
+					{
+						"prompt": "Who is going to write to Mr. Price?",
+						"answer": "Nora"
+					},
+					{
+						"prompt": "Who is going to buy a plant?",
+						"answer": "Nora"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Will, going to, should, must",
+			"subheading": "El futuro y los consejos del nivel, en una sola página",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Which one?",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "para…"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"will",
+							"una decisión de ahora, una promesa",
+							"I'll call him now."
+						],
+						[
+							"going to",
+							"un plan ya hecho",
+							"I am going to move on Friday."
+						],
+						[
+							"should",
+							"un consejo",
+							"You should read the lease."
+						],
+						[
+							"must / have to",
+							"una obligación",
+							"You must pay on the first."
+						],
+						[
+							"mustn't",
+							"una prohibición",
+							"You mustn't smoke inside."
+						],
+						[
+							"don't have to",
+							"algo que no hace falta",
+							"You don't have to pay for water."
+						]
+					],
+					"note": "Antes de escribir, pregúntate qué quieres decir: ¿una decisión, un plan, un consejo, una obligación o una prohibición? La intención te da la forma."
+				},
+				{
+					"kind": "slots",
+					"title": "Examples",
+					"head": [
+						"sujeto",
+						"forma",
+						"verbo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "help you."
+								}
+							],
+							"en": "Te ayudaré."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "are going to"
+								},
+								{
+									"de": "rent a studio."
+								}
+							],
+							"en": "Vamos a alquilar un estudio."
+						},
+						{
+							"cells": [
+								{
+									"de": "You"
+								},
+								{
+									"de": "should"
+								},
+								{
+									"de": "call the landlord."
+								}
+							],
+							"en": "Deberías llamar al propietario."
+						},
+						{
+							"cells": [
+								{
+									"de": "You"
+								},
+								{
+									"de": "must"
+								},
+								{
+									"de": "sign the lease."
+								}
+							],
+							"en": "Debes firmar el contrato."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Después de if, presente",
+					"text": "Después de *if* y de *as soon as* va el presente, aunque hablen del futuro: **If it rains, we will stay home.** Mal: *If it will rain*. Y después de will, should y must, el verbo va sin *to*: **You should go**, no *You should to go*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The phone is ringing. I",
+						"options": [
+							"will",
+							"am going to"
+						],
+						"after": "answer it.",
+						"answer": "will"
+					},
+					{
+						"before": "I bought the tickets. We",
+						"options": [
+							"are going to",
+							"will"
+						],
+						"after": "visit Denver in May.",
+						"answer": "are going to"
+					},
+					{
+						"before": "You look tired. You",
+						"options": [
+							"should",
+							"must"
+						],
+						"after": "go to bed early.",
+						"answer": "should"
+					},
+					{
+						"before": "You",
+						"options": [
+							"must",
+							"should"
+						],
+						"after": "stop at a red light. It is the rule.",
+						"answer": "must"
+					},
+					{
+						"before": "You",
+						"options": [
+							"don't have to",
+							"mustn't"
+						],
+						"after": "pay for water. It is included.",
+						"answer": "don't have to"
+					},
+					{
+						"before": "If it rains, we",
+						"options": [
+							"will stay",
+							"stay"
+						],
+						"after": "home.",
+						"answer": "will stay"
+					}
+				]
+			},
+			"fact": "Con estas cuatro formas dices casi todo lo que necesitas sobre el futuro: lo que decides, lo que planeas, lo que aconsejas y lo que es obligatorio. Son las formas que has ido aprendiendo en este libro."
+		},
+		{
+			"heading": "Polite English",
+			"subheading": "Peticiones, preguntas indirectas y correos: tres maneras de sonar educado",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three ways to be polite",
+					"head": [
+						{
+							"text": "qué haces"
+						},
+						{
+							"text": "fórmula"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"pedir algo",
+							"Could you…? / Would you mind…?",
+							"Could you open the window, please?"
+						],
+						[
+							"preguntar un dato",
+							"Do you know…? / Could you tell me…?",
+							"Could you tell me where the intercom is?"
+						],
+						[
+							"escribir un correo",
+							"Dear… I am writing to…",
+							"I am writing to ask about the lease."
+						]
+					],
+					"note": "Tres ideas: *could* en vez de *can*; después de *Could you tell me*, el orden normal (sujeto y luego verbo); y en un correo, *Dear*, *I am writing to* y *I look forward to* + -ing."
+				},
+				{
+					"kind": "pairs",
+					"title": "Direct and polite",
+					"rows": [
+						{
+							"a": "Open the window. → Could you open the window, please?",
+							"b": "Abre la ventana. → ¿Podría abrir la ventana?"
+						},
+						{
+							"a": "Where is the bank? → Do you know where the bank is?",
+							"b": "¿Dónde está el banco? → ¿Sabe dónde está el banco?"
+						},
+						{
+							"a": "Wait here. → Would you mind waiting here?",
+							"b": "Espera aquí. → ¿Le importaría esperar aquí?"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Parts of a polite question",
+					"head": [
+						"fórmula",
+						"palabra wh-",
+						"sujeto",
+						"verbo"
+					],
+					"hot": [
+						2,
+						3
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Could you tell me"
+								},
+								{
+									"de": "where"
+								},
+								{
+									"de": "the elevator"
+								},
+								{
+									"de": "is?"
+								}
+							],
+							"en": "¿Podría decirme dónde está el ascensor?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Do you know"
+								},
+								{
+									"de": "what time"
+								},
+								{
+									"de": "the office"
+								},
+								{
+									"de": "opens?"
+								}
+							],
+							"en": "¿Sabe a qué hora abre la oficina?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I'd like to know"
+								},
+								{
+									"de": "how much"
+								},
+								{
+									"de": "the rent"
+								},
+								{
+									"de": "is."
+								}
+							],
+							"en": "Quisiera saber cuánto es el alquiler."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Orden normal, sin do",
+					"text": "Mal: *Do you know where is the bank?* y *Could you tell me what time does it open?* Bien: **Do you know where the bank is?** y **Could you tell me what time it opens?** Y en las preguntas de sí o no, añade *if*: **Do you know if it is open?**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Could you",
+							"Do you"
+						],
+						"after": "open the window, please?",
+						"answer": "Could you"
+					},
+					{
+						"before": "Do you know where",
+						"options": [
+							"the bank is",
+							"is the bank"
+						],
+						"after": "?",
+						"answer": "the bank is"
+					},
+					{
+						"before": "Could you tell me",
+						"options": [
+							"if",
+							"that"
+						],
+						"after": "the apartment has a balcony?",
+						"answer": "if"
+					},
+					{
+						"before": "I am writing",
+						"options": [
+							"to ask",
+							"asking"
+						],
+						"after": "about the rent.",
+						"answer": "to ask"
+					},
+					{
+						"before": "Could I",
+						"options": [
+							"have",
+							"to have"
+						],
+						"after": "a glass of water?",
+						"answer": "have"
+					},
+					{
+						"before": "I'd like to know",
+						"options": [
+							"how much the rent is",
+							"how much is the rent"
+						],
+						"after": ".",
+						"answer": "how much the rent is"
+					}
+				]
+			},
+			"fact": "Con estas fórmulas puedes hablar y escribir con cortesía en casi cualquier situación: pedir, preguntar y escribir un correo. Con esto terminas los cuatro libros: empezaste con *Hello!* y ahora escribes un correo educado. ¡Felicidades!"
+		}
+	],
+	"document": {
+		"photo": "b2en22_lease_doc",
+		"caption": "The summary page of a lease",
+		"intro": "La página de resumen de un contrato de alquiler. Es inventada, pero coincide con las cifras de Nora y del señor Price. *Tenant* es el inquilino y *landlord* es el propietario.",
+		"fact": "Antes de firmar un contrato, lee la página de resumen: dice cuánto pagas, cuándo y qué está incluido. Si algo no está claro, pregunta con cortesía y pide la respuesta por escrito.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the lease",
+				"instruction": "Lee el resumen y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The rent is $",
+						"after": "a month.",
+						"answer": "900"
+					},
+					{
+						"before": "The deposit is $",
+						"after": ".",
+						"answer": "900"
+					},
+					{
+						"before": "The rent is due on the",
+						"after": ".",
+						"answer": "first"
+					},
+					{
+						"before": "",
+						"after": "is included.",
+						"answer": "Water"
+					},
+					{
+						"before": "The lease is for",
+						"after": "months.",
+						"answer": "12"
+					}
+				]
+			},
+			{
+				"title": "What does the lease say?",
+				"instruction": "Rodea lo que dice el contrato.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The tenant pays for",
+						"options": [
+							"electricity",
+							"water"
+						],
+						"after": ".",
+						"answer": "electricity"
+					},
+					{
+						"before": "Pets are",
+						"options": [
+							"not allowed",
+							"allowed"
+						],
+						"after": ".",
+						"answer": "not allowed"
+					},
+					{
+						"before": "You mustn't",
+						"options": [
+							"smoke inside",
+							"sign the lease"
+						],
+						"after": ".",
+						"answer": "smoke inside"
+					},
+					{
+						"before": "The landlord is",
+						"options": [
+							"Mr. Price",
+							"Dan"
+						],
+						"after": ".",
+						"answer": "Mr. Price"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It is hot in here. I think I",
+					"options": [
+						"will",
+						"am going to"
+					],
+					"after": "open the window.",
+					"answer": "will"
+				},
+				{
+					"before": "We rented the van. We",
+					"options": [
+						"are going to",
+						"will"
+					],
+					"after": "move on Saturday.",
+					"answer": "are going to"
+				},
+				{
+					"before": "You",
+					"options": [
+						"should",
+						"must"
+					],
+					"after": "see a dentist. Your tooth hurts.",
+					"answer": "should"
+				},
+				{
+					"before": "You",
+					"options": [
+						"mustn't",
+						"don't have to"
+					],
+					"after": "park here. It is not allowed.",
+					"answer": "mustn't"
+				},
+				{
+					"before": "You",
+					"options": [
+						"don't have to",
+						"mustn't"
+					],
+					"after": "bring food. We have a lot.",
+					"answer": "don't have to"
+				},
+				{
+					"before": "As soon as I",
+					"options": [
+						"get",
+						"will get"
+					],
+					"after": "the keys, I will call my friends.",
+					"answer": "get"
+				},
+				{
+					"before": "Look at the dark sky! It",
+					"options": [
+						"is going to rain",
+						"will rain"
+					],
+					"after": ".",
+					"answer": "is going to rain"
+				}
+			]
+		},
+		{
+			"title": "Rules and advice",
+			"instruction": "Escribe la forma que falta. Usa cada forma una vez: must · mustn't · don't have to · should · will · am going to.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "You",
+					"after": "pay the rent on the first.",
+					"answer": "must"
+				},
+				{
+					"before": "You",
+					"after": "smoke inside. It is not allowed.",
+					"answer": "mustn't"
+				},
+				{
+					"before": "The apartment is already clean, so you",
+					"after": "clean it.",
+					"answer": "don't have to"
+				},
+				{
+					"before": "It is cold. You",
+					"after": "wear a warm jacket.",
+					"answer": "should"
+				},
+				{
+					"before": "Sorry, I forgot your keys. I",
+					"after": "bring them tomorrow.",
+					"answer": "will"
+				},
+				{
+					"before": "I have a plan for Saturday. I",
+					"after": "paint the kitchen.",
+					"answer": "am going to"
+				}
+			]
+		},
+		{
+			"title": "Be polite",
+			"instruction": "Une cada situación con lo que dices.",
+			"kind": "match",
+			"left": [
+				"You do not hear the teacher.",
+				"You want the time.",
+				"You want to know if a shop is open.",
+				"You need a pen.",
+				"You want to write to a company.",
+				"You want the address."
+			],
+			"right": [
+				"Could I borrow your pen, please?",
+				"Could you repeat that, please?",
+				"Could you tell me what your address is?",
+				"Could you tell me what time it is?",
+				"I am writing to ask about my order.",
+				"Do you know if the shop is open?"
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "sofa",
+					"label": "",
+					"answer": "a sofa"
+				},
+				{
+					"image": "bett",
+					"label": "",
+					"answer": "a bed"
+				},
+				{
+					"image": "kuehlschrank",
+					"label": "",
+					"answer": "a refrigerator"
+				},
+				{
+					"image": "teppich",
+					"label": "",
+					"answer": "a rug"
+				},
+				{
+					"image": "vorhang",
+					"label": "",
+					"answer": "a curtain"
+				},
+				{
+					"image": "rauchmelder",
+					"label": "",
+					"answer": "a smoke detector"
+				},
+				{
+					"image": "kissen",
+					"label": "",
+					"answer": "a pillow"
+				}
+			]
+		},
+		{
+			"title": "Words of the lease",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The person who rents an apartment is the",
+					"options": [
+						"tenant",
+						"landlord"
+					],
+					"after": ".",
+					"answer": "tenant"
+				},
+				{
+					"before": "The person who owns it is the",
+					"options": [
+						"landlord",
+						"tenant"
+					],
+					"after": ".",
+					"answer": "landlord"
+				},
+				{
+					"before": "Money you pay before you move in is the",
+					"options": [
+						"deposit",
+						"inspection"
+					],
+					"after": ".",
+					"answer": "deposit"
+				},
+				{
+					"before": "Water, electricity and heating are",
+					"options": [
+						"utilities",
+						"clauses"
+					],
+					"after": ".",
+					"answer": "utilities"
+				},
+				{
+					"before": "The person who looks after the building is the",
+					"options": [
+						"superintendent",
+						"tenant"
+					],
+					"after": ".",
+					"answer": "superintendent"
+				},
+				{
+					"before": "An apartment with beds and tables is",
+					"options": [
+						"furnished",
+						"due"
+					],
+					"after": ".",
+					"answer": "furnished"
+				},
+				{
+					"before": "In the door there is a",
+					"options": [
+						"peephole",
+						"thermostat"
+					],
+					"after": "to see who is outside.",
+					"answer": "peephole"
+				}
+			]
+		},
+		{
+			"title": "Renting an apartment",
+			"instruction": "Escucha la grabación del código: el señor Price enseña un apartamento a Nora, y ya conoces a los dos del texto de lectura. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Water is ___ in the rent.",
+					"answer": "included"
+				},
+				{
+					"prompt": "Pets are not ___.",
+					"answer": "allowed"
+				},
+				{
+					"prompt": "The window that does not close is in the ___.",
+					"answer": "bedroom"
+				},
+				{
+					"prompt": "The refrigerator and the stove are ___.",
+					"answer": "new"
+				},
+				{
+					"prompt": "Nora wants to move in on the ___ of the month.",
+					"answer": "first"
+				},
+				{
+					"prompt": "Mr. Price will call somebody to fix the window ___.",
+					"answer": "tomorrow"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Do you know where is the intercom?",
+					"answer": "Do you know where the intercom is?"
+				},
+				{
+					"prompt": "You must to sign the lease.",
+					"answer": "You must sign the lease."
+				},
+				{
+					"prompt": "I will to call the landlord.",
+					"answer": "I will call the landlord."
+				},
+				{
+					"prompt": "I enjoy to live here.",
+					"answer": "I enjoy living here."
+				},
+				{
+					"prompt": "If it will rain, we stay home.",
+					"answer": "If it rains, we will stay home."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "fill out",
+						"en": "rellenar (un formulario)",
+						"eg": "Please *fill out* the form."
+					},
+					{
+						"de": "move out",
+						"en": "mudarse (irse de una casa)",
+						"eg": "We will *move out* in June."
+					},
+					{
+						"de": "owe",
+						"en": "deber (dinero)",
+						"eg": "I *owe* you fifty dollars."
+					},
+					{
+						"de": "pay back",
+						"en": "devolver (dinero)",
+						"eg": "I will *pay* you *back* on Friday."
+					},
+					{
+						"de": "install",
+						"en": "instalar",
+						"eg": "They will *install* a new lock."
+					},
+					{
+						"de": "set up",
+						"en": "instalar, configurar",
+						"eg": "I will *set up* the internet."
+					},
+					{
+						"de": "clean up",
+						"en": "limpiar, ordenar",
+						"eg": "Please *clean up* the kitchen."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "monthly",
+						"en": "mensual",
+						"eg": "The *monthly* rent is nine hundred dollars."
+					},
+					{
+						"de": "central",
+						"en": "céntrico",
+						"eg": "It is a *central* neighborhood."
+					},
+					{
+						"de": "shiny",
+						"en": "brillante",
+						"eg": "The new kitchen is *shiny*."
+					},
+					{
+						"de": "main",
+						"en": "principal",
+						"eg": "Use the *main* door."
+					},
+					{
+						"de": "separate",
+						"en": "separado",
+						"eg": "The bedroom is *separate* from the kitchen."
+					},
+					{
+						"de": "single",
+						"en": "individual, sencillo",
+						"eg": "It is a *single* room."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "whenever",
+						"en": "siempre que, cuando quieras",
+						"eg": "Call me *whenever* you need help."
+					},
+					{
+						"de": "as long as",
+						"en": "mientras, siempre que",
+						"eg": "It is fine *as long as* you sign."
+					},
+					{
+						"de": "even if",
+						"en": "aunque, incluso si",
+						"eg": "I will move *even if* it rains."
+					},
+					{
+						"de": "by then",
+						"en": "para entonces",
+						"eg": "The van comes at noon. *By then*, I will be ready."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una sola vez: fill out · move out · owe · central · whenever · even if.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "the form before you sign.",
+					"answer": "fill out"
+				},
+				{
+					"before": "We will",
+					"after": "in June. Our lease ends.",
+					"answer": "move out"
+				},
+				{
+					"before": "I",
+					"after": "you fifty dollars.",
+					"answer": "owe"
+				},
+				{
+					"before": "The apartment is in the middle of the city. It is",
+					"after": ".",
+					"answer": "central"
+				},
+				{
+					"before": "Call me",
+					"after": "you need help.",
+					"answer": "whenever"
+				},
+				{
+					"before": "I will move",
+					"after": "it rains.",
+					"answer": "even if"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: if, las preguntas indirectas, who, because of, la pasiva, los verbos con partícula, el correo y would rather. En un ítem hay letras para ayudarte.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If the weather is good, we ___ go to the park.",
+					"answer": "will"
+				},
+				{
+					"prompt": "Could you tell me where the bank ___?",
+					"answer": "is"
+				},
+				{
+					"prompt": "The man ___ lives next door is a guide. (wh…)",
+					"answer": "who"
+				},
+				{
+					"prompt": "We stayed home ___ the rain.",
+					"answer": "because of"
+				},
+				{
+					"prompt": "This house ___ built in 1925.",
+					"answer": "was"
+				},
+				{
+					"prompt": "Please put ___ your coat. It is cold.",
+					"answer": "on"
+				},
+				{
+					"prompt": "I look forward to ___ from you.",
+					"answer": "hearing"
+				},
+				{
+					"prompt": "I'd rather ___ home than go out. (stay)",
+					"answer": "stay"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My own place",
+			"intro": "Esta es la última página para escribir. Lee las frases de Nora y escribe cinco sobre un lugar propio, real o soñado: un plan, un consejo, una regla, una pregunta educada y una frase de correo. Has llegado al final de los cuatro libros: ¡gracias por haber recorrido el camino hasta aquí!",
+			"model": {
+				"by": "Nora, to a friend",
+				"de": "I am going to move on the first.\nYou should visit me in May.\nYou must take off your shoes at the door.\nCould you tell me where the bus stop is?\nI look forward to seeing you.",
+				"en": "Me voy a mudar el primero. Deberías visitarme en mayo. Debes quitarte los zapatos en la puerta. ¿Podrías decirme dónde está la parada del autobús? Espero verte pronto."
+			},
+			"task": {
+				"title": "Your place",
+				"instruction": "Cinco frases: un plan, un consejo, una regla, una pregunta educada y una frase de correo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I am going to",
+						"after": ""
+					},
+					{
+						"before": "You should",
+						"after": ""
+					},
+					{
+						"before": "You must",
+						"after": ""
+					},
+					{
+						"before": "Could you tell me",
+						"after": ""
+					},
+					{
+						"before": "I look forward to",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I am going to rent a studio. You should visit me in June. You must be quiet at night. Could you tell me where the laundry room is? I look forward to hearing from you."
+			},
+			"checklist": [
+				"*going to*, *should* y *must* con el verbo sin *to*",
+				"en la pregunta educada, sujeto y luego verbo: *where the laundry room is*",
+				"*I look forward to* + -ing"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA que hace de propietario: pregunta con cortesía por el alquiler y las normas, pide que arreglen algo y cuéntale tus planes. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Es la conversación entre Nora y el señor Price, y es la grabación del ejercicio 6. Es la primera vez que la oyes en este libro. Escúchala una vez entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo hablar del futuro, dar consejos y decir qué es obligatorio: will, going to, should, must",
+		"Puedo pedir con cortesía y hacer preguntas indirectas: Could you tell me where…?",
+		"Puedo escribir un correo formal con saludo, motivo, petición y despedida",
+		"Puedo entender un contrato de alquiler sencillo y hablar con un propietario"
+	]
+}

@@ -1,0 +1,1500 @@
+{
+	"id": "jeans",
+	"n": 8,
+	"title": "Made in America",
+	"subtitle": "La pasiva: is made, are sold, was built, were written, y quién lo hizo con by",
+	"world": "San Francisco, California",
+	"accent": "blue",
+	"quiz": "en_a2_2_passive",
+	"listenQuiz": "en_a2_2_listen_clothes",
+	"speakQuiz": "en_a2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "Jeans and cloth, making things, buildings",
+				"note": "Las tarjetas de palabras: mira la palabra en inglés y recuerda su significado."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a2_2_read_jeans",
+				"for": "Blue jeans: from work clothes to world clothes",
+				"note": "Otro texto sobre los jeans, con muchos is made, are sold y were made: lee y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a2_2_passive",
+				"for": "The passive: is made, are sold",
+				"note": "Elige la forma pasiva del presente."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a2_2_passive",
+				"for": "The passive in the past: was built",
+				"note": "Elige was o were y el participio correcto."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a2_2_passive",
+				"for": "The clothing label",
+				"note": "Más frases como las de una etiqueta: se lava, se vende, se hizo."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a2_2_passive",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de is made, are sold y was built."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a2_2_passive",
+				"for": "Exercises 4, 6 and 7",
+				"note": "Más frases en pasiva."
+			},
+			{
+				"quiz": "en_a2_2_listen_clothes",
+				"for": "Exercise 5 · Listen",
+				"note": "Es la grabación de la tienda de ropa de los capítulos 5 y 6: escúchala con preguntas nuevas."
+			},
+			{
+				"quiz": "en_a2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Es el mismo ejercicio oral del capítulo 2: aconseja y haz planes. Añade una frase con is made."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de los jeans y de la tela, de cómo se hacen las cosas y de los edificios. Tapa el español, di cada palabra en voz alta y pasa la página. Los nombres no llevan artículo en la lista.",
+		"groups": [
+			{
+				"title": "Jeans and cloth · jeans y tela",
+				"items": [
+					{
+						"de": "denim",
+						"en": "tela de jean (mezclilla)",
+						"image": "enb_denim"
+					},
+					{
+						"de": "cloth",
+						"en": "tela",
+						"image": "enb_cloth"
+					},
+					{
+						"de": "rivet",
+						"en": "remache",
+						"image": "enb_rivet"
+					},
+					{
+						"de": "thread",
+						"en": "hilo",
+						"image": "enb_thread"
+					},
+					{
+						"de": "seam",
+						"en": "costura",
+						"image": "enb_seam"
+					},
+					{
+						"de": "hem",
+						"en": "dobladillo",
+						"image": "enb_hem"
+					},
+					{
+						"de": "patch",
+						"en": "parche",
+						"image": "enb_patch"
+					},
+					{
+						"de": "stitch",
+						"en": "puntada",
+						"image": "enb_stitch"
+					},
+					{
+						"de": "indigo",
+						"en": "añil, azul índigo",
+						"image": "enb_indigo"
+					},
+					{
+						"de": "bleach",
+						"en": "cloro, blanqueador",
+						"image": "enb_bleach"
+					},
+					{
+						"de": "fade",
+						"en": "desteñirse"
+					},
+					{
+						"de": "tumble dry",
+						"en": "secar en la secadora",
+						"image": "enb_tumble_dry"
+					}
+				]
+			},
+			{
+				"title": "Making things · hacer cosas",
+				"items": [
+					{
+						"de": "tailor",
+						"en": "sastre",
+						"image": "enb_tailor"
+					},
+					{
+						"de": "miner",
+						"en": "minero",
+						"image": "enb_miner"
+					},
+					{
+						"de": "patent",
+						"en": "patente",
+						"image": "enb_patent"
+					},
+					{
+						"de": "sewing machine",
+						"en": "máquina de coser",
+						"image": "cpd_naehmaschine"
+					},
+					{
+						"de": "spinning wheel",
+						"en": "rueca",
+						"image": "cpd_spinnrad"
+					},
+					{
+						"de": "dye",
+						"en": "teñir",
+						"image": "enb_dye"
+					},
+					{
+						"de": "spin, spun",
+						"en": "hilar"
+					},
+					{
+						"de": "weave, woven",
+						"en": "tejer"
+					},
+					{
+						"de": "produce",
+						"en": "producir"
+					}
+				]
+			},
+			{
+				"title": "Buildings and views · edificios y vistas",
+				"items": [
+					{
+						"de": "townhouse",
+						"en": "casa adosada",
+						"image": "enb_townhouse"
+					},
+					{
+						"de": "cottage",
+						"en": "casita de campo",
+						"image": "enb_cottage"
+					},
+					{
+						"de": "bay window",
+						"en": "ventana saliente",
+						"image": "enb_bay_window"
+					},
+					{
+						"de": "railing",
+						"en": "barandilla",
+						"image": "enb_railing"
+					},
+					{
+						"de": "shutters",
+						"en": "postigos",
+						"image": "enb_shutters"
+					},
+					{
+						"de": "preserve",
+						"en": "conservar"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Cheese is made from milk.",
+				"en": "El queso se hace con leche."
+			},
+			{
+				"de": "These jeans are made in the U.S.A.",
+				"en": "Estos jeans se fabrican en Estados Unidos."
+			},
+			{
+				"de": "English is spoken here.",
+				"en": "Aquí se habla inglés."
+			},
+			{
+				"de": "Coffee is grown in Colombia.",
+				"en": "El café se cultiva en Colombia."
+			},
+			{
+				"de": "The jeans are sold in this store.",
+				"en": "Los jeans se venden en esta tienda."
+			},
+			{
+				"de": "The bridge was built in 1937.",
+				"en": "El puente se construyó en 1937."
+			},
+			{
+				"de": "The houses were painted last year.",
+				"en": "Las casas se pintaron el año pasado."
+			},
+			{
+				"de": "The book was written by a friend.",
+				"en": "El libro lo escribió un amigo."
+			},
+			{
+				"de": "The first jeans were made for workers.",
+				"en": "Los primeros jeans se hicieron para trabajadores."
+			},
+			{
+				"de": "Was it made here? – Yes, it was.",
+				"en": "¿Se hizo aquí? – Sí."
+			},
+			{
+				"de": "Where were they made?",
+				"en": "¿Dónde se hicieron?"
+			},
+			{
+				"de": "It wasn't built in 1900.",
+				"en": "No se construyó en 1900."
+			}
+		],
+		"more": "Also for making and building · también para hacer y construir"
+	},
+	"opener": {
+		"photo": "b2en22_jeans_opener",
+		"caption": "Old houses in San Francisco, with the city behind them.",
+		"questions": [
+			"Are the houses old?",
+			"Is there a lawn?",
+			"Are there tall buildings behind the houses?"
+		],
+		"fact": "Las casas de la foto están en Alamo Square, en San Francisco, y se conocen como las *Painted Ladies*: son casas victorianas de finales del siglo XIX. Detrás se ve el centro de la ciudad.",
+		"en": {
+			"caption": "Casas antiguas en San Francisco, con la ciudad detrás.",
+			"questions": [
+				"¿Son antiguas las casas?",
+				"¿Hay césped?",
+				"¿Hay edificios altos detrás de las casas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "street lamp",
+				"x": 11,
+				"y": 62,
+				"en": "farol de la calle"
+			},
+			{
+				"de": "row house",
+				"x": 48,
+				"y": 56,
+				"en": "casa de hilera"
+			},
+			{
+				"de": "slate roof",
+				"x": 82,
+				"y": 47,
+				"en": "techo de pizarra"
+			},
+			{
+				"de": "trim",
+				"x": 72,
+				"y": 53,
+				"en": "adorno de madera"
+			},
+			{
+				"de": "front door",
+				"x": 37,
+				"y": 72,
+				"en": "puerta principal"
+			},
+			{
+				"de": "front steps",
+				"x": 62,
+				"y": 79,
+				"en": "escalones de entrada"
+			}
+		]
+	},
+	"reading": {
+		"title": "Where were jeans invented?",
+		"intro": "Ana, Tom y Ben hacen un paseo por San Francisco con Sam, un guía. Miran las casas antiguas y Sam cuenta cómo nacieron los jeans. Tom, mientras tanto, solo piensa en sus propios jeans.",
+		"photos": [
+			{
+				"photo": "b2en22_jeans_read1",
+				"caption": "A cotton field in West Texas."
+			},
+			{
+				"photo": "b2en22_jeans_read2",
+				"caption": "Denim, close up."
+			}
+		],
+		"lines": [
+			{
+				"who": "Sam",
+				"de": "Welcome to San Francisco! Look at those houses. They were built more than a hundred years ago."
+			},
+			{
+				"who": "Ana",
+				"de": "They are beautiful! Do people still live in them?"
+			},
+			{
+				"who": "Sam",
+				"de": "Yes. People live in them today, and photos of them are taken every day."
+			},
+			{
+				"who": "Tom",
+				"de": "Sam, where were jeans invented? Mine are very old."
+			},
+			{
+				"who": "Sam",
+				"de": "Here, in a way. Jeans with metal rivets were made for workers in the 1870s."
+			},
+			{
+				"who": "Ben",
+				"de": "Were they blue from the beginning?"
+			},
+			{
+				"who": "Sam",
+				"de": "Yes. The cloth is dyed with indigo. First cotton is grown, then it is spun and woven."
+			},
+			{
+				"who": "Tom",
+				"de": "Where is cotton grown?"
+			},
+			{
+				"who": "Sam",
+				"de": "In many countries. Much of it is grown in Texas."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, look at your jeans. They are made in the U.S.A.! It says so on the label."
+			},
+			{
+				"who": "Tom",
+				"de": "And the label says: wash inside out. I didn't do that."
+			},
+			{
+				"who": "Ben",
+				"de": "Were they washed in hot water?"
+			},
+			{
+				"who": "Tom",
+				"de": "Yes. They were washed by my brother."
+			},
+			{
+				"who": "Ben",
+				"de": "That is why they are too small now."
+			},
+			{
+				"who": "Sam",
+				"de": "Then you should buy new jeans, Tom. And wash them in cold water."
+			}
+		],
+		"en": "Sam: ¡Bienvenidos a San Francisco! Miren esas casas. Se construyeron hace más de cien años. · Ana: ¡Son hermosas! ¿Todavía vive gente en ellas? · Sam: Sí. Hoy vive gente en ellas, y cada día se toman fotos de ellas. · Tom: Sam, ¿dónde se inventaron los jeans? Los míos son muy viejos. · Sam: Aquí, en cierto modo. Los jeans con remaches de metal se hicieron para trabajadores en la década de 1870. · Ben: ¿Eran azules desde el principio? · Sam: Sí. La tela se tiñe con añil. Primero se cultiva el algodón, luego se hila y se teje. · Tom: ¿Dónde se cultiva el algodón? · Sam: En muchos países. Gran parte se cultiva en Texas. · Ana: Tom, mira tus jeans. ¡Están hechos en Estados Unidos! Lo dice la etiqueta. · Tom: Y la etiqueta dice: lavar del revés. Yo no lo hice. · Ben: ¿Se lavaron con agua caliente? · Tom: Sí. Los lavó mi hermano. · Ben: Por eso ahora te quedan demasiado pequeños. · Sam: Entonces deberías comprar jeans nuevos, Tom. Y lavarlos con agua fría.",
+		"fact": "En 1873 se concedió la patente de los pantalones con remaches a dos hombres: Jacob Davis, un sastre de Reno, y Levi Strauss, un comerciante de San Francisco. Las primeras prendas eran ropa de trabajo.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The houses were built more than a hundred",
+						"options": [
+							"years ago",
+							"days ago"
+						],
+						"after": ".",
+						"answer": "years ago"
+					},
+					{
+						"before": "Jeans with metal rivets were made for",
+						"options": [
+							"workers",
+							"dancers"
+						],
+						"after": ".",
+						"answer": "workers"
+					},
+					{
+						"before": "The cloth is dyed with",
+						"options": [
+							"indigo",
+							"coffee"
+						],
+						"after": ".",
+						"answer": "indigo"
+					},
+					{
+						"before": "Much cotton is grown in",
+						"options": [
+							"Texas",
+							"Alaska"
+						],
+						"after": ".",
+						"answer": "Texas"
+					},
+					{
+						"before": "The label says: wash",
+						"options": [
+							"inside out",
+							"in hot water"
+						],
+						"after": ".",
+						"answer": "inside out"
+					},
+					{
+						"before": "Tom's jeans were washed by his",
+						"options": [
+							"brother",
+							"sister"
+						],
+						"after": ".",
+						"answer": "brother"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "First, cotton is",
+						"after": ".",
+						"answer": "grown"
+					},
+					{
+						"before": "Then it is spun and",
+						"after": ".",
+						"answer": "woven"
+					},
+					{
+						"before": "Tom's jeans are made in the",
+						"after": ".",
+						"answer": "U.S.A."
+					},
+					{
+						"before": "They were washed in",
+						"after": "water.",
+						"answer": "hot"
+					},
+					{
+						"before": "Sam says Tom should buy new",
+						"after": ".",
+						"answer": "jeans"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The passive: is made, are sold",
+			"subheading": "Cuando importa lo que le pasa a una cosa y no quién lo hace: to be + participio",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Active or passive?",
+					"head": [
+						{
+							"text": "activa"
+						},
+						{
+							"text": "pasiva"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"People speak English here.",
+							"English **is spoken** here.",
+							"Aquí se habla inglés."
+						],
+						[
+							"They make jeans in the U.S.A.",
+							"Jeans **are made** in the U.S.A.",
+							"Se hacen jeans en Estados Unidos."
+						],
+						[
+							"They sell coffee in the shop.",
+							"Coffee **is sold** in the shop.",
+							"El café se vende en la tienda."
+						]
+					],
+					"note": "La pasiva se forma con **is** o **are** y el participio. El participio de los verbos regulares acaba en *-ed*; los irregulares hay que aprenderlos."
+				},
+				{
+					"kind": "pairs",
+					"title": "Is or are?",
+					"rows": [
+						{
+							"a": "*singular*: Cheese *is made* from milk.",
+							"b": "El queso se hace con leche."
+						},
+						{
+							"a": "*plural*: Jeans *are made* from cotton.",
+							"b": "Los jeans se hacen con algodón."
+						},
+						{
+							"a": "*irregular*: make → made, grow → grown, sell → sold, speak → spoken, build → built, write → written.",
+							"b": "Seis participios irregulares que debes aprender."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"to be",
+						"participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Cheese"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "made from milk."
+								}
+							],
+							"en": "El queso se hace con leche."
+						},
+						{
+							"cells": [
+								{
+									"de": "These shirts"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "sold here."
+								}
+							],
+							"en": "Estas camisas se venden aquí."
+						},
+						{
+							"cells": [
+								{
+									"de": "Coffee"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "grown in Colombia."
+								}
+							],
+							"en": "El café se cultiva en Colombia."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Sin «se» en inglés",
+					"text": "El español dice «se habla inglés», «se venden jeans». En inglés no existe ese *se*: se dice **English is spoken**, **jeans are sold**. Y la pregunta pone *is* o *are* delante: **Is English spoken here?** **How is cheese made?**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "English",
+						"options": [
+							"is spoken",
+							"speaks"
+						],
+						"after": "in many countries.",
+						"answer": "is spoken"
+					},
+					{
+						"before": "These jeans",
+						"options": [
+							"are made",
+							"is made"
+						],
+						"after": "in the U.S.A.",
+						"answer": "are made"
+					},
+					{
+						"before": "Coffee",
+						"options": [
+							"is grown",
+							"grows"
+						],
+						"after": "in Colombia.",
+						"answer": "is grown"
+					},
+					{
+						"before": "The shirts",
+						"options": [
+							"are sold",
+							"are sell"
+						],
+						"after": "here.",
+						"answer": "are sold"
+					},
+					{
+						"before": "Cheese",
+						"options": [
+							"is made",
+							"makes"
+						],
+						"after": "from milk.",
+						"answer": "is made"
+					},
+					{
+						"before": "Cars",
+						"options": [
+							"is built",
+							"are built"
+						],
+						"after": "in many countries.",
+						"answer": "are built"
+					}
+				]
+			},
+			"fact": "La etiqueta de una prenda usa la pasiva y el imperativo: *Made in the U.S.A.* (hecho en…), *Wash inside out* (lave del revés). Es el lugar donde más pasiva se lee."
+		},
+		{
+			"heading": "The passive in the past: was built",
+			"subheading": "Lo que pasó: was o were y el participio, y by para decir quién lo hizo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Present or past?",
+					"head": [
+						{
+							"text": "presente"
+						},
+						{
+							"text": "pasado"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"The bridge **is** painted.",
+							"The bridge **was** painted.",
+							"El puente se pinta / se pintó."
+						],
+						[
+							"The houses **are** painted.",
+							"The houses **were** painted.",
+							"Las casas se pintan / se pintaron."
+						],
+						[
+							"It **is** made here.",
+							"It **was** made here.",
+							"Se hace / se hizo aquí."
+						]
+					],
+					"note": "*Was* para un solo sujeto, *were* para varios."
+				},
+				{
+					"kind": "pairs",
+					"title": "By: quién lo hizo",
+					"rows": [
+						{
+							"a": "The book *was written by* a friend.",
+							"b": "El libro lo escribió un amigo."
+						},
+						{
+							"a": "The jeans *were washed by* my brother.",
+							"b": "Mi hermano lavó los jeans."
+						},
+						{
+							"a": "The houses *were built* a long time ago.",
+							"b": "Las casas se construyeron hace mucho. Sin *by*: no importa quién."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Questions",
+					"head": [
+						"was / were",
+						"sujeto",
+						"participio"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Was"
+								},
+								{
+									"de": "it"
+								},
+								{
+									"de": "made here?"
+								}
+							],
+							"en": "¿Se hizo aquí?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Were"
+								},
+								{
+									"de": "the houses"
+								},
+								{
+									"de": "built in 1900?"
+								}
+							],
+							"en": "¿Se construyeron las casas en 1900?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Where were"
+								},
+								{
+									"de": "they"
+								},
+								{
+									"de": "made?"
+								}
+							],
+							"en": "¿Dónde se hicieron?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Was built, no *built*",
+					"text": "*The bridge built in 1937* está mal: falta **was**. Di **The bridge was built in 1937**. Y para decir que no: **It wasn't built in 1900**. La respuesta corta: **Yes, it was. / No, it wasn't.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The bridge",
+						"options": [
+							"was built",
+							"built"
+						],
+						"after": "in 1937.",
+						"answer": "was built"
+					},
+					{
+						"before": "The houses",
+						"options": [
+							"were built",
+							"was built"
+						],
+						"after": "a long time ago.",
+						"answer": "were built"
+					},
+					{
+						"before": "The jeans",
+						"options": [
+							"was washed",
+							"were washed"
+						],
+						"after": "yesterday.",
+						"answer": "were washed"
+					},
+					{
+						"before": "My bike",
+						"options": [
+							"was washed",
+							"washed"
+						],
+						"after": "yesterday.",
+						"answer": "was washed"
+					},
+					{
+						"before": "This song",
+						"options": [
+							"was written",
+							"wrote"
+						],
+						"after": "by my brother.",
+						"answer": "was written"
+					},
+					{
+						"before": "The book was written",
+						"options": [
+							"by",
+							"from"
+						],
+						"after": "my friend.",
+						"answer": "by"
+					}
+				]
+			},
+			"fact": "Para decir **por quién**, se pone *by* al final: *The song was written by my brother*. Si no se sabe o no importa quién, no se pone: *My bike was fixed.*"
+		}
+	],
+	"document": {
+		"photo": "b2en22_jeans_doc",
+		"caption": "A label in a pair of jeans",
+		"intro": "La etiqueta que va cosida por dentro de unos jeans. La talla y los datos son inventados. *Care* es el cuidado de una prenda, y *bleach* es el cloro.",
+		"fact": "En Estados Unidos la etiqueta de una prenda dice dónde se hizo, de qué tela es y cómo se lava; los símbolos pequeños son parecidos en muchos países.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the jeans",
+				"instruction": "Lee la etiqueta y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The jeans are made in the",
+						"after": ".",
+						"answer": "U.S.A."
+					},
+					{
+						"before": "The size is",
+						"after": "x 32.",
+						"answer": "32"
+					},
+					{
+						"before": "They are",
+						"after": "% cotton.",
+						"answer": "100"
+					},
+					{
+						"before": "They are made in",
+						"after": ".",
+						"answer": "March"
+					},
+					{
+						"before": "Tumble dry",
+						"after": ".",
+						"answer": "low"
+					}
+				]
+			},
+			{
+				"title": "What does the label say?",
+				"instruction": "Rodea lo que dice la etiqueta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Wash the jeans in",
+						"options": [
+							"cold",
+							"hot"
+						],
+						"after": "water.",
+						"answer": "cold"
+					},
+					{
+						"before": "Wash them",
+						"options": [
+							"inside out",
+							"with bleach"
+						],
+						"after": ".",
+						"answer": "inside out"
+					},
+					{
+						"before": "Do not use",
+						"options": [
+							"bleach",
+							"soap"
+						],
+						"after": ".",
+						"answer": "bleach"
+					},
+					{
+						"before": "Iron on",
+						"options": [
+							"low",
+							"high"
+						],
+						"after": "heat.",
+						"answer": "low"
+					},
+					{
+						"before": "The colors may",
+						"options": [
+							"fade",
+							"grow"
+						],
+						"after": ".",
+						"answer": "fade"
+					},
+					{
+						"before": "Please",
+						"options": [
+							"keep",
+							"cut"
+						],
+						"after": "this label.",
+						"answer": "keep"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Is or are?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Cotton",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "grown in Texas.",
+					"answer": "is"
+				},
+				{
+					"before": "These shoes",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "made in Italy.",
+					"answer": "are"
+				},
+				{
+					"before": "Bread",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "baked every morning.",
+					"answer": "is"
+				},
+				{
+					"before": "The windows",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "cleaned every week.",
+					"answer": "are"
+				},
+				{
+					"before": "Spanish",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "spoken in Mexico.",
+					"answer": "is"
+				},
+				{
+					"before": "Tickets",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "sold at the door.",
+					"answer": "are"
+				}
+			]
+		},
+		{
+			"title": "Make it passive",
+			"instruction": "Escribe la forma pasiva del verbo entre paréntesis (is o are + participio).",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Butter",
+					"after": "from cream. (make)",
+					"answer": "is made"
+				},
+				{
+					"before": "These bags",
+					"after": "in the store. (sell)",
+					"answer": "are sold"
+				},
+				{
+					"before": "Portuguese",
+					"after": "in Brazil. (speak)",
+					"answer": "is spoken"
+				},
+				{
+					"before": "The rooms",
+					"after": "every day. (clean)",
+					"answer": "are cleaned"
+				},
+				{
+					"before": "Oranges",
+					"after": "in Florida. (grow)",
+					"answer": "is grown"
+				},
+				{
+					"before": "Tickets",
+					"after": "at the door. (buy)",
+					"answer": "are bought"
+				},
+				{
+					"before": "The cake",
+					"after": "with eggs. (make)",
+					"answer": "is made"
+				},
+				{
+					"before": "Letters",
+					"after": "by the mail carrier. (deliver)",
+					"answer": "are delivered"
+				}
+			],
+			"note": "Escribe is o are y el participio."
+		},
+		{
+			"title": "Was or were?",
+			"instruction": "Escribe was o were.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The church",
+					"after": "built in 1890.",
+					"answer": "was"
+				},
+				{
+					"before": "The doors",
+					"after": "painted blue last month.",
+					"answer": "were"
+				},
+				{
+					"before": "The room",
+					"after": "cleaned this morning.",
+					"answer": "was"
+				},
+				{
+					"before": "These chairs",
+					"after": "made by hand.",
+					"answer": "were"
+				},
+				{
+					"before": "This story",
+					"after": "written by Ms. Grant.",
+					"answer": "was"
+				},
+				{
+					"before": "The letters",
+					"after": "sent yesterday.",
+					"answer": "were"
+				},
+				{
+					"before": "The cake",
+					"after": "baked this morning.",
+					"answer": "was"
+				},
+				{
+					"before": "Photos of the houses",
+					"after": "taken yesterday.",
+					"answer": "were"
+				}
+			],
+			"note": "Cada palabra puede repetirse."
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_naehmaschine",
+					"label": "",
+					"answer": "a sewing machine"
+				},
+				{
+					"image": "cpd_spinnrad",
+					"label": "",
+					"answer": "a spinning wheel"
+				},
+				{
+					"image": "cpd_bruecke",
+					"label": "",
+					"answer": "a bridge"
+				},
+				{
+					"image": "cpd_leuchtturm",
+					"label": "",
+					"answer": "a lighthouse"
+				},
+				{
+					"image": "cpd_kran",
+					"label": "",
+					"answer": "a crane"
+				},
+				{
+					"image": "cpd_leiter",
+					"label": "",
+					"answer": "a ladder"
+				},
+				{
+					"image": "cpd_fahne",
+					"label": "",
+					"answer": "a flag"
+				},
+				{
+					"image": "cpd_faehre",
+					"label": "",
+					"answer": "a ferry"
+				}
+			]
+		},
+		{
+			"title": "In a clothing store, once more",
+			"instruction": "Escucha la grabación de la tienda de ropa que ya conoces de los capítulos 5 y 6: Laura compra una chaqueta (no son Ana, Tom y Ben). Ahora hay preguntas nuevas. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Laura's size is a ___.",
+					"answer": "medium"
+				},
+				{
+					"prompt": "Laura tries the jacket on in the ___ room.",
+					"answer": "fitting"
+				},
+				{
+					"prompt": "The jacket is thirty ___ off this week.",
+					"answer": "percent"
+				},
+				{
+					"prompt": "Laura says: \"That is a good ___.\"",
+					"answer": "price"
+				},
+				{
+					"prompt": "Laura asks if she can ___ the jacket.",
+					"answer": "return"
+				},
+				{
+					"prompt": "Tom says: \"Keep the ___ and you will get a refund.\"",
+					"answer": "receipt"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "How was it made?",
+			"instruction": "Une cada frase con su final.",
+			"kind": "match",
+			"left": [
+				"Cheese is made",
+				"Jeans are made",
+				"Coffee is grown",
+				"The church was built",
+				"The letter was written",
+				"The shirts were washed"
+			],
+			"right": [
+				"in 1890.",
+				"by Ana.",
+				"from milk.",
+				"in cold water.",
+				"in Colombia.",
+				"of cotton."
+			],
+			"answers": [
+				2,
+				5,
+				4,
+				0,
+				1,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "English speaks in many countries.",
+					"answer": "English is spoken in many countries."
+				},
+				{
+					"prompt": "The church built in 1890.",
+					"answer": "The church was built in 1890."
+				},
+				{
+					"prompt": "The shoes is sold here.",
+					"answer": "The shoes are sold here."
+				},
+				{
+					"prompt": "The windows was cleaned yesterday.",
+					"answer": "The windows were cleaned yesterday."
+				},
+				{
+					"prompt": "Where was they made?",
+					"answer": "Where were they made?"
+				},
+				{
+					"prompt": "The picture was painted from my sister.",
+					"answer": "The picture was painted by my sister."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Making and building · hacer y construir",
+				"items": [
+					{
+						"de": "manufacture",
+						"en": "fabricar",
+						"eg": "Cars are *manufactured* in this city."
+					},
+					{
+						"de": "restore",
+						"en": "restaurar",
+						"eg": "The old house was *restored* last year."
+					},
+					{
+						"de": "damage",
+						"en": "dañar",
+						"eg": "The roof was *damaged* by the storm."
+					},
+					{
+						"de": "destroy",
+						"en": "destruir",
+						"eg": "Many houses were *destroyed*."
+					},
+					{
+						"de": "rebuild",
+						"en": "reconstruir",
+						"eg": "The bridge was *rebuilt* last year."
+					}
+				]
+			},
+			{
+				"title": "Talking about origin · hablar del origen",
+				"items": [
+					{
+						"de": "imported",
+						"en": "importado",
+						"eg": "This coffee is *imported* from Colombia."
+					},
+					{
+						"de": "handmade",
+						"en": "hecho a mano",
+						"eg": "The bags are *handmade*."
+					},
+					{
+						"de": "homemade",
+						"en": "casero",
+						"eg": "The soup is *homemade*."
+					},
+					{
+						"de": "by machine",
+						"en": "a máquina",
+						"eg": "The cloth is made *by machine*."
+					}
+				]
+			},
+			{
+				"title": "Dates and history · fechas e historia",
+				"items": [
+					{
+						"de": "in the 1870s",
+						"en": "en la década de 1870",
+						"eg": "Jeans with rivets were made *in the 1870s*."
+					},
+					{
+						"de": "nineteenth century",
+						"en": "siglo XIX",
+						"eg": "The houses are from the *nineteenth century*."
+					},
+					{
+						"de": "founded",
+						"en": "fundado",
+						"eg": "The city was *founded* a long time ago."
+					},
+					{
+						"de": "ancient",
+						"en": "antiguo",
+						"eg": "This is an *ancient* bridge."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: restored · destroyed · imported · handmade · homemade · by machine.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The soup is not from a can. It is",
+					"after": ".",
+					"answer": "homemade"
+				},
+				{
+					"before": "The old bike was",
+					"after": "by a mechanic.",
+					"answer": "restored"
+				},
+				{
+					"before": "This chocolate is",
+					"after": "from Italy.",
+					"answer": "imported"
+				},
+				{
+					"before": "The storm",
+					"after": "a lot of houses.",
+					"answer": "destroyed"
+				},
+				{
+					"before": "Every bag is",
+					"after": ". A woman makes it with her own hands.",
+					"answer": "handmade"
+				},
+				{
+					"before": "The cloth is not woven by a person. It is made",
+					"after": ".",
+					"answer": "by machine"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos anteriores: although, because of, anything, where, too, enough y so that.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "___ she is tired, she keeps working.",
+					"answer": "Although"
+				},
+				{
+					"prompt": "The train is late ___ the snow.",
+					"answer": "because of"
+				},
+				{
+					"prompt": "Is there ___ in the fridge? (a thing)",
+					"answer": "anything"
+				},
+				{
+					"prompt": "This is the café ___ we met Nora.",
+					"answer": "where"
+				},
+				{
+					"prompt": "It is ___ early to call. Everybody is asleep.",
+					"answer": "too"
+				},
+				{
+					"prompt": "We have ___ chairs for everybody.",
+					"answer": "enough"
+				},
+				{
+					"prompt": "I wrote it down so ___ I don't forget.",
+					"answer": "that"
+				},
+				{
+					"prompt": "I can't find my phone ___.",
+					"answer": "anywhere"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Where is it made?",
+			"intro": "Lee cómo describe Ana unos jeans y escribe cinco frases sobre algo que llevas o usas, con *is made*, *are sold*, *was built* o *were made*.",
+			"model": {
+				"by": "Ana, about her jeans",
+				"de": "My jeans are made in the U.S.A.\nThey are made of cotton.\nThey were sold in a small store.\nThey were bought by my sister.\nI wear them every day.",
+				"en": "Mis jeans están hechos en Estados Unidos. Son de algodón. Se vendieron en una tienda pequeña. Me los compró mi hermana. Los uso todos los días."
+			},
+			"task": {
+				"title": "Your thing",
+				"instruction": "Cinco frases sobre algo que llevas o usas.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My",
+						"after": ""
+					},
+					{
+						"before": "It is made of",
+						"after": ""
+					},
+					{
+						"before": "It was sold in",
+						"after": ""
+					},
+					{
+						"before": "It was bought by",
+						"after": ""
+					},
+					{
+						"before": "I use it",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My bag is made in Mexico. It is made of leather. It was sold in a small store. It was bought by my sister. I use it every day."
+			},
+			"checklist": [
+				"*is* o *are* + participio para el presente; *was* o *were* + participio para el pasado",
+				"participios irregulares: *made*, *grown*, *sold*, *built*, *written*",
+				"*by* solo si importa quién lo hizo"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código: es el mismo ejercicio oral del capítulo 2, con una IA que te cuenta un problema. Dale un consejo y un plan, y usa una vez *is made* o *was built*. Cinco minutos."
+	},
+	"listen": {
+		"intro": "Es la grabación de la tienda de ropa que ya conoces de los capítulos 5 y 6: Laura compra una chaqueta (no son Ana, Tom y Ben). Escúchala una vez entera y contesta con preguntas nuevas."
+	},
+	"canDo": [
+		"Puedo decir dónde y cómo se hace algo: These jeans are made in the U.S.A.",
+		"Puedo usar is o are + participio en el presente: English is spoken here",
+		"Puedo usar was o were + participio en el pasado: The bridge was built in 1937",
+		"Puedo leer la etiqueta de una prenda y decir cómo se lava"
+	]
+}

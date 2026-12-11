@@ -2410,6 +2410,9 @@ export const FR: Record<string, string> = {
 	"What you saved to come back to. In any exercise, tap Pin at the top to save the whole exercise or the question on screen.":
 		"Ce que vous avez gardé pour y revenir. Dans n'importe quel exercice, touchez Épingler en haut pour garder l'exercice entier ou la question à l'écran.",
 	"Unpinned.": "Désépinglé.",
+	"{course} it is.": "Va pour {course}.",
+	"Your {course} pins": "Vos épingles {course}",
+	"{n} in {course}": "{n} en {course}",
 	"Undo": "Annuler",
 	"Pinned again.": "Épinglé à nouveau.",
 	"Nothing pinned yet": "Rien d'épinglé pour l'instant",
@@ -3671,4 +3674,7 @@ export const FR: Record<string, string> = {
 		"Choisissez d'abord les étoiles.",
 	"Feedback":
 		"Votre avis",
+	"Text {n}": "Texte {n}",
+	"Text": "Texte",
+	"Slower": "Plus lent",
 };

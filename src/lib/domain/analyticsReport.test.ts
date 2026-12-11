@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildReport, mergeExports, parseCsv, readExport } from './analyticsReport';
+import { buildReport, coursesIn, mergeExports, parseCsv, readExport } from './analyticsReport';
 
 const HEAD =
 	'"timestamp","user_id","session_id","event_name","string_props","numeric_props","os_name","country_code","country_name","region_name"';
@@ -114,5 +114,62 @@ describe('mergeExports', () => {
 			csv([row('2026-11-20 10:00:00', 'A', 'screen_view', { route: '/' }), row('2026-12-01 10:00:00', 'A', 'screen_view', { route: '/' })])
 		);
 		expect(mergeExports([a, b])).toHaveLength(2);
+	});
+});
+
+describe('courses', () => {
+	const en = { course: 'en_cert_a1', source: 'google' };
+	const events = readExport(
+		csv([
+			// A: the German course, from before events named their course.
+			row('2026-12-20 10:00:00', 'A', 'screen_view', { source: 'chatgpt.com', route: '/books' }),
+			row('2026-12-20 10:01:00', 'A', 'book_download', { source: 'chatgpt.com', book: 'A1.1' }),
+			// B: the English course only, landing on its home page.
+			row('2026-12-20 11:00:00', 'B', 'screen_view', { ...en, route: '/es/ingles' }),
+			row('2026-12-20 11:02:00', 'B', 'quiz_started', { ...en, quiz: 'en_a1_1_hello' }),
+			row('2026-12-20 11:06:00', 'B', 'quiz_completed', { ...en, quiz: 'en_a1_1_hello' }),
+			// C: both courses on one day, landing on an English book page.
+			row('2026-12-20 12:00:00', 'C', 'screen_view', { ...en, route: '/es/ingles/libros/a1-1' }),
+			row('2026-12-20 12:01:00', 'C', 'book_download', { ...en, book: 'English A1.1' }),
+			row('2026-12-20 12:10:00', 'C', 'quiz_started', { course: 'de_cert_a1', source: 'google', quiz: 'q1' }),
+			// The owner, in the back office and then in the English course.
+			row('2026-12-20 13:00:00', 'ME', 'screen_view', { source: 'direct', route: '/backoffice' }, {}, 'DE'),
+			row('2026-12-20 13:01:00', 'ME', 'quiz_started', { ...en, quiz: 'en_a1_1_hello' }, {}, 'DE')
+		])
+	);
+	const count = (r: ReturnType<typeof buildReport>, label: string) => r.funnel.find((f) => f.label.startsWith(label))?.count;
+
+	it('lists the courses, events without one being the first course', () => {
+		expect(coursesIn(events)).toEqual([
+			{ course: 'en_cert_a1', events: 6 },
+			{ course: 'de_cert_a1', events: 4 }
+		]);
+	});
+
+	it('counts everyone once with no course picked', () => {
+		const r = buildReport(events);
+		expect(r.total).toBe(3);
+		expect(count(r, 'Downloaded')).toBe(2);
+		expect(count(r, 'Opened an exercise')).toBe(2);
+	});
+
+	it('counts one course by what was done in it', () => {
+		const english = buildReport(events, { course: 'en_cert_a1' });
+		expect(english.total).toBe(2);
+		expect(english.events).toBe(5);
+		expect(count(english, 'Downloaded')).toBe(1);
+		expect(count(english, 'Opened an exercise')).toBe(1);
+		expect(english.quizzes.map((q) => q.quiz)).toEqual(['en_a1_1_hello']);
+		// The owner stays out, though the back office visit is not an English event.
+		expect(english.ownLeftOut).toBe(1);
+
+		const german = buildReport(events, { course: 'de_cert_a1' });
+		expect(german.total).toBe(2);
+		expect(count(german, 'Downloaded')).toBe(1);
+	});
+
+	it('files the English home and book pages with the German ones', () => {
+		const paths = Object.fromEntries(buildReport(events).people.map((p) => [p.id, p.path[0]]));
+		expect(paths).toEqual({ A: 'Books page', B: 'Home page', C: 'Books page' });
 	});
 });

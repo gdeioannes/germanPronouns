@@ -15,6 +15,8 @@
 	import { APP_VERSION } from '$lib/version';
 	import { bannerRelease } from '$lib/content/changelog';
 	import { track } from '$lib/services/analytics';
+	import { englishHere, myCourses } from '$lib/state/courses.svelte';
+	import { ENGLISH_COURSE } from '$lib/i18n/paths';
 	// The newest release that says in one line what it changed; without one
 	// the generic line stands in.
 	const release = bannerRelease();
@@ -25,18 +27,26 @@
 	onMount(() => {
 		if (!browser) return;
 		try {
-			shown = localStorage.getItem(KEY) !== APP_VERSION;
+			// Versions are dates (2026.12.09, then 2026.12.09b), so they compare as text.
+			// "Not the same" brought the banner back whenever a page still ran an older
+			// build than the one it was closed on (a cached page, a second preview):
+			// it stays closed for the version it was closed on and every older one.
+			shown = (localStorage.getItem(KEY) ?? '') < APP_VERSION;
 		} catch {
 			shown = true;
 		}
 	});
 
-	const hiddenHere = $derived(/\/book2\/|\/quiz\/|\/(b|play)\/|^\/dev\b/.test(page.url.pathname));
+	// Nor on the English course, nor anywhere for someone whose course is
+	// English: these notes and these books are the German course's.
+	const learnsEnglish = $derived(myCourses.loaded && myCourses.active === ENGLISH_COURSE);
+	const hiddenHere = $derived(learnsEnglish || englishHere(page.url.pathname) || /\/book2\/|\/quiz\/|\/(b|play)\/|^\/dev\b/.test(page.url.pathname));
 
 	function close() {
 		shown = false;
 		try {
-			localStorage.setItem(KEY, APP_VERSION);
+			const seen = localStorage.getItem(KEY) ?? '';
+			localStorage.setItem(KEY, seen > APP_VERSION ? seen : APP_VERSION);
 		} catch {
 			// Blocked storage: the banner just comes back next time.
 		}

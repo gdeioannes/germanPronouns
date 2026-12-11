@@ -12,6 +12,7 @@
 	// value a chart shows is also in a table on the page.
 	import {
 		buildReport,
+		coursesIn,
 		mergeExports,
 		readExport,
 		type AnalyticsEvent,
@@ -46,6 +47,7 @@
 			from = events[0]?.day ?? '';
 			to = events.at(-1)?.day ?? '';
 			source = '';
+			course = '';
 			if (!events.length) error = 'The file has no events in it.';
 		} catch (cause) {
 			events = [];
@@ -68,12 +70,18 @@
 		to = end;
 	}
 
+	/** One course's events only ('' = the courses together, a person in two counted once). */
+	let course = $state('');
+	const courseList = $derived(coursesIn(events));
+	const COURSE_NAMES: Record<string, string> = { de_cert_a1: 'German', en_cert_a1: 'English' };
+	const courseName = (id: string) => COURSE_NAMES[id] ?? id;
+
 	/** One source's people only ('' = everyone). Set from the menu, or by a tap on the source chart. */
 	let source = $state('');
 	/** Everyone in the dates: the source chart and menu list every source even while one is picked. */
-	const overall = $derived(events.length ? buildReport(events, { from, to, includeOwn }) : null);
+	const overall = $derived(events.length ? buildReport(events, { from, to, includeOwn, course }) : null);
 	const report = $derived(
-		overall && source ? buildReport(events, { from, to, includeOwn, source }) : overall
+		overall && source ? buildReport(events, { from, to, includeOwn, source, course }) : overall
 	);
 
 	// -- the source chart --------------------------------------------------------
@@ -179,7 +187,7 @@
 
 {#if report}
 	<section class="range" aria-labelledby="range-head">
-		<h2 id="range-head">Dates and source</h2>
+		<h2 id="range-head">Dates, course and source</h2>
 		<div class="range-row">
 			<label>From <input type="date" bind:value={from} min={firstDay} max={to || lastDay} /></label>
 			<label>To <input type="date" bind:value={to} min={from || firstDay} max={lastDay} /></label>
@@ -191,6 +199,22 @@
 				{/each}
 			</div>
 		</div>
+		<label class="from">
+			Course
+			<select bind:value={course}>
+				<option value="">All courses</option>
+				{#each courseList as c (c.course)}
+					<option value={c.course}>{courseName(c.course)} ({num(c.events)} events)</option>
+				{/each}
+			</select>
+		</label>
+		{#if course}
+			<p class="muted small" role="status">
+				The report now counts only what happened in the <strong>{courseName(course)}</strong> course: its people are
+				whoever did something there. Events from before the courses were told apart count as German.
+				<button type="button" class="link" onclick={() => (course = '')}>Show all courses</button>
+			</p>
+		{/if}
 		<label class="from">
 			Came from
 			<select bind:value={source}>

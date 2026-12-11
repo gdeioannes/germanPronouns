@@ -1,8 +1,14 @@
 import { t } from '$lib/i18n/t';
+import { bookWording, type BookWording } from './bookWording';
 // Book v2 (docs/book_v2_plan.md): situation-led chapters of nine pages, with
 // photographs from Wikimedia Commons and the companion's blocks and exercise
 // kinds. One file per sub-level in assets/content/book2/<course>/<stem>.json,
 // its photo credits beside it in _photos.json.
+//
+// The engine is course-neutral (domain/bookWording): in the JSON, `de` always
+// means "the language taught" (German in de_cert_a1, English in en_cert_a1) and
+// `en` "the reader's language" (English for the German course, Spanish for the
+// English one). The field names are kept so no book file had to change.
 
 import type { Exercise, LearnBlock, KeyEntry, Spread } from './companion';
 import { answerKey, answersOf, companionStem } from './companion';
@@ -224,11 +230,11 @@ export function photoCredits(courseId: string): Record<string, PhotoCredit> {
 }
 
 /** Every pictured word of the chapter, the opener's pins first, without repeats. */
-export function picturedWords(c: Chapter): WordItem[] {
+export function picturedWords(c: Chapter, w0: BookWording = bookWording(null)): WordItem[] {
 	const seen = new Set<string>();
 	const out: WordItem[] = [];
 	for (const w of [...(c.opener.labels ?? []), ...c.words.groups.flatMap((g) => g.items)]) {
-		const key = w.de.replace(/^(der|die|das) /, '');
+		const key = w0.articles ? w.de.replace(/^(der|die|das) /, '') : w.de;
 		if (!w.image || seen.has(key)) continue;
 		seen.add(key);
 		out.push(w);
@@ -237,14 +243,14 @@ export function picturedWords(c: Chapter): WordItem[] {
 }
 
 /** The exercise that closes every practice section: twelve of the chapter's pictures to label with their article. */
-export function pictureCheck(c: Chapter): Exercise {
-	const words = picturedWords(c).filter((w) => /^(der|die|das) /.test(w.de));
+export function pictureCheck(c: Chapter, w0: BookWording = bookWording(null)): Exercise {
+	const words = picturedWords(c, w0).filter((w) => !w0.pictureCheck.articlesOnly || /^(der|die|das) /.test(w.de));
 	// Spread over the list, so the check is not just the first group.
 	const step = Math.max(1, Math.floor(words.length / 12));
 	const picked = words.filter((_, i) => i % step === 0).slice(0, 12);
 	return {
-		title: 'Bilder-Check',
-		instruction: c.german
+		title: w0.pictureCheck.title,
+		instruction: w0.pictureCheck.instruction ? w0.pictureCheck.instruction : c.german
 			? 'Schreib jedes Wort mit der, die oder das. Nicht auf der Wörterseite nachsehen!'
 			: t('Write each word with der, die or das. No peeking at the word page.'),
 		kind: 'tags',
@@ -254,7 +260,7 @@ export function pictureCheck(c: Chapter): Exercise {
 }
 
 /** The practice exercises as printed: the authored ones, then the picture check. */
-export const practiseOf = (c: Chapter): Exercise[] => [...c.practise, pictureCheck(c)];
+export const practiseOf = (c: Chapter, w: BookWording = bookWording(null)): Exercise[] => [...c.practise, pictureCheck(c, w)];
 
 /** The extra spread's exercises, numbered 1 to 3 across its two pages. */
 export const moreExercises = (c: Chapter): Exercise[] => (c.more ? [c.more.use, c.more.recall, c.more.write.task] : []);
@@ -281,26 +287,26 @@ export const chapterWordCount = (c: Chapter): number =>
 	new Set([...c.words.groups.flatMap((g) => g.items.map((w) => w.de)), ...(c.more?.words.flatMap((g) => g.items.map((w) => w.de)) ?? [])]).size;
 
 /** The points a chapter's score counts: both Mini-Checks, the picture check and the look back. */
-export function scoreLines(c: Chapter): { label: string; max: number }[] {
+export function scoreLines(c: Chapter, w: BookWording = bookWording(null)): { label: string; max: number }[] {
 	const count = (ex: Exercise) => answersOf(ex).answers.length;
-	const lines = c.grammar.flatMap((g, i) => (g.check ? [{ label: `Mini-Check ${i + 1}`, max: count(g.check) }] : []));
-	lines.push({ label: 'Bilder-Check', max: count(pictureCheck(c)) });
-	if (c.more) lines.push({ label: 'Weißt du noch?', max: count(c.more.recall) });
+	const lines = c.grammar.flatMap((g, i) => (g.check ? [{ label: `${w.L.miniCheck} ${i + 1}`, max: count(g.check) }] : []));
+	lines.push({ label: w.L.pictureCheck, max: count(pictureCheck(c, w)) });
+	if (c.more) lines.push({ label: w.L.recall, max: count(c.more.recall) });
 	return lines;
 }
 
 /** The exercises of a chapter in page order: reading, grammar checks, document, practice, the extra spread. */
-export const chapterExercises = (c: Chapter): { part: string; exercises: Exercise[] }[] => [
-	{ part: 'Lesen', exercises: c.reading.tasks },
-	{ part: 'Grammatik', exercises: c.grammar.flatMap((g) => (g.check ? [g.check] : [])) },
-	{ part: 'Lesen im Alltag', exercises: c.document.tasks },
-	{ part: 'Übungen', exercises: practiseOf(c) },
-	{ part: 'Mehr', exercises: moreExercises(c) }
+export const chapterExercises = (c: Chapter, w: BookWording = bookWording(null)): { part: string; exercises: Exercise[] }[] => [
+	{ part: w.L.parts.reading, exercises: c.reading.tasks },
+	{ part: w.L.parts.grammar, exercises: c.grammar.flatMap((g) => (g.check ? [g.check] : [])) },
+	{ part: w.L.parts.document, exercises: c.document.tasks },
+	{ part: w.L.parts.practice, exercises: practiseOf(c, w) },
+	{ part: w.L.parts.more, exercises: moreExercises(c) }
 ].filter((p) => p.exercises.length);
 
 /** The answer key of a chapter, part by part, numbered as printed. */
-export function chapterKey(c: Chapter): { part: string; entries: KeyEntry[] }[] {
-	return chapterExercises(c).map(({ part, exercises }) => {
+export function chapterKey(c: Chapter, w: BookWording = bookWording(null)): { part: string; entries: KeyEntry[] }[] {
+	return chapterExercises(c, w).map(({ part, exercises }) => {
 		const spread = { id: `${c.id}-${part}`, practise: exercises } as unknown as Spread;
 		return { part, entries: answerKey(spread) };
 	});

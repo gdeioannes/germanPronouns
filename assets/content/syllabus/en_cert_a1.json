@@ -1,0 +1,457 @@
+{
+  "courseId": "en_cert_a1",
+  "modules": [
+    {
+      "level": "A1.1",
+      "title": "First steps",
+      "subtitle": "Primeros pasos",
+      "canDo": [
+        "Saludar, presentarte y despedirte",
+        "Decir quién eres, de dónde eres y qué idiomas hablas",
+        "Hablar de tu familia y describir personas y cosas",
+        "Contar, decir tu edad, un precio y un número de teléfono",
+        "Decir qué hay en un lugar y dónde están las cosas",
+        "Deletrear tu nombre y leer números grandes, precios y años"
+      ],
+      "themes": [
+        "Saludos, alfabeto y primeros encuentros",
+        "Países, nacionalidades e idiomas",
+        "Familia y personas",
+        "Números, edades y precios",
+        "Casa y rutina diaria"
+      ],
+      "exam": [
+        "Presentarte es lo primero que se pide en una prueba de nivel inicial, y lo primero que harás en cualquier país donde se hable inglés."
+      ],
+      "structures": [
+        {
+          "id": "en11.greetings",
+          "label": "Saludos, presentaciones y cortesía"
+        },
+        {
+          "id": "en11.alphabet",
+          "label": "El alfabeto y deletrear"
+        },
+        {
+          "id": "en11.numbers",
+          "label": "Números 0–20"
+        },
+        {
+          "id": "en11.pronouns",
+          "label": "Pronombres sujeto"
+        },
+        {
+          "id": "en11.be",
+          "label": "To be: afirmativa, negativa, preguntas"
+        },
+        {
+          "id": "en11.articles",
+          "label": "a / an / the"
+        },
+        {
+          "id": "en11.plural",
+          "label": "El plural"
+        },
+        {
+          "id": "en11.demonstratives",
+          "label": "this / that / these / those"
+        },
+        {
+          "id": "en11.have",
+          "label": "have / has"
+        },
+        {
+          "id": "en11.possessives",
+          "label": "Adjetivos posesivos"
+        },
+        {
+          "id": "en11.family",
+          "label": "La familia y el posesivo 's"
+        },
+        {
+          "id": "en11.countries",
+          "label": "Países, nacionalidades e idiomas"
+        },
+        {
+          "id": "en11.there-is",
+          "label": "there is / there are"
+        },
+        {
+          "id": "en11.prepositions",
+          "label": "Preposiciones de lugar"
+        },
+        {
+          "id": "en11.present-affirmative",
+          "label": "Presente simple: afirmativa"
+        },
+        {
+          "id": "en11.present-negative",
+          "label": "Presente simple: negativa"
+        },
+        {
+          "id": "en11.present-questions",
+          "label": "Presente simple: preguntas y respuestas cortas"
+        },
+        {
+          "id": "en11.question-words",
+          "label": "Palabras para preguntar"
+        },
+        {
+          "id": "en11.adjectives",
+          "label": "Adjetivos y colores"
+        },
+        {
+          "id": "en11.numbers-100",
+          "label": "Números 20–100 y precios"
+        },
+        {
+          "id": "en11.big-numbers",
+          "label": "Números grandes y años"
+        },
+        {
+          "id": "en11.vocabulary",
+          "label": "Las palabras del nivel"
+        }
+      ],
+      "complete": true
+    },
+    {
+      "level": "A1.2",
+      "title": "Every day",
+      "subtitle": "Tu día a día en inglés",
+      "canDo": [
+        "Decir la hora, los días, los meses y la fecha, y cuándo pasan las cosas",
+        "Contar tu rutina y decir con qué frecuencia haces cada cosa",
+        "Decir lo que te gusta, lo que quieres, lo que puedes y lo que tienes que hacer",
+        "Hablar de lo que haces ahora y de tus planes con going to",
+        "Pedir comida, comprar, preguntar el camino y entender anuncios",
+        "Comparar dos cosas y unir ideas con and, but, so y because"
+      ],
+      "themes": [
+        "La hora, los días y los meses",
+        "Rutina diaria y frecuencia",
+        "Gustos, deseos y comida",
+        "Planes, direcciones y la ciudad",
+        "Comparar y unir ideas"
+      ],
+      "exam": [
+        "Hablar de tu día, tus planes y tus gustos, y pedir algo en un café, es lo que se espera de ti después del nivel A1 y lo que hace cualquier conversación cotidiana."
+      ],
+      "structures": [
+        {
+          "id": "en12.time",
+          "label": "La hora: a.m., p.m., at"
+        },
+        {
+          "id": "en12.dates",
+          "label": "Días, meses, fechas"
+        },
+        {
+          "id": "en12.prepositions",
+          "label": "at, on, in con el tiempo"
+        },
+        {
+          "id": "en12.frequency",
+          "label": "La rutina diaria; always, usually, never"
+        },
+        {
+          "id": "en12.object-pronouns",
+          "label": "Pronombres de objeto: me, him, them"
+        },
+        {
+          "id": "en12.can",
+          "label": "can / can't"
+        },
+        {
+          "id": "en12.like-ing",
+          "label": "like, love, hate + -ing"
+        },
+        {
+          "id": "en12.want",
+          "label": "want, would like"
+        },
+        {
+          "id": "en12.food",
+          "label": "La comida y cómo pedir"
+        },
+        {
+          "id": "en12.countable",
+          "label": "Contables e incontables; some / any"
+        },
+        {
+          "id": "en12.quantity",
+          "label": "How much / how many; a lot of, a little, a few"
+        },
+        {
+          "id": "en12.present-continuous",
+          "label": "Presente continuo"
+        },
+        {
+          "id": "en12.simple-or-continuous",
+          "label": "Presente simple o continuo"
+        },
+        {
+          "id": "en12.going-to",
+          "label": "going to: planes"
+        },
+        {
+          "id": "en12.imperative",
+          "label": "El imperativo y las indicaciones"
+        },
+        {
+          "id": "en12.places",
+          "label": "Lugares de la ciudad y transporte"
+        },
+        {
+          "id": "en12.have-to",
+          "label": "have to / don't have to"
+        },
+        {
+          "id": "en12.connectors",
+          "label": "and, but, or, so, because"
+        },
+        {
+          "id": "en12.comparatives",
+          "label": "Comparativos: -er than, more than"
+        },
+        {
+          "id": "en12.vocabulary",
+          "label": "Las palabras del nivel"
+        }
+      ],
+      "complete": true
+    },
+    {
+      "level": "A2.1",
+      "title": "Stories",
+      "subtitle": "Cuenta lo que pasó",
+      "canDo": [
+        "Contar lo que hiciste ayer, el fin de semana o en un viaje",
+        "Decir cuándo pasó algo: ago, last, yesterday, in 2019",
+        "Contar una historia con «cuando» y «mientras»",
+        "Hablar de tus experiencias: Have you ever…? I have never…",
+        "Comparar y decir el más grande, el mejor, el peor",
+        "Hablar del tiempo, de cómo eran las cosas antes y de cosas que son tuyas"
+      ],
+      "themes": [
+        "Fin de semana, viajes y anécdotas",
+        "Historia y fechas",
+        "El tiempo y las estaciones",
+        "Experiencias y récords",
+        "Estaciones, baños y movimiento"
+      ],
+      "exam": [
+        "Contar una experiencia con orden y con los tiempos correctos es lo que se pide en una prueba de nivel elemental, tanto hablando como escribiendo."
+      ],
+      "structures": [
+        {
+          "id": "en21.was-were",
+          "label": "El pasado de to be: was / were"
+        },
+        {
+          "id": "en21.past-regular",
+          "label": "Pasado simple: verbos regulares"
+        },
+        {
+          "id": "en21.ed-sounds",
+          "label": "Los tres sonidos de -ed"
+        },
+        {
+          "id": "en21.irregular-1",
+          "label": "Pasado simple: verbos irregulares I"
+        },
+        {
+          "id": "en21.irregular-2",
+          "label": "Pasado simple: verbos irregulares II"
+        },
+        {
+          "id": "en21.past-negative-questions",
+          "label": "Pasado simple: negativas y preguntas"
+        },
+        {
+          "id": "en21.time-past",
+          "label": "El tiempo en pasado: ago, last, yesterday, in, for"
+        },
+        {
+          "id": "en21.ordinals-dates",
+          "label": "Ordinales y fechas completas"
+        },
+        {
+          "id": "en21.past-continuous",
+          "label": "Pasado continuo"
+        },
+        {
+          "id": "en21.when-while",
+          "label": "Pasado simple o continuo: when / while"
+        },
+        {
+          "id": "en21.weather",
+          "label": "El tiempo y las estaciones"
+        },
+        {
+          "id": "en21.perfect-1",
+          "label": "Presente perfecto: ever, never"
+        },
+        {
+          "id": "en21.perfect-2",
+          "label": "Presente perfecto: already, yet, just"
+        },
+        {
+          "id": "en21.perfect-vs-past",
+          "label": "Presente perfecto o pasado simple"
+        },
+        {
+          "id": "en21.for-since",
+          "label": "For y since"
+        },
+        {
+          "id": "en21.two-objects",
+          "label": "Dos objetos: give it to me"
+        },
+        {
+          "id": "en21.movement",
+          "label": "Preposiciones de movimiento"
+        },
+        {
+          "id": "en21.adverbs",
+          "label": "Adverbios en -ly"
+        },
+        {
+          "id": "en21.superlatives",
+          "label": "Superlativos"
+        },
+        {
+          "id": "en21.used-to",
+          "label": "Used to"
+        },
+        {
+          "id": "en21.possessive-pronouns",
+          "label": "Pronombres posesivos y whose"
+        },
+        {
+          "id": "en21.make-do",
+          "label": "Make o do"
+        },
+        {
+          "id": "en21.say-tell",
+          "label": "Say o tell, speak o talk"
+        },
+        {
+          "id": "en21.vocabulary",
+          "label": "Las palabras del nivel"
+        }
+      ],
+      "complete": true
+    },
+    {
+      "level": "A2.2",
+      "title": "Plans and advice",
+      "subtitle": "Planes, consejos y peticiones",
+      "canDo": [
+        "Hacer predicciones, promesas y planes con will y going to",
+        "Dar consejos y hablar de obligaciones con should, must y have to",
+        "Pedir cosas y aceptar o rechazar invitaciones con cortesía",
+        "Describir personas, hablar de la salud y comprar ropa",
+        "Explicar quién, qué y dónde con who, which, that y where, y usar la pasiva",
+        "Escribir un correo formal o informal y preguntar con educación"
+      ],
+      "themes": [
+        "Planes, promesas y condiciones",
+        "Consejos, obligaciones y salud",
+        "Peticiones, invitaciones y compras",
+        "Personas, cosas y cómo se hacen",
+        "Correos, falsos amigos y verbos con partícula"
+      ],
+      "exam": [
+        "Hacer planes, dar un consejo y pedir algo con educación, de palabra y por escrito, es lo que se pide en una prueba de nivel elemental alto."
+      ],
+      "structures": [
+        {
+          "id": "en22.will",
+          "label": "Will y won't"
+        },
+        {
+          "id": "en22.will-going-to",
+          "label": "Will o going to"
+        },
+        {
+          "id": "en22.first-conditional",
+          "label": "Primer condicional: if + presente, will"
+        },
+        {
+          "id": "en22.should",
+          "label": "Should y shouldn't"
+        },
+        {
+          "id": "en22.must",
+          "label": "Must, have to, mustn't, don't have to"
+        },
+        {
+          "id": "en22.body-health",
+          "label": "El cuerpo y la salud"
+        },
+        {
+          "id": "en22.polite-requests",
+          "label": "Peticiones corteses: could, can, would you mind, may"
+        },
+        {
+          "id": "en22.would",
+          "label": "Would: I'd like, I'd love to, I'd rather"
+        },
+        {
+          "id": "en22.clothes",
+          "label": "La ropa y las compras"
+        },
+        {
+          "id": "en22.describing",
+          "label": "Describir personas: looks like, is like"
+        },
+        {
+          "id": "en22.relative",
+          "label": "Oraciones de relativo: who, which, that, where"
+        },
+        {
+          "id": "en22.connectors",
+          "label": "Conectores: although, however, because of, so that, while, as soon as"
+        },
+        {
+          "id": "en22.indefinite",
+          "label": "Somebody, anything, nowhere"
+        },
+        {
+          "id": "en22.passive",
+          "label": "La pasiva: presente y pasado"
+        },
+        {
+          "id": "en22.indirect-questions",
+          "label": "Preguntas indirectas"
+        },
+        {
+          "id": "en22.email",
+          "label": "Correos: formales e informales"
+        },
+        {
+          "id": "en22.verb-patterns",
+          "label": "Verbo + -ing o to"
+        },
+        {
+          "id": "en22.phrasal-1",
+          "label": "Phrasal verbs I"
+        },
+        {
+          "id": "en22.too-enough",
+          "label": "Too y enough"
+        },
+        {
+          "id": "en22.false-friends",
+          "label": "Falsos amigos"
+        },
+        {
+          "id": "en22.vocabulary",
+          "label": "Las palabras del nivel"
+        }
+      ],
+      "complete": true
+    }
+  ]
+}

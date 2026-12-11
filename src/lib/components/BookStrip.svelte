@@ -9,13 +9,17 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { storage } from '$lib/services/storage';
 	import { BOOK_PLACE_KEY, parsePlace, type BookPlace } from '$lib/domain/bookStudy';
+	import { bookWording } from '$lib/domain/bookWording';
 
-	let { courseHref }: { courseHref: string } = $props();
+	// The place is kept for one book at a time; the strip shows it on the course whose book it is.
+	let { courseHref, courseId = 'de_cert_a1' }: { courseHref: string; courseId?: string } = $props();
+	const W = $derived(bookWording(courseId));
 	let place = $state<BookPlace | null>(null);
 
 	onMount(() => {
 		void (async () => {
-			place = parsePlace(await storage.get(BOOK_PLACE_KEY));
+			const saved = parsePlace(await storage.get(BOOK_PLACE_KEY));
+			place = saved && (saved.course ?? 'de_cert_a1') === courseId ? saved : null;
 		})();
 	});
 
@@ -31,7 +35,7 @@
 			<Icon name="book" size="1.1em" />
 			<span>
 				<b>{t('Your book · {level}', { level: place.level })}</b>
-				<span lang="de">Kapitel {place.n}: {place.title}</span>
+				<span lang={W.lang}>{W.L.chapter} {place.n}: {place.title}</span>
 			</span>
 			<span class="go">{t('Continue')} <Icon name="arrowRight" size="1em" /></span>
 		</a>

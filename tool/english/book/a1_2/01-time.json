@@ -1,0 +1,1534 @@
+{
+	"id": "time",
+	"n": 1,
+	"title": "What time is it?",
+	"subtitle": "La hora en inglés: It's seven o'clock, half past, a quarter to… y las tres palabras que mandan: at, on, in",
+	"world": "Grand Central Terminal, New York",
+	"accent": "terracotta",
+	"quiz": "en_a1_2_time",
+	"listenQuiz": "en_a1_2_listen_appointment",
+	"speakQuiz": "en_a1_2_speaking_repeat",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_2_time",
+				"for": "Time · At the station",
+				"note": "Reloj, hora, minuto, mediodía."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_2_listen_appointment",
+				"for": "Meet at the clock",
+				"note": "Otra historia, ahora con los oídos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_2_time",
+				"for": "Telling the time",
+				"note": "Elige la hora correcta para cada reloj."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_2_prepositions",
+				"for": "At, on, in",
+				"note": "Completa frases con at, on o in."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_2_time",
+				"for": "The departure board",
+				"note": "Lee horas como en un tablero de salidas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_2_time",
+				"for": "Exercises 1 to 3 · The time",
+				"note": "Más relojes y más horas, con la corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_2_prepositions",
+				"for": "Exercises 6 and 7 · At, on, in",
+				"note": "Más frases con at, on e in, para repasar los errores típicos."
+			},
+			{
+				"quiz": "en_a1_2_speaking_repeat",
+				"for": "Say it aloud",
+				"note": "Repite frases con horas en voz alta, una por una."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintiocho palabras para una estación grande. Tapa el español, di cada palabra en voz alta y pasa la página. En inglés las palabras van solas: sin el, la, los ni las.",
+		"groups": [
+			{
+				"title": "Time · el tiempo",
+				"items": [
+					{
+						"de": "second",
+						"en": "segundo"
+					},
+					{
+						"de": "minute",
+						"en": "minuto"
+					},
+					{
+						"de": "hour",
+						"en": "hora (60 minutos)"
+					},
+					{
+						"de": "noon",
+						"en": "mediodía",
+						"image": "mittag"
+					},
+					{
+						"de": "midnight",
+						"en": "medianoche",
+						"image": "mitternacht"
+					},
+					{
+						"de": "alarm clock",
+						"en": "despertador",
+						"image": "wecker"
+					},
+					{
+						"de": "sunrise",
+						"en": "amanecer",
+						"image": "enb_sunrise"
+					},
+					{
+						"de": "sunset",
+						"en": "atardecer",
+						"image": "enb_sunset"
+					},
+					{
+						"de": "appointment",
+						"en": "cita (con el médico)",
+						"image": "termin"
+					}
+				]
+			},
+			{
+				"title": "Trains and tickets · trenes y boletos",
+				"items": [
+					{
+						"de": "arrival",
+						"en": "llegada",
+						"image": "ankunft"
+					},
+					{
+						"de": "departure",
+						"en": "salida",
+						"image": "abreise"
+					},
+					{
+						"de": "conductor",
+						"en": "revisor del tren",
+						"image": "bk_schaffner"
+					},
+					{
+						"de": "commuter",
+						"en": "persona que viaja a diario al trabajo"
+					},
+					{
+						"de": "luggage",
+						"en": "equipaje",
+						"image": "gepaeck"
+					},
+					{
+						"de": "delay",
+						"en": "retraso",
+						"image": "verspaetung"
+					},
+					{
+						"de": "rush hour",
+						"en": "hora pico"
+					},
+					{
+						"de": "round trip",
+						"en": "viaje de ida y vuelta"
+					},
+					{
+						"de": "ticket office",
+						"en": "taquilla",
+						"image": "enb_ticket_office"
+					}
+				]
+			},
+			{
+				"title": "Around the station · alrededor",
+				"items": [
+					{
+						"de": "escalator",
+						"en": "escalera mecánica",
+						"image": "rolltreppe"
+					},
+					{
+						"de": "subway",
+						"en": "metro",
+						"image": "u-bahn"
+					},
+					{
+						"de": "newsstand",
+						"en": "quiosco de periódicos",
+						"image": "kiosk"
+					},
+					{
+						"de": "locker",
+						"en": "casillero",
+						"image": "schliessfach"
+					},
+					{
+						"de": "ticket machine",
+						"en": "máquina de boletos",
+						"image": "cpd_fahrkartenautomat"
+					},
+					{
+						"de": "bench",
+						"en": "banca",
+						"image": "cpd_parkbank"
+					},
+					{
+						"de": "announcement",
+						"en": "aviso por altavoz"
+					},
+					{
+						"de": "gift shop",
+						"en": "tienda de recuerdos",
+						"image": "enb_gift_shop"
+					},
+					{
+						"de": "tourist",
+						"en": "turista",
+						"image": "tourist"
+					},
+					{
+						"de": "snack",
+						"en": "botana, refrigerio",
+						"image": "enb_snack"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What time is it? · It's five o'clock.",
+				"en": "¿Qué hora es? · Son las cinco en punto."
+			},
+			{
+				"de": "What time does the train leave? · At six.",
+				"en": "¿A qué hora sale el tren? · A las seis."
+			},
+			{
+				"de": "half past five · a quarter to six",
+				"en": "las cinco y media · las seis menos cuarto"
+			},
+			{
+				"de": "ten after two · ten to three",
+				"en": "las dos y diez · las tres menos diez"
+			},
+			{
+				"de": "It's 6 a.m. · It's 6 p.m.",
+				"en": "Son las 6 de la mañana · las 6 de la tarde"
+			},
+			{
+				"de": "on time · late",
+				"en": "a tiempo · tarde"
+			},
+			{
+				"de": "I am early. · I am late.",
+				"en": "Llego temprano. · Llego tarde."
+			},
+			{
+				"de": "My watch is slow.",
+				"en": "Mi reloj está atrasado."
+			},
+			{
+				"de": "See you at six.",
+				"en": "Nos vemos a las seis."
+			},
+			{
+				"de": "a train to Stamford",
+				"en": "un tren a Stamford"
+			},
+			{
+				"de": "Track twelve!",
+				"en": "¡Vía doce!"
+			}
+		],
+		"more": "Also in the station · también en la estación"
+	},
+	"opener": {
+		"photo": "b2en12_time_opener",
+		"caption": "A big station in New York: a clock, a flag and many people.",
+		"questions": [
+			"Is there a clock?",
+			"Is the station big or small?",
+			"Are there many people?"
+		],
+		"fact": "Grand Central Terminal, en Nueva York, se inauguró en 1913. Según el Guinness World Records es la estación con más plataformas del mundo: 44. El reloj de cuatro caras sobre la cabina de información es un lugar de cita famoso.",
+		"en": {
+			"caption": "Una estación grande en Nueva York: un reloj, una bandera y mucha gente.",
+			"questions": [
+				"¿Hay un reloj?",
+				"¿La estación es grande o pequeña?",
+				"¿Hay mucha gente?"
+			]
+		},
+		"labels": [
+			{
+				"de": "ceiling",
+				"x": 30,
+				"y": 8,
+				"en": "techo",
+				"image": "decke"
+			},
+			{
+				"de": "arch",
+				"x": 18,
+				"y": 24,
+				"en": "arco"
+			},
+			{
+				"de": "window",
+				"x": 27,
+				"y": 48,
+				"en": "ventana",
+				"image": "fenster"
+			},
+			{
+				"de": "column",
+				"x": 64,
+				"y": 58,
+				"en": "columna"
+			},
+			{
+				"de": "flag",
+				"x": 87,
+				"y": 52,
+				"side": "left",
+				"en": "bandera",
+				"image": "flagge"
+			},
+			{
+				"de": "chandelier",
+				"x": 77,
+				"y": 63,
+				"side": "left",
+				"en": "candelabro",
+				"image": "kronleuchter"
+			},
+			{
+				"de": "departure board",
+				"x": 50,
+				"y": 72,
+				"en": "tablero de salidas",
+				"image": "bk_abfahrtstafel"
+			},
+			{
+				"de": "ticket window",
+				"x": 72,
+				"y": 85,
+				"side": "left",
+				"en": "ventanilla"
+			},
+			{
+				"de": "stairs",
+				"x": 17,
+				"y": 81,
+				"en": "escaleras",
+				"image": "treppe"
+			},
+			{
+				"de": "clock",
+				"x": 2.5,
+				"y": 79,
+				"en": "reloj",
+				"image": "uhr"
+			},
+			{
+				"de": "information booth",
+				"x": 8,
+				"y": 88,
+				"en": "cabina de información"
+			}
+		]
+	},
+	"reading": {
+		"title": "Meet at the clock",
+		"intro": "Ana y Tom quedan en el reloj grande de Grand Central para tomar un tren a las seis. Ana llega puntual. Tom, no. Un cambio de nombre: *conductor* es el empleado que revisa los boletos en el tren.",
+		"photos": [
+			{
+				"photo": "b2en12_time_read1",
+				"caption": "The clock in the station."
+			},
+			{
+				"photo": "b2en12_time_read2",
+				"caption": "A train platform with signs for track one and track two."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "We meet at the clock at five thirty. Tom is not here."
+			},
+			{
+				"who": "Ana",
+				"de": "Sorry, what time is it?"
+			},
+			{
+				"who": "Man",
+				"de": "It's a quarter to six."
+			},
+			{
+				"who": "Ana",
+				"de": "A quarter to six? The train leaves at six!"
+			},
+			{
+				"who": "Tom",
+				"de": "Ana! I am here! Sorry, sorry!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, you are late! It's a quarter to six."
+			},
+			{
+				"who": "Tom",
+				"de": "No, no. It's five thirty. Look at my watch!"
+			},
+			{
+				"who": "Ana",
+				"de": "Your watch is slow, Tom. Look at the clock!"
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no! Run, Ana, run!"
+			},
+			{
+				"who": "Conductor",
+				"de": "Hurry! The train leaves at six. It's one minute to six!"
+			},
+			{
+				"who": "Ana",
+				"de": "Where is the train?"
+			},
+			{
+				"who": "Conductor",
+				"de": "Track twelve! Go!"
+			},
+			{
+				"who": "Tom",
+				"de": "We are on the train. It's six o'clock."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, please. Buy a new watch."
+			}
+		],
+		"en": "Ana: Quedamos en el reloj a las cinco y media. Tom no está aquí. · Ana: Perdón, ¿qué hora es? · Man: Son las seis menos cuarto. · Ana: ¿Las seis menos cuarto? ¡El tren sale a las seis! · Tom: ¡Ana! ¡Aquí estoy! ¡Perdón, perdón! · Ana: Tom, ¡llegas tarde! Son las seis menos cuarto. · Tom: No, no. Son las cinco y media. ¡Mira mi reloj! · Ana: Tu reloj está atrasado, Tom. ¡Mira el reloj de la estación! · Tom: ¡Ay, no! ¡Corre, Ana, corre! · Conductor: ¡Rápido! El tren sale a las seis. ¡Falta un minuto para las seis! · Ana: ¿Dónde está el tren? · Conductor: ¡Vía doce! ¡Vamos! · Tom: Estamos en el tren. Son las seis en punto. · Ana: Tom, por favor. Compra un reloj nuevo.",
+		"fact": "En la estación cada tren sale de una vía (*track*) con número. Por eso en un tablero de salidas siempre ves una hora y un número de vía.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The train leaves at",
+						"options": [
+							"six",
+							"five thirty"
+						],
+						"after": ".",
+						"answer": "six"
+					},
+					{
+						"before": "The man says it is",
+						"options": [
+							"a quarter to six",
+							"half past five"
+						],
+						"after": ".",
+						"answer": "a quarter to six"
+					},
+					{
+						"before": "Tom's watch is",
+						"options": [
+							"slow",
+							"new"
+						],
+						"after": ".",
+						"answer": "slow"
+					},
+					{
+						"before": "The train is on track",
+						"options": [
+							"twelve",
+							"two"
+						],
+						"after": ".",
+						"answer": "twelve"
+					},
+					{
+						"before": "Ana and Tom are on the train at",
+						"options": [
+							"six o'clock",
+							"a quarter to six"
+						],
+						"after": ".",
+						"answer": "six o'clock"
+					}
+				]
+			},
+			{
+				"title": "What time?",
+				"instruction": "Escribe cada hora con números.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "Tom's watch says",
+						"answer": "5:30"
+					},
+					{
+						"prompt": "The man says it is",
+						"answer": "5:45"
+					},
+					{
+						"prompt": "The train leaves at",
+						"answer": "6:00"
+					},
+					{
+						"prompt": "The conductor says it is one minute to six:",
+						"answer": "5:59"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Telling the time",
+			"subheading": "Para preguntar y decir la hora hay una sola frase: It's…",
+			"blocks": [
+				{
+					"kind": "clock",
+					"title": "Four faces",
+					"cols": 4,
+					"clocks": [
+						{
+							"time": "5:00",
+							"de": "It's five o'clock."
+						},
+						{
+							"time": "5:30",
+							"de": "It's half past five."
+						},
+						{
+							"time": "5:15",
+							"de": "It's a quarter after five."
+						},
+						{
+							"time": "5:45",
+							"de": "It's a quarter to six."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Two ways: with words or with numbers",
+					"head": [
+						{
+							"text": "la hora"
+						},
+						{
+							"text": "con palabras"
+						},
+						{
+							"text": "con números"
+						}
+					],
+					"rows": [
+						[
+							"7:00",
+							"*seven o'clock*",
+							"*seven*"
+						],
+						[
+							"7:10",
+							"*ten after seven*",
+							"*seven ten*"
+						],
+						[
+							"7:15",
+							"*a quarter after seven*",
+							"*seven fifteen*"
+						],
+						[
+							"7:30",
+							"*half past seven*",
+							"*seven thirty*"
+						],
+						[
+							"7:40",
+							"*twenty to eight*",
+							"*seven forty*"
+						],
+						[
+							"7:45",
+							"*a quarter to eight*",
+							"*seven forty-five*"
+						],
+						[
+							"7:55",
+							"*five to eight*",
+							"*seven fifty-five*"
+						]
+					],
+					"note": "Hasta la media hora: minutos + **after** + la hora que pasó. Después de la media: minutos + **to** + la hora que viene. *Half* se dice «jaf» y *quarter* «cuórter»."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "No existe «son las»",
+					"text": "El español cambia: «es la una», «son las dos». El inglés dice siempre **It's**, con *it*, también con una hora que en español es plural. Mal: *Are five o'clock.* Bien: **It's five o'clock.** Y se pregunta **What time is it?**, nunca *what hour*."
+				},
+				{
+					"kind": "slots",
+					"title": "Ask and answer",
+					"head": [
+						"qué",
+						"verbo",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "time is it"
+								},
+								{
+									"de": "?"
+								}
+							],
+							"en": "¿Qué hora es?"
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "half past five."
+								}
+							],
+							"en": "Son las cinco y media."
+						},
+						{
+							"cells": [
+								{
+									"de": "What time"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "the train leave?"
+								}
+							],
+							"en": "¿A qué hora sale el tren?"
+						},
+						{
+							"cells": [
+								{
+									"de": "It"
+								},
+								{
+									"de": "leaves"
+								},
+								{
+									"de": "at six."
+								}
+							],
+							"en": "Sale a las seis."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "a.m. and p.m.",
+					"note": "El reloj de 12 horas necesita una pista: *noon* es las 12 del día, *midnight* las 12 de la noche.",
+					"rows": [
+						{
+							"a": "6 a.m. · «éi-em»",
+							"b": "las 6 de la mañana"
+						},
+						{
+							"a": "6 p.m. · «pi-em»",
+							"b": "las 6 de la tarde"
+						},
+						{
+							"a": "at noon",
+							"b": "al mediodía"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"It's",
+							"They're"
+						],
+						"after": "five o'clock.",
+						"answer": "It's"
+					},
+					{
+						"before": "It's half",
+						"options": [
+							"past",
+							"to"
+						],
+						"after": "six. (6:30)",
+						"answer": "past"
+					},
+					{
+						"before": "It's a quarter",
+						"options": [
+							"to",
+							"after"
+						],
+						"after": "eight. (7:45)",
+						"answer": "to"
+					},
+					{
+						"before": "It's ten",
+						"options": [
+							"after",
+							"to"
+						],
+						"after": "two. (2:10)",
+						"answer": "after"
+					},
+					{
+						"before": "What",
+						"options": [
+							"time",
+							"hour"
+						],
+						"after": "is it?",
+						"answer": "time"
+					},
+					{
+						"before": "The train",
+						"options": [
+							"leaves",
+							"leave"
+						],
+						"after": "at six.",
+						"answer": "leaves"
+					}
+				]
+			},
+			"fact": "En Estados Unidos casi todos usan el reloj de 12 horas. El de 24 horas, el de los horarios del ejército, se llama *military time*."
+		},
+		{
+			"heading": "At, on, in",
+			"subheading": "Tres palabras pequeñas para «a las, el, en»: la que eliges depende de qué tipo de tiempo es",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Which one?",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "para"
+						},
+						{
+							"text": "ejemplos"
+						}
+					],
+					"rows": [
+						[
+							"*at*",
+							"una hora exacta, *noon*, *night*",
+							"at six · at noon · at night"
+						],
+						[
+							"*on*",
+							"un día",
+							"on Saturday · on Thursday"
+						],
+						[
+							"*in*",
+							"partes del día, años",
+							"in the morning · in 1913"
+						]
+					],
+					"note": "Con *on* sirve cualquier día de la semana: los siete días los aprendes en el capítulo siguiente."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Tres palabras, tres usos",
+					"text": "En español dices «a las seis», «el sábado» y «en la mañana»: tres preposiciones distintas, pero el inglés las reparte con otras reglas y es fácil mezclarlas. Mal: *in Saturday*, *at the morning*, *on six*. Bien: **on Saturday**, **in the morning**, **at six**. La excepción: **at night**."
+				},
+				{
+					"kind": "pairs",
+					"title": "One train, three words",
+					"rows": [
+						{
+							"a": "The train leaves *at* six.",
+							"b": "Sale a las seis. (hora exacta)"
+						},
+						{
+							"a": "The train leaves *on* Saturday.",
+							"b": "Sale el sábado. (un día)"
+						},
+						{
+							"a": "The train leaves *in* the morning.",
+							"b": "Sale en la mañana. (parte del día)"
+						},
+						{
+							"a": "Ana is in New York *in* 2025.",
+							"b": "Ana está en Nueva York en 2025. (un año)"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Sin preposición",
+					"text": "Con *every*, *today*, *tomorrow* y *this* no se pone nada: *every day*, *tomorrow*, *this morning*. Mal: *on tomorrow*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The train leaves",
+						"options": [
+							"at",
+							"in"
+						],
+						"after": "six.",
+						"answer": "at"
+					},
+					{
+						"before": "I work",
+						"options": [
+							"on",
+							"in"
+						],
+						"after": "Saturday.",
+						"answer": "on"
+					},
+					{
+						"before": "She eats breakfast",
+						"options": [
+							"in",
+							"at"
+						],
+						"after": "the morning.",
+						"answer": "in"
+					},
+					{
+						"before": "I work",
+						"options": [
+							"at",
+							"on"
+						],
+						"after": "night.",
+						"answer": "at"
+					},
+					{
+						"before": "Ana is in New York",
+						"options": [
+							"in",
+							"on"
+						],
+						"after": "2025.",
+						"answer": "in"
+					},
+					{
+						"before": "The shop opens",
+						"options": [
+							"on",
+							"at"
+						],
+						"after": "Thursday.",
+						"answer": "on"
+					}
+				]
+			},
+			"fact": "*At night* es la excepción que todos olvidan: *in the night* casi no se usa. También se dice *at noon* y *at midnight*."
+		}
+	],
+	"document": {
+		"photo": "b2en12_time_doc",
+		"caption": "A train departure board",
+		"intro": "Un tablero de salidas dice cuándo, adónde y por qué vía. *Departures* es «salidas», *destination* es «destino» y *status* es «estado». *PM* es lo mismo que p.m. *Track* es «vía» y *late* es «tarde».",
+		"fact": "En un tablero la hora es la de salida, no la de llegada. Si un tren sale más tarde de lo previsto, el estado cambia de *On time* a *Late*.",
+		"tasks": [
+			{
+				"title": "What time?",
+				"instruction": "Lee el tablero y escribe la hora de cada tren.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The train to Stamford leaves at",
+						"after": "p.m.",
+						"answer": "5:52"
+					},
+					{
+						"before": "The train to White Plains leaves at",
+						"after": "p.m.",
+						"answer": "6:07"
+					},
+					{
+						"before": "The train to Poughkeepsie leaves at",
+						"after": "p.m.",
+						"answer": "6:15"
+					},
+					{
+						"before": "The train to New Haven leaves at",
+						"after": "p.m.",
+						"answer": "6:23"
+					},
+					{
+						"before": "The train to Croton-Harmon leaves at",
+						"after": "p.m.",
+						"answer": "6:38"
+					}
+				]
+			},
+			{
+				"title": "Read the board",
+				"instruction": "Rodea lo que dice el tablero.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The train to Stamford is on track",
+						"options": [
+							"12",
+							"21"
+						],
+						"after": ".",
+						"answer": "12"
+					},
+					{
+						"before": "The train to Poughkeepsie is",
+						"options": [
+							"on time",
+							"late"
+						],
+						"after": ".",
+						"answer": "late"
+					},
+					{
+						"before": "The 6:23 train goes to",
+						"options": [
+							"New Haven",
+							"White Plains"
+						],
+						"after": ".",
+						"answer": "New Haven"
+					},
+					{
+						"before": "The train on track 27 leaves at",
+						"options": [
+							"6:38",
+							"6:45"
+						],
+						"after": "p.m.",
+						"answer": "6:38"
+					},
+					{
+						"before": "The 6:07 train is",
+						"options": [
+							"on time",
+							"late"
+						],
+						"after": ".",
+						"answer": "on time"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "What time is it?",
+			"instruction": "Escribe la hora con palabras: *o'clock*, *half past*, *a quarter after* o *a quarter to*.",
+			"kind": "clocks",
+			"items": [
+				{
+					"time": "2:00",
+					"de": "It's two o'clock."
+				},
+				{
+					"time": "9:30",
+					"de": "It's half past nine."
+				},
+				{
+					"time": "6:15",
+					"de": "It's a quarter after six."
+				},
+				{
+					"time": "7:45",
+					"de": "It's a quarter to eight."
+				},
+				{
+					"time": "11:00",
+					"de": "It's eleven o'clock."
+				},
+				{
+					"time": "12:30",
+					"de": "It's half past twelve."
+				},
+				{
+					"time": "4:15",
+					"de": "It's a quarter after four."
+				},
+				{
+					"time": "8:45",
+					"de": "It's a quarter to nine."
+				}
+			]
+		},
+		{
+			"title": "Which time?",
+			"instruction": "Rodea la palabra correcta. La hora está entre paréntesis.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It's ten",
+					"options": [
+						"after",
+						"to"
+					],
+					"after": "two. (2:10)",
+					"answer": "after"
+				},
+				{
+					"before": "It's twenty",
+					"options": [
+						"to",
+						"after"
+					],
+					"after": "six. (5:40)",
+					"answer": "to"
+				},
+				{
+					"before": "It's half",
+					"options": [
+						"past",
+						"to"
+					],
+					"after": "four. (4:30)",
+					"answer": "past"
+				},
+				{
+					"before": "It's five",
+					"options": [
+						"to",
+						"after"
+					],
+					"after": "eight. (7:55)",
+					"answer": "to"
+				},
+				{
+					"before": "It's a quarter",
+					"options": [
+						"after",
+						"to"
+					],
+					"after": "nine. (9:15)",
+					"answer": "after"
+				},
+				{
+					"before": "It's three",
+					"options": [
+						"o'clock",
+						"half"
+					],
+					"after": ". (3:00)",
+					"answer": "o'clock"
+				},
+				{
+					"before": "The train leaves at 7:00",
+					"options": [
+						"a.m.",
+						"p.m."
+					],
+					"after": ". (in the evening)",
+					"answer": "p.m."
+				},
+				{
+					"before": "Breakfast is at 7:00",
+					"options": [
+						"a.m.",
+						"p.m."
+					],
+					"after": ".",
+					"answer": "a.m."
+				}
+			]
+		},
+		{
+			"title": "a.m. or p.m.?",
+			"instruction": "Escribe cada palabra en su columna: lo que pasa por la mañana o por la tarde y la noche.",
+			"kind": "sort",
+			"columns": [
+				"a.m.",
+				"p.m."
+			],
+			"words": [
+				"breakfast",
+				"dinner",
+				"sunrise",
+				"sunset",
+				"morning",
+				"evening",
+				"afternoon"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "wecker",
+					"label": "",
+					"answer": "an alarm clock"
+				},
+				{
+					"image": "rolltreppe",
+					"label": "",
+					"answer": "an escalator"
+				},
+				{
+					"image": "schliessfach",
+					"label": "",
+					"answer": "a locker"
+				},
+				{
+					"image": "cpd_fahrkartenautomat",
+					"label": "",
+					"answer": "a ticket machine"
+				},
+				{
+					"image": "cpd_parkbank",
+					"label": "",
+					"answer": "a bench"
+				},
+				{
+					"image": "tourist",
+					"label": "",
+					"answer": "a tourist"
+				},
+				{
+					"image": "bk_abfahrtstafel",
+					"label": "",
+					"answer": "a departure board"
+				},
+				{
+					"image": "kiosk",
+					"label": "",
+					"answer": "a newsstand"
+				}
+			]
+		},
+		{
+			"title": "A call about a parrot",
+			"instruction": "Escucha la grabación del código: Carlos llama a una clínica veterinaria (es otra historia, con otras horas y un loro). Escribe cada hora o palabra. Ayuda: *clinic* es «clínica», *parrot* «loro», *closes* «cierra», *until* «hasta» y *Wednesday* «miércoles». Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Lola says \"Good morning\" every day at",
+					"answer": "7"
+				},
+				{
+					"prompt": "The appointment is at",
+					"answer": "3:30"
+				},
+				{
+					"prompt": "Please arrive at",
+					"answer": "3:15"
+				},
+				{
+					"prompt": "On Monday the clinic closes at",
+					"answer": "5"
+				},
+				{
+					"prompt": "On Saturday it opens at",
+					"answer": "9"
+				},
+				{
+					"prompt": "On Wednesday Carlos works until",
+					"answer": "noon"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Two ways",
+			"instruction": "Une cada hora con la frase que la dice.",
+			"kind": "match",
+			"left": [
+				"3:00",
+				"4:15",
+				"5:30",
+				"6:45",
+				"7:10",
+				"8:50"
+			],
+			"right": [
+				"a quarter to seven",
+				"half past five",
+				"three o'clock",
+				"ten to nine",
+				"ten after seven",
+				"a quarter after four"
+			],
+			"answers": [
+				2,
+				5,
+				1,
+				0,
+				4,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Are five o'clock.",
+					"answer": "It's five o'clock."
+				},
+				{
+					"prompt": "The train leaves in six.",
+					"answer": "The train leaves at six."
+				},
+				{
+					"prompt": "I work in Saturday.",
+					"answer": "I work on Saturday."
+				},
+				{
+					"prompt": "What hour is it?",
+					"answer": "What time is it?"
+				},
+				{
+					"prompt": "It's seven and half.",
+					"answer": "It's half past seven."
+				},
+				{
+					"prompt": "She eats breakfast at the morning.",
+					"answer": "She eats breakfast in the morning."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "leave",
+						"en": "salir, irse",
+						"eg": "The train *leaves* at six."
+					},
+					{
+						"de": "arrive",
+						"en": "llegar",
+						"eg": "The train *arrives* at 7:10."
+					},
+					{
+						"de": "hurry",
+						"en": "darse prisa",
+						"eg": "*Hurry*! It is late."
+					},
+					{
+						"de": "wait",
+						"en": "esperar",
+						"eg": "I *wait* for the train."
+					},
+					{
+						"de": "run",
+						"en": "correr",
+						"eg": "Tom and Ana *run*."
+					},
+					{
+						"de": "miss",
+						"en": "perder (un tren)",
+						"eg": "I do not want to *miss* the train."
+					},
+					{
+						"de": "catch",
+						"en": "alcanzar, tomar (un tren)",
+						"eg": "We *catch* the six o'clock train."
+					},
+					{
+						"de": "board",
+						"en": "subir (a un tren)",
+						"eg": "We *board* the train at 5:52."
+					},
+					{
+						"de": "sit",
+						"en": "sentarse",
+						"eg": "Please *sit* here."
+					}
+				]
+			},
+			{
+				"title": "Words about time · palabras de tiempo",
+				"items": [
+					{
+						"de": "waiting room",
+						"en": "sala de espera",
+						"eg": "The *waiting room* is big."
+					},
+					{
+						"de": "soon",
+						"en": "pronto",
+						"eg": "The train leaves *soon*."
+					},
+					{
+						"de": "sharp",
+						"en": "en punto, puntual",
+						"eg": "We meet at six *sharp*."
+					},
+					{
+						"de": "next",
+						"en": "próximo",
+						"eg": "The *next* train is at seven."
+					},
+					{
+						"de": "last",
+						"en": "último",
+						"eg": "This is the *last* train."
+					},
+					{
+						"de": "half",
+						"en": "media, mitad",
+						"eg": "It is *half* past five."
+					},
+					{
+						"de": "quarter",
+						"en": "cuarto",
+						"eg": "It is a *quarter* to six."
+					},
+					{
+						"de": "past",
+						"en": "y (después de la hora)",
+						"eg": "It is half *past* six."
+					},
+					{
+						"de": "o'clock",
+						"en": "en punto",
+						"eg": "It is nine *o'clock*."
+					},
+					{
+						"de": "a.m.",
+						"en": "de la mañana",
+						"eg": "The bank opens at 9 *a.m.*"
+					},
+					{
+						"de": "p.m.",
+						"en": "de la tarde, de la noche",
+						"eg": "The train leaves at 6 *p.m.*"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: leaves · hurry · on time · next · sharp · soon.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The train",
+					"after": "at six.",
+					"answer": "leaves"
+				},
+				{
+					"before": "",
+					"after": "! We are late.",
+					"answer": "Hurry"
+				},
+				{
+					"before": "The train is",
+					"after": ". It is not late.",
+					"answer": "on time"
+				},
+				{
+					"before": "This train is full. The",
+					"after": "train is at seven.",
+					"answer": "next"
+				},
+				{
+					"before": "We meet at six",
+					"after": ".",
+					"answer": "sharp"
+				},
+				{
+					"before": "It is 5:55. The train leaves",
+					"after": ".",
+					"answer": "soon"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a las páginas de este capítulo: la hora, *at*, *on* e *in*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "2:30 →",
+					"answer": "half past two"
+				},
+				{
+					"prompt": "5:45 →",
+					"answer": "a quarter to six"
+				},
+				{
+					"prompt": "3:10 →",
+					"answer": "ten after three"
+				},
+				{
+					"prompt": "The train leaves ___ six. (at / on / in)",
+					"answer": "at"
+				},
+				{
+					"prompt": "I work ___ Thursday. (at / on / in)",
+					"answer": "on"
+				},
+				{
+					"prompt": "She eats breakfast ___ the morning. (at / on / in)",
+					"answer": "in"
+				},
+				{
+					"prompt": "___ time is it?",
+					"answer": "What"
+				},
+				{
+					"prompt": "8 in the evening: 8 ___",
+					"answer": "p.m."
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My train",
+			"intro": "Lee cómo Ana habla de su tren en la estación y escribe cinco frases sobre el tuyo, real o inventado.",
+			"model": {
+				"by": "Ana, at the station",
+				"de": "I am at the station.\nIt is half past five.\nMy train leaves at six.\nI am early.\nTom is late, but his watch is slow.",
+				"en": "Estoy en la estación. Son las cinco y media. Mi tren sale a las seis. Llego temprano. Tom llega tarde, pero su reloj está atrasado."
+			},
+			"task": {
+				"title": "Your train",
+				"instruction": "Cinco frases: dónde estás, qué hora es y cuándo sale tu tren.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I am at",
+						"after": ""
+					},
+					{
+						"before": "It is",
+						"after": ""
+					},
+					{
+						"before": "My train leaves at",
+						"after": ""
+					},
+					{
+						"before": "I am",
+						"after": "(early / late / on time)"
+					},
+					{
+						"before": "My watch is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I am at the station. It is half past five. My train leaves at six. I am early. My watch is slow."
+			},
+			"checklist": [
+				"la hora con *It is* (nunca *Are* ni *Is*): *It is half past five.*",
+				"*at* con la hora exacta: *at six*; *on* con un día; *in* con la mañana",
+				"*a.m.* o *p.m.* cuando la hora puede ser de la mañana o de la tarde"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y repite en voz alta frases con horas, una por una. Tres minutos."
+	},
+	"listen": {
+		"intro": "Carlos llama a una clínica para su loro: escúchala una vez entera y después apunta cada hora."
+	},
+	"canDo": [
+		"Puedo preguntar la hora con What time is it? y contestar con It's…",
+		"Puedo decir una hora con o'clock, half past, a quarter to y a quarter after",
+		"Puedo usar a.m. y p.m. para saber si es de la mañana o de la tarde",
+		"Puedo elegir at, on o in con una hora, un día y la mañana"
+	]
+}

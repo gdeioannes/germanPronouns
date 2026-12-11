@@ -1,0 +1,1769 @@
+{
+	"id": "letters",
+	"n": 2,
+	"title": "Letters and numbers",
+	"subtitle": "Deletrear tu nombre, contar y dar un teléfono",
+	"world": "A public library in Boston",
+	"accent": "mustard",
+	"quiz": "en_a1_1_alphabet",
+	"listenQuiz": "en_a1_1_listen_hostel",
+	"speakQuiz": "en_a1_1_speak_sounds",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: gira las de la biblioteca hasta que las sepas."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_listen_hostel",
+				"for": "Spelling a name",
+				"note": "Un viajero deletrea su apellido y da su teléfono en un hostal: escucha las letras y los números una vez más."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_alphabet",
+				"for": "The alphabet and spelling",
+				"note": "Cómo se llama cada letra y cómo se deletrea un apellido, con double y con el email."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_numbers",
+				"for": "Numbers 0 to 20",
+				"note": "Del cero al veinte: elige el número que suena y el que se escribe, y cuidado con thirteen y thirty."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_alphabet",
+				"for": "The application form",
+				"note": "Más deletreo de nombres, teléfonos y correos electrónicos, como en un formulario."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_alphabet",
+				"for": "Exercises 1 and 2 · letter sounds",
+				"note": "Las letras que más se confunden: E e I, G y J, B y V, W y Y."
+			},
+			{
+				"quiz": "en_a1_1_numbers",
+				"for": "Exercise 4 · -teen or -ty",
+				"note": "Trece o treinta, catorce o cuarenta: elige el número correcto."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_numbers",
+				"for": "Exercise 5 · Sums",
+				"note": "Más números del 0 al 20 en frases cortas."
+			},
+			{
+				"quiz": "en_a1_1_listen_hostel",
+				"for": "Exercise 6 · Letters and numbers",
+				"note": "La grabación del hostal, ahora para atrapar letras y números."
+			},
+			{
+				"quiz": "en_a1_1_speak_sounds",
+				"for": "Exercise 7 · Say it out loud",
+				"note": "Frases con los sonidos que el español no tiene: th, v, h, sp-, st-."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_write_profile",
+				"for": "Writing · Your details",
+				"note": "Escribe tus datos: nombre, país, teléfono, con las frases de este capítulo."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Veintinueve palabras para una mañana en la biblioteca. Tapa el español, di cada palabra en inglés y pasa la página. Las de la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "To read and write · para leer y escribir",
+				"items": [
+					{
+						"de": "newspaper",
+						"en": "periódico",
+						"image": "cpd_zeitung"
+					},
+					{
+						"de": "magazine",
+						"en": "revista",
+						"image": "zeitschrift"
+					},
+					{
+						"de": "notebook",
+						"en": "cuaderno",
+						"image": "notizbuch"
+					},
+					{
+						"de": "paper",
+						"en": "papel",
+						"image": "papier"
+					},
+					{
+						"de": "pen",
+						"en": "pluma, bolígrafo",
+						"image": "cpd_stift"
+					},
+					{
+						"de": "letter",
+						"en": "carta · letra",
+						"image": "cpd_brief"
+					},
+					{
+						"de": "map",
+						"en": "mapa",
+						"image": "stadtplan"
+					},
+					{
+						"de": "card",
+						"en": "tarjeta",
+						"image": "karte"
+					}
+				]
+			},
+			{
+				"title": "At the desk · en el escritorio",
+				"items": [
+					{
+						"de": "computer",
+						"en": "computadora",
+						"image": "computer"
+					},
+					{
+						"de": "keyboard",
+						"en": "teclado",
+						"image": "cpd_tastatur"
+					},
+					{
+						"de": "mouse",
+						"en": "ratón",
+						"image": "cpd_maus"
+					},
+					{
+						"de": "printer",
+						"en": "impresora",
+						"image": "drucker"
+					},
+					{
+						"de": "desk",
+						"en": "escritorio",
+						"image": "cpd_schreibtisch"
+					},
+					{
+						"de": "phone",
+						"en": "teléfono",
+						"image": "telefon"
+					},
+					{
+						"de": "cell phone",
+						"en": "celular",
+						"image": "handy"
+					},
+					{
+						"de": "clock",
+						"en": "reloj de pared",
+						"image": "uhr"
+					}
+				]
+			},
+			{
+				"title": "At the library · en la biblioteca",
+				"items": [
+					{
+						"de": "library",
+						"pl": "libraries",
+						"en": "biblioteca",
+						"image": "cpd_bibliothek"
+					},
+					{
+						"de": "librarian",
+						"en": "bibliotecario, bibliotecaria",
+						"image": "enb_librarian"
+					},
+					{
+						"de": "entrance",
+						"en": "entrada"
+					},
+					{
+						"de": "exit",
+						"en": "salida"
+					},
+					{
+						"de": "stairs",
+						"en": "escaleras",
+						"image": "treppe"
+					},
+					{
+						"de": "elevator",
+						"en": "ascensor",
+						"image": "aufzug"
+					},
+					{
+						"de": "restroom",
+						"en": "baño",
+						"image": "enb_restroom"
+					},
+					{
+						"de": "address",
+						"en": "dirección",
+						"image": "adresse"
+					},
+					{
+						"de": "phone number",
+						"en": "número de teléfono",
+						"image": "telefonnummer"
+					},
+					{
+						"de": "email",
+						"en": "correo electrónico"
+					},
+					{
+						"de": "ZIP code",
+						"en": "código postal"
+					},
+					{
+						"de": "signature",
+						"en": "firma",
+						"image": "unterschrift"
+					},
+					{
+						"de": "number",
+						"en": "número"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "How do you spell it?",
+				"en": "¿Cómo se escribe?"
+			},
+			{
+				"de": "Can you spell that, please?",
+				"en": "¿Puedes deletrearlo, por favor?"
+			},
+			{
+				"de": "It’s M-E-N-D-E-Z.",
+				"en": "Se escribe M-E-N-D-E-Z."
+			},
+			{
+				"de": "double L · double E",
+				"en": "doble L (LL) · doble E (EE)"
+			},
+			{
+				"de": "at · dot",
+				"en": "arroba (@) · punto (en un email)"
+			},
+			{
+				"de": "What’s your phone number?",
+				"en": "¿Cuál es tu número de teléfono?"
+			},
+			{
+				"de": "My number is five-five-five, oh-one-four-two.",
+				"en": "Mi número es cinco-cinco-cinco, cero-uno-cuatro-dos."
+			},
+			{
+				"de": "How old are you? · I’m nineteen.",
+				"en": "¿Cuántos años tienes? · Tengo diecinueve."
+			},
+			{
+				"de": "Thirteen or thirty?",
+				"en": "¿Trece o treinta?"
+			},
+			{
+				"de": "Slower, please.",
+				"en": "Más despacio, por favor."
+			},
+			{
+				"de": "I need a library card, please.",
+				"en": "Necesito una tarjeta de la biblioteca, por favor."
+			},
+			{
+				"de": "Here is your card.",
+				"en": "Aquí tiene su tarjeta."
+			}
+		],
+		"more": "More words for the library · más palabras para la biblioteca"
+	},
+	"opener": {
+		"photo": "b2en11_letters_opener",
+		"caption": "The reading room of the Boston Public Library.",
+		"questions": [
+			"Is it a library or a hotel?",
+			"Do you see books? Yes or no?",
+			"What do you see? Say three words."
+		],
+		"en": {
+			"caption": "La sala de lectura de la Biblioteca Pública de Boston.",
+			"questions": [
+				"¿Es una biblioteca o un hotel?",
+				"¿Ves libros? ¿Sí o no?",
+				"¿Qué ves? Di tres palabras."
+			]
+		},
+		"fact": "La Biblioteca Pública de Boston se fundó en 1848. Entrar es gratis, y quien vive en Massachusetts puede sacar la tarjeta sin pagar. Estas mesas largas con lámparas verdes están en la sala Bates Hall.",
+		"labels": [
+			{
+				"de": "ceiling",
+				"en": "techo",
+				"image": "bk_decke",
+				"x": 22,
+				"y": 18
+			},
+			{
+				"de": "column",
+				"en": "columna",
+				"x": 50,
+				"y": 48
+			},
+			{
+				"de": "wall",
+				"en": "pared",
+				"image": "bk_wand",
+				"x": 88,
+				"y": 52,
+				"side": "left"
+			},
+			{
+				"de": "lamp",
+				"en": "lámpara",
+				"image": "lampe",
+				"x": 77,
+				"y": 60,
+				"side": "left"
+			},
+			{
+				"de": "bookshelf",
+				"en": "estante, librero",
+				"image": "buecherregal",
+				"x": 72,
+				"y": 67,
+				"side": "left"
+			},
+			{
+				"de": "laptop",
+				"en": "computadora portátil",
+				"image": "cpd_laptop",
+				"x": 70,
+				"y": 76
+			},
+			{
+				"de": "book",
+				"en": "libro",
+				"image": "buch",
+				"x": 26,
+				"y": 77,
+				"side": "left"
+			},
+			{
+				"de": "table",
+				"en": "mesa",
+				"image": "tisch",
+				"x": 30,
+				"y": 82
+			},
+			{
+				"de": "jacket",
+				"en": "chaqueta",
+				"image": "jacke",
+				"x": 50,
+				"y": 87
+			},
+			{
+				"de": "chair",
+				"en": "silla",
+				"image": "stuhl",
+				"x": 76,
+				"y": 88
+			},
+			{
+				"de": "floor",
+				"en": "piso, suelo",
+				"image": "bk_boden",
+				"x": 10,
+				"y": 86
+			},
+			{
+				"de": "bag",
+				"en": "bolsa, bolso",
+				"image": "tasche",
+				"x": 33,
+				"y": 91,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "A library card for Ana",
+		"intro": "Ana quiere sacar su tarjeta de la biblioteca en Boston. El bibliotecario, el señor Brooks, necesita su apellido, su teléfono y su correo. Y Ana tiene que deletrear.",
+		"photos": [
+			{
+				"photo": "b2en11_letters_read1",
+				"caption": "The Boston Public Library, in Copley Square."
+			},
+			{
+				"photo": "b2en11_letters_read2",
+				"caption": "Green lamps on the tables in the reading room."
+			}
+		],
+		"lines": [
+			{
+				"who": "Mr. Brooks",
+				"de": "Good morning! Welcome to the library."
+			},
+			{
+				"who": "Ana",
+				"de": "Good morning. I need a library card, please."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "OK. What’s your name?"
+			},
+			{
+				"who": "Ana",
+				"de": "My name is Ana Morales."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "Can you spell your last name?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. M-O-R-A-L-E-S."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "M-O-R-A-L-I-S?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, no! E! E!"
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "Oh, E! Sorry, Ana. And your phone number?"
+			},
+			{
+				"who": "Ana",
+				"de": "It’s five-five-five, oh-one-four-two."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "Thank you. And your email?"
+			},
+			{
+				"who": "Ana",
+				"de": "ana dot morales at mail dot com."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "Great! Your card number is one-two-oh-nine."
+			},
+			{
+				"who": "Ana",
+				"de": "One-two-oh-nine. Thank you, Mr. Brooks!"
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "You’re welcome. Welcome to Boston, Ana!"
+			}
+		],
+		"en": "Sr. Brooks: ¡Buenos días! Bienvenida a la biblioteca. · Ana: Buenos días. Necesito una tarjeta de la biblioteca, por favor. · Sr. Brooks: Bien. ¿Cómo se llama? · Ana: Me llamo Ana Morales. · Sr. Brooks: ¿Puede deletrear su apellido? · Ana: Sí. M-O-R-A-L-E-S. · Sr. Brooks: ¿M-O-R-A-L-I-S? · Ana: ¡No, no! ¡E! ¡E! · Sr. Brooks: ¡Ah, E! Perdón, Ana. ¿Y su número de teléfono? · Ana: Es cinco-cinco-cinco, cero-uno-cuatro-dos. · Sr. Brooks: Gracias. ¿Y su correo electrónico? · Ana: ana punto morales arroba mail punto com. · Sr. Brooks: ¡Muy bien! Su número de tarjeta es uno-dos-cero-nueve. · Ana: Uno-dos-cero-nueve. ¡Gracias, señor Brooks! · Sr. Brooks: De nada. ¡Bienvenida a Boston, Ana!",
+		"fact": "En Estados Unidos deletrear el apellido es parte de casi cualquier trámite, en el mostrador o por teléfono: *How do you spell that?* es una pregunta normal, no una grosería. Para no confundirse, mucha gente añade un ejemplo: *M as in Mary*.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana needs a",
+						"options": [
+							"newspaper",
+							"library card"
+						],
+						"after": ".",
+						"answer": "library card"
+					},
+					{
+						"before": "M-O-R-A-L-",
+						"options": [
+							"E-S",
+							"I-S"
+						],
+						"after": "is Ana’s last name.",
+						"answer": "E-S"
+					},
+					{
+						"before": "Her phone number is five-five-five,",
+						"options": [
+							"oh-four-one-two",
+							"oh-one-four-two"
+						],
+						"after": ".",
+						"answer": "oh-one-four-two"
+					},
+					{
+						"before": "Her email is ana dot morales",
+						"options": [
+							"at",
+							"dot"
+						],
+						"after": "mail dot com.",
+						"answer": "at"
+					},
+					{
+						"before": "Her card number is",
+						"options": [
+							"one-two-nine-oh",
+							"one-two-oh-nine"
+						],
+						"after": ".",
+						"answer": "one-two-oh-nine"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe quién lo dice: Ana o Mr. Brooks.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "“Welcome to the library!”",
+						"answer": "Mr. Brooks"
+					},
+					{
+						"prompt": "“I need a library card, please.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“Can you spell your last name?”",
+						"answer": "Mr. Brooks"
+					},
+					{
+						"prompt": "“My name is Ana Morales.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“Oh, E! Sorry, Ana.”",
+						"answer": "Mr. Brooks"
+					},
+					{
+						"prompt": "“Thank you, Mr. Brooks!”",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The alphabet",
+			"subheading": "Las 26 letras y cómo se deletrea un nombre",
+			"photo": {
+				"photo": "b2en11_letters_gram",
+				"caption": "Blocks with letters and numbers: B, C, O, P, S, 1, 2, 3, 4, 5."
+			},
+			"blocks": [
+				{
+					"kind": "tiles",
+					"title": "Las 26 letras y cómo suenan",
+					"note": "Las vocales (A, E, I, O, U) van marcadas. En el inglés británico la Z se llama «zed»; en Estados Unidos, «zi».",
+					"cols": 9,
+					"small": true,
+					"tiles": [
+						{
+							"big": "A",
+							"word": "«ei»",
+							"mark": true
+						},
+						{
+							"big": "B",
+							"word": "«bi»"
+						},
+						{
+							"big": "C",
+							"word": "«si»"
+						},
+						{
+							"big": "D",
+							"word": "«di»"
+						},
+						{
+							"big": "E",
+							"word": "«i»",
+							"mark": true
+						},
+						{
+							"big": "F",
+							"word": "«ef»"
+						},
+						{
+							"big": "G",
+							"word": "«yi»"
+						},
+						{
+							"big": "H",
+							"word": "«eich»"
+						},
+						{
+							"big": "I",
+							"word": "«ai»",
+							"mark": true
+						},
+						{
+							"big": "J",
+							"word": "«yei»"
+						},
+						{
+							"big": "K",
+							"word": "«quei»"
+						},
+						{
+							"big": "L",
+							"word": "«el»"
+						},
+						{
+							"big": "M",
+							"word": "«em»"
+						},
+						{
+							"big": "N",
+							"word": "«en»"
+						},
+						{
+							"big": "O",
+							"word": "«ou»",
+							"mark": true
+						},
+						{
+							"big": "P",
+							"word": "«pi»"
+						},
+						{
+							"big": "Q",
+							"word": "«kiu»"
+						},
+						{
+							"big": "R",
+							"word": "«ar»"
+						},
+						{
+							"big": "S",
+							"word": "«es»"
+						},
+						{
+							"big": "T",
+							"word": "«ti»"
+						},
+						{
+							"big": "U",
+							"word": "«iu»",
+							"mark": true
+						},
+						{
+							"big": "V",
+							"word": "«vi»"
+						},
+						{
+							"big": "W",
+							"word": "«dábol-iu»"
+						},
+						{
+							"big": "X",
+							"word": "«eks»"
+						},
+						{
+							"big": "Y",
+							"word": "«uai»"
+						},
+						{
+							"big": "Z",
+							"word": "«zi»"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Letras que se confunden",
+					"head": [
+						{
+							"text": "letter"
+						},
+						{
+							"text": "suena",
+							"en": true
+						},
+						{
+							"text": "no la confundas con",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"*E*",
+							"«i»",
+							"I, que suena «ai»"
+						],
+						[
+							"*G*",
+							"«yi»",
+							"J, que suena «yei»"
+						],
+						[
+							"*B*",
+							"«bi»",
+							"V, que suena «vi» (con los dientes)"
+						],
+						[
+							"*W*",
+							"«dábol-iu»",
+							"U, que suena «iu»"
+						],
+						[
+							"*Y*",
+							"«uai»",
+							"I, que suena «ai»"
+						],
+						[
+							"*Z*",
+							"«zi»",
+							"S, que suena «es»"
+						]
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "Deletrear: letra por letra",
+							"note": "Dos letras iguales seguidas: *double* y la letra.",
+							"rows": [
+								{
+									"a": "Ana",
+									"b": "A-N-A"
+								},
+								{
+									"a": "Eva",
+									"b": "E-V-A"
+								},
+								{
+									"a": "Lee",
+									"b": "L-double E"
+								},
+								{
+									"a": "Miller",
+									"b": "M-I-double L-E-R"
+								},
+								{
+									"a": "Brooks",
+									"b": "B-R-double O-K-S"
+								}
+							]
+						},
+						{
+							"kind": "words",
+							"title": "Para pedirlo y para el correo",
+							"cols": 1,
+							"items": [
+								{
+									"de": "How do you spell it?",
+									"en": "¿Cómo se escribe?"
+								},
+								{
+									"de": "Can you spell that, please?",
+									"en": "¿Puedes deletrearlo, por favor?"
+								},
+								{
+									"de": "B as in boy",
+									"en": "B de boy (un ejemplo por teléfono)"
+								},
+								{
+									"de": "ana dot lee at mail dot com",
+									"en": "ana.lee@mail.com"
+								}
+							]
+						}
+					]
+				}
+			],
+			"fact": "La Z se llama «zi» en Estados Unidos y «zed» en el inglés británico. Es una de las pocas letras que cambia de nombre entre los dos países.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The letter E is said",
+						"options": [
+							"«i»",
+							"«ei»"
+						],
+						"after": ".",
+						"answer": "«i»"
+					},
+					{
+						"before": "The letter G is said",
+						"options": [
+							"«yei»",
+							"«yi»"
+						],
+						"after": ".",
+						"answer": "«yi»"
+					},
+					{
+						"before": "Miller: M-I-",
+						"options": [
+							"double L",
+							"double E"
+						],
+						"after": "-E-R.",
+						"answer": "double L"
+					},
+					{
+						"before": "ana dot lee",
+						"options": [
+							"in",
+							"at"
+						],
+						"after": "mail dot com",
+						"answer": "at"
+					},
+					{
+						"before": "The letter I is said",
+						"options": [
+							"«ai»",
+							"«i»"
+						],
+						"after": ".",
+						"answer": "«ai»"
+					},
+					{
+						"before": "Lee: L-",
+						"options": [
+							"double L",
+							"double E"
+						],
+						"after": ".",
+						"answer": "double E"
+					}
+				]
+			}
+		},
+		{
+			"heading": "Numbers 0 to 20",
+			"subheading": "Contar hasta veinte y decir un número de teléfono",
+			"blocks": [
+				{
+					"kind": "tiles",
+					"title": "Del 0 al 20",
+					"note": "Thirteen, fifteen y eighteen están marcados: no siguen la regla de -teen.",
+					"cols": 7,
+					"small": true,
+					"tiles": [
+						{
+							"big": "0",
+							"word": "zero",
+							"say": "«sírou»"
+						},
+						{
+							"big": "1",
+							"word": "one",
+							"say": "«uan»"
+						},
+						{
+							"big": "2",
+							"word": "two",
+							"say": "«tu»"
+						},
+						{
+							"big": "3",
+							"word": "three",
+							"say": "«zri»"
+						},
+						{
+							"big": "4",
+							"word": "four",
+							"say": "«for»"
+						},
+						{
+							"big": "5",
+							"word": "five",
+							"say": "«faiv»"
+						},
+						{
+							"big": "6",
+							"word": "six",
+							"say": "«sics»"
+						},
+						{
+							"big": "7",
+							"word": "seven",
+							"say": "«séven»"
+						},
+						{
+							"big": "8",
+							"word": "eight",
+							"say": "«eit»"
+						},
+						{
+							"big": "9",
+							"word": "nine",
+							"say": "«nain»"
+						},
+						{
+							"big": "10",
+							"word": "ten",
+							"say": "«ten»"
+						},
+						{
+							"big": "11",
+							"word": "eleven",
+							"say": "«iléven»"
+						},
+						{
+							"big": "12",
+							"word": "twelve",
+							"say": "«tuélv»"
+						},
+						{
+							"big": "13",
+							"word": "thirteen",
+							"say": "«zertíin»",
+							"mark": true
+						},
+						{
+							"big": "14",
+							"word": "fourteen",
+							"say": "«fortíin»"
+						},
+						{
+							"big": "15",
+							"word": "fifteen",
+							"say": "«fiftíin»",
+							"mark": true
+						},
+						{
+							"big": "16",
+							"word": "sixteen",
+							"say": "«sixtíin»"
+						},
+						{
+							"big": "17",
+							"word": "seventeen",
+							"say": "«seventíin»"
+						},
+						{
+							"big": "18",
+							"word": "eighteen",
+							"say": "«eitíin»",
+							"mark": true
+						},
+						{
+							"big": "19",
+							"word": "nineteen",
+							"say": "«naintíin»"
+						},
+						{
+							"big": "20",
+							"word": "twenty",
+							"say": "«tuénti»"
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "13 o 30: lo dice el acento",
+							"note": "-teen se acentúa al final; -ty, al principio.",
+							"rows": [
+								{
+									"a": "13 · 30",
+									"b": "thirTEEN · THIRty"
+								},
+								{
+									"a": "14 · 40",
+									"b": "fourTEEN · FORty"
+								},
+								{
+									"a": "15 · 50",
+									"b": "fifTEEN · FIFty"
+								},
+								{
+									"a": "16 · 60",
+									"b": "sixTEEN · SIXty"
+								}
+							]
+						},
+						{
+							"kind": "table",
+							"title": "Teléfono, habitación, cuentas",
+							"head": [
+								{
+									"text": "dónde",
+									"en": true
+								},
+								{
+									"text": "ejemplo",
+									"en": true
+								},
+								{
+									"text": "you say"
+								}
+							],
+							"rows": [
+								[
+									"teléfono",
+									"555-0142",
+									"five-five-five, *oh*-one-four-two"
+								],
+								[
+									"habitación",
+									"room 105",
+									"room one-*oh*-five"
+								],
+								[
+									"cuentas, temperatura",
+									"0",
+									"*zero*"
+								]
+							],
+							"note": "El cero es *oh* en teléfonos y habitaciones, y *zero* en las cuentas y la temperatura."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "La edad lleva to be",
+					"text": "*I am sixteen.* ✓ — *I have sixteen.* ✗. Para preguntar: **How old are you?** Y se responde: *I’m nineteen.*"
+				}
+			],
+			"fact": "Los teléfonos de Estados Unidos tienen diez cifras: tres de código de área y siete del número. Los números que empiezan por 555-01 están reservados para películas y libros, y por eso los verás en los ejemplos de este libro.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "13 is",
+						"options": [
+							"thirteen",
+							"thirty"
+						],
+						"after": ".",
+						"answer": "thirteen"
+					},
+					{
+						"before": "14 is",
+						"options": [
+							"forty",
+							"fourteen"
+						],
+						"after": ".",
+						"answer": "fourteen"
+					},
+					{
+						"before": "I am 16 years old: I am",
+						"options": [
+							"sixteen",
+							"sixty"
+						],
+						"after": ".",
+						"answer": "sixteen"
+					},
+					{
+						"before": "Phone 505: five-",
+						"options": [
+							"no",
+							"oh"
+						],
+						"after": "-five.",
+						"answer": "oh"
+					},
+					{
+						"before": "How",
+						"options": [
+							"old",
+							"years"
+						],
+						"after": "are you?",
+						"answer": "old"
+					},
+					{
+						"before": "I",
+						"options": [
+							"have",
+							"am"
+						],
+						"after": "twelve.",
+						"answer": "am"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_letters_doc",
+		"caption": "A library card application.",
+		"intro": "El formulario que Nora rellenó para sacar su tarjeta de la biblioteca. *Address* es la dirección, *ZIP code* el código postal y *email* el correo electrónico. Lee el formulario y responde.",
+		"fact": "En Estados Unidos las direcciones empiezan por el número y siguen con la calle: *45 Elm Street*. El código postal, el *ZIP code*, tiene cinco cifras, y *Apt 3B* quiere decir «apartamento 3B».",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the form",
+				"instruction": "Busca cada dato en el formulario y escríbelo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Last name:",
+						"after": "",
+						"answer": "Keller"
+					},
+					{
+						"before": "ZIP code:",
+						"after": "",
+						"answer": "02118"
+					},
+					{
+						"before": "Phone: 617-555-",
+						"after": "",
+						"answer": "0171"
+					},
+					{
+						"before": "Card number:",
+						"after": "",
+						"answer": "3047"
+					},
+					{
+						"before": "Email: nora dot keller at",
+						"after": "dot com",
+						"answer": "mail"
+					}
+				]
+			},
+			{
+				"title": "Spell it",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Keller: K-E-",
+						"options": [
+							"double L",
+							"double E"
+						],
+						"after": "-E-R.",
+						"answer": "double L"
+					},
+					{
+						"before": "Nora: N-O-R-",
+						"options": [
+							"O",
+							"A"
+						],
+						"after": ".",
+						"answer": "A"
+					},
+					{
+						"before": "The ZIP code starts with",
+						"options": [
+							"oh",
+							"one"
+						],
+						"after": ".",
+						"answer": "oh"
+					},
+					{
+						"before": "nora dot keller",
+						"options": [
+							"and",
+							"at"
+						],
+						"after": "mail dot com",
+						"answer": "at"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Letter sounds",
+			"instruction": "Une con una línea cada letra con su nombre en inglés.",
+			"kind": "match",
+			"left": [
+				"E",
+				"G",
+				"I",
+				"J",
+				"W",
+				"Y"
+			],
+			"right": [
+				"«dábol-iu»",
+				"«ai»",
+				"«yei»",
+				"«uai»",
+				"«i»",
+				"«yi»"
+			],
+			"answers": [
+				4,
+				5,
+				1,
+				2,
+				0,
+				3
+			]
+		},
+		{
+			"title": "Which sound?",
+			"instruction": "Escribe cada letra en la columna de su sonido.",
+			"kind": "sort",
+			"columns": [
+				"«i» (como E)",
+				"«ei» (como A)",
+				"«ai» (como I)"
+			],
+			"words": [
+				"B",
+				"A",
+				"I",
+				"G",
+				"J",
+				"Y",
+				"T",
+				"K",
+				"V"
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				0,
+				1,
+				2,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "At the library",
+			"instruction": "Escribe en cada etiqueta la palabra en inglés. No mires la página de palabras.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "cpd_zeitung",
+					"label": "",
+					"answer": "newspaper"
+				},
+				{
+					"image": "zeitschrift",
+					"label": "",
+					"answer": "magazine"
+				},
+				{
+					"image": "notizbuch",
+					"label": "",
+					"answer": "notebook"
+				},
+				{
+					"image": "cpd_stift",
+					"label": "",
+					"answer": "pen"
+				},
+				{
+					"image": "computer",
+					"label": "",
+					"answer": "computer"
+				},
+				{
+					"image": "cpd_tastatur",
+					"label": "",
+					"answer": "keyboard"
+				},
+				{
+					"image": "uhr",
+					"label": "",
+					"answer": "clock"
+				},
+				{
+					"image": "handy",
+					"label": "",
+					"answer": "cell phone"
+				}
+			]
+		},
+		{
+			"title": "-teen or -ty?",
+			"instruction": "Rodea la palabra que va con el número.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "12 =",
+					"options": [
+						"twelve",
+						"twenty"
+					],
+					"after": "",
+					"answer": "twelve"
+				},
+				{
+					"before": "13 =",
+					"options": [
+						"thirty",
+						"thirteen"
+					],
+					"after": "",
+					"answer": "thirteen"
+				},
+				{
+					"before": "15 =",
+					"options": [
+						"fifteen",
+						"fifty"
+					],
+					"after": "",
+					"answer": "fifteen"
+				},
+				{
+					"before": "18 =",
+					"options": [
+						"eighty",
+						"eighteen"
+					],
+					"after": "",
+					"answer": "eighteen"
+				},
+				{
+					"before": "14 =",
+					"options": [
+						"fourteen",
+						"forty"
+					],
+					"after": "",
+					"answer": "fourteen"
+				},
+				{
+					"before": "17 =",
+					"options": [
+						"seventy",
+						"seventeen"
+					],
+					"after": "",
+					"answer": "seventeen"
+				},
+				{
+					"before": "16 =",
+					"options": [
+						"sixteen",
+						"sixty"
+					],
+					"after": "",
+					"answer": "sixteen"
+				},
+				{
+					"before": "11 =",
+					"options": [
+						"seven",
+						"eleven"
+					],
+					"after": "",
+					"answer": "eleven"
+				}
+			]
+		},
+		{
+			"title": "Sums",
+			"instruction": "Resuelve cada cuenta y escribe el resultado con letras.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "3 + 4",
+					"answer": "seven"
+				},
+				{
+					"prompt": "10 + 5",
+					"answer": "fifteen"
+				},
+				{
+					"prompt": "20 − 2",
+					"answer": "eighteen"
+				},
+				{
+					"prompt": "6 + 6",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "7 + 7",
+					"answer": "fourteen"
+				},
+				{
+					"prompt": "10 + 3",
+					"answer": "thirteen"
+				},
+				{
+					"prompt": "2 + 15",
+					"answer": "seventeen"
+				},
+				{
+					"prompt": "9 + 10",
+					"answer": "nineteen"
+				}
+			]
+		},
+		{
+			"title": "Letters and numbers",
+			"instruction": "Escucha otra vez al viajero del hostal y completa las letras y los números. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Dana asks: Can you",
+					"after": "your last name?",
+					"answer": "spell"
+				},
+				{
+					"before": "Carlos says: M-E-N-D-E-",
+					"after": ".",
+					"answer": "Z"
+				},
+				{
+					"before": "His room is number one-",
+					"after": ".",
+					"answer": "4"
+				},
+				{
+					"before": "Carlos asks: Fourteen? Or",
+					"after": "?",
+					"answer": "forty"
+				},
+				{
+					"before": "He is",
+					"after": "years old.",
+					"answer": "22"
+				},
+				{
+					"before": "Breakfast is at",
+					"after": "o’clock.",
+					"answer": "8"
+				},
+				{
+					"before": "His phone number is five-five-five,",
+					"after": "-one-one-nine.",
+					"answer": "oh"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escríbelo en inglés. Los números, con letras y sin contracciones.",
+			"kind": "write",
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "¿Cómo se escribe?",
+					"answer": "How do you spell it?"
+				},
+				{
+					"prompt": "¿Puedes deletrearlo, por favor?",
+					"answer": "Can you spell that, please?"
+				},
+				{
+					"prompt": "Tengo quince años.",
+					"answer": "I am fifteen."
+				},
+				{
+					"prompt": "Mi teléfono es 555-0142.",
+					"answer": "My phone number is five-five-five, oh-one-four-two."
+				},
+				{
+					"prompt": "ana punto lee arroba mail punto com",
+					"answer": "ana dot lee at mail dot com"
+				},
+				{
+					"prompt": "Lee se escribe L-E-E. Dilo con double.",
+					"answer": "L-double E."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "spell",
+						"en": "deletrear",
+						"eg": "How do you *spell* it?"
+					},
+					{
+						"de": "write",
+						"en": "escribir",
+						"eg": "Please *write* your name."
+					},
+					{
+						"de": "repeat",
+						"en": "repetir",
+						"eg": "*Repeat*, please."
+					},
+					{
+						"de": "call",
+						"en": "llamar (por teléfono)",
+						"eg": "Please *call* 555-0142."
+					},
+					{
+						"de": "need",
+						"en": "necesitar",
+						"eg": "I *need* a library card."
+					},
+					{
+						"de": "sign",
+						"en": "firmar",
+						"eg": "Please *sign* here."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "open",
+						"en": "abierto",
+						"eg": "The library is *open*."
+					},
+					{
+						"de": "closed",
+						"en": "cerrado",
+						"eg": "The library is *closed*."
+					},
+					{
+						"de": "quiet",
+						"en": "tranquilo, en silencio",
+						"eg": "The library is *quiet*."
+					},
+					{
+						"de": "free",
+						"en": "gratis",
+						"eg": "The card is *free*."
+					},
+					{
+						"de": "new",
+						"en": "nuevo",
+						"eg": "This is a *new* card."
+					},
+					{
+						"de": "old",
+						"en": "viejo · de edad",
+						"eg": "I am sixteen years *old*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "how",
+						"en": "cómo",
+						"eg": "*How* old are you?"
+					},
+					{
+						"de": "again",
+						"en": "otra vez",
+						"eg": "*Again*, please."
+					},
+					{
+						"de": "slowly",
+						"en": "despacio",
+						"eg": "*Slowly*, please."
+					},
+					{
+						"de": "capital",
+						"en": "mayúscula",
+						"eg": "A *capital* letter: A, B, C."
+					},
+					{
+						"de": "small",
+						"en": "pequeño, minúscula",
+						"eg": "A *small* letter: a, b, c."
+					},
+					{
+						"de": "at",
+						"en": "arroba (@)",
+						"eg": "ana dot lee *at* mail dot com"
+					},
+					{
+						"de": "dot",
+						"en": "punto",
+						"eg": "ana *dot* lee at mail *dot* com"
+					},
+					{
+						"de": "double",
+						"en": "doble",
+						"eg": "Miller has a *double* L."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: spell · write · need · open · again · double.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Can you",
+					"after": "your name, please?",
+					"answer": "spell"
+				},
+				{
+					"before": "Please",
+					"after": "your phone number here.",
+					"answer": "write"
+				},
+				{
+					"before": "I",
+					"after": "a library card.",
+					"answer": "need"
+				},
+				{
+					"before": "The library is",
+					"after": "today.",
+					"answer": "open"
+				},
+				{
+					"before": "Slower, please. ",
+					"after": ", please!",
+					"answer": "Again"
+				},
+				{
+					"before": "Miller has a",
+					"after": "L.",
+					"answer": "double"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De las páginas del capítulo 1. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Buenos días. (por la mañana)",
+					"answer": "Good morning."
+				},
+				{
+					"prompt": "Me llamo Ana.",
+					"answer": "My name is Ana."
+				},
+				{
+					"prompt": "¿De dónde eres?",
+					"answer": "Where are you from?"
+				},
+				{
+					"prompt": "Mucho gusto.",
+					"answer": "Nice to meet you."
+				},
+				{
+					"prompt": "Tengo hambre.",
+					"answer": "I am hungry."
+				},
+				{
+					"prompt": "Nosotros somos amigos.",
+					"answer": "We are friends."
+				},
+				{
+					"prompt": "Tom es cocinero. ___ es mi amigo. (él)",
+					"answer": "He"
+				},
+				{
+					"prompt": "Buenas noches. (te vas a dormir)",
+					"answer": "Good night."
+				}
+			]
+		},
+		"write": {
+			"title": "Your details",
+			"intro": "Lee cómo Ana da sus datos en la biblioteca. Después escribe los tuyos, como si te pidieran una tarjeta: tu nombre, cómo se escribe tu apellido, tu teléfono y tu correo.",
+			"model": {
+				"by": "Ana, at the library",
+				"de": "Hello! My name is Ana Morales.\nMy last name is spelled M-O-R-A-L-E-S.\nMy phone number is five-five-five, oh-one-four-two.\nMy email is ana dot morales at mail dot com.\nI need a library card, please.",
+				"en": "¡Hola! Me llamo Ana Morales. · Mi apellido se escribe M-O-R-A-L-E-S. · Mi teléfono es cinco-cinco-cinco, cero-uno-cuatro-dos. · Mi correo es ana punto morales arroba mail punto com. · Necesito una tarjeta de la biblioteca, por favor."
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases para el mostrador.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "Hello! My name is Eva Lopez. My last name is spelled L-O-P-E-Z. My phone number is five-five-five, oh-one-three-three. My email is eva dot lopez at mail dot com. I need a library card, please.",
+				"items": [
+					{
+						"before": "Hello! My name is",
+						"after": "."
+					},
+					{
+						"before": "My last name is spelled",
+						"after": "."
+					},
+					{
+						"before": "My phone number is",
+						"after": "."
+					},
+					{
+						"before": "My email is",
+						"after": "."
+					},
+					{
+						"before": "I need",
+						"after": ", please."
+					}
+				]
+			},
+			"checklist": [
+				"Las letras del apellido van separadas por guiones: *M-O-R-A-L-E-S*.",
+				"El teléfono se dice cifra por cifra, y el cero es *oh*.",
+				"En el correo, @ es *at* y el punto es *dot*."
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y di en voz alta los sonidos que el español no tiene: *th*, *v*, *h* y las palabras que empiezan por *sp-* o *st-*. La tutora te corrige la pronunciación. Tres minutos."
+	},
+	"listen": {
+		"intro": "El viajero del hostal deletrea su apellido y da su teléfono. Escúchalo una vez para saber quién habla y otra para atrapar cada letra y cada cifra. Después, haz el ejercicio 6 con los ojos cerrados."
+	},
+	"canDo": [
+		"Puedo decir las 26 letras y deletrear mi nombre.",
+		"Puedo contar del 0 al 20 y dar un número de teléfono.",
+		"Puedo decir mi edad con *I am*, no con *have*.",
+		"Puedo leer un formulario de tarjeta de biblioteca."
+	]
+}

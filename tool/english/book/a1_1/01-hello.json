@@ -1,0 +1,1699 @@
+{
+	"id": "hello",
+	"n": 1,
+	"title": "Hello!",
+	"subtitle": "Saludar, presentarte y decir quién eres",
+	"world": "A hostel in Brooklyn, New York",
+	"accent": "terracotta",
+	"quiz": "en_a1_1_hello",
+	"listenQuiz": "en_a1_1_listen_hostel",
+	"speakQuiz": "en_a1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: gira cada una hasta que la sepas. Empieza por las de este capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_listen_hostel",
+				"for": "Checking in at a hostel",
+				"note": "Otra llegada a un hostal, ahora para escuchar: una recepcionista, un viajero y ocho preguntas sobre lo que dicen."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_hello",
+				"for": "Greetings and names",
+				"note": "Good morning, evening o night: elige el saludo que va con cada momento del día y con cada situación."
+			},
+			{
+				"quiz": "en_a1_1_speak_check",
+				"for": "A quick introduction",
+				"note": "Di en voz alta tu nombre, de dónde eres y cómo estás, y escucha la respuesta."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_pronouns",
+				"for": "I, you, he, she",
+				"note": "Elige el pronombre que va con cada frase: sin sujeto no hay frase en inglés."
+			},
+			{
+				"quiz": "en_a1_1_be_affirmative",
+				"for": "To be: am, is, are",
+				"note": "Completa con am, is o are: el verbo que sirve para ser, estar y decir cómo te sientes."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_hello",
+				"for": "The check-in card",
+				"note": "Más frases para presentarte, como las que usarías al rellenar una tarjeta: nombre, país y saludos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_hello",
+				"for": "Exercises 1 and 2 · greetings",
+				"note": "Los saludos otra vez, con otras frases: good morning, good night, hi, thank you."
+			},
+			{
+				"quiz": "en_a1_1_be_affirmative",
+				"for": "Exercise 4 · am, is, are",
+				"note": "Más frases con to be: edad, hambre, cansancio y lugares."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_pronouns",
+				"for": "Exercise 5 · Who is it?",
+				"note": "Pronombres sujeto en frases cortas, corregidos al momento."
+			},
+			{
+				"quiz": "en_a1_1_listen_hostel",
+				"for": "Exercise 6 · At the hostel",
+				"note": "La misma grabación de Carlos en el hostal, con ocho preguntas más."
+			},
+			{
+				"quiz": "en_a1_1_speak_check",
+				"for": "Exercise 7 · Say it in English",
+				"note": "Di en voz alta las frases que acabas de escribir."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_write_profile",
+				"for": "Writing · Who are you?",
+				"note": "Escribe sobre ti: nombre, país y cómo estás, con las frases de este capítulo."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "Words in action",
+				"note": "El mazo de palabras del nivel: cada tarjeta es una palabra de este libro."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y tres palabras para llegar a un hostal de Brooklyn. Tapa el español, di cada palabra en inglés y pasa la página. Las que ves en la foto están pegadas sobre ella.",
+		"groups": [
+			{
+				"title": "People · personas",
+				"items": [
+					{
+						"de": "man",
+						"pl": "men",
+						"en": "hombre",
+						"image": "mann"
+					},
+					{
+						"de": "woman",
+						"pl": "women",
+						"en": "mujer",
+						"image": "frau"
+					},
+					{
+						"de": "boy",
+						"en": "niño",
+						"image": "junge"
+					},
+					{
+						"de": "girl",
+						"en": "niña",
+						"image": "maedchen"
+					},
+					{
+						"de": "friend",
+						"en": "amigo, amiga",
+						"image": "freund"
+					},
+					{
+						"de": "teacher",
+						"en": "profesor, profesora",
+						"image": "lehrer"
+					},
+					{
+						"de": "student",
+						"en": "estudiante",
+						"image": "student"
+					},
+					{
+						"de": "guest",
+						"en": "huésped",
+						"image": "gast"
+					},
+					{
+						"de": "neighbor",
+						"en": "vecino, vecina",
+						"image": "nachbar"
+					},
+					{
+						"de": "cook",
+						"en": "cocinero, cocinera",
+						"image": "koch"
+					},
+					{
+						"de": "driver",
+						"en": "conductor, conductora",
+						"image": "fahrer"
+					}
+				]
+			},
+			{
+				"title": "In the hostel · en el hostal",
+				"items": [
+					{
+						"de": "hostel",
+						"en": "hostal"
+					},
+					{
+						"de": "room",
+						"en": "habitación",
+						"image": "zimmer"
+					},
+					{
+						"de": "bed",
+						"en": "cama",
+						"image": "bett"
+					},
+					{
+						"de": "key",
+						"en": "llave",
+						"image": "schluessel"
+					},
+					{
+						"de": "door",
+						"en": "puerta",
+						"image": "tuer"
+					},
+					{
+						"de": "kitchen",
+						"en": "cocina",
+						"image": "kueche"
+					},
+					{
+						"de": "backpack",
+						"en": "mochila",
+						"image": "rucksack"
+					},
+					{
+						"de": "suitcase",
+						"en": "maleta",
+						"image": "koffer"
+					},
+					{
+						"de": "pillow",
+						"en": "almohada",
+						"image": "kissen"
+					},
+					{
+						"de": "towel",
+						"en": "toalla",
+						"image": "handtuch"
+					},
+					{
+						"de": "breakfast",
+						"en": "desayuno",
+						"image": "fruehstueck"
+					},
+					{
+						"de": "reception desk",
+						"en": "recepción, mostrador",
+						"image": "empfangstresen"
+					}
+				]
+			},
+			{
+				"title": "Around Brooklyn · por Brooklyn",
+				"items": [
+					{
+						"de": "bus",
+						"en": "autobús",
+						"image": "bus"
+					},
+					{
+						"de": "taxi",
+						"en": "taxi",
+						"image": "cpd_taxi"
+					},
+					{
+						"de": "bike",
+						"en": "bicicleta",
+						"image": "fahrrad"
+					},
+					{
+						"de": "hotel",
+						"en": "hotel",
+						"image": "cpd_hotel"
+					},
+					{
+						"de": "house",
+						"en": "casa",
+						"image": "haus"
+					},
+					{
+						"de": "café",
+						"en": "cafetería",
+						"image": "cafe"
+					},
+					{
+						"de": "restaurant",
+						"en": "restaurante",
+						"image": "restaurant"
+					},
+					{
+						"de": "park",
+						"en": "parque",
+						"image": "park"
+					},
+					{
+						"de": "school",
+						"en": "escuela",
+						"image": "schule"
+					},
+					{
+						"de": "bank",
+						"en": "banco",
+						"image": "bk_bank"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "My name is Ana. · I’m Ana.",
+				"en": "Me llamo Ana. · Soy Ana."
+			},
+			{
+				"de": "What’s your name?",
+				"en": "¿Cómo te llamas?"
+			},
+			{
+				"de": "I’m from Colombia.",
+				"en": "Soy de Colombia."
+			},
+			{
+				"de": "Where are you from?",
+				"en": "¿De dónde eres?"
+			},
+			{
+				"de": "Nice to meet you.",
+				"en": "Mucho gusto."
+			},
+			{
+				"de": "How are you? · I’m fine, thanks.",
+				"en": "¿Cómo estás? · Estoy bien, gracias."
+			},
+			{
+				"de": "Are you tired? · Are you hungry?",
+				"en": "¿Estás cansado? · ¿Tienes hambre?"
+			},
+			{
+				"de": "Thank you. · You’re welcome.",
+				"en": "Gracias. · De nada."
+			},
+			{
+				"de": "Sorry! · Excuse me.",
+				"en": "¡Perdón! · Disculpa."
+			},
+			{
+				"de": "Welcome to the hostel!",
+				"en": "¡Bienvenido al hostal!"
+			},
+			{
+				"de": "Here is your key.",
+				"en": "Aquí está tu llave."
+			},
+			{
+				"de": "Room fourteen.",
+				"en": "Habitación catorce. (los números, en el capítulo 2)"
+			},
+			{
+				"de": "Good night!",
+				"en": "¡Buenas noches! (al despedirte)"
+			}
+		],
+		"more": "In and around the hostel · dentro y fuera del hostal"
+	},
+	"opener": {
+		"photo": "b2en11_hello_opener",
+		"caption": "A street in Brooklyn, New York.",
+		"questions": [
+			"What do you see? Say three words.",
+			"Is it a street or a hotel?",
+			"Is it a nice place? Yes or no?"
+		],
+		"en": {
+			"caption": "Una calle de Brooklyn, Nueva York.",
+			"questions": [
+				"¿Qué ves? Di tres palabras.",
+				"¿Es una calle o un hotel?",
+				"¿Es un lugar bonito? ¿Sí o no?"
+			]
+		},
+		"fact": "Las escaleras de metal que ves en la fachada se llaman *fire escapes*: son salidas de emergencia por fuera del edificio. Muchos edificios de apartamentos antiguos de Nueva York las tienen, y en verano la gente se sienta en ellas.",
+		"labels": [
+			{
+				"de": "building",
+				"en": "edificio",
+				"x": 38,
+				"y": 58
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"image": "fenster",
+				"x": 32,
+				"y": 16
+			},
+			{
+				"de": "traffic light",
+				"en": "semáforo",
+				"image": "cpd_ampel",
+				"x": 47,
+				"y": 24
+			},
+			{
+				"de": "fire escape",
+				"en": "escalera de incendios",
+				"x": 63,
+				"y": 33
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"image": "cpd_baum",
+				"x": 80,
+				"y": 38,
+				"side": "left"
+			},
+			{
+				"de": "sign",
+				"en": "letrero, señal",
+				"image": "bk_schild",
+				"x": 26,
+				"y": 61
+			},
+			{
+				"de": "fence",
+				"en": "reja, cerca",
+				"image": "zaun",
+				"x": 55,
+				"y": 77
+			},
+			{
+				"de": "car",
+				"en": "carro, auto",
+				"image": "auto",
+				"x": 92,
+				"y": 76,
+				"side": "left"
+			},
+			{
+				"de": "motorcycle",
+				"en": "motocicleta, moto",
+				"x": 78,
+				"y": 84,
+				"side": "left"
+			},
+			{
+				"de": "sidewalk",
+				"en": "acera, banqueta",
+				"x": 42,
+				"y": 84
+			},
+			{
+				"de": "crosswalk",
+				"en": "cruce peatonal",
+				"x": 75,
+				"y": 89,
+				"side": "left"
+			},
+			{
+				"de": "street",
+				"en": "calle",
+				"image": "bk_strasse",
+				"x": 30,
+				"y": 92
+			}
+		]
+	},
+	"reading": {
+		"title": "Welcome to the hostel",
+		"intro": "Ana llega a Brooklyn en taxi, tarde por la noche, a un hostal. En la cocina todavía hay luz: Tom está cocinando y habla con todo el mundo.",
+		"photos": [
+			{
+				"photo": "b2en11_hello_read1",
+				"caption": "A hostel room: beds, a window, a table."
+			},
+			{
+				"photo": "b2en11_hello_read2",
+				"caption": "A taxi in New York. Ana is in a taxi."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Good evening! Welcome to the hostel!"
+			},
+			{
+				"who": "Ana",
+				"de": "Hello. My name is Ana."
+			},
+			{
+				"who": "Tom",
+				"de": "Hi, Ana! I’m Tom. I’m a cook. Nice to meet you!"
+			},
+			{
+				"who": "Ana",
+				"de": "Nice to meet you, too."
+			},
+			{
+				"who": "Tom",
+				"de": "Where are you from?"
+			},
+			{
+				"who": "Ana",
+				"de": "I’m from Colombia."
+			},
+			{
+				"who": "Tom",
+				"de": "Colombia! Great! I’m from Ohio. This is my kitchen. Are you hungry?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I am! And I’m tired."
+			},
+			{
+				"who": "Tom",
+				"de": "Oh, you’re tired! Sorry! Here is your key. Room fourteen."
+			},
+			{
+				"who": "Ana",
+				"de": "Fourteen? Or forty?"
+			},
+			{
+				"who": "Tom",
+				"de": "Fourteen. One-four."
+			},
+			{
+				"who": "Ben",
+				"de": "Good evening! I’m Ben. I’m a bus driver. Tom is my friend."
+			},
+			{
+				"who": "Ana",
+				"de": "Nice to meet you, Ben."
+			},
+			{
+				"who": "Ben",
+				"de": "Good night, Ana. Tom, she is tired."
+			},
+			{
+				"who": "Tom",
+				"de": "Oh! Sorry. Good night, Ana!"
+			}
+		],
+		"en": "Tom: ¡Buenas noches! ¡Bienvenida al hostal! · Ana: Hola. Me llamo Ana. · Tom: ¡Hola, Ana! Soy Tom. Soy cocinero. ¡Mucho gusto! · Ana: Mucho gusto también. · Tom: ¿De dónde eres? · Ana: Soy de Colombia. · Tom: ¡Colombia! ¡Genial! Yo soy de Ohio. Esta es mi cocina. ¿Tienes hambre? · Ana: ¡Sí! Y estoy cansada. · Tom: ¡Ay, estás cansada! ¡Perdón! Aquí está tu llave. Habitación catorce. · Ana: ¿Catorce? ¿O cuarenta? · Tom: Catorce. Uno-cuatro. · Ben: ¡Buenas noches! Soy Ben. Soy conductor de autobús. Tom es mi amigo. · Ana: Mucho gusto, Ben. · Ben: Buenas noches, Ana. Tom, ella está cansada. · Tom: ¡Ay! Perdón. ¡Buenas noches, Ana!",
+		"fact": "Un *hostel* es un alojamiento barato: habitaciones compartidas, una cocina común y mucha gente de paso. En Estados Unidos casi todos se llaman por el nombre de pila desde el primer minuto, y *Hi* es el saludo de todos los días, también con desconocidos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea la palabra que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana is from",
+						"options": [
+							"Ohio",
+							"Colombia"
+						],
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "Tom is a",
+						"options": [
+							"cook",
+							"bus driver"
+						],
+						"after": ".",
+						"answer": "cook"
+					},
+					{
+						"before": "Ben is a",
+						"options": [
+							"cook",
+							"bus driver"
+						],
+						"after": ".",
+						"answer": "bus driver"
+					},
+					{
+						"before": "Ana is",
+						"options": [
+							"tired",
+							"happy"
+						],
+						"after": ".",
+						"answer": "tired"
+					},
+					{
+						"before": "The room is",
+						"options": [
+							"forty",
+							"fourteen"
+						],
+						"after": ".",
+						"answer": "fourteen"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe quién lo dice: Ana, Tom o Ben.",
+				"kind": "write",
+				"cols": 2,
+				"items": [
+					{
+						"prompt": "“Welcome to the hostel!”",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "“I’m from Colombia.”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“I’m a bus driver.”",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "“Fourteen? Or forty?”",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "“This is my kitchen.”",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "“Tom, she is tired.”",
+						"answer": "Ben"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Hello, my name is…",
+			"subheading": "Las primeras frases: saludar, presentarte y despedirte",
+			"photo": {
+				"photo": "b2en11_hello_gram",
+				"caption": "The reception desk of a small hotel in Oregon."
+			},
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Los saludos",
+					"head": [
+						{
+							"text": "cuándo",
+							"en": true
+						},
+						{
+							"text": "you say"
+						},
+						{
+							"text": "significa",
+							"en": true
+						}
+					],
+					"rows": [
+						[
+							"por la mañana",
+							"*Good morning*",
+							"buenos días"
+						],
+						[
+							"después del mediodía",
+							"*Good afternoon*",
+							"buenas tardes"
+						],
+						[
+							"al llegar, de noche",
+							"*Good evening*",
+							"buenas noches (al llegar)"
+						],
+						[
+							"al irte a dormir",
+							"*Good night*",
+							"buenas noches (al despedirte)"
+						],
+						[
+							"con cualquiera, a cualquier hora",
+							"*Hello* · *Hi*",
+							"hola"
+						],
+						[
+							"al irte",
+							"*Goodbye* · *Bye*",
+							"adiós · chao"
+						]
+					],
+					"note": "Se dicen «jelóu», «jai», «bai» y «gud morning». *Hi* y *Bye* son para amigos; *Hello* sirve para todos."
+				},
+				{
+					"kind": "table",
+					"title": "Preséntate",
+					"head": [
+						{
+							"text": "en español",
+							"en": true
+						},
+						{
+							"text": "you ask"
+						},
+						{
+							"text": "you answer"
+						}
+					],
+					"rows": [
+						[
+							"¿Cómo te llamas?",
+							"*What’s* your name?",
+							"*My name is* Ana. · *I’m* Ana."
+						],
+						[
+							"¿De dónde eres?",
+							"*Where* are you *from*?",
+							"*I’m from* Colombia."
+						],
+						[
+							"¿Cómo estás?",
+							"*How are you?*",
+							"*I’m fine*, thanks. And you?"
+						],
+						[
+							"Mucho gusto.",
+							"*Nice to meet you.*",
+							"*Nice to meet you, too.*"
+						]
+					],
+					"note": "No hay un «me llamo» literal: se dice *My name is…* o, más corto, *I’m…*. «Igualmente» es *too*, con dos o."
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "pairs",
+							"title": "Mr. y Ms.: señor y señora",
+							"note": "Siempre con el apellido, nunca con el nombre de pila.",
+							"rows": [
+								{
+									"a": "señor Lee",
+									"b": "Mr. Lee"
+								},
+								{
+									"a": "señora Grant",
+									"b": "Ms. Grant"
+								},
+								{
+									"a": "doctora Cruz",
+									"b": "Dr. Cruz"
+								}
+							]
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Good evening o Good night?",
+							"text": "En español «buenas noches» sirve para llegar y para irse. En inglés son dos: **Good evening** al llegar y **Good night** solo al despedirte. Y nunca *I call me Ana*: se dice *My name is Ana*."
+						}
+					]
+				}
+			],
+			"fact": "En Estados Unidos casi todos se llaman por el nombre de pila, también en el trabajo. A una profesora, un médico o un desconocido mayor se les dice *Ms.*, *Mr.* o *Dr.* con el apellido, hasta que ellos te dicen su nombre.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Llegas al hostal de noche: Good",
+						"options": [
+							"evening",
+							"night"
+						],
+						"after": "!",
+						"answer": "evening"
+					},
+					{
+						"before": "Te vas a dormir: Good",
+						"options": [
+							"evening",
+							"night"
+						],
+						"after": "!",
+						"answer": "night"
+					},
+					{
+						"before": "Hello! My",
+						"options": [
+							"name",
+							"call"
+						],
+						"after": "is Ana.",
+						"answer": "name"
+					},
+					{
+						"before": "Nice to meet you. – Nice to meet you,",
+						"options": [
+							"to",
+							"too"
+						],
+						"after": ".",
+						"answer": "too"
+					},
+					{
+						"before": "How are",
+						"options": [
+							"you",
+							"your"
+						],
+						"after": "? – I’m fine, thanks.",
+						"answer": "you"
+					},
+					{
+						"before": "Tu profesora se llama Eva Grant. Good morning, Ms.",
+						"options": [
+							"Eva",
+							"Grant"
+						],
+						"after": ".",
+						"answer": "Grant"
+					}
+				]
+			}
+		},
+		{
+			"heading": "I am, you are, he is",
+			"subheading": "Quién eres tú: los pronombres y el verbo to be",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Los pronombres y to be",
+					"head": [
+						{
+							"text": "en español",
+							"en": true
+						},
+						{
+							"text": "pronoun"
+						},
+						{
+							"text": "to be"
+						},
+						{
+							"text": "corto"
+						}
+					],
+					"rows": [
+						[
+							"yo",
+							"*I* «ai»",
+							"am",
+							"I’m"
+						],
+						[
+							"tú · usted",
+							"*you* «iu»",
+							"are",
+							"you’re"
+						],
+						[
+							"él",
+							"*he* «ji»",
+							"is",
+							"he’s"
+						],
+						[
+							"ella",
+							"*she* «shi»",
+							"is",
+							"she’s"
+						],
+						[
+							"una cosa",
+							"*it*",
+							"is",
+							"it’s"
+						],
+						[
+							"nosotros · Ana y yo",
+							"*we* «ui»",
+							"are",
+							"we’re"
+						],
+						[
+							"ustedes · tú y Tom",
+							"*you*",
+							"are",
+							"you’re"
+						],
+						[
+							"ellos, ellas · Tom y Ben",
+							"*they* «dei»",
+							"are",
+							"they’re"
+						]
+					],
+					"note": "Hay un solo *you* para «tú», «usted» y «ustedes». *I* siempre se escribe con mayúscula, también en medio de la frase."
+				},
+				{
+					"kind": "slots",
+					"title": "Quién, to be, qué",
+					"head": [
+						"quién",
+						"to be",
+						"quién o cómo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "am"
+								},
+								{
+									"de": "Ana."
+								}
+							],
+							"en": "Soy Ana."
+						},
+						{
+							"cells": [
+								{
+									"de": "He"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "a bus driver."
+								}
+							],
+							"en": "Él es conductor de autobús."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "from Colombia."
+								}
+							],
+							"en": "Ella es de Colombia."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "tired."
+								}
+							],
+							"en": "Estamos cansados."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "are"
+								},
+								{
+									"de": "friends."
+								}
+							],
+							"en": "Son amigos."
+						}
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "El sujeto no se omite",
+							"text": "En español «es cocinero» basta. En inglés no: *Is a cook* ✗ → **He is a cook** ✓. Sin sujeto no hay frase."
+						},
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Tengo hambre = I am hungry",
+							"text": "To be sirve para «ser», «estar» y también para «tener» hambre, sueño, frío o años: *I am hungry*, **nunca** *I have hunger*."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Respuesta corta",
+					"text": "*Are you tired?* → **Yes, I am.** Al final de la respuesta el verbo no se contrae: nunca *Yes, I’m*. La pregunta con *Are you…?* la estudiamos en el capítulo 3."
+				}
+			],
+			"fact": "En inglés *I* («yo») es la única palabra, aparte de los nombres, que se escribe siempre con mayúscula, incluso en medio de la frase.",
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Tom is a cook.",
+						"options": [
+							"He",
+							"She"
+						],
+						"after": "is from Ohio.",
+						"answer": "He"
+					},
+					{
+						"before": "Ana is from Colombia.",
+						"options": [
+							"It",
+							"She"
+						],
+						"after": "is tired.",
+						"answer": "She"
+					},
+					{
+						"before": "I",
+						"options": [
+							"am",
+							"is"
+						],
+						"after": "Ben.",
+						"answer": "am"
+					},
+					{
+						"before": "You",
+						"options": [
+							"am",
+							"are"
+						],
+						"after": "tired.",
+						"answer": "are"
+					},
+					{
+						"before": "Tom and Ben:",
+						"options": [
+							"They",
+							"He"
+						],
+						"after": "are friends.",
+						"answer": "They"
+					},
+					{
+						"before": "Ana and I are friends.",
+						"options": [
+							"They",
+							"We"
+						],
+						"after": "are from Colombia.",
+						"answer": "We"
+					}
+				]
+			}
+		}
+	],
+	"document": {
+		"photo": "b2en11_hello_doc",
+		"caption": "A guest check-in card from the Maple Street Hostel.",
+		"intro": "La tarjeta que Ana rellenó al llegar al hostal. *First name* es el nombre de pila y *last name*, el apellido; *country* es el país y *room*, la habitación. *Breakfast* es el desayuno. Lee la tarjeta y responde.",
+		"fact": "En un formulario de Estados Unidos el *First name* va primero y el *Last name* después. Si tienes dos apellidos, se suelen escribir juntos en *Last name*.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the card",
+				"instruction": "Busca cada dato en la tarjeta y escríbelo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Last name:",
+						"after": "",
+						"answer": "Morales"
+					},
+					{
+						"before": "Country:",
+						"after": "",
+						"answer": "Colombia"
+					},
+					{
+						"before": "Age:",
+						"after": "",
+						"answer": "27"
+					},
+					{
+						"before": "Room:",
+						"after": "",
+						"answer": "14"
+					},
+					{
+						"before": "Phone: 555-",
+						"after": "",
+						"answer": "0142"
+					}
+				]
+			},
+			{
+				"title": "First name or last name?",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "“Ana” is the",
+						"options": [
+							"first name",
+							"last name"
+						],
+						"after": ".",
+						"answer": "first name"
+					},
+					{
+						"before": "“Morales” is the",
+						"options": [
+							"first name",
+							"last name"
+						],
+						"after": ".",
+						"answer": "last name"
+					},
+					{
+						"before": "Ana is from",
+						"options": [
+							"Colombia",
+							"Brooklyn"
+						],
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "Breakfast is in the",
+						"options": [
+							"room",
+							"kitchen"
+						],
+						"after": ".",
+						"answer": "kitchen"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Hello and goodbye",
+			"instruction": "Une con una línea cada frase en inglés con lo que significa.",
+			"kind": "match",
+			"left": [
+				"Good morning.",
+				"Good evening.",
+				"Good night.",
+				"Hi!",
+				"Thank you.",
+				"You’re welcome."
+			],
+			"right": [
+				"De nada.",
+				"Gracias.",
+				"Hola (a un amigo).",
+				"Buenas noches (al llegar).",
+				"Buenos días.",
+				"Buenas noches (al irte a dormir)."
+			],
+			"answers": [
+				4,
+				3,
+				5,
+				2,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Hello or goodbye?",
+			"instruction": "Escribe cada saludo en su columna: los que se dicen al llegar y los que se dicen al irse.",
+			"kind": "sort",
+			"columns": [
+				"Al llegar",
+				"Al irse"
+			],
+			"words": [
+				"Hello",
+				"Good evening",
+				"Goodbye",
+				"Good night",
+				"Hi",
+				"Bye",
+				"Good morning",
+				"Good afternoon"
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"title": "In the hostel",
+			"instruction": "Escribe en cada etiqueta la palabra en inglés. No mires la página de palabras.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "bett",
+					"label": "",
+					"answer": "bed"
+				},
+				{
+					"image": "schluessel",
+					"label": "",
+					"answer": "key"
+				},
+				{
+					"image": "tuer",
+					"label": "",
+					"answer": "door"
+				},
+				{
+					"image": "rucksack",
+					"label": "",
+					"answer": "backpack"
+				},
+				{
+					"image": "kueche",
+					"label": "",
+					"answer": "kitchen"
+				},
+				{
+					"image": "bus",
+					"label": "",
+					"answer": "bus"
+				},
+				{
+					"image": "cpd_taxi",
+					"label": "",
+					"answer": "taxi"
+				},
+				{
+					"image": "fahrrad",
+					"label": "",
+					"answer": "bike"
+				}
+			]
+		},
+		{
+			"title": "am, is or are?",
+			"instruction": "Rodea la forma correcta de to be.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"am",
+						"are"
+					],
+					"after": "a cook.",
+					"answer": "am"
+				},
+				{
+					"before": "You",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "tired.",
+					"answer": "are"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "from Ohio.",
+					"answer": "is"
+				},
+				{
+					"before": "Ana",
+					"options": [
+						"am",
+						"is"
+					],
+					"after": "my friend.",
+					"answer": "is"
+				},
+				{
+					"before": "We",
+					"options": [
+						"are",
+						"is"
+					],
+					"after": "friends.",
+					"answer": "are"
+				},
+				{
+					"before": "They",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "hungry.",
+					"answer": "are"
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "a bus driver.",
+					"answer": "is"
+				},
+				{
+					"before": "Ana and Tom",
+					"options": [
+						"is",
+						"are"
+					],
+					"after": "friends.",
+					"answer": "are"
+				}
+			]
+		},
+		{
+			"title": "Who is it?",
+			"instruction": "Escribe el pronombre que falta: I, you, he, she, it, we o they.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "am from Colombia.",
+					"answer": "I"
+				},
+				{
+					"before": "Tom is a cook. ",
+					"after": "is my friend.",
+					"answer": "He"
+				},
+				{
+					"before": "Ana is tired. ",
+					"after": "is hungry too.",
+					"answer": "She"
+				},
+				{
+					"before": "Tom and Ben are friends. ",
+					"after": "are from Ohio.",
+					"answer": "They"
+				},
+				{
+					"before": "Ana and I are friends. ",
+					"after": "are from Colombia.",
+					"answer": "We"
+				},
+				{
+					"before": "The kitchen is great! ",
+					"after": "is big.",
+					"answer": "It"
+				},
+				{
+					"before": "Ana, ",
+					"after": "are tired. Good night!",
+					"answer": "you"
+				}
+			]
+		},
+		{
+			"title": "At the hostel",
+			"instruction": "Escucha la grabación del hostal y completa los datos del viajero. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"listen": true,
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The hostel is the",
+					"after": "Street Hostel.",
+					"answer": "Maple"
+				},
+				{
+					"before": "The guest is",
+					"after": "Mendez.",
+					"answer": "Carlos"
+				},
+				{
+					"before": "Mendez is spelled M-E-N-D-E-",
+					"after": ".",
+					"answer": "Z"
+				},
+				{
+					"before": "He is from",
+					"after": ", from Guadalajara.",
+					"answer": "Mexico"
+				},
+				{
+					"before": "He is",
+					"after": "years old.",
+					"answer": "22"
+				},
+				{
+					"before": "He is in room",
+					"after": ".",
+					"answer": "14"
+				},
+				{
+					"before": "Breakfast is at",
+					"after": "o’clock.",
+					"answer": "8"
+				},
+				{
+					"before": "His phone number is 555-",
+					"after": ".",
+					"answer": "0119"
+				}
+			]
+		},
+		{
+			"title": "Say it in English",
+			"instruction": "Escríbelo en inglés, sin contracciones: *I am*, no *I’m*.",
+			"kind": "write",
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Me llamo Ana.",
+					"answer": "My name is Ana."
+				},
+				{
+					"prompt": "Soy de Colombia.",
+					"answer": "I am from Colombia."
+				},
+				{
+					"prompt": "Tom es cocinero.",
+					"answer": "Tom is a cook."
+				},
+				{
+					"prompt": "Ben y Tom son amigos.",
+					"answer": "Ben and Tom are friends."
+				},
+				{
+					"prompt": "Tengo hambre.",
+					"answer": "I am hungry."
+				},
+				{
+					"prompt": "Buenas noches, Tom. (te vas a dormir)",
+					"answer": "Good night, Tom."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Feelings · cómo estás",
+				"items": [
+					{
+						"de": "tired",
+						"en": "cansado",
+						"eg": "Ana is *tired*."
+					},
+					{
+						"de": "hungry",
+						"en": "con hambre",
+						"eg": "Ben is *hungry*."
+					},
+					{
+						"de": "fine",
+						"en": "bien",
+						"eg": "I’m *fine*, thanks."
+					},
+					{
+						"de": "great",
+						"en": "genial",
+						"eg": "The kitchen is *great*!"
+					},
+					{
+						"de": "happy",
+						"en": "contento",
+						"eg": "We are *happy*."
+					},
+					{
+						"de": "nice",
+						"en": "simpático, agradable",
+						"eg": "Tom is *nice*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "and",
+						"en": "y",
+						"eg": "Ana *and* Tom are friends."
+					},
+					{
+						"de": "or",
+						"en": "o",
+						"eg": "Fourteen *or* forty?"
+					},
+					{
+						"de": "too",
+						"en": "también",
+						"eg": "I’m hungry *too*."
+					},
+					{
+						"de": "yes",
+						"en": "sí",
+						"eg": "*Yes*, I am."
+					},
+					{
+						"de": "no",
+						"en": "no",
+						"eg": "*No*, thank you."
+					},
+					{
+						"de": "here",
+						"en": "aquí",
+						"eg": "*Here* is your key."
+					},
+					{
+						"de": "my",
+						"en": "mi",
+						"eg": "*My* name is Ana."
+					},
+					{
+						"de": "your",
+						"en": "tu",
+						"eg": "What’s *your* name?"
+					},
+					{
+						"de": "this",
+						"en": "esto, este",
+						"eg": "*This* is the kitchen."
+					},
+					{
+						"de": "where",
+						"en": "dónde",
+						"eg": "*Where* are you from?"
+					}
+				]
+			},
+			{
+				"title": "Polite words · cortesía",
+				"items": [
+					{
+						"de": "welcome",
+						"en": "bienvenido",
+						"eg": "*Welcome* to the hostel!"
+					},
+					{
+						"de": "please",
+						"en": "por favor",
+						"eg": "A key, *please*."
+					},
+					{
+						"de": "thank you",
+						"en": "gracias",
+						"eg": "*Thank you*, Tom."
+					},
+					{
+						"de": "sorry",
+						"en": "perdón, lo siento",
+						"eg": "*Sorry*, Ana!"
+					},
+					{
+						"de": "goodbye",
+						"en": "adiós",
+						"eg": "*Goodbye*, Ben!"
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words in action",
+			"instruction": "Escribe la palabra que falta: tired · and · here · sorry · welcome · great.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "to the hostel!",
+					"answer": "Welcome"
+				},
+				{
+					"before": "Ana is",
+					"after": ". She is in bed.",
+					"answer": "tired"
+				},
+				{
+					"before": "Ana",
+					"after": "Tom are friends.",
+					"answer": "and"
+				},
+				{
+					"before": "",
+					"after": "is your key.",
+					"answer": "Here"
+				},
+				{
+					"before": "Tom: “Oh no! Your foot, Ana! ",
+					"after": "!”",
+					"answer": "Sorry"
+				},
+				{
+					"before": "The kitchen is",
+					"after": "!",
+					"answer": "great"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De las páginas de este capítulo. Escribe en inglés lo que dice cada línea.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "llave",
+					"answer": "key"
+				},
+				{
+					"prompt": "cocina",
+					"answer": "kitchen"
+				},
+				{
+					"prompt": "Buenos días.",
+					"answer": "Good morning."
+				},
+				{
+					"prompt": "Mucho gusto.",
+					"answer": "Nice to meet you."
+				},
+				{
+					"prompt": "¿Cómo te llamas?",
+					"answer": "What’s your name?"
+				},
+				{
+					"prompt": "¿De dónde eres?",
+					"answer": "Where are you from?"
+				},
+				{
+					"prompt": "Tom es cocinero. ___ es mi amigo. (él)",
+					"answer": "He"
+				},
+				{
+					"prompt": "Ana y yo somos amigas: ___ somos amigas. (nosotras)",
+					"answer": "We"
+				}
+			]
+		},
+		"write": {
+			"title": "Who are you?",
+			"intro": "Lee cómo se presenta Ana. Después escribe tu propia presentación: tu nombre, de dónde eres y cómo estás. Cinco líneas bastan.",
+			"model": {
+				"by": "Ana, at the hostel",
+				"de": "Hello! My name is Ana.\nI’m from Colombia.\nI’m tired and I’m hungry.\nTom is a cook. He is my friend.\nGood night!",
+				"en": "¡Hola! Me llamo Ana. · Soy de Colombia. · Estoy cansada y tengo hambre. · Tom es cocinero. Es mi amigo. · ¡Buenas noches!"
+			},
+			"task": {
+				"title": "Your turn",
+				"instruction": "Cinco frases sobre ti.",
+				"kind": "gaps",
+				"note": "Tu propio texto: compáralo con los tres puntos de debajo.",
+				"model": "Hello! My name is Eva. I’m from Peru. I’m happy. Ben is my friend. Good night!",
+				"items": [
+					{
+						"before": "Hello! My name is",
+						"after": "."
+					},
+					{
+						"before": "I’m from",
+						"after": "."
+					},
+					{
+						"before": "I’m",
+						"after": "."
+					},
+					{
+						"before": "",
+						"after": "is my friend."
+					},
+					{
+						"before": "Good",
+						"after": "!"
+					}
+				]
+			},
+			"checklist": [
+				"Cada frase empieza con mayúscula, y *I* siempre va con mayúscula.",
+				"Cada frase tiene sujeto: *I’m*, *He is*, *Tom is*.",
+				"*Good night* es para despedirte; para llegar de noche, *Good evening*."
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y preséntate a la tutora: tu nombre, de dónde eres y cómo estás. Ella te hace las mismas preguntas con otras palabras. Tres minutos."
+	},
+	"listen": {
+		"intro": "El check-in de Carlos en el hostal Maple Street. Escúchalo una vez para saber quién habla y otra vez para atrapar un dato cada vez. Después, haz el ejercicio 6 con los ojos cerrados."
+	},
+	"canDo": [
+		"Puedo saludar y despedirme en inglés, según la hora del día.",
+		"Puedo presentarme: mi nombre, de dónde soy y cómo estoy.",
+		"Puedo usar *I am*, *you are* y *he is* con el pronombre correcto.",
+		"Puedo leer una tarjeta de registro de un hostal."
+	]
+}

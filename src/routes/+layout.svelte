@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { afterNavigate, beforeNavigate, goto, onNavigate, replaceState } from '$app/navigation';
-	import { hasTwin, pathLang, withLang } from '$lib/i18n/paths';
+	import { hasTwin, onlyLang, pathLang, stripLang, withLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
 	import { cubicOut } from 'svelte/easing';
 	import { fade } from 'svelte/transition';
@@ -21,7 +21,7 @@
 	import ReleaseBanner from '$lib/components/ReleaseBanner.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
 	import { onMount } from 'svelte';
-	import { lang, startLang } from '$lib/i18n/lang.svelte';
+	import { lang, setLang, startLang } from '$lib/i18n/lang.svelte';
 	import { routeOpenAsIs, routeTranslated } from '$lib/i18n/available';
 	import { t } from '$lib/i18n/t';
 	import { loadOverlay } from '$lib/i18n/content.svelte';
@@ -59,9 +59,19 @@
 	// then says the language, and a shared link opens in it. The back button
 	// is left alone.
 	beforeNavigate((nav) => {
-		const l = lang.local;
 		const to = nav.to?.url;
-		if (!l || !to || nav.type === 'popstate' || nav.type === 'leave' || to.origin !== location.origin) return;
+		if (!to || nav.type === 'leave' || to.origin !== location.origin) return;
+		// The English course is read in Spanish: going in turns the site Spanish.
+		const only = onlyLang(to.pathname);
+		if (only) {
+			if (lang.current !== only) setLang(only);
+			if (pathLang(to.pathname) === only || nav.type === 'popstate') return;
+			nav.cancel();
+			void goto(withLang(only, stripLang(to.pathname)) + to.search + to.hash);
+			return;
+		}
+		const l = lang.local;
+		if (!l || nav.type === 'popstate') return;
 		if (pathLang(to.pathname) || !hasTwin(to.pathname)) return;
 		nav.cancel();
 		void goto(withLang(l, to.pathname) + to.search + to.hash);

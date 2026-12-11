@@ -17,7 +17,7 @@
 
 import { browser } from '$app/environment';
 import { tick } from 'svelte';
-import { pathLang } from './paths';
+import { onlyLang, pathLang } from './paths';
 
 export type UiLang = 'en' | 'tr' | 'ar' | 'uk' | 'fr' | 'es';
 /** A second language: part of the site, A1–A2, translated by overlay. */
@@ -86,6 +86,9 @@ function stored(): UiLang | null {
  * a saved choice, then the first of the browser's languages the site speaks.
  */
 export function pickLang(search: string, saved: UiLang | null, browserLangs: readonly string[], pathname = '/'): UiLang {
+	// A page written in one language (the English course, in Spanish) decides.
+	const only = onlyLang(pathname);
+	if (only) return only;
 	const prefixed = pathLang(pathname);
 	if (prefixed) return prefixed;
 	const asked = new URLSearchParams(search).get('lang');

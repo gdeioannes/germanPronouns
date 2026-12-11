@@ -1,0 +1,1502 @@
+{
+	"id": "me",
+	"n": 12,
+	"title": "This is me",
+	"subtitle": "Am, have o do: los tres ayudantes del nivel, el mapa de la frase y una postal sobre ti",
+	"world": "Pike Place Market, Seattle",
+	"accent": "blue",
+	"quiz": "en_a1_1_text_sofia",
+	"listenQuiz": "en_a1_1_listen_routines",
+	"speakQuiz": "en_a1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "The word deck",
+				"note": "Las tarjetas de palabras del nivel: la fruta, el puesto y la postal."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_a1_1_read_pike",
+				"for": "Pike Place Market",
+				"note": "Un texto corto sobre el mismo mercado. Léelo y contesta las preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_a1_1_text_sofia",
+				"for": "Sofia's new city",
+				"note": "Un texto con quince huecos: elige am, have o do en cada frase, como en la página."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_a1_1_present_negative",
+				"for": "Don't and doesn't",
+				"note": "La frase negativa con do y does, y su pregunta."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_a1_1_write_profile",
+				"for": "Your profile",
+				"note": "Escribe unas líneas sobre ti, como la postal de Ana."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_a1_1_text_sofia",
+				"for": "Exercises 1 to 3 · am, have or do?",
+				"note": "El texto de Sofia con corrección al momento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_a1_1_listen_routines",
+				"for": "Exercise 6 · At the bus stop",
+				"note": "La grabación de la tarea 6: dos vecinos hablan de su día en la parada del autobús."
+			},
+			{
+				"quiz": "en_a1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA: preséntate, di qué tienes y haz dos preguntas."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_a1_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha frases cortas del nivel y escríbelas."
+			},
+			{
+				"quiz": "en_a1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel: mira la palabra, di el significado y pasa a la siguiente."
+			}
+		]
+	},
+	"words": {
+		"intro": "Treinta y tres palabras para un mercado y una postal: la fruta, el puesto y las cosas de uno mismo. Tapa el español, di cada palabra en voz alta y pasa la página. Las palabras de la foto están sobre la foto.",
+		"groups": [
+			{
+				"title": "Fruit and vegetables · fruta y verdura",
+				"items": [
+					{
+						"de": "banana",
+						"en": "plátano, banana",
+						"image": "banane"
+					},
+					{
+						"de": "pear",
+						"en": "pera",
+						"image": "birne"
+					},
+					{
+						"de": "strawberry",
+						"pl": "strawberries",
+						"en": "fresa",
+						"image": "erdbeere"
+					},
+					{
+						"de": "cherry",
+						"pl": "cherries",
+						"en": "cereza",
+						"image": "kirsche"
+					},
+					{
+						"de": "lemon",
+						"en": "limón",
+						"image": "zitrone"
+					},
+					{
+						"de": "tomato",
+						"pl": "tomatoes",
+						"en": "tomate, jitomate",
+						"image": "tomate"
+					},
+					{
+						"de": "carrot",
+						"en": "zanahoria",
+						"image": "karotte"
+					},
+					{
+						"de": "cucumber",
+						"en": "pepino",
+						"image": "gurke"
+					},
+					{
+						"de": "onion",
+						"en": "cebolla",
+						"image": "zwiebel"
+					},
+					{
+						"de": "fruit",
+						"en": "fruta",
+						"image": "cpd_obst"
+					},
+					{
+						"de": "vegetable",
+						"en": "verdura",
+						"image": "gemuese"
+					}
+				]
+			},
+			{
+				"title": "At the stall · en el puesto",
+				"items": [
+					{
+						"de": "stall",
+						"en": "puesto",
+						"image": "marktstand"
+					},
+					{
+						"de": "market",
+						"en": "mercado",
+						"image": "bk_markt"
+					},
+					{
+						"de": "seller",
+						"en": "vendedor, vendedora",
+						"image": "verkaeufer"
+					},
+					{
+						"de": "customer",
+						"en": "cliente",
+						"image": "kunde"
+					},
+					{
+						"de": "scale",
+						"en": "balanza, báscula",
+						"image": "cpd_waage"
+					},
+					{
+						"de": "pound",
+						"en": "libra (450 g)",
+						"image": "pfund"
+					},
+					{
+						"de": "dozen",
+						"en": "docena"
+					}
+				]
+			},
+			{
+				"title": "About me · sobre mí",
+				"items": [
+					{
+						"de": "postcard",
+						"en": "postal, tarjeta postal",
+						"image": "enb_postcard"
+					},
+					{
+						"de": "stamp",
+						"en": "estampilla, timbre postal",
+						"image": "enb_stamp"
+					},
+					{
+						"de": "envelope",
+						"en": "sobre",
+						"image": "cpd_umschlag"
+					},
+					{
+						"de": "message",
+						"en": "mensaje",
+						"image": "nachricht"
+					},
+					{
+						"de": "birthday",
+						"en": "cumpleaños",
+						"image": "geburtstag"
+					},
+					{
+						"de": "age",
+						"en": "edad"
+					},
+					{
+						"de": "hobby",
+						"pl": "hobbies",
+						"en": "pasatiempo",
+						"image": "hobby"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I am hungry. I am thirsty.",
+				"en": "Tengo hambre. Tengo sed. (en inglés: to be)"
+			},
+			{
+				"de": "I am thirty years old.",
+				"en": "Tengo treinta años. (to be, no have)"
+			},
+			{
+				"de": "I have a brother and a sister.",
+				"en": "Tengo un hermano y una hermana. (have)"
+			},
+			{
+				"de": "Do you have a car? · No, I don't.",
+				"en": "¿Tienes un carro? · No."
+			},
+			{
+				"de": "Does she work here? · Yes, she does.",
+				"en": "¿Trabaja ella aquí? · Sí."
+			},
+			{
+				"de": "He doesn't live here.",
+				"en": "Él no vive aquí."
+			},
+			{
+				"de": "Can I have a pound of cherries, please?",
+				"en": "¿Me da una libra de cerezas, por favor?"
+			},
+			{
+				"de": "The apples are two dollars a pound.",
+				"en": "Las manzanas cuestan dos dólares la libra."
+			},
+			{
+				"de": "A dozen oranges, please.",
+				"en": "Una docena de naranjas, por favor."
+			},
+			{
+				"de": "Is that all? · Yes, thank you.",
+				"en": "¿Algo más? · No, gracias."
+			},
+			{
+				"de": "This is me!",
+				"en": "¡Este soy yo!"
+			},
+			{
+				"de": "Dear Mom, … Love, Ana",
+				"en": "Querida mamá, … Con cariño, Ana"
+			},
+			{
+				"de": "Do you like my postcard?",
+				"en": "¿Te gusta mi postal?"
+			}
+		],
+		"more": "Also at the market · también en el mercado"
+	},
+	"opener": {
+		"photo": "b2en11_me_opener",
+		"caption": "A fruit stall at Pike Place Market: red apples, oranges and grapes.",
+		"questions": [
+			"What color are the oranges?",
+			"Are the grapes green or red?",
+			"Is there a price on the signs?"
+		],
+		"fact": "La foto es de un puesto de fruta en Pike Place Market, el mercado público de Seattle, que abrió en 1907 y sigue abierto. En los carteles de un puesto se anotan a mano el nombre de la fruta y el precio: aquí, por caja o por libra.",
+		"en": {
+			"caption": "Un puesto de fruta en Pike Place Market: manzanas rojas, naranjas y uvas.",
+			"questions": [
+				"¿De qué color son las naranjas?",
+				"¿Las uvas son verdes o rojas?",
+				"¿Hay un precio en los carteles?"
+			]
+		},
+		"labels": [
+			{
+				"de": "grapes",
+				"x": 42,
+				"y": 25,
+				"en": "uvas"
+			},
+			{
+				"de": "price tag",
+				"x": 50,
+				"y": 46,
+				"en": "etiqueta del precio"
+			},
+			{
+				"de": "fig",
+				"x": 44,
+				"y": 50.5,
+				"en": "higo"
+			},
+			{
+				"de": "raspberry",
+				"x": 17,
+				"y": 53,
+				"en": "frambuesa"
+			},
+			{
+				"de": "green apple",
+				"x": 36,
+				"y": 38,
+				"en": "manzana verde"
+			},
+			{
+				"de": "orange",
+				"x": 62,
+				"y": 51,
+				"en": "naranja"
+			},
+			{
+				"de": "apple",
+				"x": 60,
+				"y": 63,
+				"en": "manzana",
+				"image": "apfel"
+			},
+			{
+				"de": "crate",
+				"x": 8,
+				"y": 88,
+				"en": "cajón, caja de madera o plástico",
+				"image": "kiste"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ana at the market",
+		"intro": "Ana, Ben y Tom pasean por Pike Place Market, en Seattle. Ana tiene hambre y compra fruta en un puesto. El vendedor le hace preguntas, y ella cuenta quién es. Al final escribe una postal para su mamá.",
+		"photos": [
+			{
+				"photo": "b2en11_me_read1",
+				"caption": "Flowers for sale at the market: yellow, pink and red."
+			},
+			{
+				"photo": "b2en11_me_read2",
+				"caption": "The big wheel next to the water in Seattle."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "This is Pike Place Market, Ana. Look! There are apples, oranges and grapes!"
+			},
+			{
+				"who": "Ana",
+				"de": "It is big! And I am hungry."
+			},
+			{
+				"who": "Mr. Rossi",
+				"de": "Good morning! The apples are two dollars a pound. The cherries are five dollars a pound."
+			},
+			{
+				"who": "Ana",
+				"de": "Can I have a pound of cherries, please?"
+			},
+			{
+				"who": "Mr. Rossi",
+				"de": "Here you are. Is that all? Are you from Seattle?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, I am not. I am from Colombia."
+			},
+			{
+				"who": "Mr. Rossi",
+				"de": "Colombia! Do you like Seattle?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I do. I live in a house with two friends. I have a small room, but I don't have a car."
+			},
+			{
+				"who": "Mr. Rossi",
+				"de": "Are you a student?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, I am. I speak English every day."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, look! There are postcards. A postcard is one dollar."
+			},
+			{
+				"who": "Ana",
+				"de": "A postcard for my mother! Mr. Rossi, do you have a pen?"
+			},
+			{
+				"who": "Mr. Rossi",
+				"de": "Yes, I do. Here you are."
+			},
+			{
+				"who": "Ben",
+				"de": "Does your mother like cherries?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, she does. Where is the bag?"
+			},
+			{
+				"who": "Tom",
+				"de": "I have the bag. Sorry, Ana. It is empty."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom! Five dollars!"
+			},
+			{
+				"who": "Tom",
+				"de": "This is me, Ana. I am hungry, too!"
+			}
+		],
+		"en": "Ben: Este es Pike Place Market, Ana. ¡Mira! ¡Hay manzanas, naranjas y uvas! · Ana: ¡Es grande! Y tengo hambre. · Mr. Rossi: ¡Buenos días! Las manzanas cuestan dos dólares la libra. Las cerezas, cinco dólares la libra. · Ana: ¿Me da una libra de cerezas, por favor? · Mr. Rossi: Aquí tiene. ¿Algo más? ¿Es usted de Seattle? · Ana: No. Soy de Colombia. · Mr. Rossi: ¡Colombia! ¿Le gusta Seattle? · Ana: Sí. Vivo en una casa con dos amigos. Tengo un cuarto pequeño, pero no tengo carro. · Mr. Rossi: ¿Es estudiante? · Ana: Sí. Hablo inglés todos los días. · Tom: ¡Ana, mira! Hay postales. Una postal cuesta un dólar. · Ana: ¡Una postal para mi mamá! Señor Rossi, ¿tiene un bolígrafo? · Mr. Rossi: Sí. Aquí tiene. · Ben: ¿Le gustan las cerezas a tu mamá? · Ana: Sí. ¿Dónde está la bolsa? · Tom: Yo tengo la bolsa. Perdón, Ana. Está vacía. · Ana: ¡Tom! ¡Cinco dólares! · Tom: Este soy yo, Ana. ¡Yo también tengo hambre!",
+		"fact": "En Estados Unidos la fruta se vende por libra (*pound*, abreviada *lb*): una libra son unos 450 gramos. Los precios del puesto dicen, por ejemplo, *$5 a pound*.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana is",
+						"options": [
+							"hungry",
+							"thirsty"
+						],
+						"after": ".",
+						"answer": "hungry"
+					},
+					{
+						"before": "The cherries are five dollars",
+						"options": [
+							"a pound",
+							"a dozen"
+						],
+						"after": ".",
+						"answer": "a pound"
+					},
+					{
+						"before": "Ana is from",
+						"options": [
+							"Seattle",
+							"Colombia"
+						],
+						"after": ".",
+						"answer": "Colombia"
+					},
+					{
+						"before": "Ana",
+						"options": [
+							"has",
+							"doesn't have"
+						],
+						"after": "a car.",
+						"answer": "doesn't have"
+					},
+					{
+						"before": "A postcard is",
+						"options": [
+							"one dollar",
+							"five dollars"
+						],
+						"after": ".",
+						"answer": "one dollar"
+					}
+				]
+			},
+			{
+				"title": "Who? What?",
+				"instruction": "Escribe la palabra que falta.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Ana has a pound of",
+						"answer": "cherries"
+					},
+					{
+						"prompt": "Ana lives in a house with two",
+						"answer": "friends"
+					},
+					{
+						"prompt": "The postcard is for Ana's",
+						"answer": "mother"
+					},
+					{
+						"prompt": "Tom has the",
+						"answer": "bag"
+					},
+					{
+						"prompt": "The bag is",
+						"answer": "empty"
+					}
+				],
+				"notGerman": true
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Am, have or do?",
+			"subheading": "Los tres ayudantes del nivel: to be, have y do",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The three helpers · los tres ayudantes",
+					"head": [
+						{
+							"text": "ayudante"
+						},
+						{
+							"text": "para qué"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"*am / is / are*",
+							"quién eres, cómo estás, dónde estás",
+							"*I am hungry. Tom is a cook.*"
+						],
+						[
+							"*have / has*",
+							"lo que tienes: cosas, familia",
+							"*I have a brother. Ana has a bag.*"
+						],
+						[
+							"*do / does*",
+							"preguntas y negaciones con otros verbos",
+							"*Do you like cherries? She doesn't live here.*"
+						]
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Who + helper · quién + ayudante",
+					"note": "Solo he, she, it cambian: has y does.",
+					"head": [
+						{
+							"text": "who"
+						},
+						{
+							"text": "be"
+						},
+						{
+							"text": "have"
+						},
+						{
+							"text": "do"
+						}
+					],
+					"rows": [
+						[
+							"*I*",
+							"am",
+							"have",
+							"do"
+						],
+						[
+							"*you*",
+							"are",
+							"have",
+							"do"
+						],
+						[
+							"*he, she, it*",
+							"is",
+							"has",
+							"does"
+						],
+						[
+							"*we, you, they*",
+							"are",
+							"have",
+							"do"
+						]
+					]
+				},
+				{
+					"kind": "columns",
+					"blocks": [
+						{
+							"kind": "box",
+							"tone": "watch",
+							"title": "Tener no siempre es have",
+							"text": "En español *tener* hace tres trabajos. Con hambre, sed y la edad, el inglés usa **to be**: *I am hungry*, *I am thirty*. Solo las cosas y las personas que tienes llevan **have**. Y *I have thirty years* ✗."
+						},
+						{
+							"kind": "pairs",
+							"title": "Tener · in English",
+							"note": "Una palabra en español, dos en inglés.",
+							"rows": [
+								{
+									"a": "I am hungry.",
+									"b": "Tengo hambre."
+								},
+								{
+									"a": "I am thirsty.",
+									"b": "Tengo sed."
+								},
+								{
+									"a": "I am thirty years old.",
+									"b": "Tengo treinta años."
+								},
+								{
+									"a": "I have a brother.",
+									"b": "Tengo un hermano."
+								}
+							]
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"am",
+							"have"
+						],
+						"after": "thirsty.",
+						"answer": "am"
+					},
+					{
+						"before": "Ana",
+						"options": [
+							"is",
+							"has"
+						],
+						"after": "two sisters.",
+						"answer": "has"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"is",
+							"has"
+						],
+						"after": "a cook.",
+						"answer": "is"
+					},
+					{
+						"before": "We",
+						"options": [
+							"are",
+							"have"
+						],
+						"after": "a small garden.",
+						"answer": "have"
+					},
+					{
+						"before": "They",
+						"options": [
+							"are",
+							"have"
+						],
+						"after": "at the market.",
+						"answer": "are"
+					},
+					{
+						"before": "She",
+						"options": [
+							"do",
+							"does"
+						],
+						"after": "not live here.",
+						"answer": "does"
+					}
+				]
+			},
+			"fact": "Do también es un verbo con significado propio: *I do my homework* («hago mi tarea»). Como ayudante, en cambio, no se traduce: solo ayuda a hacer la pregunta o la negación."
+		},
+		{
+			"heading": "The sentence map",
+			"subheading": "Afirmación, negación y pregunta: tres formas para cada ayudante",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Statement, not, question · el mapa",
+					"note": "To be hace la pregunta solo. Have y los otros verbos piden do o does.",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "to be"
+						},
+						{
+							"text": "have"
+						},
+						{
+							"text": "otro verbo"
+						}
+					],
+					"rows": [
+						[
+							"*statement*",
+							"Ana is hungry.",
+							"Ana has a bag.",
+							"Ana works here."
+						],
+						[
+							"*not*",
+							"Ana is not hungry.",
+							"Ana doesn't have a bag.",
+							"Ana doesn't work here."
+						],
+						[
+							"*question*",
+							"Is Ana hungry?",
+							"Does Ana have a bag?",
+							"Does Ana work here?"
+						],
+						[
+							"*short answer*",
+							"Yes, she is.",
+							"Yes, she does.",
+							"Yes, she does."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Después de does, el verbo va sin -s",
+					"text": "*Does Ana have a bag?* Sí. *Does Ana has a bag?* ✗. Y *doesn't have*, no *haven't*: en inglés americano se dice **I don't have a car**."
+				},
+				{
+					"kind": "slots",
+					"title": "Question order · el orden de la pregunta",
+					"note": "Primero la palabra de pregunta, luego el ayudante, luego quién, y al final el verbo.",
+					"head": [
+						"palabra de pregunta",
+						"ayudante",
+						"quién",
+						"verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Where"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "live?"
+								}
+							],
+							"en": "¿Dónde vives?"
+						},
+						{
+							"cells": [
+								{
+									"de": "What"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "Ana"
+								},
+								{
+									"de": "have?"
+								}
+							],
+							"en": "¿Qué tiene Ana?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Why"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "they"
+								},
+								{
+									"de": "cook?"
+								}
+							],
+							"en": "¿Por qué cocinan?"
+						}
+					]
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Do",
+							"Does"
+						],
+						"after": "Ana have a bag?",
+						"answer": "Does"
+					},
+					{
+						"before": "",
+						"options": [
+							"Is",
+							"Does"
+						],
+						"after": "Tom a cook?",
+						"answer": "Is"
+					},
+					{
+						"before": "We",
+						"options": [
+							"don't",
+							"aren't"
+						],
+						"after": "have a car.",
+						"answer": "don't"
+					},
+					{
+						"before": "Does she",
+						"options": [
+							"work",
+							"works"
+						],
+						"after": "here?",
+						"answer": "work"
+					},
+					{
+						"before": "Where",
+						"options": [
+							"do",
+							"are"
+						],
+						"after": "you live?",
+						"answer": "do"
+					},
+					{
+						"before": "Yes, she",
+						"options": [
+							"does",
+							"is"
+						],
+						"after": ". (Does she live here?)",
+						"answer": "does"
+					}
+				]
+			},
+			"fact": "Una pregunta de sí o no siempre empieza con el ayudante: *Is …?*, *Do …?*, *Does …?* Y la respuesta corta repite ese mismo ayudante: *Yes, I am. Yes, I do. No, he doesn't.*"
+		}
+	],
+	"document": {
+		"photo": "b2en11_me_doc",
+		"caption": "A postcard",
+		"intro": "Una postal tiene dos mitades: a la izquierda el mensaje, y a la derecha el nombre y la dirección de quien la recibe. Empieza con *Dear* («querida»), termina con *Love* («con cariño») y la firma. Esta postal es de Ana a su mamá. *Street* en una dirección es la calle.",
+		"fact": "La postal cuesta un dólar en el puesto, y el sello también cuesta. Fíjate en el orden de la dirección en Estados Unidos: nombre, calle, ciudad y país, cada cosa en una línea.",
+		"tasks": [
+			{
+				"title": "Read the postcard",
+				"instruction": "Mira la postal y escribe la palabra que falta.",
+				"kind": "write",
+				"cols": 1,
+				"items": [
+					{
+						"prompt": "Ana is at",
+						"answer": "Pike Place Market"
+					},
+					{
+						"prompt": "The postcard is for",
+						"answer": "Marta"
+					},
+					{
+						"prompt": "Tom is a",
+						"answer": "cook"
+					},
+					{
+						"prompt": "Ben is a bus",
+						"answer": "driver"
+					},
+					{
+						"prompt": "Ana has two good",
+						"answer": "friends"
+					}
+				],
+				"notGerman": true
+			},
+			{
+				"title": "What does the postcard say?",
+				"instruction": "Rodea lo que dice la postal.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana is a",
+						"options": [
+							"student",
+							"cook"
+						],
+						"after": ".",
+						"answer": "student"
+					},
+					{
+						"before": "Ana",
+						"options": [
+							"has",
+							"doesn't have"
+						],
+						"after": "a car.",
+						"answer": "doesn't have"
+					},
+					{
+						"before": "The market is",
+						"options": [
+							"big",
+							"small"
+						],
+						"after": ".",
+						"answer": "big"
+					},
+					{
+						"before": "Ana's mother lives in",
+						"options": [
+							"Bogotá",
+							"Seattle"
+						],
+						"after": ".",
+						"answer": "Bogotá"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "apfel",
+					"label": "",
+					"answer": "an apple"
+				},
+				{
+					"image": "banane",
+					"label": "",
+					"answer": "a banana"
+				},
+				{
+					"image": "birne",
+					"label": "",
+					"answer": "a pear"
+				},
+				{
+					"image": "zitrone",
+					"label": "",
+					"answer": "a lemon"
+				},
+				{
+					"image": "zwiebel",
+					"label": "",
+					"answer": "an onion"
+				},
+				{
+					"image": "gurke",
+					"label": "",
+					"answer": "a cucumber"
+				},
+				{
+					"image": "cpd_waage",
+					"label": "",
+					"answer": "a scale"
+				},
+				{
+					"image": "cpd_umschlag",
+					"label": "",
+					"answer": "an envelope"
+				}
+			]
+		},
+		{
+			"title": "Am, have or do?",
+			"instruction": "Rodea la palabra correcta en cada frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"am",
+						"have"
+					],
+					"after": "hungry.",
+					"answer": "am"
+				},
+				{
+					"before": "Ana",
+					"options": [
+						"is",
+						"has"
+					],
+					"after": "a brother.",
+					"answer": "has"
+				},
+				{
+					"before": "",
+					"options": [
+						"Do",
+						"Are"
+					],
+					"after": "you like cherries?",
+					"answer": "Do"
+				},
+				{
+					"before": "They",
+					"options": [
+						"are",
+						"have"
+					],
+					"after": "a small house.",
+					"answer": "have"
+				},
+				{
+					"before": "",
+					"options": [
+						"Does",
+						"Is"
+					],
+					"after": "she live here?",
+					"answer": "Does"
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"is",
+						"has"
+					],
+					"after": "a cook.",
+					"answer": "is"
+				},
+				{
+					"before": "We",
+					"options": [
+						"don't",
+						"aren't"
+					],
+					"after": "have a car.",
+					"answer": "don't"
+				},
+				{
+					"before": "",
+					"options": [
+						"Are",
+						"Do"
+					],
+					"after": "you from Colombia?",
+					"answer": "Are"
+				}
+			]
+		},
+		{
+			"title": "Which helper?",
+			"instruction": "Escribe cada frase en la columna del ayudante que usa en inglés.",
+			"kind": "sort",
+			"columns": [
+				"am / is / are",
+				"have / has",
+				"do / does"
+			],
+			"words": [
+				"Tengo sed.",
+				"Tengo una cámara.",
+				"¿Vives aquí?",
+				"¿Eres de Colombia?",
+				"Ella tiene dos hijos.",
+				"Él no vive aquí.",
+				"Estoy cansado.",
+				"No trabaja aquí."
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				0,
+				1,
+				2,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Make a question",
+			"instruction": "Escribe cada frase como pregunta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Ana has a car.",
+					"answer": "Does Ana have a car?"
+				},
+				{
+					"prompt": "You like cherries.",
+					"answer": "Do you like cherries?"
+				},
+				{
+					"prompt": "Tom is a cook.",
+					"answer": "Is Tom a cook?"
+				},
+				{
+					"prompt": "Ben drives a bus.",
+					"answer": "Does Ben drive a bus?"
+				},
+				{
+					"prompt": "They have a cat.",
+					"answer": "Do they have a cat?"
+				},
+				{
+					"prompt": "She is from Colombia.",
+					"answer": "Is she from Colombia?"
+				}
+			]
+		},
+		{
+			"title": "Make it negative",
+			"instruction": "Escribe cada frase en negativo, con *not* o con *don't* y *doesn't*.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I am hungry.",
+					"answer": "I am not hungry."
+				},
+				{
+					"prompt": "Tom has a dog.",
+					"answer": "Tom doesn't have a dog."
+				},
+				{
+					"prompt": "We live here.",
+					"answer": "We don't live here."
+				},
+				{
+					"prompt": "She is a cook.",
+					"answer": "She is not a cook."
+				},
+				{
+					"prompt": "Ben drives a car.",
+					"answer": "Ben doesn't drive a car."
+				}
+			]
+		},
+		{
+			"title": "At the bus stop",
+			"instruction": "Escucha la grabación del código: son dos vecinos, Nina y otro Omar (un maestro, no el compañero de Ana). Escribe cada dato: una hora, un número o una palabra. ¿No tienes el celular a mano? Lee las respuestas de la clave una vez, tápalas y escribe de memoria.",
+			"kind": "write",
+			"cols": 1,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "It is ... at the bus stop",
+					"answer": "six o'clock"
+				},
+				{
+					"prompt": "the street of the bakery",
+					"answer": "Fifth"
+				},
+				{
+					"prompt": "Nina starts work at",
+					"answer": "seven"
+				},
+				{
+					"prompt": "Nina's husband finishes work at",
+					"answer": "seven"
+				},
+				{
+					"prompt": "the children start school at",
+					"answer": "eight"
+				},
+				{
+					"prompt": "Omar starts work at",
+					"answer": "eight"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"items": [
+				{
+					"prompt": "I have twenty-five years.",
+					"answer": "I am twenty-five years old."
+				},
+				{
+					"prompt": "She have a brother.",
+					"answer": "She has a brother."
+				},
+				{
+					"prompt": "Do you are hungry?",
+					"answer": "Are you hungry?"
+				},
+				{
+					"prompt": "Tom doesn't has a car.",
+					"answer": "Tom doesn't have a car."
+				},
+				{
+					"prompt": "Ana is have a bag.",
+					"answer": "Ana has a bag."
+				},
+				{
+					"prompt": "Does he works here?",
+					"answer": "Does he work here?"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "buy",
+						"en": "comprar",
+						"eg": "I *buy* a pound of cherries."
+					},
+					{
+						"de": "sell",
+						"en": "vender",
+						"eg": "Mr. Rossi *sells* fruit."
+					},
+					{
+						"de": "try",
+						"en": "probar, intentar",
+						"eg": "Please *try* a cherry!"
+					},
+					{
+						"de": "choose",
+						"en": "elegir",
+						"eg": "Ana *chooses* three apples."
+					},
+					{
+						"de": "send",
+						"en": "enviar, mandar",
+						"eg": "I *send* a postcard to my mother."
+					},
+					{
+						"de": "carry",
+						"en": "llevar, cargar",
+						"eg": "Ben *carries* the bag."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "sour",
+						"en": "agrio",
+						"eg": "Lemons are *sour*."
+					},
+					{
+						"de": "juicy",
+						"en": "jugoso",
+						"eg": "The orange is very *juicy*."
+					},
+					{
+						"de": "ripe",
+						"en": "maduro",
+						"eg": "The pear is *ripe*."
+					},
+					{
+						"de": "local",
+						"en": "local",
+						"eg": "The apples are *local*."
+					},
+					{
+						"de": "colorful",
+						"en": "lleno de color",
+						"eg": "The market is *colorful*."
+					},
+					{
+						"de": "crowded",
+						"en": "lleno de gente",
+						"eg": "The market is *crowded*."
+					}
+				]
+			},
+			{
+				"title": "Useful words · palabras útiles",
+				"items": [
+					{
+						"de": "Dear …",
+						"en": "Querido, querida …",
+						"eg": "*Dear Mom,* is how the postcard starts."
+					},
+					{
+						"de": "Love,",
+						"en": "con cariño (al final)",
+						"eg": "*Love, Ana* ends the postcard."
+					},
+					{
+						"de": "a pound of",
+						"en": "una libra de",
+						"eg": "I'd like *a pound of* cherries."
+					},
+					{
+						"de": "a bag of",
+						"en": "una bolsa de",
+						"eg": "I'd like *a bag of* apples."
+					},
+					{
+						"de": "by the way",
+						"en": "por cierto",
+						"eg": "*By the way,* where is the bag?"
+					},
+					{
+						"de": "everyone",
+						"en": "todos, todo el mundo",
+						"eg": "*Everyone* is at the market."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta: sour · try · buy · send · Dear · Love.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "Mom, this is me!",
+					"answer": "Dear"
+				},
+				{
+					"before": "",
+					"after": ", Ana",
+					"answer": "Love"
+				},
+				{
+					"before": "Lemons are",
+					"after": ". Oranges are sweet.",
+					"answer": "sour"
+				},
+				{
+					"before": "Please",
+					"after": "a cherry. It is free!",
+					"answer": "try"
+				},
+				{
+					"before": "At the stall, I",
+					"after": "a pound of cherries and I pay five dollars.",
+					"answer": "buy"
+				},
+				{
+					"before": "I",
+					"after": "a postcard to my mother.",
+					"answer": "send"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "De los capítulos 1 a 11: números, precios, años, la casa, la familia y el presente simple.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "$9.50 + $3.00 =",
+					"answer": "twelve fifty"
+				},
+				{
+					"prompt": "300 =",
+					"answer": "three hundred"
+				},
+				{
+					"prompt": "1919 =",
+					"answer": "nineteen nineteen"
+				},
+				{
+					"prompt": "The lamp is ___ the sofa. (al lado de)",
+					"answer": "next to"
+				},
+				{
+					"prompt": "Ben starts at seven. (negative)",
+					"answer": "Ben doesn't start at seven."
+				},
+				{
+					"prompt": "Ana's mother has a sister. She is Ana's ...",
+					"answer": "aunt"
+				},
+				{
+					"prompt": "Is Tom a cook? Yes, he ...",
+					"answer": "is"
+				},
+				{
+					"prompt": "Spell: market",
+					"answer": "M-A-R-K-E-T"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My postcard",
+			"intro": "Escribe una postal corta para alguien de tu familia o para un amigo: quién eres, qué tienes y una pregunta. Lee primero cómo lo hace Tom.",
+			"model": {
+				"by": "Tom, to his grandmother",
+				"de": "Hi Grandma!\nThis is me at the diner.\nI am a cook.\nI have a big kitchen.\nDo you like my pie?",
+				"en": "¡Hola, abuela! Este soy yo en el diner. Soy cocinero. Tengo una cocina grande. ¿Te gusta mi pastel?"
+			},
+			"task": {
+				"title": "Your postcard",
+				"instruction": "Cinco líneas: un saludo, dónde estás, quién eres, qué tienes y una pregunta.",
+				"kind": "gaps",
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Hi Mom! This is me at the market. I am a student. I have two good friends. Do you like my postcard?",
+				"items": [
+					{
+						"before": "Hi",
+						"after": "!"
+					},
+					{
+						"before": "This is me at",
+						"after": "."
+					},
+					{
+						"before": "I am",
+						"after": "."
+					},
+					{
+						"before": "I have",
+						"after": "."
+					},
+					{
+						"before": "Do you",
+						"after": "?"
+					}
+				]
+			},
+			"checklist": [
+				"*am*, *is*, *are* para quién eres, y *have* o *has* para lo que tienes",
+				"una pregunta con *do*, *does* o *is*, y un signo de pregunta al final",
+				"la -s de *has* y *does* solo con he, she o un nombre"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con una IA: preséntate, di de dónde eres y qué tienes, y hazle dos preguntas. Cuatro minutos."
+	},
+	"listen": {
+		"intro": "Dos vecinos en una parada de autobús: escucha y escribe cada dato, una hora, un número o una palabra."
+	},
+	"canDo": [
+		"Puedo presentarme: I am a student. I am from Colombia. I have a brother.",
+		"Puedo elegir am, have o do: I am hungry, I have a car, Do you like it?",
+		"Puedo hacer con el mismo verbo una afirmación, una negación y una pregunta",
+		"Puedo escribir una postal corta sobre mí"
+	]
+}

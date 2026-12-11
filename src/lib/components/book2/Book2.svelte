@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { t, tk } from '$lib/i18n/t';
+	import { tk } from '$lib/i18n/t';
+	import { BOOK_CTX, bookWording, readerT } from '$lib/domain/bookWording';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
 	// Book v2: one chapter = nine A4 sheets (docs/book_v2_plan.md §3). The
 	// companion's LearnBlock and ExerciseBlock draw the grammar and the
@@ -14,12 +15,12 @@
 	import { creditLine } from '$lib/domain/credits';
 	import { OPERATOR } from '$lib/operator';
 	import { APP_VERSION } from '$lib/version';
-	import { levelEdition } from '$lib/content/books';
+	import { bookCover, bookEntry, levelEdition } from '$lib/content/books';
 	import { rich } from '$lib/domain/companion';
-	import { untrack } from 'svelte';
+	import { setContext, untrack } from 'svelte';
 	import { bookInstaImage, bookInstaPost } from '$lib/domain/bookInsta';
 	import { INSTAGRAM, NEWS_TERMS, NEWS_TEXT, newsIdAt, newsUrl, type NewsId, type NewsSpot } from '$lib/domain/bookNews';
-	import { SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseOf, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
+	import { SITTINGS as GERMAN_SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseOf, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
 
 	interface Qr {
 		svg: string;
@@ -79,6 +80,17 @@
 	} = $props();
 
 	/**
+	 * What belongs to the course taught, not to the engine (domain/bookWording):
+	 * its labels, its reader-language texts (t shadows the interface t(): the
+	 * course's own text when its table has one, else the interface translation),
+	 * and the switches for article colours, the newsletter and the cover's route.
+	 */
+	const W = $derived(bookWording(book.courseId));
+	const t = $derived(readerT(W, book.names));
+	setContext(BOOK_CTX, { get w() { return W; }, get t() { return t; } });
+	const sittings = $derived(W.sittings ?? GERMAN_SITTINGS);
+
+	/**
 	 * Nine content pages and a notes page, so every chapter opens on a left-hand
 	 * page; twelve when the book has the extra spread (Chapter.more), which
 	 * also brings the day plan and the chapter score: a guided book.
@@ -97,7 +109,7 @@
 	const keyPage = $derived(extrasPage + extras.length * 2);
 	const LETTERS = 'abcd';
 	/** From B1 the rules are in German: the words they use, with their English, once. */
-	const GRAMMAR_WORDS = [
+	const GRAMMAR_WORDS = $derived([
 		['das Nomen', 'noun'], [t('das Verb'), 'verb'], ['das Adjektiv', 'adjective'], ['der Artikel', 'article'],
 		['das Pronomen', 'pronoun'], ['die Präposition', 'preposition'], ['die Endung', 'ending'],
 		['der Singular', 'singular'], ['der Plural', 'plural'], ['maskulin, feminin, neutral', t('masculine, feminine, neuter')],
@@ -106,7 +118,7 @@
 		['der Satz', 'sentence'], ['der Hauptsatz', 'main clause'], ['der Nebensatz', t('subordinate clause')], ['der Relativsatz', t('relative clause')],
 		['das Subjekt', 'subject'], ['das Objekt', 'object'], ['der Komparativ', 'comparative'], ['der Superlativ', 'superlative'],
 		['trennbar', 'separable'], ['reflexiv', 'reflexive']
-	];
+	]);
 	// The newsletter's card at each chapter's end (domain/bookNews): the
 	// wordings take turns, and each link says book, chapter and wording.
 	const newsLine = (id: NewsId, de: boolean) => (de ? NEWS_TEXT[id].de : t(NEWS_TEXT[id].en));
@@ -114,11 +126,11 @@
 	/** Two chapters of answers per key page. */
 	const keyPages = $derived([...Array.from({ length: Math.ceil(book.chapters.length / 2) }, (_, i) => book.chapters.slice(i * 2, i * 2 + 2)), []]);
 
-	const article = (de: string) => /^(der|die|das) /.exec(de)?.[1] ?? '';
-	const bare = (de: string) => de.replace(/^(der|die|das) /, '');
+	const article = (de: string) => (W.articles ? (/^(der|die|das) /.exec(de)?.[1] ?? '') : '');
+	const bare = (de: string) => (W.articles ? de.replace(/^(der|die|das) /, '') : de);
 	/** "die Äpfel" prints whole; "-n" prints as the ending; "–" as nothing. */
 	// A whole plural ("die Häuser") is marked as one in a guided book: beside a word's English it read as the word itself.
-	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided ? `pl. ${pl}` : pl);
+	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided || W.wholePlurals ? `pl. ${pl}` : pl);
 	/** The five days' names in the reader's language (the keys are in domain/book2 SITTINGS). */
 	const DAY_EN: Record<number, string> = { 1: tk('words and story'), 2: tk('the first rule'), 3: tk('the second rule, real life'), 4: tk('practice'), 5: tk('writing and review') };
 	const split = <T,>(xs: T[], n: number): [T[], T[]] => [xs.slice(0, n), xs.slice(n)];
@@ -143,16 +155,21 @@
 	// The covers. The front is the market panorama's right half, the crop the
 	// chapter's words page shows, so its pinned words land where the book pins
 	// them; only the upper ones, clear of the title panel.
-	const coverChapter = $derived(book.chapters.find((c) => c.id === (book.cover?.chapter ?? 'markt')) ?? book.chapters[2] ?? book.chapters[0]);
+	const coverChapter = $derived(book.chapters.find((c) => c.id === (book.cover?.chapter ?? W.coverChapter)) ?? (W.coverChapter ? book.chapters[2] : null) ?? book.chapters[0]);
 	// The book's own first page carries the newsletter band, so its title panel
 	// starts higher than the printed wrap's: there the level badge would sit on
 	// a word pinned low on the right, which is left off.
 	const coverPins = $derived((coverChapter.opener.labels ?? []).filter((l) => l.y <= 52 && (cover || !(l.y > 43 && l.x > 60))).slice(0, 6));
-	/** The cities the chapters visit, in a fixed order, for the front's route line. */
-	const CITIES = ['Berlin', 'München', 'Hamburg', 'Köln', 'Frankfurt', 'Leipzig', 'Dresden', 'Freiburg', 'Münster', 'Nürnberg', 'Heidelberg', 'Ulm', 'Rügen', 'Stuttgart', 'Göttingen', 'Sylt', 'Rothenburg', 'Passau', 'Karlsruhe', 'Wiesbaden', 'Papenburg', 'Wittenberg', 'Essen', 'Wien', 'Zürich'];
-	const coverCities = $derived(CITIES.filter((city) => book.chapters.some((c) => c.world.includes(city))));
+	/** The cities the chapters visit, in a fixed order, for the front's route line (the course's list, W.cities). */
+	const coverCities = $derived(W.cities.filter((city) => book.chapters.some((c) => c.world.includes(city))).slice(0, W.course === 'de_cert_a1' ? undefined : 6));
 	/** The cover's "free to share" link: the shelf in this edition's language, tagged as arriving from a PDF. */
-	const passOnUrl = $derived(`${SITE_URL}${withLang(lang.current === 'en' ? null : lang.current, '/books')}?ref=share-pdf-${book.level.toLowerCase().replace('.', '-')}`);
+	// Another course's books have a shelf of their own (the English ones: /es/ingles/libros).
+	const ownShelf = $derived(W.lang === 'de' ? '' : '/es/ingles/libros');
+	const passOnUrl = $derived(
+		ownShelf
+			? `${SITE_URL}${ownShelf}?ref=share-pdf-en-${book.level.toLowerCase().replace('.', '-')}`
+			: `${SITE_URL}${withLang(lang.current === 'en' ? null : lang.current, '/books')}?ref=share-pdf-${book.level.toLowerCase().replace('.', '-')}`
+	);
 
 	// Fit pass. A page is a fixed A4 sheet with overflow hidden, so a chapter
 	// whose words, fact box or exercises run long was simply cut off at the
@@ -438,7 +455,7 @@
 		<div class="app-challenge">
 			<span class="medal" aria-hidden="true"><RibbonBadge tier="gold" width={30} /></span>
 			<div>
-				<b lang="de">Seiten-Challenge: Gold auf dieser Seite</b>
+				<b lang={W.lang}>{W.L.pageChallenge}</b>
 				<p>{c.german ? 'Fertig auf Papier? Scann den Code oben auf dieser Seite und wähl App: dieselben Übungen als kurze Quizze. Hol in jedem Gold und hak es hier ab.' : t('Done on paper? Scan the code at the top of this page and choose App: the same exercises as short quizzes. Win gold in each one and tick it off here.')}</p>
 				<p class="ticks">{#each Array(ticks) as _, k (k)}<i>{k + 1}</i>{/each}</p>
 			</div>
@@ -461,7 +478,7 @@
 		</p>
 		<div class="demo" aria-hidden="true">
 			<span class="switch"><span>{de ? 'Buch' : t('Book')}</span><span class="on">App</span></span>
-			<span class="card">Wie <i>heißt</i> du? <small>✓ {de ? 'Richtig!' : t('Right!')}</small></span>
+			<span class="card">{W.L.demo[0]}<i>{W.L.demo[1]}</i>{W.L.demo[2]} <small>✓ {de ? 'Richtig!' : t('Right!')}</small></span>
 		</div>
 	</div>
 {/snippet}
@@ -469,10 +486,11 @@
 <!-- The newsletter's band, at each chapter's end and along the foot of the
      book's first page: loud on purpose, the one thing on the page that is not
      about the German. A link in the PDF, a code on paper. -->
+<!-- news:begin -->
 {#snippet newsCard(spot: NewsSpot, code: string, where = '')}
 	{@const id = newsIdAt(book.level, spot)}
 	{@const de = hidesEnglish(book.level)}
-	{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, spot)}
+	{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, spot, W.course)}
 	<div class="news-card {where}">
 		<span class="news-text">
 			<span class="news-kick">✉ Newsletter</span>
@@ -499,7 +517,7 @@
 		{#if spot === 'cover'}
 			<a class="news-pass" href={passOnUrl}>
 				<b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7M21 12H9a6 6 0 0 0-6 6v1" /></svg>{de ? 'Gratis zum Weitergeben' : t('Free to share')}</b>
-				<span>{de ? 'Weitergeleitet bekommen? Alle zwölf Bücher, mit Audio:' : t('Got this from a friend? All twelve books, with audio:')} <u>languagequiz.org/books</u></span>
+				<span>{de ? 'Weitergeleitet bekommen? Alle zwölf Bücher, mit Audio:' : t('Got this from a friend? All twelve books, with audio:')} <u>languagequiz.org{ownShelf || '/books'}</u></span>
 			</a>
 		{/if}
 		<!-- The figure twice: inside the disc, cut by its rim, and above the disc's
@@ -511,14 +529,15 @@
 		</span>
 	</div>
 {/snippet}
+<!-- news:end -->
 
 {#snippet imprint()}
 	<!-- German press law wants the publisher's name and address in every printed book. -->
-	<div class="imprint" lang="de">
-		<p><b>Impressum</b> · © {new Date().getFullYear()} {OPERATOR.name}. Alle Rechte vorbehalten, mit Ausnahme der Fotos, die unter ihren eigenen Lizenzen stehen (Bildnachweise hinten im Buch).</p>
-		<p>Herausgeber: {OPERATOR.name}, {OPERATOR.street}, {OPERATOR.city}, {OPERATOR.country === 'Germany' ? 'Deutschland' : OPERATOR.country} · {OPERATOR.email} · languagequiz.org</p>
-		<p>{levelEdition(book.level).label} · Version {APP_VERSION}. Die aktuelle Ausgabe liegt immer unter languagequiz.org/books.</p>
-		<p>Texte und Übungen: Language Quiz, geschrieben mit KI-Unterstützung (Anthropic Claude). Abgebildete Dokumente wie Stundenplan, Anzeige oder Zeugnis sind, wo nicht anders genannt, für dieses Buch gesetzt; Personen und Firmen darin sind erfunden. Language Quiz ist unabhängig und nicht mit einem Prüfungsanbieter verbunden.</p>
+	<div class="imprint" lang={W.imprint.lang}>
+		<p><b>{W.imprint.title}</b> · © {new Date().getFullYear()} {OPERATOR.name}. {W.imprint.rights}</p>
+		<p>{W.imprint.publisher}: {OPERATOR.name}, {OPERATOR.street}, {OPERATOR.city}, {W.imprint.country(OPERATOR.country)} · {OPERATOR.email} · languagequiz.org</p>
+		<p>{levelEdition(book.level, book.courseId).label} · {W.imprint.version} {APP_VERSION}. {W.imprint.current}</p>
+		<p>{W.imprint.ai}</p>
 	</div>
 {/snippet}
 
@@ -528,17 +547,29 @@
 	{#if guided}<span class="day">{hidesEnglish(book.level) ? `Tag ${n} von 5` : t('Tag {n} · day {n} of 5', { n })}</span>{/if}
 {/snippet}
 
+<!-- A lined page of notes: the newsletter's two pages in a course without a newsletter, so the page count and the left and right sides stay as they are. -->
+{#snippet notesPage(page: number)}
+	<section class="page {side(page)} notes-page">
+		<header class="head small">
+			<p class="eyebrow">{t('Notizen · notes')}</p>
+			<h2 lang={W.lang}>{W.L.myNotes}</h2>
+		</header>
+		<div class="notes-lines" aria-hidden="true"></div>
+		<footer class="foot"><span class="tnum">{page}</span><span>{book.title} · {book.subtitle}</span></footer>
+	</section>
+{/snippet}
+
 {#snippet foot(page: number, c: Chapter)}
 	<footer class="foot">
 		<span class="tnum">{page}</span>
-		<span><b>{c.n}</b> · <span lang="de">{c.title}</span> · <i lang="de">{c.world}</i></span>
+		<span><b>{c.n}</b> · <span lang={W.lang}>{c.title}</span> · <i lang={W.lang}>{c.world}</i></span>
 	</footer>
 {/snippet}
 
 {#snippet fact(text?: string)}
 	{#if text}
 		<aside class="fact">
-			<span class="eyebrow">Wusstest du?</span>
+			<span class="eyebrow">{W.L.didYouKnow}</span>
 			<p>{@html rich(text)}</p>
 		</aside>
 	{/if}
@@ -546,14 +577,14 @@
 
 {#snippet filler(prompt: string, german = false)}
 	<div class="fill">
-		<p class="eyebrow">{german ? 'Schreib mit!' : t('Schreib mit! · your turn')}</p>
+		<p class="eyebrow">{german ? W.L.yourTurn : t('Schreib mit! · your turn')}</p>
 		<p class="fill-prompt">{prompt}</p>
 		<div class="fill-lines"></div>
 	</div>
 {/snippet}
 
 {#snippet mcq(x: BookExtra)}
-	<ol class="mcq" lang="de">
+	<ol class="mcq" lang={W.lang}>
 		{#each x.questions as q, j (j)}
 			<li>
 				<p class="q"><b>{j + 1}</b> {q.question}</p>
@@ -568,7 +599,7 @@
 {#snippet photo(id: string, caption: string, cls = '')}
 	<figure class="photo {cls}">
 		<img src="{photoBase}/{id}.jpg" alt="" />
-		<figcaption lang="de">{caption}</figcaption>
+		<figcaption lang={W.lang}>{caption}</figcaption>
 	</figure>
 {/snippet}
 
@@ -586,21 +617,21 @@
 			<div class="pin {l.side ?? 'right'}" style:left="{l.x}%" style:top="{l.y}%">
 				<span class="dot"></span>
 				<span class="tag">
-					<span class="de" lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(l.de)}</span>
+					<span class="de" lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(l.de)}</span>
 					<span class="meta">{l.en}</span>
 				</span>
 			</div>
 		{/each}
 		<div class="fc-plate">
 			<div class="fc-badge"><b>{book.level}</b><span>{book.cover?.badge ?? t('for complete beginners')}</span></div>
-			<h1 lang="de">{book.title.replace(/\s*[A-C]\d\.\d$/, '')}</h1>
-			<p class="fc-sub" lang="de">{book.subtitle}</p>
+			<h1 lang={W.lang}>{book.title.replace(/\s*[A-C]\d\.\d$/, '')}</h1>
+			<p class="fc-sub" lang={W.lang}>{book.subtitle}</p>
 			<p class="fc-blurb">{t('German in {n} real places: the words pinned on the things, a story in each place, and the grammar the story needs.', { n: book.chapters.length })}</p>
-			<p class="fc-route" lang="de">{#each coverCities as city, i (city)}{#if i}<i>·</i>{/if}<span class="nb">{city}</span> {/each}</p>
+			<p class="fc-route" lang={W.lang}>{#each coverCities as city, i (city)}{#if i}<i>·</i>{/if}<span class="nb">{city}</span> {/each}</p>
 			{#if cover}<p class="fc-site">languagequiz.org</p>{/if}
 		</div>
 		<!-- Not on the printed wrap: that sheet is the bookshop's. -->
-		{#if !cover}{@render newsCard('cover', newsQr.cover ?? '', 'on-cover')}{/if}
+		{#if !cover && W.newsletter}{@render newsCard('cover', newsQr.cover ?? '', 'on-cover')}{/if}
 	</div>
 {/snippet}
 
@@ -614,7 +645,7 @@
 				<li>
 					<img src="{photoBase}/{ch.opener.photo}.jpg" alt="" />
 					<span class="n">{ch.n}</span>
-					<span class="w" lang="de">{ch.world}</span>
+					<span class="w" lang={W.lang}>{ch.world}</span>
 				</li>
 			{/each}
 		</ol>
@@ -648,7 +679,7 @@
 	style:height={framed ? `${natural.h * scale}px` : null}
 >
 <!-- --ed: the edition, printed in every page's footer, so one loose sheet can be traced to its printing. -->
-<div class="book2" class:guided class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} style:--ed={`"${book.level} · Ed. ${levelEdition(book.level).n}"`} bind:this={root}>
+<div class="book2" class:guided class:wrap={cover} class:spread={spread && !cover} style:transform={framed ? `scale(${scale})` : null} style:--ed={`"${book.level} · Ed. ${levelEdition(book.level, book.courseId).n}"`} bind:this={root}>
 {#if cover}
 	{@const front = coverChapter}
 	<section class="sheet" style:--spine="{spineMm}mm" data-accent={front.accent}>
@@ -697,12 +728,14 @@
 			</div>
 			<div>
 				{@render appPitch(true)}
+				{#if W.grammarBox}
 				<p><b>Die Grammatikwörter</b></p>
 				<dl class="terms">
 					{#each GRAMMAR_WORDS as [de, en] (de)}
-						<div><dt lang="de">{de}</dt><dd>{en}</dd></div>
+						<div><dt lang={W.lang}>{de}</dt><dd>{en}</dd></div>
 					{/each}
 				</dl>
+				{/if}
 			</div>
 		</div>
 		{@render imprint()}
@@ -736,9 +769,13 @@
 					<p><b>{t('Your score.')}</b> {t('At the end of each chapter you count four scores and get a clear answer: go on, or repeat one page. You never repeat a whole chapter.')}</p>
 					<p><b>{t('Plurals.')}</b> {t('Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.')}</p>
 				{:else}
-					<p><b>Wusstest du?</b> {t('The box at the foot of a page is a fact about Germany, not grammar. Skip it or read it; it is there because the place deserved it.')}</p>
+					<p><b>{W.L.didYouKnow}</b> {t('The box at the foot of a page is a fact about Germany, not grammar. Skip it or read it; it is there because the place deserved it.')}</p>
 				{/if}
+				{#if W.articles}
 				<p><b>Three colours.</b> {t('Blue words are')} <b class="art der">der</b>{t(', red words')} <b class="art die">die</b>{t(', green words')} <b class="art das">das</b>{t(', in every list and table. Buy three pencils.')}</p>
+				{:else}
+				<p><b>{W.note.title}</b> {W.note.text}</p>
+				{/if}
 				<p class="name">{t('This book belongs to')} <span></span></p>
 			</div>
 		</div>
@@ -753,8 +790,8 @@
 			<p class="eyebrow">{book.level}</p>
 			<h2>{hidesEnglish(book.level) ? 'Inhalt' : t('Contents')}</h2>
 		</header>
-		{#if guided && hidesEnglish(book.level)}<p class="toc-plan">Jedes Kapitel hat fünf Tage mit je etwa 20 Minuten. Mach nach jedem Tag ein Häkchen: {book.chapters.length * SITTINGS.length} Kästchen. Mit einem Kästchen pro Tag bist du in {Math.ceil((book.chapters.length * SITTINGS.length) / 6)} Wochen durch.</p>
-		{:else if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * SITTINGS.length, weeks: Math.ceil((book.chapters.length * SITTINGS.length) / 6) })}</p>{/if}
+		{#if guided && hidesEnglish(book.level)}<p class="toc-plan">Jedes Kapitel hat fünf Tage mit je etwa 20 Minuten. Mach nach jedem Tag ein Häkchen: {book.chapters.length * sittings.length} Kästchen. Mit einem Kästchen pro Tag bist du in {Math.ceil((book.chapters.length * sittings.length) / 6)} Wochen durch.</p>
+		{:else if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * sittings.length, weeks: Math.ceil((book.chapters.length * sittings.length) / 6) })}</p>{/if}
 		<ol class="toc" class:guided>
 			{#if guided}
 				<!-- The five days, named once: each line below is then a row of boxes to tick. -->
@@ -762,11 +799,11 @@
 					<span></span>
 					{#if hidesEnglish(book.level)}
 						<span>Kapitel</span>
-						<span class="days">{#each SITTINGS as s (s.n)}<span><b>Tag {s.n}</b><small lang="de">{s.de}</small></span>{/each}</span>
+						<span class="days">{#each sittings as s (s.n)}<span><b>Tag {s.n}</b><small lang={W.lang}>{s.de}</small></span>{/each}</span>
 						<span class="pg">Seite</span>
 					{:else}
 						<span>{t('Chapter')}</span>
-						<span class="days">{#each SITTINGS as s (s.n)}<span><b>{t('Day {n}', { n: s.n })}</b><small>{t(DAY_EN[s.n])}</small></span>{/each}</span>
+						<span class="days">{#each sittings as s (s.n)}<span><b>{t('Day {n}', { n: s.n })}</b><small>{t(DAY_EN[s.n])}</small></span>{/each}</span>
 						<span class="pg">{t('Page')}</span>
 					{/if}
 				</li>
@@ -774,13 +811,13 @@
 			{#each book.chapters as c, i (c.id)}
 				<li data-accent={c.accent}>
 					<span class="no">{c.n}</span>
-					<span class="t"><b lang="de">{c.title}</b> <small>{c.subtitle}</small><i lang="de">{c.world}</i></span>
-					{#if guided}<span class="days" aria-hidden="true">{#each SITTINGS as s (s.n)}<span><i></i></span>{/each}</span>{/if}
+					<span class="t"><b lang={W.lang}>{c.title}</b> <small>{c.subtitle}</small><i lang={W.lang}>{c.world}</i></span>
+					{#if guided}<span class="days" aria-hidden="true">{#each sittings as s (s.n)}<span><i></i></span>{/each}</span>{/if}
 					<span class="pg tnum">{firstPage(i)}</span>
 				</li>
 			{/each}
 			{#if extras.length}
-				<li class="key-line"><span class="no">+</span><span class="t"><b lang="de">Mehr lesen und hören</b> <small lang="de">{extras.length} längere Texte mit Fragen</small></span><span class="pg tnum">{extrasPage}</span></li>
+				<li class="key-line"><span class="no">+</span><span class="t"><b lang={W.lang}>{W.L.extrasTitle}</b> <small lang={W.lang}>{W.L.extrasCount(extras.length)}</small></span><span class="pg tnum">{extrasPage}</span></li>
 			{/if}
 			<li class="key-line"><span class="no">✓</span><span class="t">{#if hidesEnglish(book.level)}<b>Lösungen</b> <small>und Bildnachweise</small>{:else}<b>{t('Answers')}</b> <small>{t('and the picture credits')}</small>{/if}</span><span class="pg tnum">{keyPage}</span></li>
 		</ol>
@@ -789,7 +826,7 @@
 
 	{#each book.chapters as c, i (c.id)}
 		{@const p = firstPage(i)}
-		{@const prac = practiseOf(c)}
+		{@const prac = practiseOf(c, W)}
 		{@const [prac1, prac2] = split(prac, Math.ceil(prac.length / 2))}
 
 		<!-- 1 · Opener: the left page of the opening spread; the plate holds the words not pinned on the photo -->
@@ -801,19 +838,19 @@
 				<span class="num">{c.n}</span>
 				<div class="plate-cols">
 					<div>
-						<h2 lang="de">{c.title}</h2>
-						<p class="world" lang="de">{c.world}</p>
-						<p class="cap" lang="de">{c.opener.caption}</p>
+						<h2 lang={W.lang}>{c.title}</h2>
+						<p class="world" lang={W.lang}>{c.world}</p>
+						<p class="cap" lang={W.lang}>{c.opener.caption}</p>
 						{#if c.opener.en}<p class="cap-en">{c.opener.en.caption}</p>{/if}
 					</div>
-					<ol class="qs" lang="de">
-						{#each c.opener.questions as q, qi (q)}<li>{q}{#if c.opener.en?.questions[qi]}<small lang="en">{c.opener.en.questions[qi]}</small>{/if}</li>{/each}
+					<ol class="qs" lang={W.lang}>
+						{#each c.opener.questions as q, qi (q)}<li>{q}{#if c.opener.en?.questions[qi]}<small lang={W.reader}>{c.opener.en.questions[qi]}</small>{/if}</li>{/each}
 					</ol>
 				</div>
 				{#if guided}
 					<p class="path">
 						<b>{c.german ? 'Fünf Tage, je etwa 20 Minuten' : t('Five days, about 20 minutes each')}</b>
-						{#each SITTINGS as s (s.n)}<span><i></i><em>{s.n}</em> <span lang="de">{s.de}</span>{#if !c.german} <small>· {t(DAY_EN[s.n])}</small>{/if}</span>{/each}
+						{#each sittings as s (s.n)}<span><i></i><em>{s.n}</em> <span lang={W.lang}>{s.de}</span>{#if !c.german} <small>· {t(DAY_EN[s.n])}</small>{/if}</span>{/each}
 					</p>
 				{/if}
 				<p class="strip-title">{c.words.more ?? (c.german ? 'Auch hier' : t('Auch hier · also here'))}</p>
@@ -824,7 +861,7 @@
 						{@const a = article(w.de)}
 						<li>
 							<img src="/img/{w.image}.webp" alt="" />
-							<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+							<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 							{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 							<span class="en">{w.en}</span>
 						</li>
@@ -835,7 +872,7 @@
 						{#each strip.filter((w) => !w.image) as w (w.de)}
 							{@const a = article(w.de)}
 							<li>
-								<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
+								<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>{#if plural(w.pl)}<span class="pl"> · {plural(w.pl)}</span>{/if}
 								<span class="en">{w.en}</span>
 							</li>
 						{/each}
@@ -848,14 +885,14 @@
 		<section class="page {side(p + 1)} words" data-accent={c.accent} data-at="{c.id}/woerter">
 			<img class="bleed pano right" src="{bigBase}/{c.opener.photo}.jpg" alt="" />
 			<p class="eyebrow onphoto">{c.german ? 'Wörter zuerst' : t('Wörter zuerst · words first')}{@render day(1)}</p>
-			{@render pageCode(c, 'woerter', 'Wortkarten')}
+			{@render pageCode(c, 'woerter', W.L.codeWords)}
 			{#each c.opener.labels ?? [] as l (l.de)}
 				{@const a = article(l.de)}
 				<div class="pin {l.side ?? 'right'}" style:left="{l.x}%" style:top="{l.y}%">
 					<span class="dot"></span>
 					<span class="tag">
-						<span class="de" lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(l.de)}</span>
-						<span class="meta">{#if plural(l.pl)}{plural(l.pl)} · {/if}{l.en}</span>
+						<span class="de" lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(l.de)}</span>
+						<span class="meta">{#if plural(l.pl)}{plural(l.pl)}{' · '}{/if}{l.en}</span>
 					</span>
 				</div>
 			{/each}
@@ -864,16 +901,16 @@
 
 		<!-- 3 · Reading -->
 		<section class="page {side(p + 2)} reading" class:coded={pages[c.id]?.lesen} data-accent={c.accent} data-at="{c.id}/lesen">
-			{@render pageCode(c, 'lesen', 'Hören, prüfen')}
+			{@render pageCode(c, 'lesen', W.L.codeReading)}
 			<header class="head small">
 				<p class="eyebrow">{c.german ? 'Lesen' : t('Lesen · reading')}{@render day(1)}</p>
-				<h2 lang="de">{c.reading.title}</h2>
+				<h2 lang={W.lang}>{c.reading.title}</h2>
 			</header>
 			<p class="intro">{@html rich(c.reading.intro)}</p>
 			<div class="read-cols">
 				<!-- A long speaker name (Bürgermeister, Journalistin) broke across two lines in the 22 mm column:
 					     the whole dialogue gets a wider column, so its lines still start at one edge. -->
-					<div class="dialogue" class:long-names={c.reading.lines.some((l) => (l.who ?? '').length > 10)} lang="de">
+					<div class="dialogue" class:long-names={c.reading.lines.some((l) => (l.who ?? '').length > 10)} lang={W.lang}>
 					{#each c.reading.lines as l, j (j)}
 						<p class:a={l.who === c.reading.lines[0].who} class:prose={!l.who}>
 							{#if l.who}<b>{l.who}</b>{/if}
@@ -897,11 +934,11 @@
 		<!-- 4–5 · Grammar -->
 		{#each c.grammar as g, gi (g.heading)}
 			<section class="page {side(p + 3 + gi)} grammar" class:coded={pages[c.id]?.[`grammatik-${gi + 1}`]} data-accent={c.accent} data-at="{c.id}/grammatik-{gi + 1}">
-				{#if g.check}{@render pageCode(c, `grammatik-${gi + 1}`, 'Prüfen')}{/if}
+				{#if g.check}{@render pageCode(c, `grammatik-${gi + 1}`, W.L.codeCheck)}{/if}
 				<header class="head small">
-					<p class="eyebrow"><span lang="de">Grammatik</span> · {gi + 1} {c.german ? 'von' : t('of')} {c.grammar.length}{@render day(2 + gi)}</p>
-					<h2 lang="de">{g.heading}</h2>
-					{#if g.subheading}<p class="sub">{g.subheading}</p>{/if}
+					<p class="eyebrow"><span lang={W.lang}>{W.L.grammar}</span> · {gi + 1} {c.german ? 'von' : t('of')} {c.grammar.length}{@render day(2 + gi)}</p>
+					<h2 lang={W.lang}>{g.heading}</h2>
+					{#if g.subheading}<p class="sub">{@html rich(g.subheading)}</p>{/if}
 				</header>
 				<div class="flow" class:with-photo={g.photo}>
 					{#if g.photo}{@render photo(g.photo.photo, g.photo.caption, 'float')}{/if}
@@ -916,10 +953,10 @@
 
 		<!-- 6 · Real-world reading -->
 		<section class="page {side(p + 5)} document" class:coded={pages[c.id]?.alltag} data-accent={c.accent} data-at="{c.id}/alltag">
-			{@render pageCode(c, 'alltag', 'Prüfen')}
+			{@render pageCode(c, 'alltag', W.L.codeCheck)}
 			<header class="head small">
 				<p class="eyebrow">{c.german ? 'Lesen im Alltag' : t('Lesen im Alltag · reading the real thing')}{@render day(3)}</p>
-				<h2 lang="de">{c.document.caption}</h2>
+				<h2 lang={W.lang}>{c.document.caption}</h2>
 			</header>
 			{@render photo(c.document.photo, '', c.document.tall ? 'wide tall' : 'wide')}
 			<p class="intro">{@html rich(c.document.intro)}</p>
@@ -927,8 +964,8 @@
 				{#each c.document.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
 			</div>
 			{#if c.document.transcript}
-				<div class="transcript" lang="de">
-					<p class="eyebrow">Abschrift</p>
+				<div class="transcript" lang={W.lang}>
+					<p class="eyebrow">{W.L.transcript}</p>
 					<p class="transcript-text" class:two={c.document.transcript.length > 260}>{c.document.transcript}</p>
 				</div>
 			{:else}
@@ -941,10 +978,10 @@
 		<!-- 7–8 · Practise -->
 		{#each [prac1, prac2] as exs, pi (pi)}
 			<section class="page {side(p + 6 + pi)} practise" class:coded={pages[c.id]?.[`uebungen-${pi + 1}`]} data-accent={c.accent} data-at="{c.id}/uebungen-{pi + 1}">
-				{@render pageCode(c, `uebungen-${pi + 1}`, 'Prüfen')}
+				{@render pageCode(c, `uebungen-${pi + 1}`, W.L.codeCheck)}
 				<header class="head small">
 					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von 2` : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
-					<h2 lang="de">{c.title}</h2>
+					<h2 lang={W.lang}>{c.title}</h2>
 				</header>
 				<div class="flow">
 					{#each exs as ex, e (e)}<ExerciseBlock {ex} n={pi * prac1.length + e + 1} listen={(ex.listenQuiz ? audioQr[ex.listenQuiz] : null) ?? qr[c.id]?.listen ?? null} german={c.german} />{/each}
@@ -960,13 +997,13 @@
 		     model, and the chapter's score. Exercises 1–3 across both pages. -->
 		{#if c.more}
 			{@const m = c.more}
-			{@const lines = scoreLines(c)}
+			{@const lines = scoreLines(c, W)}
 			{@const max = lines.reduce((n, l) => n + l.max, 0)}
 			<section class="page {side(p + 8)} more" class:coded={pages[c.id]?.mehr} data-accent={c.accent} data-at="{c.id}/mehr">
-				{@render pageCode(c, 'mehr', 'Prüfen')}
+				{@render pageCode(c, 'mehr', W.L.codeCheck)}
 				<header class="head small">
 					<p class="eyebrow">{c.german ? 'Mehr Wörter' : t('Mehr Wörter · more words')}{@render day(5)}</p>
-					<h2 lang="de">Wörter in Aktion</h2>
+					<h2 lang={W.lang}>{W.L.wordsInAction}</h2>
 				</header>
 				<p class="intro">{c.german ? 'Die Wörter, die kein Foto zeigen kann: was Menschen tun, wie Dinge sind, und kleine Wörter, die einen Satz zusammenhalten. Jedes Wort steht in einem Satz. Deck das Englische zu und teste dich.' : t('The words no photo can show: what people do, how things are, and the small words that hold a sentence together. Each one is at work in a sentence. Cover the English and test yourself.')}</p>
 				<div class="plain-groups">
@@ -976,8 +1013,8 @@
 							<ul class="plain">
 								{#each g.items as w (w.de)}
 									<li>
-										<span class="de" lang="de">{w.de}</span>{#if plural(w.pl)}{' '}<span class="pl" lang="de">({plural(w.pl)})</span>{/if} <span class="en">{w.en}</span>
-										{#if w.eg}<span class="eg" lang="de">{@html rich(w.eg)}</span>{/if}
+										<span class="de" lang={W.lang}>{w.de}</span>{#if plural(w.pl)}{' '}<span class="pl" lang={W.lang}>({plural(w.pl)})</span>{/if} <span class="en">{w.en}</span>
+										{#if w.eg}<span class="eg" lang={W.lang}>{@html rich(w.eg)}</span>{/if}
 									</li>
 								{/each}
 							</ul>
@@ -987,7 +1024,7 @@
 				{#if c.words.verbs?.length}
 					<p class="strip-title">{c.german ? 'Sätze zum Mitnehmen' : t('Sätze zum Mitnehmen · sentences to take away')}</p>
 					<ul class="verbs">
-						{#each c.words.verbs as v (v.de)}<li><b lang="de">{v.de}</b><span class="en">{v.en}</span></li>{/each}
+						{#each c.words.verbs as v (v.de)}<li><b lang={W.lang}>{v.de}</b><span class="en">{v.en}</span></li>{/each}
 					</ul>
 				{/if}
 				<div class="flow"><ExerciseBlock ex={m.use} n={1} german={c.german} /></div>
@@ -999,13 +1036,13 @@
 			<section class="page {side(p + 9)} more" data-accent={c.accent} data-at="{c.id}/mehr-2">
 				<header class="head small">
 					<p class="eyebrow">{c.german ? 'Wiederholen und schreiben' : t('Wiederholen · look back and write')}{@render day(5)}</p>
-					<h2 lang="de">{c.title}</h2>
+					<h2 lang={W.lang}>{c.title}</h2>
 				</header>
 				<div class="flow"><ExerciseBlock ex={m.recall} n={2} german={c.german} /></div>
 				<div class="write-task">
 					<p class="strip-title">{c.german ? 'Schreiben' : t('Schreiben · write')}</p>
 					<p class="intro">{@html rich(m.write.intro)}</p>
-					<blockquote class="model" lang="de">
+					<blockquote class="model" lang={W.lang}>
 						<span class="by">{m.write.model.by}</span>
 						<p>{@html rich(m.write.model.de)}</p>
 						{#if m.write.model.en && !hidesEnglish(book.level)}<p class="model-en">{m.write.model.en}</p>{/if}
@@ -1020,7 +1057,7 @@
 				<div class="score">
 					<p class="eyebrow">{c.german ? 'Kapitel-Check · deine Punkte' : t('Kapitel-Check · your score')}</p>
 					<p class="score-row">
-						{#each lines as l (l.label)}<span><b lang="de">{l.label}</b><i></i>/ {l.max}</span>{/each}
+						{#each lines as l (l.label)}<span><b lang={W.lang}>{l.label}</b><i></i>/ {l.max}</span>{/each}
 						<span class="sum"><b>{c.german ? 'Gesamt' : t('Total')}</b><i></i>/ {max}</span>
 					</p>
 					<p class="rule">{c.german ? `Zähl deine richtigen Antworten mit den Lösungen auf Seite ${keyPage + Math.floor(i / 2)}. ${Math.ceil(max * 0.75)} oder mehr: weiter. Weniger: Wiederhol morgen nur den Teil, in dem du die meisten Punkte verloren hast, auf Papier oder in der App, und mach dann trotzdem weiter. Wiederhol nie ein ganzes Kapitel.` : t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage: keyPage + Math.floor(i / 2), pass: Math.ceil(max * 0.75) })}</p>
@@ -1032,26 +1069,26 @@
 		<!-- Listen, speak, I can -->
 		<section class="page {side(p + PAGES - 2)} end" data-accent={c.accent}>
 			<header class="head small">
-				<p class="eyebrow">Hören, sprechen, können{@render day(5)}</p>
-				<h2 lang="de">{c.title}</h2>
+				<p class="eyebrow">{W.L.listenSpeakCan}{@render day(5)}</p>
+				<h2 lang={W.lang}>{c.title}</h2>
 			</header>
 			<div class="codes">
 				{#if qr[c.id]?.listen}
 					<div class="code">
 						<a class="code-qr" href={qr[c.id].listen!.url} aria-label={t('Open this code')}>{@html qr[c.id].listen!.svg}</a>
-						<div><b>Hören</b><p>{c.listen?.intro ?? t('Every recording of this chapter. Scan, listen, and do the Listen exercise again with your eyes closed.')}</p><a class="code-url" href={qr[c.id].listen!.url}>{shortUrl(qr[c.id].listen!.url)}</a></div>
+						<div><b>{W.L.listen}</b><p>{c.listen?.intro ?? t('Every recording of this chapter. Scan, listen, and do the Listen exercise again with your eyes closed.')}</p><a class="code-url" href={qr[c.id].listen!.url}>{shortUrl(qr[c.id].listen!.url)}</a></div>
 					</div>
 				{/if}
 				{#if qr[c.id]?.speak}
 					<div class="code">
 						<a class="code-qr" href={qr[c.id].speak!.url} aria-label={t('Open this code')}>{@html qr[c.id].speak!.svg}</a>
-						<div><b>Sprechen</b><p>{c.speak?.intro ?? t('Open the code and speak with the tutor.')}</p><a class="code-url" href={qr[c.id].speak!.url}>{shortUrl(qr[c.id].speak!.url)}</a></div>
+						<div><b>{W.L.speak}</b><p>{c.speak?.intro ?? t('Open the code and speak with the tutor.')}</p><a class="code-url" href={qr[c.id].speak!.url}>{shortUrl(qr[c.id].speak!.url)}</a></div>
 					</div>
 				{/if}
 				{#if qr[c.id]?.app}
 					<div class="code">
 						<a class="code-qr" href={qr[c.id].app!.url} aria-label={t('Open this code')}>{@html qr[c.id].app!.svg}</a>
-						<div><b>In der App</b><p>{c.german ? 'Die Übung zu diesem Kapitel, sofort korrigiert, mit Medaillen.' : t("The chapter's exercise with instant correction and the medal ladder.")}</p><a class="code-url" href={qr[c.id].app!.url}>{shortUrl(qr[c.id].app!.url)}</a></div>
+						<div><b>{W.L.inApp}</b><p>{c.german ? 'Die Übung zu diesem Kapitel, sofort korrigiert, mit Medaillen.' : t("The chapter's exercise with instant correction and the medal ladder.")}</p><a class="code-url" href={qr[c.id].app!.url}>{shortUrl(qr[c.id].app!.url)}</a></div>
 					</div>
 				{/if}
 			</div>
@@ -1066,7 +1103,7 @@
 				<p class="app-line"><span class="phone" aria-hidden="true"></span>{c.german ? 'Alle Übungen dieses Kapitels gibt es auch als kurze Quizze in der App: Scann einen Seiten-Code und wähl App.' : t('Every exercise of this chapter is also a short quiz in the app: scan any page code and choose App.')}</p>
 				{#if pages[c.id]?.woerter}<p class="chapter-url">{c.german ? 'Das ganze Kapitel in der App' : t('The whole chapter in the app')}: <a href={pages[c.id]!.woerter!.url}>{shortUrl(pages[c.id]!.woerter!.url)}</a></p>{/if}
 			</div>
-			{@render newsCard(i, newsQr[c.id] ?? '')}
+			{#if W.newsletter}{@render newsCard(i, newsQr[c.id] ?? '')}{/if}
 			<p class="eyebrow notes-title">{c.german ? 'Meine Notizen' : t('Meine Notizen · my notes')}</p>
 			<div class="fill"><div class="fill-lines"></div></div>
 			{@render foot(p + PAGES - 2, c)}
@@ -1076,15 +1113,15 @@
 		<section class="page {side(p + PAGES - 1)} dict" data-accent={c.accent}>
 			<header class="head small">
 				<p class="eyebrow">{c.german ? 'Bildwörterbuch' : t('Bildwörterbuch · picture dictionary')}{@render day(5)}</p>
-				<h2 lang="de">{c.title}</h2>
+				<h2 lang={W.lang}>{c.title}</h2>
 			</header>
 			<p class="intro">{c.german ? 'Alle Wörter mit Bild aus diesem Kapitel auf einer Seite. Deck die Wörter zu und sag sie zu den Bildern. Deck die Bilder zu und zeichne sie zu den Wörtern.' : t('Every pictured word of this chapter on one page. Cover the words, say them from the pictures; cover the pictures, draw them from the words.')}</p>
-			<ul class="grid big" style:--cols={guided ? dictTiles(Math.min(35, picturedWords(c).length)).cols : null} style:--tile={guided ? `${dictTiles(Math.min(35, picturedWords(c).length)).img}mm` : null}>
-				{#each picturedWords(c).slice(0, 35) as w (w.de)}
+			<ul class="grid big" style:--cols={guided ? dictTiles(Math.min(35, picturedWords(c, W).length)).cols : null} style:--tile={guided ? `${dictTiles(Math.min(35, picturedWords(c, W).length)).img}mm` : null}>
+				{#each picturedWords(c, W).slice(0, 35) as w (w.de)}
 					{@const a = article(w.de)}
 					<li>
 						<img src="/img/{w.image}.webp" alt="" />
-						<span class="de" class:long={bare(w.de).length > 12} lang="de">{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
+						<span class="de" class:long={bare(w.de).length > 12} lang={W.lang}>{#if a}<b class="art {a}">{a}</b>&nbsp;{/if}{bare(w.de)}</span>
 						{#if plural(w.pl)}<span class="pl">{plural(w.pl)}</span>{/if}
 						<span class="en">{w.en}</span>
 					</li>
@@ -1104,12 +1141,12 @@
 			{#if x.code}
 				<a class="page-code" href={x.code.url}>
 					{@html x.code.svg}
-					<span>{listening ? 'Hören' : 'Hören, prüfen'}</span>
+					<span>{listening ? W.L.listen : W.L.codeReading}</span>
 				</a>
 			{/if}
 			<header class="head small">
-				<p class="eyebrow">{listening ? 'Mehr hören' : 'Mehr lesen'} · {i + 1}</p>
-				<h2 lang="de">{x.title}</h2>
+				<p class="eyebrow">{listening ? W.L.extraListen : W.L.extraRead} · {i + 1}</p>
+				<h2 lang={W.lang}>{x.title}</h2>
 			</header>
 			{#if x.photo}
 				<figure class="photo band">
@@ -1119,23 +1156,23 @@
 				<figure class="photo band drawn"><img src="/img/{x.image}.webp" alt="" /></figure>
 			{/if}
 			{#if listening}
-				<p class="intro" lang="de">Lies zuerst die Fragen. Scanne dann den Code und hör den Text zweimal. Kreuze beim zweiten Hören an. Den Text zum Nachlesen findest du auf der nächsten Seite.</p>
+				<p class="intro" lang={W.lang}>{W.L.extraListenIntro}</p>
 				{@render mcq(x)}
 			{:else}
-				<div class="extra-text" lang="de">
+				<div class="extra-text" lang={W.lang}>
 					{#each x.passage.split(/\n{2,}/) as para, j (j)}<p class:short={para.length < 60}>{para}</p>{/each}
 				</div>
 			{/if}
-			<footer class="foot"><span class="tnum">{p}</span><span lang="de">Mehr lesen und hören · <i>{x.title}</i></span></footer>
+			<footer class="foot"><span class="tnum">{p}</span><span lang={W.lang}>{W.L.extrasTitle} · <i>{x.title}</i></span></footer>
 		</section>
 		<section class="page {side(p + 1)} extra">
 			<header class="head small">
-				<p class="eyebrow">{listening ? 'Zum Nachlesen' : 'Fragen zum Text'}</p>
-				<h2 lang="de">{x.title}</h2>
+				<p class="eyebrow">{listening ? W.L.toRead : W.L.textQuestions}</p>
+				<h2 lang={W.lang}>{x.title}</h2>
 			</header>
 			{#if listening}
-				<p class="intro" lang="de">Lies den Text erst, nachdem du ihn gehört hast. Unterstreiche, was du beim Hören nicht verstanden hast.</p>
-				<div class="extra-text talk" lang="de">
+				<p class="intro" lang={W.lang}>{W.L.extraReadAfterIntro}</p>
+				<div class="extra-text talk" lang={W.lang}>
 					{#each x.passage.split(/\n+/) as line, j (j)}
 						{@const l = speakerLine(line)}
 						<!-- The space is an expression: Svelte trims a bare one before the block's end, and the name ran into the line. -->
@@ -1143,11 +1180,11 @@
 					{/each}
 				</div>
 			{:else}
-				<p class="intro" lang="de">Kreuze an. Zu jeder Frage passt genau eine Antwort. Such die Stelle im Text und unterstreiche sie.</p>
+				<p class="intro" lang={W.lang}>{W.L.extraQuestionsIntro}</p>
 				{@render mcq(x)}
-				{@render filler('Fass den Text in wenigen Sätzen zusammen. Schreib dann einen Satz dazu, was du selbst darüber denkst.', true)}
+				{@render filler(W.L.extraSummary, true)}
 			{/if}
-			<footer class="foot"><span class="tnum">{p + 1}</span><span lang="de">Mehr lesen und hören · <i>{x.title}</i></span></footer>
+			<footer class="foot"><span class="tnum">{p + 1}</span><span lang={W.lang}>{W.L.extrasTitle} · <i>{x.title}</i></span></footer>
 		</section>
 	{/each}
 
@@ -1162,14 +1199,14 @@
 				{#each chunk as c (c.id)}
 					<section>
 						<h3><b>{c.n}</b> {c.title}</h3>
-						{#each chapterKey(c) as part (part.part)}
+						{#each chapterKey(c, W) as part (part.part)}
 							<h4>{part.part}</h4>
 							{#each part.entries as x (x.exercise)}
 								<p>
 									<span class="n">{x.exercise}</span> <em>{x.title}</em> ·
-									{#each x.answers as a, j (j)}{#if j}<span class="sep">&ensp;·&ensp;</span>{/if}<span lang="de">{#if a.q}<span class="q">{a.q}</span>&nbsp;{/if}<strong>{a.a}</strong></span>{/each}
+									{#each x.answers as a, j (j)}{#if j}<span class="sep">&ensp;·&ensp;</span>{/if}<span lang={W.lang}>{#if a.q}<span class="q">{a.q}</span>&nbsp;{/if}<strong>{a.a}</strong></span>{/each}
 									{#if x.note}<i> {x.note}</i>{/if}
-									{#if x.model}<i> {t('For example:')}</i> <span class="model-key" lang="de">{x.model}</span>{/if}
+									{#if x.model}<i> {t('For example:')}</i> <span class="model-key" lang={W.lang}>{x.model}</span>{/if}
 								</p>
 							{/each}
 						{/each}
@@ -1179,8 +1216,8 @@
 			<!-- The longer texts' answers close the last answers page, which has
 			     room to spare; the credits page alone ran over in A2.1. -->
 			{#if k === keyPages.length - 2 && extras.length}
-				<div class="extra-key" lang="de">
-					<p class="eyebrow">Mehr lesen und hören · Lösungen</p>
+				<div class="extra-key" lang={W.lang}>
+					<p class="eyebrow">{W.L.extraKey}</p>
 					{#each extras as x, i (x.id)}
 						<p><b>{i + 1}</b> <em>{x.title}</em> · {#each x.questions as q, j (j)}{#if j}&ensp;·&ensp;{/if}{j + 1}&nbsp;<strong>{LETTERS[q.correct]}</strong>{/each}</p>
 					{/each}
@@ -1188,10 +1225,10 @@
 			{/if}
 			{#if k === keyPages.length - 1}
 				<div class="credits full">
-					<p class="eyebrow">Die Fotos · picture credits</p>
+					<p class="eyebrow">{W.L.credits}</p>
 					{#each [...new Set([...book.chapters.flatMap((c) => [c.opener.photo, ...c.reading.photos.map((x) => x.photo), ...c.grammar.flatMap((g) => (g.photo ? [g.photo.photo] : [])), c.document.photo]), ...extras.flatMap((x) => (x.photo ? [x.photo] : []))])] as id (id)}
 						{@const line = creditLine(id, hidesEnglish(book.level))}
-						{#if line}<p><span lang="de">{credits[id]?.title.replace(/\.[a-z]+$/i, '').replace(/_/g, ' ')}</span>: {line}.</p>{/if}
+						{#if line}<p><span lang={W.lang}>{credits[id]?.title.replace(/\.[a-z]+$/i, '').replace(/_/g, ' ')}</span>: {line}.</p>{/if}
 					{/each}
 					<p>{hidesEnglish(book.level) ? 'Wortbilder: mit KI erstellt (Google Gemini) für Language Quiz. Diagramme und Gestaltung: Language Quiz.' : t('Word pictures: made with AI (Google Gemini) for Language Quiz. Diagrams and design: Language Quiz.')}</p>
 				</div>
@@ -1206,7 +1243,7 @@
 	<section class="page {side(keyPage + keyPages.length)} notes-page">
 		<header class="head small">
 			<p class="eyebrow">{hidesEnglish(book.level) ? 'Notizen' : t('Notizen · notes')}</p>
-			<h2 lang="de">Meine Notizen</h2>
+			<h2 lang={W.lang}>{W.L.myNotes}</h2>
 		</header>
 		<div class="notes-lines" aria-hidden="true"></div>
 		<footer class="foot"><span class="tnum">{keyPage + keyPages.length}</span><span>{book.title} · {book.subtitle}</span></footer>
@@ -1215,9 +1252,12 @@
 	     new things on the site show first, and a bit of German every day.
 	     Its facing page is the newsletter. The phone is drawn, not a photo,
 	     in the Reels' own night blue and gold. -->
-	{#if true}
+	{#if W.newsletter}
+		<!-- news:begin -->
 		{@const de = hidesEnglish(book.level)}
 		{@const post = bookInstaPost(book.level)}
+		<!-- The account's posts teach German: another course's book shows its own cover in the phone instead. -->
+		{@const own = W.lang === 'de' ? null : bookEntry(W.course, book.level)}
 		<section class="page {side(keyPage + keyPages.length + 1)} insta-page">
 			<p class="ip-kick"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4.2" /><circle cx="17.3" cy="6.7" r="1" class="dot" /></svg> Instagram · @language.quiz</p>
 			<h2>{de ? 'Sieh, was neu ist. Lern etwas Neues.' : t("See what's new. Learn something new.")}</h2>
@@ -1225,8 +1265,10 @@
 			<div class="ip-mid">
 				<!-- A real post, as it went out: a different one per level (domain/bookInsta). -->
 				<figure class="ip-shot">
-					<div class="ip-phone" class:square={post.square} aria-hidden="true">
-						{#if post.square}
+					<div class="ip-phone" class:square={post.square && !own} aria-hidden="true">
+						{#if own}
+							<img class="ip-own" src={bookCover(own, 'es')} alt="" width="640" height="905" />
+						{:else if post.square}
 							<span class="ip-feedhead"><span class="ip-avatar">Q</span> language.quiz</span>
 							<img src={bookInstaImage(post)} alt="" width="720" height="720" />
 							<span class="ip-feedfoot">♡ &nbsp;💬 &nbsp;➤<span>🔖</span></span>
@@ -1235,7 +1277,7 @@
 						{/if}
 						<span class="ip-notch"></span>
 					</div>
-					{#if post.credit}<figcaption>{de ? 'Foto' : t('Photo')}: {post.credit}, Wikimedia Commons</figcaption>{/if}
+					{#if post.credit && !own}<figcaption>{de ? 'Foto' : t('Photo')}: {post.credit}, Wikimedia Commons</figcaption>{/if}
 				</figure>
 				<ul class="ip-list">
 					{#each [
@@ -1258,13 +1300,17 @@
 				</span>
 			</a>
 		</section>
+		<!-- news:end -->
+	{:else}
+		{@render notesPage(keyPage + keyPages.length + 1)}
 	{/if}
 	<!-- The last page before the back cover: the reader has just finished the
 	     book, and this whole sheet asks for one thing. All four figures, the
 	     reasons in a line each, one big code. -->
-	{#if true}
+	{#if W.newsletter}
+		<!-- news:begin -->
 		{@const de = hidesEnglish(book.level)}
-		{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, 'end')}
+		{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, 'end', W.course)}
 		<section class="page {side(keyPage + keyPages.length + 2)} news-page">
 			<p class="np-kick">{de ? `Geschafft! · ${book.level} ist fertig` : t('Geschafft! · You finished {level}', { level: book.level })}</p>
 			<h2>{de ? 'Hör hier nicht auf.' : t("Don't stop here.")}</h2>
@@ -1297,6 +1343,9 @@
 				<!-- Instagram has the facing page to itself. -->
 			</div>
 		</section>
+		<!-- news:end -->
+	{:else}
+		{@render notesPage(keyPage + keyPages.length + 2)}
 	{/if}
 	<!-- back cover -->
 	<section class="page left back">{@render backCover()}</section>

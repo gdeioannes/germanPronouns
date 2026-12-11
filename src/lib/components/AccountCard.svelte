@@ -62,6 +62,7 @@
 			<p class="lede">
 				Signed in as <strong>{account.email}</strong>. Your scores, streaks and
 				medals are backed up, and open the same on any device you sign in on.
+				Your courses come along too: <a href="/settings#courses">see them</a>.
 			</p>
 			<p class="sync" role="status">
 				<Icon name="cloud" size="1.05em" />

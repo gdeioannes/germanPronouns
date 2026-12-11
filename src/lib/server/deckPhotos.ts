@@ -14,15 +14,29 @@ export interface CardPhoto {
 	credit: string;
 }
 
-export function deckPhotos(courseId: string, quizzes: Pick<QuizSummary, 'id' | 'level'>[]): Record<string, CardPhoto> {
+export function deckPhotos(courseId: string, quizzes: (Pick<QuizSummary, 'id' | 'level'> & { image?: string })[]): Record<string, CardPhoto> {
 	const credits = photoCredits(courseId);
 	// The licence's credit, from Commons' own data (domain/credits); the full line is on /credits.
 	const credit = (photo: string) => creditShort(photo) ?? '';
 	const out: Record<string, CardPhoto> = {};
 	for (const level of new Set(quizzes.map((q) => q.level ?? ''))) {
 		const book = level ? loadBook2(courseId, level) : null;
-		if (!book?.chapters.length) continue;
 		const of = (photo: string): CardPhoto => ({ photo, credit: credit(photo) });
+		// No book in this format: photos of its own, or the level's pool.
+		if (!book?.chapters.length) {
+			// The English course: the level's own pool of photos (en_a1_1_foto_…), in turn.
+			const stem = level.toLowerCase().replace('.', '_');
+			const pool = Object.keys(credits).filter((id) => id.startsWith(`${courseId.slice(0, 2)}_${stem}_foto_`));
+			let i = 0;
+			for (const q of quizzes) {
+				if (q.level !== level) continue;
+				if (credits[q.id]) out[q.id] = of(q.id);
+				// A text with a scene drawn for it keeps that.
+				else if (q.image === q.id) continue;
+				else if (pool.length) out[q.id] = of(pool[i++ % pool.length]);
+			}
+			continue;
+		}
 		const named = new Map<string, CardPhoto>();
 		for (const c of book.chapters) for (const q of [c.quiz, c.listenQuiz, c.speakQuiz]) if (q) named.set(q, of(c.opener.photo));
 		// An exercise with a photo of its own (a credit filed under the exercise

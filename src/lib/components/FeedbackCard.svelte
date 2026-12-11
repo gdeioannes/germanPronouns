@@ -12,6 +12,8 @@
 	// offers sharing and a quote).
 	import Sheet from '$lib/components/Sheet.svelte';
 	import { t, tk } from '$lib/i18n/t';
+	import { page } from '$app/state';
+	import { englishHere } from '$lib/state/courses.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { announce } from '$lib/a11y.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
@@ -27,7 +29,7 @@
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import { shareLink, trackShare, whatsappLink } from '$lib/services/share';
 	import { withLang } from '$lib/i18n/paths';
-	import { BOOKS, bookPageHref, hasLocalPdf } from '$lib/content/books';
+	import { BOOKS, bookPageHref, englishBookNamed, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
 
 	const STARS = [1, 2, 3, 4, 5];
@@ -115,6 +117,9 @@
 		[{ de: 'HAUS', art: 'das', gold: true }, { de: 'BAUM', art: 'der', gold: true }]
 	];
 	const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+	/** On the English course the same questions are about English (it is read in Spanish). */
+	const tc = (text: string) => (englishHere(page.url.pathname) ? t(text).replace(/alemán/g, 'inglés') : t(text));
 
 	/** "Deutsch A1.2" for a course book, a classic's own title, anything else as it is. */
 	function bookName(book: string): string {
@@ -215,13 +220,16 @@
      chapters, download) in their language where it has that edition; a
      classic, or anything else, sends the whole shelf. -->
 {#snippet sendOn()}
+	{@const english = englishBookNamed(feedback.dl?.book)}
 	{@const course = BOOKS.find((b) => b.level === feedback.dl?.book)}
-	{@const booksPath = course ? withLang(hasLocalPdf(course, lang.current) ? lang.local : null, bookPageHref(course)) : withLang(lang.local, '/books')}
-	{@const words = course
+	{@const booksPath = english ? bookPageHref(english) : course ? withLang(hasLocalPdf(course, lang.current) ? lang.local : null, bookPageHref(course)) : withLang(lang.local, '/books')}
+	{@const words = english
+		? `Pensé en ti: English ${english.level}, un libro de inglés gratis con audio. Sin registro y sin pagar nada.`
+		: course
 		? t('I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.', { book: bookName(course.level) })
 		: t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
 	<div class="send-on">
-		<p class="send-on-q">{t('Know someone who is learning German?')}</p>
+		<p class="send-on-q">{english ? '¿Conoces a alguien que esté aprendiendo inglés?' : t('Know someone who is learning German?')}</p>
 		<div class="row">
 			<a
 				class="btn wa"
@@ -401,7 +409,7 @@
 				id="feedback-quote"
 				rows="3"
 				maxlength={QUOTE_MAX}
-				placeholder={t('What did it do for your German?')}
+				placeholder={tc('What did it do for your German?')}
 				bind:value={quote}
 			></textarea>
 			<label for="feedback-name">{t('Your first name')} <span class="opt">{t('(optional — empty shows "a reader")')}</span></label>
@@ -445,7 +453,7 @@
 				></textarea>
 			{/if}
 			<label for="feedback-wish">
-				{t('What would help you learn German better? Tell us what you need :)')}
+				{tc('What would help you learn German better? Tell us what you need :)')}
 				<span class="opt">{t('(optional)')}</span>
 			</label>
 			<textarea
