@@ -68,6 +68,32 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-12",
+    course: "all",
+    title: "The card deck deals what you are ready for",
+    items: [
+      "The deck used to shuffle a whole level, so a beginner could get a reading before the grammar it uses. Now every exercise knows which drills it builds on, and it comes up more often the more of them you have finished: rarely with none, always with all.",
+      "A new course starts in order: the first four drills come on top one at a time (in German: numbers, pronouns, articles, plural), and readings and listenings join as soon as their drills are done.",
+      "Exercises from the next level stay away at the start and come in gradually as you finish the drills of your own level.",
+      "More variety: two cards of the same kind no longer follow each other when there is another kind to show, and a card you saw and did not play waits a few hands before it returns.",
+      "Nothing is locked. Every exercise is still open in the list of all exercises, and an exercise you have started is never held back.",
+      "How it was checked: by simulation, not with learners yet. 200 simulated beginners per course played 30 exercises each. Before, about 14 of the 30 were exercises with less than half of their drills done; now it is between one and two.",
+      "How it was done: by AI (Claude Fable 5.2 and Claude Opus 5.5). The list of which exercise builds on which was made from each exercise's topics and has not been read in full by a person.",
+    ],
+    es: {
+      title: "El mazo reparte lo que ya puedes hacer",
+      items: [
+        "Antes el mazo mezclaba todo el nivel, y a un principiante le podía tocar una lectura antes de la gramática que usa. Ahora cada ejercicio sabe en qué ejercicios de práctica se apoya, y aparece más seguido cuantos más hayas terminado: casi nunca con ninguno, siempre con todos.",
+        "El curso empieza en orden: los cuatro primeros ejercicios salen arriba uno por uno (saludos, alfabeto, números y pronombres), y las lecturas y las escuchas llegan en cuanto terminas su práctica.",
+        "Los ejercicios del nivel siguiente no aparecen al principio y van entrando poco a poco, a medida que terminas la práctica de tu nivel.",
+        "Más variedad: ya no salen dos tarjetas del mismo tipo seguidas cuando hay otro tipo para mostrar, y una tarjeta que viste y no jugaste espera unas manos antes de volver.",
+        "Nada está bloqueado. Todos los ejercicios siguen abiertos en la lista de todos los ejercicios, y un ejercicio que ya empezaste nunca se retiene.",
+        "Cómo se comprobó: con una simulación, todavía no con estudiantes. 200 principiantes simulados por curso jugaron 30 ejercicios cada uno. Antes, unos 15 de los 30 eran ejercicios con menos de la mitad de su práctica hecha; ahora son entre uno y dos.",
+        "Cómo se hizo: con IA (Claude Fable 5.2 y Claude Opus 5.5). La lista de qué ejercicio se apoya en cuál se hizo a partir de los temas de cada ejercicio y ninguna persona la ha leído completa.",
+      ],
+    },
+  },
+  {
+    date: "2026-12-12",
     course: "en_cert_a1",
     title: "Ejercicios más cortos, todo en español y fotos revisadas",
     items: [

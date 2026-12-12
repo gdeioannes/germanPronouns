@@ -316,6 +316,8 @@ export const TR: Record<string, string> = {
 	'A stretch: {level}, two steps up from where you are.': 'Biraz zorlanacaksın: {level}, bulunduğun yerden iki basamak yukarıda.',
 	'A peek at {level}, one step up from where you are.': '{level} seviyesine bir bakış, bulunduğun yerden bir basamak yukarıda.',
 	'Back at {level} — a quick one to keep it warm.': 'Yeniden {level}: unutmamak için kısa bir tur.',
+	"Step {n} of {total} to get started: the course begins here.":
+		"Başlamak için {total} adımdan {n}. adım: kurs burada başlıyor.",
 	'Your first {level} exercise — a taste of the level.': 'İlk {level} alıştırman: seviyeyi tatmak için.',
 	'New at {level}, where you have {done} of {total} done.': '{level} seviyesinde yeni; orada {total} alıştırmadan {done} tanesini bitirdin.',
 	'You started this one and missed {percent}% of answers — finish it off.':

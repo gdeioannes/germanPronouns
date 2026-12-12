@@ -521,6 +521,8 @@ export const UK: Record<string, string> = {
 		"Зазирни в {level}, на крок вище, ніж ти зараз.",
 	"Back at {level} — a quick one to keep it warm.":
 		"Знову {level}: коротка вправа, щоб не забувалося.",
+	"Step {n} of {total} to get started: the course begins here.":
+		"Крок {n} з {total} на старті: курс починається тут.",
 	"Your first {level} exercise — a taste of the level.":
 		"Твоя перша вправа рівня {level}: спробуй рівень на смак.",
 	"New at {level}, where you have {done} of {total} done.":

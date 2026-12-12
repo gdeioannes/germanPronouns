@@ -521,6 +521,8 @@ export const ES: Record<string, string> = {
 		"Un vistazo a {level}, un paso por encima de donde estás.",
 	"Back at {level} — a quick one to keep it warm.":
 		"De vuelta en {level}: uno rápido para no perder la práctica.",
+	"Step {n} of {total} to get started: the course begins here.":
+		"Paso {n} de {total} para empezar: el curso empieza aquí.",
 	"Your first {level} exercise — a taste of the level.":
 		"Tu primer ejercicio de {level}: una muestra del nivel.",
 	"New at {level}, where you have {done} of {total} done.":

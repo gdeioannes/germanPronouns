@@ -65,13 +65,16 @@ describe('courseLevels / deckLevel', () => {
 });
 
 describe('buildDeck', () => {
-	it('deals a full deck to a newcomer from the first sub-level and the one above', () => {
+	it('deals a newcomer the first opening drill, then the first sub-level and the one above', () => {
 		const deck = buildDeck(COURSE, {}, opts());
-		expect(deck.length).toBeGreaterThan(0);
-		expect(deck.every((c) => c.kind === 'fresh')).toBe(true);
+		expect(deck[0].quiz.id).toBe('zahlen');
+		expect(deck.slice(1).every((c) => c.kind === 'fresh')).toBe(true);
 		expect(deck.map((c) => c.quiz.level)).not.toContain('A2.1');
 		expect(deck.map((c) => c.quiz.level)).not.toContain('B2.1');
-		expect(deck[0].reason).toMatch(/first A1.1 exercise/);
+		// The listening leans on the numbers drill, so it only fills the back of
+		// a hand that would otherwise be short.
+		const ids = deck.map((c) => c.quiz.id);
+		expect(ids.indexOf('hoeren')).toBeGreaterThan(ids.indexOf('artikel'));
 	});
 
 	it('follows the level the learner picked', () => {
@@ -121,7 +124,8 @@ describe('buildDeck', () => {
 			big.push(quiz(`weak${i}`, 'fillBlank', 'A1.1', ['x']));
 			facts[`weak${i}`] = done(0.5, { lastPlayedAt: NOW - 2 * DAY });
 		}
-		for (let i = 0; i < 20; i++) big.push(quiz(`new${i}`, 'fillBlank', 'A1.1', ['y']));
+		// Each on a topic of its own, so none is another's prerequisite.
+		for (let i = 0; i < 20; i++) big.push(quiz(`new${i}`, 'fillBlank', 'A1.1', [`y${i}`]));
 		for (let i = 0; i < 20; i++) big.push(quiz(`up${i}`, 'listening', 'A1.2', ['z']));
 		const deck = buildDeck(big, facts, { random: seeded(7), now: NOW, size: 12 });
 		const repair = deck.filter((c) => c.kind === 'practise' || c.kind === 'review').length;

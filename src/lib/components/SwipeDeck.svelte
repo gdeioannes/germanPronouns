@@ -131,6 +131,13 @@
 	/** "1" once the learner has swiped (or pressed) once: the coach never returns. */
 	const COACH_KEY = 'deck_swipe_coached';
 	const SKIPPED_LIMIT = 80;
+	// Cards that reached the top of a hand, newest last. The next deals draw
+	// them only after everything else (deck.ts `recent`), so returning from an
+	// exercise does not show the same few cards again. Progress-like, so
+	// "quiz_" lets start-over wipe it.
+	const RECENT_KEY = untrack(() => courseKey('quiz_deck_recent', course.id));
+	const RECENT_LIMIT = 8;
+	let recent: string[] = [];
 	/** The word check's card ("Your level"): no exercise behind it, the check's own page. */
 	const CHECK_CARD_ID = 'level-check';
 	const CHECK_PATH = '/level-check/words?start';
@@ -308,6 +315,13 @@
 		} catch {
 			skipped = [];
 		}
+		try {
+			const raw = await storage.get(RECENT_KEY);
+			const parsed = raw ? JSON.parse(raw) : [];
+			recent = Array.isArray(parsed) ? parsed.map(String) : [];
+		} catch {
+			recent = [];
+		}
 		const picked = await storage.get(LEVEL_KEY);
 		level = picked && levels.includes(picked) ? picked : null;
 		openId = await lastOpened(course.id);
@@ -330,11 +344,11 @@
 		}
 		const exclude = new Set(resume ? [resume.quiz.id] : []);
 		const size = DEFAULT_SIZE - (resume ? 1 : 0);
-		deck = buildDeck(course.quizzes, known, { level, pace, size, exclude, skipped: new Set(skipped) });
+		deck = buildDeck(course.quizzes, known, { level, pace, size, exclude, skipped: new Set(skipped), recent: new Set(recent) });
 		if (deck.length === 0 && skipped.length > 0) {
 			skipped = [];
 			void storage.set(SKIPPED_KEY, '[]');
-			deck = buildDeck(course.quizzes, known, { level, pace, size, exclude });
+			deck = buildDeck(course.quizzes, known, { level, pace, size, exclude, recent: new Set(recent) });
 		}
 		// Surprises: Ja oder Nein?, the word check or Wortblöcke.
 		// At most one a hand, and none at all with surprises turned off in
@@ -406,6 +420,16 @@
 	let pointerId: number | null = null;
 
 	const top = $derived(deck[0] ?? null);
+
+	// Remember each exercise card that reaches the top (see RECENT_KEY).
+	$effect(() => {
+		const id = top && top.kind !== 'continue' ? top.quiz.id : null;
+		if (!id || !loaded) return;
+		untrack(() => {
+			recent = [...recent.filter((r) => r !== id), id].slice(-RECENT_LIMIT);
+			void storage.set(RECENT_KEY, JSON.stringify(recent));
+		});
+	});
 	const lean = $derived(Math.max(-1, Math.min(1, dx / threshold)));
 	const decided = $derived(Math.abs(dx) >= threshold);
 

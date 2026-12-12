@@ -23,6 +23,7 @@
 		"story-review": "node tool/review-story.mjs",
 		"dictionary": "node tool/build-dictionary.mjs",
 		"charts": "node tool/gen-charts.mjs",
+		"prereqs": "node tool/prerequisites.mjs",
 		"media:sync": "node tool/media-sync.mjs"
 	},
 	"devDependencies": {

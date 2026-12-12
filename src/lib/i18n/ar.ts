@@ -1717,6 +1717,8 @@ export const AR: Record<string, string> = {
 		"نظرة إلى {level}، خطوة فوق مستواك.",
 	"Back at {level} — a quick one to keep it warm.":
 		"عودة إلى {level}، تمرين سريع ليبقى حاضرًا.",
+	"Step {n} of {total} to get started: the course begins here.":
+		"الخطوة {n} من {total} للبدء: الدورة تبدأ من هنا.",
 	"Your first {level} exercise — a taste of the level.":
 		"أول تمرين لك في {level}، تذوّق للمستوى.",
 	"New at {level}, where you have {done} of {total} done.":

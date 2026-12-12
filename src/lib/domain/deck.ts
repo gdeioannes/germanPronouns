@@ -22,15 +22,25 @@
 // one above, a little of the one below — plus "learn next" / "build on a
 // strength" picks that connect to what is already done.
 //
+// New material respects what it leans on (prerequisites.ts): a reading that
+// uses the numbers is dealt with a chance that grows with the number drills
+// finished, the course opens with its first drills in order, the level above
+// opens up as the learner gets going, and a hand never opens on an exercise
+// the learner is not ready for. Nothing is ever locked: the chance has a
+// floor, and a hand the rolls would leave short is filled all the same.
+//
 // Sameness is fought in two ways. Within a pool, cards are drawn by a
 // rank-weighted lottery rather than taking the top of the list, so a good
 // candidate that lost the toss today shows up tomorrow. And a pool that is
 // short hands its unused slots to the others, so the deck is always full.
+// On top of that, cards seen on top of recent hands wait at the back of
+// their pool, and a hand is ordered so that neighbours differ in type.
 
 import type { QuizSummary as Quiz, QuizType } from '$lib/content/types';
 import { recommend, WEAK_MISTAKE_RATE, type QuizFacts, type RecommendationKind } from './recommend';
 import { reviewDue, strengths } from './review';
 import { estimateLevel, levelsOf } from './level';
+import { credits, dealChance, peekChance, readiness, starterPath } from './prerequisites';
 
 import { t, tk } from '$lib/i18n/t';
 export type DeckKind = RecommendationKind | 'review' | 'fresh' | 'continue' | 'story' | 'play' | 'check' | 'wort';
@@ -61,6 +71,11 @@ export interface DeckOptions {
 	skipped?: Set<string>;
 	/** Ids never to deal at all. */
 	exclude?: Set<string>;
+	/**
+	 * Cards seen on top of recent hands and not played: drawn only after
+	 * everything else, so a narrow pool does not deal the same ones every time.
+	 */
+	recent?: Set<string>;
 	/** How the learner wants to move; shapes the mix. Defaults to "steady". */
 	pace?: DeckPace;
 	/** How many cards to deal. */
@@ -204,6 +219,7 @@ export function buildDeck(
 	options: DeckOptions = {}
 ): DeckCard[] {
 	const skipped = options.skipped ?? new Set<string>();
+	const recent = options.recent ?? new Set<string>();
 	const exclude = options.exclude ?? new Set<string>();
 	const size = options.size ?? DEFAULT_SIZE;
 	const random = options.random ?? Math.random;
@@ -236,6 +252,51 @@ export function buildDeck(
 
 	const recs = recommend(quizzes, facts, exclude, { floorLevel: options.level });
 
+	// ---- the opening line ---------------------------------------------------
+	// At the course's first sub-level, the next of its first drills comes on
+	// top (numbers, then pronouns, …), one at a time, until each is finished
+	// or swiped away.
+	const path = centreIndex === 0 ? starterPath(quizzes) : [];
+	const step = path.findIndex((quiz) => open(quiz) && !facts[quiz.id]?.done);
+	const starter: DeckCard[] =
+		step < 0
+			? []
+			: [
+					{
+						kind: 'next',
+						quiz: path[step],
+						reason: t('Step {n} of {total} to get started: the course begins here.', {
+							n: step + 1,
+							total: path.length
+						})
+					}
+				];
+
+	// ---- prerequisites (prerequisites.ts) ----------------------------------
+	// A new card is let in with a chance that grows with its finished
+	// prerequisites: none one time in ten, half about one in two, all always.
+	// Looking ahead waits for the learner to get going at their own level
+	// (rule 6): at the first sub-level, and wherever the level is worked out
+	// from progress. One roll per exercise per deal, however many pools it
+	// sits in.
+	const credit = credits(quizzes, facts);
+	const pinned = !!options.level && levels.includes(options.level);
+	const peek = centreIndex === 0 || !pinned ? peekChance(quizzes, facts, centre) : 1;
+	const rolled = new Map<string, boolean>();
+	const chances = new Map<string, number>();
+	const ready = (card: DeckCard) => {
+		const id = card.quiz.id;
+		if (!rolled.has(id)) {
+			const r = readiness(card.quiz, quizzes, facts, credit);
+			const untouched = !facts[id]?.done && !(facts[id]?.answered ?? 0);
+			const ahead = untouched && levelIndex(card.quiz) > centreIndex ? peek : 1;
+			const chance = dealChance(r) * ahead;
+			chances.set(id, chance);
+			rolled.set(id, chance >= 1 || random() < chance);
+		}
+		return rolled.get(id)!;
+	};
+
 	// ---- the three groups, each ranked best-first ------------------------
 	const repair = dedupe([
 		...recs.practise.filter((r) => open(r.quiz) && worthRepairing(r.quiz)),
@@ -243,25 +304,32 @@ export function buildDeck(
 			(pick): DeckCard => ({ kind: 'review', quiz: pick.quiz, reason: pick.reason })
 		)
 	]);
-	const explore = dedupe([
+	const exploreAll = dedupe([
 		...recs.next.filter((r) => open(r.quiz) && inWindow(r.quiz)),
 		...strengths(quizzes, facts, open, inWindow).map(
 			(pick): DeckCard => ({ kind: 'next', quiz: pick.quiz, reason: pick.reason })
 		),
 		...recs.mix.filter((r) => open(r.quiz) && inWindow(r.quiz))
 	]);
-	const freshPool = fresh(quizzes, facts, open, levels, centreIndex, pace.levels, random);
+	const freshAll = fresh(quizzes, facts, open, levels, centreIndex, pace.levels, random);
+	const explore = exploreAll.filter(ready);
+	const freshPool = freshAll.filter(ready);
 
 	// ---- quotas, with spill-over ------------------------------------------
+	const room = Math.max(0, size - starter.length);
 	const want = {
-		repair: Math.round(size * pace.quota.repair),
-		explore: Math.round(size * pace.quota.explore),
+		repair: Math.round(room * pace.quota.repair),
+		explore: Math.round(room * pace.quota.explore),
 		fresh: 0
 	};
-	want.fresh = size - want.repair - want.explore;
+	want.fresh = room - want.repair - want.explore;
 
-	const seen = new Set<string>();
-	const draw = (pool: DeckCard[], n: number) => lottery(pool, n, seen, random);
+	const seen = new Set<string>(starter.map((card) => card.quiz.id));
+	// Recently seen cards wait at the back: drawn only once the rest is used up.
+	const draw = (pool: DeckCard[], n: number) => {
+		const first = lottery(pool.filter((card) => !recent.has(card.quiz.id)), n, seen, random);
+		return [...first, ...lottery(pool, n - first.length, seen, random)];
+	};
 	// The narrow pools draw first so the wide fresh pool cannot eat their
 	// candidates (a "learn next" quiz is also an untouched one).
 	const repairPicked = draw(repair, want.repair);
@@ -273,7 +341,7 @@ export function buildDeck(
 	};
 	// Whatever is left over goes to the pools that still have candidates,
 	// fresh first (it is the widest), then repair, then explore.
-	let short = size - picked.repair.length - picked.fresh.length - picked.explore.length;
+	let short = room - picked.repair.length - picked.fresh.length - picked.explore.length;
 	for (const key of ['fresh', 'repair', 'explore'] as const) {
 		if (short <= 0) break;
 		const pool = key === 'fresh' ? freshPool : key === 'repair' ? repair : explore;
@@ -282,7 +350,68 @@ export function buildDeck(
 		short -= extra.length;
 	}
 
-	return interleave([picked.repair, picked.fresh, picked.explore], random);
+	// The rolls never leave a hand short while there is something to deal:
+	// what they held back fills the last places, the nearest to ready first.
+	const fillers =
+		short > 0
+			? dedupe([...freshAll, ...exploreAll])
+					.filter((card) => !seen.has(card.quiz.id))
+					.sort((a, b) => (chances.get(b.quiz.id) ?? 0) - (chances.get(a.quiz.id) ?? 0))
+					.slice(0, short)
+			: [];
+
+	// The type the learner had on top last: the hand does not open on it again.
+	const lastSeen = [...recent].at(-1);
+	const lastType = starter[0]?.quiz.type ?? quizzes.find((quiz) => quiz.id === lastSeen)?.type;
+	// A card that got in on the small chance, with most of what it needs still
+	// ahead, is there to be found by swiping, not to open the hand.
+	const settled = (card: DeckCard) => readiness(card.quiz, quizzes, facts, credit) >= SETTLED;
+	const hand = spreadTypes(
+		interleave([picked.repair, picked.fresh, picked.explore], random),
+		lastType,
+		settled,
+		starter.length
+	);
+	return [...starter.slice(0, size), ...hand, ...fillers];
+}
+
+/** Readiness from which a card may open a hand or be moved forward in it. */
+const SETTLED = 0.5;
+/** The places at the front of a hand kept for settled cards while there are any. */
+const FRONT = 2;
+
+/**
+ * Orders a hand so that no two neighbours share an exercise type while
+ * another type is left: each place takes the earliest remaining card of a
+ * different type than the one before it. The order is otherwise kept, so the
+ * groups stay spread through the deck.
+ *
+ * Only settled cards are moved forward, and the first FRONT places of the
+ * hand (`taken` of them already filled) go to settled cards while any are
+ * left: an exercise the learner is not ready for never lands on top because
+ * of its type.
+ */
+function spreadTypes(
+	cards: DeckCard[],
+	before: QuizType | undefined,
+	settled: (card: DeckCard) => boolean,
+	taken = 0
+): DeckCard[] {
+	const left = [...cards];
+	const out: DeckCard[] = [];
+	let last = before;
+	while (left.length > 0) {
+		const front = taken + out.length < FRONT;
+		const other = left.findIndex((card) => card.quiz.type !== last && settled(card));
+		const anySettled = left.findIndex(settled);
+		let at = 0;
+		if (front && anySettled >= 0) at = other >= 0 ? other : anySettled;
+		else if (left[0].quiz.type === last && other >= 0) at = other;
+		const [card] = left.splice(at, 1);
+		out.push(card);
+		last = card.quiz.type;
+	}
+	return out;
 }
 
 /** Keeps the first card for each quiz id, in order. */
