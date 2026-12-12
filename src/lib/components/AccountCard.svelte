@@ -21,8 +21,10 @@
 		/** Where the sign-in link should land the learner afterwards (a path on this site). */
 		returnTo = undefined,
 		/** Why sign in, in this spot's own words; the default is the backup pitch. */
-		reason = undefined
-	}: { heading?: boolean; returnTo?: string; reason?: string } = $props();
+		reason = undefined,
+		/** Off where the courses are listed right below (the account sheet). */
+		coursesLink = true
+	}: { heading?: boolean; returnTo?: string; reason?: string; coursesLink?: boolean } = $props();
 
 	let email = $state('');
 	let sent = $state('');
@@ -69,7 +71,7 @@
 			<p class="lede">
 				{f('Signed in as')} <strong>{account.email}</strong>.
 				{f('Your scores, streaks and medals are backed up, and open the same on any device you sign in on.')}
-				{f('Your courses come along too:')} <a href="/settings#courses">{f('see them')}</a>.
+				{#if coursesLink}{f('Your courses come along too:')} <a href="/settings#courses">{f('see them')}</a>.{/if}
 			</p>
 			<p class="sync" role="status">
 				<Icon name="cloud" size="1.05em" />

@@ -17,6 +17,8 @@
 	import { openSignIn } from '$lib/state/signin.svelte';
 	import LangSwitch from '$lib/components/LangSwitch.svelte';
 	import { explainsAllLevels } from '$lib/i18n/content.svelte';
+	import { booksOf } from '$lib/content/books';
+	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE } from '$lib/i18n/paths';
 
 	type Card = 'levels' | 'fix' | 'books' | 'voice' | 'open';
 
@@ -34,7 +36,7 @@
 		card?: Card;
 		/** The slide's own way in; the start link when left out. */
 		cta?: { label: string; href: string };
-		pins?: { a: 'der' | 'die' | 'das'; w: string; en: string; x: number; y: number }[];
+		pins?: { a: string; w: string; en: string; x: number; y: number }[];
 		credit: string;
 		/** The Commons photo the slide shows (its full credit is on /credits). */
 		photo: string;
@@ -43,7 +45,7 @@
 	// Slide one says why; the others say what the course gives you, each on a
 	// moment of life in Germany.
 	// In a second language A1–A2 are explained in it, B1–C2 in German; the slides say so.
-	const SLIDES: Slide[] = $derived([
+	const GERMAN_SLIDES: Slide[] = $derived([
 		{
 			img: 'bergmannstrasse',
 			alt: t('Friends at an outdoor café on a summer evening in Berlin-Kreuzberg'),
@@ -130,12 +132,118 @@
 	]);
 
 	const ALL_LEVELS = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1.1', 'C1.2', 'C2.1', 'C2.2'];
-	const LEVELS = ALL_LEVELS;
-	/** The level the example card marks as "your level". */
-	const YOU = $derived(lang.limited ? 'A2.1' : 'B1.1');
 	const COVERS = $derived(lang.limited ? ['a1-1', 'a1-2', 'a2-2'] : ['a1-1', 'b1-1', 'c2-2']);
 
-	let { startHref = '/start', returning = false }: { startHref?: string; returning?: boolean } = $props();
+	// The English course's slides (for Spanish speakers, so in Spanish): the
+	// same six, on the United States. Lines shared with the German course go
+	// through t(); these are the course's own.
+	const EN_HOME = `/es/course/${ENGLISH_COURSE}`;
+	const ENGLISH_SLIDES: Slide[] = [
+		{
+			img: 'en_hero',
+			alt: 'Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo',
+			focus: '50% 50%',
+			place: 'Monument Valley, Estados Unidos',
+			kicker: 'Inglés para hispanohablantes · A1 y A2',
+			title: 'Aprende inglés en voz alta y a tu ritmo.',
+			text: 'El inglés que necesitas para el café, el viaje, el trabajo y la gente que conoces. Explicado en español.',
+			pins: [
+				{ a: 'the', w: 'rock', en: 'la roca', x: 80, y: 26 },
+				{ a: 'the', w: 'desert', en: 'el desierto', x: 82, y: 56 },
+				{ a: 'the', w: 'road', en: 'la carretera', x: 58, y: 72 }
+			],
+			photo: 'en_hero',
+			credit: creditShort('en_hero') ?? ''
+		},
+		{
+			img: 'en_houses',
+			alt: 'Una fila de casas victorianas de colores en San Francisco, con los rascacielos detrás',
+			focus: '50% 60%',
+			place: 'Alamo Square, San Francisco',
+			kicker: 'Cuatro niveles, todos abiertos',
+			title: 'Empieza en tu nivel.',
+			text: 'Desde tu primer Hello hasta el A2. Elige el nivel que va contigo y sube o vuelve atrás cuando quieras.',
+			card: 'levels',
+			photo: 'b2en22_jeans_opener',
+			credit: creditShort('b2en22_jeans_opener') ?? ''
+		},
+		{
+			img: 'en_canyon',
+			alt: 'El Gran Cañón visto desde el borde sur, entre pinos',
+			focus: '50% 50%',
+			place: 'Grand Canyon, Arizona',
+			kicker: 'Aprende la regla y úsala',
+			title: 'Cada error, explicado.',
+			text: 'Lecciones cortas y luego práctica. Una respuesta mal nunca es solo rojo: ves la correcta y el porqué.',
+			card: 'fix',
+			cta: { label: 'Prueba un ejercicio', href: `${EN_HOME}/quiz/en_a1_1_numbers` },
+			photo: 'b2en11_canyon_opener',
+			credit: creditShort('b2en11_canyon_opener') ?? ''
+		},
+		{
+			img: 'en_library',
+			alt: 'La gran sala de lectura de la Biblioteca Pública de Boston, con lámparas verdes en las mesas',
+			focus: '50% 55%',
+			place: 'Boston Public Library',
+			kicker: 'También en papel',
+			title: 'Un libro para cada nivel.',
+			text: 'Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.',
+			card: 'books',
+			cta: { label: 'Ver los libros', href: `/es${ENGLISH_BOOKS_PATH}` },
+			photo: 'b2en11_letters_opener',
+			credit: creditShort('b2en11_letters_opener') ?? ''
+		},
+		{
+			img: 'en_station',
+			alt: 'El vestíbulo principal de la estación Grand Central de Nueva York',
+			focus: '50% 45%',
+			place: 'Grand Central Terminal, New York',
+			kicker: 'Escuchar y hablar',
+			title: 'Escúchalo. Dilo.',
+			text: 'Cada frase leída en voz alta, las veces que necesites, y práctica de conversación en cada capítulo.',
+			card: 'voice',
+			photo: 'b2en12_time_opener',
+			credit: creditShort('b2en12_time_opener') ?? ''
+		},
+		{
+			img: 'en_lake',
+			alt: 'Un muelle de madera con una canoa en un lago de Minnesota',
+			focus: '50% 55%',
+			place: 'Maplewood State Park, Minnesota',
+			kicker: 'A tu ritmo y en tu orden',
+			title: 'Abierto a todos.',
+			text: 'Cinco minutos al día o un domingo entero. Sáltate lo que ya sabes y repite lo que no.',
+			card: 'open',
+			photo: 'b2en21_weather_opener',
+			credit: creditShort('b2en21_weather_opener') ?? ''
+		}
+	];
+
+	// `course`: whose front page this is. Everything below (the layout, the
+	// buttons, the cards) is the same for every course; only the slides differ.
+	let {
+		startHref = '/start',
+		returning = false,
+		course = DEFAULT_COURSE
+	}: { startHref?: string; returning?: boolean; course?: string } = $props();
+
+	const english = $derived(course === ENGLISH_COURSE);
+	const SLIDES: Slide[] = $derived(english ? ENGLISH_SLIDES : GERMAN_SLIDES);
+	const booksHref = $derived(english ? `/es${ENGLISH_BOOKS_PATH}` : '/books');
+	/** The levels card and the level it marks as yours. */
+	const LEVELS = $derived(english ? ALL_LEVELS.slice(0, 4) : ALL_LEVELS);
+	const YOU = $derived(english ? 'A1.2' : lang.limited ? 'A2.1' : 'B1.1');
+	/** The books card's covers. */
+	const COVER_SRC = $derived(
+		english
+			? booksOf(ENGLISH_COURSE).slice(0, 3).map((b) => bookCover(b, 'es'))
+			: COVERS.map((c) => (lang.limited ? bookCover(BOOKS.find((b) => b.cover === c)!, lang.current) : `/img/book-${c}-front.webp`))
+	);
+	/** The language learnt, for the lang attribute of its example lines. */
+	const learnt = $derived(english ? 'en' : 'de');
+	const startLabel = $derived(
+		returning ? (english ? 'Seguir aprendiendo' : t('Keep learning')) : english ? 'Empezar a aprender inglés' : t('Start learning German')
+	);
 
 	let track = $state<HTMLElement>();
 	let index = $state(0);
@@ -207,7 +315,7 @@
 <!-- svelte-ignore a11y_no_noninteractive_element_interactions -->
 <!-- The photos keep their left-to-right layout in Arabic too: the word pins
      are placed on each photo for words on the left. Only the text turns. -->
-<section class="carousel" dir="ltr" aria-roledescription="carousel" aria-label={t('Life in Germany')} onkeydown={onKey}>
+<section class="carousel" dir="ltr" aria-roledescription="carousel" aria-label={english ? 'La vida en Estados Unidos' : t('Life in Germany')} onkeydown={onKey}>
 	<!-- svelte-ignore a11y_no_static_element_interactions -->
 	<div
 		class="track"
@@ -234,14 +342,23 @@
 				/>
 				<div class="shade"></div>
 				{#each s.pins ?? [] as p (p.w)}
-					<span class="pin" style:left="{p.x}%" style:top="{p.y}%" lang="de"><span><b class={p.a}>{p.a}</b> {p.w}</span><small lang={lang.current}>{p.en}</small></span>
+					<span class="pin" style:left="{p.x}%" style:top="{p.y}%" lang={learnt}><span><b class={p.a}>{p.a}</b> {p.w}</span><small lang={lang.current}>{p.en}</small></span>
 				{/each}
 					<div class="copy" dir={lang.dir}>
 						<p class="eyebrow">{s.kicker}</p>
 						{#if i === 0}<h1>{s.title}</h1>{:else}<h2>{s.title}</h2>{/if}
 						<!-- The action comes first, right under the headline, not after the reading. -->
 						<div class="actions">
-							<a class="btn" href={s.cta?.href ?? startHref} tabindex={i === index ? 0 : -1}>{s.cta?.label ?? (returning ? t('Keep learning') : t('Start learning German'))} <Icon name="arrowRight" size="1em" /></a>
+							{#if i === 0}
+								<!-- Slide one names the course's two parts, side by side: the app and the books. -->
+								<!-- On a phone the pair sits on the photo (see the phone styles). -->
+								<span class="pair">
+									<a class="btn" href={startHref} tabindex={index === 0 ? 0 : -1}>{t('Open course app')} <Icon name="arrowRight" size="1em" /></a>
+									<a class="btn paper" href={booksHref} tabindex={index === 0 ? 0 : -1}><Icon name="book" size="1em" /> {t('The books')} <small>{t('free PDFs')}</small></a>
+								</span>
+							{:else}
+								<a class="btn" href={s.cta?.href ?? startHref} tabindex={i === index ? 0 : -1}>{s.cta?.label ?? startLabel} <Icon name="arrowRight" size="1em" /></a>
+							{/if}
 							<!-- Slide one only: the way back in for someone already learning elsewhere. -->
 							{#if i === 0 && account.available && !account.signedIn && !lang.limited}
 								<p class="have-account">
@@ -252,24 +369,35 @@
 						</div>
 						<p class="lede">{s.text}</p>
 						{#if s.card === 'levels'}
-							<ul class="card levels" aria-label={t('The twelve levels')}>
+							<ul class="card levels" class:few={english} aria-label={english ? 'Los cuatro niveles' : t('The twelve levels')}>
 								{#each LEVELS as l (l)}<li class:you={l === YOU}>{l}{#if l === YOU}<small>{t('your level')}</small>{/if}</li>{/each}
 							</ul>
 						{:else if s.card === 'fix'}
 							<div class="card fix">
-								<p lang="de">Ich gehe in <s>der</s> Supermarkt.</p>
-								<p class="ok" lang="de"><Icon name="check" size="0.95em" stroke={2.5} /> Ich gehe in <b>den</b> Supermarkt.</p>
-								<p class="why"><b>{t('Why:')}</b> <i lang="de">in</i> + {t('where you go → accusative.')}</p>
+								{#if english}
+									<p lang="en">She <s>work</s> in a hotel.</p>
+									<p class="ok" lang="en"><Icon name="check" size="0.95em" stroke={2.5} /> She <b>works</b> in a hotel.</p>
+									<p class="why"><b>{t('Why:')}</b> con <i lang="en">he, she, it</i> el verbo lleva -s.</p>
+								{:else}
+									<p lang="de">Ich gehe in <s>der</s> Supermarkt.</p>
+									<p class="ok" lang="de"><Icon name="check" size="0.95em" stroke={2.5} /> Ich gehe in <b>den</b> Supermarkt.</p>
+									<p class="why"><b>{t('Why:')}</b> <i lang="de">in</i> + {t('where you go → accusative.')}</p>
+								{/if}
 							</div>
 						{:else if s.card === 'books'}
 							<div class="card books">
-								<span class="covers">{#each COVERS as c (c)}<img src={lang.limited ? bookCover(BOOKS.find((b) => b.cover === c)!, lang.current) : `/img/book-${c}-front.webp`} alt="" loading="lazy" />{/each}</span>
+								<span class="covers">{#each COVER_SRC as src (src)}<img {src} alt="" loading="lazy" />{/each}</span>
 								<span class="steps"><b>{t('Scan a page')}</b> → {t('checked · read aloud · flashcards')}</span>
 							</div>
 						{:else if s.card === 'voice'}
 							<div class="card voice">
-								<p lang="de">„Entschuldigung, ist hier noch frei?“ <SpeakButton text="Entschuldigung, ist hier noch frei?" locale="de-DE" label={t('Listen')} /></p>
-								<small>{t('Excuse me, is this seat free?')}</small>
+								{#if english}
+									<p lang="en">“Excuse me, is this seat taken?” <SpeakButton text="Excuse me, is this seat taken?" locale="en-US" label={t('Listen')} /></p>
+									<small>Disculpa, ¿está ocupado este asiento?</small>
+								{:else}
+									<p lang="de">„Entschuldigung, ist hier noch frei?“ <SpeakButton text="Entschuldigung, ist hier noch frei?" locale="de-DE" label={t('Listen')} /></p>
+									<small>{t('Excuse me, is this seat free?')}</small>
+								{/if}
 							</div>
 						{:else if s.card === 'open'}
 							<ul class="card open">
@@ -292,7 +420,7 @@
 	</button>
 
 	<!-- The base language, on the photo's corner where a first visit sees it. -->
-	<div class="lang"><LangSwitch /></div>
+	{#if !english}<div class="lang"><LangSwitch /></div>{/if}
 
 	<div class="dots">
 		{#each SLIDES as s, i (s.img)}
@@ -430,6 +558,11 @@
 		gap: 0.35rem;
 	}
 
+	/* A course with four levels: one row of four. */
+	.levels.few {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+
 	.levels li {
 		display: flex;
 		flex-direction: column;
@@ -547,7 +680,7 @@
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
-		gap: 0 1.25rem;
+		gap: 0.6rem 0.75rem;
 		margin: 0 0 1.1rem;
 	}
 
@@ -555,8 +688,26 @@
 		margin: 0;
 	}
 
+	/* The books' button: paper white beside the app's terracotta, the same size. */
+	.btn.paper {
+		background: #fbf5e4;
+		color: #1f3a5f;
+	}
+
+	.btn.paper small {
+		font-size: 0.8rem;
+		font-weight: 600;
+		opacity: 0.75;
+	}
+
+	/* The two buttons as one group: in the row on a wide screen, on the photo on a phone. */
+	.pair {
+		display: contents;
+	}
+
 	.have-account {
-		margin: 0.6rem 0;
+		flex-basis: 100%;
+		margin: 0.2rem 0;
 		font-size: 0.95rem;
 		color: #fff;
 		text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
@@ -735,7 +886,46 @@
 			display: none;
 		}
 		.copy {
+			/* Not a positioning box here, so slide one's buttons can sit on the photo. */
+			position: static;
 			padding: 1.5rem 1.25rem 2rem;
+		}
+		/* Slide one: the app and the books stacked on the photo's left, above
+		   the dots (the left arrow is hidden on slide one), over a soft dark
+		   foot so they stand off any picture. */
+		.slide.main::before {
+			content: '';
+			position: absolute;
+			top: 6rem;
+			inset-inline: 0;
+			height: 13rem;
+			background: linear-gradient(to top, rgb(20 22 26 / 0.75), rgb(20 22 26 / 0));
+			pointer-events: none;
+		}
+		.pair {
+			position: absolute;
+			top: 9.6rem;
+			inset-inline-start: 0.75rem;
+			display: flex;
+			flex-direction: column;
+			align-items: stretch;
+			gap: 0.5rem;
+			max-width: calc(100% - 4.5rem);
+		}
+		.pair .btn {
+			min-width: 0;
+			min-height: 3rem;
+			padding: 0.3rem 1.1rem;
+			font-size: 0.95rem;
+			line-height: 1.15;
+			box-shadow: 0 10px 24px -8px rgb(0 0 0 / 0.7);
+		}
+		.pair .btn small {
+			display: none;
+		}
+		/* With the buttons up on the photo, only the sign-in line is left in the row. */
+		.slide.main .actions {
+			margin-bottom: 0.4rem;
 		}
 		/* On a phone the carousel must say it is one: dots, the hint and small
 		   arrows sit on the photo, where the thumb already is, not at the foot

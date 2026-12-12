@@ -238,10 +238,6 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 			{
 				title: 'Checking a page',
 				text: 'Put in what you wrote on paper and press Check. Typed answers are marked kindly: spaces, a closing full stop or the euro sign do not count. If your answer is right in a way the key does not know, "Mine was right too" counts it.'
-			},
-			{
-				title: 'Where you are',
-				text: 'Opening a chapter remembers it. The course home then shows "Your book" with a link straight back here.'
 			}
 		]
 	},

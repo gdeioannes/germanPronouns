@@ -92,7 +92,7 @@
 		/** Each exercise's card photo (lib/server/deckPhotos): warm-graded, credited. */
 		photos?: Record<string, { photo: string; credit: string }>;
 		/** Each exercise's chapter in the printed book (lib/server/bookPlace), for the card's book line. */
-		bookOf?: Record<string, { n: number; title: string }>;
+		bookOf?: Record<string, { n: number; title: string; bookTitle: string; href: string }>;
 	} = $props();
 
 	// What a photo card says on its label: what you will do, in one word,
@@ -520,6 +520,8 @@
 	function onDown(event: PointerEvent) {
 		if (leaving || !top || pointerId !== null) return;
 		if (event.pointerType === 'mouse' && event.button !== 0) return;
+		// The book chip is a link of its own: a tap on it opens the book, not the exercise.
+		if ((event.target as Element).closest('a')) return;
 		const el = event.currentTarget as HTMLElement;
 		threshold = Math.min(110, Math.max(64, el.offsetWidth * 0.28));
 		pointerId = event.pointerId;
@@ -623,6 +625,7 @@
 
 	function onKey(event: KeyboardEvent) {
 		if (!introDone) return;
+		if (event.target !== event.currentTarget) return; // Enter on the book link follows the link
 		if (event.key === 'ArrowRight' || event.key === 'Enter' || event.key === ' ') {
 			event.preventDefault();
 			fling('right');
@@ -841,7 +844,14 @@
 							<span class="chip">{card.quiz.level}</span>
 							<span class="chip">{cardFlavour(card)}</span>
 							{#if bookOf[card.quiz.id]}
-								<span class="chip book"><Icon name="bookClosed" size="1em" /> {t('Book · ch. {n}', { n: bookOf[card.quiz.id].n })}</span>
+								{@const book = bookOf[card.quiz.id]}
+								<!-- A real link: the card's drag and Enter leave it alone (onDown/onKey). -->
+								<a
+									class="chip book"
+									href={book.href}
+									tabindex={isTop ? 0 : -1}
+									title={t('Open this page of the book: {book}, chapter {n}', { book: book.bookTitle, n: book.n })}
+								><Icon name="bookClosed" size="1em" /> {t('Book · ch. {n}', { n: book.n })}</a>
 							{/if}
 							{#if ribbon}<DoneMark mark={ribbon} width={14} />{/if}
 						</p>
@@ -1878,6 +1888,13 @@
 		border: 1px solid var(--line-strong);
 		font-weight: 600;
 		color: var(--ink-muted);
+		text-decoration: none;
+		cursor: pointer;
+	}
+	.chip.book:hover,
+	.chip.book:focus-visible {
+		color: var(--ink);
+		border-color: var(--accent);
 	}
 
 	.chip {

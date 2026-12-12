@@ -55,8 +55,12 @@
 			<span>Language Quiz</span>
 		</a>
 		<p class="legal">
-			{t('Language Quiz is an independent study aid, not affiliated with or endorsed by any examination body.')}
-			{t('Part of')} <a href="https://www.100words.org/en/" rel="noopener">100words.org</a>.
+			<!-- Compact (the swipe-deck home): only the imprint link stays; the
+			     disclaimer is in the full footer on every other page and on /legal. -->
+			{#if !compact}
+				{t('Language Quiz is an independent study aid, not affiliated with or endorsed by any examination body.')}
+				{t('Part of')} <a href="https://www.100words.org/en/" rel="noopener">100words.org</a>.
+			{/if}
 			<a href="/legal">{t('Imprint and privacy notice')}</a>.{#if version}{' '}<span class="version">{t('Content version {version}.', { version })}</span>{/if}
 		</p>
 	</div>
@@ -257,7 +261,7 @@
 	}
 
 	/* On a phone the links go: the compact top bar already carries home (the
-	   logo), the word library and settings. Only the disclaimer stays. */
+	   logo), the word library and settings. Only the imprint link stays. */
 	@media (max-width: 36rem) {
 		.foot.compact .quick {
 			display: none;

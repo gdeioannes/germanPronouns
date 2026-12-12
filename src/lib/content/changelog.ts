@@ -69,6 +69,24 @@ export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-12",
     course: "all",
+    title: "The home page: the app and the books, side by side",
+    items: [
+      "The first photo on the home page now has two buttons: one opens the course app, the other the books. On a phone they sit on the photo itself.",
+      "The English course's home page has the same header as the German one: six photos to swipe through, from Monument Valley to a lake in Minnesota, each showing one thing the course gives you.",
+      "How it was done: by AI (Claude Fable 5.2).",
+    ],
+    es: {
+      title: "La página de inicio: la app y los libros, uno junto al otro",
+      items: [
+        "La primera foto de la página de inicio tiene ahora dos botones: uno abre la app del curso y el otro los libros. En el teléfono están sobre la foto.",
+        "La página de inicio del curso de inglés tiene la misma cabecera que la del curso de alemán: seis fotos para deslizar, de Monument Valley a un lago de Minnesota, y cada una muestra algo que el curso te da.",
+        "Cómo se hizo: con IA (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-12",
+    course: "all",
     title: "The card deck deals what you are ready for",
     items: [
       "The deck used to shuffle a whole level, so a beginner could get a reading before the grammar it uses. Now every exercise knows which drills it builds on, and it comes up more often the more of them you have finished: rarely with none, always with all.",

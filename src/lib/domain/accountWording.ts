@@ -50,6 +50,13 @@ const ES: Record<string, string> = {
 		'Todo funciona sin cuenta. Iniciar sesión guarda una copia de tu progreso, lo lleva a tu celular y te permite publicar en el foro.',
 	Done: 'Listo',
 	'Not now': 'Ahora no',
+	'Your courses': 'Tus cursos',
+	Current: 'En curso',
+	Open: 'Abrir',
+	'Add or remove a course': 'Añadir o quitar un curso',
+	Settings: 'Ajustes',
+	'All settings': 'Todos los ajustes',
+	'Download or delete your data': 'Descargar o borrar tus datos',
 	// Where the emailed link lands (/signin).
 	'Signing in': 'Iniciando sesión',
 	"Accounts aren't switched on for this site. Your progress is saved in this browser, as it always has been.":

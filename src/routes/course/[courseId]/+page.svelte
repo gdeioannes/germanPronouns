@@ -10,7 +10,6 @@
 	import SwipeDeck from '$lib/components/SwipeDeck.svelte';
 	import ProgressPanel from '$lib/components/ProgressPanel.svelte';
 	import AccountStrip from '$lib/components/AccountStrip.svelte';
-	import BookStrip from '$lib/components/BookStrip.svelte';
 	import Sheet from '$lib/components/Sheet.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { QUIZ_TYPE_ICONS } from '$lib/icons/paths';
@@ -193,8 +192,6 @@
 	<!-- One quiet line, and only for a learner who is signed out and hasn't
 	     waved it away. It carries its own sign-in sheet. -->
 	<AccountStrip />
-	<!-- Where the reader is in the printed book, once a page code has been opened. -->
-	{#if taught.code === 'de' || taught.code === 'en'}<BookStrip courseHref="/course/{course.id}" courseId={course.id} />{/if}
 </main>
 
 <SiteFooter compact />

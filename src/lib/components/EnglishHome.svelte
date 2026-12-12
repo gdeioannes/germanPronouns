@@ -1,24 +1,43 @@
 <script lang="ts">
-	// The front page for a Spanish speaker learning English: one photo and one
-	// way in, the four levels, three exercises to try. Shown on / once the
+	// The front page for a Spanish speaker learning English: the shared hero
+	// carousel (HeroCarousel, this course's slides), the four levels, three exercises to try. Shown on / once the
 	// English course is picked there, and always at /es/ingles (the page search
 	// finds). Written in Spanish: the course is read in Spanish only.
 	import Icon from '$lib/icons/Icon.svelte';
+	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
 	import { ENGLISH_COURSE, ENGLISH_LEVELS, ENGLISH_TRY } from '$lib/content/englishHome';
-	import { creditShort } from '$lib/domain/credits';
 	import { booksOf, bookCover, bookMb, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
-	import { trackBookDownload } from '$lib/services/analytics';
+	import { track, trackBookDownload } from '$lib/services/analytics';
+	import { storage } from '$lib/services/storage';
+	import { deckLevelKey } from '$lib/domain/learning';
+	import { goto } from '$app/navigation';
 	import { feedback } from '$lib/state/feedback.svelte';
 
 	let { returning = false, counts = {} }: { returning?: boolean; counts?: Record<string, number> } = $props();
 
 	const home = `/es/course/${ENGLISH_COURSE}`;
-	const credit = creditShort('en_hero');
 	// The printed books of this course (read here, printed from this page): a level is listed once its book file exists.
 	// Shown once it is printed (its size is known); the first one is the offer above the shelf.
 	const books = booksOf(ENGLISH_COURSE).filter((b) => b.mb > 0);
 	const first = books[0];
 	const read = (level: string) => `${home}/book2/${level}`;
+	// The four classic traps, as a tap-to-try sample of how the lessons teach.
+	const TRAPS = [
+		{ es: 'Es importante.', opts: ['Is important.', "It's important."], ok: 1, why: 'En inglés la frase siempre lleva sujeto. Si no hay nadie, pones it.' },
+		{ es: 'Ella trabaja en un hotel.', opts: ['She works in a hotel.', 'She work in a hotel.'], ok: 0, why: 'Con he, she e it, el verbo lleva -s.' },
+		{ es: 'María y su hermano', opts: ['María and his brother', 'María and her brother'], ok: 1, why: 'El hermano es de ella: her. His sería de él.' },
+		{ es: 'Actualmente vivo en Lima.', opts: ['I currently live in Lima.', 'I actually live in Lima.'], ok: 0, why: 'Actually es «en realidad». «Actualmente» se dice currently o now.' }
+	];
+	let picked = $state<(number | undefined)[]>([]);
+	// A level card opens the card deck dealing that level (the same choice as
+	// the deck's own level picker), not the level's exercise list.
+	async function openDeck(e: MouseEvent, level: string) {
+		if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+		e.preventDefault();
+		await storage.set(deckLevelKey(ENGLISH_COURSE), level);
+		track('deck_level_picked', { course: ENGLISH_COURSE, level, from: 'home' });
+		await goto(home);
+	}
 	const download = (e: MouseEvent, level: string, href: string) => {
 		trackBookDownload(`English ${level}`, 'home');
 		feedback.beforeDownload(e, { href, book: `English ${level}` });
@@ -26,23 +45,8 @@
 </script>
 
 <main lang="es">
-<section class="hero">
-	<img
-		src="/img/hero/en_hero-2400.webp"
-		srcset="/img/hero/en_hero-1200.webp 1200w, /img/hero/en_hero-2400.webp 2400w"
-		sizes="100vw"
-		alt="Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo"
-		fetchpriority="high"
-	/>
-	<div class="shade"></div>
-	<div class="copy">
-		<p class="eyebrow">Inglés para hispanohablantes · A1 y A2</p>
-		<h1>Aprende inglés en voz alta y a tu ritmo.</h1>
-		<a class="btn" href={home}>{returning ? 'Seguir aprendiendo' : 'Empezar a aprender inglés'} <Icon name="arrowRight" size="1em" /></a>
-		<p class="lede">Tarjetas de cinco minutos: una lección corta, un ejercicio y una voz para cada frase. Explicado en español, desde los errores típicos de quien habla español. Gratis y sin cuenta.</p>
-	</div>
-	<p class="credit">Monument Valley, Estados Unidos{#if credit} · <a href="/credits#en_hero">{credit}</a>{/if}</p>
-</section>
+<!-- The same hero as the German front page: the shared carousel with this course's slides. -->
+<HeroCarousel course={ENGLISH_COURSE} startHref={home} {returning} />
 
 <div class="body">
 	<section aria-labelledby="en-levels">
@@ -50,7 +54,7 @@
 		<ol class="levels">
 			{#each ENGLISH_LEVELS as l (l.level)}
 				<li>
-					<a href="{home}/level/{l.level}">
+					<a href={home} onclick={(e) => openDeck(e, l.level)}>
 						<img src="/img/deck/{l.photo}.webp" alt="" width="640" height="480" loading="lazy" />
 						<span class="text">
 							<span class="lv tnum">{l.level}</span>
@@ -64,13 +68,34 @@
 		</ol>
 	</section>
 
-	<section aria-labelledby="en-how">
-		<h2 id="en-how">Inglés americano, explicado desde el español</h2>
-		<ul class="how">
-			<li><strong>Las trampas de siempre, primero.</strong> <span>El sujeto que no se puede quitar, la -s de <i lang="en">she works</i>, <i lang="en">his</i> y <i lang="en">her</i>, los falsos amigos: cada lección empieza donde el español te hace tropezar.</span></li>
-			<li><strong>Todo se oye.</strong> <span>Cada frase tiene voz. Hay dictados, diálogos y ejercicios para repetir en voz alta los sonidos que el español no tiene.</span></li>
-			<li><strong>Textos que apetece leer.</strong> <span>Lugares reales y datos curiosos de Estados Unidos y del mundo que habla inglés, con preguntas y la traducción a un toque.</span></li>
-		</ul>
+	<section aria-labelledby="en-how" class="traps-wrap">
+		<h2 id="en-how">Lo que el español te hace decir</h2>
+		<p class="traps-intro">Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.</p>
+		<ol class="traps">
+			{#each TRAPS as t, i (t.es)}
+				{@const p = picked[i]}
+				<li class:done={p !== undefined}>
+					<p class="es">«{t.es}»</p>
+					<div class="opts">
+						{#each t.opts as o, j (o)}
+							<button
+								type="button"
+								lang="en"
+								class:right={p !== undefined && j === t.ok}
+								class:wrong={p === j && j !== t.ok}
+								disabled={p !== undefined}
+								onclick={() => (picked[i] = j)}
+							>
+								{#if p !== undefined}<Icon name={j === t.ok ? 'check' : 'close'} size="1em" />{/if}
+								{o}
+							</button>
+						{/each}
+					</div>
+					<p class="why" aria-live="polite">{#if p !== undefined}<strong>{p === t.ok ? '¡Bien!' : 'Casi.'}</strong> {t.why}{/if}</p>
+				</li>
+			{/each}
+		</ol>
+		<p class="traps-foot">Así empieza cada lección: por donde el español te hace tropezar. Y cada frase tiene voz, para oírla y repetirla.</p>
 	</section>
 
 	<!-- The books: the same offer card and shelf as the German home page. -->
@@ -140,55 +165,6 @@
 </main>
 
 <style>
-	.hero {
-		position: relative;
-		display: grid;
-		align-items: end;
-		min-height: min(38rem, 84vh);
-		overflow: hidden;
-		color: #fff;
-	}
-
-	.hero img {
-		position: absolute;
-		inset: 0;
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	.shade {
-		position: absolute;
-		inset: 0;
-		background: linear-gradient(to top, rgb(16 20 28 / 0.82), rgb(16 20 28 / 0.35) 55%, rgb(16 20 28 / 0.1));
-	}
-
-	.copy {
-		position: relative;
-		width: min(72rem, 100%);
-		margin: 0 auto;
-		padding: 6rem 1.25rem 3.5rem;
-	}
-
-	.copy .eyebrow {
-		margin: 0 0 0.5rem;
-		color: #fff;
-		font-weight: 600;
-	}
-
-	h1 {
-		max-width: 16ch;
-		margin: 0 0 1.25rem;
-		color: #fff;
-		font-size: clamp(2.2rem, 6vw, 4rem);
-		line-height: 1.05;
-	}
-
-	.lede {
-		max-width: 34rem;
-		margin: 1.1rem 0 0;
-		font-size: var(--step-0);
-	}
 
 	.btn {
 		display: inline-flex;
@@ -204,19 +180,6 @@
 
 	.btn:hover {
 		background: var(--accent-ink);
-	}
-
-	.credit {
-		position: absolute;
-		right: 1rem;
-		bottom: 0.6rem;
-		margin: 0;
-		font-size: 0.72rem;
-		opacity: 0.85;
-	}
-
-	.credit a {
-		color: inherit;
 	}
 
 	.body {
@@ -292,9 +255,6 @@
 		line-height: 1.5;
 	}
 
-
-
-
 	.try li + li {
 		border-top: 1px solid var(--line);
 	}
@@ -339,28 +299,107 @@
 		color: #fff;
 	}
 
-	.how {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 1.25rem 2rem;
-		margin: 0;
-		padding: 0;
-		list-style: none;
-	}
-
-	.how li {
-		padding-top: 0.9rem;
-		border-top: 2px solid var(--heading);
-	}
-
-	.how strong {
-		display: block;
+	.traps-wrap h2 {
 		margin-bottom: 0.3rem;
-		color: var(--heading);
 	}
 
-	.how span {
+	.traps-intro,
+	.traps-foot {
+		margin: 0 0 1.5rem;
 		color: var(--ink-muted);
+	}
+
+	.traps-foot {
+		margin: 1.5rem 0 0;
+		font-size: var(--step--1);
+	}
+
+	.traps {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+		gap: 1.25rem;
+	}
+
+	.traps li {
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+		padding: 1.25rem 1.2rem 1.1rem;
+		border-top: 4px solid var(--accent-ink);
+		border-radius: var(--radius);
+		background: #fff;
+		box-shadow: 0 10px 28px -20px rgb(31 58 95 / 0.55), 0 0 0 1px var(--line);
+	}
+
+	.es {
+		margin: 0;
+		color: var(--heading);
+		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
+		font-size: var(--step-1);
+		font-weight: 700;
+		line-height: 1.25;
+	}
+
+	.opts {
+		display: grid;
+		gap: 0.5rem;
+	}
+
+	.opts button {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		min-height: 2.75rem;
+		padding: 0.55rem 0.85rem;
+		border: 1.5px solid var(--line);
+		border-radius: 6px;
+		background: #fbf5e4;
+		color: inherit;
+		font: inherit;
+		text-align: start;
+		cursor: pointer;
+		transition: border-color var(--medium) var(--ease-out), transform var(--medium) var(--ease-out);
+	}
+
+	.opts button:not(:disabled):hover {
+		border-color: var(--accent-ink);
+		transform: translateX(2px);
+	}
+
+	.opts button:disabled {
+		cursor: default;
+		opacity: 0.55;
+	}
+
+	.opts button.right,
+	.opts button.wrong {
+		opacity: 1;
+		font-weight: 700;
+	}
+
+	.opts button.right {
+		border-color: var(--right);
+		background: var(--right-bg);
+		color: var(--right);
+	}
+
+	.opts button.wrong {
+		border-color: var(--wrong);
+		background: var(--wrong-bg);
+		color: var(--wrong);
+		text-decoration: line-through;
+	}
+
+	.why {
+		min-height: 3em;
+		margin: 0;
+		color: var(--ink-muted);
+		font-size: var(--step--1);
+		line-height: 1.5;
+	}
+
+	.why strong {
+		color: var(--heading);
 	}
 
 	/* -- the books: the German home page's offer card and shelf, style for style -- */

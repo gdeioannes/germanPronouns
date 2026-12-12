@@ -92,6 +92,31 @@
 			"from": "b2a22_camping_opener"
 		},
 		{
+			"pattern": "^static/img/hero/en_houses-",
+			"note": "English home page photo, warm-graded.",
+			"from": "b2en22_jeans_opener"
+		},
+		{
+			"pattern": "^static/img/hero/en_canyon-",
+			"note": "English home page photo, warm-graded.",
+			"from": "b2en11_canyon_opener"
+		},
+		{
+			"pattern": "^static/img/hero/en_library-",
+			"note": "English home page photo, warm-graded.",
+			"from": "b2en11_letters_opener"
+		},
+		{
+			"pattern": "^static/img/hero/en_station-",
+			"note": "English home page photo, warm-graded.",
+			"from": "b2en12_time_opener"
+		},
+		{
+			"pattern": "^static/img/hero/en_lake-",
+			"note": "English home page photo, warm-graded.",
+			"from": "b2en21_weather_opener"
+		},
+		{
 			"pattern": "^static/img/photo/(web/)?(b2a12_woche_plan|b2a22_verabredung_kino|b2b11_bewerbung_anzeige|b2b12_abschied_cv|b2b21_interview_plakat|b2b22_forschung_zettel|b2c22_anspielung_doc)\\.jpg$",
 			"note": "Documents typeset for the books by tool/make-documents.mjs (timetable, cinema listing, job advert, CV, poster, flyer, job reference); people, firms and schools in them are made up."
 		},

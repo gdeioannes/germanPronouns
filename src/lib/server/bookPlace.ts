@@ -32,12 +32,21 @@ export function bookPlaceOf(courseId: string, quiz: { id: string; level?: string
 	};
 }
 
-/** For the deck: each exercise's chapter, by exercise id (only the ones in a book). */
-export function bookChapters(courseId: string, quizzes: { id: string; level?: string | null }[]): Record<string, { n: number; title: string }> {
-	const out: Record<string, { n: number; title: string }> = {};
+/** The book's live preview, opened at the page (and block) this exercise practises. */
+export function bookPlaceHref(courseId: string, quizId: string, place: BookPlace): string {
+	const part = place.parts.find((p) => p.here) ?? place.parts[0];
+	return `/course/${courseId}/book2/${place.level}?at=${place.chapter.id}/${part?.id ?? 'woerter'}${part && part.at >= 0 ? `&n=${part.at}` : ''}&quiz=${quizId}`;
+}
+
+/** For the deck: each exercise's chapter and its book page, by exercise id (only the ones in a book). */
+export function bookChapters(
+	courseId: string,
+	quizzes: { id: string; level?: string | null }[]
+): Record<string, { n: number; title: string; bookTitle: string; href: string }> {
+	const out: Record<string, { n: number; title: string; bookTitle: string; href: string }> = {};
 	for (const q of quizzes) {
 		const place = bookPlaceOf(courseId, q);
-		if (place) out[q.id] = { n: place.chapter.n, title: place.chapter.title };
+		if (place) out[q.id] = { n: place.chapter.n, title: place.chapter.title, bookTitle: place.bookTitle, href: bookPlaceHref(courseId, q.id, place) };
 	}
 	return out;
 }

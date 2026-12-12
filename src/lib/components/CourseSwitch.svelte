@@ -5,9 +5,11 @@
 	// menu's form: the same two choices as lines of chips.
 	//
 	// A course exists for the languages it is explained in: German for all six,
-	// English for Spanish speakers. A pair that does not exist cannot be marked:
-	// the choice that does not go with the other one is greyed, and a tap on it
-	// says what to pick first. Nothing changes behind the reader's back. Each language is named in
+	// English for Spanish speakers. Either course can always be marked. With
+	// English marked, Español is the only language that can be: the others are
+	// greyed (the one already marked keeps its tick, greyed), a tap on one says
+	// what to pick, and Go stays locked until the pair exists. Nothing changes
+	// behind the reader's back. Each language is named in
 	// itself, so whoever is lost in the current one still finds theirs.
 	//
 	// Nothing happens on a tap: both choices are only marked, and the page moves
@@ -29,18 +31,22 @@
 
 	let { row = false, onpick }: { row?: boolean; onpick?: () => void } = $props();
 
+	// The page that shows every course (WelcomeHome). A draft for now, at a dev
+	// address that the live site does not have, so the line shows in dev only.
+	const ALL_COURSES = import.meta.env.DEV ? '/dev/home' : null;
+
 	let open = $state(false);
 	let root: HTMLElement | undefined = $state();
 
 	// The picker's own few words, in each of the six languages: it is where a
 	// reader in the wrong language lands, so it does not wait for a translation table.
-	const WORDS: Record<UiLang, { speak: string; learn: string; de: string; en: string; inSpanish: string; change: string; go: string; cancel: string; needSpanish: string; needGerman: string }> = {
-		en: { speak: 'I speak', learn: 'I want to learn', de: 'German', en: 'English', inSpanish: 'explained in Spanish', change: 'Change language or course', go: 'Go', cancel: 'Cancel', needSpanish: "English is explained only in Spanish for now. Pick Español first.", needGerman: "English is explained only in Spanish for now. For another language, pick German first." },
-		es: { speak: 'Hablo', learn: 'Quiero aprender', de: 'Alemán', en: 'Inglés', inSpanish: 'explicado en español', change: 'Cambiar de idioma o de curso', go: 'Ir', cancel: 'Cancelar', needSpanish: "Por ahora el inglés solo se explica en español. Elige primero Español.", needGerman: "Por ahora el inglés solo se explica en español. Para otro idioma, elige primero Alemán." },
-		fr: { speak: 'Je parle', learn: 'Je veux apprendre', de: 'Allemand', en: 'Anglais', inSpanish: 'expliqué en espagnol', change: 'Changer de langue ou de cours', go: 'Y aller', cancel: 'Annuler', needSpanish: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Choisissez d'abord Español.", needGerman: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Pour une autre langue, choisissez d'abord Allemand." },
-		tr: { speak: 'Konuştuğum dil', learn: 'Öğrenmek istediğim dil', de: 'Almanca', en: 'İngilizce', inSpanish: 'İspanyolca anlatılır', change: 'Dili veya kursu değiştir', go: 'Git', cancel: 'İptal', needSpanish: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Önce Español seçin.", needGerman: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Başka bir dil için önce Almanca seçin." },
-		uk: { speak: 'Я розмовляю', learn: 'Хочу вивчати', de: 'Німецька', en: 'Англійська', inSpanish: 'пояснення іспанською', change: 'Змінити мову або курс', go: 'Перейти', cancel: 'Скасувати', needSpanish: "Англійську поки що пояснюємо лише іспанською. Спершу виберіть Español.", needGerman: "Англійську поки що пояснюємо лише іспанською. Для іншої мови спершу виберіть німецьку." },
-		ar: { speak: 'أتحدث', learn: 'أريد أن أتعلم', de: 'الألمانية', en: 'الإنجليزية', inSpanish: 'الشرح بالإسبانية', change: 'تغيير اللغة أو الدورة', go: 'انتقال', cancel: 'إلغاء', needSpanish: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. اختر Español أولًا.", needGerman: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. للغة أخرى، اختر الألمانية أولًا." }
+	const WORDS: Record<UiLang, { speak: string; learn: string; de: string; en: string; inSpanish: string; change: string; go: string; cancel: string; all: string; needSpanish: string; needGerman: string }> = {
+		en: { speak: 'I speak', learn: 'I want to learn', de: 'German', en: 'English', inSpanish: 'explained in Spanish', change: 'Change language or course', go: 'Go', cancel: 'Cancel', all: 'All courses', needSpanish: "English is explained only in Spanish for now. Pick Español.", needGerman: "English is explained only in Spanish for now. For another language, pick German first." },
+		es: { speak: 'Hablo', learn: 'Quiero aprender', de: 'Alemán', en: 'Inglés', inSpanish: 'explicado en español', change: 'Cambiar de idioma o de curso', go: 'Ir', cancel: 'Cancelar', all: 'Todos los cursos', needSpanish: "Por ahora el inglés solo se explica en español. Elige Español.", needGerman: "Por ahora el inglés solo se explica en español. Para otro idioma, elige primero Alemán." },
+		fr: { speak: 'Je parle', learn: 'Je veux apprendre', de: 'Allemand', en: 'Anglais', inSpanish: 'expliqué en espagnol', change: 'Changer de langue ou de cours', go: 'Y aller', cancel: 'Annuler', all: 'Tous les cours', needSpanish: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Choisissez Español.", needGerman: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Pour une autre langue, choisissez d'abord Allemand." },
+		tr: { speak: 'Konuştuğum dil', learn: 'Öğrenmek istediğim dil', de: 'Almanca', en: 'İngilizce', inSpanish: 'İspanyolca anlatılır', change: 'Dili veya kursu değiştir', go: 'Git', cancel: 'İptal', all: 'Tüm kurslar', needSpanish: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Español seçin.", needGerman: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Başka bir dil için önce Almanca seçin." },
+		uk: { speak: 'Я розмовляю', learn: 'Хочу вивчати', de: 'Німецька', en: 'Англійська', inSpanish: 'пояснення іспанською', change: 'Змінити мову або курс', go: 'Перейти', cancel: 'Скасувати', all: 'Усі курси', needSpanish: "Англійську поки що пояснюємо лише іспанською. Виберіть Español.", needGerman: "Англійську поки що пояснюємо лише іспанською. Для іншої мови спершу виберіть німецьку." },
+		ar: { speak: 'أتحدث', learn: 'أريد أن أتعلم', de: 'الألمانية', en: 'الإنجليزية', inSpanish: 'الشرح بالإسبانية', change: 'تغيير اللغة أو الدورة', go: 'انتقال', cancel: 'إلغاء', all: 'كل الدورات', needSpanish: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. اختر Español.", needGerman: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. للغة أخرى، اختر الألمانية أولًا." }
 	};
 	const w = $derived(WORDS[lang.current] ?? WORDS.en);
 	const courseName = (id: string) => (learning(id).code === 'en' ? w.en : w.de);
@@ -60,9 +66,15 @@
 	const pickLang = $derived(markedLang ?? lang.current);
 	const pickCourse = $derived(markedCourse ?? here);
 	const changed = $derived(pickLang !== lang.current || pickCourse !== here);
+	/** The marked pair exists: the course is explained in the marked language. */
+	const valid = $derived(offered(pickCourse));
+	/** The marked course is explained in one language only: that one is lit, the rest locked. */
+	const narrow = $derived(!!courseLang(pickCourse));
 
-	// Said after a tap on a greyed choice: what to pick first.
+	// Said after a tap on a greyed language: what to pick first.
 	let hint = $state('');
+	/** On screen only after a tap on a locked language; the highlight says the rest. */
+	const shown = $derived(hint);
 
 	/** Forget the marks; in the bar, close the panel too. */
 	function cancel() {
@@ -83,19 +95,16 @@
 		markedLang = code;
 	}
 
-	/** Mark the course, if it is explained in the marked language; else say what to pick first. */
+	/** Mark the course; if it is not explained in the marked language, say which language it needs. */
 	function learn(id: string) {
-		if (!offered(id)) {
-			hint = w.needSpanish;
-			announce(hint);
-			return;
-		}
 		hint = '';
 		markedCourse = id;
+		if (!offered(id)) announce(w.needSpanish);
 	}
 
 	/** Go: the course first, then the language, then one move to the right page. */
 	async function go() {
+		if (!valid) return;
 		const code = pickLang;
 		const id = pickCourse;
 		const langChanged = code !== lang.current;
@@ -148,22 +157,23 @@
 			<span class="row" role="group" aria-label={w.speak}>
 				<span class="row-label">{w.speak}</span>
 				{#each LANG_OPTIONS as o (o.code)}
-					<button type="button" class="choice" lang={o.code} class:off={!spoken(o.code)} aria-disabled={!spoken(o.code)} aria-pressed={o.code === pickLang} onclick={() => speak(o.code)}>{o.name}</button>
+					<button type="button" class="choice" lang={o.code} class:off={!spoken(o.code)} class:only={narrow && spoken(o.code)} aria-disabled={!spoken(o.code)} aria-pressed={o.code === pickLang} onclick={() => speak(o.code)}>{o.name}</button>
 				{/each}
 			</span>
 			<span class="row" role="group" aria-label={w.learn}>
 				<span class="row-label">{w.learn}</span>
 				{#each courses as c (c.id)}
-					<button type="button" class="choice" class:off={!offered(c.id)} aria-disabled={!offered(c.id)} aria-pressed={c.id === pickCourse} onclick={() => learn(c.id)}>
+					<button type="button" class="choice" aria-pressed={c.id === pickCourse} onclick={() => learn(c.id)}>
 						<CourseFlag courseId={c.id} size="1.1rem" />
 						{courseName(c.id)}
 					</button>
 				{/each}
 			</span>
-			{#if hint}<span class="hint">{hint}</span>{/if}
+			{#if shown}<span class="hint">{shown}</span>{/if}
+			{#if ALL_COURSES}<a class="all" href={ALL_COURSES} onclick={() => { cancel(); onpick?.(); }}>{w.all} <span aria-hidden="true">→</span></a>{/if}
 			{#if changed}
 				<span class="row acts">
-					<button type="button" class="act go" onclick={go}>{w.go} <span aria-hidden="true">→</span></button>
+					<button type="button" class="act go" disabled={!valid} onclick={go}>{w.go} <span aria-hidden="true">→</span></button>
 					<button type="button" class="act" onclick={cancel}>{w.cancel}</button>
 				</span>
 			{/if}
@@ -190,7 +200,7 @@
 					<div class="langs">
 						{#each LANG_OPTIONS as o (o.code)}
 							{@const on = o.code === pickLang}
-							<button type="button" class="line" class:off={!spoken(o.code)} lang={o.code} dir={o.dir} aria-disabled={!spoken(o.code)} aria-pressed={on} onclick={() => speak(o.code)}>
+							<button type="button" class="line" class:off={!spoken(o.code)} class:only={narrow && spoken(o.code)} lang={o.code} dir={o.dir} aria-disabled={!spoken(o.code)} aria-pressed={on} onclick={() => speak(o.code)}>
 								<span class="badge" aria-hidden="true">{o.code.toUpperCase()}</span>
 								<span class="name">{o.name}</span>
 								{#if on}<Icon name="check" size="0.9em" stroke={3} />{/if}
@@ -200,17 +210,19 @@
 					<p class="head second">{w.learn}</p>
 					{#each courses as c (c.id)}
 						{@const on = c.id === pickCourse}
-						<button type="button" class="line" class:off={!offered(c.id)} aria-disabled={!offered(c.id)} aria-pressed={on} onclick={() => learn(c.id)}>
+						<button type="button" class="line" aria-pressed={on} onclick={() => learn(c.id)}>
 							<CourseFlag courseId={c.id} size="1.3rem" />
 							<span class="name">{courseName(c.id)}{#if courseNote(c.id)}<small class="note">{courseNote(c.id)}</small>{/if}</span>
 							<small>{c.level}</small>
 							{#if on}<Icon name="check" size="0.9em" stroke={3} />{/if}
 						</button>
 					{/each}
-					{#if hint}<p class="hint">{hint}</p>{/if}
+					<!-- Under the two courses: the page that shows them all. -->
+					{#if ALL_COURSES}<a class="line all" href={ALL_COURSES} onclick={cancel}><span class="name">{w.all}</span> <span aria-hidden="true">→</span></a>{/if}
+					{#if shown}<p class="hint">{shown}</p>{/if}
 					<div class="foot">
 						<button type="button" class="act" onclick={cancel}>{w.cancel}</button>
-						<button type="button" class="act go" onclick={go}>{w.go} <span aria-hidden="true">→</span></button>
+						<button type="button" class="act go" disabled={!valid} onclick={go}>{w.go} <span aria-hidden="true">→</span></button>
 					</div>
 				</div>
 			{/if}
@@ -329,11 +341,30 @@
 		cursor: default;
 	}
 
-	/* A course that is not explained in the marked language. */
+	/* A language the marked course is not explained in. */
 	.line.off,
 	.choice.off {
-		opacity: 0.45;
+		opacity: 0.28;
 		cursor: not-allowed;
+		transition: opacity 0.2s ease;
+	}
+
+	/* The one language the marked course is explained in: a soft wash and an
+	   accent badge, so it is the obvious tap while the rest fade back. */
+	.line.only,
+	.choice.only:not([aria-pressed='true']) {
+		background: color-mix(in srgb, var(--accent-ink) 8%, transparent);
+		color: var(--heading);
+	}
+
+	.choice.only:not([aria-pressed='true']) {
+		border-color: var(--accent-ink);
+	}
+
+	.line.only:not([aria-pressed='true']) .badge {
+		border-color: var(--accent-ink);
+		background: var(--accent-ink);
+		color: #fff;
 	}
 
 	.line.off:hover {
@@ -350,6 +381,14 @@
 		color: var(--ink);
 		font-size: 0.82rem;
 		line-height: 1.35;
+	}
+
+	/* The way to the page with every course on it. */
+	.all {
+		color: var(--accent-ink);
+		font-size: var(--step--1);
+		font-weight: 600;
+		text-decoration: none;
 	}
 
 	/* Cancel and Go: nothing moves before Go. */
@@ -383,6 +422,12 @@
 		border-color: var(--heading);
 		background: var(--heading);
 		color: #fff;
+	}
+
+	/* Locked until the marked pair exists. */
+	.act.go:disabled {
+		opacity: 0.4;
+		cursor: not-allowed;
 	}
 
 	.name {
