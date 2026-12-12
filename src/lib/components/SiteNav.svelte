@@ -329,7 +329,7 @@
      most visitors come for the free books. On a phone the books button drops
      its icon, and on the tightest ones it is the icon alone. -->
 {#snippet cta(books = false)}
-	{#if books && bare !== booksHref && bare !== ENGLISH_HOME && !bare.startsWith(ENGLISH_BOOKS_PATH)}
+	{#if books && bare !== booksHref && !bare.startsWith(ENGLISH_BOOKS_PATH)}
 		<a class="bar-cta books" href={booksHref} aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
 	{/if}
 	{#if !inCourse}
@@ -713,9 +713,10 @@
 		}
 	}
 
-	/* Two buttons and the Menu on the smallest phones: the books button keeps its icon. */
+	/* The course picker, two buttons and the Menu on a phone: the books button
+	   is its icon alone, so the bar never runs past the screen. */
 	@media (max-width: 26rem) {
-		.narrow .bar-cta.books :global(svg) {
+		.narrow .bar-cta.books span {
 			display: none;
 		}
 		.narrow .bar-cta {

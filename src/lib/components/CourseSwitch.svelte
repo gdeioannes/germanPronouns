@@ -269,6 +269,19 @@
 		box-shadow: 0 18px 36px -24px rgba(31, 58, 95, 0.55);
 	}
 
+	/* On a phone the panel is wider than the space beside the button: it hangs
+	   from the bar itself, edge to edge, so it never leaves the screen. */
+	@media (max-width: 40rem) {
+		.switch {
+			position: static;
+		}
+		.panel {
+			inset-inline: 0.75rem;
+			top: calc(100% + 0.25rem);
+			min-width: 0;
+		}
+	}
+
 	.head {
 		margin: 0;
 		padding: 0.35rem 0.6rem 0.2rem;

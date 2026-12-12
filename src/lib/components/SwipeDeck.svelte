@@ -1966,9 +1966,10 @@
 	.card[data-look='read'] { --look: var(--navy); --look-soft: #e8edf3; }
 	.card[data-look='write'] { --look: #6b3f8a; --look-soft: #f0e8f5; }
 
-	/* The photo is the band: no tint or pattern over it, and never a sliver. */
+	/* The photo is the band: no tint or pattern over it. It takes the room the
+	   words leave and gives way first, so the card's text is never cut off. */
 	.art-band.photo {
-		min-height: 45%;
+		min-height: 3.25rem;
 		background: var(--look-soft);
 	}
 	.art-band.photo::after {
