@@ -5,6 +5,7 @@
 import nounData from '$content/shared/nouns/de.json';
 import verbData from '$content/shared/verbs/de.json';
 import { catalog, loadCourse, summarizeQuiz } from '$lib/content';
+import { DEFAULT_COURSE } from '$lib/i18n/paths';
 import type { QuizSummary } from '$lib/content/types';
 import { vocabFor } from '$lib/domain/vocab';
 import { wordSlug, type SharedNounEntry, type SharedVerbEntry } from '$lib/domain/words';
@@ -72,7 +73,8 @@ async function buildUsage(): Promise<Map<string, QuizSummary[]>> {
 		if (!list.some((q) => q.id === quiz.id)) list.push(quiz);
 		map.set(noun, list);
 	};
-	for (const card of catalog.courses) {
+	// The word library is German: only the German course's exercises use these nouns.
+	for (const card of catalog.courses.filter((c) => c.id === DEFAULT_COURSE)) {
 		const course = await loadCourse(card.id);
 		for (const quiz of course.quizzes) {
 			const summary = summarizeQuiz(quiz);
