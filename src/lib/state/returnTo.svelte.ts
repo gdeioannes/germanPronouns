@@ -7,6 +7,7 @@
 // Kept in sessionStorage so a reload mid-trip remembers it.
 
 import { t } from '$lib/i18n/t';
+import { stripLang } from '$lib/i18n/paths';
 
 const SIDE_TRIPS = [
 	/^\/words(\/|$)/,
@@ -38,6 +39,9 @@ function stored(): string {
 	}
 }
 
+/** A side trip, whatever language its address is in (/es/settings is /settings). */
+const sideTrip = (pathname: string) => SIDE_TRIPS.some((re) => re.test(stripLang(pathname)));
+
 export const returnTo = $state({ path: '/' });
 
 let loaded = false;
@@ -47,8 +51,10 @@ export function noteVisit(pathname: string, search = ''): void {
 	if (!loaded) {
 		loaded = true;
 		returnTo.path = stored();
+		// A side trip saved as the way back (an older visit) would point the arrow at its own page.
+		if (sideTrip(returnTo.path.split(/[?#]/)[0])) returnTo.path = '/';
 	}
-	if (SIDE_TRIPS.some((re) => re.test(pathname))) return;
+	if (sideTrip(pathname)) return;
 	returnTo.path = pathname + search;
 	try {
 		sessionStorage.setItem(KEY, returnTo.path);
@@ -59,7 +65,7 @@ export function noteVisit(pathname: string, search = ''): void {
 
 /** The arrow's label: "Home", "Your deck", or a plain "Back" for any other page. */
 export function returnLabel(path: string): string {
-	const bare = path.split(/[?#]/)[0];
+	const bare = stripLang(path.split(/[?#]/)[0]);
 	if (bare === '/' || bare === '') return t('Home');
 	if (/^\/course\/[^/]+\/?$/.test(bare)) return t('Your deck');
 	return t('Back');

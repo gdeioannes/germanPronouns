@@ -8,6 +8,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
 	import YourCourses from '$lib/components/YourCourses.svelte';
+	import SiteNav from '$lib/components/SiteNav.svelte';
 	import { myCourses } from '$lib/state/courses.svelte';
 	import PracticeReminder from '$lib/components/PracticeReminder.svelte';
 	import { rise } from '$lib/motion';
@@ -106,6 +107,9 @@
 </script>
 
 <Seo title="Settings — Language Quiz" description="Your Language Quiz settings: how answers are checked and revealed, the voice, calmer effects, surprises in the deck, your starting point and privacy." path="/settings" noindex />
+
+<!-- The site's bar, as on every other menu page: the way out never depends on the arrow alone. -->
+<SiteNav courseHref="/course/{catalog.defaultCourseId}" />
 
 <main class="page">
 	<a class="back-link" href={returnTo.path}><Icon name="arrowLeft" size="1em" /> {returnLabel(returnTo.path)}</a>
