@@ -144,7 +144,7 @@
 			alt: 'Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo',
 			focus: '50% 50%',
 			place: 'Monument Valley, Estados Unidos',
-			kicker: 'Inglés para hispanohablantes · A1 y A2',
+			kicker: 'Inglés para hispanohablantes · A1 a B1',
 			title: 'Aprende inglés en voz alta y a tu ritmo.',
 			text: 'El inglés que necesitas para el café, el viaje, el trabajo y la gente que conoces. Explicado en español.',
 			pins: [
@@ -260,6 +260,25 @@
 		const onScroll = () => (index = Math.round(track!.scrollLeft / track!.clientWidth));
 		track.addEventListener('scroll', onScroll, { passive: true });
 		return () => track?.removeEventListener('scroll', onScroll);
+	});
+
+	// On a phone the words sit under the photo, and the slides differ in how
+	// much they say: the hero is as tall as the slide on screen, not as the
+	// tallest one, so a short slide leaves no empty dark space under it. (Until
+	// this runs, the first slide alone sets the height: see the phone styles.)
+	$effect(() => {
+		const i = index;
+		const el = track;
+		if (!el) return;
+		const phone = matchMedia('(max-width: 52rem)');
+		const fit = () => {
+			// The words are the slide's last thing in the flow: where they end, the slide ends.
+			const copy = el.children[i]?.querySelector<HTMLElement>('.copy');
+			el.style.height = phone.matches && copy ? `${copy.offsetTop + copy.offsetHeight}px` : '';
+		};
+		fit();
+		addEventListener('resize', fit);
+		return () => removeEventListener('resize', fit);
 	});
 
 	// Swipe with a mouse too. Touch already swipes through scroll-snap, so only
@@ -871,10 +890,18 @@
 	@media (max-width: 52rem) {
 		.track {
 			height: auto;
+			align-items: flex-start;
+			transition: height 0.25s ease;
 		}
 		.slide {
 			display: block;
 			background: #1d2026;
+		}
+		/* Only the first slide gives the hero its height; the others fill it and
+		   the script then fits the hero to whichever slide is on screen. */
+		.slide:not(.main) {
+			align-self: stretch;
+			contain: size;
 		}
 		.bg {
 			position: static;

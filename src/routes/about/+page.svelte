@@ -611,9 +611,9 @@
 		<header>
 			<h1>Acerca de Language Quiz</h1>
 			<p class="lede">
-				Un curso de alemán gratuito que respeta tu tiempo y tu privacidad: sin cuenta, sin
-				publicidad, sin suscripción, y nada sobre ti sale de tu navegador. En español, el curso
-				explica todos los niveles, de A1 a C2.
+				Cursos de idiomas gratuitos que respetan tu tiempo y tu privacidad: alemán de A1 a C2,
+				y ahora también inglés. Sin cuenta, sin publicidad, sin suscripción, y nada sobre ti sale
+				de tu navegador.
 			</p>
 		</header>
 
@@ -625,6 +625,12 @@
 					<em lang="de">der, die, das</em>. Versión tras versión, <strong class="key">se convirtió en un curso completo</strong>:
 					lecciones paso a paso con audio en cada nivel, ejercicios para completar, dictados,
 					tarjetas de vocabulario y un libro por nivel que funciona junto con la aplicación.
+				</p>
+				<p>
+					Empezó con el alemán porque es el idioma con el que vivo cada día. Pero la idea no es solo
+					para el alemán, y <strong class="key">hoy el proyecto trata de aprender idiomas</strong>: la misma
+					aplicación y el mismo tipo de libros enseñan ahora inglés a hispanohablantes, y pueden venir
+					más idiomas.
 				</p>
 			</div>
 			<figure>
@@ -673,7 +679,8 @@
 					la primera página, avanzar en línea recta, aprobar el examen, pasar página. Mucha gente no
 					aprende así, y mucha cree que el problema es suyo.
 					<strong class="key">No lo es.</strong> Mi objetivo con Language Quiz:
-					<strong class="key">abrir el alemán a esas personas</strong>.
+					<strong class="key">abrir el aprendizaje de idiomas a esas personas</strong>: primero el alemán,
+					porque es lo que a mí me cuesta, y ahora también el inglés.
 				</p>
 			</div>
 			<figure>
@@ -694,7 +701,7 @@
 			<div class="disclosure" id="accessibility">
 				<h3>Accesibilidad</h3>
 				<p>
-					Abrir el alemán a todo el mundo también significa abrirlo a quien usa un lector de pantalla o
+					Abrir el aprendizaje de idiomas a todo el mundo también significa abrirlo a quien usa un lector de pantalla o
 					el teclado en vez del ratón, o no puede fiarse del color, del sonido o de una lectura rápida.
 					<strong class="key">El curso está hecho para funcionar también para esas personas</strong>, y
 					sigue las pautas WCAG 2.2 AA:
@@ -751,9 +758,9 @@
 	<header>
 		<h1>About Language Quiz</h1>
 		<p class="lede">
-			A free German course from A1 to C2 that respects your time and your
-			privacy: no account, no ads, no paywall, and nothing about you leaves
-			your browser.
+			Free language courses that respect your time and your privacy:
+			German from A1 to C2, and now English too. No account, no ads, no
+			paywall, and nothing about you leaves your browser.
 		</p>
 	</header>
 
@@ -768,6 +775,13 @@
 				nouns and verbs, printable exercise sheets, and a book for every level
 				that works together with the app. The <a href="/changelog">changelog</a> tells
 				that story in full.
+			</p>
+			<p>
+				It started with German because German is the language I live with
+				every day. But nothing about the idea is German only, and
+				<strong class="key">the project is now about learning languages</strong>: the same app
+				and the same kind of books now teach English to Spanish speakers,
+				and more languages can follow.
 			</p>
 		</div>
 		<figure>
@@ -849,7 +863,8 @@
 				one, proceed in a straight line, pass the test, turn the page.
 				Plenty of people don't learn that way — and too many of them
 				conclude the problem is them. <strong class="key">It isn't.</strong> Part of my mission with
-				Language Quiz is to <strong class="key">open German up to exactly those people</strong>.
+				Language Quiz is to <strong class="key">open language learning up to exactly those people</strong>:
+				German first, because that is my own struggle, and now English too.
 			</p>
 		</div>
 		<figure>
@@ -877,7 +892,7 @@
 		<div class="disclosure" id="accessibility">
 			<h3>Accessibility</h3>
 			<p>
-				Opening German up has to include people who use a screen reader, a
+				Opening language learning up has to include people who use a screen reader, a
 				keyboard instead of a mouse, or who can't rely on colour, sound or
 				fast reading. <strong class="key">The course is built to work for them too</strong>, aiming
 				at the WCAG 2.2 AA guidelines:

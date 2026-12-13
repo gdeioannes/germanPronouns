@@ -13,6 +13,7 @@ import { track } from '$lib/services/analytics';
 import { courseLang } from '$lib/domain/learning';
 import { lang } from '$lib/i18n/lang.svelte';
 import { ENGLISH_COURSE, onlyLang, sharedPage } from '$lib/i18n/paths';
+import { tripFrom } from '$lib/state/returnTo.svelte';
 
 /** A course read in one language (English, in Spanish) exists for that language's readers. */
 const open = (id: string) => !courseLang(id) || courseLang(id) === lang.current;
@@ -114,5 +115,11 @@ export function englishLearner(pathname: string): boolean {
 
 export function englishHere(pathname: string): boolean {
 	if (onlyLang(pathname)) return true;
+	// A shared page stays in the course the visitor came from (state/returnTo).
+	if (sharedPage(pathname)) {
+		const from = tripFrom();
+		if (from === 'english') return true;
+		if (from) return false;
+	}
 	return myCourses.loaded && myCourses.active === ENGLISH_COURSE && sharedPage(pathname);
 }

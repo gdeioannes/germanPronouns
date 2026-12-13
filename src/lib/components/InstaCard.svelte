@@ -277,6 +277,11 @@
 		.slim {
 			flex-wrap: wrap;
 		}
+		/* The words take the rest of the first row, so the button goes to a row
+		   of its own; without a base width they shrank to one letter a line. */
+		.slim-text {
+			flex: 1 1 calc(100% - 4.4rem);
+		}
 		.slim .follow {
 			margin-inline-start: 4.4rem;
 		}

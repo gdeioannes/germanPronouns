@@ -7,7 +7,7 @@
 // Kept in sessionStorage so a reload mid-trip remembers it.
 
 import { t } from '$lib/i18n/t';
-import { stripLang } from '$lib/i18n/paths';
+import { onlyLang, stripLang } from '$lib/i18n/paths';
 
 const SIDE_TRIPS = [
 	/^\/words(\/|$)/,
@@ -61,6 +61,23 @@ export function noteVisit(pathname: string, search = ''): void {
 	} catch {
 		// Private window or blocked storage: the in-memory value still works.
 	}
+}
+
+/**
+ * Where the trip started, for the pages every course shares (about,
+ * settings, contact…): their bar stays in the place the visitor came from.
+ * 'picker' — the course choice (/courses); 'english' — a page of the
+ * English course; 'german' — a page of the German course; null — the home
+ * page (which shows the learner's own course) or no trip yet: the learner's
+ * course decides.
+ */
+export function tripFrom(): 'picker' | 'english' | 'german' | null {
+	const path = returnTo.path.split(/[?#]/)[0];
+	const bare = stripLang(path);
+	if (bare === '/courses') return 'picker';
+	if (onlyLang(path)) return 'english';
+	if (bare === '/' || bare === '' || sideTrip(path)) return null;
+	return 'german';
 }
 
 /** The arrow's label: "Home", "Your deck", or a plain "Back" for any other page. */
