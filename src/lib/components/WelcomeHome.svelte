@@ -1,40 +1,46 @@
 <script lang="ts">
-	// The front page for someone who has not picked a course yet: two doors
-	// (German, English), what is inside the site, and the two courses side by
-	// side. A DRAFT, shown at /dev/home only.
+	// The page of every course, at /courses (the course picker's "All
+	// courses" line leads here): two doors (German, English), what is inside
+	// the site, and the two courses side by side.
 	//
-	// The page speaks the visitor's language: `view` starts from the browser's
-	// languages and the "I speak" chips change it. The German door is written
-	// in that language; the English door is always Spanish, since that course
-	// is explained in Spanish only. A Spanish speaker gets both doors as
-	// equals; everyone else gets German wide and English as the narrow door.
-	//
-	// Draft limits: the words exist in English and Spanish (the other four
-	// languages read English until translated), and the chips change only this
-	// page, not the saved site language.
+	// The page speaks the site's language, and its "I speak" chips set it.
+	// The German door is written in that language; the English door is
+	// always Spanish, since that course is explained in Spanish only. A
+	// Spanish speaker gets both doors as equals; everyone else gets German
+	// wide and English as the narrow door.
 	import { goto } from '$app/navigation';
-	import { onMount } from 'svelte';
 	import CourseFlag from '$lib/components/CourseFlag.svelte';
+	import BookAppShowcase, { type Showcase } from '$lib/components/BookAppShowcase.svelte';
+	import AppShowcase, { type AppSample } from '$lib/components/AppShowcase.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { BOOKS, booksOf, bookCover } from '$lib/content/books';
 	import { creditShort } from '$lib/domain/credits';
 	import { DEFAULT_COURSE, ENGLISH_COURSE, ENGLISH_HOME, withLang } from '$lib/i18n/paths';
 	import { LANG_OPTIONS } from '$lib/i18n/languages';
-	import { LOCAL_LANGS, type UiLang } from '$lib/i18n/lang.svelte';
+	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { myCourses } from '$lib/state/courses.svelte';
 
-	let { german = 0, english = 0 }: { german?: number; english?: number } = $props();
+	/** The book-and-app showcase, read from each course's first book (routes/courses/+page.server.ts). */
+	let { showcase, app }: { showcase: { de: Showcase | null; en: Showcase | null }; app: { de: AppSample; en: AppSample } } = $props();
 
-	const WORDS = {
+	type Words = {
+		speak: string; learn: string; explained: string; onlySpanish: string; deLine: string; enLine: string; enStart: string; openSpanish: string;
+		title: string; lede: string; insideKicker: string; insideTitle: string;
+		tiles: Record<'deck' | 'hunt' | 'story' | 'books' | 'voice' | 'blocks', [string, string]>;
+		show: string; inGerman: string; inEnglish: string; englishIn: string; try: string; deStart: string;
+	};
+	const WORDS: Record<UiLang, Words> = {
 		en: {
 			speak: 'I speak',
+			learn: 'I want to learn',
+			explained: 'Explained in English',
+			onlySpanish: 'Explained in Spanish only, for now',
+			deLine: 'For the café, the flat, the doctor and the neighbours.',
+			enLine: 'For Spanish speakers: built around the mistakes they typically make.',
+			enStart: 'Start English',
+			openSpanish: 'Open it in Spanish',
 			title: 'Pick your course.',
 			lede: 'Two courses, both open: five-minute cards, every sentence spoken, a printed book for every level. No account, nothing to pay.',
-			deKicker: 'From your first Hallo to C2',
-			deTitle: 'Learn German',
-			deLine: 'For the café, the flat, the doctor and the neighbours. Explained in English.',
-			deGo: 'Open the German course',
-			enNote: 'For Spanish speakers',
 			insideKicker: 'What is inside',
 			insideTitle: 'Not one more list of words.',
 			tiles: {
@@ -50,23 +56,19 @@
 			inEnglish: 'English',
 			englishIn: 'The English course is explained in Spanish, so these are in Spanish.',
 			try: 'Try it in German',
-			offerKicker: 'The courses',
-			offerTitle: 'Pick one. Change whenever you like.',
-			deName: 'German',
-			deFacts: ['{n} exercises', '12 levels, A1.1 to C2.2', '12 books, free PDFs', 'Explained in 6 languages'],
-			deStart: 'Start German',
-			check: 'Not a beginner? Find my level',
-			free: 'Both courses are open to everyone: no account, no trial, no ads.'
+			deStart: 'Start German'
 		},
 		es: {
 			speak: 'Hablo',
+			learn: 'Quiero aprender',
+			explained: 'Explicado en español',
+			onlySpanish: 'Por ahora, explicado solo en español',
+			deLine: 'Para el café, el piso, el médico y los vecinos.',
+			enLine: 'Desde los errores típicos de quien habla español. En voz alta y a tu ritmo.',
+			enStart: 'Empezar inglés',
+			openSpanish: 'Abrirlo en español',
 			title: 'Elige tu curso.',
 			lede: 'Dos cursos, los dos abiertos: tarjetas de cinco minutos, cada frase con voz y un libro impreso para cada nivel. Sin cuenta y sin pagar nada.',
-			deKicker: 'Del primer Hallo al C2',
-			deTitle: 'Aprende alemán',
-			deLine: 'Para el café, el piso, el médico y los vecinos. Explicado en español.',
-			deGo: 'Abrir el curso de alemán',
-			enNote: 'Explicado en español',
 			insideKicker: 'Lo que hay dentro',
 			insideTitle: 'No es otra lista de palabras.',
 			tiles: {
@@ -82,24 +84,124 @@
 			inEnglish: 'Inglés',
 			englishIn: '',
 			try: 'Pruébalo en alemán',
-			offerKicker: 'Los cursos',
-			offerTitle: 'Elige uno. Cambia cuando quieras.',
-			deName: 'Alemán',
-			deFacts: ['{n} ejercicios', '12 niveles, del A1.1 al C2.2', '12 libros, PDF gratis', 'Explicado en 6 idiomas'],
-			deStart: 'Empezar alemán',
-			check: '¿No empiezas de cero? Busca tu nivel',
-			free: 'Los dos cursos están abiertos a todos: sin cuenta, sin prueba y sin anuncios.'
+			deStart: 'Empezar alemán'
+		},
+		fr: {
+			speak: 'Je parle',
+			learn: 'Je veux apprendre',
+			explained: 'Expliqué en français',
+			onlySpanish: 'Pour l’instant, expliqué uniquement en espagnol',
+			deLine: 'Pour le café, l’appartement, le médecin et les voisins.',
+			enLine: 'Pour les hispanophones : conçu à partir de leurs erreurs typiques.',
+			enStart: 'Commencer l’anglais',
+			openSpanish: 'L’ouvrir en espagnol',
+			title: 'Choisissez votre cours.',
+			lede: 'Deux cours, tous les deux ouverts : des cartes de cinq minutes, chaque phrase lue à voix haute, un livre imprimé pour chaque niveau. Sans compte, rien à payer.',
+			insideKicker: 'Ce qu’il y a dedans',
+			insideTitle: 'Pas une liste de mots de plus.',
+			tiles: {
+				deck: ['Faites défiler les cartes', 'Une carte à la fois. Pas envie ? Glissez à gauche. Curieux ? Glissez à droite.'],
+				hunt: ['Cherchez dans l’image', 'Trouvez la lampe, le canapé, le chat. Ensuite : der, die ou das ?'],
+				story: ['Des mystères à lire', 'Maya arrive à Berlin avec un mot mouillé et sans un mot d’allemand. Vous menez l’enquête avec elle.'],
+				books: ['Un livre pour chaque niveau', 'Faites une page au crayon, scannez son code, et l’appli la corrige. PDF gratuits.'],
+				voice: ['Chaque phrase à voix haute', 'Écoutez-la autant que vous voulez, puis dites-la et voyez quels mots sont bien passés.'],
+				blocks: ['Wortblöcke', 'Un jeu pour le bus : de longs mots allemands tombent, vous les construisez.']
+			},
+			show: 'Montrez-moi',
+			inGerman: 'Allemand',
+			inEnglish: 'Anglais',
+			englishIn: 'Le cours d’anglais est expliqué en espagnol, ces exemples sont donc en espagnol.',
+			try: 'Essayer en allemand',
+			deStart: 'Commencer l’allemand'
+		},
+		tr: {
+			speak: 'Konuştuğum dil',
+			learn: 'Öğrenmek istediğim dil',
+			explained: 'Türkçe anlatım',
+			onlySpanish: 'Şimdilik yalnızca İspanyolca anlatım',
+			deLine: 'Kafe, ev, doktor ve komşular için.',
+			enLine: 'İspanyolca konuşanlar için: onların tipik hatalarından yola çıkar.',
+			enStart: 'İngilizceye başla',
+			openSpanish: 'İspanyolca aç',
+			title: 'Kursunu seç.',
+			lede: 'İki kurs, ikisi de açık: beş dakikalık kartlar, sesli okunan her cümle, her seviye için basılı bir kitap. Hesap yok, ödeme yok.',
+			insideKicker: 'İçinde neler var',
+			insideTitle: 'Bir kelime listesi daha değil.',
+			tiles: {
+				deck: ['Kartları kaydır', 'Her seferinde bir kart. Canın istemiyor mu? Sola kaydır. Merak mı ettin? Sağa kaydır.'],
+				hunt: ['Resimde bul', 'Lambayı, kanepeyi, kediyi bul. Sonra: der mi, die mi, das mı?'],
+				story: ['Okunacak gizemler', 'Maya elinde ıslak bir notla ve hiç Almanca bilmeden Berlin’e gelir. Gizemi onunla birlikte çözersin.'],
+				books: ['Her seviye için bir kitap', 'Bir sayfayı kalemle yap, kodunu tara, uygulama kontrol etsin. PDF’ler ücretsiz.'],
+				voice: ['Her cümle sesli', 'İstediğin kadar dinle, sonra kendin söyle ve hangi kelimelerin doğru çıktığını gör.'],
+				blocks: ['Wortblöcke', 'Otobüs için bir kelime oyunu: uzun Almanca kelimeler düşer, sen onları kurarsın.']
+			},
+			show: 'Göster',
+			inGerman: 'Almanca',
+			inEnglish: 'İngilizce',
+			englishIn: 'İngilizce kursu İspanyolca anlatılıyor, bu yüzden bu örnekler İspanyolca.',
+			try: 'Almanca dene',
+			deStart: 'Almancaya başla'
+		},
+		uk: {
+			speak: 'Я розмовляю',
+			learn: 'Хочу вивчати',
+			explained: 'Пояснення українською',
+			onlySpanish: 'Поки що пояснення лише іспанською',
+			deLine: 'Для кав’ярні, квартири, лікаря й сусідів.',
+			enLine: 'Для тих, хто говорить іспанською: курс побудований на їхніх типових помилках.',
+			enStart: 'Почати англійську',
+			openSpanish: 'Відкрити іспанською',
+			title: 'Обери свій курс.',
+			lede: 'Два курси, обидва відкриті: картки на п’ять хвилин, кожне речення озвучене, друкована книжка для кожного рівня. Без акаунта й без оплати.',
+			insideKicker: 'Що всередині',
+			insideTitle: 'Не ще один список слів.',
+			tiles: {
+				deck: ['Гортай картки', 'Одна картка за раз. Немає настрою? Гортай ліворуч. Цікаво? Праворуч.'],
+				hunt: ['Пошук на малюнку', 'Знайди лампу, диван, кота. А тоді: der, die чи das?'],
+				story: ['Детективи для читання', 'Майя прилітає до Берліна з мокрою запискою і без жодного слова німецькою. Ти розгадуєш таємницю разом із нею.'],
+				books: ['Книжка для кожного рівня', 'Зроби сторінку олівцем, відскануй її код, і застосунок перевірить. PDF безкоштовно.'],
+				voice: ['Кожне речення озвучене', 'Слухай скільки завгодно, потім скажи сам і подивись, які слова вдалися.'],
+				blocks: ['Wortblöcke', 'Гра для автобуса: падають довгі німецькі слова, а ти їх складаєш.']
+			},
+			show: 'Покажи',
+			inGerman: 'Німецька',
+			inEnglish: 'Англійська',
+			englishIn: 'Курс англійської пояснюється іспанською, тому ці приклади іспанською.',
+			try: 'Спробувати німецькою',
+			deStart: 'Почати німецьку'
+		},
+		ar: {
+			speak: 'أتحدث',
+			learn: 'أريد أن أتعلم',
+			explained: 'الشرح بالعربية',
+			onlySpanish: 'الشرح بالإسبانية فقط حاليًا',
+			deLine: 'للمقهى والشقة والطبيب والجيران.',
+			enLine: 'للناطقين بالإسبانية: مبنية على أخطائهم الشائعة.',
+			enStart: 'ابدأ الإنجليزية',
+			openSpanish: 'افتحها بالإسبانية',
+			title: 'اختر دورتك.',
+			lede: 'دورتان، وكلتاهما مفتوحة: بطاقات من خمس دقائق، وكل جملة مسموعة، وكتاب مطبوع لكل مستوى. بلا حساب، وبلا أي دفع.',
+			insideKicker: 'ماذا في الداخل',
+			insideTitle: 'ليست قائمة كلمات أخرى.',
+			tiles: {
+				deck: ['اسحب البطاقات', 'بطاقة واحدة في كل مرة. لا رغبة لك فيها؟ اسحبها يسارًا. أثارت فضولك؟ اسحبها يمينًا.'],
+				hunt: ['ابحث في الصورة', 'جد المصباح والكنبة والقطة. ثم: der أم die أم das؟'],
+				story: ['ألغاز للقراءة', 'تصل مايا إلى برلين ومعها ورقة مبللة، ولا تعرف كلمة ألمانية. تحلّ اللغز معها.'],
+				books: ['كتاب لكل مستوى', 'حلّ صفحة بالقلم، وامسح رمزها، فيصحّحها التطبيق. ملفات PDF مجانية.'],
+				voice: ['كل جملة مسموعة', 'استمع إليها كما تشاء، ثم قلها بنفسك وانظر أي الكلمات نجحت.'],
+				blocks: ['Wortblöcke', 'لعبة كلمات للحافلة: تسقط كلمات ألمانية طويلة وأنت تبنيها.']
+			},
+			show: 'أرني',
+			inGerman: 'الألمانية',
+			inEnglish: 'الإنجليزية',
+			englishIn: 'دورة الإنجليزية مشروحة بالإسبانية، لذلك هذه الأمثلة بالإسبانية.',
+			try: 'جرّبها بالألمانية',
+			deStart: 'ابدأ الألمانية'
 		}
 	};
 	// The English course's own lines: Spanish, whoever is reading.
 	const EN = {
-		kicker: 'Inglés para hispanohablantes · A1 y A2',
-		title: 'Aprende inglés',
-		line: 'Desde los errores típicos de quien habla español. En voz alta y a tu ritmo.',
-		go: 'Abrir el curso de inglés',
 		name: 'Inglés',
-		facts: ['{n} ejercicios', '4 niveles, del A1.1 al A2.2', '4 libros, PDF gratis', 'Explicado en español'],
-		start: 'Empezar inglés',
 		try: 'Pruébalo en inglés',
 		tiles: {
 			deck: ['Desliza las tarjetas', 'Una tarjeta cada vez: una lección corta y un ejercicio de cinco minutos.'],
@@ -111,26 +213,15 @@
 		}
 	};
 
-	/** The language the page is read in: the browser's first one the site speaks. */
-	let view = $state<UiLang>('en');
-	onMount(() => {
-		for (const l of navigator.languages ?? [navigator.language]) {
-			const code = l.toLowerCase().slice(0, 2);
-			if (code === 'en' || (LOCAL_LANGS as string[]).includes(code)) {
-				view = code as UiLang;
-				break;
-			}
-		}
-	});
-	const w = $derived(view === 'es' ? WORDS.es : WORDS.en);
+	/** The page is read in the site's language; the "I speak" chips change it, for the whole site. */
+	const view = $derived(lang.current);
+	const w = $derived(WORDS[view]);
 	const spanish = $derived(view === 'es');
 	const dir = $derived(LANG_OPTIONS.find((o) => o.code === view)?.dir ?? 'ltr');
 
 	const germanHome = $derived(withLang(view === 'en' ? null : view, '/'));
 	const englishHome = `/es${ENGLISH_HOME}`;
 	const germanCourse = $derived(withLang(view === 'en' ? null : view, `/course/${DEFAULT_COURSE}`));
-
-	const fact = (s: string, n: number) => s.replace('{n}', String(n));
 
 	/** A door saves the choice, then opens that course's own front page. */
 	async function enter(e: MouseEvent, course: string, href: string) {
@@ -143,6 +234,25 @@
 	const deCredit = creditShort('b2_hallo_opener');
 	const enCredit = creditShort('en_hero');
 
+	/**
+	 * The courses on offer, one card each: a new course is one more entry.
+	 * `mine` = explained in the reader's language; those come first.
+	 */
+	const COURSES = $derived(
+		[
+			{
+				id: DEFAULT_COURSE, name: w.inGerman, line: w.deLine, start: w.deStart, href: germanHome, mine: true,
+				img: 'bergmannstrasse', focus: '60% 60%', place: 'Bergmannstraße, Berlin', credit: deCredit,
+				range: 'A1–C2'
+			},
+			{
+				id: ENGLISH_COURSE, name: w.inEnglish, line: w.enLine, start: w.enStart, href: englishHome, mine: spanish,
+				img: 'en_hero', focus: '50% 60%', place: 'Monument Valley, USA', credit: enCredit,
+				range: 'A1–B1'
+			}
+		].sort((a, b) => Number(b.mine) - Number(a.mine))
+	);
+
 	type TileId = keyof typeof WORDS.en.tiles;
 	interface Tile { id: TileId; img?: string; href: string; wide?: boolean; covers?: boolean; blocks?: string[] }
 
@@ -154,19 +264,15 @@
 	const TILES: Tile[] = $derived(
 		sample === 'de'
 			? [
-					{ id: 'deck', img: '/img/deck/b2a12_bahn_opener.webp', href: germanCourse, wide: true },
+					{ id: 'deck', img: '/img/deck/b2a12_bahn_opener.webp', href: germanCourse },
 					{ id: 'hunt', img: '/img/quest_a1_1_suchbild_wohnzimmer.webp', href: `${germanCourse}/quiz/quest_a1_1_suchbild_wohnzimmer` },
 					{ id: 'story', img: '/img/story/ep0_maya_map.webp', href: '/stories' },
-					{ id: 'books', href: '/books', covers: true, wide: true },
-					{ id: 'voice', img: '/img/deck/b2a12_biergarten_opener.webp', href: `${germanCourse}/quiz/quest_a1_1_sprechen_vorstellung` },
 					{ id: 'blocks', href: '/play/wortbloecke', blocks: ['Donau', 'dampf', 'schiff', 'fahrt'] }
 				]
 			: [
-					{ id: 'deck', img: '/img/deck/en_a1_1_foto_diner.webp', href: englishCourse, wide: true },
+					{ id: 'deck', img: '/img/deck/en_a1_1_foto_diner.webp', href: englishCourse },
 					{ id: 'hunt', img: '/img/quest_a1_1_suchbild_wohnzimmer.webp', href: `${englishCourse}/quiz/en_a1_1_hunt_living_room` },
 					{ id: 'story', img: '/img/en_a1_1_read_boring.webp', href: `${englishCourse}/quiz/en_a1_1_read_boring` },
-					{ id: 'books', href: `/es${ENGLISH_HOME}/libros`, covers: true, wide: true },
-					{ id: 'voice', img: '/img/deck/en_a1_1_foto_goldengate.webp', href: `${englishCourse}/quiz/en_a1_1_speak_sounds` },
 					{ id: 'blocks', href: `${englishCourse}/quiz/en_a1_1_numbers`, blocks: ['fourteen', 'forty', 'fifteen', 'fifty'] }
 				]
 	);
@@ -175,63 +281,82 @@
 	const tryLabel = $derived(sample === 'de' ? w.try : EN.try);
 
 	const COVERS = $derived(sample === 'de' ? [BOOKS[0], BOOKS[4], BOOKS[8], BOOKS[11]] : booksOf(ENGLISH_COURSE).slice(0, 4));
-	const DE_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-	const EN_LEVELS = ['A1', 'A2'];
 </script>
 
-<main {dir} lang={view === 'es' ? 'es' : 'en'}>
-	<!-- The two doors: each half is a photo of where the language is spoken, and the way in. -->
-	<section class="doors" class:even={spanish}>
-		<a class="door de" href={germanHome} onclick={(e) => enter(e, DEFAULT_COURSE, germanHome)}>
-			<img
-				src="/img/hero/bergmannstrasse-2400.webp"
-				srcset="/img/hero/bergmannstrasse-1200.webp 1200w, /img/hero/bergmannstrasse-2400.webp 2400w"
-				sizes="(max-width: 48rem) 100vw, 60vw"
-				alt=""
-				fetchpriority="high"
-			/>
-			<span class="shade"></span>
-			<span class="door-copy">
-				<span class="door-kicker"><CourseFlag courseId={DEFAULT_COURSE} size="1.4rem" /> {w.deKicker}</span>
-				<span class="door-title">{w.deTitle}</span>
-				<span class="door-line">{w.deLine}</span>
-				<span class="door-go">{w.deGo} <Icon name="arrowRight" size="1em" /></span>
-			</span>
-			<span class="credit">Bergmannstraße, Berlin{#if deCredit} · {deCredit}{/if}</span>
-		</a>
-		<a class="door en" lang="es" href={englishHome} onclick={(e) => enter(e, ENGLISH_COURSE, englishHome)}>
-			<img
-				src="/img/hero/en_hero-2400.webp"
-				srcset="/img/hero/en_hero-1200.webp 1200w, /img/hero/en_hero-2400.webp 2400w"
-				sizes="(max-width: 48rem) 100vw, 50vw"
-				alt=""
-			/>
-			<span class="shade"></span>
-			<span class="door-copy">
-				<span class="door-kicker"><CourseFlag courseId={ENGLISH_COURSE} size="1.4rem" /> {EN.kicker}</span>
-				<span class="door-title">{EN.title}</span>
-				<span class="door-line">{EN.line}</span>
-				<span class="door-go">{EN.go} <Icon name="arrowRight" size="1em" /></span>
-			</span>
-			<span class="credit">Monument Valley, Estados Unidos{#if enCredit} · {enCredit}{/if}</span>
-		</a>
-		<!-- The question sits on the seam between the two photos. -->
-		<div class="seam">
-			<h1>{w.title}</h1>
-		</div>
-	</section>
+<main {dir} lang={view}>
+	<!-- The choice, as a sentence: I speak …, I want to learn …. On a wide screen the
+	     question and step 1 stand beside the courses, so the whole choice is one screen. -->
+	<div class="pick" id="pick">
+		<div class="pick-grid">
+			<div class="side">
+				<header class="top">
+					<h1>{w.title}</h1>
+					<p class="lede">{w.lede}</p>
+				</header>
 
-	<!-- Whoever is in the wrong language finds theirs here, each named in itself. -->
-	<div class="speak" role="group" aria-label={w.speak}>
-		<span class="speak-label">{w.speak}</span>
-		{#each LANG_OPTIONS as o (o.code)}
-			<button type="button" lang={o.code} dir={o.dir} aria-pressed={o.code === view} onclick={() => (view = o.code)}>{o.name}</button>
-		{/each}
+				<!-- 1: the reader's language, each named in itself. It decides what the cards say. -->
+				<div class="speak" role="group" aria-labelledby="step-speak">
+					<p class="step-head" id="step-speak"><span class="num" aria-hidden="true">1</span> {w.speak}</p>
+					<div class="chips">
+						{#each LANG_OPTIONS as o (o.code)}
+							<button type="button" lang={o.code} dir={o.dir} aria-pressed={o.code === view} onclick={() => setLang(o.code)}>{o.name}</button>
+						{/each}
+					</div>
+				</div>
+			</div>
+
+			<!-- 2: one card per course, all alike; each says whether it is explained in that language. -->
+			<section class="learn" aria-labelledby="step-learn">
+				<h2 class="step-head" id="step-learn"><span class="num" aria-hidden="true">2</span> {w.learn}</h2>
+				<ul class="catalog">
+					{#each COURSES as c (c.id)}
+						<li class="offer" class:other={!c.mine}>
+							<a class="pic" href={c.href} tabindex="-1" aria-hidden="true" onclick={(e) => enter(e, c.id, c.href)}>
+								<img
+									src="/img/hero/{c.img}-1200.webp"
+									srcset="/img/hero/{c.img}-1200.webp 1200w, /img/hero/{c.img}-2400.webp 2400w"
+									sizes="(max-width: 64rem) 100vw, 32rem"
+									alt=""
+									style:object-position={c.focus}
+								/>
+							</a>
+							<div class="card-body">
+								<h3><CourseFlag courseId={c.id} size="2rem" /> <span class="name">{c.name}</span></h3>
+								<p class="line">{c.line}</p>
+								<!-- How far it goes, and whether I can follow it: one line. -->
+								<p class="meta">
+									<span class="range tnum">{c.range}</span>
+									{#if c.mine}
+										<span class="status ok"><Icon name="check" size="1em" stroke={3} /> {w.explained}</span>
+									{:else}
+										<span class="status"><Icon name="info" size="1em" /> {w.onlySpanish}</span>
+									{/if}
+								</p>
+								{#if c.mine}
+									<a class="primary" href={c.href} onclick={(e) => enter(e, c.id, c.href)}>{c.start} <Icon name="arrowRight" size="1em" /></a>
+								{:else}
+									<a class="primary quiet" href={c.href} onclick={(e) => enter(e, c.id, c.href)}>{w.openSpanish} <Icon name="arrowRight" size="1em" /></a>
+								{/if}
+							</div>
+						</li>
+					{/each}
+				</ul>
+				<!-- On a phone the choice comes first and the introduction after it. -->
+				<p class="lede after">{w.lede}</p>
+				<!-- The photos' credits, off the cards: one quiet line. -->
+				<p class="credits">
+					{#each COURSES as c (c.id)}<span>{c.place}{#if c.credit}, {c.credit}{/if}</span>{/each}
+				</p>
+			</section>
+		</div>
 	</div>
 
-	<div class="body">
-		<p class="lede">{w.lede}</p>
+	<!-- The idea: the book and the app as one course, and every book on the shelf (#books). -->
+	<BookAppShowcase {showcase} {view} bind:sample names={{ de: w.inGerman, en: w.inEnglish }} />
+	<!-- The app, working (#app): what the bar's App button opens. -->
+	<AppShowcase {app} {view} bind:sample names={{ de: w.inGerman, en: w.inEnglish }} />
 
+	<div class="body">
 		<section class="inside" aria-labelledby="inside-title">
 			<p class="kicker">{w.insideKicker}</p>
 			<h2 id="inside-title">{w.insideTitle}</h2>
@@ -277,257 +402,418 @@
 				{/each}
 			</ul>
 		</section>
-
-		<section class="offer" aria-labelledby="offer-title">
-			<p class="kicker">{w.offerKicker}</p>
-			<h2 id="offer-title">{w.offerTitle}</h2>
-			<div class="courses">
-				<article class="course">
-					<header>
-						<CourseFlag courseId={DEFAULT_COURSE} size="2.4rem" />
-						<h3>{w.deName}</h3>
-						<span class="range tnum">A1–C2</span>
-					</header>
-					<ol class="ladder" aria-hidden="true">
-						{#each DE_LEVELS as l (l)}<li>{l}</li>{/each}
-					</ol>
-					<ul class="facts">
-						{#each w.deFacts as f (f)}<li><Icon name="check" size="0.95em" stroke={3} /> {fact(f, german)}</li>{/each}
-					</ul>
-					<a class="primary" href={germanHome} onclick={(e) => enter(e, DEFAULT_COURSE, germanHome)}>{w.deStart} <Icon name="arrowRight" size="1em" /></a>
-					<a class="second" href={withLang(view === 'en' ? null : view, '/level-check/test')}>{w.check}</a>
-				</article>
-				<article class="course" lang="es">
-					<header>
-						<CourseFlag courseId={ENGLISH_COURSE} size="2.4rem" />
-						<h3>{EN.name}</h3>
-						<span class="range tnum">A1–A2</span>
-					</header>
-					<ol class="ladder" aria-hidden="true">
-						{#each DE_LEVELS as l (l)}<li class:off={!EN_LEVELS.includes(l)}>{l}</li>{/each}
-					</ol>
-					<ul class="facts">
-						{#each EN.facts as f (f)}<li><Icon name="check" size="0.95em" stroke={3} /> {fact(f, english)}</li>{/each}
-					</ul>
-					<a class="primary" href={englishHome} onclick={(e) => enter(e, ENGLISH_COURSE, englishHome)}>{EN.start} <Icon name="arrowRight" size="1em" /></a>
-					{#if !spanish}<span class="second plain" lang="en">{w.enNote}</span>{/if}
-				</article>
-			</div>
-			<p class="free">{w.free}</p>
-		</section>
 	</div>
 </main>
 
 <style>
-	/* -- the two doors ------------------------------------------------------ */
+	/* -- the choice: a dark stage, a paper label, two numbered steps -------- */
 
-	.doors {
-		position: relative;
-		display: flex;
-		min-height: min(40rem, 82vh);
-		background: #10141c;
-	}
-
-	.door {
-		position: relative;
-		flex: 1.6 1 0;
-		display: flex;
-		align-items: flex-end;
-		min-width: 0;
-		overflow: hidden;
+	.pick {
+		--paper-label: #fbf5e4;
+		padding: clamp(1.75rem, 4vw, 2.75rem) 1.25rem clamp(2rem, 4vw, 3rem);
+		background:
+			radial-gradient(60rem 30rem at 85% -10%, rgb(179 84 43 / 0.35), transparent 60%),
+			radial-gradient(50rem 28rem at 0% 110%, rgb(60 110 150 / 0.3), transparent 60%),
+			#131c2e;
 		color: #fff;
-		text-decoration: none;
-		transition: flex-grow 0.45s var(--ease-out);
 	}
 
-	/* German is the wide door for everyone but a Spanish speaker, who gets two equal ones. */
-	.door.en {
-		flex-grow: 1;
-	}
-	.even .door {
-		flex-grow: 1;
+	/* One column on a phone; from a laptop up, the question beside the courses. */
+	.pick-grid {
+		display: grid;
+		gap: 2rem 3rem;
+		max-width: 84rem;
+		margin-inline: auto;
 	}
 
-	@media (hover: hover) and (min-width: 48.01rem) {
-		.doors:hover .door {
-			flex-grow: 1;
+	.side {
+		display: grid;
+		gap: 1.75rem;
+		align-content: start;
+	}
+
+	@media (min-width: 64rem) {
+		.pick-grid {
+			grid-template-columns: minmax(17rem, 21rem) minmax(0, 1fr);
+			align-items: center;
 		}
-		.doors .door:hover {
-			flex-grow: 2;
+		.side {
+			gap: 2.25rem;
 		}
 	}
 
-	.door img {
+	.top {
+		display: grid;
+		justify-items: center;
+		gap: 1.1rem;
+		text-align: center;
+	}
+
+	@media (min-width: 64rem) {
+		.top {
+			justify-items: start;
+			text-align: start;
+		}
+	}
+
+	/* The question: a paper label, a little crooked, as if pinned on. */
+	h1 {
+		margin: 0;
+		padding: 0.55rem 1.3rem 0.7rem;
+		border-radius: 4px;
+		background: var(--paper-label);
+		color: var(--navy);
+		font-size: clamp(2.1rem, 3.5vw, 3.2rem);
+		line-height: 1.05;
+		text-wrap: balance;
+		transform: rotate(-1.5deg);
+		box-shadow: 0 22px 40px -20px rgb(0 0 0 / 0.8);
+	}
+
+	.lede {
+		max-width: 42rem;
+		margin: 0;
+		color: rgb(255 255 255 / 0.82);
+		font-size: var(--step-0);
+		line-height: 1.5;
+	}
+
+	.step-head {
+		display: flex;
+		align-items: center;
+		gap: 0.7rem;
+		margin: 0 0 0.9rem;
+		color: var(--paper-label);
+		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
+		font-size: var(--step-2);
+		font-weight: 700;
+		line-height: 1.2;
+	}
+
+	.num {
+		display: inline-grid;
+		place-items: center;
+		flex: none;
+		width: 2.1rem;
+		height: 2.1rem;
+		border-radius: 50%;
+		background: #b3542b;
+		color: #fff;
+		font-family: Inter, system-ui, sans-serif;
+		font-size: 1rem;
+		font-weight: 800;
+	}
+
+	/* -- 1: I speak --------------------------------------------------------- */
+
+	.speak {
+		display: grid;
+		gap: 0.9rem;
+	}
+
+	.speak .step-head {
+		margin: 0;
+	}
+
+	/* Six languages: a 3 × 2 grid on a phone, a row on a tablet, 2 × 3 in the side column. */
+	.chips {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 0.5rem;
+	}
+
+	@media (min-width: 34.01rem) and (max-width: 63.99rem) {
+		.chips {
+			display: flex;
+			flex-wrap: wrap;
+		}
+	}
+
+	@media (min-width: 64rem) {
+		.chips {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+	}
+
+	.chips button {
+		min-height: 2.9rem;
+		padding: 0.3rem 0.9rem;
+		border: 2px solid rgb(255 255 255 / 0.35);
+		border-radius: 999px;
+		background: rgb(255 255 255 / 0.06);
+		color: #fff;
+		font: inherit;
+		font-weight: 600;
+		white-space: nowrap;
+		cursor: pointer;
+		transition:
+			background var(--fast) var(--ease-out),
+			border-color var(--fast) var(--ease-out);
+	}
+
+	.chips button:hover {
+		border-color: #fff;
+	}
+
+	.chips button[aria-pressed='true'] {
+		border-color: var(--paper-label);
+		background: var(--paper-label);
+		color: var(--navy);
+	}
+
+	.chips button:focus-visible {
+		outline: 3px solid #fff;
+		outline-offset: 2px;
+	}
+
+	/* -- 2: I want to learn: one tall photo card per course ----------------- */
+
+	/* Not one of the page's spaced-out sections: it sits right under step 1. */
+	.learn {
+		margin-top: 0;
+	}
+
+	.catalog {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr));
+		gap: 1.25rem;
+	}
+
+	.offer {
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-end;
+		/* As tall as the screen allows, so the buttons are on it without scrolling. */
+		min-height: clamp(27rem, calc(100vh - 15rem), 35rem);
+		overflow: hidden;
+		border-radius: 14px;
+		background: #10141c;
+		box-shadow: 0 30px 50px -30px rgb(0 0 0 / 0.9);
+		transition: transform var(--medium) var(--ease-out);
+	}
+
+	.offer:hover {
+		transform: translateY(-6px);
+	}
+
+	/* The place the language is spoken fills the card; the words sit on its dark foot. */
+	.pic {
 		position: absolute;
 		inset: 0;
+	}
+
+	.pic img {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;
 		transition: transform 0.9s var(--ease-out);
 	}
 
-	.door.de img {
-		object-position: 60% 60%;
-	}
-
-	.door:hover img,
-	.door:focus-visible img {
-		transform: scale(1.04);
-	}
-
-	.shade {
+	.pic::after {
+		content: '';
 		position: absolute;
 		inset: 0;
-		background: linear-gradient(to top, rgb(16 20 28 / 0.88), rgb(16 20 28 / 0.4) 55%, rgb(16 20 28 / 0.25));
+		background: linear-gradient(to top, rgb(13 17 26 / 0.96) 0%, rgb(13 17 26 / 0.82) 30%, rgb(13 17 26 / 0.2) 62%, rgb(13 17 26 / 0) 100%);
 	}
 
-	.door-copy {
+	.offer:hover .pic img {
+		transform: scale(1.05);
+	}
+
+	.card-body {
 		position: relative;
-		display: grid;
-		gap: 0.5rem;
-		width: 100%;
-		max-width: 34rem;
-		padding: 2rem clamp(1.25rem, 4vw, 3rem) 3.25rem;
+		display: flex;
+		flex-direction: column;
+		gap: 0.9rem;
+		padding: 1.75rem;
+		color: #fff;
+		/* The photo behind is one big link; taps on the words fall through to it. */
+		pointer-events: none;
 	}
 
-	.door.en .door-copy {
-		margin-inline-start: 0;
+	.card-body a {
+		pointer-events: auto;
 	}
 
-	.door-kicker {
-		display: inline-flex;
+	.offer h3 {
+		display: flex;
 		align-items: center;
-		gap: 0.6rem;
-		font-size: var(--step--1);
-		font-weight: 600;
-	}
-
-	.door-title {
+		gap: 0.75rem;
+		margin: 0;
+		color: #fff;
 		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
-		font-size: clamp(2.1rem, 4.6vw, 3.6rem);
-		font-weight: 700;
-		line-height: 1.02;
+		font-size: clamp(2.3rem, 3.6vw, 3.1rem);
+		line-height: 1;
 	}
 
-	.door-line {
-		max-width: 26rem;
+	.offer h3 .name {
+		flex: 1;
+	}
+
+	.range {
+		padding: 0.3rem 0.65rem;
+		border-radius: 999px;
+		background: var(--paper-label);
+		color: var(--navy);
+		font-family: Inter, system-ui, sans-serif;
+		font-size: var(--step--1);
+		font-weight: 800;
+	}
+
+	.line {
+		margin: 0;
 		font-size: var(--step-0);
 		line-height: 1.45;
 		opacity: 0.92;
 	}
 
-	.door-go {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.6rem;
-		justify-self: start;
-		margin-top: 0.6rem;
-		padding: 0.85rem 1.4rem;
-		border-radius: 6px;
-		background: #b3542b;
-		font-weight: 700;
-		transition: background var(--medium) var(--ease-out);
-	}
-
-	.door:hover .door-go {
-		background: var(--accent-ink);
-	}
-
-	.door:focus-visible {
-		outline: 3px solid #fff;
-		outline-offset: -6px;
-	}
-
-	.credit {
-		position: absolute;
-		inset-inline-end: 0.9rem;
-		bottom: 0.5rem;
-		font-size: 0.68rem;
-		opacity: 0.8;
-	}
-
-	/* The question: a paper label pinned where the photos meet. */
-	.seam {
-		position: absolute;
-		top: clamp(1.25rem, 6vh, 3.5rem);
-		inset-inline: 0;
-		display: flex;
-		justify-content: center;
-		padding: 0 1rem;
-		pointer-events: none;
-	}
-
-	h1 {
-		margin: 0;
-		padding: 0.7rem 1.5rem 0.8rem;
-		border-radius: 4px;
-		background: #fbf5e4;
-		color: var(--navy);
-		font-size: clamp(1.5rem, 3.4vw, 2.6rem);
-		line-height: 1.1;
-		text-align: center;
-		transform: rotate(-1.5deg);
-		box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.7);
-	}
-
-	@media (max-width: 48rem) {
-		.doors {
-			flex-direction: column;
-			min-height: 0;
-		}
-		.door {
-			flex: none;
-			min-height: 21rem;
-		}
-		.door.de {
-			min-height: 25rem;
-		}
-		.door-copy {
-			padding-bottom: 2.25rem;
-		}
-	}
-
-	/* -- I speak ------------------------------------------------------------ */
-
-	.speak {
+	.meta {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
+		gap: 0.4rem 0.8rem;
+		margin: 0;
+	}
+
+	/* Can I follow it? The answer, said on every card. */
+	.status {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		font-weight: 700;
+		color: rgb(255 255 255 / 0.85);
+	}
+
+	.status.ok {
+		color: #a9e4b4;
+	}
+
+	.primary {
+		display: inline-flex;
+		align-items: center;
 		justify-content: center;
-		gap: 0.4rem;
-		padding: 0.9rem 1rem;
-		border-bottom: 1px solid var(--line);
-		background: var(--surface);
+		gap: 0.6rem;
+		min-height: 3.4rem;
+		margin-top: 0.4rem;
+		padding: 0.8rem 1.4rem;
+		border: 2px solid #b3542b;
+		border-radius: 8px;
+		background: #b3542b;
+		color: #fff;
+		font-size: var(--step-0);
+		font-weight: 700;
+		text-decoration: none;
+		transition: background var(--fast) var(--ease-out);
 	}
 
-	.speak-label {
-		margin-inline-end: 0.35rem;
-		color: var(--ink-muted);
-		font-size: var(--step--1);
-		font-weight: 600;
-	}
-
-	.speak button {
-		min-height: 2.25rem;
-		padding: 0.2rem 0.8rem;
-		border: 1px solid var(--line);
-		border-radius: 999px;
-		background: none;
-		color: var(--ink);
-		font: inherit;
-		font-size: var(--step--1);
-		cursor: pointer;
-	}
-
-	.speak button[aria-pressed='true'] {
-		border-color: var(--heading);
-		background: var(--heading);
+	.primary:hover {
+		border-color: #c96434;
+		background: #c96434;
 		color: #fff;
 	}
 
-	.speak button:focus-visible {
-		outline: 2px solid var(--accent-ink);
-		outline-offset: 2px;
+	.primary.quiet {
+		border-color: rgb(255 255 255 / 0.7);
+		background: rgb(255 255 255 / 0.08);
+	}
+
+	.primary.quiet:hover {
+		border-color: #fff;
+		background: rgb(255 255 255 / 0.18);
+	}
+
+	.primary:focus-visible {
+		outline: 3px solid #fff;
+		outline-offset: 3px;
+	}
+
+	.credits {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: flex-end;
+		gap: 0.1rem 1.25rem;
+		max-width: none;
+		margin: 1rem 0 0;
+		color: rgb(255 255 255 / 0.5);
+		font-size: 0.7rem;
+	}
+
+	/* The introduction's second place, under the courses: a phone only. */
+	.lede.after {
+		display: none;
+	}
+
+	/* A phone: the choice first. The label, the six languages, then the two courses, each a
+	   short card (photo head, name, one line, button); the introduction comes after them. */
+	@media (max-width: 34rem) {
+		.pick {
+			padding: 1.25rem 1rem 1.75rem;
+		}
+		.pick-grid {
+			gap: 1.4rem;
+		}
+		.side {
+			gap: 1.25rem;
+		}
+		h1 {
+			font-size: 1.9rem;
+		}
+		.top .lede {
+			display: none;
+		}
+		.lede.after {
+			display: block;
+			margin-top: 1.5rem;
+			text-align: center;
+		}
+		.step-head {
+			margin-bottom: 0.7rem;
+			font-size: var(--step-1);
+		}
+		.num {
+			width: 1.8rem;
+			height: 1.8rem;
+			font-size: 0.9rem;
+		}
+		.chips button {
+			min-height: 2.75rem;
+			padding-inline: 0.4rem;
+			font-size: var(--step--1);
+		}
+		.catalog {
+			gap: 1rem;
+		}
+		.offer {
+			min-height: 0;
+		}
+		.card-body {
+			gap: 0.6rem;
+			padding: 7rem 1.1rem 1.1rem;
+		}
+		.offer h3 {
+			font-size: 2.1rem;
+		}
+		.primary {
+			margin-top: 0.2rem;
+		}
+		.credits {
+			justify-content: center;
+			text-align: center;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.offer,
+		.pic img,
+		.primary,
+		.chips button {
+			transition: none;
+		}
+		.offer:hover,
+		.offer:hover .pic img {
+			transform: none;
+		}
 	}
 
 	/* -- body --------------------------------------------------------------- */
@@ -538,22 +824,8 @@
 		padding: 0 1.25rem 4rem;
 	}
 
-	.lede {
-		max-width: 46rem;
-		margin: 3rem auto 0;
-		color: var(--heading);
-		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
-		font-size: var(--step-1);
-		line-height: 1.45;
-		text-align: center;
-	}
-
 	section {
 		margin-top: 4.5rem;
-	}
-
-	.doors {
-		margin-top: 0;
 	}
 
 	.kicker {
@@ -571,14 +843,13 @@
 		line-height: 1.15;
 	}
 
-	ul,
-	ol {
+	ul {
 		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 
-	/* -- what is inside: six tiles, two of them wide ------------------------ */
+	/* -- what is inside: the four games, one row (book and voice have their own showcases above) -- */
 
 	.tiles {
 		display: grid;
@@ -716,15 +987,21 @@
 	}
 
 	/* The word game: a long word in falling blocks. */
+	/* Low in the picture, clear of the language tag at the top. */
+	.tile-pic.paper:has(.blocks) {
+		place-items: end center;
+		padding-bottom: 0.8rem;
+	}
+
 	.blocks {
 		display: grid;
-		gap: 0.3rem;
+		gap: 0.25rem;
 		justify-items: center;
 		font-weight: 800;
 	}
 
 	.blocks b {
-		padding: 0.3rem 0.8rem;
+		padding: 0.2rem 0.8rem;
 		border-radius: 4px;
 		background: var(--navy);
 		color: #fff;
@@ -785,127 +1062,5 @@
 		.tiles li.wide {
 			grid-column: auto;
 		}
-	}
-
-	/* -- the courses, side by side ------------------------------------------ */
-
-	.courses {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr));
-		gap: 1.25rem;
-	}
-
-	.course {
-		display: flex;
-		flex-direction: column;
-		gap: 1.1rem;
-		padding: 1.75rem 1.75rem 1.5rem;
-		border: 1px solid var(--line);
-		border-top: 5px solid var(--navy);
-		border-radius: var(--radius);
-		background: var(--surface);
-	}
-
-	.course header {
-		display: flex;
-		align-items: center;
-		gap: 0.8rem;
-	}
-
-	.course h3 {
-		flex: 1;
-		margin: 0;
-		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
-		font-size: var(--step-3);
-		line-height: 1;
-	}
-
-	.range {
-		color: var(--accent-ink);
-		font-weight: 800;
-	}
-
-	/* The six CEFR letters as steps: lit as far as the course goes. */
-	.ladder {
-		display: grid;
-		grid-template-columns: repeat(6, 1fr);
-		align-items: end;
-		gap: 0.3rem;
-		height: 4.2rem;
-	}
-
-	.ladder li {
-		display: grid;
-		place-items: end center;
-		padding-bottom: 0.25rem;
-		border-radius: 4px 4px 0 0;
-		background: var(--navy);
-		color: #fff;
-		font-size: 0.75rem;
-		font-weight: 700;
-	}
-
-	.ladder li:nth-child(1) { height: 35%; }
-	.ladder li:nth-child(2) { height: 48%; }
-	.ladder li:nth-child(3) { height: 61%; }
-	.ladder li:nth-child(4) { height: 74%; }
-	.ladder li:nth-child(5) { height: 87%; }
-	.ladder li:nth-child(6) { height: 100%; }
-
-	.ladder li.off {
-		background: none;
-		border: 1px dashed var(--line-strong, var(--line));
-		border-bottom: 0;
-		color: var(--ink-muted);
-	}
-
-	.facts {
-		display: grid;
-		gap: 0.45rem;
-	}
-
-	.facts li {
-		display: flex;
-		align-items: center;
-		gap: 0.55rem;
-	}
-
-	.facts :global(.icon) {
-		color: var(--accent-ink);
-	}
-
-	.primary {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		gap: 0.6rem;
-		margin-top: auto;
-		padding: 0.95rem 1.6rem;
-		border-radius: 6px;
-		background: var(--accent-ink);
-		color: #fff;
-		font-weight: 700;
-		text-decoration: none;
-	}
-
-	.primary:hover {
-		color: #fff;
-		transform: translateY(-2px);
-	}
-
-	.second {
-		min-height: 1.5rem;
-		font-size: var(--step--1);
-		text-align: center;
-	}
-
-	.second.plain {
-		color: var(--ink-muted);
-	}
-
-	.free {
-		margin: 1.5rem 0 0;
-		color: var(--ink-muted);
-		text-align: center;
 	}
 </style>

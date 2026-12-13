@@ -62,6 +62,10 @@ const RAW = {
 	bookClosed: {
 		d: 'M7 4.5h10.5v15H7a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2Z M5 17.5a2 2 0 0 1 2-2h10.5 M13.5 4.5v6l-1.75-1.4-1.75 1.4v-6'
 	},
+	/** A phone: the app, as against the printed book. */
+	phone: {
+		d: 'M8 3h8a1.5 1.5 0 0 1 1.5 1.5v15A1.5 1.5 0 0 1 16 21H8a1.5 1.5 0 0 1-1.5-1.5v-15A1.5 1.5 0 0 1 8 3Z M10.5 18h3'
+	},
 	/** Headphones — listening. */
 	headphones: {
 		d: 'M4.5 14.5v-2a7.5 7.5 0 0 1 15 0v2 M4.5 13.5h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z M17.5 13.5h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z'

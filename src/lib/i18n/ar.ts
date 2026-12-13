@@ -1359,6 +1359,10 @@ export const AR: Record<string, string> = {
 		"الحساب",
 	"Open course app":
 		"افتح التطبيق",
+	"Choose a course":
+		"اختر دورة",
+	"App":
+		"التطبيق",
 	"Open the course":
 		"افتح الدورة",
 	"new updates":

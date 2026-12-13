@@ -51,6 +51,7 @@
 <div class="body">
 	<section aria-labelledby="en-levels">
 		<h2 id="en-levels">Cuatro niveles, todos abiertos</h2>
+		<p class="level-test">¿Ya sabes algo de inglés? <a href="/es/ingles/nivel">Haz la prueba de nivel</a>: unos diez minutos, y el curso empieza donde te toca.</p>
 		<ol class="levels">
 			{#each ENGLISH_LEVELS as l (l.level)}
 				<li>
@@ -197,6 +198,11 @@
 		margin: 0;
 		padding: 0;
 		list-style: none;
+	}
+
+	.level-test {
+		margin: -0.5rem 0 1.25rem;
+		color: var(--ink-muted);
 	}
 
 	.levels {

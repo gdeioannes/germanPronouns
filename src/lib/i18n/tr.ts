@@ -1861,6 +1861,10 @@ export const TR: Record<string, string> = {
 		"Ücretsiz Almanca kitapları, A1–C2",
 	"Books":
 		"Kitaplar",
+	"Choose a course":
+		"Bir kurs seç",
+	"App":
+		"Uygulama",
 	"Contact Language Quiz: questions, mistakes and ideas":
 		"Language Quiz ile iletişim: sorular, hatalar ve fikirler",
 	"Contact Language Quiz":

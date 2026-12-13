@@ -206,7 +206,8 @@ function mergeValue(
 	}
 	if (key.endsWith(SUFFIX.runLog)) return mergeTimeline(local, remote, RUN_LOG_LIMIT);
 	// The level checks taken on either device, every one kept for the history.
-	if (key === WORD_CHECK_LOG) return mergeTimeline(local, remote, WORD_CHECK_LOG_LIMIT);
+	// Another course's history ends in its id (courseKey).
+	if (key === WORD_CHECK_LOG || key.startsWith(`${WORD_CHECK_LOG}_`)) return mergeTimeline(local, remote, WORD_CHECK_LOG_LIMIT);
 	if (key.endsWith(SUFFIX.mistakes)) return mergeMistakes(local, remote);
 	if (key.endsWith(SUFFIX.questionHistory)) {
 		return JSON.stringify(

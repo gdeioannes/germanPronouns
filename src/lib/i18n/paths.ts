@@ -107,6 +107,8 @@ export const ENGLISH_HOME = '/ingles';
 export const ENGLISH_BOOKS_PATH = `${ENGLISH_HOME}/libros`;
 /** What changed in the English course, in Spanish: /es/ingles/novedades (content/changelog englishChangelog). */
 export const ENGLISH_NEWS_PATH = `${ENGLISH_HOME}/novedades`;
+/** The English placement test, in Spanish: /es/ingles/nivel. */
+export const ENGLISH_LEVEL_TEST = `${ENGLISH_HOME}/nivel`;
 
 /** The one language a page is written in, if it has only one: "/es/ingles" → "es". */
 export function onlyLang(pathname: string): PrefixLang | null {
@@ -171,6 +173,8 @@ const STATIC_TWINS = new Set(['/', '/about', '/contact', '/start', '/settings', 
 export function hasTwin(path: string): boolean {
 	if (STATIC_TWINS.has(path) || path === ENGLISH_HOME || path === ENGLISH_BOOKS_PATH) return true;
 	if (path.startsWith(`${ENGLISH_BOOKS_PATH}/`)) return true;
+	// The English course is published whole under /es/, every level.
+	if (path === `/course/${ENGLISH_COURSE}` || path.startsWith(`/course/${ENGLISH_COURSE}/`)) return true;
 	const book = path.match(/^\/books\/([^/]+)$/);
 	if (book) return (LOCAL_LEVELS as readonly string[]).some((l) => bookSlug(l) === book[1]);
 	const m = path.match(/^\/course\/[^/]+(?:\/(level|quiz)\/([^/]+))?$/);

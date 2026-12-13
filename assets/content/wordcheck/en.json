@@ -1,0 +1,88 @@
+{
+  "_comment": [
+    "The word bank of the English placement test (src/lib/domain/wordCheck.ts), for Spanish speakers.",
+    "Hand-picked per sub-level from what the course teaches there: one word per chip, never repeated",
+    "across levels, the second field the Spanish meaning (Latin American). Easy cognates (hotel, taxi,",
+    "hospital) are left out: a Spanish speaker knows them without any English, so they would measure nothing.",
+    "fakes: made-up words that look English. They must not be real words; src/lib/domain/wordCheck.test.ts",
+    "checks them against every word the English course uses. The course stops at A2, so only tier a is used."
+  ],
+  "levels": [
+    {
+      "level": "A1.1",
+      "words": [
+        ["mother", "madre"], ["father", "padre"], ["brother", "hermano"], ["sister", "hermana"],
+        ["daughter", "hija"], ["son", "hijo"], ["husband", "esposo"], ["wife", "esposa"],
+        ["friend", "amigo"], ["name", "nombre"], ["morning", "mañana"], ["night", "noche"],
+        ["today", "hoy"], ["tomorrow", "mañana (el día)"], ["water", "agua"], ["bread", "pan"],
+        ["milk", "leche"], ["egg", "huevo"], ["cheese", "queso"], ["apple", "manzana"],
+        ["chicken", "pollo"], ["house", "casa"], ["kitchen", "cocina"], ["bed", "cama"],
+        ["chair", "silla"], ["table", "mesa"], ["door", "puerta"], ["window", "ventana"],
+        ["book", "libro"], ["dog", "perro"], ["street", "calle"], ["city", "ciudad"],
+        ["money", "dinero"], ["red", "rojo"], ["green", "verde"], ["big", "grande"],
+        ["small", "pequeño"], ["old", "viejo"], ["new", "nuevo"], ["eat", "comer"],
+        ["drink", "beber"], ["read", "leer"], ["write", "escribir"], ["speak", "hablar"],
+        ["live", "vivir"], ["work", "trabajar"]
+      ]
+    },
+    {
+      "level": "A1.2",
+      "words": [
+        ["breakfast", "desayuno"], ["lunch", "almuerzo"], ["dinner", "cena"], ["shower", "ducha"],
+        ["week", "semana"], ["weekend", "fin de semana"], ["Saturday", "sábado"], ["always", "siempre"],
+        ["never", "nunca"], ["usually", "normalmente"], ["sometimes", "a veces"], ["early", "temprano"],
+        ["late", "tarde"], ["weather", "el tiempo (clima)"], ["rain", "lluvia"], ["snow", "nieve"],
+        ["sunny", "soleado"], ["cold", "frío"], ["warm", "cálido"], ["store", "tienda"],
+        ["shoes", "zapatos"], ["shirt", "camisa"], ["pants", "pantalones"], ["cheap", "barato"],
+        ["expensive", "caro"], ["buy", "comprar"], ["pay", "pagar"], ["ticket", "boleto"],
+        ["left", "izquierda"], ["near", "cerca"], ["far", "lejos"], ["busy", "ocupado"],
+        ["boring", "aburrido"], ["funny", "gracioso"], ["enjoy", "disfrutar"], ["hate", "odiar"],
+        ["need", "necesitar"], ["want", "querer"], ["cook", "cocinar"], ["clean", "limpiar"],
+        ["swim", "nadar"], ["hungry", "con hambre"], ["tired", "cansado"], ["sell", "vender"]
+      ]
+    },
+    {
+      "level": "A2.1",
+      "words": [
+        ["yesterday", "ayer"], ["ago", "hace (tiempo)"], ["trip", "viaje"], ["flight", "vuelo"],
+        ["luggage", "equipaje"], ["beach", "playa"], ["mountain", "montaña"], ["lake", "lago"],
+        ["river", "río"], ["village", "pueblo"], ["neighbor", "vecino"], ["forecast", "pronóstico"],
+        ["went", "fue / fui"], ["saw", "vio / vi"], ["bought", "compró / compré"], ["thought", "pensó / pensé"],
+        ["felt", "sintió / sentí"], ["lost", "perdió / perdí"], ["broke", "rompió / rompí"], ["forgot", "olvidó / olvidé"],
+        ["storm", "tormenta"], ["noise", "ruido"], ["afraid", "asustado"], ["angry", "enojado"],
+        ["surprised", "sorprendido"], ["suddenly", "de repente"], ["finally", "por fin"], ["already", "ya"],
+        ["still", "todavía"], ["during", "durante"], ["between", "entre"], ["castle", "castillo"],
+        ["bridge", "puente"], ["wallet", "billetera"], ["key", "llave"], ["lucky", "con suerte"],
+        ["strange", "raro"], ["remember", "recordar"], ["happen", "pasar (ocurrir)"], ["arrive", "llegar"],
+        ["meet", "conocer / encontrarse"], ["choose", "elegir"], ["carry", "llevar (cargar)"], ["wear", "llevar puesto"]
+      ]
+    },
+    {
+      "level": "A2.2",
+      "words": [
+        ["appointment", "cita"], ["headache", "dolor de cabeza"], ["fever", "fiebre"], ["cough", "tos"],
+        ["pill", "pastilla"], ["prescription", "receta médica"], ["advice", "consejo"], ["should", "debería"],
+        ["throat", "garganta"], ["borrow", "pedir prestado"], ["lend", "prestar"], ["refund", "reembolso"],
+        ["receipt", "recibo"], ["discount", "descuento"], ["size", "talla"], ["complain", "quejarse"],
+        ["deliver", "entregar"], ["available", "disponible"], ["attach", "adjuntar"], ["reply", "responder"],
+        ["request", "petición"], ["rent", "alquiler"], ["landlord", "dueño (de la vivienda)"], ["furniture", "muebles"],
+        ["faucet", "llave del agua"], ["drugstore", "farmacia"], ["damaged", "dañado"], ["sore", "adolorido"],
+        ["schedule", "horario"], ["embarrassed", "avergonzado"], ["meeting", "reunión"], ["pregnant", "embarazada"],
+        ["thread", "hilo"], ["heavy", "pesado"], ["rather", "más bien"], ["avoid", "evitar"],
+        ["recommend", "recomendar"], ["whether", "si (o no)"], ["promise", "prometer"], ["worried", "preocupado"],
+        ["polite", "educado"], ["worn", "gastado"], ["instead", "en cambio"], ["although", "aunque"],
+        ["unless", "a menos que"]
+      ]
+    }
+  ],
+  "fakes": {
+    "a": [
+      "plonder", "grelt", "chamble", "drindle", "blurch", "thrange",
+      "squorn", "flenty", "morbish", "wobsy", "glomb", "pridge",
+      "brunder", "vosh", "spratch", "strell", "quorble", "gorpish",
+      "nubbet", "frodge", "snoddle", "dwimble", "crantle", "trelling"
+    ],
+    "b": [],
+    "c": []
+  }
+}

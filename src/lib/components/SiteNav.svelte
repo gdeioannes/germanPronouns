@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME, ENGLISH_NEWS_PATH, onlyLang, stripLang } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE, ENGLISH_HOME, ENGLISH_LEVEL_TEST, ENGLISH_NEWS_PATH, onlyLang, sharedPage, stripLang } from '$lib/i18n/paths';
+	import { tripFrom } from '$lib/state/returnTo.svelte';
 	// The site's top bar: brand + main links. The landing page shows it in
 	// full. The course pages pass `compact`: a slim sticky bar — logo on the
 	// left, a Menu button on the right that drops the links down — which slips
@@ -54,8 +55,18 @@
 	const bare = $derived(stripLang(page.url.pathname));
 	// Outside a course, the way in leads to the course the learner is on
 	// (state/courses), whichever one the page was built with.
+	// A page every course shares (about, settings…) stays in the place the
+	// visitor came from (state/returnTo): the course they were in, or the
+	// course choice.
+	const from = $derived(sharedPage(page.url.pathname) ? tripFrom() : null);
 	const courseHref = $derived(
-		bare.startsWith('/course/') || bare === ENGLISH_HOME || myCourses.list.length < 2 || !myCourses.loaded ? given : myCourses.href
+		from === 'german'
+			? `/course/${DEFAULT_COURSE}`
+			: from === 'english'
+				? `/course/${ENGLISH_COURSE}`
+				: bare.startsWith('/course/') || bare === ENGLISH_HOME || myCourses.list.length < 2 || !myCourses.loaded
+					? given
+					: myCourses.href
 	);
 	/** A page read in one language only (the English course): no language
 	 *  picker, and no German books. */
@@ -69,6 +80,15 @@
 	/** The course's own books. */
 	const booksHref = $derived(english ? `/es${ENGLISH_BOOKS_PATH}` : '/books');
 	const inCourse = $derived(bare === courseHref || bare.startsWith(`${courseHref}/`));
+	/**
+	 * The page where a course is picked (/courses): nobody is on a course yet,
+	 * so the bar leaves out what belongs to one (its level check, its library,
+	 * the course switch) and its two buttons lead down this page instead: to
+	 * every course's books, and to the choice itself.
+	 */
+	const neutral = $derived(bare === '/courses' || from === 'picker');
+	/** The course choice's own sections: on /courses an anchor, from a side trip its address. */
+	const pickerHref = (anchor: string) => (bare === '/courses' ? anchor : `/courses${anchor}`);
 
 	// The twelve levels used to be a menu here too; learners tapped them instead
 	// of starting the course, so they live in the footer and on /start now.
@@ -171,7 +191,7 @@
 
 {#snippet brand()}
 	<!-- Named here too: on a phone the words are hidden and only the mark is left. -->
-	<a class="brand" href="/" aria-label="Language Quiz">
+	<a class="brand" href={from === 'picker' ? '/courses' : '/'} aria-label="Language Quiz">
 		<Logo tile size="1.75rem" />
 		<span>Language Quiz</span>
 	</a>
@@ -224,9 +244,9 @@
 <!-- "Your level": the word check (and later the placement test). A root link
      beside the levels, since it is how a learner finds which level is theirs. -->
 {#snippet levelCheckLink(icon = true)}
-	<!-- The word check is the German course's. -->
-	{#if !english}
-		<a class="level-link" href="/level-check" aria-current={under('/level-check') ? 'page' : undefined}>
+	<!-- Each course its own check: the English one is in Spanish, under /es. -->
+	{#if !neutral}
+		<a class="level-link" href={english ? `/es${ENGLISH_LEVEL_TEST}` : '/level-check'} aria-current={(english ? bare === ENGLISH_LEVEL_TEST : under('/level-check')) ? 'page' : undefined}>
 			{#if icon}<Icon name="star" size="1em" />{/if}
 			{t('Your level')}
 		</a>
@@ -329,11 +349,20 @@
      most visitors come for the free books. On a phone the books button drops
      its icon, and on the tightest ones it is the icon alone. -->
 {#snippet cta(books = false)}
-	{#if books && bare !== booksHref && !bare.startsWith(ENGLISH_BOOKS_PATH)}
-		<a class="bar-cta books" href={booksHref} aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
-	{/if}
-	{#if !inCourse}
-		<a class="bar-cta" href={courseHref}>{t('Open course app')}</a>
+	{#if neutral}
+		<!-- No course yet: the choice first, then a look at what each course is made of, further down this page. -->
+		<a class="bar-cta" href={pickerHref('#pick')}>{t('Choose a course')}</a>
+		{#if books}
+			<a class="bar-cta books" href={pickerHref('#books')} aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
+			<a class="bar-cta books" href={pickerHref('#app')} aria-label={t('App')}><Icon name="phone" size="1em" /> <span>{t('App')}</span></a>
+		{/if}
+	{:else}
+		{#if books && bare !== booksHref && !bare.startsWith(ENGLISH_BOOKS_PATH)}
+			<a class="bar-cta books" href={booksHref} aria-label={t('Books')}><Icon name="book" size="1em" /> <span>{t('Books')}</span></a>
+		{/if}
+		{#if !inCourse}
+			<a class="bar-cta" href={courseHref}>{t('Open course app')}</a>
+		{/if}
 	{/if}
 {/snippet}
 
@@ -384,7 +413,7 @@
 				</a>
 			{/if}
 			<a href="/settings" rel="nofollow"><Icon name="settings" size="1em" /> {t('Settings')}</a>
-			<CourseSwitch row onpick={() => (open = false)} />
+			{#if !neutral}<CourseSwitch row onpick={() => (open = false)} />{/if}
 			{#if !compact}{@render signIn(true)}{/if}
 			<!-- The slim bar has feedback, help and the language in it, except on
 			     a phone, where they are lines of this row (`phone`). -->
@@ -406,8 +435,10 @@
 				</span>
 			{/if}
 		</div>
-		<p class="group-head">{t('Library')}</p>
-		{@render libraryLinks()}
+		{#if !neutral}
+			<p class="group-head">{t('Library')}</p>
+			{@render libraryLinks()}
+		{/if}
 		<p class="group-head">{t('About')}</p>
 		{@render aboutLinks()}
 		<!-- The full bar already shows the course button beside Menu; only the
@@ -500,7 +531,7 @@
 			     rest drop down under Menu, which shrinks to its icon on a phone. -->
 			<nav class="wide" aria-label={t('Main')}>
 				{@render levelCheckLink(false)}
-				{@render drop('library', t('Library'), libraryLinks)}
+				{#if !neutral}{@render drop('library', t('Library'), libraryLinks)}{/if}
 				{@render forumLink(false)}
 				{@render drop('about', t('About'), aboutDrop, false, whatsNew.unseen && !lang.limited)}
 				{#if canShare}<span class="share-slot"><ShareButton where="nav" look="tag" label={t('Share')} /></span>{/if}
@@ -508,7 +539,7 @@
 			<div class="bar-end">
 				<PageHelp topic={page.route.id} />
 				<!-- My language and the course I am learning, from every page. -->
-				<CourseSwitch />
+				{#if !neutral}<CourseSwitch />{/if}
 				<div class="wide-end">
 					{@render pinnedSquare()}
 					{@render cta(true)}

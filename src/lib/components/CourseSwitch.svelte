@@ -31,9 +31,8 @@
 
 	let { row = false, onpick }: { row?: boolean; onpick?: () => void } = $props();
 
-	// The page that shows every course (WelcomeHome). A draft for now, at a dev
-	// address that the live site does not have, so the line shows in dev only.
-	const ALL_COURSES = import.meta.env.DEV ? '/dev/home' : null;
+	// The page that shows every course (WelcomeHome): always a line of the picker.
+	const ALL_COURSES = '/courses';
 
 	let open = $state(false);
 	let root: HTMLElement | undefined = $state();
@@ -170,7 +169,7 @@
 				{/each}
 			</span>
 			{#if shown}<span class="hint">{shown}</span>{/if}
-			{#if ALL_COURSES}<a class="all" href={ALL_COURSES} onclick={() => { cancel(); onpick?.(); }}>{w.all} <span aria-hidden="true">→</span></a>{/if}
+			<a class="all" href={ALL_COURSES} onclick={() => { cancel(); onpick?.(); }}>{w.all} <span aria-hidden="true">→</span></a>
 			{#if changed}
 				<span class="row acts">
 					<button type="button" class="act go" disabled={!valid} onclick={go}>{w.go} <span aria-hidden="true">→</span></button>
@@ -218,7 +217,7 @@
 						</button>
 					{/each}
 					<!-- Under the two courses: the page that shows them all. -->
-					{#if ALL_COURSES}<a class="line all" href={ALL_COURSES} onclick={cancel}><span class="name">{w.all}</span> <span aria-hidden="true">→</span></a>{/if}
+					<a class="line all" href={ALL_COURSES} onclick={cancel}><span class="name">{w.all}</span> <span aria-hidden="true">→</span></a>
 					{#if shown}<p class="hint">{shown}</p>{/if}
 					<div class="foot">
 						<button type="button" class="act" onclick={cancel}>{w.cancel}</button>

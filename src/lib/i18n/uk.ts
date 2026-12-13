@@ -37,6 +37,10 @@ export const UK: Record<string, string> = {
 		"Увійти",
 	"Open course app":
 		"Застосунок курсу",
+	"Choose a course":
+		"Обрати курс",
+	"App":
+		"Застосунок",
 	"Open the course":
 		"Відкрити курс",
 	"new updates":

@@ -37,6 +37,10 @@ export const ES: Record<string, string> = {
 		"Iniciar sesión",
 	"Open course app":
 		"Abrir la app",
+	"Choose a course":
+		"Elige un curso",
+	"App":
+		"App",
 	"Open the course":
 		"Abrir el curso",
 	"new updates":
