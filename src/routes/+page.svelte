@@ -210,12 +210,23 @@
 	);
 </script>
 
+<!-- Each home aims at the people who search in its language. English speakers
+     want German, so the English home stays German-first and adds "plus English"
+     (its German keywords bring most visits). Spanish speakers are the English
+     course's audience, so the Spanish home leads with English (es.ts). The
+     other translated homes serve German learners and keep their texts. -->
 <Seo
-	title={t('Language Quiz: Free German Course, Books (PDF) & App, A1–C2')}
-	description={t('Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.', { n: data.total })}
+	title={lang.limited
+		? t('Language Quiz: Free German Course, Books (PDF) & App, A1–C2')
+		: 'Language Quiz: Free German Course & PDF Books, A1–C2 · plus English'}
+	description={lang.limited
+		? t('Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.', { n: data.total })
+		: `Free German, A1 to C2: ${data.total} five-minute lessons and quizzes with audio, twelve free PDF books. Plus English A1–B1 for Spanish speakers. No sign-up.`}
 	path="/"
-	ogTitle={t('Language Quiz — Swipe your way to German, free')}
-	ogDescription={t('A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.')}
+	ogTitle={lang.limited ? t('Language Quiz — Swipe your way to German, free') : 'Language Quiz — Swipe your way to German, free (and English too)'}
+	ogDescription={lang.limited
+		? t('A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.')
+		: 'A German course for English speakers living in Germany or moving there: five-minute cards with lessons and quizzes, every sentence spoken, and a free book for every level, A1 to C2. Plus a second course: English A1 to B1 for Spanish speakers. No account.'}
 	jsonLd={[websiteLd(), jsonLd, englishLd, faqLd]}
 />
 
@@ -228,6 +239,47 @@
 <HeroCarousel {startHref} {returning} />
 
 <main>
+	<!-- Two courses, said in plain text near the top, so a visitor (and any
+	     tool that reads the page as text) sees it is not German only. In
+	     Spanish the English course comes first: it is the one for them. -->
+	{#if !lang.limited}
+		<section class="two-courses" aria-labelledby="two-courses-title">
+			<h2 id="two-courses-title">Two free courses in one app</h2>
+			<ul>
+				<li>
+					<a href={courseHref}>
+						<strong>German, A1 to C2</strong>
+						<span>For English speakers, also explained in Turkish, Arabic, Ukrainian, French and Spanish. Twelve levels, twelve free books.</span>
+					</a>
+				</li>
+				<li>
+					<a href="/es/ingles" hreflang="es">
+						<strong>English, A1 to B1</strong>
+						<span>For Spanish speakers, explained in Spanish: <i lang="es">Inglés gratis, de A1 a B1</i>. Lessons, audio and a free book per level.</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+	{:else if lang.es}
+		<section class="two-courses" aria-labelledby="two-courses-title">
+			<h2 id="two-courses-title">Dos cursos gratis en una app</h2>
+			<ul>
+				<li>
+					<a href="/es/ingles">
+						<strong>Inglés, de A1 a B1</strong>
+						<span>Inglés americano explicado en español: lecciones cortas, ejercicios con audio y un libro gratis por nivel.</span>
+					</a>
+				</li>
+				<li>
+					<a href={courseHref}>
+						<strong>Alemán, de A1 a C2</strong>
+						<span>Explicado en español hasta A2, después en alemán. Doce niveles, doce libros gratis.</span>
+					</a>
+				</li>
+			</ul>
+		</section>
+	{/if}
+
 	<section id="how" class="block">
 		<header class="block-head">
 			<p class="kicker">{t('How it works')}</p>
@@ -435,6 +487,58 @@
 		max-width: 72rem;
 		margin: 0 auto;
 		padding: 2rem 1.25rem 0;
+	}
+
+	/* -- two courses: one line each, right under the hero --------------- */
+
+	.two-courses {
+		margin: 0 0 2.5rem;
+	}
+
+	.two-courses h2 {
+		margin: 0 0 0.9rem;
+		font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif;
+		font-size: var(--step-1);
+		line-height: 1.2;
+	}
+
+	.two-courses ul {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr));
+		gap: 1rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.two-courses a {
+		display: flex;
+		flex-direction: column;
+		gap: 0.3rem;
+		height: 100%;
+		padding: 1rem 1.2rem;
+		border: 1px solid var(--line);
+		border-radius: var(--radius);
+		background: #fbf5e4;
+		color: inherit;
+		text-decoration: none;
+		transition: box-shadow var(--medium) var(--ease-out);
+	}
+
+	.two-courses a:hover,
+	.two-courses a:focus-visible {
+		box-shadow: 0 16px 32px -26px rgba(31, 58, 95, 0.5);
+	}
+
+	.two-courses strong {
+		color: var(--navy);
+		font-size: var(--step-0);
+	}
+
+	.two-courses span {
+		color: var(--ink-muted);
+		font-size: var(--step--1);
+		line-height: 1.5;
 	}
 
 	/* -- how it works: three equal cards --------------------------------- */

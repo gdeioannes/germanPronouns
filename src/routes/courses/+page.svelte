@@ -23,7 +23,7 @@
 			url: absoluteUrl('/courses'),
 			itemListElement: [
 				{ '@type': 'ListItem', position: 1, item: { '@type': 'Course', name: 'German A1–C2', url: absoluteUrl('/course/de_cert_a1'), isAccessibleForFree: true, inLanguage: 'de' } },
-				{ '@type': 'ListItem', position: 2, item: { '@type': 'Course', name: 'Inglés A1–A2', url: absoluteUrl('/es/ingles'), isAccessibleForFree: true, inLanguage: 'en' } }
+				{ '@type': 'ListItem', position: 2, item: { '@type': 'Course', name: 'Inglés A1–B1', url: absoluteUrl('/es/ingles'), isAccessibleForFree: true, inLanguage: 'en' } }
 			]
 		}
 	]}
