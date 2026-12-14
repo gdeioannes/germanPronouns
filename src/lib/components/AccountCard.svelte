@@ -14,6 +14,7 @@
 	import { page } from '$app/state';
 	import { englishLearner } from '$lib/state/courses.svelte';
 	import { accountT } from '$lib/domain/accountWording';
+	import { enLang } from '$lib/i18n/tes';
 
 	let {
 		/** Omits the heading where the surrounding panel already has one. */
@@ -31,6 +32,7 @@
 
 	// The English course is read in Spanish, and so is its sign-in (card, email).
 	const spanish = $derived(englishLearner(page.url.pathname));
+	// (Spanish, or Portuguese for a Portuguese reader: accountT and enLang() pick.)
 	const f = $derived(accountT(spanish));
 
 	/** "Last synced" as something readable, or null before the first sync. */
@@ -39,14 +41,14 @@
 		const minutes = Math.round((Date.now() - account.lastSyncedAt) / 60000);
 		if (minutes < 1) return f('just now');
 		if (minutes < 60) return minutes === 1 ? f('1 minute ago') : f('{n} minutes ago', { n: minutes });
-		return new Date(account.lastSyncedAt).toLocaleString(spanish ? 'es' : undefined);
+		return new Date(account.lastSyncedAt).toLocaleString(spanish ? enLang() : undefined);
 	});
 
 	async function sendLink(event: SubmitEvent) {
 		event.preventDefault();
 		const address = email.trim();
 		if (!address) return;
-		if (await account.sendLink(address, returnTo, spanish ? 'es' : undefined)) {
+		if (await account.sendLink(address, returnTo, spanish ? enLang() : undefined)) {
 			// The middle of the sign-in funnel, sent the same day as the ask that
 			// led here (the finished sign-in may come days later, under another id).
 			track('sign_in_link_sent', { from: signInPanel.open ? signInPanel.from : 'page' });

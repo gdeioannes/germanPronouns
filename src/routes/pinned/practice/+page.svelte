@@ -12,6 +12,7 @@
 	import { pins } from '$lib/state/pins.svelte';
 	import { progress } from '$lib/state/progress.svelte';
 	import { inLangQuiz, loadOverlay } from '$lib/i18n/content.svelte';
+	import { progressCourse } from '$lib/domain/learning';
 	import { playSound } from '$lib/services/sounds';
 	import { celebrate } from '$lib/motion/fx.svelte';
 	import { track } from '$lib/services/analytics';
@@ -41,7 +42,7 @@
 		}
 		// In a second language, the hints and English lines come through the
 		// level's overlay, as on the exercise itself.
-		await Promise.all([...new Set(quizzes.map((q) => q.level))].map((level) => loadOverlay(level)));
+		await Promise.all([...new Set(quizzes.map((q) => `${q.level}|${progressCourse(q.id)}`))].map((k) => loadOverlay(k.split('|')[0], k.split('|')[1])));
 		sentences = practiceSentences(wanted, quizzes.map(inLangQuiz));
 		missing = wanted.length - sentences.length;
 		ready = true;

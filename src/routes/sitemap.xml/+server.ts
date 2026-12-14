@@ -1,8 +1,8 @@
-import { courseLang } from '$lib/domain/learning';
+import { courseLangs } from '$lib/domain/learning';
 import { MATCH_CHATS } from '$lib/domain/matchChat';
 import { courses, loadCourse } from '$lib/content';
 import { SITE_URL } from '$lib/seo';
-import { INDEXED_LANGS, localPages, withLang } from '$lib/i18n/paths';
+import { ENGLISH_HOME, ENGLISH_INDEXED, INDEXED_LANGS, localPages, withLang } from '$lib/i18n/paths';
 import { coursePaths, DICTIONARY_PATH, lastModified, SHARED_WORD_PATHS } from '$lib/server/lastmod';
 import { nouns, verbs } from '$lib/server/words';
 import { wordSlug } from '$lib/domain/words';
@@ -45,11 +45,14 @@ export const GET: RequestHandler = async () => {
 		{ loc: '/books', lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2'), priority: '0.7' },
 		{ loc: '/start', lastmod: lastModified('src/routes/start'), priority: '0.6' },
 		{ loc: '/courses', lastmod: lastModified('src/routes/courses', 'src/lib/components/WelcomeHome.svelte'), priority: '0.8' },
-		{ loc: '/es/ingles', lastmod: lastModified('src/lib/content/englishHome.ts'), priority: '0.9' },
-		// The English books' shelf (Spanish only), once a book is printed.
-		...(printedBooksOf(ENGLISH_COURSE).length ? [{ loc: `/es${ENGLISH_BOOKS_PATH}`, lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2/en_cert_a1'), priority: '0.8' }] : []),
-		{ loc: `/es${ENGLISH_NEWS_PATH}`, lastmod: lastModified('src/lib/content/changelog.ts'), priority: '0.4' },
-		{ loc: `/es${ENGLISH_LEVEL_TEST}`, lastmod: lastModified('src/routes/ingles/nivel', 'assets/content/wordcheck/en.json'), priority: '0.7' },
+		// The English course's own pages, in each of its finished languages (/es/, later /pt/).
+		...ENGLISH_INDEXED.flatMap((l) => [
+			{ loc: withLang(l, ENGLISH_HOME), lastmod: lastModified('src/lib/content/englishHome.ts'), priority: '0.9' },
+			// The English books' shelf, once a book is printed.
+			...(printedBooksOf(ENGLISH_COURSE).length ? [{ loc: withLang(l, ENGLISH_BOOKS_PATH), lastmod: lastModified('src/lib/content/books.ts', 'static/books/v2/en_cert_a1'), priority: '0.8' }] : []),
+			{ loc: withLang(l, ENGLISH_NEWS_PATH), lastmod: lastModified('src/lib/content/changelog.ts'), priority: '0.4' },
+			{ loc: withLang(l, ENGLISH_LEVEL_TEST), lastmod: lastModified('src/routes/ingles/nivel', 'assets/content/wordcheck/en.json'), priority: '0.7' }
+		]),
 		{ loc: '/level-check', lastmod: lastModified('src/routes/level-check'), priority: '0.7' },
 		{ loc: '/level-check/test', lastmod: lastModified('src/routes/level-check/test', 'src/lib/domain/placement.ts'), priority: '0.7' },
 		{ loc: '/level-check/words', lastmod: lastModified('src/routes/level-check', 'assets/content/wordcheck/de.json'), priority: '0.7' },
@@ -112,18 +115,20 @@ export const GET: RequestHandler = async () => {
 
 	for (const card of courses) {
 		const lastmod = lastModified(...coursePaths(card.id));
-		// A course read in one language (English, in Spanish) lives under its prefix.
-		const at = `${courseLang(card.id) ? `/${courseLang(card.id)}` : ''}/course/${card.id}`;
-		urls.push({ loc: at, lastmod, priority: '0.9' });
 		const course = await loadCourse(card.id);
-		// The level syllabus pages: the densest overview text on the site.
-		for (const group of course.nav.groups) {
-			if (group.type === 'questChain' && group.level) {
-				urls.push({ loc: `${at}/level/${group.level}`, lastmod, priority: '0.8' });
+		// A course read in a fixed set of languages (English: Spanish, Portuguese)
+		// lives under each finished one's prefix.
+		for (const at of courseLangs(card.id) ? ENGLISH_INDEXED.map((l) => `/${l}/course/${card.id}`) : [`/course/${card.id}`]) {
+			urls.push({ loc: at, lastmod, priority: '0.9' });
+			// The level syllabus pages: the densest overview text on the site.
+			for (const group of course.nav.groups) {
+				if (group.type === 'questChain' && group.level) {
+					urls.push({ loc: `${at}/level/${group.level}`, lastmod, priority: '0.8' });
+				}
 			}
-		}
-		for (const quiz of course.quizzes) {
-			urls.push({ loc: `${at}/quiz/${quiz.id}`, lastmod, priority: '0.7' });
+			for (const quiz of course.quizzes) {
+				urls.push({ loc: `${at}/quiz/${quiz.id}`, lastmod, priority: '0.7' });
+			}
 		}
 	}
 

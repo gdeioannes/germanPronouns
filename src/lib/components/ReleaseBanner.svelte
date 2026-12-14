@@ -17,6 +17,7 @@
 	import { track } from '$lib/services/analytics';
 	import { englishHere, myCourses } from '$lib/state/courses.svelte';
 	import { ENGLISH_COURSE, ENGLISH_NEWS_PATH } from '$lib/i18n/paths';
+	import { enHref, enLang, tes } from '$lib/i18n/tes';
 	// The newest release that says in one line what it changed; without one
 	// the generic line stands in.
 	const release = bannerRelease();
@@ -25,10 +26,10 @@
 	let shown = $state(false);
 
 	// The English course has a notice of its own instead: the banner line of
-	// its newest release (content/changelog, course 'en_cert_a1'), in Spanish,
-	// the one language that course is read in, with a link to its page of
-	// changes. Closed once, it stays closed until a newer release brings one.
-	const englishRelease = englishBannerRelease();
+	// its newest release (content/changelog, course 'en_cert_a1'), in Spanish
+	// or Portuguese, the languages that course is read in, with a link to its
+	// page of changes. Closed once, it stays closed until a newer release brings one.
+	const englishRelease = $derived(englishBannerRelease(enLang()));
 	const ENGLISH_KEY = 'englishNoticeSeen';
 	let englishShown = $state(false);
 
@@ -96,15 +97,15 @@
 		<button type="button" class="close" onclick={close} aria-label={t('Close')}><Icon name="close" size="1em" /></button>
 	</aside>
 {:else if english && englishShown && !quietPage && englishRelease?.banner}
-	<aside class="release" lang="es" aria-label="Aviso sobre este curso">
+	<aside class="release" lang={enLang()} aria-label={tes('Aviso sobre este curso')}>
 		<p>
 			<strong>{englishRelease.banner.title}</strong>
 			<span>{englishRelease.banner.text}</span>
 			{#if !page.url.pathname.endsWith(ENGLISH_NEWS_PATH)}
-				<a href="/es{ENGLISH_NEWS_PATH}" onclick={() => track('english_notice_click', { to: 'novedades' })}>Novedades</a>
+				<a href={enHref(ENGLISH_NEWS_PATH)} onclick={() => track('english_notice_click', { to: 'novedades' })}>{tes('Novedades')}</a>
 			{/if}
 		</p>
-		<button type="button" class="close" onclick={closeEnglish} aria-label="Cerrar"><Icon name="close" size="1em" /></button>
+		<button type="button" class="close" onclick={closeEnglish} aria-label={tes('Cerrar')}><Icon name="close" size="1em" /></button>
 	</aside>
 {/if}
 

@@ -12,8 +12,22 @@
 
 import { LOCAL_LEVELS } from './available';
 
-export const PREFIX_LANGS = ['tr', 'ar', 'uk', 'fr', 'es'] as const;
+export const PREFIX_LANGS = ['tr', 'ar', 'uk', 'fr', 'es', 'pt'] as const;
 export type PrefixLang = (typeof PREFIX_LANGS)[number];
+
+/**
+ * The languages each course is explained in, besides English for German.
+ * A prefix language need not explain both: Portuguese explains only the
+ * English course, so the German pages have no /pt/ twins.
+ */
+export const GERMAN_LANGS = ['tr', 'ar', 'uk', 'fr', 'es'] as const satisfies readonly PrefixLang[];
+/** The English course's languages: Spanish (its source) first, then its overlays (content.svelte.ts). */
+export const ENGLISH_LANGS = ['es', 'pt'] as const satisfies readonly PrefixLang[];
+export type EnglishLang = (typeof ENGLISH_LANGS)[number];
+/** English-course languages whose pages search engines are told about (the rest are noindex until translated). */
+export const ENGLISH_INDEXED: readonly EnglishLang[] = ['es'];
+
+export const isEnglishLang = (l: unknown): l is EnglishLang => (ENGLISH_LANGS as readonly unknown[]).includes(l);
 
 /**
  * The prefix languages search engines are told about: the sitemap, hreflang
@@ -32,7 +46,7 @@ export function langIndexed(l: string | null | undefined): boolean {
 
 /** "/tr/about" → "tr"; a path with no language prefix → null. */
 export function pathLang(pathname: string): PrefixLang | null {
-	const m = pathname.match(/^\/(tr|ar|uk|fr|es)(?=\/|$)/);
+	const m = pathname.match(/^\/(tr|ar|uk|fr|es|pt)(?=\/|$)/);
 	return m ? (m[1] as PrefixLang) : null;
 }
 
@@ -98,8 +112,9 @@ export function localPages(courseId: string, quizzes: { id: string; level?: stri
 }
 
 /**
- * The English course is for Spanish speakers: its pages exist in Spanish
- * only, at /es/…, whatever language the visitor had before.
+ * The English course is explained in Spanish and Portuguese (ENGLISH_LANGS):
+ * its pages exist only under /es/… and /pt/…, whatever language the visitor
+ * had before. The paths are the same in both (/pt/ingles is Portuguese too).
  */
 export const ENGLISH_COURSE = 'en_cert_a1';
 export const ENGLISH_HOME = '/ingles';
@@ -110,11 +125,28 @@ export const ENGLISH_NEWS_PATH = `${ENGLISH_HOME}/novedades`;
 /** The English placement test, in Spanish: /es/ingles/nivel. */
 export const ENGLISH_LEVEL_TEST = `${ENGLISH_HOME}/nivel`;
 
-/** The one language a page is written in, if it has only one: "/es/ingles" → "es". */
-export function onlyLang(pathname: string): PrefixLang | null {
+/** One of the English course's pages ("/pt/ingles", "/course/en_cert_a1/…"), at any address. */
+export function englishPage(pathname: string): boolean {
 	const bare = stripLang(pathname);
 	const course = `/course/${ENGLISH_COURSE}`;
-	return bare === ENGLISH_HOME || bare.startsWith(`${ENGLISH_HOME}/`) || bare === course || bare.startsWith(`${course}/`) ? 'es' : null;
+	return bare === ENGLISH_HOME || bare.startsWith(`${ENGLISH_HOME}/`) || bare === course || bare.startsWith(`${course}/`);
+}
+
+/** The language an English learner reads in: theirs if the course has it, else Spanish. */
+export function englishReader(l: string | null | undefined): EnglishLang {
+	return isEnglishLang(l) ? l : 'es';
+}
+
+/**
+ * The language a page must be read in, when it has a fixed set (the English
+ * course's pages): the address's own if it is one of them, else `current`
+ * (the learner's language) if it is, else Spanish. Null for every other page.
+ * "/pt/ingles" → "pt"; "/ingles" for a Portuguese learner → "pt"; "/tr/ingles" → "es".
+ */
+export function onlyLang(pathname: string, current?: string | null): EnglishLang | null {
+	if (!englishPage(pathname)) return null;
+	const prefixed = pathLang(pathname);
+	return isEnglishLang(prefixed) ? prefixed : englishReader(current);
 }
 
 /** The course a visitor has before they pick one. */
@@ -143,13 +175,14 @@ export function pageCourse(pathname: string, active = ''): string {
 	return sharedPage(pathname) && active ? active : DEFAULT_COURSE;
 }
 
-/** The English course's bare paths: each is published once, under /es/. */
+/** The English course's bare paths: each is published once per ENGLISH_LANGS language (/es/…, /pt/…). */
 export function englishPages(quizzes: { id: string; level?: string | null }[]): string[] {
 	const levels = [...new Set(quizzes.map((q) => q.level).filter((l): l is string => !!l))];
 	return [
 		ENGLISH_HOME,
 		ENGLISH_BOOKS_PATH,
 		ENGLISH_NEWS_PATH,
+		ENGLISH_LEVEL_TEST,
 		`/course/${ENGLISH_COURSE}`,
 		...levels.map((l) => `/course/${ENGLISH_COURSE}/level/${l}`),
 		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`)
@@ -163,18 +196,28 @@ export function addressIn(l: string, pathname: string): string {
 
 const LEVEL_IN_ID = /(^|_)a[12]_[12](_|$)/;
 const STATIC_TWINS = new Set(['/', '/about', '/contact', '/start', '/settings', '/level-check', '/level-check/test', '/books']);
+/** The pages besides the English course's that a language explaining only English has (Portuguese). */
+const ONLY_ENGLISH_TWINS = new Set(['/settings']);
+
+/** Every bare path a language has a twin of: the German course's languages localPages(), Portuguese its own few. */
+export function languagePages(l: PrefixLang, german: string[], english: string[]): string[] {
+	const ownGerman = (GERMAN_LANGS as readonly string[]).includes(l) ? german : german.filter((p) => ONLY_ENGLISH_TWINS.has(p));
+	return [...ownGerman, ...(isEnglishLang(l) ? english : [])];
+}
 
 /**
- * Whether a bare path has Turkish and Arabic twins, from the path alone (the
- * browser has no course list to look in). An exercise's id names its
+ * Whether a bare path has twins under the language prefixes (in `l`, when
+ * given), from the path alone (the browser has no course list to look in). An exercise's id names its
  * sub-level ("quest_a1_2_…"); paths.test.ts checks this agrees with
  * localPages() for every exercise.
  */
-export function hasTwin(path: string): boolean {
-	if (STATIC_TWINS.has(path) || path === ENGLISH_HOME || path === ENGLISH_BOOKS_PATH) return true;
-	if (path.startsWith(`${ENGLISH_BOOKS_PATH}/`)) return true;
-	// The English course is published whole under /es/, every level.
-	if (path === `/course/${ENGLISH_COURSE}` || path.startsWith(`/course/${ENGLISH_COURSE}/`)) return true;
+export function hasTwin(path: string, l?: string | null): boolean {
+	// The English course is published whole under /es/ and /pt/, every level.
+	if (englishPage(path)) return !l || isEnglishLang(l);
+	// A language that explains only the English course (Portuguese) has its
+	// Settings page and nothing of the German course.
+	if (l && !(GERMAN_LANGS as readonly string[]).includes(l)) return ONLY_ENGLISH_TWINS.has(path);
+	if (STATIC_TWINS.has(path)) return true;
 	const book = path.match(/^\/books\/([^/]+)$/);
 	if (book) return (LOCAL_LEVELS as readonly string[]).some((l) => bookSlug(l) === book[1]);
 	const m = path.match(/^\/course\/[^/]+(?:\/(level|quiz)\/([^/]+))?$/);

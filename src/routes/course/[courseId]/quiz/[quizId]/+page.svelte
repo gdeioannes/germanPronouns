@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { tes } from '$lib/i18n/tes';
 	import { t } from '$lib/i18n/t';
 	// The quiz page. Dispatches on `quiz.type` to the right renderer — the
 	// Svelte equivalent of the Dart DbQuizLoader's kind switch.
@@ -57,7 +58,7 @@
 	import { scoreMedal, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
 	import type { ClimbOffer } from '$lib/state/ladderRun.svelte';
 	import RibbonBadge from '$lib/components/RibbonBadge.svelte';
-	import { learning as taughtLanguage } from '$lib/domain/learning';
+	import { learning as taughtLanguage, progressCourse } from '$lib/domain/learning';
 	import { markGoodRun } from '$lib/domain/surprise';
 	import { playSound } from '$lib/services/sounds';
 	import { progress } from '$lib/state/progress.svelte';
@@ -86,7 +87,7 @@
 	// in Turkish each meaning is the Turkish gloss, else the level's overlay.
 	const vocab = $derived(
 		lang.limited
-			? data.vocab?.map((v) => ({ ...v, english: localGloss(v.noun, 'noun') ?? inLang(v.english, data.quiz.level) }))
+			? data.vocab?.map((v) => ({ ...v, english: localGloss(v.noun, 'noun') ?? inLang(v.english, data.quiz.level, progressCourse(data.quiz.id)) }))
 			: data.vocab
 	);
 
@@ -787,7 +788,7 @@
 	{path}
 	type="article"
 	image={quiz.level ? shareImage('level', quiz.level, course.id) : undefined}
-	imageAlt={quiz.level ? `${taughtLanguage(course.id).code === 'en' ? 'Inglés' : taughtLanguage(course.id).name} ${quiz.level}: ${topicOf(quiz.title)}` : undefined}
+	imageAlt={quiz.level ? `${taughtLanguage(course.id).code === 'en' ? tes('Inglés') : taughtLanguage(course.id).name} ${quiz.level}: ${topicOf(quiz.title)}` : undefined}
 	jsonLd={[learningResourceLd(quiz, path, course.name, `/course/${course.id}`), breadcrumbLd(crumbs)]}
 />
 

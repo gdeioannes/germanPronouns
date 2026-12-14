@@ -9,7 +9,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
 	import { fly } from 'svelte/transition';
-	import { POLL_BOOKS, POLL_LEVELS, NOTE_LANGS, type PollLevel } from '$lib/content/bookPoll';
+	import { POLL_BOOKS, POLL_LEVELS, NOTE_LANGS, type NoteLang, type PollLevel } from '$lib/content/bookPoll';
 	import { publicDomainCutoff } from '$lib/content/literature';
 	import { castVote, fetchTallies, myVotes, type BookTally } from '$lib/services/bookVotes';
 	import { lang, RTL_LANGS, type UiLang } from '$lib/i18n/lang.svelte';
@@ -20,7 +20,8 @@
 	let { pictureCredits = {} }: { pictureCredits?: Record<string, string | null> } = $props();
 
 	// The site language is known before hydration, so this starts right.
-	let noteLang = $state<UiLang>(lang.current);
+	// Portuguese has no synopses (it explains only the English course): English then.
+	let noteLang = $state<NoteLang>(lang.current === 'pt' ? 'en' : lang.current);
 	let level = $state<PollLevel | 'all'>('all');
 	let mine = $state<Record<string, UiLang>>({});
 	let tallies = $state<Record<string, BookTally> | null>(null);

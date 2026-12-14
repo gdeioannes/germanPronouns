@@ -21,6 +21,7 @@
 	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME } from '$lib/i18n/paths';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { lang } from '$lib/i18n/lang.svelte';
+	import { enHref, enLang, tes } from '$lib/i18n/tes';
 	import { t } from '$lib/i18n/t';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { inLangBookFront, inLangChapter } from '$lib/i18n/content.svelte';
@@ -33,14 +34,14 @@
 	// The English course's books are written in Spanish already: no overlay, and
 	// no German wording (its own lines are spelled out below, in Spanish).
 	const en = $derived(course !== GERMAN_BOOK_COURSE);
-	const courseHref = $derived(en ? `/es/course/${ENGLISH_COURSE}` : (page.data.site?.courseHref ?? '/'));
+	const courseHref = $derived(en ? enHref(`/course/${ENGLISH_COURSE}`) : (page.data.site?.courseHref ?? '/'));
 	const book = $derived(printedBooksOf(course).find((b) => bookSlug(b) === data.slug)!);
 	const level = $derived(book.level);
 	const name = $derived(`${en ? 'English' : 'Deutsch'} ${level} · ${book.sub}`);
 	const cefr = $derived(cefrOf(level));
 	const path = $derived(en ? `${ENGLISH_BOOKS_PATH}/${data.slug}` : `/books/${data.slug}`);
-	// The page address of a neighbouring book (the English ones live under /es/).
-	const pageOf = (slug: string) => (en ? `/es${ENGLISH_BOOKS_PATH}/${slug}` : `/books/${slug}`);
+	// The page address of a neighbouring book (the English ones live under /es/ and /pt/).
+	const pageOf = (slug: string) => (en ? enHref(`${ENGLISH_BOOKS_PATH}/${slug}`) : `/books/${slug}`);
 	// The language of the page: the book's reader's (A1–A2 explain German in the reader's language; from B1 the book is all German).
 	const beginner = $derived(en || levelTranslated(level));
 	// The language the book teaches, for lang="…" on its own words.
@@ -49,7 +50,7 @@
 	// The book's own wording, through the level's overlay in a second language.
 	const cover = $derived(en ? data.cover : inLangBookFront({ cover: data.cover }, level).cover);
 	const chapters = $derived(en ? data.chapters : data.chapters.map((c: (typeof data.chapters)[number]) => inLangChapter(c, level)));
-	const badge = $derived(cover.badge ?? (en ? 'para empezar desde cero' : t('for complete beginners')));
+	const badge = $derived(cover.badge ?? (en ? tes('para empezar desde cero') : t('for complete beginners')));
 	const lede = $derived(
 		cover.lede ??
 			t('A Späti at midnight. A market in Munich. A flat in Prenzlauer Berg, Sunday cake at Oma’s, the fish market at five in the morning. Twelve chapters, twelve real places, and the German you need in each of them.')
@@ -74,7 +75,7 @@
 	const places = $derived(en && cover.places ? cover.places : chapters.slice(0, 4).map((c: { world: string }) => c.world).join('; '));
 	const description = $derived(
 		en
-			? `${name}: un libro de inglés gratis de ${pages} páginas (PDF) para el nivel ${level}, explicado en español. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.`
+			? tes('{name}: un libro de inglés gratis de {pages} páginas (PDF) para el nivel {level}, explicado en español. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.', { name, pages, level })
 			: t('{name}: a free {pages}-page German textbook (PDF) for level {level}. Twelve chapters, each a real place, with stories, grammar, audio and exercises. No sign-up.', {
 			name,
 			pages,
@@ -84,24 +85,24 @@
 
 	const faqsEs = $derived([
 		{
-			q: `¿${name} es de verdad gratis?`,
-			a: `Sí. El libro entero es un PDF gratis: las ${pages} páginas, los doce capítulos y las respuestas. No hay nada que pagar, ni prueba ni registro; la descarga empieza al tocar el botón. También puedes leer todas las páginas en línea antes.`
+			q: tes('¿{name} es de verdad gratis?', { name }),
+			a: tes('Sí. El libro entero es un PDF gratis: las {pages} páginas, los doce capítulos y las respuestas. No hay nada que pagar, ni prueba ni registro; la descarga empieza al tocar el botón. También puedes leer todas las páginas en línea antes.', { pages })
 		},
 		{
-			q: '¿Para quién es este libro?',
-			a: `Para adultos que hablan español y aprenden inglés en el nivel ${level} (${cefr} en la escala europea MCER), ${badge}. Todas las explicaciones están en español, con los errores típicos de quien habla español. El inglés es el de Estados Unidos.`
+			q: tes('¿Para quién es este libro?'),
+			a: tes('Para adultos que hablan español y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en español, con los errores típicos de quien habla español. El inglés es el de Estados Unidos.', { level, cefr, badge })
 		},
 		{
-			q: '¿El libro tiene audio?',
-			a: 'Sí. Cada capítulo tiene un código QR y un código corto de página; escanéalo o escríbelo en languagequiz.org y la historia se oye en voces en inglés, gratis y sin cuenta.'
+			q: tes('¿El libro tiene audio?'),
+			a: tes('Sí. Cada capítulo tiene un código QR y un código corto de página; escanéalo o escríbelo en languagequiz.org y la historia se oye en voces en inglés, gratis y sin cuenta.')
 		},
 		{
-			q: '¿Cómo reviso mis respuestas?',
-			a: 'De dos maneras. Las respuestas están impresas al final del libro. O usa el código pequeño de la página: la app abre los mismos ejercicios, revisa cada respuesta y explica cada error.'
+			q: tes('¿Cómo reviso mis respuestas?'),
+			a: tes('De dos maneras. Las respuestas están impresas al final del libro. O usa el código pequeño de la página: la app abre los mismos ejercicios, revisa cada respuesta y explica cada error.')
 		},
 		{
-			q: '¿Puedo imprimirlo?',
-			a: `Sí. Las páginas son A4 y están hechas para el papel: imprime el libro entero o un capítulo a la vez, y escribe en él. Cada libro tiene el mismo formato de ${pages} páginas.`
+			q: tes('¿Puedo imprimirlo?'),
+			a: tes('Sí. Las páginas son A4 y están hechas para el papel: imprime el libro entero o un capítulo a la vez, y escribe en él. Cada libro tiene el mismo formato de {pages} páginas.', { pages })
 		}
 	]);
 	const faqsDe = $derived([
@@ -133,9 +134,9 @@
 
 	// The book and its app in four verbs: the label under the lede, and the
 	// heading of the section that says what each one is.
-	const verbs = $derived(en ? ['Léelo.', 'Escúchalo.', 'Dilo.', 'Compruébalo.'] : [t('Read it.'), t('Hear it.'), t('Speak it.'), t('Check it.')]);
+	const verbs = $derived(en ? [tes('Léelo.'), tes('Escúchalo.'), tes('Dilo.'), tes('Compruébalo.')] : [t('Read it.'), t('Hear it.'), t('Speak it.'), t('Check it.')]);
 	// The same four round the seal on the cover, in capitals without their full stops.
-	const sealLang = $derived(en ? 'es' : lang.current);
+	const sealLang = $derived(en ? enLang() : lang.current);
 	const sealText = $derived(verbs.map((v) => v.replace(/\.$/, '')).join(' · ').toLocaleUpperCase(sealLang) + ' · ');
 
 	const jsonLd = $derived([
@@ -175,9 +176,9 @@
 		breadcrumbLd(
 			en
 				? [
-						{ name: 'Inicio', path: '/' },
-						{ name: 'Curso de inglés', path: ENGLISH_HOME },
-						{ name: 'Libros', path: ENGLISH_BOOKS_PATH },
+						{ name: tes('Inicio'), path: '/' },
+						{ name: tes('Curso de inglés'), path: ENGLISH_HOME },
+						{ name: tes('Libros'), path: ENGLISH_BOOKS_PATH },
 						{ name, path }
 					]
 				: [
@@ -192,7 +193,7 @@
 	// tapped (the hero's button, the line under it, the seal on the cover), to see which one points best.
 	const appHref = $derived(`${courseHref}/book2/${level}/${chapters[0].id}`);
 	const appLine = $derived(
-		en ? 'Léelo en el libro. Escúchalo, dilo y compruébalo en la app gratuita.' : t('Read it in the book. Hear it, speak it and check it in the free app.')
+		en ? tes('Léelo en el libro. Escúchalo, dilo y compruébalo en la app gratuita.') : t('Read it in the book. Hear it, speak it and check it in the free app.')
 	);
 	function toApp(from: 'hero' | 'line' | 'seal') {
 		track('book_page_app', { book: en ? `English ${level}` : level, from });
@@ -205,19 +206,19 @@
 </script>
 
 <Seo
-	title={titleWithSite(en ? `${name.split(' · ')[0]}: libro de inglés gratis ${cefr} (PDF)` : t('Deutsch {level}: Free German {cefr} Textbook (PDF)', { level, cefr }))}
+	title={titleWithSite(en ? tes('{book}: libro de inglés gratis {cefr} (PDF)', { book: name.split(' · ')[0], cefr }) : t('Deutsch {level}: Free German {cefr} Textbook (PDF)', { level, cefr }))}
 	{description}
 	{path}
-	only={en ? 'es' : undefined}
+	only={en}
 	image={absoluteUrl(shareImg)}
-	imageAlt={en ? `La portada de ${name}` : t('The cover of {name}', { name })}
+	imageAlt={en ? tes('La portada de {name}', { name }) : t('The cover of {name}', { name })}
 	{jsonLd}
 />
 
 <SiteNav {courseHref} />
 
 <main class="page-wide">
-	<a class="back-link" href={en ? `/es${ENGLISH_BOOKS_PATH}` : '/books'}><Icon name="arrowLeft" size="1em" /> {en ? 'Todos los libros' : t('All twelve books')}</a>
+	<a class="back-link" href={en ? enHref(ENGLISH_BOOKS_PATH) : '/books'}><Icon name="arrowLeft" size="1em" /> {en ? tes('Todos los libros') : t('All twelve books')}</a>
 
 	<header class="hero">
 		<div class="cover-wrap">
@@ -238,45 +239,45 @@
 			</a>
 		</div>
 		<div class="hero-text">
-			<p class="kicker">{en ? 'Libro de inglés gratis' : t('Free German textbook')} · <span dir="ltr">{level}</span> · {badge}</p>
+			<p class="kicker">{en ? tes('Libro de inglés gratis') : t('Free German textbook')} · <span dir="ltr">{level}</span> · {badge}</p>
 			<h1><bdi lang={taught}>{en ? 'English' : 'Deutsch'} {level}</bdi> <span class="sub"><bdi lang={taught}>{book.sub}</bdi></span></h1>
 			<p class="lede">{lede}</p>
 			<div class="actions">
 				<a class="primary" href={pdf} download onclick={download}>
-					<Icon name="download" size="1.05em" /> {en ? 'Descargar el PDF' : t('Download the PDF')} · <span dir="ltr">{mb} MB</span>
+					<Icon name="download" size="1.05em" /> {en ? tes('Descargar el PDF') : t('Download the PDF')} · <span dir="ltr">{mb} MB</span>
 				</a>
 				<a class="app-btn" href={appHref} onclick={() => toApp('hero')}>
-					<Logo tile size="1.5em" /> {en ? 'Prueba el capítulo 1 en la app' : t('Try chapter 1 in the app')}
+					<Logo tile size="1.5em" /> {en ? tes('Prueba el capítulo 1 en la app') : t('Try chapter 1 in the app')}
 				</a>
-				<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? 'Leer en línea' : t('Read online')}</a>
+				<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
 			</div>
 			<!-- What the app is for, in the seal's four verbs: the one line that says "app". -->
 			<p class="pitch"><a href={appHref} onclick={() => toApp('line')}>{appLine}</a></p>
-			<p class="terms">{en ? 'Gratis. Sin registro, sin correo, sin anuncios.' : t('Free. No sign-up, no email, no ads.')}</p>
+			<p class="terms">{en ? tes('Gratis. Sin registro, sin correo, sin anuncios.') : t('Free. No sign-up, no email, no ads.')}</p>
 		</div>
 	</header>
 
 	<dl class="facts">
-		<div><dt>{en ? 'Nivel' : t('Level')}</dt><dd><bdi>{level}</bdi> <span>{en ? 'MCER' : 'CEFR'} {cefr}</span></dd></div>
-		<div><dt>{en ? 'Páginas' : t('Pages')}</dt><dd>{pages} <span>{en ? 'A4, hecho para imprimir' : t('A4, made to print')}</span></dd></div>
-		<div><dt>{en ? 'Capítulos' : t('Chapters')}</dt><dd>12 <span>{en ? 'cada uno en un lugar real' : t('each a real place')}</span></dd></div>
-		<div><dt>{en ? 'Palabras' : t('Words')}</dt><dd>{data.words} <span>{en ? 'cada una con su significado' : beginner ? t('each with its meaning') : t('in word lists')}</span></dd></div>
-		<div><dt>{en ? 'Explicado en' : t('Explained in')}</dt><dd>{en ? 'español' : beginner ? t('your language') : t('German')} <span>{en ? 'inglés de Estados Unidos' : beginner ? t('six language editions') : t('as courses are from B1')}</span></dd></div>
-		<div><dt>{en ? 'Edición' : t('Edition')}</dt><dd>{ed.n} <span>{ed.date}</span></dd></div>
+		<div><dt>{en ? tes('Nivel') : t('Level')}</dt><dd><bdi>{level}</bdi> <span>{en ? tes('MCER') : 'CEFR'} {cefr}</span></dd></div>
+		<div><dt>{en ? tes('Páginas') : t('Pages')}</dt><dd>{pages} <span>{en ? tes('A4, hecho para imprimir') : t('A4, made to print')}</span></dd></div>
+		<div><dt>{en ? tes('Capítulos') : t('Chapters')}</dt><dd>12 <span>{en ? tes('cada uno en un lugar real') : t('each a real place')}</span></dd></div>
+		<div><dt>{en ? tes('Palabras') : t('Words')}</dt><dd>{data.words} <span>{en ? tes('cada una con su significado') : beginner ? t('each with its meaning') : t('in word lists')}</span></dd></div>
+		<div><dt>{en ? tes('Explicado en') : t('Explained in')}</dt><dd>{en ? tes('español') : beginner ? t('your language') : t('German')} <span>{en ? tes('inglés de Estados Unidos') : beginner ? t('six language editions') : t('as courses are from B1')}</span></dd></div>
+		<div><dt>{en ? tes('Edición') : t('Edition')}</dt><dd>{ed.n} <span>{ed.date}</span></dd></div>
 	</dl>
 	<p class="updates">
-		{en ? 'Un libro corregido sale como una edición nueva.' : t('A corrected book comes out as a new edition.')}
-		<a href="/newsletter?from=book-page{en ? '-en' : ''}">{en ? 'Recibe las nuevas ediciones por correo' : t('Get new editions by email')}</a>
+		{en ? tes('Un libro corregido sale como una edición nueva.') : t('A corrected book comes out as a new edition.')}
+		<a href="/newsletter?from=book-page{en ? '-en' : ''}">{en ? tes('Recibe las nuevas ediciones por correo') : t('Get new editions by email')}</a>
 	</p>
 	<!-- Every printing of this book: a reader holding an older PDF can see what they are missing. -->
 	<details class="printings">
-		<summary>{en ? 'Ediciones' : t('Editions')}</summary>
+		<summary>{en ? tes('Ediciones') : t('Editions')}</summary>
 		<ol reversed>
 			{#each printings as p (p.n)}
-				<li><b>{p.n}</b> <span dir="ltr">{p.date}</span> · {en ? `${p.pages} páginas` : t('{n} pages', { n: p.pages })}<br />{t(p.note)}</li>
+				<li><b>{p.n}</b> <span dir="ltr">{p.date}</span> · {en ? tes('{n} páginas', { n: p.pages }) : t('{n} pages', { n: p.pages })}<br />{t(p.note)}</li>
 			{/each}
 		</ol>
-		<p>{en ? 'La descarga es siempre la edición más reciente.' : t('The download is always the newest edition.')}</p>
+		<p>{en ? tes('La descarga es siempre la edición más reciente.') : t('The download is always the newest edition.')}</p>
 	</details>
 
 	<!-- The same ask as the shelf's (where most shares start), for the visitors a
@@ -290,12 +291,12 @@
 	/>
 
 	<section aria-labelledby="inside-title">
-		<h2 id="inside-title">{en ? 'Qué hay en el libro' : t('What is in the book')}</h2>
+		<h2 id="inside-title">{en ? tes('Qué hay en el libro') : t('What is in the book')}</h2>
 		<p class="intro">
 			{en
 				? `Cada capítulo es un lugar: ${places}, y ocho más. El lugar te da las palabras, las palabras llevan una historia y la historia lleva la gramática. Cada capítulo tiene las palabras con imágenes, una foto para conversar, una historia, dos páginas de gramática, un documento de verdad (${real}) y práctica.`
 				: t('Every chapter is one place: {places}, and eight more. The place gives you the words, the words carry a story, and the story carries the grammar. Each chapter has the words with pictures, a photo to talk about, a story, two grammar pages, a real document ({real}) and practice.', { places, real })}
-			{#if data.extras}{en ? `Después del último capítulo vienen ${data.extras} textos más largos para leer y escuchar.` : t('After the last chapter come {n} longer texts to read and hear.', { n: data.extras })}{/if}
+			{#if data.extras}{en ? tes('Después del último capítulo vienen {n} textos más largos para leer y escuchar.', { n: data.extras }) : t('After the last chapter come {n} longer texts to read and hear.', { n: data.extras })}{/if}
 		</p>
 
 		<ol class="chapters">
@@ -303,17 +304,17 @@
 				<li class="chapter">
 					<img src="/img/photo/web/{c.photo}.jpg" alt={c.world} width="1400" height="933" loading="lazy" decoding="async" />
 					<div class="ch-text">
-						<p class="ch-n">{en ? `Capítulo ${c.n}` : t('Chapter {n}', { n: c.n })} · <span lang={taught}>{c.world}</span></p>
+						<p class="ch-n">{en ? tes('Capítulo {n}', { n: c.n }) : t('Chapter {n}', { n: c.n })} · <span lang={taught}>{c.world}</span></p>
 						<h3 lang={taught}>{c.title}</h3>
 						<p class="ch-sub" lang={beginner ? undefined : 'de'}>{c.subtitle}</p>
-						<p class="ch-grammar"><b>{en ? 'Gramática:' : t('Grammar:')}</b> <span lang={taught}>{c.grammar.join(' · ')}</span></p>
-						<p class="ch-grammar"><b>{en ? 'Historia:' : t('Story:')}</b> <span lang={taught}>{c.story}</span></p>
+						<p class="ch-grammar"><b>{en ? tes('Gramática:') : t('Grammar:')}</b> <span lang={taught}>{c.grammar.join(' · ')}</span></p>
+						<p class="ch-grammar"><b>{en ? tes('Historia:') : t('Story:')}</b> <span lang={taught}>{c.story}</span></p>
 						<details>
-							<summary>{en ? 'Después de este capítulo puedes …' : t('After this chapter you can …')}</summary>
+							<summary>{en ? tes('Después de este capítulo puedes …') : t('After this chapter you can …')}</summary>
 							<ul lang={beginner ? undefined : 'de'}>
 								{#each c.canDo as can, i (i)}<li>{can}</li>{/each}
 							</ul>
-							<a class="ch-open" href="{courseHref}/book2/{level}/{c.id}">{en ? 'Este capítulo en la app' : t('This chapter in the app')} <Icon name="arrowRight" size="1em" /></a>
+							<a class="ch-open" href="{courseHref}/book2/{level}/{c.id}">{en ? tes('Este capítulo en la app') : t('This chapter in the app')} <Icon name="arrowRight" size="1em" /></a>
 						</details>
 					</div>
 				</li>
@@ -326,28 +327,28 @@
 		<p class="intro">
 			<b>{verbs[0]}</b>
 			{en
-				? 'El libro está completo en papel. Pero cada página lleva un código corto (como languagequiz.org/b/e11-02) y cada capítulo un código QR. Abren la misma página en la app gratis, donde puedes:'
+				? tes('El libro está completo en papel. Pero cada página lleva un código corto (como languagequiz.org/b/e11-02) y cada capítulo un código QR. Abren la misma página en la app gratis, donde puedes:')
 				: t('The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:', { code: 'languagequiz.org/b/a1-07' })}
 		</p>
 		<ul>
 			<li>
 				<Icon name="headphones" size="1.5em" />
-				<div><b>{en ? 'Escúchalo.' : t('Hear it.')}</b> {en ? 'La historia de cada capítulo, leída en voz alta por voces en inglés.' : t('The story of every chapter, read aloud by German voices.')}</div>
+				<div><b>{en ? tes('Escúchalo.') : t('Hear it.')}</b> {en ? tes('La historia de cada capítulo, leída en voz alta por voces en inglés.') : t('The story of every chapter, read aloud by German voices.')}</div>
 			</li>
 			<li>
 				<Icon name="mic" size="1.5em" />
-				<div><b>{verbs[2]}</b> {en ? 'Dilo en voz alta: repite después de la voz y luego habla del capítulo con tu propia IA.' : t('Say it out loud: repeat after the voice, then talk about the chapter with your own AI.')}</div>
+				<div><b>{verbs[2]}</b> {en ? tes('Dilo en voz alta: repite después de la voz y luego habla del capítulo con tu propia IA.') : t('Say it out loud: repeat after the voice, then talk about the chapter with your own AI.')}</div>
 			</li>
 			<li>
 				<Icon name="check" size="1.5em" />
-				<div><b>{en ? 'Compruébalo.' : t('Check it.')}</b> {en ? 'Los ejercicios de la página, revisados respuesta por respuesta, con la razón de cada error.' : t('The page’s exercises, checked answer by answer, with the reason for every mistake.')}</div>
+				<div><b>{en ? tes('Compruébalo.') : t('Check it.')}</b> {en ? tes('Los ejercicios de la página, revisados respuesta por respuesta, con la razón de cada error.') : t('The page’s exercises, checked answer by answer, with the reason for every mistake.')}</div>
 			</li>
 		</ul>
-		<a class="app-link" href="{courseHref}/level/{level}">{en ? `Ver el curso ${level} en la app` : t('See the {level} course in the app', { level })} <Icon name="arrowRight" size="1em" /></a>
+		<a class="app-link" href="{courseHref}/level/{level}">{en ? tes('Ver el curso {level} en la app', { level }) : t('See the {level} course in the app', { level })} <Icon name="arrowRight" size="1em" /></a>
 	</section>
 
 	<section class="faq" aria-labelledby="faq-title">
-		<h2 id="faq-title">{en ? 'Antes de descargar' : t('Before you download')}</h2>
+		<h2 id="faq-title">{en ? tes('Antes de descargar') : t('Before you download')}</h2>
 		{#each faqs as f (f.q)}
 			<h3>{f.q}</h3>
 			<p>{f.a}</p>
@@ -356,21 +357,21 @@
 
 	<div class="again">
 		<a class="primary" href={pdf} download onclick={download}>
-			<Icon name="download" size="1.05em" /> {en ? `Descargar English ${level} (PDF, ${mb} MB)` : t('Download Deutsch {level} (PDF, {mb} MB)', { level, mb })}
+			<Icon name="download" size="1.05em" /> {en ? tes('Descargar English {level} (PDF, {mb} MB)', { level, mb }) : t('Download Deutsch {level} (PDF, {mb} MB)', { level, mb })}
 		</a>
-		<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? 'Leer en línea' : t('Read online')}</a>
+		<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
 	</div>
 
-	<nav class="neighbours" aria-label={en ? 'Otros libros' : t('Other books')}>
+	<nav class="neighbours" aria-label={en ? tes('Otros libros') : t('Other books')}>
 		{#if data.prev}
 			<a class="prev" href={pageOf(data.prev.slug)}>
 				<Icon name="arrowLeft" size="1em" />
-				<span><small>{en ? 'El libro anterior' : t('The book before')}</small><b lang={taught} dir="ltr">{en ? 'English' : 'Deutsch'} {data.prev.level} · {data.prev.sub}</b></span>
+				<span><small>{en ? tes('El libro anterior') : t('The book before')}</small><b lang={taught} dir="ltr">{en ? 'English' : 'Deutsch'} {data.prev.level} · {data.prev.sub}</b></span>
 			</a>
 		{/if}
 		{#if data.next}
 			<a class="next" href={pageOf(data.next.slug)}>
-				<span><small>{en ? 'El siguiente libro' : t('The next book')}</small><b lang={taught} dir="ltr">{en ? 'English' : 'Deutsch'} {data.next.level} · {data.next.sub}</b></span>
+				<span><small>{en ? tes('El siguiente libro') : t('The next book')}</small><b lang={taught} dir="ltr">{en ? 'English' : 'Deutsch'} {data.next.level} · {data.next.sub}</b></span>
 				<Icon name="arrowRight" size="1em" />
 			</a>
 		{/if}

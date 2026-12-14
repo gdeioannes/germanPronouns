@@ -1,6 +1,6 @@
 <script lang="ts">
-	// What changed in the English course, in Spanish, at an address of its own:
-	// /es/ingles/novedades (the bare /ingles/novedades is the same page and
+	// What changed in the English course, in Spanish or Portuguese, at an address of its own:
+	// /es/ingles/novedades and /pt/ingles/novedades (the bare /ingles/novedades is the same page and
 	// points there). Its entries are the English course's releases and the
 	// whole site's (content/changelog englishChangelog); the German course's
 	// changelog is /changelog. The notice at the top of the course's pages
@@ -14,27 +14,30 @@
 	import { levelEdition } from '$lib/content/books';
 	import { ENGLISH_COURSE, ENGLISH_HOME, ENGLISH_NEWS_PATH } from '$lib/i18n/paths';
 	import { ENGLISH_IMAGE, ENGLISH_IMAGE_ALT, ORGANIZATION, absoluteUrl, breadcrumbLd } from '$lib/seo';
+	import { enHref, enLang, tes } from '$lib/i18n/tes';
 
-	const entries = englishChangelog();
-	const updated = entries[0]
-		? new Intl.DateTimeFormat('es', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${entries[0].date}T00:00:00`))
-		: '';
+	const entries = $derived(englishChangelog(enLang()));
+	const updated = $derived(
+		entries[0]
+			? new Intl.DateTimeFormat(enLang(), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${entries[0].date}T00:00:00`))
+			: ''
+	);
 </script>
 
 <Seo
-	title="Novedades del curso de inglés | Language Quiz"
-	description="Qué ha cambiado en el curso de inglés gratis para hispanohablantes: contenido nuevo, correcciones y nuevas ediciones de los libros, versión por versión."
+	title={tes('Novedades del curso de inglés | Language Quiz')}
+	description={tes('Qué ha cambiado en el curso de inglés gratis para hispanohablantes: contenido nuevo, correcciones y nuevas ediciones de los libros, versión por versión.')}
 	path={ENGLISH_NEWS_PATH}
-	only="es"
+	only
 	image={ENGLISH_IMAGE}
-	imageAlt={ENGLISH_IMAGE_ALT}
+	imageAlt={tes(ENGLISH_IMAGE_ALT)}
 	jsonLd={[
 		{
 			'@context': 'https://schema.org',
 			'@type': 'CollectionPage',
-			name: 'Novedades del curso de inglés',
-			inLanguage: 'es',
-			url: absoluteUrl(`/es${ENGLISH_NEWS_PATH}`),
+			name: tes('Novedades del curso de inglés'),
+			inLanguage: enLang(),
+			url: absoluteUrl(enHref(ENGLISH_NEWS_PATH)),
 			dateModified: entries[0]?.date,
 			publisher: ORGANIZATION,
 			mainEntity: {
@@ -48,9 +51,9 @@
 			}
 		},
 		breadcrumbLd([
-			{ name: 'Inicio', path: '/' },
-			{ name: 'Curso de inglés', path: ENGLISH_HOME },
-			{ name: 'Novedades', path: ENGLISH_NEWS_PATH }
+			{ name: tes('Inicio'), path: '/' },
+			{ name: tes('Curso de inglés'), path: ENGLISH_HOME },
+			{ name: tes('Novedades'), path: ENGLISH_NEWS_PATH }
 		])
 	]}
 />
@@ -58,15 +61,14 @@
 <SiteNav courseHref="/course/{ENGLISH_COURSE}" />
 
 <main class="page">
-	<a class="back-link" href="/es{ENGLISH_HOME}"><Icon name="arrowLeft" size="1em" /> Curso de inglés</a>
-	<h1>Novedades</h1>
-	<p class="version">Actualizado el {updated} · libros: {levelEdition('A1.1', ENGLISH_COURSE).label}</p>
+	<a class="back-link" href={enHref(ENGLISH_HOME)}><Icon name="arrowLeft" size="1em" /> {tes('Curso de inglés')}</a>
+	<h1>{tes('Novedades')}</h1>
+	<p class="version">{tes('Actualizado el {date} · libros: {edition}', { date: updated, edition: levelEdition('A1.1', ENGLISH_COURSE).label })}</p>
 	<p class="lede">
-		Todo lo que ha cambiado en el curso de inglés, lo más reciente primero: contenido nuevo,
-		correcciones y nuevas ediciones de los libros.
+		{tes('Todo lo que ha cambiado en el curso de inglés, lo más reciente primero: contenido nuevo, correcciones y nuevas ediciones de los libros.')}
 	</p>
 
-	<ReleaseTimeline {entries} locale="es" />
+	<ReleaseTimeline {entries} locale={enLang()} />
 </main>
 
 <SiteFooter />

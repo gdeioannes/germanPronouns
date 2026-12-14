@@ -11,7 +11,7 @@
 	// language that does not explain it asks first, in that language.
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
-	import { LANG_OPTIONS } from '$lib/i18n/languages';
+	import { GERMAN_LANG_OPTIONS as LANG_OPTIONS } from '$lib/i18n/languages';
 	import { t } from '$lib/i18n/t';
 	import { track } from '$lib/services/analytics';
 	import { addressIn, hasTwin, stripLang } from '$lib/i18n/paths';
@@ -77,7 +77,7 @@
 		// B1–C2 page has no such address and would 404 on the static host, so it
 		// stays at its bare address and the saved choice switches the language.
 		const bare = stripLang(url.pathname);
-		url.pathname = hasTwin(bare) ? addressIn(code, bare) : bare;
+		url.pathname = hasTwin(bare, code) ? addressIn(code, bare) : bare;
 		location.replace(url);
 	}
 

@@ -27,6 +27,7 @@
 	import { feedback } from '$lib/state/feedback.svelte';
 	import { pins } from '$lib/state/pins.svelte';
 	import { englishHere, myCourses } from '$lib/state/courses.svelte';
+	import { enHref, tes } from '$lib/i18n/tes';
 	import PageHelp from '$lib/components/PageHelp.svelte';
 	import LangSwitch from '$lib/components/LangSwitch.svelte';
 	import ShareButton from '$lib/components/ShareButton.svelte';
@@ -78,7 +79,7 @@
 	 */
 	const english = $derived(englishHere(page.url.pathname));
 	/** The course's own books. */
-	const booksHref = $derived(english ? `/es${ENGLISH_BOOKS_PATH}` : '/books');
+	const booksHref = $derived(english ? enHref(ENGLISH_BOOKS_PATH) : '/books');
 	const inCourse = $derived(bare === courseHref || bare.startsWith(`${courseHref}/`));
 	/**
 	 * The page where a course is picked (/courses): nobody is on a course yet,
@@ -244,9 +245,9 @@
 <!-- "Your level": the word check (and later the placement test). A root link
      beside the levels, since it is how a learner finds which level is theirs. -->
 {#snippet levelCheckLink(icon = true)}
-	<!-- Each course its own check: the English one is in Spanish, under /es. -->
+	<!-- Each course its own check: the English one is in Spanish or Portuguese, under /es or /pt. -->
 	{#if !neutral}
-		<a class="level-link" href={english ? `/es${ENGLISH_LEVEL_TEST}` : '/level-check'} aria-current={(english ? bare === ENGLISH_LEVEL_TEST : under('/level-check')) ? 'page' : undefined}>
+		<a class="level-link" href={english ? enHref(ENGLISH_LEVEL_TEST) : '/level-check'} aria-current={(english ? bare === ENGLISH_LEVEL_TEST : under('/level-check')) ? 'page' : undefined}>
 			{#if icon}<Icon name="star" size="1em" />{/if}
 			{t('Your level')}
 		</a>
@@ -283,8 +284,8 @@
 		{#if whatsNew.unseen}<span class="dot inline" aria-hidden="true"></span>{/if}
 	</a>
 	{/if}
-	<!-- The English course has a page of its own for what changed, in Spanish. -->
-	{#if english}<a href="/es{ENGLISH_NEWS_PATH}">Novedades</a>{/if}
+	<!-- The English course has a page of its own for what changed, in Spanish or Portuguese. -->
+	{#if english}<a href={enHref(ENGLISH_NEWS_PATH)}>{tes('Novedades')}</a>{/if}
 	<a href="/contact">{t('Contact')}</a>
 {/snippet}
 
@@ -319,7 +320,7 @@
      only place for it) it keeps its words. -->
 {#snippet signIn(labelled = false)}
 	{#if account.available && (!lang.limited || english)}
-		{@const label = english ? (account.signedIn ? 'Cuenta' : 'Iniciar sesión') : account.signedIn ? t('Account') : t('Sign in')}
+		{@const label = english ? (account.signedIn ? tes('Cuenta') : tes('Iniciar sesión')) : account.signedIn ? t('Account') : t('Sign in')}
 		{#if labelled}
 			<button type="button" class="sign-in" aria-haspopup="dialog" aria-controls="sign-in-sheet" onclick={openSignIn}>
 				<Icon name="user" size="1em" />

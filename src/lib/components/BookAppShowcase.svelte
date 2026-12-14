@@ -46,7 +46,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { BOOKS, bookCover, bookMb, bookPageHref, bookPages, booksOf, pdfOffered, type BookEntry } from '$lib/content/books';
 	import { bookWording, readerT } from '$lib/domain/bookWording';
-	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE, withLang } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE, englishReader, withLang } from '$lib/i18n/paths';
 	import type { UiLang } from '$lib/i18n/lang.svelte';
 
 	let {
@@ -149,6 +149,35 @@
 			deCta: 'Llévate los libros de alemán',
 			enCta: 'Llévate los libros de inglés',
 			stats: ['libros gratis', 'páginas con un código a la app', 'cuentas, anuncios o pagos']
+		},
+		pt: {
+			kicker: 'A ideia',
+			title: 'Um curso, no papel e no seu celular.',
+			lede: 'Cada nível é um livro impresso e um app, feitos como uma coisa só. Um código pequeno em cada página liga os dois: você escaneia e essa página abre no app.',
+			show: 'Mostrar',
+			place: ['Um lugar real em cada capítulo', '{n} capítulos, {n} lugares onde você poderia entrar: {places} …'],
+			pins: ['As palavras em cima das coisas', 'Nada de listas: cada palavra fica na foto, em cima da própria coisa, com o plural e o significado.'],
+			code: ['Um código em cada página', 'Você escaneia e a página abre no app: ele corrige suas respostas, mostra as palavras em cartões e lê cada texto em voz alta.'],
+			doc: ['Algo real para ler', 'Cada capítulo tem um documento de verdade: {doc}'],
+			phoneNote: 'Isto é o app, não uma foto. Experimente um cartão.',
+			scan: 'escanear',
+			inBook: 'No livro',
+			inApp: 'No app',
+			shelfTitle: '{books} livros. {pages} páginas.',
+			shelfLede: 'Sem cadastro, sem e-mail, sem pegadinha. Baixe o PDF, imprima as páginas de que precisa e escreva nelas. As respostas estão no fim de cada livro.',
+			perks: ['Imprima só as páginas de que precisa', 'Respostas no fim', 'Cada página abre no app'],
+			dePromise: 'Do seu primeiro Hallo até o C2.',
+			enPromise: 'Do seu primeiro Hello ao inglês do dia a dia.',
+			pages: '{n} páginas',
+			look: 'Veja por dentro',
+			deBooks: 'Alemão · do A1.1 ao C2.2',
+			enBooks: 'Inglês · do A1.1 ao A2.2 · por enquanto explicado em espanhol',
+			books: '{n} livros · PDF grátis',
+			deIn: 'Explicados em inglês. A1 e A2 também em espanhol, francês, turco, ucraniano e árabe.',
+			enIn: 'Por enquanto, os livros são explicados em espanhol, com inglês americano em cada capítulo.',
+			deCta: 'Baixar os livros de alemão',
+			enCta: 'Baixar os livros de inglês',
+			stats: ['livros grátis', 'páginas com um código para o app', 'cadastros, anúncios ou pagamentos']
 		},
 		fr: {
 			kicker: 'L’idée',
@@ -324,12 +353,12 @@
 	const SHELVES = $derived([
 		{
 			id: DEFAULT_COURSE, tone: 'de', name: names.de, range: w.deBooks, explained: w.deIn, cta: w.deCta, promise: w.dePromise,
-			href: withLang(view === 'en' ? null : view, '/books'), books: BOOKS,
+			href: withLang(view === 'en' || view === 'pt' ? null : view, '/books'), books: BOOKS,
 			fan: [0, 2, 4, 6, 8, 10].map((i) => BOOKS[i]).filter(Boolean), ed: (b: BookEntry) => deEdition(b)
 		},
 		{
 			id: ENGLISH_COURSE, tone: 'en', name: names.en, range: w.enBooks, explained: w.enIn, cta: w.enCta, promise: w.enPromise,
-			href: `/es${ENGLISH_BOOKS_PATH}`, books: enBooks, fan: enBooks, ed: (): UiLang => 'es'
+			href: withLang(englishReader(view), ENGLISH_BOOKS_PATH), books: enBooks, fan: enBooks, ed: (): UiLang => 'es'
 		}
 	]);
 	/** The whole offer in two figures, for the shelf's headline: every book, every page. */
@@ -480,7 +509,7 @@
 							{#each s.books as b (b.level)}
 								{@const ed = s.ed(b)}
 								<li>
-									<a href={bookPageHref(b)} title="{b.sub} · {fill(w.pages, { n: bookPages(b, ed) })} · PDF {bookMb(b, ed)} MB">{b.level}</a>
+									<a href={bookPageHref(b, englishReader(view))} title="{b.sub} · {fill(w.pages, { n: bookPages(b, ed) })} · PDF {bookMb(b, ed)} MB">{b.level}</a>
 								</li>
 							{/each}
 						</ul>

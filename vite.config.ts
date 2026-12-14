@@ -3,7 +3,7 @@ import { sveltekit } from '@sveltejs/kit/vite';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
-import { ENGLISH_COURSE, englishPages, localPages, PREFIX_LANGS, withLang } from './src/lib/i18n/paths';
+import { ENGLISH_COURSE, englishPages, languagePages, localPages, PREFIX_LANGS, withLang } from './src/lib/i18n/paths';
 
 // The content bundles: typed JSON, one per course, plus the shared noun and
 // verb collections. Aliased rather than imported by relative path so a route
@@ -19,12 +19,14 @@ const catalog = JSON.parse(readFileSync(`${content}/catalog.json`, 'utf8')) as {
 const bundle = JSON.parse(readFileSync(`${content}/courses/${catalog.defaultCourseId}.json`, 'utf8')) as {
 	quizzes: { id: string; level?: string | null }[];
 };
-const localEntries = PREFIX_LANGS.flatMap((l): `/${string}`[] =>
-	localPages(catalog.defaultCourseId, bundle.quizzes).map((path) => withLang(l, path) as `/${string}`)
-);
-// The English course (for Spanish speakers) is published in Spanish only.
+// The English course is published in each of its languages (Spanish, Portuguese);
+// a language that explains only English (Portuguese) has no German pages.
 const english = JSON.parse(readFileSync(`${content}/courses/${ENGLISH_COURSE}.json`, 'utf8')) as typeof bundle;
-localEntries.push(...englishPages(english.quizzes).map((path) => withLang('es', path) as `/${string}`));
+const germanPages = localPages(catalog.defaultCourseId, bundle.quizzes);
+const englishPaths = englishPages(english.quizzes);
+const localEntries = PREFIX_LANGS.flatMap((l): `/${string}`[] =>
+	languagePages(l, germanPages, englishPaths).map((path) => withLang(l, path) as `/${string}`)
+);
 
 export default defineConfig({
 	resolve: { alias: { $content: content } },

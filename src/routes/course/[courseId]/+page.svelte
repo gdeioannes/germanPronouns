@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { tes } from '$lib/i18n/tes';
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import { ENGLISH_IMAGE, ENGLISH_IMAGE_ALT, breadcrumbLd, clip, courseLd } from '$lib/seo';
@@ -124,18 +125,18 @@
 
 <Seo
 	title={taught.code === 'en'
-		? `Inglés A1–A2: ${course.quizzes.length} ejercicios gratis con audio | Language Quiz`
+		? tes('Inglés A1–B1: {n} ejercicios gratis con audio | Language Quiz', { n: course.quizzes.length })
 		: lang.limited
 		? t('German A1–C2: {n} free exercises with audio | Language Quiz', { n: course.quizzes.length })
 		: `${course.name}: ${course.quizzes.length} free exercises with audio | Language Quiz`}
 	description={taught.code === 'en'
-		? `Ejercicios de inglés gratis, A1 a B1, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, ${course.quizzes.length} en total. Sin registro.`
+		? tes('Ejercicios de inglés gratis, A1 a B1, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, {n} en total. Sin registro.', { n: course.quizzes.length })
 		: lang.limited
 		? t('Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.', { n: course.quizzes.length })
 		: clip(`${course.tagline}. ${course.quizzes.length} free interactive ${taught.name} exercises — grammar, reading, listening, dictation and speaking, with audio. No sign-up.`)}
 	path="/course/{course.id}"
 	image={taught.code === 'en' ? ENGLISH_IMAGE : undefined}
-	imageAlt={taught.code === 'en' ? ENGLISH_IMAGE_ALT : undefined}
+	imageAlt={taught.code === 'en' ? tes(ENGLISH_IMAGE_ALT) : undefined}
 	jsonLd={[
 		breadcrumbLd([
 			{ name: 'Home', path: '/' },

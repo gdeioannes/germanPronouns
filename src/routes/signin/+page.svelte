@@ -18,7 +18,7 @@
 	// in Spanish. This page has no bar, so nothing has loaded their course yet:
 	// the saved language says it (signing in is offered in English and, for
 	// that course, Spanish; in no other language).
-	const f = $derived(accountT(lang.es || englishLearner(page.url.pathname)));
+	const f = $derived(accountT(lang.es || lang.pt || englishLearner(page.url.pathname)));
 
 	type Stage = 'working' | 'needsEmail' | 'done' | 'failed';
 

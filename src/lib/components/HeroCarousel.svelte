@@ -19,6 +19,7 @@
 	import { explainsAllLevels } from '$lib/i18n/content.svelte';
 	import { booksOf } from '$lib/content/books';
 	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE } from '$lib/i18n/paths';
+	import { enHref, tes } from '$lib/i18n/tes';
 
 	type Card = 'levels' | 'fix' | 'books' | 'voice' | 'open';
 
@@ -134,90 +135,94 @@
 	const ALL_LEVELS = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1.1', 'C1.2', 'C2.1', 'C2.2'];
 	const COVERS = $derived(lang.limited ? ['a1-1', 'a1-2', 'a2-2'] : ['a1-1', 'b1-1', 'c2-2']);
 
-	// The English course's slides (for Spanish speakers, so in Spanish): the
+	// The English course's slides (for Spanish and Portuguese speakers, written in Spanish, shown through tes()): the
 	// same six, on the United States. Lines shared with the German course go
 	// through t(); these are the course's own.
-	const EN_HOME = `/es/course/${ENGLISH_COURSE}`;
-	const ENGLISH_SLIDES: Slide[] = [
+	const EN_HOME = $derived(enHref(`/course/${ENGLISH_COURSE}`));
+	const ENGLISH_SLIDES: Slide[] = $derived(englishSlides(EN_HOME));
+	/** The slides' Spanish, shown through tes() (Portuguese for a Portuguese reader). */
+	function englishSlides(home: string): Slide[] {
+		return [
 		{
 			img: 'en_hero',
-			alt: 'Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo',
+			alt: tes('Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo'),
 			focus: '50% 50%',
-			place: 'Monument Valley, Estados Unidos',
-			kicker: 'Inglés para hispanohablantes · A1 a B1',
-			title: 'Aprende inglés en voz alta y a tu ritmo.',
-			text: 'El inglés que necesitas para el café, el viaje, el trabajo y la gente que conoces. Explicado en español.',
+			place: tes('Monument Valley, Estados Unidos'),
+			kicker: tes('Inglés para hispanohablantes · A1 a B1'),
+			title: tes('Aprende inglés en voz alta y a tu ritmo.'),
+			text: tes('El inglés que necesitas para el café, el viaje, el trabajo y la gente que conoces. Explicado en español.'),
 			pins: [
-				{ a: 'the', w: 'rock', en: 'la roca', x: 80, y: 26 },
-				{ a: 'the', w: 'desert', en: 'el desierto', x: 82, y: 56 },
-				{ a: 'the', w: 'road', en: 'la carretera', x: 58, y: 72 }
+				{ a: 'the', w: 'rock', en: tes('la roca'), x: 80, y: 26 },
+				{ a: 'the', w: 'desert', en: tes('el desierto'), x: 82, y: 56 },
+				{ a: 'the', w: 'road', en: tes('la carretera'), x: 58, y: 72 }
 			],
 			photo: 'en_hero',
 			credit: creditShort('en_hero') ?? ''
 		},
 		{
 			img: 'en_houses',
-			alt: 'Una fila de casas victorianas de colores en San Francisco, con los rascacielos detrás',
+			alt: tes('Una fila de casas victorianas de colores en San Francisco, con los rascacielos detrás'),
 			focus: '50% 60%',
 			place: 'Alamo Square, San Francisco',
-			kicker: 'Cuatro niveles, todos abiertos',
-			title: 'Empieza en tu nivel.',
-			text: 'Desde tu primer Hello hasta el A2. Elige el nivel que va contigo y sube o vuelve atrás cuando quieras.',
+			kicker: tes('Seis niveles, todos abiertos'),
+			title: tes('Empieza en tu nivel.'),
+			text: tes('Desde tu primer Hello hasta el B1. Elige el nivel que va contigo y sube o vuelve atrás cuando quieras.'),
 			card: 'levels',
 			photo: 'b2en22_jeans_opener',
 			credit: creditShort('b2en22_jeans_opener') ?? ''
 		},
 		{
 			img: 'en_canyon',
-			alt: 'El Gran Cañón visto desde el borde sur, entre pinos',
+			alt: tes('El Gran Cañón visto desde el borde sur, entre pinos'),
 			focus: '50% 50%',
 			place: 'Grand Canyon, Arizona',
-			kicker: 'Aprende la regla y úsala',
-			title: 'Cada error, explicado.',
-			text: 'Lecciones cortas y luego práctica. Una respuesta mal nunca es solo rojo: ves la correcta y el porqué.',
+			kicker: tes('Aprende la regla y úsala'),
+			title: tes('Cada error, explicado.'),
+			text: tes('Lecciones cortas y luego práctica. Una respuesta mal nunca es solo rojo: ves la correcta y el porqué.'),
 			card: 'fix',
-			cta: { label: 'Prueba un ejercicio', href: `${EN_HOME}/quiz/en_a1_1_numbers` },
+			cta: { label: tes('Prueba un ejercicio'), href: `${home}/quiz/en_a1_1_numbers` },
 			photo: 'b2en11_canyon_opener',
 			credit: creditShort('b2en11_canyon_opener') ?? ''
 		},
 		{
 			img: 'en_library',
-			alt: 'La gran sala de lectura de la Biblioteca Pública de Boston, con lámparas verdes en las mesas',
+			alt: tes('La gran sala de lectura de la Biblioteca Pública de Boston, con lámparas verdes en las mesas'),
 			focus: '50% 55%',
 			place: 'Boston Public Library',
-			kicker: 'También en papel',
-			title: 'Un libro para cada nivel.',
-			text: 'Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.',
+			kicker: tes('También en papel'),
+			title: tes('Un libro para cada nivel.'),
+			text: tes('Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.'),
 			card: 'books',
-			cta: { label: 'Ver los libros', href: `/es${ENGLISH_BOOKS_PATH}` },
+			cta: { label: tes('Ver los libros'), href: enHref(ENGLISH_BOOKS_PATH) },
 			photo: 'b2en11_letters_opener',
 			credit: creditShort('b2en11_letters_opener') ?? ''
 		},
 		{
 			img: 'en_station',
-			alt: 'El vestíbulo principal de la estación Grand Central de Nueva York',
+			alt: tes('El vestíbulo principal de la estación Grand Central de Nueva York'),
 			focus: '50% 45%',
 			place: 'Grand Central Terminal, New York',
-			kicker: 'Escuchar y hablar',
-			title: 'Escúchalo. Dilo.',
-			text: 'Cada frase leída en voz alta, las veces que necesites, y práctica de conversación en cada capítulo.',
+			kicker: tes('Escuchar y hablar'),
+			title: tes('Escúchalo. Dilo.'),
+			text: tes('Cada frase leída en voz alta, las veces que necesites, y práctica de conversación en cada capítulo.'),
 			card: 'voice',
 			photo: 'b2en12_time_opener',
 			credit: creditShort('b2en12_time_opener') ?? ''
 		},
 		{
 			img: 'en_lake',
-			alt: 'Un muelle de madera con una canoa en un lago de Minnesota',
+			alt: tes('Un muelle de madera con una canoa en un lago de Minnesota'),
 			focus: '50% 55%',
 			place: 'Maplewood State Park, Minnesota',
-			kicker: 'A tu ritmo y en tu orden',
-			title: 'Abierto a todos.',
-			text: 'Cinco minutos al día o un domingo entero. Sáltate lo que ya sabes y repite lo que no.',
+			kicker: tes('A tu ritmo y en tu orden'),
+			title: tes('Abierto a todos.'),
+			text: tes('Cinco minutos al día o un domingo entero. Sáltate lo que ya sabes y repite lo que no.'),
 			card: 'open',
 			photo: 'b2en21_weather_opener',
 			credit: creditShort('b2en21_weather_opener') ?? ''
 		}
 	];
+	}
 
 	// `course`: whose front page this is. Everything below (the layout, the
 	// buttons, the cards) is the same for every course; only the slides differ.
@@ -229,9 +234,9 @@
 
 	const english = $derived(course === ENGLISH_COURSE);
 	const SLIDES: Slide[] = $derived(english ? ENGLISH_SLIDES : GERMAN_SLIDES);
-	const booksHref = $derived(english ? `/es${ENGLISH_BOOKS_PATH}` : '/books');
+	const booksHref = $derived(english ? enHref(ENGLISH_BOOKS_PATH) : '/books');
 	/** The levels card and the level it marks as yours. */
-	const LEVELS = $derived(english ? ALL_LEVELS.slice(0, 4) : ALL_LEVELS);
+	const LEVELS = $derived(english ? ALL_LEVELS.slice(0, 6) : ALL_LEVELS);
 	const YOU = $derived(english ? 'A1.2' : lang.limited ? 'A2.1' : 'B1.1');
 	/** The books card's covers. */
 	const COVER_SRC = $derived(
@@ -242,7 +247,7 @@
 	/** The language learnt, for the lang attribute of its example lines. */
 	const learnt = $derived(english ? 'en' : 'de');
 	const startLabel = $derived(
-		returning ? (english ? 'Seguir aprendiendo' : t('Keep learning')) : english ? 'Empezar a aprender inglés' : t('Start learning German')
+		returning ? (english ? tes('Seguir aprendiendo') : t('Keep learning')) : english ? tes('Empezar a aprender inglés') : t('Start learning German')
 	);
 
 	let track = $state<HTMLElement>();
@@ -396,7 +401,7 @@
 								{#if english}
 									<p lang="en">She <s>work</s> in a hotel.</p>
 									<p class="ok" lang="en"><Icon name="check" size="0.95em" stroke={2.5} /> She <b>works</b> in a hotel.</p>
-									<p class="why"><b>{t('Why:')}</b> con <i lang="en">he, she, it</i> el verbo lleva -s.</p>
+									<p class="why"><b>{t('Why:')}</b> {tes('con')} <i lang="en">he, she, it</i> {tes('el verbo lleva -s.')}</p>
 								{:else}
 									<p lang="de">Ich gehe in <s>der</s> Supermarkt.</p>
 									<p class="ok" lang="de"><Icon name="check" size="0.95em" stroke={2.5} /> Ich gehe in <b>den</b> Supermarkt.</p>
@@ -412,7 +417,7 @@
 							<div class="card voice">
 								{#if english}
 									<p lang="en">“Excuse me, is this seat taken?” <SpeakButton text="Excuse me, is this seat taken?" locale="en-US" label={t('Listen')} /></p>
-									<small>Disculpa, ¿está ocupado este asiento?</small>
+									<small>{tes('Disculpa, ¿está ocupado este asiento?')}</small>
 								{:else}
 									<p lang="de">„Entschuldigung, ist hier noch frei?“ <SpeakButton text="Entschuldigung, ist hier noch frei?" locale="de-DE" label={t('Listen')} /></p>
 									<small>{t('Excuse me, is this seat free?')}</small>

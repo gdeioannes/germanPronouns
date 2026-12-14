@@ -120,3 +120,38 @@ describe('the course a page counts for', () => {
 		expect(pageCourse('/level-check', 'en_cert_a1')).toBe('de_cert_a1');
 	});
 });
+
+describe('the English course in Portuguese', () => {
+	it('is read in the address language, else the learner’s, else Spanish', () => {
+		expect(onlyLang('/pt/ingles')).toBe('pt');
+		expect(onlyLang('/pt/course/en_cert_a1/quiz/en_a1_1_numbers')).toBe('pt');
+		expect(onlyLang('/es/ingles', 'pt')).toBe('es');
+		expect(onlyLang('/ingles', 'pt')).toBe('pt');
+		expect(onlyLang('/ingles', 'fr')).toBe('es');
+		expect(onlyLang('/tr/ingles')).toBe('es');
+		expect(onlyLang('/pt/settings')).toBeNull();
+	});
+
+	it('picks Portuguese from the browser on the English course only', () => {
+		expect(pickLang('', null, ['pt-BR'], '/ingles')).toBe('pt');
+		expect(pickLang('', null, ['pt-BR'], '/course/en_cert_a1')).toBe('pt');
+		expect(pickLang('', null, ['pt-BR', 'en'], '/about')).toBe('en');
+		expect(pickLang('', 'pt', ['en'], '/es/ingles')).toBe('es');
+		expect(pickLang('', 'tr', ['en'], '/ingles')).toBe('es');
+	});
+
+	it('has the English course and Settings under /pt, nothing of the German course', () => {
+		expect(hasTwin('/ingles', 'pt')).toBe(true);
+		expect(hasTwin('/course/en_cert_a1/level/A1.1', 'pt')).toBe(true);
+		expect(hasTwin('/settings', 'pt')).toBe(true);
+		expect(hasTwin('/about', 'pt')).toBe(false);
+		expect(hasTwin('/course/de_cert_a1', 'pt')).toBe(false);
+		expect(hasTwin('/ingles', 'fr')).toBe(false);
+		expect(hasTwin('/about', 'fr')).toBe(true);
+	});
+
+	it('links English book pages in either language', () => {
+		expect(bookPageHref(ENGLISH_BOOKS[0], 'pt')).toBe('/pt/ingles/libros/a1-1');
+		expect(bookPageHref(BOOKS[0], 'pt')).toBe('/books/a1-1');
+	});
+});

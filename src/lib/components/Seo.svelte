@@ -10,8 +10,8 @@
 	import { page } from '$app/state';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { stripBidi } from '$lib/i18n/bidi';
-	import { courseLang } from '$lib/domain/learning';
-	import { INDEXED_LANGS, PREFIX_ROUTES, langIndexed, pathLang, withLang } from '$lib/i18n/paths';
+	import { courseLangs } from '$lib/domain/learning';
+	import { ENGLISH_INDEXED, INDEXED_LANGS, PREFIX_ROUTES, englishPage, langIndexed, onlyLang, pathLang, withLang } from '$lib/i18n/paths';
 	import {
 		DEFAULT_IMAGE,
 		DEFAULT_IMAGE_ALT,
@@ -55,22 +55,24 @@
 		 */
 		alternates?: Alternate[];
 		/**
-		 * The page exists in this one language (the English course is read in
-		 * Spanish): every address of it names the /es/ one as canonical, and it
-		 * has no twins. A course page finds this out by itself.
+		 * The page belongs to the English course, read in Spanish and Portuguese
+		 * only: its canonical is its /es/ or /pt/ address, and its twins are the
+		 * other finished language's. A course page finds this out by itself.
 		 */
-		only?: 'es';
+		only?: 'es' | boolean;
 		jsonLd?: object[];
 	} = $props();
 
 	// The page's language is its address's; its own path carries the prefix.
 	const pre = $derived(pathLang(page.url.pathname));
-	const one = $derived(only ?? courseLang(page.params.courseId));
+	const one = $derived(
+		only || courseLangs(page.params.courseId) || englishPage(page.url.pathname) ? (onlyLang(page.url.pathname) ?? 'es') : null
+	);
 	const lang = $derived(langProp ?? one ?? pre ?? DEFAULT_LANG);
 	const here = $derived(withLang(one ?? pre, path));
 	// A language still being translated builds its pages but keeps them out
 	// of search: they would show English under a French (or other) label.
-	const unready = $derived(!one && !!pre && !langIndexed(pre));
+	const unready = $derived(one ? !ENGLISH_INDEXED.includes(one) : !!pre && !langIndexed(pre));
 	const hidden = $derived(noindex || unready);
 	// A level-bound page (a level, an exercise) has twins only for A1–A2.
 	const pageLevel = $derived(
@@ -84,7 +86,11 @@
 	);
 	const alternates = $derived<Alternate[]>(
 		alternatesProp ??
-			(twinned && !unready && !one
+			(one
+				? unready
+					? []
+					: ENGLISH_INDEXED.filter((l) => l !== one).map((l) => ({ lang: l, path: withLang(l, path) }))
+				: twinned && !unready
 				? [{ lang: DEFAULT_LANG, path }, ...INDEXED_LANGS.map((l) => ({ lang: l, path: withLang(l, path) }))].filter(
 						(a) => a.lang !== lang
 					)

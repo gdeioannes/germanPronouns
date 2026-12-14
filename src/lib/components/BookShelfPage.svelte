@@ -21,6 +21,7 @@
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { BOOK_EDITION } from '$lib/version';
 	import { lang } from '$lib/i18n/lang.svelte';
+	import { enLang, enHref, tes } from '$lib/i18n/tes';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { PREFIX_LANGS, withLang } from '$lib/i18n/paths';
 	import { trackBookDownload } from '$lib/services/analytics';
@@ -32,7 +33,7 @@
 	let { course = GERMAN_BOOK_COURSE }: { course?: string } = $props();
 	const en = $derived(course !== GERMAN_BOOK_COURSE);
 
-	const courseHref = $derived(en ? `/es/course/${ENGLISH_COURSE}` : (page.data.site?.courseHref ?? '/'));
+	const courseHref = $derived(en ? enHref(`/course/${ENGLISH_COURSE}`) : (page.data.site?.courseHref ?? '/'));
 	// Every book in every language: A1–A2 in the language's edition, B1–C2 as they are.
 	// The English course lists the books that are printed.
 	const shelf = $derived(printedBooksOf(course));
@@ -47,14 +48,14 @@
 </script>
 
 <Seo
-	title={en ? 'Libros de inglés gratis (PDF) para hispanohablantes | Language Quiz' : t('Free German Books A1–C2: 12 PDF Textbooks | Language Quiz')}
+	title={en ? tes('Libros de inglés gratis (PDF) para hispanohablantes | Language Quiz') : t('Free German Books A1–C2: 12 PDF Textbooks | Language Quiz')}
 	description={en
-		? 'Libros de inglés gratis en PDF para hispanohablantes: lugares reales de Estados Unidos, historias, documentos de verdad y práctica, explicado en español. Léelos en línea o descárgalos, sin registro.'
+		? tes('Libros de inglés gratis en PDF para hispanohablantes: lugares reales de Estados Unidos, historias, documentos de verdad y práctica, explicado en español. Léelos en línea o descárgalos, sin registro.')
 		: t('Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.')}
 	path={en ? ENGLISH_BOOKS_PATH : '/books'}
-	only={en ? 'es' : undefined}
+	only={en}
 	image={en ? absoluteUrl('/og/books-en.png') : absoluteUrl((PREFIX_LANGS as readonly string[]).includes(lang.current) ? `/og/books-${lang.current}.png` : '/og/books.png')}
-	imageAlt={en ? 'Las portadas de los libros de inglés' : t('The twelve book covers, A1.1 to C2.2')}
+	imageAlt={en ? tes('Las portadas de los libros de inglés') : t('The twelve book covers, A1.1 to C2.2')}
 	jsonLd={en
 		? [
 				bookShelfLd(
@@ -63,14 +64,14 @@
 						sub: b.sub,
 						anchor: b.file,
 						name: name(b),
-						page: bookPageHref(b),
+						page: bookPageHref(b, enLang()),
 						pdf: bookPdfCanonical(b, 'es'),
 						cover: bookCover(b, 'es'),
 						languages: ['en', 'es']
 					})),
-					{ name: 'Libros de inglés', pages: shelf[0]?.pages ?? BOOK_PAGES, edition: shelf[0]?.edition?.n ?? 1, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date, about: 'English language' }
+					{ name: tes('Libros de inglés'), pages: shelf[0]?.pages ?? BOOK_PAGES, edition: shelf[0]?.edition?.n ?? 1, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date, about: 'English language' }
 				),
-				breadcrumbLd([{ name: 'Inicio', path: '/' }, { name: 'Curso de inglés', path: '/ingles' }, { name: 'Libros', path: ENGLISH_BOOKS_PATH }])
+				breadcrumbLd([{ name: tes('Inicio'), path: '/' }, { name: tes('Curso de inglés'), path: '/ingles' }, { name: tes('Libros'), path: ENGLISH_BOOKS_PATH }])
 			]
 		: [
 		// Each book with its free PDF in this page's language (A1–A2 editions explained in it).
@@ -97,11 +98,11 @@
 	<a class="back-link" href={returnTo.path}><Icon name="arrowLeft" size="1em" /> {returnLabel(returnTo.path)}</a>
 
 	<header>
-		<h1>{en ? 'Libros de inglés gratis, A1 y A2' : t('Free German books, A1 to C2')}</h1>
+		<h1>{en ? tes('Libros de inglés gratis, A1 y A2') : t('Free German books, A1 to C2')}</h1>
 		<p class="lede">
 			{#if lang.limited || en}
 				{en
-					? `Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, ${shelf[0]?.pages ?? BOOK_PAGES} páginas cada uno.`
+					? tes('Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas cada uno.', { n: shelf[0]?.pages ?? BOOK_PAGES })
 					: t('One book per level, twelve in all: A1.1 to A2.2 in your language, then in German, the way the course goes on. Each has twelve chapters, each chapter a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. The audio is a QR code away. All free, {pages} pages each.', { pages: BOOK_PAGES })}
 			{:else}
 			One book per level, twelve in all. Each has twelve chapters, each chapter a real place in
@@ -119,13 +120,13 @@
 	<ShareNudge
 		where="books"
 		english={en}
-		text={en ? 'Pensé en ti: libros de inglés gratis, con audio. Sin registro y sin pagar nada.' : t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
+		text={en ? tes('Pensé en ti: libros de inglés gratis, con audio. Sin registro y sin pagar nada.') : t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
 	/>
 
 	<!-- Which printing this is: a reader with an older PDF can tell at a glance. -->
 	<p class="edition">
 		{en
-			? `Edición actual: ${shelf[0]?.edition?.n ?? 1} (${shelf[0]?.edition?.date ?? BOOK_EDITION.date}). Si tu PDF es más antiguo, descárgalo otra vez.`
+			? tes('Edición actual: {n} ({date}). Si tu PDF es más antiguo, descárgalo otra vez.', { n: shelf[0]?.edition?.n ?? 1, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date })
 			: t('Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.', {
 					edition: `${BOOK_EDITION.n}`,
 					date: BOOK_EDITION.date
@@ -140,9 +141,9 @@
 				</a>
 				<div class="text">
 					<p class="where">{book.level}{#if !en && lang.limited && !levelTranslated(book.level)} · {t('Explained in German')}{/if}</p>
-					<h2 lang={en ? 'en' : 'de'}><a href={bookPageHref(book)}>{name(book)} · {book.sub}</a></h2>
+					<h2 lang={en ? 'en' : 'de'}><a href={bookPageHref(book, enLang())}>{name(book)} · {book.sub}</a></h2>
 					<div class="actions">
-						<a class="primary" href={bookReadHref(courseHref, book, 'books')}><Icon name="book" size="1.05em" /> {en ? 'Leer en línea' : t('Read online')}</a>
+						<a class="primary" href={bookReadHref(courseHref, book, 'books')}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
 						{#if pdfOffered(book, en ? 'es' : lang.current)}
 							<a
 								class="secondary"
@@ -156,7 +157,7 @@
 								<Icon name="download" size="1.05em" /> PDF · {bookMb(book, en ? 'es' : lang.current)} MB
 							</a>
 						{/if}
-						<a class="secondary" href={bookPageHref(book)}>{en ? 'Qué hay dentro' : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>
+						<a class="secondary" href={bookPageHref(book, enLang())}>{en ? tes('Qué hay dentro') : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>
 					</div>
 				</div>
 			</li>

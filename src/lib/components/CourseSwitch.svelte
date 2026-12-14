@@ -4,10 +4,10 @@
 	// course's flag); tap it and both choices drop down. `row` is the phone
 	// menu's form: the same two choices as lines of chips.
 	//
-	// A course exists for the languages it is explained in: German for all six,
-	// English for Spanish speakers. Either course can always be marked. With
-	// English marked, Español is the only language that can be: the others are
-	// greyed (the one already marked keeps its tick, greyed), a tap on one says
+	// A course exists for the languages it is explained in: German for English
+	// and five more, English for Spanish and Portuguese speakers. Either course
+	// can always be marked. With English marked, Español and Português are the
+	// only languages that can be: the others are greyed (the one already marked keeps its tick, greyed), a tap on one says
 	// what to pick, and Go stays locked until the pair exists. Nothing changes
 	// behind the reader's back. Each language is named in
 	// itself, so whoever is lost in the current one still finds theirs.
@@ -22,11 +22,11 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { catalog, courses } from '$lib/content';
 	import { myCourses } from '$lib/state/courses.svelte';
-	import { courseLang, learning } from '$lib/domain/learning';
+	import { courseIn, courseLangs, learning } from '$lib/domain/learning';
 	import { announce } from '$lib/a11y.svelte';
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { LANG_OPTIONS } from '$lib/i18n/languages';
-	import { ENGLISH_HOME, addressIn, hasTwin, onlyLang, stripLang } from '$lib/i18n/paths';
+	import { ENGLISH_COURSE, ENGLISH_HOME, addressIn, englishPage, hasTwin, stripLang } from '$lib/i18n/paths';
 	import { track } from '$lib/services/analytics';
 
 	let { row = false, onpick }: { row?: boolean; onpick?: () => void } = $props();
@@ -39,25 +39,26 @@
 
 	// The picker's own few words, in each of the six languages: it is where a
 	// reader in the wrong language lands, so it does not wait for a translation table.
-	const WORDS: Record<UiLang, { speak: string; learn: string; de: string; en: string; inSpanish: string; change: string; go: string; cancel: string; all: string; needSpanish: string; needGerman: string }> = {
-		en: { speak: 'I speak', learn: 'I want to learn', de: 'German', en: 'English', inSpanish: 'explained in Spanish', change: 'Change language or course', go: 'Go', cancel: 'Cancel', all: 'All courses', needSpanish: "English is explained only in Spanish for now. Pick Español.", needGerman: "English is explained only in Spanish for now. For another language, pick German first." },
-		es: { speak: 'Hablo', learn: 'Quiero aprender', de: 'Alemán', en: 'Inglés', inSpanish: 'explicado en español', change: 'Cambiar de idioma o de curso', go: 'Ir', cancel: 'Cancelar', all: 'Todos los cursos', needSpanish: "Por ahora el inglés solo se explica en español. Elige Español.", needGerman: "Por ahora el inglés solo se explica en español. Para otro idioma, elige primero Alemán." },
-		fr: { speak: 'Je parle', learn: 'Je veux apprendre', de: 'Allemand', en: 'Anglais', inSpanish: 'expliqué en espagnol', change: 'Changer de langue ou de cours', go: 'Y aller', cancel: 'Annuler', all: 'Tous les cours', needSpanish: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Choisissez Español.", needGerman: "Pour l'instant, l'anglais est expliqué uniquement en espagnol. Pour une autre langue, choisissez d'abord Allemand." },
-		tr: { speak: 'Konuştuğum dil', learn: 'Öğrenmek istediğim dil', de: 'Almanca', en: 'İngilizce', inSpanish: 'İspanyolca anlatılır', change: 'Dili veya kursu değiştir', go: 'Git', cancel: 'İptal', all: 'Tüm kurslar', needSpanish: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Español seçin.", needGerman: "İngilizce şimdilik yalnızca İspanyolca anlatılıyor. Başka bir dil için önce Almanca seçin." },
-		uk: { speak: 'Я розмовляю', learn: 'Хочу вивчати', de: 'Німецька', en: 'Англійська', inSpanish: 'пояснення іспанською', change: 'Змінити мову або курс', go: 'Перейти', cancel: 'Скасувати', all: 'Усі курси', needSpanish: "Англійську поки що пояснюємо лише іспанською. Виберіть Español.", needGerman: "Англійську поки що пояснюємо лише іспанською. Для іншої мови спершу виберіть німецьку." },
-		ar: { speak: 'أتحدث', learn: 'أريد أن أتعلم', de: 'الألمانية', en: 'الإنجليزية', inSpanish: 'الشرح بالإسبانية', change: 'تغيير اللغة أو الدورة', go: 'انتقال', cancel: 'إلغاء', all: 'كل الدورات', needSpanish: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. اختر Español.", needGerman: "الإنجليزية تُشرح حاليًا بالإسبانية فقط. للغة أخرى، اختر الألمانية أولًا." }
+	const WORDS: Record<UiLang, { speak: string; learn: string; de: string; en: string; inSpanish: string; change: string; go: string; cancel: string; all: string; needSpanish: string; needGerman: string; noGerman: string }> = {
+		en: { speak: 'I speak', learn: 'I want to learn', de: 'German', en: 'English', inSpanish: 'explained in Spanish or Portuguese', change: 'Change language or course', go: 'Go', cancel: 'Cancel', all: 'All courses', needSpanish: 'English is explained in Spanish and Portuguese for now. Pick Español or Português.', needGerman: 'English is explained in Spanish and Portuguese for now. For another language, pick German first.', noGerman: 'German is not explained in Portuguese yet. In Portuguese, pick English.' },
+		es: { speak: 'Hablo', learn: 'Quiero aprender', de: 'Alemán', en: 'Inglés', inSpanish: 'explicado en español o portugués', change: 'Cambiar de idioma o de curso', go: 'Ir', cancel: 'Cancelar', all: 'Todos los cursos', needSpanish: 'Por ahora el inglés se explica en español y en portugués. Elige Español o Português.', needGerman: 'Por ahora el inglés se explica en español y en portugués. Para otro idioma, elige primero Alemán.', noGerman: 'El alemán todavía no se explica en portugués. En portugués, elige Inglés.' },
+		pt: { speak: 'Eu falo', learn: 'Quero aprender', de: 'Alemão', en: 'Inglês', inSpanish: 'explicado em espanhol ou português', change: 'Mudar de idioma ou de curso', go: 'Ir', cancel: 'Cancelar', all: 'Todos os cursos', needSpanish: 'Por enquanto, o inglês é explicado em espanhol e em português. Escolha Español ou Português.', needGerman: 'Por enquanto, o inglês é explicado em espanhol e em português. Para outro idioma, escolha primeiro Alemão.', noGerman: 'O alemão ainda não é explicado em português. Em português, escolha Inglês.' },
+		fr: { speak: 'Je parle', learn: 'Je veux apprendre', de: 'Allemand', en: 'Anglais', inSpanish: 'expliqué en espagnol ou en portugais', change: 'Changer de langue ou de cours', go: 'Y aller', cancel: 'Annuler', all: 'Tous les cours', needSpanish: "Pour l'instant, l'anglais est expliqué en espagnol et en portugais. Choisissez Español ou Português.", needGerman: "Pour l'instant, l'anglais est expliqué en espagnol et en portugais. Pour une autre langue, choisissez d'abord Allemand.", noGerman: "L'allemand n'est pas encore expliqué en portugais. En portugais, choisissez Anglais." },
+		tr: { speak: 'Konuştuğum dil', learn: 'Öğrenmek istediğim dil', de: 'Almanca', en: 'İngilizce', inSpanish: 'İspanyolca veya Portekizce anlatılır', change: 'Dili veya kursu değiştir', go: 'Git', cancel: 'İptal', all: 'Tüm kurslar', needSpanish: 'İngilizce şimdilik İspanyolca ve Portekizce anlatılıyor. Español veya Português seçin.', needGerman: 'İngilizce şimdilik İspanyolca ve Portekizce anlatılıyor. Başka bir dil için önce Almanca seçin.', noGerman: 'Almanca henüz Portekizce anlatılmıyor. Portekizce için İngilizce seçin.' },
+		uk: { speak: 'Я розмовляю', learn: 'Хочу вивчати', de: 'Німецька', en: 'Англійська', inSpanish: 'пояснення іспанською або португальською', change: 'Змінити мову або курс', go: 'Перейти', cancel: 'Скасувати', all: 'Усі курси', needSpanish: 'Англійську поки що пояснюємо іспанською та португальською. Виберіть Español або Português.', needGerman: 'Англійську поки що пояснюємо іспанською та португальською. Для іншої мови спершу виберіть німецьку.', noGerman: 'Німецьку ще не пояснюємо португальською. Португальською виберіть англійську.' },
+		ar: { speak: 'أتحدث', learn: 'أريد أن أتعلم', de: 'الألمانية', en: 'الإنجليزية', inSpanish: 'الشرح بالإسبانية أو البرتغالية', change: 'تغيير اللغة أو الدورة', go: 'انتقال', cancel: 'إلغاء', all: 'كل الدورات', needSpanish: 'الإنجليزية تُشرح حاليًا بالإسبانية والبرتغالية. اختر Español أو Português.', needGerman: 'الإنجليزية تُشرح حاليًا بالإسبانية والبرتغالية. للغة أخرى، اختر الألمانية أولًا.', noGerman: 'الألمانية لا تُشرح بالبرتغالية بعد. بالبرتغالية، اختر الإنجليزية.' }
 	};
 	const w = $derived(WORDS[lang.current] ?? WORDS.en);
 	const courseName = (id: string) => (learning(id).code === 'en' ? w.en : w.de);
-	/** A course read in another language than mine says so. */
-	const courseNote = (id: string) => (courseLang(id) && courseLang(id) !== pickLang ? w.inSpanish : '');
+	/** A course not explained in my language says which ones it is. */
+	const courseNote = (id: string) => (courseLangs(id) && !courseIn(id, pickLang) ? w.inSpanish : '');
 	/** A course is on offer when it is explained in the marked language. */
-	const offered = (id: string) => !courseLang(id) || courseLang(id) === pickLang;
+	const offered = (id: string) => courseIn(id, pickLang);
 	/** A language is on offer when the marked course is explained in it. */
-	const spoken = (code: UiLang) => !courseLang(pickCourse) || courseLang(pickCourse) === code;
+	const spoken = (code: UiLang) => courseIn(pickCourse, code);
 
 	/** The course on screen: the page's own, else the one I am on. */
-	const here = $derived(onlyLang(page.url.pathname) ? courses.find((c) => courseLang(c.id))!.id : myCourses.active);
+	const here = $derived(englishPage(page.url.pathname) ? ENGLISH_COURSE : myCourses.active);
 
 	// What is marked but not yet gone to: null = as it is now.
 	let markedLang = $state<UiLang | null>(null);
@@ -67,8 +68,8 @@
 	const changed = $derived(pickLang !== lang.current || pickCourse !== here);
 	/** The marked pair exists: the course is explained in the marked language. */
 	const valid = $derived(offered(pickCourse));
-	/** The marked course is explained in one language only: that one is lit, the rest locked. */
-	const narrow = $derived(!!courseLang(pickCourse));
+	/** The marked course is explained in a few languages only: those are lit, the rest locked. */
+	const narrow = $derived(!!courseLangs(pickCourse));
 
 	// Said after a tap on a greyed language: what to pick first.
 	let hint = $state('');
@@ -86,7 +87,7 @@
 	/** Mark my language, if the marked course is explained in it; else say what to pick first. */
 	function speak(code: UiLang) {
 		if (!spoken(code)) {
-			hint = w.needGerman;
+			hint = courseLangs(pickCourse) ? w.needGerman : w.noGerman;
 			announce(hint);
 			return;
 		}
@@ -98,7 +99,7 @@
 	function learn(id: string) {
 		hint = '';
 		markedCourse = id;
-		if (!offered(id)) announce(w.needSpanish);
+		if (!offered(id)) announce(courseLangs(id) ? w.needSpanish : w.noGerman);
 	}
 
 	/** Go: the course first, then the language, then one move to the right page. */
@@ -121,9 +122,9 @@
 		// app). Only a change of language alone, on a page both languages have,
 		// keeps the reader on that page.
 		const bare = stripLang(path);
-		const home = courseLang(id) ? ENGLISH_HOME : '/';
-		const dest = langChanged && !courseChanged && !courseLang(id) && !onlyLang(path) ? bare : home;
-		const address = hasTwin(dest) || dest === ENGLISH_HOME ? addressIn(code, dest) : dest;
+		const home = courseLangs(id) ? ENGLISH_HOME : '/';
+		const dest = langChanged && !courseChanged ? bare : home;
+		const address = hasTwin(dest, code) ? addressIn(code, dest) : dest;
 		if (langChanged) {
 			const url = new URL(location.href);
 			url.searchParams.delete('lang');

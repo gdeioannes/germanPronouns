@@ -12,8 +12,8 @@
 	let { data } = $props();
 	// A second language: the title and each line's meaning through the level's
 	// overlay (A1–A2); the kind label from the interface strings.
-	const title = $derived(inLang(data.title, data.level));
-	const meaning = (en: string | undefined) => (en ? inLang(en, data.level) : en);
+	const title = $derived(inLang(data.title, data.level, data.courseId));
+	const meaning = (en: string | undefined) => (en ? inLang(en, data.level, data.courseId) : en);
 	// The workbook's kind labels (workbook.ts KIND_LABEL), listed so the key tool sees them.
 	void [tk('Dictation'), tk('Exercise'), tk('Grammar & words'), tk('Listening'), tk('Picture hunt'), tk('Reading'), tk('Speaking · conversation'), tk('Speaking · repeat'), tk('Text work'), tk('Vocabulary'), tk('Writing')];
 	let playing = $state<number | null>(null);

@@ -11,24 +11,31 @@
 				if (localStorage.getItem('calm_effects') === 'true')
 					document.documentElement.dataset.effects = 'calm';
 			} catch (e) {}
-			// A second language (Turkish, Arabic, Ukrainian, French, Spanish): the page is prerendered in
+			// A second language (Turkish, Arabic, Ukrainian, French, Spanish, Portuguese): the page is prerendered in
 			// English and switches right after hydration, so such a visitor's
 			// page stays hidden until then (never longer than 1.5 s). Arabic
 			// also turns the page right to left. Mirrors lang.svelte.ts pickLang.
 			try {
-				var L = ['en', 'tr', 'ar', 'uk', 'fr', 'es'];
+				var L = ['en', 'tr', 'ar', 'uk', 'fr', 'es', 'pt'];
+				// The English course's pages (/ingles, /course/en_cert_a1) are read in
+				// Spanish or Portuguese only; the rest in the German course's languages.
+				var EN = ['es', 'pt'];
+				var path = location.pathname.replace(/^\/(tr|ar|uk|fr|es|pt)(?=\/|$)/, '');
+				var english = /^\/(ingles|course\/en_cert_a1)(\/|$)/.test(path);
+				var offered = english ? EN : ['en', 'tr', 'ar', 'uk', 'fr', 'es'];
 				var q = new URLSearchParams(location.search).get('lang');
 				var s = localStorage.getItem('ui_lang');
-				// A /tr/, /ar/, /uk/, /fr/ or /es/ address names its language outright.
-				var pm = location.pathname.match(/^\/(tr|ar|uk|fr|es)(?=\/|$)/);
+				// A /tr/, /ar/, /uk/, /fr/, /es/ or /pt/ address names its language outright.
+				var pm = location.pathname.match(/^\/(tr|ar|uk|fr|es|pt)(?=\/|$)/);
 				var l = pm ? pm[1] : L.indexOf(q) >= 0 ? q : L.indexOf(s) >= 0 ? s : null;
 				if (!l) {
 					var bl = navigator.languages || [navigator.language];
 					for (var i = 0; i < bl.length && !l; i++) {
 						var c = String(bl[i]).slice(0, 2).toLowerCase();
-						if (L.indexOf(c) >= 0) l = c;
+						if (offered.indexOf(c) >= 0) l = c;
 					}
 				}
+				if (english && EN.indexOf(l) < 0) l = 'es';
 				if (l && l !== 'en') {
 					document.documentElement.dataset.uiLang = l;
 					document.documentElement.lang = l;

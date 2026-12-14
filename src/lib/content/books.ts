@@ -248,10 +248,12 @@ export const bookSlug = (book: BookEntry) => book.level.toLowerCase().replace('.
 /** Is this one of the twelve German books (the default course's)? */
 export const isGermanBook = (book: BookEntry) => !book.course || book.course === GERMAN_BOOK_COURSE;
 /**
- * The book's page: /books/a1-1 for a German book; an English book's is Spanish
- * only, at /es/ingles/libros/a1-1 (paths.ts onlyLang).
+ * The book's page: /books/a1-1 for a German book; an English book's lives in
+ * the English course's languages, /es/ingles/libros/a1-1 or (`l` 'pt')
+ * /pt/ingles/libros/a1-1 (paths.ts onlyLang).
  */
-export const bookPageHref = (book: BookEntry) => (isGermanBook(book) ? `/books/${bookSlug(book)}` : `/es${ENGLISH_BOOKS_PATH}/${bookSlug(book)}`);
+export const bookPageHref = (book: BookEntry, l: 'es' | 'pt' = 'es') =>
+	isGermanBook(book) ? `/books/${bookSlug(book)}` : `/${l}${ENGLISH_BOOKS_PATH}/${bookSlug(book)}`;
 /** The books of a course that are printed, i.e. have a PDF, a page and a place on the shelf. */
 export const printedBooksOf = (courseId: string = GERMAN_BOOK_COURSE): BookEntry[] => booksOf(courseId).filter((b) => courseId === GERMAN_BOOK_COURSE || b.mb > 0);
 /** The English book a downloader's `book` name ("English A1.1") stands for, or undefined. */

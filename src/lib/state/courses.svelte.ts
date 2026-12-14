@@ -10,13 +10,13 @@
 import { catalog, courseCard, courses } from '$lib/content';
 import { storage } from '$lib/services/storage';
 import { track } from '$lib/services/analytics';
-import { courseLang } from '$lib/domain/learning';
+import { courseIn } from '$lib/domain/learning';
 import { lang } from '$lib/i18n/lang.svelte';
 import { ENGLISH_COURSE, onlyLang, sharedPage } from '$lib/i18n/paths';
 import { tripFrom } from '$lib/state/returnTo.svelte';
 
-/** A course read in one language (English, in Spanish) exists for that language's readers. */
-const open = (id: string) => !courseLang(id) || courseLang(id) === lang.current;
+/** A course exists for the readers of the languages it is explained in (English: Spanish, Portuguese). */
+const open = (id: string) => courseIn(id, lang.current);
 
 const ACTIVE_KEY = 'active_course';
 const FOLLOWING_KEY = 'followed_courses';
@@ -27,9 +27,9 @@ class MyCourses {
 	loaded = $state(false);
 	#loading: Promise<void> | null = null;
 
-	/** The course the learner is on, among those their language has. */
+	/** The course the learner is on, among those their language has (Portuguese has only English). */
 	get active() {
-		return open(this.#picked) ? this.#picked : catalog.defaultCourseId;
+		return open(this.#picked) ? this.#picked : open(catalog.defaultCourseId) ? catalog.defaultCourseId : (this.list[0]?.id ?? catalog.defaultCourseId);
 	}
 	/** The courses this language has. */
 	get list() {
@@ -107,7 +107,7 @@ export { courses };
 /**
  * The visitor is a learner of the English course, wherever they are: on one
  * of its pages, or anywhere while it is their course. What is theirs alone
- * (signing in, in Spanish) follows them to pages that belong to no course.
+ * (signing in, in Spanish or Portuguese) follows them to pages that belong to no course.
  */
 export function englishLearner(pathname: string): boolean {
 	return !!onlyLang(pathname) || (myCourses.loaded && myCourses.active === ENGLISH_COURSE);

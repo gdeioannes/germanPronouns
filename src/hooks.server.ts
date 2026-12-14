@@ -13,7 +13,7 @@
 import { catalog, loadCourse } from '$lib/content';
 import { serverLang } from '$lib/i18n/lang.svelte';
 import { preloadLanguage } from '$lib/i18n/content.svelte';
-import { ENGLISH_COURSE, englishPages, localPages, onlyLang, pathLang, withLang } from '$lib/i18n/paths';
+import { ENGLISH_COURSE, englishPages, languagePages, localPages, onlyLang, pathLang, withLang, type PrefixLang } from '$lib/i18n/paths';
 import type { Handle } from '@sveltejs/kit';
 
 /** "/tr/course/…" → "tr"; anything without a known prefix → "en". */
@@ -21,22 +21,18 @@ export function langOf(pathname: string): string {
 	return pathLang(pathname) ?? 'en';
 }
 
-let twins: Promise<Set<string>> | null = null;
+let lists: Promise<{ german: string[]; english: string[] }> | null = null;
+const sets = new Map<PrefixLang, Set<string>>();
 
-/** The bare paths that have a Turkish and an Arabic twin. */
-function localSet(): Promise<Set<string>> {
-	twins ??= loadCourse(catalog.defaultCourseId).then((course) => new Set(localPages(course.id, course.quizzes)));
-	return twins;
-}
-
-let spanish: Promise<Set<string>> | null = null;
-
-/** In Spanish there is the English course as well. */
-function spanishSet(): Promise<Set<string>> {
-	spanish ??= Promise.all([localSet(), loadCourse(ENGLISH_COURSE)]).then(
-		([pages, english]) => new Set([...pages, ...englishPages(english.quizzes)])
-	);
-	return spanish;
+/** The bare paths that have a twin in `l` (the German course's and, in Spanish and Portuguese, the English course's). */
+async function twinsIn(l: PrefixLang): Promise<Set<string>> {
+	lists ??= Promise.all([loadCourse(catalog.defaultCourseId), loadCourse(ENGLISH_COURSE)]).then(([german, english]) => ({
+		german: localPages(german.id, german.quizzes),
+		english: englishPages(english.quizzes)
+	}));
+	const { german, english } = await lists;
+	if (!sets.has(l)) sets.set(l, new Set(languagePages(l, german, english)));
+	return sets.get(l)!;
 }
 
 /** Points every link at a page that exists in `l` at its prefixed address. */
@@ -47,12 +43,12 @@ export function localizeLinks(html: string, l: string, pages: Set<string>): stri
 }
 
 export const handle: Handle = async ({ event, resolve }) => {
-	// The English course's pages are Spanish at either address.
+	// The English course's pages are in their address's language (/pt/…), else Spanish.
 	const l = onlyLang(event.url.pathname) ?? pathLang(event.url.pathname);
 	// Pages are built one at a time, so the shared language state is this page's.
 	serverLang(l ?? 'en');
 	if (l) await preloadLanguage(l);
-	const pages = l === 'es' ? await spanishSet() : l ? await localSet() : null;
+	const pages = l ? await twinsIn(l) : null;
 	return resolve(event, {
 		transformPageChunk: ({ html }) => {
 			const out = html.replace('<html lang="%lang%"', l === 'ar' ? '<html lang="ar" dir="rtl"' : `<html lang="${l ?? 'en'}"`);

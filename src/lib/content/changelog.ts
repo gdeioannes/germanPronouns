@@ -41,6 +41,12 @@ export type ChangelogEntry = {
   course?: 'en_cert_a1' | 'all';
   /** A whole-site entry in Spanish, for the English course's page; without it the entry stays off that page. */
   es?: { title: string; items: string[]; link?: { href: string; label: string } };
+  /**
+   * An English-course or whole-site entry in Portuguese, for the English
+   * course's page as Portuguese readers see it; without it the entry stays
+   * off their page (they joined after the Spanish-only history).
+   */
+  pt?: { title: string; items: string[]; link?: { href: string; label: string }; banner?: { title: string; text: string } };
 };
 
 /** What the German course's page shows: everything but the English course's own releases. */
@@ -48,19 +54,22 @@ export const germanChangelog = (): ChangelogEntry[] => changelog.filter((e) => e
 
 /**
  * What the English course's page shows, in Spanish: its own releases, and
- * the whole site's that carry a Spanish text.
+ * the whole site's that carry a Spanish text. In Portuguese: every entry
+ * that carries a Portuguese text.
  */
-export function englishChangelog(): ChangelogEntry[] {
+export function englishChangelog(l: 'es' | 'pt' = 'es'): ChangelogEntry[] {
   const out: ChangelogEntry[] = [];
   for (const e of changelog) {
-    if (e.course === ENGLISH) out.push(e);
+    if (l === 'pt') {
+      if ((e.course === ENGLISH || e.course === 'all') && e.pt) out.push({ ...e, ...e.pt, banner: e.pt.banner });
+    } else if (e.course === ENGLISH) out.push(e);
     else if (e.course === 'all' && e.es) out.push({ ...e, title: e.es.title, items: e.es.items, link: e.es.link, banner: undefined });
   }
   return out;
 }
 
 /** The English course's newest release with a banner line: the notice at the top of its pages. */
-export const englishBannerRelease = (): ChangelogEntry | undefined => englishChangelog().find((e) => e.banner);
+export const englishBannerRelease = (l: 'es' | 'pt' = 'es'): ChangelogEntry | undefined => englishChangelog(l).find((e) => e.banner);
 
 /** The newest release that brought its own banner line, if any. */
 export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog().find((e) => e.banner);

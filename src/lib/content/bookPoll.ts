@@ -27,14 +27,17 @@ export interface PollBook {
 	year: number;
 	/** The free text the edition would be made from. */
 	source: { site: 'Project Gutenberg' | 'Wikisource'; href: string };
-	synopsis: Record<UiLang, string>;
+	synopsis: Record<NoteLang, string>;
 }
 
 const pg = (n: number) => ({ site: 'Project Gutenberg' as const, href: `https://www.gutenberg.org/ebooks/${n}` });
 const ws = (page: string) => ({ site: 'Wikisource' as const, href: `https://de.wikisource.org/wiki/${page.replaceAll(' ', '_')}` });
 
 /** The languages the notes can be in, in each language's own name. */
-export const NOTE_LANGS: { id: UiLang; name: string }[] = [
+/** The languages the synopses are written in (not Portuguese, which explains only the English course). */
+export type NoteLang = Exclude<UiLang, 'pt'>;
+
+export const NOTE_LANGS: { id: NoteLang; name: string }[] = [
 	{ id: 'en', name: 'English' },
 	{ id: 'es', name: 'Español' },
 	{ id: 'fr', name: 'Français' },

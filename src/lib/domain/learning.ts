@@ -1,4 +1,5 @@
-import { DEFAULT_COURSE, ENGLISH_COURSE } from '../i18n/paths';
+import { DEFAULT_COURSE, ENGLISH_COURSE, ENGLISH_LANGS, GERMAN_LANGS } from '../i18n/paths';
+import { lang } from '../i18n/lang.svelte';
 
 // What differs between the languages the site teaches, in one place: German
 // (the first course) and English. Components ask this instead of spelling
@@ -13,6 +14,8 @@ export interface Learning {
 	selfName: string;
 	/** Its Spanish name, lower case as Spanish writes it. */
 	nameEs: string;
+	/** Its Portuguese name, lower case as Portuguese writes it. */
+	namePt: string;
 	/** The articles a noun is learnt with. */
 	articles: readonly string[];
 	gender: Record<string, 'm' | 'f' | 'n'>;
@@ -50,6 +53,7 @@ const GERMAN: Learning = {
 	name: 'German',
 	selfName: 'Deutsch',
 	nameEs: 'alemán',
+	namePt: 'alemão',
 	articles: ['der', 'die', 'das'],
 	gender: { der: 'm', die: 'f', das: 'n' },
 	where: () => ['Wo ist', '?'],
@@ -59,13 +63,41 @@ const GERMAN: Learning = {
 	deck: { mixing: 'Dein Deck wird gemischt…', ready: 'Fertig!', kept: 'bleibt' }
 };
 
-// The English course is for Spanish speakers: what the learner reads about
-// it is Spanish.
+// The English course's hints, in Spanish and in Portuguese (its two languages).
+const ENGLISH_UI_ES: NonNullable<Learning['ui']> = {
+	chooseHint: 'elige la palabra en inglés entre cuatro.',
+	theWord: 'La palabra en inglés',
+	typeIt: 'Escribe la palabra en inglés y pulsa Enter.',
+	typeArticle: 'Escribe también a o an y pulsa Enter.',
+	huntHint: 'encuéntralo y elige a, an o some.',
+	huntFound: 'Encontrado. Ahora: ¿a, an o some?',
+	huntListen: '— solo oyes la palabra. Encuéntrala y escríbela con a, an o some.',
+	writeHere: 'Write here, in English…',
+	matchHint: 'une cada palabra en inglés con su significado.',
+	pairMix: 'Toca una palabra para oírla. Cuando estés listo, se mezcla la columna en inglés.'
+};
+
+const ENGLISH_UI_PT: NonNullable<Learning['ui']> = {
+	chooseHint: 'escolha a palavra em inglês entre quatro.',
+	theWord: 'A palavra em inglês',
+	typeIt: 'Escreva a palavra em inglês e aperte Enter.',
+	typeArticle: 'Escreva também a ou an e aperte Enter.',
+	huntHint: 'encontre e escolha a, an ou some.',
+	huntFound: 'Achou. Agora: a, an ou some?',
+	huntListen: '— você só ouve a palavra. Encontre e escreva com a, an ou some.',
+	writeHere: 'Write here, in English…',
+	matchHint: 'ligue cada palavra em inglês ao seu significado.',
+	pairMix: 'Toque numa palavra para ouvir. Quando estiver tudo pronto, a coluna em inglês se embaralha.'
+};
+
+// The English course is for Spanish and Portuguese speakers: what the learner
+// reads about it is in their language.
 const ENGLISH: Learning = {
 	code: 'en',
 	name: 'English',
 	selfName: 'English',
 	nameEs: 'inglés',
+	namePt: 'inglês',
 	// A picture-hunt noun is learnt with "a", "an" or, when it cannot be
 	// counted or comes in the plural, "some".
 	articles: ['a', 'an', 'some'],
@@ -75,17 +107,9 @@ const ENGLISH: Learning = {
 	right: 'That’s right!',
 	letters: [],
 	deck: { mixing: 'Shuffling your cards…', ready: 'Ready!', kept: 'stays' },
-	ui: {
-		chooseHint: 'elige la palabra en inglés entre cuatro.',
-		theWord: 'La palabra en inglés',
-		typeIt: 'Escribe la palabra en inglés y pulsa Enter.',
-		typeArticle: 'Escribe también a o an y pulsa Enter.',
-		huntHint: 'encuéntralo y elige a, an o some.',
-		huntFound: 'Encontrado. Ahora: ¿a, an o some?',
-		huntListen: '— solo oyes la palabra. Encuéntrala y escríbela con a, an o some.',
-		writeHere: 'Write here, in English…',
-		matchHint: 'une cada palabra en inglés con su significado.',
-		pairMix: 'Toca una palabra para oírla. Cuando estés listo, se mezcla la columna en inglés.'
+	// The reader's language: Portuguese for a Portuguese reader, else Spanish.
+	get ui() {
+		return lang.pt ? ENGLISH_UI_PT : ENGLISH_UI_ES;
 	}
 };
 
@@ -128,10 +152,19 @@ export function courseKey(base: string, courseId: string): string {
 	return courseId.startsWith('de_') ? base : `${base}_${courseId}`;
 }
 
-/** The English course: for Spanish speakers, so it shows in Spanish only. */
+/** The English course: for Spanish and Portuguese speakers, so it shows in those two only. */
 export { ENGLISH_COURSE };
 
-/** The interface language a course is taught in, when it has only one. */
-export function courseLang(courseId: string | null | undefined): 'es' | null {
-	return courseId === ENGLISH_COURSE ? 'es' : null;
+/**
+ * The interface languages a course is taught in, when it has a fixed set
+ * (the English course: Spanish, Portuguese); null for the German course,
+ * which is explained in English and the German course's languages.
+ */
+export function courseLangs(courseId: string | null | undefined): readonly string[] | null {
+	return courseId === ENGLISH_COURSE ? ENGLISH_LANGS : null;
+}
+
+/** Whether a course is explained in `l` (the German course: English and GERMAN_LANGS). */
+export function courseIn(courseId: string, l: string): boolean {
+	return (courseLangs(courseId) ?? ['en', ...GERMAN_LANGS]).includes(l);
 }

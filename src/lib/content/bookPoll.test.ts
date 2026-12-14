@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NOTE_LANGS, POLL_BOOKS, POLL_LEVELS } from './bookPoll';
+import { NOTE_LANGS, POLL_BOOKS, POLL_LEVELS, type NoteLang } from './bookPoll';
 import { publicDomainCutoff } from './literature';
 import { UI_LANGS } from '$lib/i18n/lang.svelte';
 import { existsSync } from 'node:fs';
@@ -29,10 +29,12 @@ describe('literature poll', () => {
 		}
 	});
 
+	// Every site language but Portuguese, which explains only the English course.
+	const NOTE_UI_LANGS = UI_LANGS.filter((l): l is NoteLang => l !== 'pt');
 	it('has a synopsis in every site language', () => {
-		expect(NOTE_LANGS.map((l) => l.id).sort()).toEqual([...UI_LANGS].sort());
+		expect(NOTE_LANGS.map((l) => l.id).sort()).toEqual([...NOTE_UI_LANGS].sort());
 		for (const b of POLL_BOOKS) {
-			for (const l of UI_LANGS) {
+			for (const l of NOTE_UI_LANGS) {
 				const text = b.synopsis[l];
 				expect(text?.length, `${b.id} ${l}`).toBeGreaterThan(40);
 				expect(text.length, `${b.id} ${l}`).toBeLessThan(320);

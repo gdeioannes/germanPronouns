@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { tes } from '$lib/i18n/tes';
 	import { t } from '$lib/i18n/t';
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
@@ -26,7 +27,7 @@
 	const taught = $derived(learning(course.id).name);
 	const levelBook = $derived(taught === 'German' ? BOOKS.find((b) => b.level === level) : printedBooksOf(course.id).find((b) => b.level === level));
 	// The syllabus card through the level's Turkish overlay (text map).
-	const module = $derived(inLang(data.module, data.level));
+	const module = $derived(inLang(data.module, data.level, course.id));
 	// Turkish and Arabic search wording (null in English).
 	const localSeo = $derived(localLevelSeo(module?.title ?? topicOf(title), level, module?.canDo, quizzes.length, course.id));
 
@@ -60,7 +61,7 @@
 		)}
 	path="/course/{course.id}/level/{level}"
 	image={shareImage('level', level, course.id)}
-	imageAlt="{taught === 'English' ? 'Inglés' : taught} {level}: {module?.title ?? title}"
+	imageAlt="{taught === 'English' ? tes('Inglés') : taught} {level}: {module?.title ?? title}"
 	jsonLd={[
 		breadcrumbLd([
 			{ name: 'Home', path: '/' },

@@ -9,7 +9,8 @@
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import { englishHere, myCourses } from '$lib/state/courses.svelte';
-	import { ENGLISH_COURSE, onlyLang } from '$lib/i18n/paths';
+	import { ENGLISH_BOOKS_PATH, ENGLISH_COURSE, ENGLISH_HOME, ENGLISH_NEWS_PATH, onlyLang } from '$lib/i18n/paths';
+	import { enHref, tes } from '$lib/i18n/tes';
 	import InstaCard from '$lib/components/InstaCard.svelte';
 
 	// The course and its version come from the root layout's
@@ -18,7 +19,7 @@
 	const site = $derived(page.data.site);
 	// The course the learner is on (state/courses); the default one until that is read.
 	const courseHref = $derived(
-		onlyLang(page.url.pathname) ? `/es/course/${ENGLISH_COURSE}` : myCourses.loaded && myCourses.list.length > 1 ? myCourses.href : (site?.courseHref ?? '/')
+		onlyLang(page.url.pathname) ? enHref(`/course/${ENGLISH_COURSE}`) : myCourses.loaded && myCourses.list.length > 1 ? myCourses.href : (site?.courseHref ?? '/')
 	);
 	const version = $derived(site?.version);
 	/** On the English course the German course's sections (its library, games, newsletter, Instagram) are left out. */
@@ -68,7 +69,7 @@
 		<div class="group">
 			<h2>{t('Learn')}</h2>
 			<a href={courseHref}>{t('The course')}</a>
-			{#if lang.es && !english}<a href="/es/ingles">Curso de inglés</a>{/if}
+			{#if lang.es && !english}<a href={enHref(ENGLISH_HOME)}>{tes('Curso de inglés')}</a>{/if}
 			{#if !english}<a href="/level-check">{t('Your level')}</a>{/if}
 			{#if !lang.limited}
 				<a href="/words">Word library</a>
@@ -79,7 +80,7 @@
 		</div>
 		<div class="group">
 			<h2>{t('Read')}</h2>
-			<a href={english ? '/es/ingles/libros' : '/books'}>{t('The books')}</a>
+			<a href={english ? enHref(ENGLISH_BOOKS_PATH) : '/books'}>{t('The books')}</a>
 			{#if !lang.limited}
 				<a href="/literature">Literature</a>
 				<a href="/charts">Grammar charts</a>
@@ -103,10 +104,10 @@
 				<a href="/changelog">What's new</a>
 				<a href="/forum">Forum</a>
 			{/if}
-			<!-- The English course's own two, in Spanish: what changed, and its room of the forum. -->
+			<!-- The English course's own two, in Spanish or Portuguese: what changed, and its room of the forum. -->
 			{#if english}
-				<a href="/es/ingles/novedades">Novedades</a>
-				<a href="/forum">Foro</a>
+				<a href={enHref(ENGLISH_NEWS_PATH)}>{tes('Novedades')}</a>
+				<a href="/forum">{tes('Foro')}</a>
 			{/if}
 			<a href="/newsletter">{t('Newsletter')}</a>
 			<a href="/contact">{t('Contact')}</a>

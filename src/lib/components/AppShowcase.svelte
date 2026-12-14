@@ -27,7 +27,7 @@
 	import BookChip, { BOOK_CHIP, type BookChipData } from '$lib/components/quiz/BookChip.svelte';
 	import { setContext } from 'svelte';
 	import { t } from '$lib/i18n/t';
-	import { withLang } from '$lib/i18n/paths';
+	import { englishReader, withLang } from '$lib/i18n/paths';
 	import SpeakButton from '$lib/components/SpeakButton.svelte';
 	import SayIt from '$lib/components/SayIt.svelte';
 	import CourseFlag from '$lib/components/CourseFlag.svelte';
@@ -107,6 +107,27 @@
 			notQuite: 'Casi.',
 			listen: 'Escuchar',
 			start: 'Empezar'
+		},
+		pt: {
+			kicker: 'O app',
+			title: 'Cinco minutos, quando você tiver.',
+			lede: 'No navegador, em qualquer celular ou computador. Sem cadastro, sem instalar nada e sem pagar.',
+			show: 'Mostrar',
+			details: [
+				['Ele diz o porquê', 'Errou? Uma frase logo abaixo explica por quê. Experimente no celular.'],
+				['Cada exercício conhece sua página', 'A etiqueta do livro em cada exercício abre a página impressa no bloco exato que ele pratica. Toque nela no celular.'],
+				['Ouro no app, um visto no livro', 'Cada página do livro tem a lista dos seus exercícios no app. Ganhe ouro neles e marque a página no papel.'],
+				['Cada frase com áudio', 'Vozes naturais leem cada frase, quantas vezes você quiser. Depois você fala e vê quais palavras saíram certas.']
+			],
+			onPage: 'Isto está na página:',
+			quizNote: 'Um exercício de verdade. Escolha uma resposta.',
+			sayNote: 'Aperte o play e depois fale você.',
+			next: 'Próximo',
+			why: 'Por quê',
+			right: 'Certo!',
+			notQuite: 'Quase.',
+			listen: 'Ouvir',
+			start: 'Começar'
 		},
 		fr: {
 			kicker: 'L’appli',
@@ -232,8 +253,8 @@
 		picked = undefined;
 	});
 
-	/** The English course's book opens in Spanish, the German one in the reader's language. */
-	const bookHref = (href: string) => (sample === 'en' ? `/es${href}` : withLang(view === 'en' ? null : view, href));
+	/** The English course's book opens in Spanish or Portuguese, the German one in the reader's language (English for Portuguese). */
+	const bookHref = (href: string) => (sample === 'en' ? withLang(englishReader(view), href) : withLang(view === 'en' || view === 'pt' ? null : view, href));
 
 	// The real book tag of the exercises ("Book · ch. 1"), fed with this item's place.
 	// A tap opens the book in a new tab, so this page stays where it is.

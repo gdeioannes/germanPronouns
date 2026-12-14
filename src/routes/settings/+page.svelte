@@ -26,7 +26,7 @@
 	import type { PopulatedCourse } from '$lib/content/types';
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { t } from '$lib/i18n/t';
-	import { LANG_OPTIONS } from '$lib/i18n/languages';
+	import { GERMAN_LANG_OPTIONS as LANG_OPTIONS } from '$lib/i18n/languages';
 	import { learning } from '$lib/domain/learning';
 	import { ENGLISH_COURSE, addressIn, pathLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
@@ -518,7 +518,7 @@
 		<p class="lede">
 			{t('Clears every score, streak and medal in this browser. This cannot be undone.')}
 			{#if myCourses.loaded && myCourses.list.length > 1}
-				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : learning(myCourses.active).name })}
+				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : lang.pt ? learning(myCourses.active).namePt : learning(myCourses.active).name })}
 			{/if}
 		</p>
 		{#if confirmingReset}

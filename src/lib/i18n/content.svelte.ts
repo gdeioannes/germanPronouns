@@ -3,6 +3,11 @@
 // tool/turkish/build.mjs --lang <tr|ar>):
 //
 //   assets/content/<tr|ar>/de_cert_a1/a1_1.json
+//
+// The English course works the same way with Spanish as its source: its
+// Portuguese is assets/content/pt/en_cert_a1/<level>.json (tool/english/
+// overlay tools), pairs of [Spanish, Portuguese]. Every function below takes
+// the course (default: the German one); an exercise says its own by its id.
 //   { quizzes:  { <quiz id>: { <path>: [English, translation] } },
 //     chapters: { <chapter id>: { <path>: [English, translation] } },
 //     front:    { <path>: [English, translation] },
@@ -18,6 +23,8 @@
 import { lang, type LocalLang } from './lang.svelte';
 import { LOCAL_LEVELS, levelTranslated } from './available';
 import { arabicContent } from './bidi';
+import { DEFAULT_COURSE, ENGLISH_COURSE, GERMAN_LANGS } from './paths';
+import { progressCourse } from '$lib/domain/learning';
 
 type Pairs = Record<string, [string, string]>;
 interface Overlay {
@@ -27,11 +34,18 @@ interface Overlay {
 	text: Record<string, string>;
 }
 
-const files = import.meta.glob<{ default: Overlay }>(['$content/tr/de_cert_a1/*.json', '$content/ar/de_cert_a1/*.json', '$content/uk/de_cert_a1/*.json', '$content/fr/de_cert_a1/*.json', '$content/es/de_cert_a1/*.json']);
+const files = import.meta.glob<{ default: Overlay }>([
+	'$content/tr/de_cert_a1/*.json',
+	'$content/ar/de_cert_a1/*.json',
+	'$content/uk/de_cert_a1/*.json',
+	'$content/fr/de_cert_a1/*.json',
+	'$content/es/de_cert_a1/*.json',
+	'$content/pt/en_cert_a1/*.json'
+]);
 
-/** "<lang>/<level id>" of every overlay that exists ("fr/b1_1"). */
+/** "<lang>/<course>/<level id>" of every overlay that exists ("fr/de_cert_a1/b1_1"). */
 const available = new Set(
-	Object.keys(files).map((p) => p.match(/\/(\w\w)\/de_cert_a1\/(\w+)\.json$/)?.slice(1, 3).join('/') ?? '')
+	Object.keys(files).map((p) => p.match(/\/(\w\w)\/(\w+_cert_a1)\/(\w+)\.json$/)?.slice(1, 4).join('/') ?? '')
 );
 
 /**
@@ -39,9 +53,9 @@ const available = new Set(
  * from B1 a language that translated the English-button layer (French): the
  * explanations stay German, the button shows French instead of English.
  */
-function overlaid(level: string | null | undefined): level is string {
+function overlaid(level: string | null | undefined, course = DEFAULT_COURSE): level is string {
 	const l = lang.local;
-	return !!l && !!level && available.has(key(l, level));
+	return !!l && !!level && available.has(key(l, level, course));
 }
 
 /** From B1: the English button opens the learner's language, not English. */
@@ -56,7 +70,7 @@ export function explainedInLang(level: string | null | undefined): boolean {
  */
 export function levelExplainedIn(l: string, level: string | null | undefined): boolean {
 	if (l === 'en' || !level) return true;
-	return available.has(`${l}/${levelId(level)}`);
+	return available.has(`${l}/${DEFAULT_COURSE}/${levelId(level)}`);
 }
 
 /** The learner's language explains every level, A1 to C2 (French, Ukrainian, Spanish). */
@@ -70,12 +84,12 @@ const pending = new Set<string>();
 
 export const levelId = (level: string) => level.toLowerCase().replace('.', '_');
 
-const key = (l: LocalLang, level: string) => `${l}/${levelId(level)}`;
+const key = (l: LocalLang, level: string, course = DEFAULT_COURSE) => `${l}/${course}/${levelId(level)}`;
 
-async function load(l: LocalLang, level: string) {
-	const k = key(l, level);
+async function load(l: LocalLang, level: string, course = DEFAULT_COURSE) {
+	const k = key(l, level, course);
 	if (maps[k] || pending.has(k)) return;
-	const path = Object.keys(files).find((p) => p.endsWith(`/${l}/de_cert_a1/${levelId(level)}.json`));
+	const path = Object.keys(files).find((p) => p.endsWith(`/${l}/${course}/${levelId(level)}.json`));
 	if (!path) return;
 	pending.add(k);
 	try {
@@ -99,16 +113,16 @@ function isolated(o: Overlay): Overlay {
 }
 
 /** Fetches a level's overlay ahead of time (await it before rendering where a flash matters). */
-export function loadOverlay(level: string | null | undefined): Promise<void> {
+export function loadOverlay(level: string | null | undefined, course = DEFAULT_COURSE): Promise<void> {
 	const l = lang.local;
-	if (!l || !overlaid(level)) return Promise.resolve();
-	return load(l, level);
+	if (!l || !overlaid(level, course)) return Promise.resolve();
+	return load(l, level, course);
 }
 
 /** True while a second language is on and this level's overlay is still on its way. */
-export function overlayPending(level: string | null | undefined): boolean {
+export function overlayPending(level: string | null | undefined, course = DEFAULT_COURSE): boolean {
 	const l = lang.local;
-	return !!l && overlaid(level) && !maps[key(l, level)];
+	return !!l && overlaid(level, course) && !maps[key(l, level, course)];
 }
 
 /**
@@ -149,17 +163,17 @@ export function translateDeep<T>(value: T, map: Record<string, string>, only?: S
  * Content in the learner's language. In English, or for a level with no
  * Turkish, it is returned as is. Reactive: call it inside $derived.
  */
-export function inLang<T>(value: T, level: string | null | undefined): T {
-	if (!lang.limited || !overlaid(level)) return value;
-	const overlay = overlayFor(level);
+export function inLang<T>(value: T, level: string | null | undefined, course = DEFAULT_COURSE): T {
+	if (!lang.limited || !overlaid(level, course)) return value;
+	const overlay = overlayFor(level, course);
 	return overlay ? translateDeep(value, overlay.text) : value;
 }
 
-function overlayFor(level: string): Overlay | null {
+function overlayFor(level: string, course = DEFAULT_COURSE): Overlay | null {
 	const l = lang.local;
 	if (!l) return null;
-	const map = maps[key(l, level)];
-	if (!map) void load(l, level);
+	const map = maps[key(l, level, course)];
+	if (!map) void load(l, level, course);
 	return map ?? null;
 }
 
@@ -199,30 +213,31 @@ export function localize<T>(value: T, pairs: Pairs | undefined, text: Record<str
 /** One exercise in the learner's language: exact by path, then the level's text map. */
 export function inLangQuiz<T extends { id: string; level?: string | null }>(quiz: T): T {
 	const level = quiz.level;
-	if (!lang.limited || !overlaid(level)) return quiz;
-	const overlay = overlayFor(level);
+	const course = progressCourse(quiz.id);
+	if (!lang.limited || !overlaid(level, course)) return quiz;
+	const overlay = overlayFor(level, course);
 	if (!overlay) return quiz;
 	return localize(quiz, overlay.quizzes[quiz.id], overlay.text);
 }
 
 /** One book chapter (Book v2) in the learner's language. */
-export function inLangChapter<T extends { id: string }>(chapter: T, level: string): T {
-	if (!lang.limited || !overlaid(level)) return chapter;
-	const overlay = overlayFor(level);
+export function inLangChapter<T extends { id: string }>(chapter: T, level: string, course = DEFAULT_COURSE): T {
+	if (!lang.limited || !overlaid(level, course)) return chapter;
+	const overlay = overlayFor(level, course);
 	if (!overlay) return chapter;
 	return localize(chapter, overlay.chapters[chapter.id], overlay.text);
 }
 
 /** A book's own lines outside its chapters (title page, front matter). */
-export function inLangBookFront<T>(book: T, level: string): T {
-	if (!lang.limited || !overlaid(level)) return book;
-	const overlay = overlayFor(level);
+export function inLangBookFront<T>(book: T, level: string, course = DEFAULT_COURSE): T {
+	if (!lang.limited || !overlaid(level, course)) return book;
+	const overlay = overlayFor(level, course);
 	return overlay ? applyPairs(book, overlay.front) : book;
 }
 
 /** One string, for places that hold a single English line (a title, a label). */
-export function inLangText(s: string, level: string | null | undefined): string {
-	return inLang(s, level);
+export function inLangText(s: string, level: string | null | undefined, course = DEFAULT_COURSE): string {
+	return inLang(s, level, course);
 }
 
 // ── Tap-a-word glosses ────────────────────────────────────
@@ -266,5 +281,8 @@ export function localGloss(de: string, pos: string): string | null {
  * and /ar/ pages (hooks.server.ts), so their HTML is translated throughout.
  */
 export async function preloadLanguage(l: LocalLang): Promise<void> {
-	await Promise.all([...LOCAL_LEVELS.map((level) => load(l, level)), loadGlossary(l)]);
+	// The English course's levels, for a language that has its overlays (Portuguese).
+	const english = [...available].filter((k) => k.startsWith(`${l}/${ENGLISH_COURSE}/`)).map((k) => k.split('/')[2].toUpperCase().replace('_', '.'));
+	const german = (GERMAN_LANGS as readonly string[]).includes(l) ? [...LOCAL_LEVELS.map((level) => load(l, level)), loadGlossary(l)] : [];
+	await Promise.all([...german, ...english.map((level) => load(l, level, ENGLISH_COURSE))]);
 }

@@ -5,13 +5,15 @@
 import type { Quiz, QuizType } from '$lib/content/types';
 import { lang, type LocalLang } from '$lib/i18n/lang.svelte';
 import { learning } from '$lib/domain/learning';
+import { tesk } from '$lib/i18n/tes';
 
 export const SITE_URL = 'https://languagequiz.org';
 export const SITE_NAME = 'Language Quiz';
 export const DEFAULT_IMAGE = `${SITE_URL}/og/default.png`;
 /** The English course's own card (Spanish), for its home and course pages. */
 export const ENGLISH_IMAGE = `${SITE_URL}/og/default-en.png`;
-export const ENGLISH_IMAGE_ALT = 'Language Quiz: aprende inglés gratis, A1 a B1, con audio';
+/** Spanish; shown through tes() (Portuguese for a Portuguese reader). */
+export const ENGLISH_IMAGE_ALT = tesk('Language Quiz: aprende inglés gratis, A1 a B1, con audio');
 export const DEFAULT_IMAGE_ALT =
 	'Language Quiz - learn German free, A1 to C2, with audio';
 
@@ -26,7 +28,8 @@ export const LOCALES: Record<string, { ogLocale: string }> = {
 	ar: { ogLocale: 'ar_AR' },
 	uk: { ogLocale: 'uk_UA' },
 	fr: { ogLocale: 'fr_FR' },
-	es: { ogLocale: 'es_ES' }
+	es: { ogLocale: 'es_ES' },
+	pt: { ogLocale: 'pt_BR' }
 };
 
 /** One translated twin of a page, for its hreflang link. */
@@ -114,7 +117,7 @@ const RESOURCE_TYPE: Record<QuizType, string> = {
  * Each kind already names German, so a title reads "<topic> – <kind> A1".
  */
 const LOCAL_SEO: Record<
-	LocalLang,
+	Exclude<LocalLang, 'pt'>,
 	{ kind: Record<QuizType, string>; german: string; free: string; level: string; levelLine: (level: string, n: number) => string }
 > = {
 	tr: {
@@ -204,8 +207,8 @@ const LOCAL_SEO: Record<
 	}
 };
 
-/** The same words for the English course, which is read in Spanish only. */
-const ENGLISH_SEO: (typeof LOCAL_SEO)[LocalLang] = {
+/** The same words for the English course, which is read in Spanish and Portuguese. */
+const ENGLISH_SEO_ES: (typeof LOCAL_SEO)['es'] = {
 	kind: {
 		fillBlank: 'gramática inglesa: explicación y ejercicios',
 		reading: 'ejercicio de comprensión lectora en inglés',
@@ -223,8 +226,27 @@ const ENGLISH_SEO: (typeof LOCAL_SEO)[LocalLang] = {
 	levelLine: (level, n) => `${n} ejercicios gratis de inglés ${level}, explicados en español, cada frase con audio.`
 };
 
+const ENGLISH_SEO_PT: (typeof LOCAL_SEO)['es'] = {
+	kind: {
+		fillBlank: 'gramática inglesa: explicação e exercícios',
+		reading: 'exercício de leitura em inglês',
+		listening: 'exercício de compreensão auditiva em inglês',
+		dictation: 'ditado em inglês',
+		speakRepeat: 'exercício de pronúncia em inglês',
+		speaking: 'exercício de conversação em inglês',
+		writing: 'exercício de redação em inglês',
+		vocabulary: 'flashcards de vocabulário em inglês',
+		suchbild: 'jogo de vocabulário em inglês com imagens'
+	},
+	german: 'inglês',
+	free: 'Explicado em português, com regras, exemplos e áudio, grátis.',
+	level: 'inglês: explicações e exercícios',
+	levelLine: (level, n) => `${n} exercícios grátis de inglês ${level}, explicados em português, cada frase com áudio.`
+};
+
 /** The words for this page's course in the reader's language. */
-const localWords = (l: LocalLang, id: string) => (learning(id).code === 'en' ? ENGLISH_SEO : LOCAL_SEO[l]);
+const localWords = (l: LocalLang, id: string) =>
+	learning(id).code === 'en' ? (l === 'pt' ? ENGLISH_SEO_PT : ENGLISH_SEO_ES) : LOCAL_SEO[l === 'pt' ? 'es' : l];
 
 /** "A1: " — French puts a narrow no-break space (U+202F) before the colon and semicolon, as fr.ts does. */
 function levelLead(level: string, l: LocalLang | null): string {

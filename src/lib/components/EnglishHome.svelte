@@ -1,8 +1,9 @@
 <script lang="ts">
 	// The front page for a Spanish speaker learning English: the shared hero
 	// carousel (HeroCarousel, this course's slides), the four levels, three exercises to try. Shown on / once the
-	// English course is picked there, and always at /es/ingles (the page search
-	// finds). Written in Spanish: the course is read in Spanish only.
+	// English course is picked there, and always at /es/ingles and /pt/ingles (the
+	// pages search finds). Written in Spanish, shown in Portuguese through tes().
+	import { enHref, enLang, tes } from '$lib/i18n/tes';
 	import Icon from '$lib/icons/Icon.svelte';
 	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
 	import { ENGLISH_COURSE, ENGLISH_LEVELS, ENGLISH_TRY } from '$lib/content/englishHome';
@@ -15,19 +16,27 @@
 
 	let { returning = false, counts = {} }: { returning?: boolean; counts?: Record<string, number> } = $props();
 
-	const home = `/es/course/${ENGLISH_COURSE}`;
+	const home = $derived(enHref(`/course/${ENGLISH_COURSE}`));
 	// The printed books of this course (read here, printed from this page): a level is listed once its book file exists.
 	// Shown once it is printed (its size is known); the first one is the offer above the shelf.
 	const books = booksOf(ENGLISH_COURSE).filter((b) => b.mb > 0);
 	const first = books[0];
 	const read = (level: string) => `${home}/book2/${level}`;
-	// The four classic traps, as a tap-to-try sample of how the lessons teach.
-	const TRAPS = [
+	// The four classic traps, as a tap-to-try sample of how the lessons teach:
+	// the ones the reader's own language sets.
+	const TRAPS_ES = [
 		{ es: 'Es importante.', opts: ['Is important.', "It's important."], ok: 1, why: 'En inglés la frase siempre lleva sujeto. Si no hay nadie, pones it.' },
 		{ es: 'Ella trabaja en un hotel.', opts: ['She works in a hotel.', 'She work in a hotel.'], ok: 0, why: 'Con he, she e it, el verbo lleva -s.' },
 		{ es: 'María y su hermano', opts: ['María and his brother', 'María and her brother'], ok: 1, why: 'El hermano es de ella: her. His sería de él.' },
 		{ es: 'Actualmente vivo en Lima.', opts: ['I currently live in Lima.', 'I actually live in Lima.'], ok: 0, why: 'Actually es «en realidad». «Actualmente» se dice currently o now.' }
 	];
+	const TRAPS_PT = [
+		{ es: 'É importante.', opts: ['Is important.', "It's important."], ok: 1, why: 'Em inglês a frase sempre tem sujeito. Se não há ninguém, você usa it.' },
+		{ es: 'Ela trabalha num hotel.', opts: ['She works in a hotel.', 'She work in a hotel.'], ok: 0, why: 'Com he, she e it, o verbo ganha -s.' },
+		{ es: 'Maria e o irmão dela', opts: ['Maria and his brother', 'Maria and her brother'], ok: 1, why: 'O irmão é dela: her. His seria dele.' },
+		{ es: 'Atualmente moro em Recife.', opts: ['I currently live in Recife.', 'I actually live in Recife.'], ok: 0, why: 'Actually quer dizer “na verdade”. “Atualmente” é currently ou now.' }
+	];
+	const TRAPS = $derived(enLang() === 'pt' ? TRAPS_PT : TRAPS_ES);
 	let picked = $state<(number | undefined)[]>([]);
 	// A level card opens the card deck dealing that level (the same choice as
 	// the deck's own level picker), not the level's exercise list.
@@ -44,14 +53,14 @@
 	};
 </script>
 
-<main lang="es">
+<main lang={enLang()}>
 <!-- The same hero as the German front page: the shared carousel with this course's slides. -->
 <HeroCarousel course={ENGLISH_COURSE} startHref={home} {returning} />
 
 <div class="body">
 	<section aria-labelledby="en-levels">
-		<h2 id="en-levels">Cuatro niveles, todos abiertos</h2>
-		<p class="level-test">¿Ya sabes algo de inglés? <a href="/es/ingles/nivel">Haz la prueba de nivel</a>: unos diez minutos, y el curso empieza donde te toca.</p>
+		<h2 id="en-levels">{tes('Seis niveles, todos abiertos')}</h2>
+		<p class="level-test">{tes('¿Ya sabes algo de inglés?')} <a href={enHref('/ingles/nivel')}>{tes('Haz la prueba de nivel')}</a>{tes(': unos diez minutos, y el curso empieza donde te toca.')}</p>
 		<ol class="levels">
 			{#each ENGLISH_LEVELS as l (l.level)}
 				<li>
@@ -60,8 +69,8 @@
 						<span class="text">
 							<span class="lv tnum">{l.level}</span>
 							<strong lang="en">{l.name}</strong>
-							<span class="line">{l.line}</span>
-							{#if counts[l.level]}<small class="tnum">{counts[l.level]} ejercicios</small>{/if}
+							<span class="line">{tes(l.line)}</span>
+							{#if counts[l.level]}<small class="tnum">{tes('{n} ejercicios', { n: counts[l.level] })}</small>{/if}
 						</span>
 					</a>
 				</li>
@@ -70,8 +79,8 @@
 	</section>
 
 	<section aria-labelledby="en-how" class="traps-wrap">
-		<h2 id="en-how">Lo que el español te hace decir</h2>
-		<p class="traps-intro">Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.</p>
+		<h2 id="en-how">{tes('Lo que el español te hace decir')}</h2>
+		<p class="traps-intro">{tes('Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.')}</p>
 		<ol class="traps">
 			{#each TRAPS as t, i (t.es)}
 				{@const p = picked[i]}
@@ -92,11 +101,11 @@
 							</button>
 						{/each}
 					</div>
-					<p class="why" aria-live="polite">{#if p !== undefined}<strong>{p === t.ok ? '¡Bien!' : 'Casi.'}</strong> {t.why}{/if}</p>
+					<p class="why" aria-live="polite">{#if p !== undefined}<strong>{p === t.ok ? tes('¡Bien!') : tes('Casi.')}</strong> {t.why}{/if}</p>
 				</li>
 			{/each}
 		</ol>
-		<p class="traps-foot">Así empieza cada lección: por donde el español te hace tropezar. Y cada frase tiene voz, para oírla y repetirla.</p>
+		<p class="traps-foot">{tes('Así empieza cada lección: por donde el español te hace tropezar. Y cada frase tiene voz, para oírla y repetirla.')}</p>
 	</section>
 
 	<!-- The books: the same offer card and shelf as the German home page. -->
@@ -106,33 +115,33 @@
 				<img src={bookCover(first, 'es')} alt="" width="640" height="905" loading="lazy" />
 			</a>
 			<div class="book-copy">
-				<p class="kicker">Nuevo · el libro · PDF gratis</p>
+				<p class="kicker">{tes('Nuevo · el libro · PDF gratis')}</p>
 				<h2 id="en-book-title" lang="en">English {first.level} · {first.sub}</h2>
 				<p>
-					Doce capítulos, cada uno en un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. Un código en cada página abre ese capítulo en la app: revisa tus respuestas, aprende las palabras con tarjetas y escucha los textos. {bookPages(first)} páginas.
+					{tes('Doce capítulos, cada uno en un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. Un código en cada página abre ese capítulo en la app: revisa tus respuestas, aprende las palabras con tarjetas y escucha los textos. {n} páginas.', { n: bookPages(first) })}
 				</p>
 				<a class="primary" href={bookPdf(first, 'es')} download onclick={(e) => download(e, first.level, bookPdf(first, 'es'))}>
-					<Icon name="download" size="1.05em" /> Descargar el PDF · {bookMb(first, 'es')} MB
+					<Icon name="download" size="1.05em" /> {tes('Descargar el PDF · {mb} MB', { mb: bookMb(first, 'es') })}
 				</a>
-				<a class="book-preview" href={read(first.level)}>Míralo por dentro primero</a>
+				<a class="book-preview" href={read(first.level)}>{tes('Míralo por dentro primero')}</a>
 			</div>
 		</section>
 		{#if books.length > 1}
 		<section class="book-shelf" aria-labelledby="en-shelf-title">
-			<h2 id="en-shelf-title">Los libros, del A1.1 al A2.2</h2>
-			<p>Cada uno tiene doce lugares nuevos, doce historias y documentos reales en inglés. Todos gratis.</p>
+			<h2 id="en-shelf-title">{tes('Los libros, del A1.1 al A2.2')}</h2>
+			<p>{tes('Cada uno tiene doce lugares nuevos, doce historias y documentos reales en inglés. Todos gratis.')}</p>
 			<ul>
 				{#each books as book (book.level)}
 					<li>
 						<a class="shelf-pic" href={read(book.level)} tabindex="-1" aria-hidden="true">
 							<img src={bookCover(book, 'es')} alt="" width="640" height="905" loading="lazy" />
 						</a>
-						<a class="shelf-title" href={bookPageHref(book)}><strong lang="en">English {book.level}</strong></a>
+						<a class="shelf-title" href={bookPageHref(book, enLang())}><strong lang="en">English {book.level}</strong></a>
 						<span class="shelf-sub" lang="en">{book.sub}</span>
 						<a class="shelf-link" href={bookPdf(book, 'es')} download onclick={(e) => download(e, book.level, bookPdf(book, 'es'))}>
 							<Icon name="download" size="1em" /> PDF · {bookMb(book, 'es')} MB
 						</a>
-						<a class="shelf-link" href={read(book.level)}>Míralo por dentro</a>
+						<a class="shelf-link" href={read(book.level)}>{tes('Míralo por dentro')}</a>
 					</li>
 				{/each}
 			</ul>
@@ -142,13 +151,13 @@
 
 	{#if ENGLISH_TRY.length}
 		<section aria-labelledby="en-try">
-			<h2 id="en-try">Prueba uno ahora</h2>
+			<h2 id="en-try">{tes('Prueba uno ahora')}</h2>
 			<ul class="try">
 				{#each ENGLISH_TRY as x (x.id)}
 					<li>
 						<a href="{home}/quiz/{x.id}">
 							<strong lang="en">{x.name}</strong>
-							<span>{x.line}</span>
+							<span>{tes(x.line)}</span>
 							<Icon name="arrowRight" size="1em" />
 						</a>
 					</li>
@@ -158,9 +167,9 @@
 	{/if}
 
 	<section class="closing">
-		<h2>¿Listo?</h2>
-		<p>Sin cuenta, sin descargas y sin pagar nada.</p>
-		<a class="btn" href={home}>{returning ? 'Seguir aprendiendo' : 'Empezar a aprender inglés'} <Icon name="arrowRight" size="1em" /></a>
+		<h2>{tes('¿Empezamos?')}</h2>
+		<p>{tes('Sin cuenta, sin descargas y sin pagar nada.')}</p>
+		<a class="btn" href={home}>{returning ? tes('Seguir aprendiendo') : tes('Empezar a aprender inglés')} <Icon name="arrowRight" size="1em" /></a>
 	</section>
 </div>
 </main>

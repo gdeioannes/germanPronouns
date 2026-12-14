@@ -12,6 +12,7 @@
 	// offers sharing and a quote).
 	import Sheet from '$lib/components/Sheet.svelte';
 	import { t, tk } from '$lib/i18n/t';
+	import { enLang, tes } from '$lib/i18n/tes';
 	import { page } from '$app/state';
 	import { englishHere } from '$lib/state/courses.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
@@ -118,8 +119,8 @@
 	];
 	const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-	/** On the English course the same questions are about English (it is read in Spanish). */
-	const tc = (text: string) => (englishHere(page.url.pathname) ? t(text).replace(/alemán/g, 'inglés') : t(text));
+	/** On the English course the same questions are about English (it is read in Spanish or Portuguese). */
+	const tc = (text: string) => (englishHere(page.url.pathname) ? t(text).replace(/alemán/g, 'inglés').replace(/alemão/g, 'inglês') : t(text));
 
 	/** "Deutsch A1.2" for a course book, a classic's own title, anything else as it is. */
 	function bookName(book: string): string {
@@ -222,14 +223,14 @@
 {#snippet sendOn()}
 	{@const english = englishBookNamed(feedback.dl?.book)}
 	{@const course = BOOKS.find((b) => b.level === feedback.dl?.book)}
-	{@const booksPath = english ? bookPageHref(english) : course ? withLang(hasLocalPdf(course, lang.current) ? lang.local : null, bookPageHref(course)) : withLang(lang.local, '/books')}
+	{@const booksPath = english ? bookPageHref(english, enLang()) : course ? withLang(hasLocalPdf(course, lang.current) ? lang.local : null, bookPageHref(course)) : withLang(lang.local, '/books')}
 	{@const words = english
-		? `Pensé en ti: English ${english.level}, un libro de inglés gratis con audio. Sin registro y sin pagar nada.`
+		? tes('Pensé en ti: English {level}, un libro de inglés gratis con audio. Sin registro y sin pagar nada.', { level: english.level })
 		: course
 		? t('I thought of you: {book}, a free German textbook with audio. No sign-up, nothing to pay.', { book: bookName(course.level) })
 		: t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
 	<div class="send-on">
-		<p class="send-on-q">{english ? '¿Conoces a alguien que esté aprendiendo inglés?' : t('Know someone who is learning German?')}</p>
+		<p class="send-on-q">{english ? tes('¿Conoces a alguien que esté aprendiendo inglés?') : t('Know someone who is learning German?')}</p>
 		<div class="row">
 			<a
 				class="btn wa"

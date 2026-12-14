@@ -7,8 +7,8 @@ import { pickLang } from './lang.svelte';
 import { applyPairs, localize, parsePath, translateDeep } from './content.svelte';
 import { STRINGS } from './t';
 import { LOCAL_LEVEL_IDS, levelTranslated, routeTranslated } from './available';
-import { INDEXED_LANGS, PREFIX_LANGS } from './paths';
-import { LANG_OPTIONS } from './languages';
+import { GERMAN_LANGS, INDEXED_LANGS } from './paths';
+import { GERMAN_LANG_OPTIONS } from './languages';
 
 describe('pickLang', () => {
 	it('takes ?lang= over everything', () => {
@@ -188,7 +188,7 @@ describe('indexed languages', () => {
 		LOCAL_LEVEL_IDS.every((id) => existsSync(`assets/content/${l}/de_cert_a1/${id}.json`)) &&
 		existsSync(`assets/content/${l}/dictionary.de.json`) &&
 		Object.keys(STRINGS[l as keyof typeof STRINGS] ?? {}).length >= Object.keys(STRINGS.tr).length * 0.95;
-	for (const l of PREFIX_LANGS) {
+	for (const l of GERMAN_LANGS) {
 		it(`${l} is indexed exactly when it is finished`, () => {
 			expect({ lang: l, indexed: INDEXED_LANGS.includes(l) }).toEqual({ lang: l, indexed: ready(l) });
 		});
@@ -198,7 +198,7 @@ describe('indexed languages', () => {
 // The language pickers promise a range ("· A1–C2"): it must be the highest
 // band that has an overlay in that language, or the picker under- or overstates it.
 describe('language picker notes', () => {
-	for (const o of LANG_OPTIONS.filter((x) => x.code !== 'en')) {
+	for (const o of GERMAN_LANG_OPTIONS.filter((x) => x.code !== 'en')) {
 		it(`${o.code} names the levels it explains`, () => {
 			const dir = `assets/content/${o.code}/de_cert_a1`;
 			const levels = existsSync(dir) ? readdirSync(dir).map((f) => f.slice(0, 2).toUpperCase()) : [];

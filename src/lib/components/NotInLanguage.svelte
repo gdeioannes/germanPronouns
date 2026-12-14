@@ -1,21 +1,29 @@
 <script lang="ts">
 	// Shown in Turkish mode instead of a page (or a level) that has no Turkish
 	// yet. Turkish mode shows only what exists in Turkish; this is the way back.
-	import { setLang } from '$lib/i18n/lang.svelte';
+	import { lang, setLang } from '$lib/i18n/lang.svelte';
+	import { GERMAN_LANGS, ENGLISH_HOME } from '$lib/i18n/paths';
+	import { enHref, tes } from '$lib/i18n/tes';
 	import { t } from '$lib/i18n/t';
 	import { explainsAllLevels } from '$lib/i18n/content.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
 
 	let { courseHref = '/' }: { courseHref?: string } = $props();
+	// A language that explains only the English course (Portuguese): the way back is that course.
+	const englishOnly = $derived(!(GERMAN_LANGS as readonly string[]).includes(lang.current));
 </script>
 
 <SiteNav {courseHref} compact />
 
 <main class="not-tr">
 	<h1>{t('This page is not in your language yet')}</h1>
-	<p>{t(explainsAllLevels() ? 'In your language, the course covers every level, A1 to C2. This part of the site is only in English for now.' : 'In your language, the course covers levels A1 and A2. This part of the site is only in English for now.')}</p>
+	{#if englishOnly}
+		<p>{tes('En tu idioma, el sitio explica el curso de inglés. El curso de alemán y esta página por ahora están solo en inglés.')}</p>
+	{:else}
+		<p>{t(explainsAllLevels() ? 'In your language, the course covers every level, A1 to C2. This part of the site is only in English for now.' : 'In your language, the course covers levels A1 and A2. This part of the site is only in English for now.')}</p>
+	{/if}
 	<div class="actions">
-		<a class="primary" href={courseHref}>{t('Back to the course')}</a>
+		<a class="primary" href={englishOnly ? enHref(ENGLISH_HOME) : courseHref}>{t('Back to the course')}</a>
 		<button type="button" onclick={() => setLang('en')}>{t('Show it in English')}</button>
 	</div>
 </main>

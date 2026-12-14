@@ -15,7 +15,8 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { BOOKS, booksOf, bookCover } from '$lib/content/books';
 	import { creditShort } from '$lib/domain/credits';
-	import { DEFAULT_COURSE, ENGLISH_COURSE, ENGLISH_HOME, withLang } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, ENGLISH_COURSE, ENGLISH_HOME, englishReader, withLang, type EnglishLang } from '$lib/i18n/paths';
+	import { courseIn } from '$lib/domain/learning';
 	import { LANG_OPTIONS } from '$lib/i18n/languages';
 	import { lang, setLang, type UiLang } from '$lib/i18n/lang.svelte';
 	import { myCourses } from '$lib/state/courses.svelte';
@@ -34,9 +35,9 @@
 			speak: 'I speak',
 			learn: 'I want to learn',
 			explained: 'Explained in English',
-			onlySpanish: 'Explained in Spanish only, for now',
+			onlySpanish: 'Explained in Spanish and Portuguese only, for now',
 			deLine: 'For the café, the flat, the doctor and the neighbours.',
-			enLine: 'For Spanish speakers: built around the mistakes they typically make.',
+			enLine: 'For Spanish and Portuguese speakers: built around the mistakes they typically make.',
 			enStart: 'Start English',
 			openSpanish: 'Open it in Spanish',
 			title: 'Pick your course.',
@@ -54,7 +55,7 @@
 			show: 'Show me',
 			inGerman: 'German',
 			inEnglish: 'English',
-			englishIn: 'The English course is explained in Spanish, so these are in Spanish.',
+			englishIn: 'The English course is explained in Spanish and Portuguese; these are in Spanish.',
 			try: 'Try it in German',
 			deStart: 'Start German'
 		},
@@ -86,13 +87,41 @@
 			try: 'Pruébalo en alemán',
 			deStart: 'Empezar alemán'
 		},
+		pt: {
+			speak: 'Eu falo',
+			learn: 'Quero aprender',
+			explained: 'Explicado em português',
+			onlySpanish: 'Ainda não explicado em português',
+			deLine: 'Para o café, o apartamento, o médico e os vizinhos.',
+			enLine: 'A partir dos erros típicos de quem fala português. Em voz alta e no seu ritmo.',
+			enStart: 'Começar inglês',
+			openSpanish: 'Abrir em inglês',
+			title: 'Escolha seu curso.',
+			lede: 'Dois cursos, os dois abertos: cartões de cinco minutos, cada frase com áudio e um livro impresso para cada nível. Sem cadastro e sem pagar nada.',
+			insideKicker: 'O que tem dentro',
+			insideTitle: 'Não é mais uma lista de palavras.',
+			tiles: {
+				deck: ['Deslize os cartões', 'Um cartão de cada vez. Sem vontade? Para a esquerda. Curiosidade? Para a direita.'],
+				hunt: ['Procure no desenho', 'Encontre a luminária, o sofá, o gato. E depois: der, die ou das?'],
+				story: ['Mistérios para ler', 'Maya chega a Berlim com um bilhete molhado e sem saber alemão. Você resolve o caso com ela.'],
+				books: ['Um livro para cada nível', 'Faça uma página a lápis, escaneie o código e o app corrige. PDF grátis.'],
+				voice: ['Cada frase com áudio', 'Ouça quantas vezes quiser, fale você e veja quais palavras saíram certas.'],
+				blocks: ['Wortblöcke', 'Um jogo para o ônibus: palavras longas em alemão caem e você as monta.']
+			},
+			show: 'Mostrar',
+			inGerman: 'Alemão',
+			inEnglish: 'Inglês',
+			englishIn: '',
+			try: 'Experimente em alemão',
+			deStart: 'Começar alemão'
+		},
 		fr: {
 			speak: 'Je parle',
 			learn: 'Je veux apprendre',
 			explained: 'Expliqué en français',
-			onlySpanish: 'Pour l’instant, expliqué uniquement en espagnol',
+			onlySpanish: 'Pour l’instant, expliqué uniquement en espagnol et en portugais',
 			deLine: 'Pour le café, l’appartement, le médecin et les voisins.',
-			enLine: 'Pour les hispanophones : conçu à partir de leurs erreurs typiques.',
+			enLine: 'Pour les hispanophones et les lusophones : conçu à partir de leurs erreurs typiques.',
 			enStart: 'Commencer l’anglais',
 			openSpanish: 'L’ouvrir en espagnol',
 			title: 'Choisissez votre cours.',
@@ -110,7 +139,7 @@
 			show: 'Montrez-moi',
 			inGerman: 'Allemand',
 			inEnglish: 'Anglais',
-			englishIn: 'Le cours d’anglais est expliqué en espagnol, ces exemples sont donc en espagnol.',
+			englishIn: 'Le cours d’anglais est expliqué en espagnol et en portugais ; ces exemples sont en espagnol.',
 			try: 'Essayer en allemand',
 			deStart: 'Commencer l’allemand'
 		},
@@ -118,9 +147,9 @@
 			speak: 'Konuştuğum dil',
 			learn: 'Öğrenmek istediğim dil',
 			explained: 'Türkçe anlatım',
-			onlySpanish: 'Şimdilik yalnızca İspanyolca anlatım',
+			onlySpanish: 'Şimdilik yalnızca İspanyolca ve Portekizce anlatım',
 			deLine: 'Kafe, ev, doktor ve komşular için.',
-			enLine: 'İspanyolca konuşanlar için: onların tipik hatalarından yola çıkar.',
+			enLine: 'İspanyolca ve Portekizce konuşanlar için: onların tipik hatalarından yola çıkar.',
 			enStart: 'İngilizceye başla',
 			openSpanish: 'İspanyolca aç',
 			title: 'Kursunu seç.',
@@ -138,7 +167,7 @@
 			show: 'Göster',
 			inGerman: 'Almanca',
 			inEnglish: 'İngilizce',
-			englishIn: 'İngilizce kursu İspanyolca anlatılıyor, bu yüzden bu örnekler İspanyolca.',
+			englishIn: 'İngilizce kursu İspanyolca ve Portekizce anlatılıyor; bu örnekler İspanyolca.',
 			try: 'Almanca dene',
 			deStart: 'Almancaya başla'
 		},
@@ -146,9 +175,9 @@
 			speak: 'Я розмовляю',
 			learn: 'Хочу вивчати',
 			explained: 'Пояснення українською',
-			onlySpanish: 'Поки що пояснення лише іспанською',
+			onlySpanish: 'Поки що пояснення лише іспанською та португальською',
 			deLine: 'Для кав’ярні, квартири, лікаря й сусідів.',
-			enLine: 'Для тих, хто говорить іспанською: курс побудований на їхніх типових помилках.',
+			enLine: 'Для тих, хто говорить іспанською чи португальською: курс побудований на їхніх типових помилках.',
 			enStart: 'Почати англійську',
 			openSpanish: 'Відкрити іспанською',
 			title: 'Обери свій курс.',
@@ -166,7 +195,7 @@
 			show: 'Покажи',
 			inGerman: 'Німецька',
 			inEnglish: 'Англійська',
-			englishIn: 'Курс англійської пояснюється іспанською, тому ці приклади іспанською.',
+			englishIn: 'Курс англійської пояснюється іспанською та португальською; ці приклади іспанською.',
 			try: 'Спробувати німецькою',
 			deStart: 'Почати німецьку'
 		},
@@ -174,9 +203,9 @@
 			speak: 'أتحدث',
 			learn: 'أريد أن أتعلم',
 			explained: 'الشرح بالعربية',
-			onlySpanish: 'الشرح بالإسبانية فقط حاليًا',
+			onlySpanish: 'الشرح بالإسبانية والبرتغالية فقط حاليًا',
 			deLine: 'للمقهى والشقة والطبيب والجيران.',
-			enLine: 'للناطقين بالإسبانية: مبنية على أخطائهم الشائعة.',
+			enLine: 'للناطقين بالإسبانية والبرتغالية: مبنية على أخطائهم الشائعة.',
 			enStart: 'ابدأ الإنجليزية',
 			openSpanish: 'افتحها بالإسبانية',
 			title: 'اختر دورتك.',
@@ -194,34 +223,52 @@
 			show: 'أرني',
 			inGerman: 'الألمانية',
 			inEnglish: 'الإنجليزية',
-			englishIn: 'دورة الإنجليزية مشروحة بالإسبانية، لذلك هذه الأمثلة بالإسبانية.',
+			englishIn: 'دورة الإنجليزية مشروحة بالإسبانية والبرتغالية؛ هذه الأمثلة بالإسبانية.',
 			try: 'جرّبها بالألمانية',
 			deStart: 'ابدأ الألمانية'
 		}
 	};
-	// The English course's own lines: Spanish, whoever is reading.
-	const EN = {
-		name: 'Inglés',
-		try: 'Pruébalo en inglés',
-		tiles: {
-			deck: ['Desliza las tarjetas', 'Una tarjeta cada vez: una lección corta y un ejercicio de cinco minutos.'],
-			hunt: ['Busca en el dibujo', 'Encuentra las cosas de la sala y elige: ¿a, an o some?'],
-			story: ['A town called Boring', 'Lee sobre un pueblo de Oregón que se llama «aburrido», y sus dos pueblos hermanos.'],
-			books: ['Un libro para cada nivel', 'Haz una página con lápiz, escanea su código y la app la revisa. PDF gratis.'],
-			voice: ['Sonidos que el español no tiene', 'Escucha cada frase, dila tú y mira qué palabras salieron bien.'],
-			blocks: ['Numbers 0–20', 'Cuenta, y no confundas nunca más fourteen con forty.']
+	// The English course's own lines: in Portuguese for a Portuguese reader, else Spanish.
+	const EN_WORDS = {
+		es: {
+			name: 'Inglés',
+			try: 'Pruébalo en inglés',
+			tiles: {
+				deck: ['Desliza las tarjetas', 'Una tarjeta cada vez: una lección corta y un ejercicio de cinco minutos.'],
+				hunt: ['Busca en el dibujo', 'Encuentra las cosas de la sala y elige: ¿a, an o some?'],
+				story: ['A town called Boring', 'Lee sobre un pueblo de Oregón que se llama «aburrido», y sus dos pueblos hermanos.'],
+				books: ['Un libro para cada nivel', 'Haz una página con lápiz, escanea su código y la app la revisa. PDF gratis.'],
+				voice: ['Sonidos que el español no tiene', 'Escucha cada frase, dila tú y mira qué palabras salieron bien.'],
+				blocks: ['Numbers 0–20', 'Cuenta, y no confundas nunca más fourteen con forty.']
+			}
+		},
+		pt: {
+			name: 'Inglês',
+			try: 'Experimente em inglês',
+			tiles: {
+				deck: ['Deslize os cartões', 'Um cartão de cada vez: uma lição curta e um exercício de cinco minutos.'],
+				hunt: ['Procure no desenho', 'Encontre as coisas da sala e escolha: a, an ou some?'],
+				story: ['A town called Boring', 'Leia sobre uma cidadezinha do Oregon que se chama “chata”, e suas duas cidades-irmãs.'],
+				books: ['Um livro para cada nível', 'Faça uma página a lápis, escaneie o código e o app corrige. PDF grátis.'],
+				voice: ['Sons que o português não tem', 'Ouça cada frase, fale você e veja quais palavras saíram certas.'],
+				blocks: ['Numbers 0–20', 'Conte, e nunca mais confunda fourteen com forty.']
+			}
 		}
-	};
+	} satisfies Record<EnglishLang, { name: string; try: string; tiles: Record<string, [string, string]> }>;
 
 	/** The page is read in the site's language; the "I speak" chips change it, for the whole site. */
 	const view = $derived(lang.current);
 	const w = $derived(WORDS[view]);
-	const spanish = $derived(view === 'es');
 	const dir = $derived(LANG_OPTIONS.find((o) => o.code === view)?.dir ?? 'ltr');
+	/** The language the English course is read in: the reader's, if it explains it, else Spanish. */
+	const enLang = $derived(englishReader(view));
+	const EN = $derived(EN_WORDS[enLang]);
+	/** A language that does not explain the German course (Portuguese) opens it in English. */
+	const germanLang = $derived(courseIn(DEFAULT_COURSE, view) ? view : 'en');
 
-	const germanHome = $derived(withLang(view === 'en' ? null : view, '/'));
-	const englishHome = `/es${ENGLISH_HOME}`;
-	const germanCourse = $derived(withLang(view === 'en' ? null : view, `/course/${DEFAULT_COURSE}`));
+	const germanHome = $derived(germanLang === view ? withLang(view === 'en' ? null : view, '/') : '/?lang=en');
+	const englishHome = $derived(withLang(enLang, ENGLISH_HOME));
+	const germanCourse = $derived(withLang(germanLang === 'en' ? null : germanLang, `/course/${DEFAULT_COURSE}`));
 
 	/** A door saves the choice, then opens that course's own front page. */
 	async function enter(e: MouseEvent, course: string, href: string) {
@@ -241,12 +288,12 @@
 	const COURSES = $derived(
 		[
 			{
-				id: DEFAULT_COURSE, name: w.inGerman, line: w.deLine, start: w.deStart, href: germanHome, mine: true,
+				id: DEFAULT_COURSE, name: w.inGerman, line: w.deLine, start: w.deStart, href: germanHome, mine: courseIn(DEFAULT_COURSE, view),
 				img: 'bergmannstrasse', focus: '60% 60%', place: 'Bergmannstraße, Berlin', credit: deCredit,
 				range: 'A1–C2'
 			},
 			{
-				id: ENGLISH_COURSE, name: w.inEnglish, line: w.enLine, start: w.enStart, href: englishHome, mine: spanish,
+				id: ENGLISH_COURSE, name: w.inEnglish, line: w.enLine, start: w.enStart, href: englishHome, mine: courseIn(ENGLISH_COURSE, view),
 				img: 'en_hero', focus: '50% 60%', place: 'Monument Valley, USA', credit: enCredit,
 				range: 'A1–B1'
 			}
@@ -260,7 +307,7 @@
 	let sample = $state<'de' | 'en'>('de');
 	const sampleCourse = $derived(sample === 'de' ? DEFAULT_COURSE : ENGLISH_COURSE);
 
-	const englishCourse = `/es/course/${ENGLISH_COURSE}`;
+	const englishCourse = $derived(withLang(enLang, `/course/${ENGLISH_COURSE}`));
 	const TILES: Tile[] = $derived(
 		sample === 'de'
 			? [
@@ -276,7 +323,7 @@
 					{ id: 'blocks', href: `${englishCourse}/quiz/en_a1_1_numbers`, blocks: ['fourteen', 'forty', 'fifteen', 'fifty'] }
 				]
 	);
-	/** The tiles' words: the German course's in the reader's language, the English course's in Spanish. */
+	/** The tiles' words: the German course's in the reader's language, the English course's in Spanish or Portuguese. */
 	const tileWords = $derived(sample === 'de' ? w.tiles : EN.tiles);
 	const tryLabel = $derived(sample === 'de' ? w.try : EN.try);
 
@@ -371,7 +418,7 @@
 				</button>
 			</div>
 			{#if sample === 'en' && w.englishIn}<p class="sample-note">{w.englishIn}</p>{/if}
-			<ul class="tiles" lang={sample === 'en' ? 'es' : undefined}>
+			<ul class="tiles" lang={sample === 'en' ? enLang : undefined}>
 				{#each TILES as tile (sample + tile.id)}
 					{@const words = tileWords[tile.id]}
 					<li class:wide={tile.wide}>

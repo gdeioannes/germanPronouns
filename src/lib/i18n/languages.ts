@@ -2,6 +2,7 @@
 // them (home picker, Settings): each name and note in its own language, so
 // whoever is lost in the current one still finds theirs.
 import type { UiLang } from './lang.svelte';
+import { GERMAN_LANGS } from './paths';
 
 export interface LangOption {
 	code: UiLang;
@@ -17,7 +18,7 @@ export interface LangOption {
 	missing: { text: string; kept: string; yes: string; no: string };
 }
 
-// After English: French, Spanish, Turkish, Ukrainian, then Arabic.
+// After English: French, Spanish, Portuguese (English course only), Turkish, Ukrainian, then Arabic.
 // Each note ends with the levels explained in that language: A1–A2 fully,
 // above that through the explanation button (an overlay per level). The range
 // must follow assets/content/<lang>/de_cert_a1/: i18n.test.ts checks it.
@@ -55,6 +56,20 @@ export const LANG_OPTIONS: LangOption[] = [
 			text: 'El nivel {level} todavía no se explica en español: las explicaciones siguen en alemán y el botón de ayuda las muestra en inglés.',
 			kept: 'Tu progreso se conserva.',
 			yes: 'Cambiar de todos modos',
+			no: 'Cancelar'
+		}
+	},
+	{
+		// Explains the English course only (paths.ts ENGLISH_LANGS): the course
+		// pickers offer it, the German course's language pickers do not.
+		code: 'pt',
+		name: 'Português',
+		note: 'Inglês explicado em português',
+		dir: 'ltr',
+		missing: {
+			text: 'O nível {level} ainda não é explicado em português.',
+			kept: 'Seu progresso fica salvo.',
+			yes: 'Mudar mesmo assim',
 			no: 'Cancelar'
 		}
 	},
@@ -98,3 +113,6 @@ export const LANG_OPTIONS: LangOption[] = [
 
 /** "Language" in every offered language, for the pickers' labels. */
 export const LANGUAGE_LABEL = 'Language / Langue / Idioma / Dil / Мова / اللغة';
+
+/** The languages the German course is explained in: its own pickers (Settings, the globe) list only these. */
+export const GERMAN_LANG_OPTIONS: LangOption[] = LANG_OPTIONS.filter((o) => o.code === 'en' || (GERMAN_LANGS as readonly string[]).includes(o.code));

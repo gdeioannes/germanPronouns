@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { afterNavigate, beforeNavigate, goto, onNavigate, replaceState } from '$app/navigation';
-	import { DEFAULT_COURSE, hasTwin, onlyLang, pathLang, stripLang, withLang } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, GERMAN_LANGS, hasTwin, onlyLang, pageCourse, pathLang, sharedPage, stripLang, withLang } from '$lib/i18n/paths';
 	import { page } from '$app/state';
 	import { cubicOut } from 'svelte/easing';
 	import { fade } from 'svelte/transition';
@@ -53,7 +53,7 @@
 		() =>
 			void startLang(
 				async () => {
-					await loadOverlay(pageLevel);
+					await loadOverlay(pageLevel, pageCourse(location.pathname));
 					remount++;
 				},
 				// A learner with progress in the German course who opens an English
@@ -69,8 +69,9 @@
 	beforeNavigate((nav) => {
 		const to = nav.to?.url;
 		if (!to || nav.type === 'leave' || to.origin !== location.origin) return;
-		// The English course is read in Spanish: going in turns the site Spanish.
-		const only = onlyLang(to.pathname);
+		// The English course is read in Spanish or Portuguese: going in turns the
+		// site into the learner's of those two (Spanish for anyone else).
+		const only = onlyLang(to.pathname, lang.current);
 		if (only) {
 			if (lang.current !== only) setLang(only);
 			if (pathLang(to.pathname) === only || nav.type === 'popstate') return;
@@ -84,12 +85,12 @@
 		if (own) {
 			nav.cancel();
 			const bare = stripLang(to.pathname);
-			location.assign((hasTwin(bare) ? withLang(own, bare) : bare) + to.search + to.hash);
+			location.assign((hasTwin(bare, own) ? withLang(own, bare) : bare) + to.search + to.hash);
 			return;
 		}
 		const l = lang.local;
 		if (!l || nav.type === 'popstate') return;
-		if (pathLang(to.pathname) || !hasTwin(to.pathname)) return;
+		if (pathLang(to.pathname) || !hasTwin(to.pathname, l)) return;
 		nav.cancel();
 		void goto(withLang(l, to.pathname) + to.search + to.hash);
 	});
@@ -118,12 +119,24 @@
 	// The same for the page the emailed sign-in link lands on: they sign in in
 	// Spanish (domain/accountWording).
 	const englishRoom = $derived(
-		lang.es &&
+		(lang.es || lang.pt) &&
 			(!!page.route.id?.startsWith('/forum') || page.route.id === '/signin') &&
 			(!myCourses.loaded || myCourses.active === ENGLISH_COURSE)
 	);
+	// A language that explains only the English course (Portuguese) has none
+	// of the German course's own pages: they give way to the same note.
+	const germanOnly = $derived(
+		lang.limited &&
+			!(GERMAN_LANGS as readonly string[]).includes(lang.current) &&
+			page.route.id !== '/courses' &&
+			!routeOpenAsIs(page.route.id) &&
+			!sharedPage(page.url.pathname) &&
+			pageCourse(page.url.pathname) === DEFAULT_COURSE
+	);
 	const hiddenInLanguage = $derived(
-		lang.limited && page.status < 400 && !routeTranslated(page.route.id) && !routeOpenAsIs(page.route.id) && !englishRoom
+		lang.limited &&
+			page.status < 400 &&
+			((!routeTranslated(page.route.id) && !routeOpenAsIs(page.route.id) && !englishRoom) || (germanOnly && !englishRoom))
 	);
 	// An untranslated page in a second language is English: marked so, so a
 	// screen reader reads it in an English voice and Arabic keeps it left to right.
