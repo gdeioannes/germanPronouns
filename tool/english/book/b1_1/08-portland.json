@@ -1,0 +1,1512 @@
+{
+	"id": "portland",
+	"n": 8,
+	"title": "Twice as big",
+	"subtitle": "As … as, much bigger, the more … the more, twice as big; y bored o boring, interested o interesting",
+	"world": "Portland, Maine",
+	"accent": "blue",
+	"quiz": "en_b1_1_comparison",
+	"listenQuiz": "en_b1_1_listen_delay",
+	"speakQuiz": "en_b1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Harbor, weather, two cities",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_portlands",
+				"for": "Two Portlands",
+				"note": "Lee cómo una moneda dio nombre a una Portland y contesta preguntas que comparan las dos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_comparison",
+				"for": "As … as, much bigger, the more … the more",
+				"note": "Elige o completa con *as … as*, *than*, *much*, *the more … the more*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_ed_ing",
+				"for": "Bored or boring",
+				"note": "Elige entre *-ed* y *-ing*: cómo me siento y qué lo provoca."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_delay",
+				"for": "A delayed flight",
+				"note": "Escucha a Carla y Tom esperar un vuelo retrasado, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_comparison",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases para comparar."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_ed_ing",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases con *bored* y *boring*."
+			},
+			{
+				"quiz": "en_b1_1_listen_delay",
+				"for": "A delayed flight",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un puerto, para el clima y para comparar dos ciudades. Las ocho primeras son un repaso con su dibujo. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "Review: water and weather · repaso",
+				"items": [
+					{
+						"de": "ferry",
+						"en": "ferri, transbordador",
+						"image": "cpd_faehre"
+					},
+					{
+						"de": "ocean",
+						"en": "océano",
+						"image": "cpd_meer"
+					},
+					{
+						"de": "mountain",
+						"en": "montaña",
+						"image": "cpd_berg"
+					},
+					{
+						"de": "cloud",
+						"en": "nube",
+						"image": "cpd_wolke"
+					},
+					{
+						"de": "rain",
+						"en": "lluvia",
+						"image": "cpd_regen"
+					},
+					{
+						"de": "snow",
+						"en": "nieve",
+						"image": "cpd_schnee"
+					},
+					{
+						"de": "rowboat",
+						"en": "bote de remos",
+						"image": "ruderboot"
+					},
+					{
+						"de": "fishing rod",
+						"en": "caña de pescar",
+						"image": "angelrute"
+					}
+				]
+			},
+			{
+				"title": "A harbor town · un pueblo de puerto",
+				"items": [
+					{
+						"de": "lifebuoy",
+						"en": "salvavidas",
+						"image": "cpd_rettungsring"
+					},
+					{
+						"de": "fish crate",
+						"en": "caja de pescado",
+						"image": "fischkiste"
+					},
+					{
+						"de": "lobster trap",
+						"en": "trampa para langostas",
+						"image": "cpd_hummerkorb"
+					},
+					{
+						"de": "fishing boat",
+						"en": "barco de pesca",
+						"image": "cpd_kutter"
+					},
+					{
+						"de": "inflatable boat",
+						"en": "bote inflable",
+						"image": "bk_schlauchboot"
+					},
+					{
+						"de": "lobster",
+						"en": "langosta",
+						"image": "enb_lobster"
+					},
+					{
+						"de": "seafood",
+						"en": "mariscos",
+						"image": "enb_seafood"
+					},
+					{
+						"de": "wharf",
+						"en": "muelle",
+						"image": "enb_wharf"
+					},
+					{
+						"de": "tide",
+						"en": "marea",
+						"image": "enb_tide"
+					},
+					{
+						"de": "cargo",
+						"en": "carga",
+						"image": "enb_cargo"
+					},
+					{
+						"de": "fisherman",
+						"en": "pescador",
+						"image": "enb_fisherman"
+					},
+					{
+						"de": "coastline",
+						"en": "costa, litoral"
+					}
+				]
+			},
+			{
+				"title": "Two cities · dos ciudades",
+				"items": [
+					{
+						"de": "settler",
+						"en": "colono",
+						"image": "enb_settler"
+					},
+					{
+						"de": "settlement",
+						"en": "asentamiento"
+					},
+					{
+						"de": "founder",
+						"en": "fundador"
+					},
+					{
+						"de": "hometown",
+						"en": "ciudad natal"
+					},
+					{
+						"de": "attraction",
+						"en": "atracción"
+					},
+					{
+						"de": "coin toss",
+						"en": "sorteo con moneda"
+					},
+					{
+						"de": "comparison",
+						"en": "comparación"
+					},
+					{
+						"de": "difference",
+						"en": "diferencia"
+					},
+					{
+						"de": "similarity",
+						"en": "parecido"
+					},
+					{
+						"de": "opposite",
+						"en": "opuesto"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "My house is as big as yours.",
+				"en": "Mi casa es tan grande como la tuya."
+			},
+			{
+				"de": "It is not as cold as in Maine.",
+				"en": "No hace tanto frío como en Maine."
+			},
+			{
+				"de": "This city is much bigger than that one.",
+				"en": "Esta ciudad es mucho más grande que esa."
+			},
+			{
+				"de": "The ocean is far colder than a pool.",
+				"en": "El océano es mucho más frío que una piscina."
+			},
+			{
+				"de": "The more I learn, the more confused I feel.",
+				"en": "Cuanto más aprendo, más confundido me siento."
+			},
+			{
+				"de": "The sooner, the better.",
+				"en": "Cuanto antes, mejor."
+			},
+			{
+				"de": "My lobster is twice as big as my hand.",
+				"en": "Mi langosta es el doble de grande que mi mano."
+			},
+			{
+				"de": "The meeting was boring.",
+				"en": "La reunión fue aburrida."
+			},
+			{
+				"de": "I was bored.",
+				"en": "Yo estaba aburrido."
+			},
+			{
+				"de": "The movie is interesting.",
+				"en": "La película es interesante."
+			},
+			{
+				"de": "I am interested in boats.",
+				"en": "Me interesan los barcos."
+			},
+			{
+				"de": "It was a tiring day, and now I am tired.",
+				"en": "Fue un día agotador y ahora estoy cansado."
+			}
+		],
+		"more": "More comparing words · más palabras para comparar"
+	},
+	"opener": {
+		"photo": "b2en31_portland_opener",
+		"caption": "A wooden pier in a harbor in Portland, Maine, with a tall sailboat on the left and brick buildings across the water.",
+		"questions": [
+			"Is the wooden pier on the left or on the right?",
+			"Is the weather sunny or cloudy?",
+			"What is on the left of the picture?"
+		],
+		"fact": "Esta es Portland, en el estado de Maine, en la costa del océano Atlántico. No es la Portland de Oregón.",
+		"en": {
+			"caption": "Un muelle de madera en un puerto de Portland, Maine, con un velero alto a la izquierda y edificios de ladrillo al otro lado del agua.",
+			"questions": [
+				"¿El muelle de madera está a la izquierda o a la derecha?",
+				"¿El día es soleado o nublado?",
+				"¿Qué hay a la izquierda de la imagen?"
+			]
+		},
+		"labels": [
+			{
+				"de": "mast",
+				"x": 8,
+				"y": 35,
+				"en": "mástil"
+			},
+			{
+				"de": "rigging",
+				"x": 4,
+				"y": 44,
+				"en": "aparejo, jarcia"
+			},
+			{
+				"de": "sail",
+				"x": 19,
+				"y": 70,
+				"en": "vela"
+			},
+			{
+				"de": "pipe",
+				"x": 33,
+				"y": 82,
+				"en": "tubo"
+			},
+			{
+				"de": "planks",
+				"x": 45,
+				"y": 90,
+				"en": "tablones"
+			},
+			{
+				"de": "lantern",
+				"x": 86,
+				"y": 66,
+				"side": "left",
+				"en": "farol"
+			},
+			{
+				"de": "pier",
+				"x": 66,
+				"y": 84,
+				"en": "muelle"
+			},
+			{
+				"de": "sailboat",
+				"x": 11,
+				"y": 88,
+				"en": "velero"
+			}
+		]
+	},
+	"reading": {
+		"title": "Which Portland?",
+		"intro": "Tom compró un boleto a «Portland» y llegó a Maine, no a Oregón. *Much* y *far* dan más fuerza a una comparación.",
+		"photos": [
+			{
+				"photo": "b2en31_portland_read1",
+				"caption": "A white lighthouse on rocks beside the sea, near Portland, Maine."
+			},
+			{
+				"photo": "b2en31_portland_read2",
+				"caption": "A city seen from above, with Mount Hood, a snowy mountain, far behind it."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Tom, where is your coat? It's so cold here."
+			},
+			{
+				"who": "Tom",
+				"de": "It's Portland. I read that the winters are mild."
+			},
+			{
+				"who": "Ana",
+				"de": "That's Portland, Oregon. This is Portland, Maine."
+			},
+			{
+				"who": "Tom",
+				"de": "There are two Portlands?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. They share a name because of a coin. In 1845, two men flipped it, and the man from Portland, Maine, won."
+			},
+			{
+				"who": "Tom",
+				"de": "So this one is bigger, because it's the original."
+			},
+			{
+				"who": "Ana",
+				"de": "No. This one is older, but it's much smaller. About 68,000 people live here."
+			},
+			{
+				"who": "Tom",
+				"de": "And in Oregon?"
+			},
+			{
+				"who": "Ana",
+				"de": "About 650,000. Almost ten times as many."
+			},
+			{
+				"who": "Tom",
+				"de": "Ten times! My ticket just said Portland."
+			},
+			{
+				"who": "Ana",
+				"de": "English settlers arrived here in the 1630s. The Oregon city is much younger."
+			},
+			{
+				"who": "Tom",
+				"de": "The more I learn, the more confused I feel."
+			},
+			{
+				"who": "Tom",
+				"de": "And I'm bored and cold. This pier is boring."
+			},
+			{
+				"who": "Ana",
+				"de": "It isn't boring. Look at that tall sailboat, and the fishing boats behind it."
+			},
+			{
+				"who": "Tom",
+				"de": "Fishing boats? Then there must be lobster. Now I'm interested."
+			},
+			{
+				"who": "Ana",
+				"de": "The lighthouses nearby are much more interesting. But don't swim: the ocean is far colder than a pool."
+			},
+			{
+				"who": "Tom",
+				"de": "In Oregon you can see Mount Hood on a clear day, can't you?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. Here we have the ocean instead."
+			},
+			{
+				"who": "Tom",
+				"de": "Then let's eat first. Look at that lobster! It's twice as big as my hand."
+			},
+			{
+				"who": "Ana",
+				"de": "Order it. And Tom, this time read the menu."
+			}
+		],
+		"en": "Ana: Tom, ¿dónde está tu abrigo? Hace tanto frío aquí. · Tom: Es Portland. Leí que los inviernos son suaves. · Ana: Esa es Portland, Oregón. Esta es Portland, Maine. · Tom: ¿Hay dos Portland? · Ana: Sí. Comparten el nombre por una moneda. En 1845, dos hombres la lanzaron al aire y ganó el de Portland, Maine. · Tom: Entonces esta es más grande, porque es la original. · Ana: No. Esta es más antigua, pero mucho más pequeña. Aquí viven unas 68 000 personas. · Tom: ¿Y en Oregón? · Ana: Unas 650 000. Casi diez veces más. · Tom: ¡Diez veces! Mi boleto solo decía Portland. · Ana: Los colonos ingleses llegaron aquí en la década de 1630. La ciudad de Oregón es mucho más joven. · Tom: Cuanto más aprendo, más confundido me siento. · Tom: Y estoy aburrido y con frío. Este muelle es aburrido. · Ana: No es aburrido. Mira ese velero tan alto y los barcos de pesca detrás. · Tom: ¿Barcos de pesca? Entonces debe de haber langosta. Ahora sí me interesa. · Ana: Los faros cercanos son mucho más interesantes. Pero no te bañes: el océano es mucho más frío que una piscina. · Tom: En Oregón se ve el monte Hood en un día despejado, ¿verdad? · Ana: Sí. Aquí tenemos el océano. · Tom: Entonces comamos primero. ¡Mira esa langosta! Es el doble de grande que mi mano. · Ana: Pídela. Y, Tom, esta vez lee el menú.",
+		"fact": "Hay dos ciudades famosas llamadas Portland: una en Maine (unas 68 000 personas) y otra en Oregón (unas 650 000). En 1845 una moneda decidió el nombre de la de Oregón.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom is in",
+						"options": [
+							"Portland, Maine",
+							"Portland, Oregon"
+						],
+						"after": ".",
+						"answer": "Portland, Maine"
+					},
+					{
+						"before": "The city in Maine is much",
+						"options": [
+							"smaller",
+							"bigger"
+						],
+						"after": "than the one in Oregon.",
+						"answer": "smaller"
+					},
+					{
+						"before": "English settlers arrived in Maine in the",
+						"options": [
+							"1630s",
+							"1840s"
+						],
+						"after": ".",
+						"answer": "1630s"
+					},
+					{
+						"before": "Tom thinks the pier is",
+						"options": [
+							"boring",
+							"exciting"
+						],
+						"after": ".",
+						"answer": "boring"
+					},
+					{
+						"before": "Tom gets interested when he hears about",
+						"options": [
+							"lobster",
+							"a museum"
+						],
+						"after": ".",
+						"answer": "lobster"
+					},
+					{
+						"before": "The ocean is far",
+						"options": [
+							"colder",
+							"warmer"
+						],
+						"after": "than a pool.",
+						"answer": "colder"
+					}
+				]
+			},
+			{
+				"title": "Who said it?",
+				"instruction": "Escribe el nombre: Ana o Tom.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: My ticket just said Portland?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: It is much smaller?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: I am bored and cold?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: This time read the menu?",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "As … as, much bigger, the more … the more",
+			"subheading": "Comparar con más detalle: igual, mucho más, cuanto más y el doble",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Cinco formas de comparar",
+					"head": [
+						{
+							"text": "quieres decir"
+						},
+						{
+							"text": "estructura"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**igual**",
+							"as + adjetivo + as",
+							"It's **as cold as** Maine."
+						],
+						[
+							"**menos**",
+							"not as + adjetivo + as",
+							"It's **not as big as** Oregon."
+						],
+						[
+							"**mucho más**",
+							"much / far + más…",
+							"It's **much** smaller."
+						],
+						[
+							"**cuanto más…**",
+							"the + comparativo, the + comparativo",
+							"**The more** I learn, **the more** confused I feel."
+						],
+						[
+							"**el doble**",
+							"twice as + adjetivo + as",
+							"It's **twice as big as** my hand."
+						]
+					],
+					"note": "En español usas «tan… como», «mucho más» y «cuanto más… más». El inglés es igual de ordenado."
+				},
+				{
+					"kind": "slots",
+					"title": "As … as",
+					"head": [
+						"sujeto",
+						"as + adjetivo + as",
+						"con quién"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Maine is"
+								},
+								{
+									"de": "not as big as"
+								},
+								{
+									"de": "Oregon."
+								}
+							],
+							"en": "Maine no es tan grande como Oregón."
+						},
+						{
+							"cells": [
+								{
+									"de": "My lobster is"
+								},
+								{
+									"de": "twice as big as"
+								},
+								{
+									"de": "my hand."
+								}
+							],
+							"en": "Mi langosta es el doble de grande que mi mano."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Much, no very",
+					"text": "Para reforzar un comparativo se dice **much bigger** o **far bigger**, nunca *very bigger*; para una diferencia pequeña, **a bit bigger**. Y después de *as … as* va la comparación sin *than*: **as big as**, no *as big than*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My house is",
+						"options": [
+							"as big as",
+							"as big than"
+						],
+						"after": "yours.",
+						"answer": "as big as"
+					},
+					{
+						"before": "This city is",
+						"options": [
+							"much",
+							"very"
+						],
+						"after": "older than that one.",
+						"answer": "much"
+					},
+					{
+						"before": "The more I learn,",
+						"options": [
+							"the more",
+							"more"
+						],
+						"after": "confused I feel.",
+						"answer": "the more"
+					},
+					{
+						"before": "Oregon is",
+						"options": [
+							"not as old as",
+							"not as older as"
+						],
+						"after": "Maine.",
+						"answer": "not as old as"
+					},
+					{
+						"before": "My lobster is",
+						"options": [
+							"twice as big as",
+							"two as big than"
+						],
+						"after": "my hand.",
+						"answer": "twice as big as"
+					},
+					{
+						"before": "The ocean is",
+						"options": [
+							"far colder",
+							"very colder"
+						],
+						"after": "than a pool.",
+						"answer": "far colder"
+					}
+				]
+			},
+			"fact": "En *as big as* el primer *as* es débil, casi «az»: *az big az*."
+		},
+		{
+			"heading": "Bored or boring?",
+			"subheading": "Lo que sientes termina en -ed; lo que lo provoca, en -ing",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Siento (-ed) y provoca (-ing)",
+					"head": [
+						{
+							"text": "siento"
+						},
+						{
+							"text": "provoca"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**bored**",
+							"boring",
+							"I'm **bored**. The pier is **boring**."
+						],
+						[
+							"**interested**",
+							"interesting",
+							"I'm **interested**. The lighthouse is **interesting**."
+						],
+						[
+							"**tired**",
+							"tiring",
+							"I'm **tired**. It was a **tiring** day."
+						],
+						[
+							"**confused**",
+							"confusing",
+							"I'm **confused**. The map is **confusing**."
+						],
+						[
+							"**excited**",
+							"exciting",
+							"I'm **excited**. The trip is **exciting**."
+						]
+					],
+					"note": "En español: «estoy aburrido» y «es aburrido». Con -ed hablas de ti; con -ing, de la cosa o de la persona que lo provoca."
+				},
+				{
+					"kind": "slots",
+					"title": "Quién siente, quién provoca",
+					"head": [
+						"quién",
+						"verbo",
+						"adjetivo"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "bored."
+								}
+							],
+							"en": "Tom está aburrido."
+						},
+						{
+							"cells": [
+								{
+									"de": "The pier"
+								},
+								{
+									"de": "is"
+								},
+								{
+									"de": "boring."
+								}
+							],
+							"en": "El muelle es aburrido."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con interested, in",
+					"text": "Se dice **interested in**: *I'm interested in boats*. Y no mezcles: *The movie was very bored* está mal; bien: **The movie was very boring**. Cuidado con *I'm boring*: quiere decir «soy una persona aburrida». Para «estoy aburrido», **I'm bored**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The movie was very",
+						"options": [
+							"boring",
+							"bored"
+						],
+						"after": ".",
+						"answer": "boring"
+					},
+					{
+						"before": "I'm",
+						"options": [
+							"interested",
+							"interesting"
+						],
+						"after": "in music.",
+						"answer": "interested"
+					},
+					{
+						"before": "It was a long, hard day. I'm",
+						"options": [
+							"tired",
+							"tiring"
+						],
+						"after": ".",
+						"answer": "tired"
+					},
+					{
+						"before": "The directions were",
+						"options": [
+							"confusing",
+							"confused"
+						],
+						"after": ", so we got lost.",
+						"answer": "confusing"
+					},
+					{
+						"before": "I'm very",
+						"options": [
+							"excited",
+							"exciting"
+						],
+						"after": "about the trip.",
+						"answer": "excited"
+					},
+					{
+						"before": "That was an",
+						"options": [
+							"interesting",
+							"interested"
+						],
+						"after": "story.",
+						"answer": "interesting"
+					}
+				]
+			},
+			"fact": "*Bored* y *boring* no se pronuncian igual: *bored* termina en una sola sílaba larga, *boring* tiene dos."
+		}
+	],
+	"document": {
+		"photo": "b2en31_portland_doc",
+		"caption": "A fact card about two cities called Portland",
+		"intro": "Una ficha con datos de dos ciudades llamadas Portland, una en Maine y otra en Oregón. *People* es «habitantes» aquí; *winters*, «los inviernos».",
+		"tall": true,
+		"fact": "Las dos Portland están en lados opuestos del país: Maine en la costa del Atlántico y Oregón mucho más al oeste.",
+		"tasks": [
+			{
+				"title": "Read the card",
+				"instruction": "Lee la ficha y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "About",
+						"after": "people live in Portland, Maine.",
+						"answer": "68,000"
+					},
+					{
+						"before": "About",
+						"after": "people live in Portland, Oregon.",
+						"answer": "650,000"
+					},
+					{
+						"before": "Settlers came to Maine in the",
+						"after": ".",
+						"answer": "1630s"
+					},
+					{
+						"before": "The coin toss was in",
+						"after": ".",
+						"answer": "1845"
+					},
+					{
+						"before": "Portland, Oregon is on a",
+						"after": ".",
+						"answer": "river"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la ficha.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Winters in Maine are",
+						"options": [
+							"cold, with snow",
+							"rainy and mild"
+						],
+						"after": ".",
+						"answer": "cold, with snow"
+					},
+					{
+						"before": "Winters in Oregon are",
+						"options": [
+							"rainy and mild",
+							"cold, with snow"
+						],
+						"after": ".",
+						"answer": "rainy and mild"
+					},
+					{
+						"before": "Portland, Maine is famous for its",
+						"options": [
+							"lobster",
+							"mountains"
+						],
+						"after": ".",
+						"answer": "lobster"
+					},
+					{
+						"before": "Oregon is famous for",
+						"options": [
+							"Mount Hood",
+							"the Atlantic Ocean"
+						],
+						"after": "in the distance.",
+						"answer": "Mount Hood"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "As … as and much",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Lobster is",
+					"options": [
+						"as good as",
+						"as good than"
+					],
+					"after": "steak.",
+					"answer": "as good as"
+				},
+				{
+					"before": "Oregon is",
+					"options": [
+						"much",
+						"very"
+					],
+					"after": "bigger than Maine.",
+					"answer": "much"
+				},
+				{
+					"before": "The more I read,",
+					"options": [
+						"the more",
+						"more"
+					],
+					"after": "I learn.",
+					"answer": "the more"
+				},
+				{
+					"before": "Maine is",
+					"options": [
+						"not as big as",
+						"not as bigger as"
+					],
+					"after": "Oregon.",
+					"answer": "not as big as"
+				},
+				{
+					"before": "My lobster is",
+					"options": [
+						"twice as big as",
+						"twice more big than"
+					],
+					"after": "my hand.",
+					"answer": "twice as big as"
+				},
+				{
+					"before": "The ocean is",
+					"options": [
+						"far colder",
+						"very colder"
+					],
+					"after": "than a pool.",
+					"answer": "far colder"
+				}
+			]
+		},
+		{
+			"title": "Which little word?",
+			"instruction": "Escribe la palabra que falta: *as*, *than*, *the* o *twice*.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Oregon is much bigger",
+					"after": "Maine.",
+					"answer": "than"
+				},
+				{
+					"before": "Is lobster as good",
+					"after": "steak?",
+					"answer": "as"
+				},
+				{
+					"before": "",
+					"after": "more I read, the more I learn.",
+					"answer": "The"
+				},
+				{
+					"before": "My lobster is",
+					"after": "as big as my hand.",
+					"answer": "twice"
+				},
+				{
+					"before": "The sooner,",
+					"after": "better.",
+					"answer": "the"
+				},
+				{
+					"before": "Maine isn't as big",
+					"after": "Oregon.",
+					"answer": "as"
+				}
+			]
+		},
+		{
+			"title": "Who feels it?",
+			"instruction": "Une cada frase con lo que siente la persona.",
+			"kind": "match",
+			"left": [
+				"The pier is boring.",
+				"The lighthouse is interesting.",
+				"The day was tiring.",
+				"The map is confusing.",
+				"The trip is exciting.",
+				"The news was surprising."
+			],
+			"right": [
+				"Tom is bored.",
+				"Ana is interested.",
+				"We are tired.",
+				"I am confused.",
+				"The kids are excited.",
+				"She was surprised."
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_rettungsring",
+					"label": "",
+					"answer": "a lifebuoy"
+				},
+				{
+					"image": "fischkiste",
+					"label": "",
+					"answer": "a fish crate"
+				},
+				{
+					"image": "cpd_hummerkorb",
+					"label": "",
+					"answer": "a lobster trap"
+				},
+				{
+					"image": "cpd_kutter",
+					"label": "",
+					"answer": "a fishing boat"
+				},
+				{
+					"image": "ruderboot",
+					"label": "",
+					"answer": "a rowboat"
+				},
+				{
+					"image": "cpd_faehre",
+					"label": "",
+					"answer": "a ferry"
+				}
+			]
+		},
+		{
+			"title": "Bored or boring?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "This book is very",
+					"options": [
+						"boring",
+						"bored"
+					],
+					"after": ". I stopped reading.",
+					"answer": "boring"
+				},
+				{
+					"before": "I am",
+					"options": [
+						"interested",
+						"interesting"
+					],
+					"after": "in old ships.",
+					"answer": "interested"
+				},
+				{
+					"before": "She was",
+					"options": [
+						"surprised",
+						"surprising"
+					],
+					"after": "when she saw the lobster.",
+					"answer": "surprised"
+				},
+				{
+					"before": "It was a",
+					"options": [
+						"tiring",
+						"tired"
+					],
+					"after": "trip. Now I need a nap.",
+					"answer": "tiring"
+				},
+				{
+					"before": "The kids are",
+					"options": [
+						"excited",
+						"exciting"
+					],
+					"after": "about the beach.",
+					"answer": "excited"
+				},
+				{
+					"before": "The instructions are",
+					"options": [
+						"confusing",
+						"confused"
+					],
+					"after": ".",
+					"answer": "confusing"
+				}
+			]
+		},
+		{
+			"title": "At the gate, again",
+			"instruction": "Escucha la grabación del código. Es la conversación de Carla y Tom en la puerta de embarque, ahora con otras preguntas. Escribe la palabra que falta (el número de la puerta, con letras). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Tom's first flight was ___.",
+					"answer": "canceled"
+				},
+				{
+					"prompt": "He has read the ___ twice.",
+					"answer": "newspaper"
+				},
+				{
+					"prompt": "There is a small café by gate ___.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "The line was so ___ that Tom gave up.",
+					"answer": "long"
+				},
+				{
+					"prompt": "The six o'clock flight was ___.",
+					"answer": "full"
+				},
+				{
+					"prompt": "Carla is on the waiting ___.",
+					"answer": "list"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "My house is as big than yours.",
+					"answer": "My house is as big as yours."
+				},
+				{
+					"prompt": "My lobster is twice more big than my hand.",
+					"answer": "My lobster is twice as big as my hand."
+				},
+				{
+					"prompt": "The more I learn, more confused I feel.",
+					"answer": "The more I learn, the more confused I feel."
+				},
+				{
+					"prompt": "The movie was very bored.",
+					"answer": "The movie was very boring."
+				},
+				{
+					"prompt": "I'm interesting in boats.",
+					"answer": "I'm interested in boats."
+				},
+				{
+					"prompt": "The lighthouse is more interested than the pier.",
+					"answer": "The lighthouse is more interesting than the pier."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "resemble",
+						"en": "parecerse a",
+						"eg": "She *resembles* her mother."
+					},
+					{
+						"de": "found",
+						"en": "fundar",
+						"eg": "They *founded* the town in 1845."
+					},
+					{
+						"de": "expand",
+						"en": "crecer, ampliar",
+						"eg": "The city *expanded* quickly."
+					},
+					{
+						"de": "compare",
+						"en": "comparar",
+						"eg": "Let us *compare* the two prices."
+					},
+					{
+						"de": "get along",
+						"en": "llevarse bien",
+						"eg": "The two cities *get along* well."
+					},
+					{
+						"de": "stand out",
+						"en": "destacar",
+						"eg": "The lighthouse *stands out* on the rocks."
+					},
+					{
+						"de": "look forward to",
+						"en": "tener ganas de",
+						"eg": "I'm *looking forward to* lunch."
+					},
+					{
+						"de": "differ",
+						"en": "diferir",
+						"eg": "The two cities *differ* in size."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "similar",
+						"en": "parecido, similar",
+						"eg": "The two cities have *similar* names."
+					},
+					{
+						"de": "equal",
+						"en": "igual",
+						"eg": "The two prices are *equal*."
+					},
+					{
+						"de": "bustling",
+						"en": "bullicioso, animado",
+						"eg": "The harbor is *bustling* on Saturday."
+					},
+					{
+						"de": "overcrowded",
+						"en": "demasiado lleno",
+						"eg": "The beach was *overcrowded*."
+					},
+					{
+						"de": "urban",
+						"en": "urbano, de la ciudad",
+						"eg": "It is a busy *urban* area."
+					},
+					{
+						"de": "rural",
+						"en": "rural, del campo",
+						"eg": "We live in a *rural* area."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "slightly",
+						"en": "ligeramente",
+						"eg": "It's *slightly* colder today."
+					},
+					{
+						"de": "considerably",
+						"en": "considerablemente",
+						"eg": "Prices are *considerably* higher."
+					},
+					{
+						"de": "a bit",
+						"en": "un poco",
+						"eg": "It's *a bit* cold."
+					},
+					{
+						"de": "rather",
+						"en": "bastante",
+						"eg": "The water is *rather* cold."
+					},
+					{
+						"de": "fairly",
+						"en": "bastante, más o menos",
+						"eg": "The trip was *fairly* easy."
+					},
+					{
+						"de": "compared to",
+						"en": "comparado con",
+						"eg": "*Compared to* Oregon, Maine is small."
+					},
+					{
+						"de": "just as",
+						"en": "igual de",
+						"eg": "Maine is *just as* beautiful as Oregon."
+					},
+					{
+						"de": "unlike",
+						"en": "a diferencia de",
+						"eg": "*Unlike* Portland, Oregon, Portland, Maine is on the ocean."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: resemble · expand · slightly · compared to · just as · look forward to.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "She",
+					"after": "her mother. They have the same smile.",
+					"answer": "resembles"
+				},
+				{
+					"before": "The city will",
+					"after": "in the next ten years.",
+					"answer": "expand"
+				},
+				{
+					"before": "It's",
+					"after": "colder today, but not much.",
+					"answer": "slightly"
+				},
+				{
+					"before": "",
+					"after": "my old job, this one is easier.",
+					"answer": "Compared to"
+				},
+				{
+					"before": "Maine is",
+					"after": "beautiful as Oregon.",
+					"answer": "just as"
+				},
+				{
+					"before": "I",
+					"after": "seeing you.",
+					"answer": "look forward to"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 7: *since*, *had* + participio, *if* + pasado, *must be*, *said that*, *a few* y *such*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I've been waiting ___ ten o'clock. (desde)",
+					"answer": "since"
+				},
+				{
+					"prompt": "The train ___ left before we arrived.",
+					"answer": "had"
+				},
+				{
+					"prompt": "If we ___ in Maine, we would eat lobster every day. (live)",
+					"answer": "lived"
+				},
+				{
+					"prompt": "He's ten. He ___ be a doctor! (imposible)",
+					"answer": "can't"
+				},
+				{
+					"prompt": "She ___ me that she was tired. (said / told)",
+					"answer": "told"
+				},
+				{
+					"prompt": "I have ___ friends here, so I'm not alone. (unos pocos)",
+					"answer": "a few"
+				},
+				{
+					"prompt": "It was ___ a long day! (tan largo)",
+					"answer": "such"
+				},
+				{
+					"prompt": "There is ___ of food for everybody. (de sobra)",
+					"answer": "plenty"
+				}
+			]
+		},
+		"write": {
+			"title": "A card about two places",
+			"intro": "Lee la ficha de Ana y escribe cinco frases tuyas que comparen dos ciudades o dos barrios que conozcas: tamaño, clima, edad.",
+			"model": {
+				"by": "Ana, on a card about two cities",
+				"de": "Bogotá is much bigger than Portland.\nPortland is not as busy as Bogotá.\nThe weather is far colder here than in Bogotá.\nThe more I walk here, the more I like it.\nMy coat here is twice as heavy as my coat in Bogotá.",
+				"en": "Bogotá es mucho más grande que Portland. Portland no es tan movida como Bogotá. Aquí el clima es mucho más frío que en Bogotá. Cuanto más camino aquí, más me gusta. Mi abrigo de aquí es el doble de pesado que mi abrigo de Bogotá."
+			},
+			"task": {
+				"title": "Your card",
+				"instruction": "Cinco frases tuyas que comparan dos lugares con las formas de este capítulo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My city is much",
+						"after": ""
+					},
+					{
+						"before": "It is not as",
+						"after": ""
+					},
+					{
+						"before": "The weather is far",
+						"after": ""
+					},
+					{
+						"before": "The more I",
+						"after": ""
+					},
+					{
+						"before": "It is twice as",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My city is much older than yours. It is not as big as Chicago. The weather is far warmer. The more I walk, the more I like it. It is twice as old as my school."
+			},
+			"checklist": [
+				"*as … as* para igual, *not as … as* para menos: nunca *as big than*",
+				"*much* o *far* + comparativo: *much bigger*, nunca *very bigger*",
+				"*-ed* para lo que siento, *-ing* para lo que lo provoca: *bored* y *boring*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuéntale a tu IA qué harías si vivieras en otra ciudad. Compáralas: *It's much bigger than…*, *It's not as … as…*, *The more …, the more …*."
+	},
+	"listen": {
+		"intro": "Es la conversación de Carla y Tom en una puerta de embarque. Escúchala entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo comparar con *as … as*, *not as … as* y *much bigger*",
+		"Puedo decir *the more …, the more …* y *twice as big as*",
+		"Puedo distinguir *bored* y *boring*, *interested* e *interesting*",
+		"Puedo entender una ficha que compara dos ciudades"
+	]
+}

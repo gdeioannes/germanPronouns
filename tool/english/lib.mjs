@@ -10,6 +10,8 @@
 // Compact forms:
 //   sentence   "I ____ Ana. | am | is, are, be | Yo soy Ana. | por qué (en español)"
 //              answers split on " / "; three wrong options split on ", "
+//   word order "She asked me ____. | where I lived | - | Me preguntó dónde vivía. | por qué | tiles: where, I, lived, did, live"
+//              the gap is built by tapping tiles into order; a tile no answer uses is a distractor
 //   tip        rule('Título', 'texto', [['English','español','focus,focus'], …],
 //                   ['pregunta ____', 'right', 'wrong / wrong', 'por qué'], { trap, visual })
 //   word       "a house = casa", "an apple = manzana" (a countable noun with a / an),
@@ -86,8 +88,18 @@ export function fill(id, title, h) {
 	const sentences = [];
 	for (const [label, text] of Object.entries(groups)) {
 		for (const line of text.trim().split('\n').map((l) => l.trim()).filter(Boolean)) {
-			const [sentence, ans, wrong, english, why] = split(line, '|');
+			const [sentence, ans, wrong, english, why, tiles] = split(line, '|');
 			if (!why) throw new Error(`${id}: incomplete line "${line}"`);
+			// A word-order item: "… | why | tiles: where, I, lived, did" and "-" for the wrong options.
+			if (tiles) {
+				if (!tiles.startsWith('tiles:')) throw new Error(`${id}: sixth field must be "tiles: a, b, c" in "${line}"`);
+				sentences.push({
+					subjectKey: '', categoryLabel: label, sentence,
+					acceptedAnswers: split(ans, ' / '), english,
+					tiles: split(tiles.slice(6), ','), hard: true, why
+				});
+				continue;
+			}
 			sentences.push({
 				subjectKey: '', categoryLabel: label, sentence,
 				acceptedAnswers: split(ans, ' / '), english,

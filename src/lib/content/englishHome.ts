@@ -9,7 +9,9 @@ export const ENGLISH_LEVELS = [
 	{ level: 'A1.1', name: 'First steps', line: 'Di quién eres, deletrea tu nombre, pide un café y entiende el precio.', photo: 'en_a1_1_foto_diner' },
 	{ level: 'A1.2', name: 'Every day', line: 'Tu día, tu semana, lo que te gusta y lo que vas a hacer el sábado.', photo: 'en_a1_2_foto_cablecar' },
 	{ level: 'A2.1', name: 'Stories', line: 'Cuenta la historia: adónde fuiste, qué pasó y cómo era todo antes.', photo: 'en_a2_1_foto_canyon' },
-	{ level: 'A2.2', name: 'Plans and advice', line: 'Planes, consejos, el médico, las compras y un correo bien escrito.', photo: 'en_a2_2_foto_brooklyn' }
+	{ level: 'A2.2', name: 'Plans and advice', line: 'Planes, consejos, el médico, las compras y un correo bien escrito.', photo: 'en_a2_2_foto_brooklyn' },
+	{ level: 'B1.1', name: 'Life stories', line: 'Lo que llevas años haciendo, historias verdaderas, y qué harías si pudieras.', photo: 'en_b1_1_foto_niagara' },
+	{ level: 'B1.2', name: 'Opinions and the news', line: 'Noticias, misterios del pasado, lo que habría pasado y tu opinión bien defendida.', photo: 'en_b1_2_foto_saguaro' }
 ];
 
 export const ENGLISH_TRY = [

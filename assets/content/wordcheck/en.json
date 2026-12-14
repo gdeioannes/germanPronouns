@@ -5,7 +5,7 @@
     "across levels, the second field the Spanish meaning (Latin American). Easy cognates (hotel, taxi,",
     "hospital) are left out: a Spanish speaker knows them without any English, so they would measure nothing.",
     "fakes: made-up words that look English. They must not be real words; src/lib/domain/wordCheck.test.ts",
-    "checks them against every word the English course uses. The course stops at A2, so only tier a is used."
+    "checks them against every word the English course uses. Tier a is for the A levels, tier b for B1; the course stops at B1, so tier c is empty."
   ],
   "levels": [
     {
@@ -73,6 +73,45 @@
         ["polite", "educado"], ["worn", "gastado"], ["instead", "en cambio"], ["although", "aunque"],
         ["unless", "a menos que"]
       ]
+    },
+    {
+      "level": "B1.1",
+      "words": [
+        ["lighthouse", "faro"], ["brass", "latón"], ["slavery", "esclavitud"], ["lid", "tapa"],
+        ["wagon", "carreta"], ["steamboat", "barco de vapor"], ["freedom", "libertad"], ["snowstorm", "tormenta de nieve"],
+        ["raise", "aumento de sueldo"], ["apology", "disculpa"], ["shared", "compartido"], ["badge", "placa, insignia"],
+        ["exhausted", "agotado"], ["charger", "cargador"], ["drawing", "dibujo"], ["headline", "titular"],
+        ["heater", "calefacción, calentador"], ["repairman", "técnico"], ["unbelievable", "increíble"], ["hometown", "ciudad natal"],
+        ["lonely", "solo (triste)"], ["quilt", "colcha de retazos"], ["tool", "herramienta"], ["seller", "vendedor"],
+        ["lobster", "langosta de mar"], ["settler", "colono"], ["mild", "templado, suave"], ["stuck", "atascado"],
+        ["tiring", "agotador"], ["annoying", "molesto, fastidioso"], ["overtime", "horas extra"], ["paycheck", "cheque de pago"],
+        ["payroll", "nómina"], ["whiteboard", "pizarra blanca"], ["couch", "sofá"], ["briefcase", "maletín"],
+        ["wheelchair", "silla de ruedas"], ["nap", "siesta"], ["pond", "estanque"], ["waterfall", "cascada, catarata"],
+        ["dam", "presa"], ["bare", "desnudo"], ["grandchild", "nieto"], ["outlet", "enchufe"],
+        ["deadline", "fecha límite"], ["employer", "empleador"], ["budget", "presupuesto"], ["internship", "pasantía"],
+        ["unemployed", "desempleado"], ["bruise", "moretón"], ["rash", "sarpullido"], ["layover", "escala"],
+        ["customs", "aduana"]
+      ]
+    },
+    {
+      "level": "B1.2",
+      "words": [
+        ["roof", "techo"], ["honestly", "sinceramente"], ["winner", "ganador"], ["fence", "cerca"],
+        ["molasses", "melaza"], ["wave", "ola"], ["foundation", "cimientos"], ["court", "tribunal"],
+        ["heel", "tacón"], ["injured", "lesionado"], ["regret", "arrepentimiento"], ["soaked", "empapado"],
+        ["clue", "pista"], ["supplies", "provisiones"], ["inland", "hacia el interior"], ["fate", "destino"],
+        ["proud", "orgulloso"], ["neither", "ni, tampoco"], ["flood", "inundación"], ["levee", "dique, muro de contención"],
+        ["lesson", "lección"], ["luckily", "por suerte"], ["knee", "rodilla"], ["paperwork", "trámites, papeleo"],
+        ["unfair", "injusto"], ["salty", "salado"], ["bitter", "amargo"], ["kindness", "amabilidad"],
+        ["improvement", "mejora"], ["tasteless", "sin sabor"], ["untidy", "desordenado"], ["loyal", "leal"],
+        ["source", "fuente"], ["witness", "testigo"], ["repairs", "reparaciones"], ["ladder", "escalera de mano"],
+        ["wheelbarrow", "carretilla"], ["cobweb", "telaraña"], ["hammer", "martillo"], ["flashlight", "linterna"],
+        ["rope", "cuerda"], ["padlock", "candado"], ["hedge", "seto"], ["swing", "columpio"],
+        ["seesaw", "sube y baja, balancín"], ["swan", "cisne"], ["oar", "remo"], ["waste", "residuos, desperdicio"],
+        ["endangered", "en peligro de extinción"], ["litter", "basura en la calle"], ["hassle", "molestia"], ["endless", "interminable"],
+        ["fuel", "combustible"], ["backyard", "patio trasero"], ["fur", "pelo (de un animal)"], ["drought", "sequía"],
+        ["wildfire", "incendio forestal"], ["wrench", "llave de tuercas"]
+      ]
     }
   ],
   "fakes": {
@@ -82,7 +121,11 @@
       "brunder", "vosh", "spratch", "strell", "quorble", "gorpish",
       "nubbet", "frodge", "snoddle", "dwimble", "crantle", "trelling"
     ],
-    "b": [],
+    "b": [
+      "blenk", "frastle", "quimber", "snerp", "tolmish", "vrindle",
+      "glurp", "pranty", "zorble", "thwick", "mungle", "crosh",
+      "dembling", "strovey", "plimmer", "gretch"
+    ],
     "c": []
   }
 }

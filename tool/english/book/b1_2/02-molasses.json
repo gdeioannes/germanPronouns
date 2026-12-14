@@ -1,0 +1,1692 @@
+{
+	"id": "molasses",
+	"n": 2,
+	"title": "It has been rebuilt",
+	"subtitle": "La pasiva en todos los tiempos (is being repaired, has been built, will be opened) y have something done: I had my hair cut",
+	"world": "The North End, Boston",
+	"accent": "mustard",
+	"quiz": "en_b1_2_passive_tenses",
+	"listenQuiz": "en_b1_2_listen_salon",
+	"speakQuiz": "en_b1_2_speak_have",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "The flood, tools and building, services",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_molasses",
+				"for": "The day Boston was flooded with molasses",
+				"note": "El mismo desastre contado como una noticia, con más datos."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "The passive in every tense",
+				"note": "Elige to be en el tiempo que toca."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_have_done",
+				"for": "Have something done",
+				"note": "Completa con have o get, el objeto y el participio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "The newspaper page",
+				"note": "Más frases como las de una noticia."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de la pasiva en varios tiempos."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_have_done",
+				"for": "Exercises 4, 6 and 7",
+				"note": "Más práctica de have / get something done."
+			},
+			{
+				"quiz": "en_b1_2_listen_salon",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha a Carla en la peluquería: es otra conversación, no la de Ana, Tom y Ben."
+			},
+			{
+				"quiz": "en_b1_2_speak_have",
+				"for": "Say it aloud",
+				"note": "Repite frases con would've, should've y had been."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del desastre, de las herramientas y las obras, y de los servicios que pagas para que otro los haga. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The flood · la inundación",
+				"items": [
+					{
+						"de": "molasses",
+						"en": "melaza",
+						"image": "enb_molasses"
+					},
+					{
+						"de": "disaster",
+						"en": "desastre"
+					},
+					{
+						"de": "burst, burst",
+						"en": "reventar"
+					},
+					{
+						"de": "foundation",
+						"en": "cimientos"
+					},
+					{
+						"de": "wreckage",
+						"en": "escombros, restos",
+						"image": "enb_wreckage"
+					},
+					{
+						"de": "fireboat",
+						"en": "barco de bomberos",
+						"image": "enb_fireboat"
+					},
+					{
+						"de": "rescue",
+						"en": "rescate"
+					},
+					{
+						"de": "cleanup",
+						"en": "limpieza"
+					},
+					{
+						"de": "victim",
+						"en": "víctima"
+					},
+					{
+						"de": "court",
+						"en": "tribunal"
+					},
+					{
+						"de": "auditor",
+						"en": "auditor"
+					},
+					{
+						"de": "structure",
+						"en": "estructura"
+					}
+				]
+			},
+			{
+				"title": "Tools and building · herramientas y obras",
+				"items": [
+					{
+						"de": "pump",
+						"en": "bomba (de agua)",
+						"image": "cpd_pumpe"
+					},
+					{
+						"de": "barrel",
+						"en": "barril",
+						"image": "fass"
+					},
+					{
+						"de": "hose",
+						"en": "manguera",
+						"image": "gartenschlauch"
+					},
+					{
+						"de": "traffic cone",
+						"en": "cono vial",
+						"image": "leitkegel"
+					},
+					{
+						"de": "excavator",
+						"en": "excavadora",
+						"image": "cpd_bagger"
+					},
+					{
+						"de": "spirit level",
+						"en": "nivel (de burbuja)",
+						"image": "wasserwaage"
+					},
+					{
+						"de": "jerrycan",
+						"en": "bidón",
+						"image": "kanister"
+					},
+					{
+						"de": "funnel",
+						"en": "embudo",
+						"image": "trichter"
+					},
+					{
+						"de": "trowel",
+						"en": "paleta (de albañil)",
+						"image": "kelle"
+					},
+					{
+						"de": "clamp",
+						"en": "prensa de tornillo",
+						"image": "cpd_schraubzwinge"
+					},
+					{
+						"de": "vise",
+						"en": "tornillo de banco",
+						"image": "schraubstock"
+					}
+				]
+			},
+			{
+				"title": "Having it done · que otro lo haga",
+				"items": [
+					{
+						"de": "salon",
+						"en": "peluquería, salón"
+					},
+					{
+						"de": "stylist",
+						"en": "estilista, peluquero",
+						"image": "enb_stylist"
+					},
+					{
+						"de": "haircut",
+						"en": "corte de pelo"
+					},
+					{
+						"de": "manicure",
+						"en": "manicure",
+						"image": "enb_manicure"
+					},
+					{
+						"de": "locksmith",
+						"en": "cerrajero",
+						"image": "enb_locksmith"
+					},
+					{
+						"de": "plumber",
+						"en": "plomero"
+					},
+					{
+						"de": "electrician",
+						"en": "electricista"
+					},
+					{
+						"de": "repair shop",
+						"en": "taller de reparaciones"
+					},
+					{
+						"de": "dry cleaning",
+						"en": "tintorería"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The tank was built in 1915.",
+				"en": "El tanque se construyó en 1915."
+			},
+			{
+				"de": "A loud sound was heard.",
+				"en": "Se oyó un fuerte ruido."
+			},
+			{
+				"de": "Twenty-one people were killed.",
+				"en": "Murieron veintiuna personas."
+			},
+			{
+				"de": "The street is being cleaned.",
+				"en": "La calle se está limpiando."
+			},
+			{
+				"de": "The tank had been built before 1919.",
+				"en": "El tanque se había construido antes de 1919."
+			},
+			{
+				"de": "The streets have been rebuilt.",
+				"en": "Las calles se han reconstruido."
+			},
+			{
+				"de": "The results will be announced on Friday.",
+				"en": "Los resultados se anunciarán el viernes."
+			},
+			{
+				"de": "The form must be signed.",
+				"en": "El formulario tiene que firmarse."
+			},
+			{
+				"de": "Can this be fixed?",
+				"en": "¿Se puede arreglar esto?"
+			},
+			{
+				"de": "I had my hair cut yesterday.",
+				"en": "Ayer me cortaron el pelo."
+			}
+		],
+		"more": "Also on the waterfront · también en el puerto"
+	},
+	"opener": {
+		"photo": "b2en32_molasses_opener",
+		"caption": "Roofs, streets and the harbor: the North End of Boston seen from above.",
+		"questions": [
+			"Are the buildings old or new?",
+			"Can you see the water? What is on it?",
+			"What color are most of the buildings?"
+		],
+		"fact": "El North End es el barrio italiano de Boston y uno de los más antiguos de la ciudad: calles estrechas, casas de ladrillo y el puerto muy cerca.",
+		"en": {
+			"caption": "Techos, calles y el puerto: el barrio North End de Boston visto desde arriba.",
+			"questions": [
+				"¿Los edificios son antiguos o nuevos?",
+				"¿Se ve el agua? ¿Qué hay en ella?",
+				"¿De qué color son la mayoría de los edificios?"
+			]
+		},
+		"labels": [
+			{
+				"de": "bridge",
+				"en": "puente",
+				"x": 50,
+				"y": 13,
+				"image": "cpd_bruecke"
+			},
+			{
+				"de": "storage tank",
+				"en": "tanque de almacenamiento",
+				"x": 81,
+				"y": 15,
+				"side": "left"
+			},
+			{
+				"de": "harbor",
+				"en": "puerto",
+				"x": 90,
+				"y": 21,
+				"side": "left"
+			},
+			{
+				"de": "sailboat",
+				"en": "velero",
+				"x": 87,
+				"y": 27,
+				"side": "left",
+				"image": "segelboot"
+			},
+			{
+				"de": "pier",
+				"en": "muelle",
+				"x": 51,
+				"y": 26
+			},
+			{
+				"de": "warehouse",
+				"en": "almacén, bodega",
+				"x": 46,
+				"y": 33
+			},
+			{
+				"de": "cupola",
+				"en": "cúpula pequeña",
+				"x": 28,
+				"y": 37
+			},
+			{
+				"de": "brick building",
+				"en": "edificio de ladrillo",
+				"x": 79,
+				"y": 38,
+				"side": "left"
+			},
+			{
+				"de": "rooftop",
+				"en": "azotea, techo plano",
+				"x": 68,
+				"y": 67
+			},
+			{
+				"de": "skylight",
+				"en": "claraboya",
+				"x": 79,
+				"y": 85,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "The day Boston was sticky",
+		"intro": "Ms. Grant lleva a su clase a pasear por el North End de Boston. Allí ocurrió, en 1919, uno de los desastres más raros de Estados Unidos. Ana, Omar y Tom la escuchan, y Tom tiene su propia desgracia pegajosa.",
+		"photos": [
+			{
+				"photo": "b2en32_molasses_read1",
+				"caption": "The wreckage and the crowd after the flood, January 1919."
+			},
+			{
+				"photo": "b2en32_molasses_read2",
+				"caption": "Wreckage under the elevated railway, 1919."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Here we are in the North End of Boston. One of the strangest disasters in American history happened near this harbor."
+			},
+			{
+				"who": "Omar",
+				"de": "What happened, Ms. Grant?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "On January 15, 1919, a huge tank burst open. It had been built in 1915 to store molasses."
+			},
+			{
+				"who": "Tom",
+				"de": "Molasses? Like in cookies?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Yes, a thick, sweet syrup. About 2.3 million gallons had been stored in the tank."
+			},
+			{
+				"who": "Ana",
+				"de": "That's a lot of syrup. What happened next?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "A loud sound was heard across the neighborhood. Then a wave of molasses, perhaps 25 feet high, rushed down the streets at about 35 miles an hour."
+			},
+			{
+				"who": "Omar",
+				"de": "That's very fast!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Buildings were pushed off their foundations, and part of the elevated railway was damaged. Twenty-one people were killed."
+			},
+			{
+				"who": "Ana",
+				"de": "How terrible. How was the street cleaned?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "With salt water, which was pumped from fireboats in the harbor. The cleanup took weeks."
+			},
+			{
+				"who": "Tom",
+				"de": "Who was blamed?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "At first, the company said that the tank had been damaged by a bomb. But after a long court case, an auditor appointed by the court found that the tank had been badly built."
+			},
+			{
+				"who": "Omar",
+				"de": "So the company had to pay?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Yes. It was ordered to pay money to the victims' families. Today the plans for big structures must be checked by engineers, and the neighborhood has been rebuilt."
+			},
+			{
+				"who": "Tom",
+				"de": "Ugh! I stepped in something sticky!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Don't worry, Tom. That isn't molasses. It's chewing gum."
+			},
+			{
+				"who": "Tom",
+				"de": "I'll have my shoes cleaned today. I'm not walking around like this."
+			},
+			{
+				"who": "Omar",
+				"de": "Or you can clean them yourself, Tom. It's free."
+			}
+		],
+		"en": "Ms. Grant: Aquí estamos, en el North End de Boston. Uno de los desastres más extraños de la historia de Estados Unidos ocurrió cerca de este puerto. · Omar: ¿Qué pasó, Ms. Grant? · Ms. Grant: El 15 de enero de 1919 reventó un enorme tanque. Se había construido en 1915 para guardar melaza. · Tom: ¿Melaza? ¿Como en las galletas? · Ms. Grant: Sí, un jarabe espeso y dulce. En el tanque se habían almacenado unos 2,3 millones de galones. · Ana: Es muchísimo jarabe. ¿Qué pasó después? · Ms. Grant: Se oyó un fuerte ruido por todo el barrio. Luego una ola de melaza, de quizá 25 pies de altura, bajó por las calles a unas 35 millas por hora. · Omar: ¡Qué rápido! · Ms. Grant: Los edificios fueron empujados fuera de sus cimientos y se dañó un tramo del ferrocarril elevado. Murieron veintiuna personas. · Ana: Qué terrible. ¿Cómo se limpió la calle? · Ms. Grant: Con agua salada, que se bombeó desde barcos de bomberos del puerto. La limpieza duró semanas. · Tom: ¿A quién se culpó? · Ms. Grant: Al principio, la empresa dijo que el tanque había sido dañado por una bomba. Pero tras un largo juicio, un auditor designado por el tribunal concluyó que el tanque había sido mal construido. · Omar: ¿Entonces la empresa tuvo que pagar? · Ms. Grant: Sí. Se le ordenó pagar dinero a las familias de las víctimas. Hoy los planos de las grandes estructuras tienen que ser revisados por ingenieros, y el barrio se ha reconstruido. · Tom: ¡Puaj! ¡Pisé algo pegajoso! · Ms. Grant: Tranquilo, Tom. Eso no es melaza. Es chicle. · Tom: Hoy mismo mando limpiar mis zapatos. No pienso caminar así. · Omar: O puedes limpiarlos tú mismo, Tom. Es gratis.",
+		"fact": "El 15 de enero de 1919 un tanque reventó y una ola de melaza mató a 21 personas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The tank was built in",
+						"options": [
+							"1915",
+							"1919"
+						],
+						"after": ".",
+						"answer": "1915"
+					},
+					{
+						"before": "The tank was used to store",
+						"options": [
+							"molasses",
+							"water"
+						],
+						"after": ".",
+						"answer": "molasses"
+					},
+					{
+						"before": "The wave moved at about",
+						"options": [
+							"35 miles an hour",
+							"5 miles an hour"
+						],
+						"after": ".",
+						"answer": "35 miles an hour"
+					},
+					{
+						"before": "The streets were cleaned with",
+						"options": [
+							"salt water",
+							"soap"
+						],
+						"after": ".",
+						"answer": "salt water"
+					},
+					{
+						"before": "At first, the company said the tank had been damaged by a",
+						"options": [
+							"bomb",
+							"storm"
+						],
+						"after": ".",
+						"answer": "bomb"
+					},
+					{
+						"before": "The auditor was appointed by the",
+						"options": [
+							"court",
+							"company"
+						],
+						"after": ".",
+						"answer": "court"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Twenty-one people were",
+						"after": ".",
+						"answer": "killed"
+					},
+					{
+						"before": "About 2.3 million gallons had been",
+						"after": "in the tank.",
+						"answer": "stored"
+					},
+					{
+						"before": "A loud sound was",
+						"after": "across the neighborhood.",
+						"answer": "heard"
+					},
+					{
+						"before": "The company was ordered to",
+						"after": "money to the victims' families.",
+						"answer": "pay"
+					},
+					{
+						"before": "Tom stepped in chewing",
+						"after": ".",
+						"answer": "gum"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The passive in every tense",
+			"subheading": "To be en el tiempo que toca + participio: is being repaired, has been built, will be opened, must be signed",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "One rule, every tense",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"presente",
+							"is / are + participio",
+							"English **is spoken** here."
+						],
+						[
+							"pasado",
+							"was / were + participio",
+							"The tank **was built** in 1915."
+						],
+						[
+							"present perfect",
+							"has / have been + participio",
+							"The streets **have been rebuilt**."
+						],
+						[
+							"presente continuo",
+							"is / are being + participio",
+							"The street **is being cleaned**."
+						],
+						[
+							"futuro",
+							"will be + participio",
+							"The results **will be announced**."
+						],
+						[
+							"modal",
+							"can / must be + participio",
+							"The form **must be signed**."
+						],
+						[
+							"past perfect",
+							"had been + participio",
+							"The tank **had been built** before 1919."
+						]
+					],
+					"note": "Pasa *to be* al tiempo de la frase activa. **El participio no cambia.**"
+				},
+				{
+					"kind": "pairs",
+					"title": "Is being or has been?",
+					"rows": [
+						{
+							"a": "The road **is being repaired**. (workers are there now)",
+							"b": "Se está arreglando la calle."
+						},
+						{
+							"a": "The road **has been repaired**. (it is finished)",
+							"b": "Ya se ha arreglado la calle."
+						},
+						{
+							"a": "The road **will be repaired** in May.",
+							"b": "La calle se arreglará en mayo."
+						},
+						{
+							"a": "The road **had been repaired** before the storm.",
+							"b": "La calle se había arreglado antes de la tormenta."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"to be",
+						"participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The tank"
+								},
+								{
+									"de": "had been"
+								},
+								{
+									"de": "built in 1915."
+								}
+							],
+							"en": "El tanque se había construido en 1915."
+						},
+						{
+							"cells": [
+								{
+									"de": "The street"
+								},
+								{
+									"de": "is being"
+								},
+								{
+									"de": "cleaned."
+								}
+							],
+							"en": "La calle se está limpiando."
+						},
+						{
+							"cells": [
+								{
+									"de": "The plans"
+								},
+								{
+									"de": "must be"
+								},
+								{
+									"de": "checked."
+								}
+							],
+							"en": "Los planos tienen que revisarse."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The bridge is repairing»",
+					"text": "En español dices «se está reparando» sin pensar en *ser*. En inglés la pasiva siempre lleva **to be** y el participio: *The bridge is repairing* y *It has been repair* están mal. Di **The bridge is being repaired** y **It has been repaired**. Y el *by* solo si importa quién lo hizo: **The book was written by a nurse.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The street",
+						"options": [
+							"is being cleaned",
+							"is cleaning",
+							"has cleaned"
+						],
+						"after": "right now.",
+						"answer": "is being cleaned"
+					},
+					{
+						"before": "Twenty-one people",
+						"options": [
+							"were killed",
+							"have killed",
+							"was killed"
+						],
+						"after": "in 1919.",
+						"answer": "were killed"
+					},
+					{
+						"before": "When we arrived, the tickets",
+						"options": [
+							"had been sold",
+							"have been sold",
+							"were selling"
+						],
+						"after": ".",
+						"answer": "had been sold"
+					},
+					{
+						"before": "The results",
+						"options": [
+							"will be announced",
+							"will announce",
+							"will be announce"
+						],
+						"after": "on Friday.",
+						"answer": "will be announced"
+					},
+					{
+						"before": "The form must",
+						"options": [
+							"be signed",
+							"signed",
+							"be sign"
+						],
+						"after": "today.",
+						"answer": "be signed"
+					},
+					{
+						"before": "The old station",
+						"options": [
+							"has been closed",
+							"has closed",
+							"is closing"
+						],
+						"after": "since March.",
+						"answer": "has been closed"
+					}
+				]
+			},
+			"fact": "En una noticia la pasiva es muy frecuente: importa el hecho, no quién lo hizo."
+		},
+		{
+			"heading": "Have something done",
+			"subheading": "Cuando otra persona hace algo por ti: I had my hair cut, we're having the roof repaired",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Have + object + participle",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"presente",
+							"have / has + objeto + participio",
+							"I **have my hair cut** every month."
+						],
+						[
+							"pasado",
+							"had / got + objeto + participio",
+							"I **had my car fixed**."
+						],
+						[
+							"continuo",
+							"am / is / are having + objeto + participio",
+							"We're **having the roof repaired**."
+						],
+						[
+							"futuro",
+							"will have / get + objeto + participio",
+							"I'll **get it done**."
+						]
+					],
+					"note": "**Get** es más informal que *have* y vale casi siempre: *I got my passport renewed.* Normalmente no se nombra a quien lo hace; con *by* sí se puede: *We had the walls painted by a company.*"
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto + have",
+						"lo que se hace",
+						"participio"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I had"
+								},
+								{
+									"de": "my car"
+								},
+								{
+									"de": "fixed."
+								}
+							],
+							"en": "Me arreglaron el carro."
+						},
+						{
+							"cells": [
+								{
+									"de": "She has"
+								},
+								{
+									"de": "her hair"
+								},
+								{
+									"de": "cut every month."
+								}
+							],
+							"en": "Se corta el pelo (en la peluquería) cada mes."
+						},
+						{
+							"cells": [
+								{
+									"de": "We're having"
+								},
+								{
+									"de": "the roof"
+								},
+								{
+									"de": "repaired."
+								}
+							],
+							"en": "Nos están reparando el techo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "I did it, or someone did it for me",
+					"rows": [
+						{
+							"a": "I **fixed** my car.",
+							"b": "Yo arreglé mi carro (lo hice yo)."
+						},
+						{
+							"a": "I **had my car fixed**.",
+							"b": "Me arreglaron el carro (lo hizo otra persona)."
+						},
+						{
+							"a": "I **painted** the fence **myself**.",
+							"b": "Pinté la cerca yo mismo."
+						},
+						{
+							"a": "She **had her bag stolen**.",
+							"b": "Le robaron la bolsa (algo malo que te pasa)."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I cut my hair at the salon»",
+					"text": "En español «me corté el pelo» puede ser que lo hiciste tú o que lo hizo la peluquera. En inglés se distingue: *I cut my hair at the salon* suena a que **tú** tomaste las tijeras. Para un servicio di **I had my hair cut**. Y no se dice *I had cut my hair*: eso es un past perfect, otra idea."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I can't drive today. I'm having my car",
+						"options": [
+							"fixed",
+							"fix",
+							"fixing"
+						],
+						"after": ".",
+						"answer": "fixed"
+					},
+					{
+						"before": "She didn't paint the house. She",
+						"options": [
+							"had it painted",
+							"painted it",
+							"had painted it"
+						],
+						"after": ".",
+						"answer": "had it painted"
+					},
+					{
+						"before": "A company did the work. We",
+						"options": [
+							"had our windows replaced",
+							"had our windows replace",
+							"replaced had our windows"
+						],
+						"after": "last week.",
+						"answer": "had our windows replaced"
+					},
+					{
+						"before": "I need to",
+						"options": [
+							"get my eyes checked",
+							"get checked my eyes",
+							"my eyes get checked"
+						],
+						"after": ".",
+						"answer": "get my eyes checked"
+					},
+					{
+						"before": "He",
+						"options": [
+							"had his bag stolen",
+							"had stolen his bag",
+							"stole his bag"
+						],
+						"after": "at the station.",
+						"answer": "had his bag stolen"
+					},
+					{
+						"before": "I didn't hire anyone. I",
+						"options": [
+							"painted",
+							"had painted",
+							"had"
+						],
+						"after": "the walls myself.",
+						"answer": "painted"
+					}
+				]
+			},
+			"fact": "Para algo malo que te pasa también se usa *have*: *She had her bag stolen.* En español dices «le robaron la bolsa»; en inglés, *have* + objeto + participio."
+		}
+	],
+	"document": {
+		"photo": "b2en32_molasses_doc",
+		"caption": "A newspaper page from January 1919",
+		"intro": "Una página de periódico al estilo de 1919. El periódico, su nombre y el texto son inventados, pero los hechos son los de la historia que acabas de leer. Muchos verbos están en pasiva. *Dead* es «muertos» y *hurt* es «heridos».",
+		"fact": "En 1919 un periódico costaba solo unos centavos y sus noticias iban llenas de pasivas: lo importante era lo ocurrido, no quién lo hizo.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the newspaper",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The newspaper is called The Evening",
+						"after": ".",
+						"answer": "Lantern"
+					},
+					{
+						"before": "The paper costs",
+						"after": "cents.",
+						"answer": "two"
+					},
+					{
+						"before": "The page is from January",
+						"after": ", 1919.",
+						"answer": "17"
+					},
+					{
+						"before": "Twenty-",
+						"after": "people are dead.",
+						"answer": "one"
+					},
+					{
+						"before": "The tank had been built in",
+						"after": ".",
+						"answer": "1915"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The sound was heard shortly after",
+						"options": [
+							"noon",
+							"midnight"
+						],
+						"after": ".",
+						"answer": "noon"
+					},
+					{
+						"before": "The wave rushed down the street at about",
+						"options": [
+							"thirty-five",
+							"twenty-five"
+						],
+						"after": "miles an hour.",
+						"answer": "thirty-five"
+					},
+					{
+						"before": "The streets are being cleaned with",
+						"options": [
+							"salt water",
+							"sand"
+						],
+						"after": ".",
+						"answer": "salt water"
+					},
+					{
+						"before": "The company says the tank had been damaged by a",
+						"options": [
+							"bomb",
+							"storm"
+						],
+						"after": ".",
+						"answer": "bomb"
+					},
+					{
+						"before": "The injured have been taken to",
+						"options": [
+							"hospitals",
+							"the harbor"
+						],
+						"after": ".",
+						"answer": "hospitals"
+					},
+					{
+						"before": "The rescue work will continue until",
+						"options": [
+							"night",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "night"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which tense?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The old library",
+					"options": [
+						"is being repaired",
+						"has been repaired",
+						"will be repaired"
+					],
+					"after": "right now, so it is closed.",
+					"answer": "is being repaired"
+				},
+				{
+					"before": "Look! Half the cake",
+					"options": [
+						"has been eaten",
+						"is being eating",
+						"had eaten"
+					],
+					"after": "already.",
+					"answer": "has been eaten"
+				},
+				{
+					"before": "The tickets",
+					"options": [
+						"will be sold",
+						"were sold",
+						"are selling"
+					],
+					"after": "next week.",
+					"answer": "will be sold"
+				},
+				{
+					"before": "By the time we arrived, the tickets",
+					"options": [
+						"had been sold",
+						"have been sold",
+						"will be sold"
+					],
+					"after": ".",
+					"answer": "had been sold"
+				},
+				{
+					"before": "The documents can",
+					"options": [
+						"be signed",
+						"signed",
+						"be sign"
+					],
+					"after": "online.",
+					"answer": "be signed"
+				},
+				{
+					"before": "A new bridge",
+					"options": [
+						"is being built",
+						"is building",
+						"has built"
+					],
+					"after": "at the moment.",
+					"answer": "is being built"
+				},
+				{
+					"before": "How many languages",
+					"options": [
+						"are spoken",
+						"speak",
+						"are speaking"
+					],
+					"after": "in Switzerland?",
+					"answer": "are spoken"
+				},
+				{
+					"before": "Children under six must not",
+					"options": [
+						"be left",
+						"leave",
+						"be leave"
+					],
+					"after": "alone.",
+					"answer": "be left"
+				}
+			]
+		},
+		{
+			"title": "Make it passive",
+			"instruction": "Escribe la forma pasiva del verbo entre paréntesis, en el tiempo que indica.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The new library",
+					"after": "in May. (will / open)",
+					"answer": "will be opened"
+				},
+				{
+					"before": "The window",
+					"after": "by a ball last week. (break)",
+					"answer": "was broken"
+				},
+				{
+					"before": "My car",
+					"after": "three times this year. (has / repair)",
+					"answer": "has been repaired"
+				},
+				{
+					"before": "A new bridge",
+					"after": "now. (is / build)",
+					"answer": "is being built"
+				},
+				{
+					"before": "The winners",
+					"after": "tomorrow. (will / announce)",
+					"answer": "will be announced"
+				},
+				{
+					"before": "The package",
+					"after": "to the wrong house yesterday. (deliver)",
+					"answer": "was delivered"
+				},
+				{
+					"before": "By noon, all the packages",
+					"after": ". (had / deliver)",
+					"answer": "had been delivered"
+				},
+				{
+					"before": "The old streets",
+					"after": "since the flood. (have / rebuild)",
+					"answer": "have been rebuilt"
+				}
+			],
+			"note": "Escribe to be en el tiempo que toca y el participio."
+		},
+		{
+			"title": "Active and passive",
+			"instruction": "Une cada frase activa con la misma frase en pasiva.",
+			"kind": "match",
+			"left": [
+				"They built the tank in 1915.",
+				"Someone heard a loud sound.",
+				"Workers are cleaning the street.",
+				"The company will pay the families.",
+				"Engineers must check the plans.",
+				"Somebody has stolen my bike."
+			],
+			"right": [
+				"The families will be paid.",
+				"My bike has been stolen.",
+				"The street is being cleaned.",
+				"The plans must be checked.",
+				"A loud sound was heard.",
+				"The tank was built in 1915."
+			],
+			"answers": [
+				5,
+				4,
+				2,
+				0,
+				3,
+				1
+			]
+		},
+		{
+			"title": "Someone did it for me",
+			"instruction": "Escribe la parte que falta para decir que otra persona lo hizo (o lo hará) por ti.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "A plumber repaired our sink. → We had ___.",
+					"answer": "our sink repaired"
+				},
+				{
+					"prompt": "A stylist cut Carla's hair. → Carla had ___.",
+					"answer": "her hair cut"
+				},
+				{
+					"prompt": "A company painted the house. → They had ___.",
+					"answer": "the house painted"
+				},
+				{
+					"prompt": "A thief stole Omar's bike. → Omar had ___.",
+					"answer": "his bike stolen"
+				},
+				{
+					"prompt": "A locksmith changed my locks. → I had ___.",
+					"answer": "my locks changed"
+				},
+				{
+					"prompt": "A dentist is checking Ana's teeth. → Ana is having ___.",
+					"answer": "her teeth checked"
+				},
+				{
+					"prompt": "A carpenter will install a new door. → We will have ___.",
+					"answer": "a new door installed"
+				},
+				{
+					"prompt": "Workers will clean the street tomorrow. → The street ___ tomorrow.",
+					"answer": "will be cleaned"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "At the hair salon",
+			"instruction": "Escucha la grabación de Carla en la peluquería (no son Ana, Tom y Ben; el peluquero se llama Ben, pero es otro Ben). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Carla's sister is getting married on ___.",
+					"answer": "Saturday"
+				},
+				{
+					"prompt": "The color is being mixed in the ___ room.",
+					"answer": "back"
+				},
+				{
+					"prompt": "Carla's bag will be kept at the ___.",
+					"answer": "desk"
+				},
+				{
+					"prompt": "The color must be left on for ___ minutes.",
+					"answer": "forty"
+				},
+				{
+					"prompt": "Carla has to be at the dress shop at ___.",
+					"answer": "four"
+				},
+				{
+					"prompt": "After an hour, cars are ___.",
+					"answer": "towed"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Have it done",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "She doesn't cut her own hair. She",
+					"options": [
+						"has it cut",
+						"cuts it",
+						"has cut it"
+					],
+					"after": "at the salon.",
+					"answer": "has it cut"
+				},
+				{
+					"before": "We're",
+					"options": [
+						"having",
+						"having had",
+						"have"
+					],
+					"after": "the roof repaired.",
+					"answer": "having"
+				},
+				{
+					"before": "Where did you",
+					"options": [
+						"have your passport renewed",
+						"renew your passport have",
+						"have renewed your passport"
+					],
+					"after": "?",
+					"answer": "have your passport renewed"
+				},
+				{
+					"before": "He",
+					"options": [
+						"had his car towed",
+						"had his car tow",
+						"had tow his car"
+					],
+					"after": "last night.",
+					"answer": "had his car towed"
+				},
+				{
+					"before": "I'd like to",
+					"options": [
+						"have these photos printed",
+						"have these photos printing",
+						"have print these photos"
+					],
+					"after": ".",
+					"answer": "have these photos printed"
+				},
+				{
+					"before": "My sister",
+					"options": [
+						"had her ears pierced",
+						"had her ears pierce",
+						"had pierce her ears"
+					],
+					"after": "when she was twelve.",
+					"answer": "had her ears pierced"
+				},
+				{
+					"before": "We need to",
+					"options": [
+						"have the windows installed",
+						"have the windows install",
+						"have install the windows"
+					],
+					"after": "before winter.",
+					"answer": "have the windows installed"
+				},
+				{
+					"before": "She",
+					"options": [
+						"had her bag stolen",
+						"had her bag steal",
+						"had her bag stole"
+					],
+					"after": "at the station.",
+					"answer": "had her bag stolen"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "The bridge is repairing now.",
+					"answer": "The bridge is being repaired now."
+				},
+				{
+					"prompt": "The results will announce on Friday.",
+					"answer": "The results will be announced on Friday."
+				},
+				{
+					"prompt": "The window was broke yesterday.",
+					"answer": "The window was broken yesterday."
+				},
+				{
+					"prompt": "We had painted the walls by a company.",
+					"answer": "We had the walls painted by a company."
+				},
+				{
+					"prompt": "The tank had build in 1915.",
+					"answer": "The tank had been built in 1915."
+				},
+				{
+					"prompt": "He had his phone steal.",
+					"answer": "He had his phone stolen."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Things that happen · lo que pasa",
+				"items": [
+					{
+						"de": "collapse",
+						"en": "derrumbarse",
+						"eg": "The old roof *collapsed* in the storm."
+					},
+					{
+						"de": "injure",
+						"en": "herir",
+						"eg": "Three people were *injured*."
+					},
+					{
+						"de": "steal, stole, stolen",
+						"en": "robar",
+						"eg": "My bike was *stolen* last night."
+					},
+					{
+						"de": "spill",
+						"en": "derramar",
+						"eg": "Tom *spilled* his coffee on the map."
+					},
+					{
+						"de": "leak",
+						"en": "gotear, tener una fuga",
+						"eg": "The old pipe *leaks*."
+					},
+					{
+						"de": "rust",
+						"en": "oxidarse",
+						"eg": "Metal *rusts* in water."
+					}
+				]
+			},
+			{
+				"title": "Services and news · servicios y noticias",
+				"items": [
+					{
+						"de": "renew",
+						"en": "renovar",
+						"eg": "I need to *renew* my passport."
+					},
+					{
+						"de": "tow",
+						"en": "remolcar",
+						"eg": "The car was *towed* last night."
+					},
+					{
+						"de": "pierce",
+						"en": "perforar",
+						"eg": "She had her ears *pierced*."
+					},
+					{
+						"de": "announce",
+						"en": "anunciar",
+						"eg": "The winner will be *announced* on Friday."
+					},
+					{
+						"de": "inspect",
+						"en": "inspeccionar",
+						"eg": "Engineers *inspect* every big building."
+					},
+					{
+						"de": "approve",
+						"en": "aprobar",
+						"eg": "The city must *approve* the plans."
+					},
+					{
+						"de": "require",
+						"en": "exigir, requerir",
+						"eg": "The job *requires* a lot of work."
+					}
+				]
+			},
+			{
+				"title": "Blame and proof · culpa y pruebas",
+				"items": [
+					{
+						"de": "blame",
+						"en": "culpar",
+						"eg": "Don't *blame* Tom. It was not his idea."
+					},
+					{
+						"de": "prove",
+						"en": "probar, demostrar",
+						"eg": "Nobody could *prove* it."
+					},
+					{
+						"de": "expert",
+						"en": "experto",
+						"eg": "An *expert* looked at the tank."
+					},
+					{
+						"de": "qualified",
+						"en": "calificado, titulado",
+						"eg": "Only *qualified* people can check the plans."
+					},
+					{
+						"de": "unsafe",
+						"en": "inseguro",
+						"eg": "The old bridge is *unsafe*."
+					},
+					{
+						"de": "pressure",
+						"en": "presión",
+						"eg": "The *pressure* in the tank was very high."
+					},
+					{
+						"de": "shortly after",
+						"en": "poco después de",
+						"eg": "We came home *shortly after* noon."
+					},
+					{
+						"de": "at once",
+						"en": "de inmediato",
+						"eg": "Please call me *at once*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: collapsed · renew · blame · expert · unsafe · stolen.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My passport is old. I need to",
+					"after": "it.",
+					"answer": "renew"
+				},
+				{
+					"before": "The roof of the old house",
+					"after": "in the storm.",
+					"answer": "collapsed"
+				},
+				{
+					"before": "Please don't",
+					"after": "me. It was not my fault.",
+					"answer": "blame"
+				},
+				{
+					"before": "The bridge is",
+					"after": ". Nobody is allowed to cross it.",
+					"answer": "unsafe"
+				},
+				{
+					"before": "Somebody took my bike. It was",
+					"after": "last night.",
+					"answer": "stolen"
+				},
+				{
+					"before": "She knows everything about old buildings. She is an",
+					"after": ".",
+					"answer": "expert"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, al capítulo 1: preguntas contadas y verbos como told me to, suggested o refused.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where do you work?» → She asked me where I ___.",
+					"answer": "worked"
+				},
+				{
+					"prompt": "«Do you like it?» → He asked if I ___ it.",
+					"answer": "liked"
+				},
+				{
+					"prompt": "The guard told us ___ to touch the wall.",
+					"answer": "not"
+				},
+				{
+					"prompt": "She suggested ___ a taxi.",
+					"answer": "taking"
+				},
+				{
+					"prompt": "He refused ___ the contract.",
+					"answer": "to sign"
+				},
+				{
+					"prompt": "Ana left the bakery because she had ___ to the U.S.",
+					"answer": "moved"
+				},
+				{
+					"prompt": "«tomorrow» becomes «the next ___».",
+					"answer": "day"
+				},
+				{
+					"prompt": "The manager told me ___ come on Friday.",
+					"answer": "to"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Things done for me",
+			"intro": "Lee cómo cuenta Tom todo lo que le hacen otras personas y escribe cinco frases sobre cosas que te hacen otros (o que te gustaría que te hicieran), con *have / get something done* y la pasiva.",
+			"model": {
+				"by": "Tom, about his week",
+				"de": "Last week I had my hair cut.\nThis week I'm having my car fixed.\nMy phone was repaired yesterday.\nNext month I'm going to get my teeth checked.\nSo many things are done for me, but nobody washes my dishes.",
+				"en": "La semana pasada me corté el pelo (en la peluquería). Esta semana me están arreglando el carro. Mi teléfono se reparó ayer. El mes que viene me van a revisar los dientes. Tantas cosas me las hacen otros, pero nadie me lava los platos."
+			},
+			"task": {
+				"title": "Your week",
+				"instruction": "Cinco frases sobre cosas que otros hacen por ti.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Last week I had",
+						"after": ""
+					},
+					{
+						"before": "This week I'm having",
+						"after": ""
+					},
+					{
+						"before": "Yesterday my",
+						"after": ""
+					},
+					{
+						"before": "I need to get",
+						"after": ""
+					},
+					{
+						"before": "Next month I'm going to have",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Last week I had my hair cut. This week I'm having the car washed. Yesterday my bag was repaired. I need to get my eyes checked. Next month I'm going to have the kitchen painted."
+			},
+			"checklist": [
+				"*have* o *get* + lo que se hace + participio: *had my hair cut*",
+				"el tiempo de *have* es el de la frase: *had*, *I'm having*, *I need to get*",
+				"los participios irregulares: *cut*, *stolen*, *done*, *built*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo leer una noticia en pasiva y entender qué pasó: A loud sound was heard",
+		"Puedo usar la pasiva en varios tiempos: is being repaired, has been built, will be opened",
+		"Puedo decir que otra persona hace algo por mí: I had my hair cut, we're having the roof repaired",
+		"Puedo contar un hecho de la historia: The tank had been built in 1915"
+	]
+}

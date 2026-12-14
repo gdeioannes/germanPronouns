@@ -69,6 +69,23 @@ export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-14",
     course: "en_cert_a1",
+    title: "Nivel B1: dos niveles nuevos",
+    highlight: true,
+    items: [
+      "El curso llega a B1 con dos niveles nuevos y 88 ejercicios: B1.1 «Life stories» (experiencias, historias y hábitos) y B1.2 «Opinions and the news» (noticias, misterios del pasado y opiniones). El curso tiene ahora 265 ejercicios.",
+      "B1.1 enseña el present perfect continuous, los tiempos de un relato con el past perfect, would y be used to, el second conditional y wish, las deducciones con must be y can't be, el reported speech y los question tags.",
+      "B1.2 enseña las preguntas y órdenes en reported speech, la pasiva en todos los tiempos, have something done, el third conditional, should have, must have y might have, las relativas con comas, el future continuous y el future perfect, y cómo dar tu opinión y contrastar ideas.",
+      "Las lecturas y las escuchas cuentan historias verdaderas: el hombre que viajó dentro de una caja para escapar de la esclavitud, el pueblo de Alaska que vive en un solo edificio, el verano en que las cataratas del Niágara se quedaron sin agua, la inundación de melaza de Boston y la colonia perdida de Roanoke.",
+      "Las explicaciones siguen en español, con los nombres de la gramática en inglés, como los vas a encontrar en otros libros y clases.",
+      "Nuevo tipo de ejercicio en B1: ordenar palabras. En 63 preguntas tocas las fichas en el orden correcto para armar la frase, en vez de escribirla.",
+      "La prueba de nivel llega ahora hasta B1: tiene palabras, gramática, una lectura y una escucha de los dos niveles nuevos.",
+      "Los libros de B1 todavía no existen: se están escribiendo y llegarán más adelante.",
+      "Cómo se hizo: con IA (Claude Opus 5.5). Cada mitad de nivel la escribió un agente y la revisaron otros dos, uno después del otro; ninguna persona la ha leído entera todavía.",
+    ],
+  },
+  {
+    date: "2026-12-14",
+    course: "en_cert_a1",
     title: "Libros A1 y A2: cada palabra tiene su dibujo",
     items: [
       "En los cuatro libros (A1.1, A1.2, A2.1 y A2.2), todas las palabras de la página de palabras de cada capítulo tienen ahora una tarjeta con dibujo. Antes, 372 palabras salían solo en una lista de texto debajo de las tarjetas.",
@@ -77,6 +94,28 @@ export const changelog: ChangelogEntry[] = [
       "Lo ves ya en el libro que se lee en la web. El PDF para descargar sigue siendo la primera edición, con la lista de texto: los dibujos entrarán en la próxima.",
       "Cómo se hizo: con IA. Las descripciones las escribió Claude y los dibujos los hizo un modelo de imágenes (Gemini); cinco se dibujaron a mano como gráficos. Se revisó cada dibujo, pero no cada página. Dos, «obvious» y «actually», son provisionales y se van a cambiar.",
     ],
+  },
+  {
+    date: "2026-12-14",
+    course: "all",
+    title: "Book pages: Read it. Hear it. Speak it. Check it.",
+    items: [
+      "Every book’s page now says in four verbs what the book and the app do together: read it in the book; hear it, speak it and check it in the free app. The four verbs also sit on a round seal on the cover.",
+      "A new button next to the download, “Try chapter 1 in the app”, opens the book’s first chapter in the app.",
+      "The section about the app now names speaking: repeat after the voice, then talk about the chapter with your own AI. The flashcards line made way for it; the flashcards themselves are still in the app.",
+      "The small tip that appeared after a few wrong answers (“Take your time with mistakes”) is gone: it was closed 40 times out of the 54 it was shown. The exercise still waits after a wrong answer, and the switch is still in Settings.",
+      "How it was done: by AI (Claude).",
+    ],
+    es: {
+      title: "Páginas de los libros: Léelo. Escúchalo. Dilo. Compruébalo.",
+      items: [
+        "La página de cada libro dice ahora en cuatro verbos lo que hacen juntos el libro y la app: léelo en el libro; escúchalo, dilo y compruébalo en la app gratuita. Los cuatro verbos están también en un sello redondo sobre la portada.",
+        "Un botón nuevo junto a la descarga, «Prueba el capítulo 1 en la app», abre el primer capítulo del libro en la app.",
+        "La sección sobre la app ahora nombra el hablar: repite después de la voz y luego habla del capítulo con tu propia IA.",
+        "El aviso pequeño que salía después de varios errores ya no aparece. El ejercicio sigue esperando después de una respuesta incorrecta, y puedes cambiarlo en Ajustes.",
+        "Cómo se hizo: con IA (Claude).",
+      ],
+    },
   },
   {
     date: "2026-12-12",

@@ -46,7 +46,9 @@ for (const file of readdirSync(BOOKS).filter((f) => /^[abc]\d_\d\.json$/.test(f)
 	const level = stem.toUpperCase().replace('_', '.');
 	if (only && only !== level) continue;
 	const book = JSON.parse(readFileSync(BOOKS + file, 'utf8'));
-	const prefix = german ? stem.replace('_', '') : COURSE_PREFIX[course] + stem.replace('_', '').slice(1);
+	// Another course numbers its bands A1 → 1, A2 → 2, B1 → 3, … so its codes never collide: e11 (A1.1), e31 (B1.1).
+	const band = (stem.charCodeAt(0) - 97) * 2 + Number(stem[1]);
+	const prefix = german ? stem.replace('_', '') : `${COURSE_PREFIX[course]}${band}${stem[3]}`;
 	/** This course's link for a kind and target (a target such as "A1.1/markt/woerter" repeats across courses). */
 	const has = (kind, target) => registry.links.some((l) => l.kind === kind && l.target === target && (l.course ?? 'de_cert_a1') === course);
 	const mint = (kind, target, note) => {

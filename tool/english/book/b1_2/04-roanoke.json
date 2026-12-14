@@ -1,0 +1,1627 @@
+{
+	"id": "roanoke",
+	"n": 4,
+	"title": "What happened to them?",
+	"subtitle": "Adivinar el pasado: must have, might have, can't have; y los datos extra entre comas: , who … , which …",
+	"world": "Roanoke Island, North Carolina",
+	"accent": "blue",
+	"quiz": "en_b1_2_past_deduction",
+	"listenQuiz": "en_b1_2_listen_missed_flight",
+	"speakQuiz": "en_b1_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "The colony, the dock, clues",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_roanoke",
+				"for": "The colony that disappeared",
+				"note": "La misma historia con más datos, hechos y deducciones mezclados."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_past_deduction",
+				"for": "Must have, might have, can't have",
+				"note": "Elige el grado de seguridad."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_non_defining",
+				"for": "Who, which, whose, where between commas",
+				"note": "Elige la palabra que une el dato extra."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_past_deduction",
+				"for": "The museum timeline",
+				"note": "Más pistas y deducciones."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_past_deduction",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de must have y can't have."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_non_defining",
+				"for": "Exercises 4, 6 and 7",
+				"note": "Más práctica de las cláusulas entre comas."
+			},
+			{
+				"quiz": "en_b1_2_listen_missed_flight",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha otra vez a Sam y Nora, la grabación del capítulo 3, con preguntas nuevas."
+			},
+			{
+				"quiz": "en_b1_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Deduce qué pasó con must have y might have."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de la colonia perdida, del muelle y de los barcos, y las de las pistas y los misterios. Tapa el español, di cada palabra en voz alta y pasa la página. Los nombres no llevan artículo en la lista.",
+		"groups": [
+			{
+				"title": "The lost colony · la colonia perdida",
+				"items": [
+					{
+						"de": "colony",
+						"en": "colonia",
+						"image": "enb_colony"
+					},
+					{
+						"de": "expedition",
+						"en": "expedición"
+					},
+					{
+						"de": "mapmaker",
+						"en": "cartógrafo"
+					},
+					{
+						"de": "native",
+						"en": "nativo"
+					},
+					{
+						"de": "inland",
+						"en": "hacia el interior"
+					},
+					{
+						"de": "carve",
+						"en": "tallar"
+					},
+					{
+						"de": "vanish",
+						"en": "desaparecer"
+					},
+					{
+						"de": "abandon",
+						"en": "abandonar"
+					},
+					{
+						"de": "evidence",
+						"en": "pruebas"
+					},
+					{
+						"de": "theory",
+						"en": "teoría"
+					},
+					{
+						"de": "ruins",
+						"en": "ruinas"
+					},
+					{
+						"de": "fate",
+						"en": "destino"
+					}
+				]
+			},
+			{
+				"title": "At the dock and the museum · muelle y museo",
+				"items": [
+					{
+						"de": "ship's bell",
+						"en": "campana del barco",
+						"image": "cpd_schiffsglocke"
+					},
+					{
+						"de": "winch",
+						"en": "cabrestante, torno",
+						"image": "cpd_seilwinde"
+					},
+					{
+						"de": "bollard",
+						"en": "bolardo",
+						"image": "cpd_poller"
+					},
+					{
+						"de": "jetty",
+						"en": "embarcadero",
+						"image": "steg"
+					},
+					{
+						"de": "chain",
+						"en": "cadena",
+						"image": "kette"
+					},
+					{
+						"de": "fishing net",
+						"en": "red de pesca",
+						"image": "fischernetz"
+					},
+					{
+						"de": "plank",
+						"en": "tabla",
+						"image": "brett"
+					},
+					{
+						"de": "sawhorse",
+						"en": "caballete",
+						"image": "cpd_saegebock"
+					},
+					{
+						"de": "hourglass",
+						"en": "reloj de arena",
+						"image": "cpd_sanduhr"
+					},
+					{
+						"de": "suit of armor",
+						"en": "armadura",
+						"image": "ritterruestung"
+					},
+					{
+						"de": "sandbag",
+						"en": "saco de arena",
+						"image": "sandsack"
+					}
+				]
+			},
+			{
+				"title": "Clues and mysteries · pistas y misterios",
+				"items": [
+					{
+						"de": "clue",
+						"en": "pista"
+					},
+					{
+						"de": "suspect",
+						"en": "sospechoso",
+						"image": "enb_suspect"
+					},
+					{
+						"de": "witness",
+						"en": "testigo",
+						"image": "enb_witness"
+					},
+					{
+						"de": "fingerprint",
+						"en": "huella digital",
+						"image": "enb_fingerprint"
+					},
+					{
+						"de": "break into",
+						"en": "entrar por la fuerza"
+					},
+					{
+						"de": "footprint",
+						"en": "huella (de pie)"
+					},
+					{
+						"de": "mystery",
+						"en": "misterio"
+					},
+					{
+						"de": "motive",
+						"en": "motivo"
+					},
+					{
+						"de": "college",
+						"en": "universidad"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "It must have rained.",
+				"en": "Debe de haber llovido."
+			},
+			{
+				"de": "He must have left early.",
+				"en": "Debe de haberse ido temprano."
+			},
+			{
+				"de": "She might have forgotten.",
+				"en": "Quizá se olvidó."
+			},
+			{
+				"de": "They could have moved inland.",
+				"en": "Pueden haberse mudado tierra adentro."
+			},
+			{
+				"de": "It can't have been him.",
+				"en": "No puede haber sido él."
+			},
+			{
+				"de": "They must have been working.",
+				"en": "Debieron de estar trabajando."
+			},
+			{
+				"de": "My sister, who lives in Denver, is a nurse.",
+				"en": "Mi hermana, que vive en Denver, es enfermera."
+			},
+			{
+				"de": "Yellowstone, which opened in 1872, is a park.",
+				"en": "Yellowstone, que abrió en 1872, es un parque."
+			},
+			{
+				"de": "Boston, where I was born, is cold.",
+				"en": "Boston, donde nací, es frío."
+			},
+			{
+				"de": "Mr. Lopez, whose daughter is a doctor, is proud.",
+				"en": "El señor López, cuya hija es médica, está orgulloso."
+			}
+		],
+		"more": "Also on the island · también en la isla"
+	},
+	"opener": {
+		"photo": "b2en32_roanoke_opener",
+		"caption": "A small white lighthouse on a pier, with houses and trees behind it.",
+		"questions": [
+			"What color is the lighthouse?",
+			"Is the water calm or rough?",
+			"Can you see houses or trees?"
+		],
+		"fact": "Este pequeño faro es una reconstrucción del Roanoke Marshes Light y está en el puerto de Manteo, en la isla de Roanoke. En esta isla se instalaron, en 1587, unos 115 colonos ingleses.",
+		"en": {
+			"caption": "Un pequeño faro blanco en un muelle, con casas y árboles detrás.",
+			"questions": [
+				"¿De qué color es el faro?",
+				"¿El agua está tranquila o agitada?",
+				"¿Se ven casas o árboles?"
+			]
+		},
+		"labels": [
+			{
+				"de": "lantern room",
+				"en": "linterna (cuarto del faro)",
+				"x": 3,
+				"y": 33
+			},
+			{
+				"de": "antenna",
+				"en": "antena",
+				"x": 23,
+				"y": 36
+			},
+			{
+				"de": "floodlights",
+				"en": "reflectores",
+				"x": 46,
+				"y": 40
+			},
+			{
+				"de": "water tower",
+				"en": "torre de agua",
+				"x": 51,
+				"y": 43
+			},
+			{
+				"de": "boathouse",
+				"en": "cobertizo para botes",
+				"x": 56,
+				"y": 52
+			},
+			{
+				"de": "railing",
+				"en": "barandilla",
+				"x": 28,
+				"y": 54
+			},
+			{
+				"de": "cross brace",
+				"en": "travesaño en X",
+				"x": 34,
+				"y": 59
+			},
+			{
+				"de": "piling",
+				"en": "pilote",
+				"x": 78,
+				"y": 58,
+				"side": "left"
+			},
+			{
+				"de": "motorboat",
+				"en": "lancha",
+				"x": 89,
+				"y": 54,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "The colony that disappeared",
+		"intro": "Ms. Grant lleva a su clase a la isla de Roanoke. Frente al faro y al barco de la foto cuenta una historia verdadera: la de una colonia inglesa que desapareció. Ana, Omar y Tom intentan adivinar qué pasó.",
+		"photos": [
+			{
+				"photo": "b2en32_roanoke_read1",
+				"caption": "A copy of an English sailing ship, tied to a dock."
+			},
+			{
+				"photo": "b2en32_roanoke_read2",
+				"caption": "The marshes of Roanoke Island today."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This is Roanoke Island. In 1587, about 115 English men, women and children settled here."
+			},
+			{
+				"who": "Omar",
+				"de": "Who was their leader?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "John White, who was an artist and a mapmaker. Soon after they arrived, his daughter had a baby, Virginia Dare, the first child of English parents born in the Americas."
+			},
+			{
+				"who": "Ana",
+				"de": "What happened to them?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "White sailed back to England for supplies. But England was at war with Spain, and every ship was needed, so he could not return quickly."
+			},
+			{
+				"who": "Tom",
+				"de": "How long was he away?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "About three years. When he came back in August 1590, the colony was empty."
+			},
+			{
+				"who": "Omar",
+				"de": "Empty? What did he find?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "He reported that the houses had been taken down. He saw no people and no signs of a fight. On a post, somebody had carved one word: CROATOAN."
+			},
+			{
+				"who": "Ana",
+				"de": "What does that mean?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Croatoan was an island south of here, where friendly Native people lived. The settlers had agreed to carve a cross if they ever left because of danger. White found no cross."
+			},
+			{
+				"who": "Omar",
+				"de": "So they must have left calmly."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "If White's report is right, yes. The houses had been taken down, and he saw no signs of a fight."
+			},
+			{
+				"who": "Ana",
+				"de": "Then they can't have been attacked suddenly."
+			},
+			{
+				"who": "Tom",
+				"de": "Maybe they sailed home. Or maybe aliens took them!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Tom, aliens are not part of White's report. The colonists might have gone to Croatoan Island. They might have moved inland. Nobody knows."
+			},
+			{
+				"who": "Omar",
+				"de": "And White?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Bad weather forced his ships to return to England, and White never went back."
+			},
+			{
+				"who": "Ana",
+				"de": "A whole colony disappeared, and we still don't know why."
+			}
+		],
+		"en": "Ms. Grant: Esta es la isla de Roanoke. En 1587, unos 115 ingleses, entre hombres, mujeres y niños, se establecieron aquí. · Omar: ¿Quién era su líder? · Ms. Grant: John White, que era artista y cartógrafo. Poco después de llegar, su hija tuvo una niña, Virginia Dare, la primera niña de padres ingleses nacida en América. · Ana: ¿Qué les pasó? · Ms. Grant: White volvió a Inglaterra en barco para buscar provisiones. Pero Inglaterra estaba en guerra con España y se necesitaban todos los barcos, así que no pudo regresar pronto. · Tom: ¿Cuánto tiempo estuvo fuera? · Ms. Grant: Unos tres años. Cuando volvió, en agosto de 1590, la colonia estaba vacía. · Omar: ¿Vacía? ¿Qué encontró? · Ms. Grant: Contó que las casas habían sido desmontadas. No vio personas ni señales de lucha. En un poste, alguien había tallado una palabra: CROATOAN. · Ana: ¿Qué significa? · Ms. Grant: Croatoan era una isla al sur de aquí, donde vivían nativos amistosos. Los colonos habían acordado tallar una cruz si alguna vez se iban por peligro. White no encontró ninguna cruz. · Omar: Entonces debieron de irse con calma. · Ms. Grant: Si el relato de White es correcto, sí. Las casas habían sido desmontadas y él no vio señales de lucha. · Ana: Entonces no pueden haber sido atacados de repente. · Tom: Quizá volvieron a casa en barco. ¡O quizá se los llevaron los extraterrestres! · Ms. Grant: Tom, los extraterrestres no forman parte del relato de White. Los colonos pueden haber ido a la isla de Croatoan. Pueden haberse mudado hacia el interior. Nadie lo sabe. · Omar: ¿Y White? · Ms. Grant: El mal tiempo obligó a sus barcos a volver a Inglaterra, y White nunca regresó. · Ana: Una colonia entera desapareció y todavía no sabemos por qué.",
+		"fact": "Virginia Dare fue la primera niña de padres ingleses nacida en América. Nació en la isla de Roanoke, poco después de que llegaran los colonos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The settlers came to Roanoke Island in",
+						"options": [
+							"1587",
+							"1590"
+						],
+						"after": ".",
+						"answer": "1587"
+					},
+					{
+						"before": "John White was an artist and a",
+						"options": [
+							"mapmaker",
+							"soldier"
+						],
+						"after": ".",
+						"answer": "mapmaker"
+					},
+					{
+						"before": "White could not return quickly because England was at war with",
+						"options": [
+							"Spain",
+							"France"
+						],
+						"after": ".",
+						"answer": "Spain"
+					},
+					{
+						"before": "On the post somebody had carved the word",
+						"options": [
+							"CROATOAN",
+							"ROANOKE"
+						],
+						"after": ".",
+						"answer": "CROATOAN"
+					},
+					{
+						"before": "The settlers had agreed to carve a",
+						"options": [
+							"cross",
+							"flag"
+						],
+						"after": "if they left because of danger.",
+						"answer": "cross"
+					},
+					{
+						"before": "White saw no signs of a",
+						"options": [
+							"fight",
+							"storm"
+						],
+						"after": ".",
+						"answer": "fight"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "About",
+						"after": "English men, women and children settled on the island.",
+						"answer": "115"
+					},
+					{
+						"before": "Virginia Dare was the first child of English",
+						"after": "born in the Americas.",
+						"answer": "parents"
+					},
+					{
+						"before": "White came back in",
+						"after": "1590.",
+						"answer": "August"
+					},
+					{
+						"before": "Croatoan was an",
+						"after": "south of Roanoke.",
+						"answer": "island"
+					},
+					{
+						"before": "Bad weather forced White's ships to return to",
+						"after": ".",
+						"answer": "England"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Must have, might have, can't have",
+			"subheading": "Adivinar el pasado con pistas: must have + participio, might / could have + participio, can't have + participio",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "How sure are you?",
+					"head": [
+						{
+							"text": "seguridad"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"casi seguro",
+							"must have + participio",
+							"The streets are wet. It **must have rained**."
+						],
+						[
+							"quizá",
+							"might / could have + participio",
+							"She **might have forgotten**."
+						],
+						[
+							"imposible",
+							"can't / couldn't have + participio",
+							"They **can't have heard** the news."
+						],
+						[
+							"en marcha",
+							"must have been + -ing",
+							"They **must have been working**."
+						]
+					],
+					"note": "Es lo que dices cuando no viste lo que pasó pero tienes **pistas**. «Debe de haber ido» es *must have gone*; «no puede haber ido» es *can't have gone*. En inglés americano «imposible» también se dice *must not have*: *She must not have heard.*"
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"must / might / can't have",
+						"participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "must have"
+								},
+								{
+									"de": "left calmly."
+								}
+							],
+							"en": "Debieron de irse con calma."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "might have"
+								},
+								{
+									"de": "moved inland."
+								}
+							],
+							"en": "Quizá se mudaron hacia el interior."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "can't have"
+								},
+								{
+									"de": "been attacked."
+								}
+							],
+							"en": "No pueden haber sido atacados."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Fact or guess?",
+					"rows": [
+						{
+							"a": "White **found** the houses empty. (fact)",
+							"b": "White encontró las casas vacías."
+						},
+						{
+							"a": "They **might have gone** to Croatoan. (guess)",
+							"b": "Quizá se fueron a Croatoan."
+						},
+						{
+							"a": "White saw no fight, so they **can't have been** attacked. (deduction)",
+							"b": "White no vio lucha: no pueden haber sido atacados."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«She must gone»",
+					"text": "Después de *must* va **have + participio**: *She must gone* y *She must went* están mal. Di **She must have gone.** Para «imposible» di **She can't have gone** (en inglés americano también se oye *She must not have gone*, sin contraer)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The streets are wet. It",
+						"options": [
+							"must have rained",
+							"must rained",
+							"must be rain"
+						],
+						"after": ".",
+						"answer": "must have rained"
+					},
+					{
+						"before": "The door was locked from inside. The thief",
+						"options": [
+							"can't have come in",
+							"must have come in",
+							"can't came in"
+						],
+						"after": "through it.",
+						"answer": "can't have come in"
+					},
+					{
+						"before": "Ana didn't answer. She",
+						"options": [
+							"might have been sleeping",
+							"might be slept",
+							"might had been sleeping"
+						],
+						"after": ".",
+						"answer": "might have been sleeping"
+					},
+					{
+						"before": "He's wearing a new watch. He",
+						"options": [
+							"must have spent",
+							"must spent",
+							"must have spend"
+						],
+						"after": "a lot of money.",
+						"answer": "must have spent"
+					},
+					{
+						"before": "I saw a woman at the station. It",
+						"options": [
+							"can't have been",
+							"can't be",
+							"can't was"
+						],
+						"after": "Mia. She was in Chicago.",
+						"answer": "can't have been"
+					},
+					{
+						"before": "The package",
+						"options": [
+							"can't have arrived",
+							"can't arrive",
+							"can't has arrived"
+						],
+						"after": "yesterday. The tracking says it's in Texas.",
+						"answer": "can't have arrived"
+					}
+				]
+			},
+			"fact": "*Must have* no es «tuvo que»: es una deducción. «Tuvo que irse» (era obligatorio) es *had to leave*."
+		},
+		{
+			"heading": "Who, which, whose, where between commas",
+			"subheading": "El dato extra entre comas: John White, who was an artist, sailed back. Nunca that",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four words for the extra fact",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "se refiere a"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"who",
+							"personas",
+							"John White, **who** was an artist, sailed back."
+						],
+						[
+							"which",
+							"cosas (o toda la frase)",
+							"Croatoan, **which** is an island, is south of here."
+						],
+						[
+							"whose",
+							"de quien (cuyo)",
+							"Mr. Lopez, **whose** daughter is a doctor, is proud."
+						],
+						[
+							"where",
+							"lugares",
+							"Boston, **where** I was born, is cold."
+						]
+					],
+					"note": "Entre comas, solo da un dato extra: la frase se entiende sin él. **Nunca *that*** y el pronombre no se puede omitir."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"parte 1",
+						"entre comas",
+						"parte 2"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "My sister, "
+								},
+								{
+									"de": "who lives in Denver, "
+								},
+								{
+									"de": "is a nurse."
+								}
+							],
+							"en": "Mi hermana, que vive en Denver, es enfermera."
+						},
+						{
+							"cells": [
+								{
+									"de": "My phone, "
+								},
+								{
+									"de": "which I bought last month, "
+								},
+								{
+									"de": "has a crack."
+								}
+							],
+							"en": "Mi teléfono, que compré el mes pasado, tiene una grieta."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Commas make a difference",
+					"rows": [
+						{
+							"a": "My brother, **who** is a pilot, lives in Texas.",
+							"b": "Tengo un solo hermano; el dato de que es piloto es extra."
+						},
+						{
+							"a": "The brother **who** is a pilot lives in Texas.",
+							"b": "Tengo varios hermanos; «el piloto» dice de cuál hablo."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«My sister, that lives in Denver»",
+					"text": "Después de una coma nunca va *that*: *My sister, that lives in Denver* está mal. Di **My sister, who lives in Denver, is a nurse.** Y *which* puede referirse a toda la frase: **I forgot my keys, which made me late.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My cousin, ",
+						"options": [
+							"who",
+							"that",
+							"which"
+						],
+						"after": "lives in Seattle, is a teacher.",
+						"answer": "who"
+					},
+					{
+						"before": "The Grand Canyon, ",
+						"options": [
+							"which",
+							"that",
+							"who"
+						],
+						"after": "is more than a mile deep, is in Arizona.",
+						"answer": "which"
+					},
+					{
+						"before": "Ms. Kim, ",
+						"options": [
+							"whose",
+							"who",
+							"which"
+						],
+						"after": "restaurant won an award, is opening a second one.",
+						"answer": "whose"
+					},
+					{
+						"before": "We stayed in Chicago, ",
+						"options": [
+							"where",
+							"which",
+							"that"
+						],
+						"after": "my brother lives.",
+						"answer": "where"
+					},
+					{
+						"before": "I lost my wallet, ",
+						"options": [
+							"which",
+							"what",
+							"that"
+						],
+						"after": "made the trip stressful.",
+						"answer": "which"
+					},
+					{
+						"before": "Tom, ",
+						"options": [
+							"who",
+							"which",
+							"whose"
+						],
+						"after": "I've known since college, is getting married.",
+						"answer": "who"
+					}
+				]
+			},
+			"fact": "En español usas «que» para todo. En inglés, con comas hay *who*, *which*, *whose* y *where*; *that* solo va sin comas: *the book that I borrowed*."
+		}
+	],
+	"document": {
+		"photo": "b2en32_roanoke_doc",
+		"caption": "A museum timeline panel",
+		"intro": "El panel de un museo sobre la colonia perdida de Roanoke, con una línea del tiempo. El museo es inventado, pero los hechos son los del relato de John White. *The years of waiting* son los años de espera.",
+		"fact": "Una línea del tiempo en un museo suele escribirse en presente: *White returns*, *The colony is empty*. Es el «presente histórico», que hace que los hechos parezcan más cercanos.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the colony",
+				"instruction": "Lee el panel y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "About",
+						"after": "English settlers came to the island.",
+						"answer": "115"
+					},
+					{
+						"before": "The leader of the settlers was John",
+						"after": ".",
+						"answer": "White"
+					},
+					{
+						"before": "The baby born on the island was Virginia",
+						"after": ".",
+						"answer": "Dare"
+					},
+					{
+						"before": "White returned in August",
+						"after": ".",
+						"answer": "1590"
+					},
+					{
+						"before": "The word carved on the post was",
+						"after": ".",
+						"answer": "CROATOAN"
+					}
+				]
+			},
+			{
+				"title": "What does the panel say?",
+				"instruction": "Rodea lo que dice el panel.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "White sailed back to England for",
+						"options": [
+							"supplies",
+							"a war"
+						],
+						"after": ".",
+						"answer": "supplies"
+					},
+					{
+						"before": "England was at war with",
+						"options": [
+							"Spain",
+							"France"
+						],
+						"after": ".",
+						"answer": "Spain"
+					},
+					{
+						"before": "When White returned, the colony was",
+						"options": [
+							"empty",
+							"full"
+						],
+						"after": ".",
+						"answer": "empty"
+					},
+					{
+						"before": "On the post there was",
+						"options": [
+							"no cross",
+							"a cross"
+						],
+						"after": ".",
+						"answer": "no cross"
+					},
+					{
+						"before": "Bad weather forced White's ships to",
+						"options": [
+							"return to England",
+							"stay on the island"
+						],
+						"after": ".",
+						"answer": "return to England"
+					},
+					{
+						"before": "Today, nobody",
+						"options": [
+							"knows what happened",
+							"sees the island"
+						],
+						"after": ".",
+						"answer": "knows what happened"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Must, might or can't?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "There's snow on the cars, so it",
+					"options": [
+						"must have snowed",
+						"can't have snowed",
+						"might snow"
+					],
+					"after": "during the night.",
+					"answer": "must have snowed"
+				},
+				{
+					"before": "He has chocolate on his nose. He",
+					"options": [
+						"must have eaten",
+						"can't have eaten",
+						"must eat"
+					],
+					"after": "the cake.",
+					"answer": "must have eaten"
+				},
+				{
+					"before": "She was in Chicago that day, so it",
+					"options": [
+						"can't have been",
+						"must have been",
+						"might be"
+					],
+					"after": "her at the station.",
+					"answer": "can't have been"
+				},
+				{
+					"before": "I can't find my wallet. I",
+					"options": [
+						"might have left",
+						"must leave",
+						"can't have left"
+					],
+					"after": "it on the bus, but I'm not sure.",
+					"answer": "might have left"
+				},
+				{
+					"before": "The lights were on at 2 a.m. Mia",
+					"options": [
+						"must have been studying",
+						"must be studied",
+						"can't have studied"
+					],
+					"after": "for her exam.",
+					"answer": "must have been studying"
+				},
+				{
+					"before": "There's no mud on his shoes. He",
+					"options": [
+						"can't have walked",
+						"must have walked",
+						"might walk"
+					],
+					"after": "through the park.",
+					"answer": "can't have walked"
+				},
+				{
+					"before": "The window is broken. Somebody",
+					"options": [
+						"must have broken",
+						"must broke",
+						"can't have broken"
+					],
+					"after": "into the house.",
+					"answer": "must have broken"
+				},
+				{
+					"before": "Jack's chair is empty. He",
+					"options": [
+						"must have left",
+						"must leave",
+						"can't have left"
+					],
+					"after": "early. I looked for him, and he was gone.",
+					"answer": "must have left"
+				}
+			]
+		},
+		{
+			"title": "What happened?",
+			"instruction": "Escribe la forma correcta del verbo entre paréntesis: must have, might have o can't have.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The ground is wet, so it",
+					"after": "last night. (rain, sure)",
+					"answer": "must have rained"
+				},
+				{
+					"before": "He didn't answer. He",
+					"after": "asleep. (be, maybe)",
+					"answer": "might have been"
+				},
+				{
+					"before": "The museum was closed on Monday, so we",
+					"after": "it then. (visit, impossible)",
+					"answer": "can't have visited"
+				},
+				{
+					"before": "She looked really happy. She",
+					"after": "good news. (get, sure)",
+					"answer": "must have gotten"
+				},
+				{
+					"before": "The plane is late. It",
+					"after": "by the storm. (delay, maybe)",
+					"answer": "might have been delayed"
+				},
+				{
+					"before": "Sara replied at once. She",
+					"after": "my message. (read, sure)",
+					"answer": "must have read"
+				},
+				{
+					"before": "He is very tired. He",
+					"after": "all night. (be working, sure)",
+					"answer": "must have been working"
+				},
+				{
+					"before": "Omar was at work all day, so he",
+					"after": "the game on TV. (see, impossible)",
+					"answer": "can't have seen"
+				}
+			]
+		},
+		{
+			"title": "Clue and deduction",
+			"instruction": "Une cada pista con la deducción que le corresponde.",
+			"kind": "match",
+			"left": [
+				"The streets are wet.",
+				"The houses had been taken down, and there was no fight.",
+				"The lights were on at 2 a.m., and Mia's books were open.",
+				"The cake is gone, and the dog has chocolate on his nose.",
+				"The door was locked from inside.",
+				"The window is broken, and the TV is gone."
+			],
+			"right": [
+				"The dog must have eaten it.",
+				"The thief can't have come through the door.",
+				"It must have rained.",
+				"She must have been studying.",
+				"Somebody must have broken into the house.",
+				"They must have left calmly."
+			],
+			"answers": [
+				2,
+				5,
+				3,
+				0,
+				1,
+				4
+			]
+		},
+		{
+			"title": "Join and deduce",
+			"instruction": "Escribe la parte que falta, para que la frase nueva diga lo mismo que las anteriores.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Ms. Grant teaches English. She took us to Roanoke. → Ms. Grant, ___, took us to Roanoke.",
+					"answer": "who teaches English"
+				},
+				{
+					"prompt": "Roanoke is an island. It lies off North Carolina. → Roanoke, ___, is an island.",
+					"answer": "which lies off North Carolina"
+				},
+				{
+					"prompt": "Ben drives a bus. His car is old. → Ben, ___ car is old, drives a bus.",
+					"answer": "whose"
+				},
+				{
+					"prompt": "We visited Denver. Ana's sister lives there. → We visited Denver, ___ Ana's sister lives.",
+					"answer": "where"
+				},
+				{
+					"prompt": "The plane was late. This made us miss the bus. → The plane was late, ___ made us miss the bus.",
+					"answer": "which"
+				},
+				{
+					"prompt": "My cousin Eva works at a bank. She lives in Seattle. → My cousin Eva, ___, lives in Seattle.",
+					"answer": "who works at a bank"
+				},
+				{
+					"prompt": "I am almost sure that Tom left early. → Tom must ___ early.",
+					"answer": "have left"
+				},
+				{
+					"prompt": "Maybe the colonists moved inland. → The colonists might ___ inland.",
+					"answer": "have moved"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "The flight Sam missed, once more",
+			"instruction": "Escucha otra vez la grabación del capítulo 3: Sam y Nora (no son Ana, Tom y Ben). Hay preguntas nuevas. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "There was an ___ on the highway.",
+					"answer": "accident"
+				},
+				{
+					"prompt": "Sam waited ___ hours at the airport.",
+					"answer": "nine"
+				},
+				{
+					"prompt": "Sam met his old boss, Mrs. ___.",
+					"answer": "Hall"
+				},
+				{
+					"prompt": "She asked Sam to send her his ___.",
+					"answer": "work"
+				},
+				{
+					"prompt": "Sam wishes he had slept more on the ___.",
+					"answer": "plane"
+				},
+				{
+					"prompt": "Sam is exhausted, but also very ___.",
+					"answer": "happy"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Who, which, whose or where?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Ms. Reed, ",
+					"options": [
+						"who",
+						"which",
+						"where"
+					],
+					"after": "runs the tour company, loves bats.",
+					"answer": "who"
+				},
+				{
+					"before": "We landed in Denver, ",
+					"options": [
+						"where",
+						"who",
+						"whose"
+					],
+					"after": "it was snowing.",
+					"answer": "where"
+				},
+				{
+					"before": "Our flight was canceled, ",
+					"options": [
+						"which",
+						"who",
+						"whose"
+					],
+					"after": "meant a night at the airport.",
+					"answer": "which"
+				},
+				{
+					"before": "Omar, ",
+					"options": [
+						"whose",
+						"who",
+						"where"
+					],
+					"after": "sister lives in Cairo, is my classmate.",
+					"answer": "whose"
+				},
+				{
+					"before": "Austin, ",
+					"options": [
+						"where",
+						"which",
+						"whose"
+					],
+					"after": "I went to college, is famous for its music.",
+					"answer": "where"
+				},
+				{
+					"before": "My laptop, ",
+					"options": [
+						"which",
+						"who",
+						"where"
+					],
+					"after": "I bought last year, has a broken key.",
+					"answer": "which"
+				},
+				{
+					"before": "Nikola Tesla, ",
+					"options": [
+						"who",
+						"which",
+						"whose"
+					],
+					"after": "was born in 1856, was an inventor.",
+					"answer": "who"
+				},
+				{
+					"before": "The power went out for two hours, ",
+					"options": [
+						"which",
+						"who",
+						"that"
+					],
+					"after": "ruined the food in the fridge.",
+					"answer": "which"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "She must gone to the bank.",
+					"answer": "She must have gone to the bank."
+				},
+				{
+					"prompt": "It can't have be him.",
+					"answer": "It can't have been him."
+				},
+				{
+					"prompt": "My sister, that lives in Denver, is a nurse.",
+					"answer": "My sister, who lives in Denver, is a nurse."
+				},
+				{
+					"prompt": "My phone, I bought last month, has a crack.",
+					"answer": "My phone, which I bought last month, has a crack."
+				},
+				{
+					"prompt": "She must have forget her keys.",
+					"answer": "She must have forgotten her keys."
+				},
+				{
+					"prompt": "I forgot my keys, what made me late.",
+					"answer": "I forgot my keys, which made me late."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Thinking and guessing · pensar y adivinar",
+				"items": [
+					{
+						"de": "deduce",
+						"en": "deducir",
+						"eg": "We *deduce* it from the clues."
+					},
+					{
+						"de": "suppose",
+						"en": "suponer",
+						"eg": "I *suppose* it was a mistake."
+					},
+					{
+						"de": "guess",
+						"en": "adivinar",
+						"eg": "Can you *guess* who it was?"
+					},
+					{
+						"de": "conclude",
+						"en": "concluir",
+						"eg": "We *concluded* that he was right."
+					},
+					{
+						"de": "doubt",
+						"en": "dudar",
+						"eg": "I *doubt* it was Tom."
+					},
+					{
+						"de": "make sense",
+						"en": "tener sentido",
+						"eg": "Her story does not *make sense*."
+					}
+				]
+			},
+			{
+				"title": "How sure? · ¿qué tan seguro?",
+				"items": [
+					{
+						"de": "certain",
+						"en": "seguro",
+						"eg": "I am *certain* he left calmly."
+					},
+					{
+						"de": "likely",
+						"en": "probable",
+						"eg": "It is *likely* that they moved."
+					},
+					{
+						"de": "unlikely",
+						"en": "poco probable",
+						"eg": "It is *unlikely* that they were attacked."
+					},
+					{
+						"de": "impossible",
+						"en": "imposible",
+						"eg": "That is *impossible*."
+					},
+					{
+						"de": "apparently",
+						"en": "al parecer",
+						"eg": "*Apparently*, nobody saw them."
+					},
+					{
+						"de": "no doubt",
+						"en": "sin duda",
+						"eg": "*No doubt* they left in a hurry."
+					},
+					{
+						"de": "for sure",
+						"en": "con seguridad",
+						"eg": "Nobody knows *for sure*."
+					}
+				]
+			},
+			{
+				"title": "Reports and ships · relatos y barcos",
+				"items": [
+					{
+						"de": "according to",
+						"en": "según",
+						"eg": "*According to* White, the houses were taken down."
+					},
+					{
+						"de": "as far as I know",
+						"en": "hasta donde sé",
+						"eg": "*As far as I know*, nobody found them."
+					},
+					{
+						"de": "seem",
+						"en": "parecer",
+						"eg": "They *seem* to have left calmly."
+					},
+					{
+						"de": "settle",
+						"en": "establecerse",
+						"eg": "Many families *settled* on the island."
+					},
+					{
+						"de": "set sail",
+						"en": "zarpar",
+						"eg": "The ship *set sail* in the morning."
+					},
+					{
+						"de": "stay behind",
+						"en": "quedarse atrás",
+						"eg": "Some people *stayed behind*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: according to · certain · unlikely · guess · doubt · apparently.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "White, the houses had been taken down.",
+					"answer": "According to"
+				},
+				{
+					"before": "I am",
+					"after": "that he left. I saw him go.",
+					"answer": "certain"
+				},
+				{
+					"before": "It is",
+					"after": "that it snowed in July.",
+					"answer": "unlikely"
+				},
+				{
+					"before": "I don't know the answer, so I will",
+					"after": ".",
+					"answer": "guess"
+				},
+				{
+					"before": "I",
+					"after": "that the story is true. It sounds strange.",
+					"answer": "doubt"
+				},
+				{
+					"before": "",
+					"after": ", the colony was empty when White returned.",
+					"answer": "Apparently"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 3: preguntas contadas, la pasiva, have something done y if I had known.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Are you ready?» → She asked if I ___ ready.",
+					"answer": "was"
+				},
+				{
+					"prompt": "He refused ___ the contract. (sign)",
+					"answer": "to sign"
+				},
+				{
+					"prompt": "The tank ___ been built in 1915.",
+					"answer": "had"
+				},
+				{
+					"prompt": "We're having the roof ___. (repair)",
+					"answer": "repaired"
+				},
+				{
+					"prompt": "If I had known, I would ___ called.",
+					"answer": "have"
+				},
+				{
+					"prompt": "I wish I ___ studied more.",
+					"answer": "had"
+				},
+				{
+					"prompt": "You should ___ told me earlier.",
+					"answer": "have"
+				},
+				{
+					"prompt": "The results will be ___ on Friday. (announce)",
+					"answer": "announced"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "What must have happened?",
+			"intro": "Lee cómo deduce Ana qué pasó en una casa vacía y escribe cinco frases sobre un pequeño misterio (real o inventado), con *must have*, *might have* y *can't have*.",
+			"model": {
+				"by": "Ana, about an empty room",
+				"de": "The lights were on, but nobody was there.\nSomeone must have left in a hurry.\nThe door was open, so it can't have been a thief.\nMy roommate might have gone out for coffee.\nI will never know for sure.",
+				"en": "Las luces estaban encendidas, pero no había nadie. Alguien debió de salir con prisa. La puerta estaba abierta, así que no puede haber sido un ladrón. Mi compañero quizá salió por un café. Nunca lo sabré con seguridad."
+			},
+			"task": {
+				"title": "Your mystery",
+				"instruction": "Cinco frases sobre un pequeño misterio.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I found",
+						"after": ""
+					},
+					{
+						"before": "Somebody must have",
+						"after": ""
+					},
+					{
+						"before": "It can't have been",
+						"after": ""
+					},
+					{
+						"before": "It might have",
+						"after": ""
+					},
+					{
+						"before": "I will never know",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I found my keys on the table. Somebody must have found them. It can't have been my roommate. It might have been the neighbor. I will never know for sure."
+			},
+			"checklist": [
+				"*must / might / can't* + *have* + participio",
+				"una pista que apoye tu deducción",
+				"*might* o *could* si no estás seguro; *must* si casi lo estás"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo deducir qué pasó con una pista: The streets are wet, so it must have rained",
+		"Puedo decir qué quizá pasó: She might have forgotten, they could have left",
+		"Puedo decir que algo no pudo pasar: They can't have been attacked",
+		"Puedo añadir un dato extra con comas: John White, who was an artist, sailed back"
+	]
+}

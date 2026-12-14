@@ -1,0 +1,1500 @@
+{
+	"id": "radio",
+	"n": 6,
+	"title": "What did they say?",
+	"subtitle": "Reported speech: said that, told me that; y las preguntas con colita: isn't it?, don't you?",
+	"world": "A radio station in New Jersey",
+	"accent": "mustard",
+	"quiz": "en_b1_1_reported",
+	"listenQuiz": "en_b1_1_listen_neighbor",
+	"speakQuiz": "en_b1_1_speak_weak_forms",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Radio, news, rumors",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_radio",
+				"for": "The night Martians landed on the radio",
+				"note": "Lee la historia de la obra de radio y contesta preguntas sobre quién dijo qué."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_reported",
+				"for": "Said, told and the step back",
+				"note": "Completa frases de estilo indirecto: *said*, *told* y el paso atrás."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_question_tags",
+				"for": "Question tags",
+				"note": "Completa frases con la colita correcta."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_neighbor",
+				"for": "What the landlord said",
+				"note": "Escucha a Jess y Omar contar lo que dijeron el casero y la vecina, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_reported",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases de estilo indirecto."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_question_tags",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases con colitas."
+			},
+			{
+				"quiz": "en_b1_1_listen_neighbor",
+				"for": "What the landlord said",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_weak_forms",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_b1_1_dictation",
+				"for": "Write what you hear",
+				"note": "Escucha y escribe."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para hablar de la radio, de las noticias y de lo que se dice. Las ocho primeras son un repaso con su dibujo. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "Review: sound and sky · repaso",
+				"items": [
+					{
+						"de": "radio",
+						"en": "radio",
+						"image": "cpd_radio"
+					},
+					{
+						"de": "newspaper",
+						"en": "periódico",
+						"image": "cpd_zeitung"
+					},
+					{
+						"de": "microphone",
+						"en": "micrófono",
+						"image": "cpd_mikrofon"
+					},
+					{
+						"de": "typewriter",
+						"en": "máquina de escribir",
+						"image": "schreibmaschine"
+					},
+					{
+						"de": "telescope",
+						"en": "telescopio",
+						"image": "cpd_teleskop"
+					},
+					{
+						"de": "rocket",
+						"en": "cohete",
+						"image": "enb_rocket"
+					},
+					{
+						"de": "planet",
+						"en": "planeta",
+						"image": "enb_planet"
+					},
+					{
+						"de": "headphones",
+						"en": "audífonos",
+						"image": "cpd_kopfhoerer"
+					}
+				]
+			},
+			{
+				"title": "On the air · en el aire",
+				"items": [
+					{
+						"de": "headline",
+						"en": "titular",
+						"image": "bk_ueberschrift"
+					},
+					{
+						"de": "newsroom",
+						"en": "sala de redacción",
+						"image": "bk_redaktion"
+					},
+					{
+						"de": "television",
+						"en": "televisión, televisor",
+						"image": "fernseher"
+					},
+					{
+						"de": "rumor",
+						"en": "rumor",
+						"image": "geruecht"
+					},
+					{
+						"de": "broadcast",
+						"en": "emisión, transmisión",
+						"image": "enb_broadcast"
+					},
+					{
+						"de": "reporter",
+						"en": "reportero",
+						"image": "enb_reporter"
+					},
+					{
+						"de": "listener",
+						"en": "oyente"
+					},
+					{
+						"de": "bulletin",
+						"en": "boletín"
+					},
+					{
+						"de": "script",
+						"en": "guion",
+						"image": "enb_script"
+					},
+					{
+						"de": "actor",
+						"en": "actor",
+						"image": "enb_actor"
+					},
+					{
+						"de": "comedy",
+						"en": "comedia, programa de humor"
+					},
+					{
+						"de": "advertising",
+						"en": "publicidad"
+					}
+				]
+			},
+			{
+				"title": "Fact or story? · ¿hecho o cuento?",
+				"items": [
+					{
+						"de": "fiction",
+						"en": "ficción"
+					},
+					{
+						"de": "source",
+						"en": "fuente"
+					},
+					{
+						"de": "historian",
+						"en": "historiador",
+						"image": "enb_historian"
+					},
+					{
+						"de": "novel",
+						"en": "novela"
+					},
+					{
+						"de": "government",
+						"en": "gobierno"
+					},
+					{
+						"de": "creature",
+						"en": "criatura",
+						"image": "enb_creature"
+					},
+					{
+						"de": "cylinder",
+						"en": "cilindro",
+						"image": "enb_cylinder"
+					},
+					{
+						"de": "drama",
+						"en": "drama"
+					},
+					{
+						"de": "program",
+						"en": "programa"
+					},
+					{
+						"de": "exaggeration",
+						"en": "exageración"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She said that she was tired.",
+				"en": "Dijo que estaba cansada."
+			},
+			{
+				"de": "He told me that he would call.",
+				"en": "Me dijo que llamaría."
+			},
+			{
+				"de": "They said the play had caused panic.",
+				"en": "Dijeron que la obra había causado pánico."
+			},
+			{
+				"de": "Welles told reporters that he had never wanted to scare anyone.",
+				"en": "Welles dijo a los reporteros que nunca había querido asustar a nadie."
+			},
+			{
+				"de": "Tom said he didn't know the answer.",
+				"en": "Tom dijo que no sabía la respuesta."
+			},
+			{
+				"de": "He said he would come the next day.",
+				"en": "Dijo que vendría al día siguiente."
+			},
+			{
+				"de": "It's a nice day, isn't it?",
+				"en": "Hace buen día, ¿verdad?"
+			},
+			{
+				"de": "You live here, don't you?",
+				"en": "Vives aquí, ¿verdad?"
+			},
+			{
+				"de": "You didn't forget, did you?",
+				"en": "No te olvidaste, ¿verdad?"
+			},
+			{
+				"de": "I'm right, aren't I?",
+				"en": "Tengo razón, ¿verdad?"
+			},
+			{
+				"de": "We'll go, won't we?",
+				"en": "Iremos, ¿verdad?"
+			}
+		],
+		"more": "More news and radio words · más palabras de radio y noticias"
+	},
+	"opener": {
+		"photo": "b2en31_radio_opener",
+		"caption": "Four tall radio towers above a line of trees, with power lines in front and an American flag below.",
+		"questions": [
+			"How many towers can you see?",
+			"Are the power lines in front of the towers or behind them?",
+			"Is the flag on the left or on the right?"
+		],
+		"fact": "Estas torres están en Clifton, Nueva Jersey, un estado donde en 1938 se ambientó una famosa obra de radio sobre Marte.",
+		"en": {
+			"caption": "Cuatro torres de radio muy altas sobre una hilera de árboles, con cables eléctricos delante y una bandera de Estados Unidos abajo.",
+			"questions": [
+				"¿Cuántas torres ves?",
+				"¿Los cables eléctricos están delante de las torres o detrás?",
+				"¿La bandera está a la izquierda o a la derecha?"
+			]
+		},
+		"labels": [
+			{
+				"de": "power line",
+				"x": 36,
+				"y": 8,
+				"en": "cable de alta tensión"
+			},
+			{
+				"de": "radio tower",
+				"x": 9,
+				"y": 60,
+				"en": "torre de radio"
+			},
+			{
+				"de": "lattice",
+				"x": 58,
+				"y": 50,
+				"en": "celosía, estructura de barras cruzadas"
+			},
+			{
+				"de": "antenna",
+				"x": 55,
+				"y": 24,
+				"en": "antena"
+			},
+			{
+				"de": "pine",
+				"x": 25,
+				"y": 79,
+				"en": "pino"
+			},
+			{
+				"de": "foliage",
+				"x": 88,
+				"y": 82,
+				"en": "follaje"
+			},
+			{
+				"de": "building",
+				"x": 6,
+				"y": 91,
+				"en": "edificio"
+			},
+			{
+				"de": "roof",
+				"x": 15,
+				"y": 87,
+				"en": "techo (de un edificio)"
+			}
+		]
+	},
+	"reading": {
+		"title": "Ask who said it",
+		"intro": "Ana y Tom visitan Grover's Mill, un pueblo de Nueva Jersey, por una famosa obra de radio de 1938. *Said* y *told* cuentan lo que otro dijo; *a mill* es «un molino» y *a field*, «un campo».",
+		"photos": [
+			{
+				"photo": "b2en31_radio_read1",
+				"caption": "An old mill beside a stream, with trees around it."
+			},
+			{
+				"photo": "b2en31_radio_read2",
+				"caption": "An empty field with dry grass and trees behind it."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "This is Grover's Mill, isn't it?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. The old mill is still here, beside the stream."
+			},
+			{
+				"who": "Tom",
+				"de": "You told me that we were going to see something famous."
+			},
+			{
+				"who": "Ana",
+				"de": "We are. In 1938, a radio play said that Martians had landed on a farm near this mill."
+			},
+			{
+				"who": "Tom",
+				"de": "I know that story! My grandfather said that people ran into the streets."
+			},
+			{
+				"who": "Ana",
+				"de": "Some newspapers said that, yes. But historians say the panic was much smaller."
+			},
+			{
+				"who": "Tom",
+				"de": "So my grandfather's story wasn't true?"
+			},
+			{
+				"who": "Ana",
+				"de": "He probably read it in a newspaper. You can't believe everything you read, can you?"
+			},
+			{
+				"who": "Tom",
+				"de": "No, you can't. And I can't believe we drove two hours to see a mill."
+			},
+			{
+				"who": "Ana",
+				"de": "You said you wanted to see New Jersey."
+			},
+			{
+				"who": "Tom",
+				"de": "I said I wanted to see a diner."
+			},
+			{
+				"who": "Tom",
+				"de": "Look at that field, Ana. Is that the farm?"
+			},
+			{
+				"who": "Ana",
+				"de": "The farm in the play was made up. It looks like any other field, doesn't it?"
+			},
+			{
+				"who": "Tom",
+				"de": "No cylinder. No Martians. Not even one little green man."
+			},
+			{
+				"who": "Ana",
+				"de": "Orson Welles told reporters that he and his group had never wanted to scare anyone."
+			},
+			{
+				"who": "Tom",
+				"de": "The radio people said it was fiction at the beginning, didn't they?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, but many listeners had tuned in late."
+			},
+			{
+				"who": "Tom",
+				"de": "So the lesson is: don't be late."
+			},
+			{
+				"who": "Ana",
+				"de": "No. The lesson is: ask who said it."
+			},
+			{
+				"who": "Tom",
+				"de": "Fine. A sign said there was a diner in the next town. Do we trust the sign?"
+			}
+		],
+		"en": "Tom: Este es Grover's Mill, ¿verdad? · Ana: Sí. El viejo molino sigue aquí, junto al arroyo. · Tom: Me dijiste que íbamos a ver algo famoso. · Ana: Así es. En 1938, una obra de radio dijo que unos marcianos habían aterrizado en una granja cerca de este molino. · Tom: ¡Conozco esa historia! Mi abuelo decía que la gente salió corriendo a la calle. · Ana: Algunos periódicos lo dijeron, sí. Pero los historiadores dicen que el pánico fue mucho menor. · Tom: ¿Entonces la historia de mi abuelo no era verdad? · Ana: Probablemente la leyó en un periódico. No se puede creer todo lo que uno lee, ¿verdad? · Tom: No, no se puede. Y no puedo creer que hayamos manejado dos horas para ver un molino. · Ana: Tú dijiste que querías conocer Nueva Jersey. · Tom: Yo dije que quería ver un restaurante de carretera. · Tom: Mira ese campo, Ana. ¿Es esa la granja? · Ana: La granja de la obra era inventada. Parece un campo como cualquier otro, ¿no? · Tom: Ni cilindro ni marcianos. Ni siquiera un hombrecito verde. · Ana: Orson Welles dijo a los reporteros que él y su grupo nunca habían querido asustar a nadie. · Tom: La gente de la radio dijo al principio que era ficción, ¿no? · Ana: Sí, pero muchos oyentes habían sintonizado tarde. · Tom: Entonces la lección es: no llegues tarde. · Ana: No. La lección es: pregunta quién lo dijo. · Tom: Bien. Un letrero decía que había un restaurante en el pueblo de al lado. ¿Confiamos en el letrero?",
+		"fact": "Una obra de radio de 1938, «La guerra de los mundos», contó una invasión de marcianos como si fueran noticias. Los periódicos hablaron de pánico; muchos historiadores creen que fue mucho menor.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The old mill is",
+						"options": [
+							"beside a stream",
+							"on a mountain"
+						],
+						"after": ".",
+						"answer": "beside a stream"
+					},
+					{
+						"before": "In 1938, a radio play said that",
+						"options": [
+							"Martians",
+							"soldiers"
+						],
+						"after": "had landed on a farm.",
+						"answer": "Martians"
+					},
+					{
+						"before": "Tom's grandfather said that people",
+						"options": [
+							"ran into the streets",
+							"stayed home"
+						],
+						"after": ".",
+						"answer": "ran into the streets"
+					},
+					{
+						"before": "Historians say that the panic was",
+						"options": [
+							"much smaller",
+							"much bigger"
+						],
+						"after": "than the newspapers said.",
+						"answer": "much smaller"
+					},
+					{
+						"before": "They drove",
+						"options": [
+							"two hours",
+							"two days"
+						],
+						"after": "to see the mill.",
+						"answer": "two hours"
+					},
+					{
+						"before": "Tom really wanted to see a",
+						"options": [
+							"diner",
+							"museum"
+						],
+						"after": ".",
+						"answer": "diner"
+					}
+				]
+			},
+			{
+				"title": "Who said it?",
+				"instruction": "Escribe el nombre: Ana o Tom.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: My grandfather said that people ran into the streets?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: He probably read it in a newspaper?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: I said I wanted to see a diner?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: The lesson is: ask who said it?",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Said, told and the step back",
+			"subheading": "Cómo contar lo que otra persona dijo: el verbo da un paso atrás",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Lo que dijo y lo que cuentas",
+					"head": [
+						{
+							"text": "dijo"
+						},
+						{
+							"text": "cuentas"
+						}
+					],
+					"rows": [
+						[
+							"I **am** tired.",
+							"She said she **was** tired."
+						],
+						[
+							"I **will** call you.",
+							"He said he **would** call me."
+						],
+						[
+							"I **can** swim.",
+							"She said she **could** swim."
+						],
+						[
+							"I **have** finished.",
+							"He said he **had** finished."
+						],
+						[
+							"I **saw** her.",
+							"He said he **had seen** her."
+						]
+					],
+					"note": "En español pasa igual: «estoy cansada» pasa a «dijo que estaba cansada». El inglés da el mismo paso atrás."
+				},
+				{
+					"kind": "pairs",
+					"title": "Palabras que cambian",
+					"rows": [
+						{
+							"a": "tomorrow",
+							"b": "the next day"
+						},
+						{
+							"a": "yesterday",
+							"b": "the day before"
+						},
+						{
+							"a": "now",
+							"b": "then"
+						},
+						{
+							"a": "here",
+							"b": "there"
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Said o told",
+					"head": [
+						"quién",
+						"verbo",
+						"el resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "said"
+								},
+								{
+									"de": "(that) she was tired."
+								}
+							],
+							"en": "Dijo que estaba cansada."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "told me"
+								},
+								{
+									"de": "(that) she was tired."
+								}
+							],
+							"en": "Me dijo que estaba cansada."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Said no lleva persona",
+					"text": "Nunca *She said me that* ni *He told that*. **Said** no lleva persona: **She said (that) she was tired**. **Told** siempre la lleva: **She told me (that) she was tired**. Y *that* se puede quitar."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She told",
+						"options": [
+							"me",
+							"that"
+						],
+						"after": "she was tired.",
+						"answer": "me"
+					},
+					{
+						"before": "He said he",
+						"options": [
+							"would",
+							"will"
+						],
+						"after": "call me the next day.",
+						"answer": "would"
+					},
+					{
+						"before": "She said she",
+						"options": [
+							"was",
+							"were"
+						],
+						"after": "late.",
+						"answer": "was"
+					},
+					{
+						"before": "He said that he",
+						"options": [
+							"had finished",
+							"will finish"
+						],
+						"after": "the report.",
+						"answer": "had finished"
+					},
+					{
+						"before": "They said they would come",
+						"options": [
+							"the next day",
+							"the day before"
+						],
+						"after": ".",
+						"answer": "the next day"
+					},
+					{
+						"before": "Tom",
+						"options": [
+							"said",
+							"told"
+						],
+						"after": "us that the meeting was canceled.",
+						"answer": "told"
+					}
+				]
+			},
+			"fact": "El estilo indirecto es la base de cualquier noticia: «el alcalde dijo que…»."
+		},
+		{
+			"heading": "Question tags",
+			"subheading": "La colita al final de la frase: isn't it?, don't you?, did he?",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Se invierte el signo",
+					"head": [
+						{
+							"text": "la frase"
+						},
+						{
+							"text": "la colita"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**afirmativa**",
+							"negativa",
+							"It's cold, **isn't it**?"
+						],
+						[
+							"**negativa**",
+							"positiva",
+							"You don't smoke, **do you**?"
+						],
+						[
+							"**sin auxiliar**",
+							"do / does / did",
+							"You live here, **don't you**?"
+						],
+						[
+							"**I am**",
+							"aren't I",
+							"I'm right, **aren't I**?"
+						]
+					],
+					"note": "En español basta «¿verdad?» para todo. En inglés la colita repite el auxiliar de la frase y el sujeto como pronombre, nunca un nombre: *Tom is tall, isn't he?* Con *I am* se dice **aren't I?**, nunca *amn't I*."
+				},
+				{
+					"kind": "slots",
+					"title": "El mismo verbo, el mismo sujeto",
+					"head": [
+						"frase",
+						"auxiliar",
+						"colita"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "You have finished,"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "haven't you?"
+								}
+							],
+							"en": "Has terminado, ¿verdad?"
+						},
+						{
+							"cells": [
+								{
+									"de": "Ana can swim,"
+								},
+								{
+									"de": "can"
+								},
+								{
+									"de": "can't she?"
+								}
+							],
+							"en": "Ana sabe nadar, ¿verdad?"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "La voz dice lo que quieres",
+					"text": "Si ya sabes la respuesta y solo buscas que te den la razón, la voz **baja** al final: *Nice day, isn't it?* Si de verdad preguntas, la voz **sube**: *You didn't forget, did you?*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la colita correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "It's a nice day,",
+						"options": [
+							"isn't it?",
+							"is it?"
+						],
+						"after": "",
+						"answer": "isn't it?"
+					},
+					{
+						"before": "You live here,",
+						"options": [
+							"don't you?",
+							"aren't you?"
+						],
+						"after": "",
+						"answer": "don't you?"
+					},
+					{
+						"before": "She doesn't eat meat,",
+						"options": [
+							"does she?",
+							"doesn't she?"
+						],
+						"after": "",
+						"answer": "does she?"
+					},
+					{
+						"before": "Tom called you,",
+						"options": [
+							"didn't he?",
+							"doesn't he?"
+						],
+						"after": "",
+						"answer": "didn't he?"
+					},
+					{
+						"before": "I'm right,",
+						"options": [
+							"aren't I?",
+							"am I?"
+						],
+						"after": "",
+						"answer": "aren't I?"
+					},
+					{
+						"before": "They aren't late,",
+						"options": [
+							"are they?",
+							"aren't they?"
+						],
+						"after": "",
+						"answer": "are they?"
+					}
+				]
+			},
+			"fact": "En Estados Unidos también se oye mucho *right?* al final, pero es coloquial."
+		}
+	],
+	"document": {
+		"photo": "b2en31_radio_doc",
+		"caption": "A radio program guide for one Sunday evening",
+		"intro": "La página de una guía de programas de radio de un domingo de 1938. La emisora y los programas son inventados. *Tune in* es «sintonizar»; *a bulletin* es «un boletín».",
+		"tall": true,
+		"fact": "Antes de la televisión, las familias escuchaban la radio por la noche. Quien llegaba tarde se perdía el principio.",
+		"tasks": [
+			{
+				"title": "Read the guide",
+				"instruction": "Lee la guía y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The comedy show starts at",
+						"after": "p.m.",
+						"answer": "7:30"
+					},
+					{
+						"before": "The play starts at",
+						"after": "p.m.",
+						"answer": "8:00"
+					},
+					{
+						"before": "The news bulletin is at",
+						"after": "p.m.",
+						"answer": "9:00"
+					},
+					{
+						"before": "Dance music starts at",
+						"after": "p.m.",
+						"answer": "9:05"
+					},
+					{
+						"before": "The last program is at",
+						"after": "p.m.",
+						"answer": "10:00"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la guía.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The guide is for a",
+						"options": [
+							"Sunday",
+							"Monday"
+						],
+						"after": "evening.",
+						"answer": "Sunday"
+					},
+					{
+						"before": "The play comes from a famous",
+						"options": [
+							"novel",
+							"song"
+						],
+						"after": ".",
+						"answer": "novel"
+					},
+					{
+						"before": "The news bulletin lasts",
+						"options": [
+							"five minutes",
+							"an hour"
+						],
+						"after": ".",
+						"answer": "five minutes"
+					},
+					{
+						"before": "The station says that programs may",
+						"options": [
+							"change",
+							"stop forever"
+						],
+						"after": "without notice.",
+						"answer": "change"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "The step back",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "He said, I will help. → He said he",
+					"options": [
+						"would help",
+						"will help"
+					],
+					"after": ".",
+					"answer": "would help"
+				},
+				{
+					"before": "She said, I am busy. → She said she",
+					"options": [
+						"was busy",
+						"is busy"
+					],
+					"after": ".",
+					"answer": "was busy"
+				},
+				{
+					"before": "They said, We can swim. → They said they",
+					"options": [
+						"could swim",
+						"can swim"
+					],
+					"after": ".",
+					"answer": "could swim"
+				},
+				{
+					"before": "He said, I have finished. → He said he",
+					"options": [
+						"had finished",
+						"has finished"
+					],
+					"after": ".",
+					"answer": "had finished"
+				},
+				{
+					"before": "She said, I was ill. → She said she",
+					"options": [
+						"had been ill",
+						"has been ill"
+					],
+					"after": ".",
+					"answer": "had been ill"
+				},
+				{
+					"before": "Tom said, I saw her. → Tom said he",
+					"options": [
+						"had seen her",
+						"has seen her"
+					],
+					"after": ".",
+					"answer": "had seen her"
+				}
+			]
+		},
+		{
+			"title": "What did they say?",
+			"instruction": "Cuenta lo que dijo cada persona. Sigue desde donde empieza la frase, sin *that*, y cambia las palabras de tiempo con las de la página.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "“I'm hungry,” Tom said. → Tom said",
+					"after": "",
+					"answer": "he was hungry."
+				},
+				{
+					"before": "“I will call you tomorrow,” Ana said. → Ana told me",
+					"after": "",
+					"answer": "she would call me the next day."
+				},
+				{
+					"before": "“We have finished,” the workers said. → The workers said",
+					"after": "",
+					"answer": "they had finished."
+				},
+				{
+					"before": "“I can't find my keys,” Omar said. → Omar told us",
+					"after": "",
+					"answer": "he couldn't find his keys."
+				},
+				{
+					"before": "“I saw a mouse yesterday,” Rosa said. → Rosa said",
+					"after": "",
+					"answer": "she had seen a mouse the day before."
+				},
+				{
+					"before": "“We are leaving now,” they said. → They said",
+					"after": "",
+					"answer": "they were leaving then."
+				}
+			]
+		},
+		{
+			"title": "What they said",
+			"instruction": "Une cada frase directa con lo que cuentas.",
+			"kind": "match",
+			"left": [
+				"I'm tired.",
+				"I will call you.",
+				"I can't come.",
+				"I've never been to Alaska.",
+				"We are going to the beach tomorrow.",
+				"I saw her yesterday."
+			],
+			"right": [
+				"She said she was tired.",
+				"He said he would call me.",
+				"She said she couldn't come.",
+				"He said he had never been to Alaska.",
+				"They said they were going to the beach the next day.",
+				"He said he had seen her the day before."
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_teleskop",
+					"label": "",
+					"answer": "a telescope"
+				},
+				{
+					"image": "bk_redaktion",
+					"label": "",
+					"answer": "a newsroom"
+				},
+				{
+					"image": "fernseher",
+					"label": "",
+					"answer": "a television"
+				},
+				{
+					"image": "geruecht",
+					"label": "",
+					"answer": "a rumor"
+				},
+				{
+					"image": "cpd_mikrofon",
+					"label": "",
+					"answer": "a microphone"
+				},
+				{
+					"image": "schreibmaschine",
+					"label": "",
+					"answer": "a typewriter"
+				}
+			]
+		},
+		{
+			"title": "Which little question?",
+			"instruction": "Rodea la colita correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "You were at the party,",
+					"options": [
+						"weren't you?",
+						"were you?"
+					],
+					"after": "",
+					"answer": "weren't you?"
+				},
+				{
+					"before": "We'll meet at six,",
+					"options": [
+						"won't we?",
+						"will we?"
+					],
+					"after": "",
+					"answer": "won't we?"
+				},
+				{
+					"before": "You haven't seen my keys,",
+					"options": [
+						"have you?",
+						"haven't you?"
+					],
+					"after": "",
+					"answer": "have you?"
+				},
+				{
+					"before": "Your sister works at a bank,",
+					"options": [
+						"doesn't she?",
+						"does she?"
+					],
+					"after": "",
+					"answer": "doesn't she?"
+				},
+				{
+					"before": "The kids are asleep,",
+					"options": [
+						"aren't they?",
+						"isn't it?"
+					],
+					"after": "",
+					"answer": "aren't they?"
+				},
+				{
+					"before": "He didn't call,",
+					"options": [
+						"did he?",
+						"didn't he?"
+					],
+					"after": "",
+					"answer": "did he?"
+				}
+			]
+		},
+		{
+			"title": "The landlord again",
+			"instruction": "Escucha la grabación del código. Es la conversación de Jess y Omar sobre el casero, ahora con otras preguntas. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "The landlord said he would send a repairman on ___.",
+					"answer": "Thursday"
+				},
+				{
+					"prompt": "He said the rent would go up in ___.",
+					"answer": "January"
+				},
+				{
+					"prompt": "The new neighbor's name is ___.",
+					"answer": "Paula"
+				},
+				{
+					"prompt": "She moved here from ___.",
+					"answer": "Seattle"
+				},
+				{
+					"prompt": "She works at a ___.",
+					"answer": "bakery"
+				},
+				{
+					"prompt": "Her dog's name is ___.",
+					"answer": "Biscuit"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escríbela bien: cambia solo la palabra que está mal, sin quitar ni añadir ninguna.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She said me that she was tired.",
+					"answer": "She told me that she was tired."
+				},
+				{
+					"prompt": "He said he will come the next day.",
+					"answer": "He said he would come the next day."
+				},
+				{
+					"prompt": "Tom said he is tired when I saw him.",
+					"answer": "Tom said he was tired when I saw him."
+				},
+				{
+					"prompt": "You live here, aren't you?",
+					"answer": "You live here, don't you?"
+				},
+				{
+					"prompt": "It's a nice day, is it?",
+					"answer": "It's a nice day, isn't it?"
+				},
+				{
+					"prompt": "I'm late, amn't I?",
+					"answer": "I'm late, aren't I?"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "exaggerate",
+						"en": "exagerar",
+						"eg": "He always *exaggerates* his stories."
+					},
+					{
+						"de": "frighten",
+						"en": "asustar",
+						"eg": "The noise *frightened* the children."
+					},
+					{
+						"de": "tune in",
+						"en": "sintonizar",
+						"eg": "Millions of people *tuned in* to the show."
+					},
+					{
+						"de": "admit",
+						"en": "admitir",
+						"eg": "He *admitted* that he was wrong."
+					},
+					{
+						"de": "deny",
+						"en": "negar",
+						"eg": "She *denied* saying it."
+					},
+					{
+						"de": "spread",
+						"en": "difundirse, propagar",
+						"eg": "The news *spread* fast."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "false",
+						"en": "falso",
+						"eg": "The story was *false*."
+					},
+					{
+						"de": "fake",
+						"en": "falso, de mentira",
+						"eg": "It was a *fake* news report."
+					},
+					{
+						"de": "terrified",
+						"en": "aterrorizado",
+						"eg": "She was *terrified* of the dark."
+					},
+					{
+						"de": "shocked",
+						"en": "sorprendido, conmocionado",
+						"eg": "We were *shocked* by the news."
+					},
+					{
+						"de": "convinced",
+						"en": "convencido",
+						"eg": "I'm *convinced* that he is right."
+					},
+					{
+						"de": "so-called",
+						"en": "supuesto, llamado así",
+						"eg": "The *so-called* expert was wrong."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "honestly",
+						"en": "honestamente",
+						"eg": "*Honestly*, I didn't hear it."
+					},
+					{
+						"de": "seriously",
+						"en": "en serio",
+						"eg": "*Seriously*? That's amazing!"
+					},
+					{
+						"de": "surely",
+						"en": "seguramente",
+						"eg": "*Surely* you remember him."
+					},
+					{
+						"de": "supposedly",
+						"en": "supuestamente",
+						"eg": "*Supposedly*, it was a true story."
+					},
+					{
+						"de": "in other words",
+						"en": "en otras palabras",
+						"eg": "It's free. *In other words*, you don't pay."
+					},
+					{
+						"de": "at the time",
+						"en": "en aquel momento",
+						"eg": "*At the time*, nobody knew."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: exaggerate · frighten · spread · admit · false · convinced.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The loud noise will",
+					"after": "the baby.",
+					"answer": "frighten"
+				},
+				{
+					"before": "Don't",
+					"after": "! It wasn't that big.",
+					"answer": "exaggerate"
+				},
+				{
+					"before": "News can",
+					"after": "very fast.",
+					"answer": "spread"
+				},
+				{
+					"before": "He didn't",
+					"after": "that he was wrong.",
+					"answer": "admit"
+				},
+				{
+					"before": "The report was",
+					"after": ". Nothing like that happened.",
+					"answer": "false"
+				},
+				{
+					"before": "I'm",
+					"after": "that she is telling the truth.",
+					"answer": "convinced"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 5: *have been* + *-ing*, *had* + participio, *used to*, *wish*, *must be* y *unless*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "How long have you been ___ here? (live)",
+					"answer": "living"
+				},
+				{
+					"prompt": "The movie ___ already started when we got there.",
+					"answer": "had"
+				},
+				{
+					"prompt": "I ___ to play soccer every weekend. (antes)",
+					"answer": "used"
+				},
+				{
+					"prompt": "I wish I ___ a bigger kitchen. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "He's ten. He ___ be a doctor! (imposible)",
+					"answer": "can't"
+				},
+				{
+					"prompt": "You'll miss the bus ___ you hurry. (a menos que)",
+					"answer": "unless"
+				},
+				{
+					"prompt": "Take an umbrella ___ case it rains.",
+					"answer": "in"
+				},
+				{
+					"prompt": "She has been working here ___ 2019.",
+					"answer": "since"
+				}
+			]
+		},
+		"write": {
+			"title": "A message about the news",
+			"intro": "Lee el mensaje de Ana y escribe cinco frases tuyas sobre algo que te contó otra persona: qué dijo, a quién se lo dijo y qué te preguntas ahora.",
+			"model": {
+				"by": "Ana, in a message to a friend",
+				"de": "Tom told me that he had lost his phone.\nHe said it was in his pocket.\nThen he said that somebody had found it.\nHe's always losing things, isn't he?\nHe said he would be more careful, didn't he?",
+				"en": "Tom me dijo que había perdido su celular. Dijo que estaba en su bolsillo. Luego dijo que alguien lo había encontrado. Siempre pierde cosas, ¿verdad? Dijo que tendría más cuidado, ¿no?"
+			},
+			"task": {
+				"title": "Your message",
+				"instruction": "Cinco frases tuyas: qué dijo una persona, qué te contó y una colita al final.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My friend told me that",
+						"after": ""
+					},
+					{
+						"before": "She said she",
+						"after": ""
+					},
+					{
+						"before": "He said that",
+						"after": ""
+					},
+					{
+						"before": "They told me they would",
+						"after": ""
+					},
+					{
+						"before": "It's a nice day,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My friend told me that she had a new job. She said she was very happy. He said that he would call tomorrow. They told me they would come at six. It's a nice day, isn't it?"
+			},
+			"checklist": [
+				"*said that* y *told me that*: nunca *said me*",
+				"el verbo da un paso atrás: *am* → *was*, *will* → *would*, *have done* → *had done*",
+				"colita: afirmativa → negativa, negativa → afirmativa: *isn't it?*, *do you?*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y repite cada frase en voz alta, con las formas cortas pegadas al verbo: *I've been*, *I'd*, *she'd*. Después, cuenta lo que dijo un amigo hoy con *She said that…* y *He told me that…*."
+	},
+	"listen": {
+		"intro": "Es la conversación de Jess y Omar sobre el casero. Escúchala una vez entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo contar lo que otra persona dijo con *said that* y *told me that*",
+		"Puedo cambiar el tiempo del verbo y palabras como *tomorrow* → *the next day*",
+		"Puedo pedir confirmación con una colita: *isn't it?*, *don't you?*",
+		"Puedo entender un texto o una conversación en la que se cuenta lo que otros dijeron"
+	]
+}

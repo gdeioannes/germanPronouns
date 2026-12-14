@@ -61,7 +61,7 @@ export const GET: RequestHandler = async () => {
 	}
 
 	lines.push('', '## The course (web app)', '', `- [German course A1–C2](${abs(courseHref)}): ${course.quizzes.length} five-minute lessons and exercises with audio`);
-	lines.push(`- [English course A1–A2 for Spanish speakers](${abs('/es/ingles')}): American English explained in Spanish, lessons and exercises with audio`);
+	lines.push(`- [English course A1–B1 for Spanish speakers](${abs('/es/ingles')}): American English explained in Spanish, lessons and exercises with audio`);
 	for (const b of printedBooksOf(ENGLISH_COURSE))
 		lines.push(`- [English ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free English textbook for Spanish speakers, CEFR level ${b.level}, ${bookPages(b)} pages, explained in Spanish. PDF: ${abs(bookPdfCanonical(b, 'es'))}`);
 	for (const group of course.nav.groups) {

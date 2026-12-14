@@ -1,0 +1,1624 @@
+{
+	"id": "clocks",
+	"n": 9,
+	"title": "Instead of changing the clocks",
+	"subtitle": "Preposición + -ing (instead of driving, before leaving) y familias de palabras (-tion, -ness, un-, dis-); el vocabulario del tiempo, los husos horarios y el calor",
+	"world": "Phoenix, Arizona",
+	"accent": "terracotta",
+	"quiz": "en_b1_2_preposition_ing",
+	"listenQuiz": "en_b1_2_listen_screen_time",
+	"speakQuiz": "en_b1_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Clocks, heat and the workday",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_daylight",
+				"for": "Why do the clocks change?",
+				"note": "Un texto más largo sobre el cambio de hora: de dónde viene la idea y qué lugares no lo usan."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_preposition_ing",
+				"for": "Preposition + -ing",
+				"note": "Elige la forma que encaja después de una preposición."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_word_formation",
+				"for": "Word families",
+				"note": "Forma la palabra que falta: -tion, -ness, un-, dis-."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_preposition_ing",
+				"for": "Before calling, instead of changing",
+				"note": "Más frases con preposición + -ing sobre llamadas, horas y relojes."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_preposition_ing",
+				"for": "Exercises 1 to 4",
+				"note": "Más práctica de preposición + -ing."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_word_formation",
+				"for": "Exercises 6 and 7",
+				"note": "Más práctica de familias de palabras."
+			},
+			{
+				"quiz": "en_b1_2_listen_screen_time",
+				"for": "Exercise 5 · Listen",
+				"note": "Son Sofia y Greg, no las personas de este libro."
+			},
+			{
+				"quiz": "en_b1_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Habla con una IA sobre lo que habrías hecho tú: repasa la primera mitad del nivel."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del tiempo, de los husos horarios, del sol de Arizona y de la jornada de trabajo. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "Clocks and time zones · relojes y husos horarios",
+				"items": [
+					{
+						"de": "time zone",
+						"en": "zona horaria"
+					},
+					{
+						"de": "time difference",
+						"en": "diferencia horaria"
+					},
+					{
+						"de": "daylight saving time",
+						"en": "horario de verano"
+					},
+					{
+						"de": "standard time",
+						"en": "hora estándar"
+					},
+					{
+						"de": "wristwatch",
+						"en": "reloj de pulsera",
+						"image": "cpd_uhr"
+					},
+					{
+						"de": "wall clock",
+						"en": "reloj de pared",
+						"image": "wanduhr"
+					},
+					{
+						"de": "digital clock",
+						"en": "reloj digital"
+					},
+					{
+						"de": "stopwatch",
+						"en": "cronómetro"
+					},
+					{
+						"de": "smartphone",
+						"en": "teléfono inteligente",
+						"image": "cpd_handy"
+					},
+					{
+						"de": "sundial",
+						"en": "reloj de sol"
+					}
+				]
+			},
+			{
+				"title": "Sun and heat · sol y calor",
+				"items": [
+					{
+						"de": "saguaro",
+						"en": "saguaro (cactus gigante)",
+						"image": "enb_cactus"
+					},
+					{
+						"de": "patio umbrella",
+						"en": "sombrilla de patio",
+						"image": "bk_sonnenschirm"
+					},
+					{
+						"de": "window shade",
+						"en": "cortina enrollable",
+						"image": "rollo"
+					},
+					{
+						"de": "water dispenser",
+						"en": "dispensador de agua",
+						"image": "wasserspender"
+					},
+					{
+						"de": "garden hose",
+						"en": "manguera de jardín",
+						"image": "gartenschlauch"
+					},
+					{
+						"de": "cooler",
+						"en": "hielera",
+						"image": "enb_cooler"
+					},
+					{
+						"de": "air conditioning",
+						"en": "aire acondicionado",
+						"image": "klimaanlage"
+					},
+					{
+						"de": "sunshine",
+						"en": "sol, luz del sol"
+					},
+					{
+						"de": "dawn",
+						"en": "amanecer"
+					},
+					{
+						"de": "heat wave",
+						"en": "ola de calor"
+					},
+					{
+						"de": "monsoon",
+						"en": "monzón, temporada de lluvias"
+					}
+				]
+			},
+			{
+				"title": "The workday · la jornada de trabajo",
+				"items": [
+					{
+						"de": "overtime",
+						"en": "horas extra",
+						"image": "ueberstunden"
+					},
+					{
+						"de": "quitting time",
+						"en": "hora de salida",
+						"image": "feierabend"
+					},
+					{
+						"de": "lunch hour",
+						"en": "hora del almuerzo"
+					},
+					{
+						"de": "workday",
+						"en": "jornada laboral"
+					},
+					{
+						"de": "business hours",
+						"en": "horario de atención"
+					},
+					{
+						"de": "time slot",
+						"en": "franja horaria"
+					},
+					{
+						"de": "conference call",
+						"en": "llamada en conferencia"
+					},
+					{
+						"de": "early riser",
+						"en": "madrugador"
+					},
+					{
+						"de": "night owl",
+						"en": "noctámbulo, trasnochador"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Instead of changing the clocks, Arizona keeps the same time.",
+				"en": "En vez de cambiar los relojes, Arizona mantiene la misma hora."
+			},
+			{
+				"de": "Before calling, check the time.",
+				"en": "Antes de llamar, revisa la hora."
+			},
+			{
+				"de": "Thank you for waiting.",
+				"en": "Gracias por esperar."
+			},
+			{
+				"de": "I'm interested in learning Spanish.",
+				"en": "Me interesa aprender español."
+			},
+			{
+				"de": "She left without saying goodbye.",
+				"en": "Se fue sin despedirse."
+			},
+			{
+				"de": "I look forward to seeing you.",
+				"en": "Tengo ganas de verte."
+			},
+			{
+				"de": "He is good at fixing clocks.",
+				"en": "Es bueno arreglando relojes."
+			},
+			{
+				"de": "We learn by listening.",
+				"en": "Aprendemos escuchando."
+			},
+			{
+				"de": "I'm tired of waiting.",
+				"en": "Estoy cansado de esperar."
+			},
+			{
+				"de": "Spring forward, fall back.",
+				"en": "En primavera, adelanta; en otoño, atrasa."
+			},
+			{
+				"de": "It's impossible to be on time.",
+				"en": "Es imposible llegar a tiempo."
+			},
+			{
+				"de": "Her kindness made me happy.",
+				"en": "Su amabilidad me alegró."
+			}
+		],
+		"more": "Also in Phoenix · también en Phoenix"
+	},
+	"opener": {
+		"photo": "b2en32_clocks_opener",
+		"caption": "Palm trees, a green lawn and office buildings on a sunny day in downtown Phoenix, Arizona.",
+		"questions": [
+			"What color is the grass?",
+			"Are there palm trees?",
+			"Is the sky clear or cloudy?"
+		],
+		"fact": "Phoenix es la capital del estado de Arizona. Su clima es de desierto: veranos muy calurosos e inviernos suaves. Casi todo Arizona no cambia la hora ni en primavera ni en otoño.",
+		"en": {
+			"caption": "Palmeras, un césped verde y edificios de oficinas en un día de sol en el centro de Phoenix, Arizona.",
+			"questions": [
+				"¿De qué color es el césped?",
+				"¿Hay palmeras?",
+				"¿El cielo está despejado o nublado?"
+			]
+		},
+		"labels": [
+			{
+				"de": "palm tree",
+				"en": "palmera",
+				"x": 35,
+				"y": 55
+			},
+			{
+				"de": "frond",
+				"en": "hoja de palmera",
+				"x": 33,
+				"y": 37
+			},
+			{
+				"de": "office building",
+				"en": "edificio de oficinas",
+				"x": 72,
+				"y": 27,
+				"side": "left"
+			},
+			{
+				"de": "windowpane",
+				"en": "vidrio de ventana",
+				"x": 56,
+				"y": 48
+			},
+			{
+				"de": "streetlight",
+				"en": "farola",
+				"x": 87,
+				"y": 47,
+				"side": "left"
+			},
+			{
+				"de": "banner",
+				"en": "pendón",
+				"x": 83,
+				"y": 65,
+				"side": "left"
+			},
+			{
+				"de": "pigeon",
+				"en": "paloma",
+				"x": 80,
+				"y": 31,
+				"side": "left"
+			},
+			{
+				"de": "fire hydrant",
+				"en": "hidrante",
+				"x": 13,
+				"y": 81
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"x": 73,
+				"y": 68,
+				"side": "left"
+			},
+			{
+				"de": "sidewalk",
+				"en": "acera",
+				"x": 72,
+				"y": 85,
+				"side": "left"
+			},
+			{
+				"de": "lawn",
+				"en": "césped",
+				"x": 50,
+				"y": 93
+			}
+		]
+	},
+	"reading": {
+		"title": "Think before calling",
+		"intro": "La clase de Ms. Grant llega a un hotel de Phoenix, en Arizona, en pleno verano. Tom acaba de llamar a su mamá en Nueva York y algo salió mal con la hora. El hotel y el señor Ruiz son inventados.",
+		"photos": [
+			{
+				"photo": "b2en32_clocks_read1",
+				"caption": "A tall cactus against the sky at sunset in the Arizona desert."
+			},
+			{
+				"photo": "b2en32_clocks_read2",
+				"caption": "The sun sets behind the mountains over the houses of Phoenix, Arizona."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "We landed in Phoenix an hour ago. It's July, and even the hotel lobby is hot, despite the air conditioning."
+			},
+			{
+				"who": "Tom",
+				"de": "Sorry, I'm late. I was calling my mother in New York. It was not a good call."
+			},
+			{
+				"who": "Ana",
+				"de": "Why? What happened?"
+			},
+			{
+				"who": "Tom",
+				"de": "I promised to call at eight, her time. So I called at six o'clock here, because the time difference is two hours. That's what it was in winter."
+			},
+			{
+				"who": "Omar",
+				"de": "But it's summer now."
+			},
+			{
+				"who": "Tom",
+				"de": "Exactly. It was nine o'clock in New York! She had been waiting for an hour, in her pajamas. She said, \"Thank you for calling, Tom. Next time, think before calling.\""
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It's an easy mistake. Arizona does not change its clocks in March and November, so the difference with New York changes. It is three hours in summer and two hours in winter."
+			},
+			{
+				"who": "Ana",
+				"de": "In Colombia, we never change the clocks. Instead of moving them twice a year, we keep the same time all year."
+			},
+			{
+				"who": "Ben",
+				"de": "Most Americans move them twice a year. We say, \"Spring forward, fall back.\""
+			},
+			{
+				"who": "Omar",
+				"de": "Why do they do it?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "The idea is to move an hour of light from the morning to the evening. Germany was one of the first countries to use it nationwide, in 1916, in order to save fuel."
+			},
+			{
+				"who": "Mr. Ruiz",
+				"de": "Here in Arizona, many people say they don't want more sunshine at the end of the day. Our summers are hot enough!"
+			},
+			{
+				"who": "Tom",
+				"de": "Does Hawaii change its clocks, too?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No. Hawaii stays on the same time all year, because the days there are almost the same length in every season. And inside Arizona, the Navajo Nation does change its clocks."
+			},
+			{
+				"who": "Tom",
+				"de": "I'm tired of making mistakes with the time. How can I fix it?"
+			},
+			{
+				"who": "Ana",
+				"de": "Start by writing down the time difference. And thank your mother for waiting!"
+			},
+			{
+				"who": "Tom",
+				"de": "Tomorrow I'll call at four o'clock here. That's seven o'clock in New York."
+			},
+			{
+				"who": "Mr. Ruiz",
+				"de": "Perfect. And now you can have a glass of cold water from the dispenser."
+			}
+		],
+		"en": "Ben: Aterrizamos en Phoenix hace una hora. Es julio y hasta el lobby del hotel está caluroso, a pesar del aire acondicionado. · Tom: Perdón por llegar tarde. Estaba llamando a mi mamá en Nueva York. No fue una buena llamada. · Ana: ¿Por qué? ¿Qué pasó? · Tom: Prometí llamar a las ocho, hora de ella. Así que llamé a las seis de aquí, porque la diferencia horaria es de dos horas. Eso era en invierno. · Omar: Pero ahora es verano. · Tom: Exacto. ¡Eran las nueve en Nueva York! Me había estado esperando una hora, en pijama. Dijo: «Gracias por llamar, Tom. La próxima vez, piensa antes de llamar». · Ms. Grant: Es un error fácil. Arizona no cambia la hora en marzo ni en noviembre, así que la diferencia con Nueva York cambia. Son tres horas en verano y dos horas en invierno. · Ana: En Colombia nunca cambiamos los relojes. En vez de moverlos dos veces al año, mantenemos la misma hora todo el año. · Ben: La mayoría de los estadounidenses los mueven dos veces al año. Decimos: «Spring forward, fall back». · Omar: ¿Por qué lo hacen? · Ms. Grant: La idea es mover una hora de luz de la mañana a la tarde. Alemania fue uno de los primeros países en usarlo en todo el país, en 1916, para ahorrar combustible. · Mr. Ruiz: Aquí en Arizona, mucha gente dice que no quiere más sol al final del día. ¡Nuestros veranos ya son bastante calurosos! · Tom: ¿Hawái también cambia la hora? · Ms. Grant: No. Hawái se queda con la misma hora todo el año, porque allí los días duran casi lo mismo en todas las estaciones. Y dentro de Arizona, la Nación Navajo sí cambia la hora. · Tom: Estoy cansado de equivocarme con la hora. ¿Cómo lo arreglo? · Ana: Empieza por anotar la diferencia horaria. ¡Y dale las gracias a tu mamá por esperar! · Tom: Mañana llamaré a las cuatro de aquí. Son las siete en Nueva York. · Mr. Ruiz: Perfecto. Y ahora puedes tomar un vaso de agua fría del dispensador.",
+		"fact": "En Estados Unidos, la hora de verano empieza en marzo y termina en noviembre, pero casi todo Arizona no la usa. La Nación Navajo, dentro del estado, sí cambia la hora. El hotel, el señor Ruiz y la familia de Tom son inventados.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom called his mother at six o'clock",
+						"options": [
+							"Phoenix time",
+							"New York time"
+						],
+						"after": ".",
+						"answer": "Phoenix time"
+					},
+					{
+						"before": "He had promised to call at",
+						"options": [
+							"eight, her time",
+							"six, her time"
+						],
+						"after": ".",
+						"answer": "eight, her time"
+					},
+					{
+						"before": "In summer, the time difference between Phoenix and New York is",
+						"options": [
+							"three hours",
+							"two hours"
+						],
+						"after": ".",
+						"answer": "three hours"
+					},
+					{
+						"before": "Arizona does not change its clocks in",
+						"options": [
+							"March and November",
+							"June and December"
+						],
+						"after": ".",
+						"answer": "March and November"
+					},
+					{
+						"before": "Hawaii stays on the same time because the days there are",
+						"options": [
+							"almost the same length all year",
+							"much longer in summer"
+						],
+						"after": ".",
+						"answer": "almost the same length all year"
+					},
+					{
+						"before": "Tomorrow Tom will call at four o'clock",
+						"options": [
+							"in Phoenix",
+							"in New York"
+						],
+						"after": ".",
+						"answer": "in Phoenix"
+					}
+				]
+			},
+			{
+				"title": "Who says or does what?",
+				"instruction": "Une cada persona o lugar con lo que dice el texto: dibuja una línea.",
+				"kind": "match",
+				"left": [
+					"Germany",
+					"Colombia",
+					"The Navajo Nation",
+					"Tom's mother",
+					"Mr. Ruiz",
+					"Ms. Grant"
+				],
+				"right": [
+					"says the difference with New York is three hours in summer",
+					"changes its clocks inside Arizona",
+					"says the summers are hot enough",
+					"never moves its clocks, says Ana",
+					"was waiting in her pajamas",
+					"used daylight saving time nationwide in 1916"
+				],
+				"answers": [
+					5,
+					3,
+					1,
+					4,
+					2,
+					0
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Preposition + -ing",
+			"subheading": "Después de una preposición, el verbo va en -ing: before leaving, instead of driving",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "After a preposition",
+					"head": [
+						{
+							"text": "preposición"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"**before**, **after**",
+							"**Before leaving**, call me.",
+							"Antes de salir, llámame."
+						],
+						[
+							"**instead of**",
+							"**Instead of driving**, we walked.",
+							"En vez de manejar, caminamos."
+						],
+						[
+							"**without**",
+							"She left **without saying** goodbye.",
+							"Se fue sin despedirse."
+						],
+						[
+							"**by**",
+							"You learn **by listening**.",
+							"Aprendes escuchando."
+						],
+						[
+							"**for**, **about**",
+							"Thank you **for waiting**.",
+							"Gracias por esperar."
+						]
+					],
+					"note": "La preposición va **antes** del verbo, y el verbo termina en **-ing**. En español es el infinitivo: *antes de salir*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish → English",
+					"rows": [
+						{
+							"a": "antes de **salir**",
+							"b": "*before* **leaving**"
+						},
+						{
+							"a": "en vez de **manejar**",
+							"b": "*instead of* **driving**"
+						},
+						{
+							"a": "sin **decir** nada",
+							"b": "*without* **saying** anything"
+						},
+						{
+							"a": "después de **comer**",
+							"b": "*after* **eating**"
+						}
+					],
+					"note": "El infinitivo español es un verbo en **-ing** en inglés."
+				},
+				{
+					"kind": "pairs",
+					"title": "Word + preposition",
+					"rows": [
+						{
+							"a": "**interested in** + -ing",
+							"b": "*I'm interested in learning Italian.*"
+						},
+						{
+							"a": "**good at** + -ing",
+							"b": "*He is good at fixing clocks.*"
+						},
+						{
+							"a": "**tired of** + -ing",
+							"b": "*I'm tired of waiting.*"
+						},
+						{
+							"a": "**look forward to** + -ing",
+							"b": "*I look forward to seeing you.*"
+						},
+						{
+							"a": "**afraid of** + -ing / **used to** + -ing",
+							"b": "*He is afraid of flying.* / *I'm not used to getting up early.*"
+						}
+					],
+					"note": "Aprende la pareja entera: la preposición se queda pegada a la palabra."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Before to leave» y «look forward to see»",
+					"text": "Después de una preposición **no** va *to* + verbo: no *before to leave*, sino *before leaving*. Hasta *look forward to* lleva -ing, porque ahí *to* es una **preposición**: *I look forward to seeing you.* Con *want*, *decide*, *hope* y *promise* no hay preposición, y entonces sí va *to* + verbo: *We decided to stay.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Before",
+						"options": [
+							"leaving",
+							"leave",
+							"to leave"
+						],
+						"after": "the house, turn off the lights.",
+						"answer": "leaving"
+					},
+					{
+						"before": "She is good at",
+						"options": [
+							"making",
+							"make",
+							"to make"
+						],
+						"after": "people laugh.",
+						"answer": "making"
+					},
+					{
+						"before": "Thank you for",
+						"options": [
+							"helping",
+							"help",
+							"to help"
+						],
+						"after": "me.",
+						"answer": "helping"
+					},
+					{
+						"before": "I look forward to",
+						"options": [
+							"seeing",
+							"see",
+							"to see"
+						],
+						"after": "you next week.",
+						"answer": "seeing"
+					},
+					{
+						"before": "He walked home instead of",
+						"options": [
+							"taking",
+							"take",
+							"to take"
+						],
+						"after": "a taxi.",
+						"answer": "taking"
+					},
+					{
+						"before": "They decided",
+						"options": [
+							"to move",
+							"moving",
+							"move"
+						],
+						"after": "the clock forward.",
+						"answer": "to move"
+					}
+				]
+			},
+			"fact": "La pregunta «¿Cómo?» se contesta muchas veces con **by** + -ing: *How do you learn? By listening, by reading, by asking.*"
+		},
+		{
+			"heading": "Word families",
+			"subheading": "Con una palabra, cuatro: invite → invitation, kind → kindness, careful → careless, possible → impossible",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Endings that make nouns",
+					"head": [
+						{
+							"text": "final"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**-tion**",
+							"una acción",
+							"*invite → invitation*, *educate → education*"
+						],
+						[
+							"**-ment**",
+							"un resultado",
+							"*agree → agreement*, *improve → improvement*"
+						],
+						[
+							"**-ness**",
+							"una cualidad",
+							"*kind → kindness*, *happy → happiness*"
+						],
+						[
+							"**-ity**",
+							"una cualidad",
+							"*possible → possibility*, *popular → popularity*"
+						]
+					],
+					"note": "*Happy* → *happiness*: la **y** pasa a **i**. Y *-ity* es el «-dad» español: *possibility*, *popularity*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Endings that make adjectives",
+					"rows": [
+						{
+							"a": "**-ful** = con",
+							"b": "*care → **careful**, help → **helpful***"
+						},
+						{
+							"a": "**-less** = sin",
+							"b": "*care → **careless**, hope → **hopeless***"
+						},
+						{
+							"a": "**-able** = que se puede",
+							"b": "*wash → **washable**, enjoy → **enjoyable***"
+						}
+					],
+					"note": "*-ful* y *-less* son opuestos: *useful* ≠ *useless*. *-ful* se escribe con una sola **l**."
+				},
+				{
+					"kind": "table",
+					"title": "Beginnings that say the opposite",
+					"head": [
+						{
+							"text": "principio"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"**un-**",
+							"*fair → **un**fair*",
+							"injusto"
+						],
+						[
+							"**dis-**",
+							"*agree → **dis**agree*",
+							"no estar de acuerdo"
+						],
+						[
+							"**in-**",
+							"*correct → **in**correct*",
+							"incorrecto"
+						],
+						[
+							"**im-** / **il-**",
+							"*possible → **im**possible*, *legal → **il**legal*",
+							"imposible, ilegal"
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Unpossible» y «agreement = de acuerdo»",
+					"text": "No se puede cambiar el principio: *impossible*, no *unpossible*. Delante de **m**, **p** y **b** va **im-**. Y **-ment** no es el «-mente» del español: *agreement* es un sustantivo, «un acuerdo», no «de acuerdo»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We got an",
+						"options": [
+							"invitation",
+							"invitement",
+							"invitity"
+						],
+						"after": "to the wedding.",
+						"answer": "invitation"
+					},
+					{
+						"before": "Her",
+						"options": [
+							"kindness",
+							"kindment",
+							"kindity"
+						],
+						"after": "made everyone feel welcome.",
+						"answer": "kindness"
+					},
+					{
+						"before": "It is",
+						"options": [
+							"impossible",
+							"unpossible",
+							"inpossible"
+						],
+						"after": "to open the window. It is stuck.",
+						"answer": "impossible"
+					},
+					{
+						"before": "Be",
+						"options": [
+							"careful",
+							"careless",
+							"carement"
+						],
+						"after": "on the stairs. The floor is wet.",
+						"answer": "careful"
+					},
+					{
+						"before": "The new bus lane is a real",
+						"options": [
+							"improvement",
+							"improvation",
+							"improvity"
+						],
+						"after": "for the city.",
+						"answer": "improvement"
+					},
+					{
+						"before": "I",
+						"options": [
+							"disagree",
+							"unagree",
+							"inagree"
+						],
+						"after": "with you. I think you are wrong.",
+						"answer": "disagree"
+					}
+				]
+			},
+			"fact": "Muchas palabras en *-tion* e *-ity* se parecen al español: *information* y *possibility* ya las entiendes. Es una gran ventaja para ti."
+		}
+	],
+	"document": {
+		"photo": "b2en32_clocks_doc",
+		"caption": "A time-zone card",
+		"intro": "Una tarjeta que un hotel de Phoenix deja a sus huéspedes: qué hora es en otras ciudades cuando son las doce del día en Phoenix. El hotel es inventado. Fíjate en la diferencia entre verano e invierno.",
+		"fact": "Entre marzo y noviembre, Nueva York va tres horas por delante de Phoenix; el resto del año, dos horas. La razón: Nueva York cambia la hora y Phoenix no.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the card",
+				"instruction": "Lee la tarjeta y escribe lo que falta. Copia las cifras y los nombres como están en la tarjeta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In summer, when it is noon in Phoenix, it is",
+						"after": "p.m. in New York.",
+						"answer": "3"
+					},
+					{
+						"before": "In winter, it is",
+						"after": "p.m. in Chicago when it is noon in Phoenix.",
+						"answer": "1"
+					},
+					{
+						"before": "In winter, Phoenix and",
+						"after": "show the same time.",
+						"answer": "Denver"
+					},
+					{
+						"before": "In summer, Phoenix and",
+						"after": "show the same time.",
+						"answer": "Los Angeles"
+					},
+					{
+						"before": "When it is noon in Phoenix, it is always",
+						"after": "p.m. in Bogotá.",
+						"answer": "2"
+					},
+					{
+						"before": "The clocks go forward on the second Sunday in",
+						"after": ".",
+						"answer": "March"
+					}
+				]
+			},
+			{
+				"title": "What does the card say?",
+				"instruction": "Rodea lo que dice la tarjeta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The card is for the guests of the",
+						"options": [
+							"Desert Palm Inn",
+							"Palm Court Hotel"
+						],
+						"after": ".",
+						"answer": "Desert Palm Inn"
+					},
+					{
+						"before": "The clocks go back on the first Sunday in",
+						"options": [
+							"November",
+							"October"
+						],
+						"after": ".",
+						"answer": "November"
+					},
+					{
+						"before": "Arizona",
+						"options": [
+							"does not change its clocks",
+							"changes its clocks in March"
+						],
+						"after": ".",
+						"answer": "does not change its clocks"
+					},
+					{
+						"before": "The Navajo Nation",
+						"options": [
+							"does change its clocks",
+							"does not change its clocks"
+						],
+						"after": ".",
+						"answer": "does change its clocks"
+					},
+					{
+						"before": "In summer, the time in Chicago is",
+						"options": [
+							"two hours later than in Phoenix",
+							"two hours earlier than in Phoenix"
+						],
+						"after": ".",
+						"answer": "two hours later than in Phoenix"
+					},
+					{
+						"before": "Colombia",
+						"options": [
+							"never changes its clocks",
+							"changes its clocks twice a year"
+						],
+						"after": ".",
+						"answer": "never changes its clocks"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Preposition + -ing",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "She left without",
+					"options": [
+						"saying",
+						"say",
+						"to say"
+					],
+					"after": "goodbye.",
+					"answer": "saying"
+				},
+				{
+					"before": "I'm interested in",
+					"options": [
+						"learning",
+						"learn",
+						"to learn"
+					],
+					"after": "Italian.",
+					"answer": "learning"
+				},
+				{
+					"before": "After",
+					"options": [
+						"eating",
+						"eat",
+						"to eat"
+					],
+					"after": "dinner, we watched a movie.",
+					"answer": "eating"
+				},
+				{
+					"before": "He is afraid of",
+					"options": [
+						"speaking",
+						"speak",
+						"to speak"
+					],
+					"after": "in public.",
+					"answer": "speaking"
+				},
+				{
+					"before": "We hope",
+					"options": [
+						"to see",
+						"seeing",
+						"see"
+					],
+					"after": "you soon.",
+					"answer": "to see"
+				},
+				{
+					"before": "You can improve your English by",
+					"options": [
+						"reading",
+						"read",
+						"to read"
+					],
+					"after": "every day.",
+					"answer": "reading"
+				},
+				{
+					"before": "I'm not used to",
+					"options": [
+						"getting up",
+						"get up",
+						"to get up"
+					],
+					"after": "so early.",
+					"answer": "getting up"
+				},
+				{
+					"before": "Instead of",
+					"options": [
+						"watching",
+						"watch",
+						"to watch"
+					],
+					"after": "TV, I study.",
+					"answer": "watching"
+				}
+			]
+		},
+		{
+			"title": "Fill the gap",
+			"instruction": "Escribe el verbo entre paréntesis en la forma correcta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Instead of",
+					"after": "(take) the bus, we walked.",
+					"answer": "taking"
+				},
+				{
+					"before": "Thank you for",
+					"after": "(come) to my party.",
+					"answer": "coming"
+				},
+				{
+					"before": "He is good at",
+					"after": "(fix) old clocks.",
+					"answer": "fixing"
+				},
+				{
+					"before": "Before",
+					"after": "(call) your mom, check the time difference.",
+					"answer": "calling"
+				},
+				{
+					"before": "She is tired of",
+					"after": "(wait) for the bus.",
+					"answer": "waiting"
+				},
+				{
+					"before": "We are looking forward to",
+					"after": "(see) you.",
+					"answer": "seeing"
+				},
+				{
+					"before": "Don't leave without",
+					"after": "(say) goodbye.",
+					"answer": "saying"
+				},
+				{
+					"before": "I improved my English by",
+					"after": "(watch) movies.",
+					"answer": "watching"
+				}
+			]
+		},
+		{
+			"title": "What comes next?",
+			"instruction": "Escribe cada comienzo en su columna: ¿qué viene después?",
+			"kind": "sort",
+			"columns": [
+				"un verbo en -ing",
+				"to + verbo"
+			],
+			"words": [
+				"She wants",
+				"Before",
+				"Thank you for",
+				"They decided",
+				"He promised",
+				"Instead of",
+				"We hope",
+				"Without"
+			],
+			"answers": [
+				1,
+				0,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Join the sentences",
+			"instruction": "Escribe una sola frase con la palabra o las palabras entre paréntesis.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She left. She didn't say goodbye. (without)",
+					"answer": "She left without saying goodbye."
+				},
+				{
+					"prompt": "We walked. We didn't take a taxi. (instead of)",
+					"answer": "We walked instead of taking a taxi."
+				},
+				{
+					"prompt": "I eat dinner. Then I brush my teeth. (Empieza con After)",
+					"answer": "After eating dinner, I brush my teeth."
+				},
+				{
+					"prompt": "You can learn English if you listen to music. (by)",
+					"answer": "You can learn English by listening to music."
+				},
+				{
+					"prompt": "I want to learn Italian. (I'm interested in)",
+					"answer": "I'm interested in learning Italian."
+				},
+				{
+					"prompt": "He fixes clocks, and he does it well. (He is good at)",
+					"answer": "He is good at fixing clocks."
+				},
+				{
+					"prompt": "I will see you soon. (I look forward to)",
+					"answer": "I look forward to seeing you soon."
+				},
+				{
+					"prompt": "You waited for me. (Thank you for)",
+					"answer": "Thank you for waiting for me."
+				}
+			]
+		},
+		{
+			"title": "A talk about screen time",
+			"instruction": "Escucha la conversación de Sofia y Greg, la misma del capítulo anterior (no son las personas de este libro). Escribe con letras la palabra o el número que falta (por ejemplo: *twelve*, no 12). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Greg says Leo finished his ___ first.",
+					"answer": "math"
+				},
+				{
+					"prompt": "When Greg was twelve, he watched ___ all afternoon.",
+					"answer": "TV"
+				},
+				{
+					"prompt": "Sofia was only allowed to watch ___ hour a day.",
+					"answer": "one"
+				},
+				{
+					"prompt": "No phones in the bedroom, in order to ___ better.",
+					"answer": "sleep"
+				},
+				{
+					"prompt": "On Sundays, so that they can do something ___.",
+					"answer": "together"
+				},
+				{
+					"prompt": "They will tell Leo about the rules at ___.",
+					"answer": "dinner"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Word families",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "This jacket is",
+					"options": [
+						"washable",
+						"washful",
+						"washment"
+					],
+					"after": ", so you can put it in the machine.",
+					"answer": "washable"
+				},
+				{
+					"before": "He was so",
+					"options": [
+						"impatient",
+						"unpatient",
+						"dispatient"
+					],
+					"after": "that he gave up after one try.",
+					"answer": "impatient"
+				},
+				{
+					"before": "The song's",
+					"options": [
+						"popularity",
+						"popularness",
+						"popularment"
+					],
+					"after": "grew very fast.",
+					"answer": "popularity"
+				},
+				{
+					"before": "It is",
+					"options": [
+						"illegal",
+						"unlegal",
+						"inlegal"
+					],
+					"after": "to drive without a license.",
+					"answer": "illegal"
+				},
+				{
+					"before": "We read the",
+					"options": [
+						"announcement",
+						"announcation",
+						"announcity"
+					],
+					"after": "of the new hotel in the newspaper.",
+					"answer": "announcement"
+				},
+				{
+					"before": "The librarian was very",
+					"options": [
+						"helpful",
+						"helpless",
+						"helpment"
+					],
+					"after": "and answered all my questions.",
+					"answer": "helpful"
+				},
+				{
+					"before": "The room was",
+					"options": [
+						"untidy",
+						"distidy",
+						"intidy"
+					],
+					"after": "because nobody had cleaned it.",
+					"answer": "untidy"
+				},
+				{
+					"before": "I don't like spiders. I",
+					"options": [
+						"dislike",
+						"unlike",
+						"inlike"
+					],
+					"after": "them.",
+					"answer": "dislike"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Thank you for to help me.",
+					"answer": "Thank you for helping me."
+				},
+				{
+					"prompt": "He is good at to cook.",
+					"answer": "He is good at cooking."
+				},
+				{
+					"prompt": "I look forward to see you.",
+					"answer": "I look forward to seeing you."
+				},
+				{
+					"prompt": "Instead of to take a taxi, we walked.",
+					"answer": "Instead of taking a taxi, we walked."
+				},
+				{
+					"prompt": "It is unpossible to find a parking space.",
+					"answer": "It is impossible to find a parking space."
+				},
+				{
+					"prompt": "She left without say goodbye.",
+					"answer": "She left without saying goodbye."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Clocks and hours · relojes y horas",
+				"items": [
+					{
+						"de": "switch",
+						"en": "cambiar (de un sistema a otro)",
+						"eg": "Some states want to *switch* to summer time all year."
+					},
+					{
+						"de": "reset",
+						"en": "volver a ajustar",
+						"eg": "My watch stopped, so I have to *reset* it."
+					},
+					{
+						"de": "advance",
+						"en": "adelantar",
+						"eg": "Please *advance* the clock by one hour."
+					},
+					{
+						"de": "gain",
+						"en": "ganar",
+						"eg": "In fall, we *gain* an hour of sleep."
+					},
+					{
+						"de": "annual",
+						"en": "anual",
+						"eg": "Our *annual* trip to Phoenix is in July."
+					},
+					{
+						"de": "nationwide",
+						"en": "en todo el país",
+						"eg": "The new rule is used *nationwide*."
+					},
+					{
+						"de": "permanent",
+						"en": "permanente",
+						"eg": "Some people want a *permanent* summer time."
+					},
+					{
+						"de": "temporary",
+						"en": "temporal",
+						"eg": "The hotel gave us a *temporary* key card."
+					}
+				]
+			},
+			{
+				"title": "Feelings and effects · efectos",
+				"items": [
+					{
+						"de": "confuse",
+						"en": "confundir",
+						"eg": "The time difference can *confuse* tourists."
+					},
+					{
+						"de": "annoy",
+						"en": "molestar",
+						"eg": "The loud alarm *annoys* me every morning."
+					},
+					{
+						"de": "yawn",
+						"en": "bostezar",
+						"eg": "I *yawn* when I am tired."
+					},
+					{
+						"de": "nap",
+						"en": "siesta corta",
+						"eg": "He takes a short *nap* after lunch."
+					},
+					{
+						"de": "inconvenient",
+						"en": "inoportuno, incómodo",
+						"eg": "A meeting at six a.m. is *inconvenient* for me."
+					},
+					{
+						"de": "stay awake",
+						"en": "mantenerse despierto",
+						"eg": "I can't *stay awake* after midnight."
+					}
+				]
+			},
+			{
+				"title": "Plans and calls · planes y llamadas",
+				"items": [
+					{
+						"de": "reschedule",
+						"en": "cambiar la fecha u hora",
+						"eg": "Can we *reschedule* the call for Friday?"
+					},
+					{
+						"de": "take place",
+						"en": "tener lugar",
+						"eg": "The meeting will *take place* at nine."
+					},
+					{
+						"de": "overlap",
+						"en": "coincidir en parte",
+						"eg": "Our work hours *overlap* for two hours."
+					},
+					{
+						"de": "coordinate",
+						"en": "coordinar",
+						"eg": "It is hard to *coordinate* a call across time zones."
+					},
+					{
+						"de": "ahead of",
+						"en": "por delante de",
+						"eg": "New York is three hours *ahead of* Phoenix in summer."
+					},
+					{
+						"de": "keep track of",
+						"en": "llevar la cuenta de",
+						"eg": "It is hard to *keep track of* three time zones."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: switch · reset · confuse · temporary · reschedule · overlap.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Some states want to",
+					"after": "to summer time all year.",
+					"answer": "switch"
+				},
+				{
+					"before": "My watch stopped, so I have to",
+					"after": "it.",
+					"answer": "reset"
+				},
+				{
+					"before": "The time difference can",
+					"after": "tourists.",
+					"answer": "confuse"
+				},
+				{
+					"before": "The hotel gave us a",
+					"after": "key card for two days.",
+					"answer": "temporary"
+				},
+				{
+					"before": "We can't talk at three. Can we",
+					"after": "the call?",
+					"answer": "reschedule"
+				},
+				{
+					"before": "My work hours",
+					"after": "with yours for two hours.",
+					"answer": "overlap"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 8: preguntas contadas, la pasiva, *have something done*, lo que habría pasado, deducciones, cláusulas con coma, el futuro y *so do I*.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where do you live?» → He asked me where I ___.",
+					"answer": "lived"
+				},
+				{
+					"prompt": "This church ___ been repaired twice since 2020.",
+					"answer": "has"
+				},
+				{
+					"prompt": "We had the windows ___ last week. (clean)",
+					"answer": "cleaned"
+				},
+				{
+					"prompt": "If I ___ known, I would have called.",
+					"answer": "had"
+				},
+				{
+					"prompt": "The lights are off and the door is locked. They ___ have left. I'm sure.",
+					"answer": "must"
+				},
+				{
+					"prompt": "My sister, ___ lives in Austin, is a nurse.",
+					"answer": "who"
+				},
+				{
+					"prompt": "She will have ___ the report by Friday. (finish)",
+					"answer": "finished"
+				},
+				{
+					"prompt": "I love jazz. — So ___ I.",
+					"answer": "do"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My calls home",
+			"intro": "Lee cómo Ana habla de sus llamadas a Colombia y escribe cinco frases sobre cómo hablas tú con tu familia o tus amigos, con preposición + -ing.",
+			"model": {
+				"by": "Ana, about her calls home",
+				"de": "Before calling my mother in Bogotá, I check the time difference.\nIn winter, New York and Bogotá have the same time.\nIn summer, New York is one hour ahead, because Colombia never changes its clocks.\nI am good at remembering it now, instead of making mistakes like Tom.\nI look forward to seeing my family next year.",
+				"en": "Antes de llamar a mi mamá en Bogotá, reviso la diferencia horaria. En invierno, Nueva York y Bogotá tienen la misma hora. En verano, Nueva York va una hora por delante, porque Colombia nunca cambia los relojes. Ahora soy buena para recordarlo, en vez de cometer errores como Tom. Tengo ganas de ver a mi familia el año que viene."
+			},
+			"task": {
+				"title": "Your calls",
+				"instruction": "Cinco frases sobre ti, con un verbo en -ing después de la preposición.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Before",
+						"after": ""
+					},
+					{
+						"before": "I am good at",
+						"after": ""
+					},
+					{
+						"before": "I am interested in",
+						"after": ""
+					},
+					{
+						"before": "Instead of",
+						"after": ""
+					},
+					{
+						"before": "I look forward to",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Before calling my friends, I check the time. I am good at cooking. I am interested in learning English. Instead of watching TV, I read a book. I look forward to seeing my family."
+			},
+			"checklist": [
+				"después de cada preposición, un verbo en -ing",
+				"nunca *to* + verbo después de una preposición: *before to call* está mal",
+				"*look forward to* + -ing: ahí *to* es una preposición"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo usar preposición + -ing: before leaving, instead of driving, thank you for waiting",
+		"Puedo formar palabras de una misma familia: -tion, -ness, un-, dis-",
+		"Puedo hablar de husos horarios y del cambio de hora: time difference, daylight saving time",
+		"Puedo leer una tarjeta de husos horarios y calcular qué hora es en otra ciudad"
+	]
+}

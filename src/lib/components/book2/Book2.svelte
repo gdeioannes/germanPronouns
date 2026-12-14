@@ -130,7 +130,7 @@
 	const bare = (de: string) => (W.articles ? de.replace(/^(der|die|das) /, '') : de);
 	/** "die Äpfel" prints whole; "-n" prints as the ending; "–" as nothing. */
 	// A whole plural ("die Häuser") is marked as one in a guided book: beside a word's English it read as the word itself.
-	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided || W.wholePlurals ? `pl. ${pl}` : pl);
+	const plural = (pl?: string) => (!pl || pl === '' ? '' : pl === '–' ? (hidesEnglish(book.level, book.courseId) ? 'kein Plural' : t('no plural')) : pl.startsWith('-') || pl.startsWith('¨') || guided || W.wholePlurals ? `pl. ${pl}` : pl);
 	/** The five days' names in the reader's language (the keys are in domain/book2 SITTINGS). */
 	const DAY_EN: Record<number, string> = { 1: tk('words and story'), 2: tk('the first rule'), 3: tk('the second rule, real life'), 4: tk('practice'), 5: tk('writing and review') };
 	/** A word too long for its tile. Two short words ("reception desk") break at the space and keep their size, in a book without articles. */
@@ -525,7 +525,7 @@
 <!-- news:begin -->
 {#snippet newsCard(spot: NewsSpot, code: string, where = '')}
 	{@const id = newsIdAt(book.level, spot)}
-	{@const de = hidesEnglish(book.level)}
+	{@const de = hidesEnglish(book.level, book.courseId)}
 	{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, spot, W.course)}
 	<div class="news-card {where}">
 		<span class="news-text">
@@ -581,7 +581,7 @@
 <!-- Which of the chapter's five days a page belongs to (guided books): a
      reader alone needs to know where today ends. -->
 {#snippet day(n: number)}
-	{#if guided}<span class="day">{hidesEnglish(book.level) ? `Tag ${n} von 5` : t('Tag {n} · day {n} of 5', { n })}</span>{/if}
+	{#if guided}<span class="day">{hidesEnglish(book.level, book.courseId) ? `Tag ${n} von 5` : t('Tag {n} · day {n} of 5', { n })}</span>{/if}
 {/snippet}
 
 <!-- A lined page of notes: the newsletter's two pages in a course without a newsletter, so the page count and the left and right sides stay as they are. -->
@@ -734,7 +734,7 @@
 
 	<!-- 2 · how this book works -->
 	<section class="page left how">
-		{#if hidesEnglish(book.level)}
+		{#if hidesEnglish(book.level, book.courseId)}
 		<header class="head small">
 			<p class="eyebrow">Bevor du anfängst</p>
 			<h2>So funktioniert dieses Buch</h2>
@@ -788,7 +788,7 @@
 				<ol class="pages">
 					<li><b>{t('The photo.')}</b> {t('A real place, with the words pinned on the things.')}</li>
 					<li><b>{t('Words first.')}</b> {t('The rest of the chapter\'s words, with pictures. Cover the English, test yourself.')}</li>
-					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level)} Try it in German: there is no translation here.{:else}{' '}{t('The English is underneath, small.')}{/if}</li>
+					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level, book.courseId)} Try it in German: there is no translation here.{:else}{' '}{t('The English is underneath, small.')}{/if}</li>
 					<li><b>{t('Grammar, twice.')}</b> {t('Two pages, two rules, a Mini-Check at the foot of each.')}</li>
 					<li><b>{t('Reading the real thing.')}</b> {t('A photographed sign, menu, form or board, as Germany prints it.')}</li>
 					<li><b>{t('Practice, two pages.')}</b> {t('Write in the book. The answers are at the back, not on the page.')}</li>
@@ -825,16 +825,16 @@
 	<section class="page right contents">
 		<header class="head small">
 			<p class="eyebrow">{book.level}</p>
-			<h2>{hidesEnglish(book.level) ? 'Inhalt' : t('Contents')}</h2>
+			<h2>{hidesEnglish(book.level, book.courseId) ? 'Inhalt' : t('Contents')}</h2>
 		</header>
-		{#if guided && hidesEnglish(book.level)}<p class="toc-plan">Jedes Kapitel hat fünf Tage mit je etwa 20 Minuten. Mach nach jedem Tag ein Häkchen: {book.chapters.length * sittings.length} Kästchen. Mit einem Kästchen pro Tag bist du in {Math.ceil((book.chapters.length * sittings.length) / 6)} Wochen durch.</p>
+		{#if guided && hidesEnglish(book.level, book.courseId)}<p class="toc-plan">Jedes Kapitel hat fünf Tage mit je etwa 20 Minuten. Mach nach jedem Tag ein Häkchen: {book.chapters.length * sittings.length} Kästchen. Mit einem Kästchen pro Tag bist du in {Math.ceil((book.chapters.length * sittings.length) / 6)} Wochen durch.</p>
 		{:else if guided}<p class="toc-plan">{t('Every chapter is five days of about 20 minutes. Tick a box after each one: {n} boxes, and one a day takes you through the book in {weeks} weeks.', { n: book.chapters.length * sittings.length, weeks: Math.ceil((book.chapters.length * sittings.length) / 6) })}</p>{/if}
 		<ol class="toc" class:guided>
 			{#if guided}
 				<!-- The five days, named once: each line below is then a row of boxes to tick. -->
 				<li class="toc-head" aria-hidden="true">
 					<span></span>
-					{#if hidesEnglish(book.level)}
+					{#if hidesEnglish(book.level, book.courseId)}
 						<span>Kapitel</span>
 						<span class="days">{#each sittings as s (s.n)}<span><b>Tag {s.n}</b><small lang={W.lang}>{s.de}</small></span>{/each}</span>
 						<span class="pg">Seite</span>
@@ -856,7 +856,7 @@
 			{#if extras.length}
 				<li class="key-line"><span class="no">+</span><span class="t"><b lang={W.lang}>{W.L.extrasTitle}</b> <small lang={W.lang}>{W.L.extrasCount(extras.length)}</small></span><span class="pg tnum">{extrasPage}</span></li>
 			{/if}
-			<li class="key-line"><span class="no">✓</span><span class="t">{#if hidesEnglish(book.level)}<b>Lösungen</b> <small>und Bildnachweise</small>{:else}<b>{t('Answers')}</b> <small>{t('and the picture credits')}</small>{/if}</span><span class="pg tnum">{keyPage}</span></li>
+			<li class="key-line"><span class="no">✓</span><span class="t">{#if hidesEnglish(book.level, book.courseId)}<b>Lösungen</b> <small>und Bildnachweise</small>{:else}<b>{t('Answers')}</b> <small>{t('and the picture credits')}</small>{/if}</span><span class="pg tnum">{keyPage}</span></li>
 		</ol>
 		<footer class="foot"><span class="tnum">3</span><span>{book.title} · {book.subtitle}</span></footer>
 	</section>
@@ -959,7 +959,7 @@
 					{#each c.reading.photos as ph (ph.photo)}{@render photo(ph.photo, ph.caption, 'small')}{/each}
 				</div>
 			</div>
-			{#if !hidesEnglish(book.level)}<p class="en"><b>{t('English')}</b> · {c.reading.en}</p>{/if}
+			{#if !hidesEnglish(book.level, book.courseId)}<p class="en"><b>{t('English')}</b> · {c.reading.en}</p>{/if}
 			<div class="flow">
 				{#each c.reading.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
 			</div>
@@ -1082,7 +1082,7 @@
 					<blockquote class="model" lang={W.lang}>
 						<span class="by">{m.write.model.by}</span>
 						<p>{@html rich(m.write.model.de)}</p>
-						{#if m.write.model.en && !hidesEnglish(book.level)}<p class="model-en">{m.write.model.en}</p>{/if}
+						{#if m.write.model.en && !hidesEnglish(book.level, book.courseId)}<p class="model-en">{m.write.model.en}</p>{/if}
 					</blockquote>
 					<ExerciseBlock ex={m.write.task} n={3} german={c.german} />
 					<ul class="checklist">
@@ -1229,8 +1229,8 @@
 	{#each keyPages as chunk, k (k)}
 		<section class="page {side(keyPage + k)} key">
 			<header class="head small">
-				<p class="eyebrow">{hidesEnglish(book.level) ? 'Lösungen' : t('Lösungen · the key')}</p>
-				<h2>{hidesEnglish(book.level) ? (chunk.length ? `Lösungen · ${k + 1} von ${keyPages.length - 1}` : 'Bildnachweise') : chunk.length ? t('Answers · {k} of {keyPages}', { k: k + 1, keyPages: keyPages.length - 1 }) : t('Picture credits')}</h2>
+				<p class="eyebrow">{hidesEnglish(book.level, book.courseId) ? 'Lösungen' : t('Lösungen · the key')}</p>
+				<h2>{hidesEnglish(book.level, book.courseId) ? (chunk.length ? `Lösungen · ${k + 1} von ${keyPages.length - 1}` : 'Bildnachweise') : chunk.length ? t('Answers · {k} of {keyPages}', { k: k + 1, keyPages: keyPages.length - 1 }) : t('Picture credits')}</h2>
 			</header>
 			<div class="keycols">
 				{#each chunk as c (c.id)}
@@ -1264,10 +1264,10 @@
 				<div class="credits full">
 					<p class="eyebrow">{W.L.credits}</p>
 					{#each [...new Set([...book.chapters.flatMap((c) => [c.opener.photo, ...c.reading.photos.map((x) => x.photo), ...c.grammar.flatMap((g) => (g.photo ? [g.photo.photo] : [])), c.document.photo]), ...extras.flatMap((x) => (x.photo ? [x.photo] : []))])] as id (id)}
-						{@const line = creditLine(id, hidesEnglish(book.level))}
+						{@const line = creditLine(id, hidesEnglish(book.level, book.courseId))}
 						{#if line}<p><span lang={W.lang}>{credits[id]?.title.replace(/\.[a-z]+$/i, '').replace(/_/g, ' ')}</span>: {line}.</p>{/if}
 					{/each}
-					<p>{hidesEnglish(book.level) ? 'Wortbilder: mit KI erstellt (Google Gemini) für Language Quiz. Diagramme und Gestaltung: Language Quiz.' : t('Word pictures: made with AI (Google Gemini) for Language Quiz. Diagrams and design: Language Quiz.')}</p>
+					<p>{hidesEnglish(book.level, book.courseId) ? 'Wortbilder: mit KI erstellt (Google Gemini) für Language Quiz. Diagramme und Gestaltung: Language Quiz.' : t('Word pictures: made with AI (Google Gemini) for Language Quiz. Diagrams and design: Language Quiz.')}</p>
 				</div>
 
 			{/if}
@@ -1279,7 +1279,7 @@
 	     cover a left-hand page. -->
 	<section class="page {side(keyPage + keyPages.length)} notes-page">
 		<header class="head small">
-			<p class="eyebrow">{hidesEnglish(book.level) ? 'Notizen' : t('Notizen · notes')}</p>
+			<p class="eyebrow">{hidesEnglish(book.level, book.courseId) ? 'Notizen' : t('Notizen · notes')}</p>
 			<h2 lang={W.lang}>{W.L.myNotes}</h2>
 		</header>
 		<div class="notes-lines" aria-hidden="true"></div>
@@ -1291,7 +1291,7 @@
 	     in the Reels' own night blue and gold. -->
 	{#if W.newsletter}
 		<!-- news:begin -->
-		{@const de = hidesEnglish(book.level)}
+		{@const de = hidesEnglish(book.level, book.courseId)}
 		{@const post = bookInstaPost(book.level)}
 		<!-- The account's posts teach German: another course's book shows its own cover in the phone instead. -->
 		{@const own = W.lang === 'de' ? null : bookEntry(W.course, book.level)}
@@ -1346,7 +1346,7 @@
 	     reasons in a line each, one big code. -->
 	{#if W.newsletter}
 		<!-- news:begin -->
-		{@const de = hidesEnglish(book.level)}
+		{@const de = hidesEnglish(book.level, book.courseId)}
 		{@const href = newsUrl(pdf ? 'pdf' : 'reader', book.level, 'end', W.course)}
 		<section class="page {side(keyPage + keyPages.length + 2)} news-page">
 			<p class="np-kick">{de ? `Geschafft! · ${book.level} ist fertig` : t('Geschafft! · You finished {level}', { level: book.level })}</p>

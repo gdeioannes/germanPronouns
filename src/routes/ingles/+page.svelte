@@ -14,8 +14,8 @@
 </script>
 
 <Seo
-	title="Curso de inglés gratis A1–A2 con audio | Language Quiz"
-	description="Inglés gratis para hispanohablantes, niveles A1 y A2: {data.total} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro."
+	title="Curso de inglés gratis A1–B1 con audio | Language Quiz"
+	description="Inglés gratis para hispanohablantes, niveles A1, A2 y B1: {data.total} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro."
 	path="/ingles"
 	only="es"
 	image={ENGLISH_IMAGE}

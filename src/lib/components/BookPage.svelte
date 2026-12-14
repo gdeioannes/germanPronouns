@@ -16,6 +16,7 @@
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
+	import Logo from '$lib/components/Logo.svelte';
 	import { GERMAN_BOOK_COURSE, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookPdfCanonical, bookReadHref, bookSlug, hasLocalPdf, printedBooksOf } from '$lib/content/books';
 	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME } from '$lib/i18n/paths';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
@@ -24,7 +25,7 @@
 	import { levelTranslated } from '$lib/i18n/available';
 	import { inLangBookFront, inLangChapter } from '$lib/i18n/content.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
-	import { trackBookDownload } from '$lib/services/analytics';
+	import { track, trackBookDownload } from '$lib/services/analytics';
 	import { ORGANIZATION, absoluteUrl, breadcrumbLd, cefrOf, titleWithSite } from '$lib/seo';
 
 	let { data, course = GERMAN_BOOK_COURSE }: { data: any; course?: string } = $props();
@@ -130,6 +131,13 @@
 
 	const faqs = $derived(en ? faqsEs : faqsDe);
 
+	// The book and its app in four verbs: the label under the lede, and the
+	// heading of the section that says what each one is.
+	const verbs = $derived(en ? ['Léelo.', 'Escúchalo.', 'Dilo.', 'Compruébalo.'] : [t('Read it.'), t('Hear it.'), t('Speak it.'), t('Check it.')]);
+	// The same four round the seal on the cover, in capitals without their full stops.
+	const sealLang = $derived(en ? 'es' : lang.current);
+	const sealText = $derived(verbs.map((v) => v.replace(/\.$/, '')).join(' · ').toLocaleUpperCase(sealLang) + ' · ');
+
 	const jsonLd = $derived([
 		{
 			'@context': 'https://schema.org',
@@ -180,6 +188,16 @@
 		)
 	]);
 
+	// The way from this page into the app: the book's first chapter there. Counted by where it was
+	// tapped (the hero's button, the line under it, the seal on the cover), to see which one points best.
+	const appHref = $derived(`${courseHref}/book2/${level}/${chapters[0].id}`);
+	const appLine = $derived(
+		en ? 'Léelo en el libro. Escúchalo, dilo y compruébalo en la app gratuita.' : t('Read it in the book. Hear it, speak it and check it in the free app.')
+	);
+	function toApp(from: 'hero' | 'line' | 'seal') {
+		track('book_page_app', { book: en ? `English ${level}` : level, from });
+	}
+
 	function download(e: MouseEvent) {
 		trackBookDownload(en ? `English ${level}` : level, 'book_page');
 		feedback.beforeDownload(e, { href: pdf, book: en ? `English ${level}` : level });
@@ -202,9 +220,23 @@
 	<a class="back-link" href={en ? `/es${ENGLISH_BOOKS_PATH}` : '/books'}><Icon name="arrowLeft" size="1em" /> {en ? 'Todos los libros' : t('All twelve books')}</a>
 
 	<header class="hero">
-		<a class="cover-link" href={readHref} tabindex="-1" aria-hidden="true">
-			<img class="cover" src={coverImg} alt="" width="640" height="905" />
-		</a>
+		<div class="cover-wrap">
+			<a class="cover-link" href={readHref} tabindex="-1" aria-hidden="true">
+				<img class="cover" src={coverImg} alt="" width="640" height="905" />
+			</a>
+			<!-- The book and its app in four verbs, as a round seal on the cover's corner: the app's mark in the
+			     middle, the verbs round it. Small, like the cover's own level roundel; the section below says it in full. -->
+			<a class="seal" href={appHref} aria-label={appLine} onclick={() => toApp('seal')}>
+				<!-- Arabic letters join, and a ring pulls them apart: there the seal is the mark alone, larger. -->
+				{#if sealLang !== 'ar'}
+					<svg viewBox="0 0 120 120" aria-hidden="true">
+						<path id="seal-ring" d="M60,60 m-45.5,0 a45.5,45.5 0 1,1 91,0 a45.5,45.5 0 1,1 -91,0" fill="none" />
+						<text><textPath href="#seal-ring" textLength="283" lengthAdjust="spacingAndGlyphs">{sealText}</textPath></text>
+					</svg>
+				{/if}
+				<Logo tile size={sealLang === 'ar' ? '58%' : '42%'} />
+			</a>
+		</div>
 		<div class="hero-text">
 			<p class="kicker">{en ? 'Libro de inglés gratis' : t('Free German textbook')} · <span dir="ltr">{level}</span> · {badge}</p>
 			<h1><bdi lang={taught}>{en ? 'English' : 'Deutsch'} {level}</bdi> <span class="sub"><bdi lang={taught}>{book.sub}</bdi></span></h1>
@@ -213,8 +245,13 @@
 				<a class="primary" href={pdf} download onclick={download}>
 					<Icon name="download" size="1.05em" /> {en ? 'Descargar el PDF' : t('Download the PDF')} · <span dir="ltr">{mb} MB</span>
 				</a>
+				<a class="app-btn" href={appHref} onclick={() => toApp('hero')}>
+					<Logo tile size="1.5em" /> {en ? 'Prueba el capítulo 1 en la app' : t('Try chapter 1 in the app')}
+				</a>
 				<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? 'Leer en línea' : t('Read online')}</a>
 			</div>
+			<!-- What the app is for, in the seal's four verbs: the one line that says "app". -->
+			<p class="pitch"><a href={appHref} onclick={() => toApp('line')}>{appLine}</a></p>
 			<p class="terms">{en ? 'Gratis. Sin registro, sin correo, sin anuncios.' : t('Free. No sign-up, no email, no ads.')}</p>
 		</div>
 	</header>
@@ -285,8 +322,9 @@
 	</section>
 
 	<section class="together" aria-labelledby="together-title">
-		<h2 id="together-title">{en ? 'El papel y la app trabajan juntos' : t('The paper and the app work together')}</h2>
+		<h2 id="together-title">{verbs.join(' ')}</h2>
 		<p class="intro">
+			<b>{verbs[0]}</b>
 			{en
 				? 'El libro está completo en papel. Pero cada página lleva un código corto (como languagequiz.org/b/e11-02) y cada capítulo un código QR. Abren la misma página en la app gratis, donde puedes:'
 				: t('The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:', { code: 'languagequiz.org/b/a1-07' })}
@@ -297,12 +335,12 @@
 				<div><b>{en ? 'Escúchalo.' : t('Hear it.')}</b> {en ? 'La historia de cada capítulo, leída en voz alta por voces en inglés.' : t('The story of every chapter, read aloud by German voices.')}</div>
 			</li>
 			<li>
-				<Icon name="check" size="1.5em" />
-				<div><b>{en ? 'Compruébalo.' : t('Check it.')}</b> {en ? 'Los ejercicios de la página, revisados respuesta por respuesta, con la razón de cada error.' : t('The page’s exercises, checked answer by answer, with the reason for every mistake.')}</div>
+				<Icon name="mic" size="1.5em" />
+				<div><b>{verbs[2]}</b> {en ? 'Dilo en voz alta: repite después de la voz y luego habla del capítulo con tu propia IA.' : t('Say it out loud: repeat after the voice, then talk about the chapter with your own AI.')}</div>
 			</li>
 			<li>
-				<Icon name="cards" size="1.5em" />
-				<div><b>{en ? 'Guárdalo.' : t('Keep it.')}</b> {en ? 'Las palabras del capítulo como tarjetas, con imágenes y sonido.' : t('The chapter’s words as flashcards, with pictures and sound.')}</div>
+				<Icon name="check" size="1.5em" />
+				<div><b>{en ? 'Compruébalo.' : t('Check it.')}</b> {en ? 'Los ejercicios de la página, revisados respuesta por respuesta, con la razón de cada error.' : t('The page’s exercises, checked answer by answer, with the reason for every mistake.')}</div>
 			</li>
 		</ul>
 		<a class="app-link" href="{courseHref}/level/{level}">{en ? `Ver el curso ${level} en la app` : t('See the {level} course in the app', { level })} <Icon name="arrowRight" size="1em" /></a>
@@ -355,6 +393,10 @@
 		align-items: center;
 	}
 
+	.cover-wrap {
+		position: relative;
+	}
+
 	.cover-link {
 		display: block;
 	}
@@ -400,6 +442,50 @@
 		color: var(--heading);
 	}
 
+	/* A die-cut round sticker: a white edge, a hard shadow, a little crooked. */
+	.seal {
+		position: absolute;
+		inset-block-start: -1.7rem;
+		inset-inline-end: -1.2rem;
+		display: grid;
+		place-items: center;
+		width: clamp(6.4rem, 44%, 7.6rem);
+		aspect-ratio: 1;
+		border: 4px solid #fff;
+		border-radius: 50%;
+		background: var(--accent-ink);
+		box-shadow:
+			0 0 0 1.5px var(--heading),
+			4px 5px 0 0 var(--heading);
+		transform: rotate(8deg);
+	}
+
+	.seal:hover {
+		filter: brightness(1.08);
+	}
+
+	.seal > svg:first-child {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	.seal text {
+		fill: #fff;
+		font-family: 'Inter Variable', 'Inter', system-ui, sans-serif;
+		font-size: 10.6px;
+		font-weight: 800;
+		letter-spacing: 0.04em;
+	}
+
+	/* The app's mark in the middle, white-edged, straight again. */
+	.seal :global(svg.logo) {
+		border-radius: 24%;
+		box-shadow: 0 0 0 2.5px #fff;
+		transform: rotate(-8deg);
+	}
+
 	.actions,
 	.again {
 		display: flex;
@@ -424,6 +510,41 @@
 
 	.primary:hover {
 		filter: brightness(1.08);
+	}
+
+	/* The app's own button: the mark and the navy of the app bar, beside the download. */
+	.app-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.55rem;
+		min-height: 2.9rem;
+		padding: 0.55rem 1.2rem 0.55rem 0.7rem;
+		border-radius: 6px;
+		background: var(--heading);
+		color: #fff;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	.app-btn:hover {
+		filter: brightness(1.15);
+	}
+
+	.app-btn :global(svg.logo) {
+		border-radius: 24%;
+		box-shadow: 0 0 0 1.5px rgb(255 255 255 / 0.85);
+	}
+
+	.pitch {
+		margin: 1rem 0 0;
+		font-weight: 600;
+		line-height: 1.45;
+	}
+
+	.pitch a {
+		color: var(--heading);
+		text-decoration-color: var(--accent);
+		text-underline-offset: 0.2em;
 	}
 
 	.secondary {
@@ -690,8 +811,22 @@
 			gap: 1.4rem;
 		}
 
+		.cover-wrap {
+			width: fit-content;
+		}
+
 		.cover-link {
 			max-width: 11rem;
+		}
+
+		/* On a phone the cover has free room beside it: the seal is smaller, sits mostly off the cover, and its shadow is soft. */
+		.seal {
+			inset-block-start: 0.7rem;
+			inset-inline-end: -4.3rem;
+			width: 5.7rem;
+			border-width: 3px;
+			box-shadow: 0 6px 14px -6px rgb(31 58 95 / 0.55);
+			transform: rotate(6deg);
 		}
 
 		.neighbours {

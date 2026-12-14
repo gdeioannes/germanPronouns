@@ -2091,12 +2091,6 @@ export const TR: Record<string, string> = {
 		"Yazım hatasından sonra İleri'yi bekle",
 	"When an answer counts as right but a letter was off, like a missing umlaut, the note about it stays until you press Next or Enter. Off by default: the exercise moves on by itself.":
 		"Bir cevap doğru sayıldığında ama bir harf yanlışsa (örneğin eksik bir umlaut), bununla ilgili not İleri'ye ya da Enter'a basana kadar kalır. Varsayılan olarak kapalı: alıştırma kendiliğinden ilerler.",
-	"Take your time with mistakes":
-		"Hatalarda acele etme",
-	"After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.":
-		"Yanlış bir cevaptan sonra alıştırma artık bekler, böylece nedenini okuyabilirsin. Devam etmeyi mi tercih edersin? Bunu Ayarlar'dan değiştirebilirsin.",
-	"Open Settings":
-		"Ayarları aç",
 	"Got it":
 		"Anladım",
 	// ── Pins ─────────────────────────────────────────────────
@@ -2779,6 +2773,16 @@ export const TR: Record<string, string> = {
 		"Kâğıt ve uygulama birlikte çalışır",
 	"The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:":
 		"Kitap kâğıt üzerinde eksiksizdir. Ama her sayfada kısa bir kod ({code} gibi), her bölümde de bir QR kodu var. Bunlar ücretsiz uygulamada aynı sayfayı açar; orada şunları yapabilirsin:",
+	"Try chapter 1 in the app":
+		"1. bölümü uygulamada dene",
+	"Read it in the book. Hear it, speak it and check it in the free app.":
+		"Kitapta oku. Ücretsiz uygulamada dinle, konuş ve kontrol et.",
+	"Read it.":
+		"Oku.",
+	"Speak it.":
+		"Konuş.",
+	"Say it out loud: repeat after the voice, then talk about the chapter with your own AI.":
+		"Yüksek sesle söyle: sesin ardından tekrar et, sonra bölüm hakkında kendi yapay zekânla konuş.",
 	"Hear it.":
 		"Dinle.",
 	"The story of every chapter, read aloud by German voices.":

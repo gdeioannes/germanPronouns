@@ -7,10 +7,9 @@
 
 import { SettingsKeys } from '$lib/domain/keys';
 import { storage } from '$lib/services/storage';
-import { progress } from '$lib/state/progress.svelte';
 import { track } from '$lib/services/analytics';
 
-export type SideTipId = 'wait-after-miss' | 'newsletter' | 'save-place' | 'save-offline' | 'instagram';
+export type SideTipId = 'newsletter' | 'save-place' | 'save-offline' | 'instagram';
 
 export const sideTip = $state<{ id: SideTipId | null }>({ id: null });
 
@@ -31,26 +30,6 @@ export async function dismissTip(acted = false): Promise<void> {
 	if (!id) return;
 	track(acted ? 'tip_action' : 'tip_closed', { tip: id });
 	await storage.set(SettingsKeys.tipSeenPrefix + id, '1');
-}
-
-/** Held misses in this tab before the "wait after a miss" tip may show. */
-export const WAIT_TIP_AFTER_MISSES = 3;
-/** Exercises finished (all visits) before that tip may show. */
-export const WAIT_TIP_FROM_FINISHED = 1;
-let heldMisses = 0;
-
-/**
- * A wrong answer is waiting for Next because of the default (not because the
- * learner chose "Wait for me"): say it can be changed, but late. Shown on the
- * first miss of a first exercise it was closed 40 times in 54 (Dec 1–8 export),
- * so now it waits for the 3rd held miss of a learner who has finished an
- * exercise before: someone who has felt the pause a few times.
- */
-export function noteHeldMiss(): void {
-	if (progress.answerRevealMode === 'manual' || !progress.waitAfterMiss) return;
-	heldMisses++;
-	if (heldMisses < WAIT_TIP_AFTER_MISSES || progress.questCount < WAIT_TIP_FROM_FINISHED) return;
-	void offerTip('wait-after-miss');
 }
 
 /** From this many finished exercises on, the newsletter is worth a mention. */

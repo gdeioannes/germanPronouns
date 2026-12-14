@@ -1,0 +1,1427 @@
+{
+	"id": "lighthouse",
+	"n": 1,
+	"title": "How long have you been here?",
+	"subtitle": "El present perfect continuous: I've been waiting for an hour, y la diferencia entre I've read e I've been reading",
+	"world": "A lighthouse on Lake Superior, Michigan",
+	"accent": "terracotta",
+	"quiz": "en_b1_1_pp_continuous",
+	"listenQuiz": "en_b1_1_listen_lighthouse",
+	"speakQuiz": "en_b1_1_speak_weak_forms",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "The lighthouse, the weather, the years",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_pp_continuous",
+				"for": "Three visitors and a logbook",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_pp_continuous",
+				"for": "I've been waiting",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_pp_simple_continuous",
+				"for": "I've read or I've been reading?",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_lighthouse",
+				"for": "Walt at the lighthouse",
+				"note": "Escucha la entrevista a Walt, voluntario de otro faro, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_pp_continuous",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_pp_simple_continuous",
+				"for": "Exercises 4 and 5",
+				"note": "Más frases para practicar esta regla."
+			},
+			{
+				"quiz": "en_b1_1_listen_lighthouse",
+				"for": "Listen again",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_weak_forms",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_b1_1_dictation",
+				"for": "Dictation",
+				"note": "Escucha y escribe lo que oyes."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un faro, un lago grande y el paso de los años. Las seis primeras ya las conoces: sirven de repaso. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "At the lake · en el lago",
+				"items": [
+					{
+						"de": "lighthouse",
+						"en": "faro",
+						"image": "leuchtturm"
+					},
+					{
+						"de": "ship",
+						"en": "barco",
+						"image": "schiff"
+					},
+					{
+						"de": "harbor",
+						"en": "puerto",
+						"image": "hafen"
+					},
+					{
+						"de": "anchor",
+						"en": "ancla",
+						"image": "anker"
+					},
+					{
+						"de": "wave",
+						"en": "ola",
+						"image": "enb_wave"
+					},
+					{
+						"de": "storm",
+						"en": "tormenta",
+						"image": "sturm"
+					},
+					{
+						"de": "freighter",
+						"en": "carguero",
+						"image": "enb_freighter"
+					},
+					{
+						"de": "hull",
+						"en": "casco (de un barco)",
+						"image": "enb_hull"
+					},
+					{
+						"de": "shipwreck",
+						"en": "naufragio, barco hundido"
+					},
+					{
+						"de": "buoy",
+						"en": "boya",
+						"image": "cpd_boje"
+					},
+					{
+						"de": "fishing net",
+						"en": "red de pesca",
+						"image": "fischernetz"
+					}
+				]
+			},
+			{
+				"title": "The keeper and the weather · el guardafaro y el tiempo",
+				"items": [
+					{
+						"de": "keeper",
+						"en": "guardafaro, guardián"
+					},
+					{
+						"de": "logbook",
+						"en": "cuaderno de registro",
+						"image": "enb_logbook"
+					},
+					{
+						"de": "lens",
+						"en": "lente (de la lámpara)",
+						"image": "enb_lighthouse_lens"
+					},
+					{
+						"de": "beacon",
+						"en": "baliza, faro de señales"
+					},
+					{
+						"de": "gale",
+						"en": "vendaval"
+					},
+					{
+						"de": "gust",
+						"en": "ráfaga"
+					},
+					{
+						"de": "mist",
+						"en": "neblina"
+					},
+					{
+						"de": "overcast",
+						"en": "nublado, cubierto"
+					},
+					{
+						"de": "current",
+						"en": "corriente (del agua)"
+					},
+					{
+						"de": "hazard",
+						"en": "peligro, riesgo"
+					}
+				]
+			},
+			{
+				"title": "Years and people · años y personas",
+				"items": [
+					{
+						"de": "decade",
+						"en": "década"
+					},
+					{
+						"de": "anniversary",
+						"en": "aniversario"
+					},
+					{
+						"de": "entry",
+						"en": "anotación, entrada"
+					},
+					{
+						"de": "rescue",
+						"en": "rescate"
+					},
+					{
+						"de": "survivor",
+						"en": "sobreviviente"
+					},
+					{
+						"de": "donation",
+						"en": "donación"
+					},
+					{
+						"de": "restoration",
+						"en": "restauración"
+					},
+					{
+						"de": "hourglass",
+						"en": "reloj de arena",
+						"image": "sanduhr"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "How long have you been waiting? · For an hour.",
+				"en": "¿Cuánto llevas esperando? · Una hora."
+			},
+			{
+				"de": "I've been working here since 2019.",
+				"en": "Trabajo aquí desde 2019."
+			},
+			{
+				"de": "She has been living here for ten years.",
+				"en": "Ella vive aquí desde hace diez años."
+			},
+			{
+				"de": "It's been raining all day.",
+				"en": "Ha estado lloviendo todo el día."
+			},
+			{
+				"de": "How long has it been snowing?",
+				"en": "¿Cuánto lleva nevando?"
+			},
+			{
+				"de": "I haven't been sleeping well lately.",
+				"en": "Últimamente no duermo bien."
+			},
+			{
+				"de": "What have you been doing? · I've been painting.",
+				"en": "¿Qué has estado haciendo? · He estado pintando."
+			},
+			{
+				"de": "I've read three books this month.",
+				"en": "Este mes he leído tres libros."
+			},
+			{
+				"de": "He has known her since college.",
+				"en": "La conoce desde la universidad."
+			},
+			{
+				"de": "We've been looking for you everywhere.",
+				"en": "Te hemos estado buscando por todas partes."
+			}
+		],
+		"more": "Also at the lighthouse · también en el faro"
+	},
+	"opener": {
+		"photo": "b2en31_lighthouse_opener",
+		"caption": "A lighthouse by Lake Superior, in Michigan.",
+		"questions": [
+			"What color is the lighthouse?",
+			"Is the sky blue or gray?",
+			"Are there trees near the lighthouse?"
+		],
+		"fact": "Esta es la estación del faro de Whitefish Point, en Michigan, junto al lago Superior. Su luz funciona desde 1849: es la más antigua que sigue activa en ese lago.",
+		"en": {
+			"caption": "Un faro junto al lago Superior, en Michigan.",
+			"questions": [
+				"¿De qué color es el faro?",
+				"¿El cielo es azul o gris?",
+				"¿Hay árboles cerca del faro?"
+			]
+		},
+		"labels": [
+			{
+				"de": "lantern room",
+				"x": 38,
+				"y": 31,
+				"en": "cuarto de la linterna (donde está la lámpara)"
+			},
+			{
+				"de": "gallery",
+				"x": 33,
+				"y": 38,
+				"side": "left",
+				"en": "balcón exterior de la torre"
+			},
+			{
+				"de": "steel frame",
+				"x": 35.5,
+				"y": 48,
+				"side": "left",
+				"en": "armazón de acero"
+			},
+			{
+				"de": "chimney",
+				"x": 8.7,
+				"y": 54,
+				"en": "chimenea"
+			},
+			{
+				"de": "siding",
+				"x": 42,
+				"y": 70,
+				"en": "tablas de la pared"
+			},
+			{
+				"de": "foundation",
+				"x": 20,
+				"y": 78,
+				"en": "cimientos"
+			},
+			{
+				"de": "signpost",
+				"x": 85.5,
+				"y": 77,
+				"side": "left",
+				"en": "poste con letrero"
+			},
+			{
+				"de": "tree",
+				"x": 87,
+				"y": 70,
+				"side": "left",
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "path",
+				"x": 73,
+				"y": 82,
+				"side": "left",
+				"en": "camino",
+				"image": "weg"
+			},
+			{
+				"de": "sky",
+				"x": 75,
+				"y": 12,
+				"en": "cielo",
+				"image": "himmel"
+			}
+		]
+	},
+	"reading": {
+		"title": "Three visitors and a logbook",
+		"intro": "Ana, Tom y Ben viajan por Michigan. En un faro del lago Superior, la señora Lund, voluntaria, les enseña la torre. *Gale* es «vendaval».",
+		"photos": [
+			{
+				"photo": "b2en31_lighthouse_read1",
+				"caption": "A big freighter far out on Lake Superior. Many ships pass this beach."
+			},
+			{
+				"photo": "b2en31_lighthouse_read2",
+				"caption": "The lamp at the top of a lighthouse. Its lens sends the light over the lake."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "We've been driving since six o'clock this morning. And Tom has been talking since six o'clock this morning."
+			},
+			{
+				"who": "Tom",
+				"de": "That's not true. I've only been telling Ana about my pancakes."
+			},
+			{
+				"who": "Ana",
+				"de": "Look at the lake! It's so big. And look at that lighthouse."
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "Welcome to the light station. I'm Mrs. Lund. I've been a volunteer keeper here for eleven years."
+			},
+			{
+				"who": "Ana",
+				"de": "Eleven years! How long have you been working today?"
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "Since seven. I've been polishing the lamp and watching the sky. A gale is coming this afternoon."
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "The lamp is off now, but there has been a light on this point since 1849, and ships have been passing it ever since."
+			},
+			{
+				"who": "Ben",
+				"de": "Is that a freighter, far away?"
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "Yes. It has been following the coast since the morning."
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "Every visitor writes in the logbook. I've been reading these pages for eleven years, and I never get tired of them."
+			},
+			{
+				"who": "Tom",
+				"de": "What do people write?"
+			},
+			{
+				"who": "Mrs. Lund",
+				"de": "\"Beautiful.\" \"Windy.\" And last week: \"I've been dreaming about this place since I was a child.\""
+			},
+			{
+				"de": "Suddenly the sky is dark. The rain starts. They run down the stairs and wait under the roof of the keeper's house."
+			},
+			{
+				"who": "Ben",
+				"de": "Tom, you haven't said a word for ten minutes."
+			},
+			{
+				"who": "Tom",
+				"de": "I've been watching the freighter. It's in the gale, and it isn't afraid."
+			},
+			{
+				"de": "In the logbook, Mrs. Lund writes: \"3 visitors. One of them has been quiet for ten minutes. A record.\""
+			}
+		],
+		"en": "Ben: Llevamos conduciendo desde las seis de la mañana. Y Tom lleva hablando desde las seis de la mañana. · Tom: No es verdad. Solo le he estado contando a Ana lo de mis panqueques. · Ana: ¡Mira el lago! Es enorme. Y mira ese faro. · Sra. Lund: Bienvenidos a la estación del faro. Soy la señora Lund. Llevo once años de guardafaro voluntaria aquí. · Ana: ¡Once años! ¿Cuánto llevas trabajando hoy? · Sra. Lund: Desde las siete. He estado sacándole brillo a la lámpara y mirando el cielo. Esta tarde viene un vendaval. · Sra. Lund: Ahora la lámpara está apagada, pero hay una luz en este punto desde 1849, y los barcos llevan pasando por aquí desde entonces. · Ben: ¿Eso es un carguero, allá lejos? · Sra. Lund: Sí. Lleva siguiendo la costa desde la mañana. · Sra. Lund: Cada visitante escribe en el cuaderno de registro. Llevo once años leyendo estas páginas y nunca me canso de ellas. · Tom: ¿Qué escribe la gente? · Sra. Lund: «Hermoso». «Con viento». Y la semana pasada: «Llevo soñando con este lugar desde niño». · De repente el cielo se pone oscuro. Empieza a llover. Bajan corriendo las escaleras y esperan bajo el techo de la casa del guardafaro. · Ben: Tom, llevas diez minutos sin decir una palabra. · Tom: He estado mirando el carguero. Está en pleno vendaval y no tiene miedo. · En el cuaderno, la señora Lund escribe: «3 visitantes. Uno de ellos lleva diez minutos callado. Un récord».",
+		"fact": "El lago Superior es el lago de agua dulce más grande del mundo por su superficie.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ben says Tom has been talking since",
+						"options": [
+							"six o'clock",
+							"noon"
+						],
+						"after": "this morning.",
+						"answer": "six o'clock"
+					},
+					{
+						"before": "Mrs. Lund has been a keeper here for",
+						"options": [
+							"eleven years",
+							"two years"
+						],
+						"after": ".",
+						"answer": "eleven years"
+					},
+					{
+						"before": "She has been working today since",
+						"options": [
+							"seven",
+							"noon"
+						],
+						"after": ".",
+						"answer": "seven"
+					},
+					{
+						"before": "This afternoon a",
+						"options": [
+							"gale",
+							"ship"
+						],
+						"after": "is coming.",
+						"answer": "gale"
+					},
+					{
+						"before": "There has been a light on the point since",
+						"options": [
+							"1849",
+							"1949"
+						],
+						"after": ".",
+						"answer": "1849"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom, Ben o Mrs. Lund.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who has been telling Ana about pancakes?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says that Tom has been talking since six o'clock?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who says \"A gale is coming this afternoon\"?",
+						"answer": "Mrs. Lund"
+					},
+					{
+						"prompt": "Who says \"It's so big\"?",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "I've been waiting",
+			"subheading": "Algo que empezó antes y sigue ahora: have been + -ing, con for y since",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The form",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativa"
+						},
+						{
+							"text": "negativa"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · you · we · they*",
+							"I **have been** waiting",
+							"I **haven't been** waiting",
+							"**Have** you **been** waiting?"
+						],
+						[
+							"*he · she · it*",
+							"She **has been** waiting",
+							"She **hasn't been** waiting",
+							"**Has** she **been** waiting?"
+						]
+					],
+					"note": "Es el *present perfect continuous*: *have* o *has* + *been* + el verbo con *-ing*. Se contrae: *I've been*, *she's been*. Sirve para algo que empezó en el pasado y **sigue ahora**, o que **acaba de terminar** y se nota: *I'm out of breath. I've been running.*"
+				},
+				{
+					"kind": "pairs",
+					"title": "Llevar + gerundio",
+					"rows": [
+						{
+							"a": "I've been waiting.",
+							"b": "Llevo esperando."
+						},
+						{
+							"a": "She has been living here for ten years.",
+							"b": "Lleva diez años viviendo aquí."
+						},
+						{
+							"a": "We've been studying.",
+							"b": "Llevamos estudiando."
+						},
+						{
+							"a": "How long have you been waiting?",
+							"b": "¿Cuánto llevas esperando?"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "For or since?",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "responde"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**for**",
+							"¿cuánto tiempo? (una duración)",
+							"for two hours · for ten years · for a long time"
+						],
+						[
+							"**since**",
+							"¿desde cuándo? (un momento)",
+							"since nine · since 2019 · since Monday · since I was a child"
+						]
+					],
+					"note": "Un punto en el reloj o en el calendario lleva *since*; una cantidad de tiempo lleva *for*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con since o for, no el presente",
+					"text": "En español dices «espero desde las nueve». En inglés eso es un error: mal *I wait here since nine* y mal *I am waiting since nine*. Bien: **I've been waiting since nine.** Con *for* y *since* y una actividad que sigue, usa *have been* + *-ing*. Y un momento lleva *since*, nunca *for*: mal *for nine o'clock*. Con *know*, *have*, *own* hay otra regla: mira la página siguiente."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra o la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I've been",
+						"options": [
+							"waiting",
+							"wait"
+						],
+						"after": "here since nine.",
+						"answer": "waiting"
+					},
+					{
+						"before": "She",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "been working for two hours.",
+						"answer": "has"
+					},
+					{
+						"before": "We've lived here",
+						"options": [
+							"since",
+							"for"
+						],
+						"after": "2015.",
+						"answer": "since"
+					},
+					{
+						"before": "He has been sleeping",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "three hours.",
+						"answer": "for"
+					},
+					{
+						"before": "How long",
+						"options": [
+							"have",
+							"has"
+						],
+						"after": "you been waiting?",
+						"answer": "have"
+					},
+					{
+						"before": "It",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "been raining all day.",
+						"answer": "has"
+					}
+				]
+			},
+			"fact": "*Been* se pronuncia «bin» en inglés americano: *I've been* suena casi «aiv bin»."
+		},
+		{
+			"heading": "I've read or I've been reading?",
+			"subheading": "El resultado o la actividad: dos formas del present perfect",
+			"blocks": [
+				{
+					"kind": "pairs",
+					"title": "Done or doing?",
+					"rows": [
+						{
+							"a": "I've painted the bedroom.",
+							"b": "Ya está pintado: importa el **resultado**."
+						},
+						{
+							"a": "I've been painting the bedroom.",
+							"b": "Estoy manchado de pintura: importa la **actividad**."
+						},
+						{
+							"a": "I've written five emails.",
+							"b": "Una **cantidad**: cinco correos."
+						},
+						{
+							"a": "I've been writing for an hour.",
+							"b": "Una **duración**: una hora."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "How many or how long?",
+					"head": [
+						{
+							"text": "pregunta"
+						},
+						{
+							"text": "usa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**How many** …?",
+							"simple (una cantidad)",
+							"How many books have you read?"
+						],
+						[
+							"**How long** …?",
+							"continuous (una duración)",
+							"How long have you been reading?"
+						]
+					],
+					"note": "Si hay un número de cosas, usa el simple. Si hay *for* o *since* y la actividad sigue, usa el continuous."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Know, have, own: sin -ing",
+					"text": "Los verbos de estado no se usan en continuous: *know*, *have* (tener), *own*, *like*, *love*, *want*, *need*. Se dice **I've known her for years**, no *I've been knowing*. Y **I've had this phone for three years**, no *I've been having*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I've",
+						"options": [
+							"read",
+							"been reading"
+						],
+						"after": "three books this month.",
+						"answer": "read"
+					},
+					{
+						"before": "I've",
+						"options": [
+							"been reading",
+							"read"
+						],
+						"after": "all day, and my eyes hurt.",
+						"answer": "been reading"
+					},
+					{
+						"before": "How many photos have you",
+						"options": [
+							"taken",
+							"been taking"
+						],
+						"after": "today?",
+						"answer": "taken"
+					},
+					{
+						"before": "I've",
+						"options": [
+							"known",
+							"been knowing"
+						],
+						"after": "Carlos since college.",
+						"answer": "known"
+					},
+					{
+						"before": "She has",
+						"options": [
+							"been looking",
+							"looked"
+						],
+						"after": "for her keys for ten minutes.",
+						"answer": "been looking"
+					},
+					{
+						"before": "He has",
+						"options": [
+							"owned",
+							"been owning"
+						],
+						"after": "this house since 2010.",
+						"answer": "owned"
+					}
+				]
+			},
+			"fact": "Con *live*, *work* y *study* valen los dos tiempos. Con *how many* o un verbo de estado, solo el simple."
+		}
+	],
+	"document": {
+		"photo": "b2en31_lighthouse_doc",
+		"caption": "A volunteer logbook page",
+		"intro": "Una página del cuaderno de registro (*logbook*) de un faro: fecha, horas, visitantes, tiempo y una nota. Es inventada. *Gate* es «portón».",
+		"fact": "Hoy muchos faros de Estados Unidos los cuidan voluntarios, que anotan todo en un cuaderno como este.",
+		"tasks": [
+			{
+				"title": "Read the logbook",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "On July 12 Mr. Gray worked",
+						"after": "hours.",
+						"answer": "7"
+					},
+					{
+						"before": "",
+						"after": "visitors came on July 12.",
+						"answer": "63"
+					},
+					{
+						"before": "On July 13 the weather was",
+						"after": ".",
+						"answer": "fog"
+					},
+					{
+						"before": "On July 14 Mr. Gray closed the tower at",
+						"after": "p.m.",
+						"answer": "2"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "On July 11 the weather was",
+						"options": [
+							"sunny",
+							"windy"
+						],
+						"after": ".",
+						"answer": "sunny"
+					},
+					{
+						"before": "On July 12 Mr. Gray repaired the",
+						"options": [
+							"gate",
+							"lens"
+						],
+						"after": ".",
+						"answer": "gate"
+					},
+					{
+						"before": "On July 13 the volunteer was",
+						"options": [
+							"Mrs. Lund",
+							"Mr. Gray"
+						],
+						"after": ".",
+						"answer": "Mrs. Lund"
+					},
+					{
+						"before": "On July 14 the weather was",
+						"options": [
+							"rain",
+							"fog"
+						],
+						"after": ".",
+						"answer": "rain"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "For or since?",
+			"instruction": "Rodea la palabra correcta: *for* si es una duración, *since* si es un momento.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I've been waiting",
+					"options": [
+						"for",
+						"since"
+					],
+					"after": "an hour.",
+					"answer": "for"
+				},
+				{
+					"before": "She has lived here",
+					"options": [
+						"since",
+						"for"
+					],
+					"after": "2015.",
+					"answer": "since"
+				},
+				{
+					"before": "We've been walking",
+					"options": [
+						"for",
+						"since"
+					],
+					"after": "two hours.",
+					"answer": "for"
+				},
+				{
+					"before": "Tom has been talking",
+					"options": [
+						"since",
+						"for"
+					],
+					"after": "six o'clock.",
+					"answer": "since"
+				},
+				{
+					"before": "It has been raining",
+					"options": [
+						"since",
+						"for"
+					],
+					"after": "Monday.",
+					"answer": "since"
+				},
+				{
+					"before": "I've known Ana",
+					"options": [
+						"for",
+						"since"
+					],
+					"after": "ten years.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "Have been + -ing",
+			"instruction": "Escribe *have been* o *has been* y el verbo que va entre paréntesis, con *-ing*. Sin contracciones.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Ben",
+					"after": "(drive) since six.",
+					"answer": "has been driving"
+				},
+				{
+					"before": "I",
+					"after": "(wait) here for an hour.",
+					"answer": "have been waiting"
+				},
+				{
+					"before": "Mrs. Lund",
+					"after": "(work) here for eleven years.",
+					"answer": "has been working"
+				},
+				{
+					"before": "We",
+					"after": "(look) for the logbook since noon.",
+					"answer": "have been looking"
+				},
+				{
+					"before": "It",
+					"after": "(rain) all morning.",
+					"answer": "has been raining"
+				},
+				{
+					"before": "My brother and I",
+					"after": "(learn) English for two years.",
+					"answer": "have been learning"
+				}
+			]
+		},
+		{
+			"title": "Questions and answers",
+			"instruction": "Une cada pregunta con su respuesta.",
+			"kind": "match",
+			"left": [
+				"How long have you been waiting?",
+				"Where have you been working?",
+				"What have you been doing?",
+				"How many photos have you taken?",
+				"Why are your hands dirty?",
+				"Who has been talking all day?"
+			],
+			"right": [
+				"Tom has.",
+				"For an hour.",
+				"At the lighthouse.",
+				"Forty-two.",
+				"Because I've been working in the garden.",
+				"I've been polishing the lamp."
+			],
+			"answers": [
+				1,
+				2,
+				5,
+				3,
+				4,
+				0
+			]
+		},
+		{
+			"title": "Ask how long",
+			"instruction": "Lee la frase y escribe la pregunta con *How long* sobre la duración. No escribas la respuesta.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Ana has been waiting for an hour.",
+					"answer": "How long has Ana been waiting?"
+				},
+				{
+					"prompt": "She has been living here for ten years.",
+					"answer": "How long has she been living here?"
+				},
+				{
+					"prompt": "It has been raining since Monday.",
+					"answer": "How long has it been raining?"
+				},
+				{
+					"prompt": "They have been driving since six.",
+					"answer": "How long have they been driving?"
+				},
+				{
+					"prompt": "Mrs. Lund has been working here for eleven years.",
+					"answer": "How long has Mrs. Lund been working here?"
+				},
+				{
+					"prompt": "I have been learning English for two years. (Ask a friend.)",
+					"answer": "How long have you been learning English?"
+				}
+			]
+		},
+		{
+			"title": "Simple or continuous?",
+			"instruction": "Rodea la forma correcta. Piensa: ¿una cantidad o una actividad que sigue?",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"have written",
+						"have been writing"
+					],
+					"after": "five emails this morning.",
+					"answer": "have written"
+				},
+				{
+					"before": "Her hands are blue. She",
+					"options": [
+						"has been painting",
+						"has painted"
+					],
+					"after": "all morning.",
+					"answer": "has been painting"
+				},
+				{
+					"before": "How many cups of coffee have you",
+					"options": [
+						"had",
+						"been having"
+					],
+					"after": "today?",
+					"answer": "had"
+				},
+				{
+					"before": "I",
+					"options": [
+						"have known",
+						"have been knowing"
+					],
+					"after": "Maria since college.",
+					"answer": "have known"
+				},
+				{
+					"before": "Mrs. Lund is still polishing! She",
+					"options": [
+						"has polished",
+						"has been polishing"
+					],
+					"after": "the lamp since seven.",
+					"answer": "has been polishing"
+				},
+				{
+					"before": "Look! Tom",
+					"options": [
+						"has finished",
+						"has been finishing"
+					],
+					"after": "his pancakes.",
+					"answer": "has finished"
+				}
+			]
+		},
+		{
+			"title": "Walt at the lighthouse",
+			"instruction": "Escucha la grabación del código. Es otro faro, en el lago Michigan, con Walt y Nina, no el de Mrs. Lund. Escribe la palabra o el número que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Walt has been volunteering for ___ years.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "This year more than ___ visitors came.",
+					"answer": "ten thousand"
+				},
+				{
+					"prompt": "They have been restoring the lamp for ___ years.",
+					"answer": "three"
+				},
+				{
+					"prompt": "They turn the lamp on only on ___.",
+					"answer": "weekends"
+				},
+				{
+					"prompt": "There are ___ steps in the tower.",
+					"answer": "ninety-four"
+				},
+				{
+					"prompt": "Walt stayed one night, during a storm in ___.",
+					"answer": "October"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I wait here since nine.",
+					"answer": "I've been waiting here since nine."
+				},
+				{
+					"prompt": "She has been work here for ten years.",
+					"answer": "She has been working here for ten years."
+				},
+				{
+					"prompt": "How long are you waiting?",
+					"answer": "How long have you been waiting?"
+				},
+				{
+					"prompt": "He has been knowing her for years.",
+					"answer": "He has known her for years."
+				},
+				{
+					"prompt": "We have been waiting for nine o'clock.",
+					"answer": "We have been waiting since nine o'clock."
+				},
+				{
+					"prompt": "How many emails have you been writing today?",
+					"answer": "How many emails have you written today?"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "climb",
+						"en": "subir, trepar",
+						"eg": "We *climb* ninety-four steps."
+					},
+					{
+						"de": "polish",
+						"en": "sacar brillo",
+						"eg": "Mrs. Lund *polishes* the lamp."
+					},
+					{
+						"de": "guide",
+						"en": "guiar",
+						"eg": "A keeper *guides* the visitors."
+					},
+					{
+						"de": "warn",
+						"en": "avisar, advertir",
+						"eg": "The radio *warns* us about the gale."
+					},
+					{
+						"de": "shine",
+						"en": "brillar",
+						"eg": "The lamp *shines* at night."
+					},
+					{
+						"de": "repair",
+						"en": "reparar",
+						"eg": "They *repair* the old gate."
+					},
+					{
+						"de": "count",
+						"en": "contar",
+						"eg": "I *count* the steps."
+					},
+					{
+						"de": "notice",
+						"en": "notar, darse cuenta",
+						"eg": "Did you *notice* the freighter?"
+					},
+					{
+						"de": "dream",
+						"en": "soñar",
+						"eg": "I *dream* about a trip to the lake."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "steep",
+						"en": "empinado",
+						"eg": "The stairs are *steep*."
+					},
+					{
+						"de": "narrow",
+						"en": "estrecho",
+						"eg": "The door is *narrow*."
+					},
+					{
+						"de": "rusty",
+						"en": "oxidado",
+						"eg": "The old gate is *rusty*."
+					},
+					{
+						"de": "proud",
+						"en": "orgulloso",
+						"eg": "Mrs. Lund is *proud* of the lighthouse."
+					},
+					{
+						"de": "calm",
+						"en": "tranquilo",
+						"eg": "The lake is *calm* today."
+					}
+				]
+			},
+			{
+				"title": "Time words · palabras de tiempo",
+				"items": [
+					{
+						"de": "lately",
+						"en": "últimamente",
+						"eg": "I haven't been sleeping well *lately*."
+					},
+					{
+						"de": "recently",
+						"en": "hace poco",
+						"eg": "They *recently* repaired the lamp."
+					},
+					{
+						"de": "these days",
+						"en": "hoy en día, estos días",
+						"eg": "*These days* I am studying a lot."
+					},
+					{
+						"de": "all day",
+						"en": "todo el día",
+						"eg": "It has been raining *all day*."
+					},
+					{
+						"de": "ever since",
+						"en": "desde entonces",
+						"eg": "I moved here in 2019 and I've lived here *ever since*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez, y cambia la forma si hace falta: climb · polish · warn · steep · lately · ever since.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The stairs are very",
+					"after": ".",
+					"answer": "steep"
+				},
+				{
+					"before": "We",
+					"after": "ninety-four steps to the top.",
+					"answer": "climb"
+				},
+				{
+					"before": "Mrs. Lund",
+					"after": "the lamp every morning.",
+					"answer": "polishes"
+				},
+				{
+					"before": "The radio",
+					"after": "us: a gale is coming.",
+					"answer": "warns"
+				},
+				{
+					"before": "I haven't been sleeping well",
+					"after": ".",
+					"answer": "lately"
+				},
+				{
+					"before": "I moved here in 2019, and I've lived here",
+					"after": ".",
+					"answer": "ever since"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a las primeras páginas de este capítulo. Escribe la palabra o la frase que falta.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Una persona que cuida un faro: a ___.",
+					"answer": "keeper"
+				},
+				{
+					"prompt": "Se escribe en un ___ para anotar a los visitantes.",
+					"answer": "logbook"
+				},
+				{
+					"prompt": "Diez años son una ___.",
+					"answer": "decade"
+				},
+				{
+					"prompt": "I've been waiting ___ an hour. (una duración)",
+					"answer": "for"
+				},
+				{
+					"prompt": "I've been waiting ___ nine o'clock. (un momento)",
+					"answer": "since"
+				},
+				{
+					"prompt": "Tom ___ been talking all day. (he)",
+					"answer": "has"
+				},
+				{
+					"prompt": "How long ___ you been here?",
+					"answer": "have"
+				},
+				{
+					"prompt": "I ___ three books this month. (read, una cantidad)",
+					"answer": "have read"
+				}
+			]
+		},
+		"write": {
+			"title": "A page for the logbook",
+			"intro": "Lee la nota de Mrs. Lund y escribe cinco frases sobre algo que llevas tiempo haciendo: cuánto tiempo, desde cuándo y qué has estado haciendo últimamente.",
+			"model": {
+				"by": "Mrs. Lund, in the logbook",
+				"de": "I've been a keeper here for eleven years.\nI've been working since seven today.\nLately I've been polishing the lamp every morning.\nWe've been waiting for good weather all week.\nI haven't been sleeping well since the gale.",
+				"en": "Llevo once años de guardafaro aquí. Hoy llevo trabajando desde las siete. Últimamente he estado sacándole brillo a la lámpara todas las mañanas. Llevamos toda la semana esperando buen tiempo. No duermo bien desde el vendaval."
+			},
+			"task": {
+				"title": "Your page",
+				"instruction": "Cinco frases tuyas: cuánto llevas, desde cuándo, qué has estado haciendo, qué esperas y qué no has hecho.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I've been learning English for",
+						"after": ""
+					},
+					{
+						"before": "I've been living in",
+						"after": "since"
+					},
+					{
+						"before": "Lately I've been",
+						"after": ""
+					},
+					{
+						"before": "I've been waiting for",
+						"after": ""
+					},
+					{
+						"before": "I haven't been",
+						"after": "since"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I've been learning English for two years. I've been living in Denver since 2022. Lately I've been reading a lot. I've been waiting for good news. I haven't been sleeping well since Monday."
+			},
+			"checklist": [
+				"*have* o *has* + *been* + verbo con *-ing*: *has been working* con he, she, it",
+				"*for* + una duración (*for two years*); *since* + un momento (*since 2022*)",
+				"Con *know*, *have* (tener), *like* no uses *-ing*: *I've known her since 2020*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta en voz alta cuánto llevas haciendo algo y desde cuándo: I've been living here since…."
+	},
+	"listen": {
+		"intro": "Walt, un jubilado, lleva doce años de voluntario en un faro del lago Michigan."
+	},
+	"canDo": [
+		"Puedo decir cuánto tiempo llevo haciendo algo: I've been working here for two years",
+		"Puedo preguntar y contestar con for y since: How long have you been waiting?",
+		"Puedo elegir entre I've read y I've been reading según hable de un resultado o de una actividad",
+		"Puedo entender una página de un cuaderno de registro y contar lo que he estado haciendo últimamente"
+	]
+}

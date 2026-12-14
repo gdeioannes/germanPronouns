@@ -53,7 +53,6 @@
 	import { tts } from '$lib/services/speech';
 	import { sayAnswer } from '$lib/services/sayAnswer';
 	import { MIN_SHOW, progress } from '$lib/state/progress.svelte';
-	import { noteHeldMiss } from '$lib/state/sideTip.svelte';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import { announce } from '$lib/a11y.svelte';
 	import { onMount, untrack } from 'svelte';
@@ -625,7 +624,6 @@
 		// is still a find and moves on.
 		const pause = progress.pauseFor(mark === 'wrong' ? 'wrong' : 'right');
 		held = pause === null;
-		if (held && mark === 'wrong') noteHeldMiss();
 		if (mark !== 'wrong') wait(MIN_SHOW).then(() => (skip ??= moveOn));
 		else await wait(600).then(() => (skip = moveOn));
 		if (pause === null) {

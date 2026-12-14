@@ -11,14 +11,15 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { COURSE, words } from './lib.mjs';
+import { broken } from './parts.mjs';
 
 const root = resolve(import.meta.dirname, '../..');
 const C = join(root, 'assets/content');
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const german = read(join(C, 'courses/de_cert_a1.json'));
-const VERSION = '2026.12.12';
+const VERSION = '2026.12.13';
 
-const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2'];
+const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2'];
 const problems = [];
 const quizzes = [];
 const modules = [];
@@ -90,7 +91,7 @@ for (const stem of LEVELS) {
 		if (spots.length !== g.spots.length) problems.push(`${q.id}: ${g.spots.length - spots.length} spots of ${germanId} have no name: ${g.spots.filter((s) => !names.some((n) => n.key === s.en)).map((s) => s.en).join(', ')}`);
 		return { ...rest, help: { ...rest.help, vocab: spots.map((s) => ({ de: s.de, article: s.article, en: s.en })) }, scene: g.scene, sceneSize: g.sceneSize, sceneAlt: g.sceneAlt, spots, image: g.scene };
 	});
-	list.push(deckFor(level, stem, list, m.deck, m.module));
+	if (list.length) list.push(deckFor(level, stem, list, m.deck, m.module));
 	const lv = stem;
 	for (const q of list) {
 		if (q.image) continue;
@@ -109,10 +110,21 @@ for (const stem of LEVELS) {
 // -- checks the app's own tests do not make ---------------------------------
 for (const q of quizzes) {
 	for (const s of q.sentences ?? []) {
+		if (s.why.length > 180) problems.push(`${q.id}: why too long: ${s.sentence}`);
+		if (s.tiles) {
+			// A word-order item: every answer is laid from the tiles, and at most 8 tiles.
+			const bag = s.tiles.join(' ').toLowerCase().split(/\s+/).sort().join(' ');
+			if (s.tiles.length < 3 || s.tiles.length > 8) problems.push(`${q.id}: ${s.tiles.length} tiles (3–8): ${s.sentence}`);
+			for (const a of s.acceptedAnswers) {
+				const need = a.toLowerCase().split(/\s+/);
+				const have = bag.split(' ');
+				for (const w of need) { const i = have.indexOf(w); if (i < 0) { problems.push(`${q.id}: "${a}" cannot be laid from the tiles: ${s.sentence}`); break; } have.splice(i, 1); }
+			}
+			continue;
+		}
 		if (s.options.length !== 3) problems.push(`${q.id}: ${s.options.length} options: ${s.sentence}`);
 		if (new Set([...s.options, s.acceptedAnswers[0]]).size !== 4) problems.push(`${q.id}: repeated option: ${s.sentence}`);
 		for (const o of s.options) if (s.acceptedAnswers.includes(o)) problems.push(`${q.id}: option is right: ${s.sentence}`);
-		if (s.why.length > 180) problems.push(`${q.id}: why too long: ${s.sentence}`);
 	}
 	for (const b of q.inlineBlanks ?? []) if (b.options.length !== 3) problems.push(`${q.id}: gap "${b.answer}" needs 3 options`);
 	for (const t of q.help.tips) if (t.check && !t.check.options.includes(t.check.answer)) problems.push(`${q.id}: check`);
@@ -127,11 +139,12 @@ for (const q of quizzes) {
 	if (q.type !== 'vocabulary' && q.help.tips.length < (q.type === 'fillBlank' ? 4 : 3)) problems.push(`${q.id}: ${q.help.tips.length} tips`);
 	if (q.type !== 'vocabulary' && q.type !== 'suchbild' && !q.help.tips.some((t) => t.visual)) problems.push(`${q.id}: no tip has a visual`);
 	if ((text || q.type === 'speaking' || q.type === 'writing') && (q.help.vocab ?? []).length < 8) problems.push(`${q.id}: ${(q.help.vocab ?? []).length} vocab words, needs 8`);
-	if (text && !q.inlineTemplate) { const n = q.passage.split(/\s+/).length; if (n < 120) problems.push(`${q.id}: passage ${n} words, needs 120`); }
+	if (text && !q.inlineTemplate) { const n = q.passage.split(/\s+/).length; const min = q.level.startsWith('B') ? 220 : 120; if (n < min) problems.push(`${q.id}: passage ${n} words, needs ${min}`); }
 	for (const c of q.help.tips.map((t) => t.check).filter(Boolean)) if (c.options.length !== 3) problems.push(`${q.id}: check "${c.q}" needs 3 options`);
 	if (text && !q.inlineTemplate && !q.help.exam) problems.push(`${q.id}: text without exam line`);
 }
-for (const q of quizzes) if (!q.id.startsWith('en_a')) problems.push(`${q.id}: ids start en_<level>_`);
+problems.push(...broken);
+for (const q of quizzes) if (!/^en_[ab]\d_\d_/.test(q.id)) problems.push(`${q.id}: ids start en_<level>_`);
 if (problems.length) {
 	console.error(problems.join('\n'));
 	process.exit(1);
@@ -145,9 +158,9 @@ if (process.argv.includes('--check')) process.exit(0);
 const groups = modules.map((m) => ({ id: `en_${m.level.toLowerCase().replace('.', '_')}`, title: `${m.level} · ${(m.subtitle ?? m.title).toUpperCase()}`, type: 'questChain', level: m.level }));
 const card = {
 	id: COURSE,
-	name: 'Curso de inglés A1–A2',
-	tagline: 'Aprende inglés paso a paso, desde tu primer Hello hasta contar una historia',
-	speakFlag: '🇪🇸', learnFlag: '🇺🇸', uiLang: 'es', learnLocale: 'en-US', goal: 'certification', level: 'A1–A2', version: VERSION
+	name: 'Curso de inglés A1–B1',
+	tagline: 'Aprende inglés paso a paso, desde tu primer Hello hasta dar y defender tu opinión',
+	speakFlag: '🇪🇸', learnFlag: '🇺🇸', uiLang: 'es', learnLocale: 'en-US', goal: 'certification', level: 'A1–B1', version: VERSION
 };
 const write = (p, o) => writeFileSync(p, JSON.stringify(o, null, 2) + '\n');
 write(join(C, `courses/${COURSE}.json`), { ...card, gating: { progressionUnlockLaps: 2, questUnlockLaps: 2 }, nav: { groups }, quizzes });

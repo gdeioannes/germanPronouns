@@ -1,0 +1,1604 @@
+{
+	"id": "flight",
+	"n": 3,
+	"title": "If I had known",
+	"subtitle": "Lo que no pasó: if I had known, I would have called; y los lamentos: I wish I had, I should have",
+	"world": "An airport in Denver",
+	"accent": "sage",
+	"quiz": "en_b1_2_third_conditional",
+	"listenQuiz": "en_b1_2_listen_missed_flight",
+	"speakQuiz": "en_b1_2_speak_have",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Flights, airport things, regrets and luck",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_listen_missed_flight",
+				"for": "Another missed flight",
+				"note": "Escucha a Sam, en otra historia: perdió un vuelo por cinco minutos y su día terminó distinto."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_third_conditional",
+				"for": "If I had known, I would have called",
+				"note": "Completa cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_regrets",
+				"for": "I wish I had, should have",
+				"note": "Elige wish + had + participio o should have + participio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_third_conditional",
+				"for": "The rebooking notice",
+				"note": "Más frases sobre lo que pasó y lo que habría pasado."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_third_conditional",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica del third conditional."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_regrets",
+				"for": "Exercises 4, 6 and 7",
+				"note": "Más práctica de wish, if only y should have."
+			},
+			{
+				"quiz": "en_b1_2_listen_missed_flight",
+				"for": "Exercise 5 · Listen",
+				"note": "Es la historia de Sam y Nora, no la de Ana, Tom y Ben."
+			},
+			{
+				"quiz": "en_b1_2_speak_have",
+				"for": "Say it aloud",
+				"note": "Repite frases con would've, should've y had been."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un vuelo perdido, las cosas de un aeropuerto, y las que usas para hablar de suerte y de lo que lamentas. Tapa el español, di cada palabra en voz alta y pasa la página. Los nombres no llevan artículo en la lista.",
+		"groups": [
+			{
+				"title": "Flights and delays · vuelos y retrasos",
+				"items": [
+					{
+						"de": "gate agent",
+						"en": "agente de la puerta de embarque"
+					},
+					{
+						"de": "rebooking",
+						"en": "cambio de reserva"
+					},
+					{
+						"de": "standby",
+						"en": "lista de espera"
+					},
+					{
+						"de": "voucher",
+						"en": "cupón, bono"
+					},
+					{
+						"de": "connecting flight",
+						"en": "vuelo de conexión"
+					},
+					{
+						"de": "cancellation",
+						"en": "cancelación"
+					},
+					{
+						"de": "runway",
+						"en": "pista de aterrizaje",
+						"image": "enb_runway"
+					},
+					{
+						"de": "pilot",
+						"en": "piloto",
+						"image": "enb_pilot"
+					},
+					{
+						"de": "flight attendant",
+						"en": "auxiliar de vuelo",
+						"image": "enb_flight_attendant"
+					},
+					{
+						"de": "turbulence",
+						"en": "turbulencia"
+					},
+					{
+						"de": "landing",
+						"en": "aterrizaje"
+					},
+					{
+						"de": "postpone",
+						"en": "posponer"
+					}
+				]
+			},
+			{
+				"title": "At the airport · en el aeropuerto",
+				"items": [
+					{
+						"de": "x-ray machine",
+						"en": "máquina de rayos X",
+						"image": "cpd_roentgengeraet"
+					},
+					{
+						"de": "neck pillow",
+						"en": "almohada de cuello",
+						"image": "nackenkissen"
+					},
+					{
+						"de": "walkie-talkie",
+						"en": "radio portátil",
+						"image": "funkgeraet"
+					},
+					{
+						"de": "jet bridge",
+						"en": "manga de embarque",
+						"image": "cpd_fluggastbruecke"
+					},
+					{
+						"de": "tote bag",
+						"en": "bolsa de tela",
+						"image": "jutebeutel"
+					},
+					{
+						"de": "travel bag",
+						"en": "bolsa de viaje",
+						"image": "reisetasche"
+					},
+					{
+						"de": "check-in counter",
+						"en": "mostrador de check-in",
+						"image": "check-in-schalter"
+					},
+					{
+						"de": "jet engine",
+						"en": "motor de avión",
+						"image": "cpd_triebwerk"
+					},
+					{
+						"de": "oxygen mask",
+						"en": "máscara de oxígeno",
+						"image": "sauerstoffmaske"
+					},
+					{
+						"de": "traffic jam",
+						"en": "embotellamiento",
+						"image": "cpd_stau"
+					}
+				]
+			},
+			{
+				"title": "Luck and regret · suerte y lamentos",
+				"items": [
+					{
+						"de": "regret",
+						"en": "arrepentimiento, lamentar"
+					},
+					{
+						"de": "waste",
+						"en": "desperdiciar"
+					},
+					{
+						"de": "bad luck",
+						"en": "mala suerte"
+					},
+					{
+						"de": "unlucky",
+						"en": "desafortunado"
+					},
+					{
+						"de": "chance",
+						"en": "oportunidad, posibilidad"
+					},
+					{
+						"de": "opportunity",
+						"en": "oportunidad"
+					},
+					{
+						"de": "coincidence",
+						"en": "coincidencia"
+					},
+					{
+						"de": "blessing",
+						"en": "bendición, algo bueno"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "If I had known, I would have called.",
+				"en": "Si lo hubiera sabido, habría llamado."
+			},
+			{
+				"de": "If we had left earlier, we would have made it.",
+				"en": "Si hubiéramos salido antes, lo habríamos logrado."
+			},
+			{
+				"de": "If it hadn't rained, we would have gone.",
+				"en": "Si no hubiera llovido, habríamos ido."
+			},
+			{
+				"de": "We could have caught the train.",
+				"en": "Habríamos podido tomar el tren."
+			},
+			{
+				"de": "She might have won.",
+				"en": "Quizá habría ganado."
+			},
+			{
+				"de": "What would you have done?",
+				"en": "¿Qué habrías hecho tú?"
+			},
+			{
+				"de": "I wish I had studied.",
+				"en": "Ojalá hubiera estudiado."
+			},
+			{
+				"de": "I wish I hadn't said that.",
+				"en": "Ojalá no hubiera dicho eso."
+			},
+			{
+				"de": "If only I had called!",
+				"en": "¡Ojalá hubiera llamado!"
+			},
+			{
+				"de": "You should have called me.",
+				"en": "Deberías haberme llamado."
+			}
+		],
+		"more": "Also at the airport · también en el aeropuerto"
+	},
+	"opener": {
+		"photo": "b2en32_flight_opener",
+		"caption": "The roof of the main terminal at dusk, with the control tower far behind.",
+		"questions": [
+			"Is the roof flat, or does it have peaks?",
+			"What time of day is it?",
+			"Can you see the control tower? Where is it?"
+		],
+		"fact": "Se dice que el techo del terminal principal del aeropuerto de Denver, con sus puntas blancas, recuerda a las montañas nevadas de las Rocosas.",
+		"en": {
+			"caption": "El techo del terminal principal al atardecer, con la torre de control al fondo.",
+			"questions": [
+				"¿El techo es plano o tiene puntas?",
+				"¿Qué hora del día es?",
+				"¿Ves la torre de control? ¿Dónde está?"
+			]
+		},
+		"labels": [
+			{
+				"de": "control tower",
+				"en": "torre de control",
+				"x": 49,
+				"y": 6,
+				"image": "kontrollturm"
+			},
+			{
+				"de": "airfield lights",
+				"en": "luces del aeropuerto",
+				"x": 73,
+				"y": 9
+			},
+			{
+				"de": "tent roof",
+				"en": "techo en forma de carpa",
+				"x": 73,
+				"y": 31
+			},
+			{
+				"de": "access road",
+				"en": "camino de acceso",
+				"x": 90,
+				"y": 21,
+				"side": "left"
+			},
+			{
+				"de": "roof panel",
+				"en": "panel del techo",
+				"x": 28,
+				"y": 29
+			},
+			{
+				"de": "grille",
+				"en": "rejilla",
+				"x": 6,
+				"y": 42
+			},
+			{
+				"de": "glass wall",
+				"en": "pared de vidrio",
+				"x": 62,
+				"y": 57
+			},
+			{
+				"de": "path lights",
+				"en": "luces del camino",
+				"x": 79,
+				"y": 88,
+				"side": "left"
+			},
+			{
+				"de": "lamp post",
+				"en": "poste de luz",
+				"x": 53,
+				"y": 84
+			},
+			{
+				"de": "barricade",
+				"en": "barrera",
+				"x": 37,
+				"y": 92
+			}
+		]
+	},
+	"reading": {
+		"title": "Five minutes late",
+		"intro": "Ana y Tom llegan al aeropuerto de Denver cinco minutos tarde: Ana olvidó el pasaporte y Ben tuvo que volver a casa en el carro. Ahora, en el mostrador, todos dicen «si hubiera…». Pero la historia tiene un giro.",
+		"photos": [
+			{
+				"photo": "b2en32_flight_read1",
+				"caption": "Inside the main terminal: a fountain, tall columns and a roof like a tent."
+			},
+			{
+				"photo": "b2en32_flight_read2",
+				"caption": "The wing of a plane on the ground, with the terminal far away."
+			}
+		],
+		"lines": [
+			{
+				"who": "Agent",
+				"de": "I'm sorry. The doors have closed, and the plane is leaving."
+			},
+			{
+				"who": "Ana",
+				"de": "Five minutes late! If I hadn't forgotten my passport, we would have made it."
+			},
+			{
+				"who": "Tom",
+				"de": "I told you to check your bag last night. You should have listened."
+			},
+			{
+				"who": "Ana",
+				"de": "I know. I wish I had checked it."
+			},
+			{
+				"who": "Ben",
+				"de": "If we hadn't gone back for the passport, we could have arrived an hour early."
+			},
+			{
+				"who": "Tom",
+				"de": "And if Ben had driven faster, we would have caught it."
+			},
+			{
+				"who": "Ben",
+				"de": "If I had driven faster, we would have gotten a ticket."
+			},
+			{
+				"who": "Agent",
+				"de": "There is another flight at four this afternoon. I can rebook you for free."
+			},
+			{
+				"who": "Ana",
+				"de": "Four o'clock? That's six hours. If only we had left at five!"
+			},
+			{
+				"who": "Tom",
+				"de": "Six hours at the airport. I should have brought a book."
+			},
+			{
+				"who": "Ana",
+				"de": "Look at the screen! It's noon, and our plane has come back to the gate!"
+			},
+			{
+				"who": "Agent",
+				"de": "Yes. A bird hit the engine, so the plane had to return. The passengers waited on the runway for two hours."
+			},
+			{
+				"who": "Tom",
+				"de": "If we had caught that plane, we would have waited two hours inside it!"
+			},
+			{
+				"who": "Ben",
+				"de": "So being late was lucky. I'm glad I didn't drive faster."
+			},
+			{
+				"who": "Ana",
+				"de": "I'm still going to check my bag the night before next time."
+			},
+			{
+				"who": "Tom",
+				"de": "And I'm still going to say I told you so."
+			}
+		],
+		"en": "Agente: Lo siento. Las puertas están cerradas y el avión ya sale. · Ana: ¡Cinco minutos tarde! Si no hubiera olvidado mi pasaporte, lo habríamos logrado. · Tom: Te dije que revisaras tu maleta anoche. Deberías haberme hecho caso. · Ana: Lo sé. Ojalá la hubiera revisado. · Ben: Si no hubiéramos vuelto por el pasaporte, habríamos podido llegar una hora antes. · Tom: Y si Ben hubiera manejado más rápido, lo habríamos alcanzado. · Ben: Si hubiera manejado más rápido, nos habrían puesto una multa. · Agente: Hay otro vuelo a las cuatro de la tarde. Puedo cambiarles la reserva gratis. · Ana: ¿A las cuatro? Son seis horas. ¡Ojalá hubiéramos salido a las cinco! · Tom: Seis horas en el aeropuerto. Debería haber traído un libro. · Ana: ¡Mira la pantalla! Es mediodía y nuestro avión volvió a la puerta. · Agente: Sí. Un pájaro golpeó el motor y el avión tuvo que regresar. Los pasajeros esperaron dos horas en la pista. · Tom: ¡Si hubiéramos alcanzado ese avión, habríamos esperado dos horas dentro! · Ben: Entonces llegar tarde fue una suerte. Me alegra no haber manejado más rápido. · Ana: Aun así, la próxima vez voy a revisar mi maleta la noche anterior. · Tom: Y yo aun así voy a decir que te lo dije.",
+		"fact": "Cuando un vuelo se pierde, muchas aerolíneas estadounidenses permiten cambiar la reserva, a veces con un costo. Pregunta siempre en el mostrador o en la puerta de embarque.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana forgot her",
+						"options": [
+							"passport",
+							"ticket"
+						],
+						"after": ".",
+						"answer": "passport"
+					},
+					{
+						"before": "Tom says Ana should have",
+						"options": [
+							"checked her bag",
+							"driven faster"
+						],
+						"after": ".",
+						"answer": "checked her bag"
+					},
+					{
+						"before": "If Ben had driven faster, they would have gotten a",
+						"options": [
+							"ticket",
+							"flat tire"
+						],
+						"after": ".",
+						"answer": "ticket"
+					},
+					{
+						"before": "The next flight is at",
+						"options": [
+							"four",
+							"five"
+						],
+						"after": "this afternoon.",
+						"answer": "four"
+					},
+					{
+						"before": "The agent can rebook them",
+						"options": [
+							"for free",
+							"for fifty dollars"
+						],
+						"after": ".",
+						"answer": "for free"
+					},
+					{
+						"before": "The plane came back because a",
+						"options": [
+							"bird",
+							"storm"
+						],
+						"after": "hit the engine.",
+						"answer": "bird"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Ben says: «I'm glad I didn't drive",
+						"after": ".»",
+						"answer": "faster"
+					},
+					{
+						"before": "Ana says: «I wish I had",
+						"after": "it.»",
+						"answer": "checked"
+					},
+					{
+						"before": "Tom thinks he should have brought a",
+						"after": ".",
+						"answer": "book"
+					},
+					{
+						"before": "The plane came back to the",
+						"after": ".",
+						"answer": "gate"
+					},
+					{
+						"before": "The passengers waited on the runway for two",
+						"after": ".",
+						"answer": "hours"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "If I had known, I would have called",
+			"subheading": "Lo que no pasó y lo que habría pasado: if + had + participio, would have + participio",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two parts",
+					"head": [
+						{
+							"text": "parte del if"
+						},
+						{
+							"text": "parte principal"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"If I **had known**, ",
+							"I **would have called**.",
+							"Si lo hubiera sabido, habría llamado."
+						],
+						[
+							"If it **hadn't rained**, ",
+							"we **would have gone**.",
+							"Si no hubiera llovido, habríamos ido."
+						],
+						[
+							"If we **had left** earlier, ",
+							"we **could have caught** it.",
+							"Si hubiéramos salido antes, habríamos podido alcanzarlo."
+						],
+						[
+							"If she **hadn't fallen**, ",
+							"she **might have won**.",
+							"Si no se hubiera caído, quizá habría ganado."
+						]
+					],
+					"note": "El español te ayuda: «si hubiera sabido» es *if I had known*. La forma es **if + had + participio**, **would have + participio**. Las partes pueden ir al revés: *I would have called if I had known.*"
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"if + past perfect",
+						"would / could / might have + participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "If I had known, "
+								},
+								{
+									"de": "I would have called you."
+								}
+							],
+							"en": "Si lo hubiera sabido, te habría llamado."
+						},
+						{
+							"cells": [
+								{
+									"de": "If we hadn't stopped, "
+								},
+								{
+									"de": "we could have arrived early."
+								}
+							],
+							"en": "Si no hubiéramos parado, habríamos podido llegar temprano."
+						},
+						{
+							"cells": [
+								{
+									"de": "If it had been cheaper, "
+								},
+								{
+									"de": "we might have bought it."
+								}
+							],
+							"en": "Si hubiera sido más barato, quizá lo habríamos comprado."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Would, could or might?",
+					"rows": [
+						{
+							"a": "I **would have** gone. (I am sure)",
+							"b": "Habría ido."
+						},
+						{
+							"a": "I **could have** gone. (it was possible)",
+							"b": "Habría podido ir."
+						},
+						{
+							"a": "I **might have** gone. (maybe)",
+							"b": "Quizá habría ido."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«If I would have known»",
+					"text": "En este tipo de frase, después de *if* no va *would*: *If I would have known* está mal. Di **If I had known, I would have called.** *Would have* va solo en la otra parte."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If I",
+						"options": [
+							"had known",
+							"would have known",
+							"knew"
+						],
+						"after": "about the traffic, I would have left earlier.",
+						"answer": "had known"
+					},
+					{
+						"before": "If she had studied harder, she",
+						"options": [
+							"would have passed",
+							"would pass",
+							"had passed"
+						],
+						"after": "the exam.",
+						"answer": "would have passed"
+					},
+					{
+						"before": "We wouldn't have missed the bus if we",
+						"options": [
+							"had left",
+							"would have left",
+							"left"
+						],
+						"after": "earlier.",
+						"answer": "had left"
+					},
+					{
+						"before": "If the road hadn't been closed, we",
+						"options": [
+							"would have driven",
+							"would drive",
+							"had driven"
+						],
+						"after": "to the lake.",
+						"answer": "would have driven"
+					},
+					{
+						"before": "If he",
+						"options": [
+							"had brought",
+							"would have brought",
+							"brought"
+						],
+						"after": "the map, he wouldn't have gotten lost.",
+						"answer": "had brought"
+					},
+					{
+						"before": "What",
+						"options": [
+							"would you have done",
+							"did you do",
+							"would you do"
+						],
+						"after": "if you had lost your passport?",
+						"answer": "would you have done"
+					}
+				]
+			},
+			"fact": "Se contrae al hablar: *I'd known*, *I'd have called*, *we wouldn't've gone*. *I'd* puede ser *I had* o *I would*; la forma que sigue lo dice: *I'd known* (had), *I'd have called* (would)."
+		},
+		{
+			"heading": "I wish I had, I should have",
+			"subheading": "Los lamentos del pasado: wish + had + participio, if only y should have + participio",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "What you regret",
+					"head": [
+						{
+							"text": "quieres decir"
+						},
+						{
+							"text": "inglés"
+						}
+					],
+					"rows": [
+						[
+							"ojalá hubiera estudiado",
+							"I wish I **had studied**."
+						],
+						[
+							"ojalá no hubiera dicho eso",
+							"I wish I **hadn't said** that."
+						],
+						[
+							"¡ojalá hubiera llamado!",
+							"If only I **had called**!"
+						],
+						[
+							"debería haber llamado",
+							"I **should have called**."
+						],
+						[
+							"no debería haber comido tanto",
+							"I **shouldn't have eaten** so much."
+						]
+					],
+					"note": "*If only* dice lo mismo que *I wish*, con más fuerza y pena. Suele ser una exclamación sola: *If only I had called!*"
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"should have",
+						"participio"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "You"
+								},
+								{
+									"de": "should have"
+								},
+								{
+									"de": "called me."
+								}
+							],
+							"en": "Deberías haberme llamado."
+						},
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "shouldn't have"
+								},
+								{
+									"de": "eaten so much."
+								}
+							],
+							"en": "No debería haber comido tanto."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Now or before?",
+					"rows": [
+						{
+							"a": "I wish I **had** a car. (now)",
+							"b": "Ojalá tuviera un carro (ahora no lo tengo)."
+						},
+						{
+							"a": "I wish I **had bought** it. (before)",
+							"b": "Ojalá lo hubiera comprado (no lo compré)."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I wish I would have studied»",
+					"text": "Después de *wish* no va *would have*: *I wish I would have studied* está mal. Di **I wish I had studied.** Y en *should have* no falta *have*: *You should called me* está mal; di **You should have called me.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I failed. I wish I",
+						"options": [
+							"had studied",
+							"would have studied",
+							"studied"
+						],
+						"after": "more.",
+						"answer": "had studied"
+					},
+					{
+						"before": "You look tired. You",
+						"options": [
+							"shouldn't have stayed",
+							"shouldn't stayed",
+							"don't should stay"
+						],
+						"after": "up so late.",
+						"answer": "shouldn't have stayed"
+					},
+					{
+						"before": "If only we",
+						"options": [
+							"hadn't left",
+							"wouldn't have left",
+							"didn't leave"
+						],
+						"after": "so late!",
+						"answer": "hadn't left"
+					},
+					{
+						"before": "You",
+						"options": [
+							"should have told",
+							"should told",
+							"had should tell"
+						],
+						"after": "me earlier.",
+						"answer": "should have told"
+					},
+					{
+						"before": "I live in a tiny apartment. I wish I",
+						"options": [
+							"had",
+							"had had",
+							"would have"
+						],
+						"after": "a bigger one.",
+						"answer": "had"
+					},
+					{
+						"before": "He wishes he",
+						"options": [
+							"hadn't bought",
+							"wouldn't have bought",
+							"didn't buy"
+						],
+						"after": "that car. It breaks down every week.",
+						"answer": "hadn't bought"
+					}
+				]
+			},
+			"fact": "Al hablar, *have* suena «əv»: *I should've called* («ai shudəv col»). Lo que suena fuerte es el participio."
+		}
+	],
+	"document": {
+		"photo": "b2en32_flight_doc",
+		"caption": "A rebooking notice",
+		"intro": "El aviso que da una aerolínea cuando pierdes tu vuelo y te cambia a otro. La aerolínea, los vuelos, las horas y los nombres son inventados. *Doors closed* es «puertas cerradas».",
+		"fact": "En Estados Unidos las puertas de un avión suelen cerrar entre diez y quince minutos antes de la salida. Por eso conviene llegar a la puerta de embarque con tiempo.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the new flight",
+				"instruction": "Lee el aviso y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The new flight is MH",
+						"after": ".",
+						"answer": "640"
+					},
+					{
+						"before": "The new flight goes to",
+						"after": ".",
+						"answer": "Chicago"
+					},
+					{
+						"before": "The new gate is",
+						"after": ".",
+						"answer": "B38"
+					},
+					{
+						"before": "Boarding begins at",
+						"after": "p.m.",
+						"answer": "3:30"
+					},
+					{
+						"before": "The new seats are 14A and",
+						"after": ".",
+						"answer": "14B"
+					}
+				]
+			},
+			{
+				"title": "What does the notice say?",
+				"instruction": "Rodea lo que dice el aviso.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The first flight was at",
+						"options": [
+							"10:05 a.m.",
+							"4:00 p.m."
+						],
+						"after": ".",
+						"answer": "10:05 a.m."
+					},
+					{
+						"before": "The first flight was",
+						"options": [
+							"missed",
+							"canceled"
+						],
+						"after": ".",
+						"answer": "missed"
+					},
+					{
+						"before": "The doors closed at",
+						"options": [
+							"9:50 a.m.",
+							"10:05 a.m."
+						],
+						"after": ".",
+						"answer": "9:50 a.m."
+					},
+					{
+						"before": "The new flight leaves from gate",
+						"options": [
+							"B38",
+							"B42"
+						],
+						"after": ".",
+						"answer": "B38"
+					},
+					{
+						"before": "The new flight costs",
+						"options": [
+							"nothing",
+							"fifty dollars"
+						],
+						"after": ".",
+						"answer": "nothing"
+					},
+					{
+						"before": "Passengers must be at the gate",
+						"options": [
+							"30 minutes",
+							"3 hours"
+						],
+						"after": "before departure.",
+						"answer": "30 minutes"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "If I had known",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "If we",
+					"options": [
+						"had left",
+						"would have left",
+						"left"
+					],
+					"after": "earlier, we would have caught the train.",
+					"answer": "had left"
+				},
+				{
+					"before": "If I had known, I",
+					"options": [
+						"would have called",
+						"had called",
+						"would call"
+					],
+					"after": "you.",
+					"answer": "would have called"
+				},
+				{
+					"before": "She wouldn't have missed it if she",
+					"options": [
+						"had set the alarm",
+						"would have set the alarm",
+						"set the alarm"
+					],
+					"after": ".",
+					"answer": "had set the alarm"
+				},
+				{
+					"before": "If it hadn't snowed, the plane",
+					"options": [
+						"could have left",
+						"could leave",
+						"had left"
+					],
+					"after": "on time.",
+					"answer": "could have left"
+				},
+				{
+					"before": "If you",
+					"options": [
+						"had told me",
+						"would have told me",
+						"told me"
+					],
+					"after": "earlier, I could have helped.",
+					"answer": "had told me"
+				},
+				{
+					"before": "He might",
+					"options": [
+						"have won",
+						"had won",
+						"won"
+					],
+					"after": "if he hadn't fallen.",
+					"answer": "have won"
+				},
+				{
+					"before": "If Ana had checked her bag, she",
+					"options": [
+						"wouldn't have forgotten",
+						"wouldn't forget",
+						"hadn't forgotten"
+					],
+					"after": "the passport.",
+					"answer": "wouldn't have forgotten"
+				},
+				{
+					"before": "If the flight had been canceled, what",
+					"options": [
+						"would you have done",
+						"did you do",
+						"had you done"
+					],
+					"after": "?",
+					"answer": "would you have done"
+				}
+			]
+		},
+		{
+			"title": "Finish the idea",
+			"instruction": "Escribe la forma correcta del verbo entre paréntesis. En la parte principal usa *would have*.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "If I",
+					"after": "my alarm, I would have woken up on time. (set)",
+					"answer": "had set"
+				},
+				{
+					"before": "If Tom had listened, he",
+					"after": "the problem. (avoid)",
+					"answer": "would have avoided"
+				},
+				{
+					"before": "We wouldn't have been late if the train",
+					"after": "on time. (leave)",
+					"answer": "had left"
+				},
+				{
+					"before": "If it",
+					"after": "so much, the flight would have left. (not / snow)",
+					"answer": "hadn't snowed"
+				},
+				{
+					"before": "If the gate agent had been kind, she",
+					"after": "us for free. (rebook)",
+					"answer": "would have rebooked"
+				},
+				{
+					"before": "If you had called me, I",
+					"after": "you a ride. (give)",
+					"answer": "would have given"
+				},
+				{
+					"before": "If the store had been open, I",
+					"after": "the bread. (buy)",
+					"answer": "would have bought"
+				},
+				{
+					"before": "I wouldn't have met Ana if I",
+					"after": "to that party. (not go)",
+					"answer": "hadn't gone"
+				}
+			]
+		},
+		{
+			"title": "What happened, what would have happened",
+			"instruction": "Une cada hecho con lo que habría pasado.",
+			"kind": "match",
+			"left": [
+				"We left late.",
+				"I forgot my passport.",
+				"It snowed a lot.",
+				"He didn't study.",
+				"She lost her phone.",
+				"They didn't book a hotel."
+			],
+			"right": [
+				"If he had studied, he would have passed.",
+				"If we had left early, we would have caught it.",
+				"If they had booked one, they would have had a room.",
+				"If she hadn't lost it, she would have called me.",
+				"If I hadn't forgotten it, I would have boarded.",
+				"If it hadn't snowed, the flight would have left."
+			],
+			"answers": [
+				1,
+				4,
+				5,
+				0,
+				3,
+				2
+			]
+		},
+		{
+			"title": "From fact to regret",
+			"instruction": "Lee lo que pasó y escribe la parte que falta, sobre lo que no pasó.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I didn't call her. → I wish I ___ her.",
+					"answer": "had called"
+				},
+				{
+					"prompt": "He ate too much. → He shouldn't ___ so much.",
+					"answer": "have eaten"
+				},
+				{
+					"prompt": "We didn't leave early. → If only we ___ early!",
+					"answer": "had left"
+				},
+				{
+					"prompt": "She didn't bring a map and took the wrong road. → If she had brought a map, she wouldn't have ___ the wrong road.",
+					"answer": "taken"
+				},
+				{
+					"prompt": "Tom didn't lock his bag, and he lost it. → If Tom had locked the bag, he wouldn't have ___ it.",
+					"answer": "lost"
+				},
+				{
+					"prompt": "You didn't warn me. → You ___ me.",
+					"answer": "should have warned"
+				},
+				{
+					"prompt": "Ben didn't drive faster, so he didn't get a ticket. → If Ben had driven faster, he ___ a ticket.",
+					"answer": "would have gotten"
+				},
+				{
+					"prompt": "She overslept and missed the plane. → If she hadn't overslept, she wouldn't have ___ the plane.",
+					"answer": "missed"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Another missed flight",
+			"instruction": "Escucha la grabación de otro vuelo perdido: Sam se lo cuenta a su amiga Nora (no son Ana, Tom y Ben). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Sam missed his flight by ___ minutes.",
+					"answer": "five"
+				},
+				{
+					"prompt": "Sam should have left the house at ___.",
+					"answer": "six"
+				},
+				{
+					"prompt": "Sam hadn't set the ___ on his phone.",
+					"answer": "alarm"
+				},
+				{
+					"prompt": "The next flight was at ___ in the afternoon.",
+					"answer": "four"
+				},
+				{
+					"prompt": "Sam met his old boss in a ___.",
+					"answer": "bookstore"
+				},
+				{
+					"prompt": "Mrs. Hall's company needs a ___.",
+					"answer": "designer"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Regrets",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I failed the test. I wish I",
+					"options": [
+						"had studied",
+						"would have studied",
+						"studied"
+					],
+					"after": "more.",
+					"answer": "had studied"
+				},
+				{
+					"before": "It's too late. If only I",
+					"options": [
+						"had told",
+						"would have told",
+						"told"
+					],
+					"after": "you the truth!",
+					"answer": "had told"
+				},
+				{
+					"before": "The food was awful. We",
+					"options": [
+						"should have chosen",
+						"should choose",
+						"should chosen"
+					],
+					"after": "another restaurant.",
+					"answer": "should have chosen"
+				},
+				{
+					"before": "He answered the phone while driving. He",
+					"options": [
+						"shouldn't have",
+						"shouldn't",
+						"hadn't"
+					],
+					"after": "answered it.",
+					"answer": "shouldn't have"
+				},
+				{
+					"before": "I wish I",
+					"options": [
+						"hadn't eaten",
+						"wouldn't have eaten",
+						"didn't eat"
+					],
+					"after": "that cake! My diet is ruined.",
+					"answer": "hadn't eaten"
+				},
+				{
+					"before": "She wishes she",
+					"options": [
+						"hadn't bought",
+						"wouldn't have bought",
+						"didn't buy"
+					],
+					"after": "that jacket.",
+					"answer": "hadn't bought"
+				},
+				{
+					"before": "You",
+					"options": [
+						"should have warned",
+						"should warned",
+						"should have warn"
+					],
+					"after": "me. I wasn't ready.",
+					"answer": "should have warned"
+				},
+				{
+					"before": "It's Monday again. I wish I",
+					"options": [
+						"had",
+						"had had",
+						"would have"
+					],
+					"after": "a day off today.",
+					"answer": "had"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "If I would have known, I would have called.",
+					"answer": "If I had known, I would have called."
+				},
+				{
+					"prompt": "I wish I would have studied.",
+					"answer": "I wish I had studied."
+				},
+				{
+					"prompt": "You should called me.",
+					"answer": "You should have called me."
+				},
+				{
+					"prompt": "If we left earlier, we would have caught it.",
+					"answer": "If we had left earlier, we would have caught it."
+				},
+				{
+					"prompt": "She shouldn't has eaten so much.",
+					"answer": "She shouldn't have eaten so much."
+				},
+				{
+					"prompt": "If only I would have called her!",
+					"answer": "If only I had called her!"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Feelings · sentimientos",
+				"items": [
+					{
+						"de": "furious",
+						"en": "furioso",
+						"eg": "Tom was *furious*. He had lost his bag."
+					},
+					{
+						"de": "upset",
+						"en": "molesto, afectado",
+						"eg": "Ana was *upset* about the passport."
+					},
+					{
+						"de": "deserve",
+						"en": "merecer",
+						"eg": "You *deserve* a good rest."
+					},
+					{
+						"de": "calm down",
+						"en": "calmarse",
+						"eg": "Please *calm down*. We have time."
+					},
+					{
+						"de": "give up",
+						"en": "rendirse",
+						"eg": "Don't *give up*. Try again."
+					}
+				]
+			},
+			{
+				"title": "Time and plans · tiempo y planes",
+				"items": [
+					{
+						"de": "oversleep",
+						"en": "quedarse dormido",
+						"eg": "I *overslept* and missed the bus."
+					},
+					{
+						"de": "delayed",
+						"en": "retrasado",
+						"eg": "Our flight is *delayed* two hours."
+					},
+					{
+						"de": "in time",
+						"en": "a tiempo (todavía hay tiempo)",
+						"eg": "We got there *in time* for the last bus."
+					},
+					{
+						"de": "too late",
+						"en": "demasiado tarde",
+						"eg": "It was *too late* to call."
+					},
+					{
+						"de": "sooner",
+						"en": "antes, más pronto",
+						"eg": "I wish we had come *sooner*."
+					},
+					{
+						"de": "at the last minute",
+						"en": "a último momento",
+						"eg": "She changed her plans *at the last minute*."
+					},
+					{
+						"de": "in a hurry",
+						"en": "con prisa",
+						"eg": "Ben was *in a hurry*, but not too fast."
+					},
+					{
+						"de": "set the alarm",
+						"en": "poner la alarma",
+						"eg": "Please *set the alarm* for six."
+					}
+				]
+			},
+			{
+				"title": "What happens · lo que pasa",
+				"items": [
+					{
+						"de": "make it",
+						"en": "lograrlo, llegar a tiempo",
+						"eg": "We ran, and we *made it*."
+					},
+					{
+						"de": "end up",
+						"en": "terminar (en un lugar o situación)",
+						"eg": "We *ended up* at the wrong gate."
+					},
+					{
+						"de": "turn out",
+						"en": "resultar",
+						"eg": "It *turned out* to be a lucky day."
+					},
+					{
+						"de": "look back",
+						"en": "mirar atrás",
+						"eg": "When I *look back*, I am not angry."
+					},
+					{
+						"de": "run out of",
+						"en": "quedarse sin",
+						"eg": "We *ran out of* time."
+					},
+					{
+						"de": "mess up",
+						"en": "arruinar, equivocarse",
+						"eg": "I *messed up*. I forgot the passport."
+					},
+					{
+						"de": "on board",
+						"en": "a bordo",
+						"eg": "Welcome *on board*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: furious · delayed · overslept · made it · ended up · too late.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My alarm did not ring, so I",
+					"after": ". I woke up at nine.",
+					"answer": "overslept"
+				},
+				{
+					"before": "The plane is",
+					"after": ". It will leave in two hours.",
+					"answer": "delayed"
+				},
+				{
+					"before": "We ran to the gate, and we",
+					"after": "!",
+					"answer": "made it"
+				},
+				{
+					"before": "Tom lost his bag and was",
+					"after": ".",
+					"answer": "furious"
+				},
+				{
+					"before": "The bus left at six. At ten past, it was",
+					"after": "to run.",
+					"answer": "too late"
+				},
+				{
+					"before": "We took the wrong train and",
+					"after": "in another city.",
+					"answer": "ended up"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 y 2: preguntas contadas, told me to, y la pasiva en varios tiempos.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where do you live?» → She asked me where I ___.",
+					"answer": "lived"
+				},
+				{
+					"prompt": "He told me ___ to be late.",
+					"answer": "not"
+				},
+				{
+					"prompt": "She suggested ___ a taxi.",
+					"answer": "taking"
+				},
+				{
+					"prompt": "The street ___ cleaned right now.",
+					"answer": "is being"
+				},
+				{
+					"prompt": "The tank ___ built in 1915.",
+					"answer": "was"
+				},
+				{
+					"prompt": "The results will ___ announced on Friday.",
+					"answer": "be"
+				},
+				{
+					"prompt": "We're ___ the roof repaired.",
+					"answer": "having"
+				},
+				{
+					"prompt": "The old streets have ___ rebuilt.",
+					"answer": "been"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "If I had known",
+			"intro": "Lee lo que lamenta Ana y escribe cinco frases sobre algo que te salió mal alguna vez (o inventado), con *if I had…*, *I wish I had…* y *I should have…*.",
+			"model": {
+				"by": "Ana, at the airport",
+				"de": "I forgot my passport and we missed the flight.\nIf I had checked my bag, we would have made it.\nI wish I had listened to Tom.\nI should have packed the night before.\nNext time, I will.",
+				"en": "Olvidé mi pasaporte y perdimos el vuelo. Si hubiera revisado mi maleta, lo habríamos logrado. Ojalá le hubiera hecho caso a Tom. Debería haber empacado la noche anterior. La próxima vez lo haré."
+			},
+			"task": {
+				"title": "Your story",
+				"instruction": "Cinco frases sobre algo que te salió mal.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I",
+						"after": ""
+					},
+					{
+						"before": "If I had",
+						"after": ""
+					},
+					{
+						"before": "I wish I had",
+						"after": ""
+					},
+					{
+						"before": "I should have",
+						"after": ""
+					},
+					{
+						"before": "Next time, I",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I missed the bus. If I had left earlier, I would have caught it. I wish I had set the alarm. I should have checked the time. Next time, I will leave at seven."
+			},
+			"checklist": [
+				"*if* + *had* + participio, y *would have* + participio en la otra parte",
+				"*wish* + *had* + participio, nunca *would have*",
+				"*should have* + participio: no olvides *have*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo hablar de lo que no pasó: If I had known, I would have called",
+		"Puedo decir qué habría podido pasar: We could have caught it, she might have won",
+		"Puedo expresar un lamento: I wish I had studied, if only I had called",
+		"Puedo dar un consejo tardío: You should have checked your bag"
+	]
+}

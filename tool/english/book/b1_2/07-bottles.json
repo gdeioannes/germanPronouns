@@ -1,0 +1,1688 @@
+{
+	"id": "bottles",
+	"n": 7,
+	"title": "In order to save",
+	"subtitle": "Decir para qué y por qué: in order to, so as not to, therefore; y dar tu opinión: in my opinion, I see your point, but",
+	"world": "A bottle return center in Portland, Oregon",
+	"accent": "sage",
+	"quiz": "en_b1_2_purpose_result",
+	"listenQuiz": "en_b1_2_listen_bulletin",
+	"speakQuiz": "en_b1_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Bottles, recycling and Portland",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_bottle_bill",
+				"for": "The bottle bill",
+				"note": "La misma historia con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_purpose_result",
+				"for": "In order to, so as not to, therefore",
+				"note": "Elige la forma que encaja."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_opinion",
+				"for": "In my opinion, I see your point, but",
+				"note": "Elige la frase para opinar y responder."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_dictation_opinion",
+				"for": "Dictation: an opinion",
+				"note": "Escribe lo que escuchas."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_purpose_result",
+				"for": "Exercises 1, 2, 4 and 6",
+				"note": "Más práctica de propósito y resultado."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_opinion",
+				"for": "Exercises 3 and 7",
+				"note": "Más práctica para dar tu opinión."
+			},
+			{
+				"quiz": "en_b1_2_listen_bulletin",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha las noticias de la radio: son otras personas, Carol Hayes y Jim Ortiz, no las de este libro."
+			},
+			{
+				"quiz": "en_b1_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica opinar y discrepar en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_write_opinion",
+				"for": "Write your opinion",
+				"note": "Escribe tu propia opinión."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un centro donde se devuelven botellas y latas, del reciclaje y de una ciudad de bicicletas. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "At the return center · en el centro de devolución",
+				"items": [
+					{
+						"de": "beer bottle",
+						"en": "botella de cerveza",
+						"image": "pfand"
+					},
+					{
+						"de": "bottle crate",
+						"en": "caja para botellas",
+						"image": "getraenkekasten"
+					},
+					{
+						"de": "aluminum can",
+						"en": "lata de aluminio",
+						"image": "enb_aluminum_can"
+					},
+					{
+						"de": "glass bottle",
+						"en": "botella de vidrio",
+						"image": "enb_glass_bottle"
+					},
+					{
+						"de": "return center",
+						"en": "centro de devolución"
+					},
+					{
+						"de": "redeem",
+						"en": "canjear"
+					},
+					{
+						"de": "returnable",
+						"en": "retornable"
+					},
+					{
+						"de": "recyclable",
+						"en": "reciclable"
+					},
+					{
+						"de": "sort",
+						"en": "clasificar"
+					},
+					{
+						"de": "bin",
+						"en": "contenedor"
+					},
+					{
+						"de": "scan",
+						"en": "escanear"
+					},
+					{
+						"de": "barcode",
+						"en": "código de barras",
+						"image": "enb_barcode"
+					}
+				]
+			},
+			{
+				"title": "Waste and trucks · basura y camiones",
+				"items": [
+					{
+						"de": "litter",
+						"en": "basura tirada en la calle",
+						"image": "bk_muell"
+					},
+					{
+						"de": "old newspapers",
+						"en": "periódicos viejos",
+						"image": "altpapier"
+					},
+					{
+						"de": "delivery van",
+						"en": "camioneta de reparto",
+						"image": "bk_lieferwagen"
+					},
+					{
+						"de": "rinse",
+						"en": "enjuagar"
+					},
+					{
+						"de": "reduce",
+						"en": "reducir"
+					},
+					{
+						"de": "sustainable",
+						"en": "sostenible"
+					},
+					{
+						"de": "crush",
+						"en": "aplastar"
+					},
+					{
+						"de": "heap",
+						"en": "montón"
+					},
+					{
+						"de": "bundle",
+						"en": "paquete atado",
+						"image": "enb_bundle"
+					},
+					{
+						"de": "forklift",
+						"en": "montacargas",
+						"image": "enb_forklift"
+					},
+					{
+						"de": "pallet",
+						"en": "tarima de carga",
+						"image": "enb_pallet"
+					},
+					{
+						"de": "loading dock",
+						"en": "muelle de carga",
+						"image": "enb_loading_dock"
+					}
+				]
+			},
+			{
+				"title": "Getting around Portland · moverse por Portland",
+				"items": [
+					{
+						"de": "light rail",
+						"en": "tren ligero",
+						"image": "enb_light_rail"
+					},
+					{
+						"de": "drawbridge",
+						"en": "puente levadizo",
+						"image": "enb_drawbridge"
+					},
+					{
+						"de": "bike rack",
+						"en": "portabicicletas",
+						"image": "enb_bike_rack"
+					},
+					{
+						"de": "electric car",
+						"en": "carro eléctrico",
+						"image": "enb_electric_car"
+					},
+					{
+						"de": "charging station",
+						"en": "estación de carga"
+					},
+					{
+						"de": "fuel",
+						"en": "combustible"
+					},
+					{
+						"de": "hassle",
+						"en": "molestia, lío"
+					},
+					{
+						"de": "bother",
+						"en": "molestarse en hacer algo"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I went to the store to buy milk.",
+				"en": "Fui a la tienda a comprar leche."
+			},
+			{
+				"de": "We left early in order to catch the bus.",
+				"en": "Salimos temprano para alcanzar el autobús."
+			},
+			{
+				"de": "Speak quietly so as not to wake him.",
+				"en": "Habla bajito para no despertarlo."
+			},
+			{
+				"de": "I save money so that I can travel.",
+				"en": "Ahorro dinero para poder viajar."
+			},
+			{
+				"de": "The deposit is small. Therefore, many people ignore it.",
+				"en": "El depósito es pequeño. Por eso, mucha gente lo ignora."
+			},
+			{
+				"de": "In my opinion, it is a good idea.",
+				"en": "En mi opinión, es una buena idea."
+			},
+			{
+				"de": "I see your point, but I disagree.",
+				"en": "Entiendo tu punto, pero no estoy de acuerdo."
+			},
+			{
+				"de": "I'm not sure about that.",
+				"en": "No estoy seguro de eso."
+			},
+			{
+				"de": "I agree with you.",
+				"en": "Estoy de acuerdo contigo."
+			},
+			{
+				"de": "Are you in favor of the plan?",
+				"en": "¿Estás a favor del plan?"
+			},
+			{
+				"de": "I'm against it. It costs too much.",
+				"en": "Estoy en contra. Cuesta demasiado."
+			},
+			{
+				"de": "Machines scan the barcode on each can.",
+				"en": "Las máquinas escanean el código de barras de cada lata."
+			}
+		],
+		"more": "Also on the bridge · también en el puente"
+	},
+	"opener": {
+		"photo": "b2en32_bottles_opener",
+		"caption": "Cyclists ride along the Tilikum Crossing, a bridge over the river in Portland, Oregon.",
+		"questions": [
+			"Are the cyclists wearing helmets?",
+			"Is there a river next to the bridge?",
+			"Are there trees on the hill?"
+		],
+		"fact": "Portland, en Oregon, es famosa por sus bicicletas. Por el puente Tilikum Crossing no pasan carros particulares: lo cruzan trenes ligeros, autobuses, bicicletas y peatones.",
+		"en": {
+			"caption": "Unos ciclistas van por el puente Tilikum Crossing, sobre el río de Portland, en Oregon.",
+			"questions": [
+				"¿Los ciclistas llevan casco?",
+				"¿Hay un río junto al puente?",
+				"¿Hay árboles en la colina?"
+			]
+		},
+		"labels": [
+			{
+				"de": "overhead wires",
+				"en": "cables aéreos",
+				"x": 21,
+				"y": 12
+			},
+			{
+				"de": "lamp arm",
+				"en": "brazo de la lámpara",
+				"x": 27,
+				"y": 20
+			},
+			{
+				"de": "steel pole",
+				"en": "poste de acero",
+				"x": 63,
+				"y": 28
+			},
+			{
+				"de": "wooded hill",
+				"en": "colina con árboles",
+				"x": 30,
+				"y": 44
+			},
+			{
+				"de": "office towers",
+				"en": "edificios de oficinas",
+				"x": 70,
+				"y": 43
+			},
+			{
+				"de": "truss bridge",
+				"en": "puente de armadura",
+				"x": 86,
+				"y": 46,
+				"side": "left"
+			},
+			{
+				"de": "equipment cabinets",
+				"en": "gabinetes de equipo",
+				"x": 50,
+				"y": 53
+			},
+			{
+				"de": "cycling helmet",
+				"en": "casco de ciclista",
+				"x": 59,
+				"y": 49
+			},
+			{
+				"de": "road bike",
+				"en": "bicicleta de ruta",
+				"x": 44,
+				"y": 62
+			},
+			{
+				"de": "cable railing",
+				"en": "baranda de cables",
+				"x": 5,
+				"y": 66
+			},
+			{
+				"de": "bike-lane line",
+				"en": "raya del carril para bicis",
+				"x": 72,
+				"y": 80
+			}
+		]
+	},
+	"reading": {
+		"title": "Ten cents a bottle",
+		"intro": "La clase de Ms. Grant visita un centro de devolución de botellas en Portland, Oregon. El gerente, Mr. Reyes, explica por qué el estado cobra un depósito. Tom no está convencido. Mr. Reyes y el centro son inventados.",
+		"photos": [
+			{
+				"photo": "b2en32_bottles_read1",
+				"caption": "A boy carries a paper bag along a road."
+			},
+			{
+				"photo": "b2en32_bottles_read2",
+				"caption": "Cyclists on a bridge over the river in Portland, Oregon."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "We're at a bottle return center in Portland, Oregon. People bring their empty bottles and cans here."
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "Welcome! I'm Mr. Reyes, the manager. In order to understand this place, you need a little history."
+			},
+			{
+				"who": "Ana",
+				"de": "What happened?"
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "In the 1960s, roads were covered with bottles and cans. In 1971, Oregon became the first state with a bottle bill."
+			},
+			{
+				"who": "Tom",
+				"de": "A bottle bill?"
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "You pay a deposit when you buy a drink. You get it back when you bring the empty container to a store or a machine."
+			},
+			{
+				"who": "Omar",
+				"de": "How much is the deposit?"
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "Ten cents today. A bag of fifty cans is worth five dollars."
+			},
+			{
+				"who": "Tom",
+				"de": "In my opinion, ten cents is nothing. Nobody will bother."
+			},
+			{
+				"who": "Ana",
+				"de": "I see your point, but I bring my cans here every week, so that I can save for my trip."
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "Many companies opposed the bill because of the cost and the hassle. But it worked: litter dropped, and more bottles were recycled."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "And other states followed."
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "Vermont started a bottle bill in 1972. About ten states have one today."
+			},
+			{
+				"who": "Tom",
+				"de": "I'm still not sure about that. I'd rather throw the can away."
+			},
+			{
+				"who": "Ben",
+				"de": "I see your point, but I'd say a bag of cans for five dollars is a good reason to carry it."
+			},
+			{
+				"who": "Ana",
+				"de": "I take a bag with me every time, so as not to forget it."
+			},
+			{
+				"who": "Mr. Reyes",
+				"de": "Supporters say that a small price change can change a big habit."
+			}
+		],
+		"en": "Ben: Estamos en un centro de devolución de botellas en Portland, Oregon. La gente trae aquí sus botellas y latas vacías. · Mr. Reyes: ¡Bienvenidos! Soy Mr. Reyes, el gerente. Para entender este lugar, necesitan un poco de historia. · Ana: ¿Qué pasó? · Mr. Reyes: En los años sesenta las carreteras estaban cubiertas de botellas y latas. En 1971 Oregon fue el primer estado con una ley de botellas. · Tom: ¿Una ley de botellas? · Mr. Reyes: Pagas un depósito cuando compras una bebida. Lo recuperas cuando llevas el envase vacío a una tienda o a una máquina. · Omar: ¿Cuánto es el depósito? · Mr. Reyes: Diez centavos hoy. Una bolsa de cincuenta latas vale cinco dólares. · Tom: En mi opinión, diez centavos no son nada. A nadie le va a importar. · Ana: Entiendo tu punto, pero yo traigo mis latas aquí cada semana para poder ahorrar para mi viaje. · Mr. Reyes: Muchas empresas se opusieron a la ley por el costo y la molestia. Pero funcionó: la basura en las calles bajó y se reciclaron más botellas. · Ms. Grant: Y otros estados la siguieron. · Mr. Reyes: Vermont empezó una ley de botellas en 1972. Hoy unos diez estados tienen una. · Tom: Sigo sin estar seguro de eso. Prefiero tirar la lata. · Ben: Entiendo tu punto, pero yo diría que una bolsa de latas por cinco dólares es una buena razón para cargarla. · Ana: Yo llevo una bolsa cada vez, para no olvidarla. · Mr. Reyes: Quienes la apoyan dicen que un pequeño cambio de precio puede cambiar un gran hábito.",
+		"fact": "Todo lo de la ley de botellas es real: Oregón fue el primer estado, en 1971, y Vermont siguió en 1972. El centro de Mr. Reyes es inventado.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Mr. Reyes is the",
+						"options": [
+							"manager",
+							"mayor"
+						],
+						"after": "of the center.",
+						"answer": "manager"
+					},
+					{
+						"before": "Oregon was the",
+						"options": [
+							"first",
+							"last"
+						],
+						"after": "state with a bottle bill.",
+						"answer": "first"
+					},
+					{
+						"before": "The deposit today is",
+						"options": [
+							"ten cents",
+							"one dollar"
+						],
+						"after": ".",
+						"answer": "ten cents"
+					},
+					{
+						"before": "Many companies opposed the bill because of the cost and the",
+						"options": [
+							"hassle",
+							"noise"
+						],
+						"after": ".",
+						"answer": "hassle"
+					},
+					{
+						"before": "Vermont started a bottle bill in",
+						"options": [
+							"1972",
+							"1990"
+						],
+						"after": ".",
+						"answer": "1972"
+					},
+					{
+						"before": "Tom is",
+						"options": [
+							"not sure about",
+							"in favor of"
+						],
+						"after": "the deposit.",
+						"answer": "not sure about"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto (los números, con letras: por ejemplo *twelve*).",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In the 1960s, roads were covered with bottles and",
+						"after": ".",
+						"answer": "cans"
+					},
+					{
+						"before": "A bag of fifty cans is worth",
+						"after": "dollars.",
+						"answer": "five"
+					},
+					{
+						"before": "You pay a",
+						"after": "when you buy a drink.",
+						"answer": "deposit"
+					},
+					{
+						"before": "About",
+						"after": "states have a bottle bill today.",
+						"answer": "ten"
+					},
+					{
+						"before": "Ana brings her cans every week so that she can save for her",
+						"after": ".",
+						"answer": "trip"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "In order to, so as not to, therefore",
+			"subheading": "Para qué se hace algo y qué resultó: el propósito (to, in order to, so that) y el resultado (therefore)",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Purpose and result",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"**to** / **in order to** + verbo",
+							"I went to the store **to buy** milk.",
+							"Fui a la tienda a comprar leche."
+						],
+						[
+							"**so as not to** / **in order not to**",
+							"Speak quietly **so as not to wake** him.",
+							"Habla bajito para no despertarlo."
+						],
+						[
+							"**so that** + frase",
+							"I save money **so that I can** travel.",
+							"Ahorro para poder viajar."
+						],
+						[
+							"**therefore** / **as a result**",
+							"The deposit is small. **Therefore,** many people ignore it.",
+							"Por eso mucha gente lo ignora."
+						]
+					],
+					"note": "El español usa «para» para todo. En inglés, para + verbo es **to** (o *in order to*), nunca *for* + verbo."
+				},
+				{
+					"kind": "slots",
+					"title": "The pattern",
+					"head": [
+						"acción",
+						"conector",
+						"verbo base"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I went out"
+								},
+								{
+									"de": "to"
+								},
+								{
+									"de": "buy bread."
+								}
+							],
+							"en": "Salí a comprar pan."
+						},
+						{
+							"cells": [
+								{
+									"de": "We left early"
+								},
+								{
+									"de": "in order to"
+								},
+								{
+									"de": "catch the train."
+								}
+							],
+							"en": "Salimos temprano para alcanzar el tren."
+						},
+						{
+							"cells": [
+								{
+									"de": "She whispered"
+								},
+								{
+									"de": "so as not to"
+								},
+								{
+									"de": "wake him."
+								}
+							],
+							"en": "Susurró para no despertarlo."
+						},
+						{
+							"cells": [
+								{
+									"de": "He took a bag"
+								},
+								{
+									"de": "in order not to"
+								},
+								{
+									"de": "forget the cans."
+								}
+							],
+							"en": "Llevó una bolsa para no olvidar las latas."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "So that, to, therefore",
+					"rows": [
+						{
+							"a": "**so that** + sujeto + **can / would**",
+							"b": "cuando la segunda parte tiene otro sujeto: *so that she can travel*"
+						},
+						{
+							"a": "**Therefore,** … / **As a result,** …  ·  **That's why** …",
+							"b": "dicen lo que pasó por eso: *therefore* y *as a result* empiezan una frase nueva, con coma; *that's why* va sin coma: *That's why many people ignore it.*"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«For buy», «for to buy»",
+					"text": "Para decir **para qué** con un verbo, di *to buy* o *in order to buy*: *I went to the store to buy milk.* Con un sustantivo sí vale *for*: *I went to the store for milk.* Y para «para no…» el *not* va antes de *to*: *so as not to* o *in order not to* (no *to not*)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I went to the bank",
+						"options": [
+							"to get",
+							"for get",
+							"for getting"
+						],
+						"after": "some cash.",
+						"answer": "to get"
+					},
+					{
+						"before": "She whispered",
+						"options": [
+							"so as not to",
+							"in order to",
+							"so that"
+						],
+						"after": "wake the baby.",
+						"answer": "so as not to"
+					},
+					{
+						"before": "He saves money",
+						"options": [
+							"so that",
+							"to",
+							"for"
+						],
+						"after": "he can buy a bike.",
+						"answer": "so that"
+					},
+					{
+						"before": "The road was closed.",
+						"options": [
+							"Therefore,",
+							"In order to",
+							"So that"
+						],
+						"after": "we took Mill Street.",
+						"answer": "Therefore,"
+					},
+					{
+						"before": "We left early",
+						"options": [
+							"in order to",
+							"for to",
+							"so"
+						],
+						"after": "catch the first bus.",
+						"answer": "in order to"
+					},
+					{
+						"before": "I need a ladder",
+						"options": [
+							"to reach",
+							"so reach",
+							"that reach"
+						],
+						"after": "the roof.",
+						"answer": "to reach"
+					}
+				]
+			},
+			"fact": "Al hablar, casi todos dicen solo *to*: *I came to help*. *In order to* es más formal y se oye en cartas y noticias."
+		},
+		{
+			"heading": "In my opinion, I see your point, but…",
+			"subheading": "Dar tu opinión y responder con cortesía: estar de acuerdo, discrepar y dudar",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Opinions",
+					"head": [
+						{
+							"text": "para…"
+						},
+						{
+							"text": "di…"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"dar tu opinión",
+							"**In my opinion,** it is a good idea. / **I'd say** it is too expensive.",
+							"En mi opinión… / Yo diría…"
+						],
+						[
+							"dar tu opinión personal",
+							"**Personally,** I think it is too much. / **As far as I'm concerned,** …",
+							"Personalmente… / Por lo que a mí respecta…"
+						],
+						[
+							"reconocer y discrepar",
+							"**I see your point, but** I disagree.",
+							"Entiendo tu punto, pero no estoy de acuerdo."
+						],
+						[
+							"dudar",
+							"**I'm not sure about that.**",
+							"No estoy seguro de eso."
+						]
+					],
+					"note": "Después de *I see your point,* siempre hay un *but*: así reconoces lo que dijo la otra persona antes de discrepar."
+				},
+				{
+					"kind": "slots",
+					"title": "The pattern",
+					"head": [
+						"frase",
+						"preposición",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I agree"
+								},
+								{
+									"de": "with"
+								},
+								{
+									"de": "you."
+								}
+							],
+							"en": "Estoy de acuerdo contigo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Are you in favor"
+								},
+								{
+									"de": "of"
+								},
+								{
+									"de": "the plan?"
+								}
+							],
+							"en": "¿Estás a favor del plan?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I'm"
+								},
+								{
+									"de": "against"
+								},
+								{
+									"de": "it."
+								}
+							],
+							"en": "Estoy en contra."
+						},
+						{
+							"cells": [
+								{
+									"de": "I'm not sure"
+								},
+								{
+									"de": "about"
+								},
+								{
+									"de": "that."
+								}
+							],
+							"en": "No estoy seguro de eso."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Agree, disagree",
+					"rows": [
+						{
+							"a": "**I agree.** / **I totally agree.** / **Exactly!**",
+							"b": "estoy de acuerdo"
+						},
+						{
+							"a": "**I see your point, but…** / **I'm afraid I disagree.**",
+							"b": "entiendo pero discrepo"
+						},
+						{
+							"a": "**Let's agree to disagree.**",
+							"b": "cada uno mantiene su opinión"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I am agree»",
+					"text": "*Agree* es un verbo: se dice *I agree*, no *I am agree*. Para «en mi opinión» se dice *in my opinion*, con coma y la frase completa después: no *on my opinion* ni *in my opinion of*. Y recuerda: *in favor of* y *against* van con un sustantivo o con -ing: *I'm in favor of recycling.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"In my opinion,",
+							"At my opinion,",
+							"For my opinion,"
+						],
+						"after": "ten cents is nothing.",
+						"answer": "In my opinion,"
+					},
+					{
+						"before": "I",
+						"options": [
+							"agree",
+							"am agree",
+							"am agreeing"
+						],
+						"after": "with you. You are right.",
+						"answer": "agree"
+					},
+					{
+						"before": "I see your point,",
+						"options": [
+							"but",
+							"so",
+							"because"
+						],
+						"after": "I disagree.",
+						"answer": "but"
+					},
+					{
+						"before": "Are you in favor",
+						"options": [
+							"of",
+							"for",
+							"with"
+						],
+						"after": "the plan?",
+						"answer": "of"
+					},
+					{
+						"before": "I'm",
+						"options": [
+							"against",
+							"opposite",
+							"contrary"
+						],
+						"after": "the plan. It costs too much.",
+						"answer": "against"
+					},
+					{
+						"before": "Personally, I",
+						"options": [
+							"think",
+							"thinks",
+							"to think"
+						],
+						"after": "it is a good idea.",
+						"answer": "think"
+					}
+				]
+			},
+			"fact": "En Estados Unidos, discrepar con cortesía es una costumbre: *I see your point, but…* y *I'm not sure about that* suenan amables. Un simple *No* puede parecer seco."
+		}
+	],
+	"document": {
+		"photo": "b2en32_bottles_doc",
+		"caption": "A receipt from a bottle return center",
+		"intro": "Un recibo de un centro de devolución de botellas y latas: cuánto se devolvió y cuánto se pagó. El centro, la calle y las cifras son inventados. Cada envase vale diez centavos de depósito.",
+		"fact": "El depósito no es un impuesto: es dinero tuyo que recuperas al devolver el envase. Por eso el recibo dice *refund* («reembolso»).",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the receipt",
+				"instruction": "Lee el recibo y escribe lo que falta. Copia las cifras como están en el recibo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The customer returned",
+						"after": "aluminum cans.",
+						"answer": "50"
+					},
+					{
+						"before": "The customer returned",
+						"after": "glass bottles.",
+						"answer": "24"
+					},
+					{
+						"before": "The customer returned",
+						"after": "plastic bottles.",
+						"answer": "18"
+					},
+					{
+						"before": "The refund total is $",
+						"after": ".",
+						"answer": "9.20"
+					},
+					{
+						"before": "The center is open until",
+						"after": "p.m.",
+						"answer": "6"
+					}
+				]
+			},
+			{
+				"title": "What does the receipt say?",
+				"instruction": "Rodea lo que dice el recibo.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The deposit per container is",
+						"options": [
+							"ten cents",
+							"one dollar"
+						],
+						"after": ".",
+						"answer": "ten cents"
+					},
+					{
+						"before": "The center is on",
+						"options": [
+							"River Street",
+							"Main Street"
+						],
+						"after": "in Portland.",
+						"answer": "River Street"
+					},
+					{
+						"before": "The customer was paid in",
+						"options": [
+							"cash",
+							"a card"
+						],
+						"after": ".",
+						"answer": "cash"
+					},
+					{
+						"before": "The customer returned the most",
+						"options": [
+							"cans",
+							"glass bottles"
+						],
+						"after": ".",
+						"answer": "cans"
+					},
+					{
+						"before": "The center is open",
+						"options": [
+							"Monday to Saturday",
+							"every day"
+						],
+						"after": ".",
+						"answer": "Monday to Saturday"
+					},
+					{
+						"before": "The receipt number is",
+						"options": [
+							"04711",
+							"10420"
+						],
+						"after": ".",
+						"answer": "04711"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I went to the store",
+					"options": [
+						"to buy",
+						"for buy",
+						"for buying"
+					],
+					"after": "milk.",
+					"answer": "to buy"
+				},
+				{
+					"before": "She set the alarm",
+					"options": [
+						"in order to",
+						"in order not to",
+						"so that"
+					],
+					"after": "wake up early.",
+					"answer": "in order to"
+				},
+				{
+					"before": "We left early",
+					"options": [
+						"so as not to",
+						"in order to",
+						"so that"
+					],
+					"after": "miss the train.",
+					"answer": "so as not to"
+				},
+				{
+					"before": "He saves money",
+					"options": [
+						"so that",
+						"in order to",
+						"for"
+					],
+					"after": "he can buy a bike.",
+					"answer": "so that"
+				},
+				{
+					"before": "Litter was a big problem.",
+					"options": [
+						"Therefore,",
+						"So as to",
+						"In order"
+					],
+					"after": "Oregon passed the bottle bill.",
+					"answer": "Therefore,"
+				},
+				{
+					"before": "The bridge is closed,",
+					"options": [
+						"so",
+						"in order to",
+						"so as not to"
+					],
+					"after": "we use Mill Street.",
+					"answer": "so"
+				},
+				{
+					"before": "She took a bag",
+					"options": [
+						"in order not to",
+						"in order to",
+						"for"
+					],
+					"after": "forget the cans.",
+					"answer": "in order not to"
+				},
+				{
+					"before": "She missed the bus.",
+					"options": [
+						"That's why",
+						"In order to",
+						"So that"
+					],
+					"after": "she was late.",
+					"answer": "That's why"
+				}
+			]
+		},
+		{
+			"title": "Purpose or result?",
+			"instruction": "Escribe cada expresión en su columna.",
+			"kind": "sort",
+			"columns": [
+				"para qué (propósito)",
+				"por eso (resultado)"
+			],
+			"words": [
+				"so that",
+				"therefore",
+				"to + verb",
+				"in order to",
+				"that's why",
+				"as a result",
+				"in order not to",
+				"so as not to"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				0,
+				1,
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"title": "Opinions",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"As far as I'm concerned,",
+						"As far I concern,",
+						"As far as me,"
+					],
+					"after": "the plan is fair.",
+					"answer": "As far as I'm concerned,"
+				},
+				{
+					"before": "Do you agree",
+					"options": [
+						"with",
+						"in",
+						"at"
+					],
+					"after": "the mayor?",
+					"answer": "with"
+				},
+				{
+					"before": "«It is cheap.» «I see your point,",
+					"options": [
+						"but",
+						"so",
+						"or"
+					],
+					"after": "it is not good.»",
+					"answer": "but"
+				},
+				{
+					"before": "We are in favor",
+					"options": [
+						"of",
+						"for",
+						"with"
+					],
+					"after": "building a park.",
+					"answer": "of"
+				},
+				{
+					"before": "She is",
+					"options": [
+						"against",
+						"opposite",
+						"contrary"
+					],
+					"after": "the new road.",
+					"answer": "against"
+				},
+				{
+					"before": "«I think it is too expensive.» «I'm not",
+					"options": [
+						"sure",
+						"agree",
+						"think"
+					],
+					"after": "about that.»",
+					"answer": "sure"
+				},
+				{
+					"before": "«I think the deposit is too small.» «I'm afraid I",
+					"options": [
+						"disagree",
+						"am disagree",
+						"disagreeing"
+					],
+					"after": ".»",
+					"answer": "disagree"
+				},
+				{
+					"before": "We can't decide. Let's agree to",
+					"options": [
+						"disagree",
+						"disagrees",
+						"disagreeing"
+					],
+					"after": ".",
+					"answer": "disagree"
+				}
+			]
+		},
+		{
+			"title": "Join the sentences",
+			"instruction": "Une las frases con lo que dice el paréntesis.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She whispered. She did not want to wake the baby. (so as not to)",
+					"answer": "She whispered so as not to wake the baby."
+				},
+				{
+					"prompt": "He left early. He wanted to catch the bus. (in order to)",
+					"answer": "He left early in order to catch the bus."
+				},
+				{
+					"prompt": "Ana saves cans. She can pay for a trip. (so that)",
+					"answer": "Ana saves cans so that she can pay for a trip."
+				},
+				{
+					"prompt": "Gas got expensive. More people took the bus. (Therefore)",
+					"answer": "Gas got expensive. Therefore, more people took the bus."
+				},
+				{
+					"prompt": "I closed the door softly. I did not want to wake my roommate. (in order not to)",
+					"answer": "I closed the door softly in order not to wake my roommate."
+				},
+				{
+					"prompt": "The bridge was closed. We took Mill Street. (As a result)",
+					"answer": "The bridge was closed. As a result, we took Mill Street."
+				},
+				{
+					"prompt": "They use machines. They want to count the cans fast. (to)",
+					"answer": "They use machines to count the cans fast."
+				},
+				{
+					"prompt": "I think ten cents is too little. (Empieza con In my opinion)",
+					"answer": "In my opinion, ten cents is too little."
+				}
+			]
+		},
+		{
+			"title": "The evening news",
+			"instruction": "Escucha la grabación de las noticias de las ocho: son otras personas (Carol Hayes y Jim Ortiz, no las de este libro). Escribe con letras la palabra o el número que falta (por ejemplo: *twelve*, no 12). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The old bridge on River Road is closed for ___ weeks.",
+					"answer": "three"
+				},
+				{
+					"prompt": "Drivers should use ___ Street.",
+					"answer": "Mill"
+				},
+				{
+					"prompt": "The lost dog is called ___.",
+					"answer": "Bella"
+				},
+				{
+					"prompt": "The dog was found after ___ days.",
+					"answer": "five"
+				},
+				{
+					"prompt": "The high school soccer team won the final ___ to 1.",
+					"answer": "two"
+				},
+				{
+					"prompt": "The parade is on ___.",
+					"answer": "Saturday"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Why?",
+			"instruction": "Une cada pregunta con la respuesta que dice para qué.",
+			"kind": "match",
+			"left": [
+				"Why did you go to the bank?",
+				"Why did he take a bag?",
+				"Why does she save money?",
+				"Why do they sort the bottles?",
+				"Why did we leave early?",
+				"Why do you ride a bike to work?"
+			],
+			"right": [
+				"So as not to miss the train.",
+				"To get some cash.",
+				"So that she can travel.",
+				"In order to recycle them.",
+				"So as not to waste fuel.",
+				"In order to carry the bottles."
+			],
+			"answers": [
+				1,
+				5,
+				2,
+				3,
+				0,
+				4
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I went to the store for buy milk.",
+					"answer": "I went to the store to buy milk."
+				},
+				{
+					"prompt": "He took a bag in order carry the bottles.",
+					"answer": "He took a bag in order to carry the bottles."
+				},
+				{
+					"prompt": "I am agree with you.",
+					"answer": "I agree with you."
+				},
+				{
+					"prompt": "In my opinion of ten cents is nothing.",
+					"answer": "In my opinion, ten cents is nothing."
+				},
+				{
+					"prompt": "I'm not in favor to the plan.",
+					"answer": "I'm not in favor of the plan."
+				},
+				{
+					"prompt": "She saves money so that she can to travel.",
+					"answer": "She saves money so that she can travel."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Laws and habits · leyes y costumbres",
+				"items": [
+					{
+						"de": "ban",
+						"en": "prohibir",
+						"eg": "The city will *ban* plastic bags."
+					},
+					{
+						"de": "penalty",
+						"en": "multa, sanción",
+						"eg": "The *penalty* for littering is $50."
+					},
+					{
+						"de": "regulation",
+						"en": "norma",
+						"eg": "There is a new *regulation* for stores."
+					},
+					{
+						"de": "enforce",
+						"en": "hacer cumplir",
+						"eg": "It is hard to *enforce* a rule nobody likes."
+					},
+					{
+						"de": "adopt",
+						"en": "adoptar",
+						"eg": "Many states *adopted* the idea."
+					},
+					{
+						"de": "introduce",
+						"en": "introducir",
+						"eg": "Oregon *introduced* the first bottle bill."
+					},
+					{
+						"de": "incentive",
+						"en": "incentivo",
+						"eg": "A deposit is an *incentive* to bring bottles back."
+					},
+					{
+						"de": "effort",
+						"en": "esfuerzo",
+						"eg": "It takes a little *effort* to carry fifty cans."
+					}
+				]
+			},
+			{
+				"title": "Opinions · opiniones",
+				"items": [
+					{
+						"de": "frankly",
+						"en": "francamente",
+						"eg": "*Frankly*, ten cents is not much."
+					},
+					{
+						"de": "maintain",
+						"en": "sostener, afirmar",
+						"eg": "Some people *maintain* that the deposit is too high."
+					},
+					{
+						"de": "concede",
+						"en": "reconocer, conceder",
+						"eg": "I *concede* that ten cents is not much."
+					},
+					{
+						"de": "reject",
+						"en": "rechazar",
+						"eg": "The voters *rejected* the plan."
+					},
+					{
+						"de": "debate",
+						"en": "debate",
+						"eg": "There was a long *debate* in the town hall."
+					},
+					{
+						"de": "belief",
+						"en": "creencia",
+						"eg": "It is my *belief* that people can change."
+					},
+					{
+						"de": "attitude",
+						"en": "actitud",
+						"eg": "He has a good *attitude* about recycling."
+					},
+					{
+						"de": "skeptical",
+						"en": "escéptico",
+						"eg": "Tom is *skeptical* about the deposit."
+					}
+				]
+			},
+			{
+				"title": "Cause and effect · causa y efecto",
+				"items": [
+					{
+						"de": "consequence",
+						"en": "consecuencia",
+						"eg": "Litter was a *consequence* of cheap bottles."
+					},
+					{
+						"de": "effect",
+						"en": "efecto",
+						"eg": "The law had a big *effect*."
+					},
+					{
+						"de": "impact",
+						"en": "impacto",
+						"eg": "Cars have an *impact* on the air."
+					},
+					{
+						"de": "goal",
+						"en": "meta",
+						"eg": "The *goal* is cleaner streets."
+					},
+					{
+						"de": "increase",
+						"en": "aumentar",
+						"eg": "Recycling *increased* after 1971."
+					},
+					{
+						"de": "decrease",
+						"en": "disminuir",
+						"eg": "Litter *decreased* a lot."
+					},
+					{
+						"de": "catch on",
+						"en": "ponerse de moda, extenderse",
+						"eg": "The idea *caught on* in other states."
+					},
+					{
+						"de": "such as",
+						"en": "como, tal como",
+						"eg": "Many things, *such as* cans and bottles, get recycled."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: ban · penalty · enforce · incentive · effort · maintain.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The city decided to",
+					"after": "plastic bags in all stores.",
+					"answer": "ban"
+				},
+				{
+					"before": "If you throw litter on the street, the",
+					"after": "is $50.",
+					"answer": "penalty"
+				},
+				{
+					"before": "It is hard to",
+					"after": "the rule when nobody watches.",
+					"answer": "enforce"
+				},
+				{
+					"before": "A deposit is an",
+					"after": "to bring the bottles back.",
+					"answer": "incentive"
+				},
+				{
+					"before": "It takes a lot of",
+					"after": "to carry fifty bottles.",
+					"answer": "effort"
+				},
+				{
+					"before": "Some people",
+					"after": "that the deposit is too high.",
+					"answer": "maintain"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4: preguntas contadas, verbos como *refuse*, la pasiva, *have something done*, lo que habría pasado, los arrepentimientos y las deducciones.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where is the station?» → He asked me where the station ___.",
+					"answer": "was"
+				},
+				{
+					"prompt": "She refused ___ the money. (take)",
+					"answer": "to take"
+				},
+				{
+					"prompt": "The bridge ___ built in 1930.",
+					"answer": "was"
+				},
+				{
+					"prompt": "I need to have my eyes ___. (test)",
+					"answer": "tested"
+				},
+				{
+					"prompt": "If I had seen him, I would ___ said hello.",
+					"answer": "have"
+				},
+				{
+					"prompt": "I wish I ___ listened to you.",
+					"answer": "had"
+				},
+				{
+					"prompt": "I'm sure he ___ have taken my bag. It is gone!",
+					"answer": "must"
+				},
+				{
+					"prompt": "Tom, ___ talks a lot, is my neighbor.",
+					"answer": "who"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My opinion",
+			"intro": "Lee la opinión de Ana y escribe cinco frases con tu propia opinión sobre algo que se paga o se cobra (una bolsa, un depósito, un impuesto). Usa *in my opinion*, *I see your point, but* y *in order to*.",
+			"model": {
+				"by": "Ana, about the bottle deposit",
+				"de": "In my opinion, a bottle deposit is a good idea.\nI agree with the supporters: a small price can change a big habit.\nI see your point, but ten cents is not much for some people.\nI am in favor of keeping it, in order to keep the streets clean.\nTherefore, I take my bottles back.",
+				"en": "En mi opinión, un depósito por las botellas es una buena idea. Estoy de acuerdo con quienes la apoyan: un precio pequeño puede cambiar un gran hábito. Entiendo tu punto, pero diez centavos no es mucho para algunas personas. Estoy a favor de mantenerlo, para mantener limpias las calles. Por eso yo llevo mis botellas de vuelta."
+			},
+			"task": {
+				"title": "Your opinion",
+				"instruction": "Cinco frases con tu opinión.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In my opinion,",
+						"after": ""
+					},
+					{
+						"before": "I agree with",
+						"after": ""
+					},
+					{
+						"before": "I see your point, but",
+						"after": ""
+					},
+					{
+						"before": "I am in favor of",
+						"after": ""
+					},
+					{
+						"before": "Therefore,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "In my opinion, a plastic bag fee is a good idea. I agree with the stores: bags cost money. I see your point, but some people forget their bags. I am in favor of charging five cents, in order to reduce waste. Therefore, I bring my own bag."
+			},
+			"checklist": [
+				"*in my opinion* lleva coma, y después va una frase completa",
+				"*agree with* y *in favor of*: no digas *I am agree*",
+				"*to* o *in order to* + verbo base para decir para qué"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir para qué hago algo: to, in order to, so as not to",
+		"Puedo decir el resultado de algo con therefore y as a result",
+		"Puedo dar mi opinión y responder con I see your point, but",
+		"Puedo hablar de reciclaje y de moverme por una ciudad de bicicletas"
+	]
+}

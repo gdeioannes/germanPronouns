@@ -2383,12 +2383,6 @@ export const FR: Record<string, string> = {
 		"Attendre Suivant après une faute d'orthographe",
 	"When an answer counts as right but a letter was off, like a missing umlaut, the note about it stays until you press Next or Enter. Off by default: the exercise moves on by itself.":
 		"Quand une réponse est acceptée mais qu'une lettre n'était pas juste, comme un umlaut oublié, la remarque reste jusqu'à ce que vous appuyiez sur Suivant ou Entrée. Désactivé par défaut : l'exercice passe tout seul à la suite.",
-	"Take your time with mistakes":
-		"Prenez le temps de comprendre vos erreurs",
-	"After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.":
-		"Après une mauvaise réponse, l'exercice attend désormais pour que vous puissiez lire pourquoi. Vous préférez continuer sans pause ? Vous pouvez changer cela dans les Paramètres.",
-	"Open Settings":
-		"Ouvrir les Paramètres",
 	"Got it":
 		"Compris",
 	// ── Pins ─────────────────────────────────────────────────
@@ -3058,6 +3052,16 @@ export const FR: Record<string, string> = {
 		"Le papier et l'appli vont ensemble",
 	"The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:":
 		"Le livre est complet sur papier. Mais chaque page porte un court code (comme {code}) et chaque chapitre un code QR. Ils ouvrent la même page dans l'appli gratuite, où vous pouvez :",
+	"Try chapter 1 in the app":
+		"Essayer le chapitre 1 dans l'appli",
+	"Read it in the book. Hear it, speak it and check it in the free app.":
+		"Lisez dans le livre. Écoutez, parlez et vérifiez dans l'appli gratuite.",
+	"Read it.":
+		"Lire.",
+	"Speak it.":
+		"Parler.",
+	"Say it out loud: repeat after the voice, then talk about the chapter with your own AI.":
+		"Dites-le à voix haute : répétez après la voix, puis parlez du chapitre avec votre propre IA.",
 	"Hear it.":
 		"Écouter.",
 	"The story of every chapter, read aloud by German voices.":

@@ -8,7 +8,7 @@ for (const q of all) {
 	console.log(h.intro);
 	for (const t of h.tips) console.log('-', t.title, '|', t.text, '|', t.examples.map((e) => `${e.de} (${e.en})`).join('; '), '|', t.check ? `${t.check.q} → ${t.check.options.join('/')}` : '');
 	if (h.mistakes) console.log('M', h.mistakes.map((x) => `${x.wrong}→${x.right}`).join('; '));
-	for (const s of q.sentences ?? []) console.log(`${s.sentence} [${s.acceptedAnswers.join(' / ')}|${s.options.join(',')}] ${s.english}`);
+	for (const s of q.sentences ?? []) console.log(`${s.sentence} [${s.acceptedAnswers.join(' / ')}|${s.tiles ? 'TILES ' + s.tiles.join(',') : s.options.join(',')}] ${s.english}`);
 	if (q.passage && !q.inlineTemplate) console.log(q.passage);
 	if (q.inlineTemplate) console.log(q.inlineTemplate.replace(/\{\{(\d+)\}\}/g, (_, n) => { const b = q.inlineBlanks[n]; return `[${b.answer}|${b.cue}|${b.options}]`; }));
 	for (const x of q.questions ?? []) console.log('?', x.question, '|', x.options.map((o, i) => (i === x.correctIndex ? '*' : '') + o).join(' | '));

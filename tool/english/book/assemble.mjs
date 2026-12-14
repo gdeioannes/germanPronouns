@@ -17,7 +17,7 @@ const root = fileURLToPath(new URL('../../..', import.meta.url));
 const COURSE = 'en_cert_a1';
 const stem = process.argv[2];
 const check = process.argv.includes('--check');
-if (!/^a[12]_[12]$/.test(stem ?? '')) throw new Error('usage: assemble.mjs a1_1 [--check]');
+if (!/^[ab][12]_[12]$/.test(stem ?? '')) throw new Error('usage: assemble.mjs a1_1 [--check]');
 const dir = `${root}tool/english/book/${stem}/`;
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 

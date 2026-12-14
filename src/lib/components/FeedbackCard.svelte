@@ -252,7 +252,7 @@
 		     recordings and the answer check are. -->
 		<a class="promo" href={c.href} onclick={() => feedback.bridgeClicked()}>
 			<span class="promo-body">
-				<span class="promo-k">{t('This book continues in the app')}</span>
+				<span class="promo-k">{t('Read it.')} {t('Hear it.')} {t('Speak it.')} {t('Check it.')}</span>
 				<strong class="promo-hook" lang="de">{c.title}</strong>
 				<span class="promo-line">{t('Chapter 1 is ready: hear its dialogues, check your answers and practise its words. Free, no account.')}</span>
 				<span class="promo-btn">{t('Open chapter 1')} <Icon name="arrowRight" size="1em" /></span>

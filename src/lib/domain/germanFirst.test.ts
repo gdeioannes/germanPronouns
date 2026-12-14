@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { hidesEnglish } from './germanFirst';
+import { hidesEnglish, courseOfQuiz } from './germanFirst';
 import bundle from '../../../assets/content/courses/de_cert_a1.json';
 import type { Quiz } from '$lib/content/types';
 
@@ -16,6 +16,11 @@ describe('hidesEnglish', () => {
 		expect(hidesEnglish(undefined)).toBe(false);
 		expect(hidesEnglish(null)).toBe(false);
 		expect(hidesEnglish('')).toBe(false);
+	});
+	it('never hides in the English course: its Spanish stays beside every line', () => {
+		for (const level of ['A1.1', 'B1.1', 'B1.2']) expect(hidesEnglish(level, 'en_cert_a1')).toBe(false);
+		expect(hidesEnglish('B1.1', courseOfQuiz('en_b1_1_wish'))).toBe(false);
+		expect(hidesEnglish('B1.1', courseOfQuiz('quest_b1_1_konjunktiv'))).toBe(true);
 	});
 });
 

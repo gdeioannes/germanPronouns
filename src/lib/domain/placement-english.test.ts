@@ -8,7 +8,7 @@ import bankJson from '$content/wordcheck/en.json';
 import { bankLevels, buildScreen, checkResult, nextLevel, FAKES_PER_SCREEN, REAL_PER_SCREEN, type CheckScreen, type WordCheckBank } from './wordCheck';
 import { buildPlacementBank, grammarLevel, nextGrammarLevel, GRAMMAR_ITEMS, type GrammarAnswer } from './placement';
 
-const LEVELS = ['A1.1', 'A1.2', 'A2.1', 'A2.2'];
+const LEVELS = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2'];
 const words = bankJson as unknown as WordCheckBank;
 /** Every word the English course uses, lower case. */
 const courseWords = new Set(readFileSync('assets/content/courses/en_cert_a1.json', 'utf8').toLowerCase().match(/[a-z]+/g));
@@ -34,8 +34,9 @@ describe('the English word bank', () => {
 	});
 
 	it('has enough made-up words, all different and none of them a word the course uses', () => {
-		const fakes = words.fakes.a;
-		expect(fakes.length).toBeGreaterThanOrEqual(LEVELS.length * FAKES_PER_SCREEN);
+		// One tier per band (a for A1–A2, b for B1): each must fill a screen for every level of its band.
+		for (const [tier, band] of [['a', 'A'], ['b', 'B']] as const) expect(words.fakes[tier].length, tier).toBeGreaterThanOrEqual(LEVELS.filter((l) => l[0] === band).length * FAKES_PER_SCREEN);
+		const fakes = [...words.fakes.a, ...words.fakes.b];
 		expect(new Set(fakes).size).toBe(fakes.length);
 		for (const f of fakes) expect(courseWords.has(f), f).toBe(false);
 	});
@@ -48,7 +49,7 @@ describe('the English word bank', () => {
 			screen.ticked = screen.items.filter((i) => !i.fake).map((i) => i.de);
 			screens.push(screen);
 		}
-		expect(checkResult(LEVELS, screens).level).toBe('A2.2');
+		expect(checkResult(LEVELS, screens).level).toBe('B1.2');
 	});
 });
 
@@ -65,13 +66,13 @@ describe('the English placement bank', async () => {
 		}
 	});
 
-	it('places on four levels: all right ends at the top, all wrong at the start', () => {
+	it('places on six levels: all right ends at the top, all wrong at the start', () => {
 		const run = (right: boolean) => {
 			const answers: GrammarAnswer[] = [];
 			for (let n = 0; n < GRAMMAR_ITEMS; n++) answers.push({ level: nextGrammarLevel(LEVELS, 'A1.2', answers), right });
 			return grammarLevel(LEVELS, answers);
 		};
-		expect(run(true)).toBe('A2.2');
+		expect(run(true)).toBe('B1.2');
 		expect(run(false)).toBe('A1.1');
 	});
 });

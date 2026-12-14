@@ -11,7 +11,7 @@ export const SITE_NAME = 'Language Quiz';
 export const DEFAULT_IMAGE = `${SITE_URL}/og/default.png`;
 /** The English course's own card (Spanish), for its home and course pages. */
 export const ENGLISH_IMAGE = `${SITE_URL}/og/default-en.png`;
-export const ENGLISH_IMAGE_ALT = 'Language Quiz: aprende inglés gratis, A1 y A2, con audio';
+export const ENGLISH_IMAGE_ALT = 'Language Quiz: aprende inglés gratis, A1 a B1, con audio';
 export const DEFAULT_IMAGE_ALT =
 	'Language Quiz - learn German free, A1 to C2, with audio';
 
@@ -412,7 +412,7 @@ export function courseLd(course: { id: string; name: string; tagline: string }, 
 		name: course.name,
 		description: course.tagline,
 		url: absoluteUrl(`/course/${course.id}`),
-		educationalLevel: lang.limited || course.id.startsWith('en_') ? 'CEFR A1–A2' : 'CEFR A1–C2',
+		educationalLevel: course.id.startsWith('en_') ? 'CEFR A1–B1' : lang.limited ? 'CEFR A1–A2' : 'CEFR A1–C2',
 		inLanguage: lang.current,
 		teaches: learning(course.id).name,
 		isAccessibleForFree: true,

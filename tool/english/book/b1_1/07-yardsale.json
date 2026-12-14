@@ -1,0 +1,1526 @@
+{
+	"id": "yardsale",
+	"n": 7,
+	"title": "Plenty of bargains",
+	"subtitle": "Few, a few, little, a little, plenty of, hardly any, both, either, neither, none; y so tired / such a long day",
+	"world": "The 127 Yard Sale, Tennessee",
+	"accent": "sage",
+	"quiz": "en_b1_1_quantifiers",
+	"listenQuiz": "en_b1_1_listen_delay",
+	"speakQuiz": "en_b1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Yard sale and farm things",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_yard_sale",
+				"for": "The 127 Yard Sale",
+				"note": "Lee cómo nació la venta y contesta preguntas, también entre líneas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_quantifiers",
+				"for": "Few, little, plenty of, both, neither",
+				"note": "Elige o completa con *few*, *a few*, *little*, *plenty of*, *both*, *neither*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_so_such",
+				"for": "So and such",
+				"note": "Elige *so* o *such* y completa la consecuencia."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_delay",
+				"for": "A delayed flight",
+				"note": "Escucha a Carla y Tom esperar un vuelo retrasado, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_quantifiers",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases con cuantificadores."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_so_such",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases con *so* y *such*."
+			},
+			{
+				"quiz": "en_b1_1_listen_delay",
+				"for": "A delayed flight",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una venta de garaje y para las cosas viejas del campo. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "At the yard sale · en la venta de garaje",
+				"items": [
+					{
+						"de": "oil lamp",
+						"en": "lámpara de aceite",
+						"image": "cpd_petroleumlampe"
+					},
+					{
+						"de": "rocking horse",
+						"en": "caballito mecedor",
+						"image": "cpd_schaukelpferd"
+					},
+					{
+						"de": "grandfather clock",
+						"en": "reloj de pie",
+						"image": "cpd_standuhr"
+					},
+					{
+						"de": "phonograph",
+						"en": "gramófono",
+						"image": "cpd_grammophon"
+					},
+					{
+						"de": "chessboard",
+						"en": "tablero de ajedrez",
+						"image": "cpd_schachbrett"
+					},
+					{
+						"de": "harp",
+						"en": "arpa",
+						"image": "cpd_harfe"
+					},
+					{
+						"de": "birdcage",
+						"en": "jaula",
+						"image": "cpd_vogelkaefig"
+					},
+					{
+						"de": "milk can",
+						"en": "lechera, bidón de leche",
+						"image": "milchkanne"
+					},
+					{
+						"de": "wheelbarrow",
+						"en": "carretilla",
+						"image": "cpd_schubkarre"
+					},
+					{
+						"de": "lawn mower",
+						"en": "cortadora de césped",
+						"image": "rasenmaeher"
+					},
+					{
+						"de": "saw",
+						"en": "serrucho, sierra",
+						"image": "cpd_saege"
+					},
+					{
+						"de": "watering can",
+						"en": "regadera",
+						"image": "cpd_giesskanne"
+					}
+				]
+			},
+			{
+				"title": "Old farm things · cosas del campo",
+				"items": [
+					{
+						"de": "weather vane",
+						"en": "veleta",
+						"image": "cpd_wetterhahn"
+					},
+					{
+						"de": "horseshoe",
+						"en": "herradura",
+						"image": "cpd_hufeisen"
+					},
+					{
+						"de": "wagon wheel",
+						"en": "rueda de carreta",
+						"image": "cpd_wagenrad"
+					},
+					{
+						"de": "butter churn",
+						"en": "mantequera",
+						"image": "cpd_butterfass"
+					},
+					{
+						"de": "hay bale",
+						"en": "paca de heno",
+						"image": "cpd_strohballen"
+					},
+					{
+						"de": "pitchfork",
+						"en": "horquilla",
+						"image": "enb_pitchfork"
+					},
+					{
+						"de": "scarecrow",
+						"en": "espantapájaros",
+						"image": "enb_scarecrow"
+					},
+					{
+						"de": "gadget",
+						"en": "aparato, artilugio",
+						"image": "enb_gadget"
+					}
+				]
+			},
+			{
+				"title": "Buying and selling · comprar y vender",
+				"items": [
+					{
+						"de": "buyer",
+						"en": "comprador"
+					},
+					{
+						"de": "deal",
+						"en": "trato, acuerdo"
+					},
+					{
+						"de": "collector",
+						"en": "coleccionista",
+						"image": "enb_collector"
+					},
+					{
+						"de": "junk",
+						"en": "cosas inservibles, chatarra",
+						"image": "enb_junk"
+					},
+					{
+						"de": "second-hand",
+						"en": "de segunda mano"
+					},
+					{
+						"de": "flea market",
+						"en": "mercado de pulgas"
+					},
+					{
+						"de": "yard sale",
+						"en": "venta de garaje"
+					},
+					{
+						"de": "for sale",
+						"en": "en venta"
+					},
+					{
+						"de": "sold out",
+						"en": "agotado"
+					},
+					{
+						"de": "vintage",
+						"en": "de época, vintage"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "There are a few chairs left.",
+				"en": "Quedan unas cuantas sillas."
+			},
+			{
+				"de": "Few people know this road.",
+				"en": "Muy poca gente conoce este camino."
+			},
+			{
+				"de": "I have a little money.",
+				"en": "Tengo un poco de dinero."
+			},
+			{
+				"de": "We have little time.",
+				"en": "Tenemos muy poco tiempo."
+			},
+			{
+				"de": "There is plenty of food.",
+				"en": "Hay comida de sobra."
+			},
+			{
+				"de": "There are hardly any seats left.",
+				"en": "Casi no quedan asientos."
+			},
+			{
+				"de": "Both quilts are beautiful.",
+				"en": "Las dos colchas son hermosas."
+			},
+			{
+				"de": "You can have either one.",
+				"en": "Puedes llevarte cualquiera de las dos."
+			},
+			{
+				"de": "Neither quilt is expensive.",
+				"en": "Ninguna de las dos colchas es cara."
+			},
+			{
+				"de": "None of the tables is empty.",
+				"en": "Ninguna de las mesas está vacía."
+			},
+			{
+				"de": "It was so cold that we left early.",
+				"en": "Hizo tanto frío que nos fuimos temprano."
+			},
+			{
+				"de": "It was such a long day!",
+				"en": "¡Fue un día tan largo!"
+			}
+		],
+		"more": "More yard-sale words · más palabras de venta de garaje"
+	},
+	"opener": {
+		"photo": "b2en31_yardsale_opener",
+		"caption": "A yard sale on a front lawn: a table and a pile of clothes on a blanket, in front of brick houses.",
+		"questions": [
+			"What is on the blanket?",
+			"What color are the bricks?",
+			"Are there any people near the table?"
+		],
+		"fact": "En Estados Unidos mucha gente vende sus cosas usadas en el jardín de su casa. Se llama «yard sale» o «garage sale».",
+		"en": {
+			"caption": "Una venta de garaje en un jardín: una mesa y un montón de ropa sobre una manta, delante de casas de ladrillo.",
+			"questions": [
+				"¿Qué hay sobre la manta?",
+				"¿De qué color son los ladrillos?",
+				"¿Hay personas cerca de la mesa?"
+			]
+		},
+		"labels": [
+			{
+				"de": "shingles",
+				"x": 10,
+				"y": 25,
+				"en": "tejas de asfalto (del techo)"
+			},
+			{
+				"de": "gable",
+				"x": 36,
+				"y": 34,
+				"en": "hastial, frontón del techo"
+			},
+			{
+				"de": "bricks",
+				"x": 8,
+				"y": 45,
+				"en": "ladrillos"
+			},
+			{
+				"de": "porch",
+				"x": 64,
+				"y": 43,
+				"en": "porche"
+			},
+			{
+				"de": "folding table",
+				"x": 16,
+				"y": 58,
+				"en": "mesa plegable"
+			},
+			{
+				"de": "pile",
+				"x": 30,
+				"y": 83,
+				"en": "montón, pila"
+			},
+			{
+				"de": "lawn",
+				"x": 72,
+				"y": 72,
+				"side": "left",
+				"en": "césped"
+			}
+		]
+	},
+	"reading": {
+		"title": "A lamp or a canoe?",
+		"intro": "Ana y Tom van a la 127 Yard Sale, en Tennessee. *Bills* son «billetes» y *a seller* es «un vendedor». Fíjate en las palabras que dicen cuánto hay: *few, little, plenty of, both, neither*.",
+		"photos": [
+			{
+				"photo": "b2en31_yardsale_read1",
+				"caption": "A two-lane highway with a double yellow line, between trees and fields."
+			},
+			{
+				"photo": "b2en31_yardsale_read2",
+				"caption": "A yard sale on a lawn beside a street, with tables, chairs and a suitcase."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "Look at all these cars! There are so many people on this road."
+			},
+			{
+				"who": "Ana",
+				"de": "It's the 127 Yard Sale. It's such a long sale: about 690 miles."
+			},
+			{
+				"who": "Tom",
+				"de": "Who had the idea?"
+			},
+			{
+				"who": "Ana",
+				"de": "A county leader in Tennessee. It began in 1987. He asked everybody along the road to sell things on the same weekend."
+			},
+			{
+				"who": "Tom",
+				"de": "How long does it last?"
+			},
+			{
+				"who": "Ana",
+				"de": "Four days, every August. Experienced buyers say the best things are gone by ten o'clock."
+			},
+			{
+				"who": "Tom",
+				"de": "It's only nine. There are plenty of tables left."
+			},
+			{
+				"who": "Ana",
+				"de": "Do you have small bills? The sellers are ordinary families, not stores."
+			},
+			{
+				"who": "Tom",
+				"de": "I have only a few small bills, but I have plenty of twenties."
+			},
+			{
+				"who": "Ana",
+				"de": "Then be careful. Early in the morning, sellers have little change."
+			},
+			{
+				"who": "Tom",
+				"de": "Look at this table: quilts, records, tools, dishes."
+			},
+			{
+				"who": "Ana",
+				"de": "Both of these quilts are beautiful, and neither is expensive."
+			},
+			{
+				"who": "Seller",
+				"de": "You can have either one for twenty-five dollars."
+			},
+			{
+				"who": "Ana",
+				"de": "Is it all right to ask for a lower price?"
+			},
+			{
+				"who": "Seller",
+				"de": "Of course. Everybody does it. Fifteen dollars, and it's yours."
+			},
+			{
+				"who": "Tom",
+				"de": "Ana, look! A canoe, only forty dollars!"
+			},
+			{
+				"who": "Ana",
+				"de": "You came here for a lamp, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "I know. I'll buy the lamp too."
+			},
+			{
+				"who": "Ana",
+				"de": "There's an old joke: you leave home to buy a lamp, and you come back with a canoe."
+			},
+			{
+				"who": "Tom",
+				"de": "That's not a joke. That's my plan."
+			}
+		],
+		"en": "Tom: ¡Mira cuántos carros! Hay tanta gente en esta carretera. · Ana: Es la 127 Yard Sale. Es una venta muy larga: unas 690 millas. · Tom: ¿A quién se le ocurrió? · Ana: A un líder de un condado de Tennessee. Empezó en 1987. Pidió a todos los de la carretera que vendieran cosas el mismo fin de semana. · Tom: ¿Cuánto dura? · Ana: Cuatro días, cada agosto. Los compradores con experiencia dicen que lo mejor se acaba antes de las diez. · Tom: Son solo las nueve. Quedan mesas de sobra. · Ana: ¿Tienes billetes pequeños? Los vendedores son familias normales, no tiendas. · Tom: Solo tengo unos pocos billetes pequeños, pero tengo muchos de veinte. · Ana: Entonces ten cuidado. A primera hora, los vendedores tienen poco cambio. · Tom: Mira esta mesa: colchas, discos, herramientas, platos. · Ana: Las dos colchas son hermosas y ninguna es cara. · Vendedora: Puede llevarse cualquiera por veinticinco dólares. · Ana: ¿Está bien pedir un precio más bajo? · Vendedora: Claro. Todos lo hacen. Quince dólares y es suya. · Tom: ¡Ana, mira! ¡Una canoa, solo cuarenta dólares! · Ana: Tú viniste por una lámpara, Tom. · Tom: Ya lo sé. También compraré la lámpara. · Ana: Hay un chiste viejo: sales de casa para comprar una lámpara y regresas con una canoa. · Tom: Eso no es un chiste. Es mi plan.",
+		"fact": "La 127 Yard Sale sigue la ruta estadounidense 127 durante unas 690 millas, desde Michigan hasta Alabama. Empezó en 1987 y dura cuatro días cada agosto.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The sale follows a",
+						"options": [
+							"highway",
+							"river"
+						],
+						"after": ".",
+						"answer": "highway"
+					},
+					{
+						"before": "It began in",
+						"options": [
+							"1987",
+							"1957"
+						],
+						"after": ".",
+						"answer": "1987"
+					},
+					{
+						"before": "The best things are gone by",
+						"options": [
+							"ten o'clock",
+							"noon"
+						],
+						"after": ".",
+						"answer": "ten o'clock"
+					},
+					{
+						"before": "Tom has plenty of",
+						"options": [
+							"twenties",
+							"small bills"
+						],
+						"after": ".",
+						"answer": "twenties"
+					},
+					{
+						"before": "The quilts cost",
+						"options": [
+							"twenty-five dollars",
+							"a hundred dollars"
+						],
+						"after": "at first.",
+						"answer": "twenty-five dollars"
+					},
+					{
+						"before": "Tom wants to buy a",
+						"options": [
+							"canoe",
+							"piano"
+						],
+						"after": ".",
+						"answer": "canoe"
+					}
+				]
+			},
+			{
+				"title": "Who said it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Seller.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: Everybody does it?",
+						"answer": "Seller"
+					},
+					{
+						"prompt": "Who says: I have only a few small bills?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: Both of these quilts are beautiful?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: That's my plan?",
+						"answer": "Tom"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Few, little, plenty of, both, neither",
+			"subheading": "Cuánto hay de algo: una pequeña a cambia el mensaje",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Contable o incontable",
+					"head": [
+						{
+							"text": "idea"
+						},
+						{
+							"text": "se cuenta (plural)"
+						},
+						{
+							"text": "no se cuenta"
+						}
+					],
+					"rows": [
+						[
+							"**algo** (positivo)",
+							"a few chairs",
+							"a little time"
+						],
+						[
+							"**casi nada** (negativo)",
+							"few chairs",
+							"little time"
+						],
+						[
+							"**de sobra**",
+							"plenty of chairs",
+							"plenty of time"
+						],
+						[
+							"**casi ninguno**",
+							"hardly any chairs",
+							"hardly any time"
+						]
+					],
+					"note": "En español «pocos» sirve para las dos ideas. En inglés con *a* es algo («tengo unos cuantos»); sin *a* es casi nada («casi no tengo»)."
+				},
+				{
+					"kind": "pairs",
+					"title": "Con a y sin a",
+					"rows": [
+						{
+							"a": "I have a few friends here.",
+							"b": "Tengo unos cuantos amigos aquí."
+						},
+						{
+							"a": "I have few friends here.",
+							"b": "Tengo muy pocos amigos aquí."
+						},
+						{
+							"a": "Add a little salt.",
+							"b": "Añade un poco de sal."
+						},
+						{
+							"a": "There is little salt.",
+							"b": "Queda muy poca sal."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Both, either, neither, none",
+					"head": [
+						"palabra",
+						"de cuántos",
+						"ejemplo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Both"
+								},
+								{
+									"de": "dos"
+								},
+								{
+									"de": "Both quilts are beautiful."
+								}
+							],
+							"en": "Las dos colchas son hermosas."
+						},
+						{
+							"cells": [
+								{
+									"de": "Either"
+								},
+								{
+									"de": "dos"
+								},
+								{
+									"de": "You can have either one."
+								}
+							],
+							"en": "Puedes llevarte cualquiera de las dos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Neither"
+								},
+								{
+									"de": "dos"
+								},
+								{
+									"de": "Neither quilt is expensive."
+								}
+							],
+							"en": "Ninguna de las dos colchas es cara."
+						},
+						{
+							"cells": [
+								{
+									"de": "None"
+								},
+								{
+									"de": "tres o más"
+								},
+								{
+									"de": "None of the tables is empty."
+								}
+							],
+							"en": "Ninguna de las mesas está vacía."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "A few no es few",
+					"text": "*A few* suena bien: **I have a few friends here** (no estoy solo). *Few* suena mal: **I have few friends here** (casi no tengo). Con *only*: **only a few**. Y con lo que no se cuenta, **a little** y **little**: nunca *a few milk*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I have",
+						"options": [
+							"a few",
+							"a little"
+						],
+						"after": "friends here, so I'm not alone.",
+						"answer": "a few"
+					},
+					{
+						"before": "There is",
+						"options": [
+							"little",
+							"few"
+						],
+						"after": "milk left. We need more.",
+						"answer": "little"
+					},
+					{
+						"before": "Add",
+						"options": [
+							"a little",
+							"a few"
+						],
+						"after": "salt, and it will be perfect.",
+						"answer": "a little"
+					},
+					{
+						"before": "There is",
+						"options": [
+							"plenty of",
+							"few"
+						],
+						"after": "food for everybody. Have more!",
+						"answer": "plenty of"
+					},
+					{
+						"before": "It's winter, so there are",
+						"options": [
+							"hardly any",
+							"a little"
+						],
+						"after": "tourists here.",
+						"answer": "hardly any"
+					},
+					{
+						"before": "I have two cousins, but",
+						"options": [
+							"neither",
+							"none"
+						],
+						"after": "of them lives in Texas.",
+						"answer": "neither"
+					}
+				]
+			},
+			"fact": "*Plenty of* suena como «plenti of»: la *y* final suena como una *i*."
+		},
+		{
+			"heading": "So and such",
+			"subheading": "Tan y tan: so tired, such a long day",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Cuál se usa",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "va con"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**so**",
+							"adjetivo o adverbio",
+							"I'm **so** tired."
+						],
+						[
+							"**such a**",
+							"adjetivo + nombre singular",
+							"It's **such a** long day."
+						],
+						[
+							"**such**",
+							"adjetivo + nombre plural o que no se cuenta",
+							"They are **such** nice people."
+						],
+						[
+							"**so many / so much**",
+							"muchos / mucho",
+							"There are **so many** cars."
+						]
+					],
+					"note": "En español basta «tan» o «tanto». En inglés hay que fijarse en lo que viene después: un adjetivo solo, *so*; un nombre con adjetivo, *such*; una cantidad, *so many* o *so much*."
+				},
+				{
+					"kind": "slots",
+					"title": "So ... that",
+					"head": [
+						"causa",
+						"resultado"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It was so cold"
+								},
+								{
+									"de": "that we left early."
+								}
+							],
+							"en": "Hacía tanto frío que nos fuimos temprano."
+						},
+						{
+							"cells": [
+								{
+									"de": "It was such a cold day"
+								},
+								{
+									"de": "that we left early."
+								}
+							],
+							"en": "Era un día tan frío que nos fuimos temprano."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Con un nombre, such",
+					"text": "Mal: *It's so long sale*. Bien: **It's such a long sale**. Mal: *such tired*. Bien: **so tired**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I'm",
+						"options": [
+							"so",
+							"such"
+						],
+						"after": "tired.",
+						"answer": "so"
+					},
+					{
+						"before": "It's",
+						"options": [
+							"such a",
+							"so a"
+						],
+						"after": "long day!",
+						"answer": "such a"
+					},
+					{
+						"before": "They are",
+						"options": [
+							"such",
+							"so"
+						],
+						"after": "nice people.",
+						"answer": "such"
+					},
+					{
+						"before": "There are",
+						"options": [
+							"so many",
+							"so much"
+						],
+						"after": "cars on this road.",
+						"answer": "so many"
+					},
+					{
+						"before": "The line was",
+						"options": [
+							"so",
+							"such"
+						],
+						"after": "long that I gave up.",
+						"answer": "so"
+					},
+					{
+						"before": "It was",
+						"options": [
+							"such a",
+							"so"
+						],
+						"after": "good deal that I bought it.",
+						"answer": "such a"
+					}
+				]
+			},
+			"fact": "En la conversación se oye mucho *so* solo: *It's so good!*"
+		}
+	],
+	"document": {
+		"photo": "b2en31_yardsale_doc",
+		"caption": "A yard-sale price list",
+		"intro": "Una lista de precios escrita a mano para una venta de garaje. Los precios son inventados. *Cash* es «dinero en efectivo» y *rain or shine*, «llueva o haga sol».",
+		"tall": true,
+		"fact": "En una venta de garaje casi todo se paga en efectivo y no hay precios fijos: preguntar «¿me lo deja más barato?» es normal.",
+		"tasks": [
+			{
+				"title": "Read the list",
+				"instruction": "Lee la lista y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The oil lamp costs $",
+						"after": ".",
+						"answer": "10"
+					},
+					{
+						"before": "The canoe costs $",
+						"after": ".",
+						"answer": "40"
+					},
+					{
+						"before": "Three records cost $",
+						"after": ".",
+						"answer": "5"
+					},
+					{
+						"before": "The sale starts at",
+						"after": "a.m.",
+						"answer": "8"
+					},
+					{
+						"before": "The sale ends at",
+						"after": "p.m.",
+						"answer": "4"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la lista.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The sale is on",
+						"options": [
+							"Saturday",
+							"Sunday"
+						],
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "The quilt costs",
+						"options": [
+							"$25",
+							"$15"
+						],
+						"after": ".",
+						"answer": "$25"
+					},
+					{
+						"before": "You can pay",
+						"options": [
+							"with cash only",
+							"by check"
+						],
+						"after": ".",
+						"answer": "with cash only"
+					},
+					{
+						"before": "The sellers ask for",
+						"options": [
+							"small bills",
+							"a receipt"
+						],
+						"after": ".",
+						"answer": "small bills"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Few, a few, little, a little",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I have",
+					"options": [
+						"a few",
+						"a little"
+					],
+					"after": "books, so you can borrow one.",
+					"answer": "a few"
+				},
+				{
+					"before": "We have",
+					"options": [
+						"little",
+						"few"
+					],
+					"after": "time, so let's hurry.",
+					"answer": "little"
+				},
+				{
+					"before": "Add",
+					"options": [
+						"a little",
+						"a few"
+					],
+					"after": "sugar to my coffee, please.",
+					"answer": "a little"
+				},
+				{
+					"before": "Very",
+					"options": [
+						"few",
+						"little"
+					],
+					"after": "people came to the party, so it was quiet.",
+					"answer": "few"
+				},
+				{
+					"before": "There is",
+					"options": [
+						"a little",
+						"a few"
+					],
+					"after": "milk in the fridge, enough for breakfast.",
+					"answer": "a little"
+				},
+				{
+					"before": "He has",
+					"options": [
+						"few",
+						"a little"
+					],
+					"after": "friends, so he feels lonely.",
+					"answer": "few"
+				}
+			]
+		},
+		{
+			"title": "Which word?",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: plenty of · hardly any · both · either · neither · none.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "There are",
+					"after": "seats left. We can sit anywhere.",
+					"answer": "plenty of"
+				},
+				{
+					"before": "It's August, so there is",
+					"after": "snow.",
+					"answer": "hardly any"
+				},
+				{
+					"before": "I like",
+					"after": "shirts. I'll take them.",
+					"answer": "both"
+				},
+				{
+					"before": "You can have",
+					"after": "one for five dollars.",
+					"answer": "either"
+				},
+				{
+					"before": "Two roads go to town, but",
+					"after": "of them is open.",
+					"answer": "neither"
+				},
+				{
+					"before": "I have five cousins, but",
+					"after": "of them lives here.",
+					"answer": "none"
+				}
+			]
+		},
+		{
+			"title": "So ... that",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"It was so cold",
+				"The line was so long",
+				"It was such a good deal",
+				"There were so many people",
+				"She was so happy",
+				"It was such a long day"
+			],
+			"right": [
+				"that the water turned to ice.",
+				"that I gave up.",
+				"that I bought two.",
+				"that we could not move.",
+				"that she cried.",
+				"that I fell asleep at dinner."
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "cpd_petroleumlampe",
+					"label": "",
+					"answer": "an oil lamp"
+				},
+				{
+					"image": "cpd_schaukelpferd",
+					"label": "",
+					"answer": "a rocking horse"
+				},
+				{
+					"image": "cpd_standuhr",
+					"label": "",
+					"answer": "a grandfather clock"
+				},
+				{
+					"image": "cpd_grammophon",
+					"label": "",
+					"answer": "a phonograph"
+				},
+				{
+					"image": "cpd_schachbrett",
+					"label": "",
+					"answer": "a chessboard"
+				},
+				{
+					"image": "cpd_harfe",
+					"label": "",
+					"answer": "a harp"
+				}
+			]
+		},
+		{
+			"title": "So or such?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It was",
+					"options": [
+						"such a",
+						"so"
+					],
+					"after": "nice day!",
+					"answer": "such a"
+				},
+				{
+					"before": "The soup is",
+					"options": [
+						"so",
+						"such"
+					],
+					"after": "hot that I can't eat it.",
+					"answer": "so"
+				},
+				{
+					"before": "They are",
+					"options": [
+						"such",
+						"so"
+					],
+					"after": "kind people.",
+					"answer": "such"
+				},
+				{
+					"before": "I have",
+					"options": [
+						"so much",
+						"so many"
+					],
+					"after": "work today.",
+					"answer": "so much"
+				},
+				{
+					"before": "You were",
+					"options": [
+						"so",
+						"such"
+					],
+					"after": "quick!",
+					"answer": "so"
+				},
+				{
+					"before": "That was",
+					"options": [
+						"such a",
+						"so"
+					],
+					"after": "great idea!",
+					"answer": "such a"
+				}
+			]
+		},
+		{
+			"title": "At the gate",
+			"instruction": "Escucha la grabación del código. Es la conversación de Carla y Tom en una puerta de embarque, ahora con otras preguntas. Escribe la palabra que falta (las horas, con letras). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "The flight to Denver now leaves at ___.",
+					"answer": "seven"
+				},
+				{
+					"prompt": "Tom has been waiting since ___ this morning.",
+					"answer": "ten"
+				},
+				{
+					"prompt": "Carla is going to her daughter's ___ tomorrow.",
+					"answer": "graduation"
+				},
+				{
+					"prompt": "There is a bookstore down the ___.",
+					"answer": "hall"
+				},
+				{
+					"prompt": "There are plenty of ___ near the window.",
+					"answer": "outlets"
+				},
+				{
+					"prompt": "Tom offers to buy Carla a ___.",
+					"answer": "coffee"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I have a little friends here, so I'm not alone.",
+					"answer": "I have a few friends here, so I'm not alone."
+				},
+				{
+					"prompt": "It's so long sale.",
+					"answer": "It's such a long sale."
+				},
+				{
+					"prompt": "Neither of my five cousins lives here.",
+					"answer": "None of my five cousins lives here."
+				},
+				{
+					"prompt": "We have a few time, so we can have coffee.",
+					"answer": "We have a little time, so we can have coffee."
+				},
+				{
+					"prompt": "She is such tired.",
+					"answer": "She is so tired."
+				},
+				{
+					"prompt": "It was so a nice day.",
+					"answer": "It was such a nice day."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "haggle",
+						"en": "regatear",
+						"eg": "She *haggled* over the price."
+					},
+					{
+						"de": "bid",
+						"en": "ofrecer, pujar",
+						"eg": "He *bid* ten dollars for the lamp."
+					},
+					{
+						"de": "browse",
+						"en": "mirar sin prisa",
+						"eg": "I'm just *browsing*."
+					},
+					{
+						"de": "tidy up",
+						"en": "ordenar, recoger",
+						"eg": "We *tidied up* the yard."
+					},
+					{
+						"de": "put out",
+						"en": "sacar, poner a la vista",
+						"eg": "They *put out* the tables early."
+					},
+					{
+						"de": "get rid of",
+						"en": "deshacerse de",
+						"eg": "I want to *get rid of* my old things."
+					},
+					{
+						"de": "swap",
+						"en": "cambiar, intercambiar",
+						"eg": "Let us *swap* books."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "worn",
+						"en": "gastado",
+						"eg": "The sofa is old and *worn*."
+					},
+					{
+						"de": "chipped",
+						"en": "descascarado",
+						"eg": "This cup is *chipped*."
+					},
+					{
+						"de": "scratched",
+						"en": "rayado",
+						"eg": "The record is *scratched*."
+					},
+					{
+						"de": "bulky",
+						"en": "voluminoso",
+						"eg": "The chair is too *bulky* for my car."
+					},
+					{
+						"de": "priceless",
+						"en": "que no tiene precio",
+						"eg": "To me, this photo is *priceless*."
+					},
+					{
+						"de": "affordable",
+						"en": "accesible, económico",
+						"eg": "The prices here are *affordable*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "every one",
+						"en": "cada uno, todos",
+						"eg": "I like *every one* of them."
+					},
+					{
+						"de": "several",
+						"en": "varios",
+						"eg": "We stopped at *several* sales."
+					},
+					{
+						"de": "a couple of",
+						"en": "un par de",
+						"eg": "We bought *a couple of* lamps."
+					},
+					{
+						"de": "hardly ever",
+						"en": "casi nunca",
+						"eg": "We *hardly ever* sell anything."
+					},
+					{
+						"de": "nearly",
+						"en": "casi",
+						"eg": "It is *nearly* noon."
+					},
+					{
+						"de": "all kinds of",
+						"en": "toda clase de",
+						"eg": "You can find *all kinds of* things."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: browse · put out · worn · priceless · haggle · several.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "We stopped at",
+					"after": "sales on the way.",
+					"answer": "several"
+				},
+				{
+					"before": "I don't want to buy anything. I'm just",
+					"after": ".",
+					"answer": "browsing"
+				},
+				{
+					"before": "They will",
+					"after": "the tables early.",
+					"answer": "put out"
+				},
+				{
+					"before": "This old sofa is very",
+					"after": ".",
+					"answer": "worn"
+				},
+				{
+					"before": "She likes to",
+					"after": "over every price.",
+					"answer": "haggle"
+				},
+				{
+					"before": "My grandmother's ring is",
+					"after": "to me.",
+					"answer": "priceless"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 6: *have been* + *-ing*, *had* + participio, *used to*, *if* + pasado, *must be* y *said that*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She has lived here ___ ten years. (una duración)",
+					"answer": "for"
+				},
+				{
+					"prompt": "I was late because I ___ missed the bus.",
+					"answer": "had"
+				},
+				{
+					"prompt": "My grandfather ___ to tell us long stories.",
+					"answer": "used"
+				},
+				{
+					"prompt": "If I ___ a boat, I would sail around the world. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "He's ten. He ___ be a doctor! (imposible)",
+					"answer": "can't"
+				},
+				{
+					"prompt": "She said she ___ call me. (will, en pasado)",
+					"answer": "would"
+				},
+				{
+					"prompt": "She ___ me that she was tired. (said / told)",
+					"answer": "told"
+				},
+				{
+					"prompt": "It's cold, ___ it?",
+					"answer": "isn't"
+				}
+			]
+		},
+		"write": {
+			"title": "A note at the table",
+			"intro": "Lee la nota de Ana y escribe cinco frases tuyas sobre cosas que quisieras vender o comprar en una venta de garaje: cuánto hay de cada cosa y cómo es.",
+			"model": {
+				"by": "Ana, on a note at a yard sale",
+				"de": "I have a few books and a little furniture for sale.\nThere are plenty of toys, but hardly any clothes.\nBoth lamps are old, and neither is expensive.\nIt's such a nice day that I don't want to go home.\nCome early, because the best things go so fast!",
+				"en": "Tengo unos cuantos libros y algunos muebles en venta. Hay juguetes de sobra, pero casi no hay ropa. Las dos lámparas son viejas y ninguna es cara. Es un día tan lindo que no quiero irme a casa. ¡Vengan temprano, porque lo mejor se va tan rápido!"
+			},
+			"task": {
+				"title": "Your note",
+				"instruction": "Cinco frases tuyas: qué tienes, cuánto hay de algo y una frase con so o such.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I have a few",
+						"after": ""
+					},
+					{
+						"before": "There is plenty of",
+						"after": ""
+					},
+					{
+						"before": "There are hardly any",
+						"after": ""
+					},
+					{
+						"before": "Both",
+						"after": ""
+					},
+					{
+						"before": "It's such a",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I have a few books for sale. There is plenty of coffee. There are hardly any chairs. Both tables are old. It's such a nice morning that I want to stay."
+			},
+			"checklist": [
+				"*a few* y *few* con nombres que se cuentan; *a little* y *little* con los que no",
+				"*both* y *neither* para dos; *none* para tres o más",
+				"*so* + adjetivo; *such a* + adjetivo + nombre: *so long*, *such a long sale*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta cómo fue una venta de garaje o un mercadillo que conozcas."
+	},
+	"listen": {
+		"intro": "Es la conversación de Carla y Tom en una puerta de embarque. Oirás *hardly any*, *plenty of*, *so* y *such a*. Escúchala una vez entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo decir cuánto hay de algo con *a few*, *a little*, *plenty of* y *hardly any*",
+		"Puedo hablar de dos cosas con *both*, *either* y *neither*",
+		"Puedo dar énfasis con *so* y *such a*",
+		"Puedo entender una lista de precios y un texto sobre una venta de garaje"
+	]
+}

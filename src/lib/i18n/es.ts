@@ -2385,12 +2385,6 @@ export const ES: Record<string, string> = {
 		"Esperar a «Siguiente» tras un fallo de ortografía",
 	"When an answer counts as right but a letter was off, like a missing umlaut, the note about it stays until you press Next or Enter. Off by default: the exercise moves on by itself.":
 		"Cuando una respuesta cuenta como correcta pero falla una letra, como una diéresis olvidada, la nota se queda hasta que pulses «Siguiente» o Intro. Desactivado por defecto: el ejercicio avanza solo.",
-	"Take your time with mistakes":
-		"Tómate tu tiempo con los errores",
-	"After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.":
-		"Después de una respuesta incorrecta, el ejercicio ahora espera para que puedas leer el porqué. ¿Prefieres seguir sin parar? Puedes cambiarlo en Ajustes.",
-	"Open Settings":
-		"Abrir Ajustes",
 	"Got it":
 		"Entendido",
 	// ── Pins ─────────────────────────────────────────────────
@@ -3060,6 +3054,16 @@ export const ES: Record<string, string> = {
 		"El papel y la app funcionan juntos",
 	"The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:":
 		"El libro está completo en papel. Pero cada página lleva un código corto (como {code}) y cada capítulo un código QR. Abren la misma página en la app gratuita, donde puedes:",
+	"Try chapter 1 in the app":
+		"Prueba el capítulo 1 en la app",
+	"Read it in the book. Hear it, speak it and check it in the free app.":
+		"Léelo en el libro. Escúchalo, dilo y compruébalo en la app gratuita.",
+	"Read it.":
+		"Léelo.",
+	"Speak it.":
+		"Dilo.",
+	"Say it out loud: repeat after the voice, then talk about the chapter with your own AI.":
+		"Dilo en voz alta: repite después de la voz y luego habla del capítulo con tu propia IA.",
 	"Hear it.":
 		"Escúchalo.",
 	"The story of every chapter, read aloud by German voices.":

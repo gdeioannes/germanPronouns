@@ -1,7 +1,7 @@
 <script lang="ts">
 	import BookChip from './BookChip.svelte';
 	import { labelGloss } from '$lib/domain/labelGloss';
-	import { hidesEnglish } from '$lib/domain/germanFirst';
+	import { hidesEnglish, courseOfQuiz } from '$lib/domain/germanFirst';
 	import { labelLang, t } from '$lib/i18n/t';
 	import type { QuestionRef } from '$lib/domain/forum';
 	// The fill-in-the-blank engine — most of the course's exercises. Played
@@ -53,7 +53,6 @@
 	import { drawFromShuffleBag } from '$lib/domain/shuffleBag';
 	import { RUN_LENGTH, runPassed, STREAK_LAP_SIZE } from '$lib/domain/progress';
 	import { MIN_SHOW, progress } from '$lib/state/progress.svelte';
-	import { noteHeldMiss } from '$lib/state/sideTip.svelte';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import { announce } from '$lib/a11y.svelte';
 	import { freshen, prefersReducedMotion } from '$lib/motion';
@@ -741,10 +740,7 @@
 		// A miss waits for Next by default, so the why gets read; a spelling
 		// note only if the learner asked for it in Settings.
 		const pause = progress.pauseFor(!correct ? 'wrong' : fixes.length ? 'spelling' : 'right');
-		if (pause === null) {
-			if (!correct) noteHeldMiss();
-			return;
-		}
+		if (pause === null) return;
 		// A spelling note, or a why under a miss, needs reading time of its own.
 		await wait(fixes.length || missWhy ? Math.max(pause * 2, 2500) : pause);
 		if (skip === moveOn) moveOn();
@@ -916,7 +912,7 @@
 			{/if}
 			<p class="prompt-label" lang={labelLang(current.categoryLabel)}>{current.categoryLabel}</p>
 			<!-- The label is German grammar shorthand; A1–A2 get its meaning under it. -->
-			{#if !hidesEnglish(quiz.level) && labelGloss(current.categoryLabel)}
+			{#if !hidesEnglish(quiz.level, courseOfQuiz(quiz.id)) && labelGloss(current.categoryLabel)}
 				<p class="label-gloss">{t(labelGloss(current.categoryLabel)!)}</p>
 			{/if}
 		{/if}

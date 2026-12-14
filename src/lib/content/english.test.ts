@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest';
 import course from '../../../assets/content/courses/en_cert_a1.json';
 import syllabus from '../../../assets/content/syllabus/en_cert_a1.json';
 import { ENGLISH_LEVELS, ENGLISH_TRY } from './englishHome';
+import { buildableFromTiles, tileBank } from '$lib/domain/tiles';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const quizzes = course.quizzes as any[];
@@ -12,7 +13,7 @@ const ids = new Set(quizzes.map((q) => q.id));
 const ARTICLES = ['a', 'an', 'some'];
 
 describe('the English course', () => {
-	it('has four levels of at least 25 exercises, and no repeated id', () => {
+	it('has six levels of at least 25 exercises, and no repeated id', () => {
 		expect(ids.size).toBe(quizzes.length);
 		for (const l of ENGLISH_LEVELS) {
 			const of = quizzes.filter((q) => q.level === l.level);
@@ -55,6 +56,18 @@ describe('the English course', () => {
 				expect(new Set(q.sentences.map((s: { sentence: string }) => s.sentence)).size).toBeGreaterThanOrEqual(12);
 				for (const s of q.sentences) {
 					expect(s.sentence).toContain('____');
+					expect(s.why.length, s.sentence).toBeLessThanOrEqual(180);
+					if (s.tiles) {
+						// A word-order item: built from tiles, which lay every answer and never show one ready-made.
+						expect((s.sentence.match(/_{4,}/g) ?? []).length, s.sentence).toBe(1);
+						expect(s.tiles.length, s.sentence).toBeGreaterThanOrEqual(3);
+						expect(s.tiles.length, s.sentence).toBeLessThanOrEqual(8);
+						expect(new Set(s.tiles.map((t: string) => t.toLowerCase())).size, s.sentence).toBe(s.tiles.length);
+						for (const a of s.acceptedAnswers) expect(buildableFromTiles(a, s.tiles), `${s.sentence}: ${a}`).toBe(true);
+						const offered = tileBank(s).map((t) => t.text);
+						expect(s.acceptedAnswers.some((a: string) => buildableFromTiles(a, offered, true)), s.sentence).toBe(false);
+						continue;
+					}
 					expect(new Set([s.acceptedAnswers[0], ...s.options]).size, s.sentence).toBe(4);
 					for (const a of s.acceptedAnswers) expect(s.options).not.toContain(a);
 					expect(s.why.length, s.sentence).toBeLessThanOrEqual(180);

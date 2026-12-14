@@ -1,0 +1,1685 @@
+{
+	"id": "letters",
+	"n": 6,
+	"title": "So do I",
+	"subtitle": "Contrastes con although, despite y whereas, y coincidir con «yo también»: so do I, neither have I",
+	"world": "A small-town newspaper office in Vermont",
+	"accent": "mustard",
+	"quiz": "en_b1_2_contrast",
+	"listenQuiz": "en_b1_2_listen_town_meeting",
+	"speakQuiz": "en_b1_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Newspaper, votes and a Vermont town",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_letters",
+				"for": "Letters to the editor",
+				"note": "Las mismas tres cartas, con más preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_contrast",
+				"for": "Although, despite, whereas, however",
+				"note": "Elige el conector que encaja."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_so_neither",
+				"for": "So do I, neither have I",
+				"note": "Elige la respuesta de «yo también» o «yo tampoco»."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_write_letter",
+				"for": "A letter to the editor",
+				"note": "Escribe tu propia carta al editor."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_contrast",
+				"for": "Exercises 1, 2 and 4",
+				"note": "Más práctica con los conectores de contraste."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_so_neither",
+				"for": "Exercises 3, 6 and 7",
+				"note": "Más práctica de las respuestas cortas."
+			},
+			{
+				"quiz": "en_b1_2_listen_town_meeting",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una reunión de otro pueblo, con otra Ana, no la de este libro."
+			},
+			{
+				"quiz": "en_b1_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA: da tu opinión y contrasta con although y whereas."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un periódico de pueblo, de votos y opiniones, y de la vida en un pueblo de Vermont. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "At the newspaper · en el periódico",
+				"items": [
+					{
+						"de": "circulation",
+						"en": "tirada, número de ejemplares"
+					},
+					{
+						"de": "classified ad",
+						"en": "anuncio clasificado"
+					},
+					{
+						"de": "article",
+						"en": "artículo de periódico",
+						"image": "bk_artikel"
+					},
+					{
+						"de": "editor",
+						"en": "editor, editora",
+						"image": "enb_editor"
+					},
+					{
+						"de": "weekly",
+						"en": "semanario"
+					},
+					{
+						"de": "subscriber",
+						"en": "suscriptor"
+					},
+					{
+						"de": "front page",
+						"en": "primera plana",
+						"image": "cpd_zeitung"
+					},
+					{
+						"de": "edition",
+						"en": "edición"
+					},
+					{
+						"de": "publish",
+						"en": "publicar"
+					},
+					{
+						"de": "proofread",
+						"en": "revisar un texto"
+					},
+					{
+						"de": "quote",
+						"en": "cita"
+					},
+					{
+						"de": "correction",
+						"en": "corrección, fe de erratas"
+					}
+				]
+			},
+			{
+				"title": "Opinions and decisions · opiniones y decisiones",
+				"items": [
+					{
+						"de": "ballot",
+						"en": "boleta de votación",
+						"image": "cpd_stimmzettel"
+					},
+					{
+						"de": "survey",
+						"en": "encuesta",
+						"image": "bk_umfrage"
+					},
+					{
+						"de": "protest",
+						"en": "protesta",
+						"image": "bk_demonstration"
+					},
+					{
+						"de": "minutes",
+						"en": "acta de una reunión",
+						"image": "bk_protokoll"
+					},
+					{
+						"de": "petition",
+						"en": "petición con firmas",
+						"image": "enb_petition"
+					},
+					{
+						"de": "school board",
+						"en": "junta escolar"
+					},
+					{
+						"de": "budget",
+						"en": "presupuesto"
+					},
+					{
+						"de": "committee",
+						"en": "comité"
+					},
+					{
+						"de": "principal",
+						"en": "director de escuela"
+					},
+					{
+						"de": "taxpayer",
+						"en": "contribuyente"
+					},
+					{
+						"de": "county",
+						"en": "condado"
+					},
+					{
+						"de": "voter",
+						"en": "votante"
+					}
+				]
+			},
+			{
+				"title": "A small town in Vermont · un pueblo de Vermont",
+				"items": [
+					{
+						"de": "chalkboard",
+						"en": "pizarrón de tiza",
+						"image": "cpd_tafel"
+					},
+					{
+						"de": "rubber stamp",
+						"en": "sello de goma",
+						"image": "stempel"
+					},
+					{
+						"de": "covered bridge",
+						"en": "puente cubierto",
+						"image": "enb_covered_bridge"
+					},
+					{
+						"de": "maple syrup",
+						"en": "miel de maple",
+						"image": "enb_maple_syrup"
+					},
+					{
+						"de": "wood stove",
+						"en": "estufa de leña",
+						"image": "enb_wood_stove"
+					},
+					{
+						"de": "town hall",
+						"en": "alcaldía",
+						"image": "enb_town_hall"
+					},
+					{
+						"de": "village green",
+						"en": "plaza del pueblo"
+					},
+					{
+						"de": "columnist",
+						"en": "columnista"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Although it was cold, we went out.",
+				"en": "Aunque hacía frío, salimos."
+			},
+			{
+				"de": "Despite the snow, the bus came.",
+				"en": "A pesar de la nieve, el autobús llegó."
+			},
+			{
+				"de": "He likes tea, whereas I like coffee.",
+				"en": "A él le gusta el té, mientras que a mí el café."
+			},
+			{
+				"de": "It is cheap. However, it is not good.",
+				"en": "Es barato. Sin embargo, no es bueno."
+			},
+			{
+				"de": "I love maple syrup. So do I.",
+				"en": "Me encanta la miel de maple. A mí también."
+			},
+			{
+				"de": "I'm not tired. Neither am I.",
+				"en": "No estoy cansado. Yo tampoco."
+			},
+			{
+				"de": "I haven't voted. Neither have I.",
+				"en": "No he votado. Yo tampoco."
+			},
+			{
+				"de": "She can swim, and so can he.",
+				"en": "Ella sabe nadar, y él también."
+			},
+			{
+				"de": "The editor proofreads every article.",
+				"en": "La editora revisa cada artículo."
+			},
+			{
+				"de": "A petition needs many signatures.",
+				"en": "Una petición necesita muchas firmas."
+			},
+			{
+				"de": "The reporter wrote a long article.",
+				"en": "El reportero escribió un artículo largo."
+			},
+			{
+				"de": "Every voter gets a ballot.",
+				"en": "Cada votante recibe una boleta."
+			}
+		],
+		"more": "Also on the town green · también en la plaza del pueblo"
+	},
+	"opener": {
+		"photo": "b2en32_letters_opener",
+		"caption": "A white church, a big tree, a mowed lawn and benches on the town green of a Vermont village.",
+		"questions": [
+			"Is the church white or red?",
+			"Are there benches on the lawn?",
+			"Are the hills behind the village green or brown?"
+		],
+		"fact": "Muchos pueblos de Vermont tienen una plaza verde (*green*) con una iglesia al lado. Esta foto es de South Royalton, en Vermont. Ahí se leen los avisos y se habla de lo que pasa en el pueblo.",
+		"en": {
+			"caption": "Una iglesia blanca, un árbol grande, un césped cortado y bancas en la plaza de un pueblo de Vermont.",
+			"questions": [
+				"¿La iglesia es blanca o roja?",
+				"¿Hay bancas en el césped?",
+				"¿Las colinas de atrás son verdes o café?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cirrus clouds",
+				"en": "nubes altas y finas",
+				"x": 19,
+				"y": 22
+			},
+			{
+				"de": "ridgeline",
+				"en": "cresta de una montaña",
+				"x": 44,
+				"y": 35
+			},
+			{
+				"de": "conifer",
+				"en": "árbol de hojas en aguja",
+				"x": 5,
+				"y": 35
+			},
+			{
+				"de": "metal roof",
+				"en": "techo de metal",
+				"x": 27,
+				"y": 45
+			},
+			{
+				"de": "utility pole",
+				"en": "poste de luz",
+				"x": 37,
+				"y": 47
+			},
+			{
+				"de": "shade tree",
+				"en": "árbol de sombra",
+				"x": 85,
+				"y": 30,
+				"side": "left"
+			},
+			{
+				"de": "park bench",
+				"en": "banca de parque",
+				"x": 82,
+				"y": 58,
+				"side": "left"
+			},
+			{
+				"de": "footpath",
+				"en": "sendero",
+				"x": 57,
+				"y": 67
+			},
+			{
+				"de": "mowing stripes",
+				"en": "franjas del corte de césped",
+				"x": 50,
+				"y": 82
+			},
+			{
+				"de": "parked cars",
+				"en": "carros estacionados",
+				"x": 13,
+				"y": 54
+			}
+		]
+	},
+	"reading": {
+		"title": "Letters to the editor",
+		"intro": "La clase de Ms. Grant visita la oficina de un periódico pequeño de Vermont. La editora, Ms. Perry, muestra la página de cartas de los lectores: tres personas opinan sobre un plan de la escuela. Las cartas y los nombres son inventados.",
+		"photos": [
+			{
+				"photo": "b2en32_letters_read1",
+				"caption": "A classroom with rows of desks, computers, a globe and maps on the wall."
+			},
+			{
+				"photo": "en_a1_1_foto_mailboxes",
+				"caption": "A row of mailboxes by the road in the snow, at Wasson Lake, Minnesota."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "This is the office of the Elmbrook Courier. It is a small paper, but it is printed every Thursday."
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "Welcome! I'm Ms. Perry, the editor. Although we are small, we print about 2,000 copies."
+			},
+			{
+				"who": "Ana",
+				"de": "Where do the letters from readers go?"
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "To this page. This week, three people wrote about the school board's plan for a four-day week next fall."
+			},
+			{
+				"who": "Tom",
+				"de": "A four-day week? I love long weekends."
+			},
+			{
+				"who": "Ana",
+				"de": "So do I."
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "Maria Lopez is in favor. Despite the longer days, she says, children will be less tired, and the district will save on buses and heating."
+			},
+			{
+				"who": "Omar",
+				"de": "And the second letter?"
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "Frank Davis taught fourth grade for thirty years. Although he likes new ideas, he is against this one. He asks, \"Who will look after the kids on Friday?\""
+			},
+			{
+				"who": "Tom",
+				"de": "I have never read a letter to the editor."
+			},
+			{
+				"who": "Ana",
+				"de": "Neither have I."
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "The third letter is from Priya Shah, a high school student. She sees both sides. A long weekend would give her time to work at the farm store so that she can save for college, whereas classes would end at 4:30 instead of 3:30."
+			},
+			{
+				"who": "Omar",
+				"de": "I haven't decided yet."
+			},
+			{
+				"who": "Ben",
+				"de": "Neither have I."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "I think the board should ask the students before it votes."
+			},
+			{
+				"who": "Ana",
+				"de": "So do I. Despite the cold, I'd write a letter today."
+			},
+			{
+				"who": "Ms. Perry",
+				"de": "Please do. Letters must reach us by Wednesday."
+			}
+		],
+		"en": "Ben: Esta es la oficina del Elmbrook Courier. Es un periódico pequeño, pero se imprime todos los jueves. · Ms. Perry: ¡Bienvenidos! Soy Ms. Perry, la editora. Aunque somos pequeños, imprimimos unos 2,000 ejemplares. · Ana: ¿Adónde van las cartas de los lectores? · Ms. Perry: A esta página. Esta semana tres personas escribieron sobre el plan de la junta escolar de una semana de cuatro días el próximo otoño. · Tom: ¿Una semana de cuatro días? Me encantan los fines de semana largos. · Ana: A mí también. · Ms. Perry: Maria Lopez está a favor. A pesar de los días más largos, dice, los niños estarán menos cansados y el distrito ahorrará en autobuses y calefacción. · Omar: ¿Y la segunda carta? · Ms. Perry: Frank Davis dio clases en cuarto grado durante treinta años. Aunque le gustan las ideas nuevas, está en contra de esta. Pregunta: «¿Quién cuidará a los niños el viernes?» · Tom: Nunca he leído una carta al editor. · Ana: Yo tampoco. · Ms. Perry: La tercera carta es de Priya Shah, una estudiante de preparatoria. Ve las dos caras. Un fin de semana largo le daría tiempo para trabajar en la tienda de la granja y así ahorrar para la universidad, mientras que las clases terminarían a las 4:30 en vez de a las 3:30. · Omar: Yo todavía no me he decidido. · Ben: Yo tampoco. · Ms. Grant: Creo que la junta debería preguntarles a los estudiantes antes de votar. · Ana: A mí también. A pesar del frío, hoy escribiría una carta. · Ms. Perry: Háganlo, por favor. Las cartas deben llegar antes del miércoles.",
+		"fact": "Elmbrook es un pueblo inventado. Pero en Estados Unidos muchas escuelas de pueblos pequeños sí han probado semanas de cuatro días para ahorrar dinero, y los periódicos locales publican las opiniones de los vecinos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ms. Perry is the",
+						"options": [
+							"editor",
+							"principal"
+						],
+						"after": ".",
+						"answer": "editor"
+					},
+					{
+						"before": "The paper is printed every",
+						"options": [
+							"Thursday",
+							"Monday"
+						],
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "Maria Lopez is",
+						"options": [
+							"in favor of",
+							"against"
+						],
+						"after": "the four-day week.",
+						"answer": "in favor of"
+					},
+					{
+						"before": "Frank Davis taught",
+						"options": [
+							"fourth grade",
+							"high school"
+						],
+						"after": "for thirty years.",
+						"answer": "fourth grade"
+					},
+					{
+						"before": "Priya wants to work at the",
+						"options": [
+							"farm store",
+							"library"
+						],
+						"after": ".",
+						"answer": "farm store"
+					},
+					{
+						"before": "Ms. Grant says the board should ask the",
+						"options": [
+							"students",
+							"teachers"
+						],
+						"after": "before it votes.",
+						"answer": "students"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra o el número que falta, según el texto (los números, con cifras).",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The paper prints about",
+						"after": "copies.",
+						"answer": "2,000"
+					},
+					{
+						"before": "Maria says the district will save on buses and",
+						"after": ".",
+						"answer": "heating"
+					},
+					{
+						"before": "Frank Davis taught fourth grade for thirty",
+						"after": ".",
+						"answer": "years"
+					},
+					{
+						"before": "Classes would end at",
+						"after": "instead of 3:30.",
+						"answer": "4:30"
+					},
+					{
+						"before": "Letters must reach the paper by",
+						"after": ".",
+						"answer": "Wednesday"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Although, despite, whereas",
+			"subheading": "Cuatro formas de decir «pero» sin repetir *but*: aunque, a pesar de, mientras que, sin embargo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four ways to contrast",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "después va…"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**although** / **even though**",
+							"una frase completa (sujeto + verbo)",
+							"**Although** it was cold, we went out."
+						],
+						[
+							"**despite** / **in spite of**",
+							"un sustantivo o un verbo en -ing",
+							"**Despite** the snow, the bus came."
+						],
+						[
+							"**whereas** / **while**",
+							"una frase completa; une dos cosas distintas",
+							"He likes tea, **whereas** I like coffee."
+						],
+						[
+							"**however**",
+							"empieza una frase nueva, con coma después",
+							"It is cheap. **However**, it is not good."
+						]
+					],
+					"note": "Con *although* **no** se pone *but* en la segunda parte: una sola palabra de contraste basta."
+				},
+				{
+					"kind": "slots",
+					"title": "The pattern",
+					"head": [
+						"conector",
+						"resto del contraste",
+						"otra parte"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Although"
+								},
+								{
+									"de": "we are small,"
+								},
+								{
+									"de": "we print 2,000 copies."
+								}
+							],
+							"en": "Aunque somos pequeños, imprimimos 2,000 ejemplares."
+						},
+						{
+							"cells": [
+								{
+									"de": "Despite"
+								},
+								{
+									"de": "the cold,"
+								},
+								{
+									"de": "she walked to work."
+								}
+							],
+							"en": "A pesar del frío, caminó al trabajo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Despite"
+								},
+								{
+									"de": "being tired,"
+								},
+								{
+									"de": "he finished the job."
+								}
+							],
+							"en": "A pesar de estar cansado, terminó el trabajo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Whereas"
+								},
+								{
+									"de": "Tom talks a lot,"
+								},
+								{
+									"de": "Ben is calm."
+								}
+							],
+							"en": "Mientras que Tom habla mucho, Ben es tranquilo."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Same idea, two forms",
+					"rows": [
+						{
+							"a": "**Although** it rained, we went out.",
+							"b": "**Despite** the rain, we went out."
+						},
+						{
+							"a": "**Even though** he was tired, he worked.",
+							"b": "**In spite of** being tired, he worked."
+						}
+					],
+					"note": "A la izquierda sigue una frase completa; a la derecha, un sustantivo o -ing."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Despite of» y «although … but»",
+					"text": "Se dice *despite* **sin** *of*, o bien *in spite of*. Y no se escribe *Although it rained, but we went out*: con *although* basta una sola palabra de contraste. Tampoco digas *Despite it rained*: después de *despite* no va una frase completa."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Although",
+							"Despite",
+							"However"
+						],
+						"after": "she was tired, she smiled.",
+						"answer": "Although"
+					},
+					{
+						"before": "",
+						"options": [
+							"Although",
+							"Despite",
+							"Whereas"
+						],
+						"after": "the heavy rain, we had a picnic.",
+						"answer": "Despite"
+					},
+					{
+						"before": "Tom talks a lot,",
+						"options": [
+							"whereas",
+							"despite",
+							"because"
+						],
+						"after": "Ben says very little.",
+						"answer": "whereas"
+					},
+					{
+						"before": "The hotel was cheap.",
+						"options": [
+							"However,",
+							"Despite",
+							"Although"
+						],
+						"after": "it was not clean.",
+						"answer": "However,"
+					},
+					{
+						"before": "",
+						"options": [
+							"In spite of",
+							"Although",
+							"Whereas"
+						],
+						"after": "being sick, he went to work.",
+						"answer": "In spite of"
+					},
+					{
+						"before": "",
+						"options": [
+							"Even though",
+							"Despite of",
+							"In spite"
+						],
+						"after": "he was late, he did not run.",
+						"answer": "Even though"
+					}
+				]
+			},
+			"fact": "En una carta o en un artículo, *however* queda mejor al principio de una frase nueva: *However, I disagree.* Para hablar, *but* es más común y suena más natural."
+		},
+		{
+			"heading": "So do I, neither have I",
+			"subheading": "Estar de acuerdo con «yo también» y «yo tampoco»: el verbo auxiliar se repite",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Agreeing",
+					"head": [
+						{
+							"text": "dice…"
+						},
+						{
+							"text": "respondes…"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"I love long weekends.",
+							"**So do I.**",
+							"A mí también."
+						],
+						[
+							"I'm tired.",
+							"**So am I.**",
+							"Yo también."
+						],
+						[
+							"I haven't decided yet.",
+							"**Neither have I.**",
+							"Yo tampoco."
+						],
+						[
+							"I don't like writing.",
+							"**Neither do I.** / **I don't either.**",
+							"A mí tampoco."
+						]
+					],
+					"note": "En conversación, *Me too* (sí) y *Me neither* (no) valen casi siempre y son muy comunes."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"So / Neither",
+						"auxiliar",
+						"sujeto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "So"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "I."
+								}
+							],
+							"en": "A mí también. (I like it)"
+						},
+						{
+							"cells": [
+								{
+									"de": "So"
+								},
+								{
+									"de": "can"
+								},
+								{
+									"de": "she."
+								}
+							],
+							"en": "Ella también. (I can swim)"
+						},
+						{
+							"cells": [
+								{
+									"de": "Neither"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "I."
+								}
+							],
+							"en": "Yo tampoco. (I haven't voted)"
+						},
+						{
+							"cells": [
+								{
+									"de": "Neither"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "they."
+								}
+							],
+							"en": "Ellos tampoco. (I didn't go)"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Which auxiliary?",
+					"rows": [
+						{
+							"a": "**am / is / are** → **So am I.** / **Neither am I.**",
+							"b": "repites el verbo *to be*"
+						},
+						{
+							"a": "**have / has**, **can**, **will** → **So have I.** / **Neither can I.**",
+							"b": "repites el auxiliar"
+						},
+						{
+							"a": "**like / went / love** → **So do I.** / **So did I.** / **Neither do I.**",
+							"b": "sin auxiliar: *do*, *does* o *did*"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Dos trampas",
+					"text": "*So* va con frases afirmativas y *neither* con negativas. **No** digas *Neither don't I* (ya hay un «no» en *neither*), ni *So I do* para decir «yo también»: *So I do* quiere decir «es verdad, sí lo hago». Para «yo también» el auxiliar va **antes** del sujeto: *So do I.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la respuesta correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "«I love maple syrup.» → ",
+						"options": [
+							"So do I.",
+							"So I do.",
+							"Neither do I."
+						],
+						"answer": "So do I."
+					},
+					{
+						"before": "«I'm not hungry.» → ",
+						"options": [
+							"Neither am I.",
+							"So am I.",
+							"Neither I am."
+						],
+						"answer": "Neither am I."
+					},
+					{
+						"before": "«I haven't voted yet.» → ",
+						"options": [
+							"Neither have I.",
+							"So have I.",
+							"Neither don't I."
+						],
+						"answer": "Neither have I."
+					},
+					{
+						"before": "«She can swim.» → ",
+						"options": [
+							"So can he.",
+							"So he can.",
+							"Neither can he."
+						],
+						"answer": "So can he."
+					},
+					{
+						"before": "«I didn't go.» → ",
+						"options": [
+							"Neither did I.",
+							"So did I.",
+							"Neither went I."
+						],
+						"answer": "Neither did I."
+					},
+					{
+						"before": "«We went to the market.» → ",
+						"options": [
+							"So did they.",
+							"So went they.",
+							"Neither did they."
+						],
+						"answer": "So did they."
+					}
+				]
+			},
+			"fact": "Para decir «yo también» en una frase corta no hace falta la gramática completa: *Same here* o *Me too* funciona casi siempre. En una conversación formal, *So do I* suena más cuidado."
+		}
+	],
+	"document": {
+		"photo": "b2en32_letters_doc",
+		"caption": "A letters page from a small-town paper",
+		"intro": "La página de cartas de un periódico pequeño de Vermont: tres vecinos opinan sobre la biblioteca. El periódico, la gente y las cifras son inventados. Los vecinos escriben *although*, *despite*, *whereas* y *however*, igual que en la página anterior.",
+		"fact": "En muchos periódicos de Estados Unidos, la página de opinión es la más leída. Casi siempre piden cartas cortas, con nombre y calle, y avisan cuál es el día límite.",
+		"tasks": [
+			{
+				"title": "About the letters",
+				"instruction": "Lee la página y escribe lo que falta. Copia los números como están escritos en la página.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dale says about",
+						"after": "people came every Sunday last winter.",
+						"answer": "40"
+					},
+					{
+						"before": "Opening on Sundays costs $",
+						"after": "a year.",
+						"answer": "4,000"
+					},
+					{
+						"before": "Nina says only about",
+						"after": "people came in the summer.",
+						"answer": "ten"
+					},
+					{
+						"before": "Letters must reach the paper by Wednesday at",
+						"after": "p.m.",
+						"answer": "5"
+					},
+					{
+						"before": "The paper is at 12",
+						"after": "Street.",
+						"answer": "Main"
+					}
+				]
+			},
+			{
+				"title": "Who says what?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The letters are about the",
+						"options": [
+							"library",
+							"school"
+						],
+						"after": ".",
+						"answer": "library"
+					},
+					{
+						"before": "Dale's children do their homework at the",
+						"options": [
+							"library",
+							"shop"
+						],
+						"after": ".",
+						"answer": "library"
+					},
+					{
+						"before": "Nina would open the library on",
+						"options": [
+							"Wednesday evenings",
+							"Monday mornings"
+						],
+						"after": "instead.",
+						"answer": "Wednesday evenings"
+					},
+					{
+						"before": "Sam Ortiz is a",
+						"options": [
+							"student",
+							"teacher"
+						],
+						"after": ".",
+						"answer": "student"
+					},
+					{
+						"before": "Sam thinks the library should close on",
+						"options": [
+							"Mondays",
+							"Sundays"
+						],
+						"after": ".",
+						"answer": "Mondays"
+					},
+					{
+						"before": "Letters must have fewer than",
+						"options": [
+							"150",
+							"500"
+						],
+						"after": "words.",
+						"answer": "150"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Tom talks a lot,",
+					"options": [
+						"whereas",
+						"despite",
+						"however"
+					],
+					"after": "Ben is calm.",
+					"answer": "whereas"
+				},
+				{
+					"before": "",
+					"options": [
+						"Despite",
+						"Although",
+						"Whereas"
+					],
+					"after": "the cold, we walked to school.",
+					"answer": "Despite"
+				},
+				{
+					"before": "",
+					"options": [
+						"Although",
+						"Despite",
+						"However"
+					],
+					"after": "it was Sunday, the shop was open.",
+					"answer": "Although"
+				},
+				{
+					"before": "It was raining.",
+					"options": [
+						"However,",
+						"Despite",
+						"Although"
+					],
+					"after": "we played soccer.",
+					"answer": "However,"
+				},
+				{
+					"before": "She works hard",
+					"options": [
+						"despite",
+						"although",
+						"however"
+					],
+					"after": "her long day.",
+					"answer": "despite"
+				},
+				{
+					"before": "My sister is tall,",
+					"options": [
+						"whereas",
+						"despite",
+						"in spite"
+					],
+					"after": "I am short.",
+					"answer": "whereas"
+				},
+				{
+					"before": "",
+					"options": [
+						"Even though",
+						"Despite",
+						"In spite of"
+					],
+					"after": "it snowed, the bus came.",
+					"answer": "Even though"
+				},
+				{
+					"before": "",
+					"options": [
+						"In spite of",
+						"Although",
+						"Whereas"
+					],
+					"after": "the high price, we bought it.",
+					"answer": "In spite of"
+				}
+			]
+		},
+		{
+			"title": "Fill the gap",
+			"instruction": "Escribe *although*, *despite*, *whereas* o *however*. Usa cada palabra dos veces. Si falta una coma después de la palabra, ya está escrita.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "",
+					"after": "the rain, we had a picnic.",
+					"answer": "Despite"
+				},
+				{
+					"before": "",
+					"after": "he was tired, he finished the job.",
+					"answer": "Although"
+				},
+				{
+					"before": "My brother likes sports,",
+					"after": "I like books.",
+					"answer": "whereas"
+				},
+				{
+					"before": "I called her twice.",
+					"after": ", she did not answer.",
+					"answer": "However"
+				},
+				{
+					"before": "",
+					"after": "having little money, they helped us.",
+					"answer": "Despite"
+				},
+				{
+					"before": "",
+					"after": "she had never been to Vermont, she knew the town well.",
+					"answer": "Although"
+				},
+				{
+					"before": "Maria wants a four-day week,",
+					"after": "Frank wants five days.",
+					"answer": "whereas"
+				},
+				{
+					"before": "The road was closed.",
+					"after": ", we found a way.",
+					"answer": "However"
+				}
+			]
+		},
+		{
+			"title": "Me too, me neither",
+			"instruction": "Une cada frase con la respuesta que dice «yo también» o «yo tampoco».",
+			"kind": "match",
+			"left": [
+				"I love long weekends.",
+				"I haven't decided yet.",
+				"I can't swim.",
+				"I went home early.",
+				"I'm not tired.",
+				"I don't like coffee."
+			],
+			"right": [
+				"Neither can I.",
+				"So do I.",
+				"So did I.",
+				"Neither do I.",
+				"Neither have I.",
+				"Neither am I."
+			],
+			"answers": [
+				1,
+				4,
+				0,
+				2,
+				5,
+				3
+			]
+		},
+		{
+			"title": "Join the sentences",
+			"instruction": "Une las frases con la palabra o las palabras entre paréntesis. Empieza con ellas.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "It was cold. We went out. (Although)",
+					"answer": "Although it was cold, we went out."
+				},
+				{
+					"prompt": "She was tired, but she smiled. (Despite being)",
+					"answer": "Despite being tired, she smiled."
+				},
+				{
+					"prompt": "Tom talks a lot. Ben is calm. (Whereas)",
+					"answer": "Whereas Tom talks a lot, Ben is calm."
+				},
+				{
+					"prompt": "He had no experience, but he got the job. (Even though)",
+					"answer": "Even though he had no experience, he got the job."
+				},
+				{
+					"prompt": "It rained, but we had a picnic. (In spite of the rain)",
+					"answer": "In spite of the rain, we had a picnic."
+				},
+				{
+					"prompt": "I like the plan. I have some doubts. (Although)",
+					"answer": "Although I like the plan, I have some doubts."
+				},
+				{
+					"prompt": "He was sick, but he went to work. (In spite of being)",
+					"answer": "In spite of being sick, he went to work."
+				},
+				{
+					"prompt": "The hotel was cheap. It was not clean. (However, in the second sentence)",
+					"answer": "The hotel was cheap. However, it was not clean."
+				}
+			]
+		},
+		{
+			"title": "A town meeting",
+			"instruction": "Escucha la grabación de una reunión de pueblo: es otro pueblo y otra gente (Rosa, Walt, Dan y otra Ana, no la de este libro). Escribe con letras la palabra que falta (los números también: *thirty*, no 30). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The old movie theater is called the ___.",
+					"answer": "Rialto"
+				},
+				{
+					"prompt": "Volunteers from the library painted the ___ room.",
+					"answer": "reading"
+				},
+				{
+					"prompt": "Dan wants to keep the front for history and use the back for ___.",
+					"answer": "parking"
+				},
+				{
+					"prompt": "The doors open at six ___.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "Large ___ are not allowed in the hall.",
+					"answer": "banners"
+				},
+				{
+					"prompt": "Ana asks if she can bring ___ to the meeting.",
+					"answer": "posters"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Answer back",
+			"instruction": "Rodea la respuesta correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "«I work on Saturdays.» → ",
+					"options": [
+						"So do I.",
+						"So am I.",
+						"Neither do I."
+					],
+					"answer": "So do I."
+				},
+				{
+					"before": "«I've never been to Vermont.» → ",
+					"options": [
+						"Neither have I.",
+						"So have I.",
+						"Neither do I."
+					],
+					"answer": "Neither have I."
+				},
+				{
+					"before": "«I'm exhausted.» → ",
+					"options": [
+						"So am I.",
+						"So do I.",
+						"Neither am I."
+					],
+					"answer": "So am I."
+				},
+				{
+					"before": "«He can't cook.» → ",
+					"options": [
+						"Neither can I.",
+						"So can I.",
+						"Neither do I."
+					],
+					"answer": "Neither can I."
+				},
+				{
+					"before": "«They stayed home last night.» → ",
+					"options": [
+						"So did we.",
+						"So were we.",
+						"Neither did we."
+					],
+					"answer": "So did we."
+				},
+				{
+					"before": "«I won't go.» → ",
+					"options": [
+						"Neither will I.",
+						"So will I.",
+						"Neither do I."
+					],
+					"answer": "Neither will I."
+				},
+				{
+					"before": "«She doesn't eat meat.» → ",
+					"options": [
+						"Neither does he.",
+						"So does he.",
+						"Neither is he."
+					],
+					"answer": "Neither does he."
+				},
+				{
+					"before": "«I was late.» → ",
+					"options": [
+						"So was I.",
+						"So did I.",
+						"Neither was I."
+					],
+					"answer": "So was I."
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Haz el cambio más pequeño posible y escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Despite of the rain, we went out.",
+					"answer": "Despite the rain, we went out."
+				},
+				{
+					"prompt": "Although she is rich, but she is unhappy.",
+					"answer": "Although she is rich, she is unhappy."
+				},
+				{
+					"prompt": "«I haven't finished.» «Neither I have.»",
+					"answer": "Neither have I."
+				},
+				{
+					"prompt": "«I love this song.» «So I do.»",
+					"answer": "So do I."
+				},
+				{
+					"prompt": "«I can't swim.» «So can't I.»",
+					"answer": "Neither can I."
+				},
+				{
+					"prompt": "«We went to the lake.» «So went they.»",
+					"answer": "So did they."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Arguing and agreeing · discutir y estar de acuerdo",
+				"items": [
+					{
+						"de": "argue",
+						"en": "discutir",
+						"eg": "My brothers *argue* about everything."
+					},
+					{
+						"de": "argument",
+						"en": "argumento, discusión",
+						"eg": "She made a strong *argument*."
+					},
+					{
+						"de": "oppose",
+						"en": "oponerse",
+						"eg": "Many people *oppose* the new road."
+					},
+					{
+						"de": "support",
+						"en": "apoyar",
+						"eg": "I *support* the plan."
+					},
+					{
+						"de": "demand",
+						"en": "exigir",
+						"eg": "The parents *demand* an answer."
+					},
+					{
+						"de": "persuade",
+						"en": "persuadir",
+						"eg": "Can you *persuade* him to come?"
+					},
+					{
+						"de": "unfair",
+						"en": "injusto",
+						"eg": "It is *unfair* to ask only the teachers."
+					},
+					{
+						"de": "reasonable",
+						"en": "razonable",
+						"eg": "That is a *reasonable* price."
+					}
+				]
+			},
+			{
+				"title": "Linking words · conectores",
+				"items": [
+					{
+						"de": "nevertheless",
+						"en": "sin embargo, no obstante",
+						"eg": "It was late. *Nevertheless*, we kept working."
+					},
+					{
+						"de": "even so",
+						"en": "aun así",
+						"eg": "It rained. *Even so*, we had fun."
+					},
+					{
+						"de": "on the other hand",
+						"en": "por otro lado",
+						"eg": "The bus is cheap. *On the other hand*, it is slow."
+					},
+					{
+						"de": "in contrast",
+						"en": "en cambio",
+						"eg": "*In contrast*, the second plan costs less."
+					},
+					{
+						"de": "compared with",
+						"en": "en comparación con",
+						"eg": "*Compared with* last year, it is cheaper."
+					},
+					{
+						"de": "as well as",
+						"en": "además de",
+						"eg": "She speaks Spanish *as well as* English."
+					},
+					{
+						"de": "in addition",
+						"en": "además",
+						"eg": "*In addition*, the bus is free."
+					},
+					{
+						"de": "furthermore",
+						"en": "asimismo, además",
+						"eg": "*Furthermore*, the plan saves money."
+					}
+				]
+			},
+			{
+				"title": "In the office · en la oficina",
+				"items": [
+					{
+						"de": "issue",
+						"en": "tema, asunto",
+						"eg": "Schools are a big *issue* this year."
+					},
+					{
+						"de": "concern",
+						"en": "preocupación",
+						"eg": "Her main *concern* is safety."
+					},
+					{
+						"de": "shorten",
+						"en": "acortar",
+						"eg": "They want to *shorten* the school week."
+					},
+					{
+						"de": "extend",
+						"en": "extender, ampliar",
+						"eg": "The store will *extend* its hours."
+					},
+					{
+						"de": "hand in",
+						"en": "entregar",
+						"eg": "Please *hand in* your letter by Wednesday."
+					},
+					{
+						"de": "sign up",
+						"en": "inscribirse",
+						"eg": "You can *sign up* at the front desk."
+					},
+					{
+						"de": "put forward",
+						"en": "proponer, presentar (una idea)",
+						"eg": "Ana will *put forward* a new idea at the meeting."
+					},
+					{
+						"de": "express",
+						"en": "expresar",
+						"eg": "A letter lets you *express* your opinion."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: oppose · unfair · hand in · reasonable · Nevertheless · put forward.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Many neighbors",
+					"after": "the plan to close the library.",
+					"answer": "oppose"
+				},
+				{
+					"before": "It is",
+					"after": "to ask only the teachers and not the students.",
+					"answer": "unfair"
+				},
+				{
+					"before": "Please",
+					"after": "your letter by Wednesday.",
+					"answer": "hand in"
+				},
+				{
+					"before": "$4,000 a year is a",
+					"after": "price for a library.",
+					"answer": "reasonable"
+				},
+				{
+					"before": "It rained all day.",
+					"after": ", we had a good time.",
+					"answer": "Nevertheless"
+				},
+				{
+					"before": "At the meeting, Dan will",
+					"after": "a new idea.",
+					"answer": "put forward"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4: preguntas contadas, órdenes contadas, la pasiva, *have something done*, lo que habría pasado, los arrepentimientos y las deducciones.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where do you work?» → He asked me where I ___.",
+					"answer": "worked"
+				},
+				{
+					"prompt": "The man told me ___ wait outside.",
+					"answer": "to"
+				},
+				{
+					"prompt": "The window ___ broken last night.",
+					"answer": "was"
+				},
+				{
+					"prompt": "I had my car ___ yesterday. (wash)",
+					"answer": "washed"
+				},
+				{
+					"prompt": "If it had rained, we would ___ stayed home.",
+					"answer": "have"
+				},
+				{
+					"prompt": "I wish I ___ called her.",
+					"answer": "had"
+				},
+				{
+					"prompt": "She isn't here. I'm sure she ___ have left already.",
+					"answer": "must"
+				},
+				{
+					"prompt": "The old bridge, ___ is made of wood, is closed.",
+					"answer": "which"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Dear Editor",
+			"intro": "Lee la carta de Ana y escribe tu propia carta al editor con cinco frases: *although*, *despite*, *whereas* y *however*. Elige un tema que te importe.",
+			"model": {
+				"by": "Ana, to the editor",
+				"de": "Dear Editor,\nAlthough I understand the need to save money, I think closing the library on Sundays is a mistake.\nDespite the snow, many families came last winter.\nSome people like Sundays, whereas others prefer Wednesday evenings.\nHowever, the town can find money somewhere else.",
+				"en": "Estimado editor: Aunque entiendo la necesidad de ahorrar dinero, creo que cerrar la biblioteca los domingos es un error. A pesar de la nieve, muchas familias vinieron el invierno pasado. A algunas personas les gustan los domingos, mientras que otras prefieren los miércoles por la noche. Sin embargo, el pueblo puede encontrar dinero en otro lugar."
+			},
+			"task": {
+				"title": "Your letter",
+				"instruction": "Cinco frases para una carta al editor.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Although",
+						"after": ""
+					},
+					{
+						"before": "Despite",
+						"after": ""
+					},
+					{
+						"before": "Some people",
+						"after": ""
+					},
+					{
+						"before": "However,",
+						"after": ""
+					},
+					{
+						"before": "I think the town should",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Although I like the new bus, it is too slow. Despite the high price, many people use it. Some people like the early bus, whereas others prefer the late one. However, the town can add one more bus. I think the town should ask the riders."
+			},
+			"checklist": [
+				"*although* y *whereas* van con una frase completa; *despite* con un sustantivo o -ing",
+				"*however* empieza una frase nueva y lleva coma",
+				"no pongas *but* en la misma frase que *although*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo contrastar dos ideas con although, despite, whereas y however",
+		"Puedo decir «yo también» y «yo tampoco»: So do I, Neither have I",
+		"Puedo entender la página de cartas de un periódico local",
+		"Puedo escribir una carta corta al editor con mi opinión"
+	]
+}

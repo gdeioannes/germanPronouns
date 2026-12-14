@@ -10,6 +10,8 @@
 	import { progress } from '$lib/state/progress.svelte';
 	import { explainedInLang } from '$lib/i18n/content.svelte';
 	import { lang } from '$lib/i18n/lang.svelte';
+	import { page } from '$app/state';
+	import { onlyLang, ENGLISH_COURSE } from '$lib/i18n/paths';
 
 	let {
 		text,
@@ -23,7 +25,8 @@
 	} = $props();
 
 	let openedFor = $state<string | null>(null);
-	const waits = $derived(hidesEnglish(level) && !progress.alwaysEnglish);
+	// The English course's pages (all under /es/) keep their Spanish in view.
+	const waits = $derived(hidesEnglish(level, onlyLang(page.url.pathname) ? ENGLISH_COURSE : null) && !progress.alwaysEnglish);
 	const closed = $derived(waits && !shown && openedFor !== text);
 	// From B1 a French (or other) overlay fills this line: mark it in that
 	// language so a screen reader doesn't read it in an English voice.

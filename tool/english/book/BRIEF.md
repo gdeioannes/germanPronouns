@@ -298,3 +298,71 @@ The second reading of A1.1 fixed about a hundred things. Most were of these kind
 - **Words are not repeated** between a chapter's `words.groups` and its `more.words`, and a word that an earlier chapter already taught is not taught again as new: pick the next useful word instead.
 - **Pictures.** A concrete noun without an `image` may name the picture it wants: put the English word in the chapter's report as "needs picture" with a one-line description. Pictures are drawn afterwards (`assets/images/english_book_manifest.json`, ids `enb_*`) and given by `node tool/english/book/pictures.mjs <stem>`; existing drawings are listed in that tool's table. Aim for at least two thirds of the grouped nouns pictured.
 - **Size**: 26–32 kB per chapter file. Longer chapters overflow the page.
+
+## English B1.1 · Life Stories
+
+Photo prefix `b2en31_`. Quiz ids: prefix `en_b1_1_`. Page codes e31-NN.
+A B1 reader has all of A1.1–A2.2 behind them (the four tables above).
+
+| n | id | title | world | grammar 1 / grammar 2 | document | quiz · listenQuiz · speakQuiz |
+|---|---|---|---|---|---|---|
+| 1 | lighthouse | How long have you been here? | A lighthouse on Lake Superior, Michigan | present perfect continuous (`pp_continuous`) / simple or continuous: I've read, I've been reading (`pp_simple_continuous`) | a volunteer logbook page | `pp_continuous` · `listen_lighthouse` · `speak_weak_forms` |
+| 2 | box | The man in the box | Old City, Philadelphia | had done: the past perfect (`past_perfect`) / the tenses of a story (`narrative`) | a museum exhibit label | `past_perfect` · `listen_lighthouse` · `speak_check` |
+| 3 | winter | Getting used to the cold | The skyway, Minneapolis | would and used to; be / get used to (`would_used_to`) / take a break, catch a cold, keep in touch (`collocations`) | a city snow-emergency notice | `would_used_to` · `listen_winter` · `speak_check` |
+| 4 | whittier | If I lived there | Whittier, Alaska | if I had …, I would … (`second_conditional`) / I wish, if only (`wish`) | a tunnel opening schedule | `second_conditional` · `listen_winter` · `speak_conversation` |
+| 5 | lostfound | It must be hers | The lost-and-found office of an airport in Chicago | if you heat ice, it melts; unless, in case (`zero_unless`) / must be, might be, can't be (`deduction`) | a lost-item claim form | `deduction` · `listen_lost_found` · `speak_check` |
+| 6 | radio | What did they say? | A radio station in New Jersey | reported speech: she said that … (`reported`) / question tags: isn't it? (`question_tags`) | a page of a 1938 radio program guide | `reported` · `listen_neighbor` · `speak_weak_forms` |
+| 7 | yardsale | Plenty of bargains | The 127 Yard Sale, Tennessee | few, a few, little, plenty of, hardly any (`quantifiers`) / so and such (`so_such`) | a yard-sale price list | `quantifiers` · `listen_delay` · `speak_check` |
+| 8 | portland | Twice as big | Portland, Maine | as … as, much bigger, the more … the more (`comparison`) / bored or boring (`ed_ing`) | a two-city fact card | `comparison` · `listen_delay` · `speak_conversation` |
+| 9 | library | Try asking at the library | A public library in Sacramento, California | remember, stop, try: -ing or to (`verb_patterns`) / phrasal verbs: pick it up, look after (`phrasal`) | a library-of-things borrowing slip | `verb_patterns` · `listen_first_day` · `speak_check` |
+| 10 | job | The first day | An office in Chicago | work: apply, hire, shift, salary (`work`) / the job email: Dear …, I am writing to apply … (`write_job`) | a job posting | `work` · `listen_first_day` · `speak_conversation` |
+| 11 | niagara | The summer the falls went quiet | Niagara Falls, New York | telling a true story: by the time, until, eventually, in the end / how long: for, since, ago, by then (review of chapters 1–2) | a visitor's guide page | `narrative` · `listen_golf_balls` · `speak_check` |
+| 12 | grandma | A life in a letter | A front porch in Savannah, Georgia | the pasts on one page: did, was doing, had done, used to, have been doing / the "if" map: zero, first, second, wish | a family tree with dates | `text_grandma` · `listen_golf_balls` · `speak_conversation` |
+
+Also for `appQuizzes`: `read_box`, `read_whittier`, `read_radio`, `read_yard_sale`,
+`read_portlands`, `read_library`, `read_niagara`, `hunt_office`, `hunt_doctor`,
+`dictation`, `dictation_work`, `write_story`, `write_job`, `vocabulary`.
+
+## English B1.2 · Opinions and the News
+
+Photo prefix `b2en32_`. Quiz ids: prefix `en_b1_2_`. Page codes e32-NN.
+
+| n | id | title | world | grammar 1 / grammar 2 | document | quiz · listenQuiz · speakQuiz |
+|---|---|---|---|---|---|---|
+| 1 | interview | What did they ask you? | A coworking space in Austin, Texas | she asked if / where … (`reported_questions`) / told me to, suggested, refused (`reporting_verbs`) | an interview question sheet | `reported_questions` · `listen_interview` · `speak_check` |
+| 2 | molasses | It has been rebuilt | The North End, Boston | the passive in every tense (`passive_tenses`) / have something done (`have_done`) | a 1919-style newspaper page (made-up paper name) | `passive_tenses` · `listen_salon` · `speak_have` |
+| 3 | flight | If I had known | An airport in Denver | if I had known, I would have … (`third_conditional`) / I wish I had, should have (`regrets`) | a rebooking notice | `third_conditional` · `listen_missed_flight` · `speak_have` |
+| 4 | roanoke | What happened to them? | Roanoke Island, North Carolina | must have, might have, can't have (`past_deduction`) / relative clauses with commas: , who … , which … (`non_defining`) | a museum timeline panel | `past_deduction` · `listen_missed_flight` · `speak_check` |
+| 5 | valmeyer | A town on the hill | Valmeyer, Illinois | will be doing, will have done (`future_forms`) / the environment: flood, waste, renewable (`environment`) | a town flood map with a plan | `future_forms` · `listen_town_meeting` · `speak_check` |
+| 6 | letters | So do I | A small-town newspaper office in Vermont | although, despite, whereas (`contrast`) / so do I, neither have I (`so_neither`) | a letters-to-the-editor page | `contrast` · `listen_town_meeting` · `speak_conversation` |
+| 7 | bottles | In order to save | A bottle return center in Portland, Oregon | in order to, so as not to, therefore (`purpose_result`) / in my opinion, I see your point, but … (`opinion`) | a bottle-deposit receipt | `purpose_result` · `listen_bulletin` · `speak_conversation` |
+| 8 | screens | They let him stay up | A family home in Columbus, Ohio | make, let, be allowed to (`make_let`) / technology: charger, password, back up (`technology`) | a family screen-time agreement | `make_let` · `listen_screen_time` · `speak_check` |
+| 9 | clocks | Instead of changing the clocks | Phoenix, Arizona | preposition + -ing: instead of driving (`preposition_ing`) / word families: -tion, -ness, un-, dis- (`word_formation`) | a time-zone card | `preposition_ing` · `listen_screen_time` · `speak_check` |
+| 10 | news | Breaking news | A local radio newsroom in Montana | the news: headline, source, report (`news`) / phrasal verbs: find out, point out, come up with (`phrasal`) | a radio news script | `news` · `listen_bulletin` · `speak_conversation` |
+| 11 | tahoe | The lake and the mountains | Lake Tahoe, California and Nevada | the or nothing: the Rockies, Lake Tahoe, go to bed (`articles`) / the news, retold: passive + reported speech together | a trail map with place names | `articles` · `listen_bulletin` · `speak_check` |
+| 12 | bear | A bear in the pool | A backyard in Monrovia, California | the four tools of a news story on one page: passive, reported speech, must have, would have / the opinion text: for, against, in the end | a news story as printed | `text_bear` · `listen_town_meeting` · `speak_conversation` |
+
+Also for `appQuizzes`: `read_molasses`, `read_roanoke`, `read_valmeyer`,
+`read_letters`, `read_bottle_bill`, `read_daylight`, `hunt_garage`, `hunt_park`,
+`dictation`, `dictation_opinion`, `write_opinion`, `write_letter`, `vocabulary`.
+
+## What changes at B1 (both B1 books)
+
+- **Still Spanish beside the English.** The English course does not switch to
+  English-only explanations at B1 (GDI, 2026-12-13): `reading.en`, every
+  `intro`, `instruction`, `note` and the `more.write.model.en` stay Spanish.
+  Grammar terms appear in English as the reader meets them elsewhere:
+  «el *present perfect continuous*», «el *reported speech*».
+- **Longer and richer.** Reading 16–20 lines; sentences with two clauses,
+  a time phrase or a reason. Words: B1 vocabulary (abstract nouns are fine,
+  so fewer pictures: at least 12 pictured words still, for the picture check).
+- **True stories.** Where the place has one, the reading uses its real story
+  (the facts the course's reading about it already checked: read it in
+  `tool/english/b1_1.p1.mjs` … `b1_2.p2.mjs`), retold with the cast; never
+  contradict the course's text. No real living person as a character.
+- **Teach before asking** now covers all of A1.1–A2.2 plus this book's
+  earlier chapters; the grammar of a chapter is the course exercise named in
+  its row (read that exercise's tips in the course file before writing).
+- The course level files are `tool/english/b1_1.p1.mjs`, `b1_1.p2.mjs`,
+  `b1_2.p1.mjs`, `b1_2.p2.mjs` (not `<stem>.mjs`): look recordings and
+  exercises up there.

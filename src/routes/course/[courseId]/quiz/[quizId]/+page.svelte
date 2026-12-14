@@ -1069,16 +1069,6 @@
 	</main>
 </div>
 
-<!-- Once, on the first miss that waits for Next: that can be changed. -->
-<SideTip
-	open={sideTip.id === 'wait-after-miss'}
-	title={t('Take your time with mistakes')}
-	text={t('After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.')}
-	actionLabel={t('Open Settings')}
-	actionHref="/settings#after-miss"
-	ondismiss={(acted) => dismissTip(acted)}
-/>
-
 <!-- Once, after the fifth finished exercise: there is a weekly email. -->
 <SideTip
 	open={sideTip.id === 'newsletter'}

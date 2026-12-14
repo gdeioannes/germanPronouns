@@ -2291,12 +2291,6 @@ export const AR: Record<string, string> = {
 		"انتظر «التالي» بعد خطأ إملائي",
 	"When an answer counts as right but a letter was off, like a missing umlaut, the note about it stays until you press Next or Enter. Off by default: the exercise moves on by itself.":
 		"حين تُحسب الإجابة صحيحة لكن فيها حرف غير دقيق، مثل نقطتي الأوملاوت الناقصتين، تبقى الملاحظة حتى تضغط «التالي» أو Enter. متوقف افتراضيًا: ينتقل التمرين وحده.",
-	"Take your time with mistakes":
-		"خذ وقتك مع الأخطاء",
-	"After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.":
-		"بعد الإجابة الخاطئة، ينتظر التمرين الآن لتقرأ السبب. تفضّل المتابعة دون توقف؟ يمكنك تغيير ذلك في الإعدادات.",
-	"Open Settings":
-		"افتح الإعدادات",
 	"Got it":
 		"فهمت",
 	// ── Pins ─────────────────────────────────────────────────
@@ -3060,6 +3054,16 @@ export const AR: Record<string, string> = {
 		"الورق والتطبيق يعملان معًا",
 	"The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:":
 		"الكتاب كامل على الورق. لكن في كل صفحة رمز قصير (مثل {code}) وفي كل فصل رمز QR. يفتحان الصفحة نفسها في التطبيق المجاني، وهناك يمكنك:",
+	"Try chapter 1 in the app":
+		"جرّب الفصل الأول في التطبيق",
+	"Read it in the book. Hear it, speak it and check it in the free app.":
+		"اقرأ في الكتاب. واسمع وتكلّم وتحقّق في التطبيق المجاني.",
+	"Read it.":
+		"اقرأ.",
+	"Speak it.":
+		"تكلّم.",
+	"Say it out loud: repeat after the voice, then talk about the chapter with your own AI.":
+		"قلها بصوت عالٍ: كرّر بعد الصوت، ثم تحدّث عن الفصل مع الذكاء الاصطناعي الذي تستخدمه.",
 	"Hear it.":
 		"اسمع.",
 	"The story of every chapter, read aloud by German voices.":

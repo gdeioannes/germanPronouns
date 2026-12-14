@@ -1,6 +1,6 @@
 <script lang="ts">
 	// The English placement test, in Spanish: the shared test (PlacementTest)
-	// with the English course's words, items and lines, A1.1 to A2.2. The
+	// with the English course's words, items and lines, A1.1 to B1.2. The
 	// result sets the English deck's level (deckLevelKey), never the German one.
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
@@ -17,7 +17,9 @@
 		'A1.1': 'Estás empezando: saludar, presentarte, los números, la familia y pedir algo en un café. Aquí cada palabra nueva cuenta el doble.',
 		'A1.2': 'Ya tienes lo básico. Ahora toca tu día a día: la rutina, la semana, el tiempo, las compras y lo que te gusta hacer.',
 		'A2.1': 'Te defiendes con frases sencillas en presente. Lo siguiente es contar lo que pasó: el pasado, los viajes y cómo era todo antes.',
-		'A2.2': 'Cuentas historias y te haces entender. Te faltan los planes, los consejos, el médico, las compras con problemas y los correos bien escritos.'
+		'A2.2': 'Cuentas historias y te haces entender. Te faltan los planes, los consejos, el médico, las compras con problemas y los correos bien escritos.',
+		'B1.1': 'Te manejas bien en lo cotidiano. Ahora vienen las historias largas: lo que llevas tiempo haciendo, lo que había pasado antes, lo que harías si pudieras y lo que otros dijeron.',
+		'B1.2': 'Sigues una noticia y das tu opinión. Te falta pulir lo fino: la pasiva, lo que debió haber pasado, lo que habría sido distinto y cómo contrastar ideas.'
 	};
 
 	const wording: PlacementWording = {
@@ -30,7 +32,7 @@
 
 <Seo
 	title="Prueba de nivel de inglés gratis | Language Quiz"
-	description="Una prueba de nivel de inglés gratis para hispanohablantes, de A1 a A2: palabras, gramática, lectura y comprensión auditiva en unos diez minutos, y el nivel por el que empezar."
+	description="Una prueba de nivel de inglés gratis para hispanohablantes, de A1 a B1: palabras, gramática, lectura y comprensión auditiva en unos diez minutos, y el nivel por el que empezar."
 	path={ENGLISH_LEVEL_TEST}
 	only="es"
 	image={ENGLISH_IMAGE}

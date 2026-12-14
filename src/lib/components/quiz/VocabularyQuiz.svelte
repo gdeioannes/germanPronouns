@@ -34,7 +34,6 @@
 	import RunTracker from './RunTracker.svelte';
 	import { RUN_LENGTH, runPassed, STREAK_LAP_SIZE } from '$lib/domain/progress';
 	import { MIN_SHOW, progress } from '$lib/state/progress.svelte';
-	import { noteHeldMiss } from '$lib/state/sideTip.svelte';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
 	import { announce } from '$lib/a11y.svelte';
 	import { tick } from 'svelte';
@@ -406,7 +405,6 @@
 		// A miss waits for Next by default (Settings can turn that off).
 		const pause = progress.pauseFor(correct ? 'right' : 'wrong');
 		held = pause === null;
-		if (held && !correct) noteHeldMiss();
 		if (correct) wait(MIN_SHOW).then(() => (skip ??= moveOn));
 		else await wait(600).then(() => (skip = moveOn));
 		if (pause === null) {

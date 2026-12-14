@@ -581,7 +581,7 @@ Started or finished exercises, Continue / Practise / Review cards and the "All e
 | 41 | Suchbild: Der Antiquitätenladen | suchbild | Wortschatz |
 | 42 | Suchbild: Der Hafen | suchbild | Wortschatz |
 
-## Curso de inglés A1–A2 (`en_cert_a1`)
+## Curso de inglés A1–B1 (`en_cert_a1`)
 
 ### A1.1
 
@@ -779,3 +779,101 @@ Started or finished exercises, Continue / Practise / Review cards and the "All e
 | 43 | Escritura: Un correo cortés | writing | Will y won't · Peticiones corteses · Although, however, because of, so that, while, as soon as · Fórmulas de correo · Too y enough |
 | 44 | Escritura: Consejos para un amigo | writing | Will y won't · If it rains, we will stay home · Should y shouldn't: consejos · Must, have to, mustn't, don't have to · Who, which, that, where |
 | 45 | Vocabulario | vocabulary | — |
+
+### B1.1
+
+| # | Exercise | Type | Needs first |
+|---|---|---|---|
+| 1 | Present perfect continuous | fillBlank | — |
+| 2 | Simple or continuous | fillBlank | — |
+| 3 | Escucha: The man at the lighthouse | listening | Present perfect continuous · Simple or continuous |
+| 4 | Past perfect | fillBlank | — |
+| 5 | The tenses of a story | fillBlank | — |
+| 6 | Lectura: The man who mailed himself to freedom | reading | Past perfect · The tenses of a story |
+| 7 | Would, used to, be used to, get used to | fillBlank | — |
+| 8 | Escucha: My first Minnesota winter | listening | Would, used to, be used to, get used to |
+| 9 | Second conditional | fillBlank | — |
+| 10 | Wish e if only | fillBlank | — |
+| 11 | Lectura: The town under one roof | reading | Second conditional · Wish e if only |
+| 12 | Zero conditional, unless, in case | fillBlank | — |
+| 13 | Deduction: must, might, could, can't | fillBlank | — |
+| 14 | Escucha: At the lost-and-found counter | listening | Deduction: must, might, could, can't |
+| 15 | Reported speech | fillBlank | — |
+| 16 | Lectura: The night Martians landed on the radio | reading | The tenses of a story · Reported speech |
+| 17 | Escucha: What the landlord said | listening | Reported speech |
+| 18 | Dictado: Experiencias e historias | dictation | Present perfect continuous · Simple or continuous · Past perfect · The tenses of a story · Would, used to, be used to, get used to · Second conditional · Wish e if only · Zero conditional, unless, in case · Deduction: must, might, could, can't · Reported speech |
+| 19 | Pronunciación: have been, I'd, had y if I were | speakRepeat | Present perfect continuous · Past perfect · Would, used to, be used to, get used to · Second conditional · Wish e if only · Deduction: must, might, could, can't · Reported speech |
+| 20 | Conversación: Experiencias y cuánto llevas haciéndolo | speaking | Present perfect continuous · Simple or continuous · The tenses of a story · Would, used to, be used to, get used to · Second conditional · Wish e if only |
+| 21 | Question tags: isn't it? don't you? | fillBlank | — |
+| 22 | Few, a few, little, a little, plenty of, hardly any | fillBlank | — |
+| 23 | Lectura: The 127 Yard Sale | reading | Few, a few, little, a little, plenty of, hardly any |
+| 24 | Comparing more: as … as, much better, the more … the more | fillBlank | — |
+| 25 | Lectura: Two Portlands | reading | Comparing more: as … as, much better, the more … the more |
+| 26 | Remember, forget, stop, try, regret: -ing or to | fillBlank | — |
+| 27 | Phrasal verbs II: pick it up, look after, run out of | fillBlank | — |
+| 28 | Bored o boring, interested o interesting | fillBlank | — |
+| 29 | Work: apply for, hire, fire, quit, resume, shift | fillBlank | — |
+| 30 | Escucha: First day at a new job | listening | Question tags: isn't it? don't you? · Few, a few, little, a little, plenty of, hardly any · Bored o boring, interested o interesting · Work: apply for, hire, fire, quit, resume, shift |
+| 31 | Busca en la imagen: La oficina | suchbild | Work: apply for, hire, fire, quit, resume, shift |
+| 32 | Busca en la imagen: La consulta del médico | suchbild | — |
+| 33 | Take a break, have fun, catch a cold, keep in touch | fillBlank | — |
+| 34 | So y such: so tired, such a long day | fillBlank | — |
+| 35 | Lectura: The library that lends things | reading | Few, a few, little, a little, plenty of, hardly any · Comparing more: as … as, much better, the more … the more · So y such: so tired, such a long day |
+| 36 | Escucha: The man who collects golf balls | listening | Few, a few, little, a little, plenty of, hardly any · Bored o boring, interested o interesting · Work: apply for, hire, fire, quit, resume, shift · So y such: so tired, such a long day |
+| 37 | Lectura: The summer Niagara Falls went quiet | reading | Comparing more: as … as, much better, the more … the more · So y such: so tired, such a long day |
+| 38 | Texto con huecos: A letter from Grandma | reading | Present perfect continuous · Past perfect · Would, used to, be used to, get used to · Wish e if only · Reported speech · Question tags: isn't it? don't you? · Few, a few, little, a little, plenty of, hardly any · Remember, forget, stop, try, regret: -ing or to · Phrasal verbs II: pick it up, look after, run out of · Bored o boring, interested o interesting · Work: apply for, hire, fire, quit, resume, shift · Take a break, have fun, catch a cold, keep in touch · So y such: so tired, such a long day |
+| 39 | Escucha: A delayed flight | listening | Present perfect continuous · Question tags: isn't it? don't you? · Few, a few, little, a little, plenty of, hardly any · Bored o boring, interested o interesting · So y such: so tired, such a long day |
+| 40 | Dictado: Mensajes del trabajo | dictation | Present perfect continuous · Question tags: isn't it? don't you? · Few, a few, little, a little, plenty of, hardly any · Comparing more: as … as, much better, the more … the more · Remember, forget, stop, try, regret: -ing or to · Phrasal verbs II: pick it up, look after, run out of · Work: apply for, hire, fire, quit, resume, shift · So y such: so tired, such a long day |
+| 41 | Conversación: ¿Qué harías? | speaking | Second conditional · Wish e if only · Question tags: isn't it? don't you? · Comparing more: as … as, much better, the more … the more · Work: apply for, hire, fire, quit, resume, shift · So y such: so tired, such a long day |
+| 42 | Escritura: Una historia que te pasó | writing | Present perfect continuous · Past perfect · The tenses of a story · Would, used to, be used to, get used to · Bored o boring, interested o interesting · So y such: so tired, such a long day |
+| 43 | Escritura: Un correo para pedir un trabajo | writing | Present perfect continuous · Few, a few, little, a little, plenty of, hardly any · Work: apply for, hire, fire, quit, resume, shift · Take a break, have fun, catch a cold, keep in touch · So y such: so tired, such a long day |
+| 44 | Vocabulario | vocabulary | — |
+
+### B1.2
+
+| # | Exercise | Type | Needs first |
+|---|---|---|---|
+| 1 | Reported questions | fillBlank | — |
+| 2 | Reporting verbs: tell, ask, suggest, offer | fillBlank | — |
+| 3 | Escucha: The strangest job interview | listening | Reported questions · Reporting verbs: tell, ask, suggest, offer |
+| 4 | Passive in all tenses | fillBlank | — |
+| 5 | Have / get something done | fillBlank | — |
+| 6 | Lectura: The day Boston was flooded with molasses | reading | Passive in all tenses |
+| 7 | Escucha: At the hair salon | listening | Passive in all tenses · Have / get something done |
+| 8 | Third conditional | fillBlank | — |
+| 9 | Regrets: wish, if only, should have | fillBlank | — |
+| 10 | Escucha: The flight Sam missed | listening | Third conditional · Regrets: wish, if only, should have |
+| 11 | Deduction about the past | fillBlank | — |
+| 12 | Lectura: The colony that disappeared | reading | Passive in all tenses · Deduction about the past |
+| 13 | Non-defining relative clauses | fillBlank | — |
+| 14 | Future continuous and future perfect | fillBlank | — |
+| 15 | So do I, neither do I | fillBlank | — |
+| 16 | Lectura: The town that moved up the hill | reading | Passive in all tenses · Third conditional · Non-defining relative clauses |
+| 17 | Dictado: Noticias y lo que pudo pasar | dictation | Reported questions · Reporting verbs: tell, ask, suggest, offer · Passive in all tenses · Have / get something done · Third conditional · Regrets: wish, if only, should have · Deduction about the past · Non-defining relative clauses · Future continuous and future perfect · So do I, neither do I |
+| 18 | Pronunciación: would've, should've, must've y had been | speakRepeat | Reported questions · Third conditional · Regrets: wish, if only, should have · Deduction about the past · Future continuous and future perfect · So do I, neither do I |
+| 19 | Conversación: ¿Qué habrías hecho tú? | speaking | Reported questions · Reporting verbs: tell, ask, suggest, offer · Third conditional · Regrets: wish, if only, should have · Deduction about the past |
+| 20 | Contrast: despite, although, whereas, however | fillBlank | — |
+| 21 | Purpose and result: in order to, so as not to, therefore | fillBlank | — |
+| 22 | Preposition + -ing: interested in learning, before leaving | fillBlank | — |
+| 23 | Make, let, be allowed to | fillBlank | — |
+| 24 | Lectura: Letters to the editor: a four-day school week | reading | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore |
+| 25 | Giving opinions: in my opinion, I see your point, agree with | fillBlank | — |
+| 26 | Escucha: A town meeting about the old movie theater | listening | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Make, let, be allowed to · Giving opinions: in my opinion, I see your point, agree with |
+| 27 | Word formation: -tion, -ment, -ness, -ful, -less, un-, dis- | fillBlank | — |
+| 28 | Articles: the, or no article | fillBlank | — |
+| 29 | Phrasal verbs III: find out, point out, bring up, come up with, put off, give up | fillBlank | — |
+| 30 | The news: headline, article, reporter, source, breaking news, fake | fillBlank | — |
+| 31 | Escucha: The eight o'clock news | listening | Passive in all tenses · Purpose and result: in order to, so as not to, therefore · The news: headline, article, reporter, source, breaking news, fake |
+| 32 | Busca en la imagen: El garaje | suchbild | Purpose and result: in order to, so as not to, therefore |
+| 33 | Busca en la imagen: El parque | suchbild | Articles: the, or no article |
+| 34 | The environment: recycle, waste, reusable, renewable, endangered | fillBlank | Word formation: -tion, -ment, -ness, -ful, -less, un-, dis- |
+| 35 | Lectura: The bottle bill: ten cents to clean a state | reading | Passive in all tenses · Contrast: despite, although, whereas, however · The environment: recycle, waste, reusable, renewable, endangered |
+| 36 | Technology: charger, password, update, download, back up, the cloud | fillBlank | Preposition + -ing: interested in learning, before leaving |
+| 37 | Escucha: Two parents talk about screen time | listening | Contrast: despite, although, whereas, however · Make, let, be allowed to · Giving opinions: in my opinion, I see your point, agree with · Technology: charger, password, update, download, back up, the cloud |
+| 38 | Lectura: Why do the clocks change? | reading | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Giving opinions: in my opinion, I see your point, agree with · Articles: the, or no article |
+| 39 | Texto con huecos: A bear in the pool | reading | Reporting verbs: tell, ask, suggest, offer · Passive in all tenses · Deduction about the past · Non-defining relative clauses · Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Preposition + -ing: interested in learning, before leaving · Make, let, be allowed to · Giving opinions: in my opinion, I see your point, agree with · Word formation: -tion, -ment, -ness, -ful, -less, un-, dis- · The news: headline, article, reporter, source, breaking news, fake · The environment: recycle, waste, reusable, renewable, endangered · Technology: charger, password, update, download, back up, the cloud |
+| 40 | Dictado: Opiniones y debates | dictation | Passive in all tenses · Deduction about the past · Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Preposition + -ing: interested in learning, before leaving · Make, let, be allowed to · Giving opinions: in my opinion, I see your point, agree with · The news: headline, article, reporter, source, breaking news, fake · The environment: recycle, waste, reusable, renewable, endangered · Technology: charger, password, update, download, back up, the cloud |
+| 41 | Conversación: Un debate | speaking | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Make, let, be allowed to · Giving opinions: in my opinion, I see your point, agree with · The news: headline, article, reporter, source, breaking news, fake · The environment: recycle, waste, reusable, renewable, endangered · Technology: charger, password, update, download, back up, the cloud |
+| 42 | Escritura: Un texto de opinión | writing | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Preposition + -ing: interested in learning, before leaving · Giving opinions: in my opinion, I see your point, agree with · The environment: recycle, waste, reusable, renewable, endangered · Technology: charger, password, update, download, back up, the cloud |
+| 43 | Escritura: Una carta formal | writing | Reporting verbs: tell, ask, suggest, offer · Passive in all tenses · Purpose and result: in order to, so as not to, therefore · Giving opinions: in my opinion, I see your point, agree with · Technology: charger, password, update, download, back up, the cloud |
+| 44 | Vocabulario | vocabulary | — |

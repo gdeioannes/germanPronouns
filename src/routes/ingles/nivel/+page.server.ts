@@ -7,7 +7,7 @@ import type { PageServerLoad } from './$types';
 /**
  * The English placement test, like the German one (/level-check/test): the
  * word bank and the placement bank ride whole in the prerendered page, so each
- * test draws its own items in the browser. A1.1 to A2.2, the course's levels.
+ * test draws its own items in the browser. A1.1 to B1.2, the course's levels.
  */
 export const load: PageServerLoad = async () => {
 	const words = (await import('$content/wordcheck/en.json')).default as unknown as WordCheckBank;

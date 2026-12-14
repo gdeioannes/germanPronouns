@@ -2383,12 +2383,6 @@ export const UK: Record<string, string> = {
 		"Чекати на «Далі» після описки",
 	"When an answer counts as right but a letter was off, like a missing umlaut, the note about it stays until you press Next or Enter. Off by default: the exercise moves on by itself.":
 		"Коли відповідь зараховано, але одна літера була неправильна, наприклад, бракує умлауту, примітка про це залишається, доки ти не натиснеш «Далі» або Enter. Типово вимкнено: вправа переходить далі сама.",
-	"Take your time with mistakes":
-		"Не поспішай із помилками",
-	"After a wrong answer, the exercise now waits so you can read why. Prefer to keep going? You can change this in Settings.":
-		"Після неправильної відповіді вправа тепер чекає: є час прочитати чому. Хочеш іти далі без пауз? Це можна змінити в Налаштуваннях.",
-	"Open Settings":
-		"Відкрити Налаштування",
 	"Got it":
 		"Зрозуміло",
 	// ── Pins ─────────────────────────────────────────────────
@@ -3062,6 +3056,16 @@ export const UK: Record<string, string> = {
 		"Папір і застосунок працюють разом",
 	"The book is complete on paper. But every page carries a short code (like {code}) and every chapter a QR code. They open the same page in the free app, where you can:":
 		"Книга повна й на папері. Але на кожній сторінці є короткий код (як-от {code}), а в кожному розділі — QR-код. Вони відкривають ту саму сторінку в безкоштовному застосунку, де ви можете:",
+	"Try chapter 1 in the app":
+		"Спробувати розділ 1 у застосунку",
+	"Read it in the book. Hear it, speak it and check it in the free app.":
+		"Читай у книжці. Слухай, говори й перевіряй у безкоштовному застосунку.",
+	"Read it.":
+		"Прочитати.",
+	"Speak it.":
+		"Говорити.",
+	"Say it out loud: repeat after the voice, then talk about the chapter with your own AI.":
+		"Скажи це вголос: повторюй за голосом, а потім поговори про розділ зі своїм ШІ.",
 	"Hear it.":
 		"Послухати.",
 	"The story of every chapter, read aloud by German voices.":

@@ -155,7 +155,7 @@ for (const file of readdirSync(`${root}static/img`)) {
 				kicker: `Inglés ${group.level}`,
 				title: module?.title ?? group.title.replace(/^[ABC][12](\.\d)?\s*·\s*/, ''),
 				sub: `${count} ejercicios gratis con audio · ${module?.subtitle ?? 'explicados en español'}`,
-				foot: 'languagequiz.org · curso de inglés gratis, A1–A2'
+				foot: 'languagequiz.org · curso de inglés gratis, A1–B1'
 			})
 		});
 	}

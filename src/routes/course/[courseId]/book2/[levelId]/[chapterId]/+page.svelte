@@ -46,7 +46,7 @@
 	// A book explained in another language than English has no translation overlay.
 	const c = $derived(W.reader === 'en' ? inLangChapter(data.chapter, data.level) : data.chapter);
 	const german = $derived(!!c.german);
-	const english = $derived(!hidesEnglish(data.level));
+	const english = $derived(!hidesEnglish(data.level, data.courseId));
 	const parts = $derived(chapterParts(c, W));
 	const exerciseParts = $derived(parts.filter((p) => p.exercises.length));
 	const total = $derived(exerciseParts.reduce((n, p) => n + p.exercises.length, 0));

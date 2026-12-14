@@ -1,0 +1,1470 @@
+{
+	"id": "box",
+	"n": 2,
+	"title": "The man in the box",
+	"subtitle": "El past perfect: had left, hadn't eaten, y los tres pasados de una historia",
+	"world": "Old City, Philadelphia",
+	"accent": "mustard",
+	"quiz": "en_b1_1_past_perfect",
+	"listenQuiz": "en_b1_1_listen_lighthouse",
+	"speakQuiz": "en_b1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "The box, freedom, the museum",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_box",
+				"for": "How do you do, gentlemen?",
+				"note": "Lee el texto largo y contesta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_past_perfect",
+				"for": "Had done",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_narrative",
+				"for": "The tenses of a story",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_read_box",
+				"for": "The story behind the label",
+				"note": "Lee la historia de Henry Brown con más detalle y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_past_perfect",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases para practicar esta regla."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_narrative",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases para practicar esta regla."
+			},
+			{
+				"quiz": "en_b1_1_listen_lighthouse",
+				"for": "Listen again",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			},
+			{
+				"quiz": "en_b1_1_write_story",
+				"for": "A story with a \"before\"",
+				"note": "Escribe una historia tuya, con lo que había pasado antes."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una caja, un viaje de hace casi doscientos años y un museo de historia. Varias ya las conoces (las ocho primeras, *lid* y *wagon*): sirven de repaso. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "The box and its journey · la caja y su viaje",
+				"items": [
+					{
+						"de": "crate",
+						"en": "cajón, caja de madera",
+						"image": "kiste"
+					},
+					{
+						"de": "stamp",
+						"en": "sello",
+						"image": "stempel"
+					},
+					{
+						"de": "suitcase",
+						"en": "maleta",
+						"image": "koffer"
+					},
+					{
+						"de": "top hat",
+						"en": "sombrero de copa",
+						"image": "zylinder"
+					},
+					{
+						"de": "wheel",
+						"en": "rueda",
+						"image": "wagenrad"
+					},
+					{
+						"de": "horse",
+						"en": "caballo",
+						"image": "bk_pferd"
+					},
+					{
+						"de": "river",
+						"en": "río",
+						"image": "fluss"
+					},
+					{
+						"de": "bridge",
+						"en": "puente",
+						"image": "cpd_bruecke"
+					},
+					{
+						"de": "lid",
+						"en": "tapa",
+						"image": "enb_lid"
+					},
+					{
+						"de": "parcel",
+						"en": "paquete",
+						"image": "paket"
+					},
+					{
+						"de": "barrel",
+						"en": "barril",
+						"image": "cpd_fass"
+					},
+					{
+						"de": "chain",
+						"en": "cadena",
+						"image": "kette"
+					},
+					{
+						"de": "wagon",
+						"en": "carreta",
+						"image": "enb_wagon"
+					},
+					{
+						"de": "steamboat",
+						"en": "barco de vapor",
+						"image": "enb_steamboat"
+					}
+				]
+			},
+			{
+				"title": "Freedom and courage · libertad y valor",
+				"items": [
+					{
+						"de": "slavery",
+						"en": "esclavitud"
+					},
+					{
+						"de": "freedom",
+						"en": "libertad"
+					},
+					{
+						"de": "escape",
+						"en": "fuga, huida"
+					},
+					{
+						"de": "courage",
+						"en": "valor"
+					},
+					{
+						"de": "abolitionist",
+						"en": "abolicionista"
+					},
+					{
+						"de": "fugitive",
+						"en": "fugitivo"
+					},
+					{
+						"de": "society",
+						"en": "sociedad, asociación"
+					},
+					{
+						"de": "law",
+						"en": "ley"
+					},
+					{
+						"de": "journey",
+						"en": "viaje"
+					}
+				]
+			},
+			{
+				"title": "In the museum · en el museo",
+				"items": [
+					{
+						"de": "exhibit",
+						"en": "pieza expuesta",
+						"image": "enb_exhibit"
+					},
+					{
+						"de": "exhibition",
+						"en": "exposición"
+					},
+					{
+						"de": "curator",
+						"en": "curador, curadora"
+					},
+					{
+						"de": "artifact",
+						"en": "objeto histórico"
+					},
+					{
+						"de": "archive",
+						"en": "archivo",
+						"image": "enb_archive"
+					},
+					{
+						"de": "plaque",
+						"en": "placa",
+						"image": "enb_plaque"
+					},
+					{
+						"de": "replica",
+						"en": "réplica"
+					},
+					{
+						"de": "souvenir",
+						"en": "recuerdo (objeto)",
+						"image": "enb_souvenir"
+					},
+					{
+						"de": "brochure",
+						"en": "folleto",
+						"image": "enb_brochure"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "When we arrived, the train had left.",
+				"en": "Cuando llegamos, el tren ya había salido."
+			},
+			{
+				"de": "She hadn't eaten all day.",
+				"en": "No había comido en todo el día."
+			},
+			{
+				"de": "Had you ever been there before? · Yes, I had.",
+				"en": "¿Habías estado allí antes? · Sí."
+			},
+			{
+				"de": "He had never seen snow before.",
+				"en": "Nunca había visto nieve."
+			},
+			{
+				"de": "By the time I got home, everyone had gone to bed.",
+				"en": "Para cuando llegué a casa, todos se habían acostado."
+			},
+			{
+				"de": "I couldn't get in because I had lost my keys.",
+				"en": "No pude entrar porque había perdido las llaves."
+			},
+			{
+				"de": "First he made a plan. Then he took a risk.",
+				"en": "Primero hizo un plan. Luego se arriesgó."
+			},
+			{
+				"de": "It was raining when we left.",
+				"en": "Llovía cuando salimos."
+			},
+			{
+				"de": "While we were walking, it started to snow.",
+				"en": "Mientras caminábamos, empezó a nevar."
+			},
+			{
+				"de": "Suddenly the lights went out.",
+				"en": "De repente se fue la luz."
+			}
+		],
+		"more": "More words for a story · más palabras para una historia"
+	},
+	"opener": {
+		"photo": "b2en31_box_opener",
+		"caption": "Christ Church in Old City, Philadelphia.",
+		"questions": [
+			"What color are the bricks?",
+			"Is there a fence in front of the church?",
+			"What color are the leaves on the right?"
+		],
+		"fact": "Esta es Christ Church, en Old City, uno de los barrios más antiguos de Filadelfia. La iglesia actual es del siglo XVIII.",
+		"en": {
+			"caption": "Christ Church, en Old City, Filadelfia.",
+			"questions": [
+				"¿De qué color son los ladrillos?",
+				"¿Hay una reja delante de la iglesia?",
+				"¿De qué color son las hojas de la derecha?"
+			]
+		},
+		"labels": [
+			{
+				"de": "copper roof",
+				"x": 12,
+				"y": 50,
+				"en": "techo de cobre"
+			},
+			{
+				"de": "balustrade",
+				"x": 25,
+				"y": 57,
+				"en": "balaustrada"
+			},
+			{
+				"de": "cornice",
+				"x": 8,
+				"y": 63,
+				"en": "cornisa"
+			},
+			{
+				"de": "arched window",
+				"x": 36.5,
+				"y": 70.5,
+				"en": "ventana con arco"
+			},
+			{
+				"de": "brickwork",
+				"x": 30,
+				"y": 80,
+				"en": "pared de ladrillos"
+			},
+			{
+				"de": "trunk",
+				"x": 52,
+				"y": 82,
+				"en": "tronco"
+			},
+			{
+				"de": "branch",
+				"x": 88,
+				"y": 41,
+				"side": "left",
+				"en": "rama"
+			},
+			{
+				"de": "lamppost",
+				"x": 8,
+				"y": 84,
+				"en": "farola",
+				"image": "laterne"
+			},
+			{
+				"de": "flagpole",
+				"x": 78,
+				"y": 66,
+				"side": "left",
+				"en": "asta de bandera"
+			},
+			{
+				"de": "leaves",
+				"x": 88,
+				"y": 72,
+				"side": "left",
+				"en": "hojas"
+			},
+			{
+				"de": "fence",
+				"x": 58,
+				"y": 93,
+				"en": "reja, cerca"
+			}
+		]
+	},
+	"reading": {
+		"title": "How do you do, gentlemen?",
+		"intro": "Ms. Grant lleva a su clase por Old City, en Filadelfia. En una exposición, Mr. Reed cuenta una historia verdadera de 1849. *Gentlemen* es «caballeros»; *upside down*, «boca abajo»; *express mail*, «correo expreso».",
+		"photos": [
+			{
+				"photo": "b2en31_box_read1",
+				"caption": "Brick houses in Old City. Some of them are more than two hundred years old."
+			},
+			{
+				"photo": "b2en31_box_read2",
+				"caption": "Independence Hall, a famous old building in Philadelphia."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This is Old City, class. In 1849, a man arrived in this city in a very strange way."
+			},
+			{
+				"who": "Omar",
+				"de": "In 1849? Then he didn't come by plane."
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "No plane. He came in a box. His name was Henry Brown."
+			},
+			{
+				"who": "Ana",
+				"de": "In a box? How big was it?"
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "About three feet long, like this wooden crate. Brown had to curl up inside."
+			},
+			{
+				"who": "Omar",
+				"de": "Why did he do that?"
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "He had been born into slavery in Virginia. In 1848, his wife and children had been sold, and he knew he would probably never see them again. He decided he had nothing left to lose."
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "Friends helped him. They made the box, packed a little water, cut small holes for air, wrote an address in Philadelphia on the lid, and sent it by express mail."
+			},
+			{
+				"who": "Ana",
+				"de": "How did the box travel?"
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "By wagon, train and steamboat. The journey took about twenty-seven hours. A label said \"This side up,\" but workers sometimes turned the box upside down."
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "When the box finally arrived, members of the Anti-Slavery Society opened it carefully. At first, nobody inside moved."
+			},
+			{
+				"who": "Ana",
+				"de": "Was he alive?"
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "He sat up and said, \"How do you do, gentlemen?\""
+			},
+			{
+				"who": "Omar",
+				"de": "After twenty-seven hours, he was polite!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "He had survived. After that, people called him Henry \"Box\" Brown."
+			},
+			{
+				"de": "For a minute, nobody says a word. Omar, who had just made a joke, looks at the box again."
+			},
+			{
+				"who": "Omar",
+				"de": "I had never heard this story before. Why hadn't I learned it at school?"
+			},
+			{
+				"who": "Mr. Reed",
+				"de": "That is why we have this exhibition."
+			}
+		],
+		"en": "Ms. Grant: Esto es Old City, clase. En 1849, un hombre llegó a esta ciudad de una manera muy extraña. · Omar: ¿En 1849? Entonces no vino en avión. · Mr. Reed: Nada de avión. Vino en una caja. Se llamaba Henry Brown. · Ana: ¿En una caja? ¿De qué tamaño era? · Mr. Reed: Unos tres pies de largo, como este cajón de madera. Brown tuvo que acurrucarse dentro. · Omar: ¿Por qué hizo eso? · Mr. Reed: Había nacido esclavo en Virginia. En 1848 habían vendido a su mujer y a sus hijos, y sabía que probablemente nunca volvería a verlos. Decidió que ya no tenía nada que perder. · Mr. Reed: Unos amigos lo ayudaron. Hicieron la caja, pusieron un poco de agua, hicieron pequeños agujeros para el aire, escribieron en la tapa una dirección de Filadelfia y la enviaron por correo expreso. · Ana: ¿Cómo viajó la caja? · Mr. Reed: En carreta, en tren y en barco de vapor. El viaje duró unas veintisiete horas. Una etiqueta decía «This side up» (este lado hacia arriba), pero los trabajadores a veces ponían la caja boca abajo. · Mr. Reed: Cuando la caja por fin llegó, miembros de la Sociedad Antiesclavista la abrieron con cuidado. Al principio, nadie se movió dentro. · Ana: ¿Estaba vivo? · Mr. Reed: Se sentó y dijo: «¿Cómo están, caballeros?». · Omar: ¡Después de veintisiete horas, fue educado! · Ms. Grant: Había sobrevivido. Después de eso, la gente lo llamó Henry «Box» Brown. · Durante un minuto nadie dice una palabra. Omar, que acababa de hacer un chiste, vuelve a mirar la caja. · Omar: Nunca había oído esta historia. ¿Por qué no la había aprendido en la escuela? · Mr. Reed: Por eso tenemos esta exposición.",
+		"fact": "Brown dio después discursos contra la esclavitud. En 1850 se mudó a Inglaterra, donde siguió contando su historia.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The box was about",
+						"options": [
+							"three feet",
+							"ten feet"
+						],
+						"after": "long.",
+						"answer": "three feet"
+					},
+					{
+						"before": "Brown's wife and children had been",
+						"options": [
+							"sold",
+							"lost"
+						],
+						"after": "in 1848.",
+						"answer": "sold"
+					},
+					{
+						"before": "The friends wrote an address on the",
+						"options": [
+							"lid",
+							"wheel"
+						],
+						"after": ".",
+						"answer": "lid"
+					},
+					{
+						"before": "The journey took about",
+						"options": [
+							"twenty-seven hours",
+							"two days"
+						],
+						"after": ".",
+						"answer": "twenty-seven hours"
+					},
+					{
+						"before": "When the box arrived, members of the",
+						"options": [
+							"Anti-Slavery Society",
+							"police"
+						],
+						"after": "opened it.",
+						"answer": "Anti-Slavery Society"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Omar, Ms. Grant, Mr. Reed o Brown.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says \"No plane. He came in a box\"?",
+						"answer": "Mr. Reed"
+					},
+					{
+						"prompt": "Who had been born into slavery in Virginia?",
+						"answer": "Brown"
+					},
+					{
+						"prompt": "Who asks \"Was he alive?\"",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says \"After twenty-seven hours, he was polite!\"?",
+						"answer": "Omar"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Had done",
+			"subheading": "Lo que pasó antes de otro momento del pasado: el past perfect",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The form",
+					"head": [
+						{
+							"text": ""
+						},
+						{
+							"text": "afirmativa"
+						},
+						{
+							"text": "negativa"
+						},
+						{
+							"text": "pregunta"
+						}
+					],
+					"rows": [
+						[
+							"*I · you · we · they*",
+							"They **had** left",
+							"They **hadn't** left",
+							"**Had** they left?"
+						],
+						[
+							"*he · she · it*",
+							"She **had** gone",
+							"She **hadn't** gone",
+							"**Had** she gone?"
+						]
+					],
+					"note": "Es el *past perfect*: *had* + el participio. *Had* no cambia nunca, con ninguna persona. Se contrae: *I'd left*, *she'd gone*. La respuesta corta: *Yes, I had.* / *No, I hadn't.*"
+				},
+				{
+					"kind": "pairs",
+					"title": "Había + participio",
+					"rows": [
+						{
+							"a": "The train had left.",
+							"b": "El tren había salido."
+						},
+						{
+							"a": "She hadn't eaten all day.",
+							"b": "No había comido en todo el día."
+						},
+						{
+							"a": "We had already arrived.",
+							"b": "Ya habíamos llegado."
+						},
+						{
+							"a": "Had you been there before?",
+							"b": "¿Habías estado allí antes?"
+						}
+					]
+				},
+				{
+					"kind": "timeline",
+					"title": "First and second",
+					"marks": [
+						{
+							"de": "The train had left.",
+							"en": "primero (past perfect)",
+							"at": -2.2
+						},
+						{
+							"de": "We got to the station.",
+							"en": "después (past simple)",
+							"at": -0.8
+						}
+					],
+					"note": "Palabras que avisan del pasado anterior: *by the time* (para cuando), *already* (ya), *never … before* (nunca … antes), *yet* en negativas (todavía no): *By the time we arrived, the movie had started.*"
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Had + participio, no el pasado",
+					"text": "Después de *had* va el participio: mal *she had went* y mal *I didn't had*. Bien: **she had gone** y **I hadn't had**. Y no uses *have* para el pasado anterior: mal *When I arrived, the train has left*; bien **the train had left**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "When we got to the station, the train",
+						"options": [
+							"had left",
+							"has left"
+						],
+						"after": ".",
+						"answer": "had left"
+					},
+					{
+						"before": "She",
+						"options": [
+							"hadn't",
+							"didn't"
+						],
+						"after": "eaten all day.",
+						"answer": "hadn't"
+					},
+					{
+						"before": "I had never",
+						"options": [
+							"seen",
+							"saw"
+						],
+						"after": "snow before.",
+						"answer": "seen"
+					},
+					{
+						"before": "",
+						"options": [
+							"Had",
+							"Did"
+						],
+						"after": "you ever been there before?",
+						"answer": "Had"
+					},
+					{
+						"before": "By the time he arrived, we",
+						"options": [
+							"had eaten",
+							"have eaten"
+						],
+						"after": "everything.",
+						"answer": "had eaten"
+					},
+					{
+						"before": "He had",
+						"options": [
+							"gone",
+							"went"
+						],
+						"after": "to bed.",
+						"answer": "gone"
+					}
+				]
+			},
+			"fact": "El inglés americano contrae *had* a *'d*: *I'd left*. Cuidado: *'d* también puede ser *would*. Si sigue un participio, es *had*."
+		},
+		{
+			"heading": "The tenses of a story",
+			"subheading": "Hechos, fondo y lo que ya había pasado: tres pasados que trabajan juntos",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three tenses, three jobs",
+					"head": [
+						{
+							"text": "tiempo"
+						},
+						{
+							"text": "trabajo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**past simple**",
+							"los hechos, uno tras otro",
+							"I opened the door."
+						],
+						[
+							"**past continuous**",
+							"el fondo, lo que estaba pasando",
+							"It was raining."
+						],
+						[
+							"**past perfect**",
+							"lo que ya había pasado antes",
+							"I had forgotten my keys."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "While and when",
+					"rows": [
+						{
+							"a": "While I was cooking, the phone rang.",
+							"b": "Mientras cocinaba, sonó el teléfono. (*while* + acción larga)"
+						},
+						{
+							"a": "I was walking home when it started to rain.",
+							"b": "Iba caminando a casa cuando empezó a llover. (*when* + acción corta)"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Words to order a story",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**first … then**",
+							"primero … luego",
+							"First I called him. Then I waited."
+						],
+						[
+							"**after that**",
+							"después de eso",
+							"After that, he became famous."
+						],
+						[
+							"**suddenly**",
+							"de repente",
+							"Suddenly, the lights went out."
+						],
+						[
+							"**in the end**",
+							"al final",
+							"In the end, we found the keys."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Los hechos de la historia, en past simple",
+					"text": "El *past perfect* no es para los hechos principales: mal *I had opened the door and saw a box*. Bien: **I opened the door and saw a box. The box had been there since morning.** Y lo que estaba en curso lleva *was / were* + *-ing*: mal *While I cooked, the phone rang*; bien **While I was cooking, the phone rang.**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "While I",
+						"options": [
+							"was cooking",
+							"had cooked"
+						],
+						"after": ", the phone rang.",
+						"answer": "was cooking"
+					},
+					{
+						"before": "I was walking home when I",
+						"options": [
+							"heard",
+							"was hearing"
+						],
+						"after": "a strange noise.",
+						"answer": "heard"
+					},
+					{
+						"before": "The room was dark because somebody",
+						"options": [
+							"had turned off",
+							"was turning off"
+						],
+						"after": "the lights.",
+						"answer": "had turned off"
+					},
+					{
+						"before": "",
+						"options": [
+							"Suddenly",
+							"Usually"
+						],
+						"after": ", the lights went out.",
+						"answer": "Suddenly"
+					},
+					{
+						"before": "Tom couldn't get in. He",
+						"options": [
+							"had left",
+							"was leaving"
+						],
+						"after": "his keys at work.",
+						"answer": "had left"
+					},
+					{
+						"before": "First I opened the door, and",
+						"options": [
+							"then",
+							"while"
+						],
+						"after": "the dog ran out.",
+						"answer": "then"
+					}
+				]
+			},
+			"fact": "La mayoría de las frases de una historia están en *past simple*; el *past perfect* explica lo que pasó antes."
+		}
+	],
+	"document": {
+		"photo": "b2en31_box_doc",
+		"caption": "A museum exhibit label",
+		"intro": "La etiqueta de una pieza de un museo. El museo y la sociedad son inventados. *Gift of* es «donado por»; *himself*, «a sí mismo».",
+		"fact": "En los museos, cada pieza tiene una etiqueta así: título, explicación corta, material y a veces quién la donó.",
+		"tasks": [
+			{
+				"title": "Read the label",
+				"instruction": "Lee la etiqueta y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The box is a",
+						"after": "of the real crate.",
+						"answer": "replica"
+					},
+					{
+						"before": "Brown went from",
+						"after": ", Virginia.",
+						"answer": "Richmond"
+					},
+					{
+						"before": "He went to",
+						"after": ", Pennsylvania.",
+						"answer": "Philadelphia"
+					},
+					{
+						"before": "The box is about",
+						"after": "feet long.",
+						"answer": "3"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la etiqueta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The box is made of",
+						"options": [
+							"wood",
+							"metal"
+						],
+						"after": ".",
+						"answer": "wood"
+					},
+					{
+						"before": "Brown traveled by wagon, train and",
+						"options": [
+							"steamboat",
+							"plane"
+						],
+						"after": ".",
+						"answer": "steamboat"
+					},
+					{
+						"before": "Please do not",
+						"options": [
+							"touch",
+							"open"
+						],
+						"after": "the box.",
+						"answer": "touch"
+					},
+					{
+						"before": "The box is a gift of the Old City",
+						"options": [
+							"Historical Society",
+							"Museum Shop"
+						],
+						"after": ".",
+						"answer": "Historical Society"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Past simple or past perfect?",
+			"instruction": "Rodea la forma correcta. Piensa: ¿qué pasó primero?",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "By the time we got to the station, the train",
+					"options": [
+						"left",
+						"had left"
+					],
+					"after": ".",
+					"answer": "had left"
+				},
+				{
+					"before": "When I woke up, the snow",
+					"options": [
+						"had melted",
+						"has melted"
+					],
+					"after": ".",
+					"answer": "had melted"
+				},
+				{
+					"before": "We were hungry because we",
+					"options": [
+						"hadn't eaten",
+						"didn't eat"
+					],
+					"after": "since breakfast.",
+					"answer": "hadn't eaten"
+				},
+				{
+					"before": "The concert started and we",
+					"options": [
+						"sat down",
+						"had sat down"
+					],
+					"after": ".",
+					"answer": "sat down"
+				},
+				{
+					"before": "She was nervous. She",
+					"options": [
+						"had never been",
+						"never was"
+					],
+					"after": "there before.",
+					"answer": "had never been"
+				},
+				{
+					"before": "Brown's friends closed the lid and",
+					"options": [
+						"sent it",
+						"had sent it"
+					],
+					"after": "by express mail.",
+					"answer": "sent it"
+				}
+			]
+		},
+		{
+			"title": "Had + participle",
+			"instruction": "Escribe *had* o *hadn't* y el participio del verbo que va entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "By the time we arrived, the movie",
+					"after": "(start).",
+					"answer": "had started"
+				},
+				{
+					"before": "Somebody",
+					"after": "(take) my umbrella.",
+					"answer": "had taken"
+				},
+				{
+					"before": "He didn't know the news because nobody",
+					"after": "(tell) him.",
+					"answer": "had told"
+				},
+				{
+					"before": "I",
+					"after": "(never, eat) pizza before that trip.",
+					"answer": "had never eaten"
+				},
+				{
+					"before": "The road was dry. It",
+					"after": "(rain) for weeks.",
+					"answer": "hadn't rained"
+				},
+				{
+					"before": "She didn't recognize him. He",
+					"after": "(grow) a beard.",
+					"answer": "had grown"
+				}
+			]
+		},
+		{
+			"title": "Because …",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"Brown decided to escape because his wife and children",
+				"The box could go to Philadelphia because his friends",
+				"Brown could breathe because his friends",
+				"Omar was surprised because he",
+				"They opened the box carefully because they didn't know if he",
+				"Mr. Reed told the story well because he"
+			],
+			"right": [
+				"had told it many times.",
+				"had written the address on the lid.",
+				"had never heard the story before.",
+				"had survived.",
+				"had cut small holes in the box.",
+				"had been sold."
+			],
+			"answers": [
+				5,
+				1,
+				4,
+				2,
+				3,
+				0
+			]
+		},
+		{
+			"title": "The tenses of a story",
+			"instruction": "Rodea la forma que cuenta bien la historia.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "While Ana",
+					"options": [
+						"was visiting",
+						"had visited"
+					],
+					"after": "the museum, her phone rang.",
+					"answer": "was visiting"
+				},
+				{
+					"before": "I",
+					"options": [
+						"was walking",
+						"walked"
+					],
+					"after": "to class when I met an old friend.",
+					"answer": "was walking"
+				},
+				{
+					"before": "Tom was late because he",
+					"options": [
+						"had lost",
+						"was losing"
+					],
+					"after": "his bus pass.",
+					"answer": "had lost"
+				},
+				{
+					"before": "When I got home, the kids",
+					"options": [
+						"had eaten",
+						"have eaten"
+					],
+					"after": "the whole cake!",
+					"answer": "had eaten"
+				},
+				{
+					"before": "It",
+					"options": [
+						"was raining",
+						"is raining"
+					],
+					"after": "when we left the museum, so we ran to the car.",
+					"answer": "was raining"
+				},
+				{
+					"before": "First Ben opened the door.",
+					"options": [
+						"Then",
+						"Usually"
+					],
+					"after": ", the dog ran out.",
+					"answer": "Then"
+				}
+			]
+		},
+		{
+			"title": "Before or after?",
+			"instruction": "Escribe cada frase en su columna: lo que pasó antes de que enviaran la caja, o después.",
+			"kind": "sort",
+			"columns": [
+				"before the box was sent",
+				"after the box was sent"
+			],
+			"words": [
+				"His wife and children were sold.",
+				"His friends made the box.",
+				"The box traveled by wagon, train and steamboat.",
+				"The Anti-Slavery Society opened the box.",
+				"He had nothing left to lose.",
+				"People called him Henry \"Box\" Brown."
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Walt and his lighthouse",
+			"instruction": "Escucha la grabación del código: es la entrevista a Walt, en un faro del lago Michigan, otra vez, con otras frases. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Walt worked for a ___ company in Chicago.",
+					"answer": "shipping"
+				},
+				{
+					"prompt": "People have been posting ___ of the lighthouse.",
+					"answer": "photos"
+				},
+				{
+					"prompt": "It takes ___ people to run the lamp.",
+					"answer": "two"
+				},
+				{
+					"prompt": "Walt stayed one night, during a ___ in October.",
+					"answer": "storm"
+				},
+				{
+					"prompt": "Walt's ___ says he should stop.",
+					"answer": "wife"
+				},
+				{
+					"prompt": "The tower has been guiding ships for more than a ___ years.",
+					"answer": "hundred"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "When I arrived, the train has left.",
+					"answer": "When I arrived, the train had left."
+				},
+				{
+					"prompt": "She had went home.",
+					"answer": "She had gone home."
+				},
+				{
+					"prompt": "They hadn't arrive yet.",
+					"answer": "They hadn't arrived yet."
+				},
+				{
+					"prompt": "Had you ate before?",
+					"answer": "Had you eaten before?"
+				},
+				{
+					"prompt": "By the time we arrived, the movie started.",
+					"answer": "By the time we arrived, the movie had started."
+				},
+				{
+					"prompt": "While I cooking, the phone rang.",
+					"answer": "While I was cooking, the phone rang."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "curl up",
+						"en": "acurrucarse",
+						"eg": "The cat *curls up* on the bed."
+					},
+					{
+						"de": "pack",
+						"en": "empacar",
+						"eg": "Please *pack* a little water."
+					},
+					{
+						"de": "mail",
+						"en": "enviar por correo",
+						"eg": "I *mail* a letter every week."
+					},
+					{
+						"de": "hide",
+						"en": "esconder",
+						"eg": "The children *hide* behind the door."
+					},
+					{
+						"de": "deliver",
+						"en": "entregar",
+						"eg": "They *deliver* the parcel on Monday."
+					},
+					{
+						"de": "survive",
+						"en": "sobrevivir",
+						"eg": "He *survived* the long journey."
+					},
+					{
+						"de": "risk",
+						"en": "arriesgar",
+						"eg": "Brown *risked* his life."
+					},
+					{
+						"de": "sell",
+						"en": "vender",
+						"eg": "They *sell* old books here."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "brave",
+						"en": "valiente",
+						"eg": "It was a *brave* plan."
+					},
+					{
+						"de": "cramped",
+						"en": "apretado, sin espacio",
+						"eg": "The box was small and *cramped*."
+					},
+					{
+						"de": "safe",
+						"en": "seguro",
+						"eg": "A free state was *safe* for him."
+					},
+					{
+						"de": "alive",
+						"en": "vivo",
+						"eg": "Was he *alive*?"
+					},
+					{
+						"de": "polite",
+						"en": "educado",
+						"eg": "Brown was very *polite*."
+					},
+					{
+						"de": "cruel",
+						"en": "cruel",
+						"eg": "Slavery was *cruel*."
+					}
+				]
+			},
+			{
+				"title": "Time words · palabras de tiempo",
+				"items": [
+					{
+						"de": "at first",
+						"en": "al principio",
+						"eg": "*At first*, nobody inside moved."
+					},
+					{
+						"de": "finally",
+						"en": "por fin",
+						"eg": "The box *finally* arrived."
+					},
+					{
+						"de": "afterwards",
+						"en": "después",
+						"eg": "*Afterwards*, he gave speeches."
+					},
+					{
+						"de": "a few days earlier",
+						"en": "unos días antes",
+						"eg": "He had left *a few days earlier*."
+					},
+					{
+						"de": "for the first time",
+						"en": "por primera vez",
+						"eg": "I heard the story *for the first time*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez, y cambia la forma si hace falta: pack · hide · deliver · survive · brave · at first.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "a little water for the trip.",
+					"answer": "pack"
+				},
+				{
+					"before": "The cat",
+					"after": "under the bed when it is afraid.",
+					"answer": "hides"
+				},
+				{
+					"before": "They",
+					"after": "the parcel on Monday.",
+					"answer": "deliver"
+				},
+				{
+					"before": "It was a long journey, but he",
+					"after": ".",
+					"answer": "survived"
+				},
+				{
+					"before": "It was a very",
+					"after": "plan.",
+					"answer": "brave"
+				},
+				{
+					"before": "",
+					"after": ", nobody inside moved.",
+					"answer": "At first"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, al capítulo 1 y a los libros anteriores. Escribe la palabra o la frase que falta.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I've been waiting ___ an hour. (una duración)",
+					"answer": "for"
+				},
+				{
+					"prompt": "Mrs. Lund ___ been a keeper for eleven years. (she)",
+					"answer": "has"
+				},
+				{
+					"prompt": "How long have you ___ waiting?",
+					"answer": "been"
+				},
+				{
+					"prompt": "I've been waiting ___ nine o'clock. (un momento)",
+					"answer": "since"
+				},
+				{
+					"prompt": "It has been ___ all day. (rain)",
+					"answer": "raining"
+				},
+				{
+					"prompt": "Una persona que cuida un faro: a ___.",
+					"answer": "keeper"
+				},
+				{
+					"prompt": "Diez años son una ___.",
+					"answer": "decade"
+				},
+				{
+					"prompt": "Yesterday I ___ to the museum. (go)",
+					"answer": "went"
+				}
+			]
+		},
+		"write": {
+			"title": "A story with a \"before\"",
+			"intro": "Lee la nota de Omar y escribe cinco frases sobre algo que te pasó: qué hiciste, cómo era la escena y qué había pasado antes.",
+			"model": {
+				"by": "Omar, in his notebook",
+				"de": "Yesterday I went to a museum in Old City.\nI had never seen a box like that before.\nWhen I got there, the guide had already started the story.\nWhile he was talking, nobody moved.\nIn the end, I stayed for an hour.",
+				"en": "Ayer fui a un museo en Old City. Nunca había visto una caja así. Cuando llegué, el guía ya había empezado la historia. Mientras hablaba, nadie se movió. Al final me quedé una hora."
+			},
+			"task": {
+				"title": "Your story",
+				"instruction": "Cinco frases tuyas: adónde fuiste, qué no habías visto antes, qué había pasado ya al llegar, qué pasaba mientras tanto y cómo terminó.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Yesterday I went to",
+						"after": ""
+					},
+					{
+						"before": "I had never",
+						"after": "before."
+					},
+					{
+						"before": "When I got there,",
+						"after": "had already"
+					},
+					{
+						"before": "While",
+						"after": ", "
+					},
+					{
+						"before": "In the end,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Yesterday I went to a market. I had never eaten a mango like that before. When I got there, the seller had already sold most of them. While I was waiting, it started to rain. In the end, I bought two."
+			},
+			"checklist": [
+				"*had* + participio solo para lo que pasó **antes**; los hechos, en *past simple*",
+				"Participios irregulares bien: *had gone*, *had seen*, *had eaten*",
+				"*while* + *was / were* + *-ing* para la escena de fondo"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuenta en voz alta algo que te pasó, con lo que ya había pasado antes: When I got home, … had already …."
+	},
+	"listen": {
+		"intro": "Es la entrevista de Walt, el voluntario del faro del lago Michigan."
+	},
+	"canDo": [
+		"Puedo decir qué pasó antes de otro momento del pasado: The train had left",
+		"Puedo elegir entre past simple y past perfect al contar una historia",
+		"Puedo ordenar una historia con while, when, suddenly, after that, in the end",
+		"Puedo entender la etiqueta de una pieza de un museo y contar la historia de Henry Brown"
+	]
+}

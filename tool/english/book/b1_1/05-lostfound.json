@@ -1,0 +1,1458 @@
+{
+	"id": "lostfound",
+	"n": 5,
+	"title": "It must be hers",
+	"subtitle": "Si calientas hielo, se derrite: *if*, *unless*, *in case* y *as long as*; y la deducción con *must be*, *might be* y *can't be*",
+	"world": "The lost-and-found office of an airport in Chicago",
+	"accent": "terracotta",
+	"quiz": "en_b1_1_deduction",
+	"listenQuiz": "en_b1_1_listen_lost_found",
+	"speakQuiz": "en_b1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Lost things, claims, clues",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_deduction",
+				"for": "Clues and conclusions",
+				"note": "Completa frases con *must be*, *might be* o *can't be* según la pista."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_zero_unless",
+				"for": "If, unless, in case, as long as",
+				"note": "Completa cada frase con la palabra o la forma del verbo que falta."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_deduction",
+				"for": "Must be, might be, can't be",
+				"note": "Elige la forma según lo seguro que estés."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_lost_found",
+				"for": "At the lost-and-found counter",
+				"note": "Escucha a Marcus y Tina deducir de quién es una mochila, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_zero_unless",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases con *if*, *unless*, *in case* y *as long as*."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_deduction",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases de deducción."
+			},
+			{
+				"quiz": "en_b1_1_listen_lost_found",
+				"for": "Listen again",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una oficina de objetos perdidos, y para decir cuánto estás de seguro. Las ocho primeras son un repaso con su dibujo. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "Review: things people lose · repaso",
+				"items": [
+					{
+						"de": "backpack",
+						"en": "mochila",
+						"image": "rucksack"
+					},
+					{
+						"de": "umbrella",
+						"en": "paraguas",
+						"image": "cpd_regenschirm"
+					},
+					{
+						"de": "glasses",
+						"en": "lentes, anteojos",
+						"image": "cpd_brille"
+					},
+					{
+						"de": "key",
+						"en": "llave",
+						"image": "cpd_schluessel"
+					},
+					{
+						"de": "suitcase",
+						"en": "maleta",
+						"image": "cpd_koffer"
+					},
+					{
+						"de": "wallet",
+						"en": "cartera, billetera",
+						"image": "geldbeutel"
+					},
+					{
+						"de": "laptop",
+						"en": "computadora portátil",
+						"image": "cpd_laptop"
+					},
+					{
+						"de": "passport",
+						"en": "pasaporte",
+						"image": "cpd_reisepass"
+					}
+				]
+			},
+			{
+				"title": "Lost and found · objetos perdidos",
+				"items": [
+					{
+						"de": "teddy bear",
+						"en": "osito de peluche",
+						"image": "kuscheltier"
+					},
+					{
+						"de": "baby carriage",
+						"en": "cochecito de bebé",
+						"image": "cpd_kinderwagen"
+					},
+					{
+						"de": "flash drive",
+						"en": "memoria USB",
+						"image": "cpd_usbstick"
+					},
+					{
+						"de": "plastic bag",
+						"en": "bolsa de plástico",
+						"image": "cpd_plastiktuete"
+					},
+					{
+						"de": "form",
+						"en": "formulario",
+						"image": "cpd_formular"
+					},
+					{
+						"de": "clerk",
+						"en": "empleado, encargado",
+						"image": "enb_clerk"
+					},
+					{
+						"de": "claim",
+						"en": "reclamación, reclamo"
+					},
+					{
+						"de": "belongings",
+						"en": "pertenencias"
+					},
+					{
+						"de": "counter",
+						"en": "mostrador"
+					},
+					{
+						"de": "airline",
+						"en": "aerolínea"
+					},
+					{
+						"de": "crayon",
+						"en": "crayón, lápiz de cera",
+						"image": "enb_crayon"
+					},
+					{
+						"de": "tag",
+						"en": "etiqueta (de equipaje)"
+					}
+				]
+			},
+			{
+				"title": "Sure or not? · ¿seguro o no?",
+				"items": [
+					{
+						"de": "certainty",
+						"en": "certeza"
+					},
+					{
+						"de": "possibility",
+						"en": "posibilidad"
+					},
+					{
+						"de": "assumption",
+						"en": "suposición"
+					},
+					{
+						"de": "impression",
+						"en": "impresión"
+					},
+					{
+						"de": "explanation",
+						"en": "explicación"
+					},
+					{
+						"de": "proof",
+						"en": "prueba"
+					},
+					{
+						"de": "conclusion",
+						"en": "conclusión"
+					},
+					{
+						"de": "hint",
+						"en": "pista, indicio"
+					},
+					{
+						"de": "initials",
+						"en": "iniciales"
+					},
+					{
+						"de": "handwriting",
+						"en": "letra (a mano)"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "If you heat ice, it melts.",
+				"en": "Si calientas hielo, se derrite."
+			},
+			{
+				"de": "If I drink coffee late, I can't sleep.",
+				"en": "Si tomo café tarde, no puedo dormir."
+			},
+			{
+				"de": "Unless you hurry, you'll miss the bus.",
+				"en": "A menos que te apures, perderás el autobús."
+			},
+			{
+				"de": "Take an umbrella in case it rains.",
+				"en": "Lleva un paraguas por si llueve."
+			},
+			{
+				"de": "You can borrow it as long as you give it back.",
+				"en": "Puedes usarlo siempre que lo devuelvas."
+			},
+			{
+				"de": "That must be your bag.",
+				"en": "Esa tiene que ser tu bolsa."
+			},
+			{
+				"de": "She might be at the gym.",
+				"en": "Quizá esté en el gimnasio."
+			},
+			{
+				"de": "He can't be a doctor. He's ten.",
+				"en": "No puede ser médico. Tiene diez años."
+			},
+			{
+				"de": "Somebody must be working late.",
+				"en": "Seguro que alguien está trabajando hasta tarde."
+			},
+			{
+				"de": "Can you describe it?",
+				"en": "¿Puedes describirlo?"
+			}
+		],
+		"more": "More lost-and-found words · más palabras de objetos perdidos"
+	},
+	"opener": {
+		"photo": "b2en31_lostfound_opener",
+		"caption": "A long hall in a Chicago airport, with a black-and-white floor and a glass roof.",
+		"questions": [
+			"Is the floor black and white?",
+			"Are the pay phones on the left or on the right?",
+			"What color are the trash cans?"
+		],
+		"fact": "Este es un pasillo del aeropuerto O'Hare, en Chicago. Chicago tiene dos aeropuertos grandes, O'Hare y Midway.",
+		"en": {
+			"caption": "Un pasillo largo de un aeropuerto de Chicago, con el piso en blanco y negro y el techo de vidrio.",
+			"questions": [
+				"¿El piso es blanco y negro?",
+				"¿Los teléfonos públicos están a la izquierda o a la derecha?",
+				"¿De qué color son los botes de basura?"
+			]
+		},
+		"labels": [
+			{
+				"de": "skylight",
+				"x": 6,
+				"y": 17,
+				"en": "tragaluz"
+			},
+			{
+				"de": "ceiling",
+				"x": 52,
+				"y": 12,
+				"en": "techo"
+			},
+			{
+				"de": "beam",
+				"x": 47,
+				"y": 7,
+				"en": "viga"
+			},
+			{
+				"de": "column",
+				"x": 33,
+				"y": 36,
+				"en": "columna"
+			},
+			{
+				"de": "pay phone",
+				"x": 62,
+				"y": 54,
+				"en": "teléfono público"
+			},
+			{
+				"de": "trash can",
+				"x": 44,
+				"y": 59,
+				"en": "bote de basura"
+			},
+			{
+				"de": "elevator",
+				"x": 93,
+				"y": 27,
+				"side": "left",
+				"en": "ascensor, elevador"
+			},
+			{
+				"de": "tile",
+				"x": 82,
+				"y": 16,
+				"side": "left",
+				"en": "azulejo, loseta"
+			},
+			{
+				"de": "checkerboard",
+				"x": 40,
+				"y": 80,
+				"en": "tablero de ajedrez (el diseño del piso)"
+			},
+			{
+				"de": "traveler",
+				"x": 23,
+				"y": 53,
+				"en": "viajero"
+			}
+		]
+	},
+	"reading": {
+		"title": "A phone in the drawer",
+		"intro": "Ana y Tom acaban de aterrizar en Chicago. Tom no encuentra su celular y van a la oficina de objetos perdidos. *Lost and found* es «objetos perdidos»; *a crack* es «una grieta».",
+		"photos": [
+			{
+				"photo": "b2en31_lostfound_read1",
+				"caption": "A baggage claim area in an airport, with two carousels and a few bags."
+			},
+			{
+				"photo": "b2en31_lostfound_read2",
+				"caption": "Rows of empty seats at a gate, in front of tall windows."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "My phone is gone! It was in my pocket when we left the plane."
+			},
+			{
+				"who": "Ana",
+				"de": "Don't panic. If you lose something in an airport, it usually goes to the lost and found."
+			},
+			{
+				"who": "Tom",
+				"de": "Then let's hurry. My whole life is in that phone."
+			},
+			{
+				"de": "At the lost-and-found office, a clerk named Dana is putting things into boxes."
+			},
+			{
+				"who": "Dana",
+				"de": "Good morning. I can't give you anything unless you describe it. What does your phone look like?"
+			},
+			{
+				"who": "Tom",
+				"de": "It's black. It has a case. It's... a normal phone."
+			},
+			{
+				"who": "Ana",
+				"de": "He has been looking for it for twenty minutes, and he still can't describe it."
+			},
+			{
+				"who": "Dana",
+				"de": "That's all right. I have three black phones here. One of them might be yours."
+			},
+			{
+				"who": "Tom",
+				"de": "This one must be mine! It has a crack in the corner."
+			},
+			{
+				"who": "Dana",
+				"de": "Look at the screen first. There's a photo of a baby."
+			},
+			{
+				"who": "Tom",
+				"de": "Well, that can't be mine. I don't know any babies."
+			},
+			{
+				"who": "Ana",
+				"de": "Let me call your number. The phone that rings must be yours."
+			},
+			{
+				"de": "Ana calls Tom's number. In a drawer under the counter, something starts to ring. It sounds like a chicken."
+			},
+			{
+				"who": "Tom",
+				"de": "That's mine! My little brother changed the sound last week."
+			},
+			{
+				"de": "Dana opens the drawer and gives him the phone."
+			},
+			{
+				"who": "Dana",
+				"de": "Next time, write your name inside the case, in case you lose it again."
+			},
+			{
+				"who": "Tom",
+				"de": "I will, as long as somebody lends me a pen."
+			},
+			{
+				"who": "Ana",
+				"de": "Here. And please change that sound."
+			},
+			{
+				"who": "Tom",
+				"de": "Never. It's the reason we found it."
+			}
+		],
+		"en": "Tom: ¡Mi celular desapareció! Lo tenía en el bolsillo cuando bajamos del avión. · Ana: No entres en pánico. Si pierdes algo en un aeropuerto, casi siempre va a objetos perdidos. · Tom: Entonces apurémonos. Toda mi vida está en ese celular. · En la oficina de objetos perdidos, una empleada llamada Dana está guardando cosas en cajas. · Dana: Buenos días. No puedo darle nada a menos que lo describa. ¿Cómo es su celular? · Tom: Es negro. Tiene una funda. Es... un celular normal. · Ana: Lleva veinte minutos buscándolo y todavía no puede describirlo. · Dana: No importa. Aquí tengo tres celulares negros. Uno de ellos podría ser suyo. · Tom: ¡Este tiene que ser el mío! Tiene una grieta en la esquina. · Dana: Primero mire la pantalla. Hay una foto de un bebé. · Tom: Bueno, entonces no puede ser el mío. No conozco a ningún bebé. · Ana: Déjame llamar a tu número. El celular que suene tiene que ser el tuyo. · Ana llama al número de Tom. En un cajón debajo del mostrador, algo empieza a sonar. Suena como una gallina. · Tom: ¡Ese es el mío! Mi hermano menor cambió el sonido la semana pasada. · Dana abre el cajón y le da el celular. · Dana: La próxima vez, escriba su nombre dentro de la funda, por si lo pierde otra vez. · Tom: Lo haré, siempre que alguien me preste un bolígrafo. · Ana: Toma. Y por favor cambia ese sonido. · Tom: Nunca. Es la razón por la que lo encontramos.",
+		"fact": "Si pierdes algo en un aeropuerto de Estados Unidos, pregunta en la oficina de objetos perdidos del aeropuerto o de la aerolínea. Te piden que describas el objeto antes de dártelo.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom lost his phone when he left the",
+						"options": [
+							"plane",
+							"taxi"
+						],
+						"after": ".",
+						"answer": "plane"
+					},
+					{
+						"before": "Dana can't give Tom his phone unless he",
+						"options": [
+							"describes it",
+							"pays her"
+						],
+						"after": ".",
+						"answer": "describes it"
+					},
+					{
+						"before": "Dana has three black",
+						"options": [
+							"phones",
+							"backpacks"
+						],
+						"after": "in the office.",
+						"answer": "phones"
+					},
+					{
+						"before": "On the first phone, the screen shows a photo of a",
+						"options": [
+							"baby",
+							"dog"
+						],
+						"after": ".",
+						"answer": "baby"
+					},
+					{
+						"before": "The phone in the drawer sounds like a",
+						"options": [
+							"chicken",
+							"bell"
+						],
+						"after": ".",
+						"answer": "chicken"
+					}
+				]
+			},
+			{
+				"title": "Who is it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Dana.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who works at the lost-and-found office?",
+						"answer": "Dana"
+					},
+					{
+						"prompt": "Who calls Tom's number?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Whose little brother changed the sound?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: \"Write your name inside the case\"?",
+						"answer": "Dana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "If, unless, in case",
+			"subheading": "Verdades que siempre se cumplen, y cuatro palabras que se parecen pero no significan lo mismo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four little words",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**if**",
+							"si (siempre que pasa A, pasa B)",
+							"If you heat ice, it **melts**."
+						],
+						[
+							"**unless**",
+							"a menos que (= if not)",
+							"**Unless** you hurry, you'll miss it."
+						],
+						[
+							"**as long as**",
+							"siempre que, con esa condición",
+							"You can come **as long as** you're quiet."
+						],
+						[
+							"**in case**",
+							"por si acaso",
+							"Take a coat **in case** it gets cold."
+						]
+					],
+					"note": "Justo después de la palabra va el presente, nunca *will*: *unless it rains*, no *unless it will rain*. Con *if* también puedes decir *when*: *When you heat ice, it melts*."
+				},
+				{
+					"kind": "slots",
+					"title": "Unless = if not",
+					"head": [
+						"palabra",
+						"quién + presente",
+						"el resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Unless"
+								},
+								{
+									"de": "you hurry,"
+								},
+								{
+									"de": "you'll miss the bus."
+								}
+							],
+							"en": "A menos que te apures, perderás el autobús."
+						},
+						{
+							"cells": [
+								{
+									"de": "Unless"
+								},
+								{
+									"de": "it rains,"
+								},
+								{
+									"de": "we'll walk."
+								}
+							],
+							"en": "A menos que llueva, iremos caminando."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "In case no es if",
+					"text": "*Take an umbrella if it rains*: lo llevas cuando ya llueve, y es tarde. **Take an umbrella in case it rains**: lo llevas antes, por si acaso. Y nunca *unless you don't*: *unless* ya significa «si no»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If you heat ice, it",
+						"options": [
+							"melts",
+							"melt"
+						],
+						"after": ".",
+						"answer": "melts"
+					},
+					{
+						"before": "Unless you",
+						"options": [
+							"hurry",
+							"don't hurry"
+						],
+						"after": ", you'll miss the bus.",
+						"answer": "hurry"
+					},
+					{
+						"before": "Take a coat",
+						"options": [
+							"in case",
+							"unless"
+						],
+						"after": "it gets cold.",
+						"answer": "in case"
+					},
+					{
+						"before": "You can borrow my car",
+						"options": [
+							"as long as",
+							"in case"
+						],
+						"after": "you drive carefully.",
+						"answer": "as long as"
+					},
+					{
+						"before": "I'll go to the beach",
+						"options": [
+							"unless",
+							"in case"
+						],
+						"after": "it rains.",
+						"answer": "unless"
+					},
+					{
+						"before": "Plants die",
+						"options": [
+							"unless",
+							"in case"
+						],
+						"after": "you water them.",
+						"answer": "unless"
+					}
+				]
+			},
+			"fact": "*Unless* suena «anles», con el acento en la segunda sílaba."
+		},
+		{
+			"heading": "Must be, might be, can't be",
+			"subheading": "Sacar conclusiones de lo que ves: tres grados de certeza",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "How sure are you?",
+					"head": [
+						{
+							"text": "certeza"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**seguro que sí**",
+							"must be",
+							"She's wearing a uniform. She **must be** a police officer."
+						],
+						[
+							"**quizá**",
+							"might / could be",
+							"I don't know. She **might be** at the gym."
+						],
+						[
+							"**imposible**",
+							"can't be",
+							"He's ten. He **can't be** a doctor."
+						],
+						[
+							"**ahora mismo**",
+							"must be + -ing",
+							"The light is on. Somebody **must be working** late."
+						]
+					],
+					"note": "Siempre hay una razón: lo que ves o lo que sabes. Sin razón no hay deducción."
+				},
+				{
+					"kind": "slots",
+					"title": "Una razón y una conclusión",
+					"head": [
+						"la razón",
+						"la conclusión"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Reading glasses in the bag."
+								},
+								{
+									"de": "It can't be a kid's bag."
+								}
+							],
+							"en": "Lentes de leer en la bolsa: no puede ser de un niño."
+						},
+						{
+							"cells": [
+								{
+									"de": "Crayons and a toy."
+								},
+								{
+									"de": "It must belong to a grandparent."
+								}
+							],
+							"en": "Crayones y un juguete: tiene que ser de un abuelo."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«No puede ser»: can't be",
+					"text": "Para «no puede ser» se dice **can't be**: **He can't be a doctor**. En inglés americano también se oye *must not be*, sin contraer (*He must not be home*). La forma corta *mustn't* suena a «está prohibido»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "He's been working for sixteen hours. He",
+						"options": [
+							"must be",
+							"can't be"
+						],
+						"after": "tired.",
+						"answer": "must be"
+					},
+					{
+						"before": "Nobody knows where Ana is. She",
+						"options": [
+							"might be",
+							"can't be"
+						],
+						"after": "at the gym.",
+						"answer": "might be"
+					},
+					{
+						"before": "She's ten years old. She",
+						"options": [
+							"can't be",
+							"must be"
+						],
+						"after": "a teacher.",
+						"answer": "can't be"
+					},
+					{
+						"before": "The lights are on, so somebody",
+						"options": [
+							"must be",
+							"can't be"
+						],
+						"after": "home.",
+						"answer": "must be"
+					},
+					{
+						"before": "Their car isn't here, so they",
+						"options": [
+							"can't be",
+							"must be"
+						],
+						"after": "home.",
+						"answer": "can't be"
+					},
+					{
+						"before": "Somebody is playing the piano. It",
+						"options": [
+							"must be",
+							"can't be"
+						],
+						"after": "Emma. She's the only one in the house.",
+						"answer": "must be"
+					}
+				]
+			},
+			"fact": "Para deducir sobre el pasado se dice *must have been*, que verás en el libro siguiente."
+		}
+	],
+	"document": {
+		"photo": "b2en31_lostfound_doc",
+		"caption": "A lost-item claim form",
+		"intro": "Un formulario de objetos perdidos de un aeropuerto, llenado a mano. Es inventado. *Claim* es «reclamación» y *form*, «formulario».",
+		"tall": true,
+		"fact": "El formulario pide qué perdiste, de qué color es, dónde y cuándo. Cuanto mejor lo describas, más fácil es encontrarlo.",
+		"tasks": [
+			{
+				"title": "Read the form",
+				"instruction": "Lee el formulario y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The claim number is LF-",
+						"answer": "2048"
+					},
+					{
+						"before": "The phone is",
+						"after": ".",
+						"answer": "black"
+					},
+					{
+						"before": "Tom lost it at Gate",
+						"after": ", or on the plane.",
+						"answer": "B12"
+					},
+					{
+						"before": "The office opens at",
+						"after": "a.m.",
+						"answer": "6"
+					},
+					{
+						"before": "Found items are kept for",
+						"after": "days.",
+						"answer": "30"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice el formulario.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom's phone number is",
+						"options": [
+							"555-0187",
+							"555-0178"
+						],
+						"after": ".",
+						"answer": "555-0187"
+					},
+					{
+						"before": "The form says the phone was lost on",
+						"options": [
+							"March 14",
+							"March 4"
+						],
+						"after": ".",
+						"answer": "March 14"
+					},
+					{
+						"before": "The office is open",
+						"options": [
+							"every day",
+							"only on weekends"
+						],
+						"after": ".",
+						"answer": "every day"
+					},
+					{
+						"before": "To get an item back, you bring this form and your",
+						"options": [
+							"ID card",
+							"boarding pass"
+						],
+						"after": ".",
+						"answer": "ID card"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "If, unless, in case or as long as?",
+			"instruction": "Rodea la palabra que encaja.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Take a jacket",
+					"options": [
+						"in case",
+						"unless"
+					],
+					"after": "it gets cold tonight.",
+					"answer": "in case"
+				},
+				{
+					"before": "You can stay here",
+					"options": [
+						"as long as",
+						"in case"
+					],
+					"after": "you clean up afterward.",
+					"answer": "as long as"
+				},
+				{
+					"before": "We'll have the picnic",
+					"options": [
+						"unless",
+						"in case"
+					],
+					"after": "it rains.",
+					"answer": "unless"
+				},
+				{
+					"before": "Call me",
+					"options": [
+						"if",
+						"unless"
+					],
+					"after": "you need help.",
+					"answer": "if"
+				},
+				{
+					"before": "Dogs can come in",
+					"options": [
+						"as long as",
+						"unless"
+					],
+					"after": "they stay on a leash.",
+					"answer": "as long as"
+				},
+				{
+					"before": "Don't open the door",
+					"options": [
+						"unless",
+						"in case"
+					],
+					"after": "you know who it is.",
+					"answer": "unless"
+				}
+			]
+		},
+		{
+			"title": "Write the verb",
+			"instruction": "Escribe el verbo que va entre paréntesis en la forma que pide la frase.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "If you mix red and white, you",
+					"after": "(get) pink.",
+					"answer": "get"
+				},
+				{
+					"before": "If it rains, the grass",
+					"after": "(grow).",
+					"answer": "grows"
+				},
+				{
+					"before": "Unless he",
+					"after": "(call) me tonight, I'll go to bed.",
+					"answer": "calls"
+				},
+				{
+					"before": "She never goes out unless she",
+					"after": "(finish) her homework.",
+					"answer": "finishes"
+				},
+				{
+					"before": "If you heat butter, it",
+					"after": "(melt).",
+					"answer": "melts"
+				},
+				{
+					"before": "We take an umbrella in case it",
+					"after": "(rain).",
+					"answer": "rains"
+				}
+			]
+		},
+		{
+			"title": "Beginnings and endings",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"If you heat ice,",
+				"If you don't water a plant,",
+				"If I skip breakfast,",
+				"Unless you leave now,",
+				"Take a snack in case",
+				"You can come as long as"
+			],
+			"right": [
+				"it melts.",
+				"it dies.",
+				"I get a headache.",
+				"you'll miss the train.",
+				"you get hungry.",
+				"you're quiet."
+			],
+			"answers": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			]
+		},
+		{
+			"title": "What is it?",
+			"instruction": "Escribe *a* o *an* y el nombre de cada dibujo.",
+			"kind": "tags",
+			"beside": true,
+			"items": [
+				{
+					"image": "kuscheltier",
+					"label": "",
+					"answer": "a teddy bear"
+				},
+				{
+					"image": "cpd_kinderwagen",
+					"label": "",
+					"answer": "a baby carriage"
+				},
+				{
+					"image": "cpd_usbstick",
+					"label": "",
+					"answer": "a flash drive"
+				},
+				{
+					"image": "cpd_plastiktuete",
+					"label": "",
+					"answer": "a plastic bag"
+				},
+				{
+					"image": "cpd_formular",
+					"label": "",
+					"answer": "a form"
+				},
+				{
+					"image": "cpd_regenschirm",
+					"label": "",
+					"answer": "an umbrella"
+				}
+			]
+		},
+		{
+			"title": "Must be, might be or can't be?",
+			"instruction": "Rodea la forma que encaja.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "She's wearing a uniform and a badge. She",
+					"options": [
+						"must be",
+						"can't be"
+					],
+					"after": "a police officer.",
+					"answer": "must be"
+				},
+				{
+					"before": "Their car isn't in the driveway, so they",
+					"options": [
+						"can't be",
+						"must be"
+					],
+					"after": "home.",
+					"answer": "can't be"
+				},
+				{
+					"before": "I don't know who he is. He",
+					"options": [
+						"might be",
+						"must be"
+					],
+					"after": "a new neighbor.",
+					"answer": "might be"
+				},
+				{
+					"before": "He's only ten years old. He",
+					"options": [
+						"can't be",
+						"must be"
+					],
+					"after": "a doctor!",
+					"answer": "can't be"
+				},
+				{
+					"before": "Jack",
+					"options": [
+						"can't be",
+						"must be"
+					],
+					"after": "at work. I saw him at the mall five minutes ago.",
+					"answer": "can't be"
+				},
+				{
+					"before": "I can smell coffee. Somebody",
+					"options": [
+						"must be making",
+						"can't be making"
+					],
+					"after": "breakfast.",
+					"answer": "must be making"
+				}
+			]
+		},
+		{
+			"title": "At the lost-and-found counter",
+			"instruction": "Escucha la grabación del código. Es la conversación de Marcus y Tina con la mochila azul, ahora con otras preguntas. Escribe la palabra que falta; los números de la puerta y de la edad, con letras (el del asiento, como lo oyes). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "The backpack is ___.",
+					"answer": "blue"
+				},
+				{
+					"prompt": "Somebody left it at gate ___.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "The seat number is ___.",
+					"answer": "14C"
+				},
+				{
+					"prompt": "The flight goes to ___.",
+					"answer": "Denver"
+				},
+				{
+					"prompt": "The girl in the drawing is ___ years old.",
+					"answer": "six"
+				},
+				{
+					"prompt": "The toy dinosaur's name is ___.",
+					"answer": "Rex"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien, cambiando lo menos posible.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "He can't is at home. His car is gone.",
+					"answer": "He can't be at home. His car is gone."
+				},
+				{
+					"prompt": "I took a sandwich unless I got hungry.",
+					"answer": "I took a sandwich in case I got hungry."
+				},
+				{
+					"prompt": "She must to be tired.",
+					"answer": "She must be tired."
+				},
+				{
+					"prompt": "If you will heat ice, it melts.",
+					"answer": "If you heat ice, it melts."
+				},
+				{
+					"prompt": "Unless you don't hurry, you'll miss the bus.",
+					"answer": "Unless you hurry, you'll miss the bus."
+				},
+				{
+					"prompt": "It has my initials on it, so it can't be mine.",
+					"answer": "It has my initials on it, so it must be mine."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "describe",
+						"en": "describir",
+						"eg": "Can you *describe* your bag?"
+					},
+					{
+						"de": "belong to",
+						"en": "pertenecer a",
+						"eg": "This umbrella *belongs to* my mother."
+					},
+					{
+						"de": "turn up",
+						"en": "aparecer",
+						"eg": "My keys *turned up* in the car."
+					},
+					{
+						"de": "prove",
+						"en": "probar, demostrar",
+						"eg": "Show me a photo to *prove* it."
+					},
+					{
+						"de": "assume",
+						"en": "suponer",
+						"eg": "I *assumed* it was yours."
+					},
+					{
+						"de": "panic",
+						"en": "entrar en pánico",
+						"eg": "Don't *panic*. We'll find it."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "missing",
+						"en": "perdido, que falta",
+						"eg": "One shoe is *missing*."
+					},
+					{
+						"de": "valuable",
+						"en": "valioso",
+						"eg": "My grandmother's ring is very *valuable*."
+					},
+					{
+						"de": "worthless",
+						"en": "sin valor",
+						"eg": "The key is *worthless* without the door."
+					},
+					{
+						"de": "recognizable",
+						"en": "reconocible",
+						"eg": "Her bag is *recognizable* by its red tag."
+					},
+					{
+						"de": "unmistakable",
+						"en": "inconfundible",
+						"eg": "Her handwriting is *unmistakable*."
+					},
+					{
+						"de": "identical",
+						"en": "idéntico",
+						"eg": "The two bags look *identical*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "possibly",
+						"en": "posiblemente",
+						"eg": "It is *possibly* in the car."
+					},
+					{
+						"de": "definitely",
+						"en": "definitivamente",
+						"eg": "That's *definitely* my bag."
+					},
+					{
+						"de": "apparently",
+						"en": "al parecer",
+						"eg": "*Apparently*, the flight is late."
+					},
+					{
+						"de": "somehow",
+						"en": "de alguna manera",
+						"eg": "*Somehow*, I lost both gloves."
+					},
+					{
+						"de": "somewhere",
+						"en": "en algún lugar",
+						"eg": "It's *somewhere* in this room."
+					},
+					{
+						"de": "whoever",
+						"en": "quienquiera que",
+						"eg": "*Whoever* finds it, please call me."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: describe · belongs · missing · valuable · definitely · panic.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "your bag. What color is it?",
+					"answer": "describe"
+				},
+				{
+					"before": "This umbrella",
+					"after": "to my mother.",
+					"answer": "belongs"
+				},
+				{
+					"before": "One glove is",
+					"after": ". I only have the left one.",
+					"answer": "missing"
+				},
+				{
+					"before": "Don't leave anything",
+					"after": "in the car.",
+					"answer": "valuable"
+				},
+				{
+					"before": "That's",
+					"after": "my bag. It has my name on it.",
+					"answer": "definitely"
+				},
+				{
+					"before": "Don't",
+					"after": "! We'll find your passport.",
+					"answer": "panic"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4: *have been* + *-ing*, *had* + participio, *used to*, *if* + pasado y *wish*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I've been waiting ___ an hour. (una duración)",
+					"answer": "for"
+				},
+				{
+					"prompt": "The train ___ left before we arrived.",
+					"answer": "had"
+				},
+				{
+					"prompt": "When I was a kid, I ___ to live on a farm.",
+					"answer": "used"
+				},
+				{
+					"prompt": "If we ___ in Alaska, we would see the northern lights. (live)",
+					"answer": "lived"
+				},
+				{
+					"prompt": "I wish I ___ more time. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "She has ___ working here since 2019.",
+					"answer": "been"
+				},
+				{
+					"prompt": "He had never ___ snow before. (see)",
+					"answer": "seen"
+				},
+				{
+					"prompt": "If I had a car, I ___ drive to the lake. (haría)",
+					"answer": "would"
+				}
+			]
+		},
+		"write": {
+			"title": "A note at the lost-and-found",
+			"intro": "Lee la nota de Ana para una oficina de objetos perdidos y escribe cinco frases tuyas sobre algo que perdiste: cómo es, dónde crees que está y dónde no puede estar.",
+			"model": {
+				"by": "Ana, on a lost-item form",
+				"de": "I lost a green scarf on the bus.\nIt must be on the seat, because I sat there.\nIt might be at the bus station.\nIt has my initials on it.\nPlease call me if you find it before Friday.",
+				"en": "Perdí una bufanda verde en el autobús. Tiene que estar en el asiento, porque me senté ahí. Quizá esté en la estación. Tiene mis iniciales. Por favor llámame si la encuentran antes del viernes."
+			},
+			"task": {
+				"title": "Your note",
+				"instruction": "Cinco frases tuyas sobre algo que perdiste: qué es, dónde tiene que estar, dónde quizá esté, dónde no puede estar y una petición.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I lost my",
+						"after": ""
+					},
+					{
+						"before": "It must be",
+						"after": ""
+					},
+					{
+						"before": "It might be",
+						"after": ""
+					},
+					{
+						"before": "It can't be",
+						"after": ""
+					},
+					{
+						"before": "Please call me if",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I lost my blue wallet. It must be in my coat. It might be on the bus. It can't be at home, because I looked. Please call me if you find it."
+			},
+			"checklist": [
+				"*must be* seguro, *might be* quizá, *can't be* imposible",
+				"*if* + presente + presente para hechos: *If you heat ice, it melts*",
+				"*unless* ya es negativo: *unless you hurry*, nunca *unless you don't*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta también algo que perdiste y cómo lo encontraste."
+	},
+	"listen": {
+		"intro": "Es la conversación de Marcus y Tina con la mochila azul. Escúchala una vez entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo decir que algo es seguro, posible o imposible con *must be*, *might be* y *can't be*",
+		"Puedo hablar de condiciones con *if*, *unless*, *as long as* e *in case*",
+		"Puedo describir un objeto perdido y llenar un formulario sencillo",
+		"Puedo entender una conversación en la que alguien deduce de quién es un objeto"
+	]
+}

@@ -1,0 +1,1678 @@
+{
+	"id": "valmeyer",
+	"n": 5,
+	"title": "A town on the hill",
+	"subtitle": "El futuro en marcha y el futuro terminado: will be doing, will have done; y el vocabulario del medio ambiente",
+	"world": "Valmeyer, Illinois",
+	"accent": "terracotta",
+	"quiz": "en_b1_2_future_forms",
+	"listenQuiz": "en_b1_2_listen_town_meeting",
+	"speakQuiz": "en_b1_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Floods, building and the environment",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_valmeyer",
+				"for": "The town that moved up the hill",
+				"note": "La misma historia con más datos y preguntas entre líneas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_future_forms",
+				"for": "Will be doing, will have done",
+				"note": "Elige entre will be + -ing y will have + participio."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_environment",
+				"for": "Recycle, waste, renewable, endangered",
+				"note": "Elige la palabra del medio ambiente que encaja."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_future_forms",
+				"for": "The flood map and the plan",
+				"note": "Más frases con fechas y horas del futuro, como las del plan del mapa."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_future_forms",
+				"for": "Exercises 1 to 4 and 7",
+				"note": "Más práctica de will be + -ing y will have + participio."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_environment",
+				"for": "Exercise 6",
+				"note": "Más práctica de las palabras del medio ambiente."
+			},
+			{
+				"quiz": "en_b1_2_listen_town_meeting",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una reunión de otro pueblo, con otra Ana, no la de este libro."
+			},
+			{
+				"quiz": "en_b1_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite frases con will be y will have."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una inundación, de un pueblo que se construye otra vez y del medio ambiente. Tapa el español, di cada palabra en voz alta y pasa la página. Los nombres no llevan artículo en la lista.",
+		"groups": [
+			{
+				"title": "Floods and rescue · inundaciones y rescate",
+				"items": [
+					{
+						"de": "levee",
+						"en": "dique de contención",
+						"image": "enb_levee"
+					},
+					{
+						"de": "bluff",
+						"en": "colina alta junto a un río",
+						"image": "enb_bluff"
+					},
+					{
+						"de": "floodplain",
+						"en": "llanura inundable",
+						"image": "enb_floodplain"
+					},
+					{
+						"de": "floodwater",
+						"en": "agua de la inundación"
+					},
+					{
+						"de": "flooded street",
+						"en": "calle inundada",
+						"image": "hochwasser"
+					},
+					{
+						"de": "rubber boat",
+						"en": "bote inflable",
+						"image": "bk_schlauchboot"
+					},
+					{
+						"de": "evacuation",
+						"en": "evacuación"
+					},
+					{
+						"de": "buyout",
+						"en": "compra de propiedades"
+					},
+					{
+						"de": "relief",
+						"en": "ayuda en un desastre"
+					},
+					{
+						"de": "water level",
+						"en": "nivel del agua"
+					},
+					{
+						"de": "debris",
+						"en": "escombros",
+						"image": "enb_debris"
+					},
+					{
+						"de": "homeowner",
+						"en": "dueño de una casa"
+					}
+				]
+			},
+			{
+				"title": "Building again · volver a construir",
+				"items": [
+					{
+						"de": "construction site",
+						"en": "obra en construcción",
+						"image": "cpd_baustelle"
+					},
+					{
+						"de": "dump truck",
+						"en": "camión de volteo",
+						"image": "kipplaster"
+					},
+					{
+						"de": "cement mixer",
+						"en": "mezcladora de cemento",
+						"image": "betonmischer"
+					},
+					{
+						"de": "jackhammer",
+						"en": "martillo neumático",
+						"image": "presslufthammer"
+					},
+					{
+						"de": "generator",
+						"en": "generador eléctrico",
+						"image": "stromaggregat"
+					},
+					{
+						"de": "scaffolding",
+						"en": "andamio",
+						"image": "cpd_geruest"
+					},
+					{
+						"de": "hard hat",
+						"en": "casco de obra",
+						"image": "schutzhelm"
+					},
+					{
+						"de": "blueprint",
+						"en": "plano de construcción",
+						"image": "enb_blueprint"
+					},
+					{
+						"de": "builder",
+						"en": "constructor"
+					}
+				]
+			},
+			{
+				"title": "The environment · el medio ambiente",
+				"items": [
+					{
+						"de": "solar panel",
+						"en": "panel solar",
+						"image": "cpd_solaranlage"
+					},
+					{
+						"de": "wind turbine",
+						"en": "aerogenerador",
+						"image": "cpd_windrad"
+					},
+					{
+						"de": "wildfire",
+						"en": "incendio forestal"
+					},
+					{
+						"de": "garbage can",
+						"en": "bote de basura",
+						"image": "cpd_muelltonne"
+					},
+					{
+						"de": "drought",
+						"en": "sequía",
+						"image": "duerre"
+					},
+					{
+						"de": "coal",
+						"en": "carbón",
+						"image": "kohle"
+					},
+					{
+						"de": "global warming",
+						"en": "calentamiento global",
+						"image": "erderwaermung"
+					},
+					{
+						"de": "landfill",
+						"en": "relleno sanitario",
+						"image": "enb_landfill"
+					},
+					{
+						"de": "pollution",
+						"en": "contaminación"
+					},
+					{
+						"de": "carbon footprint",
+						"en": "huella de carbono"
+					},
+					{
+						"de": "renewable energy",
+						"en": "energía renovable"
+					},
+					{
+						"de": "endangered species",
+						"en": "especie en peligro de extinción"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "This time tomorrow, I'll be flying.",
+				"en": "Mañana a esta hora estaré volando."
+			},
+			{
+				"de": "We'll be waiting at the gate.",
+				"en": "Estaremos esperando en la puerta."
+			},
+			{
+				"de": "Will you be using the car tonight?",
+				"en": "¿Vas a usar el carro esta noche?"
+			},
+			{
+				"de": "By June, I'll have finished.",
+				"en": "Para junio habré terminado."
+			},
+			{
+				"de": "By the time you arrive, we'll have eaten.",
+				"en": "Para cuando llegues, habremos comido."
+			},
+			{
+				"de": "The town will have moved by then.",
+				"en": "Para entonces el pueblo se habrá mudado."
+			},
+			{
+				"de": "They won't have finished by Friday.",
+				"en": "No habrán terminado para el viernes."
+			},
+			{
+				"de": "Solar panels make renewable energy.",
+				"en": "Los paneles solares producen energía renovable."
+			},
+			{
+				"de": "Don't waste water.",
+				"en": "No desperdicies agua."
+			},
+			{
+				"de": "Burning coal causes pollution.",
+				"en": "Quemar carbón causa contaminación."
+			},
+			{
+				"de": "Tigers are an endangered species.",
+				"en": "Los tigres son una especie en peligro de extinción."
+			},
+			{
+				"de": "We should reduce our carbon footprint.",
+				"en": "Deberíamos reducir nuestra huella de carbono."
+			}
+		],
+		"more": "Also at the courthouse · también en el juzgado"
+	},
+	"opener": {
+		"photo": "b2en32_valmeyer_opener",
+		"caption": "A brick courthouse with green shutters, tall trees and a green lawn in Monroe County, Illinois.",
+		"questions": [
+			"What color are the shutters?",
+			"Is the building brick or wood?",
+			"Are there chairs on the lawn?"
+		],
+		"fact": "Valmeyer está en el condado de Monroe, en Illinois. La sede del condado es la ciudad de Waterloo, donde está este juzgado.",
+		"en": {
+			"caption": "Un juzgado de ladrillo con postigos verdes, árboles altos y un césped verde en el condado de Monroe, en Illinois.",
+			"questions": [
+				"¿De qué color son los postigos?",
+				"¿El edificio es de ladrillo o de madera?",
+				"¿Hay sillas en el césped?"
+			]
+		},
+		"labels": [
+			{
+				"de": "courthouse",
+				"en": "juzgado",
+				"x": 22,
+				"y": 44
+			},
+			{
+				"de": "portico",
+				"en": "pórtico, entrada con techo",
+				"x": 41,
+				"y": 58
+			},
+			{
+				"de": "window frame",
+				"en": "marco de la ventana",
+				"x": 56,
+				"y": 49
+			},
+			{
+				"de": "roofline",
+				"en": "línea del techo",
+				"x": 74,
+				"y": 40,
+				"side": "left"
+			},
+			{
+				"de": "limb",
+				"en": "rama gruesa",
+				"x": 57,
+				"y": 34
+			},
+			{
+				"de": "shrub",
+				"en": "arbusto",
+				"x": 71,
+				"y": 61
+			},
+			{
+				"de": "folding chair",
+				"en": "silla plegable",
+				"x": 43,
+				"y": 67
+			},
+			{
+				"de": "motor scooter",
+				"en": "motoneta",
+				"x": 57,
+				"y": 70
+			}
+		]
+	},
+	"reading": {
+		"title": "The hill above the river",
+		"intro": "La clase de Ms. Grant visita Valmeyer, un pueblo de Illinois que se mudó a una colina después de la gran inundación de 1993. Un guía voluntario, el señor Cole, cuenta la historia. Tom, que habla demasiado, tiene una opinión… hasta que escucha el final.",
+		"photos": [
+			{
+				"photo": "b2en32_valmeyer_read1",
+				"caption": "A long wall of earth and rock in the water during the Midwest flood of 1993, with a tugboat and a barge."
+			},
+			{
+				"photo": "b2en32_valmeyer_read2",
+				"caption": "Kaskaskia Island, Illinois, in the flood of 1993: only trees and roofs show above the water."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Here we are: Valmeyer, Illinois. The town is on a hill above the Mississippi River."
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "Welcome. I'm Mr. Cole, a volunteer guide. Please look down at the river."
+			},
+			{
+				"who": "Ana",
+				"de": "It looks so calm today. Was the flood very bad?"
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "In the summer of 1993, after weeks of heavy rain, the river rose higher than ever. On August 1, the levee broke, and the water covered the town."
+			},
+			{
+				"who": "Tom",
+				"de": "Everything?"
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "Nearly every building was damaged, and the residents had to leave."
+			},
+			{
+				"who": "Omar",
+				"de": "So they built it again in the same place?"
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "No. After a vote, most of them decided to move the whole town up here, to a bluff more than 300 feet higher than the old streets."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "A whole town! That must have been a hard decision."
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "It was. Many families had lived by the river for generations. But the government bought many of the damaged houses, and a new town was planned from nothing, with streets, a school and a park."
+			},
+			{
+				"who": "Tom",
+				"de": "I would never leave my home. I would have stayed by the river!"
+			},
+			{
+				"who": "Mr. Cole",
+				"de": "Many people said that. Then they asked one question: what happens if the river comes back?"
+			},
+			{
+				"who": "Tom",
+				"de": "Hmm. If I had been there, I might have voted to move."
+			},
+			{
+				"who": "Ana",
+				"de": "By tonight I will have filled this notebook. And this time tomorrow, I'll be writing my report."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "And on Monday at ten, Tom will be reading his report aloud."
+			},
+			{
+				"who": "Tom",
+				"de": "Then I'll be practicing on the bus all weekend, Ben."
+			},
+			{
+				"who": "Ben",
+				"de": "Then I'll be wearing headphones."
+			}
+		],
+		"en": "Ben: Aquí estamos: Valmeyer, Illinois. El pueblo está en una colina sobre el río Misisipi. · Mr. Cole: Bienvenidos. Soy el señor Cole, guía voluntario. Miren hacia abajo, al río, por favor. · Ana: Se ve tan tranquilo hoy. ¿La inundación fue muy grave? · Mr. Cole: En el verano de 1993, después de semanas de lluvia fuerte, el río subió más que nunca. El 1 de agosto el dique se rompió y el agua cubrió el pueblo. · Tom: ¿Todo? · Mr. Cole: Casi todos los edificios quedaron dañados y los vecinos tuvieron que irse. · Omar: ¿Entonces lo construyeron otra vez en el mismo lugar? · Mr. Cole: No. Después de una votación, la mayoría decidió trasladar todo el pueblo aquí arriba, a una colina que está a más de 300 pies por encima de las calles viejas. · Ms. Grant: ¡Todo un pueblo! Debió de ser una decisión difícil. · Mr. Cole: Lo fue. Muchas familias llevaban generaciones viviendo junto al río. Pero el gobierno compró muchas de las casas dañadas y se planeó un pueblo nuevo desde cero, con calles, una escuela y un parque. · Tom: Yo nunca dejaría mi casa. ¡Me habría quedado junto al río! · Mr. Cole: Mucha gente dijo eso. Luego se hicieron una pregunta: ¿qué pasa si el río vuelve? · Tom: Mmm. Si yo hubiera estado allí, quizá habría votado por mudarme. · Ana: Para esta noche habré llenado este cuaderno. Y mañana a esta hora estaré escribiendo mi informe. · Ms. Grant: Y el lunes a las diez, Tom estará leyendo su informe en voz alta. · Tom: Entonces estaré practicando en el autobús todo el fin de semana, Ben. · Ben: Entonces yo estaré usando audífonos.",
+		"fact": "Valmeyer es un pueblo real de Illinois. Tras la inundación de 1993 se mudó a una colina, y hoy se cita a menudo como ejemplo de cómo empezar de nuevo en un terreno más alto. El señor Cole, en cambio, es un personaje inventado.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Mr. Cole is a",
+						"options": [
+							"volunteer guide",
+							"bus driver"
+						],
+						"after": ".",
+						"answer": "volunteer guide"
+					},
+					{
+						"before": "The levee broke on",
+						"options": [
+							"August 1",
+							"July 4"
+						],
+						"after": ".",
+						"answer": "August 1"
+					},
+					{
+						"before": "After a vote, most residents decided to",
+						"options": [
+							"move the whole town",
+							"rebuild the old town"
+						],
+						"after": ".",
+						"answer": "move the whole town"
+					},
+					{
+						"before": "The bluff is more than 300 feet",
+						"options": [
+							"higher than",
+							"lower than"
+						],
+						"after": "the old streets.",
+						"answer": "higher than"
+					},
+					{
+						"before": "The new town has streets, a school and a",
+						"options": [
+							"park",
+							"stadium"
+						],
+						"after": ".",
+						"answer": "park"
+					},
+					{
+						"before": "Tom says that if he had been there, he might have voted",
+						"options": [
+							"to move",
+							"to stay"
+						],
+						"after": ".",
+						"answer": "to move"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In 1993, the river rose after weeks of heavy",
+						"after": ".",
+						"answer": "rain"
+					},
+					{
+						"before": "The",
+						"after": "broke on August 1.",
+						"answer": "levee"
+					},
+					{
+						"before": "Many families had lived by the river for",
+						"after": ".",
+						"answer": "generations"
+					},
+					{
+						"before": "Tom says: «I would have",
+						"after": "by the river!»",
+						"answer": "stayed"
+					},
+					{
+						"before": "Ana says that by tonight she will have filled her",
+						"after": ".",
+						"answer": "notebook"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "This time tomorrow, I'll be flying",
+			"subheading": "Dos futuros: algo que estará en marcha (will be + -ing) y algo que ya estará terminado (will have + participio)",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two futures",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"**will be** + -ing",
+							"This time tomorrow, I'll **be flying** to Chicago.",
+							"Mañana a esta hora estaré volando a Chicago."
+						],
+						[
+							"**will have** + participio",
+							"By June, I'll **have finished** my degree.",
+							"Para junio habré terminado mi carrera."
+						],
+						[
+							"pregunta",
+							"**Will** you **be using** the car tonight?",
+							"¿Vas a usar el carro esta noche?"
+						],
+						[
+							"negativa",
+							"They **won't have finished** by Friday.",
+							"No habrán terminado para el viernes."
+						]
+					],
+					"note": "El español te ayuda: «estaré volando» es *will be flying* y «habré terminado» es *will have finished*. La forma es casi la misma."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"will",
+						"be / have",
+						"resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "be"
+								},
+								{
+									"de": "flying at eight."
+								}
+							],
+							"en": "Estaré volando a las ocho."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "finished by noon."
+								}
+							],
+							"en": "Habrá terminado para el mediodía."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "won't"
+								},
+								{
+									"de": "be"
+								},
+								{
+									"de": "working on Sunday."
+								}
+							],
+							"en": "No estarán trabajando el domingo."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "will"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "left by then."
+								}
+							],
+							"en": "Para entonces ya nos habremos ido."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Which words of time?",
+					"rows": [
+						{
+							"a": "**this time tomorrow**, **at 8 p.m. tomorrow**, **next week at this time**",
+							"b": "will be + -ing: algo en marcha en ese momento"
+						},
+						{
+							"a": "**by June**, **by the time you arrive**, **by the end of the year**",
+							"b": "will have + participio: algo terminado antes de ese momento"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«By June I will finish»",
+					"text": "El error típico es usar *will* + verbo simple. *By June I will finish* suena a que terminarás en junio, no antes de junio. Para decir que ya estará hecho, usa **By June, I will have finished.** Y para algo que estará en marcha a esa hora: *At nine tomorrow I'll be driving to work* (no *I will drive*). Después de *by the time* va el presente: *By the time you arrive, we'll have eaten* (no *will arrive*)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "This time tomorrow, I",
+						"options": [
+							"will be sitting",
+							"will have sat",
+							"sit"
+						],
+						"after": "on a beach in Mexico.",
+						"answer": "will be sitting"
+					},
+					{
+						"before": "By the time we arrive, the movie",
+						"options": [
+							"will have started",
+							"will be starting",
+							"starts"
+						],
+						"after": "already.",
+						"answer": "will have started"
+					},
+					{
+						"before": "Don't call me at eight tomorrow. I",
+						"options": [
+							"will be having",
+							"will have had",
+							"have"
+						],
+						"after": "dinner then.",
+						"answer": "will be having"
+					},
+					{
+						"before": "By 2030, the city",
+						"options": [
+							"will have built",
+							"will be building",
+							"builds"
+						],
+						"after": "500 new houses. They will be finished.",
+						"answer": "will have built"
+					},
+					{
+						"before": "Next Saturday at noon, the band",
+						"options": [
+							"will be playing",
+							"will have played",
+							"played"
+						],
+						"after": "in the park.",
+						"answer": "will be playing"
+					},
+					{
+						"before": "Excuse me,",
+						"options": [
+							"will you be using",
+							"will you have used",
+							"do you use"
+						],
+						"after": "the car tonight? I need it.",
+						"answer": "will you be using"
+					}
+				]
+			},
+			"fact": "Se contrae al hablar: *I'll be*, *she'll have*, *they won't have*. Y *will have* suena «uil əv»: la palabra *have* casi no se oye."
+		},
+		{
+			"heading": "Flood, waste, renewable",
+			"subheading": "El medio ambiente: familias de palabras y las trampas del español",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Word families",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "sustantivo"
+						},
+						{
+							"text": "adjetivo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"pollute",
+							"pollution",
+							"polluted",
+							"contaminar, contaminación, contaminado"
+						],
+						[
+							"recycle",
+							"recycling",
+							"recycled",
+							"reciclar, reciclaje, reciclado"
+						],
+						[
+							"waste",
+							"waste",
+							"wasted",
+							"desperdiciar, residuos, desperdiciado"
+						],
+						[
+							"reuse",
+							"reuse",
+							"reusable",
+							"reutilizar, reutilización, reutilizable"
+						],
+						[
+							"renew",
+							"renewal",
+							"renewable",
+							"renovar, renovación, renovable"
+						],
+						[
+							"endanger",
+							"danger",
+							"endangered",
+							"poner en peligro, peligro, en peligro"
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Say it in English",
+					"rows": [
+						{
+							"a": "a **reusable** bag",
+							"b": "una bolsa reutilizable"
+						},
+						{
+							"a": "**renewable** energy",
+							"b": "energía renovable (el sol, el viento)"
+						},
+						{
+							"a": "an **endangered** species",
+							"b": "una especie en peligro de extinción"
+						},
+						{
+							"a": "a **polluted** river",
+							"b": "un río contaminado"
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "The environment, in the future",
+					"head": [
+						{
+							"text": "palabra de tiempo"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"by 2030",
+							"By 2030, the town **will have installed** 500 solar panels.",
+							"Para 2030 el pueblo habrá instalado 500 paneles solares."
+						],
+						[
+							"this time next year",
+							"This time next year, we **will be using** wind power.",
+							"El año próximo a esta hora estaremos usando energía eólica."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Energy, waste, pollution",
+					"text": "*Energy*, *waste* y *pollution* casi nunca llevan plural ni *a/an*: no se dice *an energy*. Se dice *a lot of energy*, *less waste*, *air pollution*. Y en Estados Unidos la basura es *garbage* o *trash*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The sun and the wind give us",
+						"options": [
+							"renewable",
+							"reusable",
+							"endangered"
+						],
+						"after": "energy.",
+						"answer": "renewable"
+					},
+					{
+						"before": "Please don't",
+						"options": [
+							"waste",
+							"pollute",
+							"recycle"
+						],
+						"after": "water. Turn off the faucet.",
+						"answer": "waste"
+					},
+					{
+						"before": "The river was so",
+						"options": [
+							"polluted",
+							"reusable",
+							"renewable"
+						],
+						"after": "that the fish died.",
+						"answer": "polluted"
+					},
+					{
+						"before": "I take a",
+						"options": [
+							"reusable",
+							"endangered",
+							"polluted"
+						],
+						"after": "bag to the store.",
+						"answer": "reusable"
+					},
+					{
+						"before": "Tigers are an",
+						"options": [
+							"endangered",
+							"renewable",
+							"reusable"
+						],
+						"after": "species.",
+						"answer": "endangered"
+					},
+					{
+						"before": "We use too much",
+						"options": [
+							"energy",
+							"energies",
+							"an energy"
+						],
+						"after": ".",
+						"answer": "energy"
+					}
+				]
+			},
+			"fact": "En Estados Unidos hay estados donde los envases de bebida llevan un depósito. Lo verás en el capítulo 7."
+		}
+	],
+	"document": {
+		"photo": "b2en32_valmeyer_doc",
+		"caption": "A flood map and a move plan",
+		"intro": "El mapa y el plan de un pueblo que va a mudarse a una colina. El pueblo, las calles, las fechas y los números son inventados. *Flood zone* es «zona de inundación».",
+		"fact": "Después de una inundación, a veces el gobierno compra las casas dañadas (*a buyout*) para que nadie vuelva a vivir en la zona inundable. Pasó en Valmeyer.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the plan",
+				"instruction": "Lee el mapa y escribe lo que falta (con cifras y letras como en el mapa).",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The vote is on October",
+						"after": ".",
+						"answer": "9"
+					},
+					{
+						"before": "The vote starts at",
+						"after": "a.m.",
+						"answer": "10"
+					},
+					{
+						"before": "The bluff is",
+						"after": "feet above the old streets.",
+						"answer": "320"
+					},
+					{
+						"before": "Buyout letters are mailed in",
+						"after": ".",
+						"answer": "November"
+					},
+					{
+						"before": "The Town Office phone number is 555-",
+						"after": ".",
+						"answer": "0134"
+					}
+				]
+			},
+			{
+				"title": "What does the map say?",
+				"instruction": "Rodea lo que dice el mapa.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The levee is between the river and the",
+						"options": [
+							"old town",
+							"bluff"
+						],
+						"after": ".",
+						"answer": "old town"
+					},
+					{
+						"before": "The new school will be on the",
+						"options": [
+							"bluff",
+							"river"
+						],
+						"after": ".",
+						"answer": "bluff"
+					},
+					{
+						"before": "The blue area on the map shows the",
+						"options": [
+							"1993 water level",
+							"new streets"
+						],
+						"after": ".",
+						"answer": "1993 water level"
+					},
+					{
+						"before": "Hill Road goes from the old town to the",
+						"options": [
+							"bluff",
+							"river"
+						],
+						"after": ".",
+						"answer": "bluff"
+					},
+					{
+						"before": "The old town will become a",
+						"options": [
+							"park",
+							"school"
+						],
+						"after": ".",
+						"answer": "park"
+					},
+					{
+						"before": "The Town Office is open until",
+						"options": [
+							"4 p.m.",
+							"6 p.m."
+						],
+						"after": "from Monday to Friday.",
+						"answer": "4 p.m."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which future?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "At nine tomorrow, I",
+					"options": [
+						"will be sleeping",
+						"will have slept",
+						"sleep"
+					],
+					"after": ". Please don't call me.",
+					"answer": "will be sleeping"
+				},
+				{
+					"before": "By the end of the week, the builders",
+					"options": [
+						"will have finished",
+						"will be finishing",
+						"finish"
+					],
+					"after": "the roof. It will be done.",
+					"answer": "will have finished"
+				},
+				{
+					"before": "Next Sunday at noon, we",
+					"options": [
+						"will be having",
+						"will have had",
+						"had"
+					],
+					"after": "lunch at Grandma's.",
+					"answer": "will be having"
+				},
+				{
+					"before": "By the time you read this, I",
+					"options": [
+						"will have left",
+						"will be leaving",
+						"leave"
+					],
+					"after": "the country. I will be gone.",
+					"answer": "will have left"
+				},
+				{
+					"before": "This time next month, they",
+					"options": [
+						"will be living",
+						"will have lived",
+						"live"
+					],
+					"after": "in a new house.",
+					"answer": "will be living"
+				},
+				{
+					"before": "By 2030, the town",
+					"options": [
+						"will have planted",
+						"will be planting",
+						"plants"
+					],
+					"after": "a thousand trees. They will all be in the ground.",
+					"answer": "will have planted"
+				},
+				{
+					"before": "Will you",
+					"options": [
+						"be using",
+						"have used",
+						"using"
+					],
+					"after": "the computer at seven? I need it.",
+					"answer": "be using"
+				},
+				{
+					"before": "He won't",
+					"options": [
+						"have finished",
+						"be finish",
+						"has finished"
+					],
+					"after": "the book by Friday. It is too long.",
+					"answer": "have finished"
+				}
+			]
+		},
+		{
+			"title": "Finish the idea",
+			"instruction": "Escribe la forma correcta del verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "This time tomorrow, I",
+					"after": "in the mountains. (hike)",
+					"answer": "will be hiking"
+				},
+				{
+					"before": "By the time you arrive, we",
+					"after": "the cake. (bake)",
+					"answer": "will have baked"
+				},
+				{
+					"before": "Don't call at six. We",
+					"after": "dinner. (eat)",
+					"answer": "will be eating"
+				},
+				{
+					"before": "By Friday, the painters",
+					"after": "the whole house. (paint)",
+					"answer": "will have painted"
+				},
+				{
+					"before": "Next week at this time, she",
+					"after": "in Denver. (work)",
+					"answer": "will be working"
+				},
+				{
+					"before": "By June, I",
+					"after": "enough money for the trip. (save)",
+					"answer": "will have saved"
+				},
+				{
+					"before": "By tonight, the council",
+					"after": "on the plan. (vote)",
+					"answer": "will have voted"
+				},
+				{
+					"before": "I can't meet you at four. I",
+					"after": "at the shop. (work)",
+					"answer": "will be working"
+				}
+			]
+		},
+		{
+			"title": "Which form?",
+			"instruction": "Escribe cada palabra de tiempo en su columna.",
+			"kind": "sort",
+			"columns": [
+				"will be + -ing",
+				"will have + participio"
+			],
+			"words": [
+				"by June",
+				"this time tomorrow",
+				"by the time you arrive",
+				"at 8 p.m. tomorrow",
+				"by the end of the year",
+				"next week at this time",
+				"by Friday",
+				"by 2030",
+				"at noon on Saturday",
+				"tomorrow at ten"
+			],
+			"answers": [
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"title": "Change the sentence",
+			"instruction": "Escribe la frase de nuevo como se pide. Sin contracciones, salvo *won't*.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "They will be working on Sunday. (negativa)",
+					"answer": "They won't be working on Sunday."
+				},
+				{
+					"prompt": "You will be using the car tonight. (pregunta)",
+					"answer": "Will you be using the car tonight?"
+				},
+				{
+					"prompt": "She will have finished by noon. (pregunta)",
+					"answer": "Will she have finished by noon?"
+				},
+				{
+					"prompt": "We will have left by then. (negativa)",
+					"answer": "We won't have left by then."
+				},
+				{
+					"prompt": "We will arrive. The movie will start before that. (Empieza con By the time)",
+					"answer": "By the time we arrive, the movie will have started."
+				},
+				{
+					"prompt": "He will finish the book. (Empieza con By Friday)",
+					"answer": "By Friday, he will have finished the book."
+				},
+				{
+					"prompt": "We will work in the garden. (Empieza con At ten tomorrow: estará en marcha)",
+					"answer": "At ten tomorrow, we will be working in the garden."
+				},
+				{
+					"prompt": "The band will play on the stage. (Empieza con Next Saturday at noon: estará en marcha)",
+					"answer": "Next Saturday at noon, the band will be playing on the stage."
+				}
+			]
+		},
+		{
+			"title": "A town meeting",
+			"instruction": "Escucha la grabación de una reunión de pueblo: es otro pueblo y otra gente (Rosa, Walt, Dan y otra Ana, no la de este libro). Escribe con letras la palabra o el número que falta (por ejemplo: *twelve*, no 12). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The old movie theater has been closed for ___ years.",
+					"answer": "eight"
+				},
+				{
+					"prompt": "Walt has a ___ store.",
+					"answer": "hardware"
+				},
+				{
+					"prompt": "A movie theater needs a new roof and a new ___.",
+					"answer": "projector"
+				},
+				{
+					"prompt": "Dan wants to keep the ___ of the building.",
+					"answer": "front"
+				},
+				{
+					"prompt": "The council will vote next ___ at seven.",
+					"answer": "Tuesday"
+				},
+				{
+					"prompt": "Only ___ people are allowed in the room.",
+					"answer": "sixty"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "The environment",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "There was no rain for months. The",
+					"options": [
+						"drought",
+						"flood",
+						"wildfire"
+					],
+					"after": "killed the corn.",
+					"answer": "drought"
+				},
+				{
+					"before": "Burning",
+					"options": [
+						"coal",
+						"wind",
+						"water"
+					],
+					"after": "makes a lot of pollution.",
+					"answer": "coal"
+				},
+				{
+					"before": "A",
+					"options": [
+						"generator",
+						"jackhammer",
+						"blueprint"
+					],
+					"after": "gives you electricity when the power goes out.",
+					"answer": "generator"
+				},
+				{
+					"before": "Builders must wear a",
+					"options": [
+						"hard hat",
+						"plastic bag",
+						"landfill"
+					],
+					"after": "on a construction site.",
+					"answer": "hard hat"
+				},
+				{
+					"before": "The old things go to the",
+					"options": [
+						"landfill",
+						"solar panel",
+						"wind turbine"
+					],
+					"after": "outside the city.",
+					"answer": "landfill"
+				},
+				{
+					"before": "The",
+					"options": [
+						"wind turbine",
+						"cement mixer",
+						"dump truck"
+					],
+					"after": "on the hill makes electricity from the wind.",
+					"answer": "wind turbine"
+				},
+				{
+					"before": "The planet is getting hotter. This is called",
+					"options": [
+						"global warming",
+						"renewable energy",
+						"carbon footprint"
+					],
+					"after": ".",
+					"answer": "global warming"
+				},
+				{
+					"before": "The people had to leave their homes. It was a big",
+					"options": [
+						"evacuation",
+						"blueprint",
+						"landfill"
+					],
+					"after": ".",
+					"answer": "evacuation"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "By the time you will arrive, we will have eaten.",
+					"answer": "By the time you arrive, we will have eaten."
+				},
+				{
+					"prompt": "This time next week, we will been skiing.",
+					"answer": "This time next week, we will be skiing."
+				},
+				{
+					"prompt": "He will have arrive by noon.",
+					"answer": "He will have arrived by noon."
+				},
+				{
+					"prompt": "They will have finishing the roof by June.",
+					"answer": "They will have finished the roof by June."
+				},
+				{
+					"prompt": "Will you being using the car tonight?",
+					"answer": "Will you be using the car tonight?"
+				},
+				{
+					"prompt": "By 2030, the city will has built 500 turbines.",
+					"answer": "By 2030, the city will have built 500 turbines."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "The river · el río",
+				"items": [
+					{
+						"de": "rise",
+						"en": "subir, crecer",
+						"eg": "After the rain, the river *rises* fast."
+					},
+					{
+						"de": "overflow",
+						"en": "desbordarse",
+						"eg": "When a river *overflows*, the streets fill with water."
+					},
+					{
+						"de": "wash away",
+						"en": "llevarse, arrastrar",
+						"eg": "The flood *washed away* the bridge."
+					},
+					{
+						"de": "soak",
+						"en": "empapar",
+						"eg": "The rain *soaked* my coat."
+					},
+					{
+						"de": "dry out",
+						"en": "secarse",
+						"eg": "Put the shoes by the heater to *dry out*."
+					},
+					{
+						"de": "upstream",
+						"en": "río arriba",
+						"eg": "It rained a lot *upstream*, so the river will rise."
+					},
+					{
+						"de": "downstream",
+						"en": "río abajo",
+						"eg": "The water moves *downstream* to the next town."
+					}
+				]
+			},
+			{
+				"title": "People and plans · la gente y los planes",
+				"items": [
+					{
+						"de": "vote",
+						"en": "votar",
+						"eg": "Everyone in town can *vote* on Saturday."
+					},
+					{
+						"de": "election",
+						"en": "elección",
+						"eg": "The *election* is in November."
+					},
+					{
+						"de": "community",
+						"en": "comunidad",
+						"eg": "The whole *community* came to help."
+					},
+					{
+						"de": "council",
+						"en": "consejo municipal",
+						"eg": "The town *council* meets on Tuesdays."
+					},
+					{
+						"de": "start over",
+						"en": "empezar de nuevo",
+						"eg": "She lost her work and had to *start over*."
+					},
+					{
+						"de": "from scratch",
+						"en": "desde cero",
+						"eg": "He built the table *from scratch*."
+					},
+					{
+						"de": "move up",
+						"en": "mudarse a un lugar más alto",
+						"eg": "Many families will *move up* the hill."
+					},
+					{
+						"de": "look ahead",
+						"en": "mirar hacia el futuro",
+						"eg": "Good planners *look ahead*."
+					}
+				]
+			},
+			{
+				"title": "Time and chance · tiempo y probabilidad",
+				"items": [
+					{
+						"de": "within",
+						"en": "dentro de (un plazo)",
+						"eg": "The water rose *within* an hour."
+					},
+					{
+						"de": "sooner or later",
+						"en": "tarde o temprano",
+						"eg": "*Sooner or later*, the river will come back."
+					},
+					{
+						"de": "in the long run",
+						"en": "a la larga",
+						"eg": "*In the long run*, moving was cheaper."
+					},
+					{
+						"de": "no longer",
+						"en": "ya no",
+						"eg": "They *no longer* live by the river."
+					},
+					{
+						"de": "leave behind",
+						"en": "dejar atrás",
+						"eg": "They had to *leave behind* their old house."
+					},
+					{
+						"de": "come back",
+						"en": "volver",
+						"eg": "Ben will *come back* at six."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: overflowed · vote · from scratch · no longer · within · sooner or later.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Last night the river",
+					"after": "and covered the road.",
+					"answer": "overflowed"
+				},
+				{
+					"before": "Everyone in the town can",
+					"after": "on Saturday.",
+					"answer": "vote"
+				},
+				{
+					"before": "The old school was ruined, so they built a new one",
+					"after": ".",
+					"answer": "from scratch"
+				},
+				{
+					"before": "We",
+					"after": "live in the old house. We moved last year.",
+					"answer": "no longer"
+				},
+				{
+					"before": "The water rose",
+					"after": "an hour.",
+					"answer": "within"
+				},
+				{
+					"before": "I am sure the river will come back",
+					"after": ".",
+					"answer": "sooner or later"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4: preguntas contadas, la pasiva, *have something done*, lo que no pasó y lo que habría pasado, y las deducciones.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Where do you live?» → She asked me where I ___.",
+					"answer": "lived"
+				},
+				{
+					"prompt": "She refused ___ me the key.",
+					"answer": "to give"
+				},
+				{
+					"prompt": "All the cookies have ___ eaten.",
+					"answer": "been"
+				},
+				{
+					"prompt": "We had the roof ___ last week. (fix)",
+					"answer": "fixed"
+				},
+				{
+					"prompt": "If I had known, I would ___ called.",
+					"answer": "have"
+				},
+				{
+					"prompt": "I wish I ___ studied more.",
+					"answer": "had"
+				},
+				{
+					"prompt": "Tom took it. I'm sure. He ___ have taken it.",
+					"answer": "must"
+				},
+				{
+					"prompt": "Ana, ___ is from Colombia, lives with Tom.",
+					"answer": "who"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "By Friday, I will have…",
+			"intro": "Lee los planes de Ana y escribe cinco frases sobre tus propios planes, con *will be* + -ing y *will have* + participio. Pon una palabra de tiempo en cada frase.",
+			"model": {
+				"by": "Ana, after the trip",
+				"de": "This time tomorrow, I'll be writing my report.\nBy tonight, I will have filled my notebook.\nOn Monday at ten, I'll be standing in front of the class.\nBy next Friday, I will have visited three more towns.\nBy the end of the year, I will have learned a lot.",
+				"en": "Mañana a esta hora estaré escribiendo mi informe. Para esta noche habré llenado mi cuaderno. El lunes a las diez estaré de pie frente a la clase. Para el próximo viernes habré visitado tres pueblos más. Para fin de año habré aprendido mucho."
+			},
+			"task": {
+				"title": "Your plans",
+				"instruction": "Cinco frases sobre tus planes.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "This time tomorrow, I'll be",
+						"after": ""
+					},
+					{
+						"before": "By tonight, I will have",
+						"after": ""
+					},
+					{
+						"before": "At ten o'clock on Saturday, I'll be",
+						"after": ""
+					},
+					{
+						"before": "By next Friday, I will have",
+						"after": ""
+					},
+					{
+						"before": "By the end of the year, I will have",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "This time tomorrow, I'll be working at the shop. By tonight, I will have called my mother. At ten o'clock on Saturday, I'll be sleeping. By next Friday, I will have finished my homework. By the end of the year, I will have saved a lot of money."
+			},
+			"checklist": [
+				"*will be* + -ing para lo que estará en marcha en ese momento",
+				"*will have* + participio para lo que ya estará terminado",
+				"una palabra de tiempo en cada frase: *this time tomorrow*, *by Friday*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir qué estaré haciendo en un momento del futuro: This time tomorrow, I'll be flying",
+		"Puedo decir qué habré terminado para una fecha: By June, I'll have finished",
+		"Puedo hablar de una inundación y de la reconstrucción de un pueblo: levee, flood, builder",
+		"Puedo hablar del medio ambiente: renewable energy, waste, pollution"
+	]
+}
