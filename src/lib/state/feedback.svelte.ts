@@ -50,7 +50,8 @@ import {
 	type Audience,
 	type BookRecord
 } from '$lib/domain/bookAsk';
-import { companionFor, nextPromo, type Companion, type Promo } from '$lib/domain/downloadPromo';
+import { companionFor, isEnglishDownload, nextPromo, type Companion, type Promo } from '$lib/domain/downloadPromo';
+import { enHref } from '$lib/i18n/tes';
 
 const SITE_KEY = 'feedback_ask';
 const BOOK_KEY = 'feedback_books';
@@ -230,7 +231,9 @@ class FeedbackStore {
 		this.card = false;
 		this.panel = false;
 		this.dl = info;
-		this.dlCompanion = companionFor(info.book);
+		const companion = companionFor(info.book);
+		// An English chapter lives in the reader's English-course language (/es or /pt).
+		this.dlCompanion = companion?.english ? { ...companion, href: enHref(companion.href) } : companion;
 		this.dlStarted = false;
 		this.askedThisLoad = true;
 		if (rec.asked || !this.available) {
@@ -241,6 +244,12 @@ class FeedbackStore {
 				this.dlStarted = true;
 				this.dlOpen = true;
 				track('download_bridge_shown', { book: info.book, after: 'download' });
+				return;
+			}
+			// The cards are the German course's: an English book without a
+			// chapter page just downloads, with no panel.
+			if (isEnglishDownload(info.book)) {
+				this.dl = null;
 				return;
 			}
 			// …a classic the next card about the site.

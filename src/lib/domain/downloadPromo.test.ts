@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { FIRST_CHAPTER, PROMOS, companionFor, nextPromo } from './downloadPromo';
+import { ENGLISH_FIRST_CHAPTER, FIRST_CHAPTER, PROMOS, companionFor, isEnglishDownload, nextPromo } from './downloadPromo';
+import { ENGLISH_BOOKS } from '$lib/content/books';
 
 describe('companionFor', () => {
 	it('leads every course book to its real first chapter', () => {
@@ -13,8 +14,25 @@ describe('companionFor', () => {
 	});
 
 	it('gives the chapter page, and nothing for a classic', () => {
-		expect(companionFor('A1.1')).toEqual({ href: '/course/de_cert_a1/book2/A1.1/hallo', title: 'Hallo! Das bin ich' });
+		expect(companionFor('A1.1')).toEqual({ href: '/course/de_cert_a1/book2/A1.1/hallo', title: 'Hallo! Das bin ich', english: false });
 		expect(companionFor('Kafka')).toBeNull();
+	});
+
+	it('leads every English book to its own first chapter, never a German one', () => {
+		for (const b of ENGLISH_BOOKS) {
+			const file = `assets/content/book2/en_cert_a1/${b.file}.json`;
+			const book = JSON.parse(readFileSync(file, 'utf8')) as { chapters: { id: string; title: string }[] };
+			expect(ENGLISH_FIRST_CHAPTER[b.level], b.level).toEqual({ id: book.chapters[0].id, title: book.chapters[0].title });
+			const c = companionFor(`English ${b.level}`);
+			expect(c, b.level).toEqual({ href: `/course/en_cert_a1/book2/${b.level}/${book.chapters[0].id}`, title: book.chapters[0].title, english: true });
+		}
+		expect(companionFor('English B2.2')).toBeNull();
+	});
+
+	it('tells an English download from a German one', () => {
+		expect(isEnglishDownload('English A1.1')).toBe(true);
+		expect(isEnglishDownload('A1.1')).toBe(false);
+		expect(isEnglishDownload('Kafka')).toBe(false);
 	});
 });
 

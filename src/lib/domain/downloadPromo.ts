@@ -2,6 +2,10 @@
 // once, and the panel says so, with ONE card about something else the site
 // has — a different card each download. (Owner's call, 2026-11-20: ask "Who is
 // this book for?" the first time; afterwards advertise the site instead.)
+//
+// The cards are the German course's (its games, Kafka, Maya, its level check):
+// an English book never gets one (owner's call, 2026-12-15: a course's
+// features never show in another course). It gets its own first chapter.
 
 export interface Promo {
 	id: string;
@@ -83,14 +87,29 @@ export const FIRST_CHAPTER: Record<string, { id: string; title: string }> = {
 	'C2.2': { id: 'philosophie', title: 'Ausgerechnet heute' }
 };
 
+/** The English books' first chapters (course en_cert_a1), held to the books like the German ones. */
+export const ENGLISH_FIRST_CHAPTER: Record<string, { id: string; title: string }> = {
+	'A1.1': { id: 'hello', title: 'Hello!' },
+	'A1.2': { id: 'time', title: 'What time is it?' },
+	'A2.1': { id: 'yesterday', title: 'Where were you?' },
+	'A2.2': { id: 'moving', title: 'Moving day' }
+};
+
 /** The app page a downloaded course book leads to. */
 export interface Companion {
+	/** The chapter page; an English one without its language prefix (the panel adds /es or /pt). */
 	href: string;
-	/** The first chapter's German title. */
+	/** The first chapter's title, in the language the book teaches. */
 	title: string;
+	/** An English-course book ("English A1.1"). */
+	english: boolean;
 }
 
 const COURSE_ID = 'de_cert_a1';
+const ENGLISH_COURSE_ID = 'en_cert_a1';
+
+/** Is this download an English-course book ("English A1.1")? */
+export const isEnglishDownload = (book: string): boolean => /^English /.test(book);
 
 /**
  * The downloaded book's own first chapter in the app, or null for a book
@@ -99,8 +118,13 @@ const COURSE_ID = 'de_cert_a1';
  * ones who followed a page code from the book are the ones who stayed.
  */
 export function companionFor(book: string): Companion | null {
+	const english = /^English ([ABC][12]\.[12])$/.exec(book);
+	if (english) {
+		const first = ENGLISH_FIRST_CHAPTER[english[1]];
+		return first ? { href: `/course/${ENGLISH_COURSE_ID}/book2/${english[1]}/${first.id}`, title: first.title, english: true } : null;
+	}
 	const first = FIRST_CHAPTER[book];
-	return first ? { href: `/course/${COURSE_ID}/book2/${book}/${first.id}`, title: first.title } : null;
+	return first ? { href: `/course/${COURSE_ID}/book2/${book}/${first.id}`, title: first.title, english: false } : null;
 }
 
 /**

@@ -42,12 +42,13 @@
 	{#if canShare}
 		<div class="pass-on"><ShareNudge where="footer" {english} /></div>
 	{/if}
-	<!-- In every interface language; the form says where the emails are in English. -->
-	{#if !compact && !page.route.id?.startsWith('/newsletter') && page.route.id !== '/changelog'}
+	<!-- In every interface language; the form says where the emails are in English.
+	     The newsletter and the Instagram post are the German course's: not on the English one. -->
+	{#if !compact && !english && !page.route.id?.startsWith('/newsletter') && page.route.id !== '/changelog'}
 		<div class="newsletter"><NewsletterSignup where="footer" band /></div>
 	{/if}
 	<!-- Today's Instagram post in one row; the home page shows it big instead. -->
-	{#if !compact && page.route.id !== '/'}
+	{#if !compact && !english && page.route.id !== '/'}
 		<div class="insta-row"><InstaCard where="footer" slim /></div>
 	{/if}
 	<div class="about">
@@ -109,7 +110,7 @@
 				<a href={enHref(ENGLISH_NEWS_PATH)}>{tes('Novedades')}</a>
 				<a href="/forum">{tes('Foro')}</a>
 			{/if}
-			<a href="/newsletter">{t('Newsletter')}</a>
+			{#if !english}<a href="/newsletter">{t('Newsletter')}</a>{/if}
 			<a href="/contact">{t('Contact')}</a>
 			<a href="/legal">{t('Legal & privacy')}</a>
 			<a href="/credits">{t('Picture credits')}</a>

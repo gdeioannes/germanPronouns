@@ -6,6 +6,10 @@
 // Written by an AI, not yet checked by a native speaker (docs/portuguese_review.md).
 
 export const PT_ES: Record<string, string> = {
+	"¡Gracias!":
+		"Obrigado!",
+	"¡Que disfrutes el libro!":
+		"Aproveite o livro!",
 	": unos diez minutos, y el curso empieza donde te toca.":
 		": uns dez minutos, e o curso começa no ponto certo para você.",
 	"A tu ritmo y en tu orden":

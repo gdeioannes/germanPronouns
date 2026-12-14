@@ -32,6 +32,7 @@
 	import { withLang } from '$lib/i18n/paths';
 	import { BOOKS, bookPageHref, englishBookNamed, hasLocalPdf } from '$lib/content/books';
 	import { lang } from '$lib/i18n/lang.svelte';
+	import { isEnglishDownload } from '$lib/domain/downloadPromo';
 
 	const STARS = [1, 2, 3, 4, 5];
 	const WORDS = ['', tk('Not good'), tk('Okay'), tk('Good'), tk('Very good'), tk('Love it')];
@@ -121,6 +122,9 @@
 
 	/** On the English course the same questions are about English (it is read in Spanish or Portuguese). */
 	const tc = (text: string) => (englishHere(page.url.pathname) ? t(text).replace(/alemán/g, 'inglés').replace(/alemão/g, 'inglês') : t(text));
+
+	/** An English-course book is downloading: none of the German course's things (its newsletter, its German words) show. */
+	const englishDl = $derived(isEnglishDownload(feedback.dl?.book ?? ''));
 
 	/** "Deutsch A1.2" for a course book, a classic's own title, anything else as it is. */
 	function bookName(book: string): string {
@@ -212,8 +216,9 @@
      now hears of a new edition. It comes LAST: placed first (27 Nov 2026) it
      cut "Open chapter 1" from 23% to 8% of downloaders, while still bringing
      about four sign-ups a day from here. -->
+<!-- The newsletter is the German course's: not offered with an English book. -->
 {#snippet news()}
-	<NewsletterSignup where="download" />
+	{#if !englishDl}<NewsletterSignup where="download" />{/if}
 {/snippet}
 
 <!-- The book is on its way: the one moment a reader has something worth
@@ -254,7 +259,7 @@
 		<a class="promo" href={c.href} onclick={() => feedback.bridgeClicked()}>
 			<span class="promo-body">
 				<span class="promo-k">{t('Read it.')} {t('Hear it.')} {t('Speak it.')} {t('Check it.')}</span>
-				<strong class="promo-hook" lang="de">{c.title}</strong>
+				<strong class="promo-hook" lang={c.english ? 'en' : 'de'}>{c.title}</strong>
 				<span class="promo-line">{t('Chapter 1 is ready: hear its dialogues, check your answers and practise its words. Free, no account.')}</span>
 				<span class="promo-btn">{t('Open chapter 1')} <Icon name="arrowRight" size="1em" /></span>
 			</span>
@@ -348,8 +353,13 @@
 				</a>
 				<p class="note">{t('Answering is optional. The PDF is free either way.')}</p>
 			{:else}
-				<p class="dl-q thanks" lang="de">Danke schön!</p>
-				<p class="sub">{t('Your download has started.')} <span lang="de">Viel Spaß mit dem Buch!</span></p>
+				{#if englishDl}
+					<p class="dl-q thanks">{tes('¡Gracias!')}</p>
+					<p class="sub">{t('Your download has started.')} {tes('¡Que disfrutes el libro!')}</p>
+				{:else}
+					<p class="dl-q thanks" lang="de">Danke schön!</p>
+					<p class="sub">{t('Your download has started.')} <span lang="de">Viel Spaß mit dem Buch!</span></p>
+				{/if}
 				{#if feedback.askSchool}
 					<form class="school" onsubmit={sendSchool}>
 						<label for="feedback-school">{t('Which school or course?')} <span class="opt">{t('(optional — it tells us where the books are used)')}</span></label>
