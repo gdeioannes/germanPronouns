@@ -195,7 +195,8 @@
 						"items": [
 							{
 								"de": "hostel",
-								"en": "hostal"
+								"en": "hostal",
+								"image": "enb_hostel"
 							},
 							{
 								"de": "room",
@@ -1923,11 +1924,13 @@
 							},
 							{
 								"de": "entrance",
-								"en": "entrada"
+								"en": "entrada",
+								"image": "enb_entrance"
 							},
 							{
 								"de": "exit",
-								"en": "salida"
+								"en": "salida",
+								"image": "enb_exit"
 							},
 							{
 								"de": "stairs",
@@ -1956,11 +1959,13 @@
 							},
 							{
 								"de": "email",
-								"en": "correo electrónico"
+								"en": "correo electrónico",
+								"image": "enb_email"
 							},
 							{
 								"de": "ZIP code",
-								"en": "código postal"
+								"en": "código postal",
+								"image": "enb_zip_code"
 							},
 							{
 								"de": "signature",
@@ -1969,7 +1974,8 @@
 							},
 							{
 								"de": "number",
-								"en": "número"
+								"en": "número",
+								"image": "bk_nummer"
 							}
 						]
 					}
@@ -3586,43 +3592,53 @@
 						"items": [
 							{
 								"de": "Mexico",
-								"en": "México"
+								"en": "México",
+								"image": "mexiko"
 							},
 							{
 								"de": "Colombia",
-								"en": "Colombia"
+								"en": "Colombia",
+								"image": "enb_colombia"
 							},
 							{
 								"de": "Spain",
-								"en": "España"
+								"en": "España",
+								"image": "spanien"
 							},
 							{
 								"de": "Egypt",
-								"en": "Egipto"
+								"en": "Egipto",
+								"image": "enb_egypt"
 							},
 							{
 								"de": "Brazil",
-								"en": "Brasil"
+								"en": "Brasil",
+								"image": "brasilien"
 							},
 							{
 								"de": "Canada",
-								"en": "Canadá"
+								"en": "Canadá",
+								"image": "enb_canada"
 							},
 							{
 								"de": "France",
-								"en": "Francia"
+								"en": "Francia",
+								"image": "frankreich"
 							},
 							{
 								"de": "China",
-								"en": "China"
+								"en": "China",
+								"image": "enb_china"
 							},
 							{
 								"de": "Japan",
-								"en": "Japón"
+								"en": "Japón",
+								"image": "enb_japan"
 							},
 							{
 								"de": "the United States",
-								"en": "Estados Unidos"
+								"en": "Estados Unidos",
+								"image": "usa"
 							}
 						]
 					},
@@ -3631,51 +3647,63 @@
 						"items": [
 							{
 								"de": "Mexican",
-								"en": "mexicano, mexicana"
+								"en": "mexicano, mexicana",
+								"image": "enb_mexican"
 							},
 							{
 								"de": "Colombian",
-								"en": "colombiano, colombiana"
+								"en": "colombiano, colombiana",
+								"image": "enb_colombian"
 							},
 							{
 								"de": "Egyptian",
-								"en": "egipcio, egipcia"
+								"en": "egipcio, egipcia",
+								"image": "enb_egyptian"
 							},
 							{
 								"de": "American",
-								"en": "estadounidense"
+								"en": "estadounidense",
+								"image": "enb_american"
 							},
 							{
 								"de": "Brazilian",
-								"en": "brasileño, brasileña"
+								"en": "brasileño, brasileña",
+								"image": "enb_brazilian"
 							},
 							{
 								"de": "Canadian",
-								"en": "canadiense"
+								"en": "canadiense",
+								"image": "enb_canadian"
 							},
 							{
 								"de": "English",
-								"en": "inglés (idioma)"
+								"en": "inglés (idioma)",
+								"image": "enb_lang_english"
 							},
 							{
 								"de": "Spanish",
-								"en": "español (idioma y nacionalidad)"
+								"en": "español (idioma y nacionalidad)",
+								"image": "enb_lang_spanish"
 							},
 							{
 								"de": "Portuguese",
-								"en": "portugués"
+								"en": "portugués",
+								"image": "enb_lang_portuguese"
 							},
 							{
 								"de": "Arabic",
-								"en": "árabe"
+								"en": "árabe",
+								"image": "enb_lang_arabic"
 							},
 							{
 								"de": "French",
-								"en": "francés (idioma y nacionalidad)"
+								"en": "francés (idioma y nacionalidad)",
+								"image": "enb_lang_french"
 							},
 							{
 								"de": "Chinese",
-								"en": "chino (idioma y nacionalidad)"
+								"en": "chino (idioma y nacionalidad)",
+								"image": "enb_lang_chinese"
 							}
 						]
 					},
@@ -3732,7 +3760,8 @@
 							{
 								"de": "class",
 								"pl": "classes",
-								"en": "clase"
+								"en": "clase",
+								"image": "kurs"
 							}
 						]
 					}
@@ -5099,7 +5128,8 @@
 							},
 							{
 								"de": "shadow",
-								"en": "sombra"
+								"en": "sombra",
+								"image": "enb_shadow"
 							},
 							{
 								"de": "blanket",
@@ -6745,7 +6775,8 @@
 							},
 							{
 								"de": "cousin",
-								"en": "primo, prima"
+								"en": "primo, prima",
+								"image": "enb_cousin"
 							},
 							{
 								"de": "baby",
@@ -10078,47 +10109,58 @@
 						"items": [
 							{
 								"de": "red",
-								"en": "rojo"
+								"en": "rojo",
+								"image": "enb_red"
 							},
 							{
 								"de": "blue",
-								"en": "azul"
+								"en": "azul",
+								"image": "enb_blue"
 							},
 							{
 								"de": "green",
-								"en": "verde"
+								"en": "verde",
+								"image": "enb_green"
 							},
 							{
 								"de": "yellow",
-								"en": "amarillo"
+								"en": "amarillo",
+								"image": "enb_yellow"
 							},
 							{
 								"de": "black",
-								"en": "negro"
+								"en": "negro",
+								"image": "enb_black"
 							},
 							{
 								"de": "white",
-								"en": "blanco"
+								"en": "blanco",
+								"image": "enb_white"
 							},
 							{
 								"de": "orange",
-								"en": "naranja"
+								"en": "naranja",
+								"image": "enb_orange"
 							},
 							{
 								"de": "brown",
-								"en": "café, marrón"
+								"en": "café, marrón",
+								"image": "enb_brown"
 							},
 							{
 								"de": "pink",
-								"en": "rosa"
+								"en": "rosa",
+								"image": "enb_pink"
 							},
 							{
 								"de": "purple",
-								"en": "morado"
+								"en": "morado",
+								"image": "enb_purple"
 							},
 							{
 								"de": "gray",
-								"en": "gris"
+								"en": "gris",
+								"image": "enb_gray"
 							}
 						]
 					},
@@ -10127,43 +10169,53 @@
 						"items": [
 							{
 								"de": "big",
-								"en": "grande"
+								"en": "grande",
+								"image": "enb_big"
 							},
 							{
 								"de": "small",
-								"en": "pequeño"
+								"en": "pequeño",
+								"image": "enb_small"
 							},
 							{
 								"de": "new",
-								"en": "nuevo"
+								"en": "nuevo",
+								"image": "enb_new"
 							},
 							{
 								"de": "old",
-								"en": "viejo"
+								"en": "viejo",
+								"image": "enb_old"
 							},
 							{
 								"de": "tall",
-								"en": "alto"
+								"en": "alto",
+								"image": "enb_tall"
 							},
 							{
 								"de": "short",
-								"en": "bajo, corto"
+								"en": "bajo, corto",
+								"image": "enb_short"
 							},
 							{
 								"de": "long",
-								"en": "largo"
+								"en": "largo",
+								"image": "enb_long"
 							},
 							{
 								"de": "nice",
-								"en": "bonito, agradable"
+								"en": "bonito, agradable",
+								"image": "enb_nice"
 							},
 							{
 								"de": "easy",
-								"en": "fácil"
+								"en": "fácil",
+								"image": "enb_easy"
 							},
 							{
 								"de": "difficult",
-								"en": "difícil"
+								"en": "difícil",
+								"image": "enb_difficult"
 							}
 						]
 					}
@@ -11788,23 +11840,28 @@
 						"items": [
 							{
 								"de": "morning",
-								"en": "mañana"
+								"en": "mañana",
+								"image": "morgen"
 							},
 							{
 								"de": "afternoon",
-								"en": "tarde (después del mediodía)"
+								"en": "tarde (después del mediodía)",
+								"image": "enb_afternoon"
 							},
 							{
 								"de": "evening",
-								"en": "tarde-noche"
+								"en": "tarde-noche",
+								"image": "abend"
 							},
 							{
 								"de": "night",
-								"en": "noche"
+								"en": "noche",
+								"image": "nacht"
 							},
 							{
 								"de": "day",
-								"en": "día"
+								"en": "día",
+								"image": "enb_day"
 							},
 							{
 								"de": "breakfast",
@@ -11824,11 +11881,13 @@
 							},
 							{
 								"de": "schedule",
-								"en": "horario"
+								"en": "horario",
+								"image": "enb_schedule"
 							},
 							{
 								"de": "route",
-								"en": "ruta, línea"
+								"en": "ruta, línea",
+								"image": "enb_route"
 							}
 						]
 					}
@@ -13412,7 +13471,8 @@
 							},
 							{
 								"de": "basement",
-								"en": "sótano"
+								"en": "sótano",
+								"image": "enb_basement"
 							},
 							{
 								"de": "attic",
@@ -13456,20 +13516,24 @@
 							},
 							{
 								"de": "roommate",
-								"en": "compañero de cuarto, compañera de cuarto"
+								"en": "compañero de cuarto, compañera de cuarto",
+								"image": "enb_roommate"
 							},
 							{
 								"de": "visitor",
-								"en": "visita, visitante"
+								"en": "visita, visitante",
+								"image": "enb_visitor"
 							},
 							{
 								"de": "person",
 								"pl": "people",
-								"en": "persona"
+								"en": "persona",
+								"image": "enb_person"
 							},
 							{
 								"de": "owner",
-								"en": "dueño, dueña"
+								"en": "dueño, dueña",
+								"image": "enb_owner"
 							}
 						]
 					},
@@ -13488,11 +13552,13 @@
 							},
 							{
 								"de": "rent",
-								"en": "renta, alquiler"
+								"en": "renta, alquiler",
+								"image": "miete"
 							},
 							{
 								"de": "month",
-								"en": "mes"
+								"en": "mes",
+								"image": "kalender"
 							},
 							{
 								"de": "address",
@@ -13502,27 +13568,33 @@
 							},
 							{
 								"de": "free",
-								"en": "gratis, libre"
+								"en": "gratis, libre",
+								"image": "enb_free"
 							},
 							{
 								"de": "bright",
-								"en": "luminoso, con mucha luz"
+								"en": "luminoso, con mucha luz",
+								"image": "enb_bright"
 							},
 							{
 								"de": "shared",
-								"en": "compartido"
+								"en": "compartido",
+								"image": "enb_shared"
 							},
 							{
 								"de": "private",
-								"en": "privado"
+								"en": "privado",
+								"image": "enb_private"
 							},
 							{
 								"de": "available",
-								"en": "disponible"
+								"en": "disponible",
+								"image": "enb_available"
 							},
 							{
 								"de": "Wi-Fi",
-								"en": "internet inalámbrico, wifi"
+								"en": "internet inalámbrico, wifi",
+								"image": "wlan"
 							}
 						]
 					}
@@ -15180,7 +15252,8 @@
 						"items": [
 							{
 								"de": "cent",
-								"en": "centavo"
+								"en": "centavo",
+								"image": "enb_penny"
 							},
 							{
 								"de": "coin",
@@ -15194,23 +15267,28 @@
 							},
 							{
 								"de": "change",
-								"en": "cambio, vuelto"
+								"en": "cambio, vuelto",
+								"image": "enb_change"
 							},
 							{
 								"de": "penny",
-								"en": "moneda de 1 centavo"
+								"en": "moneda de 1 centavo",
+								"image": "enb_penny"
 							},
 							{
 								"de": "nickel",
-								"en": "moneda de 5 centavos"
+								"en": "moneda de 5 centavos",
+								"image": "enb_nickel"
 							},
 							{
 								"de": "dime",
-								"en": "moneda de 10 centavos"
+								"en": "moneda de 10 centavos",
+								"image": "enb_dime"
 							},
 							{
 								"de": "quarter",
-								"en": "moneda de 25 centavos"
+								"en": "moneda de 25 centavos",
+								"image": "enb_quarter"
 							}
 						]
 					}
@@ -16742,7 +16820,8 @@
 							},
 							{
 								"de": "visitor",
-								"en": "visitante"
+								"en": "visitante",
+								"image": "tourist"
 							},
 							{
 								"de": "trail",
@@ -16756,11 +16835,13 @@
 							},
 							{
 								"de": "fee",
-								"en": "tarifa, cuota"
+								"en": "tarifa, cuota",
+								"image": "gebuehr"
 							},
 							{
 								"de": "pass",
-								"en": "pase"
+								"en": "pase",
+								"image": "enb_pass"
 							},
 							{
 								"de": "gate",
@@ -16849,48 +16930,59 @@
 						"items": [
 							{
 								"de": "hundred",
-								"en": "cien, cientos"
+								"en": "cien, cientos",
+								"image": "enb_hundred"
 							},
 							{
 								"de": "thousand",
-								"en": "mil"
+								"en": "mil",
+								"image": "enb_thousand"
 							},
 							{
 								"de": "million",
-								"en": "millón"
+								"en": "millón",
+								"image": "enb_million"
 							},
 							{
 								"de": "billion",
-								"en": "mil millones"
+								"en": "mil millones",
+								"image": "enb_billion"
 							},
 							{
 								"de": "year",
-								"en": "año"
+								"en": "año",
+								"image": "jahr"
 							},
 							{
 								"de": "century",
-								"en": "siglo"
+								"en": "siglo",
+								"image": "enb_century"
 							},
 							{
 								"de": "mile",
-								"en": "milla (1.6 km)"
+								"en": "milla (1.6 km)",
+								"image": "enb_mile"
 							},
 							{
 								"de": "foot",
 								"pl": "feet",
-								"en": "pie (30 cm)"
+								"en": "pie (30 cm)",
+								"image": "enb_foot"
 							},
 							{
 								"de": "kilometer",
-								"en": "kilómetro"
+								"en": "kilómetro",
+								"image": "enb_kilometer"
 							},
 							{
 								"de": "meter",
-								"en": "metro"
+								"en": "metro",
+								"image": "enb_meter"
 							},
 							{
 								"de": "population",
-								"en": "población"
+								"en": "población",
+								"image": "enb_population"
 							}
 						]
 					}
@@ -18448,7 +18540,8 @@
 							},
 							{
 								"de": "dozen",
-								"en": "docena"
+								"en": "docena",
+								"image": "enb_dozen"
 							}
 						]
 					},
@@ -18482,7 +18575,8 @@
 							},
 							{
 								"de": "age",
-								"en": "edad"
+								"en": "edad",
+								"image": "enb_age"
 							},
 							{
 								"de": "hobby",

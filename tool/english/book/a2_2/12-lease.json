@@ -94,7 +94,8 @@
 					},
 					{
 						"de": "tenant",
-						"en": "inquilino"
+						"en": "inquilino",
+						"image": "enb_tenant"
 					},
 					{
 						"de": "deposit",
@@ -103,27 +104,33 @@
 					},
 					{
 						"de": "utilities",
-						"en": "servicios (luz, agua)"
+						"en": "servicios (luz, agua)",
+						"image": "enb_utilities"
 					},
 					{
 						"de": "contract",
-						"en": "contrato"
+						"en": "contrato",
+						"image": "vertrag"
 					},
 					{
 						"de": "clause",
-						"en": "cláusula"
+						"en": "cláusula",
+						"image": "enb_clause"
 					},
 					{
 						"de": "payment",
-						"en": "pago"
+						"en": "pago",
+						"image": "enb_payment"
 					},
 					{
 						"de": "late fee",
-						"en": "recargo por pagar tarde"
+						"en": "recargo por pagar tarde",
+						"image": "enb_late_fee"
 					},
 					{
 						"de": "due date",
-						"en": "fecha de pago"
+						"en": "fecha de pago",
+						"image": "enb_deadline"
 					}
 				]
 			},
@@ -187,7 +194,8 @@
 				"items": [
 					{
 						"de": "move-in",
-						"en": "entrada al apartamento"
+						"en": "entrada al apartamento",
+						"image": "enb_move_in"
 					},
 					{
 						"de": "faucet",
@@ -196,11 +204,13 @@
 					},
 					{
 						"de": "electricity",
-						"en": "electricidad"
+						"en": "electricidad",
+						"image": "enb_electricity"
 					},
 					{
 						"de": "internet",
-						"en": "internet"
+						"en": "internet",
+						"image": "enb_internet"
 					},
 					{
 						"de": "heating",
@@ -224,7 +234,8 @@
 					},
 					{
 						"de": "inspection",
-						"en": "inspección"
+						"en": "inspección",
+						"image": "enb_inspection"
 					}
 				]
 			}

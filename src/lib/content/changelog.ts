@@ -67,6 +67,18 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-14",
+    course: "en_cert_a1",
+    title: "Libros A1 y A2: cada palabra tiene su dibujo",
+    items: [
+      "En los cuatro libros (A1.1, A1.2, A2.1 y A2.2), todas las palabras de la página de palabras de cada capítulo tienen ahora una tarjeta con dibujo. Antes, 372 palabras salían solo en una lista de texto debajo de las tarjetas.",
+      "Hay 331 dibujos nuevos: los colores, los países y las nacionalidades, las monedas de Estados Unidos, la calle y el metro, el hotel, el correo electrónico y el contrato de alquiler, entre otros.",
+      "Las palabras difíciles de dibujar también tienen el suyo. Los adjetivos se ven en una comparación (un elefante y un ratón para «big» y «small»), los números con la cifra escrita, los idiomas con un saludo («Hello!», «Bonjour !») y las ideas con una escena pequeña (un pájaro que sale de la jaula para «freedom»).",
+      "Lo ves ya en el libro que se lee en la web. El PDF para descargar sigue siendo la primera edición, con la lista de texto: los dibujos entrarán en la próxima.",
+      "Cómo se hizo: con IA. Las descripciones las escribió Claude y los dibujos los hizo un modelo de imágenes (Gemini); cinco se dibujaron a mano como gráficos. Se revisó cada dibujo, pero no cada página. Dos, «obvious» y «actually», son provisionales y se van a cambiar.",
+    ],
+  },
+  {
     date: "2026-12-12",
     course: "all",
     title: "The home page: the app and the books, side by side",

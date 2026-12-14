@@ -79,23 +79,28 @@
 				"items": [
 					{
 						"de": "temperature",
-						"en": "temperatura"
+						"en": "temperatura",
+						"image": "thermometer"
 					},
 					{
 						"de": "degree",
-						"en": "grado"
+						"en": "grado",
+						"image": "enb_degree"
 					},
 					{
 						"de": "warm",
-						"en": "tibio, templado"
+						"en": "tibio, templado",
+						"image": "enb_warm"
 					},
 					{
 						"de": "cool",
-						"en": "fresco"
+						"en": "fresco",
+						"image": "enb_cool"
 					},
 					{
 						"de": "freezing",
-						"en": "helado"
+						"en": "helado",
+						"image": "enb_freezing"
 					},
 					{
 						"de": "fog",
@@ -169,7 +174,8 @@
 					},
 					{
 						"de": "wilderness",
-						"en": "naturaleza salvaje"
+						"en": "naturaleza salvaje",
+						"image": "enb_wilderness"
 					}
 				]
 			},
@@ -178,27 +184,33 @@
 				"items": [
 					{
 						"de": "state",
-						"en": "estado"
+						"en": "estado",
+						"image": "enb_state"
 					},
 					{
 						"de": "capital",
-						"en": "capital"
+						"en": "capital",
+						"image": "enb_capital"
 					},
 					{
 						"de": "nickname",
-						"en": "apodo"
+						"en": "apodo",
+						"image": "enb_nickname"
 					},
 					{
 						"de": "area",
-						"en": "superficie"
+						"en": "superficie",
+						"image": "enb_area"
 					},
 					{
 						"de": "size",
-						"en": "tamaño"
+						"en": "tamaño",
+						"image": "enb_size"
 					},
 					{
 						"de": "distance",
-						"en": "distancia"
+						"en": "distancia",
+						"image": "enb_distance"
 					},
 					{
 						"de": "coast",
@@ -207,11 +219,13 @@
 					},
 					{
 						"de": "record",
-						"en": "récord"
+						"en": "récord",
+						"image": "enb_record"
 					},
 					{
 						"de": "average",
-						"en": "promedio"
+						"en": "promedio",
+						"image": "enb_average"
 					}
 				]
 			}
