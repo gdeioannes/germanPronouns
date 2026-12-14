@@ -59,7 +59,9 @@ const NEVER = new Set([
 	'targetVocabulary', 'cue', 'forms', 'result', 'role', 'question', 'promptLabel',
 	'subjectsLabel', 'quiz', 'listenQuiz', 'speakQuiz', 'accent', 'world', 'url', 'photo',
 	'credit', 'file', 'src', 'license', 'author', 'speaker', 'speakers', 'tone', 'audio', 'n',
-	'hot', 'icon', 'status', 'version', 'spot'
+	'hot', 'icon', 'status', 'version', 'spot',
+	// warmup.pairs: a bare string there is a subject key ("siePl"), never text.
+	'pairs'
 ]);
 
 // English the word tests miss: every word is also in some German quiz string.

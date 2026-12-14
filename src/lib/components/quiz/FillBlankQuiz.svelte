@@ -99,7 +99,8 @@
 	/**
 	 * A drill with a matching game (QuizBase.warmup) plays it as its first,
 	 * bronze step instead of choosing from four: the words of the exercise,
-	 * heard, shuffled and paired. Pronomen only, for now.
+	 * heard, shuffled and paired. Only on drills whose content is a short list
+	 * of one-to-one pairs (words, forms, chunks), never on sentence grammar.
 	 */
 	const pairs = untrack(() => warmupPairs(quiz));
 	const matching = pairs.length > 0;
@@ -107,7 +108,7 @@
 	/** The ladder, easiest first: the step's index is its medal's. */
 	const STEPS = [
 		matching
-			? { label: t('Match'), hint: t('match each German word to its meaning.') }
+			? { label: t('Match'), hint: learning(quiz.id).ui?.matchHint ?? t('match each German word to its meaning.') }
 			: { label: t('Choose'), hint: t('pick the answer from four.') },
 		{ label: t('Type'), hint: t('type it, with the word in brackets to help.') },
 		{ label: t('No help'), hint: t('type it with no brackets and no hint, on the harder sentences.') }

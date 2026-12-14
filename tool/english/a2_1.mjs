@@ -240,6 +240,15 @@ How long was Ruth's work on Sunday? | two hours | all afternoon | *one hour || �
 	}),
 
 	fill('en_a2_1_irregular_1', "Verbos irregulares I: went, had, did, saw…", {
+		match: `go = went
+have = had
+do = did
+see = saw
+come = came
+get = got
+make = made
+say = said
+eat = ate`,
 		covers: ['en21.irregular-1'],
 		hook: `Los verbos más usados del inglés no llevan -ed: go cambia a went, y no hay regla: se aprenden como las palabras.`,
 		intro: `Los verbos que más usas al contar algo (ir, tener, hacer, ver, venir, tomar, comer) son irregulares: su pasado no lleva -ed y hay que aprenderlo de memoria. Hoy diez: go → went, have → had, do → did, see → saw, come → came, get → got, make → made, say → said, take → took, eat → ate. Como en los regulares, la forma es la misma para todas las personas: I went, she went, they went. El error típico es añadir -ed por analogía: «goed», «eated». No existe: aprende la lista, que es corta.`,
@@ -286,6 +295,15 @@ The kids ____ all the cookies! (eat) | ate | eat, eaten, eated | ¡Los niños se
 	}),
 
 	fill('en_a2_1_irregular_2', "Verbos irregulares II: bought, thought, found…", {
+		match: `buy = bought
+think = thought
+find = found
+give = gave
+tell = told
+write = wrote
+know = knew
+leave = left
+pay = paid`,
 		covers: ['en21.irregular-2'],
 		hook: `Comprar, pensar, encontrar, escribir, conocer, perder: diez verbos más para contar historias, y otros cuatro que casi no cambian.`,
 		intro: `Seguimos con los irregulares, ahora con los que cuentan lo que pasó en detalle: buy → bought, think → thought, find → found, give → gave, tell → told, write → wrote, know → knew, leave → left, meet → met, lose → lost. Algunos tienen sonidos parecidos, lo que ayuda a memorizarlos (bought y thought suenan casi igual). Y hay verbos que no cambian nunca: put, cut, hit y read (que se escribe igual pero suena «red»). Una trampa del español: «conocí a Ana» es I met Ana, no «I knew Ana».`,
@@ -480,6 +498,15 @@ ____ year I didn't have a car. Now I do. (the year before this one) | Last | Ago
 	}),
 
 	fill('en_a2_1_ordinals_dates', "Ordinales y fechas completas", {
+		match: `first = 1.º
+second = 2.º
+third = 3.º
+fifth = 5.º
+eighth = 8.º
+ninth = 9.º
+twelfth = 12.º
+twentieth = 20.º
+twenty-first = 21.º`,
 		covers: ['en21.ordinals-dates'],
 		hook: `El 4 de julio se dice July fourth, y 1776, seventeen seventy-six: las fechas se leen en voz alta de una manera muy suya.`,
 		intro: `Los números ordinales (first, second, third…) sirven para las fechas, los pisos y los siglos. Son casi todos -th, con tres irregulares al principio (first, second, third) y pequeños cambios: five → fifth, eight → eighth, nine → ninth, twelve → twelfth, twenty → twentieth. En Estados Unidos la fecha va con el mes primero: 7/4/2026 es el 4 de julio, no el 7 de abril. Los años se leen de dos en dos cifras (1776 = seventeen seventy-six) y los siglos llevan ordinal: el siglo XIX es the nineteenth century.`,
@@ -747,6 +774,15 @@ What did Mr. Hayes want to do on Monday? | give her a job | *buy her lunch | cal
 	}),
 
 	fill('en_a2_1_weather', "El tiempo y las estaciones", {
+		match: `sunny
+cloudy
+windy
+foggy
+freezing
+forecast
+spring
+fall
+winter`,
 		covers: ['en21.weather'],
 		hook: `En español el tiempo «hace»: hace frío, hace sol. En inglés no: it is cold, it is sunny. Y 75 grados es un día agradable, no un horno.`,
 		intro: `Hablar del tiempo es el tema de conversación más usado en inglés, sobre todo con desconocidos. Se hace con it + to be: It's cold, It's sunny, It's raining. El español usa «hace» (hace frío); el inglés, nunca make ni do. Las palabras de tiempo pasan de nombre a adjetivo con -y (sun → sunny, rain → rainy, wind → windy). Las estaciones son spring, summer, fall y winter (autumn en inglés británico), y se usan con in the. Una sorpresa: en Estados Unidos la temperatura se da en grados Fahrenheit: 32 °F es 0 °C, y 100 °F son casi 38 °C.`,
@@ -1699,6 +1735,13 @@ What was he afraid of? | dogs | *heights | the dark || «I used to be afraid of 
 	}),
 
 	fill('en_a2_1_possessive_pronouns', "Mine, yours, his, hers: ¿de quién es?", {
+		match: `mine = mío
+yours = tuyo
+his = suyo (de él)
+hers = suyo (de ella)
+ours = nuestro
+theirs = suyo (de ellos)
+whose = de quién`,
 		covers: ['en21.possessive-pronouns'],
 		hook: `«Este libro es mío» se dice This book is mine, sin artículo ni apóstrofo: mine, yours, hers, ours, theirs.`,
 		intro: `Ya conoces my, your, his, her, our, their: acompañan a un sustantivo (my book). Los pronombres posesivos hacen su trabajo solos, sin sustantivo: mine, yours, his, hers, ours, theirs (It's mine; Which one is yours?). Equivalen a «mío», «tuyo», «suyo», «nuestro». No llevan apóstrofo (hers, no «her's») ni artículo delante, y his no cambia. Para preguntar de quién es algo se usa whose: Whose book is this? Cuidado: whose es «de quién» y who's es «who is».`,

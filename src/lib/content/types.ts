@@ -381,11 +381,13 @@ export interface QuizBase {
 	 */
 	opensOn?: 'practise';
 	/**
-	 * A pairing game played once before the first question (domain/pairWarmup,
-	 * quiz/PairWarmup): `pairs` are subject keys of this fillBlank quiz, their
-	 * English beside their German. Implies opening on the exercise.
+	 * The matching game, the bronze step of a fillBlank drill (domain/pairWarmup,
+	 * quiz/PairWarmup). Each pair is a subject key of the drill (its English
+	 * beside its German), or a pair written out: `en` in the learner's language,
+	 * `de` in the language taught (English in the English course, as a
+	 * vocabulary card's). Implies opening on the exercise.
 	 */
-	warmup?: { pairs: string[] };
+	warmup?: { pairs: (string | { en: string; de: string })[] };
 }
 
 // -- fillBlank --------------------------------------------------------------

@@ -123,6 +123,49 @@ export function genderRule(card: VocabCard): GenderRule | null {
 	return null;
 }
 
+/** The most pairs a matching board holds: more no longer fits a phone. */
+export const BOARD_SIZE = 8;
+/** A meaning longer than this makes a tile too tall to scan. */
+const BOARD_MEANING_MAX = 28;
+
+/**
+ * The cards for one matching board (the deck's bronze step, quiz/PairWarmup):
+ * up to BOARD_SIZE cards of one topic (one source exercise, picked at random
+ * among those with enough cards), each reading differently on both sides, so
+ * every tile has exactly one partner. Short meanings only. Tops up from the
+ * whole pool when the topic is short; empty when fewer than four fit.
+ */
+export function matchBoard(
+	cards: readonly VocabCard[],
+	random: () => number = Math.random
+): VocabCard[] {
+	const usable = cards.filter((c) => c.en.length <= BOARD_MEANING_MAX);
+	const bySource = new Map<string, VocabCard[]>();
+	for (const c of usable) {
+		const key = c.sourceQuizId ?? '';
+		bySource.set(key, [...(bySource.get(key) ?? []), c]);
+	}
+	const topics = [...bySource.values()].filter((g) => g.length >= BOARD_SIZE);
+	const topic = topics.length ? topics[Math.floor(random() * topics.length)] : [];
+	const rest = usable.filter((c) => !topic.includes(c));
+	const first = [...topic];
+	const then = [...rest];
+	shuffle(first, random);
+	shuffle(then, random);
+	const out: VocabCard[] = [];
+	const sides = new Set<string>();
+	for (const c of [...first, ...then]) {
+		if (out.length === BOARD_SIZE) break;
+		const de = fullForm(c).toLowerCase();
+		const en = c.en.toLowerCase();
+		if (sides.has(`de:${de}`) || sides.has(`en:${en}`)) continue;
+		sides.add(`de:${de}`);
+		sides.add(`en:${en}`);
+		out.push(c);
+	}
+	return out.length >= 4 ? out : [];
+}
+
 function shuffle<T>(items: T[], random: () => number): void {
 	for (let i = items.length - 1; i > 0; i--) {
 		const j = Math.floor(random() * (i + 1));
@@ -139,7 +182,7 @@ export interface WordRecord {
 	/** ISO date of the last miss, if any. */
 	lastWrong?: string;
 	/** The last mode the word was missed in. */
-	mode?: 'write' | 'choose' | 'flip';
+	mode?: 'write' | 'choose' | 'flip' | 'match';
 	/** The deck (quiz id) the word was last practised in. */
 	deck?: string;
 }

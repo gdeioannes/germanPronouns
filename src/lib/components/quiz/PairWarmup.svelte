@@ -22,6 +22,7 @@
 	import { tts } from '$lib/services/speech';
 	import { announce } from '$lib/a11y.svelte';
 	import { track } from '$lib/services/analytics';
+	import { learning } from '$lib/domain/learning';
 
 	let {
 		quizId,
@@ -30,7 +31,8 @@
 		idea,
 		onTry,
 		onNext,
-		onLesson
+		onLesson,
+		skipLabel
 	}: {
 		quizId: string;
 		pairs: WarmupPair[];
@@ -46,9 +48,13 @@
 		onNext: () => void;
 		/** Opens the full lesson instead. */
 		onLesson?: () => void;
+		/** The skip link while playing; a drill skips to its sentences. */
+		skipLabel?: string;
 	} = $props();
 
 	const rows = untrack(() => pairs);
+	/** The language taught: German, or English in the English course. */
+	const taught = untrack(() => learning(locale));
 	const ids = rows.map((p) => p.id);
 	const byId = Object.fromEntries(rows.map((p) => [p.id, p]));
 
@@ -160,7 +166,7 @@
 				<p class="kicker">{t('Warm-up · {n} words', { n: rows.length })}</p>
 				<h2 id="warmup-title">{t('Meet the words')}</h2>
 			{/if}
-			<p class="say">{t('Tap a word to hear it. When you are ready, the German side gets mixed up.')}</p>
+			<p class="say">{taught.ui?.pairMix ?? t('Tap a word to hear it. When you are ready, the German side gets mixed up.')}</p>
 		{:else if phase === 'done'}
 			<h2 id="warmup-title">{t('Done!')}</h2>
 		{:else}
@@ -189,7 +195,7 @@
 				</li>
 			{/each}
 		</ul>
-		<ul class="col de" aria-label="Deutsch" lang="de">
+		<ul class="col de" aria-label={taught.selfName} lang={taught.code}>
 			{#each order as id (id)}
 				{@const found = foundTiles.includes(id)}
 				<li animate:flip={{ duration: phase === 'shuffle' ? 300 : MOVE, easing: cubicOut }}>
@@ -220,7 +226,7 @@
 		{:else if phase === 'done'}
 			<!-- The drill's run summary takes the board a moment later. -->
 		{:else}
-			<button type="button" class="link" onclick={skip} disabled={phase === 'shuffle'}>{t('Skip to the sentences')}</button>
+			<button type="button" class="link" onclick={skip} disabled={phase === 'shuffle'}>{skipLabel ?? t('Skip to the sentences')}</button>
 		{/if}
 		{#if onLesson && phase !== 'shuffle'}
 			<button type="button" class="link" onclick={onLesson}>

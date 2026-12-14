@@ -7,7 +7,10 @@
 // The words come from the drill itself: `warmup.pairs` names subjects of a
 // fillBlank quiz, whose `display` is the English (translated by the
 // learner's-language overlay like every subject) and whose value in the
-// first category is the German.
+// first category is the German. A drill whose table pairs the wrong things
+// (Possessivartikel: "Vater → mein"), or that has no table (the English
+// course), writes its pairs out instead: `{ en, de }`, the overlay
+// translating `en` as it does every `en`.
 
 import type { FillBlankQuiz } from '$lib/content/types';
 
@@ -25,7 +28,11 @@ export function warmupPairs(quiz: FillBlankQuiz): WarmupPair[] {
 	const keys = quiz.warmup?.pairs ?? [];
 	const values = quiz.categories[0]?.values ?? [];
 	const out: WarmupPair[] = [];
-	for (const id of keys) {
+	for (const [n, id] of keys.entries()) {
+		if (typeof id !== 'string') {
+			if (id.en && id.de) out.push({ id: `p${n}`, en: id.en, de: id.de });
+			continue;
+		}
 		const i = quiz.subjects.findIndex((s) => s.key === id);
 		const de = i >= 0 ? values[i] : null;
 		if (i < 0 || !de) continue;

@@ -68,6 +68,23 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-14",
+    title: "The matching game, in more places",
+    items: [
+      "23 more exercises now start with the matching game as their bronze step: you see the words side by side, hear them, then find the pairs again. Among them are numbers 11–100, the time (halb zehn is 9:30!), the body, modal verbs, possessives, polite requests, the dative prepositions, seit/vor/für, the weather, the comparative, e-mail phrases and the grammar words.",
+      "Every word deck's bronze step is now the matching game too: eight words of one topic at a time. Turning a card and rating yourself is still there, under Remember, as practice without a medal.",
+    ],
+  },
+  {
+    date: "2026-12-14",
+    course: "en_cert_a1",
+    title: "El juego de parejas",
+    items: [
+      "33 ejercicios empiezan ahora con el juego de parejas como paso de bronce: ves las palabras en inglés junto a su significado, las oyes, y luego las vuelves a emparejar. Entre ellos: los números, los pronombres, los días, los verbos irregulares, los phrasal verbs y los falsos amigos.",
+      "El bronce de cada mazo de vocabulario también es ahora el juego de parejas, con ocho palabras de un mismo tema. Girar la tarjeta y puntuarte sigue ahí, en «Recordar», como práctica sin medalla.",
+    ],
+  },
+  {
+    date: "2026-12-14",
     course: "en_cert_a1",
     title: "Nivel B1: dos niveles nuevos",
     highlight: true,

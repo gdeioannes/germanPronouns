@@ -143,6 +143,15 @@ A name starts with a ____ letter: Ana, not ana. | capital | small, long, short |
 	}),
 
 	fill('en_a1_1_numbers', "Números 0–20", {
+		match: `zero
+three
+eight
+eleven
+twelve
+thirteen
+fifteen
+eighteen
+twenty`,
 		covers: ['en11.numbers'],
 		hook: `Veinte palabras y ya puedes dar un teléfono, una edad o un número de piso.`,
 		intro: `Del cero al doce cada número es una palabra propia que hay que aprender. De trece a diecinueve se forma sumando -teen al número (fourteen, sixteen), con tres irregularidades: thirteen, fifteen y eighteen. Cuidado con las parejas parecidas: fourteen (14) y forty (40) se confunden por teléfono; la diferencia es la fuerza: fourTEEN lleva el acento al final, FORty en la primera sílaba. En un teléfono, el cero se dice «oh» o «zero».`,
@@ -274,6 +283,14 @@ What does Dana say at the end? | Good morning! | Welcome! | *Have a good night! 
 	}),
 
 	fill('en_a1_1_pronouns', "Pronombres sujeto: I, you, he…", {
+		match: `I = yo
+you = tú / usted
+he = él
+she = ella
+it = ello (una cosa)
+we = nosotros
+you = vosotros / ustedes
+they = ellos / ellas`,
 		covers: ['en11.pronouns'],
 		hook: `En español el sujeto casi siempre se omite. En inglés nunca: sin I, he o they la frase no existe.`,
 		intro: `Los pronombres sujeto son I, you, he, she, it, we, you y they. Tres cosas sorprenden a un hispanohablante. Primero, el sujeto no se puede omitir: «Soy Ana» es I am Ana; «Es tarde» es It is late. Segundo, you sirve para tú, usted, vosotros y ustedes: no hay forma de usted. Tercero, existe it, que se usa para cosas, animales y también para el tiempo y la hora. Y I se escribe siempre con mayúscula, incluso en medio de la frase.`,
@@ -725,6 +742,13 @@ My brother ____ a headache. | has | have, is, are | Mi hermano tiene dolor de ca
 	}),
 
 	fill('en_a1_1_possessives', 'My, your, his, her', {
+		match: `my = mi
+your = tu / su (de usted)
+his = su (de él)
+her = su (de ella)
+its = su (de una cosa)
+our = nuestro
+their = su (de ellos)`,
 		covers: ['en11.possessives'],
 		hook: `Su casa puede ser his, her, its, your o their. En inglés el dueño decide, no la cosa.`,
 		intro: `Los posesivos son my, your, his, her, its, our y their. Van antes del sustantivo y nunca cambian con él: my friend, my friends. Lo decisivo es el dueño, no lo que posee: el español dice «su» para todos, el inglés elige según quién es el dueño: si es Tom, his; si es Ana, her; si son ellos, their. Y no se usa el artículo: no se dice «the my book». Con partes del cuerpo y la ropa, el inglés también usa el posesivo: I wash my hands.`,
@@ -771,6 +795,15 @@ Are these ____ keys, Ana? | your | you, yours, you're | ¿Son tus llaves, Ana? |
 	}),
 
 	fill('en_a1_1_family', "La familia y 's", {
+		match: `mother
+father
+son
+daughter
+grandmother
+grandfather
+aunt
+uncle
+cousin`,
 		covers: ['en11.family'],
 		hook: `«El carro de mi hermana» en inglés es my sister's car: primero el dueño, luego la cosa, y sin of.`,
 		intro: `El español pone la cosa primero y el dueño después: «el carro de mi hermana». El inglés da la vuelta: añade 's al dueño y lo pone antes: my sister's car. Con un plural que acaba en -s solo se añade el apóstrofo: my parents' house; con un plural irregular se añade 's: the children's toys. Aprende también las palabras de la familia: mother, father, parents, brother, sister, son, daughter, grandmother, grandfather, aunt, uncle, cousin, husband y wife. Y cuidado: 's también puede ser «is».`,
@@ -877,6 +910,15 @@ Where is Mrs. Hill in the evening? | at home | *at the family's table | in the o
 	}),
 
 	fill('en_a1_1_countries', "Países, nacionalidades, idiomas", {
+		match: `Spain
+the United States
+Germany
+France
+Japan
+Spanish
+English
+French
+Portuguese`,
 		covers: ['en11.countries'],
 		hook: `Spanish, Mexican, English: en inglés se escriben con mayúscula, y de dónde eres se dice I'm from…`,
 		intro: `En español los países van con mayúscula, pero las nacionalidades y los idiomas con minúscula: mexicano, español, inglés. En inglés todo va con mayúscula: Mexican, Spanish, English. Para el origen hay dos formas: I'm from Mexico o I'm Mexican. El idioma se dice con speak, que aquí verás solo como bloque: I speak English; con he, she o it lleva -s (she speaks). Y no hay artículo delante del idioma: «English is easy», no «the English». Tampoco se dice «I am of Spain».`,
@@ -1328,6 +1370,14 @@ What does Nina give Omar? | rice | a coffee | *a croissant || «Then here is a c
 	}),
 
 	fill('en_a1_1_question_words', 'What, where, who, when, how, why', {
+		match: `what
+where
+who
+when
+how
+how old
+why
+because`,
 		covers: ['en11.question-words'],
 		hook: `Siete palabras para preguntar casi cualquier cosa. Y una sola, how, hace de «cómo» y de «cuánto» en la edad.`,
 		intro: `Las palabras para preguntar son what (qué, cuál), where (dónde), who (quién), when (cuándo), how (cómo), how old (cuántos años) y why (por qué). La respuesta a why empieza con because (porque). En español «cómo» sirve para muchas cosas; en inglés se reparte: «¿Cómo te llamas?» es What's your name?, «¿Cómo estás?» es How are you? Después de la palabra de pregunta viene el orden de la pregunta normal: Where do you live? Where is she?`,
@@ -1376,6 +1426,15 @@ ____ does he do in the evening? (He watches TV.) | What | Where, Who, When | ¿Q
 	}),
 
 	fill('en_a1_1_adjectives', "Adjetivos y colores", {
+		match: `red
+blue
+green
+yellow
+black
+white
+brown
+purple
+gray`,
 		covers: ['en11.adjectives'],
 		hook: `Un carro rojo, dos carros rojos: en español el adjetivo va detrás y cambia. En inglés va delante y nunca cambia.`,
 		intro: `En inglés el adjetivo se coloca antes del sustantivo: a red car, no «a car red». Y nunca cambia: no tiene género ni plural. Dos carros rojos son two red cars, con red igual que en singular. Después de to be, el adjetivo va solo: The car is red. Los colores son adjetivos y se aprenden de una vez: red, blue, green, yellow, black, white, orange, brown, pink, purple, gray. Y cuidado: a o an dependen de la primera palabra de la frase (an old car, a new car).`,
@@ -1475,6 +1534,15 @@ an eraser = goma de borrar`), {
 	}),
 
 	fill('en_a1_1_numbers_100', "Números 20–100 y precios", {
+		match: `twenty
+thirty
+forty
+fifty
+sixty
+seventy
+eighty
+ninety
+one hundred`,
 		covers: ['en11.numbers-100'],
 		hook: `Thirteen o thirty: por teléfono te cuesta mil dólares equivocarte. El truco está en el acento.`,
 		intro: `Las decenas son twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety y one hundred. Cuatro cambian la raíz: thirty (no threety), forty (sin u), fifty y eighty. Para los números intermedios se une la decena con la unidad por un guion: twenty-one, thirty-five, ninety-nine, sin «and» ni «y». En inglés americano los precios se dicen con dollars y cents: $3.50 es three dollars and fifty cents, o simplemente three fifty. Y se pregunta: How much is it? How much are they?`,

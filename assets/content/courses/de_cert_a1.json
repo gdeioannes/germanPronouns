@@ -2875,6 +2875,20 @@
       "id": "quest_a1_1_zahlen2",
       "title": "Zahlen 11–20",
       "storageKeyPrefix": "quest_a1_1_zahlen2_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "11",
+          "12",
+          "13",
+          "14",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20"
+        ]
+      },
       "promptLabel": "Zahl",
       "subjectsLabel": "Zahlen",
       "subjectColumnLabel": "Zahl",
@@ -3589,6 +3603,17 @@
       "id": "quest_a1_1_sein_haben",
       "title": "sein & haben",
       "storageKeyPrefix": "quest_a1_1_sein_haben_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "ich",
+          "du",
+          "er/sie/es",
+          "wir",
+          "ihr",
+          "sie/Sie"
+        ]
+      },
       "promptLabel": "Pronomen",
       "subjectsLabel": "Pronomen",
       "subjectColumnLabel": "Person",
@@ -8704,6 +8729,20 @@
       "id": "quest_a1_1_zahlen3",
       "title": "Zahlen 20–100",
       "storageKeyPrefix": "quest_a1_1_zahlen3_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "20",
+          "21",
+          "30",
+          "40",
+          "47",
+          "60",
+          "70",
+          "89",
+          "99"
+        ]
+      },
       "promptLabel": "Zahl",
       "subjectsLabel": "Zahlen",
       "subjectColumnLabel": "Zahl",
@@ -16157,6 +16196,20 @@
       "id": "quest_a1_1_alphabet",
       "title": "Das Alphabet & Buchstabieren",
       "storageKeyPrefix": "quest_a1_1_alphabet_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "J",
+          "V",
+          "W",
+          "Z",
+          "Y",
+          "H",
+          "Q",
+          "sz",
+          "ae"
+        ]
+      },
       "promptLabel": "Buchstabe",
       "subjectsLabel": "Buchstaben",
       "subjectColumnLabel": "Buchstabe",
@@ -23795,7 +23848,7 @@
         }
       ],
       "help": {
-        "intro": "Every word this module's exercises use, on one deck of flashcards: the nouns from the article and plural drills, the numbers, the family, the colours, the countries and the verbs. A noun is learnt with its article or not at all, so the write mode only counts \"die Stelle\", never \"Stelle\" on its own. Three ways to work through the deck: write the German, choose it from four options, or flip the card and rate yourself honestly. A word you miss comes back later in the same run, and stays in your \"Weak words\" list until you get it right three times in a row.",
+        "intro": "Every word this module's exercises use, on one deck of flashcards: the nouns from the article and plural drills, the numbers, the family, the colours, the countries and the verbs. A noun is learnt with its article or not at all, so the write mode only counts \"die Stelle\", never \"Stelle\" on its own. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your \"Weak words\" list until you get it right three times in a row.",
         "tips": [
           {
             "kind": "rule",
@@ -25749,6 +25802,43 @@
       "id": "quest_a1_2_possessiv",
       "title": "Possessivartikel",
       "storageKeyPrefix": "quest_a1_2_possessiv_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          {
+            "en": "my (der-/das-word)",
+            "de": "mein"
+          },
+          {
+            "en": "my (die-word)",
+            "de": "meine"
+          },
+          {
+            "en": "your (one friend)",
+            "de": "dein"
+          },
+          {
+            "en": "your (one friend, die-word)",
+            "de": "deine"
+          },
+          {
+            "en": "his",
+            "de": "sein"
+          },
+          {
+            "en": "his (die-word)",
+            "de": "seine"
+          },
+          {
+            "en": "her",
+            "de": "ihr"
+          },
+          {
+            "en": "her (die-word)",
+            "de": "ihre"
+          }
+        ]
+      },
       "promptLabel": "Nomen",
       "subjectsLabel": "Nomen",
       "subjectColumnLabel": "Nomen",
@@ -28772,6 +28862,35 @@
       "id": "quest_a1_2_modalverben",
       "title": "Modalverben",
       "storageKeyPrefix": "quest_a1_2_modalverben_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          {
+            "en": "can, be able to",
+            "de": "können"
+          },
+          {
+            "en": "must, have to",
+            "de": "müssen"
+          },
+          {
+            "en": "want to",
+            "de": "wollen"
+          },
+          {
+            "en": "would like to",
+            "de": "möchten"
+          },
+          {
+            "en": "may, be allowed to",
+            "de": "dürfen"
+          },
+          {
+            "en": "should, be supposed to",
+            "de": "sollen"
+          }
+        ]
+      },
       "promptLabel": "Pronomen",
       "subjectsLabel": "Pronomen",
       "subjectColumnLabel": "Pronomen",
@@ -29685,6 +29804,20 @@
       "id": "quest_a1_2_uhrzeit",
       "title": "Uhrzeit",
       "storageKeyPrefix": "quest_a1_2_uhrzeit_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s6",
+          "s7",
+          "s8",
+          "s11",
+          "s12"
+        ]
+      },
       "promptLabel": "Uhrzeit",
       "subjectsLabel": "Uhrzeiten",
       "subjectColumnLabel": "Uhrzeit",
@@ -35448,6 +35581,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a1_2_perfekt_intro_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "arbeiten",
+          "bleiben",
+          "essen",
+          "fahren",
+          "lesen",
+          "machen",
+          "schlafen",
+          "trinken",
+          "verstehen"
+        ]
+      },
       "help": {
         "intro": "The Perfekt is how German talks about the past in conversation — 'I worked', 'I ate', 'I went' are all Ich habe gearbeitet, Ich habe gegessen, Ich bin gefahren. It is built from two pieces: a helper verb in the present (haben, or sein for a few verbs) in position 2, and the participle — ge- + stem + -t for regular verbs (gemacht, gelernt), ge- + stem + -en with a possible vowel change for irregular ones (gegessen, gefahren) — at the very end, exactly where a modal's infinitive goes. Fifteen verbs turn up in the Perfekt so often — in any story about yesterday or last weekend — that you need to recognise them straight away in what you hear and read. This quiz gives you those fifteen. The full system follows later in the course. Each sentence has two gaps: the helper verb in position 2 and the participle at the end — type both, one in each gap.",
         "tips": [
@@ -38669,6 +38816,39 @@
         }
       ],
       "storageKeyPrefix": "quest_a1_2_hoeflich_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          {
+            "en": "I'd like (to have) …",
+            "de": "Ich hätte gern …"
+          },
+          {
+            "en": "We'd like (to have) …",
+            "de": "Wir hätten gern …"
+          },
+          {
+            "en": "Could you … ? (formal)",
+            "de": "Könnten Sie … ?"
+          },
+          {
+            "en": "Could I have … ?",
+            "de": "Könnte ich … haben?"
+          },
+          {
+            "en": "I'd like to (do) …",
+            "de": "Ich würde gern …"
+          },
+          {
+            "en": "I'd like to pay.",
+            "de": "Ich möchte bezahlen."
+          },
+          {
+            "en": "Would you … ? (formal)",
+            "de": "Würden Sie … ?"
+          }
+        ]
+      },
       "help": {
         "intro": "Three fixed phrases make you polite in every shop, café, office and train: Ich hätte gern … (I'd like …), Könnten Sie …? (could you …?) and Ich würde gern … (I'd like to …). They belong to the Konjunktiv II, a grammar topic that comes much later — but you need them now, because you cannot live in a German-speaking country a single day without them. So learn them as chunks, like Guten Tag: hätte gern + a thing (accusative), Könnten Sie + a verb at the end, würde gern + a verb at the end, and möchte as the everyday alternative. Add bitte, and you have the whole register of politeness people expect at a counter or on the phone. The umlaut is what makes these polite (hätte, not hatte; könnten, not konnten), so it is checked strictly here — type ae/oe/ue if your keyboard has no umlauts.",
         "tips": [
@@ -39205,6 +39385,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a1_2_dativ_pronomen_intro_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "ich",
+          "du",
+          "er",
+          "sie",
+          "es",
+          "wir",
+          "ihr",
+          "siePl",
+          "Sie"
+        ]
+      },
       "help": {
         "intro": "Wie geht es dir? — how are you? — is one of the first questions you learn, and the dir in it is a dative pronoun. For now you need exactly this much dative: the pronouns mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen after a handful of verbs that always take them — helfen (help), danken (thank), gehören (belong to), gefallen (please, i.e. 'like'), and the phrase es geht. The full dative — articles, nouns, prepositions — comes later in the course. For now these are chunks: Kannst du mir helfen? Das gehört mir. Gefällt dir das? Ich danke Ihnen. Notice that ihr is now 'to her' and ihnen 'to them', and Ihnen with a capital is the formal you.",
         "tips": [
@@ -42402,6 +42596,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a1_2_koerper_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "Kopf",
+          "Bein",
+          "Ruecken",
+          "Bauch",
+          "Zahn",
+          "Auge",
+          "Fuss",
+          "Hals",
+          "Ohr"
+        ]
+      },
       "help": {
         "intro": "When you are ill, you need two things first: naming what hurts, and saying how you feel. The pattern for pain is Mein Kopf tut weh — literally 'my head does pain' — with tun (to do) and the body part as subject; plural parts take tun weh: Meine Füße tun weh. Or use Schmerzen: Ich habe Kopfschmerzen, Bauchschmerzen, Zahnschmerzen — the body part glued to Schmerzen. For how you feel: Wie geht es dir? – Mir geht es gut / schlecht / nicht so gut; Ich bin krank / müde; Ich habe Fieber. The doctor's opening line, Was fehlt Ihnen? (what's wrong?), completes the set — a fuller quiz later in the course builds the doctor's visit on this. The first items ask for the body part; the rest ask for what goes round it — mein or meine, tut or tun, and the …schmerzen compound.",
         "tips": [
@@ -51863,7 +52071,7 @@
         }
       ],
       "help": {
-        "intro": "Every word this module's exercises use, on one deck of flashcards: 711 cards, 371 of them nouns. The vocabulary of this module is everyday nouns, the core verbs and the small words that hold a sentence together, from the themes Tagesablauf, Uhrzeit, Kalender, Reisen & Verkehr: tickets, Durchsagen, Einkaufen: Mengen, Maße, Währung, Dienstleistungen: Post, Bank. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "intro": "Every word this module's exercises use, on one deck of flashcards: 711 cards, 371 of them nouns. The vocabulary of this module is everyday nouns, the core verbs and the small words that hold a sentence together, from the themes Tagesablauf, Uhrzeit, Kalender, Reisen & Verkehr: tickets, Durchsagen, Einkaufen: Mengen, Maße, Währung, Dienstleistungen: Post, Bank. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "tips": [
           {
             "kind": "rule",
@@ -54296,6 +54504,20 @@
       "id": "quest_a2_1_perfekt_sein",
       "title": "Perfekt mit sein",
       "storageKeyPrefix": "quest_a2_1_perfekt_sein_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s6",
+          "s7",
+          "s10",
+          "s11"
+        ]
+      },
       "promptLabel": "Partizip II",
       "subjectsLabel": "Verben",
       "subjectColumnLabel": "Infinitiv",
@@ -56824,6 +57046,19 @@
       "id": "quest_a2_1_dativ_praep",
       "title": "Dativpräpositionen",
       "storageKeyPrefix": "quest_a2_1_dativ_praep_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s7",
+          "s1",
+          "s9",
+          "s10",
+          "s3",
+          "s4",
+          "s5",
+          "s14"
+        ]
+      },
       "promptLabel": "Präposition",
       "subjectsLabel": "Sätze",
       "subjectColumnLabel": "Bedeutung",
@@ -57963,6 +58198,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a2_1_temporal_2_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "x14"
+        ]
+      },
       "help": {
         "intro": "The second set of time prepositions turns single points in time into spans and distances: seit (since / for, still going: seit zwei Jahren), vor (ago / before: vor zwei Jahren, vor dem Essen), nach (after: nach dem Kurs), in (in … from now: in einer Woche), für (for a planned length: für eine Woche), über (for more than: über eine Stunde), zwischen (between: zwischen acht und neun), ab (from … on: ab Montag), von … bis (from … to: von Montag bis Freitag), gegen (around: gegen acht). Most of them take the dative — seit einem Jahr, vor einer Stunde, nach dem Essen, in einer Woche — and that dative plural -n shows up in seit zwei Jahren, vor drei Monaten. Three take the accusative: für (für einen Monat, für eine Woche), über (über eine Stunde) and gegen (gegen acht), and ab + time is usually a bare noun (ab Montag, ab 18 Uhr). The two that English speakers confuse are seit and für: seit for something that started in the past and continues, für for a length you plan.",
         "tips": [
@@ -64819,6 +65068,20 @@
       "id": "quest_a2_1_wetter",
       "title": "Das Wetter & Jahreszeiten",
       "storageKeyPrefix": "quest_a2_1_wetter_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s5",
+          "s6",
+          "s8",
+          "s11",
+          "s14"
+        ]
+      },
       "promptLabel": "Wort",
       "subjectsLabel": "Wetter",
       "subjectColumnLabel": "English",
@@ -66014,6 +66277,20 @@
       "id": "quest_a2_1_komparativ",
       "title": "Komparativ",
       "storageKeyPrefix": "quest_a2_1_komparativ_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s4",
+          "s5",
+          "s7",
+          "s8",
+          "s9",
+          "s11"
+        ]
+      },
       "promptLabel": "Komparativ",
       "subjectsLabel": "Adjektive",
       "subjectColumnLabel": "Adjektiv",
@@ -69059,6 +69336,20 @@
       "type": "fillBlank",
       "title": "Indefinitpronomen: man, jemand, niemand, etwas, nichts, alle",
       "storageKeyPrefix": "quest_a2_1_indefinitpronomen_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
       "level": "A2.1",
       "promptLabel": "Pronomen",
       "subjectsLabel": "Pronomen",
@@ -76125,7 +76416,7 @@
         }
       ],
       "help": {
-        "intro": "Every word this module's exercises use, on one deck of flashcards: 749 cards, 388 of them nouns. The vocabulary of this module is the words for travel, health, home and describing people, and many verbs you now use in the Perfekt, from the themes Reisen & Verkehr; Wegbeschreibung, Wetter & Jahreszeiten, Freizeit & Wochenende, Feste & Einladungen. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "intro": "Every word this module's exercises use, on one deck of flashcards: 749 cards, 388 of them nouns. The vocabulary of this module is the words for travel, health, home and describing people, and many verbs you now use in the Perfekt, from the themes Reisen & Verkehr; Wegbeschreibung, Wetter & Jahreszeiten, Freizeit & Wochenende, Feste & Einladungen. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "tips": [
           {
             "kind": "rule",
@@ -79663,6 +79954,18 @@
       "id": "quest_a2_2_reflexiv",
       "title": "Reflexive Verben",
       "storageKeyPrefix": "quest_a2_2_reflexiv_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s13"
+        ]
+      },
       "promptLabel": "Reflexivpronomen",
       "subjectsLabel": "Sätze",
       "subjectColumnLabel": "Verb",
@@ -85070,6 +85373,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a2_2_verben_praep_intro_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "warten",
+          "interessieren",
+          "sprechen",
+          "denken",
+          "traeumen",
+          "fragen",
+          "angst",
+          "erinnern",
+          "aergern"
+        ]
+      },
       "help": {
         "intro": "Many German verbs come with a fixed preposition that cannot be guessed from English: warten auf (wait for), sich interessieren für (be interested in), sprechen über (talk about), denken an (think of), träumen von (dream of), sich freuen auf (look forward to) versus sich freuen über (be pleased about), Angst haben vor (be afraid of), sich kümmern um (take care of: Darum kümmere ich mich). The preposition is part of the verb and is learnt with it, together with its case — mostly the accusative after auf, über, für, an; the dative after von, nach, vor, mit. To ask about a thing you glue wo(r)- to the preposition: Worauf wartest du? Wofür interessierst du dich? To answer without repeating it, glue da(r)-: Darauf. Dafür. (For people, you use the preposition plus a pronoun: Auf wen? Auf ihn.) This is an introduction: here you fill the preposition into real sentences, plus a few wo-/da- forms to recognise; later in the course it becomes a full system.",
         "tips": [
@@ -86324,6 +86641,20 @@
       "id": "quest_a2_2_gesundheit",
       "title": "Körper & Gesundheit",
       "storageKeyPrefix": "quest_a2_2_gesundheit_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "s0",
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s7",
+          "s8",
+          "s9",
+          "s13"
+        ]
+      },
       "promptLabel": "Wort",
       "subjectsLabel": "Körper",
       "subjectColumnLabel": "English",
@@ -92081,6 +92412,20 @@
         }
       ],
       "storageKeyPrefix": "quest_a2_2_praeteritum_intro_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          "sagen",
+          "machen",
+          "arbeiten",
+          "kommen",
+          "geben",
+          "finden",
+          "sehen",
+          "gehen",
+          "essen"
+        ]
+      },
       "help": {
         "intro": "The Präteritum is the written past — the tense of stories, reports, fairy tales and newspapers: Es war einmal ein König. Er sagte … Sie ging … You already use it for war, hatte and the modals; now come kommen and sagen, and the skill of recognising it in reading. Regular verbs add -te to the stem and then the past endings: sagte, sagtest, sagte, sagten, sagtet, sagten (arbeitete with the helping e). Irregular verbs change their vowel and take no -te in ich/er: kam, gab, fand, sah, ging, fuhr, aß — and the plural adds -en: kamen, gaben, gingen. This is an introduction: for now you need to recognise these forms in stories and reports and produce them for the most common verbs; later in the course it becomes a tense you write in. The sentences here are the kind you will read — Früher gab es hier …, Der Lehrer sagte …",
         "tips": [
@@ -98235,6 +98580,47 @@
       "type": "fillBlank",
       "title": "Schreiben: E-Mail-Bausteine",
       "storageKeyPrefix": "quest_a2_2_schreiben_email_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          {
+            "en": "Dear Anna, (informal)",
+            "de": "Liebe Anna,"
+          },
+          {
+            "en": "Dear Mr Braun, (formal)",
+            "de": "Sehr geehrter Herr Braun,"
+          },
+          {
+            "en": "Dear Mrs Weber, (formal)",
+            "de": "Sehr geehrte Frau Weber,"
+          },
+          {
+            "en": "Thank you for your e-mail! (informal)",
+            "de": "Vielen Dank für deine E-Mail!"
+          },
+          {
+            "en": "I'm sorry that …",
+            "de": "Es tut mir leid, dass …"
+          },
+          {
+            "en": "I look forward to your reply. (informal)",
+            "de": "Ich freue mich auf deine Antwort."
+          },
+          {
+            "en": "Unfortunately …",
+            "de": "Leider …"
+          },
+          {
+            "en": "Yours sincerely, (formal)",
+            "de": "Mit freundlichen Grüßen"
+          },
+          {
+            "en": "Best wishes, (informal)",
+            "de": "Liebe Grüße"
+          }
+        ]
+      },
       "level": "A2.2",
       "promptLabel": "Baustein",
       "subjectsLabel": "Bausteine",
@@ -105907,7 +106293,7 @@
         }
       ],
       "help": {
-        "intro": "Every word this module's exercises use, on one deck of flashcards: 878 cards, 425 of them nouns. The vocabulary of this module is the words for your home and its furniture, the body and health, clothes and shopping, and describing people, from the themes Wohnen & Einrichtung, Körper & Gesundheit; beim Arzt, Kleidung & Einkaufen, Menschen beschreiben. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "intro": "Every word this module's exercises use, on one deck of flashcards: 878 cards, 425 of them nouns. The vocabulary of this module is the words for your home and its furniture, the body and health, clothes and shopping, and describing people, from the themes Wohnen & Einrichtung, Körper & Gesundheit; beim Arzt, Kleidung & Einkaufen, Menschen beschreiben. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "tips": [
           {
             "kind": "rule",
@@ -106578,6 +106964,47 @@
         }
       ],
       "storageKeyPrefix": "quest_a2_2_grammatikwoerter_",
+      "opensOn": "practise",
+      "warmup": {
+        "pairs": [
+          {
+            "en": "ending",
+            "de": "Endung"
+          },
+          {
+            "en": "main clause",
+            "de": "Hauptsatz"
+          },
+          {
+            "en": "subordinate clause",
+            "de": "Nebensatz"
+          },
+          {
+            "en": "simple past",
+            "de": "Präteritum"
+          },
+          {
+            "en": "present",
+            "de": "Präsens"
+          },
+          {
+            "en": "accusative: whom?",
+            "de": "Akkusativ"
+          },
+          {
+            "en": "dative: to whom?",
+            "de": "Dativ"
+          },
+          {
+            "en": "genitive: whose?",
+            "de": "Genitiv"
+          },
+          {
+            "en": "participle",
+            "de": "Partizip"
+          }
+        ]
+      },
       "help": {
         "hook": "Learn the two dozen words Germans use to talk about German, and a rule written in German stops looking like a wall.",
         "intro": "Soon the explanations in this course switch to German, and German talks about its own grammar with its own words. The good news: you already know most of them. Nomen is a noun, Verb is a verb, Adjektiv is an adjective, Plural is a plural. Only a handful look new: die Endung (the ending), der Satz (the sentence), der Hauptsatz and der Nebensatz (main and subordinate clause). And you have used the four cases for months: each one simply answers its own question. Wer? is the Nominativ, wen? the Akkusativ, wem? the Dativ, wessen? the Genitiv. A few more you will meet: Subjekt (who does it), Objekt (what or whom it is done to), Partizip (the ge- form), Infinitiv, Präsens, Perfekt, Präteritum (the tenses), Komparativ and Superlativ. Learn these words once and every German grammar book, teacher and website is open to you.",
@@ -136252,7 +136679,7 @@
         }
       ],
       "help": {
-        "intro": "Alle Wörter aus den Übungen von diesem Modul auf einem Kartenstapel: 816 Karten, davon 468 Nomen. Die Wörter von diesem Modul handeln von Arbeit, Studium, Medien und Meinungen. Dazu kommen Verben und Verbindungswörter, mit denen du argumentieren kannst, aus den Themen Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Schreib das deutsche Wort, wähle es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt später in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Alle Wörter aus den Übungen von diesem Modul auf einem Kartenstapel: 816 Karten, davon 468 Nomen. Die Wörter von diesem Modul handeln von Arbeit, Studium, Medien und Meinungen. Dazu kommen Verben und Verbindungswörter, mit denen du argumentieren kannst, aus den Themen Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt später in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -136390,7 +136817,7 @@
         ],
         "hook": "Arbeit, Studium, Wohnen und Meinungen: die Wörter für deine Bewerbung und für jede Diskussion, jedes Nomen mit seinem Plural.",
         "hookEn": "Work, study, flats and opinions: the words you need to apply for a job or argue a point, each noun with its plural.",
-        "introEn": "Every word this module's exercises use, on one deck of flashcards: 816 cards, 468 of them nouns. The vocabulary of this module is work, study, media and opinions, and the verbs and connectors you need to argue a point, from the themes Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module's exercises use, on one deck of flashcards: 816 cards, 468 of them nouns. The vocabulary of this module is work, study, media and opinions, and the verbs and connectors you need to argue a point, from the themes Arbeit & Beruf, Bildung & Studium, Beziehungen & Meinungen, Wohnen. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -167395,7 +167822,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Teils, auf einem Kartenstapel: 856 Karten, davon 440 Nomen. Die Wörter hier drehen sich um Arbeit, Studium, Medien und Meinungen. Dazu kommen die Verben und Verbindungswörter, mit denen du argumentierst, aus den Themen Technik & Medien, Gesundheit & Ernährung, Umwelt, Politik & Gesellschaft. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Teils, auf einem Kartenstapel: 856 Karten, davon 440 Nomen. Die Wörter hier drehen sich um Arbeit, Studium, Medien und Meinungen. Dazu kommen die Verben und Verbindungswörter, mit denen du argumentierst, aus den Themen Technik & Medien, Gesundheit & Ernährung, Umwelt, Politik & Gesellschaft. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt in derselben Runde wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -167535,7 +167962,7 @@
         ],
         "hook": "Technik, Gesundheit, Umwelt und Gesellschaft: die Wörter, mit denen du argumentierst, jedes Nomen mit Artikel und Plural.",
         "hookEn": "Technology, health, the environment and society: the words you need to argue a point, each noun with its article and plural.",
-        "introEn": "Every word this module's exercises use, on one deck of flashcards: 856 cards, 440 of them nouns. The vocabulary of this module is work, study, media and opinions, and the verbs and connectors you need to argue a point, from the themes Technik & Medien, Gesundheit & Ernährung, Umwelt, Politik & Gesellschaft. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module's exercises use, on one deck of flashcards: 856 cards, 440 of them nouns. The vocabulary of this module is work, study, media and opinions, and the verbs and connectors you need to argue a point, from the themes Technik & Medien, Gesundheit & Ernährung, Umwelt, Politik & Gesellschaft. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -200603,7 +201030,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 979 Karten, davon 501 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 979 Karten, davon 501 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -200767,7 +201194,7 @@
         ],
         "hook": "Lern die Wörter aus Nachrichten, Arbeit und Gesellschaft mit ihren Artikeln. Dann sind abstrakte Nomen kein Ratespiel mehr.",
         "hookEn": "Learn the words of news, work and society with their articles, so abstract nouns stop being a guessing game.",
-        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 979 cards, 501 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 979 cards, 501 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Gesellschaft & Politik, Arbeit & Wirtschaft, Medien & Kommunikation, Konsum. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -234435,7 +234862,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 908 Karten, davon 472 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Umwelt & Klima, Wissenschaft & Forschung, Ernährung & Gesundheit, Orte & Regionen. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 908 Karten, davon 472 Nomen. Die Wörter dieses Abschnitts sind die Sprache von Gesellschaft, Arbeit, Umwelt und Wissenschaft. Viele davon sind abstrakte Nomen auf -ung, -heit, -keit und -ion, aus den Themen Umwelt & Klima, Wissenschaft & Forschung, Ernährung & Gesundheit, Orte & Regionen. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder. Es bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -234592,7 +235019,7 @@
         ],
         "hook": "Umwelt, Wissenschaft, Gesundheit und Regionen: die abstrakten Nomen, die du für echte Themen brauchst, jedes mit seinem Artikel.",
         "hookEn": "Environment, science, health and regions: the abstract nouns you need to discuss real issues, each with its article.",
-        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 908 cards, 472 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Umwelt & Klima, Wissenschaft & Forschung, Ernährung & Gesundheit, Orte & Regionen. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 908 cards, 472 of them nouns. The vocabulary of this module is the language of society, work, environment and science, much of it abstract nouns in -ung, -heit, -keit and -ion, from the themes Umwelt & Klima, Wissenschaft & Forschung, Ernährung & Gesundheit, Orte & Regionen. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -265082,7 +265509,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 889 Karten, davon 492 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 889 Karten, davon 492 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -265221,7 +265648,7 @@
         ],
         "hook": "Lern die Sprache der Forschung und des formellen Schreibens, mit Artikeln, Pluralformen und den Verben, die zu jedem Nomen gehören.",
         "hookEn": "Learn the language of research and formal writing with articles, plurals and the verbs each noun goes with.",
-        "introEn": "Every word this module's exercises use, on one deck of flashcards: 889 cards, 492 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module's exercises use, on one deck of flashcards: 889 cards, 492 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Bildung & Wissenschaft, Forschung & Technik, Sprache & Denken, Arbeitswelt akademisch. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -295324,7 +295751,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 887 Karten, davon 489 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Kultur & Medien, Gesellschaft & Ehrenamt, Literatur, Arbeit & Kommunikation formell. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 887 Karten, davon 489 Nomen. Der Wortschatz dieses Abschnitts gehört zum wissenschaftlichen und formellen Stil: Nominalstil, Forschungswortschatz und feste Verbindungen aus Nomen und Verb, aus den Themen Kultur & Medien, Gesellschaft & Ehrenamt, Literatur, Arbeit & Kommunikation formell. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -295465,7 +295892,7 @@
         ],
         "hook": "Kritik üben, eine Entscheidung treffen: Formelles Deutsch verbindet seine Nomen mit festen Verben, also lern das Nomen, seinen Artikel und seinen Partner.",
         "hookEn": "Kritik üben, eine Entscheidung treffen: formal German pairs its nouns with fixed verbs, so learn the noun, its article and its partner.",
-        "introEn": "Every word this module's exercises use, on one deck of flashcards: 887 cards, 489 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Kultur & Medien, Gesellschaft & Ehrenamt, Literatur, Arbeit & Kommunikation formell. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module's exercises use, on one deck of flashcards: 887 cards, 489 of them nouns. The vocabulary of this module is academic and formal register: nominal style, research vocabulary and fixed noun-verb pairs, from the themes Kultur & Medien, Gesellschaft & Ehrenamt, Literatur, Arbeit & Kommunikation formell. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -324881,7 +325308,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 850 Karten, davon 481 Nomen. Der Wortschatz dieses Abschnitts ist präzise und stilistisch markiert: Registerpaare, juristische und philosophische Begriffe und feste Wendungen, aus den Themen Wirtschaft & Recht, Medien & Journalismus, Stil & Rhetorik, Literatur: Kurzgeschichte. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 850 Karten, davon 481 Nomen. Der Wortschatz dieses Abschnitts ist präzise und stilistisch markiert: Registerpaare, juristische und philosophische Begriffe und feste Wendungen, aus den Themen Wirtschaft & Recht, Medien & Journalismus, Stil & Rhetorik, Literatur: Kurzgeschichte. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -325019,7 +325446,7 @@
         ],
         "hook": "Sammle den präzisen Wortschatz aus Wirtschaft, Recht, Medien und Literatur, und lern, welches Wort in einen formellen Text passt.",
         "hookEn": "Collect the precise vocabulary of business, law, media and literature, and learn which word fits a formal text.",
-        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 850 cards, 481 of them nouns. The vocabulary of this module is precise, stylistically marked vocabulary: register pairs, legal and philosophical terms, and fixed expressions, from the themes Wirtschaft & Recht, Medien & Journalismus, Stil & Rhetorik, Literatur: Kurzgeschichte. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 850 cards, 481 of them nouns. The vocabulary of this module is precise, stylistically marked vocabulary: register pairs, legal and philosophical terms, and fixed expressions, from the themes Wirtschaft & Recht, Medien & Journalismus, Stil & Rhetorik, Literatur: Kurzgeschichte. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",
@@ -357800,7 +358227,7 @@
         }
       ],
       "help": {
-        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 840 Karten, davon 492 Nomen. Der Wortschatz dieses Abschnitts ist präzise und stilistisch markiert: Registerpaare, juristische und philosophische Begriffe und feste Wendungen, aus den Themen Philosophie & Gesellschaft, Wissenschaftssprache, Recht & Verwaltung: Amtsdeutsch, Literatur: Lyrik & Deutung. Schreib das deutsche Wort, wähl es aus vier Möglichkeiten oder dreh die Karte um und bewerte dich selbst. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
+        "intro": "Jedes Wort aus den Übungen dieses Abschnitts in einem Kartenstapel: 840 Karten, davon 492 Nomen. Der Wortschatz dieses Abschnitts ist präzise und stilistisch markiert: Registerpaare, juristische und philosophische Begriffe und feste Wendungen, aus den Themen Philosophie & Gesellschaft, Wissenschaftssprache, Recht & Verwaltung: Amtsdeutsch, Literatur: Lyrik & Deutung. Ordne acht Wörter eines Themas ihrer Bedeutung zu (Bronze), wähl das deutsche Wort aus vier Möglichkeiten (Silber) oder schreib es (Gold). Die Karte umdrehen und dich selbst bewerten ist Übung ohne Medaille. Ein Wort, das du nicht weißt, kommt im selben Durchgang wieder und bleibt bei deinen schwachen Wörtern, bis du es dreimal hintereinander richtig hast.",
         "tips": [
           {
             "kind": "rule",
@@ -357938,7 +358365,7 @@
         ],
         "hook": "Sammle die präzisen Wörter aus Philosophie, Wissenschaft, Recht und Literatur, jedes mit seinem Artikel und seinem Register.",
         "hookEn": "Gather the precise words of philosophy, science, law and literature, each with its article and its register.",
-        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 840 cards, 492 of them nouns. The vocabulary of this module is precise, stylistically marked vocabulary: register pairs, legal and philosophical terms, and fixed expressions, from the themes Philosophie & Gesellschaft, Wissenschaftssprache, Recht & Verwaltung: Amtsdeutsch, Literatur: Lyrik & Deutung. Write the German, choose it from four options, or flip the card and rate yourself. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
+        "introEn": "Every word this module’s exercises use, on one deck of flashcards: 840 cards, 492 of them nouns. The vocabulary of this module is precise, stylistically marked vocabulary: register pairs, legal and philosophical terms, and fixed expressions, from the themes Philosophie & Gesellschaft, Wissenschaftssprache, Recht & Verwaltung: Amtsdeutsch, Literatur: Lyrik & Deutung. Match eight words of one topic to their meanings (bronze), choose the German from four options (silver) or write it (gold); flipping the card and rating yourself is practice without a medal. A word you miss comes back later in the same run, and stays in your weak words until you get it right three times in a row.",
         "rememberEn": [
           "Never say a noun without its article, not even in your head.",
           "Miss a word? It comes back in the same run. Three correct answers in a row take it off the weak list.",

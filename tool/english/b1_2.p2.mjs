@@ -454,6 +454,14 @@ Could you pass me ____? It's next to you. (salt) | the salt / some salt | salt, 
 He sells coffee from ____ to cafés in Seattle. (Colombia) | Colombia | the Colombia, a Colombia, Colombias | Vende café de Colombia a cafés de Seattle. | La mayoría de países va sin artículo: Colombia.`
 	}),
 	fill('en_b1_2_phrasal', 'Phrasal verbs III: find out, point out, bring up, come up with, put off, give up', {
+		match: `find out = averiguar, enterarse
+point out = señalar
+bring up = sacar (un tema)
+come up with = idear, ocurrírsele
+put off = posponer
+turn out = resultar
+give up = dejar de, rendirse
+turn down = rechazar`,
 		covers: ['enb12.phrasal-3'],
 		hook: `El español tiene un verbo para cada idea: descubrir, señalar, plantear, posponer, rendirse. El inglés usa un verbo corto con una partícula: find out, point out, bring up, put off, give up.`,
 		intro: `Ya conoces los phrasal verbs (look after, pick up, run out of). Hoy siete muy frecuentes en conversaciones y noticias: find out (enterarse, descubrir), point out (señalar, hacer notar), bring up (sacar un tema; también criar a un hijo), come up with (ocurrírsele, inventar una idea), put off (posponer), turn out (resultar, acabar siendo) y give up (rendirse, dejar de intentarlo). Como ya sabes, algunos se pueden separar (put it off, give it up, bring it up) y otros no (come up with, turn out). Con un pronombre, el objeto va en medio.`,
@@ -502,6 +510,15 @@ The mechanic said I shouldn't put the repair ____ any longer. | off | out, up, i
 Her plan to move to Canada ____ to be a great idea. | turned out | pointed out, gave up, found out | Su plan de mudarse a Canadá resultó ser una gran idea. | Resultar ser: turn out to be.`
 	}),
 	fill('en_b1_2_news', 'The news: headline, article, reporter, source, breaking news, fake', {
+		match: `reporter
+headline
+article
+source
+breaking news
+fake news
+newspaper
+witness
+the mayor`,
 		covers: ['enb12.news'],
 		hook: `«Las noticias» es plural en español, pero en inglés the news es singular: the news is good. Y entre headline, article, source y reporter hay un vocabulario que usarás cada vez que leas una noticia.`,
 		intro: `Este vocabulario sirve para leer, escuchar y comentar las noticias. Un reporter (o journalist) escribe o cuenta la noticia. Un article es el texto completo; el headline es su título, la frase grande de arriba. La source es de dónde sale la información: un testigo, un documento, un amigo. Breaking news son noticias que están pasando ahora; fake news, noticias inventadas. Un podcast es un programa de audio. Con los verbos: to report (contar o informar, dicho de un periódico, un canal o la policía) y to quote (citar las palabras exactas de alguien). Y una trampa: news es incontable, así que no tiene plural: the news is, a piece of news.`,
@@ -690,6 +707,15 @@ some sunshine = sol, luz del sol @ sun`), {
 		remember: [`a + consonante, an + vocal; some ice cream, some sunshine.`, `Americano: sandbox, merry-go-round, stroller, trash can, birdhouse. The park, pero ducks en general.`]
 	}),
 	fill('en_b1_2_environment', 'The environment: recycle, waste, reusable, renewable, endangered', {
+		match: `to recycle
+waste
+reusable
+renewable energy
+carbon footprint
+endangered
+pollution
+wind turbine
+solar panel`,
 		covers: ['enb12.environment', 'enb12.word-formation'],
 		hook: `«Contaminación», «residuos», «reciclar»: el vocabulario del medio ambiente se parece al español, pero waste, footprint y endangered tienen su truco.`,
 		intro: `El medio ambiente (the environment) es un tema de todos los días en las noticias y en una conversación. Recycle es reciclar, y reusable, que se puede usar otra vez: una bolsa reusable. Waste son los residuos, y también es un verbo: no desperdiciar agua. Plastic, pollution (contaminación) y polluted (contaminado) se parecen al español. Renewable energy es la energía renovable (solar, eólica) y la carbon footprint, la huella de carbono. Endangered species son las especies en peligro de extinción. Muchas de estas palabras vienen de las familias de palabras del nivel: pollute → pollution, use → reusable, danger → endangered.`,
@@ -792,6 +818,15 @@ Why do some people dislike the system? | It costs too much. | It makes more litt
 What do supporters say a small change in price can do? | stop all recycling | *change a big habit | close stores || «…a small change in price can change a big habit.» || ¿Qué dicen los partidarios que puede hacer un pequeño cambio de precio?`
 	}),
 	fill('en_b1_2_technology', 'Technology: charger, password, update, download, back up, the cloud', {
+		match: `charger
+password
+update
+the cloud
+to log in
+to log out
+to back up
+to download
+file`,
 		covers: ['enb12.technology', 'enb12.preposition-ing'],
 		hook: `Se te acaba la batería, olvidas la contraseña, el celular pide una actualización. El vocabulario de la tecnología de cada día, casi todo en inglés aunque hables español.`,
 		intro: `Casi todo lo que haces con un teléfono o una computadora tiene un verbo en inglés: charge (cargar), download (descargar), update (actualizar), log in y log out (entrar y salir de una cuenta), back up (hacer una copia de seguridad). Y los nombres: a charger, a password, an app, screen time (el tiempo que pasas mirando pantallas) y the cloud (la nube). Dos cosas para fijarte: log in y back up son dos palabras como verbo y una como sustantivo (a login, a backup), y con la nube se dice in the cloud. Aquí también repasas verbos con -ing (regret not backing up) y la finalidad con to.`,

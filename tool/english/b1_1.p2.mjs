@@ -305,6 +305,15 @@ The Wi-Fi is slow. Try ____ the router and see if that helps. | restarting | to 
 Did you remember ____ the tickets? – Yes, they're in my bag. | to buy | buying, buy, bought | ¿Te acordaste de comprar los boletos? – Sí, están en mi bolsa. | Una tarea que se cumple: remember + to.`
 	}),
 	fill('en_b1_1_phrasal', 'Phrasal verbs II: pick it up, look after, run out of', {
+		match: `to pick up
+to turn down
+to put on
+to take off
+to fill out
+to throw away
+to figure out
+to break down
+to get over`,
 		covers: ['enb11.phrasal-2'],
 		hook: `«Recógelo» es pick it up, pero «cuida a mi hermano» es look after him. En unos phrasal verbs el pronombre va en medio; en otros, siempre detrás.`,
 		intro: `Un phrasal verb es un verbo con una partícula (up, down, out, off, after…) que cambia su significado: look = mirar, look after = cuidar. Los separables dejan entrar al objeto entre las dos partes: turn the music down o turn down the music. Pero si el objeto es un pronombre, va obligatoriamente en medio: turn it down, nunca «turn down it». Los inseparables no se parten: look after her, come across it, run out of milk. El español no tiene nada igual, así que no hay atajo: se aprende cada verbo con su patrón.`,
@@ -399,6 +408,15 @@ A walk by the lake is very ____ after a long day. | relaxing | relaxed, relax, r
 After the walk, she felt very ____. | relaxed | relaxing, relax, relaxes | Después del paseo, se sintió muy relajada. | Ella siente la relajación: relaxed.`
 	}),
 	fill('en_b1_1_work', 'Work: apply for, hire, fire, quit, resume, shift', {
+		match: `job
+interview
+résumé
+raise
+overtime
+part-time
+day off
+manager
+paycheck`,
 		covers: ['enb11.work'],
 		hook: `Un «resume» no es un resumen: es tu currículum. Y quit y fire no son lo mismo: uno se va; al otro lo echan.`,
 		intro: `El vocabulario del trabajo que más se necesita para buscar empleo en un país de habla inglesa. Para encontrar trabajo: apply for (solicitar), a job interview (entrevista), a résumé (el currículum; en inglés americano, también se escribe resume). La empresa hire (contrata) o fire (despide). Tú puedes quit (dejar el trabajo por tu cuenta). Para el dinero: salary (sueldo fijo, mensual o anual), wage (pago por hora) y raise (aumento). Y para el día a día: boss, coworker, shift (turno), full-time y part-time. Cuidado: resume (currículum) no es «resumen»; un resumen se dice summary.`,
@@ -606,6 +624,15 @@ a scale = báscula @ scales`), {
 		remember: [`a + consonante, an + vocal (an IV pole); some disinfectant.`, `Cita médica = appointment; americano: exam table, trash can.`]
 	}),
 	fill('en_b1_1_collocations', 'Take a break, have fun, catch a cold, keep in touch', {
+		match: `take a break = hacer una pausa
+take a nap = echar una siesta
+have fun = divertirse
+catch a cold = resfriarse
+keep a secret = guardar un secreto
+pay attention = prestar atención
+make a mistake = cometer un error
+make a decision = tomar una decisión
+do the dishes = lavar los platos`,
 		covers: ['enb11.collocations'],
 		hook: `En español «haces» una pausa, «sacas» una foto y «te da» un resfriado. En inglés cada verbo tiene sus compañeros de siempre: take a break, take a photo, catch a cold.`,
 		intro: `Una colocación (collocation) es una pareja de palabras que van juntas porque sí. No se puede traducir verbo por verbo: en español «hacemos» una pausa, en inglés take a break; «pasamos» un buen rato y en inglés have a good time; «mantenemos» el contacto y en inglés keep in touch. Si usas otro verbo, el significado se entiende, pero suena raro. La regla no existe: se aprenden en pareja. Aquí van las más útiles de take, have, catch, keep y pay, y repasamos make y do, que ya conoces.`,

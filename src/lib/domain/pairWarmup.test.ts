@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import course from '$content/courses/de_cert_a1.json';
-import type { FillBlankQuiz } from '$lib/content/types';
+import type { FillBlankQuiz, VocabCard } from '$lib/content/types';
+import { BOARD_SIZE, matchBoard } from './flashcards';
 import { pairMatches, placeTile, shuffleTiles, warmupPairs } from './pairWarmup';
 
 const quizzes = (course as unknown as { quizzes: FillBlankQuiz[] }).quizzes;
@@ -18,6 +19,27 @@ describe('pair warm-up', () => {
 			expect(quiz.type, quiz.id).toBe('fillBlank');
 			expect(warmupPairs(quiz).length, quiz.id).toBe(quiz.warmup!.pairs.length);
 		}
+	});
+
+	it('takes pairs written out as they are', () => {
+		const quiz = quizzes.find((q) => q.id === 'quest_a1_2_modalverben')!;
+		const pairs = warmupPairs(quiz);
+		expect(pairs[0]).toEqual({ id: 'p0', en: 'can, be able to', de: 'können' });
+		expect(new Set(pairs.map((p) => p.id)).size).toBe(pairs.length);
+	});
+
+	it('keeps every board small enough to read on a phone', () => {
+		for (const quiz of quizzes.filter((q) => q.warmup)) {
+			const pairs = warmupPairs(quiz);
+			expect(pairs.length, quiz.id).toBeGreaterThanOrEqual(4);
+			expect(pairs.length, quiz.id).toBeLessThanOrEqual(9);
+		}
+	});
+
+	it('finds a full matching board in every German deck', () => {
+		const decks = (quizzes as unknown as { type: string; id: string; cards?: VocabCard[] }[]).filter((q) => q.type === 'vocabulary');
+		expect(decks.length).toBe(12);
+		for (const d of decks) expect(matchBoard(d.cards!).length, d.id).toBe(BOARD_SIZE);
 	});
 
 	it('lets tiles that read the same answer each other', () => {

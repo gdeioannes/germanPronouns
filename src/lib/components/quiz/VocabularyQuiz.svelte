@@ -4,10 +4,12 @@
 	import { t } from '$lib/i18n/t';
 	import type { QuestionRef } from '$lib/domain/forum';
 	// The flashcard deck. A real card: English on the front, and whatever the
-	// mode — flip and rate yourself, pick it from four, or write the German —
-	// the answer is revealed by turning the card over. The three modes are the
-	// medal ladder: a run passed remembering earns bronze, choosing silver,
-	// writing it with its article gold. The back carries the
+	// mode — pick it from four, or write the German — the answer is revealed by
+	// turning the card over. The medal ladder: a run passed in the matching
+	// game (quiz/PairWarmup, eight words of one topic) earns bronze, choosing
+	// silver, writing it with its article gold. Flipping a card and rating
+	// yourself ("Remember") is practice beside the ladder: it counts no medal,
+	// since only the learner knows whether they knew it. The back carries the
 	// German with its article coloured by gender, the plural, the audio and
 	// the verdict. A new card is dealt from a stack behind the current one.
 	//
@@ -19,7 +21,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
 	import SayIt from '../SayIt.svelte';
-	import { checkWritten, chooseOptions, clearsNeeded, fullForm, genderRule, isWeak } from '$lib/domain/flashcards';
+	import { checkWritten, chooseOptions, clearsNeeded, fullForm, genderRule, isWeak, matchBoard } from '$lib/domain/flashcards';
 	import { GENDER_COLORS } from '$lib/domain/gender';
 	import { ARTICLE_GENDERS, learning } from '$lib/domain/learning';
 	import { forSpeech } from '$lib/domain/spoken';
@@ -32,6 +34,7 @@
 	import FixStrip from './FixStrip.svelte';
 	import { FixRound } from '$lib/state/fixRound.svelte';
 	import RunTracker from './RunTracker.svelte';
+	import PairWarmup from './PairWarmup.svelte';
 	import { RUN_LENGTH, runPassed, STREAK_LAP_SIZE } from '$lib/domain/progress';
 	import { MIN_SHOW, progress } from '$lib/state/progress.svelte';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
@@ -77,10 +80,10 @@
 
 	const german = untrack(() => learning(locale).code === 'de');
 	const taughtUi = untrack(() => learning(locale).ui);
-	type Mode = 'write' | 'choose' | 'flip';
+	type Mode = 'write' | 'choose' | 'flip' | 'match';
 	/** The ladder, easiest first: the step's index is its medal's. */
 	const STEPS: { id: Mode; label: string; hint: string }[] = [
-		{ id: 'flip', label: t('Remember'), hint: t('turn the card and say whether you knew it.') },
+		{ id: 'match', label: t('Match'), hint: taughtUi?.matchHint ?? t('match each German word to its meaning.') },
 		{ id: 'choose', label: t('Choose'), hint: taughtUi?.chooseHint ?? t('pick the German from four.') },
 		{ id: 'write', label: t('Write'), hint: t('write the article and the noun yourself.') }
 	];
@@ -89,7 +92,9 @@
 
 	/** The medal ladder: the step in play, its record, and this run's count per step. */
 	const run = new LadderRun(untrack(() => quiz.storageKeyPrefix), STEPS);
-	const mode = $derived(STEPS[run.step].id);
+	/** Flip-and-rate practice, beside the ladder: on, it is the mode, and counts nothing. */
+	let flipping = $state(false);
+	const mode = $derived<Mode>(flipping ? 'flip' : STEPS[run.step].id);
 	/** Right answers in a row, across runs: what the praise counts. */
 	let streak = $state(0);
 	let weakOnly = $state(false);
@@ -99,7 +104,7 @@
 	 * A run on the repeat list, or on one exercise's words, practises a
 	 * handful of words: the medals are for the whole deck, so it counts none.
 	 */
-	const counting = $derived(!weakOnly && !sourceOnly);
+	const counting = $derived(!weakOnly && !sourceOnly && !flipping);
 
 	// The page learns the "?from=" scope after mount; take it when it arrives.
 	// The learner can widen the scope again from the card.
@@ -220,6 +225,7 @@
 			bag = [];
 			retry = [];
 		}
+		if (mode === 'match') return newBoard();
 		// A missed card comes back after three others, so the correction is
 		// still fresh but not the very next thing on screen.
 		let card: VocabCard;
@@ -274,6 +280,10 @@
 				streak = (await progress.statsFor(quiz.storageKeyPrefix)).streak;
 				await run.open();
 				run.restore(await loadSpot<Spot>(quiz.storageKeyPrefix));
+				// The matching game always starts on a fresh board: a saved bronze
+				// run (from before Match was bronze, or a board left half done)
+				// starts over.
+				run.runs = run.runs.map((r, i) => (i === 0 ? { results: [], counted: 0, bestInRun: 0, missed: [] } : r));
 				next();
 			})();
 		}
@@ -282,6 +292,36 @@
 			clearTimers();
 		};
 	});
+
+	/** The matching game's cards, and a counter that deals a fresh board. */
+	let board = $state.raw<VocabCard[]>([]);
+	let boardKey = $state(0);
+	const pairs = $derived(board.map((c) => ({ id: fullForm(c), en: c.en, de: fullForm(c) })));
+	function newBoard() {
+		board = matchBoard(pool);
+		boardKey += 1;
+	}
+
+	/**
+	 * A try in the matching game is one answer on the run, as a card is: right
+	 * or wrong, ten to a run, recorded on the word picked first. Returns false
+	 * once the run is over.
+	 */
+	function matchTry(id: string, correct: boolean): boolean {
+		if (runDone) return false;
+		const card = board.find((c) => fullForm(c) === id);
+		if (card) void vocab.record(courseId, card, correct, 'match', quiz.id);
+		streak = correct ? streak + 1 : 0;
+		// The run's bar moves now (the answer is logged before its first await),
+		// so quick taps never count past the run's end.
+		void run.answer(correct, streak, { counting, miss: card ? `${fullForm(card)} — ${card.en}` : id });
+		void progress.recordAnswer(quiz.storageKeyPrefix, correct, card?.kind).then((stats) => (streak = stats.streak));
+		saveSpot<Spot>(quiz.storageKeyPrefix, run.saved);
+		if (run.current.results.length < RUN_LENGTH) return true;
+		// The last pair slides home first; then the summary takes the board.
+		timers.push(setTimeout(finishRun, 700));
+		return false;
+	}
 
 	/** The page was left: an answer still waiting to be said stays quiet. */
 	let closed = false;
@@ -300,7 +340,8 @@
 		else clearSpot(quiz.storageKeyPrefix);
 		const passed = runPassed(right, RUN_LENGTH);
 		// A run resumed after a reload knows its earlier misses only by their words.
-		fix.finish(right, RUN_LENGTH, missed.flatMap((w) => quiz.cards.filter((c) => fullForm(c) === w).slice(0, 1)), run.step);
+		// The matching game has no cards to fix.
+		if (mode !== 'match') fix.finish(right, RUN_LENGTH, missed.flatMap((w) => quiz.cards.filter((c) => fullForm(c) === w).slice(0, 1)), run.step);
 		onRunFinished(passed, right, RUN_LENGTH);
 		announce(
 			t('Run finished: {right} of {n} right — {result}. Your streak is {streak}.', { right, n: RUN_LENGTH, result: passed ? t('exercise done') : t('not this time'), streak })
@@ -309,9 +350,11 @@
 
 
 	function setMode(m: Mode) {
-		if (m === mode || locked) return;
+		if ((m === mode && !flipping) || locked) return;
+		flipping = false;
 		run.setStep(STEPS.findIndex((s) => s.id === m));
-		if (current) options = m === 'choose' ? chooseOptions(current, quiz.cards) : [];
+		if (m === 'match') newBoard();
+		else if (current) options = m === 'choose' ? chooseOptions(current, quiz.cards) : [];
 		peeking = false;
 		answer = '';
 		chosen = null;
@@ -326,6 +369,18 @@
 	// A finished run tells the page which medal is next, so its finish bar
 	// offers that instead of the same step again.
 	$effect(() => onClimbOffer?.(runDone ? run.offer(onTryAgain) : null));
+
+	/** Flip-and-rate practice on or off; off goes back to the ladder's step. */
+	function toggleFlip() {
+		if (locked || runDone) return;
+		flipping = !flipping;
+		// Practice and the step's run never share a bar.
+		run.runs = run.runs.map((r, i) => (i === run.step ? { results: [], counted: 0, bestInRun: 0, missed: [] } : r));
+		peeking = false;
+		answer = '';
+		chosen = null;
+		next();
+	}
 
 	function toggleWeak() {
 		// Not after the run: a fix round deals its own cards.
@@ -481,6 +536,18 @@
 		disabled={locked || runDone}
 		onpick={(i) => setMode(STEPS[i].id)}
 	>
+		<!-- Flip a card and rate yourself: practice beside the ladder, no medal. -->
+		<button
+			type="button"
+			class="weak"
+			aria-pressed={flipping}
+			disabled={locked || runDone}
+			title={t('turn the card and say whether you knew it.')}
+			onclick={toggleFlip}
+		>
+			<Icon name="cards" size="1.05em" />
+			<span class="weak-label">{t('Remember')}</span>
+		</button>
 		<!-- The words missed and not yet fixed: tap to deal only those. -->
 		<button
 			type="button"
@@ -542,8 +609,21 @@
 		{locale}
 		passed={runPassed(right, RUN_LENGTH) || fix.fixed}
 		ladder={run.summary(counting, climb)}
-		fix={fix.summary(startFix, onLearn)}
+		fix={mode === 'match' ? null : fix.summary(startFix, onLearn)}
 	/>
+{:else if mode === 'match' && board.length && !fix.active}
+	{#key boardKey}
+		<PairWarmup
+			quizId={quiz.id}
+			{pairs}
+			{locale}
+			idea={quiz.help?.hook}
+			onTry={matchTry}
+			onNext={() => setMode('choose')}
+			onLesson={onLearn}
+			skipLabel={t('I know these')}
+		/>
+	{/key}
 {:else if current}
 	<!-- The stage holds the stack: two decorative cards behind, the live card
 	     on top. Re-keying on `dealt` re-creates the live card so it deals in. -->

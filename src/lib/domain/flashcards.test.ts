@@ -8,6 +8,8 @@ import {
 	clearsNeeded,
 	isWeak,
 	recordOutcome,
+	matchBoard,
+	BOARD_SIZE,
 	EMPTY_WORD
 } from './flashcards';
 
@@ -129,5 +131,34 @@ describe('weak words', () => {
 		expect(clearsNeeded(missed(7))).toBe(3);
 		expect(isWeak(rightTimes(missed(7), 2))).toBe(true);
 		expect(isWeak(rightTimes(missed(7), 3))).toBe(false);
+	});
+});
+
+describe('matching board', () => {
+	const card = (de: string, en: string, source: string): VocabCard => ({ de, en, kind: 'word', sourceQuizId: source });
+	const topicA = Array.from({ length: 12 }, (_, i) => card(`a${i}`, `A${i}`, 'a'));
+	const topicB = Array.from({ length: 10 }, (_, i) => card(`b${i}`, `B${i}`, 'b'));
+
+	it('deals one topic, at most BOARD_SIZE cards', () => {
+		for (let n = 0; n < 20; n++) {
+			const board = matchBoard([...topicA, ...topicB]);
+			expect(board.length).toBe(BOARD_SIZE);
+			expect(new Set(board.map((c) => c.sourceQuizId)).size).toBe(1);
+		}
+	});
+
+	it('never puts two tiles that read the same on a board', () => {
+		const twins = [card('Bank', 'bank', 'x'), card('Bank', 'bench', 'x'), card('Ufer', 'bank', 'x'), ...topicA.slice(0, 6)];
+		for (let n = 0; n < 20; n++) {
+			const board = matchBoard(twins);
+			expect(new Set(board.map((c) => fullForm(c))).size).toBe(board.length);
+			expect(new Set(board.map((c) => c.en)).size).toBe(board.length);
+		}
+	});
+
+	it('leaves out long meanings, and gives up below four cards', () => {
+		const long = card('x', 'a meaning far too long to fit on a tile', 'a');
+		expect(matchBoard([long, ...topicA.slice(0, 5)])).not.toContain(long);
+		expect(matchBoard(topicA.slice(0, 3))).toEqual([]);
 	});
 });

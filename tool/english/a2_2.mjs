@@ -399,6 +399,15 @@ The test is easy. You ____ study all night. | don't have to | mustn't, must, hav
 	}),
 
 	fill('en_a2_2_body', "El cuerpo y la salud", {
+		match: `head
+throat
+stomach
+back
+tooth
+cough
+fever
+cold
+prescription`,
 		covers: ['en22.body-health'],
 		hook: `«Me duele la cabeza» no se dice «I have pain in the head»: en inglés hay dos frases cortas que usan todos, y la farmacia se llama drugstore.`,
 		intro: `Para decir que algo te duele hay dos formas: el verbo hurt (my head hurts, my feet hurt) o el nombre con ache: a headache, a stomachache, a toothache. Para otras molestias, I have a + nombre: a cold, a fever, a cough, a sore throat. Una trampa: I have a cold es «estoy resfriado», pero I am cold es «tengo frío». En el médico, el médico pregunta What's the matter? y tú describes los síntomas. En Estados Unidos la farmacia se llama drugstore o pharmacy.`,
@@ -738,6 +747,15 @@ Why does Ben want to pay now? | The card is old. | *He doesn't want to wait tomo
 	}),
 
 	fill('en_a2_2_clothes', "La ropa y las compras", {
+		match: `shirt
+sweater
+jacket
+pants
+sneakers
+skirt
+socks
+scarf
+fitting room`,
 		covers: ['en22.clothes'],
 		hook: `Pants, sneakers, sweater: en Estados Unidos la ropa tiene otros nombres. Y «le queda bien» puede ser fit o suit, que no son lo mismo.`,
 		intro: `Para comprar ropa necesitas dos grupos de palabras: las prendas y las frases de la tienda. Los pantalones, las gafas, las tijeras y los zapatos son plurales en inglés: a pair of pants, a pair of shoes. Y hay una diferencia importante: fit significa que la talla es la correcta; suit significa que te sienta bien, que te favorece. Una camisa puede fit pero no suit. En Estados Unidos se dice pants (en inglés británico: trousers), sneakers (trainers) y sweater (jumper).`,
@@ -951,6 +969,15 @@ a croissant = cruasán`), {
 	}),
 
 	fill('en_a2_2_describing', "Describir personas", {
+		match: `thin
+curly
+straight
+beard
+shy
+funny
+lazy
+generous
+hard-working`,
 		covers: ['en22.describing'],
 		hook: `What does she look like? y What is she like? son dos preguntas distintas: una es el aspecto y otra es el carácter.`,
 		intro: `Para describir a una persona hay tres preguntas parecidas que significan cosas distintas. What does she look like? pregunta por el aspecto (tall, curly hair). What is she like? pregunta por el carácter (friendly, shy). What does she like? pregunta por sus gustos (music, tennis). Para el pelo y los ojos se usa have (she has curly hair, he has blue eyes), no be. Las gafas se llevan: she wears glasses. Y los adjetivos no tienen plural: two tall girls.`,
@@ -1144,6 +1171,14 @@ Please call me ____ you know the result. | as soon as | while, however, because 
 	}),
 
 	fill('en_a2_2_indefinite', 'Somebody, anything, nowhere', {
+		match: `somebody
+nobody
+everybody
+something
+nothing
+everything
+somewhere
+nowhere`,
 		covers: ['en22.indefinite'],
 		hook: `En español dices «no conozco a nadie»: dos negaciones. En inglés solo una: I don't know anybody, o I know nobody, pero nunca las dos.`,
 		intro: `Las palabras como somebody, anything o nowhere se forman con cuatro bases (some-, any-, no-, every-) y cuatro finales (-body / -one para personas, -thing para cosas, -where para lugares). Some- se usa en afirmativas, any- en negativas y preguntas, no- ya es negativa y every- es «todo». La gran trampa del español: en inglés solo hay una negación por frase. No se puede decir «I don't know nobody»: se dice I don't know anybody o I know nobody. Y everybody lleva verbo en singular.`,
@@ -1415,6 +1450,15 @@ How can Anna get to the lake park? | on foot | by taxi | *by bus number twelve |
 	}),
 
 	fill('en_a2_2_email', "Fórmulas de correo", {
+		match: `Dear Mr. Brown, = Estimado Sr. Brown:
+Hi Anna, = Hola, Anna:
+I'm writing to … = Te escribo para …
+Please find attached … = Te adjunto …
+I look forward to hearing from you. = Quedo a la espera de tu respuesta.
+Best regards, = Saludos cordiales,
+Sincerely, = Atentamente,
+Take care, = Cuídate,
+See you soon, = Hasta pronto,`,
 		covers: ['en22.email'],
 		hook: `Un correo formal y uno a un amigo no empiezan ni terminan igual. Con cinco fórmulas escribes casi cualquier correo.`,
 		intro: `Un correo tiene un saludo, un motivo, una petición y una despedida, y las palabras cambian según a quién escribes. En un correo formal (a una empresa, a un jefe) empiezas con Dear + Mr. / Ms. + apellido, dices I am writing to… y terminas con Sincerely o Best regards. Con un amigo basta Hi, Anna, y terminas con Take care o See you soon. Los correos formales evitan las contracciones y el lenguaje de chat. Y I look forward to va seguido de -ing: I look forward to hearing from you.`,
@@ -1591,6 +1635,15 @@ We can't afford ____ a new car. | to buy | buy, buying, bought | No podemos perm
 	}),
 
 	fill('en_a2_2_phrasal', 'Phrasal verbs I', {
+		match: `to get up
+to turn on
+to turn off
+to put on
+to take off
+to look for
+to pick up
+to give up
+to find out`,
 		covers: ['en22.phrasal-1'],
 		hook: `Get up, turn off, look for: un verbo más una palabrita que cambia el significado. Y con it, la palabrita va al final: turn it off.`,
 		intro: `Un phrasal verb es un verbo seguido de una partícula (up, on, off, out) y el significado es nuevo: get up es levantarse, look for es buscar. El inglés cotidiano está lleno de ellos. Algunos se pueden separar: turn on the light o turn the light on. Pero si el objeto es un pronombre (it, them, me), la partícula va siempre después: turn it on, nunca «turn on it». Otros no se separan nunca: look for (look for it, no «look it for»). Apréndelos con una frase completa, no sueltos.`,
@@ -1685,6 +1738,15 @@ I can't buy this house. It's ____ expensive for us. | too | enough, much, many |
 	}),
 
 	fill('en_a2_2_false_friends', "Falsos amigos", {
+		match: `actually
+currently
+library
+bookstore
+embarrassed
+pregnant
+sensible
+sensitive
+carpet`,
 		covers: ['en22.false-friends'],
 		hook: `«Actually» no es «actualmente», «library» no es «librería» y «embarrassed» no es «embarazada». Diez palabras que parecen españolas y no lo son.`,
 		intro: `Los falsos amigos son palabras inglesas que se parecen a una palabra española pero significan otra cosa. Son una de las mayores fuentes de errores para los hispanohablantes, porque parece que ya las sabes. Actually significa «en realidad», no «actualmente» (eso es currently). Library es biblioteca; la librería es bookstore. Embarrassed es «avergonzado»; embarazada es pregnant. Aprende cada pareja con una frase y no te fíes del parecido: cuando una palabra «suena española», pregúntate dos veces.`,

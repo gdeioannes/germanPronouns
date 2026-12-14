@@ -109,7 +109,29 @@ export function fill(id, title, h) {
 	}
 	const q = { ...base('fillBlank', id, title, h), subjects: [], categories: [], sentences };
 	if (h.strict) q.strictDiacritics = true;
+	if (h.match) {
+		// The matching game, the drill's bronze step (src/lib/domain/pairWarmup).
+		q.opensOn = 'practise';
+		q.warmup = { pairs: matchPairs(id, h.match, q.help.vocab ?? []) };
+	}
 	return q;
+}
+
+/**
+ * `match`: one line a pair, "English = español", or just a word of the
+ * drill's vocab list (its meaning comes from there). `en` is the learner's
+ * side (Spanish), `de` the side taught (English), as on a vocabulary card.
+ */
+function matchPairs(id, text, vocab) {
+	const out = text.trim().split('\n').map((l) => l.trim()).filter(Boolean).map((line) => {
+		const [english, es] = split(line, ' = ');
+		if (es) return { en: es, de: english };
+		const w = vocab.find((v) => v.de === english || `${v.article} ${v.de}` === english);
+		if (!w) throw new Error(`${id}: match word "${english}" is not in the vocab list`);
+		return { en: w.en, de: w.article ? `${w.article} ${w.de}` : w.de };
+	});
+	if (out.length < 4 || out.length > 9) throw new Error(`${id}: a matching board needs 4–9 pairs, has ${out.length}`);
+	return out;
 }
 
 function questions(id, text) {

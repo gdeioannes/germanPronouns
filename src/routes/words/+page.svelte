@@ -115,8 +115,9 @@
 		<div class="decks-head">
 			<h2 id="decks-head"><Icon name="cards" size="1.1em" /> Flashcards by module</h2>
 			<p>
-				Every word a module uses, as cards: write the German with its article, choose it from
-				four, or flip and rate yourself. Missed words come back as weak words.
+				Every word a module uses, as cards: match them to their meanings, choose the German from
+				four, or write it with its article. Flipping a card and rating yourself is there as
+				practice. Missed words come back as weak words.
 			</p>
 		</div>
 		<ol class="deck-grid">

@@ -9,6 +9,8 @@ export interface Learning {
 	code: string;
 	/** The language's English name. */
 	name: string;
+	/** Its name in itself, for a column of its words ("Deutsch"). */
+	selfName: string;
 	/** Its Spanish name, lower case as Spanish writes it. */
 	nameEs: string;
 	/** The articles a noun is learnt with. */
@@ -37,12 +39,16 @@ export interface Learning {
 		huntFound: string;
 		huntListen: string;
 		writeHere: string;
+		/** The matching game's bronze-step hint and its first-screen line. */
+		matchHint: string;
+		pairMix: string;
 	};
 }
 
 const GERMAN: Learning = {
 	code: 'de',
 	name: 'German',
+	selfName: 'Deutsch',
 	nameEs: 'alemán',
 	articles: ['der', 'die', 'das'],
 	gender: { der: 'm', die: 'f', das: 'n' },
@@ -58,6 +64,7 @@ const GERMAN: Learning = {
 const ENGLISH: Learning = {
 	code: 'en',
 	name: 'English',
+	selfName: 'English',
 	nameEs: 'inglés',
 	// A picture-hunt noun is learnt with "a", "an" or, when it cannot be
 	// counted or comes in the plural, "some".
@@ -76,7 +83,9 @@ const ENGLISH: Learning = {
 		huntHint: 'encuéntralo y elige a, an o some.',
 		huntFound: 'Encontrado. Ahora: ¿a, an o some?',
 		huntListen: '— solo oyes la palabra. Encuéntrala y escríbela con a, an o some.',
-		writeHere: 'Write here, in English…'
+		writeHere: 'Write here, in English…',
+		matchHint: 'une cada palabra en inglés con su significado.',
+		pairMix: 'Toca una palabra para oírla. Cuando estés listo, se mezcla la columna en inglés.'
 	}
 };
 

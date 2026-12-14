@@ -6,6 +6,8 @@ import course from '../../../assets/content/courses/en_cert_a1.json';
 import syllabus from '../../../assets/content/syllabus/en_cert_a1.json';
 import { ENGLISH_LEVELS, ENGLISH_TRY } from './englishHome';
 import { buildableFromTiles, tileBank } from '$lib/domain/tiles';
+import { warmupPairs } from '$lib/domain/pairWarmup';
+import { BOARD_SIZE, matchBoard } from '$lib/domain/flashcards';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const quizzes = course.quizzes as any[];
@@ -91,4 +93,21 @@ describe('the English course', () => {
 			}
 			if (q.type === 'suchbild') expect(q.spots.length).toBeGreaterThanOrEqual(8);
 		});
+
+	it('gives every matching game 4–9 pairs, both sides filled', () => {
+		const games = quizzes.filter((q) => q.warmup);
+		expect(games.length).toBeGreaterThanOrEqual(30);
+		for (const q of games) {
+			const pairs = warmupPairs(q);
+			expect(pairs.length, q.id).toBe(q.warmup.pairs.length);
+			expect(pairs.length, q.id).toBeGreaterThanOrEqual(4);
+			expect(pairs.length, q.id).toBeLessThanOrEqual(9);
+		}
+	});
+
+	it('finds a full matching board in every deck', () => {
+		const decks = quizzes.filter((q) => q.type === 'vocabulary');
+		expect(decks.length).toBe(6);
+		for (const d of decks) expect(matchBoard(d.cards).length, d.id).toBe(BOARD_SIZE);
+	});
 });

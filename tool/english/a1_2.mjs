@@ -44,6 +44,15 @@ export const module = {
 
 export const quizzes = [
 	fill('en_a1_2_time', "Decir la hora", {
+		match: `noon
+midnight
+half
+quarter
+early
+late
+o'clock
+a.m.
+p.m.`,
 		covers: ['en12.time'],
 		hook: "En inglés no existe «son las»: con It's puedes decir todas las horas, de la una a las doce.",
 		intro: "Para preguntar la hora dices What time is it? y contestas siempre con It's: It's seven, It's one, It's eleven thirty. No hay plural como en «son las siete», y It no se puede quitar. Puedes decir la hora con números (seven thirty) o con palabras (half past seven, a quarter to eight). En Estados Unidos se usa el reloj de 12 horas, así que añades a.m. (de la mañana) o p.m. (de la tarde y la noche). Para «a las ocho» usas at: at eight.",
@@ -93,6 +102,15 @@ Shops open at 10 a.m. It's 9:50. It's ten ____ ten. | to | after, at, in | Son l
 	}),
 
 	fill('en_a1_2_dates', "Días, meses, fechas", {
+		match: `Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+the weekend
+tomorrow`,
 		covers: ['en12.dates'],
 		hook: "En inglés, «monday» con minúscula es una falta de ortografía: días y meses siempre van con mayúscula.",
 		intro: "Los siete días y los doce meses se escriben siempre con mayúscula: Monday, March. La fecha en Estados Unidos va con el mes primero: March 5th es «el 5 de marzo». Y ojo con las cifras: 3/5 significa 5 de marzo en EE. UU., no 3 de mayo. Para el día del mes se usan números ordinales: first, second, third, fourth… y se escriben 1st, 2nd, 3rd, 4th. Con los días va on (on Monday) y con los meses va in (in July). Para preguntar: What day is it today? What's the date today?",
@@ -280,6 +298,15 @@ What is the surprise at the end? | Lola is sick | *Lola talks | Lola goes home |
 	}),
 
 	fill('en_a1_2_routine', "La rutina diaria y los adverbios de frecuencia", {
+		match: `always
+usually
+often
+sometimes
+never
+to get up
+to have breakfast
+to have dinner
+to go to bed`,
 		covers: ['en12.frequency'],
 		hook: "En español «siempre» va donde quieras. En inglés always tiene su sitio: antes del verbo, pero después de to be.",
 		intro: "Para decir cada cuánto haces algo usas los adverbios de frecuencia: always (siempre), usually (normalmente), often (a menudo), sometimes (a veces) y never (nunca). Van antes del verbo principal (I always drink coffee) y después del verbo to be (She is always late). Con never no usas don't, porque never ya es negativo. Y para la rutina aprende los verbos: get up, take a shower, have breakfast (sin the ni a), go to work, go to bed.",
@@ -389,6 +416,13 @@ Why does Ray go to bed early? | He is sick | There is no TV | *He gets up at fou
 	}),
 
 	fill('en_a1_2_object_pronouns', "Pronombres de objeto", {
+		match: `I = me
+he = him
+she = her
+it = it
+we = us
+they = them
+you = you`,
 		covers: ['en12.object-pronouns'],
 		hook: "En español «la quiero» pone el pronombre delante del verbo. En inglés va detrás: I love her.",
 		intro: "Los pronombres de sujeto (I, you, he, she, it, we, they) hacen la acción. Los pronombres de objeto (me, you, him, her, it, us, them) la reciben, y van después del verbo: She calls me, I love him, we see them. Es lo contrario del español, donde «la veo» o «nos llama» llevan el pronombre antes. También van después de una preposición: with me, for you, to them. Y en inglés no se puede omitir: «Do you like it? — Yes, I like it», nunca «Yes, I like».",
@@ -669,6 +703,15 @@ Where do you ____ to go on vacation? | want | wants, wanting, would | ¿Adónde 
 	}),
 
 	fill('en_a1_2_food', "La comida y cómo pedir", {
+		match: `menu
+the check
+tip
+dessert
+fork
+knife
+spoon
+napkin
+to go`,
 		covers: ['en12.food'],
 		hook: "En un restaurante estadounidense, el «entrée» no es la entrada: es el plato principal.",
 		intro: "En Estados Unidos hay palabras de restaurante que engañan. Entrée es el plato principal, no la entrada (que es el appetizer). Fries son las papas fritas, soda es el refresco, y the check es la cuenta. La mesera o el mesero se llama server, y se le deja un tip (propina) de entre el 15 y el 20 por ciento. Al pedir se dice I'll have the burger o I'd like…, y para llevarte la comida te preguntan: For here or to go?",
@@ -1398,6 +1441,15 @@ Don't ____ late! | be | are, is, being | ¡No llegues tarde! | Don't be + adjeti
 	}),
 
 	fill('en_a1_2_places', "Lugares de la ciudad y transporte", {
+		match: `bank
+post office
+pharmacy
+library
+gas station
+parking lot
+the subway
+sidewalk
+downtown`,
 		covers: ['en12.places'],
 		hook: "En inglés americano el metro es the subway, la acera es the sidewalk y la gasolinera es the gas station.",
 		intro: "Esta lección junta lo que necesitas para moverte por una ciudad: los lugares (the bank, the pharmacy, the library, the gas station) y los medios de transporte. Para viajar usas by + medio sin artículo: by bus, by car, by train, by plane; a pie es on foot. Con take sí hay artículo: take the bus, take the subway. Y llegar a un lugar se dice get to, go to o arrive in. Con home, work y school no se usa the: go home, go to work, go to school.",
