@@ -13,7 +13,7 @@
 
 <Seo
 	title="All courses: German A1–C2 and English for Spanish speakers"
-	description="Two free courses: German from your first Hallo to C2, explained in six languages, and English A1–A2 for Spanish speakers. No account, no ads."
+	description="Two free courses: German from your first Hallo to C2, explained in six languages, and English A1–B1 for Spanish speakers. No account, no ads."
 	path="/courses"
 	jsonLd={[
 		{

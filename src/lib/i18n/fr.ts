@@ -2720,7 +2720,7 @@ export const FR: Record<string, string> = {
 		"Language Quiz : l'allemand gratuit, carte après carte",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
 		"Un cours d'allemand pour francophones qui vivent en Allemagne ou s'apprêtent à s'y installer : des cartes de cinq minutes avec leçons, quiz et chasses à l'image, chaque phrase lue à voix haute, et un livre par niveau lié à l'appli. De A1 à C2, sans compte.",
-	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
+	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"L'histoire de Language Quiz : un cours d'allemand gratuit et accessible de A1 à C2, créé en Allemagne par une personne qui apprend l'allemand, pour celles et ceux qui ont du mal avec les cours linéaires. Sans compte, sans publicité.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"Douze livres d'allemand, un par niveau de A1.1 à C2.2 : de vrais lieux, des histoires, de vrais documents et de la pratique, 174 pages chacun. Lisez-les en ligne ou téléchargez le PDF gratuit.",

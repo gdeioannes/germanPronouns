@@ -4,7 +4,7 @@
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import { withLang } from '$lib/i18n/paths';
-	import { courseLd, websiteLd } from '$lib/seo';
+	import { absoluteUrl, courseLd, websiteLd } from '$lib/seo';
 	// The front door. One product, one language pair: English → German. The
 	// hero shows the benefits and one key visual — a learner with the course's
 	// cards swirling out of her phone — which is itself the way into the deck.
@@ -187,6 +187,16 @@
 		)
 	);
 
+	// The second course, so the home page is not read as German only.
+	const englishLd = courseLd(
+		{
+			id: ENGLISH_COURSE,
+			name: 'Curso de inglés para hispanohablantes (A1–B1)',
+			tagline: 'Inglés americano explicado en español, de A1 a B1: lecciones cortas, ejercicios con audio y un libro gratis por nivel.'
+		},
+		{ url: absoluteUrl('/es/ingles'), inLanguage: 'es' }
+	);
+
 	const faqLd = $derived(
 		({
 			'@context': 'https://schema.org',
@@ -206,7 +216,7 @@
 	path="/"
 	ogTitle={t('Language Quiz — Swipe your way to German, free')}
 	ogDescription={t('A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.')}
-	jsonLd={[websiteLd(), jsonLd, faqLd]}
+	jsonLd={[websiteLd(), jsonLd, englishLd, faqLd]}
 />
 
 <SiteNav {courseHref} />

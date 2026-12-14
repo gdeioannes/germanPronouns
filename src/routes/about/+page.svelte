@@ -17,7 +17,7 @@
 
 <Seo
 	title={t('About us: who makes Language Quiz and why')}
-	description={t('The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.')}
+	description={t('The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.')}
 	path="/about"
 	jsonLd={[
 		{
@@ -26,15 +26,26 @@
 			name: 'About Language Quiz',
 			url: absoluteUrl('/about'),
 			description:
-				'The story and mission of Language Quiz: a free, privacy-first and accessible German course from A1 to C2 that adapts to different styles of learning.',
-			about: {
-				'@type': 'Course',
-				name: 'German Course A1–C2',
-				url: absoluteUrl('/course/de_cert_a1'),
-				isAccessibleForFree: true,
-				accessibilitySummary:
-					'Aims at WCAG 2.2 AA: works with a keyboard and screen readers, has no time limits, offers text for listening exercises and reduced motion on request.'
-			},
+				'The story and mission of Language Quiz: free, privacy-first and accessible language courses (German A1–C2 and English A1–B1 for Spanish speakers) that adapt to different styles of learning.',
+			about: [
+				{
+					'@type': 'Course',
+					name: 'German Course A1–C2',
+					url: absoluteUrl('/course/de_cert_a1'),
+					teaches: 'German',
+					isAccessibleForFree: true,
+					accessibilitySummary:
+						'Aims at WCAG 2.2 AA: works with a keyboard and screen readers, has no time limits, offers text for listening exercises and reduced motion on request.'
+				},
+				{
+					'@type': 'Course',
+					name: 'Curso de inglés A1–B1 para hispanohablantes',
+					url: absoluteUrl('/es/ingles'),
+					teaches: 'English',
+					inLanguage: 'es',
+					isAccessibleForFree: true
+				}
+			],
 			hasPart: [
 				{ '@type': 'WebPageElement', name: 'How AI is used', url: absoluteUrl('/about#ai') },
 				{ '@type': 'WebPageElement', name: 'Accessibility', url: absoluteUrl('/about#accessibility') }

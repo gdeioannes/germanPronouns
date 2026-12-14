@@ -2720,7 +2720,7 @@ export const UK: Record<string, string> = {
 		"Language Quiz: гортай картки й вчи німецьку безкоштовно",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
 		"Курс німецької для україномовних, які живуть у Німеччині або переїжджають туди: п’ятихвилинні картки з уроками, вікторинами й пошуком на малюнку, кожне речення озвучене, і книжка для кожного рівня, пов’язана із застосунком. Від A1 до C2, без облікового запису.",
-	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
+	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"Історія Language Quiz: безкоштовний доступний курс німецької A1–C2 від людини, яка вчить мову в Німеччині, для тих, кому важко з лінійними курсами. Без облікового запису, без реклами.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, по 174 сторінки. Читай онлайн або завантаж безкоштовний PDF.",

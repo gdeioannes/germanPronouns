@@ -2437,7 +2437,7 @@ export const TR: Record<string, string> = {
 		"Language Quiz — Türkçe açıklamalı Almanca, ücretsiz",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
 		"Almanya’da yaşayan ya da Almanya’ya taşınan Türkçe konuşanlar için Almanca kursu: beş dakikalık kartlarla dersler ve alıştırmalar, her cümle sesli, her seviye için uygulamaya bağlı bir kitap. A1–C2, hesap gerekmez.",
-	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
+	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"Language Quiz’in hikâyesi: Almanya’da yaşayan bir öğrencinin, klasik kurslarda zorlananlar için hazırladığı ücretsiz ve erişilebilir Almanca kursu. Hesap yok, reklam yok.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"A1.1’den C2.2’ye on iki Almanca kitap, ilk dördü Türkçe açıklamalı: gerçek yerler, hikâyeler, gerçek belgeler ve alıştırmalar. Ücretsiz PDF olarak indir.",

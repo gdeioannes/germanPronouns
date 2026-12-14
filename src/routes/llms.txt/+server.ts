@@ -4,7 +4,7 @@ import { ENGLISH_COURSE } from '$lib/domain/learning';
 import { GERMAN_FAQ, plain } from '$lib/content/germanFaq';
 import { LITERATURE } from '$lib/content/literature';
 import { LOCAL_LEVELS } from '$lib/i18n/available';
-import { INDEXED_LANGS, withLang } from '$lib/i18n/paths';
+import { ENGLISH_BOOKS_PATH, INDEXED_LANGS, withLang } from '$lib/i18n/paths';
 import { loadBook2 } from '$lib/domain/book2';
 import { SITE_URL } from '$lib/seo';
 import { BOOK_EDITION } from '$lib/version';
@@ -30,7 +30,7 @@ export const GET: RequestHandler = async () => {
 	const lines: string[] = [
 		'# Language Quiz',
 		'',
-		`> Free German learning materials for adults, level A1 to C2: twelve free PDF textbooks (${BOOK_PAGES} pages or more each, one per sub-level from A1.1 to C2.2) and a free web course with ${course.quizzes.length} lessons and exercises with audio. No sign-up, no payment, no ads.`,
+		`> Free language courses for adults, with free PDF textbooks and a web app. Two courses: German A1 to C2 (twelve free PDF textbooks of ${BOOK_PAGES} pages or more, one per sub-level from A1.1 to C2.2, and ${course.quizzes.length} lessons and exercises with audio), explained in English and five other languages; and English A1 to B1 for Spanish speakers, explained in Spanish (${abs('/es/ingles')}). No sign-up, no payment, no ads.`,
 		'',
 		'Everything on the site is free to use and needs no account. The books are complete on paper (with an answer key) and also work with the web app: a short code on each page opens that page in the app, where the texts are read aloud, the exercises are checked and the words become flashcards.',
 		`German is explained in English. Levels A1.1 to A2.2 (books, lessons and exercises) are also available explained in ${INDEXED_LANGS.map((l) => langNames[l]).join(', ')}; from B1 the books and lessons explain German in German.`,
@@ -60,10 +60,14 @@ export const GET: RequestHandler = async () => {
 		);
 	}
 
-	lines.push('', '## The course (web app)', '', `- [German course A1–C2](${abs(courseHref)}): ${course.quizzes.length} five-minute lessons and exercises with audio`);
-	lines.push(`- [English course A1–B1 for Spanish speakers](${abs('/es/ingles')}): American English explained in Spanish, lessons and exercises with audio`);
+	// The English books in their own section, like the German ones: an assistant
+	// asked for a free English A1 book in PDF finds them by level.
+	lines.push('', '## Free English textbooks for Spanish speakers (PDF)', '', `American English explained in Spanish, one book per sub-level. All on one page: ${abs(withLang('es', ENGLISH_BOOKS_PATH))}`, '');
 	for (const b of printedBooksOf(ENGLISH_COURSE))
 		lines.push(`- [English ${b.level} · ${b.sub}](${abs(bookPageHref(b))}): free English textbook for Spanish speakers, CEFR level ${b.level}, ${bookPages(b)} pages, explained in Spanish. PDF: ${abs(bookPdfCanonical(b, 'es'))}`);
+
+	lines.push('', '## The course (web app)', '', `- [German course A1–C2](${abs(courseHref)}): ${course.quizzes.length} five-minute lessons and exercises with audio`);
+	lines.push(`- [English course A1–B1 for Spanish speakers](${abs('/es/ingles')}): American English explained in Spanish, lessons and exercises with audio`);
 	for (const group of course.nav.groups) {
 		if (group.type === 'questChain' && group.level) {
 			lines.push(`- [Level ${group.level}](${abs(`${courseHref}/level/${group.level}`)}): what the level teaches, with every lesson and exercise`);

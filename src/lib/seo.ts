@@ -349,7 +349,8 @@ export function websiteLd() {
 		// The other ways people type the name: it tells a search engine the
 		// brand belongs to the home page, not to whichever page says it most.
 		alternateName: ['LanguageQuiz', 'languagequiz.org'],
-		description: 'Free German course, books and exercises, A1 to C2.',
+		description:
+			'Free language courses with books and audio exercises: German A1–C2, explained in English and five other languages, and English A1–B1 for Spanish speakers.',
 		url: SITE_URL,
 		inLanguage: lang.current,
 		publisher: ORGANIZATION

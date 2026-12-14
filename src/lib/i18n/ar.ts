@@ -2718,7 +2718,7 @@ export const AR: Record<string, string> = {
 		"Language Quiz — الألمانية بشرح عربي، مجانًا",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
 		"دورة ألمانية للناطقين بالعربية في ألمانيا أو القادمين إليها: بطاقات من خمس دقائق فيها دروس وتمارين، كل جملة مسموعة، وكتاب لكل مستوى مرتبط بالتطبيق. من A1 إلى C2، بدون حساب.",
-	"The story behind Language Quiz: a free, accessible A1–C2 German course by a learner in Germany for people who struggle with linear courses. No account, no ads.":
+	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"قصة Language Quiz: دورة ألمانية مجانية وسهلة الاستخدام أعدّها متعلّم يعيش في ألمانيا لمن يجدون صعوبة في الدورات التقليدية. بدون حساب وبدون إعلانات.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"اثنا عشر كتابًا ألمانيًا من A1.1 إلى C2.2، الأربعة الأولى بشرح عربي: أماكن حقيقية وقصص ووثائق حقيقية وتمارين. حمّلها مجانًا بصيغة PDF.",
