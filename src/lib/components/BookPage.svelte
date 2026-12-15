@@ -26,6 +26,7 @@
 	import { levelTranslated } from '$lib/i18n/available';
 	import { inLangBookFront, inLangChapter } from '$lib/i18n/content.svelte';
 	import { feedback } from '$lib/state/feedback.svelte';
+	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import { ORGANIZATION, absoluteUrl, breadcrumbLd, cefrOf, titleWithSite } from '$lib/seo';
 
@@ -253,7 +254,7 @@
 			<p class="lede">{lede}</p>
 			<div class="actions">
 				<a class="primary" href={pdf} download onclick={download}>
-					<Icon name="download" size="1.05em" /> {en ? tes('Descargar el PDF') : t('Download the PDF')} · <span dir="ltr">{mb} MB</span>
+					<DownloadLabel href={pdf} {en} again>{en ? tes('Descargar el PDF') : t('Download the PDF')} · <span dir="ltr">{mb} MB</span></DownloadLabel>
 				</a>
 				<a class="app-btn" href={appHref} onclick={() => toApp('hero')}>
 					<Logo tile size="1.5em" /> {en ? tes('Prueba el capítulo 1 en la app') : t('Try chapter 1 in the app')}
@@ -366,7 +367,7 @@
 
 	<div class="again">
 		<a class="primary" href={pdf} download onclick={download}>
-			<Icon name="download" size="1.05em" /> {en ? tes('Descargar English {level} (PDF, {mb} MB)', { level, mb }) : t('Download Deutsch {level} (PDF, {mb} MB)', { level, mb })}
+			<DownloadLabel href={pdf} {en} again>{en ? tes('Descargar English {level} (PDF, {mb} MB)', { level, mb }) : t('Download Deutsch {level} (PDF, {mb} MB)', { level, mb })}</DownloadLabel>
 		</a>
 		<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
 	</div>

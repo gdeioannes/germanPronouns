@@ -19,12 +19,12 @@ describe('book questions', () => {
 		expect(mayAskBook(r, 'A1.2', NOON)).toBe(true);
 	});
 
-	it('after a close waits for another day, and stops after three', () => {
+	it('after a close waits a week, and stops after three', () => {
 		let r = afterBookClose(fresh(), 'A1.1', NOON);
-		expect(mayAskBook(r, 'A1.1', NOON + 60 * 60 * 1000)).toBe(false);
-		expect(mayAskBook(r, 'A1.1', NOON + DAY)).toBe(true);
-		for (let i = 1; i < BOOK_CLOSES_MAX; i++) r = afterBookClose(r, 'A1.1', NOON + (i + 1) * DAY);
-		expect(mayAskBook(r, 'A1.1', NOON + 30 * DAY)).toBe(false);
+		expect(mayAskBook(r, 'A1.1', NOON + DAY)).toBe(false);
+		expect(mayAskBook(r, 'A1.1', NOON + 7 * DAY)).toBe(true);
+		for (let i = 1; i < BOOK_CLOSES_MAX; i++) r = afterBookClose(r, 'A1.1', NOON + (i + 1) * 7 * DAY);
+		expect(mayAskBook(r, 'A1.1', NOON + 60 * DAY)).toBe(false);
 	});
 
 	it('never asks without a book', () => {

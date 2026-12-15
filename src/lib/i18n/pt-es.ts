@@ -74,6 +74,10 @@ export const PT_ES: Record<string, string> = {
 		"Curso de inglês grátis A1–B1 com áudio | Language Quiz",
 	"De dos maneras. Las respuestas están impresas al final del libro. O usa el código pequeño de la página: la app abre los mismos ejercicios, revisa cada respuesta y explica cada error.":
 		"De duas formas. As respostas estão impressas no fim do livro. Ou use o código pequeno da página: o app abre os mesmos exercícios, corrige cada resposta e explica cada erro.",
+	"Descargado":
+		"Baixado",
+	"descargar otra vez":
+		"baixar de novo",
 	"Descargar el PDF":
 		"Baixar o PDF",
 	"Descargar el PDF · {mb} MB":

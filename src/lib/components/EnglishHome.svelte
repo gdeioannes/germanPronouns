@@ -8,6 +8,7 @@
 	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
 	import { ENGLISH_COURSE, ENGLISH_LEVELS, ENGLISH_TRY } from '$lib/content/englishHome';
 	import { booksOf, bookCover, bookMb, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
+	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import { storage } from '$lib/services/storage';
 	import { deckLevelKey } from '$lib/domain/learning';
@@ -121,7 +122,7 @@
 					{tes('Doce capítulos, cada uno en un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. Un código en cada página abre ese capítulo en la app: revisa tus respuestas, aprende las palabras con tarjetas y escucha los textos. {n} páginas.', { n: bookPages(first) })}
 				</p>
 				<a class="primary" href={bookPdf(first, enLang())} download onclick={(e) => download(e, first.level, bookPdf(first, enLang()))}>
-					<Icon name="download" size="1.05em" /> {tes('Descargar el PDF · {mb} MB', { mb: bookMb(first, enLang()) })}
+					<DownloadLabel href={bookPdf(first, enLang())} en again>{tes('Descargar el PDF · {mb} MB', { mb: bookMb(first, enLang()) })}</DownloadLabel>
 				</a>
 				<a class="book-preview" href={read(first.level)}>{tes('Míralo por dentro primero')}</a>
 			</div>
@@ -139,7 +140,7 @@
 						<a class="shelf-title" href={bookPageHref(book, enLang())}><strong lang="en">English {book.level}</strong></a>
 						<span class="shelf-sub" lang="en">{book.sub}</span>
 						<a class="shelf-link" href={bookPdf(book, enLang())} download onclick={(e) => download(e, book.level, bookPdf(book, enLang()))}>
-							<Icon name="download" size="1em" /> PDF · {bookMb(book, enLang())} MB
+							<DownloadLabel href={bookPdf(book, enLang())} en size="1em">PDF · {bookMb(book, enLang())} MB</DownloadLabel>
 						</a>
 						<a class="shelf-link" href={read(book.level)}>{tes('Míralo por dentro')}</a>
 					</li>

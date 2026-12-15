@@ -10,7 +10,8 @@
 //               something there (`moment(level)`), once per book.
 // And the menu's Feedback link opens the panel any time (`openFromMenu()`).
 //
-// Every PDF button goes through `beforeDownload()`. The FIRST download in
+// Every PDF button goes through `beforeDownload()` (a PDF downloaded here
+// before just downloads again, with no panel). The FIRST download in
 // this browser opens the download panel instead of downloading at once —
 // "Who is this book for?" and a "Start the download" button; one tap on an
 // answer starts the download too, answering is never required (owner's call,
@@ -52,10 +53,11 @@ import {
 } from '$lib/domain/bookAsk';
 import { companionFor, isEnglishDownload, nextPromo, type Companion, type Promo } from '$lib/domain/downloadPromo';
 import { enHref } from '$lib/i18n/tes';
+import { tipShownThisVisit } from './sideTip.svelte';
 
 const SITE_KEY = 'feedback_ask';
 const BOOK_KEY = 'feedback_books';
-/** { asked: the audience question was shown, promo: the card shown last }. */
+/** { asked: the audience question was shown, promo: the card shown last, files: the PDFs started }. */
 const DL_KEY = 'feedback_dl';
 const TICK_MS = 15_000;
 /** Use counts only with a tap, key or scroll within this long. */
@@ -87,13 +89,19 @@ const writeBooks = (r: BookRecord) => writeRaw(BOOK_KEY, r);
 interface DlRecord {
 	asked: boolean;
 	promo: number;
+	/** Addresses of the PDFs started here, edition included: a new printing counts as not downloaded. */
+	files: string[];
 }
 function readDl(): DlRecord {
 	try {
 		const r = JSON.parse(readRaw(DL_KEY) ?? '{}') as Partial<DlRecord>;
-		return { asked: r.asked === true, promo: typeof r.promo === 'number' ? r.promo : -1 };
+		return {
+			asked: r.asked === true,
+			promo: typeof r.promo === 'number' ? r.promo : -1,
+			files: Array.isArray(r.files) ? r.files.filter((f) => typeof f === 'string') : []
+		};
 	} catch {
-		return { asked: false, promo: -1 };
+		return { asked: false, promo: -1, files: [] };
 	}
 }
 const writeDl = (r: DlRecord) => writeRaw(DL_KEY, r);
@@ -139,6 +147,8 @@ class FeedbackStore {
 	dlCompanion = $state<Companion | null>(null);
 	/** The download started without an answer: the panel says so. */
 	dlStarted = $state(false);
+	/** The PDFs started in this browser (their addresses): their buttons say "Downloaded". */
+	private files = $state<string[]>([]);
 	/** The reader answered "Who is it for?" (the download started with it). */
 	dlAnswered = $state(false);
 	/** After "My class": the panel shows the optional school line. */
@@ -161,6 +171,8 @@ class FeedbackStore {
 	start(): void {
 		if (!browser || this.started) return;
 		this.started = true;
+		// Read after mounting, so the page matches the prerendered one first.
+		this.files = readDl().files;
 		const mark = (e: Event) => {
 			if (e.isTrusted) this.lastActive = Date.now();
 		};
@@ -175,6 +187,21 @@ class FeedbackStore {
 			if (r.activeMs > 60 * 60 * 1000) return;
 			writeSite({ ...r, activeMs: r.activeMs + TICK_MS });
 		}, TICK_MS);
+	}
+
+	/** Was this very PDF (book, language and edition) started in this browser? */
+	hasDownloaded(href: string): boolean {
+		return this.files.includes(href);
+	}
+
+	/** The PDF really started (not just the panel opened): remember it. */
+	private markDownloaded(): void {
+		const href = this.dl?.href;
+		if (!href) return;
+		const rec = readDl();
+		const files = rec.files.includes(href) ? rec.files : [...rec.files, href];
+		writeDl({ ...rec, files });
+		this.files = files;
 	}
 
 	/** Whether this build can ask at all. */
@@ -203,7 +230,8 @@ class FeedbackStore {
 	 * the site question, if the rules allow. At most one per page load.
 	 */
 	moment(level = ''): void {
-		if (!this.mayShowCard || this.askedThisLoad) return;
+		// One ask per visit in that corner: not after a tip (state/sideTip).
+		if (!this.mayShowCard || this.askedThisLoad || tipShownThisVisit()) return;
 		const now = Date.now();
 		let kind: CardKind | null = null;
 		if (this.code && level && mayAskBook(readBooks(), level, now)) kind = 'book';
@@ -227,10 +255,18 @@ class FeedbackStore {
 	 */
 	beforeDownload(event: MouseEvent, info: DownloadInfo): void {
 		if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-		const rec = readDl();
+		const before = readDl();
+		// After the first book the link downloads by itself.
+		const direct = before.asked || !this.available;
+		// This very PDF again: it just downloads, with no panel a second time.
+		// (Dec 2026: a fifth of the panels were for a book whose panel the
+		// reader had already seen that day; the button says "Downloaded".)
+		if (direct && before.files.includes(info.href)) return;
 		this.card = false;
 		this.panel = false;
 		this.dl = info;
+		if (direct) this.markDownloaded();
+		const rec = readDl();
 		const companion = companionFor(info.book);
 		// An English chapter lives in the reader's English-course language (/es or /pt).
 		this.dlCompanion = companion?.english ? { ...companion, href: enHref(companion.href) } : companion;
@@ -289,6 +325,7 @@ class FeedbackStore {
 		document.body.append(a);
 		a.click();
 		a.remove();
+		this.markDownloaded();
 	}
 
 	/**
@@ -296,6 +333,7 @@ class FeedbackStore {
 	 * The panel stays to say so, with the book's chapter in the app.
 	 */
 	skippedQuestion(): void {
+		this.markDownloaded();
 		const book = this.dl?.book ?? '';
 		// Once per book per visit: phone readers tap the link several times.
 		trackOnce('book_audience_skipped', { book }, book);

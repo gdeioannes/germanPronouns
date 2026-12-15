@@ -7,13 +7,15 @@
 //     time with the page in front of the learner and a tap, key or scroll in
 //     the last minute), and only at a good moment — a run just finished well;
 //   - a star tap (any rating) → quiet for a week;
-//   - the × → gone until the next calendar day;
+//   - the × → quiet for a week too (until Dec 2026: the next day; the card
+//     was closed 162 times against 44 ratings in two weeks);
 //   - three × in a row with no rating between → quiet for 30 days, so a
-//     learner who keeps saying no is not asked every single day;
+//     learner who keeps saying no is not asked every single week;
 //   - at most once per page load.
 
 export const ACTIVE_NEEDED_MS = 5 * 60 * 1000;
 export const AFTER_RATING_MS = 7 * 24 * 60 * 60 * 1000;
+export const AFTER_CLOSE_MS = 7 * 24 * 60 * 60 * 1000;
 export const CLOSES_BEFORE_PAUSE = 3;
 export const PAUSE_MS = 30 * 24 * 60 * 60 * 1000;
 /** A rating at or under this opens "what could be better?". */
@@ -52,18 +54,12 @@ export function parseRecord(raw: string | null): AskRecord {
 	}
 }
 
-/** The local calendar day of an epoch ms, as "YYYY-MM-DD". */
-function day(ms: number): string {
-	const d = new Date(ms);
-	return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-}
-
 /** Whether the card may show now. */
 export function mayAsk(r: AskRecord, now: number): boolean {
 	if (r.activeMs < ACTIVE_NEEDED_MS) return false;
 	if (r.pausedUntil && now < r.pausedUntil) return false;
 	if (r.ratedAt && now - r.ratedAt < AFTER_RATING_MS) return false;
-	if (r.closedAt && day(r.closedAt) === day(now)) return false;
+	if (r.closedAt && now - r.closedAt < AFTER_CLOSE_MS) return false;
 	return true;
 }
 
@@ -72,7 +68,7 @@ export function afterRating(r: AskRecord, now: number): AskRecord {
 	return { ...r, ratedAt: now, closeStreak: 0, pausedUntil: 0 };
 }
 
-/** The × was tapped: tomorrow again, or a 30-day pause after the third in a row. */
+/** The × was tapped: again in a week, or a 30-day pause after the third in a row. */
 export function afterClose(r: AskRecord, now: number): AskRecord {
 	const streak = r.closeStreak + 1;
 	if (streak >= CLOSES_BEFORE_PAUSE) {

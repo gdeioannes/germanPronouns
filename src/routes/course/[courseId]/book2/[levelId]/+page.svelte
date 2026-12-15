@@ -587,7 +587,11 @@
 						feedback.beforeDownload(e, { href: pdfHref, book: englishBook ? `English ${data.book.level}` : data.book.level });
 					}}
 				>
-					<Icon name="download" size="1em" /> <span class="lbl">{t('Download the PDF')}</span>
+					{#if feedback.hasDownloaded(pdfHref)}
+						<Icon name="check" size="1em" /> <span class="lbl">{t('Downloaded')}</span>
+					{:else}
+						<Icon name="download" size="1em" /> <span class="lbl">{t('Download the PDF')}</span>
+					{/if}
 				</a>
 			{/if}
 		</div>

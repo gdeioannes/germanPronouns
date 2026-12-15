@@ -32,6 +32,7 @@
 	import { explainsAllLevels } from '$lib/i18n/content.svelte';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { SettingsKeys } from '$lib/domain/keys';
+	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import WortArcade from '$lib/components/WortArcade.svelte';
 	import InstaCard from '$lib/components/InstaCard.svelte';
@@ -329,7 +330,7 @@
 			<!-- Turkish: the Turkish edition once it is printed; until then no download. -->
 			{#if pdfOffered(firstBook, lang.current)}
 				<a class="primary" href={bookPdf(firstBook, lang.current)} download onclick={(e) => { trackBookDownload('A1.1', 'home'); feedback.beforeDownload(e, { href: bookPdf(firstBook, lang.current), book: 'A1.1' }); }}>
-					<Icon name="download" size="1.05em" /> {t('Download the PDF · {mb} MB', { mb: bookMb(firstBook, lang.current) })}
+					<DownloadLabel href={bookPdf(firstBook, lang.current)} again>{t('Download the PDF · {mb} MB', { mb: bookMb(firstBook, lang.current) })}</DownloadLabel>
 				</a>
 			{/if}
 			<a class="book-preview" href="/course/{data.card.id}/book2/A1.1">{t('Look inside first')}</a>
@@ -355,7 +356,7 @@
 					{#if lang.limited && !levelTranslated(book.level)}<span class="shelf-sub">{t('Explained in German')}</span>{/if}
 					{#if pdfOffered(book, lang.current)}
 						<a class="shelf-link" href={bookPdf(book, lang.current)} download onclick={(e) => { trackBookDownload(book.level, 'home'); feedback.beforeDownload(e, { href: bookPdf(book, lang.current), book: book.level }); }}>
-							<Icon name="download" size="1em" /> PDF · {bookMb(book, lang.current)} MB
+							<DownloadLabel href={bookPdf(book, lang.current)} size="1em">PDF · {bookMb(book, lang.current)} MB</DownloadLabel>
 						</a>
 					{/if}
 					<a class="shelf-link" href="/course/{data.card.id}/book2/{book.level}">{t('Look inside')}</a>

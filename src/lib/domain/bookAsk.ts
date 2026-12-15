@@ -7,12 +7,13 @@
 //   "How is the book going?" on a visit that came from a printed book's
 //                            code, after the reader did something there —
 //                            once per book: a rating ends it; a close waits
-//                            for another day; three closes end it too.
+//                            a week; three closes end it too.
 
 export const AUDIENCES = ['me', 'class', 'child', 'other'] as const;
 export type Audience = (typeof AUDIENCES)[number];
 
 export const BOOK_CLOSES_MAX = 3;
+export const BOOK_AFTER_CLOSE_MS = 7 * 24 * 60 * 60 * 1000;
 
 export interface BookRecord {
 	/** Per book level ("A1.1"): epoch ms it was rated, or 0. */
@@ -49,18 +50,13 @@ export function parseBookRecord(raw: string | null): BookRecord {
 	}
 }
 
-const day = (ms: number) => {
-	const d = new Date(ms);
-	return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
-};
-
 /** Whether "How is the book going?" may ask about `book` now. */
 export function mayAskBook(r: BookRecord, book: string, now: number): boolean {
 	if (!book) return false;
 	if (r.rated[book]) return false;
 	if ((r.closes[book] ?? 0) >= BOOK_CLOSES_MAX) return false;
 	const closed = r.closedAt[book];
-	if (closed && day(closed) === day(now)) return false;
+	if (closed && now - closed < BOOK_AFTER_CLOSE_MS) return false;
 	return true;
 }
 

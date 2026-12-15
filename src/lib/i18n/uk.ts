@@ -2181,6 +2181,10 @@ export const UK: Record<string, string> = {
 		"Розділів: {n}",
 	"Print":
 		"Друкувати",
+	"Downloaded":
+		"Завантажено",
+	"download again":
+		"завантажити ще раз",
 	"Download the PDF":
 		"Завантажити PDF",
 	"Chapter":

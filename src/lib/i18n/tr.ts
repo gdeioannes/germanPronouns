@@ -1889,6 +1889,10 @@ export const TR: Record<string, string> = {
 		"{n} bölüm",
 	"Print":
 		"Yazdır",
+	"Downloaded":
+		"İndirildi",
+	"download again":
+		"tekrar indir",
 	"Download the PDF":
 		"PDF’i indir",
 	"Chapter":

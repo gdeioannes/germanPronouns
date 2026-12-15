@@ -28,7 +28,6 @@
 	import SideTip from '$lib/components/SideTip.svelte';
 	import PinButton from '$lib/components/PinButton.svelte';
 	import { dismissTip, noteFinishedRun, sideTip } from '$lib/state/sideTip.svelte';
-	import { INSTAGRAM, INSTAGRAM_HANDLE, latestPost, type InstaPost } from '$lib/domain/instagram';
 	import { account } from '$lib/state/account.svelte';
 	import { openSignIn } from '$lib/state/signin.svelte';
 	import { offlineSupported, savedLevels } from '$lib/offline/saveLevel';
@@ -56,7 +55,7 @@
 	import { SettingsKeys } from '$lib/domain/keys';
 	import { celebrate, celebrateMedal } from '$lib/motion/fx.svelte';
 	import { scoreMedal, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
-	import type { ClimbOffer } from '$lib/state/ladderRun.svelte';
+	import { playedStep, type ClimbOffer } from '$lib/state/ladderRun.svelte';
 	import RibbonBadge from '$lib/components/RibbonBadge.svelte';
 	import { learning as taughtLanguage, progressCourse } from '$lib/domain/learning';
 	import { markGoodRun } from '$lib/domain/surprise';
@@ -585,8 +584,11 @@
 		// score, for the kinds that have one), how long it took on screen, and
 		// how much of the lesson was read first.
 		const v = visitNow();
+		const step = playedStep(quiz.storageKeyPrefix);
 		const run = {
 			passed,
+			// Which medal's step was played, for a drill with a medal ladder.
+			...(step ? { step } : {}),
 			seconds: visitSeconds(v),
 			// The last question has no successor to count it.
 			answered: v.answered + (v.lastQuestion ? 1 : 0),
@@ -607,8 +609,7 @@
 		// It waits past the star card's own delay, and gives way if that card
 		// came up.
 		// The one-time asks (state/sideTip): sign in from the 2nd finished
-		// exercise, save the level offline from the 3rd, the weekly email from
-		// the 5th; one per finish.
+		// exercise, save the level offline from the 3rd; one per finish.
 		const doneId = quiz.id;
 		setTimeout(() => {
 			if (!finished || quiz.id !== doneId) return;
@@ -616,15 +617,10 @@
 			void noteFinishedRun(progress.questCount, feedback.card, {
 				// Signing in is English-only (AccountCard), like the strip under the deck.
 				canSignIn: account.available && !account.signedIn && !lang.limited,
-				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level],
-				// The post is a bit of German: the German course only.
-				instaReady: taughtLanguage(course.id).code === 'de' && !!(instaPost = latestPost())
+				offlineReady: async () => !!level && offlineSupported() && !(await savedLevels())[level]
 			});
 		}, 3000);
 	}
-
-	/** Today's Instagram post, for its one-time tip (picked when the tip may come up). */
-	let instaPost = $state<InstaPost | null>(null);
 
 	/** The level a "save offline" tip offers: this exercise's book level. */
 	const offlineLevel = $derived(bookPlace?.level ?? quiz.level ?? '');
@@ -1070,17 +1066,6 @@
 	</main>
 </div>
 
-<!-- Once, after the fifth finished exercise: there is a weekly email. -->
-<SideTip
-	open={sideTip.id === 'newsletter'}
-	title={t("What's new, once a week")}
-	text={t('New lessons, new texts and new book editions in one short email a week. Free, and one click to stop.') + (lang.limited ? ' ' + t('The newsletter is always in English.') : '')}
-	actionLabel={t('Get the email')}
-	actionHref="/newsletter?from=results"
-	dismissLabel={t('Not now')}
-	ondismiss={(acted) => dismissTip(acted)}
-/>
-
 <!-- Once, from the 2nd finished exercise: keep the progress safe.
      English only, like the sign-in form it opens. -->
 <SideTip
@@ -1103,23 +1088,6 @@
 	actionHref={`/course/${course.id}/level/${offlineLevel}#offline`}
 	dismissLabel={t('Not now')}
 	ondismiss={(acted) => dismissTip(acted)}
-/>
-
-<!-- Once, from the 4th finished exercise: today's Instagram post, a reason
-     to come back tomorrow. -->
-<SideTip
-	open={sideTip.id === 'instagram' && !!instaPost}
-	title={t('Learn something fun every day')}
-	text={(instaPost?.word ? `${instaPost.word}: ${instaPost.text} ` : '') + t('One funny bit of German a day, and the news when something new lands here.')}
-	image={instaPost?.image}
-	actionLabel={t('Follow {handle}', { handle: INSTAGRAM_HANDLE })}
-	actionHref={INSTAGRAM}
-	external
-	dismissLabel={t('Not now')}
-	ondismiss={(acted) => {
-		if (acted) track('instagram_open', { where: 'tip', slug: instaPost?.slug ?? '' });
-		void dismissTip(acted);
-	}}
 />
 
 {#if finished && !doneDismissed}

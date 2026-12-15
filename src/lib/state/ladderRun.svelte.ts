@@ -79,6 +79,16 @@ function savedRun(value: unknown): StepRun {
 /** The step each quiz was last played on, this visit — so "Try again" keeps it. */
 const lastStep = new Map<string, number>();
 
+/**
+ * The medal step a drill was last played on this visit, or null for one with
+ * no ladder. For the statistics: it tells climbing (silver after bronze) from
+ * doing the same step over.
+ */
+export function playedStep(prefix: string): RibbonTier | null {
+	const step = lastStep.get(prefix);
+	return step === undefined ? null : (LADDER_TIERS[step] ?? null);
+}
+
 export class LadderRun {
 	record = $state<LadderRecord>(emptyLadder());
 	step = $state(0);

@@ -5,6 +5,7 @@ import {
 	EMPTY_RECORD,
 	PAUSE_MS,
 	afterClose,
+	AFTER_CLOSE_MS,
 	afterRating,
 	mayAsk,
 	parseRecord,
@@ -28,18 +29,19 @@ describe('feedback ask rules', () => {
 		expect(mayAsk(r, NOON + AFTER_RATING_MS)).toBe(true);
 	});
 
-	it('asks again the next day after a close, not the same day', () => {
+	it('asks again a week after a close, not sooner', () => {
 		const r = afterClose(ready, NOON);
-		expect(mayAsk(r, NOON + 11 * 60 * 60 * 1000)).toBe(false);
-		expect(mayAsk(r, NOON + DAY)).toBe(true);
+		expect(mayAsk(r, NOON + DAY)).toBe(false);
+		expect(mayAsk(r, NOON + AFTER_CLOSE_MS - 1)).toBe(false);
+		expect(mayAsk(r, NOON + AFTER_CLOSE_MS)).toBe(true);
 	});
 
 	it('pauses 30 days after three closes in a row', () => {
 		let r = afterClose(ready, NOON);
-		r = afterClose(r, NOON + DAY);
-		r = afterClose(r, NOON + 2 * DAY);
-		expect(mayAsk(r, NOON + 3 * DAY)).toBe(false);
-		expect(mayAsk(r, NOON + 2 * DAY + PAUSE_MS)).toBe(true);
+		r = afterClose(r, NOON + 7 * DAY);
+		r = afterClose(r, NOON + 14 * DAY);
+		expect(mayAsk(r, NOON + 21 * DAY)).toBe(false);
+		expect(mayAsk(r, NOON + 14 * DAY + PAUSE_MS)).toBe(true);
 		expect(r.closeStreak).toBe(0);
 	});
 

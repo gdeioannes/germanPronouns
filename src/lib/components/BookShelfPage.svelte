@@ -24,6 +24,7 @@
 	import { enLang, enHref, tes } from '$lib/i18n/tes';
 	import { levelTranslated } from '$lib/i18n/available';
 	import { PREFIX_LANGS, withLang } from '$lib/i18n/paths';
+	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { trackBookDownload } from '$lib/services/analytics';
 	import { absoluteUrl, bookShelfLd, breadcrumbLd } from '$lib/seo';
 	import { page } from '$app/state';
@@ -154,7 +155,7 @@
 									feedback.beforeDownload(e, { href: bookPdf(book, en ? enLang() : lang.current), book: en ? `English ${book.level}` : book.level });
 								}}
 							>
-								<Icon name="download" size="1.05em" /> PDF · {bookMb(book, en ? enLang() : lang.current)} MB
+								<DownloadLabel href={bookPdf(book, en ? enLang() : lang.current)} {en}>PDF · {bookMb(book, en ? enLang() : lang.current)} MB</DownloadLabel>
 							</a>
 						{/if}
 						<a class="secondary" href={bookPageHref(book, enLang())}>{en ? tes('Qué hay dentro') : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>

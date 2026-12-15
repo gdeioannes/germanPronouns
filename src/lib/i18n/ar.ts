@@ -1985,6 +1985,10 @@ export const AR: Record<string, string> = {
 		"{n} فصول",
 	"Print":
 		"اطبع",
+	"Downloaded":
+		"تم التنزيل",
+	"download again":
+		"نزّله مرة أخرى",
 	"Download the PDF":
 		"نزّل ملف PDF",
 	"Chapter {n} of {count}":

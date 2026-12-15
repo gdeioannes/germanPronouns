@@ -2183,6 +2183,10 @@ export const PT: Record<string, string> = {
 		"{n} capítulos",
 	"Print":
 		"Imprimir",
+	"Downloaded":
+		"Baixado",
+	"download again":
+		"baixar de novo",
 	"Download the PDF":
 		"Baixar o PDF",
 	"Chapter":
