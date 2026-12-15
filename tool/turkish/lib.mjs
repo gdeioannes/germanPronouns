@@ -34,7 +34,7 @@ export const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
  */
 export const join = (path, k) => (/[.[\]"]/.test(k) ? `${path}[${JSON.stringify(k)}]` : path ? `${path}.${k}` : k);
 
-function* leaves(o, path = '', key = '') {
+export function* leaves(o, path = '', key = '') {
 	if (typeof o === 'string') yield [path, o, key];
 	else if (Array.isArray(o)) for (let i = 0; i < o.length; i++) yield* leaves(o[i], `${path}[${i}]`, key);
 	else if (o && typeof o === 'object')
@@ -82,7 +82,7 @@ function wanted(key, s) {
  * once one option (or its question) is picked up, every option and the answer
  * go along, so the translator sees and translates the set together.
  */
-function completeChoices(o, out, path = '') {
+export function completeChoices(o, out, path = '') {
 	if (Array.isArray(o)) return o.forEach((v, i) => completeChoices(v, out, `${path}[${i}]`));
 	if (!o || typeof o !== 'object') return;
 	const at = (k) => join(path, k);
@@ -103,7 +103,7 @@ function completeChoices(o, out, path = '') {
  * whole ("my", "her", "our" have no stop-word of their own); and once one
  * head cell is picked, every head cell goes, so the translator sees the set.
  */
-function completeTables(o, out, path = '') {
+export function completeTables(o, out, path = '') {
 	if (Array.isArray(o)) return o.forEach((v, i) => completeTables(v, out, `${path}[${i}]`));
 	if (!o || typeof o !== 'object') return;
 	const at = (k) => join(path, k);
@@ -132,7 +132,7 @@ function completeTables(o, out, path = '') {
  * string `head` cells ("first", "past form") and a block's `title`
  * ("In order", "Who first?"). German ones come back unchanged.
  */
-function completeBookBlocks(o, out, path = '') {
+export function completeBookBlocks(o, out, path = '') {
 	if (Array.isArray(o)) return o.forEach((v, i) => completeBookBlocks(v, out, `${path}[${i}]`));
 	if (!o || typeof o !== 'object') return;
 	const at = (k) => join(path, k);

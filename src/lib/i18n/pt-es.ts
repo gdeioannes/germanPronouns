@@ -20,6 +20,8 @@ export const PT_ES: Record<string, string> = {
 		"Aberto a todos.",
 	"Actualizado el {date} · libros: {edition}":
 		"Atualizado em {date} · livros: {edition}",
+	"{n}.ª edición, {date}":
+		"{n}ª edição, {date}",
 	"Antes de descargar":
 		"Antes de baixar",
 	"Aprende inglés en voz alta y a tu ritmo.":
@@ -57,7 +59,7 @@ export const PT_ES: Record<string, string> = {
 	"Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.":
 		"Quatro erros que quase todo mundo comete. Toque a frase que você acha que está certa.",
 	"Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.":
-		"Quatro livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Por enquanto, em espanhol.",
+		"Quatro livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Todos explicados em português.",
 	"Cuenta":
 		"Conta",
 	"Cuenta la historia: adónde fuiste, qué pasó y cómo era todo antes.":
@@ -193,7 +195,7 @@ export const PT_ES: Record<string, string> = {
 	"Libros de inglés gratis (PDF) para hispanohablantes | Language Quiz":
 		"Livros de inglês grátis (PDF) | Language Quiz",
 	"Libros de inglés gratis en PDF para hispanohablantes: lugares reales de Estados Unidos, historias, documentos de verdad y práctica, explicado en español. Léelos en línea o descárgalos, sin registro.":
-		"Livros de inglês grátis em PDF: lugares reais dos Estados Unidos, histórias, documentos de verdade e prática, por enquanto explicados em espanhol. Leia on-line ou baixe, sem cadastro.",
+		"Livros de inglês grátis em PDF: lugares reais dos Estados Unidos, histórias, documentos de verdade e prática, explicados em português. Leia on-line ou baixe, sem cadastro.",
 	"Libros de inglés gratis, A1 y A2":
 		"Livros de inglês grátis, A1 e A2",
 	"Lo que el español te hace decir":
@@ -229,7 +231,7 @@ export const PT_ES: Record<string, string> = {
 	"Novedades del curso de inglés | Language Quiz":
 		"Novidades do curso de inglês | Language Quiz",
 	"Nuevo · el libro · PDF gratis":
-		"Novo · o livro · PDF grátis, por enquanto em espanhol",
+		"Novo · o livro · PDF grátis",
 	"Otros libros":
 		"Outros livros",
 	"Palabras":
@@ -297,7 +299,7 @@ export const PT_ES: Record<string, string> = {
 	"Un libro para cada nivel.":
 		"Um livro para cada nível.",
 	"Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas cada uno.":
-		"Um livro por nível. Cada um tem doze capítulos, cada capítulo um lugar real dos Estados Unidos: primeiro as palavras, uma foto, uma história, duas regras, um documento de verdade e a prática. O áudio está a um código QR de distância. Tudo grátis, {n} páginas cada um. Por enquanto, os livros são explicados em espanhol.",
+		"Um livro por nível. Cada um tem doze capítulos, cada capítulo um lugar real dos Estados Unidos: primeiro as palavras, uma foto, uma história, duas regras, um documento de verdade e a prática. O áudio está a um código QR de distância. Tudo grátis, {n} páginas cada um, explicados em português.",
 	"Un muelle de madera con una canoa en un lago de Minnesota":
 		"Um píer de madeira com uma canoa em um lago de Minnesota",
 	"Un pueblo de Oregón que se llama «aburrido», y sus dos pueblos hermanos.":
@@ -339,5 +341,11 @@ export const PT_ES: Record<string, string> = {
 	"¿Ya sabes algo de inglés?":
 		"Já sabe um pouco de inglês?",
 	"¿{name} es de verdad gratis?":
-		"{name} é grátis mesmo?"
+		"{name} é grátis mesmo?",
+	"{name}: un libro de inglés gratis de {pages} páginas (PDF) para el nivel {level}, explicado en portugués. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.":
+		"{name}: um livro de inglês grátis de {pages} páginas (PDF) para o nível {level}, explicado em português. Doze capítulos, cada um em um lugar real dos Estados Unidos, com histórias, gramática, áudio e exercícios. Sem cadastro.",
+	"Para adultos que hablan portugués y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en portugués de Brasil. El inglés es el de Estados Unidos.":
+		"Para adultos que falam português e aprendem inglês no nível {level} ({cefr} na escala europeia QECR), {badge}. Todas as explicações estão em português do Brasil, com os erros típicos de quem fala português. O inglês é o dos Estados Unidos.",
+	"portugués":
+		"português",
 };

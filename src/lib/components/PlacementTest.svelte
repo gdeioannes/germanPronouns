@@ -89,14 +89,15 @@
 	/** A key the course keeps for itself: the German course keeps its plain keys. */
 	const key = (base: string) => courseKey(base, data.courseId);
 	// In a second language the German test still places from A1 to C2: A1–A2
-	// items come through each level's overlay, B1–C2 items as they are. Other
-	// courses have no overlays: their items are what they teach.
+	// items come through each level's overlay, B1–C2 items as they are. The
+	// English course's items come through its overlays too (Portuguese), so
+	// the translation under each sentence is in the reader's language.
 	const levels = $derived(data.bank.levels);
 	const wordLevels = $derived(bankLevels(data.words));
 	const perLevel = <T,>(rec: Record<string, T>) =>
-		Object.fromEntries(Object.entries(rec).map(([l, v]) => [l, inLang(v, l)])) as Record<string, T>;
+		Object.fromEntries(Object.entries(rec).map(([l, v]) => [l, inLang(v, l, data.courseId)])) as Record<string, T>;
 	const bank = $derived(
-		lang.limited && code === 'de'
+		lang.limited
 			? { ...data.bank, grammar: perLevel(data.bank.grammar), reading: perLevel(data.bank.reading), listening: perLevel(data.bank.listening) }
 			: data.bank
 	);

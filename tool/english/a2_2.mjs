@@ -470,7 +470,7 @@ My ____ hurt. I need to see a dentist. (plural) | teeth | tooths, tooth, toothes
 a cough = tos
 a fever = fiebre
 the flu = la gripe
-the flu = la gripe
+a cold = resfriado
 a prescription = receta médica
 a chest = pecho
 cough syrup = jarabe para la tos

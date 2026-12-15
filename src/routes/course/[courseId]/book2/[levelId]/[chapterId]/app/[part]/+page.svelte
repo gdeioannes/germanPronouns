@@ -51,7 +51,7 @@
 	const part = $derived(page.state.bookPart ?? data.part);
 	const quizzes = $derived(data.lists[part] ?? []);
 	// In Turkish, Arabic or Ukrainian the for / note lines come through the level's overlay.
-	const local = $derived(inLangChapter({ id: data.chapter.id, appQuizzes: data.appQuizzes }, data.level).appQuizzes);
+	const local = $derived(inLangChapter({ id: data.chapter.id, appQuizzes: data.appQuizzes }, data.level, data.courseId).appQuizzes);
 	/** "19 sentences", "6 Fragen": the size in the page's language. */
 	function sizeOf(q: (typeof quizzes)[number]): string | null {
 		if (!q.size) return null;

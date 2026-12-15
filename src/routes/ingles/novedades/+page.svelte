@@ -22,6 +22,12 @@
 			? new Intl.DateTimeFormat(enLang(), { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${entries[0].date}T00:00:00`))
 			: ''
 	);
+	/** The books' edition in the reader's language ("1.ª edición, diciembre de 2026" / "1ª edição, dezembro de 2026"). */
+	const editionLine = $derived.by(() => {
+		const ed = levelEdition('A1.1', ENGLISH_COURSE);
+		const month = new Intl.DateTimeFormat(enLang(), { month: 'long', year: 'numeric' }).format(new Date(`${ed.date}T00:00:00`));
+		return tes('{n}.ª edición, {date}', { n: ed.n, date: month });
+	});
 </script>
 
 <Seo
@@ -63,7 +69,7 @@
 <main class="page">
 	<a class="back-link" href={enHref(ENGLISH_HOME)}><Icon name="arrowLeft" size="1em" /> {tes('Curso de inglés')}</a>
 	<h1>{tes('Novedades')}</h1>
-	<p class="version">{tes('Actualizado el {date} · libros: {edition}', { date: updated, edition: levelEdition('A1.1', ENGLISH_COURSE).label })}</p>
+	<p class="version">{tes('Actualizado el {date} · libros: {edition}', { date: updated, edition: editionLine })}</p>
 	<p class="lede">
 		{tes('Todo lo que ha cambiado en el curso de inglés, lo más reciente primero: contenido nuevo, correcciones y nuevas ediciones de los libros.')}
 	</p>

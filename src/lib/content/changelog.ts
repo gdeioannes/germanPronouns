@@ -78,6 +78,25 @@ export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-15",
     course: "en_cert_a1",
+    title: "El curso, también explicado en portugués",
+    items: [
+      "El curso de inglés ahora también se explica en portugués de Brasil, en languagequiz.org/pt/ingles: los seis niveles de A1.1 a B1.2, cada ejercicio y los libros en PDF. La versión en español no cambia.",
+      "Al traducirlo encontramos errores pequeños en el español y los corregimos: 14 en A1 y A2 (por ejemplo, «Cuatro números» donde eran cinco) y 2 en B1.2 (una cifra con punto en vez de coma y una frase repetida).",
+    ],
+    pt: {
+      title: "O curso de inglês, agora explicado em português",
+      items: [
+        "Todo o curso de inglês agora é explicado em português do Brasil: os seis níveis, de A1.1 a B1.2, os 265 exercícios e a prova de nível.",
+        "Os livros também: um PDF grátis por nível, com as mesmas páginas da edição em espanhol, as explicações e as instruções em português.",
+        "Feito para quem fala português: as comparações com a nossa língua são verdadeiras para o português (o exercício de falsos amigos agora avisa que assistir é to watch e atender é to answer), e a prova de nível mostra as traduções em português.",
+        "Como foi feito: com IA (Claude Opus 5.5). Cada nível foi traduzido por um agente e revisado por outro; nenhuma pessoa leu tudo ainda.",
+      ],
+      banner: { title: "Novo: o curso em português", text: "Todo o curso de inglês, de A1 a B1, e os livros agora são explicados em português." },
+    },
+  },
+  {
+    date: "2026-12-15",
+    course: "en_cert_a1",
     title: "Los códigos de los libros abren la app otra vez",
     items: [
       "Si escaneabas el código de una página del libro y elegías «App», salía «página no encontrada». Pasaba en todas las páginas de los cuatro libros, de A1.1 a A2.2. Ya está arreglado: «App» abre los ejercicios de esa página.",

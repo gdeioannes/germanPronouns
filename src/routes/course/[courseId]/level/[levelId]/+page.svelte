@@ -18,12 +18,12 @@
 	import { onMount } from 'svelte';
 	import { progress } from '$lib/state/progress.svelte';
 	import type { PageData } from './$types';
-	import { inLang } from '$lib/i18n/content.svelte';
+	import { inFrame, inLang } from '$lib/i18n/content.svelte';
 	import { learning } from '$lib/domain/learning';
 	import { BOOKS, bookPageHref, printedBooksOf } from '$lib/content/books';
 
 	let { data }: { data: PageData } = $props();
-	const { course, level, title, quizzes, previous, next } = $derived(data);
+	const { course, level, title, quizzes, previous, next } = $derived(inFrame(data, data.course.id));
 	const taught = $derived(learning(course.id).name);
 	const levelBook = $derived(taught === 'German' ? BOOKS.find((b) => b.level === level) : printedBooksOf(course.id).find((b) => b.level === level));
 	// The syllabus card through the level's Turkish overlay (text map).

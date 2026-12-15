@@ -165,8 +165,8 @@
 	/** The cities the chapters visit, in a fixed order, for the front's route line (the course's list, W.cities). */
 	const coverCities = $derived(W.cities.filter((city) => book.chapters.some((c) => c.world.includes(city))).slice(0, W.course === 'de_cert_a1' ? undefined : 6));
 	/** The cover's "free to share" link: the shelf in this edition's language, tagged as arriving from a PDF. */
-	// Another course's books have a shelf of their own (the English ones: /es/ingles/libros).
-	const ownShelf = $derived(W.lang === 'de' ? '' : '/es/ingles/libros');
+	// Another course's books have a shelf of their own (the English ones: /es/ingles/libros, or /pt/… for the Portuguese edition).
+	const ownShelf = $derived(W.lang === 'de' ? '' : W.reader === 'pt' ? '/pt/ingles/libros' : '/es/ingles/libros');
 	const passOnUrl = $derived(
 		ownShelf
 			? `${SITE_URL}${ownShelf}?ref=share-pdf-en-${book.level.toLowerCase().replace('.', '-')}`

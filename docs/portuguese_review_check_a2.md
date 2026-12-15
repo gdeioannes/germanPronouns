@@ -1,0 +1,266 @@
+# Portuguese check, a2_1 and a2_2 (native-level review)
+
+Reviewer pass over tool/portuguese/pt/a2_1 and pt/a2_2 against the Spanish source and docs/portuguese_guide.md. Values only were edited (same keys, same order). Both levels pass `node tool/portuguese/build.mjs <level> --check` with 0 errors (a2_1 shows 3 harmless "looks Spanish" flags on the English letter "y" in "Consoante + y").
+
+Format: file · key · old → new · [category] reason. Categories: M meaning, E English restored/changed, N natural Brazilian Portuguese (European enclitics, Spanish calques, stiff register), G gender-neutral toward the learner, C false comparison or Spain remark, I inconsistency. Entries without a tag are N. The first ~19 entries show old and new text truncated at 90 characters (early logging); the pt files hold the final text.
+
+Counts (entries, 246 in all): N 193 (incl. untagged), I 21, G 21, M 5, C 5, E 1.
+
+## Fixes
+- app/en_a2_1_adverbs · help.hook · Um motorista cuidadoso e dirigir com cuidado: o adjetivo descreve a pessoa, o advérbio des… → Um motorista cuidadoso dirige com cuidado: o adjetivo descreve a pessoa, o advérbio descre… · [N] broken parallel ("e dirigir")
+- app/en_a2_1_adverbs · help.tips[0].visual.caption · Junta-se -ly. → Acrescente -ly. · [N] enclitic, stiff
+- app/en_a2_1_for_since · help.tips[1].text · O português diz «moro aqui desde 2020» (presente). O inglês diz I have lived here since 20… → O português diz «moro aqui desde 2020» (presente). O inglês diz I have lived here since 20… · [N] enclitic
+- app/en_a2_1_for_since · help.tips[1].trap · «I live here since 2020» não existe: diz-se I have lived here since 2020. → «I live here since 2020» não existe: o certo é I have lived here since 2020. · [N] European enclitic
+- app/en_a2_1_irregular_1 · help.hook · Os verbos mais usados do inglês não levam -ed: go muda para went, e não há regra: aprendem… → Os verbos mais usados do inglês não levam -ed: go muda para went, e não há regra: você apr… · [N] European enclitic
+- app/en_a2_1_hunt_train_station · help.tips[2].text · Stairs é plural (some stairs) e ice cream não se conta (some ice cream). Uma escada se pod… → Stairs é plural (some stairs) e ice cream não se conta (some ice cream). Para uma escada, … · [N] calque
+- app/en_a2_1_listen_grandpa · help.intro · Mia pergunta ao avô Walt como era a vida quando ele era jovem. É uma conversa inventada, m… → Mia pergunta ao avô Walt como era a vida quando ele era jovem. É uma conversa inventada, m… · [N] "inteira" reads as gendered object
+- app/en_a2_1_movement · help.tips[0].examples[1].en · Ele tirou as chaves da bolsa. → Ele tirou as chaves do bolso. · [M] pocket, not bag (English: out of his pocket)
+- app/en_a2_1_listen_picnic · passageTranslation · Luis: Oi, Tara! O piquenique de sábado continua de pé? / Tara: Não tenho certeza. Estou olha… → Luis: Oi, Tara! O piquenique de sábado continua de pé? / Tara: Não tenho certeza. Estou olha… · [N] plural "estão" wrong for weather
+- app/en_a2_1_listen_review · help.intro · Elena acaba de voltar de uma semana em Seattle e conta tudo ao amigo Jack numa cafeteria. … → Elena acaba de voltar de uma semana em Seattle e conta tudo ao amigo Jack numa cafeteria. … · [N] "inteira" odd
+- app/en_a2_1_listen_wallet · help.intro · Nora conta a Sam o que aconteceu ontem à noite, quando voltava para casa. O diálogo é inve… → Nora conta a Sam o que aconteceu ontem à noite, quando voltava para casa. O diálogo é inve… · [N] "inteira" odd
+- app/en_a2_1_listen_weekend · help.tips[2].text · Cores, números e cidades se dizem rápido: blue, two runs, Pittsburgh. Na dúvida, use as pe… → Cores, números e cidades passam rápido: blue, two runs, Pittsburgh. Na dúvida, use as perg… · [N] calque
+- app/en_a2_1_make_do · help.intro · Fazer a lição de casa, fazer uma pergunta, fazer um bolo, fazer exercício, fazer uma ligaç… → Fazer a lição de casa, fazer uma pergunta, fazer um bolo, fazer exercício, fazer uma ligaç… · [N] European enclitic
+- app/en_a2_1_movement · help.intro · As preposições de movimento dizem para onde algo vai: into (entrar em), out of (sair de), … → As preposições de movimento dizem para onde algo vai: into (entrar em), out of (sair de), … · [N] European enclitic
+- app/en_a2_1_ordinals_dates · help.tips[2].text · Lê-se em dois grupos: 1776 = seventeen seventy-six; 1999 = nineteen ninety-nine; 1905 = ni… → Leia em dois grupos: 1776 = seventeen seventy-six; 1999 = nineteen ninety-nine; 1905 = nin… · [N] European enclitic
+- app/en_a2_1_ordinals_dates · help.tips[2].check.why · Leem-se dois pares: nineteen + ninety-nine. → São dois pares: nineteen + ninety-nine. · [N] "leem-se" stiff
+- app/en_a2_1_ordinals_dates · help.table.columns[0] · Escreve-se → Como se escreve · [N] enclitic
+- app/en_a2_1_ordinals_dates · help.table.columns[1] · Diz-se → Como se diz · [N] enclitic
+- app/en_a2_1_listen_picnic · help.tips[1].examples[0].en · Hoje estão fazendo cinquenta e oito graus. → Hoje está fazendo cinquenta e oito graus. · [N] plural "estão" wrong for weather
+- app/en_a2_1_past_continuous · help.tips[0].text · Usa-se com uma hora → Use com uma hora · [N] European enclitic
+- app/en_a2_1_past_continuous · help.tips[1].text · tira-se o e → tire o e · [N] European enclitic
+- app/en_a2_1_past_continuous · help.tips[1].text · dobra-se (sit → dobre a consoante (sit · [N] European enclitic
+- app/en_a2_1_past_regular · help.intro · junta-se -ed ao verbo → você junta -ed ao verbo · [N] European enclitic
+- app/en_a2_1_past_regular · help.intro · Isso o torna mais fácil que o português. → Isso é mais fácil que no português. · [N] calque
+- app/en_a2_1_past_regular · help.tips[0].text · Usa-se com palavras como → Use com palavras como · [N] European enclitic
+- app/en_a2_1_past_regular · help.tips[1].text · dobra-se (stop → dobre a consoante (stop · [N] European enclitic
+- app/en_a2_1_past_regular · help.tips[1].check.why · dobra-se o p → dobre o p · [N] European enclitic
+- app/en_a2_1_past_regular · sentences[10].why · Conta-se algo já terminado → Algo já terminado · [N] European enclitic
+- app/en_a2_1_past_simple_continuous · help.intro · Unem-se com when e while → As duas partes se unem com when e while · [N] European enclitic
+- app/en_a2_1_past_simple_continuous · help.tips[1].text · Pode-se usar when com o contínuo também → Você também pode usar when com o contínuo · [N] European enclitic
+- app/en_a2_1_past_simple_continuous · help.tips[3].text · Diz-se I knew the answer → O certo é I knew the answer · [N] European enclitic
+- app/en_a2_1_perfect_ever_never · help.hook · Um tempo novo: → Um tempo verbal novo: · [N] "tempo" alone is ambiguous
+- app/en_a2_1_perfect_ever_never · help.tips[3].text · Usa-se been com as experiências; gone quando a pessoa não está. → Use been para experiências e gone quando a pessoa não está aqui. · [N] European enclitic
+- app/en_a2_1_perfect_ever_never · help.tips[2].trap · diz-se I have never… ou I haven't…, nunca os dois. → use I have never… ou I haven't…, nunca os dois. · [N] European enclitic
+- app/en_a2_1_perfect_or_past · help.tips[2].text · Começa-se com o present perfect para a experiência e muda-se para o passado simples → Comece com o present perfect para a experiência e mude para o passado simples · [N] European enclitic
+- app/en_a2_1_possessive_pronouns · help.tips[3].text · Usa-se of + pronome possessivo → Use of + pronome possessivo · [N] European enclitic
+- app/en_a2_1_read_fourth · help.tips[0].check.why · conta-se a partir da data anterior → conte a partir da data anterior · [N] European enclitic
+- app/en_a2_1_read_parks · help.intro · Leia uma vez inteira e depois responda. → Leia o texto inteiro uma vez e depois responda. · [N] "uma vez inteira" ungrammatical
+- app/en_a2_1_read_parks · passageTranslation · na sua velha van azul → na velha van azul dela · [N] "sua" ambiguous with learner
+- app/en_a2_1_read_postit · help.intro · Leia primeiro a história inteira para → Leia primeiro a história toda para · [N] awkward
+- app/en_a2_1_read_records · help.tips[1].text · (o dobro de grande que) → (duas vezes maior que) · [N] unnatural for twice as big as
+- app/en_a2_1_say_tell · help.tips[3].text · Diz-se speak a language → O certo é speak a language · [N] European enclitic
+- app/en_a2_1_speak_check · title · Conte-me sobre a sua última viagem → Me conte sobre a sua última viagem · [N] European enclitic
+- app/en_a2_1_speak_conversation · help.intro · «Conte-me algo que aconteceu com você» → «Me conte algo que aconteceu com você» · [N] European enclitic
+- app/en_a2_1_speak_ed · help.intro · «pleiid» → «plêiid» · [I] respelling inconsistent with plêid / plêiid elsewhere
+- app/en_a2_1_speak_ed · help.intro · e vigie o final de cada verbo → e preste atenção ao final de cada verbo · [N] "vigie" odd
+- app/en_a2_1_superlatives · help.tips[0].text · dobra-se (big → dobre a consoante (big · [N] European enclitic
+- app/en_a2_1_superlatives · help.tips[2].text · pode-se acrescentar ever → você pode acrescentar ever · [N] European enclitic
+- app/en_a2_1_superlatives · help.tips[3].trap · diz-se in the world → o certo é in the world · [N] European enclitic
+- app/en_a2_1_two_objects · help.hook · diz-se give it to me → o certo é give it to me · [N] European enclitic
+- app/en_a2_1_used_to · help.tips[1].text · Diz-se didn't use to, não → O certo é didn't use to, não · [N] European enclitic
+- app/en_a2_1_read_liberty · questions[9].questionTranslation · Quanto muitas pessoas deram? → Quanto dinheiro muitas pessoas deram? · [M] ungrammatical "Quanto muitas pessoas"
+- app/en_a2_1_irregular_1 · help.tips[2].text · ate soa «eit» → ate soa «êit» · [I] respelling «êit» is used in the book; keep one
+- app/en_a2_1_vocabulary · help.intro · Una oito palavras de um mesmo tema com o significado (bronze) → Ligue oito palavras de um mesmo tema ao significado (bronze) · [N] "Una" reads as Spanish; level uses "Ligue"
+- app/en_a2_1_vocabulary · help.intro · lembrar a palavra e se pontuar é prática sem medalha → lembrar a palavra e dar nota a si mesmo é prática sem medalha · [N] calque "se pontuar"
+- app/en_a2_1_was_were · help.tips[3].text · Diz-se: I was born → Diga: I was born · [N] European enclitic
+- app/en_a2_1_was_were · help.tips[3].check.why · diz-se no passado → fica sempre no passado · [N] European enclitic
+- app/en_a2_1_weather · help.intro · Faz-se com it + to be: → Para isso, use it + to be: · [N] European enclitic
+- app/en_a2_1_weather · help.tips[0].visual.caption · Acrescenta-se -y; → Acrescente -y; · [N] European enclitic
+- app/en_a2_1_weather · help.tips[3].text · Diz-se in the spring, in the summer; com meses, in July. → Diga in the spring, in the summer; com meses, in July. · [N] European enclitic
+- app/en_a2_1_weather · help.tips[2].examples[0].en · Estão 68 graus. São 20 Celsius. → Está fazendo 68 graus. São 20 graus Celsius. · [N] Spanish calque "Estão 68 graus"
+- app/en_a2_1_weather · sentences[5].english · Estão 32 °F, 0 °C. → Está fazendo 32 °F, ou seja, 0 °C. · [N] Spanish calque
+- app/en_a2_1_weather · sentences[6].english · Hoje estão 100 °F. → Hoje está fazendo 100 °F. · [N] Spanish calque
+- app/en_a2_1_weather · sentences[7].english · Estão 70 °F, uns 21 °C. Faz bom tempo. → Está fazendo 70 °F, uns 21 °C. O tempo está bom. · [N] Spanish calque
+- book/camp · listen.intro · Escute-o uma vez inteiro e anote os dados que ele diz. → Escute a conversa toda uma vez e anote os dados que ouvir. · [N] "o" has no clear referent
+- book/ever · listen.intro · Escute-os uma vez inteira e anote → Escute a conversa toda uma vez e anote · [N] "inteira" odd
+- book/ever · grammar[0].blocks[0].note · Contrai-se: → Na fala, contraia: · [N] European enclitic
+- book/ever · grammar[0].blocks[1].note · Os irregulares é preciso aprendê-los; → Os irregulares você precisa aprender; · [N] stiff Spanish word order
+- book/ever · grammar[1].blocks[3].text · Não se diz *I haven’t yet seen it*. Diz-se **I haven’t seen it yet**. → Não diga *I haven’t yet seen it*. Diga **I haven’t seen it yet**. · [N] European enclitic
+- book/fourth · listen.intro · escute-os uma vez inteira e depois → escute a conversa toda uma vez e depois · [N] "inteira" odd
+- book/fourth · opener.fact · Diz-se que é a celebração → Dizem que é a celebração · [N] European enclitic
+- book/fourth · grammar[0].blocks[2].note · Responde-se com *did* ou *didn't* → Responda com *did* ou *didn't* · [N] European enclitic
+- book/grandpa · practise[2].columns[1] · só → sozinho · [M] "só" reads as "only"; means the pronoun used alone
+- book/grandpa · grammar[0].blocks[3].text · E na pergunta e na negação perde-se o **-d** → Na pergunta e na negação, o **-d** cai · [N] European enclitic
+- book/grandpa · more.write.checklist[0] · com *did* se perde o -d → com *did* o -d cai · [N] calque
+- book/irregular · grammar[0].subheading · e se aprendem como palavras → e você aprende como palavras · [N] calque
+- book/irregular · listen.intro · escute-os uma vez inteira e depois anote cada dado → escute a conversa toda uma vez e depois anote cada dado · [N] "inteira" odd
+- book/records · reading.intro · Estão noventa e cinco graus Fahrenheit → Está fazendo noventa e cinco graus Fahrenheit · [N] Spanish calque
+- book/records · listen.intro · Escute-o uma vez inteiro e anote os dados que ele diz. → Escute a conversa toda uma vez e anote os dados que ouvir. · [N] "o" has no clear referent
+- book/since · grammar[1].blocks[2].rows[0].en · Estou há nove meses. → Estou aqui há nove meses. · [N] stiff outside context (translator doubt)
+- book/station · appQuizzes.uebungen-2[1].note · e pede que lhe deem. → e pede que o entreguem a você. · [N] stiff "lhe deem"
+- book/station · words.verbs[5].en · Deu-os a Tom. → Ele os deu a Tom. · [N] European enclitic at sentence start
+- book/station · reading.en · Mostrem-me os seus bilhetes. → Me mostrem os seus bilhetes. · [N] European enclitic at sentence start
+- book/station · grammar[0].blocks[2].rows[1].b · Mostre os bilhetes a ele. → Mostre-os a ele. → Mostre os bilhetes para ele. → Mostre-os para ele. · [N] "a ele" stiff/ambiguous; for Brazilian readers "para"
+- book/station · grammar[0].blocks[2].rows[2].b · Mande a foto a ela. → Mande-a a ela. → Mande a foto para ela. → Mande-a para ela. · [N] double "a ... a" awkward
+- book/station · more.write.model.en · Encontrei-os no meu chapéu. Dei-os ao condutor. → Eu os encontrei no meu chapéu. Eu os dei ao condutor. · [N] European enclitic at sentence start
+- book/station · listen.intro · Escute-o uma vez inteiro e anote os dados que ele diz. → Escute a conversa toda uma vez e anote os dados que ouvir. · [N] "o" has no clear referent
+- book/story · reading.en · Contem-me tudo! → Me contem tudo! · [N] European enclitic at sentence start
+- book/weather · reading.en · e só estão cinquenta e cinco graus → e só está fazendo cinquenta e cinco graus · [N] Spanish calque
+- book/weather · more.write.model.en · Estão cinquenta e cinco graus. → Está fazendo cinquenta e cinco graus. · [N] Spanish calque
+- book/weather · grammar[0].blocks[1].note · Acrescenta-se -y. Com uma só vogal antes, dobra-se a consoante final → Acrescente -y. Com uma só vogal antes, dobre a consoante final · [N] European enclitic
+- book/weather · appQuizzes.uebungen-2[1].note · Escute frases e escreva-as. → Ouça frases e escreva cada uma. · [N] European enclitic
+- book/while · listen.intro · escute-a uma vez inteira e depois → escute tudo uma vez e depois · [N] "inteira" odd
+- book/yesterday · grammar[0].blocks[0].note · Dizem-se «uos» → Soam «uos» · [N] European enclitic
+- book/yesterday · listen.intro · escute-os uma vez inteira e depois → escute a conversa toda uma vez e depois · [N] "inteira" odd
+- book/yesterday · words.verbs[3].en · Estavam prontos? · Sim. → Vocês estavam a postos? · Sim. · [G] gendered "prontos" aimed at the learner
+- book/since · listen.intro · Escute-o uma vez inteiro e anote por quanto tempo → Escute a conversa toda uma vez e anote por quanto tempo · [N] "o" has no clear referent
+- book/weather · listen.intro · Escute-os uma vez inteira e anote → Escute a conversa toda uma vez e anote · [N] "inteira" odd
+- app/en_a2_1_adverbs · help.intro · Formam-se quase sempre juntando -ly ao adjetivo → Eles quase sempre se formam juntando -ly ao adjetivo · [N] European enclitic
+- app/en_a2_1_past_continuous · help.intro · Forma-se com was ou were + o verbo com -ing → Ele se forma com was ou were + o verbo com -ing · [N] European enclitic
+- app/en_a2_1_past_continuous · help.tips[1].check.why · Tira-se o e: writing. → O e cai: writing. · [N] European enclitic
+- app/en_a2_1_past_continuous · sentences[14].why · Tira-se o e: writing. → O e cai: writing. · [N] European enclitic
+- app/en_a2_1_past_continuous · sentences[16].why · Tira-se o e: riding. → O e cai: riding. · [N] European enclitic
+- app/en_a2_1_past_continuous · sentences[17].why · Tira-se o e: making. → O e cai: making. · [N] European enclitic
+- app/en_a2_1_perfect_ever_never · help.intro · Forma-se com have ou has + o particípio → Ele se forma com have ou has + o particípio · [N] European enclitic
+- app/en_a2_1_possessive_pronouns · help.tips[2].text · Responde-se com um possessivo → Responda com um possessivo · [N] European enclitic
+- app/en_a2_1_superlatives · help.intro · Forma-se como o comparativo → Ele se forma como o comparativo · [N] European enclitic
+- app/en_a2_1_used_to · help.intro · Forma-se com used to + o verbo simples → Ele se forma com used to + o verbo simples · [N] European enclitic
+- app/en_a2_1_used_to · help.tips[3].check.why · Acostumar-se: be used to; → Acostumado: be used to; · [N] European enclitic
+- book/camp · words.verbs[7].en · Diga-me a verdade. → Me diga a verdade. · [N] European enclitic
+- book/station · words.verbs[2].en · Mostre-me o seu bilhete. → Me mostre o seu bilhete. · [N] European enclitic
+- book/story · words.verbs[9].en · Conte-me tudo! → Me conte tudo! · [N] European enclitic
+- book/irregular · words.verbs[12].en · Soltou-se da parede. → Soltou da parede. · [N] European enclitic
+- book/while · reading.fact · Acostumam-se às migalhas → Eles se acostumam às migalhas · [N] European enclitic
+- book/camp · grammar[1].blocks[0].head[1].text · usa-se com → se usa com · [N] European enclitic
+- book/fourth · grammar[1].blocks[2].head[0].text · escreve-se → como se escreve · [N] European enclitic
+- book/fourth · grammar[1].blocks[2].head[1].text · diz-se → como se diz · [N] European enclitic
+- book/records · grammar[1].blocks[0].rows[1][2] · dobra-se → dobre a consoante · [N] European enclitic
+- book/weather · grammar[0].blocks[2].head[2].text · diz-se → como se diz · [N] European enclitic
+- app/en_a2_1_weather · help.table.columns[2] · diz-se → como se diz · [N] European enclitic
+- app/en_a2_1_past_regular · help.vocab[3].en · mudar-se → mudar de casa · [N] European "mudar-se"; Brazilian "mudar de casa"
+- app/en_a2_1_vocabulary · cards[13].en · mudar-se → mudar de casa · [N] European "mudar-se"
+- book/grandpa · more.words[0].items[1].en · mudar-se para longe → se mudar para longe · [N] European "mudar-se"
+- app/en_a2_1_vocabulary · cards[100].en · tornar-se → tornar-se, virar · [I] same Spanish as read_fourth help.vocab[12] (tornar-se, virar)
+- book/since · grammar[0].blocks[0].head[0].text · tempo → tempo verbal · [I] "tiempo" = tense; same term as perfect_or_past (tempo verbal)
+- book/since · grammar[1].blocks[2].head[2] · tempo → tempo verbal · [I] "tiempo" = tense; same term as perfect_or_past (tempo verbal)
+- book/story · grammar[0].blocks[0].head[0].text · tempo → tempo verbal · [I] "tiempo" = tense; same term as perfect_or_past (tempo verbal)
+- book/story · grammar[0].blocks[2].head[2] · tempo → tempo verbal · [I] "tiempo" = tense; same term as perfect_or_past (tempo verbal)
+- book/story · grammar[1].blocks[1].head[2] · tempo → tempo verbal · [I] "tiempo" = tense; same term as perfect_or_past (tempo verbal)
+- app/en_a2_1_listen_picnic · questions[5].questionTranslation · Quantos graus estão fazendo hoje? → Quantos graus está fazendo hoje? · [N] Spanish calque
+- app/en_a2_1_listen_review · questions[2].questionTranslation · Quantos graus estavam fazendo? → Quantos graus estava fazendo? · [N] Spanish calque
+- book/weather · words.verbs[3].en · Estão cinquenta graus. → Está fazendo cinquenta graus. · [N] Spanish calque
+- app/en_a2_1_past_negative_questions · help.tips[3].check.q · Qual está correta: → Qual é a correta: · [I] same Spanish "Cuál es correcta" differs (past_simple_continuous)
+- app/en_a2_1_vocabulary · cards[254].en · abrigo de ponto → cobertura · [I] same Spanish (marquesina) as hunt_train_station: cobertura
+- app/en_a2_1_vocabulary · cards[271].en · banco de piano → banqueta de piano · [I] same Spanish as hunt_train_station
+- app/en_a2_1_vocabulary · cards[172].en · um tempo → um tempinho · [I] same Spanish (un rato) as another file
+- app/en_a2_1_perfect_or_past · help.hook · Em português «fui» serve para tudo. Em inglês, com ontem, sempre passado simples: I went. Sem data, present perfect: I have been. → O erro número um de muita gente: «I have gone yesterday». Em português «fui» serve para tudo, mas em inglês, com ontem, é sempre passado simples. Sem data, present perfect: I have been. · [E] English example "I have gone yesterday" of the Spanish hook had been dropped; restored (translator doubt resolved)
+- app/en_a2_1_write_trip · help.tips[1].check.q · Qual está correta: → Qual é a correta: · [I] same Spanish, same Portuguese
+- app/en_a2_1_vocabulary · cards[222].en · cortina de box → cortina do box · [I] same Spanish as hunt_bathroom
+- app/en_a2_1_vocabulary · cards[243].en · abajur → luminária · [I] same Spanish (lámpara) as hunt_bathroom
+- app/en_a2_2_body · help.intro · No médico, o médico pergunta → Na consulta, o médico pergunta · [N] repetition "No médico, o médico"
+- app/en_a2_2_body · help.intro · é “estou resfriado” → é “estou com resfriado” · [G] gendered "resfriado" aimed at the learner
+- app/en_a2_2_body · help.tips[1].text · Estar resfriado se diz → Estar com resfriado se diz · [G] gendered "resfriado"
+- app/en_a2_2_body · help.tips[1].examples[0].en · Estou resfriado e → Estou com resfriado e · [G] gendered "resfriado"
+- app/en_a2_2_body · help.tips[1].trap · “estou resfriado” → “estou com resfriado” · [G] gendered "resfriado"
+- app/en_a2_2_body · help.tips[1].check.q · Estou resfriado: → Estou com resfriado: · [G] gendered "resfriado"
+- app/en_a2_2_body · sentences[5].english · Estou resfriado, por isso → Estou com resfriado, por isso · [G] gendered "resfriado"
+- app/en_a2_2_body · sentences[7].english · Deixe-me ver sua garganta → Deixe eu ver sua garganta · [N] European enclitic after imperative
+- app/en_a2_2_clothes · help.tips[0].text · Diz-se These pants are… → Diga These pants are… · [N] European enclitic
+- app/en_a2_2_clothes · sentences[6].why · usa-se suits → use suits · [N] European enclitic
+- app/en_a2_2_clothes · help.tips[0].check.q · Um sapato: a ____ of shoes. → Uns sapatos: a ____ of shoes. · [M] Spanish "Unos zapatos" mistranslated as "Um sapato"
+- app/en_a2_2_email · help.tips[2].examples[0].en · O senhor poderia me enviar a lista de preços, por favor? → Poderia me enviar a lista de preços, por favor? · [G] "o senhor" gender/address unspecified
+- app/en_a2_2_email · sentences[17].english · Muito obrigado! Até logo. → Mil agradecimentos! Até logo. · [G] gendered "obrigado" aimed at the learner
+- app/en_a2_2_email · sentences[8].why · Agradece-se com thank you for. → Para agradecer: thank you for. · [N] European enclitic
+- app/en_a2_2_email · sentences[10].why · Pede-se desculpa com sorry for ou sorry about. → Para pedir desculpa: sorry for ou sorry about. · [N] European enclitic
+- app/en_a2_2_email · help.tips[3].text · Não se diz “I look forward to hear” → Não diga “I look forward to hear” · [N] European enclitic
+- app/en_a2_2_dictation · help.intro · e escreva inteira. → e escreva a frase inteira. · [N] "inteira" without referent
+- app/en_a2_2_dictation · help.tips[0].visual.rows[3].a · «wont» → «uôunt» · [I] Spanish-style respelling; the level writes “uôunt”
+- app/en_a2_2_dictation_messages · help.tips[0].visual.rows[1].a · «wount» → «uôunt» · [I] Spanish-style respelling → Brazilian
+- app/en_a2_2_dictation_messages · help.tips[0].visual.rows[3].a · «shúdnt» → «chúdnt» · [I] "sh" is read wrongly by Brazilians; “chúdnt” as in dictation
+- app/en_a2_2_dictation_messages · help.tips[1].text · «wount» → «uôunt» · [I] Spanish-style respelling
+- app/en_a2_2_dictation_messages · help.remember[0] · «wount» → «uôunt» · [I] Spanish-style respelling
+- app/en_a2_2_dictation_messages · items[19].translation · Obrigado pela sua ajuda. Agradeço muito. → Valeu pela sua ajuda. Agradeço muito. · [G] gendered "obrigado"
+- app/en_a2_2_false_friends · help.tips[0].visual.rows[2].b · com vergonha (≠ grávida = pregnant) → com vergonha (grávida = pregnant) · [C] false comparison: no Brazilian confuses embarrassed with grávida (Spanish-only trap)
+- app/en_a2_2_false_friends · help.tips[0].visual.rows[3].b · tapete (≠ pasta = folder) → tapete (a pasta de documentos = folder) · [C] carpet/pasta is no Portuguese trap (carpete exists)
+- app/en_a2_2_hunt_kids_room · help.tips[0].text · Escolhe-se pelo som → Escolha pelo som · [N] European enclitic
+- app/en_a2_2_indefinite · help.intro · diz-se I don't know anybody → diga I don't know anybody · [N] European enclitic
+- app/en_a2_2_indefinite · sentences[11].english · Estou com tédio. → Estou morrendo de tédio. · [G] gendered/colloquial calque "estou entediado"
+- app/en_a2_2_indirect · help.intro · acrescenta-se if ou whether (se) → você acrescenta if ou whether (se) · [N] European enclitic
+- app/en_a2_2_listen_clothes · help.tips[2].text · Então lhe dão um refund. → Aí você recebe um refund. · [N] European enclitic
+- app/en_a2_2_must · help.tips[1].text · Usa-se em placas e normas → Aparece em placas e normas · [N] European enclitic
+- app/en_a2_2_passive · help.intro · Forma-se com to be + particípio → Ela se forma com to be + particípio · [N] European enclitic
+- app/en_a2_2_passive · sentences[11].english · Usa-se muito papel todos os dias neste escritório. → Muito papel é usado todos os dias neste escritório. · [N] European enclitic
+- app/en_a2_2_phrasal · help.intro · Aprenda-os com uma frase completa, não soltos. → Aprenda cada um com uma frase completa, não solto. · [N] European enclitic
+- app/en_a2_2_read_bones · help.tips[0].check.why · Diz-se hundred and → Diga hundred and · [N] European enclitic
+- app/en_a2_2_read_bones · help.tips[1].examples[1].en · Você não deveria ficar sentado o dia todo. → Você não deveria passar o dia todo sem sair da cadeira. · [G] gendered "sentado" aimed at learner
+- app/en_a2_2_read_bones · passageTranslation · Também não deveria ficar sentado o dia todo. → Também não deveria passar o dia todo sem sair da cadeira. · [G] gendered "sentado" aimed at learner
+- app/en_a2_2_read_emails · passageTranslation · Avise-me se tiver alguma pergunta. → Se tiver alguma pergunta, é só me avisar. · [N] European enclitic
+- app/en_a2_2_read_false_friends · help.tips[1].text · responde-se com humor e educação → o melhor é responder com humor e educação · [N] European enclitic
+- app/en_a2_2_relative · help.intro · Usa-se who para pessoas → Use who para pessoas · [N] European enclitic
+- app/en_a2_2_relative · help.intro · diz-se the book that I read → o certo é the book that I read · [N] European enclitic
+- app/en_a2_2_requests · help.intro · a Would you mind opening the window? se responde → à pergunta Would you mind opening the window? se responde · [M] stray "a" (Spanish "a la pregunta") made the sentence unreadable
+- app/en_a2_2_requests · help.tips[2].examples[0].en · O senhor se importaria de esperar um momento? → Você se importaria de esperar um momento? · [G] "o senhor" assumes a male listener
+- app/en_a2_2_requests · help.tips[3].examples[1].en · Estou ocupado. → Estou com a agenda cheia. · [G] gendered "ocupado"
+- app/en_a2_2_should · help.intro · Usa-se igual com todas as pessoas → Ele é igual para todas as pessoas · [N] European enclitic
+- app/en_a2_2_should · help.intro · Para dá-lo, → Para dar um conselho, · [N] European enclitic
+- app/en_a2_2_should · help.tips[3].text · você vai vê-los no próximo exercício → você vai ver os dois no próximo exercício · [N] European enclitic
+- app/en_a2_2_speak_conversation · help.tips[2].text · Se lhe oferecerem algo, → Se oferecerem algo a você, · [N] European enclitic
+- app/en_a2_2_too_enough · sentences[12].english · Estou muito ocupado. → Minha agenda está lotada. · [G] gendered "ocupado"
+- app/en_a2_2_verb_patterns · help.tips[3].text · pode-se pôr uma pessoa → dá para pôr uma pessoa · [N] European enclitic
+- app/en_a2_2_vocabulary · help.intro · lembrar a palavra e se pontuar sozinho é prática sem medalha → lembrar a palavra e dar a si mesmo a nota é prática sem medalha · [N] European enclitic
+- app/en_a2_2_will · sentences[3].english · Prometo que não vou chegar atrasado de novo. → Prometo que não vou me atrasar de novo. · [G] gendered "atrasado"
+- app/en_a2_2_would · sentences[9].english · O senhor quer café ou chá? → Prefere café ou chá? · [G] "o senhor" assumes male listener
+- app/en_a2_2_would · sentences[11].english · O senhor gostaria de sentar perto da janela? → Gostaria de sentar perto da janela? · [G] "o senhor" assumes male listener
+- app/en_a2_2_write_email · help.tips[0].examples[1].en · O senhor poderia me enviar o horário, por favor? → Poderia me enviar o horário, por favor? · [G] "o senhor" assumes male reader
+- book/cafe · listen.intro · Escute-a uma vez inteira → Escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/clothes · listen.intro · Escute a conversa uma vez inteira → Escute a conversa toda uma vez · [N] Spanish calque "una vez entera"
+- book/doctor · listen.intro · escute a consulta uma vez inteira → escute a consulta toda uma vez · [N] Spanish calque "una vez entera"
+- book/email · listen.intro · Escute-a uma vez inteira → Escute a ligação toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/friends · listen.intro · Escute-a uma vez inteira → Escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/cafe · grammar[0].blocks[3].text · e se usa só um → e você usa só um · [N] European enclitic / stiff impersonal
+- book/clothes · opener.fact · calcula-se que há mais de 25.000 brechós → há mais de 25.000 brechós, segundo estimativas · [N] European enclitic / stiff impersonal
+- book/doctor · opener.fact · marca-se uma consulta (*appointment*) na clínica e chega-se alguns minutos antes → você marca uma consulta (*appointment*) na clínica e chega alguns minutos antes · [N] European enclitic / stiff impersonal
+- book/doctor · grammar[1].blocks[0].note · Diz-se *a headache*, com *a*. → O certo é *a headache*, com *a*. · [N] European enclitic / stiff impersonal
+- book/doctor · grammar[1].blocks[2].note · Diz-se *a fever*, *a cough*, *a cold*, mas **the flu**. → Use *a fever*, *a cough*, *a cold*, mas **the flu**. · [N] European enclitic / stiff impersonal
+- book/email · grammar[0].blocks[2].rows[2].b · Avise-me se tiver alguma pergunta. → Me avise se tiver alguma pergunta. · [N] European enclitic / stiff impersonal
+- book/email · grammar[0].fact · costuma-se evitar as contrações → é comum evitar as contrações · [N] European enclitic / stiff impersonal
+- book/friends · grammar[0].blocks[0].note · pergunte-se duas vezes → pergunte duas vezes a si mesmo · [N] European enclitic / stiff impersonal
+- book/friends · grammar[0].blocks[3].title · Embarrassed não é grávida → Embarrassed não é “embaraçado” · [C] false comparison: Brazilians do not confuse embarrassed with pregnant (Spanish-only joke)
+- book/friends · grammar[0].blocks[3].text · Dizer *I am embarrassed* é dizer que você está com vergonha. → Dizer *I am embarrassed* é dizer que você está com vergonha; em português “embaraçado” soa mais como “enrolado, atrapalhado”. · [C] false comparison: Brazilians do not confuse embarrassed with pregnant (Spanish-only joke)
+- book/friends · reading.en · Genial! → Que legal! · [N] Spain-only "Genial!"
+- book/geyser · reading.en · Genial! → Demais! · [N] Spain-only "Genial!"
+- book/geyser · grammar[0].fact · Escreve-se assim nas duas direções. → É assim nas duas direções. · [N] European enclitic / stiff impersonal
+- book/email · reading.fact · diz-se o que aconteceu e o que se pede, e evita-se o tom grosseiro → você diz o que aconteceu e o que pede, e evita o tom grosseiro · [N] European enclitic / stiff impersonal
+- book/geyser · listen.intro · escute-a uma vez inteira → escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/hotel · listen.intro · escute a ligação uma vez inteira → escute a ligação toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/island · listen.intro · Escute-a uma vez inteira → Escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/jeans · listen.intro · Escute-a uma vez inteira → Escute a gravação toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/moving · listen.intro · escute-os uma vez inteira → escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/people · listen.intro · Escute-a uma vez inteira → Escute a gravação toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/lease · listen.intro · Escute-a uma vez inteira → Escute a conversa toda uma vez · [N] Spanish calque "una vez entera" + enclitic
+- book/hotel · reading.en · O senhor quer açúcar de confeiteiro por cima? → Quer açúcar de confeiteiro por cima? · [G] "o senhor" assumes male guest (Tom is male, but speaker register is neutral here)
+- book/hotel · grammar[1].blocks[0].note · Junta-se com he → Ele se junta com he · [N] European enclitic / stiff impersonal
+- book/island · grammar[0].blocks[0].note · se acrescenta *if* → você acrescenta *if* · [N] European enclitic / stiff impersonal
+- book/jeans · grammar[1].fact · põe-se *by* no fim → você põe *by* no fim · [N] European enclitic / stiff impersonal
+- book/jeans · grammar[1].fact · não se põe: → não use *by*: · [N] European enclitic / stiff impersonal
+- book/lease · reading.en · Deixe-me ler o contrato. → Deixe eu ler o contrato. · [N] European enclitic / stiff impersonal
+- book/lease · grammar[0].blocks[0].note · pergunte-se o que você quer dizer → pergunte a si mesmo o que você quer dizer · [N] European enclitic / stiff impersonal
+- book/moving · reading.en · Genial! → Beleza! · [N] Spain-only "Genial!"
+- book/moving · reading.fact · Diz-se que Denver → Dizem que Denver · [N] European enclitic / stiff impersonal
+- book/moving · document.fact · convida-se todo mundo para comer → você convida todo mundo para comer · [N] European enclitic / stiff impersonal
+- book/moving · grammar[0].blocks[3].text · (*irei*, *irás*) → (*irei*, *irá*) · [C] "irás" is 2nd person tu, not Brazilian
+- book/people · grammar[0].blocks[3].text · parece-se com o pai → ele se parece com o pai · [N] European enclitic / stiff impersonal
+- app/en_a2_2_clothes · help.tips[0].check.why · Diz-se a pair of shoes. → Diga a pair of shoes. · [N] European enclitic
+- app/en_a2_2_clothes · sentences[5].why · usa-se fit → use fit · [N] European enclitic
+- app/en_a2_2_email · sentences[18].why · Diz-se hear from you. → Diga hear from you. · [N] European enclitic
+- app/en_a2_2_false_friends · help.intro · pergunte-se duas vezes → pergunte duas vezes a si mesmo · [N] European enclitic
+- app/en_a2_2_listen_hotel · help.tips[0].text · Pede-se o que falta ou o que se precisa. → Você pede o que falta ou o que precisa. · [N] European enclitic
+- app/en_a2_2_read_jeans · help.tips[0].examples[1].en · Acrescentam-se rebites. → Os rebites são acrescentados. · [N] European enclitic
+- app/en_a2_2_text_denver · help.tips[0].title · Pergunte-se o que quer dizer → Pergunte a si mesmo o que quer dizer · [N] European enclitic
+- app/en_a2_2_speak_check · help.tips[2].check.q · Qual está correta: → Qual é a correta: · [I] same Spanish "Cuál es correcta" rendered differently elsewhere in the level
+- app/en_a2_2_clothes · help.intro · que lhe favorece → que fica bem em você · [N] stiff "lhe" (Spanish "te favorece")
+- app/en_a2_2_clothes · help.tips[1].text · combina com você, lhe favorece → combina com você, fica bem em você · [N] stiff "lhe" (Spanish "te favorece")
+- app/en_a2_2_clothes · help.tips[1].visual.rows[1].b · lhe favorece → fica bem em você · [N] stiff "lhe" (Spanish "te favorece")
+- app/en_a2_2_listen_doctor · passageTranslation · Vou lhe dar uma receita → Vou passar uma receita · [N] stiff "lhe" (Spanish "te favorece")
+- app/en_a2_2_speak_conversation · help.exam · ao que lhe oferecem → ao que oferecem a você · [N] stiff "lhe" (Spanish "te favorece")
+
+## Open (for a human)
+- a2_1 past_negative_questions help.intro: source typo "Was it good? Wasn't." (should be "It wasn't"); English must match the source, left.
+- a2_1 vocabulary help.intro: counts 443 and 227 not recounted against the deck.
+- a2_1 vocabulary card 226 "ducha" vs "chuveiro" (minor).
+- a2_2 false_friends and book/friends: the embarrassed/embarazada and carpet/carpeta pairs are Spanish-only traps. I removed the false "embarrassed ≠ grávida" and "carpet ≠ pasta" claims but the exercises still need Portuguese-specific English pairs (e.g. embarrassed/embaraçado, library/livraria), which is new English in the course source.
+- a2_2 book/friends practise[5] "I put the papers in the carpet" and practise[2] title "Spanish and English" are source English for Spanish speakers.
+- a2_2 book/geyser and book/island: block titles read "Same idea in Portuguese" in the pt file; the course source line is English and may still say "Spanish".
+- a2_2 describing tips[3]: "kind" is also a noun ("tipo"); the tip only says "gentil".
+- a2_2 read_false_friends: Elena is Spanish, so Spanish words stay in her story.
+- Delta file lines for a2 (not edited, I only note decisions here): read_parks "6.100 metros" is right (source "6 100"); weather/relative use "substantivo" correctly; "presente perfecto" kept as "present perfect" and "tiempo" as "tempo verbal" level-wide; grandpa "solo" fixed to "sozinho".

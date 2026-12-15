@@ -43,8 +43,8 @@
 	const W = $derived(bookWording(data.courseId));
 	const t = $derived(readerT(W));
 	setContext(BOOK_CTX, { get w() { return W; }, get t() { return t; } });
-	// A book explained in another language than English has no translation overlay.
-	const c = $derived(W.reader === 'en' ? inLangChapter(data.chapter, data.level) : data.chapter);
+	// The book's overlay: the German course's (read in English), or the English course's in Portuguese.
+	const c = $derived(W.reader === 'en' || W.reader === 'pt' ? inLangChapter(data.chapter, data.level, data.courseId) : data.chapter);
 	const german = $derived(!!c.german);
 	const english = $derived(!hidesEnglish(data.level, data.courseId));
 	const parts = $derived(chapterParts(c, W));

@@ -1,0 +1,325 @@
+# Portuguese review check: a1_1 and a1_2
+
+305 fixes. Format: file · key · old → new · reason. Categories: meaning, false comparison, unnatural, calque, gender, consistency.
+
+## a1_1
+
+- [meaning] app/en_a1_1_adjectives · help.intro · dependem da primeira palavra da frase → dependem do som da palavra que vem depois · a/an depend on the next word, not the first word of the sentence
+- [false comparison] app/en_a1_1_alphabet · help.tips[2].text · sai ar, não é mudo nas palavras → sai ar (em português o h é mudo, em inglês não) · Brazilian point: Portuguese h is silent; the line said only "not mute"
+- [unnatural] app/en_a1_1_hello · help.intro · e tudo o que você vê aqui vai usar hoje mesmo → e você vai usar tudo o que vê aqui já hoje · broken syntax (missing subject)
+- [false comparison] app/en_a1_1_hello · help.tips[3].text · Não existe um “me chamo” literal. → Em inglês não se diz “me chamo”, e sim “meu nome é” (My name is). · Portuguese does have "me chamo"; the Spanish remark was false for pt
+- [calque] app/en_a1_1_dictation_town · help.tips[0].text · levam a força no final → levam o acento no final · "fuerza" = acento in Portuguese
+- [calque] app/en_a1_1_dictation_town · help.tips[0].text · onde cai a batida da voz → onde cai a sílaba mais forte · "golpe de voz" calque
+- [calque] app/en_a1_1_dictation_town · help.tips[0].visual.left · força no final → acento no final · same
+- [calque] app/en_a1_1_dictation_town · help.tips[0].visual.right · força no início → acento no início · same
+- [calque] app/en_a1_1_dictation_town · help.tips[0].visual.caption · A batida da voz decide o número. → O acento decide o número. · same
+- [calque] app/en_a1_1_dictation_town · help.tips[0].check.why · A força no início → O acento no início · same
+- [calque] app/en_a1_1_dictation_town · help.remember[0] · -teen: força no final. -ty: força no início. → -teen: acento no final. -ty: acento no início. · same
+- [unnatural] app/en_a1_1_articles · sentences[9].why · Com best se usa  → Com best, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_articles · sentences[14].why · Com United States se usa  → Com United States, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_be_affirmative · sentences[0].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_be_affirmative · sentences[1].why · Com you se usa  → Com you, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_be_negative_questions · help.tips[3].check.why · Para negar o verbo se usa  → Para negar o verbo, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_countries · sentences[6].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_have · sentences[0].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_have · sentences[2].why · Com you se usa  → Com you, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_have · sentences[3].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_have · sentences[4].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_have · sentences[17].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_possessives · help.tips[2].check.why · Com o corpo se usa  → Com o corpo, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_possessives · sentences[10].why · Com o corpo se usa  → Com o corpo, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[0].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[1].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[2].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[3].why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[4].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[8].why · Com it se usa  → Com it, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[9].why · Com you se usa  → Com you, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[12].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[13].why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[16].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[17].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_negative · sentences[18].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · help.tips[3].check.why · Com to be não se usa  → Com to be, não use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[0].why · Com you se usa  → Com you, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[1].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[2].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[5].why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[6].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[10].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[15].why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[18].why · Com to be não se usa  → Com to be, não use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_present_questions · sentences[19].why · Com to be não se usa  → Com to be, não use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_pronouns · help.mistakes[1].why · Para duas ou mais pessoas se usa  → Para duas ou mais pessoas, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_pronouns · sentences[12].why · Para a hora se usa  → Para a hora, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_pronouns · sentences[13].why · Para o tempo se usa  → Para o tempo, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_question_words · help.tips[1].check.why · Para o nome se usa  → Para o nome, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_question_words · help.tips[3].check.why · Para dar a razão se usa  → Para dar a razão, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_question_words · help.mistakes[0].why · Para o nome se usa  → Para o nome, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_question_words · sentences[0].why · Para o nome se usa  → Para o nome, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_question_words · sentences[7].why · Para dar a razão se usa  → Para dar a razão, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_text_sofia · inlineBlanks[11].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_there_is · help.tips[2].check.why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_there_is · help.tips[3].check.why · Para “há” se usa  → Para “há”, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_there_is · sentences[14].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_there_is · sentences[17].why · Para “há” se usa  → Para “há”, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_1_there_is · sentences[19].why · Em perguntas se usa  → Em perguntas, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [gender] app/en_a1_1_be_affirmative · help.vocab[0].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_be_negative_questions · help.vocab[1].en · atrasado → atrasado, atrasada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_be_negative_questions · help.vocab[2].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_listen_hostel · help.vocab[5].en · bem-vindo → bem-vindo, bem-vinda · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_listen_hostel · questions[13].options[1] · obrigado → obrigado, obrigada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_listen_hostel · questions[13].options[2] · bem-vindo → bem-vindo, bem-vinda · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_vocabulary · cards[50].en · bem-vindo → bem-vindo, bem-vinda · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_1_vocabulary · cards[64].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] book/classroom · more.words[0].items[3].en · ocupado → ocupado, ocupada · single-gender gloss aimed at the learner: both forms given
+- [gender] book/diner · more.words[1].items[2].en · pronto → pronto, pronta · single-gender gloss aimed at the learner: both forms given
+- [gender] book/family · more.words[0].items[2].en · pronto → pronto, pronta · single-gender gloss aimed at the learner: both forms given
+- [gender] book/from · more.words[2].items[5].en · bem-vindo → bem-vindo, bem-vinda · single-gender gloss aimed at the learner: both forms given
+- [gender] book/hello · more.words[0].items[0].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] book/hello · more.words[2].items[0].en · bem-vindo → bem-vindo, bem-vinda · single-gender gloss aimed at the learner: both forms given
+- [gender] book/home · more.words[2].items[3].en · perdido → perdido, perdida · single-gender gloss aimed at the learner: both forms given
+- [gender] book/roommate · more.words[1].items[4].en · seguro → seguro, segura · single-gender gloss aimed at the learner: both forms given
+- [gender] book/hello · more.words[2].items[2].en · valeu, obrigado → valeu, obrigado, obrigada · both forms
+- [gender] app/en_a1_1_be_negative_questions · sentences[1].english · Você não está atrasado. → Você não se atrasou. · gender-neutral
+- [unnatural] app/en_a1_1_read_boring · help.tips[1].text · Mas nem todas servem: «quiet» é “tranquilo, silencioso”. → Mas confira as que parecem enganar: «quiet» é “tranquilo, silencioso”. · vague "nem todas servem"
+- [unnatural] app/en_a1_1_speak_conversation · help.tips[2].text · você nunca ficará sem ter o que dizer → você nunca fica sem assunto · stiff future
+- [unnatural] app/en_a1_1_read_boring · help.tips[1].text · Mas confira as que parecem enganar: «quiet» → Outras você precisa conferir: «quiet» · vague wording
+- [unnatural] app/en_a1_1_be_affirmative · help.tips[3].text · Contrai-se → Se contrai · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_be_negative_questions · help.tips[2].text · Responde-se → Se responde · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.intro · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.intro · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.tips[0].text · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.tips[1].text · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.tips[1].text · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.tips[3].text · Distingue-se → Se distingue · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_hello · help.tips[2].check.why · Responde-se → Se responde · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_hello · help.mistakes[1].why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_hello · sentences[6].why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_hunt_living_room · help.tips[0].text · Escolhe-se → Se escolhe · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_numbers · help.tips[0].text · Leem-se → Se leem · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_numbers · help.tips[1].text · Acrescenta-se → Se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_numbers · help.tips[2].text · Dizem-se → Se dizem · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_numbers_100 · help.intro · une-se → se une · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_numbers_100 · help.tips[1].text · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_plurals · help.tips[0].text · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_plurals · help.tips[0].text · Pronuncia-se → Se pronuncia · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_possessives · help.tips[0].text · Escrevem-se → Se escrevem · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_prepositions · help.intro · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_prepositions · help.tips[0].text · Usam-se → Se usam · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_prepositions · help.remember[1] · aprendem-se → se aprendem · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_present_negative · help.tips[3].check.why · Nega-se → Se nega · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_pronouns · help.tips[1].trap · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_question_words · sentences[2].why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_read_canyon · help.tips[2].check.why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_read_money · help.tips[1].text · usam-se → se usam · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_speak_check · help.tips[1].examples[0].en · Escreve-se → Se escreve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_there_is · help.intro · Contrai-se → Se contrai · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/canyon · grammar[0].blocks[0].head[1].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/canyon · grammar[0].blocks[2].note · Entende-se → Se entende · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/canyon · grammar[1].blocks[1].head[1].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/canyon · grammar[1].fact · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/classroom · reading.fact · lê-se → se lê · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/diner · grammar[0].blocks[2].note · Une-se → Se une · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/diner · grammar[0].blocks[3].head[1].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/everyday · grammar[1].fact · Pronuncia-se → Se pronuncia · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/family · grammar[0].blocks[3].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/from · grammar[0].fact · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/hello · grammar[0].blocks[0].note · Dizem-se → Se dizem · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/hello · grammar[0].blocks[1].note · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/hello · grammar[0].blocks[2].blocks[1].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/hello · grammar[0].fact · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/home · grammar[1].blocks[2].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/letters · words.verbs[2].en · Escreve-se → Se escreve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/me · grammar[1].blocks[1].text · diz-se → se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_1_family · help.tips[0].text · Se diz o dono, 's e a coisa: → Diga o dono, 's e a coisa: · impersonal "se diz" reads like a manual; imperative is friendlier
+- [unnatural] app/en_a1_1_numbers_100 · help.tips[1].text · Se diz a dezena e depois a unidade → Diga a dezena e depois a unidade · same
+- [unnatural] app/en_a1_1_numbers · help.tips[2].text · Se dizem os dígitos um a um → Diga os dígitos um a um · same
+- [false comparison] book/hello · grammar[0].blocks[1].note · Não existe um “me chamo” literal: se diz → Em inglês não se diz “me chamo”, e sim · Portuguese does have "me chamo"
+- [calque] book/canyon · grammar[0].blocks[1].blocks[1].note · trocam de ofício → trocam de função · "cambian de oficio"; matches the app line
+- [false comparison] book/canyon · grammar[0].fact · Cuidado com este falso amigo: *a billion* em inglês americano é um bilhão (1,000,000,000), igual ao português do Brasil. Em Portugal, porém, um “bilião” é um mi → Boa notícia: *a billion* em inglês americano é um bilhão (1,000,000,000), igual ao português do Brasil. (Em Portugal, um “bilião” é um milhão de milhões.) · not a false friend for Brazilians; "cuidado" contradicted the rest of the line
+- [unnatural] book/diner · grammar[0].fact · é a moeda mais pequena dos Estados Unidos, menor que o *nickel* → é a menor moeda dos Estados Unidos, menor até que o *nickel* · "mais pequena" is European
+- [unnatural] book/from · grammar[0].fact · A alguém da Colômbia se diz *Colombian*, e a alguém do Canadá, *Canadian*. → Quem é da Colômbia é *Colombian*, e quem é do Canadá, *Canadian*. · stiff
+- [unnatural] book/letters · reading.en · Como a senhora se chama? → Como você se chama? · register consistent with the other adult-to-Ana lines of the level (você); "a senhora" to a young learner is stiff
+- [calque] book/me · reading.intro · e ela conta quem é → e ela diz quem é · "cuenta" is not "conta" here
+- [consistency] app/en_a1_1_vocabulary · cards[126].en · violão → violão, guitarra · app uses "guitarra" (hunt, yard sale), book "violão"
+- [consistency] book/yardsale · words.groups[1].items[1].en · violão → violão, guitarra · same
+- [consistency] book/yardsale · reading.en · um violão! → uma guitarra! · level uses "guitarra" in the app texts (red guitar)
+- [consistency] book/yardsale · grammar[1].blocks[1].rows[1].b · Aquele é um violão. → Aquela é uma guitarra. · same
+- [consistency] book/yardsale · appQuizzes.lesen[0].note · e um violão. → e uma guitarra. · same
+- [calque] book/roommate · practise[6].instruction · outro aluguel que o do anúncio do Tom → outro aluguel, diferente do anúncio do Tom · "otro ... que" is Spanish
+- [calque] book/yardsale · practise[4].instruction · com outros preços que os da Ana → com preços diferentes dos da Ana · "otros ... que" is Spanish
+- [calque] app/en_a1_1_present_affirmative · sentences[12].why · Have faz has com she. → Com she, have vira has. · "hace" calque
+- [calque] app/en_a1_1_present_affirmative · sentences[13].why · Do faz does com he. → Com he, do vira does. · "hace" calque
+- [calque] book/me · grammar[1].blocks[0].note · To be faz a pergunta sozinho. → To be forma a pergunta sozinho. · "hace la pregunta" calque
+- [unnatural] app/en_a1_1_dictation · help.intro · mas veja a correção e leve com você → mas veja a correção e guarde · stiff
+
+## a1_2
+
+- [calque] app/en_a1_2_dictation_plans · help.tips[0].text · Can se diz curto e sem força → Can se diz curto e sem ênfase · "fuerza" calque
+- [calque] app/en_a1_2_dictation_plans · help.tips[0].text · ouça a força, não a letra → ouça a ênfase, não a letra · same
+- [calque] app/en_a1_2_dictation_plans · help.tips[0].visual.rows[0].a · curto, sem força → curto, sem ênfase · same
+- [calque] app/en_a1_2_dictation_plans · help.tips[0].check.q · com força na segunda palavra → com ênfase na segunda palavra · same
+- [calque] app/en_a1_2_dictation_plans · help.tips[0].check.why · leva a força → leva a ênfase · same
+- [calque] app/en_a1_2_dictation_plans · help.intro · pela força da voz → pela ênfase da voz · same
+- [calque] app/en_a1_2_speaking_repeat · help.tips[1].text · a força da vogal mostra a diferença → a vogal forte mostra a diferença · same
+- [unnatural] app/en_a1_2_cloze_baker · inlineBlanks[9].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_comparatives · help.mistakes[2].why · Para comparar usa-se  → Para comparar, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_connectors · help.tips[0].check.why · Para escolher se usa  → Para escolher, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_connectors · help.mistakes[1].why · Para perguntar “por que?” usa-se  → Para perguntar “por que?”, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · help.tips[2].check.why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · help.mistakes[2].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[2].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[3].why · Em uma pergunta com plural se usa  → Em uma pergunta com plural, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[6].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[7].why · Em uma oferta se usa  → Em uma oferta, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[9].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[11].why · Em uma pergunta se usa  → Em uma pergunta, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[13].why · Em um pedido se usa  → Em um pedido, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[14].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_countable · sentences[15].why · Na negativa se usa  → Na negativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_dates · sentences[4].why · Com os dias da semana se usa  → Com os dias da semana, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_dates · sentences[14].why · Para dizer a data se usa  → Para dizer a data, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_food · sentences[19].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · help.tips[0].check.why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[2].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[3].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[4].why · Com you se usa  → Com you, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[5].why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[15].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_going_to · sentences[19].why · Com my parents (they) se usa  → Com my parents (they), use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · help.tips[0].check.why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · help.tips[2].check.why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · help.tips[3].check.why · Com I se usa  → Com I, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · help.mistakes[1].why · Para proibir se usa  → Para proibir, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · sentences[5].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_have_to · sentences[6].why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_imperative · help.mistakes[1].why · Para negar se usa  → Para negar, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_like_ing · help.tips[2].check.why · Com he se usa  → Com he, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_places · sentences[8].why · Com uma cidade se usa  → Com uma cidade, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_places · sentences[10].why · Com work se usa  → Com work, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · help.mistakes[0].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[0].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[1].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[2].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[4].why · Com os dias da semana se usa  → Com os dias da semana, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[6].why · Com uma data concreta se usa  → Com uma data concreta, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[8].why · Com os meses se usa  → Com os meses, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[9].why · Com as estações se usa  → Com as estações, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[10].why · Com os meses se usa  → Com os meses, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[11].why · Com os anos se usa  → Com os anos, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[12].why · Com a manhã se usa  → Com a manhã, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[13].why · Com a tarde se usa  → Com a tarde, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[14].why · Com the evening se usa  → Com the evening, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_prepositions · sentences[16].why · Com um dia da semana se usa  → Com um dia da semana, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_present_continuous · sentences[2].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_present_continuous · sentences[3].why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_present_continuous · sentences[6].why · Com the kids (they) se usa  → Com the kids (they), use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_present_continuous · sentences[10].why · Com she se usa  → Com she, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_present_continuous · sentences[12].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · help.tips[1].check.why · Em uma afirmativa se usa  → Em uma afirmativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · help.mistakes[1].why · Em afirmativas se usa  → Em afirmativas, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[2].why · Em uma afirmativa com plural se usa  → Em uma afirmativa com plural, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[3].why · Em uma afirmativa com incontável se usa  → Em uma afirmativa com incontável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[6].why · Em uma negativa com incontável se usa  → Em uma negativa com incontável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[10].why · Em uma afirmativa se usa  → Em uma afirmativa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[13].why · Em uma negativa com incontável se usa  → Em uma negativa com incontável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[14].why · Em uma negativa com plural contável se usa  → Em uma negativa com plural contável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[18].why · Em uma afirmativa com incontável se usa  → Em uma afirmativa com incontável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_quantity · sentences[19].why · Em uma pergunta com incontável se usa  → Em uma pergunta com incontável, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_routine · sentences[5].why · Com they se usa  → Com they, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_routine · sentences[13].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_routine · sentences[19].why · Com Tom and Lisa se usa  → Com Tom and Lisa, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_speaking_check · help.tips[1].check.why · Com we se usa  → Com we, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_time · sentences[10].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_time · sentences[17].why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_want · help.tips[2].check.why · Para oferecer se usa  → Para oferecer, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_want · sentences[1].why · Para oferecer algo se usa  → Para oferecer algo, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [unnatural] app/en_a1_2_write_message · help.tips[0].check.why · Com uma hora exata se usa  → Com uma hora exata, use  · "se usa" is a Spanish-style impersonal; imperative reads friendlier and more Brazilian
+- [gender] app/en_a1_2_cloze_baker · help.vocab[12].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_connectors · help.vocab[13].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_listen_diner · help.vocab[11].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_listen_phone · help.vocab[13].en · pronto → pronto, pronta · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_listen_signs · help.vocab[13].en · sozinho → sozinho, sozinha · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_vocabulary · cards[155].en · obrigado → obrigado, obrigada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_vocabulary · cards[183].en · cansado → cansado, cansada · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_vocabulary · cards[308].en · pronto → pronto, pronta · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_vocabulary · cards[327].en · sozinho → sozinho, sozinha · single-gender gloss aimed at the learner: both forms given
+- [gender] app/en_a1_2_vocabulary · cards[502].en · ocupado → ocupado, ocupada · single-gender gloss aimed at the learner: both forms given
+- [gender] book/mail · words.verbs[5].en · Não, obrigado(a). → Não, agradeço. · "obrigado(a)": gender-neutral rephrase
+- [gender] app/en_a1_2_want · help.tips[2].examples[1].en · Não, obrigado(a). → Não, agradeço. · same
+- [gender] app/en_a1_2_want · sentences[11].english · Não, obrigado(a). → Não, agradeço. · same
+- [gender] app/en_a1_2_object_pronouns · sentences[9].english · Ana e eu estamos atrasadas. → Ana e eu estamos chegando tarde. · Spanish had no gender; pt added feminine plural
+- [gender] app/en_a1_2_imperative · sentences[19].english · Não chegue atrasado! → Não se atrase! · gender-neutral and more natural
+- [gender] app/en_a1_2_connectors · help.tips[3].examples[0].en · Por que você está atrasado? → Por que você se atrasou? · gender-neutral
+- [gender] app/en_a1_2_connectors · sentences[13].english · Por que você está atrasado? → Por que você se atrasou? · gender-neutral
+- [gender] book/signs · grammar[0].blocks[2].rows[0].b · Por que você está atrasado? → Por que você se atrasou? · gender-neutral
+- [unnatural] app/en_a1_2_going_to · help.hook · O inglês copia quase palavra por palavra o nosso “vou”. → O inglês segue quase palavra por palavra o nosso “ir + verbo”. · "copia" odd
+- [unnatural] app/en_a1_2_going_to · help.tips[3].trap · “vou a Miami” → “vou para Miami” · Brazilians say "vou para"
+- [false comparison] app/en_a1_2_have_to · help.tips[1].text · Muita gente diz «You don't have to park here» querendo dizer “você não pode estacionar aqui”. É o contrário. → Em português, “não tem que” às vezes soa como “não deve”. Mas «You don't have to park here» quer dizer só “não é preciso estacionar aqui”, e não “é proibido”. · Spanish-speaker trap rewritten truthfully for Brazilian "não tem que"
+- [unnatural] app/en_a1_2_hunt_kitchen · help.intro · o artigo some e é você → o artigo desaparece e é você · "some" (pt: sumir) reads like the English word some
+- [unnatural] app/en_a1_2_hunt_supermarket · help.intro · o artigo some e é você → o artigo desaparece e é você · same
+- [unnatural] app/en_a1_2_listen_diner · help.hook · Já são quase doze da noite → Já é quase meia-noite · calque of "doce de la noche"
+- [meaning] app/en_a1_2_read_review · help.hook · Faz quinze graus abaixo de zero → Faz 15 graus Fahrenheit abaixo de zero (uns -26 °C) · passage is in Fahrenheit; "graus" alone misleads a Brazilian
+- [false comparison] app/en_a1_2_speaking_repeat · help.tips[3].text · Por isso acrescentamos um e na frente. → Por isso acrescentamos um e na frente, que na fala soa “i” (“iscola”). · Brazilian trap is the "i" sound
+- [false comparison] app/en_a1_2_speaking_repeat · help.tips[3].text · não «es-kul» → não «is-kul» · Brazilian respelling
+- [false comparison] app/en_a1_2_speaking_repeat · help.tips[3].check.options[1] · es-kul → is-kul · Brazilian respelling of the typical error
+- [false comparison] app/en_a1_2_speaking_repeat · help.tips[3].check.options[2] · eskuel → iscuól · Spanish-flavoured respelling replaced
+- [unnatural] app/en_a1_2_speaking_repeat · phrases[5].translation · O que você gostaria? → O que você vai querer? · natural Brazilian wording for What would you like?
+- [unnatural] app/en_a1_2_comparatives · help.tips[0].text · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_comparatives · help.tips[0].text · troca-se → se troca · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_comparatives · help.tips[1].text · põe-se → se põe · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_comparatives · help.tips[3].text · usa-se → se usa · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_comparatives · help.mistakes[0].why · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_connectors · sentences[0].why · Somam-se → Se somam · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_connectors · sentences[11].why · Somam-se → Se somam · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_dates · help.intro · usam-se → se usam · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_dictation_plans · help.intro · escreve-se → se escreve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_dictation_plans · help.tips[0].visual.right · escreve-se → se escreve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_dictation_plans · help.tips[2].check.why · Escreve-se → Se escreve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_food · help.tips[3].text · pede-se → se pede · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_going_to · help.intro · Usa-se → Se usa · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_going_to · help.tips[0].text · Forma-se → Se forma · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_going_to · help.mistakes[2].why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_hunt_supermarket · help.tips[1].check.why · Paga-se → Se paga · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_imperative · help.intro · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_like_ing · help.table.rows[0].cells[2] · acrescenta-se → se acrescenta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_listen_free_time · help.tips[0].text · Responde-se → Se responde · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_listen_free_time · help.tips[0].check.why · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_listen_phone · help.tips[2].text · Reage-se → Se reage · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_listen_way · help.tips[0].text · Começa-se → Se começa · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_listen_way · help.tips[2].text · dão-se → se dão · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_prepositions · help.table.columns[1] · Usa-se → Se usa · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_present_continuous · help.tips[0].text · Forma-se → Se forma · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_present_continuous · help.tips[1].text · usa-se → se usa · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_present_continuous · help.tips[2].check.why · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_read_compare · help.tips[2].examples[1].en · Chega-se → Se chega · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_read_compare · passageTranslation · Chega-se → Se chega · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_routine · help.tips[3].text · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] app/en_a1_2_want · help.tips[1].text · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/breakfast · grammar[1].blocks[0].note · Lê-se → Se lê · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/breakfast · grammar[1].blocks[1].rows[0].b · Conta-se → Se conta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/freetime · grammar[0].blocks[3].text · Ouve-se → Se ouve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/mail · grammar[0].blocks[0].note · Lê-se → Se lê · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/myday · grammar[0].blocks[2].text · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/myday · grammar[1].fact · Diz-se → Se diz · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/now · reading.fact · Ouve-se → Se ouve · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/now · grammar[0].blocks[0].note · Lê-se → Se lê · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/week · grammar[0].blocks[3].text · Pergunta-se → Se pergunta · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [unnatural] book/week · grammar[0].blocks[3].text · responde-se → se responde · enclitic "-se" is stiff/European-leaning for a friendly app; Brazilian speech says "se + verb"
+- [calque] book/week · canDo[3] · Sei contar a minha rotina → Sei falar da minha rotina · "contar" for "dizer/falar"
+- [consistency] book/mail · grammar[0].blocks[0].note · «rrim», «rrâr» → «rim», «râr» · initial h is already [x] in Portuguese; level A1.1 respells he as “rí”, have as “rév”
+- [unnatural] book/compare · reading.en · Ana: Hoje estão dez graus. → Ana: Hoje faz dez graus. · "estão dez graus" is not Brazilian
+- [unnatural] book/myday · reading.intro · Ana deve esperá-lo em um café → Ana vai esperá-lo em um café · stiff "debe"
+- [meaning] book/time · reading.intro · Um detalhe de nome: → Uma palavra nova: · unclear in source; it introduces the word "conductor"
+
+## Open (for a human)
+
+- First-person "I am tired/busy" translations stay masculine ("Estou cansado/ocupado"): no natural neutral form, and the Spanish source is masculine too. Decide: accept "(a)" or rephrase. Places: a1_1 be_negative_questions[0], present_negative[18], book me practise[2], signs words.verbs[9]; a1_2 connectors sentences[18/19], help.tips[2].check.q, help.context.en, present_continuous[7].
+- a1_2 dictation items[6]: the English is not visible in the files; check the audio/English against the translation.
+- SOURCE typo a1_2 have_to "has que" (help.tips[1].visual.left).
+- SOURCE mismatch a1_2 want sentences[13] (She'd / I'd).
+- Dialogue and Q&A pairs keep the source " — " separator (the guide bans long dashes in prose).
+- Brazilian teacher to confirm: speak_sounds phonetic claims and the respellings ("rí", "rai", "rév", "dji", "djêi", "êitch", "dâbliu").
+- Small leftovers: "uns poucos" for "a few"; lamp "luminária" vs card "abajur"; "quarteirão" vs "quadra"; "banca" vs "barraca".
+- 4 build flags "looks Spanish" are false positives (the English letter "y").

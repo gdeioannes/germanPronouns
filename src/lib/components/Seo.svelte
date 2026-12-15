@@ -104,13 +104,14 @@
 	const shownTitle = $derived(plain(title));
 	const ogLocale = $derived(LOCALES[lang]?.ogLocale ?? LOCALES[DEFAULT_LANG].ogLocale);
 	// hreflang is reciprocal: the page lists itself along with its twins, and
-	// x-default names the version a reader of no listed language should get.
+	// x-default names the version a reader of no listed language should get:
+	// for the English course, always its first language's (es), so its twins agree.
 	const langLinks = $derived(
 		alternates.length
 			? [
 					{ lang, path: here },
 					...alternates,
-					{ lang: 'x-default', path: [{ lang, path: here }, ...alternates].find((a) => a.lang === DEFAULT_LANG)?.path ?? here }
+					{ lang: 'x-default', path: [{ lang, path: here }, ...alternates].find((a) => a.lang === DEFAULT_LANG)?.path ?? (one ? withLang('es', path) : here) }
 				]
 			: []
 	);

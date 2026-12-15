@@ -18,7 +18,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import Logo from '$lib/components/Logo.svelte';
 	import { GERMAN_BOOK_COURSE, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookPdfCanonical, bookReadHref, bookSlug, hasLocalPdf, printedBooksOf } from '$lib/content/books';
-	import { ENGLISH_BOOKS_PATH, ENGLISH_HOME } from '$lib/i18n/paths';
+	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_HOME } from '$lib/i18n/paths';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { enHref, enLang, tes } from '$lib/i18n/tes';
@@ -48,8 +48,11 @@
 	const taught = $derived(en ? 'en' : 'de');
 
 	// The book's own wording, through the level's overlay in a second language.
-	const cover = $derived(en ? data.cover : inLangBookFront({ cover: data.cover }, level).cover);
-	const chapters = $derived(en ? data.chapters : data.chapters.map((c: (typeof data.chapters)[number]) => inLangChapter(c, level)));
+	// An English book is Spanish as written; in Portuguese it comes through the English course's overlay.
+	const bookCourse = $derived(en ? ENGLISH_COURSE : DEFAULT_COURSE);
+	const overlaid = $derived(!en || lang.pt);
+	const cover = $derived(overlaid ? inLangBookFront({ cover: data.cover }, level, bookCourse).cover : data.cover);
+	const chapters = $derived(overlaid ? data.chapters.map((c: (typeof data.chapters)[number]) => inLangChapter(c, level, bookCourse)) : data.chapters);
 	const badge = $derived(cover.badge ?? (en ? tes('para empezar desde cero') : t('for complete beginners')));
 	const lede = $derived(
 		cover.lede ??
@@ -59,7 +62,9 @@
 	// Mid-sentence here; English lowers its first letter, other scripts and Turkish's İ are left alone.
 	const real = $derived(lang.limited && !en ? realRaw : realRaw.charAt(0).toLowerCase() + realRaw.slice(1));
 
-	const edLang = $derived(en ? 'es' : lang.current);
+	// An English book read in Portuguese: A1–A2 are printed in Portuguese, B1 is still the Spanish edition.
+	const ptBook = $derived(en && lang.pt && hasLocalPdf(book, 'pt'));
+	const edLang = $derived(en ? (ptBook ? 'pt' : 'es') : lang.current);
 	const pdf = $derived(bookPdf(book, edLang));
 	const mb = $derived(bookMb(book, edLang));
 	// Of the PDF offered here: a second-language edition is still the first printing.
@@ -75,7 +80,9 @@
 	const places = $derived(en && cover.places ? cover.places : chapters.slice(0, 4).map((c: { world: string }) => c.world).join('; '));
 	const description = $derived(
 		en
-			? tes('{name}: un libro de inglés gratis de {pages} páginas (PDF) para el nivel {level}, explicado en español. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.', { name, pages, level })
+			? ptBook
+				? tes('{name}: un libro de inglés gratis de {pages} páginas (PDF) para el nivel {level}, explicado en portugués. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.', { name, pages, level })
+				: tes('{name}: un libro de inglés gratis de {pages} páginas (PDF) para el nivel {level}, explicado en español. Doce capítulos, cada uno en un lugar real de Estados Unidos, con historias, gramática, audio y ejercicios. Sin registro.', { name, pages, level })
 			: t('{name}: a free {pages}-page German textbook (PDF) for level {level}. Twelve chapters, each a real place, with stories, grammar, audio and exercises. No sign-up.', {
 			name,
 			pages,
@@ -90,7 +97,9 @@
 		},
 		{
 			q: tes('¿Para quién es este libro?'),
-			a: tes('Para adultos que hablan español y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en español, con los errores típicos de quien habla español. El inglés es el de Estados Unidos.', { level, cefr, badge })
+			a: ptBook
+				? tes('Para adultos que hablan portugués y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en portugués de Brasil. El inglés es el de Estados Unidos.', { level, cefr, badge })
+				: tes('Para adultos que hablan español y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en español, con los errores típicos de quien habla español. El inglés es el de Estados Unidos.', { level, cefr, badge })
 		},
 		{
 			q: tes('¿El libro tiene audio?'),
@@ -262,7 +271,7 @@
 		<div><dt>{en ? tes('Páginas') : t('Pages')}</dt><dd>{pages} <span>{en ? tes('A4, hecho para imprimir') : t('A4, made to print')}</span></dd></div>
 		<div><dt>{en ? tes('Capítulos') : t('Chapters')}</dt><dd>12 <span>{en ? tes('cada uno en un lugar real') : t('each a real place')}</span></dd></div>
 		<div><dt>{en ? tes('Palabras') : t('Words')}</dt><dd>{data.words} <span>{en ? tes('cada una con su significado') : beginner ? t('each with its meaning') : t('in word lists')}</span></dd></div>
-		<div><dt>{en ? tes('Explicado en') : t('Explained in')}</dt><dd>{en ? tes('español') : beginner ? t('your language') : t('German')} <span>{en ? tes('inglés de Estados Unidos') : beginner ? t('six language editions') : t('as courses are from B1')}</span></dd></div>
+		<div><dt>{en ? tes('Explicado en') : t('Explained in')}</dt><dd>{en ? (ptBook ? tes('portugués') : tes('español')) : beginner ? t('your language') : t('German')} <span>{en ? tes('inglés de Estados Unidos') : beginner ? t('six language editions') : t('as courses are from B1')}</span></dd></div>
 		<div><dt>{en ? tes('Edición') : t('Edition')}</dt><dd>{ed.n} <span>{ed.date}</span></dd></div>
 	</dl>
 	<p class="updates">

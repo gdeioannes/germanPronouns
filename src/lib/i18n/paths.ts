@@ -25,7 +25,7 @@ export const GERMAN_LANGS = ['tr', 'ar', 'uk', 'fr', 'es'] as const satisfies re
 export const ENGLISH_LANGS = ['es', 'pt'] as const satisfies readonly PrefixLang[];
 export type EnglishLang = (typeof ENGLISH_LANGS)[number];
 /** English-course languages whose pages search engines are told about (the rest are noindex until translated). */
-export const ENGLISH_INDEXED: readonly EnglishLang[] = ['es'];
+export const ENGLISH_INDEXED: readonly EnglishLang[] = ['es', 'pt'];
 
 export const isEnglishLang = (l: unknown): l is EnglishLang => (ENGLISH_LANGS as readonly unknown[]).includes(l);
 

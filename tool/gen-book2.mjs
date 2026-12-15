@@ -22,7 +22,10 @@ const base = flag('--url', 'http://localhost:5173');
 // A course read in one language only lives under that language's prefix (src/lib/i18n/paths.ts onlyLang);
 // its PDF sits in a folder of its own, named by that language. The German course has neither.
 const ONLY_LANG = { en_cert_a1: 'es' };
-const onlyLang = ONLY_LANG[courseId] ?? null;
+// The English course also prints a Portuguese edition (--lang pt), from the page under /pt/.
+const OTHER_LANGS = { en_cert_a1: ['pt'] };
+const askedLang = args.includes('--lang') ? args[args.indexOf('--lang') + 1] : null;
+const onlyLang = OTHER_LANGS[courseId]?.includes(askedLang) ? askedLang : (ONLY_LANG[courseId] ?? null);
 const courseDir = courseId === 'de_cert_a1' ? '' : `${courseId}/`;
 // --cover: the wraparound print cover (back + spine + front, KDP's 0.125 in = 3.175 mm
 // bleed). Spine: 0.0572 mm per page on KDP white or standard-colour paper, 0.0596 mm
@@ -41,7 +44,7 @@ const page = await browser.newPage();
 await page.setViewport({ width: 1400, height: 1000 });
 // --lang ar (or --tr): a second-language edition, printed from the page in that language.
 const tr = onlyLang ? null : args.includes('--lang') ? args[args.indexOf('--lang') + 1] : args.includes('--tr') ? 'tr' : null;
-if (onlyLang && (args.includes('--lang') || args.includes('--tr'))) throw new Error(`${courseId} has one edition, in ${onlyLang}: no --lang.`);
+if (ONLY_LANG[courseId] && (args.includes('--tr') || (askedLang && !OTHER_LANGS[courseId]?.includes(askedLang)))) throw new Error(`${courseId} prints in ${[ONLY_LANG[courseId], ...(OTHER_LANGS[courseId] ?? [])].join(' or ')} only.`);
 // The download edition's big pictures: each chapter's opener runs across two A4
 // pages (and one is the cover), where the 1400 px web copy prints at 85 dpi. They
 // get a 2800 px copy (169 dpi) from the print original, about 6 MB more per book.

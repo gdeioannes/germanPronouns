@@ -14,6 +14,7 @@
 // Adding a course: add a wording below, register it in WORDINGS, and the
 // tests (bookWording.test.ts) say which keys it still lacks.
 import { t as realT, fill, type Vars } from '$lib/i18n/t';
+import { lang } from '$lib/i18n/lang.svelte';
 
 export interface Sitting {
 	n: number;
@@ -344,10 +345,109 @@ const ENGLISH: BookWording = {
 	}
 };
 
+/** The English course read in Brazilian Portuguese (você): same book, the reader texts in Portuguese. */
+const ENGLISH_PT: BookWording = {
+	...ENGLISH,
+	reader: 'pt',
+	note: {
+		title: 'A ou an? · A or an?',
+		text: 'Antes de um som de consoante se diz a (a book), antes de um som de vogal, an (an apple). Conta o som, não a letra: an hour, a university. Quando ouvir a palavra no áudio, repare em qual das duas soa.'
+	},
+	shelf: '/ingles',
+	L: { ...ENGLISH.L, extrasCount: (n) => `${n} textos mais longos com perguntas` },
+	imprint: {
+		lang: 'pt',
+		notice: 'Versão 1, dezembro de 2026. Edição nova, em revisão: baixe a mais recente antes de imprimir.',
+		title: 'Informações legais',
+		rights: 'Todos os direitos reservados, exceto as fotos, que têm suas próprias licenças (os créditos das imagens estão no fim do livro).',
+		publisher: 'Editor',
+		country: (c) => (c === 'Germany' ? 'Alemanha' : c),
+		version: 'Versão',
+		current: 'A edição mais recente está sempre em languagequiz.org/pt/ingles.',
+		ai: 'Textos e exercícios: Language Quiz, escritos com apoio de IA (Anthropic Claude). Os documentos que aparecem, como horários, anúncios ou certificados, foram compostos para este livro, salvo indicação em contrário; as pessoas e empresas que aparecem são inventadas. A Language Quiz é independente e não tem vínculo com nenhuma organização de exames.'
+	},
+	pictureCheck: {
+		title: 'Picture check',
+		instruction: 'Escreva a palavra em inglês de cada imagem. Não olhe a página de palavras.',
+		articlesOnly: false
+	},
+	R: {
+		'Schreib mit! · your turn': 'Your turn! · Agora é você',
+		'Auch hier · also here': 'Also here · também aqui',
+		'Wörter zuerst · words first': 'Words first · palavras primeiro',
+		'Lesen · reading': 'Reading · leitura',
+		'Lesen im Alltag · reading the real thing': 'Reading the real thing · ler o autêntico',
+		'Übungen · practise {pi} of 2': 'Practice · prática {pi} de 2',
+		'Mehr Wörter · more words': 'More words · mais palavras',
+		'Sätze zum Mitnehmen · sentences to take away': 'Sentences to take away · frases para levar',
+		'Wiederholen · look back and write': 'Review · revise e escreva',
+		'Schreiben · write': 'Writing · escreva',
+		'Kapitel-Check · your score': 'Chapter check · seus pontos',
+		'Ich kann … · I can': 'I can … · eu consigo',
+		'Meine Notizen · my notes': 'My notes · minhas anotações',
+		'Bildwörterbuch · picture dictionary': 'Picture dictionary · dicionário com imagens',
+		'Lösungen · the key': 'Answers · as respostas',
+		'Notizen · notes': 'Notes · anotações',
+		'Tag {n} · day {n} of 5': 'Day {n} of 5 · dia {n} de 5',
+		'The app · die App': 'The app · o app',
+		'Right!': 'Right!',
+		'Language Quiz': 'Language Quiz',
+		'· German for English speakers': '· Inglês para falantes de português',
+		'words and story': 'palavras e história',
+		'the first rule': 'a primeira regra',
+		'the second rule, real life': 'a segunda regra, a vida real',
+		'practice': 'prática',
+		'writing and review': 'escrita e revisão',
+		'for complete beginners': 'para começar do zero',
+		'German in {n} real places: the words pinned on the things, a story in each place, and the grammar the story needs.': 'Inglês em {n} lugares reais dos Estados Unidos: as palavras sobre as coisas, uma história em cada lugar e a gramática de que a história precisa.',
+		'German, one place at a time.': 'Inglês, um lugar de cada vez.',
+		"On Instagram we show first what's new: new books, new editions of this one, new exercises and texts on the site. And every day, one short bit of German that sticks.":
+			'No Instagram mostramos primeiro o que há de novo: livros novos, novas edições deste, exercícios e textos novos no site.',
+		'Got this from a friend? All twelve books, with audio:': 'Recebeu de alguém? Todos os livros de inglês, grátis:',
+		'Scan the code with your phone camera.': 'Escaneie o código com a câmera do seu celular.',
+		'A word every day': 'E um extra',
+		'Short, funny, and you will not forget it.': 'A conta também ensina outro idioma: uma palavra curiosa por dia.',
+		'Geschafft! · You finished {level}': 'Conseguiu! · Você terminou o {level}',
+		'Your German is just getting started. Every week we add something new, and all of it is free. One short email tells you what arrived.':
+			'Seu inglês está só começando. Toda semana acrescentamos algo novo, e tudo é grátis. Um e-mail curto conta o que chegou.',
+		'A Späti at midnight. A market in Munich. A flat in Prenzlauer Berg, Sunday cake at Oma’s, the fish market at five in the morning. Twelve chapters, twelve real places, and the German you need in each of them.': 'Um diner à meia-noite, uma feira de produtores, um ônibus na cidade, uma agência dos correios, um parque num sábado de manhã. Cada capítulo é um lugar real dos Estados Unidos e o inglês de que você precisa nele.',
+		'Every chapter opens on a photograph with the words pinned to the things, so the first German you learn is what you can see.': 'Cada capítulo começa com uma fotografia com as palavras sobre as coisas: o primeiro inglês que você aprende é o que você vê.',
+		'Real German.': 'Inglês real.',
+		'A price board, a doorbell, a menu, a form at the Bürgeramt': 'Uma tabela de preços, uma campainha, um cardápio, um formulário dos correios',
+		'the texts Germany actually prints, photographed and read.': 'os textos que de fato se imprimem nos Estados Unidos, fotografados e lidos.',
+		'The whole course, A1 to C2, is free at languagequiz.org. This book is its paper half.': 'O curso completo é grátis em languagequiz.org. Este livro é a sua metade em papel.',
+		'Start free, at your level.': 'Comece grátis, no seu nível.',
+		'Every chapter is one place:': 'Cada capítulo é um lugar:',
+		'a market in Munich, a Späti at midnight, a flat in Berlin, the Bürgeramt': 'um diner, uma feira de produtores, um apartamento, a agência dos correios',
+		'A real place, with the words pinned on the things.': 'Um lugar real, com as palavras sobre as coisas.',
+		'The rest of the chapter\'s words, with pictures. Cover the English, test yourself.': 'As outras palavras do capítulo, com imagens. Cubra o português e teste-se.',
+		'Maya, Lena and Max in the situation.': '{names} na situação.',
+		'The English is underneath, small.': 'A tradução em português está embaixo, em letra pequena.',
+		'Two pages, two rules, a Mini-Check at the foot of each.': 'Duas páginas, duas regras e um Mini-check no pé de cada uma.',
+		'A photographed sign, menu, form or board, as Germany prints it.': 'Uma placa, cardápio, formulário ou quadro fotografado, do jeito que se imprime nos Estados Unidos.',
+		'Say every German word out loud as you write it. The ruled lines at the foot of a page are yours: the sentences you want to keep, the mistakes you made twice.': 'Diga em voz alta cada palavra em inglês enquanto a escreve. As linhas no pé da página são suas: as frases que você quer guardar e os erros que cometeu duas vezes.',
+		'Plurals.': 'Plurais.',
+		'Under a noun, “pl. -e” is the ending its plural adds (der Tisch, die Tische). “pl. die Häuser” is the whole plural, where the word itself changes. Printing one chapter? Print the answer pages at the back too.': 'Embaixo de um substantivo, “pl. children” é o plural completo quando a palavra muda. Se não houver nada, o plural é regular: acrescenta-se -s ou -es. “sem plural” significa que a palavra não se usa no plural. Vai imprimir um só capítulo? Imprima também as páginas de respostas do fim.',
+		'The box at the foot of a page is a fact about Germany, not grammar. Skip it or read it; it is there because the place deserved it.': 'O quadro no pé da página é uma curiosidade sobre os Estados Unidos, não gramática. Leia ou pule; ele está ali porque o lugar merecia.',
+		'Every page says which day it belongs to. A day is about 20 minutes, with one new rule at most: stop there, even if you want more. Twelve chapters, five days each, and you are through in ten weeks.': 'Cada página diz a que dia pertence. Um dia leva uns 20 minutos e traz no máximo uma regra nova: pare aí, mesmo que queira mais. Cinco dias por capítulo, e o livro avança no seu ritmo.',
+		'Every page of this book is also in the app: the same words, the same grammar, the same people, cut into small quizzes. Every answer is corrected at once, and you win medals. Scan a page code and choose App. Or open languagequiz.org, where a deck of cards picks quizzes from your book’s level every day.': 'Cada página deste livro também está no app: as mesmas palavras, a mesma gramática, as mesmas pessoas, em pequenos quizzes. Cada resposta é corrigida na hora e você ganha medalhas. Escaneie o código de uma página e escolha App. Ou abra languagequiz.org, onde um baralho escolhe todo dia quizzes do seu nível.',
+		'Write down every German word you can read on the photo, with its article if it is a noun.': 'Escreva cada palavra em inglês que você consegue ler na foto.',
+		'Write three sentences of your own with the rule of this page. Use words from the word page.': 'Escreva três frases suas com a regra desta página. Use palavras da página de palavras.',
+		'Done? Tick what you can. Check each page with its code, or with the answers on page {keyPage}. Circle what you got wrong and come back to it in a week.': 'Terminou? Marque o que você já consegue fazer. Confira cada página com o código dela ou com as respostas da página {keyPage}. Circule o que errou e volte a isso em uma semana.',
+		'Word pictures: made with AI (Google Gemini) for Language Quiz. Diagrams and design: Language Quiz.': 'Imagens de palavras: criadas com IA (Google Gemini) para a Language Quiz. Diagramas e design: Language Quiz.',
+		'In Germany': 'Nos Estados Unidos',
+		'I thought of you: a free German book with audio, level {level}. No sign-up, nothing to pay.': 'Lembrei de você: um livro grátis de inglês com áudio, nível {level}. Sem cadastro e sem pagar nada.',
+		'English': 'Português',
+		'Show the German': 'Mostrar o inglês',
+		'The German for {time}': 'O inglês de {time}'
+	}
+};
+
 const WORDINGS: Record<string, BookWording> = { de_cert_a1: GERMAN, en_cert_a1: ENGLISH };
 
 /** The wording of a course's books; an unknown course gets the German one (the engine's first customer). */
-export const bookWording = (courseId: string | null | undefined): BookWording => WORDINGS[courseId ?? ''] ?? GERMAN;
+export const bookWording = (courseId: string | null | undefined): BookWording =>
+	courseId === ENGLISH.course && lang.pt ? ENGLISH_PT : (WORDINGS[courseId ?? ''] ?? GERMAN);
 
 /** Every course that prints books. */
 export const bookCourses = (): string[] => Object.keys(WORDINGS);
@@ -358,7 +458,7 @@ export const bookCourses = (): string[] => Object.keys(WORDINGS);
  */
 export function readerT(w: BookWording, names: string[] = []): (en: string, vars?: Vars) => string {
 	if (!Object.keys(w.R).length) return realT;
-	const cast = names.slice(0, 3).join(', ').replace(/, ([^,]*)$/, ' y $1');
+	const cast = names.slice(0, 3).join(', ').replace(/, ([^,]*)$/, w.reader === 'pt' ? ' e $1' : ' y $1');
 	return (en, vars) => (en in w.R ? fill(w.R[en], { names: cast, ...vars }) : realT(en, vars));
 }
 

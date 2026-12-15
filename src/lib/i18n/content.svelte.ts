@@ -235,6 +235,33 @@ export function inLangBookFront<T>(book: T, level: string, course = DEFAULT_COUR
 	return overlay ? applyPairs(book, overlay.front) : book;
 }
 
+// ── A course's frame ─────────────────────────────────────
+// The English course's names (course name, tagline, level and exercise
+// titles) are Spanish and show everywhere, levels apart: one small map per
+// language, built by tool/portuguese/frame.mjs, imported up front.
+//   assets/content/pt/frame.en_cert_a1.json   { Spanish: Portuguese }
+const frames = import.meta.glob<Record<string, string>>('$content/*/frame.*.json', { eager: true, import: 'default' });
+const FRAME_KEYS = new Set(['title', 'name', 'tagline', 'levelTitle', 'quizTitle']);
+
+/** The map of a course's names in the reader's language, or null. */
+function frameOf(course: string): Record<string, string> | null {
+	const l = lang.local;
+	if (!l) return null;
+	const path = Object.keys(frames).find((p) => p.endsWith(`/${l}/frame.${course}.json`));
+	return path ? frames[path] : null;
+}
+
+/** Course data with its names (title, name, tagline) in the reader's language. Reactive. */
+export function inFrame<T>(value: T, course: string): T {
+	const map = frameOf(course);
+	return map ? translateDeep(value, map, FRAME_KEYS) : value;
+}
+
+/** One name of a course (a title) in the reader's language. */
+export function frameText(s: string, course: string): string {
+	return frameOf(course)?.[s] ?? s;
+}
+
 /** One string, for places that hold a single English line (a title, a label). */
 export function inLangText(s: string, level: string | null | undefined, course = DEFAULT_COURSE): string {
 	return inLang(s, level, course);

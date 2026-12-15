@@ -6,6 +6,6 @@ import { loadOverlay } from '$lib/i18n/content.svelte';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = async ({ data, params }) => {
-	if (browser && lang.limited) await loadOverlay(params.levelId);
+	if (browser && lang.limited) await loadOverlay(params.levelId, params.courseId);
 	return data;
 };

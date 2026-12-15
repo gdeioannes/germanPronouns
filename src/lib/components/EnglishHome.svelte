@@ -112,7 +112,7 @@
 	{#if first}
 		<section id="en-books" class="book-offer" aria-labelledby="en-book-title">
 			<a class="book-pic" href={read(first.level)} tabindex="-1" aria-hidden="true">
-				<img src={bookCover(first, 'es')} alt="" width="640" height="905" loading="lazy" />
+				<img src={bookCover(first, enLang())} alt="" width="640" height="905" loading="lazy" />
 			</a>
 			<div class="book-copy">
 				<p class="kicker">{tes('Nuevo · el libro · PDF gratis')}</p>
@@ -120,8 +120,8 @@
 				<p>
 					{tes('Doce capítulos, cada uno en un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. Un código en cada página abre ese capítulo en la app: revisa tus respuestas, aprende las palabras con tarjetas y escucha los textos. {n} páginas.', { n: bookPages(first) })}
 				</p>
-				<a class="primary" href={bookPdf(first, 'es')} download onclick={(e) => download(e, first.level, bookPdf(first, 'es'))}>
-					<Icon name="download" size="1.05em" /> {tes('Descargar el PDF · {mb} MB', { mb: bookMb(first, 'es') })}
+				<a class="primary" href={bookPdf(first, enLang())} download onclick={(e) => download(e, first.level, bookPdf(first, enLang()))}>
+					<Icon name="download" size="1.05em" /> {tes('Descargar el PDF · {mb} MB', { mb: bookMb(first, enLang()) })}
 				</a>
 				<a class="book-preview" href={read(first.level)}>{tes('Míralo por dentro primero')}</a>
 			</div>
@@ -134,12 +134,12 @@
 				{#each books as book (book.level)}
 					<li>
 						<a class="shelf-pic" href={read(book.level)} tabindex="-1" aria-hidden="true">
-							<img src={bookCover(book, 'es')} alt="" width="640" height="905" loading="lazy" />
+							<img src={bookCover(book, enLang())} alt="" width="640" height="905" loading="lazy" />
 						</a>
 						<a class="shelf-title" href={bookPageHref(book, enLang())}><strong lang="en">English {book.level}</strong></a>
 						<span class="shelf-sub" lang="en">{book.sub}</span>
-						<a class="shelf-link" href={bookPdf(book, 'es')} download onclick={(e) => download(e, book.level, bookPdf(book, 'es'))}>
-							<Icon name="download" size="1em" /> PDF · {bookMb(book, 'es')} MB
+						<a class="shelf-link" href={bookPdf(book, enLang())} download onclick={(e) => download(e, book.level, bookPdf(book, enLang()))}>
+							<Icon name="download" size="1em" /> PDF · {bookMb(book, enLang())} MB
 						</a>
 						<a class="shelf-link" href={read(book.level)}>{tes('Míralo por dentro')}</a>
 					</li>

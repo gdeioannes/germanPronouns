@@ -56,11 +56,47 @@ German).
   the Spanish has it.
 - Keep it as short as the Spanish: buttons sit in narrow bars on phones.
 
-## Course content (phase 2 onward)
+## Course content: A1–A2 exercises and books
 
-Written when that phase starts: the English course's Spanish explanations → Portuguese, with
-grammar terms as the Spanish has them (English term in brackets where the Spanish gives one), and
-the same "keep every English word" rule.
+- Source: `tool/portuguese/es/<level>/app/<exercise id>.json` (the app exercises, plus `_syllabus`,
+  the level page's card) and `tool/portuguese/es/<level>/book/<chapter id>.json` (the printed book,
+  plus `_front`, its title pages). Each file is a flat object `{ path: Spanish }`.
+- You write: `tool/portuguese/pt/<level>/app/…` and `…/book/…`, **same file names, same keys, same
+  order**, values in Brazilian Portuguese. Valid JSON, UTF-8. Never edit a source file.
+- The lines are the Spanish explanation of an English course: rules, hints, "why" notes after a
+  miss, translations of English sentences, word meanings, instructions, book prose. Translate the
+  Spanish into Portuguese **and keep every English word exactly**: `Al llegar de noche se dice good
+  evening` → `Ao chegar à noite, diz-se good evening` (better: `À noite, ao chegar, você diz good
+  evening`).
+- **A line that is all English stays as it is** (copy it unchanged): answer options such as `is` /
+  `are`, English labels like `To be: I am, you are`. Some lines are mixed: translate only the Spanish
+  part (`hair long brown` stays; `lejos` → `longe`).
+- **Translations of English sentences** (`english`, `translation`, `passageTranslation`,
+  `questionTranslation`, `en` on word cards): give the natural Brazilian Portuguese meaning of the
+  English, using the Spanish as a guide. Word meanings stay short, like a dictionary gloss: `estos,
+  estas` → `estes, estas`; `cocinero, chef` → `cozinheiro, chef`.
+- **Grammar talk**: where the Spanish compares with Spanish (« en español decimos… », « a diferencia
+  del español »), compare with Portuguese instead, and make it true for Portuguese. Example: Spanish
+  « Tengo 20 años » becomes Portuguese « Tenho 20 anos » (same trap: in English it is *I'm 20*). If a
+  Spanish-only point has no Portuguese equivalent, say the English rule plainly and log it.
+  Grammar terms: presente simples, passado simples, presente contínuo, present perfect (keep the
+  English name where the Spanish does), substantivo, verbo, adjetivo, pronome, artigo, preposição,
+  contável / incontável, afirmativa / negativa / pergunta.
+- **The same Spanish always gets the same Portuguese** within your level (a quiz's `categoryLabel`
+  repeats on every sentence; a check's `answer` must stay one of its `options` letter for letter).
+- Multiple-choice options in Spanish: translate them all consistently, keep their number and order.
+  Keep a deliberately wrong option deliberately wrong.
+- Book prose describes paper actions (write, tick, fold, read aloud), never app taps. Keep the page
+  codes, chapter numbers, ` · ` separators and line breaks.
+- Characters, places and stories stay as they are (Ana is from Mexico, the hostel is in Brooklyn):
+  do not move them to Brazil. Only explanations that talk about the learner's own language change.
+
+Check your level when done:
+
+    node tool/portuguese/build.mjs <level> --check
+
+It must report **0 errors** (placeholders, blanks, stars, a check's answer among its options), and
+every "missing" or "looks Spanish" flag should be fixed. Do not run the build without `--check`.
 
 ## Doubts
 

@@ -170,10 +170,10 @@ export const GERMAN_BOOK_COURSE = 'de_cert_a1';
  */
 const ENGLISH_FIRST = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-11', note: tk('First printing.') };
 export const ENGLISH_BOOKS: BookEntry[] = [
-	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, edition: ENGLISH_FIRST }
+	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, local: { pt: 58 }, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, local: { pt: 53 }, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, local: { pt: 50 }, edition: ENGLISH_FIRST },
+	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, local: { pt: 56 }, edition: ENGLISH_FIRST }
 ];
 
 // Which book files exist (keys only, nothing loaded): another course's shelf lists a level once its JSON is there.
@@ -206,8 +206,8 @@ export const bookPdf = (book: BookEntry, l: UiLang = 'en') => `${bookPdfCanonica
  * send many readers there, so that address never changes shape.
  */
 export const bookPdfCanonical = (book: BookEntry, l: UiLang = 'en') => {
-	// Another course's books sit in a folder of their own, in the one language they are explained in.
-	if (book.course && book.course !== GERMAN_BOOK_COURSE) return mediaUrl(`/books/v2/${book.course}/${book.level}/es.pdf`);
+	// Another course's books sit in a folder of their own: Spanish, or the reader's edition where one is printed (Portuguese A1–A2).
+	if (book.course && book.course !== GERMAN_BOOK_COURSE) return mediaUrl(`/books/v2/${book.course}/${book.level}/${edition(book, l) ?? 'es'}.pdf`);
 	const e = edition(book, l);
 	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { enHref } from '$lib/i18n/tes';
 	import { feedback } from '$lib/state/feedback.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import Seo from '$lib/components/Seo.svelte';
@@ -23,12 +24,12 @@
 	// In Turkish the book comes through its level's overlay: the explanations,
 	// the word meanings and the translations change; the German stays.
 	const W = $derived(bookWording(data.book.courseId));
-	// A book whose explanations are not in English (English for Spanish speakers) is written in its reader's language already: no overlay.
+	// The English course's book is written in Spanish: only its Portuguese reader gets an overlay.
 	const book = $derived(
-		lang.limited && W.reader === 'en'
+		lang.limited && (W.reader === 'en' || W.reader === 'pt')
 			? {
-					...inLangBookFront(data.book, data.book.level),
-					chapters: data.book.chapters.map((c) => inLangChapter(c, data.book.level))
+					...inLangBookFront(data.book, data.book.level, data.book.courseId),
+					chapters: data.book.chapters.map((c) => inLangChapter(c, data.book.level, data.book.courseId))
 				}
 			: data.book
 	);
@@ -68,7 +69,7 @@
 		fromQuiz
 			? { href: `/course/${data.book.courseId}/quiz/${fromQuiz}`, label: t('Back to the exercise') }
 			: fromBooks
-				? { href: englishBook ? '/es/ingles/libros' : '/books', label: t('The books') }
+				? { href: englishBook ? enHref('/ingles/libros') : '/books', label: t('The books') }
 				: { href: returnTo.path, label: returnLabel(returnTo.path) }
 	);
 	onMount(() => {

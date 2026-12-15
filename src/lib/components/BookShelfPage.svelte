@@ -137,24 +137,24 @@
 		{#each shelf as book (book.level)}
 			<li class="book" id={book.file}>
 				<a class="cover-link" href={bookReadHref(courseHref, book, 'books')} tabindex="-1" aria-hidden="true">
-					<img class="cover" src={bookCover(book, en ? 'es' : lang.current)} alt="" width="640" height="905" loading="lazy" />
+					<img class="cover" src={bookCover(book, en ? enLang() : lang.current)} alt="" width="640" height="905" loading="lazy" />
 				</a>
 				<div class="text">
 					<p class="where">{book.level}{#if !en && lang.limited && !levelTranslated(book.level)} · {t('Explained in German')}{/if}</p>
 					<h2 lang={en ? 'en' : 'de'}><a href={bookPageHref(book, enLang())}>{name(book)} · {book.sub}</a></h2>
 					<div class="actions">
 						<a class="primary" href={bookReadHref(courseHref, book, 'books')}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
-						{#if pdfOffered(book, en ? 'es' : lang.current)}
+						{#if pdfOffered(book, en ? enLang() : lang.current)}
 							<a
 								class="secondary"
-								href={bookPdf(book, en ? 'es' : lang.current)}
+								href={bookPdf(book, en ? enLang() : lang.current)}
 								download
 								onclick={(e) => {
 									trackBookDownload(en ? `English ${book.level}` : book.level, 'books');
-									feedback.beforeDownload(e, { href: bookPdf(book, en ? 'es' : lang.current), book: en ? `English ${book.level}` : book.level });
+									feedback.beforeDownload(e, { href: bookPdf(book, en ? enLang() : lang.current), book: en ? `English ${book.level}` : book.level });
 								}}
 							>
-								<Icon name="download" size="1.05em" /> PDF · {bookMb(book, en ? 'es' : lang.current)} MB
+								<Icon name="download" size="1.05em" /> PDF · {bookMb(book, en ? enLang() : lang.current)} MB
 							</a>
 						{/if}
 						<a class="secondary" href={bookPageHref(book, enLang())}>{en ? tes('Qué hay dentro') : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>

@@ -353,7 +353,7 @@ I ____ that book last year. It was great. (read) | read | reads, readed, reading
 	fill('en_a2_1_past_negative_questions', "Pasado simple: didn't y did you…?", {
 		covers: ['en21.past-negative-questions'],
 		hook: `En pasado, el que lleva el pasado es did: después de didn't y de did, el verbo vuelve a su forma simple.`,
-		intro: `Para negar y preguntar en pasado simple, el inglés usa did: I didn't go (no fui), Did you go? (¿fuiste?). Did ya lleva el pasado, así que el verbo principal vuelve a su forma base: didn't go, no «didn't went»; Did you go?, no «Did you went?». Es el error más común, porque en español el verbo sí cambia. Es la misma idea que ya conoces del presente con do y does, pero did vale para todas las personas. Con to be no se usa did: Was it good? Wasn't.`,
+		intro: `Para negar y preguntar en pasado simple, el inglés usa did: I didn't go (no fui), Did you go? (¿fuiste?). Did ya lleva el pasado, así que el verbo principal vuelve a su forma base: didn't go, no «didn't went»; Did you go?, no «Did you went?». Es el error más común, porque en español el verbo sí cambia. Es la misma idea que ya conoces del presente con do y does, pero did vale para todas las personas. Con to be no se usa did: Was it good? No, it wasn't.`,
 		tips: [
 			rule(`Negativo: didn't + verbo base`, `didn't (did not) + verbo en forma base, para todas las personas. I didn't go. She didn't call. They didn't eat. El verbo no lleva ni -ed ni forma irregular: ya está el pasado en didn't.`, [[`I didn't go. She didn't call.`, `No fui. Ella no llamó.`, `didn't go,didn't call`], [`We did not see the movie.`, `No vimos la película.`, `did not see`]], [`Ana didn't ____ me. (call)`, `call`, `called / calls`, `Después de didn't, el verbo va en forma base.`], { trap: `«I didn't went» es el error más común: didn't ya lleva el pasado, así que el verbo es go.`, visual: pairs(`afirmativo`, `negativo`, [[`I went`, `I didn't go`], [`She called`, `She didn't call`], [`We ate`, `We didn't eat`], [`They saw it`, `They didn't see it`]], `En el negativo, el verbo vuelve a la forma base.`) }),
 			rule(`Pregunta: Did + sujeto + verbo base`, `Did va primero, después el sujeto, después el verbo en forma base. Did you go? Did she call? Con palabras de pregunta: Where did you go? What did they eat? Respuestas cortas: Yes, I did. / No, I didn't.`, [[`Did you go to the party?`, `¿Fuiste a la fiesta?`, `Did you go`], [`Where did she live?`, `¿Dónde vivía?`, `Where did she live`]], [`Did he ____ the book? (read)`, `read`, `reads / readed`, `Después de did, el verbo es base.`], { visual: { kind: `bracket`, columns: [`palabra`, `did`, `sujeto`, `verbo base`], hot: [1], caption: `Did va delante del sujeto; el verbo se queda en base.`, rows: [{ cells: [`Where`, `did`, `you`, `go?`], en: `¿Adónde fuiste?` }, { cells: [`What`, `did`, `she`, `eat?`], en: `¿Qué comió?` }, { cells: [``, `Did`, `they`, `win?`], en: `¿Ganaron?` }] } }),
@@ -1922,11 +1922,11 @@ The next day, while we [were walking|walk · we|walk,was walking,are walking|Acc
 That was the [worst|bad · the … trip|baddest,worse,most bad|Bad es irregular: the worst.] trip of my life, but I loved the city. I [used to|antes, pero ya no|use to,was used to,am used to|Antes odiaba el invierno y ya no: used to.] hate winter, and now I like it. I have [never|ni una vez|ever,yet,just|Nunca he estado: never, entre have y el participio.] been so cold in my life. [Since|desde|For,Ago,Last|Since + punto de partida: since then.] then I [have visited|visit · I|visited,visit,am visiting|Since pide presente perfecto: have visited.] Chicago three times, and I've [already|ya|yet,ever,ago|Afirmativa, ya: already.] bought a winter coat for the next trip.
 
 Have you ever been to Chicago in winter?`,
-		tr: `Hace dos años viajé a Chicago para visitar a mi primo. Cuando aterrizó el avión, estaba nevando. Era el día más frío del año: ¡solo cinco grados Fahrenheit!
+		tr: `Hace dos años viajé a Chicago para visitar a mi prima. Cuando aterrizó el avión, estaba nevando. Era el día más frío del año: ¡solo cinco grados Fahrenheit!
 
 Esperaba mi maleta cuando oí mi nombre por el altavoz. Un empleado me dijo: «Su maleta no llegó. ¡Se fue a Miami!»
 
-Mi primo me hizo un té caliente y me dio un abrigo grande. Era suyo, pero era cálido, y me encantó.
+Mi prima me hizo un té caliente y me dio un abrigo grande. Era suyo, pero era cálido, y me encantó.
 
 Al día siguiente, mientras caminábamos junto al lago, un hombre nos pidió indicaciones. Cruzamos un puente y encontramos una cafetería pequeña.
 

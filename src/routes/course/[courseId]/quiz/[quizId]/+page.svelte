@@ -71,7 +71,7 @@
 	import { onMount, setContext, tick, untrack } from 'svelte';
 	import { BOOK_CHIP } from '$lib/components/quiz/BookChip.svelte';
 	import type { PageData } from './$types';
-	import { inLang, inLangQuiz, localGloss } from '$lib/i18n/content.svelte';
+	import { inFrame, inLang, inLangQuiz, localGloss } from '$lib/i18n/content.svelte';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { BOOK_PARAM, listQuizHref, loadList, placeInList, type QuizList } from '$lib/state/bookOpen';
 	import { page } from '$app/state';
@@ -79,7 +79,7 @@
 	import { feedback } from '$lib/state/feedback.svelte';
 
 	let { data }: { data: PageData } = $props();
-	const { course, next, previous, related, position, levelCount, levelTitle, deck } = $derived(data);
+	const { course, next, previous, related, position, levelCount, levelTitle, deck } = $derived(inFrame(data, data.course.id));
 	// In Turkish mode the exercise and its word list come through the level's
 	// Turkish overlay (English content stays the source).
 	const quiz = $derived(inLangQuiz(data.quiz));

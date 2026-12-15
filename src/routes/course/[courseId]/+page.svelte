@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { tes } from '$lib/i18n/tes';
+	import { inFrame } from '$lib/i18n/content.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
 	import { ENGLISH_IMAGE, ENGLISH_IMAGE_ALT, breadcrumbLd, clip, courseLd } from '$lib/seo';
@@ -43,7 +44,7 @@
 	let { data }: { data: PageData } = $props();
 	// Every level is dealt in every language: A1–A2 come translated, B1–C2 as
 	// they are (German explanations, English button).
-	const course = $derived(data.course);
+	const course = $derived(inFrame(data.course, data.course.id));
 	const taught = $derived(learning(course.id));
 
 	// Loading runs on mount, not in an $effect: hydrateStats both reads and
