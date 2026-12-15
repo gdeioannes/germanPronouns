@@ -1,9 +1,9 @@
 import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
-import { ENGLISH_COURSE, englishPages, languagePages, localPages, PREFIX_LANGS, withLang } from './src/lib/i18n/paths';
+import { ENGLISH_COURSE, englishPages, languagePages, localPages, PREFIX_LANGS, withLang, type EnglishBook } from './src/lib/i18n/paths';
 
 // The content bundles: typed JSON, one per course, plus the shared noun and
 // verb collections. Aliased rather than imported by relative path so a route
@@ -23,7 +23,12 @@ const bundle = JSON.parse(readFileSync(`${content}/courses/${catalog.defaultCour
 // a language that explains only English (Portuguese) has no German pages.
 const english = JSON.parse(readFileSync(`${content}/courses/${ENGLISH_COURSE}.json`, 'utf8')) as typeof bundle;
 const germanPages = localPages(catalog.defaultCourseId, bundle.quizzes);
-const englishPaths = englishPages(english.quizzes);
+// Its books, for the App side of each printed page (book2/<course>/a1_1.json for A1.1).
+const englishBooks = [...new Set(english.quizzes.map((q) => q.level).filter((l): l is string => !!l))].flatMap((level) => {
+	const file = `${content}/book2/${ENGLISH_COURSE}/${level.toLowerCase().replace('.', '_')}.json`;
+	return existsSync(file) ? [{ level, ...(JSON.parse(readFileSync(file, 'utf8')) as { chapters: EnglishBook['chapters'] }) }] : [];
+});
+const englishPaths = englishPages(english.quizzes, englishBooks);
 const localEntries = PREFIX_LANGS.flatMap((l): `/${string}`[] =>
 	languagePages(l, germanPages, englishPaths).map((path) => withLang(l, path) as `/${string}`)
 );

@@ -176,7 +176,7 @@ export function pageCourse(pathname: string, active = ''): string {
 }
 
 /** The English course's bare paths: each is published once per ENGLISH_LANGS language (/es/…, /pt/…). */
-export function englishPages(quizzes: { id: string; level?: string | null }[]): string[] {
+export function englishPages(quizzes: { id: string; level?: string | null }[], books: EnglishBook[] = []): string[] {
 	const levels = [...new Set(quizzes.map((q) => q.level).filter((l): l is string => !!l))];
 	return [
 		ENGLISH_HOME,
@@ -185,8 +185,28 @@ export function englishPages(quizzes: { id: string; level?: string | null }[]): 
 		ENGLISH_LEVEL_TEST,
 		`/course/${ENGLISH_COURSE}`,
 		...levels.map((l) => `/course/${ENGLISH_COURSE}/level/${l}`),
-		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`)
+		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`),
+		...englishBookPages(books)
 	];
+}
+
+/** An English book as the page list needs it: its level and each chapter's App lists. */
+export type EnglishBook = { level: string; chapters: { id: string; appQuizzes?: Record<string, unknown[] | undefined> }[] };
+
+/**
+ * The English books' chapter pages and the App side of every printed page
+ * ("/course/en_cert_a1/book2/A1.1/hello/app/woerter"). A page code sends a
+ * reader who picked "App" straight there, and no page links to it, so the
+ * prerender has to be told, or every such code lands on "page not found".
+ */
+export function englishBookPages(books: EnglishBook[]): string[] {
+	return books.flatMap((b) =>
+		b.chapters.flatMap((c) => {
+			const chapter = `/course/${ENGLISH_COURSE}/book2/${b.level}/${c.id}`;
+			const parts = Object.entries(c.appQuizzes ?? {}).filter(([, picks]) => picks?.length).map(([part]) => `${chapter}/app/${part}`);
+			return [chapter, ...parts];
+		})
+	);
 }
 
 /** Where the same page lives in another language: "/tr/about" in Arabic → "/ar/about", in English → "/about". */

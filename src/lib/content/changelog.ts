@@ -76,6 +76,15 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-15",
+    course: "en_cert_a1",
+    title: "Los códigos de los libros abren la app otra vez",
+    items: [
+      "Si escaneabas el código de una página del libro y elegías «App», salía «página no encontrada». Pasaba en todas las páginas de los cuatro libros, de A1.1 a A2.2. Ya está arreglado: «App» abre los ejercicios de esa página.",
+      "Como el sitio recuerda tu elección, después del primer error fallaban también todos los códigos siguientes. Ahora funcionan todos, sin hacer nada.",
+    ],
+  },
+  {
     date: "2026-12-14",
     title: "The matching game, in more places",
     items: [

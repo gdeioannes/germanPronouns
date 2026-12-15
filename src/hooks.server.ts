@@ -12,6 +12,7 @@
 
 import { catalog, loadCourse } from '$lib/content';
 import { serverLang } from '$lib/i18n/lang.svelte';
+import { loadBook2 } from '$lib/domain/book2';
 import { preloadLanguage } from '$lib/i18n/content.svelte';
 import { ENGLISH_COURSE, englishPages, languagePages, localPages, onlyLang, pathLang, withLang, type PrefixLang } from '$lib/i18n/paths';
 import type { Handle } from '@sveltejs/kit';
@@ -28,7 +29,10 @@ const sets = new Map<PrefixLang, Set<string>>();
 async function twinsIn(l: PrefixLang): Promise<Set<string>> {
 	lists ??= Promise.all([loadCourse(catalog.defaultCourseId), loadCourse(ENGLISH_COURSE)]).then(([german, english]) => ({
 		german: localPages(german.id, german.quizzes),
-		english: englishPages(english.quizzes)
+		english: englishPages(
+			english.quizzes,
+			[...new Set(english.quizzes.map((q) => q.level).filter((x): x is string => !!x))].flatMap((level) => loadBook2(ENGLISH_COURSE, level) ?? [])
+		)
 	}));
 	const { german, english } = await lists;
 	if (!sets.has(l)) sets.set(l, new Set(languagePages(l, german, english)));
