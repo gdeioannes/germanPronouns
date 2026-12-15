@@ -4,6 +4,7 @@
 
 import type { Quiz, QuizType } from '$lib/content/types';
 import { lang, type LocalLang } from '$lib/i18n/lang.svelte';
+import { SEARCH_TOPICS } from '$lib/content/searchTopics';
 import { learning } from '$lib/domain/learning';
 import { tesk } from '$lib/i18n/tes';
 
@@ -294,6 +295,12 @@ export function quizTitle(quiz: Quiz): string {
 	const level = quiz.type === 'vocabulary' ? (quiz.level ?? '') : cefrOf(quiz.level);
 	const german = `${taught(quiz)} ${level}`.trim();
 	const kind = `${german} ${KIND_LABEL[quiz.type]}`;
+	// The A1–B1 drills lead with the English term people search for.
+	const english = SEARCH_TOPICS[quiz.id];
+	if (english) {
+		const fits = [`${english} – ${kind} | ${SITE_NAME}`, `${english} – ${kind}`];
+		return fits.find((t) => t.length <= 70) ?? `${english} – ${german}`;
+	}
 	// Longest first; a long topic sheds the site name, then the kind.
 	const fits = [`${topic} – ${kind} | ${SITE_NAME}`, `${topic} – ${kind}`, `${topic} – ${german}`];
 	return fits.find((t) => t.length <= 70) ?? shortenTopic(topic, german);

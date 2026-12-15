@@ -158,7 +158,10 @@ export const GET: RequestHandler = async () => {
 		[['en', bare], ...INDEXED_LANGS.map((l) => [l, withLang(l, bare)]), ['x-default', bare]]
 			.map(([l, path]) => `\n    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE_URL}${path}"/>`)
 			.join('');
-	const all = urls.flatMap((u) =>
+	// A file served from the media bucket is on another host, which this sitemap
+	// may not list: the pages link it instead.
+	const own = urls.filter((u) => u.loc.startsWith('/'));
+	const all = own.flatMap((u) =>
 		twinned.has(u.loc)
 			? [u, ...INDEXED_LANGS.map((l) => ({ ...u, loc: withLang(l, u.loc) }))].map((v) => ({ ...v, bare: u.loc as string | null }))
 			: [{ ...u, bare: null as string | null }]

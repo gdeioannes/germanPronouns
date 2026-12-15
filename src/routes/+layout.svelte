@@ -24,6 +24,7 @@
 	import { feedback } from '$lib/state/feedback.svelte';
 	import { progress } from '$lib/state/progress.svelte';
 	import { onMount } from 'svelte';
+	import { startup } from '$lib/domain/startup';
 	import { lang, setLang, startLang } from '$lib/i18n/lang.svelte';
 	import { routeOpenAsIs, routeTranslated } from '$lib/i18n/available';
 	import { t } from '$lib/i18n/t';
@@ -201,6 +202,8 @@
 
 	// Counts real use for the feedback card (five minutes before it may ask).
 	onMount(() => feedback.start());
+	// From here on an error may replace the page (see $lib/domain/startup).
+	onMount(() => void (startup.done = true));
 
 	// Remembers the last non-menu page, so a menu page's back arrow returns
 	// there (home or the deck) rather than always home.

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { absoluteUrl, bookLd, bookShelfLd, chatDescription, chatTitle, clip, courseLd, learningResourceLd, quizDescription, quizTitle, titleWithSite, topicOf } from './seo';
 import type { PopulatedCourse, Quiz } from './content/types';
+import { SEARCH_TOPICS } from './content/searchTopics';
 import course from '$content/courses/de_cert_a1.json';
 
 describe('seo helpers', () => {
@@ -79,6 +80,15 @@ describe('accessibility metadata', () => {
 
 describe('exercise titles across the course', () => {
 	const quizzes = (course as unknown as PopulatedCourse).quizzes;
+
+	it('names every A1–B1 drill in English for search, and nothing that is gone', () => {
+		const drills = quizzes.filter((q) => q.type === 'fillBlank' && /^(A1|A2|B1)/.test(q.level ?? '') && q.id.startsWith('quest_'));
+		expect(drills.map((q) => q.id).filter((id) => !SEARCH_TOPICS[id])).toEqual([]);
+		const ids = new Set(quizzes.map((q) => q.id));
+		expect(Object.keys(SEARCH_TOPICS).filter((id) => !ids.has(id))).toEqual([]);
+		const dative = quizzes.find((q) => q.id === 'quest_a2_1_dativ_praep')!;
+		expect(quizTitle(dative)).toBe('Dative prepositions (Dativpräpositionen) – German A2 exercise');
+	});
 
 	it('gives every exercise its own title — a shared one splits its search ranking', () => {
 		const seen = new Map<string, string>();

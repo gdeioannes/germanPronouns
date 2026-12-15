@@ -4,6 +4,22 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="text-scale" content="scale" />
+		<!-- The PDFs left this host for the media bucket (27 Nov 2026), but Google
+		     and saved links still send people to the old addresses, which only
+		     reach the 404 page: go to the book's own page instead. -->
+		<script>
+			(function () {
+				var m = /^\/books\/v2\/(?:de_cert_a1_)?([abc][12])[_.]([12])(?:[_/]([a-z]{2}))?\.pdf$/i.exec(location.pathname);
+				var to = null;
+				if (m) {
+					var l = (m[3] || 'en').toLowerCase();
+					// Only A1 and A2 have translated book pages.
+					to = (/^a/i.test(m[1]) && /^(tr|ar|uk|fr|es)$/.test(l) ? '/' + l : '') + '/books/' + m[1].toLowerCase() + '-' + m[2];
+				} else if (/^\/books\/charts\/.+\.pdf$/.test(location.pathname)) to = '/charts';
+				else if (/^\/books\/literature\/.+\.pdf$/.test(location.pathname)) to = '/literature';
+				if (to) location.replace(to + location.search);
+			})();
+		</script>
 		<!-- Calm effects, applied before first paint so no flashy animation
 		     starts before the settings load. Mirrors SettingsKeys.calmEffects. -->
 		<script>
