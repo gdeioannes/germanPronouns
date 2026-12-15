@@ -20,7 +20,7 @@
 	import { setContext, untrack } from 'svelte';
 	import { bookInstaImage, bookInstaPost } from '$lib/domain/bookInsta';
 	import { INSTAGRAM, NEWS_TERMS, NEWS_TEXT, newsIdAt, newsUrl, type NewsId, type NewsSpot } from '$lib/domain/bookNews';
-	import { SITTINGS as GERMAN_SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseOf, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
+	import { SITTINGS as GERMAN_SITTINGS, chapterKey, pagesPerChapter, picturedWords, practiseLayout, scoreLines, speakerLine, type Book2, type BookExtra, type Chapter, type PhotoCredit } from '$lib/domain/book2';
 
 	interface Qr {
 		svg: string;
@@ -96,7 +96,9 @@
 	 * also brings the day plan and the chapter score: a guided book.
 	 */
 	const PAGES = $derived(pagesPerChapter(book));
-	const guided = $derived(PAGES === 12);
+	const guided = $derived(PAGES >= 12);
+	/** Long chapters (fourteen pages): the reading on a spread of its own, practice on three pages. */
+	const long = $derived(PAGES === 14);
 	const photoBase = $derived(hd ? '/img/photo' : '/img/photo/web');
 	/** The photos that fill a page or two: the openers and the front cover. */
 	const bigBase = $derived(hd ? '/img/photo' : wide ? '/img/photo/wide' : '/img/photo/web');
@@ -135,7 +137,6 @@
 	const DAY_EN: Record<number, string> = { 1: tk('words and story'), 2: tk('the first rule'), 3: tk('the second rule, real life'), 4: tk('practice'), 5: tk('writing and review') };
 	/** A word too long for its tile. Two short words ("reception desk") break at the space and keep their size, in a book without articles. */
 	const longWord = (de: string) => (W.articles ? bare(de).length : Math.max(...bare(de).split(/[s-]+/).map((x) => x.length))) > 12;
-	const split = <T,>(xs: T[], n: number): [T[], T[]] => [xs.slice(0, n), xs.slice(n)];
 	/**
 	 * The picture dictionary's grid for n words: three to five columns, the
 	 * pictures as large as the page holds. Five columns of 24 mm pictures
@@ -163,7 +164,13 @@
 	// a word pinned low on the right, which is left off.
 	const coverPins = $derived((coverChapter.opener.labels ?? []).filter((l) => l.y <= 52 && (cover || !(l.y > 43 && l.x > 60))).slice(0, 6));
 	/** The cities the chapters visit, in a fixed order, for the front's route line (the course's list, W.cities). */
-	const coverCities = $derived(W.cities.filter((city) => book.chapters.some((c) => c.world.includes(city))).slice(0, W.course === 'de_cert_a1' ? undefined : 6));
+	// Another course's line stays on one line: six cities at most, and no more letters than fit (about 46).
+	const coverCities = $derived(
+		W.cities
+			.filter((city) => book.chapters.some((c) => c.world.includes(city)))
+			.slice(0, W.course === 'de_cert_a1' ? undefined : 6)
+			.filter((city, i, all) => W.course === 'de_cert_a1' || all.slice(0, i + 1).join('').length <= 46)
+	);
 	/** The cover's "free to share" link: the shelf in this edition's language, tagged as arriving from a PDF. */
 	// Another course's books have a shelf of their own (the English ones: /es/ingles/libros, or /pt/… for the Portuguese edition).
 	const ownShelf = $derived(W.lang === 'de' ? '' : W.reader === 'pt' ? '/pt/ingles/libros' : '/es/ingles/libros');
@@ -784,14 +791,14 @@
 		<div class="how-cols">
 			<div>
 				<p>{t('Every chapter is one place:')} {book.cover?.places ?? t('a market in Munich, a Späti at midnight, a flat in Berlin, the Bürgeramt')}. {t('The place gives you the words, the words carry the story, and the story carries the grammar. You never learn a rule before you have met it in a sentence.')}</p>
-				<p>{guided ? t('The chapters all have the same twelve pages, so you always know where you are:') : t('The chapters all have the same ten pages, so you always know where you are:')}</p>
+				<p>{long && W.long ? W.long.pages : guided ? t('The chapters all have the same twelve pages, so you always know where you are:') : t('The chapters all have the same ten pages, so you always know where you are:')}</p>
 				<ol class="pages">
 					<li><b>{t('The photo.')}</b> {t('A real place, with the words pinned on the things.')}</li>
 					<li><b>{t('Words first.')}</b> {t('The rest of the chapter\'s words, with pictures. Cover the English, test yourself.')}</li>
-					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level, book.courseId)} Try it in German: there is no translation here.{:else}{' '}{t('The English is underneath, small.')}{/if}</li>
+					<li><b>{t('Reading.')}</b> {t('Maya, Lena and Max in the situation.')}{#if hidesEnglish(book.level, book.courseId)} Try it in German: there is no translation here.{:else}{' '}{long && W.long ? W.long.translation : t('The English is underneath, small.')}{/if}</li>
 					<li><b>{t('Grammar, twice.')}</b> {t('Two pages, two rules, a Mini-Check at the foot of each.')}</li>
 					<li><b>{t('Reading the real thing.')}</b> {t('A photographed sign, menu, form or board, as Germany prints it.')}</li>
-					<li><b>{t('Practice, two pages.')}</b> {t('Write in the book. The answers are at the back, not on the page.')}</li>
+					<li><b>{long && W.long ? W.long.practice : t('Practice, two pages.')}</b> {t('Write in the book. The answers are at the back, not on the page.')}</li>
 					{#if guided}<li><b>{t('More words, and a text of your own.')}</b> {t('The words no photo shows, a look back at earlier chapters, and five lines you write after a model.')}</li>{/if}
 					<li><b>{t('Listen, speak, I can.')}</b> {t('The QR codes, and the four things you can now do.')}</li>
 					<li><b>{t('The picture dictionary.')}</b> {t('Every pictured word of the chapter on one page.')}</li>
@@ -863,8 +870,10 @@
 
 	{#each book.chapters as c, i (c.id)}
 		{@const p = firstPage(i)}
-		{@const prac = practiseOf(c, W)}
-		{@const [prac1, prac2] = split(prac, Math.ceil(prac.length / 2))}
+		{@const pracPages = practiseLayout(c, W).pages}
+		<!-- A long chapter: one more reading page (R), and the extra spread starts after however many practice pages there are (M). -->
+		{@const R = c.long ? 1 : 0}
+		{@const M = p + 6 + R + pracPages.length}
 
 		<!-- 1 · Opener: the left page of the opening spread; the plate holds the words not pinned on the photo -->
 		{@const pinned = new Set((c.opener.labels ?? []).map((l) => bare(l.de)))}
@@ -937,7 +946,7 @@
 		</section>
 
 		<!-- 3 · Reading -->
-		<section class="page {side(p + 2)} reading" class:coded={pages[c.id]?.lesen} data-accent={c.accent} data-at="{c.id}/lesen">
+		<section class="page {side(p + 2)} reading" class:long-text={c.long} class:coded={pages[c.id]?.lesen} data-accent={c.accent} data-at="{c.id}/lesen">
 			{@render pageCode(c, 'lesen', W.L.codeReading)}
 			<header class="head small">
 				<p class="eyebrow">{c.german ? 'Lesen' : t('Lesen · reading')}{@render day(1)}</p>
@@ -959,18 +968,35 @@
 					{#each c.reading.photos as ph (ph.photo)}{@render photo(ph.photo, ph.caption, 'small')}{/each}
 				</div>
 			</div>
+			{#if !c.long}
 			{#if !hidesEnglish(book.level, book.courseId)}<p class="en"><b>{t('English')}</b> · {c.reading.en}</p>{/if}
 			<div class="flow">
 				{#each c.reading.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
 			</div>
+			{/if}
 			{@render filler(c.german ? 'Schreib einen Satz aus dem Text ab, den du dir merken möchtest. Schreib dann einen eigenen Satz in der gleichen Form.' : t('Copy the two sentences of the text you want to remember, then write one of your own in the same shape.'), c.german)}
-			{@render fact(c.reading.fact)}
+			{#if !c.long}{@render fact(c.reading.fact)}{/if}
 			{@render foot(p + 2, c)}
 		</section>
+		{#if c.long}
+			<section class="page {side(p + 3)} reading after" data-accent={c.accent} data-at="{c.id}/lesen-2">
+				<header class="head small">
+					<p class="eyebrow">{W.long?.after ?? t('Lesen · reading')}{@render day(1)}</p>
+					<h2 lang={W.lang}>{c.reading.title}</h2>
+				</header>
+				{#if !hidesEnglish(book.level, book.courseId)}<p class="en"><b>{t('English')}</b> · {c.reading.en}</p>{/if}
+				<div class="flow">
+					{#each c.reading.tasks as ex, e (e)}<ExerciseBlock {ex} n={e + 1} german={c.german} />{/each}
+				</div>
+				{#if W.long}{@render filler(W.long.retell)}{/if}
+				{@render fact(c.reading.fact)}
+				{@render foot(p + 3, c)}
+			</section>
+		{/if}
 
 		<!-- 4–5 · Grammar -->
 		{#each c.grammar as g, gi (g.heading)}
-			<section class="page {side(p + 3 + gi)} grammar" class:coded={pages[c.id]?.[`grammatik-${gi + 1}`]} data-accent={c.accent} data-at="{c.id}/grammatik-{gi + 1}">
+			<section class="page {side(p + 3 + R + gi)} grammar" class:coded={pages[c.id]?.[`grammatik-${gi + 1}`]} data-accent={c.accent} data-at="{c.id}/grammatik-{gi + 1}">
 				{#if g.check}{@render pageCode(c, `grammatik-${gi + 1}`, W.L.codeCheck)}{/if}
 				<header class="head small">
 					<p class="eyebrow"><span lang={W.lang}>{W.L.grammar}</span> · {gi + 1} {c.german ? 'von' : t('of')} {c.grammar.length}{@render day(2 + gi)}</p>
@@ -984,12 +1010,12 @@
 				</div>
 				{@render filler(c.german ? 'Schreib eigene Sätze mit der Regel von dieser Seite. Benutze Wörter aus diesem Kapitel.' : t('Write three sentences of your own with the rule of this page. Use words from the word page.'), c.german)}
 				{@render fact(g.fact)}
-				{@render foot(p + 3 + gi, c)}
+				{@render foot(p + 3 + R + gi, c)}
 			</section>
 		{/each}
 
 		<!-- 6 · Real-world reading -->
-		<section class="page {side(p + 5)} document" class:coded={pages[c.id]?.alltag} data-accent={c.accent} data-at="{c.id}/alltag">
+		<section class="page {side(p + 5 + R)} document" class:coded={pages[c.id]?.alltag} data-accent={c.accent} data-at="{c.id}/alltag">
 			{@render pageCode(c, 'alltag', W.L.codeCheck)}
 			<header class="head small">
 				<p class="eyebrow">{c.german ? 'Lesen im Alltag' : t('Lesen im Alltag · reading the real thing')}{@render day(3)}</p>
@@ -1009,23 +1035,25 @@
 				{@render filler(c.german ? 'Schreib jedes deutsche Wort auf, das du auf dem Foto lesen kannst, bei Nomen mit Artikel.' : t('Write down every German word you can read on the photo, with its article if it is a noun.'), c.german)}
 			{/if}
 			{@render fact(c.document.fact)}
-			{@render foot(p + 5, c)}
+			{@render foot(p + 5 + R, c)}
 		</section>
 
 		<!-- 7–8 · Practise -->
-		{#each [prac1, prac2] as exs, pi (pi)}
-			<section class="page {side(p + 6 + pi)} practise" class:coded={pages[c.id]?.[`uebungen-${pi + 1}`]} data-accent={c.accent} data-at="{c.id}/uebungen-{pi + 1}">
-				{@render pageCode(c, `uebungen-${pi + 1}`, W.L.codeCheck)}
+		{#each pracPages as exs, pi (pi)}
+			{@const part = Math.min(pi, 1) + 1}
+			{@const before = pracPages.slice(0, pi).reduce((n, x) => n + x.length, 0)}
+			<section class="page {side(p + 6 + R + pi)} practise" class:coded={pages[c.id]?.[`uebungen-${part}`]} data-accent={c.accent} data-at="{c.id}/uebungen-{pi + 1}">
+				{@render pageCode(c, `uebungen-${part}`, W.L.codeCheck)}
 				<header class="head small">
-					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von 2` : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
+					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von ${pracPages.length}` : c.long && W.long ? W.long.practise.replace('{pi}', String(pi + 1)).replace('{n}', String(pracPages.length)) : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
 					<h2 lang={W.lang}>{c.title}</h2>
 				</header>
 				<div class="flow">
-					{#each exs as ex, e (e)}<ExerciseBlock {ex} n={pi * prac1.length + e + 1} listen={(ex.listenQuiz ? audioQr[ex.listenQuiz] : null) ?? qr[c.id]?.listen ?? null} german={c.german} />{/each}
+					{#each exs as ex, e (e)}<ExerciseBlock {ex} n={before + e + 1} listen={(ex.listenQuiz ? audioQr[ex.listenQuiz] : null) ?? qr[c.id]?.listen ?? null} german={c.german} />{/each}
 				</div>
-				{@render challenge(c, `uebungen-${pi + 1}`)}
-				{@render filler(c.german ? (pi === 0 ? 'Such dir Wörter aus diesem Kapitel aus und schreib mit jedem einen Satz.' : 'Schreib auf, was auf diesen Seiten falsch war, und schreib es dann richtig.') : (pi === 0 ? t('Pick five words from this chapter and write one sentence with each.') : t('Write what you got wrong on these two pages, correctly, once each.')), c.german)}
-				{@render foot(p + 6 + pi, c)}
+				{#if !c.long || pi !== 1}{@render challenge(c, `uebungen-${part}`)}{/if}
+				{@render filler(c.german ? (pi === 0 ? 'Such dir Wörter aus diesem Kapitel aus und schreib mit jedem einen Satz.' : 'Schreib auf, was auf diesen Seiten falsch war, und schreib es dann richtig.') : (pi === 0 ? t('Pick five words from this chapter and write one sentence with each.') : c.long && W.long ? W.long.wrong : t('Write what you got wrong on these two pages, correctly, once each.')), c.german)}
+				{@render foot(p + 6 + R + pi, c)}
 			</section>
 		{/each}
 
@@ -1036,7 +1064,7 @@
 			{@const m = c.more}
 			{@const lines = scoreLines(c, W)}
 			{@const max = lines.reduce((n, l) => n + l.max, 0)}
-			<section class="page {side(p + 8)} more" class:coded={pages[c.id]?.mehr} data-accent={c.accent} data-at="{c.id}/mehr">
+			<section class="page {side(M)} more" class:coded={pages[c.id]?.mehr} data-accent={c.accent} data-at="{c.id}/mehr">
 				{@render pageCode(c, 'mehr', W.L.codeCheck)}
 				<header class="head small">
 					<p class="eyebrow">{c.german ? 'Mehr Wörter' : t('Mehr Wörter · more words')}{@render day(5)}</p>
@@ -1067,10 +1095,10 @@
 				<div class="flow"><ExerciseBlock ex={m.use} n={1} german={c.german} /></div>
 				{@render challenge(c, 'mehr')}
 				{@render filler(c.german ? 'Schreib eigene Sätze mit Wörtern von dieser Seite.' : t('Write three sentences of your own with words from this page.'), c.german)}
-				{@render foot(p + 8, c)}
+				{@render foot(M, c)}
 			</section>
 
-			<section class="page {side(p + 9)} more" data-accent={c.accent} data-at="{c.id}/mehr-2">
+			<section class="page {side(M + 1)} more" data-accent={c.accent} data-at="{c.id}/mehr-2">
 				<header class="head small">
 					<p class="eyebrow">{c.german ? 'Wiederholen und schreiben' : t('Wiederholen · look back and write')}{@render day(5)}</p>
 					<h2 lang={W.lang}>{c.title}</h2>
@@ -1099,7 +1127,7 @@
 					</p>
 					<p class="rule">{c.german ? `Zähl deine richtigen Antworten mit den Lösungen auf Seite ${keyPage + Math.floor(i / 2)}. ${Math.ceil(max * 0.75)} oder mehr: weiter. Weniger: Wiederhol morgen nur den Teil, in dem du die meisten Punkte verloren hast, auf Papier oder in der App, und mach dann trotzdem weiter. Wiederhol nie ein ganzes Kapitel.` : t('Count your right answers with the key on page {keyPage}. {pass} or more: go on. Fewer: tomorrow, repeat only the part where you lost the most points, on paper or in the app, then go on anyway. Never repeat a whole chapter.', { keyPage: keyPage + Math.floor(i / 2), pass: Math.ceil(max * 0.75) })}</p>
 				</div>
-				{@render foot(p + 9, c)}
+				{@render foot(M + 1, c)}
 			</section>
 		{/if}
 
@@ -1784,6 +1812,12 @@
 	.side-photos { display: flex; flex-direction: column; gap: 3mm; }
 	.reading .en { margin: 0 0 2mm; font-size: 6.8pt; color: var(--muted); line-height: 1.25; }
 	.reading .en b { color: var(--navy); }
+	/* A long chapter's reading has the page to itself, so it is set larger; the translation
+	   and the tasks are on the facing page, the translation in two columns at a readable size. */
+	.reading.long-text .dialogue { font-size: 11pt; line-height: 1.4; }
+	.reading.long-text .dialogue p { margin-bottom: 1.6mm; }
+	.reading.after .en { columns: 2; column-gap: 7mm; margin-bottom: 5mm; font-size: 8pt; line-height: 1.35; }
+	.reading.after > .fact { margin-top: auto; }
 
 	/* -- photos --------------------------------------------------------------- */
 	.photo { margin: 0; }

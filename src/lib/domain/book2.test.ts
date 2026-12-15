@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync } from 'node:fs';
-import { loadBook2, photoCredits, photosOf, practiseOf, chapterExercises, chapterKey, pagesPerChapter, scoreLines } from './book2';
+import { loadBook2, photoCredits, photosOf, practiseOf, practiseLayout, chapterExercises, chapterKey, pagesPerChapter, scoreLines } from './book2';
 import { answersOf, wordsIn } from './companion';
 
 // Book v2 (docs/book_v2_plan.md): every chapter has its ten pages' worth of
@@ -148,3 +148,25 @@ describe(`book v2 ${level}`, () => {
 		});
 	}
 });
+
+// A long chapter (English B1) has fourteen pages: its reading takes a spread
+// and its practice three pages, while the page codes still name two parts.
+for (const level of ['B1.1', 'B1.2'])
+	describe(`long chapters, English ${level}`, () => {
+		const book = loadBook2('en_cert_a1', level)!;
+		it('are long in every chapter, fourteen pages each', () => {
+			expect(book.chapters.every((c) => c.long && c.more)).toBe(true);
+			expect(pagesPerChapter(book)).toBe(14);
+		});
+		it('print every exercise once, on three pages and in two parts', () => {
+			for (const c of book.chapters) {
+				const all = practiseOf(c);
+				const { pages, parts } = practiseLayout(c);
+				expect(pages.length, c.title).toBe(3);
+				expect(pages.flat(), c.title).toEqual(all);
+				expect(parts.flat(), c.title).toEqual(all);
+				expect(parts[0], c.title).toEqual(pages[0]);
+				for (const p of pages) expect(p.length, c.title).toBeGreaterThan(0);
+			}
+		});
+	});

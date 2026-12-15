@@ -14,7 +14,7 @@
 
 import type { Exercise } from './companion';
 import { plain } from './companion';
-import { moreExercises, practiseOf, type Chapter } from './book2';
+import { moreExercises, practiseLayout, type Chapter } from './book2';
 import { bookWording, type BookWording } from './bookWording';
 
 // ---- the parts of a chapter, as printed ------------------------------------
@@ -40,11 +40,9 @@ export interface ChapterPart {
 	exercises: PartExercise[];
 }
 
-/** The two practice pages split the exercises as the book does: first half on the first page. */
+/** The two practice parts split the exercises as the book does (book2.ts practiseLayout): first half in the first part, or a long chapter's first page. */
 export function practisePages(c: Chapter, w: BookWording = bookWording(null)): [Exercise[], Exercise[]] {
-	const all = practiseOf(c, w);
-	const half = Math.ceil(all.length / 2);
-	return [all.slice(0, half), all.slice(half)];
+	return practiseLayout(c, w).parts;
 }
 
 /** Every part of a chapter with its exercises, numbered exactly as the printed page numbers them. */

@@ -92,7 +92,9 @@ export const ENGLISH_FIRST_CHAPTER: Record<string, { id: string; title: string }
 	'A1.1': { id: 'hello', title: 'Hello!' },
 	'A1.2': { id: 'time', title: 'What time is it?' },
 	'A2.1': { id: 'yesterday', title: 'Where were you?' },
-	'A2.2': { id: 'moving', title: 'Moving day' }
+	'A2.2': { id: 'moving', title: 'Moving day' },
+	'B1.1': { id: 'lighthouse', title: 'How long have you been here?' },
+	'B1.2': { id: 'interview', title: 'What did they ask you?' }
 };
 
 /** The app page a downloaded course book leads to. */

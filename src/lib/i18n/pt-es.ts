@@ -58,8 +58,8 @@ export const PT_ES: Record<string, string> = {
 		"com",
 	"Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.":
 		"Quatro erros que quase todo mundo comete. Toque a frase que você acha que está certa.",
-	"Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.":
-		"Quatro livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Todos explicados em português.",
+	"Seis libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.":
+		"Seis livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Todos explicados em português.",
 	"Cuenta":
 		"Conta",
 	"Cuenta la historia: adónde fuiste, qué pasó y cómo era todo antes.":

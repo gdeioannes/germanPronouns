@@ -1,8 +1,9 @@
 {
 	"id": "lostfound",
+	"long": true,
 	"n": 5,
 	"title": "It must be hers",
-	"subtitle": "Si calientas hielo, se derrite: *if*, *unless*, *in case* y *as long as*; y la deducción con *must be*, *might be* y *can't be*",
+	"subtitle": "If, unless, in case y as long as; y la deducción con must be, might be y can't be",
 	"world": "The lost-and-found office of an airport in Chicago",
 	"accent": "terracotta",
 	"quiz": "en_b1_1_deduction",
@@ -465,8 +466,8 @@
 					{
 						"before": "Dana can't give Tom his phone unless he",
 						"options": [
-							"describes it",
-							"pays her"
+							"pays her",
+							"describes it"
 						],
 						"after": ".",
 						"answer": "describes it"
@@ -474,8 +475,8 @@
 					{
 						"before": "Dana has three black",
 						"options": [
-							"phones",
-							"backpacks"
+							"backpacks",
+							"phones"
 						],
 						"after": "in the office.",
 						"answer": "phones"
@@ -483,8 +484,8 @@
 					{
 						"before": "On the first phone, the screen shows a photo of a",
 						"options": [
-							"baby",
-							"dog"
+							"dog",
+							"baby"
 						],
 						"after": ".",
 						"answer": "baby"
@@ -637,8 +638,8 @@
 					{
 						"before": "Unless you",
 						"options": [
-							"hurry",
-							"don't hurry"
+							"don't hurry",
+							"hurry"
 						],
 						"after": ", you'll miss the bus.",
 						"answer": "hurry"
@@ -646,8 +647,8 @@
 					{
 						"before": "Take a coat",
 						"options": [
-							"in case",
-							"unless"
+							"unless",
+							"in case"
 						],
 						"after": "it gets cold.",
 						"answer": "in case"
@@ -655,8 +656,8 @@
 					{
 						"before": "You can borrow my car",
 						"options": [
-							"as long as",
-							"in case"
+							"in case",
+							"as long as"
 						],
 						"after": "you drive carefully.",
 						"answer": "as long as"
@@ -673,8 +674,8 @@
 					{
 						"before": "Plants die",
 						"options": [
-							"unless",
-							"in case"
+							"in case",
+							"unless"
 						],
 						"after": "you water them.",
 						"answer": "unless"
@@ -803,8 +804,8 @@
 					{
 						"before": "The lights are on, so somebody",
 						"options": [
-							"must be",
-							"can't be"
+							"can't be",
+							"must be"
 						],
 						"after": "home.",
 						"answer": "must be"
@@ -812,8 +813,8 @@
 					{
 						"before": "Their car isn't here, so they",
 						"options": [
-							"can't be",
-							"must be"
+							"must be",
+							"can't be"
 						],
 						"after": "home.",
 						"answer": "can't be"
@@ -821,8 +822,8 @@
 					{
 						"before": "Somebody is playing the piano. It",
 						"options": [
-							"must be",
-							"can't be"
+							"can't be",
+							"must be"
 						],
 						"after": "Emma. She's the only one in the house.",
 						"answer": "must be"
@@ -888,8 +889,8 @@
 					{
 						"before": "The form says the phone was lost on",
 						"options": [
-							"March 14",
-							"March 4"
+							"March 4",
+							"March 14"
 						],
 						"after": ".",
 						"answer": "March 14"
@@ -897,8 +898,8 @@
 					{
 						"before": "The office is open",
 						"options": [
-							"every day",
-							"only on weekends"
+							"only on weekends",
+							"every day"
 						],
 						"after": ".",
 						"answer": "every day"
@@ -906,8 +907,8 @@
 					{
 						"before": "To get an item back, you bring this form and your",
 						"options": [
-							"ID card",
-							"boarding pass"
+							"boarding pass",
+							"ID card"
 						],
 						"after": ".",
 						"answer": "ID card"
@@ -926,8 +927,8 @@
 				{
 					"before": "Take a jacket",
 					"options": [
-						"in case",
-						"unless"
+						"unless",
+						"in case"
 					],
 					"after": "it gets cold tonight.",
 					"answer": "in case"
@@ -944,8 +945,8 @@
 				{
 					"before": "We'll have the picnic",
 					"options": [
-						"unless",
-						"in case"
+						"in case",
+						"unless"
 					],
 					"after": "it rains.",
 					"answer": "unless"
@@ -962,8 +963,8 @@
 				{
 					"before": "Dogs can come in",
 					"options": [
-						"as long as",
-						"unless"
+						"unless",
+						"as long as"
 					],
 					"after": "they stay on a leash.",
 					"answer": "as long as"
@@ -971,8 +972,8 @@
 				{
 					"before": "Don't open the door",
 					"options": [
-						"unless",
-						"in case"
+						"in case",
+						"unless"
 					],
 					"after": "you know who it is.",
 					"answer": "unless"
@@ -1092,8 +1093,8 @@
 				{
 					"before": "She's wearing a uniform and a badge. She",
 					"options": [
-						"must be",
-						"can't be"
+						"can't be",
+						"must be"
 					],
 					"after": "a police officer.",
 					"answer": "must be"
@@ -1137,8 +1138,8 @@
 				{
 					"before": "I can smell coffee. Somebody",
 					"options": [
-						"must be making",
-						"can't be making"
+						"can't be making",
+						"must be making"
 					],
 					"after": "breakfast.",
 					"answer": "must be making"

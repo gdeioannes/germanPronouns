@@ -78,6 +78,15 @@ export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-15",
     course: "en_cert_a1",
+    title: "Los códigos de los libros abren la app otra vez",
+    items: [
+      "Si escaneabas el código de una página del libro y elegías «App», salía «página no encontrada». Pasaba en todas las páginas de los cuatro libros, de A1.1 a A2.2. Ya está arreglado: «App» abre los ejercicios de esa página.",
+      "Como el sitio recuerda tu elección, después del primer error fallaban también todos los códigos siguientes. Ahora funcionan todos, sin hacer nada.",
+    ],
+  },
+  {
+    date: "2026-12-15",
+    course: "en_cert_a1",
     title: "El curso, también explicado en portugués",
     items: [
       "El curso de inglés ahora también se explica en portugués de Brasil, en languagequiz.org/pt/ingles: los seis niveles de A1.1 a B1.2, cada ejercicio y los libros en PDF. La versión en español no cambia.",
@@ -97,10 +106,13 @@ export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-15",
     course: "en_cert_a1",
-    title: "Los códigos de los libros abren la app otra vez",
+    title: "Los libros de B1 ya están aquí",
     items: [
-      "Si escaneabas el código de una página del libro y elegías «App», salía «página no encontrada». Pasaba en todas las páginas de los cuatro libros, de A1.1 a A2.2. Ya está arreglado: «App» abre los ejercicios de esa página.",
-      "Como el sitio recuerda tu elección, después del primer error fallaban también todos los códigos siguientes. Ahora funcionan todos, sin hacer nada.",
+      "Dos libros nuevos, gratis en PDF: B1.1 «Life Stories» y B1.2 «Opinions and the News», 198 páginas cada uno. Ya son seis libros, de A1.1 a B1.2.",
+      "Cada libro tiene doce capítulos en lugares reales de Estados Unidos: un faro del lago Superior, Whittier en Alaska, las cataratas del Niágara, el North End de Boston, la isla de Roanoke, el lago Tahoe y más.",
+      "Cada capítulo tiene catorce páginas, dos más que en los libros A: la historia es más larga y ocupa dos páginas (el texto en inglés en una, la traducción y las preguntas en la otra), y la práctica ocupa tres. Lo demás es igual: palabras sobre una foto, dos páginas de gramática, un documento de la vida real y una página para escribir. Cada página con ejercicios tiene un código que la abre en la app.",
+      "En los «Rodea» de los libros B1, la respuesta correcta ya no está siempre en el mismo lugar.",
+      "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.2). Cada capítulo lo escribió un agente y lo revisó otro; ninguna persona los ha leído enteros todavía. Si encuentras un error, escríbenos desde el ejercicio.",
     ],
   },
   {
@@ -133,7 +145,7 @@ export const changelog: ChangelogEntry[] = [
       "Las explicaciones siguen en español, con los nombres de la gramática en inglés, como los vas a encontrar en otros libros y clases.",
       "Nuevo tipo de ejercicio en B1: ordenar palabras. En 63 preguntas tocas las fichas en el orden correcto para armar la frase, en vez de escribirla.",
       "La prueba de nivel llega ahora hasta B1: tiene palabras, gramática, una lectura y una escucha de los dos niveles nuevos.",
-      "Los libros de B1 todavía no existen: se están escribiendo y llegarán más adelante.",
+      "Los libros de B1 llegaron al día siguiente (ver «Los libros de B1 ya están aquí»).",
       "Cómo se hizo: con IA (Claude Opus 5.5). Cada mitad de nivel la escribió un agente y la revisaron otros dos, uno después del otro; ninguna persona la ha leído entera todavía.",
     ],
   },

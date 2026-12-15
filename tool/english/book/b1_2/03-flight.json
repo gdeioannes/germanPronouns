@@ -1,8 +1,9 @@
 {
 	"id": "flight",
+	"long": true,
 	"n": 3,
 	"title": "If I had known",
-	"subtitle": "Lo que no pasó: if I had known, I would have called; y los lamentos: I wish I had, I should have",
+	"subtitle": "Lo que no pasó (if I had known…) y los lamentos: I wish I had",
 	"world": "An airport in Denver",
 	"accent": "sage",
 	"quiz": "en_b1_2_third_conditional",
@@ -446,8 +447,8 @@
 					{
 						"before": "Ana forgot her",
 						"options": [
-							"passport",
-							"ticket"
+							"ticket",
+							"passport"
 						],
 						"after": ".",
 						"answer": "passport"
@@ -491,8 +492,8 @@
 					{
 						"before": "The plane came back because a",
 						"options": [
-							"bird",
-							"storm"
+							"storm",
+							"bird"
 						],
 						"after": "hit the engine.",
 						"answer": "bird"
@@ -656,8 +657,8 @@
 					{
 						"before": "If I",
 						"options": [
-							"had known",
 							"would have known",
+							"had known",
 							"knew"
 						],
 						"after": "about the traffic, I would have left earlier.",
@@ -666,9 +667,9 @@
 					{
 						"before": "If she had studied harder, she",
 						"options": [
-							"would have passed",
 							"would pass",
-							"had passed"
+							"had passed",
+							"would have passed"
 						],
 						"after": "the exam.",
 						"answer": "would have passed"
@@ -696,9 +697,9 @@
 					{
 						"before": "If he",
 						"options": [
-							"had brought",
 							"would have brought",
-							"brought"
+							"brought",
+							"had brought"
 						],
 						"after": "the map, he wouldn't have gotten lost.",
 						"answer": "had brought"
@@ -706,9 +707,9 @@
 					{
 						"before": "What",
 						"options": [
-							"would you have done",
 							"did you do",
-							"would you do"
+							"would you do",
+							"would you have done"
 						],
 						"after": "if you had lost your passport?",
 						"answer": "would you have done"
@@ -828,8 +829,8 @@
 					{
 						"before": "I failed. I wish I",
 						"options": [
-							"had studied",
 							"would have studied",
+							"had studied",
 							"studied"
 						],
 						"after": "more.",
@@ -838,8 +839,8 @@
 					{
 						"before": "You look tired. You",
 						"options": [
-							"shouldn't have stayed",
 							"shouldn't stayed",
+							"shouldn't have stayed",
 							"don't should stay"
 						],
 						"after": "up so late.",
@@ -848,9 +849,9 @@
 					{
 						"before": "If only we",
 						"options": [
-							"hadn't left",
 							"wouldn't have left",
-							"didn't leave"
+							"didn't leave",
+							"hadn't left"
 						],
 						"after": "so late!",
 						"answer": "hadn't left"
@@ -858,9 +859,9 @@
 					{
 						"before": "You",
 						"options": [
-							"should have told",
 							"should told",
-							"had should tell"
+							"had should tell",
+							"should have told"
 						],
 						"after": "me earlier.",
 						"answer": "should have told"
@@ -878,9 +879,9 @@
 					{
 						"before": "He wishes he",
 						"options": [
-							"hadn't bought",
 							"wouldn't have bought",
-							"didn't buy"
+							"didn't buy",
+							"hadn't bought"
 						],
 						"after": "that car. It breaks down every week.",
 						"answer": "hadn't bought"
@@ -974,8 +975,8 @@
 					{
 						"before": "The new flight costs",
 						"options": [
-							"nothing",
-							"fifty dollars"
+							"fifty dollars",
+							"nothing"
 						],
 						"after": ".",
 						"answer": "nothing"
@@ -1003,8 +1004,8 @@
 				{
 					"before": "If we",
 					"options": [
-						"had left",
 						"would have left",
+						"had left",
 						"left"
 					],
 					"after": "earlier, we would have caught the train.",
@@ -1023,8 +1024,8 @@
 				{
 					"before": "She wouldn't have missed it if she",
 					"options": [
-						"had set the alarm",
 						"would have set the alarm",
+						"had set the alarm",
 						"set the alarm"
 					],
 					"after": ".",
@@ -1033,8 +1034,8 @@
 				{
 					"before": "If it hadn't snowed, the plane",
 					"options": [
-						"could have left",
 						"could leave",
+						"could have left",
 						"had left"
 					],
 					"after": "on time.",
@@ -1043,9 +1044,9 @@
 				{
 					"before": "If you",
 					"options": [
-						"had told me",
 						"would have told me",
-						"told me"
+						"told me",
+						"had told me"
 					],
 					"after": "earlier, I could have helped.",
 					"answer": "had told me"
@@ -1053,8 +1054,8 @@
 				{
 					"before": "He might",
 					"options": [
-						"have won",
 						"had won",
+						"have won",
 						"won"
 					],
 					"after": "if he hadn't fallen.",
@@ -1063,9 +1064,9 @@
 				{
 					"before": "If Ana had checked her bag, she",
 					"options": [
-						"wouldn't have forgotten",
 						"wouldn't forget",
-						"hadn't forgotten"
+						"hadn't forgotten",
+						"wouldn't have forgotten"
 					],
 					"after": "the passport.",
 					"answer": "wouldn't have forgotten"
@@ -1073,8 +1074,8 @@
 				{
 					"before": "If the flight had been canceled, what",
 					"options": [
-						"would you have done",
 						"did you do",
+						"would you have done",
 						"had you done"
 					],
 					"after": "?",
@@ -1242,9 +1243,9 @@
 				{
 					"before": "I failed the test. I wish I",
 					"options": [
-						"had studied",
 						"would have studied",
-						"studied"
+						"studied",
+						"had studied"
 					],
 					"after": "more.",
 					"answer": "had studied"
@@ -1262,9 +1263,9 @@
 				{
 					"before": "The food was awful. We",
 					"options": [
-						"should have chosen",
 						"should choose",
-						"should chosen"
+						"should chosen",
+						"should have chosen"
 					],
 					"after": "another restaurant.",
 					"answer": "should have chosen"
@@ -1272,8 +1273,8 @@
 				{
 					"before": "He answered the phone while driving. He",
 					"options": [
-						"shouldn't have",
 						"shouldn't",
+						"shouldn't have",
 						"hadn't"
 					],
 					"after": "answered it.",
@@ -1282,8 +1283,8 @@
 				{
 					"before": "I wish I",
 					"options": [
-						"hadn't eaten",
 						"wouldn't have eaten",
+						"hadn't eaten",
 						"didn't eat"
 					],
 					"after": "that cake! My diet is ruined.",
@@ -1292,8 +1293,8 @@
 				{
 					"before": "She wishes she",
 					"options": [
-						"hadn't bought",
 						"wouldn't have bought",
+						"hadn't bought",
 						"didn't buy"
 					],
 					"after": "that jacket.",
@@ -1302,9 +1303,9 @@
 				{
 					"before": "You",
 					"options": [
-						"should have warned",
 						"should warned",
-						"should have warn"
+						"should have warn",
+						"should have warned"
 					],
 					"after": "me. I wasn't ready.",
 					"answer": "should have warned"
@@ -1312,9 +1313,9 @@
 				{
 					"before": "It's Monday again. I wish I",
 					"options": [
-						"had",
 						"had had",
-						"would have"
+						"would have",
+						"had"
 					],
 					"after": "a day off today.",
 					"answer": "had"

@@ -1,0 +1,1626 @@
+{
+	"id": "news",
+	"long": true,
+	"n": 10,
+	"title": "Breaking news",
+	"subtitle": "Vocabulario de las noticias y phrasal verbs: find out, point out",
+	"world": "A local radio station in Montana",
+	"accent": "mustard",
+	"quiz": "en_b1_2_news",
+	"listenQuiz": "en_b1_2_listen_bulletin",
+	"speakQuiz": "en_b1_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "The news and the newsroom",
+				"note": "Las tarjetas de palabras del nivel: repasa las de las noticias."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_letters",
+				"for": "Letters to the editor",
+				"note": "Cartas al director de un periódico sobre una semana escolar de cuatro días: opiniones con razones, escritas para un periódico."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_news",
+				"for": "The news: headline, source, report",
+				"note": "Elige la palabra de las noticias que encaja."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_phrasal",
+				"for": "Find out, point out, come up with",
+				"note": "Elige el phrasal verb y coloca el pronombre en su sitio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_dictation_opinion",
+				"for": "Dictation: news and opinions",
+				"note": "Escribe lo que escuchas: frases de noticias y de debates, como las de un guion."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_news",
+				"for": "Exercise 1",
+				"note": "Más práctica del vocabulario de las noticias."
+			},
+			{
+				"quiz": "en_b1_2_phrasal",
+				"for": "Exercises 2 and 3",
+				"note": "Más práctica de phrasal verbs y del lugar del pronombre."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_phrasal",
+				"for": "Exercises 4 and 7",
+				"note": "Más práctica de phrasal verbs y del lugar del pronombre."
+			},
+			{
+				"quiz": "en_b1_2_news",
+				"for": "Exercise 6",
+				"note": "Más práctica de palabras de las noticias."
+			},
+			{
+				"quiz": "en_b1_2_listen_bulletin",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha unas noticias de radio: son Carol Hayes y Jim Ortiz, de otra emisora, no las personas de este libro."
+			},
+			{
+				"quiz": "en_b1_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA en un debate (celulares en la escuela, bolsas de plástico…): da tu opinión con razones."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una redacción de radio y de las noticias. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "The newsroom and the studio · la redacción y el estudio",
+				"items": [
+					{
+						"de": "fax machine",
+						"en": "fax",
+						"image": "cpd_faxgeraet"
+					},
+					{
+						"de": "corkboard",
+						"en": "tablero de corcho",
+						"image": "pinnwand"
+					},
+					{
+						"de": "telephone",
+						"en": "teléfono",
+						"image": "cpd_telefon"
+					},
+					{
+						"de": "paper tray",
+						"en": "bandeja de papeles",
+						"image": "briefablage"
+					},
+					{
+						"de": "stack of paper",
+						"en": "pila de papeles",
+						"image": "papier"
+					},
+					{
+						"de": "file folder",
+						"en": "carpeta de archivo",
+						"image": "bk_akte"
+					},
+					{
+						"de": "wastebasket",
+						"en": "bote de basura",
+						"image": "papierkorb"
+					},
+					{
+						"de": "voice recorder",
+						"en": "grabadora de voz",
+						"image": "enb_voice_recorder"
+					},
+					{
+						"de": "transmitter",
+						"en": "transmisor",
+						"image": "enb_transmitter"
+					},
+					{
+						"de": "press pass",
+						"en": "credencial de prensa",
+						"image": "enb_press_pass"
+					},
+					{
+						"de": "teleprompter",
+						"en": "teleprónter",
+						"image": "enb_teleprompter"
+					},
+					{
+						"de": "satellite dish",
+						"en": "antena parabólica",
+						"image": "enb_satellite_dish"
+					},
+					{
+						"de": "news van",
+						"en": "camioneta de noticias",
+						"image": "enb_news_van"
+					},
+					{
+						"de": "tripod",
+						"en": "trípode",
+						"image": "stativ"
+					}
+				]
+			},
+			{
+				"title": "The story · la noticia",
+				"items": [
+					{
+						"de": "newscast",
+						"en": "noticiero",
+						"image": "enb_newscast"
+					},
+					{
+						"de": "podcast",
+						"en": "pódcast",
+						"image": "enb_podcast"
+					},
+					{
+						"de": "press conference",
+						"en": "rueda de prensa",
+						"image": "enb_press_conference"
+					},
+					{
+						"de": "eyewitness",
+						"en": "testigo presencial",
+						"image": "enb_eyewitness"
+					},
+					{
+						"de": "statement",
+						"en": "declaración",
+						"image": "enb_statement"
+					},
+					{
+						"de": "spokesperson",
+						"en": "vocero",
+						"image": "enb_spokesperson"
+					},
+					{
+						"de": "journalist",
+						"en": "periodista",
+						"image": "journalist"
+					},
+					{
+						"de": "correspondent",
+						"en": "corresponsal",
+						"image": "enb_correspondent"
+					},
+					{
+						"de": "sound bite",
+						"en": "cita corta grabada",
+						"image": "enb_sound_bite"
+					},
+					{
+						"de": "byline",
+						"en": "firma del autor",
+						"image": "enb_byline"
+					},
+					{
+						"de": "scoop",
+						"en": "primicia",
+						"image": "enb_scoop"
+					}
+				]
+			},
+			{
+				"title": "True or fake? · ¿verdadero o falso?",
+				"items": [
+					{
+						"de": "breaking news",
+						"en": "noticias de última hora",
+						"image": "enb_breaking_news"
+					},
+					{
+						"de": "fake news",
+						"en": "noticias falsas",
+						"image": "enb_fake_news"
+					},
+					{
+						"de": "fact",
+						"en": "dato, hecho",
+						"image": "enb_fact"
+					},
+					{
+						"de": "hoax",
+						"en": "engaño",
+						"image": "enb_hoax"
+					},
+					{
+						"de": "retraction",
+						"en": "retractación",
+						"image": "enb_retraction"
+					},
+					{
+						"de": "tabloid",
+						"en": "periódico sensacionalista",
+						"image": "enb_tabloid"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The news is on at eight.",
+				"en": "Las noticias son a las ocho."
+			},
+			{
+				"de": "I have a piece of news for you.",
+				"en": "Tengo una noticia para ti."
+			},
+			{
+				"de": "Check the source before you share it.",
+				"en": "Revisa la fuente antes de compartirlo."
+			},
+			{
+				"de": "The reporter quoted the mayor.",
+				"en": "La reportera citó al alcalde."
+			},
+			{
+				"de": "The school reported that classes start late.",
+				"en": "La escuela informó de que las clases empiezan tarde."
+			},
+			{
+				"de": "Let's find out the facts.",
+				"en": "Averigüemos los hechos."
+			},
+			{
+				"de": "He pointed out an error in the story.",
+				"en": "Señaló un error en la noticia."
+			},
+			{
+				"de": "Who came up with that headline?",
+				"en": "¿A quién se le ocurrió ese titular?"
+			},
+			{
+				"de": "Don't put it off.",
+				"en": "No lo pospongas."
+			},
+			{
+				"de": "She never gives up on a story.",
+				"en": "Nunca se rinde con una noticia."
+			},
+			{
+				"de": "The story turned out to be old.",
+				"en": "La noticia resultó ser vieja."
+			},
+			{
+				"de": "Please don't bring it up.",
+				"en": "Por favor, no lo saques a relucir."
+			}
+		],
+		"more": "Also in the newsroom · también en la redacción"
+	},
+	"opener": {
+		"photo": "b2en32_news_opener",
+		"caption": "A radio studio with a mixing board, a microphone, two computers and a big window.",
+		"questions": [
+			"Is there a clock on the wall?",
+			"Is the door open or closed?",
+			"Are there any people in the room?"
+		],
+		"fact": "Esta foto muestra el cuarto de control de un estudio de radio en Estados Unidos: no es la emisora de la historia. Desde la mesa se suben y se bajan los sonidos con la consola de mezclas, y al fondo, detrás del vidrio, está el micrófono del estudio. El reloj de la pared es importante: en la radio todo se hace a una hora exacta.",
+		"en": {
+			"caption": "Un estudio de radio con una consola de mezclas, un micrófono, dos computadoras y una ventana grande.",
+			"questions": [
+				"¿Hay un reloj en la pared?",
+				"¿La puerta está abierta o cerrada?",
+				"¿Hay personas en el cuarto?"
+			]
+		},
+		"labels": [
+			{
+				"de": "mixing board",
+				"en": "consola de mezclas",
+				"image": "lichtpult",
+				"x": 10,
+				"y": 66
+			},
+			{
+				"de": "studio monitor",
+				"en": "altavoz de estudio",
+				"x": 22,
+				"y": 24
+			},
+			{
+				"de": "equipment rack",
+				"en": "rack de equipos",
+				"x": 37,
+				"y": 56,
+				"image": "enb_equipment_rack"
+			},
+			{
+				"de": "door frame",
+				"en": "marco de la puerta",
+				"x": 70,
+				"y": 36,
+				"side": "left"
+			},
+			{
+				"de": "studio window",
+				"en": "ventana del estudio",
+				"x": 88,
+				"y": 46,
+				"side": "left"
+			},
+			{
+				"de": "mouse pad",
+				"en": "tapete del mouse",
+				"x": 82,
+				"y": 74,
+				"side": "left"
+			},
+			{
+				"de": "countertop",
+				"en": "cubierta de la mesa de trabajo",
+				"x": 90,
+				"y": 85,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "Is it true?",
+		"intro": "La clase de Ms. Grant visita una pequeña radio de Montana. La editora, Dana Cole, enseña la redacción; Tom recibe una noticia de última hora en su celular, y todos averiguan si es verdad. La radio, Dana Cole y la noticia son inventadas.",
+		"photos": [
+			{
+				"photo": "b2en32_news_read1",
+				"caption": "Microphones on arms and a computer on a round table in a radio studio."
+			},
+			{
+				"photo": "b2en32_news_read2",
+				"caption": "Tall antennas stand on a hill of dry grass under a pale sky."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Today we are visiting a small radio station. The editor, Dana Cole, has invited us in."
+			},
+			{
+				"who": "Dana",
+				"de": "Welcome! Our stories come from sources: the sheriff, the mayor, our listeners. A good reporter never trusts just one source."
+			},
+			{
+				"who": "Ana",
+				"de": "What happens when there is breaking news?"
+			},
+			{
+				"who": "Dana",
+				"de": "We work fast, but we check every fact. Look at the clock: we are on the air in ten minutes."
+			},
+			{
+				"who": "Tom",
+				"de": "Breaking news! Listen to this headline: «Dam breaks near town. Everyone must leave.» My cousin sent it to me. I'll tell everybody!"
+			},
+			{
+				"who": "Ben",
+				"de": "A dam? Then I should check the road first."
+			},
+			{
+				"who": "Dana",
+				"de": "Please wait. Before you share it, let's find out who wrote it. Who is the source?"
+			},
+			{
+				"who": "Tom",
+				"de": "It doesn't say. There is no name and no date."
+			},
+			{
+				"who": "Ana",
+				"de": "Then it could be fake news."
+			},
+			{
+				"who": "Dana",
+				"de": "Maybe. Let me point out two more things: there is no quote from an official, and no photo from today. I'll call the county office."
+			},
+			{
+				"who": "Dana",
+				"de": "The county office says that the dam is fine and that nobody has been told to leave. The story is old: it was written three years ago, about another town, and somebody copied it."
+			},
+			{
+				"who": "Ben",
+				"de": "So nobody has to leave. I'm glad we checked first."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "That is why reporters check facts. A story can travel fast and still be wrong."
+			},
+			{
+				"who": "Dana",
+				"de": "Then let's come up with a short correction. Ana, you write the headline, and Tom, you read it on the air."
+			},
+			{
+				"who": "Ana",
+				"de": "How about «Dam Is Fine, Old Story Is Fake»?"
+			},
+			{
+				"who": "Dana",
+				"de": "Short and true. It is almost eight, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "Good morning, valley! The news is good: the dam is fine. Please check the source before you share a story."
+			}
+		],
+		"en": "Ms. Grant: Hoy visitamos una pequeña emisora de radio. La editora, Dana Cole, nos ha invitado a pasar. · Dana: ¡Bienvenidos! Nuestras noticias vienen de fuentes: el sheriff, el alcalde y nuestros oyentes. Un buen reportero nunca confía en una sola fuente. · Ana: ¿Qué pasa cuando hay noticias de última hora? · Dana: Trabajamos rápido, pero comprobamos cada dato. Mira el reloj: en diez minutos salimos al aire. · Tom: ¡Noticias de última hora! Escuchen este titular: «Se rompe una presa cerca del pueblo. Todos deben salir». Me lo mandó mi primo. ¡Se lo voy a contar a todos! · Ben: ¿Una presa? Entonces primero debo revisar la carretera. · Dana: Espera, por favor. Antes de compartirlo, averigüemos quién lo escribió. ¿Cuál es la fuente? · Tom: No lo dice. No hay nombre ni fecha. · Ana: Entonces podría ser una noticia falsa. · Dana: Quizá. Déjame señalar dos cosas más: no hay ninguna cita de un funcionario ni ninguna foto de hoy. Voy a llamar a la oficina del condado. · Dana: La oficina del condado dice que la presa está bien y que a nadie le han dicho que se vaya. La noticia es vieja: se escribió hace tres años, sobre otro pueblo, y alguien la copió. · Ben: O sea que nadie tiene que irse. Me alegra que hayamos comprobado primero. · Ms. Grant: Por eso los reporteros comprueban los datos. Una noticia puede viajar rápido y aun así ser falsa. · Dana: Entonces ideemos una corrección corta. Ana, tú escribes el titular, y Tom, tú lo lees al aire. · Ana: ¿Qué tal «La presa está bien, la noticia vieja es falsa»? · Dana: Corto y verdadero. Ya casi son las ocho, Tom. · Tom: ¡Buenos días, valle! Las noticias son buenas: la presa está bien. Por favor, revisen la fuente antes de compartir una noticia.",
+		"fact": "En Estados Unidos hay muchas emisoras pequeñas que dan las noticias de un valle o de un condado. Una buena regla de periodistas es confirmar un dato con dos fuentes antes de leerlo. La emisora, Dana Cole y la noticia de la presa son inventadas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The message Tom received had",
+						"options": [
+							"no name and no date",
+							"a name but no date",
+							"a date but no name"
+						],
+						"after": ".",
+						"answer": "no name and no date"
+					},
+					{
+						"before": "Dana called",
+						"options": [
+							"the sheriff",
+							"the county office",
+							"the school office"
+						],
+						"after": ".",
+						"answer": "the county office"
+					},
+					{
+						"before": "The old story was written",
+						"options": [
+							"three years ago",
+							"last week",
+							"this morning"
+						],
+						"after": ".",
+						"answer": "three years ago"
+					},
+					{
+						"before": "Dana says a good reporter never trusts just",
+						"options": [
+							"two sources",
+							"one source",
+							"a quote"
+						],
+						"after": ".",
+						"answer": "one source"
+					},
+					{
+						"before": "Dana asks Ana to write",
+						"options": [
+							"the weather",
+							"a quote",
+							"the headline"
+						],
+						"after": "for the correction.",
+						"answer": "the headline"
+					},
+					{
+						"before": "At the end, Tom asks the listeners to check the",
+						"options": [
+							"road",
+							"source",
+							"weather"
+						],
+						"after": "before they share a story.",
+						"answer": "source"
+					}
+				]
+			},
+			{
+				"title": "Who says or does what?",
+				"instruction": "Une cada persona con lo que dice el texto: dibuja una línea.",
+				"kind": "match",
+				"left": [
+					"Dana",
+					"Tom",
+					"Ana",
+					"Ms. Grant",
+					"Ben"
+				],
+				"right": [
+					"wants to check the road first",
+					"says it could be fake news",
+					"almost sent a false headline to everyone",
+					"says a story can travel fast and still be wrong",
+					"says the county office told her the dam is fine"
+				],
+				"answers": [
+					4,
+					2,
+					1,
+					3,
+					0
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The news: headline, source, report",
+			"subheading": "Las palabras de una noticia y la trampa de *the news is*: es singular, aunque en español sea plural",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Who, what, where from",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**reporter**",
+							"quien busca y cuenta la noticia",
+							"*The reporter called three people.*"
+						],
+						[
+							"**headline**",
+							"el título grande de la noticia",
+							"*The headline said: «Rain Tomorrow».*"
+						],
+						[
+							"**source**",
+							"de dónde viene el dato",
+							"*Her source was a bus driver.*"
+						],
+						[
+							"**anchor**",
+							"quien presenta las noticias",
+							"*The anchor reads the news at six.*"
+						],
+						[
+							"**newscast**",
+							"un programa de noticias",
+							"*The newscast starts with the weather.*"
+						]
+					],
+					"note": "Un *reporter* busca la noticia; un *anchor* la presenta. Y una noticia sin *source* es solo un rumor."
+				},
+				{
+					"kind": "pairs",
+					"title": "Report, quote, according to",
+					"rows": [
+						{
+							"a": "**report** (that) = informar de algo",
+							"b": "*The school reported that classes start late.*"
+						},
+						{
+							"a": "**quote** = repetir las palabras exactas",
+							"b": "*The article quoted the principal: «We are ready.»*"
+						},
+						{
+							"a": "**according to** = según",
+							"b": "*According to the radio, the road is open.*"
+						}
+					],
+					"note": "Con *report* y *say* cuentas lo que pasó; con *quote* repites las palabras exactas, entre comillas."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish → English: la noticia",
+					"rows": [
+						{
+							"a": "la noticia **es** importante",
+							"b": "*the news* **is** *important*"
+						},
+						{
+							"a": "tengo **una** noticia",
+							"b": "*I have* **a piece of** *news*"
+						},
+						{
+							"a": "dos noticias",
+							"b": "*two* **pieces of** *news*"
+						},
+						{
+							"a": "¿hay noticias?",
+							"b": "*is there any news?*"
+						}
+					],
+					"note": "*News* es incontable: no tiene plural ni lleva *a*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The news are» y «a news»",
+					"text": "*News* termina en -s, pero es **singular**: *the news is*, *the news was*. No lleva *a* ni plural: se dice *a piece of news* o *some news*. Y los titulares de periódico omiten *the* y *a*, y usan el presente: *Storm Closes Highway*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The news",
+						"options": [
+							"is",
+							"are",
+							"were"
+						],
+						"after": "very sad this morning.",
+						"answer": "is"
+					},
+					{
+						"before": "Do you have any",
+						"options": [
+							"newses",
+							"a news",
+							"news"
+						],
+						"after": "from home?",
+						"answer": "news"
+					},
+					{
+						"before": "The paper printed the",
+						"options": [
+							"reporter",
+							"source",
+							"headline"
+						],
+						"after": "in big letters on the front page.",
+						"answer": "headline"
+					},
+					{
+						"before": "The mayor spoke, and the newspaper",
+						"options": [
+							"reported",
+							"quoted",
+							"sourced"
+						],
+						"after": "him word for word.",
+						"answer": "quoted"
+					},
+					{
+						"before": "The airline",
+						"options": [
+							"quoted",
+							"headlined",
+							"reported"
+						],
+						"after": "that the flight will leave late.",
+						"answer": "reported"
+					},
+					{
+						"before": "Don't believe it. It is",
+						"options": [
+							"false",
+							"wrong",
+							"fake"
+						],
+						"after": "news.",
+						"answer": "fake"
+					}
+				]
+			},
+			"fact": "Un titular usa el presente para algo que ya pasó: *Storm Closes Highway* quiere decir «la tormenta cerró la carretera»."
+		},
+		{
+			"heading": "Phrasal verbs: find out, point out, come up with",
+			"subheading": "Verbo + partícula: el significado no se adivina, se aprende en pareja",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Seven phrasal verbs",
+					"head": [
+						{
+							"text": "phrasal verb"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**find out**",
+							"enterarse, averiguar",
+							"*She found out the truth yesterday.*"
+						],
+						[
+							"**point out**",
+							"señalar, hacer notar",
+							"*He pointed out an error in the story.*"
+						],
+						[
+							"**bring up**",
+							"sacar un tema",
+							"*Don't bring up that story again.*"
+						],
+						[
+							"**come up with**",
+							"idear, ocurrírsele",
+							"*We came up with a new headline.*"
+						],
+						[
+							"**put off**",
+							"posponer",
+							"*They put off the trip until May.*"
+						],
+						[
+							"**turn out**",
+							"resultar",
+							"*The story turned out to be false.*"
+						],
+						[
+							"**give up**",
+							"rendirse",
+							"*Never give up on a good story.*"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Where the object goes",
+					"head": [
+						"verbo",
+						"objeto",
+						"partícula"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She put"
+								},
+								{
+									"de": "the call"
+								},
+								{
+									"de": "off."
+								}
+							],
+							"en": "Pospuso la llamada."
+						},
+						{
+							"cells": [
+								{
+									"de": "She put"
+								},
+								{
+									"de": "it"
+								},
+								{
+									"de": "off."
+								}
+							],
+							"en": "La pospuso. (con pronombre, siempre en medio)"
+						},
+						{
+							"cells": [
+								{
+									"de": "He pointed"
+								},
+								{
+									"de": "the error"
+								},
+								{
+									"de": "out."
+								}
+							],
+							"en": "Señaló el error."
+						},
+						{
+							"cells": [
+								{
+									"de": "He pointed"
+								},
+								{
+									"de": "it"
+								},
+								{
+									"de": "out."
+								}
+							],
+							"en": "Lo señaló."
+						}
+					],
+					"note": "Con un nombre, el objeto puede ir en medio o al final: *point out the error* o *point the error out*. Con **it**, **them**, **him**, siempre en medio."
+				},
+				{
+					"kind": "pairs",
+					"title": "These stay together",
+					"rows": [
+						{
+							"a": "**come up with** an idea",
+							"b": "*She came up with a plan.*"
+						},
+						{
+							"a": "**turn out** (to be)",
+							"b": "*It turned out to be a hoax.*"
+						},
+						{
+							"a": "**find out** about it",
+							"b": "*I found out about it later.*"
+						}
+					],
+					"note": "*Come up with* y *turn out* no se separan. *Find out* casi nunca se separa."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Put off it» y «give out»",
+					"text": "Con un pronombre, el objeto va en medio: *put it off*, no *put off it*. No cambies la partícula: *give up* (rendirse) no es *give out* (repartir). Y no traduzcas palabra por palabra: *find out* no es «encontrar afuera», es «averiguar»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I want to",
+						"options": [
+							"find on",
+							"find up",
+							"find out"
+						],
+						"after": "where the story came from.",
+						"answer": "find out"
+					},
+					{
+						"before": "The reporter",
+						"options": [
+							"pointed out",
+							"pointed up",
+							"pointed in"
+						],
+						"after": "that the date was wrong.",
+						"answer": "pointed out"
+					},
+					{
+						"before": "We need to",
+						"options": [
+							"come up with",
+							"come in with",
+							"get up with"
+						],
+						"after": "a good name for the show.",
+						"answer": "come up with"
+					},
+					{
+						"before": "I'm tired. Let's",
+						"options": [
+							"put away",
+							"put off",
+							"put in"
+						],
+						"after": "the shopping until tomorrow.",
+						"answer": "put off"
+					},
+					{
+						"before": "Please don't mention my test results. Don't",
+						"options": [
+							"bring up it",
+							"bring it up",
+							"bring it out"
+						],
+						"after": ".",
+						"answer": "bring it up"
+					},
+					{
+						"before": "The first plan was bad, but the second one",
+						"options": [
+							"turned out",
+							"turned up",
+							"turned on"
+						],
+						"after": "to be better.",
+						"answer": "turned out"
+					}
+				]
+			},
+			"fact": "Un mismo phrasal verb puede tener varios sentidos: *turn out* es «resultar», pero también «venir, presentarse» (*a big crowd turned out*). Lee siempre la frase entera."
+		}
+	],
+	"document": {
+		"photo": "b2en32_news_doc",
+		"caption": "A radio news script",
+		"intro": "El guion de las noticias de las ocho de Mountain Valley Radio, la emisora de Dana Cole. Un guion dice qué leer, en qué minuto y de dónde viene cada dato. La emisora y las personas son inventadas.",
+		"fact": "En un guion, la cifra de la izquierda (0:10, 1:10) es el minuto en que empieza cada noticia. Una *sound bite* es un trozo corto de lo que dijo alguien, grabado o citado. Y dos fuentes para la noticia principal es una buena costumbre.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the script",
+				"instruction": "Lee el guion y escribe lo que falta. Copia las cifras y los nombres como están.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The news starts at",
+						"after": "a.m.",
+						"answer": "8:00"
+					},
+					{
+						"before": "The anchor is Dana",
+						"after": ".",
+						"answer": "Cole"
+					},
+					{
+						"before": "The top story is about Highway",
+						"after": ".",
+						"answer": "12"
+					},
+					{
+						"before": "The spokesperson is Lee",
+						"after": ".",
+						"answer": "Tran"
+					},
+					{
+						"before": "On Monday, the buses of Route 4 will stop at the",
+						"after": ".",
+						"answer": "library"
+					},
+					{
+						"before": "The high today will be",
+						"after": "degrees.",
+						"answer": "55"
+					}
+				]
+			},
+			{
+				"title": "What does the script say?",
+				"instruction": "Rodea lo que dice el guion.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The highway office reported that",
+						"options": [
+							"nobody was hurt",
+							"one person was hurt"
+						],
+						"after": ".",
+						"answer": "nobody was hurt"
+					},
+					{
+						"before": "The top story has",
+						"options": [
+							"two sources",
+							"one source"
+						],
+						"after": ".",
+						"answer": "two sources"
+					},
+					{
+						"before": "The school office said that the change will last",
+						"options": [
+							"two weeks",
+							"two days"
+						],
+						"after": ".",
+						"answer": "two weeks"
+					},
+					{
+						"before": "The library will be closed on Monday for",
+						"options": [
+							"a book sale",
+							"new carpet"
+						],
+						"after": ".",
+						"answer": "new carpet"
+					},
+					{
+						"before": "The weather will be sunny",
+						"options": [
+							"this morning",
+							"tonight"
+						],
+						"after": ".",
+						"answer": "this morning"
+					},
+					{
+						"before": "The script ends with the words: «More news at",
+						"options": [
+							"nine",
+							"noon"
+						],
+						"after": ".»",
+						"answer": "nine"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "The news",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The mayor said, «The bridge is safe.» The reporter wrote down her exact words. She",
+					"options": [
+						"reported",
+						"sourced",
+						"quoted"
+					],
+					"after": "her.",
+					"answer": "quoted"
+				},
+				{
+					"before": "I don't believe it. Who is your",
+					"options": [
+						"headline",
+						"source",
+						"anchor"
+					],
+					"after": "?",
+					"answer": "source"
+				},
+				{
+					"before": "Something is happening right now. This is",
+					"options": [
+						"old",
+						"breaking",
+						"daily"
+					],
+					"after": "news.",
+					"answer": "breaking"
+				},
+				{
+					"before": "The photo is three years old and the story is not true. It is",
+					"options": [
+						"breaking",
+						"fake",
+						"local"
+					],
+					"after": "news.",
+					"answer": "fake"
+				},
+				{
+					"before": "The news",
+					"options": [
+						"is",
+						"are",
+						"have"
+					],
+					"after": "on at six, right after the weather.",
+					"answer": "is"
+				},
+				{
+					"before": "The police",
+					"options": [
+						"reported",
+						"headlined",
+						"quoted"
+					],
+					"after": "that two roads are closed.",
+					"answer": "reported"
+				},
+				{
+					"before": "The station has a short",
+					"options": [
+						"newscast",
+						"hoax",
+						"byline"
+					],
+					"after": "at noon, with the main stories of the day.",
+					"answer": "newscast"
+				},
+				{
+					"before": "The mayor was busy, so her",
+					"options": [
+						"journalist",
+						"spokesperson",
+						"eyewitness"
+					],
+					"after": "answered the reporters' questions.",
+					"answer": "spokesperson"
+				}
+			]
+		},
+		{
+			"title": "Phrasal verbs",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Let's find",
+					"after": "who called the station.",
+					"answer": "out"
+				},
+				{
+					"before": "We came up",
+					"after": "a good idea.",
+					"answer": "with"
+				},
+				{
+					"before": "He keeps putting",
+					"after": "the test.",
+					"answer": "off"
+				},
+				{
+					"before": "She never gives",
+					"after": ". She tries again.",
+					"answer": "up"
+				},
+				{
+					"before": "That was a secret. Don't bring",
+					"after": "up.",
+					"answer": "it"
+				},
+				{
+					"before": "The first plan was bad, but the last one turned",
+					"after": "to be good.",
+					"answer": "out"
+				},
+				{
+					"before": "Can you come up",
+					"after": "a name for our new podcast?",
+					"answer": "with"
+				},
+				{
+					"before": "Ms. Grant likes to point",
+					"after": "the new words on the board.",
+					"answer": "out"
+				}
+			]
+		},
+		{
+			"title": "Where does the pronoun go?",
+			"instruction": "Escribe cada phrasal verb en su columna: ¿dónde va el pronombre (it, them)?",
+			"kind": "sort",
+			"columns": [
+				"en medio: verbo + it + partícula",
+				"al final: verbo + partícula + it"
+			],
+			"words": [
+				"come up with",
+				"put off",
+				"look after",
+				"bring up",
+				"give up",
+				"run out of"
+			],
+			"answers": [
+				1,
+				0,
+				1,
+				0,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Use it",
+			"instruction": "Escribe la frase otra vez con el pronombre que va entre paréntesis (*it* o *them*) en lugar del nombre.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Tom put off the meeting. (it)",
+					"answer": "Tom put it off."
+				},
+				{
+					"prompt": "Please don't bring up the dam. (it)",
+					"answer": "Please don't bring it up."
+				},
+				{
+					"prompt": "Ana gave up the idea. (it)",
+					"answer": "Ana gave it up."
+				},
+				{
+					"prompt": "Omar pointed out the problem. (it)",
+					"answer": "Omar pointed it out."
+				},
+				{
+					"prompt": "Ana came up with a good title. (it)",
+					"answer": "Ana came up with it."
+				},
+				{
+					"prompt": "Ben picked up the newspaper. (it)",
+					"answer": "Ben picked it up."
+				},
+				{
+					"prompt": "Tom put on the headphones. (them)",
+					"answer": "Tom put them on."
+				},
+				{
+					"prompt": "Dana turned down the radio. (it)",
+					"answer": "Dana turned it down."
+				}
+			]
+		},
+		{
+			"title": "The eight o'clock news",
+			"instruction": "Escucha las noticias de la radio: son otras personas (Carol Hayes y Jim Ortiz, no las de este libro). Escribe con letras la palabra o el número que falta (por ejemplo: *twelve*, no 12). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Carol ends with: «More news at ___.»",
+					"answer": "nine"
+				},
+				{
+					"prompt": "The old bridge is on River ___.",
+					"answer": "Road"
+				},
+				{
+					"prompt": "Drivers should leave about ten ___ earlier.",
+					"answer": "minutes"
+				},
+				{
+					"prompt": "Bella is a brown ___.",
+					"answer": "Labrador"
+				},
+				{
+					"prompt": "A pet store offered a free bag of dog ___.",
+					"answer": "food"
+				},
+				{
+					"prompt": "This morning it will be ___.",
+					"answer": "cloudy"
+				}
+			],
+			"listen": true
+		},
+		{
+			"title": "What does it mean?",
+			"instruction": "Une cada palabra con lo que significa: dibuja una línea.",
+			"kind": "match",
+			"left": [
+				"eyewitness",
+				"statement",
+				"byline",
+				"press conference",
+				"fact",
+				"correspondent",
+				"hoax",
+				"scoop"
+			],
+			"right": [
+				"a story that looks real but is made up",
+				"a person who saw it happen",
+				"a short message from an official",
+				"something that is true",
+				"a big story that you have before every other paper",
+				"a meeting where officials answer questions",
+				"a reporter who sends news from another place",
+				"the name of the writer, printed above a story"
+			],
+			"answers": [
+				1,
+				2,
+				7,
+				5,
+				3,
+				6,
+				0,
+				4
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "The news were a surprise.",
+					"answer": "The news was a surprise."
+				},
+				{
+					"prompt": "I have two news for you.",
+					"answer": "I have two pieces of news for you."
+				},
+				{
+					"prompt": "Please bring up it later.",
+					"answer": "Please bring it up later."
+				},
+				{
+					"prompt": "The story turned to be false.",
+					"answer": "The story turned out to be false."
+				},
+				{
+					"prompt": "Tom gave up it.",
+					"answer": "Tom gave it up."
+				},
+				{
+					"prompt": "A reporter must to check the source.",
+					"answer": "A reporter must check the source."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Telling the news · contar la noticia",
+				"items": [
+					{
+						"de": "interrupt",
+						"en": "interrumpir",
+						"eg": "We *interrupt* this program for breaking news."
+					},
+					{
+						"de": "summarize",
+						"en": "resumir",
+						"eg": "Can you *summarize* the story in one sentence?"
+					},
+					{
+						"de": "verify",
+						"en": "verificar",
+						"eg": "A reporter must *verify* every name."
+					},
+					{
+						"de": "double-check",
+						"en": "volver a comprobar",
+						"eg": "Always *double-check* a name before you read it."
+					},
+					{
+						"de": "mislead",
+						"en": "engañar",
+						"eg": "A big headline can *mislead* the reader."
+					},
+					{
+						"de": "edit",
+						"en": "editar",
+						"eg": "Dana will *edit* the story before nine."
+					},
+					{
+						"de": "release",
+						"en": "dar a conocer",
+						"eg": "The sheriff will *release* the name tomorrow."
+					},
+					{
+						"de": "rely on",
+						"en": "confiar en, contar con",
+						"eg": "You can *rely on* a good source."
+					}
+				]
+			},
+			{
+				"title": "Can you trust it? · ¿puedes confiar?",
+				"items": [
+					{
+						"de": "accurate",
+						"en": "exacto",
+						"eg": "The numbers in the story were *accurate*."
+					},
+					{
+						"de": "misleading",
+						"en": "engañoso",
+						"eg": "The headline was *misleading*: the story said something else."
+					},
+					{
+						"de": "trustworthy",
+						"en": "digno de confianza",
+						"eg": "She is a *trustworthy* reporter."
+					},
+					{
+						"de": "unconfirmed",
+						"en": "sin confirmar",
+						"eg": "The report is still *unconfirmed*."
+					},
+					{
+						"de": "anonymous",
+						"en": "anónimo",
+						"eg": "The message was *anonymous*: no name at all."
+					},
+					{
+						"de": "biased",
+						"en": "parcial",
+						"eg": "A *biased* story shows only one side."
+					},
+					{
+						"de": "recent",
+						"en": "reciente",
+						"eg": "This photo is not *recent*. It is three years old."
+					}
+				]
+			},
+			{
+				"title": "On the air · en el aire",
+				"items": [
+					{
+						"de": "on the air",
+						"en": "al aire",
+						"eg": "We are *on the air* in ten seconds."
+					},
+					{
+						"de": "producer",
+						"en": "productor",
+						"eg": "The *producer* picks the stories for the show."
+					},
+					{
+						"de": "segment",
+						"en": "sección de un programa",
+						"eg": "The weather *segment* is at ten past."
+					},
+					{
+						"de": "frequency",
+						"en": "frecuencia",
+						"eg": "Our station is on a new *frequency*."
+					},
+					{
+						"de": "hotline",
+						"en": "línea directa",
+						"eg": "Call our *hotline* with your news."
+					},
+					{
+						"de": "jingle",
+						"en": "tonada publicitaria",
+						"eg": "The *jingle* plays before the ads."
+					},
+					{
+						"de": "press release",
+						"en": "comunicado de prensa",
+						"eg": "The company sent a *press release*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: verify · misleading · trustworthy · segment · interrupt · edit.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please",
+					"after": "the date with the sheriff's office before we read it.",
+					"answer": "verify"
+				},
+				{
+					"before": "The headline said «Free Pizza for Everyone», but the story was about a school sale. It was",
+					"after": ".",
+					"answer": "misleading"
+				},
+				{
+					"before": "I believe all her reports. She is a",
+					"after": "reporter.",
+					"answer": "trustworthy"
+				},
+				{
+					"before": "The sports",
+					"after": "comes right after the weather.",
+					"answer": "segment"
+				},
+				{
+					"before": "Sorry to",
+					"after": "you, but there is a phone call for you.",
+					"answer": "interrupt"
+				},
+				{
+					"before": "Please",
+					"after": "my article and fix the mistakes.",
+					"answer": "edit"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 9: preguntas contadas, la pasiva, *have something done*, lo que habría pasado, el futuro, contraste, finalidad y permiso.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "«Where do you work?» → She asked me where I ___.",
+					"answer": "worked"
+				},
+				{
+					"prompt": "The road has ___ repaired already.",
+					"answer": "been"
+				},
+				{
+					"prompt": "We had the carpet ___ last week. (clean)",
+					"answer": "cleaned"
+				},
+				{
+					"prompt": "If I had known, I would ___ called.",
+					"answer": "have"
+				},
+				{
+					"prompt": "This time next week, I ___ lying on a beach.",
+					"answer": "will be"
+				},
+				{
+					"prompt": "___ the rain, we went for a walk.",
+					"answer": "Despite"
+				},
+				{
+					"prompt": "We left early in order ___ avoid the traffic.",
+					"answer": "to"
+				},
+				{
+					"prompt": "I'm not ___ to use my phone at dinner.",
+					"answer": "allowed"
+				}
+			]
+		},
+		"write": {
+			"title": "My news check",
+			"intro": "Lee cómo Ana comprueba una noticia antes de compartirla y escribe cinco frases sobre cómo lo haces tú.",
+			"model": {
+				"by": "Ana, about the news",
+				"de": "Before I share a story, I find out who wrote it.\nI look for a source, a date and a quote.\nLast week Tom almost shared a fake headline, so I pointed out the missing date.\nI don't put it off: I check the news first.\nGood news is better when it is true!",
+				"en": "Antes de compartir una noticia, averiguo quién la escribió. Busco una fuente, una fecha y una cita. La semana pasada Tom casi compartió un titular falso, así que le hice notar que faltaba la fecha. No lo pospongo: primero reviso la noticia. ¡Una buena noticia es mejor cuando es verdad!"
+			},
+			"task": {
+				"title": "Your news check",
+				"instruction": "Cinco frases sobre ti. Termina cada una.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Before I share a story, I",
+						"after": ""
+					},
+					{
+						"before": "A trustworthy source is",
+						"after": ""
+					},
+					{
+						"before": "Last week I found out that",
+						"after": ""
+					},
+					{
+						"before": "I never give up on",
+						"after": ""
+					},
+					{
+						"before": "The news today is",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Before I share a story, I check the source. A trustworthy source is a person who knows the facts. Last week I found out that my bus was late. I never give up on learning English. The news today is good."
+			},
+			"checklist": [
+				"*the news is*: singular, nunca *the news are* ni *a news*",
+				"con *it*, el pronombre va en medio: *put it off*, no *put off it*",
+				"cada frase termina con una idea completa, con sujeto y verbo"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo hablar de una noticia: headline, source, reporter, breaking news",
+		"Puedo decir si una noticia es confiable: fake news, check the source",
+		"Puedo usar find out, point out, come up with, put off y give up",
+		"Puedo leer un guion de noticias y encontrar los datos: hora, lugar y fuente"
+	]
+}

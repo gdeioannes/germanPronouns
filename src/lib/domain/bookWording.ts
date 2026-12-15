@@ -84,7 +84,27 @@ export interface Imprint {
 	ai: string;
 }
 
+/** The reader-language lines only a book of long chapters prints (book2.ts Chapter.long: fourteen pages). */
+export interface LongWording {
+	/** How this book works: the chapters' page count. */
+	pages: string;
+	/** How this book works: where the translation of the reading is. */
+	translation: string;
+	/** How this book works: the practice pages. */
+	practice: string;
+	/** The second reading page's label. */
+	after: string;
+	/** A practice page's label; {pi} of {n}. */
+	practise: string;
+	/** The ruled lines of the last practice page. */
+	wrong: string;
+	/** The ruled lines under the reading's tasks: retell the story. */
+	retell: string;
+}
+
 export interface BookWording {
+	/** Lines for long chapters, in the reader's language (absent: the book has none). */
+	long?: LongWording;
 	course: string;
 	/** The language taught, as a lang attribute. */
 	lang: string;
@@ -210,6 +230,15 @@ const ENGLISH: BookWording = {
 		{ n: 4, de: 'Practice', en: 'practice', parts: ['uebungen-1', 'uebungen-2'] },
 		{ n: 5, de: 'Writing and review', en: 'writing and review', parts: ['mehr'] }
 	],
+	long: {
+		pages: 'Todos los capítulos tienen las mismas catorce páginas, así siempre sabes dónde estás:',
+		translation: 'La traducción está en la página de al lado: lee primero en inglés.',
+		practice: 'Práctica, tres páginas.',
+		after: 'Reading · después de leer',
+		practise: 'Practice · práctica {pi} de {n}',
+		wrong: 'Escribe correctamente, una vez cada una, las cosas que fallaste en estas páginas.',
+		retell: 'Cuenta la historia con tus palabras, en inglés: cuatro o cinco frases, sin mirar el texto.'
+	},
 	L: {
 		didYouKnow: 'Did you know?',
 		yourTurn: 'Your turn!',
@@ -354,6 +383,15 @@ const ENGLISH_PT: BookWording = {
 		text: 'Antes de um som de consoante se diz a (a book), antes de um som de vogal, an (an apple). Conta o som, não a letra: an hour, a university. Quando ouvir a palavra no áudio, repare em qual das duas soa.'
 	},
 	shelf: '/ingles',
+	long: {
+		pages: 'Todos os capítulos têm as mesmas catorze páginas, assim você sempre sabe onde está:',
+		translation: 'A tradução está na página ao lado: leia primeiro em inglês.',
+		practice: 'Prática, três páginas.',
+		after: 'Reading · depois de ler',
+		practise: 'Practice · prática {pi} de {n}',
+		wrong: 'Escreva corretamente, uma vez cada, o que você errou nestas páginas.',
+		retell: 'Conte a história com suas palavras, em inglês: quatro ou cinco frases, sem olhar o texto.'
+	},
 	L: { ...ENGLISH.L, extrasCount: (n) => `${n} textos mais longos com perguntas` },
 	imprint: {
 		lang: 'pt',

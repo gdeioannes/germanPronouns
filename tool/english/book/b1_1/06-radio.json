@@ -1,8 +1,9 @@
 {
 	"id": "radio",
+	"long": true,
 	"n": 6,
 	"title": "What did they say?",
-	"subtitle": "Reported speech: said that, told me that; y las preguntas con colita: isn't it?, don't you?",
+	"subtitle": "Reported speech: said that, told me that; y las question tags: isn't it?",
 	"world": "A radio station in New Jersey",
 	"accent": "mustard",
 	"quiz": "en_b1_1_reported",
@@ -471,8 +472,8 @@
 					{
 						"before": "In 1938, a radio play said that",
 						"options": [
-							"Martians",
-							"soldiers"
+							"soldiers",
+							"Martians"
 						],
 						"after": "had landed on a farm.",
 						"answer": "Martians"
@@ -498,8 +499,8 @@
 					{
 						"before": "They drove",
 						"options": [
-							"two hours",
-							"two days"
+							"two days",
+							"two hours"
 						],
 						"after": "to see the mill.",
 						"answer": "two hours"
@@ -662,8 +663,8 @@
 					{
 						"before": "She told",
 						"options": [
-							"me",
-							"that"
+							"that",
+							"me"
 						],
 						"after": "she was tired.",
 						"answer": "me"
@@ -671,8 +672,8 @@
 					{
 						"before": "He said he",
 						"options": [
-							"would",
-							"will"
+							"will",
+							"would"
 						],
 						"after": "call me the next day.",
 						"answer": "would"
@@ -680,8 +681,8 @@
 					{
 						"before": "She said she",
 						"options": [
-							"was",
-							"were"
+							"were",
+							"was"
 						],
 						"after": "late.",
 						"answer": "was"
@@ -689,8 +690,8 @@
 					{
 						"before": "He said that he",
 						"options": [
-							"had finished",
-							"will finish"
+							"will finish",
+							"had finished"
 						],
 						"after": "the report.",
 						"answer": "had finished"
@@ -698,8 +699,8 @@
 					{
 						"before": "They said they would come",
 						"options": [
-							"the next day",
-							"the day before"
+							"the day before",
+							"the next day"
 						],
 						"after": ".",
 						"answer": "the next day"
@@ -817,8 +818,8 @@
 					{
 						"before": "It's a nice day,",
 						"options": [
-							"isn't it?",
-							"is it?"
+							"is it?",
+							"isn't it?"
 						],
 						"after": "",
 						"answer": "isn't it?"
@@ -844,8 +845,8 @@
 					{
 						"before": "Tom called you,",
 						"options": [
-							"didn't he?",
-							"doesn't he?"
+							"doesn't he?",
+							"didn't he?"
 						],
 						"after": "",
 						"answer": "didn't he?"
@@ -853,8 +854,8 @@
 					{
 						"before": "I'm right,",
 						"options": [
-							"aren't I?",
-							"am I?"
+							"am I?",
+							"aren't I?"
 						],
 						"after": "",
 						"answer": "aren't I?"
@@ -862,8 +863,8 @@
 					{
 						"before": "They aren't late,",
 						"options": [
-							"are they?",
-							"aren't they?"
+							"aren't they?",
+							"are they?"
 						],
 						"after": "",
 						"answer": "are they?"
@@ -930,8 +931,8 @@
 					{
 						"before": "The play comes from a famous",
 						"options": [
-							"novel",
-							"song"
+							"song",
+							"novel"
 						],
 						"after": ".",
 						"answer": "novel"
@@ -948,8 +949,8 @@
 					{
 						"before": "The station says that programs may",
 						"options": [
-							"change",
-							"stop forever"
+							"stop forever",
+							"change"
 						],
 						"after": "without notice.",
 						"answer": "change"
@@ -977,8 +978,8 @@
 				{
 					"before": "She said, I am busy. → She said she",
 					"options": [
-						"was busy",
-						"is busy"
+						"is busy",
+						"was busy"
 					],
 					"after": ".",
 					"answer": "was busy"
@@ -1134,8 +1135,8 @@
 				{
 					"before": "You were at the party,",
 					"options": [
-						"weren't you?",
-						"were you?"
+						"were you?",
+						"weren't you?"
 					],
 					"after": "",
 					"answer": "weren't you?"
@@ -1161,8 +1162,8 @@
 				{
 					"before": "Your sister works at a bank,",
 					"options": [
-						"doesn't she?",
-						"does she?"
+						"does she?",
+						"doesn't she?"
 					],
 					"after": "",
 					"answer": "doesn't she?"
@@ -1170,8 +1171,8 @@
 				{
 					"before": "The kids are asleep,",
 					"options": [
-						"aren't they?",
-						"isn't it?"
+						"isn't it?",
+						"aren't they?"
 					],
 					"after": "",
 					"answer": "aren't they?"
@@ -1179,8 +1180,8 @@
 				{
 					"before": "He didn't call,",
 					"options": [
-						"did he?",
-						"didn't he?"
+						"didn't he?",
+						"did he?"
 					],
 					"after": "",
 					"answer": "did he?"

@@ -153,7 +153,7 @@ describe('picture check per course', () => {
 describe('the shelf', () => {
 	it('keeps the English books out of the German list', () => {
 		expect(BOOKS.every((b) => !b.course)).toBe(true);
-		expect(ENGLISH_BOOKS.map((b) => b.level)).toEqual(['A1.1', 'A1.2', 'A2.1', 'A2.2']);
+		expect(ENGLISH_BOOKS.map((b) => b.level)).toEqual(['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2']);
 		expect(ENGLISH_BOOKS.every((b) => b.course === 'en_cert_a1')).toBe(true);
 	});
 });

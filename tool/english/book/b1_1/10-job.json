@@ -1,0 +1,1484 @@
+{
+	"id": "job",
+	"long": true,
+	"n": 10,
+	"title": "The first day",
+	"subtitle": "Apply, hire, quit, fire, shift, salary y wage; el correo para pedir un trabajo",
+	"world": "An office in Chicago, Illinois",
+	"accent": "mustard",
+	"quiz": "en_b1_1_work",
+	"listenQuiz": "en_b1_1_listen_first_day",
+	"speakQuiz": "en_b1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Office, people and work words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_hunt_office",
+				"for": "The office",
+				"note": "Busca en el dibujo de una oficina las cosas que nombra el ejercicio."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_work",
+				"for": "Apply, hire, quit, fire",
+				"note": "Elige la palabra del trabajo que encaja: *apply*, *hire*, *salary*, *wage*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_write_job",
+				"for": "A job email",
+				"note": "Escribe un correo para pedir un trabajo y recibe correcciones."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_first_day",
+				"for": "A first day at work",
+				"note": "Escucha a Dana y a Leo, que empieza en un trabajo nuevo, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_work",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases con el vocabulario del trabajo."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_write_job",
+				"for": "Exercises 4 to 7",
+				"note": "Más práctica para escribir el correo."
+			},
+			{
+				"quiz": "en_b1_1_listen_first_day",
+				"for": "A first day at work",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_dictation_work",
+				"for": "Work dictation",
+				"note": "Escribe lo que oyes: frases del mundo del trabajo."
+			},
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una oficina, para la gente que trabaja en ella y para conseguir un trabajo. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "In the office · en la oficina",
+				"items": [
+					{
+						"de": "headset",
+						"en": "diadema con micrófono",
+						"image": "headset"
+					},
+					{
+						"de": "printer",
+						"en": "impresora",
+						"image": "drucker"
+					},
+					{
+						"de": "copy machine",
+						"en": "fotocopiadora",
+						"image": "enb_copy_machine"
+					},
+					{
+						"de": "binder",
+						"en": "carpeta de argollas",
+						"image": "cpd_ordner"
+					},
+					{
+						"de": "briefcase",
+						"en": "maletín",
+						"image": "aktentasche"
+					},
+					{
+						"de": "stapler",
+						"en": "engrapadora",
+						"image": "cpd_tacker"
+					},
+					{
+						"de": "sticky note",
+						"en": "nota adhesiva",
+						"image": "enb_sticky_note"
+					},
+					{
+						"de": "paperclip",
+						"en": "clip",
+						"image": "enb_paperclip"
+					},
+					{
+						"de": "badge",
+						"en": "credencial",
+						"image": "enb_badge"
+					},
+					{
+						"de": "conference room",
+						"en": "sala de juntas",
+						"image": "enb_conference_room"
+					},
+					{
+						"de": "lobby",
+						"en": "vestíbulo",
+						"image": "enb_lobby"
+					},
+					{
+						"de": "break room",
+						"en": "sala de descanso",
+						"image": "enb_break_room"
+					}
+				]
+			},
+			{
+				"title": "People at work · gente en el trabajo",
+				"items": [
+					{
+						"de": "boss",
+						"en": "jefe",
+						"image": "chef"
+					},
+					{
+						"de": "coworker",
+						"en": "compañero de trabajo",
+						"image": "bk_kollege"
+					},
+					{
+						"de": "applicant",
+						"en": "candidato, solicitante",
+						"image": "enb_applicant"
+					},
+					{
+						"de": "employee",
+						"en": "empleado",
+						"image": "enb_employee"
+					},
+					{
+						"de": "employer",
+						"en": "empleador",
+						"image": "enb_employer"
+					},
+					{
+						"de": "supervisor",
+						"en": "supervisor",
+						"image": "enb_supervisor"
+					},
+					{
+						"de": "receptionist",
+						"en": "recepcionista",
+						"image": "enb_receptionist"
+					},
+					{
+						"de": "assistant",
+						"en": "asistente",
+						"image": "enb_assistant"
+					}
+				]
+			},
+			{
+				"title": "Getting a job · conseguir trabajo",
+				"items": [
+					{
+						"de": "résumé",
+						"en": "currículum",
+						"image": "lebenslauf"
+					},
+					{
+						"de": "interview",
+						"en": "entrevista de trabajo",
+						"image": "enb_interview"
+					},
+					{
+						"de": "position",
+						"en": "puesto",
+						"image": "enb_position"
+					},
+					{
+						"de": "salary",
+						"en": "sueldo fijo",
+						"image": "gehalt"
+					},
+					{
+						"de": "wage",
+						"en": "pago por hora",
+						"image": "gehalt"
+					},
+					{
+						"de": "raise",
+						"en": "aumento de sueldo",
+						"image": "enb_raise"
+					},
+					{
+						"de": "shift",
+						"en": "turno",
+						"image": "enb_shift"
+					},
+					{
+						"de": "overtime",
+						"en": "horas extra",
+						"image": "ueberstunden"
+					},
+					{
+						"de": "deadline",
+						"en": "fecha límite",
+						"image": "enb_deadline"
+					},
+					{
+						"de": "payroll",
+						"en": "nómina",
+						"image": "enb_payroll"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I am writing to apply for the job.",
+				"en": "Le escribo para solicitar el trabajo."
+			},
+			{
+				"de": "They hired her last week.",
+				"en": "La contrataron la semana pasada."
+			},
+			{
+				"de": "He quit because the hours were too long.",
+				"en": "Renunció porque el horario era muy largo."
+			},
+			{
+				"de": "The company fired two workers.",
+				"en": "La empresa despidió a dos trabajadores."
+			},
+			{
+				"de": "My shift starts at eight.",
+				"en": "Mi turno empieza a las ocho."
+			},
+			{
+				"de": "The wage is $18 an hour.",
+				"en": "El pago es de 18 dólares la hora."
+			},
+			{
+				"de": "The salary is paid every other Friday.",
+				"en": "El sueldo se paga cada dos viernes."
+			},
+			{
+				"de": "I have been working here for a year.",
+				"en": "Llevo un año trabajando aquí."
+			},
+			{
+				"de": "I have been learning English since March.",
+				"en": "Llevo aprendiendo inglés desde marzo."
+			},
+			{
+				"de": "I would be happy to come for an interview.",
+				"en": "Con gusto iría a una entrevista."
+			},
+			{
+				"de": "Please send your résumé by Friday.",
+				"en": "Por favor, envía tu currículum antes del viernes."
+			},
+			{
+				"de": "Sincerely, Ana Morales",
+				"en": "Atentamente, Ana Morales"
+			}
+		],
+		"more": "Work words · más palabras del trabajo"
+	},
+	"opener": {
+		"photo": "b2en31_job_opener",
+		"caption": "An office floor with rows of cubicles, desks and chairs, a blue wall on the right and a carpet on the floor.",
+		"questions": [
+			"What color is the wall on the right?",
+			"Is the floor carpet or wood?",
+			"Is this a big office or a small office?"
+		],
+		"fact": "En una oficina americana es común trabajar en un *cubicle*: un puesto con tabiques bajos, sin puerta.",
+		"en": {
+			"caption": "Un piso de oficina con filas de cubículos, escritorios y sillas, una pared azul a la derecha y alfombra en el piso.",
+			"questions": [
+				"¿De qué color es la pared de la derecha?",
+				"¿El piso es de alfombra o de madera?",
+				"¿Es una oficina grande o pequeña?"
+			]
+		},
+		"labels": [
+			{
+				"de": "desk",
+				"x": 8,
+				"y": 52,
+				"en": "escritorio",
+				"image": "cpd_schreibtisch"
+			},
+			{
+				"de": "office chair",
+				"x": 39,
+				"y": 55,
+				"en": "silla de oficina",
+				"image": "buerostuhl"
+			},
+			{
+				"de": "partition",
+				"x": 30,
+				"y": 76,
+				"en": "panel divisorio"
+			},
+			{
+				"de": "cubicle",
+				"x": 52,
+				"y": 33,
+				"en": "cubículo",
+				"image": "enb_cubicle"
+			},
+			{
+				"de": "carpet",
+				"x": 80,
+				"y": 82,
+				"en": "alfombra"
+			},
+			{
+				"de": "wall",
+				"x": 62,
+				"y": 14,
+				"en": "pared"
+			},
+			{
+				"de": "exit sign",
+				"x": 23,
+				"y": 11,
+				"en": "letrero de salida"
+			}
+		]
+	},
+	"reading": {
+		"title": "Meet the boss",
+		"intro": "Es el primer día de Ana en una oficina de Chicago. Lena, su compañera, le enseña todo. Ana va a cometer un error con un señor del café.",
+		"photos": [
+			{
+				"photo": "b2en31_job_read1",
+				"caption": "A very large old building in Chicago, with a river and a bridge in front of it."
+			},
+			{
+				"photo": "b2en31_job_read2",
+				"caption": "A different office, with desks behind glass walls with a pattern of tall grass."
+			}
+		],
+		"lines": [
+			{
+				"who": "Lena",
+				"de": "You must be Ana. I'm Lena, your coworker. Welcome!"
+			},
+			{
+				"who": "Ana",
+				"de": "Thank you. I'm a little nervous. It's my first day."
+			},
+			{
+				"who": "Lena",
+				"de": "Everybody is nervous on the first day. You applied in May, didn't you?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes. I sent my résumé, went to two interviews, and waited for a month."
+			},
+			{
+				"who": "Lena",
+				"de": "And they hired you! This is your desk, next to mine. Your shift starts at eight and ends at four."
+			},
+			{
+				"who": "Ana",
+				"de": "And the pay?"
+			},
+			{
+				"who": "Lena",
+				"de": "Eighteen dollars an hour, every other Friday. It's a wage, not a salary, because you are paid by the hour."
+			},
+			{
+				"who": "Ana",
+				"de": "That is good. I worked in a café for two years, and I was always tired."
+			},
+			{
+				"who": "Lena",
+				"de": "Come on, I'll show you the kitchen. The coffee is free, but bring your own cup."
+			},
+			{
+				"who": "Ana",
+				"de": "Hi! Are you new here, too?"
+			},
+			{
+				"who": "A man",
+				"de": "No. I've been here for eleven years."
+			},
+			{
+				"who": "Ana",
+				"de": "Oh. Which team are you in?"
+			},
+			{
+				"who": "Lena",
+				"de": "Ana, this is Mr. Brooks. He's the boss."
+			},
+			{
+				"who": "Ana",
+				"de": "The boss? I am so sorry!"
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "Don't be. On my first day, I walked into the wrong office and sat at somebody else's desk."
+			},
+			{
+				"who": "Mr. Brooks",
+				"de": "You have already met the boss, and nobody has fired you. That's a good start."
+			},
+			{
+				"who": "Ana",
+				"de": "Thank you. I promise I'll work hard."
+			},
+			{
+				"who": "Lena",
+				"de": "Now come and fill out these forms for payroll."
+			},
+			{
+				"who": "Ana",
+				"de": "Of course. And next time, I'll ask the name first."
+			}
+		],
+		"en": "Lena: Tú debes de ser Ana. Soy Lena, tu compañera de trabajo. ¡Bienvenida! · Ana: Gracias. Estoy un poco nerviosa. Es mi primer día. · Lena: Todos están nerviosos el primer día. Solicitaste el puesto en mayo, ¿verdad? · Ana: Sí. Mandé mi currículum, fui a dos entrevistas y esperé un mes. · Lena: ¡Y te contrataron! Este es tu escritorio, junto al mío. Tu turno empieza a las ocho y termina a las cuatro. · Ana: ¿Y el pago? · Lena: Dieciocho dólares la hora, cada dos viernes. Es un *wage*, no un *salary*, porque te pagan por hora. · Ana: Qué bien. Trabajé dos años en un café y siempre estaba cansada. · Lena: Vamos, te enseño la cocina. El café es gratis, pero trae tu propia taza. · Ana: ¡Hola! ¿Tú también eres nuevo? · Un señor: No. Llevo once años aquí. · Ana: Ah. ¿En qué equipo estás? · Lena: Ana, él es el señor Brooks. Es el jefe. · Ana: ¿El jefe? ¡Lo siento muchísimo! · Mr. Brooks: No lo sientas. En mi primer día entré en la oficina equivocada y me senté en el escritorio de otra persona. · Mr. Brooks: Ya conociste al jefe y nadie te ha despedido. Es un buen comienzo. · Ana: Gracias. Prometo trabajar duro. · Lena: Ahora ven a llenar estos formularios para la nómina. · Ana: Claro. Y la próxima vez, pregunto primero el nombre.",
+		"fact": "Muchas empresas en Estados Unidos pagan cada dos semanas, a menudo en viernes. A eso se refiere *every other Friday*: un viernes sí, uno no.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana applied for the job in",
+						"options": [
+							"April",
+							"May"
+						],
+						"after": ".",
+						"answer": "May"
+					},
+					{
+						"before": "Ana's shift starts at",
+						"options": [
+							"eight",
+							"nine"
+						],
+						"after": ".",
+						"answer": "eight"
+					},
+					{
+						"before": "Ana's pay is a",
+						"options": [
+							"wage",
+							"salary"
+						],
+						"after": ".",
+						"answer": "wage"
+					},
+					{
+						"before": "Mr. Brooks has been at the company for",
+						"options": [
+							"two years",
+							"eleven years"
+						],
+						"after": ".",
+						"answer": "eleven years"
+					},
+					{
+						"before": "Ana thinks the man in the kitchen is",
+						"options": [
+							"a new worker",
+							"a visitor"
+						],
+						"after": ".",
+						"answer": "a new worker"
+					},
+					{
+						"before": "Mr. Brooks says nobody has",
+						"options": [
+							"fired her",
+							"hired her"
+						],
+						"after": ".",
+						"answer": "fired her"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe el nombre: Ana, Lena o Mr. Brooks.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: Bring your own cup?",
+						"answer": "Lena"
+					},
+					{
+						"prompt": "Who says: I am so sorry?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: I have been here for eleven years?",
+						"answer": "Mr. Brooks"
+					},
+					{
+						"prompt": "Who says: I'll ask the name first?",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Apply, hire, quit, fire: work words",
+			"subheading": "Buscar trabajo, conseguirlo, dejarlo y hablar del dinero",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Del anuncio al primer día",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**apply for**",
+							"solicitar un puesto",
+							"Omar applied for a job at a bank."
+						],
+						[
+							"**résumé**",
+							"currículum",
+							"Send your résumé by Friday."
+						],
+						[
+							"**interview**",
+							"entrevista de trabajo",
+							"The interview is on Monday."
+						],
+						[
+							"**hire**",
+							"contratar",
+							"The bank hired Omar."
+						],
+						[
+							"**fire**",
+							"despedir",
+							"The company fired two workers."
+						],
+						[
+							"**quit**",
+							"renunciar (tú mismo)",
+							"She quit last week."
+						]
+					],
+					"note": "*Hire* y *fire* los hace la empresa; *quit* lo haces tú. Pasado de *quit*: *quit*, igual."
+				},
+				{
+					"kind": "table",
+					"title": "Dinero y horas",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**salary**",
+							"sueldo fijo por mes o por año",
+							"A salary of $48,000 a year."
+						],
+						[
+							"**wage**",
+							"pago por hora",
+							"A wage of $15 an hour."
+						],
+						[
+							"**raise**",
+							"aumento",
+							"He got a raise in May."
+						],
+						[
+							"**shift**",
+							"turno",
+							"My shift is from two to ten."
+						],
+						[
+							"**overtime**",
+							"horas extra",
+							"We work overtime in December."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Résumé no es «resumen»",
+					"text": "**Résumé** es el currículum; un resumen es *a summary*. Y se dice **apply for** un puesto, no *apply the job*. Cuidado con *quit* y *fire*: *I quit my job* (yo me voy), *They fired me* (me echan)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "She wants to",
+						"options": [
+							"apply",
+							"hire"
+						],
+						"after": "for a job at the bank.",
+						"answer": "apply"
+					},
+					{
+						"before": "The bank",
+						"options": [
+							"applied",
+							"hired"
+						],
+						"after": "four new workers in May.",
+						"answer": "hired"
+					},
+					{
+						"before": "I didn't like my boss, so I",
+						"options": [
+							"quit",
+							"fired"
+						],
+						"after": ".",
+						"answer": "quit"
+					},
+					{
+						"before": "He broke the rules again and again, so the company",
+						"options": [
+							"fired",
+							"quit"
+						],
+						"after": "him.",
+						"answer": "fired"
+					},
+					{
+						"before": "I get $20 an hour. That is my",
+						"options": [
+							"wage",
+							"salary"
+						],
+						"after": ".",
+						"answer": "wage"
+					},
+					{
+						"before": "Her",
+						"options": [
+							"salary",
+							"wage"
+						],
+						"after": "is $60,000 a year.",
+						"answer": "salary"
+					}
+				]
+			},
+			"fact": "*Résumé* se pronuncia «résumei», con el acento en la primera sílaba. En inglés americano también se escribe *resume*, sin acentos."
+		},
+		{
+			"heading": "The job email: Dear …, I am writing to apply",
+			"subheading": "Un correo cortés para pedir un trabajo, en seis partes",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "El correo, parte por parte",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué escribes"
+						}
+					],
+					"rows": [
+						[
+							"**saludo**",
+							"Dear Mr. Brooks,"
+						],
+						[
+							"**motivo**",
+							"I am writing to apply for the job of office assistant."
+						],
+						[
+							"**experiencia**",
+							"I have been working in a café for two years."
+						],
+						[
+							"**interés**",
+							"I am interested in the position because I like working with people."
+						],
+						[
+							"**petición**",
+							"I would be happy to come for an interview."
+						],
+						[
+							"**cierre**",
+							"Thank you for your time. Sincerely, Ana Morales"
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "De chat a carta",
+					"rows": [
+						{
+							"a": "Hi!",
+							"b": "Dear Mr. Brooks,"
+						},
+						{
+							"a": "I want the job.",
+							"b": "I am writing to apply for the job."
+						},
+						{
+							"a": "I work here 2 years.",
+							"b": "I have been working here for two years."
+						},
+						{
+							"a": "Call me!",
+							"b": "I would be happy to come for an interview."
+						},
+						{
+							"a": "Bye!",
+							"b": "Sincerely,"
+						}
+					],
+					"note": "En un correo de trabajo, frases completas y corteses."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "For y since con have been",
+					"text": "Para lo que empezó antes y sigue hoy: **have been working**. Con **for** dices cuánto tiempo (*for two years*) y con **since**, desde cuándo (*since 2022*). En español basta el presente («trabajo aquí desde 2022»); en inglés, no: *I am working here since 2022* está mal."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "I am writing",
+						"options": [
+							"for apply",
+							"to apply for",
+							"to apply"
+						],
+						"after": "the job of cleaner.",
+						"answer": "to apply for"
+					},
+					{
+						"before": "I have been working at a school",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "two years.",
+						"answer": "for"
+					},
+					{
+						"before": "I have been studying English",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "2022.",
+						"answer": "since"
+					},
+					{
+						"before": "I am",
+						"options": [
+							"interested",
+							"interesting"
+						],
+						"after": "in the position.",
+						"answer": "interested"
+					},
+					{
+						"before": "I would be",
+						"options": [
+							"happy",
+							"happily"
+						],
+						"after": "to come for an interview.",
+						"answer": "happy"
+					},
+					{
+						"before": "I worked at a bakery",
+						"options": [
+							"from",
+							"since"
+						],
+						"after": "June to August.",
+						"answer": "from"
+					}
+				]
+			},
+			"fact": "En un correo formal, el nombre del jefe lleva *Mr.* o *Ms.* y el apellido: *Dear Ms. Lee,*. Si no sabes su nombre, puedes escribir *Dear Hiring Manager,*."
+		}
+	],
+	"document": {
+		"photo": "b2en31_job_doc",
+		"caption": "A job posting for an office assistant",
+		"intro": "Un anuncio de empleo de una oficina de Chicago: es el puesto de Ana. *Duties* son «tareas»; *paid vacation* son «vacaciones pagadas».",
+		"tall": true,
+		"fact": "Un anuncio como este da casi siempre lo mismo: el puesto, el horario, el pago, lo que se necesita y cómo y hasta cuándo solicitar.",
+		"tasks": [
+			{
+				"title": "Read the posting",
+				"instruction": "Lee el anuncio y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The job is for an office",
+						"after": ".",
+						"answer": "assistant"
+					},
+					{
+						"before": "The work day starts at",
+						"after": "a.m.",
+						"answer": "8"
+					},
+					{
+						"before": "The pay is $",
+						"after": "an hour.",
+						"answer": "18"
+					},
+					{
+						"before": "Send your résumé to",
+						"after": ".",
+						"answer": "jobs@example.com"
+					},
+					{
+						"before": "The deadline is Friday, June",
+						"after": ".",
+						"answer": "6"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice el anuncio.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The job is",
+						"options": [
+							"full-time",
+							"part-time"
+						],
+						"after": ".",
+						"answer": "full-time"
+					},
+					{
+						"before": "You need one year of",
+						"options": [
+							"office experience",
+							"English classes"
+						],
+						"after": ".",
+						"answer": "office experience"
+					},
+					{
+						"before": "The company offers ten paid",
+						"options": [
+							"sick days",
+							"vacation days"
+						],
+						"after": ".",
+						"answer": "vacation days"
+					},
+					{
+						"before": "Interviews are in the week of",
+						"options": [
+							"June 2",
+							"June 9"
+						],
+						"after": ".",
+						"answer": "June 9"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which work word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "They need someone to",
+					"options": [
+						"hire",
+						"quit"
+					],
+					"after": "for the front desk.",
+					"answer": "hire"
+				},
+				{
+					"before": "I",
+					"options": [
+						"applied",
+						"fired"
+					],
+					"after": "for three jobs last month.",
+					"answer": "applied"
+				},
+				{
+					"before": "After the interview, they",
+					"options": [
+						"quit",
+						"hired"
+					],
+					"after": "me on the same day.",
+					"answer": "hired"
+				},
+				{
+					"before": "The company",
+					"options": [
+						"applied",
+						"fired"
+					],
+					"after": "him after he lost the keys.",
+					"answer": "fired"
+				},
+				{
+					"before": "She gets a",
+					"options": [
+						"salary",
+						"wage"
+					],
+					"after": "of $45,000 a year, paid every month.",
+					"answer": "salary"
+				},
+				{
+					"before": "He gets $17 an hour. That is a",
+					"options": [
+						"wage",
+						"salary"
+					],
+					"after": ".",
+					"answer": "wage"
+				},
+				{
+					"before": "I want to work",
+					"options": [
+						"raise",
+						"overtime"
+					],
+					"after": "this month, to earn more.",
+					"answer": "overtime"
+				},
+				{
+					"before": "My",
+					"options": [
+						"résumé",
+						"shift"
+					],
+					"after": "starts at six in the morning.",
+					"answer": "shift"
+				}
+			]
+		},
+		{
+			"title": "Work words and phrases",
+			"instruction": "Une cada frase con su significado.",
+			"kind": "match",
+			"left": [
+				"full-time",
+				"part-time",
+				"overtime",
+				"paid vacation",
+				"job interview",
+				"apply by Friday"
+			],
+			"right": [
+				"horas extra",
+				"entrevista de trabajo",
+				"jornada completa",
+				"solicita antes del viernes",
+				"vacaciones pagadas",
+				"media jornada"
+			],
+			"answers": [
+				2,
+				5,
+				0,
+				4,
+				1,
+				3
+			]
+		},
+		{
+			"title": "The missing word",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: résumé · shift · interview · wage · raise · coworker.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please send your",
+					"after": "and a short letter.",
+					"answer": "résumé"
+				},
+				{
+					"before": "My",
+					"after": "starts at seven and ends at three.",
+					"answer": "shift"
+				},
+				{
+					"before": "The",
+					"after": "is on Monday. I am a little nervous.",
+					"answer": "interview"
+				},
+				{
+					"before": "I get $20 an hour. It is a good",
+					"after": ".",
+					"answer": "wage"
+				},
+				{
+					"before": "My boss gave me a",
+					"after": ", so now I earn more.",
+					"answer": "raise"
+				},
+				{
+					"before": "Ana's",
+					"after": "Lena shows her the desk.",
+					"answer": "coworker"
+				}
+			]
+		},
+		{
+			"title": "Say how long",
+			"instruction": "Escribe la frase con *have been* + -ing y la palabra del paréntesis.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I work in a café. (since 2023)",
+					"answer": "I have been working in a café since 2023."
+				},
+				{
+					"prompt": "She studies English. (for six months)",
+					"answer": "She has been studying English for six months."
+				},
+				{
+					"prompt": "They wait for the boss. (since eight)",
+					"answer": "They have been waiting for the boss since eight."
+				},
+				{
+					"prompt": "He drives a truck. (for ten years)",
+					"answer": "He has been driving a truck for ten years."
+				},
+				{
+					"prompt": "We look for a new assistant. (for a month)",
+					"answer": "We have been looking for a new assistant for a month."
+				},
+				{
+					"prompt": "I live in Chicago. (since June)",
+					"answer": "I have been living in Chicago since June."
+				}
+			]
+		},
+		{
+			"title": "A first day at work",
+			"instruction": "Escucha la grabación del código: es el primer día de Leo en un trabajo nuevo, y habla con Dana. No es la oficina de Ana. Escribe la palabra que falta (las horas, con letras). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Leo says he is a little ___.",
+					"answer": "nervous"
+				},
+				{
+					"prompt": "On most days, the work day ends at ___.",
+					"answer": "four"
+				},
+				{
+					"prompt": "Ms. Chen is in a meeting until ___.",
+					"answer": "ten"
+				},
+				{
+					"prompt": "Leo's last job was too ___.",
+					"answer": "tiring"
+				},
+				{
+					"prompt": "The salary is paid every other ___.",
+					"answer": "Friday"
+				},
+				{
+					"prompt": "On Tuesdays there is a food ___ outside.",
+					"answer": "truck"
+				}
+			]
+		},
+		{
+			"title": "People, money or time?",
+			"instruction": "Escribe cada palabra en su columna.",
+			"kind": "sort",
+			"columns": [
+				"people",
+				"money",
+				"time"
+			],
+			"words": [
+				"wage",
+				"shift",
+				"boss",
+				"deadline",
+				"salary",
+				"coworker",
+				"payroll",
+				"raise",
+				"applicant"
+			],
+			"answers": [
+				1,
+				2,
+				0,
+				2,
+				1,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I am writing to apply the job.",
+					"answer": "I am writing to apply for the job."
+				},
+				{
+					"prompt": "I am working here since 2020.",
+					"answer": "I have been working here since 2020."
+				},
+				{
+					"prompt": "The boss fired because he was late.",
+					"answer": "The boss fired him because he was late."
+				},
+				{
+					"prompt": "I quit my boss last week.",
+					"answer": "I quit my job last week."
+				},
+				{
+					"prompt": "She has been working here since three years.",
+					"answer": "She has been working here for three years."
+				},
+				{
+					"prompt": "I am interesting in the position.",
+					"answer": "I am interested in the position."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "earn",
+						"en": "ganar (dinero)",
+						"eg": "She *earns* $50,000 a year."
+					},
+					{
+						"de": "train",
+						"en": "capacitar",
+						"eg": "They *train* new workers for a week."
+					},
+					{
+						"de": "recruit",
+						"en": "reclutar",
+						"eg": "They *recruit* new workers every spring."
+					},
+					{
+						"de": "promote",
+						"en": "ascender",
+						"eg": "They *promoted* Lena last year."
+					},
+					{
+						"de": "resign",
+						"en": "renunciar (formal)",
+						"eg": "The manager *resigned* in May."
+					},
+					{
+						"de": "attach",
+						"en": "adjuntar",
+						"eg": "Please *attach* your résumé."
+					},
+					{
+						"de": "negotiate",
+						"en": "negociar",
+						"eg": "Ana *negotiated* a higher wage."
+					},
+					{
+						"de": "report to",
+						"en": "depender de",
+						"eg": "I *report to* Mr. Brooks."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "full-time",
+						"en": "de jornada completa",
+						"eg": "It is a *full-time* job."
+					},
+					{
+						"de": "part-time",
+						"en": "de media jornada",
+						"eg": "She has a *part-time* job."
+					},
+					{
+						"de": "qualified",
+						"en": "calificado",
+						"eg": "He is *qualified* for the job."
+					},
+					{
+						"de": "skilled",
+						"en": "hábil, con destreza",
+						"eg": "She is a *skilled* worker."
+					},
+					{
+						"de": "responsible",
+						"en": "responsable",
+						"eg": "Ana is *responsible* for the phones."
+					},
+					{
+						"de": "permanent",
+						"en": "fijo, permanente",
+						"eg": "It is a *permanent* job."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "per hour",
+						"en": "por hora",
+						"eg": "The wage is $18 *per hour*."
+					},
+					{
+						"de": "in charge of",
+						"en": "a cargo de",
+						"eg": "Ana is *in charge of* the phones."
+					},
+					{
+						"de": "as well as",
+						"en": "además de",
+						"eg": "She speaks Spanish *as well as* English."
+					},
+					{
+						"de": "on time",
+						"en": "a tiempo",
+						"eg": "Be *on time* on Monday."
+					},
+					{
+						"de": "no later than",
+						"en": "a más tardar",
+						"eg": "Call *no later than* Friday."
+					},
+					{
+						"de": "in person",
+						"en": "en persona",
+						"eg": "Come *in person*."
+					},
+					{
+						"de": "in writing",
+						"en": "por escrito",
+						"eg": "Please answer *in writing*."
+					},
+					{
+						"de": "on break",
+						"en": "en descanso",
+						"eg": "Lena is *on break* until two."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta (cambia la forma si hace falta). Usa cada una una vez: earn · train · qualified · in charge of · per hour · attach.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My brother",
+					"after": "good money as a driver.",
+					"answer": "earns"
+				},
+				{
+					"before": "Mr. Brooks will",
+					"after": "Ana on her first day.",
+					"answer": "train"
+				},
+				{
+					"before": "You have no experience, so you are not",
+					"after": "for this job.",
+					"answer": "qualified"
+				},
+				{
+					"before": "Lena is",
+					"after": "the kitchen today.",
+					"answer": "in charge of"
+				},
+				{
+					"before": "Ana gets eighteen dollars",
+					"after": ".",
+					"answer": "per hour"
+				},
+				{
+					"before": "Please",
+					"after": "the photo to your email.",
+					"answer": "attach"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 9: *since*, *had* + participio, *wish*, *must be*, *said that*, *plenty of*, la comparación y *remember to*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I have been waiting ___ eight o'clock. (desde)",
+					"answer": "since"
+				},
+				{
+					"prompt": "By the time I arrived, the meeting ___ started.",
+					"answer": "had"
+				},
+				{
+					"prompt": "I wish I ___ a car. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "She ___ be the new boss. She has the keys. (seguro)",
+					"answer": "must"
+				},
+				{
+					"prompt": "Ana said she ___ start on Monday. (will)",
+					"answer": "would"
+				},
+				{
+					"prompt": "We have ___ of coffee, enough for everyone. (de sobra)",
+					"answer": "plenty"
+				},
+				{
+					"prompt": "The new office is much ___ than the old one. (grande)",
+					"answer": "bigger"
+				},
+				{
+					"prompt": "Remember ___ the form before Friday. (sign)",
+					"answer": "to sign"
+				}
+			]
+		},
+		"write": {
+			"title": "An email to apply",
+			"intro": "Lee el correo de Ana y escribe un correo tuyo de cinco partes para pedir un trabajo (puede ser inventado).",
+			"model": {
+				"by": "Ana, in an email to Mr. Brooks",
+				"de": "Dear Mr. Brooks,\nI am writing to apply for the job of office assistant.\nI have been working in a café for two years.\nI would be happy to come for an interview.\nSincerely, Ana Morales",
+				"en": "Estimado Sr. Brooks: Le escribo para solicitar el puesto de asistente de oficina. Llevo dos años trabajando en un café. Con gusto iría a una entrevista. Atentamente, Ana Morales"
+			},
+			"task": {
+				"title": "Your email",
+				"instruction": "Cinco partes de un correo tuyo: saludo, motivo, experiencia, petición y cierre.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear"
+					},
+					{
+						"before": "I am writing to apply for"
+					},
+					{
+						"before": "I have been"
+					},
+					{
+						"before": "I would be happy to"
+					},
+					{
+						"before": "Sincerely,"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Ms. Lee, I am writing to apply for the job of cleaner. I have been working in a school since 2022. I would be happy to come for an interview. Sincerely, Omar"
+			},
+			"checklist": [
+				"saludo (*Dear …,*) y cierre (*Sincerely,*) en su sitio",
+				"*apply for* con *for*, y *have been working* con *for* o *since*",
+				"tono cortés: *I would be happy to…*, frases completas"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar de trabajo mañana y por qué. Usa *If I …, I would …* y, si puedes, *I applied for…*, *my shift starts at…*."
+	},
+	"listen": {
+		"intro": "Es la conversación de Dana y Leo, el primer día de Leo en un trabajo nuevo. Escúchala entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo hablar de trabajo: *apply*, *hire*, *quit*, *fire*, *shift*",
+		"Puedo distinguir *salary* y *wage*",
+		"Puedo escribir un correo para pedir un trabajo",
+		"Puedo entender un anuncio de empleo"
+	]
+}

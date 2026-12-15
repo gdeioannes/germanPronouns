@@ -1,0 +1,1602 @@
+{
+	"id": "tahoe",
+	"long": true,
+	"n": 11,
+	"title": "The lake and the mountains",
+	"subtitle": "Cuándo va the y cuándo no (the Sierra Nevada, Lake Tahoe)",
+	"world": "Lake Tahoe, California and Nevada",
+	"accent": "sage",
+	"quiz": "en_b1_2_articles",
+	"listenQuiz": "en_b1_2_listen_bulletin",
+	"speakQuiz": "en_b1_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "The lake, the camp and the trail",
+				"note": "Las tarjetas de palabras del nivel: repasa las del lago y la montaña."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_read_valmeyer",
+				"for": "A town on the Mississippi River",
+				"note": "Un texto más largo sobre un pueblo junto a un río: fíjate en los nombres propios, con *the* (*the Mississippi River*) y sin *the* (*Illinois*)."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_articles",
+				"for": "The or nothing",
+				"note": "Elige entre *the* y ningún artículo con ríos, lagos, montañas y países."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "The passive in every tense",
+				"note": "La base de la noticia contada: was closed, had been closed, would be reopened."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_hunt_park",
+				"for": "Find it in the park",
+				"note": "Busca en el dibujo de un parque las cosas que te piden: vocabulario de un lugar al aire libre."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_articles",
+				"for": "Exercises 1 and 3",
+				"note": "Más práctica de *the* o ningún artículo."
+			},
+			{
+				"quiz": "en_b1_2_reporting_verbs",
+				"for": "Exercise 2",
+				"note": "Más práctica de *tell*, *ask* y otros verbos para contar lo que dijo alguien."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "Exercise 4",
+				"note": "Más práctica de la pasiva en todos los tiempos, la base de la noticia contada."
+			},
+			{
+				"quiz": "en_b1_2_listen_bulletin",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha de nuevo unas noticias de radio: son Carol Hayes y Jim Ortiz, de otra emisora, no las personas de este libro."
+			},
+			{
+				"quiz": "en_b1_2_articles",
+				"for": "Exercise 7",
+				"note": "Más práctica de *the* o ningún artículo."
+			},
+			{
+				"quiz": "en_b1_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Habla con una IA sobre una situación que salió mal: cuenta lo que te dijeron (*she said that…*) y lo que habrías hecho tú."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un lago, de un campamento y de un sendero de montaña. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "On the water · en el agua",
+				"items": [
+					{
+						"de": "raft",
+						"en": "balsa",
+						"image": "floss"
+					},
+					{
+						"de": "inflatable raft",
+						"en": "bote inflable",
+						"image": "bk_schlauchboot"
+					},
+					{
+						"de": "air pump",
+						"en": "bomba de aire",
+						"image": "luftpumpe"
+					},
+					{
+						"de": "driftwood",
+						"en": "madera flotante",
+						"image": "enb_driftwood"
+					},
+					{
+						"de": "fishing trawler",
+						"en": "barco pesquero",
+						"image": "kutter"
+					},
+					{
+						"de": "kayak",
+						"en": "kayak",
+						"image": "enb_kayak"
+					},
+					{
+						"de": "jet ski",
+						"en": "moto acuática",
+						"image": "enb_jet_ski"
+					},
+					{
+						"de": "sandbar",
+						"en": "banco de arena",
+						"image": "enb_sandbar"
+					},
+					{
+						"de": "pebble",
+						"en": "guijarro",
+						"image": "enb_pebble"
+					},
+					{
+						"de": "stream",
+						"en": "arroyo",
+						"image": "enb_stream"
+					},
+					{
+						"de": "haze",
+						"en": "bruma",
+						"image": "enb_haze"
+					}
+				]
+			},
+			{
+				"title": "At camp and on the beach · en el campamento y la playa",
+				"items": [
+					{
+						"de": "picnic blanket",
+						"en": "manta de picnic",
+						"image": "picknickdecke"
+					},
+					{
+						"de": "wool blanket",
+						"en": "manta de lana",
+						"image": "wolldecke"
+					},
+					{
+						"de": "canopy tent",
+						"en": "carpa abierta",
+						"image": "enb_tent"
+					},
+					{
+						"de": "lodge",
+						"en": "cabaña de montaña",
+						"image": "enb_lodge"
+					},
+					{
+						"de": "fire pit",
+						"en": "fogata en un hoyo",
+						"image": "enb_fire_pit"
+					},
+					{
+						"de": "bear box",
+						"en": "caja a prueba de osos",
+						"image": "enb_bear_box"
+					},
+					{
+						"de": "wildflower",
+						"en": "flor silvestre",
+						"image": "enb_wildflower"
+					}
+				]
+			},
+			{
+				"title": "On the trail · en el sendero",
+				"items": [
+					{
+						"de": "summit",
+						"en": "cima",
+						"image": "enb_summit"
+					},
+					{
+						"de": "trailhead",
+						"en": "inicio del sendero",
+						"image": "enb_trailhead"
+					},
+					{
+						"de": "trail sign",
+						"en": "letrero del sendero",
+						"image": "enb_trail_sign"
+					},
+					{
+						"de": "guardrail",
+						"en": "barandal de seguridad",
+						"image": "enb_guardrail"
+					},
+					{
+						"de": "switchback",
+						"en": "curva cerrada del sendero",
+						"image": "enb_switchback"
+					},
+					{
+						"de": "altitude",
+						"en": "altitud",
+						"image": "enb_altitude"
+					},
+					{
+						"de": "snowfield",
+						"en": "campo de nieve",
+						"image": "enb_snowfield"
+					},
+					{
+						"de": "backcountry",
+						"en": "zona remota de montaña",
+						"image": "enb_backcountry"
+					},
+					{
+						"de": "park ranger",
+						"en": "guardabosques",
+						"image": "enb_ranger"
+					},
+					{
+						"de": "lookout",
+						"en": "mirador",
+						"image": "enb_lookout"
+					},
+					{
+						"de": "ski resort",
+						"en": "estación de esquí",
+						"image": "enb_ski_resort"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Lake Tahoe is in the Sierra Nevada.",
+				"en": "El lago Tahoe está en la Sierra Nevada."
+			},
+			{
+				"de": "We hiked along the river.",
+				"en": "Hicimos senderismo a lo largo del río."
+			},
+			{
+				"de": "My mother is at work until six.",
+				"en": "Mi mamá está en el trabajo hasta las seis."
+			},
+			{
+				"de": "The ranger said the trail was closed.",
+				"en": "El guardabosques dijo que el sendero estaba cerrado."
+			},
+			{
+				"de": "She told us to stay on the trail.",
+				"en": "Nos dijo que nos quedáramos en el sendero."
+			},
+			{
+				"de": "The road had been closed because of snow.",
+				"en": "La carretera había sido cerrada por la nieve."
+			},
+			{
+				"de": "The park will be reopened on Friday.",
+				"en": "El parque será reabierto el viernes."
+			},
+			{
+				"de": "He asked if the lake was open.",
+				"en": "Preguntó si el lago estaba abierto."
+			},
+			{
+				"de": "Dogs must be on a leash.",
+				"en": "Los perros deben ir con correa."
+			},
+			{
+				"de": "The water was clear to the bottom.",
+				"en": "El agua era clara hasta el fondo."
+			},
+			{
+				"de": "It was reported that nobody was hurt.",
+				"en": "Se informó de que nadie resultó herido."
+			},
+			{
+				"de": "We went to bed early.",
+				"en": "Nos fuimos a la cama temprano."
+			}
+		],
+		"more": "Around the lake · alrededor del lago"
+	},
+	"opener": {
+		"photo": "b2en32_tahoe_opener",
+		"caption": "A quiet bay at Lake Tahoe, with dark pine forests, a small island and a pink sky.",
+		"questions": [
+			"Is the water calm or rough?",
+			"Is there a small island in the bay?",
+			"Are there mountains in the distance?"
+		],
+		"fact": "El lago Tahoe está en la frontera entre California y Nevada, en la Sierra Nevada. Es uno de los lagos más profundos de Estados Unidos, y su agua es muy clara. La foto muestra Emerald Bay, una bahía del lago, con bosques de pinos y el cielo rosado.",
+		"en": {
+			"caption": "Una bahía tranquila del lago Tahoe, con bosques oscuros de pinos, una isla pequeña y un cielo rosado.",
+			"questions": [
+				"¿El agua está tranquila o agitada?",
+				"¿Hay una isla pequeña en la bahía?",
+				"¿Hay montañas a lo lejos?"
+			]
+		},
+		"labels": [
+			{
+				"de": "pink sky",
+				"en": "cielo rosado",
+				"x": 7,
+				"y": 43
+			},
+			{
+				"de": "mountain range",
+				"en": "cordillera",
+				"x": 25,
+				"y": 48.5
+			},
+			{
+				"de": "shoreline",
+				"en": "orilla",
+				"x": 45,
+				"y": 59.5
+			},
+			{
+				"de": "rocky shore",
+				"en": "orilla rocosa",
+				"x": 62,
+				"y": 63
+			},
+			{
+				"de": "cove",
+				"en": "cala",
+				"x": 40,
+				"y": 68
+			},
+			{
+				"de": "dead tree",
+				"en": "árbol seco",
+				"x": 23,
+				"y": 77
+			},
+			{
+				"de": "pine forest",
+				"en": "bosque de pinos",
+				"x": 78,
+				"y": 55,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "Which mountains?",
+		"intro": "La clase de Ms. Grant prepara un viaje al lago Tahoe. Tom cree que el lago está en las Rocosas y la profesora le corrige; Omar cuenta lo que dijo el noticiero y Ms. Grant llama a la oficina del parque. Luego Tom dice «the Lake Tahoe» y Omar le explica que un lago no lleva *the*. El viaje y la oficina del parque son inventados.",
+		"photos": [
+			{
+				"photo": "b2en32_tahoe_read1",
+				"caption": "A pier, pine trees and clear blue-green water at Lake Tahoe, with snowy mountains behind."
+			},
+			{
+				"photo": "b2en32_tahoe_read2",
+				"caption": "A small lake in the Rocky Mountains of Colorado, with a duck and the mountains reflected in the water."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Good morning, everyone. On Saturday we are going to Lake Tahoe. It is on the border between California and Nevada."
+			},
+			{
+				"who": "Tom",
+				"de": "Great! Is it in the Rockies? My cousin hiked in the Rockies last summer."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No, Tom. Lake Tahoe is in the Sierra Nevada. The Rockies are much farther east."
+			},
+			{
+				"who": "Ben",
+				"de": "My brother told me that the road to the lake had been closed because of snow."
+			},
+			{
+				"who": "Omar",
+				"de": "I heard that on the radio, too. The newscast said that the road had been closed on Wednesday, but it didn't say when it would be reopened."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Let me check. I'll call the park office."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "A ranger answered. She said that the road had been reopened on Thursday morning. But the trail to the lookout had been closed too, and it would be reopened on Sunday."
+			},
+			{
+				"who": "Tom",
+				"de": "So no lookout on Saturday? That is bad news."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "We can walk along the shore instead. The water is clear to the bottom. It is not far, but wear good shoes."
+			},
+			{
+				"who": "Omar",
+				"de": "Is the lake warm?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Not in winter! Bring a warm jacket."
+			},
+			{
+				"who": "Tom",
+				"de": "Can we go to the Lake Tahoe by bus?"
+			},
+			{
+				"who": "Omar",
+				"de": "Not “the Lake Tahoe”, Tom. We say Lake Tahoe, with no “the”."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Right. Lakes and single mountains have no “the”: Lake Tahoe, Mount Rose. A mountain range does: the Sierra Nevada, the Rockies."
+			},
+			{
+				"who": "Ben",
+				"de": "So: we go to Lake Tahoe by bus, we look at the Sierra Nevada, and we go to bed early."
+			},
+			{
+				"who": "Tom",
+				"de": "And I'll tell my cousin that Tahoe is not in the Rockies. He is at work until six, so I'll call him tonight."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Good idea. The bus leaves at seven, so please be on time."
+			}
+		],
+		"en": "Ms. Grant: Buenos días a todos. El sábado vamos al lago Tahoe. Está en la frontera entre California y Nevada. · Tom: ¡Genial! ¿Está en las Rocosas? Mi primo hizo senderismo en las Rocosas el verano pasado. · Ms. Grant: No, Tom. El lago Tahoe está en la Sierra Nevada. Las Rocosas están mucho más al este. · Ben: Mi hermano me dijo que la carretera al lago había sido cerrada por la nieve. · Omar: Yo también lo oí en la radio. El noticiero dijo que la carretera había sido cerrada el miércoles, pero no dijo cuándo la reabrirían. · Ms. Grant: Déjenme comprobarlo. Voy a llamar a la oficina del parque. · Ms. Grant: Contestó una guardabosques. Dijo que la carretera había sido reabierta el jueves por la mañana. Pero el sendero al mirador también había sido cerrado, y lo reabrirían el domingo. · Tom: ¿O sea que no hay mirador el sábado? Qué mala noticia. · Ms. Grant: Podemos caminar por la orilla en vez de eso. El agua es clara hasta el fondo. No es lejos, pero usen buenos zapatos. · Omar: ¿El lago está templado? · Ms. Grant: ¡En invierno no! Traigan una chaqueta abrigada. · Tom: ¿Podemos ir en autobús al Lake Tahoe? · Omar: No «the Lake Tahoe», Tom. Se dice Lake Tahoe, sin «the». · Ms. Grant: Correcto. Los lagos y las montañas solas no llevan «the»: Lake Tahoe, Mount Rose. Una cordillera sí: the Sierra Nevada, the Rockies. · Ben: Entonces: vamos a Lake Tahoe en autobús, miramos la Sierra Nevada y nos vamos a dormir temprano. · Tom: Y le voy a decir a mi primo que Tahoe no está en las Rocosas. Está en el trabajo hasta las seis, así que lo llamo esta noche. · Ms. Grant: Buena idea. El autobús sale a las siete, así que lleguen a tiempo, por favor.",
+		"fact": "Sierra Nevada significa «cordillera nevada» en español: por eso lleva the, como todas las cordilleras (the Sierra Nevada, the Rockies). El lago Tahoe es el segundo lago más profundo de Estados Unidos, después de Crater Lake. El viaje de la clase y la oficina del parque son inventados.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Lake Tahoe is on the border between California and",
+						"options": [
+							"Oregon",
+							"Nevada",
+							"Colorado"
+						],
+						"after": ".",
+						"answer": "Nevada"
+					},
+					{
+						"before": "Tahoe is in the",
+						"options": [
+							"Rockies",
+							"Sierra Nevada",
+							"Cascades"
+						],
+						"after": ".",
+						"answer": "Sierra Nevada"
+					},
+					{
+						"before": "The road had been closed because of",
+						"options": [
+							"rain",
+							"a fire",
+							"snow"
+						],
+						"after": ".",
+						"answer": "snow"
+					},
+					{
+						"before": "The ranger said the road had been reopened on",
+						"options": [
+							"Wednesday night",
+							"Friday evening",
+							"Thursday morning"
+						],
+						"after": ".",
+						"answer": "Thursday morning"
+					},
+					{
+						"before": "The trail to the lookout would be reopened on",
+						"options": [
+							"Saturday",
+							"Friday",
+							"Sunday"
+						],
+						"after": ".",
+						"answer": "Sunday"
+					},
+					{
+						"before": "Omar says we do not use “the” before",
+						"options": [
+							"the Rockies",
+							"the Sierra Nevada",
+							"Lake Tahoe"
+						],
+						"after": ".",
+						"answer": "Lake Tahoe"
+					}
+				]
+			},
+			{
+				"title": "Who says or does what?",
+				"instruction": "Une cada persona con lo que dice el texto: dibuja una línea.",
+				"kind": "match",
+				"left": [
+					"Tom",
+					"Omar",
+					"Ben",
+					"Ms. Grant",
+					"The ranger"
+				],
+				"right": [
+					"tells Tom not to say “the Lake Tahoe”",
+					"said the trail to the lookout would be reopened on Sunday",
+					"thinks the lake is in the Rockies",
+					"says the lake is in the Sierra Nevada",
+					"heard from his brother that the road had been closed"
+				],
+				"answers": [
+					2,
+					0,
+					4,
+					3,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The or nothing",
+			"subheading": "Ríos, cordilleras y países plurales llevan *the*; lagos, montañas solas y la mayoría de los países no",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "With the, without the",
+					"head": [
+						{
+							"text": "con the"
+						},
+						{
+							"text": "sin the"
+						}
+					],
+					"rows": [
+						[
+							"**the Colorado River** (ríos)",
+							"**Lake Superior** (lagos)"
+						],
+						[
+							"**the Arctic Ocean** (océanos)",
+							"**Mount Rainier** (montañas solas)"
+						],
+						[
+							"**the Sierra Nevada** (cordilleras)",
+							"**Canada, Denver** (países y ciudades)"
+						],
+						[
+							"**the United States, the Netherlands, the Czech Republic** (países en plural o con *Republic*)",
+							"**Peru, Japan, Spain** (casi todos los países)"
+						],
+						[
+							"**the Mojave Desert** (desiertos)",
+							"**Yosemite National Park** (parques)"
+						],
+						[
+							"**the Canary Islands** (grupos de islas)",
+							"**Hawaii, Cuba** (una isla o un estado)"
+						]
+					],
+					"note": "Idea: *the* va con lo que es largo o está en grupo (un río, una cordillera, varias islas); un lago, una montaña sola o una ciudad son un solo punto."
+				},
+				{
+					"kind": "pairs",
+					"title": "The place or the activity",
+					"rows": [
+						{
+							"a": "la actividad habitual: sin *the*",
+							"b": "*My sister is at work until six.*"
+						},
+						{
+							"a": "el edificio concreto: con *the*",
+							"b": "*I left my keys at the office on Oak Street.*"
+						},
+						{
+							"a": "la actividad de dormir: sin *the*",
+							"b": "*Ana goes to bed at ten.*"
+						},
+						{
+							"a": "un lugar de la ciudad, concreto: con *the*",
+							"b": "*We met at the college library.*"
+						}
+					],
+					"note": "Con *at work*, *at home*, *in town* y *by bus* no hay artículo: es la actividad, no el edificio."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish → English: sin artículo",
+					"rows": [
+						{
+							"a": "me gusta **el** café",
+							"b": "*I like* coffee"
+						},
+						{
+							"a": "**la** honestidad es importante",
+							"b": "Honesty *is important*"
+						},
+						{
+							"a": "**los** niños necesitan dormir",
+							"b": "Children *need sleep*"
+						},
+						{
+							"a": "tomo **el** desayuno a las siete",
+							"b": "*I have* breakfast *at seven*"
+						}
+					],
+					"note": "En español el artículo acompaña a casi todo; en inglés, para hablar en general, no se pone nada."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The Lake Tahoe» y «the Great Lakes»",
+					"text": "Un lago solo va sin *the*: *Lake Tahoe*, no *the Lake Tahoe*. Pero un grupo de lagos va con *the*: *the Great Lakes*. Igual con las montañas: *Mount Rose* (una sola), pero *the Rockies* (una cordillera). Y no pongas *the* delante de un país normal: *Canada*, no *the Canada*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We went rafting on",
+						"options": [
+							"the Columbia River",
+							"Columbia River",
+							"a Columbia River"
+						],
+						"after": "last June.",
+						"answer": "the Columbia River"
+					},
+					{
+						"before": "Every summer they sail on",
+						"options": [
+							"the Lake Huron",
+							"a Lake Huron",
+							"Lake Huron"
+						],
+						"after": ".",
+						"answer": "Lake Huron"
+					},
+					{
+						"before": "Her cousin was born in",
+						"options": [
+							"the Czech Republic",
+							"Czech Republic",
+							"a Czech Republic"
+						],
+						"after": ".",
+						"answer": "the Czech Republic"
+					},
+					{
+						"before": "They climbed",
+						"options": [
+							"the Mount Shasta",
+							"Mount Shasta",
+							"a Mount Shasta"
+						],
+						"after": "in September.",
+						"answer": "Mount Shasta"
+					},
+					{
+						"before": "I think",
+						"options": [
+							"the friendship",
+							"a friendship",
+							"friendship"
+						],
+						"after": "is very important.",
+						"answer": "friendship"
+					},
+					{
+						"before": "The children walk to",
+						"options": [
+							"school",
+							"the school",
+							"a school"
+						],
+						"after": "every morning.",
+						"answer": "school"
+					}
+				]
+			},
+			"fact": "El nombre Tahoe viene de *da ow*, una palabra de los washoe, el pueblo originario de esa zona, y se dice que significa «lago». Aun así, en inglés se dice *Lake Tahoe*, y nunca *the Lake Tahoe*."
+		},
+		{
+			"heading": "The news, retold: the passive and reported speech together",
+			"subheading": "Una noticia contada después: el tiempo retrocede un paso, y la pasiva conserva *been* o *being*",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "One step back",
+					"head": [
+						{
+							"text": "la noticia"
+						},
+						{
+							"text": "contada después"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**is closed**",
+							"**was closed**",
+							"*They said the road was closed.*"
+						],
+						[
+							"**is being repaired**",
+							"**was being repaired**",
+							"*They said the bridge was being repaired.*"
+						],
+						[
+							"**was closed**",
+							"**had been closed**",
+							"*They said the road had been closed on Wednesday.*"
+						],
+						[
+							"**has been closed**",
+							"**had been closed**",
+							"*He told me the lake had been closed.*"
+						],
+						[
+							"**will be reopened**",
+							"**would be reopened**",
+							"*She said the trail would be reopened.*"
+						]
+					],
+					"note": "La pasiva sigue siendo pasiva: solo cambia el primer verbo. *was closed* y *has been closed* se cuentan igual: *had been closed*."
+				},
+				{
+					"kind": "pairs",
+					"title": "It was reported that …",
+					"rows": [
+						{
+							"a": "**It was said that** + frase",
+							"b": "*It was said that the road had been closed.*"
+						},
+						{
+							"a": "**sujeto + was said to** + infinitivo",
+							"b": "*The road was said to be closed.*"
+						},
+						{
+							"a": "**was reported to have been** + participio",
+							"b": "*The bridge was reported to have been closed since Monday.*"
+						}
+					],
+					"note": "Así hablan los periódicos: no dicen quién lo dijo. *Is said to*, *was reported to* y *is believed to* abren una frase sin nombre propio."
+				},
+				{
+					"kind": "slots",
+					"title": "Said, told, asked",
+					"head": [
+						"sujeto",
+						"persona",
+						"lo dicho"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She said"
+								},
+								{
+									"de": "—"
+								},
+								{
+									"de": "that the road was open."
+								}
+							],
+							"en": "Dijo que la carretera estaba abierta. (sin persona)"
+						},
+						{
+							"cells": [
+								{
+									"de": "She told"
+								},
+								{
+									"de": "me"
+								},
+								{
+									"de": "that the road was open."
+								}
+							],
+							"en": "Me dijo que la carretera estaba abierta. (con persona)"
+						},
+						{
+							"cells": [
+								{
+									"de": "He asked"
+								},
+								{
+									"de": "—"
+								},
+								{
+									"de": "if the lake was open."
+								}
+							],
+							"en": "Preguntó si el lago estaba abierto."
+						},
+						{
+							"cells": [
+								{
+									"de": "He asked"
+								},
+								{
+									"de": "the ranger"
+								},
+								{
+									"de": "if the lake was open."
+								}
+							],
+							"en": "Le preguntó al guardabosques si el lago estaba abierto."
+						}
+					],
+					"note": "*Tell* siempre lleva a la persona: *told me*, *told us*. *Say* no: *said that*. Con *say* y persona usa *to*: *said to me*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«She said me» y «had closed»",
+					"text": "No se dice *She said me*: se dice *She told me* o *She said to me*. Y no pierdas *been* en la pasiva: *The road had been closed*, no *had closed*. Si lo que cuentas sigue siendo verdad, el verbo puede quedarse igual: *She said the lake is very deep.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "«The trail will be closed on Monday.» → The ranger said the trail",
+						"options": [
+							"would be closed",
+							"would close",
+							"was closing"
+						],
+						"after": "on Monday.",
+						"answer": "would be closed"
+					},
+					{
+						"before": "«The bridge has been repaired.» → He told me that the bridge",
+						"options": [
+							"had repaired",
+							"had been repaired",
+							"would be repaired"
+						],
+						"after": ".",
+						"answer": "had been repaired"
+					},
+					{
+						"before": "«The road was closed on Wednesday.» → She said the road",
+						"options": [
+							"has been closed",
+							"was being closed",
+							"had been closed"
+						],
+						"after": "on Wednesday.",
+						"answer": "had been closed"
+					},
+					{
+						"before": "«The lake is being cleaned.» → They said the lake",
+						"options": [
+							"was cleaned",
+							"had cleaned",
+							"was being cleaned"
+						],
+						"after": ".",
+						"answer": "was being cleaned"
+					},
+					{
+						"before": "The mayor",
+						"options": [
+							"told",
+							"said",
+							"spoke"
+						],
+						"after": "me that the park had been reopened.",
+						"answer": "told"
+					},
+					{
+						"before": "It",
+						"options": [
+							"reported",
+							"has report",
+							"was reported"
+						],
+						"after": "that two roads were closed.",
+						"answer": "was reported"
+					}
+				]
+			},
+			"fact": "Los periódicos usan mucho el pasado perfecto de la pasiva (*had been closed*): dice que algo ocurrió antes del momento en que se cuenta la noticia."
+		}
+	],
+	"document": {
+		"photo": "b2en32_tahoe_doc",
+		"caption": "A park trail map",
+		"intro": "El mapa de senderos de Pine Lake State Park, un parque inventado. Un mapa tiene nombres con *the* (the Silver River, the Larkin Mountains) y sin *the* (Pine Lake, Mount Larkin). El parque y todo lo que muestra el mapa son inventados.",
+		"fact": "En un mapa de senderos, los números y las palabras dicen casi todo: las millas son la distancia, y *easy*, *moderate* y *hard* dicen cuánta subida hay. Los ríos y las cordilleras llevan *the*; los lagos y las montañas solas, no.",
+		"tasks": [
+			{
+				"title": "About the map",
+				"instruction": "Lee el mapa y escribe lo que falta. Copia las cifras y los nombres como están.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The highest mountain on the map is Mount",
+						"after": ".",
+						"answer": "Larkin"
+					},
+					{
+						"before": "It is",
+						"after": "feet high.",
+						"answer": "8,420"
+					},
+					{
+						"before": "The big lake in the park is",
+						"after": "Lake.",
+						"answer": "Pine"
+					},
+					{
+						"before": "The Summit Trail is",
+						"after": "miles long.",
+						"answer": "6"
+					},
+					{
+						"before": "The river on the map is the",
+						"after": "River.",
+						"answer": "Silver"
+					},
+					{
+						"before": "The park office phone number is 555-",
+						"after": ".",
+						"answer": "0167"
+					}
+				]
+			},
+			{
+				"title": "What does the map say?",
+				"instruction": "Rodea lo que dice el mapa.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Fires are allowed only in the",
+						"options": [
+							"campground",
+							"picnic area",
+							"parking lot"
+						],
+						"after": ".",
+						"answer": "campground"
+					},
+					{
+						"before": "The Eagle Creek Trail is",
+						"options": [
+							"hard",
+							"easy",
+							"moderate"
+						],
+						"after": ".",
+						"answer": "moderate"
+					},
+					{
+						"before": "The second lake on the map is",
+						"options": [
+							"Little Bear Lake",
+							"Pine Lake",
+							"Silver Lake"
+						],
+						"after": ".",
+						"answer": "Little Bear Lake"
+					},
+					{
+						"before": "Which name on the map starts with “the”?",
+						"options": [
+							"the Larkin Mountains",
+							"Little Bear Lake",
+							"Mount Larkin"
+						],
+						"after": "",
+						"answer": "the Larkin Mountains"
+					},
+					{
+						"before": "The Silver Falls Trail is",
+						"options": [
+							"4 miles long",
+							"1.5 miles long",
+							"6 miles long"
+						],
+						"after": ".",
+						"answer": "1.5 miles long"
+					},
+					{
+						"before": "The handwritten note says: start at the",
+						"options": [
+							"Parking",
+							"Visitor Center",
+							"Campground"
+						],
+						"after": ".",
+						"answer": "Visitor Center"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "The or nothing",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "We sailed across",
+					"options": [
+						"the Lake Erie",
+						"a Lake Erie",
+						"Lake Erie"
+					],
+					"after": "in a small boat.",
+					"answer": "Lake Erie"
+				},
+				{
+					"before": "Many boats sail on",
+					"options": [
+						"Amazon",
+						"an Amazon",
+						"the Amazon"
+					],
+					"after": "in Brazil.",
+					"answer": "the Amazon"
+				},
+				{
+					"before": "Mount Whitney is in",
+					"options": [
+						"the Sierra Nevada",
+						"a Sierra Nevada",
+						"Sierra Nevada"
+					],
+					"after": ".",
+					"answer": "the Sierra Nevada"
+				},
+				{
+					"before": "The ship sailed across",
+					"options": [
+						"Pacific Ocean",
+						"a Pacific Ocean",
+						"the Pacific Ocean"
+					],
+					"after": "to Japan.",
+					"answer": "the Pacific Ocean"
+				},
+				{
+					"before": "Tom is tired. He is at",
+					"options": [
+						"home",
+						"the home",
+						"a home"
+					],
+					"after": "now.",
+					"answer": "home"
+				},
+				{
+					"before": "Doctors say that",
+					"options": [
+						"the exercise",
+						"an exercise",
+						"exercise"
+					],
+					"after": "is good for you.",
+					"answer": "exercise"
+				},
+				{
+					"before": "We walked along",
+					"options": [
+						"a Hudson River",
+						"the Hudson River",
+						"Hudson River"
+					],
+					"after": "in New York.",
+					"answer": "the Hudson River"
+				},
+				{
+					"before": "Ben takes the bus to",
+					"options": [
+						"the work",
+						"work",
+						"a work"
+					],
+					"after": "every morning.",
+					"answer": "work"
+				}
+			]
+		},
+		{
+			"title": "Said, told or asked",
+			"instruction": "Escribe la palabra que falta: said, told o asked.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The ranger",
+					"after": "us that the trail was closed.",
+					"answer": "told"
+				},
+				{
+					"before": "The ranger",
+					"after": "that the trail was closed.",
+					"answer": "said"
+				},
+				{
+					"before": "He",
+					"after": "if the lake was open.",
+					"answer": "asked"
+				},
+				{
+					"before": "Omar",
+					"after": "Ms. Grant if they could swim.",
+					"answer": "asked"
+				},
+				{
+					"before": "Ms. Grant",
+					"after": "Tom that Tahoe is not in the Rockies.",
+					"answer": "told"
+				},
+				{
+					"before": "The driver",
+					"after": "us that the bus would leave at seven.",
+					"answer": "told"
+				},
+				{
+					"before": "The radio",
+					"after": "that it would snow on Sunday.",
+					"answer": "said"
+				},
+				{
+					"before": "Ben",
+					"after": "if the bus was full.",
+					"answer": "asked"
+				}
+			]
+		},
+		{
+			"title": "With the or without the?",
+			"instruction": "Escribe cada nombre en su columna: ¿lleva *the* o no?",
+			"kind": "sort",
+			"columns": [
+				"con the",
+				"sin the"
+			],
+			"words": [
+				"Sierra Nevada",
+				"Lake Superior",
+				"Great Lakes",
+				"Canada",
+				"Mount Rainier",
+				"Colorado River"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Retell the news",
+			"instruction": "Cuenta la noticia con la frase que se da. Cambia el tiempo y conserva la pasiva.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "«The park was closed on Sunday.» The guide said that …",
+					"answer": "The guide said that the park had been closed on Sunday."
+				},
+				{
+					"prompt": "«The campground will be opened in May.» The ranger said that …",
+					"answer": "The ranger said that the campground would be opened in May."
+				},
+				{
+					"prompt": "«The boat is being repaired.» The captain said that …",
+					"answer": "The captain said that the boat was being repaired."
+				},
+				{
+					"prompt": "«The fire has been stopped.» The radio reported that …",
+					"answer": "The radio reported that the fire had been stopped."
+				},
+				{
+					"prompt": "«The lodge has been closed for the winter.» Ms. Grant told us that …",
+					"answer": "Ms. Grant told us that the lodge had been closed for the winter."
+				},
+				{
+					"prompt": "«The road has been reopened.» The driver said that …",
+					"answer": "The driver said that the road had been reopened."
+				},
+				{
+					"prompt": "«The trail is being cleared.» The ranger told us that …",
+					"answer": "The ranger told us that the trail was being cleared."
+				},
+				{
+					"prompt": "«The park will be closed on Monday.» The radio said that …",
+					"answer": "The radio said that the park would be closed on Monday."
+				}
+			]
+		},
+		{
+			"title": "The bulletin again",
+			"instruction": "Escucha otra vez las noticias de la radio: son otras personas (Carol Hayes y Jim Ortiz, no las de este libro). Escribe con letras la palabra o el número que falta (por ejemplo: *twenty*, no 20). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Bella was seen near the train ___.",
+					"answer": "station"
+				},
+				{
+					"prompt": "The coach said the players had worked hard all ___.",
+					"answer": "season"
+				},
+				{
+					"prompt": "The high today will be around ___ degrees.",
+					"answer": "sixty"
+				},
+				{
+					"prompt": "Rain is coming after ___.",
+					"answer": "lunch"
+				},
+				{
+					"prompt": "Bella will go home ___.",
+					"answer": "tonight"
+				},
+				{
+					"prompt": "Jim says: don't forget your ___.",
+					"answer": "umbrella"
+				}
+			],
+			"listen": true
+		},
+		{
+			"title": "What does it mean?",
+			"instruction": "Une cada palabra con lo que significa: dibuja una línea.",
+			"kind": "match",
+			"left": [
+				"summit",
+				"stream",
+				"trailhead",
+				"pebble",
+				"shoreline",
+				"rockslide",
+				"avalanche",
+				"lookout"
+			],
+			"right": [
+				"rocks falling down a mountain",
+				"the place where a trail starts",
+				"the highest point of a mountain",
+				"snow sliding down a mountain",
+				"the edge of a lake",
+				"a place with a good view",
+				"a very small river",
+				"a small, smooth stone"
+			],
+			"answers": [
+				2,
+				6,
+				1,
+				7,
+				4,
+				0,
+				3,
+				5
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "He lives near the Lake Placid.",
+					"answer": "He lives near Lake Placid."
+				},
+				{
+					"prompt": "Mount Elbert is in Rockies.",
+					"answer": "Mount Elbert is in the Rockies."
+				},
+				{
+					"prompt": "The dogs need exercise every day. (en general)",
+					"answer": "Dogs need exercise every day."
+				},
+				{
+					"prompt": "My sister is at the work.",
+					"answer": "My sister is at work."
+				},
+				{
+					"prompt": "She works in Netherlands.",
+					"answer": "She works in the Netherlands."
+				},
+				{
+					"prompt": "The ranger said me that it was closed.",
+					"answer": "The ranger told me that it was closed."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "The lake and the weather · el lago y el tiempo",
+				"items": [
+					{
+						"de": "scenic",
+						"en": "pintoresco",
+						"eg": "The road along the lake is very *scenic*."
+					},
+					{
+						"de": "rugged",
+						"en": "escarpado",
+						"eg": "The *rugged* mountains are hard to cross."
+					},
+					{
+						"de": "pristine",
+						"en": "virgen, impecable",
+						"eg": "The snow was *pristine*: nobody had walked there yet."
+					},
+					{
+						"de": "crystal clear",
+						"en": "cristalino",
+						"eg": "Near the shore the water is *crystal clear*."
+					},
+					{
+						"de": "shallow",
+						"en": "poco profundo",
+						"eg": "The water is *shallow* here, so children can play."
+					},
+					{
+						"de": "frosty",
+						"en": "helado, con escarcha",
+						"eg": "It was a *frosty* morning, so the shore was white."
+					},
+					{
+						"de": "breezy",
+						"en": "con brisa",
+						"eg": "A *breezy* evening is perfect for a walk."
+					}
+				]
+			},
+			{
+				"title": "In the park · en el parque",
+				"items": [
+					{
+						"de": "entrance fee",
+						"en": "cuota de entrada",
+						"eg": "The *entrance fee* is ten dollars per car."
+					},
+					{
+						"de": "closure",
+						"en": "cierre",
+						"eg": "The *closure* of the road lasts until May."
+					},
+					{
+						"de": "rockslide",
+						"en": "desprendimiento de rocas",
+						"eg": "A *rockslide* blocked the trail."
+					},
+					{
+						"de": "avalanche",
+						"en": "avalancha",
+						"eg": "In winter there can be an *avalanche* on steep slopes."
+					},
+					{
+						"de": "conservation",
+						"en": "conservación",
+						"eg": "*Conservation* protects the lake for the future."
+					},
+					{
+						"de": "drinking water",
+						"en": "agua potable",
+						"eg": "There is no *drinking water* on the trail: bring your own."
+					},
+					{
+						"de": "erosion",
+						"en": "erosión",
+						"eg": "*Erosion* slowly changes the shape of the shore."
+					},
+					{
+						"de": "protected",
+						"en": "protegido",
+						"eg": "The bear is a *protected* animal."
+					}
+				]
+			},
+			{
+				"title": "Reports and plans · informes y planes",
+				"items": [
+					{
+						"de": "reportedly",
+						"en": "según se dice",
+						"eg": "The bridge was *reportedly* closed on Monday."
+					},
+					{
+						"de": "allegedly",
+						"en": "presuntamente",
+						"eg": "The man *allegedly* started the fire, but nobody has proved it."
+					},
+					{
+						"de": "officially",
+						"en": "oficialmente",
+						"eg": "The park will *officially* open on Friday."
+					},
+					{
+						"de": "estimate",
+						"en": "calcular",
+						"eg": "Rangers *estimate* that two million people visit the park each year."
+					},
+					{
+						"de": "tourism",
+						"en": "turismo",
+						"eg": "*Tourism* is the main business around the lake."
+					},
+					{
+						"de": "habitat",
+						"en": "hábitat",
+						"eg": "The forest is the *habitat* of many birds."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: scenic · closure · reportedly · rockslide · protected · crystal clear.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The view from the lookout is very",
+					"after": ". Everybody takes photos.",
+					"answer": "scenic"
+				},
+				{
+					"before": "A",
+					"after": "blocked the road last night.",
+					"answer": "rockslide"
+				},
+				{
+					"before": "You can see every stone on the bottom: the water is",
+					"after": ".",
+					"answer": "crystal clear"
+				},
+				{
+					"before": "Those birds are",
+					"after": ". It is against the law to touch their nests.",
+					"answer": "protected"
+				},
+				{
+					"before": "Because of the snow, the",
+					"after": "of the park will last all winter.",
+					"answer": "closure"
+				},
+				{
+					"before": "The bridge",
+					"after": "collapsed on Monday, but nobody has confirmed it.",
+					"answer": "reportedly"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 10: preguntas contadas, la pasiva, *have something done*, lo que no pasó, deducciones, finalidad, *instead of* y las noticias.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "«Do you live here?» → He asked me if I ___ there.",
+					"answer": "lived"
+				},
+				{
+					"prompt": "The road has ___ closed since Monday.",
+					"answer": "been"
+				},
+				{
+					"prompt": "We had the car ___ last week. (wash)",
+					"answer": "washed"
+				},
+				{
+					"prompt": "She missed the bus. If she had left earlier, she ___ have missed it.",
+					"answer": "wouldn't"
+				},
+				{
+					"prompt": "The lights are on and his car is here, so he ___ be at home. I'm sure.",
+					"answer": "must"
+				},
+				{
+					"prompt": "We left early in ___ not to miss the train.",
+					"answer": "order"
+				},
+				{
+					"prompt": "___ of driving, we took the train.",
+					"answer": "Instead"
+				},
+				{
+					"prompt": "A story with no name and no date may be ___ news.",
+					"answer": "fake"
+				}
+			]
+		},
+		"write": {
+			"title": "My trip to the mountains",
+			"intro": "Lee cómo Ana cuenta lo que dijo la guardabosques y escribe cinco frases sobre un viaje tuyo.",
+			"model": {
+				"by": "Ana, about the trip",
+				"de": "On Saturday we went to Lake Tahoe with our class.\nThe ranger told Ms. Grant that the road had been closed, but it had been reopened.\nShe said that the water was very cold.\nWe looked at the Sierra Nevada from the shore.\nIn the evening we were tired, and we went to bed early.",
+				"en": "El sábado fuimos al lago Tahoe con nuestra clase. La guardabosques le dijo a Ms. Grant que la carretera había sido cerrada, pero que ya la habían reabierto. Dijo que el agua estaba muy fría. Miramos la Sierra Nevada desde la orilla. Por la noche estábamos cansados y nos fuimos a la cama temprano."
+			},
+			"task": {
+				"title": "Your trip",
+				"instruction": "Cinco frases sobre un viaje o un paseo. Termina cada una.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Last year I went to",
+						"after": ""
+					},
+					{
+						"before": "A person told me that",
+						"after": ""
+					},
+					{
+						"before": "I looked at",
+						"after": ""
+					},
+					{
+						"before": "Someone said that",
+						"after": ""
+					},
+					{
+						"before": "At the end of the day I",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Last year I went to Lake Michigan. A person told me that the water was cold. I looked at the Rockies from the plane. Someone said that it would rain on Sunday. At the end of the day I went to bed early."
+			},
+			"checklist": [
+				"lagos y montañas solas sin *the*; ríos y cordilleras con *the*",
+				"*told me that* (con persona) y *said that* (sin persona)",
+				"si cuentas algo pasado, el verbo retrocede un paso: *had been closed*, *would be reopened*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo usar the con ríos, cordilleras y países plurales, y nada con lagos y montañas solas",
+		"Puedo decir at work, at home y go to bed sin artículo",
+		"Puedo contar una noticia con la pasiva y el discurso indirecto: had been closed, would be reopened",
+		"Puedo leer un mapa de senderos y encontrar los nombres, las millas y la dificultad"
+	]
+}

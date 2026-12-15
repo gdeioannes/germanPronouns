@@ -48,7 +48,7 @@ describe('codes per course', () => {
 	});
 
 	it('gives English codes their own prefix, never the German ones', () => {
-		for (const l of registry.links.filter((x) => x.course === 'en_cert_a1')) expect(l.code).toMatch(/^e[12][12]-\d{2,}$/);
-		for (const l of registry.links.filter((x) => !x.course)) expect(l.code).not.toMatch(/^e[12][12]-/);
+		for (const l of registry.links.filter((x) => x.course === 'en_cert_a1')) expect(l.code).toMatch(/^e[123][12]-\d{2,}$/);
+		for (const l of registry.links.filter((x) => !x.course)) expect(l.code).not.toMatch(/^e[123][12]-/);
 	});
 });

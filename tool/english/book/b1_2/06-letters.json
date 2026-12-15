@@ -1,8 +1,9 @@
 {
 	"id": "letters",
+	"long": true,
 	"n": 6,
 	"title": "So do I",
-	"subtitle": "Contrastes con although, despite y whereas, y coincidir con «yo también»: so do I, neither have I",
+	"subtitle": "Contrastes con although, despite, whereas; y «yo también»: so do I",
 	"world": "A small-town newspaper office in Vermont",
 	"accent": "mustard",
 	"quiz": "en_b1_2_contrast",
@@ -466,8 +467,8 @@
 					{
 						"before": "Ms. Perry is the",
 						"options": [
-							"editor",
-							"principal"
+							"principal",
+							"editor"
 						],
 						"after": ".",
 						"answer": "editor"
@@ -475,8 +476,8 @@
 					{
 						"before": "The paper is printed every",
 						"options": [
-							"Thursday",
-							"Monday"
+							"Monday",
+							"Thursday"
 						],
 						"after": ".",
 						"answer": "Thursday"
@@ -484,8 +485,8 @@
 					{
 						"before": "Maria Lopez is",
 						"options": [
-							"in favor of",
-							"against"
+							"against",
+							"in favor of"
 						],
 						"after": "the four-day week.",
 						"answer": "in favor of"
@@ -493,8 +494,8 @@
 					{
 						"before": "Frank Davis taught",
 						"options": [
-							"fourth grade",
-							"high school"
+							"high school",
+							"fourth grade"
 						],
 						"after": "for thirty years.",
 						"answer": "fourth grade"
@@ -697,8 +698,8 @@
 					{
 						"before": "",
 						"options": [
-							"Although",
 							"Despite",
+							"Although",
 							"However"
 						],
 						"after": "she was tired, she smiled.",
@@ -708,8 +709,8 @@
 						"before": "",
 						"options": [
 							"Although",
-							"Despite",
-							"Whereas"
+							"Whereas",
+							"Despite"
 						],
 						"after": "the heavy rain, we had a picnic.",
 						"answer": "Despite"
@@ -717,9 +718,9 @@
 					{
 						"before": "Tom talks a lot,",
 						"options": [
-							"whereas",
 							"despite",
-							"because"
+							"because",
+							"whereas"
 						],
 						"after": "Ben says very little.",
 						"answer": "whereas"
@@ -727,9 +728,9 @@
 					{
 						"before": "The hotel was cheap.",
 						"options": [
-							"However,",
 							"Despite",
-							"Although"
+							"Although",
+							"However,"
 						],
 						"after": "it was not clean.",
 						"answer": "However,"
@@ -737,8 +738,8 @@
 					{
 						"before": "",
 						"options": [
-							"In spite of",
 							"Although",
+							"In spite of",
 							"Whereas"
 						],
 						"after": "being sick, he went to work.",
@@ -747,9 +748,9 @@
 					{
 						"before": "",
 						"options": [
-							"Even though",
 							"Despite of",
-							"In spite"
+							"In spite",
+							"Even though"
 						],
 						"after": "he was late, he did not run.",
 						"answer": "Even though"
@@ -904,8 +905,8 @@
 					{
 						"before": "«I love maple syrup.» → ",
 						"options": [
-							"So do I.",
 							"So I do.",
+							"So do I.",
 							"Neither do I."
 						],
 						"answer": "So do I."
@@ -913,17 +914,17 @@
 					{
 						"before": "«I'm not hungry.» → ",
 						"options": [
-							"Neither am I.",
 							"So am I.",
-							"Neither I am."
+							"Neither I am.",
+							"Neither am I."
 						],
 						"answer": "Neither am I."
 					},
 					{
 						"before": "«I haven't voted yet.» → ",
 						"options": [
-							"Neither have I.",
 							"So have I.",
+							"Neither have I.",
 							"Neither don't I."
 						],
 						"answer": "Neither have I."
@@ -931,8 +932,8 @@
 					{
 						"before": "«She can swim.» → ",
 						"options": [
-							"So can he.",
 							"So he can.",
+							"So can he.",
 							"Neither can he."
 						],
 						"answer": "So can he."
@@ -940,17 +941,17 @@
 					{
 						"before": "«I didn't go.» → ",
 						"options": [
-							"Neither did I.",
 							"So did I.",
-							"Neither went I."
+							"Neither went I.",
+							"Neither did I."
 						],
 						"answer": "Neither did I."
 					},
 					{
 						"before": "«We went to the market.» → ",
 						"options": [
-							"So did they.",
 							"So went they.",
+							"So did they.",
 							"Neither did they."
 						],
 						"answer": "So did they."
@@ -1072,9 +1073,9 @@
 				{
 					"before": "Tom talks a lot,",
 					"options": [
-						"whereas",
 						"despite",
-						"however"
+						"however",
+						"whereas"
 					],
 					"after": "Ben is calm.",
 					"answer": "whereas"
@@ -1092,8 +1093,8 @@
 				{
 					"before": "",
 					"options": [
-						"Although",
 						"Despite",
+						"Although",
 						"However"
 					],
 					"after": "it was Sunday, the shop was open.",
@@ -1122,9 +1123,9 @@
 				{
 					"before": "My sister is tall,",
 					"options": [
-						"whereas",
 						"despite",
-						"in spite"
+						"in spite",
+						"whereas"
 					],
 					"after": "I am short.",
 					"answer": "whereas"
@@ -1132,9 +1133,9 @@
 				{
 					"before": "",
 					"options": [
-						"Even though",
 						"Despite",
-						"In spite of"
+						"In spite of",
+						"Even though"
 					],
 					"after": "it snowed, the bus came.",
 					"answer": "Even though"
@@ -1311,8 +1312,8 @@
 				{
 					"before": "«I work on Saturdays.» → ",
 					"options": [
-						"So do I.",
 						"So am I.",
+						"So do I.",
 						"Neither do I."
 					],
 					"answer": "So do I."
@@ -1338,8 +1339,8 @@
 				{
 					"before": "«He can't cook.» → ",
 					"options": [
-						"Neither can I.",
 						"So can I.",
+						"Neither can I.",
 						"Neither do I."
 					],
 					"answer": "Neither can I."
@@ -1365,8 +1366,8 @@
 				{
 					"before": "«She doesn't eat meat.» → ",
 					"options": [
-						"Neither does he.",
 						"So does he.",
+						"Neither does he.",
 						"Neither is he."
 					],
 					"answer": "Neither does he."
@@ -1374,8 +1375,8 @@
 				{
 					"before": "«I was late.» → ",
 					"options": [
-						"So was I.",
 						"So did I.",
+						"So was I.",
 						"Neither was I."
 					],
 					"answer": "So was I."

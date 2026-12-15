@@ -1,0 +1,1458 @@
+{
+	"id": "niagara",
+	"long": true,
+	"n": 11,
+	"title": "The summer the falls went quiet",
+	"subtitle": "By the time, until, eventually, in the end; how long: for, since, ago, by then",
+	"world": "Niagara Falls, New York",
+	"accent": "sage",
+	"quiz": "en_b1_1_narrative",
+	"listenQuiz": "en_b1_1_listen_golf_balls",
+	"speakQuiz": "en_b1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Falls, engineers and story words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_niagara",
+				"for": "The summer Niagara Falls went quiet",
+				"note": "Lee la historia de 1969 y contesta preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_narrative",
+				"for": "Telling a true story",
+				"note": "Elige el tiempo y la palabra que ordena la historia: *by the time*, *until*, *eventually*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_pp_continuous",
+				"for": "How long?",
+				"note": "Repaso de *for*, *since* y *have been* + -ing."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_golf_balls",
+				"for": "The man who collects golf balls",
+				"note": "Escucha una entrevista con Carl y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_narrative",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases para ordenar una historia."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_pp_continuous",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases con *for*, *since* y *ago*."
+			},
+			{
+				"quiz": "en_b1_1_listen_golf_balls",
+				"for": "The man who collects golf balls",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y habla en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_write_story",
+				"for": "Write a story",
+				"note": "Escribe tu historia y recibe correcciones."
+			},
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para unas cataratas, para el trabajo de unos ingenieros y para contar una historia. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "At the falls · en las cataratas",
+				"items": [
+					{
+						"de": "raincoat",
+						"en": "impermeable",
+						"image": "enb_raincoat"
+					},
+					{
+						"de": "poncho",
+						"en": "poncho de lluvia",
+						"image": "enb_poncho"
+					},
+					{
+						"de": "tour boat",
+						"en": "barco turístico",
+						"image": "enb_tour_boat"
+					},
+					{
+						"de": "life jacket",
+						"en": "chaleco salvavidas",
+						"image": "enb_life_jacket"
+					},
+					{
+						"de": "viewpoint",
+						"en": "mirador",
+						"image": "enb_viewpoint"
+					},
+					{
+						"de": "warning sign",
+						"en": "letrero de advertencia",
+						"image": "enb_warning_sign"
+					},
+					{
+						"de": "visitor center",
+						"en": "centro de visitantes",
+						"image": "enb_visitor_center"
+					},
+					{
+						"de": "photographer",
+						"en": "fotógrafo",
+						"image": "enb_photographer"
+					},
+					{
+						"de": "rainbow",
+						"en": "arcoíris",
+						"image": "enb_rainbow"
+					},
+					{
+						"de": "border",
+						"en": "frontera",
+						"image": "grenze"
+					}
+				]
+			},
+			{
+				"title": "The engineers · los ingenieros",
+				"items": [
+					{
+						"de": "dam",
+						"en": "presa, represa",
+						"image": "enb_dam"
+					},
+					{
+						"de": "boulder",
+						"en": "roca grande, peña",
+						"image": "enb_boulder"
+					},
+					{
+						"de": "crack",
+						"en": "grieta",
+						"image": "enb_crack"
+					},
+					{
+						"de": "engineer",
+						"en": "ingeniero",
+						"image": "enb_civil_engineer"
+					},
+					{
+						"de": "worker",
+						"en": "trabajador",
+						"image": "enb_worker"
+					},
+					{
+						"de": "project",
+						"en": "proyecto",
+						"image": "enb_project"
+					},
+					{
+						"de": "result",
+						"en": "resultado",
+						"image": "enb_result"
+					},
+					{
+						"de": "discovery",
+						"en": "descubrimiento",
+						"image": "enb_discovery"
+					},
+					{
+						"de": "danger",
+						"en": "peligro",
+						"image": "enb_danger"
+					},
+					{
+						"de": "solution",
+						"en": "solución",
+						"image": "enb_solution"
+					}
+				]
+			},
+			{
+				"title": "Story words · palabras para contar",
+				"items": [
+					{
+						"de": "sight",
+						"en": "vista, espectáculo",
+						"image": "enb_sight"
+					},
+					{
+						"de": "roar",
+						"en": "rugido",
+						"image": "enb_roar"
+					},
+					{
+						"de": "power",
+						"en": "fuerza",
+						"image": "enb_power"
+					},
+					{
+						"de": "decision",
+						"en": "decisión",
+						"image": "entscheidung"
+					},
+					{
+						"de": "mystery",
+						"en": "misterio",
+						"image": "enb_mystery"
+					},
+					{
+						"de": "surprise",
+						"en": "sorpresa",
+						"image": "enb_surprise"
+					},
+					{
+						"de": "event",
+						"en": "suceso, evento",
+						"image": "enb_event"
+					},
+					{
+						"de": "ending",
+						"en": "final",
+						"image": "enb_ending"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "By the time we arrived, it had stopped.",
+				"en": "Para cuando llegamos, había parado."
+			},
+			{
+				"de": "We waited until the water came back.",
+				"en": "Esperamos hasta que volvió el agua."
+			},
+			{
+				"de": "Eventually, they made a decision.",
+				"en": "Al final, tomaron una decisión."
+			},
+			{
+				"de": "In the end, the pile stayed.",
+				"en": "Al final, el montón se quedó."
+			},
+			{
+				"de": "How long have you been here?",
+				"en": "¿Cuánto tiempo llevas aquí?"
+			},
+			{
+				"de": "I have been here for two hours.",
+				"en": "Llevo aquí dos horas."
+			},
+			{
+				"de": "I have been here since eight.",
+				"en": "Estoy aquí desde las ocho."
+			},
+			{
+				"de": "She came three days ago.",
+				"en": "Llegó hace tres días."
+			},
+			{
+				"de": "By then, it was too late.",
+				"en": "Para entonces, ya era tarde."
+			},
+			{
+				"de": "They built a temporary dam.",
+				"en": "Construyeron una presa temporal."
+			},
+			{
+				"de": "The river poured over the other falls.",
+				"en": "El río caía por las otras cataratas."
+			},
+			{
+				"de": "It is hard to imagine it silent.",
+				"en": "Es difícil imaginarlo en silencio."
+			}
+		],
+		"more": "Story words · palabras para una historia"
+	},
+	"opener": {
+		"photo": "b2en31_niagara_opener",
+		"caption": "The American Falls at Niagara Falls, New York, seen from above: a wide wall of water, a pile of rocks at the bottom and a bridge at the top.",
+		"questions": [
+			"Is there a bridge in the picture?",
+			"What color is the water at the bottom of the picture?",
+			"Are there big rocks at the bottom of the falls?"
+		],
+		"fact": "Las cataratas del Niágara están en la frontera entre el estado de Nueva York, en Estados Unidos, y Ontario, en Canadá.",
+		"en": {
+			"caption": "Las cataratas americanas de Niagara Falls, Nueva York, vistas desde arriba: un ancho muro de agua, un montón de rocas abajo y un puente arriba.",
+			"questions": [
+				"¿Hay un puente en la imagen?",
+				"¿De qué color es el agua en la parte de abajo de la imagen?",
+				"¿Hay rocas grandes al pie de las cataratas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "rapids",
+				"x": 26,
+				"y": 12,
+				"en": "rápidos"
+			},
+			{
+				"de": "waterfall",
+				"x": 30,
+				"y": 42,
+				"en": "catarata",
+				"image": "enb_waterfall"
+			},
+			{
+				"de": "cliff",
+				"x": 68,
+				"y": 46,
+				"en": "acantilado"
+			},
+			{
+				"de": "rocks",
+				"x": 28,
+				"y": 68,
+				"en": "rocas",
+				"image": "enb_rock"
+			},
+			{
+				"de": "foam",
+				"x": 7,
+				"y": 76,
+				"en": "espuma"
+			},
+			{
+				"de": "walkway",
+				"x": 72,
+				"y": 71,
+				"en": "pasarela"
+			}
+		]
+	},
+	"reading": {
+		"title": "Imagine it silent",
+		"intro": "Ana, Tom y Ben miran las cataratas. Ben cuenta una historia verdadera de 1969, cuando el agua dejó de caer en un lado. Fíjate en las palabras que ordenan la historia.",
+		"photos": [
+			{
+				"photo": "b2en31_niagara_read1",
+				"caption": "The American Falls in the evening light, with mist over the rocks at the bottom."
+			},
+			{
+				"photo": "b2en31_niagara_read2",
+				"caption": "The American Falls on the left and the Horseshoe Falls on the right, with the river between them."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "I can't hear you! It's so loud."
+			},
+			{
+				"who": "Ben",
+				"de": "Imagine it silent. In the summer of 1969, more than fifty years ago, the American Falls had no water."
+			},
+			{
+				"who": "Ana",
+				"de": "No water? Was it an accident?"
+			},
+			{
+				"who": "Ben",
+				"de": "No, the engineers did it on purpose. For years, big rocks had piled up at the bottom. You can see them from here."
+			},
+			{
+				"who": "Ana",
+				"de": "Why did they want to stop the river?"
+			},
+			{
+				"who": "Ben",
+				"de": "The rock above the pile had cracks. They wanted to study the wall and decide what to do with the rocks, so they needed to see it without any water."
+			},
+			{
+				"who": "Ana",
+				"de": "But how do you stop a river?"
+			},
+			{
+				"who": "Ben",
+				"de": "They built a temporary dam, upstream. The river went over the Horseshoe Falls instead. That is the bigger one, on the Canadian side."
+			},
+			{
+				"who": "Tom",
+				"de": "When did the water stop?"
+			},
+			{
+				"who": "Ben",
+				"de": "In June. It slowed down, and then it stopped. By the time it stopped, many people had come to take photos."
+			},
+			{
+				"who": "Ana",
+				"de": "And the engineers? By then, did they have a plan?"
+			},
+			{
+				"who": "Ben",
+				"de": "They worked on the dry rock for about five months. Eventually, they decided to leave the pile where it was."
+			},
+			{
+				"who": "Tom",
+				"de": "So the rocks are still there?"
+			},
+			{
+				"who": "Ben",
+				"de": "Look at the bottom of the falls. The dam stayed until November. Then they removed it, and the water came back."
+			},
+			{
+				"who": "Ana",
+				"de": "It is hard to imagine it silent. Since we arrived, I haven't heard one quiet minute."
+			},
+			{
+				"who": "Tom",
+				"de": "How long have you been telling this story, Ben?"
+			},
+			{
+				"who": "Ben",
+				"de": "I have been driving visitors here for twelve years. I've told it a hundred times."
+			},
+			{
+				"who": "Ana",
+				"de": "And in the end?"
+			},
+			{
+				"who": "Ben",
+				"de": "In the end, everybody says the same thing: Impossible. It's too loud."
+			},
+			{
+				"who": "Tom",
+				"de": "I agree. I didn't believe you until now."
+			}
+		],
+		"en": "Tom: ¡No te oigo! Hay tanto ruido. · Ben: Imagínalo en silencio. En el verano de 1969, hace más de cincuenta años, las cataratas americanas se quedaron sin agua. · Ana: ¿Sin agua? ¿Fue un accidente? · Ben: No, los ingenieros lo hicieron a propósito. Durante años se habían acumulado rocas grandes al pie. Se ven desde aquí. · Ana: ¿Por qué querían detener el río? · Ben: La roca encima del montón tenía grietas. Querían estudiar la pared y decidir qué hacer con las rocas, así que necesitaban verla sin agua. · Ana: ¿Pero cómo se detiene un río? · Ben: Construyeron una presa temporal, río arriba. El río pasó por las cataratas Horseshoe, que son las más grandes, del lado canadiense. · Tom: ¿Cuándo se detuvo el agua? · Ben: En junio. Se hizo más lenta y luego se detuvo. Para cuando se detuvo, mucha gente había venido a tomar fotos. · Ana: ¿Y los ingenieros? Para entonces, ¿tenían un plan? · Ben: Trabajaron sobre la roca seca unos cinco meses. Al final decidieron dejar el montón donde estaba. · Tom: ¿Entonces las rocas siguen ahí? · Ben: Mira el pie de las cataratas. La presa se quedó hasta noviembre. Luego la quitaron y el agua volvió. · Ana: Es difícil imaginarlo en silencio. Desde que llegamos, no he oído ni un minuto tranquilo. · Tom: ¿Cuánto tiempo llevas contando esta historia, Ben? · Ben: Llevo doce años trayendo visitantes aquí. La he contado cien veces. · Ana: ¿Y al final? · Ben: Al final, todos dicen lo mismo: imposible, hay demasiado ruido. · Tom: Estoy de acuerdo. Hasta ahora no te creía.",
+		"fact": "Esta historia es verdadera: en 1969 los ingenieros del ejército de Estados Unidos desviaron el río para estudiar la roca. Durante unos cinco meses el lado americano de las cataratas estuvo seco.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "In 1969, the American Falls had no",
+						"options": [
+							"bridge",
+							"water"
+						],
+						"after": ".",
+						"answer": "water"
+					},
+					{
+						"before": "The engineers stopped the river",
+						"options": [
+							"by accident",
+							"on purpose"
+						],
+						"after": ".",
+						"answer": "on purpose"
+					},
+					{
+						"before": "They built a temporary",
+						"options": [
+							"bridge",
+							"dam"
+						],
+						"after": ".",
+						"answer": "dam"
+					},
+					{
+						"before": "The river went over the",
+						"options": [
+							"American Falls",
+							"Horseshoe Falls"
+						],
+						"after": ".",
+						"answer": "Horseshoe Falls"
+					},
+					{
+						"before": "The engineers worked on the dry rock for about",
+						"options": [
+							"five years",
+							"five months"
+						],
+						"after": ".",
+						"answer": "five months"
+					},
+					{
+						"before": "Eventually, the engineers decided to",
+						"options": [
+							"leave the rocks",
+							"remove the rocks"
+						],
+						"after": ".",
+						"answer": "leave the rocks"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Ben.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: I can't hear you?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: The engineers did it on purpose?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who says: How do you stop a river?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: I have been driving visitors here for twelve years?",
+						"answer": "Ben"
+					},
+					{
+						"prompt": "Who says: When did the water stop?",
+						"answer": "Tom"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "By the time, until, eventually, in the end",
+			"subheading": "Palabras para ordenar una historia verdadera",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Cuatro palabras que ordenan",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**by the time**",
+							"para cuando… (después va el past perfect)",
+							"By the time we got to the beach, the sun had set."
+						],
+						[
+							"**until**",
+							"hasta que",
+							"We waited until the show ended."
+						],
+						[
+							"**eventually**",
+							"al final, con el tiempo",
+							"Eventually, he learned to swim."
+						],
+						[
+							"**in the end**",
+							"al final (el resultado)",
+							"In the end, they stayed home."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "By the time: lo que ya había pasado",
+					"head": [
+						"By the time + past simple",
+						"sujeto + had",
+						"participio"
+					],
+					"hot": [
+						1,
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "By the time I called,"
+								},
+								{
+									"de": "he had"
+								},
+								{
+									"de": "left."
+								}
+							],
+							"en": "Para cuando llamé, ya se había ido."
+						},
+						{
+							"cells": [
+								{
+									"de": "By the time they came,"
+								},
+								{
+									"de": "we had"
+								},
+								{
+									"de": "eaten."
+								}
+							],
+							"en": "Para cuando vinieron, ya habíamos comido."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Eventually no es «eventualmente»",
+					"text": "En español «eventualmente» quiere decir «quizá, si pasa». En inglés **eventually** es «finalmente, después de mucho tiempo»: *Eventually, the water came back*. Y con **in the end** no digas *at the end* solo: *at the end* pide un complemento (*at the end of the day*); sin él, **in the end**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "By the time we got to the top, the sun",
+						"options": [
+							"had gone",
+							"went"
+						],
+						"after": "down.",
+						"answer": "had gone"
+					},
+					{
+						"before": "We waited",
+						"options": [
+							"by the time",
+							"until"
+						],
+						"after": "the rain stopped.",
+						"answer": "until"
+					},
+					{
+						"before": "He practiced every day.",
+						"options": [
+							"Until",
+							"Eventually"
+						],
+						"after": ", he became a good chef.",
+						"answer": "Eventually"
+					},
+					{
+						"before": "I looked everywhere.",
+						"options": [
+							"In the end",
+							"At the end"
+						],
+						"after": ", I found my keys in my coat.",
+						"answer": "In the end"
+					},
+					{
+						"before": "By the time Ana got home, Tom",
+						"options": [
+							"cooked",
+							"had cooked"
+						],
+						"after": "dinner.",
+						"answer": "had cooked"
+					},
+					{
+						"before": "She didn't call",
+						"options": [
+							"by the time",
+							"until"
+						],
+						"after": "I wrote to her three times.",
+						"answer": "until"
+					}
+				]
+			},
+			"fact": "*Until* y *till* quieren decir lo mismo. En la conversación se oye mucho *till*, pero *until* sirve siempre."
+		},
+		{
+			"heading": "How long: for, since, ago, by then",
+			"subheading": "Repaso de los capítulos 1 y 2: cuánto tiempo y desde cuándo",
+			"blocks": [
+				{
+					"kind": "timeline",
+					"title": "Mira la línea del tiempo",
+					"note": "En el centro está ahora; la barra va hasta ahora, el punto es un momento del pasado.",
+					"marks": [
+						{
+							"de": "two years ago",
+							"en": "hace dos años",
+							"at": -3
+						},
+						{
+							"de": "since 2019",
+							"en": "desde 2019",
+							"from": -3.5,
+							"to": 0
+						},
+						{
+							"de": "for three weeks",
+							"en": "durante tres semanas",
+							"from": -1.5,
+							"to": 0
+						},
+						{
+							"de": "by then",
+							"en": "para entonces",
+							"at": -1
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Cuatro respuestas a «¿cuánto tiempo?»",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "se usa con"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**for**",
+							"un periodo: two weeks, a year",
+							"I have lived here for two years."
+						],
+						[
+							"**since**",
+							"un punto de partida: 2019, Monday",
+							"I have lived here since 2019."
+						],
+						[
+							"**ago**",
+							"un periodo + pasado simple",
+							"I moved here two years ago."
+						],
+						[
+							"**by then**",
+							"un momento del pasado + past perfect",
+							"By then, the water had stopped."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Ago no va con have",
+					"text": "**Ago** cuenta desde ahora hacia atrás y pide el pasado simple: *I came three days ago*, nunca *I have come three days ago*. Y **since** no lleva un periodo: *since Monday* sí, *since three years* no (*for three years*)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "I've worked here",
+						"options": [
+							"since",
+							"for"
+						],
+						"after": "2019.",
+						"answer": "since"
+					},
+					{
+						"before": "She moved to Chicago three years",
+						"options": [
+							"ago",
+							"for"
+						],
+						"after": ".",
+						"answer": "ago"
+					},
+					{
+						"before": "I've known him",
+						"options": [
+							"since",
+							"for"
+						],
+						"after": "ten years.",
+						"answer": "for"
+					},
+					{
+						"before": "My bus came at eight. By",
+						"options": [
+							"then",
+							"now"
+						],
+						"after": ", I had finished breakfast.",
+						"answer": "then"
+					},
+					{
+						"before": "How long",
+						"options": [
+							"has",
+							"have"
+						],
+						"after": "he been working here?",
+						"answer": "has"
+					},
+					{
+						"before": "I've lived here",
+						"options": [
+							"for",
+							"since"
+						],
+						"after": "I was born.",
+						"answer": "since"
+					}
+				]
+			},
+			"fact": "*Ago* va siempre después del tiempo: *two years ago*, nunca *ago two years*."
+		}
+	],
+	"document": {
+		"photo": "b2en31_niagara_doc",
+		"caption": "A visitor's guide to the falls",
+		"intro": "Una hoja de una guía para visitantes de las cataratas. *Timeline* es «línea de tiempo»; *mist* es la neblina de agua.",
+		"tall": true,
+		"fact": "Las cataratas están entre dos países. Si cruzas el puente a Canadá, necesitas tu pasaporte.",
+		"tasks": [
+			{
+				"title": "Read the guide",
+				"instruction": "Lee la guía y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The water stopped in",
+						"after": "1969.",
+						"answer": "June"
+					},
+					{
+						"before": "Engineers studied the dry rock for",
+						"after": "months.",
+						"answer": "5"
+					},
+					{
+						"before": "The dam was removed in",
+						"after": ".",
+						"answer": "November"
+					},
+					{
+						"before": "The bigger falls are the",
+						"after": "Falls.",
+						"answer": "Horseshoe"
+					},
+					{
+						"before": "Wear a",
+						"after": "because of the mist.",
+						"answer": "raincoat"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice la guía.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The falls are between New York and",
+						"options": [
+							"Ontario",
+							"Ohio"
+						],
+						"after": ".",
+						"answer": "Ontario"
+					},
+					{
+						"before": "The engineers decided to",
+						"options": [
+							"remove the rocks",
+							"leave the rocks"
+						],
+						"after": ".",
+						"answer": "leave the rocks"
+					},
+					{
+						"before": "Bring your",
+						"options": [
+							"passport",
+							"dictionary"
+						],
+						"after": "if you cross the bridge.",
+						"answer": "passport"
+					},
+					{
+						"before": "The dam was",
+						"options": [
+							"temporary",
+							"permanent"
+						],
+						"after": ".",
+						"answer": "temporary"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "By the time I woke up, everybody",
+					"options": [
+						"had left",
+						"left"
+					],
+					"after": "the hotel.",
+					"answer": "had left"
+				},
+				{
+					"before": "We stayed on the bridge",
+					"options": [
+						"by the time",
+						"until"
+					],
+					"after": "it got dark.",
+					"answer": "until"
+				},
+				{
+					"before": "He tried three jobs.",
+					"options": [
+						"Eventually",
+						"Until"
+					],
+					"after": ", he found one he liked.",
+					"answer": "Eventually"
+				},
+				{
+					"before": "It rained all day, but",
+					"options": [
+						"in the end",
+						"at the end"
+					],
+					"after": "we had a great time.",
+					"answer": "in the end"
+				},
+				{
+					"before": "I have lived in Chicago",
+					"options": [
+						"for",
+						"since"
+					],
+					"after": "2019.",
+					"answer": "since"
+				},
+				{
+					"before": "We came to the falls two days",
+					"options": [
+						"for",
+						"ago"
+					],
+					"after": ".",
+					"answer": "ago"
+				},
+				{
+					"before": "We got to the cinema at eight.",
+					"options": [
+						"Until",
+						"By then"
+					],
+					"after": ", the film had started.",
+					"answer": "By then"
+				},
+				{
+					"before": "I have worked here",
+					"options": [
+						"since",
+						"for"
+					],
+					"after": "a long time.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "The right little word",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: until · by the time · eventually · since · ago · for.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Wait here",
+					"after": "I come back.",
+					"answer": "until"
+				},
+				{
+					"before": "",
+					"after": "the engineers arrived, the water had stopped.",
+					"answer": "By the time"
+				},
+				{
+					"before": "He tried many jobs.",
+					"after": ", he became a cook.",
+					"answer": "Eventually"
+				},
+				{
+					"before": "I have known Ben",
+					"after": "Monday.",
+					"answer": "since"
+				},
+				{
+					"before": "They built the bridge a long time",
+					"after": ".",
+					"answer": "ago"
+				},
+				{
+					"before": "I have been a cook",
+					"after": "ten years.",
+					"answer": "for"
+				}
+			]
+		},
+		{
+			"title": "Finish the sentence",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"I have lived here for",
+				"I have lived here since",
+				"I moved here two years",
+				"I waited until",
+				"By the time we arrived,",
+				"In the end,"
+			],
+			"right": [
+				"eight o'clock.",
+				"ten years.",
+				"we decided to walk.",
+				"ago.",
+				"the show had started.",
+				"2020."
+			],
+			"answers": [
+				1,
+				5,
+				3,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "Say it with the word",
+			"instruction": "Escribe una frase con la palabra del paréntesis. Cuando se pida *have been* + -ing, úsalo.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She came to the falls at noon. It's two o'clock. (ago)",
+					"answer": "She came to the falls two hours ago."
+				},
+				{
+					"prompt": "We started waiting at three. It is five now. (for, have been)",
+					"answer": "We have been waiting for two hours."
+				},
+				{
+					"prompt": "Ben began driving buses in 2014. (since, has been)",
+					"answer": "Ben has been driving buses since 2014."
+				},
+				{
+					"prompt": "The boat left at nine. We got to the dock at ten. (By the time)",
+					"answer": "By the time we got to the dock, the boat had left."
+				},
+				{
+					"prompt": "The shop closed at six. I got there at seven. (By the time)",
+					"answer": "By the time I got there, the shop had closed."
+				},
+				{
+					"prompt": "I waited. Then the bus came. (until)",
+					"answer": "I waited until the bus came."
+				}
+			]
+		},
+		{
+			"title": "The man who collects golf balls",
+			"instruction": "Escucha la grabación del código. No es sobre las cataratas: es una entrevista con Carl, que recoge pelotas de golf. Escribe la palabra que falta (el número, con letras). Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Carl has been doing this job for ___ years.",
+					"answer": "eleven"
+				},
+				{
+					"prompt": "He finds the balls at the bottom of ___.",
+					"answer": "ponds"
+				},
+				{
+					"prompt": "In Florida there are ___ in many ponds.",
+					"answer": "alligators"
+				},
+				{
+					"prompt": "The water is so ___ that he can't see his hand.",
+					"answer": "cloudy"
+				},
+				{
+					"prompt": "Used balls are much ___ than new ones.",
+					"answer": "cheaper"
+				},
+				{
+					"prompt": "Carl once found a wedding ___.",
+					"answer": "ring"
+				}
+			]
+		},
+		{
+			"title": "Which past?",
+			"instruction": "Escribe cada forma en su columna.",
+			"kind": "sort",
+			"columns": [
+				"past simple",
+				"past perfect"
+			],
+			"words": [
+				"had stopped",
+				"came",
+				"removed",
+				"had come",
+				"had removed",
+				"stopped"
+			],
+			"answers": [
+				1,
+				0,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "We have arrived two hours ago.",
+					"answer": "We arrived two hours ago."
+				},
+				{
+					"prompt": "I have been here for Monday.",
+					"answer": "I have been here since Monday."
+				},
+				{
+					"prompt": "At the end, she said yes.",
+					"answer": "In the end, she said yes."
+				},
+				{
+					"prompt": "By the time we arrived, the show started.",
+					"answer": "By the time we arrived, the show had started."
+				},
+				{
+					"prompt": "We waited since the bus came.",
+					"answer": "We waited until the bus came."
+				},
+				{
+					"prompt": "She has lived in Boston since three years.",
+					"answer": "She has lived in Boston for three years."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "pile up",
+						"en": "acumularse",
+						"eg": "The snow *piled up* on the roof."
+					},
+					{
+						"de": "remove",
+						"en": "quitar",
+						"eg": "They *removed* the old bridge."
+					},
+					{
+						"de": "study",
+						"en": "estudiar, examinar",
+						"eg": "Workers *studied* the rock."
+					},
+					{
+						"de": "imagine",
+						"en": "imaginar",
+						"eg": "*Imagine* a river without water."
+					},
+					{
+						"de": "pour",
+						"en": "caer a chorros",
+						"eg": "The water *pours* over the edge."
+					},
+					{
+						"de": "flow",
+						"en": "fluir",
+						"eg": "The river *flows* north."
+					},
+					{
+						"de": "dry up",
+						"en": "secarse",
+						"eg": "The pond *dried up* in summer."
+					},
+					{
+						"de": "inspect",
+						"en": "inspeccionar",
+						"eg": "Engineers *inspect* the cracks."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "temporary",
+						"en": "temporal",
+						"eg": "It is a *temporary* dam."
+					},
+					{
+						"de": "bare",
+						"en": "pelado, desnudo",
+						"eg": "The rock was *bare*."
+					},
+					{
+						"de": "powerful",
+						"en": "potente",
+						"eg": "The falls are very *powerful*."
+					},
+					{
+						"de": "silent",
+						"en": "silencioso",
+						"eg": "The street was *silent*."
+					},
+					{
+						"de": "dramatic",
+						"en": "espectacular, dramático",
+						"eg": "It was a *dramatic* sight."
+					},
+					{
+						"de": "unusual",
+						"en": "raro, inusual",
+						"eg": "It is an *unusual* story."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "meanwhile",
+						"en": "mientras tanto",
+						"eg": "Ana waited. *Meanwhile*, Tom ate."
+					},
+					{
+						"de": "as soon as",
+						"en": "en cuanto",
+						"eg": "Call me *as soon as* you arrive."
+					},
+					{
+						"de": "at last",
+						"en": "por fin",
+						"eg": "*At last*, the bus came."
+					},
+					{
+						"de": "no longer",
+						"en": "ya no",
+						"eg": "It is *no longer* open."
+					},
+					{
+						"de": "after a while",
+						"en": "después de un rato",
+						"eg": "*After a while*, the noise stopped."
+					},
+					{
+						"de": "soon after",
+						"en": "poco después",
+						"eg": "*Soon after*, it started to rain."
+					},
+					{
+						"de": "from then on",
+						"en": "desde entonces",
+						"eg": "*From then on*, Tom listened to Ben."
+					},
+					{
+						"de": "for a while",
+						"en": "por un rato",
+						"eg": "We sat *for a while*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: temporary · bare · meanwhile · as soon as · at last · no longer.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The bridge is",
+					"after": ". Next year they will build a new one.",
+					"answer": "temporary"
+				},
+				{
+					"before": "In winter the trees are",
+					"after": ".",
+					"answer": "bare"
+				},
+				{
+					"before": "Ana washed the cups.",
+					"after": ", Tom made the sandwiches.",
+					"answer": "Meanwhile"
+				},
+				{
+					"before": "Text me",
+					"after": "you get home.",
+					"answer": "as soon as"
+				},
+				{
+					"before": "After a long walk,",
+					"after": "we saw the lake.",
+					"answer": "at last"
+				},
+				{
+					"before": "Ana",
+					"after": "lives in Bogotá. She moved to Chicago.",
+					"answer": "no longer"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 10: *for*, *had* + participio, *if* + pasado, *can't be*, *told me that*, *few*, *much* y *remember to*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "We have been walking ___ two hours. (por)",
+					"answer": "for"
+				},
+				{
+					"prompt": "I ___ never seen a waterfall before that trip.",
+					"answer": "had"
+				},
+				{
+					"prompt": "If I ___ a boat, I would visit the island. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "She ___ be asleep. All the lights are on. (imposible)",
+					"answer": "can't"
+				},
+				{
+					"prompt": "She told me that she ___ tired. (estaba)",
+					"answer": "was"
+				},
+				{
+					"prompt": "There are very ___ people here today. (pocas)",
+					"answer": "few"
+				},
+				{
+					"prompt": "The Horseshoe Falls are ___ bigger than the American Falls. (mucho)",
+					"answer": "much"
+				},
+				{
+					"prompt": "Don't forget ___ your passport. (bring)",
+					"answer": "to bring"
+				}
+			]
+		},
+		"write": {
+			"title": "A true story in five lines",
+			"intro": "Lee la historia de Ben en cinco líneas y escribe cinco frases tuyas con *by the time*, *until*, *eventually*, *in the end* y *for* o *since*.",
+			"model": {
+				"by": "Ben, telling the story of the falls",
+				"de": "In 1969, the American Falls had no water.\nFirst, the engineers built a temporary dam.\nIn June, the water stopped, and visitors came to take photos.\nThey studied the dry rock for about five months.\nIn the end, they left the rocks, and in November the water came back.",
+				"en": "En 1969, las cataratas americanas se quedaron sin agua. Primero, los ingenieros construyeron una presa temporal. En junio el agua se detuvo y los visitantes vinieron a tomar fotos. Estudiaron la roca seca unos cinco meses. Al final dejaron las rocas y en noviembre volvió el agua."
+			},
+			"task": {
+				"title": "Your story",
+				"instruction": "Cinco frases tuyas que cuentan algo que pasó, con las palabras de este capítulo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "By the time I got home,"
+					},
+					{
+						"before": "I waited until"
+					},
+					{
+						"before": "Eventually,"
+					},
+					{
+						"before": "In the end,"
+					},
+					{
+						"before": "I have lived here for"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "By the time I got home, the shops had closed. I waited until the rain stopped. Eventually, I found a taxi. In the end, I arrived at ten. I have lived here for three years."
+			},
+			"checklist": [
+				"*by the time* con past simple y después *had* + participio",
+				"*until* con el verbo en pasado simple; *eventually* y *in the end* al principio de la frase",
+				"*for* + periodo y *since* + punto de partida; *ago* con el pasado simple"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuéntale a tu IA un viaje o una historia que te pasó. Ordénala con *first*, *by the time*, *until*, *eventually* y *in the end*."
+	},
+	"listen": {
+		"intro": "Es una entrevista con Carl, un hombre que recoge pelotas de golf del fondo de los estanques. Escúchala entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo contar una historia verdadera con *by the time*, *until*, *eventually* y *in the end*",
+		"Puedo decir cuánto tiempo con *for*, *since* y *ago*",
+		"Puedo usar *by then* con el past perfect",
+		"Puedo entender una página de una guía para visitantes"
+	]
+}

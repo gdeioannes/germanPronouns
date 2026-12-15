@@ -191,7 +191,7 @@
 			place: 'Boston Public Library',
 			kicker: tes('También en papel'),
 			title: tes('Un libro para cada nivel.'),
-			text: tes('Cuatro libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.'),
+			text: tes('Seis libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.'),
 			card: 'books',
 			cta: { label: tes('Ver los libros'), href: enHref(ENGLISH_BOOKS_PATH) },
 			photo: 'b2en11_letters_opener',

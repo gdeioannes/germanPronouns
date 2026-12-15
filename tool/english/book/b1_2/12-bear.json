@@ -1,0 +1,1625 @@
+{
+	"id": "bear",
+	"long": true,
+	"n": 12,
+	"title": "A bear in the pool",
+	"subtitle": "Repaso: pasiva, discurso indirecto, must have y would have",
+	"world": "A backyard in Monrovia, California",
+	"accent": "blue",
+	"quiz": "en_b1_2_text_bear",
+	"listenQuiz": "en_b1_2_listen_town_meeting",
+	"speakQuiz": "en_b1_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "The backyard, the house and the wild animals",
+				"note": "Las tarjetas de palabras del nivel: repasa las del patio y los animales."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_2_text_bear",
+				"for": "A bear in the pool",
+				"note": "El mismo texto de la noticia, con huecos: completa cada hueco con la forma que encaja."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_2_past_deduction",
+				"for": "Must have, might have, can't have",
+				"note": "Deduce qué pasó antes con must have y can't have."
+			},
+			{
+				"quiz": "en_b1_2_third_conditional",
+				"for": "Would have",
+				"note": "Elige la forma de lo que habría pasado: if + had, would have."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_2_opinion",
+				"for": "For, against, in the end",
+				"note": "Frases para dar una opinión y escribir un texto de opinión."
+			},
+			{
+				"quiz": "en_b1_2_dictation_opinion",
+				"for": "Dictation",
+				"note": "Escucha y escribe frases de opinión."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_2_news",
+				"for": "The parts of a news story",
+				"note": "Repasa el vocabulario de una noticia impresa: titular, reportero, fuente y cita."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "Exercise 1",
+				"note": "Más práctica de la pasiva en todos los tiempos."
+			},
+			{
+				"quiz": "en_b1_2_opinion",
+				"for": "Exercises 2 and 3",
+				"note": "Más práctica para dar tu opinión: *in my opinion*, *I am against*, *in the end*."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_2_passive_tenses",
+				"for": "Exercise 4",
+				"note": "Más práctica de la pasiva y de lo que dijo alguien."
+			},
+			{
+				"quiz": "en_b1_2_listen_town_meeting",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una reunión de vecinos sobre un cine viejo: son Rosa, Walt, Dan y otra Ana, no las personas de este libro."
+			},
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "Exercise 6",
+				"note": "Las tarjetas de palabras: repasa las de los animales salvajes."
+			},
+			{
+				"quiz": "en_b1_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Habla con una IA en un debate: defiende tu opinión con razones y responde con *I see your point, but…*."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_2_write_opinion",
+				"for": "Write your opinion",
+				"note": "Escribe un texto de opinión corto y recibe correcciones."
+			},
+			{
+				"quiz": "en_b1_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un patio con piscina, de una granja y de los animales salvajes. Tapa el español, di cada palabra en voz alta y pasa la página.",
+		"groups": [
+			{
+				"title": "In the backyard · en el patio trasero",
+				"items": [
+					{
+						"de": "garage door",
+						"en": "puerta del garaje",
+						"image": "garagentor"
+					},
+					{
+						"de": "birdhouse",
+						"en": "casita para pájaros",
+						"image": "vogelhaus"
+					},
+					{
+						"de": "flowerpot",
+						"en": "maceta",
+						"image": "cpd_blumentopf"
+					},
+					{
+						"de": "garbage",
+						"en": "basura",
+						"image": "muell"
+					},
+					{
+						"de": "beehive",
+						"en": "colmena",
+						"image": "bienenkorb"
+					},
+					{
+						"de": "sprinkler",
+						"en": "aspersor",
+						"image": "enb_sprinkler"
+					},
+					{
+						"de": "pool cover",
+						"en": "cubierta de la piscina",
+						"image": "enb_pool_cover"
+					},
+					{
+						"de": "diving board",
+						"en": "trampolín de piscina",
+						"image": "enb_diving_board"
+					}
+				]
+			},
+			{
+				"title": "Around the house · alrededor de la casa",
+				"items": [
+					{
+						"de": "bird feeder",
+						"en": "comedero de pájaros",
+						"image": "enb_bird_feeder"
+					},
+					{
+						"de": "fruit tree",
+						"en": "árbol frutal",
+						"image": "enb_fruit_tree"
+					},
+					{
+						"de": "compost bin",
+						"en": "compostera",
+						"image": "enb_compost_bin"
+					},
+					{
+						"de": "pet door",
+						"en": "puerta para mascotas",
+						"image": "enb_pet_door"
+					},
+					{
+						"de": "doghouse",
+						"en": "casa del perro",
+						"image": "enb_doghouse"
+					},
+					{
+						"de": "chicken coop",
+						"en": "gallinero",
+						"image": "enb_chicken_coop"
+					},
+					{
+						"de": "garbage truck",
+						"en": "camión de la basura",
+						"image": "enb_garbage_truck"
+					},
+					{
+						"de": "motion light",
+						"en": "luz con sensor",
+						"image": "enb_motion_light"
+					},
+					{
+						"de": "leftovers",
+						"en": "sobras",
+						"image": "enb_leftovers"
+					}
+				]
+			},
+			{
+				"title": "Wild animals · animales salvajes",
+				"items": [
+					{
+						"de": "bear cub",
+						"en": "cría de oso",
+						"image": "enb_bear_cub"
+					},
+					{
+						"de": "paw print",
+						"en": "huella de pata",
+						"image": "enb_paw_print"
+					},
+					{
+						"de": "claw",
+						"en": "garra",
+						"image": "enb_claw"
+					},
+					{
+						"de": "fur",
+						"en": "pelaje",
+						"image": "enb_fur"
+					},
+					{
+						"de": "den",
+						"en": "guarida",
+						"image": "enb_den"
+					},
+					{
+						"de": "hibernate",
+						"en": "hibernar",
+						"image": "enb_hibernate"
+					},
+					{
+						"de": "scavenge",
+						"en": "buscar en la basura",
+						"image": "enb_scavenge"
+					},
+					{
+						"de": "bear-proof",
+						"en": "a prueba de osos",
+						"image": "enb_bear_proof"
+					},
+					{
+						"de": "tranquilizer",
+						"en": "tranquilizante",
+						"image": "enb_tranquilizer"
+					},
+					{
+						"de": "wildlife officer",
+						"en": "oficial de vida silvestre",
+						"image": "enb_wildlife_officer"
+					},
+					{
+						"de": "intruder",
+						"en": "intruso",
+						"image": "enb_intruder"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The bear was seen at six.",
+				"en": "Vieron al oso a las seis."
+			},
+			{
+				"de": "The gate was opened by an officer.",
+				"en": "Un oficial abrió la puerta."
+			},
+			{
+				"de": "The officer said the bear had been in the water for an hour.",
+				"en": "El oficial dijo que el oso llevaba una hora en el agua."
+			},
+			{
+				"de": "It must have been very hot last night.",
+				"en": "Debió de hacer mucho calor anoche."
+			},
+			{
+				"de": "The bear might have come from the forest.",
+				"en": "El oso pudo haber venido del bosque."
+			},
+			{
+				"de": "If the gate had been closed, the bear would have stayed out.",
+				"en": "Si la puerta hubiera estado cerrada, el oso se habría quedado fuera."
+			},
+			{
+				"de": "In my opinion, we need a higher fence.",
+				"en": "En mi opinión, necesitamos una cerca más alta."
+			},
+			{
+				"de": "I am for the fence, but my neighbor is against it.",
+				"en": "Estoy a favor de la cerca, pero mi vecino está en contra."
+			},
+			{
+				"de": "In the end, nobody was hurt.",
+				"en": "Al final, nadie resultó herido."
+			},
+			{
+				"de": "Some people are against closing the pool.",
+				"en": "Mucha gente está en contra de cerrar la piscina."
+			},
+			{
+				"de": "Please keep your trash cans closed.",
+				"en": "Por favor, mantén cerrados tus botes de basura."
+			}
+		],
+		"more": "Words for the opinion page · palabras para la opinión"
+	},
+	"opener": {
+		"photo": "b2en32_bear_opener",
+		"caption": "A backyard with a swimming pool, a slide, a hammock and a safety fence, seen from above.",
+		"questions": [
+			"Is there anybody in the yard?",
+			"Is the pool open or covered?",
+			"Is there a fence around the pool?"
+		],
+		"fact": "Esta foto no es del patio de la historia: es otro patio con piscina, visto desde arriba. Los osos negros viven en las montañas de California y a veces bajan a los barrios cercanos, como los de Monrovia.",
+		"en": {
+			"caption": "Un patio con piscina, un tobogán, una hamaca y una cerca de seguridad, visto desde arriba.",
+			"questions": [
+				"¿Hay alguien en el patio?",
+				"¿La piscina está abierta o cubierta?",
+				"¿Hay una cerca alrededor de la piscina?"
+			]
+		},
+		"labels": [
+			{
+				"de": "thatched roof",
+				"en": "techo de paja",
+				"x": 5,
+				"y": 42
+			},
+			{
+				"de": "retaining wall",
+				"en": "muro de contención",
+				"x": 4,
+				"y": 22
+			},
+			{
+				"de": "safety fence",
+				"en": "cerca de seguridad",
+				"x": 30,
+				"y": 44
+			},
+			{
+				"de": "patio table",
+				"en": "mesa de patio",
+				"x": 42,
+				"y": 31
+			},
+			{
+				"de": "storage box",
+				"en": "caja de almacenamiento",
+				"x": 52,
+				"y": 27
+			},
+			{
+				"de": "pool pump",
+				"en": "bomba de la piscina",
+				"x": 60,
+				"y": 35
+			},
+			{
+				"de": "electrical box",
+				"en": "caja eléctrica",
+				"x": 75,
+				"y": 25,
+				"side": "left"
+			},
+			{
+				"de": "block wall",
+				"en": "muro de bloques",
+				"x": 80,
+				"y": 20,
+				"side": "left"
+			},
+			{
+				"de": "pergola",
+				"en": "pérgola",
+				"x": 82,
+				"y": 43,
+				"side": "left"
+			},
+			{
+				"de": "paving stones",
+				"en": "adoquines",
+				"x": 20,
+				"y": 70
+			},
+			{
+				"de": "cushion",
+				"en": "cojín",
+				"x": 88,
+				"y": 88,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "A bear in the pool",
+		"intro": "La clase de Ms. Grant, en Monrovia, California, lee en el periódico la noticia de un oso en una piscina. Tom exagera, Ana pide la fuente y todos dan su opinión. El periódico y la noticia son inventados.",
+		"photos": [
+			{
+				"photo": "b2en32_bear_read1",
+				"caption": "A black bear stands on a rocky hillside and looks at the camera."
+			},
+			{
+				"photo": "b2en32_bear_read2",
+				"caption": "Two black bears stand up in the water near a rocky shore."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Good morning. Our town, Monrovia, is near the mountains, so this story is close to home. In a small mountain town, a black bear spent Tuesday morning in a backyard pool."
+			},
+			{
+				"who": "Tom",
+				"de": "I heard that the bear attacked three people and destroyed the yard!"
+			},
+			{
+				"who": "Ana",
+				"de": "Who told you that?"
+			},
+			{
+				"who": "Tom",
+				"de": "A boy on the bus."
+			},
+			{
+				"who": "Ana",
+				"de": "That is only one source. Let me read the story. It says that nobody was hurt, and that the bear was seen by a neighbor at about six."
+			},
+			{
+				"who": "Ben",
+				"de": "What did the neighbor think?"
+			},
+			{
+				"who": "Ana",
+				"de": "He said, “At first I thought it was a big dog.” Then he called the police."
+			},
+			{
+				"who": "Ana",
+				"de": "An officer said that the bear had been in the water for at least an hour. “It must have been very hot last night,” he explained."
+			},
+			{
+				"who": "Ana",
+				"de": "Instead of running away, it kept swimming. The police did not let anyone near the yard, so that nobody would get hurt."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "After about two hours, wildlife officers opened the back gate to let the bear leave. It might have come from the forest."
+			},
+			{
+				"who": "Ben",
+				"de": "If the officers hadn't opened the gate, the bear would have stayed even longer."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Should the pool be closed, or is a higher fence enough?"
+			},
+			{
+				"who": "Tom",
+				"de": "I am against a fence. In my opinion, the pool should be closed."
+			},
+			{
+				"who": "Ana",
+				"de": "The owner of the house, Karen Ross, was at work when it happened. She said, “In my opinion, the bear just wanted a swim.” I agree with her a little."
+			},
+			{
+				"who": "Ben",
+				"de": "She said she would call a company to build a higher fence. I am for it. In the end, I think we need a fence and closed trash cans."
+			},
+			{
+				"who": "Tom",
+				"de": "Fine. But I still say the bear was the winner."
+			}
+		],
+		"en": "Ms. Grant: Buenos días. Nuestro pueblo, Monrovia, está cerca de las montañas, así que esta noticia nos queda cerca. En un pequeño pueblo de montaña, un oso negro pasó el martes por la mañana en la piscina de un patio. · Tom: Oí que el oso atacó a tres personas y destruyó el patio. · Ana: ¿Quién te lo dijo? · Tom: Un chico en el autobús. · Ana: Esa es una sola fuente. Déjame leer la noticia. Dice que nadie resultó herido y que un vecino vio al oso hacia las seis. · Ben: ¿Qué pensó el vecino? · Ana: Dijo: «Al principio pensé que era un perro grande». Luego llamó a la policía. · Ana: Un agente dijo que el oso llevaba en el agua por lo menos una hora. «Anoche debió de hacer mucho calor», explicó. · Ana: En lugar de escapar, siguió nadando. La policía no dejó que nadie se acercara al patio, para que nadie saliera herido. · Ms. Grant: Después de unas dos horas, unos oficiales de vida silvestre abrieron la puerta de atrás para que el oso se fuera. Pudo venir del bosque. · Ben: Si los oficiales no hubieran abierto la puerta, el oso se habría quedado todavía más tiempo. · Ms. Grant: ¿Hay que cerrar la piscina, o basta con una cerca más alta? · Tom: Yo estoy en contra de una cerca. En mi opinión, hay que cerrar la piscina. · Ana: La dueña de la casa, Karen Ross, estaba en el trabajo cuando pasó. Dijo: «En mi opinión, el oso solo quería nadar». Estoy un poco de acuerdo con ella. · Ben: Dijo que llamaría a una empresa para construir una cerca más alta. Yo estoy a favor. Al final, creo que necesitamos una cerca y botes de basura cerrados. · Tom: Está bien. Pero sigo diciendo que el ganador fue el oso.",
+		"fact": "Monrovia está al pie de las montañas de San Gabriel, en California, y los osos negros bajan a veces a los barrios cercanos. El periódico, el reportero y la noticia son inventados.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The bear was in the pool on",
+						"options": [
+							"Sunday",
+							"Tuesday",
+							"Monday"
+						],
+						"after": "morning.",
+						"answer": "Tuesday"
+					},
+					{
+						"before": "Tom says that the bear",
+						"options": [
+							"attacked three people",
+							"jumped the fence",
+							"swam in a lake"
+						],
+						"after": ".",
+						"answer": "attacked three people"
+					},
+					{
+						"before": "At first, the neighbor thought the bear was a",
+						"options": [
+							"tall man",
+							"wild horse",
+							"big dog"
+						],
+						"after": ".",
+						"answer": "big dog"
+					},
+					{
+						"before": "The wildlife officers",
+						"options": [
+							"opened the back gate",
+							"called a company",
+							"closed the gate"
+						],
+						"after": "to let the bear leave.",
+						"answer": "opened the back gate"
+					},
+					{
+						"before": "Karen Ross said she would call a company to build a higher",
+						"options": [
+							"pool",
+							"gate",
+							"fence"
+						],
+						"after": ".",
+						"answer": "fence"
+					},
+					{
+						"before": "At the end, Ben thinks the town needs a fence and closed",
+						"options": [
+							"gates",
+							"trash cans",
+							"windows"
+						],
+						"after": ".",
+						"answer": "trash cans"
+					}
+				]
+			},
+			{
+				"title": "Who says or does what?",
+				"instruction": "Une cada persona con lo que dice el texto: dibuja una línea.",
+				"kind": "match",
+				"left": [
+					"Tom",
+					"Ana",
+					"Ben",
+					"Karen Ross",
+					"Ms. Grant"
+				],
+				"right": [
+					"wants a fence and closed trash cans",
+					"says the town is near the mountains",
+					"asks Tom for his source",
+					"repeats a story from a boy on the bus",
+					"said the bear just wanted a swim"
+				],
+				"answers": [
+					3,
+					2,
+					0,
+					4,
+					1
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Four tools in one news story",
+			"subheading": "La pasiva, lo que dijo alguien, *must have* y *would have*: cada herramienta cuenta una cosa distinta",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The four tools",
+					"head": [
+						{
+							"text": "herramienta"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**pasiva**",
+							"*was / been* + participio",
+							"*The bear was seen at six.*"
+						],
+						[
+							"**lo que dijo alguien**",
+							"*said* + un paso atrás",
+							"*The officer said the bear had been in the water.*"
+						],
+						[
+							"**must have**",
+							"*must have* + participio",
+							"*It must have been very hot.*"
+						],
+						[
+							"**would have**",
+							"*if* + *had*, *would have* + participio",
+							"*If the gate had been closed, the bear would have stayed out.*"
+						]
+					],
+					"note": "Una noticia mezcla las cuatro en pocas líneas. Pregúntate cada vez: ¿quién lo hizo?, ¿quién lo dijo?, ¿qué deduzco?, ¿qué habría pasado?"
+				},
+				{
+					"kind": "pairs",
+					"title": "What do you want to say?",
+					"rows": [
+						{
+							"a": "no importa quién lo hizo → **pasiva**",
+							"b": "*The gate was opened.*"
+						},
+						{
+							"a": "cuento lo que dijo otro → **said**",
+							"b": "*She said she would call a company.*"
+						},
+						{
+							"a": "deduzco algo del pasado → **must have**",
+							"b": "*The bear must have come from the forest.*"
+						},
+						{
+							"a": "imagino algo que no pasó → **would have**",
+							"b": "*It would have run away if it had been afraid.*"
+						}
+					],
+					"note": "Para una duda en vez de una certeza, cambia *must have* por *might have* o *may have*; para lo contrario, usa *can’t have*."
+				},
+				{
+					"kind": "slots",
+					"title": "Build the sentence",
+					"head": [
+						"sujeto",
+						"herramienta",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The gate"
+								},
+								{
+									"de": "was"
+								},
+								{
+									"de": "opened by an officer."
+								}
+							],
+							"en": "La puerta fue abierta por un oficial."
+						},
+						{
+							"cells": [
+								{
+									"de": "The officer"
+								},
+								{
+									"de": "said"
+								},
+								{
+									"de": "that it had been there an hour."
+								}
+							],
+							"en": "El oficial dijo que llevaba allí una hora."
+						},
+						{
+							"cells": [
+								{
+									"de": "The bear"
+								},
+								{
+									"de": "must have"
+								},
+								{
+									"de": "been very hot."
+								}
+							],
+							"en": "Al oso le debió de dar mucho calor."
+						},
+						{
+							"cells": [
+								{
+									"de": "The bear"
+								},
+								{
+									"de": "would have"
+								},
+								{
+									"de": "left sooner."
+								}
+							],
+							"en": "El oso se habría ido antes."
+						}
+					],
+					"note": "Después de *must have* y *would have* viene siempre el participio: *been*, *left*, *come*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Mixing the tools",
+					"text": "Se pueden juntar: *It must have been cleaned* (deducción + pasiva); *He said it must have been hot* (lo dijo + deducción). No pierdas *been* en la pasiva: *must have been cleaned*, no *must have cleaned*. Y *must have* no cambia al contar lo que dijo alguien."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The gate is open. Somebody",
+						"options": [
+							"must opened",
+							"must have open",
+							"must have opened"
+						],
+						"after": "it.",
+						"answer": "must have opened"
+					},
+					{
+						"before": "«The pool has been closed since Monday.» The owner said it",
+						"options": [
+							"would be",
+							"was being",
+							"had been"
+						],
+						"after": "closed since Monday.",
+						"answer": "had been"
+					},
+					{
+						"before": "If the fence had been higher, the bear",
+						"options": [
+							"won’t have",
+							"wouldn’t have",
+							"wouldn’t"
+						],
+						"after": "come in.",
+						"answer": "wouldn’t have"
+					},
+					{
+						"before": "The yard is wet. It",
+						"options": [
+							"must have rained",
+							"must be rained",
+							"would have rain"
+						],
+						"after": "during the night.",
+						"answer": "must have rained"
+					},
+					{
+						"before": "«I will call the police.» She said she",
+						"options": [
+							"will call",
+							"would call",
+							"calls"
+						],
+						"after": "the police.",
+						"answer": "would call"
+					},
+					{
+						"before": "The pool is shiny, so it",
+						"options": [
+							"must have been cleaned",
+							"must have cleaned",
+							"would have been clean"
+						],
+						"after": ".",
+						"answer": "must have been cleaned"
+					}
+				]
+			},
+			"fact": "La pasiva es tan común en las noticias porque muchas veces el que actúa no importa o no se sabe (*The bear was seen*)."
+		},
+		{
+			"heading": "The opinion text: for, against, in the end",
+			"subheading": "Cómo se da una opinión por escrito: de qué lado estás, tus razones y cómo cierras",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Giving your side",
+					"head": [
+						{
+							"text": "quiero decir"
+						},
+						{
+							"text": "en inglés"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"mi opinión",
+							"**In my opinion,**",
+							"*In my opinion, the bear just wanted a swim.*"
+						],
+						[
+							"estoy a favor",
+							"**I am for / in favor of**",
+							"*I am in favor of a higher fence.*"
+						],
+						[
+							"estoy en contra",
+							"**I am against**",
+							"*I am against closing the pool.*"
+						],
+						[
+							"estoy de acuerdo",
+							"**I agree (with)**",
+							"*I agree with you.*"
+						],
+						[
+							"al final",
+							"**In the end,**",
+							"*In the end, nobody was hurt.*"
+						]
+					],
+					"note": "*For* y *against* son los dos lados de una moneda: *for the fence*, *against the fence*."
+				},
+				{
+					"kind": "pairs",
+					"title": "The shape of an opinion text",
+					"rows": [
+						{
+							"a": "abre con tu lado",
+							"b": "*In my opinion, the town needs a higher fence.*"
+						},
+						{
+							"a": "da razones: first, second",
+							"b": "*First, it is cheap. Second, it is fast.*"
+						},
+						{
+							"a": "reconoce el otro lado",
+							"b": "*Some people say a fence is not enough, but …*"
+						},
+						{
+							"a": "cierra con in the end",
+							"b": "*In the end, a fence and closed trash cans are the best answer.*"
+						}
+					],
+					"note": "Un texto de opinión corto tiene cuatro partes: tu lado, dos razones, el otro lado y un cierre."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish → English: «al final»",
+					"rows": [
+						{
+							"a": "**al final** nadie salió herido (el resultado)",
+							"b": "**In the end**, *nobody was hurt.*"
+						},
+						{
+							"a": "**al final** de la calle (el lugar)",
+							"b": "**at the end** *of the street*"
+						},
+						{
+							"a": "**por fin** llegó el autobús",
+							"b": "**finally** *the bus came*"
+						},
+						{
+							"a": "estoy **de acuerdo**",
+							"b": "*I* **agree**"
+						}
+					],
+					"note": "*In the end* cuenta cómo terminó algo. *At the end of* se usa con un lugar o con un tiempo: *at the end of the street*, *at the end of the week*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I am agree» y «at the end»",
+					"text": "*Agree* es un verbo: *I agree*, no *I am agree*. Para el resultado di *in the end*, no *at the end*. Y *for* y *against* llevan el nombre o el verbo en -ing: *I am against closing the pool*, no *against to close*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"am agree",
+							"am agreeing",
+							"agree"
+						],
+						"after": "with you.",
+						"answer": "agree"
+					},
+					{
+						"before": "Some people are for the fence, but I am",
+						"options": [
+							"contra",
+							"against",
+							"opposite"
+						],
+						"after": "it.",
+						"answer": "against"
+					},
+					{
+						"before": "We argued for an hour.",
+						"options": [
+							"At the end",
+							"In the end",
+							"In end"
+						],
+						"after": ", we decided to wait.",
+						"answer": "In the end"
+					},
+					{
+						"before": "The bus stop is",
+						"options": [
+							"in the end",
+							"at the end",
+							"on end"
+						],
+						"after": "of the street.",
+						"answer": "at the end"
+					},
+					{
+						"before": "",
+						"options": [
+							"On",
+							"In",
+							"At"
+						],
+						"after": "my opinion, the bear just wanted a swim.",
+						"answer": "In"
+					},
+					{
+						"before": "Many people are",
+						"options": [
+							"favor",
+							"for favor",
+							"in favor"
+						],
+						"after": "of a higher fence.",
+						"answer": "in favor"
+					}
+				]
+			},
+			"fact": "Una carta de opinión en un periódico de pueblo termina casi siempre con *In the end*: es la forma más corta de decir «esta es mi conclusión»."
+		}
+	],
+	"document": {
+		"photo": "b2en32_bear_doc",
+		"caption": "A news story in a local paper",
+		"intro": "La noticia del oso tal como la imprime un periódico de pueblo: titular, firma, texto en dos columnas y una caja de consejos. El periódico, la reportera y la fecha son inventados.",
+		"fact": "En una noticia, el primer párrafo dice lo más importante (qué, quién, cuándo, dónde) y los demás dan los detalles. Así el lector que solo lee el principio ya sabe lo esencial.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the story",
+				"instruction": "Lee la noticia y escribe lo que falta. Copia los nombres como están.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The bear spent",
+						"after": "morning in a swimming pool.",
+						"answer": "Tuesday"
+					},
+					{
+						"before": "The neighbor saw the bear at about",
+						"after": "o’clock.",
+						"answer": "six"
+					},
+					{
+						"before": "The bear had been in the water for at least an",
+						"after": ".",
+						"answer": "hour"
+					},
+					{
+						"before": "Wildlife officers opened the back",
+						"after": "to let the bear leave.",
+						"answer": "gate"
+					},
+					{
+						"before": "The pool belongs to Karen",
+						"after": ".",
+						"answer": "Ross"
+					},
+					{
+						"before": "The pool has been closed until the water is",
+						"after": ".",
+						"answer": "cleaned"
+					}
+				]
+			},
+			{
+				"title": "What does the story say?",
+				"instruction": "Rodea lo que dice la noticia.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The story was written by",
+						"options": [
+							"Karen Ross",
+							"an officer",
+							"Carla Reyes"
+						],
+						"after": ".",
+						"answer": "Carla Reyes"
+					},
+					{
+						"before": "The newspaper costs",
+						"options": [
+							"50 cents",
+							"5 dollars",
+							"one dollar"
+						],
+						"after": ".",
+						"answer": "50 cents"
+					},
+					{
+						"before": "When the police arrived, the bear",
+						"options": [
+							"kept swimming",
+							"ran away",
+							"climbed a tree"
+						],
+						"after": ".",
+						"answer": "kept swimming"
+					},
+					{
+						"before": "The police did not let anyone near the yard so that nobody would",
+						"options": [
+							"swim",
+							"take photos",
+							"get hurt"
+						],
+						"after": ".",
+						"answer": "get hurt"
+					},
+					{
+						"before": "The bear",
+						"options": [
+							"came from a zoo",
+							"might have come from the forest",
+							"came from the forest"
+						],
+						"after": "behind the houses.",
+						"answer": "might have come from the forest"
+					},
+					{
+						"before": "The tips in the box say: do not run, and",
+						"options": [
+							"shout loudly",
+							"back away slowly",
+							"give it food"
+						],
+						"after": ".",
+						"answer": "back away slowly"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Four tools",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The window is broken. It",
+					"options": [
+						"must have been broken",
+						"must have broken",
+						"must be break"
+					],
+					"after": "by a ball.",
+					"answer": "must have been broken"
+				},
+				{
+					"before": "«I will call you tomorrow.» She said she",
+					"options": [
+						"will call",
+						"called",
+						"would call"
+					],
+					"after": "me the next day.",
+					"answer": "would call"
+				},
+				{
+					"before": "If we had left earlier, we",
+					"options": [
+						"would have caught",
+						"would catch",
+						"had caught"
+					],
+					"after": "the train.",
+					"answer": "would have caught"
+				},
+				{
+					"before": "This story",
+					"options": [
+						"will be read",
+						"will read",
+						"is reading"
+					],
+					"after": "by thousands of people tomorrow.",
+					"answer": "will be read"
+				},
+				{
+					"before": "My keys are not in my bag. I",
+					"options": [
+						"may leave",
+						"may have leave",
+						"may have left"
+					],
+					"after": "them at home.",
+					"answer": "may have left"
+				},
+				{
+					"before": "The old fence",
+					"options": [
+						"replaced",
+						"was replaced",
+						"was replacing"
+					],
+					"after": "last year, so it is strong now.",
+					"answer": "was replaced"
+				},
+				{
+					"before": "«We are leaving at noon.» Tom said they",
+					"options": [
+						"are leaving",
+						"were leaving",
+						"had left"
+					],
+					"after": "at noon.",
+					"answer": "were leaving"
+				},
+				{
+					"before": "The windows are open and the lights are on. Somebody",
+					"options": [
+						"must forget",
+						"would forget",
+						"must have forgotten"
+					],
+					"after": "to close them.",
+					"answer": "must have forgotten"
+				}
+			]
+		},
+		{
+			"title": "The opinion text",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "In my",
+					"after": ", a higher fence is better.",
+					"answer": "opinion"
+				},
+				{
+					"before": "Children love to swim, so I am",
+					"after": "closing the pool.",
+					"answer": "against"
+				},
+				{
+					"before": "Some people are",
+					"after": "the fence: they think it is a good idea.",
+					"answer": "for"
+				},
+				{
+					"before": "We talked for hours. In the",
+					"after": ", we all agreed.",
+					"answer": "end"
+				},
+				{
+					"before": "On the other",
+					"after": ", a fence cannot stop a bear.",
+					"answer": "hand"
+				},
+				{
+					"before": "Tom and Ana both want closed trash cans, so they",
+					"after": "with each other.",
+					"answer": "agree"
+				},
+				{
+					"before": "I am in favor",
+					"after": "a new bus stop.",
+					"answer": "of"
+				},
+				{
+					"before": "Please give me one",
+					"after": "for your opinion.",
+					"answer": "reason"
+				}
+			]
+		},
+		{
+			"title": "For or against?",
+			"instruction": "Escribe cada razón en su columna: ¿está a favor o en contra de la cerca?",
+			"kind": "sort",
+			"columns": [
+				"for the fence",
+				"against the fence"
+			],
+			"words": [
+				"It is cheap.",
+				"A bear can climb.",
+				"It keeps animals out.",
+				"It looks ugly.",
+				"It is not enough.",
+				"It protects children."
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Which tool?",
+			"instruction": "Escribe la frase con la herramienta que se pide.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Passive: Somebody opened the gate.",
+					"answer": "The gate was opened."
+				},
+				{
+					"prompt": "Report it: «I will build a fence.» She said …",
+					"answer": "She said she would build a fence."
+				},
+				{
+					"prompt": "Deduction (must have): Nobody answered the phone. (They / be / out)",
+					"answer": "They must have been out."
+				},
+				{
+					"prompt": "Report it: «The pool has been closed.» He said …",
+					"answer": "He said the pool had been closed."
+				},
+				{
+					"prompt": "Would have: (If she / be at home / see the bear)",
+					"answer": "If she had been at home, she would have seen the bear."
+				},
+				{
+					"prompt": "Passive: Somebody cleaned the pool.",
+					"answer": "The pool was cleaned."
+				},
+				{
+					"prompt": "Report it: «I am hungry.» Ben said …",
+					"answer": "Ben said he was hungry."
+				},
+				{
+					"prompt": "Deduction (must have): The lights are off and the car is gone. (They / leave)",
+					"answer": "They must have left."
+				}
+			]
+		},
+		{
+			"title": "The town meeting",
+			"instruction": "Escucha la reunión: son otras personas (Rosa, Walt, Dan y otra Ana, no las de este libro). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Shoppers drive to the ___ instead.",
+					"answer": "mall"
+				},
+				{
+					"prompt": "A movie theater needs a new ___ and a new projector.",
+					"answer": "roof"
+				},
+				{
+					"prompt": "Walt says: that might work, as long as it does not ___ too much.",
+					"answer": "cost"
+				},
+				{
+					"prompt": "The front could stay so that the town keeps its ___.",
+					"answer": "history"
+				},
+				{
+					"prompt": "The ___ department does not allow large banners.",
+					"answer": "fire"
+				},
+				{
+					"prompt": "As a result, Walt's hardware store loses ___.",
+					"answer": "customers"
+				}
+			],
+			"listen": true
+		},
+		{
+			"title": "What does it mean?",
+			"instruction": "Une cada palabra con lo que significa: dibuja una línea.",
+			"kind": "match",
+			"left": [
+				"claw",
+				"hibernate",
+				"bear-proof",
+				"paw print",
+				"bear cub",
+				"scavenge",
+				"den",
+				"tranquilizer"
+			],
+			"right": [
+				"a young bear",
+				"a mark an animal leaves on the ground",
+				"to sleep through the winter",
+				"a medicine that makes an animal sleepy",
+				"to look for food in the trash",
+				"the home of a wild animal",
+				"a hard, sharp nail on an animal's foot",
+				"made so that a bear cannot open it"
+			],
+			"answers": [
+				6,
+				2,
+				7,
+				1,
+				0,
+				4,
+				5,
+				3
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I am agree with you.",
+					"answer": "I agree with you."
+				},
+				{
+					"prompt": "In the end of the story, nobody was hurt.",
+					"answer": "At the end of the story, nobody was hurt."
+				},
+				{
+					"prompt": "The officer said me that the bear was calm.",
+					"answer": "The officer told me that the bear was calm."
+				},
+				{
+					"prompt": "The pool must have cleaned.",
+					"answer": "The pool must have been cleaned."
+				},
+				{
+					"prompt": "If the gate was closed, the bear would have stayed out.",
+					"answer": "If the gate had been closed, the bear would have stayed out."
+				},
+				{
+					"prompt": "I am in favor to a higher fence.",
+					"answer": "I am in favor of a higher fence."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Opinion words · palabras de opinión",
+				"items": [
+					{
+						"de": "criticize",
+						"en": "criticar",
+						"eg": "Some neighbors *criticize* the plan."
+					},
+					{
+						"de": "opposed to",
+						"en": "opuesto a",
+						"eg": "Some people are *opposed to* closing the pool."
+					},
+					{
+						"de": "point of view",
+						"en": "punto de vista",
+						"eg": "From my *point of view*, the bear was harmless."
+					},
+					{
+						"de": "disagree",
+						"en": "no estar de acuerdo",
+						"eg": "I *disagree*: a fence is not enough."
+					},
+					{
+						"de": "convince",
+						"en": "convencer",
+						"eg": "Can you *convince* the council to help?"
+					},
+					{
+						"de": "propose",
+						"en": "proponer",
+						"eg": "She will *propose* a higher fence at the meeting."
+					}
+				]
+			},
+			{
+				"title": "In the paper · en el periódico",
+				"items": [
+					{
+						"de": "editorial",
+						"en": "editorial",
+						"eg": "The newspaper printed an *editorial* about the fence."
+					},
+					{
+						"de": "op-ed",
+						"en": "artículo de opinión",
+						"eg": "She wrote an *op-ed* for the paper."
+					},
+					{
+						"de": "letter to the editor",
+						"en": "carta al director",
+						"eg": "He sent a *letter to the editor* about the bear."
+					},
+					{
+						"de": "front-page story",
+						"en": "noticia de portada",
+						"eg": "The bear was a *front-page story*."
+					},
+					{
+						"de": "dateline",
+						"en": "lugar y fecha de una noticia",
+						"eg": "The *dateline* tells you where the story happened."
+					},
+					{
+						"de": "caption",
+						"en": "pie de foto",
+						"eg": "The *caption* says who is in the photo."
+					}
+				]
+			},
+			{
+				"title": "Bears and neighbors · osos y vecinos",
+				"items": [
+					{
+						"de": "attract",
+						"en": "atraer",
+						"eg": "Open trash cans *attract* bears."
+					},
+					{
+						"de": "scare",
+						"en": "asustar",
+						"eg": "A loud noise can *scare* a bear."
+					},
+					{
+						"de": "startle",
+						"en": "sobresaltar",
+						"eg": "Do not *startle* an animal: stay calm."
+					},
+					{
+						"de": "harmless",
+						"en": "inofensivo",
+						"eg": "The bear looked calm and *harmless*."
+					},
+					{
+						"de": "neighborhood watch",
+						"en": "vigilancia vecinal",
+						"eg": "The *neighborhood watch* meets on Thursdays."
+					},
+					{
+						"de": "fence off",
+						"en": "cercar",
+						"eg": "The police *fenced off* the yard."
+					},
+					{
+						"de": "trespass",
+						"en": "entrar sin permiso",
+						"eg": "A sign says: do not *trespass*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: convince · point of view · harmless · attract · editorial · criticize.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The paper's own opinion about the bear is printed in the",
+					"after": ".",
+					"answer": "editorial"
+				},
+				{
+					"before": "A sweet smell can",
+					"after": "bears from far away.",
+					"answer": "attract"
+				},
+				{
+					"before": "This dog never bites. It is completely",
+					"after": ".",
+					"answer": "harmless"
+				},
+				{
+					"before": "Please don't",
+					"after": "my plan before you read it.",
+					"answer": "criticize"
+				},
+				{
+					"before": "Try to",
+					"after": "your neighbor with good reasons, not with a loud voice.",
+					"answer": "convince"
+				},
+				{
+					"before": "From my",
+					"after": ", the bear just wanted to cool off.",
+					"answer": "point of view"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 11: preguntas contadas, *have something done*, lo que no pasó, deducciones, preposición + -ing, contraste, el artículo *the* y lo que dijo alguien en pasiva.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "«Where is the bear?» → He asked me where the bear ___.",
+					"answer": "was"
+				},
+				{
+					"prompt": "We had the fence ___ last week. (repair)",
+					"answer": "repaired"
+				},
+				{
+					"prompt": "If I ___ known about the bear, I would have stayed home.",
+					"answer": "had"
+				},
+				{
+					"prompt": "The bear is wet. It ___ have been in the pool. I am sure.",
+					"answer": "must"
+				},
+				{
+					"prompt": "He is interested ___ learning Spanish.",
+					"answer": "in"
+				},
+				{
+					"prompt": "___ the cold, we swam in the lake.",
+					"answer": "Despite"
+				},
+				{
+					"prompt": "Lake Tahoe is in ___ Sierra Nevada.",
+					"answer": "the"
+				},
+				{
+					"prompt": "«The road will be reopened on Friday.» The ranger said it ___ reopened on Friday.",
+					"answer": "would be"
+				}
+			]
+		},
+		"write": {
+			"title": "My opinion about the bear",
+			"intro": "Lee la opinión de Ben sobre el oso y escribe cinco frases con tu propia opinión sobre un problema de tu barrio.",
+			"model": {
+				"by": "Ben, about the bear",
+				"de": "In my opinion, the town needs a higher fence.\nFirst, it is cheap. Second, it keeps animals out.\nSome people say a fence is not enough, but a closed gate helps too.\nI am against closing the pool, because the bear did not hurt anybody.\nIn the end, a fence and closed trash cans are the best answer.",
+				"en": "En mi opinión, el pueblo necesita una cerca más alta. Primero, es barata. Segundo, mantiene fuera a los animales. Algunos dicen que una cerca no basta, pero una puerta cerrada también ayuda. Estoy en contra de cerrar la piscina, porque el oso no hirió a nadie. Al final, una cerca y botes de basura cerrados son la mejor respuesta."
+			},
+			"task": {
+				"title": "Your opinion",
+				"instruction": "Cinco frases sobre un problema de tu barrio. Termina cada una.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In my opinion,",
+						"after": ""
+					},
+					{
+						"before": "One reason is that",
+						"after": ""
+					},
+					{
+						"before": "Some people say that",
+						"after": ""
+					},
+					{
+						"before": "On the other hand,",
+						"after": ""
+					},
+					{
+						"before": "In the end,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "In my opinion, the street needs more light. One reason is that it is dark at six in winter. Some people say that lights cost too much. On the other hand, a safe street is worth the money. In the end, I am in favor of new lights."
+			},
+			"checklist": [
+				"abre con tu lado (*In my opinion*, *I am for / against*) y cierra con *In the end*",
+				"da al menos una razón y reconoce el otro lado",
+				"*I agree*, no *I am agree*; *against closing*, no *against to close*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo leer una noticia y reconocer la pasiva, lo que dijo alguien, una deducción y lo que habría pasado",
+		"Puedo usar must have y would have para deducir o imaginar lo que pasó",
+		"Puedo dar mi opinión con in my opinion, for, against e in the end",
+		"Puedo comprobar una noticia: la fuente, el nombre y la fecha"
+	]
+}

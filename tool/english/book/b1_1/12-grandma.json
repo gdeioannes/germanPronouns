@@ -1,0 +1,1453 @@
+{
+	"id": "grandma",
+	"long": true,
+	"n": 12,
+	"title": "A life in a letter",
+	"subtitle": "Los pasados en una página y el mapa del if: zero, first, second y wish",
+	"world": "A front porch in Savannah, Georgia",
+	"accent": "blue",
+	"quiz": "en_b1_1_text_grandma",
+	"listenQuiz": "en_b1_1_listen_golf_balls",
+	"speakQuiz": "en_b1_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Porch, family and life words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_text_grandma",
+				"for": "A letter from Grandma",
+				"note": "Completa la carta de la abuela con el tiempo o la palabra que falta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_narrative",
+				"for": "The tenses of a story",
+				"note": "Elige entre el pasado simple, el continuo y el perfecto."
+			},
+			{
+				"quiz": "en_b1_1_would_used_to",
+				"for": "Used to and would",
+				"note": "Elige entre *used to*, *would* y *be used to*."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_second_conditional",
+				"for": "If I had…, I would…",
+				"note": "Completa frases de *if* con *would*."
+			},
+			{
+				"quiz": "en_b1_1_zero_unless",
+				"for": "Zero conditional and unless",
+				"note": "Elige entre *if*, *unless* y *in case*."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_write_story",
+				"for": "Write a story",
+				"note": "Escribe una historia de tu vida y recibe correcciones."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_text_grandma",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases para elegir el tiempo y el *if* correctos."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_wish",
+				"for": "Exercises 4 to 7",
+				"note": "Más frases con *I wish* y *if only*."
+			},
+			{
+				"quiz": "en_b1_1_listen_golf_balls",
+				"for": "The man who collects golf balls",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Repite y cuenta en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_dictation",
+				"for": "Dictation",
+				"note": "Escribe lo que oyes."
+			},
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para un porche, para una familia y para contar una vida. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "On the porch · en el porche",
+				"items": [
+					{
+						"de": "rocking chair",
+						"en": "mecedora",
+						"image": "enb_rocking_chair"
+					},
+					{
+						"de": "lemonade",
+						"en": "limonada",
+						"image": "limonade"
+					},
+					{
+						"de": "photo album",
+						"en": "álbum de fotos",
+						"image": "enb_photo_album"
+					},
+					{
+						"de": "scrapbook",
+						"en": "álbum de recuerdos",
+						"image": "enb_scrapbook"
+					},
+					{
+						"de": "piano",
+						"en": "piano",
+						"image": "klavier"
+					},
+					{
+						"de": "diary",
+						"en": "diario",
+						"image": "enb_diary"
+					},
+					{
+						"de": "envelope",
+						"en": "sobre",
+						"image": "cpd_umschlag"
+					},
+					{
+						"de": "letter",
+						"en": "carta",
+						"image": "cpd_brief"
+					},
+					{
+						"de": "picture frame",
+						"en": "marco de fotos",
+						"image": "enb_picture_frame"
+					},
+					{
+						"de": "porch swing",
+						"en": "columpio de porche",
+						"image": "enb_porch_swing"
+					}
+				]
+			},
+			{
+				"title": "The family · la familia",
+				"items": [
+					{
+						"de": "ancestor",
+						"en": "antepasado",
+						"image": "enb_ancestor"
+					},
+					{
+						"de": "relative",
+						"en": "pariente",
+						"image": "enb_relative"
+					},
+					{
+						"de": "cousin",
+						"en": "primo",
+						"image": "enb_cousin"
+					},
+					{
+						"de": "generation",
+						"en": "generación",
+						"image": "enb_generation"
+					},
+					{
+						"de": "grandchild",
+						"en": "nieto",
+						"pl": "grandchildren",
+						"image": "enb_grandchild"
+					},
+					{
+						"de": "family tree",
+						"en": "árbol genealógico",
+						"image": "enb_family_tree"
+					},
+					{
+						"de": "in-laws",
+						"en": "suegros y familia política",
+						"image": "enb_in_laws"
+					},
+					{
+						"de": "nephew",
+						"en": "sobrino",
+						"image": "enb_nephew"
+					},
+					{
+						"de": "niece",
+						"en": "sobrina",
+						"image": "enb_niece"
+					},
+					{
+						"de": "household",
+						"en": "hogar, casa (las personas)",
+						"image": "enb_household"
+					}
+				]
+			},
+			{
+				"title": "A life · una vida",
+				"items": [
+					{
+						"de": "childhood",
+						"en": "infancia",
+						"image": "kindheit"
+					},
+					{
+						"de": "memory",
+						"en": "recuerdo",
+						"image": "enb_memory"
+					},
+					{
+						"de": "career",
+						"en": "carrera",
+						"image": "enb_career"
+					},
+					{
+						"de": "wedding",
+						"en": "boda",
+						"image": "enb_wedding"
+					},
+					{
+						"de": "graduation",
+						"en": "graduación",
+						"image": "abschluss"
+					},
+					{
+						"de": "retirement",
+						"en": "jubilación",
+						"image": "rente"
+					},
+					{
+						"de": "milestone",
+						"en": "hito",
+						"image": "enb_milestone"
+					},
+					{
+						"de": "tradition",
+						"en": "tradición",
+						"image": "enb_tradition"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "We used to have a horse.",
+				"en": "Antes teníamos un caballo."
+			},
+			{
+				"de": "I got used to the cold.",
+				"en": "Me acostumbré al frío."
+			},
+			{
+				"de": "She was waiting when he called.",
+				"en": "Estaba esperando cuando él llamó."
+			},
+			{
+				"de": "By then, I had met him.",
+				"en": "Para entonces, ya lo había conocido."
+			},
+			{
+				"de": "We have been living here for fifty years.",
+				"en": "Llevamos cincuenta años viviendo aquí."
+			},
+			{
+				"de": "If ice stays in the sun, it melts.",
+				"en": "Si el hielo se queda al sol, se derrite."
+			},
+			{
+				"de": "If it rains tomorrow, we will stay in.",
+				"en": "Si llueve mañana, nos quedaremos adentro."
+			},
+			{
+				"de": "If I had time, I would visit you.",
+				"en": "Si tuviera tiempo, te visitaría."
+			},
+			{
+				"de": "I wish I had more photos.",
+				"en": "Ojalá tuviera más fotos."
+			},
+			{
+				"de": "Unless you hurry, you will miss it.",
+				"en": "A menos que te apures, lo perderás."
+			},
+			{
+				"de": "Take a sweater in case it gets cold.",
+				"en": "Lleva un suéter por si hace frío."
+			},
+			{
+				"de": "Please keep in touch.",
+				"en": "Por favor, mantente en contacto."
+			}
+		],
+		"more": "Life words · palabras para contar una vida"
+	},
+	"opener": {
+		"photo": "b2en31_grandma_opener",
+		"caption": "A green wooden house in Savannah, Georgia, with a small front porch and two front doors.",
+		"questions": [
+			"What color is the house?",
+			"How many chimneys are on the roof?",
+			"Are there leaves on the trees?"
+		],
+		"fact": "Savannah es una ciudad del estado de Georgia, famosa por sus casas antiguas y por sus árboles con musgo colgando de las ramas.",
+		"en": {
+			"caption": "Una casa de madera verde en Savannah, Georgia, con un pequeño porche y dos puertas de entrada.",
+			"questions": [
+				"¿De qué color es la casa?",
+				"¿Cuántas chimeneas hay en el techo?",
+				"¿Los árboles tienen hojas?"
+			]
+		},
+		"labels": [
+			{
+				"de": "blinds",
+				"x": 45,
+				"y": 38,
+				"en": "persianas"
+			},
+			{
+				"de": "shutters",
+				"x": 53,
+				"y": 45,
+				"en": "contraventanas",
+				"image": "enb_shutter"
+			},
+			{
+				"de": "wall lamp",
+				"x": 13,
+				"y": 62,
+				"en": "farol de pared"
+			},
+			{
+				"de": "railing",
+				"x": 7,
+				"y": 77,
+				"en": "barandal",
+				"image": "enb_railing"
+			},
+			{
+				"de": "palm",
+				"x": 30,
+				"y": 83,
+				"en": "palmera"
+			},
+			{
+				"de": "ivy",
+				"x": 88,
+				"y": 65,
+				"en": "hiedra",
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "Grandma Rose reads her letter",
+		"intro": "Tom y Ana visitan a Grandma Rose, la abuela de Tom, en su porche en Savannah. Rose le escribió una carta a Emma, la hermana de Tom, con la historia de su vida. En el diálogo aparecen todos los pasados y varios *if*.",
+		"photos": [
+			{
+				"photo": "b2en31_grandma_read1",
+				"caption": "A wide path under big trees leading to a fountain in a park in Savannah."
+			},
+			{
+				"photo": "b2en31_grandma_read2",
+				"caption": "Old houses with balconies, and trees with long gray moss hanging from the branches."
+			}
+		],
+		"lines": [
+			{
+				"who": "Rose",
+				"de": "Sit down, Ana. Tom, bring the lemonade. If it rains, we'll talk inside."
+			},
+			{
+				"who": "Tom",
+				"de": "Grandma, Ana wants to hear about your life. You wrote a letter to Emma, didn't you?"
+			},
+			{
+				"who": "Rose",
+				"de": "Yes. I've been writing it all week. Read it to her, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "\"I grew up on a farm in Ohio. We used to have a horse called Duke.\""
+			},
+			{
+				"who": "Ana",
+				"de": "Did you like the farm?"
+			},
+			{
+				"who": "Rose",
+				"de": "At first, no. Getting up at five was hard, but I got used to it."
+			},
+			{
+				"who": "Tom",
+				"de": "\"Before I turned eighteen, I had never been outside Ohio. In 1972 I moved to Chicago.\""
+			},
+			{
+				"who": "Rose",
+				"de": "I applied for a job at a hospital, and they hired me the next week."
+			},
+			{
+				"who": "Ana",
+				"de": "And how did you meet your husband?"
+			},
+			{
+				"who": "Rose",
+				"de": "I was waiting for the bus one evening when he spoke to me. He said he would call the next day, and he did!"
+			},
+			{
+				"who": "Tom",
+				"de": "And you have been living in this house for almost fifty years."
+			},
+			{
+				"who": "Ana",
+				"de": "Was it tiring, with three children?"
+			},
+			{
+				"who": "Rose",
+				"de": "Very tiring, but I was never bored. I looked after the children while he worked the night shift."
+			},
+			{
+				"who": "Ana",
+				"de": "If you could go back, what would you do?"
+			},
+			{
+				"who": "Rose",
+				"de": "I would hold my babies again. I wish I had more photos of those days."
+			},
+			{
+				"who": "Tom",
+				"de": "I wish I could stay longer, Grandma."
+			},
+			{
+				"who": "Rose",
+				"de": "Then come back in June. If you come, we'll sit here every evening, unless it rains."
+			},
+			{
+				"who": "Tom",
+				"de": "Can we read the rest of the letter now?"
+			},
+			{
+				"who": "Rose",
+				"de": "Of course. Now drink your lemonade. If you leave it in the sun, it gets warm."
+			}
+		],
+		"en": "Rose: Siéntate, Ana. Tom, trae la limonada. Si llueve, hablaremos adentro. · Tom: Abuela, Ana quiere oír cómo ha sido tu vida. Le escribiste una carta a Emma, ¿verdad? · Rose: Sí. La llevo escribiendo toda la semana. Léesela, Tom. · Tom: «Crecí en una granja de Ohio. Teníamos un caballo que se llamaba Duke.» · Ana: ¿Te gustaba la granja? · Rose: Al principio, no. Levantarme a las cinco era duro, pero me acostumbré. · Tom: «Antes de cumplir dieciocho años, nunca había salido de Ohio. En 1972 me mudé a Chicago.» · Rose: Solicité un puesto en un hospital y me contrataron la semana siguiente. · Ana: ¿Y cómo conociste a tu esposo? · Rose: Una tarde esperaba el autobús cuando él me habló. Dijo que me llamaría al día siguiente, ¡y me llamó! · Tom: Y llevas casi cincuenta años viviendo en esta casa. · Ana: ¿Fue agotador, con tres hijos? · Rose: Muy agotador, pero nunca me aburrí. Cuidaba a los niños mientras él trabajaba el turno de noche. · Ana: Si pudieras volver atrás, ¿qué harías? · Rose: Cargaría de nuevo a mis bebés. Ojalá tuviera más fotos de aquellos días. · Tom: Ojalá pudiera quedarme más tiempo, abuela. · Rose: Entonces vuelve en junio. Si vienes, nos sentaremos aquí cada tarde, a menos que llueva. · Tom: ¿Podemos leer ahora el resto de la carta? · Rose: Claro. Ahora tómate la limonada. Si la dejas al sol, se pone tibia.",
+		"fact": "La carta de Rose cuenta su vida como tú contarás la tuya: de niña, un cambio, el trabajo, la familia y lo que sigue hoy. Cada parte pide un tiempo distinto.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Rose grew up on a farm in",
+						"options": [
+							"Ohio",
+							"Georgia"
+						],
+						"after": ".",
+						"answer": "Ohio"
+					},
+					{
+						"before": "On the farm, they used to have a",
+						"options": [
+							"dog",
+							"horse"
+						],
+						"after": ".",
+						"answer": "horse"
+					},
+					{
+						"before": "Before she was eighteen, Rose had never been",
+						"options": [
+							"outside Ohio",
+							"to a hospital"
+						],
+						"after": ".",
+						"answer": "outside Ohio"
+					},
+					{
+						"before": "Rose met her husband when she was waiting for the",
+						"options": [
+							"bus",
+							"train"
+						],
+						"after": ".",
+						"answer": "bus"
+					},
+					{
+						"before": "Rose has been in the house for almost",
+						"options": [
+							"five years",
+							"fifty years"
+						],
+						"after": ".",
+						"answer": "fifty years"
+					},
+					{
+						"before": "Rose wishes she had more",
+						"options": [
+							"photos",
+							"money"
+						],
+						"after": ".",
+						"answer": "photos"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe el nombre: Rose, Tom o Ana.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: I wish I could stay longer?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: I was never bored?",
+						"answer": "Rose"
+					},
+					{
+						"prompt": "Who says: Was it tiring, with three children?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: Read it to her?",
+						"answer": "Rose"
+					},
+					{
+						"prompt": "Who says: Did you like the farm?",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The pasts on one page",
+			"subheading": "Cinco formas para contar una vida: cada una hace un trabajo",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Cinco formas, cinco trabajos",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "para qué"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**past simple**",
+							"los hechos, uno tras otro",
+							"Rose moved to Chicago."
+						],
+						[
+							"**past continuous**",
+							"lo que estaba pasando",
+							"She was waiting for the bus."
+						],
+						[
+							"**past perfect**",
+							"lo que ya había pasado antes",
+							"She had never left Ohio."
+						],
+						[
+							"**used to**",
+							"antes sí, ahora no",
+							"They used to have a horse."
+						],
+						[
+							"**have been -ing**",
+							"empezó antes y sigue hoy",
+							"She has been living here for years."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "La pregunta decide el tiempo",
+					"rows": [
+						{
+							"a": "What happened?",
+							"b": "moved, met, called"
+						},
+						{
+							"a": "What was going on?",
+							"b": "was waiting, was raining"
+						},
+						{
+							"a": "What had happened before?",
+							"b": "had left, had never seen"
+						},
+						{
+							"a": "What was it like before?",
+							"b": "used to have, used to be"
+						},
+						{
+							"a": "What is still going on?",
+							"b": "have been living, has been working"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Used to y be used to",
+					"text": "**I used to** + verbo = antes sí, ahora no (*I used to smoke*). **I am used to** + -ing = estoy acostumbrado (*I am used to getting up early*). Para un estado, solo *used to*: no se dice *I would live on a farm*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Ana was washing the dishes when she",
+						"options": [
+							"broke",
+							"was breaking"
+						],
+						"after": "a glass.",
+						"answer": "broke"
+					},
+					{
+						"before": "By the time we arrived, they",
+						"options": [
+							"had finished",
+							"finished"
+						],
+						"after": "dinner.",
+						"answer": "had finished"
+					},
+					{
+						"before": "We",
+						"options": [
+							"used to",
+							"are used to"
+						],
+						"after": "live in Texas, but now we live in Ohio.",
+						"answer": "used to"
+					},
+					{
+						"before": "I",
+						"options": [
+							"have been living",
+							"am living"
+						],
+						"after": "in Savannah since 2019.",
+						"answer": "have been living"
+					},
+					{
+						"before": "He opened the door and",
+						"options": [
+							"walked",
+							"was walking"
+						],
+						"after": "in.",
+						"answer": "walked"
+					},
+					{
+						"before": "I had never",
+						"options": [
+							"rode",
+							"ridden"
+						],
+						"after": "a horse before that day.",
+						"answer": "ridden"
+					}
+				]
+			},
+			"fact": "*Used to* se pronuncia «iuste»: la *d* casi no se oye."
+		},
+		{
+			"heading": "The if map: zero, first, second, wish",
+			"subheading": "Cuatro formas de decir «si» y de desear, según lo real que sea",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "El mapa del if",
+					"head": [
+						{
+							"text": "tipo"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**zero**",
+							"if + presente, presente (hechos)",
+							"If you leave ice in the sun, it melts."
+						],
+						[
+							"**first**",
+							"if + presente, will (posible)",
+							"If you come in June, we will sit outside."
+						],
+						[
+							"**second**",
+							"if + pasado, would (imaginario)",
+							"If I had a farm, I would have a horse."
+						],
+						[
+							"**wish**",
+							"wish + pasado (deseo)",
+							"I wish I had more time."
+						]
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Dos palabras más",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**unless**",
+							"a menos que (= if … not)",
+							"Unless it rains, we will sit outside."
+						],
+						[
+							"**in case**",
+							"por si acaso",
+							"Take a sweater in case it gets cold."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Después de if, ni will ni would",
+					"text": "En la parte del *if* no va ni *will* ni *would*: *If I will see him* ✗, **If I see him**; *If I would have time* ✗, **If I had time**. Y *wish* también pide el pasado: **I wish I had**, no *I wish I have*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "If water gets very cold, it",
+						"options": [
+							"would freeze",
+							"freezes"
+						],
+						"after": ".",
+						"answer": "freezes"
+					},
+					{
+						"before": "If the bus is late, we",
+						"options": [
+							"would walk",
+							"will walk"
+						],
+						"after": "to school.",
+						"answer": "will walk"
+					},
+					{
+						"before": "If I",
+						"options": [
+							"have",
+							"had"
+						],
+						"after": "a bigger house, I would invite everyone.",
+						"answer": "had"
+					},
+					{
+						"before": "I wish I",
+						"options": [
+							"had",
+							"have"
+						],
+						"after": "a bigger kitchen.",
+						"answer": "had"
+					},
+					{
+						"before": "",
+						"options": [
+							"Unless",
+							"In case"
+						],
+						"after": "you hurry, you will miss the bus.",
+						"answer": "Unless"
+					},
+					{
+						"before": "Take an umbrella",
+						"options": [
+							"in case",
+							"unless"
+						],
+						"after": "it rains.",
+						"answer": "in case"
+					}
+				]
+			},
+			"fact": "*If I were you* es la forma más común de dar un consejo: «yo en tu lugar»."
+		}
+	],
+	"document": {
+		"photo": "b2en31_grandma_doc",
+		"caption": "A family tree with dates",
+		"intro": "El árbol de la familia de Tom y Emma, dibujado por Emma. Cada persona tiene el año en que nació. *Married* quiere decir «se casaron».",
+		"tall": true,
+		"fact": "Un árbol familiar se lee de arriba hacia abajo: arriba están los abuelos, en medio sus hijos y abajo los nietos.",
+		"tasks": [
+			{
+				"title": "Read the tree",
+				"instruction": "Lee el árbol y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Rose was born in",
+						"after": ".",
+						"answer": "1950"
+					},
+					{
+						"before": "Rose and Frank got married in",
+						"after": ".",
+						"answer": "1973"
+					},
+					{
+						"before": "Paul was born in",
+						"after": ".",
+						"answer": "1977"
+					},
+					{
+						"before": "Emma is Tom's",
+						"after": ".",
+						"answer": "sister"
+					},
+					{
+						"before": "Carol has",
+						"after": "children.",
+						"answer": "two"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice el árbol.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The oldest of Rose's children is",
+						"options": [
+							"Dan",
+							"Carol"
+						],
+						"after": ".",
+						"answer": "Carol"
+					},
+					{
+						"before": "Dan is Tom's",
+						"options": [
+							"cousin",
+							"uncle"
+						],
+						"after": ".",
+						"answer": "uncle"
+					},
+					{
+						"before": "The youngest person in the tree is",
+						"options": [
+							"Tom",
+							"Emma"
+						],
+						"after": ".",
+						"answer": "Emma"
+					},
+					{
+						"before": "Rose is Emma's",
+						"options": [
+							"aunt",
+							"grandmother"
+						],
+						"after": ".",
+						"answer": "grandmother"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "We",
+					"options": [
+						"would have",
+						"used to have"
+					],
+					"after": "a small house near the lake, but we sold it.",
+					"answer": "used to have"
+				},
+				{
+					"before": "She",
+					"options": [
+						"was writing",
+						"wrote"
+					],
+					"after": "a letter when the phone rang.",
+					"answer": "was writing"
+				},
+				{
+					"before": "By the time he reached the door, he",
+					"options": [
+						"had lost",
+						"lost"
+					],
+					"after": "his keys on the bus.",
+					"answer": "had lost"
+				},
+				{
+					"before": "They have lived here",
+					"options": [
+						"since",
+						"for"
+					],
+					"after": "1998.",
+					"answer": "since"
+				},
+				{
+					"before": "If I had a horse, I",
+					"options": [
+						"would call",
+						"will call"
+					],
+					"after": "it Duke.",
+					"answer": "would call"
+				},
+				{
+					"before": "If you press this button, the door",
+					"options": [
+						"opens",
+						"would open"
+					],
+					"after": ".",
+					"answer": "opens"
+				},
+				{
+					"before": "I wish it",
+					"options": [
+						"were",
+						"is"
+					],
+					"after": "summer all year.",
+					"answer": "were"
+				},
+				{
+					"before": "",
+					"options": [
+						"Unless",
+						"In case"
+					],
+					"after": "you take a coat, you will be cold tonight.",
+					"answer": "Unless"
+				}
+			]
+		},
+		{
+			"title": "A story, a habit, a plan",
+			"instruction": "Escribe lo que falta. Usa cada expresión una vez: used to · was waiting · had never · have been · would · unless.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "When I was little, we",
+					"after": "have a dog.",
+					"answer": "used to"
+				},
+				{
+					"before": "I",
+					"after": "for my friend when it started to rain.",
+					"answer": "was waiting"
+				},
+				{
+					"before": "Before that trip, I",
+					"after": "seen the ocean.",
+					"answer": "had never"
+				},
+				{
+					"before": "I",
+					"after": "living in Savannah for two years.",
+					"answer": "have been"
+				},
+				{
+					"before": "If I won the lottery, I",
+					"after": "buy a farm.",
+					"answer": "would"
+				},
+				{
+					"before": "We will have a picnic",
+					"after": "it rains.",
+					"answer": "unless"
+				}
+			]
+		},
+		{
+			"title": "The if map",
+			"instruction": "Une cada principio con su final.",
+			"kind": "match",
+			"left": [
+				"If you leave ice in the sun,",
+				"If it rains tomorrow,",
+				"If I had a million dollars,",
+				"I wish",
+				"Unless you hurry,",
+				"Take a sweater in case"
+			],
+			"right": [
+				"I would buy a farm.",
+				"it gets cold.",
+				"it melts.",
+				"I had more time.",
+				"the grass will be wet.",
+				"you will miss the bus."
+			],
+			"answers": [
+				2,
+				4,
+				0,
+				3,
+				5,
+				1
+			]
+		},
+		{
+			"title": "Say it with if",
+			"instruction": "Escribe la frase con la palabra del paréntesis. Cuando se pida *would* o *could*, úsalo.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I don't have a horse. (I wish)",
+					"answer": "I wish I had a horse."
+				},
+				{
+					"prompt": "We don't have time, so we won't visit the museum. (If … would)",
+					"answer": "If we had time, we would visit the museum."
+				},
+				{
+					"prompt": "Maybe it will rain tomorrow. Then we will stay home. (If)",
+					"answer": "If it rains tomorrow, we will stay home."
+				},
+				{
+					"prompt": "She doesn't live near us, so we can't see her. (If … could)",
+					"answer": "If she lived near us, we could see her."
+				},
+				{
+					"prompt": "Bread gets hard in the fridge. (If you keep)",
+					"answer": "If you keep bread in the fridge, it gets hard."
+				},
+				{
+					"prompt": "Hurry, or you will miss the bus. (Unless)",
+					"answer": "Unless you hurry, you will miss the bus."
+				}
+			]
+		},
+		{
+			"title": "The man who collects golf balls",
+			"instruction": "Escucha la grabación del código. No es en el porche de Rose: es una entrevista con Carl, que recoge pelotas de golf. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Carl and his team clean the balls and ___ them by quality.",
+					"answer": "sort"
+				},
+				{
+					"prompt": "Besides balls, Carl finds sunglasses, keys and a ___.",
+					"answer": "phone"
+				},
+				{
+					"prompt": "Carl says it's cold in ___.",
+					"answer": "winter"
+				},
+				{
+					"prompt": "Carl has no ___ over his shoulder.",
+					"answer": "boss"
+				},
+				{
+					"prompt": "If Carl had a desk job, he would be ___ in a week.",
+					"answer": "bored"
+				},
+				{
+					"prompt": "Carl never dives ___.",
+					"answer": "alone"
+				}
+			]
+		},
+		{
+			"title": "Zero, first or second?",
+			"instruction": "Escribe cada frase en su columna.",
+			"kind": "sort",
+			"columns": [
+				"zero (always true)",
+				"first (possible)",
+				"second (imaginary)"
+			],
+			"words": [
+				"If it snows tomorrow, we will build a snowman.",
+				"If you drop a glass, it breaks.",
+				"If we had a boat, we would sail to Maine.",
+				"If you call me, I will answer.",
+				"If you mix blue and yellow, you get green.",
+				"If I had wings, I would fly to Ohio."
+			],
+			"answers": [
+				1,
+				0,
+				2,
+				1,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "If I will see her, I will tell her.",
+					"answer": "If I see her, I will tell her."
+				},
+				{
+					"prompt": "If I would have a car, I would drive to Ohio.",
+					"answer": "If I had a car, I would drive to Ohio."
+				},
+				{
+					"prompt": "I wish I have a horse.",
+					"answer": "I wish I had a horse."
+				},
+				{
+					"prompt": "When I arrived, my sister has already left.",
+					"answer": "When I arrived, my sister had already left."
+				},
+				{
+					"prompt": "We were used to live in Texas, but now we live in Ohio.",
+					"answer": "We used to live in Texas, but now we live in Ohio."
+				},
+				{
+					"prompt": "Unless you don't hurry, you'll miss the bus.",
+					"answer": "Unless you hurry, you'll miss the bus."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "grow up",
+						"en": "crecer, hacerse adulto",
+						"eg": "I *grew up* in a small town."
+					},
+					{
+						"de": "bring up",
+						"en": "criar",
+						"eg": "She *brought up* three children."
+					},
+					{
+						"de": "get married",
+						"en": "casarse",
+						"eg": "They *got married* in 1973."
+					},
+					{
+						"de": "inherit",
+						"en": "heredar",
+						"eg": "She *inherited* the house from her aunt."
+					},
+					{
+						"de": "remind",
+						"en": "recordarle a alguien",
+						"eg": "This song *reminds* me of my grandma."
+					},
+					{
+						"de": "settle down",
+						"en": "establecerse",
+						"eg": "They *settled down* in Savannah."
+					},
+					{
+						"de": "look back",
+						"en": "mirar atrás",
+						"eg": "When I *look back*, I smile."
+					},
+					{
+						"de": "take care of",
+						"en": "cuidar",
+						"eg": "She *took care of* her sister."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "grateful",
+						"en": "agradecido",
+						"eg": "I am *grateful* for your help."
+					},
+					{
+						"de": "generous",
+						"en": "generoso",
+						"eg": "Rose is *generous*: she always shares her lemonade."
+					},
+					{
+						"de": "lonely",
+						"en": "solo, solitario",
+						"eg": "After the move, she felt *lonely*."
+					},
+					{
+						"de": "stubborn",
+						"en": "terco",
+						"eg": "My grandfather was *stubborn*."
+					},
+					{
+						"de": "wise",
+						"en": "sabio",
+						"eg": "He is old and *wise*."
+					},
+					{
+						"de": "cheerful",
+						"en": "alegre",
+						"eg": "Rose is always *cheerful*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "back then",
+						"en": "en aquel entonces",
+						"eg": "*Back then*, we wrote letters."
+					},
+					{
+						"de": "nowadays",
+						"en": "hoy en día",
+						"eg": "*Nowadays*, everybody has a phone."
+					},
+					{
+						"de": "as a child",
+						"en": "de niño",
+						"eg": "*As a child*, I loved the porch."
+					},
+					{
+						"de": "since then",
+						"en": "desde entonces",
+						"eg": "I have lived here *since then*."
+					},
+					{
+						"de": "all my life",
+						"en": "toda mi vida",
+						"eg": "I have lived here *all my life*."
+					},
+					{
+						"de": "at that time",
+						"en": "en aquel momento",
+						"eg": "*At that time*, I was a student."
+					},
+					{
+						"de": "years later",
+						"en": "años después",
+						"eg": "*Years later*, they met again."
+					},
+					{
+						"de": "by now",
+						"en": "a estas alturas",
+						"eg": "*By now*, you know the story."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta (cambia la forma si hace falta). Usa cada una una vez: grow up · bring up · grateful · back then · nowadays · lonely.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My grandmother",
+					"after": "on a farm in Ohio.",
+					"answer": "grew up"
+				},
+				{
+					"before": "My aunt",
+					"after": "four children on a farm.",
+					"answer": "brought up"
+				},
+				{
+					"before": "We are",
+					"after": "to you for the lovely evening.",
+					"answer": "grateful"
+				},
+				{
+					"before": "",
+					"after": ", a letter took a week to arrive.",
+					"answer": "Back then"
+				},
+				{
+					"before": "",
+					"after": ", most people send texts, not letters.",
+					"answer": "Nowadays"
+				},
+				{
+					"before": "He had no friends in the new city, so he felt",
+					"after": ".",
+					"answer": "lonely"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 11: *for*, *had* + participio, *used to*, *if* + pasado, *must be*, *said that … would*, un phrasal verb y *until*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She has been working here ___ three years. (por)",
+					"answer": "for"
+				},
+				{
+					"prompt": "When we got there, the show ___ already started.",
+					"answer": "had"
+				},
+				{
+					"prompt": "When I was a child, I ___ have a dog. (antes)",
+					"answer": "used to"
+				},
+				{
+					"prompt": "If I ___ more money, I would buy a farm. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "The lights are on, so she ___ be at home. (seguro)",
+					"answer": "must"
+				},
+				{
+					"prompt": "He said that he ___ call me. (iba a)",
+					"answer": "would"
+				},
+				{
+					"prompt": "Ana will give the keys ___ to Tom. (devolver)",
+					"answer": "back"
+				},
+				{
+					"prompt": "We stayed on the porch ___ it got dark. (hasta que)",
+					"answer": "until"
+				}
+			]
+		},
+		"write": {
+			"title": "My life in five lines",
+			"intro": "Lee las cinco líneas de Grandma Rose y escribe cinco frases tuyas con los pasados y el *if* de este capítulo.",
+			"model": {
+				"by": "Grandma Rose, in her letter to Emma",
+				"de": "I grew up on a farm in Ohio.\nWe used to have a horse called Duke.\nIn 1972 I moved to Chicago and got a job at a hospital.\nI have been living in this house for almost fifty years.\nIf I could go back, I would hold my babies again.",
+				"en": "Crecí en una granja de Ohio. Teníamos un caballo que se llamaba Duke. En 1972 me mudé a Chicago y conseguí un trabajo en un hospital. Llevo casi cincuenta años viviendo en esta casa. Si pudiera volver atrás, cargaría otra vez a mis bebés."
+			},
+			"task": {
+				"title": "Your life",
+				"instruction": "Cinco frases tuyas que cuentan tu vida con distintos tiempos.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "When I was little, I used to"
+					},
+					{
+						"before": "Before that day, I had never"
+					},
+					{
+						"before": "One day, I was walking when"
+					},
+					{
+						"before": "I have been"
+					},
+					{
+						"before": "If I could, I would"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "When I was little, I used to collect shells. Before that day, I had never flown. One day, I was walking home when it started to rain. I have been learning English for two years. If I could, I would travel the world."
+			},
+			"checklist": [
+				"cada tiempo con su trabajo: *used to*, *was walking*, *had never*, *have been*",
+				"*if* + presente con *will*; *if* + pasado con *would*: nunca *will* ni *would* después de *if*",
+				"*wish* + pasado: *I wish I had…*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar algo de tu vida y qué deseas que fuera distinto. Usa *If I …, I would …* e *I wish I had…*; para el pasado, *I used to…*."
+	},
+	"listen": {
+		"intro": "Es una entrevista con Carl, un hombre que recoge pelotas de golf del fondo de los estanques. Escúchala entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo contar una vida con *used to*, *was doing*, *had done* y *have been doing*",
+		"Puedo elegir el *if* correcto: zero, first o second",
+		"Puedo expresar un deseo con *I wish I had…*",
+		"Puedo leer un árbol familiar con fechas"
+	]
+}

@@ -1,0 +1,1469 @@
+{
+	"id": "library",
+	"long": true,
+	"n": 9,
+	"title": "Try asking at the library",
+	"subtitle": "Remember, stop y try con -ing o to; phrasal verbs: pick it up, look after",
+	"world": "A public library in Sacramento, California",
+	"accent": "terracotta",
+	"quiz": "en_b1_1_verb_patterns",
+	"listenQuiz": "en_b1_1_listen_first_day",
+	"speakQuiz": "en_b1_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "Tools, library and rules",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b1_1_read_library",
+				"for": "The library that lends things",
+				"note": "Lee cómo una biblioteca presta herramientas y contesta preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b1_1_verb_patterns",
+				"for": "Remember, stop, try",
+				"note": "Elige entre *to* y *-ing* según el significado."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b1_1_phrasal",
+				"for": "Pick it up, look after",
+				"note": "Elige la partícula y coloca el pronombre en su sitio."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b1_1_listen_first_day",
+				"for": "A first day at work",
+				"note": "Escucha a Dana y a Leo, que empieza en un trabajo nuevo, y contesta."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b1_1_verb_patterns",
+				"for": "Exercises 1 to 3",
+				"note": "Más frases con *remember*, *stop* y *try*."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b1_1_phrasal",
+				"for": "Exercises 4 to 7",
+				"note": "Más phrasal verbs con nombre y con pronombre."
+			},
+			{
+				"quiz": "en_b1_1_listen_first_day",
+				"for": "A first day at work",
+				"note": "Escucha una vez entera y contesta."
+			},
+			{
+				"quiz": "en_b1_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y habla en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b1_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras del nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Palabras para una biblioteca que presta cosas: herramientas, muebles y reglas. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "Things to borrow · cosas que se prestan",
+				"items": [
+					{
+						"de": "stepladder",
+						"en": "escalera de tijera",
+						"image": "leiter"
+					},
+					{
+						"de": "drill",
+						"en": "taladro",
+						"image": "bohrmaschine"
+					},
+					{
+						"de": "hammer",
+						"en": "martillo",
+						"image": "cpd_hammer"
+					},
+					{
+						"de": "screwdriver",
+						"en": "destornillador",
+						"image": "schraubenzieher"
+					},
+					{
+						"de": "toolbox",
+						"en": "caja de herramientas",
+						"image": "werkzeugkasten"
+					},
+					{
+						"de": "flashlight",
+						"en": "linterna",
+						"image": "taschenlampe"
+					},
+					{
+						"de": "guitar",
+						"en": "guitarra",
+						"image": "gitarre"
+					},
+					{
+						"de": "sewing machine",
+						"en": "máquina de coser",
+						"image": "cpd_naehmaschine"
+					},
+					{
+						"de": "cake pan",
+						"en": "molde para pasteles",
+						"image": "enb_cake_pan"
+					},
+					{
+						"de": "board game",
+						"en": "juego de mesa",
+						"image": "enb_board_game"
+					}
+				]
+			},
+			{
+				"title": "In the library · en la biblioteca",
+				"items": [
+					{
+						"de": "bookshelf",
+						"en": "librero, estantería",
+						"image": "buecherregal"
+					},
+					{
+						"de": "checkout desk",
+						"en": "mostrador de préstamos",
+						"image": "enb_checkout_desk"
+					},
+					{
+						"de": "computer",
+						"en": "computadora",
+						"image": "computer"
+					},
+					{
+						"de": "librarian",
+						"en": "bibliotecario",
+						"image": "enb_librarian"
+					},
+					{
+						"de": "entrance",
+						"en": "entrada",
+						"image": "enb_entrance"
+					},
+					{
+						"de": "book club",
+						"en": "club de lectura",
+						"image": "enb_book_club"
+					},
+					{
+						"de": "sign-up sheet",
+						"en": "hoja de inscripción",
+						"image": "enb_sign_up_list"
+					},
+					{
+						"de": "guest book",
+						"en": "libro de visitas",
+						"image": "gaestebuch"
+					},
+					{
+						"de": "library card",
+						"en": "tarjeta de la biblioteca",
+						"image": "enb_library_card"
+					},
+					{
+						"de": "waiting list",
+						"en": "lista de espera",
+						"image": "enb_waiting_list"
+					}
+				]
+			},
+			{
+				"title": "Rules and ideas · reglas e ideas",
+				"items": [
+					{
+						"de": "member",
+						"en": "socio, miembro",
+						"image": "enb_member"
+					},
+					{
+						"de": "volunteer",
+						"en": "voluntario",
+						"image": "enb_volunteer"
+					},
+					{
+						"de": "late fee",
+						"en": "multa por retraso",
+						"image": "enb_late_fee"
+					},
+					{
+						"de": "borrower",
+						"en": "quien pide prestado",
+						"image": "enb_borrower"
+					},
+					{
+						"de": "due date",
+						"en": "fecha de entrega",
+						"image": "enb_due_date"
+					},
+					{
+						"de": "safety lesson",
+						"en": "clase de seguridad"
+					},
+					{
+						"de": "advice",
+						"en": "consejo"
+					},
+					{
+						"de": "savings",
+						"en": "ahorros",
+						"image": "sparschwein"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Remember to bring your card.",
+				"en": "Acuérdate de traer tu tarjeta."
+			},
+			{
+				"de": "I remember meeting the librarian.",
+				"en": "Recuerdo haber conocido al bibliotecario."
+			},
+			{
+				"de": "Don't forget to return it on time.",
+				"en": "No olvides devolverlo a tiempo."
+			},
+			{
+				"de": "He stopped to ask for help.",
+				"en": "Se paró a pedir ayuda."
+			},
+			{
+				"de": "She stopped talking and listened.",
+				"en": "Dejó de hablar y escuchó."
+			},
+			{
+				"de": "Try asking a neighbor.",
+				"en": "Prueba a preguntarle a un vecino."
+			},
+			{
+				"de": "I tried to call, but nobody answered.",
+				"en": "Intenté llamar, pero nadie contestó."
+			},
+			{
+				"de": "Please give it back on Friday.",
+				"en": "Por favor, devuélvelo el viernes."
+			},
+			{
+				"de": "I'll look after your plant.",
+				"en": "Cuidaré tu planta."
+			},
+			{
+				"de": "We ran out of tape.",
+				"en": "Se nos acabó la cinta."
+			},
+			{
+				"de": "Fill it out and sign it.",
+				"en": "Llénalo y fírmalo."
+			},
+			{
+				"de": "Check it out at the desk.",
+				"en": "Pídelo prestado en el mostrador."
+			}
+		],
+		"more": "Borrowing words · palabras para pedir prestado"
+	},
+	"opener": {
+		"photo": "b2en31_library_opener",
+		"caption": "The central library in Sacramento, California: a tall arched window above the doors, with trees and cars in front.",
+		"questions": [
+			"What color is the car on the left?",
+			"Is the window above the doors big or small?",
+			"Are there trees in front of the building?"
+		],
+		"fact": "Sacramento es la capital del estado de California. La biblioteca central está en el centro de la ciudad, entre árboles y edificios altos.",
+		"en": {
+			"caption": "La biblioteca central de Sacramento, California: una ventana alta en arco sobre las puertas, con árboles y carros delante.",
+			"questions": [
+				"¿De qué color es el carro de la izquierda?",
+				"¿La ventana sobre las puertas es grande o pequeña?",
+				"¿Hay árboles delante del edificio?"
+			]
+		},
+		"labels": [
+			{
+				"de": "window",
+				"x": 12,
+				"y": 32,
+				"en": "ventana",
+				"image": "fenster"
+			},
+			{
+				"de": "door",
+				"x": 8,
+				"y": 88,
+				"en": "puerta",
+				"image": "tuer"
+			},
+			{
+				"de": "tree",
+				"x": 60,
+				"y": 55,
+				"en": "árbol",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "streetlight",
+				"x": 50,
+				"y": 76,
+				"en": "farola"
+			},
+			{
+				"de": "sign",
+				"x": 24,
+				"y": 89,
+				"en": "letrero",
+				"image": "bk_schild"
+			},
+			{
+				"de": "car",
+				"x": 80,
+				"y": 92,
+				"en": "carro",
+				"image": "auto"
+			}
+		]
+	},
+	"reading": {
+		"title": "A cake pan for Ms. Grant",
+		"intro": "Tom quiere hornear un pastel para el cumpleaños de Ms. Grant, pero no tiene molde. Ana le da una idea. Fíjate en cuándo después de *remember*, *stop* y *try* va *to* y cuándo va *-ing*.",
+		"photos": [
+			{
+				"photo": "b2en31_library_read1",
+				"caption": "The old entrance of the library, with two stone columns and a lamp on each side."
+			},
+			{
+				"photo": "b2en31_library_read2",
+				"caption": "Inside a public library: shelves of books, a computer and a long desk with lights."
+			}
+		],
+		"lines": [
+			{
+				"who": "Tom",
+				"de": "I need a cake pan for Ms. Grant's birthday. But I can't buy one for just one cake."
+			},
+			{
+				"who": "Ana",
+				"de": "Try asking at the library."
+			},
+			{
+				"who": "Tom",
+				"de": "At the library? Do they lend cake pans?"
+			},
+			{
+				"who": "Ana",
+				"de": "Yes, it's called a library of things. Remember to bring your card."
+			},
+			{
+				"who": "Tom",
+				"de": "Oh no. I forgot to bring my card."
+			},
+			{
+				"who": "Ms. Reyes",
+				"de": "No problem. Fill out this form, and I'll make you a new one."
+			},
+			{
+				"who": "Tom",
+				"de": "Thank you. Do you have a drill? I want to hang a shelf."
+			},
+			{
+				"who": "Ms. Reyes",
+				"de": "Yes, but first you have to watch a short safety lesson. Please stop talking for ten minutes."
+			},
+			{
+				"who": "Tom",
+				"de": "I'll try to be quiet."
+			},
+			{
+				"who": "Ana",
+				"de": "Last month he tried hanging a shelf with tape."
+			},
+			{
+				"who": "Tom",
+				"de": "And it fell on my head."
+			},
+			{
+				"who": "Ms. Reyes",
+				"de": "Here is the cake pan. Look after it, and give it back next Friday. If you break it, you may pay a small fee."
+			},
+			{
+				"who": "Tom",
+				"de": "Don't worry. I'll pick up the drill after the lesson, and I'll bring it back on Monday."
+			},
+			{
+				"who": "Ana",
+				"de": "Look. You stopped to talk to that man with the stepladder."
+			},
+			{
+				"who": "Tom",
+				"de": "He's going to show me how to hang a shelf."
+			},
+			{
+				"who": "Ana",
+				"de": "You came for a cake pan, and you leave with advice."
+			},
+			{
+				"who": "Tom",
+				"de": "That's the best part. But we ran out of eggs this morning. I remember buying some yesterday, so where are they?"
+			},
+			{
+				"who": "Ana",
+				"de": "Try looking in your backpack."
+			},
+			{
+				"who": "Tom",
+				"de": "Found them! They're in my backpack."
+			}
+		],
+		"en": "Tom: Necesito un molde para el pastel del cumpleaños de Ms. Grant. Pero no puedo comprar uno solo para un pastel. · Ana: Prueba a preguntar en la biblioteca. · Tom: ¿En la biblioteca? ¿Prestan moldes? · Ana: Sí, se llama biblioteca de cosas. Acuérdate de llevar tu tarjeta. · Tom: Ay, no. Olvidé traer mi tarjeta. · Ms. Reyes: No hay problema. Llena este formulario y te hago una nueva. · Tom: Gracias. ¿Tienen un taladro? Quiero colgar un estante. · Ms. Reyes: Sí, pero primero tienes que ver una clase corta de seguridad. Por favor, deja de hablar diez minutos. · Tom: Voy a intentar quedarme callado. · Ana: El mes pasado intentó colgar un estante con cinta. · Tom: Y se me cayó en la cabeza. · Ms. Reyes: Aquí está el molde. Cuídalo y devuélvelo el próximo viernes. Si lo rompes, quizá pagues una multa pequeña. · Tom: No se preocupe. Recojo el taladro después de la clase y lo traigo de vuelta el lunes. · Ana: Mira. Te paraste a hablar con ese señor de la escalera de tijera. · Tom: ¡Es un vecino! Me va a enseñar a colgar un estante. · Ana: Viniste por un molde y te vas con un consejo. · Tom: Esa es la mejor parte. Pero esta mañana se nos acabaron los huevos. Recuerdo haber comprado unos ayer, ¿dónde están? · Ana: Prueba a mirar en tu mochila. · Tom: ¡Los encontré! Están en mi mochila.",
+		"fact": "Una biblioteca de cosas funciona como una de libros: enseñas tu tarjeta, te llevas la herramienta y la devuelves a tiempo. Para algunas herramientas hay que ver antes una clase corta de seguridad.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Tom needs a cake pan for a",
+						"options": [
+							"wedding",
+							"birthday"
+						],
+						"after": ".",
+						"answer": "birthday"
+					},
+					{
+						"before": "Tom forgot to bring his",
+						"options": [
+							"library card",
+							"backpack"
+						],
+						"after": ".",
+						"answer": "library card"
+					},
+					{
+						"before": "Before he takes the drill, Tom has to watch a",
+						"options": [
+							"safety lesson",
+							"cooking class"
+						],
+						"after": ".",
+						"answer": "safety lesson"
+					},
+					{
+						"before": "Last month, Tom tried hanging a shelf with",
+						"options": [
+							"tape",
+							"a drill"
+						],
+						"after": ".",
+						"answer": "tape"
+					},
+					{
+						"before": "Tom stopped to talk to a",
+						"options": [
+							"librarian",
+							"neighbor"
+						],
+						"after": ".",
+						"answer": "neighbor"
+					},
+					{
+						"before": "The eggs were in Tom's",
+						"options": [
+							"backpack",
+							"coat"
+						],
+						"after": ".",
+						"answer": "backpack"
+					}
+				]
+			},
+			{
+				"title": "Who says it?",
+				"instruction": "Escribe el nombre: Ana, Tom o Ms. Reyes.",
+				"kind": "write",
+				"cols": 1,
+				"notGerman": true,
+				"items": [
+					{
+						"prompt": "Who says: Try asking at the library?",
+						"answer": "Ana"
+					},
+					{
+						"prompt": "Who says: I forgot to bring my card?",
+						"answer": "Tom"
+					},
+					{
+						"prompt": "Who says: Look after it?",
+						"answer": "Ms. Reyes"
+					},
+					{
+						"prompt": "Who says: He is a neighbor?",
+						"answer": "Tom"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Remember, stop, try: -ing or to?",
+			"subheading": "Cinco verbos aceptan los dos, pero el significado cambia",
+			"blocks": [
+				{
+					"kind": "pairs",
+					"title": "To mira adelante, -ing mira atrás",
+					"rows": [
+						{
+							"a": "remember to buy eggs (acordarse de comprar)",
+							"b": "remember buying eggs (recordar haber comprado)"
+						},
+						{
+							"a": "forget to pay (olvidar pagar)",
+							"b": "forget paying (olvidar haber pagado)"
+						},
+						{
+							"a": "stop to rest (pararse a descansar)",
+							"b": "stop working (dejar de trabajar)"
+						},
+						{
+							"a": "try to be quiet (intentar, esforzarse)",
+							"b": "try adding salt (probar a añadir)"
+						}
+					],
+					"note": "Con *to* hablas de una tarea o de un objetivo. Con *-ing* hablas de algo ya vivido, de lo que dejas o de un experimento."
+				},
+				{
+					"kind": "slots",
+					"title": "Stop: dos significados",
+					"head": [
+						"quién",
+						"stop",
+						"qué viene después"
+					],
+					"hot": [
+						1,
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The kids"
+								},
+								{
+									"de": "stopped"
+								},
+								{
+									"de": "playing."
+								}
+							],
+							"en": "Los niños dejaron de jugar."
+						},
+						{
+							"cells": [
+								{
+									"de": "The kids"
+								},
+								{
+									"de": "stopped"
+								},
+								{
+									"de": "to play."
+								}
+							],
+							"en": "Los niños se pararon para jugar."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Acordarse: dos casos",
+					"text": "En español «me acuerdo de» sirve para todo. En inglés **remember to** mira al futuro (*Remember to call me*) y **remember -ing** mira al pasado (*I remember calling you*). Con *try*, *to* es un esfuerzo que quizá falle (*I tried to swim across, but it was too far*) y *-ing* es probar una cosa (*Try swimming at night*)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Remember",
+						"options": [
+							"buying",
+							"to buy"
+						],
+						"after": "eggs when you go to the store.",
+						"answer": "to buy"
+					},
+					{
+						"before": "I remember",
+						"options": [
+							"to hear",
+							"hearing"
+						],
+						"after": "this song when I was a child.",
+						"answer": "hearing"
+					},
+					{
+						"before": "My phone was dying, so I stopped",
+						"options": [
+							"buying",
+							"to buy"
+						],
+						"after": "a charger.",
+						"answer": "to buy"
+					},
+					{
+						"before": "She stopped",
+						"options": [
+							"to drink",
+							"drinking"
+						],
+						"after": "coffee because it kept her awake.",
+						"answer": "drinking"
+					},
+					{
+						"before": "Your cough is bad. Try",
+						"options": [
+							"to add",
+							"adding"
+						],
+						"after": "honey to your tea. It sometimes helps.",
+						"answer": "adding"
+					},
+					{
+						"before": "He forgot",
+						"options": [
+							"to close",
+							"closing"
+						],
+						"after": "the door, so the cat got out.",
+						"answer": "to close"
+					}
+				]
+			},
+			"fact": "En *stop to eat*, el *to* es muy débil: suena casi «tu». Lo que se oye fuerte es el verbo: *stop to EAT*."
+		},
+		{
+			"heading": "Phrasal verbs: pick it up, look after",
+			"subheading": "Un verbo y una partícula; con un pronombre, el orden cambia",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Separables: el pronombre va en medio",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "con un nombre"
+						},
+						{
+							"text": "con un pronombre"
+						}
+					],
+					"rows": [
+						[
+							"**check out**",
+							"sacar prestado",
+							"check out the drill",
+							"check it out"
+						],
+						[
+							"**give back**",
+							"devolver",
+							"give the pan back",
+							"give it back"
+						],
+						[
+							"**fill out**",
+							"llenar (un formulario)",
+							"fill out the form",
+							"fill it out"
+						],
+						[
+							"**put away**",
+							"guardar",
+							"put the tools away",
+							"put them away"
+						],
+						[
+							"**throw away**",
+							"tirar a la basura",
+							"throw the boxes away",
+							"throw them away"
+						]
+					],
+					"note": "Con un nombre hay dos órdenes posibles. Con *it* o *them* solo uno: el pronombre va entre las dos partes."
+				},
+				{
+					"kind": "table",
+					"title": "Inseparables: el objeto va detrás",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**look for**",
+							"buscar",
+							"I look for my card."
+						],
+						[
+							"**look after**",
+							"cuidar",
+							"Ana looks after her plants."
+						],
+						[
+							"**come across**",
+							"encontrarse con (por casualidad)",
+							"We came across a rabbit."
+						],
+						[
+							"**run out of**",
+							"quedarse sin",
+							"We ran out of tape."
+						],
+						[
+							"**sign up for**",
+							"inscribirse en",
+							"He signed up for a class."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Nunca *pick up it*",
+					"text": "En español el objeto va siempre detrás («recógelo»). En inglés, con un pronombre y un verbo separable, se parte: **pick it up**, no *pick up it*. Y los inseparables no se parten nunca: **look after her**, no *look her after*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Here is the form. Please fill",
+						"options": [
+							"out it",
+							"it out"
+						],
+						"after": "and sign it.",
+						"answer": "it out"
+					},
+					{
+						"before": "The drill is due Friday. I will give",
+						"options": [
+							"it back",
+							"back it"
+						],
+						"after": "on time.",
+						"answer": "it back"
+					},
+					{
+						"before": "My sister is sick, so I look",
+						"options": [
+							"after her",
+							"her after"
+						],
+						"after": ".",
+						"answer": "after her"
+					},
+					{
+						"before": "We need tape. We ran",
+						"options": [
+							"out of",
+							"out"
+						],
+						"after": "it yesterday.",
+						"answer": "out of"
+					},
+					{
+						"before": "The books are on the floor. Please put",
+						"options": [
+							"away them",
+							"them away"
+						],
+						"after": ".",
+						"answer": "them away"
+					},
+					{
+						"before": "I lost my keys. Then I came",
+						"options": [
+							"them across",
+							"across them"
+						],
+						"after": "in my coat pocket.",
+						"answer": "across them"
+					}
+				]
+			},
+			"fact": "Con un phrasal verb separable, la partícula suena más fuerte que el pronombre: *pick it UP*."
+		}
+	],
+	"document": {
+		"photo": "b2en31_library_doc",
+		"caption": "A borrowing slip from a library of things",
+		"intro": "Un comprobante de préstamo con dos cosas: un molde y un taladro. *Due* es «fecha límite de entrega»; *renew* es «renovar».",
+		"tall": true,
+		"fact": "En una biblioteca de cosas el préstamo suele ser corto y, si te pasas del día, hay una multa pequeña por cada día de retraso. Pregunta siempre cuántas veces puedes renovar.",
+		"tasks": [
+			{
+				"title": "Read the slip",
+				"instruction": "Lee el comprobante y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The borrower is",
+						"after": ".",
+						"answer": "Tom Baker"
+					},
+					{
+						"before": "The cake pan is due back on May",
+						"after": ".",
+						"answer": "16"
+					},
+					{
+						"before": "The drill is due back on May",
+						"after": ".",
+						"answer": "12"
+					},
+					{
+						"before": "The late fee for the drill is $",
+						"after": "a day.",
+						"answer": "2"
+					},
+					{
+						"before": "You can renew by phone at",
+						"after": ".",
+						"answer": "555-0142"
+					}
+				]
+			},
+			{
+				"title": "What does it say?",
+				"instruction": "Rodea lo que dice el comprobante.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The drill needs",
+						"options": [
+							"a new card",
+							"a safety lesson"
+						],
+						"after": "first.",
+						"answer": "a safety lesson"
+					},
+					{
+						"before": "You can renew",
+						"options": [
+							"one time",
+							"three times"
+						],
+						"after": ".",
+						"answer": "one time"
+					},
+					{
+						"before": "If you break something, you may pay",
+						"options": [
+							"a small fee",
+							"nothing"
+						],
+						"after": ".",
+						"answer": "a small fee"
+					},
+					{
+						"before": "The safety lesson is for the",
+						"options": [
+							"cake pan",
+							"drill"
+						],
+						"after": ".",
+						"answer": "drill"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Remember, stop, try",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "Please remember",
+					"options": [
+						"turning off",
+						"to turn off"
+					],
+					"after": "the lights when you leave.",
+					"answer": "to turn off"
+				},
+				{
+					"before": "I'll never forget",
+					"options": [
+						"to see",
+						"seeing"
+					],
+					"after": "snow for the first time.",
+					"answer": "seeing"
+				},
+				{
+					"before": "We were thirsty, so we stopped",
+					"options": [
+						"drinking",
+						"to drink"
+					],
+					"after": "something cold.",
+					"answer": "to drink"
+				},
+				{
+					"before": "He has stopped",
+					"options": [
+						"eating",
+						"to eat"
+					],
+					"after": "meat. Now he is a vegetarian.",
+					"answer": "eating"
+				},
+				{
+					"before": "Try",
+					"options": [
+						"typing",
+						"to type"
+					],
+					"after": "your name in the search box. Maybe it will work.",
+					"answer": "typing"
+				},
+				{
+					"before": "Did you remember",
+					"options": [
+						"to return",
+						"returning"
+					],
+					"after": "the cake pan? It is due today.",
+					"answer": "to return"
+				},
+				{
+					"before": "I don't remember",
+					"options": [
+						"putting",
+						"to put"
+					],
+					"after": "the key on the table.",
+					"answer": "putting"
+				},
+				{
+					"before": "I'm trying",
+					"options": [
+						"finding",
+						"to find"
+					],
+					"after": "a job, but nobody calls me back.",
+					"answer": "to find"
+				}
+			]
+		},
+		{
+			"title": "The right form",
+			"instruction": "Escribe el verbo del paréntesis con *to* o con *-ing*, según el sentido de la frase.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Remember",
+					"after": "Ms. Grant before you go. (call)",
+					"answer": "to call"
+				},
+				{
+					"before": "I remember",
+					"after": "her for the first time in a library. (meet)",
+					"answer": "meeting"
+				},
+				{
+					"before": "He was tired, so he stopped",
+					"after": "on a bench. (rest)",
+					"answer": "to rest"
+				},
+				{
+					"before": "It rained, so the kids stopped",
+					"after": "outside. (play)",
+					"answer": "playing"
+				},
+				{
+					"before": "She tried hard",
+					"after": "the door, but it was locked. (open)",
+					"answer": "to open"
+				},
+				{
+					"before": "I forgot",
+					"after": "the form, so I could not borrow the drill. (sign)",
+					"answer": "to sign"
+				},
+				{
+					"before": "Don't forget",
+					"after": "your card tomorrow. (bring)",
+					"answer": "to bring"
+				},
+				{
+					"before": "I'll never forget",
+					"after": "my first library card. (get)",
+					"answer": "getting"
+				}
+			]
+		},
+		{
+			"title": "What does it mean?",
+			"instruction": "Une cada phrasal verb con su significado.",
+			"kind": "match",
+			"left": [
+				"check out",
+				"give back",
+				"throw away",
+				"sign up for",
+				"look for",
+				"run out of"
+			],
+			"right": [
+				"inscribirse en",
+				"sacar prestado",
+				"quedarse sin",
+				"tirar a la basura",
+				"buscar",
+				"devolver"
+			],
+			"answers": [
+				1,
+				5,
+				3,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "Use a pronoun",
+			"instruction": "Escribe la frase otra vez con *it* o *them* en lugar del nombre.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "Give back the pan.",
+					"answer": "Give it back."
+				},
+				{
+					"prompt": "Throw away the old boxes.",
+					"answer": "Throw them away."
+				},
+				{
+					"prompt": "Fill out the form.",
+					"answer": "Fill it out."
+				},
+				{
+					"prompt": "Put away the tools.",
+					"answer": "Put them away."
+				},
+				{
+					"prompt": "Check out the guitar.",
+					"answer": "Check it out."
+				},
+				{
+					"prompt": "Pick up the keys.",
+					"answer": "Pick them up."
+				}
+			]
+		},
+		{
+			"title": "A first day at work",
+			"instruction": "Escucha la grabación del código. No es en una biblioteca: es el primer día de Leo en un trabajo nuevo, y habla con Dana. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Dana says: Let me show you ___.",
+					"answer": "around"
+				},
+				{
+					"prompt": "There is hardly any ___ on Fridays.",
+					"answer": "milk"
+				},
+				{
+					"prompt": "Leo has to fill ___ forms for payroll.",
+					"answer": "out"
+				},
+				{
+					"prompt": "Leo ___ his last job in March.",
+					"answer": "quit"
+				},
+				{
+					"prompt": "Dana: The password is on the note. Please ___ it today.",
+					"answer": "change"
+				},
+				{
+					"prompt": "Leo's desk is next to ___.",
+					"answer": "Dana"
+				}
+			]
+		},
+		{
+			"title": "Separable or inseparable?",
+			"instruction": "Escribe cada phrasal verb en su columna.",
+			"kind": "sort",
+			"columns": [
+				"separable (it goes in the middle)",
+				"inseparable (it goes after)"
+			],
+			"words": [
+				"give back",
+				"look for",
+				"fill out",
+				"put away",
+				"run out of",
+				"look after"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				0,
+				1,
+				1
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Hay un error en cada frase. Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "I forgot bringing my card.",
+					"answer": "I forgot to bring my card."
+				},
+				{
+					"prompt": "Please pick up it.",
+					"answer": "Please pick it up."
+				},
+				{
+					"prompt": "We ran out tape.",
+					"answer": "We ran out of tape."
+				},
+				{
+					"prompt": "I'm looking after my keys, but I can't find them.",
+					"answer": "I'm looking for my keys, but I can't find them."
+				},
+				{
+					"prompt": "I remember to lock the door last night.",
+					"answer": "I remember locking the door last night."
+				},
+				{
+					"prompt": "Remember buy eggs.",
+					"answer": "Remember to buy eggs."
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Verbs · verbos",
+				"items": [
+					{
+						"de": "borrow",
+						"en": "pedir prestado",
+						"eg": "Can I *borrow* your ladder?"
+					},
+					{
+						"de": "lend",
+						"en": "prestar",
+						"eg": "The library *lends* tools."
+					},
+					{
+						"de": "renew",
+						"en": "renovar",
+						"eg": "You can *renew* the book once."
+					},
+					{
+						"de": "deposit",
+						"en": "depósito, fianza",
+						"eg": "You pay a *deposit* for the sewing machine."
+					},
+					{
+						"de": "sign up",
+						"en": "inscribirse",
+						"eg": "Please *sign up* at the desk."
+					},
+					{
+						"de": "replace",
+						"en": "reemplazar",
+						"eg": "If you lose it, you must *replace* it."
+					},
+					{
+						"de": "damage",
+						"en": "dañar",
+						"eg": "Do not *damage* the guitar."
+					},
+					{
+						"de": "share",
+						"en": "compartir",
+						"eg": "Neighbors *share* tools here."
+					}
+				]
+			},
+			{
+				"title": "Describing · cómo es",
+				"items": [
+					{
+						"de": "handy",
+						"en": "práctico",
+						"eg": "A toolbox is very *handy*."
+					},
+					{
+						"de": "useful",
+						"en": "útil",
+						"eg": "The advice was *useful*."
+					},
+					{
+						"de": "available",
+						"en": "disponible",
+						"eg": "The drill is not *available* today."
+					},
+					{
+						"de": "overdue",
+						"en": "atrasado, vencido",
+						"eg": "My book is *overdue*."
+					},
+					{
+						"de": "reliable",
+						"en": "confiable",
+						"eg": "This ladder is *reliable*."
+					},
+					{
+						"de": "spare",
+						"en": "de repuesto",
+						"eg": "I have a *spare* key."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "at least",
+						"en": "al menos",
+						"eg": "Wait *at least* ten minutes."
+					},
+					{
+						"de": "instead of",
+						"en": "en lugar de",
+						"eg": "Borrow it *instead of* buying it."
+					},
+					{
+						"de": "in advance",
+						"en": "con anticipación",
+						"eg": "Sign up *in advance*."
+					},
+					{
+						"de": "for free",
+						"en": "gratis",
+						"eg": "Members borrow *for free*."
+					},
+					{
+						"de": "except",
+						"en": "excepto",
+						"eg": "Everything is here *except* the saw."
+					},
+					{
+						"de": "whenever",
+						"en": "cuando quieras",
+						"eg": "Come *whenever* you like."
+					},
+					{
+						"de": "otherwise",
+						"en": "si no, de lo contrario",
+						"eg": "Be on time. *Otherwise* you pay a fee."
+					},
+					{
+						"de": "per week",
+						"en": "por semana",
+						"eg": "The fee is two dollars *per week*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: borrow · lend · renew · sign up · handy · at least.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Can I",
+					"after": "your guitar tonight?",
+					"answer": "borrow"
+				},
+				{
+					"before": "I can",
+					"after": "you my drill, but please give it back.",
+					"answer": "lend"
+				},
+				{
+					"before": "You can",
+					"after": "the book for two more weeks.",
+					"answer": "renew"
+				},
+				{
+					"before": "Please",
+					"after": "for the class at the front desk.",
+					"answer": "sign up"
+				},
+				{
+					"before": "A flashlight is very",
+					"after": "when the lights go out.",
+					"answer": "handy"
+				},
+				{
+					"before": "You must be",
+					"after": "eighteen to get a card.",
+					"answer": "at least"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 8: *for*, *had* + participio, *if* + pasado, *must be*, *said that*, *hardly any*, *as … as* y *boring*.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "She has been waiting ___ two hours. (por)",
+					"answer": "for"
+				},
+				{
+					"prompt": "When we got to the station, the train ___ already left.",
+					"answer": "had"
+				},
+				{
+					"prompt": "If I ___ more space, I would buy a bigger table. (have)",
+					"answer": "had"
+				},
+				{
+					"prompt": "It ___ be Ana's coat. It has her name inside. (seguro)",
+					"answer": "must"
+				},
+				{
+					"prompt": "He said that he ___ tired. (estaba)",
+					"answer": "was"
+				},
+				{
+					"prompt": "There is ___ any coffee left. (casi nada)",
+					"answer": "hardly"
+				},
+				{
+					"prompt": "This drill is ___ heavy as that one. (igual de)",
+					"answer": "as"
+				},
+				{
+					"prompt": "The video was very ___. (aburrido)",
+					"answer": "boring"
+				}
+			]
+		},
+		"write": {
+			"title": "A thank-you note",
+			"intro": "Lee la nota de Tom a la biblioteca y escribe cinco frases tuyas sobre algo que olvidaste, intentaste o recuerdas, con *to* o *-ing*.",
+			"model": {
+				"by": "Tom, in a note to the library",
+				"de": "Thank you for the cake pan!\nI forgot to bring my card, but you made me a new one.\nI stopped to talk to a neighbor, and I learned a lot.\nI tried hanging a shelf with tape, and it fell on my head.\nI will look after the drill and give it back on time.",
+				"en": "¡Gracias por el molde! Olvidé traer mi tarjeta, pero me hicieron una nueva. Me paré a hablar con un vecino y aprendí mucho. Intenté colgar un estante con cinta y se me cayó en la cabeza. Cuidaré el taladro y lo devolveré a tiempo."
+			},
+			"task": {
+				"title": "Your note",
+				"instruction": "Cinco frases tuyas con *to* o *-ing* después de *forget*, *stop*, *try* y *remember*, y un phrasal verb.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I forgot to"
+					},
+					{
+						"before": "I stopped to"
+					},
+					{
+						"before": "I tried"
+					},
+					{
+						"before": "I remember"
+					},
+					{
+						"before": "I will look after"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I forgot to buy milk. I stopped to take a photo. I tried making bread, and it was good. I remember visiting Ohio. I will look after my sister's cat."
+			},
+			"checklist": [
+				"*remember to* mira al futuro (la tarea); *remember -ing* mira al pasado (el recuerdo)",
+				"*stop -ing* es dejar de hacer algo; *stop to* es pararse a hacerlo",
+				"con un pronombre, el phrasal verb separable se parte: *give it back*"
+			]
+		}
+	},
+	"speak": {
+		"intro": "Abre el código y cuéntale a tu IA, que te acaba de conocer, cuánto llevas en tu ciudad, una historia que te pasó y qué cambiarías. Si puedes, usa *I remember…-ing*, *I tried…-ing* y *I stopped to…*."
+	},
+	"listen": {
+		"intro": "Es la conversación de Dana y Leo, el primer día de Leo en un trabajo nuevo. Escúchala entera y contesta con una palabra."
+	},
+	"canDo": [
+		"Puedo decir la diferencia entre *remember to* y *remember -ing*",
+		"Puedo decir *stop -ing* y *stop to*, *try -ing* y *try to*",
+		"Puedo usar phrasal verbs con un pronombre: *give it back*, *look after her*",
+		"Puedo entender un comprobante de préstamo de una biblioteca"
+	]
+}

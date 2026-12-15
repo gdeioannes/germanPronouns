@@ -91,6 +91,12 @@ export interface ChapterMore {
 export interface Chapter {
 	/** The chapter is written in German: the page labels drop their English too. */
 	german?: boolean;
+	/**
+	 * A long chapter, fourteen pages: the reading has a spread of its own (the text, then its
+	 * translation and tasks) and practice has three pages. For books whose readings and
+	 * exercises are too long for one page each (English B1: the text is printed with its Spanish).
+	 */
+	long?: boolean;
 	id: string;
 	n: number;
 	title: string;
@@ -265,8 +271,21 @@ export const practiseOf = (c: Chapter, w: BookWording = bookWording(null)): Exer
 /** The extra spread's exercises, numbered 1 to 3 across its two pages. */
 export const moreExercises = (c: Chapter): Exercise[] => (c.more ? [c.more.use, c.more.recall, c.more.write.task] : []);
 
-/** Pages a chapter prints: ten, or twelve when the book has the extra spread. */
-export const pagesPerChapter = (book: Pick<Book2, 'chapters'>): number => (book.chapters.length && book.chapters.every((c) => c.more) ? 12 : 10);
+/** Pages a chapter prints: ten, twelve when the book has the extra spread, fourteen when its chapters are long ones too. */
+export const pagesPerChapter = (book: Pick<Book2, 'chapters'>): number =>
+	book.chapters.length && book.chapters.every((c) => c.more) ? (book.chapters.every((c) => c.long) ? 14 : 12) : 10;
+
+/**
+ * The practice exercises as the pages and the two coded parts hold them. Two pages, one part
+ * each, half the exercises on either; a long chapter prints three pages (three exercises, three,
+ * then the rest) and its first part is the first page, its second the other two.
+ */
+export function practiseLayout(c: Chapter, w: BookWording = bookWording(null)): { pages: Exercise[][]; parts: [Exercise[], Exercise[]] } {
+	const all = practiseOf(c, w);
+	if (c.long) return { pages: [all.slice(0, 3), all.slice(3, 6), all.slice(6)], parts: [all.slice(0, 3), all.slice(3)] };
+	const half = Math.ceil(all.length / 2);
+	return { pages: [all.slice(0, half), all.slice(half)], parts: [all.slice(0, half), all.slice(half)] };
+}
 
 /**
  * The five sittings a chapter with the extra spread is worked in, about 20

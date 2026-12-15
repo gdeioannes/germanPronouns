@@ -1,8 +1,9 @@
 {
 	"id": "roanoke",
+	"long": true,
 	"n": 4,
 	"title": "What happened to them?",
-	"subtitle": "Adivinar el pasado: must have, might have, can't have; y los datos extra entre comas: , who … , which …",
+	"subtitle": "Adivinar el pasado: must have, might have, can't have; y las relativas con comas",
 	"world": "Roanoke Island, North Carolina",
 	"accent": "blue",
 	"quiz": "en_b1_2_past_deduction",
@@ -461,8 +462,8 @@
 					{
 						"before": "The settlers came to Roanoke Island in",
 						"options": [
-							"1587",
-							"1590"
+							"1590",
+							"1587"
 						],
 						"after": ".",
 						"answer": "1587"
@@ -488,8 +489,8 @@
 					{
 						"before": "On the post somebody had carved the word",
 						"options": [
-							"CROATOAN",
-							"ROANOKE"
+							"ROANOKE",
+							"CROATOAN"
 						],
 						"after": ".",
 						"answer": "CROATOAN"
@@ -681,8 +682,8 @@
 					{
 						"before": "The streets are wet. It",
 						"options": [
-							"must have rained",
 							"must rained",
+							"must have rained",
 							"must be rain"
 						],
 						"after": ".",
@@ -691,8 +692,8 @@
 					{
 						"before": "The door was locked from inside. The thief",
 						"options": [
-							"can't have come in",
 							"must have come in",
+							"can't have come in",
 							"can't came in"
 						],
 						"after": "through it.",
@@ -701,8 +702,8 @@
 					{
 						"before": "Ana didn't answer. She",
 						"options": [
-							"might have been sleeping",
 							"might be slept",
+							"might have been sleeping",
 							"might had been sleeping"
 						],
 						"after": ".",
@@ -711,9 +712,9 @@
 					{
 						"before": "He's wearing a new watch. He",
 						"options": [
-							"must have spent",
 							"must spent",
-							"must have spend"
+							"must have spend",
+							"must have spent"
 						],
 						"after": "a lot of money.",
 						"answer": "must have spent"
@@ -731,9 +732,9 @@
 					{
 						"before": "The package",
 						"options": [
-							"can't have arrived",
 							"can't arrive",
-							"can't has arrived"
+							"can't has arrived",
+							"can't have arrived"
 						],
 						"after": "yesterday. The tracking says it's in Texas.",
 						"answer": "can't have arrived"
@@ -856,9 +857,9 @@
 					{
 						"before": "My cousin, ",
 						"options": [
-							"who",
 							"that",
-							"which"
+							"which",
+							"who"
 						],
 						"after": "lives in Seattle, is a teacher.",
 						"answer": "who"
@@ -866,8 +867,8 @@
 					{
 						"before": "The Grand Canyon, ",
 						"options": [
-							"which",
 							"that",
+							"which",
 							"who"
 						],
 						"after": "is more than a mile deep, is in Arizona.",
@@ -886,8 +887,8 @@
 					{
 						"before": "We stayed in Chicago, ",
 						"options": [
-							"where",
 							"which",
+							"where",
 							"that"
 						],
 						"after": "my brother lives.",
@@ -896,8 +897,8 @@
 					{
 						"before": "I lost my wallet, ",
 						"options": [
-							"which",
 							"what",
+							"which",
 							"that"
 						],
 						"after": "made the trip stressful.",
@@ -966,8 +967,8 @@
 					{
 						"before": "White sailed back to England for",
 						"options": [
-							"supplies",
-							"a war"
+							"a war",
+							"supplies"
 						],
 						"after": ".",
 						"answer": "supplies"
@@ -975,8 +976,8 @@
 					{
 						"before": "England was at war with",
 						"options": [
-							"Spain",
-							"France"
+							"France",
+							"Spain"
 						],
 						"after": ".",
 						"answer": "Spain"
@@ -993,8 +994,8 @@
 					{
 						"before": "On the post there was",
 						"options": [
-							"no cross",
-							"a cross"
+							"a cross",
+							"no cross"
 						],
 						"after": ".",
 						"answer": "no cross"
@@ -1051,9 +1052,9 @@
 				{
 					"before": "She was in Chicago that day, so it",
 					"options": [
-						"can't have been",
 						"must have been",
-						"might be"
+						"might be",
+						"can't have been"
 					],
 					"after": "her at the station.",
 					"answer": "can't have been"
@@ -1081,8 +1082,8 @@
 				{
 					"before": "There's no mud on his shoes. He",
 					"options": [
-						"can't have walked",
 						"must have walked",
+						"can't have walked",
 						"might walk"
 					],
 					"after": "through the park.",
@@ -1091,8 +1092,8 @@
 				{
 					"before": "The window is broken. Somebody",
 					"options": [
-						"must have broken",
 						"must broke",
+						"must have broken",
 						"can't have broken"
 					],
 					"after": "into the house.",
@@ -1280,8 +1281,8 @@
 				{
 					"before": "We landed in Denver, ",
 					"options": [
-						"where",
 						"who",
+						"where",
 						"whose"
 					],
 					"after": "it was snowing.",
@@ -1290,8 +1291,8 @@
 				{
 					"before": "Our flight was canceled, ",
 					"options": [
-						"which",
 						"who",
+						"which",
 						"whose"
 					],
 					"after": "meant a night at the airport.",
@@ -1300,9 +1301,9 @@
 				{
 					"before": "Omar, ",
 					"options": [
-						"whose",
 						"who",
-						"where"
+						"where",
+						"whose"
 					],
 					"after": "sister lives in Cairo, is my classmate.",
 					"answer": "whose"
@@ -1310,9 +1311,9 @@
 				{
 					"before": "Austin, ",
 					"options": [
-						"where",
 						"which",
-						"whose"
+						"whose",
+						"where"
 					],
 					"after": "I went to college, is famous for its music.",
 					"answer": "where"
@@ -1320,9 +1321,9 @@
 				{
 					"before": "My laptop, ",
 					"options": [
-						"which",
 						"who",
-						"where"
+						"where",
+						"which"
 					],
 					"after": "I bought last year, has a broken key.",
 					"answer": "which"
@@ -1330,9 +1331,9 @@
 				{
 					"before": "Nikola Tesla, ",
 					"options": [
-						"who",
 						"which",
-						"whose"
+						"whose",
+						"who"
 					],
 					"after": "was born in 1856, was an inventor.",
 					"answer": "who"

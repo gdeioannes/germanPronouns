@@ -298,6 +298,16 @@ The second reading of A1.1 fixed about a hundred things. Most were of these kind
 - **Words are not repeated** between a chapter's `words.groups` and its `more.words`, and a word that an earlier chapter already taught is not taught again as new: pick the next useful word instead.
 - **Pictures.** A concrete noun without an `image` may name the picture it wants: put the English word in the chapter's report as "needs picture" with a one-line description. Pictures are drawn afterwards (`assets/images/english_book_manifest.json`, ids `enb_*`) and given by `node tool/english/book/pictures.mjs <stem>`; existing drawings are listed in that tool's table. Aim for at least two thirds of the grouped nouns pictured.
 - **Size**: 26–32 kB per chapter file. Longer chapters overflow the page.
+- **Long chapters (B1 and up): `"long": true`, fourteen pages.** A B1 story
+  does not fit one page with its translation, and it is never cut to fit. A
+  long chapter gives the reading a spread (the English text alone on the left,
+  in larger type; the Spanish translation, the tasks, a retelling task and the
+  fact on the right) and the practice three pages (exercises 1–3, 4–6, 7–8 with
+  the picture check). Reading: 16–20 lines, up to about 1,700 characters of
+  English. Exercises: up to 8 items each. The page codes still name two
+  practice parts: `uebungen-1` is exercises 1–3, `uebungen-2` exercises 4–8.
+  Every chapter of a book is long, or none (the page numbers follow from it).
+  A long chapter file is 34–42 kB.
 
 ## English B1.1 · Life Stories
 
