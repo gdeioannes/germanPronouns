@@ -73,6 +73,7 @@ export const PREFIX_ROUTES = new Set<string>([
 	'/',
 	'/about',
 	'/contact',
+	'/changelog',
 	'/start',
 	'/settings',
 	'/level-check',
@@ -98,6 +99,7 @@ export function localPages(courseId: string, quizzes: { id: string; level?: stri
 		'/',
 		'/about',
 		'/contact',
+		'/changelog',
 		'/start',
 		'/settings',
 		'/level-check',
@@ -184,6 +186,7 @@ export function englishPages(quizzes: { id: string; level?: string | null }[], b
 		ENGLISH_NEWS_PATH,
 		ENGLISH_LEVEL_TEST,
 		`/course/${ENGLISH_COURSE}`,
+		`/course/${ENGLISH_COURSE}/practice`,
 		...levels.map((l) => `/course/${ENGLISH_COURSE}/level/${l}`),
 		...quizzes.map((q) => `/course/${ENGLISH_COURSE}/quiz/${q.id}`),
 		...englishBookPages(books)
@@ -215,7 +218,7 @@ export function addressIn(l: string, pathname: string): string {
 }
 
 const LEVEL_IN_ID = /(^|_)a[12]_[12](_|$)/;
-const STATIC_TWINS = new Set(['/', '/about', '/contact', '/start', '/settings', '/level-check', '/level-check/test', '/books']);
+const STATIC_TWINS = new Set(['/', '/about', '/contact', '/changelog', '/start', '/settings', '/level-check', '/level-check/test', '/books']);
 /** The pages besides the English course's that a language explaining only English has (Portuguese). */
 const ONLY_ENGLISH_TWINS = new Set(['/settings']);
 

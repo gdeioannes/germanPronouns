@@ -353,6 +353,32 @@ export const PAGE_HELP: Record<string, HelpTopic> = {
 		]
 	},
 
+	'/course/[courseId]/practice': {
+		title: 'Practice made for you',
+		intro: 'Short rounds put together from your own answers, so you practise what you need and nothing else.',
+		items: [
+			{
+				title: 'How a round works',
+				text: 'Every question comes once. One you miss comes back at the end until you get it right. Pick the answer, or press "Type it instead" to write it yourself.'
+			},
+			{
+				title: 'What is in each round',
+				text: 'Every round is made from something you did:',
+				list: [
+					'Your mistakes: sentences you got wrong the last time you saw them. Get one right and it leaves the list.',
+					'Words: the ones you missed in the flashcards, then words from your exercises that you have not checked yet.',
+					'One exercise by name: the point you miss most, with other sentences.',
+					'der, die, das?: nouns you have met, without their article (German only).',
+					'Mixed check: two sentences each from three exercises you finished.'
+				]
+			},
+			{
+				title: 'What it changes',
+				text: 'Your answers count for the sentence or the word itself. The streaks and medals of the exercises they come from stay as they are.'
+			}
+		]
+	},
+
 	'/pinned': {
 		title: 'Pinned',
 		intro: 'What you saved to practise again: single questions and whole exercises.',

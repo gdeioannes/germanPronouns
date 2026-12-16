@@ -9,9 +9,22 @@
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { ENGLISH_IMAGE, ENGLISH_IMAGE_ALT, courseLd } from '$lib/seo';
 	import { tes } from '$lib/i18n/tes';
+	import { progress } from '$lib/state/progress.svelte';
+	import { afterNavigate } from '$app/navigation';
+	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
+
+	/** Already learning English here: the page opens on their route (board/CourseTop). */
+	let returning = $state(false);
+	const readReturning = async () => {
+		returning = await progress.hasProgressIn(ENGLISH_COURSE);
+	};
+	// On mount as well: in a second language the page is mounted afresh once its
+	// texts are in (root layout), and afterNavigate does not run again for that.
+	onMount(readReturning);
+	afterNavigate(readReturning);
 </script>
 
 <Seo
@@ -25,5 +38,5 @@
 />
 
 <SiteNav courseHref="/course/{ENGLISH_COURSE}" />
-<EnglishHome counts={data.counts} />
+<EnglishHome {returning} counts={data.counts} />
 <SiteFooter />

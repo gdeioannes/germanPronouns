@@ -62,7 +62,36 @@
 				}
 			} catch (e) {}
 		</script>
+		<!-- Someone already learning gets their board in the home page's first
+		     part instead of the photos (board/CourseTop). The page is
+		     prerendered with the photos, so for them that part stays blank
+		     until the board is in, at most 4 s. -->
+		<script>
+			try {
+				if (/^\/((tr|ar|uk|fr|es|pt)\/?)?(ingles\/?)?$/.test(location.pathname)) {
+					var en = /ingles/.test(location.pathname) || localStorage.getItem('active_course') === 'en_cert_a1';
+					for (var k = 0; k < localStorage.length; k++) {
+						var key = localStorage.key(k);
+						var has = /quiz_answer_history$/.test(key)
+							? /^en_[a-c]\d_/.test(key) === en
+							: /_completed_quizzes$/.test(key) &&
+								[].concat(JSON.parse(localStorage.getItem(key)) || []).some(function (id) {
+									return /^en_[a-c]\d_/.test(String(id)) === en;
+								});
+						if (!has) continue;
+						document.documentElement.dataset.returning = '1';
+						setTimeout(function () {
+							delete document.documentElement.dataset.returning;
+						}, 4000);
+						break;
+					}
+				}
+			} catch (e) {}
+		</script>
 		<style>
+			html[data-returning] .course-top > .carousel {
+				visibility: hidden;
+			}
 			html[data-ui-lang]:not([data-ui-lang='en']):not([data-lang-ready]) body {
 				visibility: hidden;
 			}

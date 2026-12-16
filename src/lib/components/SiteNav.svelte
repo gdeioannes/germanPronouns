@@ -274,13 +274,14 @@
      repeat the button it hangs from. -->
 {#snippet aboutLinks(aboutLabel = t('About'))}
 	<a href="/about">{aboutLabel}</a>
-	{#if !lang.limited}
+	<!-- The German course's changes, in its languages (Portuguese explains only the English course). -->
+	{#if !lang.limited || (!english && !lang.pt)}
 	<a
 		class="news-row"
 		href="/changelog"
-		aria-label={whatsNew.unseen ? "What's new — new updates" : undefined}
+		aria-label={whatsNew.unseen ? `${t("What's new")} — ${t('new updates')}` : undefined}
 	>
-		What's new
+		{t("What's new")}
 		{#if whatsNew.unseen}<span class="dot inline" aria-hidden="true"></span>{/if}
 	</a>
 	{/if}

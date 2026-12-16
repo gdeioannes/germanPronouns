@@ -26,7 +26,7 @@ const SIDE_TRIPS = [
 	/^\/changelog\/?$/,
 	/^\/forum(\/|$)/,
 	/^\/signin\/?$/,
-	/^\/course\/[^/]+\/(worksheet|workbook|book2)(\/|$)/
+	/^\/course\/[^/]+\/(worksheet|workbook|book2|practice)(\/|$)/
 ];
 
 const KEY = 'returnTo';

@@ -76,6 +76,82 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-16",
+    course: "all",
+    title: "Your route, and practice made for you",
+    highlight: true,
+    items: [
+      "Once you have done an exercise, the top of the course's home page is yours. On the left, Your route: the level as a walk through the chapters of its book, each exercise a stop, your medals on the ones behind you, and one card that says where you are, with the only Start button. A photo of the place the chapter is about sits on that card, and “The rules of this part” opens the chapter's grammar page in the book.",
+      "On the right, Practice made for you: short rounds of up to ten questions, built from your own answers. Your mistakes: the sentences you got wrong last time. Weak words: the words you missed in the flashcards, and some you have never checked. One exercise by name: the point you miss most, with other sentences on it. der, die, das?: nouns you know, article missing. Mixed check: two sentences from each of three exercises you finished a while ago. Every round says how many minutes it takes.",
+      "In a round every question comes once; one you miss comes back at the end until you get it right. Pick the answer, or press “Type it instead” and write it yourself. At the end you see what is worth another look, and the next round to take.",
+      "A round counts for the sentence or the word itself, so a mistake you get right at first sight leaves the list. The streaks and medals of the exercises it came from do not move.",
+      "Under the rounds, Your words: how many words you have met so far, how many you know, how many to repeat and how many you have not checked yet, with four of them drawn as on their flashcards; tap one to hear it.",
+      "Both courses have it, German and English, in every language of the site. Someone new to the site still sees the photos and the Start button: the route appears with the first exercise.",
+      "How it was done: by AI (Claude Opus 5.5 and Claude Fable 5.1). Eight designs were drawn and seven turned down before this one; nothing counts streaks, nothing is locked.",
+    ],
+    banner: { title: "Your route", text: "Once you have done an exercise, the home page opens on your route through the level and short practice rounds built from your own answers." },
+    es: {
+      title: "Tu ruta y una práctica hecha para ti",
+      items: [
+        "En cuanto haces un ejercicio, la parte de arriba de la página de inicio del curso es tuya. A la izquierda, Tu ruta: el nivel como un recorrido por los capítulos de su libro, cada ejercicio una parada, tus medallas en las que ya pasaste, y una sola tarjeta que dice dónde estás, con el único botón de Empezar. En esa tarjeta hay una foto del lugar del capítulo, y «Las reglas de esta parte» abre la página de gramática del capítulo en el libro.",
+        "A la derecha, Práctica hecha para ti: rondas cortas de hasta diez preguntas, armadas con tus propias respuestas. Tus errores: las oraciones que fallaste la última vez. Palabras flojas: las que fallaste en las tarjetas y algunas que nunca has comprobado. Un ejercicio por su nombre: el tema que más fallas, con otras oraciones. Repaso mixto: dos oraciones de cada uno de tres ejercicios que terminaste hace tiempo. Cada ronda dice cuántos minutos lleva.",
+        "En una ronda cada pregunta sale una vez; la que fallas vuelve al final hasta que la aciertas. Elige la respuesta o pulsa «Mejor la escribo» y escríbela tú. Al final ves qué merece otro vistazo y la siguiente ronda.",
+        "Una ronda cuenta para la oración o la palabra misma: un error que aciertas a la primera sale de la lista. Las rachas y medallas de los ejercicios de donde vienen no se mueven.",
+        "Debajo de las rondas, Tus palabras: cuántas has visto hasta ahora, cuántas sabes, cuántas te quedan por repetir y cuántas no has comprobado aún, con cuatro de ellas dibujadas como en sus tarjetas; toca una para oírla.",
+        "Lo tienen los dos cursos, inglés y alemán, en todos los idiomas del sitio. Quien llega nuevo sigue viendo las fotos y el botón de Empezar: la ruta aparece con el primer ejercicio.",
+        "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.1). Se dibujaron ocho diseños y se descartaron siete antes de este; nada cuenta rachas, nada está bloqueado.",
+      ],
+    },
+    pt: {
+      title: "Sua rota e uma prática feita para você",
+      items: [
+        "Assim que você faz um exercício, a parte de cima da página inicial do curso passa a ser sua. À esquerda, Sua rota: o nível como um percurso pelos capítulos do livro, cada exercício uma parada, suas medalhas nas que ficaram para trás, e um único cartão que diz onde você está, com o único botão de Começar. Nesse cartão há uma foto do lugar do capítulo, e «As regras desta parte» abre a página de gramática do capítulo no livro.",
+        "À direita, Prática feita para você: rodadas curtas de até dez perguntas, montadas com as suas próprias respostas. Seus erros: as frases que você errou da última vez. Palavras fracas: as que você errou nos flashcards e algumas que nunca verificou. Um exercício pelo nome: o ponto que você mais erra, com outras frases. Revisão mista: duas frases de cada um de três exercícios que você terminou há tempo. Cada rodada diz quantos minutos leva.",
+        "Numa rodada cada pergunta aparece uma vez; a que você erra volta no final até você acertar. Escolha a resposta ou toque em «Prefiro escrever» e escreva você mesmo. No final você vê o que merece outro olhar e a próxima rodada.",
+        "Uma rodada conta para a própria frase ou palavra: um erro que você acerta de primeira sai da lista. As sequências e medalhas dos exercícios de onde elas vêm não mudam.",
+        "Abaixo das rodadas, Suas palavras: quantas você já viu, quantas sabe, quantas faltam repetir e quantas ainda não verificou, com quatro delas desenhadas como nos flashcards; toque numa para ouvir.",
+        "Os dois cursos têm isso, inglês e alemão, em todas as línguas do site. Quem chega agora continua vendo as fotos e o botão de Começar: a rota aparece com o primeiro exercício.",
+        "Como foi feito: com IA (Claude Opus 5.5 e Claude Fable 5.1). Oito desenhos foram feitos e sete descartados antes deste; nada conta sequências, nada fica bloqueado.",
+      ],
+      banner: { title: "Sua rota", text: "Depois do primeiro exercício, a página inicial abre na sua rota pelo nível e em rodadas curtas de prática feitas com as suas respostas." },
+    },
+  },
+  {
+    date: "2026-12-16",
+    title: "This page, in your language",
+    items: [
+      "What's new can now be read in Turkish, Arabic, Ukrainian, French and Spanish: everything since November 2026. Older entries stay in English, and a line shows where they begin.",
+      "You find it in the menu under About and at the foot of every page. From now on, each new entry comes in all of these languages.",
+      "How it was done: translated by AI (Claude Sonnet agents) and checked by AI (Claude Opus 5.5): every entry by script, and a part of each language by reading. No native speaker has read it yet, so please tell us when something sounds off.",
+    ],
+  },
+  {
+    date: "2026-12-16",
+    title: "Two small things put right",
+    items: [
+      "An exercise you left half-way is offered again for two weeks. After that it stops coming up first, so something you opened a month ago no longer stands in the way of what comes next.",
+      "In Turkish, Arabic, Ukrainian, French and Spanish, the link to every correction of the November review led to a page saying it was not in your language. It now opens the list, in English.",
+    ],
+  },
+  {
+    date: "2026-12-16",
+    course: "en_cert_a1",
+    title: "Los ánimos, en inglés",
+    items: [
+      "Cuando aciertas en un ejercicio del curso de inglés, los ánimos salen ahora en inglés: «Well done!», «Five in a row!». Antes salían en alemán, la lengua del otro curso.",
+      "Un ejercicio que dejaste a medias se te vuelve a ofrecer durante dos semanas. Después deja de salir el primero, para que algo que abriste hace un mes no tape lo que sigue.",
+      "Cómo se hizo: con IA (Claude Opus 5.5).",
+    ],
+    pt: {
+      title: "Os elogios, em inglês",
+      items: [
+        "Quando você acerta em um exercício do curso de inglês, os elogios agora aparecem em inglês: “Well done!”, “Five in a row!”. Antes apareciam em alemão, a língua do outro curso.",
+        "Um exercício que você deixou pela metade volta a ser oferecido durante duas semanas. Depois ele deixa de aparecer primeiro, para que algo aberto há um mês não fique na frente do que vem a seguir.",
+        "Como foi feito: com IA (Claude Opus 5.5).",
+      ],
+    },
+  },
+  {
     date: "2026-12-15",
     course: "en_cert_a1",
     title: "Los códigos de los libros abren la app otra vez",

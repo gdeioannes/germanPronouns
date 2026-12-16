@@ -80,24 +80,30 @@ export function explainsAllLevels(): boolean {
 
 /** Loaded overlays by "<lang>/<level id>" ("ar/a1_1"); absent until fetched. */
 const maps = $state<Record<string, Overlay>>({});
-const pending = new Set<string>();
+/** Those on their way: a second caller waits for the same fetch. */
+const pending = new Map<string, Promise<void>>();
 
 export const levelId = (level: string) => level.toLowerCase().replace('.', '_');
 
 const key = (l: LocalLang, level: string, course = DEFAULT_COURSE) => `${l}/${course}/${levelId(level)}`;
 
-async function load(l: LocalLang, level: string, course = DEFAULT_COURSE) {
+function load(l: LocalLang, level: string, course = DEFAULT_COURSE): Promise<void> {
 	const k = key(l, level, course);
-	if (maps[k] || pending.has(k)) return;
+	if (maps[k]) return Promise.resolve();
+	const running = pending.get(k);
+	if (running) return running;
 	const path = Object.keys(files).find((p) => p.endsWith(`/${l}/${course}/${levelId(level)}.json`));
-	if (!path) return;
-	pending.add(k);
-	try {
-		const overlay = (await files[path]()).default;
-		maps[k] = l === 'ar' ? isolated(overlay) : overlay;
-	} finally {
-		pending.delete(k);
-	}
+	if (!path) return Promise.resolve();
+	const fetching = (async () => {
+		try {
+			const overlay = (await files[path]()).default;
+			maps[k] = l === 'ar' ? isolated(overlay) : overlay;
+		} finally {
+			pending.delete(k);
+		}
+	})();
+	pending.set(k, fetching);
+	return fetching;
 }
 
 /** Arabic: every translation with its German runs isolated and its arrows turned (bidi.ts), done once on load. */

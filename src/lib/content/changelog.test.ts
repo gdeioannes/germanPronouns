@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { bannerRelease, changelog, englishBannerRelease, englishChangelog, germanChangelog } from './changelog';
+import { GERMAN_LANGS } from '$lib/i18n/paths';
+import { TRANSLATED_SINCE, entryKey, entryStamp, translateEntries, type ChangelogTexts } from '$lib/i18n/changelog.svelte';
 
 // One list, two readers: the German course's page and the English course's.
 describe('the changelog, by course', () => {
@@ -44,5 +46,34 @@ describe('the changelog, by course', () => {
 			expect(/[áéíóúñ¿¡]/.test(e.items.join(' ')), e.title).toBe(true);
 			if (e.link) expect(e.link.href.startsWith('/es/'), e.link.href).toBe(true);
 		}
+	});
+});
+
+// The German course's page in its other languages: assets/content/<lang>/changelog.json.
+// A new or edited entry fails here until it is translated (tool/changelog-i18n.mjs).
+describe('the changelog in the second languages', () => {
+	const files = import.meta.glob<ChangelogTexts>('$content/*/changelog.json', { eager: true, import: 'default' });
+	const textsOf = (l: string) => files[Object.keys(files).find((p) => p.endsWith(`/${l}/changelog.json`)) ?? ''] ?? {};
+	const recent = germanChangelog().filter((e) => e.date >= TRANSLATED_SINCE);
+
+	it.each([...GERMAN_LANGS])('%s has every entry since November 2026, from its current English', (l) => {
+		const texts = textsOf(l);
+		expect(recent.filter((e) => texts[entryKey(e)]?.of !== entryStamp(e)).map(entryKey)).toEqual([]);
+		for (const e of recent) {
+			const x = texts[entryKey(e)];
+			expect(x.items.length, entryKey(e)).toBe(e.items.length);
+			expect(!!x.link, entryKey(e)).toBe(!!e.link);
+			for (const s of [x.title, ...x.items]) expect(s.trim(), entryKey(e)).not.toBe('');
+		}
+		// Nothing left over from an entry that was renamed or removed.
+		expect(Object.keys(texts).length).toBe(recent.length);
+	});
+
+	it('shows an entry in English when its English changed, and marks it', () => {
+		const e = { date: '2026-12-01', title: 'A', items: ['one'], link: { href: '/books', label: 'The books' } };
+		const texts = { '2026-12-01|A': { of: entryStamp(e), title: 'Ä', items: ['eins'], link: 'Die Bücher' } };
+		expect(translateEntries([e], texts)[0]).toEqual({ ...e, title: 'Ä', items: ['eins'], link: { href: '/books', label: 'Die Bücher' } });
+		const edited = { ...e, items: ['two'] };
+		expect(translateEntries([edited], texts)[0]).toEqual({ ...edited, english: true });
 	});
 });

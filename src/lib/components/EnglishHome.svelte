@@ -5,7 +5,7 @@
 	// pages search finds). Written in Spanish, shown in Portuguese through tes().
 	import { enHref, enLang, tes } from '$lib/i18n/tes';
 	import Icon from '$lib/icons/Icon.svelte';
-	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
+	import CourseTop from '$lib/components/board/CourseTop.svelte';
 	import { ENGLISH_COURSE, ENGLISH_LEVELS, ENGLISH_TRY } from '$lib/content/englishHome';
 	import { booksOf, bookCover, bookMb, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
 	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
@@ -57,7 +57,8 @@
 
 <main lang={enLang()}>
 <!-- The same hero as the German front page: the shared carousel with this course's slides. -->
-<HeroCarousel course={ENGLISH_COURSE} startHref={home} {returning} />
+<!-- Someone already learning gets their route and their practice in its place. -->
+<CourseTop course={ENGLISH_COURSE} startHref={home} {returning} />
 
 <div class="body">
 	<section aria-labelledby="en-levels">

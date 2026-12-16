@@ -613,6 +613,21 @@ class ProgressStore {
 		return dueComebacks(await this.questionHistory(prefix), valid);
 	}
 
+	/** Every question of a quiz with its last verdicts, for the practice rounds. */
+	historyOf(prefix: string): Promise<QuestionHistory> {
+		return this.questionHistory(prefix);
+	}
+
+	/**
+	 * One question answered outside its exercise (a practice round): filed
+	 * under the question, so a mistake put right there is put right in the
+	 * exercise too. The exercise's streak, medal, run and answer count stay as
+	 * they were: none of them were played.
+	 */
+	recordQuestion(prefix: string, questionKey: string, correct: boolean): Promise<void> {
+		return this.recordVerdict(prefix, questionKey, correct);
+	}
+
 	private async questionHistory(prefix: string): Promise<QuestionHistory> {
 		return parseQuestionHistory(await this.readJson(quizStatsKeys(prefix).questionHistory));
 	}

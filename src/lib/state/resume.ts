@@ -34,11 +34,14 @@ export function markOpened(quizId: string): void {
 	void storage.set(lastOpenedKey(progressCourse(quizId)), JSON.stringify({ id: quizId, at: Date.now() }));
 }
 
-/** The exercise the learner was last in, in one course, or null. */
+/** The exercise the learner was last in, in one course, within the last two weeks, or null. */
 export async function lastOpened(courseId: string = DEFAULT_COURSE): Promise<string | null> {
-	const value = await readJson(lastOpenedKey(courseId));
-	const id = (value as { id?: unknown } | null)?.id;
-	return typeof id === 'string' ? id : null;
+	const value = (await readJson(lastOpenedKey(courseId))) as { id?: unknown; at?: unknown } | null;
+	if (!value || typeof value.id !== 'string') return null;
+	// Left weeks ago: not half-way any more. The same life as the saved spot,
+	// which is gone by then too. (A record from before the timestamp stays.)
+	if (typeof value.at === 'number' && Date.now() - value.at > SPOT_MAX_AGE) return null;
+	return value.id;
 }
 
 /** Forgets the last-opened exercise (finished, or swiped away), if it is this one. */

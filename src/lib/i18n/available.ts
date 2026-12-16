@@ -25,6 +25,8 @@ export const LOCAL_ROUTES = new Set<string>([
 	'/settings',
 	'/about',
 	'/legal',
+	// The German course's changes: from November 2026 on in the language, older ones in English (i18n/changelog.svelte.ts).
+	'/changelog',
 	'/credits',
 	'/contact',
 	// Not /signin: the sign-in emails and panels are English-only, so Turkish
@@ -45,6 +47,8 @@ export const LOCAL_ROUTES = new Set<string>([
 	'/course/[courseId]',
 	'/course/[courseId]/level/[levelId]',
 	'/course/[courseId]/quiz/[quizId]',
+	// The rounds built from the learner's own answers.
+	'/course/[courseId]/practice',
 	'/course/[courseId]/book2/[levelId]',
 	'/course/[courseId]/book2/[levelId]/[chapterId]',
 	// A book page's quiz list (the App side of a page code).
@@ -69,7 +73,8 @@ export function routeTranslated(routeId: string | null | undefined): boolean {
  * owner's tools stay hidden: they need an account, and that flow is English-only.
  */
 export const OPEN_ROUTES = new Set<string>([
-	'/changelog',
+	// The list of every correction of the November 2026 review, linked from the changelog.
+	'/changelog/review-2026-11',
 	// The weekly newsletter (English): the sign-up page and the two pages Brevo sends people back to.
 	'/newsletter',
 	'/newsletter/check-email',

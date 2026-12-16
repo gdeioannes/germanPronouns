@@ -14,6 +14,7 @@
 
 import { prefersReducedMotion } from './index';
 import { playSound } from '$lib/services/sounds';
+import { ENGLISH_COURSE } from '$lib/i18n/paths';
 import { TIER_COLORS, TIER_LABELS, type RibbonTier } from '$lib/domain/progress';
 
 /** True when effects should stay quiet: calm setting or OS reduced motion. */
@@ -61,6 +62,17 @@ const MEDAL_STAMPS: Record<RibbonTier, string> = {
 };
 
 const PRAISE = ['Richtig!', 'Super!', 'Genau!', 'Toll!', 'Prima!', 'Klasse!', 'Sehr gut!', 'Stark!'];
+
+/** The English course praises in English: its exercises all live under its id. */
+const PRAISE_EN = ['Right!', 'Great!', 'Exactly!', 'Nice!', 'Well done!', 'Super!', 'Very good!', 'Strong!'];
+const MILESTONES_EN: Record<number, string> = {
+	5: 'Five in a row!',
+	10: 'Ten in a row!',
+	15: 'Unstoppable!',
+	20: 'Amazing!',
+	30: 'Legendary!'
+};
+const inEnglishCourse = () => location.pathname.includes(`/course/${ENGLISH_COURSE}/`);
 
 /** Milestone words for a streak that hits a round number. */
 const MILESTONES: Record<number, string> = {
@@ -176,10 +188,12 @@ export function react(correct: boolean, anchor: Element | null | undefined, stre
 	if (!correct) return;
 
 	const rect = anchor?.getBoundingClientRect();
-	const milestone = MILESTONES[streak];
+	const english = inEnglishCourse();
+	const words = english ? PRAISE_EN : PRAISE;
+	const milestone = (english ? MILESTONES_EN : MILESTONES)[streak];
 	const praise: Praise = {
 		id: nextId++,
-		text: milestone ?? PRAISE[Math.floor(Math.random() * PRAISE.length)],
+		text: milestone ?? words[Math.floor(Math.random() * words.length)],
 		streak: streak >= 3 ? streak : 0,
 		x: rect ? rect.left + rect.width / 2 : window.innerWidth / 2,
 		y: rect ? rect.top + Math.min(rect.height / 2, 90) : window.innerHeight / 3,

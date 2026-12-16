@@ -101,10 +101,9 @@
 			<h2>{t('Site')}</h2>
 			<a href="/about">{t('About')}</a>
 			<a href="/about#accessibility">{t('Accessibility')}</a>
-			{#if !lang.limited}
-				<a href="/changelog">What's new</a>
-				<a href="/forum">Forum</a>
-			{/if}
+			<!-- The German course's changes, in its languages; the English course has its own below. -->
+			{#if !lang.limited || (!english && !lang.pt)}<a href="/changelog">{t("What's new")}</a>{/if}
+			{#if !lang.limited}<a href="/forum">Forum</a>{/if}
 			<!-- The English course's own two, in Spanish or Portuguese: what changed, and its room of the forum. -->
 			{#if english}
 				<a href={enHref(ENGLISH_NEWS_PATH)}>{tes('Novedades')}</a>

@@ -12,6 +12,10 @@
 	import { ORGANIZATION, absoluteUrl, breadcrumbLd } from '$lib/seo';
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
+	import { changelogInLang } from '$lib/i18n/changelog.svelte';
+	import { lang } from '$lib/i18n/lang.svelte';
+	import { withLang } from '$lib/i18n/paths';
+	import { t } from '$lib/i18n/t';
 	import { markWhatsNewSeen } from '$lib/state/whatsNew.svelte';
 	import { APP_VERSION, BOOK_EDITION } from '$lib/version';
 
@@ -19,18 +23,20 @@
 	onMount(markWhatsNewSeen);
 
 	// The German course's releases and the whole site's; the English course
-	// has its own page, in Spanish (/es/ingles/novedades).
-	const entries = germanChangelog();
+	// has its own page, in Spanish (/es/ingles/novedades). In a second
+	// language, from November 2026 on in that language.
+	const entries = $derived(changelogInLang(germanChangelog()));
 </script>
 
 <Seo
-	title="What's new — Language Quiz"
+	title={t("What's new — Language Quiz")}
 	jsonLd={[
 		{
 			'@context': 'https://schema.org',
 			'@type': 'CollectionPage',
-			name: "What's new in Language Quiz",
-			url: absoluteUrl('/changelog'),
+			name: t("What's new in Language Quiz"),
+			inLanguage: lang.current,
+			url: absoluteUrl(withLang(lang.local, '/changelog')),
 			dateModified: entries[0]?.date,
 			publisher: ORGANIZATION,
 			mainEntity: {
@@ -44,11 +50,11 @@
 			}
 		},
 		breadcrumbLd([
-			{ name: 'Home', path: '/' },
-			{ name: "What's new", path: '/changelog' }
+			{ name: t('Home'), path: '/' },
+			{ name: t("What's new"), path: '/changelog' }
 		])
 	]}
-	description="The Language Quiz changelog: new features, content and improvements to the free German course, release by release."
+	description={t('The Language Quiz changelog: new features, content and improvements to the free German course, release by release.')}
 	path="/changelog"
 />
 
@@ -56,18 +62,17 @@
 
 <main class="page">
 	<a class="back-link" href={returnTo.path}><Icon name="arrowLeft" size="1em" /> {returnLabel(returnTo.path)}</a>
-	<h1>What's new</h1>
-	<p class="version">Version {APP_VERSION} · books: {BOOK_EDITION.label}</p>
+	<h1>{t("What's new")}</h1>
+	<p class="version">{t('Version {version}', { version: APP_VERSION })} · {t('Books')}: <span lang="de">{BOOK_EDITION.label}</span></p>
 	<p class="lede">
-		Everything that has changed in Language Quiz, newest first. The app keeps
-		improving — check back here to see what's arrived since your last visit.
+		{t("Everything that has changed in Language Quiz, newest first. The app keeps improving — check back here to see what's arrived since your last visit.")}
 	</p>
 
 	<div class="newsletter">
 		<NewsletterSignup where="changelog" />
 	</div>
 
-	<ReleaseTimeline {entries} />
+	<ReleaseTimeline {entries} locale={lang.limited ? lang.locale : 'en-GB'} />
 </main>
 
 <SiteFooter />

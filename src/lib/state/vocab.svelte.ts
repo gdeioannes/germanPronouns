@@ -42,6 +42,11 @@ class VocabStore {
 		this.records = { ...this.records, [courseId]: parsed };
 	}
 
+	/** Every record of a course, by word key (flashcards wordKey). */
+	all(courseId: string): Record<string, WordRecord> {
+		return $state.snapshot(this.records[courseId]) ?? {};
+	}
+
 	recordFor(courseId: string, card: VocabCard): WordRecord {
 		return this.records[courseId]?.[wordKey(card)] ?? EMPTY_WORD;
 	}

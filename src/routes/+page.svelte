@@ -18,7 +18,7 @@
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { myCourses } from '$lib/state/courses.svelte';
 	import { storage } from '$lib/services/storage';
-	import HeroCarousel from '$lib/components/HeroCarousel.svelte';
+	import CourseTop from '$lib/components/board/CourseTop.svelte';
 	import { progress } from '$lib/state/progress.svelte';
 	import { afterNavigate } from '$app/navigation';
 	import { onMount } from 'svelte';
@@ -94,12 +94,16 @@
 	let returningEnglish = $state(false);
 	/** English is the course picked (a Spanish reader's choice): the page shows that course instead. */
 	const english = $derived(myCourses.active === ENGLISH_COURSE);
-	afterNavigate(async () => {
+	async function readReturning() {
 		// Each course answers for itself: English progress is not a German start.
 		returning = await progress.hasProgressIn(data.card.id);
 		await myCourses.load();
 		returningEnglish = await progress.hasProgressIn(ENGLISH_COURSE);
-	});
+	}
+	// On mount as well: in a second language the page is mounted afresh once its
+	// texts are in (root layout), and afterNavigate does not run again for that.
+	onMount(readReturning);
+	afterNavigate(readReturning);
 	// A newcomer chooses where to start first (/start): new to German, find my
 	// level, or pick it. Everyone used to land in A1.1 without knowing they could.
 	const startHref = $derived(returning ? courseHref : '/start');
@@ -238,7 +242,8 @@
 	<EnglishHome returning={returningEnglish} counts={data.english} />
 {:else}
 <!-- The hero: life in Germany, slide by slide; the visitor moves it. -->
-<HeroCarousel {startHref} {returning} />
+<!-- Someone already learning gets their route and their practice in its place. -->
+<CourseTop course={data.card.id} {startHref} {returning} />
 
 <main>
 	<!-- Two courses, said in plain text near the top, so a visitor (and any
@@ -460,10 +465,11 @@
 		</dl>
 	</section>
 
-	<!-- Small fixed labels, one per offer this visitor has not seen yet, each
+	<!-- (Not over the board of someone already learning: they would cover it.)
+	     Small fixed labels, one per offer this visitor has not seen yet, each
 	     leading to its own offer. Shown only once the page is live, so a
 	     returning visitor who has seen everything never sees them flash in. -->
-	{#if labels.length}
+	{#if labels.length && !returning}
 		<div class="book-tags">
 			{#each labels as l (l.id)}
 				<a class="book-tag" class:alt={l.id === 'literature'} href="#{l.id}" onclick={() => markSeen(l.id)} transition:fade={{ duration: 160 }}>
