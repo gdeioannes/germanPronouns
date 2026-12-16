@@ -13,6 +13,7 @@
 	import BookAppShowcase, { type Showcase } from '$lib/components/BookAppShowcase.svelte';
 	import AppShowcase, { type AppSample } from '$lib/components/AppShowcase.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
+	import TeachersBand from '$lib/components/TeachersBand.svelte';
 	import { BOOKS, booksOf, bookCover } from '$lib/content/books';
 	import { creditShort } from '$lib/domain/credits';
 	import { DEFAULT_COURSE, ENGLISH_COURSE, ENGLISH_HOME, englishReader, withLang, type EnglishLang } from '$lib/i18n/paths';
@@ -449,6 +450,9 @@
 				{/each}
 			</ul>
 		</section>
+
+		<!-- The call for teachers of either language: review a chapter, get the credit. -->
+		<TeachersBand kind="general" --teachers-top="4.5rem" />
 	</div>
 </main>
 

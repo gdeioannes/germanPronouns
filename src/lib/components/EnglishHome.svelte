@@ -9,6 +9,7 @@
 	import { ENGLISH_COURSE, ENGLISH_LEVELS, ENGLISH_TRY } from '$lib/content/englishHome';
 	import { booksOf, bookCover, bookMb, bookPageHref, bookPages, bookPdf } from '$lib/content/books';
 	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
+	import TeachersBand from '$lib/components/TeachersBand.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import { storage } from '$lib/services/storage';
 	import { deckLevelKey } from '$lib/domain/learning';
@@ -149,6 +150,9 @@
 		</section>
 		{/if}
 	{/if}
+
+	<!-- The call for English teachers: review a chapter, get the credit. -->
+	<TeachersBand kind="en" --teachers-top="3.5rem" --teachers-bottom="3.5rem" />
 
 	{#if ENGLISH_TRY.length}
 		<section aria-labelledby="en-try">

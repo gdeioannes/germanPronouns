@@ -36,6 +36,7 @@
 	import { track, trackBookDownload } from '$lib/services/analytics';
 	import WortArcade from '$lib/components/WortArcade.svelte';
 	import InstaCard from '$lib/components/InstaCard.svelte';
+	import TeachersBand from '$lib/components/TeachersBand.svelte';
 	import type { PageData } from './$types';
 
 	const kafka = LITERATURE[0];
@@ -434,6 +435,9 @@
 
 	<!-- Today's Instagram post, the joke itself, with the follow button (InstaCard). -->
 	<div class="insta-spot"><InstaCard where="home" /></div>
+
+	<!-- The call for German teachers: review a chapter, get the credit. -->
+	<TeachersBand kind="de" />
 
 	<section class="block faq-block">
 		<header class="block-head">
