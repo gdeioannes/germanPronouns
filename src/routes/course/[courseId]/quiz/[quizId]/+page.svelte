@@ -117,11 +117,10 @@
 	const bookPlace = $derived(data.bookPlace);
 	const bookChip = $derived.by(() => {
 		if (!bookPlace) return null;
-		const part = bookPlace.parts.find((p) => p.here) ?? bookPlace.parts[0];
 		return {
 			label: t('Book · ch. {n}', { n: bookPlace.chapter.n }),
 			title: t('Open this page of the book: {book}, chapter {n}', { book: bookPlace.bookTitle, n: bookPlace.chapter.n }),
-			href: `/course/${course.id}/book2/${bookPlace.level}?at=${bookPlace.chapter.id}/${part?.id ?? 'woerter'}${part && part.at >= 0 ? `&n=${part.at}` : ''}&quiz=${quiz.id}`,
+			href: bookPlace.href,
 			// A plain tap asks where to open the book; a middle click or Ctrl+click
 			// already says "new tab" and goes straight through.
 			ask: (e: MouseEvent) => {

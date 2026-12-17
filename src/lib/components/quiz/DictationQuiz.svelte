@@ -492,7 +492,7 @@
 				<Icon name="play" size="0.95em" /> {t('Play')}
 			</button>
 			<button type="button" class="btn-ghost chip" onclick={() => play(0.6)}>
-				<Icon name="slow" size="0.95em" /> Slower
+				<Icon name="slow" size="0.95em" /> {t('Slower')}
 			</button>
 			<button
 				type="button"

@@ -1,6 +1,6 @@
 import { error } from '@sveltejs/kit';
 import { courses, loadCourse } from '$lib/content';
-import { loadBook2 } from '$lib/domain/book2';
+import { chapterPages, loadBook2, pagesPerChapter } from '$lib/domain/book2';
 import type { EntryGenerator, PageServerLoad } from './$types';
 
 // One chapter of a Book v2 in the app: what the page codes in the printed
@@ -31,6 +31,10 @@ export const load: PageServerLoad = async ({ params }) => {
 		bookSubtitle: book.subtitle,
 		chapter,
 		count: book.chapters.length,
+		/** The printed page each part starts on. */
+		pages: chapterPages(book, i),
+		/** A guided book: every page belongs to one of five days. */
+		guided: pagesPerChapter(book) >= 12,
 		prev: book.chapters[i - 1] ? { id: book.chapters[i - 1].id, title: book.chapters[i - 1].title } : null,
 		next: book.chapters[i + 1] ? { id: book.chapters[i + 1].id, title: book.chapters[i + 1].title } : null,
 		more: {

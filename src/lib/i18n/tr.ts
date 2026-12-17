@@ -3422,16 +3422,36 @@ export const TR: Record<string, string> = {
 		"Bu tarayıcıda konuşma tanıma yok. Kendini örnekle karşılaştır.",
 	"Nothing heard. Speak closer to the microphone, a little louder.":
 		"Hiçbir şey duyulmadı. Mikrofona daha yakın ve biraz daha yüksek sesle konuş.",
+	"{n}% to pass":
+		"Geçmek için %{n}",
+	"{n} of {total} phrases passed.":
+		"{total} ifadeden {n} tanesi geçti.",
+	"Tap “Say it” and say the phrase to go on.":
+		"Devam etmek için “Söyle” düğmesine dokun ve ifadeyi söyle.",
+	"Not yet. Say it again: try {i} of {n}.":
+		"Henüz değil. Tekrar söyle: {i}. deneme, toplam {n}.",
+	"That was the last try. Go on to the next phrase.":
+		"Bu son denemeydi. Sonraki ifadeye geç.",
+	"Finish":
+		"Bitir",
+	"Next phrase":
+		"Sonraki ifade",
+	"All {total} phrases practised.":
+		"{total} ifadenin hepsini çalıştın.",
 	"Every word landed.":
 		"Her kelime yerine oturdu.",
-	"Nearly. The marked words came out differently.":
-		"Neredeyse. İşaretli kelimeler farklı çıktı.",
+	"Good, with a small mistake.":
+		"İyi, küçük bir hatayla.",
+	"Heard: “{said}”. It should be “{word}”.":
+		"Duyulan: “{said}”. Doğrusu: “{word}”.",
+	"“{word}” was not heard.":
+		"“{word}” duyulmadı.",
 	"The marked words once more, slowly.":
 		"İşaretli kelimeleri bir kez daha, yavaşça.",
 	"That was a different sentence. Hear it again.":
 		"Bu başka bir cümleydi. Tekrar dinle.",
-	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
-		"Bir satırın veya kelime kartının yanındaki mikrofon, sen söylerken dinler. Tarayıcın konuşmayı anlıyorsa kelimeler işaretli geri gelir: yerine oturanlar düz, farklı çıkanlar altı çizili; her birine dokununca tek başına çalınır. Denemen ayrıca kaydedilir, böylece önce örneği, sonra kendini dinleyebilirsin. Hiçbir şey cihazından çıkmaz.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. The recording stays on your device; to understand speech, your browser may use its own online service.":
+		"Bir satırın veya kelime kartının yanındaki mikrofon, sen söylerken dinler. Tarayıcın konuşmayı anlıyorsa kelimeler işaretli geri gelir: yerine oturanlar düz, farklı çıkanlar altı çizili; her birine dokununca tek başına çalınır. Denemen ayrıca kaydedilir, böylece önce örneği, sonra kendini dinleyebilirsin. Kayıt cihazında kalır; konuşmayı anlamak için tarayıcın kendi çevrimiçi hizmetini kullanabilir.",
 	"Text {n}": "Metin {n}",
 	"Text": "Metin",
 	"Slower": "Daha yavaş",

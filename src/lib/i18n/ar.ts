@@ -3703,16 +3703,36 @@ export const AR: Record<string, string> = {
 		"هذا المتصفح لا يتعرف على الكلام. قارن نفسك بالنموذج.",
 	"Nothing heard. Speak closer to the microphone, a little louder.":
 		"لم يُسمع شيء. تحدث أقرب إلى الميكروفون وبصوت أعلى قليلًا.",
+	"{n}% to pass":
+		"للنجاح {n}%",
+	"{n} of {total} phrases passed.":
+		"اجتزت {n} من {total} عبارات.",
+	"Tap “Say it” and say the phrase to go on.":
+		"اضغط على «قلها» وقل العبارة للمتابعة.",
+	"Not yet. Say it again: try {i} of {n}.":
+		"ليس بعد. قلها مرة أخرى: المحاولة {i} من {n}.",
+	"That was the last try. Go on to the next phrase.":
+		"كانت هذه آخر محاولة. انتقل إلى العبارة التالية.",
+	"Finish":
+		"إنهاء",
+	"Next phrase":
+		"العبارة التالية",
+	"All {total} phrases practised.":
+		"تدربت على كل العبارات، وعددها {total}.",
 	"Every word landed.":
 		"كل كلمة وصلت.",
-	"Nearly. The marked words came out differently.":
-		"تقريبًا. الكلمات المعلَّمة خرجت مختلفة.",
+	"Good, with a small mistake.":
+		"جيد، مع خطأ صغير.",
+	"Heard: “{said}”. It should be “{word}”.":
+		"سُمع: “{said}”. الصحيح: “{word}”.",
+	"“{word}” was not heard.":
+		"لم تُسمع “{word}”.",
 	"The marked words once more, slowly.":
 		"الكلمات المعلَّمة مرة أخرى، ببطء.",
 	"That was a different sentence. Hear it again.":
 		"كانت هذه جملة مختلفة. اسمعها مرة أخرى.",
-	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
-		"الميكروفون بجانب السطر أو بطاقة الكلمة يستمع إليك وأنت تقول الجملة. إذا كان متصفحك يفهم الكلام، تعود الكلمات معلَّمة: عادية إذا وصلت، ومسطَّرة إذا خرجت مختلفة، وكل كلمة تُنطق وحدها عند الضغط عليها. تُسجَّل محاولتك أيضًا، فتسمع النموذج ثم نفسك. لا شيء يخرج من جهازك.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. The recording stays on your device; to understand speech, your browser may use its own online service.":
+		"الميكروفون بجانب السطر أو بطاقة الكلمة يستمع إليك وأنت تقول الجملة. إذا كان متصفحك يفهم الكلام، تعود الكلمات معلَّمة: عادية إذا وصلت، ومسطَّرة إذا خرجت مختلفة، وكل كلمة تُنطق وحدها عند الضغط عليها. تُسجَّل محاولتك أيضًا، فتسمع النموذج ثم نفسك. يبقى التسجيل على جهازك؛ ولفهم الكلام قد يستخدم متصفحك خدمته الخاصة على الإنترنت.",
 	"Text {n}": "النص {n}",
 	"Text": "النص",
 	"Slower": "أبطأ",

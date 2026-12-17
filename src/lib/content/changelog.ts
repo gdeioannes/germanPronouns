@@ -76,6 +76,102 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-17",
+    course: "all",
+    title: "The book opens on the page you need",
+    items: [
+      "The small “Book · ch. 3” label on an exercise now opens the page of the book that explains what you are practising. Until now it took the first page of the chapter that mentioned the exercise, often the photo page with the words: the modal verbs opened there, not on their grammar page. Some exercises even opened the wrong chapter.",
+      "The page opens at a size you can read, on a phone too. When the exercise belongs to one part of the page, that part stays outlined, and “Back to the exercise” stays at the top while you read.",
+      "On a phone, all the pages of a chapter on the App side are now on the screen at once. You no longer slide the row sideways to find the next one.",
+      "How it was done: by AI (Claude Opus 5.5). A script followed all 735 links, and every one reaches its page: 276 mark the exact part, the others open the page from the top. It was tried at phone and computer sizes, not yet on a real phone.",
+    ],
+    es: {
+      title: "El libro se abre en la página que necesitas",
+      items: [
+        "La pequeña etiqueta «Libro · cap. 3» de un ejercicio abre ahora la página del libro que explica lo que estás practicando. Hasta ahora abría la primera página del capítulo que mencionaba el ejercicio, muchas veces la página con la foto y las palabras: «a, an, the» se abría ahí y no en su página de gramática. Algunos ejercicios abrían incluso el capítulo equivocado.",
+        "La página se abre en un tamaño que se puede leer, también en el teléfono. Cuando el ejercicio corresponde a una parte de la página, esa parte queda marcada con un borde, y «Volver al ejercicio» sigue arriba mientras lees.",
+        "En el teléfono, todas las páginas de un capítulo en el lado de la App caben ahora en la pantalla. Ya no tienes que deslizar la fila hacia un lado para encontrar la siguiente.",
+        "Cómo se hizo: con IA (Claude Opus 5.5). Un programa siguió los 735 enlaces y todos llegan a su página: 276 marcan la parte exacta y los demás abren la página desde arriba. Se probó en tamaños de teléfono y de computadora, todavía no en un teléfono real.",
+      ],
+    },
+    pt: {
+      title: "O livro abre na página de que você precisa",
+      items: [
+        "A pequena etiqueta “Livro · cap. 3” de um exercício agora abre a página do livro que explica o que você está praticando. Até agora ela abria a primeira página do capítulo que citava o exercício, muitas vezes a página com a foto e as palavras: “a, an, the” abria ali, e não na sua página de gramática. Alguns exercícios abriam até o capítulo errado.",
+        "A página abre num tamanho que dá para ler, no celular também. Quando o exercício corresponde a uma parte da página, essa parte fica contornada, e “Voltar ao exercício” continua no alto enquanto você lê.",
+        "No celular, todas as páginas de um capítulo no lado do App agora cabem na tela. Não é mais preciso deslizar a fileira para o lado para achar a próxima.",
+        "Como foi feito: com IA (Claude Opus 5.5). Um programa seguiu os 735 links e todos chegam à sua página: 276 marcam a parte exata e os outros abrem a página do começo. Foi testado em tamanhos de celular e de computador, ainda não num celular de verdade.",
+      ],
+    },
+  },
+  {
+    date: "2026-12-17",
+    course: "all",
+    title: "Book chapters that read like the book",
+    items: [
+      "A book chapter on the site is now laid out as it is on paper, one page at a time: the words, the reading, the grammar, everyday reading, the practice, and a last page with what you can do now. Swipe, use the arrows, or pick a page from the list.",
+      "The grammar pages are all there, with their tables and examples. Before, only their exercises were.",
+      "On the words page, tap a word on the photo to hear it and to see its plural and its meaning.",
+      "The exercises look like the printed ones: you circle a word or write on the line, and the check comes in green and red. A listening exercise has its own button for the recording.",
+      "How it was done: by AI (Claude).",
+    ],
+    es: {
+      title: "Capítulos que se leen como el libro",
+      items: [
+        "Un capítulo del libro en el sitio tiene ahora el mismo diseño que en papel, página por página: las palabras, la lectura, la gramática, la lectura de todos los días, la práctica y una última página con lo que ya sabes hacer. Desliza, usa las flechas o elige una página de la lista.",
+        "Las páginas de gramática están completas, con sus tablas y ejemplos. Antes solo estaban sus ejercicios.",
+        "En la página de las palabras, toca una palabra en la foto para oírla y ver su significado.",
+        "Los ejercicios se ven como los impresos: rodeas una palabra o escribes en la línea, y la corrección llega en verde y rojo. Un ejercicio de escucha tiene su propio botón para la grabación.",
+        "Cómo se hizo: con IA (Claude).",
+      ],
+    },
+    pt: {
+      title: "Capítulos que se leem como o livro",
+      items: [
+        "Um capítulo do livro no site agora tem o mesmo desenho do papel, uma página de cada vez: as palavras, a leitura, a gramática, a leitura do dia a dia, a prática e uma última página com o que você já sabe fazer. Deslize, use as setas ou escolha uma página na lista.",
+        "As páginas de gramática estão completas, com suas tabelas e exemplos. Antes só havia os exercícios delas.",
+        "Na página das palavras, toque numa palavra na foto para ouvi-la e ver o que significa.",
+        "Os exercícios se parecem com os impressos: você circula uma palavra ou escreve na linha, e a correção vem em verde e vermelho. Um exercício de escuta tem seu próprio botão para a gravação.",
+        "Como foi feito: com IA (Claude).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-17",
+    course: "all",
+    title: "Say it: more time, and a clear result",
+    items: [
+      "In the speaking exercises a phrase now passes from 60%. You see your score, and after a small mistake, the word that was heard and the word it should be. The last screen counts the phrases you passed.",
+      "You go on to the next phrase once this one passes, or after three tries. Without a microphone, or in a browser that cannot understand speech, you can go on too: nobody gets stuck.",
+      "The microphone gives you more time. You can pause inside a sentence, and your last words are no longer cut off. On Android it no longer records while it listens, which could keep it from hearing you.",
+      "Times, prices and numbers count however your browser writes them. Say “halb zehn” and it is right, even when it comes back as 9:30.",
+      "A correction: the help said that nothing leaves your device. Your recording stays on it, but to understand speech your browser may use its own online service. The help now says so.",
+      "How it was done: by AI (Claude).",
+    ],
+    es: {
+      title: "Dilo: más tiempo y un resultado claro",
+      items: [
+        "En los ejercicios de hablar, una frase se aprueba ahora desde el 60%. Ves tu puntuación y, tras un pequeño error, la palabra que se oyó y la que debería ser. La última pantalla cuenta las frases que superaste.",
+        "Pasas a la frase siguiente cuando superas esta, o después de tres intentos. Sin micrófono, o con un navegador que no entiende el habla, también puedes seguir: nadie se queda atascado.",
+        "El micrófono te da más tiempo. Puedes hacer una pausa dentro de una frase, y tus últimas palabras ya no se cortan. En Android ya no graba mientras escucha, porque eso podía impedir que te oyera.",
+        "Las horas, los precios y los números cuentan como sea que los escriba tu navegador. Di «half past nine» y es correcto, aunque vuelva como 9:30.",
+        "Una corrección: la ayuda decía que nada sale de tu dispositivo. Tu grabación se queda en él, pero para entender el habla tu navegador puede usar su propio servicio en línea. Ahora la ayuda lo dice.",
+        "Cómo se hizo: con IA (Claude).",
+      ],
+    },
+    pt: {
+      title: "Diga: mais tempo e um resultado claro",
+      items: [
+        "Nos exercícios de fala, uma frase agora passa a partir de 60%. Você vê sua pontuação e, depois de um pequeno erro, a palavra que foi ouvida e a que deveria ser. A última tela conta as frases em que você passou.",
+        "Você vai para a próxima frase quando passa nesta, ou depois de três tentativas. Sem microfone, ou num navegador que não entende a fala, você também pode seguir: ninguém fica preso.",
+        "O microfone dá mais tempo a você. Dá para fazer uma pausa no meio da frase, e suas últimas palavras não são mais cortadas. No Android ele não grava mais enquanto escuta, o que podia impedir que ouvisse você.",
+        "Horas, preços e números contam, seja como for que o navegador os escreva. Diga “half past nine” e está certo, mesmo que volte como 9:30.",
+        "Uma correção: a ajuda dizia que nada sai do seu aparelho. Sua gravação fica nele, mas, para entender a fala, o navegador pode usar o próprio serviço on-line. A ajuda agora diz isso.",
+        "Como foi feito: com IA (Claude).",
+      ],
+    },
+  },
+  {
     date: "2026-12-16",
     course: "all",
     title: "Your route, and practice made for you",

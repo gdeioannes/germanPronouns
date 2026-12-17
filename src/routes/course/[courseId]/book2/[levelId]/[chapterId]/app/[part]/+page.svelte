@@ -121,12 +121,6 @@
 	const pageStats = $derived(
 		Object.fromEntries(data.pages.map((p) => [p, { done: data.lists[p].filter(doneQuiz).length, n: data.lists[p].length }]))
 	);
-	// On a phone the tabs scroll sideways: keep the current one in view.
-	let tabsEl = $state<HTMLElement>();
-	$effect(() => {
-		void part;
-		tabsEl?.querySelector('a.on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
-	});
 	const chapterStats = $derived.by(() => {
 		const all = new Map(Object.values(data.lists).flat().map((q) => [q.id, q]));
 		return { done: [...all.values()].filter(doneQuiz).length, n: all.size };
@@ -147,7 +141,7 @@
 				<span><b class="tnum">{chapterStats.n ? Math.round((chapterStats.done / chapterStats.n) * 100) : 0}%</b> {g(`von Kapitel ${data.chapter.n}`, t('of chapter {n}', { n: data.chapter.n }))} <span class="tnum of">({chapterStats.done}/{chapterStats.n})</span></span>
 			</span>
 		</div>
-		<nav class="tabs" bind:this={tabsEl} aria-label={g('Seiten dieses Kapitels', t('Pages of this chapter'))} data-sveltekit-preload-data="off">
+		<nav class="tabs" aria-label={g('Seiten dieses Kapitels', t('Pages of this chapter'))} data-sveltekit-preload-data="off">
 			{#each data.pages as p (p)}
 				{@const st = pageStats[p]}
 				<a
@@ -231,9 +225,8 @@
 	}
 	.tabs {
 		display: flex;
+		flex-wrap: wrap;
 		gap: 0.4rem;
-		overflow-x: auto;
-		scrollbar-width: none;
 	}
 	.stick-row {
 		display: flex;
@@ -286,16 +279,27 @@
 		text-decoration: none;
 		background: var(--surface);
 	}
-	@media (min-width: 40rem) {
-		.tabs {
-			flex-wrap: wrap;
-			overflow: visible;
-		}
-	}
 	.tab-count {
 		font-size: 0.75em;
 		font-weight: 700;
 		color: var(--ink-muted);
+	}
+	/* A phone: every page on the screen, over two or three short rows. Nothing scrolls
+	   sideways; the counts give way (the colour and the check still say how far). */
+	@media (max-width: 39.99rem) {
+		.tabs {
+			gap: 0.3rem;
+		}
+		.tabs a {
+			flex: 1 0 auto;
+			justify-content: center;
+			min-height: 2.25rem;
+			padding: 0 0.55rem;
+			font-size: 0.8rem;
+		}
+		.tab-count {
+			display: none;
+		}
 	}
 	.tabs a.full {
 		background: var(--right-bg);

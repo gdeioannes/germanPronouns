@@ -67,7 +67,11 @@ export interface SttProvider {
 	/** Starts listening; returns a function that stops it. */
 	listen(
 		locale: string,
-		onResult: (result: SttResult) => void
+		onResult: (result: SttResult) => void,
+		/** Recognition is over, for whatever reason; every result came before it. */
+		onEnd?: (error?: string) => void,
+		/** The microphone is open: any permission prompt is behind us. */
+		onStart?: () => void
 	): Promise<() => void>;
 }
 
@@ -107,6 +111,12 @@ export class WebTtsProvider implements TtsProvider {
 }
 
 /**
+ * Android gives the microphone to one listener at a time: a recording running
+ * beside recognition leaves the recognizer deaf.
+ */
+export const isAndroid = (): boolean => typeof navigator !== 'undefined' && /Android/i.test(navigator.userAgent);
+
+/**
  * Recognition via the Web Speech API. Chrome-leaning: Safari support is
  * partial and Firefox has none, so always check [isAvailable] and offer the
  * play-through fallback the Flutter app used.
@@ -128,7 +138,9 @@ export class WebSttProvider implements SttProvider {
 
 	async listen(
 		locale: string,
-		onResult: (result: SttResult) => void
+		onResult: (result: SttResult) => void,
+		onEnd?: (error?: string) => void,
+		onStart?: () => void
 	): Promise<() => void> {
 		const Ctor = this.ctor();
 		if (!Ctor) throw new Error('Speech recognition is unavailable here');
@@ -136,15 +148,23 @@ export class WebSttProvider implements SttProvider {
 		const recognition = new Ctor();
 		recognition.lang = locale;
 		recognition.interimResults = true;
-		recognition.continuous = false;
+		// Continuous, so a learner may pause inside a sentence; the caller decides
+		// when the line is over. Android repeats itself in that mode, so there
+		// one utterance is one result.
+		recognition.continuous = !isAndroid();
 		recognition.onresult = (event: SpeechRecognitionEvent) => {
-			const result = event.results[event.results.length - 1];
+			const results = Array.from(event.results);
+			const last = results[results.length - 1];
 			onResult({
-				transcript: result[0].transcript,
-				confidence: result[0].confidence,
-				isFinal: result.isFinal
+				transcript: (recognition.continuous ? results : [last]).map((r) => r[0].transcript.trim()).join(' '),
+				confidence: last[0].confidence,
+				isFinal: last.isFinal
 			});
 		};
+		let error: string | undefined;
+		recognition.onerror = (event) => (error = event.error);
+		recognition.onend = () => onEnd?.(error);
+		recognition.onaudiostart = () => onStart?.();
 		recognition.start();
 		return () => recognition.stop();
 	}
@@ -465,6 +485,7 @@ export class ChainedTtsProvider implements TtsProvider {
 	async speak(text: string, options: SpeakOptions): Promise<boolean> {
 		// The app-wide mute silences the voice too — a learner on a bus meant it.
 		if (isMuted()) return false;
+		for (const listener of speakListeners) listener();
 		networkTrouble = false;
 		if (await this.recorded.speak(text, options)) return true;
 		if (!this.offlineOnly() && !options.skipCloud) {
@@ -484,6 +505,14 @@ export class ChainedTtsProvider implements TtsProvider {
 		await this.cloud.stop();
 		await this.device.stop();
 	}
+}
+
+const speakListeners = new Set<() => void>();
+
+/** Runs whenever the app is about to speak: an open microphone would hear it. Returns the unsubscribe. */
+export function onAppSpeaks(listener: () => void): () => void {
+	speakListeners.add(listener);
+	return () => speakListeners.delete(listener);
 }
 
 /** Set by the settings page; read per utterance by the chain above. */

@@ -4,7 +4,7 @@ import { loadBook2 } from '$lib/domain/book2';
 import { codeUrl, linkCourse, type BookLinkRegistry } from '$lib/domain/booklinks';
 import { DEFAULT_COURSE, ENGLISH_COURSE } from '$lib/i18n/paths';
 import { qrSvg } from '$lib/server/qr';
-import { bookPlaceHref, bookPlaceOf } from '$lib/server/bookPlace';
+import { bookPlaceOf } from '$lib/server/bookPlace';
 import type { PageServerLoad } from './$types';
 
 /** The chapter each course shows off: its first, the one a new reader opens first. */
@@ -85,7 +85,7 @@ async function appSample(courseId: string) {
 		if (!place) continue;
 		const answer = it.acceptedAnswers[0];
 		const full = it.sentence.replace('____', answer).replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+([.?!,])/g, '$1').trim();
-		items.push({ quizId: q.id, quiz: q.title, sentence: it.sentence, answer, options: it.options!, why: it.why!, english: it.english, spoken: full.charAt(0).toUpperCase() + full.slice(1), book: { n: place.chapter.n, title: place.chapter.title, href: bookPlaceHref(courseId, q.id, place) } });
+		items.push({ quizId: q.id, quiz: q.title, sentence: it.sentence, answer, options: it.options!, why: it.why!, english: it.english, spoken: full.charAt(0).toUpperCase() + full.slice(1), book: { n: place.chapter.n, title: place.chapter.title, href: place.href } });
 	}
 	// The first chapter's exercise first: the one the book showcase above shows.
 	items.sort((a, b) => a.book.n - b.book.n);

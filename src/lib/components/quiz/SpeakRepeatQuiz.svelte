@@ -4,21 +4,26 @@
 	import type { QuestionRef } from '$lib/domain/forum';
 	// Listen and repeat. Speech recognition is *optional* by design: it is
 	// Chrome-leaning on the web and absent in some browsers entirely, so the
-	// quiz completes on play-through and never blocks on a microphone. That
-	// rule is inherited from the Dart page and matters — it is why this quiz
-	// can sit in a gated chain without trapping anyone. The microphone itself
+	// quiz never demands a pass. It does ask for the phrase to be said: Next
+	// opens once it passes, or after TRIES tries (a wrong one and one where
+	// nothing was heard both count). Where there is no microphone or no
+	// recognition it opens anyway, so this quiz can sit in a gated chain
+	// without trapping anyone. The microphone itself
 	// is the shared SayIt control: word-by-word marks where recognition
-	// exists, record-and-compare everywhere else.
+	// exists, record-and-compare everywhere else. A phrase said at PASS_MARK
+	// or better counts as passed, and the last screen adds them up.
 	import Burst from '../Burst.svelte';
 	import { inDialog } from './keys';
 	import Icon from '$lib/icons/Icon.svelte';
 	import SpeakButton from '../SpeakButton.svelte';
 	import SayIt from '../SayIt.svelte';
+	import RunTracker from './RunTracker.svelte';
 	import GermanText from '../GermanText.svelte';
 	import EnglishLine from '$lib/components/EnglishLine.svelte';
 	import { freshen, pop, rise } from '$lib/motion';
 	import { tts } from '$lib/services/speech';
 	import { clearSpot, loadSpot, saveSpot } from '$lib/state/resume';
+	import type { SpokenGrade } from '$lib/domain/spokenWords';
 	import type { SpeakRepeatQuiz } from '$lib/content/types';
 
 	let {
@@ -36,9 +41,54 @@
 
 	let index = $state(0);
 	let done = $state(false);
+	const total = $derived(quiz.phrases.length);
+	/** Phrase number → passed, for every phrase the microphone graded. */
+	let results = $state<Record<number, boolean>>({});
+	const graded = $derived(Object.keys(results).length);
+	const passed = $derived(Object.values(results).filter(Boolean).length);
+
+	/** The numbered line: green passed, red not yet, grey never graded. */
+	const marks = $derived(
+		Array.from({ length: total }, (_, i) => (i in results ? (results[i] ? ('right' as const) : ('wrong' as const)) : null))
+	);
+
+	/** One good attempt is enough: a later slip does not take the pass back. */
+	function onSaid(grade: SpokenGrade | null, how: 'heard' | 'recorded' | 'nothing') {
+		if (how === 'recorded') recorded = true;
+		else noMic = false;
+		// Out of tries: more practice is welcome, the mark stands.
+		if (tries >= TRIES && !results[index]) return;
+		if (how !== 'recorded' && !grade?.ok) tries += 1;
+		if (!grade) return;
+		results[index] = results[index] || grade.ok;
+		saveSpot(quiz.storageKeyPrefix, spot());
+	}
+
+	/** This phrase was said, but nothing here can grade it. */
+	let recorded = $state(false);
+	/** Tries on this phrase that did not pass. */
+	let tries = $state(0);
+	/** There is no microphone to speak into, for any phrase. */
+	let noMic = $state(false);
+	const TRIES = 3;
+	const mayGoOn = $derived(results[index] === true || recorded || noMic || tries >= TRIES);
+	/** What to do before (or instead of) going on; null once the phrase passed. */
+	const hint = $derived.by(() => {
+		if (results[index] || recorded || noMic) return null;
+		if (tries === 0) return t('Tap “Say it” and say the phrase to go on.');
+		if (tries < TRIES) return t('Not yet. Say it again: try {i} of {n}.', { i: tries + 1, n: TRIES });
+		return t('That was the last try. Go on to the next phrase.');
+	});
+
+	$effect(() => {
+		index;
+		recorded = false;
+		tries = 0;
+	});
+
+	const spot = () => ({ index, results: $state.snapshot(results) });
 
 	const phrase = $derived(quiz.phrases[index]);
-	const total = $derived(quiz.phrases.length);
 
 	$effect(() => {
 		onQuestion?.(phrase ? { number: index + 1, total, text: phrase.text } : null);
@@ -49,9 +99,10 @@
 	$effect(() => {
 		const id = quiz.id;
 		restart();
-		void loadSpot<{ index: number }>(quiz.storageKeyPrefix).then((spot) => {
+		void loadSpot<{ index: number; results?: Record<number, boolean> }>(quiz.storageKeyPrefix).then((spot) => {
 			if (!spot || id !== quiz.id || index !== 0) return;
 			if (spot.index > 0 && spot.index < quiz.phrases.length) index = spot.index;
+			if (graded === 0) results = spot.results ?? {};
 		});
 	});
 
@@ -60,15 +111,16 @@
 	});
 
 	function next() {
+		if (!mayGoOn) return;
 		if (index + 1 >= total) {
 			done = true;
 			clearSpot(quiz.storageKeyPrefix);
-			// Play-through is completion: no score, no gate.
+			// Every phrase said is completion, whatever passed: no gate.
 			onFinish();
 			return;
 		}
 		index += 1;
-		saveSpot(quiz.storageKeyPrefix, { index });
+		saveSpot(quiz.storageKeyPrefix, spot());
 	}
 
 	/** Enter goes on to the next phrase; a focused button keeps its own Enter. */
@@ -84,16 +136,34 @@
 	function restart() {
 		index = 0;
 		done = false;
+		results = {};
+		recorded = false;
+		tries = 0;
 	}
 </script>
 
 <svelte:window onkeydown={onWindowKey} />
 
+<RunTracker
+	results={marks}
+	{total}
+	at={done ? total : index}
+	label={t('Phrase {i} of {n}', { i: index + 1, n: total })}
+	streak={0}
+	best={0}
+	showStreak={false}
+/>
+
 {#if done}
 	<section class="card" in:pop>
 		<Burst trigger={1} count={30} />
 		<p class="verdict pass">
-			<Icon name="trophy" size="1.1em" /> All {total} phrases practised.
+			<Icon name="trophy" size="1.1em" />
+			{#if graded}
+				{t('{n} of {total} phrases passed.', { n: passed, total })}
+			{:else}
+				{t('All {total} phrases practised.', { total })}
+			{/if}
 		</p>
 		<button class="btn" onclick={restart}>
 			<Icon name="repeat" size="1em" /> {t('Go again')}
@@ -102,8 +172,6 @@
 {:else if phrase}
 	<section class="card" use:freshen={index} in:rise>
 		<BookChip float />
-		<p class="eyebrow counter tnum">{t('Phrase {i} of {n}', { i: index + 1, n: total })}</p>
-
 		<p class="phrase" lang={locale}>
 			<GermanText text={phrase.text} />
 			<SpeakButton text={phrase.text} {locale} />
@@ -117,16 +185,17 @@
 				<Icon name="play" size="0.95em" /> {t('Hear it')}
 			</button>
 			<button class="chip" onclick={() => tts.speak(phrase.text, { locale, rate: 0.6 })}>
-				<Icon name="slow" size="0.95em" /> Slower
+				<Icon name="slow" size="0.95em" /> {t('Slower')}
 			</button>
 		</div>
 
 		<div class="say">
-			<SayIt text={phrase.text} {locale} where="repeat" />
+			<SayIt text={phrase.text} {locale} where="repeat" onresult={onSaid} onunable={() => (noMic = true)} />
 		</div>
 
-		<button class="btn" onclick={next}>
-			{index + 1 >= total ? 'Finish' : 'Next phrase'}
+		<p class="hint" id="say-first" role="status">{hint ?? ''}</p>
+		<button class="btn" onclick={next} disabled={!mayGoOn} aria-describedby={mayGoOn ? undefined : 'say-first'}>
+			{index + 1 >= total ? t('Finish') : t('Next phrase')}
 			<Icon name="arrowRight" size="1em" />
 		</button>
 	</section>
@@ -139,10 +208,6 @@
 		border: 1px solid var(--line);
 		border-radius: var(--radius);
 		background: var(--surface);
-	}
-
-	.counter {
-		margin: 0 0 1.1rem;
 	}
 
 	/* The phrase is the whole exercise — set it large, in the serif. */
@@ -198,6 +263,16 @@
 
 	.say {
 		margin: 0 0 1.1rem;
+	}
+
+	.hint:empty {
+		margin: 0;
+	}
+
+	.hint {
+		margin: 0 0 0.6rem;
+		font-size: var(--step--1);
+		color: var(--ink-muted);
 	}
 
 	.verdict {

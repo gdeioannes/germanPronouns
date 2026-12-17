@@ -276,6 +276,31 @@ export const pagesPerChapter = (book: Pick<Book2, 'chapters'>): number =>
 	book.chapters.length && book.chapters.every((c) => c.more) ? (book.chapters.every((c) => c.long) ? 14 : 12) : 10;
 
 /**
+ * The printed page each part of chapter `i` starts on, by part id, as
+ * Book2.svelte lays them out: three pages at the front, then every chapter
+ * opens on a left-hand page (opener, words, reading, two grammar pages, the
+ * document, practice, the extra spread, the chapter's end). `ende` is the
+ * "listen, speak, I can" page.
+ */
+export function chapterPages(book: Pick<Book2, 'chapters'>, i: number): Record<string, number> {
+	const per = pagesPerChapter(book);
+	const c = book.chapters[i];
+	const p = 4 + i * per;
+	const long = c.long ? 1 : 0;
+	return {
+		woerter: p + 1,
+		lesen: p + 2,
+		'grammatik-1': p + 3 + long,
+		'grammatik-2': p + 4 + long,
+		alltag: p + 5 + long,
+		'uebungen-1': p + 6 + long,
+		'uebungen-2': p + 7 + long,
+		mehr: p + 6 + long + practiseLayout(c).pages.length,
+		ende: p + per - 2
+	};
+}
+
+/**
  * The practice exercises as the pages and the two coded parts hold them. Two pages, one part
  * each, half the exercises on either; a long chapter prints three pages (three exercises, three,
  * then the rest) and its first part is the first page, its second the other two.

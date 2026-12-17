@@ -23,9 +23,12 @@
 		streak,
 		best,
 		showStreak = true,
+		at,
+		label,
 		aside
 	}: {
-		results: ('right' | 'half' | 'wrong')[];
+		/** null: gone past without a verdict (a phrase nobody graded). */
+		results: ('right' | 'half' | 'wrong' | null)[];
 		total: number;
 		streak: number;
 		best: number;
@@ -34,11 +37,17 @@
 		 * the praise and the medal's own moment.
 		 */
 		showStreak?: boolean;
+		/** The step in play, where it is not simply the first unanswered one: it may already carry its verdict. */
+		at?: number;
+		/** The line above the bar, instead of "Question 3 of 10". */
+		label?: string;
 		/** A drill's own controls (the picture hunt's ladder), on the right of the "Question 3 of 10" line. */
 		aside?: Snippet;
 	} = $props();
 
-	const answered = $derived(results.length);
+	const answered = $derived(at ?? results.length);
+	/** Number words fit ten steps; a longer run shows digits at every width. */
+	const digits = $derived(total > 10);
 
 	/** The number words, in the language being learned, a ten-step run counts in. */
 	const taught = learning(page.params.courseId);
@@ -50,10 +59,10 @@
 	const next = $derived(nextMedal(streak));
 </script>
 
-<section class="tracker" class:bar-only={!showStreak} aria-label={t('Your run')}>
+<section class="tracker" class:bar-only={!showStreak} class:digits aria-label={t('Your run')}>
 	<div class="run">
 		<div class="run-top">
-			<span class="eyebrow tnum">{t('Question {i} of {n}', { i: Math.min(answered + 1, total), n: total })} <span class="now-word">· <span lang={taught.code}>{nowWord}</span></span></span>
+			<span class="eyebrow tnum">{label ?? t('Question {i} of {n}', { i: Math.min(answered + 1, total), n: total })} <span class="now-word">· <span lang={taught.code}>{nowWord}</span></span></span>
 			{#if aside}{@render aside()}{/if}
 		</div>
 		<div
@@ -70,7 +79,9 @@
 					class:right={results[i] === 'right'}
 					class:half={results[i] === 'half'}
 					class:wrong={results[i] === 'wrong'}
-					class:now={i === answered}
+					class:passed-by={i < answered && !results[i]}
+					class:now={i === answered && !results[i]}
+					class:current={i === answered}
 					style:z-index={total - i}
 					lang={taught.code}
 					><span class="word">{word(i)}</span><span class="digit tnum">{i + 1}</span></span
@@ -229,6 +240,20 @@
 		color: var(--paper);
 	}
 
+	/* Gone past with no verdict: darker than a step still to come. */
+	.step.passed-by {
+		background: color-mix(in srgb, var(--ink-muted) 35%, var(--surface));
+		box-shadow: none;
+		color: var(--ink);
+	}
+
+	/* Already marked but still on screen: the number underlined. */
+	.step.current:not(.now) {
+		text-decoration: underline;
+		text-decoration-thickness: 2px;
+		text-underline-offset: 0.2em;
+	}
+
 	.step .word {
 		overflow: hidden;
 		text-overflow: clip;
@@ -238,6 +263,14 @@
 	.step .digit,
 	.now-word {
 		display: none;
+	}
+
+	.digits .step .word {
+		display: none;
+	}
+
+	.digits .step .digit {
+		display: inline;
 	}
 
 	/* On a narrow bar (a phone, or beside the picture hunt's ladder) ten

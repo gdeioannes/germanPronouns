@@ -1,4 +1,37 @@
 {
+	"2026-12-17|The book opens on the page you need": {
+		"of": "ob9nne",
+		"title": "Kitap, ihtiyacın olan sayfada açılıyor",
+		"items": [
+			"Bir alıştırmadaki küçük “Kitap · böl. 3” etiketi artık kitabın, çalıştığın konuyu açıklayan sayfasını açıyor. Şimdiye kadar bölümde alıştırmanın geçtiği ilk sayfayı, çoğu zaman kelimelerin olduğu fotoğraflı sayfayı açıyordu: modal fiiller kendi dil bilgisi sayfasında değil, orada açılıyordu. Bazı alıştırmalar yanlış bölümü bile açıyordu.",
+			"Sayfa, telefonda da okunabilecek bir boyutta açılıyor. Alıştırma sayfanın bir kısmına aitse o kısım çerçeveli kalıyor ve sen okurken “Alıştırmaya dön” üstte duruyor.",
+			"Telefonda, Uygulama tarafında bir bölümün bütün sayfaları artık aynı anda ekranda. Sonrakini bulmak için satırı yana kaydırman gerekmiyor.",
+			"Nasıl yapıldı: yapay zekâ ile (Claude Opus 5.5). Bir betik 735 bağlantının hepsini izledi ve hepsi kendi sayfasına ulaşıyor: 276 tanesi tam yeri işaretliyor, diğerleri sayfayı baştan açıyor. Telefon ve bilgisayar boyutlarında denendi, henüz gerçek bir telefonda denenmedi."
+		]
+	},
+	"2026-12-17|Book chapters that read like the book": {
+		"of": "9x8ck",
+		"title": "Kitap gibi okunan bölümler",
+		"items": [
+			"Sitedeki bir kitap bölümü artık kâğıttaki gibi düzenlendi, her seferinde bir sayfa: kelimeler, okuma, dil bilgisi, günlük hayattan okuma, alıştırmalar ve artık neler yapabildiğini gösteren son sayfa. Kaydır, okları kullan ya da listeden bir sayfa seç.",
+			"Dil bilgisi sayfaları tabloları ve örnekleriyle eksiksiz burada. Önceden yalnızca alıştırmaları vardı.",
+			"Kelimeler sayfasında, duymak ve çoğulunu ve anlamını görmek için fotoğraftaki bir kelimeye dokun.",
+			"Alıştırmalar basılı olanlara benziyor: bir kelimeyi daire içine alıyorsun ya da çizginin üzerine yazıyorsun, kontrol de yeşil ve kırmızıyla geliyor. Dinleme alıştırmasının kayıt için kendi düğmesi var.",
+			"Nasıl yapıldı: yapay zekâ ile (Claude)."
+		]
+	},
+	"2026-12-17|Say it: more time, and a clear result": {
+		"of": "4m4luq",
+		"title": "Söyle: daha çok zaman ve net bir sonuç",
+		"items": [
+			"Konuşma alıştırmalarında bir ifade artık %60'tan itibaren geçiyor. Puanını ve küçük bir hatadan sonra duyulan kelimeyle doğru kelimeyi görüyorsun. Son ekran geçtiğin ifadeleri sayıyor.",
+			"Bu ifadeyi geçince ya da üç denemeden sonra sonraki ifadeye geçiyorsun. Mikrofon yoksa ya da tarayıcın konuşmayı anlayamıyorsa yine devam edebilirsin: kimse takılıp kalmıyor.",
+			"Mikrofon sana daha çok zaman tanıyor. Cümlenin içinde durabilirsin ve son kelimelerin artık kesilmiyor. Android'de artık dinlerken kayıt yapmıyor; bu, seni duymasını engelleyebiliyordu.",
+			"Saatler, fiyatlar ve sayılar, tarayıcın nasıl yazarsa yazsın sayılıyor. “halb zehn” de: 9:30 olarak gelse bile doğru.",
+			"Bir düzeltme: yardım metni hiçbir şeyin cihazından çıkmadığını söylüyordu. Kaydın cihazında kalıyor, ama konuşmayı anlamak için tarayıcın kendi çevrim içi hizmetini kullanabilir. Yardım metni artık bunu söylüyor.",
+			"Nasıl yapıldı: yapay zekâ ile (Claude)."
+		]
+	},
 	"2026-12-16|Your route, and practice made for you": {
 		"of": "b10xbd",
 		"title": "Rotan ve sana özel alıştırma",

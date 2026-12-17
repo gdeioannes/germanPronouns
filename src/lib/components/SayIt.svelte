@@ -12,14 +12,14 @@
 	// Recognition is optional by design (it is Chrome-leaning, see
 	// services/speech): whatever is available runs, and the control never
 	// blocks anything. Where neither works, it says so once and steps aside.
-	import { onDestroy } from 'svelte';
+	import { onDestroy, untrack } from 'svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { t } from '$lib/i18n/t';
 	import { rise } from '$lib/motion';
 	import { announce } from '$lib/a11y.svelte';
 	import { track } from '$lib/services/analytics';
-	import { startRecording, stt, tts, type Recorder } from '$lib/services/speech';
-	import { gradeSpoken, listenBudgetMs, type SpokenGrade } from '$lib/domain/spokenWords';
+	import { isAndroid, onAppSpeaks, startRecording, stt, tts, type Recorder } from '$lib/services/speech';
+	import { gradeSpoken, listenBudgetMs, PASS_MARK, type SpokenGrade } from '$lib/domain/spokenWords';
 
 	let {
 		text,
@@ -28,7 +28,8 @@
 		german = false,
 		compact = false,
 		where,
-		onresult
+		onresult,
+		onunable
 	}: {
 		/** The German to say. */
 		text: string;
@@ -41,7 +42,10 @@
 		compact?: boolean;
 		/** Which screen it sits on, for the usage statistics. */
 		where: string;
-		onresult?: (grade: SpokenGrade | null) => void;
+		/** An attempt is over. Without a grade: only recorded (nothing here can recognise speech), or nothing heard. */
+		onresult?: (grade: SpokenGrade | null, how: 'heard' | 'recorded' | 'nothing') => void;
+		/** No microphone to speak into: blocked, missing, or a browser that can neither hear nor record. */
+		onunable?: () => void;
 	} = $props();
 
 	type Phase = 'idle' | 'listening' | 'done';
@@ -54,12 +58,23 @@
 	/** Why there is nothing to listen with, once known. */
 	let trouble = $state<'denied' | 'none' | 'unsupported' | null>(null);
 	let canHear = $state(false);
+	/** This attempt's recognition broke off, so silence is not the learner's. */
+	let recognizerFailed = $state(false);
 	let canRecord = $state(false);
 
 	let recorder: Recorder | null = null;
 	let stopStt: (() => void) | null = null;
 	let budget: ReturnType<typeof setTimeout> | undefined;
 	let myAudio: HTMLAudioElement | null = null;
+	/** Silence after the last word heard: the line is over. */
+	let quiet: ReturnType<typeof setTimeout> | undefined;
+	const QUIET_MS = 2000;
+	const PROMPT_MS = 45000;
+	/** How long to wait for the recognizer's last word once it is told to stop. */
+	const LAST_WORD_MS = 1500;
+	/** Resolves when recognition is over. */
+	let sttOver: Promise<void> | null = null;
+	let finishing = false;
 	/** Bumped per attempt, so a late result from an earlier one is dropped. */
 	let attempt = 0;
 
@@ -69,11 +84,24 @@
 			typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
 	});
 
-	// A new line: whatever was said about the old one is gone.
+	// A new line: whatever was said about the old one is gone. Untracked:
+	// reset() reads the recording, and saving one must not wipe its own result.
 	$effect(() => {
 		text;
-		reset();
+		untrack(reset);
 	});
+
+	// The app speaks while the microphone is open ("Hear it" tapped mid-way):
+	// the attempt is dropped, or the model's own voice would pass for the learner's.
+	$effect(() =>
+		onAppSpeaks(() =>
+			// Untracked: pages speak from inside their own effects, which must not come to
+			// depend on the microphone (they would speak again at every tap).
+			untrack(() => {
+				if (phase === 'listening') reset();
+			})
+		)
+	);
 
 	const L = $derived(
 		german
@@ -89,11 +117,14 @@
 					denied: 'Das Mikrofon ist blockiert. Erlaube es im Browser, um Sprechen zu üben.',
 					none: 'Hier gibt es kein Mikrofon.',
 					unsupported: 'Dieser Browser kann nicht aufnehmen. Sprich den Satz laut und geh weiter.',
+					toPass: `ab ${PASS_MARK} % geschafft`,
+					instead: (word: string, said: string) => `Gehört: „${said}“. Richtig: „${word}“.`,
+					missing: (word: string) => `„${word}“ war nicht zu hören.`,
 					noHear: 'Dieser Browser erkennt keine Sprache. Vergleich dich mit der Vorlage.',
 					nothing: 'Nichts gehört. Sprich näher am Mikrofon und etwas lauter.',
 					band: {
 						all: 'Jedes Wort ist angekommen.',
-						nearly: 'Fast. Die markierten Wörter kamen anders an.',
+						nearly: 'Gut, mit einem kleinen Fehler.',
 						some: 'Die markierten Wörter noch einmal, langsam.',
 						off: 'Das war ein anderer Satz. Hör ihn noch einmal.'
 					}
@@ -110,11 +141,14 @@
 					denied: t('The microphone is blocked. Allow it in your browser to practise speaking.'),
 					none: t('No microphone here.'),
 					unsupported: t('This browser cannot record. Say the line out loud and move on.'),
+					toPass: t('{n}% to pass', { n: PASS_MARK }),
+					instead: (word: string, said: string) => t('Heard: “{said}”. It should be “{word}”.', { said, word }),
+					missing: (word: string) => t('“{word}” was not heard.', { word }),
 					noHear: t('This browser has no speech recognition. Compare yourself with the model.'),
 					nothing: t('Nothing heard. Speak closer to the microphone, a little louder.'),
 					band: {
 						all: t('Every word landed.'),
-						nearly: t('Nearly. The marked words came out differently.'),
+						nearly: t('Good, with a small mistake.'),
 						some: t('The marked words once more, slowly.'),
 						off: t('That was a different sentence. Hear it again.')
 					}
@@ -124,6 +158,10 @@
 	function reset() {
 		attempt++;
 		clearTimeout(budget);
+		budget = undefined;
+		clearTimeout(quiet);
+		finishing = false;
+		sttOver = null;
 		stopStt?.();
 		stopStt = null;
 		void recorder?.stop();
@@ -131,6 +169,7 @@
 		dropMine();
 		phase = 'idle';
 		heard = '';
+		recognizerFailed = false;
 		grade = null;
 	}
 
@@ -146,14 +185,15 @@
 		if (phase === 'listening') return;
 		reset();
 		const mine_attempt = attempt;
-		await tts.stop();
 		phase = 'listening';
 		trouble = null;
+		await tts.stop();
+		if (mine_attempt !== attempt) return;
 
 		// Recording first: it asks for the microphone, and the answer tells us
 		// whether recognition is worth starting at all.
 		let gotRecorder = false;
-		if (canRecord) {
+		if (canRecord && !(canHear && isAndroid())) {
 			const r = await startRecording();
 			if (mine_attempt !== attempt) {
 				if (typeof r !== 'string') void r.stop();
@@ -163,6 +203,7 @@
 				if (r === 'denied' || r === 'none') {
 					trouble = r;
 					phase = 'idle';
+					onunable?.();
 					track('speech_tried', { where, how: r });
 					return;
 				}
@@ -175,51 +216,116 @@
 		let gotStt = false;
 		if (canHear) {
 			try {
-				stopStt = await stt.listen(locale, (result) => {
-					if (mine_attempt !== attempt) return;
-					heard = result.transcript;
-					if (result.isFinal) void finish();
-				});
+				let over = () => {};
+				sttOver = new Promise<void>((resolve) => (over = resolve));
+				const stop = await stt.listen(
+					locale,
+					(result) => {
+						if (mine_attempt !== attempt || phase !== 'listening') return;
+						heard = result.transcript;
+						if (finishing) return;
+						clearTimeout(quiet);
+						if (gradeSpoken(heard, text, locale).band === 'all') void finish();
+						else quiet = setTimeout(() => void finish(), QUIET_MS);
+					},
+					(error) => {
+						over();
+						if (mine_attempt !== attempt || finishing || phase !== 'listening') return;
+						if (heard.trim() || !error || error === 'no-speech' || error === 'aborted') {
+							void finish();
+							return;
+						}
+						// The recognizer itself is out of reach (blocked, offline, no such
+						// language): the recording goes on alone, if there is one.
+						stopStt = null;
+						if (recorder) {
+							if (error !== 'network') canHear = false;
+							recognizerFailed = true;
+							startBudget();
+							return;
+						}
+						clearTimeout(budget);
+						phase = 'idle';
+						trouble = error === 'not-allowed' ? 'denied' : error === 'audio-capture' ? 'none' : 'unsupported';
+						onunable?.();
+						if (trouble === 'unsupported') canHear = false;
+						track('speech_tried', { where, how: trouble });
+					},
+					() => {
+						if (mine_attempt === attempt && phase === 'listening' && !finishing) startBudget();
+					}
+				);
+				if (mine_attempt !== attempt) {
+					stop();
+					return;
+				}
+				stopStt = stop;
 				gotStt = true;
 			} catch {
 				canHear = false;
 				stopStt = null;
+				sttOver = null;
 			}
 		}
 
 		if (!gotRecorder && !gotStt) {
 			phase = 'idle';
 			if (!trouble) trouble = 'unsupported';
+			onunable?.();
 			track('speech_tried', { where, how: 'unsupported' });
 			return;
 		}
+		// With recognition the clock starts when the microphone opens: reading a
+		// permission prompt must not cost a try. PROMPT_MS is the backstop.
+		if (gotStt) budget ??= setTimeout(() => void finish(), PROMPT_MS);
+		else startBudget();
+	}
+
+	function startBudget() {
+		clearTimeout(budget);
 		budget = setTimeout(() => void finish(), listenBudgetMs(text));
 	}
 
 	async function finish() {
-		if (phase !== 'listening') return;
+		if (phase !== 'listening' || finishing) return;
+		finishing = true;
 		const mine_attempt = attempt;
 		clearTimeout(budget);
-		stopStt?.();
-		stopStt = null;
+		clearTimeout(quiet);
+		if (stopStt) {
+			// The last words often arrive only after stop: grade what was said, not
+			// what had come through by then.
+			stopStt();
+			stopStt = null;
+			await Promise.race([sttOver, new Promise((resolve) => setTimeout(resolve, LAST_WORD_MS))]);
+			if (mine_attempt !== attempt) return;
+		}
 		const clip = recorder ? await recorder.stop() : null;
 		recorder = null;
 		if (mine_attempt !== attempt) return;
 		if (clip) mine = URL.createObjectURL(clip);
-		grade = canHear && heard.trim() ? gradeSpoken(heard, text) : null;
+		grade = heard.trim() ? gradeSpoken(heard, text, locale) : null;
 		phase = 'done';
-		onresult?.(grade);
+		finishing = false;
+		onresult?.(grade, grade ? 'heard' : clip && (!canHear || recognizerFailed) ? 'recorded' : 'nothing');
 		track('speech_tried', {
 			where,
 			how: grade ? 'heard' : clip ? 'recorded' : 'nothing',
 			...(grade ? { band: grade.band, score: grade.score } : {})
 		});
 		if (grade) {
-			announce([{ text: L.heard + ':' }, { text: heard, lang: locale }, { text: L.band[grade.band] }]);
+			announce([{ text: L.heard + ':' }, { text: heard, lang: locale }, { text: [`${grade.score}%. ${L.band[grade.band]}`, ...slips].join(' ') }]);
 		} else if (clip) {
 			announce(L.me);
 		}
 	}
+
+	/** A passed line's slips in words: what was heard, and what it should have been. */
+	const slips = $derived(
+		grade?.ok
+			? grade.marks.filter((m) => m.state !== 'hit').map((m) => (m.heard ? L.instead(m.word, m.heard) : L.missing(m.word)))
+			: []
+	);
 
 	function sayWord(word: string) {
 		void tts.speak(word, { locale });
@@ -293,10 +399,13 @@
 				</span>
 				<span class="note" data-band={grade.band}>
 					<Icon name={grade.ok ? 'check' : 'close'} size="1em" />
+					<span class="score tnum">{grade.score}%</span>
 					{L.band[grade.band]}
+					{#if !grade.ok}<span class="tap">{L.toPass}</span>{/if}
+					{#each slips as slip, i (i)}<span class="slip">{slip}</span>{/each}
 					{#if grade.band !== 'all'}<span class="tap">{L.tapWord}</span>{/if}
 				</span>
-			{:else if canHear}
+			{:else if canHear && !recognizerFailed}
 				<span class="note"><Icon name="close" size="1em" /> {L.nothing}</span>
 			{:else if mine}
 				<span class="note muted">{L.noHear}</span>
@@ -482,6 +591,16 @@
 	.note.muted {
 		font-weight: 400;
 		color: var(--ink-muted);
+	}
+
+	/* What went wrong in a line that passed: its own row, in the colour of a miss. */
+	.slip {
+		flex-basis: 100%;
+		color: var(--wrong);
+	}
+
+	.score {
+		font-weight: 700;
 	}
 
 	.compare {

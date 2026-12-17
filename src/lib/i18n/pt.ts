@@ -3781,16 +3781,36 @@ export const PT: Record<string, string> = {
 		"Este navegador não tem reconhecimento de voz. Compare com o modelo.",
 	"Nothing heard. Speak closer to the microphone, a little louder.":
 		"Nada foi ouvido. Fale mais perto do microfone e um pouco mais alto.",
+	"{n}% to pass":
+		"{n}% para passar",
+	"{n} of {total} phrases passed.":
+		"{n} de {total} frases aprovadas.",
+	"Tap “Say it” and say the phrase to go on.":
+		"Toque em “Diga” e diga a frase para continuar.",
+	"Not yet. Say it again: try {i} of {n}.":
+		"Ainda não. Diga de novo: tentativa {i} de {n}.",
+	"That was the last try. Go on to the next phrase.":
+		"Essa foi a última tentativa. Siga para a próxima frase.",
+	"Finish":
+		"Terminar",
+	"Next phrase":
+		"Próxima frase",
+	"All {total} phrases practised.":
+		"Você praticou todas as {total} frases.",
 	"Every word landed.":
 		"Cada palavra chegou.",
-	"Nearly. The marked words came out differently.":
-		"Quase. As palavras marcadas saíram diferentes.",
+	"Good, with a small mistake.":
+		"Bom, com um pequeno erro.",
+	"Heard: “{said}”. It should be “{word}”.":
+		"Ouvimos “{said}”. O certo é “{word}”.",
+	"“{word}” was not heard.":
+		"“{word}” não foi ouvido.",
 	"The marked words once more, slowly.":
 		"As palavras marcadas mais uma vez, devagar.",
 	"That was a different sentence. Hear it again.":
 		"Era outra frase. Ouça de novo.",
-	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
-		"O microfone ao lado de uma linha ou de uma carta de palavra escuta enquanto você fala. Quando seu navegador entende fala, as palavras voltam marcadas: normais se chegaram, sublinhadas se saíram diferentes, e cada uma toca sozinha quando você toca nela. Sua tentativa também é gravada, para você ouvir o modelo e depois sua própria voz. Nada sai do seu dispositivo.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. The recording stays on your device; to understand speech, your browser may use its own online service.":
+		"O microfone ao lado de uma linha ou de uma carta de palavra escuta enquanto você fala. Quando seu navegador entende fala, as palavras voltam marcadas: normais se chegaram, sublinhadas se saíram diferentes, e cada uma toca sozinha quando você toca nela. Sua tentativa também é gravada, para você ouvir o modelo e depois sua própria voz. A gravação fica no seu dispositivo; para entender a fala, seu navegador pode usar o próprio serviço on-line.",
 	"Text {n}":
 		"Texto {n}",
 	"Text":

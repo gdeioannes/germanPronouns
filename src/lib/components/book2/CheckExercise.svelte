@@ -18,6 +18,7 @@
 		n,
 		german = false,
 		saved = null,
+		listenHref = null,
 		onchecked
 	}: {
 		ex: Exercise;
@@ -25,6 +26,8 @@
 		german?: boolean;
 		/** The last result, shown until the reader checks again. */
 		saved?: { right: number; total: number } | null;
+		/** The recording a listening exercise is about (its code on paper). */
+		listenHref?: string | null;
 		onchecked?: (score: { right: number; total: number }) => void;
 	} = $props();
 	// The heading's id: unique on the page and free of spaces (aria-labelledby
@@ -58,6 +61,8 @@
 	}
 
 	const markOf = (i: number) => (results ? (ownRight.has(i) ? 'right' : results[i]?.mark) : null);
+	/** Short lines stand in two columns on a wide screen, as printed; a long one would break in half there. */
+	const short = $derived(ex.kind === 'circle' && ex.items.every((it) => plain(`${it.before}${it.options.join('')}${it.after ?? ''}`).length <= 31));
 	const label = (s: string) => plain(s).replace(/\s+/g, ' ').trim();
 </script>
 
@@ -96,9 +101,14 @@
 		{/if}
 	</header>
 
+	<!-- A new tab: the answers typed so far stay on this page. -->
+	{#if ex.listen && listenHref}
+		<a class="listen" href={listenHref} target="_blank" rel="noopener"><Icon name="volume" size="1.1em" /> {german ? bk.w.L.listen : bk.t('Listen')}</a>
+	{/if}
+
 	{#if ex.image}<img class="ex-img" src="/img/{ex.image}.webp" alt="" loading="lazy" />{/if}
 
-	<ol class="items" lang={bk.w.lang}>
+	<ol class="items {ex.kind}" class:short class:checked={!!results} lang={bk.w.lang}>
 		{#if ex.kind === 'write'}
 			{#each ex.items as it, i (i)}
 				<li>
@@ -139,9 +149,9 @@
 			{#each ex.items as it, i (i)}
 				<li>
 					<span class="line">{@html rich(it.before)}
-						<span class="options" role="radiogroup" aria-label="Choose">
-							{#each it.options as o (o)}
-								<button type="button" role="radio" aria-checked={answers[i] === o} class:picked={answers[i] === o} disabled={!!results} onclick={() => (answers[i] = o)}>{o}</button>
+						<span class="options" class:lead={!it.before.trim()} role="radiogroup" aria-label="Choose">
+							{#each it.options as o, k (o)}
+								{#if k}<i class="or" aria-hidden="true">/</i>{/if}<button type="button" role="radio" aria-checked={answers[i] === o} class:picked={answers[i] === o} class:no={answers[i] === o && markOf(i) === 'wrong'} disabled={!!results} onclick={() => (answers[i] = o)}>{o}</button>
 							{/each}
 						</span>
 						{#if it.after}{@html rich(it.after)}{/if}</span>
@@ -166,7 +176,7 @@
 					<span class="line"><span class="prompt">{w}</span>
 						<span class="options" role="radiogroup" aria-label={t('Column for {w}', { w })}>
 							{#each ex.columns as col, j (j)}
-								<button type="button" role="radio" aria-checked={answers[i] === String(j)} class:picked={answers[i] === String(j)} disabled={!!results} onclick={() => (answers[i] = String(j))}>{col}</button>
+								{#if j}<i class="or" aria-hidden="true">/</i>{/if}<button type="button" role="radio" aria-checked={answers[i] === String(j)} class:picked={answers[i] === String(j)} class:no={answers[i] === String(j) && markOf(i) === 'wrong'} disabled={!!results} onclick={() => (answers[i] = String(j))}>{col}</button>
 							{/each}
 						</span></span>
 					{@render verdict(i)}
@@ -187,69 +197,79 @@
 </section>
 
 <style>
-	/* One exercise as a card of paper: number, title, the items in tidy
-	   rows (prompt | answer), and the check at the foot. */
+	/* One exercise as the book prints it (companion/ExerciseBlock): the number
+	   in a navy disc, a serif title, words to circle, lines to write on. What
+	   the reader puts in is in ink; the check is done in red and green pen. */
 	.ex {
-		padding: 1.2rem 1.25rem 1.3rem;
-		border: 1px solid var(--line);
-		border-radius: 16px;
-		background: var(--surface);
-		box-shadow: 0 1px 2px rgb(0 0 0 / 0.04);
+		--pen: #2450a8;
+	}
+	.ex + :global(.ex) {
+		margin-top: 2.2rem;
 	}
 
 	header {
 		display: grid;
 		grid-template-columns: auto minmax(0, 1fr) auto;
-		gap: 0.75rem;
+		gap: 0.7rem;
 		align-items: start;
 	}
-
 	.n {
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		width: 2rem;
-		height: 2rem;
+		width: 1.75rem;
+		height: 1.75rem;
 		border-radius: 50%;
-		background: var(--accent-ink);
+		background: var(--navy);
 		color: #fff;
 		font-weight: 800;
 		font-size: 0.9rem;
 	}
-
 	h3 {
 		margin: 0;
-		font-size: 1.15rem;
-		line-height: 1.25;
-		color: var(--heading);
+		font-family: var(--serif, inherit);
+		font-size: 1.25rem;
+		line-height: 1.35;
+		color: var(--navy);
 	}
-
 	.how {
-		margin: 0.15rem 0 0;
+		margin: 0.05rem 0 0;
 		color: var(--ink-muted);
 		font-size: var(--step--1);
 	}
-
 	.score {
-		padding: 0.2rem 0.65rem;
+		padding: 0.1rem 0.6rem;
+		border: 2px solid var(--wrong);
 		border-radius: 999px;
-		background: var(--wrong-bg);
 		color: var(--wrong);
 		font-weight: 800;
 		font-variant-numeric: tabular-nums;
+		transform: rotate(-4deg);
 	}
-
 	.score.full {
-		background: var(--right-bg);
+		border-color: var(--right);
 		color: var(--right);
 	}
-
 	.score.last {
-		background: var(--surface-alt);
+		border-color: var(--line-strong);
 		color: var(--ink-muted);
 		font-weight: 600;
+		transform: none;
 	}
 
+	.listen {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		min-height: 2.75rem;
+		margin: 0.8rem 0 0;
+		padding: 0 1.1rem;
+		border-radius: 999px;
+		background: var(--navy);
+		color: #fff;
+		font-weight: 700;
+		text-decoration: none;
+	}
 	.ex-img {
 		display: block;
 		max-width: 16rem;
@@ -259,167 +279,195 @@
 
 	.items {
 		display: grid;
-		gap: 0;
-		margin: 1rem 0 1.1rem;
+		gap: 0.35rem 2rem;
+		margin: 0.8rem 0 1rem;
 		padding: 0;
 		list-style: none;
 	}
-	.items > li {
-		padding: 0.6rem 0;
-		border-bottom: 1px dashed var(--line);
-	}
-	.items > li:last-child {
-		border-bottom: 0;
-	}
-
 	.items li {
 		display: flex;
 		flex-direction: column;
-		gap: 0.3rem;
+		gap: 0.2rem;
+		min-width: 0;
+		padding: 0.3rem 0;
 	}
 
-	/* Prompt and answer side by side in one column grid, so every row lines up. */
 	label {
 		display: grid;
-		grid-template-columns: minmax(7rem, 13rem) minmax(0, 20rem);
-		gap: 0.4rem 1rem;
-		align-items: center;
+		gap: 0.1rem 1rem;
+		align-items: end;
 	}
-	@media (max-width: 30rem) {
-		label {
-			grid-template-columns: 1fr;
-		}
-	}
-
 	.prompt {
-		font-weight: 600;
+		font-weight: 700;
 	}
-
 	.line {
 		display: inline;
-		line-height: 2.3;
+		line-height: 2.5;
 	}
 
+	/* A line to write on, not a box to fill in. */
 	input,
 	select {
-		min-height: 2.5rem;
-		padding: 0.3rem 0.75rem;
-		border: 1.5px solid var(--line-strong);
-		border-radius: 10px;
-		background: var(--bg);
-		color: var(--ink);
+		box-sizing: border-box;
+		min-height: 2.75rem;
+		padding: 0.3rem 0.3rem 0.1rem;
+		border: 0;
+		border-bottom: 1.5px solid var(--navy);
+		border-radius: 0;
+		background: transparent;
+		color: var(--pen);
 		font: inherit;
+		/* Under 16px an iPhone zooms the page in when the line is tapped. */
+		font-size: max(1rem, 16px);
+		font-weight: 600;
+		opacity: 1;
 	}
-
+	input:disabled {
+		-webkit-text-fill-color: var(--pen);
+	}
+	input:focus,
+	select:focus {
+		outline: none;
+		border-bottom: 3px solid var(--accent-ink);
+		background: var(--accent-tint, var(--accent-soft));
+	}
 	label input,
 	label select {
 		width: 100%;
-		box-sizing: border-box;
 	}
-
 	input.gap {
 		width: 9rem;
 		max-width: 100%;
-	}
-
-	/* A browser's default text box is about 20 characters wide: beside a
-	   picture on a 320px phone it ran off the page. */
-	.tag input {
-		width: min(14rem, 100%);
-		box-sizing: border-box;
-	}
-
-	input:focus-visible,
-	select:focus-visible {
-		outline: 2px solid var(--accent-ink);
-		outline-offset: 1px;
-	}
-
-	.tag {
-		display: grid !important;
-		grid-template-columns: 4.5rem minmax(0, 1fr);
-		align-items: center;
-		column-gap: 0.75rem;
-	}
-
-	.tag img {
-		grid-row: span 2;
-		width: 4.5rem;
-		height: 4.5rem;
-		object-fit: contain;
-	}
-
-	.options {
-		display: inline-flex;
-		flex-wrap: wrap;
-		gap: 0.3rem;
-		margin: 0 0.3rem;
-		vertical-align: middle;
-	}
-
-	.options button {
 		min-height: 2.2rem;
-		padding: 0.2rem 0.7rem;
-		border: 1px solid var(--line-strong);
+		line-height: 1.4;
+	}
+
+	/* The picture check: pictures with a line each, side by side. */
+	.items.tags {
+		grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+		gap: 1.1rem 1rem;
+	}
+	.tag img {
+		align-self: center;
+		width: 6rem;
+		height: 6rem;
+		object-fit: contain;
+		border-radius: 8px;
+		background: #fbf5e4;
+	}
+	.tag .line {
+		display: flex;
+		align-items: baseline;
+		gap: 0.35rem;
+		line-height: 1.4;
+	}
+	.tag input {
+		flex: 1;
+		width: 100%;
+		min-width: 0;
+		text-align: center;
+	}
+
+	/* Words to circle, divided by a stroke as on paper. */
+	.options {
+		display: inline;
+		margin: 0 0.15rem;
+	}
+	/* A line that starts with its choice starts at the margin like the others. */
+	.options.lead {
+		margin-inline-start: -0.5rem;
+	}
+	.or {
+		margin: 0 0.2rem;
+		color: var(--ink-muted);
+		font-style: normal;
+	}
+	.options button {
+		min-height: 2.5rem;
+		padding: 0.1rem 0.5rem;
+		border: 2px solid transparent;
 		border-radius: 999px;
-		background: var(--bg);
-		color: var(--ink);
+		background: none;
+		color: var(--navy);
 		font: inherit;
+		font-weight: 700;
+		line-height: 1.3;
 		cursor: pointer;
 	}
 	.options button:hover:not(:disabled) {
-		border-color: var(--heading);
+		background: var(--accent-tint, var(--accent-soft));
 	}
-
+	/* The pen's circle: not quite round, not quite level. */
 	.options button.picked {
-		border-color: var(--heading);
-		background: var(--heading);
-		color: #fff;
+		border-color: var(--pen);
+		border-radius: 52% 48% 55% 45% / 60% 52% 48% 40%;
+		color: var(--pen);
+		rotate: -1deg;
+		animation: circle 0.18s var(--ease-out);
 	}
-
+	.checked .options button.picked {
+		border-color: var(--right);
+		color: var(--right);
+	}
+	.checked .options button.picked.no {
+		border-color: var(--wrong);
+		color: var(--wrong);
+		text-decoration: line-through;
+	}
+	.options button:focus-visible {
+		outline: 2px solid var(--accent-ink);
+		outline-offset: 2px;
+	}
 	.options button:disabled {
 		cursor: default;
 	}
+	@keyframes circle {
+		from {
+			scale: 1.15;
+			opacity: 0.4;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.options button.picked {
+			animation: none;
+		}
+	}
 
+	/* The teacher's pen. */
 	.verdict {
 		display: inline-flex;
 		flex-wrap: wrap;
 		gap: 0.3rem 0.5rem;
 		align-items: center;
 		font-size: var(--step--1);
+		font-weight: 600;
 	}
-
 	.verdict.right {
 		color: var(--right);
 	}
-
 	.verdict.capitals {
 		color: var(--ochre-ink);
 	}
-
 	.verdict.wrong {
 		color: var(--wrong);
 	}
-
 	.verdict.open {
 		color: var(--ink-muted);
 	}
-
 	.verdict b {
 		color: var(--ink);
 	}
-
 	.own {
-		padding: 0.1rem 0.5rem;
+		min-height: 2rem;
+		padding: 0.1rem 0.6rem;
 		border: 1px solid var(--line-strong);
-		border-radius: 4px;
+		border-radius: 999px;
 		background: none;
 		color: var(--ink-muted);
 		font: inherit;
 		font-size: 0.8rem;
 		cursor: pointer;
 	}
-
 	.note {
 		color: var(--ink-muted);
 		font-size: var(--step--1);
@@ -428,9 +476,10 @@
 	.btn {
 		display: inline-flex;
 		align-items: center;
+		justify-content: center;
 		gap: 0.4rem;
 		min-height: 2.75rem;
-		padding: 0 1.4rem;
+		padding: 0 1.6rem;
 		border: 2px solid var(--accent-ink);
 		border-radius: 999px;
 		background: var(--accent-ink);
@@ -439,10 +488,32 @@
 		font-weight: 700;
 		cursor: pointer;
 	}
-
 	.btn.ghost {
 		background: transparent;
 		color: var(--accent-ink);
+	}
+	.btn:focus-visible,
+	.listen:focus-visible {
+		outline: 2px solid var(--navy);
+		outline-offset: 2px;
+	}
+
+	/* Two columns where the printed page has them; the text under its title. */
+	@media (min-width: 44rem) {
+		.ex > :not(header) {
+			margin-inline-start: 2.45rem;
+		}
+		.items.short {
+			grid-template-columns: 1fr 1fr;
+		}
+		.items.write label,
+		.items.match label,
+		.items.clocks label {
+			grid-template-columns: fit-content(50%) minmax(0, 1fr);
+		}
+		.items.tags {
+			grid-template-columns: repeat(4, 1fr);
+		}
 	}
 
 	.sr {

@@ -64,6 +64,10 @@
 	let openN = -1;
 	/** Still settling on the page asked for: the zoom is fitted after the first layout, which moves every page. */
 	let landing = $state(false);
+	/** The block is framed at a readable size once; after that the zoom is the reader's. */
+	let framedBlock = false;
+	/** Takes the "opening" veil off the book (see the script in the head). */
+	const unveil = () => document.documentElement.classList.remove('book-opening');
 	const courseHref = $derived(page.data.site?.courseHref ?? '/');
 	const back = $derived(
 		fromQuiz
@@ -94,6 +98,7 @@
 			fit = savedFit === 'width' || savedFit === 'page' ? savedFit : window.innerWidth >= 1200 ? 'page' : 'width';
 		}
 		ready = true;
+		if (!openAt || navigator.webdriver) unveil();
 		if (openAt) {
 			landing = true;
 			// The reader's own first scroll, tap or key ends it: from then on the place is theirs.
@@ -104,6 +109,7 @@
 			let timer: ReturnType<typeof setTimeout> | undefined;
 			const mine = () => {
 				landing = false;
+				unveil();
 				shifts.disconnect();
 				clearTimeout(timer);
 				document.removeEventListener('visibilitychange', seen);
@@ -136,29 +142,69 @@
 		if (i < 0) return;
 		const pageEl = pages[i];
 		const under = (bar?.getBoundingClientRect().bottom ?? 0) + 12;
-		jumpBy(pageEl.getBoundingClientRect().top - under);
 		const [chapterId, part] = openAt.split('/');
-		const block = blockFor(pageEl, chapterId, part, openN);
-		if (block) {
-			const r = block.getBoundingClientRect();
-			// Already whole on the screen (a big screen showing the full page): leave the page where it is.
-			if (r.top < under || r.bottom > window.innerHeight - 8) jumpBy(r.top - under - 8);
-			if (marked !== block) {
-				marked = block;
-				if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-					block.animate(
-						[
-							{ boxShadow: '0 0 0 0 rgb(201 104 59 / 0)', backgroundColor: 'rgb(201 104 59 / 0)' },
-							{ boxShadow: '0 0 0 6px rgb(201 104 59 / 0.55)', backgroundColor: 'rgb(201 104 59 / 0.12)', offset: 0.25 },
-							{ boxShadow: '0 0 0 6px rgb(201 104 59 / 0.55)', backgroundColor: 'rgb(201 104 59 / 0.12)', offset: 0.7 },
-							{ boxShadow: '0 0 0 0 rgb(201 104 59 / 0)', backgroundColor: 'rgb(201 104 59 / 0)' }
-						],
-						{ duration: 2600, easing: 'ease-in-out' }
-					);
-				}
-			}
+		const block = targetOf(pageEl, chapterId, part, openN);
+		// A word page is one picture: it is shown whole, as the view is.
+		if (!framedBlock && viewerWidth && (block || part !== 'woerter')) {
+			framedBlock = true;
+			frameBlock(block ?? pageEl);
+			return; // the new zoom lays the book out again, and lands again
 		}
+		jumpBy(pageEl.getBoundingClientRect().top - under);
+		if (block && viewer) {
+			const r = block.getBoundingClientRect();
+			const v = viewer.getBoundingClientRect();
+			// A little of what stands above it stays in view; a block near the top keeps the page's head.
+			const room = Math.max(16, Math.min((window.innerHeight - under - r.height) / 3, 160));
+			if (r.top > under + room) jumpBy(r.top - under - room);
+			// Across: centred, or from its left edge when it is wider than the screen.
+			const wide = r.width > viewer.clientWidth - 24;
+			viewer.scrollLeft += wide ? r.left - v.left - 12 : r.left + r.width / 2 - v.left - viewer.clientWidth / 2;
+			mark(block);
+		} else if (viewer && framedBlock) {
+			// The page from its top, its text against the left edge (the margins are 18 mm).
+			const r = pageEl.getBoundingClientRect();
+			if (r.width > viewer.clientWidth) viewer.scrollLeft += r.left + 14 * PX_PER_MM * scale - viewer.getBoundingClientRect().left;
+		}
+		unveil();
 		readPage();
+	}
+	/** What to frame on the page: the block the link names, else the text of a reading page; null is the page as a whole. */
+	function targetOf(pageEl: HTMLElement, chapterId: string, part: string, n: number): HTMLElement | null {
+		if (part === 'woerter') return null;
+		const named = blockFor(pageEl, chapterId, part, n);
+		// A single line is a caption that happens to say the same, not the block.
+		// The page's own title means all of the page, and boxing a title points at nothing.
+		if (named && !named.closest('header.head') && named.getBoundingClientRect().height > pageEl.getBoundingClientRect().height * 0.025) return named;
+		return part === 'lesen' ? pageEl.querySelector<HTMLElement>('.dialogue') : null;
+	}
+	/**
+	 * The zoom that makes a block readable: as wide as the screen allows, never
+	 * so small that a phone shows a page of grey lines, one page at a time.
+	 * The reader's saved view is left as it is.
+	 */
+	function frameBlock(block: HTMLElement) {
+		const natural = block.getBoundingClientRect().width / scale;
+		const phone = viewerWidth < 760;
+		spread = false;
+		fit = null;
+		manual = phone
+			? Math.min(1.1, Math.max(0.78, (viewerWidth - 28) / natural))
+			: Math.min(1.2, Math.max(0.6, widthScale1()));
+	}
+	/** One page across the screen, whatever the view is now. */
+	const widthScale1 = () => (viewerWidth - 32) / (210 * PX_PER_MM);
+	/** The block stays outlined while the reader is here, with one soft pulse to catch the eye. */
+	function mark(block: HTMLElement) {
+		if (marked === block) return;
+		marked?.classList.remove('here');
+		marked = block;
+		block.classList.add('here');
+		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+		block.animate([{ backgroundColor: 'rgb(201 104 59 / 0)' }, { backgroundColor: 'rgb(201 104 59 / 0.16)', offset: 0.3 }, { backgroundColor: 'rgb(201 104 59 / 0)' }], {
+			duration: 2200,
+			easing: 'ease-in-out'
+		});
 	}
 	/**
 	 * The block an exercise link names, in whatever language the book is shown.
@@ -206,7 +252,7 @@
 	/** The block of a page whose heading is the label ("Übung 1 · du or Sie?" also by either half). */
 	function blockNamed(pageEl: HTMLElement, label: string): HTMLElement | null {
 		// "Übung 5 · …": the exercise with that number on the page, whatever its title reads in this edition.
-		const number = /^Übung (\d+)/.exec(label)?.[1];
+		const number = /^(?:Übung|Exercise|Ejercicio|Exercício) (\d+)/.exec(label)?.[1];
 		if (number) {
 			const ex = [...pageEl.querySelectorAll<HTMLElement>('section.ex')].find((s) => s.querySelector('header .n')?.textContent?.trim() === number);
 			if (ex) return ex;
@@ -242,7 +288,7 @@
 			const pageEl = bookPages().find((p) => p.dataset.at === at);
 			const [chapterId, part] = at.split('/');
 			const label = book.chapters.find((c) => c.id === chapterId)?.appQuizzes?.[part]?.[n]?.for ?? '';
-			const el = pageEl ? blockFor(pageEl, chapterId, part, n) : null;
+			const el = pageEl ? targetOf(pageEl, chapterId, part, n) : null;
 			return { page: !!pageEl, label, found: !!el, el };
 		};
 	}
@@ -495,6 +541,10 @@
 	     with the zoom would change that width, and the scale, and the height,
 	     and the scrollbar again: its gutter stays reserved on this page. -->
 	<style>html { scrollbar-gutter: stable; }</style>
+	<!-- A link to one page (?at=): the prerendered book would first show its
+	     cover at print size, until the app has started and found the page. The
+	     book stays veiled until then (at most 8 s, should the app not start). -->
+	{@html `<script>if(/[?&]at=/.test(location.search)&&!navigator.webdriver){var h=document.documentElement;h.classList.add('book-opening');setTimeout(function(){h.classList.remove('book-opening')},8000)}</script>`}
 </svelte:head>
 
 {#if !cover}
@@ -507,8 +557,12 @@
 			<a class="back-link" href={back.href}><Icon name="arrowLeft" size="1em" /> {back.label}</a>
 			<span class="book-title"><strong lang={W.lang}>{book.title}</strong> · <span lang={W.lang}>{book.subtitle}</span> · <span>{t('{n} chapters', { n: book.chapters.length })}</span></span>
 		</div>
-		<div class="dl-bar" bind:this={bar} bind:offsetHeight={barHeight}>
-			<div class="seg" role="group" aria-label={t('Page view')}>
+		<div class="dl-bar" class:from-quiz={fromQuiz} bind:this={bar} bind:offsetHeight={barHeight}>
+			{#if fromQuiz}
+				<!-- The title row above scrolls away with the landing: the way back stays in the bar. -->
+				<a class="btn to-quiz" href={back.href} title={back.label} aria-label={back.label}><Icon name="arrowLeft" size="1em" /> <span class="lbl">{back.label}</span></a>
+			{/if}
+			<div class="seg view" role="group" aria-label={t('Page view')}>
 				<button type="button" aria-pressed={!spread} title={t('One page')} onclick={() => setSpread(false)}>
 					<svg viewBox="0 0 20 16" aria-hidden="true"><rect x="6" y="1.5" width="8.5" height="13" rx="1" /></svg>
 					<span class="lbl">{t('One page')}</span>
@@ -615,6 +669,41 @@
 </main>
 
 <style>
+	/* Opening at a page: a quiet spinner where the book will be. */
+	:global(html.book-opening) .viewer { visibility: hidden; }
+	:global(html.book-opening) main::after {
+		content: '';
+		position: fixed;
+		top: 50%;
+		left: 50%;
+		width: 36px;
+		height: 36px;
+		margin: -18px 0 0 -18px;
+		border: 4px solid var(--line, #ddd);
+		border-top-color: var(--accent, #c9683b);
+		border-radius: 50%;
+		animation: opening 0.9s linear infinite;
+	}
+	@keyframes opening { to { transform: rotate(1turn); } }
+	@media (prefers-reduced-motion: reduce) {
+		:global(html.book-opening) main::after { animation-duration: 4s; }
+	}
+
+	/* The block the exercise practises. */
+	@media screen {
+		.viewer :global(.here) {
+			outline: 3px solid rgb(201 104 59 / 0.75);
+			outline-offset: 6px;
+			border-radius: 4px;
+		}
+	}
+
+	/* With the way back in it the bar needs more room: the actions as icons, so it stays one row. */
+	@media (max-width: 1640px) {
+		.dl-bar.from-quiz .btn:not(.to-quiz) .lbl { display: none; }
+	}
+	.dl-bar .to-quiz { border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); }
+
 	/* The bar below stays pinned; the nav scrolls away with the page rather
 	   than stacking two sticky bars. */
 	.chrome :global(.mini) {
@@ -739,6 +828,8 @@
 		.seg button { min-width: 36px; min-height: 36px; padding: 0; }
 		.pct { min-width: 2.7em; font-size: 0.8rem; }
 		.dl-bar .btn { min-width: 36px; min-height: 36px; padding: 0; justify-content: center; }
+		/* Two pages side by side are no use on a phone: the way back takes their room. */
+		.dl-bar.from-quiz .view { display: none; }
 		.pager {
 			position: fixed;
 			left: 50%;

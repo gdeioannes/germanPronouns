@@ -3705,16 +3705,36 @@ export const UK: Record<string, string> = {
 		"Цей браузер не розпізнає мовлення. Порівняй себе зі зразком.",
 	"Nothing heard. Speak closer to the microphone, a little louder.":
 		"Нічого не почуто. Говори ближче до мікрофона й трохи гучніше.",
+	"{n}% to pass":
+		"{n}% для заліку",
+	"{n} of {total} phrases passed.":
+		"Зараховано фраз: {n} з {total}.",
+	"Tap “Say it” and say the phrase to go on.":
+		"Натисни «Скажи це» і скажи фразу, щоб продовжити.",
+	"Not yet. Say it again: try {i} of {n}.":
+		"Ще ні. Скажи ще раз: спроба {i} з {n}.",
+	"That was the last try. Go on to the next phrase.":
+		"Це була остання спроба. Переходь до наступної фрази.",
+	"Finish":
+		"Завершити",
+	"Next phrase":
+		"Наступна фраза",
+	"All {total} phrases practised.":
+		"Усі фрази відпрацьовано: {total}.",
 	"Every word landed.":
 		"Кожне слово на місці.",
-	"Nearly. The marked words came out differently.":
-		"Майже. Позначені слова прозвучали інакше.",
+	"Good, with a small mistake.":
+		"Добре, з невеликою помилкою.",
+	"Heard: “{said}”. It should be “{word}”.":
+		"Почуто: «{said}». Правильно: «{word}».",
+	"“{word}” was not heard.":
+		"Слово «{word}» не прозвучало.",
 	"The marked words once more, slowly.":
 		"Позначені слова ще раз, повільно.",
 	"That was a different sentence. Hear it again.":
 		"Це було інше речення. Послухай його ще раз.",
-	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. Nothing leaves your device.":
-		"Мікрофон біля рядка чи картки слова слухає, поки ти говориш. Якщо браузер розуміє мовлення, слова повертаються позначеними: звичайні, якщо вдалися, підкреслені, якщо прозвучали інакше; кожне можна почути окремо дотиком. Твою спробу також записано, тож можна послухати зразок, а потім себе. Нічого не залишає твій пристрій.",
+	"The microphone beside a line or a word card listens while you say it. Where your browser understands speech, the words come back marked: plain if they landed, underlined if they came out differently, and each one plays alone when you tap it. Your attempt is also recorded, so you can hear the model and then yourself. The recording stays on your device; to understand speech, your browser may use its own online service.":
+		"Мікрофон біля рядка чи картки слова слухає, поки ти говориш. Якщо браузер розуміє мовлення, слова повертаються позначеними: звичайні, якщо вдалися, підкреслені, якщо прозвучали інакше; кожне можна почути окремо дотиком. Твою спробу також записано, тож можна послухати зразок, а потім себе. Запис лишається на твоєму пристрої; щоб розпізнати мовлення, браузер може користуватися власним онлайн-сервісом.",
 	"Text {n}": "Текст {n}",
 	"Text": "Текст",
 	"Slower": "Повільніше",
