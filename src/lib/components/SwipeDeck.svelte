@@ -726,6 +726,11 @@
 					{@const started = card.kind === 'continue' || inProgress.has(card.quiz.id)}
 					{@const ph = photoOf(card)}
 					{@const lk = look(card)}
+					<!-- The top card is a named group, not a button: a button's insides are
+					     flattened for screen readers, which hid the book chip link (axe
+					     nested-interactive). Enter and the arrows still play it (onKey), and
+					     the Skip / Let's go buttons below do the same as real buttons. -->
+					<!-- svelte-ignore a11y_no_noninteractive_tabindex (focusable on purpose: it takes Enter and the arrows) -->
 					<div
 						class="card"
 						class:has-photo={!!ph}
@@ -740,7 +745,7 @@
 							: stackStyle(depth)} animation-delay: {i * 70}ms;"
 						tabindex={isTop ? 0 : -1}
 						inert={!introDone || undefined}
-						role="button"
+						role={isTop ? 'group' : undefined}
 						aria-label={isTop
 							? t('{title}. {kind}, card {i} of {n}, {level}, {flavour}{started}. {reason} Press Enter to start, or the left arrow to skip.', { title: card.quiz.title, kind: t(DECK_KIND_LABELS[card.kind]), i: handSize - deck.length + 1, n: handSize, level: card.quiz.level ?? '', flavour: cardFlavour(card), started: started ? t(', in progress') : '', reason: card.reason })
 							: undefined}

@@ -369,7 +369,9 @@
 		<span><b>{c.n}</b> · <span lang={W.lang}>{c.title}</span> · <i lang={W.lang}>{c.world}</i></span>
 		<span class="folio tnum">{data.pages[id]}</span>
 	</footer>
-	<nav class="turn" aria-label={german ? 'Teile des Kapitels' : t('Parts of the chapter')}>
+	<!-- A plain row, not a <nav>: it repeats under every page, and ten landmarks
+	     with one name drown out the chapter's tabs (axe landmark-unique). -->
+	<div class="turn">
 		{#if views[i - 1]}
 			<a href="#{views[i - 1]}"><Icon name="arrowLeft" size="1.1em" /> <span lang={W.lang}>{viewTitle(views[i - 1])}</span></a>
 		{:else if data.prev}
@@ -380,7 +382,7 @@
 		{:else if data.next}
 			<a class="next" href={chapterHref(data.next.id)}><span lang={W.lang}>{data.next.title}</span> <Icon name="arrowRight" size="1.1em" /></a>
 		{/if}
-	</nav>
+	</div>
 {/snippet}
 
 <Seo

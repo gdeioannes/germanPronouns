@@ -1068,7 +1068,7 @@
 		transform: translateX(-0.8rem) rotate(-3deg);
 	}
 	.blocks b:nth-child(4) {
-		background: #5d7f6b;
+		background: #557564; /* #5d7f6b was 4.45:1 under white text */
 		transform: translateX(0.5rem);
 	}
 

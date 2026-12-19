@@ -10,7 +10,7 @@ import { LITERATURE } from '$lib/content/literature';
 import { CHARTS_BOOK } from '$lib/content/charts';
 import { ISSUES } from '$lib/content/newsletter';
 import { GERMAN_FAQ } from '$lib/content/germanFaq';
-import { BOOKS, bookPageHref, bookPdf, printedBooksOf } from '$lib/content/books';
+import { BOOKS, bookPageHref, bookPdf, hasLocalPdf, printedBooksOf } from '$lib/content/books';
 import { ENGLISH_COURSE } from '$lib/domain/learning';
 import { ENGLISH_BOOKS_PATH, ENGLISH_LEVEL_TEST, ENGLISH_NEWS_PATH } from '$lib/i18n/paths';
 import type { LocalLang, UiLang } from '$lib/i18n/lang.svelte';
@@ -89,15 +89,17 @@ export const GET: RequestHandler = async () => {
 		}
 	}
 
-	// The English books (Spanish only): each printed one's own page and its PDF.
+	// The English books: each printed one's own page in every language of the
+	// course (the Portuguese page exists, and is the Spanish one's hreflang twin,
+	// even before its own edition is printed), and its PDF in each edition there is.
 	for (const book of printedBooksOf(ENGLISH_COURSE)) {
-		urls.push({
-			loc: bookPageHref(book),
-			lastmod: lastModified('src/lib/components/BookPage.svelte', `assets/content/book2/${ENGLISH_COURSE}/${book.file}.json`),
-			priority: '0.8'
-		});
-		const href = bookPdf(book, 'es');
-		if (!/^https?:/.test(href)) urls.push({ loc: href, lastmod: lastModified(`static${href}`), priority: '0.6' });
+		const lastmod = lastModified('src/lib/components/BookPage.svelte', `assets/content/book2/${ENGLISH_COURSE}/${book.file}.json`);
+		for (const l of ENGLISH_INDEXED) {
+			urls.push({ loc: bookPageHref(book, l), lastmod, priority: '0.8' });
+			if (l !== 'es' && !hasLocalPdf(book, l)) continue;
+			const href = bookPdf(book, l);
+			if (!/^https?:/.test(href)) urls.push({ loc: href, lastmod: lastModified(`static${href}`), priority: '0.6' });
+		}
 	}
 
 	// The annotated editions themselves: a search engine indexes a PDF's text,
