@@ -52,15 +52,28 @@
 		skipLabel?: string;
 	} = $props();
 
-	const rows = untrack(() => pairs);
+	const all = untrack(() => pairs);
+	/**
+	 * At most this many pairs on the board, so it fits one screen without
+	 * scrolling. A longer list is played in turns: each new deal starts where
+	 * the last one stopped, so every word comes up.
+	 */
+	const BOARD = 8;
+	function boardAt(deal: number): WarmupPair[] {
+		if (all.length <= BOARD) return all;
+		const start = (deal * BOARD) % all.length;
+		return Array.from({ length: BOARD }, (_, i) => all[(start + i) % all.length]);
+	}
+	let dealt = 0;
+	let rows = $state<WarmupPair[]>(boardAt(0));
 	/** The language taught: German, or English in the English course. */
 	const taught = untrack(() => learning(locale));
-	const ids = rows.map((p) => p.id);
-	const byId = Object.fromEntries(rows.map((p) => [p.id, p]));
+	const ids = $derived(rows.map((p) => p.id));
+	const byId = Object.fromEntries(all.map((p) => [p.id, p]));
 
 	let phase = $state<'learn' | 'shuffle' | 'play' | 'done'>('learn');
 	/** The German column, top to bottom. */
-	let order = $state<string[]>([...ids]);
+	let order = $state<string[]>(untrack(() => rows.map((p) => p.id)));
 	/** English rows found, and the German tiles that found them. */
 	let foundRows = $state<string[]>([]);
 	let foundTiles = $state<string[]>([]);
@@ -91,6 +104,8 @@
 		foundRows = [];
 		foundTiles = [];
 		pick = null;
+		rows = boardAt(dealt++);
+		order = rows.map((p) => p.id);
 		if (calm) {
 			order = shuffleTiles(ids);
 			phase = 'play';
@@ -123,7 +138,7 @@
 		const tile = side === 'de' ? id : pick.id;
 		const first = pick.id;
 		pick = null;
-		if (pairMatches(rows, row, tile)) {
+		if (pairMatches(all, row, tile)) {
 			const more = onTry(row, true);
 			foundRows = [...foundRows, row];
 			foundTiles = [...foundTiles, tile];

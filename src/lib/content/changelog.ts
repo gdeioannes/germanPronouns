@@ -76,6 +76,32 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-19",
+    course: "all",
+    title: "The matching game fits on one screen",
+    items: [
+      "The matching game now shows at most 8 pairs at a time, so the whole board fits on the screen and you no longer scroll up and down to find a partner.",
+      "An exercise with 9 words still plays all of them: when you clear the board, the next one starts with the word that was left out.",
+      "How it was done: by AI (Claude Opus 5.5).",
+    ],
+    es: {
+      title: "El juego de parejas cabe en una pantalla",
+      items: [
+        "El juego de parejas muestra ahora como máximo 8 parejas a la vez, así que todo el tablero cabe en la pantalla y ya no tienes que subir y bajar para encontrar una pareja.",
+        "Un ejercicio con 9 palabras sigue usándolas todas: cuando completas el tablero, el siguiente empieza con la palabra que había quedado fuera.",
+        "Cómo se hizo: con IA (Claude Opus 5.5).",
+      ],
+    },
+    pt: {
+      title: "O jogo de pares cabe numa tela",
+      items: [
+        "O jogo de pares agora mostra no máximo 8 pares de cada vez, então o tabuleiro inteiro cabe na tela e você não precisa mais subir e descer para achar um par.",
+        "Um exercício com 9 palavras continua usando todas: quando você completa o tabuleiro, o próximo começa com a palavra que tinha ficado de fora.",
+        "Como foi feito: com IA (Claude Opus 5.5).",
+      ],
+    },
+  },
+  {
     date: "2026-12-17",
     course: "all",
     title: "The book opens on the page you need",
