@@ -241,8 +241,8 @@ export const UK: Record<string, string> = {
 		"Чи готує це до іспиту?",
 	"How is AI used?":
 		"Як використовується ШІ?",
-	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
-		"Ілюстрації та голоси для аудіо згенеровані, а уроки, вправи й книжки написано і перевірено за допомогою ШІ (Claude від Anthropic). Жоден учитель чи носій мови курс іще не перевіряв. Нічого з того, що ти робиш, не надсилається до ШІ. Більше на сторінці «Про проєкт».",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). Nothing you do is sent to an AI. More on the About page.":
+		"Ілюстрації та голоси для аудіо згенеровані, а уроки, вправи й книжки написано і перевірено за допомогою ШІ (Claude від Anthropic). Нічого з того, що ти робиш, не надсилається до ШІ. Більше на сторінці «Про проєкт».",
 	"Before your first card":
 		"Перед першою карткою",
 	"Where do you start?":

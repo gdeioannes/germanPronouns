@@ -146,8 +146,8 @@ export const TR: Record<string, string> = {
 		'Evet. Bir web sitesi olduğu için telefonda, tablette ya da bilgisayarda her tarayıcıda çalışır, bir şey kurman gerekmez.',
 	'Does it prepare me for an exam?': 'Beni bir sınava hazırlar mı?',
 	'How is AI used?': 'Yapay zekâ nasıl kullanılıyor?',
-	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
-		'Resimler ve ses kayıtlarındaki sesler yapay zekâyla üretilir; dersler, alıştırmalar ve kitaplar da yapay zekâyla (Anthropic’in Claude modelleri) yazılır ve kontrol edilir. Kursu henüz hiçbir öğretmen ya da anadili Almanca olan biri gözden geçirmedi. Türkçe açıklamalar yapay zekâyla çevrildi. Yaptığın hiçbir şey bir yapay zekâya gönderilmez. Ayrıntılar Hakkında sayfasında.',
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). Nothing you do is sent to an AI. More on the About page.":
+		'Resimler ve ses kayıtlarındaki sesler yapay zekâyla üretilir; dersler, alıştırmalar ve kitaplar da yapay zekâyla (Anthropic’in Claude modelleri) yazılır ve kontrol edilir. Türkçe açıklamalar yapay zekâyla çevrildi. Yaptığın hiçbir şey bir yapay zekâya gönderilmez. Ayrıntılar Hakkında sayfasında.',
 
 	// ── Start ────────────────────────────────────────────────
 	'Before your first card': 'İlk kartından önce',

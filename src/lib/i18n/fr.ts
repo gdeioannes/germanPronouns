@@ -241,8 +241,8 @@ export const FR: Record<string, string> = {
 		"Est-ce que ça prépare à un examen ?",
 	"How is AI used?":
 		"Comment l'IA est-elle utilisée ?",
-	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
-		"Les illustrations et les voix audio sont générées, et les leçons, les exercices et les livres sont rédigés et relus avec l'IA (Claude, d'Anthropic). Aucun enseignant ni locuteur natif n'a encore relu le cours. Rien de ce que vous faites n'est envoyé à une IA. Plus d'informations sur la page À propos.",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). Nothing you do is sent to an AI. More on the About page.":
+		"Les illustrations et les voix audio sont générées, et les leçons, les exercices et les livres sont rédigés et relus avec l'IA (Claude, d'Anthropic). Rien de ce que vous faites n'est envoyé à une IA. Plus d'informations sur la page À propos.",
 	"Before your first card":
 		"Avant votre première carte",
 	"Where do you start?":

@@ -2517,8 +2517,8 @@ export const AR: Record<string, string> = {
 		"هل يحضّرني لامتحان؟",
 	"How is AI used?":
 		"كيف يُستعمل الذكاء الاصطناعي؟",
-	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page.":
-		"الرسوم والأصوات مولَّدة، والدروس والتمارين والكتب تُكتب وتُراجَع بالذكاء الاصطناعي (Claude من Anthropic). لم يراجع الدورةَ بعدُ أي معلّم أو متحدث أصلي. ولا يُرسل أي شيء تفعله إلى ذكاء اصطناعي. المزيد في صفحة «عن الموقع».",
+	"Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). Nothing you do is sent to an AI. More on the About page.":
+		"الرسوم والأصوات مولَّدة، والدروس والتمارين والكتب تُكتب وتُراجَع بالذكاء الاصطناعي (Claude من Anthropic). ولا يُرسل أي شيء تفعله إلى ذكاء اصطناعي. المزيد في صفحة «عن الموقع».",
 	"You are at the very start: greetings, numbers, family and the words around the house. Every new word counts double here.":
 		"أنت في البداية تمامًا: التحيات، والأعداد، والعائلة، وكلمات البيت. كل كلمة جديدة هنا تُحسب مرتين.",
 	"You know the first basics. Next come the words for a day: shopping, getting around town, the time, the weather and how you feel.":

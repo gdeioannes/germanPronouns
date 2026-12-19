@@ -115,7 +115,7 @@
 				<ul>
 					<li><strong>Resimler</strong>: her çizim, benim yazdığım ve seçtiğim tarif ve stille Google’ın Gemini görsel modeliyle üretiliyor.</li>
 					<li><strong>Ses</strong>: duyduğun Almanca, kayıtlı insan sesleri değil, Google Cloud Text-to-Speech yapay sinir ağı sesleri.</li>
-					<li><strong>Dersler ve alıştırmalar</strong>: açıklamalar, örnek cümleler, sorular ve kitaplar Anthropic’in Claude Fable 5.2 ve Claude Opus modelleriyle yazılıyor. Neyin yapılacağına ben karar veriyorum ve sonucu, özellikle düzeni ve tasarımı gözden geçiriyorum; her satırı kendim okumuyorum. Kontrolü de yapay zekâ yapıyor: Almancayı Claude Sonnet ajanları düzeltiyor, Claude Fable 5.2 ya da Claude Opus her bulguyu uygulamadan önce kontrol ediyor. <strong class="key">Kursu henüz hiçbir öğretmen, anadili Almanca olan biri ya da dışarıdan bir öğrenci kontrol etmedi.</strong></li>
+					<li><strong>Dersler ve alıştırmalar</strong>: açıklamalar, örnek cümleler, sorular ve kitaplar Anthropic’in Claude Fable 5.2 ve Claude Opus modelleriyle yazılıyor. Neyin yapılacağına ben karar veriyorum ve sonucu, özellikle düzeni ve tasarımı gözden geçiriyorum; her satırı kendim okumuyorum. Kontrolü de yapay zekâ yapıyor: Almancayı Claude Sonnet ajanları düzeltiyor, Claude Fable 5.2 ya da Claude Opus her bulguyu uygulamadan önce kontrol ediyor. Kursu henüz hiçbir öğretmen baştan sona okumadı.</li>
 					<li><strong>Türkçe</strong>: Türkçe açıklamalar ve arayüz Claude Sonnet ajanlarıyla çevrildi ve Türkçe konuşanlar için yeniden yazıldı. Henüz anadili Türkçe olan biri tarafından kontrol edilmedi: bir hata görürsen lütfen yaz.</li>
 					<li><strong>Kod</strong>: uygulamayı bir yapay zekâ kodlama asistanı olan Claude Code ile yazıyorum.</li>
 				</ul>
@@ -123,6 +123,7 @@
 					<strong class="key">Hiçbiri senin üzerinde çalışmaz</strong>: hiçbir yapay zekâ cevaplarını ya da
 					ilerlemeni okumaz; konuşma alıştırması seni kendi seçtiğin bir asistana yönlendirir. Yapay
 					zekâ yine de hata yapabilir ve bazıları gözümden kaçabilir. Bir tane görürsen lütfen söyle.
+					Almanca ya da İngilizce öğretiyorsan yardımına çok sevinirim: <a href="/contact">bana yaz</a>.
 				</p>
 			</div>
 		</section>
@@ -249,14 +250,15 @@
 				<ul>
 					<li><strong>الصور</strong>: كل رسم مولَّد بنموذج الصور Gemini من Google، من أوصاف وأسلوب أكتبها وأختارها بنفسي.</li>
 					<li><strong>الصوت</strong>: الألمانية التي تسمعها تنطقها أصوات عصبية من Google Cloud Text-to-Speech، لا أشخاص مسجَّلون.</li>
-					<li><strong>الدروس والتمارين</strong>: تُكتب الشروح والجمل الأمثلة والأسئلة والكتب بنموذجَي Claude Fable 5.2 وClaude Opus من Anthropic. أنا أقرر ما يُصنع، وأراجع النتيجة، خصوصًا التنسيق والتصميم؛ ولا أقرأ كل سطر بنفسي. والمراجعة أيضًا بالذكاء الاصطناعي: وكلاء Claude Sonnet يدققون الألمانية، وClaude Fable 5.2 أو Claude Opus يتحقق من كل ملاحظة قبل تطبيقها. <strong class="key">لم يراجع الدورةَ بعدُ أيُّ معلم أو متحدث أصلي أو متعلم من الخارج.</strong></li>
+					<li><strong>الدروس والتمارين</strong>: تُكتب الشروح والجمل الأمثلة والأسئلة والكتب بنموذجَي Claude Fable 5.2 وClaude Opus من Anthropic. أنا أقرر ما يُصنع، وأراجع النتيجة، خصوصًا التنسيق والتصميم؛ ولا أقرأ كل سطر بنفسي. والمراجعة أيضًا بالذكاء الاصطناعي: وكلاء Claude Sonnet يدققون الألمانية، وClaude Fable 5.2 أو Claude Opus يتحقق من كل ملاحظة قبل تطبيقها. ولم يقرأ أي معلم الدورة كاملةً بعد.</li>
 					<li><strong>العربية</strong>: الشروح والواجهة بالعربية ترجمها وكلاء Claude Sonnet وأعادوا كتابتها للناطقين بالعربية. لم يراجعها بعدُ متحدث أصلي بالعربية: إن رأيت خطأ فاكتب لي من فضلك.</li>
 					<li><strong>البرمجة</strong>: أكتب التطبيق مع Claude Code، وهو مساعد برمجة بالذكاء الاصطناعي.</li>
 				</ul>
 				<p>
 					<strong class="key">لا شيء من ذلك يعمل عليك</strong>: لا ذكاء اصطناعي يقرأ إجاباتك أو تقدّمك،
 					وتمرين الكلام ينقلك إلى مساعد تختاره أنت. ومع ذلك يخطئ الذكاء الاصطناعي، وقد يفوتني بعض
-					الأخطاء. إن رأيت واحدًا فأخبرني من فضلك.
+					الأخطاء. إن رأيت واحدًا فأخبرني من فضلك. وإن كنت تدرّس الألمانية أو الإنجليزية فسيسعدني
+					أن تساعدني: <a href="/contact">راسلني</a>.
 				</p>
 			</div>
 		</section>
@@ -383,7 +385,7 @@
 				<ul>
 					<li><strong>Зображення</strong>: кожен малюнок згенеровано моделлю зображень Gemini від Google за описами і стилем, які пишу і вибираю я.</li>
 					<li><strong>Аудіо</strong>: німецьку, яку ти чуєш, озвучують нейронні голоси Google Cloud Text-to-Speech, а не записані люди.</li>
-					<li><strong>Уроки і вправи</strong>: пояснення, приклади речень, запитання і книжки написано за допомогою Claude Fable 5.2 і Claude Opus від Anthropic. Я вирішую, що робити, і переглядаю результат, переважно верстку й дизайн; кожен рядок я сам не читаю. Перевірку теж робить ШІ: агенти Claude Sonnet вичитують німецьку, а Claude Fable 5.2 або Claude Opus перевіряє кожну знахідку, перш ніж її внести. <strong class="key">Жоден викладач, носій мови чи сторонній учень курс ще не перевіряв.</strong></li>
+					<li><strong>Уроки і вправи</strong>: пояснення, приклади речень, запитання і книжки написано за допомогою Claude Fable 5.2 і Claude Opus від Anthropic. Я вирішую, що робити, і переглядаю результат, переважно верстку й дизайн; кожен рядок я сам не читаю. Перевірку теж робить ШІ: агенти Claude Sonnet вичитують німецьку, а Claude Fable 5.2 або Claude Opus перевіряє кожну знахідку, перш ніж її внести. Жоден викладач ще не прочитав курс повністю.</li>
 					<li><strong>Українська</strong>: пояснення та інтерфейс українською переклали агенти Claude Sonnet і переписали для україномовних. Носій мови їх ще не перевіряв: якщо бачиш помилку, напиши мені, будь ласка.</li>
 					<li><strong>Код</strong>: я пишу застосунок разом із Claude Code, помічником з програмування на основі ШІ.</li>
 				</ul>
@@ -391,6 +393,7 @@
 					<strong class="key">Ніщо з цього не працює з тобою</strong>: жоден ШІ не читає твоїх відповідей чи
 					поступу, а вправа з говоріння веде тебе до помічника, якого обираєш ти. І все ж ШІ
 					помиляється, і деякі помилки я можу пропустити. Якщо помітиш одну, скажи мені, будь ласка.
+					А якщо ти викладаєш німецьку чи англійську, я буду радий твоїй допомозі: <a href="/contact">напиши мені</a>.
 				</p>
 			</div>
 		</section>
@@ -521,7 +524,7 @@
 				<ul>
 					<li><strong>Images</strong> : chaque illustration est générée par le modèle d'images Gemini de Google, à partir de descriptions et d'un style que j'écris et que je choisis.</li>
 					<li><strong>Audio</strong> : l'allemand que vous entendez est lu par les voix neuronales de Google Cloud Text-to-Speech, pas par des personnes enregistrées.</li>
-					<li><strong>Leçons et exercices</strong> : les explications, les phrases d'exemple, les questions et les livres sont rédigés avec Claude Fable 5.2 et Claude Opus, d'Anthropic. Je décide de ce qui est fait et je regarde le résultat, surtout la mise en page et le design ; je ne relis pas chaque ligne moi-même. La relecture est faite par l'IA aussi : des agents Claude Sonnet relisent l'allemand, et Claude Fable 5.2 ou Claude Opus vérifie chaque remarque avant de l'appliquer. <strong class="key">Aucun enseignant, aucun locuteur natif ni aucun apprenant extérieur n'a encore relu le cours.</strong></li>
+					<li><strong>Leçons et exercices</strong> : les explications, les phrases d'exemple, les questions et les livres sont rédigés avec Claude Fable 5.2 et Claude Opus, d'Anthropic. Je décide de ce qui est fait et je regarde le résultat, surtout la mise en page et le design ; je ne relis pas chaque ligne moi-même. La relecture est faite par l'IA aussi : des agents Claude Sonnet relisent l'allemand, et Claude Fable 5.2 ou Claude Opus vérifie chaque remarque avant de l'appliquer. Aucun enseignant n'a encore relu le cours en entier.</li>
 					<li><strong>Français</strong> : les explications et l'interface en français ont été traduites par des agents Claude Sonnet et réécrites pour les francophones. Aucune personne de langue maternelle française ne les a encore relues : si vous voyez une erreur, écrivez-moi, s'il vous plaît.</li>
 					<li><strong>Code</strong> : j'écris l'application avec Claude Code, un assistant de programmation basé sur l'IA.</li>
 				</ul>
@@ -529,7 +532,8 @@
 					<strong class="key">Rien de tout cela ne travaille sur vous</strong> : aucune IA ne lit vos réponses ni
 					votre progression, et l'exercice d'expression orale vous envoie vers l'assistant que vous
 					choisissez. Mais l'IA se trompe, et il se peut que je laisse passer des erreurs. Si vous en
-					remarquez une, dites-le-moi, s'il vous plaît.
+					remarquez une, dites-le-moi, s'il vous plaît. Et si vous enseignez l'allemand ou l'anglais,
+					votre aide me ferait très plaisir : <a href="/contact">écrivez-moi</a>.
 				</p>
 			</div>
 		</section>
@@ -670,7 +674,7 @@
 				<ul>
 					<li><strong>Imágenes</strong>: cada ilustración la genera el modelo de imágenes Gemini de Google, a partir de descripciones y de un estilo que yo escribo y elijo.</li>
 					<li><strong>Audio</strong>: el alemán que escuchas lo leen las voces neuronales de Google Cloud Text-to-Speech, no personas grabadas.</li>
-					<li><strong>Lecciones y ejercicios</strong>: las explicaciones, las frases de ejemplo, las preguntas y los libros se escriben con Claude Fable 5.2 y Claude Opus, de Anthropic. Yo decido qué se hace y reviso el resultado, sobre todo la maquetación y el diseño; no leo cada línea yo mismo. La revisión también la hace la IA: agentes de Claude Sonnet corrigen el alemán y Claude Fable 5.2 o Claude Opus comprueba cada hallazgo antes de aplicarlo. <strong class="key">Ningún profesor, hablante nativo ni estudiante externo ha revisado todavía el curso.</strong></li>
+					<li><strong>Lecciones y ejercicios</strong>: las explicaciones, las frases de ejemplo, las preguntas y los libros se escriben con Claude Fable 5.2 y Claude Opus, de Anthropic. Yo decido qué se hace y reviso el resultado, sobre todo la maquetación y el diseño; no leo cada línea yo mismo. La revisión también la hace la IA: agentes de Claude Sonnet corrigen el alemán y Claude Fable 5.2 o Claude Opus comprueba cada hallazgo antes de aplicarlo. Ningún profesor ha leído todavía el curso entero.</li>
 					<li><strong>Español</strong>: las explicaciones y la interfaz en español las tradujeron agentes de Claude Sonnet y se reescribieron para hispanohablantes. Todavía no las ha revisado ninguna persona nativa: si ves un error, escríbeme, por favor.</li>
 					<li><strong>Código</strong>: escribo la aplicación con Claude Code, un asistente de programación basado en IA.</li>
 				</ul>
@@ -678,6 +682,7 @@
 					<strong class="key">Nada de esto trabaja sobre ti</strong>: ninguna IA lee tus respuestas ni tu
 					progreso, y el ejercicio de expresión oral te envía al asistente que tú elijas. Pero la IA
 					se equivoca, y puede que se me escapen errores. Si notas alguno, avísame, por favor.
+					Y si enseñas alemán o inglés, me encantaría contar con tu ayuda: <a href="/contact">escríbeme</a>.
 				</p>
 			</div>
 		</section>
@@ -836,8 +841,7 @@
 					<strong>Checking</strong> is done by AI too. Claude Sonnet agents proofread the German,
 					read screenshots of the book pages the way a learner would, and work through the app
 					exercises; Claude Fable 5.2 or Claude Opus checks each finding before it is applied. Facts in the reading
-					texts are checked by Claude against web sources. <strong class="key">No teacher, native
-					speaker or outside learner has proofread the course yet.</strong>
+					texts are checked by Claude against web sources. No teacher has read the course through yet.
 				</li>
 				<li>
 					<strong>Translations</strong> into Turkish, Arabic, Ukrainian, French and Spanish are
@@ -859,9 +863,9 @@
 			<p>
 				<strong class="key">None of it runs on you</strong>: no AI reads your answers or your progress,
 				and the speaking exercise hands off to an assistant <em>you</em>
-				choose. AI still gets things wrong, and with no human proofreader yet, some
-				slips are still in the course. If you spot one, please tell me: your reports are
-				the only human check the course has had so far.
+				choose. AI still gets things wrong, so a few slips are surely still in the course.
+				If you spot one, please tell me. And if you teach German or English, I would love
+				your help: <a href="/contact">get in touch</a>.
 			</p>
 		</div>
 	</section>

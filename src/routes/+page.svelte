@@ -161,7 +161,7 @@
 		},
 		{
 			q: 'How is AI used?',
-			a: "Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). No teacher or native speaker has reviewed the course yet. Nothing you do is sent to an AI. More on the About page."
+			a: "Illustrations and the audio voices are generated, and the lessons, exercises and books are written and checked with AI (Anthropic's Claude). Nothing you do is sent to an AI. More on the About page."
 		}
 	];
 	// In Turkish the course stops at A2, so the level answers say so; signing in is English-only.

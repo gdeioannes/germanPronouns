@@ -244,7 +244,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "What's new can now be read in Turkish, Arabic, Ukrainian, French and Spanish: everything since November 2026. Older entries stay in English, and a line shows where they begin.",
       "You find it in the menu under About and at the foot of every page. From now on, each new entry comes in all of these languages.",
-      "How it was done: translated by AI (Claude Sonnet agents) and checked by AI (Claude Opus 5.5): every entry by script, and a part of each language by reading. No native speaker has read it yet, so please tell us when something sounds off.",
+      "How it was done: translated by AI (Claude Sonnet agents) and checked by AI (Claude Opus 5.5): every entry by script, and a part of each language by reading. If something sounds off, please tell us.",
     ],
   },
   {
@@ -296,7 +296,7 @@ export const changelog: ChangelogEntry[] = [
         "Todo o curso de inglês agora é explicado em português do Brasil: os seis níveis, de A1.1 a B1.2, os 265 exercícios e a prova de nível.",
         "Os livros também: um PDF grátis por nível, com as mesmas páginas da edição em espanhol, as explicações e as instruções em português.",
         "Feito para quem fala português: as comparações com a nossa língua são verdadeiras para o português (o exercício de falsos amigos agora avisa que assistir é to watch e atender é to answer), e a prova de nível mostra as traduções em português.",
-        "Como foi feito: com IA (Claude Opus 5.5). Cada nível foi traduzido por um agente e revisado por outro; nenhuma pessoa leu tudo ainda.",
+        "Como foi feito: com IA (Claude Opus 5.5). Cada nível foi traduzido por um agente e revisado por outro.",
       ],
       banner: { title: "Novo: o curso em português", text: "Todo o curso de inglês, de A1 a B1, e os livros agora são explicados em português." },
     },
@@ -310,7 +310,7 @@ export const changelog: ChangelogEntry[] = [
       "Cada libro tiene doce capítulos en lugares reales de Estados Unidos: un faro del lago Superior, Whittier en Alaska, las cataratas del Niágara, el North End de Boston, la isla de Roanoke, el lago Tahoe y más.",
       "Cada capítulo tiene catorce páginas, dos más que en los libros A: la historia es más larga y ocupa dos páginas (el texto en inglés en una, la traducción y las preguntas en la otra), y la práctica ocupa tres. Lo demás es igual: palabras sobre una foto, dos páginas de gramática, un documento de la vida real y una página para escribir. Cada página con ejercicios tiene un código que la abre en la app.",
       "En los «Rodea» de los libros B1, la respuesta correcta ya no está siempre en el mismo lugar.",
-      "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.2). Cada capítulo lo escribió un agente y lo revisó otro; ninguna persona los ha leído enteros todavía. Si encuentras un error, escríbenos desde el ejercicio.",
+      "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.2). Cada capítulo lo escribió un agente y lo revisó otro. Si encuentras un error, escríbenos desde el ejercicio.",
     ],
   },
   {
@@ -344,7 +344,7 @@ export const changelog: ChangelogEntry[] = [
       "Nuevo tipo de ejercicio en B1: ordenar palabras. En 63 preguntas tocas las fichas en el orden correcto para armar la frase, en vez de escribirla.",
       "La prueba de nivel llega ahora hasta B1: tiene palabras, gramática, una lectura y una escucha de los dos niveles nuevos.",
       "Los libros de B1 llegaron al día siguiente (ver «Los libros de B1 ya están aquí»).",
-      "Cómo se hizo: con IA (Claude Opus 5.5). Cada mitad de nivel la escribió un agente y la revisaron otros dos, uno después del otro; ninguna persona la ha leído entera todavía.",
+      "Cómo se hizo: con IA (Claude Opus 5.5). Cada mitad de nivel la escribió un agente y la revisaron otros dos, uno después del otro.",
     ],
   },
   {
@@ -410,7 +410,7 @@ export const changelog: ChangelogEntry[] = [
       "More variety: two cards of the same kind no longer follow each other when there is another kind to show, and a card you saw and did not play waits a few hands before it returns.",
       "Nothing is locked. Every exercise is still open in the list of all exercises, and an exercise you have started is never held back.",
       "How it was checked: by simulation, not with learners yet. 200 simulated beginners per course played 30 exercises each. Before, about 14 of the 30 were exercises with less than half of their drills done; now it is between one and two.",
-      "How it was done: by AI (Claude Fable 5.2 and Claude Opus 5.5). The list of which exercise builds on which was made from each exercise's topics and has not been read in full by a person.",
+      "How it was done: by AI (Claude Fable 5.2 and Claude Opus 5.5). The list of which exercise builds on which was made from each exercise's topics.",
     ],
     es: {
       title: "El mazo reparte lo que ya puedes hacer",
@@ -421,7 +421,7 @@ export const changelog: ChangelogEntry[] = [
         "Más variedad: ya no salen dos tarjetas del mismo tipo seguidas cuando hay otro tipo para mostrar, y una tarjeta que viste y no jugaste espera unas manos antes de volver.",
         "Nada está bloqueado. Todos los ejercicios siguen abiertos en la lista de todos los ejercicios, y un ejercicio que ya empezaste nunca se retiene.",
         "Cómo se comprobó: con una simulación, todavía no con estudiantes. 200 principiantes simulados por curso jugaron 30 ejercicios cada uno. Antes, unos 15 de los 30 eran ejercicios con menos de la mitad de su práctica hecha; ahora son entre uno y dos.",
-        "Cómo se hizo: con IA (Claude Fable 5.2 y Claude Opus 5.5). La lista de qué ejercicio se apoya en cuál se hizo a partir de los temas de cada ejercicio y ninguna persona la ha leído completa.",
+        "Cómo se hizo: con IA (Claude Fable 5.2 y Claude Opus 5.5). La lista de qué ejercicio se apoya en cuál se hizo a partir de los temas de cada ejercicio.",
       ],
     },
   },
@@ -527,7 +527,7 @@ export const changelog: ChangelogEntry[] = [
       "The whole course was read again, line by line: all 501 exercises, the word decks and the twelve books from A1.1 to C2.2, then the chats, Ja oder Nein, the stories and the word lists. About 330 lines changed: German wording, facts and dates in the reading texts, explanations that did not match their example, and answer keys.",
       "The five translations (Turkish, Arabic, Ukrainian, French, Spanish) were compared with the English line by line by script. About 220 lines were brought up to date, among them book tables in Spanish and reading texts whose paragraphs had run together.",
       "The books are reprinted: A1.1 and A1.2 are the 7th edition, A2.1, A2.2, B2.1, B2.2, C1.1 and C1.2 the 6th, B1.1 and B1.2 the 5th. C2.1 and C2.2 carry the changes in their 5th edition. Your edition is in the footer of every page.",
-      "How it was done: by AI, not by people. Claude Fable 5.2 read the German and English text and made the changes; the translations were checked by script, not read in full. No teacher or native speaker has reviewed the course yet.",
+      "How it was done: by AI. Claude Fable 5.2 read the German and English text and made the changes; the translations were checked by script, not read in full.",
     ],
   },
   {
@@ -551,11 +551,11 @@ export const changelog: ChangelogEntry[] = [
       "C2.1 and C2.2 are rebuilt like the A, B1, B2 and C1 books, so now every book from A1.1 to C2.2 is a guided edition: every chapter is five days of about 20 minutes, and the fifth day is new. It has about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). The books explain in German, so everything new is in German too; the words keep their English meaning.",
       "480 new words, each one checked by script against every word page from A1.1 to C2.2, so none repeats a word you have met. 91 nouns that keep the same form in the plural now say so instead of 'no plural'.",
       "Listening: every C2 chapter now has its own Hören code, chosen for the chapter's grammar. Before, 19 of the 24 chapters pointed at a speaking exercise, a picture hunt or a recording another chapter used too. Six listening exercises built on another recording now print that recording's code.",
-      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 80 C2 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things, among them real facts: the dollar cost 4.20 marks in 1914, not four years before 1923; the world economic crisis came six years after 1923, not ten; Karlsruhe is about 500 km from Berlin; suspending the debt brake needs the majority of the Bundestag's members; Fernsprecher has three syllables, like Telefon. 37 explanations in reading and listening exercises that were still in English are in German now.",
+      "How it was checked: by AI agents. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 80 C2 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things, among them real facts: the dollar cost 4.20 marks in 1914, not four years before 1923; the world economic crisis came six years after 1923, not ten; Karlsruhe is about 500 km from Berlin; suspending the debt brake needs the majority of the Bundestag's members; Fernsprecher has three syllables, like Telefon. 37 explanations in reading and listening exercises that were still in English are in German now.",
       "Then everything that had changed was read again from start to end by fresh agents, 2 million characters, with no list of what the earlier rounds had found, and the corrections of that round were checked once more. That found more: the Second Senate was chaired by a woman when it read the 2023 budget ruling; Kant, not Arendt, coined 'das radikal Böse'; a letter dated before the hours it bills; a caption that contradicted its own story; Einspruch, not Widerspruch, against a fine. The check of the checks found three of the main model's own fixes applied twice by a re-run; they are corrected, and the tool now refuses to apply a fix twice.",
       "A last read before release, by a stronger model (Claude Fable 5.2) than the earlier readers: all of it once more, German and the five translations. About 75 more corrections in German, among them example sentences that contradicted the books' own story (Max looking back on ten years in Hamburg, where he has never lived; the cup as an heirloom, though chapter 12 of C2.1 says it was a present), a 'find the mistake' sentence that had no mistake, an intro that listed five prepositions its text does not contain, and facts: Wirecard's chief executive was out on bail on the day of the insolvency filing, the Bundestag's inquiry took about nine months, about 1,600 complaints (not hundreds of thousands) went to Karlsruhe against the 1983 census, Twain's verb 'in his mouth' is from 1889. 95 more corrections in the translations (fr 14, es 16, tr 29, uk 17, ar 19).",
       "Pictures and photos: five new drawings where a word showed another word's picture (a wrought-iron gate for the football goal, a fountain pen for der Kuli), 42 words now use the corrected drawings of the earlier books (a framed picture had stood for die Mauer, a ceiling lamp for die Decke), and the two chapter-10 photos replaced in November are pinned on what they show.",
-      "In the app: the C2 flashcard decks now hold every word of their book (C2.1 has 850 cards, C2.2 840). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 1,000 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language (not by native speakers); the two reviews corrected 310 translations, among them women turned into men again, Patina translated as rust, an understatement turned into a euphemism, and an intro that said Germans trust their constitutional court less, not more. 1,110 new words and sentences are recorded in the studio voice.",
+      "In the app: the C2 flashcard decks now hold every word of their book (C2.1 has 850 cards, C2.2 840). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 1,000 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language; the two reviews corrected 310 translations, among them women turned into men again, Patina translated as rust, an understatement turned into a euphemism, and an intro that said Germans trust their constitutional court less, not more. 1,110 new words and sentences are recorded in the studio voice.",
       "In all the guided books, at their next reprint: a gap inside a sentence now flows with the sentence, so a long sentence no longer prints its words around the gap in the wrong order; each chapter check names the page with its own answers instead of the first answer page; and the code label on the listening pages at the back no longer touches the picture. The download addresses stay the same; earlier printings are kept.",
     ],
     link: { href: "/books", label: "The books" },
@@ -572,10 +572,10 @@ export const changelog: ChangelogEntry[] = [
       "C1.1 and C1.2 are rebuilt like the A, B1 and B2 books: every chapter is five days of about 20 minutes, and the fifth day is new. It has about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). The books explain in German, so everything new is in German too; the words keep their English meaning.",
       "480 new words, each one checked by script against every word page from A1.1 to C1.2, so none repeats a word you have met. 72 nouns that keep the same form in the plural (das Fenster, die Fenster) now say so instead of 'no plural', and der Hammer has its real plural, die Hämmer.",
       "Listening: every C1 chapter now has its own Hören code, chosen for the chapter's grammar. Before, 13 chapters pointed at a speaking exercise, a picture hunt or a recording another chapter used too. A listening exercise built on another recording now prints that recording's code; before, 11 of them played a different text than the one they asked about.",
-      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 82 C1 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things: gap sentences that copied their own example, items with two right answers, instructions that did not fit their exercise, words asked before a page had taught them, intros that promised phrases their text does not contain (gleichwohl, indes, demnach in an essay that has none of them), dictation intros that said twelve sentences where there are thirty, and right answers the app did not accept.",
+      "How it was checked: by AI agents. Claude Sonnet agents proofread every new line the way a German teacher would, read screenshots of every page the way a learner would, and worked through all 82 C1 exercises in the app; the main model that built the edition (Claude Opus) checked every finding before it was applied. That fixed about 300 things: gap sentences that copied their own example, items with two right answers, instructions that did not fit their exercise, words asked before a page had taught them, intros that promised phrases their text does not contain (gleichwohl, indes, demnach in an essay that has none of them), dictation intros that said twelve sentences where there are thirty, and right answers the app did not accept.",
       "Then everything that had changed was read again from start to end by fresh agents, 1.9 million characters, with no list of what the earlier rounds had found, and the corrections of that round were checked once more. That found real-world facts (there are now over 100,000 Stolpersteine, not tens of thousands; Dessau housed the Bauhaus for seven years, not fourteen; the 2022 Benin agreement was signed by the German foreign minister and her Nigerian counterpart), stories that contradicted themselves (Opa Heinz turned down retraining at sixty but was 49 when his pit closed; Maya passed on her third attempt in the chapter where her third test fails), and English explanations a German fix had left behind.",
       "Pictures and photos: 22 new drawings where a word showed another word's picture (a palace for die Burg, a cinema screen for die Bühne, a park bench for die Bank as a bank), and 52 words now use the corrected drawings of the earlier books. One photo page still carried the word pins of a photo replaced in November (wallpaper pinned on a tree): it is pinned on what the photo shows.",
-      "In the app: the C1 flashcard decks now hold every word of their book (C1.1 has 889 cards, C1.2 887). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 990 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language (not by native speakers); the second review still found 70 real errors, among them the Bible translated as the Gospel and replication as simulation. 1,090 new words and sentences are recorded in the studio voice.",
+      "In the app: the C1 flashcard decks now hold every word of their book (C1.1 has 889 cards, C1.2 887). Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too, about 990 strings per language, translated by Claude Sonnet agents and reviewed twice by two more agents per language; the second review still found 70 real errors, among them the Bible translated as the Gospel and replication as simulation. 1,090 new words and sentences are recorded in the studio voice.",
       "In all the guided books, at their next reprint: listening pages with many questions get a flatter picture instead of smaller type, the picture check puts each picture beside a longer line so article and noun fit, and the German writing prompts no longer name a number of sentences the page may not have room for. The download addresses stay the same; earlier printings are kept.",
     ],
     link: { href: "/books", label: "The books" },
@@ -591,11 +591,11 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "This continues the guided editions of the A and B1 books: B2.1 and B2.2 are rebuilt the same way. Every chapter is five days of about 20 minutes, and the fifth day is new: about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fifth edition, 174 pages each (they had 150). From B2 the books explain in German, so everything new is in German too; the words keep their English meaning.",
       "480 new words, each one checked by script against every word page from A1.1 to B2.2, so none repeats a word you have met. Together the eight A–B2 books now teach about 3,300 different words on their word pages. Nouns that keep the same form in the plural (der Fehler, die Fehler) now say so instead of 'no plural', and der Hammer has its real plural, die Hämmer.",
-      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. A Claude Sonnet agent proofread every new line the way a German teacher would; six Sonnet agents read screenshots of every page the way a learner would; eight more worked through all 89 B2 exercises in the app; two more checked every new flashcard; and the main model that built the edition (Claude Fable or Claude Opus) read every finding before it was applied. Together that fixed about 420 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, a wrong rule (nicht at the end of the sentence; welche for Wasser and Geld), a wrong fact (the Bürgerrat handed over its report in February 2024, not January), right answers the app did not accept (sich bewerben auf, Anstelle, Mit guter Planung), a reading text that said 'Hätte der Sommer anders gewettert', and intros that promised seven questions where there are sixteen.",
+      "How it was checked: by AI agents. A Claude Sonnet agent proofread every new line the way a German teacher would; six Sonnet agents read screenshots of every page the way a learner would; eight more worked through all 89 B2 exercises in the app; two more checked every new flashcard; and the main model that built the edition (Claude Fable or Claude Opus) read every finding before it was applied. Together that fixed about 420 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, a wrong rule (nicht at the end of the sentence; welche for Wasser and Geld), a wrong fact (the Bürgerrat handed over its report in February 2024, not January), right answers the app did not accept (sich bewerben auf, Anstelle, Mit guter Planung), a reading text that said 'Hätte der Sommer anders gewettert', and intros that promised seven questions where there are sixteen.",
       "Then the corrections themselves were checked: every chapter, exercise and flashcard that had changed was read again from start to end by fresh agents, 1.7 million characters, with no list of what the first round had found. That read found 44 more things, and 31 were real. Most were half-done corrections: the German had been fixed, but the English explanation beside it still said the old thing (a farmer still called Rainer, a baker still leaving at four, a rule still with the verb before auch). One was a slip no line-by-line check can see: a hut built in 1892, by its own sign on the document page, that the dialogue three pages later said could not have existed in 1938. All of it is corrected in this edition.",
       "Pictures and photos: 35 words showed another word's drawing (a school building for das Klassenzimmer, a sausage for das Fleisch, a house for die Hütte). They are redrawn or swapped for the corrected ones. Three photo pages still carried the word pins of a photo that had been replaced in November: a laptop and an office chair pinned on a plywood café bench. They are pinned on what the photos show.",
       "Listening: every B2 chapter now has its own Hören code. Before, only five chapters of B2.1 had one; the others pointed at a speaking exercise or a picture hunt, and one debate served three chapters. The box under each code describes that chapter's recording.",
-      "In the app: the B2 flashcard decks now hold every word of their book (B2.1 has 979 cards, B2.2 908), each card reviewed. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too (translated by Claude Sonnet agents and reviewed by a second agent per language, not by native speakers), and 1,069 new words and sentences are recorded in the studio voice.",
+      "In the app: the B2 flashcard decks now hold every word of their book (B2.1 has 979 cards, B2.2 908), each card reviewed. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too (translated by Claude Sonnet agents and reviewed by a second agent per language), and 1,069 new words and sentences are recorded in the studio voice.",
       "In all the books: a long speaker name in a conversation (Bürgermeisterin, Journalistin) no longer breaks across two lines; the other books get that at their next reprint. The download addresses stay the same; earlier printings are kept.",
     ],
     link: { href: "/books", label: "The books" },
@@ -621,10 +621,10 @@ export const changelog: ChangelogEntry[] = [
       "This continues the work on the four A books: B1.1 and B1.2 are rebuilt the same way. Every chapter is five days of about 20 minutes, and the fifth day is new: about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a short text to write after a model, and a chapter check that tells you whether to go on. Both books are now the fourth edition, 174 pages each (they had 150).",
       "From B1 the books explain in German, so everything new is in German too: the instructions, the model texts, the checklists and the day plan. The words keep their English meaning. Nouns show their plural, and nouns that keep the same form (der Drucker, die Drucker) now say so instead of 'no plural'.",
       "480 new words: each one was checked against every word page from A1.1 to B1.2, so none repeats a word you have met. Together the six books now teach about 2,540 different words on their word pages.",
-      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. A Claude Sonnet agent proofread every new line the way a German teacher would; six Sonnet agents read screenshots of every page the way a learner would; eight more went through all 84 B1 exercises in the app; and the main model that built the edition (Claude Fable 5.2 or Claude Opus) read every change once more. Together that fixed about 500 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, numbers that were wrong in a listening text (Mara is five minutes late, not ten), a wrong fact (Robert Koch got his microscope for his 28th birthday), right answers the app did not accept, and intros that quoted sentences the text does not say.",
+      "How it was checked: by AI agents. A Claude Sonnet agent proofread every new line the way a German teacher would; six Sonnet agents read screenshots of every page the way a learner would; eight more went through all 84 B1 exercises in the app; and the main model that built the edition (Claude Fable 5.2 or Claude Opus) read every change once more. Together that fixed about 500 things: gaps with two right answers, words asked before a page had taught them, instructions that did not fit their exercise, numbers that were wrong in a listening text (Mara is five minutes late, not ten), a wrong fact (Robert Koch got his microscope for his 28th birthday), right answers the app did not accept, and intros that quoted sentences the text does not say.",
       "Pictures and documents: about sixty drawings showed a different thing than their word (a hard hat for the knight's Helm, a globe for the Glaskugel, a picture frame for die Mauer). They are redrawn or replaced. The CV in B1.2 is set new, large and dark, and the old law page and the rail form are printed bigger, so you can read what the exercises ask about.",
       "Listening: every B1 chapter now has its own Hören code. Before, several chapters shared one recording. The eleven new ones fit their chapter's grammar: the phone call about holidays for polite questions, the radio feature on parental leave for the genitive, the MP3 feature for the passive with modal verbs, and so on.",
-      "In the app: the B1 flashcard decks now hold every word of their book (B1.1 has 816 cards, B1.2 856), and a book page sends you only to exercises whose grammar you have already had. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too (translated by Claude Sonnet agents, not checked by native speakers), and every new word and sentence is recorded in the studio voice.",
+      "In the app: the B1 flashcard decks now hold every word of their book (B1.1 has 816 cards, B1.2 856), and a book page sends you only to exercises whose grammar you have already had. Everything new or changed is in Arabic, Spanish, French, Turkish and Ukrainian too (translated by Claude Sonnet agents), and every new word and sentence is recorded in the studio voice.",
       "All the other books are reprinted as well, with one small change: on the big photo pages the page number now sits on a dark label, so you can read it on every photo. That makes A1.1 and A1.2 the sixth edition, A2.1 and A2.2 the fifth, and B2.1 to C2.2 the fourth, in every language. The download addresses stay the same; earlier printings are kept.",
     ],
     link: { href: "/books", label: "The books" },
@@ -649,10 +649,10 @@ export const changelog: ChangelogEntry[] = [
       "This continues the work that began with A1.1 and A1.2 on 29 November: the same review, the same five-day chapters and the same checks, now for the two A2 books. With it, all four beginner books have been rebuilt and corrected the same way.",
       "The goal: the A2 books had the same short chapters as the old A1 books, and they repeated many words you already knew. Now they work like the guided A1 books: every chapter is five days of about 20 minutes, and the fifth day brings about twenty new words with a sentence each, eight phrases to take away, a look back at earlier chapters, a text to write after a model, and a chapter check that tells you whether to go on. Both books are now the third edition, 172 pages each.",
       "More words: every new word was checked against all four A books, so none of the 479 repeats one you have met. Together the A books now teach about 1,660 different words on their word pages, up from about 1,180. Nouns on the new pages show their plural, and nouns that keep the same form in the plural (das Fenster, die Fenster) now say so instead of 'no plural'.",
-      "How it was checked: by AI agents, not by people. No teacher and no learner other than the author has read these books yet. A Claude Sonnet agent proofread every new line the way a German teacher would, Sonnet agents read screenshots of every page the way a learner would, and another went through every A2 exercise in the app. Claude Fable 5.2 or Claude Opus checked each finding before it was applied. Together that fixed about 300 things: exercises that pointed to a picture that was not there, gaps with two right answers, words asked before a page had taught them, a few wrong facts (Richard Benz was 13, not 14), and one wrong accepted answer. Twenty-one drawings that showed a different word were redrawn, from die Erde to die Seilbahn.",
+      "How it was checked: by AI agents. A Claude Sonnet agent proofread every new line the way a German teacher would, Sonnet agents read screenshots of every page the way a learner would, and another went through every A2 exercise in the app. Claude Fable 5.2 or Claude Opus checked each finding before it was applied. Together that fixed about 300 things: exercises that pointed to a picture that was not there, gaps with two right answers, words asked before a page had taught them, a few wrong facts (Richard Benz was 13, not 14), and one wrong accepted answer. Twenty-one drawings that showed a different word were redrawn, from die Erde to die Seilbahn.",
       "In the app, the flashcard decks of A1.1 to A2.2 now hold every word of their book, with the book's pictures: A1.1 has 716 cards, A1.2 711, A2.1 749 and A2.2 878. A book page now sends you only to exercises whose grammar you have already had.",
       "The A2 check also found faults in the A1 books, so A1.1 and A1.2 are reprinted as the fourth edition: the last answers page no longer cuts off its last answer, the exercises no longer touch the fact boxes, and the speakers' names in the listening transcripts are no longer glued to the text. Nothing else changed in them.",
-      "All four books and the new exercises are in Arabic, Spanish, French, Turkish and Ukrainian too, translated by Claude Sonnet agents and not checked by native speakers, and every new word and sentence is recorded in the studio voice. The download addresses stay the same; earlier printings are kept.",
+      "All four books and the new exercises are in Arabic, Spanish, French, Turkish and Ukrainian too, translated by Claude Sonnet agents, and every new word and sentence is recorded in the studio voice. The download addresses stay the same; earlier printings are kept.",
     ],
     link: { href: "/books", label: "The books" },
   },
@@ -676,7 +676,7 @@ export const changelog: ChangelogEntry[] = [
     highlight: true,
     items: [
       "The goal: the two beginner books were the most used and the thinnest on words. Each chapter is now five short days of about 20 minutes: words and story, the first rule, the second rule with a real document, practice, and a fifth day of more words, a writing task with a model text, a look back at earlier chapters and a chapter check. The contents page is a tick list of all 60 days, about ten weeks at one a day.",
-      "How it was built: the English edition first, read through by two Claude Sonnet agents, one asked to read it as a teacher and one as a beginner (no teacher or outside learner has read it), then measured page by page so lines give way before the type shrinks. Then the five translations by Claude Sonnet translator agents, one language at a time, and a second pass in which another Sonnet agent read every new sentence against the English and the German. That pass corrected about 200 lines, most often a polite Sie text that had been translated as du. Every page of all twelve PDFs was then checked for text that ran off the page or over another line; three faults were found and fixed.",
+      "How it was built: the English edition first, read through by two Claude Sonnet agents, one asked to read it as a teacher and one as a beginner, then measured page by page so lines give way before the type shrinks. Then the five translations by Claude Sonnet translator agents, one language at a time, and a second pass in which another Sonnet agent read every new sentence against the English and the German. That pass corrected about 200 lines, most often a polite Sie text that had been translated as du. Every page of all twelve PDFs was then checked for text that ran off the page or over another line; three faults were found and fixed.",
       "Every PDF now carries its edition: a small mark in the footer of every page, the edition in the file's properties, and a list of editions on the download page. A1.1 and A1.2 are the third edition, 172 pages each. The download is always the newest edition; earlier printings are kept.",
       "The download links have moved: each book is now a folder named after its level, with one file per language, so a link such as /books/v2/A1.1/tr.pdf reads as what it is. Old links stop working.",
       "Also in the books: the compass points and a few other small pictures that misled at thumbnail size are redrawn; English labels appear under German exercise labels in the English edition; every listening and dictation exercise offers the text for a learner with no sound.",
@@ -732,7 +732,7 @@ export const changelog: ChangelogEntry[] = [
     highlight: true,
     link: { href: "/changelog/review-2026-11", label: "See every correction" },
     items: [
-      "Every line of German in the course was read again by AI: Claude Sonnet proofreading agents went through all twelve levels of the app, the twelve books, the chats, Ja oder Nein, the stories, the grammar charts and the word library. Claude Fable 5.2 or Claude Opus checked each finding before it was applied. About 290 things were corrected. No teacher or native speaker took part in this review.",
+      "Every line of German in the course was read again by AI: Claude Sonnet proofreading agents went through all twelve levels of the app, the twelve books, the chats, Ja oder Nein, the stories, the grammar charts and the word library. Claude Fable 5.2 or Claude Opus checked each finding before it was applied. About 290 things were corrected.",
       "Most are small: a comma, a capital letter, a word that a German would not use there. Some matter more: a rule that was explained wrongly, an answer key that accepted a wrong form, a word list with the wrong article or plural.",
       "The full list is public, with the old wording, the new one and the reason for each change, in the review report linked below.",
       "The corrections are in the app now, in all six languages, and in the books, which are in their second edition. If you downloaded a book before 25 November, download it again from the Books page.",
@@ -893,7 +893,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Choose Español on the home page or in Settings and the whole site speaks Spanish: menus, help, and every A1–A2 lesson and exercise, rewritten for Spanish speakers (der/die/das next to el/la, the cases next to lo/le, sein for both ser and estar, Sie conjugated like usted, the ch in Bach as the Spanish jota).",
       "Neutral Spanish for Spain and Latin America alike: where the words differ, both are given (billete/boleto, móvil/celular). The four A1–A2 books come in Spanish too, as free PDFs, and tapping a German word shows its meaning in Spanish.",
-      "Every A1–A2 page has its own Spanish address under /es/. From B1 on, the explanations are in German with the English button, as in the other languages. The Spanish was written with AI and has not been checked by a native speaker yet: please tell us when something sounds off.",
+      "Every A1–A2 page has its own Spanish address under /es/. From B1 on, the explanations are in German with the English button, as in the other languages. The Spanish was written with AI: please tell us when something sounds off.",
     ],
   },
   {
@@ -911,7 +911,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "The Ukrainian button under the German explanations now works up to the last level: C1.2, C2.1 and C2.2 are in Ukrainian too, with every rule, example, check and why, and the word meanings in the flashcards and picture hunts.",
       "Idioms get Ukrainian equivalents where there is one (der Bärendienst is «ведмежа послуга»), and wordplay that cannot travel keeps the German word beside the Ukrainian.",
-      "Written with AI and not yet checked by a native speaker: please tell us when something sounds off.",
+      "Written with AI: please tell us when something sounds off.",
     ],
   },
   {
@@ -956,7 +956,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "From B1 the explanations are in German. In French, the button under them now says « En français » and opens the explanation in French, not in English: every rule, example, check and why, up to C2.",
       "The word meanings from B1 on (flashcards, word lists, picture hunts) are in French too.",
-      "Written with AI and not yet checked by a native speaker: please tell us when something sounds off.",
+      "Written with AI: please tell us when something sounds off.",
     ],
   },
   {
@@ -976,7 +976,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Choose Français on the home page or in Settings and the whole site speaks French: menus, help, and every A1–A2 lesson and exercise, rewritten for French speakers (der/die/das next to le/la, the cases next to le/lui, the Perfekt next to the passé composé).",
       "The four A1–A2 books come in French too, as free PDFs, and tapping a German word shows its meaning in French.",
-      "Every A1–A2 page has its own French address under /fr/. The French was written with AI and has not been checked by a native speaker yet: please tell us when something sounds off.",
+      "Every A1–A2 page has its own French address under /fr/. The French was written with AI: please tell us when something sounds off.",
     ],
   },
   {
@@ -1116,7 +1116,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five readings of about 350 words with real facts: the Meistertrunk legend of Rothenburg and what the records say, the Elbe flood of 2002 in Dresden, Robert Koch and the tuberculosis bacterium, the airship Hindenburg, and how Germany learned to separate its waste.",
       "Three new listening pieces: a missed train on the morning of a job interview, an intern who deleted a folder on the server, and a radio feature on the invention of the MP3 in Erlangen.",
-      "The facts were checked by Claude against web sources, not by a person; the two friends, the intern and the radio speakers are invented. Every text shows a free-licence photo of its subject, with credit. Help is in German first, with English behind the button.",
+      "The facts were checked by Claude against web sources; the two friends, the intern and the radio speakers are invented. Every text shows a free-licence photo of its subject, with credit. Help is in German first, with English behind the button.",
       "The B1.2 word deck grew from 321 to 380 cards, each new card with a sentence from its text, and the B1.2 book gained the \"Mehr lesen und hören\" section with all eight texts. With this, every level from A1.1 to C2.2 has its eight new texts: 96 texts in all.",
     ],
   },
@@ -1126,7 +1126,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five readings of about 350 words with real facts: the German four-day-week experiment of 2024, the country of 600,000 clubs, dual vocational training, the basic-income pilot with 122 people, and the allotment garden with its own federal law.",
       "Three new listening pieces: an interview with an electrician from Seville who stayed, a phone call with HR about holiday entitlement, and a feature on parental leave.",
-      "The facts were checked by Claude against web sources, not by a person; the interview, the phone call and the father in the feature are invented. Every text shows a free-licence photo of its subject, with credit. Help is in German first, with English behind the button.",
+      "The facts were checked by Claude against web sources; the interview, the phone call and the father in the feature are invented. Every text shows a free-licence photo of its subject, with credit. Help is in German first, with English behind the button.",
       "The B1.1 word deck grew from 286 to 346 cards, each new card with a sentence from its text, and the B1.1 book gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1136,7 +1136,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five readings of about 200 words with real facts: how beer is brewed under a law from 1516, how the Brothers Grimm collected their tales, Dirndl and Lederhose, renting a flat in Germany, and the citizenship test.",
       "Three new listening scenes: advice at the pharmacy, a radio quiz describing two famous Germans, and a flat viewing in Leipzig.",
-      "The facts were checked by Claude against web sources, not by a person; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
+      "The facts were checked by Claude against web sources; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
       "The A2.2 word deck grew from 321 to 403 cards, each new card with a sentence from its text, and the A2.2 book, in all three editions, gained the \"Mehr lesen und hören\" section with all eight texts. With this, every level from A1.1 to C2.2 has its eight new texts: 96 texts in all.",
     ],
   },
@@ -1146,7 +1146,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five readings of about 200 words with real facts: the first German train in 1835, Bertha Benz's drive of 1888, Germany's weather records, the 632-year building site of Cologne Cathedral, and where the Germans go on holiday.",
       "Three new listening scenes: asking the way in Heidelberg, choosing a present for a grandmother's eightieth, and an interview about a nurse's first day in Germany.",
-      "The facts were checked by Claude against web sources, not by a person; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
+      "The facts were checked by Claude against web sources; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
       "The A2.1 word deck grew from 248 to 307 cards, each new card with a sentence from its text, and the A2.1 book, in all three editions, gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1156,7 +1156,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five short readings of about 150 words with real facts: three thousand kinds of bread, how the bottle deposit works, the city with more bicycles than people, the quiet German Sunday, and the night the Berlin Wall opened.",
       "Three new listening scenes: a visit to the doctor, a birthday invitation on the phone, and an interview with a baker who gets up at three.",
-      "The facts were checked by Claude against web sources, not by a person; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
+      "The facts were checked by Claude against web sources; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
       "The A1.2 word deck grew from 239 to 291 cards, each new card with a sentence from its text, and the A1.2 book, in all three editions, gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1166,7 +1166,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five short readings of about 130 words with real facts: Hamburg in numbers, why so many Germans are called Müller, the four German-speaking countries, three flags and their stories, and the Sunday fish market at five in the morning.",
       "Three new listening scenes: a hotel booking spelled with A wie Anton, two friends in a Vienna coffee house, and a Monday morning hunt for a lost key.",
-      "The facts were checked by Claude against web sources, not by a person; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
+      "The facts were checked by Claude against web sources; the three scenes are invented. Every text shows a free-licence photo of its subject, with credit.",
       "The A1.1 word deck grew from 302 to 347 cards, each new card with a sentence from its text, and the A1.1 book, in all three editions, gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1176,7 +1176,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five essays of about 750 words on language and thought: the ten-year fight over the spelling reform, Hannah Arendt and the banality of evil, the 23 Austrian words written into a European treaty, the non-word of the year, and the purists who invented Bahnsteig and Abteil.",
       "Three new listening exercises: a feature on the official notice nobody understands, a conversation with an interpreter who waits for the German verb, and a radio essay on Kleist's thinking while speaking.",
-      "The facts were checked by Claude against web sources, not by a person; the advice-centre scene and the interpreter are invented. All eight texts show a free-licence photo of their subject, with credit.",
+      "The facts were checked by Claude against web sources; the advice-centre scene and the interpreter are invented. All eight texts show a free-licence photo of their subject, with credit.",
       "The C2.2 word deck grew from 364 to 423 cards, each new card with a sentence from its text, and the C2.2 book gained the \"Mehr lesen und hören\" section with all eight texts. With this, every level from B2.1 to C2.2 has its eight new texts.",
     ],
   },
@@ -1186,7 +1186,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five essays of about 750 words on economy and law: the year 1923 when money weighed nothing, the sixty-billion ruling that shook a government, the Wirecard billions that never existed, the world market leaders nobody knows, and Kafka's man from the country before the law.",
       "Three new listening exercises: a feature on workers in the supervisory board, a defence lawyer's closing speech, and a conversation about the court in Karlsruhe.",
-      "The facts were checked by Claude against web sources, not by a person; the trial and the two radio scenes are invented. All eight texts show a free-licence photo of their subject, with credit.",
+      "The facts were checked by Claude against web sources; the trial and the two radio scenes are invented. All eight texts show a free-licence photo of their subject, with credit.",
       "The C2.1 word deck grew from 299 to 362 cards, each new card with a sentence from its text, and the C2.1 book gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1196,7 +1196,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five essays of about 700 words: fourteen years of Bauhaus, who the Benin Bronzes belong to, the Sunday-evening crime ritual, the eternal fear of English words, and the cinema after streaming.",
       "Three new listening exercises: a feature on the forged diaries of 1983, an interview with a literary translator, and a feature on the radio play that frightened a country in 1951.",
-      "The facts were checked by Claude against web sources, not by a person; the interview and the features are invented scenes. Three texts show a free-licence photo of their subject, with credit.",
+      "The facts were checked by Claude against web sources; the interview and the features are invented scenes. Three texts show a free-licence photo of their subject, with credit.",
       "The C1.2 word deck grew from 263 to 417 cards, each new card with a sentence from its text, and the C1.2 book gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1206,7 +1206,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five essays of about 750 words: where the Grimms' tales really came from, the Humboldt myth, the replication crisis in psychology, whether you think differently in German, and how a word gets into the dictionary.",
       "Three new listening exercises: a lecture on Gutenberg and his trial, a talk on the spelling reform and the fight over the ß, and a panel taking stock of 25 years of bachelor's degrees.",
-      "The facts were checked by Claude against web sources, not by a person; the lecture, the talk and the panel are invented scenes. Four texts show a free-licence photo of their subject, with credit.",
+      "The facts were checked by Claude against web sources; the lecture, the talk and the panel are invented scenes. Four texts show a free-licence photo of their subject, with credit.",
       "The C1.1 word deck grew from 274 to 407 cards, each new card with a sentence from its text, and the C1.1 book gained the \"Mehr lesen und hören\" section with all eight texts.",
     ],
   },
@@ -1216,7 +1216,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Five new reading texts of about 500 words: the Krefeld insect study, the Wadden Sea, two discoveries made by accident (X-rays and penicillin), the return of the wolves, and the bottle deposit that missed its own goal.",
       "Three new listening exercises with several voices: a town planner's talk on heat in cities, an interview with a sleep researcher about starting school later, and a public meeting on dimming the street lights.",
-      "The facts were checked by Claude against web sources, not by a person; the talk, the interview and the meeting are invented scenes about real debates. Six texts show a free-licence photo of their subject, with credit.",
+      "The facts were checked by Claude against web sources; the talk, the interview and the meeting are invented scenes about real debates. Six texts show a free-licence photo of their subject, with credit.",
       "The B2.2 word deck grew from 304 to 438 cards, each new card with a sentence from its text, and the B2.2 book gained the \"Mehr lesen und hören\" section with all eight texts, their questions and the answers.",
     ],
   },
@@ -1234,7 +1234,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "B2.1 has five new reading texts of about 500 words each, nearly twice as long as the ones before: a village that owns its own power grid, a Spanish city that closed its centre to cars in 1999, voting at 16, a citizens' assembly drawn by lot, and two readers' letters that answer each other.",
       "Three new listening exercises with several voices: a radio debate about a speed limit on the motorway, an interview with a 26-year-old village mayor, and a town council deciding what happens to its open-air pool.",
-      "The facts in these texts were checked by Claude against web sources, not by a person. The interview, the council meeting and the letters are invented scenes about real debates.",
+      "The facts in these texts were checked by Claude against web sources. The interview, the council meeting and the letters are invented scenes about real debates.",
       "Each new text shows a photo of its subject, with the photographer's credit.",
       "Every question explains its answer, and the answer options are evened out so the longest one no longer gives the answer away.",
     ],
