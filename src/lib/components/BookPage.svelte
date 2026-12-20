@@ -238,7 +238,9 @@
 			</a>
 			<!-- The book and its app in four verbs, as a round seal on the cover's corner: the app's mark in the
 			     middle, the verbs round it. Small, like the cover's own level roundel; the section below says it in full. -->
-			<a class="seal" href={appHref} aria-label={appLine} onclick={() => toApp('seal')}>
+			<!-- Named by hidden text, not aria-label: the ring's words are visible, and a label that
+			     does not contain them fails voice control (axe label-content-name-mismatch). -->
+			<a class="seal" href={appHref} onclick={() => toApp('seal')}>
 				<!-- Arabic letters join, and a ring pulls them apart: there the seal is the mark alone, larger. -->
 				{#if sealLang !== 'ar'}
 					<svg viewBox="0 0 120 120" aria-hidden="true">
@@ -247,6 +249,8 @@
 					</svg>
 				{/if}
 				<Logo tile size={sealLang === 'ar' ? '58%' : '42%'} />
+				<!-- Last, so the ring stays the first child its style looks for. -->
+				<span class="sr-only">{appLine}</span>
 			</a>
 		</div>
 		<div class="hero-text">
