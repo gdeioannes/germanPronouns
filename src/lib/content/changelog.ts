@@ -152,6 +152,48 @@ export const changelog: ChangelogEntry[] = [
     course: "en_cert_a1",
     title: "El curso de inglés, ahora en árabe",
     highlight: true,
+  {
+    date: "2026-12-20",
+    course: "all",
+    title: "Two-sided printing that works like the book",
+    items: [
+      "Printing a chapter on both sides of the paper is now a clear choice in the Print panel, “One side” or “Both sides”, instead of a small tick box at the bottom that was easy to miss.",
+      "With both sides, the first sheet is a title page instead of a blank one: the chapter’s name and pages, and where to find the same pages in the app. It is mostly white paper with grey type, so it costs very little ink, and it makes a cover when you staple the chapter.",
+      "Thanks to it, the big photo that opens each chapter and its words land on facing pages, the way they are in the book.",
+      "The panel also says what to set in your printer’s window: two-sided, flipped on the long edge. Flipped on the short edge, every back page comes out upside down.",
+      "How it was done: by AI (Claude Opus 5.5).",
+    ],
+    es: {
+      title: "Imprimir por las dos caras, como en el libro",
+      items: [
+        "Imprimir un capítulo por las dos caras del papel ahora es una elección clara en el panel Imprimir, «Por una cara» o «Por las dos caras», en lugar de una casilla pequeña al final que era fácil pasar por alto.",
+        "Por las dos caras, la primera hoja es una portada en lugar de una página en blanco: el nombre y las páginas del capítulo, y dónde encontrar las mismas páginas en la aplicación. Es casi todo papel blanco con letra gris, así que gasta muy poca tinta, y sirve de tapa cuando engrapas el capítulo.",
+        "Gracias a ella, la foto grande que abre cada capítulo y sus palabras quedan en páginas enfrentadas, como en el libro.",
+        "El panel también dice qué elegir en la ventana de tu impresora: doble cara, dando la vuelta por el borde largo. Si le das la vuelta por el borde corto, cada página de atrás sale al revés.",
+        "Cómo se hizo: con IA (Claude Opus 5.5).",
+      ],
+    },
+    pt: {
+      title: "Impressão frente e verso, como no livro",
+      items: [
+        "Imprimir um capítulo nos dois lados do papel agora é uma escolha clara no painel Imprimir, “Em um lado” ou “Nos dois lados”, em vez de uma caixinha pequena no final que era fácil de não ver.",
+        "Nos dois lados, a primeira folha é uma capa em vez de uma página em branco: o nome e as páginas do capítulo, e onde achar as mesmas páginas no aplicativo. É quase toda papel branco com letra cinza, então gasta pouquíssima tinta, e serve de capa quando você grampeia o capítulo.",
+        "Graças a ela, a foto grande que abre cada capítulo e as palavras dela ficam em páginas frente a frente, como no livro.",
+        "O painel também diz o que escolher na janela da sua impressora: frente e verso, virando pela borda longa. Virando pela borda curta, cada página de trás sai de cabeça para baixo.",
+        "Como foi feito: com IA (Claude Opus 5.5).",
+      ],
+    },
+    ar: {
+      title: "طباعة على الوجهين كما في الكتاب",
+      items: [
+        "صارت طباعة فصل على وجهَي الورقة خيارًا واضحًا في لوحة الطباعة، «على وجه واحد» أو «على الوجهين»، بدلًا من مربع صغير في الأسفل كان من السهل ألا تراه.",
+        "عند الطباعة على الوجهين تكون الورقة الأولى صفحة عنوان بدلًا من صفحة فارغة: اسم الفصل وصفحاته، وأين تجد الصفحات نفسها في التطبيق. معظمها ورق أبيض وحروف رمادية، فلا تستهلك إلا القليل جدًا من الحبر، وتصلح غلافًا عندما تثبّت أوراق الفصل بالدبّاسة.",
+        "بفضلها تقع الصورة الكبيرة التي يبدأ بها كل فصل وكلماتها على صفحتين متقابلتين، كما في الكتاب.",
+        "وتقول اللوحة أيضًا ماذا تختار في نافذة الطابعة: الطباعة على الوجهين، مع القلب على الحافة الطويلة. إذا قلبت على الحافة القصيرة خرجت كل صفحة خلفية مقلوبة.",
+        "كيف صُنعت: بمساعدة الذكاء الاصطناعي (Claude Opus 5.5).",
+      ],
+    },
+  },
     items: [
       "Desde hoy, el curso entero también se explica en árabe, en languagequiz.org/ar/ingles: los 346 ejercicios de A1.1 a B2.2, cada lección y los ocho libros en PDF, gratis.",
       "No es el curso en español traducido: está pensado para quien habla árabe. Donde el español compara con el español, el árabe compara con el árabe: el verbo to be que la frase árabe no necesita, a y an, it para las cosas, el adjetivo delante del sustantivo.",

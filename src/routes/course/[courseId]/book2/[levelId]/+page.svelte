@@ -19,6 +19,7 @@
 	import { mediaUrl } from '$lib/media';
 	import { ENGLISH_COURSE } from '$lib/i18n/paths';
 	import { pagesPerChapter } from '$lib/domain/book2';
+	import { hidesEnglish } from '$lib/domain/germanFirst';
 
 	import { onMount, tick } from 'svelte';
 	let { data }: { data: PageData } = $props();
@@ -518,8 +519,12 @@
 	let printHere = $state<string | null>(null);
 	let printPicked = $state<Record<string, boolean>>({});
 	let printAnswers = $state(true);
-	/** Both sides of the paper: a blank page first, so every left-hand page prints on the back of a sheet and faces its right-hand page. */
+	/** Both sides of the paper: a title page first, so every left-hand page prints on the back of a sheet and faces its right-hand page. */
 	let printDuplex = $state(false);
+	/** The chapters the title page of a two-sided print names, while it prints. */
+	let printTitle = $state<{ n: number; title: string; from: number; to: number }[] | null>(null);
+	/** The German-first books (B1 up) speak German on paper, the title page too. */
+	const de = $derived(hidesEnglish(data.book.level, data.book.courseId));
 	let printBtn = $state<HTMLElement>();
 	let printPanel = $state<HTMLElement>();
 	const perChapter = $derived(pagesPerChapter(data.book));
@@ -577,7 +582,7 @@
 	function clearPrint() {
 		if (!viewer) return;
 		viewer.querySelectorAll('.print-skip, .print-last').forEach((p) => p.classList.remove('print-skip', 'print-last'));
-		viewer.querySelectorAll('.print-blank').forEach((b) => b.remove());
+		printTitle = null;
 	}
 	async function printNow() {
 		if (!printCount || !viewer) return;
@@ -596,9 +601,11 @@
 			for (const p of pages) p.classList.toggle('print-skip', !keep.has(p));
 			kept[kept.length - 1].classList.add('print-last');
 			if (printDuplex) {
-				const blank = document.createElement('div');
-				blank.className = 'print-blank';
-				kept[0].before(blank);
+				printTitle = printChapters.flatMap((c) => {
+					const span = chapterSpan(c.id);
+					const ch = book.chapters[c.i];
+					return span ? [{ n: ch.n, title: ch.title, from: span[0] + 1, to: span[1] + 1 }] : [];
+				});
 			}
 		}
 		track('book_print', { book: englishBook ? `English ${data.book.level}` : data.book.level, what: printWhat, pages: printCount });
@@ -792,10 +799,27 @@
 								<input type="checkbox" bind:checked={printAnswers} />
 								<span>{t('Add the answers')} {#if printKeyPages.length}<small class="tnum" dir="ltr">+{printKeyPages.length}</small>{/if}</span>
 							</label>
-							<label>
-								<input type="checkbox" bind:checked={printDuplex} />
-								<span>{t('Both sides of the paper: keep facing pages together')}</span>
-							</label>
+						</div>
+						<!-- Paper: one side, or both like the book. Both puts a title page first, so the left-hand pages print on the backs and face their right-hand pages. -->
+						<div class="sides" role="radiogroup" aria-label={t('Paper')}>
+							{#each [false, true] as both (both)}
+								<label class="side" class:on={printDuplex === both}>
+									<input type="radio" name="print-sides" value={both} bind:group={printDuplex} />
+									<svg viewBox="0 0 40 28" aria-hidden="true">
+										{#if both}
+											<rect x="4" y="3" width="16" height="22" rx="1" /><rect x="20" y="3" width="16" height="22" rx="1" />
+											<path d="M7 9h10M7 13h10M7 17h7M23 9h10M23 13h10M23 17h7" />
+										{:else}
+											<rect x="12" y="3" width="16" height="22" rx="1" />
+											<path d="M15 9h10M15 13h10M15 17h7" />
+										{/if}
+									</svg>
+									<span class="what">
+										<b>{both ? t('Both sides of the paper') : t('One side of the paper')}</b>
+										<small>{both ? t('Like the book: a title page first, so facing pages face each other') : t('Every page on a sheet of its own')}</small>
+									</span>
+								</label>
+							{/each}
 						</div>
 					{/if}
 					<button type="button" class="go" disabled={!printCount} onclick={printNow}>
@@ -804,6 +828,7 @@
 					</button>
 					<p class="hint">
 						{#if printCount}{t('{n} sheets of A4.', { n: printSheets })}{/if}
+						{#if printWhat !== 'all' && printDuplex}<b class="flip">{t('In the print window, turn on two-sided printing and flip on the long edge.')}</b>{/if}
 						{t('The print window opens next: pick a printer, or save it as a PDF.')}
 					</p>
 				</div>
@@ -843,6 +868,38 @@
 		onpointercancel={panEnd}
 		ondragstart={(e) => pannable && e.preventDefault()}
 	>
+		<!-- The title page of a two-sided print: on the front of the first sheet, so the opener lands on its back and faces its right-hand page. Light on ink: white, thin lines, no photo. -->
+		{#if printTitle}
+			<section class="print-title" aria-hidden="true">
+				<p class="pt-kick">{de ? 'Gedruckt von languagequiz.org' : t('Printed from languagequiz.org')}</p>
+				<p class="pt-book" lang={W.lang}>{book.title} · {book.subtitle}</p>
+				<div class="pt-chapters">
+					{#each printTitle as c (c.n)}
+						<div class="pt-ch">
+							<span class="pt-n tnum">{c.n}</span>
+							<span>
+								<b lang={W.lang}>{c.title}</b>
+								<small>{de ? `Kapitel ${c.n} · Seiten ${c.from}–${c.to}` : `${t('Chapter {n}', { n: c.n })} · ${t('pages {from}–{to}', { from: LTR_OPEN + c.from, to: c.to + LTR_CLOSE })}`}</small>
+							</span>
+						</div>
+					{/each}
+				</div>
+				<div class="pt-ad">
+					{#if data.siteQr}<span class="pt-qr">{@html data.siteQr}</span>{/if}
+					<div>
+						<p class="pt-site">languagequiz.org</p>
+						<h2>{de ? 'Jede Seite hier gibt es auch in der App' : t('Every page here is also in the app')}</h2>
+						<p>{de ? 'Dieselben Wörter und dieselbe Grammatik, in kurzen Quizzen, die jede Antwort sofort korrigieren.' : t('The same words and grammar, in short quizzes that correct every answer at once.')}</p>
+						<ul>
+							<li>{de ? 'Kostenlos, ohne Konto' : t('Free, no account needed')}</li>
+							<li>{de ? 'Alle Bücher des Kurses, kostenlos zum Drucken oder Herunterladen' : t('Every book of the course, free to print or download')}</li>
+							<li>{de ? 'Scann einen Seiten-Code: Die Seite öffnet sich in der App.' : t('Scan a page code to open that page in the app.')}</li>
+						</ul>
+						<small>{de ? 'Scann den Code mit der Handykamera.' : t('Scan the code with your phone camera.')}</small>
+					</div>
+				</div>
+			</section>
+		{/if}
 		<Book2 {book} credits={data.credits} qr={data.qr} audioQr={data.audioQr} pages={data.pages} extras={data.extras} siteQr={data.siteQr} newsQr={data.newsQr} instaQr={data.instaQr} {pdf} {cover} spineMm={spine} {hd} {wide} spread={!cover && spread} scale={cover ? 1 : scale} />
 	</div>
 </main>
@@ -1101,11 +1158,54 @@
 		.chapters { grid-template-columns: minmax(0, 1fr); }
 	}
 
-	/* A part of the book: the pages left out, and the blank first page of a two-sided print. */
-	.viewer :global(.print-blank) { display: none; }
+	/* Paper: one side or both. */
+	.sides { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+	.side { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.35rem; padding: 0.6rem 0.5rem 0.7rem; border: 2px solid var(--line, #ddd); border-radius: 10px; text-align: center; cursor: pointer; }
+	.side.on { border-color: var(--accent-ink); background: var(--accent-tint, #fbefe8); }
+	.side input { position: absolute; top: 0.5rem; inset-inline-start: 0.5rem; }
+	.side svg { width: 2.6rem; height: 1.8rem; fill: #fff; stroke: var(--navy); stroke-width: 1.4; stroke-linecap: round; }
+	.side svg path { stroke: var(--muted, #5f5a52); stroke-width: 1.2; }
+	.side .what { align-items: center; }
+	.side .what b { font-size: 0.9rem; }
+	.side .what small { font-size: 0.8rem; }
+	.hint .flip { display: block; margin-bottom: 0.25rem; color: var(--navy); }
+
+	/* The title page of a two-sided print: white paper, thin lines, grey type. */
+	.print-title { display: none; }
+	@media print {
+		.print-title {
+			display: flex;
+			flex-direction: column;
+			box-sizing: border-box;
+			width: 210mm;
+			height: 297mm;
+			padding: 28mm 24mm 24mm;
+			background: #fff;
+			color: #3a3a3a;
+			font-family: Inter, system-ui, sans-serif;
+			break-after: page;
+			overflow: hidden;
+		}
+		.pt-kick { margin: 0; font-size: 8pt; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8a8a8a; }
+		.pt-book { margin: 3mm 0 0; padding-bottom: 6mm; border-bottom: 0.3mm solid #bbb; font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 15pt; color: #555; }
+		.pt-chapters { display: flex; flex-direction: column; gap: 7mm; margin: 16mm 0 auto; }
+		.pt-ch { display: flex; align-items: baseline; gap: 6mm; }
+		.pt-n { flex: none; min-width: 16mm; font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 40pt; font-weight: 300; line-height: 1; color: transparent; -webkit-text-stroke: 0.3mm #777; }
+		.pt-ch b { display: block; font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 22pt; font-weight: 600; line-height: 1.15; color: #333; }
+		.pt-ch small { display: block; margin-top: 1.5mm; font-size: 9pt; color: #8a8a8a; }
+		.pt-ad { display: flex; gap: 8mm; align-items: flex-start; padding: 8mm; border: 0.3mm solid #bbb; border-radius: 4mm; }
+		.pt-qr { flex: none; display: block; width: 30mm; height: 30mm; }
+		.pt-qr :global(svg) { display: block; width: 100%; height: 100%; }
+		.pt-site { margin: 0; font-size: 9pt; font-weight: 800; letter-spacing: 0.04em; color: #555; }
+		.pt-ad h2 { margin: 1.5mm 0 2mm; font-family: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif; font-size: 15pt; font-weight: 600; line-height: 1.2; color: #333; }
+		.pt-ad p { margin: 0; font-size: 9.5pt; line-height: 1.4; }
+		.pt-ad ul { margin: 3mm 0 3mm; padding-inline-start: 4.5mm; font-size: 9.5pt; line-height: 1.5; }
+		.pt-ad small { font-size: 8pt; color: #8a8a8a; }
+	}
+
+	/* A part of the book: the pages left out. */
 	@media print {
 		.viewer :global(.page.print-skip) { display: none; }
-		.viewer :global(.print-blank) { display: block; height: 1px; break-after: page; }
 		.viewer :global(.page.print-last) { break-after: auto; }
 		.print-veil,
 		.print-panel { display: none; }
