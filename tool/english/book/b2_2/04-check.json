@@ -20,7 +20,7 @@
 		"lesen": [
 			{
 				"quiz": "en_b2_2_dictation",
-				"for": "The newsroom visit",
+				"for": "Science and news",
 				"note": "Escribe lo que oyes: frases de noticias y de ciencia con palabras de prudencia."
 			}
 		],
@@ -535,9 +535,9 @@
 						"answer": "online"
 					},
 					{
-						"before": "Dana says the post seems to be false, but they must be",
+						"before": "Dana says the post seems to be false, but whatever they print must be",
 						"after": ".",
-						"answer": "sure"
+						"answer": "true"
 					},
 					{
 						"before": "The headline says: \"Buses will keep taking cash, city",
@@ -729,13 +729,13 @@
 						"answer": "seems"
 					},
 					{
-						"before": "The photo",
+						"before": "The letter",
 						"options": [
 							"appears to be",
 							"appears being",
 							"appears be"
 						],
-						"after": "old.",
+						"after": "damaged.",
 						"answer": "appears to be"
 					},
 					{
@@ -765,7 +765,7 @@
 							"until a point",
 							"up to a point"
 						],
-						"after": ", but not completely.",
+						"after": ", but not about everything.",
 						"answer": "up to a point"
 					}
 				]
@@ -841,7 +841,7 @@
 							"b": "The town **from which** he comes."
 						},
 						{
-							"a": "I don't care what you choose.",
+							"a": "No matter what you choose, I'll be happy.",
 							"b": "**Whatever** you choose, I'll be happy."
 						}
 					],
@@ -937,23 +937,23 @@
 						"answer": "whom"
 					},
 					{
-						"before": "The newsroom in",
+						"before": "The room in",
 						"options": [
 							"which",
 							"whom",
 							"whose"
 						],
-						"after": "we met is quiet.",
+						"after": "we waited was cold.",
 						"answer": "which"
 					},
 					{
-						"before": "The editor",
+						"before": "The woman",
 						"options": [
 							"whom",
 							"whose",
 							"which"
 						],
-						"after": "story won the prize is here.",
+						"after": "dog barked all night is my neighbor.",
 						"answer": "whose"
 					},
 					{
@@ -1132,23 +1132,23 @@
 					"answer": "seems"
 				},
 				{
-					"before": "The post says there will be no cash, but",
+					"before": "The sign says six o'clock, but",
 					"options": [
 						"as far as I know",
 						"according to me",
 						"in my own"
 					],
-					"after": "nothing changes.",
+					"after": "the store is open until eight.",
 					"answer": "as far as I know"
 				},
 				{
-					"before": "She is",
+					"before": "He is",
 					"options": [
 						"arguable",
 						"argue",
 						"arguably"
 					],
-					"after": "the best reporter in the city.",
+					"after": "the best cook in town.",
 					"answer": "arguably"
 				},
 				{
@@ -1162,7 +1162,7 @@
 					"answer": "up to a point"
 				},
 				{
-					"before": "The photo",
+					"before": "The map",
 					"options": [
 						"appears to be",
 						"appears being",
@@ -1189,8 +1189,8 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "The reporter to",
-					"after": "I spoke is called Luis.",
+					"before": "The nurse to",
+					"after": "I spoke was very kind.",
 					"answer": "whom"
 				},
 				{
@@ -1199,8 +1199,8 @@
 					"answer": "whose"
 				},
 				{
-					"before": "The newsroom in",
-					"after": "we met is on the third floor.",
+					"before": "The building in",
+					"after": "she works is very old.",
 					"answer": "which"
 				},
 				{
@@ -1219,8 +1219,8 @@
 					"answer": "whatever"
 				},
 				{
-					"before": "You can sit",
-					"after": "you like.",
+					"before": "Park",
+					"after": "you can find a space.",
 					"answer": "wherever"
 				},
 				{
@@ -1370,43 +1370,43 @@
 			"cols": 2,
 			"items": [
 				{
-					"before": "The woman",
+					"before": "The lawyer",
 					"options": [
 						"whose",
 						"whom",
 						"which"
 					],
-					"after": "I called works for the city.",
+					"after": "I asked had no answer.",
 					"answer": "whom"
 				},
 				{
-					"before": "The newsroom in",
+					"before": "The office in",
 					"options": [
 						"whom",
 						"whose",
 						"which"
 					],
-					"after": "we met is quiet.",
+					"after": "she works has no windows.",
 					"answer": "which"
 				},
 				{
-					"before": "The editor",
+					"before": "The girl",
 					"options": [
 						"whose",
 						"whom",
 						"which"
 					],
-					"after": "story won the prize is here.",
+					"after": "bike was stolen is crying.",
 					"answer": "whose"
 				},
 				{
-					"before": "Take a seat",
+					"before": "I will meet you",
 					"options": [
 						"whoever",
 						"wherever",
 						"whatever"
 					],
-					"after": "you like.",
+					"after": "you want.",
 					"answer": "wherever"
 				},
 				{
@@ -1420,23 +1420,23 @@
 					"answer": "whatever"
 				},
 				{
-					"before": "The prize goes to",
+					"before": "Give the key to",
 					"options": [
 						"whatever",
 						"whenever",
 						"whoever"
 					],
-					"after": "finds the error first.",
+					"after": "arrives first.",
 					"answer": "whoever"
 				},
 				{
-					"before": "The people for",
+					"before": "The friends with",
 					"options": [
 						"which",
 						"whom",
 						"whose"
 					],
-					"after": "the test was made are riders.",
+					"after": "I travel are all reporters.",
 					"answer": "whom"
 				},
 				{
@@ -1596,7 +1596,7 @@
 					"answer": "seemingly"
 				}
 			],
-			"note": "Una palabra se usa sin artículo."
+			"note": "Dos de las expresiones tienen dos palabras: *rule out* y *look into*."
 		},
 		"recall": {
 			"title": "Do you remember?",

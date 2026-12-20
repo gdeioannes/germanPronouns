@@ -331,7 +331,7 @@
 			},
 			{
 				"de": "cupola",
-				"en": "cupulín, linterna del techo",
+				"en": "cupulino, torrecilla",
 				"x": 56,
 				"y": 36
 			},
@@ -612,7 +612,7 @@
 					"rows": [
 						[
 							"was / were going to + verbo",
-							"un plan (casi siempre sin cumplir)",
+							"un plan (a menudo sin cumplir)",
 							"I **was going to call** you, but I forgot."
 						],
 						[
@@ -642,10 +642,10 @@
 						},
 						{
 							"a": "We are about to leave.",
-							"b": "We **were about to** leave when it rang. (Estábamos a punto de salir.)"
+							"b": "We **were about to** leave when the phone rang. (Estábamos a punto de salir.)"
 						},
 						{
-							"a": "He becomes famous.",
+							"a": "He will become famous.",
 							"b": "Years later, he **would** become famous. (Llegaría a ser famoso.)"
 						}
 					]
@@ -740,7 +740,7 @@
 						"after": "text you last night, but my battery died."
 					},
 					{
-						"before": "The train was",
+						"before": "The bus was",
 						"options": [
 							"able",
 							"about",
@@ -916,14 +916,14 @@
 						"after": "when the owner changed his mind."
 					},
 					{
-						"before": "She",
+						"before": "My aunt",
 						"options": [
 							"set down",
 							"set out",
 							"set up"
 						],
 						"answer": "set up",
-						"after": "a small company with two friends."
+						"after": "a bakery with her sister."
 					},
 					{
 						"before": "It's a big project, but I'll take",
@@ -1077,14 +1077,14 @@
 			"cols": 2,
 			"items": [
 				{
-					"before": "She knew he",
+					"before": "Ana knew Tom",
 					"options": [
 						"would",
 						"will",
 						"is"
 					],
 					"answer": "would",
-					"after": "help her."
+					"after": "talk all day."
 				},
 				{
 					"before": "I",
@@ -1104,7 +1104,7 @@
 						"able to"
 					],
 					"answer": "about to",
-					"after": "leave when the phone rang."
+					"after": "leave when the bell rang."
 				},
 				{
 					"before": "Julia thought the exam",
@@ -1358,7 +1358,7 @@
 		},
 		{
 			"title": "In English, please",
-			"instruction": "Escribe la frase en inglés con el phrasal verb entre paréntesis.",
+			"instruction": "Completa la frase en inglés con el phrasal verb entre paréntesis.",
 			"kind": "write",
 			"cols": 1,
 			"items": [

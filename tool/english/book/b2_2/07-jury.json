@@ -66,7 +66,7 @@
 			{
 				"quiz": "en_b2_2_speak_check",
 				"for": "Say it aloud",
-				"note": "Practica en voz alta frases largas con cantidades."
+				"note": "Habla con una IA sobre cómo compruebas si una noticia es verdad: explica tu método con razones y ejemplos."
 			}
 		],
 		"mehr": [
@@ -246,7 +246,7 @@
 			},
 			{
 				"de": "The clerk called our names.",
-				"en": "El secretario dijo nuestros nombres."
+				"en": "El secretario nos llamó por nuestro nombre."
 			},
 			{
 				"de": "The jurors discussed the case for two days.",
@@ -441,7 +441,7 @@
 			},
 			{
 				"who": "Omar",
-				"de": "Neither of us doubts that."
+				"de": "None of us doubts that."
 			},
 			{
 				"who": "Ms. Grant",
@@ -670,7 +670,7 @@
 									"hot": true
 								},
 								{
-									"de": "of them know"
+									"de": "of them knows"
 								},
 								{
 									"de": "the answer."
@@ -720,7 +720,7 @@
 					"kind": "box",
 					"tone": "watch",
 					"title": "«Each of the jurors have»",
-					"text": "En español dices «cada uno de los miembros tienen», con plural. En inglés es *each of the jurors **has***, con singular. Y no digas *all the day*: se dice **the whole day** o **all day**. *Neither* es para dos; para tres o más, *none*."
+					"text": "Como *the jurors* es plural, muchos escriben *each of the jurors have*. En inglés es *each of the jurors **has***, con singular. Y no digas *all the day*: se dice **the whole day** o **all day**. *Neither* es para dos; para tres o más, *none*."
 				}
 			],
 			"check": {
@@ -776,7 +776,7 @@
 							"Each of",
 							"Every"
 						],
-						"after": "juror speaks in turn.",
+						"after": "witness took an oath before speaking.",
 						"answer": "Every"
 					},
 					{
@@ -799,7 +799,7 @@
 			"blocks": [
 				{
 					"kind": "table",
-					"title": "Five ways to join nouns",
+					"title": "Six ways to join nouns",
 					"head": [
 						{
 							"text": "forma"
@@ -923,12 +923,12 @@
 					{
 						"before": "The",
 						"options": [
-							"trial end of",
-							"end of the trial",
-							"of trial the end"
+							"page last of report",
+							"last page of the report",
+							"report last of page"
 						],
-						"after": "was a surprise.",
-						"answer": "end of the trial"
+						"after": "was missing.",
+						"answer": "last page of the report"
 					},
 					{
 						"before": "She is",
@@ -1142,7 +1142,7 @@
 					"answer": "minority"
 				},
 				{
-					"before": "Before she speaks, the witness takes an",
+					"before": "Before she speaks, the witness takes the",
 					"options": [
 						"docket",
 						"oath",
@@ -1180,7 +1180,7 @@
 				},
 				{
 					"before": "",
-					"after": "juror speaks in turn.",
+					"after": "lawyer in the room stood up.",
 					"answer": "Every"
 				},
 				{
@@ -1247,28 +1247,28 @@
 			"notGerman": true,
 			"items": [
 				{
-					"prompt": "The trial lasted two weeks. = a ___ trial.",
-					"answer": "two-week"
+					"prompt": "The course lasted six weeks. = a ___ course.",
+					"answer": "six-week"
 				},
 				{
 					"prompt": "The drive took four hours. = a ___ drive.",
 					"answer": "four-hour"
 				},
 				{
-					"prompt": "The walk was ten minutes. = a ___ walk.",
-					"answer": "ten-minute"
+					"prompt": "The meeting was twenty minutes. = a ___ meeting.",
+					"answer": "twenty-minute"
 				},
 				{
 					"prompt": "The class lasts ninety minutes. = a ___ class.",
 					"answer": "ninety-minute"
 				},
 				{
-					"prompt": "The ticket costs five dollars. = a ___ ticket.",
-					"answer": "five-dollar"
+					"prompt": "The stamp costs two dollars. = a ___ stamp.",
+					"answer": "two-dollar"
 				},
 				{
-					"prompt": "The room has twelve seats. = a ___ room.",
-					"answer": "twelve-seat"
+					"prompt": "The bus has forty seats. = a ___ bus.",
+					"answer": "forty-seat"
 				},
 				{
 					"prompt": "The break was fifteen minutes. = a ___ break.",
@@ -1323,7 +1323,7 @@
 				"all the witnesses",
 				"each of the lawyers",
 				"a few jurors",
-				"neither of the judges",
+				"every witness",
 				"both lawyers",
 				"a great deal of evidence",
 				"the whole trial"
@@ -1366,13 +1366,13 @@
 					"answer": "Waiting"
 				},
 				{
-					"before": "Each of the jurors",
+					"before": "Each of the witnesses",
 					"options": [
 						"were",
 						"has",
 						"have"
 					],
-					"after": "a say.",
+					"after": "a different story.",
 					"answer": "has"
 				},
 				{
@@ -1495,8 +1495,8 @@
 					},
 					{
 						"de": "overrule",
-						"en": "rechazar, anular",
-						"eg": "The judge did not agree and *overruled* the lawyer."
+						"en": "rechazar (una objeción)",
+						"eg": "The judge *overruled* the objection."
 					}
 				]
 			},
@@ -1511,7 +1511,7 @@
 					{
 						"de": "a few",
 						"en": "unos pocos",
-						"eg": "A few people left early."
+						"eg": "*A few* people left early."
 					},
 					{
 						"de": "a great many",
@@ -1586,7 +1586,7 @@
 					"answer": "was"
 				},
 				{
-					"prompt": "Not only ___ he late, but he also forgot the keys. (was)",
+					"prompt": "Not only ___ he late, but he also forgot the keys. (was / did)",
 					"answer": "was"
 				},
 				{
@@ -1602,7 +1602,7 @@
 					"answer": "whom"
 				},
 				{
-					"prompt": "(US) We live in an ___, on the fifth floor. (flat / apartment)",
+					"prompt": "(US) Our ___ is on the fifth floor. (flat / apartment)",
 					"answer": "apartment"
 				},
 				{
@@ -1610,7 +1610,7 @@
 					"answer": "Nevertheless"
 				},
 				{
-					"prompt": "He was charged ___ burglary. (with)",
+					"prompt": "He was charged ___ burglary. (with / of)",
 					"answer": "with"
 				}
 			]

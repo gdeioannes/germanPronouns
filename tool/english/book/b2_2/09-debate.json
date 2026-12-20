@@ -3,7 +3,7 @@
 	"long": true,
 	"n": 9,
 	"title": "I'd like to inquire",
-	"subtitle": "Registro formal e informal; acordar, conceder y responder a una objeción",
+	"subtitle": "Registro formal e informal; estar de acuerdo, conceder y responder a una objeción",
 	"world": "A public library in Austin, Texas",
 	"accent": "terracotta",
 	"quiz": "en_b2_2_register",
@@ -431,7 +431,7 @@
 			},
 			{
 				"who": "Tom",
-				"de": "Hey, can I just talk? I've got loads to say."
+				"de": "Hey, can I just talk? I've got tons to say."
 			},
 			{
 				"who": "Librarian",
@@ -980,14 +980,14 @@
 						"answer": "cannot"
 					},
 					{
-						"before": "I couldn't",
+						"before": "\"I couldn't agree more\" means that you",
 						"options": [
-							"accept",
-							"think",
-							"agree"
+							"disagree a little",
+							"agree completely",
+							"are not sure"
 						],
-						"after": "more.",
-						"answer": "agree"
+						"after": ".",
+						"answer": "agree completely"
 					}
 				]
 			},
@@ -1059,14 +1059,14 @@
 						"answer": "5:00"
 					},
 					{
-						"before": "The Sunday trial would last",
+						"before": "Public comment begins at",
 						"options": [
-							"one year",
-							"six months",
-							"six weeks"
+							"6:30",
+							"7:20",
+							"6:50"
 						],
-						"after": ".",
-						"answer": "six months"
+						"after": "p.m.",
+						"answer": "6:50"
 					},
 					{
 						"before": "A quorum is",
@@ -1196,7 +1196,7 @@
 			"instruction": "Une cada frase informal con su versión formal.",
 			"kind": "match",
 			"left": [
-				"Can you help me?",
+				"Can you help us?",
 				"I want to buy a ticket.",
 				"I'm writing about my bill.",
 				"The class starts at nine.",
@@ -1207,7 +1207,7 @@
 				"Please notify us in advance.",
 				"The class will commence at nine.",
 				"We require additional time.",
-				"Could you assist me?",
+				"Could you assist us?",
 				"I am writing regarding my bill.",
 				"I would like to purchase a ticket."
 			],
@@ -1233,10 +1233,10 @@
 				"purchase",
 				"Dear Sir or Madam,",
 				"lol",
-				"Hey!",
+				"What's up?",
 				"inquire",
 				"Sincerely,",
-				"Take care!"
+				"See ya!"
 			],
 			"answers": [
 				1,
@@ -1251,7 +1251,7 @@
 		},
 		{
 			"title": "A formal email",
-			"instruction": "Escribe la palabra que falta para completar el correo.",
+			"instruction": "Escribe la palabra que falta para completar el correo. Usa cada una una vez: regarding · inquire · assist · notify · obtain · sufficient · attend · Sincerely.",
 			"kind": "gaps",
 			"items": [
 				{
@@ -1357,13 +1357,13 @@
 					"answer": "I see your point, but"
 				},
 				{
-					"before": "(you answer the question about money)",
+					"before": "(you answer the question about noise)",
 					"options": [
 						"As if",
 						"As long",
 						"As for"
 					],
-					"after": "the cost, a trial is small.",
+					"after": "the noise, we can close the windows.",
 					"answer": "As for"
 				},
 				{
@@ -1403,7 +1403,7 @@
 						"that, and",
 						"so, but"
 					],
-					"after": "many people cannot come on weekdays.",
+					"after": "the trial is only six months long.",
 					"answer": "so, but"
 				},
 				{
@@ -1425,35 +1425,35 @@
 			"cols": 1,
 			"items": [
 				{
-					"prompt": "I want to buy a ticket. → I would like to ___ a ticket.",
+					"prompt": "We want to buy a new printer. → We would like to ___ a new printer.",
 					"answer": "purchase"
 				},
 				{
-					"prompt": "Can I ask about the hours? → I would like to ___ about the hours.",
+					"prompt": "Can I ask about the fee? → I would like to ___ about the fee.",
 					"answer": "inquire"
 				},
 				{
-					"prompt": "Can you help me? → Could you ___ me?",
+					"prompt": "Can you help my mother? → Could you ___ my mother?",
 					"answer": "assist"
 				},
 				{
-					"prompt": "The show starts at eight. → The show will ___ at eight.",
+					"prompt": "The meeting starts at noon. → The meeting will ___ at noon.",
 					"answer": "commence"
 				},
 				{
-					"prompt": "We need more chairs. → We require ___ chairs.",
+					"prompt": "I need more copies. → I require ___ copies.",
 					"answer": "additional"
 				},
 				{
-					"prompt": "I'm writing about my order. → I am writing ___ my order.",
+					"prompt": "I'm writing about the noise. → I am writing ___ the noise.",
 					"answer": "regarding"
 				},
 				{
-					"prompt": "Tell us early. → Please ___ us in advance.",
+					"prompt": "Tell me when it ends. → Please ___ me when it ends.",
 					"answer": "notify"
 				},
 				{
-					"prompt": "I can't come. → I ___ come.",
+					"prompt": "We can't pay. → We ___ pay.",
 					"answer": "cannot"
 				}
 			],

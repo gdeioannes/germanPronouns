@@ -448,7 +448,7 @@
 			},
 			{
 				"who": "Omar",
-				"de": "Even if you had come earlier, you would not have met Tom."
+				"de": "But if you had come earlier, you would not have met Tom."
 			},
 			{
 				"who": "Ana",
@@ -487,7 +487,7 @@
 				"de": "Tom, if you weren't such a talker, you would have asked them that this morning."
 			}
 		],
-		"en": "Ana: ¡Mira, Omar! Toda la ciudad está debajo de nosotros y las montañas están detrás. · Omar: Denver está a cerca de una milla sobre el nivel del mar. Por eso la llaman la Ciudad de la Milla de Altura. · Ana: ¿Alguna vez juegas al «¿y si…?», Omar? · Omar: Todo el tiempo. Si hubiera aceptado un trabajo en Denver hace tres años, ahora viviría aquí. · Ana: ¿Por qué no lo aceptaste? · Omar: Tenía miedo. Si no fuera tan cuidadoso, habría dicho que sí enseguida. Y entonces no estaría en la clase de Ms. Grant. · Ana: Y no me habrías conocido. Eso es algo. · Omar: Cierto. ¿Y el tuyo? · Ana: Si no hubiera venido a Estados Unidos, ahora estaría trabajando en una panadería en Bogotá. Y si fuera más valiente, habría venido dos años antes. · Omar: Aunque hubieras venido antes, no habrías conocido a Tom. · Ana: Hablando de Tom, ¿dónde está? · Tom: ¡Aquí! Tengo una carta. Después de mi entrevista de esta mañana, el restaurante me hizo una oferta de trabajo. ¡Es una cocina aquí en Denver! · Omar: Suponiendo que dijeras que sí, ¿qué harías? · Tom: Tendría que mudarme y los extrañaría a los dos. Pero cocinaría en una cocina con vista a las montañas. · Ana: Acéptalo. Si no, te lo preguntarás durante años. · Tom: Ben me dijo lo mismo. Dijo: «Si no hubiera dejado el autobús, ahora no estaría haciendo sillas». · Omar: El sueldo es bueno y puedes empezar en abril. Aunque odies la nieve, es una oportunidad. · Tom: Puedo aceptar siempre que me dejen hablar en la cocina. · Ana: Tom, si no fueras tan hablador, se lo habrías preguntado esta mañana.",
+		"en": "Ana: ¡Mira, Omar! Toda la ciudad está debajo de nosotros y las montañas están detrás. · Omar: Denver está a cerca de una milla sobre el nivel del mar. Por eso la llaman la Ciudad de la Milla de Altura. · Ana: ¿Alguna vez juegas al «¿y si…?», Omar? · Omar: Todo el tiempo. Si hubiera aceptado un trabajo en Denver hace tres años, ahora viviría aquí. · Ana: ¿Por qué no lo aceptaste? · Omar: Tenía miedo. Si no fuera tan cuidadoso, habría dicho que sí enseguida. Y entonces no estaría en la clase de Ms. Grant. · Ana: Y no me habrías conocido. Eso es algo. · Omar: Cierto. ¿Y el tuyo? · Ana: Si no hubiera venido a Estados Unidos, ahora estaría trabajando en una panadería en Bogotá. Y si fuera más valiente, habría venido dos años antes. · Omar: Pero si hubieras venido antes, no habrías conocido a Tom. · Ana: Hablando de Tom, ¿dónde está? · Tom: ¡Aquí! Tengo una carta. Después de mi entrevista de esta mañana, el restaurante me hizo una oferta de trabajo. ¡Es una cocina aquí en Denver! · Omar: Suponiendo que dijeras que sí, ¿qué harías? · Tom: Tendría que mudarme y los extrañaría a los dos. Pero cocinaría en una cocina con vista a las montañas. · Ana: Acéptalo. Si no, te lo preguntarás durante años. · Tom: Ben me dijo lo mismo. Dijo: «Si no hubiera dejado el autobús, ahora no estaría haciendo sillas». · Omar: El sueldo es bueno y puedes empezar en abril. Aunque odies la nieve, es una oportunidad. · Tom: Puedo aceptar siempre que me dejen hablar en la cocina. · Ana: Tom, si no fueras tan hablador, se lo habrías preguntado esta mañana.",
 		"fact": "Una milla tiene 5.280 pies. Por eso Denver, que está a unos 5.280 pies (cerca de 1.600 metros) sobre el nivel del mar, se llama «Mile High City».",
 		"tasks": [
 			{
@@ -737,14 +737,14 @@
 						"after": "harder at school, I would have a better job now."
 					},
 					{
-						"before": "If she weren't so shy, she",
+						"before": "If Sam weren't so shy, he",
 						"options": [
 							"would speak",
 							"had spoken",
 							"would have spoken"
 						],
 						"answer": "would have spoken",
-						"after": "to him yesterday."
+						"after": "to her yesterday."
 					},
 					{
 						"before": "If we had bought the apartment in 2015, we",
@@ -1074,14 +1074,14 @@
 					"after": "in Denver now."
 				},
 				{
-					"before": "If she weren't so shy, she",
+					"before": "If my brother weren't so lazy, he",
 					"options": [
-						"would have spoken",
-						"would speak",
-						"had spoken"
+						"would have helped",
+						"would help",
+						"had helped"
 					],
-					"answer": "would have spoken",
-					"after": "to him last night."
+					"answer": "would have helped",
+					"after": "us move last Saturday."
 				},
 				{
 					"before": "If he had saved money, he",
@@ -1210,7 +1210,7 @@
 				"she would have accepted our help.",
 				"I would not have missed the deadline.",
 				"we would be at the lake by now.",
-				"I would be a lot happier today."
+				"I would not be so confused now."
 			],
 			"answers": [
 				1,
@@ -1282,14 +1282,14 @@
 					"after": "they will not give you a refund."
 				},
 				{
-					"before": "She went to work",
+					"before": "He ran the race",
 					"options": [
 						"even if",
 						"but for",
 						"even though"
 					],
 					"answer": "even though",
-					"after": "she was sick."
+					"after": "he had a sore knee."
 				},
 				{
 					"before": "I will go",
@@ -1571,15 +1571,15 @@
 					"answer": "had been driving"
 				},
 				{
-					"prompt": "Her eyes were red. She ___. (cry)",
-					"answer": "had been crying"
+					"prompt": "Ben had been ___ money for two years. (save)",
+					"answer": "saving"
 				},
 				{
 					"prompt": "I ___ call you, but I forgot. (plan not done)",
 					"answer": "was going to"
 				},
 				{
-					"prompt": "The train was ___ to leave, so we ran.",
+					"prompt": "The bus was ___ to leave, so we ran.",
 					"answer": "about"
 				},
 				{

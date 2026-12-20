@@ -41,7 +41,7 @@
 		"alltag": [
 			{
 				"quiz": "en_b2_2_discourse",
-				"for": "The count sheet",
+				"for": "More formal connectors",
 				"note": "Más frases con conectores para leer un informe con cuidado."
 			}
 		],
@@ -60,7 +60,7 @@
 			},
 			{
 				"quiz": "en_b2_2_discourse",
-				"for": "Exercises 6 and 7",
+				"for": "Exercise 6",
 				"note": "Más práctica de los conectores."
 			},
 			{
@@ -70,8 +70,8 @@
 			},
 			{
 				"quiz": "en_b2_2_dictation_debate",
-				"for": "Exercise 5 · Dictation",
-				"note": "Escribe lo que oyes del mismo debate."
+				"for": "Dictation",
+				"note": "Escribe frases largas con conectores y vocabulario de debates y argumentos. No es el debate de la biblioteca."
 			},
 			{
 				"quiz": "en_b2_2_speak_conversation",
@@ -601,7 +601,7 @@
 							"**Some studies suggest** that more birds returned."
 						],
 						[
-							"decir «suelen»",
+							"decir «suelen» o «parece»",
 							"tend to, it seems",
 							"Wolves **tend to** avoid people."
 						],
@@ -749,13 +749,13 @@
 						"answer": "other hand"
 					},
 					{
-						"before": "Birds",
+						"before": "Bison",
 						"options": [
 							"tend",
 							"tends",
 							"are tend"
 						],
-						"after": "to avoid people.",
+						"after": "to stay in large groups.",
 						"answer": "tend"
 					},
 					{
@@ -794,11 +794,11 @@
 		},
 		{
 			"heading": "The argumentative essay",
-			"subheading": "Un ensayo corto con cinco partes, en un estilo formal y sin contracciones",
+			"subheading": "Un ensayo corto con seis pasos, en un estilo formal y sin contracciones",
 			"blocks": [
 				{
 					"kind": "table",
-					"title": "Five parts of an essay",
+					"title": "Six steps of an essay",
 					"head": [
 						{
 							"text": "parte"
@@ -940,7 +940,7 @@
 							"Finally",
 							"Admittedly"
 						],
-						"after": ", ranchers have a point.",
+						"after": ", some farmers have good reasons to worry.",
 						"answer": "Admittedly"
 					},
 					{
@@ -965,7 +965,7 @@
 					}
 				]
 			},
-			"fact": "En muchos exámenes y trabajos de la universidad se pide un ensayo de 200 a 300 palabras con esta misma estructura. Con la práctica, escribirlo lleva solo unos minutos."
+			"fact": "En la universidad y en el trabajo se piden a menudo textos cortos con esta estructura: una postura, razones, una objeción y una conclusión. El ensayo de la aplicación tiene entre 180 y 220 palabras."
 		}
 	],
 	"document": {
@@ -1193,12 +1193,12 @@
 				},
 				{
 					"before": "",
-					"after": ", the recovery is slow.",
+					"after": ", the recovery is slow, but it is real.",
 					"answer": "Admittedly"
 				},
 				{
-					"before": "It is slow.",
-					"after": ", it is real.",
+					"before": "The study is small.",
+					"after": ", it is useful.",
 					"answer": "Nevertheless"
 				},
 				{
@@ -1258,7 +1258,7 @@
 					"answer": "Some"
 				},
 				{
-					"prompt": "Wolves avoid people. → Wolves ___ to avoid people.",
+					"prompt": "Bears avoid people. → Bears ___ to avoid people.",
 					"answer": "tend"
 				},
 				{
@@ -1453,8 +1453,8 @@
 					},
 					{
 						"de": "conserve",
-						"en": "conservar",
-						"eg": "The law *conserves* the park."
+						"en": "conservar, proteger (la naturaleza)",
+						"eg": "Rangers work to *conserve* the park's wildlife."
 					},
 					{
 						"de": "harm",
@@ -1514,12 +1514,12 @@
 					{
 						"de": "purportedly",
 						"en": "supuestamente",
-						"eg": "*Purportedly*, the wolves left."
+						"eg": "*Purportedly*, the photo shows a wild wolf."
 					},
 					{
 						"de": "roughly",
 						"en": "más o menos",
-						"eg": "*Roughly* half of the trees recovered."
+						"eg": "*Roughly* half of the seats were empty."
 					},
 					{
 						"de": "largely",
@@ -1545,12 +1545,12 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "Rangers decided to",
-					"after": "the wolves.",
+					"before": "The park plans to",
+					"after": "the bison in a new area.",
 					"answer": "reintroduce"
 				},
 				{
-					"before": "The number of elk began to",
+					"before": "If the rain stops, the river will begin to",
 					"after": ".",
 					"answer": "diminish"
 				},
@@ -1560,18 +1560,18 @@
 					"answer": "balance"
 				},
 				{
-					"before": "Answer the main",
-					"after": "in your second paragraph.",
+					"before": "A good essay answers the main",
+					"after": "raised by the other side.",
 					"answer": "objection"
 				},
 				{
 					"before": "The",
-					"after": "over ten years is positive.",
+					"after": "in prices is clear: they rise every year.",
 					"answer": "trend"
 				},
 				{
 					"before": "",
-					"after": "half of the young trees survived.",
+					"after": "half of the seats were empty.",
 					"answer": "Roughly"
 				}
 			],
@@ -1585,15 +1585,15 @@
 			"notGerman": true,
 			"items": [
 				{
-					"prompt": "It was Tom ___ broke the window. (who)",
+					"prompt": "It was Tom ___ broke the window. (who / what)",
 					"answer": "who"
 				},
 				{
-					"prompt": "Never ___ I seen such a view. (have)",
+					"prompt": "Never ___ I seen such a view. (have / did)",
 					"answer": "have"
 				},
 				{
-					"prompt": "The man ___ whom I spoke is a ranger. (to)",
+					"prompt": "The man ___ whom I spoke is a ranger. (to / by)",
 					"answer": "to"
 				},
 				{
@@ -1601,7 +1601,7 @@
 					"answer": "trash"
 				},
 				{
-					"prompt": "The jury found him guilty ___ burglary. (of)",
+					"prompt": "The jury found him guilty ___ burglary. (of / with)",
 					"answer": "of"
 				},
 				{
@@ -1609,11 +1609,11 @@
 					"answer": "has"
 				},
 				{
-					"prompt": "It was a three-___ drive. (hour)",
+					"prompt": "It was a three-___ drive. (hour / hours)",
 					"answer": "hour"
 				},
 				{
-					"prompt": "The whole trial ___ three weeks. (take)",
+					"prompt": "Last year, the whole trial ___ three weeks. (take)",
 					"answer": "took"
 				}
 			]

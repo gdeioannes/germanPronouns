@@ -27,8 +27,8 @@
 		"grammatik-1": [
 			{
 				"quiz": "en_b2_1_text_turning_point",
-				"for": "had been doing · was about to · having left · is said to",
-				"note": "Un texto con huecos que reúne los pasados del nivel."
+				"for": "had been doing · was going to · Having + participio",
+				"note": "Un texto con huecos que reúne los tiempos del nivel."
 			}
 		],
 		"grammatik-2": [
@@ -623,7 +623,7 @@
 							"The dust **is said to have reached** Washington."
 						]
 					],
-					"note": "La historia siempre empieza con el pasado simple (*the day was clear*); el *past perfect* y el *past perfect continuous* aclaran lo que pasó antes."
+					"note": "La historia normalmente se cuenta en pasado simple (*the day was clear*); el *past perfect* y el *past perfect continuous* aclaran lo que pasó antes."
 				},
 				{
 					"kind": "pairs",
@@ -676,16 +676,16 @@
 						{
 							"cells": [
 								{
-									"de": "Having lost the crop,"
+									"de": "The family had lost the crop,"
 								},
 								{
-									"de": "the family"
+									"de": "so in the fall"
 								},
 								{
-									"de": "left in the fall."
+									"de": "they left."
 								}
 							],
-							"en": "Habiendo perdido la cosecha, la familia se fue en otoño."
+							"en": "La familia había perdido la cosecha, así que en otoño se fueron."
 						},
 						{
 							"cells": [
@@ -717,14 +717,14 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "She",
+						"before": "The family",
 						"options": [
 							"was farm",
 							"has been farming",
 							"had been farming"
 						],
 						"answer": "had been farming",
-						"after": "for six years when the storm came."
+						"after": "for three years when the rain stopped."
 					},
 					{
 						"before": "He was",
@@ -744,20 +744,20 @@
 							"Having left"
 						],
 						"answer": "Having left",
-						"after": "the farm, they drove west."
+						"after": "the town, they stopped for gas."
 					},
 					{
-						"before": "The storm is said",
+						"before": "The drought is said",
 						"options": [
 							"lasting",
 							"to have lasted",
 							"to last have"
 						],
 						"answer": "to have lasted",
-						"after": "for hours."
+						"after": "for many years."
 					},
 					{
-						"before": "By 1935, many farmers",
+						"before": "By the time the bank came, many farmers",
 						"options": [
 							"lost",
 							"had lost",
@@ -774,7 +774,7 @@
 							"had wait"
 						],
 						"answer": "had been waiting",
-						"after": "for rain for years."
+						"after": "for the bus for an hour when it finally came."
 					}
 				]
 			},
@@ -877,30 +877,30 @@
 						{
 							"cells": [
 								{
-									"de": "Against: the soil was unprotected"
+									"de": "Against: the soil had no protection"
 								},
 								{
-									"de": "Without grass, the wind"
+									"de": "Without grass, the wind carried the soil away"
 								},
 								{
-									"de": "carried the soil away."
+									"de": "In 1935 the sky turned black."
 								}
 							],
-							"en": "En contra: el suelo quedó sin protección; sin pasto, el viento se llevó la tierra."
+							"en": "En contra: el suelo no tenía protección; sin pasto, el viento se llevó la tierra; en 1935 el cielo se puso negro."
 						},
 						{
 							"cells": [
 								{
-									"de": "In the end: the cost"
+									"de": "In the end: the cost was too high"
 								},
 								{
-									"de": "was too high"
+									"de": "Millions of people left the Plains"
 								},
 								{
-									"de": "for millions of families."
+									"de": "and the banks took the land."
 								}
 							],
-							"en": "Al final: el costo fue demasiado alto para millones de familias."
+							"en": "Al final: el costo fue demasiado alto; millones de personas dejaron las llanuras y los bancos se quedaron con la tierra."
 						}
 					]
 				},
@@ -935,7 +935,7 @@
 							"Firstly of all"
 						],
 						"answer": "First",
-						"after": ", wheat prices were high."
+						"after": ", tractors made the work faster."
 					},
 					{
 						"before": "The land was dry. ",
@@ -965,10 +965,10 @@
 							"For conclusion"
 						],
 						"answer": "In conclusion",
-						"after": ", the grass should have stayed."
+						"after": ", plowing up the grass was a mistake."
 					},
 					{
-						"before": "Moreover, tractors",
+						"before": "Moreover, the new machines",
 						"options": [
 							"were cheap",
 							"cheap were",
@@ -1206,8 +1206,8 @@
 					"answer": "tumbleweed"
 				},
 				{
-					"before": "Farmers grew",
-					"after": "on the Plains.",
+					"before": "Bread is made from flour, and flour comes from",
+					"after": ".",
 					"answer": "wheat"
 				},
 				{
@@ -1228,7 +1228,7 @@
 			]
 		},
 		{
-			"title": "On the farm",
+			"title": "What do the words mean?",
 			"instruction": "Une cada palabra con su significado.",
 			"kind": "match",
 			"left": [
@@ -1507,7 +1507,7 @@
 					{
 						"de": "contend",
 						"en": "sostener (una opinión)",
-						"eg": "Historians *contend* that the farmers had no choice."
+						"eg": "She *contends* that the farmers had no choice."
 					},
 					{
 						"de": "point out",

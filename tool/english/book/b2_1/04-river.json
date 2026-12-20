@@ -466,7 +466,7 @@
 			},
 			{
 				"who": "Ben",
-				"de": "I would rather it stayed blue, but I have to admit it looks good."
+				"de": "I would rather it stayed its usual color, but I have to admit it looks good."
 			},
 			{
 				"who": "Tom",
@@ -477,7 +477,7 @@
 				"de": "Tom, we are moving. It is time we left the dock."
 			}
 		],
-		"en": "Ms. Grant: Bienvenidos al río. Miren el agua. En enero de 1900 empezó a fluir en sentido contrario. · Tom: ¿El río corre al revés? Preferiría que no me lo dijera ahora, Ms. Grant. Me siento un poco mal. · Ana: Tom, el barco ni siquiera ha salido del muelle. · Omar: Parece que hubiera visto un fantasma. · Tom: Este boleto costó un ojo de la cara y ahora me siento mal. · Ms. Grant: Entonces escuchen. A finales del siglo XIX, Chicago tenía un problema que la gente podía oler. Las casas y las fábricas echaban sus desechos al río. · Ben: Y el río desembocaba en el lago Míchigan. · Ms. Grant: Exacto. El lago era de donde la ciudad sacaba el agua potable. Se extendieron la fiebre tifoidea y el cólera y murió mucha gente. Ya era hora de que alguien hiciera algo. · Omar: ¿Y qué hicieron? · Ms. Grant: Los ingenieros encontraron una respuesta audaz: si no se podía limpiar el río, había que darle la vuelta. Entre 1892 y 1900 los obreros excavaron un canal de unas 28 millas de largo. · Ana: Eso suena a pan comido para un ingeniero. · Ms. Grant: No fue pan comido. Y no todos quedaron contentos. La gente de St. Louis, más abajo en el río, temía que las aguas residuales envenenaran su agua. · Tom: ¡Hablaban como si Chicago los estuviera envenenando a propósito! · Ms. Grant: Misuri llevó a Illinois a los tribunales. Muchos río abajo pensaban que ya era hora de que alguien detuviera a Chicago. Pero en 1906 la Corte Suprema no detuvo el canal. · Omar: ¿Y el agua hoy? ¡En algunas fotos se ve verde! · Ms. Grant: Solo en marzo. Cada año el río se tiñe de verde brillante por el día de San Patricio, una tradición que empezó en 1962. · Ben: Yo preferiría que se quedara azul, pero tengo que admitir que se ve bien. · Tom: Ya me siento mejor. ¡Todos sonrían como si se estuvieran divirtiendo! · Ana: Tom, nos estamos moviendo. Ya es hora de que dejemos el muelle.",
+		"en": "Ms. Grant: Bienvenidos al río. Miren el agua. En enero de 1900 empezó a fluir en sentido contrario. · Tom: ¿El río corre al revés? Preferiría que no me lo dijera ahora, Ms. Grant. Me siento un poco mal. · Ana: Tom, el barco ni siquiera ha salido del muelle. · Omar: Parece que hubiera visto un fantasma. · Tom: Este boleto costó un ojo de la cara y ahora me siento mal. · Ms. Grant: Entonces escuchen. A finales del siglo XIX, Chicago tenía un problema que la gente podía oler. Las casas y las fábricas echaban sus desechos al río. · Ben: Y el río desembocaba en el lago Míchigan. · Ms. Grant: Exacto. El lago era de donde la ciudad sacaba el agua potable. Se extendieron la fiebre tifoidea y el cólera y murió mucha gente. Ya era hora de que alguien hiciera algo. · Omar: ¿Y qué hicieron? · Ms. Grant: Los ingenieros encontraron una respuesta audaz: si no se podía limpiar el río, había que darle la vuelta. Entre 1892 y 1900 los obreros excavaron un canal de unas 28 millas de largo. · Ana: Eso suena a pan comido para un ingeniero. · Ms. Grant: No fue pan comido. Y no todos quedaron contentos. La gente de St. Louis, más abajo en el río, temía que las aguas residuales envenenaran su agua. · Tom: ¡Hablaban como si Chicago los estuviera envenenando a propósito! · Ms. Grant: Misuri llevó a Illinois a los tribunales. Muchos río abajo pensaban que ya era hora de que alguien detuviera a Chicago. Pero en 1906 la Corte Suprema no detuvo el canal. · Omar: ¿Y el agua hoy? ¡En algunas fotos se ve verde! · Ms. Grant: Solo en marzo. Cada año el río se tiñe de verde brillante por el día de San Patricio, una tradición que empezó en 1962. · Ben: Yo preferiría que se quedara de su color de siempre, pero tengo que admitir que se ve bien. · Tom: Ya me siento mejor. ¡Todos sonrían como si se estuvieran divirtiendo! · Ana: Tom, nos estamos moviendo. Ya es hora de que dejemos el muelle.",
 		"fact": "Cada año, en marzo, el río se tiñe de verde para el día de San Patricio. Esa tradición empezó en 1962.",
 		"tasks": [
 			{
@@ -757,9 +757,7 @@
 						"after": "ten miles."
 					},
 					{
-						"before": "It's about time the city",
-						"options": [
-							"builds",
+						"before": "It's high time the city", "options": [ "builds",
 							"will build",
 							"built"
 						],
@@ -1038,13 +1036,7 @@
 						"after": "."
 					},
 					{
-						"before": "After the opening, the water will flow toward the",
-						"options": [
-							"Lake Michigan",
-							"Atlantic Ocean",
-							"Mississippi River system"
-						],
-						"answer": "Mississippi River system",
+						"before": "After the opening, the water will flow toward", "options": [ "Lake Michigan", "the Atlantic Ocean", "the Mississippi River system" ], "answer": "the Mississippi River system",
 						"after": "."
 					},
 					{
@@ -1079,14 +1071,7 @@
 			"cols": 2,
 			"items": [
 				{
-					"before": "It's high time you",
-					"options": [
-						"find",
-						"found",
-						"to find"
-					],
-					"answer": "found",
-					"after": "a job."
+					"before": "It's high time you", "options": [ "wash", "washed", "to wash" ], "answer": "washed", "after": "the dishes."
 				},
 				{
 					"before": "I'd rather you",
@@ -1096,17 +1081,10 @@
 						"didn't"
 					],
 					"answer": "didn't",
-					"after": "smoke here."
+					"after": "talk during the film."
 				},
 				{
-					"before": "He talks as if he",
-					"options": [
-						"knew",
-						"knows",
-						"will know"
-					],
-					"answer": "knew",
-					"after": "everything."
+					"before": "He drives as if the road", "options": [ "is", "will be", "were" ], "answer": "were", "after": "empty."
 				},
 				{
 					"before": "I'd rather you",
@@ -1166,9 +1144,7 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "It's about time the city",
-					"after": "more parks. (build)",
-					"answer": "built"
+					"before": "It's high time the city", "after": "the old bridge. (repair)", "answer": "repaired"
 				},
 				{
 					"before": "I'd rather you",
@@ -1191,9 +1167,7 @@
 					"answer": "hadn't"
 				},
 				{
-					"before": "Mia looked as if she",
-					"after": "ten miles. (run)",
-					"answer": "had run"
+					"before": "Ana looked as if she", "after": "all night. (not sleep)", "answer": "hadn't slept"
 				},
 				{
 					"before": "Would you rather I",
@@ -1406,7 +1380,7 @@
 			"cols": 1,
 			"items": [
 				{
-					"prompt": "Tom still lives with his mother. → It's time he ___ out.",
+					"prompt": "Sam still lives with his mother. → It's time he ___ out.",
 					"answer": "moved"
 				},
 				{
@@ -1414,7 +1388,7 @@
 					"answer": "didn't smoke"
 				},
 				{
-					"prompt": "He is not rich. → He spends money as if he ___ rich.",
+					"prompt": "She is not a doctor. → She talks as if she ___ a doctor.",
 					"answer": "were"
 				},
 				{
@@ -1590,16 +1564,13 @@
 			"cols": 2,
 			"items": [
 				{
-					"prompt": "When Ben quit, he ___ the bus for eleven years. (drive)",
-					"answer": "had been driving"
+					"prompt": "Mrs. Park had been ___ the class for twenty years. (teach)", "answer": "teaching"
 				},
 				{
-					"prompt": "She finally ___ a decision. (make / do)",
-					"answer": "made"
+					"prompt": "He is not afraid to ___ a risk. (take / make)", "answer": "take"
 				},
 				{
-					"prompt": "I ___ to call you, but I forgot. (plan not done)",
-					"answer": "was going"
+					"prompt": "It is a big job, but I will take it ___.", "answer": "on"
 				},
 				{
 					"prompt": "Nobody knew then that the telegraph ___ end it. (will / would)",

@@ -235,7 +235,7 @@
 					},
 					{
 						"de": "reliability",
-						"en": "fiabilidad",
+						"en": "confiabilidad",
 						"image": "enb_reliability"
 					},
 					{
@@ -432,7 +432,7 @@
 			},
 			{
 				"who": "Mrs. Dolan",
-				"de": "Welcome to the Copper Hill Gazette. I am the editor. Mind the old press: it still has its lead type."
+				"de": "Welcome to the Copper Hill Gazette. I am the editor. Watch out for the old press: it still has its lead type."
 			},
 			{
 				"who": "Ms. Grant",
@@ -751,14 +751,14 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "What this town needs",
+						"before": "What the council needs",
 						"options": [
-							"a late bus is",
-							"is a late bus",
-							"are a late bus"
+							"a clear plan is",
+							"is a clear plan",
+							"are a clear plan"
 						],
 						"after": ".",
-						"answer": "is a late bus"
+						"answer": "is a clear plan"
 					},
 					{
 						"before": "Never",
@@ -771,43 +771,43 @@
 						"answer": "have residents asked"
 					},
 					{
-						"before": "This",
+						"before": "These results",
 						"options": [
-							"proves",
-							"decides",
-							"suggests"
+							"prove",
+							"decide",
+							"suggest"
 						],
-						"after": "that many people would use it.",
-						"answer": "suggests"
+						"after": "that the idea may be popular.",
+						"answer": "suggest"
 					},
 					{
-						"before": "Admittedly it costs money;",
+						"before": "Admittedly the seats are hard;",
 						"options": [
 							"because",
 							"however,",
 							"so"
 						],
-						"after": "it helps.",
+						"after": "the ride is short.",
 						"answer": "however,"
 					},
 					{
-						"before": "The noun of \"reliable\" is",
+						"before": "The noun of \"kind\" is",
 						"options": [
-							"reliably",
-							"relying",
-							"reliability"
+							"kindly",
+							"kindness",
+							"kinding"
 						],
 						"after": ".",
-						"answer": "reliability"
+						"answer": "kindness"
 					},
 					{
-						"before": "Many people",
+						"before": "Most visitors",
 						"options": [
 							"tend",
 							"tends",
 							"tending"
 						],
-						"after": "to walk home.",
+						"after": "to arrive early.",
 						"answer": "tend"
 					}
 				]
@@ -964,28 +964,28 @@
 							"On according",
 							"According to"
 						],
-						"after": "a survey, 31 of 40 residents walk home late.",
+						"after": "a poll, most readers prefer the Sunday edition.",
 						"answer": "According to"
 					},
 					{
-						"before": "Admittedly, it costs money;",
+						"before": "Admittedly, the idea is new;",
 						"options": [
-							"as for the cost,",
+							"as for the risk,",
 							"because of,",
-							"so"
+							"in case"
 						],
-						"after": "a trial would show the real number.",
-						"answer": "as for the cost,"
+						"after": "a trial would be small.",
+						"answer": "as for the risk,"
 					},
 					{
-						"before": "I urge the council",
+						"before": "I urge residents",
 						"options": [
-							"that try",
-							"trying",
-							"to try"
+							"that attend",
+							"attending",
+							"to attend"
 						],
-						"after": "it for six months.",
-						"answer": "to try"
+						"after": "the meeting.",
+						"answer": "to attend"
 					},
 					{
 						"before": "The conclusion often begins with",
@@ -1215,20 +1215,20 @@
 			"instruction": "Une cada frase simple con su versión con una herramienta del nivel.",
 			"kind": "match",
 			"left": [
-				"We need a bus.",
-				"We have never asked for so little.",
-				"It costs money, but it helps.",
-				"The survey shows that people will use it.",
-				"Many people walk home late.",
-				"Finally, I ask the council to act."
+				"We want a safer street.",
+				"We have never waited so long.",
+				"The plan is slow, but it works.",
+				"The data show that people like it.",
+				"Most people ride the bus at night.",
+				"Finally, I ask the board to decide."
 			],
 			"right": [
-				"This suggests that people would use it.",
-				"Never have we asked for so little.",
-				"What we need is a bus.",
-				"On the whole, I urge the council to act.",
-				"Admittedly it costs money; however, it helps.",
-				"Many people tend to walk home late."
+				"This suggests that people like it.",
+				"Never have we waited so long.",
+				"What we want is a safer street.",
+				"On the whole, I urge the board to decide.",
+				"Admittedly the plan is slow; however, it works.",
+				"Most people tend to ride the bus at night."
 			],
 			"answers": [
 				2,
@@ -1274,14 +1274,14 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "reliable → the",
-					"after": "of a source",
-					"answer": "reliability"
+					"before": "friend → the",
+					"after": "of two neighbors",
+					"answer": "friendship"
 				},
 				{
-					"before": "decide → the council's",
-					"after": "",
-					"answer": "decision"
+					"before": "modern → to",
+					"after": "a bus line",
+					"answer": "modernize"
 				},
 				{
 					"before": "convince → a",
@@ -1358,62 +1358,62 @@
 				{
 					"before": "(claim)",
 					"options": [
-						"I dunno, maybe a bus?",
-						"Buses are cool lol.",
-						"What this town needs is a late bus."
+						"I dunno, maybe longer lunches?",
+						"Lunch is so cool lol.",
+						"What this school needs is a longer lunch hour."
 					],
 					"after": "",
-					"answer": "What this town needs is a late bus."
+					"answer": "What this school needs is a longer lunch hour."
 				},
 				{
 					"before": "(evidence)",
 					"options": [
 						"Everybody knows it.",
 						"I heard a rumor.",
-						"According to a survey, 31 of 40 residents walk home late."
+						"According to a survey, 28 of 40 students eat in under ten minutes."
 					],
 					"after": "",
-					"answer": "According to a survey, 31 of 40 residents walk home late."
+					"answer": "According to a survey, 28 of 40 students eat in under ten minutes."
 				},
 				{
 					"before": "(objection)",
 					"options": [
-						"Admittedly, a late bus costs money; however, a trial would show the real number.",
+						"Admittedly, a longer lunch costs time; however, a trial would show the real effect.",
 						"Those people are wrong.",
-						"Money is not a problem, stop asking."
+						"Time is not a problem, stop asking."
 					],
 					"after": "",
-					"answer": "Admittedly, a late bus costs money; however, a trial would show the real number."
+					"answer": "Admittedly, a longer lunch costs time; however, a trial would show the real effect."
 				},
 				{
 					"before": "(conclusion)",
 					"options": [
 						"Whatever, bye.",
-						"I urge the council to try it for six months.",
+						"I urge the principal to try it for one month.",
 						"That's it for today!"
 					],
 					"after": "",
-					"answer": "I urge the council to try it for six months."
+					"answer": "I urge the principal to try it for one month."
 				},
 				{
 					"before": "(hedging)",
 					"options": [
-						"This proves the plan will work.",
-						"This suggests that the plan would work.",
-						"The plan is perfect."
+						"These results prove that the change will help.",
+						"These results suggest that the change would help.",
+						"The change is perfect."
 					],
 					"after": "",
-					"answer": "This suggests that the plan would work."
+					"answer": "These results suggest that the change would help."
 				},
 				{
 					"before": "(inversion)",
 					"options": [
-						"Never have so many residents asked for one thing.",
-						"Never so many residents have asked for one thing.",
-						"Never so many have residents asked for one thing."
+						"Never have so many students asked for a change.",
+						"Never so many students have asked for a change.",
+						"Never so many have students asked for a change."
 					],
 					"after": "",
-					"answer": "Never have so many residents asked for one thing."
+					"answer": "Never have so many students asked for a change."
 				}
 			]
 		},

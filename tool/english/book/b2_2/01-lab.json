@@ -275,8 +275,8 @@
 				"en": "Lo único que hice fue preguntar."
 			},
 			{
-				"de": "The reason we published was that weekend.",
-				"en": "La razón por la que publicamos fue ese fin de semana."
+				"de": "The reason we published the paper was that ruined weekend.",
+				"en": "La razón por la que publicamos el artículo fue ese fin de semana arruinado."
 			},
 			{
 				"de": "The thing that worries me is the cold.",
@@ -305,7 +305,7 @@
 			"What is the building made of?",
 			"Can you see a door? Where is it?"
 		],
-		"fact": "Boston y la ciudad vecina, Cambridge, tienen muchas universidades y laboratorios. Este edificio de ladrillo tiene más de cien años y hoy está unido a otro más nuevo por una pasarela de vidrio.",
+		"fact": "Boston y la ciudad vecina, Cambridge, tienen muchas universidades y laboratorios. Este edificio de ladrillo tiene más de cien años y hoy está unido a otro más nuevo por una pasarela.",
 		"en": {
 			"caption": "Un edificio de laboratorio de ladrillo en un campus universitario, con césped y un poste de luz delante.",
 			"questions": [
@@ -616,7 +616,7 @@
 						[
 							"The reason / the thing / the place …",
 							"la razón / lo que / el lugar",
-							"The reason we published **was** that weekend."
+							"The reason we published the paper **was** that ruined weekend."
 						]
 					],
 					"note": "El dato importante va **después de is / was**. El verbo *to be* nunca falta."
@@ -763,7 +763,7 @@
 						"answer": "was"
 					},
 					{
-						"before": "It was in 1962",
+						"before": "It was in 1985",
 						"options": [
 							"that",
 							"who",
@@ -916,7 +916,7 @@
 						"answer": "carried out"
 					},
 					{
-						"before": "The results",
+						"before": "The new tests",
 						"options": [
 							"prove",
 							"support",
@@ -1235,12 +1235,12 @@
 			"cols": 1,
 			"items": [
 				{
-					"prompt": "We lost the samples. → What we lost ___.",
-					"answer": "was the samples"
+					"prompt": "We lost the key. → What we lost ___.",
+					"answer": "was the key"
 				},
 				{
-					"prompt": "Dev stayed calm. → It was ___.",
-					"answer": "Dev who stayed calm"
+					"prompt": "Leo opened the door. → It was ___.",
+					"answer": "Leo who opened the door"
 				},
 				{
 					"prompt": "I only sent an email. → All I ___.",
@@ -1259,8 +1259,8 @@
 					"answer": "worries me is the cold"
 				},
 				{
-					"prompt": "They published because of that weekend. → The reason ___.",
-					"answer": "they published was that weekend"
+					"prompt": "We left early because of the storm. → The reason ___.",
+					"answer": "we left early was the storm"
 				},
 				{
 					"prompt": "Nobody tested the alarm. → What nobody ___.",
@@ -1355,7 +1355,7 @@
 						"researches",
 						"researchs"
 					],
-					"after": "about sleep.",
+					"after": "about food.",
 					"answer": "studies"
 				},
 				{
@@ -1365,7 +1365,7 @@
 						"suggesting",
 						"suggest"
 					],
-					"after": "that sleep helps memory.",
+					"after": "that exercise helps sleep.",
 					"answer": "suggest"
 				},
 				{
@@ -1389,13 +1389,13 @@
 					"answer": "carried out"
 				},
 				{
-					"before": "Other labs must",
+					"before": "Other teams must",
 					"options": [
 						"replicates",
 						"to replicate",
 						"replicate"
 					],
-					"after": "the result.",
+					"after": "the experiment.",
 					"answer": "replicate"
 				},
 				{
@@ -1478,7 +1478,7 @@
 					},
 					{
 						"de": "funding",
-						"en": "financiación",
+						"en": "financiamiento",
 						"eg": "The lab needs more *funding*."
 					},
 					{

@@ -41,7 +41,7 @@
 		"alltag": [
 			{
 				"quiz": "en_b2_2_law",
-				"for": "The petition page",
+				"for": "More sentences about the law",
 				"note": "Más frases de ley para leer una petición con cuidado."
 			}
 		],
@@ -285,7 +285,7 @@
 		],
 		"fact": "Panama City está en el noroeste de Florida, cerca del golfo de México. En esta ciudad ocurrió el robo que llevó al caso Gideon contra Wainwright.",
 		"en": {
-			"caption": "El ayuntamiento de Panama City, Florida, en un día de sol.",
+			"caption": "La alcaldía de Panama City, Florida, en un día de sol.",
 			"questions": [
 				"¿De qué color es el cielo?",
 				"¿Hay palmeras?",
@@ -541,7 +541,7 @@
 					},
 					{
 						"before": "Tom got a fine for",
-						"after": "in the wrong place.",
+						"after": "here.",
 						"answer": "parking"
 					},
 					{
@@ -736,7 +736,7 @@
 							"with",
 							"for"
 						],
-						"after": "burglary.",
+						"after": "robbery.",
 						"answer": "with"
 					},
 					{
@@ -780,13 +780,13 @@
 						"answer": "evidence"
 					},
 					{
-						"before": "She wants to",
+						"before": "The family wants to",
 						"options": [
 							"sue",
 							"demand",
 							"charge"
 						],
-						"after": "the airline for the lost bags.",
+						"after": "the builder for the broken roof.",
 						"answer": "sue"
 					}
 				]
@@ -929,7 +929,7 @@
 							"As for",
 							"Given that"
 						],
-						"after": "he had no money, he asked for a lawyer.",
+						"after": "the street was closed, we took another road.",
 						"answer": "Given that"
 					},
 					{
@@ -949,7 +949,7 @@
 							"On the whole",
 							"Given that"
 						],
-						"after": ", the system works, though it is slow.",
+						"after": ", the plan worked, though it was slow.",
 						"answer": "On the whole"
 					}
 				]
@@ -1120,7 +1120,7 @@
 						"sentenced",
 						"charged"
 					],
-					"after": "him with burglary.",
+					"after": "him with fraud.",
 					"answer": "charged"
 				},
 				{
@@ -1242,7 +1242,7 @@
 					"answer": "with"
 				},
 				{
-					"prompt": "The jury found her guilty ___ fraud.",
+					"prompt": "The jury found the man guilty ___ robbery.",
 					"answer": "of"
 				},
 				{
@@ -1250,7 +1250,7 @@
 					"answer": "to"
 				},
 				{
-					"prompt": "Everyone has the right ___ a fair trial.",
+					"prompt": "Every child has the right ___ an education.",
 					"answer": "to"
 				},
 				{
@@ -1393,17 +1393,17 @@
 						"On the whole",
 						"As for"
 					],
-					"after": ", the first one is the best.",
+					"after": ", they are easy to use.",
 					"answer": "On the whole"
 				},
 				{
-					"before": "He had no lawyer.",
+					"before": "She was very tired.",
 					"options": [
 						"As for",
 						"Moreover",
 						"Nevertheless"
 					],
-					"after": ", he asked good questions.",
+					"after": ", she finished the race.",
 					"answer": "Nevertheless"
 				},
 				{
@@ -1472,7 +1472,7 @@
 					{
 						"de": "arbitrary",
 						"en": "arbitrario",
-						"eg": "An *arbitrary* rule treats people badly."
+						"eg": "An *arbitrary* rule has no clear reason behind it."
 					},
 					{
 						"de": "lawful",
@@ -1482,7 +1482,7 @@
 					{
 						"de": "unlawful",
 						"en": "ilegal",
-						"eg": "Breaking into a hall is *unlawful*."
+						"eg": "Breaking into a pool hall is *unlawful*."
 					},
 					{
 						"de": "impartial",
@@ -1533,8 +1533,8 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "The witness will",
-					"after": "in court tomorrow.",
+					"before": "The neighbor saw everything, so she will",
+					"after": "at the trial.",
 					"answer": "testify"
 				},
 				{
@@ -1563,7 +1563,7 @@
 					"answer": "dismiss"
 				}
 			],
-			"note": "Una palabra se usa sin artículo."
+			"note": "Dos de las palabras son adjetivos y las otras cuatro son verbos."
 		},
 		"recall": {
 			"title": "Do you remember?",
@@ -1611,8 +1611,8 @@
 			"intro": "Lee cómo Tom escribe a la ciudad sobre su multa, con conectores formales. Luego escribe cinco frases sobre algo que te parezca injusto o difícil, con admittedly, nevertheless, moreover, as for y on the whole.",
 			"model": {
 				"by": "Tom, to the city",
-				"de": "I received a fine of thirty dollars.\nAdmittedly, I parked for forty minutes.\nNevertheless, the sign was hard to read.\nMoreover, there is no other sign on the street.\nOn the whole, I ask the city to cancel the fine.",
-				"en": "Recibí una multa de treinta dólares. Es cierto que estacioné durante cuarenta minutos. Aun así, el letrero era difícil de leer. Además, no hay otro letrero en la calle. En general, pido a la ciudad que cancele la multa."
+				"de": "I received a fine of thirty dollars.\nAdmittedly, I parked for forty minutes.\nNevertheless, the sign was hard to read.\nMoreover, there is no other sign on the street.\nOn the whole, the fine is unfair, so I ask the city to cancel it.",
+				"en": "Recibí una multa de treinta dólares. Es cierto que estacioné durante cuarenta minutos. Aun así, el letrero era difícil de leer. Además, no hay otro letrero en la calle. En general, la multa es injusta, así que pido a la ciudad que la cancele."
 			},
 			"task": {
 				"title": "A problem, argued",
@@ -1644,7 +1644,7 @@
 				"model": "Admittedly, the bus is often late. Nevertheless, I take it every day. Moreover, it is cheaper than a car. As for the stops, they are close to my house. On the whole, I am happy with it."
 			},
 			"checklist": [
-				"cada conector va al principio de la frase y lleva una **coma** detrás",
+				"*moreover*, *nevertheless*, *admittedly* y *on the whole* van al principio de la frase y llevan una **coma** detrás",
 				"*moreover* suma una idea en la misma dirección; *nevertheless* la contradice",
 				"después de *as for* va un nombre; después de *given that*, una frase completa"
 			]

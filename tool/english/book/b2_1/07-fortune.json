@@ -41,8 +41,8 @@
 		"alltag": [
 			{
 				"quiz": "en_b2_1_dictation_money",
-				"for": "The budget sheet",
-				"note": "Escucha y escribe cifras y palabras de dinero."
+				"for": "Money sentences",
+				"note": "Frases de dinero (y de salud) para escribir al dictado: cifras, debt, receipt."
 			}
 		],
 		"uebungen-1": [
@@ -170,7 +170,7 @@
 					},
 					{
 						"de": "credit score",
-						"en": "historial de crédito",
+						"en": "puntaje de crédito",
 						"image": "enb_credit_score"
 					},
 					{
@@ -468,7 +468,7 @@
 				"de": "Fine. But first, who is paying for the coffee?"
 			}
 		],
-		"en": "Ms. Grant: Aquí estamos: Wall Street. Es solo una calle corta y estrecha, pero mucho dinero ha pasado por ella. · Tom: Voy a comprar acciones de algo y ser rico para el viernes. · Ana: Me debes veinte dólares del almuerzo, Tom. Págame eso primero. · Ms. Grant: Entonces tienes que oír sobre Hetty Green. Nació en New Bedford, Massachusetts, en 1834. · Omar: ¿Era rica? · Ms. Grant: Heredó una fortuna en 1865 y la invirtió en bonos de ferrocarril y bienes raíces. También guardaba mucho efectivo. · Ben: ¿Por qué efectivo? · Ms. Grant: Se dice que le prestó dinero a la ciudad de Nueva York durante el pánico de 1907. Los bancos estaban en apuros, pero ella tenía efectivo. · Tom: ¿Entonces de verdad era banquera? · Ms. Grant: No exactamente. Hacía sus negocios desde un rincón de un banco de Nueva York. Hacia 1900 se creía que era la mujer más rica del país. · Ana: Seguro que usaba ropa hermosa. · Ms. Grant: Todo lo contrario. Usaba ropa negra sencilla y alquilaba cuartos baratos en Brooklyn y en Hoboken, Nueva Jersey. · Omar: ¿Por qué una mujer rica vivía así? · Ms. Grant: Parece que temía que la engañaran. Pasó años en los tribunales por el testamento de su tía. · Ben: ¿Es verdad que la llamaban la Bruja de Wall Street? · Ms. Grant: Sí, pero muchas de esas historias seguramente son exageradas. Lo que es claro es que fue una de muy pocas mujeres en las finanzas. · Ana: ¿Y cuánto dejó? · Ms. Grant: Cuando murió en 1916, su fortuna se estimó en cien millones de dólares o más. · Tom: ¡Cien millones! ¿Y nunca se compró un abrigo nuevo? · Omar: Quizás la lección es hacer un presupuesto antes de comprar acciones, Tom. · Tom: Está bien. Pero primero, ¿quién paga el café?",
+		"en": "Ms. Grant: Aquí estamos: Wall Street. Es solo una calle corta y estrecha, pero mucho dinero ha pasado por ella. · Tom: Voy a comprar acciones de algo y ser rico para el viernes. · Ana: Me debes veinte dólares del almuerzo, Tom. Págame eso primero. · Ms. Grant: Entonces tienes que oír sobre Hetty Green. Nació en New Bedford, Massachusetts, en 1834. · Omar: ¿Era rica? · Ms. Grant: Heredó una fortuna en 1865 y la invirtió en bonos de ferrocarril y bienes raíces. También guardaba mucho efectivo. · Ben: ¿Por qué efectivo? · Ms. Grant: Se dice que le prestó dinero a la ciudad de Nueva York durante el pánico de 1907. Los bancos estaban en apuros, pero ella tenía efectivo. · Tom: ¿Entonces de verdad era banquera? · Ms. Grant: No exactamente. Hacía sus negocios desde un rincón de un banco de Nueva York. Hacia 1900 se creía que era la mujer más rica del país. · Ana: Seguro que usaba ropa elegante. · Ms. Grant: Todo lo contrario. Usaba ropa negra sencilla y alquilaba cuartos baratos en Brooklyn y en Hoboken, Nueva Jersey. · Omar: ¿Por qué una mujer rica vivía así? · Ms. Grant: Parece que temía que la engañaran. Pasó años en los tribunales por el testamento de su tía. · Ben: ¿Es verdad que la llamaban la Bruja de Wall Street? · Ms. Grant: Sí, pero muchas de esas historias seguramente son exageradas. Lo que es claro es que fue una de muy pocas mujeres en las finanzas. · Ana: ¿Y cuánto dejó? · Ms. Grant: Cuando murió en 1916, su fortuna se estimó en cien millones de dólares o más. · Tom: ¡Cien millones! ¿Y nunca se compró un abrigo nuevo? · Omar: Quizás la lección es hacer un presupuesto antes de comprar acciones, Tom. · Tom: Está bien. Pero primero, ¿quién paga el café?",
 		"fact": "Cien millones de dólares de 1916 equivalen hoy a muchas veces esa cifra. Aun así, la cantidad exacta de la fortuna de Hetty Green es una estimación.",
 		"tasks": [
 			{
@@ -696,7 +696,7 @@
 					"kind": "box",
 					"tone": "watch",
 					"title": "«The interests are high»",
-					"text": "*Interest* (lo que pagas por un préstamo o ganas con tus ahorros) no lleva plural: *the interest is high*, *pay interest*. Y no mezcles tres «deber»: *I **owe** you money* (debo dinero), *I **own** a house* (soy dueño), *I **must** go* (tengo que irme). *Save up for a trip* es ahorrar para algo concreto."
+					"text": "*Interest* (lo que pagas por un préstamo o ganas con tus ahorros) no lleva plural: *the interest is high*, *pay interest*. Y no mezcles tres verbos parecidos: *I **owe** you money* (debo dinero), *I **own** a house* (soy dueño), *I **must** go* (tengo que irme). *Save up for a trip* es ahorrar para algo concreto."
 				}
 			],
 			"check": {
@@ -726,7 +726,7 @@
 						"after": "the book from the library."
 					},
 					{
-						"before": "She",
+						"before": "She has a mortgage, so she",
 						"options": [
 							"lends",
 							"borrows",
@@ -915,7 +915,7 @@
 							"to complain"
 						],
 						"answer": "to complain",
-						"after": "about the delay."
+						"after": "about the noise."
 					},
 					{
 						"before": "I would",
@@ -955,7 +955,7 @@
 							"Unfortunately that"
 						],
 						"answer": "Unfortunately,",
-						"after": "the product arrived broken."
+						"after": "the package never arrived."
 					}
 				]
 			},
@@ -965,7 +965,7 @@
 	"document": {
 		"photo": "b2en41_fortune_doc",
 		"caption": "A monthly budget sheet",
-		"intro": "Una hoja de presupuesto mensual de una pareja (los nombres y las cifras son inventados). *Income* son los ingresos, *expenses* los gastos, *left over* lo que sobra y *savings* los ahorros.",
+		"intro": "Una hoja de presupuesto mensual de dos compañeros de departamento (los nombres y las cifras son inventados). *Income* son los ingresos, *expenses* los gastos, *left over* lo que sobra y *savings* los ahorros.",
 		"fact": "Muchas personas anotan cada gasto del mes en una hoja como esta. Al final se compara lo que entró con lo que salió.",
 		"tall": true,
 		"tasks": [
@@ -1247,7 +1247,7 @@
 					"answer": "1,400"
 				},
 				{
-					"prompt": "They owe about $2,000 on a ___ card.",
+					"prompt": "Kim owes about $2,000 on a ___ card.",
 					"answer": "credit"
 				},
 				{
@@ -1432,9 +1432,9 @@
 					"answer": "bank"
 				},
 				{
-					"image": "enb_cashier",
+					"image": "enb_atm",
 					"label": "",
-					"answer": "cashier"
+					"answer": "ATM"
 				}
 			]
 		}
@@ -1599,7 +1599,7 @@
 					"answer": "to have"
 				},
 				{
-					"prompt": "We're ___ to miss the train; look at the clock.",
+					"prompt": "We're b___ to miss the train; look at the clock.",
 					"answer": "bound"
 				},
 				{
@@ -1607,8 +1607,8 @@
 					"answer": "didn't smoke"
 				},
 				{
-					"prompt": "I ___ going to call you, but my battery died.",
-					"answer": "was"
+					"prompt": "They ___ going to buy the house, but the price went up.",
+					"answer": "were"
 				},
 				{
 					"prompt": "If I had taken the job, I ___ in Denver now.",

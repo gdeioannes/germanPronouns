@@ -287,8 +287,8 @@
 				"en": "Se tomó agua de los arroyos."
 			},
 			{
-				"de": "The lake was ordered to rise.",
-				"en": "Se ordenó que el lago subiera."
+				"de": "The target was set in 1994.",
+				"en": "La meta se fijó en 1994."
 			},
 			{
 				"de": "The birds, which nest on the island, feed on flies.",
@@ -409,7 +409,7 @@
 		"lines": [
 			{
 				"who": "Ben",
-				"de": "End of the road, everybody. Mono Lake. Mind the mud."
+				"de": "End of the road, everybody. Mono Lake. Watch your step in the mud."
 			},
 			{
 				"who": "Tom",
@@ -484,8 +484,8 @@
 				"de": "Ink? I always sign in pencil. Fine. Sincerely, Tom."
 			}
 		],
-		"en": "Ben: Fin del camino, todos. Lago Mono. Cuidado con el lodo. · Tom: Esas torres de piedra parecen velas derritiéndose. · Ms. Grant: Son de toba. Se formaron bajo el agua y ahora las vemos porque el lago bajó. · Omar: ¿Por qué bajó? · Ms. Grant: En 1941 Los Ángeles, a unas trescientas millas, tomó la mayor parte del agua de los arroyos para su acueducto. · Ms. Grant: A principios de los años ochenta el lago había perdido casi la mitad de su volumen y el agua era dos veces más salada. · Ana: ¿Y las aves? · Ms. Grant: Las gaviotas anidaban en una isla. Cuando el agua bajó apareció un puente de tierra y los coyotes podían llegar a los nidos. · Ms. Grant: En 1978 gente de la zona y científicos formaron el Comité del Lago Mono y llevaron a la ciudad a los tribunales. · Ms. Grant: En 1983 la Corte Suprema de California reconoció el fideicomiso público: el lago es de todos. · Ms. Grant: En 1994 la Junta Estatal del Agua ordenó a la ciudad tomar menos, para que el lago pudiera subir a 6,392 pies. · Tom: ¿Y Los Ángeles se quedó sin agua? · Ms. Grant: No. La ciudad ahorró agua, la reutilizó y encontró otras fuentes. El lago está más alto que en su punto más bajo, pero todavía no llega a la meta. · Ms. Grant: Ahora escriban a la Junta y pidan algo que todavía se pueda hacer. Una carta es una herramienta, no una queja. · Tom: Estimados Chicos del Agua: ¡Apúrense! ¡Arreglen el lago! · Ana: Tom, no conoces a esa gente. Escribe Dear Sir or Madam y di qué estás pidiendo. · Omar: Y no digas «apúrense». Di: Le agradecería que publicara un informe anual. · Ms. Grant: Bien. Luego termina con una despedida y fírmala, Tom. Con tinta. · Tom: ¿Tinta? Yo siempre firmo con lápiz. Está bien. Sincerely, Tom.",
-		"fact": "Las cifras del lago salen del texto del curso: la meta de 1994 fue de 6,392 pies sobre el nivel del mar. El lago ya subió desde su punto más bajo, pero sigue por debajo de esa meta.",
+		"en": "Ben: Fin del camino, todos. Lago Mono. Cuidado con el lodo. · Tom: Esas torres de piedra parecen velas derritiéndose. · Ms. Grant: Son de toba. Se formaron bajo el agua y ahora las vemos porque el lago bajó. · Omar: ¿Por qué bajó? · Ms. Grant: En 1941 Los Ángeles, a unas trescientas millas, tomó la mayor parte del agua de los arroyos para su acueducto. · Ms. Grant: A principios de los años ochenta el lago había perdido casi la mitad de su volumen y el agua era dos veces más salada. · Ana: ¿Y las aves? · Ms. Grant: Las gaviotas anidaban en una isla. Cuando el agua bajó apareció un puente de tierra y los coyotes podían llegar a los nidos. · Ms. Grant: En 1978 gente de la zona y científicos formaron el Comité del Lago Mono y llevaron a la ciudad a los tribunales. · Ms. Grant: En 1983 la Corte Suprema de California reconoció el fideicomiso público: el lago es de todos. · Ms. Grant: En 1994 la Junta Estatal del Agua ordenó a la ciudad tomar menos, para que el lago pudiera subir a 6.392 pies. · Tom: ¿Y Los Ángeles se quedó sin agua? · Ms. Grant: No. La ciudad ahorró agua, la reutilizó y encontró otras fuentes. El lago está más alto que en su punto más bajo, pero todavía no llega a la meta. · Ms. Grant: Ahora escriban a la Junta y pidan algo que todavía se pueda hacer. Una carta es una herramienta, no una queja. · Tom: Estimados Chicos del Agua: ¡Apúrense! ¡Arreglen el lago! · Ana: Tom, no conoces a esa gente. Escribe Dear Sir or Madam y di qué estás pidiendo. · Omar: Y no digas «apúrense». Di: Le agradecería que publicara un informe anual. · Ms. Grant: Bien. Luego termina con una despedida y fírmala, Tom. Con tinta. · Tom: ¿Tinta? Yo siempre firmo con lápiz. Está bien. Sincerely, Tom.",
+		"fact": "Las cifras del lago salen del texto del curso: la meta de 1994 fue de 6.392 pies sobre el nivel del mar. El lago ya subió desde su punto más bajo, pero sigue por debajo de esa meta.",
 		"tasks": [
 			{
 				"title": "What does the text say?",
@@ -768,14 +768,14 @@
 						"answer": "Sir or Madam,"
 					},
 					{
-						"before": "I would like to request that the Board",
+						"before": "We would like to request that the city",
 						"options": [
-							"publishes",
-							"to publish",
-							"publish"
+							"sends",
+							"to send",
+							"send"
 						],
-						"after": "a report.",
-						"answer": "publish"
+						"after": "us a copy.",
+						"answer": "send"
 					},
 					{
 						"before": "A good request is",
@@ -925,13 +925,13 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "The lake,",
+						"before": "The aqueduct,",
 						"options": [
 							"that",
 							"who",
 							"which"
 						],
-						"after": "is very salty, is in California.",
+						"after": "carries water to the city, is very long.",
 						"answer": "which"
 					},
 					{
@@ -965,23 +965,23 @@
 						"answer": "were"
 					},
 					{
-						"before": "The city was",
+						"before": "The Board was",
 						"options": [
-							"ordered",
-							"order",
-							"ordering"
+							"asked",
+							"ask",
+							"asking"
 						],
-						"after": "to take less water.",
-						"answer": "ordered"
+						"after": "to publish a report.",
+						"answer": "asked"
 					},
 					{
-						"before": "The year",
+						"before": "The room",
 						"options": [
 							"in that",
 							"which in",
 							"in which"
 						],
-						"after": "the target was set was 1994.",
+						"after": "we met was small.",
 						"answer": "in which"
 					}
 				]
@@ -1193,9 +1193,9 @@
 			"kind": "match",
 			"left": [
 				"Send me the plan.",
-				"Fix the lake now!",
-				"You never answer.",
-				"I wait for your answer.",
+				"Act now!",
+				"You never write back.",
+				"I wait for your decision.",
 				"I want a report.",
 				"Tell me the date."
 			],
@@ -1205,7 +1205,7 @@
 				"I have not yet received a reply.",
 				"I would like to request that the Board act.",
 				"Could you please send me the plan?",
-				"I look forward to your reply."
+				"I look forward to your decision."
 			],
 			"answers": [
 				4,
@@ -1228,20 +1228,20 @@
 				"I look forward to your reply.",
 				"Call me later!",
 				"Dear Sir or Madam,",
-				"See you soon!",
-				"I would be grateful if you could help.",
-				"thx",
+				"I enclose a copy of the chart.",
+				"r u free tmrw?",
 				"Sincerely,",
+				"thx",
 				"gotta go"
 			],
 			"answers": [
 				0,
 				1,
 				0,
-				1,
 				0,
 				1,
 				0,
+				1,
 				1
 			]
 		},
@@ -1252,7 +1252,7 @@
 			"items": [
 				{
 					"before": "The lake,",
-					"after": "is very salty, is in California.",
+					"after": "lies in eastern California, is very salty.",
 					"answer": "which"
 				},
 				{
@@ -1262,12 +1262,12 @@
 				},
 				{
 					"before": "It is a lake",
-					"after": "water is twice as salty as before.",
+					"after": "shores are white with salt.",
 					"answer": "whose"
 				},
 				{
-					"before": "The year in",
-					"after": "the target was set was 1994.",
+					"before": "The letter in",
+					"after": "I asked for a report was short.",
 					"answer": "which"
 				},
 				{
@@ -1276,13 +1276,13 @@
 					"answer": "whom"
 				},
 				{
-					"before": "The Committee,",
-					"after": "was formed in 1978, took the city to court.",
+					"before": "The Board,",
+					"after": "meets every month, set a target.",
 					"answer": "which"
 				},
 				{
-					"before": "The gulls,",
-					"after": "nest on an island, eat flies.",
+					"before": "The shrimp,",
+					"after": "live in the salty water, feed the birds.",
 					"answer": "which"
 				},
 				{
@@ -1333,34 +1333,34 @@
 			"cols": 2,
 			"items": [
 				{
-					"before": "The streams",
+					"before": "The report",
 					"options": [
-						"were diverted",
-						"diverted",
-						"diverting"
+						"published",
+						"was published",
+						"were published"
 					],
-					"after": "in 1941.",
-					"answer": "were diverted"
+					"after": "by the Board last year.",
+					"answer": "was published"
 				},
 				{
-					"before": "The city",
+					"before": "The students",
 					"options": [
-						"ordered",
-						"ordering",
-						"was ordered"
+						"were told",
+						"told",
+						"telling"
 					],
-					"after": "to take less water.",
-					"answer": "was ordered"
+					"after": "to bring a pen.",
+					"answer": "were told"
 				},
 				{
-					"before": "The towers",
+					"before": "The letters",
 					"options": [
-						"formed",
-						"were formed",
-						"was formed"
+						"sent",
+						"was sent",
+						"were sent"
 					],
-					"after": "under the water.",
-					"answer": "were formed"
+					"after": "to the Board in May.",
+					"answer": "were sent"
 				},
 				{
 					"before": "A land bridge",
@@ -1403,14 +1403,14 @@
 					"answer": "has risen"
 				},
 				{
-					"before": "Many birds",
+					"before": "The gulls",
 					"options": [
-						"were fed",
-						"was fed",
-						"fed"
+						"were nested",
+						"nested",
+						"was nested"
 					],
-					"after": "on the flies.",
-					"answer": "fed"
+					"after": "on an island.",
+					"answer": "nested"
 				}
 			]
 		},
@@ -1620,7 +1620,7 @@
 					"answer": "hour"
 				},
 				{
-					"prompt": "«Una gran cantidad de agua» → a great ___ of water.",
+					"prompt": "«Mucha agua» → a great ___ of water. (deal / number)",
 					"answer": "deal"
 				},
 				{

@@ -575,7 +575,7 @@
 			"blocks": [
 				{
 					"kind": "table",
-					"title": "Three participle clauses",
+					"title": "Four participle clauses",
 					"head": [
 						{
 							"text": "forma"
@@ -716,7 +716,7 @@
 							"To walk"
 						],
 						"answer": "Walking",
-						"after": "up the hill, we saw the barn."
+						"after": "across the field, she saw the old barn."
 					},
 					{
 						"before": "",
@@ -736,7 +736,7 @@
 							"Frozen"
 						],
 						"answer": "Frozen",
-						"after": "by the frost, the plants died."
+						"after": "by the night frost, the pond was as hard as stone."
 					},
 					{
 						"before": "",
@@ -778,7 +778,7 @@
 			"blocks": [
 				{
 					"kind": "table",
-					"title": "Three tools, one story",
+					"title": "Four tools, one story",
 					"head": [
 						{
 							"text": "herramienta"
@@ -945,7 +945,7 @@
 						"options": [
 							"Left",
 							"Having left",
-							"Leaving"
+							"Having leave"
 						],
 						"answer": "Having left",
 						"after": "Vermont, they started a new farm in Ohio."
@@ -1084,7 +1084,7 @@
 				{
 					"before": "",
 					"options": [
-						"Finishing",
+						"Having finish",
 						"Finished",
 						"Having finished"
 					],
@@ -1207,14 +1207,14 @@
 			"left": [
 				"frost",
 				"harvest",
-				"drought",
+				"ration",
 				"haze",
 				"shortage",
 				"famine"
 			],
 			"right": [
 				"falta de algo que se necesita",
-				"cuando hay poca lluvia mucho tiempo",
+				"una parte pequeña de comida que te toca",
 				"hambre de mucha gente",
 				"bruma ligera en el aire",
 				"cuando el hielo cubre las plantas de noche",
@@ -1317,7 +1317,7 @@
 						"known to leave"
 					],
 					"answer": "are known to have left",
-					"after": "."
+					"after": "the state that year."
 				},
 				{
 					"before": "By July, the corn",
@@ -1358,7 +1358,7 @@
 			"cols": 2,
 			"items": [
 				{
-					"prompt": "Subiendo por el camino, vimos el granero. → ___ up the road, we saw the barn.",
+					"prompt": "Subiendo por el camino, vimos el granero. → C___ up the road, we saw the barn.",
 					"answer": "Climbing"
 				},
 				{
@@ -1425,9 +1425,9 @@
 					"answer": "diary"
 				},
 				{
-					"image": "enb_wagon",
+					"image": "pflug",
 					"label": "",
-					"answer": "wagon"
+					"answer": "plow"
 				}
 			]
 		}
@@ -1604,7 +1604,7 @@
 					"answer": "to have"
 				},
 				{
-					"prompt": "We're ___ to miss the train, look at the clock.",
+					"prompt": "We're b___ to miss the train; look at the clock.",
 					"answer": "bound"
 				},
 				{

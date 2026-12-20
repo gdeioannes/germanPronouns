@@ -394,11 +394,11 @@
 			},
 			{
 				"who": "Omar",
-				"de": "If the train is on time, I will reach Pittsburgh on Friday. My company starts in March."
+				"de": "If the train is on time, I will reach Pittsburgh on Friday. My new job starts in March."
 			},
 			{
 				"who": "Tom",
-				"de": "And I start in Denver in April. Supposing I had taken a job in a big kitchen three years ago, I would already be a head cook."
+				"de": "And I start in Denver in April. Supposing I had taken a job in a big kitchen three years ago, would I already be a head cook?"
 			},
 			{
 				"who": "Ana",
@@ -469,7 +469,7 @@
 				"de": "We will. This is not the end of the journey. It is a crossroads."
 			}
 		],
-		"en": "Ms. Grant: Aquí estamos, la última parada de nuestro viaje. Mañana todos toman trenes diferentes. · Omar: Si el tren llega a tiempo, llegaré a Pittsburgh el viernes. Mi empresa empieza en marzo. · Tom: Y yo empiezo en Denver en abril. Supongamos que hace tres años hubiera aceptado un trabajo en una cocina grande: ya sería jefe de cocina. · Ana: No digas eso, Tom. Si lo hubieras aceptado, no nos habrías conocido. · Ben: Es verdad. Y si me hubiera quedado en el autobús, todavía estaría manejando el número 7. · Ms. Grant: Esos son condicionales mixtos: el pasado cambia el presente. ¿Y al revés? · Omar: Si fuera más valiente, habría aceptado el trabajo de Denver hace tres años. · Ms. Grant: Exacto: el presente explica el pasado. Ana, has estado callada toda la noche. · Ana: Tengo una idea, pero me da miedo decirla. · Tom: Aunque fracase, puedes intentarlo. Anda. · Ana: En Bogotá horneé pan todas las mañanas durante seis años. Supongamos que abro una panadería pequeña aquí: ¿vendría la gente? · Ben: Mientras el pan sea bueno, vendrá. Pero sin ti, este viaje habría sido mucho más triste. · Omar: Tienes que intentarlo. Si no, te lo preguntarás toda la vida. · Ana: ¿Dónde la abriría? · Ben: En Asheville, cerca del taller. Mrs. Park tiene un local en una esquina que está vacío. Ya te lo habría ofrecido si lo hubiera sabido. · Ana: Una panadería en las montañas. Si alguien me hubiera dicho eso en Bogotá, me habría reído. · Ms. Grant: Yo también cambié de opinión sobre algo. Antes pensaba que lo mejor de enseñar era la lección. Ahora pienso que es el día después. · Tom: Entonces escríbanos, Ms. Grant. Cada año, el día de la primera lección. · Ms. Grant: Lo haré, mientras ustedes me contesten. · Omar: Lo haremos. Este no es el fin del viaje. Es una encrucijada.",
+		"en": "Ms. Grant: Aquí estamos, la última parada de nuestro viaje. Mañana todos toman trenes diferentes. · Omar: Si el tren llega a tiempo, llegaré a Pittsburgh el viernes. Mi nuevo trabajo empieza en marzo. · Tom: Y yo empiezo en Denver en abril. Supongamos que hace tres años hubiera aceptado un trabajo en una cocina grande: ¿ya sería jefe de cocina? · Ana: No digas eso, Tom. Si lo hubieras aceptado, no nos habrías conocido. · Ben: Es verdad. Y si me hubiera quedado en el autobús, todavía estaría manejando el número 7. · Ms. Grant: Esos son condicionales mixtos: el pasado cambia el presente. ¿Y al revés? · Omar: Si fuera más valiente, habría aceptado el trabajo de Denver hace tres años. · Ms. Grant: Exacto: el presente explica el pasado. Ana, has estado callada toda la noche. · Ana: Tengo una idea, pero me da miedo decirla. · Tom: Aunque fracase, puedes intentarlo. Anda. · Ana: En Bogotá horneé pan todas las mañanas durante seis años. Supongamos que abro una panadería pequeña aquí: ¿vendría la gente? · Ben: Mientras el pan sea bueno, vendrán. Pero sin ti, este viaje habría sido mucho más triste. · Omar: Tienes que intentarlo. Si no, te lo preguntarás toda la vida. · Ana: ¿Dónde la abriría? · Ben: En Asheville, cerca del taller. Mrs. Park tiene un local en una esquina que está vacío. Ya te lo habría ofrecido si lo hubiera sabido. · Ana: Una panadería en las montañas. Si alguien me hubiera dicho eso en Bogotá, me habría reído. · Ms. Grant: Yo también cambié de opinión sobre algo. Antes pensaba que lo mejor de enseñar era la lección. Ahora pienso que es el día después. · Tom: Entonces escríbanos, Ms. Grant. Cada año, el día de la primera lección. · Ms. Grant: Lo haré, mientras ustedes me contesten. · Omar: Lo haremos. Este no es el fin del viaje. Es una encrucijada.",
 		"fact": "El ferrocarril llegó a Albuquerque en 1880, y la ciudad creció a su alrededor. Hoy la estación une trenes y autobuses, y por eso muchos viajes empiezan o cambian de camino allí.",
 		"tasks": [
 			{
@@ -708,7 +708,7 @@
 					"kind": "box",
 					"tone": "watch",
 					"title": "Otherwise y even if",
-					"text": "*Otherwise* va después de un punto o un punto y coma, no dentro de la frase de *if*: *Hurry; otherwise we will miss the train.* *Even if* habla de algo que quizás pase, y *even though* de algo que ya es un hecho: *Even though it rained, we went out.*"
+					"text": "*Otherwise* abre una frase nueva, después de un punto o un punto y coma: *Hurry; otherwise we will miss the train.* *Even if* habla de algo que quizás pase, y *even though* de algo que ya es un hecho: *Even though it rained, we went out.*"
 				}
 			],
 			"check": {
@@ -748,14 +748,14 @@
 						"after": "the bus."
 					},
 					{
-						"before": "Hurry up; ",
+						"before": "Wear a coat; ",
 						"options": [
 							"otherwise",
 							"unless",
 							"even if"
 						],
 						"answer": "otherwise",
-						"after": "we will miss the train."
+						"after": "you will be cold."
 					},
 					{
 						"before": "",
@@ -967,7 +967,7 @@
 							"to have be"
 						],
 						"answer": "to be",
-						"after": "the best in town."
+						"after": "the oldest in the city."
 					},
 					{
 						"before": "",
@@ -977,11 +977,11 @@
 							"To build"
 						],
 						"answer": "Built",
-						"after": "in 1900, the station is still beautiful."
+						"after": "in 1930, the hotel is still popular."
 					}
 				]
 			},
-			"fact": "Las reseñas en revistas y sitios web tienen siempre dos lados: algo bueno y algo que se podría mejorar. Los lectores confían más en una reseña que dice las dos cosas con ejemplos concretos."
+			"fact": "Las reseñas en revistas y sitios web suelen tener dos lados: algo bueno y algo que se podría mejorar. Los lectores confían más en una reseña que dice las dos cosas con ejemplos concretos."
 		}
 	],
 	"document": {
@@ -1193,8 +1193,8 @@
 					"answer": "yeast"
 				},
 				{
-					"before": "The baker put the",
-					"after": "into the hot oven.",
+					"before": "The baker shaped the",
+					"after": "and let it rise.",
 					"answer": "dough"
 				},
 				{
@@ -1213,8 +1213,8 @@
 					"answer": "gripping"
 				},
 				{
-					"before": "The soup was too",
-					"after": "; it needed salt.",
+					"before": "The sauce was so",
+					"after": "that I added salt and pepper.",
 					"answer": "bland"
 				},
 				{
@@ -1305,8 +1305,9 @@
 						"would already be",
 						"had already been"
 					],
-					"answer": "would already be",
-					"after": "a head cook."
+					"answer": "come",
+					"after": "a head cook.",
+					"prompt": "Si hubieras venido, te habrías divertido. → If you had ___, you would have had fun."
 				},
 				{
 					"before": "If Ben had stayed on the bus, he would",
@@ -1477,9 +1478,9 @@
 						"eg": "She *changed her mind* at the last minute."
 					},
 					{
-						"de": "weigh up",
+						"de": "weigh",
 						"en": "sopesar",
-						"eg": "He *weighed up* the risks."
+						"eg": "He *weighed* the risks."
 					},
 					{
 						"de": "think twice",
@@ -1549,7 +1550,7 @@
 					{
 						"de": "excel",
 						"en": "sobresalir",
-						"eg": "The sourdough *excels* in this bakery."
+						"eg": "This bakery *excels* at sourdough."
 					},
 					{
 						"de": "live up to",
@@ -1571,13 +1572,13 @@
 		],
 		"use": {
 			"title": "Words at work",
-			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: weighed up, think twice, provided that, excels, snag, live up to.",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: weighed, think twice, provided that, excels, snag, live up to.",
 			"kind": "gaps",
 			"items": [
 				{
 					"before": "Before she signed the lease, Rosa",
 					"after": "the pros and cons.",
-					"answer": "weighed up"
+					"answer": "weighed"
 				},
 				{
 					"before": "",
@@ -1637,11 +1638,11 @@
 					"answer": "through"
 				},
 				{
-					"prompt": "Even ___ you hate the snow, it is a chance.",
+					"prompt": "Even ___ you hate the snow, it is a chance. (two letters)",
 					"answer": "if"
 				},
 				{
-					"prompt": "He talks as ___ he knew everything.",
+					"prompt": "He talks as ___ he knew everything. (two letters)",
 					"answer": "if"
 				}
 			],
@@ -1653,7 +1654,7 @@
 			"model": {
 				"by": "Tom, about a diner in Albuquerque",
 				"de": "A hidden gem for hungry travelers\nThis small diner near the station serves breakfast all day. It is said to be the oldest in the neighborhood.\nWhat I liked best was the green chile omelet: flavorful, fresh and worth every penny.\nAlthough the service is slow on Sundays, the staff are friendly and the coffee never ends.\nI would recommend it to anyone who loves a big breakfast and a quiet table.",
-				"en": "Una joya escondida para viajeros con hambre\nEste pequeño restaurante cerca de la estación sirve desayuno todo el día. Se dice que es el más antiguo del barrio.\nLo que más me gustó fue la tortilla de chile verde: sabrosa, fresca y vale cada centavo.\nAunque el servicio es lento los domingos, el personal es amable y el café nunca se acaba.\nSe lo recomiendo a quien le guste un gran desayuno y una mesa tranquila."
+				"en": "Una joya escondida para viajeros con hambre\nEste pequeño restaurante cerca de la estación sirve desayuno todo el día. Se dice que es el más antiguo del barrio.\nLo que más me gustó fue el omelet de chile verde: sabroso, fresco y vale cada centavo.\nAunque el servicio es lento los domingos, el personal es amable y el café nunca se acaba.\nSe lo recomiendo a quien le guste un gran desayuno y una mesa tranquila."
 			},
 			"task": {
 				"title": "My review",

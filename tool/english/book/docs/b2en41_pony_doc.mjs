@@ -12,7 +12,7 @@ export default (h) => {
 	b += t(c, 430, 'YOUNG MEN FOR THE', 76, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
 	b += t(c, 560, 'PONY EXPRESS', 140, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
 	b += `<line x1="170" y1="610" x2="${W - 170}" y2="610" stroke="${INK}" stroke-width="3"/>`;
-	b += t(c, 690, 'Light and strong riders, not over 18 years old', 50, { anchor: 'middle', font: 'Georgia', style: 'italic', weight: 700, fill: INK });
+	b += t(c, 690, 'Light and strong riders, not over eighteen years old', 50, { anchor: 'middle', font: 'Georgia', style: 'italic', weight: 700, fill: INK });
 	let y = 790;
 	const x = 190;
 	const P = (s, size = 46) => { const r = para(s, { x, y, n: 58, size, lh: size * 1.4, font: 'Georgia', fill: INK }); b += r.svg; y = r.y + 30; };

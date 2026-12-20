@@ -18,7 +18,7 @@ export default (h) => {
 		['6:30', '1.', 'Call to order. Roll call. A quorum is three members.'],
 		['6:40', '2.', 'Approval of the minutes of the last meeting.'],
 		['6:50', '3.', 'Public comment. Each speaker has three minutes. Please sign in at the front desk.'],
-		['7:20', '4.', 'Proposal: open the library on Sundays, 1:00 to 5:00 p.m., as a six-month trial. Discussion and vote.'],
+		['7:20', '4.', 'Proposal: open the library on Sundays, 1:00 to 5:00 p.m. Discussion and vote.'],
 		['7:45', '5.', 'Budget report.'],
 		['8:00', '6.', 'Adjournment. The meeting ends.']
 	];

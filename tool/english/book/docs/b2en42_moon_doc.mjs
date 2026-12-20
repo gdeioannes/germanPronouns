@@ -5,7 +5,7 @@ export default (h) => {
 	const INK = '#2a2118';
 	const F = 'Georgia';
 	let b = '';
-	b += t(W / 2, 200, 'THE DAILY COMET', 120, { anchor: 'middle', font: F, weight: 700, fill: INK });
+	b += t(W / 2, 200, 'THE DAILY LAMP', 120, { anchor: 'middle', font: F, weight: 700, fill: INK });
 	b += `<line x1="100" y1="240" x2="${W - 100}" y2="240" stroke="${INK}" stroke-width="6"/>`;
 	b += t(100, 290, 'New York, Tuesday, August 25, 1835', 32, { font: F, fill: INK });
 	b += t(W - 100, 290, 'Price one cent', 32, { anchor: 'end', font: F, fill: INK });
@@ -21,6 +21,6 @@ export default (h) => {
 	b += `<rect x="100" y="1660" width="${W - 200}" height="190" fill="none" stroke="${INK}" stroke-width="3"/>`;
 	b += t(W / 2, 1730, 'MORE TOMORROW', 60, { anchor: 'middle', font: F, weight: 700, fill: INK });
 	b += t(W / 2, 1800, 'Read the next part of the story in tomorrow\'s paper.', 36, { anchor: 'middle', font: F, fill: INK });
-	b += t(W / 2, 2000, 'Printed and sold at the office of The Daily Comet, Nassau Street.', 30, { anchor: 'middle', font: F, fill: INK });
+	b += t(W / 2, 2000, 'Printed and sold at the office of The Daily Lamp, Nassau Street.', 30, { anchor: 'middle', font: F, fill: INK });
 	return { w: W, h: H, svg: h.svgDoc(W, H, b, '#efe3c4') };
 };

@@ -150,7 +150,7 @@
 					},
 					{
 						"de": "allegation",
-						"en": "alegato, acusación sin pruebas",
+						"en": "alegación, acusación sin pruebas",
 						"image": "enb_allegation"
 					},
 					{
@@ -446,7 +446,7 @@
 				"de": "Next time I'll check first. Even if the news is from the Moon."
 			}
 		],
-		"en": "Ms. Grant: Aquí, en el sur de Manhattan, muchos periódicos de Nueva York tenían sus oficinas en el siglo XIX. Uno de ellos era el Sun, un barato «penny paper». · Omar: ¿Qué publicó el Sun? · Ms. Grant: En agosto de 1835 les contó a sus lectores que un famoso astrónomo había encontrado bosques, lagos y animales en la Luna. · Tom: ¿En la Luna? ¿Y la gente lo creyó? · Ms. Grant: Muchos sí. El periódico afirmó que sir John Herschel había construido un telescopio gigante en Sudáfrica. Un barco tardaba semanas en cruzar el océano, así que nadie podía comprobar los hechos rápidamente. · Ana: ¿Quién lo escribió? · Ms. Grant: En general se cree que el autor fue un reportero llamado Richard Adams Locke. Más tarde dijo que lo había pensado como sátira. · Omar: ¿Y el periódico admitió la verdad? · Ms. Grant: Según algunos relatos, admitió en septiembre que la historia era un engaño. Otras fuentes subrayan que nunca publicó una rectificación formal. · Tom: ¡Miren esto! La ciudad prohibirá los paraguas en el metro desde el lunes. Se lo mando a toda la clase. · Ana: Tom, ¿lo comprobaste primero? · Tom: Está en internet, así que debe de ser verdad. Insisto en compartirlo. · Omar: Espera. Estoy en la página de la ciudad. No existe tal regla. · Ms. Grant: Así funciona un engaño. Suena oficial y te dan ganas de compartirlo. · Ana: Tom, casi acusas a la ciudad de odiar los paraguas. · Tom: ¡Lo niego todo! ¡Yo nunca dije que me lo creía! · Ana: Dijiste: «Debe de ser verdad». · Tom: Está bien. Lo admito. Lo compartí antes de comprobarlo. · Ms. Grant: Al menos lo admitiste. En 1835 al Sun eso le tomó unas semanas, si es que ocurrió. · Tom: La próxima vez compruebo primero. Aunque la noticia venga de la Luna.",
+		"en": "Ms. Grant: Aquí, en el sur de Manhattan, muchos periódicos de Nueva York tenían sus oficinas en el siglo XIX. Uno de ellos era el Sun, un «penny paper» (periódico barato). · Omar: ¿Qué publicó el Sun? · Ms. Grant: En agosto de 1835 les contó a sus lectores que un famoso astrónomo había encontrado bosques, lagos y animales en la Luna. · Tom: ¿En la Luna? ¿Y la gente lo creyó? · Ms. Grant: Muchos sí. El periódico afirmó que sir John Herschel había construido un telescopio gigante en Sudáfrica. Un barco tardaba semanas en cruzar el océano, así que nadie podía comprobar los hechos rápidamente. · Ana: ¿Quién lo escribió? · Ms. Grant: En general se cree que el autor fue un reportero llamado Richard Adams Locke. Más tarde dijo que lo había pensado como sátira. · Omar: ¿Y el periódico admitió la verdad? · Ms. Grant: Según algunos relatos, admitió en septiembre que la historia era un engaño. Otras fuentes subrayan que nunca publicó una rectificación formal. · Tom: ¡Miren esto! La ciudad prohibirá los paraguas en el metro desde el lunes. Se lo mando a toda la clase. · Ana: Tom, ¿lo comprobaste primero? · Tom: Está en internet, así que debe de ser verdad. Insisto en compartirlo. · Omar: Espera. Estoy en la página de la ciudad. No existe tal regla. · Ms. Grant: Así funciona un engaño. Suena oficial y te dan ganas de compartirlo. · Ana: Tom, casi acusas a la ciudad de odiar los paraguas. · Tom: ¡Lo niego todo! ¡Yo nunca dije que me lo creía! · Ana: Dijiste: «Debe de ser verdad». · Tom: Está bien. Lo admito. Lo compartí antes de comprobarlo. · Ms. Grant: Al menos lo admitiste. En 1835 al Sun eso le tomó unas semanas, si es que ocurrió. · Tom: La próxima vez compruebo primero. Aunque la noticia venga de la Luna.",
 		"fact": "El Sun fue uno de los primeros «penny papers» de Nueva York: periódicos baratos escritos para el lector común. El engaño de la Luna se publicó en agosto de 1835.",
 		"tasks": [
 			{
@@ -700,24 +700,24 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "She accused him",
+						"before": "My sister accused me",
 						"options": [
-							"to steal",
-							"for stealing",
-							"of stealing"
+							"to borrow",
+							"of borrowing",
+							"for borrowing"
 						],
-						"after": "her bag.",
-						"answer": "of stealing"
+						"after": "her sweater.",
+						"answer": "of borrowing"
 					},
 					{
-						"before": "He denied",
+						"before": "The boy denied",
 						"options": [
-							"taking",
-							"to take",
-							"take"
+							"to eat",
+							"eating",
+							"eat"
 						],
-						"after": "the money.",
-						"answer": "taking"
+						"after": "the last cake.",
+						"answer": "eating"
 					},
 					{
 						"before": "They congratulated her",
@@ -730,24 +730,24 @@
 						"answer": "on winning"
 					},
 					{
-						"before": "She insisted",
+						"before": "He insisted",
 						"options": [
-							"on paying",
-							"to pay",
-							"for paying"
+							"on helping",
+							"to help",
+							"for helping"
 						],
-						"after": "for dinner.",
-						"answer": "on paying"
+						"after": "us.",
+						"answer": "on helping"
 					},
 					{
-						"before": "He warned us",
+						"before": "The guide warned us",
 						"options": [
-							"to driving",
-							"for drive",
-							"against driving"
+							"to walking",
+							"against walk",
+							"against walking"
 						],
-						"after": "at night.",
-						"answer": "against driving"
+						"after": "alone.",
+						"answer": "against walking"
 					},
 					{
 						"before": "He admitted",
@@ -861,13 +861,13 @@
 						"answer": "news"
 					},
 					{
-						"before": "My brother works for a big",
+						"before": "She works for a small",
 						"options": [
 							"editorial",
 							"publisher",
 							"editor"
 						],
-						"after": ".",
+						"after": "in Boston.",
 						"answer": "publisher"
 					},
 					{
@@ -930,7 +930,7 @@
 					{
 						"before": "The newspaper is called The Daily",
 						"after": ".",
-						"answer": "Comet"
+						"answer": "Lamp"
 					},
 					{
 						"before": "The paper costs one",
@@ -1113,13 +1113,13 @@
 			"kind": "gaps",
 			"items": [
 				{
-					"before": "She accused him",
-					"after": "lying.",
+					"before": "The man accused the waiter",
+					"after": "cheating.",
 					"answer": "of"
 				},
 				{
-					"before": "They blamed the noise",
-					"after": "the neighbor.",
+					"before": "They blamed the delay",
+					"after": "the storm.",
 					"answer": "on"
 				},
 				{
@@ -1128,8 +1128,8 @@
 					"answer": "on"
 				},
 				{
-					"before": "He apologized",
-					"after": "being late.",
+					"before": "She apologized",
+					"after": "breaking the cup.",
 					"answer": "for"
 				},
 				{
@@ -1143,8 +1143,8 @@
 					"answer": "breaking"
 				},
 				{
-					"before": "We thanked her",
-					"after": "helping us.",
+					"before": "I thanked my uncle",
+					"after": "lending me the car.",
 					"answer": "for"
 				},
 				{

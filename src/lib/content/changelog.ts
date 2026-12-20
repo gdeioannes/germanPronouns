@@ -76,6 +76,30 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-20",
+    course: "en_cert_a1",
+    title: "B2 revisado línea por línea: ejercicios, libros y audio",
+    items: [
+      "Leímos otra vez todo el nivel B2, en la aplicación y en los dos libros, y corregimos lo que encontramos: unas 140 correcciones en los ejercicios y unas 450 en los libros.",
+      "Lo más frecuente: preguntas en las que cabían dos respuestas, la respuesta correcta siempre en el mismo lugar, ejercicios de los libros que repetían palabra por palabra los ejemplos de la página de gramática (ahora llevan frases nuevas) y explicaciones que no coincidían con el ejercicio.",
+      "El español es ahora más neutro: «extrañar» en lugar de «echar de menos», «rápido» en lugar de «deprisa», «carro» en lugar de «auto».",
+      "Los datos de las historias verdaderas se comprobaron de nuevo. Se corrigieron tres: el año de la carta de Gideon (1962), una frase sobre Seattle después del incendio y otra sobre los primeros carros eléctricos. Se quitaron dos cifras que no pudimos confirmar.",
+      "Los libros B2.1 y B2.2 salen en 2.ª edición con estas correcciones, y ahora todas sus palabras y frases tienen audio.",
+      "Cómo se hizo: con IA (Claude Fable 5.2).",
+    ],
+    pt: {
+      title: "B2 revisado linha por linha: exercícios, livros e áudio",
+      items: [
+        "Lemos de novo todo o nível B2, no aplicativo e nos dois livros, e corrigimos o que encontramos: cerca de 140 correções nos exercícios e cerca de 450 nos livros.",
+        "O mais frequente: perguntas em que cabiam duas respostas, a resposta certa sempre no mesmo lugar, exercícios dos livros que repetiam palavra por palavra os exemplos da página de gramática (agora trazem frases novas) e explicações que não combinavam com o exercício.",
+        "A versão em português também foi lida inteira, linha por linha: cerca de 400 correções. Tiramos palavras que tinham ficado em espanhol («Hoy», «Escucha»), trocamos formas de Portugal por formas do Brasil («se diz» em vez de «diz-se») e corrigimos traduções de palavras. Os títulos dos exercícios do B2 agora aparecem em português.",
+        "Os dados das histórias verdadeiras foram conferidos de novo. Três foram corrigidos: o ano da carta de Gideon (1962), uma frase sobre Seattle depois do incêndio e outra sobre os primeiros carros elétricos. Tiramos dois números que não conseguimos confirmar.",
+        "Os livros B2.1 e B2.2 saem em 2.ª edição com essas correções, e agora todas as palavras e frases deles têm áudio.",
+        "Como foi feito: com IA (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
     date: "2026-12-19",
     course: "en_cert_a1",
     title: "Nivel B2: dos niveles nuevos y sus libros",

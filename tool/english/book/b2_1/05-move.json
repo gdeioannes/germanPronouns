@@ -145,7 +145,7 @@
 					},
 					{
 						"de": "vacancy",
-						"en": "vacante, lugar libre",
+						"en": "vivienda disponible, lugar libre",
 						"image": "enb_vacancy"
 					},
 					{
@@ -425,7 +425,7 @@
 			},
 			{
 				"who": "Ms. Novak",
-				"de": "You didn't need to call. Come in, and mind the step."
+				"de": "You didn't need to call. Come in, and watch your step."
 			},
 			{
 				"who": "Ana",
@@ -726,14 +726,14 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "With that training, she is bound",
+						"before": "He studied all night, so he is bound",
 						"options": [
-							"to win",
-							"win",
-							"winning"
+							"to pass",
+							"pass",
+							"passing"
 						],
-						"answer": "to win",
-						"after": "the race."
+						"answer": "to pass",
+						"after": "the exam."
 					},
 					{
 						"before": "Dark clouds again. It is",
@@ -773,7 +773,7 @@
 							"likely to"
 						],
 						"answer": "sure to",
-						"after": "lock the door when you leave."
+						"after": "call me when you arrive."
 					},
 					{
 						"before": "The old bridge was never repaired, so it was",
@@ -874,7 +874,7 @@
 					{
 						"before": "We took umbrellas, but it never rained. We",
 						"options": [
-							"didn't need to take",
+							"mustn't have taken",
 							"needn't have taken",
 							"needn't take"
 						],
@@ -882,7 +882,7 @@
 						"after": "them."
 					},
 					{
-						"before": "The shop was open, so I",
+						"before": "I stayed in the first shop because it was open. I",
 						"options": [
 							"needn't have gone",
 							"need not to go",
@@ -892,14 +892,14 @@
 						"after": "to the other one."
 					},
 					{
-						"before": "The train",
+						"before": "The meeting",
 						"options": [
-							"was supposed to arrive",
-							"is supposed arrive",
-							"was supposed arriving"
+							"was supposed to start",
+							"is supposed start",
+							"was supposed starting"
 						],
-						"answer": "was supposed to arrive",
-						"after": "at nine, but it came at ten."
+						"answer": "was supposed to start",
+						"after": "at ten, but it started at eleven."
 					},
 					{
 						"before": "You",
@@ -1296,7 +1296,7 @@
 						"supposed come"
 					],
 					"answer": "supposed to come",
-					"after": "at nine, but they arrived at noon."
+					"after": "at eight, but they arrived at noon."
 				},
 				{
 					"before": "He paid the bill twice. He",
@@ -1311,12 +1311,12 @@
 				{
 					"before": "You",
 					"options": [
-						"weren't supposed",
 						"needn't have",
-						"should have"
+						"should have",
+						"weren't supposed"
 					],
-					"answer": "weren't supposed",
-					"after": "to park here. It is a private driveway."
+					"answer": "should have",
+					"after": "called me before you left. I was so worried."
 				},
 				{
 					"before": "The doctor said I",
@@ -1337,7 +1337,7 @@
 			"cols": 2,
 			"items": [
 				{
-					"prompt": "Seguro que le encanta la casa. → She is ___ to love the house.",
+					"prompt": "Seguro que le encanta la casa. → She is b___ to love the house.",
 					"answer": "bound"
 				},
 				{
@@ -1597,7 +1597,7 @@
 			"intro": "Lee el mensaje de Omar a la dueña y escribe cinco frases a una persona que alquila una casa o un cuarto, con *bound to*, *likely to*, *there's no way*, *was supposed to* y *didn't need to*. Un mensaje corto tiene tres partes: por qué escribes, lo que pasó y lo que pides.",
 			"model": {
 				"by": "Omar, to Ms. Novak",
-				"de": "Dear Ms. Novak,\nI was supposed to call you yesterday, but I was away.\nThere's no way I can pay more than $1,400 a month.\nYou are likely to have other visitors, so I would like to sign soon.\nI didn't need to see the basement twice, but I am glad I did.",
+				"de": "Dear Ms. Novak,\nI was supposed to call you yesterday, but I was away.\nThere's no way I can pay more than $1,400 a month.\nYou are likely to have other people interested, so I would like to sign soon.\nI didn't need to see the basement twice, but I am glad I did.",
 				"en": "Estimada Ms. Novak: Debía llamarla ayer, pero estaba de viaje. No hay forma de que pueda pagar más de 1.400 dólares al mes. Es probable que tenga otros interesados, así que me gustaría firmar pronto. No necesitaba ver el sótano dos veces, pero me alegra haberlo hecho."
 			},
 			"task": {

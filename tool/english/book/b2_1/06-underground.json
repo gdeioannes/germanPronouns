@@ -713,24 +713,24 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "The fire is said",
+						"before": "The old sawmill is said",
 						"options": [
-							"to have started",
-							"to start",
-							"to be start"
+							"to have burned",
+							"to burn",
+							"to be burn"
 						],
-						"answer": "to have started",
-						"after": "in a workshop."
+						"answer": "to have burned",
+						"after": "down in 1920."
 					},
 					{
-						"before": "It is believed",
+						"before": "It is expected",
 						"options": [
 							"to",
 							"that",
 							"for"
 						],
 						"answer": "that",
-						"after": "nobody died."
+						"after": "the tour will start at noon."
 					},
 					{
 						"before": "The mayor is said",
@@ -743,13 +743,13 @@
 						"after": "on a new plan right now."
 					},
 					{
-						"before": "The tunnels were considered",
+						"before": "The old rooms were considered",
 						"options": [
-							"that unhealthy",
-							"to be unhealthy",
-							"unhealthy to be"
+							"that unsafe",
+							"to be unsafe",
+							"unsafe to be"
 						],
-						"answer": "to be unhealthy",
+						"answer": "to be unsafe",
 						"after": "."
 					},
 					{
@@ -885,7 +885,7 @@
 				"cols": 2,
 				"items": [
 					{
-						"before": "My",
+						"before": "Ben's",
 						"options": [
 							"rush hour",
 							"commute",
@@ -905,14 +905,14 @@
 						"after": "hour."
 					},
 					{
-						"before": "The",
+						"before": "There is a lot of",
 						"options": [
 							"traffic",
 							"traffics",
 							"a traffic"
 						],
 						"answer": "traffic",
-						"after": "is heavy on Fridays."
+						"after": "on the road today."
 					},
 					{
 						"before": "",
@@ -1103,7 +1103,7 @@
 						"to have left"
 					],
 					"answer": "to have left",
-					"after": "the city after the fire."
+					"after": "the city last year."
 				},
 				{
 					"before": "At that time, it was believed",
@@ -1278,7 +1278,7 @@
 					"options": [
 						"commute",
 						"traffic jam",
-						"landmark"
+						"zoning"
 					],
 					"answer": "traffic jam",
 					"after": "."
@@ -1304,14 +1304,14 @@
 					"after": "laws, nobody can build a factory next to a school."
 				},
 				{
-					"before": "The new tower is now a famous",
+					"before": "I hate my long",
 					"options": [
-						"rush hour",
-						"landmark",
-						"sewer"
+						"zoning",
+						"commute",
+						"suburbs"
 					],
-					"answer": "landmark",
-					"after": "of the city."
+					"answer": "commute",
+					"after": "to work. It takes two hours."
 				},
 				{
 					"before": "The offices are",
@@ -1356,7 +1356,7 @@
 					"answer": "said"
 				},
 				{
-					"prompt": "Se cree que nadie murió. → It is ___ that nobody died.",
+					"prompt": "Se cree que nadie murió. → It is b___ that nobody died.",
 					"answer": "believed"
 				},
 				{
@@ -1394,9 +1394,9 @@
 					"answer": "tunnel"
 				},
 				{
-					"image": "enb_torch",
+					"image": "enb_firefighter",
 					"label": "",
-					"answer": "torch"
+					"answer": "firefighter"
 				},
 				{
 					"image": "enb_glue",
@@ -1409,9 +1409,9 @@
 					"answer": "pot"
 				},
 				{
-					"image": "enb_flame",
+					"image": "enb_rubble",
 					"label": "",
-					"answer": "flame"
+					"answer": "rubble"
 				},
 				{
 					"image": "enb_commuter",
@@ -1459,7 +1459,7 @@
 					{
 						"de": "reopen",
 						"en": "reabrir",
-						"eg": "The tours *reopened* the old rooms to visitors."
+						"eg": "The city *reopened* the old rooms to visitors."
 					}
 				]
 			},
@@ -1606,7 +1606,7 @@
 					"answer": "bound"
 				},
 				{
-					"prompt": "You ___ have brought flowers; we have plenty.",
+					"prompt": "You ___ have brought flowers; we have plenty. (no hacía falta)",
 					"answer": "needn't"
 				}
 			],
