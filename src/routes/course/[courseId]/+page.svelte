@@ -16,7 +16,8 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { QUIZ_TYPE_ICONS } from '$lib/icons/paths';
 	import { onMount } from 'svelte';
-	import { afterNavigate, goto } from '$app/navigation';
+	import { goto } from '$app/navigation';
+	import { landedHere } from '$lib/domain/arrival';
 	import { storage } from '$lib/services/storage';
 	import { learning } from '$lib/domain/learning';
 	import { myCourses } from '$lib/state/courses.svelte';
@@ -51,12 +52,6 @@
 	// writes the per-quiz stats state, so inside an effect each quiz it loaded
 	// would invalidate the effect and re-enter it — an update-depth crash that
 	// takes the whole page down. onMount has no reactive dependencies at all.
-	// How the visitor got here. Straight from outside (a search result, a shared
-	// link, a crawler): this page is what they asked for, so it stays. From a
-	// link inside the site: a first-timer is asked where to start first.
-	let arrived: (direct: boolean) => void;
-	const direct = new Promise<boolean>((resolve) => (arrived = resolve));
-	afterNavigate((nav) => arrived(nav.type === 'enter' && !document.referrer.startsWith(location.origin)));
 	/** A first-timer who landed here directly: the deck deals A1.1, and one line offers /start. */
 	let startHint = $state(false);
 
@@ -78,10 +73,11 @@
 			!(await storage.get('deck_level')) &&
 			!(await progress.hasProgressIn(course.id))
 		) {
-			// Never on a direct landing: the redirect ran for every first visit, a
-			// crawler's too, so search engines could not index this page (they saw
-			// /start in its place: Search Console "soft 404", 2026-12-16).
-			if (!(await direct)) {
+			// Never on a landing from outside (a search result, a shared link, a
+			// crawler): this page is what was asked for. The redirect used to run for
+			// every first visit, so search engines could not index this page (they
+			// saw /start in its place: Search Console "soft 404", 2026-12-16).
+			if (!landedHere()) {
 				void goto('/start', { replaceState: true });
 				return;
 			}
