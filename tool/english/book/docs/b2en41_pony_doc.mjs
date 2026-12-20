@@ -1,0 +1,37 @@
+// A rider-wanted notice in the style of 1860 (made-up wording; the facts are those of the course reading).
+export default (h) => {
+	const W = 1600, H = 2200;
+	const { t, para } = h;
+	const INK = '#1e1912';
+	let b = `<rect width="${W}" height="${H}" fill="#dccfae"/>`;
+	b += `<rect x="90" y="90" width="${W - 180}" height="${H - 180}" fill="#e9dfc2" stroke="${INK}" stroke-width="10"/>`;
+	b += `<rect x="116" y="116" width="${W - 232}" height="${H - 232}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+	const c = W / 2;
+	b += t(c, 290, 'WANTED', 190, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK, spacing: 8 });
+	b += `<line x1="170" y1="335" x2="${W - 170}" y2="335" stroke="${INK}" stroke-width="8"/>`;
+	b += t(c, 430, 'YOUNG MEN FOR THE', 76, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	b += t(c, 560, 'PONY EXPRESS', 140, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	b += `<line x1="170" y1="610" x2="${W - 170}" y2="610" stroke="${INK}" stroke-width="3"/>`;
+	b += t(c, 690, 'Light and strong riders, not over 18 years old', 50, { anchor: 'middle', font: 'Georgia', style: 'italic', weight: 700, fill: INK });
+	let y = 790;
+	const x = 190;
+	const P = (s, size = 46) => { const r = para(s, { x, y, n: 58, size, lh: size * 1.4, font: 'Georgia', fill: INK }); b += r.svg; y = r.y + 30; };
+	P('Each rider must ride well, ride fast and not be afraid of hard work. He will ride 75 to 100 miles, then hand over the mail bag to the next rider.');
+	P('Riders change horses every ten to fifteen miles. Good wages will be paid.');
+	b += `<line x1="170" y1="${y}" x2="${W - 170}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
+	y += 90;
+	b += t(c, y, 'MAIL TO CALIFORNIA', 80, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	y += 100;
+	b += t(c, y, 'IN TEN DAYS', 110, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	y += 90;
+	b += t(c, y, 'Postage: five dollars for each half ounce', 48, { anchor: 'middle', font: 'Georgia', fill: INK });
+	y += 70;
+	b += `<line x1="170" y1="${y}" x2="${W - 170}" y2="${y}" stroke="${INK}" stroke-width="3"/>`;
+	y += 90;
+	b += t(c, y, 'APPLY AT THE STABLES', 62, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	y += 80;
+	b += t(c, y, 'St. Joseph, Missouri', 62, { anchor: 'middle', font: 'Georgia', weight: 700, fill: INK });
+	y += 90;
+	b += t(c, y, 'The first rider leaves in April, 1860', 46, { anchor: 'middle', font: 'Georgia', style: 'italic', fill: INK });
+	return { w: W, h: H, svg: h.svgDoc(W, H, b, '#dccfae') };
+};

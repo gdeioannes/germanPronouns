@@ -2748,13 +2748,13 @@ export const PT: Record<string, string> = {
 	"Language Quiz: Free German Course, Books (PDF) & App, A1–C2":
 		"Aprenda inglês ou alemão grátis: cursos e livros PDF | Language Quiz",
 	"Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.":
-		"Aprenda inglês (A1–B1) ou alemão (A1–C2) grátis, explicado em português: lições curtas com áudio ({n} de alemão) e livros PDF grátis. Sem cadastro.",
+		"Aprenda inglês (A1–B2) ou alemão (A1–C2) grátis, explicado em português: lições curtas com áudio ({n} de alemão) e livros PDF grátis. Sem cadastro.",
 	"Language Quiz — Swipe your way to German, free":
 		"Language Quiz: aprenda inglês ou alemão, grátis",
 	"A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.":
-		"Dois cursos grátis para quem fala português: inglês de A1 a B1 e alemão de A1 a C2. Cartas de cinco minutos com lições e exercícios, cada frase em voz alta, e um livro grátis por nível. Sem conta.",
-	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.":
-		"A história do Language Quiz: cursos grátis e acessíveis, alemão A1–C2 e inglês A1–B1 para quem fala português, feitos na Alemanha por alguém que aprende idiomas.",
+		"Dois cursos grátis para quem fala português: inglês de A1 a B2 e alemão de A1 a C2. Cartas de cinco minutos com lições e exercícios, cada frase em voz alta, e um livro grátis por nível. Sem conta.",
+	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B2 for Spanish speakers, by a learner in Germany. No account, no ads.":
+		"A história do Language Quiz: cursos grátis e acessíveis, alemão A1–C2 e inglês A1–B2 para quem fala português, feitos na Alemanha por alguém que aprende idiomas.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
 		"Doze livros de alemão, um por nível de A1.1 a C2.2: lugares reais, histórias, documentos autênticos e prática, 174 páginas cada um. Leia online ou baixe o PDF grátis.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":

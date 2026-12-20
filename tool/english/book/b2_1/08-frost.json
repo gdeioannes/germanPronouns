@@ -1,0 +1,1666 @@
+{
+	"id": "frost",
+	"long": true,
+	"n": 8,
+	"title": "Having lost two harvests",
+	"subtitle": "Participle clauses; repaso del año: past perfect, passive reporting, participios",
+	"world": "A hill farm in Vermont",
+	"accent": "blue",
+	"quiz": "en_b2_1_participle_clauses",
+	"listenQuiz": "en_b2_1_listen_radio_call",
+	"speakQuiz": "en_b2_1_speak_stress",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Farm, weather, the cold year",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_year_without_summer",
+				"for": "1816, the year without a summer",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_participle_clauses",
+				"for": "Walking home, … / Having lost…, … / Frozen by…, …",
+				"note": "Elige el participio correcto: -ing, having + participio o -ed."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_passive_reporting",
+				"for": "The year told again",
+				"note": "Repasa is known to have left y las otras formas del capítulo anterior en frases nuevas."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_read_year_without_summer",
+				"for": "More about the year 1816",
+				"note": "Más datos sobre 1816 y la erupción, con preguntas de lectura."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_participle_clauses",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con las cláusulas de participio."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_radio_call",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha una llamada a la radio con Joan, Carl y Priya."
+			},
+			{
+				"quiz": "en_b2_1_speak_stress",
+				"for": "Say it aloud",
+				"note": "Practica el acento de las palabras en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una finca de colina, del tiempo extraño de 1816 y del volcán que lo causó. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "On the farm · en la finca",
+				"items": [
+					{
+						"de": "livestock",
+						"en": "ganado, animales de la finca",
+						"image": "enb_livestock"
+					},
+					{
+						"de": "hayloft",
+						"en": "pajar",
+						"image": "enb_hayloft"
+					},
+					{
+						"de": "farmhand",
+						"en": "peón de finca",
+						"image": "enb_farmhand"
+					},
+					{
+						"de": "flock",
+						"en": "rebaño de ovejas",
+						"image": "enb_flock"
+					},
+					{
+						"de": "oats",
+						"en": "avena",
+						"image": "enb_oats"
+					},
+					{
+						"de": "sprout",
+						"en": "brote",
+						"image": "enb_sprout"
+					},
+					{
+						"de": "plow",
+						"en": "arado",
+						"image": "pflug"
+					},
+					{
+						"de": "furrow",
+						"en": "surco",
+						"image": "enb_furrow"
+					},
+					{
+						"de": "yoke",
+						"en": "yugo",
+						"image": "enb_yoke"
+					},
+					{
+						"de": "homestead",
+						"en": "granja y terreno de una familia",
+						"image": "enb_homestead"
+					}
+				]
+			},
+			{
+				"title": "Weather and sky · el tiempo y el cielo",
+				"items": [
+					{
+						"de": "cold snap",
+						"en": "ola de frío",
+						"image": "enb_cold_snap"
+					},
+					{
+						"de": "hoarfrost",
+						"en": "escarcha",
+						"image": "enb_hoarfrost"
+					},
+					{
+						"de": "growing season",
+						"en": "temporada de cultivo",
+						"image": "enb_growing_season"
+					},
+					{
+						"de": "veil",
+						"en": "velo",
+						"image": "enb_veil"
+					},
+					{
+						"de": "sunspot",
+						"en": "mancha solar",
+						"image": "enb_sunspot"
+					},
+					{
+						"de": "almanac",
+						"en": "almanaque",
+						"image": "enb_almanac"
+					},
+					{
+						"de": "Fahrenheit",
+						"en": "grados Fahrenheit",
+						"image": "enb_fahrenheit"
+					},
+					{
+						"de": "ash",
+						"en": "ceniza",
+						"image": "enb_ash"
+					},
+					{
+						"de": "crater",
+						"en": "cráter",
+						"image": "enb_crater"
+					},
+					{
+						"de": "sulfur",
+						"en": "azufre",
+						"image": "enb_sulfur"
+					}
+				]
+			},
+			{
+				"title": "Hard years · años difíciles",
+				"items": [
+					{
+						"de": "hunger",
+						"en": "hambre",
+						"image": "hunger"
+					},
+					{
+						"de": "crop",
+						"en": "cultivo",
+						"image": "enb_crop"
+					},
+					{
+						"de": "famine",
+						"en": "hambruna",
+						"image": "enb_famine"
+					},
+					{
+						"de": "shortage",
+						"en": "escasez",
+						"image": "enb_shortage"
+					},
+					{
+						"de": "heirloom",
+						"en": "reliquia de familia",
+						"image": "enb_heirloom"
+					},
+					{
+						"de": "hardship",
+						"en": "penuria, dificultad",
+						"image": "enb_hardship"
+					},
+					{
+						"de": "orchard",
+						"en": "huerto de árboles frutales",
+						"image": "enb_orchard"
+					},
+					{
+						"de": "migration",
+						"en": "migración",
+						"image": "enb_migration"
+					},
+					{
+						"de": "ration",
+						"en": "ración",
+						"image": "enb_ration"
+					},
+					{
+						"de": "price hike",
+						"en": "alza de precios",
+						"image": "enb_price_hike"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Walking up the road, we saw the barn.",
+				"en": "Subiendo por el camino, vimos el granero."
+			},
+			{
+				"de": "Having lost two harvests, many families left.",
+				"en": "Habiendo perdido dos cosechas, muchas familias se fueron."
+			},
+			{
+				"de": "Frozen by the frost, the plants died.",
+				"en": "Congeladas por la helada, las plantas murieron."
+			},
+			{
+				"de": "The farmer kept the cows, hoping for a better year.",
+				"en": "El agricultor conservó las vacas, con la esperanza de un año mejor."
+			},
+			{
+				"de": "They replanted the corn twice.",
+				"en": "Resembraron el maíz dos veces."
+			},
+			{
+				"de": "The sun looked dim and red.",
+				"en": "El sol se veía opaco y rojo."
+			},
+			{
+				"de": "The harvest failed.",
+				"en": "La cosecha fracasó."
+			},
+			{
+				"de": "Prices of food went up.",
+				"en": "Los precios de la comida subieron."
+			},
+			{
+				"de": "Ash and sulfur reflected the sunlight.",
+				"en": "La ceniza y el azufre reflejaron la luz del sol."
+			},
+			{
+				"de": "He wrote everything down in his diary.",
+				"en": "Lo anotó todo en su diario."
+			}
+		],
+		"more": "Also on the hill · también en la colina"
+	},
+	"opener": {
+		"photo": "b2en41_frost_opener",
+		"caption": "A farm in Vermont in the fall: a red farmhouse, a pond, a tractor and a hillside covered in forest.",
+		"questions": [
+			"What colors do you see in the trees?",
+			"Would you like to live on a farm like this? Why or why not?",
+			"What do you think the weather is like here in winter?"
+		],
+		"fact": "Vermont es un estado del noreste de Estados Unidos, conocido por sus colinas, sus bosques y sus colores de otoño. Gran parte de su territorio es rural.",
+		"en": {
+			"caption": "Una finca de Vermont en otoño: una casa roja, un estanque, un tractor y una ladera cubierta de bosque.",
+			"questions": [
+				"¿Qué colores ves en los árboles?",
+				"¿Te gustaría vivir en una finca así? ¿Por qué sí o por qué no?",
+				"¿Cómo crees que es el clima aquí en invierno?"
+			]
+		},
+		"labels": [
+			{
+				"de": "hillside",
+				"en": "ladera",
+				"x": 55,
+				"y": 18
+			},
+			{
+				"de": "haze",
+				"en": "bruma",
+				"x": 88,
+				"y": 10,
+				"side": "left"
+			},
+			{
+				"de": "foliage",
+				"en": "follaje",
+				"x": 82,
+				"y": 32
+			},
+			{
+				"de": "forest edge",
+				"en": "borde del bosque",
+				"x": 40,
+				"y": 26
+			},
+			{
+				"de": "pasture",
+				"en": "pastizal",
+				"x": 22,
+				"y": 32
+			},
+			{
+				"de": "tractor",
+				"en": "tractor",
+				"image": "traktor",
+				"x": 34,
+				"y": 43
+			},
+			{
+				"de": "metal roof",
+				"en": "techo de metal",
+				"x": 9,
+				"y": 37
+			},
+			{
+				"de": "farmhouse",
+				"en": "casa de la finca",
+				"x": 6,
+				"y": 42
+			},
+			{
+				"de": "pond",
+				"en": "estanque",
+				"image": "teich",
+				"x": 12,
+				"y": 60
+			},
+			{
+				"de": "sumac",
+				"en": "zumaque",
+				"x": 45,
+				"y": 72
+			}
+		]
+	},
+	"reading": {
+		"title": "The year without a summer",
+		"intro": "La clase de Ms. Grant visita una finca en una colina de Vermont. La dueña, Mrs. Hale (inventada), les enseña el diario de su tatarabuelo (también inventado). Los datos de 1816 son los de la historia real.",
+		"photos": [
+			{
+				"photo": "b2en41_frost_read1",
+				"caption": "An old gray barn on a gravel road, with a mountain behind it."
+			},
+			{
+				"photo": "b2en41_frost_read2",
+				"caption": "A white farmhouse with a slate roof and fallen leaves, in Vermont."
+			}
+		],
+		"lines": [
+			{
+				"who": "Mrs. Hale",
+				"de": "Welcome to Hale Hill Farm. Climbing up our road, you may have noticed how steep the fields are."
+			},
+			{
+				"who": "Ben",
+				"de": "Is it true that your family has farmed here since the 1700s?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "Yes, but not without trouble. Look at this old diary, written by my great-great-grandfather in 1816."
+			},
+			{
+				"who": "Ana",
+				"de": "What happened in 1816?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "The summer never came. There was frost in May, and snow fell on June 6, covering the young plants."
+			},
+			{
+				"who": "Tom",
+				"de": "Snow in June? Weren't they expecting summer?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "They had planted corn twice. Frozen again in July, the new plants were lost, and there was ice on the ponds in July and August."
+			},
+			{
+				"who": "Omar",
+				"de": "So there was no harvest at all?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "Almost none. Having lost two harvests in a row, many families gave up. People called it Eighteen Hundred and Froze to Death."
+			},
+			{
+				"who": "Ben",
+				"de": "Where did they go?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "Thousands of people are known to have left Vermont, New Hampshire and Massachusetts for western New York and the Midwest."
+			},
+			{
+				"who": "Ana",
+				"de": "Why was the weather so strange?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "The sun looked dim and red, and there was a haze in the sky. Nobody knew why. It was found out much later."
+			},
+			{
+				"who": "Omar",
+				"de": "What was the cause?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "A volcano, Mount Tambora in Indonesia, had erupted in April 1815. Thrown into the air, its ash and sulfur reflected sunlight."
+			},
+			{
+				"who": "Tom",
+				"de": "So the whole world was a bit colder?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "About one degree Fahrenheit cooler. It sounds small, but for a farm on a hill, it was enough."
+			},
+			{
+				"who": "Ben",
+				"de": "Why did your great-great-grandfather stay?"
+			},
+			{
+				"who": "Mrs. Hale",
+				"de": "Having nowhere else to go, he kept the cows, sold the rest and tried again the next spring."
+			},
+			{
+				"who": "Tom",
+				"de": "Standing here in the sun, I can't imagine it."
+			}
+		],
+		"en": "Mrs. Hale: Bienvenidos a Hale Hill Farm. Al subir por nuestro camino, quizás notaron lo empinados que son los campos. · Ben: ¿Es verdad que su familia cultiva aquí desde el siglo XVIII? · Mrs. Hale: Sí, pero no sin problemas. Miren este diario viejo, escrito por mi tatarabuelo en 1816. · Ana: ¿Qué pasó en 1816? · Mrs. Hale: El verano nunca llegó. Hubo helada en mayo y cayó nieve el 6 de junio, cubriendo las plantas jóvenes. · Tom: ¿Nieve en junio? ¿No esperaban el verano? · Mrs. Hale: Habían sembrado maíz dos veces. Congeladas otra vez en julio, las plantas nuevas se perdieron, y hubo hielo en los estanques en julio y agosto. · Omar: ¿Entonces no hubo cosecha? · Mrs. Hale: Casi ninguna. Después de perder dos cosechas seguidas, muchas familias se rindieron. La gente lo llamó Eighteen Hundred and Froze to Death. · Ben: ¿A dónde se fueron? · Mrs. Hale: Se sabe que miles de personas se fueron de Vermont, New Hampshire y Massachusetts hacia el oeste de Nueva York y el Medio Oeste. · Ana: ¿Por qué el clima fue tan extraño? · Mrs. Hale: El sol se veía opaco y rojo, y había una bruma en el cielo. Nadie sabía por qué. Se descubrió mucho después. · Omar: ¿Cuál fue la causa? · Mrs. Hale: Un volcán, el monte Tambora en Indonesia, había hecho erupción en abril de 1815. Lanzados al aire, sus cenizas y su azufre reflejaron la luz del sol. · Tom: ¿Entonces todo el mundo estuvo un poco más frío? · Mrs. Hale: Cerca de un grado Fahrenheit más frío. Suena poco, pero para una finca en una colina fue suficiente. · Ben: ¿Por qué se quedó su tatarabuelo? · Mrs. Hale: Como no tenía a dónde ir, conservó las vacas, vendió el resto y volvió a intentarlo la primavera siguiente. · Tom: Parado aquí bajo el sol, no puedo imaginarlo.",
+		"fact": "Un grado Fahrenheit es poco más de medio grado Celsius. Un enfriamiento tan pequeño, repetido durante todo el verano, bastó para arruinar las cosechas de la región.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The diary was written by Mrs. Hale's",
+						"options": [
+							"mother",
+							"great-great-grandfather",
+							"teacher"
+						],
+						"answer": "great-great-grandfather",
+						"after": "in 1816."
+					},
+					{
+						"before": "On June 6, there was",
+						"options": [
+							"rain",
+							"a storm",
+							"snow"
+						],
+						"answer": "snow",
+						"after": "in Vermont."
+					},
+					{
+						"before": "People called the year Eighteen Hundred and",
+						"options": [
+							"Froze to Death",
+							"Rained a Lot",
+							"Lost Everything"
+						],
+						"answer": "Froze to Death",
+						"after": "."
+					},
+					{
+						"before": "Thousands of people left for",
+						"options": [
+							"the sea",
+							"Canada",
+							"western New York and the Midwest"
+						],
+						"answer": "western New York and the Midwest",
+						"after": "."
+					},
+					{
+						"before": "The volcano was Mount",
+						"options": [
+							"Tambora",
+							"Etna",
+							"Fuji"
+						],
+						"answer": "Tambora",
+						"after": "in Indonesia."
+					},
+					{
+						"before": "The world became about",
+						"options": [
+							"ten degrees",
+							"one degree",
+							"twenty degrees"
+						],
+						"answer": "one degree",
+						"after": "Fahrenheit cooler."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "There was frost in May and snow on June",
+						"after": ".",
+						"answer": "6"
+					},
+					{
+						"before": "The corn was planted",
+						"after": "because it froze the first time.",
+						"answer": "twice"
+					},
+					{
+						"before": "There was ice on the",
+						"after": "in July and August.",
+						"answer": "ponds"
+					},
+					{
+						"before": "The sun looked dim and",
+						"after": ".",
+						"answer": "red"
+					},
+					{
+						"before": "The family kept the",
+						"after": "and tried again the next spring.",
+						"answer": "cows"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Walking home, … · Having lost…, … · Frozen by…, …",
+			"subheading": "Una frase corta en lugar de una cláusula completa",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three participle clauses",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**-ing** (Walking…)",
+							"al mismo tiempo, activo",
+							"**Climbing** up the road, you see the barn."
+						],
+						[
+							"**Having + participio** (Having lost…)",
+							"primero esto, después lo otro",
+							"**Having lost** two harvests, many families left."
+						],
+						[
+							"**-ed** (Frozen…)",
+							"pasivo: algo le pasó al sujeto",
+							"**Frozen** by the frost, the plants died."
+						],
+						[
+							"**Not** + participio (Not knowing…)",
+							"negativo",
+							"**Not knowing** why, they blamed the weather."
+						]
+					],
+					"note": "El sujeto de la cláusula con participio **tiene que ser el mismo** que el de la frase principal. Se usan sobre todo al escribir."
+				},
+				{
+					"kind": "pairs",
+					"title": "Long and short",
+					"rows": [
+						{
+							"a": "**Because he had lost** two harvests, he gave up.",
+							"b": "Porque había perdido dos cosechas, se rindió."
+						},
+						{
+							"a": "**Having lost** two harvests, he gave up.",
+							"b": "Habiendo perdido dos cosechas, se rindió."
+						},
+						{
+							"a": "**As the plants were frozen** by the frost, they died.",
+							"b": "Como las plantas estaban congeladas por la helada, murieron."
+						},
+						{
+							"a": "**Frozen** by the frost, the plants died.",
+							"b": "Congeladas por la helada, las plantas murieron."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"participio",
+						"sujeto",
+						"resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Walking up the hill,"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "saw the barn."
+								}
+							],
+							"en": "Subiendo por la colina, vimos el granero."
+						},
+						{
+							"cells": [
+								{
+									"de": "Having sold the cows,"
+								},
+								{
+									"de": "the family"
+								},
+								{
+									"de": "left."
+								}
+							],
+							"en": "Habiendo vendido las vacas, la familia se fue."
+						},
+						{
+							"cells": [
+								{
+									"de": "Frozen again,"
+								},
+								{
+									"de": "the corn"
+								},
+								{
+									"de": "was lost."
+								}
+							],
+							"en": "Congelado otra vez, el maíz se perdió."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Quién hace la acción",
+					"text": "*Walking down the road, the barn came into view* suena mal: ¿quién caminaba, el granero? Dilo con el sujeto correcto: *Walking down the road, **we saw** the barn.* En español se tolera más; en inglés el sujeto de las dos partes es el mismo."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "También detrás de un nombre",
+					"text": "El participio pasado puede ir detrás de un nombre: *The farm built in 1790 is still in the family* (= *which was built*). Y al principio de la frase: *Built in 1790, the barn is still standing.* El sentido es pasivo: algo fue construido, pintado o escrito por alguien."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"Walking",
+							"Walked",
+							"To walk"
+						],
+						"answer": "Walking",
+						"after": "up the hill, we saw the barn."
+					},
+					{
+						"before": "",
+						"options": [
+							"Lost",
+							"Having lost",
+							"Losing"
+						],
+						"answer": "Having lost",
+						"after": "two harvests, the farmer gave up."
+					},
+					{
+						"before": "",
+						"options": [
+							"Freezing",
+							"Having freeze",
+							"Frozen"
+						],
+						"answer": "Frozen",
+						"after": "by the frost, the plants died."
+					},
+					{
+						"before": "",
+						"options": [
+							"Not known",
+							"Not knowing",
+							"Knowing not"
+						],
+						"answer": "Not knowing",
+						"after": "the reason, they blamed the weather."
+					},
+					{
+						"before": "Hoping for a better year,",
+						"options": [
+							"he kept the cows",
+							"the cows were kept",
+							"the farm was sold"
+						],
+						"answer": "he kept the cows",
+						"after": "."
+					},
+					{
+						"before": "",
+						"options": [
+							"Having covering",
+							"Covering",
+							"Covered"
+						],
+						"answer": "Covered",
+						"after": "in snow, the fields looked like a sheet."
+					}
+				]
+			},
+			"fact": "Estas frases aparecen sobre todo en textos escritos: novelas, noticias y cartas formales. Al hablar se usan menos, pero entenderlas es muy útil al leer."
+		},
+		{
+			"heading": "The year told again",
+			"subheading": "Repaso: past perfect, passive reporting y participios en una sola historia",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three tools, one story",
+					"head": [
+						{
+							"text": "herramienta"
+						},
+						{
+							"text": "para qué"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"Past perfect",
+							"lo que había pasado antes",
+							"They **had planted** corn twice."
+						],
+						[
+							"Passive reporting",
+							"lo que se dice o se sabe",
+							"Thousands **are known to have left**."
+						],
+						[
+							"Participle clause",
+							"unir dos acciones con una frase corta",
+							"**Having lost** two harvests, many families left."
+						],
+						[
+							"Passive",
+							"quién hizo algo no importa",
+							"It **was found out** much later."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Story starters",
+					"rows": [
+						{
+							"a": "In 1816, the weather **was** strange.",
+							"b": "En 1816 el clima era extraño."
+						},
+						{
+							"a": "A volcano **had erupted** a year earlier.",
+							"b": "Un volcán había hecho erupción un año antes."
+						},
+						{
+							"a": "The sun **is said to have looked** red.",
+							"b": "Se dice que el sol se veía rojo."
+						},
+						{
+							"a": "**Having lost** the crops, families moved west.",
+							"b": "Después de perder las cosechas, las familias se mudaron al oeste."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "From facts to a sentence",
+					"head": [
+						"antes",
+						"después",
+						"frase"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "A volcano erupted in 1815."
+								},
+								{
+									"de": "Cold weather came in 1816."
+								},
+								{
+									"de": "Having erupted in 1815, the volcano caused the cold of 1816."
+								}
+							],
+							"en": "Habiendo hecho erupción en 1815, el volcán causó el frío de 1816."
+						},
+						{
+							"cells": [
+								{
+									"de": "The farmers lost two harvests."
+								},
+								{
+									"de": "They moved west."
+								},
+								{
+									"de": "Having lost two harvests, the farmers moved west."
+								}
+							],
+							"en": "Habiendo perdido dos cosechas, los agricultores se mudaron al oeste."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Tell a year",
+					"text": "Para contar un año: primero el escenario (*In 1816, …*), después lo que había pasado antes (*had + participio*), luego los datos con *is said to* y *is known to*, y une dos acciones con *Having + participio*. Cierra con lo que quedó."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "By June, it",
+						"options": [
+							"snowed",
+							"had snowed",
+							"snowing"
+						],
+						"answer": "had snowed",
+						"after": "twice."
+					},
+					{
+						"before": "Thousands of families are known",
+						"options": [
+							"left",
+							"leaving",
+							"to have left"
+						],
+						"answer": "to have left",
+						"after": "the state."
+					},
+					{
+						"before": "",
+						"options": [
+							"Having planted",
+							"Planting",
+							"Planted"
+						],
+						"answer": "Having planted",
+						"after": "the corn twice, they had no seeds left."
+					},
+					{
+						"before": "The cause",
+						"options": [
+							"finding",
+							"found",
+							"was found"
+						],
+						"answer": "was found",
+						"after": "out much later."
+					},
+					{
+						"before": "The volcano is known",
+						"options": [
+							"to have erupted",
+							"to erupt",
+							"erupted"
+						],
+						"answer": "to have erupted",
+						"after": "in April 1815."
+					},
+					{
+						"before": "",
+						"options": [
+							"Left",
+							"Having left",
+							"Leaving"
+						],
+						"answer": "Having left",
+						"after": "Vermont, they started a new farm in Ohio."
+					}
+				]
+			},
+			"fact": "Este repaso junta tres cosas de los capítulos anteriores. Sirve para contar un año entero con orden, y es justo lo que se espera en un texto de nivel B2."
+		}
+	],
+	"document": {
+		"photo": "b2en41_frost_doc",
+		"caption": "A page from a farm diary, 1816",
+		"intro": "Una página de un diario de finca de 1816, escrito a mano (el diario y el nombre son inventados). *Frost* es helada, *beans* son frijoles, *hay* es heno y *the pond* es el estanque.",
+		"fact": "Muchos agricultores del siglo XIX anotaban a diario el tiempo y el trabajo. Esas páginas hoy ayudan a los historiadores a reconstruir el clima de aquellos años.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the diary",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The first hard frost was on May",
+						"after": ".",
+						"answer": "17"
+					},
+					{
+						"before": "On June 6 there was",
+						"after": "on the hills.",
+						"answer": "snow"
+					},
+					{
+						"before": "On June 20 he replanted the",
+						"after": ".",
+						"answer": "corn"
+					},
+					{
+						"before": "On July 9 there was ice on the",
+						"after": ".",
+						"answer": "pond"
+					},
+					{
+						"before": "On October 3 he sold two",
+						"after": ".",
+						"answer": "cows"
+					}
+				]
+			},
+			{
+				"title": "What does the diary say?",
+				"instruction": "Rodea lo que dice el diario.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "On May 17, the",
+						"options": [
+							"beans",
+							"cows",
+							"barn"
+						],
+						"answer": "beans",
+						"after": "were black from the frost."
+					},
+					{
+						"before": "On June 6, he wore his coat to the",
+						"options": [
+							"church",
+							"barn",
+							"town"
+						],
+						"answer": "barn",
+						"after": "."
+					},
+					{
+						"before": "On July 9, the ice was as thick as a",
+						"options": [
+							"door",
+							"wall",
+							"window pane"
+						],
+						"answer": "window pane",
+						"after": "."
+					},
+					{
+						"before": "On August 22, there was",
+						"options": [
+							"rain",
+							"frost",
+							"fog"
+						],
+						"answer": "frost",
+						"after": "again."
+					},
+					{
+						"before": "He fears there will not be enough",
+						"options": [
+							"hay",
+							"wood",
+							"water"
+						],
+						"answer": "hay",
+						"after": "for the cows."
+					},
+					{
+						"before": "His neighbors talk about going",
+						"options": [
+							"south",
+							"east",
+							"west"
+						],
+						"answer": "west",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"Having look",
+						"Looking",
+						"Looked"
+					],
+					"answer": "Looking",
+					"after": "out of the window, she saw the snow."
+				},
+				{
+					"before": "",
+					"options": [
+						"Finishing",
+						"Finished",
+						"Having finished"
+					],
+					"answer": "Having finished",
+					"after": "the work, he went to bed."
+				},
+				{
+					"before": "",
+					"options": [
+						"Frozen",
+						"Freezing",
+						"Having freeze"
+					],
+					"answer": "Frozen",
+					"after": "solid, the pond could hold a horse."
+				},
+				{
+					"before": "",
+					"options": [
+						"Wanting not",
+						"Not wanted",
+						"Not wanting"
+					],
+					"answer": "Not wanting",
+					"after": "to leave, he stayed on the farm."
+				},
+				{
+					"before": "",
+					"options": [
+						"Seen",
+						"Seeing",
+						"Having see"
+					],
+					"answer": "Seen",
+					"after": "from the hill, the valley looked small."
+				},
+				{
+					"before": "Tired after the long day,",
+					"options": [
+						"the bed was welcome",
+						"he went to bed",
+						"the bed was waiting"
+					],
+					"answer": "he went to bed",
+					"after": "."
+				},
+				{
+					"before": "",
+					"options": [
+						"Having",
+						"Had",
+						"Have"
+					],
+					"answer": "Having",
+					"after": "no money, they could not buy seeds."
+				},
+				{
+					"before": "",
+					"options": [
+						"Having written",
+						"Written",
+						"Writing"
+					],
+					"answer": "Written",
+					"after": "in 1816, the diary is now in a museum."
+				}
+			]
+		},
+		{
+			"title": "Shorter, please",
+			"instruction": "Escribe la forma con participio. Escribe solo la palabra o palabras que faltan.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Because he had lost the corn, he sold the cows. → Having",
+					"after": "the corn, he sold the cows.",
+					"answer": "lost"
+				},
+				{
+					"before": "As she walked home, she saw the snow. →",
+					"after": "home, she saw the snow.",
+					"answer": "Walking"
+				},
+				{
+					"before": "The plants, which were frozen by frost, died. → The plants,",
+					"after": "by frost, died.",
+					"answer": "frozen"
+				},
+				{
+					"before": "Because she did not know the road, she asked. → Not",
+					"after": "the road, she asked.",
+					"answer": "knowing"
+				},
+				{
+					"before": "After he had eaten, he went out. → Having",
+					"after": ", he went out.",
+					"answer": "eaten"
+				},
+				{
+					"before": "When it is seen from the hill, the farm looks tiny. →",
+					"after": "from the hill, the farm looks tiny.",
+					"answer": "Seen"
+				},
+				{
+					"before": "Because they had planted twice, they had no seeds. → Having",
+					"after": "twice, they had no seeds.",
+					"answer": "planted"
+				},
+				{
+					"before": "As he hoped for a better year, he kept the cows. →",
+					"after": "for a better year, he kept the cows.",
+					"answer": "Hoping"
+				}
+			]
+		},
+		{
+			"title": "Weather and farm words",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"frost",
+				"harvest",
+				"drought",
+				"haze",
+				"shortage",
+				"famine"
+			],
+			"right": [
+				"falta de algo que se necesita",
+				"cuando hay poca lluvia mucho tiempo",
+				"hambre de mucha gente",
+				"bruma ligera en el aire",
+				"cuando el hielo cubre las plantas de noche",
+				"lo que se recoge del campo"
+			],
+			"answers": [
+				4,
+				5,
+				1,
+				3,
+				0,
+				2
+			]
+		},
+		{
+			"title": "Radio call about the cost of living",
+			"instruction": "Escucha la llamada a la radio de Joan, Carl y Priya (no habla de 1816: es la vida de hoy). Escribe la palabra o la cifra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Carl says a trip to the supermarket costs an arm and a ___.",
+					"answer": "leg"
+				},
+				{
+					"prompt": "Carl thinks prices are bound to keep going ___.",
+					"answer": "up"
+				},
+				{
+					"prompt": "Priya is a ___.",
+					"answer": "nurse"
+				},
+				{
+					"prompt": "Her landlord raised her rent by $___.",
+					"answer": "200"
+				},
+				{
+					"prompt": "Priya's family lives ___ hours away.",
+					"answer": "three"
+				},
+				{
+					"prompt": "At the hospital they said maybe next ___.",
+					"answer": "year"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Tell the year",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "A volcano",
+					"options": [
+						"has erupted",
+						"erupting",
+						"had erupted"
+					],
+					"answer": "had erupted",
+					"after": "in 1815."
+				},
+				{
+					"before": "The sun is said",
+					"options": [
+						"looking",
+						"to have looked",
+						"to look"
+					],
+					"answer": "to have looked",
+					"after": "red that year."
+				},
+				{
+					"before": "It",
+					"options": [
+						"was found out",
+						"found out",
+						"was finding out"
+					],
+					"answer": "was found out",
+					"after": "much later."
+				},
+				{
+					"before": "",
+					"options": [
+						"To lose",
+						"Lost",
+						"Having lost"
+					],
+					"answer": "Having lost",
+					"after": "the crops, they moved west."
+				},
+				{
+					"before": "Thousands of people",
+					"options": [
+						"are known to leave",
+						"are known to have left",
+						"known to leave"
+					],
+					"answer": "are known to have left",
+					"after": "."
+				},
+				{
+					"before": "By July, the corn",
+					"options": [
+						"was freezing",
+						"froze",
+						"had frozen"
+					],
+					"answer": "had frozen",
+					"after": "twice."
+				},
+				{
+					"before": "It is believed",
+					"options": [
+						"that",
+						"to",
+						"for"
+					],
+					"answer": "that",
+					"after": "nobody planned for such a year."
+				},
+				{
+					"before": "",
+					"options": [
+						"Not to have",
+						"Having not",
+						"Not having"
+					],
+					"answer": "Not having",
+					"after": "any hay, he sold the cows."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Subiendo por el camino, vimos el granero. → ___ up the road, we saw the barn.",
+					"answer": "Climbing"
+				},
+				{
+					"prompt": "Habiendo perdido todo, se fueron. → ___ lost everything, they left.",
+					"answer": "Having"
+				},
+				{
+					"prompt": "Congeladas por la helada, las plantas murieron. → ___ by the frost, the plants died.",
+					"answer": "Frozen"
+				},
+				{
+					"prompt": "Se sabe que miles se fueron. → Thousands are ___ to have left.",
+					"answer": "known"
+				},
+				{
+					"prompt": "La cosecha fracasó. → The ___ failed.",
+					"answer": "harvest"
+				},
+				{
+					"prompt": "Había hielo en el estanque. → There was ice on the ___.",
+					"answer": "pond"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "The farm",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "enb_barn",
+					"label": "",
+					"answer": "barn"
+				},
+				{
+					"image": "enb_cow",
+					"label": "",
+					"answer": "cow"
+				},
+				{
+					"image": "enb_corn",
+					"label": "",
+					"answer": "corn"
+				},
+				{
+					"image": "traktor",
+					"label": "",
+					"answer": "tractor"
+				},
+				{
+					"image": "enb_volcano",
+					"label": "",
+					"answer": "volcano"
+				},
+				{
+					"image": "cpd_thermometer",
+					"label": "",
+					"answer": "thermometer"
+				},
+				{
+					"image": "enb_diary",
+					"label": "",
+					"answer": "diary"
+				},
+				{
+					"image": "enb_wagon",
+					"label": "",
+					"answer": "wagon"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Cold and hard · frío y dureza",
+				"items": [
+					{
+						"de": "wither",
+						"en": "marchitarse",
+						"eg": "The young plants *withered* in the frost."
+					},
+					{
+						"de": "rot",
+						"en": "pudrirse",
+						"eg": "The potatoes *rotted* in the ground."
+					},
+					{
+						"de": "perish",
+						"en": "perecer",
+						"eg": "Many animals *perished* that winter."
+					},
+					{
+						"de": "starve",
+						"en": "morirse de hambre",
+						"eg": "Without hay, the cows could *starve*."
+					},
+					{
+						"de": "struggle",
+						"en": "luchar, tener dificultades",
+						"eg": "Many families *struggled* to survive."
+					},
+					{
+						"de": "scrape by",
+						"en": "salir adelante a duras penas",
+						"eg": "The family *scraped by* on potatoes and milk."
+					}
+				]
+			},
+			{
+				"title": "Moving on · seguir adelante",
+				"items": [
+					{
+						"de": "set out",
+						"en": "ponerse en camino",
+						"eg": "In the spring, they *set out* for Ohio."
+					},
+					{
+						"de": "move west",
+						"en": "mudarse al oeste",
+						"eg": "Thousands decided to *move west*."
+					},
+					{
+						"de": "put down roots",
+						"en": "echar raíces",
+						"eg": "In Ohio, the family finally *put down roots*."
+					},
+					{
+						"de": "hold on",
+						"en": "aguantar",
+						"eg": "She *held on* until spring."
+					},
+					{
+						"de": "make do",
+						"en": "arreglárselas con lo que hay",
+						"eg": "With no money for new tools, they had to *make do*."
+					},
+					{
+						"de": "turn back",
+						"en": "volver atrás",
+						"eg": "The road was closed, so they *turned back*."
+					}
+				]
+			},
+			{
+				"title": "Cause and result · causa y resultado",
+				"items": [
+					{
+						"de": "because of",
+						"en": "a causa de",
+						"eg": "*Because of* the frost, the corn died."
+					},
+					{
+						"de": "as a result of",
+						"en": "como resultado de",
+						"eg": "*As a result of* the cold, prices rose."
+					},
+					{
+						"de": "thanks to",
+						"en": "gracias a",
+						"eg": "*Thanks to* the cows, they had milk."
+					},
+					{
+						"de": "due to",
+						"en": "debido a",
+						"eg": "The shortage was *due to* the weather."
+					},
+					{
+						"de": "lead to",
+						"en": "conducir a",
+						"eg": "Cold summers can *lead to* famine."
+					},
+					{
+						"de": "for lack of",
+						"en": "por falta de",
+						"eg": "*For lack of* hay, he sold the cows."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: wither · starve · scrape by · make do · due to · thanks to.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The young plants will",
+					"after": "if the frost comes again.",
+					"answer": "wither"
+				},
+				{
+					"before": "Without hay, the cows could",
+					"after": ".",
+					"answer": "starve"
+				},
+				{
+					"before": "The family had very little money and could only",
+					"after": "on potatoes and milk.",
+					"answer": "scrape by"
+				},
+				{
+					"before": "There was no money for new tools, so they had to",
+					"after": ".",
+					"answer": "make do"
+				},
+				{
+					"before": "The shortage was",
+					"after": "the bad weather.",
+					"answer": "due to"
+				},
+				{
+					"before": "They had milk",
+					"after": "the two cows they kept.",
+					"answer": "thanks to"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 7.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The movers were ___ to come at nine, but they arrived at noon.",
+					"answer": "supposed"
+				},
+				{
+					"prompt": "She is believed ___ left the country.",
+					"answer": "to have"
+				},
+				{
+					"prompt": "Can you ___ me ten dollars until Friday?",
+					"answer": "lend"
+				},
+				{
+					"prompt": "I am writing ___ complain about the delay.",
+					"answer": "to"
+				},
+				{
+					"prompt": "The fire is said ___ started in a workshop.",
+					"answer": "to have"
+				},
+				{
+					"prompt": "We're ___ to miss the train, look at the clock.",
+					"answer": "bound"
+				},
+				{
+					"prompt": "It's high ___ we left.",
+					"answer": "time"
+				},
+				{
+					"prompt": "If I had said yes, I ___ living in Denver now.",
+					"answer": "would be"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A year of my life",
+			"intro": "Lee cómo cuenta Ben un año importante con participios y *had*, y escribe cinco frases sobre un año tuyo. Usa al menos una cláusula con *Having…* y un dato con *is said to* o *is known to*.",
+			"model": {
+				"by": "Ben, about last year",
+				"de": "Having left the bus company, I did not know what to do.\nI had never worked with wood before.\nStanding in Mrs. Park's workshop, I felt lost.\nThe shop is said to be the oldest in the neighborhood.\nHaving learned the basics, I made my first table.",
+				"en": "Habiendo dejado la empresa de autobuses, no sabía qué hacer. Nunca había trabajado con madera. Parado en el taller de Mrs. Park, me sentía perdido. Se dice que el taller es el más antiguo del barrio. Habiendo aprendido lo básico, hice mi primera mesa."
+			},
+			"task": {
+				"title": "My year",
+				"instruction": "Cinco frases sobre un año tuyo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Having"
+					},
+					{
+						"before": "I had never"
+					},
+					{
+						"before": "Standing"
+					},
+					{
+						"before": "It is said that"
+					},
+					{
+						"before": "Having learned"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Having moved to a new city, I did not know anyone. I had never lived alone before. Standing in my empty apartment, I felt nervous. It is said that the first year is the hardest. Having learned the bus routes, I started to feel at home."
+			},
+			"checklist": [
+				"una cláusula con *Having* + participio: el sujeto es el mismo en las dos partes",
+				"una frase con *had* + participio para algo anterior",
+				"un dato con *is said / known to*; si no estás seguro, dilo así"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo unir dos acciones con Having + participio: Having lost two harvests, …",
+		"Puedo usar un participio -ing o -ed al principio de la frase con el mismo sujeto",
+		"Puedo contar un año usando past perfect, passive reporting y participios",
+		"Puedo hablar de una finca, del clima y de una época difícil"
+	]
+}

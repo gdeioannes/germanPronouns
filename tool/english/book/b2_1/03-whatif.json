@@ -1,0 +1,1649 @@
+{
+	"id": "whatif",
+	"long": true,
+	"n": 3,
+	"title": "If I had said yes",
+	"subtitle": "Los condicionales mixtos y otras formas de decir if: supposing, otherwise, even if",
+	"world": "A rooftop in Denver, Colorado",
+	"accent": "sage",
+	"quiz": "en_b2_1_mixed_conditionals",
+	"listenQuiz": "en_b2_1_listen_what_if",
+	"speakQuiz": "en_b2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "The view, the offer, what if",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "The what-if game",
+				"note": "Más frases como las de Omar y Ana: una decisión del pasado y una vida de hoy."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "Mixed conditionals",
+				"note": "Elige la forma del if y del resultado según el tiempo de cada mitad."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_if_alternatives",
+				"for": "Supposing, otherwise, even if",
+				"note": "Elige la palabra que da el sentido de if."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "The job offer letter",
+				"note": "Más frases sobre decisiones y cómo cambian la vida de hoy."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de los condicionales mixtos."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_if_alternatives",
+				"for": "Exercises 5 and 6",
+				"note": "Más práctica de supposing, otherwise, even if y but for."
+			},
+			{
+				"quiz": "en_b2_1_listen_what_if",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha a Elena y Jonah: es otra conversación, no la de Ana, Omar y Tom."
+			},
+			{
+				"quiz": "en_b2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y contesta frases del capítulo en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de la vista desde la azotea, de una oferta de trabajo y del juego del «¿y si…?». Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The view · la vista",
+				"items": [
+					{
+						"de": "terrace",
+						"en": "terraza",
+						"image": "enb_terrace"
+					},
+					{
+						"de": "panorama",
+						"en": "panorama, vista amplia",
+						"image": "enb_panorama"
+					},
+					{
+						"de": "elevation",
+						"en": "altitud sobre el nivel del mar",
+						"image": "enb_elevation"
+					},
+					{
+						"de": "city block",
+						"en": "cuadra, manzana",
+						"image": "enb_city_block"
+					},
+					{
+						"de": "plaza",
+						"en": "plaza",
+						"image": "enb_plaza"
+					},
+					{
+						"de": "vantage point",
+						"en": "mirador, punto de observación",
+						"image": "enb_vantage_point"
+					},
+					{
+						"de": "smog",
+						"en": "smog",
+						"image": "enb_smog"
+					},
+					{
+						"de": "air quality",
+						"en": "calidad del aire",
+						"image": "enb_air_quality"
+					}
+				]
+			},
+			{
+				"title": "The offer · la oferta",
+				"items": [
+					{
+						"de": "job offer",
+						"en": "oferta de trabajo",
+						"image": "enb_job_offer"
+					},
+					{
+						"de": "line cook",
+						"en": "cocinero de línea",
+						"image": "koch"
+					},
+					{
+						"de": "head chef",
+						"en": "jefe de cocina, chef",
+						"image": "chef"
+					},
+					{
+						"de": "benefits",
+						"en": "prestaciones",
+						"image": "enb_benefits"
+					},
+					{
+						"de": "start date",
+						"en": "fecha de inicio",
+						"image": "enb_start_date"
+					},
+					{
+						"de": "probation",
+						"en": "período de prueba",
+						"image": "enb_probation"
+					},
+					{
+						"de": "bonus",
+						"en": "bono",
+						"image": "enb_bonus"
+					},
+					{
+						"de": "relocation",
+						"en": "traslado (por trabajo)",
+						"image": "umzug"
+					},
+					{
+						"de": "paid leave",
+						"en": "licencia con goce de sueldo",
+						"image": "enb_paid_leave"
+					},
+					{
+						"de": "negotiation",
+						"en": "negociación",
+						"image": "enb_negotiation"
+					},
+					{
+						"de": "counteroffer",
+						"en": "contraoferta",
+						"image": "enb_counteroffer"
+					},
+					{
+						"de": "terms",
+						"en": "condiciones, términos",
+						"image": "enb_terms"
+					},
+					{
+						"de": "cover letter",
+						"en": "carta de presentación",
+						"image": "enb_cover_letter"
+					},
+					{
+						"de": "pay raise",
+						"en": "aumento de sueldo",
+						"image": "enb_pay_raise"
+					}
+				]
+			},
+			{
+				"title": "What if · y si",
+				"items": [
+					{
+						"de": "alternative",
+						"en": "alternativa",
+						"image": "enb_alternative"
+					},
+					{
+						"de": "hindsight",
+						"en": "visión en retrospectiva",
+						"image": "enb_hindsight"
+					},
+					{
+						"de": "turning point",
+						"en": "momento decisivo",
+						"image": "enb_turning_point"
+					},
+					{
+						"de": "destiny",
+						"en": "destino",
+						"image": "enb_destiny"
+					},
+					{
+						"de": "gamble",
+						"en": "apuesta, riesgo",
+						"image": "enb_gamble"
+					},
+					{
+						"de": "dilemma",
+						"en": "dilema",
+						"image": "enb_dilemma"
+					},
+					{
+						"de": "temptation",
+						"en": "tentación",
+						"image": "enb_temptation"
+					},
+					{
+						"de": "pros and cons",
+						"en": "pros y contras",
+						"image": "enb_pros_and_cons"
+					},
+					{
+						"de": "trade-off",
+						"en": "compensación (ganar algo, perder otra cosa)",
+						"image": "enb_trade_off"
+					},
+					{
+						"de": "downside",
+						"en": "desventaja",
+						"image": "enb_downside"
+					},
+					{
+						"de": "comfort zone",
+						"en": "zona de confort",
+						"image": "enb_comfort_zone"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "If I had taken the job, I would be here now.",
+				"en": "Si hubiera aceptado el trabajo, estaría aquí ahora."
+			},
+			{
+				"de": "If I weren't so careful, I would have said yes.",
+				"en": "Si no fuera tan cuidadoso, habría dicho que sí."
+			},
+			{
+				"de": "If she hadn't left, she wouldn't be happy today.",
+				"en": "Si no se hubiera ido, hoy no sería feliz."
+			},
+			{
+				"de": "If I were braver, I would have asked.",
+				"en": "Si fuera más valiente, habría preguntado."
+			},
+			{
+				"de": "Supposing you said yes, what would you do?",
+				"en": "Suponiendo que dijeras que sí, ¿qué harías?"
+			},
+			{
+				"de": "Hurry up; otherwise you will miss the bus.",
+				"en": "Apúrate; si no, perderás el autobús."
+			},
+			{
+				"de": "Even if it rains, we will go.",
+				"en": "Aunque llueva, iremos."
+			},
+			{
+				"de": "Even though it was late, we kept talking.",
+				"en": "Aunque era tarde, seguimos hablando."
+			},
+			{
+				"de": "But for your help, I would have failed.",
+				"en": "Si no fuera por tu ayuda, habría fracasado."
+			},
+			{
+				"de": "You can borrow my car as long as you drive carefully.",
+				"en": "Puedes usar mi carro siempre que manejes con cuidado."
+			}
+		],
+		"more": "Also on the roof · también en la azotea"
+	},
+	"opener": {
+		"photo": "b2en41_whatif_opener",
+		"caption": "Denver seen from high above, with the Rocky Mountains behind the city.",
+		"questions": [
+			"What can you see behind the city?",
+			"Are the trees green or yellow?",
+			"Which buildings are tall? Which are low?"
+		],
+		"fact": "Denver, en Colorado, está a cerca de una milla (unos 1.600 metros) sobre el nivel del mar, al pie de las Montañas Rocosas. Por eso se la llama «la ciudad de la milla de altura».",
+		"en": {
+			"caption": "Denver vista desde muy arriba, con las Montañas Rocosas detrás de la ciudad.",
+			"questions": [
+				"¿Qué se ve detrás de la ciudad?",
+				"¿Los árboles son verdes o amarillos?",
+				"¿Qué edificios son altos? ¿Cuáles son bajos?"
+			]
+		},
+		"labels": [
+			{
+				"de": "peak",
+				"en": "pico",
+				"x": 46,
+				"y": 33
+			},
+			{
+				"de": "foothills",
+				"en": "estribaciones, colinas",
+				"x": 66,
+				"y": 39
+			},
+			{
+				"de": "chimney",
+				"en": "chimenea alta",
+				"x": 82,
+				"y": 45,
+				"side": "left"
+			},
+			{
+				"de": "parking lot",
+				"en": "estacionamiento",
+				"x": 44,
+				"y": 56
+			},
+			{
+				"de": "brick building",
+				"en": "edificio de ladrillo",
+				"x": 72,
+				"y": 57,
+				"side": "left"
+			},
+			{
+				"de": "high-rise",
+				"en": "edificio alto",
+				"x": 24,
+				"y": 58
+			},
+			{
+				"de": "glass building",
+				"en": "edificio de vidrio",
+				"x": 10,
+				"y": 65
+			},
+			{
+				"de": "roof",
+				"en": "techo",
+				"x": 58,
+				"y": 61
+			},
+			{
+				"de": "column",
+				"en": "columna",
+				"x": 68,
+				"y": 72
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"image": "cpd_baum",
+				"x": 44,
+				"y": 88
+			},
+			{
+				"de": "path",
+				"en": "sendero, camino",
+				"image": "weg",
+				"x": 86,
+				"y": 90,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "The what-if game",
+		"intro": "Ana y Omar suben a una azotea de Denver y juegan al «¿y si…?»: una decisión que no tomaron y cómo sería su vida hoy. De pronto llega Tom con una carta en la mano.",
+		"photos": [
+			{
+				"photo": "b2en41_whatif_read1",
+				"caption": "The Denver skyline and the mountains, seen across a big green park."
+			},
+			{
+				"photo": "b2en41_whatif_read2",
+				"caption": "Downtown Denver with the park and the mountains behind."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Look, Omar! The whole city is below us, and the mountains are behind it."
+			},
+			{
+				"who": "Omar",
+				"de": "Denver is about one mile above sea level. That is why they call it the Mile High City."
+			},
+			{
+				"who": "Ana",
+				"de": "Do you ever play the what-if game, Omar?"
+			},
+			{
+				"who": "Omar",
+				"de": "All the time. If I had accepted a job in Denver three years ago, I would be living here now."
+			},
+			{
+				"who": "Ana",
+				"de": "Why didn't you accept it?"
+			},
+			{
+				"who": "Omar",
+				"de": "I was afraid. If I weren't so careful, I would have said yes at once. And then I wouldn't be in Ms. Grant's class."
+			},
+			{
+				"who": "Ana",
+				"de": "And you wouldn't have met me. That's something."
+			},
+			{
+				"who": "Omar",
+				"de": "True. What's yours?"
+			},
+			{
+				"who": "Ana",
+				"de": "If I hadn't come to the United States, I would be working in a bakery in Bogotá now. And if I were braver, I would have come two years earlier."
+			},
+			{
+				"who": "Omar",
+				"de": "Even if you had come earlier, you would not have met Tom."
+			},
+			{
+				"who": "Ana",
+				"de": "Speaking of Tom, where is he?"
+			},
+			{
+				"who": "Tom",
+				"de": "Here! I have a letter. After my interview this morning, the restaurant gave me a job offer. It's a kitchen here in Denver!"
+			},
+			{
+				"who": "Omar",
+				"de": "Supposing you said yes. What would you do?"
+			},
+			{
+				"who": "Tom",
+				"de": "I would have to move, and I would miss you both. But I would cook in a kitchen with a view of the mountains."
+			},
+			{
+				"who": "Ana",
+				"de": "Take it. Otherwise you will wonder about it for years."
+			},
+			{
+				"who": "Tom",
+				"de": "Ben told me the same. He said, \"If I hadn't left the bus, I wouldn't be making chairs now.\""
+			},
+			{
+				"who": "Omar",
+				"de": "The pay is good, and you can start in April. Even if you hate the snow, it is a chance."
+			},
+			{
+				"who": "Tom",
+				"de": "I can accept as long as they let me talk in the kitchen."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, if you weren't such a talker, you would have asked them that this morning."
+			}
+		],
+		"en": "Ana: ¡Mira, Omar! Toda la ciudad está debajo de nosotros y las montañas están detrás. · Omar: Denver está a cerca de una milla sobre el nivel del mar. Por eso la llaman la Ciudad de la Milla de Altura. · Ana: ¿Alguna vez juegas al «¿y si…?», Omar? · Omar: Todo el tiempo. Si hubiera aceptado un trabajo en Denver hace tres años, ahora viviría aquí. · Ana: ¿Por qué no lo aceptaste? · Omar: Tenía miedo. Si no fuera tan cuidadoso, habría dicho que sí enseguida. Y entonces no estaría en la clase de Ms. Grant. · Ana: Y no me habrías conocido. Eso es algo. · Omar: Cierto. ¿Y el tuyo? · Ana: Si no hubiera venido a Estados Unidos, ahora estaría trabajando en una panadería en Bogotá. Y si fuera más valiente, habría venido dos años antes. · Omar: Aunque hubieras venido antes, no habrías conocido a Tom. · Ana: Hablando de Tom, ¿dónde está? · Tom: ¡Aquí! Tengo una carta. Después de mi entrevista de esta mañana, el restaurante me hizo una oferta de trabajo. ¡Es una cocina aquí en Denver! · Omar: Suponiendo que dijeras que sí, ¿qué harías? · Tom: Tendría que mudarme y los extrañaría a los dos. Pero cocinaría en una cocina con vista a las montañas. · Ana: Acéptalo. Si no, te lo preguntarás durante años. · Tom: Ben me dijo lo mismo. Dijo: «Si no hubiera dejado el autobús, ahora no estaría haciendo sillas». · Omar: El sueldo es bueno y puedes empezar en abril. Aunque odies la nieve, es una oportunidad. · Tom: Puedo aceptar siempre que me dejen hablar en la cocina. · Ana: Tom, si no fueras tan hablador, se lo habrías preguntado esta mañana.",
+		"fact": "Una milla tiene 5.280 pies. Por eso Denver, que está a unos 5.280 pies (cerca de 1.600 metros) sobre el nivel del mar, se llama «Mile High City».",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Denver is about one mile above",
+						"options": [
+							"the mountains",
+							"the river",
+							"sea level"
+						],
+						"answer": "sea level",
+						"after": "."
+					},
+					{
+						"before": "Omar did not accept a job in Denver",
+						"options": [
+							"three years ago",
+							"last week",
+							"ten years ago"
+						],
+						"answer": "three years ago",
+						"after": "."
+					},
+					{
+						"before": "Omar didn't say yes because he was",
+						"options": [
+							"angry",
+							"afraid",
+							"tired"
+						],
+						"answer": "afraid",
+						"after": "."
+					},
+					{
+						"before": "If Ana had stayed in Bogotá, she would be working in a",
+						"options": [
+							"restaurant",
+							"school",
+							"bakery"
+						],
+						"answer": "bakery",
+						"after": "."
+					},
+					{
+						"before": "Tom's letter is a job",
+						"options": [
+							"offer",
+							"bill",
+							"ticket"
+						],
+						"answer": "offer",
+						"after": "."
+					},
+					{
+						"before": "Tom could start the job in",
+						"options": [
+							"December",
+							"April",
+							"June"
+						],
+						"answer": "April",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "From the roof you can see the",
+						"after": "behind the city.",
+						"answer": "mountains"
+					},
+					{
+						"before": "Ana would have come to the United States",
+						"after": "if she were braver.",
+						"answer": "earlier"
+					},
+					{
+						"before": "Tom is a",
+						"after": ", and the job is in a kitchen.",
+						"answer": "cook"
+					},
+					{
+						"before": "Ben said he would not be making",
+						"after": "if he had not left the bus.",
+						"answer": "chairs"
+					},
+					{
+						"before": "Tom wants to be able to",
+						"after": "in the kitchen.",
+						"answer": "talk"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Mixed conditionals",
+			"subheading": "Una decisión del pasado cambia tu vida de hoy; cómo eres hoy explica lo que pasó",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Mix the two halves",
+					"head": [
+						{
+							"text": "la condición"
+						},
+						{
+							"text": "el resultado"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"pasado: had + participio",
+							"hoy: would + verbo",
+							"If I **had taken** the job, I **would be** here now."
+						],
+						[
+							"hoy: pasado simple (were)",
+							"pasado: would have + participio",
+							"If I **were** braver, I **would have said** yes."
+						],
+						[
+							"pasado: had + participio",
+							"hoy: could / might + verbo",
+							"If I had saved, I **could buy** a house now."
+						],
+						[
+							"hoy: pasado simple",
+							"pasado: might have + participio",
+							"If I knew him, I **might have said** hello."
+						]
+					],
+					"note": "Pregúntate dos veces ¿cuándo?: una por la condición y otra por el resultado. Las palabras de tiempo (*now, today* / *last year, yesterday*) te lo dicen."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same words, different meaning",
+					"rows": [
+						{
+							"a": "If I **had studied**, I **would have passed**. (third conditional)",
+							"b": "Si hubiera estudiado, habría aprobado (todo en el pasado)."
+						},
+						{
+							"a": "If I **had studied**, I **would be** a doctor now. (mixed)",
+							"b": "Si hubiera estudiado, ahora sería médico (el pasado cambia hoy)."
+						},
+						{
+							"a": "If I **were** braver, I **would say** it. (second)",
+							"b": "Si fuera más valiente, lo diría (todo hoy)."
+						},
+						{
+							"a": "If I **were** braver, I **would have said** it. (mixed)",
+							"b": "Si fuera más valiente, lo habría dicho (cómo soy explica lo que pasó)."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"if",
+						"condición",
+						"resultado"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "If"
+								},
+								{
+									"de": "I had taken it,"
+								},
+								{
+									"de": "I would be rich now."
+								}
+							],
+							"en": "Si lo hubiera aceptado, ahora sería rico."
+						},
+						{
+							"cells": [
+								{
+									"de": "If"
+								},
+								{
+									"de": "she weren't so shy,"
+								},
+								{
+									"de": "she would have spoken to him."
+								}
+							],
+							"en": "Si no fuera tan tímida, le habría hablado."
+						},
+						{
+							"cells": [
+								{
+									"de": "If"
+								},
+								{
+									"de": "we had left earlier,"
+								},
+								{
+									"de": "we would not be lost now."
+								}
+							],
+							"en": "Si hubiéramos salido antes, ahora no estaríamos perdidos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«If I would have taken it»",
+					"text": "En la conversación de Estados Unidos se oye *If I would have taken it, I would be rich*. Se considera incorrecto, sobre todo por escrito: después de **if** no va *would*. Di **If I had taken it**. Y con *were*: **If I were**, para todas las personas."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If I",
+						"options": [
+							"studied",
+							"had studied",
+							"would study"
+						],
+						"answer": "had studied",
+						"after": "harder at school, I would have a better job now."
+					},
+					{
+						"before": "If she weren't so shy, she",
+						"options": [
+							"would speak",
+							"had spoken",
+							"would have spoken"
+						],
+						"answer": "would have spoken",
+						"after": "to him yesterday."
+					},
+					{
+						"before": "If we had bought the apartment in 2015, we",
+						"options": [
+							"would be",
+							"would have been",
+							"will be"
+						],
+						"answer": "would be",
+						"after": "rich now."
+					},
+					{
+						"before": "If I weren't afraid of flying, I",
+						"options": [
+							"would go",
+							"would have gone",
+							"had gone"
+						],
+						"answer": "would have gone",
+						"after": "to Japan last summer."
+					},
+					{
+						"before": "If Tom had finished college, he",
+						"options": [
+							"would have been",
+							"is",
+							"would be"
+						],
+						"answer": "would be",
+						"after": "a doctor today."
+					},
+					{
+						"before": "If the company hadn't lost that client, we",
+						"options": [
+							"wouldn't be",
+							"wouldn't have been",
+							"won't be"
+						],
+						"answer": "wouldn't be",
+						"after": "so worried these days."
+					}
+				]
+			},
+			"fact": "En el habla de todos los días *If I would have* se oye mucho en Estados Unidos, pero en un texto escrito o en un correo formal conviene *If I had*."
+		},
+		{
+			"heading": "Other ways to say if",
+			"subheading": "Supposing, otherwise, even if, even though, but for, as long as",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Six words, six ideas",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"supposing / suppose",
+							"imagina que…",
+							"**Supposing** you won, what would you do?"
+						],
+						[
+							"otherwise",
+							"si no, de lo contrario",
+							"Hurry up; **otherwise** you will miss the bus."
+						],
+						[
+							"even if",
+							"aunque (no sabes si pasará)",
+							"I'd go **even if** it rained."
+						],
+						[
+							"even though",
+							"aunque (es un hecho)",
+							"I went **even though** it rained."
+						],
+						[
+							"but for",
+							"si no fuera por",
+							"**But for** the traffic, we would have arrived early."
+						],
+						[
+							"as long as",
+							"siempre que",
+							"You can go **as long as** you call me."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Even if or even though?",
+					"rows": [
+						{
+							"a": "I will go **even if** it rains. (it may rain, it may not)",
+							"b": "Iré aunque llueva (no sé si lloverá)."
+						},
+						{
+							"a": "I went **even though** it rained. (it did rain)",
+							"b": "Fui aunque llovía (llovió de verdad)."
+						},
+						{
+							"a": "**Even if** I had the money, I wouldn't buy it. (imagined)",
+							"b": "Aunque tuviera el dinero, no lo compraría."
+						},
+						{
+							"a": "**Even though** I had the money, I didn't buy it. (a fact)",
+							"b": "Aunque tenía el dinero, no lo compré."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«And otherwise» y «but for the help»",
+					"text": "*Otherwise* no se une a la frase anterior con otra palabra: va después de un punto o de un punto y coma, *Study; otherwise you will fail*. Y *but for* va con un **nombre**, no con un verbo: *But for your help, I would have failed*; no *but for you helped*."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Real or imagined?",
+					"text": "Antes de elegir, pregúntate si lo que dices es **un hecho** (*even though*, tiempo real) o **una posibilidad** (*even if*, *supposing*, tiempos de *if*)."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Write it down,",
+						"options": [
+							"otherwise",
+							"supposing",
+							"even if"
+						],
+						"answer": "otherwise",
+						"after": "you will forget it."
+					},
+					{
+						"before": "She went to work",
+						"options": [
+							"even if",
+							"otherwise",
+							"even though"
+						],
+						"answer": "even though",
+						"after": "she had a terrible cold."
+					},
+					{
+						"before": "You can borrow my car",
+						"options": [
+							"but for",
+							"as long as",
+							"otherwise"
+						],
+						"answer": "as long as",
+						"after": "you bring it back by six."
+					},
+					{
+						"before": "I won't change my mind",
+						"options": [
+							"even if",
+							"even though",
+							"otherwise"
+						],
+						"answer": "even if",
+						"after": "you offer me double."
+					},
+					{
+						"before": "But for the storm, we",
+						"options": [
+							"would arrive",
+							"will arrive",
+							"would have arrived"
+						],
+						"answer": "would have arrived",
+						"after": "on time."
+					},
+					{
+						"before": "",
+						"options": [
+							"Otherwise",
+							"Supposing",
+							"But for"
+						],
+						"answer": "Supposing",
+						"after": "you had a million dollars, what would you buy?"
+					}
+				]
+			},
+			"fact": "En español «aunque» sirve para los dos casos. En inglés hay que elegir: *even if* para una posibilidad y *even though* para un hecho."
+		}
+	],
+	"document": {
+		"photo": "b2en41_whatif_doc",
+		"caption": "A job offer letter",
+		"intro": "La carta que el restaurante le dio a Tom después de su entrevista. Una carta de oferta de trabajo dice el puesto, cuándo empieza, el horario, el pago y hasta cuándo hay que contestar. El restaurante, la jefa de cocina y la dirección son inventados.",
+		"fact": "En Estados Unidos una oferta formal suele darte unos días para contestar. Es normal pedir más tiempo o hablar del sueldo antes de firmar.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the offer",
+				"instruction": "Lee la carta y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The restaurant is called Larkspur",
+						"after": ".",
+						"answer": "Kitchen"
+					},
+					{
+						"before": "The letter is for Mr. Tom",
+						"after": ".",
+						"answer": "Brooks"
+					},
+					{
+						"before": "The position is line",
+						"after": ".",
+						"answer": "cook"
+					},
+					{
+						"before": "The pay is $21 per",
+						"after": ".",
+						"answer": "hour"
+					},
+					{
+						"before": "Tom has to answer by March",
+						"after": ".",
+						"answer": "21"
+					}
+				]
+			},
+			{
+				"title": "What does the letter say?",
+				"instruction": "Rodea lo que dice la carta.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The job starts on",
+						"options": [
+							"April 15",
+							"April 4",
+							"March 7"
+						],
+						"answer": "April 15",
+						"after": "."
+					},
+					{
+						"before": "Tom would work",
+						"options": [
+							"Monday to Friday",
+							"only on Sunday",
+							"Tuesday to Saturday"
+						],
+						"answer": "Tuesday to Saturday",
+						"after": "."
+					},
+					{
+						"before": "He would work from",
+						"options": [
+							"8 a.m. to 4 p.m.",
+							"2 p.m. to 10 p.m.",
+							"10 a.m. to 2 p.m."
+						],
+						"answer": "2 p.m. to 10 p.m.",
+						"after": "."
+					},
+					{
+						"before": "Paid vacation starts",
+						"options": [
+							"on the first day",
+							"after 60 days",
+							"after one year"
+						],
+						"answer": "after 60 days",
+						"after": "."
+					},
+					{
+						"before": "If Tom accepts, he must",
+						"options": [
+							"pay a fee",
+							"call the chef",
+							"sign the contract"
+						],
+						"answer": "sign the contract",
+						"after": "."
+					},
+					{
+						"before": "The head chef is",
+						"options": [
+							"Maria Delgado",
+							"Tom Brooks",
+							"Linda Ortiz"
+						],
+						"answer": "Maria Delgado",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which mix?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "If I had taken that job, I",
+					"options": [
+						"would have lived",
+						"would be living",
+						"had lived"
+					],
+					"answer": "would be living",
+					"after": "in Denver now."
+				},
+				{
+					"before": "If she weren't so shy, she",
+					"options": [
+						"would have spoken",
+						"would speak",
+						"had spoken"
+					],
+					"answer": "would have spoken",
+					"after": "to him last night."
+				},
+				{
+					"before": "If he had saved money, he",
+					"options": [
+						"could have bought",
+						"had bought",
+						"could buy"
+					],
+					"answer": "could buy",
+					"after": "a house today."
+				},
+				{
+					"before": "If I knew how to cook, I",
+					"options": [
+						"wouldn't eat",
+						"wouldn't have eaten",
+						"hadn't eaten"
+					],
+					"answer": "wouldn't have eaten",
+					"after": "that terrible takeout last night."
+				},
+				{
+					"before": "If my parents hadn't moved here, I",
+					"options": [
+						"wouldn't have been",
+						"won't be",
+						"wouldn't be"
+					],
+					"answer": "wouldn't be",
+					"after": "a doctor today."
+				},
+				{
+					"before": "If you were more careful, you",
+					"options": [
+						"wouldn't have broken",
+						"wouldn't break",
+						"hadn't broken"
+					],
+					"answer": "wouldn't have broken",
+					"after": "the glass this morning."
+				},
+				{
+					"before": "We wouldn't be lost now if you",
+					"options": [
+						"brought",
+						"had brought",
+						"would bring"
+					],
+					"answer": "had brought",
+					"after": "the map."
+				},
+				{
+					"before": "If the bridge had been finished on time, the town",
+					"options": [
+						"wouldn't have been",
+						"hadn't been",
+						"wouldn't be"
+					],
+					"answer": "wouldn't be",
+					"after": "so empty today."
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la forma correcta del verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "If I",
+					"after": "the job, I would be in Denver now. (accept)",
+					"answer": "had accepted"
+				},
+				{
+					"before": "If Omar",
+					"after": "less careful, he would have said yes at once. (be)",
+					"answer": "were"
+				},
+				{
+					"before": "If Ana hadn't come here, she",
+					"after": "a baker now. (be)",
+					"answer": "would be"
+				},
+				{
+					"before": "If Tom",
+					"after": "such a talker, he would have asked that question. (not be)",
+					"answer": "weren't"
+				},
+				{
+					"before": "If I had listened to you, I",
+					"after": "the answer now. (know)",
+					"answer": "would know"
+				},
+				{
+					"before": "If she",
+					"after": "music, she would be a singer today. (study)",
+					"answer": "had studied"
+				},
+				{
+					"before": "If it",
+					"after": "warmer, we would have gone to the lake yesterday. (be)",
+					"answer": "were"
+				},
+				{
+					"before": "If he hadn't missed the bus, he",
+					"after": "late today. (not be)",
+					"answer": "wouldn't be"
+				}
+			]
+		},
+		{
+			"title": "Two halves",
+			"instruction": "Une cada condición con su resultado.",
+			"kind": "match",
+			"left": [
+				"If I had learned English as a child,",
+				"If I were more organized,",
+				"If you had told me the truth,",
+				"If he were stronger,",
+				"If we had left at six,",
+				"If she were not so stubborn,"
+			],
+			"right": [
+				"he would have moved the table himself.",
+				"I would speak it perfectly now.",
+				"she would have accepted our help.",
+				"I would not have missed the deadline.",
+				"we would be at the lake by now.",
+				"I would be a lot happier today."
+			],
+			"answers": [
+				1,
+				3,
+				5,
+				0,
+				4,
+				2
+			]
+		},
+		{
+			"title": "The what-if game",
+			"instruction": "Escucha la grabación de Elena y Jonah (no son Ana, Omar y Tom; es otra conversación). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If Jonah had taken the job, he would live by the ___.",
+					"answer": "ocean"
+				},
+				{
+					"prompt": "He made a list of pros and cons for three ___.",
+					"answer": "weeks"
+				},
+				{
+					"prompt": "Elena stopped playing the ___ as a teenager.",
+					"answer": "piano"
+				},
+				{
+					"prompt": "She went into ___ and met Dan.",
+					"answer": "marketing"
+				},
+				{
+					"prompt": "She met Dan at her first ___ job.",
+					"answer": "office"
+				},
+				{
+					"prompt": "Jonah got a ___ because of his neighbors.",
+					"answer": "dog"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Which word for if?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"Supposing",
+						"Otherwise",
+						"Even though"
+					],
+					"answer": "Supposing",
+					"after": "you could live anywhere, where would you go?"
+				},
+				{
+					"before": "Keep the receipt;",
+					"options": [
+						"even if",
+						"otherwise",
+						"supposing"
+					],
+					"answer": "otherwise",
+					"after": "they will not give you a refund."
+				},
+				{
+					"before": "She went to work",
+					"options": [
+						"even if",
+						"but for",
+						"even though"
+					],
+					"answer": "even though",
+					"after": "she was sick."
+				},
+				{
+					"before": "I will go",
+					"options": [
+						"even if",
+						"even though",
+						"otherwise"
+					],
+					"answer": "even if",
+					"after": "it rains tomorrow."
+				},
+				{
+					"before": "",
+					"options": [
+						"Supposing",
+						"But for",
+						"As long as"
+					],
+					"answer": "But for",
+					"after": "the lawyer, he would have gone to prison."
+				},
+				{
+					"before": "You can stay",
+					"options": [
+						"as long as",
+						"but for",
+						"even though"
+					],
+					"answer": "as long as",
+					"after": "you are quiet."
+				},
+				{
+					"before": "He passed the exam",
+					"options": [
+						"otherwise",
+						"even if",
+						"even though"
+					],
+					"answer": "even though",
+					"after": "he had hardly studied."
+				},
+				{
+					"before": "We must leave now;",
+					"options": [
+						"but for",
+						"otherwise",
+						"supposing"
+					],
+					"answer": "otherwise",
+					"after": "we will miss the train."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta (supposing, otherwise, even if, even though, but for o as long as).",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Imagina que ganaras la lotería. → ___ you won the lottery, what would you do?",
+					"answer": "Supposing"
+				},
+				{
+					"prompt": "Estudia; si no, reprobarás. → Study; ___ you will fail.",
+					"answer": "otherwise"
+				},
+				{
+					"prompt": "Iré aunque llueva. → I will go ___ it rains.",
+					"answer": "even if"
+				},
+				{
+					"prompt": "Aunque estaba cansado, siguió. → ___ he was tired, he kept going.",
+					"answer": "Even though"
+				},
+				{
+					"prompt": "Si no fuera por ti, estaría perdido. → ___ you, I would be lost.",
+					"answer": "But for"
+				},
+				{
+					"prompt": "Puedes ir siempre que llames. → You can go ___ you call me.",
+					"answer": "as long as"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Then and now",
+			"instruction": "Escribe la segunda parte de cada frase con la forma correcta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I didn't take the job, and now I am a waiter. → If I had taken the job, I ___ a waiter now.",
+					"answer": "wouldn't be"
+				},
+				{
+					"prompt": "I am very shy, so I did not speak. → If I weren't so shy, I ___ spoken.",
+					"answer": "would have"
+				},
+				{
+					"prompt": "You did not tell me, and now I am confused. → If you had told me, I ___ confused now.",
+					"answer": "wouldn't be"
+				},
+				{
+					"prompt": "He is not careful, so he broke it. → If he were careful, he ___ broken it.",
+					"answer": "wouldn't have"
+				},
+				{
+					"prompt": "We left late, and now we are tired. → If we had left early, we ___ tired now.",
+					"answer": "wouldn't be"
+				},
+				{
+					"prompt": "She is lazy, so she failed the exam. → If she weren't lazy, she ___ failed the exam.",
+					"answer": "wouldn't have"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Deciding · decidir",
+				"items": [
+					{
+						"de": "turn down",
+						"en": "rechazar",
+						"eg": "She *turned down* the offer."
+					},
+					{
+						"de": "think over",
+						"en": "pensar bien",
+						"eg": "Take a day to *think* it *over*."
+					},
+					{
+						"de": "sleep on it",
+						"en": "consultarlo con la almohada",
+						"eg": "Don't answer now. *Sleep on it*."
+					},
+					{
+						"de": "jump at",
+						"en": "aceptar sin dudar",
+						"eg": "He *jumped at* the chance."
+					},
+					{
+						"de": "back out",
+						"en": "echarse atrás",
+						"eg": "Please don't *back out* now."
+					},
+					{
+						"de": "mull over",
+						"en": "darle vueltas a algo",
+						"eg": "She *mulled over* the offer all weekend."
+					},
+					{
+						"de": "relocate",
+						"en": "trasladarse",
+						"eg": "The company asked him to *relocate* to Denver."
+					}
+				]
+			},
+			{
+				"title": "How people feel · cómo se sienten",
+				"items": [
+					{
+						"de": "uncertain",
+						"en": "inseguro, indeciso",
+						"eg": "He felt *uncertain* about moving."
+					},
+					{
+						"de": "torn",
+						"en": "dividido (entre dos cosas)",
+						"eg": "Tom is *torn* between the job and his friends."
+					},
+					{
+						"de": "overwhelmed",
+						"en": "abrumado",
+						"eg": "She felt *overwhelmed* by so many choices."
+					},
+					{
+						"de": "reluctant",
+						"en": "reacio",
+						"eg": "He was *reluctant* to leave his friends."
+					},
+					{
+						"de": "wistful",
+						"en": "nostálgico",
+						"eg": "She gave a *wistful* smile at the old piano."
+					},
+					{
+						"de": "hopeful",
+						"en": "esperanzado",
+						"eg": "I am *hopeful* about the new year."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "in the end",
+						"en": "al final",
+						"eg": "*In the end*, he said yes."
+					},
+					{
+						"de": "either way",
+						"en": "de cualquier manera",
+						"eg": "*Either way*, you will learn something."
+					},
+					{
+						"de": "after all",
+						"en": "después de todo",
+						"eg": "She came *after all*."
+					},
+					{
+						"de": "as it turns out",
+						"en": "resulta que",
+						"eg": "*As it turns out*, the job was perfect."
+					},
+					{
+						"de": "at any rate",
+						"en": "en todo caso",
+						"eg": "*At any rate*, it was a good day."
+					},
+					{
+						"de": "enclosed",
+						"en": "adjunto",
+						"eg": "Please sign the *enclosed* contract."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: turned down · torn · overwhelmed · hopeful · either way · as it turns out.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "She did not want the job, so she",
+					"after": "the offer.",
+					"answer": "turned down"
+				},
+				{
+					"before": "Tom likes the job, but he loves his friends. He is",
+					"after": "between the two.",
+					"answer": "torn"
+				},
+				{
+					"before": "There were too many choices, and she felt",
+					"after": ".",
+					"answer": "overwhelmed"
+				},
+				{
+					"before": "I think I will get the job, and I am",
+					"after": ".",
+					"answer": "hopeful"
+				},
+				{
+					"before": "Take the job or stay home:",
+					"after": ", you will learn something.",
+					"answer": "Either way"
+				},
+				{
+					"before": "I was afraid of the new job.",
+					"after": ", I loved it.",
+					"answer": "As it turns out"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 y 2.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "When Ben quit, he ___ the bus for eleven years. (drive)",
+					"answer": "had been driving"
+				},
+				{
+					"prompt": "Her eyes were red. She ___. (cry)",
+					"answer": "had been crying"
+				},
+				{
+					"prompt": "I ___ call you, but I forgot. (plan not done)",
+					"answer": "was going to"
+				},
+				{
+					"prompt": "The train was ___ to leave, so we ran.",
+					"answer": "about"
+				},
+				{
+					"prompt": "She knew he ___ help her.",
+					"answer": "would"
+				},
+				{
+					"prompt": "I can't ___ up with this noise.",
+					"answer": "put"
+				},
+				{
+					"prompt": "Their plan to open a café ___ through. (fell / took)",
+					"answer": "fell"
+				},
+				{
+					"prompt": "Please ___ attention to the teacher. (pay / do)",
+					"answer": "pay"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My what-if",
+			"intro": "Lee el «¿y si…?» de Ana y escribe cinco frases sobre una decisión tuya del pasado, con un condicional mixto. Para una pequeña reflexión: primero la decisión, después lo que habría cambiado, al final lo que piensas hoy.",
+			"model": {
+				"by": "Ana, about her what-if",
+				"de": "If I hadn't come to the United States, I would be working in a bakery now.\nIf I were braver, I would have come two years earlier.\nBut if I had come earlier, I would not have met Omar.\nEven so, I have no regrets.\nEvery what-if has a price.",
+				"en": "Si no hubiera venido a Estados Unidos, ahora estaría trabajando en una panadería. Si fuera más valiente, habría venido dos años antes. Pero si hubiera venido antes, no habría conocido a Omar. Aun así, no me arrepiento. Cada «¿y si…?» tiene su precio."
+			},
+			"task": {
+				"title": "My what-if",
+				"instruction": "Cinco frases sobre una decisión tuya.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "If I had"
+					},
+					{
+						"before": "If I were"
+					},
+					{
+						"before": "But if I had"
+					},
+					{
+						"before": "Even so,"
+					},
+					{
+						"before": "In the end,"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "If I had studied medicine, I would be a doctor now. If I were more patient, I would have finished. But if I had stayed, I would not have met my friends. Even so, I am happy. In the end, I would choose the same."
+			},
+			"checklist": [
+				"condición del pasado: *had* + participio; resultado de hoy: *would* + verbo base",
+				"condición de cómo eres: *were*; resultado del pasado: *would have* + participio",
+				"nunca *would* después de *if*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir cómo sería mi vida hoy si hubiera decidido otra cosa: If I had accepted, I would be living there now",
+		"Puedo explicar lo que pasó por cómo soy: If I weren't so careful, I would have said yes",
+		"Puedo usar supposing, otherwise, even if, even though y but for",
+		"Puedo leer una carta de oferta de trabajo y entender el puesto, el horario y la fecha límite"
+	]
+}

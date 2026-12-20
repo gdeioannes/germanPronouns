@@ -581,7 +581,7 @@ Started or finished exercises, Continue / Practise / Review cards and the "All e
 | 41 | Suchbild: Der Antiquitätenladen | suchbild | Wortschatz |
 | 42 | Suchbild: Der Hafen | suchbild | Wortschatz |
 
-## Curso de inglés A1–B1 (`en_cert_a1`)
+## Curso de inglés A1–B2 (`en_cert_a1`)
 
 ### A1.1
 
@@ -877,3 +877,94 @@ Started or finished exercises, Continue / Practise / Review cards and the "All e
 | 42 | Escritura: Un texto de opinión | writing | Contrast: despite, although, whereas, however · Purpose and result: in order to, so as not to, therefore · Preposition + -ing: interested in learning, before leaving · Giving opinions: in my opinion, I see your point, agree with · The environment: recycle, waste, reusable, renewable, endangered · Technology: charger, password, update, download, back up, the cloud |
 | 43 | Escritura: Una carta formal | writing | Reporting verbs: tell, ask, suggest, offer · Passive in all tenses · Purpose and result: in order to, so as not to, therefore · Giving opinions: in my opinion, I see your point, agree with · Technology: charger, password, update, download, back up, the cloud |
 | 44 | Vocabulario | vocabulary | — |
+
+### B2.1
+
+| # | Exercise | Type | Needs first |
+|---|---|---|---|
+| 1 | Past perfect continuous | fillBlank | — |
+| 2 | The future seen from the past | fillBlank | — |
+| 3 | Escucha: Why Priya left the bank | listening | Past perfect continuous · The future seen from the past |
+| 4 | Lectura: The Pony Express | reading | Past perfect continuous · The future seen from the past |
+| 5 | Mixed conditionals | fillBlank | — |
+| 6 | Other ways to say if | fillBlank | — |
+| 7 | Escucha: The what-if game | listening | Mixed conditionals |
+| 8 | It's time, would rather, as if | fillBlank | — |
+| 9 | Lectura: The river that flows backward | reading | It's time, would rather, as if |
+| 10 | Needn't have, was supposed to, should have | fillBlank | — |
+| 11 | Likelihood: bound to, likely to, no way | fillBlank | — |
+| 12 | Escucha: Should we move? | listening | Needn't have, was supposed to, should have · Likelihood: bound to, likely to, no way |
+| 13 | It is said that… / He is said to… | fillBlank | — |
+| 14 | Lectura: The city that raised its streets | reading | Past perfect continuous · It is said that… / He is said to… |
+| 15 | Participle clauses | fillBlank | — |
+| 16 | Perfect forms: seem to have, regret having | fillBlank | — |
+| 17 | Dictado: Decisiones y cambios | dictation | Past perfect continuous · The future seen from the past · Mixed conditionals · Other ways to say if · It's time, would rather, as if · Needn't have, was supposed to, should have · Likelihood: bound to, likely to, no way · It is said that… / He is said to… · Participle clauses · Perfect forms: seem to have, regret having |
+| 18 | Pronunciación: Acento de contraste y formas débiles | speakRepeat | Past perfect continuous · The future seen from the past · Mixed conditionals · It's time, would rather, as if · Needn't have, was supposed to, should have · Likelihood: bound to, likely to, no way |
+| 19 | Conversación: Una decisión que cambió tu vida | speaking | Past perfect continuous · The future seen from the past · Mixed conditionals · It's time, would rather, as if · Likelihood: bound to, likely to, no way · Perfect forms: seem to have, regret having |
+| 20 | Escritura: Un ensayo de opinión | writing | Mixed conditionals · Other ways to say if · Likelihood: bound to, likely to, no way · It is said that… / He is said to… · Participle clauses |
+| 21 | Money and the bank | fillBlank | — |
+| 22 | Health and the body | fillBlank | — |
+| 23 | Lectura: Hetty Green, the richest woman who lived like she was poor | reading | It is said that… / He is said to… · Participle clauses · Perfect forms: seem to have, regret having · Money and the bank |
+| 24 | Escucha: Two roommates make a budget | listening | It's time, would rather, as if · Money and the bank |
+| 25 | Lectura: 1816, the year without a summer | reading | It is said that… / He is said to… · Participle clauses |
+| 26 | Life in the city | fillBlank | — |
+| 27 | Busca en la imagen: El hotel | suchbild | Life in the city |
+| 28 | Busca en la imagen: La obra | suchbild | Life in the city |
+| 29 | Escucha: A call to the doctor's office | listening | Money and the bank · Health and the body · Life in the city |
+| 30 | Phrasal verbs IV | fillBlank | — |
+| 31 | Everyday idioms | fillBlank | — |
+| 32 | Common word partnerships | fillBlank | — |
+| 33 | Lectura: The invention behind every windshield | reading | Perfect forms: seem to have, regret having · Money and the bank · Life in the city |
+| 34 | Escucha: A pitch at a small-business contest | listening | Likelihood: bound to, likely to, no way · Money and the bank · Life in the city · Common word partnerships |
+| 35 | Lectura: The Dust Bowl | reading | Participle clauses · Perfect forms: seem to have, regret having · Money and the bank · Life in the city |
+| 36 | Texto con huecos: The day I changed my mind | reading | Past perfect continuous · The future seen from the past · Mixed conditionals · It's time, would rather, as if · Needn't have, was supposed to, should have · Participle clauses · Perfect forms: seem to have, regret having · Money and the bank · Health and the body · Phrasal verbs IV · Everyday idioms · Common word partnerships |
+| 37 | Escucha: A radio call-in show about the cost of living | listening | It's time, would rather, as if · Likelihood: bound to, likely to, no way · Money and the bank · Life in the city · Everyday idioms |
+| 38 | Dictado: Dinero y salud | dictation | It's time, would rather, as if · Participle clauses · Money and the bank · Health and the body · Life in the city · Phrasal verbs IV · Everyday idioms · Common word partnerships |
+| 39 | Conversación: ¿Ciudad o pueblo? | speaking | Mixed conditionals · It's time, would rather, as if · Likelihood: bound to, likely to, no way · Money and the bank · Life in the city · Common word partnerships |
+| 40 | Escritura: Un correo formal de queja | writing | Past perfect continuous · Needn't have, was supposed to, should have · Money and the bank · Life in the city · Common word partnerships |
+| 41 | Escritura: Una reseña | writing | Likelihood: bound to, likely to, no way · It is said that… / He is said to… · Participle clauses · Life in the city · Common word partnerships |
+| 42 | Vocabulario | vocabulary | Life in the city |
+
+### B2.2
+
+| # | Exercise | Type | Needs first |
+|---|---|---|---|
+| 1 | Cleft sentences | fillBlank | — |
+| 2 | Inversion for emphasis | fillBlank | — |
+| 3 | Escucha: The weekend the freezer failed | listening | Cleft sentences · Inversion for emphasis |
+| 4 | Lectura: Galloping Gertie | reading | Cleft sentences · Inversion for emphasis |
+| 5 | Emphasis: do, the very, at all | fillBlank | — |
+| 6 | Whom, whose, in which, whatever | fillBlank | — |
+| 7 | Busca en la imagen: El laboratorio | suchbild | — |
+| 8 | Science and discovery | fillBlank | — |
+| 9 | Lectura: The Great Moon Hoax | reading | — |
+| 10 | Reporting verbs: accuse, deny, admit, warn | fillBlank | — |
+| 11 | Hedging: tend to, it seems, arguably | fillBlank | — |
+| 12 | Escucha: Check it before you publish it | listening | Reporting verbs: accuse, deny, admit, warn · Hedging: tend to, it seems, arguably |
+| 13 | The media: headline, source, bias | fillBlank | — |
+| 14 | Lectura: Why Americans write color | reading | Hedging: tend to, it seems, arguably |
+| 15 | American and British English | fillBlank | — |
+| 16 | Dictado: Ciencia y noticias | dictation | Cleft sentences · Inversion for emphasis · Emphasis: do, the very, at all · Whom, whose, in which, whatever · Science and discovery · Reporting verbs: accuse, deny, admit, warn · Hedging: tend to, it seems, arguably · The media: headline, source, bias · American and British English |
+| 17 | Pronunciación: El ritmo de las frases enfáticas | speakRepeat | Cleft sentences · Inversion for emphasis · Emphasis: do, the very, at all · Hedging: tend to, it seems, arguably |
+| 18 | Conversación: ¿Cómo sabes que una noticia es verdad? | speaking | Emphasis: do, the very, at all · Reporting verbs: accuse, deny, admit, warn · Hedging: tend to, it seems, arguably · The media: headline, source, bias |
+| 19 | Escritura: Un informe breve | writing | Cleft sentences · Science and discovery · Reporting verbs: accuse, deny, admit, warn · Hedging: tend to, it seems, arguably · The media: headline, source, bias |
+| 20 | Formal connectors | fillBlank | — |
+| 21 | Whole, each, every, none, neither | fillBlank | — |
+| 22 | Lectura: The man who wrote to the Supreme Court in pencil | reading | Formal connectors |
+| 23 | The law | fillBlank | — |
+| 24 | Escucha: After jury duty | listening | Formal connectors · Whole, each, every, none, neither · The law |
+| 25 | Busca en la imagen: Una casa que ahorra energía | suchbild | American and British English · The law |
+| 26 | Noun phrases and compound nouns | fillBlank | — |
+| 27 | Word formation: over-, mis-, -ize, -ship | fillBlank | — |
+| 28 | Lectura: Wolves back in Yellowstone | reading | Science and discovery · Hedging: tend to, it seems, arguably · Formal connectors · The law |
+| 29 | Escucha: A library debate: should gas leaf blowers be banned? | listening | Hedging: tend to, it seems, arguably · Formal connectors · Whole, each, every, none, neither · The law |
+| 30 | Formal and informal | fillBlank | The law |
+| 31 | Lectura: Mono Lake: a lake that Los Angeles drank | reading | Science and discovery · Formal connectors · The law · Formal and informal |
+| 32 | Escucha: A job interview for a research assistant | listening | Cleft sentences · Science and discovery · The law · Formal and informal |
+| 33 | Lectura: Galveston: the city that raised itself | reading | Science and discovery · Formal connectors · The law · Noun phrases and compound nouns · Formal and informal |
+| 34 | Texto con huecos: Teach students to read the news | reading | The media: headline, source, bias · Formal connectors · Whole, each, every, none, neither · The law · Noun phrases and compound nouns · Word formation: over-, mis-, -ize, -ship · Formal and informal |
+| 35 | Dictado: Debates y argumentos | dictation | Hedging: tend to, it seems, arguably · The media: headline, source, bias · Formal connectors · Whole, each, every, none, neither · The law · Formal and informal |
+| 36 | Conversación: Un debate largo | speaking | Reporting verbs: accuse, deny, admit, warn · Hedging: tend to, it seems, arguably · Formal connectors · Whole, each, every, none, neither · The law · Formal and informal |
+| 37 | Escritura: Un ensayo argumentativo | writing | Hedging: tend to, it seems, arguably · Formal connectors · Whole, each, every, none, neither · The law · Noun phrases and compound nouns · Formal and informal |
+| 38 | Escritura: Una carta formal a una autoridad | writing | Formal connectors · The law · Noun phrases and compound nouns · Word formation: over-, mis-, -ize, -ship · Formal and informal |
+| 39 | Vocabulario | vocabulary | The law · Formal and informal |

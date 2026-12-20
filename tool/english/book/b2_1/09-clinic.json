@@ -1,0 +1,1674 @@
+{
+	"id": "clinic",
+	"long": true,
+	"n": 9,
+	"title": "I shouldn't have waited",
+	"subtitle": "Should have, needn't have, be likely to; la salud: síntomas, receta, seguro",
+	"world": "A clinic in Rochester, Minnesota",
+	"accent": "terracotta",
+	"quiz": "en_b2_1_health",
+	"listenQuiz": "en_b2_1_listen_doctor",
+	"speakQuiz": "en_b2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Clinic, symptoms, insurance",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_health",
+				"for": "At the doctor's",
+				"note": "Frases cortas con las palabras de la salud: elige la que falta."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_health",
+				"for": "I have a cold · prescription · appointment",
+				"note": "Elige la palabra correcta: síntomas, receta, cita, seguro."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_modals_past",
+				"for": "should have · needn't have · didn't need to",
+				"note": "Repaso de los verbos modales en el pasado."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_modals_likelihood",
+				"for": "bound to · likely to · unlikely to",
+				"note": "Qué tan probable es algo: be bound, likely o unlikely to."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_modals_past",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con should have y needn't have."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_doctor",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha una llamada a una clínica para pedir una cita."
+			},
+			{
+				"quiz": "en_b2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta con tu propia IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una clínica, de los síntomas y del seguro médico. Los dibujos te ayudan con los objetos; las demás palabras las ves en la foto de la página anterior.",
+		"groups": [
+			{
+				"title": "At the clinic · en la clínica",
+				"items": [
+					{
+						"de": "syringe",
+						"en": "jeringa",
+						"image": "spritze"
+					},
+					{
+						"de": "blood pressure monitor",
+						"en": "tensiómetro",
+						"image": "blutdruckmessgeraet"
+					},
+					{
+						"de": "hospital bed",
+						"en": "cama de hospital",
+						"image": "krankenbett"
+					},
+					{
+						"de": "ambulance",
+						"en": "ambulancia",
+						"image": "enb_emergency"
+					},
+					{
+						"de": "medicine cabinet",
+						"en": "botiquín (mueble del baño)",
+						"image": "medizinschrank"
+					},
+					{
+						"de": "adhesive bandage",
+						"en": "curita, bandita adhesiva",
+						"image": "cpd_pflaster"
+					},
+					{
+						"de": "x-ray",
+						"en": "radiografía",
+						"image": "roentgenbild"
+					},
+					{
+						"de": "check-up",
+						"en": "chequeo",
+						"image": "enb_check_up"
+					},
+					{
+						"de": "doctor's office",
+						"en": "consultorio",
+						"image": "enb_doctor_s_office"
+					},
+					{
+						"de": "dropper bottle",
+						"en": "frasco con gotero",
+						"image": "tropfflasche"
+					}
+				]
+			},
+			{
+				"title": "Symptoms and treatment · síntomas y tratamiento",
+				"items": [
+					{
+						"de": "runny nose",
+						"en": "nariz que moquea",
+						"image": "schnupfen"
+					},
+					{
+						"de": "medication",
+						"en": "medicamento",
+						"image": "cpd_medikament"
+					},
+					{
+						"de": "swelling",
+						"en": "hinchazón",
+						"image": "enb_swelling"
+					},
+					{
+						"de": "bruise",
+						"en": "moretón",
+						"image": "enb_bruise"
+					},
+					{
+						"de": "fracture",
+						"en": "fractura",
+						"image": "enb_fracture"
+					},
+					{
+						"de": "painkiller",
+						"en": "analgésico",
+						"image": "enb_painkiller"
+					},
+					{
+						"de": "antibiotic",
+						"en": "antibiótico",
+						"image": "enb_antibiotic"
+					},
+					{
+						"de": "sling",
+						"en": "cabestrillo",
+						"image": "enb_sling"
+					},
+					{
+						"de": "splint",
+						"en": "férula",
+						"image": "enb_splint"
+					},
+					{
+						"de": "hot water bottle",
+						"en": "bolsa de agua caliente",
+						"image": "waermflasche"
+					}
+				]
+			},
+			{
+				"title": "Insurance and visits · seguro y visitas",
+				"items": [
+					{
+						"de": "insurance card",
+						"en": "tarjeta del seguro",
+						"image": "enb_insurance_card"
+					},
+					{
+						"de": "coverage",
+						"en": "cobertura",
+						"image": "enb_coverage"
+					},
+					{
+						"de": "deductible",
+						"en": "deducible",
+						"image": "enb_deductible"
+					},
+					{
+						"de": "co-pay",
+						"en": "copago",
+						"image": "enb_co_pay"
+					},
+					{
+						"de": "referral",
+						"en": "remisión, derivación",
+						"image": "enb_referral"
+					},
+					{
+						"de": "diagnosis",
+						"en": "diagnóstico",
+						"image": "enb_diagnosis"
+					},
+					{
+						"de": "specialist",
+						"en": "especialista",
+						"image": "enb_specialist"
+					},
+					{
+						"de": "side effect",
+						"en": "efecto secundario",
+						"image": "enb_side_effect"
+					},
+					{
+						"de": "follow-up",
+						"en": "cita de control",
+						"image": "enb_follow_up"
+					},
+					{
+						"de": "surgery",
+						"en": "cirugía",
+						"image": "enb_surgery"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I should have gone sooner.",
+				"en": "Debí haber ido antes."
+			},
+			{
+				"de": "You shouldn't have waited so long.",
+				"en": "No debiste haber esperado tanto."
+			},
+			{
+				"de": "He needn't have worried.",
+				"en": "No hacía falta que se preocupara (y se preocupó)."
+			},
+			{
+				"de": "We didn't need to wait.",
+				"en": "No necesitábamos esperar."
+			},
+			{
+				"de": "I was supposed to rest.",
+				"en": "Se suponía que yo debía descansar."
+			},
+			{
+				"de": "It is likely to heal in a week.",
+				"en": "Es probable que sane en una semana."
+			},
+			{
+				"de": "You are bound to feel better.",
+				"en": "Seguro que te sentirás mejor."
+			},
+			{
+				"de": "He is unlikely to stay in bed.",
+				"en": "Es poco probable que se quede en cama."
+			},
+			{
+				"de": "The doctor examined his ankle.",
+				"en": "El médico examinó su tobillo."
+			},
+			{
+				"de": "She prescribed a painkiller.",
+				"en": "Le recetó un analgésico."
+			},
+			{
+				"de": "It hurts when I stand.",
+				"en": "Me duele cuando me paro."
+			},
+			{
+				"de": "My foot is swollen.",
+				"en": "Tengo el pie hinchado."
+			}
+		],
+		"more": "Also in the picture · también en la foto"
+	},
+	"opener": {
+		"photo": "b2en41_clinic_opener",
+		"caption": "A winter view of Rochester, Minnesota: hospital buildings, parking garages, a small chapel and a snowy park.",
+		"questions": [
+			"Why do you think so many buildings in this city look like hospitals?",
+			"Would you travel to another city for a medical visit? Why or why not?",
+			"What can you see that tells you it is winter?"
+		],
+		"fact": "Rochester es una ciudad pequeña de Minnesota, famosa por su atención médica: llegan pacientes de todo el mundo. En invierno hace mucho frío, por eso muchos edificios están unidos por pasillos cerrados.",
+		"en": {
+			"caption": "Una vista invernal de Rochester, Minnesota: edificios de hospital, estacionamientos, una capilla pequeña y un parque con nieve.",
+			"questions": [
+				"¿Por qué crees que tantos edificios de esta ciudad parecen hospitales?",
+				"¿Viajarías a otra ciudad para una consulta médica? ¿Por qué sí o por qué no?",
+				"¿Qué ves que te dice que es invierno?"
+			]
+		},
+		"labels": [
+			{
+				"de": "stairwell",
+				"en": "caja de escaleras",
+				"x": 12,
+				"y": 52
+			},
+			{
+				"de": "parking ramp",
+				"en": "edificio de estacionamiento",
+				"x": 72,
+				"y": 35,
+				"side": "left"
+			},
+			{
+				"de": "steeple",
+				"en": "campanario, torre",
+				"x": 48,
+				"y": 48
+			},
+			{
+				"de": "chapel",
+				"en": "capilla",
+				"x": 36,
+				"y": 56
+			},
+			{
+				"de": "vehicle",
+				"en": "vehículo",
+				"x": 53,
+				"y": 67
+			},
+			{
+				"de": "wire frame",
+				"en": "estructura de alambre",
+				"x": 62,
+				"y": 77
+			},
+			{
+				"de": "bare tree",
+				"en": "árbol sin hojas",
+				"x": 56,
+				"y": 79
+			},
+			{
+				"de": "branches",
+				"en": "ramas",
+				"x": 22,
+				"y": 88
+			},
+			{
+				"de": "glass facade",
+				"en": "fachada de vidrio",
+				"x": 84,
+				"y": 58,
+				"side": "left"
+			},
+			{
+				"de": "flat roof",
+				"en": "techo plano",
+				"x": 76,
+				"y": 45,
+				"side": "left"
+			},
+			{
+				"de": "paved path",
+				"en": "camino pavimentado",
+				"x": 77,
+				"y": 78,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "The sprained ankle",
+		"intro": "El grupo de Ms. Grant llega a una clínica de Rochester. Tom se lastimó el tobillo en Vermont y esperó dos días. Ana lo acompaña a la recepción.",
+		"photos": [
+			{
+				"photo": "b2en41_clinic_read1",
+				"caption": "A waiting room with chairs and a front desk."
+			},
+			{
+				"photo": "b2en41_clinic_read2",
+				"caption": "A river walk in Rochester in the evening, with the lights of the buildings on the water."
+			}
+		],
+		"lines": [
+			{
+				"who": "Lena",
+				"de": "Good morning. Do you have an appointment?"
+			},
+			{
+				"who": "Ana",
+				"de": "No, but it is urgent. My friend hurt his ankle two days ago."
+			},
+			{
+				"who": "Lena",
+				"de": "Two days ago? He should have come in sooner. Please fill out this form, and I need his insurance card."
+			},
+			{
+				"who": "Tom",
+				"de": "I know, I know. I should have gone to a doctor on the farm, but I thought it was nothing."
+			},
+			{
+				"who": "Ana",
+				"de": "You were supposed to rest, Tom. Ms. Grant told you twice."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Never mind now. Tom, write down your symptoms: the pain, the swelling, anything else."
+			},
+			{
+				"who": "Tom",
+				"de": "It is swollen and purple, and it hurts when I stand on it."
+			},
+			{
+				"who": "Nurse Kim",
+				"de": "Tom Brooks? Come with me. I will take your blood pressure first. Did you put ice on it?"
+			},
+			{
+				"who": "Tom",
+				"de": "No. I used a hot water bottle."
+			},
+			{
+				"who": "Dr. Lindqvist",
+				"de": "Heat makes swelling worse. You should have used ice. Let us take an x-ray."
+			},
+			{
+				"who": "Ben",
+				"de": "Ana, he is likely to be in there for an hour. Is there a coffee machine?"
+			},
+			{
+				"who": "Ana",
+				"de": "Ben, please. He is nervous."
+			},
+			{
+				"who": "Dr. Lindqvist",
+				"de": "Good news, Tom: there is no fracture. It is a bad sprain."
+			},
+			{
+				"who": "Tom",
+				"de": "Then I needn't have worried so much. I was sure I had broken it."
+			},
+			{
+				"who": "Dr. Lindqvist",
+				"de": "You needn't have worried about a fracture, but you shouldn't have waited. A sprain heals faster when it is treated early."
+			},
+			{
+				"who": "Tom",
+				"de": "Do I need a referral for a specialist?"
+			},
+			{
+				"who": "Dr. Lindqvist",
+				"de": "No. Wear this splint, keep your foot up, and take the painkiller only if the pain is bad. You are bound to feel better in a week."
+			},
+			{
+				"who": "Ben",
+				"de": "Tom is unlikely to stay in bed. I know him."
+			},
+			{
+				"who": "Tom",
+				"de": "I promise. Next time I will see a doctor right away."
+			},
+			{
+				"who": "Dr. Lindqvist",
+				"de": "Good. And come back for a follow-up if it still hurts."
+			}
+		],
+		"en": "Lena: Buenos días. ¿Tienen cita? · Ana: No, pero es urgente. Mi amigo se lastimó el tobillo hace dos días. · Lena: ¿Hace dos días? Debió haber venido antes. Llenen este formulario, y necesito su tarjeta del seguro. · Tom: Ya sé, ya sé. Debí haber ido a un médico en la finca, pero pensé que no era nada. · Ana: Se suponía que ibas a descansar, Tom. Ms. Grant te lo dijo dos veces. · Ms. Grant: Ya no importa. Tom, anota tus síntomas: el dolor, la hinchazón, cualquier otra cosa. · Tom: Está hinchado y morado, y me duele cuando me apoyo. · Nurse Kim: ¿Tom Brooks? Ven conmigo. Primero te tomo la presión. ¿Te pusiste hielo? · Tom: No. Usé una bolsa de agua caliente. · Dr. Lindqvist: El calor empeora la hinchazón. Debiste haber usado hielo. Vamos a sacar una radiografía. · Ben: Ana, es probable que esté ahí una hora. ¿Hay una máquina de café? · Ana: Ben, por favor. Está nervioso. · Dr. Lindqvist: Buenas noticias, Tom: no hay fractura. Es un esguince fuerte. · Tom: Entonces no hacía falta que me preocupara tanto. Estaba seguro de que me lo había roto. · Dr. Lindqvist: No hacía falta preocuparse por una fractura, pero no debiste esperar. Un esguince sana más rápido si se trata pronto. · Tom: ¿Necesito una remisión para un especialista? · Dr. Lindqvist: No. Usa esta férula, mantén el pie en alto y toma el analgésico solo si el dolor es fuerte. Seguro que te sentirás mejor en una semana. · Ben: Es poco probable que Tom se quede en cama. Lo conozco. · Tom: Lo prometo. La próxima vez iré al médico enseguida. · Dr. Lindqvist: Bien. Y vuelve para una cita de control si todavía te duele.",
+		"fact": "En Estados Unidos muchas personas tienen seguro médico a través de su trabajo. Muchas veces se paga un copago en la recepción, y por eso en las clínicas piden la tarjeta del seguro antes de ver al paciente.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Tom hurt his ankle",
+						"options": [
+							"two days ago",
+							"this morning",
+							"last year"
+						],
+						"answer": "two days ago",
+						"after": "."
+					},
+					{
+						"before": "For the swelling, Tom put",
+						"options": [
+							"ice on it",
+							"a hot water bottle on it",
+							"nothing on it"
+						],
+						"answer": "a hot water bottle on it",
+						"after": "."
+					},
+					{
+						"before": "The x-ray shows",
+						"options": [
+							"a fracture",
+							"nothing at all",
+							"a bad sprain"
+						],
+						"answer": "a bad sprain",
+						"after": "."
+					},
+					{
+						"before": "The doctor says that Tom needn't have worried about",
+						"options": [
+							"the nurse",
+							"the bill",
+							"a fracture"
+						],
+						"answer": "a fracture",
+						"after": "."
+					},
+					{
+						"before": "Tom needs a",
+						"options": [
+							"wheelchair",
+							"splint",
+							"operation"
+						],
+						"answer": "splint",
+						"after": "."
+					},
+					{
+						"before": "Ben thinks that Tom is",
+						"options": [
+							"unlikely to stay in bed",
+							"likely to call",
+							"bound to rest"
+						],
+						"answer": "unlikely to stay in bed",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Lena asks for his insurance",
+						"after": ".",
+						"answer": "card"
+					},
+					{
+						"before": "Nurse Kim takes his blood",
+						"after": "first.",
+						"answer": "pressure"
+					},
+					{
+						"before": "Heat makes the",
+						"after": "worse.",
+						"answer": "swelling"
+					},
+					{
+						"before": "Tom does not need a",
+						"after": "for a specialist.",
+						"answer": "referral"
+					},
+					{
+						"before": "Tom should come back for a",
+						"after": "if it still hurts.",
+						"answer": "follow-up"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "I have a cold · I'm cold · prescription · appointment",
+			"subheading": "Las palabras de la salud que se confunden",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Have, feel or be?",
+					"head": [
+						{
+							"text": "quieres decir"
+						},
+						{
+							"text": "en inglés"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"tener un dolor o una enfermedad",
+							"**have** + nombre",
+							"I **have** a headache. She **has** the flu."
+						],
+						[
+							"sentirse mal o mareado",
+							"**feel** + adjetivo",
+							"I **feel** dizzy. I **feel** sick."
+						],
+						[
+							"tener frío (temperatura del cuerpo)",
+							"**be cold**",
+							"I'm cold, but I don't have a cold."
+						],
+						[
+							"estar resfriado",
+							"**have a cold**",
+							"He **has a cold** and a runny nose."
+						],
+						[
+							"tener fiebre",
+							"**have a fever**",
+							"She has a fever of a hundred and one."
+						]
+					],
+					"note": "Con *dizzy*, *sick* y *tired* se usa **feel** o **be**: *I feel dizzy*, *I'm dizzy*. Con enfermedades se usa **have**, nunca *I am a cold*."
+				},
+				{
+					"kind": "pairs",
+					"title": "False friends",
+					"rows": [
+						{
+							"a": "The doctor wrote me a **prescription**.",
+							"b": "El médico me dio una **receta** (de medicinas)."
+						},
+						{
+							"a": "I want to cook with my grandmother's **recipe**.",
+							"b": "Quiero cocinar con la **receta** de mi abuela (de cocina)."
+						},
+						{
+							"a": "Keep the **receipt** if you pay at the pharmacy.",
+							"b": "Guarda el **recibo** si pagas en la farmacia."
+						},
+						{
+							"a": "I have an **appointment** with the dentist at three.",
+							"b": "Tengo una **cita** (con un profesional) a las tres."
+						},
+						{
+							"a": "We have a **date** on Saturday night.",
+							"b": "Tenemos una **cita** (romántica) el sábado en la noche."
+						}
+					]
+				},
+				{
+					"kind": "pictures",
+					"title": "Four symptoms",
+					"items": [
+						{
+							"image": "fieber",
+							"de": "a fever",
+							"en": "fiebre"
+						},
+						{
+							"image": "husten",
+							"de": "a cough",
+							"en": "tos"
+						},
+						{
+							"image": "kopfschmerzen",
+							"de": "a headache",
+							"en": "dolor de cabeza"
+						},
+						{
+							"image": "enb_throat",
+							"de": "a sore throat",
+							"en": "dolor de garganta"
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Medicine, not medicin",
+					"text": "*Medicine* es la medicina o el medicamento, y *the medicine* es lo que tomas. *Medication* suena más técnico, como en la clínica. *Pharmacy* y *drugstore* son la farmacia; *recover from* una enfermedad es recuperarse de ella, no *recover* a secas."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I",
+						"options": [
+							"feel",
+							"am",
+							"have"
+						],
+						"answer": "have",
+						"after": "a bad cold."
+					},
+					{
+						"before": "Please close the window; I'm",
+						"options": [
+							"a cold",
+							"cold",
+							"coldly"
+						],
+						"answer": "cold",
+						"after": "."
+					},
+					{
+						"before": "The doctor gave me a",
+						"options": [
+							"recipe",
+							"receipt",
+							"prescription"
+						],
+						"answer": "prescription",
+						"after": "for the cough."
+					},
+					{
+						"before": "I have an",
+						"options": [
+							"appointment",
+							"date",
+							"meeting"
+						],
+						"answer": "appointment",
+						"after": "at the clinic on Monday."
+					},
+					{
+						"before": "He",
+						"options": [
+							"feels",
+							"has",
+							"makes"
+						],
+						"answer": "feels",
+						"after": "dizzy when he stands up."
+					},
+					{
+						"before": "Take the",
+						"options": [
+							"medicin",
+							"medicine",
+							"medication of"
+						],
+						"answer": "medicine",
+						"after": "twice a day."
+					}
+				]
+			},
+			"fact": "En Estados Unidos, una *prescription* solo la da un médico, y la persona la lleva a la *pharmacy* para recibir el medicamento. Muchos medicamentos comunes, como los analgésicos suaves, se compran sin receta."
+		},
+		{
+			"heading": "should have · needn't have · didn't need to · be likely to",
+			"subheading": "Repaso: lo que debió pasar, lo que no hacía falta y lo que es probable",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Past and future of a decision",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**should have** + participio",
+							"era lo correcto, pero no se hizo",
+							"He **should have gone** sooner."
+						],
+						[
+							"**shouldn't have** + participio",
+							"se hizo, y fue un error",
+							"You **shouldn't have waited**."
+						],
+						[
+							"**needn't have** + participio",
+							"se hizo, pero no hacía falta",
+							"He **needn't have worried**."
+						],
+						[
+							"**didn't need to** + verbo",
+							"no hacía falta; quizá no se hizo",
+							"We **didn't need to wait**."
+						],
+						[
+							"**be likely / bound / unlikely to** + verbo",
+							"qué tan probable es algo",
+							"He is **bound to** feel better."
+						]
+					],
+					"note": "*Needn't have gone* significa que fuiste, y no hacía falta. *Didn't need to go* solo dice que no era necesario; casi siempre no fuiste. En Estados Unidos se prefiere *didn't need to* y *didn't have to*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same event, different meaning",
+					"rows": [
+						{
+							"a": "She **needn't have taken** a taxi.",
+							"b": "Tomó un taxi, pero no hacía falta."
+						},
+						{
+							"a": "She **didn't need to take** a taxi.",
+							"b": "No hacía falta tomar un taxi (y probablemente no lo tomó)."
+						},
+						{
+							"a": "He **should have called** the clinic.",
+							"b": "No llamó, y era lo correcto."
+						},
+						{
+							"a": "He **was supposed to call** the clinic.",
+							"b": "Se suponía que debía llamar (era el plan)."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Order of the words",
+					"head": [
+						"quién",
+						"forma",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Tom"
+								},
+								{
+									"de": "should have used"
+								},
+								{
+									"de": "ice."
+								}
+							],
+							"en": "Tom debió haber usado hielo."
+						},
+						{
+							"cells": [
+								{
+									"de": "He"
+								},
+								{
+									"de": "needn't have worried"
+								},
+								{
+									"de": "about a fracture."
+								}
+							],
+							"en": "No hacía falta que se preocupara por una fractura."
+						},
+						{
+							"cells": [
+								{
+									"de": "The swelling"
+								},
+								{
+									"de": "is likely to go"
+								},
+								{
+									"de": "down soon."
+								}
+							],
+							"en": "Es probable que la hinchazón baje pronto."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Be sure to",
+					"text": "En una orden o un consejo, *Be sure to* + verbo significa *no olvides*: *Be sure to keep your foot up.* Y no existe *I needn't to go*: después de *needn't* va el verbo sin *to*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "You",
+						"options": [
+							"have should used",
+							"should use have",
+							"should have used"
+						],
+						"answer": "should have used",
+						"after": "ice on it."
+					},
+					{
+						"before": "The taxi was already here, so I",
+						"options": [
+							"needn't to call",
+							"didn't call to",
+							"needn't have called"
+						],
+						"answer": "needn't have called",
+						"after": "another one."
+					},
+					{
+						"before": "We",
+						"options": [
+							"didn't need to",
+							"needn't to",
+							"didn't need go"
+						],
+						"answer": "didn't need to",
+						"after": "wait; the doctor was free."
+					},
+					{
+						"before": "He is",
+						"options": [
+							"bound to",
+							"bounds to",
+							"bound"
+						],
+						"answer": "bound to",
+						"after": "feel better."
+					},
+					{
+						"before": "You",
+						"options": [
+							"shouldn't waited",
+							"shouldn't have waited",
+							"shouldn't have wait"
+						],
+						"answer": "shouldn't have waited",
+						"after": "so long."
+					},
+					{
+						"before": "With a splint, the ankle is",
+						"options": [
+							"likely healing",
+							"likely to heal",
+							"likely heals"
+						],
+						"answer": "likely to heal",
+						"after": "in a week."
+					}
+				]
+			},
+			"fact": "En inglés americano, *needn't* es poco común en el habla de todos los días; suena más bien británico. Verás y oirás más *didn't need to* y *didn't have to*. Aun así, *needn't have done* es muy claro para decir que algo se hizo en vano."
+		}
+	],
+	"document": {
+		"photo": "b2en41_clinic_doc",
+		"caption": "A patient form filled in at a clinic",
+		"intro": "Un formulario de paciente de una clínica inventada, ya llenado a mano. Es el que Ana ayudó a llenar para Tom. Léelo y contesta.",
+		"fact": "Los formularios de las clínicas piden el historial médico porque el médico no puede ver tus registros de otro lugar. Por eso se anotan las alergias y los medicamentos, aunque parezcan poco importantes.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the form",
+				"instruction": "Lee el formulario y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The patient is",
+						"after": "Brooks.",
+						"answer": "Tom"
+					},
+					{
+						"before": "The injured part is his left",
+						"after": ".",
+						"answer": "ankle"
+					},
+					{
+						"before": "It started",
+						"after": "days ago.",
+						"answer": "two"
+					},
+					{
+						"before": "The pain is",
+						"after": "out of ten.",
+						"answer": "7"
+					},
+					{
+						"before": "He has",
+						"after": "allergies.",
+						"answer": "no"
+					}
+				]
+			},
+			{
+				"title": "What does the form say?",
+				"instruction": "Rodea lo que dice el formulario.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The insurance plan is called",
+						"options": [
+							"Northline Health",
+							"Riverside Plan",
+							"Blue Valley"
+						],
+						"answer": "Northline Health",
+						"after": "."
+					},
+					{
+						"before": "Tom hurt his ankle when he",
+						"options": [
+							"fell down a stair",
+							"slipped on wet leaves",
+							"played soccer"
+						],
+						"answer": "slipped on wet leaves",
+						"after": "."
+					},
+					{
+						"before": "Tom took",
+						"options": [
+							"an antibiotic",
+							"a painkiller every day",
+							"no medication"
+						],
+						"answer": "no medication",
+						"after": "."
+					},
+					{
+						"before": "He put",
+						"options": [
+							"a hot water bottle",
+							"ice",
+							"a bandage"
+						],
+						"answer": "a hot water bottle",
+						"after": "on the ankle."
+					},
+					{
+						"before": "Tom has had no earlier",
+						"options": [
+							"visits",
+							"tests",
+							"injuries"
+						],
+						"answer": "injuries",
+						"after": "to this foot."
+					},
+					{
+						"before": "The clinic phone number starts with",
+						"options": [
+							"212",
+							"507",
+							"305"
+						],
+						"answer": "507",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I",
+					"options": [
+						"should called",
+						"should have called",
+						"have should call"
+					],
+					"answer": "should have called",
+					"after": "the clinic yesterday."
+				},
+				{
+					"before": "She",
+					"options": [
+						"needn't brought",
+						"needn't to bring",
+						"needn't have brought"
+					],
+					"answer": "needn't have brought",
+					"after": "her umbrella; it didn't rain."
+				},
+				{
+					"before": "We",
+					"options": [
+						"didn't need to",
+						"needn't to",
+						"didn't need go"
+					],
+					"answer": "didn't need to",
+					"after": "hurry; the clinic was open until nine."
+				},
+				{
+					"before": "You",
+					"options": [
+						"shouldn't ate",
+						"shouldn't eaten",
+						"shouldn't have eaten"
+					],
+					"answer": "shouldn't have eaten",
+					"after": "so much before the surgery."
+				},
+				{
+					"before": "The nurse is",
+					"options": [
+						"bounded",
+						"bound",
+						"binding"
+					],
+					"answer": "bound",
+					"after": "to call you tomorrow."
+				},
+				{
+					"before": "It is",
+					"options": [
+						"unlike",
+						"unlikely",
+						"unlikeable"
+					],
+					"answer": "unlikely",
+					"after": "to rain tonight."
+				},
+				{
+					"before": "He was",
+					"options": [
+						"supposed",
+						"suppose",
+						"supposing"
+					],
+					"answer": "supposed",
+					"after": "to take the medicine twice a day."
+				},
+				{
+					"before": "They",
+					"options": [
+						"could have been",
+						"could been",
+						"could be have"
+					],
+					"answer": "could have been",
+					"after": "hurt, but luckily they weren't."
+				}
+			]
+		},
+		{
+			"title": "Health words",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: swelling, referral, prescription, deductible, side effect, bruise, diagnosis, painkiller.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The doctor gave me a",
+					"after": "for an antibiotic.",
+					"answer": "prescription"
+				},
+				{
+					"before": "I took a",
+					"after": "for the headache.",
+					"answer": "painkiller"
+				},
+				{
+					"before": "My knee has a big purple",
+					"after": ".",
+					"answer": "bruise"
+				},
+				{
+					"before": "The cream reduces the",
+					"after": "around the eye.",
+					"answer": "swelling"
+				},
+				{
+					"before": "Headache is a common",
+					"after": "of this pill.",
+					"answer": "side effect"
+				},
+				{
+					"before": "You need a",
+					"after": "to see the specialist.",
+					"answer": "referral"
+				},
+				{
+					"before": "The",
+					"after": "was a simple sprain.",
+					"answer": "diagnosis"
+				},
+				{
+					"before": "I pay the first $500 of my bills myself; that's my",
+					"after": ".",
+					"answer": "deductible"
+				}
+			]
+		},
+		{
+			"title": "At the clinic",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"co-pay",
+				"specialist",
+				"follow-up",
+				"coverage",
+				"sling",
+				"surgery"
+			],
+			"right": [
+				"una cita para ver cómo va la recuperación",
+				"lo que el seguro paga",
+				"una pequeña cantidad que se paga en cada visita",
+				"un tipo de venda que sostiene el brazo",
+				"una operación",
+				"un médico para un problema concreto"
+			],
+			"answers": [
+				2,
+				5,
+				0,
+				1,
+				3,
+				4
+			]
+		},
+		{
+			"title": "Calling the clinic",
+			"instruction": "Escucha la llamada a una clínica: una recepcionista y un paciente. Es otra historia, no la de Tom. Escribe la palabra o el número que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The patient has had a sore throat for ___ days.",
+					"answer": "four"
+				},
+				{
+					"prompt": "His fever is a hundred and ___.",
+					"answer": "one"
+				},
+				{
+					"prompt": "The appointment is today at three ___.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "The co-pay is usually twenty-five ___.",
+					"answer": "dollars"
+				},
+				{
+					"prompt": "The patient is allergic to ___.",
+					"answer": "penicillin"
+				},
+				{
+					"prompt": "The pharmacy is on ___ Street.",
+					"answer": "Maple"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Tell the visit",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Tom",
+					"options": [
+						"should go",
+						"should have gone",
+						"should be gone"
+					],
+					"answer": "should have gone",
+					"after": "to the clinic two days earlier."
+				},
+				{
+					"before": "He",
+					"options": [
+						"needn't worried",
+						"needn't worry",
+						"needn't have worried"
+					],
+					"answer": "needn't have worried",
+					"after": "about a fracture, because there was none."
+				},
+				{
+					"before": "He",
+					"options": [
+						"didn't need to",
+						"needn't to",
+						"didn't need"
+					],
+					"answer": "didn't need to",
+					"after": "make another appointment."
+				},
+				{
+					"before": "The doctor says he is",
+					"options": [
+						"bound",
+						"unlikely",
+						"bounds"
+					],
+					"answer": "bound",
+					"after": "to feel better."
+				},
+				{
+					"before": "Ben thinks Tom is",
+					"options": [
+						"bound to",
+						"unlikely to",
+						"likely to"
+					],
+					"answer": "unlikely to",
+					"after": "stay in bed."
+				},
+				{
+					"before": "Tom",
+					"options": [
+						"supposed was",
+						"was supposed",
+						"supposed be"
+					],
+					"answer": "was supposed",
+					"after": "to rest."
+				},
+				{
+					"before": "You",
+					"options": [
+						"shouldn't use",
+						"shouldn't used",
+						"shouldn't have used"
+					],
+					"answer": "shouldn't have used",
+					"after": "heat on a swelling."
+				},
+				{
+					"before": "If the pain gets worse, you",
+					"options": [
+						"should be sure",
+						"should sure",
+						"sure should"
+					],
+					"answer": "should be sure",
+					"after": "to come back."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Debí haber ido antes. → I ___ have gone sooner.",
+					"answer": "should"
+				},
+				{
+					"prompt": "No hacía falta que te preocuparas. → You ___ have worried.",
+					"answer": "needn't"
+				},
+				{
+					"prompt": "Tengo fiebre. → I ___ a fever.",
+					"answer": "have"
+				},
+				{
+					"prompt": "Tengo una cita a las tres. → I have an ___ at three.",
+					"answer": "appointment"
+				},
+				{
+					"prompt": "Es poco probable que llueva. → It is ___ to rain.",
+					"answer": "unlikely"
+				},
+				{
+					"prompt": "Necesito una receta. → I need a ___.",
+					"answer": "prescription"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "At the doctor's",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "spritze",
+					"label": "",
+					"answer": "syringe"
+				},
+				{
+					"image": "roentgenbild",
+					"label": "",
+					"answer": "x-ray"
+				},
+				{
+					"image": "enb_emergency",
+					"label": "",
+					"answer": "ambulance"
+				},
+				{
+					"image": "cpd_medikament",
+					"label": "",
+					"answer": "medication"
+				},
+				{
+					"image": "krankenbett",
+					"label": "",
+					"answer": "hospital bed"
+				},
+				{
+					"image": "tropfflasche",
+					"label": "",
+					"answer": "dropper bottle"
+				},
+				{
+					"image": "cpd_pflaster",
+					"label": "",
+					"answer": "adhesive bandage"
+				},
+				{
+					"image": "medizinschrank",
+					"label": "",
+					"answer": "medicine cabinet"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Getting ill, getting better · enfermarse y mejorar",
+				"items": [
+					{
+						"de": "come down with",
+						"en": "contagiarse de, caer enfermo de",
+						"eg": "I *came down with* the flu last week."
+					},
+					{
+						"de": "get over",
+						"en": "superar (una enfermedad)",
+						"eg": "It took him a week to *get over* the cold."
+					},
+					{
+						"de": "wear off",
+						"en": "pasar, dejar de hacer efecto",
+						"eg": "The painkiller will *wear off* in four hours."
+					},
+					{
+						"de": "heal",
+						"en": "sanar, cicatrizar",
+						"eg": "A sprain *heals* faster with rest."
+					},
+					{
+						"de": "ache",
+						"en": "doler (un dolor sordo)",
+						"eg": "My back *aches* after a long drive."
+					},
+					{
+						"de": "throb",
+						"en": "palpitar, latir con dolor",
+						"eg": "His ankle *throbbed* all night."
+					}
+				]
+			},
+			{
+				"title": "At the doctor's · en el médico",
+				"items": [
+					{
+						"de": "check out",
+						"en": "revisar, examinar",
+						"eg": "The doctor will *check* it *out*."
+					},
+					{
+						"de": "examine",
+						"en": "examinar",
+						"eg": "The doctor *examined* his foot."
+					},
+					{
+						"de": "prescribe",
+						"en": "recetar",
+						"eg": "She *prescribed* a mild painkiller."
+					},
+					{
+						"de": "refer",
+						"en": "derivar, remitir",
+						"eg": "They *referred* him to a specialist."
+					},
+					{
+						"de": "look after",
+						"en": "cuidar",
+						"eg": "*Look after* your ankle for a week."
+					},
+					{
+						"de": "treat",
+						"en": "tratar",
+						"eg": "A sprain is *treated* with ice and rest."
+					}
+				]
+			},
+			{
+				"title": "Care, time and blame · cuidado, tiempo y culpa",
+				"items": [
+					{
+						"de": "just in case",
+						"en": "por si acaso",
+						"eg": "Take the card *just in case*."
+					},
+					{
+						"de": "as a precaution",
+						"en": "por precaución",
+						"eg": "They took an x-ray *as a precaution*."
+					},
+					{
+						"de": "straight away",
+						"en": "enseguida",
+						"eg": "Call the clinic *straight away*."
+					},
+					{
+						"de": "ahead of time",
+						"en": "con anticipación",
+						"eg": "Fill out the form *ahead of time*."
+					},
+					{
+						"de": "second opinion",
+						"en": "segunda opinión",
+						"eg": "Ask for a *second opinion* before the surgery."
+					},
+					{
+						"de": "at fault",
+						"en": "culpable (de un error)",
+						"eg": "Nobody is *at fault* for a sprain."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: heal, wear off, as a precaution, refer, throbbed, just in case.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "If the test is positive, the clinic will",
+					"after": "you to a specialist.",
+					"answer": "refer"
+				},
+				{
+					"before": "After the long hike, my feet",
+					"after": "all evening.",
+					"answer": "throbbed"
+				},
+				{
+					"before": "The effect of the pill will",
+					"after": "in an hour or two.",
+					"answer": "wear off"
+				},
+				{
+					"before": "The cut was clean, so it began to",
+					"after": "within days.",
+					"answer": "heal"
+				},
+				{
+					"before": "Pack a warm sweater",
+					"after": "; the clinic is cold.",
+					"answer": "just in case"
+				},
+				{
+					"before": "The school closed early",
+					"after": "because of the storm.",
+					"answer": "as a precaution"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 8.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "If I ___ taken the job, I would be living in Denver now.",
+					"answer": "had"
+				},
+				{
+					"prompt": "It's high time you ___ to bed. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "The bridge is said ___ been built in 1890.",
+					"answer": "to have"
+				},
+				{
+					"prompt": "She ___ a big risk when she left the bank. (take)",
+					"answer": "took"
+				},
+				{
+					"prompt": "___ missed the last bus, we walked home.",
+					"answer": "Having"
+				},
+				{
+					"prompt": "She is bound ___ pass; she studied all year.",
+					"answer": "to"
+				},
+				{
+					"prompt": "I am writing ___ apply for the job.",
+					"answer": "to"
+				},
+				{
+					"prompt": "She ___ me twenty dollars from lunch. (owe)",
+					"answer": "owes"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A message to the clinic",
+			"intro": "Lee cómo escribe Tom un mensaje de agradecimiento y de preguntas. Usa *should have*, *needn't have* y *likely to*.",
+			"model": {
+				"by": "Tom, to Dr. Lindqvist",
+				"de": "Dear Dr. Lindqvist,\nI am writing to thank you for seeing me last Thursday.\nI should have come two days earlier, and I needn't have worried about a fracture.\nSince then my ankle has felt better. Is it likely to be ready for a long walk in two weeks?\nThank you again for your help.\nSincerely,\nTom Brooks",
+				"en": "Estimado Dr. Lindqvist:\nLe escribo para agradecerle que me atendió el jueves pasado.\nDebí haber venido dos días antes, y no hacía falta que me preocupara por una fractura.\nDesde entonces mi tobillo se siente mejor. ¿Es probable que esté listo para una caminata larga en dos semanas?\nGracias otra vez por su ayuda.\nAtentamente,\nTom Brooks"
+			},
+			"task": {
+				"title": "My message",
+				"instruction": "Cinco frases para un médico o una clínica. Sigue los cuatro pasos: por qué escribes, qué pasó, una pregunta y el cierre.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I am writing to"
+					},
+					{
+						"before": "I should have"
+					},
+					{
+						"before": "I needn't have"
+					},
+					{
+						"before": "Is the pain likely to"
+					},
+					{
+						"before": "Thank you for"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I am writing to thank you for the care I received. I should have come earlier, and I needn't have worried so much. Is the pain likely to be gone by Monday? Thank you for your help."
+			},
+			"checklist": [
+				"una razón clara para escribir en la primera frase (*I am writing to…*)",
+				"una frase con *should have* o *needn't have* + participio sobre lo que pasó",
+				"una pregunta con *likely to* o *bound to* sobre lo que viene, y un cierre amable"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir lo que debió hacerse y lo que no hacía falta con should have y needn't have",
+		"Puedo hablar de lo probable con bound, likely y unlikely to",
+		"Puedo describir mis síntomas y entender una receta o un seguro",
+		"Puedo llenar un formulario de paciente y pedir una cita en una clínica"
+	]
+}

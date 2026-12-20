@@ -1,0 +1,1695 @@
+{
+	"id": "crossroads",
+	"long": true,
+	"n": 12,
+	"title": "The day I changed my mind",
+	"subtitle": "El mapa de if: real, irreal, mixto, otras formas; la reseña de un lugar, un producto o un programa",
+	"world": "A train station in Albuquerque, New Mexico",
+	"accent": "blue",
+	"quiz": "en_b2_1_text_turning_point",
+	"listenQuiz": "en_b2_1_listen_pitch",
+	"speakQuiz": "en_b2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Journeys, the bakery and reviews",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_text_turning_point",
+				"for": "The day I changed my mind",
+				"note": "Un texto con huecos sobre un punto de inflexión: completa cada hueco."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "If I had… I would… · If I were… I would have…",
+				"note": "Elige la forma correcta en las frases con if, también las mixtas."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_write_review",
+				"for": "A place, a product, a show",
+				"note": "Cómo se construye una reseña paso a paso."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_if_alternatives",
+				"for": "supposing · otherwise · even if · but for · as long as",
+				"note": "Las otras formas de decir if."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_mixed_conditionals",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con las frases con if."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_pitch",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha cómo dos personas presentan su idea ante una jueza."
+			},
+			{
+				"quiz": "en_b2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica una conversación en voz alta con tu propia IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de los viajes y las despedidas, de una panadería y de las reseñas. Los dibujos muestran lo que se puede dibujar; las demás palabras las ves en la foto de la estación.",
+		"groups": [
+			{
+				"title": "Journeys and goodbyes · viajes y despedidas",
+				"items": [
+					{
+						"de": "train reservation",
+						"en": "reserva de asiento en el tren",
+						"image": "enb_train_reservation"
+					},
+					{
+						"de": "ferry terminal",
+						"en": "terminal de ferris",
+						"image": "enb_ferry_terminal"
+					},
+					{
+						"de": "pickup",
+						"en": "camioneta (de caja abierta)",
+						"image": "enb_pickup"
+					},
+					{
+						"de": "treasure chest",
+						"en": "cofre del tesoro",
+						"image": "enb_treasure_chest"
+					},
+					{
+						"de": "latch",
+						"en": "pestillo",
+						"image": "enb_latch"
+					},
+					{
+						"de": "connection",
+						"en": "conexión, enlace",
+						"image": "enb_connection"
+					},
+					{
+						"de": "farewell",
+						"en": "despedida",
+						"image": "enb_farewell"
+					},
+					{
+						"de": "timetable",
+						"en": "horario (de trenes)",
+						"image": "enb_timetable"
+					},
+					{
+						"de": "waiting area",
+						"en": "sala de espera",
+						"image": "enb_waiting_area"
+					},
+					{
+						"de": "crossroads",
+						"en": "encrucijada",
+						"image": "enb_crossroads"
+					}
+				]
+			},
+			{
+				"title": "In the bakery · en la panadería",
+				"items": [
+					{
+						"de": "banana bread",
+						"en": "pan de plátano",
+						"image": "bananenbrot"
+					},
+					{
+						"de": "oven",
+						"en": "horno",
+						"image": "bk_backofen"
+					},
+					{
+						"de": "balance scale",
+						"en": "balanza de platillos",
+						"image": "balkenwaage"
+					},
+					{
+						"de": "cash box",
+						"en": "caja de dinero",
+						"image": "kasse"
+					},
+					{
+						"de": "tiled stove",
+						"en": "estufa de azulejos",
+						"image": "ofen"
+					},
+					{
+						"de": "dough",
+						"en": "masa",
+						"image": "enb_dough"
+					},
+					{
+						"de": "rolling pin",
+						"en": "rodillo de cocina",
+						"image": "enb_rolling_pin"
+					},
+					{
+						"de": "yeast",
+						"en": "levadura",
+						"image": "enb_yeast"
+					},
+					{
+						"de": "sourdough",
+						"en": "masa madre",
+						"image": "enb_sourdough"
+					},
+					{
+						"de": "whisk",
+						"en": "batidor de varillas",
+						"image": "enb_whisk"
+					}
+				]
+			},
+			{
+				"title": "Reviews · reseñas",
+				"items": [
+					{
+						"de": "kebab",
+						"en": "kebab",
+						"image": "doener"
+					},
+					{
+						"de": "bag of chips",
+						"en": "bolsa de papas fritas",
+						"image": "chips"
+					},
+					{
+						"de": "gripping",
+						"en": "apasionante",
+						"image": "enb_gripping"
+					},
+					{
+						"de": "disappointing",
+						"en": "decepcionante",
+						"image": "enb_disappointing"
+					},
+					{
+						"de": "hidden gem",
+						"en": "joya escondida",
+						"image": "enb_hidden_gem"
+					},
+					{
+						"de": "bland",
+						"en": "soso",
+						"image": "enb_bland"
+					},
+					{
+						"de": "flavorful",
+						"en": "sabroso",
+						"image": "enb_flavorful"
+					},
+					{
+						"de": "atmosphere",
+						"en": "ambiente",
+						"image": "enb_atmosphere"
+					},
+					{
+						"de": "worth every penny",
+						"en": "vale cada centavo",
+						"image": "enb_worth_every_penny"
+					},
+					{
+						"de": "change of heart",
+						"en": "cambio de parecer",
+						"image": "enb_change_of_heart"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "If the train is on time, I will arrive on Friday.",
+				"en": "Si el tren llega a tiempo, llegaré el viernes."
+			},
+			{
+				"de": "If I were braver, I would have said yes.",
+				"en": "Si fuera más valiente, habría dicho que sí."
+			},
+			{
+				"de": "If I had said yes, I would be there now.",
+				"en": "Si hubiera dicho que sí, estaría allí ahora."
+			},
+			{
+				"de": "Supposing she opened a bakery, would people come?",
+				"en": "Supongamos que abre una panadería: ¿vendría la gente?"
+			},
+			{
+				"de": "Take the bread; otherwise it will go stale.",
+				"en": "Lleva el pan; si no, se pondrá duro."
+			},
+			{
+				"de": "Even if it fails, I will have tried.",
+				"en": "Aunque fracase, lo habré intentado."
+			},
+			{
+				"de": "But for your help, I would have given up.",
+				"en": "Si no fuera por tu ayuda, me habría rendido."
+			},
+			{
+				"de": "As long as the bread is good, they will come.",
+				"en": "Mientras el pan sea bueno, vendrán."
+			},
+			{
+				"de": "The review is gripping and honest.",
+				"en": "La reseña es apasionante y honesta."
+			},
+			{
+				"de": "It was a hidden gem worth every penny.",
+				"en": "Fue una joya escondida que vale cada centavo."
+			},
+			{
+				"de": "Ben waved goodbye from the platform.",
+				"en": "Ben se despidió con la mano desde el andén."
+			},
+			{
+				"de": "That was the day I changed my mind.",
+				"en": "Ese fue el día en que cambié de opinión."
+			}
+		],
+		"more": "Also at the station · también en la estación"
+	},
+	"opener": {
+		"photo": "b2en41_crossroads_opener",
+		"caption": "A train and bus station in Albuquerque, New Mexico, with red tile roofs, blue-domed towers and a covered platform.",
+		"questions": [
+			"What do you notice about the style of this building?",
+			"What do you think it feels like to say goodbye to friends at a station like this?",
+			"Would you like to travel by train for a few days? Why or why not?"
+		],
+		"fact": "Albuquerque está en Nuevo México, en el suroeste de Estados Unidos. Esta estación de trenes y autobuses, el Alvarado Transportation Center, abrió en 2002. Imita el estilo «misión» (Mission Revival) del Alvarado Hotel, un famoso hotel-estación de 1902 que se demolió en 1970.",
+		"en": {
+			"caption": "Una estación de trenes y autobuses en Albuquerque, Nuevo México, con techos de tejas rojas, torres con cúpulas azules y un andén cubierto.",
+			"questions": [
+				"¿Qué notas del estilo de este edificio?",
+				"¿Cómo crees que se siente despedirse de unos amigos en una estación así?",
+				"¿Te gustaría viajar en tren durante unos días? ¿Por qué sí o por qué no?"
+			]
+		},
+		"labels": [
+			{
+				"de": "bus stop sign",
+				"en": "señal de parada de autobús",
+				"x": 57,
+				"y": 74
+			},
+			{
+				"de": "roof tile",
+				"en": "teja",
+				"x": 22,
+				"y": 47
+			},
+			{
+				"de": "parapet",
+				"en": "parapeto",
+				"x": 46,
+				"y": 60
+			},
+			{
+				"de": "stucco",
+				"en": "estuco",
+				"x": 58,
+				"y": 52
+			},
+			{
+				"de": "archway",
+				"en": "arco, pasaje con arco",
+				"x": 87,
+				"y": 58,
+				"side": "left"
+			},
+			{
+				"de": "eaves",
+				"en": "alero",
+				"x": 35,
+				"y": 67
+			},
+			{
+				"de": "arcade",
+				"en": "galería con arcos",
+				"x": 14,
+				"y": 78
+			},
+			{
+				"de": "vine",
+				"en": "enredadera",
+				"x": 38,
+				"y": 91
+			},
+			{
+				"de": "embankment",
+				"en": "terraplén",
+				"x": 70,
+				"y": 92
+			},
+			{
+				"de": "yellow curb",
+				"en": "borde amarillo de la acera",
+				"x": 30,
+				"y": 85
+			}
+		]
+	},
+	"reading": {
+		"title": "The last stop",
+		"intro": "La última parada del viaje del grupo de Ms. Grant es la estación de Albuquerque. Mañana cada uno toma un camino diferente. Esta noche hablan de lo que sigue.",
+		"photos": [
+			{
+				"photo": "b2en41_crossroads_read1",
+				"caption": "A shady arcade with arches at a train station."
+			},
+			{
+				"photo": "b2en41_crossroads_read2",
+				"caption": "An iron gate with a pattern, in front of a stucco wall."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Here we are, the last stop of our trip. Tomorrow you will all take different trains."
+			},
+			{
+				"who": "Omar",
+				"de": "If the train is on time, I will reach Pittsburgh on Friday. My company starts in March."
+			},
+			{
+				"who": "Tom",
+				"de": "And I start in Denver in April. Supposing I had taken a job in a big kitchen three years ago, I would already be a head cook."
+			},
+			{
+				"who": "Ana",
+				"de": "Don't say that, Tom. If you had taken it, you would not have met us."
+			},
+			{
+				"who": "Ben",
+				"de": "True. And if I had stayed on the bus, I would still be driving the number 7 today."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Those are mixed conditionals: the past changes the present. What about the other way round?"
+			},
+			{
+				"who": "Omar",
+				"de": "If I were braver, I would have taken the Denver job three years ago."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Exactly: the present explains the past. Ana, you have been quiet all evening."
+			},
+			{
+				"who": "Ana",
+				"de": "I have an idea, but I am afraid to say it."
+			},
+			{
+				"who": "Tom",
+				"de": "Even if it fails, you can try. Come on."
+			},
+			{
+				"who": "Ana",
+				"de": "In Bogotá I baked bread every morning for six years. Supposing I opened a small bakery here, would people come?"
+			},
+			{
+				"who": "Ben",
+				"de": "As long as the bread is good, they will. But for you, this trip would have been much sadder."
+			},
+			{
+				"who": "Omar",
+				"de": "You have to try. Otherwise you will wonder about it for the rest of your life."
+			},
+			{
+				"who": "Ana",
+				"de": "Where would I open it?"
+			},
+			{
+				"who": "Ben",
+				"de": "In Asheville, near the workshop. Mrs. Park has a corner shop that is empty. She would have asked you already if she had known."
+			},
+			{
+				"who": "Ana",
+				"de": "A bakery in the mountains. If someone had told me that in Bogotá, I would have laughed."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "I changed my mind about something too. I used to think that the best part of teaching was the lesson. Now I think it is the day after."
+			},
+			{
+				"who": "Tom",
+				"de": "Then write to us, Ms. Grant. Every year, on the day of the first lesson."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "I will, as long as you all write back."
+			},
+			{
+				"who": "Omar",
+				"de": "We will. This is not the end of the journey. It is a crossroads."
+			}
+		],
+		"en": "Ms. Grant: Aquí estamos, la última parada de nuestro viaje. Mañana todos toman trenes diferentes. · Omar: Si el tren llega a tiempo, llegaré a Pittsburgh el viernes. Mi empresa empieza en marzo. · Tom: Y yo empiezo en Denver en abril. Supongamos que hace tres años hubiera aceptado un trabajo en una cocina grande: ya sería jefe de cocina. · Ana: No digas eso, Tom. Si lo hubieras aceptado, no nos habrías conocido. · Ben: Es verdad. Y si me hubiera quedado en el autobús, todavía estaría manejando el número 7. · Ms. Grant: Esos son condicionales mixtos: el pasado cambia el presente. ¿Y al revés? · Omar: Si fuera más valiente, habría aceptado el trabajo de Denver hace tres años. · Ms. Grant: Exacto: el presente explica el pasado. Ana, has estado callada toda la noche. · Ana: Tengo una idea, pero me da miedo decirla. · Tom: Aunque fracase, puedes intentarlo. Anda. · Ana: En Bogotá horneé pan todas las mañanas durante seis años. Supongamos que abro una panadería pequeña aquí: ¿vendría la gente? · Ben: Mientras el pan sea bueno, vendrá. Pero sin ti, este viaje habría sido mucho más triste. · Omar: Tienes que intentarlo. Si no, te lo preguntarás toda la vida. · Ana: ¿Dónde la abriría? · Ben: En Asheville, cerca del taller. Mrs. Park tiene un local en una esquina que está vacío. Ya te lo habría ofrecido si lo hubiera sabido. · Ana: Una panadería en las montañas. Si alguien me hubiera dicho eso en Bogotá, me habría reído. · Ms. Grant: Yo también cambié de opinión sobre algo. Antes pensaba que lo mejor de enseñar era la lección. Ahora pienso que es el día después. · Tom: Entonces escríbanos, Ms. Grant. Cada año, el día de la primera lección. · Ms. Grant: Lo haré, mientras ustedes me contesten. · Omar: Lo haremos. Este no es el fin del viaje. Es una encrucijada.",
+		"fact": "El ferrocarril llegó a Albuquerque en 1880, y la ciudad creció a su alrededor. Hoy la estación une trenes y autobuses, y por eso muchos viajes empiezan o cambian de camino allí.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Omar will reach Pittsburgh on Friday if the train is",
+						"options": [
+							"full",
+							"early",
+							"on time"
+						],
+						"answer": "on time",
+						"after": "."
+					},
+					{
+						"before": "Tom will start in Denver in",
+						"options": [
+							"March",
+							"June",
+							"April"
+						],
+						"answer": "April",
+						"after": "."
+					},
+					{
+						"before": "If Ben had stayed on the bus, he would still be driving the number",
+						"options": [
+							"7",
+							"3",
+							"11"
+						],
+						"answer": "7",
+						"after": "."
+					},
+					{
+						"before": "Ana worked in a bakery in",
+						"options": [
+							"Bogotá",
+							"Denver",
+							"Asheville"
+						],
+						"answer": "Bogotá",
+						"after": "for six years."
+					},
+					{
+						"before": "Ana would open her bakery in",
+						"options": [
+							"Albuquerque",
+							"Asheville",
+							"Pittsburgh"
+						],
+						"answer": "Asheville",
+						"after": "."
+					},
+					{
+						"before": "Ms. Grant now thinks the best part of teaching is",
+						"options": [
+							"the lesson",
+							"the day after",
+							"the exam"
+						],
+						"answer": "the day after",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "If Tom had taken a big kitchen job three years ago, he would already be a head",
+						"after": ".",
+						"answer": "cook"
+					},
+					{
+						"before": "If Omar were braver, he would have taken the",
+						"after": "job.",
+						"answer": "Denver"
+					},
+					{
+						"before": "Ben says that, as long as the",
+						"after": "is good, people will come.",
+						"answer": "bread"
+					},
+					{
+						"before": "Mrs. Park has an empty corner",
+						"after": "near the workshop.",
+						"answer": "shop"
+					},
+					{
+						"before": "Omar calls the end of the journey a",
+						"after": ".",
+						"answer": "crossroads"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "If I had… I would… · If I were… I would have… · supposing · otherwise",
+			"subheading": "El mapa de if: real, irreal, mixto y las otras formas",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The if map",
+					"head": [
+						{
+							"text": "tipo"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**real**: puede pasar",
+							"**if** + presente, **will** + verbo",
+							"If the train is on time, I **will arrive** on Friday."
+						],
+						[
+							"**irreal en el presente**",
+							"**if** + pasado, **would** + verbo",
+							"If I **were** braver, I **would say** yes."
+						],
+						[
+							"**irreal en el pasado**",
+							"**if** + had + participio, **would have** + participio",
+							"If you **had said** yes, you **would not have met** us."
+						],
+						[
+							"**mixto**: pasado → presente",
+							"**if** + had + participio, **would** + verbo",
+							"If I **had stayed**, I **would be** driving now."
+						],
+						[
+							"**mixto**: presente → pasado",
+							"**if** + pasado, **would have** + participio",
+							"If I **were** braver, I **would have taken** it."
+						]
+					],
+					"note": "No se dice *if I would have said*: después de *if* no va *would*. Para elegir la forma, pregúntate *¿cuándo?* dos veces: una por la parte de *if* y otra por el resultado."
+				},
+				{
+					"kind": "pairs",
+					"title": "Other ways to say if",
+					"rows": [
+						{
+							"a": "**Supposing** she opened a bakery, would people come?",
+							"b": "Supongamos que abre una panadería: ¿vendría la gente?"
+						},
+						{
+							"a": "Take the bread; **otherwise** it will go stale.",
+							"b": "Lleva el pan; si no, se pondrá duro."
+						},
+						{
+							"a": "**Even if** it fails, I will have tried.",
+							"b": "Aunque fracase, lo habré intentado."
+						},
+						{
+							"a": "**But for** your help, I would have given up.",
+							"b": "Si no fuera por tu ayuda, me habría rendido."
+						},
+						{
+							"a": "**As long as** the bread is good, they will come.",
+							"b": "Mientras el pan sea bueno, vendrán."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Mixed in both directions",
+					"head": [
+						"si…",
+						"resultado",
+						"tiempo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "If Ben had stayed on the bus,"
+								},
+								{
+									"de": "he would be driving"
+								},
+								{
+									"de": "now."
+								}
+							],
+							"en": "Si Ben se hubiera quedado en el autobús, estaría manejando ahora."
+						},
+						{
+							"cells": [
+								{
+									"de": "If Omar were braver,"
+								},
+								{
+									"de": "he would have said yes"
+								},
+								{
+									"de": "three years ago."
+								}
+							],
+							"en": "Si Omar fuera más valiente, habría dicho que sí hace tres años."
+						},
+						{
+							"cells": [
+								{
+									"de": "If Ana hadn't come,"
+								},
+								{
+									"de": "she would be baking in Bogotá"
+								},
+								{
+									"de": "today."
+								}
+							],
+							"en": "Si Ana no hubiera venido, estaría horneando en Bogotá hoy."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Otherwise y even if",
+					"text": "*Otherwise* va después de un punto o un punto y coma, no dentro de la frase de *if*: *Hurry; otherwise we will miss the train.* *Even if* habla de algo que quizás pase, y *even though* de algo que ya es un hecho: *Even though it rained, we went out.*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If I",
+						"options": [
+							"would have known",
+							"had known",
+							"knew have"
+						],
+						"answer": "had known",
+						"after": ", I would have called."
+					},
+					{
+						"before": "If she were braver, she",
+						"options": [
+							"would say have",
+							"would have said",
+							"had said"
+						],
+						"answer": "would have said",
+						"after": "yes at once."
+					},
+					{
+						"before": "If the train is late, we",
+						"options": [
+							"will miss",
+							"missed",
+							"would miss"
+						],
+						"answer": "will miss",
+						"after": "the bus."
+					},
+					{
+						"before": "Hurry up; ",
+						"options": [
+							"otherwise",
+							"unless",
+							"even if"
+						],
+						"answer": "otherwise",
+						"after": "we will miss the train."
+					},
+					{
+						"before": "",
+						"options": [
+							"Without if",
+							"If not for of",
+							"But for"
+						],
+						"answer": "But for",
+						"after": "the rain, we would have gone."
+					},
+					{
+						"before": "We will go ",
+						"options": [
+							"as soon",
+							"even though",
+							"as long as"
+						],
+						"answer": "as long as",
+						"after": "it does not snow."
+					}
+				]
+			},
+			"fact": "En la conversación se mezclan las formas de if con naturalidad: *If I'd known, I'd be there now*. Aprender el mapa completo te ayuda a elegir la forma según lo que quieras decir, no solo según el tiempo."
+		},
+		{
+			"heading": "A place, a product, a show",
+			"subheading": "La reseña: opinar con precisión, con un punto débil y una recomendación",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Five parts of a review",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué haces"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**1 · title + opening**",
+							"dices qué es y tu impresión general",
+							"**A hidden gem** in the mountains."
+						],
+						[
+							"**2 · what it is**",
+							"describes el lugar o el producto",
+							"A small bakery with a stone oven."
+						],
+						[
+							"**3 · the good**",
+							"das un ejemplo concreto",
+							"The sourdough is **flavorful** and **worth every penny**."
+						],
+						[
+							"**4 · a weak point**",
+							"con *Although…* o *However…*",
+							"**Although** the line is long, it moves fast."
+						],
+						[
+							"**5 · recommendation**",
+							"dices a quién se lo recomiendas",
+							"**I would recommend it to** anyone who loves bread."
+						]
+					],
+					"note": "Una reseña no cuenta toda la historia: elige dos o tres detalles precisos. *Gripping* y *disappointing* dicen más que *good* y *bad*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Precise adjectives",
+					"rows": [
+						{
+							"a": "The ending was **gripping**.",
+							"b": "El final fue apasionante."
+						},
+						{
+							"a": "The soup was **bland**.",
+							"b": "La sopa estaba sosa."
+						},
+						{
+							"a": "The kebab was **flavorful**.",
+							"b": "El kebab era sabroso."
+						},
+						{
+							"a": "The second half was **disappointing**.",
+							"b": "La segunda parte fue decepcionante."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "A short review",
+					"head": [
+						"parte",
+						"frase",
+						"para qué"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "opening"
+								},
+								{
+									"de": "A hidden gem for bread lovers."
+								},
+								{
+									"de": "impresión"
+								}
+							],
+							"en": "Una joya escondida para los amantes del pan."
+						},
+						{
+							"cells": [
+								{
+									"de": "weak point"
+								},
+								{
+									"de": "Although the shop is small, ..."
+								},
+								{
+									"de": "un problema"
+								}
+							],
+							"en": "Aunque la tienda es pequeña, ..."
+						},
+						{
+							"cells": [
+								{
+									"de": "recommendation"
+								},
+								{
+									"de": "I would recommend it to everyone."
+								},
+								{
+									"de": "cierre"
+								}
+							],
+							"en": "Se lo recomiendo a todos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Hedge a claim",
+					"text": "Para no afirmar de más, usa el reporte pasivo: *The bakery is said to be the best in town.* O un participio al inicio: *Built in 1900, the station is still beautiful.* Así suenas menos exagerado y más preciso."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The ending was",
+						"options": [
+							"gripping",
+							"gripped",
+							"grip"
+						],
+						"answer": "gripping",
+						"after": "; I could not stop reading."
+					},
+					{
+						"before": "",
+						"options": [
+							"Because of",
+							"Despite of",
+							"Although"
+						],
+						"answer": "Although",
+						"after": "the prices are high, it is worth every penny."
+					},
+					{
+						"before": "I would",
+						"options": [
+							"recommend to it",
+							"recommend it to",
+							"recommend it at"
+						],
+						"answer": "recommend it to",
+						"after": "anyone who likes quiet places."
+					},
+					{
+						"before": "The soup was",
+						"options": [
+							"gripping",
+							"flavorful",
+							"bland"
+						],
+						"answer": "bland",
+						"after": "; it needed salt."
+					},
+					{
+						"before": "The shop is said",
+						"options": [
+							"to be",
+							"being",
+							"to have be"
+						],
+						"answer": "to be",
+						"after": "the best in town."
+					},
+					{
+						"before": "",
+						"options": [
+							"Building",
+							"Built",
+							"To build"
+						],
+						"answer": "Built",
+						"after": "in 1900, the station is still beautiful."
+					}
+				]
+			},
+			"fact": "Las reseñas en revistas y sitios web tienen siempre dos lados: algo bueno y algo que se podría mejorar. Los lectores confían más en una reseña que dice las dos cosas con ejemplos concretos."
+		}
+	],
+	"document": {
+		"photo": "b2en41_crossroads_doc",
+		"caption": "A column in a magazine, “A Loaf Worth the Trip”",
+		"intro": "Una página de una revista inventada, con una reseña de una panadería inventada en Asheville. Los nombres, los precios y las horas son inventados. Léela y contesta.",
+		"fact": "Las reseñas de restaurantes y tiendas en revistas locales suelen terminar con una valoración de estrellas. Así el lector sabe de un vistazo si vale la pena ir.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the column",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The bakery is called the Blue",
+						"after": "Bakery.",
+						"answer": "Door"
+					},
+					{
+						"before": "The bakery is in",
+						"after": ", North Carolina.",
+						"answer": "Asheville"
+					},
+					{
+						"before": "A loaf of sourdough costs",
+						"after": "dollars.",
+						"answer": "7"
+					},
+					{
+						"before": "The shop is open Tuesday to",
+						"after": ".",
+						"answer": "Saturday"
+					},
+					{
+						"before": "The writer gives it four",
+						"after": "out of five.",
+						"answer": "stars"
+					}
+				]
+			},
+			{
+				"title": "What does the column say?",
+				"instruction": "Rodea lo que dice la columna.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The writer calls the bakery a",
+						"options": [
+							"tourist trap",
+							"hidden gem",
+							"fast-food place"
+						],
+						"answer": "hidden gem",
+						"after": "."
+					},
+					{
+						"before": "The banana bread costs",
+						"options": [
+							"$12",
+							"$2",
+							"$4.50"
+						],
+						"answer": "$4.50",
+						"after": "."
+					},
+					{
+						"before": "The weak point is that there are no",
+						"options": [
+							"seats",
+							"prices",
+							"loaves"
+						],
+						"answer": "seats",
+						"after": "."
+					},
+					{
+						"before": "On Saturdays the line is",
+						"options": [
+							"never there",
+							"very short",
+							"very long"
+						],
+						"answer": "very long",
+						"after": "."
+					},
+					{
+						"before": "The bread is baked in a",
+						"options": [
+							"stone oven",
+							"microwave",
+							"frying pan"
+						],
+						"answer": "stone oven",
+						"after": "."
+					},
+					{
+						"before": "The writer would recommend it to",
+						"options": [
+							"nobody",
+							"bread lovers",
+							"only tourists"
+						],
+						"answer": "bread lovers",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "If I",
+					"options": [
+						"would leave",
+						"had left",
+						"leave"
+					],
+					"answer": "had left",
+					"after": "earlier, I would have caught the train."
+				},
+				{
+					"before": "If it",
+					"options": [
+						"rains",
+						"will rain",
+						"would rain"
+					],
+					"answer": "rains",
+					"after": "tomorrow, we will stay at home."
+				},
+				{
+					"before": "If I were you, I",
+					"options": [
+						"will say",
+						"would say",
+						"had said"
+					],
+					"answer": "would say",
+					"after": "yes."
+				},
+				{
+					"before": "If she had studied law, she",
+					"options": [
+						"would be",
+						"will be",
+						"had been"
+					],
+					"answer": "would be",
+					"after": "a lawyer now."
+				},
+				{
+					"before": "If he were less shy, he",
+					"options": [
+						"would have spoken",
+						"will speak",
+						"had spoken"
+					],
+					"answer": "would have spoken",
+					"after": "to her yesterday."
+				},
+				{
+					"before": "Come early; ",
+					"options": [
+						"unless",
+						"even though",
+						"otherwise"
+					],
+					"answer": "otherwise",
+					"after": "there will be no seats."
+				},
+				{
+					"before": "",
+					"options": [
+						"Without if",
+						"But for",
+						"If not of"
+					],
+					"answer": "But for",
+					"after": "your advice, I would have made a mistake."
+				},
+				{
+					"before": "You can go out ",
+					"options": [
+						"even though",
+						"so that",
+						"as long as"
+					],
+					"answer": "as long as",
+					"after": "you are back by ten."
+				}
+			]
+		},
+		{
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: dough, oven, yeast, farewell, timetable, gripping, bland, crossroads.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Bread needs flour, water and",
+					"after": ".",
+					"answer": "yeast"
+				},
+				{
+					"before": "The baker put the",
+					"after": "into the hot oven.",
+					"answer": "dough"
+				},
+				{
+					"before": "Check the train",
+					"after": "before you leave.",
+					"answer": "timetable"
+				},
+				{
+					"before": "They waved a long",
+					"after": "from the platform.",
+					"answer": "farewell"
+				},
+				{
+					"before": "The book was so",
+					"after": "that I read it in one night.",
+					"answer": "gripping"
+				},
+				{
+					"before": "The soup was too",
+					"after": "; it needed salt.",
+					"answer": "bland"
+				},
+				{
+					"before": "At the",
+					"after": ", she had to choose a direction.",
+					"answer": "crossroads"
+				},
+				{
+					"before": "The bread comes out of the",
+					"after": "at six.",
+					"answer": "oven"
+				}
+			]
+		},
+		{
+			"title": "The bakery",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"rolling pin",
+				"whisk",
+				"sourdough",
+				"cash box",
+				"balance scale",
+				"farewell"
+			],
+			"right": [
+				"una caja donde se guarda el dinero de la tienda",
+				"un palo para estirar la masa",
+				"un aparato con dos platillos para pesar",
+				"la despedida cuando alguien se va",
+				"un pan con masa fermentada, con un sabor un poco ácido",
+				"un utensilio con alambres para batir huevos"
+			],
+			"answers": [
+				1,
+				5,
+				4,
+				0,
+				2,
+				3
+			]
+		},
+		{
+			"title": "Listen to a pitch",
+			"instruction": "Escucha la presentación de Nora y Sam ante una jueza. Es otra historia, no la de Ana. Escribe la palabra que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "In spring they expect six or ___ repairs a day.",
+					"answer": "seven"
+				},
+				{
+					"prompt": "In winter they will work in office ___.",
+					"answer": "garages"
+				},
+				{
+					"prompt": "They will also sell lights and ___.",
+					"answer": "gloves"
+				},
+				{
+					"prompt": "If they do not win, they will take a ___.",
+					"answer": "loan"
+				},
+				{
+					"prompt": "They are ___ to have some bad days.",
+					"answer": "bound"
+				},
+				{
+					"prompt": "They pay attention to what customers ___.",
+					"answer": "need"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Tell the story",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "If Tom had taken a big kitchen job three years ago, he",
+					"options": [
+						"will already be",
+						"would already be",
+						"had already been"
+					],
+					"answer": "would already be",
+					"after": "a head cook."
+				},
+				{
+					"before": "If Ben had stayed on the bus, he would",
+					"options": [
+						"have still driven",
+						"still drive",
+						"still be driving"
+					],
+					"answer": "still be driving",
+					"after": "the number 7."
+				},
+				{
+					"before": "If Omar were braver, he",
+					"options": [
+						"will take",
+						"would have taken",
+						"had taken"
+					],
+					"answer": "would have taken",
+					"after": "the Denver job."
+				},
+				{
+					"before": "",
+					"options": [
+						"Unless",
+						"Because of",
+						"Supposing"
+					],
+					"answer": "Supposing",
+					"after": "Ana opened a bakery, would people come?"
+				},
+				{
+					"before": "Ana must try; ",
+					"options": [
+						"otherwise",
+						"unless",
+						"if so"
+					],
+					"answer": "otherwise",
+					"after": "she will wonder for the rest of her life."
+				},
+				{
+					"before": "",
+					"options": [
+						"Even if",
+						"Even though",
+						"Because"
+					],
+					"answer": "Even if",
+					"after": "it fails, she can try."
+				},
+				{
+					"before": "They will come ",
+					"options": [
+						"if not",
+						"as long as",
+						"even though"
+					],
+					"answer": "as long as",
+					"after": "the bread is good."
+				},
+				{
+					"before": "",
+					"options": [
+						"But for",
+						"But",
+						"If for"
+					],
+					"answer": "But for",
+					"after": "Ana, the trip would have been sadder."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Si hubiera sabido, habría llamado. → If I had ___, I would have called.",
+					"answer": "known"
+				},
+				{
+					"prompt": "Si fuera más valiente, lo diría. → If I ___ braver, I would say it.",
+					"answer": "were"
+				},
+				{
+					"prompt": "Date prisa; si no, perderás el tren. → Hurry up; ___ you will miss the train.",
+					"answer": "otherwise"
+				},
+				{
+					"prompt": "Aunque falle, lo intentaré. → ___ if it fails, I will try.",
+					"answer": "Even"
+				},
+				{
+					"prompt": "Mientras haya pan, no pasaremos hambre. → We will not go hungry as ___ as there is bread.",
+					"answer": "long"
+				},
+				{
+					"prompt": "Una joya escondida. → A hidden ___.",
+					"answer": "gem"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "The bakery and the road",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "enb_train_reservation",
+					"label": "",
+					"answer": "train reservation"
+				},
+				{
+					"image": "enb_ferry_terminal",
+					"label": "",
+					"answer": "ferry terminal"
+				},
+				{
+					"image": "enb_pickup",
+					"label": "",
+					"answer": "pickup"
+				},
+				{
+					"image": "enb_treasure_chest",
+					"label": "",
+					"answer": "treasure chest"
+				},
+				{
+					"image": "bananenbrot",
+					"label": "",
+					"answer": "banana bread"
+				},
+				{
+					"image": "bk_backofen",
+					"label": "",
+					"answer": "oven"
+				},
+				{
+					"image": "balkenwaage",
+					"label": "",
+					"answer": "balance scale"
+				},
+				{
+					"image": "doener",
+					"label": "",
+					"answer": "kebab"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Making up your mind · decidirse",
+				"items": [
+					{
+						"de": "make up your mind",
+						"en": "decidirse",
+						"eg": "It is time to *make up* your *mind*."
+					},
+					{
+						"de": "change your mind",
+						"en": "cambiar de opinión",
+						"eg": "She *changed her mind* at the last minute."
+					},
+					{
+						"de": "weigh up",
+						"en": "sopesar",
+						"eg": "He *weighed up* the risks."
+					},
+					{
+						"de": "think twice",
+						"en": "pensarlo bien",
+						"eg": "*Think twice* before you decide."
+					},
+					{
+						"de": "commit to",
+						"en": "comprometerse con",
+						"eg": "She *committed to* the plan."
+					},
+					{
+						"de": "hold back",
+						"en": "contenerse, no atreverse",
+						"eg": "Do not *hold back*; ask her."
+					}
+				]
+			},
+			{
+				"title": "More ways to say if · más formas de decir if",
+				"items": [
+					{
+						"de": "in that case",
+						"en": "en ese caso",
+						"eg": "It may rain; *in that case*, we stay."
+					},
+					{
+						"de": "or else",
+						"en": "si no (informal)",
+						"eg": "Hurry, *or else* we will miss it."
+					},
+					{
+						"de": "on condition that",
+						"en": "con la condición de que",
+						"eg": "He agreed *on condition that* it stayed secret."
+					},
+					{
+						"de": "were it not for",
+						"en": "si no fuera por (formal)",
+						"eg": "*Were it not for* you, I would have quit."
+					},
+					{
+						"de": "if only",
+						"en": "ojalá",
+						"eg": "*If only* I had known!"
+					},
+					{
+						"de": "provided that",
+						"en": "siempre que, con tal de que",
+						"eg": "We will go, *provided that* it is dry."
+					}
+				]
+			},
+			{
+				"title": "In a review · en una reseña",
+				"items": [
+					{
+						"de": "highlight",
+						"en": "lo más destacado",
+						"eg": "The *highlight* was the soup."
+					},
+					{
+						"de": "snag",
+						"en": "inconveniente, pequeño problema",
+						"eg": "The only *snag* is the long line."
+					},
+					{
+						"de": "excel",
+						"en": "sobresalir",
+						"eg": "The sourdough *excels* in this bakery."
+					},
+					{
+						"de": "live up to",
+						"en": "estar a la altura de",
+						"eg": "The place *lives up to* its fame."
+					},
+					{
+						"de": "rate",
+						"en": "valorar, puntuar",
+						"eg": "I *rate* it four stars."
+					},
+					{
+						"de": "recommend it to",
+						"en": "recomendárselo a",
+						"eg": "I would *recommend it to* everyone."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: weighed up, think twice, provided that, excels, snag, live up to.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Before she signed the lease, Rosa",
+					"after": "the pros and cons.",
+					"answer": "weighed up"
+				},
+				{
+					"before": "",
+					"after": "before you lend him money; he has not paid anyone back.",
+					"answer": "Think twice"
+				},
+				{
+					"before": "You can borrow my car,",
+					"after": "you bring it back by six.",
+					"answer": "provided that"
+				},
+				{
+					"before": "Our team",
+					"after": "at defense, but we rarely score.",
+					"answer": "excels"
+				},
+				{
+					"before": "The only",
+					"after": "of the new phone is the battery.",
+					"answer": "snag"
+				},
+				{
+					"before": "The new movie did not",
+					"after": "the old one.",
+					"answer": "live up to"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 11.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Edna had ___ farming for six years.",
+					"answer": "been"
+				},
+				{
+					"prompt": "She was ___ to hang the laundry when it got dark.",
+					"answer": "about"
+				},
+				{
+					"prompt": "They denied ___ seen the drawing.",
+					"answer": "having"
+				},
+				{
+					"prompt": "The dust is said ___ have reached Washington.",
+					"answer": "to"
+				},
+				{
+					"prompt": "___ conclusion, the grass should have stayed.",
+					"answer": "In"
+				},
+				{
+					"prompt": "Their plan to open a café fell ___.",
+					"answer": "through"
+				},
+				{
+					"prompt": "Even ___ you hate the snow, it is a chance.",
+					"answer": "if"
+				},
+				{
+					"prompt": "He talks as ___ he knew everything.",
+					"answer": "if"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A short review",
+			"intro": "Lee cómo Tom reseña un restaurante de Albuquerque. Sigue los cinco pasos: título, qué es, lo bueno, un punto débil y una recomendación.",
+			"model": {
+				"by": "Tom, about a diner in Albuquerque",
+				"de": "A hidden gem for hungry travelers\nThis small diner near the station serves breakfast all day. It is said to be the oldest in the neighborhood.\nWhat I liked best was the green chile omelet: flavorful, fresh and worth every penny.\nAlthough the service is slow on Sundays, the staff are friendly and the coffee never ends.\nI would recommend it to anyone who loves a big breakfast and a quiet table.",
+				"en": "Una joya escondida para viajeros con hambre\nEste pequeño restaurante cerca de la estación sirve desayuno todo el día. Se dice que es el más antiguo del barrio.\nLo que más me gustó fue la tortilla de chile verde: sabrosa, fresca y vale cada centavo.\nAunque el servicio es lento los domingos, el personal es amable y el café nunca se acaba.\nSe lo recomiendo a quien le guste un gran desayuno y una mesa tranquila."
+			},
+			"task": {
+				"title": "My review",
+				"instruction": "Cinco frases para la reseña de un lugar, un producto o un programa que conozcas.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A hidden gem"
+					},
+					{
+						"before": "What I liked best"
+					},
+					{
+						"before": "Although"
+					},
+					{
+						"before": "If I had"
+					},
+					{
+						"before": "I would recommend"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "A hidden gem for book lovers. What I liked best was the quiet reading room. Although the prices are high, the books are rare. If I had known earlier, I would have gone every week. I would recommend it to anyone who loves old books."
+			},
+			"checklist": [
+				"un título y una primera frase que dicen qué es y tu impresión",
+				"un punto débil con *Although…* o *However…* y un detalle concreto de lo bueno",
+				"una recomendación final (*I would recommend it to…*) y, si puedes, una frase con *if*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo usar las frases con if: reales, irreales, mixtas y con otras formas",
+		"Puedo decir otherwise, even if, but for, supposing y as long as en una frase",
+		"Puedo escribir una reseña de un lugar, un producto o un programa",
+		"Puedo contar el día en que cambié de opinión y mirar hacia adelante"
+	]
+}

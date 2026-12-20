@@ -5,7 +5,7 @@
     "across levels, the second field the Spanish meaning (Latin American). Easy cognates (hotel, taxi,",
     "hospital) are left out: a Spanish speaker knows them without any English, so they would measure nothing.",
     "fakes: made-up words that look English. They must not be real words; src/lib/domain/wordCheck.test.ts",
-    "checks them against every word the English course uses. Tier a is for the A levels, tier b for B1; the course stops at B1, so tier c is empty."
+    "checks them against every word the English course uses. Tier a is for the A levels, tier b for B1–B2; the course stops at B2, so tier c is empty."
   ],
   "levels": [
     {
@@ -112,6 +112,42 @@
         ["fuel", "combustible"], ["backyard", "patio trasero"], ["fur", "pelo (de un animal)"], ["drought", "sequía"],
         ["wildfire", "incendio forestal"], ["wrench", "llave de tuercas"]
       ]
+    },
+    {
+      "level": "B2.1",
+      "words": [
+        ["promotion", "ascenso"], ["hesitate", "dudar"], ["carpenter", "carpintero"], ["retire", "jubilarse"],
+        ["stagecoach", "diligencia"], ["mortgage", "hipoteca"], ["debt", "deuda"], ["loan", "préstamo"],
+        ["stubborn", "terco"], ["careless", "descuidado"], ["cautious", "cauteloso"], ["impatient", "impaciente"],
+        ["sewage", "aguas residuales"], ["lawsuit", "demanda"], ["downstream", "río abajo"], ["feat", "hazaña"],
+        ["reproach", "reproche"], ["scholarship", "beca"], ["thief", "ladrón"], ["mayor", "alcalde"],
+        ["estimate", "estimar"], ["tide", "marea"], ["glue", "pegamento"], ["skylight", "tragaluz"],
+        ["drawback", "desventaja"], ["loneliness", "soledad"], ["owe", "deber (dinero)"], ["expense", "gasto"],
+        ["sprain", "esguince"], ["stitch", "punto de sutura"], ["heir", "heredero"], ["inherit", "heredar"],
+        ["witch", "bruja"], ["groceries", "compras del supermercado"], ["harvest", "cosecha"], ["crop", "cultivo"],
+        ["frost", "helada"], ["ash", "ceniza"], ["haze", "neblina seca"], ["suburbs", "las afueras"],
+        ["commute", "trayecto diario al trabajo"], ["lease", "contrato de alquiler"], ["landmark", "monumento, lugar emblemático"], ["scaffolding", "andamios"],
+        ["chandelier", "lámpara de araña"], ["insurance", "seguro"], ["taxes", "impuestos"], ["veil", "velo"],
+        ["flour", "harina"], ["knit", "tejer"], ["bite", "mordisco"]
+      ]
+    },
+    {
+      "level": "B2.2",
+      "words": [
+        ["shrug", "encogimiento de hombros"], ["evidence", "prueba"], ["envelope", "sobre"], ["thaw", "descongelarse"],
+        ["pointless", "inútil"], ["lane", "carril"], ["twist", "retorcerse"], ["whatsoever", "en absoluto"],
+        ["funnel", "embudo"], ["tweezers", "pinzas"], ["magnet", "imán"], ["breakthrough", "avance decisivo"],
+        ["finding", "hallazgo"], ["reliable", "fiable"], ["prove", "demostrar"], ["hoax", "engaño, bulo"],
+        ["bat", "murciélago"], ["supposedly", "supuestamente"], ["apparently", "al parecer"], ["deny", "negar"],
+        ["congratulate", "felicitar"], ["theft", "robo"], ["fault", "culpa"], ["leak", "filtración"],
+        ["spokesperson", "vocero, vocera"], ["signature", "firma"], ["bias", "sesgo"], ["misleading", "engañoso"],
+        ["retract", "retirar"], ["legacy", "legado"], ["spelling", "ortografía"], ["sidewalk", "banqueta, vereda, acera"],
+        ["survey", "encuesta"], ["weaken", "debilitar"], ["voter", "votante"], ["twin", "gemelo"],
+        ["mushroom", "hongo"], ["trial", "juicio"], ["jury", "jurado"], ["verdict", "veredicto"],
+        ["sentence", "condena"], ["burglary", "robo con allanamiento"], ["defendant", "acusado"], ["acquit", "absolver"],
+        ["fine", "multa"], ["ruling", "resolución del juez"], ["summons", "citación"], ["juror", "miembro del jurado"],
+        ["courthouse", "tribunal (edificio)"], ["dresser", "cómoda"]
+      ]
     }
   ],
   "fakes": {
@@ -124,7 +160,8 @@
     "b": [
       "blenk", "frastle", "quimber", "snerp", "tolmish", "vrindle",
       "glurp", "pranty", "zorble", "thwick", "mungle", "crosh",
-      "dembling", "strovey", "plimmer", "gretch"
+      "dembling", "strovey", "plimmer", "gretch", "plorrow", "brindent",
+      "smathe", "quoddle", "trenchly", "flimber", "stoaken", "grivel"
     ],
     "c": []
   }

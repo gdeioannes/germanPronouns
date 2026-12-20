@@ -26,7 +26,7 @@ describe('companionFor', () => {
 			const c = companionFor(`English ${b.level}`);
 			expect(c, b.level).toEqual({ href: `/course/en_cert_a1/book2/${b.level}/${book.chapters[0].id}`, title: book.chapters[0].title, english: true });
 		}
-		expect(companionFor('English B2.2')).toBeNull();
+		expect(companionFor('English C1.1')).toBeNull();
 	});
 
 	it('tells an English download from a German one', () => {

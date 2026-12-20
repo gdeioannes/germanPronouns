@@ -1,0 +1,1693 @@
+{
+	"id": "dust",
+	"long": true,
+	"n": 11,
+	"title": "The day the sky went black",
+	"subtitle": "Los pasados del nivel en una historia; el ensayo de opinión: for, against, in the end",
+	"world": "The Oklahoma Panhandle",
+	"accent": "sage",
+	"quiz": "en_b2_1_text_turning_point",
+	"listenQuiz": "en_b2_1_listen_radio_call",
+	"speakQuiz": "en_b2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Farm tools, dust and hard times",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_dust_bowl",
+				"for": "The Dust Bowl",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_text_turning_point",
+				"for": "had been doing · was about to · having left · is said to",
+				"note": "Un texto con huecos que reúne los pasados del nivel."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_write_essay",
+				"for": "For, against, in the end",
+				"note": "Cómo se construye un ensayo de opinión paso a paso."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_money",
+				"for": "loan · debt · owe",
+				"note": "Repasa el vocabulario del dinero: préstamos, deudas y bancos, como en los años de la sequía."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_text_turning_point",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con los tiempos del pasado."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_radio_call",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha un programa de radio con Joan, Carl y Priya."
+			},
+			{
+				"quiz": "en_b2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica una conversación en voz alta con tu propia IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una finca de las llanuras, de una tormenta de polvo y de los años difíciles. Los dibujos muestran las herramientas; las demás palabras las ves en la foto de la carretera.",
+		"groups": [
+			{
+				"title": "On the farm · en la finca",
+				"items": [
+					{
+						"de": "scythe",
+						"en": "guadaña",
+						"image": "sense"
+					},
+					{
+						"de": "harrow",
+						"en": "rastra, grada",
+						"image": "egge"
+					},
+					{
+						"de": "flail",
+						"en": "mayal",
+						"image": "dreschflegel"
+					},
+					{
+						"de": "milking stool",
+						"en": "banquito de ordeño",
+						"image": "melkschemel"
+					},
+					{
+						"de": "feed trough",
+						"en": "comedero",
+						"image": "futtertrog"
+					},
+					{
+						"de": "canning jar",
+						"en": "frasco para conservas",
+						"image": "einmachglas"
+					},
+					{
+						"de": "hand pump",
+						"en": "bomba manual de agua",
+						"image": "pumpe"
+					},
+					{
+						"de": "barn door",
+						"en": "puerta del granero",
+						"image": "scheunentor"
+					},
+					{
+						"de": "chopping block",
+						"en": "tajo de leña",
+						"image": "hackklotz"
+					},
+					{
+						"de": "hand saw",
+						"en": "serrucho",
+						"image": "fuchsschwanz"
+					}
+				]
+			},
+			{
+				"title": "Storm and dust · tormenta y polvo",
+				"items": [
+					{
+						"de": "safety goggles",
+						"en": "gafas protectoras",
+						"image": "schutzbrille"
+					},
+					{
+						"de": "dust cloud",
+						"en": "nube de polvo",
+						"image": "enb_dust_cloud"
+					},
+					{
+						"de": "wet sheet",
+						"en": "sábana mojada",
+						"image": "enb_wet_sheet"
+					},
+					{
+						"de": "windbreak",
+						"en": "cortavientos (hilera de árboles)",
+						"image": "enb_windbreak"
+					},
+					{
+						"de": "tumbleweed",
+						"en": "planta rodadora",
+						"image": "enb_tumbleweed"
+					},
+					{
+						"de": "silo",
+						"en": "silo",
+						"image": "enb_silo"
+					},
+					{
+						"de": "grain elevator",
+						"en": "elevador de granos",
+						"image": "enb_grain_elevator"
+					},
+					{
+						"de": "barbed wire",
+						"en": "alambre de púas",
+						"image": "enb_barbed_wire"
+					},
+					{
+						"de": "wheat",
+						"en": "trigo",
+						"image": "enb_wheat"
+					},
+					{
+						"de": "fodder",
+						"en": "forraje",
+						"image": "enb_fodder"
+					}
+				]
+			},
+			{
+				"title": "Hard times · tiempos difíciles",
+				"items": [
+					{
+						"de": "pulley",
+						"en": "polea",
+						"image": "flaschenzug"
+					},
+					{
+						"de": "migrant",
+						"en": "migrante",
+						"image": "enb_migrant"
+					},
+					{
+						"de": "foreclosure",
+						"en": "ejecución hipotecaria",
+						"image": "enb_foreclosure"
+					},
+					{
+						"de": "topsoil",
+						"en": "capa superficial del suelo",
+						"image": "enb_topsoil"
+					},
+					{
+						"de": "soil",
+						"en": "suelo, tierra",
+						"image": "bk_erde"
+					},
+					{
+						"de": "grassland",
+						"en": "pastizal, pradera",
+						"image": "enb_grassland"
+					},
+					{
+						"de": "dust storm",
+						"en": "tormenta de polvo",
+						"image": "enb_dust_storm"
+					},
+					{
+						"de": "crop rotation",
+						"en": "rotación de cultivos",
+						"image": "enb_crop_rotation"
+					},
+					{
+						"de": "bread line",
+						"en": "fila para recibir pan gratis",
+						"image": "enb_bread_line"
+					},
+					{
+						"de": "shack",
+						"en": "choza",
+						"image": "enb_shack"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She had been farming there for six years.",
+				"en": "Llevaba seis años cultivando allí."
+			},
+			{
+				"de": "She was about to hang the laundry.",
+				"en": "Estaba a punto de tender la ropa."
+			},
+			{
+				"de": "Having left the farm, they drove west.",
+				"en": "Habiendo dejado la finca, manejaron al oeste."
+			},
+			{
+				"de": "The dust is said to have reached Washington.",
+				"en": "Se dice que el polvo llegó hasta Washington."
+			},
+			{
+				"de": "Farmers plowed up the grass.",
+				"en": "Los agricultores araron el pasto."
+			},
+			{
+				"de": "They hung wet sheets over the windows.",
+				"en": "Colgaron sábanas mojadas sobre las ventanas."
+			},
+			{
+				"de": "In minutes the afternoon turned into night.",
+				"en": "En minutos la tarde se volvió noche."
+			},
+			{
+				"de": "Banks took the land.",
+				"en": "Los bancos se quedaron con la tierra."
+			},
+			{
+				"de": "Millions of people left the Plains.",
+				"en": "Millones de personas dejaron las llanuras."
+			},
+			{
+				"de": "The government planted millions of trees.",
+				"en": "El gobierno plantó millones de árboles."
+			},
+			{
+				"de": "The rain returned around 1939.",
+				"en": "La lluvia volvió hacia 1939."
+			},
+			{
+				"de": "In the end, she stayed.",
+				"en": "Al final, se quedó."
+			}
+		],
+		"more": "Also on the road · también en la carretera"
+	},
+	"opener": {
+		"photo": "b2en41_dust_opener",
+		"caption": "A long, straight road in the Oklahoma Panhandle, with a line of power poles beside dry yellow grass.",
+		"questions": [
+			"What do you notice about the land in this picture?",
+			"How do you think it feels to drive for hours on a road like this?",
+			"What could happen to a flat land like this if no rain comes for years?"
+		],
+		"fact": "El Panhandle (\"mango de sartén\") es una franja larga y estrecha del noroeste de Oklahoma. La tierra es casi plana, y el cielo parece muy grande. En esta región, y en el Panhandle de Texas, se vivieron algunas de las peores tormentas de polvo de la historia de Estados Unidos.",
+		"en": {
+			"caption": "Una carretera larga y recta del Panhandle de Oklahoma, con una fila de postes eléctricos junto a pasto amarillo y seco.",
+			"questions": [
+				"¿Qué notas de la tierra en esta imagen?",
+				"¿Cómo crees que se siente manejar horas por una carretera así?",
+				"¿Qué podría pasar con una tierra plana como esta si no llueve durante años?"
+			]
+		},
+		"labels": [
+			{
+				"de": "crossarm",
+				"en": "travesaño",
+				"x": 75,
+				"y": 15
+			},
+			{
+				"de": "insulator",
+				"en": "aislador",
+				"x": 77,
+				"y": 11,
+				"side": "left"
+			},
+			{
+				"de": "power pole",
+				"en": "poste de electricidad",
+				"x": 69,
+				"y": 40
+			},
+			{
+				"de": "wheat field",
+				"en": "campo de trigo",
+				"x": 55,
+				"y": 48
+			},
+			{
+				"de": "plains",
+				"en": "llanuras",
+				"x": 88,
+				"y": 53,
+				"side": "left"
+			},
+			{
+				"de": "line of poles",
+				"en": "fila de postes",
+				"x": 23,
+				"y": 43
+			},
+			{
+				"de": "dry grass",
+				"en": "pasto seco",
+				"x": 62,
+				"y": 63
+			},
+			{
+				"de": "stubble",
+				"en": "rastrojo",
+				"x": 84,
+				"y": 70,
+				"side": "left"
+			},
+			{
+				"de": "road edge",
+				"en": "borde de la carretera",
+				"x": 34,
+				"y": 69
+			},
+			{
+				"de": "tire tracks",
+				"en": "huellas de neumáticos",
+				"x": 8,
+				"y": 68
+			},
+			{
+				"de": "cracked asphalt",
+				"en": "asfalto agrietado",
+				"x": 14,
+				"y": 84
+			}
+		]
+	},
+	"reading": {
+		"title": "Black Sunday",
+		"intro": "El grupo de Ms. Grant llega al Panhandle de Oklahoma. Dale, un agricultor que vive allí, cuenta cómo su abuela Edna vivió la tormenta de polvo del 14 de abril de 1935 (los detalles personales son inventados; los hechos históricos son verdaderos).",
+		"photos": [
+			{
+				"photo": "b2en41_dust_read1",
+				"caption": "A field of dry prairie grass on the high plains of Oklahoma, under a wide sky."
+			},
+			{
+				"photo": "b2en41_dust_read2",
+				"caption": "A huge wall of dust coming toward a Texas town in the 1930s, from an old photograph."
+			}
+		],
+		"lines": [
+			{
+				"who": "Dale",
+				"de": "Welcome to the Oklahoma Panhandle. For thousands of years, native prairie grass held this soil in place."
+			},
+			{
+				"who": "Omar",
+				"de": "What happened to the grass?"
+			},
+			{
+				"who": "Dale",
+				"de": "In the 1910s and 1920s, wheat prices were high and tractors were new. Farmers plowed up millions of acres. Having removed the grass, they had nothing left to protect the soil."
+			},
+			{
+				"who": "Ana",
+				"de": "And then the rain stopped?"
+			},
+			{
+				"who": "Dale",
+				"de": "A drought began in the early 1930s. My grandmother Edna had been farming here for six years when the big storms came."
+			},
+			{
+				"who": "Tom",
+				"de": "What was it like?"
+			},
+			{
+				"who": "Dale",
+				"de": "On Sunday, April 14, 1935, the day was warm and clear. Edna was about to hang the laundry when she saw a black wall on the horizon."
+			},
+			{
+				"who": "Ben",
+				"de": "A wall of dust?"
+			},
+			{
+				"who": "Dale",
+				"de": "Yes. In minutes the afternoon turned into night. Nobody could see a hand in front of their face."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "What did the families do?"
+			},
+			{
+				"who": "Dale",
+				"de": "They hung wet sheets over the windows and put wet cloths over the children's faces. Many children and old people got sick."
+			},
+			{
+				"who": "Tom",
+				"de": "Is it true that the dust reached Washington?"
+			},
+			{
+				"who": "Dale",
+				"de": "A year earlier, dust is said to have reached Washington, D.C. People there saw the sky turn dark, far from the farms."
+			},
+			{
+				"who": "Ana",
+				"de": "Why didn't everyone leave?"
+			},
+			{
+				"who": "Dale",
+				"de": "Many did. Farmers were in debt, and the banks took their land. Millions of people left the Plains. Many drove west to California to pick fruit, and they were called Okies. Not everyone welcomed them."
+			},
+			{
+				"who": "Omar",
+				"de": "Did anyone try to fix the problem?"
+			},
+			{
+				"who": "Dale",
+				"de": "Yes. The government taught farmers contour plowing and crop rotation, and millions of trees were planted as windbreaks. The Soil Conservation Service was created in 1935."
+			},
+			{
+				"who": "Ben",
+				"de": "And the rain?"
+			},
+			{
+				"who": "Dale",
+				"de": "It came back around 1939 and 1940. Edna stayed. She used to say that she had been waiting for rain for so long that she had forgotten its sound."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Having heard her story, we have a question for tonight's essay: was it right to plow up the grass?"
+			}
+		],
+		"en": "Dale: Bienvenidos al Panhandle de Oklahoma. Durante miles de años, el pasto nativo de la pradera sostuvo este suelo. · Omar: ¿Qué pasó con el pasto? · Dale: En los años 1910 y 1920 el precio del trigo era alto y los tractores eran nuevos. Los agricultores araron millones de acres. Habiendo quitado el pasto, no les quedó nada para proteger el suelo. · Ana: ¿Y entonces dejó de llover? · Dale: En los primeros años 30 empezó una sequía. Mi abuela Edna llevaba seis años cultivando aquí cuando llegaron las grandes tormentas. · Tom: ¿Cómo fue? · Dale: El domingo 14 de abril de 1935, el día era cálido y despejado. Edna estaba a punto de tender la ropa cuando vio una pared negra en el horizonte. · Ben: ¿Una pared de polvo? · Dale: Sí. En minutos la tarde se volvió noche. Nadie veía su mano delante de la cara. · Ms. Grant: ¿Qué hicieron las familias? · Dale: Colgaron sábanas mojadas sobre las ventanas y pusieron paños mojados sobre la cara de los niños. Muchos niños y ancianos se enfermaron. · Tom: ¿Es verdad que el polvo llegó a Washington? · Dale: Un año antes, se dice que el polvo llegó a Washington, D.C. Allí la gente vio oscurecerse el cielo, lejos de las fincas. · Ana: ¿Por qué no se fueron todos? · Dale: Muchos se fueron. Los agricultores tenían deudas y los bancos se quedaron con sus tierras. Millones de personas dejaron las llanuras. Muchos manejaron al oeste, a California, a recoger fruta, y los llamaban Okies. No todos los recibieron bien. · Omar: ¿Alguien trató de arreglar el problema? · Dale: Sí. El gobierno enseñó a los agricultores el arado por curvas de nivel y la rotación de cultivos, y se plantaron millones de árboles como cortavientos. El Servicio de Conservación de Suelos se creó en 1935. · Ben: ¿Y la lluvia? · Dale: Volvió hacia 1939 y 1940. Edna se quedó. Solía decir que había esperado la lluvia durante tanto tiempo que había olvidado su sonido. · Ms. Grant: Habiendo escuchado su historia, tenemos una pregunta para el ensayo de esta noche: ¿estuvo bien arar el pasto?",
+		"fact": "El domingo 14 de abril de 1935 se conoce como Black Sunday (domingo negro). Fue una de las peores tormentas de polvo de esos años. La novela *Las uvas de la ira* (1939), de John Steinbeck, cuenta la historia de una familia que se va al oeste.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "For thousands of years, the soil was held in place by",
+						"options": [
+							"prairie grass",
+							"trees",
+							"crops"
+						],
+						"answer": "prairie grass",
+						"after": "."
+					},
+					{
+						"before": "Farmers plowed up the grass because wheat prices were",
+						"options": [
+							"low",
+							"high",
+							"unknown"
+						],
+						"answer": "high",
+						"after": "."
+					},
+					{
+						"before": "Edna saw a black wall of dust when she was about to",
+						"options": [
+							"hang the laundry",
+							"feed the cows",
+							"go to church"
+						],
+						"answer": "hang the laundry",
+						"after": "."
+					},
+					{
+						"before": "Families put wet",
+						"options": [
+							"hats",
+							"boots",
+							"sheets"
+						],
+						"answer": "sheets",
+						"after": "over the windows."
+					},
+					{
+						"before": "Many people who went to California were called",
+						"options": [
+							"Texans",
+							"Settlers",
+							"Okies"
+						],
+						"answer": "Okies",
+						"after": "."
+					},
+					{
+						"before": "The rain came back around",
+						"options": [
+							"1930",
+							"1939",
+							"1950"
+						],
+						"answer": "1939",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The drought began in the early",
+						"after": ".",
+						"answer": "1930s"
+					},
+					{
+						"before": "In minutes the afternoon turned into",
+						"after": ".",
+						"answer": "night"
+					},
+					{
+						"before": "Many farmers were in",
+						"after": "and the banks took their land.",
+						"answer": "debt"
+					},
+					{
+						"before": "Millions of",
+						"after": "were planted as windbreaks.",
+						"answer": "trees"
+					},
+					{
+						"before": "The Soil Conservation Service was created in",
+						"after": ".",
+						"answer": "1935"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "had been doing · was about to · having left · is said to",
+			"subheading": "Repaso: los pasados del nivel en una sola historia",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four tools for a story",
+					"head": [
+						{
+							"text": "herramienta"
+						},
+						{
+							"text": "para qué"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**had been** + -ing",
+							"algo que duró hasta un momento del pasado",
+							"Edna **had been farming** for six years."
+						],
+						[
+							"**was / were about to** + verbo",
+							"justo antes de que pasara algo",
+							"She **was about to hang** the laundry."
+						],
+						[
+							"**Having** + participio",
+							"una acción terminó antes de otra",
+							"**Having left** the farm, they drove west."
+						],
+						[
+							"**is said to have** + participio",
+							"lo que se dice de un hecho pasado",
+							"The dust **is said to have reached** Washington."
+						]
+					],
+					"note": "La historia siempre empieza con el pasado simple (*the day was clear*); el *past perfect* y el *past perfect continuous* aclaran lo que pasó antes."
+				},
+				{
+					"kind": "pairs",
+					"title": "One story",
+					"rows": [
+						{
+							"a": "Edna **had been waiting** for rain for years.",
+							"b": "Edna llevaba años esperando la lluvia."
+						},
+						{
+							"a": "She **was about to hang** the laundry when it got dark.",
+							"b": "Estaba a punto de tender la ropa cuando oscureció."
+						},
+						{
+							"a": "**Having seen** the wall of dust, she ran inside.",
+							"b": "Habiendo visto la pared de polvo, corrió adentro."
+						},
+						{
+							"a": "The storm **is said to have lasted** for hours.",
+							"b": "Se dice que la tormenta duró horas."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Order of a story",
+					"head": [
+						"antes",
+						"el momento",
+						"después"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She had been farming for six years"
+								},
+								{
+									"de": "when the storm came,"
+								},
+								{
+									"de": "and she stayed."
+								}
+							],
+							"en": "Llevaba seis años cultivando cuando llegó la tormenta, y se quedó."
+						},
+						{
+							"cells": [
+								{
+									"de": "Having lost the crop,"
+								},
+								{
+									"de": "the family"
+								},
+								{
+									"de": "left in the fall."
+								}
+							],
+							"en": "Habiendo perdido la cosecha, la familia se fue en otoño."
+						},
+						{
+							"cells": [
+								{
+									"de": "Edna was about to go out"
+								},
+								{
+									"de": "when the sky"
+								},
+								{
+									"de": "turned black."
+								}
+							],
+							"en": "Edna estaba a punto de salir cuando el cielo se puso negro."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "About to",
+					"text": "*Was about to* dice que algo iba a pasar en ese mismo momento: *I was about to call you when you called me.* Es más inmediato que *was going to*, que solo dice un plan."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She",
+						"options": [
+							"was farm",
+							"has been farming",
+							"had been farming"
+						],
+						"answer": "had been farming",
+						"after": "for six years when the storm came."
+					},
+					{
+						"before": "He was",
+						"options": [
+							"about to leave",
+							"about leaving",
+							"about leave"
+						],
+						"answer": "about to leave",
+						"after": "when the phone rang."
+					},
+					{
+						"before": "",
+						"options": [
+							"Leaving have",
+							"To have left",
+							"Having left"
+						],
+						"answer": "Having left",
+						"after": "the farm, they drove west."
+					},
+					{
+						"before": "The storm is said",
+						"options": [
+							"lasting",
+							"to have lasted",
+							"to last have"
+						],
+						"answer": "to have lasted",
+						"after": "for hours."
+					},
+					{
+						"before": "By 1935, many farmers",
+						"options": [
+							"lost",
+							"had lost",
+							"were lose"
+						],
+						"answer": "had lost",
+						"after": "their land."
+					},
+					{
+						"before": "They",
+						"options": [
+							"had been waiting",
+							"has been waiting",
+							"had wait"
+						],
+						"answer": "had been waiting",
+						"after": "for rain for years."
+					}
+				]
+			},
+			"fact": "En un relato escrito, el pasado simple cuenta lo que pasó, el past perfect lo que pasó antes y el participio con *Having* ahorra palabras. Este repaso te da un modelo corto para contar un año o un día importante."
+		},
+		{
+			"heading": "for · against · in the end",
+			"subheading": "El ensayo de opinión: una posición, dos lados y una conclusión",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The four parts",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué haces"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**1 · introduction**",
+							"presentas el tema y tu posición",
+							"**In my view**, plowing up the grass was a mistake."
+						],
+						[
+							"**2 · argument for**",
+							"das una razón a favor y un ejemplo",
+							"**First**, high wheat prices made farming profitable."
+						],
+						[
+							"**3 · argument against**",
+							"das una razón en contra y la respondes",
+							"**However**, the soil had nothing to protect it."
+						],
+						[
+							"**4 · conclusion**",
+							"cierras con tu posición",
+							"**In the end**, the cost was too high."
+						]
+					],
+					"note": "Un ensayo de opinión suele tener cuatro párrafos como máximo, en un registro formal y sin contracciones: *do not*, no *don't*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Connectors",
+					"rows": [
+						{
+							"a": "**First**, wheat prices were high. **Moreover**, tractors were cheap.",
+							"b": "Primero, los precios del trigo eran altos. Además, los tractores eran baratos."
+						},
+						{
+							"a": "**On the one hand**, farmers wanted to earn money.",
+							"b": "Por un lado, los agricultores querían ganar dinero."
+						},
+						{
+							"a": "**On the other hand**, the grass protected the soil.",
+							"b": "Por otro lado, el pasto protegía el suelo."
+						},
+						{
+							"a": "**As a result**, the dust storms began.",
+							"b": "Como resultado, empezaron las tormentas de polvo."
+						},
+						{
+							"a": "**In conclusion**, the grass should have stayed.",
+							"b": "En conclusión, el pasto debió haberse quedado."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Reasons, with an example",
+					"head": [
+						"posición",
+						"razón",
+						"ejemplo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "For: farming was profitable"
+								},
+								{
+									"de": "Wheat prices were high"
+								},
+								{
+									"de": "in the 1910s."
+								}
+							],
+							"en": "A favor: cultivar daba ganancias; el trigo tenía precios altos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Against: the soil was unprotected"
+								},
+								{
+									"de": "Without grass, the wind"
+								},
+								{
+									"de": "carried the soil away."
+								}
+							],
+							"en": "En contra: el suelo quedó sin protección; sin pasto, el viento se llevó la tierra."
+						},
+						{
+							"cells": [
+								{
+									"de": "In the end: the cost"
+								},
+								{
+									"de": "was too high"
+								},
+								{
+									"de": "for millions of families."
+								}
+							],
+							"en": "Al final: el costo fue demasiado alto para millones de familias."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Say it with care",
+					"text": "Para opinar con cuidado, usa *It is often said that…*, *It could be argued that…* o *Even if…, …*. Cada párrafo necesita una idea y un ejemplo. Y en la conclusión no agregues ideas nuevas: repite tu posición con otras palabras."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "",
+						"options": [
+							"On my view",
+							"With my view",
+							"In my view"
+						],
+						"answer": "In my view",
+						"after": ", the farmers made a mistake."
+					},
+					{
+						"before": "",
+						"options": [
+							"At first of all",
+							"First",
+							"Firstly of all"
+						],
+						"answer": "First",
+						"after": ", wheat prices were high."
+					},
+					{
+						"before": "The land was dry. ",
+						"options": [
+							"However",
+							"Although",
+							"Because"
+						],
+						"answer": "However",
+						"after": ", the farmers kept plowing."
+					},
+					{
+						"before": "There was no rain. ",
+						"options": [
+							"Although",
+							"In contrast",
+							"As a result"
+						],
+						"answer": "As a result",
+						"after": ", the crops died."
+					},
+					{
+						"before": "",
+						"options": [
+							"At the conclusion of",
+							"In conclusion",
+							"For conclusion"
+						],
+						"answer": "In conclusion",
+						"after": ", the grass should have stayed."
+					},
+					{
+						"before": "Moreover, tractors",
+						"options": [
+							"were cheap",
+							"cheap were",
+							"was cheap"
+						],
+						"answer": "were cheap",
+						"after": "."
+					}
+				]
+			},
+			"fact": "En un ensayo escrito para un examen o una clase, se aprecia la estructura más que la opinión. Se puede escribir a favor o en contra, pero cada postura necesita razones claras y un ejemplo concreto."
+		}
+	],
+	"document": {
+		"photo": "b2en41_dust_doc",
+		"caption": "The front page of a newspaper, April 15, 1935",
+		"intro": "La primera página de un periódico inventado, con la fecha del día siguiente a la tormenta del 14 de abril de 1935. Los titulares y los nombres son inventados. Léela y contesta.",
+		"fact": "En los años treinta, los periódicos locales eran la fuente principal de noticias en el campo. Muchos llegaban por correo o se vendían por solo unos centavos.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the front page",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The newspaper is called The Panhandle",
+						"after": ".",
+						"answer": "Courier"
+					},
+					{
+						"before": "The page is from Monday, April",
+						"after": ", 1935.",
+						"answer": "15"
+					},
+					{
+						"before": "The storm hit at",
+						"after": "o'clock on Sunday afternoon.",
+						"answer": "four"
+					},
+					{
+						"before": "Families hung wet",
+						"after": "over their windows.",
+						"answer": "sheets"
+					},
+					{
+						"before": "The paper costs three",
+						"after": ".",
+						"answer": "cents"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The headline says the afternoon turned into",
+						"options": [
+							"winter",
+							"night",
+							"morning"
+						],
+						"answer": "night",
+						"after": "."
+					},
+					{
+						"before": "The storm had been building for weeks after a long",
+						"options": [
+							"drought",
+							"flood",
+							"war"
+						],
+						"answer": "drought",
+						"after": "."
+					},
+					{
+						"before": "Schools in the county are",
+						"options": [
+							"open as usual",
+							"moving",
+							"closed"
+						],
+						"answer": "closed",
+						"after": "on Monday."
+					},
+					{
+						"before": "The weather box says there will be more",
+						"options": [
+							"rain",
+							"snow",
+							"dust"
+						],
+						"answer": "dust",
+						"after": "on Tuesday."
+					},
+					{
+						"before": "People are advised to keep their",
+						"options": [
+							"lights off",
+							"windows closed",
+							"doors open"
+						],
+						"answer": "windows closed",
+						"after": "."
+					},
+					{
+						"before": "Many people are sick with a",
+						"options": [
+							"dust cough",
+							"fever from heat",
+							"broken leg"
+						],
+						"answer": "dust cough",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "He",
+					"options": [
+						"has been work",
+						"had been working",
+						"was worked"
+					],
+					"answer": "had been working",
+					"after": "on the farm for ten years when the drought came."
+				},
+				{
+					"before": "She was",
+					"options": [
+						"about calling",
+						"about to call",
+						"about called"
+					],
+					"answer": "about to call",
+					"after": "when the lights went out."
+				},
+				{
+					"before": "",
+					"options": [
+						"Having sold",
+						"To have sold",
+						"Selling had"
+					],
+					"answer": "Having sold",
+					"after": "the land, they moved to California."
+				},
+				{
+					"before": "The year is said",
+					"options": [
+						"to be had",
+						"being",
+						"to have been"
+					],
+					"answer": "to have been",
+					"after": "the worst of the decade."
+				},
+				{
+					"before": "They",
+					"options": [
+						"had hoped",
+						"has been hoping",
+						"hoped had"
+					],
+					"answer": "had hoped",
+					"after": "for rain, but it never came."
+				},
+				{
+					"before": "By the time the bank called, he",
+					"options": [
+						"already left",
+						"was already leave",
+						"had already left"
+					],
+					"answer": "had already left",
+					"after": "."
+				},
+				{
+					"before": "We were about to",
+					"options": [
+						"leaving",
+						"leave",
+						"left"
+					],
+					"answer": "leave",
+					"after": "when the storm hit."
+				},
+				{
+					"before": "",
+					"options": [
+						"Not having",
+						"Having not",
+						"Not to have"
+					],
+					"answer": "Not having",
+					"after": "any water, they could not clean the house."
+				}
+			]
+		},
+		{
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: soil, migrant, foreclosure, windbreak, tumbleweed, wheat, fodder, goggles.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Without grass, the wind carried the",
+					"after": "away.",
+					"answer": "soil"
+				},
+				{
+					"before": "Many farmers lost their land to a bank",
+					"after": ".",
+					"answer": "foreclosure"
+				},
+				{
+					"before": "A row of trees made a",
+					"after": "for the farmhouse.",
+					"answer": "windbreak"
+				},
+				{
+					"before": "A dry",
+					"after": "rolled across the road.",
+					"answer": "tumbleweed"
+				},
+				{
+					"before": "Farmers grew",
+					"after": "on the Plains.",
+					"answer": "wheat"
+				},
+				{
+					"before": "The cows needed",
+					"after": "for the winter.",
+					"answer": "fodder"
+				},
+				{
+					"before": "The workers wore safety",
+					"after": "in the dust.",
+					"answer": "goggles"
+				},
+				{
+					"before": "A family of",
+					"after": "workers drove west to pick fruit.",
+					"answer": "migrant"
+				}
+			]
+		},
+		{
+			"title": "On the farm",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"scythe",
+				"harrow",
+				"flail",
+				"milking stool",
+				"feed trough",
+				"pulley"
+			],
+			"right": [
+				"una herramienta para cortar pasto o trigo a mano",
+				"un banquito bajo para sentarse al ordeñar",
+				"una máquina con dientes que rompe la tierra después de arar",
+				"una caja larga donde comen los animales",
+				"una rueda con una cuerda para levantar algo pesado",
+				"un palo largo con otro palo atado para golpear el grano"
+			],
+			"answers": [
+				0,
+				2,
+				5,
+				1,
+				3,
+				4
+			]
+		},
+		{
+			"title": "A radio call-in show",
+			"instruction": "Escucha el programa de radio con Joan, Carl y Priya. Es otra historia, no la de Edna. Escribe la palabra o el número que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Carl eats out once in a ___ moon.",
+					"answer": "blue"
+				},
+				{
+					"prompt": "Priya's rent went up ___ dollars.",
+					"answer": "200"
+				},
+				{
+					"prompt": "For Priya, that was the last ___.",
+					"answer": "straw"
+				},
+				{
+					"prompt": "Priya is on the ___ about moving.",
+					"answer": "fence"
+				},
+				{
+					"prompt": "Her family lives ___ hours away.",
+					"answer": "three"
+				},
+				{
+					"prompt": "The mayor answers questions after the ___.",
+					"answer": "news"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Tell the story",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Having",
+					"options": [
+						"remove",
+						"removed",
+						"to remove"
+					],
+					"answer": "removed",
+					"after": "the grass, the farmers had nothing to protect the soil."
+				},
+				{
+					"before": "Edna",
+					"options": [
+						"was farm",
+						"has farmed",
+						"had been farming"
+					],
+					"answer": "had been farming",
+					"after": "for six years when the storm came."
+				},
+				{
+					"before": "She was",
+					"options": [
+						"about to",
+						"about",
+						"going"
+					],
+					"answer": "about to",
+					"after": "hang the laundry."
+				},
+				{
+					"before": "The dust is said",
+					"options": [
+						"reaching",
+						"to reach have",
+						"to have reached"
+					],
+					"answer": "to have reached",
+					"after": "Washington, D.C."
+				},
+				{
+					"before": "In my view, the farmers",
+					"options": [
+						"should have kept",
+						"should keep have",
+						"should had kept"
+					],
+					"answer": "should have kept",
+					"after": "some of the grass."
+				},
+				{
+					"before": "We have looked at both sides. ",
+					"options": [
+						"In conclusion",
+						"First",
+						"On the other hand"
+					],
+					"answer": "In conclusion",
+					"after": ", plowing up the prairie was a mistake."
+				},
+				{
+					"before": "Wheat prices were high; ",
+					"options": [
+						"however",
+						"moreover",
+						"therefore"
+					],
+					"answer": "moreover",
+					"after": ", tractors were cheap."
+				},
+				{
+					"before": "There was no rain. ",
+					"options": [
+						"On the other hand",
+						"As a result",
+						"In my view"
+					],
+					"answer": "As a result",
+					"after": ", the crops failed."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Llevaba seis años cultivando. → She had ___ farming for six years.",
+					"answer": "been"
+				},
+				{
+					"prompt": "Estaba a punto de salir. → I was about ___ leave.",
+					"answer": "to"
+				},
+				{
+					"prompt": "Se dice que el polvo llegó lejos. → The dust is ___ to have gone far.",
+					"answer": "said"
+				},
+				{
+					"prompt": "Como resultado, las cosechas murieron. → As a ___, the crops died.",
+					"answer": "result"
+				},
+				{
+					"prompt": "Por un lado… por otro lado. → On the ___ hand… On the other hand.",
+					"answer": "one"
+				},
+				{
+					"prompt": "Al final, se quedó. → In the ___, she stayed.",
+					"answer": "end"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "On the farm",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "sense",
+					"label": "",
+					"answer": "scythe"
+				},
+				{
+					"image": "egge",
+					"label": "",
+					"answer": "harrow"
+				},
+				{
+					"image": "melkschemel",
+					"label": "",
+					"answer": "milking stool"
+				},
+				{
+					"image": "futtertrog",
+					"label": "",
+					"answer": "feed trough"
+				},
+				{
+					"image": "pumpe",
+					"label": "",
+					"answer": "hand pump"
+				},
+				{
+					"image": "scheunentor",
+					"label": "",
+					"answer": "barn door"
+				},
+				{
+					"image": "schutzbrille",
+					"label": "",
+					"answer": "safety goggles"
+				},
+				{
+					"image": "einmachglas",
+					"label": "",
+					"answer": "canning jar"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "The hard years · los años duros",
+				"items": [
+					{
+						"de": "go broke",
+						"en": "quebrar, arruinarse",
+						"eg": "Many farmers *went broke* in the 1930s."
+					},
+					{
+						"de": "stick it out",
+						"en": "aguantar hasta el final",
+						"eg": "Edna *stuck it out* until the rain returned."
+					},
+					{
+						"de": "get by",
+						"en": "arreglárselas",
+						"eg": "They *got by* with very little."
+					},
+					{
+						"de": "run dry",
+						"en": "quedarse sin agua",
+						"eg": "The creek *ran dry* in July."
+					},
+					{
+						"de": "pack up",
+						"en": "empacar y partir",
+						"eg": "They *packed up* and drove west."
+					},
+					{
+						"de": "pull through",
+						"en": "salir adelante",
+						"eg": "The family *pulled through*."
+					}
+				]
+			},
+			{
+				"title": "Opinion words · palabras de opinión",
+				"items": [
+					{
+						"de": "in favor of",
+						"en": "a favor de",
+						"eg": "Some people were *in favor of* new farming methods."
+					},
+					{
+						"de": "contend",
+						"en": "sostener (una opinión)",
+						"eg": "Historians *contend* that the farmers had no choice."
+					},
+					{
+						"de": "point out",
+						"en": "señalar",
+						"eg": "The essay *points out* the risks."
+					},
+					{
+						"de": "on balance",
+						"en": "en conjunto, en balance",
+						"eg": "*On balance*, the plan failed."
+					},
+					{
+						"de": "reckon",
+						"en": "suponer, opinar",
+						"eg": "I *reckon* the rain would have come."
+					},
+					{
+						"de": "take the view",
+						"en": "opinar, adoptar la postura",
+						"eg": "I *take the view* that the cost was high."
+					}
+				]
+			},
+			{
+				"title": "Connectors · conectores",
+				"items": [
+					{
+						"de": "moreover",
+						"en": "además",
+						"eg": "*Moreover*, tractors were cheap."
+					},
+					{
+						"de": "however",
+						"en": "sin embargo",
+						"eg": "*However*, the soil had no protection."
+					},
+					{
+						"de": "consequently",
+						"en": "en consecuencia",
+						"eg": "*Consequently*, the dust storms began."
+					},
+					{
+						"de": "ultimately",
+						"en": "en última instancia",
+						"eg": "*Ultimately*, many families left."
+					},
+					{
+						"de": "whereas",
+						"en": "mientras que",
+						"eg": "Wheat paid well, *whereas* the soil suffered."
+					},
+					{
+						"de": "in conclusion",
+						"en": "en conclusión",
+						"eg": "*In conclusion*, the grass should have stayed."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: went broke, stuck it out, ran dry, in favor of, point out, on balance.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "After three dry summers, the well",
+					"after": ", and the family had to carry water.",
+					"answer": "ran dry"
+				},
+				{
+					"before": "When the shop lost its customers, the owner",
+					"after": "and closed it.",
+					"answer": "went broke"
+				},
+				{
+					"before": "The team was losing, but the coach",
+					"after": "and finished the season.",
+					"answer": "stuck it out"
+				},
+				{
+					"before": "Most of the town was",
+					"after": "the new library, but a few were against it.",
+					"answer": "in favor of"
+				},
+				{
+					"before": "Let me",
+					"after": "a mistake in the first paragraph.",
+					"answer": "point out"
+				},
+				{
+					"before": "",
+					"after": ", the new schedule is better than the old one.",
+					"answer": "On balance"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 10.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "She seems ___ have forgotten the key.",
+					"answer": "to"
+				},
+				{
+					"prompt": "He regrets ___ said that.",
+					"answer": "having"
+				},
+				{
+					"prompt": "We needn't ___ hurried; the train was late.",
+					"answer": "have"
+				},
+				{
+					"prompt": "There is no ___ they will agree.",
+					"answer": "way"
+				},
+				{
+					"prompt": "If I ___ braver, I would have said yes.",
+					"answer": "were"
+				},
+				{
+					"prompt": "I'd rather you ___ here. (not smoke)",
+					"answer": "didn't smoke"
+				},
+				{
+					"prompt": "Take ___ of the good weather.",
+					"answer": "advantage"
+				},
+				{
+					"prompt": "___ frozen by the frost, the plants died.",
+					"answer": "Having been"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "An opinion essay",
+			"intro": "Lee cómo defiende Ben una posición en cuatro párrafos, con conectores y un ejemplo en cada uno.",
+			"model": {
+				"by": "Ben, on the question of the evening",
+				"de": "In my view, the farmers made a mistake, although it is easy to say this today.\nFirst, wheat prices were high, and tractors made the work easy. Moreover, nobody had told them what would happen to the soil.\nHowever, the grass had protected the land for thousands of years. As a result, the first dry years turned the fields into dust.\nIn conclusion, they should have kept some of the grass, but they cannot be blamed for hoping.",
+				"en": "En mi opinión, los agricultores cometieron un error, aunque hoy es fácil decirlo.\nPrimero, los precios del trigo eran altos y los tractores hacían fácil el trabajo. Además, nadie les había dicho qué pasaría con el suelo.\nSin embargo, el pasto había protegido la tierra durante miles de años. Como resultado, los primeros años secos convirtieron los campos en polvo.\nEn conclusión, debieron haber conservado parte del pasto, pero no se les puede culpar por tener esperanza."
+			},
+			"task": {
+				"title": "My essay",
+				"instruction": "Cinco frases para un ensayo sobre un tema que elijas: tu posición, un argumento a favor, uno en contra, una respuesta y la conclusión.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In my view"
+					},
+					{
+						"before": "First"
+					},
+					{
+						"before": "However"
+					},
+					{
+						"before": "As a result"
+					},
+					{
+						"before": "In conclusion"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "In my view, cities should have more trees. First, trees give shade. However, they need water. As a result, cities must plan carefully. In conclusion, the benefits are bigger than the costs."
+			},
+			"checklist": [
+				"tu posición clara en la primera frase (*In my view…*)",
+				"un argumento a favor y uno en contra, unidos con *First…*, *Moreover…* o *However…*",
+				"una conclusión que repite tu posición (*In conclusion…*) sin ideas nuevas"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo contar una historia con had been doing, was about to y having + participio",
+		"Puedo decir lo que se dice de un hecho pasado con is said to have",
+		"Puedo escribir un ensayo de opinión con una introducción, argumentos y una conclusión",
+		"Puedo hablar de la sequía, la tierra y los años difíciles del Dust Bowl"
+	]
+}

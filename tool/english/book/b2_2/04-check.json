@@ -1,0 +1,1692 @@
+{
+	"id": "check",
+	"long": true,
+	"n": 4,
+	"title": "It seems to be true",
+	"subtitle": "Las palabras de prudencia (tend to, it seems, arguably, apparently) y los relativos formales (whom, whose, in which, whatever)",
+	"world": "A newsroom in Kansas City, Missouri",
+	"accent": "blue",
+	"quiz": "en_b2_2_hedging",
+	"listenQuiz": "en_b2_2_listen_fact_check",
+	"speakQuiz": "en_b2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Online, checking a story, the city buses",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_dictation",
+				"for": "The newsroom visit",
+				"note": "Escribe lo que oyes: frases de noticias y de ciencia con palabras de prudencia."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Tend to, it seems, arguably, apparently",
+				"note": "Elige la palabra de prudencia que encaja en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_relative_advanced",
+				"for": "Whom, whose, in which, whatever",
+				"note": "Elige el relativo formal correcto."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "The fact-check card",
+				"note": "Más frases para decir lo que sabes sin afirmar de más."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Exercises 1 and 3",
+				"note": "Más práctica de las palabras de prudencia."
+			},
+			{
+				"quiz": "en_b2_2_relative_advanced",
+				"for": "Exercise 2",
+				"note": "Más práctica de los relativos formales."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Exercises 4 and 6",
+				"note": "Más práctica de las palabras de prudencia: di cuánto sabes."
+			},
+			{
+				"quiz": "en_b2_2_relative_advanced",
+				"for": "Exercise 7",
+				"note": "Más práctica de los relativos formales."
+			},
+			{
+				"quiz": "en_b2_2_listen_fact_check",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha a Dana y Luis, los periodistas de este capítulo, con otro rumor: el de un puente, no el de los autobuses."
+			},
+			{
+				"quiz": "en_b2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta cómo decir lo que sabes con cuidado."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de internet, de comprobar una noticia y de los autobuses de la ciudad. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "Online · en internet",
+				"items": [
+					{
+						"de": "timeline",
+						"en": "cronología; línea de tiempo",
+						"image": "enb_timeline"
+					},
+					{
+						"de": "hashtag",
+						"en": "etiqueta (#)",
+						"image": "enb_hashtag"
+					},
+					{
+						"de": "username",
+						"en": "nombre de usuario",
+						"image": "enb_username"
+					},
+					{
+						"de": "follower",
+						"en": "seguidor",
+						"image": "enb_follower"
+					},
+					{
+						"de": "comment section",
+						"en": "sección de comentarios",
+						"image": "enb_comment_section"
+					},
+					{
+						"de": "chain message",
+						"en": "mensaje en cadena",
+						"image": "enb_chain_message"
+					},
+					{
+						"de": "algorithm",
+						"en": "algoritmo",
+						"image": "enb_algorithm"
+					},
+					{
+						"de": "filter bubble",
+						"en": "burbuja de filtros",
+						"image": "enb_filter_bubble"
+					},
+					{
+						"de": "echo chamber",
+						"en": "cámara de eco",
+						"image": "enb_echo_chamber"
+					}
+				]
+			},
+			{
+				"title": "Checking a story · comprobar una noticia",
+				"items": [
+					{
+						"de": "news desk",
+						"en": "mesa de redacción",
+						"image": "enb_news_desk"
+					},
+					{
+						"de": "tip-off",
+						"en": "soplo, aviso confidencial",
+						"image": "enb_tip_off"
+					},
+					{
+						"de": "whistleblower",
+						"en": "denunciante interno",
+						"image": "enb_whistleblower"
+					},
+					{
+						"de": "primary source",
+						"en": "fuente primaria",
+						"image": "enb_primary_source"
+					},
+					{
+						"de": "briefing",
+						"en": "sesión informativa",
+						"image": "enb_briefing"
+					},
+					{
+						"de": "memo",
+						"en": "memorando",
+						"image": "enb_memo"
+					},
+					{
+						"de": "transcript",
+						"en": "transcripción",
+						"image": "enb_transcript"
+					},
+					{
+						"de": "image search",
+						"en": "búsqueda de imágenes",
+						"image": "enb_image_search"
+					},
+					{
+						"de": "off the record",
+						"en": "extraoficial",
+						"image": "enb_off_the_record"
+					}
+				]
+			},
+			{
+				"title": "The city buses · los autobuses de la ciudad",
+				"items": [
+					{
+						"de": "transit agency",
+						"en": "empresa o agencia de transporte",
+						"image": "enb_public_transit"
+					},
+					{
+						"de": "bus route",
+						"en": "ruta de autobús",
+						"image": "enb_bus_route"
+					},
+					{
+						"de": "fare box",
+						"en": "caja de cobro del autobús",
+						"image": "enb_fare_box"
+					},
+					{
+						"de": "bus driver",
+						"en": "conductor de autobús",
+						"image": "fahrer"
+					},
+					{
+						"de": "card reader",
+						"en": "lector de tarjetas",
+						"image": "enb_card_reader"
+					},
+					{
+						"de": "contactless",
+						"en": "sin contacto",
+						"image": "enb_contactless"
+					},
+					{
+						"de": "public records",
+						"en": "registros públicos",
+						"image": "enb_public_records"
+					},
+					{
+						"de": "outlet",
+						"en": "medio de comunicación",
+						"image": "enb_outlet"
+					},
+					{
+						"de": "newsletter",
+						"en": "boletín por correo",
+						"image": "enb_newsletter"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Buses tend to run late in the snow.",
+				"en": "Los autobuses suelen retrasarse con nieve."
+			},
+			{
+				"de": "It seems that the post is a joke.",
+				"en": "Parece que la publicación es una broma."
+			},
+			{
+				"de": "The photo appears to be old.",
+				"en": "La foto parece ser antigua."
+			},
+			{
+				"de": "Apparently, the shop is closing.",
+				"en": "Al parecer, la tienda cierra."
+			},
+			{
+				"de": "According to the city, nothing changes.",
+				"en": "Según la ciudad, no cambia nada."
+			},
+			{
+				"de": "As far as I know, the road is open.",
+				"en": "Hasta donde sé, la carretera está abierta."
+			},
+			{
+				"de": "She is arguably the best reporter here.",
+				"en": "Se podría decir que es la mejor reportera de aquí."
+			},
+			{
+				"de": "I agree with you up to a point.",
+				"en": "Estoy de acuerdo contigo hasta cierto punto."
+			},
+			{
+				"de": "The man to whom I spoke works for the city.",
+				"en": "El hombre con quien hablé trabaja para la ciudad."
+			},
+			{
+				"de": "Whoever wrote it did not check the facts.",
+				"en": "Quien lo haya escrito no comprobó los datos."
+			}
+		],
+		"more": "More careful words · más palabras de prudencia"
+	},
+	"opener": {
+		"photo": "b2en42_check_opener",
+		"caption": "A green hill in Kansas City, with a fountain, an old train station and tall buildings behind it.",
+		"questions": [
+			"Is the lawn big or small?",
+			"Is the sky clear or cloudy?",
+			"What is in front of the tall buildings?"
+		],
+		"fact": "Kansas City está en el estado de Missouri, a orillas de un río. En la foto se ve la estación de tren, un edificio grande de principios del siglo XX, y detrás los edificios altos del centro.",
+		"en": {
+			"caption": "Una colina verde en Kansas City, con una fuente, una vieja estación de tren y edificios altos detrás.",
+			"questions": [
+				"¿El césped es grande o pequeño?",
+				"¿El cielo está despejado o nublado?",
+				"¿Qué hay delante de los edificios altos?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"en": "cielo",
+				"x": 50,
+				"y": 12,
+				"image": "himmel"
+			},
+			{
+				"de": "skyscraper",
+				"en": "rascacielos",
+				"x": 18,
+				"y": 36
+			},
+			{
+				"de": "train station",
+				"en": "estación de tren",
+				"x": 38,
+				"y": 47
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"x": 29,
+				"y": 56,
+				"image": "cpd_baum"
+			},
+			{
+				"de": "fountain",
+				"en": "fuente",
+				"x": 64,
+				"y": 56,
+				"image": "springbrunnen"
+			},
+			{
+				"de": "grassy slope",
+				"en": "ladera de césped",
+				"x": 55,
+				"y": 73,
+				"image": "bk_rasen"
+			},
+			{
+				"de": "path",
+				"en": "camino",
+				"x": 30,
+				"y": 90,
+				"image": "weg"
+			},
+			{
+				"de": "office building",
+				"en": "edificio de oficinas",
+				"x": 78,
+				"y": 49,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "City says",
+		"intro": "Ms. Grant lleva a la clase a la redacción de un periódico de Kansas City. Una publicación dice que los autobuses dejarán de aceptar efectivo, y la editora y el reportero tienen que decidir qué pueden publicar.",
+		"photos": [
+			{
+				"photo": "b2en42_check_read1",
+				"caption": "Metal printing type for Chinese characters, kept in wooden trays. For a long time, newspapers were set by hand, one piece of type at a time."
+			},
+			{
+				"photo": "b2en42_check_read2",
+				"caption": "A fare box on a city bus. A notice on it says that the exact coin fare is required."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Welcome to Kansas City, everyone. This is the newsroom of a local paper. My friend Dana is the editor."
+			},
+			{
+				"who": "Dana",
+				"de": "Welcome! This is the desk at which Luis works. He is the reporter whose story went online this morning."
+			},
+			{
+				"who": "Tom",
+				"de": "Is it true that buses will stop taking cash on Monday? It's all over my phone."
+			},
+			{
+				"who": "Dana",
+				"de": "That is exactly what we are checking. Apparently, the city will take only cards from Monday."
+			},
+			{
+				"who": "Ana",
+				"de": "Who says so?"
+			},
+			{
+				"who": "Luis",
+				"de": "Whoever started it did not sign it. The post has a picture of a card reader and no name."
+			},
+			{
+				"who": "Ben",
+				"de": "I know a bus driver whom I trust. As far as I know, nothing changes on Monday."
+			},
+			{
+				"who": "Dana",
+				"de": "That is useful, but it is only one driver. Drivers tend to hear the news late."
+			},
+			{
+				"who": "Omar",
+				"de": "So can you print that the post is false?"
+			},
+			{
+				"who": "Dana",
+				"de": "Not yet. It seems that the post is false, but whatever we print must be true."
+			},
+			{
+				"who": "Luis",
+				"de": "I called the transit office. According to a spokesperson, cash will still be accepted on every route."
+			},
+			{
+				"who": "Ana",
+				"de": "Then it's false!"
+			},
+			{
+				"who": "Dana",
+				"de": "Up to a point. The city is testing cards on two routes, and that may be where the rumor began."
+			},
+			{
+				"who": "Tom",
+				"de": "So the post is partly true?"
+			},
+			{
+				"who": "Dana",
+				"de": "Arguably it is a true story told in the wrong way. Our headline will be: \"Buses will keep taking cash, city says.\""
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Notice the words. Not \"the post is false,\" but \"city says.\" A good paper reports what it knows and where it comes from."
+			},
+			{
+				"who": "Omar",
+				"de": "And if the city changes its mind?"
+			},
+			{
+				"who": "Dana",
+				"de": "Then we print a correction, wherever the story appeared. Whenever we are wrong, we say so."
+			},
+			{
+				"who": "Tom",
+				"de": "Next time I'll check a post before I share it. And I'll ask a real person."
+			},
+			{
+				"who": "Dana",
+				"de": "Then you are already a better reader than most. Come on, I'll show you the printing room."
+			}
+		],
+		"en": "Ms. Grant: Bienvenidos a Kansas City. Esta es la redacción de un periódico local. Mi amiga Dana es la editora. · Dana: ¡Bienvenidos! Este es el escritorio en el que trabaja Luis. Es el reportero cuya noticia salió esta mañana en internet. · Tom: ¿Es verdad que los autobuses dejarán de aceptar efectivo el lunes? Está por todo mi teléfono. · Dana: Eso es justo lo que estamos comprobando. Al parecer, la ciudad solo aceptará tarjetas desde el lunes. · Ana: ¿Quién lo dice? · Luis: Quien lo haya empezado no lo firmó. La publicación tiene una foto de un lector de tarjetas y ningún nombre. · Ben: Conozco a un conductor de autobús en quien confío. Hasta donde sé, el lunes no cambia nada. · Dana: Es útil, pero es un solo conductor. Los conductores suelen enterarse tarde de las noticias. · Omar: ¿Entonces pueden publicar que la publicación es falsa? · Dana: Todavía no. Parece que la publicación es falsa, pero lo que publiquemos tiene que ser verdad. · Luis: Llamé a la oficina de transporte. Según una vocera, se seguirá aceptando efectivo en todas las rutas. · Ana: ¡Entonces es falsa! · Dana: Hasta cierto punto. La ciudad está probando tarjetas en dos rutas, y quizá ahí empezó el rumor. · Tom: ¿O sea que la publicación es en parte verdad? · Dana: Se podría decir que es una historia verdadera contada de mala manera. Nuestro titular será: «Los autobuses seguirán aceptando efectivo, dice la ciudad». · Ms. Grant: Fíjense en las palabras. No «la publicación es falsa», sino «dice la ciudad». Un buen periódico cuenta lo que sabe y de dónde viene. · Omar: ¿Y si la ciudad cambia de opinión? · Dana: Entonces publicamos una corrección, dondequiera que haya aparecido la historia. Siempre que nos equivocamos, lo decimos. · Tom: La próxima vez compruebo una publicación antes de compartirla. Y le preguntaré a una persona real. · Dana: Entonces ya eres mejor lector que la mayoría. Vamos, les enseño la sala de impresión.",
+		"fact": "Un titular prudente cuenta de dónde viene el dato: «city says», «according to the report». Así el periódico no afirma lo que no puede comprobar.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The viral post says that buses will stop taking",
+						"options": [
+							"cash",
+							"cards"
+						],
+						"after": "on Monday.",
+						"answer": "cash"
+					},
+					{
+						"before": "The post has a picture of a card reader, but no",
+						"options": [
+							"date",
+							"name"
+						],
+						"after": ".",
+						"answer": "name"
+					},
+					{
+						"before": "Ben says that, as far as he knows,",
+						"options": [
+							"nothing changes",
+							"everything changes"
+						],
+						"after": "on Monday.",
+						"answer": "nothing changes"
+					},
+					{
+						"before": "Dana says that drivers tend to hear the news",
+						"options": [
+							"early",
+							"late"
+						],
+						"after": ".",
+						"answer": "late"
+					},
+					{
+						"before": "According to the spokesperson, cash will still be accepted on",
+						"options": [
+							"no route",
+							"every route"
+						],
+						"after": ".",
+						"answer": "every route"
+					},
+					{
+						"before": "The city is testing cards on",
+						"options": [
+							"two routes",
+							"all routes"
+						],
+						"after": ".",
+						"answer": "two routes"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dana is the",
+						"after": "of the paper.",
+						"answer": "editor"
+					},
+					{
+						"before": "Luis is the reporter whose story went",
+						"after": "this morning.",
+						"answer": "online"
+					},
+					{
+						"before": "Dana says the post seems to be false, but they must be",
+						"after": ".",
+						"answer": "sure"
+					},
+					{
+						"before": "The headline says: \"Buses will keep taking cash, city",
+						"after": ".\"",
+						"answer": "says"
+					},
+					{
+						"before": "If the city changes its mind, they will print a",
+						"after": ".",
+						"answer": "correction"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Tend to, it seems, arguably",
+			"subheading": "Cómo decir lo que sabes sin afirmar de más",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Words of care",
+					"head": [
+						{
+							"text": "expresión"
+						},
+						{
+							"text": "la usas para…"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"tend to + verbo",
+							"decir lo que pasa casi siempre",
+							"Drivers **tend to** hear the news late."
+						],
+						[
+							"it seems that / seem to",
+							"decir lo que parece",
+							"**It seems that** the post is false."
+						],
+						[
+							"appear to be",
+							"decir lo que parece, de forma más formal",
+							"The photo **appears to be** old."
+						],
+						[
+							"apparently",
+							"algo que has oído, sin comprobarlo",
+							"**Apparently**, the city will take only cards."
+						],
+						[
+							"according to + fuente",
+							"decir de dónde viene el dato",
+							"**According to** a spokesperson, cash stays."
+						],
+						[
+							"as far as I know",
+							"decir lo que sabes tú",
+							"**As far as I know**, nothing changes."
+						]
+					],
+					"note": "Ninguna de estas formas dice «es falso»; todas dicen **cuánto sabes** y **de dónde lo sabes**."
+				},
+				{
+					"kind": "pairs",
+					"title": "Strong and careful",
+					"rows": [
+						{
+							"a": "Drivers hear the news late.",
+							"b": "Drivers **tend to** hear the news late."
+						},
+						{
+							"a": "The post is false.",
+							"b": "**It seems that** the post is false."
+						},
+						{
+							"a": "She is the best reporter here.",
+							"b": "She is **arguably** the best reporter here."
+						},
+						{
+							"a": "I agree with you.",
+							"b": "I agree with you **up to a point**."
+						}
+					],
+					"note": "La segunda frase de cada par es más fácil de defender si alguien encuentra una excepción."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"inicio",
+						"sujeto",
+						"verbo / forma de prudencia",
+						"resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": ""
+								},
+								{
+									"de": "The photo"
+								},
+								{
+									"de": "appears to be"
+								},
+								{
+									"de": "old."
+								}
+							],
+							"en": "La foto parece ser antigua."
+						},
+						{
+							"cells": [
+								{
+									"de": ""
+								},
+								{
+									"de": "Drivers"
+								},
+								{
+									"de": "tend to hear"
+								},
+								{
+									"de": "the news late."
+								}
+							],
+							"en": "Los conductores suelen enterarse tarde."
+						},
+						{
+							"cells": [
+								{
+									"de": "According to the city,"
+								},
+								{
+									"de": "cash"
+								},
+								{
+									"de": "will stay"
+								},
+								{
+									"de": "on every route."
+								}
+							],
+							"en": "Según la ciudad, el efectivo se queda en todas las rutas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«According to me»",
+					"text": "En español dices «según yo», pero en inglés **no** se dice *according to me*. Para tu opinión usa *in my opinion*, *I think* o *as far as I know*. *According to* es solo para una fuente: *according to the report*. Y *apparently* no significa «claramente»: significa «al parecer, según he oído»."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Cats",
+						"options": [
+							"tends",
+							"tend",
+							"tending"
+						],
+						"after": "to sleep a lot.",
+						"answer": "tend"
+					},
+					{
+						"before": "It",
+						"options": [
+							"seem",
+							"seeming",
+							"seems"
+						],
+						"after": "that the shop is closed.",
+						"answer": "seems"
+					},
+					{
+						"before": "The photo",
+						"options": [
+							"appears to be",
+							"appears being",
+							"appears be"
+						],
+						"after": "old.",
+						"answer": "appears to be"
+					},
+					{
+						"before": "The post says the bridge will close, but",
+						"options": [
+							"according to me",
+							"as far as I know",
+							"in my own"
+						],
+						"after": "nothing has changed.",
+						"answer": "as far as I know"
+					},
+					{
+						"before": "She is",
+						"options": [
+							"arguably",
+							"arguable",
+							"argue"
+						],
+						"after": "the best player in the team.",
+						"answer": "arguably"
+					},
+					{
+						"before": "I agree with you",
+						"options": [
+							"up to a place",
+							"until a point",
+							"up to a point"
+						],
+						"after": ", but not completely.",
+						"answer": "up to a point"
+					}
+				]
+			},
+			"fact": "En un artículo de periódico, *allegedly* y *reportedly* marcan algo que dicen otros; *apparently* se oye más en la conversación."
+		},
+		{
+			"heading": "Whom, whose, in which, whatever",
+			"subheading": "Los relativos formales y las palabras que significan «sea lo que sea»",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Formal relative words",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "la usas para…"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"whom",
+							"la persona (objeto o tras preposición)",
+							"The reporter to **whom** I spoke is called Luis."
+						],
+						[
+							"whose",
+							"de quién (persona o cosa)",
+							"Luis is the reporter **whose** story went online."
+						],
+						[
+							"in / at / for which",
+							"cosa tras preposición",
+							"The desk at **which** he works is by the window."
+						],
+						[
+							"some / many of whom",
+							"de los cuales",
+							"He has three sisters, two of **whom** are reporters."
+						],
+						[
+							"whatever / whoever",
+							"no importa cuál / quién",
+							"**Whatever** we print must be true."
+						],
+						[
+							"wherever / whenever",
+							"dondequiera / siempre que",
+							"**Whenever** we are wrong, we say so."
+						]
+					],
+					"note": "La preposición pasa **delante** del relativo: *the desk at which he works* (y no *the desk which he works at* en un texto formal)."
+				},
+				{
+					"kind": "pairs",
+					"title": "Talking and writing",
+					"rows": [
+						{
+							"a": "The man I spoke to.",
+							"b": "The man **to whom** I spoke."
+						},
+						{
+							"a": "The street she lives on.",
+							"b": "The street **on which** she lives."
+						},
+						{
+							"a": "The town he comes from.",
+							"b": "The town **from which** he comes."
+						},
+						{
+							"a": "I don't care what you choose.",
+							"b": "**Whatever** you choose, I'll be happy."
+						}
+					],
+					"note": "A la izquierda, cómo se habla. A la derecha, cómo se escribe en un texto formal."
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"persona o cosa",
+						"preposición",
+						"relativo",
+						"resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The reporter"
+								},
+								{
+									"de": "to"
+								},
+								{
+									"de": "whom"
+								},
+								{
+									"de": "I spoke is called Luis."
+								}
+							],
+							"en": "El reportero con quien hablé se llama Luis."
+						},
+						{
+							"cells": [
+								{
+									"de": "The newsroom"
+								},
+								{
+									"de": "in"
+								},
+								{
+									"de": "which"
+								},
+								{
+									"de": "we met is quiet."
+								}
+							],
+							"en": "La redacción en la que nos reunimos es tranquila."
+						},
+						{
+							"cells": [
+								{
+									"de": "The editor"
+								},
+								{
+									"de": ""
+								},
+								{
+									"de": "whose"
+								},
+								{
+									"de": "story won is here."
+								}
+							],
+							"en": "La editora cuya historia ganó está aquí."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The man to who I spoke»",
+					"text": "Después de una preposición, con personas, es **whom**, no *who*: *to whom*, *with whom*, *for whom*. Y *whose* no es *who's*: *who's* es *who is* (*Who's the editor?*). Y no uses dos preposiciones: *the desk at which he works*, **no** *the desk at which he works at*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The woman",
+						"options": [
+							"whose",
+							"which",
+							"whom"
+						],
+						"after": "I called works for the city.",
+						"answer": "whom"
+					},
+					{
+						"before": "The newsroom in",
+						"options": [
+							"which",
+							"whom",
+							"whose"
+						],
+						"after": "we met is quiet.",
+						"answer": "which"
+					},
+					{
+						"before": "The editor",
+						"options": [
+							"whom",
+							"whose",
+							"which"
+						],
+						"after": "story won the prize is here.",
+						"answer": "whose"
+					},
+					{
+						"before": "Take a seat",
+						"options": [
+							"wherever",
+							"whoever",
+							"whatever"
+						],
+						"after": "you like.",
+						"answer": "wherever"
+					},
+					{
+						"before": "The prize goes to",
+						"options": [
+							"whatever",
+							"whenever",
+							"whoever"
+						],
+						"after": "finds the error first.",
+						"answer": "whoever"
+					},
+					{
+						"before": "The people for",
+						"options": [
+							"which",
+							"whom",
+							"whose"
+						],
+						"after": "the test was made are riders.",
+						"answer": "whom"
+					}
+				]
+			},
+			"fact": "En la conversación casi siempre se dice *the person I spoke to*. La forma *to whom* es para cartas, informes y textos formales."
+		}
+	],
+	"document": {
+		"photo": "b2en42_check_doc",
+		"caption": "A fact-check card from a local paper",
+		"intro": "Una ficha de comprobación de datos como las que publican algunos periódicos. El periódico, las personas y los números son inventados; los hechos de fondo son los del texto que acabas de leer.",
+		"fact": "Muchos periódicos tienen una sección de comprobación de datos. Suelen terminar con un veredicto, como «mostly false» (mayormente falso), y con la fecha de la última actualización.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the card",
+				"instruction": "Lee la ficha y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The claim says that buses will stop taking",
+						"after": "on Monday.",
+						"answer": "cash"
+					},
+					{
+						"before": "The verdict is \"mostly",
+						"after": ".\"",
+						"answer": "false"
+					},
+					{
+						"before": "The card test is on two",
+						"after": ".",
+						"answer": "routes"
+					},
+					{
+						"before": "The post has no",
+						"after": ".",
+						"answer": "name"
+					},
+					{
+						"before": "The card was last updated on",
+						"after": ".",
+						"answer": "Thursday"
+					}
+				]
+			},
+			{
+				"title": "What does the card say?",
+				"instruction": "Rodea lo que dice la ficha.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The paper asked",
+						"options": [
+							"a radio station",
+							"the transit office"
+						],
+						"after": "about the claim.",
+						"answer": "the transit office"
+					},
+					{
+						"before": "A spokesperson said that cash will be accepted on",
+						"options": [
+							"every route",
+							"two routes"
+						],
+						"after": ".",
+						"answer": "every route"
+					},
+					{
+						"before": "The driver said, \"As far as I know, nothing",
+						"options": [
+							"changes",
+							"stops"
+						],
+						"after": ".\"",
+						"answer": "changes"
+					},
+					{
+						"before": "The source of the post is",
+						"options": [
+							"the city",
+							"unknown"
+						],
+						"after": ".",
+						"answer": "unknown"
+					},
+					{
+						"before": "If the city changes its plan, the paper will",
+						"options": [
+							"update the card",
+							"delete the card"
+						],
+						"after": ".",
+						"answer": "update the card"
+					},
+					{
+						"before": "The card says the claim is",
+						"options": [
+							"completely true",
+							"mostly false"
+						],
+						"after": ".",
+						"answer": "mostly false"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word of care?",
+			"instruction": "Rodea la forma que completa la frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I am not sure, but",
+					"options": [
+						"obviously",
+						"certainly",
+						"apparently"
+					],
+					"after": "the bus stop has moved.",
+					"answer": "apparently"
+				},
+				{
+					"before": "Birds",
+					"options": [
+						"tend",
+						"tends",
+						"tending"
+					],
+					"after": "to fly south in winter.",
+					"answer": "tend"
+				},
+				{
+					"before": "It",
+					"options": [
+						"seem",
+						"seems",
+						"seeming"
+					],
+					"after": "that the road is closed.",
+					"answer": "seems"
+				},
+				{
+					"before": "The post says there will be no cash, but",
+					"options": [
+						"as far as I know",
+						"according to me",
+						"in my own"
+					],
+					"after": "nothing changes.",
+					"answer": "as far as I know"
+				},
+				{
+					"before": "She is",
+					"options": [
+						"arguable",
+						"argue",
+						"arguably"
+					],
+					"after": "the best reporter in the city.",
+					"answer": "arguably"
+				},
+				{
+					"before": "I agree with you",
+					"options": [
+						"up to a place",
+						"up to a point",
+						"until a point"
+					],
+					"after": ", but not completely.",
+					"answer": "up to a point"
+				},
+				{
+					"before": "The photo",
+					"options": [
+						"appears to be",
+						"appears being",
+						"appears be"
+					],
+					"after": "very old.",
+					"answer": "appears to be"
+				},
+				{
+					"before": "\"It is a fact that…\" is",
+					"options": [
+						"weaker",
+						"shorter",
+						"stronger"
+					],
+					"after": "than \"It seems that…\".",
+					"answer": "stronger"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe el relativo que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The reporter to",
+					"after": "I spoke is called Luis.",
+					"answer": "whom"
+				},
+				{
+					"before": "She is the editor",
+					"after": "paper won a prize.",
+					"answer": "whose"
+				},
+				{
+					"before": "The newsroom in",
+					"after": "we met is on the third floor.",
+					"answer": "which"
+				},
+				{
+					"before": "Call me",
+					"after": "you are ready.",
+					"answer": "whenever"
+				},
+				{
+					"before": "He has three brothers, two of",
+					"after": "live abroad.",
+					"answer": "whom"
+				},
+				{
+					"before": "I will find the answer,",
+					"after": "it takes.",
+					"answer": "whatever"
+				},
+				{
+					"before": "You can sit",
+					"after": "you like.",
+					"answer": "wherever"
+				},
+				{
+					"before": "The man",
+					"after": "car was stolen called the police.",
+					"answer": "whose"
+				}
+			]
+		},
+		{
+			"title": "What does it mean?",
+			"instruction": "Une cada expresión con lo que significa.",
+			"kind": "match",
+			"left": [
+				"apparently",
+				"as far as I know",
+				"arguably",
+				"up to a point",
+				"tend to",
+				"according to"
+			],
+			"right": [
+				"hasta donde yo sé",
+				"suelen, tienden a",
+				"al parecer, según dicen",
+				"de acuerdo con una fuente",
+				"hasta cierto punto",
+				"se podría argumentar que"
+			],
+			"answers": [
+				2,
+				0,
+				5,
+				4,
+				1,
+				3
+			]
+		},
+		{
+			"title": "Say it with care",
+			"instruction": "Escribe la palabra que falta para decir lo mismo, con prudencia.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Birds usually fly south in winter. → Birds ___ to fly south in winter.",
+					"answer": "tend"
+				},
+				{
+					"prompt": "«Al parecer, la tienda cierra» → ___, the shop is closing.",
+					"answer": "Apparently"
+				},
+				{
+					"prompt": "«Según el informe…» → ___ the report, the bus leaves at six.",
+					"answer": "According to"
+				},
+				{
+					"prompt": "«Hasta donde sé…» → As far as I ___, the road is open.",
+					"answer": "know"
+				},
+				{
+					"prompt": "«Se podría decir que es la mejor» → She is ___ the best.",
+					"answer": "arguably"
+				},
+				{
+					"prompt": "«Parece que va a llover» → It ___ that it will rain.",
+					"answer": "seems"
+				},
+				{
+					"prompt": "«Hasta cierto punto» → I agree up to a ___.",
+					"answer": "point"
+				},
+				{
+					"prompt": "«Estoy de acuerdo, pero solo en parte» → I agree ___ to a point.",
+					"answer": "up"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Check it before you publish it",
+			"instruction": "Escucha la grabación otra vez: Dana y Luis, los periodistas de este capítulo, comprueban otro rumor, el de un puente (no el de los autobuses). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The post was shared forty ___ times.",
+					"answer": "thousand"
+				},
+				{
+					"prompt": "The account seems to have been created last ___.",
+					"answer": "week"
+				},
+				{
+					"prompt": "The photo shows an empty bridge with a big ___.",
+					"answer": "crane"
+				},
+				{
+					"prompt": "The spokesperson said the bridge will close for two ___.",
+					"answer": "weekends"
+				},
+				{
+					"prompt": "Dana says the memo appears to be ___, according to the city.",
+					"answer": "false"
+				},
+				{
+					"prompt": "Dana wants a ___ line if the city changes anything.",
+					"answer": "correction"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "How sure am I?",
+			"instruction": "Escribe cada expresión en la columna que corresponde: dices que estás seguro o que no estás seguro.",
+			"kind": "sort",
+			"columns": [
+				"I am sure",
+				"I am not sure"
+			],
+			"words": [
+				"it is a fact that",
+				"without any doubt",
+				"it seems that",
+				"apparently",
+				"arguably",
+				"everybody knows that",
+				"it appears that",
+				"as far as I know"
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				1,
+				1,
+				0,
+				1,
+				1
+			]
+		},
+		{
+			"title": "Which relative word?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The woman",
+					"options": [
+						"whose",
+						"whom",
+						"which"
+					],
+					"after": "I called works for the city.",
+					"answer": "whom"
+				},
+				{
+					"before": "The newsroom in",
+					"options": [
+						"whom",
+						"whose",
+						"which"
+					],
+					"after": "we met is quiet.",
+					"answer": "which"
+				},
+				{
+					"before": "The editor",
+					"options": [
+						"whose",
+						"whom",
+						"which"
+					],
+					"after": "story won the prize is here.",
+					"answer": "whose"
+				},
+				{
+					"before": "Take a seat",
+					"options": [
+						"whoever",
+						"wherever",
+						"whatever"
+					],
+					"after": "you like.",
+					"answer": "wherever"
+				},
+				{
+					"before": "We will print",
+					"options": [
+						"whatever",
+						"whoever",
+						"wherever"
+					],
+					"after": "the city confirms.",
+					"answer": "whatever"
+				},
+				{
+					"before": "The prize goes to",
+					"options": [
+						"whatever",
+						"whenever",
+						"whoever"
+					],
+					"after": "finds the error first.",
+					"answer": "whoever"
+				},
+				{
+					"before": "The people for",
+					"options": [
+						"which",
+						"whom",
+						"whose"
+					],
+					"after": "the test was made are riders.",
+					"answer": "whom"
+				},
+				{
+					"before": "The test, the results of",
+					"options": [
+						"which",
+						"whom",
+						"whose"
+					],
+					"after": "we do not know yet, runs on two routes.",
+					"answer": "which"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Careful claims · afirmar con cuidado",
+				"items": [
+					{
+						"de": "overstate",
+						"en": "exagerar, afirmar de más",
+						"eg": "Do not *overstate* what you know."
+					},
+					{
+						"de": "oversimplify",
+						"en": "simplificar demasiado",
+						"eg": "To say \"the post is false\" *oversimplifies* the story."
+					},
+					{
+						"de": "tentative",
+						"en": "provisional, poco seguro",
+						"eg": "The results are only *tentative*."
+					},
+					{
+						"de": "seemingly",
+						"en": "aparentemente",
+						"eg": "The driver is *seemingly* the only one who knows."
+					},
+					{
+						"de": "doubtful",
+						"en": "dudoso",
+						"eg": "It is *doubtful* that the story is true."
+					},
+					{
+						"de": "dubious",
+						"en": "sospechoso, poco fiable",
+						"eg": "The source of the post is *dubious*."
+					}
+				]
+			},
+			{
+				"title": "Checking · comprobar",
+				"items": [
+					{
+						"de": "corroborate",
+						"en": "corroborar, confirmar con otra fuente",
+						"eg": "A second source can *corroborate* the story."
+					},
+					{
+						"de": "substantiate",
+						"en": "fundamentar, probar con pruebas",
+						"eg": "Nobody could *substantiate* the claim."
+					},
+					{
+						"de": "verifiable",
+						"en": "verificable",
+						"eg": "A *verifiable* fact can be checked by anyone."
+					},
+					{
+						"de": "cross-check",
+						"en": "cotejar, contrastar",
+						"eg": "She *cross-checked* the dates in two documents."
+					},
+					{
+						"de": "trace",
+						"en": "rastrear, seguir el origen de",
+						"eg": "They *traced* the photo to a news site."
+					},
+					{
+						"de": "track down",
+						"en": "localizar, dar con",
+						"eg": "Luis *tracked down* the real notice."
+					}
+				]
+			},
+			{
+				"title": "Reading carefully · leer con cuidado",
+				"items": [
+					{
+						"de": "look into",
+						"en": "investigar, examinar",
+						"eg": "The paper will *look into* the rumor."
+					},
+					{
+						"de": "rule out",
+						"en": "descartar",
+						"eg": "We cannot *rule out* a mistake."
+					},
+					{
+						"de": "come across",
+						"en": "toparse con, encontrar por casualidad",
+						"eg": "I *came across* the post last night."
+					},
+					{
+						"de": "jump to conclusions",
+						"en": "sacar conclusiones precipitadas",
+						"eg": "Do not *jump to conclusions*."
+					},
+					{
+						"de": "grain of salt",
+						"en": "pizca de sal (con cautela)",
+						"eg": "Take every viral post with a *grain of salt*."
+					},
+					{
+						"de": "at face value",
+						"en": "al pie de la letra, tal cual",
+						"eg": "Do not take the headline *at face value*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: look into · corroborate · dubious · overstate · rule out · seemingly.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "A website with no author and no date is a",
+					"after": "source.",
+					"answer": "dubious"
+				},
+				{
+					"before": "The doctor ran more tests to",
+					"after": "other causes.",
+					"answer": "rule out"
+				},
+				{
+					"before": "Two other reporters were able to",
+					"after": "his account.",
+					"answer": "corroborate"
+				},
+				{
+					"before": "To call one rumor \"a crisis\" would",
+					"after": "the problem.",
+					"answer": "overstate"
+				},
+				{
+					"before": "The mayor promised to",
+					"after": "the complaints.",
+					"answer": "look into"
+				},
+				{
+					"before": "The post is",
+					"after": "harmless, but it is not.",
+					"answer": "seemingly"
+				}
+			],
+			"note": "Una palabra se usa sin artículo."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1, 2 y 3: las cleft sentences, la inversión y los verbos para contar lo que dijo otro.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Lo que necesitamos es tiempo» → ___ we need is time.",
+					"answer": "What"
+				},
+				{
+					"prompt": "Not only ___ it long, but it was also narrow.",
+					"answer": "was"
+				},
+				{
+					"prompt": "Tom denied ___ the window. (break)",
+					"answer": "breaking"
+				},
+				{
+					"prompt": "She accused him ___ lying.",
+					"answer": "of"
+				},
+				{
+					"prompt": "Hardly had she arrived ___ it began to rain.",
+					"answer": "when"
+				},
+				{
+					"prompt": "It was the alarm ___ failed.",
+					"answer": "that"
+				},
+				{
+					"prompt": "Little ___ they know that the bridge would fall.",
+					"answer": "did"
+				},
+				{
+					"prompt": "He insisted ___ checking again.",
+					"answer": "on"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A short fact-check",
+			"intro": "Lee cómo Ana escribe una ficha de comprobación para el blog de la clase, con palabras de prudencia. Luego escribe cinco frases sobre un rumor (real o inventado), con tend to, it seems, apparently, according to o arguably.",
+			"model": {
+				"by": "Ana, for the class blog",
+				"de": "Claim: Buses will stop taking cash on Monday.\nIt seems that the claim is mostly false.\nAccording to the transit office, cash stays on every route.\nApparently, the city is testing cards on two routes.\nAs far as I know, nothing else changes.",
+				"en": "Afirmación: los autobuses dejarán de aceptar efectivo el lunes. Parece que la afirmación es en su mayor parte falsa. Según la oficina de transporte, el efectivo se queda en todas las rutas. Al parecer, la ciudad prueba tarjetas en dos rutas. Hasta donde sé, no cambia nada más."
+			},
+			"task": {
+				"title": "A rumor, checked",
+				"instruction": "Cinco frases con palabras de prudencia.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "It seems that",
+						"after": ""
+					},
+					{
+						"before": "According to",
+						"after": ""
+					},
+					{
+						"before": "Apparently,",
+						"after": ""
+					},
+					{
+						"before": "As far as I know,",
+						"after": ""
+					},
+					{
+						"before": "Arguably,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "It seems that the story is true. According to the paper, the school will close. Apparently, the teachers were not told. As far as I know, the date has not been set. Arguably, this is the biggest news of the year."
+			},
+			"checklist": [
+				"cada frase dice **cuánto sabes**: *it seems*, *apparently*, *as far as I know*",
+				"*according to* va con una fuente, nunca con tu opinión (no *according to me*)",
+				"si usas un relativo formal: *to whom*, *in which*, *whose*, nunca *to who*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir lo que sé sin afirmar de más con tend to, it seems, apparently y arguably",
+		"Puedo decir de dónde viene un dato con according to y as far as I know",
+		"Puedo usar whom, whose, in which y whatever en un texto más formal",
+		"Puedo explicar con cuidado si una noticia es verdadera o no"
+	]
+}

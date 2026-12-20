@@ -13,7 +13,7 @@
 
 <Seo
 	title="All courses: German A1–C2 and English for Spanish speakers"
-	description="Two free courses: German from your first Hallo to C2, explained in six languages, and English A1–B1 for Spanish speakers. No account, no ads."
+	description="Two free courses: German from your first Hallo to C2, explained in six languages, and English A1–B2 for Spanish speakers. No account, no ads."
 	path="/courses"
 	jsonLd={[
 		{
@@ -23,7 +23,7 @@
 			url: absoluteUrl('/courses'),
 			itemListElement: [
 				{ '@type': 'ListItem', position: 1, item: { '@type': 'Course', name: 'German A1–C2', url: absoluteUrl('/course/de_cert_a1'), isAccessibleForFree: true, inLanguage: 'de' } },
-				{ '@type': 'ListItem', position: 2, item: { '@type': 'Course', name: 'Inglés A1–B1', url: absoluteUrl('/es/ingles'), isAccessibleForFree: true, inLanguage: 'en' } }
+				{ '@type': 'ListItem', position: 2, item: { '@type': 'Course', name: 'Inglés A1–B2', url: absoluteUrl('/es/ingles'), isAccessibleForFree: true, inLanguage: 'en' } }
 			]
 		}
 	]}

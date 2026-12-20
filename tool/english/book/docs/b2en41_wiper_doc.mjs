@@ -1,0 +1,43 @@
+// A patent page in the style of 1903 (simplified layout; true number and dates of Mary Anderson's patent).
+export default (h) => {
+	const W = 1600, H = 2200;
+	const { t, para } = h;
+	const INK = '#2b2620', GREY = '#6f6657';
+	let b = `<rect width="${W}" height="${H}" fill="#cfc4aa"/>`;
+	const x0 = 110, w0 = W - 220, y0 = 70, h0 = H - 140;
+	b += `<rect x="${x0 + 10}" y="${y0 + 14}" width="${w0}" height="${h0}" fill="#00000030"/>`;
+	b += `<rect x="${x0}" y="${y0}" width="${w0}" height="${h0}" fill="#f3ead2"/>`;
+	b += `<rect x="${x0 + 30}" y="${y0 + 30}" width="${w0 - 60}" height="${h0 - 60}" fill="none" stroke="#b9a97d" stroke-width="3"/>`;
+	b += t(W / 2, y0 + 120, 'UNITED STATES PATENT OFFICE', 52, { font: 'Georgia', weight: 700, fill: INK, anchor: 'middle', spacing: 5 });
+	b += `<line x1="${x0 + 120}" y1="${y0 + 150}" x2="${x0 + w0 - 120}" y2="${y0 + 150}" stroke="${INK}" stroke-width="3"/>`;
+	b += t(W / 2, y0 + 215, 'MARY ANDERSON, OF BIRMINGHAM, ALABAMA', 42, { font: 'Georgia', weight: 700, fill: INK, anchor: 'middle', spacing: 2 });
+	b += t(W / 2, y0 + 300, 'WINDOW CLEANING DEVICE', 64, { font: 'Georgia', weight: 700, fill: INK, anchor: 'middle', spacing: 3 });
+	b += t(W / 2, y0 + 365, 'Patent No. 743,801', 46, { font: 'Georgia', fill: INK, anchor: 'middle' });
+	b += `<line x1="${x0 + 120}" y1="${y0 + 400}" x2="${x0 + w0 - 120}" y2="${y0 + 400}" stroke="${INK}" stroke-width="2"/>`;
+	const L = x0 + 100;
+	b += t(L, y0 + 470, 'Patented November 10, 1903.', 42, { font: 'Georgia', fill: INK });
+	b += t(L, y0 + 530, 'Application filed June 18, 1903.', 42, { font: 'Georgia', fill: INK });
+	b += t(L, y0 + 590, 'No model.', 42, { font: 'Georgia', fill: INK });
+	b += `<line x1="${x0 + 120}" y1="${y0 + 640}" x2="${x0 + w0 - 120}" y2="${y0 + 640}" stroke="${INK}" stroke-width="2"/>`;
+	b += t(W / 2, y0 + 715, 'SPECIFICATION', 40, { font: 'Georgia', weight: 700, fill: GREY, anchor: 'middle', spacing: 4 });
+	const r1 = para('This invention is a device for cleaning the window of a street car in snow and sleet, so that the driver can see the street without opening the window.', { x: L, y: y0 + 790, n: 60, size: 40, lh: 56, font: 'Georgia', fill: INK });
+	b += r1.svg;
+	const r2 = para('The device has a swinging arm. The arm carries a rubber blade, and a lever inside the car moves the arm across the glass.', { x: L, y: r1.y + 30, n: 60, size: 40, lh: 56, font: 'Georgia', fill: INK });
+	b += r2.svg;
+	// drawing: window with arm
+	const dy = r2.y + 70, dx = x0 + 330, dw = 700, dh = 400;
+	b += t(W / 2, dy - 15, 'Fig. 1', 40, { font: 'Georgia', style: 'italic', fill: GREY, anchor: 'middle' });
+	b += `<rect x="${dx}" y="${dy}" width="${dw}" height="${dh}" fill="#e3e8e2" stroke="${INK}" stroke-width="6"/>`;
+	b += `<rect x="${dx + 24}" y="${dy + 24}" width="${dw - 48}" height="${dh - 48}" fill="none" stroke="${INK}" stroke-width="2"/>`;
+	b += `<path d="M ${dx + dw / 2} ${dy + dh - 24} L ${dx + dw / 2 - 250} ${dy + 90}" stroke="${INK}" stroke-width="12" stroke-linecap="round"/>`;
+	b += `<path d="M ${dx + dw / 2 - 250} ${dy + 90} L ${dx + dw / 2 - 250 + 60} ${dy + 82}" stroke="${INK}" stroke-width="10" stroke-linecap="round" opacity="0.5"/>`;
+	b += `<circle cx="${dx + dw / 2}" cy="${dy + dh - 24}" r="20" fill="${INK}"/>`;
+	b += t(dx + dw / 2 + 40, dy + dh - 40, 'lever', 38, { font: 'Georgia', style: 'italic', fill: INK });
+	b += t(dx + 40, dy + 70, 'arm', 38, { font: 'Georgia', style: 'italic', fill: INK });
+	b += `<line x1="${dx + dw / 2 - 215}" y1="${dy + 90}" x2="${dx + dw / 2 - 120}" y2="${dy + 70}" stroke="${GREY}" stroke-width="3"/>`;
+	b += t(dx + dw / 2 - 110, dy + 80, 'rubber blade', 36, { font: 'Georgia', style: 'italic', fill: INK });
+	const r3 = para('In witness whereof I have signed my name to this specification.', { x: L, y: dy + dh + 110, n: 60, size: 40, lh: 56, font: 'Georgia', fill: INK });
+	b += r3.svg;
+	b += t(L + 560, r3.y + 90, 'Mary Anderson', 70, { font: 'Segoe Print', fill: '#1d2f6b', rotate: -2 });
+	return { w: W, h: H, svg: h.svgDoc(W, H, b, '#cfc4aa') };
+};

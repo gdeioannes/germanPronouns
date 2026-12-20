@@ -197,8 +197,8 @@
 	const englishLd = courseLd(
 		{
 			id: ENGLISH_COURSE,
-			name: 'Curso de inglés para hispanohablantes (A1–B1)',
-			tagline: 'Inglés americano explicado en español, de A1 a B1: lecciones cortas, ejercicios con audio y un libro gratis por nivel.'
+			name: 'Curso de inglés para hispanohablantes (A1–B2)',
+			tagline: 'Inglés americano explicado en español, de A1 a B2: lecciones cortas, ejercicios con audio y un libro gratis por nivel.'
 		},
 		{ url: absoluteUrl('/es/ingles'), inLanguage: 'es' }
 	);
@@ -227,12 +227,12 @@
 		: 'Language Quiz: Free German Course & PDF Books, A1–C2 · plus English'}
 	description={lang.limited
 		? t('Free German resources, A1 to C2: {n} five-minute lessons and quizzes with audio, plus twelve free PDF books. No sign-up, no ads.', { n: data.total })
-		: `Free German, A1 to C2: ${data.total} five-minute lessons and quizzes with audio, twelve free PDF books. Plus English A1–B1 for Spanish speakers. No sign-up.`}
+		: `Free German, A1 to C2: ${data.total} five-minute lessons and quizzes with audio, twelve free PDF books. Plus English A1–B2 for Spanish speakers. No sign-up.`}
 	path="/"
 	ogTitle={lang.limited ? t('Language Quiz — Swipe your way to German, free') : 'Language Quiz — Swipe your way to German, free (and English too)'}
 	ogDescription={lang.limited
 		? t('A German course for English speakers living in Germany or moving there: five-minute cards with lessons, quizzes and picture hunts, every sentence spoken, and a book for every level linked to the app. A1 to C2, no account.')
-		: 'A German course for English speakers living in Germany or moving there: five-minute cards with lessons and quizzes, every sentence spoken, and a free book for every level, A1 to C2. Plus a second course: English A1 to B1 for Spanish speakers. No account.'}
+		: 'A German course for English speakers living in Germany or moving there: five-minute cards with lessons and quizzes, every sentence spoken, and a free book for every level, A1 to C2. Plus a second course: English A1 to B2 for Spanish speakers. No account.'}
 	jsonLd={[websiteLd(), jsonLd, englishLd, faqLd]}
 />
 
@@ -261,8 +261,8 @@
 				</li>
 				<li>
 					<a href="/es/ingles" hreflang="es">
-						<strong>English, A1 to B1</strong>
-						<span>For Spanish speakers, explained in Spanish: <i lang="es">Inglés gratis, de A1 a B1</i>. Lessons, audio and a free book per level.</span>
+						<strong>English, A1 to B2</strong>
+						<span>For Spanish speakers, explained in Spanish: <i lang="es">Inglés gratis, de A1 a B2</i>. Lessons, audio and a free book per level.</span>
 					</a>
 				</li>
 			</ul>
@@ -273,7 +273,7 @@
 			<ul>
 				<li>
 					<a href="/es/ingles">
-						<strong>Inglés, de A1 a B1</strong>
+						<strong>Inglés, de A1 a B2</strong>
 						<span>Inglés americano explicado en español: lecciones cortas, ejercicios con audio y un libro gratis por nivel.</span>
 					</a>
 				</li>

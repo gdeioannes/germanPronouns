@@ -1,0 +1,1660 @@
+{
+	"id": "underground",
+	"long": true,
+	"n": 6,
+	"title": "It is said to have started with glue",
+	"subtitle": "It is said that…, He is said to…; la ciudad: downtown, commute, zoning",
+	"world": "Pioneer Square, Seattle, Washington",
+	"accent": "mustard",
+	"quiz": "en_b2_1_passive_reporting",
+	"listenQuiz": "en_b2_1_listen_move",
+	"speakQuiz": "en_b2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Under the street, fire, the city",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_seattle_underground",
+				"for": "The city that raised its streets",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_passive_reporting",
+				"for": "It is said that… / He is said to…",
+				"note": "Elige la forma del passive reporting: to be, to have + participio, that."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_cities",
+				"for": "Life in the city",
+				"note": "Elige la palabra de la ciudad que falta: commute, zoning, suburbs…"
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_read_seattle_underground",
+				"for": "The place on the ticket",
+				"note": "Más datos de Seattle: el incendio, las calles y los pasadizos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_passive_reporting",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de is said to, is believed to y it is said that."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_cities",
+				"for": "Exercises 5 and 6",
+				"note": "Más práctica del vocabulario de la ciudad."
+			},
+			{
+				"quiz": "en_b2_1_listen_move",
+				"for": "Exercise 4 · Listen",
+				"note": "Es la conversación de Mara y Ben del capítulo anterior; esta vez escucha otros datos."
+			},
+			{
+				"quiz": "en_b2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Contesta preguntas sobre la ciudad en una conversación en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del pasadizo bajo la calle, del incendio y de la ciudad de hoy. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "Under the street · bajo la calle",
+				"items": [
+					{
+						"de": "trapdoor",
+						"en": "trampilla",
+						"image": "enb_trapdoor"
+					},
+					{
+						"de": "cellar",
+						"en": "sótano, bodega",
+						"image": "keller"
+					},
+					{
+						"de": "iron column",
+						"en": "columna de hierro",
+						"image": "enb_iron_column"
+					},
+					{
+						"de": "stonework",
+						"en": "obra de piedra",
+						"image": "enb_stonework"
+					},
+					{
+						"de": "cobblestone",
+						"en": "adoquín",
+						"image": "enb_cobblestone"
+					},
+					{
+						"de": "light shaft",
+						"en": "pozo de luz",
+						"image": "enb_light_shaft"
+					},
+					{
+						"de": "passage",
+						"en": "pasadizo",
+						"image": "enb_passage"
+					},
+					{
+						"de": "vault",
+						"en": "bóveda",
+						"image": "enb_vault"
+					},
+					{
+						"de": "storage room",
+						"en": "bodega, cuarto de almacén",
+						"image": "enb_storage_room"
+					},
+					{
+						"de": "street level",
+						"en": "nivel de la calle",
+						"image": "enb_street_level"
+					}
+				]
+			},
+			{
+				"title": "Fire and rebuilding · fuego y reconstrucción",
+				"items": [
+					{
+						"de": "blaze",
+						"en": "incendio grande, llamarada",
+						"image": "enb_blaze"
+					},
+					{
+						"de": "ember",
+						"en": "brasa",
+						"image": "enb_ember"
+					},
+					{
+						"de": "timber",
+						"en": "madera de construcción",
+						"image": "enb_timber"
+					},
+					{
+						"de": "firefighter",
+						"en": "bombero",
+						"image": "enb_firefighter"
+					},
+					{
+						"de": "rubble",
+						"en": "escombros",
+						"image": "enb_rubble"
+					},
+					{
+						"de": "sawmill",
+						"en": "aserradero",
+						"image": "enb_sawmill"
+					},
+					{
+						"de": "building code",
+						"en": "código de construcción",
+						"image": "enb_building_code"
+					},
+					{
+						"de": "street grid",
+						"en": "trazado de las calles",
+						"image": "enb_street_grid"
+					},
+					{
+						"de": "plumbing",
+						"en": "tuberías, instalación sanitaria",
+						"image": "enb_plumbing"
+					},
+					{
+						"de": "mud flats",
+						"en": "terrenos fangosos",
+						"image": "enb_mud_flats"
+					}
+				]
+			},
+			{
+				"title": "The city today · la ciudad de hoy",
+				"items": [
+					{
+						"de": "developer",
+						"en": "constructor, promotor inmobiliario",
+						"image": "enb_developer"
+					},
+					{
+						"de": "congestion",
+						"en": "congestión del tráfico",
+						"image": "enb_congestion"
+					},
+					{
+						"de": "suburbs",
+						"en": "afueras",
+						"image": "enb_suburb"
+					},
+					{
+						"de": "public transit",
+						"en": "transporte público",
+						"image": "enb_public_transit"
+					},
+					{
+						"de": "housing",
+						"en": "vivienda",
+						"image": "enb_housing"
+					},
+					{
+						"de": "zoning",
+						"en": "zonificación (reglas de uso del suelo)",
+						"image": "enb_zoning"
+					},
+					{
+						"de": "transit pass",
+						"en": "pase de transporte",
+						"image": "enb_transit_pass"
+					},
+					{
+						"de": "gentrification",
+						"en": "gentrificación",
+						"image": "enb_gentrification"
+					},
+					{
+						"de": "historic district",
+						"en": "zona histórica",
+						"image": "enb_historic_district"
+					},
+					{
+						"de": "rezoning",
+						"en": "cambio de zonificación",
+						"image": "enb_rezoning"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "It is said that the fire started with glue.",
+				"en": "Se dice que el incendio empezó con pegamento."
+			},
+			{
+				"de": "The fire is said to have started in a workshop.",
+				"en": "Se dice que el incendio empezó en un taller."
+			},
+			{
+				"de": "It is believed that nobody died.",
+				"en": "Se cree que no murió nadie."
+			},
+			{
+				"de": "The glass is said to have turned purple.",
+				"en": "Se dice que el vidrio se puso morado."
+			},
+			{
+				"de": "The passages were considered unhealthy.",
+				"en": "Los pasadizos se consideraban insalubres."
+			},
+			{
+				"de": "Thousands of people are known to have left.",
+				"en": "Se sabe que miles de personas se fueron."
+			},
+			{
+				"de": "My commute takes forty minutes.",
+				"en": "Mi trayecto al trabajo dura cuarenta minutos."
+			},
+			{
+				"de": "The traffic is heavy on Fridays.",
+				"en": "Hay mucho tráfico los viernes."
+			},
+			{
+				"de": "Zoning rules protect the old buildings.",
+				"en": "Las reglas de zonificación protegen los edificios viejos."
+			},
+			{
+				"de": "The mayor is said to be working on a plan.",
+				"en": "Se dice que el alcalde está trabajando en un plan."
+			}
+		],
+		"more": "Also in the square · también en la plaza"
+	},
+	"opener": {
+		"photo": "b2en41_underground_opener",
+		"caption": "Pioneer Square in Seattle: old brick and stone buildings, a tall tower behind them and green trees along the street.",
+		"questions": [
+			"Are the buildings old or new?",
+			"What do you see between the buildings and the hills?",
+			"Would you like to walk in this part of the city? Why?"
+		],
+		"fact": "Pioneer Square es el centro original de Seattle. Muchos de los edificios de ladrillo y piedra que ves se construyeron después del incendio de 1889, y bajo algunas calles quedan los pisos antiguos.",
+		"en": {
+			"caption": "Pioneer Square, en Seattle: edificios antiguos de ladrillo y piedra, una torre alta detrás y árboles verdes a lo largo de la calle.",
+			"questions": [
+				"¿Los edificios son antiguos o nuevos?",
+				"¿Qué ves entre los edificios y las colinas?",
+				"¿Te gustaría caminar por esta parte de la ciudad? ¿Por qué?"
+			]
+		},
+		"labels": [
+			{
+				"de": "tower",
+				"en": "torre",
+				"x": 15,
+				"y": 17,
+				"image": "turm"
+			},
+			{
+				"de": "gable",
+				"en": "frontón, hastial",
+				"x": 6,
+				"y": 26
+			},
+			{
+				"de": "slate roof",
+				"en": "techo de pizarra",
+				"x": 18,
+				"y": 31
+			},
+			{
+				"de": "arched windows",
+				"en": "ventanas en arco",
+				"x": 19,
+				"y": 47
+			},
+			{
+				"de": "open window",
+				"en": "ventana abierta",
+				"x": 13,
+				"y": 62
+			},
+			{
+				"de": "roof terrace",
+				"en": "terraza en la azotea",
+				"x": 41,
+				"y": 63
+			},
+			{
+				"de": "canopy",
+				"en": "copa de los árboles",
+				"x": 62,
+				"y": 76
+			},
+			{
+				"de": "square",
+				"en": "plaza",
+				"x": 82,
+				"y": 66
+			},
+			{
+				"de": "small tower",
+				"en": "torrecilla",
+				"x": 83,
+				"y": 45
+			},
+			{
+				"de": "curved facade",
+				"en": "fachada curva de vidrio",
+				"x": 74,
+				"y": 48
+			},
+			{
+				"de": "storefront",
+				"en": "escaparate, local con vitrina",
+				"x": 8,
+				"y": 90,
+				"image": "bk_schaufenster"
+			}
+		]
+	},
+	"reading": {
+		"title": "The city under the city",
+		"intro": "La clase de Ms. Grant recorre los pasadizos bajo Pioneer Square con una guía, Dana. Los datos del incendio y de las calles son los de la historia real. Tom, como siempre, tiene preguntas sobre fantasmas.",
+		"photos": [
+			{
+				"photo": "b2en41_underground_read1",
+				"caption": "The ruins of a hotel after the fire of June 1889."
+			},
+			{
+				"photo": "b2en41_underground_read2",
+				"caption": "An 1891 picture of Pioneer Square, with horses, streetcars and new buildings."
+			}
+		],
+		"lines": [
+			{
+				"who": "Dana",
+				"de": "Welcome to Pioneer Square, everyone. The city you see is the second Seattle. The first one stood almost at the level of the water."
+			},
+			{
+				"who": "Ben",
+				"de": "Why was that a problem?"
+			},
+			{
+				"who": "Dana",
+				"de": "At high tide, water came up through the drains, and sometimes the toilets overflowed. People had been complaining about it for years."
+			},
+			{
+				"who": "Tom",
+				"de": "Toilets? On a history tour? I'm bound to remember that part."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Dana, how did the city change?"
+			},
+			{
+				"who": "Dana",
+				"de": "With a fire. On June 6, 1889, a pot of glue is said to have boiled over in a workshop, and the wooden buildings burned quickly."
+			},
+			{
+				"who": "Tom",
+				"de": "Glue? A pot of glue burned down a city?"
+			},
+			{
+				"who": "Dana",
+				"de": "It is said to have started that way, but nobody can prove it. About twenty-five blocks were destroyed, and it is believed that nobody died."
+			},
+			{
+				"who": "Omar",
+				"de": "And then they rebuilt it?"
+			},
+			{
+				"who": "Dana",
+				"de": "Yes, but higher. The streets were raised by twelve feet or more, and the new buildings were made of brick and stone."
+			},
+			{
+				"who": "Ana",
+				"de": "So the old first floors stayed down here?"
+			},
+			{
+				"who": "Dana",
+				"de": "Underground. For a while, people climbed ladders from the new street down to the old sidewalk."
+			},
+			{
+				"who": "Tom",
+				"de": "Ladders? That's the worst commute in history."
+			},
+			{
+				"who": "Dana",
+				"de": "Later, the old rooms were used for storage. Thick glass skylights let in a little light, and the sun is said to have turned the glass purple."
+			},
+			{
+				"who": "Ben",
+				"de": "Why did the city close the passages?"
+			},
+			{
+				"who": "Dana",
+				"de": "They were considered unhealthy. Since the 1960s, visitors have been able to walk through them. Today special zoning rules protect the old buildings."
+			},
+			{
+				"who": "Tom",
+				"de": "Dana, is it true that these tunnels are haunted?"
+			},
+			{
+				"who": "Dana",
+				"de": "Some guides say so. I have worked here for years, and I have never seen a ghost."
+			},
+			{
+				"who": "Tom",
+				"de": "What was that?! The light just went out!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, it came back. He's bound to tell everyone he met a ghost."
+			}
+		],
+		"en": "Dana: Bienvenidos a Pioneer Square. La ciudad que ven es la segunda Seattle. La primera estaba casi al nivel del agua. · Ben: ¿Por qué era un problema? · Dana: Con la marea alta el agua subía por los desagües y a veces se desbordaban los inodoros. La gente llevaba años quejándose. · Tom: ¿Inodoros? ¿En una visita de historia? Seguro que esa parte la recuerdo. · Ms. Grant: Dana, ¿cómo cambió la ciudad? · Dana: Con un incendio. El 6 de junio de 1889, se dice que una olla de pegamento se derramó hirviendo en un taller, y los edificios de madera ardieron rápido. · Tom: ¿Pegamento? ¿Una olla de pegamento quemó una ciudad? · Dana: Se dice que empezó así, pero nadie puede probarlo. Se destruyeron unas veinticinco manzanas y se cree que no murió nadie. · Omar: ¿Y luego la reconstruyeron? · Dana: Sí, pero más alto. Las calles se subieron doce pies o más, y los edificios nuevos se hicieron de ladrillo y piedra. · Ana: Entonces, ¿los primeros pisos viejos se quedaron aquí abajo? · Dana: Bajo tierra. Durante un tiempo, la gente bajaba con escaleras de mano desde la calle nueva hasta la acera vieja. · Tom: ¿Escaleras de mano? Es el peor trayecto al trabajo de la historia. · Dana: Después, los cuartos viejos sirvieron de bodega. Unos tragaluces de vidrio grueso dejaban pasar un poco de luz, y se dice que el sol puso el vidrio morado. · Ben: ¿Por qué cerró la ciudad los pasadizos? · Dana: Se consideraban insalubres. Desde los años sesenta, los visitantes pueden recorrerlos. Hoy unas reglas de zonificación especiales protegen los edificios viejos. · Tom: Dana, ¿es cierto que estos túneles están embrujados? · Dana: Algunos guías lo dicen. Llevo años trabajando aquí y nunca he visto un fantasma. · Tom: ¡¿Qué fue eso?! ¡La luz se apagó! · Ana: Tom, ya volvió. Seguro que le va a contar a todos que conoció un fantasma.",
+		"fact": "Doce pies son unos 3,6 metros; treinta pies, unos 9 metros. Las calles de Pioneer Square se subieron entre doce y treinta pies.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The first Seattle stood",
+						"options": [
+							"on a mountain",
+							"almost at the level of the water",
+							"under the ground"
+						],
+						"answer": "almost at the level of the water",
+						"after": "."
+					},
+					{
+						"before": "The fire is said to have started when a pot of",
+						"options": [
+							"oil burned",
+							"soup fell",
+							"glue boiled over"
+						],
+						"answer": "glue boiled over",
+						"after": "in a workshop."
+					},
+					{
+						"before": "About",
+						"options": [
+							"twenty-five",
+							"two hundred",
+							"two"
+						],
+						"answer": "twenty-five",
+						"after": "blocks were destroyed."
+					},
+					{
+						"before": "The new streets were raised by",
+						"options": [
+							"two feet",
+							"a hundred feet",
+							"twelve feet or more"
+						],
+						"answer": "twelve feet or more",
+						"after": "."
+					},
+					{
+						"before": "The passages were closed because they were considered",
+						"options": [
+							"unhealthy",
+							"too old",
+							"too small"
+						],
+						"answer": "unhealthy",
+						"after": "."
+					},
+					{
+						"before": "At the end, the light",
+						"options": [
+							"stayed out",
+							"came back",
+							"broke"
+						],
+						"answer": "came back",
+						"after": "and Ana says Tom will tell everyone about a ghost."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "At high tide, water came up through the",
+						"after": ".",
+						"answer": "drains"
+					},
+					{
+						"before": "The new buildings were made of brick and",
+						"after": ".",
+						"answer": "stone"
+					},
+					{
+						"before": "People climbed",
+						"after": "from the new street to the old sidewalk.",
+						"answer": "ladders"
+					},
+					{
+						"before": "Thick glass",
+						"after": "let in a little light.",
+						"answer": "skylights"
+					},
+					{
+						"before": "Tom says the ladders were the worst",
+						"after": "in history.",
+						"answer": "commute"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "It is said that… · He is said to…",
+			"subheading": "Se dice, se cree, se sabe: sin «se» y sin decir quién",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two patterns",
+					"head": [
+						{
+							"text": "molde"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"It + is said / believed / thought + that",
+							"+ una frase completa",
+							"**It is said that** the fire started with glue."
+						],
+						[
+							"Sujeto + is said / believed + to",
+							"+ to be (ahora)",
+							"The mayor is said **to be** ill."
+						],
+						[
+							"Sujeto + is said / believed + to",
+							"+ to have + participio (antes)",
+							"The fire is said **to have started** in a workshop."
+						],
+						[
+							"Sujeto + is said / believed + to",
+							"+ to be + -ing (en curso)",
+							"He is said **to be working** on a plan."
+						]
+					],
+					"note": "Verbos que se usan así: *say, think, believe, know, expect, report, consider, claim*. Si la creencia es del pasado: *was said to*, *was believed that*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same news, two shapes",
+					"rows": [
+						{
+							"a": "**It is believed that** nobody died.",
+							"b": "Se cree que no murió nadie."
+						},
+						{
+							"a": "Nobody **is believed to have died**.",
+							"b": "Se cree que nadie murió."
+						},
+						{
+							"a": "**It was thought that** the tunnels were unsafe.",
+							"b": "Se pensaba que los túneles eran inseguros."
+						},
+						{
+							"a": "The tunnels **were thought to be** unsafe.",
+							"b": "Se pensaba que los túneles eran inseguros."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"is / was + participio",
+						"to + verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The fire"
+								},
+								{
+									"de": "is said"
+								},
+								{
+									"de": "to have started with glue."
+								}
+							],
+							"en": "Se dice que el incendio empezó con pegamento."
+						},
+						{
+							"cells": [
+								{
+									"de": "The mayor"
+								},
+								{
+									"de": "is believed"
+								},
+								{
+									"de": "to be working on a plan."
+								}
+							],
+							"en": "Se cree que el alcalde trabaja en un plan."
+						},
+						{
+							"cells": [
+								{
+									"de": "The tunnels"
+								},
+								{
+									"de": "were considered"
+								},
+								{
+									"de": "to be unhealthy."
+								}
+							],
+							"en": "Se consideraba que los túneles eran insalubres."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Se dice que es rico»",
+					"text": "En español basta «se dice». En inglés **no hay «se»**: hace falta *is said* (pasivo). **Se dice que es rico** = *He is said to be rich* o *It is said that he is rich*. No mezcles los dos moldes: *He is said that he is rich* está mal. Y para lo anterior no basta *to be*: *to have started*, *to have left*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The fire is said",
+						"options": [
+							"to have started",
+							"to start",
+							"to be start"
+						],
+						"answer": "to have started",
+						"after": "in a workshop."
+					},
+					{
+						"before": "It is believed",
+						"options": [
+							"to",
+							"that",
+							"for"
+						],
+						"answer": "that",
+						"after": "nobody died."
+					},
+					{
+						"before": "The mayor is said",
+						"options": [
+							"to working",
+							"to have work",
+							"to be working"
+						],
+						"answer": "to be working",
+						"after": "on a new plan right now."
+					},
+					{
+						"before": "The tunnels were considered",
+						"options": [
+							"that unhealthy",
+							"to be unhealthy",
+							"unhealthy to be"
+						],
+						"answer": "to be unhealthy",
+						"after": "."
+					},
+					{
+						"before": "The old hotel",
+						"options": [
+							"is said",
+							"says",
+							"is saying"
+						],
+						"answer": "is said",
+						"after": "to be haunted."
+					},
+					{
+						"before": "At that time, the Earth was believed",
+						"options": [
+							"be flat",
+							"being flat",
+							"to be flat"
+						],
+						"answer": "to be flat",
+						"after": "."
+					}
+				]
+			},
+			"fact": "Este molde es muy común en noticias y libros de historia: *is said to*, *is believed to*, *is known to*. En una conversación normal se oye más *they say…* o *people think…*."
+		},
+		{
+			"heading": "Downtown, commute, zoning",
+			"subheading": "El vocabulario de la ciudad: dónde vives, cómo te mueves, cómo cambia",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Eight city words",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"downtown",
+							"el centro de la ciudad",
+							"The offices are **downtown**."
+						],
+						[
+							"the suburbs",
+							"las afueras residenciales",
+							"Many families live in **the suburbs**."
+						],
+						[
+							"a commute",
+							"el viaje diario al trabajo",
+							"My **commute** takes forty minutes."
+						],
+						[
+							"rush hour",
+							"la hora pico",
+							"The roads are full at **rush hour**."
+						],
+						[
+							"public transit",
+							"el transporte público",
+							"She goes to work by **public transit**."
+						],
+						[
+							"a traffic jam",
+							"un embotellamiento",
+							"I was stuck in **a traffic jam**."
+						],
+						[
+							"zoning",
+							"las reglas de uso del suelo",
+							"**Zoning** rules protect old buildings."
+						],
+						[
+							"gentrification",
+							"cuando un barrio se encarece y los vecinos se van",
+							"**Gentrification** pushed the rents up."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Spanish → English",
+					"rows": [
+						{
+							"a": "The traffic **is** heavy.",
+							"b": "Hay mucho tráfico."
+						},
+						{
+							"a": "I take **the subway** to work.",
+							"b": "Voy al trabajo en el metro (de Nueva York)."
+						},
+						{
+							"a": "It is **three blocks** away.",
+							"b": "Está a tres cuadras."
+						},
+						{
+							"a": "The apartment is **affordable**.",
+							"b": "El apartamento es asequible."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The traffic are heavy»",
+					"text": "*Traffic* es **incontable**: *the traffic is heavy*, nunca *the traffics* ni *a traffic*. Lo que sí se cuenta es *a traffic jam*. Y *commute* es a la vez un nombre (*a commute*) y un verbo (*I commute*)."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "American and British",
+					"text": "En Estados Unidos: *downtown*, *public transit*, *the subway*. En inglés británico: *the city centre*, *public transport*, *the Underground* o *the Tube*. Los verás en las noticias de los dos países."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Describir un barrio",
+					"text": "*Crowded* (lleno de gente) viene de *a crowd*; *noisy* viene de *noise*; *lively* es «animado». *Affordable housing* es vivienda que una persona con un sueldo normal puede pagar, y *a lease* es el contrato de alquiler. Después de *be* va el adjetivo: *the street is crowded*, no *the street is crowd*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "My",
+						"options": [
+							"rush hour",
+							"commute",
+							"zoning"
+						],
+						"answer": "commute",
+						"after": "takes forty minutes each way."
+					},
+					{
+						"before": "Between five and six it is",
+						"options": [
+							"traffic",
+							"busy",
+							"rush"
+						],
+						"answer": "rush",
+						"after": "hour."
+					},
+					{
+						"before": "The",
+						"options": [
+							"traffic",
+							"traffics",
+							"a traffic"
+						],
+						"answer": "traffic",
+						"after": "is heavy on Fridays."
+					},
+					{
+						"before": "",
+						"options": [
+							"Suburb",
+							"Commute",
+							"Zoning"
+						],
+						"answer": "Zoning",
+						"after": "rules decide where new buildings can go."
+					},
+					{
+						"before": "Rents rose so fast that many families left the neighborhood. This is called",
+						"options": [
+							"gentrification",
+							"a commute",
+							"zoning"
+						],
+						"answer": "gentrification",
+						"after": "."
+					},
+					{
+						"before": "New Yorkers take the",
+						"options": [
+							"suburbs",
+							"subway",
+							"traffic jam"
+						],
+						"answer": "subway",
+						"after": "to work."
+					}
+				]
+			},
+			"fact": "En muchas ciudades de Estados Unidos las reglas de zonificación son una discusión pública: deciden dónde pueden ir casas, tiendas y edificios altos."
+		}
+	],
+	"document": {
+		"photo": "b2en41_underground_doc",
+		"caption": "An underground tour ticket and map",
+		"intro": "Un boleto de visita guiada y el mapa que se entrega con él (la ruta, la hora y el precio son inventados). *Admit one* significa «vale por una entrada», *stop* es una parada de la ruta, *vault* es una bóveda y *comfortable shoes* son zapatos cómodos.",
+		"fact": "Los boletos de visitas guiadas suelen decir a qué hora hay que llegar, dónde se reúne el grupo y qué no está permitido. Conviene leerlos antes de salir de casa.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the ticket",
+				"instruction": "Lee el boleto y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The tour starts at",
+						"after": "a.m.",
+						"answer": "11"
+					},
+					{
+						"before": "The tour lasts",
+						"after": "minutes.",
+						"answer": "75"
+					},
+					{
+						"before": "An adult ticket costs $",
+						"after": ".",
+						"answer": "22"
+					},
+					{
+						"before": "The group meets at the corner of",
+						"after": "Way and Occidental Avenue.",
+						"answer": "Yesler"
+					},
+					{
+						"before": "The ticket is for",
+						"after": "person.",
+						"answer": "one"
+					}
+				]
+			},
+			{
+				"title": "What does the ticket say?",
+				"instruction": "Rodea lo que dice el boleto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "On the map, stop 1 is the",
+						"options": [
+							"old sidewalk",
+							"old bank vault",
+							"skylights"
+						],
+						"answer": "old sidewalk",
+						"after": "."
+					},
+					{
+						"before": "Stop 2 is the",
+						"options": [
+							"ladder",
+							"glass skylights",
+							"tunnel"
+						],
+						"answer": "glass skylights",
+						"after": "."
+					},
+					{
+						"before": "The last stop is the",
+						"options": [
+							"meeting corner",
+							"old sidewalk",
+							"old bank vault"
+						],
+						"answer": "old bank vault",
+						"after": "."
+					},
+					{
+						"before": "Please wear",
+						"options": [
+							"a helmet",
+							"comfortable shoes",
+							"warm gloves"
+						],
+						"answer": "comfortable shoes",
+						"after": "."
+					},
+					{
+						"before": "Photos are",
+						"options": [
+							"allowed",
+							"not allowed",
+							"only allowed at stop 3"
+						],
+						"answer": "allowed",
+						"after": "without a flash."
+					},
+					{
+						"before": "Children under",
+						"options": [
+							"six",
+							"twelve",
+							"eight"
+						],
+						"answer": "eight",
+						"after": "must be with an adult."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It is said",
+					"options": [
+						"to",
+						"that",
+						"for"
+					],
+					"answer": "that",
+					"after": "the old hotel is haunted."
+				},
+				{
+					"before": "The painting is thought",
+					"options": [
+						"to be",
+						"that be",
+						"to have been"
+					],
+					"answer": "to have been",
+					"after": "stolen in 1990."
+				},
+				{
+					"before": "The mayor is said",
+					"options": [
+						"to be",
+						"that be",
+						"being"
+					],
+					"answer": "to be",
+					"after": "very ill."
+				},
+				{
+					"before": "Thousands of families are known",
+					"options": [
+						"leaving",
+						"to leave",
+						"to have left"
+					],
+					"answer": "to have left",
+					"after": "the city after the fire."
+				},
+				{
+					"before": "At that time, it was believed",
+					"options": [
+						"that",
+						"for",
+						"to"
+					],
+					"answer": "that",
+					"after": "the Earth was flat."
+				},
+				{
+					"before": "She is said",
+					"options": [
+						"speaking",
+						"to speak",
+						"to speaks"
+					],
+					"answer": "to speak",
+					"after": "ten languages."
+				},
+				{
+					"before": "The two companies are said",
+					"options": [
+						"to have merged",
+						"to merge",
+						"merging"
+					],
+					"answer": "to have merged",
+					"after": "in secret last year."
+				},
+				{
+					"before": "The glass",
+					"options": [
+						"says",
+						"is said",
+						"is saying"
+					],
+					"answer": "is said",
+					"after": "to have turned purple in the sun."
+				}
+			]
+		},
+		{
+			"title": "Say it with said",
+			"instruction": "Escribe lo que falta para decir lo mismo.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "It is said that he is very rich. → He is said",
+					"after": "very rich.",
+					"answer": "to be"
+				},
+				{
+					"before": "It is believed that she left the country. → She is believed",
+					"after": "the country.",
+					"answer": "to have left"
+				},
+				{
+					"before": "It is thought that the tunnels are unsafe. → The tunnels are thought",
+					"after": "unsafe.",
+					"answer": "to be"
+				},
+				{
+					"before": "People say that the fire started in a workshop. → The fire is said",
+					"after": "in a workshop.",
+					"answer": "to have started"
+				},
+				{
+					"before": "It was believed that nobody died. → Nobody was believed",
+					"after": ".",
+					"answer": "to have died"
+				},
+				{
+					"before": "It is expected that prices will rise. → Prices are expected",
+					"after": ".",
+					"answer": "to rise"
+				},
+				{
+					"before": "It is known that thousands left. → Thousands are known",
+					"after": ".",
+					"answer": "to have left"
+				},
+				{
+					"before": "It is reported that the mayor is ill. → The mayor is reported",
+					"after": "ill.",
+					"answer": "to be"
+				}
+			]
+		},
+		{
+			"title": "City words",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"commute",
+				"rush hour",
+				"zoning",
+				"suburbs",
+				"traffic jam",
+				"gentrification"
+			],
+			"right": [
+				"afueras residenciales",
+				"embotellamiento",
+				"reglas sobre qué se construye y dónde",
+				"viaje diario al trabajo",
+				"un barrio que se encarece y cambia de vecinos",
+				"hora pico"
+			],
+			"answers": [
+				3,
+				5,
+				2,
+				0,
+				1,
+				4
+			]
+		},
+		{
+			"title": "The call about the move, once more",
+			"instruction": "Escucha otra vez la grabación de Mara y Ben (es la del capítulo anterior). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Ben says the rent is bound to go up again ___.",
+					"answer": "next year"
+				},
+				{
+					"prompt": "It is the second increase in two ___.",
+					"answer": "years"
+				},
+				{
+					"prompt": "Mara says staying isn't ___ either.",
+					"answer": "free"
+				},
+				{
+					"prompt": "Mara was supposed to call her ___ about the transfer.",
+					"answer": "manager"
+				},
+				{
+					"prompt": "Ben says they would make new ___ in Pittsburgh.",
+					"answer": "friends"
+				},
+				{
+					"prompt": "When they moved, Mara cried every night for a ___.",
+					"answer": "month"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Which city word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Many workers live in the",
+					"options": [
+						"zoning",
+						"downtown",
+						"suburbs"
+					],
+					"answer": "suburbs",
+					"after": "and take the train to the city."
+				},
+				{
+					"before": "I was late because I was stuck in a",
+					"options": [
+						"commute",
+						"traffic jam",
+						"landmark"
+					],
+					"answer": "traffic jam",
+					"after": "."
+				},
+				{
+					"before": "The roads are packed at",
+					"options": [
+						"rush hour",
+						"public transit",
+						"a block"
+					],
+					"answer": "rush hour",
+					"after": "."
+				},
+				{
+					"before": "Under city",
+					"options": [
+						"commute",
+						"suburbs",
+						"zoning"
+					],
+					"answer": "zoning",
+					"after": "laws, nobody can build a factory next to a school."
+				},
+				{
+					"before": "The new tower is now a famous",
+					"options": [
+						"rush hour",
+						"landmark",
+						"sewer"
+					],
+					"answer": "landmark",
+					"after": "of the city."
+				},
+				{
+					"before": "The offices are",
+					"options": [
+						"a commute",
+						"suburbs",
+						"downtown"
+					],
+					"answer": "downtown",
+					"after": ", in the middle of the city."
+				},
+				{
+					"before": "Fewer people drive when",
+					"options": [
+						"public transit",
+						"zoning",
+						"gentrification"
+					],
+					"answer": "public transit",
+					"after": "is fast and cheap."
+				},
+				{
+					"before": "Water came up through the",
+					"options": [
+						"ladders",
+						"skylights",
+						"drains"
+					],
+					"answer": "drains",
+					"after": "at high tide."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Se dice que el fuego empezó con pegamento. → The fire is ___ to have started with glue.",
+					"answer": "said"
+				},
+				{
+					"prompt": "Se cree que nadie murió. → It is ___ that nobody died.",
+					"answer": "believed"
+				},
+				{
+					"prompt": "Mi viaje diario dura una hora. → My ___ takes an hour.",
+					"answer": "commute"
+				},
+				{
+					"prompt": "Hay mucho tráfico los viernes. → The ___ is heavy on Fridays.",
+					"answer": "traffic"
+				},
+				{
+					"prompt": "Las reglas de zonificación protegen los edificios. → ___ rules protect the buildings.",
+					"answer": "Zoning"
+				},
+				{
+					"prompt": "Se sabe que miles de familias se fueron. → Thousands of families are ___ to have left.",
+					"answer": "known"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Under the street",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "cpd_leiter",
+					"label": "",
+					"answer": "ladder"
+				},
+				{
+					"image": "enb_tunnel",
+					"label": "",
+					"answer": "tunnel"
+				},
+				{
+					"image": "enb_torch",
+					"label": "",
+					"answer": "torch"
+				},
+				{
+					"image": "enb_glue",
+					"label": "",
+					"answer": "glue"
+				},
+				{
+					"image": "enb_pot",
+					"label": "",
+					"answer": "pot"
+				},
+				{
+					"image": "enb_flame",
+					"label": "",
+					"answer": "flame"
+				},
+				{
+					"image": "enb_commuter",
+					"label": "",
+					"answer": "commuter"
+				},
+				{
+					"image": "enb_rush_hour",
+					"label": "",
+					"answer": "rush hour"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "What happened · lo que pasó",
+				"items": [
+					{
+						"de": "burn down",
+						"en": "quemarse por completo",
+						"eg": "The wooden city *burned down*."
+					},
+					{
+						"de": "break out",
+						"en": "estallar (un incendio)",
+						"eg": "On June 6, 1889, a fire *broke out*."
+					},
+					{
+						"de": "wipe out",
+						"en": "arrasar",
+						"eg": "A big fire can *wipe out* a wooden city."
+					},
+					{
+						"de": "seal off",
+						"en": "clausurar",
+						"eg": "The city *sealed off* the old passages."
+					},
+					{
+						"de": "demolish",
+						"en": "demoler",
+						"eg": "Workers *demolished* the burned walls."
+					},
+					{
+						"de": "reopen",
+						"en": "reabrir",
+						"eg": "The tours *reopened* the old rooms to visitors."
+					}
+				]
+			},
+			{
+				"title": "Describing it · para describirlo",
+				"items": [
+					{
+						"de": "musty",
+						"en": "que huele a encierro y humedad",
+						"eg": "The old room smells *musty*."
+					},
+					{
+						"de": "eerie",
+						"en": "inquietante",
+						"eg": "The silence in the tunnel is *eerie*."
+					},
+					{
+						"de": "crumbling",
+						"en": "que se desmorona",
+						"eg": "The old steps are *crumbling*."
+					},
+					{
+						"de": "unhealthy",
+						"en": "insalubre",
+						"eg": "The old rooms were *unhealthy*."
+					},
+					{
+						"de": "vaulted",
+						"en": "abovedado",
+						"eg": "The ceiling of the passage is *vaulted*."
+					},
+					{
+						"de": "haunted",
+						"en": "embrujado",
+						"eg": "Tom thinks the tunnel is *haunted*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "in the wake of",
+						"en": "a raíz de",
+						"eg": "*In the wake of* the fire, the city changed its rules."
+					},
+					{
+						"de": "as a consequence",
+						"en": "como consecuencia",
+						"eg": "The old rooms were closed; *as a consequence*, they were forgotten."
+					},
+					{
+						"de": "little by little",
+						"en": "poco a poco",
+						"eg": "*Little by little*, the city learned to love its past."
+					},
+					{
+						"de": "in the years that followed",
+						"en": "en los años siguientes",
+						"eg": "*In the years that followed*, new shops opened on the higher street."
+					},
+					{
+						"de": "at that point",
+						"en": "en ese momento",
+						"eg": "*At that point*, nobody knew how big the fire was."
+					},
+					{
+						"de": "for years on end",
+						"en": "durante años y años",
+						"eg": "The passages stayed closed *for years on end*."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: musty · crumbling · wipe out · seal off · little by little · in the years that followed.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The old room has been closed for years and smells",
+					"after": ".",
+					"answer": "musty"
+				},
+				{
+					"before": "The stone steps are old and",
+					"after": ". Walk slowly.",
+					"answer": "crumbling"
+				},
+				{
+					"before": "A big fire can",
+					"after": "a whole neighborhood of wooden houses.",
+					"answer": "wipe out"
+				},
+				{
+					"before": "The city decided to",
+					"after": "the old passages because they were unhealthy.",
+					"answer": "seal off"
+				},
+				{
+					"before": "The city forgot the old rooms",
+					"after": ".",
+					"answer": "little by little"
+				},
+				{
+					"before": "The new streets were finished.",
+					"after": ", the old rooms stayed empty.",
+					"answer": "In the years that followed"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 5.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "She was tired because she ___ all night. (work)",
+					"answer": "had been working"
+				},
+				{
+					"prompt": "I ___ going to call you, but my phone died.",
+					"answer": "was"
+				},
+				{
+					"prompt": "The train was about ___ leave.",
+					"answer": "to"
+				},
+				{
+					"prompt": "If I had said yes, I ___ living in Denver now.",
+					"answer": "would be"
+				},
+				{
+					"prompt": "Hurry up; ___ you will miss the bus.",
+					"answer": "otherwise"
+				},
+				{
+					"prompt": "It's high time the city ___ more trees. (plant)",
+					"answer": "planted"
+				},
+				{
+					"prompt": "With that training, she is ___ to win.",
+					"answer": "bound"
+				},
+				{
+					"prompt": "You ___ have brought flowers; we have plenty.",
+					"answer": "needn't"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A place and what is said about it",
+			"intro": "Lee cómo cuenta Ana algo de su ciudad con *is said to* e *it is believed that*, y escribe cinco frases sobre tu ciudad o un lugar que conoces. Cuando no estás seguro de un dato, ese molde es perfecto: dice lo que se cuenta sin afirmarlo tú.",
+			"model": {
+				"by": "Ana, about Bogotá",
+				"de": "Bogotá is said to be one of the highest capital cities in the world.\nIt is believed that the city was founded in 1538.\nThe old center is thought to be the best place for a walk.\nColombian coffee is said to be among the best.\nVisitors are said to fall in love with the city.",
+				"en": "Se dice que Bogotá es una de las capitales más altas del mundo. Se cree que la ciudad se fundó en 1538. Se piensa que el centro antiguo es el mejor lugar para pasear. Se dice que el café colombiano está entre los mejores. Se dice que los visitantes se enamoran de la ciudad."
+			},
+			"task": {
+				"title": "My place",
+				"instruction": "Cinco frases sobre tu ciudad o un lugar que conoces.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "My city is said to"
+					},
+					{
+						"before": "It is believed that"
+					},
+					{
+						"before": "The old part of town is thought to"
+					},
+					{
+						"before": "People are known to"
+					},
+					{
+						"before": "It is said that"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "My city is said to be the friendliest in the country. It is believed that the first houses were built in 1700. The old part of town is thought to be the most beautiful. People are known to start the day with a big breakfast. It is said that the river never freezes."
+			},
+			"checklist": [
+				"*is said to* + verbo base para el presente, *to have* + participio para lo anterior",
+				"*it is said / believed that* + frase completa, con su propio tiempo",
+				"solo datos que puedas defender; si no estás seguro, el molde ya lo dice"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo contar lo que se dice sin afirmarlo: It is said that the fire started with glue",
+		"Puedo hablar de algo anterior: The fire is said to have started in a workshop",
+		"Puedo usar is believed to, is thought to e is known to en un texto de historia",
+		"Puedo hablar de la ciudad: downtown, commute, rush hour, zoning y traffic jam"
+	]
+}

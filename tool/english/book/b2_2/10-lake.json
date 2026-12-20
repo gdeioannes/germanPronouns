@@ -1,0 +1,1695 @@
+{
+	"id": "lake",
+	"long": true,
+	"n": 10,
+	"title": "The lake that was saved",
+	"subtitle": "La carta formal a una autoridad, con relativos y pasiva",
+	"world": "Mono Lake, California",
+	"accent": "mustard",
+	"quiz": "en_b2_2_register",
+	"listenQuiz": "en_b2_2_listen_interview",
+	"speakQuiz": "en_b2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_hunt_living_room",
+				"for": "Saving water and energy",
+				"note": "Busca en la imagen de una casa lo que ahorra energía y agua."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Lake words, letter words",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_mono_lake",
+				"for": "Mono Lake",
+				"note": "Otro texto sobre el mismo lago, con preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_write_letter",
+				"for": "The formal letter",
+				"note": "Escribe en la aplicación una carta formal corta; un mensaje ya preparado la lleva a una IA que la corrige."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_relative_advanced",
+				"for": "Who, which, whose, in which",
+				"note": "Más práctica de oraciones de relativo."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_science",
+				"for": "The chart",
+				"note": "Más vocabulario de ciencia y de datos, como el de un gráfico."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_register",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de cartas y de registro."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_listen_interview",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una entrevista de trabajo: es otra situación, no la del lago."
+			},
+			{
+				"quiz": "en_b2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Practica explicar un dato y revisarlo en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_noun_phrases",
+				"for": "Long noun phrases",
+				"note": "Grupos nominales con número, como a ten-minute wait, típicos de una carta formal."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un lago salado, del agua de una ciudad y de una carta a una autoridad. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "At the lake · en el lago",
+				"items": [
+					{
+						"de": "tufa",
+						"en": "toba",
+						"image": "enb_tufa"
+					},
+					{
+						"de": "migratory bird",
+						"en": "ave migratoria",
+						"image": "enb_migratory_bird"
+					},
+					{
+						"de": "brine shrimp",
+						"en": "camarón de salmuera",
+						"image": "enb_brine_shrimp"
+					},
+					{
+						"de": "brine fly",
+						"en": "mosca de salmuera",
+						"image": "enb_brine_fly"
+					},
+					{
+						"de": "gull",
+						"en": "gaviota",
+						"image": "enb_seagull"
+					},
+					{
+						"de": "nest",
+						"en": "nido",
+						"image": "nest"
+					},
+					{
+						"de": "salt crust",
+						"en": "costra de sal",
+						"image": "enb_salt_crust"
+					},
+					{
+						"de": "alkali flat",
+						"en": "llanura alcalina",
+						"image": "enb_alkali_flat"
+					},
+					{
+						"de": "mudflat",
+						"en": "playa de lodo",
+						"image": "enb_mudflat"
+					},
+					{
+						"de": "lakebed",
+						"en": "lecho del lago",
+						"image": "enb_lakebed"
+					},
+					{
+						"de": "land bridge",
+						"en": "puente de tierra",
+						"image": "enb_land_bridge"
+					}
+				]
+			},
+			{
+				"title": "City water · el agua de una ciudad",
+				"items": [
+					{
+						"de": "aqueduct",
+						"en": "acueducto",
+						"image": "enb_aqueduct"
+					},
+					{
+						"de": "diversion",
+						"en": "desvío (de agua)",
+						"image": "enb_diversion"
+					},
+					{
+						"de": "reservoir",
+						"en": "embalse",
+						"image": "enb_reservoir"
+					},
+					{
+						"de": "public trust",
+						"en": "fideicomiso público",
+						"image": "enb_public_trust"
+					},
+					{
+						"de": "water right",
+						"en": "derecho de agua",
+						"image": "enb_water_right"
+					},
+					{
+						"de": "runoff",
+						"en": "escorrentía",
+						"image": "enb_runoff"
+					},
+					{
+						"de": "snowmelt",
+						"en": "deshielo",
+						"image": "enb_snowmelt"
+					},
+					{
+						"de": "supply",
+						"en": "suministro",
+						"image": "enb_water_supply"
+					},
+					{
+						"de": "tap",
+						"en": "llave de agua, grifo",
+						"image": "wasserhahn"
+					},
+					{
+						"de": "rain barrel",
+						"en": "barril de lluvia",
+						"image": "fass"
+					},
+					{
+						"de": "glass of water",
+						"en": "vaso de agua",
+						"image": "cpd_wasser"
+					}
+				]
+			},
+			{
+				"title": "In a letter · en una carta",
+				"items": [
+					{
+						"de": "salutation",
+						"en": "saludo (de una carta)",
+						"image": "enb_salutation"
+					},
+					{
+						"de": "closing",
+						"en": "cierre, despedida",
+						"image": "enb_closing"
+					},
+					{
+						"de": "sender",
+						"en": "remitente",
+						"image": "enb_sender"
+					},
+					{
+						"de": "authority",
+						"en": "autoridad",
+						"image": "behoerde"
+					},
+					{
+						"de": "department",
+						"en": "departamento, dependencia",
+						"image": "enb_department"
+					},
+					{
+						"de": "agency",
+						"en": "organismo, agencia",
+						"image": "enb_agency"
+					},
+					{
+						"de": "commissioner",
+						"en": "comisionado",
+						"image": "enb_commissioner"
+					},
+					{
+						"de": "biologist",
+						"en": "biólogo",
+						"image": "enb_biologist"
+					},
+					{
+						"de": "conservationist",
+						"en": "conservacionista",
+						"image": "enb_conservationist"
+					},
+					{
+						"de": "activist",
+						"en": "activista",
+						"image": "enb_activist"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I am writing to ask the Board to act.",
+				"en": "Escribo para pedir que la Junta actúe."
+			},
+			{
+				"de": "I would be grateful if you could reply.",
+				"en": "Le agradecería que respondiera."
+			},
+			{
+				"de": "I would like to request that the Board publish a report.",
+				"en": "Quisiera solicitar que la Junta publique un informe."
+			},
+			{
+				"de": "I enclose a copy of the chart.",
+				"en": "Adjunto una copia del gráfico."
+			},
+			{
+				"de": "I look forward to your reply.",
+				"en": "Quedo a la espera de su respuesta."
+			},
+			{
+				"de": "Water was taken from the streams.",
+				"en": "Se tomó agua de los arroyos."
+			},
+			{
+				"de": "The lake was ordered to rise.",
+				"en": "Se ordenó que el lago subiera."
+			},
+			{
+				"de": "The birds, which nest on the island, feed on flies.",
+				"en": "Las aves, que anidan en la isla, comen moscas."
+			},
+			{
+				"de": "It is a lake whose water is very salty.",
+				"en": "Es un lago cuya agua es muy salada."
+			},
+			{
+				"de": "The city did not go thirsty.",
+				"en": "La ciudad no se quedó sin agua."
+			}
+		],
+		"more": "For a good letter · para una buena carta"
+	},
+	"opener": {
+		"photo": "b2en42_lake_opener",
+		"caption": "Tufa towers beside Mono Lake in golden light, with mountains behind and a line of foam on the shore.",
+		"questions": [
+			"What does the ground near the water look like?",
+			"What shape are the tall stone towers?",
+			"Is the water deep here, or shallow?"
+		],
+		"fact": "Mono Lake está en el este de California, en el lado seco de la Sierra Nevada. Es muy salado y las torres de toba se formaron bajo el agua; hoy se ven porque el nivel bajó.",
+		"en": {
+			"caption": "Torres de toba junto al lago Mono con luz dorada, con montañas detrás y una línea de espuma en la orilla.",
+			"questions": [
+				"¿Cómo es el suelo cerca del agua?",
+				"¿Qué forma tienen las torres altas de piedra?",
+				"¿El agua es profunda aquí o poco profunda?"
+			]
+		},
+		"labels": [
+			{
+				"de": "mountain",
+				"en": "montaña",
+				"x": 30,
+				"y": 17,
+				"image": "cpd_berg"
+			},
+			{
+				"de": "hill",
+				"en": "colina",
+				"x": 18,
+				"y": 27,
+				"image": "enb_hill"
+			},
+			{
+				"de": "cloud",
+				"en": "nube",
+				"x": 82,
+				"y": 10,
+				"image": "wolke"
+			},
+			{
+				"de": "lake",
+				"en": "lago",
+				"x": 58,
+				"y": 40,
+				"image": "see"
+			},
+			{
+				"de": "foam",
+				"en": "espuma",
+				"x": 30,
+				"y": 49
+			},
+			{
+				"de": "tufa tower",
+				"en": "torre de toba",
+				"x": 82,
+				"y": 50,
+				"side": "left"
+			},
+			{
+				"de": "reflection",
+				"en": "reflejo",
+				"x": 40,
+				"y": 67
+			},
+			{
+				"de": "boulder",
+				"en": "peñasco",
+				"x": 18,
+				"y": 79,
+				"image": "enb_boulder"
+			},
+			{
+				"de": "pebble",
+				"en": "guijarro",
+				"x": 66,
+				"y": 89,
+				"image": "enb_pebble"
+			},
+			{
+				"de": "mud",
+				"en": "lodo",
+				"x": 30,
+				"y": 93,
+				"image": "enb_mud"
+			}
+		]
+	},
+	"reading": {
+		"title": "Dear Water Board",
+		"intro": "Ben conduce a la clase hasta el lago Mono. Ms. Grant cuenta cómo se salvó un lago, y Tom empieza a escribir una carta a las autoridades del agua, que necesita mucha ayuda.",
+		"photos": [
+			{
+				"photo": "b2en42_lake_read1",
+				"caption": "A concrete canal in the desert, with mountains in the distance."
+			},
+			{
+				"photo": "b2en42_lake_read2",
+				"caption": "A gull on the water, with tiny flies around it."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "End of the road, everybody. Mono Lake. Mind the mud."
+			},
+			{
+				"who": "Tom",
+				"de": "Those stone towers look like melting candles."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "They are tufa. They formed under the water, and now we can see them because the lake dropped."
+			},
+			{
+				"who": "Omar",
+				"de": "Why did it drop?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In 1941 Los Angeles, about three hundred miles away, took most of the stream water for its aqueduct."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "By the early 1980s the lake had lost about half of its volume, and the water was twice as salty."
+			},
+			{
+				"who": "Ana",
+				"de": "And the birds?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Gulls nested on an island. When the water fell, a land bridge appeared, and coyotes could walk to the nests."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In 1978 local people and scientists formed the Mono Lake Committee, and they took the city to court."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In 1983 the California Supreme Court recognized the public trust: the lake belongs to everyone."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In 1994 the State Water Board ordered the city to take less, so that the lake could rise to 6,392 feet."
+			},
+			{
+				"who": "Tom",
+				"de": "And Los Angeles went thirsty?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No. The city saved water, recycled it and found other sources. The lake is higher than at its lowest point, but it has not reached the target yet."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Now write to the Board and ask for something that people can still do. A letter is a tool, not a complaint."
+			},
+			{
+				"who": "Tom",
+				"de": "Dear Water Guys, Hurry up! Fix the lake!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, you don't know these people. Write Dear Sir or Madam, and say what you are asking for."
+			},
+			{
+				"who": "Omar",
+				"de": "And don't say hurry up. Say, I would be grateful if you could publish a yearly report."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Good. Then end with a closing and sign it, Tom. In ink."
+			},
+			{
+				"who": "Tom",
+				"de": "Ink? I always sign in pencil. Fine. Sincerely, Tom."
+			}
+		],
+		"en": "Ben: Fin del camino, todos. Lago Mono. Cuidado con el lodo. · Tom: Esas torres de piedra parecen velas derritiéndose. · Ms. Grant: Son de toba. Se formaron bajo el agua y ahora las vemos porque el lago bajó. · Omar: ¿Por qué bajó? · Ms. Grant: En 1941 Los Ángeles, a unas trescientas millas, tomó la mayor parte del agua de los arroyos para su acueducto. · Ms. Grant: A principios de los años ochenta el lago había perdido casi la mitad de su volumen y el agua era dos veces más salada. · Ana: ¿Y las aves? · Ms. Grant: Las gaviotas anidaban en una isla. Cuando el agua bajó apareció un puente de tierra y los coyotes podían llegar a los nidos. · Ms. Grant: En 1978 gente de la zona y científicos formaron el Comité del Lago Mono y llevaron a la ciudad a los tribunales. · Ms. Grant: En 1983 la Corte Suprema de California reconoció el fideicomiso público: el lago es de todos. · Ms. Grant: En 1994 la Junta Estatal del Agua ordenó a la ciudad tomar menos, para que el lago pudiera subir a 6,392 pies. · Tom: ¿Y Los Ángeles se quedó sin agua? · Ms. Grant: No. La ciudad ahorró agua, la reutilizó y encontró otras fuentes. El lago está más alto que en su punto más bajo, pero todavía no llega a la meta. · Ms. Grant: Ahora escriban a la Junta y pidan algo que todavía se pueda hacer. Una carta es una herramienta, no una queja. · Tom: Estimados Chicos del Agua: ¡Apúrense! ¡Arreglen el lago! · Ana: Tom, no conoces a esa gente. Escribe Dear Sir or Madam y di qué estás pidiendo. · Omar: Y no digas «apúrense». Di: Le agradecería que publicara un informe anual. · Ms. Grant: Bien. Luego termina con una despedida y fírmala, Tom. Con tinta. · Tom: ¿Tinta? Yo siempre firmo con lápiz. Está bien. Sincerely, Tom.",
+		"fact": "Las cifras del lago salen del texto del curso: la meta de 1994 fue de 6,392 pies sobre el nivel del mar. El lago ya subió desde su punto más bajo, pero sigue por debajo de esa meta.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The stone towers are called",
+						"options": [
+							"coral",
+							"tufa",
+							"salt"
+						],
+						"after": ".",
+						"answer": "tufa"
+					},
+					{
+						"before": "The city took water through an",
+						"options": [
+							"aqueduct",
+							"airport",
+							"island"
+						],
+						"after": ".",
+						"answer": "aqueduct"
+					},
+					{
+						"before": "The land bridge let",
+						"options": [
+							"gulls fly away",
+							"boats reach the shore",
+							"coyotes reach the nests"
+						],
+						"after": ".",
+						"answer": "coyotes reach the nests"
+					},
+					{
+						"before": "The public trust means that the lake",
+						"options": [
+							"belongs to everyone",
+							"belongs to the city",
+							"cannot be visited"
+						],
+						"after": ".",
+						"answer": "belongs to everyone"
+					},
+					{
+						"before": "Today the lake",
+						"options": [
+							"has reached the target",
+							"is dry",
+							"is still below the target"
+						],
+						"after": ".",
+						"answer": "is still below the target"
+					},
+					{
+						"before": "Omar suggests asking the Board for a",
+						"options": [
+							"new dam",
+							"yearly report",
+							"free lunch"
+						],
+						"after": ".",
+						"answer": "yearly report"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Los Angeles is about three hundred",
+						"after": "from the lake.",
+						"answer": "miles"
+					},
+					{
+						"before": "The Mono Lake Committee was formed in",
+						"after": ".",
+						"answer": "1978"
+					},
+					{
+						"before": "In 1994 the State Water",
+						"after": "set a target for the lake.",
+						"answer": "Board"
+					},
+					{
+						"before": "The city saved water and also",
+						"after": "it.",
+						"answer": "recycled"
+					},
+					{
+						"before": "Tom has to sign the letter in",
+						"after": ".",
+						"answer": "ink"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "A formal letter",
+			"subheading": "La carta a una autoridad: partes, tono y una petición concreta",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The parts of a letter",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "ejemplo"
+						},
+						{
+							"text": "nota"
+						}
+					],
+					"rows": [
+						[
+							"date",
+							"**March 5, 2026**",
+							"el mes va primero"
+						],
+						[
+							"salutation",
+							"**Dear Ms. Lee,** / **Dear Sir or Madam,**",
+							"con coma o dos puntos"
+						],
+						[
+							"reason",
+							"**I am writing to ask the Board to …**",
+							"dilo en la primera frase"
+						],
+						[
+							"request",
+							"**I would be grateful if you could …**",
+							"una petición concreta"
+						],
+						[
+							"closing",
+							"**I look forward to your reply. Sincerely,**",
+							"y tu nombre debajo"
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Ask politely",
+					"head": [
+						"frame",
+						"verbo",
+						"lo que pides"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I would be grateful if you could"
+								},
+								{
+									"de": "publish"
+								},
+								{
+									"de": "a yearly report."
+								}
+							],
+							"en": "Le agradecería que publicara un informe anual."
+						},
+						{
+							"cells": [
+								{
+									"de": "I would like to request that the Board"
+								},
+								{
+									"de": "publish"
+								},
+								{
+									"de": "the water levels."
+								}
+							],
+							"en": "Quisiera solicitar que la Junta publique los niveles de agua."
+						},
+						{
+							"cells": [
+								{
+									"de": "Could you please"
+								},
+								{
+									"de": "send"
+								},
+								{
+									"de": "me a copy of the plan?"
+								}
+							],
+							"en": "¿Podría enviarme una copia del plan?"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Too direct → polite",
+					"rows": [
+						{
+							"a": "Hurry up! Fix the lake!",
+							"b": "I would like to request that the Board act on the lake."
+						},
+						{
+							"a": "Send me the plan now.",
+							"b": "Could you please send me a copy of the plan?"
+						},
+						{
+							"a": "You never answer.",
+							"b": "I have not yet received a reply."
+						},
+						{
+							"a": "I wait for your answer.",
+							"b": "I look forward to your reply."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Espero su respuesta» no es «I wait for your answer»",
+					"text": "Con *wait for* esperas algo que tarda, como un autobús. Al final de una carta se escribe **I look forward to your reply**. Y la despedida estadounidense es **Sincerely**; *Yours faithfully* es británico, y *Atentamente* no se traduce palabra por palabra."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I would be grateful if you",
+						"options": [
+							"can",
+							"will",
+							"could"
+						],
+						"after": "reply by May.",
+						"answer": "could"
+					},
+					{
+						"before": "I look forward",
+						"options": [
+							"to your reply",
+							"your reply",
+							"for your reply"
+						],
+						"after": ".",
+						"answer": "to your reply"
+					},
+					{
+						"before": "In the United States the date is written",
+						"options": [
+							"12 March 2026",
+							"March 12, 2026",
+							"2026 March 12"
+						],
+						"after": ".",
+						"answer": "March 12, 2026"
+					},
+					{
+						"before": "To a person whose name you do not know: Dear",
+						"options": [
+							"Friend,",
+							"Sir or Madam,",
+							"You,"
+						],
+						"after": "",
+						"answer": "Sir or Madam,"
+					},
+					{
+						"before": "I would like to request that the Board",
+						"options": [
+							"publishes",
+							"to publish",
+							"publish"
+						],
+						"after": "a report.",
+						"answer": "publish"
+					},
+					{
+						"before": "A good request is",
+						"options": [
+							"specific",
+							"angry",
+							"very long"
+						],
+						"after": ".",
+						"answer": "specific"
+					}
+				]
+			},
+			"fact": "Una carta eficaz pide una sola cosa concreta y posible: «un informe anual» sirve; «arreglen todo» no. Así es más fácil que alguien diga que sí."
+		},
+		{
+			"heading": "Which, whose, was ordered",
+			"subheading": "Oraciones de relativo y pasiva en un texto formal",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Relative pronouns",
+					"head": [
+						{
+							"text": "pronombre"
+						},
+						{
+							"text": "se refiere a"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"who / whom",
+							"personas",
+							"the biologist **who** counted the gulls · the man **whom** I wrote to"
+						],
+						[
+							"which",
+							"cosas, o toda la idea",
+							"the lake, **which** is very salty"
+						],
+						[
+							"whose",
+							"posesión",
+							"a lake **whose** water is salty"
+						],
+						[
+							"in which / of which",
+							"preposición + cosa (formal)",
+							"the year **in which** the target was set"
+						]
+					],
+					"note": "Después de una coma, *which* no se puede cambiar por *that*."
+				},
+				{
+					"kind": "slots",
+					"title": "The passive for facts",
+					"head": [
+						"sujeto",
+						"was / were + participio",
+						"lo demás"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Water"
+								},
+								{
+									"de": "was taken"
+								},
+								{
+									"de": "from the streams."
+								}
+							],
+							"en": "Se tomó agua de los arroyos."
+						},
+						{
+							"cells": [
+								{
+									"de": "The city"
+								},
+								{
+									"de": "was ordered"
+								},
+								{
+									"de": "to take less water."
+								}
+							],
+							"en": "Se ordenó a la ciudad que tomara menos agua."
+						},
+						{
+							"cells": [
+								{
+									"de": "The towers"
+								},
+								{
+									"de": "were formed"
+								},
+								{
+									"de": "under the water."
+								}
+							],
+							"en": "Las torres se formaron bajo el agua."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Two short sentences → one formal sentence",
+					"rows": [
+						{
+							"a": "The Committee was formed in 1978. It took the city to court.",
+							"b": "The Committee, **which** was formed in 1978, took the city to court."
+						},
+						{
+							"a": "The lake is very salty. Its water is twice as salty as before.",
+							"b": "The lake, **whose** water is twice as salty as before, is very salty."
+						},
+						{
+							"a": "A biologist counted the gulls. She works at the lake.",
+							"b": "The biologist **who** counted the gulls works at the lake."
+						},
+						{
+							"a": "The year was 1994. The target was set in that year.",
+							"b": "The year **in which** the target was set was 1994."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Una coma cambia el sentido",
+					"text": "Sin coma, la frase identifica: *the lake that is salty* (entre varios, el salado). Con coma, añade un dato: *the lake, which is salty*. En inglés formal el dato con coma usa **which**, no *that*. Y en la pasiva el verbo *to be* concuerda con el sujeto: *water was taken*, *towers were formed*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The lake,",
+						"options": [
+							"that",
+							"who",
+							"which"
+						],
+						"after": "is very salty, is in California.",
+						"answer": "which"
+					},
+					{
+						"before": "The scientists",
+						"options": [
+							"who",
+							"which",
+							"whose"
+						],
+						"after": "counted the birds work here.",
+						"answer": "who"
+					},
+					{
+						"before": "A lake",
+						"options": [
+							"who",
+							"whose",
+							"which's"
+						],
+						"after": "water is salty has few fish.",
+						"answer": "whose"
+					},
+					{
+						"before": "The streams",
+						"options": [
+							"was",
+							"were",
+							"is"
+						],
+						"after": "diverted in 1941.",
+						"answer": "were"
+					},
+					{
+						"before": "The city was",
+						"options": [
+							"ordered",
+							"order",
+							"ordering"
+						],
+						"after": "to take less water.",
+						"answer": "ordered"
+					},
+					{
+						"before": "The year",
+						"options": [
+							"in that",
+							"which in",
+							"in which"
+						],
+						"after": "the target was set was 1994.",
+						"answer": "in which"
+					}
+				]
+			},
+			"fact": "En la pasiva, el agente se omite a menudo porque no importa o no se sabe: *The towers were formed under the water.* En un informe formal casi siempre lo verás así."
+		}
+	],
+	"document": {
+		"photo": "b2en42_lake_doc",
+		"caption": "A simplified chart of the water level of Mono Lake",
+		"intro": "Un gráfico simplificado del nivel del lago, con notas de los hechos que se cuentan en el capítulo. Las cifras son aproximadas: están marcadas con about. Sirve para adjuntar a una carta, como hace Ana en la suya.",
+		"fact": "Los gráficos que se adjuntan a una carta ayudan a que el lector vea el problema de un vistazo: una línea que baja y una línea de meta, por ejemplo.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the chart",
+				"instruction": "Lee el gráfico y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "In 1941 the level was about",
+						"after": "feet.",
+						"answer": "6,417"
+					},
+					{
+						"before": "In 1982 the level was about",
+						"after": "feet.",
+						"answer": "6,372"
+					},
+					{
+						"before": "The target level is",
+						"after": "feet.",
+						"answer": "6,392"
+					},
+					{
+						"before": "The Committee was formed in",
+						"after": ".",
+						"answer": "1978"
+					},
+					{
+						"before": "The court recognized the public trust in",
+						"after": ".",
+						"answer": "1983"
+					}
+				]
+			},
+			{
+				"title": "What does the chart say?",
+				"instruction": "Rodea lo que dice el gráfico.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Between 1941 and 1982 the line goes",
+						"options": [
+							"down",
+							"up",
+							"straight across"
+						],
+						"after": ".",
+						"answer": "down"
+					},
+					{
+						"before": "The target is",
+						"options": [
+							"lower than",
+							"higher than",
+							"the same as"
+						],
+						"after": "the level in 1982.",
+						"answer": "higher than"
+					},
+					{
+						"before": "The lake fell by about",
+						"options": [
+							"4 feet",
+							"450 feet",
+							"45 feet"
+						],
+						"after": ".",
+						"answer": "45 feet"
+					},
+					{
+						"before": "The State Water Board set the target in",
+						"options": [
+							"1978",
+							"1941",
+							"1994"
+						],
+						"after": ".",
+						"answer": "1994"
+					},
+					{
+						"before": "The dashed line shows",
+						"options": [
+							"the first year",
+							"the target",
+							"the coldest day"
+						],
+						"after": ".",
+						"answer": "the target"
+					},
+					{
+						"before": "The chart is",
+						"options": [
+							"simplified",
+							"a photo",
+							"a poem"
+						],
+						"after": ".",
+						"answer": "simplified"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "The parts of a letter",
+			"instruction": "Rodea la parte de la carta que corresponde.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "\"Dear Sir or Madam,\" is the",
+					"options": [
+						"closing",
+						"date",
+						"salutation"
+					],
+					"after": ".",
+					"answer": "salutation"
+				},
+				{
+					"before": "\"Sincerely,\" is the",
+					"options": [
+						"reason",
+						"closing",
+						"salutation"
+					],
+					"after": ".",
+					"answer": "closing"
+				},
+				{
+					"before": "\"I am writing to ask the Board to act\" gives the",
+					"options": [
+						"reason",
+						"date",
+						"closing"
+					],
+					"after": ".",
+					"answer": "reason"
+				},
+				{
+					"before": "\"I would be grateful if you could publish a report\" is the",
+					"options": [
+						"date",
+						"request",
+						"closing"
+					],
+					"after": ".",
+					"answer": "request"
+				},
+				{
+					"before": "\"March 5, 2026\" is the",
+					"options": [
+						"date",
+						"reason",
+						"salutation"
+					],
+					"after": ".",
+					"answer": "date"
+				},
+				{
+					"before": "The person who writes the letter is the",
+					"options": [
+						"agency",
+						"commissioner",
+						"sender"
+					],
+					"after": ".",
+					"answer": "sender"
+				},
+				{
+					"before": "\"I look forward to your reply\" belongs in the",
+					"options": [
+						"salutation",
+						"date",
+						"closing"
+					],
+					"after": ".",
+					"answer": "closing"
+				},
+				{
+					"before": "A person who works to protect nature is a",
+					"options": [
+						"sender",
+						"conservationist",
+						"department"
+					],
+					"after": ".",
+					"answer": "conservationist"
+				}
+			]
+		},
+		{
+			"title": "Polite or too direct?",
+			"instruction": "Une cada frase directa con su versión cortés.",
+			"kind": "match",
+			"left": [
+				"Send me the plan.",
+				"Fix the lake now!",
+				"You never answer.",
+				"I wait for your answer.",
+				"I want a report.",
+				"Tell me the date."
+			],
+			"right": [
+				"I would like to request a report.",
+				"Could you please tell me the date?",
+				"I have not yet received a reply.",
+				"I would like to request that the Board act.",
+				"Could you please send me the plan?",
+				"I look forward to your reply."
+			],
+			"answers": [
+				4,
+				3,
+				2,
+				5,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Letter or note?",
+			"instruction": "Escribe cada frase en su columna.",
+			"kind": "sort",
+			"columns": [
+				"formal letter",
+				"text message"
+			],
+			"words": [
+				"I look forward to your reply.",
+				"Call me later!",
+				"Dear Sir or Madam,",
+				"See you soon!",
+				"I would be grateful if you could help.",
+				"thx",
+				"Sincerely,",
+				"gotta go"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Join the sentences",
+			"instruction": "Escribe el pronombre de relativo que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The lake,",
+					"after": "is very salty, is in California.",
+					"answer": "which"
+				},
+				{
+					"before": "The biologist,",
+					"after": "counted the gulls, works here.",
+					"answer": "who"
+				},
+				{
+					"before": "It is a lake",
+					"after": "water is twice as salty as before.",
+					"answer": "whose"
+				},
+				{
+					"before": "The year in",
+					"after": "the target was set was 1994.",
+					"answer": "which"
+				},
+				{
+					"before": "The person to",
+					"after": "I wrote did not answer.",
+					"answer": "whom"
+				},
+				{
+					"before": "The Committee,",
+					"after": "was formed in 1978, took the city to court.",
+					"answer": "which"
+				},
+				{
+					"before": "The gulls,",
+					"after": "nest on an island, eat flies.",
+					"answer": "which"
+				},
+				{
+					"before": "The activist,",
+					"after": "started the petition, is a local teacher.",
+					"answer": "who"
+				}
+			]
+		},
+		{
+			"title": "A job interview",
+			"instruction": "Escucha la grabación: es otra situación, una entrevista de trabajo en un laboratorio, no la historia del lago. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Nina applied for the position of research ___.",
+					"answer": "assistant"
+				},
+				{
+					"prompt": "She tested water samples from a local ___.",
+					"answer": "river"
+				},
+				{
+					"prompt": "She did it every week for a ___.",
+					"answer": "year"
+				},
+				{
+					"prompt": "Once she mislabeled two ___.",
+					"answer": "samples"
+				},
+				{
+					"prompt": "It was her ___ who taught her to be careful.",
+					"answer": "professor"
+				},
+				{
+					"prompt": "The assistants prepare the first draft of the ___.",
+					"answer": "figures"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Passive or active?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The streams",
+					"options": [
+						"were diverted",
+						"diverted",
+						"diverting"
+					],
+					"after": "in 1941.",
+					"answer": "were diverted"
+				},
+				{
+					"before": "The city",
+					"options": [
+						"ordered",
+						"ordering",
+						"was ordered"
+					],
+					"after": "to take less water.",
+					"answer": "was ordered"
+				},
+				{
+					"before": "The towers",
+					"options": [
+						"formed",
+						"were formed",
+						"was formed"
+					],
+					"after": "under the water.",
+					"answer": "were formed"
+				},
+				{
+					"before": "A land bridge",
+					"options": [
+						"appeared",
+						"was appeared",
+						"were appeared"
+					],
+					"after": "when the water dropped.",
+					"answer": "appeared"
+				},
+				{
+					"before": "The case",
+					"options": [
+						"heard",
+						"were heard",
+						"was heard"
+					],
+					"after": "by the court.",
+					"answer": "was heard"
+				},
+				{
+					"before": "The public trust",
+					"options": [
+						"recognized",
+						"was recognized",
+						"were recognized"
+					],
+					"after": "in 1983.",
+					"answer": "was recognized"
+				},
+				{
+					"before": "The lake",
+					"options": [
+						"has risen",
+						"was risen",
+						"was rising up by"
+					],
+					"after": "since its lowest point.",
+					"answer": "has risen"
+				},
+				{
+					"before": "Many birds",
+					"options": [
+						"were fed",
+						"was fed",
+						"fed"
+					],
+					"after": "on the flies.",
+					"answer": "fed"
+				}
+			]
+		},
+		{
+			"title": "Write the key word",
+			"instruction": "Escribe la palabra que falta en cada frase de una carta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Dear Sir or ___, (the salutation)",
+					"answer": "Madam"
+				},
+				{
+					"prompt": "I am ___ to ask the Board to act. (escribir)",
+					"answer": "writing"
+				},
+				{
+					"prompt": "I would be ___ if you could reply. (agradecido)",
+					"answer": "grateful"
+				},
+				{
+					"prompt": "I look ___ to your reply.",
+					"answer": "forward"
+				},
+				{
+					"prompt": "___, Ana Morales (the usual closing of an American letter)",
+					"answer": "Sincerely"
+				},
+				{
+					"prompt": "I would like to ___ that the Board publish a report. (solicitar)",
+					"answer": "request"
+				},
+				{
+					"prompt": "I ___ a copy of the chart. (adjunto)",
+					"answer": "enclose"
+				},
+				{
+					"prompt": "The city, ___ water supply comes from far away, needs a plan.",
+					"answer": "whose"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "In a letter · en una carta",
+				"items": [
+					{
+						"de": "enclose",
+						"en": "adjuntar",
+						"eg": "I *enclose* a copy of the chart."
+					},
+					{
+						"de": "respectfully",
+						"en": "respetuosamente",
+						"eg": "I *respectfully* ask the Board to act."
+					},
+					{
+						"de": "urge",
+						"en": "instar",
+						"eg": "We *urge* the city to act."
+					},
+					{
+						"de": "dismayed",
+						"en": "consternado",
+						"eg": "We are *dismayed* by the falling water level."
+					},
+					{
+						"de": "kindly",
+						"en": "amablemente",
+						"eg": "Please *kindly* reply by May."
+					},
+					{
+						"de": "submit",
+						"en": "presentar",
+						"eg": "I *submit* this letter on behalf of my class."
+					}
+				]
+			},
+			{
+				"title": "Nature and water · naturaleza y agua",
+				"items": [
+					{
+						"de": "ecosystem",
+						"en": "ecosistema",
+						"eg": "The lake is a fragile *ecosystem*."
+					},
+					{
+						"de": "migrate",
+						"en": "migrar",
+						"eg": "Many birds *migrate* over the lake."
+					},
+					{
+						"de": "replenish",
+						"en": "reponer",
+						"eg": "Snow *replenishes* the streams."
+					},
+					{
+						"de": "evaporate",
+						"en": "evaporarse",
+						"eg": "In summer the water *evaporates*."
+					},
+					{
+						"de": "dwindle",
+						"en": "menguar",
+						"eg": "The supply began to *dwindle*."
+					},
+					{
+						"de": "ongoing",
+						"en": "continuo, en curso",
+						"eg": "The recovery is *ongoing*."
+					}
+				]
+			},
+			{
+				"title": "Making a case · defender una postura",
+				"items": [
+					{
+						"de": "feasible",
+						"en": "viable",
+						"eg": "Is the plan *feasible*?"
+					},
+					{
+						"de": "essential",
+						"en": "esencial",
+						"eg": "Clean water is *essential*."
+					},
+					{
+						"de": "practical",
+						"en": "práctico",
+						"eg": "A yearly report is a *practical* request."
+					},
+					{
+						"de": "at stake",
+						"en": "en juego",
+						"eg": "A whole lake is *at stake*."
+					},
+					{
+						"de": "accordingly",
+						"en": "en consecuencia",
+						"eg": "The lake fell, and the Board acted *accordingly*."
+					},
+					{
+						"de": "in response to",
+						"en": "en respuesta a",
+						"eg": "I am writing *in response to* your notice."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: enclose · ecosystem · migrate · urge · feasible · essential.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I",
+					"after": "two photos with this letter.",
+					"answer": "enclose"
+				},
+				{
+					"before": "The birds, the flies and the shrimp live together in one",
+					"after": ".",
+					"answer": "ecosystem"
+				},
+				{
+					"before": "Some gulls",
+					"after": "south when the weather gets cold.",
+					"answer": "migrate"
+				},
+				{
+					"before": "We",
+					"after": "the Board to publish a yearly report.",
+					"answer": "urge"
+				},
+				{
+					"before": "Is it",
+					"after": "to save water without higher prices?",
+					"answer": "feasible"
+				},
+				{
+					"before": "Water is",
+					"after": "for every living thing.",
+					"answer": "essential"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 9: cleft, inversión, verbos de reporte, cantidades y registro.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "It was the city ___ took the water. (que)",
+					"answer": "that"
+				},
+				{
+					"prompt": "Rarely ___ a lake change so fast. (does / is)",
+					"answer": "does"
+				},
+				{
+					"prompt": "It was a three-___ drive to the lake. (una hora)",
+					"answer": "hour"
+				},
+				{
+					"prompt": "«Una gran cantidad de agua» → a great ___ of water.",
+					"answer": "deal"
+				},
+				{
+					"prompt": "Formal word for \"help\": ___ me, please.",
+					"answer": "assist"
+				},
+				{
+					"prompt": "Formal word for \"buy\": I would like to ___ a copy.",
+					"answer": "purchase"
+				},
+				{
+					"prompt": "«Con respecto a» → I am writing ___ the lake.",
+					"answer": "regarding"
+				},
+				{
+					"prompt": "«Lo que me preocupa es el agua» → ___ worries me is the water.",
+					"answer": "What"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A letter to an authority",
+			"intro": "Lee la carta que escribe Ana a la Junta del Agua, con fecha, saludo, motivo, petición y cierre. Luego escribe la tuya, en cinco líneas, para un tema real o inventado de tu ciudad: un parque, una calle, una biblioteca.",
+			"model": {
+				"by": "Ana, to the Water Board",
+				"de": "March 5, 2026\nDear Sir or Madam,\nI am writing to ask the Board to help protect Mono Lake.\nI would be grateful if you could publish a yearly report on the water level.\nI enclose a chart. I look forward to your reply.\nSincerely, Ana Morales",
+				"en": "5 de marzo de 2026. Estimados señores: Escribo para pedir a la Junta que ayude a proteger el lago Mono. Le agradecería que publicara un informe anual sobre el nivel del agua. Adjunto un gráfico. Quedo a la espera de su respuesta. Atentamente, Ana Morales"
+			},
+			"task": {
+				"title": "Your letter",
+				"instruction": "Cinco líneas de una carta formal.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear",
+						"after": ","
+					},
+					{
+						"before": "I am writing to ask",
+						"after": ""
+					},
+					{
+						"before": "I would be grateful if you could",
+						"after": ""
+					},
+					{
+						"before": "I look forward to",
+						"after": ""
+					},
+					{
+						"before": "Sincerely,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Sir or Madam, I am writing to ask the city to keep the library open on Sundays. I would be grateful if you could publish the number of visitors. I look forward to your reply. Sincerely, Omar"
+			},
+			"checklist": [
+				"tiene fecha (mes primero), saludo y cierre con *Sincerely*",
+				"pide una sola cosa concreta con *I would be grateful if you could …*",
+				"no hay contracciones ni palabras de chat"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo escribir una carta formal a una autoridad, con fecha, saludo, motivo, petición y cierre",
+		"Puedo hacer una petición concreta y cortés con I would be grateful if you could …",
+		"Puedo unir dos frases con who, which, whose o in which en un texto formal",
+		"Puedo leer un gráfico simple y explicar qué muestra con la pasiva"
+	]
+}

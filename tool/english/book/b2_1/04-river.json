@@ -1,0 +1,1672 @@
+{
+	"id": "river",
+	"long": true,
+	"n": 4,
+	"title": "It's time someone did something",
+	"subtitle": "It's time, would rather y as if con pasado irreal, y los idioms de cada día",
+	"world": "The Chicago River, Illinois",
+	"accent": "blue",
+	"quiz": "en_b2_1_unreal_present",
+	"listenQuiz": "en_b2_1_listen_what_if",
+	"speakQuiz": "en_b2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "On the river, water and health, big projects",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_chicago_river",
+				"for": "The river that flows backward",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_unreal_present",
+				"for": "It's time, would rather, as if",
+				"note": "Elige entre el pasado simple, had + participio y el infinitivo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_idioms",
+				"for": "Everyday idioms",
+				"note": "Elige el idiom que encaja en cada frase."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_read_chicago_river",
+				"for": "The 1900 notice",
+				"note": "Más datos del canal: fechas, longitud y quejas de los vecinos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_unreal_present",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de it's time, would rather y as if."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_idioms",
+				"for": "Exercises 5 and 6",
+				"note": "Más práctica de los idioms."
+			},
+			{
+				"quiz": "en_b2_1_listen_what_if",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha a Elena y Jonah: es otra conversación, no la de Ana, Tom y Ben."
+			},
+			{
+				"quiz": "en_b2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Contesta preguntas del capítulo en una conversación en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del río, del agua y la salud, y de los grandes proyectos de la ciudad. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "On the river · en el río",
+				"items": [
+					{
+						"de": "barge",
+						"en": "barcaza",
+						"image": "enb_barge"
+					},
+					{
+						"de": "riverboat",
+						"en": "barco fluvial",
+						"image": "enb_riverboat"
+					},
+					{
+						"de": "tugboat",
+						"en": "remolcador",
+						"image": "enb_tugboat"
+					},
+					{
+						"de": "paddle wheel",
+						"en": "rueda de paletas",
+						"image": "enb_paddle_wheel"
+					},
+					{
+						"de": "freight",
+						"en": "carga (transportada)",
+						"image": "enb_freight"
+					},
+					{
+						"de": "channel",
+						"en": "canal, cauce",
+						"image": "enb_channel"
+					},
+					{
+						"de": "tributary",
+						"en": "afluente",
+						"image": "enb_tributary"
+					},
+					{
+						"de": "watershed",
+						"en": "cuenca hidrográfica",
+						"image": "enb_watershed"
+					},
+					{
+						"de": "water taxi",
+						"en": "taxi acuático",
+						"image": "enb_water_taxi"
+					},
+					{
+						"de": "boat tour",
+						"en": "paseo en barco",
+						"image": "enb_boat_tour"
+					}
+				]
+			},
+			{
+				"title": "Water and health · agua y salud",
+				"items": [
+					{
+						"de": "canal",
+						"en": "canal",
+						"image": "enb_canal"
+					},
+					{
+						"de": "sewage",
+						"en": "aguas residuales",
+						"image": "enb_sewage"
+					},
+					{
+						"de": "sewer",
+						"en": "alcantarilla, cloaca",
+						"image": "enb_sewer"
+					},
+					{
+						"de": "sludge",
+						"en": "lodo, fango",
+						"image": "enb_sludge"
+					},
+					{
+						"de": "contamination",
+						"en": "contaminación",
+						"image": "enb_contamination"
+					},
+					{
+						"de": "germ",
+						"en": "germen, microbio",
+						"image": "enb_germ"
+					},
+					{
+						"de": "epidemic",
+						"en": "epidemia",
+						"image": "enb_epidemic"
+					},
+					{
+						"de": "typhoid",
+						"en": "fiebre tifoidea",
+						"image": "enb_typhoid"
+					},
+					{
+						"de": "cholera",
+						"en": "cólera",
+						"image": "enb_cholera"
+					},
+					{
+						"de": "disease",
+						"en": "enfermedad",
+						"image": "enb_disease"
+					},
+					{
+						"de": "water supply",
+						"en": "suministro de agua",
+						"image": "enb_water_supply"
+					},
+					{
+						"de": "treatment plant",
+						"en": "planta de tratamiento",
+						"image": "enb_treatment_plant"
+					}
+				]
+			},
+			{
+				"title": "Big projects · grandes proyectos",
+				"items": [
+					{
+						"de": "factory",
+						"en": "fábrica",
+						"image": "enb_factory"
+					},
+					{
+						"de": "lawsuit",
+						"en": "demanda judicial",
+						"image": "klage"
+					},
+					{
+						"de": "ruling",
+						"en": "fallo, decisión (de un tribunal)",
+						"image": "enb_ruling"
+					},
+					{
+						"de": "feat",
+						"en": "hazaña",
+						"image": "enb_feat"
+					},
+					{
+						"de": "engineering",
+						"en": "ingeniería",
+						"image": "enb_engineering"
+					},
+					{
+						"de": "excavation",
+						"en": "excavación",
+						"image": "bagger"
+					},
+					{
+						"de": "dispute",
+						"en": "disputa",
+						"image": "enb_dispute"
+					},
+					{
+						"de": "ordinance",
+						"en": "ordenanza",
+						"image": "enb_ordinance"
+					},
+					{
+						"de": "city council",
+						"en": "concejo municipal",
+						"image": "enb_city_council"
+					},
+					{
+						"de": "public health",
+						"en": "salud pública",
+						"image": "enb_public_health"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "It's time we left.",
+				"en": "Ya es hora de que nos vayamos."
+			},
+			{
+				"de": "It's high time you found a job.",
+				"en": "Ya es hora de que encuentres trabajo."
+			},
+			{
+				"de": "I'd rather you didn't call after ten.",
+				"en": "Preferiría que no llamaras después de las diez."
+			},
+			{
+				"de": "I'd rather you hadn't told her.",
+				"en": "Preferiría que no se lo hubieras contado."
+			},
+			{
+				"de": "He talks as if he knew everything.",
+				"en": "Habla como si lo supiera todo."
+			},
+			{
+				"de": "She looked as if she had seen a ghost.",
+				"en": "Parecía haber visto un fantasma."
+			},
+			{
+				"de": "I'm a bit under the weather.",
+				"en": "Me siento un poco mal."
+			},
+			{
+				"de": "That watch cost an arm and a leg.",
+				"en": "Ese reloj costó un ojo de la cara."
+			},
+			{
+				"de": "The test was a piece of cake.",
+				"en": "El examen fue pan comido."
+			},
+			{
+				"de": "Let's call it a day.",
+				"en": "Terminemos por hoy."
+			}
+		],
+		"more": "Also by the river · también junto al río"
+	},
+	"opener": {
+		"photo": "b2en41_river_opener",
+		"caption": "The Chicago River in the middle of the city: tall buildings on both sides and a riverwalk on the right.",
+		"questions": [
+			"Is the water clean or dirty? What color is it?",
+			"What can you see on the right side of the river?",
+			"Are the buildings old or new?"
+		],
+		"fact": "El río Chicago cruza el centro de la ciudad. Desde enero de 1900 corre en sentido contrario, alejándose del lago Míchigan, por una obra de ingeniería que duró de 1892 a 1900.",
+		"en": {
+			"caption": "El río Chicago en el centro de la ciudad: edificios altos a los dos lados y un paseo junto al agua a la derecha.",
+			"questions": [
+				"¿El agua está limpia o sucia? ¿De qué color es?",
+				"¿Qué se ve en el lado derecho del río?",
+				"¿Los edificios son antiguos o nuevos?"
+			]
+		},
+		"labels": [
+			{
+				"de": "spire",
+				"en": "aguja, remate de torre",
+				"x": 35,
+				"y": 27
+			},
+			{
+				"de": "skyscraper",
+				"en": "rascacielos",
+				"x": 80,
+				"y": 20,
+				"side": "left"
+			},
+			{
+				"de": "glass wall",
+				"en": "pared de vidrio",
+				"x": 72,
+				"y": 40,
+				"side": "left"
+			},
+			{
+				"de": "reflection",
+				"en": "reflejo",
+				"x": 87,
+				"y": 52,
+				"side": "left"
+			},
+			{
+				"de": "clock tower",
+				"en": "torre del reloj",
+				"x": 21,
+				"y": 62
+			},
+			{
+				"de": "overpass",
+				"en": "vía elevada",
+				"x": 80,
+				"y": 71,
+				"side": "left"
+			},
+			{
+				"de": "sculpture",
+				"en": "escultura",
+				"x": 57,
+				"y": 74
+			},
+			{
+				"de": "streetlight",
+				"en": "farola",
+				"image": "laterne",
+				"x": 50,
+				"y": 75
+			},
+			{
+				"de": "riverwalk",
+				"en": "paseo junto al río",
+				"x": 22,
+				"y": 78
+			},
+			{
+				"de": "boat landing",
+				"en": "embarcadero",
+				"x": 97,
+				"y": 82,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "The river that runs backward",
+		"intro": "Ms. Grant lleva a la clase a un paseo en barco por el río Chicago. Tom se siente mal incluso antes de salir, y ella cuenta cómo, en 1900, la ciudad le dio la vuelta al río. Los datos son los de la historia real.",
+		"photos": [
+			{
+				"photo": "b2en41_river_read1",
+				"caption": "The river from above, between tall buildings and railroad tracks."
+			},
+			{
+				"photo": "b2en41_river_read2",
+				"caption": "A bridge over the Chicago River."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Welcome to the river, everyone. Look at the water. In January 1900, it began to flow the other way."
+			},
+			{
+				"who": "Tom",
+				"de": "The river flows backward? I'd rather you didn't tell me that now, Ms. Grant. I'm a bit under the weather."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, the boat hasn't even left the dock."
+			},
+			{
+				"who": "Omar",
+				"de": "He looks as if he had seen a ghost."
+			},
+			{
+				"who": "Tom",
+				"de": "This ticket cost an arm and a leg, and now I feel sick."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Then listen. At the end of the nineteenth century, Chicago had a problem that people could smell. Homes and factories poured their waste into the river."
+			},
+			{
+				"who": "Ben",
+				"de": "And the river ran into Lake Michigan."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Exactly. The lake was where the city got its drinking water. Typhoid and cholera spread, and many people died. It was high time someone did something."
+			},
+			{
+				"who": "Omar",
+				"de": "So what did they do?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "The engineers found a bold answer: if the river could not be cleaned, it had to be turned around. Between 1892 and 1900, workers dug a canal about 28 miles long."
+			},
+			{
+				"who": "Ana",
+				"de": "That sounds like a piece of cake for an engineer."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It was no piece of cake. And not everybody was pleased. The people of St. Louis, farther down the river, were afraid that the sewage would poison their water."
+			},
+			{
+				"who": "Tom",
+				"de": "They talked as if Chicago were poisoning them on purpose!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Missouri took Illinois to court. Many people downstream felt it was time someone stopped Chicago. But in 1906 the Supreme Court did not stop the canal."
+			},
+			{
+				"who": "Omar",
+				"de": "And the water today? Some photos show it green!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Only in March. Every year the river is dyed bright green for St. Patrick's Day, a tradition that began in 1962."
+			},
+			{
+				"who": "Ben",
+				"de": "I would rather it stayed blue, but I have to admit it looks good."
+			},
+			{
+				"who": "Tom",
+				"de": "I feel better already. Everybody smile as if you were having fun!"
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, we are moving. It is time we left the dock."
+			}
+		],
+		"en": "Ms. Grant: Bienvenidos al río. Miren el agua. En enero de 1900 empezó a fluir en sentido contrario. · Tom: ¿El río corre al revés? Preferiría que no me lo dijera ahora, Ms. Grant. Me siento un poco mal. · Ana: Tom, el barco ni siquiera ha salido del muelle. · Omar: Parece que hubiera visto un fantasma. · Tom: Este boleto costó un ojo de la cara y ahora me siento mal. · Ms. Grant: Entonces escuchen. A finales del siglo XIX, Chicago tenía un problema que la gente podía oler. Las casas y las fábricas echaban sus desechos al río. · Ben: Y el río desembocaba en el lago Míchigan. · Ms. Grant: Exacto. El lago era de donde la ciudad sacaba el agua potable. Se extendieron la fiebre tifoidea y el cólera y murió mucha gente. Ya era hora de que alguien hiciera algo. · Omar: ¿Y qué hicieron? · Ms. Grant: Los ingenieros encontraron una respuesta audaz: si no se podía limpiar el río, había que darle la vuelta. Entre 1892 y 1900 los obreros excavaron un canal de unas 28 millas de largo. · Ana: Eso suena a pan comido para un ingeniero. · Ms. Grant: No fue pan comido. Y no todos quedaron contentos. La gente de St. Louis, más abajo en el río, temía que las aguas residuales envenenaran su agua. · Tom: ¡Hablaban como si Chicago los estuviera envenenando a propósito! · Ms. Grant: Misuri llevó a Illinois a los tribunales. Muchos río abajo pensaban que ya era hora de que alguien detuviera a Chicago. Pero en 1906 la Corte Suprema no detuvo el canal. · Omar: ¿Y el agua hoy? ¡En algunas fotos se ve verde! · Ms. Grant: Solo en marzo. Cada año el río se tiñe de verde brillante por el día de San Patricio, una tradición que empezó en 1962. · Ben: Yo preferiría que se quedara azul, pero tengo que admitir que se ve bien. · Tom: Ya me siento mejor. ¡Todos sonrían como si se estuvieran divirtiendo! · Ana: Tom, nos estamos moviendo. Ya es hora de que dejemos el muelle.",
+		"fact": "Cada año, en marzo, el río se tiñe de verde para el día de San Patricio. Esa tradición empezó en 1962.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Tom doesn't feel well because he is",
+						"options": [
+							"in hot water",
+							"under the weather",
+							"on the fence"
+						],
+						"answer": "under the weather",
+						"after": "."
+					},
+					{
+						"before": "The city got its drinking water from",
+						"options": [
+							"the canal",
+							"St. Louis",
+							"Lake Michigan"
+						],
+						"answer": "Lake Michigan",
+						"after": "."
+					},
+					{
+						"before": "The canal was about",
+						"options": [
+							"28 miles",
+							"2.8 miles",
+							"280 miles"
+						],
+						"answer": "28 miles",
+						"after": "long."
+					},
+					{
+						"before": "The river began to flow the other way in",
+						"options": [
+							"March 1962",
+							"January 1900",
+							"October 1906"
+						],
+						"answer": "January 1900",
+						"after": "."
+					},
+					{
+						"before": "The people of St. Louis feared that the sewage would",
+						"options": [
+							"stop the boats",
+							"move the lake",
+							"poison their water"
+						],
+						"answer": "poison their water",
+						"after": "."
+					},
+					{
+						"before": "The river is dyed green every",
+						"options": [
+							"March",
+							"June",
+							"January"
+						],
+						"answer": "March",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Homes and factories poured their",
+						"after": "into the river.",
+						"answer": "waste"
+					},
+					{
+						"before": "Typhoid and",
+						"after": "spread, and many people died.",
+						"answer": "cholera"
+					},
+					{
+						"before": "The Supreme Court did not stop the",
+						"after": "in 1906.",
+						"answer": "canal"
+					},
+					{
+						"before": "The green river is a",
+						"after": "that began in 1962.",
+						"answer": "tradition"
+					},
+					{
+						"before": "Ana says the work sounds like a piece of",
+						"after": "for an engineer.",
+						"answer": "cake"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "It's time, would rather, as if",
+			"subheading": "Un pasado simple que no habla del pasado: es el subjuntivo del español",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three structures",
+					"head": [
+						{
+							"text": "estructura"
+						},
+						{
+							"text": "forma"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"it's (high) time",
+							"+ sujeto + pasado simple",
+							"It's high time you **found** a job."
+						],
+						[
+							"would rather (otra persona)",
+							"+ sujeto + pasado simple",
+							"I'd rather you **didn't** call after ten."
+						],
+						[
+							"would rather (algo ya hecho)",
+							"+ sujeto + had + participio",
+							"I'd rather you **hadn't told** her."
+						],
+						[
+							"as if / as though",
+							"+ pasado, o had + participio",
+							"He talks as if he **knew** everything."
+						]
+					],
+					"note": "El pasado es irreal: significa «no es así ahora». Para el pasado de verdad: *had* + participio."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same idea, different form",
+					"rows": [
+						{
+							"a": "It's time **to go**. (para los dos, sin reproche)",
+							"b": "Es hora de irnos."
+						},
+						{
+							"a": "It's time **we went**. (ya es tarde, con un poco de reproche)",
+							"b": "Ya es hora de que nos vayamos."
+						},
+						{
+							"a": "I'd rather **stay** home. (el mismo sujeto)",
+							"b": "Prefiero quedarme en casa."
+						},
+						{
+							"a": "I'd rather **you stayed** home. (otra persona)",
+							"b": "Preferiría que te quedaras en casa."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"estructura",
+						"sujeto",
+						"pasado"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It's time"
+								},
+								{
+									"de": "we"
+								},
+								{
+									"de": "left the dock."
+								}
+							],
+							"en": "Ya es hora de que dejemos el muelle."
+						},
+						{
+							"cells": [
+								{
+									"de": "I'd rather"
+								},
+								{
+									"de": "you"
+								},
+								{
+									"de": "didn't smoke here."
+								}
+							],
+							"en": "Preferiría que no fumaras aquí."
+						},
+						{
+							"cells": [
+								{
+									"de": "He talks as if"
+								},
+								{
+									"de": "he"
+								},
+								{
+									"de": "knew everything."
+								}
+							],
+							"en": "Habla como si lo supiera todo."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«It's time we go»",
+					"text": "En español «ya es hora de que nos vayamos» lleva subjuntivo, y en inglés lleva un pasado: **It's time we went**, no *It's time we go*. Igual con *would rather*: **I'd rather you didn't**, no *I'd rather you don't*. Y con *as if* usa **were** para todas las personas: *as if he were my boss*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "It's high time we",
+						"options": [
+							"leave",
+							"left",
+							"will leave"
+						],
+						"answer": "left",
+						"after": "for the airport."
+					},
+					{
+						"before": "I'd rather you",
+						"options": [
+							"don't",
+							"wouldn't",
+							"didn't"
+						],
+						"answer": "didn't",
+						"after": "use my laptop without asking."
+					},
+					{
+						"before": "He gives orders as if he",
+						"options": [
+							"were",
+							"is",
+							"has been"
+						],
+						"answer": "were",
+						"after": "the boss, but he is only a student."
+					},
+					{
+						"before": "Mia looked as if she",
+						"options": [
+							"ran",
+							"had run",
+							"has run"
+						],
+						"answer": "had run",
+						"after": "ten miles."
+					},
+					{
+						"before": "It's about time the city",
+						"options": [
+							"builds",
+							"will build",
+							"built"
+						],
+						"answer": "built",
+						"after": "more parks."
+					},
+					{
+						"before": "I'd rather you",
+						"options": [
+							"hadn't",
+							"didn't",
+							"haven't"
+						],
+						"answer": "hadn't",
+						"after": "told anyone about my plans yesterday."
+					}
+				]
+			},
+			"fact": "En el inglés de Estados Unidos con *as if* se usa *were* en la lengua escrita, pero en la conversación también se oye *was*: *as if he was the boss*."
+		},
+		{
+			"heading": "Everyday idioms",
+			"subheading": "No se traducen palabra por palabra: se aprende la frase entera con su significado",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Eleven idioms",
+					"head": [
+						{
+							"text": "idiom"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"under the weather",
+							"sentirse mal",
+							"I'm a bit **under the weather** today."
+						],
+						[
+							"a piece of cake",
+							"muy fácil, pan comido",
+							"The test was **a piece of cake**."
+						],
+						[
+							"cost an arm and a leg",
+							"costar muchísimo",
+							"That watch **cost an arm and a leg**."
+						],
+						[
+							"on the fence",
+							"indeciso, sin elegir",
+							"I'm **on the fence** about the job."
+						],
+						[
+							"in hot water",
+							"en problemas",
+							"He is **in hot water** with his boss."
+						],
+						[
+							"the last straw",
+							"la gota que colma el vaso",
+							"The delay was **the last straw**."
+						],
+						[
+							"break the ice",
+							"romper el hielo",
+							"A joke **broke the ice**."
+						],
+						[
+							"spill the beans",
+							"soltar un secreto",
+							"She **spilled the beans** about the party."
+						],
+						[
+							"call it a day",
+							"terminar por hoy",
+							"Let's **call it a day**."
+						],
+						[
+							"hit the books",
+							"ponerse a estudiar",
+							"I have to **hit the books** tonight."
+						],
+						[
+							"once in a blue moon",
+							"muy de vez en cuando",
+							"I see him **once in a blue moon**."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Literal or real?",
+					"rows": [
+						{
+							"a": "«It cost an arm and a leg.» (literal: costó un brazo y una pierna)",
+							"b": "Costó un ojo de la cara."
+						},
+						{
+							"a": "«I'm under the weather.» (literal: bajo el clima)",
+							"b": "Me siento un poco mal."
+						},
+						{
+							"a": "«It was a piece of cake.» (literal: un trozo de pastel)",
+							"b": "Fue pan comido."
+						},
+						{
+							"a": "«She spilled the beans.» (literal: derramó los frijoles)",
+							"b": "Soltó el secreto."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«It was a piece of cakes»",
+					"text": "Un idiom es **fijo**: no cambia de forma. Es *a piece of cake*, sin plural, y *in hot water*, sin *the*. Solo cambia el tiempo del verbo: *spilled the beans*, *broke the ice*. Y no los traduzcas palabra por palabra del español: «costó un ojo de la cara» no es *cost an eye of the face*."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "When to use them",
+					"text": "Los idioms se usan sobre todo al hablar, con amigos o compañeros. En una carta formal o un informe es mejor la palabra directa: *very expensive* en lugar de *cost an arm and a leg*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea el idiom correcto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I stayed home because I felt a bit",
+						"options": [
+							"under the weather",
+							"on the fence",
+							"a piece of cake"
+						],
+						"answer": "under the weather",
+						"after": "."
+					},
+					{
+						"before": "The exam was easy. It was",
+						"options": [
+							"the last straw",
+							"a piece of cake",
+							"in hot water"
+						],
+						"answer": "a piece of cake",
+						"after": "."
+					},
+					{
+						"before": "That dinner",
+						"options": [
+							"broke the ice",
+							"called it a day",
+							"cost an arm and a leg"
+						],
+						"answer": "cost an arm and a leg",
+						"after": "."
+					},
+					{
+						"before": "Tom is still",
+						"options": [
+							"on the fence",
+							"in hot water",
+							"under the weather"
+						],
+						"answer": "on the fence",
+						"after": "about the new job."
+					},
+					{
+						"before": "A short game",
+						"options": [
+							"spilled the beans",
+							"hit the books",
+							"broke the ice"
+						],
+						"answer": "broke the ice",
+						"after": "at the party."
+					},
+					{
+						"before": "Let's stop work and",
+						"options": [
+							"spill the beans",
+							"call it a day",
+							"break the ice"
+						],
+						"answer": "call it a day",
+						"after": "."
+					}
+				]
+			},
+			"fact": "Hay idioms que usan comida (*a piece of cake*), partes del cuerpo (*an arm and a leg*) y el clima (*under the weather*): en inglés se oyen tanto en la cocina como en la oficina."
+		}
+	],
+	"document": {
+		"photo": "b2en41_river_doc",
+		"caption": "A city notice about the canal, 1900",
+		"intro": "Un aviso al estilo de 1900 que la ciudad podría haber puesto en la calle. El texto es inventado, pero los datos (las fechas, las 28 millas, la razón del canal) son los de la historia que acabas de leer. *Flow* es «correr» (el agua) y *toward* es «hacia».",
+		"fact": "Los avisos públicos de la época eran largos y muy formales. Tenían un título grande, una explicación en párrafos cortos y, al final, quién los firmaba.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the notice",
+				"instruction": "Lee el aviso y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The gates will open in",
+						"after": "1900.",
+						"answer": "January"
+					},
+					{
+						"before": "The canal is about",
+						"after": "miles long.",
+						"answer": "28"
+					},
+					{
+						"before": "The canal was dug between 1892 and",
+						"after": ".",
+						"answer": "1900"
+					},
+					{
+						"before": "The river will flow away from the",
+						"after": ".",
+						"answer": "lake"
+					},
+					{
+						"before": "The city gets its drinking water from Lake",
+						"after": ".",
+						"answer": "Michigan"
+					}
+				]
+			},
+			{
+				"title": "What does the notice say?",
+				"instruction": "Rodea lo que dice el aviso.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The notice is from the",
+						"options": [
+							"police",
+							"post office",
+							"Sanitary District"
+						],
+						"answer": "Sanitary District",
+						"after": "."
+					},
+					{
+						"before": "Waste went into the river, and the river went into the",
+						"options": [
+							"sea",
+							"lake",
+							"canal"
+						],
+						"answer": "lake",
+						"after": "."
+					},
+					{
+						"before": "Many neighbors died of",
+						"options": [
+							"typhoid and cholera",
+							"cold and flu",
+							"accidents"
+						],
+						"answer": "typhoid and cholera",
+						"after": "."
+					},
+					{
+						"before": "After the opening, the water will flow toward the",
+						"options": [
+							"Lake Michigan",
+							"Atlantic Ocean",
+							"Mississippi River system"
+						],
+						"answer": "Mississippi River system",
+						"after": "."
+					},
+					{
+						"before": "Boat captains are asked to watch the new",
+						"options": [
+							"gate",
+							"current",
+							"sign"
+						],
+						"answer": "current",
+						"after": "."
+					},
+					{
+						"before": "The notice asks people to be",
+						"options": [
+							"patient",
+							"afraid",
+							"angry"
+						],
+						"answer": "patient",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It's high time you",
+					"options": [
+						"find",
+						"found",
+						"to find"
+					],
+					"answer": "found",
+					"after": "a job."
+				},
+				{
+					"before": "I'd rather you",
+					"options": [
+						"don't",
+						"won't",
+						"didn't"
+					],
+					"answer": "didn't",
+					"after": "smoke here."
+				},
+				{
+					"before": "He talks as if he",
+					"options": [
+						"knew",
+						"knows",
+						"will know"
+					],
+					"answer": "knew",
+					"after": "everything."
+				},
+				{
+					"before": "I'd rather you",
+					"options": [
+						"didn't",
+						"hadn't",
+						"haven't"
+					],
+					"answer": "hadn't",
+					"after": "told him yesterday."
+				},
+				{
+					"before": "Would you rather we",
+					"options": [
+						"meet",
+						"to meet",
+						"met"
+					],
+					"answer": "met",
+					"after": "on Friday or Saturday?"
+				},
+				{
+					"before": "It's time we",
+					"options": [
+						"went",
+						"go",
+						"to go"
+					],
+					"answer": "went",
+					"after": "to bed."
+				},
+				{
+					"before": "She acted as if nothing",
+					"options": [
+						"happens",
+						"would happen",
+						"had happened"
+					],
+					"answer": "had happened",
+					"after": "."
+				},
+				{
+					"before": "My mother talks to me as if I",
+					"options": [
+						"am",
+						"were",
+						"will be"
+					],
+					"answer": "were",
+					"after": "five years old."
+				}
+			]
+		},
+		{
+			"title": "Fill in the form",
+			"instruction": "Escribe la forma correcta del verbo entre paréntesis.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "It's about time the city",
+					"after": "more parks. (build)",
+					"answer": "built"
+				},
+				{
+					"before": "I'd rather you",
+					"after": "tell anyone. (not tell)",
+					"answer": "didn't"
+				},
+				{
+					"before": "He spends money as if he",
+					"after": "rich. (be)",
+					"answer": "were"
+				},
+				{
+					"before": "It's time we",
+					"after": "home. (go)",
+					"answer": "went"
+				},
+				{
+					"before": "I'd rather you",
+					"after": "left so early. (not leave)",
+					"answer": "hadn't"
+				},
+				{
+					"before": "Mia looked as if she",
+					"after": "ten miles. (run)",
+					"answer": "had run"
+				},
+				{
+					"before": "Would you rather I",
+					"after": "the window? (close)",
+					"answer": "closed"
+				},
+				{
+					"before": "It's high time he",
+					"after": "for a job. (look)",
+					"answer": "looked"
+				}
+			]
+		},
+		{
+			"title": "Idioms",
+			"instruction": "Une cada idiom con su significado.",
+			"kind": "match",
+			"left": [
+				"a piece of cake",
+				"under the weather",
+				"cost an arm and a leg",
+				"on the fence",
+				"break the ice",
+				"call it a day"
+			],
+			"right": [
+				"very expensive",
+				"start a friendly conversation",
+				"very easy",
+				"stop working for today",
+				"a little sick",
+				"not decided"
+			],
+			"answers": [
+				2,
+				4,
+				0,
+				5,
+				1,
+				3
+			]
+		},
+		{
+			"title": "The what-if game, again",
+			"instruction": "Escucha otra vez la grabación de Elena y Jonah (no son Ana, Tom y Ben). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Elena and Jonah play the game on Sunday ___.",
+					"answer": "evenings"
+				},
+				{
+					"prompt": "Elena says the apartment was ___, and the noise was too much.",
+					"answer": "tiny"
+				},
+				{
+					"prompt": "She says: if I were more ___, I would have fought for it.",
+					"answer": "stubborn"
+				},
+				{
+					"prompt": "Jonah says: every what-if has a ___.",
+					"answer": "price"
+				},
+				{
+					"prompt": "This morning the dog chewed Jonah's ___.",
+					"answer": "shoes"
+				},
+				{
+					"prompt": "Next Sunday, Elena wants a new ___.",
+					"answer": "game"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Which idiom?",
+			"instruction": "Rodea el idiom correcto.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "I only see my cousins",
+					"options": [
+						"in hot water",
+						"a piece of cake",
+						"once in a blue moon"
+					],
+					"answer": "once in a blue moon",
+					"after": "."
+				},
+				{
+					"before": "He told his boss a lie, and now he is",
+					"options": [
+						"in hot water",
+						"on the fence",
+						"under the weather"
+					],
+					"answer": "in hot water",
+					"after": "."
+				},
+				{
+					"before": "Please don't",
+					"options": [
+						"hit the books",
+						"spill the beans",
+						"call it a day"
+					],
+					"answer": "spill the beans",
+					"after": "about the surprise party."
+				},
+				{
+					"before": "I have an exam tomorrow, so I have to",
+					"options": [
+						"hit the books",
+						"break the ice",
+						"call it a day"
+					],
+					"answer": "hit the books",
+					"after": "tonight."
+				},
+				{
+					"before": "It rained again. That was",
+					"options": [
+						"a piece of cake",
+						"once in a blue moon",
+						"the last straw"
+					],
+					"answer": "the last straw",
+					"after": "."
+				},
+				{
+					"before": "The ticket was so expensive. It",
+					"options": [
+						"broke the ice",
+						"cost an arm and a leg",
+						"spilled the beans"
+					],
+					"answer": "cost an arm and a leg",
+					"after": "."
+				},
+				{
+					"before": "I feel terrible. I think I am",
+					"options": [
+						"on the fence",
+						"in hot water",
+						"under the weather"
+					],
+					"answer": "under the weather",
+					"after": "."
+				},
+				{
+					"before": "I can't decide. I'm still",
+					"options": [
+						"in hot water",
+						"on the fence",
+						"under the weather"
+					],
+					"answer": "on the fence",
+					"after": "."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta para completar el idiom.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "El examen fue pan comido. → The test was a piece of ___.",
+					"answer": "cake"
+				},
+				{
+					"prompt": "Me costó un ojo de la cara. → It cost an arm and a ___.",
+					"answer": "leg"
+				},
+				{
+					"prompt": "Rompamos el hielo. → Let's break the ___.",
+					"answer": "ice"
+				},
+				{
+					"prompt": "Me siento un poco mal. → I'm a bit under the ___.",
+					"answer": "weather"
+				},
+				{
+					"prompt": "Muy de vez en cuando. → Once in a blue ___.",
+					"answer": "moon"
+				},
+				{
+					"prompt": "Terminemos por hoy. → Let's call it a ___.",
+					"answer": "day"
+				},
+				{
+					"prompt": "Soltó el secreto. → She spilled the ___.",
+					"answer": "beans"
+				},
+				{
+					"prompt": "Está en problemas. → He is in hot ___.",
+					"answer": "water"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Make it unreal",
+			"instruction": "Escribe la parte que falta con la forma correcta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Tom still lives with his mother. → It's time he ___ out.",
+					"answer": "moved"
+				},
+				{
+					"prompt": "I don't like it when you smoke here. → I'd rather you ___ here.",
+					"answer": "didn't smoke"
+				},
+				{
+					"prompt": "He is not rich. → He spends money as if he ___ rich.",
+					"answer": "were"
+				},
+				{
+					"prompt": "She told me the secret, and I am sad. → I'd rather she ___ me the secret.",
+					"answer": "hadn't told"
+				},
+				{
+					"prompt": "We have to leave now. → It's time we ___.",
+					"answer": "left"
+				},
+				{
+					"prompt": "He looked scared, but there was no ghost. → He looked as if he ___ a ghost.",
+					"answer": "had seen"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "What the workers did · lo que hicieron",
+				"items": [
+					{
+						"de": "dig",
+						"en": "excavar",
+						"eg": "Workers *dug* a canal 28 miles long."
+					},
+					{
+						"de": "dump",
+						"en": "tirar, verter (basura)",
+						"eg": "Factories *dumped* waste into the river."
+					},
+					{
+						"de": "pollute",
+						"en": "contaminar",
+						"eg": "Dirty water can *pollute* a lake."
+					},
+					{
+						"de": "reverse",
+						"en": "invertir",
+						"eg": "They *reversed* the river."
+					},
+					{
+						"de": "poison",
+						"en": "envenenar",
+						"eg": "The sewage could *poison* the water."
+					},
+					{
+						"de": "turn around",
+						"en": "dar la vuelta",
+						"eg": "The engineers wanted to *turn* the river *around*."
+					}
+				]
+			},
+			{
+				"title": "Describing it · para describirlo",
+				"items": [
+					{
+						"de": "bold",
+						"en": "audaz",
+						"eg": "It was a *bold* plan."
+					},
+					{
+						"de": "harmful",
+						"en": "dañino",
+						"eg": "Dirty water is *harmful*."
+					},
+					{
+						"de": "invasive",
+						"en": "invasor",
+						"eg": "*Invasive* fish are a worry today."
+					},
+					{
+						"de": "ambitious",
+						"en": "ambicioso",
+						"eg": "The project was very *ambitious*."
+					},
+					{
+						"de": "controversial",
+						"en": "polémico",
+						"eg": "The canal was *controversial* downstream."
+					},
+					{
+						"de": "costly",
+						"en": "costoso",
+						"eg": "It was a *costly* project."
+					},
+					{
+						"de": "lasting",
+						"en": "duradero",
+						"eg": "The canal had a *lasting* effect."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "to this day",
+						"en": "hasta hoy",
+						"eg": "The river flows backward *to this day*."
+					},
+					{
+						"de": "as a result",
+						"en": "como resultado",
+						"eg": "*As a result*, the water became safer."
+					},
+					{
+						"de": "once and for all",
+						"en": "de una vez por todas",
+						"eg": "They wanted to end it *once and for all*."
+					},
+					{
+						"de": "at all costs",
+						"en": "a toda costa",
+						"eg": "The city wanted clean water *at all costs*."
+					},
+					{
+						"de": "for decades",
+						"en": "durante décadas",
+						"eg": "People argued *for decades*."
+					},
+					{
+						"de": "put a stop to",
+						"en": "poner fin a",
+						"eg": "The court did not *put a stop to* the canal."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: dug · poison · bold · harmful · to this day · as a result.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Workers",
+					"after": "a canal that was 28 miles long.",
+					"answer": "dug"
+				},
+				{
+					"before": "People feared that sewage would",
+					"after": "their water.",
+					"answer": "poison"
+				},
+				{
+					"before": "It took courage to turn a river around. It was a very",
+					"after": "plan.",
+					"answer": "bold"
+				},
+				{
+					"before": "Dirty water is",
+					"after": "to people.",
+					"answer": "harmful"
+				},
+				{
+					"before": "The river has flowed this way",
+					"after": ".",
+					"answer": "to this day"
+				},
+				{
+					"before": "The water was dirty.",
+					"after": ", many people got sick.",
+					"answer": "As a result"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 3.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "When Ben quit, he ___ the bus for eleven years. (drive)",
+					"answer": "had been driving"
+				},
+				{
+					"prompt": "She finally ___ a decision. (make / do)",
+					"answer": "made"
+				},
+				{
+					"prompt": "I ___ to call you, but I forgot. (plan not done)",
+					"answer": "was going"
+				},
+				{
+					"prompt": "Nobody knew then that the telegraph ___ end it. (will / would)",
+					"answer": "would"
+				},
+				{
+					"prompt": "If I ___ taken the job, I would be here now.",
+					"answer": "had"
+				},
+				{
+					"prompt": "If I ___ braver, I would have said yes. (be)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Hurry up; ___ you will miss the bus.",
+					"answer": "otherwise"
+				},
+				{
+					"prompt": "I won't go ___ you give me a ticket. (even if / even though)",
+					"answer": "even if"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A city problem",
+			"intro": "Lee cómo cuenta Omar un problema de su ciudad y escribe cinco frases sobre un problema de tu barrio o tu ciudad, con *it's time*, *would rather* y *as if*. Para un texto de opinión corto: primero el problema, después lo que quieres, al final cómo lo ven los demás.",
+			"model": {
+				"by": "Omar, about his street",
+				"de": "It's high time the city fixed our street.\nI'd rather the buses didn't stop so early.\nThe mayor talks as if everything were fine.\nIt's time someone listened to us.\nI'd rather we fixed it together.",
+				"en": "Ya es hora de que la ciudad arregle nuestra calle. Preferiría que los autobuses no dejaran de pasar tan temprano. El alcalde habla como si todo estuviera bien. Ya es hora de que alguien nos escuche. Preferiría que lo resolviéramos juntos."
+			},
+			"task": {
+				"title": "My city",
+				"instruction": "Cinco frases sobre un problema de tu ciudad o tu barrio.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "It's high time"
+					},
+					{
+						"before": "I'd rather"
+					},
+					{
+						"before": "People talk as if"
+					},
+					{
+						"before": "It's time someone"
+					},
+					{
+						"before": "I'd rather we"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "It's high time the city planted more trees. I'd rather the streets were quieter. People talk as if there were no problem. It's time someone did something. I'd rather we started this year."
+			},
+			"checklist": [
+				"*it's time* + sujeto + pasado: *it's time the city fixed*",
+				"*would rather* + sujeto + pasado: *I'd rather you didn't*",
+				"nunca *will* ni presente después: *it's time we went*, no *we go*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir que ya es hora de hacer algo: It's high time the city did something",
+		"Puedo decir lo que prefiero que haga otra persona: I'd rather you didn't call after ten",
+		"Puedo comparar con algo irreal: He talks as if he knew everything",
+		"Puedo entender y usar idioms como under the weather, a piece of cake y cost an arm and a leg"
+	]
+}

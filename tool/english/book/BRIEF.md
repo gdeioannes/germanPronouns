@@ -376,3 +376,71 @@ Also for `appQuizzes`: `read_molasses`, `read_roanoke`, `read_valmeyer`,
 - The course level files are `tool/english/b1_1.p1.mjs`, `b1_1.p2.mjs`,
   `b1_2.p1.mjs`, `b1_2.p2.mjs` (not `<stem>.mjs`): look recordings and
   exercises up there.
+
+## English B2.1 · Turning Points
+
+Photo prefix `b2en41_`. Quiz ids: prefix `en_b2_1_`. Page codes e41-NN.
+Course files: `tool/english/b2_1.p1.mjs`, `b2_1.p2.mjs`. All chapters `"long": true`.
+
+| n | id | title | world | grammar 1 / grammar 2 | document | quiz · listenQuiz · speakQuiz |
+|---|---|---|---|---|---|---|
+| 1 | workshop | I had been thinking about it for years | A furniture workshop in Asheville, North Carolina | had been doing (`past_perfect_continuous`) / make a decision, take a risk (`collocations`) | a resignation letter | `past_perfect_continuous` · `listen_career_change` · `speak_stress` |
+| 2 | pony | It was about to end | St. Joseph, Missouri | was going to, was about to, would (`future_in_past`) / put up with, set up, fall through (`phrasal`) | an 1860 rider-wanted notice (made-up wording) | `future_in_past` · `listen_career_change` · `speak_check` |
+| 3 | whatif | If I had said yes | A rooftop in Denver, Colorado | if I had taken it, I would be … (`mixed_conditionals`) / supposing, otherwise, even if (`if_alternatives`) | a job offer letter | `mixed_conditionals` · `listen_what_if` · `speak_check` |
+| 4 | river | It's time someone did something | The Chicago River, Illinois | it's time, would rather, as if (`unreal_present`) / under the weather, cost an arm and a leg (`idioms`) | a 1900 city notice about the canal (made-up wording) | `unreal_present` · `listen_what_if` · `speak_conversation` |
+| 5 | move | We're bound to miss it | A street of row houses in Pittsburgh, Pennsylvania | be bound to, be likely to (`modals_likelihood`) / needn't have, didn't need to, was supposed to (`modals_past`) | a rental listing | `modals_likelihood` · `listen_move` · `speak_check` |
+| 6 | underground | It is said to have started with glue | Pioneer Square, Seattle, Washington | it is said that, he is thought to (`passive_reporting`) / downtown, commute, zoning (`cities`) | an underground tour ticket and map | `passive_reporting` · `listen_move` · `speak_conversation` |
+| 7 | fortune | The richest woman on Wall Street | Wall Street, New York | money: loan, mortgage, owe, budget (`money`) / the formal complaint (`write_complaint`) | a monthly budget sheet | `money` · `listen_budget` · `speak_check` |
+| 8 | frost | Having lost two harvests | A hill farm in Vermont | having lost, built in 1900, not knowing (`participle_clauses`) / the year told again: past perfect, passive reporting, participles (review) | an 1816 farm diary page (made-up) | `participle_clauses` · `listen_radio_call` · `speak_stress` |
+| 9 | clinic | I shouldn't have waited | A clinic in Rochester, Minnesota | health: symptom, prescription, insurance, sprain (`health`) / at the doctor's: should have, needn't have, be likely to (review) | a patient intake form | `health` · `listen_doctor` · `speak_check` |
+| 10 | wiper | She seems to have been right | A streetcar line in Birmingham, Alabama | seem to have, regret having, having been (`perfect_forms`) / pitching an idea: take advantage, pay attention (review of collocations) | a patent page (made-up layout, true dates) | `perfect_forms` · `listen_pitch` · `speak_conversation` |
+| 11 | dust | The day the sky went black | The Oklahoma Panhandle | the level's pasts in one story: had been doing, was about to, having left, is said to (review) / the opinion essay: for, against, in the end (`write_essay`) | a 1935 newspaper front page (made-up paper name) | `text_turning_point` · `listen_radio_call` · `speak_conversation` |
+| 12 | crossroads | The day I changed my mind | A train station in Albuquerque, New Mexico | the "if" map at B2: real, unreal, mixed, if-alternatives / the review: a place, a product, a show (`write_review`) | a magazine column page | `text_turning_point` · `listen_pitch` · `speak_conversation` |
+
+Also for `appQuizzes`: `read_pony_express`, `read_chicago_river`, `read_seattle_underground`,
+`read_hetty_green`, `read_year_without_summer`, `read_wiper`, `read_dust_bowl`,
+`hunt_hotel`, `hunt_site`, `dictation`, `dictation_money`, `write_essay`,
+`write_complaint`, `write_review`, `vocabulary`.
+
+## English B2.2 · Ideas and Arguments
+
+Photo prefix `b2en42_`. Quiz ids: prefix `en_b2_2_`. Page codes e42-NN.
+Course files: `tool/english/b2_2.p1.mjs`, `b2_2.p2.mjs`. All chapters `"long": true`.
+
+| n | id | title | world | grammar 1 / grammar 2 | document | quiz · listenQuiz · speakQuiz |
+|---|---|---|---|---|---|---|
+| 1 | lab | What we lost was the samples | A university lab in Boston, Massachusetts | What I need is …, It was … who (`cleft`) / research, evidence, prove (`science`) | a lab incident report | `cleft` · `listen_lab` · `speak_inversion` |
+| 2 | bridge | Never had they seen a bridge move | The Tacoma Narrows, Washington | Never have I …, Not only … but also (`inversion`) / I DID check, the very, at all (`emphasis`) | an engineer's 1940 inspection note (made-up) | `inversion` · `listen_lab` · `speak_inversion` |
+| 3 | moon | They accused the paper of lying | Lower Manhattan, New York | accused of, denied, admitted, insisted on (`reporting_advanced`) / headline, bias, misleading (`media`) | an 1835-style newspaper page (made-up paper name) | `reporting_advanced` · `listen_fact_check` · `speak_check` |
+| 4 | check | It seems to be true | A newsroom in Kansas City, Missouri | tend to, it seems that, arguably (`hedging`) / whom, whose, in which, whatever (`relative_advanced`) | a fact-check card | `hedging` · `listen_fact_check` · `speak_check` |
+| 5 | webster | Color, not colour | West Hartford, Connecticut | American and British (`us_uk`) / over-, mis-, -ize, -ship (`word_formation`) | a dictionary page (made-up entries in the old style) | `us_uk` · `listen_interview` · `speak_inversion` |
+| 6 | gideon | A letter in pencil | Panama City, Florida | the law: trial, jury, verdict, the right to (`law`) / moreover, nevertheless, admittedly (`discourse`) | a handwritten petition page (made-up wording) | `law` · `listen_jury` · `speak_conversation` |
+| 7 | jury | Each of us had a say | A courthouse in Philadelphia, Pennsylvania | the whole, each, every, none, neither (`quantifiers`) / a three-hour drive, driving at night (`noun_phrases`) | a jury summons | `quantifiers` · `listen_jury` · `speak_check` |
+| 8 | wolves | Some studies suggest | The Lamar Valley, Yellowstone, Wyoming | the argument with two sides: hedging + discourse markers together (review) / the argumentative essay (`write_essay`) | a park ranger's wildlife count sheet | `discourse` · `listen_debate` · `speak_conversation` |
+| 9 | debate | I'd like to inquire | A public library in Austin, Texas | formal or informal: purchase, inquire, assist (`register`) / agreeing, conceding, answering objections (review of B1 opinion language) | a town meeting agenda | `register` · `listen_debate` · `speak_conversation` |
+| 10 | lake | The lake that was saved | Mono Lake, California | the formal letter to an authority (`write_letter`) / relative clauses and the passive in a formal text (review) | a 1994 water-level chart with notes | `register` · `listen_interview` · `speak_check` |
+| 11 | seawall | Only then did they raise the city | Galveston, Texas | the short report: headings, findings, a recommendation (`write_report`) / cleft and inversion for emphasis (review) | a city engineering report page | `inversion` · `listen_interview` · `speak_inversion` |
+| 12 | editorial | What this town needs | A small-town newspaper office in Bisbee, Arizona | the level's tools in one editorial: cleft, inversion, hedging, discourse, word formation (review) / the editorial: claim, evidence, objection, conclusion | an editorial page as printed | `text_editorial` · `listen_debate` · `speak_conversation` |
+
+Also for `appQuizzes`: `read_tacoma_bridge`, `read_moon_hoax`, `read_webster`,
+`read_gideon`, `read_wolves`, `read_mono_lake`, `read_galveston`,
+`hunt_lab`, `hunt_living_room`, `dictation`, `dictation_debate`, `write_report`,
+`write_essay`, `write_letter`, `vocabulary`.
+
+## What changes at B2 (both B2 books)
+
+Everything in "What changes at B1" holds (Spanish beside the English, true
+stories, long chapters), plus:
+- **Richer, more adult.** Reading 18–22 lines; the cast meets work, money,
+  law and the news. Words: B2 vocabulary; at least 12 pictured words still.
+- **Writing genres.** The `more.write` spread follows the level's genres
+  (opinion essay, complaint, review, report, formal letter, editorial): the
+  model shows the structure (paragraph roles) beside the language.
+- **Grammar pages** show meaning contrasts, not only form: two sentences that
+  differ in one form and the difference in Spanish (I stopped smoking / to smoke
+  at B1; at B2: needn't have gone / didn't need to go, If I had … I would be / I
+  would have been).
+- **Facts** come from the course's own readings (`b2_1.p1/p2`, `b2_2.p1/p2`,
+  already web-checked). Never add a fact the course does not have unless you
+  check it yourself; never contradict the course.
+- Circle options: put the right answer in varying places (not always first).

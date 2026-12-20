@@ -1,0 +1,1640 @@
+{
+	"id": "move",
+	"long": true,
+	"n": 5,
+	"title": "We're bound to miss it",
+	"subtitle": "Be bound to, be likely to, there's no way; needn't have, didn't need to, was supposed to",
+	"world": "A street of row houses in Pittsburgh, Pennsylvania",
+	"accent": "terracotta",
+	"quiz": "en_b2_1_modals_likelihood",
+	"listenQuiz": "en_b2_1_listen_move",
+	"speakQuiz": "en_b2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "The house, renting, moving day",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_modals_likelihood",
+				"for": "The house with the green door",
+				"note": "Más frases como las de Omar y la dueña: qué tan seguro estás de algo."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_modals_likelihood",
+				"for": "Bound to, likely to, no way",
+				"note": "Elige la fórmula que dice cuánta seguridad tienes."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_modals_past",
+				"for": "Needn't have, was supposed to",
+				"note": "Elige entre needn't have, didn't need to, was supposed to y should have."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_modals_likelihood",
+				"for": "Rents, houses and plans",
+				"note": "Más frases sobre casas, alquileres y planes de mudanza."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_modals_likelihood",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de bound to, likely to y there's no way."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_modals_past",
+				"for": "Exercises 5 and 6",
+				"note": "Más práctica de los modales del pasado."
+			},
+			{
+				"quiz": "en_b2_1_listen_move",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha a Mara y Ben: es otra pareja, no la de Ana y Omar."
+			},
+			{
+				"quiz": "en_b2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Repite y contesta frases del capítulo en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de la casa, de alquilar y del día de mudanza. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "In the house · en la casa",
+				"items": [
+					{
+						"de": "staircase",
+						"en": "escalera",
+						"image": "enb_stairway"
+					},
+					{
+						"de": "banister",
+						"en": "barandal (de la escalera)",
+						"image": "enb_banister"
+					},
+					{
+						"de": "water heater",
+						"en": "calentador de agua",
+						"image": "enb_water_heater"
+					},
+					{
+						"de": "fuse box",
+						"en": "caja de fusibles",
+						"image": "enb_fuse_box"
+					},
+					{
+						"de": "space heater",
+						"en": "calentador portátil",
+						"image": "enb_space_heater"
+					},
+					{
+						"de": "hardwood floor",
+						"en": "piso de madera",
+						"image": "enb_hardwood_floor"
+					},
+					{
+						"de": "backyard",
+						"en": "patio trasero",
+						"image": "enb_backyard"
+					},
+					{
+						"de": "crawl space",
+						"en": "espacio bajo el piso",
+						"image": "enb_crawl_space"
+					},
+					{
+						"de": "pantry",
+						"en": "despensa",
+						"image": "enb_pantry"
+					},
+					{
+						"de": "gutter",
+						"en": "canaleta del techo",
+						"image": "enb_gutter"
+					}
+				]
+			},
+			{
+				"title": "Renting · alquilar",
+				"items": [
+					{
+						"de": "landlady",
+						"en": "dueña (de una casa en alquiler)",
+						"image": "enb_landlady"
+					},
+					{
+						"de": "vacancy",
+						"en": "vacante, lugar libre",
+						"image": "enb_vacancy"
+					},
+					{
+						"de": "rent increase",
+						"en": "aumento del alquiler",
+						"image": "enb_rent_increase"
+					},
+					{
+						"de": "guarantor",
+						"en": "aval, fiador",
+						"image": "enb_guarantor"
+					},
+					{
+						"de": "credit check",
+						"en": "revisión de crédito",
+						"image": "enb_credit_check"
+					},
+					{
+						"de": "pet fee",
+						"en": "cargo por mascota",
+						"image": "enb_pet_fee"
+					},
+					{
+						"de": "sublet",
+						"en": "subarrendar",
+						"image": "enb_sublet"
+					},
+					{
+						"de": "eviction",
+						"en": "desalojo",
+						"image": "enb_eviction"
+					},
+					{
+						"de": "move-out date",
+						"en": "fecha de salida",
+						"image": "enb_move_out_date"
+					},
+					{
+						"de": "renewal",
+						"en": "renovación (del contrato)",
+						"image": "enb_renewal"
+					}
+				]
+			},
+			{
+				"title": "Moving day · el día de mudanza",
+				"items": [
+					{
+						"de": "moving van",
+						"en": "camioneta de mudanza",
+						"image": "enb_van"
+					},
+					{
+						"de": "cardboard box",
+						"en": "caja de cartón",
+						"image": "enb_cardboard"
+					},
+					{
+						"de": "packing tape",
+						"en": "cinta de embalaje",
+						"image": "klebeband"
+					},
+					{
+						"de": "moving blanket",
+						"en": "manta de mudanza",
+						"image": "enb_moving_blanket"
+					},
+					{
+						"de": "movers",
+						"en": "personal de mudanzas",
+						"image": "enb_movers"
+					},
+					{
+						"de": "box cutter",
+						"en": "cúter para cajas",
+						"image": "enb_box_cutter"
+					},
+					{
+						"de": "storage unit",
+						"en": "bodega de alquiler",
+						"image": "enb_storage"
+					},
+					{
+						"de": "dumpster",
+						"en": "contenedor de basura",
+						"image": "enb_dumpster"
+					},
+					{
+						"de": "dolly",
+						"en": "carretilla de mano",
+						"image": "sackkarre"
+					},
+					{
+						"de": "forwarding address",
+						"en": "dirección nueva para el correo",
+						"image": "enb_forwarding_address"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She is bound to win. · It's bound to rain.",
+				"en": "Seguro que gana. · Seguro que llueve."
+			},
+			{
+				"de": "He is likely to say yes.",
+				"en": "Es probable que diga que sí."
+			},
+			{
+				"de": "It's unlikely to snow in July.",
+				"en": "Es poco probable que nieve en julio."
+			},
+			{
+				"de": "There's no way I can finish today.",
+				"en": "No hay forma de que termine hoy."
+			},
+			{
+				"de": "Be sure to lock the door.",
+				"en": "No olvides cerrar con llave."
+			},
+			{
+				"de": "You needn't have brought flowers.",
+				"en": "No hacía falta que trajeras flores."
+			},
+			{
+				"de": "I didn't need to buy a new sofa.",
+				"en": "No necesitaba comprar un sofá nuevo."
+			},
+			{
+				"de": "The movers were supposed to come at nine.",
+				"en": "Los de la mudanza debían llegar a las nueve."
+			},
+			{
+				"de": "You should have told me.",
+				"en": "Debiste habérmelo dicho."
+			},
+			{
+				"de": "It was bound to happen sooner or later.",
+				"en": "Tenía que pasar tarde o temprano."
+			}
+		],
+		"more": "Also on the street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en41_move_opener",
+		"caption": "A street of row houses in Pittsburgh: brick walls, colorful trim, a green door and a white car in front.",
+		"questions": [
+			"Which house has a green door?",
+			"What colors can you see on the houses?",
+			"Would you like to live on this street? Why?"
+		],
+		"fact": "Pittsburgh está entre tres ríos y tiene muchas colinas. Muchas de sus casas en hilera tienen más de cien años, y cada dueño las pinta y las adorna a su manera.",
+		"en": {
+			"caption": "Una calle de casas en hilera en Pittsburgh: paredes de ladrillo, molduras de colores, una puerta verde y un carro blanco enfrente.",
+			"questions": [
+				"¿Cuál casa tiene una puerta verde?",
+				"¿Qué colores ves en las casas?",
+				"¿Te gustaría vivir en esta calle? ¿Por qué?"
+			]
+		},
+		"labels": [
+			{
+				"de": "dormer",
+				"en": "buhardilla",
+				"x": 26,
+				"y": 24
+			},
+			{
+				"de": "power line",
+				"en": "cable de luz",
+				"x": 4,
+				"y": 20
+			},
+			{
+				"de": "window trim",
+				"en": "marco de la ventana",
+				"x": 31,
+				"y": 46
+			},
+			{
+				"de": "house number",
+				"en": "número de la casa",
+				"image": "hausnummer",
+				"x": 17,
+				"y": 63
+			},
+			{
+				"de": "glass blocks",
+				"en": "bloques de vidrio (ventana del sótano)",
+				"x": 31,
+				"y": 86
+			},
+			{
+				"de": "flower box",
+				"en": "jardinera de ventana",
+				"x": 59,
+				"y": 79
+			},
+			{
+				"de": "downspout",
+				"en": "bajante de lluvia",
+				"x": 47,
+				"y": 60
+			},
+			{
+				"de": "electric meter",
+				"en": "medidor de luz",
+				"x": 50,
+				"y": 77
+			},
+			{
+				"de": "porch light",
+				"en": "farol de entrada",
+				"x": 74,
+				"y": 69,
+				"side": "left"
+			},
+			{
+				"de": "bracket",
+				"en": "ménsula (adorno bajo el techo)",
+				"x": 80,
+				"y": 36,
+				"side": "left"
+			},
+			{
+				"de": "stoop",
+				"en": "escalones de entrada",
+				"x": 18,
+				"y": 90
+			},
+			{
+				"de": "parked car",
+				"en": "carro estacionado",
+				"x": 66,
+				"y": 92
+			}
+		]
+	},
+	"reading": {
+		"title": "The house with the green door",
+		"intro": "Omar tiene una oferta de trabajo en Pittsburgh y viene con Ana a ver una casa en alquiler. La dueña los recibe, Tom llama por teléfono en el peor momento, y Omar tiene que decidir algo más que un alquiler.",
+		"photos": [
+			{
+				"photo": "b2en41_move_read1",
+				"caption": "Brick houses with green and dark red trim, and a white car in front."
+			},
+			{
+				"photo": "b2en41_move_read2",
+				"caption": "Three old houses with porches on a city street."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ana",
+				"de": "Omar, is that the house? The one with the green door?"
+			},
+			{
+				"who": "Omar",
+				"de": "Yes. The listing says three bedrooms, a basement and a porch. I'm bound to like it."
+			},
+			{
+				"who": "Ana",
+				"de": "You always like a place before you see it. Then you find a reason to say no."
+			},
+			{
+				"who": "Omar",
+				"de": "Not this time. My company wants me in Pittsburgh in March, so I'm likely to say yes."
+			},
+			{
+				"who": "Ms. Novak",
+				"de": "Welcome! I'm the landlady. I was supposed to show the house to another family at ten, but they called. There's no way they can come today."
+			},
+			{
+				"who": "Omar",
+				"de": "And I was supposed to call you yesterday. I'm sorry."
+			},
+			{
+				"who": "Ms. Novak",
+				"de": "You didn't need to call. Come in, and mind the step."
+			},
+			{
+				"who": "Ana",
+				"de": "Omar, look at the staircase! And there's a fireplace in the living room."
+			},
+			{
+				"who": "Ms. Novak",
+				"de": "Many houses on this street are more than a hundred years old. The rent is $1,400 a month, plus utilities."
+			},
+			{
+				"who": "Omar",
+				"de": "That's a little more than I planned. What about the basement?"
+			},
+			{
+				"who": "Ms. Novak",
+				"de": "It flooded once, so we put in a pump. It's unlikely to flood again."
+			},
+			{
+				"who": "Tom (on the phone)",
+				"de": "Omar, it's Tom. Don't sign anything! Pittsburgh has hills and snow. You're bound to slip on the ice."
+			},
+			{
+				"who": "Omar",
+				"de": "Tom, you needn't have called."
+			},
+			{
+				"who": "Tom (on the phone)",
+				"de": "I was worried. Who will make you laugh when I'm not there?"
+			},
+			{
+				"who": "Ana",
+				"de": "He's bound to call every day."
+			},
+			{
+				"who": "Omar",
+				"de": "Ana, in Denver I was afraid, and I said no. I still think about it."
+			},
+			{
+				"who": "Ana",
+				"de": "Then ask yourself: is it the house you're afraid of, or the change?"
+			},
+			{
+				"who": "Omar",
+				"de": "The change. We're bound to miss it, our old life: the class, the bus, even Tom's phone calls."
+			},
+			{
+				"who": "Tom (on the phone)",
+				"de": "I heard that!"
+			},
+			{
+				"who": "Ms. Novak",
+				"de": "The lease is on the kitchen table, if you want it."
+			}
+		],
+		"en": "Ana: Omar, ¿esa es la casa? ¿La de la puerta verde? · Omar: Sí. El anuncio dice tres habitaciones, un sótano y un porche. Seguro que me gusta. · Ana: Siempre te gusta un lugar antes de verlo. Luego encuentras una razón para decir que no. · Omar: Esta vez no. Mi empresa me quiere en Pittsburgh en marzo, así que es probable que diga que sí. · Ms. Novak: ¡Bienvenidos! Soy la dueña. Debía enseñarle la casa a otra familia a las diez, pero llamaron. No hay forma de que vengan hoy. · Omar: Y yo debía llamarla ayer. Lo siento. · Ms. Novak: No hacía falta que llamara. Pasen, y cuidado con el escalón. · Ana: Omar, ¡mira la escalera! Y hay una chimenea en la sala. · Ms. Novak: Muchas casas de esta calle tienen más de cien años. El alquiler es de 1.400 dólares al mes, más los servicios. · Omar: Es un poco más de lo que pensaba. ¿Y el sótano? · Ms. Novak: Se inundó una vez, así que pusimos una bomba. Es poco probable que se inunde otra vez. · Tom (on the phone): Omar, soy Tom. ¡No firmes nada! Pittsburgh tiene colinas y nieve. Seguro que te resbalas en el hielo. · Omar: Tom, no hacía falta que llamaras. · Tom (on the phone): Estaba preocupado. ¿Quién te va a hacer reír cuando yo no esté? · Ana: Seguro que llama todos los días. · Omar: Ana, en Denver tuve miedo y dije que no. Todavía lo pienso. · Ana: Entonces pregúntate: ¿le tienes miedo a la casa o al cambio? · Omar: Al cambio. Seguro que lo vamos a extrañar, nuestra vida de antes: la clase, el autobús, hasta las llamadas de Tom. · Tom (on the phone): ¡Te oí! · Ms. Novak: El contrato está en la mesa de la cocina, si lo quieren.",
+		"fact": "Una casa en hilera (*row house*) comparte las paredes laterales con las casas de al lado. Por eso, desde la calle, se ven como una sola fila de fachadas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Omar thinks he is bound to",
+						"options": [
+							"dislike the house",
+							"like the house",
+							"move to Denver"
+						],
+						"answer": "like the house",
+						"after": "."
+					},
+					{
+						"before": "Ms. Novak was supposed to show the house to another family, but",
+						"options": [
+							"they liked another house",
+							"they came late",
+							"they called to say they can't come"
+						],
+						"answer": "they called to say they can't come",
+						"after": "."
+					},
+					{
+						"before": "The rent is",
+						"options": [
+							"$1,400 a month, plus utilities",
+							"$1,100 a month",
+							"$1,400 a month, utilities included"
+						],
+						"answer": "$1,400 a month, plus utilities",
+						"after": "."
+					},
+					{
+						"before": "The basement",
+						"options": [
+							"has a pool",
+							"floods every year",
+							"is unlikely to flood again"
+						],
+						"answer": "is unlikely to flood again",
+						"after": "."
+					},
+					{
+						"before": "Tom says Omar is bound to",
+						"options": [
+							"slip on the ice",
+							"find a job",
+							"miss the bus"
+						],
+						"answer": "slip on the ice",
+						"after": "in Pittsburgh."
+					},
+					{
+						"before": "Omar is afraid of",
+						"options": [
+							"Tom",
+							"the change",
+							"the house"
+						],
+						"answer": "the change",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Ms. Novak is the",
+						"after": ".",
+						"answer": "landlady"
+					},
+					{
+						"before": "The house has a staircase and a",
+						"after": "in the living room.",
+						"answer": "fireplace"
+					},
+					{
+						"before": "Omar was afraid in",
+						"after": "and said no to a job.",
+						"answer": "Denver"
+					},
+					{
+						"before": "Tom says Pittsburgh has hills and",
+						"after": ".",
+						"answer": "snow"
+					},
+					{
+						"before": "The",
+						"after": "is on the kitchen table.",
+						"answer": "lease"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Bound to, likely to, there's no way",
+			"subheading": "Cuánta seguridad tienes: del «seguro que» al «ni de broma»",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four degrees of sure",
+					"head": [
+						{
+							"text": "fórmula"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"be bound to / be sure to + verbo",
+							"seguro que pasa",
+							"With that training, she's **bound to win**."
+						],
+						[
+							"be likely to + verbo",
+							"es probable",
+							"Prices are **likely to rise**."
+						],
+						[
+							"be unlikely to + verbo",
+							"es poco probable",
+							"It's **unlikely to snow** in July."
+						],
+						[
+							"there's no way + frase",
+							"de ninguna manera",
+							"**There's no way** I'll finish today."
+						]
+					],
+					"note": "Después de *to* va el verbo base. Para el pasado: *was bound to find out* («tenía que enterarse»)."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same news, different degree",
+					"rows": [
+						{
+							"a": "He's **bound to** call tonight.",
+							"b": "Seguro que llama esta noche."
+						},
+						{
+							"a": "He's **likely to** call tonight.",
+							"b": "Es probable que llame esta noche."
+						},
+						{
+							"a": "He's **unlikely to** call tonight.",
+							"b": "Es poco probable que llame esta noche."
+						},
+						{
+							"a": "**There's no way** he'll call tonight.",
+							"b": "No hay forma de que llame esta noche."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"be + fórmula",
+						"verbo base"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Omar"
+								},
+								{
+									"de": "is likely to"
+								},
+								{
+									"de": "say yes."
+								}
+							],
+							"en": "Es probable que Omar diga que sí."
+						},
+						{
+							"cells": [
+								{
+									"de": "The rent"
+								},
+								{
+									"de": "is bound to"
+								},
+								{
+									"de": "go up."
+								}
+							],
+							"en": "Seguro que el alquiler sube."
+						},
+						{
+							"cells": [
+								{
+									"de": "We"
+								},
+								{
+									"de": "are unlikely to"
+								},
+								{
+									"de": "find a cheaper house."
+								}
+							],
+							"en": "Es poco probable que encontremos una casa más barata."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«She is bound to wins»",
+					"text": "Después de *bound to*, *likely to* y *unlikely to* va el **verbo base**: *She's bound to win*, no *bound to wins* ni *bound winning*. *There's no way* va con una frase completa: *There's no way **I can** go*. Y cuidado: *Be sure to lock the door* es una orden, «no olvides cerrar con llave», no una predicción."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Pasado, negativo y «likely» sin to",
+					"text": "*Was bound to find out* es «era inevitable que se enterara». Para algo imposible en el pasado: *There's no way she could have known*. Ojo: *not unlikely* significa «bastante probable», no «improbable». Y en el inglés de Estados Unidos se oye *It will likely rain*, pero en un texto formal se prefiere *It will probably rain*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "With that training, she is bound",
+						"options": [
+							"to win",
+							"win",
+							"winning"
+						],
+						"answer": "to win",
+						"after": "the race."
+					},
+					{
+						"before": "Dark clouds again. It is",
+						"options": [
+							"likely rain",
+							"likely to rain",
+							"likely raining"
+						],
+						"answer": "likely to rain",
+						"after": "tonight."
+					},
+					{
+						"before": "He never arrives late, so he is",
+						"options": [
+							"not unlikely to be",
+							"unlikely be",
+							"unlikely to be"
+						],
+						"answer": "unlikely to be",
+						"after": "late today."
+					},
+					{
+						"before": "There's no way I",
+						"options": [
+							"will to finish",
+							"can finish",
+							"can finishing"
+						],
+						"answer": "can finish",
+						"after": "this report by Friday."
+					},
+					{
+						"before": "Be",
+						"options": [
+							"sure to",
+							"unlikely to",
+							"likely to"
+						],
+						"answer": "sure to",
+						"after": "lock the door when you leave."
+					},
+					{
+						"before": "The old bridge was never repaired, so it was",
+						"options": [
+							"bounds to fall",
+							"bound fall",
+							"bound to fall"
+						],
+						"answer": "bound to fall",
+						"after": "down one day."
+					}
+				]
+			},
+			"fact": "*Bound* es el participio de *bind* («atar»): lo que está «atado» a pasar, pasa. Por eso *be bound to* suena más fuerte que *be likely to*."
+		},
+		{
+			"heading": "Needn't have, didn't need to, was supposed to",
+			"subheading": "Qué hacía falta, qué se esperaba y qué pasó de verdad",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four ways to look back",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"needn't have + participio",
+							"lo hiciste y no hacía falta",
+							"You **needn't have bought** flowers."
+						],
+						[
+							"didn't need to + verbo",
+							"no hacía falta (quizá no lo hiciste)",
+							"I **didn't need to buy** flowers, so I didn't."
+						],
+						[
+							"was / were supposed to + verbo",
+							"se esperaba (y a menudo no pasó)",
+							"The train **was supposed to arrive** at nine."
+						],
+						[
+							"should have + participio",
+							"lo correcto que no se hizo",
+							"You **should have called** me."
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Same words, different meaning",
+					"rows": [
+						{
+							"a": "We **needn't have hurried**. (nos apuramos, y sobró)",
+							"b": "No hacía falta que nos apuráramos."
+						},
+						{
+							"a": "We **didn't need to hurry**. (no hacía falta; tal vez no corrimos)",
+							"b": "No necesitábamos apurarnos."
+						},
+						{
+							"a": "He **was supposed to call**. (y no llamó)",
+							"b": "Debía llamar."
+						},
+						{
+							"a": "He **should have called**. (reproche)",
+							"b": "Debió haber llamado."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I needn't to go»",
+					"text": "*Needn't* va sin *to*: *You needn't have gone*. Con *didn't need* sí va **to + verbo base**: *I didn't need to go*, no *I didn't need go*. Y *was supposed to* lleva el verbo base: *was supposed to call*, no *supposed calling*."
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "In the United States",
+					"text": "*Needn't have* suena formal o británico. En Estados Unidos se oye más *You didn't need to bring anything* o *You didn't have to*. Aun así lo vas a leer en libros y en textos largos, y conviene entenderlo."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We took umbrellas, but it never rained. We",
+						"options": [
+							"didn't need to take",
+							"needn't have taken",
+							"needn't take"
+						],
+						"answer": "needn't have taken",
+						"after": "them."
+					},
+					{
+						"before": "The shop was open, so I",
+						"options": [
+							"needn't have gone",
+							"need not to go",
+							"didn't need to go"
+						],
+						"answer": "didn't need to go",
+						"after": "to the other one."
+					},
+					{
+						"before": "The train",
+						"options": [
+							"was supposed to arrive",
+							"is supposed arrive",
+							"was supposed arriving"
+						],
+						"answer": "was supposed to arrive",
+						"after": "at nine, but it came at ten."
+					},
+					{
+						"before": "You",
+						"options": [
+							"needn't have",
+							"shouldn't have",
+							"should have"
+						],
+						"answer": "should have",
+						"after": "told me you were allergic! I would have cooked something else."
+					},
+					{
+						"before": "The party was casual, but she wore a long dress. She",
+						"options": [
+							"needn't have",
+							"needn't",
+							"didn't need"
+						],
+						"answer": "needn't have",
+						"after": "dressed up."
+					},
+					{
+						"before": "Omar",
+						"options": [
+							"didn't need sign",
+							"was supposed to sign",
+							"needn't have signed"
+						],
+						"answer": "was supposed to sign",
+						"after": "the lease on Friday, but he waited."
+					}
+				]
+			},
+			"fact": "En el inglés de Estados Unidos, *needn't* casi no se usa en la conversación. En el inglés británico es normal: *You needn't worry*."
+		}
+	],
+	"document": {
+		"photo": "b2en41_move_doc",
+		"caption": "A rental listing",
+		"intro": "Un anuncio de alquiler como los de internet (la casa, la calle y los números son inventados). *Bedroom* es «habitación», *utilities* son los servicios (agua, luz y gas), *available* es «disponible» y *showing* es una visita para ver la casa.",
+		"fact": "En Estados Unidos, casi todos los contratos de alquiler piden un *security deposit*: un pago que el dueño guarda y devuelve al final si la casa está en buen estado.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the listing",
+				"instruction": "Lee el anuncio y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The rent is $",
+						"after": "a month.",
+						"answer": "1,400"
+					},
+					{
+						"before": "The house has",
+						"after": "bedrooms.",
+						"answer": "three"
+					},
+					{
+						"before": "The lease is for",
+						"after": "months.",
+						"answer": "12"
+					},
+					{
+						"before": "The house is available from",
+						"after": "1.",
+						"answer": "March"
+					},
+					{
+						"before": "Utilities are",
+						"after": "included in the rent.",
+						"answer": "not"
+					}
+				]
+			},
+			{
+				"title": "What does the listing say?",
+				"instruction": "Rodea lo que dice el anuncio.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The listing says pets must be",
+						"options": [
+							"small dogs",
+							"cats",
+							"birds"
+						],
+						"answer": "small dogs",
+						"after": "."
+					},
+					{
+						"before": "Smoking is",
+						"options": [
+							"allowed outside",
+							"not allowed",
+							"allowed in the basement"
+						],
+						"answer": "not allowed",
+						"after": "."
+					},
+					{
+						"before": "The security deposit is",
+						"options": [
+							"$500",
+							"two months' rent",
+							"one month's rent"
+						],
+						"answer": "one month's rent",
+						"after": "."
+					},
+					{
+						"before": "The basement has a",
+						"options": [
+							"garage",
+							"laundry room",
+							"pool"
+						],
+						"answer": "laundry room",
+						"after": "."
+					},
+					{
+						"before": "To see the house, call",
+						"options": [
+							"Ms. Novak",
+							"Mr. Green",
+							"the bank"
+						],
+						"answer": "Ms. Novak",
+						"after": "."
+					},
+					{
+						"before": "Showings are on",
+						"options": [
+							"Monday",
+							"Sunday",
+							"Saturday"
+						],
+						"answer": "Saturday",
+						"after": "from 10 a.m. to 2 p.m."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "How sure are you?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "She has trained for years. She is",
+					"options": [
+						"unlikely to win",
+						"bound to win",
+						"no way to win"
+					],
+					"answer": "bound to win",
+					"after": "."
+				},
+				{
+					"before": "It is July in Phoenix. It is",
+					"options": [
+						"bound to snow",
+						"likely to snow",
+						"unlikely to snow"
+					],
+					"answer": "unlikely to snow",
+					"after": "tonight."
+				},
+				{
+					"before": "The roads are icy. There",
+					"options": [
+						"are likely to be",
+						"is no way to be",
+						"is bound be"
+					],
+					"answer": "are likely to be",
+					"after": "accidents."
+				},
+				{
+					"before": "There's no way he",
+					"options": [
+						"believing",
+						"to believe",
+						"will believe"
+					],
+					"answer": "will believe",
+					"after": "that story."
+				},
+				{
+					"before": "I haven't studied at all. I am",
+					"options": [
+						"bound to fail",
+						"unlikely to fail",
+						"sure to pass"
+					],
+					"answer": "bound to fail",
+					"after": "the test."
+				},
+				{
+					"before": "Ana is always on time. She is",
+					"options": [
+						"likely to be late",
+						"unlikely to be late",
+						"bound to be late"
+					],
+					"answer": "unlikely to be late",
+					"after": "today."
+				},
+				{
+					"before": "Dinner is ready and Ben loves pasta. He is",
+					"options": [
+						"unlikely to say no",
+						"unlikely to say yes",
+						"no way to say yes"
+					],
+					"answer": "unlikely to say no",
+					"after": "."
+				},
+				{
+					"before": "The company just won three big contracts. It is",
+					"options": [
+						"no way to hire",
+						"likely to hire",
+						"unlikely hire"
+					],
+					"answer": "likely to hire",
+					"after": "more people."
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe una de estas palabras: bound · likely · unlikely · way. Cada una se usa dos veces.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "After ten years in the same job, she is",
+					"after": "to ask for a raise. (muy seguro)",
+					"answer": "bound"
+				},
+				{
+					"before": "It is cloudy and cold, so it is",
+					"after": "to rain. (probable)",
+					"answer": "likely"
+				},
+				{
+					"before": "He has never cooked anything. He is",
+					"after": "to win the cooking contest. (poco probable)",
+					"answer": "unlikely"
+				},
+				{
+					"before": "There is no",
+					"after": "I am paying $3,000 for a small room. (imposible)",
+					"answer": "way"
+				},
+				{
+					"before": "Rents are",
+					"after": "to go up again next year. (seguro)",
+					"answer": "bound"
+				},
+				{
+					"before": "With so many tourists, the hotels are",
+					"after": "to be full. (probable)",
+					"answer": "likely"
+				},
+				{
+					"before": "She is",
+					"after": "to forget: she remembers every birthday. (poco probable)",
+					"answer": "unlikely"
+				},
+				{
+					"before": "There's no",
+					"after": "they will say yes. They hate the idea. (imposible)",
+					"answer": "way"
+				}
+			]
+		},
+		{
+			"title": "Sure, probably or no?",
+			"instruction": "Escribe cada fórmula en su columna.",
+			"kind": "sort",
+			"columns": [
+				"100 %",
+				"70 %",
+				"30 %",
+				"0 %"
+			],
+			"words": [
+				"bound to",
+				"sure to",
+				"likely to",
+				"unlikely to",
+				"there's no way",
+				"not likely to"
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				2,
+				3,
+				2
+			]
+		},
+		{
+			"title": "The call about the move, again",
+			"instruction": "Escucha otra vez la grabación de Mara y Ben (no son Ana y Omar). Escribe la palabra o la cifra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The rent goes up to $___ in March.",
+					"answer": "2,300"
+				},
+				{
+					"prompt": "Ben's cousin says apartments in Pittsburgh are about ___ percent cheaper.",
+					"answer": "thirty"
+				},
+				{
+					"prompt": "Mara's company has an ___ in Pittsburgh.",
+					"answer": "office"
+				},
+				{
+					"prompt": "Ben says they didn't need to buy that huge ___.",
+					"answer": "sofa"
+				},
+				{
+					"prompt": "When they moved here ___ years ago, Mara cried every night for a month.",
+					"answer": "eight"
+				},
+				{
+					"prompt": "They decide to visit Pittsburgh for a ___.",
+					"answer": "weekend"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Needn't have, didn't need to or was supposed to?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "We brought food, but there was plenty. We",
+					"options": [
+						"were supposed bring",
+						"didn't need bring",
+						"needn't have brought"
+					],
+					"answer": "needn't have brought",
+					"after": "any."
+				},
+				{
+					"before": "Ana was",
+					"options": [
+						"suppose to call",
+						"supposed to call",
+						"supposed calling"
+					],
+					"answer": "supposed to call",
+					"after": "at six, but she forgot."
+				},
+				{
+					"before": "The landlady was kind, so I",
+					"options": [
+						"didn't need to",
+						"needn't have",
+						"shouldn't have"
+					],
+					"answer": "didn't need to",
+					"after": "worry about the deposit."
+				},
+				{
+					"before": "You",
+					"options": [
+						"were supposed",
+						"needn't",
+						"shouldn't have"
+					],
+					"answer": "shouldn't have",
+					"after": "told Tom. Now he will tell everyone."
+				},
+				{
+					"before": "The movers were",
+					"options": [
+						"supposing to come",
+						"supposed to come",
+						"supposed come"
+					],
+					"answer": "supposed to come",
+					"after": "at nine, but they arrived at noon."
+				},
+				{
+					"before": "He paid the bill twice. He",
+					"options": [
+						"needn't to pay",
+						"didn't need paid",
+						"needn't have paid"
+					],
+					"answer": "needn't have paid",
+					"after": "the second time."
+				},
+				{
+					"before": "You",
+					"options": [
+						"weren't supposed",
+						"needn't have",
+						"should have"
+					],
+					"answer": "weren't supposed",
+					"after": "to park here. It is a private driveway."
+				},
+				{
+					"before": "The doctor said I",
+					"options": [
+						"needn't have",
+						"shouldn't have",
+						"didn't need to"
+					],
+					"answer": "didn't need to",
+					"after": "come back; the test was fine."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la parte que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Seguro que le encanta la casa. → She is ___ to love the house.",
+					"answer": "bound"
+				},
+				{
+					"prompt": "Es poco probable que llueva. → It is ___ to rain.",
+					"answer": "unlikely"
+				},
+				{
+					"prompt": "No hay forma de que lo termine hoy. → There is no ___ I can finish today.",
+					"answer": "way"
+				},
+				{
+					"prompt": "No hacía falta que llamaras. → You ___ called.",
+					"answer": "needn't have"
+				},
+				{
+					"prompt": "Debía llegar a las nueve. → He was ___ to arrive at nine.",
+					"answer": "supposed"
+				},
+				{
+					"prompt": "Debiste habérmelo dicho. → You ___ told me.",
+					"answer": "should have"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Around the move",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "enb_stairway",
+					"label": "",
+					"answer": "staircase"
+				},
+				{
+					"image": "enb_space_heater",
+					"label": "",
+					"answer": "space heater"
+				},
+				{
+					"image": "enb_van",
+					"label": "",
+					"answer": "moving van"
+				},
+				{
+					"image": "enb_cardboard",
+					"label": "",
+					"answer": "cardboard box"
+				},
+				{
+					"image": "klebeband",
+					"label": "",
+					"answer": "packing tape"
+				},
+				{
+					"image": "enb_storage",
+					"label": "",
+					"answer": "storage unit"
+				},
+				{
+					"image": "enb_dumpster",
+					"label": "",
+					"answer": "dumpster"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Looking at a place · ver una casa",
+				"items": [
+					{
+						"de": "vacate",
+						"en": "desocupar",
+						"eg": "Tenants must *vacate* the apartment by June 30."
+					},
+					{
+						"de": "withhold",
+						"en": "retener",
+						"eg": "The landlord can *withhold* part of the deposit."
+					},
+					{
+						"de": "renovate",
+						"en": "renovar",
+						"eg": "The new owner will *renovate* the kitchen."
+					},
+					{
+						"de": "furnish",
+						"en": "amueblar",
+						"eg": "They *furnished* the room with old chairs."
+					},
+					{
+						"de": "move in",
+						"en": "mudarse (a una casa)",
+						"eg": "We can *move in* on March 1."
+					},
+					{
+						"de": "deduct",
+						"en": "descontar, restar",
+						"eg": "The landlord *deducted* fifty dollars for the window."
+					}
+				]
+			},
+			{
+				"title": "Describing it · para describirla",
+				"items": [
+					{
+						"de": "roomy",
+						"en": "amplio, con espacio",
+						"eg": "The kitchen is *roomy*."
+					},
+					{
+						"de": "charming",
+						"en": "encantador",
+						"eg": "The old house is small but *charming*."
+					},
+					{
+						"de": "run-down",
+						"en": "en mal estado",
+						"eg": "The porch looks *run-down*."
+					},
+					{
+						"de": "well-kept",
+						"en": "bien cuidado",
+						"eg": "The garden is *well-kept*."
+					},
+					{
+						"de": "drafty",
+						"en": "con corrientes de aire",
+						"eg": "The windows are old and the house is *drafty*."
+					},
+					{
+						"de": "overpriced",
+						"en": "demasiado caro",
+						"eg": "That apartment is *overpriced*."
+					}
+				]
+			},
+			{
+				"title": "Small words · palabras pequeñas",
+				"items": [
+					{
+						"de": "up front",
+						"en": "por adelantado",
+						"eg": "The landlady wants the rent *up front*."
+					},
+					{
+						"de": "ahead of schedule",
+						"en": "antes de lo previsto",
+						"eg": "The movers finished *ahead of schedule*."
+					},
+					{
+						"de": "what's more",
+						"en": "además",
+						"eg": "*What's more*, the rent includes heat."
+					},
+					{
+						"de": "regardless of",
+						"en": "sin importar",
+						"eg": "*Regardless of* the weather, the movers will come."
+					},
+					{
+						"de": "within walking distance",
+						"en": "a poca distancia a pie",
+						"eg": "The park is *within walking distance*."
+					},
+					{
+						"de": "all in all",
+						"en": "en conjunto",
+						"eg": "*All in all*, it is a good house."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: vacate · renovate · deduct · roomy · drafty · up front.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The tenants must",
+					"after": "the apartment by June 30.",
+					"answer": "vacate"
+				},
+				{
+					"before": "The new owner wants to",
+					"after": "the old kitchen.",
+					"answer": "renovate"
+				},
+				{
+					"before": "The landlord can",
+					"after": "the cost of a broken window from the deposit.",
+					"answer": "deduct"
+				},
+				{
+					"before": "Two big beds and a desk fit easily. The room is",
+					"after": ".",
+					"answer": "roomy"
+				},
+				{
+					"before": "Cold air comes through the old windows, so the house is",
+					"after": ".",
+					"answer": "drafty"
+				},
+				{
+					"before": "The landlady wants the first month's rent",
+					"after": ", before you move in.",
+					"answer": "up front"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "When Ana called, I ___ for an hour. (sleep)",
+					"answer": "had been sleeping"
+				},
+				{
+					"prompt": "It's time we ___ home. (go)",
+					"answer": "went"
+				},
+				{
+					"prompt": "He talks as if he ___ everything. (know)",
+					"answer": "knew"
+				},
+				{
+					"prompt": "If I ___ taken the job, I would be here now.",
+					"answer": "had"
+				},
+				{
+					"prompt": "I ___ going to call you, but I forgot.",
+					"answer": "was"
+				},
+				{
+					"prompt": "She finally ___ a decision. (make / do)",
+					"answer": "made"
+				},
+				{
+					"prompt": "I can't ___ up with this noise. (put / take)",
+					"answer": "put"
+				},
+				{
+					"prompt": "I'm a bit under the ___ today.",
+					"answer": "weather"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A message to a landlady",
+			"intro": "Lee el mensaje de Omar a la dueña y escribe cinco frases a una persona que alquila una casa o un cuarto, con *bound to*, *likely to*, *there's no way*, *was supposed to* y *didn't need to*. Un mensaje corto tiene tres partes: por qué escribes, lo que pasó y lo que pides.",
+			"model": {
+				"by": "Omar, to Ms. Novak",
+				"de": "Dear Ms. Novak,\nI was supposed to call you yesterday, but I was away.\nThere's no way I can pay more than $1,400 a month.\nYou are likely to have other visitors, so I would like to sign soon.\nI didn't need to see the basement twice, but I am glad I did.",
+				"en": "Estimada Ms. Novak: Debía llamarla ayer, pero estaba de viaje. No hay forma de que pueda pagar más de 1.400 dólares al mes. Es probable que tenga otros interesados, así que me gustaría firmar pronto. No necesitaba ver el sótano dos veces, pero me alegra haberlo hecho."
+			},
+			"task": {
+				"title": "My message",
+				"instruction": "Cinco frases para una persona que alquila una casa o un cuarto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I was supposed to"
+					},
+					{
+						"before": "There's no way I"
+					},
+					{
+						"before": "You are likely to"
+					},
+					{
+						"before": "I didn't need to"
+					},
+					{
+						"before": "Your house is bound to"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I was supposed to visit on Saturday, but I was sick. There's no way I can start before March. You are likely to find a tenant quickly. I didn't need to ask about the deposit, because it was in the listing. Your house is bound to be popular."
+			},
+			"checklist": [
+				"*bound to*, *likely to* y *unlikely to* + verbo base: *you are likely to find*",
+				"*there's no way* + frase completa: *there's no way I can pay*",
+				"*was supposed to* y *didn't need to* + verbo base; *needn't have* + participio"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo decir qué tan seguro estoy de algo: She's bound to win, It's unlikely to snow",
+		"Puedo decir que algo es imposible: There's no way I can finish today",
+		"Puedo decir que algo no hacía falta: You needn't have called, I didn't need to go",
+		"Puedo contar lo que se esperaba y no pasó: The movers were supposed to come at nine"
+	]
+}

@@ -160,7 +160,7 @@ describe('the English books\' page codes', () => {
 	it('find their App side among the published pages', async () => {
 		const { loadBook2 } = await import('../domain/book2');
 		const registry = JSON.parse(readFileSync('assets/content/booklinks.json', 'utf8')) as { links: { code: string; kind: string; target: string; course?: string }[] };
-		const levels = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2'];
+		const levels = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2'];
 		const books = levels.flatMap((l) => loadBook2('en_cert_a1', l) ?? []);
 		const pages = new Set(englishPages([], books));
 		let apps = 0;

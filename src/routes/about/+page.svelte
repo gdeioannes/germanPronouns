@@ -17,7 +17,7 @@
 
 <Seo
 	title={t('About us: who makes Language Quiz and why')}
-	description={t('The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B1 for Spanish speakers, by a learner in Germany. No account, no ads.')}
+	description={t('The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B2 for Spanish speakers, by a learner in Germany. No account, no ads.')}
 	path="/about"
 	jsonLd={[
 		{
@@ -26,7 +26,7 @@
 			name: 'About Language Quiz',
 			url: absoluteUrl('/about'),
 			description:
-				'The story and mission of Language Quiz: free, privacy-first and accessible language courses (German A1–C2 and English A1–B1 for Spanish speakers) that adapt to different styles of learning.',
+				'The story and mission of Language Quiz: free, privacy-first and accessible language courses (German A1–C2 and English A1–B2 for Spanish speakers) that adapt to different styles of learning.',
 			about: [
 				{
 					'@type': 'Course',
@@ -39,7 +39,7 @@
 				},
 				{
 					'@type': 'Course',
-					name: 'Curso de inglés A1–B1 para hispanohablantes',
+					name: 'Curso de inglés A1–B2 para hispanohablantes',
 					url: absoluteUrl('/es/ingles'),
 					teaches: 'English',
 					inLanguage: 'es',

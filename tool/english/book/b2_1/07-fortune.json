@@ -1,0 +1,1673 @@
+{
+	"id": "fortune",
+	"long": true,
+	"n": 7,
+	"title": "The richest woman on Wall Street",
+	"subtitle": "El dinero: loan, mortgage, owe, budget; una carta de reclamo formal",
+	"world": "Wall Street, New York",
+	"accent": "sage",
+	"quiz": "en_b2_1_money",
+	"listenQuiz": "en_b2_1_listen_budget",
+	"speakQuiz": "en_b2_1_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Money, banks, complaints",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_hetty_green",
+				"for": "The richest woman who lived like she was poor",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_money",
+				"for": "Loan, mortgage, owe, budget",
+				"note": "Elige la palabra de dinero que falta."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_write_complaint",
+				"for": "A formal letter of complaint",
+				"note": "Escribe tu propia carta de reclamo con frases formales."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_dictation_money",
+				"for": "The budget sheet",
+				"note": "Escucha y escribe cifras y palabras de dinero."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_money",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con las palabras de dinero."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_budget",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha a Kim y Leo hablar de su presupuesto."
+			},
+			{
+				"quiz": "en_b2_1_speak_check",
+				"for": "Say it aloud",
+				"note": "Contesta en voz alta preguntas sobre dinero."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de la riqueza, de los préstamos y de la bolsa. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "Wealth · la riqueza",
+				"items": [
+					{
+						"de": "inheritance",
+						"en": "herencia",
+						"image": "erbe"
+					},
+					{
+						"de": "wealth",
+						"en": "riqueza",
+						"image": "enb_wealth"
+					},
+					{
+						"de": "piggy bank",
+						"en": "alcancía",
+						"image": "sparschwein"
+					},
+					{
+						"de": "dividend",
+						"en": "dividendo",
+						"image": "enb_dividend"
+					},
+					{
+						"de": "portfolio",
+						"en": "cartera de inversiones",
+						"image": "enb_portfolio"
+					},
+					{
+						"de": "shareholder",
+						"en": "accionista",
+						"image": "enb_shareholder"
+					},
+					{
+						"de": "inflation",
+						"en": "inflación",
+						"image": "inflation"
+					},
+					{
+						"de": "recession",
+						"en": "recesión",
+						"image": "rezession"
+					},
+					{
+						"de": "net worth",
+						"en": "patrimonio neto",
+						"image": "enb_net_worth"
+					},
+					{
+						"de": "cost of living",
+						"en": "costo de vida",
+						"image": "enb_cost_of_living"
+					}
+				]
+			},
+			{
+				"title": "Borrowing and owing · pedir prestado y deber",
+				"items": [
+					{
+						"de": "loan",
+						"en": "préstamo",
+						"image": "enb_loan"
+					},
+					{
+						"de": "mortgage",
+						"en": "hipoteca",
+						"image": "enb_mortgage"
+					},
+					{
+						"de": "debt",
+						"en": "deuda",
+						"image": "enb_debt"
+					},
+					{
+						"de": "interest",
+						"en": "interés",
+						"image": "enb_interest"
+					},
+					{
+						"de": "lender",
+						"en": "prestamista",
+						"image": "enb_lender"
+					},
+					{
+						"de": "collateral",
+						"en": "garantía de un préstamo",
+						"image": "enb_collateral"
+					},
+					{
+						"de": "installment",
+						"en": "cuota",
+						"image": "enb_installment"
+					},
+					{
+						"de": "credit score",
+						"en": "historial de crédito",
+						"image": "enb_credit_score"
+					},
+					{
+						"de": "bankruptcy",
+						"en": "quiebra",
+						"image": "enb_bankruptcy"
+					},
+					{
+						"de": "down payment",
+						"en": "enganche, pago inicial",
+						"image": "enb_down_payment"
+					}
+				]
+			},
+			{
+				"title": "The market and the bank · el mercado y el banco",
+				"items": [
+					{
+						"de": "checking account",
+						"en": "cuenta corriente",
+						"image": "enb_checking_account"
+					},
+					{
+						"de": "withdrawal",
+						"en": "retiro de dinero",
+						"image": "enb_withdrawal"
+					},
+					{
+						"de": "overdraft",
+						"en": "sobregiro",
+						"image": "enb_overdraft"
+					},
+					{
+						"de": "wire transfer",
+						"en": "transferencia bancaria",
+						"image": "enb_wire_transfer"
+					},
+					{
+						"de": "stock market",
+						"en": "bolsa de valores",
+						"image": "enb_stock_market"
+					},
+					{
+						"de": "bond",
+						"en": "bono",
+						"image": "enb_bond"
+					},
+					{
+						"de": "real estate",
+						"en": "bienes raíces",
+						"image": "enb_real_estate"
+					},
+					{
+						"de": "investor",
+						"en": "inversionista",
+						"image": "enb_investor"
+					},
+					{
+						"de": "broker",
+						"en": "corredor de bolsa",
+						"image": "enb_broker"
+					},
+					{
+						"de": "ATM",
+						"en": "cajero automático",
+						"image": "enb_atm"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "You owe me twenty dollars.",
+				"en": "Me debes veinte dólares."
+			},
+			{
+				"de": "She lent money to the city.",
+				"en": "Le prestó dinero a la ciudad."
+			},
+			{
+				"de": "I had to borrow money for the car.",
+				"en": "Tuve que pedir dinero prestado para el carro."
+			},
+			{
+				"de": "They can't afford a bigger apartment.",
+				"en": "No pueden pagar un apartamento más grande."
+			},
+			{
+				"de": "He inherited a fortune.",
+				"en": "Heredó una fortuna."
+			},
+			{
+				"de": "She invested in railroad bonds.",
+				"en": "Invirtió en bonos de ferrocarril."
+			},
+			{
+				"de": "We save fifty dollars a week.",
+				"en": "Ahorramos cincuenta dólares a la semana."
+			},
+			{
+				"de": "I'm trying to stick to a budget.",
+				"en": "Estoy tratando de ceñirme a un presupuesto."
+			},
+			{
+				"de": "The bank charges interest on the loan.",
+				"en": "El banco cobra intereses por el préstamo."
+			},
+			{
+				"de": "Prices went up by ten percent.",
+				"en": "Los precios subieron un diez por ciento."
+			}
+		],
+		"more": "Also on the street · también en la calle"
+	},
+	"opener": {
+		"photo": "b2en41_fortune_opener",
+		"caption": "The towers of the Financial District in New York, with trees in the foreground and a green copper roof among the glass.",
+		"questions": [
+			"What kind of buildings do you see?",
+			"Would you like to work in a place like this? Why?",
+			"Which part of the picture is oldest?"
+		],
+		"fact": "Wall Street es una calle corta del sur de Manhattan. Su nombre se usa también para hablar del mundo de las finanzas de Estados Unidos.",
+		"en": {
+			"caption": "Las torres del distrito financiero de Nueva York, con árboles en primer plano y un techo verde de cobre entre los vidrios.",
+			"questions": [
+				"¿Qué tipo de edificios ves?",
+				"¿Te gustaría trabajar en un lugar así? ¿Por qué?",
+				"¿Qué parte de la foto es la más antigua?"
+			]
+		},
+		"labels": [
+			{
+				"de": "copper roof",
+				"en": "techo de cobre",
+				"x": 35,
+				"y": 28
+			},
+			{
+				"de": "antenna",
+				"en": "antena",
+				"x": 10,
+				"y": 30
+			},
+			{
+				"de": "colonnade",
+				"en": "columnata",
+				"x": 33,
+				"y": 50
+			},
+			{
+				"de": "dark tower",
+				"en": "torre oscura",
+				"x": 52,
+				"y": 55
+			},
+			{
+				"de": "pyramid roof",
+				"en": "techo piramidal",
+				"x": 82,
+				"y": 37,
+				"side": "left"
+			},
+			{
+				"de": "glass tower",
+				"en": "torre de vidrio",
+				"x": 88,
+				"y": 60,
+				"side": "left"
+			},
+			{
+				"de": "tile roof",
+				"en": "techo de tejas",
+				"x": 85,
+				"y": 84,
+				"side": "left"
+			},
+			{
+				"de": "stone facade",
+				"en": "fachada de piedra",
+				"x": 36,
+				"y": 72
+			},
+			{
+				"de": "cloud",
+				"en": "nube",
+				"x": 58,
+				"y": 12,
+				"image": "wolke"
+			},
+			{
+				"de": "treetops",
+				"en": "copas de los árboles",
+				"x": 12,
+				"y": 94
+			}
+		]
+	},
+	"reading": {
+		"title": "The woman who counted every penny",
+		"intro": "Ms. Grant lleva a la clase a Wall Street. Tom quiere hacerse rico, y ella le cuenta la historia de Hetty Green, una mujer real del siglo XIX. Hetty no es un personaje: la conocemos solo por lo que cuenta Ms. Grant.",
+		"photos": [
+			{
+				"photo": "b2en41_fortune_read1",
+				"caption": "Wall Street in 1915, a famous photograph: people walking past the tall windows of a bank."
+			},
+			{
+				"photo": "b2en41_fortune_read2",
+				"caption": "A Wall Street street sign on a glass tower."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Here we are, everyone: Wall Street. It is only a short, narrow street, but a lot of money has passed through it."
+			},
+			{
+				"who": "Tom",
+				"de": "I'm going to buy shares in something and be rich by Friday."
+			},
+			{
+				"who": "Ana",
+				"de": "You owe me twenty dollars from lunch, Tom. Pay that back first."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Then you should hear about Hetty Green. She was born in New Bedford, Massachusetts, in 1834."
+			},
+			{
+				"who": "Omar",
+				"de": "Was she rich?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "She inherited a fortune in 1865, and she invested it in railroad bonds and real estate. She also kept a lot of cash."
+			},
+			{
+				"who": "Ben",
+				"de": "Why cash?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "She is said to have lent money to New York City during the panic of 1907. Banks were in trouble, but she had cash."
+			},
+			{
+				"who": "Tom",
+				"de": "So she really was a banker?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Not exactly. She did business from a corner of a New York bank. By 1900 she was believed to be the richest woman in the country."
+			},
+			{
+				"who": "Ana",
+				"de": "I bet she wore beautiful clothes."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Quite the opposite. She wore plain black clothes and rented cheap rooms in Brooklyn and Hoboken, New Jersey."
+			},
+			{
+				"who": "Omar",
+				"de": "Why would a rich woman live like that?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "She seems to have feared being cheated. She spent years in court over her aunt's will."
+			},
+			{
+				"who": "Ben",
+				"de": "Is it true that people called her the Witch of Wall Street?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Yes, but many of those stories are probably exaggerated. What is clear is that she was one of very few women in finance."
+			},
+			{
+				"who": "Ana",
+				"de": "And how much did she leave?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "When she died in 1916, her fortune was estimated at one hundred million dollars or more."
+			},
+			{
+				"who": "Tom",
+				"de": "A hundred million! And she never bought a new coat?"
+			},
+			{
+				"who": "Omar",
+				"de": "Maybe the lesson is to make a budget before you buy shares, Tom."
+			},
+			{
+				"who": "Tom",
+				"de": "Fine. But first, who is paying for the coffee?"
+			}
+		],
+		"en": "Ms. Grant: Aquí estamos: Wall Street. Es solo una calle corta y estrecha, pero mucho dinero ha pasado por ella. · Tom: Voy a comprar acciones de algo y ser rico para el viernes. · Ana: Me debes veinte dólares del almuerzo, Tom. Págame eso primero. · Ms. Grant: Entonces tienes que oír sobre Hetty Green. Nació en New Bedford, Massachusetts, en 1834. · Omar: ¿Era rica? · Ms. Grant: Heredó una fortuna en 1865 y la invirtió en bonos de ferrocarril y bienes raíces. También guardaba mucho efectivo. · Ben: ¿Por qué efectivo? · Ms. Grant: Se dice que le prestó dinero a la ciudad de Nueva York durante el pánico de 1907. Los bancos estaban en apuros, pero ella tenía efectivo. · Tom: ¿Entonces de verdad era banquera? · Ms. Grant: No exactamente. Hacía sus negocios desde un rincón de un banco de Nueva York. Hacia 1900 se creía que era la mujer más rica del país. · Ana: Seguro que usaba ropa hermosa. · Ms. Grant: Todo lo contrario. Usaba ropa negra sencilla y alquilaba cuartos baratos en Brooklyn y en Hoboken, Nueva Jersey. · Omar: ¿Por qué una mujer rica vivía así? · Ms. Grant: Parece que temía que la engañaran. Pasó años en los tribunales por el testamento de su tía. · Ben: ¿Es verdad que la llamaban la Bruja de Wall Street? · Ms. Grant: Sí, pero muchas de esas historias seguramente son exageradas. Lo que es claro es que fue una de muy pocas mujeres en las finanzas. · Ana: ¿Y cuánto dejó? · Ms. Grant: Cuando murió en 1916, su fortuna se estimó en cien millones de dólares o más. · Tom: ¡Cien millones! ¿Y nunca se compró un abrigo nuevo? · Omar: Quizás la lección es hacer un presupuesto antes de comprar acciones, Tom. · Tom: Está bien. Pero primero, ¿quién paga el café?",
+		"fact": "Cien millones de dólares de 1916 equivalen hoy a muchas veces esa cifra. Aun así, la cantidad exacta de la fortuna de Hetty Green es una estimación.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Hetty Green was born in",
+						"options": [
+							"1865",
+							"1834",
+							"1907"
+						],
+						"answer": "1834",
+						"after": "in Massachusetts."
+					},
+					{
+						"before": "She invested in railroad bonds and",
+						"options": [
+							"ships",
+							"coffee",
+							"real estate"
+						],
+						"answer": "real estate",
+						"after": "."
+					},
+					{
+						"before": "She is said to have lent money to New York City in",
+						"options": [
+							"1907",
+							"1916",
+							"1900"
+						],
+						"answer": "1907",
+						"after": "."
+					},
+					{
+						"before": "She lived in",
+						"options": [
+							"a big mansion",
+							"a hotel",
+							"cheap rooms"
+						],
+						"answer": "cheap rooms",
+						"after": "in Brooklyn and Hoboken."
+					},
+					{
+						"before": "She seems to have feared being",
+						"options": [
+							"cheated",
+							"robbed",
+							"followed"
+						],
+						"answer": "cheated",
+						"after": "."
+					},
+					{
+						"before": "At the end, Omar suggests Tom should make a",
+						"options": [
+							"will",
+							"budget",
+							"complaint"
+						],
+						"answer": "budget",
+						"after": "before buying shares."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "She inherited a",
+						"after": "in 1865.",
+						"answer": "fortune"
+					},
+					{
+						"before": "Tom owes Ana twenty",
+						"after": "from lunch.",
+						"answer": "dollars"
+					},
+					{
+						"before": "She kept a lot of",
+						"after": "in case of trouble.",
+						"answer": "cash"
+					},
+					{
+						"before": "By 1900 she was believed to be the",
+						"after": "woman in the country.",
+						"answer": "richest"
+					},
+					{
+						"before": "Many of the stories about her are probably",
+						"after": ".",
+						"answer": "exaggerated"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Loan, mortgage, owe, budget",
+			"subheading": "Las palabras del dinero que se confunden: prestar, pedir prestado, deber",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Lend, borrow, owe, afford",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"lend (lent)",
+							"prestar (dar)",
+							"She **lent** money to the city."
+						],
+						[
+							"borrow",
+							"pedir prestado (recibir)",
+							"I had to **borrow** money for the car."
+						],
+						[
+							"owe",
+							"deber (dinero)",
+							"You **owe** me twenty dollars."
+						],
+						[
+							"afford",
+							"poder pagar",
+							"We can't **afford** a bigger apartment."
+						],
+						[
+							"save",
+							"ahorrar",
+							"We **save** fifty dollars a week."
+						],
+						[
+							"invest",
+							"invertir",
+							"She **invested** it in bonds."
+						]
+					],
+					"note": "Quien **da** el préstamo *lends*; quien lo **recibe** *borrows*. Los dos hablan del mismo préstamo desde lados opuestos."
+				},
+				{
+					"kind": "pairs",
+					"title": "The same loan, two sides",
+					"rows": [
+						{
+							"a": "The bank **lent** them $200,000.",
+							"b": "El banco les prestó 200 000 dólares."
+						},
+						{
+							"a": "They **borrowed** $200,000 from the bank.",
+							"b": "Ellos pidieron prestados 200 000 dólares al banco."
+						},
+						{
+							"a": "They **owe** the bank $180,000 now.",
+							"b": "Ahora le deben al banco 180 000 dólares."
+						},
+						{
+							"a": "They pay **interest** on the loan.",
+							"b": "Pagan intereses por el préstamo."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Rent or mortgage",
+					"head": [
+						{
+							"text": "idea"
+						},
+						{
+							"text": "rent"
+						},
+						{
+							"text": "mortgage"
+						}
+					],
+					"rows": [
+						[
+							"pagas a",
+							"the landlord",
+							"the bank"
+						],
+						[
+							"la casa es",
+							"de otra persona",
+							"tuya, poco a poco"
+						],
+						[
+							"el primer pago",
+							"a deposit",
+							"a down payment"
+						],
+						[
+							"cada mes pagas",
+							"the rent",
+							"the mortgage payment"
+						]
+					],
+					"note": "*Rent* y *mortgage* son dos formas de tener dónde vivir: quien alquila paga al *landlord*; quien compró con un préstamo paga al banco."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Me prestas»: lend o borrow",
+					"text": "En español *prestar* y *pedir prestado* se mezclan. En inglés no: *Can you **lend** me ten dollars?* (tú me das), pero *Can I **borrow** ten dollars?* (yo recibo). Y *loan* es el nombre: *a bank loan*, *a car loan*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«The interests are high»",
+					"text": "*Interest* (lo que pagas por un préstamo o ganas con tus ahorros) no lleva plural: *the interest is high*, *pay interest*. Y no mezcles tres «deber»: *I **owe** you money* (debo dinero), *I **own** a house* (soy dueño), *I **must** go* (tengo que irme). *Save up for a trip* es ahorrar para algo concreto."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Can you",
+						"options": [
+							"lend",
+							"owe",
+							"borrow"
+						],
+						"answer": "lend",
+						"after": "me ten dollars until Friday?"
+					},
+					{
+						"before": "I",
+						"options": [
+							"afford",
+							"borrowed",
+							"lend"
+						],
+						"answer": "borrowed",
+						"after": "the book from the library."
+					},
+					{
+						"before": "She",
+						"options": [
+							"lends",
+							"borrows",
+							"owes"
+						],
+						"answer": "owes",
+						"after": "the bank a lot of money."
+					},
+					{
+						"before": "We can't",
+						"options": [
+							"lend",
+							"afford",
+							"owe"
+						],
+						"answer": "afford",
+						"after": "a new car this year."
+					},
+					{
+						"before": "A",
+						"options": [
+							"mortgage",
+							"wallet",
+							"coin"
+						],
+						"answer": "mortgage",
+						"after": "is a loan to buy a house."
+					},
+					{
+						"before": "If you pay late, the bank charges",
+						"options": [
+							"cash",
+							"budget",
+							"interest"
+						],
+						"answer": "interest",
+						"after": "."
+					}
+				]
+			},
+			"fact": "En Estados Unidos casi todos los adultos tienen un *credit score*, un número que dice qué tan bien pagan sus deudas. Los bancos lo miran antes de prestar dinero."
+		},
+		{
+			"heading": "A formal letter of complaint",
+			"subheading": "Cómo quejarse por escrito sin perder la educación",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "The parts of a complaint",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "frase útil"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"Saludo",
+							"Dear Sir or Madam,",
+							"Estimados señores:"
+						],
+						[
+							"Motivo",
+							"I am writing to complain about…",
+							"Le escribo para quejarme de…"
+						],
+						[
+							"Hechos",
+							"On March 3, I bought… The problem is that…",
+							"El 3 de marzo compré… El problema es que…"
+						],
+						[
+							"Petición",
+							"I would appreciate it if you could refund…",
+							"Le agradecería que me reembolsara…"
+						],
+						[
+							"Cierre",
+							"I look forward to hearing from you.",
+							"Quedo a la espera de su respuesta."
+						],
+						[
+							"Despedida",
+							"Sincerely,",
+							"Atentamente,"
+						]
+					],
+					"note": "En Estados Unidos la carta formal se cierra con *Sincerely,* (en un correo, también *Best regards,*). Si sabes el nombre: *Dear Ms. Lee,*; si no lo sabes: *Dear Sir or Madam,*. *Yours faithfully* y *Yours sincerely* son formas británicas."
+				},
+				{
+					"kind": "pairs",
+					"title": "Softer, stronger",
+					"rows": [
+						{
+							"a": "**I am afraid** there is a problem with my order.",
+							"b": "Lamento decir que hay un problema con mi pedido."
+						},
+						{
+							"a": "I **would appreciate** a refund.",
+							"b": "Agradecería un reembolso."
+						},
+						{
+							"a": "**Unfortunately**, the product arrived broken.",
+							"b": "Lamentablemente, el producto llegó roto."
+						},
+						{
+							"a": "I **expect** the problem to be solved by Friday.",
+							"b": "Espero que el problema se resuelva para el viernes."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order of a complaint",
+					"head": [
+						"reason",
+						"what happened",
+						"what you want"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I am writing to complain about the delay."
+								},
+								{
+									"de": "The package arrived two weeks late."
+								},
+								{
+									"de": "I would appreciate a refund."
+								}
+							],
+							"en": "Le escribo por el retraso. El paquete llegó dos semanas tarde. Agradecería un reembolso."
+						},
+						{
+							"cells": [
+								{
+									"de": "I am writing about my account."
+								},
+								{
+									"de": "The bank charged me twice."
+								},
+								{
+									"de": "Please return the extra payment."
+								}
+							],
+							"en": "Le escribo en relación con mi cuenta. El banco me cobró dos veces. Por favor devuelva el pago de más."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Polite is stronger",
+					"text": "En inglés, una queja muy educada suena más seria que una enojada. Usa *I would appreciate it if…* y *Unfortunately…* y cuenta los hechos con fechas y cifras. Evita *You are terrible*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la frase correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "If you do not know the name, you start with",
+						"options": [
+							"Dear friend,",
+							"Dear Sir or Madam,",
+							"Hi guys,"
+						],
+						"answer": "Dear Sir or Madam,"
+					},
+					{
+						"before": "I am writing",
+						"options": [
+							"complain",
+							"for complaining",
+							"to complain"
+						],
+						"answer": "to complain",
+						"after": "about the delay."
+					},
+					{
+						"before": "I would",
+						"options": [
+							"appreciate",
+							"gratefully",
+							"thank"
+						],
+						"answer": "appreciate",
+						"after": "it if you could send a refund."
+					},
+					{
+						"before": "You end the letter with",
+						"options": [
+							"Good luck,",
+							"See you!",
+							"Sincerely,"
+						],
+						"answer": "Sincerely,",
+						"after": "in a formal letter."
+					},
+					{
+						"before": "I look",
+						"options": [
+							"forward to hearing",
+							"to hear",
+							"forward hear"
+						],
+						"answer": "forward to hearing",
+						"after": "from you."
+					},
+					{
+						"before": "",
+						"options": [
+							"Unfortunate,",
+							"Unfortunately,",
+							"Unfortunately that"
+						],
+						"answer": "Unfortunately,",
+						"after": "the product arrived broken."
+					}
+				]
+			},
+			"fact": "En una queja por escrito, las fechas, los números de pedido y los importes valen más que las palabras fuertes: facilitan que la otra persona resuelva el problema."
+		}
+	],
+	"document": {
+		"photo": "b2en41_fortune_doc",
+		"caption": "A monthly budget sheet",
+		"intro": "Una hoja de presupuesto mensual de una pareja (los nombres y las cifras son inventados). *Income* son los ingresos, *expenses* los gastos, *left over* lo que sobra y *savings* los ahorros.",
+		"fact": "Muchas personas anotan cada gasto del mes en una hoja como esta. Al final se compara lo que entró con lo que salió.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the sheet",
+				"instruction": "Lee la hoja y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Their total income is $",
+						"after": "a month.",
+						"answer": "3,500"
+					},
+					{
+						"before": "The rent is $",
+						"after": ".",
+						"answer": "1,400"
+					},
+					{
+						"before": "They spend $",
+						"after": "on takeout.",
+						"answer": "200"
+					},
+					{
+						"before": "They put $",
+						"after": "into savings.",
+						"answer": "400"
+					},
+					{
+						"before": "At the end, $",
+						"after": "is left over.",
+						"answer": "320"
+					}
+				]
+			},
+			{
+				"title": "What does the sheet say?",
+				"instruction": "Rodea lo que dice la hoja.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The biggest expense is",
+						"options": [
+							"rent",
+							"groceries",
+							"transport"
+						],
+						"answer": "rent",
+						"after": "."
+					},
+					{
+						"before": "They spend more on groceries than on",
+						"options": [
+							"rent",
+							"utilities",
+							"savings"
+						],
+						"answer": "utilities",
+						"after": "."
+					},
+					{
+						"before": "The sheet is for the month of",
+						"options": [
+							"January",
+							"August",
+							"March"
+						],
+						"answer": "March",
+						"after": "."
+					},
+					{
+						"before": "The card payment is",
+						"options": [
+							"$150",
+							"$250",
+							"$350"
+						],
+						"answer": "$250",
+						"after": "a month."
+					},
+					{
+						"before": "Under \"left over\", there is money for",
+						"options": [
+							"fun",
+							"a trip",
+							"rent"
+						],
+						"answer": "fun",
+						"after": "."
+					},
+					{
+						"before": "The loan payment is",
+						"options": [
+							"$320",
+							"$180",
+							"$220"
+						],
+						"answer": "$220",
+						"after": "a month."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "You",
+					"options": [
+						"lend",
+						"owe",
+						"borrow"
+					],
+					"answer": "owe",
+					"after": "me twenty dollars."
+				},
+				{
+					"before": "Can I",
+					"options": [
+						"lend",
+						"owe",
+						"borrow"
+					],
+					"answer": "borrow",
+					"after": "your pen?"
+				},
+				{
+					"before": "The bank",
+					"options": [
+						"lent",
+						"borrowed",
+						"owed"
+					],
+					"answer": "lent",
+					"after": "us money for the house."
+				},
+				{
+					"before": "A",
+					"options": [
+						"penny",
+						"budget",
+						"loan"
+					],
+					"answer": "loan",
+					"after": "is money you must pay back, usually with interest."
+				},
+				{
+					"before": "We cannot",
+					"options": [
+						"afford",
+						"save",
+						"invest"
+					],
+					"answer": "afford",
+					"after": "to eat out every night."
+				},
+				{
+					"before": "She put her money into",
+					"options": [
+						"wallets",
+						"bonds",
+						"coins"
+					],
+					"answer": "bonds",
+					"after": "and real estate."
+				},
+				{
+					"before": "I make a",
+					"options": [
+						"budget",
+						"bankruptcy",
+						"mortgage"
+					],
+					"answer": "budget",
+					"after": "every January to plan the year."
+				},
+				{
+					"before": "Nothing was left, so he went into",
+					"options": [
+						"interest",
+						"bankruptcy",
+						"income"
+					],
+					"answer": "bankruptcy",
+					"after": "."
+				}
+			]
+		},
+		{
+			"title": "Money words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: afford · savings · invest · interest · fortune · owe · refund · broker.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I can't",
+					"after": "a new laptop right now.",
+					"answer": "afford"
+				},
+				{
+					"before": "He inherited a",
+					"after": "from his aunt.",
+					"answer": "fortune"
+				},
+				{
+					"before": "They have no",
+					"after": "for a rainy day.",
+					"answer": "savings"
+				},
+				{
+					"before": "The bank charges 12% on the loan. That is a lot of",
+					"after": ".",
+					"answer": "interest"
+				},
+				{
+					"before": "I'm going to ask for a",
+					"after": "because the shirt is torn.",
+					"answer": "refund"
+				},
+				{
+					"before": "She wants to",
+					"after": "in real estate.",
+					"answer": "invest"
+				},
+				{
+					"before": "The",
+					"after": "sells shares to clients.",
+					"answer": "broker"
+				},
+				{
+					"before": "I",
+					"after": "my sister fifty dollars.",
+					"answer": "owe"
+				}
+			]
+		},
+		{
+			"title": "Money words",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"mortgage",
+				"savings",
+				"income",
+				"debt",
+				"bond",
+				"installment"
+			],
+			"right": [
+				"dinero que entra",
+				"dinero que debes",
+				"préstamo para comprar una casa",
+				"una parte de un pago grande",
+				"dinero que guardas",
+				"un papel que se compra para prestar dinero"
+			],
+			"answers": [
+				2,
+				4,
+				0,
+				1,
+				5,
+				3
+			]
+		},
+		{
+			"title": "Kim and Leo's budget",
+			"instruction": "Escucha la grabación de Kim y Leo. Escribe la cifra o la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Their rent is $___ a month.",
+					"answer": "1,400"
+				},
+				{
+					"prompt": "They owe about $2,000 on a ___ card.",
+					"answer": "credit"
+				},
+				{
+					"prompt": "The interest on the card is ___ percent.",
+					"answer": "18"
+				},
+				{
+					"prompt": "The bank would charge ___ percent for a loan.",
+					"answer": "12"
+				},
+				{
+					"prompt": "In March, Kim gets a raise of about $___ a month.",
+					"answer": "200"
+				},
+				{
+					"prompt": "They want to save $___ a week each.",
+					"answer": "50"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "A letter of complaint",
+			"instruction": "Rodea la frase correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"I am writing complain",
+						"I write for complain",
+						"I am writing to complain about"
+					],
+					"answer": "I am writing to complain about",
+					"after": "the delay."
+				},
+				{
+					"before": "I would appreciate it",
+					"options": [
+						"when",
+						"if you could",
+						"to"
+					],
+					"answer": "if you could",
+					"after": "send a refund."
+				},
+				{
+					"before": "",
+					"options": [
+						"Sincerely,",
+						"See you,",
+						"Hello!"
+					],
+					"answer": "Sincerely,",
+					"after": "is the usual end of a formal letter."
+				},
+				{
+					"before": "The product",
+					"options": [
+						"is arriving break",
+						"arrives broke",
+						"arrived broken"
+					],
+					"answer": "arrived broken",
+					"after": "on March 3."
+				},
+				{
+					"before": "",
+					"options": [
+						"Man,",
+						"Unfortunately,",
+						"Whatever,"
+					],
+					"answer": "Unfortunately,",
+					"after": "the problem was not solved."
+				},
+				{
+					"before": "I look forward",
+					"options": [
+						"hearing",
+						"to hear",
+						"to hearing"
+					],
+					"answer": "to hearing",
+					"after": "from you."
+				},
+				{
+					"before": "Please send me a",
+					"options": [
+						"refund",
+						"wallet",
+						"penny"
+					],
+					"answer": "refund",
+					"after": "of the extra payment."
+				},
+				{
+					"before": "I",
+					"options": [
+						"have afraid",
+						"am fear",
+						"am afraid"
+					],
+					"answer": "am afraid",
+					"after": "there is a problem with my order."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Me debes cien dólares. → You ___ me a hundred dollars.",
+					"answer": "owe"
+				},
+				{
+					"prompt": "¿Me prestas tu lápiz? → Can you ___ me your pencil?",
+					"answer": "lend"
+				},
+				{
+					"prompt": "Pedí un préstamo. → I took out a ___.",
+					"answer": "loan"
+				},
+				{
+					"prompt": "No puedo pagarlo. → I can't ___ it.",
+					"answer": "afford"
+				},
+				{
+					"prompt": "Le escribo para quejarme. → I am writing to ___.",
+					"answer": "complain"
+				},
+				{
+					"prompt": "Atentamente (cierre de una carta formal). → ___,",
+					"answer": "Sincerely"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Money and the bank",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "enb_cash",
+					"label": "",
+					"answer": "cash"
+				},
+				{
+					"image": "enb_coin",
+					"label": "",
+					"answer": "coin"
+				},
+				{
+					"image": "enb_credit_card",
+					"label": "",
+					"answer": "credit card"
+				},
+				{
+					"image": "enb_dollar",
+					"label": "",
+					"answer": "dollar"
+				},
+				{
+					"image": "enb_refund",
+					"label": "",
+					"answer": "refund"
+				},
+				{
+					"image": "enb_complaint",
+					"label": "",
+					"answer": "complaint"
+				},
+				{
+					"image": "cpd_bank",
+					"label": "",
+					"answer": "bank"
+				},
+				{
+					"image": "enb_cashier",
+					"label": "",
+					"answer": "cashier"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Spending · gastar",
+				"items": [
+					{
+						"de": "splurge",
+						"en": "darse un gusto caro",
+						"eg": "He *splurged* on a new coat."
+					},
+					{
+						"de": "frugal",
+						"en": "ahorrativo",
+						"eg": "She is *frugal*: she cooks at home."
+					},
+					{
+						"de": "stingy",
+						"en": "tacaño",
+						"eg": "He is too *stingy* to leave a tip."
+					},
+					{
+						"de": "cut back",
+						"en": "recortar gastos",
+						"eg": "We *cut back* on takeout."
+					},
+					{
+						"de": "put aside",
+						"en": "apartar (dinero)",
+						"eg": "I *put aside* fifty dollars a week."
+					},
+					{
+						"de": "pay in full",
+						"en": "pagar el total",
+						"eg": "Please *pay in full* before the end of the month."
+					}
+				]
+			},
+			{
+				"title": "Paying and earning · pagar y ganar",
+				"items": [
+					{
+						"de": "make a living",
+						"en": "ganarse la vida",
+						"eg": "She *makes a living* as a translator."
+					},
+					{
+						"de": "payday",
+						"en": "día de pago",
+						"eg": "Everyone is happy on *payday*."
+					},
+					{
+						"de": "pay stub",
+						"en": "recibo de sueldo",
+						"eg": "Keep your *pay stub* for the bank."
+					},
+					{
+						"de": "tax return",
+						"en": "declaración de impuestos",
+						"eg": "He sends his *tax return* in April."
+					},
+					{
+						"de": "on credit",
+						"en": "a crédito",
+						"eg": "They bought the sofa *on credit*."
+					},
+					{
+						"de": "in cash",
+						"en": "en efectivo",
+						"eg": "I paid *in cash*."
+					}
+				]
+			},
+			{
+				"title": "Money idioms · expresiones",
+				"items": [
+					{
+						"de": "break the bank",
+						"en": "costar una fortuna",
+						"eg": "A coffee won't *break the bank*."
+					},
+					{
+						"de": "make ends meet",
+						"en": "llegar a fin de mes",
+						"eg": "It's hard to *make ends meet* in this city."
+					},
+					{
+						"de": "be broke",
+						"en": "estar sin un centavo",
+						"eg": "I can't go out, I'm *broke*."
+					},
+					{
+						"de": "save for a rainy day",
+						"en": "ahorrar para tiempos difíciles",
+						"eg": "She tries to *save for a rainy day*."
+					},
+					{
+						"de": "chip in",
+						"en": "cooperar con dinero",
+						"eg": "We all *chipped in* for the gift."
+					},
+					{
+						"de": "pay off",
+						"en": "terminar de pagar",
+						"eg": "He finally *paid off* the loan."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra o las palabras que faltan. Usa cada una una vez: splurge · frugal · broke · payday · tax return · pay off.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "I only buy what I need and I cook at home. I am very",
+					"after": ".",
+					"answer": "frugal"
+				},
+				{
+					"before": "Don't",
+					"after": "on a new phone; the old one still works.",
+					"answer": "splurge"
+				},
+				{
+					"before": "I'm",
+					"after": "until Friday, so no restaurants.",
+					"answer": "broke"
+				},
+				{
+					"before": "Everyone is happy on",
+					"after": ", when the money arrives in the bank.",
+					"answer": "payday"
+				},
+				{
+					"before": "You must send your",
+					"after": "to the government every April.",
+					"answer": "tax return"
+				},
+				{
+					"before": "They want to",
+					"after": "the loan before next year.",
+					"answer": "pay off"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 6.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "She is said ___ the richest woman of her time. (be)",
+					"answer": "to be"
+				},
+				{
+					"prompt": "The fire is believed ___ started in a workshop.",
+					"answer": "to have"
+				},
+				{
+					"prompt": "We're ___ to miss the train; look at the clock.",
+					"answer": "bound"
+				},
+				{
+					"prompt": "I'd rather you ___ here. (not smoke)",
+					"answer": "didn't smoke"
+				},
+				{
+					"prompt": "I ___ going to call you, but my battery died.",
+					"answer": "was"
+				},
+				{
+					"prompt": "If I had taken the job, I ___ in Denver now.",
+					"answer": "would be"
+				},
+				{
+					"prompt": "They had been ___ for hours when the rain stopped. (wait)",
+					"answer": "waiting"
+				},
+				{
+					"prompt": "It's high time we ___ a decision. (make)",
+					"answer": "made"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A complaint",
+			"intro": "Lee la carta de Omar a una tienda y escribe tus cinco frases de una carta de reclamo por algo que compraste. Usa las partes del cuadro: saludo, motivo, hechos, petición y cierre.",
+			"model": {
+				"by": "Omar, to a store",
+				"de": "Dear Sir or Madam,\nI am writing to complain about a jacket I bought on March 3.\nUnfortunately, the zipper broke after two days.\nI would appreciate it if you could send me a refund.\nI look forward to your reply.\nSincerely,\nOmar Hassan",
+				"en": "Estimados señores: Le escribo para quejarme de una chaqueta que compré el 3 de marzo. Lamentablemente, el cierre se rompió a los dos días. Le agradecería que me enviara un reembolso. Quedo a la espera de su respuesta. Atentamente, Omar Hassan."
+			},
+			"task": {
+				"title": "My complaint",
+				"instruction": "Cinco frases de tu carta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I am writing to complain about"
+					},
+					{
+						"before": "I bought it on"
+					},
+					{
+						"before": "Unfortunately,"
+					},
+					{
+						"before": "I would appreciate it if you could"
+					},
+					{
+						"before": "I look forward to"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I am writing to complain about a phone I bought on May 5. I bought it on the store website. Unfortunately, the screen does not work. I would appreciate it if you could send me a new one. I look forward to hearing from you."
+			},
+			"checklist": [
+				"empieza con *Dear Sir or Madam* y cierra con *Sincerely*",
+				"el motivo con *I am writing to complain about…* y la petición con *I would appreciate it if you could…*",
+				"incluye una fecha o una cifra, y mantén un tono educado"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo distinguir lend, borrow y owe cuando hablo de dinero",
+		"Puedo hablar de préstamos, hipotecas, intereses y presupuesto",
+		"Puedo escribir una carta de reclamo formal con saludo, motivo, hechos y petición",
+		"Puedo contar la historia de una persona real con is said to y is believed to"
+	]
+}

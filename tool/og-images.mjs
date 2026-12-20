@@ -140,7 +140,7 @@ for (const file of readdirSync(`${root}static/img`)) {
 		name: 'default-en',
 		svg: defaultCard({
 			title: 'Aprende inglés gratis.',
-			sub: 'A1 a B1 · gramática, lectura, escucha y conversación, con audio',
+			sub: 'A1 a B2 · gramática, lectura, escucha y conversación, con audio',
 			more: 'Explicado en español. Sin registro y sin anuncios.',
 			site: 'languagequiz.org/es/ingles'
 		})
@@ -155,13 +155,13 @@ for (const file of readdirSync(`${root}static/img`)) {
 				kicker: `Inglés ${group.level}`,
 				title: module?.title ?? group.title.replace(/^[ABC][12](\.\d)?\s*·\s*/, ''),
 				sub: `${count} ejercicios gratis con audio · ${module?.subtitle ?? 'explicados en español'}`,
-				foot: 'languagequiz.org · curso de inglés gratis, A1–B1'
+				foot: 'languagequiz.org · curso de inglés gratis, A1–B2'
 			})
 		});
 	}
 	const stems = readdirSync(`${root}static/img`).map((f) => f.match(/^book-(en-[a-c][12]-[12])-front\.webp$/)?.[1]).filter(Boolean).sort();
 	if (stems.length) {
-		const H = 262;
+		const H = stems.length > 6 ? 200 : 262; // eight books: four to a row, smaller, clear of the text
 		const covers = [];
 		for (const stem of stems) {
 			const png = await sharp(`${root}static/img/book-${stem}-front.webp`).resize({ height: H }).png().toBuffer();
@@ -169,7 +169,7 @@ for (const file of readdirSync(`${root}static/img`)) {
 		}
 		// Two rows of two, side by side: four covers overlapped hid each other's level.
 		// Six books: three to a row.
-		const COLS = Math.ceil(covers.length / 2), GAP = COLS > 2 ? 22 : 34, ROWS = [42, 318];
+		const COLS = Math.ceil(covers.length / 2), GAP = COLS > 2 ? 22 : 34, ROWS = stems.length > 6 ? [95, 335] : [42, 318];
 		const LEFT = Math.round(1165 - COLS * covers[0].w - (COLS - 1) * GAP - (COLS > 2 ? 20 : 60));
 		const at = (i) => ({ x: LEFT + (i % COLS) * (covers[0].w + GAP), y: ROWS[Math.floor(i / COLS)] });
 		const sans = `font-family="Segoe UI, Inter, Arial, sans-serif"`;
@@ -180,7 +180,7 @@ for (const file of readdirSync(`${root}static/img`)) {
   <rect x="0" y="0" width="18" height="630" fill="${TERRACOTTA}"/>
   <circle cx="880" cy="310" r="300" fill="${TERRACOTTA}" opacity="0.08"/>
   ${covers.map((c, i) => `<rect x="${at(i).x + 6}" y="${at(i).y + 8}" width="${c.w}" height="${H}" fill="${INK}" opacity="0.18"/><image x="${at(i).x}" y="${at(i).y}" width="${c.w}" height="${H}" xlink:href="data:image/png;base64,${c.b64}"/>`).join('\n  ')}
-  <text x="90" y="130" ${sans} font-size="24" font-weight="700" letter-spacing="2" fill="${TERRACOTTA}">PDF · A1 A B1 · A4</text>
+  <text x="90" y="130" ${sans} font-size="24" font-weight="700" letter-spacing="2" fill="${TERRACOTTA}">PDF · A1 A B2 · A4</text>
   <text x="90" y="205" font-family="Georgia, 'Source Serif 4', serif" font-size="60" font-weight="700" fill="${NAVY}">${stems.length} libros de</text>
   <text x="90" y="273" font-family="Georgia, 'Source Serif 4', serif" font-size="60" font-weight="700" fill="${NAVY}">inglés gratis</text>
   <text x="90" y="371" ${sans} font-size="28" fill="${INK}">Explicados en español.</text>

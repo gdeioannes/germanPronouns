@@ -1,0 +1,1717 @@
+{
+	"id": "seawall",
+	"long": true,
+	"n": 11,
+	"title": "Only then did they raise the city",
+	"subtitle": "El informe breve y el repaso de cleft e inversión",
+	"world": "Galveston, Texas",
+	"accent": "sage",
+	"quiz": "en_b2_2_inversion",
+	"listenQuiz": "en_b2_2_listen_interview",
+	"speakQuiz": "en_b2_2_speak_inversion",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Storm words, report words",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_galveston",
+				"for": "Galveston",
+				"note": "Otro texto sobre la misma ciudad, con preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_write_report",
+				"for": "The short report",
+				"note": "Escribe en la aplicación un informe breve; un mensaje ya preparado lo lleva a una IA que lo corrige."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_inversion",
+				"for": "Only then did …, Not only …",
+				"note": "Más práctica de inversión."
+			},
+			{
+				"quiz": "en_b2_2_cleft",
+				"for": "It was … that …",
+				"note": "Más práctica de oraciones hendidas."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "The report page",
+				"note": "Más práctica de frases cautelosas, como las de un informe."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_emphasis",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de énfasis: do, the very, at all y las frases enfáticas."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_listen_interview",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una entrevista de trabajo: es otra situación, no la de Galveston."
+			},
+			{
+				"quiz": "en_b2_2_speak_inversion",
+				"for": "Say it aloud",
+				"note": "Practica decir frases con inversión en voz alta."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_noun_phrases",
+				"for": "Long noun phrases",
+				"note": "Frases nominales largas, típicas de un informe."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una obra de ingeniería, de una tormenta y de un informe. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "On the job · en la obra",
+				"items": [
+					{
+						"de": "floodgate",
+						"en": "compuerta",
+						"image": "enb_floodgate"
+					},
+					{
+						"de": "plumb bob",
+						"en": "plomada",
+						"image": "senklot"
+					},
+					{
+						"de": "folding rule",
+						"en": "metro plegable",
+						"image": "zollstock"
+					},
+					{
+						"de": "warning light",
+						"en": "luz de advertencia",
+						"image": "warnleuchte"
+					},
+					{
+						"de": "sand pile",
+						"en": "montón de arena",
+						"image": "sandhaufen"
+					},
+					{
+						"de": "ship's wheel",
+						"en": "timón de barco",
+						"image": "cpd_steuerrad"
+					},
+					{
+						"de": "dredge",
+						"en": "draga",
+						"image": "enb_dredge"
+					},
+					{
+						"de": "jack",
+						"en": "gato (para levantar)",
+						"image": "enb_jack"
+					},
+					{
+						"de": "formwork",
+						"en": "encofrado",
+						"image": "enb_formwork"
+					},
+					{
+						"de": "promenade",
+						"en": "malecón, paseo costero",
+						"image": "enb_promenade"
+					},
+					{
+						"de": "walkway",
+						"en": "pasarela",
+						"image": "enb_walkway"
+					}
+				]
+			},
+			{
+				"title": "A big storm · una gran tormenta",
+				"items": [
+					{
+						"de": "storm surge",
+						"en": "marejada ciclónica",
+						"image": "enb_storm_surge"
+					},
+					{
+						"de": "landfall",
+						"en": "llegada a tierra (de un huracán)",
+						"image": "enb_landfall"
+					},
+					{
+						"de": "shelter",
+						"en": "refugio",
+						"image": "enb_shelter"
+					},
+					{
+						"de": "death toll",
+						"en": "número de muertos",
+						"image": "enb_death_toll"
+					},
+					{
+						"de": "casualty",
+						"en": "víctima",
+						"image": "enb_casualty"
+					},
+					{
+						"de": "squall",
+						"en": "ráfaga, turbonada",
+						"image": "sturm"
+					},
+					{
+						"de": "high ground",
+						"en": "terreno alto",
+						"image": "enb_high_ground"
+					},
+					{
+						"de": "sea level",
+						"en": "nivel del mar",
+						"image": "enb_sea_level"
+					},
+					{
+						"de": "storm warning",
+						"en": "aviso de tormenta",
+						"image": "enb_storm_warning"
+					},
+					{
+						"de": "surge barrier",
+						"en": "barrera contra marejadas",
+						"image": "enb_surge_barrier"
+					}
+				]
+			},
+			{
+				"title": "In a report · en un informe",
+				"items": [
+					{
+						"de": "heading",
+						"en": "título, encabezado",
+						"image": "enb_heading"
+					},
+					{
+						"de": "recommendation",
+						"en": "recomendación",
+						"image": "enb_recommendation"
+					},
+					{
+						"de": "appendix",
+						"en": "anexo",
+						"image": "enb_appendix"
+					},
+					{
+						"de": "figure",
+						"en": "cifra, figura",
+						"image": "enb_figure"
+					},
+					{
+						"de": "assessment",
+						"en": "evaluación",
+						"image": "enb_assessment"
+					},
+					{
+						"de": "limitation",
+						"en": "limitación",
+						"image": "enb_limitation"
+					},
+					{
+						"de": "key point",
+						"en": "punto clave",
+						"image": "enb_key_point"
+					},
+					{
+						"de": "outline",
+						"en": "esquema",
+						"image": "enb_outline"
+					},
+					{
+						"de": "bullet point",
+						"en": "viñeta",
+						"image": "enb_bullet_point"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The wall is about seventeen feet high.",
+				"en": "El muro mide unos diecisiete pies de alto."
+			},
+			{
+				"de": "Never had the city seen such a storm.",
+				"en": "La ciudad nunca había visto una tormenta así."
+			},
+			{
+				"de": "Only then did they raise the ground.",
+				"en": "Solo entonces elevaron el terreno."
+			},
+			{
+				"de": "Not only was the wall built; the ground was raised too.",
+				"en": "No solo se construyó el muro; también se elevó el terreno."
+			},
+			{
+				"de": "It was the wall that saved the city.",
+				"en": "Fue el muro el que salvó la ciudad."
+			},
+			{
+				"de": "According to the records, about 2,000 buildings were lifted.",
+				"en": "Según los registros, se levantaron unos 2.000 edificios."
+			},
+			{
+				"de": "This suggests that the work was a success.",
+				"en": "Esto sugiere que la obra fue un éxito."
+			},
+			{
+				"de": "I recommend that the city inspect the wall every year.",
+				"en": "Recomiendo que la ciudad inspeccione el muro cada año."
+			},
+			{
+				"de": "Under no circumstances should the wall be ignored.",
+				"en": "Bajo ninguna circunstancia debe ignorarse el muro."
+			},
+			{
+				"de": "Hardly had the work ended when the next storm came.",
+				"en": "Apenas había terminado la obra cuando llegó la siguiente tormenta."
+			}
+		],
+		"more": "For a good report · para un buen informe"
+	},
+	"opener": {
+		"photo": "b2en42_seawall_opener",
+		"caption": "A crowd of people on a pier and on the beach beside the seawall in Galveston, in an old photograph.",
+		"questions": [
+			"Is the photograph old or new?",
+			"What are most people wearing on their heads?",
+			"What is built out over the water?"
+		],
+		"fact": "Esta fotografía histórica, de dominio público, muestra a mucha gente en la playa junto al muro de Galveston, con un muelle encima de la arena y algunas personas en el agua. El muro se empezó a construir en 1902 y se alargó después.",
+		"en": {
+			"caption": "Una multitud de personas sobre un muelle y en la playa junto al muro de Galveston, en una fotografía antigua.",
+			"questions": [
+				"¿La fotografía es antigua o nueva?",
+				"¿Qué lleva puesto en la cabeza la mayoría de la gente?",
+				"¿Qué hay construido sobre el agua?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"en": "cielo",
+				"x": 35,
+				"y": 8,
+				"image": "himmel"
+			},
+			{
+				"de": "pole",
+				"en": "poste",
+				"x": 65,
+				"y": 20
+			},
+			{
+				"de": "pavilion",
+				"en": "pabellón",
+				"x": 77,
+				"y": 27
+			},
+			{
+				"de": "balcony",
+				"en": "balcón",
+				"x": 92,
+				"y": 20,
+				"side": "left",
+				"image": "balkon"
+			},
+			{
+				"de": "railing",
+				"en": "barandal",
+				"x": 40,
+				"y": 36,
+				"image": "enb_railing"
+			},
+			{
+				"de": "pier",
+				"en": "muelle",
+				"x": 60,
+				"y": 41
+			},
+			{
+				"de": "stairs",
+				"en": "escaleras",
+				"x": 20,
+				"y": 52,
+				"image": "treppe"
+			},
+			{
+				"de": "crowd",
+				"en": "multitud",
+				"x": 60,
+				"y": 60,
+				"image": "enb_crowd"
+			},
+			{
+				"de": "seawall",
+				"en": "muro de contención",
+				"x": 8,
+				"y": 72
+			},
+			{
+				"de": "hat",
+				"en": "sombrero",
+				"x": 46,
+				"y": 82,
+				"image": "cpd_hut"
+			},
+			{
+				"de": "beach",
+				"en": "playa",
+				"x": 35,
+				"y": 86,
+				"image": "enb_beach"
+			},
+			{
+				"de": "boulder",
+				"en": "peñasco",
+				"x": 82,
+				"y": 82,
+				"image": "enb_boulder"
+			}
+		]
+	},
+	"reading": {
+		"title": "A recommendation that makes sense",
+		"intro": "La clase de Ms. Grant visita el muro de Galveston y tiene que escribir un informe breve. Tom tiene ideas muy grandes y poco realistas, y Ana le enseña a recomendar algo posible.",
+		"photos": [
+			{
+				"photo": "b2en42_seawall_read1",
+				"caption": "An old photograph of wooden forms and a crane at the building site of the seawall."
+			},
+			{
+				"photo": "b2en42_seawall_read2",
+				"caption": "A stone monument with plaques on the seawall, with the beach and a pier behind."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "In 1900 Galveston was a rich port on a low island. Its highest ground was less than nine feet above the sea."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "On September 8, 1900 a hurricane pushed a storm surge over the island. Estimates of the death toll run from 6,000 to 12,000."
+			},
+			{
+				"who": "Omar",
+				"de": "Never had I heard of such a number in a US storm."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It is the deadliest natural disaster in the history of the United States."
+			},
+			{
+				"who": "Ana",
+				"de": "And then they built this wall?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Construction began in 1902. The wall is concrete and seventeen feet high, and it was extended later."
+			},
+			{
+				"who": "Tom",
+				"de": "Great. A big wall. It was the wall that saved Galveston."
+			},
+			{
+				"who": "Omar",
+				"de": "Not only the wall, Tom. Read the plaque: Sea wall grade raising started Dec 12th 1903, finished Feb 16th 1911."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Only then did they raise the ground. About two thousand buildings, heavy brick churches included, were lifted on jacks."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Dredges pumped sand under them, about five hundred city blocks were raised, in places by as much as seventeen feet."
+			},
+			{
+				"who": "Tom",
+				"de": "And the people just walked around in the middle of it?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "On wooden walkways, yes. In 1915 another hurricane hit. The wall and the higher ground held, and far fewer people died."
+			},
+			{
+				"who": "Ana",
+				"de": "So the report has three parts: Introduction, Findings, Recommendation. Let me read my draft."
+			},
+			{
+				"who": "Ana",
+				"de": "According to city records, about 2,000 buildings were lifted. This suggests that the work was a major effort."
+			},
+			{
+				"who": "Tom",
+				"de": "My recommendation: I recommend that the city builds a second wall, and a third one, and a bigger one!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Tom, a recommendation must be specific and possible. And after recommend that, we use the base form: the city build, not builds."
+			},
+			{
+				"who": "Tom",
+				"de": "Fine. I recommend that the city put a sign at the monument and explain the grade raising to visitors."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Much better. Hardly had the pencil touched the paper when you wrote something useful."
+			},
+			{
+				"who": "Tom",
+				"de": "Ha. Not only am I useful, I am also writing in ink."
+			}
+		],
+		"en": "Ms. Grant: En 1900 Galveston era un puerto rico en una isla baja. Su punto más alto estaba a menos de nueve pies sobre el mar. · Ms. Grant: El 8 de septiembre de 1900 un huracán empujó una marejada sobre la isla. Las estimaciones del número de muertos van de 6.000 a 12.000. · Omar: Nunca había oído una cifra así en una tormenta de Estados Unidos. · Ms. Grant: Es el desastre natural más mortífero de la historia del país. · Ana: ¿Y entonces construyeron este muro? · Ms. Grant: La construcción comenzó en 1902. El muro es de concreto, mide diecisiete pies de alto y se alargó después. · Tom: Genial. Un muro grande. Fue el muro el que salvó a Galveston. · Omar: No solo el muro, Tom. Lee la placa: «Sea wall grade raising started Dec 12th 1903, finished Feb 16th 1911.» · Ms. Grant: Solo entonces elevaron el terreno. Unos dos mil edificios, incluidas iglesias de ladrillo pesadas, se levantaron con gatos. · Ms. Grant: Las dragas bombearon arena debajo, se elevaron unas quinientas manzanas, en algunos lugares hasta diecisiete pies. · Tom: ¿Y la gente caminaba por ahí en medio de todo eso? · Ms. Grant: Por pasarelas de madera, sí. En 1915 llegó otro huracán. El muro y el terreno más alto resistieron y murieron muchas menos personas. · Ana: Entonces el informe tiene tres partes: Introduction, Findings, Recommendation. Les leo mi borrador. · Ana: Según los registros de la ciudad, se levantaron unos 2.000 edificios. Esto sugiere que la obra fue un gran esfuerzo. · Tom: Mi recomendación: ¡recomiendo que la ciudad construya un segundo muro, y un tercero, y uno más grande! · Ms. Grant: Tom, una recomendación debe ser concreta y posible. Y después de recommend that usamos la forma base: the city build, no builds. · Tom: Bien. Recomiendo que la ciudad ponga un letrero en el monumento y explique la elevación del terreno a los visitantes. · Ms. Grant: Mucho mejor. Apenas el lápiz había tocado el papel cuando escribiste algo útil. · Tom: Ja. No solo soy útil, además escribo con tinta.",
+		"fact": "Los datos del muro (17 pies de alto, obra comenzada en 1902, unos 2.000 edificios levantados con gatos y unas 500 manzanas elevadas hasta 1911) vienen del texto del curso sobre Galveston, igual que la placa del monumento.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "In 1900 the highest ground in Galveston was",
+						"options": [
+							"over 90 feet",
+							"under nine feet",
+							"about 30 feet"
+						],
+						"after": "above the sea.",
+						"answer": "under nine feet"
+					},
+					{
+						"before": "The wall is made of",
+						"options": [
+							"concrete",
+							"wood",
+							"stone blocks"
+						],
+						"after": ".",
+						"answer": "concrete"
+					},
+					{
+						"before": "Buildings were lifted with",
+						"options": [
+							"cranes",
+							"boats",
+							"jacks"
+						],
+						"after": ".",
+						"answer": "jacks"
+					},
+					{
+						"before": "During the work, people walked on",
+						"options": [
+							"rafts",
+							"bridges of stone",
+							"wooden walkways"
+						],
+						"after": ".",
+						"answer": "wooden walkways"
+					},
+					{
+						"before": "In 1915 the wall and the higher ground",
+						"options": [
+							"failed",
+							"held",
+							"were closed"
+						],
+						"after": ".",
+						"answer": "held"
+					},
+					{
+						"before": "A good recommendation is",
+						"options": [
+							"specific and possible",
+							"very big",
+							"funny"
+						],
+						"after": ".",
+						"answer": "specific and possible"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The wall is",
+						"after": "feet high.",
+						"answer": "seventeen"
+					},
+					{
+						"before": "Construction began in",
+						"after": ".",
+						"answer": "1902"
+					},
+					{
+						"before": "The grade raising was finished in",
+						"after": ".",
+						"answer": "1911"
+					},
+					{
+						"before": "The report has three parts: Introduction, Findings and",
+						"after": ".",
+						"answer": "Recommendation"
+					},
+					{
+						"before": "After recommend that, we use the",
+						"after": "form of the verb.",
+						"answer": "base"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "A short report",
+			"subheading": "Títulos, hallazgos y una recomendación concreta: el informe breve",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three parts",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué lleva"
+						},
+						{
+							"text": "frase típica"
+						}
+					],
+					"rows": [
+						[
+							"Introduction",
+							"el tema y el motivo",
+							"**This report looks at** the seawall."
+						],
+						[
+							"Findings",
+							"los hechos, con cautela",
+							"**According to** city records, about 2,000 buildings were lifted."
+						],
+						[
+							"Recommendation",
+							"una acción concreta",
+							"**I recommend that** the city **inspect** the wall every year."
+						]
+					],
+					"note": "Cada parte lleva su título (*heading*). Las cifras sin fuente conviene decirlas con *about* o *approximately*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Careful with data",
+					"rows": [
+						{
+							"a": "The wall always saves the city.",
+							"b": "The wall **appears to have** protected the city."
+						},
+						{
+							"a": "Everybody died.",
+							"b": "**Estimates of** the death toll **run from** 6,000 to 12,000."
+						},
+						{
+							"a": "It proves that the plan was perfect.",
+							"b": "This **suggests that** the plan **worked**."
+						},
+						{
+							"a": "Nobody reads the plaque.",
+							"b": "**Only a few** residents **tend to** read the plaque."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "I recommend that …",
+					"head": [
+						"frame",
+						"forma base",
+						"el resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I recommend that the city"
+								},
+								{
+									"de": "inspect"
+								},
+								{
+									"de": "the wall every year."
+								}
+							],
+							"en": "Recomiendo que la ciudad inspeccione el muro cada año."
+						},
+						{
+							"cells": [
+								{
+									"de": "We recommend that the museum"
+								},
+								{
+									"de": "put"
+								},
+								{
+									"de": "a sign at the monument."
+								}
+							],
+							"en": "Recomendamos que el museo ponga un letrero en el monumento."
+						},
+						{
+							"cells": [
+								{
+									"de": "It is essential that he"
+								},
+								{
+									"de": "be"
+								},
+								{
+									"de": "told about the plan."
+								}
+							],
+							"en": "Es esencial que se le informe del plan."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Recomiendo que construya» ≠ «recommend that he builds»",
+					"text": "Después de *recommend that*, *suggest that*, *insist that* o *it is essential that* se usa la **forma base**, sin -s: **I recommend that he build**. Y para dar tu opinión no digas *according to me*: usa **in my view** o **I believe**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "I recommend that the city",
+						"options": [
+							"builds",
+							"building",
+							"build"
+						],
+						"after": "a new sign.",
+						"answer": "build"
+					},
+					{
+						"before": "The first part of a report is the",
+						"options": [
+							"Findings",
+							"Introduction",
+							"Recommendation"
+						],
+						"after": ".",
+						"answer": "Introduction"
+					},
+					{
+						"before": "The wall",
+						"options": [
+							"appears to have",
+							"proves",
+							"appears"
+						],
+						"after": "saved the city.",
+						"answer": "appears to have"
+					},
+					{
+						"before": "",
+						"options": [
+							"According of",
+							"According to",
+							"In accord"
+						],
+						"after": "city records, about 2,000 buildings were lifted.",
+						"answer": "According to"
+					},
+					{
+						"before": "Estimates of the death toll",
+						"options": [
+							"go in",
+							"are of",
+							"run from"
+						],
+						"after": "6,000 to 12,000.",
+						"answer": "run from"
+					},
+					{
+						"before": "A recommendation should be",
+						"options": [
+							"specific",
+							"vague",
+							"angry"
+						],
+						"after": "and possible.",
+						"answer": "specific"
+					}
+				]
+			},
+			"fact": "En un informe, la recomendación suele ser lo único que alguien recuerda. Por eso debe poder ejecutarse: «una revisión cada año» sirve; «hacer algo» no."
+		},
+		{
+			"heading": "Never, only then, not only",
+			"subheading": "Repaso: inversión después de un adverbio negativo y oraciones hendidas",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Inversion",
+					"head": [
+						{
+							"text": "disparador"
+						},
+						{
+							"text": "orden"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"never / rarely / seldom",
+							"adverbio + auxiliar + sujeto",
+							"**Never had** the city **seen** such a storm."
+						],
+						[
+							"only then / only after",
+							"adverbio + auxiliar + sujeto",
+							"**Only then did** they **raise** the ground."
+						],
+						[
+							"not only … but also",
+							"Not only + auxiliar + sujeto",
+							"**Not only was** the wall **built**, but the ground was raised too."
+						],
+						[
+							"no sooner … than / hardly … when",
+							"auxiliar + sujeto",
+							"**Hardly had** the work **ended** when the next storm came."
+						],
+						[
+							"under no circumstances",
+							"auxiliar + sujeto",
+							"**Under no circumstances should** the wall be **ignored**."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The new word order",
+					"head": [
+						"disparador",
+						"auxiliar",
+						"sujeto + resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Only then"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "they raise the ground."
+								}
+							],
+							"en": "Solo entonces elevaron el terreno."
+						},
+						{
+							"cells": [
+								{
+									"de": "Never"
+								},
+								{
+									"de": "had"
+								},
+								{
+									"de": "the city seen such a storm."
+								}
+							],
+							"en": "La ciudad nunca había visto una tormenta así."
+						},
+						{
+							"cells": [
+								{
+									"de": "Not only"
+								},
+								{
+									"de": "was"
+								},
+								{
+									"de": "the wall built; the ground was raised too."
+								}
+							],
+							"en": "No solo se construyó el muro; también se elevó el terreno."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Cleft and inversion for emphasis",
+					"rows": [
+						{
+							"a": "The wall saved the city.",
+							"b": "**It was the wall that** saved the city."
+						},
+						{
+							"a": "They raised the ground in 1903.",
+							"b": "**It was in 1903 that** they raised the ground."
+						},
+						{
+							"a": "The city did not give up. It also raised its ground.",
+							"b": "**Not only did** the city **not give up**; it also raised its ground."
+						},
+						{
+							"a": "The city did not feel safe until the wall was finished.",
+							"b": "**Not until** the wall was finished **did** the city feel safe."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Después de «Never» el verbo no va directo",
+					"text": "En español dices «Nunca había visto…». En inglés, después de *never* o *only then* el auxiliar pasa **delante del sujeto**: **Never had the city seen…**, no *Never the city had seen…*. Si no hay auxiliar, usa **do/does/did**: *Only then did they raise the ground*, no *Only then raised they*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Never",
+						"options": [
+							"the city had seen",
+							"had the city seen",
+							"the city seen had"
+						],
+						"after": "such a storm.",
+						"answer": "had the city seen"
+					},
+					{
+						"before": "Only then",
+						"options": [
+							"did they raise",
+							"they raised",
+							"raised they"
+						],
+						"after": "the ground.",
+						"answer": "did they raise"
+					},
+					{
+						"before": "Not only",
+						"options": [
+							"the wall was built",
+							"built the wall",
+							"was the wall built"
+						],
+						"after": ", but the ground was raised too.",
+						"answer": "was the wall built"
+					},
+					{
+						"before": "Hardly",
+						"options": [
+							"the work had ended",
+							"ended the work",
+							"had the work ended"
+						],
+						"after": "when the storm came.",
+						"answer": "had the work ended"
+					},
+					{
+						"before": "Under no circumstances",
+						"options": [
+							"should the wall",
+							"the wall should",
+							"the wall"
+						],
+						"after": "be ignored.",
+						"answer": "should the wall"
+					},
+					{
+						"before": "It was the wall",
+						"options": [
+							"what",
+							"that",
+							"who"
+						],
+						"after": "saved the city.",
+						"answer": "that"
+					}
+				]
+			},
+			"fact": "La inversión es una herramienta de énfasis para un texto formal. Usada en cada frase suena teatral: con una o dos por página basta."
+		}
+	],
+	"document": {
+		"photo": "b2en42_seawall_doc",
+		"caption": "A page from a city engineering report on the seawall",
+		"intro": "Una página de un informe de ingeniería, con título, hallazgos y una recomendación. El nombre de la ingeniera y la fecha son inventados; los hechos del muro son los del texto del capítulo.",
+		"fact": "En un informe oficial cada hallazgo suele llevar un número, para que el lector pueda decir «ver hallazgo 3».",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the report",
+				"instruction": "Lee el informe y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The wall is",
+						"after": "feet high.",
+						"answer": "17"
+					},
+					{
+						"before": "Construction of the wall began in",
+						"after": ".",
+						"answer": "1902"
+					},
+					{
+						"before": "About",
+						"after": "buildings were lifted.",
+						"answer": "2,000"
+					},
+					{
+						"before": "About 500 city",
+						"after": "were raised.",
+						"answer": "blocks"
+					},
+					{
+						"before": "The report recommends a yearly",
+						"after": ".",
+						"answer": "inspection"
+					}
+				]
+			},
+			{
+				"title": "What does the report say?",
+				"instruction": "Rodea lo que dice el informe.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The raising of the ground ended in",
+						"options": [
+							"1915",
+							"1911",
+							"1900"
+						],
+						"after": ".",
+						"answer": "1911"
+					},
+					{
+						"before": "The wall and the higher ground",
+						"options": [
+							"held in 1915",
+							"failed in 1915",
+							"were built in 1915"
+						],
+						"after": ".",
+						"answer": "held in 1915"
+					},
+					{
+						"before": "The recommendation is to inspect the wall",
+						"options": [
+							"every ten years",
+							"never",
+							"every year"
+						],
+						"after": ".",
+						"answer": "every year"
+					},
+					{
+						"before": "The results should be",
+						"options": [
+							"kept secret",
+							"published",
+							"sold"
+						],
+						"after": ".",
+						"answer": "published"
+					},
+					{
+						"before": "The third heading is",
+						"options": [
+							"Findings",
+							"Introduction",
+							"Recommendation"
+						],
+						"after": ".",
+						"answer": "Recommendation"
+					},
+					{
+						"before": "The number of lifted buildings comes from",
+						"options": [
+							"city records",
+							"a survey",
+							"a newspaper"
+						],
+						"after": ".",
+						"answer": "city records"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which part of the report?",
+			"instruction": "Rodea la parte del informe a la que pertenece cada frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "\"This report looks at the seawall.\" →",
+					"options": [
+						"Introduction",
+						"Findings",
+						"Recommendation"
+					],
+					"after": "",
+					"answer": "Introduction"
+				},
+				{
+					"before": "\"I recommend that the city publish a report.\" →",
+					"options": [
+						"Introduction",
+						"Recommendation",
+						"Findings"
+					],
+					"after": "",
+					"answer": "Recommendation"
+				},
+				{
+					"before": "\"About 2,000 buildings were lifted.\" →",
+					"options": [
+						"Recommendation",
+						"Introduction",
+						"Findings"
+					],
+					"after": "",
+					"answer": "Findings"
+				},
+				{
+					"before": "\"According to city records, the wall held.\" →",
+					"options": [
+						"Findings",
+						"Recommendation",
+						"Introduction"
+					],
+					"after": "",
+					"answer": "Findings"
+				},
+				{
+					"before": "\"The aim of this report is to describe the wall.\" →",
+					"options": [
+						"Findings",
+						"Introduction",
+						"Recommendation"
+					],
+					"after": "",
+					"answer": "Introduction"
+				},
+				{
+					"before": "\"The city should put a sign at the monument.\" →",
+					"options": [
+						"Findings",
+						"Introduction",
+						"Recommendation"
+					],
+					"after": "",
+					"answer": "Recommendation"
+				},
+				{
+					"before": "\"This suggests that the work was a success.\" →",
+					"options": [
+						"Recommendation",
+						"Introduction",
+						"Findings"
+					],
+					"after": "",
+					"answer": "Findings"
+				},
+				{
+					"before": "\"The wall was extended later.\" →",
+					"options": [
+						"Recommendation",
+						"Findings",
+						"Introduction"
+					],
+					"after": "",
+					"answer": "Findings"
+				}
+			]
+		},
+		{
+			"title": "Say it with emphasis",
+			"instruction": "Une cada frase normal con su versión enfática.",
+			"kind": "match",
+			"left": [
+				"They raised the ground only then.",
+				"The city had never seen such a storm.",
+				"The wall was built, and the ground was raised too.",
+				"The work had hardly ended. The storm came.",
+				"The wall saved the city.",
+				"You should not ignore the wall under any circumstances."
+			],
+			"right": [
+				"Never had the city seen such a storm.",
+				"It was the wall that saved the city.",
+				"Not only was the wall built; the ground was raised too.",
+				"Under no circumstances should you ignore the wall.",
+				"Only then did they raise the ground.",
+				"Hardly had the work ended when the storm came."
+			],
+			"answers": [
+				4,
+				0,
+				2,
+				5,
+				1,
+				3
+			]
+		},
+		{
+			"title": "Fact or recommendation?",
+			"instruction": "Escribe cada frase en su columna.",
+			"kind": "sort",
+			"columns": [
+				"finding",
+				"recommendation"
+			],
+			"words": [
+				"I recommend that the city inspect it yearly.",
+				"The wall is 17 feet high.",
+				"The city should publish the results.",
+				"About 500 blocks were raised.",
+				"The work ended in 1911.",
+				"I suggest that a sign be put up.",
+				"The museum should add a map.",
+				"The wall held in 1915."
+			],
+			"answers": [
+				1,
+				0,
+				1,
+				0,
+				0,
+				1,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta para formar una frase con inversión.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Never",
+					"after": "the city seen such a storm.",
+					"answer": "had"
+				},
+				{
+					"before": "Only then",
+					"after": "they raise the ground.",
+					"answer": "did"
+				},
+				{
+					"before": "Not only",
+					"after": "the wall built; the ground was raised too.",
+					"answer": "was"
+				},
+				{
+					"before": "Hardly",
+					"after": "the work ended when the next storm came.",
+					"answer": "had"
+				},
+				{
+					"before": "Under no circumstances",
+					"after": "the wall be ignored.",
+					"answer": "should"
+				},
+				{
+					"before": "Rarely",
+					"after": "a city change so much in a few years.",
+					"answer": "does"
+				},
+				{
+					"before": "No sooner had the wall been built",
+					"after": "the city began to feel safe.",
+					"answer": "than"
+				},
+				{
+					"before": "Not until the wall was finished",
+					"after": "the city feel safe.",
+					"answer": "did"
+				}
+			]
+		},
+		{
+			"title": "A job interview",
+			"instruction": "Escucha la grabación: es otra situación, una entrevista de trabajo en un laboratorio, no la historia de Galveston. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "What attracted Nina was the lab's work on river water ___.",
+					"answer": "quality"
+				},
+				{
+					"prompt": "At first, all she did was copy ___.",
+					"answer": "numbers"
+				},
+				{
+					"prompt": "She told her professor ___ and they repeated the tests.",
+					"answer": "immediately"
+				},
+				{
+					"prompt": "She asks whether assistants can help write the final ___.",
+					"answer": "report"
+				},
+				{
+					"prompt": "It is the ___ who prepare the first draft of the figures.",
+					"answer": "assistants"
+				},
+				{
+					"prompt": "She applied for the ___ of research assistant.",
+					"answer": "position"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Choose the right order",
+			"instruction": "Rodea la frase con el orden correcto.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"Never had the city seen such water.",
+						"Never the city had seen such water.",
+						"Never the city seen had such water."
+					],
+					"after": "",
+					"answer": "Never had the city seen such water."
+				},
+				{
+					"before": "",
+					"options": [
+						"Only then raised they the ground.",
+						"Only then did they raise the ground.",
+						"Only then they raised the ground."
+					],
+					"after": "",
+					"answer": "Only then did they raise the ground."
+				},
+				{
+					"before": "",
+					"options": [
+						"Not only the wall was built, but the ground was raised.",
+						"Not only built the wall, but the ground was raised.",
+						"Not only was the wall built, but the ground was raised."
+					],
+					"after": "",
+					"answer": "Not only was the wall built, but the ground was raised."
+				},
+				{
+					"before": "",
+					"options": [
+						"Under no circumstances should the wall be ignored.",
+						"Under no circumstances the wall should be ignored.",
+						"Under no circumstances be ignored the wall should."
+					],
+					"after": "",
+					"answer": "Under no circumstances should the wall be ignored."
+				},
+				{
+					"before": "",
+					"options": [
+						"It was in 1911 when ended the work.",
+						"It was in 1911 that ended the work.",
+						"It was in 1911 that the work ended."
+					],
+					"after": "",
+					"answer": "It was in 1911 that the work ended."
+				},
+				{
+					"before": "",
+					"options": [
+						"I recommend that the city build a sign.",
+						"I recommend that the city builds a sign.",
+						"I recommend that the city to build a sign."
+					],
+					"after": "",
+					"answer": "I recommend that the city build a sign."
+				}
+			]
+		},
+		{
+			"title": "Careful data",
+			"instruction": "Rodea la versión cautelosa de cada frase.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "",
+					"options": [
+						"The plan will fix everything.",
+						"The plan seems to have helped.",
+						"The plan is perfect."
+					],
+					"after": "",
+					"answer": "The plan seems to have helped."
+				},
+				{
+					"before": "",
+					"options": [
+						"Only a few people tend to read the sign.",
+						"Everybody reads the sign.",
+						"Nobody reads the sign."
+					],
+					"after": "",
+					"answer": "Only a few people tend to read the sign."
+				},
+				{
+					"before": "",
+					"options": [
+						"Exactly 2,000 buildings were lifted, I am sure.",
+						"According to city records, about 2,000 buildings were lifted.",
+						"Millions of buildings were lifted."
+					],
+					"after": "",
+					"answer": "According to city records, about 2,000 buildings were lifted."
+				},
+				{
+					"before": "",
+					"options": [
+						"This proves that the wall is perfect.",
+						"This is the end of the story.",
+						"This suggests that the wall works."
+					],
+					"after": "",
+					"answer": "This suggests that the wall works."
+				}
+			]
+		},
+		{
+			"title": "Write the key word",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "The first part of a report: the ___.",
+					"answer": "Introduction"
+				},
+				{
+					"prompt": "I ___ that the city inspect the wall yearly.",
+					"answer": "recommend"
+				},
+				{
+					"prompt": "___ to city records, the wall held in 1915.",
+					"answer": "According"
+				},
+				{
+					"prompt": "Extra tables and charts go at the end, in the ___.",
+					"answer": "appendix"
+				},
+				{
+					"prompt": "A dot that starts each line of a list: a ___ point.",
+					"answer": "bullet"
+				},
+				{
+					"prompt": "Estimates of the death ___ run from 6,000 to 12,000.",
+					"answer": "toll"
+				},
+				{
+					"prompt": "The wall is the city's defense against the storm ___.",
+					"answer": "surge"
+				},
+				{
+					"prompt": "The city is built on very ___ ground. (alto)",
+					"answer": "high"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Writing a report · escribir un informe",
+				"items": [
+					{
+						"de": "overview",
+						"en": "resumen general",
+						"eg": "The first page gives an *overview*."
+					},
+					{
+						"de": "indicate",
+						"en": "indicar",
+						"eg": "The records *indicate* that the wall held."
+					},
+					{
+						"de": "approximately",
+						"en": "aproximadamente",
+						"eg": "The wall is *approximately* 17 feet high."
+					},
+					{
+						"de": "illustrate",
+						"en": "ilustrar",
+						"eg": "The chart *illustrates* the change."
+					},
+					{
+						"de": "implication",
+						"en": "consecuencia, implicación",
+						"eg": "The *implication* is that the wall must be checked."
+					},
+					{
+						"de": "scope",
+						"en": "alcance",
+						"eg": "The *scope* of this report is the seawall."
+					}
+				]
+			},
+			{
+				"title": "After a disaster · después de un desastre",
+				"items": [
+					{
+						"de": "devastate",
+						"en": "devastar",
+						"eg": "The storm *devastated* the island."
+					},
+					{
+						"de": "vulnerable",
+						"en": "vulnerable",
+						"eg": "A low island is *vulnerable* to storms."
+					},
+					{
+						"de": "durable",
+						"en": "duradero",
+						"eg": "Concrete is a *durable* material."
+					},
+					{
+						"de": "elevate",
+						"en": "elevar",
+						"eg": "They *elevated* the whole city."
+					},
+					{
+						"de": "fortify",
+						"en": "fortificar",
+						"eg": "The city *fortified* its shore."
+					},
+					{
+						"de": "protective",
+						"en": "protector",
+						"eg": "A wall is a *protective* barrier."
+					}
+				]
+			},
+			{
+				"title": "Careful language · lenguaje cauteloso",
+				"items": [
+					{
+						"de": "appear to",
+						"en": "parecer (que)",
+						"eg": "The wall *appears to* work."
+					},
+					{
+						"de": "tend to",
+						"en": "tender a, soler",
+						"eg": "Storms *tend to* hit in September."
+					},
+					{
+						"de": "inevitable",
+						"en": "inevitable",
+						"eg": "Another storm is *inevitable*."
+					},
+					{
+						"de": "in my view",
+						"en": "en mi opinión",
+						"eg": "*In my view*, the sign is a good idea."
+					},
+					{
+						"de": "to some extent",
+						"en": "hasta cierto punto",
+						"eg": "The wall helps *to some extent*."
+					},
+					{
+						"de": "on the whole",
+						"en": "en conjunto",
+						"eg": "*On the whole*, the plan worked."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: overview · indicate · approximately · devastate · vulnerable · durable.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Please read the",
+					"after": "before the details.",
+					"answer": "overview"
+				},
+				{
+					"before": "The numbers",
+					"after": "that the plan worked.",
+					"answer": "indicate"
+				},
+				{
+					"before": "The report is",
+					"after": "ten pages long.",
+					"answer": "approximately"
+				},
+				{
+					"before": "A big storm can",
+					"after": "a whole town.",
+					"answer": "devastate"
+				},
+				{
+					"before": "Small boats are",
+					"after": "in a big storm.",
+					"answer": "vulnerable"
+				},
+				{
+					"before": "A",
+					"after": "wall lasts for many years.",
+					"answer": "durable"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 10: registro, pasiva, relativas, cleft y verbos de reporte.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The lake, ___ is very salty, is in California. (que)",
+					"answer": "which"
+				},
+				{
+					"prompt": "The streams ___ diverted in 1941. (was / were)",
+					"answer": "were"
+				},
+				{
+					"prompt": "Formal word for \"help\": Could you ___ me?",
+					"answer": "assist"
+				},
+				{
+					"prompt": "I would be grateful if you ___ reply. (could / can)",
+					"answer": "could"
+				},
+				{
+					"prompt": "Formal ending of a letter: ___,",
+					"answer": "Sincerely"
+				},
+				{
+					"prompt": "«Admito que es caro» → ___, it is expensive.",
+					"answer": "Admittedly"
+				},
+				{
+					"prompt": "I see your point, ___ I disagree. (pero)",
+					"answer": "but"
+				},
+				{
+					"prompt": "Most storms ___ to hit in September. (tienden)",
+					"answer": "tend"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A short report",
+			"intro": "Lee el informe breve de Ana: introducción, hallazgos y recomendación. Luego escribe uno tuyo, de cuatro líneas, sobre un lugar que conozcas: tu escuela, una calle o un parque.",
+			"model": {
+				"by": "Ana, report on the seawall",
+				"de": "Introduction: This report looks at the Galveston seawall.\nFindings: According to city records, about 2,000 buildings were lifted. This suggests that the work was a major effort.\nRecommendation: I recommend that the city put a sign at the monument and explain the grade raising to visitors.",
+				"en": "Introducción: Este informe trata del muro de Galveston. Hallazgos: Según los registros de la ciudad, se levantaron unos 2.000 edificios. Esto sugiere que la obra fue un gran esfuerzo. Recomendación: Recomiendo que la ciudad ponga un letrero en el monumento y explique la elevación del terreno a los visitantes."
+			},
+			"task": {
+				"title": "Your report",
+				"instruction": "Cuatro líneas de un informe breve.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Introduction: This report looks at",
+						"after": ""
+					},
+					{
+						"before": "Findings: According to",
+						"after": ""
+					},
+					{
+						"before": "This suggests that",
+						"after": ""
+					},
+					{
+						"before": "Recommendation: I recommend that",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Introduction: This report looks at our school library. Findings: According to a class survey, only a few students tend to use it after school. This suggests that the opening hours are too short. Recommendation: I recommend that the school open the library until five."
+			},
+			"checklist": [
+				"tiene tres partes con título: *Introduction*, *Findings*, *Recommendation*",
+				"los datos son cautelosos (*according to*, *about*, *tend to*, *this suggests*)",
+				"después de *recommend that* el verbo va en forma base, sin -s"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo escribir un informe breve con introducción, hallazgos y recomendación",
+		"Puedo presentar datos con cautela: according to, about, tend to, this suggests",
+		"Puedo usar recommend that con la forma base del verbo",
+		"Puedo dar énfasis con inversión y cleft: Never had …, Only then did …, It was … that …"
+	]
+}

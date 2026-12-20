@@ -77,6 +77,33 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-19",
+    course: "en_cert_a1",
+    title: "Nivel B2: dos niveles nuevos y sus libros",
+    highlight: true,
+    items: [
+      "El curso llega a B2 con dos niveles nuevos y 81 ejercicios: B2.1 «Turning points» (cambios, trabajo, dinero, salud y ciudades) y B2.2 «Ideas and arguments» (ciencia, noticias, la ley y el debate). El curso tiene ahora 346 ejercicios, de A1.1 a B2.2.",
+      "B2.1 enseña el past perfect continuous, lo que ibas a hacer (was going to, was about to), los mixed conditionals, it's time y would rather, needn't have y was supposed to, be bound to, la pasiva de «se dice que», las participle clauses y formas como seem to have done.",
+      "B2.2 enseña las cleft sentences (What I need is…), la inversión (Never have I…), el énfasis, las relativas formales (whom, whose, in which), los verbos para contar lo que dijo otro, las palabras de prudencia (arguably, it seems), el registro formal y las diferencias entre el inglés americano y el británico.",
+      "Las lecturas y las escuchas cuentan historias verdaderas: el Pony Express, el río que Chicago hizo correr al revés, el año sin verano, el Dust Bowl, el puente de Tacoma que se cayó con el viento, el engaño de la Luna de 1835, el diccionario de Webster y el lago Mono.",
+      "Dos libros nuevos, gratis en PDF: B2.1 «Turning Points» y B2.2 «Ideas and Arguments», 198 páginas cada uno, con una tarjeta ilustrada para cada palabra. Ya son ocho libros, de A1.1 a B2.2.",
+      "La prueba de nivel llega ahora hasta B2.",
+      "Cómo se hizo: con IA (Claude Opus 5.5).",
+    ],
+    pt: {
+      title: "Nível B2: dois níveis novos e seus livros",
+      items: [
+        "O curso chega ao B2 com dois níveis novos e 81 exercícios: B2.1 «Turning points» (mudanças, trabalho, dinheiro, saúde e cidades) e B2.2 «Ideas and arguments» (ciência, notícias, a lei e o debate). O curso tem agora 346 exercícios, do A1.1 ao B2.2.",
+        "O B2.1 ensina o past perfect continuous, o que você ia fazer (was going to, was about to), os mixed conditionals, it's time e would rather, needn't have e was supposed to, be bound to, a passiva de «dizem que», as participle clauses e formas como seem to have done.",
+        "O B2.2 ensina as cleft sentences (What I need is…), a inversão (Never have I…), a ênfase, as relativas formais (whom, whose, in which), os verbos para contar o que outra pessoa disse, as palavras de cautela (arguably, it seems), o registro formal e as diferenças entre o inglês americano e o britânico.",
+        "As leituras e os áudios contam histórias verdadeiras: o Pony Express, o rio que Chicago fez correr ao contrário, o ano sem verão, o Dust Bowl, a ponte de Tacoma que caiu com o vento, a farsa da Lua de 1835, o dicionário de Webster e o lago Mono.",
+        "Quatro livros novos em português, grátis em PDF: B1.1, B1.2, B2.1 e B2.2, com 198 páginas cada um. Agora são oito livros, do A1.1 ao B2.2.",
+        "O teste de nível agora vai até o B2.",
+        "Como foi feito: com IA (Claude Opus 5.5).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-19",
     course: "all",
     title: "The matching game fits on one screen",
     items: [

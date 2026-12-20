@@ -1,0 +1,1700 @@
+{
+	"id": "bridge",
+	"long": true,
+	"n": 2,
+	"title": "Never had they seen a bridge move",
+	"subtitle": "La inversión (Never have I …, Not only … but also) y el énfasis con do, the very y at all",
+	"world": "The Tacoma Narrows, Washington",
+	"accent": "mustard",
+	"quiz": "en_b2_2_inversion",
+	"listenQuiz": "en_b2_2_listen_lab",
+	"speakQuiz": "en_b2_2_speak_inversion",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "The bridge, forces, engineers",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_tacoma_bridge",
+				"for": "Galloping Gertie",
+				"note": "El mismo desastre contado como un texto técnico, con más datos y preguntas para leer entre líneas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_inversion",
+				"for": "Never have I …, Not only … but also",
+				"note": "Pon el auxiliar delante del sujeto después de never, hardly, only then …"
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_emphasis",
+				"for": "I DID check, the very, at all",
+				"note": "Elige la forma que da énfasis: did + verbo base, the very, at all, on earth."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_inversion",
+				"for": "The inspection note",
+				"note": "Más frases con inversión, como las de un informe formal."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_inversion",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de la inversión."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_emphasis",
+				"for": "Exercises 6 and 7",
+				"note": "Más práctica del énfasis con do, the very y at all."
+			},
+			{
+				"quiz": "en_b2_2_listen_lab",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha el pódcast de la doctora Alvarez: está lleno de inversiones dramáticas (No sooner had I …, Only on Monday did I …)."
+			},
+			{
+				"quiz": "en_b2_2_speak_inversion",
+				"for": "Say it aloud",
+				"note": "Repite frases con inversión: el auxiliar sube la voz."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un puente, de las fuerzas que lo mueven y del trabajo de los ingenieros. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The bridge · el puente",
+				"items": [
+					{
+						"de": "span",
+						"en": "tramo, vano",
+						"image": "enb_span"
+					},
+					{
+						"de": "suspender cable",
+						"en": "péndola, cable de suspensión",
+						"image": "enb_suspender_cable"
+					},
+					{
+						"de": "weld",
+						"en": "soldadura",
+						"image": "enb_weld"
+					},
+					{
+						"de": "anchorage",
+						"en": "anclaje",
+						"image": "enb_anchorage"
+					},
+					{
+						"de": "roadway",
+						"en": "calzada",
+						"image": "enb_roadway"
+					},
+					{
+						"de": "pylon",
+						"en": "pilón, torre de un puente",
+						"image": "enb_pylon"
+					},
+					{
+						"de": "concrete",
+						"en": "hormigón, concreto",
+						"image": "enb_concrete"
+					},
+					{
+						"de": "toll booth",
+						"en": "caseta de peaje",
+						"image": "enb_toll_booth"
+					},
+					{
+						"de": "wind tunnel",
+						"en": "túnel de viento",
+						"image": "enb_wind_tunnel"
+					},
+					{
+						"de": "scale model",
+						"en": "maqueta",
+						"image": "enb_scale_model"
+					},
+					{
+						"de": "strait",
+						"en": "estrecho (de mar)",
+						"image": "enb_strait"
+					}
+				]
+			},
+			{
+				"title": "Movement and forces · movimiento y fuerzas",
+				"items": [
+					{
+						"de": "flutter",
+						"en": "aleteo (vibración del tablero)",
+						"image": "enb_flutter"
+					},
+					{
+						"de": "vibration",
+						"en": "vibración",
+						"image": "enb_vibration"
+					},
+					{
+						"de": "force",
+						"en": "fuerza",
+						"image": "enb_force"
+					},
+					{
+						"de": "tension",
+						"en": "tensión (fuerza que estira)",
+						"image": "enb_tension"
+					},
+					{
+						"de": "resonance",
+						"en": "resonancia",
+						"image": "enb_resonance"
+					},
+					{
+						"de": "stiffness",
+						"en": "rigidez",
+						"image": "enb_stiffness"
+					},
+					{
+						"de": "wind speed",
+						"en": "velocidad del viento",
+						"image": "enb_wind_speed"
+					}
+				]
+			},
+			{
+				"title": "Engineers at work · ingenieros en acción",
+				"items": [
+					{
+						"de": "inspector",
+						"en": "inspector",
+						"image": "enb_inspector"
+					},
+					{
+						"de": "design",
+						"en": "diseño",
+						"image": "enb_design"
+					},
+					{
+						"de": "contractor",
+						"en": "contratista, constructora",
+						"image": "enb_contractor"
+					},
+					{
+						"de": "safety margin",
+						"en": "margen de seguridad",
+						"image": "enb_safety_margin"
+					},
+					{
+						"de": "flaw",
+						"en": "defecto",
+						"image": "enb_flaw"
+					},
+					{
+						"de": "oversight",
+						"en": "descuido, omisión",
+						"image": "enb_oversight"
+					},
+					{
+						"de": "inspection note",
+						"en": "nota de inspección",
+						"image": "enb_inspection_note"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Never have I seen a bridge move like that.",
+				"en": "Nunca he visto moverse un puente así."
+			},
+			{
+				"de": "Never had they seen a bridge move.",
+				"en": "Nunca habían visto moverse un puente."
+			},
+			{
+				"de": "Not only was it long, but it was also narrow.",
+				"en": "No solo era largo, sino también angosto."
+			},
+			{
+				"de": "Hardly had it started when it grew stronger.",
+				"en": "Apenas había empezado cuando se hizo más fuerte."
+			},
+			{
+				"de": "No sooner had we crossed than the wind rose.",
+				"en": "Apenas habíamos cruzado cuando subió el viento."
+			},
+			{
+				"de": "Only then did the road break away.",
+				"en": "Solo entonces se soltó la calzada."
+			},
+			{
+				"de": "Under no circumstances should you stop here.",
+				"en": "Bajo ninguna circunstancia debes parar aquí."
+			},
+			{
+				"de": "Had I known, I would have taken the ferry.",
+				"en": "De haberlo sabido, habría tomado el ferry."
+			},
+			{
+				"de": "I did check the wind this morning.",
+				"en": "Sí revisé el viento esta mañana."
+			},
+			{
+				"de": "That is the very bridge I was afraid of.",
+				"en": "Ese es justamente el puente que me daba miedo."
+			}
+		],
+		"more": "Also at the Narrows · también en el estrecho"
+	},
+	"opener": {
+		"photo": "b2en42_bridge_opener",
+		"caption": "Two long bridges cross the water at the Narrows, one with white towers and one with green towers.",
+		"questions": [
+			"How many bridges can you see?",
+			"What color are the towers?",
+			"Are there many cars on the road?"
+		],
+		"fact": "Hoy hay dos puentes junto a la orilla: el de 1950, que se construyó en el mismo lugar que el de 1940, y otro más nuevo que se abrió en 2007.",
+		"en": {
+			"caption": "Dos largos puentes cruzan el agua en el estrecho, uno con torres blancas y otro con torres verdes.",
+			"questions": [
+				"¿Cuántos puentes ves?",
+				"¿De qué color son las torres?",
+				"¿Hay muchos carros en la carretera?"
+			]
+		},
+		"labels": [
+			{
+				"de": "tower",
+				"en": "torre",
+				"x": 41,
+				"y": 32
+			},
+			{
+				"de": "cable",
+				"en": "cable",
+				"x": 13,
+				"y": 28
+			},
+			{
+				"de": "truss",
+				"en": "armazón de vigas",
+				"x": 36,
+				"y": 64
+			},
+			{
+				"de": "car",
+				"en": "carro",
+				"x": 17,
+				"y": 66,
+				"image": "auto"
+			},
+			{
+				"de": "road",
+				"en": "carretera",
+				"x": 33,
+				"y": 88
+			},
+			{
+				"de": "shed",
+				"en": "cobertizo",
+				"x": 53,
+				"y": 73,
+				"image": "enb_shed"
+			},
+			{
+				"de": "bush",
+				"en": "arbusto",
+				"x": 72,
+				"y": 80
+			},
+			{
+				"de": "pine tree",
+				"en": "pino",
+				"x": 84,
+				"y": 63,
+				"side": "left",
+				"image": "kiefer"
+			},
+			{
+				"de": "mountain",
+				"en": "montaña",
+				"x": 89,
+				"y": 38,
+				"side": "left",
+				"image": "cpd_berg"
+			},
+			{
+				"de": "house",
+				"en": "casa",
+				"x": 95,
+				"y": 52,
+				"side": "left",
+				"image": "haus"
+			},
+			{
+				"de": "sign",
+				"en": "letrero",
+				"x": 4,
+				"y": 78
+			}
+		]
+	},
+	"reading": {
+		"title": "Galloping Gertie",
+		"intro": "Ben lleva a la clase de Ms. Grant en su autobús a cruzar el puente de Tacoma Narrows. Al otro lado se detienen en un mirador, y Ms. Grant cuenta qué pasó aquí en 1940. Tom, mientras tanto, aprende algo de sí mismo.",
+		"photos": [
+			{
+				"photo": "b2en42_bridge_read1",
+				"caption": "The bridge in August 1940, shortly after it opened."
+			},
+			{
+				"photo": "b2en42_bridge_read2",
+				"caption": "A piece of the old bridge's road, kept in a museum."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Look back, everyone. That is the Tacoma Narrows Bridge."
+			},
+			{
+				"who": "Tom",
+				"de": "It looks very long. Ben, was it safe to cross?"
+			},
+			{
+				"who": "Ben",
+				"de": "I did check the wind this morning, Tom. Today it's calm."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Today, yes. But in 1940 the first bridge here fell after only four months."
+			},
+			{
+				"who": "Omar",
+				"de": "Four months? Never have I heard of a bridge falling so quickly."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Not only was it new, but it was also very long: the main span was 2,800 feet. And it was narrow, with just two lanes."
+			},
+			{
+				"who": "Ana",
+				"de": "What went wrong?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "The deck had solid steel sides, and the wind pushed on them like on a sail. On windy days the deck rose and fell in waves, so the workers called the bridge Galloping Gertie."
+			},
+			{
+				"who": "Tom",
+				"de": "Galloping Gertie! I love it."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "On November 7 the wind was blowing at about 40 miles an hour. That is not a storm. Yet the deck began to twist from side to side."
+			},
+			{
+				"who": "Omar",
+				"de": "For how long?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "For about an hour. Only then did large pieces of the road break away and fall into the water."
+			},
+			{
+				"who": "Ana",
+				"de": "Was anyone hurt?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No person died. The only victim was a dog named Tubby, left in a car."
+			},
+			{
+				"who": "Tom",
+				"de": "Poor Tubby. So is the new bridge safe?"
+			},
+			{
+				"who": "Ben",
+				"de": "Safe enough that I drive over it twice a week. It has open steel frames that let the wind pass through."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "And engineers now test models in wind tunnels. Under no circumstances would they skip that step today."
+			},
+			{
+				"who": "Tom",
+				"de": "No sooner had we started across than I closed my eyes."
+			},
+			{
+				"who": "Omar",
+				"de": "Tom, we crossed in five minutes. And that is the very bridge you were afraid of."
+			},
+			{
+				"who": "Tom",
+				"de": "Never have I been so scared in a bus. But I would do it again!"
+			}
+		],
+		"en": "Ms. Grant: Miren hacia atrás, todos. Ese es el puente de Tacoma Narrows. · Tom: Se ve larguísimo. Ben, ¿era seguro cruzarlo? · Ben: Sí revisé el viento esta mañana, Tom. Hoy hay calma. · Ms. Grant: Hoy sí. Pero en 1940 el primer puente de aquí se cayó a los cuatro meses. · Omar: ¿Cuatro meses? Nunca había oído que un puente se cayera tan rápido. · Ms. Grant: No solo era nuevo, sino que además era larguísimo: el tramo principal medía 2.800 pies. Y era angosto, con solo dos carriles. · Ana: ¿Qué falló? · Ms. Grant: El tablero tenía costados sólidos de acero y el viento empujaba contra ellos como contra una vela. Los días de viento, el tablero subía y bajaba en olas, así que los obreros le pusieron al puente «Galloping Gertie». · Tom: ¡Galloping Gertie! Me encanta. · Ms. Grant: El 7 de noviembre el viento soplaba a unas 40 millas por hora. Eso no es una tormenta. Aun así, el tablero empezó a retorcerse de un lado a otro. · Omar: ¿Durante cuánto tiempo? · Ms. Grant: Durante cerca de una hora. Solo entonces se soltaron grandes trozos de la calzada y cayeron al agua. · Ana: ¿Alguien salió herido? · Ms. Grant: No murió ninguna persona. La única víctima fue un perro llamado Tubby, que se quedó en un carro. · Tom: Pobre Tubby. Entonces, ¿el puente nuevo es seguro? · Ben: Tan seguro que paso por él dos veces por semana. Tiene armazones de acero abiertos que dejan pasar el viento. · Ms. Grant: Y hoy los ingenieros prueban modelos en túneles de viento. Bajo ninguna circunstancia se saltarían ese paso. · Tom: Apenas habíamos empezado a cruzar cuando cerré los ojos. · Omar: Tom, cruzamos en cinco minutos. Y ese es justamente el puente que te daba miedo. · Tom: Nunca había tenido tanto miedo en un autobús. ¡Pero lo haría otra vez!",
+		"fact": "El puente de 1940 se abrió en julio y cayó el 7 de noviembre del mismo año. Una película de aquel día todavía se muestra en las clases de ingeniería.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The first bridge fell after",
+						"options": [
+							"four months",
+							"four years"
+						],
+						"after": ".",
+						"answer": "four months"
+					},
+					{
+						"before": "The main span was",
+						"options": [
+							"280 feet",
+							"2,800 feet"
+						],
+						"after": "long.",
+						"answer": "2,800 feet"
+					},
+					{
+						"before": "On the day it fell, the wind was blowing at about",
+						"options": [
+							"4 miles an hour",
+							"40 miles an hour"
+						],
+						"after": ".",
+						"answer": "40 miles an hour"
+					},
+					{
+						"before": "The deck began to",
+						"options": [
+							"twist",
+							"sink"
+						],
+						"after": "from side to side.",
+						"answer": "twist"
+					},
+					{
+						"before": "The only victim was",
+						"options": [
+							"a dog",
+							"a driver"
+						],
+						"after": ".",
+						"answer": "a dog"
+					},
+					{
+						"before": "The new bridge has open steel frames that let the",
+						"options": [
+							"water",
+							"wind"
+						],
+						"after": "pass through.",
+						"answer": "wind"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The workers called the bridge Galloping",
+						"after": ".",
+						"answer": "Gertie"
+					},
+					{
+						"before": "The deck had solid steel",
+						"after": ".",
+						"answer": "sides"
+					},
+					{
+						"before": "Large pieces of the road fell into the",
+						"after": ".",
+						"answer": "water"
+					},
+					{
+						"before": "Ben drives over the new bridge",
+						"after": "a week.",
+						"answer": "twice"
+					},
+					{
+						"before": "Engineers now test models in",
+						"after": "tunnels.",
+						"answer": "wind"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Never have I … / Not only … but also",
+			"subheading": "La inversión: el auxiliar pasa delante del sujeto para dar énfasis",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Opening words and the order that follows",
+					"head": [
+						{
+							"text": "al principio"
+						},
+						{
+							"text": "orden"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"Never, rarely, seldom, little",
+							"auxiliar + sujeto + verbo",
+							"**Never have I** seen a bridge move."
+						],
+						[
+							"Not only … but also",
+							"auxiliar + sujeto + verbo",
+							"**Not only was it** long, but it was also narrow."
+						],
+						[
+							"Hardly … when / No sooner … than",
+							"had + sujeto + participio",
+							"**No sooner had we** crossed **than** the wind rose."
+						],
+						[
+							"Only then / Not until / Under no circumstances",
+							"auxiliar + sujeto + verbo",
+							"**Only then did** the road break away."
+						]
+					],
+					"note": "Es el orden de una pregunta, pero la frase **no es una pregunta**. Si no hay auxiliar, entra *do / does / did*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Same words, different meaning",
+					"rows": [
+						{
+							"a": "**Never have I** seen a bridge move.",
+							"b": "Nunca, hasta ahora: sigues en el presente de la historia."
+						},
+						{
+							"a": "**Never had they** seen a bridge move.",
+							"b": "Nunca, hasta ese día: se cuenta en el pasado y viene el momento en que lo ven."
+						},
+						{
+							"a": "I **have** rarely felt so tired.",
+							"b": "Lo dices sin más."
+						},
+						{
+							"a": "**Rarely have I** felt so tired.",
+							"b": "Lo dices con peso, como un recuerdo fuerte."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order after a negative opener",
+					"head": [
+						"opener",
+						"auxiliar",
+						"sujeto",
+						"verbo"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Never"
+								},
+								{
+									"de": "have"
+								},
+								{
+									"de": "I"
+								},
+								{
+									"de": "felt so scared."
+								}
+							],
+							"en": "Nunca me había sentido tan asustado."
+						},
+						{
+							"cells": [
+								{
+									"de": "Not only"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "the deck"
+								},
+								{
+									"de": "twist, but it also broke."
+								}
+							],
+							"en": "No solo se retorció el tablero, sino que también se rompió."
+						},
+						{
+							"cells": [
+								{
+									"de": "Hardly"
+								},
+								{
+									"de": "had"
+								},
+								{
+									"de": "the movement"
+								},
+								{
+									"de": "started when it grew."
+								}
+							],
+							"en": "Apenas había empezado el movimiento cuando creció."
+						},
+						{
+							"cells": [
+								{
+									"de": "Only then"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "the road"
+								},
+								{
+									"de": "break away."
+								}
+							],
+							"en": "Solo entonces se soltó la calzada."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Never I have seen»",
+					"text": "En español puedes decir «nunca yo había visto» y suena bien. En inglés, después de *never*, *rarely*, *not only* o *only then* **el auxiliar va antes del sujeto**: *Never have I seen…*, no *Never I have seen…* Y sin auxiliar, entra *did*: **Only then did she realize**, no *Only then she realized*. Y *hardly* va con *when*; *no sooner*, con *than*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Never",
+						"options": [
+							"I have",
+							"did I",
+							"have I"
+						],
+						"after": "seen such a beautiful sunrise.",
+						"answer": "have I"
+					},
+					{
+						"before": "Not only",
+						"options": [
+							"did she",
+							"she did",
+							"she does"
+						],
+						"after": "arrive late, but she also forgot the documents.",
+						"answer": "did she"
+					},
+					{
+						"before": "No sooner had we sat down",
+						"options": [
+							"when",
+							"than",
+							"that"
+						],
+						"after": "the phone rang.",
+						"answer": "than"
+					},
+					{
+						"before": "Hardly had we left",
+						"options": [
+							"when",
+							"than",
+							"that"
+						],
+						"after": "it began to rain.",
+						"answer": "when"
+					},
+					{
+						"before": "Only then",
+						"options": [
+							"she did",
+							"had she",
+							"did she"
+						],
+						"after": "realize what had happened.",
+						"answer": "did she"
+					},
+					{
+						"before": "Under no circumstances",
+						"options": [
+							"you should",
+							"should you",
+							"you do"
+						],
+						"after": "open the door.",
+						"answer": "should you"
+					}
+				]
+			},
+			"fact": "En inglés hablado, *Never have I…* suena a discurso o a relato dramático. En una conversación normal se dice *I've never…*"
+		},
+		{
+			"heading": "I DID check · the very · at all",
+			"subheading": "Más énfasis: did + verbo base, the very, at all y on earth",
+			"blocks": [
+				{
+					"kind": "pairs",
+					"title": "Say it again, with a push",
+					"rows": [
+						{
+							"a": "I **locked** the door.",
+							"b": "Lo dices sin más."
+						},
+						{
+							"a": "I **DID** lock the door.",
+							"b": "Contradices a alguien: «¡sí cerré la puerta!». La voz sube en *did*."
+						},
+						{
+							"a": "She looks tired.",
+							"b": "Lo dices sin más."
+						},
+						{
+							"a": "She **DOES** look tired.",
+							"b": "Confirmas algo que dudaban: «sí que se ve cansada»."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Six ways to push a word",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"do / does / did + verbo base",
+							"contradecir, confirmar",
+							"I **did check** the wind."
+						],
+						[
+							"the very + nombre",
+							"justo ese",
+							"That is **the very** bridge I was afraid of."
+						],
+						[
+							"… at all / whatsoever",
+							"en absoluto",
+							"I wasn't scared **at all**."
+						],
+						[
+							"on earth / ever (en una pregunta)",
+							"sorpresa, enojo",
+							"What **on earth** is that?"
+						],
+						[
+							"-self / -selves",
+							"lo hice yo mismo",
+							"We built the shed **ourselves**."
+						],
+						[
+							"not a single + nombre",
+							"ni uno solo",
+							"There wasn't **a single** seat free."
+						]
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "After do, did, does: the base verb",
+					"head": [
+						"sujeto",
+						"do / did / does",
+						"verbo base",
+						"el resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I"
+								},
+								{
+									"de": "did"
+								},
+								{
+									"de": "check"
+								},
+								{
+									"de": "the wind."
+								}
+							],
+							"en": "Sí revisé el viento."
+						},
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "does"
+								},
+								{
+									"de": "look"
+								},
+								{
+									"de": "tired."
+								}
+							],
+							"en": "Sí que se ve cansada."
+						},
+						{
+							"cells": [
+								{
+									"de": "They"
+								},
+								{
+									"de": "do"
+								},
+								{
+									"de": "test"
+								},
+								{
+									"de": "models."
+								}
+							],
+							"en": "Sí que prueban modelos."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I did locked it»",
+					"text": "Después de *do / does / did* enfáticos el verbo va en **forma base**, sin *-ed* ni *-s*: *I did lock it*, *she does look tired*. Y con *at all* no pongas doble negación: *I don't have any money at all*, no *I don't have no money*. *The very* siempre lleva *the*: *the very thing*, nunca *a very thing*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "You say I didn't call? I",
+						"options": [
+							"did called",
+							"did call",
+							"called did"
+						],
+						"after": "you at nine!",
+						"answer": "did call"
+					},
+					{
+						"before": "That is",
+						"options": [
+							"a very",
+							"very the",
+							"the very"
+						],
+						"after": "thing I needed.",
+						"answer": "the very"
+					},
+					{
+						"before": "She isn't afraid",
+						"options": [
+							"at all",
+							"in all",
+							"all"
+						],
+						"after": ".",
+						"answer": "at all"
+					},
+					{
+						"before": "He",
+						"options": [
+							"do look",
+							"does look",
+							"does looks"
+						],
+						"after": "tired today.",
+						"answer": "does look"
+					},
+					{
+						"before": "Where",
+						"options": [
+							"on earth",
+							"in earth",
+							"at earth"
+						],
+						"after": "have you been?",
+						"answer": "on earth"
+					},
+					{
+						"before": "We painted the whole house",
+						"options": [
+							"us",
+							"ours",
+							"ourselves"
+						],
+						"after": ".",
+						"answer": "ourselves"
+					}
+				]
+			},
+			"fact": "*At all* y *whatsoever* solo suenan bien en frases negativas o en preguntas: *Do you have any questions at all?*"
+		}
+	],
+	"document": {
+		"photo": "b2en42_bridge_doc",
+		"caption": "An engineer's inspection note from 1940",
+		"intro": "Una nota de inspección como la que pudo escribir un ingeniero en octubre de 1940. El nombre, la oficina y los números de la nota son inventados; los hechos de fondo son los del puente que acabas de conocer.",
+		"fact": "Muchos ingenieros del siglo XX escribían a máquina y firmaban a mano. Hoy una nota así se guarda en un archivo digital con fotos y datos de los sensores.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the note",
+				"instruction": "Lee la nota y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The note is dated October",
+						"after": ".",
+						"answer": "14"
+					},
+					{
+						"before": "The main span is 2,800",
+						"after": "long.",
+						"answer": "feet"
+					},
+					{
+						"before": "The inspector is Mr.",
+						"after": ".",
+						"answer": "Dalton"
+					},
+					{
+						"before": "The bridge has",
+						"after": "lanes.",
+						"answer": "two"
+					},
+					{
+						"before": "The deck moved for",
+						"after": "minutes.",
+						"answer": "forty"
+					}
+				]
+			},
+			{
+				"title": "What does the note say?",
+				"instruction": "Rodea lo que dice la nota.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The wind was",
+						"options": [
+							"very strong",
+							"light"
+						],
+						"after": "that morning.",
+						"answer": "light"
+					},
+					{
+						"before": "The cables and the buffers",
+						"options": [
+							"did not help",
+							"solved the problem"
+						],
+						"after": ".",
+						"answer": "did not help"
+					},
+					{
+						"before": "The deck rose and fell in",
+						"options": [
+							"waves",
+							"circles"
+						],
+						"after": ".",
+						"answer": "waves"
+					},
+					{
+						"before": "The note says that drivers",
+						"options": [
+							"are afraid",
+							"are not afraid"
+						],
+						"after": "of the movement.",
+						"answer": "are not afraid"
+					},
+					{
+						"before": "A worker should stay on the bridge on",
+						"options": [
+							"sunny days",
+							"windy days"
+						],
+						"after": ".",
+						"answer": "windy days"
+					},
+					{
+						"before": "The note asks for more",
+						"options": [
+							"tests",
+							"paint"
+						],
+						"after": ".",
+						"answer": "tests"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which order?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Never",
+					"options": [
+						"I have",
+						"have I",
+						"did I"
+					],
+					"after": "seen a bridge move like that.",
+					"answer": "have I"
+				},
+				{
+					"before": "Not only",
+					"options": [
+						"it was",
+						"did it",
+						"was it"
+					],
+					"after": "long, but it was also narrow.",
+					"answer": "was it"
+				},
+				{
+					"before": "Hardly had she opened the door",
+					"options": [
+						"when",
+						"than",
+						"that"
+					],
+					"after": "the dog ran out.",
+					"answer": "when"
+				},
+				{
+					"before": "Only then",
+					"options": [
+						"he did",
+						"did he",
+						"had he"
+					],
+					"after": "open the letter.",
+					"answer": "did he"
+				},
+				{
+					"before": "Rarely",
+					"options": [
+						"does she",
+						"she does",
+						"do she"
+					],
+					"after": "ask for help.",
+					"answer": "does she"
+				},
+				{
+					"before": "Little",
+					"options": [
+						"they did",
+						"had they",
+						"did they"
+					],
+					"after": "know what was coming.",
+					"answer": "did they"
+				},
+				{
+					"before": "No sooner had the film started",
+					"options": [
+						"when",
+						"than",
+						"that"
+					],
+					"after": "the power failed.",
+					"answer": "than"
+				},
+				{
+					"before": "Under no circumstances",
+					"options": [
+						"you should",
+						"should you",
+						"you do"
+					],
+					"after": "share your password.",
+					"answer": "should you"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Not only",
+					"after": "the bridge long, but it was also narrow.",
+					"answer": "was"
+				},
+				{
+					"before": "No sooner had we crossed",
+					"after": "the wind rose.",
+					"answer": "than"
+				},
+				{
+					"before": "Hardly had the deck started to twist",
+					"after": "it grew stronger.",
+					"answer": "when"
+				},
+				{
+					"before": "Only then",
+					"after": "the road break away.",
+					"answer": "did"
+				},
+				{
+					"before": "Not until the next day",
+					"after": "we hear the news.",
+					"answer": "did"
+				},
+				{
+					"before": "Rarely",
+					"after": "he talk about it.",
+					"answer": "does"
+				},
+				{
+					"before": "",
+					"after": "I known, I would have taken the ferry.",
+					"answer": "Had"
+				},
+				{
+					"before": "Little",
+					"after": "they know what was coming.",
+					"answer": "did"
+				}
+			]
+		},
+		{
+			"title": "Say it with inversion",
+			"instruction": "Une cada frase normal con la misma frase con inversión.",
+			"kind": "match",
+			"left": [
+				"I have never felt so tired.",
+				"She rarely asks for help.",
+				"He didn't only lie; he also hid it.",
+				"We had hardly left when it rained.",
+				"She realized it only then.",
+				"You should not open it under any circumstances."
+			],
+			"right": [
+				"Hardly had we left when it rained.",
+				"Under no circumstances should you open it.",
+				"Never have I felt so tired.",
+				"Not only did he lie, but he also hid it.",
+				"Rarely does she ask for help.",
+				"Only then did she realize it."
+			],
+			"answers": [
+				2,
+				4,
+				3,
+				0,
+				5,
+				1
+			]
+		},
+		{
+			"title": "Start with the word",
+			"instruction": "Escribe lo que falta para empezar la frase con la palabra indicada.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I have never felt so tired. → Never ___.",
+					"answer": "have I felt so tired"
+				},
+				{
+					"prompt": "She rarely complains. → Rarely ___.",
+					"answer": "does she complain"
+				},
+				{
+					"prompt": "The bridge was long and narrow. → Not only ___.",
+					"answer": "was the bridge long, but it was also narrow"
+				},
+				{
+					"prompt": "We had hardly left when it rained. → Hardly ___.",
+					"answer": "had we left when it rained"
+				},
+				{
+					"prompt": "I realized it only then. → Only then ___.",
+					"answer": "did I realize it"
+				},
+				{
+					"prompt": "You must not open it under any circumstances. → Under no circumstances ___.",
+					"answer": "must you open it"
+				},
+				{
+					"prompt": "They knew nothing about it. → Little ___.",
+					"answer": "did they know about it"
+				},
+				{
+					"prompt": "If I had known, I would have called. → Had ___.",
+					"answer": "I known, I would have called"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "The weekend the freezer failed",
+			"instruction": "Escucha la grabación del pódcast: la doctora Alvarez cuenta su peor fin de semana en el laboratorio. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "No sooner had I left the building than a storm cut the ___.",
+					"answer": "electricity"
+				},
+				{
+					"prompt": "Only on Monday morning ___ I find out.",
+					"answer": "did"
+				},
+				{
+					"prompt": "Never ___ I felt so sick.",
+					"answer": "have"
+				},
+				{
+					"prompt": "Not only did the freezer warm up, but the ___ never rang.",
+					"answer": "alarm"
+				},
+				{
+					"prompt": "Little did we know that those ___ would be the most interesting part.",
+					"answer": "survivors"
+				},
+				{
+					"prompt": "Under no circumstances does anyone leave on a ___ without testing the alarm.",
+					"answer": "Friday"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Push the word",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "You say you didn't lock it? I",
+					"options": [
+						"did lock",
+						"did locked",
+						"locked did"
+					],
+					"after": "it, I promise.",
+					"answer": "did lock"
+				},
+				{
+					"before": "That is",
+					"options": [
+						"a very",
+						"the very",
+						"very"
+					],
+					"after": "thing I needed.",
+					"answer": "the very"
+				},
+				{
+					"before": "She isn't afraid",
+					"options": [
+						"at all",
+						"in all",
+						"on all"
+					],
+					"after": ".",
+					"answer": "at all"
+				},
+				{
+					"before": "How",
+					"options": [
+						"in earth",
+						"by earth",
+						"on earth"
+					],
+					"after": "did you find my house?",
+					"answer": "on earth"
+				},
+				{
+					"before": "He",
+					"options": [
+						"do look",
+						"does look",
+						"does looks"
+					],
+					"after": "tired today.",
+					"answer": "does look"
+				},
+				{
+					"before": "Not a",
+					"options": [
+						"single",
+						"sole",
+						"alone"
+					],
+					"after": "car was on the bridge.",
+					"answer": "single"
+				},
+				{
+					"before": "It was",
+					"options": [
+						"so",
+						"very",
+						"such"
+					],
+					"after": "a long meeting!",
+					"answer": "such"
+				},
+				{
+					"before": "We painted the whole house",
+					"options": [
+						"ourselves",
+						"us",
+						"ours"
+					],
+					"after": ".",
+					"answer": "ourselves"
+				}
+			]
+		},
+		{
+			"title": "Find the mistake",
+			"instruction": "Cada frase tiene un error (a veces dos). Escribe la frase bien.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "Never I have seen such a mess.",
+					"answer": "Never have I seen such a mess."
+				},
+				{
+					"prompt": "Not only the train arrived late, but it also skipped my station.",
+					"answer": "Not only did the train arrive late, but it also skipped my station."
+				},
+				{
+					"prompt": "Hardly she had opened the door than the dog ran out.",
+					"answer": "Hardly had she opened the door when the dog ran out."
+				},
+				{
+					"prompt": "I did locked the door.",
+					"answer": "I did lock the door."
+				},
+				{
+					"prompt": "I don't have no money at all.",
+					"answer": "I don't have any money at all."
+				},
+				{
+					"prompt": "That was a very thing I needed.",
+					"answer": "That was the very thing I needed."
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Moving and breaking · moverse y romperse",
+				"items": [
+					{
+						"de": "twist",
+						"en": "retorcer(se)",
+						"eg": "The deck began to *twist* from side to side."
+					},
+					{
+						"de": "sway",
+						"en": "balancearse",
+						"eg": "The tall trees *sway* in the wind."
+					},
+					{
+						"de": "wobble",
+						"en": "tambalearse, bambolearse",
+						"eg": "The table *wobbles* because one leg is short."
+					},
+					{
+						"de": "give way",
+						"en": "ceder, romperse",
+						"eg": "The old railing *gave way* under his weight."
+					},
+					{
+						"de": "withstand",
+						"en": "resistir, aguantar",
+						"eg": "The tower can *withstand* strong winds."
+					},
+					{
+						"de": "reinforce",
+						"en": "reforzar",
+						"eg": "They *reinforced* the walls with steel."
+					}
+				]
+			},
+			{
+				"title": "Judging and learning · evaluar y aprender",
+				"items": [
+					{
+						"de": "underestimate",
+						"en": "subestimar",
+						"eg": "Never *underestimate* the wind."
+					},
+					{
+						"de": "overlook",
+						"en": "pasar por alto",
+						"eg": "Nobody wants to *overlook* a small crack."
+					},
+					{
+						"de": "assess",
+						"en": "evaluar, valorar",
+						"eg": "Engineers *assess* every old bridge."
+					},
+					{
+						"de": "investigate",
+						"en": "investigar",
+						"eg": "A team *investigated* the accident for months."
+					},
+					{
+						"de": "determine",
+						"en": "determinar, establecer",
+						"eg": "The tests *determined* the cause."
+					},
+					{
+						"de": "lesson learned",
+						"en": "lección aprendida",
+						"eg": "The *lesson learned* is to test models first."
+					}
+				]
+			},
+			{
+				"title": "Describing things · describir cosas",
+				"items": [
+					{
+						"de": "slender",
+						"en": "esbelto, delgado",
+						"eg": "The *slender* towers looked beautiful."
+					},
+					{
+						"de": "robust",
+						"en": "robusto, resistente",
+						"eg": "This table is old but *robust*."
+					},
+					{
+						"de": "brittle",
+						"en": "quebradizo, frágil",
+						"eg": "Glass is *brittle*: it breaks instead of bending."
+					},
+					{
+						"de": "steady",
+						"en": "constante, firme",
+						"eg": "A *steady* wind can be more dangerous than a gust."
+					},
+					{
+						"de": "violent",
+						"en": "violento",
+						"eg": "The movement became more and more *violent*."
+					},
+					{
+						"de": "sudden",
+						"en": "repentino",
+						"eg": "There was a *sudden* change in the wind."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: twist · withstand · underestimate · robust · investigate · steady.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The old bridge was narrow, but it was",
+					"after": ".",
+					"answer": "robust"
+				},
+				{
+					"before": "The deck began to",
+					"after": "from side to side.",
+					"answer": "twist"
+				},
+				{
+					"before": "Engineers",
+					"after": "the wind many times.",
+					"answer": "underestimated"
+				},
+				{
+					"before": "A new design can",
+					"after": "much stronger winds.",
+					"answer": "withstand"
+				},
+				{
+					"before": "A group of experts",
+					"after": "the collapse for months.",
+					"answer": "investigated"
+				},
+				{
+					"before": "A",
+					"after": "wind made the deck shake harder and harder.",
+					"answer": "steady"
+				}
+			],
+			"note": "En dos frases hay que cambiar el verbo de forma."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, al capítulo 1: las cleft sentences y el vocabulario de la ciencia.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Lo que perdí fueron las muestras» → ___ I lost was the samples.",
+					"answer": "What"
+				},
+				{
+					"prompt": "«Fue mi estudiante quien lo propuso» → It was my student ___ suggested it.",
+					"answer": "who"
+				},
+				{
+					"prompt": "«Lo único que hizo fue preguntar» → All he ___ was ask.",
+					"answer": "did"
+				},
+				{
+					"prompt": "We need more ___ . (investigación)",
+					"answer": "research"
+				},
+				{
+					"prompt": "We read three ___ about sleep. (estudios)",
+					"answer": "studies"
+				},
+				{
+					"prompt": "Scientists ___ out an experiment. (llevar a cabo)",
+					"answer": "carry"
+				},
+				{
+					"prompt": "«Respaldar una teoría» → to ___ a theory.",
+					"answer": "support"
+				},
+				{
+					"prompt": "Scientists ___ a hypothesis with an experiment. (poner a prueba)",
+					"answer": "test"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "My first storm",
+			"intro": "Lee cómo cuenta Ana su primera tormenta en Estados Unidos, con inversión. Luego escribe cinco frases sobre un día que nunca olvidarás (real o inventado). Es una pequeña historia dramática: cada frase empieza con una palabra que obliga a invertir el orden.",
+			"model": {
+				"by": "Ana, about her first storm",
+				"de": "Never had I seen the sky so dark.\nNot only was the wind strong, but it was also cold.\nNo sooner had we left the house than the rain began.\nOnly then did I understand the weather report.\nUnder no circumstances will I go out in a storm again.",
+				"en": "Nunca había visto el cielo tan oscuro. No solo el viento era fuerte, sino que también hacía frío. Apenas habíamos salido de casa cuando empezó la lluvia. Solo entonces entendí el pronóstico del tiempo. Bajo ninguna circunstancia volveré a salir en una tormenta."
+			},
+			"task": {
+				"title": "Your unforgettable day",
+				"instruction": "Cinco frases con inversión sobre un día que nunca olvidarás.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Never had I",
+						"after": ""
+					},
+					{
+						"before": "Not only",
+						"after": ""
+					},
+					{
+						"before": "No sooner had",
+						"after": ""
+					},
+					{
+						"before": "Only then did",
+						"after": ""
+					},
+					{
+						"before": "Under no circumstances",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Never had I felt so nervous. Not only was the room hot, but it was also full of people. No sooner had I sat down than my name was called. Only then did I notice my shoes were different. Under no circumstances will I wear two kinds of shoes again."
+			},
+			"checklist": [
+				"después de la palabra de apertura, el auxiliar va **antes** del sujeto (*Never had I seen*)",
+				"*Hardly / No sooner* piden *had*; *hardly … when* y *no sooner … than*",
+				"sin auxiliar, entra *did*: *Only then did I understand* (verbo en base)"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo empezar una frase con Never, Rarely u Only then e invertir el orden: Never have I seen …",
+		"Puedo decir Not only … but also, Hardly … when y No sooner … than",
+		"Puedo contradecir o confirmar con énfasis: I DID check, the very thing, not at all",
+		"Puedo contar un desastre con dramatismo, como el del puente de Tacoma Narrows"
+	]
+}

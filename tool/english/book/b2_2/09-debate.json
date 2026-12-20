@@ -1,0 +1,1699 @@
+{
+	"id": "debate",
+	"long": true,
+	"n": 9,
+	"title": "I'd like to inquire",
+	"subtitle": "Registro formal e informal; acordar, conceder y responder a una objeción",
+	"world": "A public library in Austin, Texas",
+	"accent": "terracotta",
+	"quiz": "en_b2_2_register",
+	"listenQuiz": "en_b2_2_listen_debate",
+	"speakQuiz": "en_b2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Meeting words, formal words",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_listen_debate",
+				"for": "A public meeting",
+				"note": "Otro debate en una biblioteca, contado en una grabación. Escúchalo después de leer."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_register",
+				"for": "Formal and informal",
+				"note": "Elige la palabra que encaja con quien va a leer: un banco o un amigo."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Admittedly, however, as for",
+				"note": "Más práctica de los conectores que sirven para conceder y responder."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_register",
+				"for": "The agenda",
+				"note": "Más frases con el lenguaje formal de un aviso o una agenda."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_register",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de palabras formales e informales."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_listen_debate",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha el debate sobre los sopladores de hojas: es otra reunión, con otras personas, no la de la clase de Ms. Grant."
+			},
+			{
+				"quiz": "en_b2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica un debate largo: estar de acuerdo, conceder y responder."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_dictation_debate",
+				"for": "Dictation",
+				"note": "Escribe frases de debate: conectores y vocabulario del nivel."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un edificio público, de una reunión y del inglés formal. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "In a public building · en un edificio público",
+				"items": [
+					{
+						"de": "desk bell",
+						"en": "timbre de mostrador",
+						"image": "tischklingel"
+					},
+					{
+						"de": "ballot box",
+						"en": "urna",
+						"image": "cpd_wahlurne"
+					},
+					{
+						"de": "projection screen",
+						"en": "pantalla de proyección",
+						"image": "leinwand"
+					},
+					{
+						"de": "coat rack",
+						"en": "perchero",
+						"image": "kleiderstaender"
+					},
+					{
+						"de": "umbrella stand",
+						"en": "paragüero",
+						"image": "schirmstaender"
+					},
+					{
+						"de": "rolling stool",
+						"en": "taburete con ruedas",
+						"image": "rollhocker"
+					},
+					{
+						"de": "soap dispenser",
+						"en": "dispensador de jabón",
+						"image": "seifenspender"
+					},
+					{
+						"de": "key rack",
+						"en": "tablero de llaves",
+						"image": "schluesselbrett"
+					},
+					{
+						"de": "sanitizer dispenser",
+						"en": "dispensador de desinfectante",
+						"image": "desinfektionsmittelspender"
+					},
+					{
+						"de": "reading room",
+						"en": "sala de lectura",
+						"image": "enb_reading_room"
+					},
+					{
+						"de": "reference desk",
+						"en": "mostrador de consultas",
+						"image": "enb_reference_desk"
+					}
+				]
+			},
+			{
+				"title": "A public meeting · una reunión pública",
+				"items": [
+					{
+						"de": "agenda",
+						"en": "orden del día",
+						"image": "enb_agenda"
+					},
+					{
+						"de": "motion",
+						"en": "moción",
+						"image": "enb_motion"
+					},
+					{
+						"de": "quorum",
+						"en": "quórum",
+						"image": "enb_quorum"
+					},
+					{
+						"de": "chairperson",
+						"en": "presidente de la sesión",
+						"image": "enb_chairperson"
+					},
+					{
+						"de": "amendment",
+						"en": "enmienda",
+						"image": "enb_amendment"
+					},
+					{
+						"de": "proposal",
+						"en": "propuesta",
+						"image": "vorschlag"
+					},
+					{
+						"de": "public comment",
+						"en": "comentario del público",
+						"image": "enb_public_comment"
+					},
+					{
+						"de": "bylaw",
+						"en": "reglamento municipal",
+						"image": "enb_bylaw"
+					},
+					{
+						"de": "resolution",
+						"en": "resolución",
+						"image": "enb_resolution"
+					},
+					{
+						"de": "tally",
+						"en": "recuento de votos",
+						"image": "enb_tally"
+					},
+					{
+						"de": "gavel",
+						"en": "mazo",
+						"image": "enb_gavel"
+					}
+				]
+			},
+			{
+				"title": "Formal words · palabras formales",
+				"items": [
+					{
+						"de": "purchase",
+						"en": "comprar (formal)",
+						"image": "enb_purchase"
+					},
+					{
+						"de": "inquire",
+						"en": "consultar, preguntar (formal)",
+						"image": "enb_inquire"
+					},
+					{
+						"de": "assist",
+						"en": "ayudar (formal)",
+						"image": "enb_assist"
+					},
+					{
+						"de": "commence",
+						"en": "comenzar (formal)",
+						"image": "enb_commence"
+					},
+					{
+						"de": "regarding",
+						"en": "con respecto a",
+						"image": "enb_regarding"
+					},
+					{
+						"de": "additional",
+						"en": "adicional",
+						"image": "enb_additional"
+					},
+					{
+						"de": "sufficient",
+						"en": "suficiente",
+						"image": "enb_sufficient"
+					},
+					{
+						"de": "attend",
+						"en": "asistir a",
+						"image": "enb_attend"
+					},
+					{
+						"de": "notify",
+						"en": "avisar, notificar",
+						"image": "enb_notify"
+					},
+					{
+						"de": "obtain",
+						"en": "obtener",
+						"image": "enb_obtain"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "I would like to inquire about …",
+				"en": "Quisiera consultar sobre …"
+			},
+			{
+				"de": "Could you assist me with …?",
+				"en": "¿Podría ayudarme con …?"
+			},
+			{
+				"de": "I am writing regarding …",
+				"en": "Le escribo con respecto a …"
+			},
+			{
+				"de": "The meeting will commence at six.",
+				"en": "La reunión comenzará a las seis."
+			},
+			{
+				"de": "Please notify us in advance.",
+				"en": "Por favor, avísenos con anticipación."
+			},
+			{
+				"de": "We require additional chairs.",
+				"en": "Necesitamos sillas adicionales."
+			},
+			{
+				"de": "I see your point, but …",
+				"en": "Entiendo tu punto, pero …"
+			},
+			{
+				"de": "Admittedly, it costs money; however, …",
+				"en": "Es cierto que cuesta dinero; sin embargo, …"
+			},
+			{
+				"de": "As for the cost, …",
+				"en": "En cuanto al costo, …"
+			},
+			{
+				"de": "I couldn't agree more.",
+				"en": "Estoy totalmente de acuerdo."
+			},
+			{
+				"de": "That may be true, but …",
+				"en": "Puede ser, pero …"
+			},
+			{
+				"de": "I move that the board approve it.",
+				"en": "Propongo que el consejo lo apruebe."
+			}
+		],
+		"more": "Also at the meeting · también en la reunión"
+	},
+	"opener": {
+		"photo": "b2en42_debate_opener",
+		"caption": "A modern library in Austin, built of stone, glass and metal, with trees and stone walls in front.",
+		"questions": [
+			"Is the library old or new?",
+			"What is the middle of the building made of?",
+			"Can you see any plants?"
+		],
+		"fact": "La Biblioteca Central de Austin abrió en octubre de 2017. Tiene un jardín en la azotea, paneles solares y varias terrazas con vista al arroyo que pasa a su lado.",
+		"en": {
+			"caption": "Una biblioteca moderna en Austin, hecha de piedra, vidrio y metal, con árboles y muros de piedra delante.",
+			"questions": [
+				"¿La biblioteca es antigua o nueva?",
+				"¿De qué material está hecha la parte central del edificio?",
+				"¿Ves alguna planta?"
+			]
+		},
+		"labels": [
+			{
+				"de": "apartment tower",
+				"en": "torre de departamentos",
+				"x": 30,
+				"y": 19
+			},
+			{
+				"de": "sky",
+				"en": "cielo",
+				"x": 22,
+				"y": 7,
+				"image": "himmel"
+			},
+			{
+				"de": "overhang",
+				"en": "alero",
+				"x": 57,
+				"y": 29
+			},
+			{
+				"de": "balcony",
+				"en": "terraza con barandal",
+				"x": 38,
+				"y": 32,
+				"image": "balkon"
+			},
+			{
+				"de": "limestone block",
+				"en": "bloque de piedra caliza",
+				"x": 52,
+				"y": 45
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 36,
+				"y": 48,
+				"image": "fenster"
+			},
+			{
+				"de": "cloud",
+				"en": "nube",
+				"x": 80,
+				"y": 47,
+				"image": "wolke"
+			},
+			{
+				"de": "glass skyscraper",
+				"en": "rascacielos de vidrio",
+				"x": 88,
+				"y": 28,
+				"side": "left"
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"x": 72,
+				"y": 66,
+				"image": "cpd_baum"
+			},
+			{
+				"de": "railing",
+				"en": "barandal",
+				"x": 25,
+				"y": 75,
+				"image": "enb_railing"
+			}
+		]
+	},
+	"reading": {
+		"title": "Three minutes at the microphone",
+		"intro": "Ms. Grant lleva a la clase a una reunión pública en la biblioteca de Austin. El consejo de la biblioteca va a votar si abre los domingos, y Tom descubre que hablar en público tiene sus reglas.",
+		"photos": [
+			{
+				"photo": "b2en42_debate_read1",
+				"caption": "A microphone in a meeting room, with blurred lights behind it."
+			},
+			{
+				"photo": "b2en42_debate_read2",
+				"caption": "A garden with benches and solar panels on the roof of the library."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This library has a garden on its roof, but we are not here for the garden. Tonight the library board is holding a public meeting in the community room."
+			},
+			{
+				"who": "Tom",
+				"de": "A meeting on a Thursday night? I only came for the free coffee."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "The meeting will commence at half past six. The board will discuss one proposal: to open the library on Sundays."
+			},
+			{
+				"who": "Omar",
+				"de": "Excuse me, I would like to inquire whether members of the public may speak. Could you assist me, please?"
+			},
+			{
+				"who": "Librarian",
+				"de": "Certainly. Please write your name on the list. Each speaker has three minutes."
+			},
+			{
+				"who": "Tom",
+				"de": "Hey, can I just talk? I've got loads to say."
+			},
+			{
+				"who": "Librarian",
+				"de": "You may, sir, once you have signed in."
+			},
+			{
+				"who": "Ana",
+				"de": "Ms. Grant, Omar and Tom asked the same question in two very different ways."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Both were understood. But at a public meeting the formal version shows respect. Listen for the register tonight."
+			},
+			{
+				"who": "Ms. Patel",
+				"de": "Good evening. I call this meeting to order. We have a quorum. Now we come to public comment on the proposal to open on Sundays, from one to five p.m. Mr. Hale?"
+			},
+			{
+				"who": "Mr. Hale",
+				"de": "Admittedly, a library is a fine thing. However, Sunday staff costs money, and the city cannot afford it."
+			},
+			{
+				"who": "Ana",
+				"de": "Thank you. I see your point, Mr. Hale, but a short trial would show the real cost. As for the visitors, we could count them every Sunday."
+			},
+			{
+				"who": "Tom",
+				"de": "This is a no-brainer, folks! It's totally awesome!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Tom, try again, formally."
+			},
+			{
+				"who": "Tom",
+				"de": "I strongly support the proposal. Many students cannot study at home, and for them this library is the only quiet place on a Sunday."
+			},
+			{
+				"who": "Ms. Patel",
+				"de": "Thank you. That ends public comment. Now the proposal itself. Is there a motion?"
+			},
+			{
+				"who": "Mr. Ortiz",
+				"de": "I move that the board approve the proposal, with one amendment: it will be a six-month trial."
+			},
+			{
+				"who": "Ms. Patel",
+				"de": "Is there a second? Seconded. All in favor? The tally is four in favor and one against. The motion passes."
+			},
+			{
+				"who": "Tom",
+				"de": "We did it! I mean, I wish to express my satisfaction."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Register is a tool, Tom, not a punishment. Use it when it helps."
+			}
+		],
+		"en": "Ms. Grant: Esta biblioteca tiene un jardín en la azotea, pero no hemos venido por el jardín. Esta noche el consejo de la biblioteca celebra una reunión pública en la sala comunitaria. · Tom: ¿Una reunión un jueves por la noche? Yo solo vine por el café gratis. · Ms. Grant: La reunión comenzará a las seis y media. El consejo discutirá una propuesta: abrir la biblioteca los domingos. · Omar: Disculpe, quisiera consultar si el público puede hablar. ¿Podría ayudarme, por favor? · Bibliotecaria: Por supuesto. Escriba su nombre en la lista. Cada orador tiene tres minutos. · Tom: Oye, ¿puedo simplemente hablar? Tengo muchísimo que decir. · Bibliotecaria: Puede hacerlo, señor, cuando se haya inscrito. · Ana: Ms. Grant, Omar y Tom hicieron la misma pregunta de dos maneras muy distintas. · Ms. Grant: Las dos se entendieron. Pero en una reunión pública la versión formal muestra respeto. Escuchen el registro esta noche. · Ms. Patel: Buenas noches. Doy inicio a la reunión. Hay quórum. Ahora toca el comentario del público sobre la propuesta de abrir los domingos, de una a cinco de la tarde. ¿Señor Hale? · Mr. Hale: Es cierto que una biblioteca es algo bueno. Sin embargo, el personal del domingo cuesta dinero y la ciudad no puede pagarlo. · Ana: Gracias. Entiendo su punto, señor Hale, pero una prueba corta mostraría el costo real. En cuanto a los visitantes, podríamos contarlos cada domingo. · Tom: ¡Esto es obvio, amigos! ¡Es genial! · Ms. Grant: Tom, inténtalo de nuevo, en formal. · Tom: Apoyo firmemente la propuesta. Muchos estudiantes no pueden estudiar en casa y, para ellos, esta biblioteca es el único lugar tranquilo un domingo. · Ms. Patel: Gracias. Termina el comentario del público. Ahora, la propuesta misma. ¿Hay una moción? · Mr. Ortiz: Propongo que el consejo apruebe la propuesta, con una enmienda: será una prueba de seis meses. · Ms. Patel: ¿Hay quien la secunde? Secundada. ¿A favor? El recuento es cuatro a favor y uno en contra. La moción se aprueba. · Tom: ¡Lo logramos! Quiero decir, deseo expresar mi satisfacción. · Ms. Grant: El registro es una herramienta, Tom, no un castigo. Úsalo cuando ayude.",
+		"fact": "En Estados Unidos, muchas reuniones de consejos de bibliotecas, escuelas y ciudades son públicas: cualquier vecino puede asistir y, casi siempre, hablar unos minutos.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The meeting will commence at",
+						"options": [
+							"six o'clock",
+							"half past six"
+						],
+						"after": ".",
+						"answer": "half past six"
+					},
+					{
+						"before": "Each speaker has",
+						"options": [
+							"three minutes",
+							"five minutes"
+						],
+						"after": ".",
+						"answer": "three minutes"
+					},
+					{
+						"before": "Mr. Hale says that Sunday staff",
+						"options": [
+							"is not needed",
+							"costs money"
+						],
+						"after": ".",
+						"answer": "costs money"
+					},
+					{
+						"before": "Ana suggests a short trial because it would show",
+						"options": [
+							"the real cost",
+							"the best books"
+						],
+						"after": ".",
+						"answer": "the real cost"
+					},
+					{
+						"before": "The amendment changes the proposal into",
+						"options": [
+							"a one-day test",
+							"a six-month trial"
+						],
+						"after": ".",
+						"answer": "a six-month trial"
+					},
+					{
+						"before": "In the end, the motion",
+						"options": [
+							"passes",
+							"fails"
+						],
+						"after": ".",
+						"answer": "passes"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The library has a garden on its",
+						"after": ".",
+						"answer": "roof"
+					},
+					{
+						"before": "Omar would like to",
+						"after": "whether the public may speak.",
+						"answer": "inquire"
+					},
+					{
+						"before": "Tom has to write his name on the",
+						"after": "before he speaks.",
+						"answer": "list"
+					},
+					{
+						"before": "Ms. Patel says that the board has a",
+						"after": ".",
+						"answer": "quorum"
+					},
+					{
+						"before": "Tom says he wishes to express his",
+						"after": ".",
+						"answer": "satisfaction"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Formal or informal?",
+			"subheading": "El registro: la misma idea, dicha con otras palabras según quién vaya a leerla",
+			"blocks": [
+				{
+					"kind": "pairs",
+					"title": "Informal → formal",
+					"note": "A la izquierda, lo que le dirías a un amigo. A la derecha, lo que escribirías a un banco, una escuela o una autoridad.",
+					"rows": [
+						{
+							"a": "I want to **buy** two tickets.",
+							"b": "I would like to **purchase** two tickets."
+						},
+						{
+							"a": "Can I **ask** about the hours?",
+							"b": "I would like to **inquire** about the hours."
+						},
+						{
+							"a": "Can you **help** me?",
+							"b": "Could you **assist** me?"
+						},
+						{
+							"a": "The show **starts** at eight.",
+							"b": "The show will **commence** at eight."
+						},
+						{
+							"a": "I'm writing **about** my order.",
+							"b": "I am writing **regarding** my order."
+						},
+						{
+							"a": "We need **more** chairs.",
+							"b": "We require **additional** chairs."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Not only the words",
+					"head": [
+						{
+							"text": "en un mensaje"
+						},
+						{
+							"text": "informal"
+						},
+						{
+							"text": "formal"
+						}
+					],
+					"rows": [
+						[
+							"formas cortas",
+							"I can't come. I'd like a copy.",
+							"I **cannot** come. I **would** like a copy."
+						],
+						[
+							"saludo",
+							"Hey Sam, / Hi!",
+							"**Dear Ms. Lee,** / **Dear Sir or Madam,**"
+						],
+						[
+							"despedida",
+							"Take care! / Talk soon!",
+							"**Sincerely,** / **Respectfully,**"
+						],
+						[
+							"conectores",
+							"but, so, also",
+							"**however**, **therefore**, **moreover**"
+						]
+					],
+					"note": "Cada versión tiene su propio mundo: no mezcles *Dear Sir or Madam* con *gonna*."
+				},
+				{
+					"kind": "slots",
+					"title": "Three polite frames",
+					"head": [
+						"frame",
+						"verbo",
+						"el resto"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "I would like to"
+								},
+								{
+									"de": "inquire"
+								},
+								{
+									"de": "about the hours."
+								}
+							],
+							"en": "Quisiera consultar sobre el horario."
+						},
+						{
+							"cells": [
+								{
+									"de": "Could you please"
+								},
+								{
+									"de": "assist"
+								},
+								{
+									"de": "me with the form?"
+								}
+							],
+							"en": "¿Podría ayudarme con el formulario?"
+						},
+						{
+							"cells": [
+								{
+									"de": "I would be grateful if you could"
+								},
+								{
+									"de": "notify"
+								},
+								{
+									"de": "me in advance."
+								}
+							],
+							"en": "Le agradecería que me avisara con anticipación."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Estimado señor» no es «Estimated sir»",
+					"text": "En español dices «Estimado Sr. Lee» y firmas «Atentamente». En inglés es **Dear Mr. Lee** y **Sincerely**. *Estimated* significa «calculado»: *an estimated cost* es «un costo calculado». Y en inglés no existe *usted*: el respeto está en las palabras (**would**, **could**, **please**), no en el pronombre."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma que encaja con quien va a leer.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "(formal letter to a company) We would like to",
+						"options": [
+							"buy",
+							"grab",
+							"purchase"
+						],
+						"after": "two new desks.",
+						"answer": "purchase"
+					},
+					{
+						"before": "(text to a friend) Can you",
+						"options": [
+							"help",
+							"assist",
+							"aid"
+						],
+						"after": "me with the bags?",
+						"answer": "help"
+					},
+					{
+						"before": "(notice) The film will",
+						"options": [
+							"kick off",
+							"commence",
+							"get going"
+						],
+						"after": "at eight.",
+						"answer": "commence"
+					},
+					{
+						"before": "(letter to a school) I",
+						"options": [
+							"can't",
+							"ain't",
+							"cannot"
+						],
+						"after": "attend the meeting on Friday.",
+						"answer": "cannot"
+					},
+					{
+						"before": "(letter to someone whose name you do not know) Dear",
+						"options": [
+							"Sir or Madam,",
+							"Buddy,",
+							"Estimated,"
+						],
+						"after": "",
+						"answer": "Sir or Madam,"
+					},
+					{
+						"before": "(end of a formal letter)",
+						"options": [
+							"Take care,",
+							"Sincerely,",
+							"Cheers,"
+						],
+						"after": "Ana Morales",
+						"answer": "Sincerely,"
+					}
+				]
+			},
+			"fact": "En una carta formal estadounidense la fecha empieza por el mes: *October 3, 2026*, no *3 October*. Y se termina con *Sincerely*; *Yours faithfully* es más británico."
+		},
+		{
+			"heading": "I see your point, but …",
+			"subheading": "Estar de acuerdo, conceder un punto y responder a una objeción",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Agree, concede, answer",
+					"head": [
+						{
+							"text": "función"
+						},
+						{
+							"text": "frases"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"estar de acuerdo",
+							"I agree. · I couldn't agree more.",
+							"I **couldn't agree more**; the library needs Sundays."
+						],
+						[
+							"conceder un punto",
+							"Admittedly, … · It is true that … · I see your point, but …",
+							"**Admittedly**, Sunday staff costs money."
+						],
+						[
+							"responder",
+							"As for …, … · That may be so, but … · Even so, …",
+							"**As for** the cost, a trial would show the real number."
+						],
+						[
+							"no estar de acuerdo",
+							"I'm afraid I disagree. · I see it differently.",
+							"**I'm afraid I disagree**: the city can afford it."
+						]
+					],
+					"note": "Primero reconoces lo cierto del otro; después defiendes lo tuyo."
+				},
+				{
+					"kind": "slots",
+					"title": "The shape of an answer",
+					"head": [
+						"concedes",
+						"enlace",
+						"tu punto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It is true that the cost matters,"
+								},
+								{
+									"de": "but"
+								},
+								{
+									"de": "a trial would show the real number."
+								}
+							],
+							"en": "Es cierto que el costo importa, pero una prueba mostraría el número real."
+						},
+						{
+							"cells": [
+								{
+									"de": "I see your point;"
+								},
+								{
+									"de": "however,"
+								},
+								{
+									"de": "Sunday is the only free day for many."
+								}
+							],
+							"en": "Entiendo tu punto; sin embargo, el domingo es el único día libre de muchos."
+						},
+						{
+							"cells": [
+								{
+									"de": "Admittedly, the room is small;"
+								},
+								{
+									"de": "even so,"
+								},
+								{
+									"de": "it is full every Saturday."
+								}
+							],
+							"en": "Es cierto que la sala es pequeña; aun así, se llena todos los sábados."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Stronger and weaker answers",
+					"rows": [
+						{
+							"a": "No, you are wrong. The cost is not a problem.",
+							"b": "Suena cortante: el otro deja de escucharte."
+						},
+						{
+							"a": "**I see your point, but** the cost is smaller than it looks.",
+							"b": "Reconoces algo y después respondes: convence más."
+						},
+						{
+							"a": "Yes, but nobody comes.",
+							"b": "Suena a excusa, sin datos."
+						},
+						{
+							"a": "**That may be so, but** the numbers say the opposite.",
+							"b": "Respondes con un dato, con calma."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«I am agree» no existe",
+					"text": "En español dices «estoy de acuerdo» y *estar* hace de verbo. En inglés *agree* ya es el verbo: **I agree**, **I don't agree**, **I completely agree**. Nunca *I am agree*. Y para responder con respeto usa **I see your point, but …**, no el seco *No, but …*"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Admittedly, the room is small;",
+						"options": [
+							"so",
+							"because",
+							"however,"
+						],
+						"after": "it is free.",
+						"answer": "however,"
+					},
+					{
+						"before": "I",
+						"options": [
+							"am agree",
+							"agree",
+							"agree to"
+						],
+						"after": "with you completely.",
+						"answer": "agree"
+					},
+					{
+						"before": "I see your point,",
+						"options": [
+							"but",
+							"and",
+							"because"
+						],
+						"after": "I think the cost is lower.",
+						"answer": "but"
+					},
+					{
+						"before": "",
+						"options": [
+							"As for",
+							"As if",
+							"In case"
+						],
+						"after": "the cost, a trial would show the real number.",
+						"answer": "As for"
+					},
+					{
+						"before": "That may be true; even so, many people",
+						"options": [
+							"not can",
+							"cannot",
+							"can to"
+						],
+						"after": "come on weekdays.",
+						"answer": "cannot"
+					},
+					{
+						"before": "I couldn't",
+						"options": [
+							"accept",
+							"think",
+							"agree"
+						],
+						"after": "more.",
+						"answer": "agree"
+					}
+				]
+			},
+			"fact": "*I couldn't agree more* significa «estoy totalmente de acuerdo»: a pesar del *couldn't*, es una frase muy positiva."
+		}
+	],
+	"document": {
+		"photo": "b2en42_debate_doc",
+		"caption": "An agenda for a library board meeting",
+		"intro": "La agenda de la reunión de esta noche: qué se trata, en qué orden y a qué hora. La sala, las personas y las horas son inventadas, pero así se ve el papel que se reparte en una reunión pública.",
+		"fact": "Una agenda se publica antes de la reunión para que los vecinos sepan de qué se hablará y cuándo pueden pedir la palabra.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the agenda",
+				"instruction": "Lee la agenda y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The meeting is on",
+						"after": ".",
+						"answer": "Thursday"
+					},
+					{
+						"before": "It will commence at",
+						"after": "p.m.",
+						"answer": "6:30"
+					},
+					{
+						"before": "It takes place in the",
+						"after": "Room.",
+						"answer": "Community"
+					},
+					{
+						"before": "Each speaker has",
+						"after": "minutes.",
+						"answer": "three"
+					},
+					{
+						"before": "The meeting ends at",
+						"after": "p.m.",
+						"answer": "8:00"
+					}
+				]
+			},
+			{
+				"title": "What does the agenda say?",
+				"instruction": "Rodea lo que dice la agenda.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Public comment comes",
+						"options": [
+							"before",
+							"after"
+						],
+						"after": "the vote on Sundays.",
+						"answer": "before"
+					},
+					{
+						"before": "The proposal would open the library from 1:00 to",
+						"options": [
+							"4:00",
+							"6:00",
+							"5:00"
+						],
+						"after": "p.m.",
+						"answer": "5:00"
+					},
+					{
+						"before": "The Sunday trial would last",
+						"options": [
+							"one year",
+							"six months",
+							"six weeks"
+						],
+						"after": ".",
+						"answer": "six months"
+					},
+					{
+						"before": "A quorum is",
+						"options": [
+							"three members",
+							"two members",
+							"four members"
+						],
+						"after": ".",
+						"answer": "three members"
+					},
+					{
+						"before": "The budget report comes",
+						"options": [
+							"after the vote on Sundays",
+							"before public comment",
+							"at the very start"
+						],
+						"after": ".",
+						"answer": "after the vote on Sundays"
+					},
+					{
+						"before": "Speakers must",
+						"options": [
+							"pay a fee",
+							"sign in at the desk",
+							"send an email"
+						],
+						"after": ".",
+						"answer": "sign in at the desk"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que encaja con la situación. En una carta, un aviso o un correo a una autoridad, la más formal; en un chat, la más sencilla.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "(notice on a door) Doors will",
+					"options": [
+						"open",
+						"start up",
+						"commence"
+					],
+					"after": "at nine.",
+					"answer": "commence"
+				},
+				{
+					"before": "(text to a sister) I'll",
+					"options": [
+						"purchase",
+						"buy",
+						"obtain"
+					],
+					"after": "the milk.",
+					"answer": "buy"
+				},
+				{
+					"before": "(letter to a bank) I am writing",
+					"options": [
+						"about",
+						"on",
+						"regarding"
+					],
+					"after": "my account.",
+					"answer": "regarding"
+				},
+				{
+					"before": "(email to a professor) Could you",
+					"options": [
+						"assist",
+						"help",
+						"give a hand to"
+					],
+					"after": "me with the form?",
+					"answer": "assist"
+				},
+				{
+					"before": "(chat) We",
+					"options": [
+						"require",
+						"need",
+						"must obtain"
+					],
+					"after": "more chairs.",
+					"answer": "need"
+				},
+				{
+					"before": "(formal notice) Please",
+					"options": [
+						"notify",
+						"tell",
+						"let know"
+					],
+					"after": "the office in advance.",
+					"answer": "notify"
+				},
+				{
+					"before": "(letter) We would like to ask for",
+					"options": [
+						"more",
+						"extra",
+						"additional"
+					],
+					"after": "information.",
+					"answer": "additional"
+				},
+				{
+					"before": "(letter) I",
+					"options": [
+						"cannot",
+						"can't",
+						"won't can"
+					],
+					"after": "attend the meeting.",
+					"answer": "cannot"
+				}
+			]
+		},
+		{
+			"title": "Say it more formally",
+			"instruction": "Une cada frase informal con su versión formal.",
+			"kind": "match",
+			"left": [
+				"Can you help me?",
+				"I want to buy a ticket.",
+				"I'm writing about my bill.",
+				"The class starts at nine.",
+				"We need more time.",
+				"Let us know early."
+			],
+			"right": [
+				"Please notify us in advance.",
+				"The class will commence at nine.",
+				"We require additional time.",
+				"Could you assist me?",
+				"I am writing regarding my bill.",
+				"I would like to purchase a ticket."
+			],
+			"answers": [
+				3,
+				5,
+				4,
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"title": "Formal or informal?",
+			"instruction": "Escribe cada palabra o frase en su columna.",
+			"kind": "sort",
+			"columns": [
+				"formal",
+				"informal"
+			],
+			"words": [
+				"gonna",
+				"purchase",
+				"Dear Sir or Madam,",
+				"lol",
+				"Hey!",
+				"inquire",
+				"Sincerely,",
+				"Take care!"
+			],
+			"answers": [
+				1,
+				0,
+				0,
+				1,
+				1,
+				0,
+				0,
+				1
+			]
+		},
+		{
+			"title": "A formal email",
+			"instruction": "Escribe la palabra que falta para completar el correo.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Dear Ms. Patel, I am writing",
+					"after": "the Sunday trial.",
+					"answer": "regarding"
+				},
+				{
+					"before": "I would like to",
+					"after": "whether the board has the numbers.",
+					"answer": "inquire"
+				},
+				{
+					"before": "Could you",
+					"after": "me with a copy of the report?",
+					"answer": "assist"
+				},
+				{
+					"before": "We would be grateful if you could",
+					"after": "us of the date.",
+					"answer": "notify"
+				},
+				{
+					"before": "The group would also like to",
+					"after": "a room for the next meeting.",
+					"answer": "obtain"
+				},
+				{
+					"before": "We believe that the room is not",
+					"after": "for forty people.",
+					"answer": "sufficient"
+				},
+				{
+					"before": "I would be glad to",
+					"after": "the next meeting.",
+					"answer": "attend"
+				},
+				{
+					"before": "",
+					"after": "Ana Morales",
+					"answer": "Sincerely,"
+				}
+			]
+		},
+		{
+			"title": "A debate at the library",
+			"instruction": "Escucha la grabación: es otro debate, sobre los sopladores de hojas a gasolina, con otras personas (no es la reunión de la clase). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The town may ban gas-powered leaf ___.",
+					"answer": "blowers"
+				},
+				{
+					"prompt": "Raj says the ___ is the main problem.",
+					"answer": "noise"
+				},
+				{
+					"prompt": "Carla has three ___.",
+					"answer": "employees"
+				},
+				{
+					"prompt": "She says a ban would hurt small ___.",
+					"answer": "businesses"
+				},
+				{
+					"prompt": "Raj accepts a ban in the ___ months.",
+					"answer": "summer"
+				},
+				{
+					"prompt": "The vote is forty-one for and thirty-___ against.",
+					"answer": "eight"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Agree, concede, answer",
+			"instruction": "Rodea la frase que hace su trabajo.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "(you completely agree) I",
+					"options": [
+						"am agree",
+						"couldn't agree",
+						"agree me"
+					],
+					"after": "more.",
+					"answer": "couldn't agree"
+				},
+				{
+					"before": "(you accept a point and then reply)",
+					"options": [
+						"No, but",
+						"You are wrong, so",
+						"I see your point, but"
+					],
+					"after": "the numbers are different.",
+					"answer": "I see your point, but"
+				},
+				{
+					"before": "(you answer the question about money)",
+					"options": [
+						"As if",
+						"As long",
+						"As for"
+					],
+					"after": "the cost, a trial is small.",
+					"answer": "As for"
+				},
+				{
+					"before": "Admittedly, it is expensive;",
+					"options": [
+						"so",
+						"even so,",
+						"because"
+					],
+					"after": "it is worth it.",
+					"answer": "even so,"
+				},
+				{
+					"before": "(you politely disagree) I'm",
+					"options": [
+						"afraid I disagree",
+						"not agree",
+						"agree not"
+					],
+					"after": ".",
+					"answer": "afraid I disagree"
+				},
+				{
+					"before": "It is true that the room is small,",
+					"options": [
+						"but",
+						"therefore",
+						"so that"
+					],
+					"after": "it is always full.",
+					"answer": "but"
+				},
+				{
+					"before": "That may be",
+					"options": [
+						"true, so",
+						"that, and",
+						"so, but"
+					],
+					"after": "many people cannot come on weekdays.",
+					"answer": "so, but"
+				},
+				{
+					"before": "(you speak at a meeting) I would like to",
+					"options": [
+						"say a thing",
+						"speak regarding",
+						"talk about this"
+					],
+					"after": "the proposal.",
+					"answer": "speak regarding"
+				}
+			]
+		},
+		{
+			"title": "Make it formal",
+			"instruction": "Escribe la palabra formal que falta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "I want to buy a ticket. → I would like to ___ a ticket.",
+					"answer": "purchase"
+				},
+				{
+					"prompt": "Can I ask about the hours? → I would like to ___ about the hours.",
+					"answer": "inquire"
+				},
+				{
+					"prompt": "Can you help me? → Could you ___ me?",
+					"answer": "assist"
+				},
+				{
+					"prompt": "The show starts at eight. → The show will ___ at eight.",
+					"answer": "commence"
+				},
+				{
+					"prompt": "We need more chairs. → We require ___ chairs.",
+					"answer": "additional"
+				},
+				{
+					"prompt": "I'm writing about my order. → I am writing ___ my order.",
+					"answer": "regarding"
+				},
+				{
+					"prompt": "Tell us early. → Please ___ us in advance.",
+					"answer": "notify"
+				},
+				{
+					"prompt": "I can't come. → I ___ come.",
+					"answer": "cannot"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Agreeing and objecting · estar de acuerdo y objetar",
+				"items": [
+					{
+						"de": "acknowledge",
+						"en": "reconocer",
+						"eg": "I *acknowledge* that the room is small."
+					},
+					{
+						"de": "refute",
+						"en": "refutar",
+						"eg": "Nobody can *refute* the numbers."
+					},
+					{
+						"de": "endorse",
+						"en": "respaldar",
+						"eg": "The mayor *endorsed* the plan."
+					},
+					{
+						"de": "reconsider",
+						"en": "reconsiderar",
+						"eg": "Please *reconsider* your decision."
+					},
+					{
+						"de": "withdraw",
+						"en": "retirar",
+						"eg": "He *withdrew* his proposal."
+					},
+					{
+						"de": "take issue",
+						"en": "estar en desacuerdo",
+						"eg": "I *take issue* with the date."
+					}
+				]
+			},
+			{
+				"title": "People at a meeting · personas en una reunión",
+				"items": [
+					{
+						"de": "attendee",
+						"en": "asistente",
+						"eg": "Every *attendee* signs the list."
+					},
+					{
+						"de": "moderator",
+						"en": "moderador",
+						"eg": "The *moderator* keeps time."
+					},
+					{
+						"de": "opponent",
+						"en": "opositor",
+						"eg": "Her *opponent* spoke first."
+					},
+					{
+						"de": "advocate",
+						"en": "defensor",
+						"eg": "He is an *advocate* for libraries."
+					},
+					{
+						"de": "bystander",
+						"en": "espectador",
+						"eg": "A *bystander* asked a question."
+					},
+					{
+						"de": "outsider",
+						"en": "persona de fuera",
+						"eg": "As an *outsider*, I see it differently."
+					}
+				]
+			},
+			{
+				"title": "Polite and formal · cortés y formal",
+				"items": [
+					{
+						"de": "courteous",
+						"en": "cortés",
+						"eg": "The chairperson was *courteous* to everyone."
+					},
+					{
+						"de": "appropriate",
+						"en": "apropiado",
+						"eg": "Is this word *appropriate* for a letter?"
+					},
+					{
+						"de": "timely",
+						"en": "oportuno",
+						"eg": "Thank you for your *timely* reply."
+					},
+					{
+						"de": "obliged",
+						"en": "agradecido, en deuda",
+						"eg": "I would be much *obliged* if you could help."
+					},
+					{
+						"de": "beforehand",
+						"en": "de antemano",
+						"eg": "Please read the agenda *beforehand*."
+					},
+					{
+						"de": "on behalf of",
+						"en": "en nombre de",
+						"eg": "I speak *on behalf of* the students."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: acknowledge · endorse · moderator · opponent · courteous · beforehand.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The",
+					"after": "gave each speaker three minutes.",
+					"answer": "moderator"
+				},
+				{
+					"before": "Please send me the plan",
+					"after": ", so that I can read it.",
+					"answer": "beforehand"
+				},
+				{
+					"before": "Even her",
+					"after": "said that she spoke well.",
+					"answer": "opponent"
+				},
+				{
+					"before": "I",
+					"after": "that the cost is a real concern.",
+					"answer": "acknowledge"
+				},
+				{
+					"before": "Many neighbors",
+					"after": "the plan.",
+					"answer": "endorse"
+				},
+				{
+					"before": "Be polite and",
+					"after": "even when you disagree.",
+					"answer": "courteous"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 8: cleft, inversión, verbos de reporte, matices, whom, ortografía y cantidades.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Lo que necesito es un descanso» → ___ I need is a break.",
+					"answer": "What"
+				},
+				{
+					"prompt": "Never ___ I seen such a long bridge. (have / did)",
+					"answer": "have"
+				},
+				{
+					"prompt": "«La acusaron de mentir» → They ___ her of lying.",
+					"answer": "accused"
+				},
+				{
+					"prompt": "Most people ___ to read only the headline. (suelen)",
+					"answer": "tend"
+				},
+				{
+					"prompt": "The woman ___ I spoke to was kind. (a quien)",
+					"answer": "whom"
+				},
+				{
+					"prompt": "In the United States we write ___ and center. (color / colour)",
+					"answer": "color"
+				},
+				{
+					"prompt": "___ of the twelve jurors has one vote. (cada uno)",
+					"answer": "Each"
+				},
+				{
+					"prompt": "We need more ___ before we decide. (pruebas)",
+					"answer": "evidence"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A formal email",
+			"intro": "Lee el correo que escribe Omar a la presidenta del consejo, con registro formal y un punto concedido. Luego escribe cinco líneas de un correo tuyo a una autoridad (real o inventada): saludo, motivo, concesión, petición y cierre.",
+			"model": {
+				"by": "Omar, to the chairperson",
+				"de": "Dear Ms. Patel,\nI am writing regarding the library's Sunday hours.\nAdmittedly, the trial costs money; however, many students have no quiet place to study.\nI would be grateful if you could publish the number of visitors every month.\nSincerely, Omar",
+				"en": "Estimada Ms. Patel: Le escribo con respecto al horario de los domingos de la biblioteca. Es cierto que la prueba cuesta dinero; sin embargo, muchos estudiantes no tienen un lugar tranquilo para estudiar. Le agradecería que publicara cada mes el número de visitantes. Atentamente, Omar"
+			},
+			"task": {
+				"title": "Your email",
+				"instruction": "Cinco líneas de un correo formal.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Dear",
+						"after": ","
+					},
+					{
+						"before": "I am writing regarding",
+						"after": ""
+					},
+					{
+						"before": "Admittedly,",
+						"after": ""
+					},
+					{
+						"before": "I would be grateful if you could",
+						"after": ""
+					},
+					{
+						"before": "Sincerely,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Dear Mr. Hale, I am writing regarding the bus schedule. Admittedly, the route is expensive; however, many workers need a late bus. I would be grateful if you could consider a trial. Sincerely, Ana"
+			},
+			"checklist": [
+				"empieza con *Dear* y un título, y termina con *Sincerely*",
+				"no hay contracciones ni palabras de chat: *cannot*, *would*, *regarding*",
+				"concedes un punto (*Admittedly, …*) y lo contestas (*however*, *even so*)"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo escribir a una autoridad con un registro formal: purchase, inquire, assist, regarding",
+		"Puedo distinguir un mensaje formal de uno informal por sus palabras, saludo y despedida",
+		"Puedo estar de acuerdo, conceder un punto y responder a una objeción con respeto",
+		"Puedo seguir una agenda y entender cómo funciona una reunión pública"
+	]
+}

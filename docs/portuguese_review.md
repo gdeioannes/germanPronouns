@@ -32,3 +32,67 @@ One line each: `file · key · problem`.
 - part-01.json · "Kept. Swipe it away when you are ready." / "Released." · « Guardada… » / « Solta. »: the noun is « carta », feminine, not the learner.
 - all parts · « baralho » for « deck » (Spanish « mazo ») and « carta » for « card »: Brazilian card-game terms; no other term seemed better.
 - part-05.json · "Wait for Next…" · « Próximo » in quotes as the button name; matches part-01 « Próximo ».
+- b2_2/app/en_b2_2_register · sentences[10] · SOURCE: the Spanish says « escribo por mi cuenta » (probably « about my account »); I wrote « escrevo a respeito da minha conta ». Check against the English.
+- b2_2/app/en_b2_2_emphasis · one value · SOURCE: a Spanish text contains the English word « Also: » (slip); written « Também: ».
+- b2_2/app/en_b2_2_law · tip text on « trial » · SOURCE: a Spanish remark about « un trial » makes no sense; dropped. False friends redone for Portuguese: « sentença » is not sentence (use « pena »), « demandar » ~ demand (to sue = « processar »), « evidência » -> « provas », « acusado » -> « réu ».
+- b2_2/app/en_b2_2_media · editorial/editor tips · the Spanish false-friend remark was rewritten for Portuguese (« editora » = publishing house, « o editorial » = opinion piece, « editor » = person).
+- b2_2/app/en_b2_2_relative_advanced · tips[3].examples[0..1], sentences[19] · who/whom: Portuguese has no such distinction, so the two examples became identical (« O homem que você conheceu ontem é meu tio. »). Check whether the key pair needs two different sentences.
+- b2_2/app/en_b2_2_hunt_lab · tweezers · Portuguese « pinça » is singular, so the plural remark was rewritten; respelling « sentrifiudj » for centrifuge.
+- b2_2/app/en_b2_2_dictation_debate · respellings · Spanish respellings replaced with Brazilian ones (« iunânimus », « argiumént », « rilaiábol »).
+- b2_2/app/en_b2_2_emphasis · mistakes[1].why · Portuguese DOES double the negative (« não tenho nenhum »), so the Spanish remark became a contrast, not a warning.
+- b2_2/app/en_b2_2_speak_* · speakers keys · left unchanged (female/male codes).
+- b2_2/app/en_b2_2_read_* · « the city » as authority · « prefeitura » everywhere; « jail/prison » -> « cadeia » / « prisão »; « stateside » forms -> « estadunidense » only where the English says American.
+- b2_2/app/en_b2_2_noun_phrases · « coffee shop » row · written « loja de café »; gerund remarks use « gerúndio (-ing) » and compare with the Portuguese infinitive as subject.
+- b2_2/app/en_b2_2_us_uk · dates · Brazil uses DD/MM like the UK; added « (como no Brasil) ».
+- b2_2/app/en_b2_2_vocabulary · help.tips[1].text · the Spanish said « no tiene género » for a/an; Portuguese has o/a, so the text now says English has no « o »/« a » and a/an do not change with gender.
+- b2_2/app/en_b2_2_read_mono_lake · passageTranslation · build flag « looks Spanish » is a false positive: « Los Angeles ».
+- b2_1/app/en_b2_1_modals_likelihood · help.tips[0].trap · SOURCE: the Spanish leaves a half-English piece (« after to va el verbo base »); written fully in Portuguese.
+- b2_1/app/en_b2_1_cities, en_b2_1_read_chicago_river · help.tips[0].visual.axis.end / .now · SOURCE: both say « hoy » in the Spanish; kept as « hoje » in both.
+- b2_1/app/en_b2_1_dictation_money · « boleto », « casero » · SOURCE: Mexican usage in the Spanish; translated as « passagem » and « locador/proprietário ».
+- b2_1/app/en_b2_1_dictation_money · pronunciation respellings · the Spanish-orthography respellings (« det », « risít », « alérdyic », « sícsti ») were redone for a Brazilian reader (« dét », « rissít », « alérdjic », « síksti »). Please check.
+- b2_1/app/en_b2_1_vocabulary · « tejer » · translated « tricotar »; the English word may mean « weave » (tecer). Check the pair.
+- b2_1/app/en_b2_1_vocabulary · « aburrido » · translated « entediado »; check whether the English word is « bored » or « boring ».
+- b2_1/app/en_b2_1_vocabulary, en_b2_1_read_wiper · « tranvía » → « bonde », « aguanieve » → « chuva com neve » (no single Brazilian word; the driver is « motorista », not « motorneiro »).
+- b2_1/app/en_b2_1_vocabulary · « camioneta (furgoneta en España) » · the Spain remark was dropped; Portuguese « van, caminhonete ».
+- b2_1/app/en_b2_1_money · « no me alcanza » trap · rewritten for Portuguese (« não tenho condições » → error « I don't have conditions »).
+- b2_1/app/en_b2_1_perfect_forms · help.hook · the Spanish claims the compound infinitive is rare; in Portuguese « ter + particípio » is common, so the hook was rewritten.
+- b2_1/app/en_b2_1_speak_stress · help.intro · « El español acentúa sílabas » replaced by « o português dá quase o mesmo peso a cada sílaba »; « acento » (stress) written « ênfase », « palabras débiles » « palavras fracas ». The phonetic respelling of the wrong reading (« ai wud jav ») became « ai wúd háv ».
+- b2_1/app/en_b2_1_idioms · Spanish idiom equivalents · replaced by Portuguese ones (« em cima do muro », « moleza », « custar os olhos da cara », « a gota d'água », « abrir o bico », « em apuros »); « de pascuas a ramos » → « muito raramente ».
+- b2_1/app/en_b2_1_passive_reporting · « nueve vidas » · kept as the English sentence says nine; Brazilians say « sete vidas ».
+- b2_1/app/en_b2_1_past_perfect_continuous, read_hetty_green · « – » / « – » · the dialogue dash in sentences[17] was dropped (no long dashes); the year range « 1834–1916 » is kept as in the source.
+- b2_1/app/en_b2_1_write_complaint · writing.priorityErrors[3] · « fecha en orden español (3 March) » → « ordem brasileira » (same day-month order in Brazil).
+- b2_1/app/en_b2_1_text_turning_point · « casero »/« préstamo » · « empréstimo »; « renunciar » → « pedir demissão ».
+- b2_1/app (all) · all-English « … » explanation lines (e.g. « «in St. Joseph, Missouri». ») were left unchanged with « » as in the source; mixed lines use “ ”.
+- b2_1/book/fortune · grammar[0].blocks[3] and [4] · Spanish "prestar/pedir prestado se mezclan" rewritten for Portuguese ("emprestar" serves both sides); "interests" remark now contrasts with the Portuguese plural "juros"; the "tres «deber»" (owe/own/must) became "três verbos parecidos" (the Spanish pun does not hold in Portuguese).
+- b2_1/book/fortune · grammar[1].blocks[2].rows[1] · SOURCE: Spanish "Le escribo por mi cuenta" (probably "about my account"); written "a respeito da minha conta" (same as b2_2 register).
+- b2_1/book/fortune · grammar[1].blocks[0].rows[3][2] · formal letter line uses "o senhor" ("Eu agradeceria se o senhor me reembolsasse…") to stay formal; check against the English "I would appreciate it if you could…".
+- b2_1/book/whatif · grammar[1].fact · Spanish "aunque sirve para los dois casos" rewritten: Portuguese "mesmo que" also serves both, so the point is kept (in English you must choose).
+- b2_1/book/river · grammar[0].blocks[3] · Spanish subjuntivo remark kept for Portuguese ("já era hora de que fôssemos"); grammar[1].blocks[2] "costó un ojo de la cara" → Portuguese "custou os olhos da cara", and the wrong English calque is now *cost the eyes of the face* (an English phrase changed to fit the Portuguese idiom). Idioms: pan comido → moleza, gota que colma el vaso → a gota d'água, soltar un secreto → abrir o bico, indeciso → em cima do muro.
+- b2_1/book/river · reading.en · Spanish « boleto » (boat ticket, Mexican) → « passagem ».
+- b2_1/book/underground · grammar[0].blocks[3] · Spanish "«se dice»… en inglés no hay «se»" → "Dizem que ele é rico… em inglês não há «dizem»"; grammar[1].blocks[1].title "Spanish → English" → "Português → English".
+- b2_1/book/underground · document.* · Spanish « boleto » (tour ticket) → « ingresso ».
+- b2_1/book/workshop · grammar[0].blocks[0] · column "en español" → "em português", examples rewritten with "havia/vinha"; grammar[0].blocks[3] · the Spanish trap "I was working there since ten years" kept as a Portuguese trap (imperfeito + "havia dez anos").
+- b2_1/book/workshop · grammar[1].blocks[1] and [2] · "En español → en inglés" → "Em português → em inglês", and "tomar una decisión" lists redone; the Spanish remark "tampoco «haces» atención ni «haces» un riesgo" kept as is (odd in Spanish, also odd in Portuguese).
+- b2_1/book/workshop · « la señora Park » → « a Mrs. Park » (as in crossroads); « carpintero » → « carpinteiro » (workshop is furniture; « marceneiro » may fit better).
+- b2_1/book/pony · grammar[1].blocks[2] · "soportarlo es una sola palabra" kept as "suportá-lo"; false-friend remark still true.
+- b2_1/book/clinic · « curita » → « curativo adesivo », « seguro médico » → « plano de saúde », « deducible » → « franquia », « copago » → « coparticipação », « cita » → « consulta » (appointment) / « encontro » (date), « finca » → « fazenda ».
+- b2_1/book/clinic · more.write.model.en · the model letter to a doctor uses "Prezado Dr. Lindqvist" and « Obrigado » signed by Tom (male character).
+- b2_1/book/wiper · « aguanieve » → « chuva com neve », « tranvía » → « bonde », « conductor » → « motorista », « regalía » → « royalty »; « bono » (bond/bonus) → « título de renda fixa » in fortune, « bônus » in whatif.
+- b2_1/book/frost · « finca/granja » → « fazenda », « hambruna » → « fome em massa », « huerto » → « pomar » (several near-synonym rows; check against the picture words).
+- b2_1/book (all) · « Tapa el español » → « Cubra o português »; « Sin teléfono, lee las respuestas… en la clave » → « Sem celular… no gabarito » (kept the original wording idea; check « clave » = answer key).
+- b2_2/book (all) · app-mechanic notes (appQuizzes.*.note, "Escreva no aplicativo…", "Procure no desenho…") kept as in the Spanish source; the brief says book prose is paper-only, so these may need a paper rewording or dropping.
+- b2_2/book/bridge · grammar[0].blocks[3].text · Spanish "según yo/nunca yo había visto" remark rewritten for Portuguese ("nunca eu tinha visto" is acceptable in Portuguese, so the contrast is only the English rule).
+- b2_2/book/check · grammar[0].blocks[3].text · Spanish "según yo" remark rewritten as "segundo eu" (heard in Brazil, not standard); check the tone is right.
+- b2_2/book/debate · grammar[0].blocks[3] · "«Estimado señor» no es «Estimated sir»" became "«Prezado senhor» não é «Estimated sir»" (Brazilian letters open with Prezado, close with Atenciosamente); "no existe usted" became "não existe o senhor".
+- b2_2/book/debate · grammar[1].blocks[3] · "«I am agree» no existe": kept; Portuguese "estou de acordo" also uses estar, so the remark is true for Brazilians.
+- b2_2/book/jury · grammar[0].blocks[3].text · "cada uno de los miembros tienen" became "cada um dos jurados têm" (a common slip in Portuguese too); "un viaje de tres horas" remark stays true.
+- b2_2/book/gideon · practise[2].title · English title "Words that look like Spanish" changed to "Words that look like Portuguese" (the only all-English value edited); grammar[0].blocks[3].text "demandó a la empresa" became "demandou a empresa" (Portuguese has demandar).
+- b2_2/book/gideon, jury · "jury summons" glossed "convocação" (Brazil), "citación/intimação" avoided; "magistrado" kept for "justice".
+- b2_2/book/lake · grammar[0].blocks[3] · "«Espero su respuesta» no es «I wait for your answer»" became "«Aguardo sua resposta» não é …"; the trap holds in Portuguese. "fideicomiso público" -> "tutela pública" (app keeps "public trust").
+- b2_2/book/lake, moon, webster · numbers "6,392 pies", "2,800 pies" written with a Portuguese thousands point (6.392, 2.800) so a Brazilian does not read a decimal.
+- b2_2/book/webster · grammar[0].blocks[3].text · date remark: 4/7 is day-month in the UK and in Brazil; added "(como no Brasil)". Spanish-American glosses (departamento, banqueta, camión, fútbol, cilantro) replaced by apartamento, calçada, caminhão, futebol, coentro.
+- b2_2/book/seawall · grammar[0].blocks[3].text · SOURCE: the Spanish says "para dar una fuente no digas according to me"; it means "to give your opinion". Written "para dar a sua opinião".
+- b2_2/book/editorial · reading.intro, words · "pueblo minero" -> "cidade de mineração" (not "cidade mineira", which in Brazil points to Minas Gerais).
+- b2_2/book/moon · hoax -> "farsa" (as in the app); "penny paper" kept in English.
+- b2_2/book/bridge, check, debate, editorial, gideon, lab, lake, moon, seawall, wolves · reading.en · the Spanish "se puede decir que sí / ustedes" voseo-free; "city" as authority -> "prefeitura", "hostel" kept.
+- b2_2/book/lake · reading.en · build flag "looks Spanish" is a false positive (Sierra Nevada, Los Angeles, "lago Mono").

@@ -12,7 +12,7 @@ export const COURSE = 'en_cert_a1';
 export const LANG = 'pt';
 export const SOURCE = 'es';
 export const DIR = 'tool/portuguese';
-export const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2'];
+export const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2', 'b2_1', 'b2_2'];
 export const levelName = (id) => id.toUpperCase().replace('_', '.');
 export const readJson = (p) => JSON.parse(readFileSync(p, 'utf8'));
 export const plainArgs = () => process.argv.slice(2).filter((a) => !a.startsWith('--'));

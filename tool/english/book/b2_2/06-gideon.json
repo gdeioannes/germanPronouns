@@ -1,0 +1,1659 @@
+{
+	"id": "gideon",
+	"long": true,
+	"n": 6,
+	"title": "A letter in pencil",
+	"subtitle": "El vocabulario de la ley (juicio, jurado, veredicto, el derecho a) y los conectores formales (moreover, nevertheless, admittedly)",
+	"world": "Panama City, Florida",
+	"accent": "mustard",
+	"quiz": "en_b2_2_law",
+	"listenQuiz": "en_b2_2_listen_jury",
+	"speakQuiz": "en_b2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "The courtroom, a case, prison and rights",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_gideon",
+				"for": "The man who wrote to the Supreme Court in pencil",
+				"note": "El texto largo sobre el caso Gideon contra Wainwright, con preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_law",
+				"for": "Trial, jury, verdict, the right to",
+				"note": "Elige la palabra de la ley que encaja en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Moreover, nevertheless, admittedly",
+				"note": "Elige el conector que une bien las dos ideas."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_law",
+				"for": "The petition page",
+				"note": "Más frases de ley para leer una petición con cuidado."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_law",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica del vocabulario de la ley."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Exercise 7",
+				"note": "Más práctica de los conectores formales."
+			},
+			{
+				"quiz": "en_b2_2_listen_jury",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha a Dana y a Luis después de su primer día de servicio como jurado. No son de la clase de Ms. Grant. Es otra historia, con otros nombres."
+			},
+			{
+				"quiz": "en_b2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta un debate largo con conectores."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una sala de tribunal, de un caso y de una prisión. Cuidado con los falsos amigos: *sentence* no es «sentencia». Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The courtroom · la sala del tribunal",
+				"items": [
+					{
+						"de": "plaintiff",
+						"en": "demandante",
+						"image": "enb_plaintiff"
+					},
+					{
+						"de": "courtroom",
+						"en": "sala del tribunal",
+						"image": "enb_courtroom"
+					},
+					{
+						"de": "lawyer",
+						"en": "abogado",
+						"image": "enb_lawyer"
+					},
+					{
+						"de": "attorney",
+						"en": "abogado (más formal)",
+						"image": "enb_attorney"
+					},
+					{
+						"de": "court reporter",
+						"en": "taquígrafo del tribunal",
+						"image": "enb_court_reporter"
+					},
+					{
+						"de": "defendant",
+						"en": "acusado",
+						"image": "angeklagte"
+					},
+					{
+						"de": "prosecutor",
+						"en": "fiscal",
+						"image": "enb_prosecutor"
+					},
+					{
+						"de": "public defender",
+						"en": "defensor público",
+						"image": "enb_public_defender"
+					},
+					{
+						"de": "jury",
+						"en": "jurado",
+						"image": "enb_jury"
+					}
+				]
+			},
+			{
+				"title": "A case · un caso",
+				"items": [
+					{
+						"de": "trial",
+						"en": "juicio",
+						"image": "enb_trial"
+					},
+					{
+						"de": "burglary",
+						"en": "robo con allanamiento",
+						"image": "enb_burglary"
+					},
+					{
+						"de": "felony",
+						"en": "delito grave",
+						"image": "enb_felony"
+					},
+					{
+						"de": "alibi",
+						"en": "coartada",
+						"image": "enb_alibi"
+					},
+					{
+						"de": "verdict",
+						"en": "veredicto",
+						"image": "enb_verdict"
+					},
+					{
+						"de": "sentence",
+						"en": "condena",
+						"image": "enb_sentence"
+					},
+					{
+						"de": "bail",
+						"en": "fianza",
+						"image": "enb_bail"
+					},
+					{
+						"de": "statute",
+						"en": "ley, norma escrita",
+						"image": "enb_statute"
+					},
+					{
+						"de": "indictment",
+						"en": "acusación formal",
+						"image": "enb_indictment"
+					}
+				]
+			},
+			{
+				"title": "Prison and rights · cárcel y derechos",
+				"items": [
+					{
+						"de": "inmate",
+						"en": "preso, recluso",
+						"image": "enb_inmate"
+					},
+					{
+						"de": "penitentiary",
+						"en": "penitenciaría",
+						"image": "enb_penitentiary"
+					},
+					{
+						"de": "parole",
+						"en": "libertad condicional",
+						"image": "enb_parole"
+					},
+					{
+						"de": "custody",
+						"en": "custodia, detención",
+						"image": "enb_custody"
+					},
+					{
+						"de": "Constitution",
+						"en": "Constitución",
+						"image": "enb_constitution"
+					},
+					{
+						"de": "justice",
+						"en": "justicia; magistrado",
+						"image": "enb_justice"
+					},
+					{
+						"de": "liberty",
+						"en": "libertad",
+						"image": "enb_liberty"
+					},
+					{
+						"de": "counsel",
+						"en": "abogado, asesoría jurídica",
+						"image": "enb_counsel"
+					},
+					{
+						"de": "due process",
+						"en": "debido proceso",
+						"image": "enb_due_process"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The police arrested a man.",
+				"en": "La policía detuvo a un hombre."
+			},
+			{
+				"de": "He was charged with burglary.",
+				"en": "Lo acusaron de robo con allanamiento."
+			},
+			{
+				"de": "The jury found him guilty.",
+				"en": "El jurado lo declaró culpable."
+			},
+			{
+				"de": "The judge sentenced him to five years.",
+				"en": "El juez lo condenó a cinco años."
+			},
+			{
+				"de": "The jury acquitted her.",
+				"en": "El jurado la absolvió."
+			},
+			{
+				"de": "She sued the company for the damage.",
+				"en": "Demandó a la empresa por el daño."
+			},
+			{
+				"de": "The witness testified in court.",
+				"en": "El testigo declaró en el tribunal."
+			},
+			{
+				"de": "He could not hire a lawyer.",
+				"en": "No pudo contratar a un abogado."
+			},
+			{
+				"de": "He defended himself at the trial.",
+				"en": "Se defendió a sí mismo en el juicio."
+			},
+			{
+				"de": "He pleaded not guilty.",
+				"en": "Se declaró no culpable."
+			}
+		],
+		"more": "Also in the courtroom · también en la sala"
+	},
+	"opener": {
+		"photo": "b2en42_gideon_opener",
+		"caption": "The city hall of Panama City, Florida, on a sunny day.",
+		"questions": [
+			"What color is the sky?",
+			"Are there palm trees?",
+			"Is the parking lot full or empty?"
+		],
+		"fact": "Panama City está en el noroeste de Florida, cerca del golfo de México. En esta ciudad ocurrió el robo que llevó al caso Gideon contra Wainwright.",
+		"en": {
+			"caption": "El ayuntamiento de Panama City, Florida, en un día de sol.",
+			"questions": [
+				"¿De qué color es el cielo?",
+				"¿Hay palmeras?",
+				"¿El estacionamiento está lleno o vacío?"
+			]
+		},
+		"labels": [
+			{
+				"de": "sky",
+				"en": "cielo",
+				"x": 60,
+				"y": 14,
+				"image": "himmel"
+			},
+			{
+				"de": "canopy",
+				"en": "cubierta, marquesina",
+				"x": 42,
+				"y": 34
+			},
+			{
+				"de": "column",
+				"en": "columna",
+				"x": 53,
+				"y": 57
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 15,
+				"y": 47,
+				"image": "fenster"
+			},
+			{
+				"de": "sign",
+				"en": "letrero",
+				"x": 27,
+				"y": 72,
+				"image": "schild"
+			},
+			{
+				"de": "lawn",
+				"en": "césped",
+				"x": 58,
+				"y": 77,
+				"image": "bk_rasen"
+			},
+			{
+				"de": "parking lot",
+				"en": "estacionamiento",
+				"x": 45,
+				"y": 90
+			},
+			{
+				"de": "palm tree",
+				"en": "palmera",
+				"x": 86,
+				"y": 55,
+				"side": "left",
+				"image": "palme"
+			},
+			{
+				"de": "railing",
+				"en": "barandal",
+				"x": 90,
+				"y": 71,
+				"side": "left",
+				"image": "enb_railing"
+			}
+		]
+	},
+	"reading": {
+		"title": "Not a serious crime",
+		"intro": "Ms. Grant lleva a la clase a Panama City, Florida, donde empezó el caso Gideon contra Wainwright. Tom recibe una multa de estacionamiento y quiere defenderse como Gideon.",
+		"photos": [
+			{
+				"photo": "b2en42_gideon_read1",
+				"caption": "The Supreme Court of the United States in Washington, D.C."
+			},
+			{
+				"photo": "b2en42_gideon_read2",
+				"caption": "Balls and a cue on a pool table. The robbery was at a pool hall."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This is Panama City, Florida. In June 1961, someone broke into a pool hall here."
+			},
+			{
+				"who": "Tom",
+				"de": "And the police arrested the right man?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "They arrested Clarence Gideon, a poor man, and charged him with burglary."
+			},
+			{
+				"who": "Omar",
+				"de": "Did he have a lawyer?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "No. He asked the judge for one, because he had no money. The judge said no."
+			},
+			{
+				"who": "Ana",
+				"de": "Why?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "At that time, Florida paid for a lawyer only when the crime could be punished by death."
+			},
+			{
+				"who": "Tom",
+				"de": "So he defended himself?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Yes. But he had no legal training. The jury found him guilty, and he was sentenced to five years in prison."
+			},
+			{
+				"who": "Omar",
+				"de": "And then?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In prison he read law books. Then he wrote to the Supreme Court, in pencil. The Court receives thousands of petitions every year and hears very few."
+			},
+			{
+				"who": "Ana",
+				"de": "But it heard his."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In 1963 the justices decided, nine to zero, that a state must provide a lawyer to any poor person accused of a serious crime."
+			},
+			{
+				"who": "Tom",
+				"de": "Then I want a lawyer too! The city gave me a fine for parking here."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, a parking fine is not a serious crime. Admittedly, thirty dollars is a lot, but you have no right to a lawyer for that."
+			},
+			{
+				"who": "Tom",
+				"de": "Nevertheless, I will write a petition. In pencil."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Moreover, Gideon got a new trial. This time he had a lawyer, and the jury acquitted him after about an hour. A right on paper is not enough; it has to be real."
+			},
+			{
+				"who": "Omar",
+				"de": "And a fine is a fine."
+			},
+			{
+				"who": "Tom",
+				"de": "Fine. I will pay the fine."
+			}
+		],
+		"en": "Ms. Grant: Esto es Panama City, Florida. En junio de 1961, alguien entró a robar en un salón de billar de aquí. · Tom: ¿Y la policía detuvo al hombre correcto? · Ms. Grant: Detuvieron a Clarence Gideon, un hombre pobre, y lo acusaron de robo con allanamiento. · Omar: ¿Tenía abogado? · Ms. Grant: No. Le pidió uno al juez porque no tenía dinero. El juez dijo que no. · Ana: ¿Por qué? · Ms. Grant: En aquella época Florida pagaba un abogado solo cuando el delito podía castigarse con la muerte. · Tom: ¿O sea que se defendió solo? · Ms. Grant: Sí. Pero no tenía formación jurídica. El jurado lo declaró culpable y lo condenaron a cinco años de prisión. · Omar: ¿Y después? · Ms. Grant: En la cárcel leyó libros de derecho. Luego escribió al Tribunal Supremo, a lápiz. El Tribunal recibe miles de peticiones cada año y examina muy pocas. · Ana: Pero examinó la suya. · Ms. Grant: En 1963 los magistrados decidieron, por nueve votos a cero, que un estado debe dar un abogado a toda persona pobre acusada de un delito grave. · Tom: ¡Entonces yo también quiero un abogado! La ciudad me puso una multa por estacionarme aquí. · Ana: Tom, una multa de estacionamiento no es un delito grave. Es cierto que treinta dólares es mucho, pero no tienes derecho a un abogado por eso. · Tom: Aun así, voy a escribir una petición. A lápiz. · Ms. Grant: Además, Gideon obtuvo un nuevo juicio. Esta vez tuvo abogado y el jurado lo absolvió después de más o menos una hora. Un derecho en el papel no basta: tiene que ser real. · Omar: Y una multa es una multa. · Tom: Bueno. Pagaré la multa.",
+		"fact": "El 18 de marzo de 1963 el Tribunal Supremo decidió por unanimidad, nueve votos a cero, que un estado debe dar un abogado a toda persona pobre acusada de un delito grave.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "In June 1961, someone broke into a",
+						"options": [
+							"pool hall",
+							"bank",
+							"school"
+						],
+						"after": "in Panama City.",
+						"answer": "pool hall"
+					},
+					{
+						"before": "The judge said no to Gideon's request for a",
+						"options": [
+							"new trial",
+							"lawyer",
+							"pencil"
+						],
+						"after": ".",
+						"answer": "lawyer"
+					},
+					{
+						"before": "The jury found Gideon guilty, and he got",
+						"options": [
+							"five dollars",
+							"five days",
+							"five years"
+						],
+						"after": "in prison.",
+						"answer": "five years"
+					},
+					{
+						"before": "Gideon wrote to the Supreme Court in",
+						"options": [
+							"pencil",
+							"a typewriter",
+							"ink"
+						],
+						"after": ".",
+						"answer": "pencil"
+					},
+					{
+						"before": "The justices decided that a state must give a lawyer to a poor person accused of a",
+						"options": [
+							"parking fine",
+							"serious crime",
+							"small mistake"
+						],
+						"after": ".",
+						"answer": "serious crime"
+					},
+					{
+						"before": "At the second trial, the jury",
+						"options": [
+							"charged",
+							"sentenced",
+							"acquitted"
+						],
+						"after": "Gideon.",
+						"answer": "acquitted"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The police arrested Gideon and",
+						"after": "him with burglary.",
+						"answer": "charged"
+					},
+					{
+						"before": "In prison, Gideon read law",
+						"after": ".",
+						"answer": "books"
+					},
+					{
+						"before": "The justices voted nine to",
+						"after": ".",
+						"answer": "zero"
+					},
+					{
+						"before": "Tom got a fine for",
+						"after": "in the wrong place.",
+						"answer": "parking"
+					},
+					{
+						"before": "At the end, Tom says he will pay the",
+						"after": ".",
+						"answer": "fine"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Trial, jury, verdict, the right to",
+			"subheading": "Las palabras de un caso, en orden, y los falsos amigos del español",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "A case, step by step",
+					"head": [
+						{
+							"text": "paso"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"arrest",
+							"la policía detiene a alguien",
+							"The police **arrested** a man."
+						],
+						[
+							"charge",
+							"la fiscalía lo acusa de un delito",
+							"He was **charged with** burglary."
+						],
+						[
+							"trial",
+							"el juicio",
+							"The **trial** started in August."
+						],
+						[
+							"verdict",
+							"lo que decide el jurado",
+							"The **verdict** was guilty."
+						],
+						[
+							"sentence",
+							"la condena que da el juez",
+							"a five-year **sentence**"
+						],
+						[
+							"acquit",
+							"declarar no culpable",
+							"The jury **acquitted** him."
+						]
+					],
+					"note": "Cada palabra es un paso: no las mezcles. Si el jurado dice *not guilty*, no hay *sentence*."
+				},
+				{
+					"kind": "pairs",
+					"title": "False friends",
+					"rows": [
+						{
+							"a": "a sentence",
+							"b": "una condena (no «una sentencia»)"
+						},
+						{
+							"a": "to sue",
+							"b": "demandar (to demand = exigir)"
+						},
+						{
+							"a": "a fine",
+							"b": "una multa"
+						},
+						{
+							"a": "evidence",
+							"b": "pruebas, evidencia (sin -s)"
+						}
+					],
+					"note": "La resolución de un tribunal se llama *a ruling*; la condena del juez, *a sentence*."
+				},
+				{
+					"kind": "slots",
+					"title": "Small words that stay",
+					"head": [
+						"quién",
+						"verbo",
+						"palabra fija",
+						"el resto"
+					],
+					"hot": [
+						2
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "The police"
+								},
+								{
+									"de": "charged him"
+								},
+								{
+									"de": "with",
+									"hot": true
+								},
+								{
+									"de": "burglary."
+								}
+							],
+							"en": "La policía lo acusó de robo."
+						},
+						{
+							"cells": [
+								{
+									"de": "The jury"
+								},
+								{
+									"de": "found him guilty"
+								},
+								{
+									"de": "of",
+									"hot": true
+								},
+								{
+									"de": "burglary."
+								}
+							],
+							"en": "El jurado lo declaró culpable de robo."
+						},
+						{
+							"cells": [
+								{
+									"de": "The judge"
+								},
+								{
+									"de": "sentenced him"
+								},
+								{
+									"de": "to",
+									"hot": true
+								},
+								{
+									"de": "five years."
+								}
+							],
+							"en": "El juez lo condenó a cinco años."
+						},
+						{
+							"cells": [
+								{
+									"de": "Everyone"
+								},
+								{
+									"de": "has the right"
+								},
+								{
+									"de": "to",
+									"hot": true
+								},
+								{
+									"de": "a lawyer."
+								}
+							],
+							"en": "Todos tienen derecho a un abogado."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«He demanded the company»",
+					"text": "En español dices «demandó a la empresa». En inglés *to demand* es **exigir**: *She demanded an apology*. Para llevar a alguien ante un tribunal se dice *to sue*: *She sued the company*. Y *evidence* no se cuenta: *some evidence*, **nunca** *evidences*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "He was charged",
+						"options": [
+							"of",
+							"with",
+							"for"
+						],
+						"after": "burglary.",
+						"answer": "with"
+					},
+					{
+						"before": "The jury found her guilty",
+						"options": [
+							"with",
+							"to",
+							"of"
+						],
+						"after": "fraud.",
+						"answer": "of"
+					},
+					{
+						"before": "The judge sentenced him",
+						"options": [
+							"to",
+							"for",
+							"at"
+						],
+						"after": "three years in prison.",
+						"answer": "to"
+					},
+					{
+						"before": "Everyone has the right",
+						"options": [
+							"of",
+							"to",
+							"for"
+						],
+						"after": "a fair trial.",
+						"answer": "to"
+					},
+					{
+						"before": "The police found no",
+						"options": [
+							"evidences",
+							"an evidence",
+							"evidence"
+						],
+						"after": "at the scene.",
+						"answer": "evidence"
+					},
+					{
+						"before": "She wants to",
+						"options": [
+							"sue",
+							"demand",
+							"charge"
+						],
+						"after": "the airline for the lost bags.",
+						"answer": "sue"
+					}
+				]
+			},
+			"fact": "En Estados Unidos, *lawyer* es el término general y *attorney* suena un poco más formal. El fiscal de un distrito se llama *district attorney*."
+		},
+		{
+			"heading": "Moreover, nevertheless, admittedly",
+			"subheading": "Los conectores formales: sumar, contradecir, conceder, resumir y cambiar de tema",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Six formal connectors",
+					"head": [
+						{
+							"text": "conector"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"moreover",
+							"además (suma)",
+							"The trial was fair. **Moreover**, it was quick."
+						],
+						[
+							"nevertheless",
+							"aun así (contradice)",
+							"He had no lawyer. **Nevertheless**, he asked good questions."
+						],
+						[
+							"admittedly",
+							"es cierto que… (concede)",
+							"**Admittedly**, it was slow, but it was fair."
+						],
+						[
+							"on the whole",
+							"en general (resume)",
+							"**On the whole**, the system works."
+						],
+						[
+							"as for + nombre",
+							"en cuanto a (cambia de tema)",
+							"**As for** the fine, Tom will pay it."
+						],
+						[
+							"given that + frase",
+							"dado que (da una razón)",
+							"**Given that** he had no money, he asked for a lawyer."
+						]
+					],
+					"note": "Casi todos van al principio de la frase, con una coma detrás."
+				},
+				{
+					"kind": "pairs",
+					"title": "Talking and writing",
+					"rows": [
+						{
+							"a": "also",
+							"b": "moreover"
+						},
+						{
+							"a": "but still",
+							"b": "nevertheless"
+						},
+						{
+							"a": "true, but…",
+							"b": "admittedly, … but"
+						},
+						{
+							"a": "in general",
+							"b": "on the whole"
+						}
+					],
+					"note": "A la izquierda, cómo se habla. A la derecha, cómo se escribe en un texto formal."
+				},
+				{
+					"kind": "pairs",
+					"title": "Add or contradict?",
+					"rows": [
+						{
+							"a": "It is expensive. Moreover, it is slow.",
+							"b": "It is expensive. Nevertheless, we bought it."
+						}
+					],
+					"note": "*Moreover* añade otra mala noticia. *Nevertheless* sigue adelante **a pesar de** la primera idea."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«In the whole»",
+					"text": "La expresión es *on the whole*, no *in the whole*. *As for* lleva un **nombre**, no una frase: *As for the fine, …*, no *As for that the fine is…*. Y *given that* lleva una frase completa; con un nombre se dice solo *given*: *given the weather*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The case is old.",
+						"options": [
+							"Moreover",
+							"As for",
+							"Nevertheless"
+						],
+						"after": ", it still matters today.",
+						"answer": "Nevertheless"
+					},
+					{
+						"before": "The judge was fair.",
+						"options": [
+							"Moreover",
+							"Given that",
+							"Nevertheless"
+						],
+						"after": ", the jury listened carefully.",
+						"answer": "Moreover"
+					},
+					{
+						"before": "",
+						"options": [
+							"As for",
+							"Admittedly",
+							"Given that"
+						],
+						"after": ", the trial was long, but the verdict was fair.",
+						"answer": "Admittedly"
+					},
+					{
+						"before": "",
+						"options": [
+							"On the whole",
+							"As for",
+							"Given that"
+						],
+						"after": "he had no money, he asked for a lawyer.",
+						"answer": "Given that"
+					},
+					{
+						"before": "",
+						"options": [
+							"As for",
+							"Admittedly",
+							"Moreover"
+						],
+						"after": "the second trial, the jury acquitted him.",
+						"answer": "As for"
+					},
+					{
+						"before": "",
+						"options": [
+							"Nevertheless",
+							"On the whole",
+							"Given that"
+						],
+						"after": ", the system works, though it is slow.",
+						"answer": "On the whole"
+					}
+				]
+			},
+			"fact": "Los conectores formales casi siempre llevan una coma detrás: *Nevertheless, he asked good questions*. Con punto y coma va antes y después: *…; nevertheless, …*"
+		}
+	],
+	"document": {
+		"photo": "b2en42_gideon_doc",
+		"caption": "A petition to the Supreme Court, written in pencil",
+		"intro": "Una petición escrita a lápiz en papel de prisión, como la de Gideon. El nombre, las fechas y las palabras son inventados; la historia de fondo es la del texto que acabas de leer.",
+		"fact": "En 1963 el Tribunal Supremo dio la razón a Gideon. Cada año el Tribunal recibe miles de peticiones escritas por presos, y casi todas son rechazadas.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the petition",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The writer was charged with breaking into a",
+						"after": ".",
+						"answer": "store"
+					},
+					{
+						"before": "He asked the judge for a",
+						"after": ".",
+						"answer": "lawyer"
+					},
+					{
+						"before": "The judge gave him",
+						"after": "years in prison.",
+						"answer": "four"
+					},
+					{
+						"before": "The jury found him",
+						"after": ".",
+						"answer": "guilty"
+					},
+					{
+						"before": "The letter is dated",
+						"after": "3, 1962.",
+						"answer": "March"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The writer says that he is",
+						"options": [
+							"poor",
+							"a lawyer",
+							"a judge"
+						],
+						"after": ".",
+						"answer": "poor"
+					},
+					{
+						"before": "At his trial he defended",
+						"options": [
+							"the judge",
+							"himself",
+							"the jury"
+						],
+						"after": ".",
+						"answer": "himself"
+					},
+					{
+						"before": "He asks the Court to",
+						"options": [
+							"pay a fine",
+							"close the prison",
+							"hear his case"
+						],
+						"after": ".",
+						"answer": "hear his case"
+					},
+					{
+						"before": "He believes that every person has the right to",
+						"options": [
+							"a lawyer",
+							"a jury",
+							"a cell"
+						],
+						"after": ".",
+						"answer": "a lawyer"
+					},
+					{
+						"before": "The letter is written in",
+						"options": [
+							"red ink",
+							"pencil",
+							"a typewriter"
+						],
+						"after": ".",
+						"answer": "pencil"
+					},
+					{
+						"before": "The letter is addressed to",
+						"options": [
+							"the police",
+							"the jury",
+							"the Supreme Court"
+						],
+						"after": ".",
+						"answer": "the Supreme Court"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que completa la frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The",
+					"options": [
+						"witness",
+						"judge",
+						"defendant"
+					],
+					"after": "runs the courtroom and keeps order.",
+					"answer": "judge"
+				},
+				{
+					"before": "A",
+					"options": [
+						"juror",
+						"fine",
+						"witness"
+					],
+					"after": "saw the robbery and tells the court what she saw.",
+					"answer": "witness"
+				},
+				{
+					"before": "The",
+					"options": [
+						"defendant",
+						"prosecutor",
+						"attorney"
+					],
+					"after": "is the person accused of the crime.",
+					"answer": "defendant"
+				},
+				{
+					"before": "She decided to",
+					"options": [
+						"charge",
+						"sue",
+						"demand"
+					],
+					"after": "the airline for the lost bags.",
+					"answer": "sue"
+				},
+				{
+					"before": "The police",
+					"options": [
+						"sued",
+						"sentenced",
+						"charged"
+					],
+					"after": "him with burglary.",
+					"answer": "charged"
+				},
+				{
+					"before": "He went home until the trial because he paid",
+					"options": [
+						"bail",
+						"a verdict",
+						"an alibi"
+					],
+					"after": ".",
+					"answer": "bail"
+				},
+				{
+					"before": "He said he was at home that night: he had an",
+					"options": [
+						"indictment",
+						"alibi",
+						"statute"
+					],
+					"after": ".",
+					"answer": "alibi"
+				},
+				{
+					"before": "We could not find enough",
+					"options": [
+						"evidences",
+						"an evidence",
+						"evidence"
+					],
+					"after": "to prove it.",
+					"answer": "evidence"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The police",
+					"after": "a man and took him to the station.",
+					"answer": "arrested"
+				},
+				{
+					"before": "At the",
+					"after": ", both sides speak to the jury.",
+					"answer": "trial"
+				},
+				{
+					"before": "Twelve citizens, the",
+					"after": ", decided that he was guilty.",
+					"answer": "jury"
+				},
+				{
+					"before": "The judge",
+					"after": "him to five years in prison.",
+					"answer": "sentenced"
+				},
+				{
+					"before": "The jury's",
+					"after": "was: not guilty.",
+					"answer": "verdict"
+				},
+				{
+					"before": "Gideon wrote his letter in",
+					"after": ".",
+					"answer": "pencil"
+				},
+				{
+					"before": "A public",
+					"after": "is a lawyer paid by the government.",
+					"answer": "defender"
+				},
+				{
+					"before": "The Court said that a fair",
+					"after": "is not possible without a lawyer.",
+					"answer": "trial"
+				}
+			]
+		},
+		{
+			"title": "Words that look like Spanish",
+			"instruction": "Une cada palabra en inglés con su significado.",
+			"kind": "match",
+			"left": [
+				"sentence",
+				"fine",
+				"evidence",
+				"sue",
+				"charge",
+				"verdict"
+			],
+			"right": [
+				"demandar",
+				"condena",
+				"acusar de un delito",
+				"multa",
+				"pruebas",
+				"veredicto"
+			],
+			"answers": [
+				1,
+				3,
+				4,
+				0,
+				2,
+				5
+			]
+		},
+		{
+			"title": "The little word",
+			"instruction": "Escribe la palabra pequeña que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "He was charged ___ theft.",
+					"answer": "with"
+				},
+				{
+					"prompt": "The jury found her guilty ___ fraud.",
+					"answer": "of"
+				},
+				{
+					"prompt": "The judge sentenced him ___ two years.",
+					"answer": "to"
+				},
+				{
+					"prompt": "Everyone has the right ___ a fair trial.",
+					"answer": "to"
+				},
+				{
+					"prompt": "He asked the judge ___ a lawyer.",
+					"answer": "for"
+				},
+				{
+					"prompt": "Gideon wrote ___ the Supreme Court.",
+					"answer": "to"
+				},
+				{
+					"prompt": "He read law books ___ prison.",
+					"answer": "in"
+				}
+			]
+		},
+		{
+			"title": "After jury duty",
+			"instruction": "Escucha la grabación otra vez: Dana y Luis acaban de pasar su primer día en un tribunal (no son los de la clase, y no es el caso Gideon). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "The first day of jury duty was mostly ___.",
+					"answer": "waiting"
+				},
+				{
+					"prompt": "Luis's ___ is a police officer.",
+					"answer": "cousin"
+				},
+				{
+					"prompt": "The judge asked if he could still be ___.",
+					"answer": "fair"
+				},
+				{
+					"prompt": "Luis is juror number ___.",
+					"answer": "seven"
+				},
+				{
+					"prompt": "Dana was ___ because she had read about the case online.",
+					"answer": "dismissed"
+				},
+				{
+					"prompt": "All the jurors must agree on the ___.",
+					"answer": "verdict"
+				}
+			]
+		},
+		{
+			"title": "A person or a step?",
+			"instruction": "Escribe cada palabra en la columna que corresponde.",
+			"kind": "sort",
+			"columns": [
+				"a person",
+				"a step of a case"
+			],
+			"words": [
+				"judge",
+				"witness",
+				"trial",
+				"defendant",
+				"verdict",
+				"prosecutor",
+				"sentence",
+				"arrest"
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1
+			]
+		},
+		{
+			"title": "Which connector?",
+			"instruction": "Rodea el conector que une bien las dos ideas.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The book is long.",
+					"options": [
+						"Moreover",
+						"Given that",
+						"Nevertheless"
+					],
+					"after": ", it is easy to read.",
+					"answer": "Nevertheless"
+				},
+				{
+					"before": "It is cheap.",
+					"options": [
+						"Moreover",
+						"Nevertheless",
+						"On the whole"
+					],
+					"after": ", it is fast.",
+					"answer": "Moreover"
+				},
+				{
+					"before": "",
+					"options": [
+						"Moreover",
+						"As for",
+						"Admittedly"
+					],
+					"after": "the price, it is fair.",
+					"answer": "As for"
+				},
+				{
+					"before": "",
+					"options": [
+						"On the whole",
+						"Nevertheless",
+						"Given that"
+					],
+					"after": "it rained all day, we stayed home.",
+					"answer": "Given that"
+				},
+				{
+					"before": "",
+					"options": [
+						"Admittedly",
+						"Moreover",
+						"As for"
+					],
+					"after": ", the judge was tired, but the trial was fair.",
+					"answer": "Admittedly"
+				},
+				{
+					"before": "I tried three apps.",
+					"options": [
+						"Given that",
+						"On the whole",
+						"As for"
+					],
+					"after": ", the first one is the best.",
+					"answer": "On the whole"
+				},
+				{
+					"before": "He had no lawyer.",
+					"options": [
+						"As for",
+						"Moreover",
+						"Nevertheless"
+					],
+					"after": ", he asked good questions.",
+					"answer": "Nevertheless"
+				},
+				{
+					"before": "The street is dark.",
+					"options": [
+						"Moreover",
+						"Nevertheless",
+						"On the whole"
+					],
+					"after": ", there is no sidewalk.",
+					"answer": "Moreover"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "In court · en el tribunal",
+				"items": [
+					{
+						"de": "testify",
+						"en": "declarar (como testigo)",
+						"eg": "The witness will *testify* tomorrow."
+					},
+					{
+						"de": "convict",
+						"en": "declarar culpable, condenar",
+						"eg": "The jury did not *convict* him."
+					},
+					{
+						"de": "appeal",
+						"en": "apelar; apelación",
+						"eg": "If you lose, you can *appeal*."
+					},
+					{
+						"de": "plead",
+						"en": "declararse (culpable o no)",
+						"eg": "He will *plead* not guilty."
+					},
+					{
+						"de": "object",
+						"en": "objetar, oponerse",
+						"eg": "The lawyer *objected* to the question."
+					},
+					{
+						"de": "retain",
+						"en": "contratar (a un abogado)",
+						"eg": "She decided to *retain* a lawyer."
+					}
+				]
+			},
+			{
+				"title": "Fair or not · justo o no",
+				"items": [
+					{
+						"de": "wrongful",
+						"en": "injusto, indebido",
+						"eg": "He was in prison because of a *wrongful* verdict."
+					},
+					{
+						"de": "liable",
+						"en": "responsable ante la ley",
+						"eg": "The company is *liable* for the damage."
+					},
+					{
+						"de": "arbitrary",
+						"en": "arbitrario",
+						"eg": "An *arbitrary* rule treats people badly."
+					},
+					{
+						"de": "lawful",
+						"en": "legal, conforme a la ley",
+						"eg": "Is it *lawful* to park here?"
+					},
+					{
+						"de": "unlawful",
+						"en": "ilegal",
+						"eg": "Breaking into a hall is *unlawful*."
+					},
+					{
+						"de": "impartial",
+						"en": "imparcial",
+						"eg": "A judge must be *impartial*."
+					}
+				]
+			},
+			{
+				"title": "A decision · una decisión",
+				"items": [
+					{
+						"de": "unanimous",
+						"en": "unánime",
+						"eg": "The decision was *unanimous*."
+					},
+					{
+						"de": "overturn",
+						"en": "anular, revocar",
+						"eg": "The Court *overturned* an old case."
+					},
+					{
+						"de": "uphold",
+						"en": "confirmar, mantener",
+						"eg": "The judge *upheld* the fine."
+					},
+					{
+						"de": "dismiss",
+						"en": "desestimar (un caso)",
+						"eg": "The judge *dismissed* the case."
+					},
+					{
+						"de": "precedent",
+						"en": "precedente",
+						"eg": "The new ruling set a *precedent*."
+					},
+					{
+						"de": "binding",
+						"en": "obligatorio, vinculante",
+						"eg": "The decision is *binding* on every state."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: testify · wrongful · unanimous · appeal · overturn · dismiss.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The witness will",
+					"after": "in court tomorrow.",
+					"answer": "testify"
+				},
+				{
+					"before": "He did not do it, so the guilty verdict was",
+					"after": ".",
+					"answer": "wrongful"
+				},
+				{
+					"before": "All nine justices agreed: the decision was",
+					"after": ".",
+					"answer": "unanimous"
+				},
+				{
+					"before": "If you lose, you can",
+					"after": "to a higher court.",
+					"answer": "appeal"
+				},
+				{
+					"before": "The new decision will",
+					"after": "the old one.",
+					"answer": "overturn"
+				},
+				{
+					"before": "The judge decided to",
+					"after": "the case: there was no evidence.",
+					"answer": "dismiss"
+				}
+			],
+			"note": "Una palabra se usa sin artículo."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 5: las cleft sentences, la inversión, las palabras de prudencia, los relativos formales y el inglés americano.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "What happened ___ that a storm cut the power. (was / is)",
+					"answer": "was"
+				},
+				{
+					"prompt": "Hardly had we arrived ___ it began to rain. (when / than)",
+					"answer": "when"
+				},
+				{
+					"prompt": "Tom denied ___ the window. (break)",
+					"answer": "breaking"
+				},
+				{
+					"prompt": "As far as I ___, nothing changes on Monday.",
+					"answer": "know"
+				},
+				{
+					"prompt": "Birds ___ to fly south in winter. (tend)",
+					"answer": "tend"
+				},
+				{
+					"prompt": "The man to ___ I spoke works for the city. (who / whom)",
+					"answer": "whom"
+				},
+				{
+					"prompt": "(US) You take the ___ to go up to the fifth floor.",
+					"answer": "elevator"
+				},
+				{
+					"prompt": "We want to ___ the old school. (modern)",
+					"answer": "modernize"
+				}
+			]
+		},
+		"write": {
+			"title": "A letter about a fine",
+			"intro": "Lee cómo Tom escribe a la ciudad sobre su multa, con conectores formales. Luego escribe cinco frases sobre algo que te parezca injusto o difícil, con admittedly, nevertheless, moreover, as for y on the whole.",
+			"model": {
+				"by": "Tom, to the city",
+				"de": "I received a fine of thirty dollars.\nAdmittedly, I parked for forty minutes.\nNevertheless, the sign was hard to read.\nMoreover, there is no other sign on the street.\nOn the whole, I ask the city to cancel the fine.",
+				"en": "Recibí una multa de treinta dólares. Es cierto que estacioné durante cuarenta minutos. Aun así, el letrero era difícil de leer. Además, no hay otro letrero en la calle. En general, pido a la ciudad que cancele la multa."
+			},
+			"task": {
+				"title": "A problem, argued",
+				"instruction": "Cinco frases con conectores formales.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Admittedly,",
+						"after": ""
+					},
+					{
+						"before": "Nevertheless,",
+						"after": ""
+					},
+					{
+						"before": "Moreover,",
+						"after": ""
+					},
+					{
+						"before": "As for",
+						"after": ""
+					},
+					{
+						"before": "On the whole,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Admittedly, the bus is often late. Nevertheless, I take it every day. Moreover, it is cheaper than a car. As for the stops, they are close to my house. On the whole, I am happy with it."
+			},
+			"checklist": [
+				"cada conector va al principio de la frase y lleva una **coma** detrás",
+				"*moreover* suma una idea en la misma dirección; *nevertheless* la contradice",
+				"después de *as for* va un nombre; después de *given that*, una frase completa"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo contar los pasos de un caso: arrest, charge, trial, verdict, sentence",
+		"Puedo usar the right to, charged with y guilty of con la palabra fija correcta",
+		"Puedo unir ideas con moreover, nevertheless, admittedly y on the whole",
+		"Puedo explicar por qué un derecho en el papel tiene que ser real"
+	]
+}

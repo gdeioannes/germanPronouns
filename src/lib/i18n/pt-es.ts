@@ -70,8 +70,8 @@ export const PT_ES: Record<string, string> = {
 		"Você conta histórias e se faz entender. Faltam os planos, os conselhos, o médico, as compras com problemas e os e-mails bem escritos.",
 	"Curso de inglés":
 		"Curso de inglês",
-	"Curso de inglés gratis A1–B1 con audio | Language Quiz":
-		"Curso de inglês grátis A1–B1 com áudio | Language Quiz",
+	"Curso de inglés gratis A1–B2 con audio | Language Quiz":
+		"Curso de inglês grátis A1–B2 com áudio | Language Quiz",
 	"De dos maneras. Las respuestas están impresas al final del libro. O usa el código pequeño de la página: la app abre los mismos ejercicios, revisa cada respuesta y explica cada error.":
 		"De duas formas. As respostas estão impressas no fim do livro. Ou use o código pequeno da página: o app abre os mesmos exercícios, corrige cada resposta e explica cada erro.",
 	"Descargado":
@@ -106,8 +106,8 @@ export const PT_ES: Record<string, string> = {
 		"Edição",
 	"Edición actual: {n} ({date}). Si tu PDF es más antiguo, descárgalo otra vez.":
 		"Edição atual: {n} ({date}). Se o seu PDF for mais antigo, baixe de novo.",
-	"Ejercicios de inglés gratis, A1 a B1, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, {n} en total. Sin registro.":
-		"Exercícios de inglês grátis, A1 a B1, explicados em português e com áudio: gramática, leitura, compreensão auditiva, ditado e conversação, {n} no total. Sem cadastro.",
+	"Ejercicios de inglés gratis, A1 a B2, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, {n} en total. Sin registro.":
+		"Exercícios de inglês grátis, A1 a B2, explicados em português e com áudio: gramática, leitura, compreensão auditiva, ditado e conversação, {n} no total. Sem cadastro.",
 	"el desierto":
 		"o deserto",
 	"El Gran Cañón visto desde el borde sur, entre pinos":
@@ -158,14 +158,14 @@ export const PT_ES: Record<string, string> = {
 		"História:",
 	"Inglés":
 		"Inglês",
-	"Inglés A1–B1: {n} ejercicios gratis con audio | Language Quiz":
-		"Inglês A1–B1: {n} exercícios grátis com áudio | Language Quiz",
+	"Inglés A1–B2: {n} ejercicios gratis con audio | Language Quiz":
+		"Inglês A1–B2: {n} exercícios grátis com áudio | Language Quiz",
 	"inglés de Estados Unidos":
 		"inglês dos Estados Unidos",
 	"Inglés gratis para hispanohablantes, niveles A1, A2 y B1: {n} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro.":
 		"Inglês grátis para brasileiros, níveis A1, A2 e B1: {n} lições e exercícios curtos com áudio, explicados em português. Gramática, leitura, compreensão auditiva e conversação. Sem cadastro.",
-	"Inglés para hispanohablantes · A1 a B1":
-		"Inglês para brasileiros · A1 a B1",
+	"Inglés para hispanohablantes · A1 a B2":
+		"Inglês para brasileiros · A1 a B2",
 	"Iniciar sesión":
 		"Entrar",
 	"Inicio":
@@ -182,8 +182,8 @@ export const PT_ES: Record<string, string> = {
 		"A capa de {name}",
 	"la roca":
 		"a rocha",
-	"Language Quiz: aprende inglés gratis, A1 a B1, con audio":
-		"Language Quiz: aprenda inglês grátis, A1 a B1, com áudio",
+	"Language Quiz: aprende inglés gratis, A1 a B2, con audio":
+		"Language Quiz: aprenda inglês grátis, A1 a B2, com áudio",
 	"Las portadas de los libros de inglés":
 		"As capas dos livros de inglês",
 	"Lecciones cortas y luego práctica. Una respuesta mal nunca es solo rojo: ves la correcta y el porqué.":
@@ -228,6 +228,14 @@ export const PT_ES: Record<string, string> = {
 		"Nível",
 	"Noticias, misterios del pasado, lo que habría pasado y tu opinión bien defendida.":
 		"Notícias, mistérios do passado, o que teria acontecido e sua opinião bem defendida.",
+	"Lo que ibas a hacer, cómo sería tu vida con otra decisión, el dinero, la salud y la ciudad.":
+		"O que você ia fazer, como seria sua vida com outra decisão, o dinheiro, a saúde e a cidade.",
+	"Ciencia, noticias, la ley y un argumento bien armado, con énfasis y matices.":
+		"Ciência, notícias, a lei e um argumento bem construído, com ênfase e nuances.",
+	"Ya cuentas y opinas con soltura. Ahora toca lo intermedio alto: lo que ibas a hacer, cómo sería tu vida con otra decisión, lo que se dice y se cree, y hablar a fondo de dinero, salud y ciudad.":
+		"Você já conta e opina com desenvoltura. Agora vem o intermediário alto: o que você ia fazer, como seria sua vida com outra decisão, o que se diz e se acredita, e falar a fundo de dinheiro, saúde e cidade.",
+	"Te defiendes en casi todo. Te falta el inglés de los argumentos: dar énfasis, matizar, contar quién acusó o admitió qué, y escribir un texto formal bien armado.":
+		"Você se vira em quase tudo. Falta o inglês dos argumentos: dar ênfase, matizar, contar quem acusou ou admitiu o quê, e escrever um texto formal bem construído.",
 	"Novedades":
 		"Novidades",
 	"Novedades del curso de inglés":
@@ -312,8 +320,8 @@ export const PT_ES: Record<string, string> = {
 		"Uma estrada reta no deserto de Utah, com as rochas de Monument Valley ao fundo",
 	"Una fila de casas victorianas de colores en San Francisco, con los rascacielos detrás":
 		"Uma fileira de casas vitorianas coloridas em San Francisco, com os arranha-céus atrás",
-	"Una prueba de nivel de inglés gratis para hispanohablantes, de A1 a B1: palabras, gramática, lectura y comprensión auditiva en unos diez minutos, y el nivel por el que empezar.":
-		"Um teste de nível de inglês grátis para brasileiros, de A1 a B1: palavras, gramática, leitura e compreensão auditiva em uns dez minutos, e o nível por onde começar.",
+	"Una prueba de nivel de inglés gratis para hispanohablantes, de A1 a B2: palabras, gramática, lectura y comprensión auditiva en unos diez minutos, y el nivel por el que empezar.":
+		"Um teste de nível de inglês grátis para brasileiros, de A1 a B2: palavras, gramática, leitura e compreensão auditiva em uns dez minutos, e o nível por onde começar.",
 	"Ver el curso {level} en la app":
 		"Ver o curso {level} no app",
 	"Ver los libros":

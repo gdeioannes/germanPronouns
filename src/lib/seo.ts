@@ -14,7 +14,7 @@ export const DEFAULT_IMAGE = `${SITE_URL}/og/default.png`;
 /** The English course's own card (Spanish), for its home and course pages. */
 export const ENGLISH_IMAGE = `${SITE_URL}/og/default-en.png`;
 /** Spanish; shown through tes() (Portuguese for a Portuguese reader). */
-export const ENGLISH_IMAGE_ALT = tesk('Language Quiz: aprende inglés gratis, A1 a B1, con audio');
+export const ENGLISH_IMAGE_ALT = tesk('Language Quiz: aprende inglés gratis, A1 a B2, con audio');
 export const DEFAULT_IMAGE_ALT =
 	'Language Quiz - learn German free, A1 to C2, with audio';
 
@@ -295,7 +295,7 @@ export function quizTitle(quiz: Quiz): string {
 	const level = quiz.type === 'vocabulary' ? (quiz.level ?? '') : cefrOf(quiz.level);
 	const german = `${taught(quiz)} ${level}`.trim();
 	const kind = `${german} ${KIND_LABEL[quiz.type]}`;
-	// The A1–B1 drills lead with the English term people search for.
+	// The A1–B2 drills lead with the English term people search for.
 	const english = SEARCH_TOPICS[quiz.id];
 	if (english) {
 		const fits = [`${english} – ${kind} | ${SITE_NAME}`, `${english} – ${kind}`];
@@ -379,7 +379,7 @@ export function websiteLd() {
 		// brand belongs to the home page, not to whichever page says it most.
 		alternateName: ['LanguageQuiz', 'languagequiz.org'],
 		description:
-			'Free language courses with books and audio exercises: German A1–C2, explained in English and five other languages, and English A1–B1 for Spanish speakers.',
+			'Free language courses with books and audio exercises: German A1–C2, explained in English and five other languages, and English A1–B2 for Spanish speakers.',
 		url: SITE_URL,
 		inLanguage: lang.current,
 		publisher: ORGANIZATION
@@ -442,7 +442,7 @@ export function courseLd(course: { id: string; name: string; tagline: string }, 
 		name: course.name,
 		description: course.tagline,
 		url: absoluteUrl(`/course/${course.id}`),
-		educationalLevel: course.id.startsWith('en_') ? 'CEFR A1–B1' : lang.limited ? 'CEFR A1–A2' : 'CEFR A1–C2',
+		educationalLevel: course.id.startsWith('en_') ? 'CEFR A1–B2' : lang.limited ? 'CEFR A1–A2' : 'CEFR A1–C2',
 		inLanguage: lang.current,
 		teaches: learning(course.id).name,
 		isAccessibleForFree: true,

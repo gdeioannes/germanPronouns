@@ -17,9 +17,9 @@ const root = resolve(import.meta.dirname, '../..');
 const C = join(root, 'assets/content');
 const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const german = read(join(C, 'courses/de_cert_a1.json'));
-const VERSION = '2026.12.13';
+const VERSION = '2026.12.19';
 
-const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2'];
+const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2', 'b2_1', 'b2_2'];
 const problems = [];
 const quizzes = [];
 const modules = [];
@@ -158,9 +158,9 @@ if (process.argv.includes('--check')) process.exit(0);
 const groups = modules.map((m) => ({ id: `en_${m.level.toLowerCase().replace('.', '_')}`, title: `${m.level} · ${(m.subtitle ?? m.title).toUpperCase()}`, type: 'questChain', level: m.level }));
 const card = {
 	id: COURSE,
-	name: 'Curso de inglés A1–B1',
+	name: 'Curso de inglés A1–B2',
 	tagline: 'Aprende inglés paso a paso, desde tu primer Hello hasta dar y defender tu opinión',
-	speakFlag: '🇪🇸', learnFlag: '🇺🇸', uiLang: 'es', learnLocale: 'en-US', goal: 'certification', level: 'A1–B1', version: VERSION
+	speakFlag: '🇪🇸', learnFlag: '🇺🇸', uiLang: 'es', learnLocale: 'en-US', goal: 'certification', level: 'A1–B2', version: VERSION
 };
 const write = (p, o) => writeFileSync(p, JSON.stringify(o, null, 2) + '\n');
 write(join(C, `courses/${COURSE}.json`), { ...card, gating: { progressionUnlockLaps: 2, questUnlockLaps: 2 }, nav: { groups }, quizzes });

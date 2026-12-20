@@ -148,7 +148,7 @@
 			alt: tes('Una carretera recta en el desierto de Utah, con las rocas de Monument Valley al fondo'),
 			focus: '50% 50%',
 			place: tes('Monument Valley, Estados Unidos'),
-			kicker: tes('Inglés para hispanohablantes · A1 a B1'),
+			kicker: tes('Inglés para hispanohablantes · A1 a B2'),
 			title: tes('Aprende inglés en voz alta y a tu ritmo.'),
 			text: tes('El inglés que necesitas para el café, el viaje, el trabajo y la gente que conoces. Explicado en español.'),
 			pins: [

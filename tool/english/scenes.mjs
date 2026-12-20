@@ -12,7 +12,7 @@ const path = join(root, 'assets/images/manifest.json');
 const manifest = JSON.parse(readFileSync(path, 'utf8'));
 const have = new Map(manifest.images.map((i) => [i.id, i]));
 const missing = [];
-for (const stem of ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2']) {
+for (const stem of ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2', 'b2_1', 'b2_2']) {
 	const file = join(import.meta.dirname, `${stem}.mjs`);
 	if (!existsSync(file)) continue;
 	let m;

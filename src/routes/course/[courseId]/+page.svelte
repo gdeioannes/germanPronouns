@@ -126,12 +126,12 @@
 
 <Seo
 	title={taught.code === 'en'
-		? tes('Inglés A1–B1: {n} ejercicios gratis con audio | Language Quiz', { n: course.quizzes.length })
+		? tes('Inglés A1–B2: {n} ejercicios gratis con audio | Language Quiz', { n: course.quizzes.length })
 		: lang.limited
 		? t('German A1–C2: {n} free exercises with audio | Language Quiz', { n: course.quizzes.length })
 		: `${course.name}: ${course.quizzes.length} free exercises with audio | Language Quiz`}
 	description={taught.code === 'en'
-		? tes('Ejercicios de inglés gratis, A1 a B1, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, {n} en total. Sin registro.', { n: course.quizzes.length })
+		? tes('Ejercicios de inglés gratis, A1 a B2, explicados en español y con audio: gramática, lectura, comprensión auditiva, dictado y conversación, {n} en total. Sin registro.', { n: course.quizzes.length })
 		: lang.limited
 		? t('Free German exercises A1 to C2 with audio: grammar, reading, listening, dictation and speaking, {n} in all. No sign-up.', { n: course.quizzes.length })
 		: clip(`${course.tagline}. ${course.quizzes.length} free interactive ${taught.name} exercises — grammar, reading, listening, dictation and speaking, with audio. No sign-up.`)}

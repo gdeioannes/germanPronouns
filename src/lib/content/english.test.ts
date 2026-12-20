@@ -107,7 +107,7 @@ describe('the English course', () => {
 
 	it('finds a full matching board in every deck', () => {
 		const decks = quizzes.filter((q) => q.type === 'vocabulary');
-		expect(decks.length).toBe(6);
+		expect(decks.length).toBe(8);
 		for (const d of decks) expect(matchBoard(d.cards).length, d.id).toBe(BOARD_SIZE);
 	});
 });

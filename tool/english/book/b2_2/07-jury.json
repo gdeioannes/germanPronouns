@@ -1,0 +1,1668 @@
+{
+	"id": "jury",
+	"long": true,
+	"n": 7,
+	"title": "Each of us had a say",
+	"subtitle": "Las palabras de cantidad (whole, each, every, none, neither) y los grupos de nombres (a three-hour drive, a friend of mine)",
+	"world": "A courtroom in Philadelphia, Pennsylvania",
+	"accent": "sage",
+	"quiz": "en_b2_2_quantifiers",
+	"listenQuiz": "en_b2_2_listen_jury",
+	"speakQuiz": "en_b2_2_speak_check",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "The courthouse, jury duty, a decision",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_quantifiers",
+				"for": "The jury room",
+				"note": "Más frases con whole, each, every, none y neither, como en la lectura."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_quantifiers",
+				"for": "Whole, each, every, none, neither",
+				"note": "Elige la palabra de cantidad que encaja en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_noun_phrases",
+				"for": "A three-hour drive, a friend of mine",
+				"note": "Elige el grupo de nombres correcto."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_noun_phrases",
+				"for": "The summons",
+				"note": "Más frases con grupos de nombres para leer una citación."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_quantifiers",
+				"for": "Exercise 2",
+				"note": "Más práctica de las palabras de cantidad."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_noun_phrases",
+				"for": "Exercises 4 and 7",
+				"note": "Más práctica de los grupos de nombres."
+			},
+			{
+				"quiz": "en_b2_2_listen_jury",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha otra vez a Dana y a Luis, esta vez para oír cifras y cantidades. No son de la clase de Ms. Grant."
+			},
+			{
+				"quiz": "en_b2_2_speak_check",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta frases largas con cantidades."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un tribunal, del servicio de jurado y de una decisión en grupo. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The courthouse · el tribunal",
+				"items": [
+					{
+						"de": "witness stand",
+						"en": "estrado de los testigos",
+						"image": "zeuge"
+					},
+					{
+						"de": "rotunda",
+						"en": "rotonda",
+						"image": "enb_rotunda"
+					},
+					{
+						"de": "docket",
+						"en": "lista de casos del día",
+						"image": "enb_docket"
+					},
+					{
+						"de": "oath",
+						"en": "juramento",
+						"image": "enb_oath"
+					},
+					{
+						"de": "podium",
+						"en": "atril",
+						"image": "enb_podium"
+					},
+					{
+						"de": "courtyard",
+						"en": "patio",
+						"image": "hof"
+					},
+					{
+						"de": "information desk",
+						"en": "mostrador de información",
+						"image": "enb_information_desk"
+					},
+					{
+						"de": "security checkpoint",
+						"en": "control de seguridad",
+						"image": "enb_security_checkpoint"
+					},
+					{
+						"de": "judge's chambers",
+						"en": "despacho del juez",
+						"image": "enb_judge_s_chambers"
+					}
+				]
+			},
+			{
+				"title": "Jury duty · el servicio de jurado",
+				"items": [
+					{
+						"de": "summons",
+						"en": "citación",
+						"image": "enb_summons"
+					},
+					{
+						"de": "juror",
+						"en": "miembro del jurado",
+						"image": "enb_juror"
+					},
+					{
+						"de": "jury box",
+						"en": "tribuna del jurado",
+						"image": "enb_jury_box"
+					},
+					{
+						"de": "jury pool",
+						"en": "grupo de posibles jurados",
+						"image": "enb_jury_pool"
+					},
+					{
+						"de": "foreperson",
+						"en": "presidente del jurado",
+						"image": "enb_foreperson"
+					},
+					{
+						"de": "bailiff",
+						"en": "alguacil",
+						"image": "enb_bailiff"
+					},
+					{
+						"de": "alternate",
+						"en": "suplente",
+						"image": "enb_alternate"
+					},
+					{
+						"de": "duty",
+						"en": "deber",
+						"image": "enb_duty"
+					},
+					{
+						"de": "citizen",
+						"en": "ciudadano",
+						"image": "bk_buerger"
+					}
+				]
+			},
+			{
+				"title": "A decision · una decisión",
+				"items": [
+					{
+						"de": "deadlock",
+						"en": "punto muerto (jurado dividido)",
+						"image": "enb_deadlock"
+					},
+					{
+						"de": "majority",
+						"en": "mayoría",
+						"image": "mehrheit"
+					},
+					{
+						"de": "minority",
+						"en": "minoría",
+						"image": "enb_minority"
+					},
+					{
+						"de": "opinion",
+						"en": "opinión",
+						"image": "enb_opinion"
+					},
+					{
+						"de": "hunch",
+						"en": "corazonada",
+						"image": "enb_hunch"
+					},
+					{
+						"de": "consensus",
+						"en": "consenso",
+						"image": "enb_consensus"
+					},
+					{
+						"de": "disagreement",
+						"en": "desacuerdo",
+						"image": "enb_disagreement"
+					},
+					{
+						"de": "discussion",
+						"en": "discusión, debate",
+						"image": "enb_discussion"
+					},
+					{
+						"de": "influence",
+						"en": "influencia",
+						"image": "enb_influence"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She received a summons in the mail.",
+				"en": "Recibió una citación por correo."
+			},
+			{
+				"de": "He has to serve on a jury next month.",
+				"en": "Tiene que formar parte de un jurado el mes que viene."
+			},
+			{
+				"de": "Everyone must go through the metal detector.",
+				"en": "Todos tienen que pasar por el detector de metales."
+			},
+			{
+				"de": "The clerk called our names.",
+				"en": "El secretario dijo nuestros nombres."
+			},
+			{
+				"de": "The jurors discussed the case for two days.",
+				"en": "Los miembros del jurado discutieron el caso dos días."
+			},
+			{
+				"de": "She tried to persuade the others.",
+				"en": "Intentó convencer a los demás."
+			},
+			{
+				"de": "Nobody wants to vote too fast.",
+				"en": "Nadie quiere votar demasiado rápido."
+			},
+			{
+				"de": "The foreperson read the verdict aloud.",
+				"en": "La presidenta del jurado leyó el veredicto en voz alta."
+			},
+			{
+				"de": "He changed his mind after the discussion.",
+				"en": "Cambió de opinión después del debate."
+			},
+			{
+				"de": "They reached an agreement at last.",
+				"en": "Por fin llegaron a un acuerdo."
+			}
+		],
+		"more": "Also at the courthouse · también en el tribunal"
+	},
+	"opener": {
+		"photo": "b2en42_jury_opener",
+		"caption": "An empty courtroom in the old U.S. Custom House in Philadelphia, Pennsylvania.",
+		"questions": [
+			"Is the courtroom empty or full?",
+			"What color are the benches?",
+			"Where do the people sit?"
+		],
+		"fact": "Filadelfia es una de las ciudades más antiguas de Estados Unidos: allí se redactó la Constitución en 1787. Esta sala está en su antigua Aduana, la U.S. Custom House.",
+		"en": {
+			"caption": "Una sala de tribunal vacía en la antigua Aduana de Estados Unidos (U.S. Custom House), en Filadelfia, Pensilvania.",
+			"questions": [
+				"¿La sala está vacía o llena?",
+				"¿De qué color son los bancos?",
+				"¿Dónde se sienta la gente?"
+			]
+		},
+		"labels": [
+			{
+				"de": "ceiling",
+				"en": "techo",
+				"x": 50,
+				"y": 10,
+				"image": "bk_decke"
+			},
+			{
+				"de": "pillar",
+				"en": "pilar",
+				"x": 36,
+				"y": 46
+			},
+			{
+				"de": "wall lamp",
+				"en": "lámpara de pared",
+				"x": 66,
+				"y": 41
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 84,
+				"y": 48,
+				"side": "left",
+				"image": "fenster"
+			},
+			{
+				"de": "armchair",
+				"en": "sillón",
+				"x": 59,
+				"y": 52,
+				"image": "sessel"
+			},
+			{
+				"de": "gate",
+				"en": "puerta baja",
+				"x": 8,
+				"y": 66
+			},
+			{
+				"de": "bench",
+				"en": "banco",
+				"x": 77,
+				"y": 78,
+				"side": "left",
+				"image": "bank"
+			},
+			{
+				"de": "floor",
+				"en": "suelo",
+				"x": 22,
+				"y": 83,
+				"image": "bk_boden"
+			},
+			{
+				"de": "table",
+				"en": "mesa",
+				"x": 14,
+				"y": 52,
+				"image": "tisch"
+			}
+		]
+	},
+	"reading": {
+		"title": "The whole trial",
+		"intro": "Ms. Grant lleva a la clase a un tribunal de Filadelfia y explica cómo trabaja un jurado. Tom, como siempre, tiene mucho que decir.",
+		"photos": [
+			{
+				"photo": "b2en42_jury_read1",
+				"caption": "A courtroom in Philadelphia. The judge's bench is under the seal."
+			},
+			{
+				"photo": "b2en42_jury_read2",
+				"caption": "A jury box in an American courthouse: two rows of seats."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Welcome to Philadelphia. In a room like this, twelve ordinary citizens decide a case."
+			},
+			{
+				"who": "Omar",
+				"de": "Where do they sit?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In the jury box, at the side. Each of the jurors listens to the whole trial."
+			},
+			{
+				"who": "Ana",
+				"de": "The whole trial? Every day?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Every day, from the first witness to the last. A long trial can take the whole month."
+			},
+			{
+				"who": "Tom",
+				"de": "And then they vote?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "First they talk. All the jurors go to a private room, and each of them says what he or she thinks."
+			},
+			{
+				"who": "Omar",
+				"de": "And if eleven agree?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Then they keep talking. In a federal criminal trial, a verdict needs all twelve."
+			},
+			{
+				"who": "Ana",
+				"de": "That sounds hard."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It often is. Some jurors change their minds, but none of them should feel pressure."
+			},
+			{
+				"who": "Tom",
+				"de": "My neighbor got a summons last week. It was a two-hour drive for him, and then a three-hour wait."
+			},
+			{
+				"who": "Omar",
+				"de": "And did they choose him?"
+			},
+			{
+				"who": "Tom",
+				"de": "Neither the judge nor the lawyers picked him. They sent him home at noon."
+			},
+			{
+				"who": "Ana",
+				"de": "A great deal of time for nothing."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Perhaps. But every citizen can be called. It is a duty, and it is a right."
+			},
+			{
+				"who": "Tom",
+				"de": "I would be a great juror. I give my opinion on everything every other day."
+			},
+			{
+				"who": "Omar",
+				"de": "Neither of us doubts that."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In the jury room, Tom, you must also listen. Each of the twelve has one voice."
+			}
+		],
+		"en": "Ms. Grant: Bienvenidos a Filadelfia. En una sala como esta, doce ciudadanos comunes deciden un caso. · Omar: ¿Dónde se sientan? · Ms. Grant: En la tribuna del jurado, a un lado. Cada uno de los miembros escucha todo el juicio. · Ana: ¿Todo el juicio? ¿Todos los días? · Ms. Grant: Todos los días, desde el primer testigo hasta el último. Un juicio largo puede durar todo el mes. · Tom: ¿Y luego votan? · Ms. Grant: Primero hablan. Todos los miembros van a una sala privada y cada uno dice lo que piensa. · Omar: ¿Y si once están de acuerdo? · Ms. Grant: Entonces siguen hablando. En un juicio penal federal, el veredicto necesita a los doce. · Ana: Suena difícil. · Ms. Grant: Muchas veces lo es. Algunos cambian de opinión, pero ninguno debería sentir presión. · Tom: Mi vecino recibió una citación la semana pasada. Fueron dos horas de manejo y luego tres horas de espera. · Omar: ¿Y lo eligieron? · Tom: Ni el juez ni los abogados lo escogieron. Lo mandaron a casa al mediodía. · Ana: Mucho tiempo para nada. · Ms. Grant: Quizá. Pero cualquier ciudadano puede ser llamado. Es un deber, y también un derecho. · Tom: Yo sería un gran jurado. Doy mi opinión sobre todo cada dos días. · Omar: Ninguno de nosotros lo duda. · Ms. Grant: En la sala del jurado, Tom, también tienes que escuchar. Cada uno de los doce tiene una voz.",
+		"fact": "En un juicio penal federal, el jurado tiene doce personas y el veredicto debe ser unánime. Si no se ponen de acuerdo, el juez puede declarar un juicio nulo y empezar de nuevo.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "In a trial, the twelve jurors sit in the",
+						"options": [
+							"jury box",
+							"lobby",
+							"stairway"
+						],
+						"after": ".",
+						"answer": "jury box"
+					},
+					{
+						"before": "Each juror listens to",
+						"options": [
+							"half of the trial",
+							"the whole trial",
+							"only the witnesses"
+						],
+						"after": ".",
+						"answer": "the whole trial"
+					},
+					{
+						"before": "In a criminal trial, the verdict needs",
+						"options": [
+							"the judge only",
+							"seven jurors",
+							"all twelve jurors"
+						],
+						"after": ".",
+						"answer": "all twelve jurors"
+					},
+					{
+						"before": "Tom's neighbor had a two-hour drive and then a",
+						"options": [
+							"three-hour wait",
+							"one-day trial",
+							"long walk"
+						],
+						"after": ".",
+						"answer": "three-hour wait"
+					},
+					{
+						"before": "The judge and the lawyers",
+						"options": [
+							"chose the neighbor",
+							"did not choose the neighbor",
+							"paid the neighbor"
+						],
+						"after": ".",
+						"answer": "did not choose the neighbor"
+					},
+					{
+						"before": "Ms. Grant says that jury duty is a duty and also a",
+						"options": [
+							"fine",
+							"job",
+							"right"
+						],
+						"after": ".",
+						"answer": "right"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A long trial can take the whole",
+						"after": ".",
+						"answer": "month"
+					},
+					{
+						"before": "If only eleven agree, the jurors keep",
+						"after": ".",
+						"answer": "talking"
+					},
+					{
+						"before": "None of the jurors should feel",
+						"after": ".",
+						"answer": "pressure"
+					},
+					{
+						"before": "Tom's neighbor got a",
+						"after": "last week.",
+						"answer": "summons"
+					},
+					{
+						"before": "Each of the twelve has one",
+						"after": ".",
+						"answer": "voice"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "Whole, each, every, none, neither",
+			"subheading": "Las palabras de cantidad: cuántos, y si el verbo va en singular o en plural",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Words of quantity",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"the whole + singular",
+							"todo el… (completo)",
+							"He listened to **the whole** trial."
+						],
+						[
+							"all the + plural",
+							"todos los…",
+							"**All the** jurors agreed."
+						],
+						[
+							"each of + plural",
+							"cada uno de… (verbo singular)",
+							"**Each of** them **has** a vote."
+						],
+						[
+							"every + singular",
+							"cada, todos (verbo singular)",
+							"**Every** juror **speaks**."
+						],
+						[
+							"neither / none",
+							"ninguno de dos / de tres o más",
+							"**Neither** of the two lawyers knew."
+						],
+						[
+							"a great deal of + incontable",
+							"mucho…",
+							"**A great deal of** time passed."
+						]
+					],
+					"note": "Después de *each of* hay un plural, pero el verbo va en **singular**: *Each of the jurors has a say*."
+				},
+				{
+					"kind": "pairs",
+					"title": "Whole or all?",
+					"rows": [
+						{
+							"a": "the whole day",
+							"b": "all the days"
+						},
+						{
+							"a": "the whole jury",
+							"b": "all the jurors"
+						},
+						{
+							"a": "every day",
+							"b": "every other day"
+						},
+						{
+							"a": "all day",
+							"b": "the whole day"
+						}
+					],
+					"note": "*Whole* va con un nombre en singular; *all the* va con un plural. *All day* y *the whole day* dicen lo mismo. *Every other day* es «un día sí, otro no»."
+				},
+				{
+					"kind": "slots",
+					"title": "Two or more?",
+					"head": [
+						"quién",
+						"palabra",
+						"verbo",
+						"el resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Two people"
+								},
+								{
+									"de": "Neither",
+									"hot": true
+								},
+								{
+									"de": "of them knows"
+								},
+								{
+									"de": "the answer."
+								}
+							],
+							"en": "Ninguno de los dos sabe la respuesta."
+						},
+						{
+							"cells": [
+								{
+									"de": "Three or more"
+								},
+								{
+									"de": "None",
+									"hot": true
+								},
+								{
+									"de": "of them know"
+								},
+								{
+									"de": "the answer."
+								}
+							],
+							"en": "Ninguno de ellos sabe la respuesta."
+						},
+						{
+							"cells": [
+								{
+									"de": "A big group"
+								},
+								{
+									"de": "The majority",
+									"hot": true
+								},
+								{
+									"de": "of the jurors want"
+								},
+								{
+									"de": "to vote."
+								}
+							],
+							"en": "La mayoría de los miembros quiere votar."
+						},
+						{
+							"cells": [
+								{
+									"de": "Twelve jurors"
+								},
+								{
+									"de": "Each",
+									"hot": true
+								},
+								{
+									"de": "of the twelve has"
+								},
+								{
+									"de": "a voice."
+								}
+							],
+							"en": "Cada uno de los doce tiene una voz."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Each of the jurors have»",
+					"text": "En español dices «cada uno de los miembros tienen», con plural. En inglés es *each of the jurors **has***, con singular. Y no digas *all the day*: se dice **the whole day** o **all day**. *Neither* es para dos; para tres o más, *none*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Each of the jurors",
+						"options": [
+							"have",
+							"has",
+							"are"
+						],
+						"after": "a vote.",
+						"answer": "has"
+					},
+					{
+						"before": "He waited",
+						"options": [
+							"all the day",
+							"whole day",
+							"the whole day"
+						],
+						"after": "in the lobby.",
+						"answer": "the whole day"
+					},
+					{
+						"before": "There were two lawyers, and",
+						"options": [
+							"neither",
+							"every",
+							"none"
+						],
+						"after": "of them was late.",
+						"answer": "neither"
+					},
+					{
+						"before": "Three of the witnesses spoke, but",
+						"options": [
+							"neither",
+							"none",
+							"every"
+						],
+						"after": "of them was sure.",
+						"answer": "none"
+					},
+					{
+						"before": "",
+						"options": [
+							"All the",
+							"Each of",
+							"Every"
+						],
+						"after": "juror speaks in turn.",
+						"answer": "Every"
+					},
+					{
+						"before": "Not",
+						"options": [
+							"all the",
+							"every",
+							"the whole"
+						],
+						"after": "jurors agreed on the first day.",
+						"answer": "all the"
+					}
+				]
+			},
+			"fact": "*None of them is* y *none of them are* se oyen los dos en inglés. En un texto formal se prefiere el singular; al hablar, el plural es muy común."
+		},
+		{
+			"heading": "A three-hour drive, a friend of mine",
+			"subheading": "Cómo se combinan los nombres: un nombre delante de otro, de, 's y la forma con -ing",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Five ways to join nouns",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "cuándo"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"nombre + nombre",
+							"un tipo de cosa",
+							"a **bus stop**, a **jury box**"
+						],
+						[
+							"número-unidad + nombre",
+							"medidas: la unidad va en singular",
+							"a **three-hour** drive, a **two-week** trial"
+						],
+						[
+							"the … **of** …",
+							"cosas",
+							"the **door of** the courthouse"
+						],
+						[
+							"…**'s**",
+							"personas y tiempo",
+							"the **judge's** decision, **today's** trial"
+						],
+						[
+							"a … **of mine / his**",
+							"uno entre varios",
+							"a **friend of mine**"
+						],
+						[
+							"**-ing** como sujeto",
+							"una actividad (verbo singular)",
+							"**Driving** at night **is** tiring."
+						]
+					],
+					"note": "Con la medida delante del nombre, la unidad nunca lleva -s: *a three-hour drive*, no *a three-hours drive*."
+				},
+				{
+					"kind": "pairs",
+					"title": "With a number or not?",
+					"rows": [
+						{
+							"a": "The wait was three hours.",
+							"b": "a three-hour wait"
+						},
+						{
+							"a": "The trial lasted two weeks.",
+							"b": "a two-week trial"
+						},
+						{
+							"a": "The walk takes ten minutes.",
+							"b": "a ten-minute walk"
+						},
+						{
+							"a": "The room has twelve seats.",
+							"b": "a twelve-seat room"
+						}
+					],
+					"note": "A la izquierda, la medida va después del verbo, con plural. A la derecha, va delante del nombre, con guion y singular."
+				},
+				{
+					"kind": "pairs",
+					"title": "Of or 's?",
+					"rows": [
+						{
+							"a": "the door of the courthouse",
+							"b": "the juror's seat"
+						},
+						{
+							"a": "the end of the trial",
+							"b": "yesterday's verdict"
+						},
+						{
+							"a": "the top of the stairway",
+							"b": "the judge's bench"
+						}
+					],
+					"note": "Para cosas, *of*. Para personas y para tiempo (*today's*, *yesterday's*), *'s*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«A three-hours drive»",
+					"text": "En español dices «un viaje de tres horas», con plural. Delante del nombre, en inglés la medida va en singular y con guion: **a three-hour drive**. Y con una actividad como sujeto, el verbo va en singular: *Driving at night **is** tiring*, no *are*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "It was",
+						"options": [
+							"a three-hours",
+							"three-hour",
+							"a three-hour"
+						],
+						"after": "drive to the court.",
+						"answer": "a three-hour"
+					},
+					{
+						"before": "Waiting in the lobby",
+						"options": [
+							"is",
+							"are",
+							"be"
+						],
+						"after": "boring.",
+						"answer": "is"
+					},
+					{
+						"before": "The",
+						"options": [
+							"trial end of",
+							"end of the trial",
+							"of trial the end"
+						],
+						"after": "was a surprise.",
+						"answer": "end of the trial"
+					},
+					{
+						"before": "She is",
+						"options": [
+							"my friend's",
+							"a friend of me",
+							"a friend of mine"
+						],
+						"after": "from the jury pool.",
+						"answer": "a friend of mine"
+					},
+					{
+						"before": "",
+						"options": [
+							"Today's",
+							"Of today",
+							"Today"
+						],
+						"after": "trial starts at nine.",
+						"answer": "Today's"
+					},
+					{
+						"before": "The room has a",
+						"options": [
+							"stop of bus",
+							"bus stop",
+							"stop bus"
+						],
+						"after": "map on the wall.",
+						"answer": "bus stop"
+					}
+				]
+			},
+			"fact": "Una medida con guion actúa como un adjetivo: no cambia. Por eso se dice *a five-dollar ticket* y *a ten-year-old boy*."
+		}
+	],
+	"document": {
+		"photo": "b2en42_jury_doc",
+		"caption": "A jury summons",
+		"tall": true,
+		"intro": "Una citación para formar parte de un jurado. La persona, los números y las fechas son inventados; la forma de la carta es la habitual en Estados Unidos.",
+		"fact": "En Estados Unidos, los jurados se eligen por azar entre los ciudadanos adultos. Quien no responde a una citación puede recibir una multa.",
+		"tasks": [
+			{
+				"title": "About the summons",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The summons is for",
+						"after": "Peters.",
+						"answer": "Laura"
+					},
+					{
+						"before": "She must report on Monday, October",
+						"after": ".",
+						"answer": "14"
+					},
+					{
+						"before": "She must be in room",
+						"after": ".",
+						"answer": "204"
+					},
+					{
+						"before": "Jury service is one day or the length of one",
+						"after": ".",
+						"answer": "trial"
+					},
+					{
+						"before": "The pay is twenty",
+						"after": "a day.",
+						"answer": "dollars"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The person must arrive at",
+						"options": [
+							"8:30 a.m.",
+							"noon",
+							"9:30 p.m."
+						],
+						"after": ".",
+						"answer": "8:30 a.m."
+					},
+					{
+						"before": "She should bring this page and a",
+						"options": [
+							"lawyer",
+							"photo ID",
+							"ticket"
+						],
+						"after": ".",
+						"answer": "photo ID"
+					},
+					{
+						"before": "At the door there is a",
+						"options": [
+							"vote",
+							"trial",
+							"security check"
+						],
+						"after": ".",
+						"answer": "security check"
+					},
+					{
+						"before": "Every juror is chosen",
+						"options": [
+							"by chance",
+							"by the judge",
+							"by the police"
+						],
+						"after": ".",
+						"answer": "by chance"
+					},
+					{
+						"before": "If she cannot come, she must call the",
+						"options": [
+							"clerk at home",
+							"Jury Office",
+							"police"
+						],
+						"after": "before October 1.",
+						"answer": "Jury Office"
+					},
+					{
+						"before": "A person who does not answer the summons may be",
+						"options": [
+							"paid",
+							"chosen",
+							"fined"
+						],
+						"after": ".",
+						"answer": "fined"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que completa la frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "A witness answers questions from the",
+					"options": [
+						"jury box",
+						"witness stand",
+						"courtyard"
+					],
+					"after": ".",
+					"answer": "witness stand"
+				},
+				{
+					"before": "The",
+					"options": [
+						"hunch",
+						"oath",
+						"docket"
+					],
+					"after": "lists the cases for today.",
+					"answer": "docket"
+				},
+				{
+					"before": "She received a",
+					"options": [
+						"summons",
+						"majority",
+						"duty"
+					],
+					"after": "in the mail.",
+					"answer": "summons"
+				},
+				{
+					"before": "The twelve people who decide a case are the",
+					"options": [
+						"clerks",
+						"jury",
+						"guards"
+					],
+					"after": ".",
+					"answer": "jury"
+				},
+				{
+					"before": "The",
+					"options": [
+						"badge",
+						"guard",
+						"foreperson"
+					],
+					"after": "speaks for the jury.",
+					"answer": "foreperson"
+				},
+				{
+					"before": "Most of the jurors wanted to vote, but a small",
+					"options": [
+						"minority",
+						"oath",
+						"docket"
+					],
+					"after": "wanted more time.",
+					"answer": "minority"
+				},
+				{
+					"before": "Before she speaks, the witness takes an",
+					"options": [
+						"docket",
+						"oath",
+						"hunch"
+					],
+					"after": "to tell the truth.",
+					"answer": "oath"
+				},
+				{
+					"before": "The lawyer put her notes on the",
+					"options": [
+						"oath",
+						"hunch",
+						"podium"
+					],
+					"after": ".",
+					"answer": "podium"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta: whole · each · every · none · neither · all.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "He listened to the",
+					"after": "trial, from start to finish.",
+					"answer": "whole"
+				},
+				{
+					"before": "",
+					"after": "of the twelve jurors has a vote.",
+					"answer": "Each"
+				},
+				{
+					"before": "",
+					"after": "juror speaks in turn.",
+					"answer": "Every"
+				},
+				{
+					"before": "There were three lawyers, and",
+					"after": "of them was late.",
+					"answer": "none"
+				},
+				{
+					"before": "There were two lawyers, and",
+					"after": "of them was late.",
+					"answer": "neither"
+				},
+				{
+					"before": "The verdict needs",
+					"after": "twelve jurors.",
+					"answer": "all"
+				},
+				{
+					"before": "We waited the",
+					"after": "morning.",
+					"answer": "whole"
+				},
+				{
+					"before": "Not",
+					"after": "the witnesses were sure.",
+					"answer": "all"
+				}
+			]
+		},
+		{
+			"title": "Courthouse words",
+			"instruction": "Une cada palabra en inglés con su significado.",
+			"kind": "match",
+			"left": [
+				"summons",
+				"juror",
+				"jury box",
+				"foreperson",
+				"bailiff",
+				"alternate"
+			],
+			"right": [
+				"suplente",
+				"tribuna del jurado",
+				"alguacil",
+				"citación",
+				"presidente del jurado",
+				"miembro del jurado"
+			],
+			"answers": [
+				3,
+				5,
+				1,
+				4,
+				2,
+				0
+			]
+		},
+		{
+			"title": "A three-hour drive",
+			"instruction": "Escribe el grupo de nombres, con guion y sin -s. Ejemplo: «The wait was three hours» = «a three-hour wait».",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "The trial lasted two weeks. = a ___ trial.",
+					"answer": "two-week"
+				},
+				{
+					"prompt": "The drive took four hours. = a ___ drive.",
+					"answer": "four-hour"
+				},
+				{
+					"prompt": "The walk was ten minutes. = a ___ walk.",
+					"answer": "ten-minute"
+				},
+				{
+					"prompt": "The class lasts ninety minutes. = a ___ class.",
+					"answer": "ninety-minute"
+				},
+				{
+					"prompt": "The ticket costs five dollars. = a ___ ticket.",
+					"answer": "five-dollar"
+				},
+				{
+					"prompt": "The room has twelve seats. = a ___ room.",
+					"answer": "twelve-seat"
+				},
+				{
+					"prompt": "The break was fifteen minutes. = a ___ break.",
+					"answer": "fifteen-minute"
+				}
+			]
+		},
+		{
+			"title": "Numbers and quantities",
+			"instruction": "Escucha la grabación otra vez: Dana y Luis (no son los de la clase) hablan después de un día en un tribunal. Escribe la palabra o el número que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Luis waited ___ hours before anyone called his name.",
+					"answer": "three"
+				},
+				{
+					"prompt": "His cousin is a police ___.",
+					"answer": "officer"
+				},
+				{
+					"prompt": "All ___ jurors have to agree on the verdict.",
+					"answer": "twelve"
+				},
+				{
+					"prompt": "Luis may disagree with the other ___.",
+					"answer": "eleven"
+				},
+				{
+					"prompt": "The trial starts tomorrow at ___.",
+					"answer": "nine"
+				},
+				{
+					"prompt": "Dana's company pays her full ___ for jury duty.",
+					"answer": "salary"
+				}
+			]
+		},
+		{
+			"title": "Singular or plural?",
+			"instruction": "Escribe cada expresión en la columna del verbo que le corresponde.",
+			"kind": "sort",
+			"columns": [
+				"is",
+				"are"
+			],
+			"words": [
+				"every juror",
+				"all the witnesses",
+				"each of the lawyers",
+				"a few jurors",
+				"neither of the judges",
+				"both lawyers",
+				"a great deal of evidence",
+				"the whole trial"
+			],
+			"answers": [
+				0,
+				1,
+				0,
+				1,
+				0,
+				1,
+				0,
+				0
+			]
+		},
+		{
+			"title": "Which piece?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "It was a",
+					"options": [
+						"two hour",
+						"two-hours",
+						"two-hour"
+					],
+					"after": "drive.",
+					"answer": "two-hour"
+				},
+				{
+					"before": "",
+					"options": [
+						"Waiting",
+						"Wait",
+						"To waiting"
+					],
+					"after": "for hours is boring.",
+					"answer": "Waiting"
+				},
+				{
+					"before": "Each of the jurors",
+					"options": [
+						"were",
+						"has",
+						"have"
+					],
+					"after": "a say.",
+					"answer": "has"
+				},
+				{
+					"before": "We listened to",
+					"options": [
+						"whole the",
+						"all the",
+						"the whole"
+					],
+					"after": "story.",
+					"answer": "the whole"
+				},
+				{
+					"before": "He is a colleague",
+					"options": [
+						"of mine",
+						"of me",
+						"my"
+					],
+					"after": "from work.",
+					"answer": "of mine"
+				},
+				{
+					"before": "",
+					"options": [
+						"None",
+						"Neither",
+						"Every"
+					],
+					"after": "of the two roads is open.",
+					"answer": "Neither"
+				},
+				{
+					"before": "The",
+					"options": [
+						"judge",
+						"of judge",
+						"judge's"
+					],
+					"after": "decision came late.",
+					"answer": "judge's"
+				},
+				{
+					"before": "We take a",
+					"options": [
+						"ten-minute",
+						"ten-minutes",
+						"ten minute"
+					],
+					"after": "break.",
+					"answer": "ten-minute"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "In the jury room · en la sala del jurado",
+				"items": [
+					{
+						"de": "deliberate",
+						"en": "deliberar",
+						"eg": "The jurors *deliberated* for two days."
+					},
+					{
+						"de": "outvote",
+						"en": "ganar una votación a los demás",
+						"eg": "In a club, the majority can *outvote* the rest."
+					},
+					{
+						"de": "waver",
+						"en": "vacilar",
+						"eg": "He *wavered* before he voted."
+					},
+					{
+						"de": "yield",
+						"en": "ceder",
+						"eg": "She finally *yielded* to the group."
+					},
+					{
+						"de": "hold out",
+						"en": "resistirse a ceder",
+						"eg": "One juror *held out* for a day."
+					},
+					{
+						"de": "listen carefully",
+						"en": "escuchar con atención",
+						"eg": "Good jurors *listen carefully*."
+					}
+				]
+			},
+			{
+				"title": "At trial · en el juicio",
+				"items": [
+					{
+						"de": "cross-examine",
+						"en": "interrogar a un testigo del otro lado",
+						"eg": "The lawyer *cross-examined* the witness."
+					},
+					{
+						"de": "closing argument",
+						"en": "alegato final",
+						"eg": "The lawyer gave a strong *closing argument*."
+					},
+					{
+						"de": "testimony",
+						"en": "testimonio",
+						"eg": "Her *testimony* took an hour."
+					},
+					{
+						"de": "recess",
+						"en": "receso",
+						"eg": "The judge called a ten-minute *recess*."
+					},
+					{
+						"de": "adjourn",
+						"en": "levantar la sesión",
+						"eg": "The judge *adjourned* the court."
+					},
+					{
+						"de": "overrule",
+						"en": "rechazar, anular",
+						"eg": "The judge did not agree and *overruled* the lawyer."
+					}
+				]
+			},
+			{
+				"title": "Quantity words · palabras de cantidad",
+				"items": [
+					{
+						"de": "a number of",
+						"en": "varios, cierto número de",
+						"eg": "*A number of* jurors asked a question."
+					},
+					{
+						"de": "a few",
+						"en": "unos pocos",
+						"eg": "A few people left early."
+					},
+					{
+						"de": "a great many",
+						"en": "muchísimos",
+						"eg": "*A great many* people came."
+					},
+					{
+						"de": "a handful of",
+						"en": "un puñado de",
+						"eg": "A *handful of* people came."
+					},
+					{
+						"de": "the rest of",
+						"en": "el resto de",
+						"eg": "*The rest of* the jurors agreed."
+					},
+					{
+						"de": "either of",
+						"en": "cualquiera de los dos",
+						"eg": "*Either of* the two dates works."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: deliberate · yield · testimony · recess · handful · either.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The jurors will",
+					"after": "in a private room.",
+					"answer": "deliberate"
+				},
+				{
+					"before": "After a long talk, she decided to",
+					"after": "and vote with the others.",
+					"answer": "yield"
+				},
+				{
+					"before": "Her",
+					"after": "took more than an hour.",
+					"answer": "testimony"
+				},
+				{
+					"before": "The judge called a",
+					"after": "for lunch.",
+					"answer": "recess"
+				},
+				{
+					"before": "A",
+					"after": "of jurors asked to see the photo again.",
+					"answer": "handful"
+				},
+				{
+					"before": "",
+					"after": "of the two days is fine for me.",
+					"answer": "Either"
+				}
+			],
+			"note": "Usa la forma que encaja con el resto de la frase."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 6: las cleft sentences, la inversión, las palabras de prudencia, los relativos formales, el inglés americano y los conectores formales.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "It ___ Ana who found the book. (was / is)",
+					"answer": "was"
+				},
+				{
+					"prompt": "Not only ___ he late, but he also forgot the keys. (was)",
+					"answer": "was"
+				},
+				{
+					"prompt": "Tom admitted ___ the window. (break)",
+					"answer": "breaking"
+				},
+				{
+					"prompt": "Birds ___ to fly south in winter. (tend)",
+					"answer": "tend"
+				},
+				{
+					"prompt": "The woman to ___ I spoke works here. (who / whom)",
+					"answer": "whom"
+				},
+				{
+					"prompt": "(US) We live in an ___, on the fifth floor. (flat / apartment)",
+					"answer": "apartment"
+				},
+				{
+					"prompt": "The case is old. ___, it still matters. (Nevertheless / Moreover)",
+					"answer": "Nevertheless"
+				},
+				{
+					"prompt": "He was charged ___ burglary. (with)",
+					"answer": "with"
+				}
+			]
+		},
+		"write": {
+			"title": "A day at court",
+			"intro": "Lee cómo Ana cuenta una visita al tribunal, con palabras de cantidad y grupos de nombres. Luego escribe cinco frases sobre un día largo en tu vida, con every, each of, none of, a ...-hour... y on the whole.",
+			"model": {
+				"by": "Ana, after the visit",
+				"de": "Every juror listens to the whole trial.\nEach of them has one vote.\nNone of the visitors could speak in the courtroom.\nIt was a two-hour visit, and a long one.\nOn the whole, I liked it.",
+				"en": "Cada miembro del jurado escucha todo el juicio. Cada uno tiene un voto. Ninguno de los visitantes pudo hablar en la sala. Fue una visita de dos horas, y larga. En general, me gustó."
+			},
+			"task": {
+				"title": "A long day",
+				"instruction": "Cinco frases con palabras de cantidad.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Every",
+						"after": ""
+					},
+					{
+						"before": "Each of",
+						"after": ""
+					},
+					{
+						"before": "None of",
+						"after": ""
+					},
+					{
+						"before": "It was a",
+						"after": ""
+					},
+					{
+						"before": "On the whole,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Every student arrived on time. Each of us had a question. None of the questions was easy. It was a three-hour class, and a good one. On the whole, I learned a lot."
+			},
+			"checklist": [
+				"después de *every* va un nombre en **singular**; después de *each of* o *none of*, un plural",
+				"la medida delante del nombre va con **guion** y sin *-s*: *a two-hour visit*",
+				"con *each of* y *every*, el verbo va en **singular**"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo usar whole, all the, each of, every, none y neither con el verbo correcto",
+		"Puedo decir una medida delante de un nombre: a three-hour drive, a ten-minute walk",
+		"Puedo elegir entre of y 's: the door of the court, the judge's decision",
+		"Puedo explicar cómo un jurado decide entre todos"
+	]
+}

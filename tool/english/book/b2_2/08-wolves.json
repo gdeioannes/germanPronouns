@@ -1,0 +1,1671 @@
+{
+	"id": "wolves",
+	"long": true,
+	"n": 8,
+	"title": "Some studies suggest",
+	"subtitle": "Un argumento con dos lados (prudencia y conectores) y el ensayo argumentativo (introducción, razones, objeción, conclusión)",
+	"world": "Lamar Valley, Yellowstone National Park, Wyoming",
+	"accent": "blue",
+	"quiz": "en_b2_2_discourse",
+	"listenQuiz": "en_b2_2_listen_debate",
+	"speakQuiz": "en_b2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Animals, the park, a debate",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_wolves",
+				"for": "Wolves back in Yellowstone",
+				"note": "El texto largo sobre los lobos en Yellowstone, con preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Some studies suggest, arguably, tend to",
+				"note": "Elige la expresión prudente que encaja en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_write_essay",
+				"for": "The argumentative essay",
+				"note": "Escribe un ensayo corto con introducción, razones, objeción y conclusión."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "The count sheet",
+				"note": "Más frases con conectores para leer un informe con cuidado."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Exercises 2 and 3",
+				"note": "Más práctica de las expresiones prudentes."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Exercise 4",
+				"note": "Más práctica para suavizar una afirmación."
+			},
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Exercises 6 and 7",
+				"note": "Más práctica de los conectores."
+			},
+			{
+				"quiz": "en_b2_2_listen_debate",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha un debate en una biblioteca: Ellen, Raj y Carla. No son de la clase de Ms. Grant."
+			},
+			{
+				"quiz": "en_b2_2_dictation_debate",
+				"for": "Exercise 5 · Dictation",
+				"note": "Escribe lo que oyes del mismo debate."
+			},
+			{
+				"quiz": "en_b2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta un debate largo con conectores."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un parque natural, de quien lo cuida y de un debate. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "Animals · animales",
+				"items": [
+					{
+						"de": "cougar",
+						"en": "puma",
+						"image": "enb_cougar"
+					},
+					{
+						"de": "pronghorn",
+						"en": "berrendo (antílope americano)",
+						"image": "enb_pronghorn"
+					},
+					{
+						"de": "grizzly",
+						"en": "oso pardo",
+						"image": "enb_grizzly"
+					},
+					{
+						"de": "otter",
+						"en": "nutria",
+						"image": "enb_otter"
+					},
+					{
+						"de": "osprey",
+						"en": "águila pescadora",
+						"image": "enb_osprey"
+					},
+					{
+						"de": "raven",
+						"en": "cuervo",
+						"image": "enb_raven"
+					},
+					{
+						"de": "bighorn sheep",
+						"en": "borrego cimarrón",
+						"image": "enb_bighorn_sheep"
+					},
+					{
+						"de": "beaver",
+						"en": "castor",
+						"image": "enb_beaver"
+					},
+					{
+						"de": "magpie",
+						"en": "urraca",
+						"image": "enb_magpie"
+					}
+				]
+			},
+			{
+				"title": "The park · el parque",
+				"items": [
+					{
+						"de": "field guide",
+						"en": "guía de campo",
+						"image": "enb_field_guide"
+					},
+					{
+						"de": "spotting scope",
+						"en": "telescopio de observación",
+						"image": "enb_spotting_scope"
+					},
+					{
+						"de": "tracks",
+						"en": "huellas",
+						"image": "enb_tracks"
+					},
+					{
+						"de": "boundary",
+						"en": "límite",
+						"image": "enb_boundary"
+					},
+					{
+						"de": "aspen",
+						"en": "álamo temblón",
+						"image": "enb_aspen"
+					},
+					{
+						"de": "cottonwood",
+						"en": "álamo de río",
+						"image": "enb_cottonwood"
+					},
+					{
+						"de": "carcass",
+						"en": "cuerpo de un animal muerto",
+						"image": "enb_carcass"
+					},
+					{
+						"de": "carnivore",
+						"en": "carnívoro",
+						"image": "enb_carnivore"
+					},
+					{
+						"de": "scavenger",
+						"en": "carroñero",
+						"image": "enb_scavenger"
+					}
+				]
+			},
+			{
+				"title": "A debate · un debate",
+				"items": [
+					{
+						"de": "predator",
+						"en": "depredador",
+						"image": "enb_predator"
+					},
+					{
+						"de": "prey",
+						"en": "presa (animal cazado)",
+						"image": "enb_prey"
+					},
+					{
+						"de": "species",
+						"en": "especie (igual en plural)",
+						"image": "enb_species"
+					},
+					{
+						"de": "extinction",
+						"en": "extinción",
+						"image": "enb_extinction"
+					},
+					{
+						"de": "recovery",
+						"en": "recuperación",
+						"image": "enb_recovery"
+					},
+					{
+						"de": "rancher",
+						"en": "ganadero",
+						"image": "enb_rancher"
+					},
+					{
+						"de": "stance",
+						"en": "postura",
+						"image": "enb_stance"
+					},
+					{
+						"de": "uncertainty",
+						"en": "incertidumbre",
+						"image": "enb_uncertainty"
+					},
+					{
+						"de": "ecologist",
+						"en": "ecólogo",
+						"image": "enb_ecologist"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "The wolves disappeared from the park.",
+				"en": "Los lobos desaparecieron del parque."
+			},
+			{
+				"de": "Rangers reintroduced wolves in 1995.",
+				"en": "Los guardaparques reintrodujeron lobos en 1995."
+			},
+			{
+				"de": "The elk population declined.",
+				"en": "La población de alces disminuyó."
+			},
+			{
+				"de": "The beavers returned to the creek.",
+				"en": "Los castores volvieron al arroyo."
+			},
+			{
+				"de": "The young trees are slowly recovering.",
+				"en": "Los árboles jóvenes se están recuperando poco a poco."
+			},
+			{
+				"de": "Some ranchers worry about their cattle.",
+				"en": "Algunos ganaderos se preocupan por su ganado."
+			},
+			{
+				"de": "Scientists count the animals every year.",
+				"en": "Los científicos cuentan los animales cada año."
+			},
+			{
+				"de": "The park protects many species.",
+				"en": "El parque protege muchas especies."
+			},
+			{
+				"de": "Wolves hunt in packs.",
+				"en": "Los lobos cazan en manada."
+			},
+			{
+				"de": "Both sides defend their views.",
+				"en": "Los dos lados defienden sus puntos de vista."
+			}
+		],
+		"more": "Also in the park · también en el parque"
+	},
+	"opener": {
+		"photo": "b2en42_wolves_opener",
+		"caption": "Bison in the Lamar Valley in Yellowstone National Park, Wyoming.",
+		"questions": [
+			"Are there any animals in the picture?",
+			"Is there a stream in the meadow?",
+			"What can you see on the hill?"
+		],
+		"fact": "El Parque Nacional de Yellowstone se fundó en 1872 y es uno de los más antiguos del mundo. Se extiende sobre todo por Wyoming. El valle de Lamar es un buen lugar para ver bisontes.",
+		"en": {
+			"caption": "Bisontes en el valle de Lamar, en el Parque Nacional de Yellowstone, Wyoming.",
+			"questions": [
+				"¿Hay animales en la foto?",
+				"¿Hay un arroyo en la pradera?",
+				"¿Qué se ve en la colina?"
+			]
+		},
+		"labels": [
+			{
+				"de": "cloud",
+				"en": "nube",
+				"x": 50,
+				"y": 5,
+				"image": "wolke"
+			},
+			{
+				"de": "hill",
+				"en": "colina",
+				"x": 55,
+				"y": 14,
+				"image": "enb_hill"
+			},
+			{
+				"de": "forest",
+				"en": "bosque",
+				"x": 30,
+				"y": 25,
+				"image": "bk_wald"
+			},
+			{
+				"de": "slope",
+				"en": "ladera",
+				"x": 30,
+				"y": 40
+			},
+			{
+				"de": "pine trees",
+				"en": "pinos",
+				"x": 90,
+				"y": 48,
+				"side": "left",
+				"image": "kiefer"
+			},
+			{
+				"de": "herd",
+				"en": "manada, rebaño",
+				"x": 80,
+				"y": 63,
+				"side": "left",
+				"image": "enb_herd"
+			},
+			{
+				"de": "bison",
+				"en": "bisonte",
+				"x": 60,
+				"y": 70,
+				"image": "enb_bison"
+			},
+			{
+				"de": "stream",
+				"en": "arroyo",
+				"x": 62,
+				"y": 80,
+				"image": "enb_stream"
+			},
+			{
+				"de": "meadow",
+				"en": "pradera",
+				"x": 30,
+				"y": 90,
+				"image": "bk_wiese"
+			}
+		]
+	},
+	"reading": {
+		"title": "Heroes or villains?",
+		"intro": "Ms. Grant lleva a la clase al valle de Lamar, en Yellowstone. Allí los lobos volvieron en 1995, y todavía hoy los expertos discuten qué cambiaron.",
+		"photos": [
+			{
+				"photo": "b2en42_wolves_read1",
+				"caption": "A young gray wolf in the snow in Yellowstone."
+			},
+			{
+				"photo": "b2en42_wolves_read2",
+				"caption": "A beaver pond in the Lamar Valley."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This is the Lamar Valley, in Yellowstone. By the 1920s, the wolves were gone from the park."
+			},
+			{
+				"who": "Omar",
+				"de": "Gone? Why?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "People had hunted them for years. Then, in January 1995, fourteen gray wolves came from Canada. Seventeen more came in 1996."
+			},
+			{
+				"who": "Tom",
+				"de": "And the park changed completely. Wolves saved Yellowstone!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Careful, Tom. Some studies suggest that the wolves changed a great deal. Others suggest that the story is more complicated."
+			},
+			{
+				"who": "Ana",
+				"de": "What changed?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "The number of elk fell. Arguably the wolves played a part, but harsh winters, drought, hunting and other predators mattered too."
+			},
+			{
+				"who": "Omar",
+				"de": "And the plants?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "In some places young trees grew back. Admittedly, the recovery has been uneven. Nevertheless, beavers returned, and some studies report more birds."
+			},
+			{
+				"who": "Ana",
+				"de": "So the wolves helped."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It seems so, to some extent. On the other hand, some wolves have killed cattle and sheep, and ranchers worry."
+			},
+			{
+				"who": "Tom",
+				"de": "So who is right?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Both sides have a point. The truth probably lies between the two views."
+			},
+			{
+				"who": "Ana",
+				"de": "Then what do we write in our essay?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Give two reasons, answer the objection, and end with a careful conclusion."
+			},
+			{
+				"who": "Omar",
+				"de": "And no contractions!"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Exactly. It is a formal essay."
+			},
+			{
+				"who": "Tom",
+				"de": "Then I will write: wolves are neither heroes nor villains."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Good. And hedge it: they tend to look like both, depending on who you ask."
+			}
+		],
+		"en": "Ms. Grant: Este es el valle de Lamar, en Yellowstone. Hacia la década de 1920, los lobos habían desaparecido del parque. · Omar: ¿Desaparecido? ¿Por qué? · Ms. Grant: La gente los había cazado durante años. Luego, en enero de 1995, llegaron catorce lobos grises de Canadá. En 1996 llegaron diecisiete más. · Tom: Y el parque cambió por completo. ¡Los lobos salvaron Yellowstone! · Ms. Grant: Cuidado, Tom. Algunos estudios sugieren que los lobos cambiaron mucho. Otros sugieren que la historia es más complicada. · Ana: ¿Qué cambió? · Ms. Grant: El número de alces bajó. Se puede argumentar que los lobos influyeron, pero los inviernos duros, la sequía, la caza y otros depredadores también contaron. · Omar: ¿Y las plantas? · Ms. Grant: En algunos lugares crecieron otra vez árboles jóvenes. Es cierto que la recuperación ha sido desigual. Aun así, volvieron los castores, y algunos estudios informan de más aves. · Ana: Entonces los lobos ayudaron. · Ms. Grant: Parece que sí, hasta cierto punto. Por otro lado, algunos lobos han matado vacas y ovejas, y los ganaderos se preocupan. · Tom: ¿Y quién tiene razón? · Ms. Grant: Los dos lados tienen algo de razón. Probablemente la verdad está entre las dos posturas. · Ana: ¿Y qué escribimos en nuestro ensayo? · Ms. Grant: Da dos razones, responde a la objeción y termina con una conclusión prudente. · Omar: ¡Y sin contracciones! · Ms. Grant: Exacto. Es un ensayo formal. · Tom: Entonces escribiré: los lobos no son ni héroes ni villanos. · Ms. Grant: Bien. Y matízalo: suelen parecer las dos cosas, según a quién le preguntes.",
+		"fact": "En enero de 1995 llegaron a Yellowstone 14 lobos grises de Canadá, y en 1996 otros 17. Los científicos todavía discuten cuánto cambiaron el parque.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "By the 1920s, the wolves were",
+						"options": [
+							"gone from the park",
+							"very common",
+							"in Canada only"
+						],
+						"after": ".",
+						"answer": "gone from the park"
+					},
+					{
+						"before": "In January 1995, fourteen wolves came from",
+						"options": [
+							"Wyoming",
+							"Canada",
+							"Alaska"
+						],
+						"after": ".",
+						"answer": "Canada"
+					},
+					{
+						"before": "Some studies suggest that the story is",
+						"options": [
+							"simple",
+							"finished",
+							"more complicated"
+						],
+						"after": ".",
+						"answer": "more complicated"
+					},
+					{
+						"before": "The number of elk fell, and the wolves",
+						"options": [
+							"were arguably part of the reason",
+							"did everything",
+							"had no effect at all"
+						],
+						"after": ".",
+						"answer": "were arguably part of the reason"
+					},
+					{
+						"before": "Ranchers worry because some wolves have killed",
+						"options": [
+							"beavers",
+							"cattle and sheep",
+							"trout"
+						],
+						"after": ".",
+						"answer": "cattle and sheep"
+					},
+					{
+						"before": "Ms. Grant says the truth probably lies",
+						"options": [
+							"with the ranchers",
+							"with Tom",
+							"between the two views"
+						],
+						"after": ".",
+						"answer": "between the two views"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "People had",
+						"after": "the wolves for years.",
+						"answer": "hunted"
+					},
+					{
+						"before": "Seventeen more wolves came in",
+						"after": ".",
+						"answer": "1996"
+					},
+					{
+						"before": "The recovery of the young trees has been",
+						"after": ".",
+						"answer": "uneven"
+					},
+					{
+						"before": "The",
+						"after": "returned, and some studies report more birds.",
+						"answer": "beavers"
+					},
+					{
+						"before": "An essay needs two reasons and an",
+						"after": ".",
+						"answer": "objection"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The argument with two sides",
+			"subheading": "Repaso: las expresiones prudentes y los conectores, para dar los dos lados de un tema",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Two sides, carefully",
+					"head": [
+						{
+							"text": "para…"
+						},
+						{
+							"text": "expresión"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"presentar un lado",
+							"Some people argue that…",
+							"**Some people argue that** wolves helped the park."
+						],
+						[
+							"presentar el otro",
+							"Others, however, …",
+							"**Others, however,** point to the cattle."
+						],
+						[
+							"suavizar",
+							"some studies suggest, arguably",
+							"**Some studies suggest** that more birds returned."
+						],
+						[
+							"decir «suelen»",
+							"tend to, it seems",
+							"Wolves **tend to** avoid people."
+						],
+						[
+							"conceder y seguir",
+							"admittedly… nevertheless",
+							"**Admittedly**, it is unclear. **Nevertheless**, it matters."
+						],
+						[
+							"contrastar",
+							"on the one hand… on the other hand",
+							"**On the one hand**, it helps. **On the other hand**, it costs."
+						]
+					],
+					"note": "Un buen argumento no dice «siempre» ni «nunca»: da los dos lados y matiza."
+				},
+				{
+					"kind": "pairs",
+					"title": "Too strong, or careful?",
+					"rows": [
+						{
+							"a": "Wolves saved the park.",
+							"b": "Wolves arguably helped the park."
+						},
+						{
+							"a": "The trees came back.",
+							"b": "Some studies suggest that the trees partly recovered."
+						},
+						{
+							"a": "Ranchers hate wolves.",
+							"b": "Many ranchers tend to worry about wolves."
+						},
+						{
+							"a": "Everyone agrees.",
+							"b": "It seems that most people agree."
+						}
+					],
+					"note": "A la izquierda, una afirmación demasiado fuerte. A la derecha, la misma idea con prudencia."
+				},
+				{
+					"kind": "slots",
+					"title": "The shape of one argument",
+					"head": [
+						"paso",
+						"conector",
+						"idea"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Claim"
+								},
+								{
+									"de": "Some studies suggest",
+									"hot": true
+								},
+								{
+									"de": "that wolves helped the trees."
+								}
+							],
+							"en": "Algunos estudios sugieren que los lobos ayudaron a los árboles."
+						},
+						{
+							"cells": [
+								{
+									"de": "Reason"
+								},
+								{
+									"de": "Moreover,",
+									"hot": true
+								},
+								{
+									"de": "beavers returned to the creek."
+								}
+							],
+							"en": "Además, volvieron los castores al arroyo."
+						},
+						{
+							"cells": [
+								{
+									"de": "Objection"
+								},
+								{
+									"de": "Admittedly,",
+									"hot": true
+								},
+								{
+									"de": "the recovery is uneven."
+								}
+							],
+							"en": "Es cierto que la recuperación es desigual."
+						},
+						{
+							"cells": [
+								{
+									"de": "Answer"
+								},
+								{
+									"de": "Nevertheless,",
+									"hot": true
+								},
+								{
+									"de": "the trend is positive."
+								}
+							],
+							"en": "Aun así, la tendencia es positiva."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«In the other hand»",
+					"text": "La expresión es *on the one hand… **on the other hand***, con *on*, no *in*. Además, *some studies suggest* lleva **plural** y sin *the*: *Some studies suggest that…*, no *the some study suggests*. Y *whereas* (mientras que) une dos ideas opuestas dentro de **una sola** frase: *Some like wolves, whereas others fear them*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Some studies",
+						"options": [
+							"suggests",
+							"suggest",
+							"are suggest"
+						],
+						"after": "that the park changed.",
+						"answer": "suggest"
+					},
+					{
+						"before": "On the one hand, it helps. On the",
+						"options": [
+							"another hands",
+							"others hand",
+							"other hand"
+						],
+						"after": ", it costs money.",
+						"answer": "other hand"
+					},
+					{
+						"before": "Birds",
+						"options": [
+							"tend",
+							"tends",
+							"are tend"
+						],
+						"after": "to avoid people.",
+						"answer": "tend"
+					},
+					{
+						"before": "",
+						"options": [
+							"Always",
+							"Arguably",
+							"Certainly"
+						],
+						"after": "the wolves helped, but nobody is sure.",
+						"answer": "Arguably"
+					},
+					{
+						"before": "The recovery is slow.",
+						"options": [
+							"As for",
+							"Moreover",
+							"Nevertheless"
+						],
+						"after": ", it is real.",
+						"answer": "Nevertheless"
+					},
+					{
+						"before": "It",
+						"options": [
+							"seems",
+							"seem",
+							"seemed to"
+						],
+						"after": "that most visitors want to see wolves.",
+						"answer": "seems"
+					}
+				]
+			},
+			"fact": "Los científicos casi siempre escriben con prudencia: «los datos sugieren», «es posible que», «hasta cierto punto». Es una señal de cuidado, no de debilidad."
+		},
+		{
+			"heading": "The argumentative essay",
+			"subheading": "Un ensayo corto con cinco partes, en un estilo formal y sin contracciones",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Five parts of an essay",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué hace"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"introduction",
+							"presenta la pregunta y tu postura",
+							"Did wolves change Yellowstone? **Arguably**, they did."
+						],
+						[
+							"reason 1",
+							"tu primer argumento",
+							"**First**, the number of elk fell."
+						],
+						[
+							"reason 2",
+							"otro argumento (suma)",
+							"**Moreover**, beavers returned. (Also: **in addition**, **furthermore**.)"
+						],
+						[
+							"objection",
+							"el otro lado, con respeto",
+							"**Admittedly**, ranchers have a point."
+						],
+						[
+							"answer",
+							"por qué sigues pensando igual",
+							"**Nevertheless**, the benefits seem larger."
+						],
+						[
+							"conclusion",
+							"resume con prudencia",
+							"**On the whole**, the evidence is encouraging."
+						]
+					],
+					"note": "Un párrafo, una idea. Cada razón lleva un ejemplo."
+				},
+				{
+					"kind": "pairs",
+					"title": "Formal writing",
+					"rows": [
+						{
+							"a": "don't, can't, it's",
+							"b": "do not, cannot, it is"
+						},
+						{
+							"a": "kids",
+							"b": "children"
+						},
+						{
+							"a": "a lot of",
+							"b": "many, a great deal of"
+						},
+						{
+							"a": "get",
+							"b": "receive, obtain"
+						},
+						{
+							"a": "but",
+							"b": "however, nevertheless"
+						},
+						{
+							"a": "I think",
+							"b": "it seems that, arguably"
+						}
+					],
+					"note": "A la izquierda, la lengua hablada. A la derecha, la lengua de un ensayo."
+				},
+				{
+					"kind": "pairs",
+					"title": "A good opening and a good ending",
+					"rows": [
+						{
+							"a": "Opening: Many people believe that…",
+							"b": "Ending: On the whole, it seems that…"
+						},
+						{
+							"a": "Opening: It is often said that…",
+							"b": "Ending: To sum up, the evidence suggests that…"
+						}
+					],
+					"note": "Empieza con la pregunta o con una opinión común; termina con la idea principal, con prudencia."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Wolves don't»",
+					"text": "En un ensayo formal no se usan contracciones: escribe *do not*, *cannot*, *it is*. Tampoco empieces cada frase con *I think*: una expresión como *arguably* o *it seems that* suena más formal. Y no pongas una coma entre el sujeto y el verbo: *Wolves, are…* es un error."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The last part of an essay is the",
+						"options": [
+							"objection",
+							"title",
+							"conclusion"
+						],
+						"after": ".",
+						"answer": "conclusion"
+					},
+					{
+						"before": "In a formal essay, write",
+						"options": [
+							"do not",
+							"don't",
+							"dont"
+						],
+						"after": "instead of the short form.",
+						"answer": "do not"
+					},
+					{
+						"before": "",
+						"options": [
+							"On the whole",
+							"Moreover",
+							"As for"
+						],
+						"after": ", the second reason is that beavers returned.",
+						"answer": "Moreover"
+					},
+					{
+						"before": "To give the other side, write:",
+						"options": [
+							"Meanwhile",
+							"Finally",
+							"Admittedly"
+						],
+						"after": ", ranchers have a point.",
+						"answer": "Admittedly"
+					},
+					{
+						"before": "A formal word for «kids» is",
+						"options": [
+							"children",
+							"boys",
+							"guys"
+						],
+						"after": ".",
+						"answer": "children"
+					},
+					{
+						"before": "An essay has",
+						"options": [
+							"all ideas in one paragraph",
+							"one idea in every paragraph",
+							"no conclusion"
+						],
+						"after": ".",
+						"answer": "one idea in every paragraph"
+					}
+				]
+			},
+			"fact": "En muchos exámenes y trabajos de la universidad se pide un ensayo de 200 a 300 palabras con esta misma estructura. Con la práctica, escribirlo lleva solo unos minutos."
+		}
+	],
+	"document": {
+		"photo": "b2en42_wolves_doc",
+		"caption": "A ranger's wildlife count sheet",
+		"tall": true,
+		"intro": "Una hoja de conteo de fauna del valle de Lamar. El guardaparques, la fecha y los números son inventados; los animales son de los que viven allí.",
+		"fact": "Los guardaparques cuentan los animales a primera hora, cuando están más activos. Los números de una hoja como esta ayudan a ver, año tras año, si una población sube o baja.",
+		"tasks": [
+			{
+				"title": "About the count sheet",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The count was made on July",
+						"after": ".",
+						"answer": "12"
+					},
+					{
+						"before": "The ranger counted",
+						"after": "bison.",
+						"answer": "212"
+					},
+					{
+						"before": "There were",
+						"after": "elk, near the river.",
+						"answer": "37"
+					},
+					{
+						"before": "The ranger saw one",
+						"after": "and a new dam.",
+						"answer": "beaver"
+					},
+					{
+						"before": "The ranger did not see a wolf, only fresh",
+						"after": ".",
+						"answer": "tracks"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The weather was",
+						"options": [
+							"clear",
+							"snowy",
+							"stormy"
+						],
+						"after": ".",
+						"answer": "clear"
+					},
+					{
+						"before": "The count started at",
+						"options": [
+							"noon",
+							"6:00 a.m.",
+							"9:00 p.m."
+						],
+						"after": ".",
+						"answer": "6:00 a.m."
+					},
+					{
+						"before": "The most common animal was the",
+						"options": [
+							"elk",
+							"coyote",
+							"bison"
+						],
+						"after": ".",
+						"answer": "bison"
+					},
+					{
+						"before": "The ranger counted two",
+						"options": [
+							"coyotes",
+							"eagles",
+							"pronghorn"
+						],
+						"after": ".",
+						"answer": "coyotes"
+					},
+					{
+						"before": "The beavers have",
+						"options": [
+							"left the creek",
+							"repaired the dam",
+							"eaten the trout"
+						],
+						"after": ".",
+						"answer": "repaired the dam"
+					},
+					{
+						"before": "Visitors should",
+						"options": [
+							"feed the animals",
+							"stay close to the animals",
+							"keep their distance"
+						],
+						"after": ".",
+						"answer": "keep their distance"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que completa la frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "A wolf is a",
+					"options": [
+						"habitat",
+						"predator",
+						"rancher"
+					],
+					"after": "that hunts other animals.",
+					"answer": "predator"
+				},
+				{
+					"before": "The elk is the wolf's",
+					"options": [
+						"view",
+						"habitat",
+						"prey"
+					],
+					"after": ".",
+					"answer": "prey"
+				},
+				{
+					"before": "A group of bison is a",
+					"options": [
+						"herd",
+						"pack",
+						"flock"
+					],
+					"after": ".",
+					"answer": "herd"
+				},
+				{
+					"before": "The place where an animal lives is its",
+					"options": [
+						"recovery",
+						"habitat",
+						"dam"
+					],
+					"after": ".",
+					"answer": "habitat"
+				},
+				{
+					"before": "A person who raises cattle is a",
+					"options": [
+						"ranger",
+						"predator",
+						"rancher"
+					],
+					"after": ".",
+					"answer": "rancher"
+				},
+				{
+					"before": "When the last animal of a species dies, we speak of",
+					"options": [
+						"extinction",
+						"recovery",
+						"stance"
+					],
+					"after": ".",
+					"answer": "extinction"
+				},
+				{
+					"before": "The ranger looked at the animals through a",
+					"options": [
+						"carcass",
+						"spotting scope",
+						"boundary"
+					],
+					"after": ".",
+					"answer": "spotting scope"
+				},
+				{
+					"before": "After the fire, the forest began to",
+					"options": [
+						"hunt",
+						"blame",
+						"recover"
+					],
+					"after": "slowly.",
+					"answer": "recover"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta: tend · seems · arguably · suggest · admittedly · nevertheless · moreover · extent. Una palabra puede llevar mayúscula al principio de la frase.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Wolves",
+					"after": "to live in packs.",
+					"answer": "tend"
+				},
+				{
+					"before": "It",
+					"after": "that the elk population fell.",
+					"answer": "seems"
+				},
+				{
+					"before": "",
+					"after": ", the wolves helped the park.",
+					"answer": "Arguably"
+				},
+				{
+					"before": "Some studies",
+					"after": "that more birds returned.",
+					"answer": "suggest"
+				},
+				{
+					"before": "",
+					"after": ", the recovery is slow.",
+					"answer": "Admittedly"
+				},
+				{
+					"before": "It is slow.",
+					"after": ", it is real.",
+					"answer": "Nevertheless"
+				},
+				{
+					"before": "The beavers returned.",
+					"after": ", some birds came back.",
+					"answer": "Moreover"
+				},
+				{
+					"before": "To some",
+					"after": ", the wolves changed the park.",
+					"answer": "extent"
+				}
+			]
+		},
+		{
+			"title": "Careful words",
+			"instruction": "Une cada expresión en inglés con su significado.",
+			"kind": "match",
+			"left": [
+				"arguably",
+				"to some extent",
+				"tend to",
+				"it seems that",
+				"on the other hand",
+				"whereas"
+			],
+			"right": [
+				"suelen",
+				"por otro lado",
+				"mientras que",
+				"se puede argumentar que",
+				"parece que",
+				"hasta cierto punto"
+			],
+			"answers": [
+				3,
+				5,
+				0,
+				4,
+				1,
+				2
+			]
+		},
+		{
+			"title": "Make it careful",
+			"instruction": "Escribe la palabra que falta para hacer la frase más prudente.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "The wolf is the best symbol of the park. → The wolf is ___ the best symbol of the park.",
+					"answer": "arguably"
+				},
+				{
+					"prompt": "The trees came back. → ___ studies suggest that they partly recovered.",
+					"answer": "Some"
+				},
+				{
+					"prompt": "Wolves avoid people. → Wolves ___ to avoid people.",
+					"answer": "tend"
+				},
+				{
+					"prompt": "Everybody agrees. → It ___ that most people agree.",
+					"answer": "seems"
+				},
+				{
+					"prompt": "The wolves caused everything. → The wolves changed things to some ___.",
+					"answer": "extent"
+				},
+				{
+					"prompt": "It helps. It also costs money. → On the one hand, it helps; on the ___ hand, it costs money.",
+					"answer": "other"
+				},
+				{
+					"prompt": "The recovery is uneven, but it is real. → ___, the recovery is uneven. Nevertheless, it is real.",
+					"answer": "Admittedly"
+				}
+			]
+		},
+		{
+			"title": "A library debate",
+			"instruction": "Escucha la grabación otra vez: Ellen, Raj y Carla (no son los de la clase) hablan de los sopladores de hojas de un pueblo. Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Raj says that the ___ is the main problem.",
+					"answer": "noise"
+				},
+				{
+					"prompt": "Battery blowers are much ___.",
+					"answer": "quieter"
+				},
+				{
+					"prompt": "Carla has three ___.",
+					"answer": "employees"
+				},
+				{
+					"prompt": "The compromise is a ___ ban.",
+					"answer": "summer"
+				},
+				{
+					"prompt": "The vote is forty-one in favor, thirty-eight against and five ___.",
+					"answer": "abstentions"
+				},
+				{
+					"prompt": "The town could help the businesses buy new ___.",
+					"answer": "equipment"
+				}
+			]
+		},
+		{
+			"title": "Adding or contrasting?",
+			"instruction": "Escribe cada conector en la columna que corresponde.",
+			"kind": "sort",
+			"columns": [
+				"adds an idea",
+				"contrasts or concedes"
+			],
+			"words": [
+				"moreover",
+				"nevertheless",
+				"admittedly",
+				"in addition",
+				"however",
+				"furthermore",
+				"on the other hand",
+				"whereas"
+			],
+			"answers": [
+				0,
+				1,
+				1,
+				0,
+				1,
+				0,
+				1,
+				1
+			]
+		},
+		{
+			"title": "Formal or informal?",
+			"instruction": "Rodea la forma que se usa en un ensayo formal.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Wolves",
+					"options": [
+						"don't",
+						"dont",
+						"do not"
+					],
+					"after": "live in cities.",
+					"answer": "do not"
+				},
+				{
+					"before": "Many",
+					"options": [
+						"children",
+						"kids",
+						"guys"
+					],
+					"after": "visit the park every summer.",
+					"answer": "children"
+				},
+				{
+					"before": "It",
+					"options": [
+						"'s",
+						"is",
+						"s"
+					],
+					"after": "a complex question.",
+					"answer": "is"
+				},
+				{
+					"before": "The park",
+					"options": [
+						"got",
+						"has gotten",
+						"received"
+					],
+					"after": "many visitors last year.",
+					"answer": "received"
+				},
+				{
+					"before": "",
+					"options": [
+						"It seems that",
+						"I think",
+						"Maybe"
+					],
+					"after": "the wolves had some effect.",
+					"answer": "It seems that"
+				},
+				{
+					"before": "The recovery is slow.",
+					"options": [
+						"But",
+						"Nevertheless",
+						"So"
+					],
+					"after": ", it is real.",
+					"answer": "Nevertheless"
+				},
+				{
+					"before": "We",
+					"options": [
+						"cant",
+						"can't",
+						"cannot"
+					],
+					"after": "be sure.",
+					"answer": "cannot"
+				},
+				{
+					"before": "A",
+					"options": [
+						"great deal of",
+						"lot of",
+						"bunch of"
+					],
+					"after": "evidence supports this view.",
+					"answer": "great deal of"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Nature and change · naturaleza y cambio",
+				"items": [
+					{
+						"de": "reintroduce",
+						"en": "reintroducir",
+						"eg": "Rangers *reintroduced* the wolves."
+					},
+					{
+						"de": "diminish",
+						"en": "disminuir",
+						"eg": "The herd began to *diminish*."
+					},
+					{
+						"de": "thrive",
+						"en": "prosperar",
+						"eg": "Beavers *thrive* near water."
+					},
+					{
+						"de": "conserve",
+						"en": "conservar",
+						"eg": "The law *conserves* the park."
+					},
+					{
+						"de": "harm",
+						"en": "dañar",
+						"eg": "Some wolves *harm* the herds."
+					},
+					{
+						"de": "balance",
+						"en": "equilibrio",
+						"eg": "Nature needs *balance*."
+					}
+				]
+			},
+			{
+				"title": "An argument · un argumento",
+				"items": [
+					{
+						"de": "speculation",
+						"en": "especulación",
+						"eg": "This is only *speculation*."
+					},
+					{
+						"de": "factor",
+						"en": "factor",
+						"eg": "Drought was one *factor*."
+					},
+					{
+						"de": "objection",
+						"en": "objeción",
+						"eg": "Answer the main *objection*."
+					},
+					{
+						"de": "summary",
+						"en": "resumen",
+						"eg": "End with a short *summary*."
+					},
+					{
+						"de": "trend",
+						"en": "tendencia",
+						"eg": "The *trend* is positive."
+					},
+					{
+						"de": "balanced",
+						"en": "equilibrado",
+						"eg": "This is a *balanced* view."
+					}
+				]
+			},
+			{
+				"title": "Careful words · palabras de prudencia",
+				"items": [
+					{
+						"de": "presumably",
+						"en": "presumiblemente",
+						"eg": "*Presumably*, they are right."
+					},
+					{
+						"de": "purportedly",
+						"en": "supuestamente",
+						"eg": "*Purportedly*, the wolves left."
+					},
+					{
+						"de": "roughly",
+						"en": "más o menos",
+						"eg": "*Roughly* half of the trees recovered."
+					},
+					{
+						"de": "largely",
+						"en": "en gran parte",
+						"eg": "It is *largely* true."
+					},
+					{
+						"de": "partly",
+						"en": "en parte",
+						"eg": "The wolves are *partly* responsible."
+					},
+					{
+						"de": "somewhat",
+						"en": "algo, un poco",
+						"eg": "The effect is *somewhat* unclear."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: reintroduce · diminish · balance · objection · trend · roughly.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Rangers decided to",
+					"after": "the wolves.",
+					"answer": "reintroduce"
+				},
+				{
+					"before": "The number of elk began to",
+					"after": ".",
+					"answer": "diminish"
+				},
+				{
+					"before": "A healthy park needs a good",
+					"after": "between animals and plants.",
+					"answer": "balance"
+				},
+				{
+					"before": "Answer the main",
+					"after": "in your second paragraph.",
+					"answer": "objection"
+				},
+				{
+					"before": "The",
+					"after": "over ten years is positive.",
+					"answer": "trend"
+				},
+				{
+					"before": "",
+					"after": "half of the young trees survived.",
+					"answer": "Roughly"
+				}
+			],
+			"note": "Una palabra empieza con mayúscula."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 7: las cleft sentences, la inversión, los relativos formales, el inglés americano, la ley y las palabras de cantidad.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "It was Tom ___ broke the window. (who)",
+					"answer": "who"
+				},
+				{
+					"prompt": "Never ___ I seen such a view. (have)",
+					"answer": "have"
+				},
+				{
+					"prompt": "The man ___ whom I spoke is a ranger. (to)",
+					"answer": "to"
+				},
+				{
+					"prompt": "(US) Take out the ___ before you leave. (rubbish / trash)",
+					"answer": "trash"
+				},
+				{
+					"prompt": "The jury found him guilty ___ burglary. (of)",
+					"answer": "of"
+				},
+				{
+					"prompt": "Each of the jurors ___ a vote. (has / have)",
+					"answer": "has"
+				},
+				{
+					"prompt": "It was a three-___ drive. (hour)",
+					"answer": "hour"
+				},
+				{
+					"prompt": "The whole trial ___ three weeks. (take)",
+					"answer": "took"
+				}
+			]
+		},
+		"write": {
+			"title": "A short essay",
+			"intro": "Lee cómo Omar escribe un ensayo muy corto con la estructura de este capítulo. Luego escribe cinco frases sobre un tema que se pueda discutir, con some people argue, admittedly, nevertheless, moreover y on the whole.",
+			"model": {
+				"by": "Omar, in class",
+				"de": "Did the wolves change Yellowstone?\nSome people argue that they did, and some studies suggest that they did.\nAdmittedly, other factors mattered too.\nNevertheless, beavers returned to the creek.\nOn the whole, it seems that the wolves helped.",
+				"en": "¿Cambiaron los lobos Yellowstone? Algunos sostienen que sí, y algunos estudios sugieren que sí. Es cierto que otros factores también contaron. Aun así, los castores volvieron al arroyo. En general, parece que los lobos ayudaron."
+			},
+			"task": {
+				"title": "Two sides of one question",
+				"instruction": "Cinco frases con prudencia y conectores.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Some people argue that",
+						"after": ""
+					},
+					{
+						"before": "Admittedly,",
+						"after": ""
+					},
+					{
+						"before": "Nevertheless,",
+						"after": ""
+					},
+					{
+						"before": "Moreover,",
+						"after": ""
+					},
+					{
+						"before": "On the whole,",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Some people argue that cars should be banned downtown. Admittedly, some workers need them. Nevertheless, the air would be cleaner. Moreover, the streets would be quieter. On the whole, it seems that a ban would help."
+			},
+			"checklist": [
+				"usa una expresión prudente (*arguably*, *it seems that*, *tend to*) en lugar de una afirmación absoluta",
+				"da **los dos lados**: una objeción con *admittedly* y tu respuesta con *nevertheless*",
+				"sin contracciones: *do not*, *it is*, *cannot*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo presentar los dos lados de un tema con some people argue y others argue",
+		"Puedo suavizar una afirmación con arguably, it seems that, tend to y some studies suggest",
+		"Puedo usar moreover, admittedly, nevertheless y on the whole en un texto formal",
+		"Puedo escribir un ensayo corto con introducción, dos razones, una objeción y una conclusión"
+	]
+}

@@ -1,0 +1,1688 @@
+{
+	"id": "webster",
+	"long": true,
+	"n": 5,
+	"title": "Color, not colour",
+	"subtitle": "El inglés americano y el británico (palabras, ortografía, gramática) y cómo se forman las palabras con over-, mis-, -ize y -ship",
+	"world": "West Hartford, Connecticut",
+	"accent": "terracotta",
+	"quiz": "en_b2_2_us_uk",
+	"listenQuiz": "en_b2_2_listen_interview",
+	"speakQuiz": "en_b2_2_speak_inversion",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "The dictionary, school and books, the museum",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_read_webster",
+				"for": "Why Americans write color",
+				"note": "El texto largo sobre Noah Webster y su diccionario, con preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_us_uk",
+				"for": "Apartment or flat? Color or colour?",
+				"note": "Elige la palabra o la ortografía americana en cada frase."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_word_formation",
+				"for": "over-, under-, mis-, re-, -ize, -ship",
+				"note": "Elige la pieza que forma la palabra correcta."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_us_uk",
+				"for": "The dictionary page",
+				"note": "Más frases para decidir qué dice un lector estadounidense."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_us_uk",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de palabras y ortografía americanas."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_word_formation",
+				"for": "Exercises 4, 6 and 7",
+				"note": "Más práctica de palabras formadas con prefijos y sufijos."
+			},
+			{
+				"quiz": "en_b2_2_listen_interview",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha una entrevista de trabajo. Nina y la doctora Hall no son de la clase de Ms. Grant."
+			},
+			{
+				"quiz": "en_b2_2_speak_inversion",
+				"for": "Say it aloud",
+				"note": "Practica en voz alta el ritmo de las frases con énfasis."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de un diccionario, de una escuela antigua y de una nación nueva. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "The dictionary · el diccionario",
+				"items": [
+					{
+						"de": "lexicographer",
+						"en": "lexicógrafo (quien hace diccionarios)",
+						"image": "enb_lexicographer"
+					},
+					{
+						"de": "headword",
+						"en": "palabra de entrada",
+						"image": "enb_headword"
+					},
+					{
+						"de": "definition",
+						"en": "definición",
+						"image": "enb_definition"
+					},
+					{
+						"de": "spelling",
+						"en": "ortografía",
+						"image": "enb_spelling"
+					},
+					{
+						"de": "pronunciation",
+						"en": "pronunciación",
+						"image": "enb_pronunciation"
+					},
+					{
+						"de": "vowel",
+						"en": "vocal",
+						"image": "enb_vowel"
+					},
+					{
+						"de": "syllable",
+						"en": "sílaba",
+						"image": "enb_syllable"
+					},
+					{
+						"de": "preface",
+						"en": "prólogo",
+						"image": "enb_preface"
+					},
+					{
+						"de": "abbreviation",
+						"en": "abreviatura",
+						"image": "enb_abbreviation"
+					},
+					{
+						"de": "standard",
+						"en": "norma, estándar",
+						"image": "enb_standard"
+					}
+				]
+			},
+			{
+				"title": "School and books · escuela y libros",
+				"items": [
+					{
+						"de": "schoolteacher",
+						"en": "maestro de escuela",
+						"image": "lehrer"
+					},
+					{
+						"de": "spelling book",
+						"en": "libro de ortografía",
+						"image": "enb_spelling_book"
+					},
+					{
+						"de": "pupil",
+						"en": "alumno",
+						"image": "schueler"
+					},
+					{
+						"de": "blackboard",
+						"en": "pizarrón",
+						"image": "cpd_tafel"
+					},
+					{
+						"de": "alphabet",
+						"en": "alfabeto",
+						"image": "alphabet"
+					},
+					{
+						"de": "textbook",
+						"en": "libro de texto",
+						"image": "cpd_lehrbuch"
+					},
+					{
+						"de": "author",
+						"en": "autor",
+						"image": "enb_author"
+					},
+					{
+						"de": "bookseller",
+						"en": "librero",
+						"image": "enb_bookseller"
+					},
+					{
+						"de": "quill",
+						"en": "pluma de ave",
+						"image": "enb_quill"
+					}
+				]
+			},
+			{
+				"title": "The museum and the nation · el museo y la nación",
+				"items": [
+					{
+						"de": "manuscript",
+						"en": "manuscrito",
+						"image": "enb_manuscript"
+					},
+					{
+						"de": "pamphlet",
+						"en": "folleto",
+						"image": "enb_pamphlet"
+					},
+					{
+						"de": "relic",
+						"en": "reliquia, objeto antiguo",
+						"image": "enb_relic"
+					},
+					{
+						"de": "patriotism",
+						"en": "patriotismo",
+						"image": "enb_patriotism"
+					},
+					{
+						"de": "revolution",
+						"en": "revolución",
+						"image": "enb_revolution"
+					},
+					{
+						"de": "identity",
+						"en": "identidad",
+						"image": "enb_identity"
+					},
+					{
+						"de": "legacy",
+						"en": "legado",
+						"image": "enb_legacy"
+					},
+					{
+						"de": "dialect",
+						"en": "dialecto",
+						"image": "enb_dialect"
+					},
+					{
+						"de": "founding father",
+						"en": "padre fundador (de EE. UU.)",
+						"image": "enb_founding_father"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "Webster published a dictionary in 1828.",
+				"en": "Webster publicó un diccionario en 1828."
+			},
+			{
+				"de": "He recommended shorter spellings.",
+				"en": "Recomendó ortografías más cortas."
+			},
+			{
+				"de": "Printers copied his spellings.",
+				"en": "Los impresores copiaron sus ortografías."
+			},
+			{
+				"de": "How do you pronounce this word?",
+				"en": "¿Cómo se pronuncia esta palabra?"
+			},
+			{
+				"de": "I looked the word up in a dictionary.",
+				"en": "Busqué la palabra en un diccionario."
+			},
+			{
+				"de": "The two spellings differ in one letter.",
+				"en": "Las dos ortografías se diferencian en una letra."
+			},
+			{
+				"de": "I misspelled her name on the card.",
+				"en": "Escribí mal su nombre en la tarjeta."
+			},
+			{
+				"de": "Please choose one spelling and keep it.",
+				"en": "Elige una ortografía y mantenla."
+			},
+			{
+				"de": "The changes spread through schools and newspapers.",
+				"en": "Los cambios se difundieron por escuelas y periódicos."
+			},
+			{
+				"de": "We want to organize the class trip.",
+				"en": "Queremos organizar el viaje de la clase."
+			}
+		],
+		"more": "Also at the museum · también en el museo"
+	},
+	"opener": {
+		"photo": "b2en42_webster_opener",
+		"caption": "A red wooden house in West Hartford, Connecticut, in winter.",
+		"questions": [
+			"What color is the house?",
+			"Is there snow on the ground?",
+			"What is in front of the house?"
+		],
+		"fact": "Noah Webster nació en esta casa de West Hartford, Connecticut, en 1758. Hoy es un museo que se puede visitar.",
+		"en": {
+			"caption": "Una casa roja de madera en West Hartford, Connecticut, en invierno.",
+			"questions": [
+				"¿De qué color es la casa?",
+				"¿Hay nieve en el suelo?",
+				"¿Qué hay delante de la casa?"
+			]
+		},
+		"labels": [
+			{
+				"de": "roof",
+				"en": "techo",
+				"x": 10,
+				"y": 28,
+				"image": "bk_dach"
+			},
+			{
+				"de": "gable",
+				"en": "hastial, remate triangular",
+				"x": 52,
+				"y": 17
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 54,
+				"y": 46,
+				"image": "fenster"
+			},
+			{
+				"de": "wall",
+				"en": "pared",
+				"x": 24,
+				"y": 66
+			},
+			{
+				"de": "branch",
+				"en": "rama",
+				"x": 70,
+				"y": 12
+			},
+			{
+				"de": "tree",
+				"en": "árbol",
+				"x": 82,
+				"y": 70,
+				"side": "left",
+				"image": "cpd_baum"
+			},
+			{
+				"de": "bush",
+				"en": "arbusto",
+				"x": 26,
+				"y": 90
+			},
+			{
+				"de": "snow",
+				"en": "nieve",
+				"x": 68,
+				"y": 88,
+				"image": "bk_schnee"
+			}
+		]
+	},
+	"reading": {
+		"title": "Two spellings",
+		"intro": "Ms. Grant lleva a la clase a la casa donde nació Noah Webster. Omar aprendió ortografía británica en El Cairo, y Tom escribe una frase en el libro de visitas.",
+		"photos": [
+			{
+				"photo": "b2en42_webster_read1",
+				"caption": "A page of the 1828 dictionary: the sounds of some letters."
+			},
+			{
+				"photo": "b2en42_webster_read2",
+				"caption": "An old one-room school in Connecticut: wooden desks, two blackboards and a flag."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "This red house in West Hartford is the Noah Webster House. Webster was born here in 1758."
+			},
+			{
+				"who": "Tom",
+				"de": "Webster, like the dictionary on my phone?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Arguably, yes. He published An American Dictionary of the English Language in 1828, in two volumes."
+			},
+			{
+				"who": "Omar",
+				"de": "Why did America need its own dictionary? Britain already had good ones."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "After the Revolution, Webster believed the new country needed its own language habits as well as its own government. He was a schoolteacher, and in 1783 he published a spelling book for children."
+			},
+			{
+				"who": "Ana",
+				"de": "And did people buy the dictionary?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Slowly. It had about 70,000 entries, and some 12,000 of them were new. Only about 2,500 copies were printed."
+			},
+			{
+				"who": "Tom",
+				"de": "Then why is it famous?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It recommended color, center and wagon instead of colour, centre and waggon. Each change looked small, but readers saw it on every page."
+			},
+			{
+				"who": "Omar",
+				"de": "In Cairo my teacher marked color as a mistake with a red pen. We learned British spelling, so I still write colour and flat."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Then she was right for British English. Neither spelling is better. The point is to choose one and keep it."
+			},
+			{
+				"who": "Tom",
+				"de": "I just wrote in the guest book: \"What a lovely centre! I love the color.\" Did I misspell something?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "You mixed the two. Centre is British and color is American, but you used both in one sentence. In the United States it is center."
+			},
+			{
+				"who": "Ana",
+				"de": "Did Webster change the language by himself?"
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "It would be wrong to say that. Printers, schools and newspapers copied his spellings. It seems that even Webster did not expect how far they would travel."
+			},
+			{
+				"who": "Omar",
+				"de": "So a few letters became a border between two countries."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Nicely said. Tom, a new line for the guest book, please."
+			},
+			{
+				"who": "Tom",
+				"de": "Done: \"What a lovely center!\" And I will organize my spelling, I promise."
+			},
+			{
+				"who": "Ana",
+				"de": "Good. Even Webster would be proud of your friendship with the dictionary."
+			}
+		],
+		"en": "Ms. Grant: Esta casa roja de West Hartford es la casa de Noah Webster. Webster nació aquí en 1758. · Tom: ¿Webster, como el diccionario de mi teléfono? · Ms. Grant: Se podría decir que sí. Publicó An American Dictionary of the English Language en 1828, en dos tomos. · Omar: ¿Por qué necesitaba Estados Unidos su propio diccionario? Gran Bretaña ya tenía muy buenos. · Ms. Grant: Después de la Revolución, Webster creía que el nuevo país necesitaba sus propios hábitos de lenguaje además de su propio gobierno. Era maestro de escuela y en 1783 publicó un libro de ortografía para niños. · Ana: ¿Y la gente compró el diccionario? · Ms. Grant: Despacio. Tenía unas 70.000 entradas y unas 12.000 eran nuevas. Solo se imprimieron unos 2.500 ejemplares. · Tom: ¿Entonces por qué es famoso? · Ms. Grant: Recomendaba color, center y wagon en lugar de colour, centre y waggon. Cada cambio parecía pequeño, pero los lectores lo veían en todas las páginas. · Omar: En El Cairo mi maestra marcaba color como error con un bolígrafo rojo. Aprendimos ortografía británica, así que todavía escribo colour y flat. · Ms. Grant: Entonces ella tenía razón para el inglés británico. Ninguna ortografía es mejor. Lo importante es elegir una y mantenerla. · Tom: Acabo de escribir en el libro de visitas: «What a lovely centre! I love the color». ¿Escribí algo mal? · Ms. Grant: Mezclaste las dos. Centre es británico y color es americano, pero usaste las dos en una sola frase. En Estados Unidos se escribe center. · Ana: ¿Cambió Webster el idioma él solo? · Ms. Grant: Sería un error decirlo. Los impresores, las escuelas y los periódicos copiaron sus ortografías. Parece que ni siquiera Webster esperaba hasta dónde llegarían. · Omar: O sea que unas pocas letras se volvieron una frontera entre dos países. · Ms. Grant: Bien dicho. Tom, una línea nueva para el libro de visitas, por favor. · Tom: Listo: «What a lovely center!». Y voy a organizar mi ortografía, lo prometo. · Ana: Bien. Hasta Webster estaría orgulloso de tu amistad con el diccionario.",
+		"fact": "El diccionario de 1828 tenía unas 70.000 entradas, pero de la primera edición solo se imprimieron unos 2.500 ejemplares y al principio se vendió despacio.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "Noah Webster was born in the red house in",
+						"options": [
+							"West Hartford",
+							"Cairo",
+							"Boston"
+						],
+						"after": ".",
+						"answer": "West Hartford"
+					},
+					{
+						"before": "In 1783 he published a spelling book for",
+						"options": [
+							"printers",
+							"children",
+							"the government"
+						],
+						"after": ".",
+						"answer": "children"
+					},
+					{
+						"before": "About",
+						"options": [
+							"2,500",
+							"70,000",
+							"12,000"
+						],
+						"after": "entries of his dictionary were new.",
+						"answer": "12,000"
+					},
+					{
+						"before": "Of the first edition, only about 2,500",
+						"options": [
+							"copies",
+							"pages",
+							"volumes"
+						],
+						"after": "were printed.",
+						"answer": "copies"
+					},
+					{
+						"before": "Omar's teacher in Cairo marked color as",
+						"options": [
+							"a joke",
+							"a mistake",
+							"a good word"
+						],
+						"after": ".",
+						"answer": "a mistake"
+					},
+					{
+						"before": "Tom's sentence was a mix of",
+						"options": [
+							"two languages",
+							"two dictionaries",
+							"two spellings"
+						],
+						"after": ".",
+						"answer": "two spellings"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Webster's dictionary had two",
+						"after": ".",
+						"answer": "volumes"
+					},
+					{
+						"before": "At first the dictionary sold",
+						"after": ".",
+						"answer": "slowly"
+					},
+					{
+						"before": "Webster recommended wagon instead of",
+						"after": ".",
+						"answer": "waggon"
+					},
+					{
+						"before": "Printers, schools and",
+						"after": "copied his spellings.",
+						"answer": "newspapers"
+					},
+					{
+						"before": "Tom writes a new line in the guest",
+						"after": ".",
+						"answer": "book"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "American and British",
+			"subheading": "Palabras, ortografía y pequeños detalles de gramática: elige una variante y mantenla",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Words that change",
+					"head": [
+						{
+							"text": "americano"
+						},
+						{
+							"text": "británico"
+						},
+						{
+							"text": "significa"
+						}
+					],
+					"rows": [
+						[
+							"apartment",
+							"flat",
+							"departamento"
+						],
+						[
+							"elevator",
+							"lift",
+							"ascensor"
+						],
+						[
+							"sidewalk",
+							"pavement",
+							"banqueta, acera"
+						],
+						[
+							"gas",
+							"petrol",
+							"gasolina"
+						],
+						[
+							"fall",
+							"autumn",
+							"otoño"
+						],
+						[
+							"trash",
+							"rubbish",
+							"basura"
+						],
+						[
+							"vacation",
+							"holiday",
+							"vacaciones"
+						],
+						[
+							"truck",
+							"lorry",
+							"camión"
+						]
+					],
+					"note": "Las dos variantes se entienden en todas partes. En este libro usamos la americana."
+				},
+				{
+					"kind": "pairs",
+					"title": "Spelling",
+					"rows": [
+						{
+							"a": "color",
+							"b": "colour"
+						},
+						{
+							"a": "center",
+							"b": "centre"
+						},
+						{
+							"a": "traveled",
+							"b": "travelled"
+						},
+						{
+							"a": "defense",
+							"b": "defence"
+						},
+						{
+							"a": "wagon",
+							"b": "waggon"
+						}
+					],
+					"note": "A la izquierda, la ortografía americana de Webster. A la derecha, la británica."
+				},
+				{
+					"kind": "pairs",
+					"title": "Small details",
+					"rows": [
+						{
+							"a": "It has gotten colder.",
+							"b": "It has got colder."
+						},
+						{
+							"a": "on the weekend",
+							"b": "at the weekend"
+						},
+						{
+							"a": "Monday through Friday",
+							"b": "Monday to Friday"
+						},
+						{
+							"a": "The team is playing well.",
+							"b": "The team are playing well."
+						}
+					],
+					"note": "A la izquierda, la forma americana. El británico también admite *The team is playing well*."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Same word, other meaning",
+					"text": "Algunas palabras existen en las dos variantes con **otro significado**. *Biscuit*: en Estados Unidos es un panecillo blando que se come con la comida; en el Reino Unido es una galleta. *Pants*: en Estados Unidos son los pantalones; en el Reino Unido, la ropa interior. Y las fechas: *4/7* es el 7 de abril en Estados Unidos y el 4 de julio en el Reino Unido. Si dudas, escribe el mes con letras: *April 7*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma americana.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "(US) We took the",
+						"options": [
+							"lift",
+							"elevator",
+							"ladder"
+						],
+						"after": "to the fifth floor.",
+						"answer": "elevator"
+					},
+					{
+						"before": "(US) My favorite",
+						"options": [
+							"colour",
+							"collor",
+							"color"
+						],
+						"after": "is blue.",
+						"answer": "color"
+					},
+					{
+						"before": "(US) It has",
+						"options": [
+							"gotten",
+							"got",
+							"getting"
+						],
+						"after": "colder since Monday.",
+						"answer": "gotten"
+					},
+					{
+						"before": "(US) I'll call you",
+						"options": [
+							"at",
+							"on",
+							"in"
+						],
+						"after": "the weekend.",
+						"answer": "on"
+					},
+					{
+						"before": "(US) We walked on the",
+						"options": [
+							"roadway",
+							"pavement",
+							"sidewalk"
+						],
+						"after": "to the store.",
+						"answer": "sidewalk"
+					},
+					{
+						"before": "In the US, 4/7 means",
+						"options": [
+							"April 7",
+							"July 4",
+							"April 4"
+						],
+						"after": ".",
+						"answer": "April 7"
+					}
+				]
+			},
+			"fact": "En un texto americano, *Monday through Friday* incluye el viernes. En inglés británico se dice *Monday to Friday*."
+		},
+		{
+			"heading": "over-, mis-, -ize, -ship",
+			"subheading": "Cómo se forman las palabras: una pieza delante o detrás de una palabra conocida",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Six small pieces",
+					"head": [
+						{
+							"text": "pieza"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"over-",
+							"demasiado",
+							"**over**cooked (cocido de más)"
+						],
+						[
+							"under-",
+							"muy poco",
+							"**under**paid (mal pagado)"
+						],
+						[
+							"mis-",
+							"mal, por error",
+							"**mis**read (leer mal)"
+						],
+						[
+							"re-",
+							"otra vez",
+							"**re**write (escribir otra vez)"
+						],
+						[
+							"-ize / -ify",
+							"hacer, convertir en",
+							"modern**ize**, simpl**ify**"
+						],
+						[
+							"-hood / -ship",
+							"estado o relación",
+							"child**hood**, friend**ship**"
+						]
+					],
+					"note": "Con la pieza conoces la clase de palabra: *-ize* y *-ify* dan verbos; *-hood* y *-ship*, nombres."
+				},
+				{
+					"kind": "build",
+					"title": "Build the word",
+					"rows": [
+						{
+							"parts": [
+								{
+									"text": "over"
+								},
+								{
+									"text": "load"
+								}
+							],
+							"result": "overload",
+							"en": "sobrecargar"
+						},
+						{
+							"parts": [
+								{
+									"text": "under"
+								},
+								{
+									"text": "estimate"
+								}
+							],
+							"result": "underestimate",
+							"en": "subestimar"
+						},
+						{
+							"parts": [
+								{
+									"text": "mis"
+								},
+								{
+									"text": "understand"
+								}
+							],
+							"result": "misunderstand",
+							"en": "malentender"
+						},
+						{
+							"parts": [
+								{
+									"text": "re"
+								},
+								{
+									"text": "build"
+								}
+							],
+							"result": "rebuild",
+							"en": "reconstruir"
+						},
+						{
+							"parts": [
+								{
+									"text": "modern"
+								},
+								{
+									"text": "ize",
+									"role": "suffix"
+								}
+							],
+							"result": "modernize",
+							"en": "modernizar"
+						},
+						{
+							"parts": [
+								{
+									"text": "partner"
+								},
+								{
+									"text": "ship",
+									"role": "suffix"
+								}
+							],
+							"result": "partnership",
+							"en": "asociación"
+						},
+						{
+							"parts": [
+								{
+									"text": "neighbor"
+								},
+								{
+									"text": "hood",
+									"role": "suffix"
+								}
+							],
+							"result": "neighborhood",
+							"en": "barrio"
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Meaning contrasts",
+					"rows": [
+						{
+							"a": "She overestimated the distance.",
+							"b": "She underestimated the distance."
+						},
+						{
+							"a": "I understood the sign.",
+							"b": "I misunderstood the sign."
+						},
+						{
+							"a": "He read the contract.",
+							"b": "He reread the contract."
+						}
+					],
+					"note": "*Overestimate*: crees que algo es mayor de lo que es. *Underestimate*: crees que es menor de lo que es. *Reread*: lees otra vez; *misread*: lees mal."
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Friendhood» does not exist",
+					"text": "No todas las piezas van con todas las palabras. La relación entre amigos es *friendship*, no *friendhood*; la niñez es *childhood*, no *childship*. Y de *simple* sale *simplify*, no *simplize*. Cuando una palabra nueva te suene bien, **búscala en el diccionario**."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la palabra correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The chicken was",
+						"options": [
+							"overcooked",
+							"recooked",
+							"undercooked"
+						],
+						"after": ": it was still raw inside.",
+						"answer": "undercooked"
+					},
+					{
+						"before": "I",
+						"options": [
+							"misspelled",
+							"overspelled",
+							"respelled"
+						],
+						"after": "her name: I wrote Torrez, not Torres.",
+						"answer": "misspelled"
+					},
+					{
+						"before": "We want to",
+						"options": [
+							"modernship",
+							"modernize",
+							"modernhood"
+						],
+						"after": "the old office.",
+						"answer": "modernize"
+					},
+					{
+						"before": "Their",
+						"options": [
+							"friendhood",
+							"friendize",
+							"friendship"
+						],
+						"after": "lasted fifty years.",
+						"answer": "friendship"
+					},
+					{
+						"before": "Can you",
+						"options": [
+							"simplify",
+							"simplize",
+							"simpleship"
+						],
+						"after": "these instructions? They are too hard.",
+						"answer": "simplify"
+					},
+					{
+						"before": "He",
+						"options": [
+							"miswrote",
+							"rewrote",
+							"underwrote"
+						],
+						"after": "the email because the first one was rude.",
+						"answer": "rewrote"
+					}
+				]
+			},
+			"fact": "En inglés americano el sufijo es *-ize* (*organize*). En inglés británico se escribe *-ise* o *-ize*."
+		}
+	],
+	"document": {
+		"photo": "b2en42_webster_doc",
+		"caption": "A page of a school dictionary, in the old style",
+		"intro": "Una página de un diccionario escolar, imitada de las del siglo XIX. El diccionario, las definiciones y la página son inventados; las dos ortografías son las de verdad.",
+		"fact": "En los diccionarios antiguos, un apóstrofo en la palabra marca la sílaba tónica: *cen'ter*, *wag'on*. Hoy se usan otros signos.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "On the page",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A theater is a house where",
+						"after": "are shown.",
+						"answer": "plays"
+					},
+					{
+						"before": "In Great Britain, center is written",
+						"after": ".",
+						"answer": "centre"
+					},
+					{
+						"before": "A wagon has four",
+						"after": ".",
+						"answer": "wheels"
+					},
+					{
+						"before": "The word for protection from harm is",
+						"after": ".",
+						"answer": "defense"
+					},
+					{
+						"before": "A traveler is a person who goes on a",
+						"after": ".",
+						"answer": "journey"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The first entry on the page is",
+						"options": [
+							"center",
+							"wagon",
+							"color"
+						],
+						"after": ".",
+						"answer": "center"
+					},
+					{
+						"before": "Color means the look of a thing to the",
+						"options": [
+							"ear",
+							"eye",
+							"hand"
+						],
+						"after": ".",
+						"answer": "eye"
+					},
+					{
+						"before": "The British spelling of traveler is",
+						"options": [
+							"travelled",
+							"travelor",
+							"traveller"
+						],
+						"after": ".",
+						"answer": "traveller"
+					},
+					{
+						"before": "Defense means protection from",
+						"options": [
+							"harm",
+							"school",
+							"plays"
+						],
+						"after": ".",
+						"answer": "harm"
+					},
+					{
+						"before": "The last entry on the page is",
+						"options": [
+							"theater",
+							"wagon",
+							"defense"
+						],
+						"after": ".",
+						"answer": "wagon"
+					},
+					{
+						"before": "The British spelling of wagon has two",
+						"options": [
+							"a's",
+							"w's",
+							"g's"
+						],
+						"after": ".",
+						"answer": "g's"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que usaría un estadounidense.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "(US) We live in an",
+					"options": [
+						"flat",
+						"apartment",
+						"appartment"
+					],
+					"after": "on the third floor.",
+					"answer": "apartment"
+				},
+				{
+					"before": "(US) Please take out the",
+					"options": [
+						"trace",
+						"rubbish",
+						"trash"
+					],
+					"after": "; the can is full.",
+					"answer": "trash"
+				},
+				{
+					"before": "(US) In the",
+					"options": [
+						"fall",
+						"autumn",
+						"fell"
+					],
+					"after": ", the leaves turn red.",
+					"answer": "fall"
+				},
+				{
+					"before": "(US) We need",
+					"options": [
+						"petrol",
+						"gas",
+						"glass"
+					],
+					"after": "before the trip.",
+					"answer": "gas"
+				},
+				{
+					"before": "(US) Walk on the",
+					"options": [
+						"sideway",
+						"pavement",
+						"sidewalk"
+					],
+					"after": ", not in the street.",
+					"answer": "sidewalk"
+				},
+				{
+					"before": "(US) We are going on",
+					"options": [
+						"vacation",
+						"vocation",
+						"holiday"
+					],
+					"after": "next week.",
+					"answer": "vacation"
+				},
+				{
+					"before": "(US) The delivery",
+					"options": [
+						"lorry",
+						"truck",
+						"track"
+					],
+					"after": "is in front of the house.",
+					"answer": "truck"
+				},
+				{
+					"before": "(US) It is a nice view of the city",
+					"options": [
+						"centre",
+						"senter",
+						"center"
+					],
+					"after": ".",
+					"answer": "center"
+				}
+			]
+		},
+		{
+			"title": "Say it the British way",
+			"instruction": "Une cada palabra americana con la británica.",
+			"kind": "match",
+			"left": [
+				"apartment",
+				"elevator",
+				"sidewalk",
+				"gas",
+				"fall",
+				"trash"
+			],
+			"right": [
+				"pavement",
+				"autumn",
+				"rubbish",
+				"flat",
+				"petrol",
+				"lift"
+			],
+			"answers": [
+				3,
+				5,
+				0,
+				4,
+				1,
+				2
+			]
+		},
+		{
+			"title": "Say it the American way",
+			"instruction": "Escribe la palabra o la ortografía americana de la palabra británica.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "(UK) holiday → (US) ___",
+					"answer": "vacation"
+				},
+				{
+					"prompt": "(UK) lift → (US) ___",
+					"answer": "elevator"
+				},
+				{
+					"prompt": "(UK) petrol → (US) ___",
+					"answer": "gas"
+				},
+				{
+					"prompt": "(UK) centre → (US) ___",
+					"answer": "center"
+				},
+				{
+					"prompt": "(UK) colour → (US) ___",
+					"answer": "color"
+				},
+				{
+					"prompt": "(UK) travelled → (US) ___",
+					"answer": "traveled"
+				},
+				{
+					"prompt": "(UK) defence → (US) ___",
+					"answer": "defense"
+				},
+				{
+					"prompt": "(UK) pavement → (US) ___",
+					"answer": "sidewalk"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta: lleva una de las piezas de la página de gramática.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The soup was cooked too long: it was",
+					"after": ".",
+					"answer": "overcooked"
+				},
+				{
+					"before": "Nurses are often",
+					"after": ": they work long hours for little money.",
+					"answer": "underpaid"
+				},
+				{
+					"before": "She",
+					"after": "the email because it sounded rude.",
+					"answer": "rewrote"
+				},
+				{
+					"before": "Please do not",
+					"after": "my name again.",
+					"answer": "misspell"
+				},
+				{
+					"before": "We want to",
+					"after": "the old school with new computers.",
+					"answer": "modernize"
+				},
+				{
+					"before": "Their",
+					"after": "began when they were children.",
+					"answer": "friendship"
+				},
+				{
+					"before": "Do not",
+					"after": "the trip: it is a very long way.",
+					"answer": "underestimate"
+				},
+				{
+					"before": "Can you",
+					"after": "the instructions? They are too hard.",
+					"answer": "simplify"
+				}
+			]
+		},
+		{
+			"title": "A job interview",
+			"instruction": "Escucha la grabación otra vez: Nina se presenta a un puesto en un laboratorio (ni ella ni la doctora Hall son de la clase). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"listen": true,
+			"items": [
+				{
+					"prompt": "Nina asks if ___ can take part in writing the final report.",
+					"answer": "assistants"
+				},
+				{
+					"prompt": "What attracted her was the lab's work on river water ___.",
+					"answer": "quality"
+				},
+				{
+					"prompt": "Her student project lasted a ___.",
+					"answer": "year"
+				},
+				{
+					"prompt": "At first, all she did was copy ___.",
+					"answer": "numbers"
+				},
+				{
+					"prompt": "Once she mislabeled two ___.",
+					"answer": "samples"
+				},
+				{
+					"prompt": "Dr. Hall will contact all candidates by the end of next ___.",
+					"answer": "week"
+				}
+			]
+		},
+		{
+			"title": "Too much, too little, wrong or again?",
+			"instruction": "Escribe cada palabra en la columna que corresponde a su primera pieza.",
+			"kind": "sort",
+			"columns": [
+				"over- or under-",
+				"mis- or re-"
+			],
+			"words": [
+				"overload",
+				"underpaid",
+				"misread",
+				"rebuild",
+				"overcooked",
+				"misspell",
+				"underestimate",
+				"rewrite"
+			],
+			"answers": [
+				0,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Which piece?",
+			"instruction": "Rodea la palabra correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "His",
+					"options": [
+						"childize",
+						"childship",
+						"childhood"
+					],
+					"after": "was happy: he grew up by the sea.",
+					"answer": "childhood"
+				},
+				{
+					"before": "They signed a",
+					"options": [
+						"partnership",
+						"partnerhood",
+						"partnerize"
+					],
+					"after": "to run the shop together.",
+					"answer": "partnership"
+				},
+				{
+					"before": "We need to",
+					"options": [
+						"modernship",
+						"modernize",
+						"modernhood"
+					],
+					"after": "the system; it is too old.",
+					"answer": "modernize"
+				},
+				{
+					"before": "Do not",
+					"options": [
+						"misestimate",
+						"overestimate",
+						"underestimate"
+					],
+					"after": "the problem; it is bigger than you think.",
+					"answer": "underestimate"
+				},
+				{
+					"before": "I",
+					"options": [
+						"misread",
+						"reread",
+						"overread"
+					],
+					"after": "the sign and went the wrong way.",
+					"answer": "misread"
+				},
+				{
+					"before": "The meal was",
+					"options": [
+						"underpriced",
+						"overpriced",
+						"repriced"
+					],
+					"after": ": it cost far more than it was worth.",
+					"answer": "overpriced"
+				},
+				{
+					"before": "She wants to",
+					"options": [
+						"misread",
+						"unread",
+						"reread"
+					],
+					"after": "the report before she sends it.",
+					"answer": "reread"
+				},
+				{
+					"before": "The",
+					"options": [
+						"membership",
+						"memberhood",
+						"memberize"
+					],
+					"after": "of the club costs thirty dollars a year.",
+					"answer": "membership"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Everyday differences · diferencias de cada día",
+				"items": [
+					{
+						"de": "diaper",
+						"en": "pañal (británico: nappy)",
+						"eg": "The baby needs a new *diaper*."
+					},
+					{
+						"de": "soccer",
+						"en": "fútbol (británico: football)",
+						"eg": "They play *soccer* on Saturday."
+					},
+					{
+						"de": "stroller",
+						"en": "cochecito de bebé (británico: pushchair)",
+						"eg": "She put the baby in the *stroller*."
+					},
+					{
+						"de": "mailman",
+						"en": "cartero (británico: postman)",
+						"eg": "The *mailman* comes at noon."
+					},
+					{
+						"de": "zucchini",
+						"en": "calabacín (británico: courgette)",
+						"eg": "I cut a *zucchini* for the soup."
+					},
+					{
+						"de": "cilantro",
+						"en": "cilantro (británico: coriander)",
+						"eg": "Add some *cilantro* to the rice."
+					}
+				]
+			},
+			{
+				"title": "Spelling matters · la ortografía importa",
+				"items": [
+					{
+						"de": "variant",
+						"en": "variante",
+						"eg": "*Color* and *colour* are two *variants* of one word."
+					},
+					{
+						"de": "irregular",
+						"en": "irregular",
+						"eg": "*Go, went, gone* is an *irregular* verb."
+					},
+					{
+						"de": "reform",
+						"en": "reformar; reforma",
+						"eg": "Webster wanted to *reform* spelling."
+					},
+					{
+						"de": "consistent",
+						"en": "coherente, uniforme",
+						"eg": "Keep your spelling *consistent*."
+					},
+					{
+						"de": "inconsistent",
+						"en": "incoherente, con altibajos",
+						"eg": "A text with color and centre is *inconsistent*."
+					},
+					{
+						"de": "standardize",
+						"en": "unificar, normalizar",
+						"eg": "Webster wanted to *standardize* American spelling."
+					}
+				]
+			},
+			{
+				"title": "Opinions about language · opiniones sobre la lengua",
+				"items": [
+					{
+						"de": "widespread",
+						"en": "muy extendido",
+						"eg": "American words are *widespread* now."
+					},
+					{
+						"de": "outdated",
+						"en": "anticuado",
+						"eg": "Some old spellings look *outdated*."
+					},
+					{
+						"de": "regional",
+						"en": "regional",
+						"eg": "Every country has *regional* words."
+					},
+					{
+						"de": "bilingual",
+						"en": "bilingüe",
+						"eg": "She is *bilingual*: she speaks Spanish and English."
+					},
+					{
+						"de": "prefer",
+						"en": "preferir",
+						"eg": "I *prefer* color to colour."
+					},
+					{
+						"de": "slang",
+						"en": "jerga",
+						"eg": "*Slang* changes fast."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: variant · consistent · irregular · standardize · prefer · widespread.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Colour and color are two",
+					"after": "of one word.",
+					"answer": "variants"
+				},
+				{
+					"before": "Go, went, gone is an",
+					"after": "verb.",
+					"answer": "irregular"
+				},
+				{
+					"before": "Keep your spelling",
+					"after": "from the first line to the last.",
+					"answer": "consistent"
+				},
+				{
+					"before": "Many American words are now",
+					"after": ", even in London.",
+					"answer": "widespread"
+				},
+				{
+					"before": "Some people want to",
+					"after": "spelling: one form for every word.",
+					"answer": "standardize"
+				},
+				{
+					"before": "I",
+					"after": "color to colour, but both are right.",
+					"answer": "prefer"
+				}
+			],
+			"note": "Usa la forma que encaja con el resto de la frase."
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 4: las cleft sentences, la inversión, los verbos para contar lo que dijo otro y las palabras de prudencia.",
+			"kind": "write",
+			"cols": 2,
+			"notGerman": true,
+			"items": [
+				{
+					"prompt": "«Lo que necesito es un café» → ___ I need is a coffee.",
+					"answer": "What"
+				},
+				{
+					"prompt": "It was Tom ___ broke the cup. (who / what)",
+					"answer": "who"
+				},
+				{
+					"prompt": "Not only ___ she smart, but she is also kind. (is / does)",
+					"answer": "is"
+				},
+				{
+					"prompt": "Only then ___ she understand the problem. (did / was)",
+					"answer": "did"
+				},
+				{
+					"prompt": "She accused him ___ lying.",
+					"answer": "of"
+				},
+				{
+					"prompt": "I ___ lock the door; I remember it. (emphasis)",
+					"answer": "did"
+				},
+				{
+					"prompt": "The reporter ___ story went online is here. (who / whose)",
+					"answer": "whose"
+				},
+				{
+					"prompt": "According ___ the paper, the school will close.",
+					"answer": "to"
+				}
+			]
+		},
+		"write": {
+			"title": "Two spellings, one writer",
+			"intro": "Lee cómo Omar cuenta que aprendió dos ortografías. Luego escribe cinco frases sobre cómo aprendiste tú el inglés y cuál variante prefieres, con una sola ortografía en todo el texto.",
+			"model": {
+				"by": "Omar, for the class blog",
+				"de": "In Cairo I learned British spelling.\nNow I live in the United States.\nHere I write color, center and apartment.\nAt first I misspelled many words.\nNow my dictionary and I are good friends.",
+				"en": "En El Cairo aprendí ortografía británica. Ahora vivo en Estados Unidos. Aquí escribo color, center y apartment. Al principio escribía mal muchas palabras. Ahora mi diccionario y yo somos buenos amigos."
+			},
+			"task": {
+				"title": "My English",
+				"instruction": "Cinco frases sobre cómo aprendiste inglés.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "I learned English in",
+						"after": ""
+					},
+					{
+						"before": "At school we wrote",
+						"after": ""
+					},
+					{
+						"before": "Here people say",
+						"after": ""
+					},
+					{
+						"before": "At first I misspelled",
+						"after": ""
+					},
+					{
+						"before": "Now I prefer",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "I learned English in Bogotá. At school we wrote color and center. Here people say apartment, but my teacher said flat. At first I misspelled many words. Now I prefer the American spelling."
+			},
+			"checklist": [
+				"usas **una sola variante** en todo el texto (color y center, o colour y centre)",
+				"cada frase tiene un verbo y un tiempo claro (*learned*, *wrote*, *prefer*)",
+				"si formas una palabra nueva con *mis-*, *over-* o *-ship*, compruébala en un diccionario"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo reconocer si un texto está en inglés americano o británico",
+		"Puedo elegir una variante y mantenerla en todo un texto",
+		"Puedo formar palabras nuevas con over-, under-, mis-, re-, -ize, -hood y -ship",
+		"Puedo contar con prudencia la historia del diccionario de Webster"
+	]
+}

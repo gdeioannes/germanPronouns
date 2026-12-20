@@ -296,7 +296,7 @@
 			{
 				id: ENGLISH_COURSE, name: w.inEnglish, line: w.enLine, start: w.enStart, href: englishHome, mine: courseIn(ENGLISH_COURSE, view),
 				img: 'en_hero', focus: '50% 60%', place: 'Monument Valley, USA', credit: enCredit,
-				range: 'A1–B1'
+				range: 'A1–B2'
 			}
 		].sort((a, b) => Number(b.mine) - Number(a.mine))
 	);

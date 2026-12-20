@@ -1,0 +1,1688 @@
+{
+	"id": "wiper",
+	"long": true,
+	"n": 10,
+	"title": "She seems to have been right",
+	"subtitle": "Seem to have, regret having, having been; presentar una idea: take advantage, pay attention",
+	"world": "Birmingham, Alabama",
+	"accent": "mustard",
+	"quiz": "en_b2_1_perfect_forms",
+	"listenQuiz": "en_b2_1_listen_pitch",
+	"speakQuiz": "en_b2_1_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "Tools, light, ideas and patents",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_1_read_wiper",
+				"for": "Mary Anderson and the wiper",
+				"note": "El mismo tema como texto de lectura, con más datos y preguntas."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_1_perfect_forms",
+				"for": "seems to have · regret having · having been",
+				"note": "Elige la forma perfecta correcta: to have + participio o having + participio."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_1_collocations",
+				"for": "take advantage · pay attention · make a difference",
+				"note": "Repaso de make, do, take y pay con sus palabras."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_1_phrasal",
+				"for": "come up with · try out · work out",
+				"note": "Verbos con partícula para hablar de ideas y proyectos."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_1_perfect_forms",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica con las formas perfectas."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_1_listen_pitch",
+				"for": "Exercise 4 · Listen",
+				"note": "Escucha cómo dos personas presentan su idea ante una jueza."
+			},
+			{
+				"quiz": "en_b2_1_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica una conversación en voz alta con tu propia IA."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_1_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de herramientas, de luz y energía, y de ideas y papeles. Los dibujos muestran lo que se puede dibujar; las demás palabras las ves en la foto de la fundición.",
+		"groups": [
+			{
+				"title": "Parts and tools · piezas y herramientas",
+				"items": [
+					{
+						"de": "cordless drill",
+						"en": "taladro inalámbrico",
+						"image": "akkuschrauber"
+					},
+					{
+						"de": "wire cutters",
+						"en": "cortaalambres",
+						"image": "kneifzange"
+					},
+					{
+						"de": "oil can",
+						"en": "aceitera",
+						"image": "oelkaennchen"
+					},
+					{
+						"de": "ice scraper",
+						"en": "raspador de hielo",
+						"image": "enb_ice_scraper"
+					},
+					{
+						"de": "concrete mixer",
+						"en": "mezcladora de concreto",
+						"image": "betonmischer"
+					},
+					{
+						"de": "blade",
+						"en": "hoja, cuchilla",
+						"image": "enb_blade"
+					},
+					{
+						"de": "lever",
+						"en": "palanca",
+						"image": "enb_lever"
+					},
+					{
+						"de": "gear",
+						"en": "engranaje",
+						"image": "enb_gear"
+					},
+					{
+						"de": "bolt",
+						"en": "perno",
+						"image": "enb_bolt"
+					},
+					{
+						"de": "rubber",
+						"en": "caucho, goma",
+						"image": "enb_rubber"
+					}
+				]
+			},
+			{
+				"title": "Light and power · luz y energía",
+				"items": [
+					{
+						"de": "table lamp",
+						"en": "lámpara de escritorio",
+						"image": "schreibtischlampe"
+					},
+					{
+						"de": "pendant lamp",
+						"en": "lámpara colgante",
+						"image": "haengelampe"
+					},
+					{
+						"de": "energy-saving bulb",
+						"en": "bombilla de bajo consumo",
+						"image": "energiesparlampe"
+					},
+					{
+						"de": "kerosene lamp",
+						"en": "lámpara de queroseno",
+						"image": "petroleumlampe"
+					},
+					{
+						"de": "Bunsen burner",
+						"en": "mechero Bunsen",
+						"image": "bunsenbrenner"
+					},
+					{
+						"de": "spark",
+						"en": "chispa",
+						"image": "enb_spark"
+					},
+					{
+						"de": "steel",
+						"en": "acero",
+						"image": "enb_steel"
+					},
+					{
+						"de": "furnace",
+						"en": "horno (industrial)",
+						"image": "enb_furnace"
+					},
+					{
+						"de": "foundry",
+						"en": "fundición",
+						"image": "enb_foundry"
+					},
+					{
+						"de": "boiler",
+						"en": "caldera",
+						"image": "enb_boiler"
+					}
+				]
+			},
+			{
+				"title": "Ideas, papers and old tools · ideas, papeles y herramientas antiguas",
+				"items": [
+					{
+						"de": "gramophone",
+						"en": "gramófono",
+						"image": "grammophon"
+					},
+					{
+						"de": "mortar",
+						"en": "mortero",
+						"image": "cpd_moerser"
+					},
+					{
+						"de": "certificate",
+						"en": "certificado, diploma",
+						"image": "cpd_urkunde"
+					},
+					{
+						"de": "windshield wiper",
+						"en": "limpiaparabrisas",
+						"image": "enb_windshield_wiper"
+					},
+					{
+						"de": "prototype",
+						"en": "prototipo",
+						"image": "enb_prototype"
+					},
+					{
+						"de": "sketch",
+						"en": "boceto",
+						"image": "enb_sketch"
+					},
+					{
+						"de": "pitch",
+						"en": "presentación breve de una idea",
+						"image": "enb_pitch"
+					},
+					{
+						"de": "royalty",
+						"en": "regalía (pago por uso de una idea)",
+						"image": "enb_royalty"
+					},
+					{
+						"de": "rejection",
+						"en": "rechazo",
+						"image": "absage"
+					},
+					{
+						"de": "sleet",
+						"en": "aguanieve",
+						"image": "enb_sleet"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "She seems to have noticed the problem first.",
+				"en": "Parece haber notado el problema primero."
+			},
+			{
+				"de": "He regrets having thrown the sketch away.",
+				"en": "Se arrepiente de haber tirado el boceto."
+			},
+			{
+				"de": "Having been rejected, she kept the patent.",
+				"en": "Habiendo sido rechazada, conservó la patente."
+			},
+			{
+				"de": "I am glad to have been chosen.",
+				"en": "Me alegra haber sido elegido."
+			},
+			{
+				"de": "They denied having seen the drawing.",
+				"en": "Negaron haber visto el dibujo."
+			},
+			{
+				"de": "Take advantage of what you know.",
+				"en": "Aprovecha lo que sabes."
+			},
+			{
+				"de": "Pay attention to what people need.",
+				"en": "Presta atención a lo que la gente necesita."
+			},
+			{
+				"de": "She drew an arm with a rubber blade.",
+				"en": "Dibujó un brazo con una cuchilla de goma."
+			},
+			{
+				"de": "A lever moves the arm from inside.",
+				"en": "Una palanca mueve el brazo desde adentro."
+			},
+			{
+				"de": "The company said it had no value.",
+				"en": "La empresa dijo que no tenía valor."
+			},
+			{
+				"de": "The patent expired in 1920.",
+				"en": "La patente venció en 1920."
+			},
+			{
+				"de": "It was a good idea that came too early.",
+				"en": "Fue una buena idea que llegó demasiado pronto."
+			}
+		],
+		"more": "Also in the picture · también en la foto"
+	},
+	"opener": {
+		"photo": "b2en41_wiper_opener",
+		"caption": "An old iron furnace in Birmingham, Alabama, with its catwalks and stairs, and a long rusty shed beside it.",
+		"questions": [
+			"What do you think was made in a place like this?",
+			"Would you like to visit an old factory like this? Why or why not?",
+			"What can you see that tells you the place is old?"
+		],
+		"fact": "Birmingham, en Alabama, fue una gran ciudad del hierro y del acero. En estos hornos (Sloss Furnaces) se produjo hierro de 1882 a 1971, y hoy son un museo que se puede visitar.",
+		"en": {
+			"caption": "Un horno de hierro viejo en Birmingham, Alabama, con sus pasarelas y escaleras, y un largo cobertizo oxidado a su lado.",
+			"questions": [
+				"¿Qué crees que se fabricaba en un lugar como este?",
+				"¿Te gustaría visitar una fábrica vieja como esta? ¿Por qué sí o por qué no?",
+				"¿Qué ves que te dice que el lugar es viejo?"
+			]
+		},
+		"labels": [
+			{
+				"de": "catwalk",
+				"en": "pasarela",
+				"x": 18,
+				"y": 33
+			},
+			{
+				"de": "blast furnace",
+				"en": "alto horno",
+				"x": 25,
+				"y": 62
+			},
+			{
+				"de": "hoist",
+				"en": "montacargas inclinado",
+				"x": 50,
+				"y": 52
+			},
+			{
+				"de": "smokestack",
+				"en": "chimenea industrial",
+				"x": 5,
+				"y": 67
+			},
+			{
+				"de": "metal siding",
+				"en": "revestimiento metálico",
+				"x": 70,
+				"y": 72
+			},
+			{
+				"de": "sheet metal",
+				"en": "chapa metálica",
+				"x": 78,
+				"y": 55,
+				"side": "left"
+			},
+			{
+				"de": "girder",
+				"en": "viga de acero",
+				"x": 60,
+				"y": 77
+			},
+			{
+				"de": "support post",
+				"en": "poste de apoyo",
+				"x": 46,
+				"y": 82
+			},
+			{
+				"de": "footing",
+				"en": "zapata, cimiento",
+				"x": 33,
+				"y": 82
+			},
+			{
+				"de": "weeds",
+				"en": "maleza",
+				"x": 82,
+				"y": 83,
+				"side": "left"
+			},
+			{
+				"de": "dry brush",
+				"en": "matorral seco",
+				"x": 68,
+				"y": 93
+			}
+		]
+	},
+	"reading": {
+		"title": "The woman who drew the wiper",
+		"intro": "El grupo de Ms. Grant visita unos hornos viejos de hierro en Birmingham. Un guía cuenta la historia de Mary Anderson, que vivía en esta ciudad y se dio cuenta de un problema que nadie veía.",
+		"photos": [
+			{
+				"photo": "b2en41_wiper_read1",
+				"caption": "An old streetcar covered in snow, from a city archive photo."
+			},
+			{
+				"photo": "b2en41_wiper_read2",
+				"caption": "The window cleaning device as it was drawn for the patent in 1903."
+			}
+		],
+		"lines": [
+			{
+				"who": "Mr. Hayes",
+				"de": "Welcome to the old furnaces. Iron was made here for almost ninety years, but today I want to talk about one of Birmingham's own: Mary Anderson."
+			},
+			{
+				"who": "Ana",
+				"de": "Is she the woman who invented the windshield wiper?"
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "She is. She seems to have noticed a problem that nobody else saw. One cold winter day in New York, she was riding a streetcar."
+			},
+			{
+				"who": "Omar",
+				"de": "What was the problem?"
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "Snow and sleet covered the window, so the driver had to open it to see the street. The passengers shivered."
+			},
+			{
+				"who": "Tom",
+				"de": "And she drew a solution?"
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "A swinging arm with a rubber blade, moved by a lever inside. She had a model made and received a patent in November 1903."
+			},
+			{
+				"who": "Ben",
+				"de": "Did she sell it?"
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "She wrote to a company in Canada. The answer was a polite no: they said the device had no commercial value."
+			},
+			{
+				"who": "Ana",
+				"de": "Why? It sounds so useful."
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "Most cars still had open windows, and people feared that a moving arm would distract the driver."
+			},
+			{
+				"who": "Omar",
+				"de": "So she gave up?"
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "She never earned money from it. The patent expired in 1920, and by the early 1920s wipers were becoming standard equipment."
+			},
+			{
+				"who": "Tom",
+				"de": "Having been turned down, she could have felt bitter."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "I wonder whether she regretted having tried. I doubt it."
+			},
+			{
+				"who": "Ben",
+				"de": "I regret having thrown away my first sketch of a folding chair. Maybe a good idea can wait."
+			},
+			{
+				"who": "Mr. Hayes",
+				"de": "A good idea that came too early. And now Ms. Grant has a task for you."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Tonight each of you will pitch an idea in two minutes. Take advantage of what you know, and pay attention to what people need."
+			},
+			{
+				"who": "Omar",
+				"de": "I am glad to have been chosen to go first, but I have no idea yet."
+			},
+			{
+				"who": "Ana",
+				"de": "Don't worry. Mary Anderson seems to have been right all along, and so will you."
+			}
+		],
+		"en": "Mr. Hayes: Bienvenidos a los hornos viejos. Aquí se hizo hierro durante casi noventa años, pero hoy quiero hablar de una hija de Birmingham: Mary Anderson. · Ana: ¿Es la mujer que inventó el limpiaparabrisas? · Mr. Hayes: Sí. Parece haber notado un problema que nadie más veía. Un frío día de invierno en Nueva York, iba en un tranvía. · Omar: ¿Cuál era el problema? · Mr. Hayes: La nieve y el aguanieve cubrían la ventana, así que el conductor tenía que abrirla para ver la calle. Los pasajeros temblaban de frío. · Tom: ¿Y ella dibujó una solución? · Mr. Hayes: Un brazo oscilante con una hoja de goma, movido por una palanca por dentro. Mandó hacer un modelo y recibió una patente en noviembre de 1903. · Ben: ¿Lo vendió? · Mr. Hayes: Escribió a una empresa de Canadá. La respuesta fue un no cortés: dijeron que el aparato no tenía valor comercial. · Ana: ¿Por qué? Suena tan útil. · Mr. Hayes: La mayoría de los autos todavía tenían ventanas abiertas, y la gente temía que un brazo en movimiento distrajera al conductor. · Omar: ¿Y se rindió? · Mr. Hayes: Nunca ganó dinero con eso. La patente venció en 1920, y a principios de los años veinte los limpiaparabrisas ya eran equipo estándar. · Tom: Habiendo sido rechazada, podría haberse sentido amargada. · Ms. Grant: Me pregunto si se arrepintió de haberlo intentado. Lo dudo. · Ben: Yo me arrepiento de haber tirado mi primer boceto de una silla plegable. Quizás una buena idea puede esperar. · Mr. Hayes: Una buena idea que llegó demasiado pronto. Y ahora Ms. Grant tiene una tarea para ustedes. · Ms. Grant: Esta noche cada uno presentará una idea en dos minutos. Aprovechen lo que saben y presten atención a lo que la gente necesita. · Omar: Me alegra haber sido elegido para ir primero, pero todavía no tengo ninguna idea. · Ana: No te preocupes. Mary Anderson parece haber tenido razón desde el principio, y tú también la tendrás.",
+		"fact": "Una patente da a su dueño el derecho exclusivo de usar una invención durante un tiempo; en 1903 duraba 17 años. Mary Anderson murió en 1953. Hoy casi todos los autos tienen limpiaparabrisas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Mary Anderson saw the problem while she was riding",
+						"options": [
+							"a streetcar",
+							"a boat",
+							"a train"
+						],
+						"answer": "a streetcar",
+						"after": "in New York."
+					},
+					{
+						"before": "The driver opened the window because of",
+						"options": [
+							"heat",
+							"snow and sleet",
+							"noise"
+						],
+						"answer": "snow and sleet",
+						"after": "."
+					},
+					{
+						"before": "Her idea was an arm with",
+						"options": [
+							"a brush of hair",
+							"a rubber blade",
+							"a metal pipe"
+						],
+						"answer": "a rubber blade",
+						"after": "moved by a lever."
+					},
+					{
+						"before": "The company in Canada said the device had",
+						"options": [
+							"no commercial value",
+							"a bad name",
+							"too high a price"
+						],
+						"answer": "no commercial value",
+						"after": "."
+					},
+					{
+						"before": "People feared that the arm would",
+						"options": [
+							"make noise",
+							"break the glass",
+							"distract the driver"
+						],
+						"answer": "distract the driver",
+						"after": "."
+					},
+					{
+						"before": "The patent expired in",
+						"options": [
+							"1903",
+							"1953",
+							"1920"
+						],
+						"answer": "1920",
+						"after": "."
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Mary Anderson was from Birmingham,",
+						"after": ".",
+						"answer": "Alabama"
+					},
+					{
+						"before": "Iron was made at the furnaces for almost ninety",
+						"after": ".",
+						"answer": "years"
+					},
+					{
+						"before": "She had a",
+						"after": "made, and later she received a patent.",
+						"answer": "model"
+					},
+					{
+						"before": "She received the patent in",
+						"after": "1903.",
+						"answer": "November"
+					},
+					{
+						"before": "By the early 1920s, wipers were becoming",
+						"after": "equipment.",
+						"answer": "standard"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "seems to have · regret having · having been",
+			"subheading": "Las formas perfectas con to y con -ing",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Three perfect forms",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "significa"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**seem / appear to have** + participio",
+							"parece que algo pasó antes",
+							"She **seems to have noticed** the problem first."
+						],
+						[
+							"**regret / deny / admit having** + participio",
+							"hablar de una acción ya hecha",
+							"He **regrets having thrown** the sketch away."
+						],
+						[
+							"**having been** + participio",
+							"pasivo y anterior",
+							"**Having been turned down**, she kept the patent."
+						],
+						[
+							"**glad / sorry / pleased to have** + participio",
+							"un sentimiento sobre algo que ya pasó",
+							"I am **glad to have been** chosen."
+						]
+					],
+					"note": "Después de *regret*, *deny*, *admit* y *remember* también se puede decir *regret throwing*: la forma simple es normal. *Having* + participio subraya que una acción terminó antes."
+				},
+				{
+					"kind": "pairs",
+					"title": "Present and perfect",
+					"rows": [
+						{
+							"a": "She **seems to be** right.",
+							"b": "Parece que tiene razón (ahora)."
+						},
+						{
+							"a": "She **seems to have been** right.",
+							"b": "Parece que tuvo razón (antes)."
+						},
+						{
+							"a": "He **admits making** a mistake.",
+							"b": "Admite que se equivoca (o que se equivocó)."
+						},
+						{
+							"a": "He **admits having made** a mistake.",
+							"b": "Admite que ya se equivocó, antes de ahora."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order",
+					"head": [
+						"sujeto",
+						"forma",
+						"resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "She"
+								},
+								{
+									"de": "seems to have noticed"
+								},
+								{
+									"de": "the problem first."
+								}
+							],
+							"en": "Parece haber notado el problema primero."
+						},
+						{
+							"cells": [
+								{
+									"de": "Ben"
+								},
+								{
+									"de": "regrets having thrown"
+								},
+								{
+									"de": "the sketch away."
+								}
+							],
+							"en": "Ben se arrepiente de haber tirado el boceto."
+						},
+						{
+							"cells": [
+								{
+									"de": "Having been warned,"
+								},
+								{
+									"de": "they"
+								},
+								{
+									"de": "stayed home."
+								}
+							],
+							"en": "Habiendo sido advertidos, se quedaron en casa."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Would have liked to go",
+					"text": "En inglés americano se dice *I would have liked to go* (quise ir y no pude). *I would like to have gone* también existe, pero suena más formal. Y recuerda: *seems to have forgot* y *seems have forgotten* son errores; lo correcto es *seems to have forgotten*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "She seems",
+						"options": [
+							"to have forget",
+							"have forgotten",
+							"to have forgotten"
+						],
+						"answer": "to have forgotten",
+						"after": "her umbrella."
+					},
+					{
+						"before": "He denied",
+						"options": [
+							"having seen",
+							"to have see",
+							"have seen"
+						],
+						"answer": "having seen",
+						"after": "her."
+					},
+					{
+						"before": "I regret",
+						"options": [
+							"to have said",
+							"having said",
+							"have said"
+						],
+						"answer": "having said",
+						"after": "that."
+					},
+					{
+						"before": "",
+						"options": [
+							"Having been warned",
+							"Having warned",
+							"Been warned"
+						],
+						"answer": "Having been warned",
+						"after": ", they stayed home."
+					},
+					{
+						"before": "I'm sorry",
+						"options": [
+							"for have kept",
+							"having kept",
+							"to have kept"
+						],
+						"answer": "to have kept",
+						"after": "you waiting."
+					},
+					{
+						"before": "He is happy",
+						"options": [
+							"to be have chosen",
+							"to have been chosen",
+							"having to choose"
+						],
+						"answer": "to have been chosen",
+						"after": "."
+					}
+				]
+			},
+			"fact": "Estas formas se leen sobre todo en textos escritos, noticias y cartas formales. En la conversación se dice más *I'm sorry I kept you waiting*. Aun así, entender *seems to have* y *having been* es muy útil al leer."
+		},
+		{
+			"heading": "take advantage of · pay attention to · make a difference",
+			"subheading": "Repaso: make, do, take y pay para presentar una idea",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four verbs, four sets of words",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "se usa con"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"**make**",
+							"a decision, progress, an effort, a difference",
+							"This idea can **make a difference**."
+						],
+						[
+							"**do**",
+							"research, damage, your best, business",
+							"We **did research** with 120 cyclists."
+						],
+						[
+							"**take**",
+							"advantage of, a risk, responsibility, into account",
+							"**Take advantage of** what you know."
+						],
+						[
+							"**pay**",
+							"attention, a visit, a fine, a compliment",
+							"**Pay attention to** what people need."
+						]
+					],
+					"note": "No se dice *do a decision* ni *make research*. Cada verbo elige sus propias palabras; lo mejor es aprender cada pareja completa."
+				},
+				{
+					"kind": "pairs",
+					"title": "In a pitch",
+					"rows": [
+						{
+							"a": "We **took a risk** and built a prototype.",
+							"b": "Corrimos un riesgo y construimos un prototipo."
+						},
+						{
+							"a": "We **paid attention to** what customers said.",
+							"b": "Prestamos atención a lo que decían los clientes."
+						},
+						{
+							"a": "We **made progress** every week.",
+							"b": "Hicimos progresos cada semana."
+						},
+						{
+							"a": "We **took responsibility** for the first mistakes.",
+							"b": "Asumimos la responsabilidad de los primeros errores."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "A two-minute pitch",
+					"head": [
+						"paso",
+						"qué dices",
+						"ejemplo"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "1 · the problem"
+								},
+								{
+									"de": "what is wrong"
+								},
+								{
+									"de": "Bikes break down in winter."
+								}
+							],
+							"en": "1 · el problema: las bicis se averían en invierno."
+						},
+						{
+							"cells": [
+								{
+									"de": "2 · the idea"
+								},
+								{
+									"de": "what you will do"
+								},
+								{
+									"de": "A repair van comes to you."
+								}
+							],
+							"en": "2 · la idea: una camioneta de reparaciones va a tu casa."
+						},
+						{
+							"cells": [
+								{
+									"de": "3 · the proof"
+								},
+								{
+									"de": "a number or a fact"
+								},
+								{
+									"de": "We asked 120 cyclists."
+								}
+							],
+							"en": "3 · la prueba: un número o un dato: preguntamos a 120 ciclistas."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "tip",
+					"title": "Be honest about the risks",
+					"text": "Un buen *pitch* dice también lo que puede salir mal: *We are bound to have some bad days, so we set money aside.* Los jueces confían más en quien conoce sus riesgos."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We should",
+						"options": [
+							"do",
+							"make",
+							"take"
+						],
+						"answer": "take",
+						"after": "advantage of the good weather."
+					},
+					{
+						"before": "Please",
+						"options": [
+							"do",
+							"pay",
+							"make"
+						],
+						"answer": "pay",
+						"after": "attention to the instructions."
+					},
+					{
+						"before": "One small step can",
+						"options": [
+							"make a difference",
+							"do a difference",
+							"take a difference"
+						],
+						"answer": "make a difference",
+						"after": "."
+					},
+					{
+						"before": "The team",
+						"options": [
+							"made",
+							"took",
+							"did"
+						],
+						"answer": "did",
+						"after": "research before the launch."
+					},
+					{
+						"before": "She was brave and",
+						"options": [
+							"made a risk",
+							"took a risk",
+							"did a risk"
+						],
+						"answer": "took a risk",
+						"after": "."
+					},
+					{
+						"before": "We",
+						"options": [
+							"made",
+							"paid",
+							"took"
+						],
+						"answer": "made",
+						"after": "a decision after two hours."
+					}
+				]
+			},
+			"fact": "Muchos países permiten que una persona haga una presentación corta de una idea ante inversionistas o jueces. Se llama *pitch* porque hay que \"lanzar\" la idea en pocos minutos."
+		}
+	],
+	"document": {
+		"photo": "b2en41_wiper_doc",
+		"caption": "The first page of a patent, 1903",
+		"intro": "La primera página de una patente de 1903, con las fechas verdaderas del limpiaparabrisas de Mary Anderson. El diseño de la página está inventado y simplificado. Léela y contesta.",
+		"fact": "Una patente guarda el dibujo y la descripción de una invención. La línea «No model» quiere decir que no se envió un modelo a la oficina de patentes. Por eso hoy los historiadores pueden ver cómo era la idea de Mary Anderson hace más de cien años.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the patent",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The inventor is Mary",
+						"after": ".",
+						"answer": "Anderson"
+					},
+					{
+						"before": "The invention is a window cleaning",
+						"after": ".",
+						"answer": "device"
+					},
+					{
+						"before": "The patent number is",
+						"after": ".",
+						"answer": "743,801"
+					},
+					{
+						"before": "The application was filed in",
+						"after": "1903.",
+						"answer": "June"
+					},
+					{
+						"before": "The patent was granted on November",
+						"after": ", 1903.",
+						"answer": "10"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The inventor lived in",
+						"options": [
+							"New York",
+							"Birmingham, Alabama",
+							"Montreal"
+						],
+						"answer": "Birmingham, Alabama",
+						"after": "."
+					},
+					{
+						"before": "The arm is moved by a",
+						"options": [
+							"motor",
+							"button",
+							"lever"
+						],
+						"answer": "lever",
+						"after": "."
+					},
+					{
+						"before": "The arm carries a",
+						"options": [
+							"wooden brush",
+							"cloth",
+							"rubber blade"
+						],
+						"answer": "rubber blade",
+						"after": "."
+					},
+					{
+						"before": "The lever is placed",
+						"options": [
+							"outside",
+							"inside the car",
+							"on the roof"
+						],
+						"answer": "inside the car",
+						"after": "."
+					},
+					{
+						"before": "The page shows",
+						"options": [
+							"one drawing",
+							"two drawings",
+							"no drawing"
+						],
+						"answer": "one drawing",
+						"after": "of the device."
+					},
+					{
+						"before": "The device is for cleaning",
+						"options": [
+							"a window",
+							"a floor",
+							"a lamp"
+						],
+						"answer": "a window",
+						"after": "."
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which form?",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "He seems",
+					"options": [
+						"to lose have",
+						"to have lost",
+						"have lost"
+					],
+					"answer": "to have lost",
+					"after": "his keys."
+				},
+				{
+					"before": "She admitted",
+					"options": [
+						"have",
+						"to have",
+						"having"
+					],
+					"answer": "having",
+					"after": "taken the money."
+				},
+				{
+					"before": "",
+					"options": [
+						"Having been invited",
+						"Having invited",
+						"Been invited"
+					],
+					"answer": "Having been invited",
+					"after": ", we brought a gift."
+				},
+				{
+					"before": "I remember",
+					"options": [
+						"to meet have",
+						"meeting",
+						"having to meet"
+					],
+					"answer": "meeting",
+					"after": "her in 2019."
+				},
+				{
+					"before": "They appear",
+					"options": [
+						"having left",
+						"to have left",
+						"have left"
+					],
+					"answer": "to have left",
+					"after": "early."
+				},
+				{
+					"before": "We are glad",
+					"options": [
+						"to have come",
+						"having come to",
+						"to come have"
+					],
+					"answer": "to have come",
+					"after": "."
+				},
+				{
+					"before": "He apologized for",
+					"options": [
+						"have been",
+						"to have being",
+						"having been"
+					],
+					"answer": "having been",
+					"after": "late."
+				},
+				{
+					"before": "She regrets",
+					"options": [
+						"having",
+						"to have",
+						"have"
+					],
+					"answer": "having",
+					"after": "said no."
+				}
+			]
+		},
+		{
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: sleet, lever, prototype, royalty, rejection, blade, steel, foundry.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "Snow and",
+					"after": "covered the window.",
+					"answer": "sleet"
+				},
+				{
+					"before": "Pull the",
+					"after": "and the arm moves.",
+					"answer": "lever"
+				},
+				{
+					"before": "The wiper has a rubber",
+					"after": ".",
+					"answer": "blade"
+				},
+				{
+					"before": "The team built a",
+					"after": "in the garage.",
+					"answer": "prototype"
+				},
+				{
+					"before": "Every sale gives the inventor a small",
+					"after": ".",
+					"answer": "royalty"
+				},
+				{
+					"before": "After the",
+					"after": ", she kept trying.",
+					"answer": "rejection"
+				},
+				{
+					"before": "The old",
+					"after": "made iron parts for machines.",
+					"answer": "foundry"
+				},
+				{
+					"before": "Birmingham was a great city of iron and",
+					"after": ".",
+					"answer": "steel"
+				}
+			]
+		},
+		{
+			"title": "Tools and light",
+			"instruction": "Une cada palabra con su significado.",
+			"kind": "match",
+			"left": [
+				"blade",
+				"gear",
+				"spark",
+				"furnace",
+				"mortar",
+				"pitch"
+			],
+			"right": [
+				"una rueda con dientes de una máquina",
+				"un recipiente para moler con un mazo pequeño",
+				"un horno muy caliente para fundir metal",
+				"una pequeña luz que salta del fuego",
+				"una presentación corta de una idea",
+				"la parte de un cuchillo o limpiaparabrisas que corta o limpia"
+			],
+			"answers": [
+				5,
+				0,
+				3,
+				2,
+				1,
+				4
+			]
+		},
+		{
+			"title": "Listen to a pitch",
+			"instruction": "Escucha la presentación de Nora y Sam ante una jueza. Es otra historia, no la de Mary Anderson. Escribe la palabra o el número que falta.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "They asked ___ cyclists if they would pay for a repair.",
+					"answer": "120"
+				},
+				{
+					"prompt": "A basic repair costs ___ dollars.",
+					"answer": "40"
+				},
+				{
+					"prompt": "They need fifteen thousand dollars and have saved ___ thousand.",
+					"answer": "four"
+				},
+				{
+					"prompt": "They want to break even in ___ months.",
+					"answer": "eight"
+				},
+				{
+					"prompt": "They set aside ___ percent of each payment.",
+					"answer": "10"
+				},
+				{
+					"prompt": "The winner will be announced on ___ at six.",
+					"answer": "Friday"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Tell the story",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "Mary Anderson seems",
+					"options": [
+						"to notice have",
+						"having noticed",
+						"to have noticed"
+					],
+					"answer": "to have noticed",
+					"after": "the problem first."
+				},
+				{
+					"before": "",
+					"options": [
+						"Having turned down",
+						"To be turned down",
+						"Having been turned down"
+					],
+					"answer": "Having been turned down",
+					"after": ", she did not give up."
+				},
+				{
+					"before": "Ms. Grant wonders if she",
+					"options": [
+						"regretted having tried",
+						"regrets to try",
+						"regretted try"
+					],
+					"answer": "regretted having tried",
+					"after": "."
+				},
+				{
+					"before": "Omar is glad",
+					"options": [
+						"to have been chosen",
+						"to be chosen have",
+						"having choose"
+					],
+					"answer": "to have been chosen",
+					"after": "to go first."
+				},
+				{
+					"before": "You should",
+					"options": [
+						"make",
+						"pay",
+						"do"
+					],
+					"answer": "pay",
+					"after": "attention to what people need."
+				},
+				{
+					"before": "Ben",
+					"options": [
+						"regrets having thrown",
+						"regrets throw",
+						"regrets to have throw"
+					],
+					"answer": "regrets having thrown",
+					"after": "away his sketch."
+				},
+				{
+					"before": "The idea can",
+					"options": [
+						"do",
+						"make",
+						"take"
+					],
+					"answer": "make",
+					"after": "a real difference."
+				},
+				{
+					"before": "We should",
+					"options": [
+						"pay",
+						"take",
+						"make"
+					],
+					"answer": "take",
+					"after": "advantage of the free hour."
+				}
+			]
+		},
+		{
+			"title": "In English, please",
+			"instruction": "Escribe la palabra que falta en inglés.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Parece haber olvidado su paraguas. → She seems to ___ forgotten her umbrella.",
+					"answer": "have"
+				},
+				{
+					"prompt": "Me arrepiento de haber dicho eso. → I regret ___ said that.",
+					"answer": "having"
+				},
+				{
+					"prompt": "Habiendo sido advertidos, se fueron. → ___ been warned, they left.",
+					"answer": "Having"
+				},
+				{
+					"prompt": "Presta atención. → Pay ___.",
+					"answer": "attention"
+				},
+				{
+					"prompt": "Aprovecha esta oportunidad. → Take ___ of this chance.",
+					"answer": "advantage"
+				},
+				{
+					"prompt": "Es una gran diferencia. → It makes a big ___.",
+					"answer": "difference"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "Tools and light",
+			"instruction": "Escribe el nombre de cada dibujo.",
+			"kind": "tags",
+			"items": [
+				{
+					"image": "akkuschrauber",
+					"label": "",
+					"answer": "cordless drill"
+				},
+				{
+					"image": "kneifzange",
+					"label": "",
+					"answer": "wire cutters"
+				},
+				{
+					"image": "oelkaennchen",
+					"label": "",
+					"answer": "oil can"
+				},
+				{
+					"image": "enb_ice_scraper",
+					"label": "",
+					"answer": "ice scraper"
+				},
+				{
+					"image": "schreibtischlampe",
+					"label": "",
+					"answer": "table lamp"
+				},
+				{
+					"image": "haengelampe",
+					"label": "",
+					"answer": "pendant lamp"
+				},
+				{
+					"image": "petroleumlampe",
+					"label": "",
+					"answer": "kerosene lamp"
+				},
+				{
+					"image": "bunsenbrenner",
+					"label": "",
+					"answer": "Bunsen burner"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Ideas and deals · ideas y acuerdos",
+				"items": [
+					{
+						"de": "come up with",
+						"en": "ocurrírsele a uno",
+						"eg": "Who *came up with* the idea?"
+					},
+					{
+						"de": "work out",
+						"en": "resolver, calcular",
+						"eg": "They *worked out* the costs."
+					},
+					{
+						"de": "shoot down",
+						"en": "rechazar de plano, desechar",
+						"eg": "The board *shot down* her first idea."
+					},
+					{
+						"de": "try out",
+						"en": "probar",
+						"eg": "They *tried out* the prototype in March."
+					},
+					{
+						"de": "start up",
+						"en": "poner en marcha",
+						"eg": "They *started up* a small company."
+					},
+					{
+						"de": "sell out",
+						"en": "agotarse",
+						"eg": "The first lamps *sold out* in a day."
+					}
+				]
+			},
+			{
+				"title": "Patents and rights · patentes y derechos",
+				"items": [
+					{
+						"de": "apply for",
+						"en": "solicitar",
+						"eg": "She *applied for* a patent."
+					},
+					{
+						"de": "file",
+						"en": "presentar (una solicitud)",
+						"eg": "She *filed* the application in June."
+					},
+					{
+						"de": "expire",
+						"en": "vencer, caducar",
+						"eg": "The patent *expires* after seventeen years."
+					},
+					{
+						"de": "holder",
+						"en": "titular",
+						"eg": "The *holder* of a patent can charge a fee."
+					},
+					{
+						"de": "commercial value",
+						"en": "valor comercial",
+						"eg": "The company saw no *commercial value*."
+					},
+					{
+						"de": "ahead of its time",
+						"en": "adelantado a su época",
+						"eg": "The wiper was *ahead of its time*."
+					}
+				]
+			},
+			{
+				"title": "Weather and work · tiempo y trabajo",
+				"items": [
+					{
+						"de": "wear out",
+						"en": "gastarse",
+						"eg": "Blades *wear out* after a few winters."
+					},
+					{
+						"de": "blurry",
+						"en": "borroso",
+						"eg": "The window was *blurry* with snow."
+					},
+					{
+						"de": "wipe off",
+						"en": "quitar frotando",
+						"eg": "The driver *wiped* the glass *off* by hand."
+					},
+					{
+						"de": "visibility",
+						"en": "visibilidad",
+						"eg": "In snow, *visibility* is poor."
+					},
+					{
+						"de": "streetcar line",
+						"en": "línea de tranvía",
+						"eg": "The *streetcar line* ran along the main street."
+					},
+					{
+						"de": "break down",
+						"en": "averiarse",
+						"eg": "Old cars *break down* in winter."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: applied for, shot down, came up with, expires, visibility, ahead of its time.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "My cousin",
+					"after": "a patent for her bottle design last month.",
+					"answer": "applied for"
+				},
+				{
+					"before": "The boss",
+					"after": "my plan in two minutes.",
+					"answer": "shot down"
+				},
+				{
+					"before": "She",
+					"after": "a better way to fold the box.",
+					"answer": "came up with"
+				},
+				{
+					"before": "Our lease",
+					"after": "in December, so we must decide soon.",
+					"answer": "expires"
+				},
+				{
+					"before": "Fog gave the pilot almost no",
+					"after": ".",
+					"answer": "visibility"
+				},
+				{
+					"before": "The electric car of 1900 was",
+					"after": "; few people wanted it.",
+					"answer": "ahead of its time"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 9.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "It was a secret! You ___ have told her. (not)",
+					"answer": "shouldn't"
+				},
+				{
+					"prompt": "A pot of glue is said ___ started the fire.",
+					"answer": "to have"
+				},
+				{
+					"prompt": "___ lost two harvests, many families gave up.",
+					"answer": "Having"
+				},
+				{
+					"prompt": "It's time we ___ the dock. (leave)",
+					"answer": "left"
+				},
+				{
+					"prompt": "He is said ___ the richest man in town.",
+					"answer": "to be"
+				},
+				{
+					"prompt": "The movie was ___ to start at eight, but it started at nine.",
+					"answer": "supposed"
+				},
+				{
+					"prompt": "By June she ___ working there for ten years. (be)",
+					"answer": "had been"
+				},
+				{
+					"prompt": "Supposing you said yes, what ___ you do?",
+					"answer": "would"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A short pitch",
+			"intro": "Lee cómo presenta Ana una idea en dos minutos, con las formas perfectas y los verbos *take*, *pay* y *make*.",
+			"model": {
+				"by": "Ana, an idea for the group",
+				"de": "Good evening. Most visitors pay attention to the big sights, but they seem to have forgotten the small ones.\nI regret having walked past so many beautiful corners on this trip.\nMy idea is a walking map of small places, made by local people.\nHaving been born in a city, I know how much a short story can make a difference.\nThank you for listening.",
+				"en": "Buenas noches. La mayoría de los visitantes presta atención a los grandes lugares, pero parecen haber olvidado los pequeños.\nMe arrepiento de haber pasado de largo por tantos rincones hermosos en este viaje.\nMi idea es un mapa para caminar con lugares pequeños, hecho por gente del lugar.\nHabiendo nacido en una ciudad, sé cuánto puede cambiar las cosas una historia corta.\nGracias por escuchar."
+			},
+			"task": {
+				"title": "My pitch",
+				"instruction": "Cinco frases para una idea tuya. Sigue los pasos: problema, idea, prueba y cierre.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Many people seem to have"
+					},
+					{
+						"before": "I regret having"
+					},
+					{
+						"before": "My idea is"
+					},
+					{
+						"before": "Having been"
+					},
+					{
+						"before": "This can make"
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "Many people seem to have forgotten how to cook. I regret having eaten out so often. My idea is a weekly lunch at home. Having been busy for years, I know how much it can help. This can make a real difference."
+			},
+			"checklist": [
+				"una frase con *seems to have* o *appear to have* + participio sobre algo anterior",
+				"una frase con *regret having* o *having been* + participio",
+				"una expresión con *take*, *pay* o *make*: *take advantage of*, *pay attention*, *make a difference*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo hablar de algo que parece haber pasado con seem to have y appear to have",
+		"Puedo decir lo que lamento o negué con regret having y deny having",
+		"Puedo usar having been + participio para dar una razón",
+		"Puedo presentar una idea en dos minutos con take, pay y make"
+	]
+}

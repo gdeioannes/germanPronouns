@@ -1,0 +1,48 @@
+// A patient form at a made-up walk-in clinic (invented people, plan and phone number), filled in by hand.
+export default (h) => {
+	const W = 1600, H = 2200;
+	const { t, HAND } = h;
+	const INK = '#26231f', GREY = '#6b665c', TEAL = '#25606b', PEN = '#1d3f8f';
+	let b = `<rect width="${W}" height="${H}" fill="#dfe4e3"/>`;
+	const x0 = 110, w0 = W - 220, y0 = 70, h0 = H - 140;
+	b += `<rect x="${x0 + 10}" y="${y0 + 14}" width="${w0}" height="${h0}" fill="#00000022"/>`;
+	b += `<rect x="${x0}" y="${y0}" width="${w0}" height="${h0}" fill="#fffefa"/>`;
+	b += `<rect x="${x0}" y="${y0}" width="${w0}" height="150" fill="${TEAL}"/>`;
+	b += t(x0 + 80, y0 + 78, 'LAKEVIEW WALK-IN CLINIC', 60, { font: 'Georgia', weight: 700, fill: '#f2f7f6', spacing: 5 });
+	b += t(x0 + 80, y0 + 126, 'Rochester, Minnesota · Tel. (507) 555-0142', 32, { font: 'Georgia', fill: '#cfe3e1' });
+	b += t(W / 2, y0 + 235, 'NEW PATIENT FORM', 56, { font: 'Georgia', weight: 700, fill: INK, anchor: 'middle', spacing: 4 });
+	const L = x0 + 80, R = x0 + w0 - 80;
+	const field = (y, label, value, lx = L, rx = R, rot = 0) => {
+		let s = t(lx, y, label, 34, { font: 'Georgia', fill: GREY });
+		const lw = label.length * 17 + 20;
+		s += `<line x1="${lx + lw}" y1="${y + 10}" x2="${rx}" y2="${y + 10}" stroke="#9a9a90" stroke-width="2"/>`;
+		s += t(lx + lw + 14, y - 2, value, 46, { font: HAND, fill: PEN, rotate: rot });
+		return s;
+	};
+	const sect = (y, title) => `<rect x="${L}" y="${y - 44}" width="${R - L}" height="62" fill="#e6efee"/>` + t(L + 20, y, title, 36, { font: 'Georgia', weight: 700, fill: TEAL, spacing: 2 });
+	let y = y0 + 320;
+	b += sect(y, 'PATIENT'); y += 94;
+	b += field(y, 'First name', 'Tom', L, L + 640, -1);
+	b += field(y, 'Last name', 'Brooks', L + 700, R, 1); y += 84;
+	b += field(y, 'Date of birth', '06 / 21 / 1990', L, L + 640, -1);
+	b += field(y, 'Today', 'October 14', L + 700, R, 1); y += 104;
+	b += sect(y, 'INSURANCE'); y += 94;
+	b += field(y, 'Plan', 'Northline Health', L, L + 640, 1);
+	b += field(y, 'Member no.', '55-4410', L + 700, R, -1); y += 104;
+	b += sect(y, 'REASON FOR YOUR VISIT'); y += 94;
+	b += field(y, 'Where does it hurt?', 'left ankle', L, R, -1); y += 84;
+	b += field(y, 'When did it start?', 'two days ago', L, R, 1); y += 84;
+	b += field(y, 'What happened?', 'slipped on wet leaves at a farm', L, R, -1); y += 84;
+	b += field(y, 'Pain (1-10)', '7', L, L + 640, 1);
+	b += field(y, 'Swelling?', 'yes, purple', L + 700, R, -1); y += 84;
+	b += field(y, 'What did you try?', 'a hot water bottle', L, R, 1); y += 104;
+	b += sect(y, 'MEDICAL HISTORY'); y += 94;
+	b += field(y, 'Medication now', 'none', L, R, -1); y += 84;
+	b += field(y, 'Allergies', 'no', L, R, 1); y += 84;
+	b += field(y, 'Earlier injuries', 'none to this foot', L, R, -1); y += 104;
+	b += t(L, y, 'I confirm that this information is correct.', 34, { font: 'Georgia', fill: GREY, style: 'italic' }); y += 84;
+	b += field(y, 'Signature', 'Tom Brooks', L, L + 760, -2);
+	b += field(y, 'Date', '10/14', L + 820, R, 1);
+	b += t(W / 2, y0 + h0 - 45, 'Please hand this form to the front desk with your insurance card.', 32, { font: 'Georgia', fill: GREY, anchor: 'middle', style: 'italic' });
+	return { w: W, h: H, svg: h.svgDoc(W, H, b, '#dfe4e3') };
+};

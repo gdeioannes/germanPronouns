@@ -1,0 +1,1723 @@
+{
+	"id": "editorial",
+	"long": true,
+	"n": 12,
+	"title": "What this town needs",
+	"subtitle": "El editorial: afirmación, pruebas, objeción y conclusión",
+	"world": "A small-town newspaper office in Bisbee, Arizona",
+	"accent": "blue",
+	"quiz": "en_b2_2_text_editorial",
+	"listenQuiz": "en_b2_2_listen_debate",
+	"speakQuiz": "en_b2_2_speak_conversation",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Newsroom words, editorial words",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_text_editorial",
+				"for": "An editorial",
+				"note": "Otro editorial, sobre enseñar a leer las noticias, con huecos que completar."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_hedging",
+				"for": "Hedging",
+				"note": "Más práctica de lenguaje cauteloso."
+			},
+			{
+				"quiz": "en_b2_2_word_formation",
+				"for": "Word formation",
+				"note": "Más práctica de palabras derivadas."
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_write_essay",
+				"for": "Claim, evidence, objection",
+				"note": "Escribe en la aplicación un ensayo con afirmación, pruebas y objeción; un mensaje ya preparado lo lleva a una IA que lo corrige."
+			},
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Discourse words",
+				"note": "Más práctica de conectores."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_media",
+				"for": "The editorial page",
+				"note": "Más vocabulario de prensa y medios."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_discourse",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de conectores para ordenar un argumento."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_listen_debate",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha un debate sobre los sopladores de hojas: es otra situación, no la de Bisbee."
+			},
+			{
+				"quiz": "en_b2_2_speak_conversation",
+				"for": "Say it aloud",
+				"note": "Practica defender una opinión en una conversación larga."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_dictation_debate",
+				"for": "Dictation",
+				"note": "Escribe frases de debate: conectores y vocabulario del nivel."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras de una redacción, de un pueblo minero y de un texto de opinión. Tapa el español y di cada palabra en voz alta.",
+		"groups": [
+			{
+				"title": "In the newsroom · en la redacción",
+				"items": [
+					{
+						"de": "tape dispenser",
+						"en": "portacinta",
+						"image": "klebebandabroller"
+					},
+					{
+						"de": "pushpin",
+						"en": "chinche",
+						"image": "reisszwecke"
+					},
+					{
+						"de": "letter tray",
+						"en": "bandeja de documentos",
+						"image": "briefablage"
+					},
+					{
+						"de": "trash can",
+						"en": "bote de basura",
+						"image": "muelleimer"
+					},
+					{
+						"de": "typesetter",
+						"en": "tipógrafo",
+						"image": "enb_typesetter"
+					},
+					{
+						"de": "proofreader",
+						"en": "corrector de pruebas",
+						"image": "enb_proofreader"
+					},
+					{
+						"de": "copy editor",
+						"en": "editor de textos",
+						"image": "enb_editor"
+					},
+					{
+						"de": "layout",
+						"en": "diagramación",
+						"image": "enb_layout"
+					},
+					{
+						"de": "press run",
+						"en": "tirada",
+						"image": "enb_press_run"
+					},
+					{
+						"de": "obituary",
+						"en": "obituario",
+						"image": "enb_obituary"
+					},
+					{
+						"de": "crossword",
+						"en": "crucigrama",
+						"image": "enb_crossword"
+					}
+				]
+			},
+			{
+				"title": "In the town · en el pueblo",
+				"items": [
+					{
+						"de": "awning",
+						"en": "toldo",
+						"image": "enb_awning"
+					},
+					{
+						"de": "gable",
+						"en": "hastial, frontón",
+						"image": "enb_gable"
+					},
+					{
+						"de": "hillside",
+						"en": "ladera",
+						"image": "enb_hillside"
+					},
+					{
+						"de": "gulch",
+						"en": "barranco",
+						"image": "enb_gulch"
+					},
+					{
+						"de": "tailings",
+						"en": "relaves, residuos de mina",
+						"image": "enb_tailings"
+					},
+					{
+						"de": "open pit",
+						"en": "mina a cielo abierto",
+						"image": "enb_open_pit"
+					},
+					{
+						"de": "ghost town",
+						"en": "pueblo fantasma",
+						"image": "enb_ghost_town"
+					},
+					{
+						"de": "boomtown",
+						"en": "pueblo de auge minero",
+						"image": "enb_boomtown"
+					},
+					{
+						"de": "smelter",
+						"en": "fundición",
+						"image": "enb_smelter"
+					},
+					{
+						"de": "ore",
+						"en": "mineral (en bruto)",
+						"image": "enb_ore"
+					},
+					{
+						"de": "mine shaft",
+						"en": "pozo de mina",
+						"image": "enb_mine_shaft"
+					}
+				]
+			},
+			{
+				"title": "An editorial · un editorial",
+				"items": [
+					{
+						"de": "counterargument",
+						"en": "contraargumento",
+						"image": "enb_counterargument"
+					},
+					{
+						"de": "rebuttal",
+						"en": "refutación",
+						"image": "enb_rebuttal"
+					},
+					{
+						"de": "plea",
+						"en": "súplica, petición",
+						"image": "enb_plea"
+					},
+					{
+						"de": "tone",
+						"en": "tono",
+						"image": "enb_tone"
+					},
+					{
+						"de": "reliability",
+						"en": "fiabilidad",
+						"image": "enb_reliability"
+					},
+					{
+						"de": "premise",
+						"en": "premisa",
+						"image": "enb_premise"
+					},
+					{
+						"de": "slogan",
+						"en": "eslogan",
+						"image": "enb_slogan"
+					},
+					{
+						"de": "take a stand",
+						"en": "tomar una postura",
+						"image": "enb_take_a_stand"
+					},
+					{
+						"de": "call for",
+						"en": "pedir, exigir",
+						"image": "enb_call_for"
+					},
+					{
+						"de": "campaign",
+						"en": "campaña",
+						"image": "enb_campaign"
+					},
+					{
+						"de": "manifesto",
+						"en": "manifiesto",
+						"image": "enb_manifesto"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What this town needs is a late bus.",
+				"en": "Lo que este pueblo necesita es un autobús nocturno."
+			},
+			{
+				"de": "It is the lack of a bus that worries people.",
+				"en": "Lo que preocupa a la gente es la falta de un autobús."
+			},
+			{
+				"de": "Never have so many residents asked for one thing.",
+				"en": "Nunca tantos vecinos habían pedido una sola cosa."
+			},
+			{
+				"de": "This suggests that many people would use it.",
+				"en": "Esto sugiere que mucha gente lo usaría."
+			},
+			{
+				"de": "Admittedly, a late bus costs money.",
+				"en": "Es cierto que un autobús nocturno cuesta dinero."
+			},
+			{
+				"de": "As for the cost, a trial would show the real number.",
+				"en": "En cuanto al costo, una prueba mostraría el número real."
+			},
+			{
+				"de": "On the whole, it is a small price.",
+				"en": "En conjunto, es un precio pequeño."
+			},
+			{
+				"de": "I urge the council to try it.",
+				"en": "Insto al concejo a probarlo."
+			},
+			{
+				"de": "The decision is a matter of safety.",
+				"en": "La decisión es cuestión de seguridad."
+			},
+			{
+				"de": "Only then will we know if it works.",
+				"en": "Solo entonces sabremos si funciona."
+			}
+		],
+		"more": "For an opinion piece · para un texto de opinión"
+	},
+	"opener": {
+		"photo": "b2en42_editorial_opener",
+		"caption": "A town on a hillside in Arizona, with houses, red roofs, a brick building and trees.",
+		"questions": [
+			"Is the town flat or built on hills?",
+			"What color is the big roof in the middle?",
+			"What is the tall building in front made of?"
+		],
+		"fact": "Bisbee, en Arizona, creció alrededor de minas de cobre. Está construido sobre colinas, con muchas escaleras públicas, y las minas cerraron hace décadas.",
+		"en": {
+			"caption": "Un pueblo en una ladera de Arizona, con casas, techos rojos, un edificio de ladrillo y árboles.",
+			"questions": [
+				"¿El pueblo es plano o está construido en colinas?",
+				"¿De qué color es el techo grande del centro?",
+				"¿De qué material es el edificio alto de adelante?"
+			]
+		},
+		"labels": [
+			{
+				"de": "power line",
+				"en": "cable de luz",
+				"x": 30,
+				"y": 8
+			},
+			{
+				"de": "cloud",
+				"en": "nube",
+				"x": 48,
+				"y": 21,
+				"image": "wolke"
+			},
+			{
+				"de": "hill",
+				"en": "colina",
+				"x": 85,
+				"y": 27,
+				"side": "left",
+				"image": "enb_hill"
+			},
+			{
+				"de": "balcony",
+				"en": "balcón",
+				"x": 96,
+				"y": 37,
+				"side": "left",
+				"image": "balkon"
+			},
+			{
+				"de": "red roof",
+				"en": "techo rojo",
+				"x": 72,
+				"y": 43,
+				"side": "left",
+				"image": "dach"
+			},
+			{
+				"de": "cypress",
+				"en": "ciprés",
+				"x": 17,
+				"y": 62
+			},
+			{
+				"de": "white gable",
+				"en": "hastial blanco",
+				"x": 12,
+				"y": 56
+			},
+			{
+				"de": "pine",
+				"en": "pino",
+				"x": 45,
+				"y": 62
+			},
+			{
+				"de": "brick building",
+				"en": "edificio de ladrillo",
+				"x": 80,
+				"y": 76,
+				"side": "left",
+				"image": "enb_brick"
+			},
+			{
+				"de": "barricade",
+				"en": "barrera de tránsito",
+				"x": 36,
+				"y": 77
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 75,
+				"y": 80,
+				"side": "left",
+				"image": "fenster"
+			}
+		]
+	},
+	"reading": {
+		"title": "An editorial for the Gazette",
+		"intro": "La última salida del curso. Omar vive ahora en Pittsburgh, Tom en Denver, y Ana y Ben en Asheville, pero se reúnen una vez más con Ms. Grant en la redacción de un periódico de un pueblo minero. Ella les pide un editorial, y todo el libro, y todo el curso, se junta en un solo texto.",
+		"photos": [
+			{
+				"photo": "b2en42_editorial_read1",
+				"caption": "An old printing press with a page of metal type."
+			},
+			{
+				"photo": "b2en42_editorial_read2",
+				"caption": "A huge open-pit mine near Bisbee, with stepped walls."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ben",
+				"de": "Last stop. Bisbee, Arizona. I counted the stairs from the parking lot, and I stopped at two hundred."
+			},
+			{
+				"who": "Mrs. Dolan",
+				"de": "Welcome to the Copper Hill Gazette. I am the editor. Mind the old press: it still has its lead type."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Welcome back, all of you, from Pittsburgh, Denver and Asheville. Mrs. Dolan has agreed to print one editorial by one of you. The title is: What this town needs."
+			},
+			{
+				"who": "Tom",
+				"de": "What this town needs is a pizza place open after midnight."
+			},
+			{
+				"who": "Ana",
+				"de": "Tom, that is a wish, not an argument. An editorial has four parts: a claim, evidence, an objection and a conclusion."
+			},
+			{
+				"who": "Mrs. Dolan",
+				"de": "And a tone. Readers here have lived through the end of the mines. They want respect, not slogans."
+			},
+			{
+				"who": "Omar",
+				"de": "This is a town of hills and stairs. What the people need is a way to get home at night."
+			},
+			{
+				"who": "Ana",
+				"de": "That is my claim: this town needs a late bus."
+			},
+			{
+				"who": "Ana",
+				"de": "My evidence comes from a short class survey. According to it, 31 of 40 residents sometimes walk home after nine."
+			},
+			{
+				"who": "Tom",
+				"de": "And the objection is that nobody will pay for it."
+			},
+			{
+				"who": "Ana",
+				"de": "Admittedly, a late bus costs money. However, a six-month trial would show the real number."
+			},
+			{
+				"who": "Mrs. Dolan",
+				"de": "Good. Not only is the claim clear, but the objection is answered, too."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Now the conclusion. On the whole, what do you ask the readers, or the council, to do?"
+			},
+			{
+				"who": "Ana",
+				"de": "I urge the council to try it for six months."
+			},
+			{
+				"who": "Mrs. Dolan",
+				"de": "It will run on Sunday, on the editorial page. Congratulations, Ana."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Ana, do you remember what you said on the first day? In a hostel in Brooklyn?"
+			},
+			{
+				"who": "Ana",
+				"de": "My name is Ana. That was my whole speech. Now I have a bakery in Asheville, and my words will be in a newspaper."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "And now you can defend an opinion in front of a town. Never have I been prouder of a class. Tom, even you."
+			},
+			{
+				"who": "Tom",
+				"de": "Thank you, Ms. Grant. I wish to express my satisfaction. And, for the record, I signed this in ink."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "Then the course is finished. Keep reading, keep writing, and keep asking why. Goodbye, everyone."
+			}
+		],
+		"en": "Ben: Última parada. Bisbee, Arizona. Conté los escalones desde el estacionamiento y paré en doscientos. · Mrs. Dolan: Bienvenidos al Copper Hill Gazette. Soy la editora. Cuidado con la vieja prensa: todavía tiene sus tipos de plomo. · Ms. Grant: Bienvenidos de nuevo, todos, desde Pittsburgh, Denver y Asheville. Mrs. Dolan aceptó imprimir un editorial de uno de ustedes. El título es: What this town needs. · Tom: Lo que este pueblo necesita es una pizzería abierta después de medianoche. · Ana: Tom, eso es un deseo, no un argumento. Un editorial tiene cuatro partes: una afirmación, pruebas, una objeción y una conclusión. · Mrs. Dolan: Y un tono. Aquí los lectores han vivido el fin de las minas. Quieren respeto, no eslóganes. · Omar: Este es un pueblo de colinas y escaleras. Lo que la gente necesita es una manera de volver a casa de noche. · Ana: Esa es mi afirmación: este pueblo necesita un autobús nocturno. · Ana: Mis pruebas vienen de una encuesta corta de la clase. Según ella, 31 de 40 vecinos a veces vuelven a casa a pie pasadas las nueve. · Tom: Y la objeción es que nadie lo va a pagar. · Ana: Es cierto que un autobús nocturno cuesta dinero. Sin embargo, una prueba de seis meses mostraría el costo real. · Mrs. Dolan: Bien. No solo la afirmación es clara, también la objeción tiene respuesta. · Ms. Grant: Ahora la conclusión. En conjunto, ¿qué piden a los lectores, o al concejo? · Ana: Insto al concejo a probarlo durante seis meses. · Mrs. Dolan: Saldrá el domingo, en la página editorial. Felicidades, Ana. · Ms. Grant: Ana, ¿recuerdas lo que dijiste el primer día? ¿En un hostal de Brooklyn? · Ana: My name is Ana. Ese fue todo mi discurso. Ahora tengo una panadería en Asheville, y mis palabras saldrán en un periódico. · Ms. Grant: Y ahora puedes defender una opinión ante un pueblo entero. Nunca me he sentido más orgullosa de una clase. Tom, incluso tú. · Tom: Gracias, Ms. Grant. Deseo expresar mi satisfacción. Y, para que conste, firmé esto con tinta. · Ms. Grant: Entonces el curso ha terminado. Sigan leyendo, sigan escribiendo y sigan preguntando por qué. Adiós a todos.",
+		"fact": "Bisbee es un pueblo real de Arizona, pero Mrs. Dolan, el periódico Copper Hill Gazette y la encuesta de Ana son inventados para el libro. Los datos de la encuesta no son datos reales.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The class visits a",
+						"options": [
+							"mine shaft",
+							"bus station",
+							"newspaper office"
+						],
+						"after": ".",
+						"answer": "newspaper office"
+					},
+					{
+						"before": "The title of the editorial is",
+						"options": [
+							"The Best Pizza",
+							"What this town needs",
+							"Stairs and Hills"
+						],
+						"after": ".",
+						"answer": "What this town needs"
+					},
+					{
+						"before": "Ana's claim is that the town needs a",
+						"options": [
+							"late bus",
+							"new school",
+							"pizza place"
+						],
+						"after": ".",
+						"answer": "late bus"
+					},
+					{
+						"before": "Her evidence comes from a",
+						"options": [
+							"class survey",
+							"history book",
+							"radio show"
+						],
+						"after": ".",
+						"answer": "class survey"
+					},
+					{
+						"before": "The objection is about the",
+						"options": [
+							"noise",
+							"color",
+							"cost"
+						],
+						"after": ".",
+						"answer": "cost"
+					},
+					{
+						"before": "In the conclusion Ana urges the council to try it for",
+						"options": [
+							"a week",
+							"six months",
+							"ten years"
+						],
+						"after": ".",
+						"answer": "six months"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "Mrs. Dolan is the",
+						"after": "of the Gazette.",
+						"answer": "editor"
+					},
+					{
+						"before": "An editorial has four parts: claim, evidence, objection and",
+						"after": ".",
+						"answer": "conclusion"
+					},
+					{
+						"before": "Mrs. Dolan says readers want respect, not",
+						"after": ".",
+						"answer": "slogans"
+					},
+					{
+						"before": "31 of",
+						"after": "residents sometimes walk home after nine.",
+						"answer": "40"
+					},
+					{
+						"before": "On the first day Ana only said: \"My name is",
+						"after": ".\"",
+						"answer": "Ana"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "The tools of the level",
+			"subheading": "Repaso: cleft, inversión, cautela, conectores y formación de palabras en un solo texto",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "One editorial, many tools",
+					"head": [
+						{
+							"text": "herramienta"
+						},
+						{
+							"text": "para qué sirve"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"cleft",
+							"destacar una idea",
+							"**What this town needs is** a late bus."
+						],
+						[
+							"inversion",
+							"dar énfasis fuerte (poco, y solo una vez)",
+							"**Never have** so many residents asked for one thing."
+						],
+						[
+							"hedging",
+							"hablar con cautela",
+							"This **suggests that** many people **would** use it."
+						],
+						[
+							"discourse",
+							"enlazar ideas",
+							"**Admittedly, …; however, …; on the whole, …**"
+						],
+						[
+							"word formation",
+							"construir palabras",
+							"**reliable → reliability** · **decide → decision**"
+						]
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Plain → stronger",
+					"rows": [
+						{
+							"a": "We need a bus.",
+							"b": "**What this town needs is** a bus."
+						},
+						{
+							"a": "Many people walk home at night.",
+							"b": "**Many people tend to** walk home at night, **according to** the survey."
+						},
+						{
+							"a": "A bus costs money, but it helps.",
+							"b": "**Admittedly**, a bus costs money; **however**, it helps."
+						},
+						{
+							"a": "We have never asked for so much.",
+							"b": "**Never have** we asked for so much."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "Pick the tool",
+					"head": [
+						"herramienta",
+						"frase",
+						"resultado"
+					],
+					"hot": [
+						0
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "Cleft:"
+								},
+								{
+									"de": "What worries people is"
+								},
+								{
+									"de": "the walk home in the dark."
+								}
+							],
+							"en": "Lo que preocupa a la gente es el camino a casa en la oscuridad."
+						},
+						{
+							"cells": [
+								{
+									"de": "Hedge:"
+								},
+								{
+									"de": "This suggests that"
+								},
+								{
+									"de": "a trial would help."
+								}
+							],
+							"en": "Esto sugiere que una prueba ayudaría."
+						},
+						{
+							"cells": [
+								{
+									"de": "Conclude:"
+								},
+								{
+									"de": "On the whole,"
+								},
+								{
+									"de": "a late bus is a small price."
+								}
+							],
+							"en": "En conjunto, un autobús nocturno es un precio pequeño."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "Una herramienta por idea",
+					"text": "Un editorial con una inversión en cada frase suena a discurso. Usa **una** herramienta fuerte por idea, y deja el resto en frases claras. En inglés formal, la cautela (*suggests that*, *tend to*) ayuda a que te crean; la inversión (*Never have …*) se guarda para el punto más importante."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "What this town needs",
+						"options": [
+							"a late bus is",
+							"is a late bus",
+							"are a late bus"
+						],
+						"after": ".",
+						"answer": "is a late bus"
+					},
+					{
+						"before": "Never",
+						"options": [
+							"have residents asked",
+							"residents have asked",
+							"asked have residents"
+						],
+						"after": "for so little.",
+						"answer": "have residents asked"
+					},
+					{
+						"before": "This",
+						"options": [
+							"proves",
+							"decides",
+							"suggests"
+						],
+						"after": "that many people would use it.",
+						"answer": "suggests"
+					},
+					{
+						"before": "Admittedly it costs money;",
+						"options": [
+							"because",
+							"however,",
+							"so"
+						],
+						"after": "it helps.",
+						"answer": "however,"
+					},
+					{
+						"before": "The noun of \"reliable\" is",
+						"options": [
+							"reliably",
+							"relying",
+							"reliability"
+						],
+						"after": ".",
+						"answer": "reliability"
+					},
+					{
+						"before": "Many people",
+						"options": [
+							"tend",
+							"tends",
+							"tending"
+						],
+						"after": "to walk home.",
+						"answer": "tend"
+					}
+				]
+			},
+			"fact": "La cautela y la fuerza no se contradicen: un editorial convincente suele hablar con datos y verbos como *suggests* o *tend to*, y reserva la frase más fuerte para la conclusión."
+		},
+		{
+			"heading": "Claim, evidence, objection, conclusion",
+			"subheading": "El editorial: cuatro partes y una frase típica para cada una",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four parts",
+					"head": [
+						{
+							"text": "parte"
+						},
+						{
+							"text": "qué hace"
+						},
+						{
+							"text": "frase típica"
+						}
+					],
+					"rows": [
+						[
+							"claim",
+							"dice qué piensas",
+							"**What this town needs is** a late bus."
+						],
+						[
+							"evidence",
+							"da datos",
+							"**According to** a survey, 31 of 40 residents walk home late."
+						],
+						[
+							"objection",
+							"reconoce lo contrario y responde",
+							"**Admittedly,** it costs money. **As for** the cost, a trial would show it."
+						],
+						[
+							"conclusion",
+							"pide algo",
+							"**On the whole,** … **I urge** the council to try it."
+						]
+					],
+					"note": "Cada parte puede ser un párrafo. El tono es respetuoso: se discute la idea, no a la persona."
+				},
+				{
+					"kind": "slots",
+					"title": "A sentence for each part",
+					"head": [
+						"parte",
+						"conector",
+						"frase"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "evidence"
+								},
+								{
+									"de": "According to the survey,"
+								},
+								{
+									"de": "31 of 40 residents walk home late."
+								}
+							],
+							"en": "Según la encuesta, 31 de 40 vecinos vuelven tarde a pie."
+						},
+						{
+							"cells": [
+								{
+									"de": "objection"
+								},
+								{
+									"de": "Admittedly,… However,"
+								},
+								{
+									"de": "a trial would show the real cost."
+								}
+							],
+							"en": "Es cierto que…; sin embargo, una prueba mostraría el costo real."
+						},
+						{
+							"cells": [
+								{
+									"de": "conclusion"
+								},
+								{
+									"de": "On the whole,"
+								},
+								{
+									"de": "a late bus is a small price."
+								}
+							],
+							"en": "En conjunto, un autobús nocturno es un precio pequeño."
+						}
+					]
+				},
+				{
+					"kind": "pairs",
+					"title": "Weak → strong",
+					"rows": [
+						{
+							"a": "I think we need a bus because it's good.",
+							"b": "**What this town needs is** a late bus, **because** many residents walk home in the dark."
+						},
+						{
+							"a": "Everybody knows it's a great idea.",
+							"b": "**According to** a survey, 31 of 40 residents **would** use it."
+						},
+						{
+							"a": "Some people say it costs too much. That's wrong.",
+							"b": "**Admittedly**, it costs money; **however**, a trial would show the real number."
+						},
+						{
+							"a": "So, do it.",
+							"b": "**I urge** the council to try it for six months."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Because» no abre una frase sola",
+					"text": "En un editorial, una frase que empieza con *Because …* sin una idea principal queda cortada. Escribe: **A late bus is needed because many people walk home in the dark.** Y recuerda que *I urge the council to try it* usa **to + verbo**, no *that*: *urge someone to do something*."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "The part that gives data is the",
+						"options": [
+							"claim",
+							"evidence",
+							"conclusion"
+						],
+						"after": ".",
+						"answer": "evidence"
+					},
+					{
+						"before": "",
+						"options": [
+							"According of",
+							"On according",
+							"According to"
+						],
+						"after": "a survey, 31 of 40 residents walk home late.",
+						"answer": "According to"
+					},
+					{
+						"before": "Admittedly, it costs money;",
+						"options": [
+							"as for the cost,",
+							"because of,",
+							"so"
+						],
+						"after": "a trial would show the real number.",
+						"answer": "as for the cost,"
+					},
+					{
+						"before": "I urge the council",
+						"options": [
+							"that try",
+							"trying",
+							"to try"
+						],
+						"after": "it for six months.",
+						"answer": "to try"
+					},
+					{
+						"before": "The conclusion often begins with",
+						"options": [
+							"On the whole,",
+							"Because,",
+							"Unless,"
+						],
+						"after": "",
+						"answer": "On the whole,"
+					},
+					{
+						"before": "An editorial should be written in a",
+						"options": [
+							"joking tone",
+							"respectful tone",
+							"secret tone"
+						],
+						"after": ".",
+						"answer": "respectful tone"
+					}
+				]
+			},
+			"fact": "El orden afirmación, pruebas, objeción y conclusión no es el único posible, pero es el más fácil de seguir. Muchos periódicos lo usan sin decirlo."
+		}
+	],
+	"document": {
+		"photo": "b2en42_editorial_doc",
+		"caption": "An editorial page as printed, with Ana's editorial",
+		"intro": "La página de opinión tal como se imprime: el nombre del periódico, el título y el texto de Ana, de cuatro párrafos. El periódico, la fecha y la encuesta son inventados.",
+		"fact": "En un periódico real, el editorial va en una página aparte de las noticias, para que el lector sepa que es una opinión y no un hecho.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "Read the page",
+				"instruction": "Lee la página y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The newspaper is called The Copper Hill",
+						"after": ".",
+						"answer": "Gazette"
+					},
+					{
+						"before": "The editorial is written by",
+						"after": "Morales.",
+						"answer": "Ana"
+					},
+					{
+						"before": "The survey asked",
+						"after": "residents.",
+						"answer": "40"
+					},
+					{
+						"before": "Of them,",
+						"after": "walk home after nine p.m.",
+						"answer": "31"
+					},
+					{
+						"before": "Ana urges the council to try the bus for",
+						"after": "months.",
+						"answer": "six"
+					}
+				]
+			},
+			{
+				"title": "What does the page say?",
+				"instruction": "Rodea lo que dice la página.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The first paragraph gives the",
+						"options": [
+							"claim",
+							"objection",
+							"survey"
+						],
+						"after": ".",
+						"answer": "claim"
+					},
+					{
+						"before": "The second paragraph gives",
+						"options": [
+							"a joke",
+							"a plea",
+							"evidence"
+						],
+						"after": ".",
+						"answer": "evidence"
+					},
+					{
+						"before": "The third paragraph answers the objection about",
+						"options": [
+							"noise",
+							"cost",
+							"stairs"
+						],
+						"after": ".",
+						"answer": "cost"
+					},
+					{
+						"before": "The last paragraph is the",
+						"options": [
+							"claim",
+							"conclusion",
+							"headline"
+						],
+						"after": ".",
+						"answer": "conclusion"
+					},
+					{
+						"before": "The page is labeled",
+						"options": [
+							"Sports",
+							"Weather",
+							"Opinion"
+						],
+						"after": ".",
+						"answer": "Opinion"
+					},
+					{
+						"before": "The survey says that only a few residents feel",
+						"options": [
+							"safe",
+							"tired",
+							"hungry"
+						],
+						"after": "on the walk.",
+						"answer": "safe"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which part?",
+			"instruction": "Rodea la parte del editorial a la que pertenece cada frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "\"What this town needs is a late bus.\" →",
+					"options": [
+						"evidence",
+						"conclusion",
+						"claim"
+					],
+					"after": "",
+					"answer": "claim"
+				},
+				{
+					"before": "\"According to a survey, 31 of 40 residents walk home late.\" →",
+					"options": [
+						"conclusion",
+						"evidence",
+						"claim"
+					],
+					"after": "",
+					"answer": "evidence"
+				},
+				{
+					"before": "\"Admittedly, a bus costs money.\" →",
+					"options": [
+						"objection",
+						"claim",
+						"conclusion"
+					],
+					"after": "",
+					"answer": "objection"
+				},
+				{
+					"before": "\"I urge the council to try it for six months.\" →",
+					"options": [
+						"conclusion",
+						"evidence",
+						"objection"
+					],
+					"after": "",
+					"answer": "conclusion"
+				},
+				{
+					"before": "\"As for the cost, a trial would show the real number.\" →",
+					"options": [
+						"claim",
+						"evidence",
+						"answer to the objection"
+					],
+					"after": "",
+					"answer": "answer to the objection"
+				},
+				{
+					"before": "\"This suggests that many people would use it.\" →",
+					"options": [
+						"claim",
+						"evidence",
+						"objection"
+					],
+					"after": "",
+					"answer": "evidence"
+				},
+				{
+					"before": "\"On the whole, it is a small price.\" →",
+					"options": [
+						"conclusion",
+						"claim",
+						"objection"
+					],
+					"after": "",
+					"answer": "conclusion"
+				},
+				{
+					"before": "\"This town needs a bus.\" →",
+					"options": [
+						"evidence",
+						"claim",
+						"objection"
+					],
+					"after": "",
+					"answer": "claim"
+				}
+			]
+		},
+		{
+			"title": "Use the tool",
+			"instruction": "Une cada frase simple con su versión con una herramienta del nivel.",
+			"kind": "match",
+			"left": [
+				"We need a bus.",
+				"We have never asked for so little.",
+				"It costs money, but it helps.",
+				"The survey shows that people will use it.",
+				"Many people walk home late.",
+				"Finally, I ask the council to act."
+			],
+			"right": [
+				"This suggests that people would use it.",
+				"Never have we asked for so little.",
+				"What we need is a bus.",
+				"On the whole, I urge the council to act.",
+				"Admittedly it costs money; however, it helps.",
+				"Many people tend to walk home late."
+			],
+			"answers": [
+				2,
+				1,
+				4,
+				0,
+				5,
+				3
+			]
+		},
+		{
+			"title": "Claim or objection?",
+			"instruction": "Escribe cada frase en su columna.",
+			"kind": "sort",
+			"columns": [
+				"claim",
+				"objection"
+			],
+			"words": [
+				"Some say nobody would use it.",
+				"This town needs a late bus.",
+				"What we need is a trial.",
+				"Admittedly, it costs money.",
+				"Others will ask who pays.",
+				"A late bus would make the town safer.",
+				"It might be too expensive.",
+				"We should try it for six months."
+			],
+			"answers": [
+				1,
+				0,
+				0,
+				1,
+				1,
+				0,
+				1,
+				0
+			]
+		},
+		{
+			"title": "Word formation",
+			"instruction": "Escribe la palabra derivada que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "reliable → the",
+					"after": "of a source",
+					"answer": "reliability"
+				},
+				{
+					"before": "decide → the council's",
+					"after": "",
+					"answer": "decision"
+				},
+				{
+					"before": "convince → a",
+					"after": "argument",
+					"answer": "convincing"
+				},
+				{
+					"before": "safe → the",
+					"after": "of residents",
+					"answer": "safety"
+				},
+				{
+					"before": "argue → a strong",
+					"after": "",
+					"answer": "argument"
+				},
+				{
+					"before": "object → an",
+					"after": "to the plan",
+					"answer": "objection"
+				},
+				{
+					"before": "recommend → a",
+					"after": "to the council",
+					"answer": "recommendation"
+				},
+				{
+					"before": "success → a",
+					"after": "trial",
+					"answer": "successful"
+				}
+			]
+		},
+		{
+			"title": "A debate at the library",
+			"instruction": "Escucha la grabación: es otro debate, sobre los sopladores de hojas a gasolina, con otras personas (no es la historia de Bisbee). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Raj says that engines produce ___.",
+					"answer": "exhaust"
+				},
+				{
+					"prompt": "Carla says the batteries run out ___.",
+					"answer": "faster"
+				},
+				{
+					"prompt": "She admits, \"Admittedly, gas blowers are ___.\"",
+					"answer": "noisy"
+				},
+				{
+					"prompt": "The compromise is a ___ ban plus help for businesses.",
+					"answer": "summer"
+				},
+				{
+					"prompt": "The vote is forty-one for, thirty-eight against and five ___.",
+					"answer": "abstentions"
+				},
+				{
+					"prompt": "Carla says: \"Every ___ counts.\"",
+					"answer": "dollar"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Choose the best sentence",
+			"instruction": "Rodea la frase más adecuada para un editorial.",
+			"kind": "circle",
+			"cols": 1,
+			"items": [
+				{
+					"before": "(claim)",
+					"options": [
+						"I dunno, maybe a bus?",
+						"Buses are cool lol.",
+						"What this town needs is a late bus."
+					],
+					"after": "",
+					"answer": "What this town needs is a late bus."
+				},
+				{
+					"before": "(evidence)",
+					"options": [
+						"Everybody knows it.",
+						"I heard a rumor.",
+						"According to a survey, 31 of 40 residents walk home late."
+					],
+					"after": "",
+					"answer": "According to a survey, 31 of 40 residents walk home late."
+				},
+				{
+					"before": "(objection)",
+					"options": [
+						"Admittedly, a late bus costs money; however, a trial would show the real number.",
+						"Those people are wrong.",
+						"Money is not a problem, stop asking."
+					],
+					"after": "",
+					"answer": "Admittedly, a late bus costs money; however, a trial would show the real number."
+				},
+				{
+					"before": "(conclusion)",
+					"options": [
+						"Whatever, bye.",
+						"I urge the council to try it for six months.",
+						"That's it for today!"
+					],
+					"after": "",
+					"answer": "I urge the council to try it for six months."
+				},
+				{
+					"before": "(hedging)",
+					"options": [
+						"This proves the plan will work.",
+						"This suggests that the plan would work.",
+						"The plan is perfect."
+					],
+					"after": "",
+					"answer": "This suggests that the plan would work."
+				},
+				{
+					"before": "(inversion)",
+					"options": [
+						"Never have so many residents asked for one thing.",
+						"Never so many residents have asked for one thing.",
+						"Never so many have residents asked for one thing."
+					],
+					"after": "",
+					"answer": "Never have so many residents asked for one thing."
+				}
+			]
+		},
+		{
+			"title": "Fix the tone",
+			"instruction": "Une cada frase poco adecuada con su versión respetuosa.",
+			"kind": "match",
+			"left": [
+				"The council is lazy.",
+				"Everybody hates the old bus.",
+				"Obviously you are wrong.",
+				"This is a total no-brainer.",
+				"Do it now or else!",
+				"Only a fool says no."
+			],
+			"right": [
+				"I see your point, but the numbers say otherwise.",
+				"The council has not yet acted on the plan.",
+				"The choice seems clear to me.",
+				"I would like to ask the council to act soon.",
+				"Many residents seem unhappy with the old bus.",
+				"Some may object; I would answer that a trial is small."
+			],
+			"answers": [
+				1,
+				4,
+				0,
+				2,
+				3,
+				5
+			]
+		},
+		{
+			"title": "Write the key word",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "What this town ___ is a late bus. (necesita)",
+					"answer": "needs"
+				},
+				{
+					"prompt": "___ to a survey, 31 of 40 residents walk home late.",
+					"answer": "According"
+				},
+				{
+					"prompt": "___, a late bus costs money; however, it helps.",
+					"answer": "Admittedly"
+				},
+				{
+					"prompt": "I ___ the council to try it. (insto)",
+					"answer": "urge"
+				},
+				{
+					"prompt": "On the ___, it is a small price. (en conjunto)",
+					"answer": "whole"
+				},
+				{
+					"prompt": "Never ___ so many residents asked for one thing.",
+					"answer": "have"
+				},
+				{
+					"prompt": "This ___ that many people would use it. (sugiere)",
+					"answer": "suggests"
+				},
+				{
+					"prompt": "A newspaper's opinion piece is an ___.",
+					"answer": "editorial"
+				}
+			],
+			"notGerman": true
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Arguing well · argumentar bien",
+				"items": [
+					{
+						"de": "debatable",
+						"en": "discutible",
+						"eg": "It is *debatable* whether it works."
+					},
+					{
+						"de": "convincing",
+						"en": "convincente",
+						"eg": "She gave a *convincing* argument."
+					},
+					{
+						"de": "contentious",
+						"en": "polémico",
+						"eg": "The plan is *contentious* in this town."
+					},
+					{
+						"de": "to sum up",
+						"en": "en resumen",
+						"eg": "*To sum up*, we need a bus."
+					},
+					{
+						"de": "all things considered",
+						"en": "pensándolo bien",
+						"eg": "*All things considered*, it is worth it."
+					},
+					{
+						"de": "above all",
+						"en": "sobre todo",
+						"eg": "*Above all*, it is safe."
+					}
+				]
+			},
+			{
+				"title": "A town and its people · un pueblo y su gente",
+				"items": [
+					{
+						"de": "locals",
+						"en": "los del lugar",
+						"eg": "The *locals* know the stairs."
+					},
+					{
+						"de": "livelihood",
+						"en": "sustento",
+						"eg": "Copper was their *livelihood*."
+					},
+					{
+						"de": "heritage",
+						"en": "patrimonio",
+						"eg": "The old houses are part of the town's *heritage*."
+					},
+					{
+						"de": "revive",
+						"en": "revivir",
+						"eg": "They want to *revive* the old street."
+					},
+					{
+						"de": "cherish",
+						"en": "apreciar mucho",
+						"eg": "Residents *cherish* their stairs."
+					},
+					{
+						"de": "to date",
+						"en": "hasta la fecha",
+						"eg": "*To date*, there is no late bus."
+					}
+				]
+			},
+			{
+				"title": "Newsroom talk · en la redacción",
+				"items": [
+					{
+						"de": "exclusive",
+						"en": "noticia en exclusiva",
+						"eg": "The Gazette had the *exclusive*."
+					},
+					{
+						"de": "supplement",
+						"en": "suplemento",
+						"eg": "The Sunday *supplement* has a crossword."
+					},
+					{
+						"de": "typeface",
+						"en": "tipo de letra",
+						"eg": "The Gazette has a new *typeface*."
+					},
+					{
+						"de": "reader",
+						"en": "lector",
+						"eg": "Each *reader* sees the page differently."
+					},
+					{
+						"de": "broadsheet",
+						"en": "periódico de formato grande",
+						"eg": "The Gazette is a *broadsheet*."
+					},
+					{
+						"de": "go to press",
+						"en": "ir a imprenta",
+						"eg": "The paper *goes to press* at ten."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: debatable · convincing · contentious · locals · heritage · exclusive.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "It is",
+					"after": "whether a late bus is worth the cost.",
+					"answer": "debatable"
+				},
+				{
+					"before": "Her argument was clear and",
+					"after": ".",
+					"answer": "convincing"
+				},
+				{
+					"before": "The plan is",
+					"after": "; some residents oppose it.",
+					"answer": "contentious"
+				},
+				{
+					"before": "Ask the",
+					"after": "where the best bakery is.",
+					"answer": "locals"
+				},
+				{
+					"before": "Tourists come to see the town's mining",
+					"after": ".",
+					"answer": "heritage"
+				},
+				{
+					"before": "The paper printed the story as an",
+					"after": ", before any other paper.",
+					"answer": "exclusive"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a los capítulos 1 a 11: inversión, informe, carta, relativas y registro.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "Only then ___ they raise the ground. (did / were)",
+					"answer": "did"
+				},
+				{
+					"prompt": "I recommend that the city ___ the wall. (inspect / inspects)",
+					"answer": "inspect"
+				},
+				{
+					"prompt": "The lake, ___ is very salty, is in California.",
+					"answer": "which"
+				},
+				{
+					"prompt": "A lake ___ water is salty. (cuya)",
+					"answer": "whose"
+				},
+				{
+					"prompt": "Formal ending of a letter: ___,",
+					"answer": "Sincerely"
+				},
+				{
+					"prompt": "Formal word for \"ask\": I would like to ___ about the hours.",
+					"answer": "inquire"
+				},
+				{
+					"prompt": "I see your point, ___ I disagree. (pero)",
+					"answer": "but"
+				},
+				{
+					"prompt": "It was the wall ___ saved the city. (que)",
+					"answer": "that"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "Your editorial",
+			"intro": "Lee el editorial de Tom, sobre algo más ligero pero con las cuatro partes. Luego escribe el tuyo, de cuatro frases, con el título What this town needs: una afirmación, una prueba, una objeción con su respuesta y una conclusión.",
+			"model": {
+				"by": "Tom, an editorial",
+				"de": "What this town needs is a bakery that opens at six a.m.\nAccording to a small survey, most people tend to skip breakfast.\nAdmittedly, a bakery costs money; however, a trial would show the real number.\nOn the whole, I urge the council to try it for a summer.",
+				"en": "Lo que este pueblo necesita es una panadería que abra a las seis de la mañana. Según una pequeña encuesta, la mayoría de la gente suele saltarse el desayuno. Es cierto que una panadería cuesta dinero; sin embargo, una prueba mostraría el costo real. En conjunto, insto al concejo a probarla durante un verano."
+			},
+			"task": {
+				"title": "Your editorial",
+				"instruction": "Cuatro frases de un editorial.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "What this town needs is",
+						"after": ""
+					},
+					{
+						"before": "According to",
+						"after": ""
+					},
+					{
+						"before": "Admittedly,",
+						"after": ""
+					},
+					{
+						"before": "On the whole, I urge",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "What this town needs is a safe bike lane. According to a school survey, many students tend to walk. Admittedly, a lane costs money; however, a trial would show the real number. On the whole, I urge the council to try it."
+			},
+			"checklist": [
+				"tiene afirmación, prueba, objeción con respuesta y conclusión",
+				"el tono es respetuoso y los datos son cautelosos (*according to*, *tend to*)",
+				"usa una herramienta fuerte (cleft o inversión) solo para la idea principal"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo escribir un editorial con afirmación, pruebas, objeción respondida y conclusión",
+		"Puedo combinar cleft, inversión, cautela y conectores sin exagerar",
+		"Puedo reconocer el tono y la estructura de un texto de opinión de un periódico",
+		"Puedo formar sustantivos y adjetivos con sufijos para precisar una idea"
+	]
+}

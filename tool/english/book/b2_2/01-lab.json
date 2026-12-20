@@ -1,0 +1,1660 @@
+{
+	"id": "lab",
+	"long": true,
+	"n": 1,
+	"title": "What we lost was the samples",
+	"subtitle": "Las cleft sentences (What I need is …, It was … who) y la ciencia",
+	"world": "A university lab in Boston, Massachusetts",
+	"accent": "terracotta",
+	"quiz": "en_b2_2_cleft",
+	"listenQuiz": "en_b2_2_listen_lab",
+	"speakQuiz": "en_b2_2_speak_inversion",
+	"appQuizzes": {
+		"woerter": [
+			{
+				"quiz": "en_b2_2_hunt_lab",
+				"for": "In the lab",
+				"note": "Busca en el dibujo de un laboratorio las cosas que has aprendido en esta página."
+			},
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "Lab words, science words",
+				"note": "Las tarjetas de palabras del capítulo."
+			}
+		],
+		"lesen": [
+			{
+				"quiz": "en_b2_2_listen_lab",
+				"for": "A tray of survivors",
+				"note": "La misma historia, contada en un pódcast por la científica. Escúchala después de leer."
+			}
+		],
+		"grammatik-1": [
+			{
+				"quiz": "en_b2_2_cleft",
+				"for": "Cleft sentences",
+				"note": "Completa What … is, It was … who, All I did was …"
+			}
+		],
+		"grammatik-2": [
+			{
+				"quiz": "en_b2_2_science",
+				"for": "Research, evidence, prove",
+				"note": "Elige la palabra de ciencia que encaja y evita researches y evidences."
+			}
+		],
+		"alltag": [
+			{
+				"quiz": "en_b2_2_science",
+				"for": "The incident report",
+				"note": "Más frases con el vocabulario de un informe científico."
+			}
+		],
+		"uebungen-1": [
+			{
+				"quiz": "en_b2_2_cleft",
+				"for": "Exercises 1 to 3",
+				"note": "Más práctica de las cleft sentences."
+			}
+		],
+		"uebungen-2": [
+			{
+				"quiz": "en_b2_2_science",
+				"for": "Exercises 6 and 7",
+				"note": "Más práctica del vocabulario de la ciencia."
+			},
+			{
+				"quiz": "en_b2_2_listen_lab",
+				"for": "Exercise 5 · Listen",
+				"note": "Escucha el pódcast de la doctora Alvarez: es una entrevista, no la visita de Ms. Grant y su clase."
+			},
+			{
+				"quiz": "en_b2_2_speak_inversion",
+				"for": "Say it aloud",
+				"note": "Repite frases enfáticas con el ritmo y el acento de cada una."
+			}
+		],
+		"mehr": [
+			{
+				"quiz": "en_b2_2_vocabulary",
+				"for": "More words",
+				"note": "Las tarjetas de palabras de todo el nivel."
+			}
+		]
+	},
+	"words": {
+		"intro": "Las palabras del laboratorio, de la ciencia y de un fin de semana que sale mal. Tapa el español y di cada palabra en voz alta. Los nombres no llevan artículo.",
+		"groups": [
+			{
+				"title": "In the lab · en el laboratorio",
+				"items": [
+					{
+						"de": "fume hood",
+						"en": "campana extractora",
+						"image": "abzug"
+					},
+					{
+						"de": "retort stand",
+						"en": "soporte universal",
+						"image": "stativ"
+					},
+					{
+						"de": "centrifuge",
+						"en": "centrífuga",
+						"image": "zentrifuge"
+					},
+					{
+						"de": "forceps",
+						"en": "pinzas",
+						"image": "pinzette"
+					},
+					{
+						"de": "molecule model",
+						"en": "modelo de molécula",
+						"image": "molekuelmodell"
+					},
+					{
+						"de": "gas cylinder",
+						"en": "cilindro de gas",
+						"image": "gasflasche"
+					},
+					{
+						"de": "lab bench",
+						"en": "mesa de laboratorio",
+						"image": "labortisch"
+					},
+					{
+						"de": "Petri dish",
+						"en": "caja de Petri",
+						"image": "petrischale"
+					},
+					{
+						"de": "test-tube rack",
+						"en": "gradilla de tubos de ensayo",
+						"image": "reagenzglasstaender"
+					},
+					{
+						"de": "freezer",
+						"en": "congelador",
+						"image": "enb_freezer"
+					},
+					{
+						"de": "bacterium",
+						"pl": "bacteria",
+						"en": "bacteria",
+						"image": "enb_bacterium"
+					},
+					{
+						"de": "pipette",
+						"en": "pipeta",
+						"image": "enb_pipette"
+					}
+				]
+			},
+			{
+				"title": "Science · ciencia",
+				"items": [
+					{
+						"de": "research",
+						"en": "investigación",
+						"image": "enb_research"
+					},
+					{
+						"de": "data",
+						"en": "datos",
+						"image": "enb_database"
+					},
+					{
+						"de": "hypothesis",
+						"pl": "hypotheses",
+						"en": "hipótesis",
+						"image": "enb_hypothesis"
+					},
+					{
+						"de": "finding",
+						"en": "hallazgo",
+						"image": "enb_finding"
+					},
+					{
+						"de": "breakthrough",
+						"en": "avance decisivo",
+						"image": "enb_breakthrough"
+					},
+					{
+						"de": "peer review",
+						"en": "revisión por pares",
+						"image": "enb_peer_review"
+					},
+					{
+						"de": "control group",
+						"en": "grupo de control",
+						"image": "enb_control_group"
+					},
+					{
+						"de": "journal",
+						"en": "revista científica",
+						"image": "enb_journal"
+					},
+					{
+						"de": "lab report",
+						"en": "informe de laboratorio",
+						"image": "enb_lab_report"
+					}
+				]
+			},
+			{
+				"title": "A weekend that went wrong · un fin de semana que sale mal",
+				"items": [
+					{
+						"de": "power cut",
+						"en": "corte de luz",
+						"image": "enb_power_cut"
+					},
+					{
+						"de": "backup generator",
+						"en": "generador de respaldo",
+						"image": "enb_backup_generator"
+					},
+					{
+						"de": "alarm",
+						"en": "alarma",
+						"image": "enb_alarm"
+					},
+					{
+						"de": "malfunction",
+						"en": "mal funcionamiento, avería",
+						"image": "enb_malfunction"
+					},
+					{
+						"de": "mishap",
+						"en": "contratiempo",
+						"image": "enb_mishap"
+					},
+					{
+						"de": "safeguard",
+						"en": "medida de protección",
+						"image": "enb_safeguard"
+					},
+					{
+						"de": "protocol",
+						"en": "protocolo",
+						"image": "enb_protocol"
+					},
+					{
+						"de": "incident",
+						"en": "incidente",
+						"image": "enb_incident"
+					},
+					{
+						"de": "incident report",
+						"en": "informe de incidente",
+						"image": "enb_incident_report"
+					}
+				]
+			}
+		],
+		"verbs": [
+			{
+				"de": "What I need is a break.",
+				"en": "Lo que necesito es un descanso."
+			},
+			{
+				"de": "What happened was that the power went out.",
+				"en": "Lo que pasó fue que se fue la luz."
+			},
+			{
+				"de": "It was Dev who stayed calm.",
+				"en": "Fue Dev quien mantuvo la calma."
+			},
+			{
+				"de": "It was on Friday that the storm hit.",
+				"en": "Fue el viernes cuando llegó la tormenta."
+			},
+			{
+				"de": "All I did was ask.",
+				"en": "Lo único que hice fue preguntar."
+			},
+			{
+				"de": "The reason we published was that weekend.",
+				"en": "La razón por la que publicamos fue ese fin de semana."
+			},
+			{
+				"de": "The thing that worries me is the cold.",
+				"en": "Lo que me preocupa es el frío."
+			},
+			{
+				"de": "It wasn't the cold that hurt them; it was the thaw.",
+				"en": "No fue el frío lo que las dañó; fue el deshielo."
+			},
+			{
+				"de": "The results support the idea, but they do not prove it.",
+				"en": "Los resultados respaldan la idea, pero no la demuestran."
+			},
+			{
+				"de": "We need more research, not more opinions.",
+				"en": "Necesitamos más investigación, no más opiniones."
+			}
+		],
+		"more": "Also around the lab · también en el edificio"
+	},
+	"opener": {
+		"photo": "b2en42_lab_opener",
+		"caption": "A brick laboratory building on a university campus, with a lawn and a lamp post in front.",
+		"questions": [
+			"Is the building old or new?",
+			"What is the building made of?",
+			"Can you see a door? Where is it?"
+		],
+		"fact": "Boston y la ciudad vecina, Cambridge, tienen muchas universidades y laboratorios. Este edificio de ladrillo tiene más de cien años y hoy está unido a otro más nuevo por una pasarela de vidrio.",
+		"en": {
+			"caption": "Un edificio de laboratorio de ladrillo en un campus universitario, con césped y un poste de luz delante.",
+			"questions": [
+				"¿El edificio es antiguo o nuevo?",
+				"¿De qué material está hecho el edificio?",
+				"¿Ves una puerta? ¿Dónde está?"
+			]
+		},
+		"labels": [
+			{
+				"de": "roof",
+				"en": "techo",
+				"x": 21,
+				"y": 27
+			},
+			{
+				"de": "sign",
+				"en": "letrero",
+				"x": 24,
+				"y": 45
+			},
+			{
+				"de": "window",
+				"en": "ventana",
+				"x": 51,
+				"y": 38,
+				"image": "fenster"
+			},
+			{
+				"de": "lamp post",
+				"en": "poste de luz",
+				"x": 45,
+				"y": 48,
+				"image": "laterne"
+			},
+			{
+				"de": "brick wall",
+				"en": "pared de ladrillo",
+				"x": 69,
+				"y": 60
+			},
+			{
+				"de": "door",
+				"en": "puerta",
+				"x": 19,
+				"y": 74,
+				"image": "tuer"
+			},
+			{
+				"de": "hedge",
+				"en": "seto",
+				"x": 13,
+				"y": 84,
+				"image": "hecke"
+			},
+			{
+				"de": "path",
+				"en": "camino",
+				"x": 58,
+				"y": 88,
+				"image": "weg"
+			},
+			{
+				"de": "lawn",
+				"en": "césped",
+				"x": 86,
+				"y": 90,
+				"side": "left",
+				"image": "bk_rasen"
+			},
+			{
+				"de": "glass walkway",
+				"en": "pasarela de vidrio",
+				"x": 87,
+				"y": 40,
+				"side": "left"
+			}
+		]
+	},
+	"reading": {
+		"title": "A tray of survivors",
+		"intro": "Ms. Grant lleva a su clase a un laboratorio universitario. La doctora Alvarez les cuenta el peor fin de semana de su carrera, y Tom no consigue quedarse quieto.",
+		"photos": [
+			{
+				"photo": "b2en42_lab_read1",
+				"caption": "Petri dishes, tubes and a pipette on a lab bench."
+			},
+			{
+				"photo": "b2en42_lab_read2",
+				"caption": "Two bacterial colonies growing on a plate."
+			}
+		],
+		"lines": [
+			{
+				"who": "Ms. Grant",
+				"de": "Welcome to the lab, everyone. Dr. Alvarez has kindly agreed to show us around."
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Thank you for coming. The first thing I want to show you is this freezer. It keeps our samples at minus eighty degrees."
+			},
+			{
+				"who": "Tom",
+				"de": "Minus eighty? What I need right now is a coat."
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Don't worry, Tom, the cold stays inside. But it was this freezer that failed one stormy weekend, and what I lost was three years of work."
+			},
+			{
+				"who": "Ana",
+				"de": "What happened?"
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "What happened was that a storm cut the power. The alarm that was supposed to call my phone never rang."
+			},
+			{
+				"who": "Omar",
+				"de": "Whose fault was it?"
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "It wasn't one person who made the mistake. All we had done was buy the alarm. Nobody had ever tested it."
+			},
+			{
+				"who": "Ms. Grant",
+				"de": "And did anything survive?"
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Almost everything was dead. But one tray was alive. It was my student who suggested testing the samples anyway, and it was those survivors that taught us the most."
+			},
+			{
+				"who": "Omar",
+				"de": "So the disaster was a breakthrough?"
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "I wouldn't go that far. What we have is a finding, not proof. Other labs have to repeat our experiment first."
+			},
+			{
+				"who": "Ana",
+				"de": "Because one study is not enough evidence."
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Exactly. Research is slow. What makes a result reliable is that other people can get it again."
+			},
+			{
+				"who": "Tom",
+				"de": "Can I hold one of the famous samples? All I want is a quick look."
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Not in here, Tom. The thing that worries me most is a warm hand on a cold tray."
+			},
+			{
+				"who": "Tom",
+				"de": "Understood. All I did was ask."
+			},
+			{
+				"de": "A loud bell rings through the building."
+			},
+			{
+				"who": "Tom",
+				"de": "Is that the alarm? It wasn't me who touched anything!"
+			},
+			{
+				"who": "Dr. Alvarez",
+				"de": "Relax. We test it every Friday. What you just heard is the sound of a working alarm."
+			}
+		],
+		"en": "Ms. Grant: Bienvenidos al laboratorio. La doctora Alvarez ha tenido la amabilidad de enseñarnos todo. · Dr. Alvarez: Gracias por venir. Lo primero que quiero mostrarles es este congelador. Mantiene nuestras muestras a ochenta grados bajo cero. · Tom: ¿Ochenta bajo cero? Lo que necesito ahora mismo es un abrigo. · Dr. Alvarez: Tranquilo, Tom, el frío se queda dentro. Pero fue este congelador el que falló un fin de semana de tormenta, y lo que perdí fueron tres años de trabajo. · Ana: ¿Qué pasó? · Dr. Alvarez: Lo que pasó fue que una tormenta cortó la luz. La alarma que debía llamar a mi teléfono no sonó nunca. · Omar: ¿De quién fue la culpa? · Dr. Alvarez: No fue una sola persona la que cometió el error. Lo único que habíamos hecho fue comprar la alarma. Nadie la había probado nunca. · Ms. Grant: ¿Y sobrevivió algo? · Dr. Alvarez: Casi todo estaba muerto. Pero una bandeja estaba viva. Fue mi estudiante quien propuso probar las muestras de todos modos, y fueron esos sobrevivientes los que más nos enseñaron. · Omar: ¿Entonces el desastre fue un avance decisivo? · Dr. Alvarez: No llegaría a tanto. Lo que tenemos es un hallazgo, no una prueba. Otros laboratorios tienen que repetir primero nuestro experimento. · Ana: Porque un estudio no basta como evidencia. · Dr. Alvarez: Exacto. La investigación es lenta. Lo que hace fiable un resultado es que otras personas puedan obtenerlo otra vez. · Tom: ¿Puedo sostener una de las famosas muestras? Lo único que quiero es echar un vistazo. · Dr. Alvarez: Aquí no, Tom. Lo que más me preocupa es una mano tibia sobre una bandeja fría. · Tom: Entendido. Lo único que hice fue preguntar. · Una campana suena fuerte por todo el edificio. · Tom: ¿Es la alarma? ¡No fui yo quien tocó nada! · Dr. Alvarez: Tranquilo. La probamos todos los viernes. Lo que acaban de oír es el sonido de una alarma que funciona.",
+		"fact": "Un congelador de laboratorio guarda las muestras biológicas a unos ochenta grados bajo cero. Si falla la electricidad, la temperatura sube en horas.",
+		"tasks": [
+			{
+				"title": "What does the text say?",
+				"instruction": "Rodea lo que dice el texto.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The freezer keeps the samples at",
+						"options": [
+							"minus eighty degrees",
+							"minus eighteen degrees"
+						],
+						"after": ".",
+						"answer": "minus eighty degrees"
+					},
+					{
+						"before": "What Dr. Alvarez lost was",
+						"options": [
+							"three weeks of work",
+							"three years of work"
+						],
+						"after": ".",
+						"answer": "three years of work"
+					},
+					{
+						"before": "The alarm that should have called her phone",
+						"options": [
+							"rang too late",
+							"never rang"
+						],
+						"after": ".",
+						"answer": "never rang"
+					},
+					{
+						"before": "Before the storm, nobody had",
+						"options": [
+							"tested the alarm",
+							"bought an alarm"
+						],
+						"after": ".",
+						"answer": "tested the alarm"
+					},
+					{
+						"before": "The idea to test the samples anyway came from",
+						"options": [
+							"Ms. Grant",
+							"a student"
+						],
+						"after": ".",
+						"answer": "a student"
+					},
+					{
+						"before": "Dr. Alvarez says that other labs must first",
+						"options": [
+							"repeat the experiment",
+							"publish the finding"
+						],
+						"after": ".",
+						"answer": "repeat the experiment"
+					}
+				]
+			},
+			{
+				"title": "Finish the sentences",
+				"instruction": "Escribe la palabra que falta, según el texto.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "A storm cut the",
+						"after": ".",
+						"answer": "power"
+					},
+					{
+						"before": "Only one",
+						"after": "was alive.",
+						"answer": "tray"
+					},
+					{
+						"before": "Research is",
+						"after": ".",
+						"answer": "slow"
+					},
+					{
+						"before": "The alarm is tested every",
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "Tom says it wasn't",
+						"after": "who touched anything.",
+						"answer": "me"
+					}
+				]
+			}
+		]
+	},
+	"grammar": [
+		{
+			"heading": "What I need is … / It was … who",
+			"subheading": "Cleft sentences: pones toda la luz en una sola parte de la frase",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Four ways to give weight",
+					"head": [
+						{
+							"text": "forma"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"What + sujeto + verbo + is / was",
+							"lo que…",
+							"What I lost **was** three years of work."
+						],
+						[
+							"It + is / was + dato + who / that",
+							"fue… quien / cuando",
+							"It was my student **who** stayed calm."
+						],
+						[
+							"All + sujeto + did + was + verbo",
+							"lo único que…",
+							"**All I did was** ask."
+						],
+						[
+							"The reason / the thing / the place …",
+							"la razón / lo que / el lugar",
+							"The reason we published **was** that weekend."
+						]
+					],
+					"note": "El dato importante va **después de is / was**. El verbo *to be* nunca falta."
+				},
+				{
+					"kind": "pairs",
+					"title": "The same fact, two ways",
+					"rows": [
+						{
+							"a": "A storm cut the power.",
+							"b": "Lo cuentas sin más: es solo un hecho."
+						},
+						{
+							"a": "**What** cut the power **was** a storm.",
+							"b": "Destacas la causa: «lo que cortó la luz fue una tormenta»."
+						},
+						{
+							"a": "Dev stayed calm.",
+							"b": "Un dato más de la historia."
+						},
+						{
+							"a": "**It was Dev who** stayed calm.",
+							"b": "Destacas a la persona, quizá porque los demás no: «fue Dev quien…»."
+						}
+					]
+				},
+				{
+					"kind": "slots",
+					"title": "The order of an it-cleft",
+					"head": [
+						"It was",
+						"lo que destacas",
+						"who / that",
+						"el resto"
+					],
+					"hot": [
+						1
+					],
+					"rows": [
+						{
+							"cells": [
+								{
+									"de": "It was"
+								},
+								{
+									"de": "my student"
+								},
+								{
+									"de": "who"
+								},
+								{
+									"de": "suggested it."
+								}
+							],
+							"en": "Fue mi estudiante quien lo propuso."
+						},
+						{
+							"cells": [
+								{
+									"de": "It was"
+								},
+								{
+									"de": "on Friday"
+								},
+								{
+									"de": "that"
+								},
+								{
+									"de": "the storm began."
+								}
+							],
+							"en": "Fue el viernes cuando empezó la tormenta."
+						},
+						{
+							"cells": [
+								{
+									"de": "It was"
+								},
+								{
+									"de": "the power"
+								},
+								{
+									"de": "that"
+								},
+								{
+									"de": "failed."
+								}
+							],
+							"en": "Lo que falló fue la electricidad."
+						}
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«What I need it is a break»",
+					"text": "En español dices «lo que necesito es un descanso» y el verbo *ser* aparece una vez. En inglés pasa igual: no añadas *it*. **What I need is a break.** Y con una causa, *The reason is because…* suena a error: di **The reason is that…** Para una persona usa *who*; para un lugar o un tiempo, *that*: **It was in 1962 that…**"
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "Right now,",
+						"options": [
+							"that",
+							"what",
+							"it"
+						],
+						"after": "I need is a long vacation.",
+						"answer": "what"
+					},
+					{
+						"before": "It was Ana",
+						"options": [
+							"which",
+							"what",
+							"who"
+						],
+						"after": "found the mistake in the report.",
+						"answer": "who"
+					},
+					{
+						"before": "Yesterday all I",
+						"options": [
+							"did",
+							"do",
+							"had"
+						],
+						"after": "was send one short email.",
+						"answer": "did"
+					},
+					{
+						"before": "What happened",
+						"options": [
+							"were",
+							"was",
+							"did"
+						],
+						"after": "that the power went out.",
+						"answer": "was"
+					},
+					{
+						"before": "It was in 1962",
+						"options": [
+							"that",
+							"who",
+							"what"
+						],
+						"after": "the lab opened.",
+						"answer": "that"
+					},
+					{
+						"before": "The reason I left",
+						"options": [
+							"because",
+							"were",
+							"was"
+						],
+						"after": "the commute.",
+						"answer": "was"
+					}
+				]
+			},
+			"fact": "En una conversación, la voz sube en la palabra que destacas: *It was DEV who stayed calm* (y no otra persona)."
+		},
+		{
+			"heading": "Research, evidence, prove",
+			"subheading": "Palabras de ciencia: lo incontable y los verbos con matiz",
+			"blocks": [
+				{
+					"kind": "table",
+					"title": "Not countable: research, evidence, data",
+					"head": [
+						{
+							"text": "palabra"
+						},
+						{
+							"text": "para contar"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"research",
+							"a study, a piece of research",
+							"We read **three studies**, not *three researches*."
+						],
+						[
+							"evidence",
+							"a piece of evidence",
+							"There is **one piece of evidence**."
+						],
+						[
+							"data",
+							"a data point",
+							"More **data** is needed."
+						]
+					],
+					"note": "No lleva *a* ni plural: **some research**, **a lot of evidence**. Para contar, cambia de palabra."
+				},
+				{
+					"kind": "pairs",
+					"title": "Suggest, support, prove",
+					"rows": [
+						{
+							"a": "The results **suggest** that sleep helps memory.",
+							"b": "Lo dices con cuidado: «sugieren». Es lo más habitual."
+						},
+						{
+							"a": "The results **support** the theory.",
+							"b": "«Respaldan» la teoría: la hacen más fuerte, pero no la cierran."
+						},
+						{
+							"a": "The results **prove** the theory.",
+							"b": "«Demuestran» del todo. Un científico casi nunca lo dice de un solo estudio."
+						},
+						{
+							"a": "One study cannot **disprove** a theory.",
+							"b": "«Refutar»: demostrar que algo es falso. Tampoco basta un solo estudio."
+						}
+					]
+				},
+				{
+					"kind": "table",
+					"title": "Test, repeat, publish",
+					"head": [
+						{
+							"text": "verbo"
+						},
+						{
+							"text": "idea"
+						},
+						{
+							"text": "ejemplo"
+						}
+					],
+					"rows": [
+						[
+							"to test",
+							"poner a prueba",
+							"We **tested** the samples anyway."
+						],
+						[
+							"to carry out / run",
+							"llevar a cabo (un experimento)",
+							"They **carried out** an experiment."
+						],
+						[
+							"to replicate",
+							"repetir y obtener lo mismo",
+							"Other labs must **replicate** the result."
+						],
+						[
+							"to publish",
+							"publicar",
+							"The team **published** a paper."
+						]
+					]
+				},
+				{
+					"kind": "box",
+					"tone": "watch",
+					"title": "«Make an experiment»",
+					"text": "En español, «hacer un experimento». En inglés el verbo es **carry out**, **run** o **do**: *They carried out an experiment.* *Make an experiment* y *researches* son errores muy frecuentes. Y recuerda: *study* se cuenta (*three studies*) y *research* no."
+				}
+			],
+			"check": {
+				"title": "Mini-Check",
+				"instruction": "Rodea la forma correcta.",
+				"kind": "circle",
+				"cols": 2,
+				"items": [
+					{
+						"before": "We need more",
+						"options": [
+							"researches",
+							"a research",
+							"research"
+						],
+						"after": "on this topic.",
+						"answer": "research"
+					},
+					{
+						"before": "The scientists",
+						"options": [
+							"carried out",
+							"made",
+							"took"
+						],
+						"after": "an experiment on sleep.",
+						"answer": "carried out"
+					},
+					{
+						"before": "The results",
+						"options": [
+							"prove",
+							"support",
+							"disprove"
+						],
+						"after": "the theory, but they don't prove it.",
+						"answer": "support"
+					},
+					{
+						"before": "We need more",
+						"options": [
+							"evidence",
+							"evidences",
+							"an evidence"
+						],
+						"after": "before we can decide.",
+						"answer": "evidence"
+					},
+					{
+						"before": "She read three",
+						"options": [
+							"researches",
+							"research",
+							"studies"
+						],
+						"after": "about sleep.",
+						"answer": "studies"
+					},
+					{
+						"before": "To find out if a hypothesis is true, scientists",
+						"options": [
+							"prove",
+							"test",
+							"publish"
+						],
+						"after": "it with an experiment.",
+						"answer": "test"
+					}
+				]
+			},
+			"fact": "Una *theory* científica no es «una simple idea»: es una explicación que muchos experimentos han puesto a prueba, como la teoría de la gravedad."
+		}
+	],
+	"document": {
+		"photo": "b2en42_lab_doc",
+		"caption": "An incident report from a university lab",
+		"intro": "Un informe de incidente: el papel que un laboratorio rellena cuando algo sale mal. La universidad, las personas y los números son inventados, pero la historia es la que acabas de leer.",
+		"fact": "En muchos laboratorios, un informe de incidente no sirve para buscar culpables, sino para cambiar los procedimientos y que no vuelva a pasar.",
+		"tall": true,
+		"tasks": [
+			{
+				"title": "About the report",
+				"instruction": "Lee el informe y escribe lo que falta.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "The freezer is in room",
+						"after": ".",
+						"answer": "214"
+					},
+					{
+						"before": "The storm began on",
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "The freezer was found warm on",
+						"after": ".",
+						"answer": "Monday"
+					},
+					{
+						"before": "The temperature on Monday morning was plus",
+						"after": "degrees.",
+						"answer": "eight"
+					},
+					{
+						"before": "Only tray number",
+						"after": "was alive.",
+						"answer": "seven"
+					}
+				]
+			},
+			{
+				"title": "What does the report say?",
+				"instruction": "Rodea lo que dice el informe.",
+				"kind": "circle",
+				"cols": 1,
+				"items": [
+					{
+						"before": "The alarm",
+						"options": [
+							"called",
+							"did not call"
+						],
+						"after": "the phone.",
+						"answer": "did not call"
+					},
+					{
+						"before": "The cause of the failure was a",
+						"options": [
+							"broken door",
+							"power cut"
+						],
+						"after": ".",
+						"answer": "power cut"
+					},
+					{
+						"before": "The lab will buy a backup",
+						"options": [
+							"generator",
+							"freezer"
+						],
+						"after": ".",
+						"answer": "generator"
+					},
+					{
+						"before": "The alarm will be tested every",
+						"options": [
+							"Monday",
+							"Friday"
+						],
+						"after": ".",
+						"answer": "Friday"
+					},
+					{
+						"before": "The report was written by",
+						"options": [
+							"Dr. Alvarez",
+							"the dean"
+						],
+						"after": ".",
+						"answer": "Dr. Alvarez"
+					},
+					{
+						"before": "The safety office",
+						"options": [
+							"reviewed",
+							"wrote"
+						],
+						"after": "the report.",
+						"answer": "reviewed"
+					}
+				]
+			}
+		]
+	},
+	"practise": [
+		{
+			"title": "Which word?",
+			"instruction": "Rodea la palabra que completa la frase.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "At the lab,",
+					"options": [
+						"that",
+						"what",
+						"it"
+					],
+					"after": "surprised me was the silence.",
+					"answer": "what"
+				},
+				{
+					"before": "It was my boss",
+					"options": [
+						"what",
+						"where",
+						"who"
+					],
+					"after": "told me the news.",
+					"answer": "who"
+				},
+				{
+					"before": "All she",
+					"options": [
+						"did",
+						"was",
+						"does"
+					],
+					"after": "was nod and smile.",
+					"answer": "did"
+				},
+				{
+					"before": "What the lab needs",
+					"options": [
+						"it is",
+						"is",
+						"are"
+					],
+					"after": "a backup generator.",
+					"answer": "is"
+				},
+				{
+					"before": "It was last winter",
+					"options": [
+						"that",
+						"who",
+						"what"
+					],
+					"after": "we moved.",
+					"answer": "that"
+				},
+				{
+					"before": "The reason I called",
+					"options": [
+						"because",
+						"were",
+						"was"
+					],
+					"after": "a mistake in the bill.",
+					"answer": "was"
+				},
+				{
+					"before": "Don't blame Leo. It was Nora",
+					"options": [
+						"whom",
+						"who",
+						"what"
+					],
+					"after": "lost the key.",
+					"answer": "who"
+				},
+				{
+					"before": "The place",
+					"options": [
+						"where",
+						"what",
+						"who"
+					],
+					"after": "we met is now a bank.",
+					"answer": "where"
+				}
+			]
+		},
+		{
+			"title": "Complete the sentence",
+			"instruction": "Escribe la palabra que falta.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "What I really want",
+					"after": "to sleep.",
+					"answer": "is"
+				},
+				{
+					"before": "It was Sara",
+					"after": "forgot to lock the door.",
+					"answer": "who"
+				},
+				{
+					"before": "All he",
+					"after": "was shrug and walk away.",
+					"answer": "did"
+				},
+				{
+					"before": "What happened",
+					"after": "that the bus broke down.",
+					"answer": "was"
+				},
+				{
+					"before": "It wasn't the salary",
+					"after": "made her leave; it was the boss.",
+					"answer": "that"
+				},
+				{
+					"before": "The one thing I regret",
+					"after": "not saying goodbye.",
+					"answer": "is"
+				},
+				{
+					"before": "It was only after the lights went out",
+					"after": "we noticed the noise.",
+					"answer": "that"
+				},
+				{
+					"before": "What annoys me most",
+					"after": "the noise.",
+					"answer": "is"
+				}
+			]
+		},
+		{
+			"title": "Say it with more weight",
+			"instruction": "Une cada frase normal con la misma frase con énfasis.",
+			"kind": "match",
+			"left": [
+				"I need a break.",
+				"The noise bothers me.",
+				"Dev suggested the test.",
+				"We lost three years of work.",
+				"She only asked a question.",
+				"The storm caused the failure."
+			],
+			"right": [
+				"What bothers me is the noise.",
+				"It was Dev who suggested the test.",
+				"What we lost was three years of work.",
+				"All she did was ask a question.",
+				"What I need is a break.",
+				"It was the storm that caused the failure."
+			],
+			"answers": [
+				4,
+				0,
+				1,
+				2,
+				3,
+				5
+			]
+		},
+		{
+			"title": "Give it more weight",
+			"instruction": "Escribe lo que falta para decir la frase con énfasis.",
+			"kind": "write",
+			"cols": 1,
+			"items": [
+				{
+					"prompt": "We lost the samples. → What we lost ___.",
+					"answer": "was the samples"
+				},
+				{
+					"prompt": "Dev stayed calm. → It was ___.",
+					"answer": "Dev who stayed calm"
+				},
+				{
+					"prompt": "I only sent an email. → All I ___.",
+					"answer": "did was send an email"
+				},
+				{
+					"prompt": "The power failed on Friday. → It was on ___.",
+					"answer": "Friday that the power failed"
+				},
+				{
+					"prompt": "I want a long vacation. → What I ___.",
+					"answer": "want is a long vacation"
+				},
+				{
+					"prompt": "The cold worries me. → The thing that ___.",
+					"answer": "worries me is the cold"
+				},
+				{
+					"prompt": "They published because of that weekend. → The reason ___.",
+					"answer": "they published was that weekend"
+				},
+				{
+					"prompt": "Nobody tested the alarm. → What nobody ___.",
+					"answer": "did was test the alarm"
+				}
+			],
+			"notGerman": true
+		},
+		{
+			"title": "The weekend the freezer failed",
+			"instruction": "Escucha la grabación: es un pódcast en el que un presentador habla con la doctora Alvarez (no es la visita de la clase). Escribe la palabra que falta. Sin teléfono, lee las respuestas una vez en la clave, tápalas y escríbelas de memoria.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "The samples were kept at minus ___ degrees.",
+					"answer": "eighty"
+				},
+				{
+					"prompt": "It was the ___ that failed.",
+					"answer": "power"
+				},
+				{
+					"prompt": "She found out on Monday ___.",
+					"answer": "morning"
+				},
+				{
+					"prompt": "It was her student, ___, who stayed calm.",
+					"answer": "Dev"
+				},
+				{
+					"prompt": "One ___ was alive.",
+					"answer": "tray"
+				},
+				{
+					"prompt": "Now the lab has a backup ___.",
+					"answer": "generator"
+				}
+			],
+			"notGerman": true,
+			"listen": true
+		},
+		{
+			"title": "Countable or not?",
+			"instruction": "Escribe cada palabra en su columna: se puede contar (a …, three …s) o no (some …, sin plural).",
+			"kind": "sort",
+			"columns": [
+				"a …, three …s",
+				"some … (no plural)"
+			],
+			"words": [
+				"study",
+				"research",
+				"evidence",
+				"finding",
+				"data",
+				"experiment",
+				"breakthrough",
+				"advice"
+			],
+			"answers": [
+				0,
+				1,
+				1,
+				0,
+				1,
+				0,
+				0,
+				1
+			]
+		},
+		{
+			"title": "Research words",
+			"instruction": "Rodea la forma correcta.",
+			"kind": "circle",
+			"cols": 2,
+			"items": [
+				{
+					"before": "The team did a lot of",
+					"options": [
+						"researches",
+						"research",
+						"a research"
+					],
+					"after": "before publishing.",
+					"answer": "research"
+				},
+				{
+					"before": "We read three",
+					"options": [
+						"studies",
+						"researches",
+						"researchs"
+					],
+					"after": "about sleep.",
+					"answer": "studies"
+				},
+				{
+					"before": "The results",
+					"options": [
+						"suggests",
+						"suggesting",
+						"suggest"
+					],
+					"after": "that sleep helps memory.",
+					"answer": "suggest"
+				},
+				{
+					"before": "One experiment cannot",
+					"options": [
+						"proves",
+						"prove",
+						"proving"
+					],
+					"after": "a theory.",
+					"answer": "prove"
+				},
+				{
+					"before": "The scientists",
+					"options": [
+						"carried out",
+						"made",
+						"took"
+					],
+					"after": "a new experiment.",
+					"answer": "carried out"
+				},
+				{
+					"before": "Other labs must",
+					"options": [
+						"replicates",
+						"to replicate",
+						"replicate"
+					],
+					"after": "the result.",
+					"answer": "replicate"
+				},
+				{
+					"before": "There is a lot of",
+					"options": [
+						"evidence",
+						"evidences",
+						"an evidence"
+					],
+					"after": "that the freezer failed.",
+					"answer": "evidence"
+				},
+				{
+					"before": "Before publication, other experts check the work. This is called",
+					"options": [
+						"a control group",
+						"peer review",
+						"a lab report"
+					],
+					"after": ".",
+					"answer": "peer review"
+				}
+			]
+		}
+	],
+	"more": {
+		"words": [
+			{
+				"title": "Doing research · hacer investigación",
+				"items": [
+					{
+						"de": "validate",
+						"en": "validar, confirmar",
+						"eg": "The committee must *validate* the data first."
+					},
+					{
+						"de": "observe",
+						"en": "observar",
+						"eg": "The team *observed* the bacteria for a week."
+					},
+					{
+						"de": "analyze",
+						"en": "analizar",
+						"eg": "She *analyzed* the data on her computer."
+					},
+					{
+						"de": "conduct",
+						"en": "llevar a cabo",
+						"eg": "They *conducted* a study of 2,000 students."
+					},
+					{
+						"de": "collect",
+						"en": "recoger, reunir",
+						"eg": "We *collected* samples from the soil."
+					},
+					{
+						"de": "preliminary",
+						"en": "preliminar",
+						"eg": "These are *preliminary* results, not final ones."
+					}
+				]
+			},
+			{
+				"title": "People and money · personas y dinero",
+				"items": [
+					{
+						"de": "researcher",
+						"en": "investigador",
+						"eg": "The *researcher* worked late every night."
+					},
+					{
+						"de": "technician",
+						"en": "técnico",
+						"eg": "The *technician* checks the freezers."
+					},
+					{
+						"de": "graduate student",
+						"en": "estudiante de posgrado",
+						"eg": "Dev is a *graduate student* in her lab."
+					},
+					{
+						"de": "funding",
+						"en": "financiación",
+						"eg": "The lab needs more *funding*."
+					},
+					{
+						"de": "sponsor",
+						"en": "patrocinador",
+						"eg": "A *sponsor* paid for the new freezers."
+					},
+					{
+						"de": "mentor",
+						"en": "mentor, tutor",
+						"eg": "Her *mentor* taught her to check everything twice."
+					}
+				]
+			},
+			{
+				"title": "Careful words · palabras prudentes",
+				"items": [
+					{
+						"de": "significant",
+						"en": "significativo, importante",
+						"eg": "There was a *significant* change in the data."
+					},
+					{
+						"de": "conclusive",
+						"en": "concluyente",
+						"eg": "The evidence is not *conclusive* yet."
+					},
+					{
+						"de": "inconclusive",
+						"en": "no concluyente",
+						"eg": "The test was *inconclusive*."
+					},
+					{
+						"de": "pointless",
+						"en": "inútil, sin sentido",
+						"eg": "I thought it was *pointless*, but I was wrong."
+					},
+					{
+						"de": "careless",
+						"en": "descuidado",
+						"eg": "A *careless* mistake cost the lab a year."
+					},
+					{
+						"de": "negligence",
+						"en": "negligencia",
+						"eg": "The report found no *negligence*, only a missing test."
+					}
+				]
+			}
+		],
+		"use": {
+			"title": "Words at work",
+			"instruction": "Escribe la palabra que falta. Usa cada palabra una vez: validate · funding · significant · inconclusive · researcher · negligence.",
+			"kind": "gaps",
+			"items": [
+				{
+					"before": "The first test was",
+					"after": ". We need to run it again.",
+					"answer": "inconclusive"
+				},
+				{
+					"before": "She is a",
+					"after": "who studies how bacteria survive.",
+					"answer": "researcher"
+				},
+				{
+					"before": "The lab cannot buy new freezers without more",
+					"after": ".",
+					"answer": "funding"
+				},
+				{
+					"before": "Other labs have to",
+					"after": "our result before we can trust it.",
+					"answer": "validate"
+				},
+				{
+					"before": "The report found no",
+					"after": ": nobody had ever tested the alarm.",
+					"answer": "negligence"
+				},
+				{
+					"before": "The results show a",
+					"after": "difference between the two groups.",
+					"answer": "significant"
+				}
+			]
+		},
+		"recall": {
+			"title": "Do you remember?",
+			"instruction": "Mira atrás, a las páginas de este capítulo: las formas del cleft y el vocabulario de la ciencia.",
+			"kind": "write",
+			"cols": 2,
+			"items": [
+				{
+					"prompt": "«Lo que necesito es un descanso» → ___ I need is a break.",
+					"answer": "What"
+				},
+				{
+					"prompt": "«Fue Ana quien llamó» → It was Ana ___ called.",
+					"answer": "who"
+				},
+				{
+					"prompt": "«Lo único que hice fue preguntar» → All I ___ was ask.",
+					"answer": "did"
+				},
+				{
+					"prompt": "The reason is ___ I was tired. (that / because)",
+					"answer": "that"
+				},
+				{
+					"prompt": "We read three ___ about sleep. (studies / researches)",
+					"answer": "studies"
+				},
+				{
+					"prompt": "«Replicar un resultado» → to ___ a result.",
+					"answer": "replicate"
+				},
+				{
+					"prompt": "The results ___ the theory but do not prove it. (respaldar)",
+					"answer": "support"
+				},
+				{
+					"prompt": "«Llevar a cabo un experimento» → ___ out an experiment.",
+					"answer": "carry"
+				}
+			],
+			"notGerman": true
+		},
+		"write": {
+			"title": "A mistake at work",
+			"intro": "Lee cómo cuenta Omar un error que cometió en su trabajo, con cleft sentences. Luego escribe cinco frases sobre un error tuyo (real o inventado). Es un pequeño informe: qué pasó, quién lo notó, qué hiciste y qué aprendiste.",
+			"model": {
+				"by": "Omar, about a mistake at work",
+				"de": "What happened was that I left the oven on.\nIt was my boss who noticed the smell.\nAll I did was open a window and say sorry.\nThe reason I forgot was that I was answering a text.\nWhat I learned is that a checklist saves time.",
+				"en": "Lo que pasó fue que dejé el horno encendido. Fue mi jefa quien notó el olor. Lo único que hice fue abrir una ventana y pedir perdón. La razón por la que lo olvidé fue que estaba contestando un mensaje. Lo que aprendí es que una lista de verificación ahorra tiempo."
+			},
+			"task": {
+				"title": "Your mistake",
+				"instruction": "Cinco frases sobre un error tuyo.",
+				"kind": "gaps",
+				"items": [
+					{
+						"before": "What happened was",
+						"after": ""
+					},
+					{
+						"before": "It was",
+						"after": "who"
+					},
+					{
+						"before": "All I did was",
+						"after": ""
+					},
+					{
+						"before": "The reason I",
+						"after": ""
+					},
+					{
+						"before": "What I learned",
+						"after": ""
+					}
+				],
+				"note": "Tu propio texto: revísalo con los tres puntos de abajo.",
+				"model": "What happened was that I sent the wrong file. It was my teacher who noticed. All I did was send the right one. The reason I made the mistake was that I was in a hurry. What I learned is that I should read it twice."
+			},
+			"checklist": [
+				"cada frase destaca una parte: *What happened was…*, *It was … who*, *All I did was…*",
+				"después de *is / was* viene el dato; el verbo *to be* no falta",
+				"con una persona *who*, con un tiempo o un lugar *that*, y *the reason … was that*"
+			]
+		}
+	},
+	"canDo": [
+		"Puedo destacar una parte de la frase con What I need is … y All I did was …",
+		"Puedo corregir un dato con It wasn't … that …; it was …",
+		"Puedo hablar de un estudio con research, evidence y data, sin errores como researches",
+		"Puedo decir con cuidado qué sugiere, qué respalda y qué demuestra un resultado"
+	]
+}

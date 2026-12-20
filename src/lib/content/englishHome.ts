@@ -12,7 +12,9 @@ export const ENGLISH_LEVELS = [
 	{ level: 'A2.1', name: 'Stories', line: tesk('Cuenta la historia: adónde fuiste, qué pasó y cómo era todo antes.'), photo: 'en_a2_1_foto_canyon' },
 	{ level: 'A2.2', name: 'Plans and advice', line: tesk('Planes, consejos, el médico, las compras y un correo bien escrito.'), photo: 'en_a2_2_foto_brooklyn' },
 	{ level: 'B1.1', name: 'Life stories', line: tesk('Lo que llevas años haciendo, historias verdaderas, y qué harías si pudieras.'), photo: 'en_b1_1_foto_niagara' },
-	{ level: 'B1.2', name: 'Opinions and the news', line: tesk('Noticias, misterios del pasado, lo que habría pasado y tu opinión bien defendida.'), photo: 'en_b1_2_foto_saguaro' }
+	{ level: 'B1.2', name: 'Opinions and the news', line: tesk('Noticias, misterios del pasado, lo que habría pasado y tu opinión bien defendida.'), photo: 'en_b1_2_foto_saguaro' },
+	{ level: 'B2.1', name: 'Turning points', line: tesk('Lo que ibas a hacer, cómo sería tu vida con otra decisión, el dinero, la salud y la ciudad.'), photo: 'en_b2_1_foto_chicago' },
+	{ level: 'B2.2', name: 'Ideas and arguments', line: tesk('Ciencia, noticias, la ley y un argumento bien armado, con énfasis y matices.'), photo: 'en_b2_2_foto_mono' }
 ];
 
 export const ENGLISH_TRY = [

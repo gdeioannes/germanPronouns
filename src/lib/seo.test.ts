@@ -81,7 +81,7 @@ describe('accessibility metadata', () => {
 describe('exercise titles across the course', () => {
 	const quizzes = (course as unknown as PopulatedCourse).quizzes;
 
-	it('names every A1–B1 drill in English for search, and nothing that is gone', () => {
+	it('names every A1–B2 drill in English for search, and nothing that is gone', () => {
 		const drills = quizzes.filter((q) => q.type === 'fillBlank' && /^(A1|A2|B1)/.test(q.level ?? '') && q.id.startsWith('quest_'));
 		expect(drills.map((q) => q.id).filter((id) => !SEARCH_TOPICS[id])).toEqual([]);
 		const ids = new Set(quizzes.map((q) => q.id));

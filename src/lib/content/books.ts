@@ -171,13 +171,17 @@ export const GERMAN_BOOK_COURSE = 'de_cert_a1';
 const ENGLISH_FIRST = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-11', note: tk('First printing.') };
 /** B1.1 and B1.2: their first printing, a few days after the A books. */
 const ENGLISH_B1 = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-15', note: tk('First printing.') };
+/** B2.1 and B2.2: their first printing. */
+const ENGLISH_B2 = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-19', note: tk('First printing.') };
 export const ENGLISH_BOOKS: BookEntry[] = [
 	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, local: { pt: 58 }, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, local: { pt: 53 }, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, local: { pt: 50 }, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, local: { pt: 56 }, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 52, pages: 198, edition: ENGLISH_B1 },
-	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 49, pages: 198, edition: ENGLISH_B1 }
+	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 52, pages: 198, local: { pt: 46 }, edition: ENGLISH_B1 },
+	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 49, pages: 198, local: { pt: 45 }, edition: ENGLISH_B1 },
+	{ course: 'en_cert_a1', level: 'B2.1', file: 'b2_1', cover: 'en-b2-1', sub: 'Turning Points', mb: 53, pages: 198, local: { pt: 53 }, edition: ENGLISH_B2 },
+	{ course: 'en_cert_a1', level: 'B2.2', file: 'b2_2', cover: 'en-b2-2', sub: 'Ideas and Arguments', mb: 51, pages: 198, local: { pt: 51 }, edition: ENGLISH_B2 }
 ];
 
 // Which book files exist (keys only, nothing loaded): another course's shelf lists a level once its JSON is there.
