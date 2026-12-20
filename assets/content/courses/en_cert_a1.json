@@ -7695,7 +7695,7 @@
               ]
             },
             "check": {
-              "q": "Ana has a brother. ____ name is Tom.",
+              "q": "Ana has a brother. ____ brother is Tom.",
               "options": [
                 "Her",
                 "His",
@@ -7878,8 +7878,8 @@
         },
         "mistakes": [
           {
-            "wrong": "Ana has a sister. His name is Eva.",
-            "right": "Ana has a sister. Her name is Eva.",
+            "wrong": "Ana has a sister. His sister is Eva.",
+            "right": "Ana has a sister. Her sister is Eva.",
             "why": "El dueño es Ana, una mujer: her."
           },
           {
@@ -7930,11 +7930,11 @@
         {
           "subjectKey": "",
           "categoryLabel": "My, your, his, her",
-          "sentence": "Tom has a sister. ____ name is Eva.",
+          "sentence": "Tom has a sister. ____ sister is Eva.",
           "acceptedAnswers": [
             "His"
           ],
-          "english": "Tom tiene una hermana. Su nombre es Eva.",
+          "english": "Tom tiene una hermana. Su hermana es Eva.",
           "options": [
             "Her",
             "Its",
@@ -7946,11 +7946,11 @@
         {
           "subjectKey": "",
           "categoryLabel": "My, your, his, her",
-          "sentence": "Ana has a brother. ____ name is Tom.",
+          "sentence": "Ana has a brother. ____ brother is Tom.",
           "acceptedAnswers": [
             "Her"
           ],
-          "english": "Ana tiene un hermano. Su nombre es Tom.",
+          "english": "Ana tiene un hermano. Su hermano es Tom.",
           "options": [
             "His",
             "Its",
@@ -19968,7 +19968,7 @@
       "subjectColumnLabel": "Inglés",
       "help": {
         "hook": "Escucha, y escribe lo que oyes: el inglés se pronuncia como no se escribe, y ahí está el reto.",
-        "intro": "Veintidós frases cortas sobre una persona, su familia, su casa y su ciudad: escucha cada una tantas veces como quieras y escríbela. Hay tres dificultades típicas del inglés: sonidos que suenan igual pero se escriben distinto (to / two / too, there / their), letras que no suenan (hour, know, listen) y contracciones que se oyen muy rápidas (I'm, she's, doesn't). En modo relajado un error de mayúscula o de apóstrofo no te quita el acierto, pero mira la corrección y llévatela contigo.",
+        "intro": "Veintitrés frases cortas sobre una persona, su familia, su casa y su ciudad: escucha cada una tantas veces como quieras y escríbela. Hay tres dificultades típicas del inglés: sonidos que suenan igual pero se escriben distinto (to / two / too, there / their), letras que no suenan (hour, know, listen) y contracciones que se oyen muy rápidas (I'm, she's, doesn't). En modo relajado un error de mayúscula o de apóstrofo no te quita el acierto, pero mira la corrección y llévatela contigo.",
         "tips": [
           {
             "kind": "rule",
@@ -109721,7 +109721,7 @@
           "acceptedAnswers": [
             "aren't I"
           ],
-          "english": "Llegué a tiempo, ¿verdad?",
+          "english": "Llego a tiempo, ¿verdad?",
           "options": [
             "am I",
             "don't I",
@@ -117240,7 +117240,7 @@
             "too"
           ],
           "hard": true,
-          "why": "Con un nombre (cook): such a."
+          "why": "Con un nombre (singer): such a."
         },
         {
           "subjectKey": "",
@@ -117320,7 +117320,7 @@
             "too"
           ],
           "hard": true,
-          "why": "Con un nombre (time): such a."
+          "why": "Con un nombre (evening): such a."
         },
         {
           "subjectKey": "",
@@ -160652,7 +160652,7 @@
           {
             "kind": "rule",
             "title": "It's time we…, I'd rather we…, as if",
-            "text": "Las frases del unreal present usan el pasado para hablar del presente: It's time we sat down (ya es hora de que nos sentemos), I'd rather we didn't move (preferiría que no nos mudáramos), you talk as if you never order pizza (hablas como si nunca pidieras). El pasado no es pasado: expresa algo que quieres, o que no es verdad.",
+            "text": "Las frases del unreal present usan el pasado para hablar del presente: It's time we sat down (ya es hora de que nos sentemos), I'd rather we didn't move (preferiría que no nos mudáramos), he spends as if he were rich (gasta como si fuera rico). El pasado no es pasado: expresa algo que quieres, o que no es verdad.",
             "examples": [
               {
                 "de": "It's high time we looked at the numbers.",
@@ -164506,7 +164506,7 @@
                     "an arm and a leg",
                     "carísimo"
                   ],
-                  "en": "no son partes del cuerpo"
+                  "en": "nadie pierde nada"
                 },
                 {
                   "cells": [
@@ -178409,7 +178409,7 @@
             "orders"
           ],
           "hard": true,
-          "why": "Cannot be certain: suggests, no proves."
+          "why": "«Cannot be certain» pide prudencia: suggests, no proves."
         },
         {
           "subjectKey": "",

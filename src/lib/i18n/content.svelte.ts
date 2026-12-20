@@ -40,7 +40,8 @@ const files = import.meta.glob<{ default: Overlay }>([
 	'$content/uk/de_cert_a1/*.json',
 	'$content/fr/de_cert_a1/*.json',
 	'$content/es/de_cert_a1/*.json',
-	'$content/pt/en_cert_a1/*.json'
+	'$content/pt/en_cert_a1/*.json',
+	'$content/ar/en_cert_a1/*.json'
 ]);
 
 /** "<lang>/<course>/<level id>" of every overlay that exists ("fr/de_cert_a1/b1_1"). */

@@ -32,7 +32,7 @@
 	const mine = $derived(myCourses.list.filter((c) => myCourses.following.includes(c.id)));
 	const courseName = (id: string) => {
 		const l = learning(id);
-		const own = lang.pt ? l.namePt : l.nameEs;
+		const own = lang.pt ? l.namePt : lang.ar ? l.nameAr : l.nameEs;
 		return spanish ? own[0].toUpperCase() + own.slice(1) : l.name;
 	};
 	const close = () => (signInPanel.open = false);

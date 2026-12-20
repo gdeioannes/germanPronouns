@@ -29,7 +29,7 @@
 
 <Seo
 	title={tes('Curso de inglés gratis A1–B2 con audio | Language Quiz')}
-	description={tes('Inglés gratis para hispanohablantes, niveles A1, A2 y B1: {n} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro.', { n: data.total })}
+	description={tes('Inglés gratis para hispanohablantes, de A1 a B2: {n} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro.', { n: data.total })}
 	path="/ingles"
 	only
 	image={ENGLISH_IMAGE}

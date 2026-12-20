@@ -16,6 +16,8 @@ export interface Learning {
 	nameEs: string;
 	/** Its Portuguese name, lower case as Portuguese writes it. */
 	namePt: string;
+	/** Its Arabic name. */
+	nameAr: string;
 	/** The articles a noun is learnt with. */
 	articles: readonly string[];
 	gender: Record<string, 'm' | 'f' | 'n'>;
@@ -54,6 +56,7 @@ const GERMAN: Learning = {
 	selfName: 'Deutsch',
 	nameEs: 'alemán',
 	namePt: 'alemão',
+	nameAr: 'الألمانية',
 	articles: ['der', 'die', 'das'],
 	gender: { der: 'm', die: 'f', das: 'n' },
 	where: () => ['Wo ist', '?'],
@@ -63,7 +66,7 @@ const GERMAN: Learning = {
 	deck: { mixing: 'Dein Deck wird gemischt…', ready: 'Fertig!', kept: 'bleibt' }
 };
 
-// The English course's hints, in Spanish and in Portuguese (its two languages).
+// The English course's hints, in Spanish, Portuguese and Arabic (its languages).
 const ENGLISH_UI_ES: NonNullable<Learning['ui']> = {
 	chooseHint: 'elige la palabra en inglés entre cuatro.',
 	theWord: 'La palabra en inglés',
@@ -90,7 +93,20 @@ const ENGLISH_UI_PT: NonNullable<Learning['ui']> = {
 	pairMix: 'Toque numa palavra para ouvir. Quando estiver tudo pronto, a coluna em inglês se embaralha.'
 };
 
-// The English course is for Spanish and Portuguese speakers: what the learner
+const ENGLISH_UI_AR: NonNullable<Learning['ui']> = {
+	chooseHint: 'اختر الكلمة الإنجليزية من بين أربع.',
+	theWord: 'الكلمة بالإنجليزية',
+	typeIt: 'اكتب الكلمة بالإنجليزية واضغط Enter.',
+	typeArticle: 'اكتب معها a أو an واضغط Enter.',
+	huntHint: 'جِدها واختر a أو an أو some.',
+	huntFound: 'وجدتها. والآن: a أم an أم some؟',
+	huntListen: '— تسمع الكلمة فقط. جِدها واكتبها مع a أو an أو some.',
+	writeHere: 'Write here, in English…',
+	matchHint: 'صِل كل كلمة إنجليزية بمعناها.',
+	pairMix: 'اضغط على كلمة لتسمعها. وحين تكون جاهزًا، يُخلط عمود الكلمات الإنجليزية.'
+};
+
+// The English course is for Spanish, Portuguese and Arabic speakers: what the learner
 // reads about it is in their language.
 const ENGLISH: Learning = {
 	code: 'en',
@@ -98,6 +114,7 @@ const ENGLISH: Learning = {
 	selfName: 'English',
 	nameEs: 'inglés',
 	namePt: 'inglês',
+	nameAr: 'الإنجليزية',
 	// A picture-hunt noun is learnt with "a", "an" or, when it cannot be
 	// counted or comes in the plural, "some".
 	articles: ['a', 'an', 'some'],
@@ -107,9 +124,9 @@ const ENGLISH: Learning = {
 	right: 'That’s right!',
 	letters: [],
 	deck: { mixing: 'Shuffling your cards…', ready: 'Ready!', kept: 'stays' },
-	// The reader's language: Portuguese for a Portuguese reader, else Spanish.
+	// The reader's language: Portuguese or Arabic for their readers, else Spanish.
 	get ui() {
-		return lang.pt ? ENGLISH_UI_PT : ENGLISH_UI_ES;
+		return lang.pt ? ENGLISH_UI_PT : lang.ar ? ENGLISH_UI_AR : ENGLISH_UI_ES;
 	}
 };
 

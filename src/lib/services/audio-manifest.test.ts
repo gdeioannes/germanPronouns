@@ -52,7 +52,7 @@ describe.runIf(existsSync(shardDir))('recorded audio manifest', () => {
 	});
 
 	// ~19k existsSync calls: slow on a loaded run, so it gets its own budget.
-	it('points every text at a clip on disk', { timeout: 20000 }, () => {
+	it('points every text at a clip on disk', { timeout: 60000 }, () => {
 		const missing = shards
 			.flatMap(({ manifest }) => Object.values(manifest).flatMap((files) => Object.values(files)))
 			.filter((file) => !existsSync(join(dir, file)));

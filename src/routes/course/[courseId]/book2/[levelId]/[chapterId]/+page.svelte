@@ -53,7 +53,7 @@
 	const t = $derived(readerT(W));
 	setContext(BOOK_CTX, { get w() { return W; }, get t() { return t; } });
 	// The book's overlay: the German course's (read in English), or the English course's in Portuguese.
-	const c = $derived(W.reader === 'en' || W.reader === 'pt' ? inLangChapter(data.chapter, data.level, data.courseId) : data.chapter);
+	const c = $derived(W.reader === 'en' || W.reader === 'pt' || W.reader === 'ar' ? inLangChapter(data.chapter, data.level, data.courseId) : data.chapter);
 	const german = $derived(!!c.german);
 	const english = $derived(!hidesEnglish(data.level, data.courseId));
 	const parts = $derived(chapterParts(c, W));

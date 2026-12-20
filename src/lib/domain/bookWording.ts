@@ -15,6 +15,8 @@
 // tests (bookWording.test.ts) say which keys it still lacks.
 import { t as realT, fill, type Vars } from '$lib/i18n/t';
 import { lang } from '$lib/i18n/lang.svelte';
+import { AR_BOOK } from '$lib/i18n/ar-english';
+import { isolateLatin } from '$lib/i18n/bidi';
 
 export interface Sitting {
 	n: number;
@@ -481,11 +483,38 @@ const ENGLISH_PT: BookWording = {
 	}
 };
 
+/**
+ * The English course read in Arabic: the Portuguese wording's shape, every
+ * line from AR_BOOK (tool/portuguese/ui/ar.json, by its path there: "note.title",
+ * "R.<key>"), each English run isolated for right-to-left reading.
+ */
+function arabicWording(base: BookWording, lines: Record<string, string>): BookWording {
+	// A line with a {placeholder} is isolated only once filled (readerT; Book2 for long.practise):
+	// isolating "Day {n} of 5" before the number goes in splits the English run, and the digits flip.
+	const line = (path: string, fallback: string) => {
+		const s = lines[path] ?? fallback;
+		return s.includes('{') ? s : isolateLatin(s);
+	};
+	const each = <T extends object>(prefix: string, o: T): T =>
+		Object.fromEntries(Object.entries(o).map(([k, v]) => [k, typeof v === 'string' ? line(`${prefix}.${k}`, v) : v])) as T;
+	return {
+		...base,
+		reader: 'ar',
+		note: each('note', base.note),
+		long: base.long && each('long', base.long),
+		L: { ...base.L, extrasCount: (n) => `${n} نصوص أطول مع أسئلة` },
+		imprint: { ...each('imprint', base.imprint), lang: 'ar', country: (c) => (c === 'Germany' ? 'ألمانيا' : c) },
+		pictureCheck: each('pictureCheck', base.pictureCheck),
+		R: Object.fromEntries(Object.entries(base.R).map(([k, v]) => [k, line(`R.${k}`, v)]))
+	};
+}
+const ENGLISH_AR: BookWording = arabicWording(ENGLISH_PT, AR_BOOK);
+
 const WORDINGS: Record<string, BookWording> = { de_cert_a1: GERMAN, en_cert_a1: ENGLISH };
 
 /** The wording of a course's books; an unknown course gets the German one (the engine's first customer). */
 export const bookWording = (courseId: string | null | undefined): BookWording =>
-	courseId === ENGLISH.course && lang.pt ? ENGLISH_PT : (WORDINGS[courseId ?? ''] ?? GERMAN);
+	courseId === ENGLISH.course && lang.pt ? ENGLISH_PT : courseId === ENGLISH.course && lang.ar ? ENGLISH_AR : (WORDINGS[courseId ?? ''] ?? GERMAN);
 
 /** Every course that prints books. */
 export const bookCourses = (): string[] => Object.keys(WORDINGS);
@@ -496,7 +525,8 @@ export const bookCourses = (): string[] => Object.keys(WORDINGS);
  */
 export function readerT(w: BookWording, names: string[] = []): (en: string, vars?: Vars) => string {
 	if (!Object.keys(w.R).length) return realT;
-	const cast = names.slice(0, 3).join(', ').replace(/, ([^,]*)$/, w.reader === 'pt' ? ' e $1' : ' y $1');
+	const cast = names.slice(0, 3).join(', ').replace(/, ([^,]*)$/, w.reader === 'pt' ? ' e $1' : w.reader === 'ar' ? ' و$1' : ' y $1');
+	if (w.reader === 'ar') return (en, vars) => (en in w.R ? isolateLatin(fill(w.R[en], { names: cast, ...vars })) : realT(en, vars));
 	return (en, vars) => (en in w.R ? fill(w.R[en], { names: cast, ...vars }) : realT(en, vars));
 }
 

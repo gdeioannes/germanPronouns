@@ -2,10 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { PT_ES } from './pt-es';
+import { AR_ES } from './ar-es';
 import { PT } from './pt';
 import { ES } from './es';
-import { forumPortugueseKeys, forumSpanishKeys } from '$lib/domain/forumWording';
-import { accountPortugueseKeys, accountSpanishKeys } from '$lib/domain/accountWording';
+import { forumArabicKeys, forumPortugueseKeys, forumSpanishKeys } from '$lib/domain/forumWording';
+import { accountArabicKeys, accountPortugueseKeys, accountSpanishKeys } from '$lib/domain/accountWording';
 
 // The English course's Spanish lines in the code (tes('…'), tesk('…')) must
 // all have their Portuguese, or a Portuguese reader meets Spanish.
@@ -14,7 +15,7 @@ function files(dir: string): string[] {
 	return readdirSync(dir).flatMap((f) => {
 		const p = join(dir, f);
 		if (statSync(p).isDirectory()) return files(p);
-		return /\.(ts|svelte)$/.test(f) && !/\.test\.ts$/.test(f) && !p.endsWith(join('i18n', 'tes.ts')) && !p.endsWith(join('i18n', 'pt-es.ts')) ? [p] : [];
+		return /\.(ts|svelte)$/.test(f) && !/\.test\.ts$/.test(f) && !p.endsWith(join('i18n', 'tes.ts')) && !p.endsWith(join('i18n', 'pt-es.ts')) && !p.endsWith(join('i18n', 'ar-es.ts')) ? [p] : [];
 	});
 }
 
@@ -58,5 +59,26 @@ describe('the English course in Portuguese', () => {
 		expect(missing).toEqual([]);
 		const wrong = Object.entries(PT).filter(([en, pt]) => holes(en) !== holes(pt));
 		expect(wrong).toEqual([]);
+	});
+});
+
+describe('the English course in Arabic', () => {
+	it('has every tes() line in Arabic', () => {
+		const missing = [...used].filter(([k]) => !(k in AR_ES)).map(([k, f]) => `${f}: ${k}`);
+		expect(missing).toEqual([]);
+	});
+
+	it('keeps every placeholder', () => {
+		const wrong = Object.entries(AR_ES).filter(([es, ar]) => holes(es) !== holes(ar));
+		expect(wrong).toEqual([]);
+	});
+
+	it('carries no line the code no longer uses', () => {
+		expect(Object.keys(AR_ES).filter((k) => !used.has(k))).toEqual([]);
+	});
+
+	it('has the forum and sign-in texts in Arabic, key for key', () => {
+		expect([...forumArabicKeys()].sort()).toEqual([...new Set(forumSpanishKeys())].sort());
+		expect([...accountArabicKeys()].sort()).toEqual([...new Set(accountSpanishKeys())].sort());
 	});
 });

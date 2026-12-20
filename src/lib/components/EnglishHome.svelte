@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isolateLatin } from '$lib/i18n/bidi';
 	// The front page for a Spanish speaker learning English: the shared hero
 	// carousel (HeroCarousel, this course's slides), the four levels, three exercises to try. Shown on / once the
 	// English course is picked there, and always at /es/ingles and /pt/ingles (the
@@ -38,7 +39,13 @@
 		{ es: 'Maria e o irmão dela', opts: ['Maria and his brother', 'Maria and her brother'], ok: 1, why: 'O irmão é dela: her. His seria dele.' },
 		{ es: 'Atualmente moro em Recife.', opts: ['I currently live in Recife.', 'I actually live in Recife.'], ok: 0, why: 'Actually quer dizer “na verdade”. “Atualmente” é currently ou now.' }
 	];
-	const TRAPS = $derived(enLang() === 'pt' ? TRAPS_PT : TRAPS_ES);
+	const TRAPS_AR = [
+		{ es: 'أنا طالب.', opts: ['I student.', 'I am a student.'], ok: 1, why: 'العربية لا تحتاج هنا إلى فعل، أما الإنجليزية فتحتاج am، وتضع a قبل الاسم المفرد.' },
+		{ es: 'هي تعمل في فندق.', opts: ['She works in a hotel.', 'She work in a hotel.'], ok: 0, why: 'مع he وshe وit يأخذ الفعل ‎-s.' },
+		{ es: 'أين الهاتف؟ إنه على الطاولة.', opts: ['Where is the phone? He is on the table.', "Where is the phone? It's on the table."], ok: 1, why: 'للأشياء نقول it، لا he ولا she، مهما كان جنسها في العربية.' },
+		{ es: 'بيت كبير', opts: ['a house big', 'a big house'], ok: 1, why: 'في الإنجليزية تأتي الصفة قبل الاسم ولا تتغير: a big house، big houses.' }
+	].map((x) => ({ ...x, why: isolateLatin(x.why) }));
+	const TRAPS = $derived(enLang() === 'pt' ? TRAPS_PT : enLang() === 'ar' ? TRAPS_AR : TRAPS_ES);
 	let picked = $state<(number | undefined)[]>([]);
 	// A level card opens the card deck dealing that level (the same choice as
 	// the deck's own level picker), not the level's exercise list.

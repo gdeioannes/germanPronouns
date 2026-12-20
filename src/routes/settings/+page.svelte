@@ -518,7 +518,7 @@
 		<p class="lede">
 			{t('Clears every score, streak and medal in this browser. This cannot be undone.')}
 			{#if myCourses.loaded && myCourses.list.length > 1}
-				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : lang.pt ? learning(myCourses.active).namePt : learning(myCourses.active).name })}
+				{t('Only your {course} course is cleared. Your other course keeps everything.', { course: lang.es ? learning(myCourses.active).nameEs : lang.pt ? learning(myCourses.active).namePt : lang.ar ? learning(myCourses.active).nameAr : learning(myCourses.active).name })}
 			{/if}
 		</p>
 		{#if confirmingReset}

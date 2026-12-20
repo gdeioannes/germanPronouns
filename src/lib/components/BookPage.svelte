@@ -51,7 +51,7 @@
 	// The book's own wording, through the level's overlay in a second language.
 	// An English book is Spanish as written; in Portuguese it comes through the English course's overlay.
 	const bookCourse = $derived(en ? ENGLISH_COURSE : DEFAULT_COURSE);
-	const overlaid = $derived(!en || lang.pt);
+	const overlaid = $derived(!en || lang.pt || lang.ar);
 	const cover = $derived(overlaid ? inLangBookFront({ cover: data.cover }, level, bookCourse).cover : data.cover);
 	const chapters = $derived(overlaid ? data.chapters.map((c: (typeof data.chapters)[number]) => inLangChapter(c, level, bookCourse)) : data.chapters);
 	const badge = $derived(cover.badge ?? (en ? tes('para empezar desde cero') : t('for complete beginners')));
@@ -65,7 +65,9 @@
 
 	// An English book read in Portuguese: A1–A2 are printed in Portuguese, B1 is still the Spanish edition.
 	const ptBook = $derived(en && lang.pt && hasLocalPdf(book, 'pt'));
-	const edLang = $derived(en ? (ptBook ? 'pt' : 'es') : lang.current);
+	// In Arabic the same, once its edition is printed (the Spanish-keyed lines above read as Arabic through tes()).
+	const arBook = $derived(en && lang.ar && hasLocalPdf(book, 'ar'));
+	const edLang = $derived(en ? (ptBook ? 'pt' : arBook ? 'ar' : 'es') : lang.current);
 	const pdf = $derived(bookPdf(book, edLang));
 	const mb = $derived(bookMb(book, edLang));
 	// Of the PDF offered here: a second-language edition is still the first printing.

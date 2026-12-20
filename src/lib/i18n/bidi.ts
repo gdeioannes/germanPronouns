@@ -91,9 +91,19 @@ export function autoBidi(root: Element): () => void {
 // link are left alone, and so is anything without Arabic letters; {placeholders}
 // are never touched.
 
-const RUN = /[A-Za-zÀ-ÖØ-öø-ÿẞ](?:[A-Za-zÀ-ÖØ-öø-ÿẞ0-9 ,.'’\-/()…:;]*[A-Za-zÀ-ÖØ-öø-ÿẞ0-9?!…)])?[?!]?/g;
+const RUN = /[A-Za-zÀ-ÖØ-öø-ÿẞ](?:[A-Za-zÀ-ÖØ-öø-ÿẞ0-9 ,.'’\-/()…:;_]*[A-Za-zÀ-ÖØ-öø-ÿẞ0-9?!…)])?[?!]?/g;
 const FSI = '⁨';
 const PDI = '⁩';
+
+/**
+ * A line that opens in Latin letters, with Arabic only as a short note
+ * ("He may be tired. / maybe (A2: ربما)"): it reads left to right, so the
+ * element showing it takes dir="ltr" on an Arabic page.
+ */
+export function latinFirst(s: string): boolean {
+	const first = s.replace(/[⁦-⁩]/g, '').match(/\p{L}/u)?.[0];
+	return !!first && !ARABIC.test(first);
+}
 
 /** An Arabic string with each German (Latin) run isolated; other strings unchanged. */
 export function isolateLatin(s: string): string {

@@ -22,10 +22,10 @@ export type PrefixLang = (typeof PREFIX_LANGS)[number];
  */
 export const GERMAN_LANGS = ['tr', 'ar', 'uk', 'fr', 'es'] as const satisfies readonly PrefixLang[];
 /** The English course's languages: Spanish (its source) first, then its overlays (content.svelte.ts). */
-export const ENGLISH_LANGS = ['es', 'pt'] as const satisfies readonly PrefixLang[];
+export const ENGLISH_LANGS = ['es', 'pt', 'ar'] as const satisfies readonly PrefixLang[];
 export type EnglishLang = (typeof ENGLISH_LANGS)[number];
 /** English-course languages whose pages search engines are told about (the rest are noindex until translated). */
-export const ENGLISH_INDEXED: readonly EnglishLang[] = ['es', 'pt'];
+export const ENGLISH_INDEXED: readonly EnglishLang[] = ['es', 'pt', 'ar'];
 
 export const isEnglishLang = (l: unknown): l is EnglishLang => (ENGLISH_LANGS as readonly unknown[]).includes(l);
 

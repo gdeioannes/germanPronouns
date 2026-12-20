@@ -1,5 +1,5 @@
-// Signing in, in Spanish or Portuguese, for the learners of the English course: that
-// course is read in those two only, and its forum room needs an account to
+// Signing in, in Spanish, Portuguese or Arabic, for the learners of the English course: that
+// course is read in those three only, and its forum room needs an account to
 // post. Everywhere else signing in stays English (and hidden in the other
 // second languages, whose flow has not been translated).
 //
@@ -7,6 +7,11 @@
 // table lacks goes to the interface translation.
 import { fill, t as realT, type Vars } from '$lib/i18n/t';
 import { lang } from '$lib/i18n/lang.svelte';
+import { AR_ACCOUNT } from '$lib/i18n/ar-english';
+import { isolateLatin } from '$lib/i18n/bidi';
+
+// Arabic: each English run isolated once, as t() does.
+const AR = Object.fromEntries(Object.entries(AR_ACCOUNT).map(([k, v]) => [k, isolateLatin(v)]));
 
 const ES: Record<string, string> = {
 	// The card (AccountCard).
@@ -158,12 +163,15 @@ export type AccountT = (en: string, vars?: Vars) => string;
 /** The account texts' t(): English as written, or Spanish (Portuguese for a Portuguese reader) for a learner of the English course. */
 export function accountT(spanish: boolean): AccountT {
 	if (!spanish) return fill;
-	const table = lang.pt ? PT : ES;
+	const table = lang.pt ? PT : lang.ar ? AR : ES;
 	return (en, vars) => (en in table ? fill(table[en], vars) : realT(en, vars));
 }
 
 /** Every English string the Portuguese table carries. */
 export const accountPortugueseKeys = (): string[] => Object.keys(PT);
+
+/** Every English string the Arabic table carries. */
+export const accountArabicKeys = (): string[] => Object.keys(AR_ACCOUNT);
 
 /** Every English string the Spanish table carries (the test checks the components against it). */
 export const accountSpanishKeys = (): string[] => Object.keys(ES);

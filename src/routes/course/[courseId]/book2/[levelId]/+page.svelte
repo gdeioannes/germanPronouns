@@ -27,7 +27,7 @@
 	const W = $derived(bookWording(data.book.courseId));
 	// The English course's book is written in Spanish: only its Portuguese reader gets an overlay.
 	const book = $derived(
-		lang.limited && (W.reader === 'en' || W.reader === 'pt')
+		lang.limited && (W.reader === 'en' || W.reader === 'pt' || W.reader === 'ar')
 			? {
 					...inLangBookFront(data.book, data.book.level, data.book.courseId),
 					chapters: data.book.chapters.map((c) => inLangChapter(c, data.book.level, data.book.courseId))

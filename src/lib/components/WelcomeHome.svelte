@@ -36,9 +36,9 @@
 			speak: 'I speak',
 			learn: 'I want to learn',
 			explained: 'Explained in English',
-			onlySpanish: 'Explained in Spanish and Portuguese only, for now',
+			onlySpanish: 'Explained in Spanish, Portuguese and Arabic only, for now',
 			deLine: 'For the café, the flat, the doctor and the neighbours.',
-			enLine: 'For Spanish and Portuguese speakers: built around the mistakes they typically make.',
+			enLine: 'For Spanish, Portuguese and Arabic speakers: built around the mistakes they typically make.',
 			enStart: 'Start English',
 			openSpanish: 'Open it in Spanish',
 			title: 'Pick your course.',
@@ -56,7 +56,7 @@
 			show: 'Show me',
 			inGerman: 'German',
 			inEnglish: 'English',
-			englishIn: 'The English course is explained in Spanish and Portuguese; these are in Spanish.',
+			englishIn: 'The English course is explained in Spanish, Portuguese and Arabic; these are in Spanish.',
 			try: 'Try it in German',
 			deStart: 'Start German'
 		},
@@ -120,9 +120,9 @@
 			speak: 'Je parle',
 			learn: 'Je veux apprendre',
 			explained: 'Expliqué en français',
-			onlySpanish: 'Pour l’instant, expliqué uniquement en espagnol et en portugais',
+			onlySpanish: 'Pour l’instant, expliqué uniquement en espagnol, en portugais et en arabe',
 			deLine: 'Pour le café, l’appartement, le médecin et les voisins.',
-			enLine: 'Pour les hispanophones et les lusophones : conçu à partir de leurs erreurs typiques.',
+			enLine: 'Pour les hispanophones, les lusophones et les arabophones : conçu à partir de leurs erreurs typiques.',
 			enStart: 'Commencer l’anglais',
 			openSpanish: 'L’ouvrir en espagnol',
 			title: 'Choisissez votre cours.',
@@ -140,7 +140,7 @@
 			show: 'Montrez-moi',
 			inGerman: 'Allemand',
 			inEnglish: 'Anglais',
-			englishIn: 'Le cours d’anglais est expliqué en espagnol et en portugais ; ces exemples sont en espagnol.',
+			englishIn: 'Le cours d’anglais est expliqué en espagnol, en portugais et en arabe ; ces exemples sont en espagnol.',
 			try: 'Essayer en allemand',
 			deStart: 'Commencer l’allemand'
 		},
@@ -148,9 +148,9 @@
 			speak: 'Konuştuğum dil',
 			learn: 'Öğrenmek istediğim dil',
 			explained: 'Türkçe anlatım',
-			onlySpanish: 'Şimdilik yalnızca İspanyolca ve Portekizce anlatım',
+			onlySpanish: 'Şimdilik yalnızca İspanyolca, Portekizce ve Arapça anlatım',
 			deLine: 'Kafe, ev, doktor ve komşular için.',
-			enLine: 'İspanyolca ve Portekizce konuşanlar için: onların tipik hatalarından yola çıkar.',
+			enLine: 'İspanyolca, Portekizce ve Arapça konuşanlar için: onların tipik hatalarından yola çıkar.',
 			enStart: 'İngilizceye başla',
 			openSpanish: 'İspanyolca aç',
 			title: 'Kursunu seç.',
@@ -168,7 +168,7 @@
 			show: 'Göster',
 			inGerman: 'Almanca',
 			inEnglish: 'İngilizce',
-			englishIn: 'İngilizce kursu İspanyolca ve Portekizce anlatılıyor; bu örnekler İspanyolca.',
+			englishIn: 'İngilizce kursu İspanyolca, Portekizce ve Arapça anlatılıyor; bu örnekler İspanyolca.',
 			try: 'Almanca dene',
 			deStart: 'Almancaya başla'
 		},
@@ -176,9 +176,9 @@
 			speak: 'Я розмовляю',
 			learn: 'Хочу вивчати',
 			explained: 'Пояснення українською',
-			onlySpanish: 'Поки що пояснення лише іспанською та португальською',
+			onlySpanish: 'Поки що пояснення лише іспанською, португальською та арабською',
 			deLine: 'Для кав’ярні, квартири, лікаря й сусідів.',
-			enLine: 'Для тих, хто говорить іспанською чи португальською: курс побудований на їхніх типових помилках.',
+			enLine: 'Для тих, хто говорить іспанською, португальською чи арабською: курс побудований на їхніх типових помилках.',
 			enStart: 'Почати англійську',
 			openSpanish: 'Відкрити іспанською',
 			title: 'Обери свій курс.',
@@ -196,7 +196,7 @@
 			show: 'Покажи',
 			inGerman: 'Німецька',
 			inEnglish: 'Англійська',
-			englishIn: 'Курс англійської пояснюється іспанською та португальською; ці приклади іспанською.',
+			englishIn: 'Курс англійської пояснюється іспанською, португальською та арабською; ці приклади іспанською.',
 			try: 'Спробувати німецькою',
 			deStart: 'Почати німецьку'
 		},
@@ -204,9 +204,9 @@
 			speak: 'أتحدث',
 			learn: 'أريد أن أتعلم',
 			explained: 'الشرح بالعربية',
-			onlySpanish: 'الشرح بالإسبانية والبرتغالية فقط حاليًا',
+			onlySpanish: 'الشرح بالإسبانية والبرتغالية والعربية فقط حاليًا',
 			deLine: 'للمقهى والشقة والطبيب والجيران.',
-			enLine: 'للناطقين بالإسبانية والبرتغالية: مبنية على أخطائهم الشائعة.',
+			enLine: 'مبنية على الأخطاء الشائعة لدى الناطقين بالعربية. بصوت مسموع وعلى مهلك.',
 			enStart: 'ابدأ الإنجليزية',
 			openSpanish: 'افتحها بالإسبانية',
 			title: 'اختر دورتك.',
@@ -224,7 +224,7 @@
 			show: 'أرني',
 			inGerman: 'الألمانية',
 			inEnglish: 'الإنجليزية',
-			englishIn: 'دورة الإنجليزية مشروحة بالإسبانية والبرتغالية؛ هذه الأمثلة بالإسبانية.',
+			englishIn: '',
 			try: 'جرّبها بالألمانية',
 			deStart: 'ابدأ الألمانية'
 		}
@@ -253,6 +253,18 @@
 				books: ['Um livro para cada nível', 'Faça uma página a lápis, escaneie o código e o app corrige. PDF grátis.'],
 				voice: ['Sons que o português não tem', 'Ouça cada frase, fale você e veja quais palavras saíram certas.'],
 				blocks: ['Numbers 0–20', 'Conte, e nunca mais confunda fourteen com forty.']
+			}
+		},
+		ar: {
+			name: 'الإنجليزية',
+			try: 'جرّبها بالإنجليزية',
+			tiles: {
+				deck: ['اسحب البطاقات', 'بطاقة واحدة في كل مرة: درس قصير وتمرين من خمس دقائق.'],
+				hunt: ['ابحث في الصورة', 'جد الأشياء في الغرفة واختر: a أم an أم some؟'],
+				story: ['A town called Boring', 'اقرأ عن بلدة في ولاية أوريغون اسمها «مملّة»، وعن بلدتين توأمين لها.'],
+				books: ['كتاب لكل مستوى', 'حلّ صفحة بالقلم، وامسح رمزها، فيصحّحها التطبيق. ملفات PDF مجانية.'],
+				voice: ['أصوات ليست في العربية', 'استمع إلى كل جملة، وقلها بنفسك، وانظر أي الكلمات نطقتها جيدًا.'],
+				blocks: ['Numbers 0–20', 'عُدّ، ولا تخلط بعد اليوم بين fourteen وforty.']
 			}
 		}
 	} satisfies Record<EnglishLang, { name: string; try: string; tiles: Record<string, [string, string]> }>;

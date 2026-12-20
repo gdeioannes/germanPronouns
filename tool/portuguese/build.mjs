@@ -6,7 +6,7 @@
 //   node tool/portuguese/build.mjs [a1_1 ...]          build
 //   node tool/portuguese/build.mjs a1_1 --check        validate and report only
 import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
-import { COURSE, DIR, LANG, LEVELS, SOURCE, plainArgs, readJson } from './lib.mjs';
+import { COURSE, DIR, LANG, LEVELS, SOURCE, plainArgs, readJson, spanish } from './lib.mjs';
 // Spanish left in a Portuguese line (a sign of an untranslated string): words Portuguese never has.
 const SPANISH_ONLY = /(?<!\p{L})(el|los|las|del|y|una|unos|pero|muy|también|hay|qué|cómo|dónde|cuál|usted|ustedes|vosotros|tú|puedes|tienes|eres|hasta|ahora|cuando|siempre|aquí|allí|bien)(?!\p{L})|[ñ¿¡]/giu;
 const spanishWords = (s) => (s.match(SPANISH_ONLY) ?? []).length;
@@ -56,6 +56,8 @@ for (const level of levels.length ? levels : LEVELS) {
 				// Stars mark emphasis in pairs; a lone footnote star ("A2*") is fine when the English has one too.
 				if ((text.match(/\*/g) ?? []).length % 2 !== (source.match(/\*/g) ?? []).length % 2) errors.push(`${id} ${path}: unbalanced *`);
 				if (text !== source && spanishWords(text) >= 2) flags.push(`${id} ${path}: looks Spanish: ${text.slice(0, 70)}`);
+				// Arabic: a line whose Spanish had words to translate must have Arabic letters.
+				if (LANG === 'ar' && spanish(source) && !/\p{Script=Arabic}/u.test(text)) flags.push(`${id} ${path}: no Arabic: ${text.slice(0, 70)}`);
 				if (text === source) continue; // German, or a name: nothing to overlay
 				const name = f.slice(0, -5);
 				const bucket =
@@ -87,8 +89,12 @@ for (const level of levels.length ? levels : LEVELS) {
 	const pct = coverage.total ? Math.round((coverage.have / coverage.total) * 100) : 0;
 	console.log(`${LANG} ${level}: ${coverage.have}/${coverage.total} strings (${pct}%), ${Object.keys(overlay).length} text entries (${variants} with variants), ${errors.length} errors, ${flags.length} flags`);
 	for (const e of errors) console.log('  ERROR', e);
-	for (const f of flags.slice(0, 40)) console.log('  flag ', f);
-	if (flags.length > 40) console.log(`  … ${flags.length - 40} more flags`);
+	// --kind=app|book shows only that part's flags; --flags=N how many (default 40).
+	const kind = args.find((a) => a.startsWith('--kind='))?.slice(7);
+	const limit = Number(args.find((a) => a.startsWith('--flags='))?.slice(8) ?? 40);
+	const shown = kind ? flags.filter((f) => f.startsWith(`${kind}/`)) : flags;
+	for (const f of shown.slice(0, limit)) console.log('  flag ', f);
+	if (shown.length > limit) console.log(`  … ${shown.length - limit} more flags`);
 	if (errors.length) {
 		failed = true;
 		continue;

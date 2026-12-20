@@ -9,6 +9,11 @@
 // courses were recorded) is the German room's.
 import { fill, t as realT, type Vars } from '$lib/i18n/t';
 import { lang } from '$lib/i18n/lang.svelte';
+import { AR_FORUM } from '$lib/i18n/ar-english';
+import { isolateLatin } from '$lib/i18n/bidi';
+
+// Arabic: each English run isolated once, as t() does.
+const AR = Object.fromEntries(Object.entries(AR_FORUM).map(([k, v]) => [k, isolateLatin(v)]));
 import { ENGLISH_COURSE } from '$lib/i18n/paths';
 import type { ForumThread } from '$lib/domain/forum';
 
@@ -258,13 +263,14 @@ export type ForumT = (en: string, vars?: Vars) => string;
  */
 export function forumT(english: boolean): ForumT {
 	if (!english) return fill;
-	const table = lang.pt ? PT : ES;
+	const table = lang.pt ? PT : lang.ar ? AR : ES;
 	return (en, vars) => (en in table ? fill(table[en], vars) : realT(en, vars));
 }
 
 /** "3 replies" / "3 respuestas" / "3 respostas". */
 export function repliesLabel(n: number, english: boolean): string {
 	if (english && lang.pt) return `${n} resposta${n === 1 ? '' : 's'}`;
+	if (english && lang.ar) return n === 1 ? 'رد واحد' : n === 2 ? 'ردّان' : n <= 10 ? `${n} ردود` : `${n} ردًا`;
 	if (english) return `${n} respuesta${n === 1 ? '' : 's'}`;
 	return `${n} repl${n === 1 ? 'y' : 'ies'}`;
 }
@@ -272,6 +278,7 @@ export function repliesLabel(n: number, english: boolean): string {
 /** "2 more topics in other languages." */
 export function moreLangsLabel(n: number, english: boolean): string {
 	if (english && lang.pt) return `Mais ${n} tópico${n === 1 ? '' : 's'} em outros idiomas.`;
+	if (english && lang.ar) return n === 1 ? 'موضوع آخر بلغات أخرى.' : `${n} مواضيع أخرى بلغات أخرى.`;
 	if (english) return `${n} tema${n === 1 ? '' : 's'} más en otros idiomas.`;
 	return `${n} more topic${n === 1 ? '' : 's'} in other languages.`;
 }
@@ -280,6 +287,7 @@ export function moreLangsLabel(n: number, english: boolean): string {
 export function agoEs(at: number | null | undefined, now = Date.now()): string {
 	if (!at) return '';
 	if (lang.pt) return agoPt(at, now);
+	if (lang.ar) return agoAr(at, now);
 	const s = Math.max(0, Math.round((now - at) / 1000));
 	if (s < 45) return 'ahora mismo';
 	const m = Math.round(s / 60);
@@ -304,8 +312,26 @@ function agoPt(at: number, now: number): string {
 	return new Date(at).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric' });
 }
 
+/** The same in Arabic: "الآن", "منذ 5 دقائق", "منذ 3 أيام", then a date (Arabic counts: 1, 2, 3–10, 11+). */
+function agoAr(at: number, now: number): string {
+	const count = (n: number, one: string, two: string, few: string, many: string) =>
+		n === 1 ? `منذ ${one}` : n === 2 ? `منذ ${two}` : n <= 10 ? `منذ ${n} ${few}` : `منذ ${n} ${many}`;
+	const s = Math.max(0, Math.round((now - at) / 1000));
+	if (s < 45) return 'الآن';
+	const m = Math.round(s / 60);
+	if (m < 60) return count(m, 'دقيقة', 'دقيقتين', 'دقائق', 'دقيقة');
+	const h = Math.round(m / 60);
+	if (h < 24) return count(h, 'ساعة', 'ساعتين', 'ساعات', 'ساعة');
+	const d = Math.round(h / 24);
+	if (d < 14) return count(d, 'يوم', 'يومين', 'أيام', 'يومًا');
+	return new Date(at).toLocaleDateString('ar-u-nu-latn', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+
 /** Every English string the Spanish table carries (the test checks the pages against it). */
 export const forumSpanishKeys = (): string[] => Object.keys(ES);
 
 /** Every English string the Portuguese table carries. */
 export const forumPortugueseKeys = (): string[] => Object.keys(PT);
+
+/** Every English string the Arabic table carries. */
+export const forumArabicKeys = (): string[] => Object.keys(AR_FORUM);

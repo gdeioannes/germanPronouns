@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { isolateLatin } from '$lib/i18n/bidi';
 	import { tk } from '$lib/i18n/t';
 	import { BOOK_CTX, bookWording, readerT } from '$lib/domain/bookWording';
 	import { hidesEnglish } from '$lib/domain/germanFirst';
@@ -173,7 +174,7 @@
 	);
 	/** The cover's "free to share" link: the shelf in this edition's language, tagged as arriving from a PDF. */
 	// Another course's books have a shelf of their own (the English ones: /es/ingles/libros, or /pt/… for the Portuguese edition).
-	const ownShelf = $derived(W.lang === 'de' ? '' : W.reader === 'pt' ? '/pt/ingles/libros' : '/es/ingles/libros');
+	const ownShelf = $derived(W.lang === 'de' ? '' : W.reader === 'pt' || W.reader === 'ar' ? `/${W.reader}/ingles/libros` : '/es/ingles/libros');
 	const passOnUrl = $derived(
 		ownShelf
 			? `${SITE_URL}${ownShelf}?ref=share-pdf-en-${book.level.toLowerCase().replace('.', '-')}`
@@ -1045,7 +1046,7 @@
 			<section class="page {side(p + 6 + R + pi)} practise" class:coded={pages[c.id]?.[`uebungen-${part}`]} data-accent={c.accent} data-at="{c.id}/uebungen-{pi + 1}">
 				{@render pageCode(c, `uebungen-${part}`, W.L.codeCheck)}
 				<header class="head small">
-					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von ${pracPages.length}` : c.long && W.long ? W.long.practise.replace('{pi}', String(pi + 1)).replace('{n}', String(pracPages.length)) : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
+					<p class="eyebrow">{c.german ? `Übungen · ${pi + 1} von ${pracPages.length}` : c.long && W.long ? (W.reader === 'ar' ? isolateLatin : (x: string) => x)(W.long.practise.replace('{pi}', String(pi + 1)).replace('{n}', String(pracPages.length))) : t('Übungen · practise {pi} of 2', { pi: pi + 1 })}{@render day(4)}</p>
 					<h2 lang={W.lang}>{c.title}</h2>
 				</header>
 				<div class="flow">
@@ -2263,6 +2264,10 @@
 	.news-pass svg { width: 3.4mm; height: 3.4mm; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 	.news-pass u { font-weight: 800; text-decoration: none; white-space: nowrap; }
 	:global([dir='rtl']) .news-pass svg { transform: scaleX(-1); }
+	/* On an Arabic page a line that is only English (or German), "Whose is it?",
+	   takes its own direction, so its "?" stays at its end. Arabic lines keep
+	   theirs: their Latin runs are isolated, and the first strong letter is Arabic. */
+	:global([dir='rtl'] .book2 :is(p, h1, h2, h3, h4, li, td, th, figcaption, dt, dd)) { unicode-bidi: plaintext; }
 
 	/* The newsletter's own page, the last before the back cover: the whole
 	   sheet in the band's terracotta, the four figures, one big code. */

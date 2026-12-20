@@ -47,21 +47,27 @@ export type ChangelogEntry = {
    * off their page (they joined after the Spanish-only history).
    */
   pt?: { title: string; items: string[]; link?: { href: string; label: string }; banner?: { title: string; text: string } };
+  /** The same in Arabic, for the English course's page as Arabic readers see it (they joined in December 2026). */
+  ar?: { title: string; items: string[]; link?: { href: string; label: string }; banner?: { title: string; text: string } };
 };
+
+/** The languages the English course's page is read in (i18n/paths ENGLISH_LANGS). */
+type EnglishReader = 'es' | 'pt' | 'ar';
 
 /** What the German course's page shows: everything but the English course's own releases. */
 export const germanChangelog = (): ChangelogEntry[] => changelog.filter((e) => e.course !== ENGLISH);
 
 /**
  * What the English course's page shows, in Spanish: its own releases, and
- * the whole site's that carry a Spanish text. In Portuguese: every entry
- * that carries a Portuguese text.
+ * the whole site's that carry a Spanish text. In Portuguese or Arabic: every
+ * entry that carries a text in that language.
  */
-export function englishChangelog(l: 'es' | 'pt' = 'es'): ChangelogEntry[] {
+export function englishChangelog(l: EnglishReader = 'es'): ChangelogEntry[] {
   const out: ChangelogEntry[] = [];
   for (const e of changelog) {
-    if (l === 'pt') {
-      if ((e.course === ENGLISH || e.course === 'all') && e.pt) out.push({ ...e, ...e.pt, banner: e.pt.banner });
+    if (l !== 'es') {
+      const own = e[l];
+      if ((e.course === ENGLISH || e.course === 'all') && own) out.push({ ...e, ...own, banner: own.banner });
     } else if (e.course === ENGLISH) out.push(e);
     else if (e.course === 'all' && e.es) out.push({ ...e, title: e.es.title, items: e.es.items, link: e.es.link, banner: undefined });
   }
@@ -69,7 +75,7 @@ export function englishChangelog(l: 'es' | 'pt' = 'es'): ChangelogEntry[] {
 }
 
 /** The English course's newest release with a banner line: the notice at the top of its pages. */
-export const englishBannerRelease = (l: 'es' | 'pt' = 'es'): ChangelogEntry | undefined => englishChangelog(l).find((e) => e.banner);
+export const englishBannerRelease = (l: EnglishReader = 'es'): ChangelogEntry | undefined => englishChangelog(l).find((e) => e.banner);
 
 /** The newest release that brought its own banner line, if any. */
 export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog().find((e) => e.banner);
@@ -106,6 +112,16 @@ export const changelog: ChangelogEntry[] = [
         "Como foi feito: com IA (Claude Fable 5.2).",
       ],
     },
+    ar: {
+      title: "اطبع الفصل الذي تحتاجه فقط",
+      items: [
+        "زر الطباعة في الكتاب يسألك الآن ماذا تريد على الورق: الفصل الذي تنظر إليه، أو بعض الفصول التي تختارها، أو الكتاب كله. الفصل الواحد نحو اثنتي عشرة صفحة بدلًا من أكثر من مئة بكثير، فلم يعد درس هذا الأسبوع يكلّفك خرطوشة حبر كاملة.",
+        "تخرج الصفحات تمامًا كما هي في الكتاب، بأرقام الصفحات نفسها ورموز الصفحات نفسها، فتبقى الإجابات في آخر الكتاب والتطبيق متطابقة معها. ضع علامة على «أضف الإجابات» فتُطبع صفحة الإجابات الصحيحة مع الفصل.",
+        "هل تطبع على وجهَي الورقة؟ علامة واحدة تضع صفحة فارغة في البداية، فتبقى الصورة الكبيرة وكلماتها متقابلتين عندما تثبّت الأوراق بالدبّاسة.",
+        "على الحاسوب، في صفحة كل فصل في التطبيق زر جديد، «اطبع هذا الفصل»، يأخذك إلى هناك مباشرة.",
+        "كيف صُنعت: بمساعدة الذكاء الاصطناعي (Claude Fable 5.2).",
+      ],
+    },
   },
   {
     date: "2026-12-20",
@@ -129,6 +145,49 @@ export const changelog: ChangelogEntry[] = [
         "Os livros B2.1 e B2.2 saem em 2.ª edição com essas correções, e agora todas as palavras e frases deles têm áudio.",
         "Como foi feito: com IA (Claude Fable 5.2).",
       ],
+    },
+  },
+  {
+    date: "2026-12-20",
+    course: "en_cert_a1",
+    title: "El curso de inglés, ahora en árabe",
+    highlight: true,
+    items: [
+      "Desde hoy, el curso entero también se explica en árabe, en languagequiz.org/ar/ingles: los 346 ejercicios de A1.1 a B2.2, cada lección y los ocho libros en PDF, gratis.",
+      "No es el curso en español traducido: está pensado para quien habla árabe. Donde el español compara con el español, el árabe compara con el árabe: el verbo to be que la frase árabe no necesita, a y an, it para las cosas, el adjetivo delante del sustantivo.",
+      "La lección de los falsos amigos se escribió de nuevo: ya no trata de palabras que se parecen al español, sino de las trampas de quien habla árabe, como مكتبة, que en árabe es a la vez library y bookstore.",
+      "Cada frase se comparó con el inglés original, unas 16.000, para que «she» no se convierta en «él» ni un pasado en presente.",
+      "El árabe se lee de derecha a izquierda y el inglés al revés: en los libros y en la aplicación, las frases en inglés guardan ahora su orden y su puntuación.",
+      "El árabe se leyó tres veces. La tercera lectura, nivel por nivel, corrigió unas 900 líneas más: personas cambiadas (she convertido en «tú»), glosas equivocadas y afirmaciones falsas sobre el árabe.",
+      "Al leerlo aparecieron errores del curso original, ya corregidos en español, portugués y árabe: en A1.1, dos frases de los posesivos pedían la respuesta equivocada (ahora «Tom has a sister. ____ sister is Eva.»); dos explicaciones nombraban otra palabra; una regla de as if llevaba un ejemplo que no la seguía. Los libros A2.1 y B2.1 salen en nueva edición con dos correcciones pequeñas.",
+      "Cómo se hizo: con IA (Claude Opus 5.5).",
+    ],
+    pt: {
+      title: "O curso de inglês, agora em árabe",
+      items: [
+        "A partir de hoje, o curso inteiro também é explicado em árabe, em languagequiz.org/ar/ingles: os 346 exercícios do A1.1 ao B2.2, cada lição e os oito livros em PDF, de graça.",
+        "Não é o curso em espanhol traduzido: ele foi pensado para quem fala árabe. Onde o espanhol compara com o espanhol, o árabe compara com o árabe: o verbo to be de que a frase árabe não precisa, a e an, it para as coisas, o adjetivo antes do substantivo.",
+        "A lição dos falsos amigos foi escrita de novo: não trata mais de palavras parecidas com o espanhol, e sim das armadilhas de quem fala árabe, como مكتبة, que em árabe é ao mesmo tempo library e bookstore.",
+        "Cada frase foi comparada com o inglês original, cerca de 16.000, para que «she» não vire «ele» nem um passado vire presente.",
+        "O árabe se lê da direita para a esquerda e o inglês ao contrário: nos livros e no aplicativo, as frases em inglês agora mantêm a ordem e a pontuação.",
+        "O árabe foi lido três vezes. A terceira leitura, nível por nível, corrigiu cerca de 900 linhas a mais: pessoas trocadas (she virando «você»), traduções de palavras erradas e afirmações falsas sobre o árabe.",
+        "Nessa leitura apareceram erros do curso original, já corrigidos em espanhol, português e árabe: no A1.1, duas frases dos possessivos pediam a resposta errada (agora «Tom has a sister. ____ sister is Eva.»); duas explicações citavam outra palavra; uma regra de as if trazia um exemplo que não a seguia. Os livros A2.1 e B2.1 saem em nova edição com duas correções pequenas.",
+        "Como foi feito: com IA (Claude Opus 5.5).",
+      ],
+    },
+    ar: {
+      title: "الإنجليزية الآن بشرح عربي، من A1 إلى B2",
+      items: [
+        "من اليوم، الدورة كلها مشروحة بالعربية: 346 تمرينًا من A1.1 إلى B2.2، وكل درس، والكتب الثمانية بصيغة PDF، مجانًا وبلا حساب.",
+        "لم ننقل الشرح من الإسبانية كما هو، بل كتبناه للناطق بالعربية: الفعل to be الذي لا تحتاجه الجملة العربية، وa وan، وit للأشياء، والصفة التي تأتي قبل الاسم.",
+        "درس الكلمات المتشابهة كُتب من جديد حول الكلمات التي تُربك الناطق بالعربية، مثل «مكتبة» التي تعني library وbookstore معًا.",
+        "قارنّا كل جملة بأصلها الإنجليزي، نحو 16,000 جملة، حتى لا تصير she «هو» ولا يتحوّل الماضي إلى حاضر. وقُرئ الشرح العربي ثلاث مرات، وصحّحت القراءة الثالثة نحو 900 سطر.",
+        "العربية تُكتب من اليمين والإنجليزية من اليسار: في الكتب وفي التطبيق تحافظ الجمل الإنجليزية الآن على ترتيبها وعلامات ترقيمها.",
+        "كل جملة إنجليزية مسموعة بصوت طبيعي.",
+        "كيف صُنعت: بمساعدة الذكاء الاصطناعي (Claude Opus 5.5).",
+      ],
+      link: { href: "/ar/ingles/libros", label: "الكتب الثمانية" },
+      banner: { title: "جديد: الدورة بالعربية", text: "دورة الإنجليزية كلها، من A1 إلى B2، والكتب الثمانية، صارت مشروحة بالعربية." },
     },
   },
   {

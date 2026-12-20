@@ -7,6 +7,6 @@ import { bookWording } from '$lib/domain/bookWording';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = async ({ data, params }) => {
-	if (browser && lang.limited && ['en', 'pt'].includes(bookWording(params.courseId).reader)) await loadOverlay(params.levelId, params.courseId);
+	if (browser && lang.limited && ['en', 'pt', 'ar'].includes(bookWording(params.courseId).reader)) await loadOverlay(params.levelId, params.courseId);
 	return data;
 };

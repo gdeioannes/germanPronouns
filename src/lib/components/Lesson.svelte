@@ -25,6 +25,9 @@
 	import { tts } from '$lib/services/speech';
 	import { announce } from '$lib/a11y.svelte';
 	import { tick } from 'svelte';
+	import { latinFirst, stripBidi } from '$lib/i18n/bidi';
+	/** A recall line that opens in English runs left to right as plain text: its isolate marks would scatter the Arabic note's brackets. */
+	const ltrLine = (s: string) => (latinFirst(s) ? stripBidi(s) : s);
 
 	let {
 		steps,
@@ -177,8 +180,8 @@
 
 					{#if s.recall}
 						<dl class="recall">
-							<div><dt>{t('You already know')}</dt><dd>{@render prose(s.recall.known)}</dd></div>
-							<div><dt>{t('New today')}</dt><dd>{@render prose(s.recall.today)}</dd></div>
+							<div><dt>{t('You already know')}</dt><dd dir={latinFirst(s.recall.known) ? 'ltr' : undefined}>{@render prose(ltrLine(s.recall.known))}</dd></div>
+							<div><dt>{t('New today')}</dt><dd dir={latinFirst(s.recall.today) ? 'ltr' : undefined}>{@render prose(ltrLine(s.recall.today))}</dd></div>
 						</dl>
 					{/if}
 

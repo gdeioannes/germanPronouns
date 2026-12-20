@@ -5,11 +5,13 @@
 //   tool/portuguese/es/<level>/app/<quiz id>.json      { path: Spanish }
 //   tool/portuguese/es/<level>/book/<chapter id>.json  { path: Spanish }
 //   tool/portuguese/pt/<level>/...                     the translator's Portuguese
+//   tool/portuguese/ar/<level>/...                     Arabic (every tool takes --lang=ar)
 import { readFileSync } from 'node:fs';
 import { completeBookBlocks, completeChoices, completeTables, leaves } from '../turkish/lib.mjs';
 
 export const COURSE = 'en_cert_a1';
-export const LANG = 'pt';
+/** The language replacing the Spanish: Portuguese, or another with `--lang=ar`. */
+export const LANG = process.argv.find((a) => a.startsWith('--lang='))?.slice(7) ?? 'pt';
 export const SOURCE = 'es';
 export const DIR = 'tool/portuguese';
 export const LEVELS = ['a1_1', 'a1_2', 'a2_1', 'a2_2', 'b1_1', 'b1_2', 'b2_1', 'b2_2'];

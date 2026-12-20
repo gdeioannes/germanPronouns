@@ -99,11 +99,11 @@
 	<a class="back-link" href={returnTo.path}><Icon name="arrowLeft" size="1em" /> {returnLabel(returnTo.path)}</a>
 
 	<header>
-		<h1>{en ? tes('Libros de inglés gratis, A1 y A2') : t('Free German books, A1 to C2')}</h1>
+		<h1>{en ? tes('Libros de inglés gratis, A1 a B2') : t('Free German books, A1 to C2')}</h1>
 		<p class="lede">
 			{#if lang.limited || en}
 				{en
-					? tes('Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas cada uno.', { n: shelf[0]?.pages ?? BOOK_PAGES })
+					? tes('Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas o más cada uno.', { n: shelf[0]?.pages ?? BOOK_PAGES })
 					: t('One book per level, twelve in all: A1.1 to A2.2 in your language, then in German, the way the course goes on. Each has twelve chapters, each chapter a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. The audio is a QR code away. All free, {pages} pages each.', { pages: BOOK_PAGES })}
 			{:else}
 			One book per level, twelve in all. Each has twelve chapters, each chapter a real place in

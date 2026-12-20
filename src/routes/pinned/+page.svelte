@@ -37,7 +37,7 @@
 
 	/** The other courses that hold pins, so the learner knows where they went. */
 	/** A course's language, named in the reader's. */
-	const named = (id: string) => (lang.es ? learning(id).nameEs : lang.pt ? learning(id).namePt : learning(id).name);
+	const named = (id: string) => (lang.es ? learning(id).nameEs : lang.pt ? learning(id).namePt : lang.ar ? learning(id).nameAr : learning(id).name);
 	const others = $derived(Object.entries(pins.elsewhere).map(([id, n]) => ({ id, n, name: named(id) })));
 
 	async function switchTo(id: string) {

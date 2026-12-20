@@ -162,8 +162,8 @@ export const PT_ES: Record<string, string> = {
 		"Inglês A1–B2: {n} exercícios grátis com áudio | Language Quiz",
 	"inglés de Estados Unidos":
 		"inglês dos Estados Unidos",
-	"Inglés gratis para hispanohablantes, niveles A1, A2 y B1: {n} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro.":
-		"Inglês grátis para brasileiros, níveis A1, A2 e B1: {n} lições e exercícios curtos com áudio, explicados em português. Gramática, leitura, compreensão auditiva e conversação. Sem cadastro.",
+	"Inglés gratis para hispanohablantes, de A1 a B2: {n} lecciones y ejercicios cortos con audio, explicados en español. Gramática, lectura, escucha y conversación. Sin registro.":
+		"Inglês grátis para brasileiros, de A1 a B2: {n} lições e exercícios curtos com áudio, explicados em português. Gramática, leitura, compreensão auditiva e conversação. Sem cadastro.",
 	"Inglés para hispanohablantes · A1 a B2":
 		"Inglês para brasileiros · A1 a B2",
 	"Iniciar sesión":
@@ -200,8 +200,8 @@ export const PT_ES: Record<string, string> = {
 		"Livros de inglês grátis (PDF) | Language Quiz",
 	"Libros de inglés gratis en PDF para hispanohablantes: lugares reales de Estados Unidos, historias, documentos de verdad y práctica, explicado en español. Léelos en línea o descárgalos, sin registro.":
 		"Livros de inglês grátis em PDF: lugares reais dos Estados Unidos, histórias, documentos de verdade e prática, explicados em português. Leia on-line ou baixe, sem cadastro.",
-	"Libros de inglés gratis, A1 y A2":
-		"Livros de inglês grátis, A1 e A2",
+	"Libros de inglés gratis, A1 a B2":
+		"Livros de inglês grátis, A1 a B2",
 	"Lo que el español te hace decir":
 		"O que o português faz você dizer",
 	"Lo que llevas años haciendo, historias verdaderas, y qué harías si pudieras.":
@@ -310,8 +310,8 @@ export const PT_ES: Record<string, string> = {
 		"Um livro corrigido sai como uma nova edição.",
 	"Un libro para cada nivel.":
 		"Um livro para cada nível.",
-	"Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas cada uno.":
-		"Um livro por nível. Cada um tem doze capítulos, cada capítulo um lugar real dos Estados Unidos: primeiro as palavras, uma foto, uma história, duas regras, um documento de verdade e a prática. O áudio está a um código QR de distância. Tudo grátis, {n} páginas cada um, explicados em português.",
+	"Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas o más cada uno.":
+		"Um livro por nível. Cada um tem doze capítulos, cada capítulo um lugar real dos Estados Unidos: primeiro as palavras, uma foto, uma história, duas regras, um documento de verdade e a prática. O áudio está a um código QR de distância. Tudo grátis, {n} páginas ou mais cada um, explicados em português.",
 	"Un muelle de madera con una canoa en un lago de Minnesota":
 		"Um píer de madeira com uma canoa em um lago de Minnesota",
 	"Un pueblo de Oregón que se llama «aburrido», y sus dos pueblos hermanos.":

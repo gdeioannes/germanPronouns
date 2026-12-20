@@ -120,7 +120,7 @@
 	// The same for the page the emailed sign-in link lands on: they sign in in
 	// Spanish (domain/accountWording).
 	const englishRoom = $derived(
-		(lang.es || lang.pt) &&
+		(lang.es || lang.pt || lang.ar) &&
 			(!!page.route.id?.startsWith('/forum') || page.route.id === '/signin') &&
 			(!myCourses.loaded || myCourses.active === ENGLISH_COURSE)
 	);

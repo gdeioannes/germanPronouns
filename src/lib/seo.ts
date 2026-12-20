@@ -208,7 +208,7 @@ const LOCAL_SEO: Record<
 	}
 };
 
-/** The same words for the English course, which is read in Spanish and Portuguese. */
+/** The same words for the English course, which is read in Spanish, Portuguese and Arabic. */
 const ENGLISH_SEO_ES: (typeof LOCAL_SEO)['es'] = {
 	kind: {
 		fillBlank: 'gramática inglesa: explicación y ejercicios',
@@ -245,9 +245,27 @@ const ENGLISH_SEO_PT: (typeof LOCAL_SEO)['es'] = {
 	levelLine: (level, n) => `${n} exercícios grátis de inglês ${level}, explicados em português, cada frase com áudio.`
 };
 
+const ENGLISH_SEO_AR: (typeof LOCAL_SEO)['es'] = {
+	kind: {
+		fillBlank: 'قواعد الإنجليزية: شرح وتمارين',
+		reading: 'تمرين قراءة بالإنجليزية',
+		listening: 'تمرين استماع بالإنجليزية',
+		dictation: 'إملاء بالإنجليزية',
+		speakRepeat: 'تمرين نطق إنجليزي',
+		speaking: 'تمرين محادثة بالإنجليزية',
+		writing: 'تمرين كتابة بالإنجليزية',
+		vocabulary: 'بطاقات مفردات إنجليزية',
+		suchbild: 'لعبة مفردات إنجليزية بالصور'
+	},
+	german: 'الإنجليزية',
+	free: 'بشرح عربي، مع القواعد والأمثلة والصوت، مجانًا.',
+	level: 'الإنجليزية: شرح وتمارين',
+	levelLine: (level, n) => `${n} تمرينًا مجانيًا في الإنجليزية ${level}، بشرح عربي، وكل جملة مسموعة.`
+};
+
 /** The words for this page's course in the reader's language. */
 const localWords = (l: LocalLang, id: string) =>
-	learning(id).code === 'en' ? (l === 'pt' ? ENGLISH_SEO_PT : ENGLISH_SEO_ES) : LOCAL_SEO[l === 'pt' ? 'es' : l];
+	learning(id).code === 'en' ? (l === 'pt' ? ENGLISH_SEO_PT : l === 'ar' ? ENGLISH_SEO_AR : ENGLISH_SEO_ES) : LOCAL_SEO[l === 'pt' ? 'es' : l];
 
 /** "A1: " — French puts a narrow no-break space (U+202F) before the colon and semicolon, as fr.ts does. */
 function levelLead(level: string, l: LocalLang | null): string {

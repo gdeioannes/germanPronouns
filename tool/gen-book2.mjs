@@ -22,8 +22,8 @@ const base = flag('--url', 'http://localhost:5173');
 // A course read in one language only lives under that language's prefix (src/lib/i18n/paths.ts onlyLang);
 // its PDF sits in a folder of its own, named by that language. The German course has neither.
 const ONLY_LANG = { en_cert_a1: 'es' };
-// The English course also prints a Portuguese edition (--lang pt), from the page under /pt/.
-const OTHER_LANGS = { en_cert_a1: ['pt'] };
+// The English course also prints Portuguese and Arabic editions (--lang pt, --lang ar), from the page under /pt/ or /ar/.
+const OTHER_LANGS = { en_cert_a1: ['pt', 'ar'] };
 const askedLang = args.includes('--lang') ? args[args.indexOf('--lang') + 1] : null;
 const onlyLang = OTHER_LANGS[courseId]?.includes(askedLang) ? askedLang : (ONLY_LANG[courseId] ?? null);
 const courseDir = courseId === 'de_cert_a1' ? '' : `${courseId}/`;
