@@ -45,7 +45,8 @@
 	const learnt = $derived(learntCount(words, boxes));
 	const article = (de: string) => (bk.w.articles ? (/^(der|die|das) /.exec(de)?.[1] ?? '') : '');
 	const bare = (de: string) => (bk.w.articles ? de.replace(/^(der|die|das) /, '') : de);
-	const plural = (pl?: string) => (!pl ? '' : pl === '–' ? (bk.w.reader === 'es' ? 'sin plural' : 'no plural') : bk.w.wholePlurals ? `pl. ${pl}` : pl);
+	const NO_PLURAL: Record<string, string> = { es: 'sin plural', pt: 'sem plural' };
+	const plural = (pl?: string) => (!pl ? '' : pl === '–' ? (NO_PLURAL[bk.w.reader] ?? 'no plural') : bk.w.wholePlurals ? `pl. ${pl}` : pl);
 
 	onMount(async () => {
 		boxes = parseBoxes(await storage.get(wordsKey(level, course)));
@@ -107,7 +108,7 @@
 		<p class="left">{queue.length} {german ? 'Karten noch' : t('cards to go')}</p>
 	{:else}
 		<div class="card done">
-			<p class="en">{doneToday ? (german ? `${doneToday} Wörter für heute. Gut gemacht.` : bk.w.reader === 'es' ? `${doneToday} palabras por hoy. Bien hecho.` : `${doneToday} words for today. Well done.`) : german ? 'Heute ist kein Wort fällig.' : t('No words are due today.')}</p>
+			<p class="en">{doneToday ? (german ? `${doneToday} Wörter für heute. Gut gemacht.` : bk.w.reader === 'es' ? `${doneToday} palabras por hoy. Bien hecho.` : bk.w.reader === 'pt' ? `${doneToday} palavras por hoje. Muito bem.` : `${doneToday} words for today. Well done.`) : german ? 'Heute ist kein Wort fällig.' : t('No words are due today.')}</p>
 			<p class="pl">{german ? 'Die Karten kommen wieder, wenn du sie fast vergessen hast.' : t('The cards come back just before you would forget them.')}</p>
 		</div>
 		<div class="actions">

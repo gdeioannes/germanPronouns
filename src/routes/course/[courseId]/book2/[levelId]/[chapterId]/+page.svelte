@@ -119,6 +119,9 @@
 	/** Where the pages start: just under the chapter's header, the tabs at the top of the screen. */
 	const underHeader = () => (bar?.previousElementSibling ? bar.previousElementSibling.getBoundingClientRect().bottom + scrollY : 0);
 
+	/** The longest word of a title, in letters: on a phone it sets the size, so no word breaks. */
+	const longest = (s: string) => Math.max(...s.split(/[\s\-–]+/).map((w) => w.length));
+
 	function toggleList() {
 		listOpen = !listOpen;
 		// Room for the whole list under the bar.
@@ -315,7 +318,7 @@
 				<span>{eyebrow}</span>
 				{#if data.guided}<span class="day">{english ? t('Tag {n} · day {n} of 5', { n: dayOf(id) }) : `Tag ${dayOf(id)} von 5`}</span>{/if}
 			</p>
-			<h2 lang={W.lang} tabindex="-1">{title}</h2>
+			<h2 lang={W.lang} tabindex="-1" style:--word={longest(title)}>{title}</h2>
 			{#if sub}<p class="sub">{@html rich(sub)}</p>{/if}
 		</div>
 		{#if st?.n}
@@ -405,7 +408,7 @@
 		<div class="top-title">
 			<span class="numeral" aria-hidden="true">{c.n}</span>
 			<div>
-				<h1 lang={W.lang}><span class="sr">{german ? `Kapitel ${c.n} von ${data.count}` : t('Chapter {n} of {count}', { n: c.n, count: data.count })}: </span>{c.title}</h1>
+				<h1 lang={W.lang} style:--word={longest(c.title)}><span class="sr">{german ? `Kapitel ${c.n} von ${data.count}` : t('Chapter {n} of {count}', { n: c.n, count: data.count })}: </span>{c.title}</h1>
 				<p class="world" lang={W.lang}>{c.world}</p>
 			</div>
 		</div>
@@ -959,8 +962,8 @@
 		.learn :global(.mg-label) { grid-column: 1 / -1; }
 		.learn :global(.mg-join) { display: none; }
 		.learn :global(.mg-result) { order: 1; grid-row: auto; grid-column: 1 / -1; margin: 0.8mm 0 1.5mm; padding-inline-start: 2.5mm; border-inline-start: 0.6mm solid var(--navy); }
-		h2 { font-size: 1.6rem; }
-		h1 { font-size: 1.4rem; }
+		h2 { font-size: min(1.6rem, (100vw - 7rem) / (var(--word, 10) * 0.6)); }
+		h1 { font-size: min(1.4rem, (100vw - 6.5rem) / (var(--word, 10) * 0.6)); }
 		.top-row { flex-wrap: nowrap; gap: 0.5rem; }
 		.back { min-width: 0; line-height: 1.2; }
 		.top-row :global(.switch) { flex: none; align-self: center; }

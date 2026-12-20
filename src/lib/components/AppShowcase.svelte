@@ -220,7 +220,12 @@
 	const courseId = $derived(sample === 'en' ? ENGLISH_COURSE : DEFAULT_COURSE);
 	const learnLang = $derived(sample === 'en' ? 'en' : 'de');
 	/** The English course explains in Spanish; the German one in the reader's language (its overlay where there is one). */
-	const items = $derived(sample === 'en' ? app.en.items : app.de.items.map((it) => inLang(it, 'A1.1')));
+	// The English course's lines (why, translation, exercise name) in Portuguese or Arabic for their readers.
+	const enItem = (it: AppSampleItem): AppSampleItem => {
+		const { why, english, quiz } = inLang({ why: it.why, english: it.english, quiz: it.quiz }, 'A1.1', ENGLISH_COURSE);
+		return { ...it, why, english, quiz };
+	};
+	const items = $derived(sample === 'en' ? app.en.items.map(enItem) : app.de.items.map((it) => inLang(it, 'A1.1')));
 	const locale = $derived(sample === 'en' ? app.en.locale : app.de.locale);
 	const photo = $derived(sample === 'en' ? 'en_a1_1_foto_brownstones' : 'b2a12_tag_opener');
 

@@ -126,7 +126,7 @@ for (const file of readdirSync(`${root}static/img`)) {
   <text x="90" y="270" font-family="Georgia, 'Source Serif 4', serif" font-size="96" font-weight="700" fill="${NAVY}">${english ? 'English' : 'Deutsch'} ${esc(level)}</text>
   <text x="90" y="350" font-family="Georgia, 'Source Serif 4', serif" font-size="44" font-style="italic" fill="${INK}">${esc(sub)}</text>
   <text x="90" y="560" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="${NAVY}">Language Quiz</text>
-  <text x="90" y="600" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="${MUTED}">${english ? 'languagequiz.org · libro de inglés gratis' : 'languagequiz.org'}</text>
+  <text x="90" y="600" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" fill="${MUTED}">${english ? `languagequiz.org · ${lang === 'pt' ? 'livro de inglês grátis' : 'libro de inglés gratis'}` : 'languagequiz.org'}</text>
 </svg>`
 	});
 }

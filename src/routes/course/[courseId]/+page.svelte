@@ -16,7 +16,7 @@
 	import Icon from '$lib/icons/Icon.svelte';
 	import { QUIZ_TYPE_ICONS } from '$lib/icons/paths';
 	import { onMount } from 'svelte';
-	import { goto } from '$app/navigation';
+	import { afterNavigate, goto } from '$app/navigation';
 	import { storage } from '$lib/services/storage';
 	import { learning } from '$lib/domain/learning';
 	import { myCourses } from '$lib/state/courses.svelte';
@@ -51,6 +51,15 @@
 	// writes the per-quiz stats state, so inside an effect each quiz it loaded
 	// would invalidate the effect and re-enter it — an update-depth crash that
 	// takes the whole page down. onMount has no reactive dependencies at all.
+	// How the visitor got here. Straight from outside (a search result, a shared
+	// link, a crawler): this page is what they asked for, so it stays. From a
+	// link inside the site: a first-timer is asked where to start first.
+	let arrived: (direct: boolean) => void;
+	const direct = new Promise<boolean>((resolve) => (arrived = resolve));
+	afterNavigate((nav) => arrived(nav.type === 'enter' && !document.referrer.startsWith(location.origin)));
+	/** A first-timer who landed here directly: the deck deals A1.1, and one line offers /start. */
+	let startHint = $state(false);
+
 	onMount(async () => {
 		// Opening a course makes it the one the home page and the bar lead to,
 		// except for a look at another course by someone in the middle of theirs:
@@ -69,8 +78,14 @@
 			!(await storage.get('deck_level')) &&
 			!(await progress.hasProgressIn(course.id))
 		) {
-			void goto('/start', { replaceState: true });
-			return;
+			// Never on a direct landing: the redirect ran for every first visit, a
+			// crawler's too, so search engines could not index this page (they saw
+			// /start in its place: Search Console "soft 404", 2026-12-16).
+			if (!(await direct)) {
+				void goto('/start', { replaceState: true });
+				return;
+			}
+			startHint = true;
 		}
 		if (!progress.loaded) await progress.load();
 		// The ribbons and the ring read the streaks, which load lazily — pull in
@@ -191,9 +206,17 @@
 			onbrowse={() => (browseOpen = true)} {inProgress} />
 	{/if}
 
-	<!-- One quiet line, and only for a learner who is signed out and hasn't
-	     waved it away. It carries its own sign-in sheet. -->
-	<AccountStrip />
+	{#if startHint}
+		<!-- A first visit that landed here from outside: the way to the placement
+		     page, offered rather than forced. It takes the account line's place. -->
+		<p class="start-hint">
+			<a href="/start">{t('I know some German: find my level')} <Icon name="arrowRight" size="1em" /></a>
+		</p>
+	{:else}
+		<!-- One quiet line, and only for a learner who is signed out and hasn't
+		     waved it away. It carries its own sign-in sheet. -->
+		<AccountStrip />
+	{/if}
 </main>
 
 <SiteFooter compact />
@@ -276,6 +299,8 @@
 </div>
 
 <style>
+	.start-hint { max-width: 46rem; margin: 1.25rem auto 0; text-align: center; font-size: var(--step--1); }
+	.start-hint a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; padding: 0 0.9rem; color: var(--accent-ink); font-weight: 700; }
 	.shell {
 		display: flex;
 		flex-direction: column;

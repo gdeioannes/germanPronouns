@@ -44,7 +44,7 @@
 	import ShowcaseCards from '$lib/components/ShowcaseCards.svelte';
 	import CourseFlag from '$lib/components/CourseFlag.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
-	import { BOOKS, bookCover, bookMb, bookPageHref, bookPages, booksOf, pdfOffered, type BookEntry } from '$lib/content/books';
+	import { BOOKS, bookCover, bookMb, bookPageHref, bookPages, booksOf, hasLocalPdf, pdfOffered, type BookEntry } from '$lib/content/books';
 	import { bookWording, readerT } from '$lib/domain/bookWording';
 	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_COURSE, englishReader, withLang } from '$lib/i18n/paths';
 	import type { UiLang } from '$lib/i18n/lang.svelte';
@@ -113,10 +113,10 @@
 			pages: '{n} pages',
 			look: 'Look inside',
 			deBooks: 'German · A1.1 to C2.2',
-			enBooks: 'English · A1.1 to A2.2 · explained in Spanish',
+			enBooks: 'English · A1.1 to B2.2 · explained in Spanish and Portuguese',
 			books: '{n} books · free PDFs',
 			deIn: 'Explained in English. A1 and A2 also in Spanish, French, Turkish, Ukrainian and Arabic.',
-			enIn: 'Explained in Spanish, with American English in every chapter.',
+			enIn: 'Explained in Spanish and Portuguese, with American English in every chapter.',
 			deCta: 'Get the German books',
 			enCta: 'Get the English books',
 			stats: ['free books', 'pages with a code into the app', 'accounts, ads or fees']
@@ -142,7 +142,7 @@
 			pages: '{n} páginas',
 			look: 'Míralo por dentro',
 			deBooks: 'Alemán · del A1.1 al C2.2',
-			enBooks: 'Inglés · del A1.1 al A2.2 · explicado en español',
+			enBooks: 'Inglés · del A1.1 al B2.2 · explicado en español',
 			books: '{n} libros · PDF gratis',
 			deIn: 'Explicados en inglés. A1 y A2 también en español, francés, turco, ucraniano y árabe.',
 			enIn: 'Explicados en español, con inglés de Estados Unidos en cada capítulo.',
@@ -171,10 +171,10 @@
 			pages: '{n} páginas',
 			look: 'Veja por dentro',
 			deBooks: 'Alemão · do A1.1 ao C2.2',
-			enBooks: 'Inglês · do A1.1 ao A2.2 · por enquanto explicado em espanhol',
+			enBooks: 'Inglês · do A1.1 ao B2.2 · explicado em português',
 			books: '{n} livros · PDF grátis',
 			deIn: 'Explicados em inglês. A1 e A2 também em espanhol, francês, turco, ucraniano e árabe.',
-			enIn: 'Por enquanto, os livros são explicados em espanhol, com inglês americano em cada capítulo.',
+			enIn: 'Explicados em português, com inglês americano em cada capítulo.',
 			deCta: 'Baixar os livros de alemão',
 			enCta: 'Baixar os livros de inglês',
 			stats: ['livros grátis', 'páginas com um código para o app', 'cadastros, anúncios ou pagamentos']
@@ -200,10 +200,10 @@
 			pages: '{n} pages',
 			look: 'Voir l’intérieur',
 			deBooks: 'Allemand · de A1.1 à C2.2',
-			enBooks: 'Anglais · de A1.1 à A2.2 · expliqué en espagnol',
+			enBooks: 'Anglais · de A1.1 à B2.2 · expliqué en espagnol et en portugais',
 			books: '{n} livres · PDF gratuits',
 			deIn: 'Expliqués en anglais. A1 et A2 aussi en espagnol, français, turc, ukrainien et arabe.',
-			enIn: 'Expliqués en espagnol, avec l’anglais des États-Unis dans chaque chapitre.',
+			enIn: 'Expliqués en espagnol et en portugais, avec l’anglais des États-Unis dans chaque chapitre.',
 			deCta: 'Obtenir les livres d’allemand',
 			enCta: 'Obtenir les livres d’anglais',
 			stats: ['livres gratuits', 'pages avec un code vers l’appli', 'compte, pub ou frais']
@@ -229,10 +229,10 @@
 			pages: '{n} sayfa',
 			look: 'İçine bak',
 			deBooks: 'Almanca · A1.1’den C2.2’ye',
-			enBooks: 'İngilizce · A1.1’den A2.2’ye · İspanyolca anlatım',
+			enBooks: 'İngilizce · A1.1’den B2.2’ye · İspanyolca ve Portekizce anlatım',
 			books: '{n} kitap · ücretsiz PDF',
 			deIn: 'İngilizce anlatım. A1 ve A2 ayrıca İspanyolca, Fransızca, Türkçe, Ukraynaca ve Arapça.',
-			enIn: 'İspanyolca anlatım; her bölümde Amerikan İngilizcesi.',
+			enIn: 'İspanyolca ve Portekizce anlatım; her bölümde Amerikan İngilizcesi.',
 			deCta: 'Almanca kitapları al',
 			enCta: 'İngilizce kitapları al',
 			stats: ['ücretsiz kitap', 'uygulamaya kodlu sayfa', 'hesap, reklam ya da ücret']
@@ -258,10 +258,10 @@
 			pages: '{n} с.',
 			look: 'Зазирнути всередину',
 			deBooks: 'Німецька · від A1.1 до C2.2',
-			enBooks: 'Англійська · від A1.1 до A2.2 · пояснення іспанською',
+			enBooks: 'Англійська · від A1.1 до B2.2 · пояснення іспанською та португальською',
 			books: 'Книжок: {n} · PDF безкоштовно',
 			deIn: 'Пояснення англійською. A1 і A2 також іспанською, французькою, турецькою, українською та арабською.',
-			enIn: 'Пояснення іспанською, з американською англійською в кожному розділі.',
+			enIn: 'Пояснення іспанською та португальською, з американською англійською в кожному розділі.',
 			deCta: 'Отримати книжки з німецької',
 			enCta: 'Отримати книжки з англійської',
 			stats: ['безкоштовних книжок', 'сторінок із кодом до застосунку', 'акаунтів, реклами чи оплат']
@@ -287,10 +287,10 @@
 			pages: '{n} صفحة',
 			look: 'ألقِ نظرة في الداخل',
 			deBooks: 'الألمانية · من A1.1 إلى C2.2',
-			enBooks: 'الإنجليزية · من A1.1 إلى A2.2 · بشرح إسباني',
+			enBooks: 'الإنجليزية · من A1.1 إلى B2.2 · بشرح إسباني وبرتغالي',
 			books: '{n} كتابًا · PDF مجانًا',
 			deIn: 'بشرح إنجليزي. ومستويا A1 وA2 أيضًا بالإسبانية والفرنسية والتركية والأوكرانية والعربية.',
-			enIn: 'بشرح إسباني، مع الإنجليزية الأمريكية في كل فصل.',
+			enIn: 'بشرح إسباني وبرتغالي، مع الإنجليزية الأمريكية في كل فصل.',
 			deCta: 'احصل على كتب الألمانية',
 			enCta: 'احصل على كتب الإنجليزية',
 			stats: ['كتابًا مجانيًا', 'صفحة برمز إلى التطبيق', 'حسابات أو إعلانات أو رسوم']
@@ -358,7 +358,7 @@
 		},
 		{
 			id: ENGLISH_COURSE, tone: 'en', name: names.en, range: w.enBooks, explained: w.enIn, cta: w.enCta, promise: w.enPromise,
-			href: withLang(englishReader(view), ENGLISH_BOOKS_PATH), books: enBooks, fan: enBooks, ed: (): UiLang => 'es'
+			href: withLang(englishReader(view), ENGLISH_BOOKS_PATH), books: enBooks, fan: enBooks, ed: (b: BookEntry): UiLang => (hasLocalPdf(b, englishReader(view)) ? englishReader(view) : 'es')
 		}
 	]);
 	/** The whole offer in two figures, for the shelf's headline: every book, every page. */

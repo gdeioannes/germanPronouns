@@ -62,9 +62,13 @@
 
 	const markOf = (i: number) => (results ? (ownRight.has(i) ? 'right' : results[i]?.mark) : null);
 	/** Short lines stand in two columns on a wide screen, as printed; a long one would break in half there. */
+	/** A full stop or comma sits right after the gap, as written; a word gets its space. */
+	const glued = (s: string) => /^[.,;:!?…)»“”"'’]/.test(plain(s));
 	const short = $derived(ex.kind === 'circle' && ex.items.every((it) => plain(`${it.before}${it.options.join('')}${it.after ?? ''}`).length <= 31));
 	const label = (s: string) => plain(s).replace(/\s+/g, ' ').trim();
 </script>
+
+{#snippet after(text?: string)}{#if text}{#if !glued(text)}{' '}{/if}{@html rich(text)}{/if}{/snippet}
 
 {#snippet verdict(i: number)}
 	{@const m = markOf(i)}
@@ -122,8 +126,7 @@
 			{#each ex.items as it, i (i)}
 				<li>
 					<span class="line">{@html rich(it.before)}
-						<input class="gap" type="text" bind:value={answers[i]} disabled={!!results} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap: {label(it.before)} … {label(it.after ?? '')}" />
-						{#if it.after}{@html rich(it.after)}{/if}</span>
+						<input class="gap" type="text" bind:value={answers[i]} disabled={!!results} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Gap: {label(it.before)} … {label(it.after ?? '')}" />{@render after(it.after)}</span>
 					{@render verdict(i)}
 				</li>
 			{/each}
@@ -149,12 +152,11 @@
 			{#each ex.items as it, i (i)}
 				<li>
 					<span class="line">{@html rich(it.before)}
-						<span class="options" class:lead={!it.before.trim()} role="radiogroup" aria-label="Choose">
+						<span class="options" class:lead={!it.before.trim()} class:glued={!!it.after && glued(it.after)} role="radiogroup" aria-label="Choose">
 							{#each it.options as o, k (o)}
 								{#if k}<i class="or" aria-hidden="true">/</i>{/if}<button type="button" role="radio" aria-checked={answers[i] === o} class:picked={answers[i] === o} class:no={answers[i] === o && markOf(i) === 'wrong'} disabled={!!results} onclick={() => (answers[i] = o)}>{o}</button>
 							{/each}
-						</span>
-						{#if it.after}{@html rich(it.after)}{/if}</span>
+						</span>{@render after(it.after)}</span>
 					{@render verdict(i)}
 				</li>
 			{/each}
@@ -376,6 +378,10 @@
 	/* A line that starts with its choice starts at the margin like the others. */
 	.options.lead {
 		margin-inline-start: -0.5rem;
+	}
+	/* The circle's padding is no space: the full stop sits close. */
+	.options.glued {
+		margin-inline-end: -0.45rem;
 	}
 	.or {
 		margin: 0 0.2rem;

@@ -74,8 +74,9 @@
 	const printings = $derived([...bookPrintings(book, edLang)].reverse());
 	const coverImg = $derived(bookCover(book, edLang));
 	// The link preview: a wide PNG with the cover on it (tool/og-images.mjs), not
-	// the tall WebP cover, which previews cropped or skip altogether.
-	const shareImg = $derived(en ? `/og/book-${book.cover}.png` : coverImg.replace(/^\/img\/book-(.+)-front(-[a-z]{2})?\.webp$/, '/og/book-$1$2.png'));
+	// the tall WebP cover, which previews cropped or skip altogether. An English
+	// book's Portuguese edition has its own card ("book-en-a1-1-pt.png").
+	const shareImg = $derived(en ? `/og/book-${book.cover}${ptBook ? '-pt' : ''}.png` : coverImg.replace(/^\/img\/book-(.+)-front(-[a-z]{2})?\.webp$/, '/og/book-$1$2.png'));
 	const readHref = $derived(bookReadHref(courseHref, book));
 
 	const places = $derived(en && cover.places ? cover.places : chapters.slice(0, 4).map((c: { world: string }) => c.world).join('; '));

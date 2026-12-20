@@ -58,8 +58,8 @@ export const PT_ES: Record<string, string> = {
 		"com",
 	"Cuatro errores que casi todos cometemos. Toca la frase que crees que está bien.":
 		"Quatro erros que quase todo mundo comete. Toque a frase que você acha que está certa.",
-	"Seis libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.":
-		"Seis livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Todos explicados em português.",
+	"Ocho libros, cada capítulo en un lugar real de Estados Unidos. Haz una página con lápiz, escanea su código y la app la revisa.":
+		"Oito livros, cada capítulo em um lugar real dos Estados Unidos. Faça uma página a lápis, escaneie o código e o app corrige. Todos explicados em português.",
 	"Cuenta":
 		"Conta",
 	"Cuenta la historia: adónde fuiste, qué pasó y cómo era todo antes.":
@@ -84,8 +84,8 @@ export const PT_ES: Record<string, string> = {
 		"Baixar o PDF · {mb} MB",
 	"Descargar English {level} (PDF, {mb} MB)":
 		"Baixar English {level} (PDF, {mb} MB)",
-	"Desde tu primer Hello hasta el B1. Elige el nivel que va contigo y sube o vuelve atrás cuando quieras.":
-		"Do seu primeiro Hello até o B1. Escolha o nível que combina com você e suba ou volte quando quiser.",
+	"Desde tu primer Hello hasta el B2. Elige el nivel que va contigo y sube o vuelve atrás cuando quieras.":
+		"Do seu primeiro Hello até o B2. Escolha o nível que combina com você e suba ou volte quando quiser.",
 	"Después de este capítulo puedes …":
 		"Depois deste capítulo você consegue …",
 	"Después del último capítulo vienen {n} textos más largos para leer y escuchar.":
@@ -280,8 +280,8 @@ export const PT_ES: Record<string, string> = {
 		"Receba as novas edições por e-mail",
 	"Seguir aprendiendo":
 		"Continuar aprendendo",
-	"Seis niveles, todos abiertos":
-		"Seis níveis, todos abertos",
+	"Ocho niveles, todos abiertos":
+		"Oito níveis, todos abertos",
 	"Sigues una noticia y das tu opinión. Te falta pulir lo fino: la pasiva, lo que debió haber pasado, lo que habría sido distinto y cómo contrastar ideas.":
 		"Você acompanha uma notícia e dá sua opinião. Falta refinar os detalhes: a voz passiva, o que deveria ter acontecido, o que teria sido diferente e como contrastar ideias.",
 	"Sin cuenta, sin descargas y sin pagar nada.":

@@ -62,7 +62,7 @@
 
 <div class="body">
 	<section aria-labelledby="en-levels">
-		<h2 id="en-levels">{tes('Seis niveles, todos abiertos')}</h2>
+		<h2 id="en-levels">{tes('Ocho niveles, todos abiertos')}</h2>
 		<p class="level-test">{tes('¿Ya sabes algo de inglés?')} <a href={enHref('/ingles/nivel')}>{tes('Haz la prueba de nivel')}</a>{tes(': unos diez minutos, y el curso empieza donde te toca.')}</p>
 		<ol class="levels">
 			{#each ENGLISH_LEVELS as l (l.level)}
