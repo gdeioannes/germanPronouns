@@ -18,6 +18,7 @@
 	import { bookWording, readerT } from '$lib/domain/bookWording';
 	import { mediaUrl } from '$lib/media';
 	import { ENGLISH_COURSE } from '$lib/i18n/paths';
+	import { pagesPerChapter } from '$lib/domain/book2';
 
 	import { onMount, tick } from 'svelte';
 	let { data }: { data: PageData } = $props();
@@ -98,6 +99,18 @@
 			fit = savedFit === 'width' || savedFit === 'page' ? savedFit : window.innerWidth >= 1200 ? 'page' : 'width';
 		}
 		ready = true;
+		// From a chapter's own page ("Print this chapter"): that chapter in view, the print panel open on it.
+		const printAsk = q.get('print');
+		if (printAsk && /^[\w-]+$/.test(printAsk) && !navigator.webdriver) {
+			void tick().then(() =>
+				requestAnimationFrame(() => {
+					const span = chapterSpan(printAsk);
+					if (!span) return;
+					goToPage(span[0] + 1);
+					openPrint(printAsk);
+				})
+			);
+		}
 		if (!openAt || navigator.webdriver) unveil();
 		if (openAt) {
 			landing = true;
@@ -493,6 +506,107 @@
 		else pageDraft = String(pageNow);
 	}
 
+	// ---- printing a part of the book ---------------------------------------------
+	// Print asks first: the chapter in view, chosen chapters, or the whole book.
+	// The page is the book laid out on A4, so a part of it is printed by leaving
+	// the other pages out of the print (.print-skip): the same pages, with their
+	// own numbers and page codes, and the answers at the back still match.
+	type PrintWhat = 'this' | 'pick' | 'all';
+	let printOpen = $state(false);
+	let printWhat = $state<PrintWhat>('all');
+	/** The chapter "This chapter" means: the one in view when the panel opened, or the one asked for. */
+	let printHere = $state<string | null>(null);
+	let printPicked = $state<Record<string, boolean>>({});
+	let printAnswers = $state(true);
+	/** Both sides of the paper: a blank page first, so every left-hand page prints on the back of a sheet and faces its right-hand page. */
+	let printDuplex = $state(false);
+	let printBtn = $state<HTMLElement>();
+	let printPanel = $state<HTMLElement>();
+	const perChapter = $derived(pagesPerChapter(data.book));
+	/** A chapter's pages among the book's (from 0): its opener stands just before its words page, and every chapter is as long. */
+	function chapterSpan(id: string): [number, number] | null {
+		const words = bookPages().findIndex((p) => p.dataset.at === `${id}/woerter`);
+		return words < 1 ? null : [words - 1, words - 2 + perChapter];
+	}
+	/** The chapter a page of the book belongs to, if any (the cover, the contents and the answers belong to none). */
+	function chapterAt(index: number): string | null {
+		for (const c of data.book.chapters) {
+			const span = chapterSpan(c.id);
+			if (span && index >= span[0] && index <= span[1]) return c.id;
+		}
+		return null;
+	}
+	/** Invisible marks (LRI … PDI) that keep a page range left to right inside Arabic text. */
+	const LTR_OPEN = String.fromCharCode(0x2066);
+	const LTR_CLOSE = String.fromCharCode(0x2069);
+	const printHereChapter = $derived(book.chapters.find((c) => c.id === printHere) ?? null);
+	let printHereSpan = $state<[number, number] | null>(null);
+	/** The chapters to print, as their places in the book. */
+	const printChapters = $derived(
+		printWhat === 'all' ? [] : book.chapters.map((c, i) => ({ id: c.id, i })).filter((c) => (printWhat === 'this' ? c.id === printHere : printPicked[c.id]))
+	);
+	/** The answers print two chapters to a page. */
+	const printKeyPages = $derived([...new Set(printChapters.map((c) => Math.floor(c.i / 2)))]);
+	const printCount = $derived(
+		printWhat === 'all' ? pageCount : printChapters.length ? printChapters.length * perChapter + (printAnswers ? printKeyPages.length : 0) + (printDuplex ? 1 : 0) : 0
+	);
+	const printSheets = $derived(printWhat !== 'all' && printDuplex ? Math.ceil(printCount / 2) : printCount);
+
+	function openPrint(chapterId?: string) {
+		clearPrint();
+		readPage();
+		printHere = chapterId ?? chapterAt(pageNow - 1);
+		printHereSpan = printHere ? chapterSpan(printHere) : null;
+		printWhat = printHere ? 'this' : 'pick';
+		if (printHere && !Object.values(printPicked).some(Boolean)) printPicked = { [printHere]: true };
+		printOpen = true;
+		void tick().then(() => {
+			// The whole panel on the screen: the bar goes up to the top (where it sticks) as far as that takes.
+			const r = printPanel?.getBoundingClientRect();
+			const top = bar?.getBoundingClientRect().top ?? 0;
+			if (r && r.bottom > window.innerHeight - 8 && top > 0) jumpBy(Math.min(top, r.bottom - window.innerHeight + 8));
+			printPanel?.querySelector<HTMLElement>('input:checked')?.focus({ preventScroll: true });
+		});
+	}
+	function closePrint() {
+		if (!printOpen) return;
+		printOpen = false;
+		printBtn?.focus();
+	}
+	/** After a print, the book is whole again (a later Ctrl+P prints all of it). */
+	function clearPrint() {
+		if (!viewer) return;
+		viewer.querySelectorAll('.print-skip, .print-last').forEach((p) => p.classList.remove('print-skip', 'print-last'));
+		viewer.querySelectorAll('.print-blank').forEach((b) => b.remove());
+	}
+	async function printNow() {
+		if (!printCount || !viewer) return;
+		clearPrint();
+		if (printWhat !== 'all') {
+			const pages = bookPages();
+			const keys = [...viewer.querySelectorAll<HTMLElement>('.book2 > .page.key')];
+			const keep = new Set<HTMLElement>();
+			for (const c of printChapters) {
+				const span = chapterSpan(c.id);
+				if (span) for (let k = span[0]; k <= span[1]; k++) keep.add(pages[k]);
+			}
+			if (printAnswers) for (const k of printKeyPages) if (keys[k]) keep.add(keys[k]);
+			const kept = pages.filter((p) => keep.has(p));
+			if (!kept.length) return;
+			for (const p of pages) p.classList.toggle('print-skip', !keep.has(p));
+			kept[kept.length - 1].classList.add('print-last');
+			if (printDuplex) {
+				const blank = document.createElement('div');
+				blank.className = 'print-blank';
+				kept[0].before(blank);
+			}
+		}
+		track('book_print', { book: englishBook ? `English ${data.book.level}` : data.book.level, what: printWhat, pages: printCount });
+		printOpen = false;
+		await tick();
+		window.print();
+	}
+
 	// The hand: zoomed past Fit, a mouse drag moves the book, sideways inside
 	// the viewer and up and down the page. Touch already pans with a finger.
 	// A drag that moved is not a click, so it never opens a page code.
@@ -533,7 +647,7 @@
 
 <Seo title="{data.book.title} · {data.book.subtitle} — book preview" description="A preview of the printed book, chapter by chapter." path="/course/{data.book.courseId}/book2/{data.book.level}" noindex />
 
-<svelte:window bind:innerHeight onscroll={queuePage} onresize={queuePage} />
+<svelte:window bind:innerHeight onscroll={queuePage} onresize={queuePage} onafterprint={clearPrint} onkeydown={(e) => e.key === 'Escape' && closePrint()} />
 
 <svelte:head>
 	{@html cover ? `<style>@page { size: ${420 + spine + 6.35}mm 303.35mm; margin: 0; }</style>` : '<style>@page { size: A4; margin: 0; }</style>'}
@@ -625,10 +739,75 @@
 			>
 				<Icon name="share" size="1em" /> <span class="lbl">{t('Share')}</span>
 			</button>
-			<!-- The page is the book, laid out on A4 for print: the browser prints it as it is. -->
-			<button type="button" class="btn print" title={t('Print')} onclick={() => window.print()}>
+			<!-- The page is the book, laid out on A4 for print: the browser prints it as
+			     it is. Print asks first what to print: one chapter is a dozen pages, the book well over a hundred. -->
+			<button type="button" class="btn print" class:open={printOpen} title={t('Print')} aria-haspopup="dialog" aria-expanded={printOpen} bind:this={printBtn} onclick={() => (printOpen ? closePrint() : openPrint())}>
 				<Icon name="printer" size="1em" /> <span class="lbl">{t('Print')}</span>
 			</button>
+			{#if printOpen}
+				<button type="button" class="print-veil" tabindex="-1" aria-hidden="true" onclick={closePrint}></button>
+				<div class="print-panel" role="dialog" aria-labelledby="print-title" bind:this={printPanel} style:--bar="{barHeight}px">
+					<h2 id="print-title">{t('What do you want to print?')}</h2>
+					{#if printHereChapter && printHereSpan}
+						<label class="opt" class:on={printWhat === 'this'}>
+							<input type="radio" name="print-what" value="this" bind:group={printWhat} />
+							<span class="what">
+								<b>{t('This chapter')} <span class="nb">({t('Chapter {n}', { n: printHereChapter.n })})</span></b>
+								<!-- Two lines, and the range kept left to right: in Arabic "16–27" would otherwise read 27–16. -->
+								<small><span class="ln" lang={W.lang}>{printHereChapter.title}</span><span class="ln">{t('pages {from}–{to}', { from: LTR_OPEN + (printHereSpan[0] + 1), to: printHereSpan[1] + 1 + LTR_CLOSE })}</span></small>
+							</span>
+							<span class="count tnum">{t('{n} pages', { n: perChapter })}</span>
+						</label>
+					{/if}
+					<div class="opt-box" class:on={printWhat === 'pick'}>
+						<label class="opt">
+							<input type="radio" name="print-what" value="pick" bind:group={printWhat} />
+							<span class="what">
+								<b>{t('Choose chapters')}</b>
+								<small>{t('One chapter, or several')}</small>
+							</span>
+						</label>
+						{#if printWhat === 'pick'}
+							<div class="chapters">
+								{#each book.chapters as c (c.id)}
+									<label>
+										<input type="checkbox" bind:checked={printPicked[c.id]} />
+										<span lang={W.lang}><b class="tnum">{c.n}</b> {c.title}</span>
+									</label>
+								{/each}
+							</div>
+						{/if}
+					</div>
+					<label class="opt" class:on={printWhat === 'all'}>
+						<input type="radio" name="print-what" value="all" bind:group={printWhat} />
+						<span class="what">
+							<b>{t('The whole book')}</b>
+							<small>{t('From the cover to the answers')}</small>
+						</span>
+						<span class="count tnum">{t('{n} pages', { n: pageCount })}</span>
+					</label>
+					{#if printWhat !== 'all'}
+						<div class="extras">
+							<label>
+								<input type="checkbox" bind:checked={printAnswers} />
+								<span>{t('Add the answers')} {#if printKeyPages.length}<small class="tnum" dir="ltr">+{printKeyPages.length}</small>{/if}</span>
+							</label>
+							<label>
+								<input type="checkbox" bind:checked={printDuplex} />
+								<span>{t('Both sides of the paper: keep facing pages together')}</span>
+							</label>
+						</div>
+					{/if}
+					<button type="button" class="go" disabled={!printCount} onclick={printNow}>
+						<Icon name="printer" size="1.1em" />
+						{printCount ? t('Print {n} pages', { n: printCount }) : t('Choose a chapter first')}
+					</button>
+					<p class="hint">
+						{#if printCount}{t('{n} sheets of A4.', { n: printSheets })}{/if}
+						{t('The print window opens next: pick a printer, or save it as a PDF.')}
+					</p>
+				</div>
+			{/if}
 			<!-- Turkish: the Turkish edition's PDF once it is printed; until then printing the page is the way. -->
 			{#if !entry || pdfOffered(entry, lang.current)}
 				<a
@@ -868,6 +1047,68 @@
 		font: inherit;
 		font-weight: 700;
 		cursor: pointer;
+	}
+
+	/* ---- the print panel: under the bar, at its end ---- */
+	.btn.print.open { border-color: var(--navy); background: var(--navy); color: #fff; }
+	.print-veil { position: fixed; inset: 0; z-index: -1; border: 0; background: rgb(20 28 44 / 0.25); cursor: default; }
+	.print-panel {
+		position: absolute;
+		top: calc(100% + 6px);
+		inset-inline-end: 0.5rem;
+		box-sizing: border-box;
+		display: flex;
+		flex-direction: column;
+		gap: 0.7rem;
+		width: min(24rem, 100vw - 1rem);
+		max-height: calc(100dvh - var(--bar, 56px) - 1rem);
+		overflow-y: auto;
+		overscroll-behavior: contain;
+		padding: 1.1rem 1.1rem 1rem;
+		border-radius: 14px;
+		background: var(--surface, #fff);
+		color: var(--ink);
+		box-shadow: 0 2px 4px rgb(0 0 0 / 0.08), 0 18px 48px rgb(20 28 44 / 0.28);
+	}
+	.print-panel h2 { margin: 0; font-family: 'Source Serif 4 Variable', 'Source Serif 4', ui-serif, Georgia, serif; font-size: 1.3rem; line-height: 1.2; color: var(--navy); }
+	.print-panel input { flex: none; width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--accent-ink); }
+	.opt { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.7rem 0.75rem; cursor: pointer; }
+	.opt input { margin-top: 0.15rem; }
+	.print-panel > .opt,
+	.opt-box { border: 2px solid var(--line, #ddd); border-radius: 10px; }
+	.print-panel > .opt.on,
+	.opt-box.on { border-color: var(--accent-ink); background: var(--accent-tint, #fbefe8); }
+	.what { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+	.what b { font-size: 0.98rem; color: var(--navy); }
+	.what .nb { white-space: nowrap; }
+	.what .ln { display: block; }
+	.what small { font-size: 0.86rem; line-height: 1.35; color: var(--muted, #5f5a52); }
+	.count { flex: none; margin-inline-start: auto; font-size: 0.82rem; font-weight: 700; color: var(--muted, #5f5a52); white-space: nowrap; }
+	.chapters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 0.6rem; padding: 0 0.75rem 0.6rem; }
+	.chapters label,
+	.extras label { display: flex; align-items: center; gap: 0.55rem; min-height: 2.5rem; font-size: 0.86rem; line-height: 1.2; cursor: pointer; }
+	.chapters span { min-width: 0; hyphens: auto; overflow-wrap: break-word; }
+	.chapters b { color: var(--accent-ink); }
+	.extras { padding-top: 0.5rem; border-top: 1px solid var(--line, #ddd); }
+	.extras label { font-size: 0.9rem; }
+	.extras small { font-weight: 700; color: var(--muted, #5f5a52); }
+	.go { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; border: 0; border-radius: 999px; background: var(--accent-ink); color: #fff; font: inherit; font-size: 1rem; font-weight: 700; cursor: pointer; }
+	.go:disabled { background: var(--muted, #5f5a52); cursor: default; }
+	.go:focus-visible,
+	.print-panel input:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+	.hint { margin: 0; font-size: 0.82rem; line-height: 1.45; color: var(--muted, #5f5a52); text-align: center; }
+	@media (max-width: 420px) {
+		.chapters { grid-template-columns: minmax(0, 1fr); }
+	}
+
+	/* A part of the book: the pages left out, and the blank first page of a two-sided print. */
+	.viewer :global(.print-blank) { display: none; }
+	@media print {
+		.viewer :global(.page.print-skip) { display: none; }
+		.viewer :global(.print-blank) { display: block; height: 1px; break-after: page; }
+		.viewer :global(.page.print-last) { break-after: auto; }
+		.print-veil,
+		.print-panel { display: none; }
 	}
 
 	@media print {

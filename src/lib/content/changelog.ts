@@ -77,6 +77,38 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-20",
+    course: "all",
+    title: "Print just the chapter you need",
+    items: [
+      "The Print button in a book now asks what you want on paper: the chapter you are looking at, a few chapters you tick, or the whole book. One chapter is about a dozen pages instead of well over a hundred, so this week's lesson no longer costs a whole ink cartridge.",
+      "The pages come out exactly as they are in the book, with the same page numbers and the same page codes, so the answers at the back and the app still match. Tick “Add the answers” and the right answers page prints with the chapter.",
+      "Printing on both sides of the paper? One tick puts a blank page first, so the big photo and its words still face each other when you staple the sheets.",
+      "On a computer, every chapter's page in the app has a new “Print this chapter” button that takes you straight there.",
+      "How it was done: by AI (Claude Fable 5.2).",
+    ],
+    es: {
+      title: "Imprime solo el capítulo que necesitas",
+      items: [
+        "El botón Imprimir de un libro ahora pregunta qué quieres en papel: el capítulo que estás viendo, algunos capítulos que marcas o el libro entero. Un capítulo son alrededor de una docena de páginas en lugar de mucho más de cien, así que la lección de esta semana ya no cuesta un cartucho de tinta completo.",
+        "Las páginas salen exactamente como están en el libro, con los mismos números de página y los mismos códigos de página, así que las soluciones del final y la aplicación siguen coincidiendo. Marca «Añadir las soluciones» y la página de soluciones correcta se imprime con el capítulo.",
+        "¿Imprimes por las dos caras del papel? Una casilla pone una página en blanco al principio, para que la foto grande y sus palabras sigan quedando una frente a la otra cuando engrapas las hojas.",
+        "En una computadora, la página de cada capítulo en la aplicación tiene un botón nuevo, «Imprimir este capítulo», que te lleva directo allí.",
+        "Cómo se hizo: con IA (Claude Fable 5.2).",
+      ],
+    },
+    pt: {
+      title: "Imprima só o capítulo de que você precisa",
+      items: [
+        "O botão Imprimir de um livro agora pergunta o que você quer no papel: o capítulo que você está vendo, alguns capítulos que você marca ou o livro inteiro. Um capítulo tem cerca de uma dúzia de páginas em vez de bem mais de cem, então a lição desta semana não custa mais um cartucho de tinta inteiro.",
+        "As páginas saem exatamente como estão no livro, com os mesmos números de página e os mesmos códigos de página, então as respostas do final e o aplicativo continuam batendo. Marque “Incluir as respostas” e a página de respostas certa é impressa junto com o capítulo.",
+        "Vai imprimir nos dois lados do papel? Uma caixinha coloca uma página em branco no começo, para que a foto grande e as palavras dela continuem frente a frente quando você grampear as folhas.",
+        "No computador, a página de cada capítulo no aplicativo tem um botão novo, “Imprimir este capítulo”, que leva você direto para lá.",
+        "Como foi feito: com IA (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-20",
     course: "en_cert_a1",
     title: "B2 revisado línea por línea: ejercicios, libros y audio",
     items: [

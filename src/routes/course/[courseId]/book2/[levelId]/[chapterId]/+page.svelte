@@ -403,7 +403,13 @@
 	<header class="top">
 		<div class="top-row">
 			<a class="back" href={bookHref}><Icon name="arrowLeft" size="1em" /> {data.bookTitle}</a>
-			{#if appParts.length}<BookAppSwitch current="book" bookHref={bookSelf} {appHref} />{/if}
+			<span class="top-actions">
+				<!-- The chapter on paper: the book's own A4 pages, this chapter chosen in its print panel. Not on a phone (nobody prints from one). -->
+				<a class="print-ch" href="{bookHref}?print={c.id}">
+					<Icon name="printer" size="1em" /> <span>{german ? 'Kapitel drucken' : t('Print this chapter')}</span>
+				</a>
+				{#if appParts.length}<BookAppSwitch current="book" bookHref={bookSelf} {appHref} />{/if}
+			</span>
 		</div>
 		<div class="top-title">
 			<span class="numeral" aria-hidden="true">{c.n}</span>
@@ -691,6 +697,10 @@
 	.top { padding: 0.5rem 1.15rem 0.9rem; }
 	.top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; }
 	.back { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 2.75rem; color: var(--accent-ink); font-weight: 700; text-decoration: none; }
+	.top-actions { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.5rem 0.75rem; }
+	.print-ch { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0 1rem; border: 1.5px solid var(--accent-ink); border-radius: 999px; background: #fff; color: var(--accent-ink); font-size: 0.92rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+	.print-ch:hover { background: var(--accent-tint); }
+	.print-ch:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
 	.top-title { display: flex; align-items: center; gap: 0.8rem; margin-top: 0.4rem; }
 	.numeral { font-family: var(--serif); font-size: 3.4rem; font-weight: 700; line-height: 0.9; color: var(--accent); }
 	.top-title > div { min-width: 0; }
@@ -965,8 +975,10 @@
 		h2 { font-size: min(1.6rem, (100vw - 7rem) / (var(--word, 10) * 0.6)); }
 		h1 { font-size: min(1.4rem, (100vw - 6.5rem) / (var(--word, 10) * 0.6)); }
 		.top-row { flex-wrap: nowrap; gap: 0.5rem; }
+		.top-actions { flex: none; }
+		.print-ch { display: none; }
 		.back { min-width: 0; line-height: 1.2; }
-		.top-row :global(.switch) { flex: none; align-self: center; }
+		.top-row :global(.switch) { flex: none; }
 		.top-row :global(.switch a) { padding-inline: 0.85em; }
 	}
 
