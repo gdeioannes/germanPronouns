@@ -1,5 +1,5 @@
 {
-  "templateVersion": 6,
+  "templateVersion": 7,
   "defaults": {
     "durationMinutes": 4,
     "minExchanges": 7,
@@ -11,6 +11,18 @@
   "triggers": {
     "de": "Los geht's",
     "en": "Let's go"
+  },
+  "writingReports": {
+    "A1": { "maxCorrections": 4, "reportMaxWords": 120, "pointError": 4, "otherError": 2 },
+    "A2": { "maxCorrections": 5, "reportMaxWords": 130, "pointError": 4, "otherError": 2 },
+    "B1": { "maxCorrections": 6, "reportMaxWords": 150, "pointError": 3, "otherError": 2 },
+    "B2": { "maxCorrections": 7, "reportMaxWords": 160, "pointError": 3, "otherError": 2 },
+    "C1": { "maxCorrections": 8, "reportMaxWords": 180, "pointError": 3, "otherError": 1 },
+    "C2": { "maxCorrections": 8, "reportMaxWords": 180, "pointError": 3, "otherError": 1 }
+  },
+  "fixExamples": {
+    "de": "FIX: mit den Freund -> mit dem Freund (mit takes the dative)",
+    "en": "FIX: she go to work -> she goes to work (he, she, it take -s)"
   },
   "levelGuides": {
     "A1": "Speak slowly, with a pause after every sentence. Present tense only, sentences under 8 words, everyday words, no idioms. Address me as du - the forms I have learned - unless the roleplay says otherwise. Repeat a question in the same words before you simplify it.",

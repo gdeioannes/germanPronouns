@@ -8,6 +8,7 @@
 // slip and a spoken one land in the same personal-focus loop.
 
 import type { SpeakingExercise, WritingExercise } from '$lib/content/types';
+import { parseSpeakingScore } from './progress';
 import { levelBand } from './speakingPrompt';
 
 export interface CharBounds {
@@ -202,4 +203,111 @@ export function asSpeakingExercise(exercise: WritingExercise): SpeakingExercise 
 		maxCorrections: exercise.maxCorrections,
 		material: exercise.material
 	};
+}
+
+// -- reading the correction back ---------------------------------------------
+//
+// The report a writing prompt asks for ends in three part scores and their
+// sum, and every FIX line quotes the learner's own words. Both are checked
+// here, because both are things a chat model gets wrong: it adds up badly, and
+// now and then it "corrects" a phrase the learner never wrote.
+
+/** The three parts a written text is scored in, out of 40, 40 and 20. */
+export interface WritingParts {
+	task: number;
+	language: number;
+	range: number;
+}
+
+export const PART_MAX: WritingParts = { task: 40, language: 40, range: 20 };
+
+// Upper case and an equals sign only: "Task: 3 of 4 points covered" is prose,
+// not a score. Markdown bold around either side is read through.
+const part = (name: string) => new RegExp(`\\b${name}\\**\\s*=\\s*\\**\\s*(\\d{1,3})`);
+const PARTS = { task: part('TASK'), language: part('LANGUAGE'), range: part('RANGE') };
+
+/** The part scores in a pasted report, or null unless all three are there and possible. */
+export function parseWritingParts(report: string): WritingParts | null {
+	const read = (key: keyof WritingParts): number | null => {
+		const m = PARTS[key].exec(report);
+		if (!m) return null;
+		const n = Number.parseInt(m[1], 10);
+		return n >= 0 && n <= PART_MAX[key] ? n : null;
+	};
+	const task = read('task');
+	const language = read('language');
+	const range = read('range');
+	if (task === null || language === null || range === null) return null;
+	return { task, language, range };
+}
+
+/**
+ * The score a pasted report earns. When the three parts are there, their sum
+ * is the score: the parts are what the tutor worked out from the errors, and
+ * the SCORE= line is only its own arithmetic on them. Otherwise the SCORE=
+ * line (or a bare number the learner typed) counts as before.
+ */
+export function writingScore(report: string): number | null {
+	const parts = parseWritingParts(report);
+	if (parts) return parts.task + parts.language + parts.range;
+	return parseSpeakingScore(report);
+}
+
+/** Words only, lower case: what two quotes of the same phrase have in common. */
+function wordsOf(text: string): string[] {
+	return plainText(text)
+		.normalize('NFC')
+		.toLowerCase()
+		.split(/[^\p{L}\p{N}]+/u)
+		.filter(Boolean);
+}
+
+/**
+ * Whether the words a FIX line quotes really stand in the learner's text.
+ * Case, punctuation, line breaks and emphasis markers are not compared, and a
+ * quote shortened with "…" is matched piece by piece. One word of a longer
+ * quote may differ, because a tutor copying a phrase tends to mend a second
+ * small slip in passing; a quote of up to four words has to match exactly,
+ * or "ich habe gegessen" would pass for "ich habe gestern".
+ */
+export function quotedInText(said: string, text: string): boolean {
+	const haystack = wordsOf(text);
+	let from = 0;
+	for (const piece of said.split(/…|\.{3,}/)) {
+		const needle = wordsOf(piece);
+		if (needle.length === 0) continue;
+		const slack = needle.length >= 10 ? 2 : needle.length >= 5 ? 1 : 0;
+		let found = -1;
+		for (let at = from; at + needle.length <= haystack.length; at++) {
+			let off = 0;
+			for (let i = 0; i < needle.length && off <= slack; i++) {
+				if (haystack[at + i] !== needle[i]) off++;
+			}
+			if (off <= slack) {
+				found = at;
+				break;
+			}
+		}
+		if (found < 0) return false;
+		from = found + needle.length;
+	}
+	return from > 0;
+}
+
+/**
+ * Sorts a report's corrections into the ones that quote the learner's text
+ * and the ones that do not. Only the first kind is worth remembering: an
+ * invented error would come back in later prompts as a "recurring mistake".
+ * With no text to hold them against (the learner only typed a score, or the
+ * draft is gone) every correction is kept.
+ */
+export function checkFixes<T extends { said: string }>(
+	fixes: T[],
+	text: string
+): { kept: T[]; dropped: T[] } {
+	if (!plainText(text).trim()) return { kept: fixes, dropped: [] };
+	const kept: T[] = [];
+	const dropped: T[] = [];
+	for (const fix of fixes) (quotedInText(fix.said, text) ? kept : dropped).push(fix);
+	return { kept, dropped };
 }

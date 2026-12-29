@@ -1563,8 +1563,16 @@ export const TR: Record<string, string> = {
 		"Yapay zekânın düzeltme raporu ya da puanın",
 	"No medal yet. Your text is kept — tap Try again below to mend it.":
 		"Henüz madalya yok. Metnin saklandı, düzeltmek için aşağıdaki Tekrar dene’ye dokun.",
-	"Try again below brings your own text back, so you can mend these four and send it round once more.":
-		"Aşağıdaki Tekrar dene kendi metnini geri getirir; böylece bu dördünü düzeltip bir kez daha gönderebilirsin.",
+	"Try again below brings your own text back, so you can mend these and send it round once more.":
+		"Aşağıdaki Tekrar dene kendi metnini geri getirir; böylece bunları düzeltip bir kez daha gönderebilirsin.",
+	"Task":
+		"Görev",
+	"Accuracy":
+		"Doğruluk",
+	"Variety":
+		"Çeşitlilik",
+	"Corrections left out because the words they quote are not in your text: {n}":
+		"Alıntıladıkları sözcükler metninde olmadığı için çıkarılan düzeltmeler: {n}",
 	"Close":
 		"Kapat",
 	"Weak connection.":

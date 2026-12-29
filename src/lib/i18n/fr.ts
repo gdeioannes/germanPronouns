@@ -1859,8 +1859,16 @@ export const FR: Record<string, string> = {
 		"Le rapport de correction de l'IA, ou votre score",
 	"No medal yet. Your text is kept — tap Try again below to mend it.":
 		"Pas encore de médaille. Votre texte est gardé : touchez Réessayer ci-dessous pour le corriger.",
-	"Try again below brings your own text back, so you can mend these four and send it round once more.":
-		"Réessayer ci-dessous ramène votre propre texte, pour corriger ces quatre points et le renvoyer une fois de plus.",
+	"Try again below brings your own text back, so you can mend these and send it round once more.":
+		"Réessayer ci-dessous ramène votre propre texte, pour corriger ces points et le renvoyer une fois de plus.",
+	"Task":
+		"Tâche",
+	"Accuracy":
+		"Exactitude",
+	"Variety":
+		"Variété",
+	"Corrections left out because the words they quote are not in your text: {n}":
+		"Corrections écartées parce que les mots qu'elles citent ne sont pas dans votre texte : {n}",
 	"Close":
 		"Fermer",
 	"Weak connection.":

@@ -18,15 +18,11 @@
 	import { page } from '$app/state';
 	import { learning } from '$lib/domain/learning';
 	import template from '$content/speaking/template.en.json';
-	import {
-		parseSpeakingFixes,
-		parseSpeakingScore,
-		speakingGrade,
-		speakingMedal
-	} from '$lib/domain/progress';
+	import { parseSpeakingFixes, speakingGrade, speakingMedal } from '$lib/domain/progress';
 	import {
 		fixFitsLevel,
 		renderSpeakingPrompt,
+		writingFixLimit,
 		type SpeakingManifest,
 		type SpeakingTemplate
 	} from '$lib/domain/speakingPrompt';
@@ -35,13 +31,18 @@
 		BOLD,
 		canSubmit,
 		charBoundsFor,
+		checkFixes,
 		countChars,
 		countWords,
 		fillOf,
 		ITALIC,
 		markersToHtml,
+		PART_MAX,
+		parseWritingParts,
 		serialiseMarkers,
-		writingState
+		writingScore,
+		writingState,
+		type WritingParts
 	} from '$lib/domain/writing';
 	import { SettingsKeys } from '$lib/domain/keys';
 	import { scoreMedal, type RibbonTier, type SpeakingFix } from '$lib/domain/progress';
@@ -75,6 +76,10 @@
 	let report = $state('');
 	let saved = $state<number | null>(null);
 	let remembered = $state<SpeakingFix[]>([]);
+	/** Corrections left out because the words they quote are not in the text. */
+	let leftOut = $state(0);
+	/** Where the points went, when the report says so. */
+	let parts = $state<WritingParts | null>(null);
 	let index = $state(0);
 	const labels = ['Write', t('Copy'), t('Correct'), t('Score')];
 
@@ -88,6 +93,8 @@
 		report = '';
 		saved = null;
 		remembered = [];
+		leftOut = 0;
+		parts = null;
 	});
 
 	// Read in the browser only, so the prerendered page keeps the web links.
@@ -221,7 +228,9 @@
 		const strip = (event.currentTarget as HTMLElement).querySelectorAll('button');
 		(strip[tool0] as HTMLButtonElement | undefined)?.focus();
 	}
-	const score = $derived(parseSpeakingScore(report));
+	// The three part scores added up, when the report carries them; the
+	// SCORE= line or a typed number otherwise.
+	const score = $derived(writingScore(report));
 	const medal = $derived(saved === null ? null : speakingMedal(saved));
 
 	// A draft survives a reload: losing 900 typed characters to a stray tap
@@ -276,7 +285,8 @@
 				personalFocus: focus.map((f) => `"${f.said}" -> "${f.correct}"`),
 				referenceNotes: flattenHelp(),
 				learnerText: body,
-				charBounds: bounds
+				charBounds: bounds,
+				learnerChars: countChars(body)
 			});
 		})();
 	});
@@ -309,8 +319,14 @@
 		// The FIX: lines are the whole point: they are what to work on next
 		// time. Banked against the level so a later, lower exercise can leave
 		// them out, and kept on screen here.
-		const fixes = parseSpeakingFixes(report).map((f) => ({ ...f, level: quiz.level ?? 'A1' }));
-		remembered = fixes.slice(0, 4);
+		// A correction whose "wrong words" are not in the text was made up, and is
+		// neither shown nor remembered.
+		const level = quiz.level ?? 'A1';
+		const checked = checkFixes(parseSpeakingFixes(report), text);
+		const fixes = checked.kept.map((f) => ({ ...f, level }));
+		leftOut = checked.dropped.length;
+		parts = parseWritingParts(report);
+		remembered = fixes.slice(0, writingFixLimit(quiz.writing, manifest as SpeakingManifest, level));
 		if (fixes.length > 0) {
 			const key = `${SettingsKeys.speakingFixLogPrefix}${courseId}`;
 			const raw = await storage.get(key);
@@ -521,6 +537,14 @@
 							{saved} <span class="of">/ 100</span>
 							<span class="grade">grade {speakingGrade(saved)}</span>
 						</p>
+						{#if parts}
+							<!-- Where the points went: the same three parts the tutor scored. -->
+							<ul class="parts tnum">
+								<li><span>{t('Task')}</span> {parts.task} / {PART_MAX.task}</li>
+								<li><span>{t('Accuracy')}</span> {parts.language} / {PART_MAX.language}</li>
+								<li><span>{t('Variety')}</span> {parts.range} / {PART_MAX.range}</li>
+							</ul>
+						{/if}
 						{#if medal}
 							<p class="medal"><Icon name="trophy" size="1.05em" /> {medal} medal</p>
 						{:else}
@@ -549,9 +573,14 @@
 								{t('Saved. Your next speaking or writing exercise will quietly bring one or two of them back.')}
 							</p>
 							<p class="note">
-								{t('Try again below brings your own text back, so you can mend these four and send it round once more.')}
+								{t('Try again below brings your own text back, so you can mend these and send it round once more.')}
 							</p>
 						</div>
+					{/if}
+					{#if leftOut > 0}
+						<p class="note">
+							{t('Corrections left out because the words they quote are not in your text: {n}', { n: leftOut })}
+						</p>
 					{/if}
 				{/if}
 			</section>
@@ -976,6 +1005,23 @@
 		display: block;
 		font-size: var(--step--1);
 		font-weight: 400;
+		color: var(--ink-muted);
+	}
+
+	/* The three parts under the score. They wrap rather than scroll, so on a
+	   phone they simply stack. */
+	.parts {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 0.2rem 1.1rem;
+		margin: 0.45rem 0 0;
+		padding: 0;
+		list-style: none;
+		font-size: var(--step--1);
+	}
+
+	.parts span {
 		color: var(--ink-muted);
 	}
 

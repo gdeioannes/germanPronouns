@@ -1321,8 +1321,16 @@ export const AR: Record<string, string> = {
 		"تقرير التصحيح من الذكاء الاصطناعي، أو درجتك",
 	"No medal yet. Your text is kept — tap Try again below to mend it.":
 		"لا ميدالية بعد. نصك محفوظ، اضغط «حاول مرة أخرى» أدناه لتصلحه.",
-	"Try again below brings your own text back, so you can mend these four and send it round once more.":
-		"«حاول مرة أخرى» أدناه يعيد نصك، فتصلح هذه الأربعة وترسله مرة أخرى.",
+	"Try again below brings your own text back, so you can mend these and send it round once more.":
+		"«حاول مرة أخرى» أدناه يعيد نصك، فتصلح هذه الأخطاء وترسله مرة أخرى.",
+	"Task":
+		"المهمة",
+	"Accuracy":
+		"الدقة",
+	"Variety":
+		"التنوّع",
+	"Corrections left out because the words they quote are not in your text: {n}":
+		"تصحيحات حُذفت لأن الكلمات التي تقتبسها ليست في نصك: {n}",
 	"Close":
 		"إغلاق",
 	"Language Quiz is an independent study aid, not affiliated with or endorsed by any examination body.":

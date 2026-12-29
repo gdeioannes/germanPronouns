@@ -1861,8 +1861,16 @@ export const PT: Record<string, string> = {
 		"O relatório de correção da IA ou sua pontuação",
 	"No medal yet. Your text is kept — tap Try again below to mend it.":
 		"Ainda sem medalha. Seu texto fica guardado: toque em “Tentar de novo” abaixo para consertá-lo.",
-	"Try again below brings your own text back, so you can mend these four and send it round once more.":
-		"“Tentar de novo” abaixo traz de volta o seu texto, para você consertar estes quatro pontos e enviá-lo mais uma vez.",
+	"Try again below brings your own text back, so you can mend these and send it round once more.":
+		"“Tentar de novo” abaixo traz de volta o seu texto, para você consertar estes pontos e enviá-lo mais uma vez.",
+	"Task":
+		"Tarefa",
+	"Accuracy":
+		"Precisão",
+	"Variety":
+		"Variedade",
+	"Corrections left out because the words they quote are not in your text: {n}":
+		"Correções deixadas de fora porque as palavras que elas citam não estão no seu texto: {n}",
 	"Close":
 		"Fechar",
 	"Weak connection.":

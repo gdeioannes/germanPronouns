@@ -83,6 +83,48 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-29",
+    course: "all",
+    title: "Writing corrections that say why",
+    items: [
+      "In a writing exercise you copy a correction request into your own AI assistant. That request is new. Every fix now comes with its reason in a few words, so you see why “mit den Freund” has to be “mit dem Freund”, and not only that it does.",
+      "The score now comes in three parts: Task (40 points), Accuracy (40 points) and Variety (20 points). You see where the points went, and the app adds them up itself instead of trusting the assistant's sum.",
+      "A longer text gets more corrections: 4 at A1, rising to 8 at C1 and C2. Before, it was 4 at every level.",
+      "The app now checks each fix against your text. A correction that quotes words you never wrote is left out, and it is not saved to your list of things to work on.",
+      "How it was done: by AI (Claude Fable 5.2).",
+    ],
+    es: {
+      title: "Correcciones de escritura que dicen por qué",
+      items: [
+        "En un ejercicio de escritura copias una petición de corrección en tu propio asistente de IA. Esa petición es nueva. Cada corrección trae ahora su razón en pocas palabras, así ves por qué «she go» tiene que ser «she goes», y no solo que es así.",
+        "La puntuación viene ahora en tres partes: Tarea (40 puntos), Precisión (40 puntos) y Variedad (20 puntos). Ves adónde se fueron los puntos, y la aplicación los suma ella misma en lugar de fiarse de la suma del asistente.",
+        "Un texto más largo recibe más correcciones: 4 en A1, y hasta 8 en C1 y C2. Antes eran 4 en todos los niveles.",
+        "La aplicación comprueba ahora cada corrección con tu texto. Una corrección que cita palabras que nunca escribiste se deja fuera y no se guarda en tu lista de cosas por trabajar.",
+        "Cómo se hizo: con IA (Claude Fable 5.2).",
+      ],
+    },
+    pt: {
+      title: "Correções de escrita que dizem o porquê",
+      items: [
+        "Em um exercício de escrita você copia um pedido de correção para o seu próprio assistente de IA. Esse pedido é novo. Cada correção agora vem com o motivo em poucas palavras, então você vê por que “she go” tem que ser “she goes”, e não só que é assim.",
+        "A nota agora vem em três partes: Tarefa (40 pontos), Precisão (40 pontos) e Variedade (20 pontos). Você vê para onde foram os pontos, e o aplicativo soma tudo sozinho em vez de confiar na soma do assistente.",
+        "Um texto mais longo recebe mais correções: 4 no A1, chegando a 8 no C1 e no C2. Antes eram 4 em todos os níveis.",
+        "O aplicativo agora confere cada correção com o seu texto. Uma correção que cita palavras que você nunca escreveu fica de fora e não é salva na sua lista de pontos para trabalhar.",
+        "Como foi feito: com IA (Claude Fable 5.2).",
+      ],
+    },
+    ar: {
+      title: "تصحيحات كتابة تقول السبب",
+      items: [
+        "في تمرين الكتابة تنسخ طلب تصحيح إلى مساعد الذكاء الاصطناعي الخاص بك. هذا الطلب جديد. كل تصحيح يأتي الآن مع سببه في كلمات قليلة، فترى لماذا يجب أن تصير «she go» «she goes»، لا أنها خطأ فقط.",
+        "الدرجة تأتي الآن في ثلاثة أجزاء: المهمة (40 نقطة) والدقة (40 نقطة) والتنوّع (20 نقطة). ترى أين ذهبت النقاط، والتطبيق يجمعها بنفسه بدلًا من الاعتماد على جمع المساعد.",
+        "النص الأطول يحصل على تصحيحات أكثر: 4 في A1، وتصل إلى 8 في C1 وC2. قبل ذلك كانت 4 في كل المستويات.",
+        "التطبيق يقارن الآن كل تصحيح بنصك. التصحيح الذي يقتبس كلمات لم تكتبها يُترك جانبًا ولا يُحفظ في قائمة ما تعمل عليه.",
+        "كيف صُنعت: بمساعدة الذكاء الاصطناعي (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-29",
     title: "From a book straight into practice, and a matching game for countries",
     items: [
       "On the pages of the books A1.1 to A2.2, the button beside the download now says “Try the first exercise · 2 min”. It opens an exercise of that book’s level that starts with a game, with nothing to read first. After a download, the panel offers the same exercise under chapter 1.",

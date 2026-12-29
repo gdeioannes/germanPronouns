@@ -1859,8 +1859,16 @@ export const UK: Record<string, string> = {
 		"Звіт ШІ з виправленнями або твоя оцінка",
 	"No medal yet. Your text is kept — tap Try again below to mend it.":
 		"Медалі поки немає. Твій текст збережено: торкнися «Спробувати ще раз» нижче, щоб його виправити.",
-	"Try again below brings your own text back, so you can mend these four and send it round once more.":
-		"«Спробувати ще раз» нижче повертає твій текст, щоб виправити ці чотири місця й надіслати його ще раз.",
+	"Try again below brings your own text back, so you can mend these and send it round once more.":
+		"«Спробувати ще раз» нижче повертає твій текст, щоб виправити ці місця й надіслати його ще раз.",
+	"Task":
+		"Завдання",
+	"Accuracy":
+		"Правильність",
+	"Variety":
+		"Різноманітність",
+	"Corrections left out because the words they quote are not in your text: {n}":
+		"Виправлення, які пропущено, бо процитованих у них слів немає у твоєму тексті: {n}",
 	"Close":
 		"Закрити",
 	"Weak connection.":

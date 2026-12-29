@@ -66,7 +66,31 @@ export interface SpeakingManifest {
 	turnLengths?: Record<string, string>;
 	/** How to score a long turn, per level band (C1, C2). */
 	scoringNotes?: Record<string, string>;
+	/**
+	 * A written correction, per level band: how many FIX lines and how many
+	 * words the report may run to, and what one error costs. A C2 text is eight
+	 * times an A1 one, so the limits that suit a spoken session starve it.
+	 */
+	writingReports?: Record<string, WritingReport>;
+	/** One FIX line in the right shape, per language being learned. */
+	fixExamples?: Record<string, string>;
 }
+
+export interface WritingReport {
+	maxCorrections: number;
+	reportMaxWords: number;
+	/** Points off LANGUAGE for an error on a practise point, and for any other. */
+	pointError: number;
+	otherError: number;
+}
+
+/** What a band falls back to when the manifest does not name it. */
+const WRITING_REPORT: WritingReport = {
+	maxCorrections: 4,
+	reportMaxWords: 120,
+	pointError: 4,
+	otherError: 2
+};
 
 /** 'B1.2' → 'B1'; the band a level-specific rule is keyed by. */
 export function levelBand(cefr: string): string {
@@ -116,6 +140,12 @@ export interface RenderOptions {
 	learnerText?: string;
 	/** The writing task's length, so the tutor can hold the learner to it. */
 	charBounds?: { min: number; max: number };
+	/**
+	 * How long the learner's text is, as the app counts it. Stated to the tutor
+	 * as a fact: a chat model counts characters badly, and the app has already
+	 * refused a text outside the bound.
+	 */
+	learnerChars?: number;
 }
 
 const PLACEHOLDER = /\{(\w+)\}/g;
@@ -137,7 +167,8 @@ export function renderSpeakingPrompt(options: RenderOptions): string {
 		referenceNotes = '',
 		pictureDescription = '',
 		learnerText = '',
-		charBounds
+		charBounds,
+		learnerChars
 	} = options;
 
 	const learn = baseLang(learnLang);
@@ -151,10 +182,17 @@ export function renderSpeakingPrompt(options: RenderOptions): string {
 	// session long enough to spare them, and only where the learner is not
 	// already the one talking (storytelling) or being interviewed.
 	const askBack = minExchanges >= 8 && (mode === 'conversation' || mode === 'roleplay');
+	// A written correction has its own limits by level; a spoken report keeps
+	// the manifest defaults. The exercise's own value wins in both.
+	const written =
+		familyFor(mode) === 'writing'
+			? (manifest.writingReports?.[band] ?? WRITING_REPORT)
+			: undefined;
 
 	const lists: Record<string, string[]> = {
 		practisePoints: exercise.practisePoints ?? [],
 		targetVocabulary: exercise.targetVocabulary ?? [],
+		scoringCriteria: exercise.scoringCriteria ?? [],
 		personalFocus
 	};
 
@@ -201,11 +239,20 @@ export function renderSpeakingPrompt(options: RenderOptions): string {
 			: "If I'm stuck, one short hint in {targetLanguageName}, then move on.",
 		minChars: charBounds ? String(charBounds.min) : '',
 		maxChars: charBounds ? String(charBounds.max) : '',
+		// Only with the bound beside it: a count without the range says nothing.
+		textChars: charBounds && learnerChars ? String(learnerChars) : '',
+		pointError: String(written?.pointError ?? ''),
+		otherError: String(written?.otherError ?? ''),
+		fixExample: manifest.fixExamples?.[learn] ?? manifest.fixExamples?.en ?? '',
 		durationMinutes: String(exercise.durationMinutes ?? defaults.durationMinutes),
 		minExchanges: String(minExchanges),
 		minQuestionsPerPoint: String(defaults.minQuestionsPerPoint),
-		reportMaxWords: String(exercise.reportMaxWords ?? defaults.reportMaxWords),
-		maxCorrections: String(exercise.maxCorrections ?? defaults.maxCorrections)
+		reportMaxWords: String(
+			exercise.reportMaxWords ?? written?.reportMaxWords ?? defaults.reportMaxWords
+		),
+		maxCorrections: String(
+			exercise.maxCorrections ?? written?.maxCorrections ?? defaults.maxCorrections
+		)
 	};
 
 	// The mode instruction is itself template text carrying placeholders, so
@@ -251,6 +298,22 @@ function listLines(
 	const items = lists[key];
 	if (!items) return [fill(token, values)];
 	return items.map((item) => `- ${item}`);
+}
+
+/**
+ * How many corrections a written report may carry at this level, which is
+ * also how many the app keeps on screen afterwards.
+ */
+export function writingFixLimit(
+	exercise: { maxCorrections?: number },
+	manifest: SpeakingManifest,
+	cefr: string
+): number {
+	return (
+		exercise.maxCorrections ??
+		manifest.writingReports?.[levelBand(cefr)]?.maxCorrections ??
+		WRITING_REPORT.maxCorrections
+	);
 }
 
 /** The session values an exercise actually runs with, after defaults. */
