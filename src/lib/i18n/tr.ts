@@ -3219,6 +3219,8 @@ export const TR: Record<string, string> = {
 		"A1.1'den C2.2'ye bütün kitaplar baştan sona yeniden okundu ve gözden geçirildi. Bir kitap indirdiysen yeniden indir.",
 	"One comic corrected so that Max’s story matches the other books.":
 		"Max’in hikâyesi diğer kitaplarla uyuşsun diye bir çizgi roman düzeltildi.",
+	"Every word on the word pages now has a picture card.":
+		"Kelime sayfalarındaki her kelimenin artık resimli bir kartı var.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Baştan sona yeniden okundu ve yapay zekâ (Claude Fable 5.2) ile gözden geçirildi.",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

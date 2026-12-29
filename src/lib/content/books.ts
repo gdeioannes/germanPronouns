@@ -169,8 +169,9 @@ export const GERMAN_BOOK_COURSE = 'de_cert_a1';
  * en_cert_a1 <Level> --web).
  */
 const ENGLISH_FIRST = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-11', note: tk('First printing.') };
-/** B1.1 and B1.2: their first printing, a few days after the A books. */
-const ENGLISH_B1 = { n: 1, label: '1.ª edición, diciembre 2026', date: '2026-12-15', note: tk('First printing.') };
+/** B1.1 and B1.2, 29 December 2026: the 254 words that printed as a plain list got their picture cards (228 new drawings). */
+const ENGLISH_B1 = { n: 2, label: '2.ª edición, diciembre 2026', date: '2026-12-29', note: tk('Every word on the word pages now has a picture card.') };
+const ENGLISH_B1_EARLIER: BookPrinting[] = [{ n: 1, date: '2026-12-15', pages: 198, note: tk('First printing.') }];
 /** B2.1 and B2.2, 20 December 2026: app and books read again line by line and corrected, in Spanish and Portuguese. */
 const ENGLISH_B2 = { n: 2, label: '2.ª edición, diciembre 2026', date: '2026-12-20', note: REVISED_NOTE };
 const ENGLISH_B2_EARLIER: BookPrinting[] = [{ n: 1, date: '2026-12-19', pages: 198, note: tk('First printing.') }];
@@ -184,8 +185,8 @@ export const ENGLISH_BOOKS: BookEntry[] = [
 	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, local: { pt: 53, ar: 56 }, edition: ENGLISH_FIRST },
 	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, local: { pt: 50, ar: 53 }, edition: ENGLISH_A2_1, earlier: ENGLISH_A2_1_EARLIER },
 	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, local: { pt: 56, ar: 59 }, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 52, pages: 198, local: { pt: 46, ar: 49 }, edition: ENGLISH_B1 },
-	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 49, pages: 198, local: { pt: 45, ar: 48 }, edition: ENGLISH_B1 },
+	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 51, pages: 198, local: { pt: 52, ar: 54 }, edition: ENGLISH_B1, earlier: ENGLISH_B1_EARLIER },
+	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 52, pages: 198, local: { pt: 52, ar: 56 }, edition: ENGLISH_B1, earlier: ENGLISH_B1_EARLIER },
 	{ course: 'en_cert_a1', level: 'B2.1', file: 'b2_1', cover: 'en-b2-1', sub: 'Turning Points', mb: 53, pages: 198, local: { pt: 53, ar: 57 }, edition: ENGLISH_B2_1, earlier: ENGLISH_B2_1_EARLIER },
 	{ course: 'en_cert_a1', level: 'B2.2', file: 'b2_2', cover: 'en-b2-2', sub: 'Ideas and Arguments', mb: 51, pages: 198, local: { pt: 51, ar: 54 }, edition: ENGLISH_B2, earlier: ENGLISH_B2_EARLIER }
 ];

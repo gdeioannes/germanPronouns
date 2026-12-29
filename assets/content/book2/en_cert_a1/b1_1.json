@@ -159,7 +159,8 @@
 							},
 							{
 								"de": "shipwreck",
-								"en": "naufragio, barco hundido"
+								"en": "naufragio, barco hundido",
+								"image": "enb_shipwreck"
 							},
 							{
 								"de": "buoy",
@@ -178,7 +179,8 @@
 						"items": [
 							{
 								"de": "keeper",
-								"en": "guardafaro, guardián"
+								"en": "guardafaro, guardián",
+								"image": "enb_keeper"
 							},
 							{
 								"de": "logbook",
@@ -192,31 +194,38 @@
 							},
 							{
 								"de": "beacon",
-								"en": "baliza, faro de señales"
+								"en": "baliza, faro de señales",
+								"image": "enb_beacon"
 							},
 							{
 								"de": "gale",
-								"en": "vendaval"
+								"en": "vendaval",
+								"image": "enb_gale"
 							},
 							{
 								"de": "gust",
-								"en": "ráfaga"
+								"en": "ráfaga",
+								"image": "enb_gust"
 							},
 							{
 								"de": "mist",
-								"en": "neblina"
+								"en": "neblina",
+								"image": "bk_nebel"
 							},
 							{
 								"de": "overcast",
-								"en": "nublado, cubierto"
+								"en": "nublado, cubierto",
+								"image": "enb_overcast"
 							},
 							{
 								"de": "current",
-								"en": "corriente (del agua)"
+								"en": "corriente (del agua)",
+								"image": "enb_current"
 							},
 							{
 								"de": "hazard",
-								"en": "peligro, riesgo"
+								"en": "peligro, riesgo",
+								"image": "enb_hazard"
 							}
 						]
 					},
@@ -225,31 +234,38 @@
 						"items": [
 							{
 								"de": "decade",
-								"en": "década"
+								"en": "década",
+								"image": "enb_decade"
 							},
 							{
 								"de": "anniversary",
-								"en": "aniversario"
+								"en": "aniversario",
+								"image": "enb_anniversary"
 							},
 							{
 								"de": "entry",
-								"en": "anotación, entrada"
+								"en": "anotación, entrada",
+								"image": "enb_entry"
 							},
 							{
 								"de": "rescue",
-								"en": "rescate"
+								"en": "rescate",
+								"image": "enb_rescue"
 							},
 							{
 								"de": "survivor",
-								"en": "sobreviviente"
+								"en": "sobreviviente",
+								"image": "enb_survivor"
 							},
 							{
 								"de": "donation",
-								"en": "donación"
+								"en": "donación",
+								"image": "enb_donation"
 							},
 							{
 								"de": "restoration",
-								"en": "restauración"
+								"en": "restauración",
+								"image": "sanierung"
 							},
 							{
 								"de": "hourglass",
@@ -1622,39 +1638,48 @@
 						"items": [
 							{
 								"de": "slavery",
-								"en": "esclavitud"
+								"en": "esclavitud",
+								"image": "enb_slavery"
 							},
 							{
 								"de": "freedom",
-								"en": "libertad"
+								"en": "libertad",
+								"image": "enb_freedom"
 							},
 							{
 								"de": "escape",
-								"en": "fuga, huida"
+								"en": "fuga, huida",
+								"image": "enb_escape"
 							},
 							{
 								"de": "courage",
-								"en": "valor"
+								"en": "valor",
+								"image": "enb_courage"
 							},
 							{
 								"de": "abolitionist",
-								"en": "abolicionista"
+								"en": "abolicionista",
+								"image": "enb_abolitionist"
 							},
 							{
 								"de": "fugitive",
-								"en": "fugitivo"
+								"en": "fugitivo",
+								"image": "enb_fugitive"
 							},
 							{
 								"de": "society",
-								"en": "sociedad, asociación"
+								"en": "sociedad, asociación",
+								"image": "enb_society"
 							},
 							{
 								"de": "law",
-								"en": "ley"
+								"en": "ley",
+								"image": "gesetz"
 							},
 							{
 								"de": "journey",
-								"en": "viaje"
+								"en": "viaje",
+								"image": "enb_journey"
 							}
 						]
 					},
@@ -1668,15 +1693,18 @@
 							},
 							{
 								"de": "exhibition",
-								"en": "exposición"
+								"en": "exposición",
+								"image": "bk_ausstellung"
 							},
 							{
 								"de": "curator",
-								"en": "curador, curadora"
+								"en": "curador, curadora",
+								"image": "enb_curator"
 							},
 							{
 								"de": "artifact",
-								"en": "objeto histórico"
+								"en": "objeto histórico",
+								"image": "enb_artifact"
 							},
 							{
 								"de": "archive",
@@ -1690,7 +1718,8 @@
 							},
 							{
 								"de": "replica",
-								"en": "réplica"
+								"en": "réplica",
+								"image": "enb_replica"
 							},
 							{
 								"de": "souvenir",
@@ -3078,19 +3107,23 @@
 						"items": [
 							{
 								"de": "daylight",
-								"en": "luz del día"
+								"en": "luz del día",
+								"image": "enb_daylight"
 							},
 							{
 								"de": "frostbite",
-								"en": "congelación (de la piel)"
+								"en": "congelación (de la piel)",
+								"image": "enb_frostbite"
 							},
 							{
 								"de": "wind chill",
-								"en": "sensación térmica por el viento"
+								"en": "sensación térmica por el viento",
+								"image": "enb_wind_chill"
 							},
 							{
 								"de": "thaw",
-								"en": "deshielo"
+								"en": "deshielo",
+								"image": "enb_thaw"
 							},
 							{
 								"de": "icicle",
@@ -3099,11 +3132,13 @@
 							},
 							{
 								"de": "insulation",
-								"en": "aislamiento"
+								"en": "aislamiento",
+								"image": "enb_insulation"
 							},
 							{
 								"de": "layer",
-								"en": "capa (de ropa)"
+								"en": "capa (de ropa)",
+								"image": "enb_layer"
 							},
 							{
 								"de": "heater",
@@ -3112,7 +3147,8 @@
 							},
 							{
 								"de": "scraper",
-								"en": "raspador (de hielo)"
+								"en": "raspador (de hielo)",
+								"image": "enb_scraper"
 							}
 						]
 					},
@@ -3121,39 +3157,48 @@
 						"items": [
 							{
 								"de": "routine",
-								"en": "rutina"
+								"en": "rutina",
+								"image": "enb_routine"
 							},
 							{
 								"de": "habit",
-								"en": "costumbre, hábito"
+								"en": "costumbre, hábito",
+								"image": "enb_habit"
 							},
 							{
 								"de": "custom",
-								"en": "costumbre (de un país)"
+								"en": "costumbre (de un país)",
+								"image": "enb_custom"
 							},
 							{
 								"de": "adapt",
-								"en": "adaptarse"
+								"en": "adaptarse",
+								"image": "enb_adapt"
 							},
 							{
 								"de": "adjust",
-								"en": "ajustarse"
+								"en": "ajustarse",
+								"image": "enb_adjust"
 							},
 							{
 								"de": "newcomer",
-								"en": "recién llegado"
+								"en": "recién llegado",
+								"image": "enb_newcomer"
 							},
 							{
 								"de": "climate",
-								"en": "clima"
+								"en": "clima",
+								"image": "enb_climate"
 							},
 							{
 								"de": "lifestyle",
-								"en": "estilo de vida"
+								"en": "estilo de vida",
+								"image": "enb_lifestyle"
 							},
 							{
 								"de": "commute",
-								"en": "trayecto al trabajo"
+								"en": "trayecto al trabajo",
+								"image": "enb_commute"
 							}
 						]
 					}
@@ -4545,43 +4590,53 @@
 							},
 							{
 								"de": "resident",
-								"en": "habitante, residente"
+								"en": "habitante, residente",
+								"image": "einwohner"
 							},
 							{
 								"de": "mayor",
-								"en": "alcalde, alcaldesa"
+								"en": "alcalde, alcaldesa",
+								"image": "enb_mayor"
 							},
 							{
 								"de": "toll",
-								"en": "peaje"
+								"en": "peaje",
+								"image": "enb_toll"
 							},
 							{
 								"de": "staging area",
-								"en": "zona de espera (donde los carros esperan el túnel)"
+								"en": "zona de espera (donde los carros esperan el túnel)",
+								"image": "enb_staging_area"
 							},
 							{
 								"de": "permit",
-								"en": "permiso"
+								"en": "permiso",
+								"image": "genehmigung"
 							},
 							{
 								"de": "convoy",
-								"en": "convoy, caravana"
+								"en": "convoy, caravana",
+								"image": "enb_convoy"
 							},
 							{
 								"de": "isolation",
-								"en": "aislamiento"
+								"en": "aislamiento",
+								"image": "enb_isolation"
 							},
 							{
 								"de": "privacy",
-								"en": "privacidad"
+								"en": "privacidad",
+								"image": "enb_privacy"
 							},
 							{
 								"de": "silence",
-								"en": "silencio"
+								"en": "silencio",
+								"image": "enb_silence"
 							},
 							{
 								"de": "drawback",
-								"en": "desventaja, inconveniente"
+								"en": "desventaja, inconveniente",
+								"image": "enb_drawback"
 							}
 						]
 					},
@@ -4590,7 +4645,8 @@
 						"items": [
 							{
 								"de": "lottery",
-								"en": "lotería"
+								"en": "lotería",
+								"image": "enb_lottery"
 							},
 							{
 								"de": "yacht",
@@ -4604,27 +4660,33 @@
 							},
 							{
 								"de": "treasure",
-								"en": "tesoro"
+								"en": "tesoro",
+								"image": "enb_treasure"
 							},
 							{
 								"de": "fortune",
-								"en": "fortuna"
+								"en": "fortuna",
+								"image": "enb_fortune"
 							},
 							{
 								"de": "opportunity",
-								"en": "oportunidad"
+								"en": "oportunidad",
+								"image": "enb_opportunity"
 							},
 							{
 								"de": "option",
-								"en": "opción"
+								"en": "opción",
+								"image": "enb_option"
 							},
 							{
 								"de": "choice",
-								"en": "elección"
+								"en": "elección",
+								"image": "entscheidung"
 							},
 							{
 								"de": "daydream",
-								"en": "ensueño"
+								"en": "ensueño",
+								"image": "enb_daydream"
 							}
 						]
 					}
@@ -5955,19 +6017,23 @@
 							},
 							{
 								"de": "claim",
-								"en": "reclamación, reclamo"
+								"en": "reclamación, reclamo",
+								"image": "enb_claim"
 							},
 							{
 								"de": "belongings",
-								"en": "pertenencias"
+								"en": "pertenencias",
+								"image": "gepaeck"
 							},
 							{
 								"de": "counter",
-								"en": "mostrador"
+								"en": "mostrador",
+								"image": "check-in-schalter"
 							},
 							{
 								"de": "airline",
-								"en": "aerolínea"
+								"en": "aerolínea",
+								"image": "enb_airline"
 							},
 							{
 								"de": "crayon",
@@ -5976,7 +6042,8 @@
 							},
 							{
 								"de": "tag",
-								"en": "etiqueta (de equipaje)"
+								"en": "etiqueta (de equipaje)",
+								"image": "enb_tag"
 							}
 						]
 					},
@@ -5985,43 +6052,53 @@
 						"items": [
 							{
 								"de": "certainty",
-								"en": "certeza"
+								"en": "certeza",
+								"image": "enb_certainty"
 							},
 							{
 								"de": "possibility",
-								"en": "posibilidad"
+								"en": "posibilidad",
+								"image": "enb_possibility"
 							},
 							{
 								"de": "assumption",
-								"en": "suposición"
+								"en": "suposición",
+								"image": "enb_assumption"
 							},
 							{
 								"de": "impression",
-								"en": "impresión"
+								"en": "impresión",
+								"image": "enb_impression"
 							},
 							{
 								"de": "explanation",
-								"en": "explicación"
+								"en": "explicación",
+								"image": "enb_explanation"
 							},
 							{
 								"de": "proof",
-								"en": "prueba"
+								"en": "prueba",
+								"image": "enb_proof"
 							},
 							{
 								"de": "conclusion",
-								"en": "conclusión"
+								"en": "conclusión",
+								"image": "enb_conclusion"
 							},
 							{
 								"de": "hint",
-								"en": "pista, indicio"
+								"en": "pista, indicio",
+								"image": "enb_hint"
 							},
 							{
 								"de": "initials",
-								"en": "iniciales"
+								"en": "iniciales",
+								"image": "enb_initials"
 							},
 							{
 								"de": "handwriting",
-								"en": "letra (a mano)"
+								"en": "letra (a mano)",
+								"image": "enb_handwriting"
 							}
 						]
 					}
@@ -7419,11 +7496,13 @@
 							},
 							{
 								"de": "listener",
-								"en": "oyente"
+								"en": "oyente",
+								"image": "enb_listener"
 							},
 							{
 								"de": "bulletin",
-								"en": "boletín"
+								"en": "boletín",
+								"image": "enb_bulletin"
 							},
 							{
 								"de": "script",
@@ -7437,11 +7516,13 @@
 							},
 							{
 								"de": "comedy",
-								"en": "comedia, programa de humor"
+								"en": "comedia, programa de humor",
+								"image": "enb_comedy"
 							},
 							{
 								"de": "advertising",
-								"en": "publicidad"
+								"en": "publicidad",
+								"image": "enb_advertising"
 							}
 						]
 					},
@@ -7450,11 +7531,13 @@
 						"items": [
 							{
 								"de": "fiction",
-								"en": "ficción"
+								"en": "ficción",
+								"image": "enb_fiction"
 							},
 							{
 								"de": "source",
-								"en": "fuente"
+								"en": "fuente",
+								"image": "enb_source"
 							},
 							{
 								"de": "historian",
@@ -7463,11 +7546,13 @@
 							},
 							{
 								"de": "novel",
-								"en": "novela"
+								"en": "novela",
+								"image": "bk_roman"
 							},
 							{
 								"de": "government",
-								"en": "gobierno"
+								"en": "gobierno",
+								"image": "regierung"
 							},
 							{
 								"de": "creature",
@@ -7481,15 +7566,18 @@
 							},
 							{
 								"de": "drama",
-								"en": "drama"
+								"en": "drama",
+								"image": "enb_drama"
 							},
 							{
 								"de": "program",
-								"en": "programa"
+								"en": "programa",
+								"image": "enb_program"
 							},
 							{
 								"de": "exaggeration",
-								"en": "exageración"
+								"en": "exageración",
+								"image": "enb_exaggeration"
 							}
 						]
 					}
@@ -8950,11 +9038,13 @@
 						"items": [
 							{
 								"de": "buyer",
-								"en": "comprador"
+								"en": "comprador",
+								"image": "enb_buyer"
 							},
 							{
 								"de": "deal",
-								"en": "trato, acuerdo"
+								"en": "trato, acuerdo",
+								"image": "enb_deal"
 							},
 							{
 								"de": "collector",
@@ -8968,27 +9058,33 @@
 							},
 							{
 								"de": "second-hand",
-								"en": "de segunda mano"
+								"en": "de segunda mano",
+								"image": "enb_second_hand"
 							},
 							{
 								"de": "flea market",
-								"en": "mercado de pulgas"
+								"en": "mercado de pulgas",
+								"image": "enb_flea_market"
 							},
 							{
 								"de": "yard sale",
-								"en": "venta de garaje"
+								"en": "venta de garaje",
+								"image": "enb_yard_sale"
 							},
 							{
 								"de": "for sale",
-								"en": "en venta"
+								"en": "en venta",
+								"image": "enb_for_sale"
 							},
 							{
 								"de": "sold out",
-								"en": "agotado"
+								"en": "agotado",
+								"image": "enb_sold_out"
 							},
 							{
 								"de": "vintage",
-								"en": "de época, vintage"
+								"en": "de época, vintage",
+								"image": "enb_vintage"
 							}
 						]
 					}
@@ -10467,7 +10563,8 @@
 							},
 							{
 								"de": "coastline",
-								"en": "costa, litoral"
+								"en": "costa, litoral",
+								"image": "enb_coastline"
 							}
 						]
 					},
@@ -10481,39 +10578,48 @@
 							},
 							{
 								"de": "settlement",
-								"en": "asentamiento"
+								"en": "asentamiento",
+								"image": "enb_settlement"
 							},
 							{
 								"de": "founder",
-								"en": "fundador"
+								"en": "fundador",
+								"image": "enb_founder"
 							},
 							{
 								"de": "hometown",
-								"en": "ciudad natal"
+								"en": "ciudad natal",
+								"image": "enb_hometown"
 							},
 							{
 								"de": "attraction",
-								"en": "atracción"
+								"en": "atracción",
+								"image": "enb_attraction"
 							},
 							{
 								"de": "coin toss",
-								"en": "sorteo con moneda"
+								"en": "sorteo con moneda",
+								"image": "enb_coin_toss"
 							},
 							{
 								"de": "comparison",
-								"en": "comparación"
+								"en": "comparación",
+								"image": "enb_comparison"
 							},
 							{
 								"de": "difference",
-								"en": "diferencia"
+								"en": "diferencia",
+								"image": "enb_difference"
 							},
 							{
 								"de": "similarity",
-								"en": "parecido"
+								"en": "parecido",
+								"image": "enb_similarity"
 							},
 							{
 								"de": "opposite",
-								"en": "opuesto"
+								"en": "opuesto",
+								"image": "enb_opposite"
 							}
 						]
 					}
@@ -12015,11 +12121,13 @@
 							},
 							{
 								"de": "safety lesson",
-								"en": "clase de seguridad"
+								"en": "clase de seguridad",
+								"image": "enb_safety_lesson"
 							},
 							{
 								"de": "advice",
-								"en": "consejo"
+								"en": "consejo",
+								"image": "ratschlag"
 							},
 							{
 								"de": "savings",
@@ -13485,7 +13593,7 @@
 							{
 								"de": "wage",
 								"en": "pago por hora",
-								"image": "gehalt"
+								"image": "enb_wage"
 							},
 							{
 								"de": "raise",

@@ -3500,6 +3500,8 @@ export const AR: Record<string, string> = {
 		"أُعيدت قراءة كل الكتب من A1.1 إلى C2.2 من أولها إلى آخرها ونُقّحت. إذا كنت قد نزّلت كتابًا فنزّله من جديد.",
 	"One comic corrected so that Max’s story matches the other books.":
 		"صُحّحت قصة مصوّرة واحدة لتتّفق قصة Max مع الكتب الأخرى.",
+	"Every word on the word pages now has a picture card.":
+		"صار لكل كلمة في صفحات الكلمات بطاقة مصوّرة.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"أُعيدت قراءته من أوله إلى آخره ونُقّح بالذكاء الاصطناعي (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

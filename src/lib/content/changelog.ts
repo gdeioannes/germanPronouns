@@ -82,6 +82,35 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2026-12-29",
+    course: "en_cert_a1",
+    title: "Libros B1: cada palabra tiene su dibujo",
+    items: [
+      "En los libros B1.1 y B1.2, todas las palabras de la página de palabras de cada capítulo tienen ahora una tarjeta con dibujo. Antes, 254 palabras salían solo en una lista de texto debajo de las tarjetas: casi una de cada tres.",
+      "Hay 228 dibujos nuevos. Muchas son ideas y no cosas, así que cada una tiene una escena pequeña: un pescador que abre mucho los brazos con un pez diminuto para «exaggeration», un eslabón roto en una cadena para «weakness», una persona que mira el tren que se va para «regret».",
+      "Los dos libros se imprimieron otra vez: es la 2.ª edición, en español, portugués y árabe. Si descargaste el PDF antes, vuelve a descargarlo.",
+      "Cómo se hizo: con IA. Las descripciones las escribió Claude Fable 5.2 y los dibujos los hizo un modelo de imágenes (Gemini). Se miró cada dibujo y se repitieron los que salieron mal.",
+    ],
+    pt: {
+      title: "Livros B1: cada palavra tem o seu desenho",
+      items: [
+        "Nos livros B1.1 e B1.2, todas as palavras da página de palavras de cada capítulo agora têm um cartão com desenho. Antes, 254 palavras apareciam só em uma lista de texto embaixo dos cartões: quase uma em cada três.",
+        "São 228 desenhos novos. Muitas são ideias e não coisas, então cada uma tem uma cena pequena: um pescador que abre bem os braços com um peixe minúsculo para “exaggeration”, um elo quebrado em uma corrente para “weakness”, uma pessoa que olha o trem indo embora para “regret”.",
+        "Os dois livros foram impressos de novo: é a 2.ª edição, em espanhol, português e árabe. Se você baixou o PDF antes, baixe de novo.",
+        "Como foi feito: com IA. As descrições foram escritas pelo Claude Fable 5.2 e os desenhos foram feitos por um modelo de imagens (Gemini). Cada desenho foi conferido e os que saíram ruins foram refeitos.",
+      ],
+    },
+    ar: {
+      title: "كتابا B1: لكل كلمة رسمتها",
+      items: [
+        "في كتابَي B1.1 وB1.2، صار لكل كلمة في صفحة الكلمات من كل فصل بطاقة مصوّرة. قبل ذلك كانت 254 كلمة تظهر في قائمة نصية فقط تحت البطاقات: نحو كلمة من كل ثلاث.",
+        "هناك 228 رسمة جديدة. كثير من هذه الكلمات أفكار لا أشياء، فلكل واحدة مشهد صغير: صيّاد يفتح ذراعيه واسعًا ومعه سمكة صغيرة جدًا لكلمة «exaggeration»، وحلقة مكسورة في سلسلة لكلمة «weakness»، وشخص ينظر إلى قطار يغادر من دونه لكلمة «regret».",
+        "طُبع الكتابان من جديد: هذه الطبعة الثانية، بالإسبانية والبرتغالية والعربية. إذا كنت قد نزّلت ملف PDF من قبل فنزّله مرة أخرى.",
+        "كيف صُنعت: بمساعدة الذكاء الاصطناعي. كتب Claude Fable 5.2 الأوصاف، ورسم الصور نموذج للصور (Gemini). فُحصت كل رسمة وأُعيد رسم ما لم يخرج جيدًا.",
+      ],
+    },
+  },
+  {
     date: "2026-12-20",
     course: "all",
     title: "Print just the chapter you need",
@@ -125,35 +154,6 @@ export const changelog: ChangelogEntry[] = [
   },
   {
     date: "2026-12-20",
-    course: "en_cert_a1",
-    title: "B2 revisado línea por línea: ejercicios, libros y audio",
-    items: [
-      "Leímos otra vez todo el nivel B2, en la aplicación y en los dos libros, y corregimos lo que encontramos: unas 140 correcciones en los ejercicios y unas 450 en los libros.",
-      "Lo más frecuente: preguntas en las que cabían dos respuestas, la respuesta correcta siempre en el mismo lugar, ejercicios de los libros que repetían palabra por palabra los ejemplos de la página de gramática (ahora llevan frases nuevas) y explicaciones que no coincidían con el ejercicio.",
-      "El español es ahora más neutro: «extrañar» en lugar de «echar de menos», «rápido» en lugar de «deprisa», «carro» en lugar de «auto».",
-      "Los datos de las historias verdaderas se comprobaron de nuevo. Se corrigieron tres: el año de la carta de Gideon (1962), una frase sobre Seattle después del incendio y otra sobre los primeros carros eléctricos. Se quitaron dos cifras que no pudimos confirmar.",
-      "Los libros B2.1 y B2.2 salen en 2.ª edición con estas correcciones, y ahora todas sus palabras y frases tienen audio.",
-      "Cómo se hizo: con IA (Claude Fable 5.2).",
-    ],
-    pt: {
-      title: "B2 revisado linha por linha: exercícios, livros e áudio",
-      items: [
-        "Lemos de novo todo o nível B2, no aplicativo e nos dois livros, e corrigimos o que encontramos: cerca de 140 correções nos exercícios e cerca de 450 nos livros.",
-        "O mais frequente: perguntas em que cabiam duas respostas, a resposta certa sempre no mesmo lugar, exercícios dos livros que repetiam palavra por palavra os exemplos da página de gramática (agora trazem frases novas) e explicações que não combinavam com o exercício.",
-        "A versão em português também foi lida inteira, linha por linha: cerca de 400 correções. Tiramos palavras que tinham ficado em espanhol («Hoy», «Escucha»), trocamos formas de Portugal por formas do Brasil («se diz» em vez de «diz-se») e corrigimos traduções de palavras. Os títulos dos exercícios do B2 agora aparecem em português.",
-        "Os dados das histórias verdadeiras foram conferidos de novo. Três foram corrigidos: o ano da carta de Gideon (1962), uma frase sobre Seattle depois do incêndio e outra sobre os primeiros carros elétricos. Tiramos dois números que não conseguimos confirmar.",
-        "Os livros B2.1 e B2.2 saem em 2.ª edição com essas correções, e agora todas as palavras e frases deles têm áudio.",
-        "Como foi feito: com IA (Claude Fable 5.2).",
-      ],
-    },
-  },
-  {
-    date: "2026-12-20",
-    course: "en_cert_a1",
-    title: "El curso de inglés, ahora en árabe",
-    highlight: true,
-  {
-    date: "2026-12-20",
     course: "all",
     title: "Two-sided printing that works like the book",
     items: [
@@ -194,6 +194,35 @@ export const changelog: ChangelogEntry[] = [
       ],
     },
   },
+  {
+    date: "2026-12-20",
+    course: "en_cert_a1",
+    title: "B2 revisado línea por línea: ejercicios, libros y audio",
+    items: [
+      "Leímos otra vez todo el nivel B2, en la aplicación y en los dos libros, y corregimos lo que encontramos: unas 140 correcciones en los ejercicios y unas 450 en los libros.",
+      "Lo más frecuente: preguntas en las que cabían dos respuestas, la respuesta correcta siempre en el mismo lugar, ejercicios de los libros que repetían palabra por palabra los ejemplos de la página de gramática (ahora llevan frases nuevas) y explicaciones que no coincidían con el ejercicio.",
+      "El español es ahora más neutro: «extrañar» en lugar de «echar de menos», «rápido» en lugar de «deprisa», «carro» en lugar de «auto».",
+      "Los datos de las historias verdaderas se comprobaron de nuevo. Se corrigieron tres: el año de la carta de Gideon (1962), una frase sobre Seattle después del incendio y otra sobre los primeros carros eléctricos. Se quitaron dos cifras que no pudimos confirmar.",
+      "Los libros B2.1 y B2.2 salen en 2.ª edición con estas correcciones, y ahora todas sus palabras y frases tienen audio.",
+      "Cómo se hizo: con IA (Claude Fable 5.2).",
+    ],
+    pt: {
+      title: "B2 revisado linha por linha: exercícios, livros e áudio",
+      items: [
+        "Lemos de novo todo o nível B2, no aplicativo e nos dois livros, e corrigimos o que encontramos: cerca de 140 correções nos exercícios e cerca de 450 nos livros.",
+        "O mais frequente: perguntas em que cabiam duas respostas, a resposta certa sempre no mesmo lugar, exercícios dos livros que repetiam palavra por palavra os exemplos da página de gramática (agora trazem frases novas) e explicações que não combinavam com o exercício.",
+        "A versão em português também foi lida inteira, linha por linha: cerca de 400 correções. Tiramos palavras que tinham ficado em espanhol («Hoy», «Escucha»), trocamos formas de Portugal por formas do Brasil («se diz» em vez de «diz-se») e corrigimos traduções de palavras. Os títulos dos exercícios do B2 agora aparecem em português.",
+        "Os dados das histórias verdadeiras foram conferidos de novo. Três foram corrigidos: o ano da carta de Gideon (1962), uma frase sobre Seattle depois do incêndio e outra sobre os primeiros carros elétricos. Tiramos dois números que não conseguimos confirmar.",
+        "Os livros B2.1 e B2.2 saem em 2.ª edição com essas correções, e agora todas as palavras e frases deles têm áudio.",
+        "Como foi feito: com IA (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
+    date: "2026-12-20",
+    course: "en_cert_a1",
+    title: "El curso de inglés, ahora en árabe",
+    highlight: true,
     items: [
       "Desde hoy, el curso entero también se explica en árabe, en languagequiz.org/ar/ingles: los 346 ejercicios de A1.1 a B2.2, cada lección y los ocho libros en PDF, gratis.",
       "No es el curso en español traducido: está pensado para quien habla árabe. Donde el español compara con el español, el árabe compara con el árabe: el verbo to be que la frase árabe no necesita, a y an, it para las cosas, el adjetivo delante del sustantivo.",

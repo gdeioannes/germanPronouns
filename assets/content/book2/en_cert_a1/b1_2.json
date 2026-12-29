@@ -114,39 +114,48 @@
 						"items": [
 							{
 								"de": "interviewer",
-								"en": "entrevistador"
+								"en": "entrevistador",
+								"image": "enb_interviewer"
 							},
 							{
 								"de": "candidate",
-								"en": "candidato"
+								"en": "candidato",
+								"image": "enb_candidate"
 							},
 							{
 								"de": "recruiter",
-								"en": "reclutador"
+								"en": "reclutador",
+								"image": "enb_recruiter"
 							},
 							{
 								"de": "qualification",
-								"en": "título, requisito"
+								"en": "título, requisito",
+								"image": "bk_zeugnis"
 							},
 							{
 								"de": "background",
-								"en": "trayectoria, formación"
+								"en": "trayectoria, formación",
+								"image": "lebenslauf"
 							},
 							{
 								"de": "strength",
-								"en": "punto fuerte"
+								"en": "punto fuerte",
+								"image": "enb_strength"
 							},
 							{
 								"de": "weakness",
-								"en": "punto débil"
+								"en": "punto débil",
+								"image": "enb_weakness"
 							},
 							{
 								"de": "opening",
-								"en": "vacante"
+								"en": "vacante",
+								"image": "stelle"
 							},
 							{
 								"de": "trial period",
-								"en": "período de prueba"
+								"en": "período de prueba",
+								"image": "enb_trial_period"
 							},
 							{
 								"de": "handshake",
@@ -160,11 +169,13 @@
 							},
 							{
 								"de": "feedback",
-								"en": "comentarios (sobre tu trabajo)"
+								"en": "comentarios (sobre tu trabajo)",
+								"image": "enb_feedback"
 							},
 							{
 								"de": "job description",
-								"en": "descripción del puesto"
+								"en": "descripción del puesto",
+								"image": "enb_job_description"
 							}
 						]
 					},
@@ -228,23 +239,28 @@
 						"items": [
 							{
 								"de": "coworking space",
-								"en": "espacio de coworking"
+								"en": "espacio de coworking",
+								"image": "enb_coworking_space"
 							},
 							{
 								"de": "freelancer",
-								"en": "trabajador independiente"
+								"en": "trabajador independiente",
+								"image": "enb_freelancer"
 							},
 							{
 								"de": "startup",
-								"en": "empresa nueva (startup)"
+								"en": "empresa nueva (startup)",
+								"image": "enb_startup"
 							},
 							{
 								"de": "membership",
-								"en": "membresía"
+								"en": "membresía",
+								"image": "enb_membership"
 							},
 							{
 								"de": "day pass",
-								"en": "pase por un día"
+								"en": "pase por un día",
+								"image": "enb_day_pass"
 							},
 							{
 								"de": "bat",
@@ -258,7 +274,8 @@
 							},
 							{
 								"de": "swarm",
-								"en": "nube, enjambre"
+								"en": "nube, enjambre",
+								"image": "enb_swarm"
 							},
 							{
 								"de": "tour guide",
@@ -1791,15 +1808,18 @@
 							},
 							{
 								"de": "disaster",
-								"en": "desastre"
+								"en": "desastre",
+								"image": "enb_disaster"
 							},
 							{
 								"de": "burst, burst",
-								"en": "reventar"
+								"en": "reventar",
+								"image": "enb_burst"
 							},
 							{
 								"de": "foundation",
-								"en": "cimientos"
+								"en": "cimientos",
+								"image": "enb_foundation"
 							},
 							{
 								"de": "wreckage",
@@ -1813,27 +1833,33 @@
 							},
 							{
 								"de": "rescue",
-								"en": "rescate"
+								"en": "rescate",
+								"image": "enb_rescue"
 							},
 							{
 								"de": "cleanup",
-								"en": "limpieza"
+								"en": "limpieza",
+								"image": "enb_cleanup"
 							},
 							{
 								"de": "victim",
-								"en": "víctima"
+								"en": "víctima",
+								"image": "enb_victim"
 							},
 							{
 								"de": "court",
-								"en": "tribunal"
+								"en": "tribunal",
+								"image": "enb_court"
 							},
 							{
 								"de": "auditor",
-								"en": "auditor"
+								"en": "auditor",
+								"image": "enb_auditor"
 							},
 							{
 								"de": "structure",
-								"en": "estructura"
+								"en": "estructura",
+								"image": "enb_structure"
 							}
 						]
 					},
@@ -1902,7 +1928,8 @@
 						"items": [
 							{
 								"de": "salon",
-								"en": "peluquería, salón"
+								"en": "peluquería, salón",
+								"image": "enb_salon"
 							},
 							{
 								"de": "stylist",
@@ -1911,7 +1938,8 @@
 							},
 							{
 								"de": "haircut",
-								"en": "corte de pelo"
+								"en": "corte de pelo",
+								"image": "enb_haircut"
 							},
 							{
 								"de": "manicure",
@@ -1925,19 +1953,23 @@
 							},
 							{
 								"de": "plumber",
-								"en": "plomero"
+								"en": "plomero",
+								"image": "enb_plumber"
 							},
 							{
 								"de": "electrician",
-								"en": "electricista"
+								"en": "electricista",
+								"image": "enb_electrician"
 							},
 							{
 								"de": "repair shop",
-								"en": "taller de reparaciones"
+								"en": "taller de reparaciones",
+								"image": "enb_repair_shop"
 							},
 							{
 								"de": "dry cleaning",
-								"en": "tintorería"
+								"en": "tintorería",
+								"image": "enb_dry_cleaning"
 							}
 						]
 					}
@@ -3479,27 +3511,33 @@
 						"items": [
 							{
 								"de": "gate agent",
-								"en": "agente de la puerta de embarque"
+								"en": "agente de la puerta de embarque",
+								"image": "enb_gate_agent"
 							},
 							{
 								"de": "rebooking",
-								"en": "cambio de reserva"
+								"en": "cambio de reserva",
+								"image": "enb_rebooking"
 							},
 							{
 								"de": "standby",
-								"en": "lista de espera"
+								"en": "lista de espera",
+								"image": "enb_standby"
 							},
 							{
 								"de": "voucher",
-								"en": "cupón, bono"
+								"en": "cupón, bono",
+								"image": "enb_voucher"
 							},
 							{
 								"de": "connecting flight",
-								"en": "vuelo de conexión"
+								"en": "vuelo de conexión",
+								"image": "enb_connecting_flight"
 							},
 							{
 								"de": "cancellation",
-								"en": "cancelación"
+								"en": "cancelación",
+								"image": "enb_cancellation"
 							},
 							{
 								"de": "runway",
@@ -3518,15 +3556,18 @@
 							},
 							{
 								"de": "turbulence",
-								"en": "turbulencia"
+								"en": "turbulencia",
+								"image": "enb_turbulence"
 							},
 							{
 								"de": "landing",
-								"en": "aterrizaje"
+								"en": "aterrizaje",
+								"image": "landung"
 							},
 							{
 								"de": "postpone",
-								"en": "posponer"
+								"en": "posponer",
+								"image": "enb_postpone"
 							}
 						]
 					},
@@ -3590,35 +3631,43 @@
 						"items": [
 							{
 								"de": "regret",
-								"en": "arrepentimiento, lamentar"
+								"en": "arrepentimiento, lamentar",
+								"image": "enb_regret"
 							},
 							{
 								"de": "waste",
-								"en": "desperdiciar"
+								"en": "desperdiciar",
+								"image": "enb_waste"
 							},
 							{
 								"de": "bad luck",
-								"en": "mala suerte"
+								"en": "mala suerte",
+								"image": "enb_bad_luck"
 							},
 							{
 								"de": "unlucky",
-								"en": "desafortunado"
+								"en": "desafortunado",
+								"image": "enb_unlucky"
 							},
 							{
 								"de": "chance",
-								"en": "oportunidad, posibilidad"
+								"en": "oportunidad, posibilidad",
+								"image": "chance"
 							},
 							{
 								"de": "opportunity",
-								"en": "oportunidad"
+								"en": "oportunidad",
+								"image": "enb_opportunity"
 							},
 							{
 								"de": "coincidence",
-								"en": "coincidencia"
+								"en": "coincidencia",
+								"image": "enb_coincidence"
 							},
 							{
 								"de": "blessing",
-								"en": "bendición, algo bueno"
+								"en": "bendición, algo bueno",
+								"image": "enb_blessing"
 							}
 						]
 					}
@@ -5089,47 +5138,58 @@
 							},
 							{
 								"de": "expedition",
-								"en": "expedición"
+								"en": "expedición",
+								"image": "enb_expedition"
 							},
 							{
 								"de": "mapmaker",
-								"en": "cartógrafo"
+								"en": "cartógrafo",
+								"image": "enb_mapmaker"
 							},
 							{
 								"de": "native",
-								"en": "nativo"
+								"en": "nativo",
+								"image": "enb_native"
 							},
 							{
 								"de": "inland",
-								"en": "hacia el interior"
+								"en": "hacia el interior",
+								"image": "enb_inland"
 							},
 							{
 								"de": "carve",
-								"en": "tallar"
+								"en": "tallar",
+								"image": "enb_carve"
 							},
 							{
 								"de": "vanish",
-								"en": "desaparecer"
+								"en": "desaparecer",
+								"image": "enb_vanish"
 							},
 							{
 								"de": "abandon",
-								"en": "abandonar"
+								"en": "abandonar",
+								"image": "enb_abandon"
 							},
 							{
 								"de": "evidence",
-								"en": "pruebas"
+								"en": "pruebas",
+								"image": "enb_evidence"
 							},
 							{
 								"de": "theory",
-								"en": "teoría"
+								"en": "teoría",
+								"image": "enb_theory"
 							},
 							{
 								"de": "ruins",
-								"en": "ruinas"
+								"en": "ruinas",
+								"image": "enb_ruins"
 							},
 							{
 								"de": "fate",
-								"en": "destino"
+								"en": "destino",
+								"image": "enb_fate"
 							}
 						]
 					},
@@ -5198,7 +5258,8 @@
 						"items": [
 							{
 								"de": "clue",
-								"en": "pista"
+								"en": "pista",
+								"image": "enb_clue"
 							},
 							{
 								"de": "suspect",
@@ -5217,23 +5278,28 @@
 							},
 							{
 								"de": "break into",
-								"en": "entrar por la fuerza"
+								"en": "entrar por la fuerza",
+								"image": "enb_break_into"
 							},
 							{
 								"de": "footprint",
-								"en": "huella (de pie)"
+								"en": "huella (de pie)",
+								"image": "enb_footprint"
 							},
 							{
 								"de": "mystery",
-								"en": "misterio"
+								"en": "misterio",
+								"image": "enb_mystery"
 							},
 							{
 								"de": "motive",
-								"en": "motivo"
+								"en": "motivo",
+								"image": "enb_motive"
 							},
 							{
 								"de": "college",
-								"en": "universidad"
+								"en": "universidad",
+								"image": "universitaet"
 							}
 						]
 					}
@@ -6727,7 +6793,8 @@
 							},
 							{
 								"de": "floodwater",
-								"en": "agua de la inundación"
+								"en": "agua de la inundación",
+								"image": "ueberschwemmung"
 							},
 							{
 								"de": "flooded street",
@@ -6741,19 +6808,23 @@
 							},
 							{
 								"de": "evacuation",
-								"en": "evacuación"
+								"en": "evacuación",
+								"image": "enb_evacuation"
 							},
 							{
 								"de": "buyout",
-								"en": "compra de propiedades"
+								"en": "compra de propiedades",
+								"image": "enb_buyout"
 							},
 							{
 								"de": "relief",
-								"en": "ayuda en un desastre"
+								"en": "ayuda en un desastre",
+								"image": "enb_relief"
 							},
 							{
 								"de": "water level",
-								"en": "nivel del agua"
+								"en": "nivel del agua",
+								"image": "enb_water_level"
 							},
 							{
 								"de": "debris",
@@ -6762,7 +6833,8 @@
 							},
 							{
 								"de": "homeowner",
-								"en": "dueño de una casa"
+								"en": "dueño de una casa",
+								"image": "enb_homeowner"
 							}
 						]
 					},
@@ -6811,7 +6883,8 @@
 							},
 							{
 								"de": "builder",
-								"en": "constructor"
+								"en": "constructor",
+								"image": "enb_builder"
 							}
 						]
 					},
@@ -6830,7 +6903,8 @@
 							},
 							{
 								"de": "wildfire",
-								"en": "incendio forestal"
+								"en": "incendio forestal",
+								"image": "enb_wildfire"
 							},
 							{
 								"de": "garbage can",
@@ -6859,19 +6933,23 @@
 							},
 							{
 								"de": "pollution",
-								"en": "contaminación"
+								"en": "contaminación",
+								"image": "enb_pollution"
 							},
 							{
 								"de": "carbon footprint",
-								"en": "huella de carbono"
+								"en": "huella de carbono",
+								"image": "enb_carbon_footprint"
 							},
 							{
 								"de": "renewable energy",
-								"en": "energía renovable"
+								"en": "energía renovable",
+								"image": "enb_renewable_energy"
 							},
 							{
 								"de": "endangered species",
-								"en": "especie en peligro de extinción"
+								"en": "especie en peligro de extinción",
+								"image": "enb_endangered_species"
 							}
 						]
 					}
@@ -8391,11 +8469,13 @@
 						"items": [
 							{
 								"de": "circulation",
-								"en": "tirada, número de ejemplares"
+								"en": "tirada, número de ejemplares",
+								"image": "enb_circulation"
 							},
 							{
 								"de": "classified ad",
-								"en": "anuncio clasificado"
+								"en": "anuncio clasificado",
+								"image": "enb_classified_ad"
 							},
 							{
 								"de": "article",
@@ -8409,11 +8489,13 @@
 							},
 							{
 								"de": "weekly",
-								"en": "semanario"
+								"en": "semanario",
+								"image": "enb_weekly"
 							},
 							{
 								"de": "subscriber",
-								"en": "suscriptor"
+								"en": "suscriptor",
+								"image": "enb_subscriber"
 							},
 							{
 								"de": "front page",
@@ -8422,23 +8504,28 @@
 							},
 							{
 								"de": "edition",
-								"en": "edición"
+								"en": "edición",
+								"image": "enb_edition"
 							},
 							{
 								"de": "publish",
-								"en": "publicar"
+								"en": "publicar",
+								"image": "enb_publish"
 							},
 							{
 								"de": "proofread",
-								"en": "revisar un texto"
+								"en": "revisar un texto",
+								"image": "enb_proofread"
 							},
 							{
 								"de": "quote",
-								"en": "cita"
+								"en": "cita",
+								"image": "enb_quote"
 							},
 							{
 								"de": "correction",
-								"en": "corrección, fe de erratas"
+								"en": "corrección, fe de erratas",
+								"image": "enb_correction"
 							}
 						]
 					},
@@ -8472,31 +8559,38 @@
 							},
 							{
 								"de": "school board",
-								"en": "junta escolar"
+								"en": "junta escolar",
+								"image": "enb_school_board"
 							},
 							{
 								"de": "budget",
-								"en": "presupuesto"
+								"en": "presupuesto",
+								"image": "enb_budget"
 							},
 							{
 								"de": "committee",
-								"en": "comité"
+								"en": "comité",
+								"image": "enb_committee"
 							},
 							{
 								"de": "principal",
-								"en": "director de escuela"
+								"en": "director de escuela",
+								"image": "enb_principal"
 							},
 							{
 								"de": "taxpayer",
-								"en": "contribuyente"
+								"en": "contribuyente",
+								"image": "enb_taxpayer"
 							},
 							{
 								"de": "county",
-								"en": "condado"
+								"en": "condado",
+								"image": "enb_county"
 							},
 							{
 								"de": "voter",
-								"en": "votante"
+								"en": "votante",
+								"image": "enb_voter"
 							}
 						]
 					},
@@ -8535,11 +8629,13 @@
 							},
 							{
 								"de": "village green",
-								"en": "plaza del pueblo"
+								"en": "plaza del pueblo",
+								"image": "enb_village_green"
 							},
 							{
 								"de": "columnist",
-								"en": "columnista"
+								"en": "columnista",
+								"image": "enb_columnist"
 							}
 						]
 					}
@@ -10097,31 +10193,38 @@
 							},
 							{
 								"de": "return center",
-								"en": "centro de devolución"
+								"en": "centro de devolución",
+								"image": "enb_return_center"
 							},
 							{
 								"de": "redeem",
-								"en": "canjear"
+								"en": "canjear",
+								"image": "enb_redeem"
 							},
 							{
 								"de": "returnable",
-								"en": "retornable"
+								"en": "retornable",
+								"image": "enb_returnable"
 							},
 							{
 								"de": "recyclable",
-								"en": "reciclable"
+								"en": "reciclable",
+								"image": "enb_recyclable"
 							},
 							{
 								"de": "sort",
-								"en": "clasificar"
+								"en": "clasificar",
+								"image": "enb_sort"
 							},
 							{
 								"de": "bin",
-								"en": "contenedor"
+								"en": "contenedor",
+								"image": "enb_bin"
 							},
 							{
 								"de": "scan",
-								"en": "escanear"
+								"en": "escanear",
+								"image": "enb_scan"
 							},
 							{
 								"de": "barcode",
@@ -10150,23 +10253,28 @@
 							},
 							{
 								"de": "rinse",
-								"en": "enjuagar"
+								"en": "enjuagar",
+								"image": "enb_rinse"
 							},
 							{
 								"de": "reduce",
-								"en": "reducir"
+								"en": "reducir",
+								"image": "enb_reduce"
 							},
 							{
 								"de": "sustainable",
-								"en": "sostenible"
+								"en": "sostenible",
+								"image": "enb_sustainable"
 							},
 							{
 								"de": "crush",
-								"en": "aplastar"
+								"en": "aplastar",
+								"image": "enb_crush"
 							},
 							{
 								"de": "heap",
-								"en": "montón"
+								"en": "montón",
+								"image": "enb_heap"
 							},
 							{
 								"de": "bundle",
@@ -10215,19 +10323,23 @@
 							},
 							{
 								"de": "charging station",
-								"en": "estación de carga"
+								"en": "estación de carga",
+								"image": "enb_charging_station"
 							},
 							{
 								"de": "fuel",
-								"en": "combustible"
+								"en": "combustible",
+								"image": "enb_fuel"
 							},
 							{
 								"de": "hassle",
-								"en": "molestia, lío"
+								"en": "molestia, lío",
+								"image": "enb_hassle"
 							},
 							{
 								"de": "bother",
-								"en": "molestarse en hacer algo"
+								"en": "molestarse en hacer algo",
+								"image": "enb_bother"
 							}
 						]
 					}
@@ -11771,7 +11883,8 @@
 							},
 							{
 								"de": "memory card",
-								"en": "tarjeta de memoria"
+								"en": "tarjeta de memoria",
+								"image": "enb_memory_card"
 							},
 							{
 								"de": "hard drive",
@@ -11820,7 +11933,8 @@
 							},
 							{
 								"de": "parental controls",
-								"en": "control parental"
+								"en": "control parental",
+								"image": "enb_parental_controls"
 							}
 						]
 					},
@@ -11829,51 +11943,63 @@
 						"items": [
 							{
 								"de": "update",
-								"en": "actualización, actualizar"
+								"en": "actualización, actualizar",
+								"image": "enb_update"
 							},
 							{
 								"de": "notification",
-								"en": "notificación"
+								"en": "notificación",
+								"image": "enb_notification"
 							},
 							{
 								"de": "streaming",
-								"en": "transmisión en línea"
+								"en": "transmisión en línea",
+								"image": "enb_streaming"
 							},
 							{
 								"de": "video call",
-								"en": "videollamada"
+								"en": "videollamada",
+								"image": "enb_video_call"
 							},
 							{
 								"de": "the cloud",
-								"en": "la nube"
+								"en": "la nube",
+								"image": "enb_the_cloud"
 							},
 							{
 								"de": "log in",
-								"en": "iniciar sesión"
+								"en": "iniciar sesión",
+								"image": "enb_log_in"
 							},
 							{
 								"de": "log out",
-								"en": "cerrar sesión"
+								"en": "cerrar sesión",
+								"image": "enb_log_out"
 							},
 							{
 								"de": "back up",
-								"en": "hacer una copia de seguridad"
+								"en": "hacer una copia de seguridad",
+								"image": "enb_back_up"
 							},
 							{
 								"de": "screen time",
-								"en": "tiempo frente a pantallas"
+								"en": "tiempo frente a pantallas",
+								"image": "enb_screen_time"
 							},
 							{
 								"de": "scroll",
-								"en": "deslizar la pantalla"
+								"en": "deslizar la pantalla",
+								"image": "enb_scroll"
 							},
 							{
 								"de": "screenshot",
-								"en": "captura de pantalla"
+								"en": "captura de pantalla",
+								"image": "enb_screenshot"
 							},
 							{
 								"de": "filter",
-								"en": "filtro, filtrar"
+								"en": "filtro, filtrar",
+								"image": "enb_filter"
 							}
 						]
 					},
@@ -11912,7 +12038,8 @@
 							},
 							{
 								"de": "allowance",
-								"en": "mesada"
+								"en": "mesada",
+								"image": "enb_allowance"
 							},
 							{
 								"de": "bedtime",
@@ -11921,7 +12048,8 @@
 							},
 							{
 								"de": "compromise",
-								"en": "acuerdo a medias, ceder"
+								"en": "acuerdo a medias, ceder",
+								"image": "enb_compromise"
 							}
 						]
 					}
@@ -13495,19 +13623,23 @@
 						"items": [
 							{
 								"de": "time zone",
-								"en": "zona horaria"
+								"en": "zona horaria",
+								"image": "enb_time_zone"
 							},
 							{
 								"de": "time difference",
-								"en": "diferencia horaria"
+								"en": "diferencia horaria",
+								"image": "enb_time_difference"
 							},
 							{
 								"de": "daylight saving time",
-								"en": "horario de verano"
+								"en": "horario de verano",
+								"image": "enb_daylight_saving_time"
 							},
 							{
 								"de": "standard time",
-								"en": "hora estándar"
+								"en": "hora estándar",
+								"image": "enb_standard_time"
 							},
 							{
 								"de": "wristwatch",
@@ -13521,11 +13653,13 @@
 							},
 							{
 								"de": "digital clock",
-								"en": "reloj digital"
+								"en": "reloj digital",
+								"image": "enb_digital_clock"
 							},
 							{
 								"de": "stopwatch",
-								"en": "cronómetro"
+								"en": "cronómetro",
+								"image": "enb_stopwatch"
 							},
 							{
 								"de": "smartphone",
@@ -13534,7 +13668,8 @@
 							},
 							{
 								"de": "sundial",
-								"en": "reloj de sol"
+								"en": "reloj de sol",
+								"image": "enb_sundial"
 							}
 						]
 					},
@@ -13578,19 +13713,23 @@
 							},
 							{
 								"de": "sunshine",
-								"en": "sol, luz del sol"
+								"en": "sol, luz del sol",
+								"image": "sonne"
 							},
 							{
 								"de": "dawn",
-								"en": "amanecer"
+								"en": "amanecer",
+								"image": "enb_dawn"
 							},
 							{
 								"de": "heat wave",
-								"en": "ola de calor"
+								"en": "ola de calor",
+								"image": "enb_heat_wave"
 							},
 							{
 								"de": "monsoon",
-								"en": "monzón, temporada de lluvias"
+								"en": "monzón, temporada de lluvias",
+								"image": "enb_monsoon"
 							}
 						]
 					},
@@ -13609,31 +13748,38 @@
 							},
 							{
 								"de": "lunch hour",
-								"en": "hora del almuerzo"
+								"en": "hora del almuerzo",
+								"image": "enb_lunch_hour"
 							},
 							{
 								"de": "workday",
-								"en": "jornada laboral"
+								"en": "jornada laboral",
+								"image": "enb_workday"
 							},
 							{
 								"de": "business hours",
-								"en": "horario de atención"
+								"en": "horario de atención",
+								"image": "enb_business_hours"
 							},
 							{
 								"de": "time slot",
-								"en": "franja horaria"
+								"en": "franja horaria",
+								"image": "termin"
 							},
 							{
 								"de": "conference call",
-								"en": "llamada en conferencia"
+								"en": "llamada en conferencia",
+								"image": "enb_conference_call"
 							},
 							{
 								"de": "early riser",
-								"en": "madrugador"
+								"en": "madrugador",
+								"image": "enb_early_riser"
 							},
 							{
 								"de": "night owl",
-								"en": "noctámbulo, trasnochador"
+								"en": "noctámbulo, trasnochador",
+								"image": "enb_night_owl"
 							}
 						]
 					}

@@ -3502,6 +3502,8 @@ export const UK: Record<string, string> = {
 		"Усі книжки від A1.1 до C2.2 перечитано від початку до кінця й переглянуто. Якщо ти завантажив(-ла) книжку, завантаж її знову.",
 	"One comic corrected so that Max’s story matches the other books.":
 		"Виправлено один комікс, щоб історія Макса збігалася з іншими книжками.",
+	"Every word on the word pages now has a picture card.":
+		"Кожне слово на сторінках слів тепер має картку з малюнком.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Перечитано від початку до кінця й переглянуто за допомогою ШІ (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":

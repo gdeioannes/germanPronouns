@@ -3498,6 +3498,8 @@ export const FR: Record<string, string> = {
 		"Tous les livres, de A1.1 à C2.2, ont été relus d'un bout à l'autre et révisés. Si vous avez téléchargé un livre, téléchargez-le à nouveau.",
 	"One comic corrected so that Max’s story matches the other books.":
 		"Une bande dessinée corrigée pour que l’histoire de Max corresponde aux autres livres.",
+	"Every word on the word pages now has a picture card.":
+		"Chaque mot des pages de vocabulaire a maintenant sa carte illustrée.",
 	"Read again from cover to cover and revised with AI (Claude Fable 5.2).":
 		"Relu d'un bout à l'autre et révisé avec l'IA (Claude Fable 5.2).",
 	"Layout: the page number on the big photo pages sits on a dark label, so it reads on every photo; titles in reading intros print in italics.":
