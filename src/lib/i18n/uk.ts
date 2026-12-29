@@ -3845,4 +3845,6 @@ export const UK: Record<string, string> = {
 	"{n} sheets of A4.": "Аркушів A4: {n}.",
 	"The print window opens next: pick a printer, or save it as a PDF.": "Далі відкриється вікно друку: виберіть принтер або збережіть як PDF.",
 	"Print this chapter": "Надрукувати цей розділ",
+	"Try the first exercise · 2 min": "Спробувати першу вправу · 2 хв",
+	"Or try the first exercise (2 minutes)": "Або спробувати першу вправу (2 хвилини)",
 };

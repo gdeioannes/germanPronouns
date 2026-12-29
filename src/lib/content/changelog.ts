@@ -83,6 +83,38 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2026-12-29",
+    title: "From a book straight into practice, and a matching game for countries",
+    items: [
+      "On the pages of the books A1.1 to A2.2, the button beside the download now says “Try the first exercise · 2 min”. It opens an exercise of that book’s level that starts with a game, with nothing to read first. After a download, the panel offers the same exercise under chapter 1.",
+      "“Länder, Sprachen & Nationalitäten” (A1.1) now starts with a matching game: eight countries, each beside its German name. Pair them again, then the questions begin.",
+      "Why: in December most people who took a book never opened an exercise, and half of those who opened one left before the first answer. The exercises that start with a game are finished far more often.",
+    ],
+  },
+  {
+    date: "2026-12-29",
+    course: "en_cert_a1",
+    title: "Del libro al primer ejercicio, en un toque",
+    items: [
+      "En las páginas de los libros A1.1 a B2.1, el botón junto a la descarga ahora dice «Prueba el primer ejercicio · 2 min». Abre un ejercicio del nivel de ese libro que empieza con un juego de parejas, sin nada que leer antes.",
+      "Después de una descarga, el panel ofrece el mismo ejercicio debajo del capítulo 1.",
+    ],
+    pt: {
+      title: "Do livro ao primeiro exercício, em um toque",
+      items: [
+        "Nas páginas dos livros A1.1 a B2.1, o botão ao lado do download agora diz “Experimente o primeiro exercício · 2 min”. Ele abre um exercício do nível daquele livro que começa com um jogo de pares, sem nada para ler antes.",
+        "Depois de um download, o painel oferece o mesmo exercício embaixo do capítulo 1.",
+      ],
+    },
+    ar: {
+      title: "من الكتاب إلى التمرين الأول بنقرة واحدة",
+      items: [
+        "في صفحات الكتب من A1.1 إلى B2.1، صار الزر الذي بجانب التنزيل يقول «جرّب التمرين الأول · دقيقتان». يفتح تمرينًا من مستوى ذلك الكتاب يبدأ بلعبة مطابقة، من دون أي شيء تقرؤه قبله.",
+        "بعد التنزيل، تعرض اللوحة التمرين نفسه تحت الفصل الأول.",
+      ],
+    },
+  },
+  {
+    date: "2026-12-29",
     course: "en_cert_a1",
     title: "Libros B1: cada palabra tiene su dibujo",
     items: [

@@ -99,6 +99,42 @@ export const ENGLISH_FIRST_CHAPTER: Record<string, { id: string; title: string }
 	'B2.2': { id: 'lab', title: 'What we lost was the samples' }
 };
 
+/**
+ * A first exercise of each book's level that starts by playing, not reading:
+ * the number board (A1.1) or a matching game, two minutes, no lesson screen
+ * first. Offered on the book's page and in the panel after a download: half
+ * of all visitors land on a book page, three in four take the PDF, and only
+ * two to four in a hundred finished an exercise; the chapter page the panel
+ * led to was still one step short of practising. A level without such an
+ * exercise (German from B1) has no entry and offers chapter 1 only.
+ */
+export const FIRST_EXERCISE: Record<string, string> = {
+	'A1.1': 'quest_a1_1_zahlen',
+	'A1.2': 'quest_a1_2_possessiv',
+	'A2.1': 'quest_a2_1_perfekt_haben',
+	'A2.2': 'quest_a2_2_reflexiv'
+};
+
+/** The same for the English books (course en_cert_a1). */
+export const ENGLISH_FIRST_EXERCISE: Record<string, string> = {
+	'A1.1': 'en_a1_1_numbers',
+	'A1.2': 'en_a1_2_time',
+	'A2.1': 'en_a2_1_irregular_1',
+	'A2.2': 'en_a2_2_body',
+	'B1.1': 'en_b1_1_phrasal',
+	'B1.2': 'en_b1_2_phrasal',
+	'B2.1': 'en_b2_1_phrasal'
+};
+
+/**
+ * The address of a level's first exercise, or null when it has none. An
+ * English one comes without its language prefix, like a Companion's href.
+ */
+export function firstExerciseHref(level: string, english: boolean): string | null {
+	const id = (english ? ENGLISH_FIRST_EXERCISE : FIRST_EXERCISE)[level];
+	return id ? `/course/${english ? ENGLISH_COURSE_ID : COURSE_ID}/quiz/${id}` : null;
+}
+
 /** The app page a downloaded course book leads to. */
 export interface Companion {
 	/** The chapter page; an English one without its language prefix (the panel adds /es or /pt). */
@@ -107,6 +143,8 @@ export interface Companion {
 	title: string;
 	/** An English-course book ("English A1.1"). */
 	english: boolean;
+	/** The level's first exercise (firstExerciseHref), when it has one. */
+	exercise?: string;
 }
 
 const COURSE_ID = 'de_cert_a1';
@@ -125,10 +163,12 @@ export function companionFor(book: string): Companion | null {
 	const english = /^English ([ABC][12]\.[12])$/.exec(book);
 	if (english) {
 		const first = ENGLISH_FIRST_CHAPTER[english[1]];
-		return first ? { href: `/course/${ENGLISH_COURSE_ID}/book2/${english[1]}/${first.id}`, title: first.title, english: true } : null;
+		const exercise = firstExerciseHref(english[1], true) ?? undefined;
+		return first ? { href: `/course/${ENGLISH_COURSE_ID}/book2/${english[1]}/${first.id}`, title: first.title, english: true, exercise } : null;
 	}
 	const first = FIRST_CHAPTER[book];
-	return first ? { href: `/course/${COURSE_ID}/book2/${book}/${first.id}`, title: first.title, english: false } : null;
+	const exercise = firstExerciseHref(book, false) ?? undefined;
+	return first ? { href: `/course/${COURSE_ID}/book2/${book}/${first.id}`, title: first.title, english: false, exercise } : null;
 }
 
 /**

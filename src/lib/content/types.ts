@@ -386,8 +386,14 @@ export interface QuizBase {
 	 * beside its German), or a pair written out: `en` in the learner's language,
 	 * `de` in the language taught (English in the English course, as a
 	 * vocabulary card's). Implies opening on the exercise.
+	 *
+	 * `names` is for a drill whose table rows are things with a name of their
+	 * own (countries): a subject key then pairs the subject's `english`, which
+	 * every language layer translates, with its `display` ("Switzerland" beside
+	 * "die Schweiz"), not with its first table value ("aus der Schweiz", which
+	 * contains the prompt and makes no game).
 	 */
-	warmup?: { pairs: (string | { en: string; de: string })[] };
+	warmup?: { pairs: (string | { en: string; de: string })[]; names?: boolean };
 }
 
 // -- fillBlank --------------------------------------------------------------

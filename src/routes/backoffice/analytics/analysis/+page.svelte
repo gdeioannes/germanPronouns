@@ -3,8 +3,9 @@
 	// numbers say, read once and written down, and what was changed in the
 	// tracking and on the site because of it.
 	//
-	// It is STATIC: a snapshot of one export (1–26 November 2026), with a dated
-	// follow-up on top (9 December 2026, Oct–8 Dec exports), written by
+	// It is STATIC: a snapshot of one export (1–26 November 2026), with dated
+	// follow-ups on top (29 December 2026 from the 1–29 Dec export; 9 December
+	// 2026 from the Oct–8 Dec exports), written by
 	// hand from tool/analytics-report.mjs and a few one-off sums. When a new
 	// export is analysed, this page is rewritten (or a dated section is added
 	// on top); nothing here updates by itself. The live report answers "what
@@ -380,7 +381,7 @@
 	// with the same rules. October is not in the table: it predates the
 	// download and exercise events, and a bot wave (239 "people" from one
 	// island state) and an Instagram burst (10–14 Oct) fill it.
-	type WeekRow = { label: string; values: [string, string, string]; better?: boolean; worse?: boolean };
+	type WeekRow = { label: string; values: string[]; better?: boolean; worse?: boolean };
 	const WEEKS = ['17–23 Nov', '24–30 Nov', '1–8 Dec'];
 	const WEEK_ROWS: WeekRow[] = [
 		{ label: 'People a day', values: ['54', '111', '142'], better: true },
@@ -510,8 +511,262 @@
 		}
 	];
 
+	// ── Follow-up of 29 December 2026: four December weeks ───────────────────
+	// From the export of 1–29 December (29 Dec is partial and left out), own
+	// visits left out with the same rules. Each person counts in the week of
+	// their first event that day. 1–7 December differs a little from the
+	// "1–8 Dec" column above: seven days, not eight. Nothing was deployed after
+	// 20 December, so 22–28 December shows the 15–20 December releases (fewer
+	// pop-ups, Länder opening on a question, the English course in Arabic).
+	const WEEKS_29 = ['1–7 Dec', '8–14 Dec', '15–21 Dec', '22–28 Dec'];
+	const WEEK_ROWS_29: WeekRow[] = [
+		{ label: 'People a day', values: ['144', '132', '123', '98'], worse: true },
+		{ label: 'From ChatGPT, a day', values: ['92', '78', '64', '35'], worse: true },
+		{ label: 'From Bing, a week', values: ['12', '24', '55', '83'], better: true },
+		{ label: 'From Google, a week', values: ['33', '6', '3', '12'] },
+		{ label: 'From a book code, a week', values: ['119', '122', '116', '104'] },
+		{ label: 'English course visitors, a week', values: ['0', '23', '149', '152'], better: true },
+		{ label: 'Landed on one book’s page', values: ['53%', '51%', '45%', '38%'] },
+		{ label: 'Downloaded a book', values: ['52%', '51%', '50%', '45%'] },
+		{ label: 'Opened an exercise', values: ['19%', '22%', '23%', '27%'], better: true },
+		{ label: 'Finished an exercise', values: ['10%', '12%', '11%', '12%'] },
+		{ label: 'Exercise opens with nothing answered', values: ['36%', '34%', '41%', '51%'], worse: true },
+		{ label: 'Exercises finished a day', values: ['41', '52', '38', '27'], worse: true },
+		{ label: 'People who finished 3 or more', values: ['39', '42', '42', '22'], worse: true },
+		{ label: 'Came back on a later day', values: ['18%', '18%', '20%', '25%'], better: true },
+		{ label: 'First visit 8+ days earlier (people)', values: ['33', '58', '56', '86'], better: true },
+		{ label: 'Downloaders who went on to a chapter page or exercise', values: ['32%', '30%', '30%', '27%'] },
+		{ label: 'Panel after a download tapped', values: ['19%', '19%', '17%', '14%'], worse: true },
+		{ label: 'Same book downloaded again the same day', values: ['12%', '13%', '7%', '5%'], better: true },
+		{ label: 'Saw 3 or more pop-ups', values: ['12%', '10%', '9%', '7%'], better: true },
+		{ label: 'Newsletter sign-ups, people a week', values: ['13', '6', '5', '4'] }
+	];
+
+	const DEC29_FINDINGS: Finding[] = [
+		{
+			id: 'e-chatgpt',
+			title: 'ChatGPT sends a third of what it did; Bing fills part of the gap',
+			claim:
+				'The site lost a third of its visitors in December, and nearly all of the loss is ChatGPT. Search, book codes and direct visits held or grew.',
+			barsTitle: 'Where the 688 people of 22–28 December came from',
+			bars: [
+				{ label: 'ChatGPT', value: 248, of: 688 },
+				{ label: 'Direct (typed, bookmark, unknown)', value: 196, of: 688 },
+				{ label: 'A code in a book', value: 104, of: 688 },
+				{ label: 'Bing', value: 83, of: 688 },
+				{ label: 'Google', value: 12, of: 688 },
+				{ label: 'Everything else together', value: 45, of: 688 }
+			],
+			evidence: [
+				'ChatGPT visitors a day: 92 → 78 → 64 → 35 over the four weeks, and 24 on 28 December. Its share fell from 64% to 36%.',
+				'The fall started on 18 December, on every landing page at once, a week before the holidays. Christmas deepens it (82 people on 25 December, 75 on the 27th) but does not explain it.',
+				'Bing went from 12 to 83 people a week; the site was verified in Bing Webmaster Tools on 19 December. Google is still small: 12.',
+				'Book codes stayed at 104–122 a week, and direct visits grew from 16% to 28% of everyone.'
+			],
+			meaning:
+				'The largest source is the one the site cannot steer: an assistant’s recommendations change without notice. The sources that held are the ones the site earns itself.',
+			action:
+				'Do not chase ChatGPT. Read Bing Webmaster’s search terms and Search Console’s indexed pages for the book pages and the English course, and keep the book codes in every reprint.',
+			caveat: 'Christmas week is not a normal week. The first fair comparison is mid-January.'
+		},
+		{
+			id: 'e-entrance',
+			title: 'More people open an exercise, and half the opens end with nothing answered',
+			claim:
+				'The share who open an exercise rose from 19% to 27%, but the share who finish one stayed at 10–12%. The extra openers leave before the first question.',
+			barsTitle: 'The 453 exercise opens of 22–28 December',
+			bars: [
+				{ label: 'Finished', value: 186, of: 453 },
+				{ label: 'Left after answering something', value: 36, of: 453 },
+				{ label: 'Left with nothing answered', value: 231, of: 453 }
+			],
+			evidence: [
+				'Opens with nothing answered: 36% → 34% → 41% → 51% over the four weeks.',
+				'From the online book’s chapter pages it grew most: 26% of opens (73 of 278) in the first week, 45% (59 of 130) in the last. From the course home it stayed near 46%.',
+				'Zahlen, the first exercise, kept 20 of 48 in the last week. Of the 28 who left, 13 never tapped a number on its board and 15 tapped at least one and then stopped; the report could not say at which stage.',
+				'Fewer people landed on a single book page (53% → 38%) and fewer downloaded (52% → 45%): the December visitor reads and browses more and takes the PDF less.'
+			],
+			meaning:
+				'The finding of 8 December, that two thirds of the losses happen at the exercise’s entrance, has grown. Curious visitors open exercises from the book pages and leave the opening screen.',
+			action:
+				'Built 29 December: on the book pages of the levels that have an exercise starting with a game (German A1.1–A2.2, English A1.1–B2.1), the app button opens that exercise instead of chapter 1, and the panel after a download links to it. The number board now reports each stage reached (hear, read, write), so the next export shows where Zahlen is left.'
+		},
+		{
+			id: 'e-exercises',
+			title: 'The matching-game start keeps working; opening on a question did not',
+			claim:
+				'Pronomen kept its gain from the matching game. Länder, which opens straight on a question since 16 December, finishes less often than before.',
+			barsTitle: 'Finished, of those who opened it',
+			bars: [
+				{ label: 'Pronomen, 1–7 Dec (before the matching game)', value: 18, of: 43 },
+				{ label: 'Pronomen, 22–28 Dec', value: 18, of: 29 },
+				{ label: 'Länder, 8–14 Dec (before)', value: 14, of: 26 },
+				{ label: 'Länder, 22–28 Dec (opens on a question)', value: 5, of: 13 },
+				{ label: 'Speaking: introduce yourself, 22–28 Dec', value: 10, of: 31 }
+			],
+			evidence: [
+				'Pronomen: 42% → 65% → 77% → 62% finished. The matching game itself: 137 started, 117 finished it in three weeks.',
+				'Länder: 54% the week before the change, 33% (6 of 18) and 38% (5 of 13) after.',
+				'Zahlen: 59% → 51% → 35% → 42%.',
+				'The speaking exercise “introduce yourself” fell from 65–79% to 32% in Christmas week. Of the 21 who did not finish, 13 never pressed the microphone; those who spoke were recognised and went on. It is not a fault in the voice check.'
+			],
+			meaning:
+				'Skipping the lesson is not what helps. A short, playful first step that teaches while it asks is.',
+			action:
+				'Built 29 December: Länder starts with a matching game of eight countries (Germany beside Deutschland, Switzerland beside die Schweiz). Artikel, Plural and Präsens get none: their answers repeat, contain the prompt or depend on the sentence, so they make no pairs. Watch the speaking exercise again in January before changing it.',
+			caveat: 'Small numbers: 13 to 48 starters a week per exercise. One week can swing 20 points.'
+		},
+		{
+			id: 'e-popups',
+			title: 'Fewer pop-ups worked as meant, at no visible cost',
+			claim:
+				'Since the 16 December trim, people see fewer panels and repeat fewer downloads, with no loss in finishing and none for the newsletter.',
+			barsTitle: 'Same book downloaded again the same day',
+			bars: [
+				{ label: '1–7 Dec', value: 122, of: 1049 },
+				{ label: '8–14 Dec', value: 110, of: 877 },
+				{ label: '15–21 Dec (trim on the 16th)', value: 58, of: 853 },
+				{ label: '22–28 Dec', value: 31, of: 585 }
+			],
+			evidence: [
+				'Panels after a download, per downloader: 2.09 → 1.74. People who saw three or more pop-ups: 12% → 7%.',
+				'Newsletter sign-ups: 13 → 6 → 5 → 4 people a week. The fall came in the second week, before the trim, and follows the visitors; the removed newsletter tip had brought one sign-up a week at most. The forms that do bring them are the footer and the panel after a download.',
+				'The panel after a download is tapped less (19% → 14%; German course 13%), now that it shows once per PDF.',
+				'The star card is rated as often as before: 82 asked, 15 rated in the last week, 11 with five stars.'
+			],
+			meaning: 'Less nagging, same learning. The two removed tips were not carrying anything.',
+			action: 'Nothing to add back. Keep the trim.'
+		},
+		{
+			id: 'e-returning',
+			title: 'A quarter of visitors are returning, and the own-visit rule now hides some',
+			claim:
+				'About 175 returning people a week, every week, while new visitors fell. Returners are the steady part of the audience.',
+			barsTitle: 'Came back on a later day',
+			bars: [
+				{ label: '1–7 Dec', value: 180, of: 1006 },
+				{ label: '8–14 Dec', value: 170, of: 925 },
+				{ label: '15–21 Dec', value: 175, of: 862 },
+				{ label: '22–28 Dec', value: 175, of: 688 }
+			],
+			evidence: [
+				'First visit 8 or more days earlier: 33 → 58 → 56 → 86 people a week.',
+				'The rule that leaves out your own visits (Germany, first visit 8+ days ago) dropped 13 people in the first week and 40 in the last. You have a few devices, so most of these are real learners in Germany.',
+				'In Christmas week, exercises finished a day fell from 52 to 27 and people finishing three or more from 42 to 22: the heavy learners took a break too.'
+			],
+			meaning: 'Returning learners are worth building for, and the report now undercounts them in Germany.',
+			action:
+				'Open the site once with ?internal=1 on each of your phones and computers; then the Germany rule can go from the report, and German learners count again.'
+		},
+		{
+			id: 'e-english',
+			title: 'The English course is a fifth of the site',
+			claim:
+				'From nothing at the start of December to 152 people a week, while the German side shrank. Arabic speakers came the week its Arabic version went live.',
+			barsTitle: 'English course visitors of 22–28 December, by interface (152)',
+			bars: [
+				{ label: 'Spanish', value: 107, of: 152 },
+				{ label: 'Arabic', value: 40, of: 152 },
+				{ label: 'Portuguese', value: 4, of: 152 },
+				{ label: 'English', value: 1, of: 152 }
+			],
+			evidence: [
+				'0 → 23 → 149 → 152 people a week. Sources in the last week: ChatGPT 59, Bing 37, direct 35, book codes 11.',
+				'Last week: 79 downloaded, 29 opened an exercise, 5 finished one (17 the week before).',
+				'Portuguese fell from 19 people to 4. Arabic went from 2 to 40 in the first week after the 20 December release.'
+			],
+			meaning:
+				'The second course already brings its own visitors, by search as well as ChatGPT. Its exercises keep fewer people than the German ones do.',
+			action: 'Read its exercise drop-off in January, by language, before adding anything to it.',
+			caveat: 'Five finishers in a holiday week is too few to judge the course.'
+		},
+		{
+			id: 'e-groups',
+			title: 'Turkish speakers and iPhones finish more than before',
+			claim:
+				'Two groups that finished least or best in early December moved the right way. The others did not move beyond noise.',
+			barsTitle: 'Finished an exercise, 22–28 December',
+			bars: [
+				{ label: 'Turkish interface', value: 13, of: 38 },
+				{ label: 'English interface', value: 42, of: 266 },
+				{ label: 'Arabic interface', value: 13, of: 168 },
+				{ label: 'Spanish interface', value: 10, of: 153 },
+				{ label: 'iPhone and iPad', value: 23, of: 155 },
+				{ label: 'Android', value: 37, of: 312 }
+			],
+			evidence: [
+				'Turkish: 21% → 13% → 26% → 34%. iPhone and iPad: 7% → 7% → 12% → 15%.',
+				'Spanish rose from 2% to 7–11%, but it now includes the English course’s Spanish visitors, so it is not comparable with early December.',
+				'French and Ukrainian: 17–49 people a week, too few to read.'
+			],
+			meaning: 'No group is stuck because of a fault.',
+			action: 'Nothing to change.'
+		}
+	];
+
 	const width = (b: Bar) => `${Math.round((100 * b.value) / b.of)}%`;
 </script>
+
+{#snippet findingCard(f: Finding, i: number)}
+	<article class="finding" aria-labelledby="f-{f.id}">
+		<h3 id="f-{f.id}"><span class="n tnum">{i + 1}</span>{f.title}</h3>
+		<p class="claim">{f.claim}</p>
+		{#if f.bars}
+			<figure>
+				<figcaption>{f.barsTitle}</figcaption>
+				<ul class="bars">
+					{#each f.bars as b (b.label)}
+						<li>
+							<span class="b-label">{b.label}</span>
+							<span class="b-track"><span style:width={width(b)}></span></span>
+							<span class="b-value tnum"><strong>{width(b)}</strong> {b.value} of {b.of}</span>
+						</li>
+					{/each}
+				</ul>
+			</figure>
+		{/if}
+		<ul class="evidence">
+			{#each f.evidence as e (e)}<li>{e}</li>{/each}
+		</ul>
+		<dl>
+			<div>
+				<dt>What it means</dt>
+				<dd>{f.meaning}</dd>
+			</div>
+			<div>
+				<dt>What to do</dt>
+				<dd>{f.action}</dd>
+			</div>
+			{#if f.caveat}
+				<div class="caveat">
+					<dt>How far to trust it</dt>
+					<dd>{f.caveat}</dd>
+				</div>
+			{/if}
+		</dl>
+	</article>
+{/snippet}
+
+{#snippet weekTable(weeks: string[], rows: WeekRow[], stack = false)}
+	<div class="table-wrap" class:stack>
+		<table class="weeks" class:wide={weeks.length > 3}>
+			<thead>
+				<tr>
+					<th scope="col">Week</th>
+					{#each weeks as w (w)}<th scope="col" class="num">{w}</th>{/each}
+				</tr>
+			</thead>
+			<tbody>
+				{#each rows as r (r.label)}
+					<tr class:better={r.better} class:worse={r.worse}>
+						<th scope="row">{r.label}{#if r.better}<span class="tag up">better</span>{:else if r.worse}<span class="tag down">worse</span>{/if}</th>
+						{#each r.values as v, i (i)}<td class="num tnum" data-week={weeks[i]}>{v}</td>{/each}
+					</tr>
+				{/each}
+			</tbody>
+		</table>
+	</div>
+{/snippet}
 
 <Seo
 	title="Analytics: the analysis"
@@ -527,71 +782,45 @@
 	<h1>What the analytics say</h1>
 
 	<OwnerGate>
+		<section class="followup" aria-labelledby="dec29-head">
+			<h2 id="dec29-head" class="part">Follow-up, 29 December 2026</h2>
+			<p class="basis">
+				<strong>From the export of 1–29 December.</strong> 3,481 people in four full weeks (29 December is left
+				out: it was still running). Nothing was deployed after 20 December, so the last week shows the releases of
+				15–20 December: fewer pop-ups, Länder opening on a question, the English course in Arabic. It is also
+				Christmas week, and the start of a fall in ChatGPT visits that began on 18 December.
+			</p>
+
+			{@render weekTable(WEEKS_29, WEEK_ROWS_29, true)}
+
+			{#each DEC29_FINDINGS as f, i (f.id)}
+				{@render findingCard(f, i)}
+			{/each}
+
+			<section class="changes" aria-labelledby="dec29-site-head">
+				<h3 id="dec29-site-head">Where the effort goes next</h3>
+				<ol class="plain-ol">
+					<li><strong>The exercise entrance, still first:</strong> built on 29 December: Länder’s matching game, the first exercise on the book pages and in the download panel, and stage counts on the number board. In January, compare Länder (was 33–38% finished), book-page visitors who finish an exercise (was 2–4%) and where Zahlen is left.</li>
+					<li><strong>Search:</strong> Bing’s search terms and Google’s indexed pages for the book pages and the English course, now that search, not ChatGPT, is the source that grows.</li>
+					<li><strong>Counting:</strong> open the site once with <code>?internal=1</code> on each of your devices, so the Germany rule can go and German learners count again.</li>
+					<li><strong>Read again in mid-January:</strong> the first normal week after the holidays, for ChatGPT, the speaking exercise and the English course’s exercises.</li>
+				</ol>
+			</section>
+
+		</section>
+
 		<section class="followup" aria-labelledby="dec-head">
-			<h2 id="dec-head" class="part">Follow-up, 9 December 2026</h2>
+			<h2 id="dec-head" class="part earlier">Follow-up, 9 December 2026</h2>
 			<p class="basis">
 				<strong>From the exports of October, November and 1–8 December.</strong> 1,139 people in eight December
 				days, compared week by week with late November. October is left out: it has no download or exercise events
 				yet, and a bot wave and a short Instagram burst fill it.
 			</p>
 
-			<div class="table-wrap">
-				<table class="weeks">
-					<thead>
-						<tr>
-							<th scope="col">Week</th>
-							{#each WEEKS as w (w)}<th scope="col" class="num">{w}</th>{/each}
-						</tr>
-					</thead>
-					<tbody>
-						{#each WEEK_ROWS as r (r.label)}
-							<tr class:better={r.better} class:worse={r.worse}>
-								<th scope="row">{r.label}{#if r.better}<span class="tag up">better</span>{:else if r.worse}<span class="tag down">worse</span>{/if}</th>
-								{#each r.values as v, i (i)}<td class="num tnum">{v}</td>{/each}
-							</tr>
-						{/each}
-					</tbody>
-				</table>
-			</div>
+			{@render weekTable(WEEKS, WEEK_ROWS)}
 
 			{#each DEC_FINDINGS as f, i (f.id)}
-				<article class="finding" aria-labelledby="f-{f.id}">
-					<h3 id="f-{f.id}"><span class="n tnum">{i + 1}</span>{f.title}</h3>
-					<p class="claim">{f.claim}</p>
-					{#if f.bars}
-						<figure>
-							<figcaption>{f.barsTitle}</figcaption>
-							<ul class="bars">
-								{#each f.bars as b (b.label)}
-									<li>
-										<span class="b-label">{b.label}</span>
-										<span class="b-track"><span style:width={width(b)}></span></span>
-										<span class="b-value tnum"><strong>{width(b)}</strong> {b.value} of {b.of}</span>
-									</li>
-								{/each}
-							</ul>
-						</figure>
-					{/if}
-					<ul class="evidence">
-						{#each f.evidence as e (e)}<li>{e}</li>{/each}
-					</ul>
-					<dl>
-						<div>
-							<dt>What it means</dt>
-							<dd>{f.meaning}</dd>
-						</div>
-						<div>
-							<dt>What to do</dt>
-							<dd>{f.action}</dd>
-						</div>
-						{#if f.caveat}
-							<div class="caveat">
-								<dt>How far to trust it</dt>
-								<dd>{f.caveat}</dd>
-							</div>
-						{/if}
-					</dl>
-				</article>
+				{@render findingCard(f, i)}
 			{/each}
 
 			<section class="changes" aria-labelledby="dec-site-head">
@@ -642,6 +871,7 @@
 		</section>
 
 		<nav class="toc" aria-label="On this page">
+			<a href="#dec29-head">Follow-up, 29 December</a>
 			<a href="#dec-head">Follow-up, 9 December</a>
 			<a href="#findings">Ten findings</a>
 			<a href="#tracking">What changed in the tracking</a>
@@ -651,46 +881,7 @@
 
 		<h2 id="findings" class="part">Ten findings</h2>
 		{#each FINDINGS as f, i (f.id)}
-			<article class="finding" aria-labelledby="f-{f.id}">
-				<h3 id="f-{f.id}"><span class="n tnum">{i + 1}</span>{f.title}</h3>
-				<p class="claim">{f.claim}</p>
-
-				{#if f.bars}
-					<figure>
-						<figcaption>{f.barsTitle}</figcaption>
-						<ul class="bars">
-							{#each f.bars as b (b.label)}
-								<li>
-									<span class="b-label">{b.label}</span>
-									<span class="b-track"><span style:width={width(b)}></span></span>
-									<span class="b-value tnum"><strong>{width(b)}</strong> {b.value} of {b.of}</span>
-								</li>
-							{/each}
-						</ul>
-					</figure>
-				{/if}
-
-				<ul class="evidence">
-					{#each f.evidence as e (e)}<li>{e}</li>{/each}
-				</ul>
-
-				<dl>
-					<div>
-						<dt>What it means</dt>
-						<dd>{f.meaning}</dd>
-					</div>
-					<div>
-						<dt>What to do</dt>
-						<dd>{f.action}</dd>
-					</div>
-					{#if f.caveat}
-						<div class="caveat">
-							<dt>How far to trust it</dt>
-							<dd>{f.caveat}</dd>
-						</div>
-					{/if}
-				</dl>
-			</article>
+			{@render findingCard(f, i)}
 		{/each}
 
 		<h2 id="tracking" class="part">What changed in the tracking because of this</h2>
@@ -776,6 +967,57 @@
 
 	.weeks td:last-child {
 		font-weight: 700;
+	}
+
+	.weeks.wide th,
+	.weeks.wide td {
+		width: auto;
+	}
+
+	/* The four-week table stacks on a phone instead of scrolling sideways:
+	   each row becomes its label over a grid of week: value pairs. */
+	@media (max-width: 44rem) {
+		.stack table {
+			min-width: 0;
+		}
+
+		.stack thead {
+			display: none;
+		}
+
+		.stack tbody tr {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 0.15rem 1rem;
+			padding: 0.6rem 0;
+			border-bottom: 1px solid var(--line);
+		}
+
+		.stack tbody th,
+		.stack tbody td {
+			width: auto;
+			padding: 0;
+			border: 0;
+		}
+
+		.stack tbody th {
+			grid-column: 1 / -1;
+			margin-bottom: 0.2rem;
+		}
+
+		.stack tbody td {
+			text-align: start;
+			font-weight: 400;
+		}
+
+		.stack tbody td::before {
+			content: attr(data-week) ': ';
+			color: var(--ink-muted);
+		}
+
+		.stack tbody td:last-child {
+			font-weight: 700;
+		}
 	}
 
 	.tag {

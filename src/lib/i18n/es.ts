@@ -3843,4 +3843,6 @@ export const ES: Record<string, string> = {
 	"{n} sheets of A4.": "{n} hojas A4.",
 	"The print window opens next: pick a printer, or save it as a PDF.": "Después se abre la ventana de impresión: elige una impresora o guárdalo como PDF.",
 	"Print this chapter": "Imprimir este capítulo",
+	"Try the first exercise · 2 min": "Prueba el primer ejercicio · 2 min",
+	"Or try the first exercise (2 minutes)": "O prueba el primer ejercicio (2 minutos)",
 };

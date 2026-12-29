@@ -3843,4 +3843,6 @@ export const AR: Record<string, string> = {
 	"{n} sheets of A4.": "{n} ورقة A4.",
 	"The print window opens next: pick a printer, or save it as a PDF.": "بعد ذلك تُفتح نافذة الطباعة: اختر طابعة أو احفظه بصيغة PDF.",
 	"Print this chapter": "اطبع هذا الفصل",
+	"Try the first exercise · 2 min": "جرّب التمرين الأول · دقيقتان",
+	"Or try the first exercise (2 minutes)": "أو جرّب التمرين الأول (دقيقتان)",
 };

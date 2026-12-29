@@ -3924,4 +3924,6 @@ export const PT: Record<string, string> = {
 	"{n} sheets of A4.": "{n} folhas A4.",
 	"The print window opens next: pick a printer, or save it as a PDF.": "Em seguida abre a janela de impressão: escolha uma impressora ou salve como PDF.",
 	"Print this chapter": "Imprimir este capítulo",
+	"Try the first exercise · 2 min": "Experimente o primeiro exercício · 2 min",
+	"Or try the first exercise (2 minutes)": "Ou experimente o primeiro exercício (2 minutos)",
 };

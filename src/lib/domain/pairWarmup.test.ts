@@ -28,6 +28,16 @@ describe('pair warm-up', () => {
 		expect(new Set(pairs.map((p) => p.id)).size).toBe(pairs.length);
 	});
 
+	it('pairs a country with its German name on a board of names', () => {
+		const quiz = quizzes.find((q) => q.id === 'quest_a1_1_laender')!;
+		const pairs = warmupPairs(quiz);
+		expect(pairs.length).toBe(8);
+		expect(pairs.find((p) => p.id === 'Schweiz')).toEqual({ id: 'Schweiz', en: 'Switzerland', de: 'die Schweiz' });
+		// No German name repeats, and none is its English: every tile is one answer.
+		expect(new Set(pairs.map((p) => p.de)).size).toBe(pairs.length);
+		for (const p of pairs) expect(p.de, p.id).not.toBe(p.en);
+	});
+
 	it('keeps every board small enough to read on a phone', () => {
 		for (const quiz of quizzes.filter((q) => q.warmup)) {
 			const pairs = warmupPairs(quiz);

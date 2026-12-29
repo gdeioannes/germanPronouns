@@ -11906,6 +11906,19 @@
       "id": "quest_a1_1_laender",
       "type": "fillBlank",
       "opensOn": "practise",
+      "warmup": {
+        "names": true,
+        "pairs": [
+          "Deutschland",
+          "Österreich",
+          "Schweiz",
+          "Frankreich",
+          "Spanien",
+          "Italien",
+          "Türkei",
+          "Polen"
+        ]
+      },
       "title": "Länder, Sprachen & Nationalitäten",
       "level": "A1.1",
       "promptLabel": "Land",

@@ -103,7 +103,19 @@
 		void tts.speak(word, { locale });
 	}
 
+	/**
+	 * Stages already reported in this visit. One event per stage reached
+	 * (hear, read, write), so the report can tell where the board is left:
+	 * before, a visit said only "met a number" or "done", and 15 of 48
+	 * starters in a week stopped somewhere in between.
+	 */
+	let reported: string[] = [];
+
 	function begin() {
+		if (!reported.includes(stage)) {
+			reported.push(stage);
+			track('number_board_stage', { quiz: quiz.id, stage });
+		}
 		phase = 'play';
 		showWord = stage === 'hear' && isMuted();
 		if (stage === 'write') tick().then(() => inputEl?.focus());

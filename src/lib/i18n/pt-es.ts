@@ -360,4 +360,5 @@ export const PT_ES: Record<string, string> = {
 		"Para adultos que falam português e aprendem inglês no nível {level} ({cefr} na escala europeia QECR), {badge}. Todas as explicações estão em português do Brasil, com os erros típicos de quem fala português. O inglês é o dos Estados Unidos.",
 	"portugués":
 		"português",
+	"Prueba el primer ejercicio · 2 min": "Experimente o primeiro exercício · 2 min",
 };

@@ -28,6 +28,7 @@
 	import { feedback } from '$lib/state/feedback.svelte';
 	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
+	import { firstExerciseHref } from '$lib/domain/downloadPromo';
 	import { ORGANIZATION, absoluteUrl, breadcrumbLd, cefrOf, titleWithSite } from '$lib/seo';
 
 	let { data, course = GERMAN_BOOK_COURSE }: { data: any; course?: string } = $props();
@@ -208,7 +209,14 @@
 	const appLine = $derived(
 		en ? tes('Léelo en el libro. Escúchalo, dilo y compruébalo en la app gratuita.') : t('Read it in the book. Hear it, speak it and check it in the free app.')
 	);
-	function toApp(from: 'hero' | 'line' | 'seal') {
+	// Straight into practice, where the level has an exercise that starts with a game
+	// (domain/downloadPromo): the hero's app button opens it instead of chapter 1, which
+	// the seal, the line under the buttons and the chapter list still lead to.
+	const exerciseHref = $derived.by(() => {
+		const href = firstExerciseHref(level, en);
+		return href && (en ? enHref(href) : `${courseHref}${href.replace(/^\/course\/[^/]+/, '')}`);
+	});
+	function toApp(from: 'hero' | 'line' | 'seal' | 'exercise') {
 		track('book_page_app', { book: en ? `English ${level}` : level, from });
 	}
 
@@ -263,9 +271,15 @@
 				<a class="primary" href={pdf} download onclick={download}>
 					<DownloadLabel href={pdf} {en} again>{en ? tes('Descargar el PDF') : t('Download the PDF')} · <span dir="ltr">{mb} MB</span></DownloadLabel>
 				</a>
-				<a class="app-btn" href={appHref} onclick={() => toApp('hero')}>
-					<Logo tile size="1.5em" /> {en ? tes('Prueba el capítulo 1 en la app') : t('Try chapter 1 in the app')}
-				</a>
+				{#if exerciseHref}
+					<a class="app-btn" href={exerciseHref} onclick={() => toApp('exercise')}>
+						<Logo tile size="1.5em" /> {en ? tes('Prueba el primer ejercicio · 2 min') : t('Try the first exercise · 2 min')}
+					</a>
+				{:else}
+					<a class="app-btn" href={appHref} onclick={() => toApp('hero')}>
+						<Logo tile size="1.5em" /> {en ? tes('Prueba el capítulo 1 en la app') : t('Try chapter 1 in the app')}
+					</a>
+				{/if}
 				<a class="secondary" href={readHref}><Icon name="book" size="1.05em" /> {en ? tes('Leer en línea') : t('Read online')}</a>
 			</div>
 			<!-- What the app is for, in the seal's four verbs: the one line that says "app". -->

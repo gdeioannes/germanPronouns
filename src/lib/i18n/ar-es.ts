@@ -356,5 +356,6 @@ export const AR_ES: Record<string, string> = {
 	"Para adultos que hablan portugués y aprenden inglés en el nivel {level} ({cefr} en la escala europea MCER), {badge}. Todas las explicaciones están en portugués de Brasil. El inglés es el de Estados Unidos.":
 		"للناطقين بالبرتغالية الذين يتعلمون الإنجليزية في المستوى {level} ({cefr} في المقياس الأوروبي CEFR)، {badge}. كل الشروح بالبرتغالية البرازيلية. الإنجليزية هي الأمريكية.",
 	"portugués":
-		"البرتغالية"
+		"البرتغالية",
+	"Prueba el primer ejercicio · 2 min": "جرّب التمرين الأول · دقيقتان",
 };

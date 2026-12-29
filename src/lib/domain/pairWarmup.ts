@@ -34,9 +34,17 @@ export function warmupPairs(quiz: FillBlankQuiz): WarmupPair[] {
 			continue;
 		}
 		const i = quiz.subjects.findIndex((s) => s.key === id);
-		const de = i >= 0 ? values[i] : null;
-		if (i < 0 || !de) continue;
-		out.push({ id, en: quiz.subjects[i].display, de });
+		if (i < 0) continue;
+		const subject = quiz.subjects[i];
+		// A board of names: the subject in the learner's language beside its
+		// German name, for tables whose values contain the prompt.
+		if (quiz.warmup?.names) {
+			if (subject.english) out.push({ id, en: subject.english, de: subject.display });
+			continue;
+		}
+		const de = values[i];
+		if (!de) continue;
+		out.push({ id, en: subject.display, de });
 	}
 	return out;
 }

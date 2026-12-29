@@ -269,7 +269,9 @@ class FeedbackStore {
 		const rec = readDl();
 		const companion = companionFor(info.book);
 		// An English chapter lives in the reader's English-course language (/es or /pt).
-		this.dlCompanion = companion?.english ? { ...companion, href: enHref(companion.href) } : companion;
+		this.dlCompanion = companion?.english
+			? { ...companion, href: enHref(companion.href), exercise: companion.exercise && enHref(companion.exercise) }
+			: companion;
 		this.dlStarted = false;
 		this.askedThisLoad = true;
 		if (rec.asked || !this.available) {
@@ -345,9 +347,12 @@ class FeedbackStore {
 		track('download_bridge_shown', { book, after: 'skip' });
 	}
 
-	/** A tap on the panel's card about the book's chapter in the app. */
-	bridgeClicked(): void {
-		track('download_bridge_click', { book: this.dl?.book ?? '' });
+	/**
+	 * A tap on the panel's card about the book's chapter in the app, or on
+	 * the line under it that opens the level's first exercise (`to`).
+	 */
+	bridgeClicked(to: 'chapter' | 'exercise' = 'chapter'): void {
+		track('download_bridge_click', { book: this.dl?.book ?? '', to });
 		this.dlOpen = false;
 	}
 

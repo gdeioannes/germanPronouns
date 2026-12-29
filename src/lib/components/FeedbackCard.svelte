@@ -264,6 +264,12 @@
 				<span class="promo-btn">{t('Open chapter 1')} <Icon name="arrowRight" size="1em" /></span>
 			</span>
 		</a>
+		{#if c.exercise}
+			<!-- Straight into practice: the level's first exercise, which starts with a game. -->
+			<a class="bridge-ex" href={c.exercise} onclick={() => feedback.bridgeClicked('exercise')}>
+				{t('Or try the first exercise (2 minutes)')} <Icon name="arrowRight" size="1em" />
+			</a>
+		{/if}
 	{/if}
 {/snippet}
 
@@ -966,6 +972,20 @@
 		color: #fff;
 		font-weight: 700;
 		box-shadow: 0 12px 24px -14px rgba(201, 104, 59, 0.9);
+	}
+
+	/* The way straight into practice, under the chapter card: a plain link,
+	   second to the card's button. */
+	.bridge-ex {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		margin-top: 0.7rem;
+		padding: 0.35rem 0;
+		color: var(--accent-ink);
+		font-weight: 700;
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
 	}
 
 	/* Its own tinted card, so it reads as a second thing to do, not a footnote. */

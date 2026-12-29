@@ -3562,4 +3562,6 @@ export const TR: Record<string, string> = {
 	"{n} sheets of A4.": "{n} A4 kâğıdı.",
 	"The print window opens next: pick a printer, or save it as a PDF.": "Ardından yazdırma penceresi açılır: bir yazıcı seç ya da PDF olarak kaydet.",
 	"Print this chapter": "Bu bölümü yazdır",
+	"Try the first exercise · 2 min": "İlk alıştırmayı dene · 2 dk",
+	"Or try the first exercise (2 minutes)": "Ya da ilk alıştırmayı dene (2 dakika)",
 };
