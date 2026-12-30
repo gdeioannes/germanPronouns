@@ -43,7 +43,7 @@ const plan = days.map((d) => {
 		if (!r) return { ...d, label: LABEL.reel, missing: `no "${d.slug}" in reels.json` };
 		const video = join(out, 'reels', `${d.slug}.mp4`);
 		const cover = join(out, 'reel', d.slug, 'frames', 'f0225.jpg'); // the last beat: word, pieces, picture, send-to
-		const caption = `${r.article} ${r.parts.join('')}. ${cap(r.literal.join(' '))}. ${an(r.meaning)} ${r.meaning}. ${r.result}\n\n${posts.captionTail}${credit(r.photo)}`;
+		const caption = `${r.article} ${r.parts.join('')}. ${cap(r.literal.join(' '))}. ${r.plural ? cap(r.meaning) : `${an(r.meaning)} ${r.meaning}`}. ${r.result}\n\n${posts.captionTail}${credit(r.photo)}`;
 		return { ...d, label: LABEL.reel, video, cover, caption, missing: [video, cover].find((f) => !existsSync(f)) };
 	}
 	const p = posts.posts.find((x) => x.slug === d.slug);
