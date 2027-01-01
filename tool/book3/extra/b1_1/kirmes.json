@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Losbude", "instruction": "Zwei Freunde stehen auf dem Fest. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Hallo Max! Schön, dass du da bist. Wollen wir Riesenrad fahren?",
+        "Gern, aber erst stellen wir uns an der Losbude an. Ich möchte den Teddy gewinnen.",
+        "Den großen? Das wirst du nie schaffen.",
+        "Doch! Zwei Lose, bitte.",
+        "Bitte sehr. Das macht drei Euro.",
+        "Und? Was steht auf deinen Losen?",
+        "Eine Niete und noch eine Niete. Aber beim nächsten Mal gewinne ich bestimmt!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Welches werden?", "instruction": "Schau auf das Ende vom Satz. Schreib den Job von werden und das Wort am Ende.",
+      "head": ["Satz", "Job von werden", "Am Ende steht …"],
+      "rows": [
+        ["Er wird Arzt.", "etwas werden", "ein Nomen"],
+        ["Es wird kalt.", { "a": "etwas werden" }, { "a": "ein Adjektiv" }],
+        ["Es wird regnen.", { "a": "Zukunft" }, { "a": "ein Verb" }],
+        ["Das Haus wird gebaut.", { "a": "wird gemacht" }, { "a": "ein Partizip" }],
+        ["Wir werden bald umziehen.", { "a": "Zukunft" }, { "a": "ein Verb" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["regnen", "es", "Morgen", "auf", "wird", "Fest", "dem", "."], "answer": "Morgen wird es auf dem Fest regnen." },
+        { "tiles": ["anrufen", ",", "dir", "Ich", "ich", "dich", "werde", "dass", "verspreche", "."], "answer": "Ich verspreche dir, dass ich dich anrufen werde." },
+        { "tiles": ["lang", "wohl", "Riesenrad", "Die", "wird", "sein", "Schlange", "vor", "dem", "."], "answer": "Die Schlange vor dem Riesenrad wird wohl lang sein." },
+        { "tiles": ["Stuttgart", "mit", "fahre", "Am", "ich", "nach", "Samstag", "Maya", "."], "answer": "Am Samstag fahre ich mit Maya nach Stuttgart." },
+        { "tiles": ["wird", "wir", ",", "es", "regnen", "gehen", "Zelt", "Weil", "ins", "."], "answer": "Weil es regnen wird, gehen wir ins Zelt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Brief vom Volksfest", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["werde", "wohl", "Wirst", "fahre", "werdet", "bestimmt", "wird", "werden"],
+      "text": "Lieber Jonas, am Samstag {1} ich mit Maya aufs Volksfest. Am Vormittag schlendern wir über den Platz und naschen gebrannte Mandeln. Das Wetter {2} {3} schön sein, aber sicher ist das nicht. Vor dem Riesenrad {4} wir {5} lange anstehen, das ist sicher. Ich {6} dich einladen, das verspreche ich dir. {7} du mitkommen? Dann {8} ihr staunen: Maya hat Lose für uns alle gekauft. Am Abend suchen wir ein Zelt mit Musik. Bis Samstag! Lena",
+      "answers": ["fahre", "wird", "wohl", "werden", "bestimmt", "werde", "Wirst", "werdet"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Vielleicht ist Max im Zelt. → Max wird wohl …", "answer": "Max wird wohl im Zelt sein." },
+        { "prompt": "Ich rufe dich morgen an, das verspreche ich. → Ich verspreche dir: Ich werde …", "answer": "Ich verspreche dir: Ich werde dich morgen anrufen." },
+        { "prompt": "Nächste Woche werde ich nach Köln fahren. → Nächste Woche …", "answer": "Nächste Woche fahre ich nach Köln." },
+        { "prompt": "Lena bekommt bald Besuch. → Madame Olga sagt: Lena wird …", "answer": "Madame Olga sagt: Lena wird bald Besuch bekommen." },
+        { "prompt": "Im Herbst ist Max vierzig. → Im Herbst wird Max …", "answer": "Im Herbst wird Max vierzig." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Bei der Wahrsagerin", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Und? Wie war es bei der Wahrsagerin?" },
+        { "who": "Maya", "de": "Lena hat zwanzig Euro bezahlt. Sie wird bald nach Köln fahren, das wusste die Frau schon." },
+        { "who": "Max", "de": "Das hat Lena ihr doch selbst gesagt, oder?" },
+        { "who": "Maya", "de": "Ja. Und die Frau hat gesagt: „Sie werden kein Geld zurückbekommen.“" },
+        { "who": "Max", "de": "Ha! Das wird wohl stimmen. Nimmst du mich nächstes Mal mit?" },
+        { "who": "Maya", "de": "Klar! Du wirst bestimmt nichts bezahlen müssen. Ich lade dich ein." }
+      ],
+      "items": [
+        { "de": "Die Wahrsagerin hat von der Reise nach Köln gewusst, weil Lena davon erzählt hat.", "answer": true },
+        { "de": "Die Wahrsagerin hat Lena zwanzig Euro gegeben.", "answer": false },
+        { "de": "Max glaubt, dass Lena ihr Geld nicht zurückbekommt.", "answer": true },
+        { "de": "Max soll beim nächsten Mal selbst bezahlen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["die Zukunft", "drei Fahrräder", "mit Max um ein Eis", "in der Schlange", "gebrannte Mandeln"],
+      "right": ["anstehen", "naschen", "verlosen", "vorhersagen", "wetten"],
+      "answers": [3, 2, 4, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Riesenrad", "cue": "Man fährt darin ganz nach oben und sieht das ganze Fest von oben." },
+        { "de": "Achterbahn", "cue": "Sie ist sehr schnell und aufregend. Man fährt hoch und wieder nach unten." },
+        { "de": "Karussell", "cue": "Kinder sitzen darauf und fahren im Kreis." },
+        { "de": "Wahrsagerin", "cue": "Diese Frau liest aus deiner Hand, was kommt." },
+        { "de": "Zukunft", "cue": "Alles, was morgen, nächstes Jahr oder später passiert." },
+        { "de": "Schicksal", "cue": "Manche glauben: Was im Leben passiert, war schon immer so geplant. Dafür gibt es ein Wort." },
+        { "de": "Aberglaube", "cue": "Man meint, dass ein Kleeblatt Glück bringt, obwohl das nicht stimmt." },
+        { "de": "Gedränge", "cue": "Es sind so viele Menschen an einem Ort, dass man kaum gehen kann." },
+        { "de": "Zuckerwatte", "cue": "Rosa, süß und weich; Kinder essen sie auf dem Fest." },
+        { "de": "Losbude", "cue": "Hier kauft man kleine Zettel und gewinnt vielleicht einen Teddy." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Wirst du noch lange anstehen?", "answer": "Werden Sie noch lange anstehen?" },
+        { "prompt": "Werden Sie mit Karte zahlen?", "answer": "Wirst du mit Karte zahlen?" },
+        { "prompt": "Ich werde dir gleich einen frischen Lachs bringen.", "answer": "Ich werde Ihnen gleich einen frischen Lachs bringen." },
+        { "prompt": "Sie werden den Fisch lieben, das verspreche ich Ihnen.", "answer": "Du wirst den Fisch lieben, das verspreche ich dir." },
+        { "prompt": "Du wirst wohl Hunger haben.", "answer": "Sie werden wohl Hunger haben." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Mein Bruder", "options": ["wird", "werden"], "after": "im Herbst Vater.", "answer": "wird" },
+        { "before": "Ich", "options": ["werde", "wirst"], "after": "dich bestimmt nicht vergessen, das verspreche ich dir.", "answer": "werde" },
+        { "before": "Ihr", "options": ["werdet", "werden"], "after": "nicht glauben, was ich gesehen habe.", "answer": "werdet" },
+        { "before": "Ich weiß es nicht genau: Max wird", "options": ["wohl", "bestimmt"], "after": "im Zelt sein.", "answer": "wohl" },
+        { "before": "Am Sonntag", "options": ["gehe", "werde"], "after": "ich mit Maya aufs Volksfest.", "answer": "gehe" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das Wetter werden am Samstag schön sein.", "answer": "Das Wetter wird am Samstag schön sein." },
+        { "prompt": "Du wirdst es bestimmt nicht glauben.", "answer": "Du wirst es bestimmt nicht glauben." },
+        { "prompt": "Ich werde dich morgen angerufen.", "answer": "Ich werde dich morgen anrufen." },
+        { "prompt": "Morgen ich werde nach Köln fahren.", "answer": "Morgen werde ich nach Köln fahren." },
+        { "prompt": "Ihr wird bestimmt viel Spaß haben.", "answer": "Ihr werdet bestimmt viel Spaß haben." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Versprich einem Freund, dass du ihn heute Abend anrufst.", "answer": "Ich verspreche dir: Ich werde dich heute Abend anrufen." },
+        { "cue": "Sag, wie das Wetter am Wochenende wird. Du bist sicher: Es regnet.", "answer": "Am Samstag wird es regnen." },
+        { "cue": "Du weißt nicht genau, wo Max gerade ist. Sag, was du vermutest.", "answer": "Max wird wohl noch im Büro sein." },
+        { "cue": "Erzähl, was du am Wochenende vorhast. Sprich im Präsens.", "answer": "Am Samstag fahre ich mit Maya aufs Volksfest." },
+        { "cue": "Sag einem Freund, was ihr gleich tun müsst: Die Schlange vor dem Riesenrad ist sehr lang.", "answer": "Wir werden sehr lange anstehen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man einer Wahrsagerin glauben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man einer Wahrsagerin nicht glauben soll. Einerseits kennt niemand die Zukunft. Ein Beispiel: Madame Olga sieht nur, dass Maya humpelt, und sagt dann, dass sie müde sein wird. Deshalb gebe ich für solche Vorhersagen kein Geld aus." }
+  ]
+}

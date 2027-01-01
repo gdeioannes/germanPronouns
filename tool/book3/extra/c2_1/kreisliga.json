@@ -1,0 +1,452 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      1,
+      2
+    ],
+    "rule2": [
+      4,
+      5
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Anruf beim Verein",
+      "instruction": "Herr Paschke ruft die Vereinsvorsitzende an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Kreisbote, Paschke am Telefon. Frau Renner, ich rufe wegen Ihres Berichts an.",
+        "Guten Tag, Herr Paschke. Gibt es ein Problem mit dem Text?",
+        "Ein kleines. Sie schreiben, der Verein habe am Sonntag „eine große Niederlage gemacht“.",
+        "Stimmt doch: Man macht einen Fehler, also macht man auch eine Niederlage.",
+        "Man erleidet sie, Frau Renner. Und bei vier Toren Rückstand zur Pause nennen wir sie herb, nicht groß.",
+        "Dann schreibe ich: Der Verein erlitt eine herbe Niederlage. Das klingt furchtbar, aber es ist richtig.",
+        "Es klingt nach Lokalzeitung, und genau das wollen wir. Schönen Abend noch."
+      ]
+    },
+    {
+      "at": "rule2",
+      "kind": "grid",
+      "title": "Eine der …",
+      "instruction": "Schreib in die leeren Felder, was fehlt. Die erste Zeile zeigt dir das Muster.",
+      "head": [
+        "Nomen",
+        "Plural",
+        "Adjektiv",
+        "einer der …"
+      ],
+      "rows": [
+        [
+          "der Schiedsrichter",
+          "die Schiedsrichter",
+          "schlecht",
+          "einer der schlechtesten Schiedsrichter"
+        ],
+        [
+          "die Niederlage",
+          {
+            "a": "die Niederlagen"
+          },
+          "hoch",
+          {
+            "a": "eine der höchsten Niederlagen"
+          }
+        ],
+        [
+          "das Tor",
+          {
+            "a": "die Tore"
+          },
+          "schön",
+          {
+            "a": "eines der schönsten Tore"
+          }
+        ],
+        [
+          "der Zaun",
+          {
+            "a": "die Zäune"
+          },
+          "alt",
+          {
+            "a": "einer der ältesten Zäune"
+          }
+        ]
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Verdichten",
+      "instruction": "Sag es mit einem festen Paar aus Verb und Nomen oder mit einem Gradwort. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        {
+          "prompt": "Die Gastgeber haben am Sonntag sehr hoch verloren. → Die Gastgeber erlitten am Sonntag eine herbe …",
+          "answer": "Die Gastgeber erlitten am Sonntag eine herbe Niederlage."
+        },
+        {
+          "prompt": "Kein anderer Spieler der Liga ist so gut wie Kevin. → Kevin ist mit Abstand …",
+          "answer": "Kevin ist mit Abstand der beste Spieler der Liga."
+        },
+        {
+          "prompt": "Der Trainer will gegen die vielen Gegentore etwas unternehmen. → Der Trainer will gegen die vielen Gegentore …",
+          "answer": "Der Trainer will gegen die vielen Gegentore Maßnahmen ergreifen."
+        },
+        {
+          "prompt": "Nur wenige Überraschungen der Saison waren so groß wie der Sieg des Aufsteigers. → Der Sieg des Aufsteigers war eine …",
+          "answer": "Der Sieg des Aufsteigers war eine der größten Überraschungen der Saison."
+        },
+        {
+          "prompt": "Die Gäste waren viel schlechter als der Gegner. → Die Gäste waren bei Weitem nicht …",
+          "answer": "Die Gäste waren bei Weitem nicht so gut wie der Gegner."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Das Rückspiel",
+      "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": [
+        "revanchieren",
+        "vereitelte",
+        "wettmachen",
+        "bei",
+        "höchsten",
+        "scharfe",
+        "zunehmend",
+        "mit"
+      ],
+      "text": "Im Rückspiel wollte sich der FC Hofstraße II {1}. Schon in der zehnten Minute {2} Jonas mit einer Parade ein Gegentor, bald darauf lag das Team trotzdem zurück. Den Rückstand konnte die Mannschaft jedoch nicht {3}. Am Ende verbuchten die Gäste einen Sieg, der {4} Weitem nicht so deutlich ausfiel wie beim ersten Spiel. Dennoch war es eine der {5} Niederlagen der Vereinsgeschichte, und der Trainer übte {6} Kritik an der Abwehr. Die Fans wurden {7} nervös, denn {8} Abstand blieb Jonas der beste Spieler des FC.",
+      "answers": [
+        "revanchieren",
+        "vereitelte",
+        "wettmachen",
+        "bei",
+        "höchsten",
+        "scharfe",
+        "zunehmend",
+        "mit"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Sag es anders",
+      "instruction": "Schreib den Satz mit einem festen Paar aus Nomen und Verb oder mit einem Gradwort. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Der Trainer kritisierte die Abwehr sehr scharf. → Der Trainer übte …",
+          "answer": "Der Trainer übte scharfe Kritik an der Abwehr."
+        },
+        {
+          "prompt": "Die Fans zweifelten an der Taktik des Trainers. → Die Fans hegten …",
+          "answer": "Die Fans hegten Zweifel an der Taktik des Trainers."
+        },
+        {
+          "prompt": "Die Abwehr wehrte sich bis zum Schluss. → Die Abwehr leistete bis zum Schluss …",
+          "answer": "Die Abwehr leistete bis zum Schluss Widerstand."
+        },
+        {
+          "prompt": "Nur wenige Tore der Saison waren so schön wie Kevins Tor. → Kevins Tor war eines …",
+          "answer": "Kevins Tor war eines der schönsten Tore der Saison."
+        },
+        {
+          "prompt": "Der Abstand zum Tabellenführer wächst mit jeder Woche. → Der Abstand zum Tabellenführer wird …",
+          "answer": "Der Abstand zum Tabellenführer wird immer größer."
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Was in der Zeitung steht",
+      "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Jonas",
+      "lines": [
+        {
+          "who": "Jonas",
+          "de": "Max, ich habe die Zeitung gesehen. Bin ich wirklich „der junge Keeper“?"
+        },
+        {
+          "who": "Max",
+          "de": "Ja. Herr Paschke hat meinen Bericht umgeschrieben. Aus „schlecht“ wurde „zeigte Moral“."
+        },
+        {
+          "who": "Jonas",
+          "de": "Und dass ich in der 70. Minute mit einem Hund geredet habe?"
+        },
+        {
+          "who": "Max",
+          "de": "Steht da so: „Er suchte das Gespräch.“ Mehr nicht."
+        },
+        {
+          "who": "Jonas",
+          "de": "Klingt fast schön. Aber meine Mutter hat gefragt, mit wem."
+        },
+        {
+          "who": "Max",
+          "de": "Sag ihr: mit dem Einzigen, der zugehört hat."
+        }
+      ],
+      "items": [
+        {
+          "de": "Herr Paschke hat den Bericht von Max verändert.",
+          "answer": true
+        },
+        {
+          "de": "In der Zeitung steht ausdrücklich, dass Jonas mit einem Hund gesprochen hat.",
+          "answer": false
+        },
+        {
+          "de": "Jonas’ Mutter wollte wissen, mit wem ihr Sohn gesprochen hat.",
+          "answer": true
+        },
+        {
+          "de": "Jonas ärgert sich sehr über den gedruckten Satz.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "match",
+      "title": "Was heißt das genau?",
+      "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": [
+        "Das Ergebnis spricht für sich.",
+        "Das Spiel war über weite Strecken ausgeglichen.",
+        "einen Fehler wettmachen",
+        "bis zuletzt Moral zeigen",
+        "sich revanchieren"
+      ],
+      "right": [
+        "Man gibt nicht auf, auch wenn man verliert.",
+        "Man braucht dazu nichts mehr zu erklären.",
+        "Dem Gegner beim nächsten Mal das Gleiche zurückgeben.",
+        "Fast die ganze Zeit war keine Mannschaft besser.",
+        "Etwas Gutes tun, damit der Fehler nicht mehr zählt."
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        {
+          "de": "Niederlage",
+          "cue": "Wer am Ende weniger Tore hat als der Gegner, erlebt sie."
+        },
+        {
+          "de": "Vorsprung",
+          "cue": "Um so viele Tore liegt eine Mannschaft vorn."
+        },
+        {
+          "de": "Debakel",
+          "cue": "Ursprünglich ein militärischer Zusammenbruch; im Sport eine sehr hohe Niederlage."
+        },
+        {
+          "de": "Trikot",
+          "cue": "Das tragen alle Spieler einer Mannschaft in derselben Farbe."
+        },
+        {
+          "de": "Pfeife",
+          "cue": "Damit unterbricht der Schiedsrichter das Spiel."
+        },
+        {
+          "de": "Aufsteiger",
+          "cue": "Eine Mannschaft, die neu in einer höheren Liga spielt."
+        },
+        {
+          "de": "Genugtuung",
+          "cue": "Die stille Freude, wenn ein Unrecht ausgeglichen ist."
+        },
+        {
+          "de": "Laufbahn",
+          "cue": "Sie liegt rund um den Rasen; darauf rennt man im Kreis."
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "cols": 1,
+      "title": "Für einen anderen Leser",
+      "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Zuschauer dürfen den Rasen nicht betreten. (Zuruf eines Mannes vom Verein an ein Kind, du) → Geh nicht …",
+          "answer": "Geh nicht auf den Rasen!"
+        },
+        {
+          "prompt": "Debakel für den FC Hofstraße II im Rückspiel (Schlagzeile, als ganzer Satz) → Der FC Hofstraße II hat …",
+          "answer": "Der FC Hofstraße II hat im Rückspiel ein Debakel erlitten."
+        },
+        {
+          "prompt": "Sagst du mir bis Freitag, ob du zum Rahmenprogramm kommst? (Brief des Vereins an Herrn Bell, Sie) → Bitte teilen Sie uns …",
+          "answer": "Bitte teilen Sie uns bis Freitag mit, ob Sie zum Rahmenprogramm kommen."
+        },
+        {
+          "prompt": "Jonas musste neun Gegentore einstecken, ohne zu klagen. (Nachricht an Jonas, du) → Du hast …",
+          "answer": "Du hast neun Gegentore einstecken müssen, ohne zu klagen."
+        },
+        {
+          "prompt": "Die Fans hoffen total auf den Aufstieg! (Bericht für die Zeitung) → Die Fans hegen …",
+          "answer": "Die Fans hegen Hoffnung auf den Aufstieg."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "circle",
+      "title": "Welches Wort passt?",
+      "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        {
+          "before": "Über dem Platz lag",
+          "options": [
+            "dichter",
+            "großer"
+          ],
+          "after": "Nebel.",
+          "answer": "dichter"
+        },
+        {
+          "before": "Am Nachmittag fiel",
+          "options": [
+            "starker",
+            "hoher"
+          ],
+          "after": "Regen.",
+          "answer": "starker"
+        },
+        {
+          "before": "Die Gäste waren",
+          "options": [
+            "bei Weitem",
+            "mit Abstand"
+          ],
+          "after": "nicht so gut wie die Gastgeber.",
+          "answer": "bei Weitem"
+        },
+        {
+          "before": "Der Trainer",
+          "options": [
+            "ging",
+            "leistete"
+          ],
+          "after": "mit der jungen Abwehr ein großes Risiko ein.",
+          "answer": "ging"
+        },
+        {
+          "before": "Das war eines der",
+          "options": [
+            "schwächsten",
+            "schwächste"
+          ],
+          "after": "Spiele der Saison.",
+          "answer": "schwächsten"
+        },
+        {
+          "before": "Die Fans",
+          "options": [
+            "hegten",
+            "übten"
+          ],
+          "after": "nach dem Spiel scharfe Kritik an der Abwehr.",
+          "answer": "übten"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "cols": 1,
+      "title": "Finde den Fehler",
+      "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        {
+          "prompt": "Die Abwehr machte bis zum Schluss Widerstand.",
+          "answer": "Die Abwehr leistete bis zum Schluss Widerstand."
+        },
+        {
+          "prompt": "Jonas ist eine der besten Torhüter des Vereins.",
+          "answer": "Jonas ist einer der besten Torhüter des Vereins."
+        },
+        {
+          "prompt": "Der Gegner war doppelt so stark als die Gastgeber.",
+          "answer": "Der Gegner war doppelt so stark wie die Gastgeber."
+        },
+        {
+          "prompt": "Das Spiel war über weiten Strecken ausgeglichen.",
+          "answer": "Das Spiel war über weite Strecken ausgeglichen."
+        },
+        {
+          "prompt": "Jonas war bei Abstand der beste Spieler des FC.",
+          "answer": "Jonas war mit Abstand der beste Spieler des FC."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        {
+          "cue": "Der FC hat neun zu null verloren. Schreib wie eine Lokalzeitung, mit einem festen Verb und einem passenden Adjektiv.",
+          "answer": "Der FC erlitt eine herbe Niederlage."
+        },
+        {
+          "cue": "Kevin ist viel besser als jeder andere Spieler der Liga. Sag es in einem Satz mit einem Gradwort.",
+          "answer": "Kevin ist mit Abstand der beste Spieler der Liga."
+        },
+        {
+          "cue": "Ein Freund sagt: „Der FC hat eine Niederlage gemacht.“ Sag ihm freundlich, was richtig ist.",
+          "answer": "Man macht keine Niederlage, man erleidet sie."
+        },
+        {
+          "cue": "Beschreib das Wetter beim Spiel: viel Regen und Nebel. Ein Satz.",
+          "answer": "Es regnete stark, und dichter Nebel lag über dem Platz."
+        },
+        {
+          "cue": "Eine kleine Mannschaft hat den Tabellenführer geschlagen. Sag, wie überraschend das war. Fang an: Das war eine der …",
+          "answer": "Das war eine der größten Überraschungen der Saison."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Deine Position",
+      "instruction": "Sollte eine Lokalzeitung eine hohe Niederlage höflich umschreiben? Schreib vier Sätze.",
+      "items": [
+        {
+          "before": "Ich halte es für richtig, dass"
+        },
+        {
+          "before": "Als Beispiel dient,"
+        },
+        {
+          "before": "Man könnte einwenden, dass"
+        },
+        {
+          "before": "Darum gilt:"
+        }
+      ],
+      "model": "Ich halte es für richtig, dass eine Lokalzeitung eine hohe Niederlage höflich beschreibt. Als Beispiel dient der Bericht über den FC Hofstraße II: Statt den Torwart schlecht zu nennen, schrieb die Zeitung, er habe bis zuletzt Moral gezeigt. Man könnte einwenden, dass ein solcher Bericht nicht ehrlich ist, weil im Ort ohnehin alle wissen, was wirklich geschah. Darum gilt: Höflichkeit ist erlaubt, solange der Bericht nichts Falsches behauptet."
+    }
+  ]
+}

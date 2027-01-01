@@ -1,0 +1,111 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wie wird das Wetter?", "instruction": "Two friends plan a day at the beach. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Lena! Wie wird das Wetter morgen?",
+        "Der Wetterbericht sagt: Am Vormittag regnet es.",
+        "Und am Nachmittag?",
+        "Am Nachmittag kommt die Sonne raus. Es sind etwa zwanzig Grad.",
+        "Dann gehen wir nach dem Regen an den Strand!",
+        "Gute Idee! Ich nehme die Sonnenbrille mit.",
+        "Und ich nehme den Regenschirm. Bis morgen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Wetterwörter", "instruction": "Each describing word and its noun come from the same word family. Write the noun with der, die or das.",
+      "head": ["es ist …", "the noun", "es ist …", "the noun"],
+      "rows": [
+        ["windig", "der Wind", "neblig", { "a": "der Nebel" }],
+        ["bewölkt", { "a": "die Wolke" }, "sonnig", { "a": "die Sonne" }],
+        ["stürmisch", { "a": "der Sturm" }, "regnerisch", { "a": "der Regen" }],
+        ["kalt", { "a": "die Kälte" }, "heiß", { "a": "die Hitze" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["wird", "Morgen", "wärmer", "es", "."], "answer": "Morgen wird es wärmer." },
+        { "tiles": ["kommt", "Westen", "Der", "aus", "Wind", "."], "answer": "Der Wind kommt aus Westen." },
+        { "tiles": ["sind", "Im", "Grad", "Norden", "es", "fünf", "."], "answer": "Im Norden sind es fünf Grad." },
+        { "tiles": ["es", "Wie", "heute", "ist", "kalt", "?"], "answer": "Wie kalt ist es heute?" },
+        { "tiles": ["die", "kommt", "Am", "raus", "Sonne", "Nachmittag", "."], "answer": "Am Nachmittag kommt die Sonne raus." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Jacke", "wird", "regnet", "Grad", "Regenschirm", "windig"],
+      "text": "Hallo Maya, hier ist Lena von der Küste. Heute früh sind es nur zehn {1}. Es ist {2} und es {3}. Am Nachmittag {4} es wärmer. Ich habe keine {5}, aber ich habe einen {6}.",
+      "answers": ["Grad", "windig", "regnet", "wird", "Jacke", "Regenschirm"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["regnet", "schneit", "donnert", "windig"], "answer": "windig" },
+        { "words": ["die Jacke", "die Mütze", "der Regenschirm", "die Hose"], "answer": "der Regenschirm" },
+        { "words": ["warm", "kalt", "nass", "der Wind"], "answer": "der Wind" },
+        { "words": ["im Norden", "im Süden", "im Westen", "am Abend"], "answer": "am Abend" },
+        { "words": ["der Sturm", "das Gewitter", "der Regen", "das Meer"], "answer": "das Meer" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Zwei Städte, zwei Wetter", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hallo Lena! Wie ist das Wetter bei dir?" },
+        { "who": "Lena", "de": "Schlecht. Es regnet und es sind nur acht Grad." },
+        { "who": "Maya", "de": "Bei mir scheint die Sonne! Es sind zwanzig Grad." },
+        { "who": "Lena", "de": "Wie schön! Und morgen?" },
+        { "who": "Maya", "de": "Der Wetterbericht sagt: Es wird kälter und am Abend gibt es ein Gewitter." },
+        { "who": "Lena", "de": "Oje! Bleib am Abend zu Hause. Bei dem Wetter gehst du nicht raus." }
+      ],
+      "items": [
+        { "de": "Bei Lena regnet es.", "answer": true },
+        { "de": "Bei Maya sind es acht Grad.", "answer": false },
+        { "de": "Morgen wird es wärmer.", "answer": false },
+        { "de": "Am Abend gibt es ein Gewitter.", "answer": true }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the column with its article.",
+      "words": ["Regen", "Wetter", "Wolke", "Sturm", "Jacke", "Gewitter", "Insel", "Himmel", "Boot", "Regenschirm", "Mütze"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 2, 1, 0, 1, 2, 1, 0, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Himmel", "image": "himmel" }, { "de": "Wolke", "image": "wolke" }, { "de": "Regen", "image": "regen" },
+        { "de": "Sturm", "image": "sturm" }, { "de": "Schnee", "image": "bk_schnee" }, { "de": "Insel", "image": "insel" },
+        { "de": "Leuchtturm", "image": "leuchtturm" }, { "de": "Jacke", "image": "jacke" }, { "de": "Hose", "image": "hose" },
+        { "de": "Regenschirm", "image": "regenschirm" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Wetterbericht", "instruction": "Read the forecast and fill in the boxes.",
+      "text": "Wetterbericht für Samstag. Im Norden regnet es am Vormittag, es sind etwa acht Grad. Im Süden scheint die Sonne, es sind zwanzig Grad. Am Abend wird es im Norden kälter. Der Wind ist dann stark.",
+      "fields": [
+        { "label": "Wo regnet es?", "answer": "im Norden" },
+        { "label": "Wann regnet es?", "answer": "am Vormittag" },
+        { "label": "Wie viel Grad sind es im Süden?", "answer": "20 (zwanzig)" },
+        { "label": "Am Abend wird es im Norden", "answer": "kälter" },
+        { "label": "Der Wind am Abend ist", "answer": "stark" }
+      ],
+      "own": "Das Wetter bei dir" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "It is twelve degrees.", "answer": "Es sind zwölf Grad." },
+        { "prompt": "What weather!", "answer": "Was für ein Wetter!" },
+        { "prompt": "The sun is coming out.", "answer": "Die Sonne kommt raus." },
+        { "prompt": "The umbrella is wet.", "answer": "Der Regenschirm ist nass." },
+        { "prompt": "The wind is strong.", "answer": "Der Wind ist stark." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with es, with a weather word, or with Grad or wärmer. Write the line correctly.",
+      "items": [
+        { "prompt": "Es sind kalt.", "answer": "Es ist kalt." },
+        { "prompt": "Heute sind es zwanzig Grade.", "answer": "Heute sind es zwanzig Grad." },
+        { "prompt": "Morgen wird es warmer.", "answer": "Morgen wird es wärmer." },
+        { "prompt": "Im Norden es schneit.", "answer": "Im Norden schneit es." },
+        { "prompt": "Die Sonne ist scheint.", "answer": "Die Sonne scheint." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that it is raining and that you are cold.", "answer": "Es regnet und mir ist kalt." },
+        { "cue": "Ask what the weather will be like tomorrow.", "answer": "Wie wird das Wetter morgen?" },
+        { "cue": "Say that it is twenty degrees in the south.", "answer": "Im Süden sind es zwanzig Grad." },
+        { "cue": "Tell a friend to wrap up warm.", "answer": "Zieh dich warm an!" },
+        { "cue": "Say that you stay at home in this weather.", "answer": "Bei dem Wetter bleibe ich zu Hause." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wie ist das Wetter bei dir? Was soll ich mitnehmen?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Bei mir ist es" },
+        { "before": "Am Abend wird es" },
+        { "before": "Bring" }
+      ],
+      "model": "Bei mir ist es heute windig. Am Abend wird es kälter. Bring eine Jacke und eine Mütze mit!" }
+  ]
+}

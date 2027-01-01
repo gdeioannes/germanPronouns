@@ -1,0 +1,103 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Anmeldung", "instruction": "A man registers for a course. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Ich möchte einen Kurs machen.", "Was möchten Sie lernen?", "Ich möchte Gitarre spielen. Aber ich kann das noch nicht.", "Kein Problem! Der Kurs ist für Anfänger.", "Wann fängt der Kurs an?", "Am Montag um sieben. Die Gebühr ist dreißig Euro.", "Danke! Auf Wiedersehen."] },
+    { "at": "rule1", "kind": "grid", "title": "Vier Helfer", "instruction": "Fill in the table.",
+      "head": ["", "können", "müssen", "wollen", "dürfen"],
+      "rows": [
+        ["ich", "kann", { "a": "muss" }, { "a": "will" }, "darf"],
+        ["du", { "a": "kannst" }, "musst", { "a": "willst" }, { "a": "darfst" }],
+        ["er · sie", { "a": "kann" }, { "a": "muss" }, "will", { "a": "darf" }],
+        ["wir", "können", { "a": "müssen" }, "wollen", { "a": "dürfen" }],
+        ["ihr", { "a": "könnt" }, "müsst", { "a": "wollt" }, { "a": "dürft" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["arbeiten", "Ich", "heute", "muss", "."], "answer": "Ich muss heute arbeiten." },
+        { "tiles": ["singen", "du", "Kannst", "gut", "?"], "answer": "Kannst du gut singen?" },
+        { "tiles": ["lernen", "schwimmen", "Lena", "möchte", "."], "answer": "Lena möchte schwimmen lernen." },
+        { "tiles": ["man", "nicht", "Hier", "darf", "rauchen", "."], "answer": "Hier darf man nicht rauchen." },
+        { "tiles": ["wollen", "jodeln", "Am", "Mittwoch", "wir", "."], "answer": "Am Mittwoch wollen wir jodeln." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["kann", "musst", "dürfen", "schwimmen", "fängt", "Anfänger"],
+      "text": "Ich bin Tom und mache einen Kurs an der VHS. Ich {1} gut tanzen. Mein Freund Max ist nervös. Ich sage: „Du {2} nicht nervös sein.“ Im Kurs {3} wir laut sein: Das macht Spaß! Maya will {4} lernen, aber der Kurs ist voll. Mein Kurs {5} um acht an. Max ist {6}: Er kann nicht tanzen.",
+      "answers": ["kann", "musst", "dürfen", "schwimmen", "fängt", "Anfänger"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["singen", "tanzen", "malen", "voll"], "answer": "voll" },
+        { "words": ["der Lehrer", "die Lehrerin", "der Schüler", "die Tafel"], "answer": "die Tafel" },
+        { "words": ["ich kann", "du kannst", "er kann", "wir dürfen"], "answer": "wir dürfen" },
+        { "words": ["der Stift", "das Papier", "das Notizbuch", "die Pause"], "answer": "die Pause" },
+        { "words": ["leise", "nervös", "mutig", "üben"], "answer": "üben" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Kochkurs", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Anna",
+      "lines": [
+        { "who": "Tom", "de": "Hallo Anna! Der Kochkurs fängt um sieben an. Kommst du?" },
+        { "who": "Anna", "de": "Leider nicht. Ich muss bis acht arbeiten." },
+        { "who": "Tom", "de": "Aber die erste Stunde ist kostenlos." },
+        { "who": "Anna", "de": "Schön! Kann ich um acht kommen?" },
+        { "who": "Tom", "de": "Ja, du darfst auch später kommen. Ich koche für dich." },
+        { "who": "Anna", "de": "Toll! Ich möchte Pasta lernen." }
+      ],
+      "items": [
+        { "de": "Anna kann um sieben kommen.", "answer": false },
+        { "de": "Die erste Stunde ist kostenlos.", "answer": true },
+        { "de": "Anna muss bis acht arbeiten.", "answer": true },
+        { "de": "Anna darf nicht später kommen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Pause", "Klavier", "Kurs", "Schule", "Hobby", "Lehrer", "Gitarre", "Papier", "Stift", "Tafel", "Buch", "Fußball"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 2, 0, 1, 2, 0, 1, 2, 0, 1, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Tafel", "image": "cpd_tafel" }, { "de": "Lehrer", "image": "lehrer" }, { "de": "Gitarre", "image": "gitarre" },
+        { "de": "Klavier", "image": "klavier" }, { "de": "Notizbuch", "image": "notizbuch" }, { "de": "Papier", "image": "papier" },
+        { "de": "Pause", "image": "pause" }, { "de": "Kamera", "image": "kamera" }, { "de": "Sprache", "image": "sprache" },
+        { "de": "Hobby", "image": "hobby" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Anmeldung", "instruction": "Read the card and fill in the boxes.",
+      "text": "Anmeldung: Ich heiße Anna Weber. Ich möchte den Kurs „Malen für Anfänger“ machen. Der Kurs fängt am Montag um sieben an. Am Mittwoch muss ich arbeiten.",
+      "fields": [
+        { "label": "Name", "answer": "Anna Weber" },
+        { "label": "Kurs", "answer": "Malen für Anfänger" },
+        { "label": "Der Kurs fängt an am", "answer": "Montag um 7 Uhr (sieben)" },
+        { "label": "Anna muss arbeiten am", "answer": "Mittwoch" }
+      ],
+      "own": "Deine Anmeldung" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I can swim well.", "answer": "Ich kann gut schwimmen." },
+        { "prompt": "Max has to work today.", "answer": "Max muss heute arbeiten." },
+        { "prompt": "Tom may not smoke here.", "answer": "Tom darf hier nicht rauchen." },
+        { "prompt": "Can you sing, Maya?", "answer": "Kannst du singen, Maya?" },
+        { "prompt": "We do not have to cook.", "answer": "Wir müssen nicht kochen." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a helper verb or with the place of the real verb. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich kann schwimmen gut.", "answer": "Ich kann gut schwimmen." },
+        { "prompt": "Du kannst gut singst.", "answer": "Du kannst gut singen." },
+        { "prompt": "Er kannt nicht tanzen.", "answer": "Er kann nicht tanzen." },
+        { "prompt": "Ihr dürfen nicht lachen.", "answer": "Ihr dürft nicht lachen." },
+        { "prompt": "Kannst kochen du gut?", "answer": "Kannst du gut kochen?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you cannot yodel.", "answer": "Ich kann nicht jodeln." },
+        { "cue": "Ask a friend if he can cook.", "answer": "Kannst du kochen?" },
+        { "cue": "Say that you have to work until six.", "answer": "Ich muss bis sechs arbeiten." },
+        { "cue": "Ask if you may take a pen.", "answer": "Darf ich einen Stift nehmen?" },
+        { "cue": "Say that you would like to learn to paint.", "answer": "Ich möchte malen lernen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Max", "instruction": "Max writes: „Ich bin nervös! Was müssen wir im Kurs machen? Und was dürfen wir nicht?“ Answer him in three sentences.",
+      "items": [
+        { "before": "Im Kurs müssen wir" },
+        { "before": "Wir dürfen nicht" },
+        { "before": "Ich will" }
+      ],
+      "model": "Im Kurs müssen wir laut sein. Wir dürfen nicht lachen. Ich will jeden Tag üben." }
+  ]
+}

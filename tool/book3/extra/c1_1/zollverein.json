@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Aufsatz, der zu schlau klingt", "instruction": "Max spricht mit seiner Lehrerin. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Frau Schreiber, haben Sie meinen Aufsatz über das Revier gelesen?",
+        "Ja, und er ist sauber geschrieben. Aber er klingt, als hätte ein Anwalt ihn verfasst.",
+        "Das sagt Opa Heinz auch. Er war vierunddreißig Jahre unter Tage.",
+        "Dann fragen Sie ihn! Schreiben Sie auf, was er erzählt, und lassen Sie das „mithin“ weg.",
+        "Aber ein Aufsatz darf doch nicht reden wie ein Bergmann.",
+        "Er darf beides: Setzen Sie ein Zitat Ihres Großvaters neben einen geschriebenen Satz.",
+        "Gut, dann schreibe ich ihn noch einmal. Vielen Dank, Frau Schreiber."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Registerleiter", "instruction": "Schreib die fehlenden Wörter, die das Kapitel für diese Stufe nennt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Bedeutung", "gesprochen", "geschrieben", "wissenschaftlich"],
+      "rows": [
+        ["trotz allem", "trotzdem", "dennoch", "gleichwohl"],
+        ["als Folge", "deshalb", { "a": "folglich" }, { "a": "mithin" }],
+        ["im Gegensatz dazu", { "a": "dagegen" }, "hingegen", { "a": "indes" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mach aus den zwei Sätzen einen. Das Wort der höheren Stufe steht schon da.",
+      "items": [
+        { "prompt": "Viele Bergleute verloren ihre Arbeit. Trotzdem blieben sie im Revier. → Viele Bergleute verloren ihre Arbeit; gleichwohl …", "answer": "Viele Bergleute verloren ihre Arbeit; gleichwohl blieben sie im Revier." },
+        { "prompt": "Viele junge Leute wandern ab. Deshalb schrumpft die Bevölkerung. → Viele junge Leute wandern ab; mithin …", "answer": "Viele junge Leute wandern ab; mithin schrumpft die Bevölkerung." },
+        { "prompt": "Die Kohle ist verschwunden. Das Industriedenkmal zieht dagegen Tausende Besucher an. → Die Kohle ist verschwunden; indes …", "answer": "Die Kohle ist verschwunden; indes zieht das Industriedenkmal Tausende Besucher an." },
+        { "prompt": "Die Umschulung hat vielen geholfen. Zugegeben, sie war teuer. → Die Umschulung hat vielen geholfen; freilich …", "answer": "Die Umschulung hat vielen geholfen; freilich war sie teuer." },
+        { "prompt": "Die Abwanderung nimmt ab. Das darf man aber nicht überbewerten. → Die Abwanderung nimmt ab; allerdings …", "answer": "Die Abwanderung nimmt ab; allerdings darf man das nicht überbewerten." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Bilanz des Wandels", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Weder", "noch", "sowohl", "als auch", "gleichwohl", "mithin", "Freilich", "desto"],
+      "text": "Die Bilanz des Strukturwandels ist gemischt. {1} sind die Altlasten überall beseitigt, {2} ist die Abwanderung der Jungen gestoppt. Die Stadt lebt heute {3} vom Industriedenkmal {4} von neuen Firmen. Viele Bergleute verloren ihre Arbeit; {5} sind viele von ihnen im Revier geblieben. Die Zechen sind geschlossen; {6} gibt es kaum noch Arbeit unter Tage. {7} war der Weg hart, aber er hat sich gelohnt. Je länger man hier lebt, {8} besser versteht man die Menschen.",
+      "answers": ["Weder", "noch", "sowohl", "als auch", "gleichwohl", "mithin", "Freilich", "desto"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit dem Verbindungswort. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Gewerkschaft hat nicht protestiert und hat den Plan auch nicht unterstützt. → Weder hat …", "answer": "Weder hat die Gewerkschaft protestiert, noch hat sie den Plan unterstützt." },
+        { "prompt": "Die Stadt hat neue Firmen angesiedelt, aber viele Bergleute haben keine neue Stelle gefunden. → Einerseits …", "answer": "Einerseits hat die Stadt neue Firmen angesiedelt, andererseits haben viele Bergleute keine neue Stelle gefunden." },
+        { "prompt": "Max liest den Text laut und er schreibt ihn auch um. → Max liest den Text nicht nur laut, …", "answer": "Max liest den Text nicht nur laut, sondern schreibt ihn auch um." },
+        { "prompt": "Es gibt weniger Arbeit, und es wandern mehr junge Leute ab. → Je weniger Arbeit …", "answer": "Je weniger Arbeit es gibt, desto mehr junge Leute wandern ab." },
+        { "prompt": "Der Hochofen und die Zeche sind stillgelegt. → Sowohl …", "answer": "Sowohl der Hochofen als auch die Zeche sind stillgelegt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Für wen schreibst du das?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Und, hat Opa deinen Aufsatz gelesen?" },
+        { "who": "Max", "de": "Nach dem ersten Absatz hat er aufgehört und gefragt: Für wen schreibst du das?" },
+        { "who": "Lena", "de": "Typisch Opa. Was hast du geantwortet?" },
+        { "who": "Max", "de": "Für meinen Abendkurs. Er meinte, dann soll ich so schreiben, dass auch ein Bergmann mich versteht." },
+        { "who": "Lena", "de": "Streichst du jetzt alle schweren Wörter?" },
+        { "who": "Max", "de": "Nicht alle. „Mithin“ fliegt raus, aber „freilich“ darf bleiben. Das hat er selbst gesagt." }
+      ],
+      "items": [
+        { "de": "Opa Heinz hat den ganzen Aufsatz bis zum Ende gelesen.", "answer": false },
+        { "de": "Opa Heinz möchte einen Text, den auch ein Bergmann versteht.", "answer": true },
+        { "de": "Max schreibt den Aufsatz für Opa Heinz.", "answer": false },
+        { "de": "Das Wort „freilich“ darf nach Opas Erlaubnis im Aufsatz bleiben.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["ein tiefer Einschnitt", "mitten im Strukturwandel stecken", "ein gemischtes Bild", "Das greift zu kurz.", "Weder das eine noch das andere trifft zu."],
+      "right": ["Beides ist falsch.", "Sie erklärt nicht alles.", "Es gibt Gutes und Schlechtes.", "Der Wandel ist noch nicht vorbei.", "Danach ist vieles anders als vorher."],
+      "answers": [4, 3, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Zeche", "cue": "Hier wurde unter Tage Kohle abgebaut." },
+        { "de": "Halde", "cue": "Ein großer Berg neben der Zeche aus dem, was man bei der Arbeit nicht brauchte." },
+        { "de": "Stahl", "cue": "Sehr festes Metall, das man in Hochöfen macht." },
+        { "de": "Bergmann", "cue": "Er arbeitet unter Tage und holt Kohle aus der Tiefe." },
+        { "de": "Revier", "cue": "So nennt man im Ruhrgebiet das Gebiet, in dem Zechen standen." },
+        { "de": "Altlast", "cue": "Giftiges im Boden, das eine frühere Fabrik hinterlassen hat." },
+        { "de": "Umschulung", "cue": "Ein Kurs, in dem man einen ganz neuen Beruf lernt." },
+        { "de": "Subvention", "cue": "Geld vom Staat, das eine Branche am Leben hält." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Im Jahr 1913 arbeiteten dort 1200 Mann. (Nachricht an einen Freund, du) → Stell dir vor: 1913 haben dort …", "answer": "Stell dir vor: 1913 haben dort 1200 Mann gearbeitet." },
+        { "prompt": "Man erreichte 1913 die höchste Förderung. (Text der Tafel, Passiv, Präteritum) → Die höchste Förderung …", "answer": "Die höchste Förderung wurde 1913 erreicht." },
+        { "prompt": "Könnten Sie mir bitte die Chronik der Zeche schicken? (Mail an einen Freund, du) → Schick mir …", "answer": "Schick mir bitte die Chronik der Zeche." },
+        { "prompt": "Als die Zeche zugemacht hat, haben wir die Lampen abgegeben. (Opa Heinz erzählt; Text der Tafel, Passiv, Präteritum) → Bei der Stilllegung …", "answer": "Bei der Stilllegung der Zeche wurden die Lampen abgegeben." },
+        { "prompt": "Strukturwandel im Revier: Viele Familien betroffen (Schlagzeile, als ganzer Satz) → Im Revier …", "answer": "Im Revier sind viele Familien vom Strukturwandel betroffen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Im wissenschaftlichen Stil einer Doktorarbeit: Die Daten sind lückenhaft;", "options": ["gleichwohl", "trotzdem"], "after": "zeigt sich ein Trend.", "answer": "gleichwohl" },
+        { "before": "", "options": ["Weder", "Nicht"], "after": "hat die Stadt zugestimmt, noch hat das Land geantwortet.", "answer": "Weder" },
+        { "before": "Je länger die Zeche geschlossen ist,", "options": ["desto", "dann"], "after": "mehr Menschen ziehen weg.", "answer": "desto" },
+        { "before": "Nicht nur die Zeche wurde geschlossen,", "options": ["sondern", "aber"], "after": "auch der Hochofen.", "answer": "sondern" },
+        { "before": "Sowohl die Bergleute als auch ihre Familien", "options": ["waren", "war"], "after": "betroffen.", "answer": "waren" },
+        { "before": "Die Zeche ist geschlossen;", "options": ["indes", "indem"], "after": "ist die Stadt wieder lebendig.", "answer": "indes" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Nicht nur die Zeche wurde geschlossen, aber auch der Hochofen.", "answer": "Nicht nur die Zeche wurde geschlossen, sondern auch der Hochofen." },
+        { "prompt": "Je länger die Verhandlungen dauern, so geringer ist die Chance.", "answer": "Je länger die Verhandlungen dauern, desto geringer ist die Chance." },
+        { "prompt": "Die Umschulung war teuer; allerdings sie hat vielen geholfen.", "answer": "Die Umschulung war teuer; allerdings hat sie vielen geholfen." },
+        { "prompt": "Sehr geehrte Frau Schneider, ich danke dir für die Chronik der Zeche.", "answer": "Sehr geehrte Frau Schneider, ich danke Ihnen für die Chronik der Zeche." },
+        { "prompt": "Weder ist die Altlast beseitigt, oder hat die Abwanderung aufgehört.", "answer": "Weder ist die Altlast beseitigt, noch hat die Abwanderung aufgehört." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, wie es den Menschen im Revier nach der Stilllegung ging: Viele verloren die Arbeit, blieben aber. Benutze „gleichwohl“.", "answer": "Viele Bergleute verloren ihre Arbeit; gleichwohl sind viele im Revier geblieben." },
+        { "cue": "Eine Freundin fragt, wann man „mithin“ sagt. Antworte in einem Satz.", "answer": "Mithin passt in einen wissenschaftlichen Text; im Gespräch sagt man lieber „deshalb“." },
+        { "cue": "Die Region hat zu wenig Arbeit und zu wenige junge Leute. Sag es mit „weder … noch“ und dem Verb an erster Stelle.", "answer": "Weder hat die Region genug Arbeit, noch bleiben genug junge Leute." },
+        { "cue": "Sag, wie du den Strukturwandel siehst, mit „einerseits … andererseits“. Nenne eine gute und eine schlechte Seite.", "answer": "Einerseits ist die Region heute lebendig, andererseits ist sie noch immer strukturschwach." },
+        { "cue": "Sag, was die Zeche für die Menschen war. Benutze „nicht nur … sondern auch“ und denke an die Kollegen unter Tage.", "answer": "Die Zeche war nicht nur ein Arbeitsplatz, sondern auch ein Ort, an dem Menschen aus vielen Ländern zusammen arbeiteten." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Stadt alte Zechen als Industriedenkmäler erhalten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Einerseits" },
+        { "before": "Freilich" },
+        { "before": "Mithin" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Stadt ihre alten Zechen erhalten sollte. Einerseits erinnert ein Industriedenkmal an die Menschen, die unter Tage gearbeitet haben, und es zieht Tausende Besucher an. Freilich kostet der Erhalt viel Geld, das an anderer Stelle fehlt. Mithin sollte die Stadt entscheiden, welche Gebäude sie erhält, und nicht versuchen, alles zu bewahren." }
+  ]
+}

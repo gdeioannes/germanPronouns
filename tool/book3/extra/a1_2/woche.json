@@ -1,0 +1,104 @@
+{
+  "place": { "rule1": [0, 1, 5], "rule2": [3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wann hast du Geburtstag?", "instruction": "Two colleagues plan a party. Number the lines from 1 to 7.",
+      "lines": ["Hallo Tom, wann hast du Geburtstag?", "Am zwölften Juni. Und du?", "Ich habe am achten August Geburtstag.", "Im August? Das ist im Sommer!", "Ja. Ich lade alle ein und backe eine Torte.", "Super! Ich bringe einen Salat mit.", "Danke! Bis bald!"] },
+    { "at": "rule2", "kind": "grid", "title": "Vom Zahlwort zum Datum", "instruction": "Write the missing form of the date.",
+      "head": ["number", "Heute ist der …", "Ich komme am …"],
+      "rows": [
+        ["3.", "dritte", { "a": "dritten" }],
+        ["7.", { "a": "siebte" }, "siebten"],
+        ["8.", { "a": "achte" }, { "a": "achten" }],
+        ["19.", "neunzehnte", { "a": "neunzehnten" }],
+        ["20.", { "a": "zwanzigste" }, "zwanzigsten"],
+        ["30.", "dreißigste", { "a": "dreißigsten" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Geburtstag", "Am", "Max", "dritten", "hat", "Oktober", "."], "answer": "Am dritten Oktober hat Max Geburtstag." },
+        { "tiles": ["du", "Wann", "Geburtstag", "hast", "?"], "answer": "Wann hast du Geburtstag?" },
+        { "tiles": ["es", "Im", "regnet", "November", "."], "answer": "Im November regnet es." },
+        { "tiles": ["ist", "Wievielte", "heute", "Der", "?"], "answer": "Der Wievielte ist heute?" },
+        { "tiles": ["für", "Die", "ist", "Torte", "alle", "."], "answer": "Die Torte ist für alle." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Anna schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Geburtstag", "Sommer", "backe", "Party", "Kerze", "Geschenk"],
+      "text": "Hallo, ich bin Anna. Mein {1} ist am zwölften August. Das ist im {2}. Ich {3} eine Torte und feiere eine {4}. Auf die Torte kommt eine {5}. Von Max habe ich ein {6}.",
+      "answers": ["Geburtstag", "Sommer", "backe", "Party", "Kerze", "Geschenk"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Montag", "Dienstag", "Freitag", "Mai"], "answer": "Mai" },
+        { "words": ["die Torte", "die Kerze", "die Einladung", "die Woche"], "answer": "die Woche" },
+        { "words": ["einladen", "backen", "schenken", "die Kerze"], "answer": "die Kerze" },
+        { "words": ["heute", "morgen", "übermorgen", "Kalender"], "answer": "Kalender" },
+        { "words": ["im Mai", "im Sommer", "am Montag", "im Winter"], "answer": "am Montag" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Mayas Party", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Wann ist Mayas Party?" },
+        { "who": "Lena", "de": "Am Samstag um sieben. Hast du Zeit?" },
+        { "who": "Max", "de": "Am Samstag arbeite ich bis sechs. Dann komme ich." },
+        { "who": "Lena", "de": "Super! Bring bitte einen Salat mit. Maya bringt die Torte." },
+        { "who": "Max", "de": "Und das Geschenk?" },
+        { "who": "Lena", "de": "Ich kaufe am Freitag ein Geschenk." }
+      ],
+      "items": [
+        { "de": "Die Party ist am Samstag.", "answer": true },
+        { "de": "Max arbeitet am Samstag bis sechs.", "answer": true },
+        { "de": "Max bringt die Torte.", "answer": false },
+        { "de": "Lena kauft am Samstag das Geschenk.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Kalender", "Woche", "Jahr", "Torte", "Geschenk", "Monat", "Kerze", "Wochenende", "Geburtstag", "Party", "Einladung", "Tag"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 1, 2, 1, 2, 0, 1, 2, 0, 1, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Kalender", "image": "kalender" }, { "de": "Frühling", "image": "fruehling" }, { "de": "Sommer", "image": "sommer" },
+        { "de": "Herbst", "image": "herbst" }, { "de": "Winter", "image": "winter" }, { "de": "Geschenk", "image": "geschenk" },
+        { "de": "Torte", "image": "torte" }, { "de": "Kerze", "image": "kerze" }, { "de": "Einladung", "image": "einladung" },
+        { "de": "Geburtstag", "image": "geburtstag" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Kochkurs", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Kochkurs für Anfänger: Der Kurs ist am Dienstag von achtzehn bis zwanzig Uhr. Der erste Kurs ist am siebten Mai.",
+      "fields": [
+        { "label": "Tag", "answer": "Dienstag" },
+        { "label": "Von", "answer": "18 Uhr (achtzehn)" },
+        { "label": "Bis", "answer": "20 Uhr (zwanzig)" },
+        { "label": "Der erste Kurs", "answer": "7. Mai" }
+      ],
+      "own": "Dein Termin" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "My birthday is on the third of October.", "answer": "Mein Geburtstag ist am dritten Oktober." },
+        { "prompt": "In summer it is sunny.", "answer": "Im Sommer ist es sonnig." },
+        { "prompt": "Max has his birthday in May.", "answer": "Max hat im Mai Geburtstag." },
+        { "prompt": "The party is on the twelfth of June at seven.", "answer": "Die Party ist am zwölften Juni um sieben." },
+        { "prompt": "Today is the first of May.", "answer": "Heute ist der erste Mai." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word, an ending or an article. Write the line correctly.",
+      "items": [
+        { "prompt": "Mein Geburtstag ist am Mai.", "answer": "Mein Geburtstag ist im Mai." },
+        { "prompt": "Meine Party ist am neunzehnte Mai.", "answer": "Meine Party ist am neunzehnten Mai." },
+        { "prompt": "Heute ist der zwanzigte Mai.", "answer": "Heute ist der zwanzigste Mai." },
+        { "prompt": "Heute ist der acht Mai.", "answer": "Heute ist der achte Mai." },
+        { "prompt": "Die Geburtstag von Max ist im Oktober.", "answer": "Der Geburtstag von Max ist im Oktober." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a friend when his birthday is.", "answer": "Wann hast du Geburtstag?" },
+        { "cue": "Say that your birthday is on the fifth of May.", "answer": "Ich habe am fünften Mai Geburtstag." },
+        { "cue": "Say that it snows in January.", "answer": "Im Januar schneit es." },
+        { "cue": "Wish a friend all the best.", "answer": "Alles Gute!" },
+        { "cue": "Say that the shops are closed on Sunday.", "answer": "Am Sonntag sind die Geschäfte zu." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wann hast du Geburtstag? Und was machst du am Wochenende?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich habe am" },
+        { "before": "Im Sommer" },
+        { "before": "Am Wochenende" }
+      ],
+      "model": "Ich habe am zehnten Mai Geburtstag. Im Sommer habe ich Urlaub. Am Wochenende backe ich eine Torte." }
+  ]
+}

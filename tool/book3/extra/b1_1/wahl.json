@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Mail an die Schule", "instruction": "Yasmin schreibt eine formelle Mail. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Sehr geehrte Damen und Herren,",
+        "ich schreibe Ihnen wegen Ihres Deutschkurses am Abend.",
+        "Zuerst möchte ich fragen: Könnten Sie mir mitteilen, ob es noch freie Plätze gibt?",
+        "Außerdem würde ich gern wissen, wie viel der Kurs kostet.",
+        "Zum Schluss eine Bitte: Könnten Sie mir die Unterlagen schicken?",
+        "Vielen Dank im Voraus.",
+        "Mit freundlichen Grüßen – Yasmin Aydin"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Höflich verpackt", "instruction": "Schreib die Frage höflich mit: Könnten Sie mir sagen, …?",
+      "head": ["Frage", "Höflich verpackt"],
+      "rows": [
+        ["Wann beginnt der Kurs?", "Könnten Sie mir sagen, wann der Kurs beginnt?"],
+        ["Wie viel kostet der Kurs?", { "a": "Könnten Sie mir sagen, wie viel der Kurs kostet?" }],
+        ["Ist der Kurs noch frei?", { "a": "Könnten Sie mir sagen, ob der Kurs noch frei ist?" }],
+        ["Wo ist das Büro?", { "a": "Könnten Sie mir sagen, wo das Büro ist?" }],
+        ["Ist das Amt am Montag geöffnet?", { "a": "Könnten Sie mir sagen, ob das Amt am Montag geöffnet ist?" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma und das Fragezeichen sind eigene Wörter.",
+      "items": [
+        { "tiles": ["wann", "Könnten", "Kurs", ",", "der", "Sie", "beginnt", "mir", "sagen", "?"], "answer": "Könnten Sie mir sagen, wann der Kurs beginnt?" },
+        { "tiles": ["ist", "Meinung", "Meiner", "Gesetz", "das", "falsch", "nach", "."], "answer": "Meiner Meinung nach ist das Gesetz falsch." },
+        { "tiles": ["ist", "Ich", "dass", "finde", ",", "die", "wichtig", "sehr", "Wahl", "."], "answer": "Ich finde, dass die Wahl sehr wichtig ist." },
+        { "tiles": ["dafür", "gehen", "Ich", "alle", "bin", ",", "Bürger", "wählen", "dass", "."], "answer": "Ich bin dafür, dass alle Bürger wählen gehen." },
+        { "tiles": ["Sie", "ob", "die", "Wissen", ",", "Sonntag", "Wahl", "am", "ist", "?"], "answer": "Wissen Sie, ob die Wahl am Sonntag ist?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Brief an die Stadt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["geehrte", "Meinung", "dass", "Könnten", "ob", "Voraus", "freundlichen", "Grüßen"],
+      "text": "Sehr {1} Damen und Herren, ich wohne in der Birkenstraße, und abends fährt hier kein Bus mehr. Meiner {2} nach ist das für alte Leute ein großes Problem. Ich finde, {3} abends mehr Busse fahren sollten, zum Beispiel bis Mitternacht. {4} Sie mir bitte mitteilen, {5} die Stadt dafür Geld hat? Ich wäre Ihnen sehr dankbar für eine Antwort. Vielen Dank im {6}. Mit {7} {8}, Lena Braun",
+      "answers": ["geehrte", "Meinung", "dass", "Könnten", "ob", "Voraus", "freundlichen", "Grüßen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wann fährt der Bus? → Könnten Sie mir sagen, …", "answer": "Könnten Sie mir sagen, wann der Bus fährt?" },
+        { "prompt": "Ist das Museum heute geöffnet? → Wissen Sie, …", "answer": "Wissen Sie, ob das Museum heute geöffnet ist?" },
+        { "prompt": "Das Gesetz ist falsch. Das ist meine Meinung. → Meiner Meinung nach …", "answer": "Meiner Meinung nach ist das Gesetz falsch." },
+        { "prompt": "Hallo Frau Braun! → Sehr …", "answer": "Sehr geehrte Frau Braun," },
+        { "prompt": "Ich schlage vor: Wir treffen uns am Freitag. → Wie wäre es, wenn …", "answer": "Wie wäre es, wenn wir uns am Freitag treffen?" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Gehst du wählen?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Gehst du am Sonntag zur Wahl?" },
+        { "who": "Max", "de": "Ich weiß nicht. Ich habe noch keine Plakate gesehen." },
+        { "who": "Lena", "de": "Meiner Meinung nach musst du gehen. Sonst machen die anderen es für dich." },
+        { "who": "Max", "de": "Das sehe ich anders. Eine Stimme ändert doch nichts." },
+        { "who": "Lena", "de": "Bei der letzten Wahl hatte eine Partei in unserem Ort nur zwölf Stimmen mehr als die andere!" },
+        { "who": "Max", "de": "Echt? Dann komme ich mit. Gehen wir zusammen?" }
+      ],
+      "items": [
+        { "de": "Max hat schon Plakate von den Parteien gesehen.", "answer": false },
+        { "de": "Lena findet jede Stimme wichtig.", "answer": true },
+        { "de": "Max geht am Ende doch zur Wahl.", "answer": true },
+        { "de": "Lena möchte allein zur Wahl gehen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Ausdruck und dem Verb, das dazu passt.",
+      "left": ["eine Meinung", "einem Vorschlag", "beim Amt", "für die Hilfe", "mehr Busse"],
+      "right": ["anfragen", "fordern", "zustimmen", "begründen", "sich bedanken"],
+      "answers": [3, 2, 0, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Stimmzettel", "cue": "Auf diesem Papier machst du dein Kreuz, wenn du wählst." },
+        { "de": "Wahlurne", "cue": "Eine große Kiste, in die jeder sein Papier gibt, wenn er sein Kreuz gemacht hat." },
+        { "de": "Abgeordnete", "cue": "Sie oder er sitzt im Bundestag und spricht für viele Bürger." },
+        { "de": "Regierung", "cue": "Sie entscheidet, was im Land gemacht wird." },
+        { "de": "Partei", "cue": "Menschen mit der gleichen Meinung über das Land; auf dem Plakat steht ihr Name." },
+        { "de": "Mehrheit", "cue": "Die größere Gruppe bei einer Wahl." },
+        { "de": "Gesetz", "cue": "Eine Regel für alle Menschen im Land." },
+        { "de": "Umfrage", "cue": "Man fragt viele Leute und schreibt auf, was sie denken." },
+        { "de": "Betreff", "cue": "In einer Mail steht diese Zeile oben: Worum geht es?" },
+        { "de": "Briefkopf", "cue": "Hier oben auf dem Papier stehen Name und Adresse von dem, der schreibt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Mach dein Kreuz hinter dem Namen.", "answer": "Machen Sie Ihr Kreuz hinter dem Namen." },
+        { "prompt": "Sie haben zwei Stimmen.", "answer": "Du hast zwei Stimmen." },
+        { "prompt": "Gib den Zettel in die Wahlurne.", "answer": "Geben Sie den Zettel in die Wahlurne." },
+        { "prompt": "Wenn Sie mehr als ein Kreuz machen, ist der Zettel ungültig.", "answer": "Wenn du mehr als ein Kreuz machst, ist der Zettel ungültig." },
+        { "prompt": "Vielen Dank für deine Hilfe!", "answer": "Vielen Dank für Ihre Hilfe!" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Sehr geehrter", "Sehr geehrte"], "after": "Herr Klein,", "answer": "Sehr geehrter" },
+        { "before": "Sehr geehrte Frau Lang, vielen Dank für", "options": ["Ihre", "deine"], "after": "Antwort.", "answer": "Ihre" },
+        { "before": "Könnten Sie mir sagen,", "options": ["ob", "dass"], "after": "das Amt heute geöffnet ist?", "answer": "ob" },
+        { "before": "Danke für deine Mail, Anna! Bis bald.", "options": ["Liebe Grüße", "Mit freundlichen Grüßen"], "after": "– Tom", "answer": "Liebe Grüße" },
+        { "before": "Ich finde,", "options": ["dass", "ob"], "after": "das Gesetz falsch ist.", "answer": "dass" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Meiner Meinung nach das Gesetz ist falsch.", "answer": "Meiner Meinung nach ist das Gesetz falsch." },
+        { "prompt": "Ich finde, dass das Gesetz ist falsch.", "answer": "Ich finde, dass das Gesetz falsch ist." },
+        { "prompt": "Da haben Sie richtig.", "answer": "Da haben Sie recht." },
+        { "prompt": "Sehr geehrter Frau Braun,", "answer": "Sehr geehrte Frau Braun," },
+        { "prompt": "Mit freundlichen Grüße – Anna Braun", "answer": "Mit freundlichen Grüßen – Anna Braun" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du stehst vor dem Amt. Frag eine Frau höflich nach dem Tag der Wahl.", "answer": "Könnten Sie mir sagen, wann die Wahl ist?" },
+        { "cue": "Sag deine Meinung über die vielen Plakate in der Stadt.", "answer": "Meiner Meinung nach gibt es zu viele Plakate in der Stadt." },
+        { "cue": "Eine Nachbarin sagt: Man muss wählen gehen. Du siehst es genauso. Antworte höflich.", "answer": "Da haben Sie recht. Das sehe ich genauso." },
+        { "cue": "Ein Freund sagt: Meine Stimme ändert nichts. Du siehst das anders.", "answer": "Das sehe ich anders. Jede Stimme ist wichtig." },
+        { "cue": "Mach einem Freund einen Vorschlag für den Abend nach der Wahl.", "answer": "Wie wäre es, wenn wir nach der Wahl zusammen essen gehen?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollte jeder wählen gehen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass jeder wählen gehen sollte. Einerseits entscheidet jede Stimme mit, wer die Regierung wird. Ein Beispiel: Bei der Wahl in unserer Stadt haben nicht viele Leute gewählt. Deshalb gehe ich immer zur Wahl, auch wenn ich nicht alles gut finde." }
+  ]
+}

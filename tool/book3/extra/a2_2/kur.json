@@ -1,0 +1,111 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "In der Apotheke", "instruction": "A customer talks to the pharmacist. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Was fehlt Ihnen?",
+        "Ich habe seit gestern Husten und Schnupfen.",
+        "Haben Sie auch Fieber?",
+        "Nein, aber ich habe Kopfschmerzen.",
+        "Dann nehmen Sie diese Tabletten. Sie sollten auch im Bett bleiben.",
+        "Wie oft muss ich sie nehmen?",
+        "Dreimal am Tag. Gute Besserung!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "sollte und könnte", "instruction": "Write the forms of sollen and können that say advice and suggestion.",
+      "head": ["", "sollen (advice)", "können (suggestion)"],
+      "rows": [
+        ["ich", "ich sollte", { "a": "ich könnte" }],
+        ["du", { "a": "du solltest" }, { "a": "du könntest" }],
+        ["wir", { "a": "wir sollten" }, { "a": "wir könnten" }],
+        ["Sie", { "a": "Sie sollten" }, { "a": "Sie könnten" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["bleiben", "solltest", "Du", "Hause", "zu", "."], "answer": "Du solltest zu Hause bleiben." },
+        { "tiles": ["gehen", "könnten", "Sonntag", "am", "Wir", "spazieren", "."], "answer": "Wir könnten am Sonntag spazieren gehen." },
+        { "tiles": ["du", "Seit", "hast", "wann", "Fieber", "?"], "answer": "Seit wann hast du Fieber?" },
+        { "tiles": ["trinken", "viel", "Sie", "Wasser", "sollten", "."], "answer": "Sie sollten viel Wasser trinken." },
+        { "tiles": ["habe", "gestern", "Seit", "ich", "Kopfschmerzen", "."], "answer": "Seit gestern habe ich Kopfschmerzen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["tut", "sollten", "seit", "könnten", "konnte", "solltest"],
+      "text": "Liebe Maya, ich bin {1} zwei Tagen in Baden-Baden. Gestern {2} ich nicht schlafen, und mein Kopf {3} weh. Die Ärztin sagt: Sie {4} sich unbedingt ausruhen. Meine Nachbarin sagt: Du {5} jeden Tag spazieren gehen. Wenn du willst, {6} wir morgen zusammen in den Park gehen.",
+      "answers": ["seit", "konnte", "tut", "sollten", "solltest", "könnten"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Husten", "der Schnupfen", "das Fieber", "das Rezept"], "answer": "das Rezept" },
+        { "words": ["die Tablette", "das Medikament", "die Salbe", "der Arzt"], "answer": "der Arzt" },
+        { "words": ["solltest", "könntest", "sollten", "die Praxis"], "answer": "die Praxis" },
+        { "words": ["die Praxis", "die Apotheke", "die Notaufnahme", "der Termin"], "answer": "der Termin" },
+        { "words": ["Nimm", "Gib", "Lies", "nimmst"], "answer": "nimmst" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Gute Besserung", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Wie geht es dir?" },
+        { "who": "Lena", "de": "Nicht gut. Ich habe seit zwei Tagen Husten und Fieber." },
+        { "who": "Max", "de": "Du solltest zum Arzt gehen!" },
+        { "who": "Lena", "de": "Ich war schon in der Praxis. Die Ärztin sagt, ich sollte im Bett bleiben." },
+        { "who": "Max", "de": "Ich könnte dir Tee und Tabletten aus der Apotheke bringen." },
+        { "who": "Lena", "de": "Danke! Aber ich bin ansteckend." }
+      ],
+      "items": [
+        { "de": "Lena hat seit zwei Tagen Husten und Fieber.", "answer": true },
+        { "de": "Lena war noch nicht in der Praxis.", "answer": false },
+        { "de": "Max könnte Tee und Tabletten bringen.", "answer": true },
+        { "de": "Die Ärztin sagt, Lena sollte spazieren gehen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the column of its article.",
+      "words": ["Husten", "Arzt", "Termin", "Park", "Tablette", "Praxis", "Apotheke", "Erkältung", "Fieber", "Rezept", "Medikament", "Handtuch"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Arzt", "image": "arzt" }, { "de": "Praxis", "image": "praxis" }, { "de": "Termin", "image": "termin" },
+        { "de": "Rezept", "image": "rezept" }, { "de": "Apotheke", "image": "apotheke" }, { "de": "Tablette", "image": "tablette" },
+        { "de": "Fieber", "image": "fieber" }, { "de": "Husten", "image": "husten" }, { "de": "Handtuch", "image": "handtuch" },
+        { "de": "Bademantel", "image": "bademantel" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Terminkarte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Praxis Dr. Beck. Ihr Termin: am Donnerstag, 14. März, um 9.30 Uhr. Bitte bringen Sie Ihre Versichertenkarte mit. Wenn Sie nicht kommen können, rufen Sie bitte vorher an.",
+      "fields": [
+        { "label": "Welche Praxis?", "answer": "Praxis Dr. Beck" },
+        { "label": "Welcher Tag?", "answer": "Donnerstag, 14. März" },
+        { "label": "Um wie viel Uhr?", "answer": "um 9.30 Uhr" },
+        { "label": "Was bringt man mit?", "answer": "die Versichertenkarte" },
+        { "label": "Was tut man, wenn man nicht kommen kann?", "answer": "anrufen" }
+      ],
+      "own": "Dein Termin" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Where does it hurt?", "answer": "Wo tut es weh?" },
+        { "prompt": "You should drink more water. (du)", "answer": "Du solltest mehr Wasser trinken." },
+        { "prompt": "We could have a tea.", "answer": "Wir könnten einen Tee trinken." },
+        { "prompt": "I could not sleep.", "answer": "Ich konnte nicht schlafen." },
+        { "prompt": "Take the tablets three times a day. (Sie)", "answer": "Nehmen Sie die Tabletten dreimal am Tag." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: a helper verb, a pronoun, the place of the verb, or a command. Write the line correctly.",
+      "items": [
+        { "prompt": "Gestern könnte ich nicht kommen.", "answer": "Gestern konnte ich nicht kommen." },
+        { "prompt": "Herr Beck, Sie solltest mehr Wasser trinken.", "answer": "Herr Beck, Sie sollten mehr Wasser trinken." },
+        { "prompt": "Du solltest gehen zum Arzt.", "answer": "Du solltest zum Arzt gehen." },
+        { "prompt": "Mich ist schlecht.", "answer": "Mir ist schlecht." },
+        { "prompt": "Geb mir bitte das Rezept!", "answer": "Gib mir bitte das Rezept!" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you have had a cough since yesterday.", "answer": "Ich habe seit gestern Husten." },
+        { "cue": "Ask for an appointment.", "answer": "Ich möchte einen Termin." },
+        { "cue": "Tell a friend to go to the doctor.", "answer": "Du solltest zum Arzt gehen." },
+        { "cue": "Suggest to a friend that you go for a walk.", "answer": "Wir könnten spazieren gehen." },
+        { "cue": "Wish a sick friend well.", "answer": "Gute Besserung!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Ich habe seit gestern Kopfschmerzen und bin müde. Was soll ich tun?“ Give her three pieces of advice.",
+      "items": [
+        { "before": "Du solltest" },
+        { "before": "Du könntest auch" },
+        { "before": "Und nimm" }
+      ],
+      "model": "Du solltest viel Wasser trinken. Du könntest auch einen Spaziergang im Park machen. Und nimm eine Tablette." }
+  ]
+}

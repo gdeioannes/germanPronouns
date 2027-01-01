@@ -1,0 +1,109 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Empfang", "instruction": "A guest asks Herr Moser for a place on the campsite. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Haben Sie noch einen Platz für ein Zelt?",
+        "Ja, am See. Wie lange bleiben Sie?",
+        "Zwei Tage. Ich hoffe, dass das Wetter schön bleibt.",
+        "Ich glaube, dass es am Nachmittag regnet. Nehmen Sie den Platz unter dem Baum.",
+        "Danke! Wenn es regnet, bleiben wir im Zelt.",
+        "Und noch etwas: Ab zehn Uhr ist Ruhe.",
+        "Kein Problem. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Das Verb ans Ende", "instruction": "Write the whole part of the sentence. The verb goes to the end.",
+      "head": ["wer", "weil … müde …", "wer", "dass … Zeit …"],
+      "rows": [
+        ["ich", "weil ich müde bin", "ich", "dass ich Zeit habe"],
+        ["du", { "a": "weil du müde bist" }, "du", { "a": "dass du Zeit hast" }],
+        ["er", { "a": "weil er müde ist" }, "er", { "a": "dass er Zeit hat" }],
+        ["wir", { "a": "weil wir müde sind" }, "wir", { "a": "dass wir Zeit haben" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["weil", "wütend", "Lena", ",", "ist", "regnet", "es", "."], "answer": "Lena ist wütend, weil es regnet." },
+        { "tiles": ["dass", "Max", "hofft", ",", "Sonne", "die", "scheint", "."], "answer": "Max hofft, dass die Sonne scheint." },
+        { "tiles": ["haben", "Wenn", "wandern", "wir", "Zeit", ",", "wir", "."], "answer": "Wenn wir Zeit haben, wandern wir." },
+        { "tiles": ["müde", "Maya", "ist", "schläft", ".", "Deshalb", "sie", "."], "answer": "Maya ist müde. Deshalb schläft sie." },
+        { "tiles": ["weiß", "Lena", "dass", "hat", "Ich", ",", "recht", "."], "answer": "Ich weiß, dass Lena recht hat." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Maya schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["dass", "Wenn", "weil", "deshalb", "weil", "dass"],
+      "text": "Hallo Mama! Ich schreibe vom See. Das Zelt ist nass, {1} es gestern geregnet hat. Ich glaube, {2} es heute nicht regnet. {3} es regnet, bleiben wir im Zelt. Es ist kalt, {4} schlafen wir im Wohnwagen. Herr Moser sagt, {5} hier ab zehn Uhr Ruhe ist. Das Zelt steht schief, {6} der Wind gestern so stark war.",
+      "answers": ["weil", "dass", "Wenn", "deshalb", "dass", "weil"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["weil", "wenn", "dass", "der See"], "answer": "der See" },
+        { "words": ["der See", "der Berg", "der Baum", "das Zelt"], "answer": "das Zelt" },
+        { "words": ["der Regen", "das Gewitter", "der Blitz", "der Schlafsack"], "answer": "der Schlafsack" },
+        { "words": ["der Hammer", "das Seil", "die Taschenlampe", "der Grund"], "answer": "der Grund" },
+        { "words": ["aufbauen", "abbauen", "aufblasen", "nass"], "answer": "nass" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Am Chiemsee", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Anna",
+      "lines": [
+        { "who": "Jan", "de": "Anna, wo bist du?" },
+        { "who": "Anna", "de": "Am Chiemsee. Wir zelten, weil Hotels teuer sind." },
+        { "who": "Jan", "de": "Regnet es?" },
+        { "who": "Anna", "de": "Noch nicht. Aber ich glaube, dass es heute Abend regnet." },
+        { "who": "Jan", "de": "Und wenn es regnet?" },
+        { "who": "Anna", "de": "Dann bleiben wir im Zelt. Wir haben Karten dabei." }
+      ],
+      "items": [
+        { "de": "Anna zeltet, weil Hotels teuer sind.", "answer": true },
+        { "de": "Es regnet schon.", "answer": false },
+        { "de": "Anna glaubt, dass es am Abend regnet.", "answer": true },
+        { "de": "Wenn es regnet, gehen sie ins Hotel.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Wolke", "Berg", "Boot", "Zelt", "Seil", "Taschenlampe", "Regel", "Ausrede", "Gewitter", "Hammer", "Steg", "Grill"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 2, 2, 1, 1, 1, 2, 0, 0, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Wolke", "image": "wolke" }, { "de": "Berg", "image": "cpd_berg" }, { "de": "Baum", "image": "cpd_baum" },
+        { "de": "Boot", "image": "segelboot" }, { "de": "Steg", "image": "steg" }, { "de": "Grill", "image": "cpd_grill" },
+        { "de": "Hammer", "image": "hammer" }, { "de": "Seil", "image": "seil" }, { "de": "Regen", "image": "regen" },
+        { "de": "Gewitter", "image": "gewitter" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Der Aushang", "instruction": "Read the notice and fill in the boxes.",
+      "text": "Campingplatz am Chiemsee. Wichtig für alle Gäste: Ab zehn Uhr ist Ruhe. Hunde müssen an die Leine. Grillen darf man nur am See. Wenn etwas kaputt ist, rufen Sie Herrn Moser an.",
+      "fields": [
+        { "label": "Ab wann ist Ruhe?", "answer": "ab zehn Uhr" },
+        { "label": "Wohin müssen Hunde?", "answer": "an die Leine" },
+        { "label": "Wo darf man grillen?", "answer": "am See" },
+        { "label": "Wen ruft man an, wenn etwas kaputt ist?", "answer": "Herrn Moser" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Lena is angry because the part is missing.", "answer": "Lena ist wütend, weil das Teil fehlt." },
+        { "prompt": "It is good that the tent stands.", "answer": "Es ist gut, dass das Zelt steht." },
+        { "prompt": "If the tent is wet, we sleep in the caravan.", "answer": "Wenn das Zelt nass ist, schlafen wir im Wohnwagen." },
+        { "prompt": "The tent is broken, that is why we take the caravan.", "answer": "Das Zelt ist kaputt, deshalb nehmen wir den Wohnwagen." },
+        { "prompt": "Maya hopes that it does not rain.", "answer": "Maya hofft, dass es nicht regnet." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: the verb is in the wrong place, or das and dass are mixed up. Write the line correctly.",
+      "items": [
+        { "prompt": "Max ist müde, weil er hat schlecht geschlafen.", "answer": "Max ist müde, weil er schlecht geschlafen hat." },
+        { "prompt": "Ich hoffe, dass die Sonne scheint morgen.", "answer": "Ich hoffe, dass die Sonne morgen scheint." },
+        { "prompt": "Herr Moser sagt, das hier Ruhe ist.", "answer": "Herr Moser sagt, dass hier Ruhe ist." },
+        { "prompt": "Wenn es regnet, wir bleiben im Zelt.", "answer": "Wenn es regnet, bleiben wir im Zelt." },
+        { "prompt": "Das Zelt ist nass, deshalb ich schlafe im Wohnwagen.", "answer": "Das Zelt ist nass, deshalb schlafe ich im Wohnwagen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you stay in the tent because it is raining.", "answer": "Ich bleibe im Zelt, weil es regnet." },
+        { "cue": "Say that you hope the sun shines.", "answer": "Ich hoffe, dass die Sonne scheint." },
+        { "cue": "Tell a friend to call you if he has time.", "answer": "Ruf mich an, wenn du Zeit hast." },
+        { "cue": "Ask what you do if it rains.", "answer": "Was machen wir, wenn es regnet?" },
+        { "cue": "Say that luckily it has stopped.", "answer": "Zum Glück hat es aufgehört!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Gehst du gern zelten? Was machst du, wenn es regnet?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich zelte gern, weil" },
+        { "before": "Ich glaube, dass" },
+        { "before": "Wenn es regnet," }
+      ],
+      "model": "Ich zelte gern, weil Hotels teuer sind. Ich glaube, dass ein Zelt gemütlich ist. Wenn es regnet, bleibe ich im Zelt und lese." }
+  ]
+}

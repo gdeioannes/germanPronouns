@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Redaktionskonferenz", "instruction": "Am Morgen besprechen zwei Kollegen die Abendnachrichten. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Brandt. Was haben Sie für die Abendnachrichten?",
+        "Eine Meldung über die Rente. Ein Sprecher der Regierung erklärte gestern, es gebe keine Pläne für höhere Steuern.",
+        "Gibt es dafür eine Bestätigung?",
+        "Noch nicht. Laut der Zeitung habe die Partei den Vorschlag aber schon diskutiert.",
+        "Dann nennen wir die Quelle und sagen klar: angeblich. Wir wollen keine Falschmeldung verbreiten.",
+        "Gut, so machen wir das. Ich rufe die Gewerkschaft an und frage nach einem Kommentar.",
+        "Gut. Um sieben Uhr will ich den Bericht sehen. Danke, Herr Brandt."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Aus ich wird er", "instruction": "Schreib die Form im Konjunktiv I. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Er sagt: …", "Er sagt, …", "Er sagt: …", "Er sagt, …"],
+      "rows": [
+        ["„Ich komme.“", "er komme", "„Ich habe Zeit.“", "er habe Zeit"],
+        ["„Ich bin müde.“", { "a": "er sei müde" }, "„Ich kann helfen.“", { "a": "er könne helfen" }],
+        ["„Es gibt Probleme.“", { "a": "es gebe Probleme" }, "„Ich muss gehen.“", { "a": "er müsse gehen" }],
+        ["„Ich werde kommen.“", { "a": "er werde kommen" }, "„Ich will bleiben.“", { "a": "er wolle bleiben" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["sehr", "sei", "Laut", "ernst", "Lage", "der", "Zeitung", "die", "."], "answer": "Laut der Zeitung sei die Lage sehr ernst." },
+        { "tiles": ["zuverlässig", "behauptet", "die", "Sprecher", "sehr", ",", "Der", "sei", "Quelle", "."], "answer": "Der Sprecher behauptet, die Quelle sei sehr zuverlässig." },
+        { "tiles": ["weil", "Die", "falsch", "dementiert", "ist", "das", ",", "Regierung", "Gerücht", "."], "answer": "Die Regierung dementiert, weil das Gerücht falsch ist." },
+        { "tiles": ["sie", "bevor", "Vroni", "Nachricht", "weitererzählt", "jede", ",", "hinterfragt", "sie", "."], "answer": "Vroni hinterfragt jede Nachricht, bevor sie sie weitererzählt." },
+        { "tiles": ["er", "nichts", "Der", "gewusst", "erklärte", ",", "habe", "Abgeordnete", "."], "answer": "Der Abgeordnete erklärte, er habe nichts gewusst." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Meldung, die nicht stimmte", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Falschmeldung", "Laut", "dementierte", "machte", "Quelle", "Richtigstellung", "verbreitet", "angeblich"],
+      "text": "Vor einer Woche ging eine {1} durch die sozialen Netzwerke: Die Regierung wolle die Rente kürzen. {2} einem Bericht sei der Plan schon fertig. Ein Sprecher {3} sofort, das sei frei erfunden. Ein Journalist {4} sich die Mühe, die Meldung zu prüfen. Er suchte die {5} des Berichts und sah: Sie war ein alter Artikel. Die Zeitung druckte am nächsten Tag eine {6}, in der sie den Fehler erklärte. Viele Leser hatten die Nachricht aber schon {7}, ohne sie zu hinterfragen. Darum gilt: Was {8} stimmt, muss noch lange nicht wahr sein.",
+      "answers": ["Falschmeldung", "Laut", "dementierte", "machte", "Quelle", "Richtigstellung", "verbreitet", "angeblich"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Gib wieder, was gesagt wurde. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "„Die Lage ist ernst“, sagt der Minister. → Der Minister sagt, …", "answer": "Der Minister sagt, die Lage sei ernst." },
+        { "prompt": "Die Zeitung schreibt: Der Präsident hat die Mehrheit verloren. → Laut der Zeitung habe …", "answer": "Laut der Zeitung habe der Präsident die Mehrheit verloren." },
+        { "prompt": "„Ich habe keine Zeit“, erklärt die Sprecherin. → Die Sprecherin erklärt, …", "answer": "Die Sprecherin erklärt, sie habe keine Zeit." },
+        { "prompt": "Der Präsident sagt: „Ich werde die Steuern nicht erhöhen.“ → Der Präsident sagt, er …", "answer": "Der Präsident sagt, er werde die Steuern nicht erhöhen." },
+        { "prompt": "Der Abgeordnete sagt: „Ich kann dazu nichts sagen.“ → Der Abgeordnete sagt, er …", "answer": "Der Abgeordnete sagt, er könne dazu nichts sagen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Eine Meldung über die Rente", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hast du die Meldung über die Rente gesehen?" },
+        { "who": "Lena", "de": "Ja. Angeblich will die Regierung die Steuern erhöhen." },
+        { "who": "Max", "de": "Wer hat das behauptet?" },
+        { "who": "Lena", "de": "Eine Zeitung. Ein Sprecher sagte aber, es gebe keine Pläne dafür." },
+        { "who": "Max", "de": "Hm. Die Zeitung nennt keine Quelle. Ich traue der Meldung nicht." },
+        { "who": "Lena", "de": "Ich auch nicht. Aber ein Dementi ist noch kein Beweis." }
+      ],
+      "items": [
+        { "de": "Die Zeitung nennt ihre Quelle.", "answer": false },
+        { "de": "Ein Sprecher der Regierung dementiert die Pläne.", "answer": true },
+        { "de": "Max und Lena sind sicher, dass die Meldung stimmt.", "answer": false },
+        { "de": "Für Lena ist das Dementi kein Beweis, dass die Meldung falsch ist.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["ein Gerücht", "ein Gesetz", "die Wahrheit", "einen Fehler", "sich zu dem Fall"],
+      "right": ["enthüllen", "sich äußern", "dementieren", "einräumen", "beschließen"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Wahl", "cue": "Hier entscheiden die Bürger, welche Partei regiert." },
+        { "de": "Quelle", "cue": "Von dort hat ein Journalist seine Information." },
+        { "de": "Gesetz", "cue": "Das Parlament beschließt es, und alle müssen sich daran halten." },
+        { "de": "Zensur", "cue": "Der Staat verbietet, dass manche Dinge gedruckt oder gesendet werden." },
+        { "de": "Sprecher", "cue": "Er erklärt im Namen der Regierung, was sie will." },
+        { "de": "Umfrage", "cue": "Viele Leute sagen ihre Meinung zu einem Thema, und am Ende gibt es Prozente." },
+        { "de": "Mehrheit", "cue": "Über fünfzig Prozent der Stimmen: Damit gewinnt man die Abstimmung." },
+        { "de": "Bericht", "cue": "Ein Journalist schreibt ihn, damit alle wissen, was passiert ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: indirekte Rede oder Sie und du. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "„Unsere Stimme zählt!“, rufen die Eltern. → Die Eltern sagen, …", "answer": "Die Eltern sagen, ihre Stimme zähle." },
+        { "prompt": "„Die Stadt hat uns nicht gefragt!“, rufen die Eltern. → Die Eltern sagen, …", "answer": "Die Eltern sagen, die Stadt habe sie nicht gefragt." },
+        { "prompt": "Ihr habt die Zahlen falsch gedruckt! → Sehr geehrte Redaktion, …", "answer": "Sehr geehrte Redaktion, Sie haben die Zahlen falsch gedruckt!" },
+        { "prompt": "Bitte schreib bis morgen eine Richtigstellung! → Bitte schreiben Sie …", "answer": "Bitte schreiben Sie bis morgen eine Richtigstellung!" },
+        { "prompt": "Könnten Sie uns die Quelle nennen? → Kannst du …", "answer": "Kannst du uns die Quelle nennen?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Sprecher sagte, die Regierung", "options": ["habe", "haben"], "after": "alles geprüft.", "answer": "habe" },
+        { "before": "", "options": ["Laut", "Angeblich"], "after": "der Zeitung ist das nicht wahr.", "answer": "Laut" },
+        { "before": "Niemand kennt die Quelle der Zahlen. Die Umfrage ist", "options": ["fragwürdig", "parteiisch"], "after": ".", "answer": "fragwürdig" },
+        { "before": "Die Zeitung hat einen Fehler gemacht und druckt am nächsten Tag eine", "options": ["Richtigstellung", "Falschmeldung"], "after": ".", "answer": "Richtigstellung" },
+        { "before": "Der Sprecher sagte: „Das ist falsch.“ Er hat die Meldung", "options": ["dementiert", "bestätigt"], "after": ".", "answer": "dementiert" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Sprecher sagt, die Quellen sei zuverlässig.", "answer": "Der Sprecher sagt, die Quellen seien zuverlässig." },
+        { "prompt": "Die Partei hat die Wahl gewinnt.", "answer": "Die Partei hat die Wahl gewonnen." },
+        { "prompt": "Das Regierung hat das Gerücht dementiert.", "answer": "Die Regierung hat das Gerücht dementiert." },
+        { "prompt": "Die Zeitung sagt, der Präsident müssen sofort gehen.", "answer": "Die Zeitung sagt, der Präsident müsse sofort gehen." },
+        { "prompt": "Laut der Zeitung das Gerücht ist falsch.", "answer": "Laut der Zeitung ist das Gerücht falsch." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Die Sprecherin sagt: „Ich habe einen Plan.“ Gib es weiter.", "answer": "Die Sprecherin sagt, sie habe einen Plan." },
+        { "cue": "Erkläre einem Freund, warum du dieser Meldung nicht glaubst.", "answer": "Ich traue der Meldung nicht, weil es keine Quelle gibt." },
+        { "cue": "Du hörst ein Gerücht. Frag, wer das behauptet hat.", "answer": "Wer hat das behauptet?" },
+        { "cue": "Die Regierung plant ein neues Gesetz, aber du bist nicht sicher. Geh auf Abstand.", "answer": "Die Regierung plant angeblich ein neues Gesetz." },
+        { "cue": "Die Zeitung schreibt: „Der Präsident ist krank.“ Gib es mit Abstand weiter.", "answer": "Die Zeitung schreibt, der Präsident sei krank." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll ein Sender eine Nachricht bringen, bevor sie bestätigt ist? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass ein Sender nur Nachrichten bringen soll, die eine klare Quelle haben. Einerseits wollen alle schnell informiert werden, und wer wartet, verliert Zuschauer. Ein Beispiel: Die Falschmeldung über die Rente stand drei Stunden online, und viele Leute haben sie weitererzählt. Deshalb sage ich: lieber später richtig als sofort falsch." }
+  ]
+}

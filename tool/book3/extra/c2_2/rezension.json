@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Buchladen", "instruction": "Eine Kundin lässt sich in der Buchhandlung beraten. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag. Können Sie mir einen Roman empfehlen? Ich suche etwas, das mich zum Nachdenken bringt.",
+        "Dann empfehle ich ein Debüt. Es handelt sich um die Geschichte zweier Schwestern.",
+        "Und wovon handelt das Buch genauer?",
+        "Der Roman handelt von einem Erbe, das niemand antreten will. Der Erzählton ist trocken und sehr genau.",
+        "In der Zeitung habe ich aber einen Verriss gelesen.",
+        "Ja, der Feuilletonist war streng. Ich halte das Buch trotzdem für lesenswert: Weniger überzeugend ist hingegen nur das Ende.",
+        "Gut, Sie haben mich überzeugt. Ich nehme es mit."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Präposition und ihr Fall", "instruction": "Schreib die Präposition und den Fall dazu. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Wendung", "Präposition", "Fall"],
+      "rows": [
+        ["handeln", "von", "Dativ"],
+        ["es handelt sich", { "a": "um" }, { "a": "Akkusativ" }],
+        ["verzichten", { "a": "auf" }, { "a": "Akkusativ" }],
+        ["verweisen", { "a": "auf" }, { "a": "Akkusativ" }],
+        ["sich auseinandersetzen", { "a": "mit" }, { "a": "Dativ" }],
+        ["anspielen", { "a": "auf" }, { "a": "Akkusativ" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem der Roman erschienen war, schrieb die Zeitung eine Besprechung. → Nach dem Erscheinen …", "answer": "Nach dem Erscheinen des Romans schrieb die Zeitung eine Besprechung." },
+        { "prompt": "Da die Autorin auf Adjektive verzichtet, wirkt der Text nüchtern. → Durch den Verzicht …", "answer": "Durch den Verzicht auf Adjektive wirkt der Text nüchtern." },
+        { "prompt": "Bei der Lektüre des Romans fällt die Doppeldeutigkeit des Titels auf. → Wenn man …", "answer": "Wenn man den Roman liest, fällt die Doppeldeutigkeit des Titels auf." },
+        { "prompt": "Weil man das Ende vorwegnimmt, verliert die Besprechung ihren Reiz. → Durch die Vorwegnahme …", "answer": "Durch die Vorwegnahme des Endes verliert die Besprechung ihren Reiz." },
+        { "prompt": "Obwohl der Feuilletonist ein strenges Urteil fällt, rühmt er die Sprache. → Trotz seines …", "answer": "Trotz seines strengen Urteils rühmt der Feuilletonist die Sprache." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Rezension", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["erzählt", "überzeugt", "verzichtet", "als", "hingegen", "was", "Insgesamt", "trotz"],
+      "text": "In ihrem Debüt „Der Hof im Regen“ {1} die Autorin von einer Frau, die jeden Sommer in ihr Dorf zurückkehrt. Das Buch {2} durch seinen trockenen Erzählton; es {3} auf jede Übertreibung. Besonders gelungen ist die Figur des Bruders, dessen Schweigen sich {4} Vorwurf deuten lässt. Weniger überzeugend ist {5} das Ende, das alles ausspricht, {6} die Figuren zuvor nicht sagten. {7} erweist sich der Roman als lesenswert, {8} einiger Schwächen.",
+      "answers": ["erzählt", "überzeugt", "verzichtet", "als", "hingegen", "was", "Insgesamt", "trotz"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der Wendung der Rezension. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das Beste am Buch ist seine Sprache. → Das Buch überzeugt …", "answer": "Das Buch überzeugt durch seine Sprache." },
+        { "prompt": "Das Buch ist das Debüt einer jungen Autorin. → Es handelt sich …", "answer": "Es handelt sich um das Debüt einer jungen Autorin." },
+        { "prompt": "Die Autorin schreibt ganz ohne Adjektive. → Die Autorin verzichtet …", "answer": "Die Autorin verzichtet auf Adjektive." },
+        { "prompt": "Man kann den Titel als Versprechen deuten. → Der Titel lässt sich …", "answer": "Der Titel lässt sich als Versprechen deuten." },
+        { "prompt": "Der Anfang ist stark, der Schluss ist schwächer. → Weniger überzeugend ist hingegen …", "answer": "Weniger überzeugend ist hingegen der Schluss." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Zitat im Schaufenster", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Mayas Roman liegt im Schaufenster der Buchhandlung an der Ecke. Daneben steht ein Zettel mit einem Zitat." },
+        { "who": "Max", "de": "Und was steht drauf?" },
+        { "who": "Lena", "de": "„Kein Satz ist länger, als er sein muss.“ Mehr nicht." },
+        { "who": "Max", "de": "Klug vom Buchhändler. Den Satz davor, „Man merkt es“, hat er nicht aufgeschrieben." },
+        { "who": "Lena", "de": "Du meinst, das ist kein Zufall?" },
+        { "who": "Max", "de": "Ich hätte es genauso gemacht. Der andere Satz hätte dem Verkauf nicht geholfen." }
+      ],
+      "items": [
+        { "de": "Der Zettel zitiert nicht alles, was der Kritiker über Mayas Buch geschrieben hat.", "answer": true },
+        { "de": "Max ärgert sich über den Buchhändler.", "answer": false },
+        { "de": "Max glaubt, dass der Satz „Man merkt es“ dem Verkauf nicht geholfen hätte.", "answer": true },
+        { "de": "Auf dem Zettel im Schaufenster steht auch der Satz „Man merkt es“.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Verb und seiner einfachen Erklärung.",
+      "left": ["verreißen", "anpreisen", "anspielen auf", "ausloten", "vorwegnehmen"],
+      "right": ["schon verraten, was erst später kommt", "etwas nur andeuten, ohne es offen zu nennen", "sehr loben, um etwas zu verkaufen", "genau untersuchen, wie weit etwas reicht", "sehr schlecht besprechen, ohne etwas Gutes gelten zu lassen"],
+      "answers": [4, 2, 1, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Roman", "cue": "Ein langes Buch, in dem man eine Geschichte liest, die nie passiert ist." },
+        { "de": "Reim", "cue": "Gleicher Klang am Ende zweier Zeilen." },
+        { "de": "Strophe", "cue": "Mehrere Zeilen, die in einem Gedicht zusammengehören." },
+        { "de": "Pointe", "cue": "Der überraschende Schluss eines Witzes." },
+        { "de": "Verriss", "cue": "Eine Besprechung ohne ein gutes Wort." },
+        { "de": "Autor", "cue": "Die Person, die ein Buch geschrieben hat." },
+        { "de": "Chaussee", "cue": "So nannte man früher eine wichtige Straße zwischen zwei Orten." },
+        { "de": "Ameise", "cue": "Das kleine Tier, das nach Australien reisen wollte." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Schreib mir bitte, wie dir das Buch gefallen hat. (Brief eines Verlags an einen Leser, Sie) → Schreiben Sie mir bitte, …", "answer": "Schreiben Sie mir bitte, wie Ihnen das Buch gefallen hat." },
+        { "prompt": "Ich möchte Ihnen mitteilen, dass mir Ihr Roman gefallen hat. (Brief an die Autorin; jetzt eine Nachricht an eine Freundin, du) → Ich wollte dir sagen, …", "answer": "Ich wollte dir sagen, dass mir dein Roman gefallen hat." },
+        { "prompt": "Die Figur der Nachbarin ist total gut. (Chat unter Freunden; jetzt ein Satz in einer Rezension) → Besonders gelungen ist …", "answer": "Besonders gelungen ist die Figur der Nachbarin." },
+        { "prompt": "Der Schluss gefällt mir nicht so. (Nachricht an eine Freundin; jetzt ein Satz in einer Rezension) → Weniger überzeugend ist hingegen …", "answer": "Weniger überzeugend ist hingegen der Schluss." },
+        { "prompt": "Ameisen-Kalender: 59. Jahrgang mit vier Gratisbeilagen (Schlagzeile, als ganzer Satz) → Der Ameisen-Kalender erscheint …", "answer": "Der Ameisen-Kalender erscheint im 59. Jahrgang mit vier Gratisbeilagen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort oder die Wendung ein, die zum Satz passt.",
+      "items": [
+        { "before": "Der Roman", "options": ["handelt von", "handelt sich um"], "after": "einer Reise, die nie ankommt.", "answer": "handelt von" },
+        { "before": "Bei „Die blaue Tasse“", "options": ["handelt es sich um", "handelt von"], "after": "das Debüt einer jungen Autorin.", "answer": "handelt es sich um" },
+        { "before": "Für den Autor war die Kritik ein", "options": ["Verriss", "Lobeshymne"], "after": ": Von zwölf Absätzen war keiner freundlich.", "answer": "Verriss" },
+        { "before": "Das Bild der Ameisen", "options": ["verweist auf", "verzichtet auf"], "after": "etwas, das unausgesprochen bleibt.", "answer": "verweist auf" },
+        { "before": "Der Titel spielt", "options": ["auf", "um"], "after": "ein altes Märchen an.", "answer": "auf" },
+        { "before": "Der Schluss wirkt", "options": ["gekünstelt", "vielschichtig"], "after": ", weil alle Figuren genau das sagen, was sie meinen.", "answer": "gekünstelt" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Bei diesem Buch handelt es sich von dem Debüt einer jungen Autorin.", "answer": "Bei diesem Buch handelt es sich um das Debüt einer jungen Autorin." },
+        { "prompt": "Sehr geehrter Herr Reinhardt, Ihre Besprechung hat mich gefreut, und ich danke dir dafür.", "answer": "Sehr geehrter Herr Reinhardt, Ihre Besprechung hat mich gefreut, und ich danke Ihnen dafür." },
+        { "prompt": "Der Roman überzeugt durch seinen Sprache.", "answer": "Der Roman überzeugt durch seine Sprache." },
+        { "prompt": "Insgesamt erweist sich der Roman lesenswert.", "answer": "Insgesamt erweist sich der Roman als lesenswert." },
+        { "prompt": "Der Titel spielt an ein altes Märchen an.", "answer": "Der Titel spielt auf ein altes Märchen an." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Stell einer Freundin einen Roman vor, den du kennst: Sag, wovon er handelt. Fang an: Der Roman …", "answer": "Der Roman handelt von einer Frau, die jeden Sommer in ihr Dorf zurückkehrt." },
+        { "cue": "Ein Freund fragt, was „Die blaue Tasse“ ist. Antworte mit einem Satz über das Buch.", "answer": "Es handelt sich um das Debüt einer jungen Autorin." },
+        { "cue": "Erkläre in einem Satz, warum „Kein Satz ist länger, als er sein muss“ ein Lob sein kann.", "answer": "Der Satz lässt sich als Lob deuten, weil er der Autorin Genauigkeit bescheinigt." },
+        { "cue": "Sag, was das Wort „weise“ im Gedicht von den Ameisen bewirkt.", "answer": "Das Wort „weise“ ist ironisch: Es macht aus einer Niederlage eine kluge Wahl." },
+        { "cue": "Gib einer Kollegin ein Urteil über ein Buch: im Ganzen gut, aber mit einer Einschränkung.", "answer": "Besonders gelungen ist die Sprache, weniger überzeugend ist hingegen das Ende." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollten Kritiker ein Debüt milder beurteilen als das Buch eines bekannten Autors? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Debüt genauso streng besprochen werden sollte wie jedes andere Buch. Als Beleg führe ich an, dass die Leser für beide denselben Preis zahlen und dieselbe Qualität erwarten. Dagegen spricht allerdings, dass ein Verriss eine junge Autorin so verletzen kann, dass sie nie wieder schreibt. Ich komme daher zu dem Schluss, dass die Kritik streng bleiben darf, solange sie fair ist." }
+  ]
+}

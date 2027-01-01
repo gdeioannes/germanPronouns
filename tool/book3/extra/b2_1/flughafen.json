@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Interview auf der Baustelle", "instruction": "Eine Journalistin befragt den Bauleiter. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Herr Albers. Ich bin Journalistin und schreibe über den neuen Flughafen.",
+        "Guten Tag. Bitte sehr, aber ich habe nur zehn Minuten Zeit.",
+        "Dann gleich die erste Frage: Wann ist der Rohbau abgenommen worden?",
+        "Vor drei Wochen. Seitdem müssen nur noch die Mängel behoben werden.",
+        "Und wie viele Mängel sind das?",
+        "Zweihundert, aber nur zwanzig sind wirklich ernst. Die anderen können auch nachgebessert werden, wenn der Flughafen schon eröffnet ist.",
+        "Vielen Dank, Herr Albers. Das hat mir sehr geholfen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ein Block, drei Zeiten", "instruction": "Schreib den Satz in der Zeit, die oben steht.",
+      "head": ["jetzt", "Präteritum", "Perfekt"],
+      "rows": [
+        ["Das Problem muss gelöst werden.", "Das Problem musste gelöst werden.", "Das Problem hat gelöst werden müssen."],
+        ["Die Fehler müssen gefunden werden.", { "a": "Die Fehler mussten gefunden werden." }, { "a": "Die Fehler haben gefunden werden müssen." }],
+        ["Der Termin kann verschoben werden.", { "a": "Der Termin konnte verschoben werden." }, { "a": "Der Termin hat verschoben werden können." }],
+        ["Das Dach soll geprüft werden.", { "a": "Das Dach sollte geprüft werden." }, { "a": "Das Dach hat geprüft werden sollen." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["bis", "behoben", "werden", "müssen", "Die", "Freitag", "Mängel", "."], "answer": "Die Mängel müssen bis Freitag behoben werden." },
+        { "tiles": ["fragt", "die", "vergessen", ",", "Rauchmelder", "sind", "worden", "warum", "Sie", "."], "answer": "Sie fragt, warum die Rauchmelder vergessen worden sind." },
+        { "tiles": ["verschoben", "Die", "werden", ",", "Eröffnung", "weil", "Prüfung", "die", "musste", "fehlte", "."], "answer": "Die Eröffnung musste verschoben werden, weil die Prüfung fehlte." },
+        { "tiles": ["früher", "hätte", "geprüft", "Die", "müssen", "werden", "Baustelle", "."], "answer": "Die Baustelle hätte früher geprüft werden müssen." },
+        { "tiles": ["Wann", "gebaut", "Dach", "des", "worden", "das", "ist", "Terminals", "?"], "answer": "Wann ist das Dach des Terminals gebaut worden?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Großprojekt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["müssen", "geworden", "ist", "werden", "konnte", "war", "worden", "muss"],
+      "text": "Die Eröffnung des neuen Flughafens ist zum siebten Mal verschoben {1}. Als Max am Montag zur Pressekonferenz kam, {2} der Termin schon wieder verschoben worden. Das Projekt {3} unbedingt noch einmal geprüft werden, sagte die Sprecherin. Die Rauchmelder {4} später eingebaut werden, weil sie vergessen worden sind. Das Dach muss dafür abgebaut {5}. Der Fehler {6} leider nicht früher gefunden werden, behauptet sie. Bis heute {7} kein einziger Mangel behoben worden. Der frühere Bauleiter ist inzwischen Politiker {8}.",
+      "answers": ["worden", "war", "muss", "müssen", "werden", "konnte", "ist", "geworden"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz im Passiv. Die Zeit bleibt gleich.",
+      "items": [
+        { "prompt": "Man muss die Mängel beheben. → Die Mängel …", "answer": "Die Mängel müssen behoben werden." },
+        { "prompt": "Man konnte die Rauchmelder nicht rechtzeitig liefern. → Die Rauchmelder …", "answer": "Die Rauchmelder konnten nicht rechtzeitig geliefert werden." },
+        { "prompt": "Man hat die Prüfer noch nicht bestellt. → Die Prüfer …", "answer": "Die Prüfer sind noch nicht bestellt worden." },
+        { "prompt": "Man hätte die Kosten früher prüfen müssen. → Die Kosten …", "answer": "Die Kosten hätten früher geprüft werden müssen." },
+        { "prompt": "Man hat die Eröffnung zum siebten Mal verschoben, weil man die Mängel nicht behoben hat. → Die Eröffnung …", "answer": "Die Eröffnung ist zum siebten Mal verschoben worden, weil die Mängel nicht behoben worden sind." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Pressekonferenz", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Jana", "de": "Und? Ist der Flughafen jetzt fertig?" },
+        { "who": "Max", "de": "Nein. Das Dach muss noch einmal abgebaut werden." },
+        { "who": "Jana", "de": "Schon wieder? Wer ist dafür verantwortlich?" },
+        { "who": "Max", "de": "Das wird derzeit geklärt, sagt die Sprecherin." },
+        { "who": "Jana", "de": "Mit anderen Worten: niemand. Und was hat es bisher gekostet?" },
+        { "who": "Max", "de": "Die Kosten mussten leider angepasst werden, sagt sie. Von weniger Geld war nicht die Rede." }
+      ],
+      "items": [
+        { "de": "Max hat eine klare Antwort auf die Frage nach der Verantwortung bekommen.", "answer": false },
+        { "de": "Jana glaubt, dass niemand die Verantwortung trägt.", "answer": true },
+        { "de": "Am Dach muss noch gearbeitet werden.", "answer": true },
+        { "de": "Die Kosten sind gleich geblieben.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Nomen und dem Verb, das dazu passt.",
+      "left": ["die Eröffnung", "das Budget", "eine Firma", "den Rohbau", "die Mängel"],
+      "right": ["nachbessern", "verschieben", "abnehmen", "beauftragen", "überschreiten"],
+      "answers": [1, 4, 3, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bauherr", "cue": "Ihm gehört das Gebäude, das ein anderer für ihn errichtet." },
+        { "de": "Gutachten", "cue": "Ein Experte schreibt darin, was er gefunden hat." },
+        { "de": "Baustelle", "cue": "Dort stehen Kräne und Bagger, und alle tragen einen Helm." },
+        { "de": "Rohbau", "cue": "Die Wände und das Dach stehen schon, aber innen ist noch nichts fertig." },
+        { "de": "Auftrag", "cue": "Eine Firma bekommt ihn, wenn sie die Arbeit machen soll." },
+        { "de": "Architekt", "cue": "Von ihm kommen die Pläne für ein Haus." },
+        { "de": "Fluggast", "cue": "Er steht am Schalter, zeigt seinen Pass und gibt seinen Koffer ab." },
+        { "de": "Termin", "cue": "Der Tag und die Uhrzeit, die man vereinbart." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus man wird das Passiv und umgekehrt, aus Sie wird du.",
+      "items": [
+        { "prompt": "Man muss das Gepäck hier abgeben. → Hier muss …", "answer": "Hier muss das Gepäck abgegeben werden." },
+        { "prompt": "Im Terminal darf nicht geraucht werden. → Man darf …", "answer": "Man darf im Terminal nicht rauchen." },
+        { "prompt": "Die Fluggäste müssen rechtzeitig informiert werden. → Man muss …", "answer": "Man muss die Fluggäste rechtzeitig informieren." },
+        { "prompt": "Können Sie mir bitte sagen, wo Terminal 2 ist? → Kannst …", "answer": "Kannst du mir bitte sagen, wo Terminal 2 ist?" },
+        { "prompt": "Bitte haben Sie noch etwas Geduld. → Hab …", "answer": "Hab bitte noch etwas Geduld." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Eröffnung ist noch einmal verschoben", "options": ["worden", "geworden"], "after": ".", "answer": "worden" },
+        { "before": "Herr Albers ist nach zehn Jahren Bauleiter", "options": ["geworden", "worden"], "after": ".", "answer": "geworden" },
+        { "before": "Der Termin", "options": ["kann", "können"], "after": "nicht gehalten werden.", "answer": "kann" },
+        { "before": "Ich weiß, dass das Dach gebaut", "options": ["worden ist", "ist worden"], "after": ".", "answer": "worden ist" },
+        { "before": "Das Dach hat noch einmal geprüft werden", "options": ["müssen", "gemusst"], "after": ".", "answer": "müssen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das Dach hat noch einmal abgebaut werden gemusst.", "answer": "Das Dach hat noch einmal abgebaut werden müssen." },
+        { "prompt": "Der Bauleiter ist nach drei Jahren Architekt worden.", "answer": "Der Bauleiter ist nach drei Jahren Architekt geworden." },
+        { "prompt": "Die Rechnung konnte nicht rechtzeitig bezahlen werden.", "answer": "Die Rechnung konnte nicht rechtzeitig bezahlt werden." },
+        { "prompt": "Die Firma sagt, dass die Mängel sind nachgebessert worden.", "answer": "Die Firma sagt, dass die Mängel nachgebessert worden sind." },
+        { "prompt": "Die Prüfer haben nicht rechtzeitig bestellt worden.", "answer": "Die Prüfer sind nicht rechtzeitig bestellt worden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du bist die Sprecherin. Teile mit, dass es für die Eröffnung einen neuen Termin gibt. Beginne mit „Die Eröffnung“ und sag es im Passiv im Perfekt.", "answer": "Die Eröffnung ist leider verschoben worden." },
+        { "cue": "Sag, was am Dach noch geschehen muss.", "answer": "Das Dach muss noch einmal geprüft werden." },
+        { "cue": "Erkläre, warum die Rauchmelder noch fehlen.", "answer": "Sie sind vergessen worden und sollen später eingebaut werden." },
+        { "cue": "Frag auf der Pressekonferenz nach der Verantwortung für die Prüfer.", "answer": "Wer ist dafür verantwortlich, dass die Prüfer nicht bestellt worden sind?" },
+        { "cue": "Sag, was bei dem Projekt früher hätte geschehen müssen.", "answer": "Die Baustelle hätte früher geprüft werden müssen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Wer soll für die Verzögerung eines Großprojekts bezahlen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass die Fehler nicht allein von den Bürgern bezahlt werden dürfen. Einerseits sind die Kosten schon stark gestiegen, und die Mängel sind noch immer nicht behoben worden. Ein Beispiel: Der Termin ist zum siebten Mal verschoben worden, und niemand ist dafür verantwortlich. Deshalb muss endlich geklärt werden, wer die Verantwortung trägt." }
+  ]
+}

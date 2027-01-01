@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Anruf vom Auftraggeber", "instruction": "Jan telefoniert mit Herrn Winter. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Winter. Ich muss Ihnen leider einen Rückstand melden.",
+        "Guten Morgen, Herr Bauer. Wie groß ist er denn?",
+        "Die Arbeiten verzögern sich um zwei Wochen, weil es bei den Stahlteilen einen Engpass gibt.",
+        "Ist die Überführung im Mai trotzdem noch machbar?",
+        "Das Problem lässt sich lösen, wenn die Stahlteile bis Freitag geliefert werden.",
+        "Gut. Schicken Sie mir bitte bis Montag einen neuen Zeitplan.",
+        "Selbstverständlich. Vielen Dank, Herr Winter, bis bald."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Viermal dasselbe", "instruction": "Ergänze die leeren Felder. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "mit -bar", "mit sich lassen", "mit zu"],
+      "rows": [
+        ["erreichen", "erreichbar", "lässt sich erreichen", "ist zu erreichen"],
+        ["lösen", { "a": "lösbar" }, "lässt sich lösen", { "a": "ist zu lösen" }],
+        ["vermeiden", "vermeidbar", { "a": "lässt sich vermeiden" }, { "a": "ist zu vermeiden" }],
+        ["bezahlen", { "a": "bezahlbar" }, { "a": "lässt sich bezahlen" }, "ist zu bezahlen"],
+        ["machen", "machbar", { "a": "lässt sich machen" }, { "a": "ist zu machen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["kaum", "Projekt", "ist", "lange geplante", "Das", "zu", "bezahlen", "."], "answer": "Das lange geplante Projekt ist kaum zu bezahlen." },
+        { "tiles": ["lässt", "Jan", "dass", "glaubt", ",", "sich", "leicht", "es", "lösen", "."], "answer": "Jan glaubt, dass es sich leicht lösen lässt." },
+        { "tiles": ["im", "Schweißerinnen", "spricht", "mit", "Jan", "arbeitenden", "Dock", "den", "."], "answer": "Jan spricht mit den im Dock arbeitenden Schweißerinnen." },
+        { "tiles": ["koordinierten", "verzögern", "von", "Arbeiten", "Die", "Firmen", "drei", "sich", "."], "answer": "Die von drei Firmen koordinierten Arbeiten verzögern sich." },
+        { "tiles": ["Unterlagen", "Freitag", "einzureichen", "sind", "alle", "Bis", "."], "answer": "Bis Freitag sind alle Unterlagen einzureichen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Zeit wird knapp", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["angefordert", "vorantreiben", "koordiniert", "überführt", "freigegeben", "gemeistert", "durchgeführt", "aufgeschoben"],
+      "text": "Bei der Werft in Papenburg wird die Zeit knapp. Die Stadt hat die Mittel für den Hafen erst gestern {1}, und jetzt darf die Werft bauen. Davor hatte das Amt die Entscheidung monatelang {2}. Jan {3} die Arbeiten von drei Firmen und hat beim Lager neue Stahlteile {4}. Die Messungen am Fluss hat er selbst {5}, und auch die größte Hürde, das Niedrigwasser, hat er gut {6}. Ab Montag will er den Plan weiter {7}, damit das Schiff im Mai zur Nordsee {8} werden kann.",
+      "answers": ["freigegeben", "aufgeschoben", "koordiniert", "angefordert", "durchgeführt", "gemeistert", "vorantreiben", "überführt"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Die Überführung, die für Samstag geplant ist, ist machbar. → Die für Samstag …", "answer": "Die für Samstag geplante Überführung ist machbar." },
+        { "prompt": "Das Problem, das seit Monaten besteht, lässt sich lösen. → Das seit Monaten …", "answer": "Das seit Monaten bestehende Problem lässt sich lösen." },
+        { "prompt": "Man kann die Genehmigung nicht beschleunigen. → Die Genehmigung lässt sich …", "answer": "Die Genehmigung lässt sich nicht beschleunigen." },
+        { "prompt": "Der Zeitplan kann kaum eingehalten werden. → Der Zeitplan ist kaum …", "answer": "Der Zeitplan ist kaum einzuhalten." },
+        { "prompt": "Der ständig wachsende Rückstand macht Jan Sorgen. → Der Rückstand, der …", "answer": "Der Rückstand, der ständig wächst, macht Jan Sorgen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Neue Auflagen", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Jan", "de": "Die Stadt hat uns neue Auflagen für das Dock geschickt." },
+        { "who": "Maya", "de": "Dann ist der Termin im Mai doch kaum noch zu halten, oder?" },
+        { "who": "Jan", "de": "Doch. Die meisten Auflagen lassen sich schnell beachten. Nur die Sperrung des Flusses ist ein Problem, denn die Genehmigung dafür steht noch aus." },
+        { "who": "Maya", "de": "Und wenn die Stadt sie nicht erteilt?" },
+        { "who": "Jan", "de": "Dann schieben wir die Überführung auf. Ärgerlich, aber machbar." },
+        { "who": "Maya", "de": "Dann gib dem Auftraggeber lieber früh Bescheid." }
+      ],
+      "items": [
+        { "de": "Jan hält den Termin im Mai trotz der neuen Auflagen für möglich.", "answer": true },
+        { "de": "Fast alle Auflagen sind für Jan ein großes Problem.", "answer": false },
+        { "de": "Die Genehmigung für die Sperrung des Flusses ist noch nicht da.", "answer": true },
+        { "de": "Wenn die Genehmigung fehlt, findet die Überführung trotzdem statt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["eine Genehmigung", "einen Zeitplan", "die Verantwortung", "mit Einwänden", "eine Hürde"],
+      "right": ["rechnen", "meistern", "erteilen", "tragen", "einhalten"],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Zeitplan", "cue": "Er sagt, wann welche Arbeit fertig sein soll." },
+        { "de": "Engpass", "cue": "Von etwas ist zu wenig da, und alles staut sich." },
+        { "de": "Auflage", "cue": "Eine Bedingung, die eine Behörde für den Bau macht." },
+        { "de": "Rückstand", "cue": "Die Arbeit ist weniger weit, als sie nach Plan sein sollte." },
+        { "de": "Hürde", "cue": "Eine Schwierigkeit auf dem Weg zum Ziel." },
+        { "de": "Schlepper", "cue": "Ein kleines Schiff mit viel Kraft, das große Schiffe durch den Hafen zieht." },
+        { "de": "Werft", "cue": "Hier baut man große Schiffe." },
+        { "de": "Anker", "cue": "Er liegt im Wasser und hält das Schiff fest." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: aus du wird Sie, aus Sie wird du, aus einem amtlichen Satz wird ein lockerer und umgekehrt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Können Sie die Messungen selbst durchführen? → Kannst du …", "answer": "Kannst du die Messungen selbst durchführen?" },
+        { "prompt": "Schick mir bitte bis Freitag den neuen Zeitplan. → Schicken Sie …", "answer": "Schicken Sie mir bitte bis Freitag den neuen Zeitplan." },
+        { "prompt": "Die von der Stadt noch nicht erteilte Genehmigung lässt sich nicht beschleunigen. → Die Genehmigung, die …", "answer": "Die Genehmigung, die die Stadt noch nicht erteilt hat, lässt sich nicht beschleunigen." },
+        { "prompt": "Wir müssen mit Einwänden rechnen. → Mit Einwänden ist …", "answer": "Mit Einwänden ist zu rechnen." },
+        { "prompt": "Bitte halten Sie den Zeitplan ein. → Halt bitte …", "answer": "Halt bitte den Zeitplan ein." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die im Dock", "options": ["arbeitenden", "gearbeiteten"], "after": "Schweißerinnen tragen alle einen Helm.", "answer": "arbeitenden" },
+        { "before": "Der von der Stadt", "options": ["geplante", "planende"], "after": "Hafen ist kaum zu bezahlen.", "answer": "geplante" },
+        { "before": "Die Arbeit liegt zwei Wochen hinter dem Plan. Das ist ein", "options": ["Engpass", "Rückstand"], "after": ".", "answer": "Rückstand" },
+        { "before": "Die Genehmigung", "options": ["lässt sich", "lässt"], "after": "nicht beschleunigen.", "answer": "lässt sich" },
+        { "before": "Das Problem ist", "options": ["lösbar", "löslich"], "after": ", wenn alle zusammenarbeiten.", "answer": "lösbar" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die für Samstag geplanter Überführung ist machbar.", "answer": "Die für Samstag geplante Überführung ist machbar." },
+        { "prompt": "Die von der Stadt planenden Maßnahmen kosten viel Geld.", "answer": "Die von der Stadt geplanten Maßnahmen kosten viel Geld." },
+        { "prompt": "Das Problem lässt sich nicht lösbar.", "answer": "Das Problem lässt sich nicht lösen." },
+        { "prompt": "Der Zeitplan ist kaum einhalten.", "answer": "Der Zeitplan ist kaum einzuhalten." },
+        { "prompt": "Die Brücke lässt nicht sich öffnen.", "answer": "Die Brücke lässt sich nicht öffnen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du bist Jan und sprichst mit dem Auftraggeber. Sag, dass man den Engpass bei den Stahlteilen lösen kann. Benutze sich lassen.", "answer": "Der Engpass bei den Stahlteilen lässt sich lösen." },
+        { "cue": "Du beschreibst ein Foto aus der Halle. Sag, dass dort ein Schiff steht, das vor drei Jahren gebaut wurde. Benutze ein Partizip vor dem Nomen.", "answer": "In der Halle steht das vor drei Jahren gebaute Schiff." },
+        { "cue": "Die Bauleitung fragt, ob der Zeitplan zu halten ist. Antworte: kaum. Benutze ist … zu.", "answer": "Der Zeitplan ist kaum einzuhalten." },
+        { "cue": "Erzähl von einem Projekt in deiner Stadt, das seit Jahren nicht fertig wird. Benutze ein Partizip vor dem Nomen.", "answer": "Die seit Jahren geplante Brücke ist noch immer nicht gebaut." },
+        { "cue": "Erkläre in einem Satz mit weil, warum sich ein Projekt verzögert.", "answer": "Das Projekt verzögert sich, weil die Genehmigung noch aussteht." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen große Projekte wie ein Hafen oder eine Brücke schneller genehmigt werden, auch wenn Anwohner Einwände haben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass große Projekte nicht auf Kosten der Anwohner beschleunigt werden sollen. Einerseits kostet jeder Rückstand viel Geld, und der Auftraggeber wartet. Ein Beispiel: Die Genehmigung für den Hafen steht seit Monaten aus, obwohl das Projekt machbar ist. Deshalb sollte die Stadt die Einwände schnell prüfen, aber nie ohne Gespräch entscheiden." }
+  ]
+}

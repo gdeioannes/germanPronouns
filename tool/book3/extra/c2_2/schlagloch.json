@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Anruf im Rathaus", "instruction": "Vroni ruft im Rathaus an und fragt nach dem Schlagloch. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, hier Vroni von der Stadtzeitung. Ich rufe wegen des Schlaglochs in der Hofstraße an.",
+        "Guten Morgen, Brandt am Apparat. Das Thema ist uns bekannt, wir haben es schon zur Sprache gebracht.",
+        "Und was ist seither geschehen?",
+        "Wir ziehen verschiedene Möglichkeiten in Erwägung.",
+        "Das heißt, es gibt noch keinen Termin?",
+        "Ich darf Ihnen so viel sagen: Wir nehmen die Sache demnächst in Angriff. Wie gesagt: demnächst.",
+        "Vielen Dank. Dann rufe ich in einem Monat wieder an. Auf Wiederhören!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Schlicht und gewichtig", "instruction": "Schreib die gewichtigere Form. Die erste Zeile zeigt dir das Muster.",
+      "head": ["schlicht", "gewichtiger", "schlicht", "gewichtiger"],
+      "rows": [
+        ["anfangen mit", "in Angriff nehmen", "ansprechen", "zur Sprache bringen"],
+        ["berücksichtigen", { "a": "einer Sache Rechnung tragen" }, "überlegen", { "a": "in Erwägung ziehen" }],
+        ["benutzen", { "a": "sich einer Sache bedienen" }, "sofort", { "a": "umgehend" }],
+        ["alle", { "a": "sämtliche" }, "überhaupt kein", { "a": "keinerlei" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Setz das gewichtigere Wort oder die Wendung ein. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Stadt beginnt im Mai mit den Arbeiten. → Die Stadt nimmt im Mai …", "answer": "Die Stadt nimmt im Mai die Arbeiten in Angriff." },
+        { "prompt": "Alle Anwohner haben sofort den Brief erhalten. → Sämtliche Anwohner haben umgehend …", "answer": "Sämtliche Anwohner haben umgehend den Brief erhalten." },
+        { "prompt": "Er hat überhaupt keine Fragen beantwortet. → Er hat keinerlei …", "answer": "Er hat keinerlei Fragen beantwortet." },
+        { "prompt": "Bei dem Unfall sind drei Menschen gestorben. → Bei dem Unfall sind drei Menschen ums …", "answer": "Bei dem Unfall sind drei Menschen ums Leben gekommen." },
+        { "prompt": "Das Amt muss die Einwände berücksichtigen. → Das Amt muss den Einwänden …", "answer": "Das Amt muss den Einwänden Rechnung tragen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Gerda und das Amt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Rechnung", "Teppich", "obwohl", "Erwägung", "kam", "Weg", "Angriff", "Sprache"],
+      "text": "Frau Huber hat das Schlagloch 112-mal gemeldet, doch der Arbeitskreis versandete, {1} die Stadt das Thema schon vor Jahren zur {2} gebracht hatte. Man wollte nichts unter den {3} kehren und den Einwänden der Anwohner {4} tragen. Doch erst nach dem Unfall, bei dem ein Radfahrer ums Leben {5}, nahm man die Sache in {6}. Jetzt zieht die Stadt zwei Varianten in {7} und bringt die Reparatur auf den {8}.",
+      "answers": ["obwohl", "Sprache", "Teppich", "Rechnung", "kam", "Angriff", "Erwägung", "Weg"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Sag es mit einer festen Wendung. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Konkurrenz war schneller als wir. → Die Konkurrenz hat uns …", "answer": "Die Konkurrenz hat uns den Rang abgelaufen." },
+        { "prompt": "Er hilft ihr so, dass es ihr eher schadet. → Er erweist ihr …", "answer": "Er erweist ihr einen Bärendienst." },
+        { "prompt": "Sie ist so gut, dass niemand mit ihr mithalten kann. → Ihr …", "answer": "Ihr kann niemand das Wasser reichen." },
+        { "prompt": "Er kränkt den Nachbarn mit einer Bemerkung. → Er tritt dem Nachbarn …", "answer": "Er tritt dem Nachbarn auf den Schlips." },
+        { "prompt": "Die Stadt verschiebt das Problem seit Jahren immer wieder. → Die Stadt schiebt das Problem …", "answer": "Die Stadt schiebt das Problem auf die lange Bank." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Bürgermeister nimmt ernst", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Frau Huber",
+      "lines": [
+        { "who": "Vroni", "de": "Der Bürgermeister sagt, er nehme jede Beschwerde ernst." },
+        { "who": "Frau Huber", "de": "Das hat er schon oft gesagt." },
+        { "who": "Vroni", "de": "Und das Loch will er „in Erwägung ziehen“." },
+        { "who": "Frau Huber", "de": "Übersetzt heißt das: Es passiert erst einmal nichts." },
+        { "who": "Vroni", "de": "Und was ist mit dem Arbeitskreis?" },
+        { "who": "Frau Huber", "de": "Versandet. Er war ein Feigenblatt." }
+      ],
+      "items": [
+        { "de": "Frau Huber glaubt nicht, dass bald etwas geschieht.", "answer": true },
+        { "de": "Der Arbeitskreis hat nach Frau Hubers Meinung viel erreicht.", "answer": false },
+        { "de": "Der Bürgermeister verspricht, das Loch sofort zu reparieren.", "answer": false },
+        { "de": "Für Frau Huber diente der Arbeitskreis nur zum Schein.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["etwas unter den Teppich kehren", "jemandem reinen Wein einschenken", "jemandem einen Bären aufbinden", "etwas auf die lange Bank schieben", "ins Hintertreffen geraten"],
+      "right": ["ihm etwas Erfundenes erzählen", "gegenüber anderen zurückfallen", "ein Problem verstecken, statt es zu lösen", "es immer wieder verschieben", "ihm die Wahrheit sagen"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Schlagloch", "cue": "Eine Vertiefung in der Fahrbahn, die Autos und Fahrräder beschädigt." },
+        { "de": "Absperrung", "cue": "Gitter oder Bänder, die einen Bereich für alle unpassierbar machen." },
+        { "de": "Rathaus", "cue": "Hier sitzen der Bürgermeister und die Verwaltung einer Stadt." },
+        { "de": "Baustelle", "cue": "Hier wird gearbeitet, und ein Teil der Straße ist gesperrt." },
+        { "de": "Leitkegel", "cue": "Orangefarbenes Teil aus Kunststoff, das Autos an einer Baustelle vorbeiführt." },
+        { "de": "Gemeinde", "cue": "Eine Stadt oder ein Dorf als kleinste Einheit der Verwaltung." },
+        { "de": "Prozedere", "cue": "Fremdwort für den üblichen Ablauf, wie ein Amt eine Sache Schritt für Schritt erledigt." },
+        { "de": "Bagger", "cue": "Eine Maschine mit einer großen Schaufel, die Erde aushebt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir erneuern die Straße vom 26. bis 29. September. (Brief der Stadt an die Anwohner, Passiv) → Vom 26. bis 29. September wird …", "answer": "Vom 26. bis 29. September wird die Straße erneuert." },
+        { "prompt": "Stellt bitte eure Autos nicht in die Baustelle! (Brief der Stadt, Sie) → Bitte stellen Sie Ihre Autos …", "answer": "Bitte stellen Sie Ihre Autos nicht auf der Baustelle ab." },
+        { "prompt": "Wenn es regnet, machen wir nichts. (Brief der Stadt, förmlich) → Bei Regen wird …", "answer": "Bei Regen wird nicht gearbeitet." },
+        { "prompt": "Gerda endlich repariert (Schlagzeile, als ganzer Satz) → Gerda wurde …", "answer": "Gerda wurde endlich repariert." },
+        { "prompt": "Im Frühjahr fangen wir mit dem Loch an. (Rede des Bürgermeisters, gewichtiger) → Im Frühjahr nehmen wir …", "answer": "Im Frühjahr nehmen wir das Loch in Angriff." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Onkel", "options": ["starb", "kam ums Leben"], "after": "nach langer Krankheit.", "answer": "starb" },
+        { "before": "Ich muss", "options": ["dir", "dich"], "after": "reinen Wein einschenken.", "answer": "dir" },
+        { "before": "Sie ist", "options": ["ihrem Vorgänger", "ihren Vorgänger"], "after": "nie auf den Schlips getreten.", "answer": "ihrem Vorgänger" },
+        { "before": "Die Stadt will das Problem nicht länger auf die lange", "options": ["Bank", "Bahn"], "after": "schieben.", "answer": "Bank" },
+        { "before": "Die Gemeinde hat ein Programm für Anwohner", "options": ["auf den Weg", "zur Sprache"], "after": "gebracht, das im Mai startet.", "answer": "auf den Weg" },
+        { "before": "Frau Huber hat das Loch in der Sitzung", "options": ["zur Sprache", "auf den Weg"], "after": "gebracht.", "answer": "zur Sprache" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Wendung oder in der Anrede. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sämtliche Anwohner hat den Brief erhalten.", "answer": "Sämtliche Anwohner haben den Brief erhalten." },
+        { "prompt": "Mit dem pauschalen Verbot gießt die Stadt das Kind mit dem Bade aus.", "answer": "Mit dem pauschalen Verbot schüttet die Stadt das Kind mit dem Bade aus." },
+        { "prompt": "Sehr geehrte Frau Huber, wir bitten dich um Verständnis für die Sperrung.", "answer": "Sehr geehrte Frau Huber, wir bitten Sie um Verständnis für die Sperrung." },
+        { "prompt": "Das Thema wurde in der Sitzung zu Sprache gebracht.", "answer": "Das Thema wurde in der Sitzung zur Sprache gebracht." },
+        { "prompt": "Mit dem Lob hat er die Kollegin einen Bärendienst erwiesen.", "answer": "Mit dem Lob hat er der Kollegin einen Bärendienst erwiesen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du erzählst einem Nachbarn, dass die Stadt im Herbst mit den Arbeiten beginnt. Benutze „in Angriff“.", "answer": "Die Stadt nimmt die Arbeiten im Herbst in Angriff." },
+        { "cue": "Bei einem Unfall sind zwei Menschen gestorben. Sag es gewichtiger.", "answer": "Bei dem Unfall sind zwei Menschen ums Leben gekommen." },
+        { "cue": "Ein Bekannter erzählt dir eine unglaubliche Geschichte, und du glaubst ihm kein Wort. Fang an: Du willst mir …", "answer": "Du willst mir einen Bären aufbinden!" },
+        { "cue": "Du sollst einem Freund endlich die Wahrheit sagen. Kündige es an. Fang an: Ich muss dir …", "answer": "Ich muss dir reinen Wein einschenken." },
+        { "cue": "Ein Amt hat ein Problem nie gelöst, sondern nur versteckt. Sag es mit einer Wendung, in der ein Teppich vorkommt.", "answer": "Das Amt hat das Problem immer wieder unter den Teppich gekehrt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sind gewichtige Wendungen in Briefen der Stadt ehrlich oder ein Versteck? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass gewichtige Wendungen in Briefen der Stadt oft ein Versteck sind. Als Beleg führe ich an, dass aus „Wir wissen es noch nicht“ gern „Terminverschiebungen sind nicht auszuschließen“ wird. Dagegen spricht allerdings, dass ein Amt genau sein muss und ein schlichtes Wort manchmal weniger genau ist als eine feste Wendung. Ich komme daher zu dem Schluss, dass gewichtige Wendungen erlaubt sind, solange man sie jedem Bürger in einem Satz erklären kann." }
+  ]
+}

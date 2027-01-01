@@ -1,0 +1,474 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      2
+    ],
+    "rule2": [
+      4,
+      5
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Ein Anruf bei der Versicherung",
+      "instruction": "Herr Brandt meldet einen Schaden. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Versicherung Nordlicht, guten Tag.",
+        "Guten Tag, hier spricht Brandt. Mein Wasserhahn ist in der Nacht kaputtgegangen, und jetzt steht der Keller unter Wasser.",
+        "Das tut mir leid. Haben Sie das Wasser schon abgestellt?",
+        "Ja, sofort. Ich habe auch Fotos gemacht.",
+        "Sehr gut. Dann stellen Sie bitte einen Antrag auf Erstattung. Das Formular steht im Internet zur Verfügung.",
+        "Und wann bekomme ich Bescheid?",
+        "Innerhalb von vier Wochen. Bei Fragen rufen Sie uns jederzeit an. Auf Wiedersehen, Herr Brandt."
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "write",
+      "cols": 1,
+      "title": "Vom Nebensatz zur Wortgruppe",
+      "instruction": "Schreib den Satz mit einer Wortgruppe statt des Nebensatzes. Das erste Wort steht schon da.",
+      "items": [
+        {
+          "prompt": "Wenn es schneit, fällt der Bus aus. → Bei …",
+          "answer": "Bei Schnee fällt der Bus aus."
+        },
+        {
+          "prompt": "Wenn es stark regnet, steht der Keller unter Wasser. → Bei …",
+          "answer": "Bei starkem Regen steht der Keller unter Wasser."
+        },
+        {
+          "prompt": "Wenn jemand krank ist, bleibt er zu Hause. → Bei …",
+          "answer": "Bei Krankheit bleibt er zu Hause."
+        },
+        {
+          "prompt": "Nachdem wir gegessen hatten, gingen wir nach Hause. → Nach …",
+          "answer": "Nach dem Essen gingen wir nach Hause."
+        },
+        {
+          "prompt": "Wenn man keinen Schlüssel hat, kommt man nicht hinein. → Ohne …",
+          "answer": "Ohne Schlüssel kommt man nicht hinein."
+        },
+        {
+          "prompt": "Indem man spart, wird man reicher. → Durch …",
+          "answer": "Durch Sparen wird man reicher."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "build",
+      "title": "Sätze bauen",
+      "instruction": "Ordne die Wörter zu einem Satz.",
+      "items": [
+        {
+          "tiles": [
+            "fällt",
+            "Spiel",
+            "Bei",
+            "das",
+            "starkem",
+            "aus",
+            "Regen",
+            "."
+          ],
+          "answer": "Bei starkem Regen fällt das Spiel aus."
+        },
+        {
+          "tiles": [
+            "Antrag",
+            "einen",
+            "Erstattung",
+            "auf",
+            "hat",
+            "Max",
+            "gestellt",
+            "."
+          ],
+          "answer": "Max hat einen Antrag auf Erstattung gestellt."
+        },
+        {
+          "tiles": [
+            "kommt",
+            "Antrag",
+            "nicht",
+            "Ohne",
+            "in",
+            "der",
+            "Unterschrift",
+            "Frage",
+            "."
+          ],
+          "answer": "Ohne Unterschrift kommt der Antrag nicht in Frage."
+        },
+        {
+          "tiles": [
+            "Sie",
+            "Schadens",
+            "Bescheid",
+            "müssen",
+            "sofort",
+            "Im",
+            "eines",
+            "Falle",
+            "geben",
+            "."
+          ],
+          "answer": "Im Falle eines Schadens müssen Sie sofort Bescheid geben."
+        },
+        {
+          "tiles": [
+            "der",
+            "Versicherung",
+            "die",
+            "trifft",
+            "eine",
+            "Nach",
+            "Entscheidung",
+            "Unterlagen",
+            "Prüfung",
+            "."
+          ],
+          "answer": "Nach Prüfung der Unterlagen trifft die Versicherung eine Entscheidung."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Ein Brief der Versicherung",
+      "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": [
+        "getroffen",
+        "kommt",
+        "nehmen",
+        "stellen",
+        "geben",
+        "ergreifen",
+        "spielt",
+        "ziehen"
+      ],
+      "text": "Sehr geehrte Frau Kern, nach Prüfung Ihres Antrags hat die Versicherung eine Entscheidung {1}. Eine Erstattung {2} leider nicht in Frage, weil der Wasserhahn offen stand. Wir {3} aber Rücksicht auf Ihre Lage und {4} Ihnen eine Hotline zur Verfügung. Bitte {5} Sie uns bis Freitag Bescheid, ob Sie einverstanden sind. Sonst müssen wir weitere Maßnahmen {6}. Die Höhe Ihrer Prämie {7} dabei keine Rolle, wir {8} aber eine Zahlung in Betracht. Mit freundlichen Grüßen, Ihre Versicherung",
+      "answers": [
+        "getroffen",
+        "kommt",
+        "nehmen",
+        "stellen",
+        "geben",
+        "ergreifen",
+        "spielt",
+        "ziehen"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Sag es anders",
+      "instruction": "Schreib den Satz neu, kürzer und förmlicher. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Wenn es stark regnet, bleibt der Keller feucht. → Bei …",
+          "answer": "Bei starkem Regen bleibt der Keller feucht."
+        },
+        {
+          "prompt": "Max fragt den Anwalt. → Max stellt dem Anwalt …",
+          "answer": "Max stellt dem Anwalt eine Frage."
+        },
+        {
+          "prompt": "Wenn man keinen Vertrag hat, ist man nicht versichert. → Ohne …",
+          "answer": "Ohne Vertrag ist man nicht versichert."
+        },
+        {
+          "prompt": "Unsere Hotline ist jederzeit erreichbar. → Unsere Hotline steht …",
+          "answer": "Unsere Hotline steht jederzeit zur Verfügung."
+        },
+        {
+          "prompt": "Falls es einen Schaden gibt, melden Sie ihn sofort. → Im Falle …",
+          "answer": "Im Falle eines Schadens melden Sie ihn sofort."
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Die Hälfte vom Schaden",
+      "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Olga",
+      "lines": [
+        {
+          "who": "Ben",
+          "de": "Die Versicherung hat geschrieben. Sie übernimmt nur die Hälfte vom Schaden."
+        },
+        {
+          "who": "Olga",
+          "de": "Was? Bei einem Wasserschaden zahlen die doch normalerweise alles."
+        },
+        {
+          "who": "Ben",
+          "de": "Ich habe den Hahn offen gelassen, als ich zum Training gegangen bin. Das nennen sie fahrlässig."
+        },
+        {
+          "who": "Olga",
+          "de": "Schade. Hast du Fotos vom Keller gemacht?"
+        },
+        {
+          "who": "Ben",
+          "de": "Ja, zwölf. Die Unterlagen sind lückenlos. Ich stelle einen Antrag auf Erstattung der zweiten Hälfte."
+        },
+        {
+          "who": "Olga",
+          "de": "Dann schreib ihnen bloß die Wahrheit. Und lass dir Zeit mit der Entscheidung."
+        }
+      ],
+      "items": [
+        {
+          "de": "Ben hat den Schaden selbst mit verursacht.",
+          "answer": true
+        },
+        {
+          "de": "Die Versicherung zahlt gar nichts.",
+          "answer": false
+        },
+        {
+          "de": "Ben ist mit der Entscheidung der Versicherung nicht zufrieden.",
+          "answer": true
+        },
+        {
+          "de": "Olga hat den Keller fotografiert.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "match",
+      "title": "Wörter, die zusammengehören",
+      "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": [
+        "zur Verfügung",
+        "in Kraft",
+        "Kritik",
+        "Abschied",
+        "Bescheid"
+      ],
+      "right": [
+        "üben",
+        "geben",
+        "treten",
+        "nehmen",
+        "stehen"
+      ],
+      "answers": [
+        4,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        {
+          "de": "Vertrag",
+          "cue": "Beide Seiten unterschreiben ihn und halten sich daran."
+        },
+        {
+          "de": "Schaden",
+          "cue": "Etwas ist kaputt oder nass geworden, und jemand muss dafür zahlen."
+        },
+        {
+          "de": "Antrag",
+          "cue": "Man füllt ihn aus, wenn man bei einem Amt etwas haben will."
+        },
+        {
+          "de": "Rechnung",
+          "cue": "Darauf steht, wie viel man für etwas zahlen muss."
+        },
+        {
+          "de": "Formular",
+          "cue": "Ein Blatt, das man mit seinen Daten ausfüllt."
+        },
+        {
+          "de": "Police",
+          "cue": "Darin steht, welche Schäden die Versicherung übernimmt."
+        },
+        {
+          "de": "Haftung",
+          "cue": "Wer einen Schaden verursacht, muss dafür zahlen: Das ist seine Pflicht."
+        },
+        {
+          "de": "Keller",
+          "cue": "Im Haus liegt er unter der Wohnung, oft kühl und dunkel."
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "cols": 1,
+      "title": "Formell oder locker?",
+      "instruction": "Schreib den Satz in der anderen Form: du oder Sie, Gespräch oder Brief. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Wenn Sie einen Schaden haben, melden Sie ihn bitte sofort. → Im Schadensfall …",
+          "answer": "Im Schadensfall melden Sie ihn bitte sofort."
+        },
+        {
+          "prompt": "Haben Sie die Police schon gefunden? → Hast du …",
+          "answer": "Hast du die Police schon gefunden?"
+        },
+        {
+          "prompt": "Ich will den Vertrag nicht mehr. → Hiermit kündige ich …",
+          "answer": "Hiermit kündige ich den Vertrag."
+        },
+        {
+          "prompt": "Schick mir bitte den Antrag bis Freitag. → Schicken Sie …",
+          "answer": "Schicken Sie mir bitte den Antrag bis Freitag."
+        },
+        {
+          "prompt": "Wir bitten Sie, uns bis Freitag Bescheid zu geben. → Gib uns …",
+          "answer": "Gib uns bis Freitag Bescheid."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "circle",
+      "title": "Welches Wort passt?",
+      "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        {
+          "before": "Der Schaden blieb",
+          "options": [
+            "durch",
+            "bei"
+          ],
+          "after": "schnelles Handeln klein.",
+          "answer": "durch"
+        },
+        {
+          "before": "",
+          "options": [
+            "Bei",
+            "Im Falle"
+          ],
+          "after": "eines Wasserschadens rufen Sie die Hotline an.",
+          "answer": "Im Falle"
+        },
+        {
+          "before": "Die Versicherung hat meinen Antrag geprüft und eine Entscheidung",
+          "options": [
+            "getroffen",
+            "gemacht"
+          ],
+          "after": ".",
+          "answer": "getroffen"
+        },
+        {
+          "before": "",
+          "options": [
+            "Ohne",
+            "Durch"
+          ],
+          "after": "Versicherung müsste Max den Schaden selbst bezahlen.",
+          "answer": "Ohne"
+        },
+        {
+          "before": "Wer den Hahn aus Versehen offen lässt, handelt",
+          "options": [
+            "fahrlässig",
+            "vorsätzlich"
+          ],
+          "after": ".",
+          "answer": "fahrlässig"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "cols": 1,
+      "title": "Finde den Fehler",
+      "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        {
+          "prompt": "Max nimmt Rücksicht für seine Nachbarn.",
+          "answer": "Max nimmt Rücksicht auf seine Nachbarn."
+        },
+        {
+          "prompt": "Ich stehe Ihnen gern zu Verfügung.",
+          "answer": "Ich stehe Ihnen gern zur Verfügung."
+        },
+        {
+          "prompt": "Im Falle einem Schaden melden Sie ihn bitte sofort.",
+          "answer": "Im Falle eines Schadens melden Sie ihn bitte sofort."
+        },
+        {
+          "prompt": "Nach dem Prüfung des Antrags kam die Antwort.",
+          "answer": "Nach der Prüfung des Antrags kam die Antwort."
+        },
+        {
+          "prompt": "Bitte stellen Sie uns bis Freitag Bescheid.",
+          "answer": "Bitte geben Sie uns bis Freitag Bescheid."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        {
+          "cue": "In deiner Küche ist der Wasserhahn kaputtgegangen. Melde den Schaden so, wie man es in einem Brief tut.",
+          "answer": "Ich möchte einen Schaden melden: In meiner Küche ist der Wasserhahn kaputtgegangen."
+        },
+        {
+          "cue": "Erzähl, was in deinem Ort bei schlechtem Wetter ausfällt. Fang an: Bei …",
+          "answer": "Bei starkem Regen fällt bei uns der Markt aus."
+        },
+        {
+          "cue": "Du willst wissen, wer für einen Schaden zahlen muss. Frag höflich.",
+          "answer": "Wer haftet für den Schaden?"
+        },
+        {
+          "cue": "Du kannst über den Vertrag noch nicht entscheiden. Sag das mit einem Nomen und einem Verb.",
+          "answer": "Ich kann noch keine Entscheidung über den Vertrag treffen."
+        },
+        {
+          "cue": "Du hast zu viel bezahlt und willst das Geld zurück. Sag es wie in einem Brief: Was tust du bei der Versicherung?",
+          "answer": "Ich stelle einen Antrag auf Erstattung."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Deine Meinung",
+      "instruction": "Braucht jeder Mensch eine Versicherung, oder verliert man nur Geld? Schreib vier Sätze.",
+      "items": [
+        {
+          "before": "Ich finde, dass"
+        },
+        {
+          "before": "Einerseits"
+        },
+        {
+          "before": "Ein Beispiel:"
+        },
+        {
+          "before": "Deshalb"
+        }
+      ],
+      "model": "Ich finde, dass man sich gegen große Schäden absichern sollte. Einerseits kostet die Prämie jeden Monat Geld. Ein Beispiel: Max hätte ohne Versicherung den Schaden in der Wohnung darunter selbst bezahlen müssen, und das wären Tausende Euro gewesen. Deshalb würde ich immer eine Versicherung gegen Schäden abschließen."
+    }
+  ]
+}

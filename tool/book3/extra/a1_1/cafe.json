@@ -1,0 +1,100 @@
+{
+  "place": { "rule1": [3, 4], "rule2": [0, 1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Kakao und Brötchen", "instruction": "A guest and a waitress in a café. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Ist hier noch frei?", "Ja, bitte. Was möchten Sie?", "Einen Kakao und ein Brötchen mit Honig, bitte.", "Gern. Sonst noch etwas?", "Nein, danke. Zahlen, bitte!", "Das macht fünf Euro dreißig.", "Sechs, bitte. Stimmt so."] },
+    { "at": "rule2", "kind": "grid", "title": "Drei Verben", "instruction": "Fill in the table. Remember: wir and sie (they) always share one form.",
+      "head": ["", "sein", "haben", "möchte"],
+      "rows": [
+        ["ich", "bin", { "a": "habe" }, "möchte"],
+        ["du", { "a": "bist" }, "hast", { "a": "möchtest" }],
+        ["er · sie", "ist", { "a": "hat" }, { "a": "möchte" }],
+        ["wir", { "a": "sind" }, "haben", { "a": "möchten" }],
+        ["ihr", "seid", { "a": "habt" }, "möchtet"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Tee", "nehme", "Ich", "einen", "."], "answer": "Ich nehme einen Tee." },
+        { "tiles": ["Sie", "möchten", "Was", "trinken", "?"], "answer": "Was möchten Sie trinken?" },
+        { "tiles": ["sofort", "Kaffee", "kommt", "Der", "."], "answer": "Der Kaffee kommt sofort." },
+        { "tiles": ["einen", "Haben", "Sie", "Tisch", "noch", "?"], "answer": "Haben Sie noch einen Tisch?" },
+        { "tiles": ["zahlen", "Wir", "getrennt", "möchten", "."], "answer": "Wir möchten getrennt zahlen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Tag im Café", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Hunger", "bestelle", "besetzt", "schmeckt", "Rechnung", "getrennt"],
+      "text": "Ich bin mit Jonas im Café. Ich habe {1} und {2} ein Stück Käsetorte. Der Tisch am Fenster ist {3}, aber hinten ist noch frei. Die Torte {4} sehr gut! Dann sage ich: „Die {5}, bitte!“ Der Kellner fragt: „Zusammen oder {6}?“",
+      "answers": ["Hunger", "bestelle", "besetzt", "schmeckt", "Rechnung", "getrennt"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["die Limonade", "das Wasser", "der Saft", "das Croissant"], "answer": "das Croissant" },
+        { "words": ["heiß", "stark", "besetzt", "bestellen"], "answer": "bestellen" },
+        { "words": ["habe", "hast", "hat", "seid"], "answer": "seid" },
+        { "words": ["die Tasse", "das Glas", "die Flasche", "die Kellnerin"], "answer": "die Kellnerin" },
+        { "words": ["vorne", "hinten", "links", "später"], "answer": "später" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Bist du im Café?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Bist du im Café?" },
+        { "who": "Lena", "de": "Ja, ich sitze am Fenster. Ich habe Hunger." },
+        { "who": "Max", "de": "Was möchtest du?" },
+        { "who": "Lena", "de": "Eine Käsetorte und einen Tee. Die Torten sind vorne." },
+        { "who": "Max", "de": "Ich komme um drei. Ich möchte auch Käsetorte." },
+        { "who": "Lena", "de": "Schön! Bis dann!" }
+      ],
+      "items": [
+        { "de": "Lena sitzt am Fenster.", "answer": true },
+        { "de": "Max ist schon im Café.", "answer": false },
+        { "de": "Lena möchte einen Kaffee.", "answer": false },
+        { "de": "Max kommt um drei.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Im Café Riquet", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Tasse", "image": "cpd_tasse" }, { "de": "Flasche", "image": "flasche" }, { "de": "Torte", "image": "torte" },
+        { "de": "Zucker", "image": "zucker" }, { "de": "Milch", "image": "cpd_milch" }, { "de": "Suppe", "image": "cpd_suppe" },
+        { "de": "Salat", "image": "salat" }, { "de": "Kellner", "image": "kellner" }, { "de": "Brötchen", "image": "broetchen" },
+        { "de": "Honig", "image": "honig" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Café Sonnenschein", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Café Sonnenschein: Um acht öffnet das Café. Ein Kaffee kostet zwei Euro, ein Stück Kuchen drei Euro fünfzig. Am Abend ist das Café geschlossen. Zahlen? Nur an der Kasse!",
+      "fields": [
+        { "label": "Das Café öffnet um", "answer": "8 Uhr (acht)" },
+        { "label": "Ein Kaffee kostet", "answer": "2 € (zwei Euro)" },
+        { "label": "Ein Stück Kuchen kostet", "answer": "3,50 €" },
+        { "label": "Am Abend ist das Café", "answer": "geschlossen" },
+        { "label": "Man zahlt", "answer": "an der Kasse" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "A tea with lemon, please.", "answer": "Einen Tee mit Zitrone, bitte." },
+        { "prompt": "I am hungry and thirsty.", "answer": "Ich habe Hunger und Durst." },
+        { "prompt": "Is it still free here? (a seat)", "answer": "Ist hier noch frei?" },
+        { "prompt": "We would like to pay together.", "answer": "Wir möchten zusammen zahlen." },
+        { "prompt": "What does the coffee cost?", "answer": "Was kostet der Kaffee?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: an article or the form of a verb. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich nehme ein Tee mit Zitrone.", "answer": "Ich nehme einen Tee mit Zitrone." },
+        { "prompt": "Maya ist Hunger.", "answer": "Maya hat Hunger." },
+        { "prompt": "Wir möchte einen Kakao.", "answer": "Wir möchten einen Kakao." },
+        { "prompt": "Hat du Durst?", "answer": "Hast du Durst?" },
+        { "prompt": "Die Kellnerin bist nett.", "answer": "Die Kellnerin ist nett." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you would like a hot chocolate.", "answer": "Ich möchte einen Kakao." },
+        { "cue": "Ask if this seat is still free.", "answer": "Ist hier noch frei?" },
+        { "cue": "Tell the waiter that you are thirsty.", "answer": "Ich habe Durst." },
+        { "cue": "Ask for the bill.", "answer": "Die Rechnung, bitte." },
+        { "cue": "The bill is seven euros. Give the waiter eight and tell him to keep the change.", "answer": "Acht, bitte. Stimmt so." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Was möchtest du im Café? Hast du Hunger oder Durst?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich habe" },
+        { "before": "Ich möchte" },
+        { "before": "Dann sage ich:" }
+      ],
+      "model": "Ich habe Hunger und Durst. Ich möchte einen Tee mit Milch und ein Stück Torte. Dann sage ich: Zahlen, bitte!" }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wo ist mein Schlüssel?", "instruction": "Two friends are in a hallway. Number the lines from 1 to 7.",
+      "lines": ["Hallo Tim! Ist das dein Fahrrad?", "Nein, das ist das Fahrrad von Anna. Mein Fahrrad ist im Flur.", "Und wo ist dein Schlüssel?", "Ich suche ihn. Siehst du ihn?", "Ja! Er liegt auf deinem Laptop.", "Danke! Du kennst mich gut.", "Tschüss!"] },
+    { "at": "rule2", "kind": "grid", "title": "Wer? Wen?", "instruction": "Fill in the table. Write the word for the person it happens to.",
+      "head": ["who does it", "whom", "who does it", "whom"],
+      "rows": [
+        ["ich", "mich", "wir", { "a": "uns" }],
+        ["du", { "a": "dich" }, "ihr", { "a": "euch" }],
+        ["er", { "a": "ihn" }, "sie (they)", { "a": "sie" }],
+        ["sie (she) · es", { "a": "sie · es" }, "Sie (formal)", { "a": "Sie" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Schlüssel", "Ich", "meinen", "suche", "."], "answer": "Ich suche meinen Schlüssel." },
+        { "tiles": ["Brille", "das", "Ist", "deine", "?"], "answer": "Ist das deine Brille?" },
+        { "tiles": ["kennt", "Jonas", "nicht", "dich", "."], "answer": "Jonas kennt dich nicht." },
+        { "tiles": ["unsere", "teilen", "Wir", "Küche", "."], "answer": "Wir teilen unsere Küche." },
+        { "tiles": ["im", "ihn", "sieht", "Paula", "Flur", "."], "answer": "Paula sieht ihn im Flur." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Kim schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["mein", "unsere", "ihn", "dich", "uns", "ihr"],
+      "text": "Ich bin Kim und wohne in Freiburg. Hier wohne nur ich: Das ist {1} Zimmer. Hier wohnen wir alle: Die Küche ist {2} Küche. Jonas sucht seinen Schlüssel. Ich sehe {3} im Flur. Maya, ich kenne {4} gut. Wir sind zu Hause: Besuchst du {5} morgen? Paula hat ein Bild: Das ist {6} Bild.",
+      "answers": ["mein", "unsere", "ihn", "dich", "uns", "ihr"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["das Bett", "der Schrank", "die Kommode", "der Käse"], "answer": "der Käse" },
+        { "words": ["das Bad", "die Küche", "der Flur", "der Rucksack"], "answer": "der Rucksack" },
+        { "words": ["mein", "dein", "unser", "ihn"], "answer": "ihn" },
+        { "words": ["mich", "dich", "uns", "mein"], "answer": "mein" },
+        { "words": ["putzen", "aufräumen", "teilen", "sauber"], "answer": "sauber" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wo ist mein Handy?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Kim",
+      "lines": [
+        { "who": "Jonas", "de": "Hallo Kim! Wo ist mein Handy? Ich suche es überall." },
+        { "who": "Kim", "de": "Ich sehe es nicht. Ist es in deinem Zimmer?" },
+        { "who": "Jonas", "de": "Nein. Meine Jacke ist da, aber das Handy nicht." },
+        { "who": "Kim", "de": "Und im Bad? Da liegt dein Buch." },
+        { "who": "Jonas", "de": "Ja, das Buch ist im Bad. Aber das Handy? Weg!" },
+        { "who": "Kim", "de": "Jonas, das Handy ist im Kühlschrank!" }
+      ],
+      "items": [
+        { "de": "Jonas sucht sein Handy.", "answer": true },
+        { "de": "Das Handy ist im Bad.", "answer": false },
+        { "de": "Das Buch ist im Bad.", "answer": true },
+        { "de": "Jonas sucht seinen Schlüssel.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Ein Zimmer aus den Siebzigern", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Landkarte", "image": "landkarte" }, { "de": "Vorhang", "image": "vorhang" }, { "de": "Fernseher", "image": "fernseher" },
+        { "de": "Kommode", "image": "kommode" }, { "de": "Teppich", "image": "teppich" }, { "de": "Schrank", "image": "schrank" },
+        { "de": "Pflanze", "image": "pflanze" }, { "de": "Rucksack", "image": "rucksack" }, { "de": "Brille", "image": "brille" },
+        { "de": "Koffer", "image": "koffer" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die WG-Anzeige", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Zu vermieten: Zimmer. Die WG ist in Freiburg. Im Zimmer: ein Bett, ein Regal und ein Fenster. Die Küche und das Bad sind gemeinsam. Jeder putzt eine Woche lang. Wir sind Kim, Jonas und Paula.",
+      "fields": [
+        { "label": "Die Stadt", "answer": "Freiburg" },
+        { "label": "Im Zimmer ist", "answer": "Bett, Regal, Fenster" },
+        { "label": "Gemeinsam sind", "answer": "Küche und Bad" },
+        { "label": "In der WG wohnen", "answer": "Kim, Jonas und Paula" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "That is my jacket.", "answer": "Das ist meine Jacke." },
+        { "prompt": "Jonas is looking for his key.", "answer": "Jonas sucht seinen Schlüssel." },
+        { "prompt": "Mrs Weber, is that your bag?", "answer": "Frau Weber, ist das Ihre Tasche?" },
+        { "prompt": "Do you know me? (du)", "answer": "Kennst du mich?" },
+        { "prompt": "We share our kitchen.", "answer": "Wir teilen unsere Küche." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with an owner word or with mich, dich, ihn, uns. Write the line correctly.",
+      "items": [
+        { "prompt": "Das ist mein Jacke.", "answer": "Das ist meine Jacke." },
+        { "prompt": "Jonas sucht sein Schlüssel.", "answer": "Jonas sucht seinen Schlüssel." },
+        { "prompt": "Ich kenne du gut.", "answer": "Ich kenne dich gut." },
+        { "prompt": "Paula liebt ihr Katze.", "answer": "Paula liebt ihre Katze." },
+        { "prompt": "Besuchst du wir morgen?", "answer": "Besuchst du uns morgen?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a friend: is that your bag?", "answer": "Ist das deine Tasche?" },
+        { "cue": "Say that this is your room.", "answer": "Das ist mein Zimmer." },
+        { "cue": "Ask Mrs Weber politely if that is her key.", "answer": "Frau Weber, ist das Ihr Schlüssel?" },
+        { "cue": "Say that you see him in the hallway.", "answer": "Ich sehe ihn im Flur." },
+        { "cue": "Say that this is the kitchen of all of you who live here (say: our).", "answer": "Das ist unsere Küche." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Kim", "instruction": "Kim asks: „Was ist in deinem Zimmer? Und wen besuchst du gern?“ Answer her in three sentences.",
+      "items": [
+        { "before": "In meinem Zimmer ist" },
+        { "before": "Das ist mein" },
+        { "before": "Ich besuche gern" }
+      ],
+      "model": "In meinem Zimmer ist ein Bett und ein Tisch. Das ist mein Laptop. Ich besuche gern meine Oma." }
+  ]
+}

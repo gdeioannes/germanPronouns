@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [1, 4], "rule2": [2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Zwei Tassen", "instruction": "Eine kurze Szene in einer Küche. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Um sieben stellte Hanna zwei Tassen auf den Küchentisch, obwohl ihr Vater längst nicht mehr kam.",
+        "Sie goss den Kaffee ein und wartete, bis er aufhörte zu dampfen.",
+        "Dann trank sie aus der einen Tasse einen Schluck und stellte sie wieder hin.",
+        "Die andere blieb voll. Draußen fuhr ein Lieferwagen vorbei, und Hanna zuckte zusammen.",
+        "Sie trug die volle Tasse zum Spülbecken und goss den Kaffee aus.",
+        "Sie spülte die Tasse ab, obwohl sie nicht schmutzig war, und trocknete sie lange.",
+        "Um acht stand nur noch eine Tasse auf dem Tisch. Hanna sah aus dem Fenster."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Merkmale als Nomen", "instruction": "Schreib das Nomen mit Artikel. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Wort", "Nomen", "Wort", "Nomen"],
+      "rows": [
+        ["beiläufig", "die Beiläufigkeit", "wortkarg", "die Wortkargheit"],
+        ["sachlich", { "a": "die Sachlichkeit" }, "vieldeutig", { "a": "die Vieldeutigkeit" }],
+        ["karg", { "a": "die Kargheit" }, "schweigsam", { "a": "die Schweigsamkeit" }],
+        ["einsilbig", { "a": "die Einsilbigkeit" }, "weitschweifig", { "a": "die Weitschweifigkeit" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem sie den Brief gelesen hatte, stellte sie die Tasse auf die Fensterbank. → Nach der Lektüre …", "answer": "Nach der Lektüre des Briefes stellte sie die Tasse auf die Fensterbank." },
+        { "prompt": "Beim Abspülen der Tasse sah sie aus dem Fenster. → Während sie …", "answer": "Während sie die Tasse abspülte, sah sie aus dem Fenster." },
+        { "prompt": "Weil der Henkel zweimal geklebt worden war, hielt die Tasse nicht mehr viel aus. → Wegen des zweimal …", "answer": "Wegen des zweimal geklebten Henkels hielt die Tasse nicht mehr viel aus." },
+        { "prompt": "Man hat die Handlung stark verknappt, und das erzeugt die Spannung. → Die Verknappung …", "answer": "Die Verknappung der Handlung erzeugt die Spannung." },
+        { "prompt": "Dass der Schluss offen bleibt, macht die Geschichte vieldeutig. → Der offene Schluss …", "answer": "Der offene Schluss macht die Geschichte vieldeutig." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Geschichte lesen", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["obwohl", "statt", "sodass", "karg", "verstummt", "umklammert", "trotz", "vieldeutig"],
+      "text": "Die Frau spült die blaue Tasse ab, {1} sie längst sauber ist. Der Erzähler beschreibt nur ihre Hände, {2} von ihrer Trauer zu sprechen. Er erklärt nichts, {3} der Leser selbst deuten muss. Die Sprache ist {4}: Sie kommt ohne Schmuck und fast ohne Adjektive aus. Als der Brief auf den Tisch kommt, {5} das Gespräch, und Frau Huber {6} die Tasse, als wäre sie ein Schatz. Der Text hallt {7} seiner Kürze lange nach, denn der letzte Satz bleibt {8}, und jeder liest ihn anders.",
+      "answers": ["obwohl", "statt", "sodass", "karg", "verstummt", "umklammert", "trotz", "vieldeutig"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz in der Form, in der eine Kurzgeschichte ihn erzählt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Tasse war sauber. Sie spülte sie trotzdem ab. → Sie spülte die Tasse ab, obwohl …", "answer": "Sie spülte die Tasse ab, obwohl sie sauber war." },
+        { "prompt": "Er nahm die Tasse. Dann stellte er sie wieder hin. → Er nahm die Tasse und …", "answer": "Er nahm die Tasse und stellte sie wieder hin." },
+        { "prompt": "Sie sagte: „Das stimmt alles nicht.“ (indirekte Rede, Konjunktiv I) → Sie sagte, das …", "answer": "Sie sagte, das stimme alles nicht." },
+        { "prompt": "Jemand hatte den Henkel einmal geklebt. → Der Henkel war einmal …", "answer": "Der Henkel war einmal geklebt worden." },
+        { "prompt": "Die Sprache ist karg, und das macht die Geschichte so bedrückend. → Die Kargheit …", "answer": "Die Kargheit der Sprache macht die Geschichte so bedrückend." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Frau Hubers Urteil", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Frau Huber hat meine Geschichte gelesen. Ihr erster Satz: „Das stimmt alles nicht.“" },
+        { "who": "Lena", "de": "Oje. Was genau stimmt nicht?" },
+        { "who": "Maya", "de": "Der Henkel war zweimal geklebt, nicht einmal. Und die Katze war es nicht, sondern Frau Huber selbst." },
+        { "who": "Lena", "de": "Und der Schluss?" },
+        { "who": "Maya", "de": "Den lässt sie so: „Der Schluss ist gut.“ Und dann hat sie mir eine zweite Tasse hingestellt, eine weiße." },
+        { "who": "Lena", "de": "Klingt, als hätte sie dir verziehen, dass du alles falsch erzählt hast." }
+      ],
+      "items": [
+        { "de": "Frau Huber kritisiert Einzelheiten, aber nicht den Schluss.", "answer": true },
+        { "de": "Nach Frau Huber war der Henkel nur einmal geklebt.", "answer": false },
+        { "de": "Die Katze hat den Henkel beschädigt.", "answer": false },
+        { "de": "Die zweite Tasse, die Frau Huber hinstellt, ist weiß.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Der Erzähler hält sich zurück.", "Der Satz hallt lange nach.", "Was nicht dasteht, sagt am meisten.", "Die Geschichte endet mitten im Satz.", "Sie winkte nur ab."],
+      "right": ["Man denkt noch lange daran.", "Sie wollte darüber nicht weitersprechen.", "Er nennt kein Gefühl und erklärt nichts.", "Der Schluss wird nicht ausgeschrieben.", "Das Fehlende bedeutet mehr als das Geschriebene."],
+      "answers": [2, 0, 4, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Erzähler", "cue": "Die Stimme, die uns eine Geschichte vorträgt und nicht der Autor sein muss." },
+        { "de": "Handlung", "cue": "Das, was in einer Geschichte der Reihe nach passiert." },
+        { "de": "Motiv", "cue": "Ein Bild oder Gegenstand, der in einem Text immer wiederkehrt." },
+        { "de": "Schublade", "cue": "Darin verschwindet im Küchenschrank, was man später suchen muss." },
+        { "de": "Leerstelle", "cue": "Hier schweigt der Text, und der Leser muss selbst denken." },
+        { "de": "Untertasse", "cue": "Kleiner flacher Teller, auf dem das Trinkgefäß mit dem Henkel steht." },
+        { "de": "Löffel", "cue": "Damit rührt man den Zucker in den Kaffee." },
+        { "de": "Brief", "cue": "Er steckt im Umschlag, und jemand hat ihn von Hand geschrieben." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte senden Sie die Karte an Frau Huber weiter. (Notiz an die Schwester, du) → Schick die Karte …", "answer": "Schick die Karte bitte an Frau Huber weiter." },
+        { "prompt": "Die Karte hab ich beim Aufräumen in der Schublade gefunden. (Eintrag in einem Museumskatalog, Schriftsprache, Passiv) → Die Karte wurde …", "answer": "Die Karte wurde beim Aufräumen in der Schublade gefunden." },
+        { "prompt": "Wir bitten Sie, die Karte vorsichtig auf den Tisch zu legen. (Zettel an den Bruder, du) → Leg die Karte …", "answer": "Leg die Karte bitte vorsichtig auf den Tisch." },
+        { "prompt": "Ich würde mich freuen, wenn Sie mir schreiben, wo Sie die Karte gefunden haben. (Nachricht an die Schwester, du) → Schreib mir bitte, …", "answer": "Schreib mir bitte, wo du die Karte gefunden hast." },
+        { "prompt": "Postkarte nach achtzig Jahren gefunden (Schlagzeile, als ganzer Satz mit „man“ im Perfekt) → Man hat …", "answer": "Man hat eine Postkarte nach achtzig Jahren gefunden." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Über den Inhalt des Briefes", "options": ["schwieg", "verstummte"], "after": "sich Frau Huber aus.", "answer": "schwieg" },
+        { "before": "Noch Stunden nach dem Lesen blieb ein", "options": ["Nachhall", "Unterton"], "after": "im Kopf.", "answer": "Nachhall" },
+        { "before": "Auf die Frage nach dem Brief", "options": ["winkte", "zuckte"], "after": "sie nur ab.", "answer": "winkte" },
+        { "before": "Er sagte nur einen", "options": ["lakonischen", "schweigsamen"], "after": "Satz und ging.", "answer": "lakonischen" },
+        { "before": "Er erzählte vom Unfall mit einer", "options": ["Beiläufigkeit", "Wortkargheit"], "after": ", als spräche er übers Wetter.", "answer": "Beiläufigkeit" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sie spülte die Tasse ab, obwohl sie war nicht schmutzig.", "answer": "Sie spülte die Tasse ab, obwohl sie nicht schmutzig war." },
+        { "prompt": "Es bleibt offen, was danach geschahen.", "answer": "Es bleibt offen, was danach geschah." },
+        { "prompt": "Die Geschichte schließt mit einen offenen Schluss.", "answer": "Die Geschichte schließt mit einem offenen Schluss." },
+        { "prompt": "Dann stellte sie die Tasse auf der Fensterbank.", "answer": "Dann stellte sie die Tasse auf die Fensterbank." },
+        { "prompt": "Der Henkel war einmal geklebt geworden.", "answer": "Der Henkel war einmal geklebt worden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Sag in einem Satz, was Frau Huber mit der blauen Tasse tut, ohne ein Gefühl zu nennen.", "answer": "Sie spülte die Tasse ab, obwohl sie nicht schmutzig war, und stellte sie auf die Fensterbank." },
+        { "cue": "Erkläre einer Freundin, was eine Leerstelle ist.", "answer": "Eine Leerstelle ist eine Lücke im Text, die der Leser selbst füllen muss." },
+        { "cue": "Eine Geschichte endet mitten im Satz. Sag, was das bewirkt.", "answer": "Der Schluss bleibt offen, und der Satz hallt lange nach." },
+        { "cue": "Jemand sagt, die Sprache der Geschichte sei zu einfach. Widersprich mit einem Wort aus dem Kapitel.", "answer": "Sie ist nicht einfach, sondern karg, und gerade deshalb wirkt sie." },
+        { "cue": "Ein Nachbar fragt, ob du traurig bist. Antworte nur mit einem Gegenstand oder einer Geste.", "answer": "Ich habe heute dreimal denselben Tisch abgewischt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Kurzgeschichte ihren Leser mit einem offenen Schluss allein lassen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Kurzgeschichte ihren Leser mit einem offenen Schluss allein lassen darf. Als Beleg führe ich an, dass ein Satz, der mitten im Satz endet, oft länger nachhallt als jede Erklärung. Dagegen spricht allerdings, dass mancher Leser eine Leerstelle als Mangel empfindet und sich vom Text im Stich gelassen fühlt. Ich komme daher zu dem Schluss, dass ein offener Schluss nur dann fair ist, wenn die Geschichte vorher genug Hinweise gegeben hat, mit denen der Leser ihn selbst deuten kann." }
+  ]
+}

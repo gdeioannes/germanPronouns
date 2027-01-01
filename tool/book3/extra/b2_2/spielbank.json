@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Eingang", "instruction": "Ein Gast kommt zum ersten Mal in die Spielbank. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend. Ihren Ausweis, bitte.",
+        "Bitte schön. Muss ich den Eintritt gleich bezahlen?",
+        "Ja, fünf Euro. Und der Herr trägt bitte eine Krawatte.",
+        "Die habe ich leider vergessen. Wenn ich das gewusst hätte, hätte ich eine mitgenommen.",
+        "Kein Problem, wir leihen Ihnen eine. Viel Glück heute Abend!",
+        "Danke. Hoffentlich habe ich Glück, sonst bin ich morgen pleite.",
+        "Das sagen alle. Einen schönen Abend noch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Von früher zu „nicht real“", "instruction": "Ergänze die fehlenden Formen. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Präteritum", "Konjunktiv II"],
+      "rows": [
+        ["sein", "war", "wäre"],
+        ["haben", "hatte", { "a": "hätte" }],
+        ["geben", "gab", { "a": "gäbe" }],
+        ["müssen", "musste", { "a": "müsste" }],
+        ["können", { "a": "konnte" }, "könnte"],
+        ["kommen", "kam", { "a": "käme" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["eine", ",", "Millionen", "Wenn", "hätte", "Yacht", "er", "kaufen", "würde", "er", "."], "answer": "Wenn er Millionen hätte, würde er eine Yacht kaufen." },
+        { "tiles": ["nicht", "ich", ",", "wäre", "gesetzt", "Hätte", "pleite", "ich", "nicht", "."], "answer": "Hätte ich nicht gesetzt, wäre ich nicht pleite." },
+        { "tiles": ["er", "tut", "ob", "wäre", ",", "Er", "vermögend", "als", "so", "."], "answer": "Er tut so, als ob er vermögend wäre." },
+        { "tiles": ["verloren", "sieht", ",", "Sie", "hätte", "nichts", "als", "sie", "aus", "."], "answer": "Sie sieht aus, als hätte sie nichts verloren." },
+        { "tiles": ["anders", "alles", "gewonnen", ",", "Hätten", "wäre", "wir", "."], "answer": "Hätten wir gewonnen, wäre alles anders." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Herr Brandt am Tisch", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["als ob", "wüsste", "Hätte", "hätte", "wäre", "könnte", "käme", "gäbe"],
+      "text": "Herr Brandt sitzt seit zwei Stunden am Tisch in der Spielbank. Er redet laut, {1} er der Chef des Hauses wäre. Wenn er wirklich {2}, welche Zahl kommt, wäre er längst vermögend. {3} er früher aufgehört, {4} er jetzt noch genug Geld. Wenn er ehrlich {5}, würde er sagen: Ich habe zu viel gesetzt. Er {6} sich viel Geld sparen, wenn er einfach zu Hause bleiben würde. Und wenn er nur einmal pünktlich zum Abendessen {7}, wäre seine Frau froh. Wenn es ein System {8}, das immer gewinnt, wäre die Spielbank längst pleite.",
+      "answers": ["als ob", "wüsste", "Hätte", "hätte", "wäre", "könnte", "käme", "gäbe"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Wenn ich Zeit hätte, käme ich mit. → Hätte ich …", "answer": "Hätte ich Zeit, käme ich mit." },
+        { "prompt": "Er gibt Geld aus, als ob er vermögend wäre. → Er gibt Geld aus, als wäre …", "answer": "Er gibt Geld aus, als wäre er vermögend." },
+        { "prompt": "Ich habe verloren, weil ich zu viel gesetzt habe. → Hätte ich nicht zu viel gesetzt, …", "answer": "Hätte ich nicht zu viel gesetzt, hätte ich nicht verloren." },
+        { "prompt": "Wenn ich du wäre, würde ich aufhören. → An deiner Stelle …", "answer": "An deiner Stelle würde ich aufhören." },
+        { "prompt": "Hätte ich mehr gespart, wäre ich nicht pleite. → Wenn ich mehr …", "answer": "Wenn ich mehr gespart hätte, wäre ich nicht pleite." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Abend in Wiesbaden", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Und? Wie war dein Abend in Wiesbaden?" },
+        { "who": "Max", "de": "Teuer. Hätte ich auf Rot gesetzt, hätte ich gewonnen. Ich habe auf Schwarz gesetzt." },
+        { "who": "Lena", "de": "Wie viel hast du verloren?" },
+        { "who": "Max", "de": "Hundert Euro. Ich tue aber so, als wäre das nichts." },
+        { "who": "Lena", "de": "An deiner Stelle würde ich nächste Woche zu Hause bleiben." },
+        { "who": "Max", "de": "Keine Sorge. Mein Konto ist leer, ich könnte gar nicht mehr setzen." }
+      ],
+      "items": [
+        { "de": "Max hat auf die falsche Farbe gesetzt.", "answer": true },
+        { "de": "Max hat auf Rot gesetzt und gewonnen.", "answer": false },
+        { "de": "Lena rät Max, nächste Woche nicht in die Spielbank zu gehen.", "answer": true },
+        { "de": "Max könnte nächste Woche noch viel Geld setzen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["sich eine Yacht", "Geld vom Konto", "allen ein Getränk", "alles auf Rot", "das ganze Vermögen"],
+      "right": ["verspielen", "leisten", "abheben", "setzen", "spendieren"],
+      "answers": [1, 2, 4, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Jackpot", "cue": "Die größte Summe, die man in einer Woche im Lotto gewinnen kann." },
+        { "de": "Verlust", "cue": "Das Gegenteil von Gewinn." },
+        { "de": "Einsatz", "cue": "So viel Geld legt man vor dem Spiel auf den Tisch." },
+        { "de": "Wette", "cue": "Zwei Menschen vereinbaren: Wer recht hat, bekommt etwas." },
+        { "de": "Zufall", "cue": "Niemand hat es geplant, es passiert einfach." },
+        { "de": "Vermögen", "cue": "Das Geld, die Häuser und alles andere, was einer reichen Familie gehört." },
+        { "de": "Konto", "cue": "Dort bei der Bank liegt dein Geld." },
+        { "de": "Krawatte", "cue": "Zum Anzug trägt ein Mann sie um den Hals." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: aus Sie wird du, aus du wird Sie. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Geben Sie Ihr Geburtsjahr ein. → Gib …", "answer": "Gib dein Geburtsjahr ein." },
+        { "prompt": "Zeigen Sie bitte Ihren Ausweis. → Zeig …", "answer": "Zeig bitte deinen Ausweis." },
+        { "prompt": "Wenn du den Eintritt bezahlt hast, darfst du hinein. → Wenn Sie …", "answer": "Wenn Sie den Eintritt bezahlt haben, dürfen Sie hinein." },
+        { "prompt": "Hätten Sie Ihren Ausweis vergessen, müssten Sie nach Hause gehen. → Hättest du …", "answer": "Hättest du deinen Ausweis vergessen, müsstest du nach Hause gehen." },
+        { "prompt": "Sie tun so, als ob Sie der Chef wären. → Du tust so, als ob …", "answer": "Du tust so, als ob du der Chef wärst." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Hätte ich das gewusst,", "options": ["wäre", "hätte"], "after": "ich nicht gekommen.", "answer": "wäre" },
+        { "before": "Er sieht aus, als ob er nicht geschlafen", "options": ["hätte", "wäre"], "after": ".", "answer": "hätte" },
+        { "before": "Wenn du so viel Glück", "options": ["hattest", "hättest"], "after": ", wärst du längst reich.", "answer": "hättest" },
+        { "before": "Er tut so, als ob er alles", "options": ["wusste", "wüsste"], "after": ".", "answer": "wüsste" },
+        { "before": "Sie benimmt sich, als", "options": ["gehörte ihr", "ihr gehörte"], "after": "das Haus.", "answer": "gehörte ihr" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wenn ich reich wäre, ich würde reisen.", "answer": "Wenn ich reich wäre, würde ich reisen." },
+        { "prompt": "Wenn ich mehr Geld gehabt wäre, hätte ich es gekauft.", "answer": "Wenn ich mehr Geld gehabt hätte, hätte ich es gekauft." },
+        { "prompt": "Wenn ich mehr Geld hatte, würde ich reisen.", "answer": "Wenn ich mehr Geld hätte, würde ich reisen." },
+        { "prompt": "Wenn ich du würde, würde ich aufhören.", "answer": "Wenn ich du wäre, würde ich aufhören." },
+        { "prompt": "Mit dem Geld ich hätte ein Haus gekauft.", "answer": "Mit dem Geld hätte ich ein Haus gekauft." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du träumst vom Jackpot. Sag, was du mit zehn Millionen tun würdest.", "answer": "Wenn ich zehn Millionen hätte, würde ich eine Insel kaufen." },
+        { "cue": "Dein Freund hat alles verspielt. Sag ihm, was du an seiner Stelle tun würdest.", "answer": "An deiner Stelle würde ich sofort aufhören." },
+        { "cue": "Du hast gestern zu viel gesetzt und ärgerst dich. Fang an: Hätte ich …", "answer": "Hätte ich nicht so viel gesetzt, wäre ich jetzt nicht pleite." },
+        { "cue": "Ein Gast wirkt reich, ist es aber nicht. Sag, wie er sich benimmt.", "answer": "Er benimmt sich, als ob er vermögend wäre." },
+        { "cue": "Frau Huber hat aufgehört. Sag, was vielleicht passiert wäre, wenn sie noch eine Stunde gespielt hätte. Fang an: Wenn sie noch eine Stunde gespielt hätte, …", "answer": "Wenn sie noch eine Stunde gespielt hätte, hätte sie vielleicht alles verloren." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollte man das Lotto und die Spielbank verbieten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man das Lotto und die Spielbank nicht verbieten sollte. Einerseits ist das Risiko allen bekannt, und die meisten Gäste setzen nur wenig. Ein Beispiel: Frau Huber geht einmal im Jahr hin und hört rechtzeitig auf, obwohl sie gewonnen hat. Deshalb sollte man nur Menschen helfen, die spielsüchtig sind, statt allen alles zu verbieten." }
+  ]
+}

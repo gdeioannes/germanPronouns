@@ -1,0 +1,118 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 1] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Anruf beim Kundendienst", "instruction": "Frau Huber ruft an, weil ihr Drucker nicht funktioniert. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Kundendienst Weber, guten Tag. Was kann ich für Sie tun?",
+        "Guten Tag, hier spricht Huber. Mein Drucker funktioniert nicht.",
+        "Seit wann haben Sie das Problem?",
+        "Seit gestern Abend. Da steht eine Fehlermeldung auf dem Bildschirm.",
+        "Welche Fehlermeldung sehen Sie denn?",
+        "Da steht: „Kein Papier.“ Ich habe schon neu gestartet, aber das hat nichts gebracht.",
+        "Schauen Sie bitte mal nach. Vielen Dank für Ihren Anruf, Frau Huber!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Trennbare Verben", "instruction": "Schreib die fehlenden Formen. Die Verben sind trennbar.",
+      "head": ["Infinitiv", "Präsens: ich …", "Partizip"],
+      "rows": [
+        ["herunterladen", "ich lade … herunter", "heruntergeladen"],
+        ["ausschalten", { "a": "ich schalte … aus" }, { "a": "ausgeschaltet" }],
+        ["anschließen", "ich schließe … an", { "a": "angeschlossen" }],
+        ["hochladen", { "a": "ich lade … hoch" }, "hochgeladen"],
+        ["neu starten", "ich starte … neu", { "a": "neu gestartet" }],
+        ["einschalten", { "a": "ich schalte … ein" }, { "a": "eingeschaltet" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["habe", "die", "Heute", "heruntergeladen", "ich", "App", "Morgen", "."], "answer": "Heute Morgen habe ich die App heruntergeladen." },
+        { "tiles": ["weg", "Maya", "weil", "ist", ",", "ihre", "sich", "ärgert", "Datei", "."], "answer": "Maya ärgert sich, weil ihre Datei weg ist." },
+        { "tiles": ["Passwort", "sagen", "wie", "Könnten", ",", "mir", "lautet", "das", "Sie", "?"], "answer": "Könnten Sie mir sagen, wie das Passwort lautet?" },
+        { "tiles": ["ob", "Drucker", "fragt", ",", "Maya", "funktioniert", "der", "."], "answer": "Maya fragt, ob der Drucker funktioniert." },
+        { "tiles": ["ich", "Kabel", ",", "das", "brauche", "ist", "Hier", "das", "."], "answer": "Hier ist das Kabel, das ich brauche." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein schlimmer Tag", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["gespeichert", "eingeloggt", "aktualisiert", "abgestürzt", "verbunden", "heruntergeladen", "gelöscht", "ausgeschaltet"],
+      "text": "Gestern war ein schlechter Tag für meinen Laptop. Ich habe mich ins Kundenkonto {1} und ein neues Programm aus dem Internet {2}. Dann ist das Programm plötzlich {3}, und der Bildschirm wurde schwarz. Meine Arbeit war weg, denn ich habe sie nicht {4}. Ich habe den Laptop {5} und wieder eingeschaltet, aber das hat nichts gebracht. Später habe ich das Handy mit dem WLAN {6}, um Hilfe im Internet zu suchen. Am Ende habe ich alte Fotos {7}, weil der Speicher voll war. Heute habe ich alle Programme {8}, denn ein altes Programm ist oft die Fehlerquelle.",
+      "answers": ["eingeloggt", "heruntergeladen", "abgestürzt", "gespeichert", "ausgeschaltet", "verbunden", "gelöscht", "aktualisiert"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Die ersten Wörter stehen schon da.",
+      "items": [
+        { "prompt": "Ich lade die Datei herunter. → Gestern habe ich …", "answer": "Gestern habe ich die Datei heruntergeladen." },
+        { "prompt": "Sie sollen den Computer ausschalten. → Schalten Sie …", "answer": "Schalten Sie den Computer aus." },
+        { "prompt": "Der Akku ist leer. Ich kann nicht arbeiten. → Ich kann nicht arbeiten, weil …", "answer": "Ich kann nicht arbeiten, weil der Akku leer ist." },
+        { "prompt": "Der Drucker funktioniert nicht. Maya sagt es dem Kundendienst. → Maya sagt dem Kundendienst, dass …", "answer": "Maya sagt dem Kundendienst, dass der Drucker nicht funktioniert." },
+        { "prompt": "Haben Sie das Gerät schon neu gestartet? → Ich möchte wissen, ob …", "answer": "Ich möchte wissen, ob Sie das Gerät schon neu gestartet haben." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Warum antwortest du nicht?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Warum antwortest du nicht? Ich schreibe dir seit zwei Stunden!" },
+        { "who": "Max", "de": "Tut mir leid. Mein Akku war leer, und mein Ladegerät ist defekt." },
+        { "who": "Lena", "de": "Dann nimm doch mein Ladegerät. Du hast es doch noch." },
+        { "who": "Max", "de": "Stimmt! Aber ich habe es im Büro vergessen." },
+        { "who": "Lena", "de": "Im Büro? Dann geh morgen früher hin." },
+        { "who": "Max", "de": "Gute Idee. Bis dahin lade ich nichts herunter und schalte alles aus." }
+      ],
+      "items": [
+        { "de": "Max hat Lenas Ladegerät schon einmal mitgenommen.", "answer": true },
+        { "de": "Das Ladegerät von Max funktioniert noch.", "answer": false },
+        { "de": "Max wollte Lena nicht antworten.", "answer": false },
+        { "de": "Max geht morgen früh ins Büro.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Satzteile", "instruction": "Zieh eine Linie zwischen dem Anfang und dem Ende eines Satzes.",
+      "left": ["Der Computer ist plötzlich", "Ich habe das Passwort", "Rufen Sie bitte den", "Mein Akku ist fast", "Das Programm lädt die Datei"],
+      "right": ["vergessen.", "herunter.", "abgestürzt.", "leer.", "Kundendienst an."],
+      "answers": [2, 0, 4, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bildschirm", "cue": "Darauf siehst du, was der Computer zeigt." },
+        { "de": "Tastatur", "cue": "Du schreibst mit ihr Buchstaben und Zahlen." },
+        { "de": "Drucker", "cue": "Er bringt deinen Text aufs Papier." },
+        { "de": "Passwort", "cue": "Nur du kennst es. Ohne es kommst du nicht ins Kundenkonto." },
+        { "de": "Speicher", "cue": "Wenn er voll ist, passt kein Foto mehr auf das Handy." },
+        { "de": "Garantie", "cue": "Wenn das neue Gerät nach einem Monat kaputt ist, repariert die Firma es ohne Kosten." },
+        { "de": "Anleitung", "cue": "Darin steht, wie ein Gerät funktioniert." },
+        { "de": "Kabel", "cue": "Es verbindet den Drucker mit der Steckdose oder mit dem Computer." },
+        { "de": "Update", "cue": "Eine neue Version von einem Programm, die du herunterlädst." },
+        { "de": "Datei", "cue": "Du lädst sie herunter oder löschst sie: ein Text, ein Foto, ein Lied." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Schalt den Drucker bitte aus und wieder ein.", "answer": "Schalten Sie den Drucker bitte aus und wieder ein." },
+        { "prompt": "Hast du das Programm schon neu gestartet?", "answer": "Haben Sie das Programm schon neu gestartet?" },
+        { "prompt": "Kannst du mir deine Kundennummer sagen?", "answer": "Können Sie mir Ihre Kundennummer sagen?" },
+        { "prompt": "Ich rufe Sie morgen an, wenn Ihr Ladegerät da ist.", "answer": "Ich rufe dich morgen an, wenn dein Ladegerät da ist." },
+        { "prompt": "Ihre Anleitung hat mir sehr geholfen.", "answer": "Deine Anleitung hat mir sehr geholfen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Wo ist", "options": ["der", "das"], "after": "Passwort für das WLAN?", "answer": "das" },
+        { "before": "Mein Laptop hat einen Fehler.", "options": ["Der", "Die"], "after": "Fehlermeldung ist rot.", "answer": "Die" },
+        { "before": "Max", "options": ["lädt", "lade"], "after": "die Datei herunter.", "answer": "lädt" },
+        { "before": "Hast du", "options": ["dich", "dir"], "after": "schon eingeloggt?", "answer": "dich" },
+        { "before": "Der Drucker funktioniert nicht", "options": ["seit", "vor"], "after": "zwei Tagen.", "answer": "seit" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich habe die App gestern herunterladet.", "answer": "Ich habe die App gestern heruntergeladen." },
+        { "prompt": "Das Tastatur von meinem Laptop ist kaputt.", "answer": "Die Tastatur von meinem Laptop ist kaputt." },
+        { "prompt": "Seit wann du hast das Problem?", "answer": "Seit wann hast du das Problem?" },
+        { "prompt": "Mein Drucker funktionieren nicht.", "answer": "Mein Drucker funktioniert nicht." },
+        { "prompt": "Das Programm hat abgestürzt.", "answer": "Das Programm ist abgestürzt." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was du heute auf dem Handy gemacht hast: Du brauchst eine neue App.", "answer": "Ich habe heute eine neue App heruntergeladen." },
+        { "cue": "Du rufst bei der Hotline an. Sag, was nicht funktioniert.", "answer": "Mein Drucker funktioniert nicht." },
+        { "cue": "Die Hotline fragt nach deinem Namen. Buchstabiere den Namen Adam.", "answer": "A wie Anton, D wie Dora, A wie Anton, M wie Martha." },
+        { "cue": "Der Mann am Telefon fragt: „Haben Sie schon etwas versucht?“ Du hast das Gerät neu gestartet. Antworte.", "answer": "Ich habe schon neu gestartet, aber das hat nichts gebracht." },
+        { "cue": "Eine Freundin wartet auf deine Antwort. Erkläre ihr, warum du nicht geantwortet hast.", "answer": "Ich konnte nicht antworten, weil mein Akku leer war." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Was ist besser: das Gerät selbst anschauen oder gleich den Kundendienst anrufen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man ein Gerät, das nicht funktioniert, zuerst selbst anschauen sollte. Einerseits kostet der Kundendienst oft viel Geld. Ein Beispiel: Maya hat 47 Minuten gewartet, und die Fehlerquelle war ein Stecker. Deshalb schalte ich ein Gerät zuerst aus und wieder ein, bevor ich anrufe." }
+  ]
+}

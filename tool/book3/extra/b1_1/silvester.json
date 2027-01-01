@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Kurz vor Mitternacht", "instruction": "Zwei Nachbarn stehen vor dem Haus. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Noch zehn Minuten bis Mitternacht, Herr Kunze! Haben Sie einen guten Vorsatz?",
+        "Ja. Ich will im Garten nicht mehr so streng sein.",
+        "Das ist etwas Neues! Die Nachbarn freuen sich bestimmt.",
+        "Und was nehmen Sie sich vor, Frau Weber?",
+        "Ich esse jeden Tag einen Apfel aus dem Garten. Es lohnt sich.",
+        "Schauen Sie, es ist gleich zwölf!",
+        "Prost Neujahr, Herr Kunze! Alles Gute!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ein Wort, drei Personen", "instruction": "Schreib die Form mit der richtigen Endung.",
+      "head": ["", "ein Mann", "eine Frau", "Leute"],
+      "rows": [
+        ["der, die", "der Deutsche", { "a": "die Deutsche" }, { "a": "die Deutschen" }],
+        ["ein, eine, –", { "a": "ein Deutscher" }, "eine Deutsche", { "a": "Deutsche" }],
+        ["Ich sehe …", { "a": "den Verwandten" }, { "a": "die Verwandte" }, "die Verwandten"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["feiern", "Silvester", "Die", "mit", "Deutschen", "einem", "Feuerwerk", "."], "answer": "Die Deutschen feiern Silvester mit einem Feuerwerk." },
+        { "tiles": ["gibt", "es", "Um", "viele", "Mitternacht", "Raketen", "."], "answer": "Um Mitternacht gibt es viele Raketen." },
+        { "tiles": ["wünsche", "du", "Ich", "dir", ",", "dass", "etwas", "Neues", "lernst", "."], "answer": "Ich wünsche dir, dass du etwas Neues lernst." },
+        { "tiles": ["lohnt", "das", "Es", "sich", ",", "Feuerwerk", "zu", "sehen", "."], "answer": "Es lohnt sich, das Feuerwerk zu sehen." },
+        { "tiles": ["es", "ob", "fragt", ",", "Lena", "etwas", "Neues", "gibt", "."], "answer": "Lena fragt, ob es etwas Neues gibt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Silvester in Berlin", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["knallt", "zurückblicken", "durchfeiern", "prosten", "anstoßen", "abbrennen", "vornehmen", "verschlafen"],
+      "text": "Schon am Nachmittag {1} es in den Straßen, denn manche Leute spielen schon mit Böllern. Am Abend wollen viele Menschen {2}: Was war gut, was war schlecht? Andere wollen die ganze Nacht {3} und erst am Morgen ins Bett gehen. Um Mitternacht {4} sich alle zu, und man darf mit einem Glas Sekt {5}. Max möchte vor dem Haus ein kleines Feuerwerk {6}, und Maya will sich etwas Neues {7}. Am ersten Januar {8} viele Berliner den halben Tag.",
+      "answers": ["knallt", "zurückblicken", "durchfeiern", "prosten", "anstoßen", "abbrennen", "vornehmen", "verschlafen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der festen Wendung oder mit dem Nomen neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ein Mann aus Deutschland wohnt neben uns. → Neben uns wohnt …", "answer": "Neben uns wohnt ein Deutscher." },
+        { "prompt": "Alle Leute aus unserer Familie kommen zur Party. → Alle …", "answer": "Alle Verwandten kommen zur Party." },
+        { "prompt": "Der Film ist gut. Man sollte ihn sehen. → Es lohnt sich, den …", "answer": "Es lohnt sich, den Film zu sehen." },
+        { "prompt": "Der Film erzählt von einer alten Dame und ihrem Butler. → Es geht um …", "answer": "Es geht um eine alte Dame und ihren Butler." },
+        { "prompt": "Du kommst zu spät, aber das ist egal. → Es macht nichts, dass …", "answer": "Es macht nichts, dass du zu spät kommst." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Am ersten Januar", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Frohes neues Jahr, Maya! Hast du einen Vorsatz?" },
+        { "who": "Maya", "de": "Ja: keine Schokolade! Und du?" },
+        { "who": "Max", "de": "Ich will früher ins Bett gehen. Heute habe ich bis zwölf Uhr geschlafen." },
+        { "who": "Maya", "de": "Das sagst du jedes Jahr. Und wie geht es dir?" },
+        { "who": "Max", "de": "Mir ist noch schlecht. Es war ein bisschen viel Sekt." },
+        { "who": "Maya", "de": "Trink einen Tee. Und iss keinen Berliner: Einer hat Senf!" }
+      ],
+      "items": [
+        { "de": "Max hat am ersten Januar lange geschlafen.", "answer": true },
+        { "de": "Max geht es heute gut.", "answer": false },
+        { "de": "Maya glaubt nicht, dass Max seinen Vorsatz hält.", "answer": true },
+        { "de": "Maya möchte im neuen Jahr mehr Schokolade essen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was passiert zu Silvester?", "instruction": "Zieh eine Linie zwischen dem Satzanfang und dem passenden Ende.",
+      "left": ["Um Mitternacht prosten", "Max brennt", "Frau Huber bringt", "Maya nimmt sich", "Zum Jahreswechsel blickt man"],
+      "right": ["einen Glücksbringer mit.", "etwas Neues vor.", "sich alle zu.", "auf das Jahr zurück.", "ein Feuerwerk ab."],
+      "answers": [2, 4, 0, 1, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Feuerwerk", "cue": "Es ist bunt, es knallt, und man sieht es am Himmel." },
+        { "de": "Rakete", "cue": "Sie fliegt nach oben in den Himmel. Dabei knallt es laut." },
+        { "de": "Sekt", "cue": "Man trinkt ihn um Mitternacht und stößt damit an." },
+        { "de": "Vorsatz", "cue": "Das will man im neuen Jahr anders machen, zum Beispiel weniger Schokolade essen." },
+        { "de": "Berliner", "cue": "Süßes Gebäck mit Marmelade. An Silvester hat einer manchmal Senf." },
+        { "de": "Kleeblatt", "cue": "Eine kleine grüne Pflanze. Hat sie vier Teile, bringt sie Glück." },
+        { "de": "Konfetti", "cue": "Bunte kleine Stücke aus Papier, die nach der Party überall liegen." },
+        { "de": "Mitternacht", "cue": "Die Uhr zeigt zwölf, und das alte Jahr ist zu Ende." },
+        { "de": "Wunderkerze", "cue": "Ein kleines, helles Licht, das Kinder in der Hand halten. Es brennt nur kurz." },
+        { "de": "Stimmung", "cue": "Wie es auf einer Party ist: lustig, laut oder langweilig." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Frohes neues Jahr! Ich wünsche dir alles Gute.", "answer": "Frohes neues Jahr! Ich wünsche Ihnen alles Gute." },
+        { "prompt": "Kommst du zu unserer Party? Es lohnt sich!", "answer": "Kommen Sie zu unserer Party? Es lohnt sich!" },
+        { "prompt": "Haben Sie einen Vorsatz fürs neue Jahr?", "answer": "Hast du einen Vorsatz fürs neue Jahr?" },
+        { "prompt": "Wir wünschen Ihnen und Ihren Verwandten viel Glück im neuen Jahr.", "answer": "Wir wünschen dir und deinen Verwandten viel Glück im neuen Jahr." },
+        { "prompt": "Es tut mir leid, ich kann dir heute nichts Neues sagen.", "answer": "Es tut mir leid, ich kann Ihnen heute nichts Neues sagen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welche Form passt?", "instruction": "Zwei Formen stehen zur Wahl. Kreise die richtige ein.",
+      "items": [
+        { "before": "Im Film", "options": ["geht", "gibt"], "after": "es um einen Butler.", "answer": "geht" },
+        { "before": "In Berlin", "options": ["gibt", "geht"], "after": "es an Silvester viele Raketen.", "answer": "gibt" },
+        { "before": "Ich kenne", "options": ["einen Deutschen", "einen Deutscher"], "after": "hier in Berlin.", "answer": "einen Deutschen" },
+        { "before": "Es", "options": ["tut", "macht"], "after": "mir leid, dass ich zu spät komme.", "answer": "tut" },
+        { "before": "Ich habe heute nichts", "options": ["Besonderes", "Besonders"], "after": "gemacht.", "answer": "Besonderes" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Mein Onkel ist ein Angestellte bei der Feuerwehr.", "answer": "Mein Onkel ist ein Angestellter bei der Feuerwehr." },
+        { "prompt": "Alle Erwachsene bekommen ein Glas Sekt.", "answer": "Alle Erwachsenen bekommen ein Glas Sekt." },
+        { "prompt": "Ich wünsche dir alles Gutes.", "answer": "Ich wünsche dir alles Gute." },
+        { "prompt": "Es lohnt sich, das Feuerwerk sehen.", "answer": "Es lohnt sich, das Feuerwerk zu sehen." },
+        { "prompt": "Mich ist schlecht.", "answer": "Mir ist schlecht." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Es ist Mitternacht. Wünsch Frau Weber, deiner Nachbarin, ein gutes neues Jahr.", "answer": "Frohes neues Jahr, Frau Weber! Ich wünsche Ihnen alles Gute." },
+        { "cue": "Jemand fragt nach deinem Vorsatz. Erzähl, was du dir vornimmst.", "answer": "Ich nehme mir vor, jeden Tag etwas Neues zu lernen." },
+        { "cue": "Ein Freund ist nicht sicher, ob er den Film sehen soll. Sag ihm, dass sich das lohnt.", "answer": "Der Film ist toll. Es lohnt sich, ihn zu sehen." },
+        { "cue": "Erzähl, wen du an Silvester besuchst.", "answer": "An Silvester besuche ich meine Verwandten und einen Bekannten." },
+        { "cue": "Eine Freundin fragt: Kommst du mit auf die Party? Du sagst weder Ja noch Nein, denn es hängt von der Lage ab.", "answer": "Es kommt darauf an." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sind Vorsätze zum neuen Jahr eine gute Idee? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Vorsätze zum neuen Jahr eine gute Idee sind. Einerseits blickt man auf das Jahr zurück und sagt, was man ändern will. Ein Beispiel: Maya nimmt sich vor, jeden Tag Deutsch zu lernen, und das lohnt sich. Deshalb schreibe ich mir jedes Jahr etwas Neues auf." }
+  ]
+}

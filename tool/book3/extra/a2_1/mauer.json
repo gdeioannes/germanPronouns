@@ -1,0 +1,103 @@
+{
+  "place": { "rule1": [0, 2, 4], "rule2": [1, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Seit wann wohnst du hier?", "instruction": "A granddaughter talks to her grandfather. Number the lines from 1 to 7.",
+      "lines": ["Hallo Opa! Seit wann wohnst du in Berlin?", "Seit vierzig Jahren. Und du?", "Ich wohne seit drei Monaten hier.", "Gefällt es dir?", "Ja, sehr! Ich arbeite seit einer Woche im Museum.", "Wunderbar! Dann komm in zwei Wochen zum Kaffee!", "Gern! Tschüss, Opa!"] },
+    { "at": "rule2", "kind": "grid", "title": "Das extra -n", "instruction": "Write the missing phrases. Look at the -n.",
+      "head": ["time", "since", "ago", "for", "from now"],
+      "rows": [
+        ["2 Jahre", "seit zwei Jahren", { "a": "vor zwei Jahren" }, "für zwei Jahre", { "a": "in zwei Jahren" }],
+        ["3 Tage", { "a": "seit drei Tagen" }, "vor drei Tagen", { "a": "für drei Tage" }, "in drei Tagen"],
+        ["4 Monate", "seit vier Monaten", "vor vier Monaten", { "a": "für vier Monate" }, "in vier Monaten"],
+        ["5 Wochen", { "a": "seit fünf Wochen" }, "vor fünf Wochen", "für fünf Wochen", { "a": "in fünf Wochen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["bin", "Vor", "nach", "Berlin", "ich", "Jahren", "zwei", "gekommen", "."], "answer": "Vor zwei Jahren bin ich nach Berlin gekommen." },
+        { "tiles": ["im", "Seit", "du", "wann", "arbeitest", "Museum", "?"], "answer": "Seit wann arbeitest du im Museum?" },
+        { "tiles": ["fahren", "In", "wir", "Wochen", "nach", "drei", "Wien", "."], "answer": "In drei Wochen fahren wir nach Wien." },
+        { "tiles": ["bleibt", "eine", "Für", "Inge", "in", "Woche", "Berlin", "."], "answer": "Für eine Woche bleibt Inge in Berlin." },
+        { "tiles": ["Hotel", "wohne", "Seit", "ich", "im", "einer", "Woche", "."], "answer": "Seit einer Woche wohne ich im Hotel." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["seit", "vor", "für", "in", "Jahren", "Woche"],
+      "text": "Hallo, hier ist Max. Ich wohne {1} zwei {2} in Berlin und bin noch immer gern hier. Und {3} einer {4} war ich an der Mauer. Meine Oma kommt {5} zwei Wochen zu mir. Sie bleibt {6} drei Tage.",
+      "answers": ["seit", "Jahren", "vor", "Woche", "in", "für"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Monat", "die Woche", "die Stunde", "die Mauer"], "answer": "die Mauer" },
+        { "words": ["seit", "vor", "für", "Jahr"], "answer": "Jahr" },
+        { "words": ["das Foto", "das Bild", "das Jahr", "die Kamera"], "answer": "das Jahr" },
+        { "words": ["früher", "damals", "gestern", "zurzeit"], "answer": "zurzeit" },
+        { "words": ["der Künstler", "der Tourist", "der Mensch", "die Grenze"], "answer": "die Grenze" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Und du?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Max! Seit wann bist du in Berlin?" },
+        { "who": "Max", "de": "Seit einer Woche. Ich bin für zehn Tage hier." },
+        { "who": "Lena", "de": "Hast du schon die Mauer gesehen?" },
+        { "who": "Max", "de": "Ja, vor zwei Tagen. Sie ist sehr bunt!" },
+        { "who": "Lena", "de": "Toll! Ich komme in drei Tagen auch nach Berlin." },
+        { "who": "Max", "de": "Super! Dann zeige ich dir die Bilder." }
+      ],
+      "items": [
+        { "de": "Max ist seit einer Woche in Berlin.", "answer": true },
+        { "de": "Max bleibt zwei Wochen in Berlin.", "answer": false },
+        { "de": "Max hat die Mauer vor zwei Tagen gesehen.", "answer": true },
+        { "de": "Lena ist schon in Berlin.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the column with its article.",
+      "words": ["Uhr", "Künstler", "Bild", "Grenze", "Pass", "Jahr", "Kamera", "Geld", "Brief", "Land", "Mauer", "Vorhang"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 1, 0, 2, 1, 2, 0, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Vorhang", "image": "vorhang" }, { "de": "Künstler", "image": "cpd_kuenstler" }, { "de": "Brücke", "image": "cpd_bruecke" },
+        { "de": "Grenze", "image": "grenze" }, { "de": "Kamera", "image": "kamera" }, { "de": "Geschichte", "image": "geschichte" },
+        { "de": "Pass", "image": "pass" }, { "de": "Brief", "image": "cpd_brief" }, { "de": "Mauer", "image": "bk_mauer" },
+        { "de": "Uhr", "image": "uhr" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Postkarte aus Berlin", "instruction": "Read the card and fill in the boxes.",
+      "text": "Liebe Oma, ich bin seit drei Tagen in Berlin. Vor zwei Tagen war ich an der Mauer. Ich bleibe noch für eine Woche. In vier Tagen kommt Max. Deine Lisa",
+      "fields": [
+        { "label": "Für", "answer": "Oma" },
+        { "label": "In Berlin seit", "answer": "drei Tagen" },
+        { "label": "An der Mauer", "answer": "vor zwei Tagen" },
+        { "label": "Lisa bleibt", "answer": "für eine Woche" },
+        { "label": "Max kommt", "answer": "in vier Tagen" }
+      ],
+      "own": "Deine Postkarte" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Two years ago I was in Vienna.", "answer": "Vor zwei Jahren war ich in Wien." },
+        { "prompt": "Since when do you live here? (to a friend)", "answer": "Seit wann wohnst du hier?" },
+        { "prompt": "In two weeks I am coming to Berlin.", "answer": "In zwei Wochen komme ich nach Berlin." },
+        { "prompt": "For a week we are staying in Berlin.", "answer": "Für eine Woche bleiben wir in Berlin." },
+        { "prompt": "How long ago was that?", "answer": "Wie lange ist das her?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with seit, vor, für or in, or with the ending -n. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich wohne vor zwei Jahren in Berlin.", "answer": "Ich wohne seit zwei Jahren in Berlin." },
+        { "prompt": "Inge ist seit zwei Tagen gekommen.", "answer": "Inge ist vor zwei Tagen gekommen." },
+        { "prompt": "Ich wohne seit drei Jahre in Wien.", "answer": "Ich wohne seit drei Jahren in Wien." },
+        { "prompt": "Ich bleibe für zwei Tagen in Wien.", "answer": "Ich bleibe für zwei Tage in Wien." },
+        { "prompt": "In drei Tage komme ich nach Berlin.", "answer": "In drei Tagen komme ich nach Berlin." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask someone since when he lives here.", "answer": "Seit wann wohnst du hier?" },
+        { "cue": "Say that you have lived here for two years.", "answer": "Ich wohne seit zwei Jahren hier." },
+        { "cue": "Say that you came two weeks ago.", "answer": "Ich bin vor zwei Wochen gekommen." },
+        { "cue": "Say that you are staying for a week.", "answer": "Ich bleibe für eine Woche." },
+        { "cue": "Say that it was a long time ago.", "answer": "Das ist lange her." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Seit wann lernst du Deutsch? Was hast du vor einem Jahr gemacht?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich lerne seit" },
+        { "before": "Vor einem Jahr" },
+        { "before": "In einem Jahr" }
+      ],
+      "model": "Ich lerne seit zwei Jahren Deutsch. Vor einem Jahr war ich in Spanien. In einem Jahr möchte ich nach Berlin fahren." }
+  ]
+}

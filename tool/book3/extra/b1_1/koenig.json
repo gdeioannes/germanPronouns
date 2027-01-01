@@ -1,0 +1,118 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Schlosskasse", "instruction": "Zwei Touristen kaufen Karten für eine Führung. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag! Gibt es noch Karten für heute?",
+        "Guten Tag! Ja, für die Führung um vier Uhr.",
+        "Wie lange dauert sie?",
+        "Fünfunddreißig Minuten. Die Karte kostet zwanzig Euro.",
+        "Und darf man im Schloss auch Fotos machen?",
+        "Leider nicht. Aber draußen dürfen Sie so viele Fotos machen, wie Sie möchten.",
+        "Gut, dann nehme ich zwei Karten, bitte."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Mit zwei Punkten", "instruction": "Schreib das fehlende Wort in jede Zeile.",
+      "head": ["Verb", "Präteritum", "Wunsch oder höflich"],
+      "rows": [
+        ["haben", "hatte", "hätte"],
+        ["sein", { "a": "war" }, "wäre"],
+        ["können", "konnte", { "a": "könnte" }],
+        ["müssen", { "a": "musste" }, "müsste"],
+        ["dürfen", "durfte", { "a": "dürfte" }],
+        ["wollen", "wollte", { "a": "wollte" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["keine", "wäre", "hätte", "Wenn", "König", "Schulden", ",", "ich", "ich", "."], "answer": "Wenn ich König wäre, hätte ich keine Schulden." },
+        { "tiles": ["bleiben", "Wenn", "länger", "Zeit", "hätten", ",", "wir", "könnten", "wir", "."], "answer": "Wenn wir Zeit hätten, könnten wir länger bleiben." },
+        { "tiles": ["Treppe", "sagen", "Könnten", "wo", ",", "mir", "ist", "die", "Sie", "?"], "answer": "Könnten Sie mir sagen, wo die Treppe ist?" },
+        { "tiles": ["Geld", "hätte", "ich", "Wenn", "mehr", "nur", "!"], "answer": "Wenn ich nur mehr Geld hätte!" },
+        { "tiles": ["wäre", "Ich", "ich", "einladen", ",", "dich", "wenn", "würde", "reich", "."], "answer": "Ich würde dich einladen, wenn ich reich wäre." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Traum im Schloss", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["hätte", "nur", "wären", "dann", "könnte", "Wenn", "müssten", "würdest"],
+      "text": "Liebe Lena, gestern im Schloss habe ich von uns geträumt. Die Führung war so schön, dass ich danach lange nicht schlafen konnte. {1} wir beide Könige {2}, {3} würden wir jeden Tag im Thronsaal feiern. Du {4} den ganzen Abend Musik machen, und ich {5} eine Krone aus Gold und einen Spiegel so groß wie eine Tür. Aber wir {6} auch viele Regeln lernen, und das wäre sicher nicht lustig. Ach, wenn ich {7} einen ganzen Tag so leben {8}! Deine Maya",
+      "answers": ["Wenn", "wären", "dann", "würdest", "hätte", "müssten", "nur", "könnte"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Turm ist nicht hoch genug. Wir sehen nicht den ganzen See. → Wenn der Turm höher wäre, könnten wir …", "answer": "Wenn der Turm höher wäre, könnten wir den ganzen See sehen." },
+        { "prompt": "Hilf mir bitte mit dem Koffer! → Könntest du …", "answer": "Könntest du mir bitte mit dem Koffer helfen?" },
+        { "prompt": "Geben Sie mir bitte zwei Karten! → Könnten Sie …", "answer": "Könnten Sie mir bitte zwei Karten geben?" },
+        { "prompt": "Ich habe leider keine Krone. → Wenn ich nur …", "answer": "Wenn ich nur eine Krone hätte!" },
+        { "prompt": "Das Zimmer ist laut. Ich schlafe schlecht. → Wenn das Zimmer nicht so laut wäre, würde ich …", "answer": "Wenn das Zimmer nicht so laut wäre, würde ich gut schlafen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Führung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Wie war die Führung? Hast du den Thron gesehen?" },
+        { "who": "Maya", "de": "Es gibt keinen Thron! Der Saal ist leer. Der König ist vorher gestorben." },
+        { "who": "Max", "de": "Schade. Und die Schulden? Das waren doch Millionen." },
+        { "who": "Maya", "de": "Vierzehn Millionen! Wenn ich so viel Geld hätte, würde ich kein Schloss bauen. Ich würde um die Welt reisen." },
+        { "who": "Max", "de": "Ich auch nicht. Ich würde ein Haus am Meer kaufen und nie mehr arbeiten." },
+        { "who": "Maya", "de": "Nach zwei Wochen würdest du verrückt werden! Du kannst doch keine Minute still sitzen." }
+      ],
+      "items": [
+        { "de": "Im Thronsaal steht ein Thron aus Gold.", "answer": false },
+        { "de": "Maya würde mit vierzehn Millionen kein Schloss bauen.", "answer": true },
+        { "de": "Max würde mit so viel Geld weiterarbeiten.", "answer": false },
+        { "de": "Maya glaubt, dass Max ohne Arbeit nicht lange glücklich wäre.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["einen Wunsch", "sein ganzes Geld", "einen König", "ein Königreich", "von einem Schloss"],
+      "right": ["krönen", "träumen", "verwirklichen", "regieren", "verschwenden"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Krone", "cue": "Der König trägt sie auf dem Kopf; sie ist aus Gold." },
+        { "de": "Thron", "cue": "Auf diesem Stuhl sitzt der König." },
+        { "de": "Schwan", "cue": "Ein großer weißer Vogel, der auf dem See schwimmt." },
+        { "de": "Spiegel", "cue": "Darin siehst du dich selbst." },
+        { "de": "Treppe", "cue": "Im Turm gehst du darauf nach oben." },
+        { "de": "Schulden", "cue": "Wer mehr Geld braucht, als er hat, hat viele davon." },
+        { "de": "Prunk", "cue": "Viel Gold und schöne Dinge im Saal: Davon gibt es im Schloss viel." },
+        { "de": "Einsamkeit", "cue": "Ludwig war gern allein: Er liebte sie." },
+        { "de": "Märchen", "cue": "Eine Geschichte für Kinder, oft mit einem König und einem Prinzen." },
+        { "de": "Herrscher", "cue": "Jemand, der über ein ganzes Land bestimmt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Könntest du mir bitte sagen, wie lange die Führung dauert?", "answer": "Könnten Sie mir bitte sagen, wie lange die Führung dauert?" },
+        { "prompt": "Dürfte ich Ihr Telefon kurz benutzen? Mein Akku ist leer.", "answer": "Dürfte ich dein Telefon kurz benutzen? Mein Akku ist leer." },
+        { "prompt": "Würdest du bitte einen Moment warten?", "answer": "Würden Sie bitte einen Moment warten?" },
+        { "prompt": "Es wäre schön, wenn Sie mir ein Ticket für die nächste Führung reservieren könnten.", "answer": "Es wäre schön, wenn du mir ein Ticket für die nächste Führung reservieren könntest." },
+        { "prompt": "Hättest du noch zwei Karten für heute?", "answer": "Hätten Sie noch zwei Karten für heute?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Wenn die Führung länger", "options": ["wäre", "war"], "after": ", würden wir mehr sehen.", "answer": "wäre" },
+        { "before": "Gestern", "options": ["hatte", "hätte"], "after": "ich keine Zeit für die Oper.", "answer": "hatte" },
+        { "before": "Früher", "options": ["könnte", "konnte"], "after": "Maya gut schlafen, heute nicht mehr.", "answer": "konnte" },
+        { "before": "Ach, wenn ich nur einen Thron", "options": ["hatte", "hätte"], "after": "!", "answer": "hätte" },
+        { "before": "", "options": ["Könntest", "Konntest"], "after": "du mir bitte einen Kaffee bringen?", "answer": "Könntest" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wenn wir mehr Zeit hatten, würden wir länger bleiben.", "answer": "Wenn wir mehr Zeit hätten, würden wir länger bleiben." },
+        { "prompt": "Ich wäre gern ein Zimmer mit Meerblick.", "answer": "Ich hätte gern ein Zimmer mit Meerblick." },
+        { "prompt": "Wenn Maya wäre reich, würde sie nie mehr arbeiten.", "answer": "Wenn Maya reich wäre, würde sie nie mehr arbeiten." },
+        { "prompt": "Könntest Sie mir bitte helfen?", "answer": "Könnten Sie mir bitte helfen?" },
+        { "prompt": "Wenn wir Könige wäre, würden wir jeden Tag feiern.", "answer": "Wenn wir Könige wären, würden wir jeden Tag feiern." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du stehst am Schloss. Frag höflich, ob es noch Karten für heute gibt.", "answer": "Könnten Sie mir sagen, ob es noch Karten für heute gibt?" },
+        { "cue": "Erzähl in einem Satz, was du mit einer Million machen würdest.", "answer": "Wenn ich eine Million hätte, würde ich ein Haus am See kaufen." },
+        { "cue": "Du bist sehr müde und wünschst dir einen freien Tag. Sag es als Wunsch.", "answer": "Wenn ich nur einen Tag frei hätte!" },
+        { "cue": "Erkläre einem Freund, warum du nicht König sein möchtest.", "answer": "Wenn ich König wäre, hätte ich keine Ruhe mehr." },
+        { "cue": "Bitte einen Kollegen höflich, das Fenster zu schließen. Ihr sagt du.", "answer": "Könntest du bitte das Fenster schließen?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Macht viel Geld glücklich? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass viel Geld allein nicht glücklich macht. Einerseits hätte man weniger Probleme, wenn man reich wäre. Ein Beispiel: Ludwig hatte ein Schloss nach dem anderen, aber er lebte allein und hatte Schulden. Deshalb würde ich mit einer Million ein kleines Haus kaufen und mit Freunden reisen." }
+  ]
+}

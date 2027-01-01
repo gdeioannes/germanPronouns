@@ -87,7 +87,7 @@
 				cover: bookCover(b, lang.current),
 				languages: hasLocalPdf(b, lang.current) ? ['de', lang.current] : levelTranslated(b.level) ? ['de', 'en'] : ['de']
 			})),
-			{ name: t('The books'), pages: BOOK_PAGES, edition: BOOK_EDITION.n, date: BOOK_EDITION.date }
+			{ name: t('The books'), pages: shelf[0]?.pages ?? BOOK_PAGES, edition: shelf[0]?.edition?.n ?? BOOK_EDITION.n, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date }
 		),
 		breadcrumbLd([{ name: 'Home', path: '/' }, { name: t('Books'), path: '/books' }])
 	]}
@@ -128,10 +128,7 @@
 	<p class="edition">
 		{en
 			? tes('Edición actual: {n} ({date}). Si tu PDF es más antiguo, descárgalo otra vez.', { n: shelf[0]?.edition?.n ?? 1, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date })
-			: t('Current edition: {edition} ({date}). The German in every book was checked and corrected with AI (Claude); if your PDF is older, download it again.', {
-					edition: `${BOOK_EDITION.n}`,
-					date: BOOK_EDITION.date
-				})}
+			: t('New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.')}
 	</p>
 
 	<ol class="shelf">
@@ -159,6 +156,7 @@
 							</a>
 						{/if}
 						<a class="secondary" href={bookPageHref(book, enLang())}>{en ? tes('Qué hay dentro') : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>
+						{#if !en}<a class="secondary older" href="{bookPageHref(book, enLang())}#editions">{t('Older editions')}</a>{/if}
 					</div>
 				</div>
 			</li>
@@ -311,5 +309,12 @@
 		color: var(--accent-ink);
 		font-weight: 700;
 		text-decoration: none;
+	}
+	/* The way to the earlier editions: quieter than the actions beside it. */
+	.older {
+		font-weight: 500;
+		color: var(--ink-muted);
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
 	}
 </style>

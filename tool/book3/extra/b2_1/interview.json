@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [1, 4], "rule2": [0, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Debatte im Radio", "instruction": "Drei Stimmen streiten über die Innenstadt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend! Heute fragen wir: Soll die Innenstadt autofrei werden? Frau Keller, Sie sind dafür.",
+        "Ja. Meiner Ansicht nach wird die Luft sauberer, und die Straßen gehören wieder den Menschen.",
+        "Das stimmt so nicht! Meine Kunden kommen vom Land, und ohne Auto …",
+        "Lassen Sie mich bitte ausreden. Ich bin sicher, dass der Nahverkehr dann besser werden muss.",
+        "Da haben Sie recht, aber bis dahin gehen meine Kunden in einen anderen Laden.",
+        "Sie sind sich also einig, dass der Nahverkehr besser werden muss. Das ist schon ein Anfang.",
+        "Vielen Dank! Die Sendezeit ist leider schon vorbei."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Aktiv, Passiv, Modalverb", "instruction": "Schreib den Satz im Passiv und mit müssen. Die erste Zeile zeigt, wie es geht.",
+      "head": ["Aktiv", "Passiv (Perfekt)", "Passiv mit müssen"],
+      "rows": [
+        ["Man schließt die Straße.", "Die Straße ist geschlossen worden.", "Die Straße muss geschlossen werden."],
+        ["Man baut die Bank.", { "a": "Die Bank ist gebaut worden." }, { "a": "Die Bank muss gebaut werden." }],
+        ["Man prüft den Plan.", { "a": "Der Plan ist geprüft worden." }, { "a": "Der Plan muss geprüft werden." }],
+        ["Man verschiebt den Termin.", { "a": "Der Termin ist verschoben worden." }, { "a": "Der Termin muss verschoben werden." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["sei", "zu", "Sendung", "kurz", "Er", "sagte", ",", "die", "gewesen", "."], "answer": "Er sagte, die Sendung sei zu kurz gewesen." },
+        { "tiles": ["ist", "wem", "Bank", "die", "Von", "worden", "gebaut", "?"], "answer": "Von wem ist die Bank gebaut worden?" },
+        { "tiles": ["die", "wendet", ",", "ein", "Sendung", "dass", "Er", "war", "voreingenommen", "."], "answer": "Er wendet ein, dass die Sendung voreingenommen war." },
+        { "tiles": ["Plan", "der", "Fehler", "geprüft", "Wegen", "der", "werden", "muss", "."], "answer": "Wegen der Fehler muss der Plan geprüft werden." },
+        { "tiles": ["Unterstellung", "Meiner", "nach", "eine", "Ansicht", "das", "war", "."], "answer": "Meiner Ansicht nach war das eine Unterstellung." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Abend im Studio", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["moderiert", "betont", "bestreitet", "unterstellt", "entgegnet", "unterbricht", "übertreibt", "wirkt"],
+      "text": "Am Mittwoch {1} Herr Brandt eine Talkshow über die Zukunft der Innenstadt. Der Bürgermeister {2} noch einmal: Die Bank bleibt erhalten. Der Politiker aus Berlin {3} das und {4} dem Bürgermeister böse Absichten. Frau Huber {5} ruhig darauf: „Das ist eine freche Unterstellung.“ Der Politiker {6} sie mehrmals, aber sie redet weiter. Er {7} gern: Nach seinen Worten ist immer alles schlecht. Überhaupt {8} er überheblich, finden viele Zuschauer.",
+      "answers": ["moderiert", "betont", "bestreitet", "unterstellt", "entgegnet", "unterbricht", "übertreibt", "wirkt"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Termin ist verschoben worden. → Die Stadt hat …", "answer": "Die Stadt hat den Termin verschoben." },
+        { "prompt": "Der Politiker sagt: „Die Lösung ist zu teuer.“ → Der Politiker sagt, …", "answer": "Der Politiker sagt, die Lösung sei zu teuer." },
+        { "prompt": "Man muss den Plan noch prüfen. → Der Plan …", "answer": "Der Plan muss noch geprüft werden." },
+        { "prompt": "Weil Fehler gemacht wurden, ist der Plan gestoppt worden. → Wegen …", "answer": "Wegen der Fehler ist der Plan gestoppt worden." },
+        { "prompt": "Ich denke, die Sendung war einseitig. → Meiner Ansicht nach …", "answer": "Meiner Ansicht nach war die Sendung einseitig." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Sendung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Vroni", "de": "Hast du die Sendung gesehen? Der Bürgermeister hat wieder nur das Passiv benutzt." },
+        { "who": "Max", "de": "Ja: „Es sind Fehler gemacht worden.“ Und natürlich war es niemand." },
+        { "who": "Vroni", "de": "Frau Huber hat sofort gefragt, von wem. Das Publikum hat sehr lange geklatscht." },
+        { "who": "Max", "de": "Der Bürgermeister hat sich nur nicht getraut. Der Politiker war noch schlechter: drei Minuten geredet und nichts gesagt." },
+        { "who": "Vroni", "de": "Und trotzdem wirkt er am Ende, als hätte er gewonnen." },
+        { "who": "Max", "de": "Die Einschaltquote war wahrscheinlich so hoch wie nie." }
+      ],
+      "items": [
+        { "de": "Der Bürgermeister hat genannt, wer die Fehler gemacht hat.", "answer": false },
+        { "de": "Max findet den Politiker schlechter als den Bürgermeister.", "answer": true },
+        { "de": "Das Publikum fand Frau Huber schlecht.", "answer": false },
+        { "de": "Max glaubt, dass viele Menschen die Sendung gesehen haben.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wie klingt jemand?", "instruction": "Zieh eine Linie zwischen der Beschreibung und dem Wort, das dazu passt.",
+      "left": ["Er hört nur die eine Seite an.", "Sie antwortet sofort und mit Witz.", "Er glaubt, dass er alles besser weiß als alle anderen.", "Sie lässt beide Seiten gleich lange sprechen.", "Er greift seine Gegner mit bösen Worten an."],
+      "right": ["ausgewogen", "polemisch", "überheblich", "voreingenommen", "schlagfertig"],
+      "answers": [3, 4, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Moderator", "cue": "Er stellt die Gäste vor und leitet das Gespräch." },
+        { "de": "Zuschauer", "cue": "Menschen, die zu Hause vor dem Fernseher sitzen und die Gäste sehen." },
+        { "de": "Vorwurf", "cue": "Du sagst einem anderen: Das hast du falsch gemacht, und es ist deine Schuld." },
+        { "de": "Beweis", "cue": "Wenn du ihn hast, ist vor Gericht klar, dass etwas wahr ist." },
+        { "de": "Behauptung", "cue": "Ein Satz, den jemand sagt, aber noch nicht belegt hat." },
+        { "de": "Gegner", "cue": "Im Streit steht er auf der anderen Seite." },
+        { "de": "Sendung", "cue": "Im Fernsehen läuft sie zu einer bestimmten Uhrzeit." },
+        { "de": "Studio", "cue": "Der Raum, in dem die Kameras und Scheinwerfer stehen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Darf ich Ihnen eine Frage stellen?", "answer": "Darf ich dir eine Frage stellen?" },
+        { "prompt": "Unterbrich mich bitte nicht!", "answer": "Unterbrechen Sie mich bitte nicht!" },
+        { "prompt": "Wie meinst du das?", "answer": "Wie meinen Sie das?" },
+        { "prompt": "Da hast du recht, aber das ist nur die halbe Wahrheit.", "answer": "Da haben Sie recht, aber das ist nur die halbe Wahrheit." },
+        { "prompt": "Können Sie das noch einmal erklären?", "answer": "Kannst du das noch einmal erklären?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Es sind viele Stimmen gehört", "options": ["worden", "geworden"], "after": ".", "answer": "worden" },
+        { "before": "Der Bürgermeister sagt, die Fehler", "options": ["seien", "sei"], "after": "gemacht worden.", "answer": "seien" },
+        { "before": "Das", "options": ["beschlossene", "beschließende"], "after": "Gesetz gilt ab Montag.", "answer": "beschlossene" },
+        { "before": "", "options": ["Angeblich", "Offensichtlich"], "after": "hat der Minister das Geld genommen, aber niemand kann es beweisen.", "answer": "Angeblich" },
+        { "before": "Wegen", "options": ["der Kosten", "die Kosten"], "after": "ist der Plan gestoppt worden.", "answer": "der Kosten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Er sagte, die Sendung sein zu lang.", "answer": "Er sagte, die Sendung sei zu lang." },
+        { "prompt": "Der Plan ist gestern geprüft geworden.", "answer": "Der Plan ist gestern geprüft worden." },
+        { "prompt": "Da bin ich andere Meinung.", "answer": "Da bin ich anderer Meinung." },
+        { "prompt": "Wegen die Kosten ist der Plan gestoppt worden.", "answer": "Wegen der Kosten ist der Plan gestoppt worden." },
+        { "prompt": "Die machenden Fehler müssen korrigiert werden.", "answer": "Die gemachten Fehler müssen korrigiert werden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du willst in einer Diskussion etwas sagen. Bitte höflich um das Wort.", "answer": "Darf ich dazu kurz etwas sagen?" },
+        { "cue": "Jemand unterbricht dich mitten im Satz. Bitte darum, ausreden zu dürfen.", "answer": "Lassen Sie mich bitte ausreden." },
+        { "cue": "Gib wieder, was der Bürgermeister sagte: „Wir haben Fehler gemacht.“", "answer": "Der Bürgermeister sagte, sie hätten Fehler gemacht." },
+        { "cue": "Sag im Passiv, dass ein Termin verschoben wurde, ohne zu sagen, von wem.", "answer": "Der Termin ist verschoben worden." },
+        { "cue": "Jemand behauptet, das Fernsehen sei immer ausgewogen. Widersprich.", "answer": "Da bin ich anderer Meinung: Das Fernsehen ist oft einseitig." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll ein Politiker im Fernsehen Fehler zugeben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass ein Politiker im Fernsehen Fehler zugeben soll. Einerseits wirkt er ehrlich, andererseits benutzen seine Gegner jedes Zugeständnis gegen ihn. Ein Beispiel: Der Bürgermeister sagt nur, es seien Fehler gemacht worden, und Frau Huber fragt sofort, von wem. Deshalb glaube ich, dass direkte Worte mehr Respekt bringen als das Passiv." }
+  ]
+}

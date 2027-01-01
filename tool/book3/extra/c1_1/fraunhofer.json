@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Vor dem Test", "instruction": "Tim hilft Frau Kaya im Labor. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Kaya. Dr. Rainer hat gesagt, ich soll Ihnen beim Akku helfen.",
+        "Gut. Wir testen ihn heute unter realen Bedingungen. Setzen Sie bitte die Schutzbrille auf.",
+        "Was passiert, sollte der Akku zu heiß werden?",
+        "Dann drosselt das Gerät die Leistung. Fällt die Temperatur nicht, schaltet es sich ab.",
+        "Und wie lange dauert der Test?",
+        "Zwei Stunden, sofern nichts dazwischenkommt. Danach schreiben wir das Protokoll.",
+        "Gut, dann fange ich an. Bis später, Frau Kaya."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Eine Bedingung in drei Formen", "instruction": "Schreib die fehlende Form. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Mit wenn", "Mit sollte", "Mit bei"],
+      "rows": [
+        ["wenn es regnet", "sollte es regnen", "bei Regen"],
+        ["wenn der Laser ausfällt", { "a": "sollte der Laser ausfallen" }, "bei einem Ausfall des Lasers"],
+        [{ "a": "wenn es zu einem Aussetzer kommt" }, "sollte es zu einem Aussetzer kommen", "bei einem Aussetzer"],
+        ["wenn der Motor versagt", { "a": "sollte der Motor versagen" }, "bei einem Versagen des Motors"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus einem Nebensatz eine Nomengruppe, mal umgekehrt. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil der Laser ausfiel, blieb der Roboter stehen. → Wegen eines …", "answer": "Wegen eines Ausfalls des Lasers blieb der Roboter stehen." },
+        { "prompt": "Bei einem Aussetzer im Netz schaltet sich das Ersatzsystem ein. → Sollte es zu …", "answer": "Sollte es zu einem Aussetzer im Netz kommen, schaltet sich das Ersatzsystem ein." },
+        { "prompt": "Obwohl es stark regnet, läuft der Test weiter. → Trotz des …", "answer": "Trotz des starken Regens läuft der Test weiter." },
+        { "prompt": "Außer bei Regen findet der Test draußen statt. → Der Test findet draußen statt, es sei denn, …", "answer": "Der Test findet draußen statt, es sei denn, es regnet." },
+        { "prompt": "Wenn die Zulassung fehlt, darf die Serienproduktion nicht beginnen. → Bei fehlender …", "answer": "Bei fehlender Zulassung darf die Serienproduktion nicht beginnen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Solarpanel im Test", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Trotz", "indem", "wohingegen", "es sei denn", "Sollte", "sodass", "Wegen", "Infolgedessen"],
+      "text": "Das Institut testet seit zwei Jahren ein neues Solarpanel. {1} der hohen Kosten halten die Forscher an dem Projekt fest. Sie senken den Preis, {2} sie weniger Material verwenden. Die neuen Panels erreichen knapp 20 Prozent, {3} die alten nur auf etwa zehn kamen. Die Tests finden im Freien statt, {4} es friert zu stark. {5} das Ersatzsystem ausfallen, wird der Test sofort beendet. Das Gerät arbeitet energieeffizient, {6} die Kosten deutlich sinken. {7} eines Aussetzers im Akku verzögert sich die Serienproduktion. {8} bleibt das Panel im Labor.",
+      "answers": ["Trotz", "indem", "wohingegen", "es sei denn", "Sollte", "sodass", "Wegen", "Infolgedessen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der verlangten Struktur. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Falls die Heizung ausfällt, schaltet sich das Ersatzsystem ein. → Sollte die …", "answer": "Sollte die Heizung ausfallen, schaltet sich das Ersatzsystem ein." },
+        { "prompt": "Der Akku hält länger, weil Tim die Software optimiert hat. → Tim hat die Software optimiert; deshalb …", "answer": "Tim hat die Software optimiert; deshalb hält der Akku länger." },
+        { "prompt": "Das Team drosselt die Leistung und spart dadurch Strom. → Das Team spart Strom, indem …", "answer": "Das Team spart Strom, indem es die Leistung drosselt." },
+        { "prompt": "Dr. Rainer tut, als wüsste er nichts von dem Fehler. → Dr. Rainer tut, als ob …", "answer": "Dr. Rainer tut, als ob er nichts von dem Fehler wüsste." },
+        { "prompt": "Der neue Motor und der alte verbrauchen gleich viel Strom. → Der neue Motor verbraucht so viel Strom …", "answer": "Der neue Motor verbraucht so viel Strom wie der alte." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Gerade deshalb", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Tim", "de": "Wir bekommen die Förderung!" },
+        { "who": "Lena", "de": "Echt? Und das, obwohl der Roboter zur Treppe gefahren ist?" },
+        { "who": "Tim", "de": "Gerade deshalb. Der Direktor findet die Idee gut, nur das Haus sei schief. Sollte der Roboter noch einmal verschwinden, streicht er das Geld." },
+        { "who": "Lena", "de": "Und was tust du, damit er geradeaus fährt?" },
+        { "who": "Tim", "de": "Ich bringe ihm bei, dass der Boden schief ist. Dr. Rainer weiß davon nichts, es sei denn, er liest mein Protokoll." },
+        { "who": "Lena", "de": "Dann schreib es gut auf." }
+      ],
+      "items": [
+        { "de": "Der Direktor gibt Geld, obwohl der Test nicht glatt verlaufen ist.", "answer": true },
+        { "de": "Der Direktor hält die Idee des Roboters für schlecht.", "answer": false },
+        { "de": "Dr. Rainer kennt Tims Lösung schon.", "answer": false },
+        { "de": "Die Förderung hängt davon ab, dass der Roboter nicht noch einmal verschwindet.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das Gerät ist serienreif.", "Das Verfahren hat sich bewährt.", "Der Motor versagt im Winter.", "die Leistung drosseln", "die Entwicklung ankurbeln"],
+      "right": ["Man bringt sie kräftig voran.", "Es hat im Alltag gut funktioniert.", "Es kann jetzt in großer Zahl gebaut werden.", "Man macht sie bewusst kleiner.", "Er fällt bei Kälte aus."],
+      "answers": [2, 1, 4, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Prototyp", "cue": "Das erste Modell einer Maschine, an dem man alles erprobt." },
+        { "de": "Zulassung", "cue": "Ohne diese Erlaubnis vom Amt darf ein Gerät nicht verkauft werden." },
+        { "de": "Aussetzer", "cue": "Ein ganz kurzer Moment, in dem ein Gerät nicht arbeitet." },
+        { "de": "Absicht", "cue": "Ein fester Plan, den man im Kopf hat, bevor man etwas tut." },
+        { "de": "Akku", "cue": "Er hält Strom bereit und steckt in Handy und Roboter." },
+        { "de": "Labor", "cue": "Hier forschen Wissenschaftler mit Mikroskop und Schutzbrille." },
+        { "de": "Patent", "cue": "Ein Schutz vom Amt, damit niemand die Erfindung kopiert." },
+        { "de": "Roboter", "cue": "Eine Maschine, die selbstständig Arbeiten erledigt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Patent angemeldet: Gerät ist serienreif (Schlagzeile, als ganzer Satz) → Das Patent ist angemeldet, …", "answer": "Das Patent ist angemeldet, und das Gerät ist serienreif." },
+        { "prompt": "Bitte beachten Sie, dass das Gerät ohne Zulassung nicht verkauft werden darf. (Zettel an einen Kollegen, du) → Denk bitte daran: Das Gerät …", "answer": "Denk bitte daran: Das Gerät darf ohne Zulassung nicht verkauft werden." },
+        { "prompt": "Wenn es zu einer Fehlfunktion kommt, wird der Motor abgeschaltet. (Anleitung zum Gerät, mit Nomen) → Bei einer …", "answer": "Bei einer Fehlfunktion wird der Motor abgeschaltet." },
+        { "prompt": "Wir bitten Sie, den Antrag bis Montag im Labor abzugeben. (Mail an einen Kollegen, du) → Gib den Antrag …", "answer": "Gib den Antrag bitte bis Montag im Labor ab." },
+        { "prompt": "Hast du Zeit, mir den Prototyp zu zeigen? (Anfrage an den Institutsleiter, Sie) → Hätten Sie …", "answer": "Hätten Sie Zeit, mir den Prototyp zu zeigen?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Es kam anders,", "options": ["als", "wie"], "after": "Dr. Rainer erwartet hatte.", "answer": "als" },
+        { "before": "Der neue Motor arbeitet so leise", "options": ["wie", "als"], "after": "der alte im Keller.", "answer": "wie" },
+        { "before": "Die Tests finden draußen statt,", "options": ["es sei denn", "sodass"], "after": "es regnet.", "answer": "es sei denn" },
+        { "before": "Tim spart Strom,", "options": ["indem", "sodass"], "after": "er die Leistung drosselt.", "answer": "indem" },
+        { "before": "Der Akku ist leer.", "options": ["Infolgedessen", "Sodass"], "after": "bleibt der Roboter stehen.", "answer": "Infolgedessen" },
+        { "before": "", "options": ["Sollte", "Falls"], "after": "der Akku versagen, springt das Ersatzsystem ein.", "answer": "Sollte" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der neue Motor ist energieeffizienter wie der alte.", "answer": "Der neue Motor ist energieeffizienter als der alte." },
+        { "prompt": "Trotz des Regen läuft der Test weiter.", "answer": "Trotz des Regens läuft der Test weiter." },
+        { "prompt": "Tim optimiert die Software, sodass hält der Akku länger.", "answer": "Tim optimiert die Software, sodass der Akku länger hält." },
+        { "prompt": "Sehr geehrter Herr Direktor, wegen dem Ausfall des Lasers bitte ich um einen Termin.", "answer": "Sehr geehrter Herr Direktor, wegen des Ausfalls des Lasers bitte ich um einen Termin." },
+        { "prompt": "Er tut, als ob er nichts von dem Fehler gewusst.", "answer": "Er tut, als ob er nichts von dem Fehler gewusst hätte." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eine Kollegin fragt, wie ein Akku länger hält. Antworte mit „indem“ und dem Wort „drosseln“.", "answer": "Ein Akku hält länger, indem man die Leistung des Motors drosselt." },
+        { "cue": "Ein Gast fragt, was bei einem Ausfall des Geräts passiert. Antworte mit „Sollte …“.", "answer": "Sollte das Gerät ausfallen, springt das Ersatzsystem ein." },
+        { "cue": "Der Test findet draußen statt, nur bei Regen nicht. Sag es mit „es sei denn“.", "answer": "Der Test findet draußen statt, es sei denn, es regnet." },
+        { "cue": "Der neue Motor verbraucht weniger Strom als der alte. Vergleiche die beiden mit „als“.", "answer": "Der neue Motor verbraucht weniger Strom als der alte." },
+        { "cue": "Sag mit „wegen“, warum die Serienproduktion noch nicht beginnt. Es fehlt die Zulassung.", "answer": "Wegen der fehlenden Zulassung beginnt die Serienproduktion noch nicht." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein neues Gerät verkauft werden dürfen, bevor alle Tests abgeschlossen sind? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Sollte ein Gerät zu früh auf den Markt kommen," },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Gerät erst verkauft werden darf, wenn alle Tests abgeschlossen sind. Sollte ein Gerät zu früh auf den Markt kommen, fällt es im schlimmsten Fall wegen einer Fehlfunktion aus. Dagegen spricht allerdings, dass ein langer Test die Entwicklung verzögert und viel Geld kostet. Ich komme daher zu dem Schluss, dass die Zulassung gründlich sein muss, ohne die Entwicklung unnötig zu verzögern." }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Das Elterngespräch", "instruction": "Herr Schmitt spricht mit der Lehrerin seines Sohnes. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Herr Schmitt. Schön, dass Sie zum Elterngespräch gekommen sind.",
+        "Guten Abend. Ich bin gespannt darauf, wie es Tim in der Schule geht.",
+        "Er ist sehr wissbegierig und beteiligt sich viel am Unterricht. Nur in Mathe ist er manchmal unterfordert.",
+        "Das habe ich mir schon gedacht. Was können wir dafür tun?",
+        "Ich kümmere mich darum, dass er in Mathe mehr Hausaufgaben bekommt. Sind Sie damit einverstanden?",
+        "Ja, sehr. Ich bin auch stolz auf ihn.",
+        "Das dürfen Sie sein. Auf Wiedersehen, Herr Schmitt."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Adjektiv und Präposition", "instruction": "Schreib die Präposition und den Fall, die zum Adjektiv gehören.",
+      "head": ["Adjektiv", "Präposition und Fall", "Adjektiv", "Präposition und Fall"],
+      "rows": [
+        ["stolz", "auf + Akk", "zufrieden", { "a": "mit + Dat" }],
+        ["interessiert", { "a": "an + Dat" }, "verantwortlich", { "a": "für + Akk" }],
+        ["begeistert", { "a": "von + Dat" }, "gespannt", { "a": "auf + Akk" }],
+        ["einverstanden", { "a": "mit + Dat" }, "neugierig", { "a": "auf + Akk" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["darauf", "Klassenfahrt", "Ich", "dass", ",", "stattfindet", "mich", "die", "freue", "."], "answer": "Ich freue mich darauf, dass die Klassenfahrt stattfindet." },
+        { "tiles": ["was", "Max", "sagt", "wartet", ",", "Lehrerin", "die", "darauf", "."], "answer": "Max wartet darauf, was die Lehrerin sagt." },
+        { "tiles": ["dass", "alle", "sich", "Sie", "ein", ",", "dafür", "setzt", "teilnehmen", "."], "answer": "Sie setzt sich dafür ein, dass alle teilnehmen." },
+        { "tiles": ["Elternbeirat", "sich", "kümmert", "der", "Worum", "?"], "answer": "Worum kümmert sich der Elternbeirat?" },
+        { "tiles": ["abhängt", "Preis", "weiß", "der", "Ich", "wovon", "nicht", ",", "."], "answer": "Ich weiß nicht, wovon der Preis abhängt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Herr Kuhn und der Elternabend", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["auf", "über", "mit", "an", "von", "um", "für", "darauf"],
+      "text": "Herr Kuhn hat den ganzen Tag {1} den Elternabend gewartet. Jetzt sitzt er seit zwei Stunden im Klassenzimmer und ärgert sich {2} die Diskussion. Er ist nicht {3} dem Preis der Klassenfahrt einverstanden, aber sein Sohn nimmt gern {4} Klassenfahrten teil. Also hat er gefragt, {5} wie vielen Eltern der Preis abhängt. Die Lehrerin kümmert sich {6} die Planung, aber verantwortlich {7} das Geld sei der Elternbeirat. Herr Kuhn ist gespannt {8}, ob morgen jemand eine Antwort hat.",
+      "answers": ["auf", "über", "mit", "an", "von", "um", "für", "darauf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Verbinde die Sätze oder stell die Frage. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Lena wartet. Die Lehrerin antwortet endlich. → Lena wartet darauf, dass …", "answer": "Lena wartet darauf, dass die Lehrerin endlich antwortet." },
+        { "prompt": "Die Klasse hat eine gute Note bekommen. Ich bin stolz darauf. → Ich bin stolz darauf, dass …", "answer": "Ich bin stolz darauf, dass die Klasse eine gute Note bekommen hat." },
+        { "prompt": "Die Eltern streiten über den Preis. → Worüber …", "answer": "Worüber streiten die Eltern?" },
+        { "prompt": "Ich bin nicht einverstanden. Der Elternabend dauert bis Mitternacht. → Ich bin nicht damit einverstanden, dass …", "answer": "Ich bin nicht damit einverstanden, dass der Elternabend bis Mitternacht dauert." },
+        { "prompt": "Die Eltern warten auf die Lehrerin. → Auf wen …", "answer": "Auf wen warten die Eltern?" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Elternabend", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Und? Wie war dein Elternabend?" },
+        { "who": "Lena", "de": "Drei Stunden! Man hat nur darüber geredet, ob man sich morgen noch einmal treffen soll." },
+        { "who": "Max", "de": "Und die Klassenfahrt?" },
+        { "who": "Lena", "de": "Die war schon letzte Woche. Das hat niemand gemerkt, bis ein Kind kam." },
+        { "who": "Max", "de": "Hast du denn etwas gelernt?" },
+        { "who": "Lena", "de": "Ja. Ich bin stolz auf den Jungen: Er war der Einzige, der es wusste." }
+      ],
+      "items": [
+        { "de": "Die Eltern haben den ganzen Abend über den Preis der Klassenfahrt gesprochen.", "answer": false },
+        { "de": "Ein Kind wusste mehr als die Erwachsenen.", "answer": true },
+        { "de": "Lena fand den Abend zu lang.", "answer": true },
+        { "de": "Die Klassenfahrt findet erst nächste Woche statt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Verb und Präposition", "instruction": "Zieh eine Linie zwischen dem Verb und dem Teil, der dazugehört.",
+      "left": ["sich ärgern", "warten", "sich bewerben", "träumen", "sich erinnern"],
+      "right": ["an die Schulzeit", "von einem Urlaub", "um einen Platz", "über die Note", "auf die Lehrerin"],
+      "answers": [3, 4, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Zeugnis", "cue": "Am Ende des Jahres bekommen Kinder dieses Papier mit allen Noten." },
+        { "de": "Note", "cue": "Eine Zahl von eins bis sechs, die zeigt, wie gut ein Kind war." },
+        { "de": "Pause", "cue": "Zwischen zwei Stunden dürfen die Kinder spielen und essen." },
+        { "de": "Tafel", "cue": "Die Lehrerin schreibt mit Kreide darauf." },
+        { "de": "Lehrerin", "cue": "Sie erklärt den Kindern jeden Morgen etwas Neues." },
+        { "de": "Mitarbeit", "cue": "Wenn ein Kind im Unterricht oft spricht und Fragen beantwortet, zählt das für die Note." },
+        { "de": "Girlande", "cue": "Eine lange Kette aus Papier, die man zum Fest an die Wand hängt." },
+        { "de": "Schrank", "cue": "Ein großes Ding mit Türen. Man legt Bücher und Kleider hinein." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: du oder Sie, Brief oder Gespräch. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Könnten Sie sich bitte um den Kuchen kümmern? → Könntest du …", "answer": "Könntest du dich bitte um den Kuchen kümmern?" },
+        { "prompt": "Bist du damit einverstanden, dass die Fahrt 84 Euro kostet? → Sind Sie …", "answer": "Sind Sie damit einverstanden, dass die Fahrt 84 Euro kostet?" },
+        { "prompt": "Ich finde es schlecht, dass der Elternabend so lang ist. → Ich beschwere mich darüber, dass …", "answer": "Ich beschwere mich darüber, dass der Elternabend so lang ist." },
+        { "prompt": "Die Eltern werden gebeten, sich an der Abstimmung zu beteiligen. → Bitte beteiligt euch …", "answer": "Bitte beteiligt euch an der Abstimmung." },
+        { "prompt": "Bitte denken Sie daran, dass morgen kein Unterricht ist. → Denk bitte …", "answer": "Denk bitte daran, dass morgen kein Unterricht ist." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich freue mich", "options": ["auf", "über"], "after": "das Geschenk, das ich gestern bekommen habe.", "answer": "über" },
+        { "before": "Wir freuen uns schon", "options": ["darauf", "darüber"], "after": ", dass die Ferien bald anfangen.", "answer": "darauf" },
+        { "before": "Die Eltern sind", "options": ["mit", "von"], "after": "dem Preis zufrieden.", "answer": "mit" },
+        { "before": "Herr Kuhn ist", "options": ["für", "an"], "after": "Geschichte interessiert.", "answer": "an" },
+        { "before": "Die Kinder sind", "options": ["für", "von"], "after": "der Klassenfahrt begeistert.", "answer": "von" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sie bewirbt sich an einen Platz in der Ganztagsschule.", "answer": "Sie bewirbt sich um einen Platz in der Ganztagsschule." },
+        { "prompt": "Die Eltern sind zufrieden von der Note.", "answer": "Die Eltern sind zufrieden mit der Note." },
+        { "prompt": "Wir ärgern uns dafür, dass der Elternabend so lang ist.", "answer": "Wir ärgern uns darüber, dass der Elternabend so lang ist." },
+        { "prompt": "Wovon hängt der Preis ab? – Davon, wie viel Zeit haben wir.", "answer": "Wovon hängt der Preis ab? – Davon, wie viel Zeit wir haben." },
+        { "prompt": "Er ist stolz auf seinem Sohn.", "answer": "Er ist stolz auf seinen Sohn." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Sag einer Freundin: Die Ferien kommen bald, und du freust dich.", "answer": "Ich freue mich auf die Ferien." },
+        { "cue": "Du hast ein Problem mit dem Essen und sagst es der Lehrerin höflich. Fang an: Ich möchte mich …", "answer": "Ich möchte mich über das Essen beschweren." },
+        { "cue": "Sag, dass der Preis der Klassenfahrt dir nicht gefällt.", "answer": "Ich bin mit dem Preis nicht zufrieden." },
+        { "cue": "Jemand fragt: „Wer bringt die Getränke?“ Du machst das. (sich kümmern)", "answer": "Ich kümmere mich um die Getränke." },
+        { "cue": "Die Note hängt von etwas ab. Frag die Lehrerin danach.", "answer": "Wovon hängt die Note ab?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen Eltern bei Entscheidungen der Schule mitbestimmen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Eltern bei wichtigen Fragen gefragt werden sollen. Einerseits sind sie dafür verantwortlich, dass ihre Kinder gut lernen. Ein Beispiel: Beim Elternabend stimmen alle darüber ab, wie teuer die Klassenfahrt sein darf. Deshalb bin ich dafür, dass der Elternbeirat die Eltern vor jeder Entscheidung fragt." }
+  ]
+}

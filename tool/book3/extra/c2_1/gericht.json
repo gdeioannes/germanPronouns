@@ -1,0 +1,450 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      1,
+      2
+    ],
+    "rule2": [
+      4,
+      6
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Nach dem Urteil",
+      "instruction": "Dr. Blum spricht mit seiner Anwältin. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Dr. Blum. Haben Sie das Urteil des Amtsgerichts erhalten?",
+        "Ja, gestern. Ich habe verloren. Was bedeutet das jetzt für mich?",
+        "Zunächst müssen Sie 4.000 Euro zahlen, dazu Verzugszinsen. Sonst steht bald der Gerichtsvollzieher vor der Tür.",
+        "Und mein Auto? Ich fürchte, man pfändet es.",
+        "Das ist möglich. Wir können aber Berufung einlegen oder mit der Gegenseite einen Vergleich schließen.",
+        "Ein Vergleich wäre mir lieber. Dann spare ich mir die Kosten für eine zweite Runde.",
+        "Gut, dann rufe ich morgen die Gegenseite an. Auf Wiedersehen, Herr Dr. Blum."
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "grid",
+      "title": "Nomen und Verb",
+      "instruction": "Schreib in die leeren Felder, was fehlt. Die erste Zeile zeigt dir das Muster.",
+      "head": [
+        "Nomen",
+        "Verb",
+        "Nomen",
+        "Verb"
+      ],
+      "rows": [
+        [
+          "die Klage",
+          "einreichen",
+          "die Insolvenz",
+          "anmelden"
+        ],
+        [
+          "der Einspruch",
+          {
+            "a": "einlegen"
+          },
+          "das Gesetz",
+          "verabschieden"
+        ],
+        [
+          "der Vergleich",
+          {
+            "a": "schließen"
+          },
+          "die Verordnung",
+          {
+            "a": "erlassen"
+          }
+        ],
+        [
+          "das Urteil",
+          {
+            "a": "fällen"
+          },
+          {
+            "a": "der Leitzins"
+          },
+          "anheben"
+        ]
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Verdichten",
+      "instruction": "Mal wird aus dem Relativsatz eine Wortgruppe vor dem Nomen, mal umgekehrt. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        {
+          "prompt": "Das Verfahren, das gegen eine Geldauflage eingestellt wurde, ist nicht mehr anhängig. → Das gegen eine Geldauflage …",
+          "answer": "Das gegen eine Geldauflage eingestellte Verfahren ist nicht mehr anhängig."
+        },
+        {
+          "prompt": "Der Betrag, der um 14,20 Euro zu hoch berechnet wurde, war unstreitig falsch. → Der um 14,20 Euro …",
+          "answer": "Der um 14,20 Euro zu hoch berechnete Betrag war unstreitig falsch."
+        },
+        {
+          "prompt": "Der vom Gericht geladene Zeuge sagte nur wenig. → Der Zeuge, der …",
+          "answer": "Der Zeuge, der vom Gericht geladen wurde, sagte nur wenig."
+        },
+        {
+          "prompt": "Die Klage, die seit März beim Amtsgericht anhängig ist, wird bald verhandelt. → Die seit März …",
+          "answer": "Die seit März beim Amtsgericht anhängige Klage wird bald verhandelt."
+        },
+        {
+          "prompt": "Die von Frau Huber eingereichte Klage ist anhängig. → Die Klage, die Frau Huber …",
+          "answer": "Die Klage, die Frau Huber eingereicht hat, ist anhängig."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Ein Streit um Geld",
+      "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": [
+        "zufolge",
+        "Trotz",
+        "erwirkte",
+        "stundete",
+        "Bei",
+        "sofern",
+        "Unstreitig",
+        "obsiegte"
+      ],
+      "text": "Der Streit um Dr. Blums Druckerei zog sich über zwei Jahre hin. Der Rechnung {1} schuldete er der Gegenseite 4.000 Euro. {2} des Einspruchs der Gegenseite {3} sein Anwalt einen Aufschub und verhinderte so, dass der Gerichtsvollzieher das Auto pfändete. Die Bank {4} ihm außerdem die Raten um ein halbes Jahr. {5} einem Streitwert von 4.000 Euro entschied sich Dr. Blum für einen Vergleich, {6} die Gegenseite die Verzugszinsen nicht verlangt. {7} war nur, dass die Zinsen zu hoch berechnet worden waren. Am Ende {8} er zwar nicht vollständig, aber er verlor auch nicht alles.",
+      "answers": [
+        "zufolge",
+        "Trotz",
+        "erwirkte",
+        "stundete",
+        "Bei",
+        "sofern",
+        "Unstreitig",
+        "obsiegte"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Sag es anders",
+      "instruction": "Schreib den Satz in der Sprache des Amtes oder mit dem festen Verb zum Nomen. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Ich hab den Bescheid gestern gekriegt. → Den Bescheid habe ich gestern …",
+          "answer": "Den Bescheid habe ich gestern erhalten."
+        },
+        {
+          "prompt": "Die Hausverwaltung kriegt das nicht hin. → Die Hausverwaltung kann das nicht …",
+          "answer": "Die Hausverwaltung kann das nicht bewerkstelligen."
+        },
+        {
+          "prompt": "Für den Streit hat Dr. Blum keine Kohle mehr. → Für den Streit fehlen Dr. Blum die …",
+          "answer": "Für den Streit fehlen Dr. Blum die Mittel."
+        },
+        {
+          "prompt": "Die Richterin guckt sich die Hefte an. (förmlich, mit „betrachten“) → Die Richterin …",
+          "answer": "Die Richterin betrachtet die Hefte."
+        },
+        {
+          "prompt": "Die Firma kann ihre Schulden nicht mehr zahlen. → Die Firma muss …",
+          "answer": "Die Firma muss Insolvenz anmelden."
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Nach der Verhandlung",
+      "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        {
+          "who": "Vroni",
+          "de": "Und? Wie war es am Amtsgericht? Hast du anständig geredet?"
+        },
+        {
+          "who": "Max",
+          "de": "Nur fast. Zweimal ist mir „gekriegt“ rausgerutscht. Dann habe ich dreimal „erhalten“ gesagt, und die Richterin hat gelächelt."
+        },
+        {
+          "who": "Vroni",
+          "de": "Und Frau Huber? Hat sie ihre Hefte mitgebracht?"
+        },
+        {
+          "who": "Max",
+          "de": "Siebzehn Stück. Der Anwalt der Gegenseite hat lange im ersten gelesen, dann hat er geflüstert und nachgegeben."
+        },
+        {
+          "who": "Vroni",
+          "de": "Dann ist der Streit vorbei?"
+        },
+        {
+          "who": "Max",
+          "de": "Für ihn vielleicht. Er wollte noch zwölf andere Häuser aus dem Spiel lassen. Frau Huber sagt nur: Das kriegen wir noch."
+        }
+      ],
+      "items": [
+        {
+          "de": "Max hat vor Gericht nicht die ganze Zeit das förmliche Wort benutzt.",
+          "answer": true
+        },
+        {
+          "de": "Frau Huber hat ihre Hefte zu Hause gelassen.",
+          "answer": false
+        },
+        {
+          "de": "Der Anwalt der Gegenseite hat im Gericht nachgegeben.",
+          "answer": true
+        },
+        {
+          "de": "Frau Huber ist einverstanden, die zwölf anderen Häuser aus dem Spiel zu lassen.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "match",
+      "title": "Was heißt das genau?",
+      "instruction": "Zieh eine Linie zwischen dem Satz und dem, was er genau meint.",
+      "left": [
+        "Die Gegenseite ist beweispflichtig.",
+        "Ich behalte mir weitere Schritte vor.",
+        "Wir einigen uns auf einen Vergleich.",
+        "Das Verfahren wurde gegen eine Geldauflage eingestellt.",
+        "Das Gericht hat die Klage abgewiesen."
+      ],
+      "right": [
+        "Man zahlt Geld, und das Gericht hört auf zu prüfen.",
+        "Sie muss selbst zeigen, dass ihre Behauptung stimmt.",
+        "Das Gericht hat dem Kläger nicht recht gegeben.",
+        "Beide geben nach, und der Streit ist beendet.",
+        "Man droht vorsichtig damit, noch mehr zu tun."
+      ],
+      "answers": [
+        1,
+        4,
+        3,
+        0,
+        2
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        {
+          "de": "Einspruch",
+          "cue": "Damit widerspricht man schriftlich einem Bescheid."
+        },
+        {
+          "de": "Vergleich",
+          "cue": "Beide Seiten geben nach, und der Prozess endet ohne Entscheidung."
+        },
+        {
+          "de": "Umsatz",
+          "cue": "Alles Geld, das eine Firma einnimmt, bevor die Kosten abgezogen sind."
+        },
+        {
+          "de": "Rendite",
+          "cue": "Was ein angelegtes Kapital in einem Jahr bringt, in Prozent gerechnet."
+        },
+        {
+          "de": "Urteil",
+          "cue": "Das entscheidet die Richterin am Ende des Prozesses."
+        },
+        {
+          "de": "Insolvenz",
+          "cue": "Die Firma kann ihre Rechnungen nicht mehr zahlen und muss es dem Gericht melden."
+        },
+        {
+          "de": "Streitwert",
+          "cue": "Diese Summe bestimmt, wie teuer ein Prozess wird."
+        },
+        {
+          "de": "Gewinn",
+          "cue": "Das bleibt einer Firma, wenn alle Kosten bezahlt sind."
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "cols": 1,
+      "title": "Für einen anderen Leser",
+      "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Bitte reichen Sie die Klage bis zum 1. Mai beim Amtsgericht ein. (Nachricht an eine Freundin, du) → Reich die Klage …",
+          "answer": "Reich die Klage bitte bis zum 1. Mai beim Amtsgericht ein."
+        },
+        {
+          "prompt": "Wenn Sie nicht erscheinen, müssen Sie mit Folgen rechnen. (Vorladung, mit einem Nomen) → Im Falle Ihres Ausbleibens …",
+          "answer": "Im Falle Ihres Ausbleibens müssen Sie mit Folgen rechnen."
+        },
+        {
+          "prompt": "Hausverwaltung verliert Streit um Hausmeisterkosten (Schlagzeile, als ganzer Satz) → Die Hausverwaltung hat …",
+          "answer": "Die Hausverwaltung hat den Streit um die Hausmeisterkosten verloren."
+        },
+        {
+          "prompt": "Kannst du mir bis Freitag sagen, ob du als Zeuge kommst? (Brief des Gerichts an Herrn Bell, Sie) → Bitte teilen Sie uns …",
+          "answer": "Bitte teilen Sie uns bis Freitag mit, ob Sie als Zeuge kommen."
+        },
+        {
+          "prompt": "Die Gegenseite ist beweispflichtig. (Erklärung für einen Freund, der nie vor Gericht war) → Die andere Seite muss …",
+          "answer": "Die andere Seite muss beweisen, was sie behauptet."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "circle",
+      "title": "Welches Wort passt?",
+      "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        {
+          "before": "Im Dezember machte der Laden 80.000 Euro",
+          "options": [
+            "Umsatz",
+            "Gewinn"
+          ],
+          "after": ", doch wenn die Kosten weg sind, bleibt davon kaum etwas übrig.",
+          "answer": "Umsatz"
+        },
+        {
+          "before": "Die Hausverwaltung hat die Klage gestern beim Amtsgericht",
+          "options": [
+            "eingereicht",
+            "eingelegt"
+          ],
+          "after": ".",
+          "answer": "eingereicht"
+        },
+        {
+          "before": "Im Brief des Amtes stand: Wir haben Ihre Unterlagen",
+          "options": [
+            "erhalten",
+            "gekriegt"
+          ],
+          "after": ".",
+          "answer": "erhalten"
+        },
+        {
+          "before": "Unter Freunden sagt man: Ich hab die Rechnung heute",
+          "options": [
+            "gekriegt",
+            "erhalten"
+          ],
+          "after": ".",
+          "answer": "gekriegt"
+        },
+        {
+          "before": "Frau Huber hat den Prozess",
+          "options": [
+            "obsiegt",
+            "gewonnen"
+          ],
+          "after": ".",
+          "answer": "gewonnen"
+        },
+        {
+          "before": "Die Bank hat ihm die Rate um drei Monate",
+          "options": [
+            "gestundet",
+            "gepfändet"
+          ],
+          "after": ".",
+          "answer": "gestundet"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "cols": 1,
+      "title": "Finde den Fehler",
+      "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        {
+          "prompt": "Frau Huber hat die Klage beim Amtsgericht eingelegt.",
+          "answer": "Frau Huber hat die Klage beim Amtsgericht eingereicht."
+        },
+        {
+          "prompt": "Die Gegenseite ist beweispflichtig, deshalb sie muss den Betrag belegen.",
+          "answer": "Die Gegenseite ist beweispflichtig, deshalb muss sie den Betrag belegen."
+        },
+        {
+          "prompt": "Sehr geehrte Frau Richterin, ich bitte dich, den Termin zu verlegen.",
+          "answer": "Sehr geehrte Frau Richterin, ich bitte Sie, den Termin zu verlegen."
+        },
+        {
+          "prompt": "Die Rendite ist die Summe aller Einnahmen einer Firma, bevor die Kosten weg sind.",
+          "answer": "Der Umsatz ist die Summe aller Einnahmen einer Firma, bevor die Kosten weg sind."
+        },
+        {
+          "prompt": "Die Richterin rügte dem Anwalt wegen seines Tons.",
+          "answer": "Die Richterin rügte den Anwalt wegen seines Tons."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        {
+          "cue": "Ein Freund fragt, was der Unterschied zwischen Umsatz und Gewinn ist. Fang an: Der Umsatz …",
+          "answer": "Der Umsatz ist alles, was hereinkommt; der Gewinn ist das, was übrig bleibt, wenn die Kosten weg sind."
+        },
+        {
+          "cue": "Die Richterin fragt dich, wann du die Ladung bekommen hast. Antworte förmlich: am Dienstag.",
+          "answer": "Ich habe die Ladung am Dienstag erhalten."
+        },
+        {
+          "cue": "Du widersprichst der Abrechnung der Hausverwaltung schriftlich und sagst vorsichtig, dass du noch mehr tun kannst.",
+          "answer": "Hiermit lege ich Einspruch ein und behalte mir weitere Schritte vor."
+        },
+        {
+          "cue": "Ein Freund sagt: „Wegen 14,20 Euro gehst du vor Gericht?“ Antworte mit einem Satz über das Prinzip.",
+          "answer": "Hier geht es ums Prinzip, nicht ums Geld."
+        },
+        {
+          "cue": "Ein Freund fragt, was aus der Firma von Dr. Blum wurde. Sie konnte nichts mehr zahlen. Sag es mit einem festen Paar aus Nomen und Verb.",
+          "answer": "Die Firma musste Insolvenz anmelden."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Deine Position",
+      "instruction": "Lohnt es sich, wegen 14,20 Euro zu klagen, wenn der Anwalt etwa 900 Euro kostet? Schreib vier Sätze.",
+      "items": [
+        {
+          "before": "Meiner Auffassung nach"
+        },
+        {
+          "before": "Das zeigt sich daran, dass"
+        },
+        {
+          "before": "Man könnte allerdings einwenden, dass"
+        },
+        {
+          "before": "Unter dem Strich gilt deshalb:"
+        }
+      ],
+      "model": "Meiner Auffassung nach lohnt sich der Prozess, auch wenn der Streitwert winzig ist. Das zeigt sich daran, dass die Hausverwaltung denselben Fehler vermutlich bei allen Häusern gemacht hat und erst ein Urteil sie bremst. Man könnte allerdings einwenden, dass die Anwaltskosten viel höher sind als der Betrag und der Streit sich deshalb nicht rechnet. Unter dem Strich gilt deshalb: Wer nur sein Geld zurückbekommen will, sollte eine Schlichtung suchen; wer ein Prinzip durchsetzen will, darf klagen, muss die Kosten aber tragen können."
+    }
+  ]
+}

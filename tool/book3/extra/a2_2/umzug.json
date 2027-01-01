@@ -1,0 +1,110 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Treppenhaus", "instruction": "A new neighbour meets Frau Bauer on the stairs. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Ich bin gerade umgezogen. Mein Name ist Kern.",
+        "Willkommen im Haus, Herr Kern! Ich bin Frau Bauer.",
+        "Kann ich helfen? Wohin mit der Kiste?",
+        "Stellen Sie sie bitte neben die Tür.",
+        "Und der Sessel? Er steht noch im Treppenhaus.",
+        "Den stellen Sie ins Wohnzimmer, unter das Fenster.",
+        "Danke, Frau Bauer! Das ist aber nett."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Wo? Unter …", "instruction": "Write where each thing is. Use unter and dem or der.",
+      "head": ["the", "Wo?", "the", "Wo?"],
+      "rows": [
+        ["der Tisch", "unter dem Tisch", "die Lampe", { "a": "unter der Lampe" }],
+        ["das Bett", { "a": "unter dem Bett" }, "die Treppe", { "a": "unter der Treppe" }],
+        ["der Teppich", { "a": "unter dem Teppich" }, "die Kommode", { "a": "unter der Kommode" }],
+        ["das Sofa", { "a": "unter dem Sofa" }, "die Decke", { "a": "unter der Decke" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["stellen", "die", "Wir", "auf", "Lampe", "Regal", "das", "."], "answer": "Wir stellen die Lampe auf das Regal." },
+        { "tiles": ["den", "stellen", "Wohin", "Sessel", "wir", "?"], "answer": "Wohin stellen wir den Sessel?" },
+        { "tiles": ["hängt", "der", "Bild", "Das", "an", "Wand", "."], "answer": "Das Bild hängt an der Wand." },
+        { "tiles": ["Kiste", "trage", "ins", "die", "Ich", "Schlafzimmer", "."], "answer": "Ich trage die Kiste ins Schlafzimmer." },
+        { "tiles": ["das", "neben", "Steht", "Schrank", "dem", "Regal", "?"], "answer": "Steht das Regal neben dem Schrank?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["lege", "steht", "hänge", "liegt", "stelle", "hängt"],
+      "text": "Hallo, hier ist Lena. Mein Zimmer ist klein, aber gemütlich. Der Tisch {1} am Fenster. Der Teppich {2} vor dem Bett. Über dem Bett {3} ein Bild. Heute {4} ich die Vase auf das Regal. Die Jacke {5} ich aufs Bett. Und die Lampe {6} ich an die Decke.",
+      "answers": ["steht", "liegt", "hängt", "stelle", "lege", "hänge"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Schrank", "das Regal", "die Kommode", "der Balkon"], "answer": "der Balkon" },
+        { "words": ["stellen", "legen", "hängen", "die Wand"], "answer": "die Wand" },
+        { "words": ["der Flur", "die Küche", "das Schlafzimmer", "das Bett"], "answer": "das Bett" },
+        { "words": ["der Boden", "der Keller", "der Teppich", "die Treppe"], "answer": "der Teppich" },
+        { "words": ["auf", "unter", "hinter", "schwer"], "answer": "schwer" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die neue Wohnung", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Jonas", "de": "Hallo Lena! Wie ist die neue Wohnung?" },
+        { "who": "Lena", "de": "Traumhaft! Aber im Flur ist alles chaotisch." },
+        { "who": "Jonas", "de": "Wo steht dein Bett?" },
+        { "who": "Lena", "de": "Im Schlafzimmer, neben dem Fenster. Die Lampe hängt über dem Bett." },
+        { "who": "Jonas", "de": "Und das Sofa?" },
+        { "who": "Lena", "de": "Es steht noch im Treppenhaus. Kannst du mal helfen?" }
+      ],
+      "items": [
+        { "de": "Lena findet die Wohnung schön.", "answer": true },
+        { "de": "Das Bett steht im Flur.", "answer": false },
+        { "de": "Die Lampe hängt über dem Bett.", "answer": true },
+        { "de": "Das Sofa steht schon im Wohnzimmer.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Sofa", "Tisch", "Lampe", "Bett", "Schrank", "Kommode", "Regal", "Teppich", "Kiste", "Bild", "Treppe", "Stuhl"],
+      "columns": ["der", "die", "das"],
+      "answers": [2, 0, 1, 2, 0, 1, 2, 0, 1, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Sessel", "image": "sessel" }, { "de": "Balkon", "image": "balkon" }, { "de": "Treppe", "image": "treppe" },
+        { "de": "Schrank", "image": "schrank" }, { "de": "Fenster", "image": "fenster" }, { "de": "Teppich", "image": "teppich" },
+        { "de": "Lampe", "image": "lampe" }, { "de": "Kiste", "image": "kiste" }, { "de": "Sofa", "image": "sofa" },
+        { "de": "Regal", "image": "regal" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Zettel für die Nachbarn", "instruction": "Read the note and fill in the boxes.",
+      "text": "Liebe Nachbarn, am Samstag ziehe ich um. Der Umzugswagen steht von acht bis zwölf Uhr vor dem Haus. Die Kisten stelle ich in den Keller. Das Sofa trage ich ins Wohnzimmer. Es tut mir leid, wenn es laut ist. Viele Grüße, Tom Weber",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Tom Weber" },
+        { "label": "Wann zieht er um?", "answer": "am Samstag" },
+        { "label": "Wo steht der Umzugswagen?", "answer": "vor dem Haus" },
+        { "label": "Wohin stellt er die Kisten?", "answer": "in den Keller" },
+        { "label": "Was trägt er ins Wohnzimmer?", "answer": "das Sofa" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "The lamp hangs over the table.", "answer": "Die Lampe hängt über dem Tisch." },
+        { "prompt": "I put the chair at the table.", "answer": "Ich stelle den Stuhl an den Tisch." },
+        { "prompt": "I lay the carpet on the floor.", "answer": "Ich lege den Teppich auf den Boden." },
+        { "prompt": "The bed stands between the cupboard and the door.", "answer": "Das Bett steht zwischen dem Schrank und der Tür." },
+        { "prompt": "We carry the table into the kitchen.", "answer": "Wir tragen den Tisch in die Küche." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with dem, den, der or die, or with stehen and stellen. Write the line correctly.",
+      "items": [
+        { "prompt": "Das Bild hängt an die Wand.", "answer": "Das Bild hängt an der Wand." },
+        { "prompt": "Ich stehe das Sofa ins Wohnzimmer.", "answer": "Ich stelle das Sofa ins Wohnzimmer." },
+        { "prompt": "Die Schuhe stehen neben den Tür.", "answer": "Die Schuhe stehen neben der Tür." },
+        { "prompt": "Max legt das Buch auf dem Tisch.", "answer": "Max legt das Buch auf den Tisch." },
+        { "prompt": "Wir stellen die Kiste in dem Keller.", "answer": "Wir stellen die Kiste in den Keller." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask where this should go.", "answer": "Wo soll das hin?" },
+        { "cue": "Say that the lamp hangs on the ceiling.", "answer": "Die Lampe hängt an der Decke." },
+        { "cue": "Say that you put the box on the floor.", "answer": "Ich stelle die Kiste auf den Boden." },
+        { "cue": "Ask a friend to give you a hand.", "answer": "Kannst du mal helfen?" },
+        { "cue": "Say that the picture hangs crooked.", "answer": "Das Bild hängt schief." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wo steht dein Bett? Und was hängt an der Wand?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Mein Bett steht" },
+        { "before": "An der Wand hängt" },
+        { "before": "Morgen stelle ich" }
+      ],
+      "model": "Mein Bett steht neben dem Fenster. An der Wand hängt ein Bild. Morgen stelle ich die Lampe auf den Tisch." }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Gespräch auf der Messe", "instruction": "Eine Moderatorin spricht mit einem Autor. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Herzlich willkommen auf der Leipziger Buchmesse! Heute spreche ich mit dem Autor Tomas Weber.",
+        "Guten Tag, ich freue mich, hier zu sein.",
+        "Ihr neuer Roman ist soeben erschienen. Worum geht es?",
+        "Um einen Lehrer, der seine Stelle verliert, obwohl er nie einen Fehler gemacht hat.",
+        "Die Kritiker loben die Sprache, bemängeln aber die Handlung. Was sagen Sie dazu?",
+        "Die Handlung ist einfach, das stimmt. Trotzdem lesen die Leute das Buch in einem Zug.",
+        "Vielen Dank, Herr Weber, und viel Erfolg heute auf der Messe!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Wo steht das Verb?", "instruction": "Ergänze die leeren Felder. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Wort", "Das Verb steht", "Das ist ein"],
+      "rows": [
+        ["obwohl", "am Ende", "Nebensatz"],
+        ["trotzdem", { "a": "an Stelle 2" }, { "a": "Hauptsatz" }],
+        ["obgleich", { "a": "am Ende" }, "Nebensatz"],
+        ["dennoch", "an Stelle 2", { "a": "Hauptsatz" }],
+        ["so … auch", { "a": "am Ende" }, { "a": "Nebensatz" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["gefällt es mir", "Buch", "lang", "das", ",", "Obwohl", "ist", "."], "answer": "Obwohl das Buch lang ist, gefällt es mir." },
+        { "tiles": ["auch", "es", "ich", "spät", "So", "war", ",", "las", "weiter", "."], "answer": "So spät es auch war, ich las weiter." },
+        { "tiles": ["die", "Roman", "Im", "langen", "ist", "Zeitschrift", "zum", "kurz", "Gegensatz", "."], "answer": "Im Gegensatz zum langen Roman ist die Zeitschrift kurz." },
+        { "tiles": ["trotzdem lese", "dünn", "Die", "ist", ",", "weiter", "Handlung", "ich", "."], "answer": "Die Handlung ist dünn, trotzdem lese ich weiter." },
+        { "tiles": ["gehe", "regnet", "wenn", "Auch", "ich", "Lesung", "es", "zur", ",", "."], "answer": "Auch wenn es regnet, gehe ich zur Lesung." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Rezension", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["während", "So", "aber", "obwohl", "Im Gegensatz zum", "trotzdem", "dagegen", "zwar"],
+      "text": "Die Stadtzeitung schreibt ausführlich über Mayas Buch. Die 400 Exemplare sind fast verkauft, {1} der Verlag kaum Werbung gemacht hat. Der Rezensent lobt die Sprache: Sie ist {2} einfach, {3} sie trägt die ganze Geschichte. Die Handlung {4} ist dünn. Die erste Lieferung war in zwei Tagen weg, {5} die zweite noch im Regal liegt. Das Ende ist absehbar; {6} liest man bis zur letzten Seite. {7} einfach das Buch auch wirkt, es sagt viel über das Leben in Leipzig. {8} ersten Buch der Autorin ist dieses weniger lustig.",
+      "answers": ["obwohl", "zwar", "aber", "dagegen", "während", "trotzdem", "So", "Im Gegensatz zum"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Der Roman ist lang, aber er fesselt mich. → So lang …", "answer": "So lang der Roman auch ist, er fesselt mich." },
+        { "prompt": "Maya ist enttäuscht, obwohl die Kritik gut ist. → Die Kritik ist gut. Dennoch …", "answer": "Die Kritik ist gut. Dennoch ist Maya enttäuscht." },
+        { "prompt": "Obwohl es regnete, kamen viele Leser. → Trotz …", "answer": "Trotz des Regens kamen viele Leser." },
+        { "prompt": "Die Leser sind jung, die Kritiker sind alt. → Während …", "answer": "Während die Leser jung sind, sind die Kritiker alt." },
+        { "prompt": "Anders als der erste Band ist der zweite schwach. → Im Gegensatz …", "answer": "Im Gegensatz zum ersten Band ist der zweite schwach." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Messe", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Und? Wie war die Leipziger Buchmesse?" },
+        { "who": "Lena", "de": "Voll! Obwohl es in Strömen regnete, standen die Leute draußen Schlange." },
+        { "who": "Max", "de": "Hast du den neuen Roman von Tomas Weber bekommen?" },
+        { "who": "Lena", "de": "Ja, das letzte Exemplar. Zwar ist es dick, aber alle Kritiken loben es." },
+        { "who": "Max", "de": "Und? Gefällt es dir?" },
+        { "who": "Lena", "de": "Die ersten hundert Seiten sind langatmig. Trotzdem lese ich weiter, weil mich die Figuren fesseln." }
+      ],
+      "items": [
+        { "de": "Lena hat den Roman gekauft, obwohl er dick ist.", "answer": true },
+        { "de": "Am Tag der Messe war es trocken in Leipzig.", "answer": false },
+        { "de": "Lena wird das Buch wahrscheinlich zu Ende lesen.", "answer": true },
+        { "de": "Lena findet den Anfang des Romans besonders spannend.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Anfang und Ende", "instruction": "Zieh eine Linie zwischen den Satzteilen, die zusammen passen.",
+      "left": ["Obwohl es in Strömen regnet,", "Im Gegensatz zum ersten Band", "So dünn die Handlung auch ist,", "Die Kritikerin lobt die Sprache,", "Während Lena Krimis liebt,"],
+      "right": ["bemängelt aber das Ende.", "liest Max nur Romane.", "kommen viele zur Lesung.", "die Leser lesen bis zur letzten Seite.", "ist der zweite viel lustiger."],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Verlag", "cue": "Die Firma, die Bücher macht und verkauft." },
+        { "de": "Lesung", "cue": "Ein Abend, an dem eine Autorin Seiten aus ihrem Buch vor Publikum spricht." },
+        { "de": "Handlung", "cue": "Das, was in einer Geschichte passiert, von Anfang bis Ende." },
+        { "de": "Rezension", "cue": "Ein Text in der Zeitung, in dem jemand seine Meinung über ein Buch schreibt." },
+        { "de": "Exemplar", "cue": "Ein Buch von vielen gleichen Büchern." },
+        { "de": "Schauplatz", "cue": "Der Ort, an dem eine Geschichte spielt." },
+        { "de": "Absatz", "cue": "Ein Stück Text, nach dem eine neue Zeile beginnt." },
+        { "de": "Lob", "cue": "Freundliche Worte, wenn jemand etwas gut gemacht hat." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: aus du wird Sie, aus Sie wird du, aus einem lockeren Satz wird ein geschriebener und umgekehrt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Hast du noch ein Exemplar von dem Roman? → Haben Sie …", "answer": "Haben Sie noch ein Exemplar von dem Roman?" },
+        { "prompt": "Könnten Sie mir das Buch bitte bestellen? → Kannst du …", "answer": "Kannst du mir das Buch bitte bestellen?" },
+        { "prompt": "Das Buch ist zwar lang, aber ich habe es in einem Zug gelesen. → Obwohl das Buch …", "answer": "Obwohl das Buch lang ist, habe ich es in einem Zug gelesen." },
+        { "prompt": "Obwohl die Handlung absehbar ist, hat die Kritikerin das Buch gelobt. → Die Handlung ist absehbar. Trotzdem …", "answer": "Die Handlung ist absehbar. Trotzdem hat die Kritikerin das Buch gelobt." },
+        { "prompt": "Schreib mir bitte, wann die Lesung beginnt. → Schreiben Sie …", "answer": "Schreiben Sie mir bitte, wann die Lesung beginnt." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Es war absehbar, wie es endet.", "options": ["Trotzdem", "Obwohl"], "after": "habe ich bis zum Schluss gelesen.", "answer": "Trotzdem" },
+        { "before": "", "options": ["Obwohl", "Trotzdem"], "after": "die Kritik schlecht war, wurde das Buch ein Erfolg.", "answer": "Obwohl" },
+        { "before": "", "options": ["Trotz", "Obwohl"], "after": "der schlechten Kritik wurde das Buch ein Erfolg.", "answer": "Trotz" },
+        { "before": "Die Städte wachsen,", "options": ["während", "obwohl"], "after": "die Dörfer schrumpfen.", "answer": "während" },
+        { "before": "", "options": ["So", "Obwohl"], "after": "spannend der Krimi auch beginnt, er verliert in der Mitte an Kraft.", "answer": "So" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Obwohl das Buch ist lang, lese ich es gern.", "answer": "Obwohl das Buch lang ist, lese ich es gern." },
+        { "prompt": "Trotz die hohen Preise kaufen viele Leser das Buch.", "answer": "Trotz der hohen Preise kaufen viele Leser das Buch." },
+        { "prompt": "So langweilig die Handlung ist auch, die Sprache ist schön.", "answer": "So langweilig die Handlung auch ist, die Sprache ist schön." },
+        { "prompt": "Die Preise steigen, dagegen die Löhne bleiben gleich.", "answer": "Die Preise steigen, dagegen bleiben die Löhne gleich." },
+        { "prompt": "Obwohl der Roman lang war, ich habe ihn in einem Zug gelesen.", "answer": "Obwohl der Roman lang war, habe ich ihn in einem Zug gelesen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Ein Buch ist lang, aber du liest es gern. Räum das zuerst ein. Fang an: Zwar …", "answer": "Zwar ist das Buch lang, aber ich lese es gern." },
+        { "cue": "Erzähl von einem Film, der dich enttäuscht hat, obwohl alle ihn gelobt haben. Benutze obwohl.", "answer": "Obwohl alle den Film gelobt haben, hat er mich enttäuscht." },
+        { "cue": "Vergleiche einen langen Roman mit einer kurzen Zeitschrift. Benutze im Gegensatz zu.", "answer": "Im Gegensatz zum Roman ist die Zeitschrift kurz." },
+        { "cue": "Sag, dass sich eine Reise nach Leipzig lohnt, egal wie teuer sie ist. Fang an: So teuer …", "answer": "So teuer die Reise nach Leipzig auch ist, sie lohnt sich." },
+        { "cue": "Leipzig ist laut, deine Stadt ist ruhig. Stell beides gegenüber. Benutze dagegen.", "answer": "Leipzig ist laut, meine Stadt dagegen ist ruhig." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Kaufst du Bücher wegen einer Rezension? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man sich nicht allein auf Rezensionen verlassen sollte. Einerseits tadeln Kritiker oft genau das, was andere Leser lieben. Ein Beispiel: So schlecht die Kritik auch war, ich habe den Roman in einem Zug gelesen. Deshalb lese ich eine Rezension gern, entscheide aber am Ende selbst." }
+  ]
+}

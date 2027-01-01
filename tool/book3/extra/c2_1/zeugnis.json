@@ -1,0 +1,449 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      2,
+      3
+    ],
+    "rule2": [
+      4,
+      5,
+      6
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Das Zeugnisgespräch",
+      "instruction": "Herr Kaya spricht mit der Personalchefin über sein Zeugnis. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Weber. Ich möchte mit Ihnen über mein Zeugnis sprechen.",
+        "Gern, Herr Kaya. Der Entwurf ist fertig, und er ist, wie es das Arbeitsrecht verlangt, vom Wohlwollen getragen.",
+        "Darf ich ihn sehen? Ich möchte wissen, wie ich dastehe.",
+        "Bitte sehr: „Er erledigte die ihm übertragenen Aufgaben stets zu unserer vollsten Zufriedenheit.“",
+        "Das klingt ausgezeichnet. Steht sonst noch etwas Besonderes darin?",
+        "Nur, dass Sie durch Ihre Geselligkeit zur Verbesserung des Betriebsklimas beigetragen haben.",
+        "Dann weiß ich, was ich vor meiner Bewerbung noch ändern lasse. Vielen Dank, Frau Weber."
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "grid",
+      "title": "Warm, neutral, kalt",
+      "instruction": "Schreib in die leeren Felder, was fehlt. Die erste Zeile zeigt dir das Muster.",
+      "head": [
+        "warm",
+        "neutral",
+        "kalt"
+      ],
+      "rows": [
+        [
+          "sparsam",
+          "—",
+          "geizig"
+        ],
+        [
+          "rüstig",
+          {
+            "a": "alt"
+          },
+          "vergreist"
+        ],
+        [
+          {
+            "a": "wissbegierig"
+          },
+          "neugierig",
+          "aufdringlich"
+        ],
+        [
+          "der Duft",
+          "der Geruch",
+          {
+            "a": "der Gestank"
+          }
+        ],
+        [
+          "standhaft",
+          "—",
+          {
+            "a": "stur"
+          }
+        ]
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Verdichten",
+      "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        {
+          "prompt": "Nachdem er das Zeugnis gelesen hatte, schickte Jonas seine Bewerbung ab. → Nach dem Lesen …",
+          "answer": "Nach dem Lesen des Zeugnisses schickte Jonas seine Bewerbung ab."
+        },
+        {
+          "prompt": "Er hat das Betriebsklima verbessert, und das gefiel der Chefin. → Die Verbesserung …",
+          "answer": "Die Verbesserung des Betriebsklimas gefiel der Chefin."
+        },
+        {
+          "prompt": "Dass die Belegschaft ihn schätzte, half ihm beim Abschied. → Die Wertschätzung durch …",
+          "answer": "Die Wertschätzung durch die Belegschaft half ihm beim Abschied."
+        },
+        {
+          "prompt": "Er erledigte seine Aufgaben zur Zufriedenheit der Vorgesetzten. → Er erledigte seine Aufgaben so, dass …",
+          "answer": "Er erledigte seine Aufgaben so, dass die Vorgesetzten zufrieden waren."
+        },
+        {
+          "prompt": "Weil Jonas gesellig war, verbesserte sich das Betriebsklima. → Durch Jonas’ …",
+          "answer": "Durch Jonas’ Geselligkeit verbesserte sich das Betriebsklima."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Zwischen den Zeilen",
+      "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": [
+        "schlechthin",
+        "verklausuliert",
+        "keineswegs",
+        "schmeichelt",
+        "legte",
+        "nahe",
+        "Immerhin",
+        "durchaus"
+      ],
+      "text": "Das Arbeitszeugnis ist das Dokument {1}: Jeder bekommt eines, und kaum jemand kann es lesen. Weil das Arbeitsrecht Wohlwollen verlangt, wird Kritik {2}, bis sie wie Lob klingt. „Er war stets bemüht“ ist {3} ein Lob, sondern eine Vier. Dass das Zeugnis Jonas nicht {4}, überrascht Lena kaum. Die Chefin {5} ihm deshalb den Wechsel in eine andere Abteilung {6}. {7} hat er etwas gelernt: Das Zeugnis ist {8} nicht die ganze Wahrheit, aber man kann zwischen den Zeilen lesen.",
+      "answers": [
+        "schlechthin",
+        "verklausuliert",
+        "keineswegs",
+        "schmeichelt",
+        "legte",
+        "nahe",
+        "Immerhin",
+        "durchaus"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Sag es anders",
+      "instruction": "Schreib den Satz mit dem Wort, das die Aufgabe nennt oder das du im Kapitel gelernt hast. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Das ist überhaupt nicht sicher. → Das ist durchaus …",
+          "answer": "Das ist durchaus nicht sicher."
+        },
+        {
+          "prompt": "Die Firma hat 200 Leute entlassen. (freundlicher formuliert) → Die Firma hat 200 Mitarbeiter …",
+          "answer": "Die Firma hat 200 Mitarbeiter freigesetzt."
+        },
+        {
+          "prompt": "Die Regierung kürzt die Ausgaben. (so, wie die Regierung es nennt) → Die Regierung beschließt eine …",
+          "answer": "Die Regierung beschließt eine Reform."
+        },
+        {
+          "prompt": "Der Praktikant holt ungefragt Kaffee und will allen gefallen. (ein Wort aus diesem Kapitel) → Der Praktikant ist …",
+          "answer": "Der Praktikant ist beflissen."
+        },
+        {
+          "prompt": "Mehr als eine Drei ist nicht zu erwarten. → Zu erwarten ist …",
+          "answer": "Zu erwarten ist allenfalls eine Drei."
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Herr Kayas Zeugnis",
+      "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Hast du Herrn Kayas Zeugnis gesehen? Er zeigt es allen."
+        },
+        {
+          "who": "Max",
+          "de": "Ja, er ist stolz. „Er trug durch seine Geselligkeit zum guten Betriebsklima bei.“"
+        },
+        {
+          "who": "Lena",
+          "de": "Und steht auch etwas über seine Leistungen darin?"
+        },
+        {
+          "who": "Max",
+          "de": "Nur, dass er stets bemüht war. Und dass man sein Ausscheiden bedauert."
+        },
+        {
+          "who": "Lena",
+          "de": "Dann sollte es ihm jemand erklären."
+        },
+        {
+          "who": "Max",
+          "de": "Ich nicht. Ich will ihm die gute Laune nicht verderben."
+        }
+      ],
+      "items": [
+        {
+          "de": "Herr Kaya hält sein Zeugnis für gut.",
+          "answer": true
+        },
+        {
+          "de": "Im Zeugnis werden Herrn Kayas Leistungen ausdrücklich gelobt.",
+          "answer": false
+        },
+        {
+          "de": "Lena glaubt, dass Herr Kaya sein Zeugnis nicht richtig versteht.",
+          "answer": true
+        },
+        {
+          "de": "Max will Herrn Kaya das Zeugnis erklären.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "match",
+      "title": "Was heißt das genau?",
+      "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": [
+        "Wir bedauern ihr Ausscheiden sehr.",
+        "etwas verklausulieren",
+        "jemandem den Wechsel nahelegen",
+        "Das kann man so oder so lesen.",
+        "Mitarbeiter freisetzen"
+      ],
+      "right": [
+        "Es ist nicht klar, was gemeint ist.",
+        "Man hätte sie gern behalten.",
+        "Mitarbeiter entlassen und es freundlich nennen.",
+        "Kritik so verpacken, dass sie wie Lob klingt.",
+        "Jemandem deutlich zu verstehen geben, dass er gehen soll."
+      ],
+      "answers": [
+        1,
+        3,
+        4,
+        0,
+        2
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        {
+          "de": "Zeugnis",
+          "cue": "Darin bewertet eine Firma, wie gut jemand gearbeitet hat."
+        },
+        {
+          "de": "Belegschaft",
+          "cue": "Alle Menschen, die in einer Firma arbeiten."
+        },
+        {
+          "de": "Wohlwollen",
+          "cue": "Freundliche Haltung, die das Arbeitsrecht von einem Arbeitgeber verlangt."
+        },
+        {
+          "de": "Leerformel",
+          "cue": "Ein Satz, der schön klingt und nichts sagt."
+        },
+        {
+          "de": "Trennwand",
+          "cue": "Sie teilt im Großraumbüro den Raum in Bereiche und ist fest eingebaut."
+        },
+        {
+          "de": "Teppich",
+          "cue": "Er liegt auf dem Boden, und man hört darauf kaum Schritte."
+        },
+        {
+          "de": "tadellos",
+          "cue": "Daran hat man nichts auszusetzen."
+        },
+        {
+          "de": "gesellig",
+          "cue": "So nennt man jemanden, der gern unter Leuten ist und mit allen feiert."
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "cols": 1,
+      "title": "Für einen anderen Leser",
+      "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Er hat alles immer super hingekriegt. (Zeugnis, beste Note) → Er hat die ihm übertragenen Aufgaben …",
+          "answer": "Er hat die ihm übertragenen Aufgaben stets zu unserer vollsten Zufriedenheit erledigt."
+        },
+        {
+          "prompt": "Bitte senden Sie uns Ihr Zeugnis bis zum Ersten zu. (Nachricht an eine Kollegin, du) → Schick uns dein Zeugnis …",
+          "answer": "Schick uns dein Zeugnis bitte bis zum Ersten."
+        },
+        {
+          "prompt": "Firma setzt 200 Mitarbeiter frei (Schlagzeile, ehrlich, als ganzer Satz) → Die Firma hat 200 Mitarbeiter …",
+          "answer": "Die Firma hat 200 Mitarbeiter entlassen."
+        },
+        {
+          "prompt": "Er war stets bemüht. (ehrlich gesagt, Lena zu Jonas, du) → Du hast es versucht, …",
+          "answer": "Du hast es versucht, aber es hat nicht geklappt."
+        },
+        {
+          "prompt": "Sie ist aus der Firma gegangen. (letzter Satz im Zeugnis, mit einem Nomen) → Wir bedauern …",
+          "answer": "Wir bedauern ihr Ausscheiden."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "circle",
+      "title": "Welches Wort passt?",
+      "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        {
+          "before": "Die Chefin wollte ihn loben und schrieb: Er arbeitet stets",
+          "options": [
+            "gründlich",
+            "pedantisch"
+          ],
+          "after": ".",
+          "answer": "gründlich"
+        },
+        {
+          "before": "Seine Kollegen verdrehten die Augen und nannten ihn",
+          "options": [
+            "standhaft",
+            "stur"
+          ],
+          "after": ", weil er nie nachgab.",
+          "answer": "stur"
+        },
+        {
+          "before": "„Stets bemüht“ ist",
+          "options": [
+            "keineswegs",
+            "durchaus"
+          ],
+          "after": "ein Lob, sondern eine freundliche Vier.",
+          "answer": "keineswegs"
+        },
+        {
+          "before": "Die Klausel „zu unserer vollsten Zufriedenheit“ ist das Lob",
+          "options": [
+            "schlechthin",
+            "schlichtweg"
+          ],
+          "after": ".",
+          "answer": "schlechthin"
+        },
+        {
+          "before": "Für Jonas ist das Zeugnis",
+          "options": [
+            "geradezu",
+            "gerade"
+          ],
+          "after": "eine Frechheit.",
+          "answer": "geradezu"
+        },
+        {
+          "before": "Die Rede des Chefs war",
+          "options": [
+            "ausgesprochen",
+            "einigermaßen"
+          ],
+          "after": "langweilig: Ich habe selten so viel Gähnen gesehen.",
+          "answer": "ausgesprochen"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "cols": 1,
+      "title": "Finde den Fehler",
+      "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        {
+          "prompt": "Das Zeugnis schmeichelt ihn nicht.",
+          "answer": "Das Zeugnis schmeichelt ihm nicht."
+        },
+        {
+          "prompt": "Die Firma freistellte ihn bis zum Vertragsende.",
+          "answer": "Die Firma stellte ihn bis zum Vertragsende frei."
+        },
+        {
+          "prompt": "Wir wünschen ihr für die Zukunft alles Gutes.",
+          "answer": "Wir wünschen ihr für die Zukunft alles Gute."
+        },
+        {
+          "prompt": "Sehr geehrte Frau Lange, ich bitte dich, mein Zeugnis bis Freitag zu unterschreiben.",
+          "answer": "Sehr geehrte Frau Lange, ich bitte Sie, mein Zeugnis bis Freitag zu unterschreiben."
+        },
+        {
+          "prompt": "Das ist durchaus denkbar, aber keineswegs nicht sicher.",
+          "answer": "Das ist durchaus denkbar, aber keineswegs sicher."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        {
+          "cue": "Ein Kollege fragt, ob „stets bemüht“ ein Lob ist. Sag nein, mit einem starken Wort, und erkläre es. Fang an: Nein, das ist …",
+          "answer": "Nein, das ist keineswegs ein Lob: Es heißt, du hast es versucht, aber es hat nicht geklappt."
+        },
+        {
+          "cue": "Dein Kollege gibt nie nach. Sag es so, dass du ihn lobst.",
+          "answer": "Mein Kollege ist standhaft und gibt nicht nach."
+        },
+        {
+          "cue": "Die Firma will Leute entlassen. Sag es so, wie die Firma es sagen würde.",
+          "answer": "Wir müssen leider Mitarbeiter freisetzen."
+        },
+        {
+          "cue": "Jemand glaubt, das Zeugnis sei sicher gut. Widersprich ihm mit einem starken Nein. Fang an: Das ist …",
+          "answer": "Das ist keineswegs sicher."
+        },
+        {
+          "cue": "Dein Vorgesetzter hat dich gelobt, aber sein Satz bedeutet nichts. Sag einer Freundin, wie sehr das eine Leerformel war.",
+          "answer": "Das Lob war geradezu eine Leerformel."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Deine Position",
+      "instruction": "Soll ein Arbeitszeugnis wohlwollend oder ehrlich sein? Schreib vier Sätze.",
+      "items": [
+        {
+          "before": "Meiner Meinung nach sollte ein Zeugnis"
+        },
+        {
+          "before": "Ein Grund dafür ist, dass"
+        },
+        {
+          "before": "Dagegen lässt sich einwenden, dass"
+        },
+        {
+          "before": "Deshalb halte ich es für richtig,"
+        }
+      ],
+      "model": "Meiner Meinung nach sollte ein Zeugnis zuerst ehrlich sein und dann freundlich. Ein Grund dafür ist, dass die Geheimsprache niemandem hilft: Wer „stets bemüht“ liest, weiß nicht sicher, was gemeint ist. Dagegen lässt sich einwenden, dass ein ehrliches Zeugnis einem Menschen die Suche nach einer neuen Stelle schwer machen kann und dass das Gesetz das Wohlwollen aus gutem Grund verlangt. Deshalb halte ich es für richtig, Schwächen klar zu nennen, aber so, dass man auch die Stärken erkennt."
+    }
+  ]
+}

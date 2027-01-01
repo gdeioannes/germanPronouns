@@ -1,0 +1,99 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Aylas Tag", "instruction": "Ayla is a teacher. Number the lines of her day from 1 to 7.",
+      "lines": ["Am Morgen klingelt der Wecker um sechs.", "Ayla duscht und frühstückt.", "Um acht fährt sie mit dem Bus zur Arbeit.", "Von neun bis drei arbeitet sie.", "Am Nachmittag liest sie ein Buch.", "Am Abend kocht sie Pasta und hört Musik.", "Um elf schläft sie."] },
+    { "at": "rule1", "kind": "grid", "title": "Drei Verben", "instruction": "Fill in the table. Watch arbeiten with du, er · sie and ihr.",
+      "head": ["", "lernen", "spielen", "arbeiten"],
+      "rows": [
+        ["ich", "lerne", { "a": "spiele" }, { "a": "arbeite" }],
+        ["du", { "a": "lernst" }, "spielst", { "a": "arbeitest" }],
+        ["er · sie", { "a": "lernt" }, { "a": "spielt" }, "arbeitet"],
+        ["wir", { "a": "lernen" }, "spielen", { "a": "arbeiten" }],
+        ["ihr", "lernt", { "a": "spielt" }, { "a": "arbeitet" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Tee", "trinkt", "Am", "Lena", "Morgen", "."], "answer": "Am Morgen trinkt Lena Tee." },
+        { "tiles": ["die", "Um", "Bank", "öffnet", "neun", "."], "answer": "Um neun öffnet die Bank." },
+        { "tiles": ["am", "du", "Was", "Abend", "liest", "?"], "answer": "Was liest du am Abend?" },
+        { "tiles": ["mit", "Bus", "Tom", "Fährt", "dem", "?"], "answer": "Fährt Tom mit dem Bus?" },
+        { "tiles": ["Du", "Fußball", "spielst", "gern", "."], "answer": "Du spielst gern Fußball." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jonas schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["klingelt", "duscht", "isst", "fährt", "arbeitet", "schläft"],
+      "text": "Jonas wohnt in Hamburg. Am Morgen {1} der Wecker um sechs. Jonas {2} und {3} ein Brötchen. Dann {4} er mit dem Bus zur Arbeit. Er {5} von neun bis fünf. Am Abend ist er müde. Um elf {6} er.",
+      "answers": ["klingelt", "duscht", "isst", "fährt", "arbeitet", "schläft"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["das Frühstück", "das Mittagessen", "das Abendessen", "der Wecker"], "answer": "der Wecker" },
+        { "words": ["das Schiff", "der Bus", "der Zug", "die Lampe"], "answer": "die Lampe" },
+        { "words": ["am Morgen", "am Mittag", "am Abend", "um sieben"], "answer": "um sieben" },
+        { "words": ["lesen", "essen", "sehen", "der Fisch"], "answer": "der Fisch" },
+        { "words": ["immer", "oft", "nie", "schnell"], "answer": "schnell" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was machst du heute?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Was machst du heute?" },
+        { "who": "Lena", "de": "Ich arbeite bis fünf. Und du?" },
+        { "who": "Max", "de": "Ich bin heute frei. Ich nehme um zehn die Fähre." },
+        { "who": "Lena", "de": "Schön! Und am Abend?" },
+        { "who": "Max", "de": "Ich koche Pasta. Kommst du?" },
+        { "who": "Lena", "de": "Ja, ich komme um sieben. Ich esse gern Pasta!" }
+      ],
+      "items": [
+        { "de": "Lena arbeitet bis fünf.", "answer": true },
+        { "de": "Max arbeitet heute.", "answer": false },
+        { "de": "Max nimmt um zehn den Bus.", "answer": false },
+        { "de": "Lena kommt um sieben.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Hafen", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schiff", "image": "schiff" }, { "de": "Hafen", "image": "hafen" }, { "de": "Kran", "image": "kran" },
+        { "de": "Wecker", "image": "wecker" }, { "de": "Dusche", "image": "dusche" }, { "de": "Fisch", "image": "fisch" },
+        { "de": "Markt", "image": "cpd_markt" }, { "de": "Bus", "image": "bus" }, { "de": "Fahrrad", "image": "fahrrad" },
+        { "de": "Buch", "image": "buch" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Fischmarkt", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Fischmarkt Hamburg: Am Sonntag öffnet der Markt um fünf. Die Leute kaufen Fisch, Obst und Blumen. Um sieben spielt eine Band.",
+      "fields": [
+        { "label": "Tag", "answer": "Sonntag" },
+        { "label": "Der Markt öffnet um", "answer": "5 Uhr (fünf)" },
+        { "label": "Die Leute kaufen", "answer": "Fisch, Obst, Blumen" },
+        { "label": "Die Band spielt um", "answer": "7 Uhr (sieben)" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I work from nine to five.", "answer": "Ich arbeite von neun bis fünf." },
+        { "prompt": "What do you eat in the morning? (du)", "answer": "Was isst du am Morgen?" },
+        { "prompt": "He sleeps until twelve.", "answer": "Er schläft bis zwölf." },
+        { "prompt": "Do you see the ships? (du)", "answer": "Siehst du die Schiffe?" },
+        { "prompt": "We travel to work by bus.", "answer": "Wir fahren mit dem Bus zur Arbeit." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake in a verb. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich wohnst in Hamburg.", "answer": "Ich wohne in Hamburg." },
+        { "prompt": "Max fahrt mit dem Bus.", "answer": "Max fährt mit dem Bus." },
+        { "prompt": "Du arbeitst bis fünf.", "answer": "Du arbeitest bis fünf." },
+        { "prompt": "Lena esst ein Brötchen.", "answer": "Lena isst ein Brötchen." },
+        { "prompt": "Die Kinder spielt im Park.", "answer": "Die Kinder spielen im Park." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that the alarm clock rings at seven.", "answer": "Der Wecker klingelt um sieben." },
+        { "cue": "Say that you drink coffee in the morning.", "answer": "Am Morgen trinke ich Kaffee." },
+        { "cue": "Say that you like playing football.", "answer": "Ich spiele gern Fußball." },
+        { "cue": "Say that your friend sleeps until twelve.", "answer": "Mein Freund schläft bis zwölf." },
+        { "cue": "Ask a friend if he goes by bus.", "answer": "Fährst du mit dem Bus?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Was machst du am Morgen, am Mittag und am Abend?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am Morgen" },
+        { "before": "Am Mittag" },
+        { "before": "Am Abend" }
+      ],
+      "model": "Am Morgen trinke ich Kaffee und esse ein Brötchen. Am Mittag arbeite ich. Am Abend koche ich und höre Musik." }
+  ]
+}

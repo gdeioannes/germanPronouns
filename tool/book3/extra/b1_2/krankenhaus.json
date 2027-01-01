@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [4, 2], "rule2": [3, 0] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Auf der Aufnahme", "instruction": "Frau Weber kommt mit Knieschmerzen ins Krankenhaus. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Frau Weber. Ich bin Doktor Arslan. Wo tut es weh?",
+        "Mein Knie, Frau Doktor. Es tut seit gestern sehr weh.",
+        "Wir machen jetzt ein Röntgenbild, damit ich das Knie genau sehe.",
+        "Bekomme ich danach eine Tablette gegen die Schmerzen?",
+        "Ja, gleich danach. Sind Sie gegen etwas allergisch?",
+        "Ja, gegen Penicillin.",
+        "Gut, dass Sie das sagen. Dann suche ich eine andere Tablette. Gute Besserung!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Frage und Wort", "instruction": "Schreib das Wort, das in die Lücke passt. Die Frage steht links.",
+      "head": ["Frage", "Wort", "Satz"],
+      "rows": [
+        ["Wozu? (eine Person)", "um … zu", "Er trinkt Tee, um gesund zu werden."],
+        ["Wozu? (zwei Personen)", { "a": "damit" }, "Die Ärztin wartet, … der Patient schlafen kann."],
+        ["Wie?", { "a": "indem" }, "Man wird gesund, … man viel schläft."],
+        ["Mit welcher Folge?", { "a": "sodass" }, "Der Lärm war groß, … niemand schlafen konnte."],
+        ["Wie? (ohne etwas zu tun)", { "a": "ohne … zu" }, "Er ging, … sich zu verabschieden."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["weckt", "Fieber", ",", "ihn", "zu", "Lena", "um", "messen", "."], "answer": "Lena weckt ihn, um Fieber zu messen." },
+        { "tiles": ["erklärt", "damit", "Sie", "er", ",", "alles", "Angst", "keine", "hat", "."], "answer": "Sie erklärt alles, damit er keine Angst hat." },
+        { "tiles": ["schläft", "Das", "laut", "so", "Zimmer", "ist", ",", "dass", "niemand", "."], "answer": "Das Zimmer ist so laut, dass niemand schläft." },
+        { "tiles": ["viel", "Max", "sich", ",", "indem", "schläft", "er", "erholt", "."], "answer": "Max erholt sich, indem er viel schläft." },
+        { "tiles": ["liest", "Yilmaz", "die", "Statt", "Herr", "zu", "schlafen", ",", "Zeitung", "."], "answer": "Statt zu schlafen, liest Herr Yilmaz die Zeitung." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Nacht auf der Station", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["bis", "zu", "damit", "dass", "indem", "so", "sodass", "um"],
+      "text": "Lena arbeitet nachts auf der Station. Sie sagt den Besuchern: „Bitte geht um acht, {1} die Patienten schlafen können.“ Jede Stunde geht sie durch die Zimmer, {2} Fieber zu messen. Herrn Yilmaz hilft sie, {3} sie ihm ein Glas Wasser bringt. Heute Nacht war es {4} still, {5} sie sogar ihr Buch lesen konnte. Die Tablette half sofort, {6} Herr Yilmaz nach zehn Minuten schlief. Jetzt versucht er, noch ein bisschen {7} schlafen, und Lena bleibt bei ihm, {8} er eingeschlafen ist.",
+      "answers": ["damit", "um", "indem", "so", "dass", "sodass", "zu", "bis"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib aus den Sätzen einen neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Lena trinkt Kaffee. Sie will wach bleiben. → Lena trinkt Kaffee, um …", "answer": "Lena trinkt Kaffee, um wach zu bleiben." },
+        { "prompt": "Die Ärztin spricht langsam. Der Patient versteht dann alles. → Die Ärztin spricht langsam, damit der Patient …", "answer": "Die Ärztin spricht langsam, damit der Patient alles versteht." },
+        { "prompt": "Max bleibt fit. Er geht jeden Tag spazieren. → Max bleibt fit, indem er jeden Tag …", "answer": "Max bleibt fit, indem er jeden Tag spazieren geht." },
+        { "prompt": "Es war sehr laut. Niemand konnte schlafen. → Es war so laut, dass …", "answer": "Es war so laut, dass niemand schlafen konnte." },
+        { "prompt": "Er ging aus dem Zimmer. Er sagte nichts. → Er ging aus dem Zimmer, ohne etwas …", "answer": "Er ging aus dem Zimmer, ohne etwas zu sagen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Noch eine Nacht im Krankenhaus", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Bist du schon zu Hause? Du solltest doch gestern entlassen werden." },
+        { "who": "Max", "de": "Nein, ich bin noch hier. Die Ärztin will noch ein Röntgenbild machen, damit sie ganz sicher ist." },
+        { "who": "Lena", "de": "Hast du Schmerzen?" },
+        { "who": "Max", "de": "Nein, mir ist nur langweilig. Gestern bin ich so schnell mit dem Rollstuhl gefahren, dass die Pflegerin böse wurde." },
+        { "who": "Lena", "de": "Das war wohl keine gute Idee. Ich komme nach meiner Schicht vorbei, um dir Brötchen zu bringen." },
+        { "who": "Max", "de": "Bring bitte welche, die weich sind." }
+      ],
+      "items": [
+        { "de": "Max hat große Schmerzen.", "answer": false },
+        { "de": "Die Ärztin ist noch nicht ganz sicher, ob mit Max alles in Ordnung ist.", "answer": true },
+        { "de": "Die Pflegerin hat sich über die Fahrt mit dem Rollstuhl gefreut.", "answer": false },
+        { "de": "Lena besucht Max, bevor ihre Schicht beginnt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["Fieber", "eine Tablette", "das Bein", "sich von der Operation", "aus dem Krankenhaus"],
+      "right": ["entlassen werden", "messen", "erholen", "nehmen", "röntgen"],
+      "answers": [1, 3, 4, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Spritze", "cue": "Damit bekommt ein Patient Medizin, oft am Arm." },
+        { "de": "Tablette", "cue": "Du nimmst sie mit einem Glas Wasser, wenn du Schmerzen hast." },
+        { "de": "Rollstuhl", "cue": "Wer nicht laufen kann, sitzt darin und fährt." },
+        { "de": "Schicht", "cue": "So heißt die Zeit, in der eine Pflegerin nachts oder tags arbeitet." },
+        { "de": "Diagnose", "cue": "Das sagt die Ärztin, wenn sie weiß, welche Krankheit du hast." },
+        { "de": "Wunde", "cue": "Hier ist etwas kaputt, und es blutet." },
+        { "de": "Narkose", "cue": "Vor der Operation schläfst du tief, und es tut nicht weh." },
+        { "de": "Pflaster", "cue": "Man klebt es auf einen Kratzer." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Bleib bitte im Bett, damit dein Bein heilen kann.", "answer": "Bleiben Sie bitte im Bett, damit Ihr Bein heilen kann." },
+        { "prompt": "Können Sie mir etwas gegen die Schmerzen geben?", "answer": "Kannst du mir etwas gegen die Schmerzen geben?" },
+        { "prompt": "Schick deine Krankmeldung an deinen Chef, damit er sie rechtzeitig bekommt.", "answer": "Schicken Sie Ihre Krankmeldung an Ihren Chef, damit er sie rechtzeitig bekommt." },
+        { "prompt": "Es tut uns leid, dass Sie so lange warten mussten.", "answer": "Es tut uns leid, dass du so lange warten musstest." },
+        { "prompt": "Ruf uns an, wenn du die Besuchszeit nicht kennst.", "answer": "Rufen Sie uns an, wenn Sie die Besuchszeit nicht kennen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Lena geht ins Zimmer,", "options": ["um", "damit"], "after": "Fieber zu messen.", "answer": "um" },
+        { "before": "Die Ärztin spricht langsam,", "options": ["um", "damit"], "after": "der Patient alles versteht.", "answer": "damit" },
+        { "before": "Man schläft besser,", "options": ["indem", "sodass"], "after": "man abends das Handy ausschaltet.", "answer": "indem" },
+        { "before": "Die Tablette half schnell,", "options": ["indem", "sodass"], "after": "Max bald schlief.", "answer": "sodass" },
+        { "before": "Das Essen war", "options": ["so", "sehr"], "after": "kalt, dass Herr Yilmaz es nicht essen wollte.", "answer": "so" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Lena geht ins Zimmer, damit Fieber zu messen.", "answer": "Lena geht ins Zimmer, um Fieber zu messen." },
+        { "prompt": "Die Pflegerin öffnet das Fenster, um frische Luft ins Zimmer kommt.", "answer": "Die Pflegerin öffnet das Fenster, damit frische Luft ins Zimmer kommt." },
+        { "prompt": "Man erholt sich, indem man schläft viel.", "answer": "Man erholt sich, indem man viel schläft." },
+        { "prompt": "Es war so laut, das niemand schlafen konnte.", "answer": "Es war so laut, dass niemand schlafen konnte." },
+        { "prompt": "Die Suppe war so kalt, damit Max sie nicht essen konnte.", "answer": "Die Suppe war so kalt, dass Max sie nicht essen konnte." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erkläre Herrn Yilmaz, wozu er liegen bleiben muss. Die Wunde soll heilen.", "answer": "Sie müssen liegen bleiben, damit die Wunde heilt." },
+        { "cue": "Sag, wie du dich nach einer Operation erholst.", "answer": "Ich erhole mich, indem ich viel schlafe." },
+        { "cue": "Sag der Ärztin, wie laut es im Flur ist und dass deshalb niemand schlafen kann.", "answer": "Es ist laut im Flur, sodass niemand schlafen kann." },
+        { "cue": "Sag, wozu du einen Rollstuhl brauchst.", "answer": "Ich brauche einen Rollstuhl, um zum Ausgang zu kommen." },
+        { "cue": "Sag, wie das Essen im Krankenhaus ist: Es ist kalt, und du kannst es nicht essen.", "answer": "Das Essen ist so kalt, dass ich es nicht essen kann." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen Besucher jederzeit ins Krankenhaus kommen dürfen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Besucher nur am Nachmittag kommen sollten. Einerseits freuen sich die Patienten über Blumen und Gespräche. Ein Beispiel: Herr Yilmaz war so müde, dass er mitten im Gespräch einschlief. Deshalb sollte es feste Besuchszeiten geben, damit alle schlafen können." }
+  ]
+}

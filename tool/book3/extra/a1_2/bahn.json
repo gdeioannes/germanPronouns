@@ -1,0 +1,98 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Bahnhof", "instruction": "Two strangers talk on the platform. Number the lines from 1 to 7.",
+      "lines": ["Entschuldigung, wie spät ist es?", "Es ist Viertel vor acht.", "Danke. Wann fährt der Zug nach Köln?", "Um acht Uhr fünfzehn, von Gleis vier.", "Dann habe ich noch Zeit für einen Kaffee.", "Der Kiosk ist dort. Gute Fahrt!", "Danke, tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "Die Uhr", "instruction": "Write each time in words, the way you say it.",
+      "head": ["clock", "you say", "clock", "you say"],
+      "rows": [
+        ["7:15", "Viertel nach sieben", "10:30", { "a": "halb elf" }],
+        ["4:45", { "a": "Viertel vor fünf" }, "6:10", { "a": "zehn nach sechs" }],
+        ["11:50", { "a": "zehn vor zwölf" }, "12:30", { "a": "halb eins" }],
+        ["3:05", { "a": "fünf nach drei" }, "2:45", { "a": "Viertel vor drei" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["fährt", "Um", "der", "zehn", "halb", "Zug", "."], "answer": "Um halb zehn fährt der Zug." },
+        { "tiles": ["es", "Wie", "ist", "spät", "?"], "answer": "Wie spät ist es?" },
+        { "tiles": ["Gleis", "der", "nach", "sieben", "Zug", "fährt", "Hamburg", "Von", "."], "answer": "Von Gleis sieben fährt der Zug nach Hamburg." },
+        { "tiles": ["Minuten", "hat", "Verspätung", "Der", "vierzig", "Zug", "."], "answer": "Der Zug hat vierzig Minuten Verspätung." },
+        { "tiles": ["Fahrkartenautomat", "ist", "der", "Wo", "?"], "answer": "Wo ist der Fahrkartenautomat?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Sven wartet", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Viertel", "halb", "Gleis", "Verspätung", "Fahrkarte", "Kiosk"],
+      "text": "Ich heiße Sven und warte am Bahnhof. Es ist {1} nach acht. Mein Zug fährt um {2} neun, von {3} vier. Leider hat der Zug zehn Minuten {4}. Ich habe eine {5} und kaufe einen Kaffee am {6}.",
+      "answers": ["Viertel", "halb", "Gleis", "Verspätung", "Fahrkarte", "Kiosk"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Viertel", "halb", "nach", "Kiosk"], "answer": "Kiosk" },
+        { "words": ["der Morgen", "der Mittag", "der Abend", "der Bahnhof"], "answer": "der Bahnhof" },
+        { "words": ["laufen", "warten", "verpassen", "die Durchsage"], "answer": "die Durchsage" },
+        { "words": ["die Uhr", "die Minute", "die Stunde", "der Koffer"], "answer": "der Koffer" },
+        { "words": ["der Koffer", "die Tasche", "das Gepäck", "der Kiosk"], "answer": "der Kiosk" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Zug hat Verspätung", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Maya! Wo seid ihr? Es ist schon zehn Uhr." },
+        { "who": "Maya", "de": "Wir sind am Bahnhof. Der Zug hat vierzig Minuten Verspätung." },
+        { "who": "Lena", "de": "Oh nein! Wann fährt er jetzt?" },
+        { "who": "Maya", "de": "Um Viertel nach elf, von Gleis acht. Max kauft einen Kaffee am Kiosk." },
+        { "who": "Lena", "de": "Kein Problem. Ich warte am Bahnhof. Wann kommt ihr an?" },
+        { "who": "Maya", "de": "Um ein Uhr. Tschüss!" }
+      ],
+      "items": [
+        { "de": "Der Zug hat Verspätung.", "answer": true },
+        { "de": "Der Zug fährt von Gleis acht.", "answer": true },
+        { "de": "Maya kauft einen Kaffee.", "answer": false },
+        { "de": "Der Zug fährt um zehn Uhr.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Die Bahnhofshalle", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Bahnhof", "image": "bahnhof" }, { "de": "Koffer", "image": "koffer" }, { "de": "Zug", "image": "cpd_zug" },
+        { "de": "Uhr", "image": "uhr" }, { "de": "Kiosk", "image": "kiosk" }, { "de": "Treppe", "image": "treppe" },
+        { "de": "Tasche", "image": "tasche" }, { "de": "Fahrkarte", "image": "fahrkarte" }, { "de": "Schild", "image": "schild" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Auskunft", "instruction": "Read the note from the information desk and fill in the card.",
+      "text": "Der nächste Zug nach Köln fährt um Viertel vor zwölf von Gleis sechs. Er fährt direkt und hat keine Verspätung.",
+      "fields": [
+        { "label": "Wohin?", "answer": "Köln" },
+        { "label": "Um wie viel Uhr?", "answer": "11:45 (Viertel vor zwölf)" },
+        { "label": "Welches Gleis?", "answer": "6 (sechs)" },
+        { "label": "Verspätung?", "answer": "keine" }
+      ],
+      "own": "Deine Reise" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "It is a quarter to eight.", "answer": "Es ist Viertel vor acht." },
+        { "prompt": "The train to Hamburg leaves from platform three.", "answer": "Der Zug nach Hamburg fährt von Gleis drei." },
+        { "prompt": "The train has a delay of ten minutes.", "answer": "Der Zug hat zehn Minuten Verspätung." },
+        { "prompt": "I wait at the kiosk.", "answer": "Ich warte am Kiosk." },
+        { "prompt": "Hurry up (du), we are missing the train!", "answer": "Beeil dich, wir verpassen den Zug!" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word, a question word or an article. Write the line correctly.",
+      "items": [
+        { "prompt": "Der Zug fährt am halb zehn.", "answer": "Der Zug fährt um halb zehn." },
+        { "prompt": "Um wie viel Stunde fährt der Zug?", "answer": "Um wie viel Uhr fährt der Zug?" },
+        { "prompt": "Ich arbeite von acht um vier.", "answer": "Ich arbeite von acht bis vier." },
+        { "prompt": "Es ist Viertel von acht.", "answer": "Es ist Viertel vor acht." },
+        { "prompt": "Die Zug hat Verspätung.", "answer": "Der Zug hat Verspätung." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask what time it is.", "answer": "Wie spät ist es?" },
+        { "cue": "Say that it is a quarter past nine.", "answer": "Es ist Viertel nach neun." },
+        { "cue": "Say that the train leaves at half past ten.", "answer": "Der Zug fährt um halb elf." },
+        { "cue": "Say that your train has a delay of forty minutes.", "answer": "Mein Zug hat vierzig Minuten Verspätung." },
+        { "cue": "Tell a friend to hurry up.", "answer": "Beeil dich!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wie spät ist es bei dir? Wann fährt dein Zug?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Es ist" },
+        { "before": "Mein Zug fährt um" },
+        { "before": "Er hat" }
+      ],
+      "model": "Es ist Viertel vor acht. Mein Zug fährt um acht. Er hat zehn Minuten Verspätung." }
+  ]
+}

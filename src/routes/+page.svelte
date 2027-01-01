@@ -2,8 +2,6 @@
 	import { feedback } from '$lib/state/feedback.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import SiteFooter from '$lib/components/SiteFooter.svelte';
-	import ShareNudge from '$lib/components/ShareNudge.svelte';
-	import { withLang } from '$lib/i18n/paths';
 	import { absoluteUrl, courseLd, websiteLd } from '$lib/seo';
 	// The front door. One product, one language pair: English → German. The
 	// hero shows the benefits and one key visual — a learner with the course's
@@ -12,7 +10,6 @@
 	// here is a hand-maintained duplicate of the content, and because the route
 	// is prerendered a crawler sees all of it as plain HTML.
 	import Icon from '$lib/icons/Icon.svelte';
-	import StoreEditions from '$lib/components/StoreEditions.svelte';
 	import SiteNav from '$lib/components/SiteNav.svelte';
 	import EnglishHome from '$lib/components/EnglishHome.svelte';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
@@ -22,61 +19,26 @@
 	import { progress } from '$lib/state/progress.svelte';
 	import { afterNavigate } from '$app/navigation';
 	import { onMount } from 'svelte';
-	import { fade } from 'svelte/transition';
-	import { LITERATURE, bookRequestHref, pdfFilename } from '$lib/content/literature';
+	import { LITERATURE } from '$lib/content/literature';
 	import { CHARTS_BOOK } from '$lib/content/charts';
-	import ChartsDownload from '$lib/components/ChartsDownload.svelte';
 	import { BOOKS, bookCover, bookMb, bookPageHref, bookPdf, pdfOffered } from '$lib/content/books';
 	import { t } from '$lib/i18n/t';
 	import { lang } from '$lib/i18n/lang.svelte';
 	import { explainsAllLevels } from '$lib/i18n/content.svelte';
 	import { levelTranslated } from '$lib/i18n/available';
-	import { SettingsKeys } from '$lib/domain/keys';
 	import DownloadLabel from '$lib/components/DownloadLabel.svelte';
 	import { track, trackBookDownload } from '$lib/services/analytics';
-	import WortArcade from '$lib/components/WortArcade.svelte';
-	import InstaCard from '$lib/components/InstaCard.svelte';
 	import TeachersBand from '$lib/components/TeachersBand.svelte';
 	import type { PageData } from './$types';
 
 	const kafka = LITERATURE[0];
 
-	// One corner label per offer, each leading to its own section. A label goes
-	// for good in this browser once it is clicked, and only then: scrolling
-	// past the offer does not count.
 	// The whole shelf, A1.1 included: one free PDF per level (Book v2).
 	// Every book in every language: A1–A2 in the language's edition, B1–C2 as
 	// they are (German explanations). Kafka (English notes) only in English.
 	const SHELF = BOOKS;
 	const firstBook = BOOKS[0];
 
-	const OFFERS = $derived([
-		{ id: 'book', title: t('The books, A1 to C2'), note: t('free PDFs') },
-		...(kafka && !lang.limited ? [{ id: 'literature', title: 'Kafka in German', note: 'free PDF' }] : [])
-	]);
-	let seen = $state<string[] | null>(null);
-	const labels = $derived(seen ? OFFERS.filter((o) => !seen!.includes(o.id)) : []);
-
-	function readSeen(): string[] {
-		try {
-			return JSON.parse(localStorage.getItem(SettingsKeys.offersSeen) ?? '[]');
-		} catch {
-			return [];
-		}
-	}
-	function markSeen(id: string) {
-		if (!seen || seen.includes(id)) return;
-		seen = [...seen, id];
-		try {
-			localStorage.setItem(SettingsKeys.offersSeen, JSON.stringify(seen));
-		} catch {
-			// storage blocked: the label just comes back next visit
-		}
-	}
-
-	onMount(() => {
-		seen = readSeen();
-	});
 
 	let { data }: { data: PageData } = $props();
 
@@ -287,6 +249,53 @@
 		</section>
 	{/if}
 
+	<!-- The new edition of the twelve books (January 2027): the page's one
+	     banner, right under the top photo, with the first book's download. -->
+	<section id="book" class="book-offer" aria-labelledby="book-offer-title">
+		<a class="book-pic" href={bookPageHref(firstBook)} tabindex="-1" aria-hidden="true">
+			<img src={bookCover(firstBook, lang.current)} alt="" width="640" height="905" />
+		</a>
+		<div class="book-copy">
+			<p class="kicker">{t('New edition · January 2027 · free PDF')}</p>
+			<h2 id="book-offer-title">{t('New year, new books')}</h2>
+			<p>
+				{t('All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.')}
+				{t('Made to be easier and cheaper to print: white pages with little colour use less ink.')}
+			</p>
+			<p class="book-first">{t('Start with the first one:')} <strong lang="de">Deutsch A1.1 · Erste Schritte</strong></p>
+			<!-- Turkish: the Turkish edition once it is printed; until then no download. -->
+			{#if pdfOffered(firstBook, lang.current)}
+				<a class="primary" href={bookPdf(firstBook, lang.current)} download onclick={(e) => { trackBookDownload('A1.1', 'home'); feedback.beforeDownload(e, { href: bookPdf(firstBook, lang.current), book: 'A1.1' }); }}>
+					<DownloadLabel href={bookPdf(firstBook, lang.current)} again>{t('Download the PDF · {mb} MB', { mb: bookMb(firstBook, lang.current) })}</DownloadLabel>
+				</a>
+			{/if}
+			<a class="book-preview" href="/course/{data.card.id}/book2/A1.1">{t('Look inside first')}</a>
+		</div>
+	</section>
+	<section class="book-shelf" aria-labelledby="book-shelf-title">
+		<h2 id="book-shelf-title">{lang.limited ? t('The twelve books, A1.1 to C2.2') : 'All twelve books, A1.1 to C2.2'}</h2>
+		<p>{t('Each one has twelve new places, twelve stories and real German documents. All free, about 170 pages each.')}</p>
+		<ul>
+			{#each SHELF as book (book.level)}
+				<li>
+					<a class="shelf-pic" href="/course/{data.card.id}/book2/{book.level}" tabindex="-1" aria-hidden="true">
+						<img src={bookCover(book, lang.current)} alt="" width="640" height="905" loading="lazy" />
+					</a>
+					<!-- The book's own page: contents, chapters, the download (/books/a1-1). -->
+					<a class="shelf-title" href={bookPageHref(book)}><strong lang="de">Deutsch {book.level}</strong></a>
+					<span class="shelf-sub" lang="de">{book.sub}</span>
+					{#if lang.limited && !levelTranslated(book.level)}<span class="shelf-sub">{t('Explained in German')}</span>{/if}
+					{#if pdfOffered(book, lang.current)}
+						<a class="shelf-link" href={bookPdf(book, lang.current)} download onclick={(e) => { trackBookDownload(book.level, 'home'); feedback.beforeDownload(e, { href: bookPdf(book, lang.current), book: book.level }); }}>
+							<DownloadLabel href={bookPdf(book, lang.current)} size="1em">PDF · {bookMb(book, lang.current)} MB</DownloadLabel>
+						</a>
+					{/if}
+					<a class="shelf-link" href="/course/{data.card.id}/book2/{book.level}">{t('Look inside')}</a>
+				</li>
+			{/each}
+		</ul>
+	</section>
+
 	<section id="how" class="block">
 		<header class="block-head">
 			<p class="kicker">{t('How it works')}</p>
@@ -322,124 +331,35 @@
 		</ol>
 	</section>
 
-	<!-- The new book: Deutsch A1.1 (Book v2), a free PDF. -->
-	<section id="book" class="book-offer" aria-labelledby="book-offer-title">
-		<a class="book-pic" href="/course/{data.card.id}/book2/A1.1" tabindex="-1" aria-hidden="true">
-			<img src={bookCover(firstBook, lang.current)} alt="" width="640" height="905" loading="lazy" />
-		</a>
-		<div class="book-copy">
-			<p class="kicker">{t('New · the book · free PDF')}</p>
-			<h2 id="book-offer-title" lang="de">Deutsch A1.1 · Erste Schritte</h2>
-			<p>
-				{t('Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.')}
-			</p>
-			<!-- Turkish: the Turkish edition once it is printed; until then no download. -->
-			{#if pdfOffered(firstBook, lang.current)}
-				<a class="primary" href={bookPdf(firstBook, lang.current)} download onclick={(e) => { trackBookDownload('A1.1', 'home'); feedback.beforeDownload(e, { href: bookPdf(firstBook, lang.current), book: 'A1.1' }); }}>
-					<DownloadLabel href={bookPdf(firstBook, lang.current)} again>{t('Download the PDF · {mb} MB', { mb: bookMb(firstBook, lang.current) })}</DownloadLabel>
-				</a>
-			{/if}
-			<a class="book-preview" href="/course/{data.card.id}/book2/A1.1">{t('Look inside first')}</a>
-		</div>
-	</section>
-	<section class="book-shelf" aria-labelledby="book-shelf-title">
-		<h2 id="book-shelf-title">{lang.limited ? t('The twelve books, A1.1 to C2.2') : 'All twelve books, A1.1 to C2.2'}</h2>
-		<p>{t('Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.')}</p>
-		<ShareNudge
-			where="home"
-			text={t('I thought of you: twelve free German books with audio, from A1 to C2. No sign-up, nothing to pay.')}
-			path={withLang(lang.local, '/books')}
-		/>
-		<ul>
-			{#each SHELF as book (book.level)}
-				<li>
-					<a class="shelf-pic" href="/course/{data.card.id}/book2/{book.level}" tabindex="-1" aria-hidden="true">
-						<img src={bookCover(book, lang.current)} alt="" width="640" height="905" loading="lazy" />
-					</a>
-					<!-- The book's own page: contents, chapters, the download (/books/a1-1). -->
-					<a class="shelf-title" href={bookPageHref(book)}><strong lang="de">Deutsch {book.level}</strong></a>
-					<span class="shelf-sub" lang="de">{book.sub}</span>
-					{#if lang.limited && !levelTranslated(book.level)}<span class="shelf-sub">{t('Explained in German')}</span>{/if}
-					{#if pdfOffered(book, lang.current)}
-						<a class="shelf-link" href={bookPdf(book, lang.current)} download onclick={(e) => { trackBookDownload(book.level, 'home'); feedback.beforeDownload(e, { href: bookPdf(book, lang.current), book: book.level }); }}>
-							<DownloadLabel href={bookPdf(book, lang.current)} size="1em">PDF · {bookMb(book, lang.current)} MB</DownloadLabel>
-						</a>
-					{/if}
-					<a class="shelf-link" href="/course/{data.card.id}/book2/{book.level}">{t('Look inside')}</a>
-				</li>
-			{/each}
-		</ul>
-	</section>
-
-	<!-- Literature: the first annotated classic, free as a PDF. The shelf
-	     itself is /literature; this offer shows its first book. -->
-	{#if kafka && !lang.limited}
-		<section id="literature" class="book-offer lit" aria-labelledby="lit-offer-title">
-			<a class="book-pic" href="/literature" tabindex="-1" aria-hidden="true">
-				<img src={kafka.cover} alt="" width="640" height="1024" loading="lazy" />
-			</a>
-			<div class="book-copy">
-				<p class="kicker">New · Literature · free PDF</p>
-				<h2 id="lit-offer-title">Read Kafka in the German he wrote.</h2>
-				<p>
-					<i lang="de">{kafka.title}</i>, the whole story in its original words, split into
-					twelve short reading stages. The hard words are explained in English in the margin,
-					beside the line they are on, and notes at the foot of the page explain the German
-					worth noticing on the way.
-				</p>
-				<div class="lit-actions">
-					<a
-						class="primary"
-						href={kafka.pdf.href}
-						download={pdfFilename(kafka)}
-						onclick={(e) => {
-							track('literature_download', { book: kafka.id, from: 'home' });
-							feedback.beforeDownload(e, { href: kafka.pdf.href, filename: pdfFilename(kafka), book: kafka.short });
-						}}
-					>
-						<Icon name="download" size="1.05em" /> Download the free PDF
-					</a>
-					<a class="lit-more" href="/literature">See the literature shelf <Icon name="arrowRight" size="1em" /></a>
-				</div>
-				<p class="book-note">{kafka.pdf.pages} pages · {kafka.level} · English glossaries and notes</p>
-				<StoreEditions book={kafka} from="home" />
-				<p class="lit-request">
-					Want a different book? <a href={bookRequestHref()}>Ask for it on the forum</a>.
-				</p>
-			</div>
-		</section>
-	{/if}
-
-	<!-- The grammar charts: wall charts in one free PDF (a test edition).
-	     English only, like the literature shelf. Its page is /charts. -->
+	<!-- The other free things, in one quiet row: each has its own page. English
+	     only, like those pages. -->
 	{#if !lang.limited}
-		<section id="charts" class="book-offer charts" aria-labelledby="charts-offer-title">
-			<a class="book-pic" href="/charts" tabindex="-1" aria-hidden="true">
-				<img src={CHARTS_BOOK.cover} alt="" width="1280" height="905" loading="lazy" />
-				<span class="book-stamp">Test</span>
-			</a>
-			<div class="book-copy">
-				<p class="kicker">New · Grammar charts · test run</p>
-				<h2 id="charts-offer-title">The hard parts of German, on your wall.</h2>
-				<p>
-					{CHARTS_BOOK.charts.length} charts to print and hang up: the four cases, where the verb goes,
-					adjective endings, the tenses on one line, verbs with their prepositions. One idea per
-					page, the same colours on every chart.
-				</p>
-				<div class="lit-actions">
-					<span class="charts-dl"><ChartsDownload from="home" /></span>
-					<a class="lit-more" href="/charts">See all the charts <Icon name="arrowRight" size="1em" /></a>
-				</div>
-				<p class="book-note">{CHARTS_BOOK.pages} pages · {CHARTS_BOOK.megabytes} MB · A4 landscape · a test edition, more charts on the way</p>
-			</div>
+		<section class="two-courses also" aria-labelledby="also-title">
+			<h2 id="also-title">Also free</h2>
+			<ul>
+				{#if kafka}
+					<li>
+						<a href="/literature" onclick={() => track('home_also', { to: 'literature' })}>
+							<strong>Kafka in German</strong>
+							<span><i lang="de">{kafka.title}</i> in its original words, with the hard words explained in English beside the line.</span>
+						</a>
+					</li>
+				{/if}
+				<li>
+					<a href="/charts" onclick={() => track('home_also', { to: 'charts' })}>
+						<strong>Grammar charts</strong>
+						<span>{CHARTS_BOOK.charts.length} wall charts: the four cases, where the verb goes, adjective endings, the tenses.</span>
+					</a>
+				</li>
+				<li>
+					<a href="/play/wortbloecke" onclick={() => track('home_also', { to: 'wortbloecke' })}>
+						<strong lang="de">Wortblöcke</strong>
+						<span>A word game for the bus: match the word, name the article, turn the row gold.</span>
+					</a>
+				</li>
+			</ul>
 		</section>
 	{/if}
-
-	<!-- The word game: an arcade cabinet that plays itself (WortArcade). -->
-	<WortArcade />
-
-	<!-- Today's Instagram post, the joke itself, with the follow button (InstaCard). -->
-	<div class="insta-spot"><InstaCard where="home" /></div>
 
 	<!-- The call for German teachers: review a chapter, get the credit. -->
 	<TeachersBand kind="de" />
@@ -464,21 +384,6 @@
 			{/each}
 		</dl>
 	</section>
-
-	<!-- (Not over the board of someone already learning: they would cover it.)
-	     Small fixed labels, one per offer this visitor has not seen yet, each
-	     leading to its own offer. Shown only once the page is live, so a
-	     returning visitor who has seen everything never sees them flash in. -->
-	{#if labels.length && !returning}
-		<div class="book-tags">
-			{#each labels as l (l.id)}
-				<a class="book-tag" class:alt={l.id === 'literature'} href="#{l.id}" onclick={() => markSeen(l.id)} transition:fade={{ duration: 160 }}>
-					<Icon name="book" size="1.1em" />
-					<span><b>{l.title}</b><span class="note">&nbsp;· {l.note}</span></span>
-				</a>
-			{/each}
-		</div>
-	{/if}
 
 	<section class="closing">
 		<h2>{t('Your first German lesson takes five minutes.')}</h2>
@@ -822,80 +727,9 @@
 		position: relative;
 	}
 
-	.book-stamp {
-		position: absolute;
-		top: 0.9rem;
-		inset-inline-end: -0.9rem;
-		padding: 0.3rem 0.7rem;
-		border-radius: 999px;
-		background: var(--accent-ink);
-		color: #fff;
-		font-size: 0.72rem;
-		font-weight: 800;
-		letter-spacing: 0.06em;
-		text-transform: uppercase;
-		transform: rotate(8deg);
-		box-shadow: 0 8px 16px -8px rgba(0, 0, 0, 0.5);
-	}
-
-	/* The fixed label: a small pill in the corner, out of the way of the text. */
-	.book-tags {
-		position: fixed;
-		inset-inline-end: 1rem;
-		bottom: 1rem;
-		z-index: 5;
-		display: flex;
-		flex-direction: column;
-		align-items: flex-end;
-		gap: 0.45rem;
-	}
-
 	/* The offers sit under the sticky bar when a label jumps to them. */
-	#book,
-	#literature,
-	#charts {
+	#book{
 		scroll-margin-top: 5rem;
-	}
-
-	.book-tag {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		padding-block: 0.55rem;
-		padding-inline: 0.75rem 0.9rem;
-		border-radius: 6px;
-		background: var(--navy);
-		color: #fff;
-		font-size: 0.82rem;
-		text-decoration: none;
-		box-shadow: 0 12px 28px -12px rgba(31, 58, 95, 0.8);
-		transition: transform var(--medium) var(--ease-out);
-	}
-
-	.book-tag:hover {
-		transform: translateY(-2px);
-	}
-
-	.book-tag b {
-		font-weight: 700;
-	}
-
-	/* The literature label: same shape, light, so the two read as two books. */
-	.book-tag.alt {
-		background: var(--surface);
-		color: var(--navy);
-		border: 1px solid var(--line-strong);
-		box-shadow: 0 12px 28px -14px rgba(31, 58, 95, 0.5);
-	}
-
-	/* On a phone the labels keep their title and drop the note. */
-	@media (max-width: 40rem) {
-		.book-tag .note {
-			display: none;
-		}
-		.book-tag {
-			font-size: 0.78rem;
-		}
 	}
 
 	.book-copy h2 {
@@ -910,109 +744,6 @@
 
 	.book-copy .primary {
 		margin-top: 0.4rem;
-	}
-
-	/* The literature offer: same card, quieter colour, the book on the right. */
-	.book-offer.lit {
-		margin-top: 1.5rem;
-		grid-template-columns: minmax(0, 1fr) minmax(0, 11rem);
-		background: var(--surface);
-	}
-
-	.book-offer.lit .book-pic {
-		order: 2;
-		transform: rotate(3deg);
-	}
-
-	.book-offer.lit .book-pic:hover {
-		transform: rotate(1deg) translateY(-4px);
-	}
-
-	/* The grammar charts offer: the literature card with a landscape cover. */
-	.book-offer.charts {
-		margin-top: 1.5rem;
-		grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
-		/* Its own colour, the yellow the charts use for what matters, so it stands
-		   apart from the white and cream blocks around it. */
-		background: #ffe14d;
-		border: 0;
-		box-shadow: 0 14px 34px -18px rgb(31 58 95 / 0.55);
-	}
-
-	.book-offer.charts .kicker,
-	.book-offer.charts .book-copy p,
-	.book-offer.charts .book-note {
-		color: #2b2a25;
-	}
-	.book-offer.charts .lit-more {
-		color: var(--navy, #1f3a5f);
-	}
-
-	.book-offer.charts .book-pic {
-		width: min(100%, 19rem);
-		transform: rotate(-2deg);
-	}
-
-	.book-offer.charts .book-pic:hover {
-		transform: rotate(-0.5deg) translateY(-4px);
-	}
-
-	@media (max-width: 56rem) {
-		.book-offer.charts {
-			grid-template-columns: minmax(0, 1fr);
-		}
-		.book-offer.charts .book-pic {
-			width: min(86%, 19rem);
-		}
-	}
-
-	.lit-actions {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: 0.6rem 1.2rem;
-		margin-top: 0.4rem;
-	}
-
-	.lit-actions .primary {
-		margin-top: 0;
-	}
-
-	.lit-request {
-		margin: 0.6rem 0 0;
-		font-size: 0.85rem;
-		line-height: 1.5;
-	}
-
-	.lit-request a {
-		color: var(--accent-ink);
-		font-weight: 700;
-	}
-
-	.lit-more {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.35rem;
-		color: var(--accent-ink);
-		font-weight: 700;
-		text-decoration: none;
-	}
-
-	@media (max-width: 56rem) {
-		.book-offer.lit {
-			grid-template-columns: minmax(0, 1fr);
-		}
-		.book-offer.lit .book-pic {
-			order: 0;
-		}
-		.lit-actions {
-			justify-content: center;
-		}
-	}
-
-	.book-note {
-		margin: 0.9rem 0 0;
-		font-size: 0.85rem;
 	}
 
 	@media (max-width: 56rem) {
@@ -1030,11 +761,6 @@
 
 	.block {
 		padding-top: 5rem;
-	}
-
-	/* Empty until the page is live (the post is picked in the browser). */
-	.insta-spot:has(:global(section)) {
-		margin-top: 5rem;
 	}
 
 	.block-head {
@@ -1187,4 +913,21 @@
 
 	/* -- footer ----------------------------------------------------------- */
 
+	/* The new-edition banner sits right under the top photo. */
+	#book {
+		margin-top: 0;
+	}
+
+	.book-first {
+		color: var(--navy);
+	}
+
+	/* "Also free": the two-courses cards, three in a row. */
+	.also {
+		margin: 5rem 0 0;
+	}
+
+	.also ul {
+		grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+	}
 </style>

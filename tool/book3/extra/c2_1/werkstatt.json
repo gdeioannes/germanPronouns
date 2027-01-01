@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Tisch mit Folgen", "instruction": "Eine Kundin kommt in die Werkstatt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag. Sind Sie die Tischlerin aus der Hofstraße?",
+        "Ja, die bin ich. Worum geht es?",
+        "Ich habe gestern einen Tisch ersteigert. Im Katalog stand „makellos“, und jetzt sehe ich überall Abnutzung.",
+        "Dann hat der Katalog wohl zu viel versprochen. Wie hoch war Ihr Gebot?",
+        "800 Euro. Die Schublade ist nicht mehr zu retten, und das Holz muss abgeschliffen werden.",
+        "Die Platte lässt sich retten, die Schublade nicht. Die Instandsetzung kostet etwa dreihundert Euro.",
+        "Dann bringe ich den Tisch morgen vorbei. Vielen Dank für die ehrliche Auskunft."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Was die Vorsilbe macht", "instruction": "Ergänze, was fehlt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Vorsilbe", "neues Verb", "Leistung"],
+      "rows": [
+        ["rechnen", "ver-", "sich verrechnen", "falsch"],
+        ["reißen", { "a": "zer-" }, "zerreißen", "in Stücke"],
+        ["kämpfen", "er-", { "a": "erkämpfen" }, "durch Tun erreichen"],
+        ["kalken", { "a": "ent-" }, "entkalken", "entfernen"],
+        ["steigern", "er-", { "a": "ersteigern" }, "durch Bieten gewinnen"],
+        ["salzen", { "a": "ver-" }, "versalzen", "zu viel"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem die Versteigerung zu Ende gegangen war, rief Frau Huber bei Max an. → Nach dem Ende …", "answer": "Nach dem Ende der Versteigerung rief Frau Huber bei Max an." },
+        { "prompt": "Vor der Versteigerung des Nachlasses prüfte Paula jeden Hobel. → Bevor der Nachlass …", "answer": "Bevor der Nachlass versteigert wurde, prüfte Paula jeden Hobel." },
+        { "prompt": "Weil der Mieter die Leiter unsachgemäß benutzt hatte, entstand ein großer Schaden. → Wegen der unsachgemäßen …", "answer": "Wegen der unsachgemäßen Benutzung der Leiter entstand ein großer Schaden." },
+        { "prompt": "Nach dem Abschleifen des Schranks strich Paula die Türen mit dem Pinsel. → Nachdem Paula den Schrank …", "answer": "Nachdem Paula den Schrank abgeschliffen hatte, strich sie die Türen mit dem Pinsel." },
+        { "prompt": "Weil sich Max bei der Summe verschrieben hatte, zahlte er viel zu viel. → Wegen eines Schreibfehlers …", "answer": "Wegen eines Schreibfehlers bei der Summe zahlte Max viel zu viel." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Vor der Versteigerung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Vortag", "tags", "trotz", "Obwohl", "verschrieben", "zufolge", "Gleichwohl", "zuvor"],
+      "text": "Am {1} der Versteigerung war die Werkstatt noch leer, doch {2} darauf füllte sie sich, und {3} des Regens standen die Gäste bis auf die Straße. {4} niemand mit einem hohen Gebot gerechnet hatte, lag das Höchstgebot für den alten Hobel weit über dem Schätzwert. Der Käufer erklärte später, er habe sich beim Komma {5}. Seinen Angaben {6} wollte er nur zwölf Euro bieten. {7} hielt die Tischlerin den Preis für angemessen: Den Hobel hatte sie {8} selbst abgeschliffen.",
+      "answers": ["Vortag", "tags", "trotz", "Obwohl", "verschrieben", "zufolge", "Gleichwohl", "zuvor"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Gib die Aussage im Bericht wieder oder mit „ist zu“. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Paula sagt: „Gestern war noch alles in Ordnung.“ → Paula sagte, am Vortag …", "answer": "Paula sagte, am Vortag sei noch alles in Ordnung gewesen." },
+        { "prompt": "Frau Huber sagt: „Morgen kommt der Lieferwagen.“ → Frau Huber sagte, tags darauf …", "answer": "Frau Huber sagte, tags darauf komme der Lieferwagen." },
+        { "prompt": "Der Schrank muss noch abgeschliffen werden. → Der Schrank ist …", "answer": "Der Schrank ist noch abzuschleifen." },
+        { "prompt": "Dieser Fehler lässt sich nicht mehr beheben. → Dieser Fehler ist …", "answer": "Dieser Fehler ist nicht mehr zu beheben." },
+        { "prompt": "Max sagt: „Ich habe mich heute verschrieben.“ → Max sagte, er habe sich an jenem Tag …", "answer": "Max sagte, er habe sich an jenem Tag verschrieben." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Schrank in der Werkstatt", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Paula", "de": "Der Schrank steht jetzt in meiner Werkstatt. Morgen schleife ich ihn ab." },
+        { "who": "Max", "de": "Du bist ein Engel. Frau Huber will ihn übrigens nicht zurück." },
+        { "who": "Paula", "de": "Kein Wunder. Sie hat ihn für einen Euro ins Internet gestellt und wollte ihn nur loswerden." },
+        { "who": "Max", "de": "Dann hat sie an mir ein gutes Geschäft gemacht, und ich einen Fehler." },
+        { "who": "Paula", "de": "Nimm es sportlich. Das Holz ist gut, nur die Schublade ist nicht mehr zu retten." },
+        { "who": "Max", "de": "Ich komme tags darauf vorbei und bringe Kaffee. Den hast du dir verdient." }
+      ],
+      "items": [
+        { "de": "Frau Huber wollte den Schrank unbedingt behalten.", "answer": false },
+        { "de": "Paula beginnt schon heute mit dem Abschleifen.", "answer": false },
+        { "de": "Max hält seinen Kauf selbst für einen Fehler.", "answer": true },
+        { "de": "Max will sich bei Paula auf seine Art bedanken.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Verb und seiner einfachen Erklärung.",
+      "left": ["sich zu einer Behauptung versteigen", "sich im Ton vergreifen", "verramschen", "veräußern", "verpfuschen"],
+      "right": ["förmlich: verkaufen", "so schlecht machen, dass man neu anfangen muss", "für sehr wenig Geld verkaufen", "in einer Aussage zu weit gehen", "den falschen Ton treffen"],
+      "answers": [3, 4, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Tischler", "cue": "Dieser Handwerker baut aus Holz Möbel." },
+        { "de": "Hobel", "cue": "Mit diesem Werkzeug macht man Holz glatt." },
+        { "de": "Gebot", "cue": "Diese Summe nennt man bei einer Versteigerung, wenn man etwas haben will." },
+        { "de": "Pinsel", "cue": "Man taucht ihn in Farbe und malt damit ein Bild oder streicht eine Tür." },
+        { "de": "Schublade", "cue": "Im Schrank kann man sie aufziehen und etwas hineinlegen." },
+        { "de": "Nagel", "cue": "Er ist dünn und spitz, und man schlägt ihn ins Holz." },
+        { "de": "Versehen", "cue": "Ein kleiner Fehler, den man ohne Absicht macht." },
+        { "de": "Nachlass", "cue": "Das bleibt von einem Menschen übrig, der gestorben ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Versteigerung des Nachlasses findet am 7. Oktober statt. (Nachricht an einen Freund, du) → Du, am 7. Oktober …", "answer": "Du, am 7. Oktober wird der Nachlass versteigert." },
+        { "prompt": "Kannst du am 7. Oktober um 14 Uhr kommen? (Einladung an einen Professor, Sie) → Dürfte ich Sie bitten, …", "answer": "Dürfte ich Sie bitten, am 7. Oktober um 14 Uhr zu kommen?" },
+        { "prompt": "Schrank bei Versteigerung für 1.200 Euro ersteigert (Schlagzeile, als ganzer Satz) → Ein Schrank ist …", "answer": "Ein Schrank ist bei einer Versteigerung für 1.200 Euro ersteigert worden." },
+        { "prompt": "Komm bitte am Tag vor der Versteigerung vorbei und bring den Karton mit. (Brief der Werkstatt an eine Kundin, Sie) → Bitte kommen Sie am Vortag …", "answer": "Bitte kommen Sie am Vortag der Versteigerung vorbei und bringen Sie den Karton mit." },
+        { "prompt": "Ich bitte Sie, Ihr Gebot bis zwölf Uhr abzugeben. (Nachricht an einen Freund, du) → Gib dein Gebot bitte …", "answer": "Gib dein Gebot bitte bis zwölf Uhr ab." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Weil die Straße gesperrt war, hat der Fahrer die ganze Innenstadt", "options": ["umfahren", "umgefahren"], "after": ".", "answer": "umfahren" },
+        { "before": "Unsere Laterne liegt jetzt quer auf dem Gehweg: Der Lieferwagen hat sie in der engen Straße", "options": ["umfahren", "umgefahren"], "after": ".", "answer": "umgefahren" },
+        { "before": "Frau Huber hat ihren Schrank im Internet", "options": ["ersteigert", "versteigert"], "after": ".", "answer": "versteigert" },
+        { "before": "Der Wasserhahn ist so", "options": ["entkalkt", "verkalkt"], "after": ", dass kaum noch Wasser kommt.", "answer": "verkalkt" },
+        { "before": "Sie hat den Schrank so genau", "options": ["beschrieben", "verschrieben"], "after": ", dass ihn jeder erkennt.", "answer": "beschrieben" },
+        { "before": "Der Vertrag wurde am Freitag unterschrieben;", "options": ["zuvor", "am Vortag"], "after": "hatte es wochenlang Streit gegeben.", "answer": "zuvor" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Form oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Fähre übersetzt uns ans andere Ufer.", "answer": "Die Fähre setzt uns ans andere Ufer über." },
+        { "prompt": "Der Lieferwagen hat die Laterne umfahren, sie liegt jetzt auf der Straße.", "answer": "Der Lieferwagen hat die Laterne umgefahren, sie liegt jetzt auf der Straße." },
+        { "prompt": "Sehr geehrte Frau Huber, ich hab mich bei meinem Gebot leider verschrieben.", "answer": "Sehr geehrte Frau Huber, ich habe mich bei meinem Gebot leider verschrieben." },
+        { "prompt": "Die Schublade ist nicht mehr retten.", "answer": "Die Schublade ist nicht mehr zu retten." },
+        { "prompt": "Paula erzählte, am Vortag sei noch alles in Ordnung.", "answer": "Paula erzählte, am Vortag sei noch alles in Ordnung gewesen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du hast dich in einer Mail bei einer Summe geirrt. Gib es zu. Fang an: Ich habe mich …", "answer": "Ich habe mich bei der Summe verrechnet, das war ein Flüchtigkeitsfehler." },
+        { "cue": "Deine Nachbarin hat gesagt: „Morgen kommt der Tischler.“ Berichte es später. Fang an: Sie sagte, …", "answer": "Sie sagte, tags darauf komme der Tischler." },
+        { "cue": "Erkläre, was an einem alten Schrank vor dem Streichen noch zu tun ist. Benutze „ist zu“.", "answer": "Bevor Paula den Pinsel nimmt, ist der Schrank noch abzuschleifen." },
+        { "cue": "Du hast dich im Ton vergriffen. Entschuldige dich förmlich bei Frau Huber.", "answer": "Sehr geehrte Frau Huber, ich bitte um Entschuldigung: Ich habe mich im Ton vergriffen." },
+        { "cue": "Ein Freund fragt, was „verramschen“ heißt. Erkläre es in einem Satz.", "answer": "Wer etwas verramscht, verkauft es weit unter Wert, meist in einer letzten Aktion." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein Bieter zahlen müssen, der sich bei seinem Gebot verschrieben hat? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Bieter sein Gebot zurücknehmen darf, wenn es offensichtlich ein Versehen war. Als Beleg führe ich an, dass zwischen zwölf und 1.200 Euro ein großer Unterschied liegt, den niemand leichtfertig meint. Dagegen spricht allerdings, dass sich der Verkäufer auf das Gebot verlassen hat und jeder Flüchtigkeitsfehler behauptet werden kann. Ich komme daher zu dem Schluss, dass nur ein Fehler zählen sollte, den der Bieter sofort meldet und der für alle erkennbar ist." }
+  ]
+}

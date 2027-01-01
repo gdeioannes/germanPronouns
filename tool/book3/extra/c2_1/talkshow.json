@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Runde um den Schulhof", "instruction": "Frau Yilmaz moderiert eine Runde im Lokalradio. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Ich begrüße Sie herzlich. Lassen Sie uns mit der Frage beginnen, ob Schulen Handys verbieten sollten. Herr Brandt, Sie sind dafür. Warum?",
+        "Weil die Kinder in den Pausen nur noch auf den Bildschirm sehen, und wenn ich das einmal historisch einordnen darf …",
+        "Darf ich Sie an dieser Stelle kurz unterbrechen? Frau Aydin, Ihre Einschätzung in einem Satz?",
+        "Ein Verbot löst nichts, es verlagert das Problem nur auf die Toilette.",
+        "Um es zuzuspitzen: Würden Sie es auf Probe versuchen, ja oder nein?",
+        "Ja, für ein Jahr.",
+        "Ich fasse zusammen: Einigkeit beim Ziel, Streit über den Weg. Ich danke Ihnen beiden."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Der Zug und seine Wendung", "instruction": "Schreib das fehlende Ende der Wendung. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Zug", "Anfang", "Ende"],
+      "rows": [
+        ["eröffnen", "Lassen Sie uns mit der Frage", "beginnen, …"],
+        ["unterbrechen", "Wenn ich kurz", { "a": "unterbrechen darf …" }],
+        ["kurz fragen", "Name, kurze Frage,", { "a": "Stopp" }],
+        ["zuspitzen", "Um es zuzuspitzen: …", { "a": "ja oder nein?" }],
+        ["schließen", "Ich fasse", { "a": "zusammen: …" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem der Professor ausgewichen war, wiederholte die Moderatorin die Frage. → Nach dem Ausweichen …", "answer": "Nach dem Ausweichen des Professors wiederholte die Moderatorin die Frage." },
+        { "prompt": "Weil die Debatte ausuferte, griff der Moderator ein. → Wegen des Ausuferns …", "answer": "Wegen des Ausuferns der Debatte griff der Moderator ein." },
+        { "prompt": "Trotz der mehrfachen Bitte der Moderatorin, aufzuhören, sprach der Gast weiter. → Obwohl die Moderatorin ihn mehrfach …", "answer": "Obwohl die Moderatorin ihn mehrfach gebeten hatte, aufzuhören, sprach der Gast weiter." },
+        { "prompt": "Man hat die Einschätzung der Stadträtin zusammengefasst, und das sparte dem Publikum viel Zeit. → Die Zusammenfassung …", "answer": "Die Zusammenfassung der Einschätzung der Stadträtin sparte dem Publikum viel Zeit." },
+        { "prompt": "Bevor die Sendung endete, erteilte der Moderator dem Publikum das Wort. → Vor dem Ende …", "answer": "Vor dem Ende der Sendung erteilte der Moderator dem Publikum das Wort." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Runde gerät aus dem Ruder", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["trotz", "obwohl", "zufolge", "abgeschweift", "auszuufern", "ausreden", "Schlusswort", "mit"],
+      "text": "Die Runde im Lokalsender über den neuen Radweg begann ruhig. Die Moderatorin blieb {1} der lauten Einwürfe gelassen. Als der Professor zum dritten Mal zum Mittelalter {2} war, drohte die Debatte {3}. Sie wollte niemanden abwürgen: „Lassen Sie ihn {4}!“, bat sie das Publikum. Der Unternehmer sprach sechs Minuten, {5} seine Redezeit längst abgelaufen war. Dem Ergebnis der Umfrage {6} will die Mehrheit den Radweg. Das {7} gehörte wie immer der Moderatorin, die die Runde {8} einem einzigen Satz beendete.",
+      "answers": ["trotz", "abgeschweift", "auszuufern", "ausreden", "obwohl", "zufolge", "Schlusswort", "mit"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz so, wie ihn eine Moderation sagt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Sie reden schon viel zu lange. → Ihre Redezeit ist leider …", "answer": "Ihre Redezeit ist leider abgelaufen." },
+        { "prompt": "Ihre Antwort hat mit meiner Frage nichts zu tun. → Das war …", "answer": "Das war nicht meine Frage." },
+        { "prompt": "Jeder Gast darf drei Minuten reden. → Jeder Gast hat …", "answer": "Jeder Gast hat drei Minuten Redezeit." },
+        { "prompt": "Ich möchte zu Ihrer letzten Antwort noch etwas fragen. → Dazu würde ich gern noch eine Frage …", "answer": "Dazu würde ich gern noch eine Frage stellen." },
+        { "prompt": "Eine Frau im Publikum hat noch einen Einwand eingereicht. → Mir liegt noch …", "answer": "Mir liegt noch ein Einwand vor." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Klartext, gestern Abend", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hast du Klartext gestern gesehen? Max hat moderiert." },
+        { "who": "Lena", "de": "Nur die ersten elf Minuten, dann habe ich aufgegeben. Dr. Blum hatte drei Vorbemerkungen angekündigt." },
+        { "who": "Maya", "de": "Dann hast du das Beste verpasst! Frau Huber hat ihn mit einem Joghurtbecher zum Schweigen gebracht." },
+        { "who": "Lena", "de": "Was hat ein Joghurtbecher mit Mülltrennung zu tun?" },
+        { "who": "Maya", "de": "Er lag am Dienstag in der schwarzen Tonne. Und am Ende sagte Dr. Blum nur: „Ich nehme das mal so mit.“" },
+        { "who": "Lena", "de": "Also keine Antwort. Typisch." }
+      ],
+      "items": [
+        { "de": "Lena hat die Sendung nicht bis zum Schluss gesehen.", "answer": true },
+        { "de": "Dr. Blum hat am Ende klar mit Ja oder Nein geantwortet.", "answer": false },
+        { "de": "Lena hat Frau Hubers Bemerkung über den Joghurtbecher selbst gehört.", "answer": false },
+        { "de": "Maya fand Frau Hubers Antwort gelungen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["einhaken", "abwürgen", "ausufern", "kontern", "Das lassen wir einmal so stehen."],
+      "right": ["Wir sprechen darüber nicht weiter.", "jemanden nicht zu Ende reden lassen", "viel länger werden als geplant", "an einen Punkt anknüpfen und nachfragen", "schlagfertig antworten"],
+      "answers": [3, 1, 2, 4, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Redezeit", "cue": "So lange darf ein Gast am Stück sprechen." },
+        { "de": "Einwurf", "cue": "Kurzer Zuruf mitten in die Rede eines anderen." },
+        { "de": "Moderator", "cue": "Sie oder er leitet die Sendung und erteilt das Wort." },
+        { "de": "Publikum", "cue": "Die Menschen im Saal, die nur zuhören." },
+        { "de": "Runde", "cue": "Die Gäste, die im Halbkreis sitzen und zusammen diskutieren." },
+        { "de": "Mikrofon", "cue": "Damit wird die Stimme aufgenommen und lauter gemacht." },
+        { "de": "Disput", "cue": "Ein Streit mit Worten, oft bis spät in die Nacht." },
+        { "de": "Studio", "cue": "Der Raum, aus dem eine Sendung kommt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Sehr geehrte Hörerinnen und Hörer, wir bitten um Ihr Verständnis, dass die Sendung später beginnt. (Nachricht an einen Freund) → Sorry, die Sendung fängt …", "answer": "Sorry, die Sendung fängt später an." },
+        { "prompt": "Bleiben wir bitte beim Thema, Herr Brandt. (Zuruf an den Bruder, du, locker) → Tom, bleib …", "answer": "Tom, bleib bitte beim Thema." },
+        { "prompt": "Moderator bremst Professor aus (Schlagzeile, als ganzer Satz im Perfekt) → Der Moderator hat …", "answer": "Der Moderator hat den Professor ausgebremst." },
+        { "prompt": "Darf ich Sie bitten, Ihre Einwände schriftlich einzureichen? (Notiz an einen Kollegen, du) → Reich deine Einwände bitte …", "answer": "Reich deine Einwände bitte schriftlich ein." },
+        { "prompt": "Komm bitte am Mittwoch um 18 Uhr ins Studio. (Einladung des Senders an einen Gast, Sie) → Wir bitten Sie, …", "answer": "Wir bitten Sie, am Mittwoch um 18 Uhr ins Studio zu kommen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Mir liegt noch ein", "options": ["Einwand", "Einwurf"], "after": "vor, den eine Frau aus dem Publikum schriftlich eingereicht hat.", "answer": "Einwand" },
+        { "before": "Der Professor kam auf einen", "options": ["Redeanteil", "Redezeit"], "after": "von sechzig Prozent der Sendung.", "answer": "Redeanteil" },
+        { "before": "Seine", "options": ["weitschweifige", "einsilbige"], "after": "Antwort dauerte vier Minuten und kam nie zum Punkt.", "answer": "weitschweifige" },
+        { "before": "Als Dr. Blum sie persönlich angriff,", "options": ["konterte", "hakte"], "after": "Frau Huber mit einem einzigen Satz.", "answer": "konterte" },
+        { "before": "Der Moderator wollte niemanden", "options": ["abwürgen", "einhaken"], "after": ", bat aber alle, sich kurz zu fassen.", "answer": "abwürgen" },
+        { "before": "Die Debatte wurde zunehmend", "options": ["hitzig", "flapsig"], "after": "; bald schrien alle durcheinander.", "answer": "hitzig" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Herr Professor, darf ich dich an dieser Stelle kurz unterbrechen?", "answer": "Herr Professor, darf ich Sie an dieser Stelle kurz unterbrechen?" },
+        { "prompt": "Um es zuspitzen: Sind Sie für das Verbot, ja oder nein?", "answer": "Um es zuzuspitzen: Sind Sie für das Verbot, ja oder nein?" },
+        { "prompt": "Der Professor ist die Frage ausgewichen.", "answer": "Der Professor ist der Frage ausgewichen." },
+        { "prompt": "Die Moderatorin erteilte dem Gast dem Wort.", "answer": "Die Moderatorin erteilte dem Gast das Wort." },
+        { "prompt": "Mir liegt noch ein Einwand vor, die eine Frau aus dem Publikum eingereicht hat.", "answer": "Mir liegt noch ein Einwand vor, den eine Frau aus dem Publikum eingereicht hat." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du moderierst, und ein Gast redet seit fünf Minuten. Unterbrich ihn höflich und sag, dass seine Zeit um ist.", "answer": "Wenn ich kurz unterbrechen darf: Ihre Redezeit ist leider abgelaufen." },
+        { "cue": "Ein Politiker hält auf eine Ja-oder-nein-Frage einen Vortrag. Verlange eine klare Antwort.", "answer": "Um es zuzuspitzen: ja oder nein?" },
+        { "cue": "Ein Gast sagt: „Wir sind da auf einem guten Weg.“ Weise darauf hin, dass das nicht deine Frage war, und frag nach dem Termin.", "answer": "Das war nicht meine Frage: Bis wann sind wir am Ziel?" },
+        { "cue": "Erkläre einer Freundin, was „Das nehme ich mal so mit“ wirklich heißt.", "answer": "Das heißt höflich, dass der Gast die Sache ignoriert." },
+        { "cue": "Beende die Sendung: Alle Gäste sind sich bei den Tonnen einig, nicht aber bei den Kosten.", "answer": "Ich fasse zusammen: Einigkeit bei den Tonnen, Streit über die Kosten." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Darf eine Moderation Gäste unterbrechen, die ausweichen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Moderation ausweichende Gäste unterbrechen darf, solange sie höflich bleibt. Als Beleg führe ich an, dass ein Wortschwall ohne Antwort dem Publikum nichts nützt. Dagegen spricht allerdings, dass ein Gast, der ständig gebremst wird, die Runde als unfair empfinden kann. Ich komme daher zu dem Schluss, dass Unterbrechen erlaubt ist, wenn die Moderation danach eine kurze, klare Frage stellt und dem Gast zuhört." }
+  ]
+}

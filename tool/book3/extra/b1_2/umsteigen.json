@@ -1,0 +1,118 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Frau Hubers Reise", "instruction": "Frau Huber will nach Hamburg fahren. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Frau Huber wollte am Montag nach Hamburg fahren.",
+        "Eine Woche vorher hatte sie ihre Fahrkarte gekauft.",
+        "Am Bahnhof stand auf der Anzeige: Der Zug hatte eine Stunde Verspätung.",
+        "Nachdem sie eine Stunde gewartet hatte, kam eine Durchsage.",
+        "Der Zug war ausgefallen, und sie nahm den nächsten.",
+        "Im Zug schrieb sie eine Nachricht an Lena.",
+        "In Hamburg war es schon dunkel, als sie ankam."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Hatte oder war?", "instruction": "Schreib das Hilfsverb oder das Partizip.",
+      "head": ["Infinitiv", "hatte oder war", "Partizip"],
+      "rows": [
+        ["essen", "hatte", "gegessen"],
+        ["ankommen", { "a": "war" }, "angekommen"],
+        ["verlieren", "hatte", { "a": "verloren" }],
+        ["aufstehen", "war", { "a": "aufgestanden" }],
+        ["warten", { "a": "hatte" }, { "a": "gewartet" }],
+        ["abfahren", { "a": "war" }, { "a": "abgefahren" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["kam", "hatten", "wir", "der", ",", "Nachdem", "gewartet", "Zug", "."], "answer": "Nachdem wir gewartet hatten, kam der Zug." },
+        { "tiles": ["schon", "wir", "der", "war", "Als", "ankamen", ",", "abgefahren", "Zug", "."], "answer": "Als wir ankamen, war der Zug schon abgefahren." },
+        { "tiles": ["kaufte", "Bevor", "Max", "abfuhr", ",", "einen", "Zug", "Kaffee", "der", "."], "answer": "Bevor der Zug abfuhr, kaufte Max einen Kaffee." },
+        { "tiles": ["wir", "warteten", "Lena", "eine", ",", "schrieb", "Während", "Nachricht", "."], "answer": "Während wir warteten, schrieb Lena eine Nachricht." },
+        { "tiles": ["dass", "abgefahren", "Er", "Zug", ",", "sah", "war", "der", "."], "answer": "Er sah, dass der Zug abgefahren war." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Mit Lena reisen", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["bevor", "seit", "hatte", "sobald", "nachdem", "während", "war", "bis"],
+      "text": "Mit Lena zu reisen ist ein Abenteuer. {1} ich sie kenne, verpassen wir jeden zweiten Zug. Dieses Mal {2} sie aber alles geplant. Lena hatte noch schnell einen Kaffee gekauft, {3} wir zum Gleis gingen. Wir warteten und warteten, {4} endlich die Durchsage kam. {5} wir eine Stunde gewartet hatten, fuhr der Zug ein. Als wir zum Zug kamen, {6} er schon voll, aber wir fanden zwei Plätze. {7} der Zug durch die Nacht fuhr, schlief Lena ein. Ich schrieb einer Freundin: „{8} wir in Köln sind, rufe ich dich sofort an.“",
+      "answers": ["seit", "hatte", "bevor", "bis", "nachdem", "war", "während", "sobald"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Verbinde die Sätze. Die ersten Wörter stehen schon da.",
+      "items": [
+        { "prompt": "Ich kaufte einen Kaffee. Danach fuhr der Zug ab. → Nachdem ich …", "answer": "Nachdem ich einen Kaffee gekauft hatte, fuhr der Zug ab." },
+        { "prompt": "Max aß noch ein Brötchen. Dann ging er zum Bahnhof. → Bevor Max …", "answer": "Bevor Max zum Bahnhof ging, aß er noch ein Brötchen." },
+        { "prompt": "Lena wartete am Gleis. Sie las eine Zeitung. → Während Lena …", "answer": "Während Lena am Gleis wartete, las sie eine Zeitung." },
+        { "prompt": "Der Zug fuhr um 10 Uhr ab. Max kam erst um 10.05 Uhr. → Als Max kam, …", "answer": "Als Max kam, war der Zug schon abgefahren." },
+        { "prompt": "Max kaufte das Ticket für den falschen Tag. Darum bekam er kein Geld zurück. → Max bekam kein Geld zurück, weil …", "answer": "Max bekam kein Geld zurück, weil er das Ticket für den falschen Tag gekauft hatte." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Anschluss in Hannover", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Wo bist du? Du wolltest doch um sechs hier sein." },
+        { "who": "Maya", "de": "In Hannover. Als ich ausstieg, war mein Anschlusszug schon weg." },
+        { "who": "Lena", "de": "Hatte dein erster Zug Verspätung?" },
+        { "who": "Maya", "de": "Ja, zehn Minuten. Der Anschluss war aber pünktlich." },
+        { "who": "Lena", "de": "Dann nimm den nächsten. Ich koche erst, wenn du da bist." },
+        { "who": "Maya", "de": "Danke, das ist nett. Ich schreibe der Bahn, sobald ich sitze." }
+      ],
+      "items": [
+        { "de": "Maya ist noch in Hannover.", "answer": true },
+        { "de": "Der Anschlusszug hatte Verspätung.", "answer": false },
+        { "de": "Lena hat schon gekocht.", "answer": false },
+        { "de": "Maya wird sich bei der Bahn beschweren.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["den Fahrschein im Bus", "den Anschlusszug in Hannover", "den Koffer über dem Sitz", "die Fahrgäste nach einer Verspätung", "die Reise auf nächste Woche"],
+      "right": ["verstauen", "entschädigen", "entwerten", "verlegen", "verpassen"],
+      "answers": [2, 4, 0, 1, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bahnsteig", "cue": "Hier stehst du und wartest auf den Zug." },
+        { "de": "Fahrkarte", "cue": "Du kaufst sie am Automaten, wenn du mit dem Zug reisen willst." },
+        { "de": "Verspätung", "cue": "Wenn der Zug nicht pünktlich ist, hat er eine …" },
+        { "de": "Gleis", "cue": "Darauf fährt dein Zug ab, und auf der Anzeige steht seine Nummer." },
+        { "de": "Koffer", "cue": "Du legst deine Kleidung hinein, wenn du eine Reise machst." },
+        { "de": "Fahrplan", "cue": "Darin steht, um wie viel Uhr die Züge kommen." },
+        { "de": "Anschluss", "cue": "Der Zug, in den du in einer anderen Stadt umsteigst." },
+        { "de": "Durchsage", "cue": "Eine Stimme aus dem Lautsprecher spricht zu allen Leuten am Bahnhof." },
+        { "de": "Formular", "cue": "Darin schreibst du mit der Hand, warum du Geld von der Bahn willst." },
+        { "de": "Schaffner", "cue": "Er arbeitet im Zug und kontrolliert die Fahrkarten." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Schick mir bitte das Formular.", "answer": "Schicken Sie mir bitte das Formular." },
+        { "prompt": "Kannst du mir sagen, wann der Zug ankam?", "answer": "Können Sie mir sagen, wann der Zug ankam?" },
+        { "prompt": "Ich habe Ihnen das Formular gestern geschickt.", "answer": "Ich habe dir das Formular gestern geschickt." },
+        { "prompt": "Hast du das Formular schon ausgefüllt?", "answer": "Haben Sie das Formular schon ausgefüllt?" },
+        { "prompt": "Bringen Sie bitte Ihre Fahrkarte mit.", "answer": "Bring bitte deine Fahrkarte mit." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Als wir ankamen,", "options": ["war", "hatte"], "after": "der Zug schon abgefahren.", "answer": "war" },
+        { "before": "Lena ärgerte sich, weil sie ihr Ticket zu Hause vergessen", "options": ["hatte", "war"], "after": ".", "answer": "hatte" },
+        { "before": "", "options": ["Bevor", "Nachdem"], "after": "der Zug abfährt, entwerte ich die Fahrkarte.", "answer": "Bevor" },
+        { "before": "Max schlief,", "options": ["während", "seit"], "after": "Lena die Zeitung las.", "answer": "während" },
+        { "before": "Ich warte hier,", "options": ["bis", "seit"], "after": "der Zug kommt.", "answer": "bis" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Nachdem Max den Zug verpasst hatte, er kaufte einen Kaffee.", "answer": "Nachdem Max den Zug verpasst hatte, kaufte er einen Kaffee." },
+        { "prompt": "Die Braut war ihren Schuh verloren.", "answer": "Die Braut hatte ihren Schuh verloren." },
+        { "prompt": "Als wir ankamen, war der Zug schon abgefahrt.", "answer": "Als wir ankamen, war der Zug schon abgefahren." },
+        { "prompt": "Warte hier, bevor ich zurück bin.", "answer": "Warte hier, bis ich zurück bin." },
+        { "prompt": "Ich habe der Fahrplan nicht verstanden.", "answer": "Ich habe den Fahrplan nicht verstanden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was du am Bahnsteig gesehen hast: Dein Zug ist weg.", "answer": "Als ich am Bahnsteig ankam, war der Zug schon abgefahren." },
+        { "cue": "Sag, was du machst, bevor dein Zug abfährt.", "answer": "Bevor der Zug abfährt, entwerte ich meine Fahrkarte." },
+        { "cue": "Erzähl, was Lena machte, als sie am Gleis warten musste.", "answer": "Während Lena am Gleis wartete, las sie eine Zeitung." },
+        { "cue": "Sag einem Freund, dass du ihn sofort anrufst, wenn du in Köln bist.", "answer": "Sobald ich in Köln bin, rufe ich dich an." },
+        { "cue": "Erzähl, was Max nicht gesehen hatte, als er sein Ticket kaufte.", "answer": "Er hatte nicht gesehen, dass das Ticket für den 15. Mai war." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll die Bahn Fahrgäste bei jeder Verspätung entschädigen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass die Bahn Fahrgäste entschädigen soll. Einerseits verlieren viele Menschen wegen einer Verspätung Zeit und Geld. Ein Beispiel: Als ich ankam, war mein Anschlusszug schon abgefahren, und ich musste drei Stunden warten. Deshalb finde ich es fair, wenn die Bahn nach 120 Minuten fünfzig Prozent zahlt." }
+  ]
+}

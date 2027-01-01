@@ -1,0 +1,101 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Guten Tag!", "instruction": "Two people meet. Number the lines from 1 to 6.",
+      "lines": ["Guten Tag! Ich bin Max. Und du?", "Ich heiße Sofia. Woher kommst du?", "Aus Deutschland, aus Hamburg. Und du?", "Ich komme aus Spanien. Sprichst du Spanisch?", "Nein, ich spreche Deutsch und ein bisschen Englisch.", "Ich spreche Spanisch und Englisch. Tschüss, Max!"] },
+    { "at": "rule1", "kind": "grid", "title": "Woher? Was bist du?", "instruction": "Fill in the table: where from, and he or she. Look at the first row.",
+      "head": ["country", "from", "he is", "she is"],
+      "rows": [
+        ["Spanien", "aus Spanien", "Spanier", { "a": "Spanierin" }],
+        ["die Schweiz", { "a": "aus der Schweiz" }, "Schweizer", { "a": "Schweizerin" }],
+        ["die Türkei", { "a": "aus der Türkei" }, { "a": "Türke" }, "Türkin"],
+        ["die USA", { "a": "aus den USA" }, "Amerikaner", { "a": "Amerikanerin" }],
+        ["Frankreich", { "a": "aus Frankreich" }, { "a": "Franzose" }, { "a": "Französin" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["aus", "komme", "Ich", "Spanien", "."], "answer": "Ich komme aus Spanien." },
+        { "tiles": ["im", "Hamburg", "Norden", "liegt", "."], "answer": "Hamburg liegt im Norden." },
+        { "tiles": ["bisschen", "Englisch", "Er", "spricht", "ein", "."], "answer": "Er spricht ein bisschen Englisch." },
+        { "tiles": ["Zug", "ist", "Der", "pünktlich", "."], "answer": "Der Zug ist pünktlich." },
+        { "tiles": ["Mann", "kommt", "Woher", "der", "?"], "answer": "Woher kommt der Mann?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lukas schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["aus", "der", "Hauptstadt", "liegt", "spreche", "Stunde"],
+      "text": "Ich bin Lukas und ich komme {1} {2} Schweiz. Die {3} ist Bern. Die Schweiz {4} im Süden von Deutschland. Ich {5} Deutsch, Französisch und ein bisschen Italienisch. Der Flug nach Hamburg dauert eine {6}.",
+      "answers": ["aus", "der", "Hauptstadt", "liegt", "spreche", "Stunde"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Spanien", "Italien", "Frankreich", "Spanisch"], "answer": "Spanisch" },
+        { "words": ["der Norden", "der Süden", "der Osten", "das Meer"], "answer": "das Meer" },
+        { "words": ["Spanier", "Italiener", "Türke", "Türkin"], "answer": "Türkin" },
+        { "words": ["der Koffer", "der Pass", "das Ticket", "der Berg"], "answer": "der Berg" },
+        { "words": ["fliegen", "reisen", "packen", "pünktlich"], "answer": "pünktlich" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wohin fliegst du?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Sofia",
+      "lines": [
+        { "who": "Max", "de": "Hallo Sofia! Wohin fliegst du?" },
+        { "who": "Sofia", "de": "Nach Spanien. Der Flug dauert drei Stunden." },
+        { "who": "Max", "de": "Ist dein Koffer schwer?" },
+        { "who": "Sofia", "de": "Ja, sehr schwer! Und du? Wo bist du?" },
+        { "who": "Max", "de": "Ich bin am Bahnhof. Mein Zug hat eine Stunde Verspätung." },
+        { "who": "Sofia", "de": "Typisch! Bis dann!" }
+      ],
+      "items": [
+        { "de": "Sofia fliegt nach Spanien.", "answer": true },
+        { "de": "Der Flug dauert eine Stunde.", "answer": false },
+        { "de": "Der Koffer von Sofia ist schwer.", "answer": true },
+        { "de": "Max ist am Flughafen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Fernbahnhof", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Flugzeug", "image": "flugzeug" }, { "de": "Koffer", "image": "koffer" }, { "de": "Insel", "image": "insel" },
+        { "de": "Flagge", "image": "flagge" }, { "de": "Sprache", "image": "sprache" }, { "de": "Grenze", "image": "grenze" },
+        { "de": "Meer", "image": "cpd_meer" }, { "de": "Berg", "image": "cpd_berg" }, { "de": "Welt", "image": "welt" },
+        { "de": "Pass", "image": "pass" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Pauls Karte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Hallo, ich bin Paul. Ich komme aus Österreich und spreche Deutsch und Spanisch. Mein Flug geht nach Madrid, um 18:30. Er hat eine Stunde Verspätung.",
+      "fields": [
+        { "label": "Woher kommt Paul?", "answer": "Österreich" },
+        { "label": "Sprachen", "answer": "Deutsch, Spanisch" },
+        { "label": "Wohin fliegt Paul?", "answer": "Madrid" },
+        { "label": "Um", "answer": "18:30" },
+        { "label": "Verspätung", "answer": "eine Stunde" }
+      ],
+      "own": "Deine Karte" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I come from Switzerland.", "answer": "Ich komme aus der Schweiz." },
+        { "prompt": "Munich lies in the south.", "answer": "München liegt im Süden." },
+        { "prompt": "She is Italian.", "answer": "Sie ist Italienerin." },
+        { "prompt": "Do you speak French? (du)", "answer": "Sprichst du Französisch?" },
+        { "prompt": "The flight to Toronto is delayed.", "answer": "Der Flug nach Toronto hat Verspätung." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a country, a language, a nationality or a direction. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich komme aus die Schweiz.", "answer": "Ich komme aus der Schweiz." },
+        { "prompt": "Er spricht Spanier.", "answer": "Er spricht Spanisch." },
+        { "prompt": "Ich spreche deutsch.", "answer": "Ich spreche Deutsch." },
+        { "prompt": "Lena ist Italiener.", "answer": "Lena ist Italienerin." },
+        { "prompt": "Hamburg liegt in Norden.", "answer": "Hamburg liegt im Norden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you come from Spain.", "answer": "Ich komme aus Spanien." },
+        { "cue": "Say that you speak German and a little English.", "answer": "Ich spreche Deutsch und ein bisschen Englisch." },
+        { "cue": "Ask a friend where he is flying to.", "answer": "Wohin fliegst du?" },
+        { "cue": "Say that Munich lies in the south.", "answer": "München liegt im Süden." },
+        { "cue": "Say that the flight is delayed.", "answer": "Der Flug hat Verspätung." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Woher kommst du? Was sprichst du? Und wo liegt deine Stadt?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich komme aus" },
+        { "before": "Ich spreche" },
+        { "before": "Meine Stadt liegt" }
+      ],
+      "model": "Ich komme aus Spanien. Ich spreche Spanisch und ein bisschen Deutsch. Meine Stadt liegt im Süden." }
+  ]
+}

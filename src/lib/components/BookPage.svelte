@@ -17,7 +17,7 @@
 	import ShareNudge from '$lib/components/ShareNudge.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import Logo from '$lib/components/Logo.svelte';
-	import { GERMAN_BOOK_COURSE, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookPdf, bookPdfCanonical, bookReadHref, bookSlug, hasLocalPdf, printedBooksOf } from '$lib/content/books';
+	import { GERMAN_BOOK_COURSE, bookCover, bookEdition, bookPages, bookPrintings, bookMb, bookOldPdf, bookPdf, bookPdfCanonical, bookPreviousPdf, bookReadHref, bookSlug, hasLocalPdf, printedBooksOf } from '$lib/content/books';
 	import { DEFAULT_COURSE, ENGLISH_BOOKS_PATH, ENGLISH_HOME } from '$lib/i18n/paths';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { lang } from '$lib/i18n/lang.svelte';
@@ -74,7 +74,11 @@
 	// Of the PDF offered here: a second-language edition is still the first printing.
 	const pages = $derived(bookPages(book, edLang));
 	const ed = $derived(bookEdition(book, edLang));
+	// The edition before this one, still offered to readers in the middle of a printout of it.
+	const previous = $derived(bookPreviousPdf(book, edLang));
 	const printings = $derived([...bookPrintings(book, edLang)].reverse());
+	// The editions of this book (in this language) whose download started in this browser: the list marks them "Yours".
+	const mine = $derived(printings.filter((p) => feedback.hasDownloaded(p.n === ed.n ? pdf : `${bookPdfCanonical(book, edLang)}?v=${p.n}`) || feedback.hasDownloaded(bookOldPdf(book, edLang, p.n) ?? '')).map((p) => p.n));
 	const coverImg = $derived(bookCover(book, edLang));
 	// The link preview: a wide PNG with the cover on it (tool/og-images.mjs), not
 	// the tall WebP cover, which previews cropped or skip altogether. An English
@@ -300,15 +304,34 @@
 		{en ? tes('Un libro corregido sale como una edición nueva.') : t('A corrected book comes out as a new edition.')}
 		<a href="/newsletter?from=book-page{en ? '-en' : ''}">{en ? tes('Recibe las nuevas ediciones por correo') : t('Get new editions by email')}</a>
 	</p>
+	{#if previous}
+		<!-- The redesign changed every page: the book people already printed stays one tap away. -->
+		<aside class="previous" id="editions">
+			<div>
+				<b>{t('Already working with the book before this one?')}</b>
+				<span>{t('It stays here, unchanged. Its page numbers and exercises match your printout, and its codes keep working.')}</span>
+				<span class="where">{t('Which edition do you have? It is printed at the bottom of every page, for example “Ed. {n}”, and on page 2.', { n: previous.n })}</span>
+			</div>
+			<a href={previous.href} download onclick={() => track('book_previous_download', { level, lang: edLang, n: previous.n })}>
+				<span>{t('Previous edition (PDF)')}</span>
+				<small><b dir="ltr">Ed. {previous.n}</b> · <span dir="ltr">{previous.date}</span> · {t('{n} pages', { n: previous.pages })}</small>
+			</a>
+		</aside>
+	{/if}
 	<!-- Every printing of this book: a reader holding an older PDF can see what they are missing. -->
-	<details class="printings">
-		<summary>{en ? tes('Ediciones') : t('Editions')}</summary>
+	<!-- Opened on arrival from an "Older editions" link (…#editions), so the downloads are in view at once. -->
+	<details class="printings" open={page.url.hash === '#editions'}>
+		<summary>{en ? tes('Ediciones') : previous ? t('All editions, each to download') : t('Editions')}</summary>
 		<ol reversed>
 			{#each printings as p (p.n)}
-				<li><b>{p.n}</b> <span dir="ltr">{p.date}</span> · {en ? tes('{n} páginas', { n: p.pages }) : t('{n} pages', { n: p.pages })}<br />{t(p.note)}</li>
+				<li><b dir="ltr">Ed. {p.n}</b> <span dir="ltr">{p.date}</span>{#if mine.includes(p.n)} <em class="mine">{t('downloaded here')}</em>{/if} · {en ? tes('{n} páginas', { n: p.pages }) : t('{n} pages', { n: p.pages })}<br />{t(p.note)}
+					{#if bookOldPdf(book, edLang, p.n)}
+						<br /><a href={bookOldPdf(book, edLang, p.n)} download onclick={() => track('book_previous_download', { level, lang: edLang, n: p.n })}>{t('Download this edition (PDF)')}</a>
+					{/if}
+				</li>
 			{/each}
 		</ol>
-		<p>{en ? tes('La descarga es siempre la edición más reciente.') : t('The download is always the newest edition.')}</p>
+		<p>{en ? tes('La descarga es siempre la edición más reciente.') : previous ? t('The big button is always the newest edition.') : t('The download is always the newest edition.')}</p>
 	</details>
 
 	<!-- The same ask as the shelf's (where most shares start), for the visitors a
@@ -595,6 +618,57 @@
 		color: var(--ink-muted);
 	}
 
+	.previous {
+		/* Arriving by #editions: some air above, so the box is not glued to the top edge. */
+		scroll-margin-top: 5rem;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.75rem 1.5rem;
+		margin: 1rem 0 0;
+		padding: 0.9rem 1.1rem;
+		border: 1px solid var(--line);
+		border-inline-start: 4px solid var(--navy);
+		border-radius: 0.5rem;
+		font-size: var(--step--1);
+	}
+	.previous div {
+		flex: 1 1 16rem;
+		display: grid;
+		gap: 0.15rem;
+	}
+	.previous b {
+		color: var(--ink);
+	}
+	.previous div span {
+		color: var(--ink-muted);
+	}
+	.previous .where {
+		color: var(--ink);
+	}
+	.mine {
+		font-style: normal;
+		font-weight: 600;
+		color: var(--navy);
+		background: color-mix(in srgb, var(--navy) 10%, transparent);
+		border-radius: 0.3rem;
+		padding: 0 0.4rem;
+	}
+	.previous a {
+		display: grid;
+		gap: 0.1rem;
+		padding: 0.55rem 1rem;
+		border: 1.5px solid var(--navy);
+		border-radius: 0.5rem;
+		color: var(--navy);
+		font-weight: 700;
+		text-decoration: none;
+	}
+	.previous a small {
+		font-weight: 400;
+		color: var(--ink-muted);
+	}
+
 	.printings {
 		margin: 0.75rem 0 0;
 		font-size: var(--step--1);
@@ -611,6 +685,10 @@
 		padding: 0;
 		display: grid;
 		gap: 0.5rem;
+	}
+	.printings a {
+		color: var(--navy);
+		font-weight: 600;
 	}
 	.printings p {
 		margin: 0;

@@ -1,0 +1,113 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "In der Hütte", "instruction": "Two walkers order something to drink in a mountain hut. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Wir möchten etwas trinken. Was schmeckt hier am besten?",
+        "Der Tee ist hier der beste.",
+        "Und was ist am teuersten?",
+        "Der Kuchen. Er kostet fünf Euro.",
+        "Fünf Euro! Dann nehmen wir zwei Tee, bitte.",
+        "Gern! Hier ist Ihr Tee.",
+        "Danke schön. Der Blick ist fantastisch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Drei Stufen", "instruction": "Write the missing steps of each word.",
+      "head": ["", "more", "the most"],
+      "rows": [
+        ["kurz", "kürzer", { "a": "am kürzesten" }],
+        ["warm", { "a": "wärmer" }, { "a": "am wärmsten" }],
+        ["teuer", "teurer", { "a": "am teuersten" }],
+        ["gern", { "a": "lieber" }, "am liebsten"],
+        ["viel", "mehr", { "a": "am meisten" }],
+        ["jung", { "a": "jünger" }, { "a": "am jüngsten" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Berg", "ist", "Zugspitze", "höchste", "Die", "der", "."], "answer": "Die Zugspitze ist der höchste Berg." },
+        { "tiles": ["am", "Wer", "schnellsten", "läuft", "?"], "answer": "Wer läuft am schnellsten?" },
+        { "tiles": ["mir", "hat", "Hütte", "besten", "am", "Die", "gefallen", "."], "answer": "Die Hütte hat mir am besten gefallen." },
+        { "tiles": ["du", "Was", "liebsten", "liest", "am", "?"], "answer": "Was liest du am liebsten?" },
+        { "tiles": ["kaufen", "den", "billigsten", "Wir", "Rucksack", "."], "answer": "Wir kaufen den billigsten Rucksack." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Gipfel", "höchste", "Ergebnis", "schnellsten", "liebsten", "Medaille"],
+      "text": "Hallo Maya, hier ist Max! Heute war das Rennen. Lena war am {1} und hat gesiegt. Ich bin nur Zweiter, aber das {2} ist gut. Die Siegerin bekommt eine {3} aus Gold. Oben auf dem {4} gibt es Tee. Was ich hier am {5} mag, ist der Tee. Und die Zugspitze ist der {6} Berg in Deutschland.",
+      "answers": ["schnellsten", "Ergebnis", "Medaille", "Gipfel", "liebsten", "höchste"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["schnell", "hoch", "gern", "Berg"], "answer": "Berg" },
+        { "words": ["höchsten", "besten", "liebsten", "höher"], "answer": "höher" },
+        { "words": ["Gipfel", "Hütte", "Gletscher", "Medaille"], "answer": "Medaille" },
+        { "words": ["siegen", "trainieren", "jubeln", "Ziel"], "answer": "Ziel" },
+        { "words": ["Sonne", "Wolke", "Himmel", "Rucksack"], "answer": "Rucksack" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Rennen", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Wie war das Rennen, Lena?" },
+        { "who": "Lena", "de": "Super! Ich bin am schnellsten gelaufen." },
+        { "who": "Maya", "de": "Und Max? Wer war Zweiter?" },
+        { "who": "Lena", "de": "Max. Er ist sehr ehrgeizig und trainiert jeden Tag." },
+        { "who": "Maya", "de": "Was war am schönsten?" },
+        { "who": "Lena", "de": "Die Aussicht vom Gipfel. Und der Tee in der Hütte war der beste." }
+      ],
+      "items": [
+        { "de": "Lena ist am schnellsten gelaufen.", "answer": true },
+        { "de": "Max ist Erster.", "answer": false },
+        { "de": "Am schönsten war der Tee.", "answer": false },
+        { "de": "Der Tee in der Hütte war der beste.", "answer": true }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Wolke", "Gipfel", "Ziel", "Hütte", "Berg", "Ergebnis", "Medaille", "Gletscher", "Tal", "Jacke", "Sieger", "Gipfelkreuz"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 1, 0, 2, 1, 0, 2, 1, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Himmel", "image": "himmel" }, { "de": "Wolke", "image": "wolke" }, { "de": "Jacke", "image": "jacke" },
+        { "de": "Berg", "image": "cpd_berg" }, { "de": "Schnee", "image": "bk_schnee" }, { "de": "Sonne", "image": "sonne" },
+        { "de": "Seilbahn", "image": "bk_seilbahn" }, { "de": "Grenze", "image": "grenze" }, { "de": "Rucksack", "image": "rucksack" },
+        { "de": "See", "image": "see" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Ein Eintrag im Gipfelbuch", "instruction": "Read the entry and fill in the boxes.",
+      "text": "Gipfelbuch Zugspitze. Name: Eva Roth. Wir sind am Samstag um neun Uhr auf dem Gipfel. Das Wetter ist prima, und die Aussicht ist wunderschön. Am besten hat mir der Tee in der Hütte gefallen. Wir haben ein Foto vom Gipfelkreuz gemacht.",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Eva Roth" },
+        { "label": "Wann?", "answer": "am Samstag" },
+        { "label": "Wo sind sie?", "answer": "auf dem Gipfel" },
+        { "label": "Wie ist die Aussicht?", "answer": "wunderschön" },
+        { "label": "Was hat am besten gefallen?", "answer": "der Tee in der Hütte" }
+      ],
+      "own": "Dein Eintrag" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Lena runs the fastest of all.", "answer": "Lena läuft am schnellsten von allen." },
+        { "prompt": "This is the most expensive jacket.", "answer": "Das ist die teuerste Jacke." },
+        { "prompt": "We buy the cheapest rucksack.", "answer": "Wir kaufen den billigsten Rucksack." },
+        { "prompt": "How high is the summit?", "answer": "Wie hoch ist der Gipfel?" },
+        { "prompt": "Max drinks the most coffee.", "answer": "Max trinkt am meisten Kaffee." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a superlative: a wrong form, a wrong ending or a wrong article. Write the line correctly.",
+      "items": [
+        { "prompt": "Lena trinkt am gernsten Tee.", "answer": "Lena trinkt am liebsten Tee." },
+        { "prompt": "Das ist der schönste Aussicht.", "answer": "Das ist die schönste Aussicht." },
+        { "prompt": "Dieser Kaffee schmeckt am gutesten.", "answer": "Dieser Kaffee schmeckt am besten." },
+        { "prompt": "Wir kaufen den billigste Rucksack.", "answer": "Wir kaufen den billigsten Rucksack." },
+        { "prompt": "Max trinkt am vielsten Kaffee.", "answer": "Max trinkt am meisten Kaffee." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask who is the fastest.", "answer": "Wer ist am schnellsten?" },
+        { "cue": "Say that this is the best coffee.", "answer": "Das ist der beste Kaffee." },
+        { "cue": "Say that you like to drink tea best.", "answer": "Ich trinke am liebsten Tee." },
+        { "cue": "Ask how high the mountain is.", "answer": "Wie hoch ist der Berg?" },
+        { "cue": "Say that the Rhine is the longest river in Germany.", "answer": "Der Rhein ist der längste Fluss in Deutschland." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Wo ist es bei dir am schönsten? Wer ist in deiner Familie am ältesten? Was machst du am liebsten?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am schönsten ist es" },
+        { "before": "Am ältesten ist" },
+        { "before": "Am liebsten" }
+      ],
+      "model": "Am schönsten ist es im Park. Am ältesten ist mein Opa. Am liebsten trinke ich Kaffee mit Freunden." }
+  ]
+}

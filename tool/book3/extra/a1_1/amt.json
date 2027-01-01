@@ -1,0 +1,101 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Nummer 73", "instruction": "A woman registers at the office. Number the lines from 1 to 7.",
+      "lines": ["Nummer 73, Platz 2, bitte!", "Guten Tag! Ich möchte mich anmelden.", "Pass, bitte. Wie heißen Sie?", "Anna Roth.", "Buchstabieren Sie bitte.", "Er – O – Te – Ha.", "Danke. Unterschrift hier, bitte. Fertig!"] },
+    { "at": "rule1", "kind": "grid", "title": "Wie heißt der Buchstabe?", "instruction": "Write the German name of each letter.",
+      "head": ["letter", "name", "letter", "name"],
+      "rows": [
+        ["C", "Ce", "K", { "a": "Ka" }],
+        ["V", { "a": "Vau" }, "W", "We"],
+        ["Y", { "a": "Ypsilon" }, "Z", { "a": "Zett" }],
+        ["J", "Jott", "Q", { "a": "Ku" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["man", "schreibt", "Wie", "das", "?"], "answer": "Wie schreibt man das?" },
+        { "tiles": ["bin", "Jetzt", "dran", "ich", "."], "answer": "Jetzt bin ich dran." },
+        { "tiles": ["nicht", "Formular", "ist", "einfach", "Das", "."], "answer": "Das Formular ist nicht einfach." },
+        { "tiles": ["das", "wiederholen", "Können", "Sie", "?"], "answer": "Können Sie das wiederholen?" },
+        { "tiles": ["Sie", "hier", "Bitte", "unterschreiben", "."], "answer": "Bitte unterschreiben Sie hier." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Aylin im Amt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Nummer", "dran", "wartet", "Formular", "Buchstaben", "stimmt"],
+      "text": "Aylin ist im Amt. Sie hat die {1} 91, aber jetzt ist 60 {2}. Sie {3} eine Stunde. Dann schreibt sie alles auf das {4}. Ihr Familienname Kaya hat vier {5}. Die Beamtin sagt: „Das {6}. Willkommen in Berlin!“",
+      "answers": ["Nummer", "dran", "wartet", "Formular", "Buchstaben", "stimmt"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Vorname", "der Familienname", "das Geburtsdatum", "die Beamtin"], "answer": "die Beamtin" },
+        { "words": ["der Pass", "der Ausweis", "der Brief", "der Mülleimer"], "answer": "der Mülleimer" },
+        { "words": ["ä", "ö", "ü", "ß"], "answer": "ß" },
+        { "words": ["Anton", "Berta", "Martha", "Aachen"], "answer": "Aachen" },
+        { "words": ["wichtig", "lang", "kurz", "ankreuzen"], "answer": "ankreuzen" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Meine Adresse", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Max! Wie ist deine Adresse?" },
+        { "who": "Max", "de": "Lindenstraße 12, in Köln." },
+        { "who": "Lena", "de": "Wie schreibt man Linden?" },
+        { "who": "Max", "de": "L wie Leipzig, I, N wie Nürnberg, D, E, N." },
+        { "who": "Lena", "de": "Und die Postleitzahl?" },
+        { "who": "Max", "de": "50676. Bis dann!" }
+      ],
+      "items": [
+        { "de": "Max wohnt in Köln.", "answer": true },
+        { "de": "Die Hausnummer ist 15.", "answer": false },
+        { "de": "Das Wort Linden hat sechs Buchstaben.", "answer": true },
+        { "de": "Lena fragt nach der Telefonnummer.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Das Bürgeramt", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Formular", "image": "cpd_formular" }, { "de": "Stempel", "image": "stempel" }, { "de": "Ausweis", "image": "ausweis" },
+        { "de": "Adresse", "image": "bk_adresse" }, { "de": "Brief", "image": "bk_brief" }, { "de": "Umschlag", "image": "bk_umschlag" },
+        { "de": "Buchstabe", "image": "buchstabe" }, { "de": "Beamtin", "image": "beamtin" }, { "de": "Nummer", "image": "nummer" },
+        { "de": "Schild", "image": "schild" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Anmeldung", "instruction": "Read the note and fill in the card.",
+      "text": "Emil Braun ist am 03.05.1988 in Leipzig geboren. Er wohnt in Köln, die Postleitzahl ist 50676.",
+      "fields": [
+        { "label": "Vorname", "answer": "Emil" },
+        { "label": "Familienname", "answer": "Braun" },
+        { "label": "Geburtsdatum", "answer": "03.05.1988" },
+        { "label": "Geburtsort", "answer": "Leipzig" },
+        { "label": "Wohnort", "answer": "Köln" },
+        { "label": "Postleitzahl", "answer": "50676" }
+      ],
+      "own": "Deine Karte" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "What is your first name? (to a friend)", "answer": "Wie ist dein Vorname?" },
+        { "prompt": "I am single.", "answer": "Ich bin ledig." },
+        { "prompt": "My name is short.", "answer": "Mein Name ist kurz." },
+        { "prompt": "The passport is important.", "answer": "Der Pass ist wichtig." },
+        { "prompt": "Where is the entrance?", "answer": "Wo ist der Eingang?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: a letter name, an ending, or the word order. Write the line correctly.",
+      "items": [
+        { "prompt": "J heißt Jay.", "answer": "J heißt Jott." },
+        { "prompt": "W heißt Vau.", "answer": "W heißt We." },
+        { "prompt": "Wie ist deine Familienname?", "answer": "Wie ist dein Familienname?" },
+        { "prompt": "Wie man schreibt das?", "answer": "Wie schreibt man das?" },
+        { "prompt": "Z heißt Zet.", "answer": "Z heißt Zett." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask the official to repeat it.", "answer": "Können Sie das wiederholen?" },
+        { "cue": "Say the letters VW in German.", "answer": "Vau – We." },
+        { "cue": "Ask how to write a word.", "answer": "Wie schreibt man das?" },
+        { "cue": "Say that it is your turn.", "answer": "Jetzt bin ich dran." },
+        { "cue": "Say that the form is difficult.", "answer": "Das Formular ist schwierig." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wie ist dein Vorname und wie ist dein Familienname? Wie schreibt man das?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Mein Vorname ist" },
+        { "before": "Mein Familienname ist" },
+        { "before": "Ich buchstabiere:" }
+      ],
+      "model": "Mein Vorname ist Anna. Mein Familienname ist Roth. Ich buchstabiere: R – O – T – H." }
+  ]
+}

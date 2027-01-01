@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Fragen zum Hammer", "instruction": "Herr Brandt fragt Frau Rösch nach der Legende. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Frau Rösch. Darf ich Sie etwas zum Hammer fragen?",
+        "Natürlich. Was möchten Sie wissen?",
+        "Hat man den Hammer je gefunden?",
+        "Nein. Der Überlieferung zufolge war er im Museum, dann ging er verloren. Belegt ist das nicht.",
+        "Und woher kennt man die Geschichte überhaupt?",
+        "Melanchthon hat sie erst nach Luthers Tod aufgeschrieben. Luther selbst hat nie davon gesprochen.",
+        "Dann ist es also eine Legende. Vielen Dank für Ihre Ehrlichkeit!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ein Verb, drei Zeiten", "instruction": "Schreib die fehlenden Formen. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Infinitiv", "Präteritum", "Perfekt", "Plusquamperfekt"],
+      "rows": [
+        ["schreiben", "schrieb", "hat geschrieben", "hatte geschrieben"],
+        ["gehen", { "a": "ging" }, "ist gegangen", { "a": "war gegangen" }],
+        ["sehen", "sah", { "a": "hat gesehen" }, { "a": "hatte gesehen" }],
+        ["klopfen", { "a": "klopfte" }, { "a": "hat geklopft" }, "hatte geklopft"],
+        ["aufschreiben", "schrieb auf", { "a": "hat aufgeschrieben" }, { "a": "hatte aufgeschrieben" }],
+        ["sprechen", { "a": "sprach" }, "hat gesprochen", { "a": "hatte gesprochen" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Aus einem Nebensatz mit „man sagt“ wird ein kurzer Satz, der die Quelle oder den Zweifel in einem Wort zeigt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man erzählt, dass der Mönch stundenlang vor der Tür gewartet hat. → Der Mönch soll …", "answer": "Der Mönch soll stundenlang vor der Tür gewartet haben." },
+        { "prompt": "Der Bericht sagt: Der Saal war voll. → Laut dem Bericht …", "answer": "Laut dem Bericht war der Saal voll." },
+        { "prompt": "Manche behaupten, dass der Hammer noch existiert, aber niemand hat ihn gesehen. → Der Hammer existiert angeblich …", "answer": "Der Hammer existiert angeblich noch, aber niemand hat ihn gesehen." },
+        { "prompt": "Man erzählt, dass Luther an diesem Tag sehr nervös war. → Luther soll …", "answer": "Luther soll an diesem Tag sehr nervös gewesen sein." },
+        { "prompt": "Die Chronisten schreiben: „Es war ein kalter Morgen.“ → Den Chronisten zufolge …", "answer": "Den Chronisten zufolge war es ein kalter Morgen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Abend in der Chronik", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Nachdem", "bereits", "nennt", "klären", "mündlich", "soll", "denn", "Laut"],
+      "text": "Ein Chronist erzählt von einem Abend im Herbst. {1} ein Mönch die Feder genommen hatte, setzte er sich an den Tisch. Er hatte {2} viele Seiten geschrieben, als es plötzlich klopfte. Wer vor der Tür stand, {3} der Chronist nicht. Die Geschichte lässt sich heute nicht mehr {4}; sie ist nur {5} überliefert, und niemand hat sie je belegt. Der Mönch {6} allein gewesen sein, {7} es gibt keinen Zeugen. {8} Frau Rösch ist das eine schöne Legende.",
+      "answers": ["Nachdem", "bereits", "nennt", "klären", "mündlich", "soll", "denn", "Laut"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz in der Zeitform oder in dem Ton, den die Klammer verlangt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir sind gestern durch die Stadt gegangen und haben die Kirche besucht. (schriftlich, als Bericht) → Wir gingen …", "answer": "Wir gingen gestern durch die Stadt und besuchten die Kirche." },
+        { "prompt": "Die Tür ging auf, und ein Mönch kam herein. (spannend erzählt, im Präsens) → Die Tür …", "answer": "Die Tür geht auf, und ein Mönch kommt herein." },
+        { "prompt": "Er schrieb die Thesen und ging dann zur Kirche. (das Schreiben war vorher fertig) → Er ging zur Kirche, nachdem er …", "answer": "Er ging zur Kirche, nachdem er die Thesen geschrieben hatte." },
+        { "prompt": "Bis Freitag ist der Bericht fertig. (eine Vermutung, mit „wohl“) → Bis Freitag wird …", "answer": "Bis Freitag wird der Bericht wohl fertig sein." },
+        { "prompt": "Der Buchdruck veränderte die Sprache. (Der Erzähler tritt ins Jetzt, Perfekt) → Der Buchdruck hat …", "answer": "Der Buchdruck hat die Sprache verändert." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Film oder Quelle?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Max, stimmt das mit Luthers Hammer? Ich habe gestern einen Film gesehen, da hängt er seine Thesen an die Tür." },
+        { "who": "Max", "de": "Laut Frau Rösch hat das niemand gesehen. Melanchthon hat es erst nach Luthers Tod aufgeschrieben." },
+        { "who": "Lena", "de": "Aber es steht doch in einem Bericht!" },
+        { "who": "Max", "de": "Ja, aber Luther selbst hat nie davon gesprochen. Frau Rösch meint, er hat die Thesen einfach per Post geschickt." },
+        { "who": "Lena", "de": "Und warum erzählt sie es dann im Präsens?" },
+        { "who": "Max", "de": "Weil es spannend klingt. Ich glaube ihr trotzdem lieber, wenn sie im Perfekt spricht." }
+      ],
+      "items": [
+        { "de": "Lena kennt die Hammer-Szene aus einem Film.", "answer": true },
+        { "de": "Melanchthon hat die Szene schon aufgeschrieben, als Luther noch lebte.", "answer": false },
+        { "de": "Frau Rösch erzählt im Präsens, weil es dann spannend klingt.", "answer": true },
+        { "de": "Frau Rösch hält es für belegt, dass Luther die Thesen angeschlagen hat.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Redewendung aus der Bibel und ihrer einfachen Erklärung.",
+      "left": ["ein Buch mit sieben Siegeln", "der Wolf im Schafspelz", "sein Licht unter den Scheffel stellen", "die Perlen vor die Säue werfen", "ein Herz und eine Seele"],
+      "right": ["Wertvolles an Menschen geben, die damit nichts anfangen können", "etwas, das man gar nicht versteht", "Die beiden halten immer zusammen.", "weniger zeigen, als man kann", "jemand, der freundlich aussieht, aber gefährlich ist"],
+      "answers": [1, 4, 3, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Kloster", "cue": "Ein Haus mit einer Kirche, in dem Menschen nach festen Regeln zusammen leben." },
+        { "de": "Bibel", "cue": "Dieses Buch hat Luther ins Deutsche übersetzt." },
+        { "de": "Mönch", "cue": "Ein Mann, der in einem Kloster lebt." },
+        { "de": "Feder", "cue": "Sie stammt von einem Vogel, und ein Mönch schrieb damals mit ihr." },
+        { "de": "Legende", "cue": "Eine Geschichte, die man erzählt, obwohl niemand weiß, ob sie stimmt." },
+        { "de": "Mundart", "cue": "So nennt man die Sprechweise einer Gegend, wenn man kein Fremdwort benutzt." },
+        { "de": "Druckerei", "cue": "Hier werden aus Papier Bücher und Streitschriften gemacht." },
+        { "de": "Chronist", "cue": "Er schreibt auf, was in seiner Zeit in einer Stadt geschieht." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Drucker Adam Petri hat das Buch zum dritten Mal in Basel gedruckt. (Titelblatt, ohne Verb) → Gedruckt zum dritten Mal von …", "answer": "Gedruckt zum dritten Mal von Adam Petri in Basel." },
+        { "prompt": "Frag Frau Rösch, wenn du etwas zur Tür wissen willst. (Schild der Stadt, Sie) → Fragen Sie Frau Rösch, wenn …", "answer": "Fragen Sie Frau Rösch, wenn Sie etwas zur Tür wissen wollen." },
+        { "prompt": "Ich habe die Tür gesehen und ein Foto gemacht. (Bericht des Chronisten, schriftlich) → Ich sah …", "answer": "Ich sah die Tür und machte ein Foto." },
+        { "prompt": "Hammer verloren gegangen (Schlagzeile, als ganzer Satz) → Der Hammer ist …", "answer": "Der Hammer ist verloren gegangen." },
+        { "prompt": "Die Überlieferung sagt, Luther habe hier gestanden. (Nachricht an einen Freund, locker, Perfekt) → Angeblich hat Luther …", "answer": "Angeblich hat Luther hier gestanden." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ein Satz ohne Beleg, den man nur weitererzählt, ist eine", "options": ["Legende", "Quelle"], "after": ".", "answer": "Legende" },
+        { "before": "Ich rufe dich an, sobald ich ihn", "options": ["getroffen habe", "getroffen hatte"], "after": ".", "answer": "getroffen habe" },
+        { "before": "", "options": ["Laut", "Zufolge"], "after": "dem Protokoll war der Saal voll.", "answer": "Laut" },
+        { "before": "Er", "options": ["soll", "will"], "after": "die Thesen angeschlagen haben. (So sagen andere über ihn.)", "answer": "soll" },
+        { "before": "Sie hielt den Atem an. Plötzlich", "options": ["öffnet", "öffnete"], "after": "sich die Tür! (Der Erzähler will es spannend machen.)", "answer": "öffnet" },
+        { "before": "Als Max ankam,", "options": ["hatte", "hat"], "after": "die Führung schon begonnen.", "answer": "hatte" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Zeitform, in der Grammatik oder im Zitat. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Da steht er nun vor der Tür. Er hebt den Hammer und schlug zu.", "answer": "Da steht er nun vor der Tür. Er hebt den Hammer und schlägt zu." },
+        { "prompt": "Luther soll die Thesen per Post geschickt.", "answer": "Luther soll die Thesen per Post geschickt haben." },
+        { "prompt": "Zufolge dem Bericht ging er zur Kirche.", "answer": "Dem Bericht zufolge ging er zur Kirche." },
+        { "prompt": "Die berühmten Worte lauten: „Es werden Licht.“", "answer": "Die berühmten Worte lauten: „Es werde Licht.“" },
+        { "prompt": "Er hatte die Thesen bereits verfasst, als er zur Kirche gegangen war.", "answer": "Er hatte die Thesen bereits verfasst, als er zur Kirche ging." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl den Höhepunkt einer Geschichte im historischen Präsens. Fang an: Plötzlich …", "answer": "Plötzlich öffnet sich die Tür, und ein Mönch steht im Raum." },
+        { "cue": "Frau Rösch ist nicht sicher, ob die Geschichte stimmt. Sag es vorsichtig mit „soll“. Fang an: Der Hammer …", "answer": "Der Hammer soll im Museum gewesen sein." },
+        { "cue": "Eine Freundin fragt, wie der Tag war. Antworte gesprochen, im Perfekt. Fang an: Wir …", "answer": "Wir sind durch Wittenberg gegangen und haben die Kirche besucht." },
+        { "cue": "Erklär einem Kollegen in einem Satz den Unterschied zwischen Quelle und Legende. Fang an: Eine Quelle …", "answer": "Eine Quelle stammt aus der Zeit selbst, eine Legende erzählt man nur weiter." },
+        { "cue": "Max kam an. Die Führung hatte schon begonnen. Sag, was vorher war. Fang an: Als Max ankam, …", "answer": "Als Max ankam, hatte die Führung schon begonnen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Stadtführerin Legenden erzählen, auch wenn sie nicht belegt sind? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Ansicht nach" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Man kann dagegen einwenden, dass" },
+        { "before": "Deshalb halte ich es für richtig, dass" }
+      ],
+      "model": "Meiner Ansicht nach darf eine Stadtführerin Legenden erzählen, wenn sie sagt, dass es Legenden sind. Dafür spricht, dass die Geschichte mit dem Hammer die Gäste mehr fesselt als jede Jahreszahl. Man kann dagegen einwenden, dass viele Gäste später glauben, es sei alles belegt. Deshalb halte ich es für richtig, dass sie zuerst im Präsens erzählt und danach im Perfekt sagt, was wirklich überliefert ist." }
+  ]
+}

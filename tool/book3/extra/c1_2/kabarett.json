@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 6, 7] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Nach der Vorstellung", "instruction": "Ein Gast spricht nach der Zugabe mit der Kabarettistin. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Frau Brandt. Darf ich Sie kurz nach der Zugabe stören?",
+        "Gern. Hat Ihnen der Abend gefallen?",
+        "Sehr. Nur die Stelle mit dem Bürgermeister habe ich nicht ganz verstanden: Meinten Sie das ernst?",
+        "Natürlich nicht. Ich habe ihn gelobt, aber mit flacher, langsamer Stimme. Das ist Ironie.",
+        "Ach so! Dann habe ich heute wohl auf dem Schlauch gestanden.",
+        "Keine Sorge, das passiert vielen. Lesen Sie zwischen den Zeilen, dann hören Sie es beim nächsten Mal sofort.",
+        "Vielen Dank, Frau Brandt. Dann komme ich nächste Woche wieder. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Das Tonwort und sein Platz", "instruction": "Ergänze, in welchem Satz die Partikel steht. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Partikel", "steht in …", "Beispiel"],
+      "rows": [
+        ["etwa", "einer Frage, die auf Nein hofft", "Hast du … gelogen?"],
+        ["denn", { "a": "einer ungeduldigen Frage" }, "Wo bleibst du … ?"],
+        ["JA (betont)", { "a": "einer Warnung" }, "Fass das … nicht an!"],
+        ["nur", { "a": "einem Wunsch" }, "Wenn ich … mehr Zeit hätte!"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Sag es kürzer, mit einer Redewendung oder einem Wort aus dem Kapitel. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Der Stadtrat verschiebt die Reform seit Jahren immer wieder. → Der Stadtrat schiebt …", "answer": "Der Stadtrat schiebt die Reform seit Jahren auf die lange Bank." },
+        { "prompt": "Max hält die Warnung für harmlos und kümmert sich nicht darum. → Max nimmt die Warnung …", "answer": "Max nimmt die Warnung auf die leichte Schulter." },
+        { "prompt": "Lena sieht nicht, was alle sofort sehen. → Lena hat …", "answer": "Lena hat Tomaten auf den Augen." },
+        { "prompt": "Max hat etwas Falsches gesagt, ohne es zu wollen. → Max ist …", "answer": "Max ist ins Fettnäpfchen getreten." },
+        { "prompt": "Der Titel hat zwei Bedeutungen, und das ist Absicht. → Der Titel ist absichtlich …", "answer": "Der Titel ist absichtlich doppeldeutig." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Abend im Kneipenkeller", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["nimmt", "nehmen", "über", "zwischen", "hintergründige", "etwa", "getroffen", "obwohl"],
+      "text": "Das Kabarett im Kneipenkeller hat es in sich. Die Kabarettistin {1} kein Blatt vor den Mund und macht sich {2} die Politiker lustig. Manche Zuschauer {3} die Witze nur auf die leichte Schulter, doch hinter dem Spott steckt eine {4} Kritik. Gestern fragte ein Gast: „Meinen Sie das {5} ernst?“ Die Antwort kam augenzwinkernd: „Was denn sonst?“ Damit hatte sie den Ton {6}, {7} viele Zuschauer die Ironie zuerst nicht bemerkten. Wer sie verstehen will, muss {8} den Zeilen lesen.",
+      "answers": ["nimmt", "über", "nehmen", "hintergründige", "etwa", "getroffen", "obwohl", "zwischen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit dem neuen Anfang weiter. Die Redewendung bleibt.",
+      "items": [
+        { "prompt": "Lena nimmt Max auf den Arm. → Gestern hat Lena Max …", "answer": "Gestern hat Lena Max auf den Arm genommen." },
+        { "prompt": "Der Prüfer drückt beim ersten Fehler ein Auge zu. → Wir hoffen, dass der Prüfer …", "answer": "Wir hoffen, dass der Prüfer beim ersten Fehler ein Auge zudrückt." },
+        { "prompt": "Du machst aus einer Mücke einen Elefanten. → Mach nicht …", "answer": "Mach nicht aus einer Mücke einen Elefanten!" },
+        { "prompt": "Max gießt Öl ins Feuer, und das war ein Fehler. → Max hätte kein Öl …", "answer": "Max hätte kein Öl ins Feuer gießen sollen." },
+        { "prompt": "Ich stehe heute auf dem Schlauch. → Entschuldige, dass ich …", "answer": "Entschuldige, dass ich heute auf dem Schlauch stehe." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Kabarett", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Ich gehe nie wieder hin. Vierzig Euro, und ich war der Witz des Abends." },
+        { "who": "Lena", "de": "Du machst aus einer Mücke einen Elefanten. Herr Rolle hat dich nur auf den Arm genommen." },
+        { "who": "Max", "de": "Dann habe ich wohl wieder Tomaten auf den Augen gehabt. Aber das Lachen klang nicht nett." },
+        { "who": "Lena", "de": "Es war nicht böse gemeint, nur bissig. Am Ende hat er sogar den Hut vor dir gezogen." },
+        { "who": "Max", "de": "Stimmt. Vielleicht war mein „Na toll“ die beste Pointe des Abends." },
+        { "who": "Lena", "de": "Eben. Nächste Woche sitze ich wieder neben dir, wenn du magst." }
+      ],
+      "items": [
+        { "de": "Max ist nach dem Abend zunächst verärgert.", "answer": true },
+        { "de": "Lena hält Herrn Rolles Spott für böse gemeint.", "answer": false },
+        { "de": "Max räumt ein, dass er die Ironie wieder nicht bemerkt hat.", "answer": true },
+        { "de": "Lena will nicht noch einmal mit Max ins Kabarett gehen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["jemanden auf den Arm nehmen", "Öl ins Feuer gießen", "ein Auge zudrücken", "auf dem Schlauch stehen", "etwas unter den Teppich kehren"],
+      "right": ["bei einem Fehler nicht streng sein", "einen Streit noch schlimmer machen", "einen einfachen Zusammenhang nicht verstehen", "jemandem im Spaß etwas Falsches erzählen", "etwas Schlechtes verstecken"],
+      "answers": [3, 1, 0, 2, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pointe", "cue": "Der überraschende Schluss eines Witzes, bei dem alle lachen." },
+        { "de": "Zugabe", "cue": "Das Publikum klatscht so lange, bis die Künstler noch ein Stück spielen." },
+        { "de": "Parodie", "cue": "Jemand macht einen Politiker so nach, dass man über ihn lacht." },
+        { "de": "Vorhang", "cue": "Aus schwerem Stoff: Er schließt sich, wenn das Stück zu Ende ist." },
+        { "de": "Bühne", "cue": "Hier stehen die Künstler, und alle Zuschauer sehen zu ihnen hinauf." },
+        { "de": "Spott", "cue": "Wer so redet, zeigt mit bissigen Worten, dass er jemanden nicht ernst nimmt." },
+        { "de": "Sarkasmus", "cue": "Man sagt das Gegenteil, um zu verletzen: bitterer Humor." },
+        { "de": "Kneipe", "cue": "Ein einfaches Lokal, in dem abends Bier getrunken wird." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Vorstellung beginnt um 7 Uhr. Bitte seien Sie pünktlich. (Nachricht an eine Freundin, du) → Die Vorstellung beginnt um 7 Uhr. Sei …", "answer": "Die Vorstellung beginnt um 7 Uhr. Sei bitte pünktlich." },
+        { "prompt": "Kannst du mir sagen, ob mein Mantel bei euch abgegeben wurde? (Nachricht an die Garderobe, Sie, höflich) → Könnten Sie mir sagen, …", "answer": "Könnten Sie mir sagen, ob mein Mantel bei Ihnen abgegeben wurde?" },
+        { "prompt": "Zwei Sänger krank: Vorstellung fällt aus (Schlagzeile, als ganzer Satz) → Weil zwei Sänger …", "answer": "Weil zwei Sänger krank sind, fällt die Vorstellung aus." },
+        { "prompt": "Eintritt: zwölf Euro, Beginn: 7 Uhr (Aushang, als ganzer Satz) → Der Eintritt kostet zwölf Euro, die Vorstellung …", "answer": "Der Eintritt kostet zwölf Euro, die Vorstellung beginnt um 7 Uhr." },
+        { "prompt": "Die Gäste werden gebeten, ihre Hüte an der Garderobe abzugeben. (Nachricht an einen Freund, du) → Gib …", "answer": "Gib deinen Hut bitte an der Garderobe ab." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort oder die Wendung ein, die zum Satz passt.",
+      "items": [
+        { "before": "Der Titel des Stücks kann zwei Dinge bedeuten, und das ist Absicht: Er ist", "options": ["doppeldeutig", "hintergründig"], "after": ".", "answer": "doppeldeutig" },
+        { "before": "Der Witz klingt harmlos, aber man muss zwischen den Zeilen lesen, um die Kritik zu verstehen: Er ist", "options": ["hintergründig", "augenzwinkernd"], "after": ".", "answer": "hintergründig" },
+        { "before": "Eine Steuererklärung sollte man nicht", "options": ["auf die leichte Schulter", "auf den Arm"], "after": "nehmen.", "answer": "auf die leichte Schulter" },
+        { "before": "Herr Rolle macht sich laut über den Minister lustig. Sein Ton ist", "options": ["spöttisch", "hintergründig"], "after": ", nicht versteckt.", "answer": "spöttisch" },
+        { "before": "Lass das Mikrofon", "options": ["bloß", "denn"], "after": "nicht fallen!", "answer": "bloß" },
+        { "before": "Der Zug hatte drei Stunden Verspätung. Als Max sagte: „Na toll, sehr pünktlich!“, hat er es", "options": ["ernst", "ironisch"], "after": "gemeint.", "answer": "ironisch" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Wortwahl oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Max hat vor dem ganzen Keller ins Fettnäpfchen getreten.", "answer": "Max ist vor dem ganzen Keller ins Fettnäpfchen getreten." },
+        { "prompt": "Die Verwaltung hat den Fehler unter den Tisch gekehrt.", "answer": "Die Verwaltung hat den Fehler unter den Teppich gekehrt." },
+        { "prompt": "Die Kabarettistin nimmt kein Blatt vor dem Mund.", "answer": "Die Kabarettistin nimmt kein Blatt vor den Mund." },
+        { "prompt": "Sehr geehrter Herr Rolle, ich danke dir für den lustigen Abend.", "answer": "Sehr geehrter Herr Rolle, ich danke Ihnen für den lustigen Abend." },
+        { "prompt": "Lena macht sich lustig von Max.", "answer": "Lena macht sich über Max lustig." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Ein Freund fragt, woran man Ironie erkennt. Erkläre es. Fang an: Ironie erkennt man daran, dass …", "answer": "Ironie erkennt man daran, dass der Ton flach und langsam ist und man eigentlich das Gegenteil meint." },
+        { "cue": "Der Kabarettist lobt die Bahn mit ernstem Gesicht. Frag Lena, ob er das ernst meint. Benutze ein Tonwort.", "answer": "Meint er das etwa ernst?" },
+        { "cue": "Ein Kollege regt sich über einen winzigen Fehler auf. Sag ihm mit einer Redewendung, dass er übertreibt. Fang an: Du machst …", "answer": "Du machst aus einer Mücke einen Elefanten." },
+        { "cue": "Im Meeting soll ein Projekt endlich starten. Sag es mit einer Wendung, die ins Meeting passt.", "answer": "Mit diesem Beschluss bringen wir das Projekt endlich ins Rollen." },
+        { "cue": "Ein Freund schaut dich beleidigt an, weil dein Witz nicht angekommen ist. Beruhige ihn.", "answer": "Das war nicht böse gemeint, nur ein Scherz." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte man im Beruf, vor allem in schriftlichen Mails, auf Ironie verzichten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Meinung nach sollte man" },
+        { "before": "Ein Beispiel dafür ist" },
+        { "before": "Man könnte einwenden, dass" },
+        { "before": "Deshalb würde ich" }
+      ],
+      "model": "Meiner Meinung nach sollte man in schriftlichen Mails auf Ironie verzichten. Ein Beispiel dafür ist der Satz „Das haben Sie ja großartig gemacht“: Ohne Ton und Gesicht hält man ihn leicht für ernstes Lob. Man könnte einwenden, dass Ironie ein Team entspannt und Nähe schafft. Das stimmt unter guten Bekannten, aber bei Kollegen, die man kaum kennt, geht sie leicht schief. Deshalb würde ich Ironie im Gespräch benutzen und in Mails lieber weglassen." }
+  ]
+}

@@ -1909,14 +1909,14 @@ export const AR: Record<string, string> = {
 		"جرّبه",
 	"New · the book · free PDF":
 		"جديد · الكتاب · PDF مجاني",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
-		"اثنا عشر فصلًا، كل فصل مكان حقيقي في ألمانيا: الكلمات أولًا، وصورة، وقصة، وقاعدتان، ووثيقة حقيقية، والتمرين. رمز في كل صفحة يفتح ذلك الفصل في التطبيق: صحّح إجاباتك، وتعلّم الكلمات كبطاقات، واسمع النصوص. 174 صفحة.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 171 pages.":
+		"اثنا عشر فصلًا، كل فصل مكان حقيقي في ألمانيا: الكلمات أولًا، وصورة، وقصة، وقاعدتان، ووثيقة حقيقية، والتمرين. رمز في كل صفحة يفتح ذلك الفصل في التطبيق: صحّح إجاباتك، وتعلّم الكلمات كبطاقات، واسمع النصوص. 171 صفحة.",
 	"Download the PDF · {mb} MB":
 		"نزّل ملف PDF · {mb} MB",
 	"Look inside first":
 		"ألقِ نظرة في الداخل أولًا",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
-		"في كل منها اثنا عشر مكانًا جديدًا، واثنتا عشرة قصة، ووثائق ألمانية حقيقية. كلها مجانية، 174 صفحة لكل كتاب.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, about 170 pages each.":
+		"في كل منها اثنا عشر مكانًا جديدًا، واثنتا عشرة قصة، ووثائق ألمانية حقيقية. كلها مجانية، نحو 170 صفحة لكل كتاب.",
 	"Look inside":
 		"ألقِ نظرة في الداخل",
 	"FAQ":
@@ -3859,4 +3859,20 @@ export const AR: Record<string, string> = {
 	"Print this chapter": "اطبع هذا الفصل",
 	"Try the first exercise · 2 min": "جرّب التمرين الأول · دقيقتان",
 	"Or try the first exercise (2 minutes)": "أو جرّب التمرين الأول (دقيقتان)",
+	"New edition · January 2027 · free PDF": "طبعة جديدة · يناير 2027 · PDF مجاني",
+	"Made to be easier and cheaper to print: white pages with little colour use less ink.": "مصمَّمة لتكون طباعتها أسهل وأرخص: الصفحات البيضاء القليلة الألوان تستهلك حبرًا أقل.",
+	"Start with the first one:": "ابدأ بالكتاب الأول:",
+	"Already working with the book before this one?": "هل تدرس بالكتاب السابق؟",
+	"It stays here, unchanged. Its page numbers and exercises match your printout, and its codes keep working.": "ما زال هنا دون تغيير. أرقام صفحاته وتمارينه تطابق نسختك المطبوعة، ورموزه ما زالت تعمل.",
+	"Previous edition (PDF)": "الطبعة السابقة (PDF)",
+	"Which edition do you have? It is printed at the bottom of every page, for example “Ed. {n}”, and on page 2.": "أي طبعة عندك؟ تجدها مطبوعة أسفل كل صفحة، مثل «Ed. {n}»، وفي الصفحة 2.",
+	"downloaded here": "نُزّلت هنا",
+	"New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.": "طبعة جديدة، يناير 2027: لكل كتاب تصميم جديد وتمارين جديدة. هل تدرس بنسخة مطبوعة أقدم؟ كل الطبعات السابقة ما زالت مجانية للتنزيل، تحت «الطبعات السابقة» بجانب كل كتاب.",
+	"Older editions": "الطبعات السابقة",
+	"Download this edition (PDF)": "تنزيل هذه الطبعة (PDF)",
+	"All editions, each to download": "كل الطبعات، وكل واحدة للتنزيل",
+	"The big button is always the newest edition.": "الزر الكبير يعطي دائمًا أحدث طبعة.",
+	"New year, new books": "عام جديد، كتب جديدة",
+	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "لكتب الألمانية الاثني عشر كلها طبعة جديدة: تصميم جديد و1870 تمرينًا جديدًا للقلم والورق.",
+	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "تصميم جديد وتمارين جديدة: كل فصل أُعيد بناؤه في اثنتي عشرة صفحة، مع نحو ثلاثة عشر تمرينًا جديدًا للقلم والورق.",
 };

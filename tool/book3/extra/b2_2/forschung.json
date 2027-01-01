@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Interview zur Dürre", "instruction": "Ein Radioreporter spricht mit einer Forscherin. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Böhm. Sie haben ein Jahr lang die Dürre in der Region erforscht. Was ist Ihr Ergebnis?",
+        "Guten Morgen. Die Regenmenge geht seit Jahren zurück, und das führt dazu, dass die Felder austrocknen.",
+        "Welche Folgen hat das für die Bauern?",
+        "Dadurch sinken die Ernten, und die Preise steigen. Darauf müssen wir uns einstellen.",
+        "Lässt sich dieser Zusammenhang belegen?",
+        "Ja, wir haben ihn mit einer langen Messreihe nachgewiesen. Jeder kann die Zahlen nachprüfen.",
+        "Vielen Dank für das Gespräch, Frau Böhm. Auf Wiederhören!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Verb zum Nomen", "instruction": "Schreib zu jedem Verb das Nomen mit Artikel. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Nomen"],
+      "rows": [
+        ["messen", "die Messung"],
+        ["erkennen", { "a": "die Erkenntnis" }],
+        ["annehmen", { "a": "die Annahme" }],
+        ["folgen", { "a": "die Folge" }],
+        ["nachweisen", { "a": "der Nachweis" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["Forscherin", "fest", ",", "Die", "das", "zurückgeht", "stellt", "dass", "Eis", "."], "answer": "Die Forscherin stellt fest, dass das Eis zurückgeht." },
+        { "tiles": ["wiederum", "mehr", "Dadurch", "Eis", "schmilzt", "."], "answer": "Dadurch schmilzt wiederum mehr Eis." },
+        { "tiles": ["lässt", "sind", "Weil", "belegen", "die Zahlen", ",", "sich", "das", "eindeutig", "."], "answer": "Weil die Zahlen eindeutig sind, lässt sich das belegen." },
+        { "tiles": ["die", "dass", "glaubt nicht", "fundiert", "Er", ",", "Studie", "ist", "."], "answer": "Er glaubt nicht, dass die Studie fundiert ist." },
+        { "tiles": ["wir", "Um", "müssen", "zu", "handeln", "den", ",", "verringern", "Verbrauch", "."], "answer": "Um den Verbrauch zu verringern, müssen wir handeln." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Studie im Dorfsaal", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zudem", "dadurch", "dazu", "dafür", "daran", "damit", "dennoch", "darauf"],
+      "text": "Die Forscherin Anne Rainer hat ein Jahr lang das Eis gemessen. Jede Messung dauerte eine halbe Stunde. Sie war nicht nur lang, sondern {1} teuer. Das Ergebnis ist eindeutig: Das Eis geht zurück, und {2} erwärmt sich das Meer. Viele Menschen tragen {3} bei, weil sie viel Energie verbrauchen. Im Dorfsaal sind die meisten {4}, dass man Energie spart. Herr Kunze glaubt nicht {5}, denn letzten Winter lag viel Schnee. Doch Wetter ist nicht Klima, und der Schnee hat nichts {6} zu tun. Die Studie war teuer. {7} hat sie sich gelohnt. {8} kommt es jetzt an: den Ausstoß zu verringern.",
+      "answers": ["zudem", "dadurch", "dazu", "dafür", "daran", "damit", "dennoch", "darauf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Das Eis geht zurück, deshalb erwärmt sich das Meer. → Das Eis geht zurück. Das führt dazu, …", "answer": "Das Eis geht zurück. Das führt dazu, dass sich das Meer erwärmt." },
+        { "prompt": "Der hohe Verbrauch verursacht mehr Müll. → Mehr Müll ist …", "answer": "Mehr Müll ist die Folge des hohen Verbrauchs." },
+        { "prompt": "Das Eis schmilzt, und deshalb steigt das Meer. → Das Eis schmilzt. Dadurch …", "answer": "Das Eis schmilzt. Dadurch steigt das Meer." },
+        { "prompt": "Die Forscher überprüfen jede Zahl, weil sie sicher sein wollen. → Die Forscher wollen sicher sein. Deshalb …", "answer": "Die Forscher wollen sicher sein. Deshalb überprüfen sie jede Zahl." },
+        { "prompt": "Der Verkehr ist eine der Ursachen der Erderwärmung. → Der Verkehr trägt zur …", "answer": "Der Verkehr trägt zur Erderwärmung bei." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Vortrag", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Warst du beim Vortrag deiner Cousine? Ich war leider krank." },
+        { "who": "Lena", "de": "Ja. Sie sagt, das Eis geht zurück, und dadurch erwärmt sich das Meer." },
+        { "who": "Max", "de": "Herr Kunze hat bestimmt wieder gesagt, dass das nur eine Studie ist." },
+        { "who": "Lena", "de": "Genau. Er meinte, letzten Winter habe es viel Schnee gegeben. Anne hat geantwortet: Wetter ist nicht Klima." },
+        { "who": "Max", "de": "Und hat er nicht gefragt, wie sie zum Nordpol gekommen ist?" },
+        { "who": "Lena", "de": "Doch, mit einem Schiff. Der Dieselverbrauch steht in der Studie, auf Seite vier. Darüber hat er dann nicht mehr gesprochen." }
+      ],
+      "items": [
+        { "de": "Max hat den Vortrag nicht gehört.", "answer": true },
+        { "de": "Dr. Rainer hat den Dieselverbrauch in ihrer Studie verschwiegen.", "answer": false },
+        { "de": "Herr Kunze hat nach Annes Antwort weiter über den Diesel gestritten.", "answer": false },
+        { "de": "Herr Kunze hält den Schnee vom letzten Winter für einen Einwand gegen die Studie.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Satzteilen, die zusammen passen.",
+      "left": ["Die Erwärmung führt", "Der Verkehr trägt", "Alles hängt", "Das hat nichts", "Es kommt"],
+      "right": ["vom Wetter ab", "zu Dürren", "auf die Daten an", "zum Klimawandel bei", "damit zu tun"],
+      "answers": [1, 3, 0, 4, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Ursache", "cue": "Der Grund, warum etwas passiert." },
+        { "de": "Prognose", "cue": "Eine Aussage darüber, wie das Wetter im Sommer wird." },
+        { "de": "Ergebnis", "cue": "Das kommt am Ende einer Untersuchung heraus." },
+        { "de": "Studie", "cue": "Forscher schreiben sie nach langer Arbeit, und jeder kann sie lesen." },
+        { "de": "These", "cue": "Eine Behauptung, die noch niemand bewiesen hat." },
+        { "de": "Messung", "cue": "Mit einem Thermometer macht man eine davon." },
+        { "de": "Dürre", "cue": "Monatelang fällt kein Regen, und die Felder werden trocken." },
+        { "de": "Lebensraum", "cue": "Dort wohnt ein Tier, und wird er kleiner, hat es ein Problem." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: vom Schild zum Gespräch oder vom Gespräch zum Schild. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das Betreten des Geländes ist verboten. → Du darfst …", "answer": "Du darfst das Gelände nicht betreten." },
+        { "prompt": "Das Wetter wird automatisch gemessen. → Die Station misst …", "answer": "Die Station misst das Wetter automatisch." },
+        { "prompt": "Bleib bitte auf dem Weg! → Bitte bleiben Sie …", "answer": "Bitte bleiben Sie auf dem Weg." },
+        { "prompt": "Wir sammeln die Daten, damit die Forschung sie nutzen kann. → Die Daten werden gesammelt, …", "answer": "Die Daten werden gesammelt, damit die Forschung sie nutzen kann." },
+        { "prompt": "Jeder kann die Zahlen im Internet nachprüfen. → Die Zahlen können …", "answer": "Die Zahlen können im Internet nachgeprüft werden." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Dürre führt zu hohen Preisen. Hohe Preise sind die", "options": ["Ursache", "Folge"], "after": "der Dürre.", "answer": "Folge" },
+        { "before": "Lena kauft ein Thermometer.", "options": ["Damit", "Dadurch"], "after": "misst sie die Temperatur im Garten.", "answer": "Damit" },
+        { "before": "Das Meer ist messbar wärmer. Es kommt", "options": ["daran", "darauf"], "after": "an, dass die Messungen stimmen.", "answer": "darauf" },
+        { "before": "Die Forscherin hat lange auf dem Schiff gearbeitet. Sie denkt gern", "options": ["daran", "darauf"], "after": "zurück.", "answer": "daran" },
+        { "before": "Das Eis geht zurück. Der Mensch trägt", "options": ["dazu", "dafür"], "after": "bei.", "answer": "dazu" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das führt dazu, dass das Meer erwärmt sich.", "answer": "Das führt dazu, dass sich das Meer erwärmt." },
+        { "prompt": "Der Verkehr trägt für den Klimawandel bei.", "answer": "Der Verkehr trägt zum Klimawandel bei." },
+        { "prompt": "Herr Kunze glaubt nicht darauf.", "answer": "Herr Kunze glaubt nicht daran." },
+        { "prompt": "Dadurch die Forscherin stellt eine Erwärmung fest.", "answer": "Dadurch stellt die Forscherin eine Erwärmung fest." },
+        { "prompt": "Weil die Daten eindeutig sind, die Forscherin ist sicher.", "answer": "Weil die Daten eindeutig sind, ist die Forscherin sicher." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du sprichst im Dorfsaal. Sag, wozu die Erderwärmung führt.", "answer": "Die Erderwärmung führt zu Dürren und Überschwemmungen." },
+        { "cue": "Herr Kunze sagt: „Das ist nur eine Studie.“ Antworte ruhig: Jeder kann die Zahlen selbst prüfen.", "answer": "Jeder kann die Zahlen nachprüfen." },
+        { "cue": "Erkläre, wie das warme Meer dazu führt, dass noch mehr Eis schmilzt. Benutze ein Wort mit da-.", "answer": "Das Meer erwärmt sich, und dadurch schmilzt mehr Eis." },
+        { "cue": "Sag, worauf es beim Klimaschutz ankommt: den Ausstoß verringern.", "answer": "Beim Klimaschutz kommt es darauf an, den Ausstoß zu verringern." },
+        { "cue": "Eine Nachbarin erzählt etwas, das niemand geprüft hat. Sag höflich, dass das noch nicht belegt ist.", "answer": "Das ist wissenschaftlich nicht bewiesen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man aus Gründen des Klimaschutzes auf das Fliegen verzichten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass jeder etwas zum Klimaschutz beitragen kann. Einerseits führt das Fliegen zu einem hohen Ausstoß. Ein Beispiel: Dr. Rainer reist mit einem Schiff, das sehr viel Diesel verbraucht, und ihre Forschung hilft dem Klima trotzdem. Deshalb sollte man nicht alles verbieten, sondern den Verbrauch verringern." }
+  ]
+}

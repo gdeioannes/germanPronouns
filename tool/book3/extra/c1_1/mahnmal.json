@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Steine im Pflaster", "instruction": "Jana fragt ihren Lehrer, Herrn Brandt, nach den Stolpersteinen vor der Schule. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Herr Brandt, wer hat die Stolpersteine vor unserer Schule ins Pflaster gesetzt?",
+        "Die Stadt, nachdem Schülerinnen und Schüler jahrelang dafür gekämpft hatten.",
+        "Und was steht auf den Steinen?",
+        "Auf jedem Stein steht der Name eines Menschen, der hier gelebt hat und später verfolgt oder vertrieben wurde.",
+        "Dann möchten wir am Gedenktag Blumen auf die Steine legen. Dürfen wir?",
+        "Ja, gern. Bringt auch Kerzen mit, damit man die Namen am Abend noch lesen kann.",
+        "Dann bringe ich zwölf Kerzen mit. Danke, Herr Brandt!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Präposition oder Konjunktion?", "instruction": "Schreib die Konjunktion, die zur Präposition passt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Nomengruppe mit", "Nebensatz mit", "Nomengruppe mit", "Nebensatz mit"],
+      "rows": [
+        ["trotz", "obwohl", "nach", "nachdem"],
+        ["vor", { "a": "bevor" }, "ohne", { "a": "ohne dass" }],
+        ["im Falle", { "a": "falls" }, "durch", { "a": "indem" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz eine Nomengruppe, mal aus der Nomengruppe ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem die Überlebenden angekommen waren, begann die Gedenkfeier. → Nach der Ankunft …", "answer": "Nach der Ankunft der Überlebenden begann die Gedenkfeier." },
+        { "prompt": "Obwohl man die Vergangenheit lange verdrängt hat, wächst das Interesse an der Aufarbeitung. → Trotz der langen Verdrängung …", "answer": "Trotz der langen Verdrängung der Vergangenheit wächst das Interesse an der Aufarbeitung." },
+        { "prompt": "Durch die Aufarbeitung der Vergangenheit wächst das Geschichtsbewusstsein der Schüler. → Indem man die Vergangenheit …", "answer": "Indem man die Vergangenheit aufarbeitet, wächst das Geschichtsbewusstsein der Schüler." },
+        { "prompt": "Die Überlebenden erinnern sich genau, und das bewegt die Klasse. → Die genaue Erinnerung …", "answer": "Die genaue Erinnerung der Überlebenden bewegt die Klasse." },
+        { "prompt": "Die Tafel hängt ohne die Zustimmung der Stadt an der Schule. → Die Tafel hängt an der Schule, ohne dass die Stadt …", "answer": "Die Tafel hängt an der Schule, ohne dass die Stadt zugestimmt hat." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Streit um eine Gedenktafel", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["trotz", "aufgrund", "nach", "durch", "obwohl", "indem", "ohne", "falls"],
+      "text": "Eine Kleinstadt streitet über ihre neue Gedenktafel. {1} des Widerstands einiger Anwohner soll sie dennoch im Mai an der Schule angebracht werden. {2} der hohen Kosten fällt die Feier kleiner aus als geplant. {3} dem Vortrag der Zeitzeugin lädt die Stadt zu Kaffee ein. {4} Gespräche mit Zeitzeugen lernen die Schüler mehr über die Verfolgung als aus jedem Buch. Der Bürgermeister spricht kurz, {5} das Thema ihn seit Jahren bewegt. Die Stadt hält die Erinnerung wach, {6} sie jedes Jahr zu einem Gedenktag einlädt. Viele legen Blumen auf die Steine, {7} ein Wort zu sagen. Der Gedenktag findet auf dem Schulhof statt, {8} es nicht regnet; sonst zieht die Feier in die Aula um.",
+      "answers": ["trotz", "aufgrund", "nach", "durch", "obwohl", "indem", "ohne", "falls"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Wer steckt im Nomen? Schreib den Satz mit Verb und nenne den Handelnden aus der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Nach der Entscheidung des Rates fiel die Gedenkfeier aus. (Wer entschied? der Rat) → Nachdem der Rat …", "answer": "Nachdem der Rat entschieden hatte, fiel die Gedenkfeier aus." },
+        { "prompt": "Die Aufarbeitung der Vergangenheit durch die Schüler dauerte drei Jahre. (Wer arbeitete auf? die Schüler) → Die Schüler brauchten drei Jahre, um …", "answer": "Die Schüler brauchten drei Jahre, um die Vergangenheit aufzuarbeiten." },
+        { "prompt": "Die Vertreibung der Familie wird bis heute verschwiegen. (Wer vertrieb? die Behörden) → Dass die Behörden …", "answer": "Dass die Behörden die Familie vertrieben haben, wird bis heute verschwiegen." },
+        { "prompt": "Die Würdigung des Mutes der Zeitzeugin eröffnete die Feier. (Wer würdigte? der Bürgermeister) → Die Feier begann damit, dass …", "answer": "Die Feier begann damit, dass der Bürgermeister den Mut der Zeitzeugin würdigte." },
+        { "prompt": "Zur Aufarbeitung der Geschichte ihrer Schule besuchte die Klasse das Archiv. (Wer arbeitete auf? die Klasse) → Um die Geschichte ihrer Schule …", "answer": "Um die Geschichte ihrer Schule aufzuarbeiten, besuchte die Klasse das Archiv." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was auf der Tafel stehen soll", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Vroni", "de": "Frau Eder hat den Entwurf für die Tafel gehört. Danach war sie lange still." },
+        { "who": "Lena", "de": "Und jetzt? Bleibt der Satz mit den langen Nomen?" },
+        { "who": "Vroni", "de": "Nein. Auf der Tafel soll stehen: „Am 12. Mai 1938 schickte Lehrer Krull Ruth Baum aus der Schule. Wir sahen zu.“" },
+        { "who": "Lena", "de": "Wir? Meinst du die Stadt?" },
+        { "who": "Vroni", "de": "Die Klasse. Frau Eder hat darauf bestanden." },
+        { "who": "Lena", "de": "Dann weiß jeder, wer es getan hat. Im Stadtrat wird das nicht allen gefallen." }
+      ],
+      "items": [
+        { "de": "Der neue Text nennt den Lehrer, der Ruth Baum aus der Schule geschickt hat.", "answer": true },
+        { "de": "Das Wort „Wir“ auf der Tafel meint die Stadtverwaltung.", "answer": false },
+        { "de": "Frau Eder war mit dem ersten Entwurf zufrieden.", "answer": false },
+        { "de": "Lena erwartet im Stadtrat Widerstand gegen den neuen Text.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["etwas verharmlosen", "sich von einer Aussage distanzieren", "ein Thema totschweigen", "Menschen aufrütteln", "den Mut einer Zeugin würdigen"],
+      "right": ["ihn öffentlich loben", "es kleiner machen, als es war", "sie zum Nachdenken bringen", "absichtlich nie darüber sprechen", "deutlich sagen, dass man damit nichts zu tun haben will"],
+      "answers": [1, 4, 3, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Mahnmal", "cue": "Ein Ort, der an schlimme Dinge der Geschichte erinnern soll." },
+        { "de": "Inschrift", "cue": "Ein kurzer Text auf einer Tafel oder einem Stein." },
+        { "de": "Verfolgung", "cue": "Menschen haben Angst und müssen fliehen, weil sie zu einer Gruppe gehören." },
+        { "de": "Zeitzeuge", "cue": "Jemand, der ein großes Ereignis der Vergangenheit selbst erlebt hat und davon erzählen kann." },
+        { "de": "Archiv", "cue": "Hier liegen alte Akten und Papiere aus früheren Zeiten." },
+        { "de": "Widerstand", "cue": "Wer Nein sagt und etwas gegen eine schlimme Politik tut, leistet ihn." },
+        { "de": "Pflaster", "cue": "Der Boden einer Straße oder eines Platzes besteht aus vielen kleinen Steinen." },
+        { "de": "Kerze", "cue": "Sie brennt und gibt Licht; am Gedenktag stellt man sie auf." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Am 10. Mai 1933 wurden hier Bücher verbrannt. (Nachricht an eine Freundin) → Weißt du, dass hier …", "answer": "Weißt du, dass hier am 10. Mai 1933 Bücher verbrannt wurden?" },
+        { "prompt": "Trotz des Regens kamen Hunderte zur Gedenkfeier. (Erzählung im Gespräch, mit Nebensatz) → Obwohl es …", "answer": "Obwohl es regnete, kamen Hunderte zur Gedenkfeier." },
+        { "prompt": "Nachdem die Gäste angekommen sind, beginnt die Feier um 11 Uhr. (Programm der Feier, mit Nomen) → Nach der Ankunft …", "answer": "Nach der Ankunft der Gäste beginnt die Feier um 11 Uhr." },
+        { "prompt": "Weil die Bibliothek leer ist, wirkt der Ort beklemmend. (Zeitungsbericht, mit Nomen) → Wegen der leeren …", "answer": "Wegen der leeren Bibliothek wirkt der Ort beklemmend." },
+        { "prompt": "Bitte legen Sie am Gedenktag keine Kerzen auf die Stufen. (Hinweis an einen Schüler, du) → Leg am Gedenktag bitte …", "answer": "Leg am Gedenktag bitte keine Kerzen auf die Stufen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Tafel", "options": ["erinnert", "gedenkt"], "after": "an die Verfolgung.", "answer": "erinnert" },
+        { "before": "Die Feier fand statt,", "options": ["obwohl", "trotz"], "after": "es regnete.", "answer": "obwohl" },
+        { "before": "", "options": ["Nach", "Nachdem"], "after": "der Ankunft der Gäste begann die Feier.", "answer": "Nach" },
+        { "before": "Wer seine Heimat verlassen muss, weil man ihn dazu zwingt, erlebt eine", "options": ["Vertreibung", "Verfolgung"], "after": ".", "answer": "Vertreibung" },
+        { "before": "Der Redner will die Tat nicht", "options": ["verharmlosen", "würdigen"], "after": ", sondern klar benennen.", "answer": "verharmlosen" },
+        { "before": "Die Tafel hängt seit Jahren da,", "options": ["ohne dass", "ohne"], "after": "jemand sie beachtet.", "answer": "ohne dass" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Zeitform. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Trotz des Regen kamen mehr als hundert Menschen zur Gedenkfeier.", "answer": "Trotz des Regens kamen mehr als hundert Menschen zur Gedenkfeier." },
+        { "prompt": "Nachdem die Klasse die Gedenkstätte besucht wurde, schrieb sie einen Bericht.", "answer": "Nachdem die Klasse die Gedenkstätte besucht hatte, schrieb sie einen Bericht." },
+        { "prompt": "Sehr geehrte Frau Eder, wir laden dich herzlich zur Gedenkfeier ein.", "answer": "Sehr geehrte Frau Eder, wir laden Sie herzlich zur Gedenkfeier ein." },
+        { "prompt": "Die Stadt hat die Tafel angebracht, obwohl waren viele dagegen.", "answer": "Die Stadt hat die Tafel angebracht, obwohl viele dagegen waren." },
+        { "prompt": "Wir gedenken an die Opfer.", "answer": "Wir gedenken der Opfer." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Viele Bürger waren gegen die Tafel, aber die Stadt hat sie angebracht. Sag es mit einer Präposition. Fang an: Trotz …", "answer": "Trotz der Kritik vieler Bürger hat die Stadt die Tafel angebracht." },
+        { "cue": "Auf einer Tafel steht: „Aufgrund der Verfolgung jüdischer Familien verließen viele die Stadt.“ Sag es mit einem Nebensatz. Fang an: Weil …", "answer": "Weil jüdische Familien verfolgt wurden, verließen viele die Stadt." },
+        { "cue": "Erkläre einem Freund, wofür ein Mahnmal da ist. Fang an: Ein Mahnmal soll …", "answer": "Ein Mahnmal soll daran erinnern, was früher geschehen ist, damit es nie wieder geschieht." },
+        { "cue": "Im Entwurf steht „die erfolgte Ausgrenzung“. Sag, wer wen aus der Schule geschickt hat: der Lehrer Ruth Baum. Der Handelnde ist das Subjekt.", "answer": "Der Lehrer schickte Ruth Baum aus der Schule." },
+        { "cue": "Du liest: „Nach der Ankunft der Überlebenden wurde es still.“ Sag den Satz mit nachdem.", "answer": "Nachdem die Überlebenden angekommen waren, wurde es still." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Gedenktafel nennen, wer es getan hat? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Gedenktafel nennen sollte, wer es getan hat. Dafür spricht, dass ein Satz wie „die erfolgte Ausgrenzung“ niemanden verantwortlich macht und das Geschehen damit verharmlost. Dagegen spricht allerdings, dass ein Name auf einer Tafel auch Familien treffen kann, die selbst nichts getan haben. Ich komme daher zu dem Schluss, dass die Tafel das Handeln mit Verben beschreiben soll, damit jeder sieht, dass Menschen es getan haben." }
+  ]
+}

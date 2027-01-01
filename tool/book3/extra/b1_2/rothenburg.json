@@ -1,0 +1,118 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Abend in der Altstadt", "instruction": "Ein Tourist aus Ohio erlebt einen Abend in Rothenburg. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Am Abend kam ein Tourist aus Ohio nach Rothenburg.",
+        "Er ging durch die Gassen und sah die Türme und das alte Tor.",
+        "Dann fand er ein kleines Gasthaus am Brunnen.",
+        "Dort trank er ein Glas Wein und aß einen Salat.",
+        "Danach fragte er einen Nachtwächter nach einer Führung.",
+        "Der Nachtwächter erzählte ihm die Geschichte vom Bürgermeister Nusch.",
+        "Spät in der Nacht ging der Tourist zurück und schlief sofort ein."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Drei Zeiten, ein Verb", "instruction": "Schreib die fehlenden Formen.",
+      "head": ["Infinitiv", "Präteritum: ich · er", "Präteritum: wir · sie", "Perfekt: er"],
+      "rows": [
+        ["lernen", "lernte", "lernten", "hat gelernt"],
+        ["arbeiten", { "a": "arbeitete" }, "arbeiteten", { "a": "hat gearbeitet" }],
+        ["denken", "dachte", { "a": "dachten" }, { "a": "hat gedacht" }],
+        ["fahren", { "a": "fuhr" }, "fuhren", "ist gefahren"],
+        ["schreiben", "schrieb", { "a": "schrieben" }, { "a": "hat geschrieben" }],
+        ["kommen", { "a": "kam" }, { "a": "kamen" }, "ist gekommen"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["kam", "wurde", "als", "Der", ",", "dunkel", "Nachtwächter", "es", "."], "answer": "Der Nachtwächter kam, als es dunkel wurde." },
+        { "tiles": ["weil", "Nusch", "retten", "er", ",", "Stadt", "trank", "wollte", "die", "."], "answer": "Nusch trank, weil er die Stadt retten wollte." },
+        { "tiles": ["Rothenburg", "Tilly", "Im", "nach", "1631", "Jahr", "kam", "."], "answer": "Im Jahr 1631 kam Tilly nach Rothenburg." },
+        { "tiles": ["das", "wusste", "Niemand", "brachte", ",", "wer", "Glas", "."], "answer": "Niemand wusste, wer das Glas brachte." },
+        { "tiles": ["obwohl", "Wir", "regnete", ",", "im", "es", "blieben", "Gasthaus", "."], "answer": "Wir blieben im Gasthaus, obwohl es regnete." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Sage vom Ritter", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["aß", "kam", "blieb", "brachte", "sagte", "sah", "stand", "trank"],
+      "text": "Die Altstadt von Rothenburg erzählt viele Geschichten. Diese hier ist eine Sage. Vor vielen Jahren {1} ein Ritter nach Rothenburg. Vor dem Rathaus {2} ein Brunnen, und am Tor {3} ihm ein Soldat: „Willkommen in der Stadt!“ Im Gasthaus {4} der Kellner ihm ein Glas Wein. Der Ritter {5} es in einem Zug und {6} dazu einen Teller Suppe. Durch das Fenster {7} er die Laterne am Turm. Er {8} zwei Tage in der Stadt. Dann ging er weiter, und niemand sah ihn wieder.",
+      "answers": ["kam", "stand", "sagte", "brachte", "trank", "aß", "sah", "blieb"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu, wie in einer Geschichte. Die ersten Wörter stehen schon da.",
+      "items": [
+        { "prompt": "Gestern hat der Nachtwächter eine Geschichte erzählt. → Gestern erzählte …", "answer": "Gestern erzählte der Nachtwächter eine Geschichte." },
+        { "prompt": "Wir sind abends durch die Gasse gegangen und haben ein Foto gemacht. → Abends gingen …", "answer": "Abends gingen wir durch die Gasse und machten ein Foto." },
+        { "prompt": "Der Bürgermeister hat das Glas genommen und hat alles getrunken. → Der Bürgermeister nahm …", "answer": "Der Bürgermeister nahm das Glas und trank alles." },
+        { "prompt": "Mein Vater hat gesagt, dass die Geschichte nicht stimmt. → Mein Vater sagte, dass …", "answer": "Mein Vater sagte, dass die Geschichte nicht stimmt." },
+        { "prompt": "Die Soldaten haben die Stadt im Herbst 1631 belagert. → Im Herbst 1631 …", "answer": "Im Herbst 1631 belagerten die Soldaten die Stadt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Nachtwächter-Tour", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Und, wie war die Nachtwächter-Tour?" },
+        { "who": "Maya", "de": "Super! Der Nachtwächter hat die Geschichte vom Meistertrunk erzählt." },
+        { "who": "Lena", "de": "Und? Hast du sie geglaubt?" },
+        { "who": "Maya", "de": "Ich schon. Aber ein Kind hat gesagt: „Mein Vater sagt, das stimmt nicht.“" },
+        { "who": "Lena", "de": "Schade. Was hat der Nachtwächter gemacht?" },
+        { "who": "Maya", "de": "Er war lange still. Dann hat er dem Kind die Laterne gegeben. Ab morgen macht das Kind die Tour!" }
+      ],
+      "items": [
+        { "de": "Maya war bei einer Führung.", "answer": true },
+        { "de": "Maya hat der Geschichte nicht geglaubt.", "answer": false },
+        { "de": "Der Nachtwächter hat das Kind nach Hause geschickt.", "answer": false },
+        { "de": "Ab morgen führt ein anderer Mensch die Touristen durch die Stadt.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Satzteile", "instruction": "Zieh eine Linie zwischen dem Anfang und dem Ende eines Satzes.",
+      "left": ["Die Bürger verteidigten ihre Stadt", "Der Nachtwächter trug", "Der Kellner brachte", "Man pflasterte", "Der Graf wohnte"],
+      "right": ["die Gasse mit Steinen.", "in der Burg.", "uns die Rechnung.", "gegen den Feind.", "einen schwarzen Mantel."],
+      "answers": [3, 4, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Rathaus", "cue": "Hier arbeitet der Bürgermeister." },
+        { "de": "Krieg", "cue": "Soldaten kommen, die Stadt brennt, niemand ist sicher." },
+        { "de": "Jahrhundert", "cue": "Tilly kam im 17. … nach Rothenburg." },
+        { "de": "Stadtmauer", "cue": "Sie steht um den alten Teil von Rothenburg, und oben auf ihr liegt der Wehrgang." },
+        { "de": "Brunnen", "cue": "Auf dem Marktplatz kommt hier Wasser aus dem Stein." },
+        { "de": "Soldat", "cue": "Tilly kam mit vielen von ihnen nach Rothenburg." },
+        { "de": "Ritter", "cue": "Ein Mann aus dem Mittelalter, der auf einer Burg wohnte und ein Pferd hatte." },
+        { "de": "Händler", "cue": "Er steht auf dem Markt und verkauft Käse oder Obst." },
+        { "de": "Burggraben", "cue": "Um ein altes Schloss liegt Wasser, damit der Feind nicht zu nah kommt." },
+        { "de": "Tourist", "cue": "Er macht Urlaub in einer fremden Stadt und besucht den Turm." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus gesprochen wird geschrieben, aus geschrieben wird gesprochen.",
+      "items": [
+        { "prompt": "Wagner ist 1842 nach Dresden gekommen.", "answer": "Wagner kam 1842 nach Dresden." },
+        { "prompt": "Er wohnte zwei Jahre in dem Haus.", "answer": "Er hat zwei Jahre in dem Haus gewohnt." },
+        { "prompt": "Das Haus ist im Krieg verloren gegangen.", "answer": "Das Haus ging im Krieg verloren." },
+        { "prompt": "Wagner blieb nicht lange in der Stadt.", "answer": "Wagner ist nicht lange in der Stadt geblieben." },
+        { "prompt": "Wir haben die Tafel gesehen und ein Foto gemacht.", "answer": "Wir sahen die Tafel und machten ein Foto." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich", "options": ["wusste", "kannte"], "after": "nicht, wo das Gasthaus war.", "answer": "wusste" },
+        { "before": "Früher", "options": ["kannte", "wusste"], "after": "ich alle Gassen der Altstadt.", "answer": "kannte" },
+        { "before": "Die Soldaten", "options": ["kam", "kamen"], "after": "am Morgen an.", "answer": "kamen" },
+        { "before": "Nusch", "options": ["trank", "trinkte"], "after": "das ganze Glas leer.", "answer": "trank" },
+        { "before": "Die Leute", "options": ["nannten", "kannten"], "after": "den Mann Nachtwächter, weil er nachts durch die Stadt ging.", "answer": "nannten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das Kind lachte laut und sagten nichts.", "answer": "Das Kind lachte laut und sagte nichts." },
+        { "prompt": "Nusch trinkte das ganze Glas.", "answer": "Nusch trank das ganze Glas." },
+        { "prompt": "Wir fuhr durch das Tor.", "answer": "Wir fuhren durch das Tor." },
+        { "prompt": "Ich wusste die Legende nicht.", "answer": "Ich kannte die Legende nicht." },
+        { "prompt": "Er arbeitte lange im Rathaus.", "answer": "Er arbeitete lange im Rathaus." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl wie ein Nachtwächter: Was machte Nusch mit dem Glas?", "answer": "Nusch nahm das Glas und trank es in einem Zug." },
+        { "cue": "Erzähl wie ein Nachtwächter: Wann kam Tilly nach Rothenburg?", "answer": "Im Jahr 1631 kam Tilly mit seinen Soldaten nach Rothenburg." },
+        { "cue": "Erzähl in einem Satz, wo du als Kind gewohnt hast.", "answer": "Als Kind wohnte ich in einem kleinen Dorf." },
+        { "cue": "Erkläre einem Freund, wann man das Präteritum benutzt.", "answer": "Man benutzt es beim Schreiben, zum Beispiel in Geschichten und Lebensläufen." },
+        { "cue": "Erzähl, was der Nachtwächter am Ende dem Kind gab.", "answer": "Er gab dem Kind die Laterne." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll ein Nachtwächter eine Geschichte erzählen, die vielleicht nicht stimmt? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine gute Sage wichtig ist, auch wenn niemand weiß, ob sie stimmt. Einerseits kommen die Touristen wegen der Legende nach Rothenburg. Ein Beispiel: Das Kind sagte, dass die Geschichte nicht stimmt, aber alle klatschten. Deshalb sollte der Nachtwächter sagen: „Man erzählt es so.“" }
+  ]
+}

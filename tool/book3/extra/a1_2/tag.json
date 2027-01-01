@@ -1,0 +1,103 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Tims Tag", "instruction": "Tim has a job. Number the lines of his day from 1 to 7.",
+      "lines": ["Um sechs klingelt der Wecker.", "Tim steht um Viertel nach sechs auf.", "Um sieben kauft er ein.", "Um acht fährt er zur Arbeit.", "Am Abend ruft er seine Oma an.", "Um zehn sieht er fern.", "Um elf schläft er ein."] },
+    { "at": "rule1", "kind": "grid", "title": "Zwei Teile", "instruction": "Write the verb and its front part, like the first row.",
+      "head": ["verb", "ich", "du", "er · sie"],
+      "rows": [
+        ["aufstehen", "stehe … auf", { "a": "stehst … auf" }, { "a": "steht … auf" }],
+        ["einkaufen", { "a": "kaufe … ein" }, "kaufst … ein", { "a": "kauft … ein" }],
+        ["anrufen", "rufe … an", { "a": "rufst … an" }, "ruft … an"],
+        ["fernsehen", { "a": "sehe … fern" }, { "a": "siehst … fern" }, "sieht … fern"],
+        ["einschlafen", "schlafe … ein", { "a": "schläfst … ein" }, { "a": "schläft … ein" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Tim", "Um", "wacht", "sechs", "auf", "."], "answer": "Um sechs wacht Tim auf." },
+        { "tiles": ["wir", "Am", "kaufen", "Samstag", "ein", "."], "answer": "Am Samstag kaufen wir ein." },
+        { "tiles": ["an", "Machst", "Licht", "das", "du", "?"], "answer": "Machst du das Licht an?" },
+        { "tiles": ["mitkommen", "du", "morgen", "Kannst", "?"], "answer": "Kannst du morgen mitkommen?" },
+        { "tiles": ["Huber", "zu", "macht", "Abends", "Frau", "das", "Fenster", "."], "answer": "Abends macht Frau Huber das Fenster zu." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jonas schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["auf", "an", "ein", "fern", "zu", "mit"],
+      "text": "Ich bin Jonas und wohne in Berlin. Um sieben stehe ich {1}. Dann kaufe ich Brötchen {2}. Am Abend sehe ich {3}. Ich rufe jeden Abend meine Oma {4}. Es ist kalt: Ich mache das Fenster {5}. Kommst du {6}?",
+      "answers": ["auf", "ein", "fern", "an", "zu", "mit"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Briefkasten", "die Mülltonne", "die Haustür", "das Frühstück"], "answer": "das Frühstück" },
+        { "words": ["der Bäcker", "der Nachbar", "die Nachbarin", "das Büro"], "answer": "das Büro" },
+        { "words": ["aufstehen", "einkaufen", "anrufen", "still"], "answer": "still" },
+        { "words": ["der Hof", "der Keller", "der Balkon", "der Wecker"], "answer": "der Wecker" },
+        { "words": ["aufmachen", "zumachen", "anmachen", "fernsehen"], "answer": "fernsehen" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nachtschicht", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Maya", "de": "Hallo Lena! Wann kommst du heute zurück?" },
+        { "who": "Lena", "de": "Um sieben. Ich arbeite ja nachts." },
+        { "who": "Maya", "de": "Ich stehe um acht auf. Bringst du Brötchen mit?" },
+        { "who": "Lena", "de": "Ja, ich kaufe um Viertel vor sieben ein." },
+        { "who": "Maya", "de": "Super! Ich mache dann Kaffee." },
+        { "who": "Lena", "de": "Danke. Um neun schlafe ich ein." }
+      ],
+      "items": [
+        { "de": "Lena arbeitet nachts.", "answer": true },
+        { "de": "Maya steht um sieben auf.", "answer": false },
+        { "de": "Lena bringt Brötchen mit.", "answer": true },
+        { "de": "Lena schläft um elf ein.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Wecker", "Balkon", "Keller", "Dusche", "Wohnung", "Pflanze", "Pause", "Fenster", "Dach", "Büro", "Bett", "Brötchen"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Fenster", "image": "fenster" }, { "de": "Pflanze", "image": "pflanze" }, { "de": "Blumentopf", "image": "blumentopf" },
+        { "de": "Balkon", "image": "balkon" }, { "de": "Keller", "image": "keller" }, { "de": "Dach", "image": "dach" },
+        { "de": "Briefkasten", "image": "cpd_briefkasten" }, { "de": "Mülltonne", "image": "cpd_muelltonne" }, { "de": "Wecker", "image": "wecker" },
+        { "de": "Bett", "image": "bett" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Mayas Zettel", "instruction": "Read the note on the fridge and fill in the card.",
+      "text": "Hallo Lena! Ich stehe um sieben auf. Dann kaufe ich ein. Um zwölf rufe ich Oma an. Am Abend sehe ich fern. Kommst du mit? Maya",
+      "fields": [
+        { "label": "Um sieben", "answer": "aufstehen" },
+        { "label": "Dann", "answer": "einkaufen" },
+        { "label": "Um zwölf", "answer": "Oma anrufen" },
+        { "label": "Am Abend", "answer": "fernsehen" }
+      ],
+      "own": "Dein Tag" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I wake up at six.", "answer": "Ich wache um sechs auf." },
+        { "prompt": "Do you call your mother?", "answer": "Rufst du deine Mutter an?" },
+        { "prompt": "On Saturdays we go shopping.", "answer": "Samstags kaufen wir ein." },
+        { "prompt": "I want to watch TV.", "answer": "Ich will fernsehen." },
+        { "prompt": "Frau Huber opens the window.", "answer": "Frau Huber macht das Fenster auf." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a verb in two parts. Write the line correctly.",
+      "items": [
+        { "prompt": "Max ruft an seine Oma.", "answer": "Max ruft seine Oma an." },
+        { "prompt": "Abends sehst du fern.", "answer": "Abends siehst du fern." },
+        { "prompt": "Ich will um acht auf stehen.", "answer": "Ich will um acht aufstehen." },
+        { "prompt": "Um acht ich stehe auf.", "answer": "Um acht stehe ich auf." },
+        { "prompt": "Wann aufstehst du?", "answer": "Wann stehst du auf?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you get up at six.", "answer": "Ich stehe um sechs auf." },
+        { "cue": "Say that you call your mother every evening.", "answer": "Ich rufe jeden Abend meine Mutter an." },
+        { "cue": "Say that you go shopping on Saturdays.", "answer": "Ich kaufe samstags ein." },
+        { "cue": "Ask a friend to turn on the light.", "answer": "Mach bitte das Licht an!" },
+        { "cue": "Ask a friend if he comes along.", "answer": "Kommst du mit?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Frage von Frau Huber", "instruction": "Frau Huber asks: „Was machen Sie den ganzen Tag?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Um" },
+        { "before": "Am Mittag" },
+        { "before": "Abends" }
+      ],
+      "model": "Um sieben stehe ich auf. Am Mittag kaufe ich ein. Abends sehe ich fern und rufe meine Mutter an." }
+  ]
+}

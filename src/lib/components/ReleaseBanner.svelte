@@ -85,7 +85,7 @@
 	<aside class="release" aria-label={t('News about this release')}>
 		<p>
 			<strong>{t(release?.banner?.title ?? 'Content review')}</strong>
-			<span>
+			<span class="more">
 				{t(
 					release?.banner?.text ??
 						'The German in the app and in the books has been checked and corrected. If you downloaded a book, download the new edition.'
@@ -156,6 +156,13 @@
 	.close:hover,
 	.close:focus-visible {
 		background: rgba(0, 0, 0, 0.08);
+	}
+	/* On a phone the strip is one line: what is new and where to get it. The
+	   sentence took four lines, a fifth of the screen, above every page. */
+	@media (max-width: 40rem) {
+		.more {
+			display: none;
+		}
 	}
 	@media print {
 		.release {

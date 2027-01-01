@@ -1,0 +1,112 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Kasse", "instruction": "A visitor buys tickets for the tower. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Was kostet eine Eintrittskarte für den Turm?",
+        "Acht Euro. Aber der Turm ist sehr hoch: 768 Stufen!",
+        "Kein Problem. Ich nehme zwei Karten.",
+        "Schön! Von oben sehen Sie die Stadt und den Fluss.",
+        "Ist der Blick besser als von der Brücke?",
+        "Ja, viel besser! Sie sehen sogar die Alpen.",
+        "Wunderbar, danke! Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die -er-Form", "instruction": "Write the comparing form of each word.",
+      "head": ["word", "more", "word", "more"],
+      "rows": [
+        ["klein", "kleiner", "alt", { "a": "älter" }],
+        ["schnell", { "a": "schneller" }, "groß", { "a": "größer" }],
+        ["hoch", { "a": "höher" }, "teuer", { "a": "teurer" }],
+        ["gut", { "a": "besser" }, "viel", { "a": "mehr" }],
+        ["gern", { "a": "lieber" }, "jung", { "a": "jünger" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["als", "Turm", "Der", "höher", "die", "ist", "Kirche", "."], "answer": "Der Turm ist höher als die Kirche." },
+        { "tiles": ["jünger", "ist", "Schwester", "als", "Meine", "ich", "."], "answer": "Meine Schwester ist jünger als ich." },
+        { "tiles": ["Kuchen", "schmeckt", "Welcher", "besser", "?"], "answer": "Welcher Kuchen schmeckt besser?" },
+        { "tiles": ["groß", "Meine", "wie", "genauso", "Tasche", "ist", "dein", "Rucksack", "."], "answer": "Meine Tasche ist genauso groß wie dein Rucksack." },
+        { "tiles": ["das", "Zug", "viel", "Der", "schneller", "ist", "als", "Fahrrad", "."], "answer": "Der Zug ist viel schneller als das Fahrrad." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt aus Ulm", "instruction": "Write each word from the box in its gap.",
+      "bank": ["als", "besser", "höher", "lieber", "mehr", "wie"],
+      "text": "Hallo Maya, hier ist Lena aus Ulm. Der Turm hat 161 Meter, das Rathaus nur dreißig. Man sieht es: Der Turm ist {1} als das Rathaus. Das Rathaus hat hundert Stufen, der Turm hat {2} Stufen. Kaffee oder Tee? Ich finde Tee {3}. Kuchen esse ich gern, Eis esse ich {4}. Das Café ist genauso teuer {5} das Hotel. Aber das Hotel ist größer {6} das Café.",
+      "answers": ["höher", "mehr", "besser", "lieber", "wie", "als"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["höher", "älter", "mehr", "schön"], "answer": "schön" },
+        { "words": ["der Turm", "die Kirche", "das Dach", "der Fluss"], "answer": "der Fluss" },
+        { "words": ["das Fenster", "die Tür", "die Treppe", "die Stadt"], "answer": "die Stadt" },
+        { "words": ["welcher", "dieser", "welches", "genauso"], "answer": "genauso" },
+        { "words": ["riesig", "winzig", "hoch", "müde"], "answer": "müde" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Ulm oder Köln?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Maya! Wie ist Ulm?" },
+        { "who": "Maya", "de": "Schön! Der Turm ist höher als der Dom in Köln." },
+        { "who": "Lena", "de": "Wirklich? Und ist die Stadt größer als Köln?" },
+        { "who": "Maya", "de": "Nein, Ulm ist viel kleiner. Aber das Café ist besser als in Köln!" },
+        { "who": "Lena", "de": "Welches Café ist das?" },
+        { "who": "Maya", "de": "Dieses hier am Platz. Der Kuchen ist riesig!" }
+      ],
+      "items": [
+        { "de": "Der Turm in Ulm ist höher als der Dom in Köln.", "answer": true },
+        { "de": "Ulm ist größer als Köln.", "answer": false },
+        { "de": "Lena will wissen, welches Café das ist.", "answer": true },
+        { "de": "Der Kuchen ist winzig.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the column with its article.",
+      "words": ["Turm", "Fenster", "Tür", "Platz", "Kirche", "Dom", "Glocke", "Fluss", "Haus", "Dach", "Stadt", "Fernglas"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 2, 1, 0, 1, 0, 1, 0, 2, 2, 1, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Turm", "image": "turm" }, { "de": "Fenster", "image": "fenster" }, { "de": "Dach", "image": "bk_dach" },
+        { "de": "Platz", "image": "bk_platz" }, { "de": "Kirche", "image": "kirche" }, { "de": "Treppe", "image": "treppe" },
+        { "de": "Glocke", "image": "cpd_schiffsglocke" }, { "de": "Fluss", "image": "fluss" }, { "de": "Fernglas", "image": "cpd_fernglas" },
+        { "de": "Stadt", "image": "stadt" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Preistafel", "instruction": "Read the notice and fill in the boxes.",
+      "frame": "ad",
+      "text": "Turm Ulm: Erwachsene 8 Euro, Schüler 4 Euro, Familienkarte 18 Euro, Kinder bis 6 Jahre frei. Im Sommer öffnet der Turm um 9 Uhr, im Winter um 10 Uhr. Im Winter schließt er um 16 Uhr.",
+      "fields": [
+        { "label": "Was zahlt ein Erwachsener?", "answer": "8 Euro" },
+        { "label": "Wer zahlt weniger: Schüler oder Erwachsene?", "answer": "Schüler" },
+        { "label": "Wer kommt frei hinein?", "answer": "Kinder bis 6 Jahre" },
+        { "label": "Im Winter öffnet der Turm um", "answer": "10 Uhr" },
+        { "label": "Im Winter schließt der Turm um", "answer": "16 Uhr" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "My sister is older than me.", "answer": "Meine Schwester ist älter als ich." },
+        { "prompt": "Which church is this?", "answer": "Welche Kirche ist das?" },
+        { "prompt": "Which tower do you like better? (to a friend)", "answer": "Welcher Turm gefällt dir besser?" },
+        { "prompt": "The bell is bigger than the window.", "answer": "Die Glocke ist größer als das Fenster." },
+        { "prompt": "Is the church just as old as the tower?", "answer": "Ist die Kirche genauso alt wie der Turm?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with the -er form, with als or wie, or with welch- and dies-. Write the line correctly.",
+      "items": [
+        { "prompt": "Mein Bruder ist größer wie ich.", "answer": "Mein Bruder ist größer als ich." },
+        { "prompt": "Das Hotel ist genauso teuer als das Café.", "answer": "Das Hotel ist genauso teuer wie das Café." },
+        { "prompt": "Der Turm ist hocher als das Haus.", "answer": "Der Turm ist höher als das Haus." },
+        { "prompt": "Der Kuchen ist mehr gut als gestern.", "answer": "Der Kuchen ist besser als gestern." },
+        { "prompt": "Welche Turm ist das?", "answer": "Welcher Turm ist das?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that your flat is smaller than the hotel.", "answer": "Meine Wohnung ist kleiner als das Hotel." },
+        { "cue": "Ask which church is older.", "answer": "Welche Kirche ist älter?" },
+        { "cue": "Say that you would rather drink tea.", "answer": "Ich trinke lieber Tee." },
+        { "cue": "Say that you are afraid of heights.", "answer": "Ich habe Höhenangst." },
+        { "cue": "Say that the café is just as expensive as the hotel.", "answer": "Das Café ist genauso teuer wie das Hotel." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Was gefällt dir besser, Ulm oder Köln?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich finde" },
+        { "before": "Köln ist größer als" },
+        { "before": "Aber Ulm ist" }
+      ],
+      "model": "Ich finde beide Städte schön. Köln ist größer als Ulm. Aber Ulm ist ruhiger." }
+  ]
+}

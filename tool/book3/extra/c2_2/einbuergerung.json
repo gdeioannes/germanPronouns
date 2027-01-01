@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [2, 3], "rule2": [0, 1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Übergabe", "instruction": "Frau Demir bekommt im Rathaus ihre Urkunde. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Frau Demir. Bitte treten Sie vor.",
+        "Guten Tag. Ich bin ein wenig nervös.",
+        "Das ist verständlich. Ich überreiche Ihnen hiermit die Urkunde. Sie sind nunmehr deutsche Staatsbürgerin.",
+        "Danke. Mir fehlen die Worte.",
+        "Ein paar werden Ihnen schon einfallen. Ihre Gäste warten.",
+        "Ich möchte mich bei allen bedanken, die mir den Weg geebnet haben.",
+        "Es war mir eine Ehre. Kommen Sie gut heim."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Von du zu Sie", "instruction": "Schreib die fehlende Form. Die erste Zeile zeigt dir das Muster.",
+      "head": ["du", "Sie", "du", "Sie"],
+      "rows": [
+        ["fahr vorsichtig", "fahren Sie vorsichtig", "bleib noch einen Moment", "bleiben Sie noch einen Moment"],
+        ["komm gut heim", { "a": "kommen Sie gut heim" }, "stell dich gerade hin", { "a": "stellen Sie sich gerade hin" }],
+        [{ "a": "schreib mir bald" }, "schreiben Sie mir bald", "hast du kurz Zeit", { "a": "haben Sie kurz Zeit" }],
+        ["gib mir Bescheid", { "a": "geben Sie mir Bescheid" }, { "a": "sieh dich um" }, "sehen Sie sich um"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem man ihm die Urkunde überreicht hatte, konnte Max kaum sprechen. → Nach der Überreichung …", "answer": "Nach der Überreichung der Urkunde konnte Max kaum sprechen." },
+        { "prompt": "Weil Max gerührt war, brachte er kein Wort heraus. → Vor Rührung …", "answer": "Vor Rührung brachte Max kein Wort heraus." },
+        { "prompt": "Beim Abschied an der Treppe sagte Maya kein Wort. → Als Maya sich …", "answer": "Als Maya sich an der Treppe verabschiedete, sagte sie kein Wort." },
+        { "prompt": "Nachdem die Gäste Max beglückwünscht hatten, aßen alle Kuchen. → Nach den …", "answer": "Nach den Glückwünschen der Gäste aßen alle Kuchen." },
+        { "prompt": "Trotz seiner Rührung hielt Max die Rede. → Obwohl Max ergriffen …", "answer": "Obwohl Max ergriffen war, hielt er die Rede." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Zwei Abschiede an einem Tag", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["eingetaucht", "bekennt", "beglückwünschen", "vertraut", "verabschiedet", "von", "blickt", "zurück"],
+      "text": "An diesem Tag gibt es in der Hofstraße zwei Abschiede und einen Anfang. In zehn Jahren ist Max tief in die deutsche Sprache {1}. Heute {2} er sich öffentlich zu seiner neuen Heimat, und die Nachbarn {3} ihn zur Urkunde. Frau Huber sitzt am Fenster und sieht nicht auf. Maya {4} sich ihr an und {5} sich dann {6} der Hofstraße. Auf die Jahre im Haus {7} sie {8}, ohne viel zu sagen.",
+      "answers": ["eingetaucht", "bekennt", "beglückwünschen", "vertraut", "verabschiedet", "von", "blickt", "zurück"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einer anderen Struktur. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich möchte mich bei allen bedanken, die mir den Weg geebnet haben. → Mein Dank gilt allen, …", "answer": "Mein Dank gilt allen, die mir den Weg geebnet haben." },
+        { "prompt": "Man kann Frau Hubers Satz nicht wörtlich übersetzen. → Frau Hubers Satz lässt sich …", "answer": "Frau Hubers Satz lässt sich nicht wörtlich übersetzen." },
+        { "prompt": "Man sagt, Max hat alle 33 Fragen richtig beantwortet. → Max soll …", "answer": "Max soll alle 33 Fragen richtig beantwortet haben." },
+        { "prompt": "Man hat die Urkunden im Rathaus übergeben. → Im Rathaus wurden …", "answer": "Im Rathaus wurden die Urkunden übergeben." },
+        { "prompt": "Maya ging, und sie sagte kein Wort. → Maya ging, ohne …", "answer": "Maya ging, ohne ein Wort zu sagen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Sie oder du?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Ich habe Frau Huber gefragt, ob wir uns duzen wollen." },
+        { "who": "Max", "de": "Und?" },
+        { "who": "Lena", "de": "Sie hat gesagt: „Ich bleibe lieber beim Sie.“ Aber sie hat mich „Lena“ genannt." },
+        { "who": "Max", "de": "Das ist die Hamburger Art: Sie nennt dich beim Vornamen und siezt dich trotzdem." },
+        { "who": "Lena", "de": "Und wenn ich sie Elfriede nenne?" },
+        { "who": "Max", "de": "Das würde ich nicht ausprobieren." }
+      ],
+      "items": [
+        { "de": "Frau Huber siezt Lena und nennt sie beim Vornamen.", "answer": true },
+        { "de": "Frau Huber hat Lena das Du angeboten.", "answer": false },
+        { "de": "Max rät Lena, Frau Huber „Elfriede“ zu nennen.", "answer": false },
+        { "de": "Lena hat Frau Huber vorgeschlagen, sich zu duzen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Mir fehlen die Worte.", "Ich verbitte mir diesen Ton.", "Man muss auch zwischen den Zeilen lesen.", "Es war mir eine Ehre.", "Hier bin ich angekommen."],
+      "right": ["Sprechen Sie nicht so mit mir, das lasse ich nicht zu.", "Ich habe hier meinen Platz gefunden.", "Ich bin so bewegt, dass ich nichts sagen kann.", "Nicht nur das, was man sagt, zählt, sondern auch das, was man meint.", "Ich habe es gern und mit Respekt getan."],
+      "answers": [2, 0, 3, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Urkunde", "cue": "Ein amtliches Papier, das etwas bestätigt und unterschrieben ist." },
+        { "de": "Schwelle", "cue": "Das Stück Boden unter einer Tür, über das man beim Eintreten steigt." },
+        { "de": "Wurzel", "cue": "Der Teil eines Baumes, der unter der Erde liegt." },
+        { "de": "Aufbruch", "cue": "Der Moment, in dem man sich auf den Weg macht, um zu verreisen." },
+        { "de": "Fernweh", "cue": "Der Wunsch, weit weg zu sein und Neues zu sehen." },
+        { "de": "Heimweh", "cue": "Das Gefühl, wenn man den Ort vermisst, an dem man aufgewachsen ist." },
+        { "de": "Rathaus", "cue": "Das Gebäude, in dem der Bürgermeister arbeitet." },
+        { "de": "Koffer", "cue": "Ein großes Gepäckstück mit Deckel, Griff und Schloss." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Komm gut heim, Maya. (so, wie Frau Huber es sagen würde: Sie und Vorname) → Kommen Sie …", "answer": "Kommen Sie gut heim, Maya." },
+        { "prompt": "Frau Spier, geboren 1910 in Luckenwalde, wohnhaft in Ramoth Hashavim. (Stil einer Urkunde; jetzt als ganzer Satz) → Frau Spier wurde 1910 …", "answer": "Frau Spier wurde 1910 in Luckenwalde geboren und wohnt in Ramoth Hashavim." },
+        { "prompt": "Gebühr: frei (Eintrag auf der Urkunde; jetzt eine lockere Nachricht an eine Freundin, du) → Die Urkunde kostet …", "answer": "Die Urkunde kostet nichts." },
+        { "prompt": "Bitte melden Sie sich bis Freitag im Rathaus. (Schreiben der Stadt; jetzt eine Nachricht an einen Nachbarn, du) → Melde dich bitte …", "answer": "Melde dich bitte bis Freitag im Rathaus." },
+        { "prompt": "Urkunden im Rathaus übergeben: Max Bell jetzt Staatsbürger (Schlagzeile, als ganzer Satz) → Im Rathaus wurden Urkunden übergeben, …", "answer": "Im Rathaus wurden Urkunden übergeben, und Max Bell ist jetzt Staatsbürger." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Frau Huber sagt: „Fahren Sie vorsichtig, Maya.“ Sie", "options": ["siezt", "duzt"], "after": "Maya und nennt sie beim Vornamen.", "answer": "siezt" },
+        { "before": "Max sitzt im neuen Land und denkt an sein Dorf am Meer. Er hat", "options": ["Heimweh", "Fernweh"], "after": ".", "answer": "Heimweh" },
+        { "before": "Wer am Koffer steht und von anderen Ländern träumt, hat", "options": ["Fernweh", "Heimweh"], "after": ".", "answer": "Fernweh" },
+        { "before": "Vor der Rede war Max", "options": ["beklommen", "ergriffen"], "after": "und hatte Angst, kein Wort zu sagen.", "answer": "beklommen" },
+        { "before": "Als die Urkunden übergeben wurden, waren die Gäste sichtlich", "options": ["ergriffen", "beklommen"], "after": ".", "answer": "ergriffen" },
+        { "before": "Maya verabschiedet sich", "options": ["von", "zu"], "after": "der Hofstraße.", "answer": "von" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sehr geehrte Frau Huber, ich danke dir für Ihre Geduld.", "answer": "Sehr geehrte Frau Huber, ich danke Ihnen für Ihre Geduld." },
+        { "prompt": "Max bekennt sich öffentlich von seiner neuen Heimat.", "answer": "Max bekennt sich öffentlich zu seiner neuen Heimat." },
+        { "prompt": "Maya sitzt am Koffer, weil sie will in Wien ein neues Leben beginnen.", "answer": "Maya sitzt am Koffer, weil sie in Wien ein neues Leben beginnen will." },
+        { "prompt": "Die Beamtin sagt zu Frau Demir: „Sie sind nunmehr deutsche Staatsbürger.“", "answer": "Die Beamtin sagt zu Frau Demir: „Sie sind nunmehr deutsche Staatsbürgerin.“" },
+        { "prompt": "Es war mir ein Ehre, Sie kennenzulernen.", "answer": "Es war mir eine Ehre, Sie kennenzulernen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Die Beamtin überreicht dir die Urkunde. Du bist zu bewegt zum Sprechen: Sag das höflich.", "answer": "Vielen Dank. Mir fehlen die Worte." },
+        { "cue": "Du bist die ältere Person und möchtest einer Nachbarin das Du anbieten. Sag es in einem Satz.", "answer": "Sagen wir doch du." },
+        { "cue": "Ein Nachbar wird laut und unhöflich. Sag ihm scharf, dass du so nicht mit dir sprechen lässt.", "answer": "Ich verbitte mir diesen Ton." },
+        { "cue": "Erkläre einem neuen Nachbarn in einem oder zwei Sätzen, was die Hamburger Art ist.", "answer": "Bei der Hamburger Art sagt man Sie und den Vornamen, zum Beispiel „Fahren Sie vorsichtig, Maya“." },
+        { "cue": "Sag in einem Satz, was Frau Hubers „Wird noch“ zwischen den Zeilen meint.", "answer": "Frau Huber meint damit: Ich glaube an dich, auch wenn du noch nicht alles kannst." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollten sich Kolleginnen und Kollegen überall duzen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass das Sie im Beruf nützlich bleibt und nicht überall durch das Du ersetzt werden sollte. Als Beleg führe ich an, dass das Sie Abstand schafft, wo jemand Chef und jemand Mitarbeiter ist, und niemanden zur Nähe zwingt. Dagegen spricht allerdings, dass das Du den Ton in vielen Teams entspannt. Ich komme daher zu dem Schluss, dass jede Gruppe die Anrede frei wählen sollte; die ältere oder ranghöhere Person bietet das Du an." }
+  ]
+}

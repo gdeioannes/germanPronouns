@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "In der Sprechstunde", "instruction": "Frau Lindner schläft seit Wochen schlecht. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Frau Lindner. Was führt Sie zu mir?",
+        "Ich schlafe seit Wochen schlecht. Ich wache nachts oft auf und grüble stundenlang.",
+        "Trinken Sie abends noch Kaffee?",
+        "Ja, leider. Das ist eine schlechte Angewohnheit, ich weiß.",
+        "Versuchen Sie es mit einem festen Rhythmus. Wer jeden Tag zur gleichen Zeit ins Bett geht, schläft meist besser.",
+        "Brauche ich dann kein Schlafmittel?",
+        "Nein, im Moment nicht. Kommen Sie in vier Wochen wieder, dann sehen wir weiter. Auf Wiedersehen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Nomen plus Endung", "instruction": "Ergänze die leeren Felder. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Nomen", "Endung", "Adjektiv", "Bedeutung"],
+      "rows": [
+        ["der Sinn", "-los", "sinnlos", "ohne Sinn"],
+        ["die Hoffnung", "-voll", { "a": "hoffnungsvoll" }, "voller Hoffnung"],
+        ["der Schlaf", { "a": "-los" }, "schlaflos", "ohne Schlaf"],
+        ["das Kind", { "a": "-lich" }, "kindlich", "wie ein Kind, im guten Sinn"],
+        ["die Nacht", { "a": "-lich" }, { "a": "nächtlich" }, "in der Nacht"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["nicht einschlafen", "isst", "kann", "Wer", ",", "spät", "zu", "."], "answer": "Wer zu spät isst, kann nicht einschlafen." },
+        { "tiles": ["macht", "tue", "Alles", "mich", ",", "müder", "was", "ich", ",", "."], "answer": "Alles, was ich tue, macht mich müder." },
+        { "tiles": ["Bett", "in", "Das", "das", "schläft", ",", "ist", "dem", "Max", "."], "answer": "Das ist das Bett, in dem Max schläft." },
+        { "tiles": ["schläft", "wo", "ist", "Labor", "Das", ",", "Max", "kalt", ",", "."], "answer": "Das Labor, wo Max schläft, ist kalt." },
+        { "tiles": ["der", "schlecht", "Wem", "schläft", "fehlt", ",", "Ruhe", "."], "answer": "Wem Ruhe fehlt, der schläft schlecht." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Nacht im Schlaflabor", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["worauf", "wer", "wo", "wen", "was", "worüber", "womit", "wem"],
+      "text": "Max hat seit Wochen schlecht geschlafen, denn {1} nachts kaum schläft, ist tagsüber gereizt. Jetzt liegt er in einem Schlaflabor in Köln, {2} die Forscher den Schlaf untersuchen. Alles, {3} die Ärztin ihm erklärt, klingt sinnvoll. Sie sagt, {4} der Schlaf wichtig ist, der muss abends zur Ruhe kommen, und {5} die Kabel am Kopf stören, der darf das laut sagen. Das Einzige, {6} er sich ärgert, ist die Kamera. Die Ärztin gibt ihm einen Rat, {7} er schon morgen anfangen kann. Es ist genau das, {8} er seit Wochen wartet: eine ganze Nacht Schlaf.",
+      "answers": ["wer", "wo", "was", "wem", "wen", "worüber", "womit", "worauf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Jeder, der abends viel Kaffee trinkt, schläft schlecht. → Wer …", "answer": "Wer abends viel Kaffee trinkt, schläft schlecht." },
+        { "prompt": "Die Ärztin sagt etwas. Es hilft mir sehr. → Was …", "answer": "Was die Ärztin sagt, hilft mir sehr." },
+        { "prompt": "Das ist das Zimmer, in dem ich schlafe. → Das ist das Zimmer, wo …", "answer": "Das ist das Zimmer, wo ich schlafe." },
+        { "prompt": "Max hatte eine Nacht ohne Schlaf. → Max hatte eine …", "answer": "Max hatte eine schlaflose Nacht." },
+        { "prompt": "Jeden Tag geht Max um elf ins Bett. → Täglich …", "answer": "Täglich geht Max um elf ins Bett." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Kaffee und Bildschirm", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Ich habe wieder kaum geschlafen. Um drei war ich wach." },
+        { "who": "Lena", "de": "Hast du abends noch Kaffee getrunken?" },
+        { "who": "Maya", "de": "Nur einen kleinen. Und danach noch eine Stunde am Bildschirm gesessen." },
+        { "who": "Lena", "de": "Das ist genau das, was Dr. Berg ungesund nennt. Wer so spät auf den Bildschirm schaut, schläft schlechter." },
+        { "who": "Maya", "de": "Ich weiß. Aber ohne Handy bin ich abends so nervös." },
+        { "who": "Lena", "de": "Probier es eine Woche lang. Bei mir hat es geholfen: Seitdem ich es weglege, schlafe ich durch." }
+      ],
+      "items": [
+        { "de": "Maya hat spät am Abend noch Kaffee getrunken.", "answer": true },
+        { "de": "Lena kennt das Problem nicht aus eigener Erfahrung.", "answer": false },
+        { "de": "Maya legt das Handy abends gern weg.", "answer": false },
+        { "de": "Lena schläft besser, seit sie das Handy abends weglegt.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Anfang und Ende", "instruction": "Zieh eine Linie zwischen den Satzteilen, die zusammen passen.",
+      "left": ["Wer nachts oft aufschreckt,", "Wem Schlaf wichtig ist,", "Was die Ärztin sagt,", "Das Zimmer, wo ich schlafe,", "Alles, was Lena abends tut,"],
+      "right": ["ist leider viel zu laut.", "macht sie nur noch wacher.", "hat vielleicht eine Schlafstörung.", "ist, abends das Handy wegzulegen.", "dem hilft ein fester Rhythmus."],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Wecker", "cue": "Er klingelt morgens, damit du aufstehst." },
+        { "de": "Rhythmus", "cue": "Jeden Tag gleich: zur selben Zeit ins Bett und wieder auf." },
+        { "de": "Stille", "cue": "Es ist kein Lärm zu hören." },
+        { "de": "Schnarchen", "cue": "Nachts macht man dabei viel Lärm, und der Mensch neben dir schläft schlecht." },
+        { "de": "Bildschirm", "cue": "Darauf sieht man Filme und Nachrichten; abends ist er schlecht für die Nacht." },
+        { "de": "Traum", "cue": "Bilder und Geschichten, die man im Schlaf sieht." },
+        { "de": "Fieber", "cue": "Man ist krank, und die Temperatur ist zu hoch." },
+        { "de": "Bett", "cue": "Darin schläft man; es steht im Schlafzimmer." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: aus du wird Sie, aus Sie wird du, aus einem Schildtext wird ein lockerer Satz und umgekehrt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte bleiben Sie auf den Wegen. → Bleib bitte …", "answer": "Bleib bitte auf den Wegen." },
+        { "prompt": "Man kann das Schild kaum übersehen. → Das Schild ist kaum zu …", "answer": "Das Schild ist kaum zu übersehen." },
+        { "prompt": "Hunde sind an der Leine zu führen. → Du musst deinen Hund …", "answer": "Du musst deinen Hund an der Leine führen." },
+        { "prompt": "Nimm bitte deinen Müll wieder mit. → Nehmen Sie …", "answer": "Nehmen Sie bitte Ihren Müll wieder mit." },
+        { "prompt": "Tiere, die im Wald leben, brauchen Ruhe. → Die im Wald …", "answer": "Die im Wald lebenden Tiere brauchen Ruhe." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Mit zwölf streitet man um Kleinigkeiten, mit vierzig ist das nur noch", "options": ["kindlich", "kindisch"], "after": ".", "answer": "kindisch" },
+        { "before": "Das Beste,", "options": ["was", "wo"], "after": "ich über den Schlaf gelesen habe, war ein Vortrag.", "answer": "was" },
+        { "before": "Alle Kabel sind dran, die Kamera blinkt, und Max schläft nicht. Er findet es", "options": ["hoffnungsvoll", "hoffnungslos"], "after": ".", "answer": "hoffnungslos" },
+        { "before": "", "options": ["Wer", "Wem"], "after": "dieser Rat hilft, der schläft bald besser.", "answer": "Wem" },
+        { "before": "Die Ärztin rät zu einem Spaziergang, jeden Morgen und jeden Abend: also", "options": ["täglich", "nächtlich"], "after": ".", "answer": "täglich" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Alles, wo ich brauche, ist Ruhe.", "answer": "Alles, was ich brauche, ist Ruhe." },
+        { "prompt": "Wen schlecht schläft, ist tagsüber gereizt.", "answer": "Wer schlecht schläft, ist tagsüber gereizt." },
+        { "prompt": "Er nimmt täglig eine Tablette.", "answer": "Er nimmt täglich eine Tablette." },
+        { "prompt": "Das ist das Schlafmittel, das ich lange gewartet habe.", "answer": "Das ist das Schlafmittel, auf das ich lange gewartet habe." },
+        { "prompt": "Wen ich mag, dem lade ich ein.", "answer": "Wen ich mag, den lade ich ein." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eine Freundin kann nicht einschlafen. Gib ihr einen Rat. Fang an: Wer …", "answer": "Wer schlecht einschläft, sollte abends das Handy weglegen." },
+        { "cue": "Erzähl, was dir hilft, wenn du müde bist. Fang an: Was mir hilft, …", "answer": "Was mir hilft, ist ein kurzer Spaziergang." },
+        { "cue": "Sag mit einem Adjektiv auf -los, wie deine letzte Nacht war.", "answer": "Gestern hatte ich eine schlaflose Nacht." },
+        { "cue": "Sag, wo du am besten schläfst. Benutze wo.", "answer": "Ich schlafe am besten dort, wo es dunkel und kühl ist." },
+        { "cue": "Erkläre, was für dich vor dem Schlafengehen am wichtigsten ist. Fang an: Das Wichtigste, …", "answer": "Das Wichtigste, was ich vor dem Schlafengehen tue, ist das Handy auszuschalten." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollten Firmen ihren Mitarbeitern einen Mittagsschlaf erlauben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Firmen einen kurzen Mittagsschlaf erlauben sollten. Einerseits macht, wer übermüdet ist, mehr Fehler. Ein Beispiel: Was in einer Besprechung nachmittags gesagt wird, vergessen viele müde Kollegen sofort. Deshalb wäre ein ruhiger Raum, wo man ausspannen kann, für alle von Vorteil." }
+  ]
+}

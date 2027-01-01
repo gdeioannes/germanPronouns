@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Frage nach der Lesung", "instruction": "Ein Zuhörer spricht Maya nach der Lesung an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Entschuldigung, darf ich Sie noch kurz etwas fragen?",
+        "Natürlich, fragen Sie.",
+        "Was steht denn nun in dem Brief? Das sagen Sie ja nicht.",
+        "Das sage ich nicht. Die Figur weiß es längst, und sie schweigt.",
+        "Aber Sie geben doch einen Hinweis, wenn sie den Atem anhält.",
+        "Ja, zwischen den Zeilen steht mehr, als gesagt wird.",
+        "Dann lese ich es noch einmal, langsamer. Vielen Dank!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Zwei Partizipien", "instruction": "Schreib die fehlenden Formen. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Partizip I", "Partizip II"],
+      "rows": [
+        ["halten", "haltend", "gehalten"],
+        ["zögern", "zögernd", { "a": "gezögert" }],
+        ["schweigen", { "a": "schweigend" }, "geschwiegen"],
+        ["klopfen", { "a": "klopfend" }, { "a": "geklopft" }],
+        ["zittern", { "a": "zitternd" }, { "a": "gezittert" }],
+        ["erkennen", "erkennend", { "a": "erkannt" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Partizip, mal aus dem Partizip ein Hauptsatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Während Anna zögerte, öffnete sie die Tür. → Zögernd …", "answer": "Zögernd öffnete Anna die Tür." },
+        { "prompt": "Er zog den Mantel eng um sich und ging durch den Regen. → Den Mantel eng um sich gezogen, …", "answer": "Den Mantel eng um sich gezogen, ging er durch den Regen." },
+        { "prompt": "Schweigend gab er ihr den Umschlag. → Er schwieg und …", "answer": "Er schwieg und gab ihr den Umschlag." },
+        { "prompt": "Den Atem anhaltend, wartete sie vor der Tür. → Sie hielt …", "answer": "Sie hielt den Atem an und wartete vor der Tür." },
+        { "prompt": "Nachdem er den Brief gelesen hatte, schwieg er lange. → Den Brief gelesen, …", "answer": "Den Brief gelesen, schwieg er lange." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Aus einer Besprechung der Lesung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["entzieht", "erschaudern", "schweigend", "durchzuckt", "bedrückend", "anklingt", "verharrt", "erahnt"],
+      "text": "Maya liest aus ihrem neuen Roman vor. Die Erzählperspektive bleibt ganz bei der alten Frau. In dem Roman {1} eine alte Frau lange am Fenster. Vieles, was im ersten Kapitel nur leise {2}, wird später deutlich. Schon auf der ersten Seite {3} man, dass der Brief schlechte Nachrichten bringt. Die Stille im Saal ist fast {4}. Die Bedeutung des Titels {5} sich zunächst jeder Erklärung. Als ein Gedanke die Figur {6}, steht sie {7} da und sagt kein Wort. Manche im Publikum {8} bei dieser Stelle.",
+      "answers": ["verharrt", "anklingt", "erahnt", "bedrückend", "entzieht", "durchzuckt", "schweigend", "erschaudern"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz so, wie ein Roman ihn sagt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Sie hatte Angst, als sie den Brief sah. → Es überlief sie kalt, …", "answer": "Es überlief sie kalt, als sie den Brief sah." },
+        { "prompt": "Es wurde Abend, und der Hof lag still. → Es dämmerte, …", "answer": "Es dämmerte, und der Hof lag still." },
+        { "prompt": "Er sagte nichts und öffnete die Tür. → Schweigend …", "answer": "Schweigend öffnete er die Tür." },
+        { "prompt": "Er atmete nicht mehr, als die Tür aufging. → Er hielt …", "answer": "Er hielt den Atem an, als die Tür aufging." },
+        { "prompt": "Sie schaute zum Fenster hinaus und wartete. → Sie blickte zum …", "answer": "Sie blickte zum Fenster hinaus und wartete." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Umschlag", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Und, wie war deine Lesung in Leipzig?" },
+        { "who": "Maya", "de": "Anstrengend. Frau Huber hat mitten im Laden behauptet, die Mülltonnen in meinem Roman seien grün und nicht grau." },
+        { "who": "Lena", "de": "Das klingt nach ihr. Und sonst?" },
+        { "who": "Maya", "de": "Sie hat mir am Schluss einen Umschlag gegeben. Ich soll ihn für sie aufmachen." },
+        { "who": "Lena", "de": "Und, hast du?" },
+        { "who": "Maya", "de": "Noch nicht. Ich halte ihn seit zwei Stunden in der Hand und schaue aus dem Fenster. Ich glaube, ich bin zum ersten Mal in meinem eigenen Roman." }
+      ],
+      "items": [
+        { "de": "Lena hat die Lesung selbst gehört.", "answer": false },
+        { "de": "Frau Huber hat an Mayas Text etwas zu korrigieren gefunden.", "answer": true },
+        { "de": "Maya hat den Umschlag schon geöffnet.", "answer": false },
+        { "de": "Maya sagt, sie fühle sich wie in ihrem eigenen Roman.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der literarischen Wendung und ihrer einfachen Erklärung.",
+      "left": ["Es überlief ihn kalt.", "Die Szene wirkt bedrückend.", "Die Autorin spielt auf ein Märchen an.", "Das entzieht sich jeder Erklärung.", "Die Handlung nimmt eine Wendung."],
+      "right": ["Man kann das nicht erklären.", "Sie erwähnt es, ohne es beim Namen zu nennen.", "Er bekam plötzlich Angst.", "Die Geschichte geht plötzlich anders weiter.", "Die Szene macht schwer ums Herz."],
+      "answers": [2, 4, 1, 0, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Umschlag", "cue": "Darin steckt ein Brief, wenn man ihn verschickt." },
+        { "de": "Metapher", "cue": "Ein sprachliches Bild, das etwas anderes meint, als dasteht." },
+        { "de": "Wehmut", "cue": "Ein leises, trauriges Gefühl beim Gedanken an früher." },
+        { "de": "Kulisse", "cue": "Der Hintergrund, vor dem eine Szene spielt." },
+        { "de": "Andeutung", "cue": "Ein Hinweis, der nicht klar ausgesprochen wird." },
+        { "de": "Handlung", "cue": "Alles, was in einer Geschichte passiert, von vorn bis hinten." },
+        { "de": "Wendung", "cue": "Hier ändert sich die Richtung der Geschichte plötzlich." },
+        { "de": "Vorahnung", "cue": "Ein Gefühl, dass bald etwas Schlimmes geschieht, bevor es passiert." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Kannst du mir sagen, ob die Lesung um acht beginnt? (Mail an die Buchhandlung, Sie) → Könnten Sie mir bitte mitteilen, …", "answer": "Könnten Sie mir bitte mitteilen, ob die Lesung um acht beginnt?" },
+        { "prompt": "Die Autorin liest aus dem neuen Roman, weil der Verlag sie darum gebeten hat. (Ankündigung, mit Nomen) → Auf Bitte …", "answer": "Auf Bitte des Verlags liest die Autorin aus dem neuen Roman." },
+        { "prompt": "Schick mir bitte bis Montag den Text. (Brief an den Verlag, Sie) → Ich ersuche Sie, …", "answer": "Ich ersuche Sie, mir bis Montag den Text zu schicken." },
+        { "prompt": "Autorin liest, Publikum schweigt (Schlagzeile, als ganzer Satz) → Die Autorin liest, und …", "answer": "Die Autorin liest, und das Publikum schweigt." },
+        { "prompt": "Die Besucher werden gebeten, leise zu sein. (Nachricht an eine Freundin vor der Lesung, du) → Sei …", "answer": "Sei bitte leise." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Vom Klopfen", "options": ["geweckt", "weckend"], "after": ", stand der Lehrer auf.", "answer": "geweckt" },
+        { "before": "Nebenbei Tee", "options": ["trinkend", "getrunken"], "after": ", las sie den Brief.", "answer": "trinkend" },
+        { "before": "Nach den letzten Sätzen blieb der Applaus", "options": ["verhalten", "eindringlich"], "after": ".", "answer": "verhalten" },
+        { "before": "Die Stille war so dicht,", "options": ["als ob", "obwohl"], "after": "niemand atmete.", "answer": "als ob" },
+        { "before": "Er", "options": ["zuckte", "schüttelte"], "after": "mit den Achseln.", "answer": "zuckte" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler in der Grammatik oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sie hielt den Atem auf und sah zum Fenster.", "answer": "Sie hielt den Atem an und sah zum Fenster." },
+        { "prompt": "Vor Kälte gezittert, betrat sie das Forsthaus.", "answer": "Vor Kälte zitternd, betrat sie das Forsthaus." },
+        { "prompt": "Als die Tür aufging, überlaufte es ihn kalt.", "answer": "Als die Tür aufging, überlief es ihn kalt." },
+        { "prompt": "Den Brief in der Hand haltend, trat sie an der Tür.", "answer": "Den Brief in der Hand haltend, trat sie an die Tür." },
+        { "prompt": "Zwischen die Zeilen steht mehr, als gesagt wird.", "answer": "Zwischen den Zeilen steht mehr, als gesagt wird." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Beschreibe mit einem Partizip, wie eine Frau mit einem Brief zur Tür geht. Fang an: Den Brief …", "answer": "Den Brief fest in der Hand haltend, ging sie zur Tür." },
+        { "cue": "Eine Figur bekommt Angst. Sag es literarisch. Fang an: Es überlief …", "answer": "Es überlief sie kalt." },
+        { "cue": "Eine Figur weiß keine Antwort und sagt nichts. Erzähl es in einem Satz. Fang an: Er zuckte …", "answer": "Er zuckte mit den Achseln und schwieg." },
+        { "cue": "Erkläre einer Freundin, was „Zwischen den Zeilen steht mehr, als gesagt wird“ bedeutet.", "answer": "Das heißt: Die Autorin sagt es nicht offen, aber man kann es aus Andeutungen verstehen." },
+        { "cue": "Du sprichst über einen Roman, den du kennst. Sag, was dir an der Erzählperspektive gefallen hat. Fang an: Mir hat …", "answer": "Mir hat die Erzählperspektive besonders gut gefallen, weil alles aus der Sicht der alten Frau erzählt wird." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein Roman alles sagen, oder darf er vieles offen lassen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Ansicht, dass" },
+        { "before": "Ein Beispiel dafür ist, dass" },
+        { "before": "Dagegen ließe sich einwenden, dass" },
+        { "before": "Abschließend lässt sich sagen, dass" }
+      ],
+      "model": "Ich vertrete die Ansicht, dass ein Roman vieles offen lassen darf. Ein Beispiel dafür ist, dass Mayas Leser bis zum Schluss nicht erfahren, was in dem Brief steht, und gerade deshalb darüber nachdenken. Dagegen ließe sich einwenden, dass manche Leser sich dann enttäuscht fühlen. Abschließend lässt sich sagen, dass die Andeutung oft mehr bewirkt als die Erklärung, weil sie dem Leser Raum gibt." }
+  ]
+}

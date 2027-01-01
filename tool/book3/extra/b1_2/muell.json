@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Auf dem Wertstoffhof", "instruction": "Lena bringt ein altes Sofa weg. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag! Ich habe ein altes Sofa. Wohin gehört das?",
+        "Das ist Sperrmüll. Er muss in den großen Container dort hinten geworfen werden.",
+        "Muss dafür etwas bezahlt werden?",
+        "Ja, die Abgabe ist kostenpflichtig. Zehn Euro, bitte an der Kasse.",
+        "Gut. Und die Gläser in meinem Auto?",
+        "Das Glas darf hier eingeworfen werden, aber nur bis sechs Uhr.",
+        "Dann bin ich gleich fertig. Vielen Dank und einen schönen Tag!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Regel, Handlung, Zustand", "instruction": "Schreib die fehlenden Sätze. Die erste Zeile zeigt das Muster.",
+      "head": ["Aktiv", "Regel mit muss", "Handlung jetzt", "Zustand danach"],
+      "rows": [
+        ["man schließt die Tür", "Die Tür muss geschlossen werden.", "Die Tür wird geschlossen.", "Die Tür ist geschlossen."],
+        ["man leert die Tonne", { "a": "Die Tonne muss geleert werden." }, "Die Tonne wird geleert.", { "a": "Die Tonne ist geleert." }],
+        ["man sammelt das Glas", "Das Glas muss gesammelt werden.", { "a": "Das Glas wird gesammelt." }, { "a": "Das Glas ist gesammelt." }],
+        ["man sperrt die Straße", { "a": "Die Straße muss gesperrt werden." }, { "a": "Die Straße wird gesperrt." }, "Die Straße ist gesperrt."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["müssen", "Batterien", "entsorgt", "auf", "Alte", "werden", "Wertstoffhof", "dem", "."], "answer": "Alte Batterien müssen auf dem Wertstoffhof entsorgt werden." },
+        { "tiles": ["Glas", "werden", "darf", ",", "Weil", "kein", "Sonntag", "eingeworfen", "ist", "."], "answer": "Weil Sonntag ist, darf kein Glas eingeworfen werden." },
+        { "tiles": ["weggeworfen", "keine", "Haus", "dürfen", "In", "Flaschen", "werden", "diesem", "."], "answer": "In diesem Haus dürfen keine Flaschen weggeworfen werden." },
+        { "tiles": ["geleert", "dann", ",", "wird", "Die", "Tonne", "sie", "ist", "leer", "."], "answer": "Die Tonne wird geleert, dann ist sie leer." },
+        { "tiles": ["werden", "wenn", "Papier", ",", "es", "recycelt", "kann", "sauber", "ist", "."], "answer": "Papier kann recycelt werden, wenn es sauber ist." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Regeln in meinem Haus", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["worden", "müssen", "sortiert", "muss", "geleert", "wird", "dürfen", "entsorgt"],
+      "text": "Liebe Lena, jetzt kenne ich die Regeln in meinem Haus. Der Müll {1} hier immer getrennt werden. Flaschen {2} nur von Montag bis Samstag eingeworfen werden, wegen der Ruhe. Alte Batterien {3} auf dem Wertstoffhof {4} werden, das ist Pflicht. Die graue Tonne {5} jeden Dienstag {6}, und das Glas wird nach Farben {7}, bevor es in den Container kommt. Frau Huber sagt, das Haus ist 1991 gebaut {8}, und seit damals wird getrennt. Es ist nicht leicht, aber das Haus ist jetzt sauber. Deine Maya",
+      "answers": ["muss", "dürfen", "müssen", "entsorgt", "wird", "geleert", "sortiert", "worden"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man muss den Müll trennen. → Der Müll muss …", "answer": "Der Müll muss getrennt werden." },
+        { "prompt": "Man darf hier kein Glas einwerfen. → Hier darf …", "answer": "Hier darf kein Glas eingeworfen werden." },
+        { "prompt": "Man kann alte Batterien auf dem Wertstoffhof abgeben. → Alte Batterien können …", "answer": "Alte Batterien können auf dem Wertstoffhof abgegeben werden." },
+        { "prompt": "Man leert die Tonne um neun Uhr. Um zehn Uhr ist das fertig. → Um zehn Uhr ist die Tonne …", "answer": "Um zehn Uhr ist die Tonne geleert." },
+        { "prompt": "Frau Huber ist sehr freundlich. Das gefällt mir. → Ihre …", "answer": "Ihre Freundlichkeit gefällt mir." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der erste Tag im neuen Haus", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Na, wie ist dein erster Tag im neuen Haus?" },
+        { "who": "Max", "de": "Anstrengend. Ich habe zehn Minuten vor den Tonnen gestanden. Es gibt vier!" },
+        { "who": "Lena", "de": "Und? Hast du alles richtig gemacht?" },
+        { "who": "Max", "de": "Leider nicht. Die Bananenschale war im gelben Sack. Frau Huber hat sie gesehen." },
+        { "who": "Lena", "de": "Das ist nicht gut. Was hat sie gesagt?" },
+        { "who": "Max", "de": "Nichts. Sie hat den Sack aufgemacht und alles neu sortiert. Und an der Tür war dann ein Zettel." }
+      ],
+      "items": [
+        { "de": "Max hat seinen Müll richtig getrennt.", "answer": false },
+        { "de": "Frau Huber hat Max' Fehler bemerkt.", "answer": true },
+        { "de": "Frau Huber hat Max viel erklärt.", "answer": false },
+        { "de": "In Max' Haus gibt es mehrere Tonnen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["die Tonne", "Energie", "den Restmüll", "das Meer", "die Flaschen nach Farbe"],
+      "right": ["verschmutzen", "leeren", "verbrennen", "sortieren", "sparen"],
+      "answers": [1, 4, 2, 0, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pfand", "cue": "Dieses Geld steckt in der Flasche; du bekommst es im Laden zurück." },
+        { "de": "Batterie", "cue": "Sie steckt im Handy; wenn sie alt ist, gehört sie nicht in die Tonne." },
+        { "de": "Karton", "cue": "Darin kommen neue Schuhe oder ein Fernseher an; er muss flach gemacht werden." },
+        { "de": "Sperrmüll", "cue": "Ein altes Sofa oder ein Schrank: zu groß für die Tonne." },
+        { "de": "Biomüll", "cue": "Darin landen Bananenschalen." },
+        { "de": "Container", "cue": "Eine große Kiste aus Metall an der Ecke, in die man Glas wirft." },
+        { "de": "Umwelt", "cue": "Luft, Wasser, Bäume, Tiere: alles um uns herum." },
+        { "de": "Altpapier", "cue": "Zeitungen und Briefe, die man nicht mehr braucht; man sammelt sie und recycelt sie." },
+        { "de": "Hydrant", "cue": "Die Feuerwehr holt hier Wasser aus der Straße." },
+        { "de": "Restmüll", "cue": "Was in keine andere Tonne passt, kommt hier hinein; er wird verbrannt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib jeden Satz neu. Die Klammer sagt, für wen oder wo du ihn schreibst.",
+      "items": [
+        { "prompt": "Wirf den Becher bitte in den Gelben Sack. (für ein Schild) → Der Becher muss …", "answer": "Der Becher muss in den Gelben Sack geworfen werden." },
+        { "prompt": "Man darf hier keine Batterien einwerfen. (für ein Schild) → Hier dürfen …", "answer": "Hier dürfen keine Batterien eingeworfen werden." },
+        { "prompt": "Bitte stellen Sie den Sack vor die Tür. (mit du)", "answer": "Bitte stell den Sack vor die Tür." },
+        { "prompt": "Kannst du mir sagen, wohin das gehört? (mit Sie)", "answer": "Können Sie mir sagen, wohin das gehört?" },
+        { "prompt": "Die Tonnen müssen am Dienstag an die Straße gestellt werden. (mit ihr) → Stellt …", "answer": "Stellt die Tonnen am Dienstag an die Straße." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Komm schnell! Die Tonne", "options": ["wird", "ist"], "after": "gerade geleert.", "answer": "wird" },
+        { "before": "Die Batterien sind gestern entsorgt", "options": ["worden", "geworden"], "after": ".", "answer": "worden" },
+        { "before": "Vor dem Hydranten", "options": ["darf", "muss"], "after": "nicht geparkt werden, weil die Feuerwehr dort Wasser holt.", "answer": "darf" },
+        { "before": "Für Frau Huber ist die Sauber", "options": ["keit", "heit"], "after": "im Haus sehr wichtig.", "answer": "keit" },
+        { "before": "Frau Huber und Herr Bär sind seit dreißig Jahren Freunde. Ihre", "options": ["Freundschaft", "Freundlichkeit"], "after": "hält.", "answer": "Freundschaft" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Müll muss getrennt wird.", "answer": "Der Müll muss getrennt werden." },
+        { "prompt": "Die Batterien müssen auf dem Wertstoffhof abgeben werden.", "answer": "Die Batterien müssen auf dem Wertstoffhof abgegeben werden." },
+        { "prompt": "Die Tonne ist gestern geleert geworden.", "answer": "Die Tonne ist gestern geleert worden." },
+        { "prompt": "Das Sauberkeit im Haus ist Pflicht.", "answer": "Die Sauberkeit im Haus ist Pflicht." },
+        { "prompt": "Hier darf geparkt nicht werden.", "answer": "Hier darf nicht geparkt werden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Dein Nachbar fragt, wohin ein leerer Joghurtbecher gehört. Sag ihm die Regel.", "answer": "Der Becher muss in den Gelben Sack geworfen werden." },
+        { "cue": "Sag, was in deinem Haus abends nicht gemacht werden darf.", "answer": "Bei uns darf abends nach zehn Uhr keine Musik gespielt werden." },
+        { "cue": "Erkläre einem Gast, wann bei dir der Müll abgeholt wird.", "answer": "Bei uns wird der Müll jeden Dienstag abgeholt." },
+        { "cue": "Du kommst nach Hause. Die Mülltonne steht leer vor der Tür. Sag, in welchem Zustand sie ist.", "answer": "Die Tonne ist schon geleert." },
+        { "cue": "Sag, was dir im Leben sehr wichtig ist.", "answer": "Für mich ist die Gesundheit sehr wichtig, danach kommt die Freundschaft." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll Mülltrennung Pflicht sein? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass die Mülltrennung Pflicht sein soll. Einerseits kostet sie Zeit, und manche Regeln sind kompliziert. Ein Beispiel: In unserem Haus muss das Glas nach Farben sortiert werden, und das ist nicht leicht. Deshalb finde ich die Regel trotzdem gut, denn die Umwelt wird so besser geschützt." }
+  ]
+}

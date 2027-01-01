@@ -1,0 +1,100 @@
+{
+  "place": { "rule1": [7, 4], "rule2": [0, 1, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wer bist du?", "instruction": "Two people meet. Number the lines from 1 to 7.",
+      "lines": ["Hallo! Ich heiße Jonas. Wie heißt du?", "Ich heiße Ayla. Woher kommst du?", "Ich komme aus Bremen. Und du?", "Ich komme aus der Schweiz, aber ich wohne jetzt in Bremen.", "Toll! Was ist dein Hobby?", "Ich spiele gern Fußball. Und du?", "Ich auch! Tschüss, bis dann!"] },
+    { "at": "rule1", "kind": "grid", "title": "Lieblings…", "instruction": "Put Lieblings in front of the word. The last word gives the article.",
+      "head": ["das Wort", "Lieblings + Wort", "mein oder meine?"],
+      "rows": [
+        ["das Essen", "das Lieblingsessen", "mein Lieblingsessen"],
+        ["die Farbe", { "a": "die Lieblingsfarbe" }, { "a": "meine Lieblingsfarbe" }],
+        ["die Stadt", { "a": "die Lieblingsstadt" }, { "a": "meine Lieblingsstadt" }],
+        ["das Land", { "a": "das Lieblingsland" }, { "a": "mein Lieblingsland" }],
+        ["das Buch", { "a": "das Lieblingsbuch" }, { "a": "mein Lieblingsbuch" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["in", "wohne", "Ich", "Hamburg", "."], "answer": "Ich wohne in Hamburg." },
+        { "tiles": ["ist", "Fisch", "Lieblingsessen", "Mein", "."], "answer": "Mein Lieblingsessen ist Fisch." },
+        { "tiles": ["freundlich", "Die", "sehr", "ist", "Katze", "."], "answer": "Die Katze ist sehr freundlich." },
+        { "tiles": ["gern", "du", "Spielst", "Fußball", "?"], "answer": "Spielst du gern Fußball?" },
+        { "tiles": ["Geschwister", "keine", "habe", "Ich", "."], "answer": "Ich habe keine Geschwister." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ayla schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["heiße", "komme", "wohne", "spreche", "habe", "spiele"],
+      "text": "Ich {1} Ayla und bin zwanzig Jahre alt. Ich {2} aus der Schweiz und {3} jetzt in Bremen. Ich {4} Deutsch und Englisch. Ich {5} einen Bruder und keine Schwester. Am Abend {6} ich gern Fußball.",
+      "answers": ["heiße", "komme", "wohne", "spreche", "habe", "spiele"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["die Katze", "der Hund", "der Fisch", "der Stein"], "answer": "der Stein" },
+        { "words": ["vermisst", "gesucht", "weg", "froh"], "answer": "froh" },
+        { "words": ["traurig", "froh", "stolz", "der Brief"], "answer": "der Brief" },
+        { "words": ["der Zettel", "das Papier", "der Brief", "der Baum"], "answer": "der Baum" },
+        { "words": ["ich bin", "du bist", "er ist", "ihr habt"], "answer": "ihr habt" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vermisst am Baum", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Am Baum ist ein Zettel: Vermisst!" },
+        { "who": "Lena", "de": "Oh nein! Wer ist weg?" },
+        { "who": "Max", "de": "Ein Hund. Er heißt Bruno und ist zwei Jahre alt." },
+        { "who": "Lena", "de": "Wie ist er?" },
+        { "who": "Max", "de": "Klein und grau. Er mag Wurst. Er wohnt in der Lindenstraße 4." },
+        { "who": "Lena", "de": "Danke, Max! Ich suche Bruno." }
+      ],
+      "items": [
+        { "de": "Bruno ist eine Katze.", "answer": false },
+        { "de": "Bruno ist zwei Jahre alt.", "answer": true },
+        { "de": "Bruno ist groß.", "answer": false },
+        { "de": "Bruno wohnt in der Lindenstraße.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Zettel am Baum", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Baum", "image": "cpd_baum" }, { "de": "Hecke", "image": "hecke" }, { "de": "Katze", "image": "katze" },
+        { "de": "Hund", "image": "hund" }, { "de": "Zettel", "image": "zettel" }, { "de": "Stift", "image": "cpd_stift" },
+        { "de": "Papier", "image": "papier" }, { "de": "Brief", "image": "bk_brief" }, { "de": "Foto", "image": "foto" },
+        { "de": "Auto", "image": "auto" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Eine Katze ist weg", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "VERMISST! Unsere Katze Lotte. Lotte ist vier Jahre alt, groß und gelb. Ihr Lieblingsessen ist Milch. Sie ist nicht gern allein. Bitte melden: Familie Weber, 0151 42 77 19. Danke!",
+      "fields": [
+        { "label": "Name", "answer": "Lotte" },
+        { "label": "Alter", "answer": "4 Jahre (vier)" },
+        { "label": "Farbe", "answer": "gelb" },
+        { "label": "Lieblingsessen", "answer": "Milch" },
+        { "label": "Telefon", "answer": "0151 42 77 19" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "My favourite food is fish.", "answer": "Mein Lieblingsessen ist Fisch." },
+        { "prompt": "I speak German and English.", "answer": "Ich spreche Deutsch und Englisch." },
+        { "prompt": "The cat is very friendly.", "answer": "Die Katze ist sehr freundlich." },
+        { "prompt": "I have no sister.", "answer": "Ich habe keine Schwester." },
+        { "prompt": "Where is the cat?", "answer": "Wo ist die Katze?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a verb, or with mein or meine. Write the line correctly.",
+      "items": [
+        { "prompt": "Wir wohnt in Köln.", "answer": "Wir wohnen in Köln." },
+        { "prompt": "Mimi hat drei Jahre alt.", "answer": "Mimi ist drei Jahre alt." },
+        { "prompt": "Du spricht Englisch.", "answer": "Du sprichst Englisch." },
+        { "prompt": "Mein Katze ist grau.", "answer": "Meine Katze ist grau." },
+        { "prompt": "Er fahrt mit dem Bus.", "answer": "Er fährt mit dem Bus." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that your cat is three years old.", "answer": "Meine Katze ist drei Jahre alt." },
+        { "cue": "Say that your favourite colour is blue.", "answer": "Meine Lieblingsfarbe ist blau." },
+        { "cue": "Say that you like eating fish.", "answer": "Ich esse gern Fisch." },
+        { "cue": "Ask a friend where she comes from.", "answer": "Woher kommst du?" },
+        { "cue": "Say that the cat is gone.", "answer": "Die Katze ist weg." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wie heißt du? Woher kommst du? Was ist dein Lieblingsessen?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich heiße" },
+        { "before": "Ich komme aus" },
+        { "before": "Mein Lieblingsessen ist" }
+      ],
+      "model": "Ich heiße Sara. Ich komme aus Köln. Mein Lieblingsessen ist Fisch." }
+  ]
+}

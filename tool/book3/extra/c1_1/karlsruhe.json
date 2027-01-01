@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Beratung in der Kanzlei", "instruction": "Frau Weber sucht Rat bei einem Anwalt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Weber. Was kann ich für Sie tun?",
+        "Mein Vermieter verlangt eine Vertragsstrafe, weil ich die Miete eine Woche zu spät gezahlt habe.",
+        "Steht das so im Mietvertrag?",
+        "Ja, in Paragraph 9. Aber ich habe den Vertrag damals nicht genau gelesen.",
+        "Eine so hohe Vertragsstrafe ist nicht zulässig. Die Klausel ist vermutlich nichtig.",
+        "Das heißt, ich muss nichts zahlen?",
+        "Vorbehaltlich einer genauen Prüfung: nein. Schicken Sie mir den Vertrag bis Freitag, dann lege ich Widerspruch ein."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Welcher Kasus?", "instruction": "Schreib den Kasus, den das Adjektiv verlangt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Adjektiv", "Kasus", "Adjektiv", "Kasus"],
+      "rows": [
+        ["bewusst", "Genitiv", "dankbar", "Dativ"],
+        ["würdig", { "a": "Genitiv" }, "bekannt", { "a": "Dativ" }],
+        ["gewachsen", { "a": "Dativ" }, "mächtig", { "a": "Genitiv" }],
+        ["alt", { "a": "Akkusativ" }, "ähnlich", { "a": "Dativ" }],
+        ["entfernt", { "a": "Akkusativ" }, "müde", { "a": "Genitiv" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen mit Präposition, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil keine Unterschrift vorliegt, ist der Vertrag nichtig. → Mangels Unterschrift …", "answer": "Mangels Unterschrift ist der Vertrag nichtig." },
+        { "prompt": "Obwohl die Frist knapp war, legte die Kanzlei Widerspruch ein. → Ungeachtet der knappen …", "answer": "Ungeachtet der knappen Frist legte die Kanzlei Widerspruch ein." },
+        { "prompt": "Angesichts der hohen Vertragsstrafe verzichtet der Käufer auf eine Klage. → Weil die Vertragsstrafe …", "answer": "Weil die Vertragsstrafe hoch ist, verzichtet der Käufer auf eine Klage." },
+        { "prompt": "Zwecks Prüfung der Klausel bittet die Anwältin um die Akte. → Um die Klausel …", "answer": "Um die Klausel zu prüfen, bittet die Anwältin um die Akte." },
+        { "prompt": "Weil die Kosten gestiegen sind, verzichtet die Firma auf eine Klage. → Angesichts der …", "answer": "Angesichts der gestiegenen Kosten verzichtet die Firma auf eine Klage." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Vertrag wird geprüft", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zufolge", "gemäß", "mangels", "angesichts", "bewusst", "gewachsen", "verstößt", "haftet"],
+      "text": "Lenas Tante hat Max' Vertrag gelesen. Ihrer Einschätzung {1} ist er in weiten Teilen unwirksam. Die Firma behauptet, die Arbeitszeit sei {2} Paragraph 7 unbegrenzt. Diese Klausel {3} aber gegen das Gesetz. Max ist sich der Lage {4}, doch einem Streit mit der Firma fühlt er sich nicht {5}. Er verzichtet {6} der hohen Kosten auf eine Klage. Eine neue Vereinbarung gibt es {7} Einigung nicht, also gilt vorerst das Gesetz. Wer einen Vertrag unterschreibt, {8} für die Folgen.",
+      "answers": ["zufolge", "gemäß", "verstößt", "bewusst", "gewachsen", "angesichts", "mangels", "haftet"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der Wendung oder der Form aus diesem Kapitel. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Nach dem Gesetz muss die Kündigung eines Mietvertrags schriftlich erfolgen. → Gemäß dem Gesetz …", "answer": "Gemäß dem Gesetz muss die Kündigung eines Mietvertrags schriftlich erfolgen." },
+        { "prompt": "Die Richterin sagt: „Die Klausel ist nichtig.“ → Der Richterin zufolge …", "answer": "Der Richterin zufolge ist die Klausel nichtig." },
+        { "prompt": "Ich kenne die Risiken dieses Vertrags genau. → Ich bin mir …", "answer": "Ich bin mir der Risiken dieses Vertrags bewusst." },
+        { "prompt": "Die Anwältin kann Max helfen. → Die Anwältin ist Max …", "answer": "Die Anwältin ist Max behilflich." },
+        { "prompt": "Von der Kanzlei bis zum Gericht ist es ein Kilometer. → Die Kanzlei ist einen Kilometer …", "answer": "Die Kanzlei ist einen Kilometer vom Gericht entfernt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Zu laut?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Mein Vermieter hat mir eine Abmahnung geschickt. Angeblich war ich zu laut." },
+        { "who": "Lena", "de": "Was steht dazu im Mietvertrag?" },
+        { "who": "Maya", "de": "Laut Vertrag ist ab zweiundzwanzig Uhr Ruhe. Ich habe um halb elf noch zwanzig Minuten Klavier gespielt." },
+        { "who": "Lena", "de": "Dann ist die Abmahnung wohl zulässig. Hat sich jemand beschwert?" },
+        { "who": "Maya", "de": "Nur der Vermieter selbst. Sonst niemand." },
+        { "who": "Lena", "de": "Dann wird er es schwer haben. Ich frage meine Tante, ob du Widerspruch einlegen kannst." }
+      ],
+      "items": [
+        { "de": "Maya hat nach zweiundzwanzig Uhr Klavier gespielt.", "answer": true },
+        { "de": "Laut Mietvertrag darf man abends gar keine Musik machen.", "answer": false },
+        { "de": "Lena hält die Abmahnung für unzulässig.", "answer": false },
+        { "de": "Außer dem Vermieter hat sich niemand über Maya beschwert.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Die Klausel ist nichtig.", "Der Mieter haftet für den Schaden.", "Ich mache meinen Anspruch geltend.", "Die Frist läuft ab.", "Ich lege Widerspruch ein."],
+      "right": ["Ich fordere offiziell mein Recht.", "Sie gilt rechtlich nicht.", "Die Zeit zum Handeln ist vorbei.", "Er muss dafür zahlen.", "Ich sage offiziell, dass ich nicht einverstanden bin."],
+      "answers": [1, 3, 0, 2, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vertrag", "cue": "Zwei Seiten einigen sich darauf und unterschreiben ihn." },
+        { "de": "Klausel", "cue": "Ein einzelner Abschnitt, der etwas ganz genau regelt, zum Beispiel die Kündigung." },
+        { "de": "Frist", "cue": "Bis zu diesem Tag muss man etwas getan haben." },
+        { "de": "Anwalt", "cue": "Er berät in Rechtsfragen und vertritt seine Kunden." },
+        { "de": "Urteil", "cue": "Das sagt die Richterin am Ende eines Prozesses: schuldig oder nicht." },
+        { "de": "Kanzlei", "cue": "Das Büro, in dem mehrere Juristen arbeiten." },
+        { "de": "Gericht", "cue": "Hier wird ein Streit nach dem Gesetz entschieden." },
+        { "de": "Stempel", "cue": "Er drückt ein Zeichen mit Tinte auf ein Papier und macht es offiziell." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Zu deiner Anfrage: Ich schicke dir morgen den Vertrag. (Schreiben einer Kanzlei an einen Kunden, Sie) → Bezüglich Ihrer Anfrage …", "answer": "Bezüglich Ihrer Anfrage schicke ich Ihnen morgen den Vertrag." },
+        { "prompt": "Laut Mietvertrag ist Grillen im Hof nicht erlaubt. (Nachricht an eine Nachbarin, du) → Im Mietvertrag steht, dass man …", "answer": "Im Mietvertrag steht, dass man im Hof nicht grillen darf." },
+        { "prompt": "Richterin erklärt Klausel für nichtig (Schlagzeile, als ganzer Satz) → Die Richterin hat …", "answer": "Die Richterin hat die Klausel für nichtig erklärt." },
+        { "prompt": "Schick mir bitte bis Freitag die Akte! (Brief einer Anwältin an einen Kollegen, Sie, sehr höflich) → Ich bitte Sie, …", "answer": "Ich bitte Sie, mir bis Freitag die Akte zu schicken." },
+        { "prompt": "Bitte senden Sie mir die Akte zwecks Prüfung. (Nachricht an eine Kollegin, du) → Schick mir bitte die Akte, damit …", "answer": "Schick mir bitte die Akte, damit ich sie prüfen kann." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Gemäß", "Zufolge"], "after": "dem Vertrag beginnt die Arbeit im Mai.", "answer": "Gemäß" },
+        { "before": "Der Anwältin", "options": ["zufolge", "laut"], "after": "ist die Frist längst abgelaufen.", "answer": "zufolge" },
+        { "before": "Die Richterin ist sich der Verantwortung", "options": ["bewusst", "gewachsen"], "after": ".", "answer": "bewusst" },
+        { "before": "Der Käufer verpflichtet sich", "options": ["zur", "für"], "after": "Zahlung bis Monatsende.", "answer": "zur" },
+        { "before": "Die Firma liefert zu spät und zahlt deshalb nach der Vereinbarung eine feste Summe: die", "options": ["Vertragsstrafe", "Abmahnung"], "after": ".", "answer": "Vertragsstrafe" },
+        { "before": "Der Kunde darf den Kauf vierzehn Tage lang rückgängig machen. Das ist die", "options": ["Widerrufsfrist", "Verjährung"], "after": ".", "answer": "Widerrufsfrist" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Angesichts die hohen Kosten verzichtet die Firma auf eine Klage.", "answer": "Angesichts der hohen Kosten verzichtet die Firma auf eine Klage." },
+        { "prompt": "Die Richterin ist sich ihre Verantwortung bewusst.", "answer": "Die Richterin ist sich ihrer Verantwortung bewusst." },
+        { "prompt": "Hinsichtlich Ihres Schreibens vom 3. März teile ich dir mit, dass die Frist am Freitag abläuft.", "answer": "Hinsichtlich Ihres Schreibens vom 3. März teile ich Ihnen mit, dass die Frist am Freitag abläuft." },
+        { "prompt": "Die Kanzlei ist einem Kilometer vom Gericht entfernt.", "answer": "Die Kanzlei ist einen Kilometer vom Gericht entfernt." },
+        { "prompt": "Der Käufer haftet gegen den Schaden.", "answer": "Der Käufer haftet für den Schaden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eine Freundin fragt, wann ihr Mietverhältnis endet. Du hast den Vertrag gelesen und nennst die Quelle. Fang an: Laut Vertrag …", "answer": "Laut Vertrag endet das Mietverhältnis am Monatsletzten." },
+        { "cue": "Du erklärst formell, warum du nicht klagst: Die Kosten sind zu hoch. Fang an: Angesichts …", "answer": "Angesichts der hohen Kosten verzichte ich auf eine Klage." },
+        { "cue": "Du willst sagen, dass du die Folgen eines Vertrags kennst. Benutze „bewusst“.", "answer": "Ich bin mir der Folgen dieses Vertrags bewusst." },
+        { "cue": "Das Gericht hat gesagt, dass die Frist am Freitag endet. Gib das mit Abstand weiter. Fang an: Dem Gericht zufolge …", "answer": "Dem Gericht zufolge läuft die Frist am Freitag ab." },
+        { "cue": "Dir fehlt ein Beleg für deinen Anspruch. Sag das formell mit „mangels“.", "answer": "Mangels Beweisen kann ich meinen Anspruch nicht einklagen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollten Verträge so geschrieben sein, dass jeder sie ohne Anwalt versteht? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass Verträge so geschrieben sein sollten, dass jeder sie versteht. Als Beleg führe ich an, dass Max einen Vertrag unterschrieben hat, ohne Paragraph 7 zu verstehen, und sich der Folgen nicht bewusst war. Dagegen spricht allerdings, dass die Wörter im Vertrag genau sein müssen, damit man keine Klausel auf zwei Arten lesen kann. Ich komme daher zu dem Schluss, dass neben dem Vertrag eine einfache Fassung die beste Lösung wäre." }
+  ]
+}

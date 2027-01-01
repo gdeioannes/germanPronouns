@@ -1,0 +1,102 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Termin am Telefon", "instruction": "A patient calls the surgery. Number the lines from 1 to 7.",
+      "lines": ["Praxis Dr. Weber, guten Tag.", "Guten Tag, ich brauche einen Termin. Mein Rücken tut weh.", "Können Sie heute um zehn kommen?", "Ja, gern. Was muss ich mitbringen?", "Bringen Sie Ihre Gesundheitskarte mit.", "Gut, die habe ich. Danke!", "Bitte. Bis gleich!"] },
+    { "at": "rule1", "kind": "grid", "title": "Eins und viele", "instruction": "Write the plural of each body part, with die.",
+      "head": ["one", "two or more", "one", "two or more"],
+      "rows": [
+        ["der Fuß", "die Füße", "die Hand", { "a": "die Hände" }],
+        ["das Auge", { "a": "die Augen" }, "der Zahn", { "a": "die Zähne" }],
+        ["das Ohr", { "a": "die Ohren" }, "der Arm", { "a": "die Arme" }],
+        ["das Bein", { "a": "die Beine" }, "der Kopf", { "a": "die Köpfe" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["weh", "tut", "Kopf", "Mein", "."], "answer": "Mein Kopf tut weh." },
+        { "tiles": ["Knie", "noch", "Tut", "dein", "weh", "?"], "answer": "Tut dein Knie noch weh?" },
+        { "tiles": ["trinken", "Sie", "viel", "müssen", "Wasser", "."], "answer": "Sie müssen viel Wasser trinken." },
+        { "tiles": ["arbeiten", "Sie", "dürfen", "nicht", "."], "answer": "Sie dürfen nicht arbeiten." },
+        { "tiles": ["Bauch", "untersucht", "Die", "Ärztin", "den", "."], "answer": "Die Ärztin untersucht den Bauch." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jonas ist krank", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Rücken", "Fieber", "Termin", "Wartezimmer", "Tablette", "Apotheke"],
+      "text": "Ich heiße Jonas und ich bin krank. Mein {1} tut weh, und ich habe {2}. Ich brauche einen {3} bei Dr. Weber. Im {4} warte ich eine Stunde. Die Ärztin sagt: „Nehmen Sie dreimal täglich eine {5}.“ Danach gehe ich in die {6}.",
+      "answers": ["Rücken", "Fieber", "Termin", "Wartezimmer", "Tablette", "Apotheke"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Kopf", "die Hand", "das Bein", "der Termin"], "answer": "der Termin" },
+        { "words": ["das Bein", "das Auge", "das Ohr", "die Praxis"], "answer": "die Praxis" },
+        { "words": ["der Husten", "der Schnupfen", "das Fieber", "die Tablette"], "answer": "die Tablette" },
+        { "words": ["müssen", "dürfen", "können", "atmen"], "answer": "atmen" },
+        { "words": ["krank", "erkältet", "schwach", "gesund"], "answer": "gesund" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Max ist beim Arzt", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Max! Wo bist du? Du bist nicht im Büro." },
+        { "who": "Max", "de": "Ich bin beim Arzt. Mein Bauch tut weh." },
+        { "who": "Lena", "de": "Oh nein! Hast du Fieber?" },
+        { "who": "Max", "de": "Nein, aber ich bin müde. Ich muss im Bett bleiben." },
+        { "who": "Lena", "de": "Gute Besserung! Brauchst du Tabletten?" },
+        { "who": "Max", "de": "Nein, nur viel Wasser. Bis morgen!" }
+      ],
+      "items": [
+        { "de": "Max ist im Büro.", "answer": false },
+        { "de": "Sein Bauch tut weh.", "answer": true },
+        { "de": "Max muss im Bett bleiben.", "answer": true },
+        { "de": "Max braucht viele Tabletten.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in the column of its article.",
+      "words": ["Nase", "Kopf", "Ohr", "Hand", "Zahn", "Knie", "Tablette", "Bauch", "Auge", "Schulter", "Rücken", "Bein"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 1, 0, 2, 1, 0, 2, 1, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Kopf", "image": "kopf" }, { "de": "Nase", "image": "nase" }, { "de": "Mund", "image": "mund" },
+        { "de": "Zahn", "image": "zahn" }, { "de": "Hand", "image": "hand" }, { "de": "Bauch", "image": "bauch" },
+        { "de": "Arzt", "image": "arzt" }, { "de": "Praxis", "image": "praxis" }, { "de": "Rezept", "image": "rezept" },
+        { "de": "Fieber", "image": "fieber" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Terminkarte", "instruction": "Read the appointment card and fill in the boxes.",
+      "text": "Praxis Dr. Weber. Ihr Termin: Dienstag um vierzehn Uhr. Bringen Sie Ihre Gesundheitskarte mit. Gute Besserung!",
+      "fields": [
+        { "label": "Praxis", "answer": "Dr. Weber" },
+        { "label": "Tag", "answer": "Dienstag" },
+        { "label": "Um wie viel Uhr?", "answer": "14 Uhr (vierzehn Uhr)" },
+        { "label": "Mitbringen", "answer": "die Gesundheitskarte" }
+      ],
+      "own": "Dein Termin" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "My stomach hurts.", "answer": "Mein Bauch tut weh." },
+        { "prompt": "My hands hurt.", "answer": "Meine Hände tun weh." },
+        { "prompt": "Do you have a cough? (Sie)", "answer": "Haben Sie Husten?" },
+        { "prompt": "I do not need a tablet.", "answer": "Ich brauche keine Tablette." },
+        { "prompt": "You must not smoke. (Sie)", "answer": "Sie dürfen nicht rauchen." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with mein or meine, tut or tun, a helper verb, a little word or Sie. Write the line correctly.",
+      "items": [
+        { "prompt": "Meine Kopf tut weh.", "answer": "Mein Kopf tut weh." },
+        { "prompt": "Meine Füße tut weh.", "answer": "Meine Füße tun weh." },
+        { "prompt": "Sie müssen viel Wasser trinkt.", "answer": "Sie müssen viel Wasser trinken." },
+        { "prompt": "Ich habe Fieber um gestern.", "answer": "Ich habe Fieber seit gestern." },
+        { "prompt": "Nehmen du dreimal täglich eine Tablette.", "answer": "Nehmen Sie dreimal täglich eine Tablette." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that your back hurts.", "answer": "Mein Rücken tut weh." },
+        { "cue": "Say that your ears hurt.", "answer": "Meine Ohren tun weh." },
+        { "cue": "Ask on the phone whether they have time today.", "answer": "Haben Sie heute Zeit?" },
+        { "cue": "Ask a patient whether he has a temperature.", "answer": "Haben Sie Fieber?" },
+        { "cue": "Wish a sick friend well.", "answer": "Gute Besserung!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Du bist krank? Was tut weh? Was musst du heute tun?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Mein" },
+        { "before": "Ich habe" },
+        { "before": "Ich muss" }
+      ],
+      "model": "Mein Hals tut weh. Ich habe Schnupfen und Husten. Ich muss heute zur Ärztin gehen." }
+  ]
+}

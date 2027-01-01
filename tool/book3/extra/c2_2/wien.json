@@ -1,0 +1,118 @@
+{
+  "place": { "rule1": [0, 2, 4], "rule2": [1, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Rechnung, bitte", "instruction": "Eine Hamburgerin zahlt im Kaffeehaus. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Herr Ober, ich möchte zahlen.",
+        "Sehr wohl, gnädige Frau. Hat Ihnen die Marillenschnitte geschmeckt?",
+        "Sehr gut. Bei uns in Hamburg heißt das Aprikosenkuchen, aber „Marillenschnitte“ klingt viel besser.",
+        "Man hört gleich, woher Sie kommen, gnädige Frau.",
+        "Stört Sie das?",
+        "Keineswegs. Das ist Ansichtssache, keine Frage von richtig oder falsch.",
+        "Dann sind wir uns einig. Auf Wiederschauen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Drei Länder, ein Ding", "instruction": "Ergänze das Wort für das Land. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Deutschland", "Österreich", "Schweiz"],
+      "rows": [
+        ["die Tomaten", "die Paradeiser", "die Tomaten"],
+        ["die Kartoffeln", { "a": "die Erdäpfel" }, { "a": "die Kartoffeln" }],
+        ["die Sahne", { "a": "das Obers" }, { "a": "der Rahm" }],
+        ["das Abitur", { "a": "die Matura" }, { "a": "die Matura" }],
+        [{ "a": "die Fahrkarte" }, "die Fahrkarte", "das Billett"],
+        [{ "a": "das Fahrrad" }, "das Fahrrad", "das Velo"],
+        [{ "a": "die Aprikosen" }, "die Marillen", { "a": "die Aprikosen" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem man die Melange bestellt hatte, brachte der Ober zuerst das Glas Wasser. → Nach der Bestellung …", "answer": "Nach der Bestellung der Melange brachte der Ober zuerst das Glas Wasser." },
+        { "prompt": "Weil man in der Schweiz „parkieren“ sagt, wundern sich Deutsche über den Aushang. → Wegen des Schweizer …", "answer": "Wegen des Schweizer Wortes „parkieren“ wundern sich Deutsche über den Aushang." },
+        { "prompt": "Trotz des grantigen Obers bekam Maya ihre Schnitte sofort. → Obwohl der Ober …", "answer": "Obwohl der Ober grantig war, bekam Maya ihre Schnitte sofort." },
+        { "prompt": "Nach dem Lesen der Speisekarte wusste Maya, was Schlagobers ist. → Nachdem Maya …", "answer": "Nachdem Maya die Speisekarte gelesen hatte, wusste sie, was Schlagobers ist." },
+        { "prompt": "Bei der Bestellung einer Melange bringt der Ober automatisch ein Glas Wasser. → Wenn man …", "answer": "Wenn man eine Melange bestellt, bringt der Ober automatisch ein Glas Wasser." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Frau Huber und das Kaffeehaus", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["schwärmt", "raunzt", "wenn", "Heuer", "biedert", "obwohl", "ortsüblich", "mit"],
+      "text": "Frau Huber {1} noch immer von der Torte aus dem Kaffeehaus. Dort {2} man gern über das Wetter, und das gilt als Kunst. Herr Franz nuschelt, {3} ihm ein Gast nicht passt. {4} ist der Winter so mild, dass sogar einige Gäste draußen sitzen. Maya {5} sich nicht an. Sie bestellt auf Wienerisch, {6} sie zu Hause ganz anders spricht, und zahlt so, wie es {7} ist. Die Melange kommt {8} einem Glas Wasser, und niemand fragt, warum.",
+      "answers": ["schwärmt", "raunzt", "wenn", "Heuer", "biedert", "obwohl", "ortsüblich", "mit"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einer anderen Struktur. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wenn man in Wien nach Sahne fragt, erntet man einen Blick. → Wer in Wien …", "answer": "Wer in Wien nach Sahne fragt, erntet einen Blick." },
+        { "prompt": "Man kann die Sprachvarietäten nicht nach richtig und falsch ordnen. → Die Sprachvarietäten lassen sich …", "answer": "Die Sprachvarietäten lassen sich nicht nach richtig und falsch ordnen." },
+        { "prompt": "Frau Huber erklärt: „Bei uns heißt das Aprikose.“ → Frau Huber erklärt, bei ihnen …", "answer": "Frau Huber erklärt, bei ihnen heiße das Aprikose." },
+        { "prompt": "Man sagt, Herr Franz hat noch nie einen Deutschen gelobt. → Herr Franz soll …", "answer": "Herr Franz soll noch nie einen Deutschen gelobt haben." },
+        { "prompt": "Herr Franz wirkt grantig, aber er ist in Wahrheit freundlich. → Herr Franz wirkt zwar grantig, ist aber …", "answer": "Herr Franz wirkt zwar grantig, ist aber in Wahrheit freundlich." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Glas Wasser", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Und? Ist Herr Franz wirklich so grantig?" },
+        { "who": "Maya", "de": "Zu mir nicht. Er hat mich „gnädiges Fräulein“ genannt und mir ein Glas Wasser gebracht. Ungefragt." },
+        { "who": "Lena", "de": "Ungefragt? Dann mag er dich." },
+        { "who": "Maya", "de": "Nein, das Glas Wasser gehört zur Melange dazu. Hier ist das normal. Aber Frau Huber hat er keins gebracht." },
+        { "who": "Lena", "de": "Weil sie Sahne bestellt hat?" },
+        { "who": "Maya", "de": "Ich glaube eher, weil er ihr Deutsch gehört hat. Man hört gleich, woher sie kommt." }
+      ],
+      "items": [
+        { "de": "Herr Franz bringt Maya das Glas Wasser, weil er sie besonders mag.", "answer": false },
+        { "de": "Herr Franz bringt Frau Huber kein Glas Wasser.", "answer": true },
+        { "de": "Maya vermutet, dass Herr Franz Frau Huber wegen ihrer Sprache anders behandelt.", "answer": true },
+        { "de": "Maya hält die Sahne für den Grund, warum Frau Huber kein Glas Wasser bekam.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Verb und seiner einfachen Erklärung.",
+      "left": ["nuscheln", "raunzen", "sich anbiedern", "verballhornen", "schwadronieren"],
+      "right": ["ein Wort so falsch sagen, dass es komisch klingt", "freundlich tun, um beliebt zu werden", "so leise reden, dass man es kaum versteht", "lange reden und sich dabei sehr wichtig nehmen", "lange und mit Genuss klagen"],
+      "answers": [2, 4, 1, 0, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Melange", "cue": "Kaffee mit viel heißer Milch, den man in Wien bestellt." },
+        { "de": "Marille", "cue": "In Wien nennt man so die Aprikose." },
+        { "de": "Velo", "cue": "So nennt man in Zürich das Fahrrad." },
+        { "de": "Ober", "cue": "Im Wiener Kaffeehaus ruft man ihn, wenn man zahlen will." },
+        { "de": "Lehnwort", "cue": "Es kommt aus einer fremden Sprache und wird in der eigenen benutzt." },
+        { "de": "Wortschatz", "cue": "Alles, was jemand an Begriffen kennt und benutzt." },
+        { "de": "heuer", "cue": "So sagt man in Wien für dieses Jahr." },
+        { "de": "Torte", "cue": "Ein hoher, süßer Kuchen, den es oft zum Geburtstag gibt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser oder die Lage in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Komm doch nach dem Essen auf eine Melange zu uns! (Einladung einer Gastgeberin an einen Herrn, Sie) → Kommen Sie doch …", "answer": "Kommen Sie doch nach dem Essen auf eine Melange zu uns!" },
+        { "prompt": "Wir bitten, die Mäntel an der Garderobe abzugeben. (Schild im Lokal; der Ober sagt es einem Gast, Sie) → Bitte geben Sie Ihre Mäntel …", "answer": "Bitte geben Sie Ihre Mäntel an der Garderobe ab." },
+        { "prompt": "Schweizer Schild verwirrt deutsche Touristen (Schlagzeile, als ganzer Satz) → Ein Schweizer Schild hat …", "answer": "Ein Schweizer Schild hat deutsche Touristen verwirrt." },
+        { "prompt": "Ich hätte gern eine Melange und ein Glas Wasser dazu. (beim Ober, Sie; jetzt eine Nachricht an die Freundin am Tisch, du) → Bestell mir bitte …", "answer": "Bestell mir bitte eine Melange und ein Glas Wasser dazu." },
+        { "prompt": "Schlagobers gibt es auf Wunsch dazu. (Hinweis auf der Karte; der Ober sagt es dem Gast, Sie) → Wenn Sie möchten, bringe ich Ihnen …", "answer": "Wenn Sie möchten, bringe ich Ihnen Schlagobers dazu." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "In Wien sagt man: Wir", "options": ["sind", "haben"], "after": "vor dem Eingang gestanden.", "answer": "sind" },
+        { "before": "Mein Onkel in Bern sagt nie „parken“. Er lässt sein Auto nie in der Stadt", "options": ["parken", "parkieren"], "after": ".", "answer": "parkieren" },
+        { "before": "Ein Brief aus Zürich: Die Stadt ist nicht sehr", "options": ["groß", "gross"], "after": ".", "answer": "gross" },
+        { "before": "In Wien sagt man zum Abschied:", "options": ["Auf Wiederschauen", "Uf Widerluege"], "after": ".", "answer": "Auf Wiederschauen" },
+        { "before": "In der Schweiz stellt man alte Kisten im", "options": ["Estrich", "Sessel"], "after": "ab, ganz oben unter dem Dach.", "answer": "Estrich" },
+        { "before": "In Hamburg sagt man „Aprikose“, in Wien", "options": ["Marille", "Erdapfel"], "after": ".", "answer": "Marille" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Herr Franz bringt dem Gast ein Melange und ein Glas Wasser dazu.", "answer": "Herr Franz bringt dem Gast eine Melange und ein Glas Wasser dazu." },
+        { "prompt": "Wir sind den ganzen Nachmittag im Kaffeehaus gesitzt.", "answer": "Wir sind den ganzen Nachmittag im Kaffeehaus gesessen." },
+        { "prompt": "Frau Huber schwärmt seit Jahren über die Torte.", "answer": "Frau Huber schwärmt seit Jahren von der Torte." },
+        { "prompt": "Das Wort kennt man in Hamburg nicht, weil es dort sagt niemand.", "answer": "Das Wort kennt man in Hamburg nicht, weil es dort niemand sagt." },
+        { "prompt": "Sehr geehrte Frau Hofer, ich lade Sie herzlich ein. Bring bitte die Zeitung mit.", "answer": "Sehr geehrte Frau Hofer, ich lade Sie herzlich ein. Bringen Sie bitte die Zeitung mit." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du sitzt in Wien im Kaffeehaus. Bestell höflich einen Milchkaffee und dazu Wasser.", "answer": "Ich hätte gern eine Melange und ein Glas Wasser dazu, bitte." },
+        { "cue": "Ein Gast aus Hamburg beschwert sich über das Wort „Jänner“. Antworte höflich, ohne zu korrigieren.", "answer": "Das ist Ansichtssache, keine Frage von richtig oder falsch. Bei uns heißt das eben Jänner." },
+        { "cue": "Erkläre einer Freundin mit einem Beispiel, was ein Austriazismus ist.", "answer": "Ein Austriazismus ist ein Wort, das nur in Österreich üblich ist, zum Beispiel „Marille“ für Aprikose." },
+        { "cue": "Sag, woran man Frau Hubers Herkunft erkennt. Fang an: Man hört …", "answer": "Man hört gleich, dass Frau Huber aus Norddeutschland kommt." },
+        { "cue": "Lena fragt, was „heuer“ bedeutet. Antworte mit einem Beispiel.", "answer": "„Heuer“ heißt in Österreich „dieses Jahr“: Heuer ist der Winter mild." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte man in Deutschland österreichische und Schweizer Wörter in Zeitungen verwenden, ohne sie zu erklären? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass Zeitungen solche Wörter ruhig verwenden dürfen, weil Österreichisch und Schweizerisch zum Deutschen gehören. Als Beleg führe ich an, dass sich viele Wörter längst eingebürgert haben und es niemanden mehr stört. Dagegen spricht allerdings, dass Leserinnen und Leser ein Wort wie „parkieren“ beim ersten Mal nicht verstehen und den Text falsch lesen können. Ich komme daher zu dem Schluss, dass man ein fremdes Wort beim ersten Mal erklären sollte, danach aber selbstverständlich benutzen darf." }
+  ]
+}

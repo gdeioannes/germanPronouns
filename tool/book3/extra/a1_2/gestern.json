@@ -1,0 +1,102 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wie war dein Wochenende?", "instruction": "Two colleagues talk on Monday. Number the lines from 1 to 7.",
+      "lines": ["Hallo Tom! Wie war dein Wochenende?", "Sehr schön! Ich war mit Lena in Hamburg.", "Was hast du dort gemacht?", "Wir haben Fußball gespielt und Kuchen gegessen.", "Und das Wetter beim Fußball?", "Es war sonnig!", "Schön! Jetzt muss ich arbeiten. Tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "war und hatte", "instruction": "Write the missing forms.",
+      "head": ["who", "war", "hatte"],
+      "rows": [
+        ["ich", "war", { "a": "hatte" }],
+        ["du", { "a": "warst" }, "hattest"],
+        ["er · sie · es", { "a": "war" }, { "a": "hatte" }],
+        ["wir", "waren", { "a": "hatten" }],
+        ["ihr", { "a": "wart" }, "hattet"],
+        ["sie · Sie", { "a": "waren" }, { "a": "hatten" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["schön", "Gestern", "Wetter", "das", "war", "."], "answer": "Gestern war das Wetter schön." },
+        { "tiles": ["gefahren", "nach", "sind", "Wir", "Wien", "."], "answer": "Wir sind nach Wien gefahren." },
+        { "tiles": ["du", "Was", "gemacht", "am", "hast", "Sonntag", "?"], "answer": "Was hast du am Sonntag gemacht?" },
+        { "tiles": ["getrunken", "hat", "Lena", "Kaffee", "viel", "."], "answer": "Lena hat viel Kaffee getrunken." },
+        { "tiles": ["Wien", "geblieben", "Kim", "in", "ist", "."], "answer": "Kim ist in Wien geblieben." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jonas schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["gekauft", "war", "sind", "hatte", "gegessen", "habe"],
+      "text": "Hallo, ich bin Jonas. Gestern {1} ich mit Oma auf dem Flohmarkt. Oma {2} Hunger. Ich {3} eine alte Lampe {4}. Dann {5} wir mit dem Bus nach Hause gefahren. Zu Hause haben wir Kuchen {6}.",
+      "answers": ["war", "hatte", "habe", "gekauft", "sind", "gegessen"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["gestern", "früher", "damals", "morgen"], "answer": "morgen" },
+        { "words": ["gegessen", "gekauft", "gearbeitet", "essen"], "answer": "essen" },
+        { "words": ["die Schallplatte", "die Postkarte", "das Radio", "kaputt"], "answer": "kaputt" },
+        { "words": ["verkaufen", "sammeln", "handeln", "selten"], "answer": "selten" },
+        { "words": ["gefahren", "gegangen", "geblieben", "gespielt"], "answer": "gespielt" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Und gestern?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Wo warst du gestern?" },
+        { "who": "Lena", "de": "Ich war auf dem Flohmarkt. Ich habe eine alte Lampe gekauft." },
+        { "who": "Max", "de": "Schön! War das Wetter gut?" },
+        { "who": "Lena", "de": "Ja, es war sonnig. Und du? Was hast du gemacht?" },
+        { "who": "Max", "de": "Ich hatte Fieber und bin zu Hause geblieben." },
+        { "who": "Lena", "de": "Oh nein! Gute Besserung!" }
+      ],
+      "items": [
+        { "de": "Lena war gestern auf dem Flohmarkt.", "answer": true },
+        { "de": "Lena hat eine Kamera gekauft.", "answer": false },
+        { "de": "Max hatte Fieber.", "answer": true },
+        { "de": "Max ist nach Wien gefahren.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Auf dem Flohmarkt", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Lampe", "image": "lampe" }, { "de": "Spiegel", "image": "bk_spiegel" }, { "de": "Jacke", "image": "jacke" },
+        { "de": "Tasche", "image": "tasche" }, { "de": "Tasse", "image": "cpd_tasse" }, { "de": "Teller", "image": "cpd_teller" },
+        { "de": "Vase", "image": "cpd_vase" }, { "de": "Radio", "image": "radio" }, { "de": "Kamera", "image": "kamera" },
+        { "de": "Brille", "image": "brille" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Postkarte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Lieber Opa! Gestern war ich in Wien. Das Wetter war sonnig. Ich habe ein Foto gemacht und eine Postkarte gekauft. Liebe Grüße, Deine Lena",
+      "fields": [
+        { "label": "Für", "answer": "Opa" },
+        { "label": "Wo war Lena?", "answer": "in Wien" },
+        { "label": "Das Wetter", "answer": "sonnig" },
+        { "label": "Gekauft", "answer": "eine Postkarte" },
+        { "label": "Von", "answer": "Lena" }
+      ],
+      "own": "Deine Postkarte" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I had no time.", "answer": "Ich hatte keine Zeit." },
+        { "prompt": "The weather was lovely.", "answer": "Das Wetter war schön." },
+        { "prompt": "Where were you, Max?", "answer": "Wo warst du, Max?" },
+        { "prompt": "I bought a lamp.", "answer": "Ich habe eine Lampe gekauft." },
+        { "prompt": "Lena stayed at home.", "answer": "Lena ist zu Hause geblieben." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with war or hatte, haben or sein, a past form or its place. Write the line correctly.",
+      "items": [
+        { "prompt": "Gestern wart ich krank.", "answer": "Gestern war ich krank." },
+        { "prompt": "Wir haben nach Wien gefahren.", "answer": "Wir sind nach Wien gefahren." },
+        { "prompt": "Ich habe Pizza geessen.", "answer": "Ich habe Pizza gegessen." },
+        { "prompt": "Wir haben gespielt Fußball.", "answer": "Wir haben Fußball gespielt." },
+        { "prompt": "Ich habe das nicht geverstanden.", "answer": "Ich habe das nicht verstanden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you were at the flea market.", "answer": "Ich war auf dem Flohmarkt." },
+        { "cue": "Ask a friend where he was yesterday.", "answer": "Wo warst du gestern?" },
+        { "cue": "Say that you had no time.", "answer": "Ich hatte keine Zeit." },
+        { "cue": "Say that you bought a postcard.", "answer": "Ich habe eine Postkarte gekauft." },
+        { "cue": "Say that you went to Vienna.", "answer": "Ich bin nach Wien gefahren." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Was hast du am Sonntag gemacht? Wie war das Wetter?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am Sonntag war ich" },
+        { "before": "Das Wetter war" },
+        { "before": "Ich habe" }
+      ],
+      "model": "Am Sonntag war ich im Park. Das Wetter war sonnig. Ich habe ein Buch gelesen." }
+  ]
+}

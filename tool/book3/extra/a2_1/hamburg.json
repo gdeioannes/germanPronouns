@@ -1,0 +1,107 @@
+{
+  "place": { "rule1": [1, 2, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wie war's?", "instruction": "Tom tells Lena about his weekend. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Tom! Wie war dein Wochenende in Hamburg?",
+        "Super! Zuerst sind wir zum Hafen gegangen.",
+        "Und dann?",
+        "Dann haben wir eine Hafenrundfahrt gemacht, weil das Wetter so schön war.",
+        "Und danach?",
+        "Danach haben wir Fisch gegessen. Das war der Wahnsinn!",
+        "Klingt toll! Bis morgen im Büro!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Ja und nein", "instruction": "Write the word with the opposite meaning.",
+      "head": ["yes", "no", "yes", "no"],
+      "rows": [
+        ["jemand", "niemand", "etwas", { "a": "nichts" }],
+        ["jemanden", { "a": "niemanden" }, "alles", { "a": "nichts" }],
+        ["alle", { "a": "niemand" }, "etwas", { "a": "nichts" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter. A comma is a tile too.",
+      "items": [
+        { "tiles": ["wir", "Zuerst", "gegangen", "zum", "sind", "Hafen", "."], "answer": "Zuerst sind wir zum Hafen gegangen." },
+        { "tiles": ["Hotel", "Wir", "weil", "es", "im", "bleiben", "regnet", ",", "."], "answer": "Wir bleiben im Hotel, weil es regnet." },
+        { "tiles": ["früh", "ist", "Maya", "weil", "aufgestanden", "sie", "ist", "müde", ",", "."], "answer": "Maya ist müde, weil sie früh aufgestanden ist." },
+        { "tiles": ["Fisch", "wir", "Dann", "gegessen", "haben", "."], "answer": "Dann haben wir Fisch gegessen." },
+        { "tiles": ["das", "haben", "Konzert", "Alle", "gesehen", "."], "answer": "Alle haben das Konzert gesehen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Nora schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["niemand", "weil", "alles", "Zuerst", "deshalb", "man"],
+      "text": "Hallo Lena, hier ist Nora. Gestern war ich im Büro, {1} der Chef krank war. Es war ein langer Tag. {2} habe ich E-Mails gelesen, dann habe ich mit Jan gegessen. Im Büro war {3} außer uns da. Hier darf {4} nach acht Uhr nicht mehr bleiben. Ich hatte viel zu tun, {5} war ich abends müde. Aber am Ende war {6} fertig.",
+      "answers": ["weil", "Zuerst", "niemand", "man", "deshalb", "alles"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["zuerst", "dann", "danach", "weil"], "answer": "weil" },
+        { "words": ["das Schiff", "die Fähre", "der Bus", "das Konzert"], "answer": "das Konzert" },
+        { "words": ["die E-Mail", "die Nachricht", "das Handy", "die Brücke"], "answer": "die Brücke" },
+        { "words": ["der Chef", "die Chefin", "der Kollege", "der Hafen"], "answer": "der Hafen" },
+        { "words": ["schicken", "berichten", "fotografieren", "niemand"], "answer": "niemand" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "An alle!", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Nora", "de": "Maya, ich habe deine E-Mail gelesen. Alle haben sie gelesen!" },
+        { "who": "Maya", "de": "Oh nein! Auch der Chef?" },
+        { "who": "Nora", "de": "Ja, auch der Chef." },
+        { "who": "Maya", "de": "Hat jemand etwas gesagt?" },
+        { "who": "Nora", "de": "Nur Jan. Er fragt: Welches Konzert?" },
+        { "who": "Maya", "de": "Zum Glück! Dann erzähle ich alles morgen im Büro." }
+      ],
+      "items": [
+        { "de": "Der Chef hat die E-Mail auch gelesen.", "answer": true },
+        { "de": "Niemand hat etwas gesagt.", "answer": false },
+        { "de": "Jan fragt nach dem Konzert.", "answer": true },
+        { "de": "Maya bleibt morgen zu Hause.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Die Landungsbrücken", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Hafen", "image": "bk_hafen" }, { "de": "Schiff", "image": "schiff" }, { "de": "Kran", "image": "kran" },
+        { "de": "Fisch", "image": "fisch" }, { "de": "Markt", "image": "cpd_markt" }, { "de": "Museum", "image": "cpd_museum" },
+        { "de": "Computer", "image": "computer" }, { "de": "Handy", "image": "handy" }, { "de": "Bus", "image": "bus" },
+        { "de": "Hotel", "image": "cpd_hotel" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die E-Mail von Tom", "instruction": "Read the e-mail and fill in the boxes.",
+      "text": "Von: Tom. An: Lena. Betreff: Hamburg. Liebe Lena, ich bin am Freitag in Hamburg angekommen. Zuerst habe ich im Hotel geschlafen, weil ich müde war. Am Samstag bin ich ins Museum gegangen. Dann habe ich mit einer Freundin gegessen. Viele Grüße, Tom",
+      "fields": [
+        { "label": "Absender", "answer": "Tom" },
+        { "label": "Empfänger", "answer": "Lena" },
+        { "label": "Angekommen am", "answer": "Freitag" },
+        { "label": "Tom hat im Hotel geschlafen,", "answer": "weil er müde war" },
+        { "label": "Am Samstag war Tom im", "answer": "Museum" }
+      ],
+      "own": "Deine E-Mail an einen Freund" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Nobody is at home.", "answer": "Niemand ist zu Hause." },
+        { "prompt": "I didn't notice anything.", "answer": "Ich habe nichts gemerkt." },
+        { "prompt": "Did someone call?", "answer": "Hat jemand angerufen?" },
+        { "prompt": "I'm going home because I'm tired.", "answer": "Ich gehe nach Hause, weil ich müde bin." },
+        { "prompt": "Everything is all right.", "answer": "Alles ist in Ordnung." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with word order, or with man, niemand and etwas. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich bin müde, weil ich bin früh aufgestanden.", "answer": "Ich bin müde, weil ich früh aufgestanden bin." },
+        { "prompt": "Dann ich habe Fisch gegessen.", "answer": "Dann habe ich Fisch gegessen." },
+        { "prompt": "Hier darf mann nicht parken.", "answer": "Hier darf man nicht parken." },
+        { "prompt": "Hier hat niemand nichts gesehen.", "answer": "Hier hat niemand etwas gesehen." },
+        { "prompt": "Gibt es etwas Neu?", "answer": "Gibt es etwas Neues?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you went to the concert first and then ate fish.", "answer": "Zuerst bin ich ins Konzert gegangen, dann habe ich Fisch gegessen." },
+        { "cue": "Ask a friend to tell you about the weekend.", "answer": "Erzähl mal! Wie war dein Wochenende?" },
+        { "cue": "Say that nobody noticed anything.", "answer": "Niemand hat etwas gemerkt." },
+        { "cue": "Ask a friend to write to you soon.", "answer": "Schreib mir bald!" },
+        { "cue": "Say that here you are not allowed to park.", "answer": "Hier darf man nicht parken." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wie war dein Wochenende? Was hast du zuerst gemacht?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Zuerst" },
+        { "before": "Dann" },
+        { "before": "Es war schön, weil" }
+      ],
+      "model": "Zuerst habe ich lange geschlafen. Dann habe ich gekocht. Es war schön, weil niemand angerufen hat." }
+  ]
+}

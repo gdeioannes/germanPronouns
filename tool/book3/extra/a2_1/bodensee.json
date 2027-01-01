@@ -1,0 +1,98 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Fähre", "instruction": "A cyclist talks to the ferry office. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Wann fährt die Fähre nach Meersburg?", "Um halb zehn, vom Hafen dort.", "Ich fahre mit dem Rad. Ist das kein Problem?", "Kein Problem. Wie lange fahren Sie schon?", "Seit einer Stunde. Ich komme aus der Schweiz.", "Dann gute Reise!", "Danke, tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "Kleine Wörter, dem, der, den", "instruction": "Write the missing word group. The little word on the left stays the same.",
+      "head": ["", "der", "die", "das", "plural"],
+      "rows": [
+        ["mit", "mit dem Helm", { "a": "mit der Pumpe" }, { "a": "mit dem Boot" }, "mit den Fahrrädern"],
+        ["aus", "aus dem See", "aus der Tasche", { "a": "aus dem Haus" }, { "a": "aus den Bäumen" }],
+        ["seit", "seit dem Morgen", { "a": "seit der Pause" }, "seit dem Jahr", { "a": "seit den Ferien" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["nach", "Fähre", "Die", "fährt", "Meersburg", "von", "Konstanz", "."], "answer": "Die Fähre fährt von Konstanz nach Meersburg." },
+        { "tiles": ["zur", "Kommst", "Fähre", "du", "?"], "answer": "Kommst du zur Fähre?" },
+        { "tiles": ["zum", "Schwan", "Der", "kommt", "Steg", "vom", "Ufer", "."], "answer": "Der Schwan kommt vom Ufer zum Steg." },
+        { "tiles": ["Oma", "ist", "Das", "meiner", "von", "Geschenk", "."], "answer": "Das Geschenk ist von meiner Oma." },
+        { "tiles": ["ich", "Hafen", "Seit", "am", "Stunde", "warte", "einer", "."], "answer": "Seit einer Stunde warte ich am Hafen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Mayas Tag am See", "instruction": "Write each word from the box in its gap.",
+      "bank": ["seit", "mit", "zum", "zur", "beim", "aus"],
+      "text": "Ich bin {1} einer Woche am Bodensee. Heute fahren wir {2} dem Rad am See entlang. Bis {3} Hafen sind es nur zwei Kilometer. Dort gehe ich {4} Fähre. Ich bin gerade {5} Bäcker und kaufe Brötchen. Lena kommt {6} der Schweiz.",
+      "answers": ["seit", "mit", "zum", "zur", "beim", "aus"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["mit", "bei", "seit", "für"], "answer": "für" },
+        { "words": ["die Fähre", "das Schiff", "das Boot", "der Berg"], "answer": "der Berg" },
+        { "words": ["beim", "zum", "zur", "vom"], "answer": "zur" },
+        { "words": ["der Reifen", "der Sattel", "der Helm", "der Schwan"], "answer": "der Schwan" },
+        { "words": ["radeln", "schieben", "flicken", "steil"], "answer": "steil" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Bis gleich am Hafen", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Wo bist du? Ich warte seit einer Stunde am Hafen!" },
+        { "who": "Maya", "de": "Ich bin beim Bäcker. Ich kaufe Brötchen für die Fahrt." },
+        { "who": "Lena", "de": "Gut. Die Fähre fährt um elf. Hast du den Pass dabei?" },
+        { "who": "Maya", "de": "Ja, er ist in der Tasche. Ich komme gleich mit dem Rad zum Hafen." },
+        { "who": "Lena", "de": "Fahr nicht so schnell! Der Weg ist steil." },
+        { "who": "Maya", "de": "Kein Problem. Bis gleich!" }
+      ],
+      "items": [
+        { "de": "Maya kauft Brötchen beim Bäcker.", "answer": true },
+        { "de": "Lena wartet seit zehn Minuten am Hafen.", "answer": false },
+        { "de": "Der Pass ist in Mayas Tasche.", "answer": true },
+        { "de": "Maya kommt mit dem Bus zum Hafen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Die Fähre von Konstanz", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schiff", "image": "schiff" }, { "de": "Hafen", "image": "bk_hafen" }, { "de": "Schwan", "image": "schwan" },
+        { "de": "Steg", "image": "steg" }, { "de": "Helm", "image": "cpd_helm" }, { "de": "Reifen", "image": "reifen" },
+        { "de": "Sattel", "image": "sattel" }, { "de": "Pumpe", "image": "pumpe" }, { "de": "Berg", "image": "cpd_berg" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Die Fähre", "instruction": "Read the notice and fill in the card.",
+      "text": "Die Fähre fährt von Konstanz nach Meersburg. Sie fährt um neun, um halb zehn und um zehn Uhr. Mit dem Rad kostet es fünf Euro. Der Pass muss dabei sein.",
+      "fields": [
+        { "label": "Von?", "answer": "Konstanz" },
+        { "label": "Nach?", "answer": "Meersburg" },
+        { "label": "Die erste Fahrt um?", "answer": "9 Uhr (neun)" },
+        { "label": "Mit dem Rad kostet es?", "answer": "5 Euro (fünf)" },
+        { "label": "Was muss dabei sein?", "answer": "der Pass" }
+      ],
+      "own": "Deine Fahrt" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I go to the harbour.", "answer": "Ich gehe zum Hafen." },
+        { "prompt": "I live at my grandma's.", "answer": "Ich wohne bei meiner Oma." },
+        { "prompt": "We have been waiting for an hour.", "answer": "Wir warten seit einer Stunde." },
+        { "prompt": "I come from the harbour.", "answer": "Ich komme vom Hafen." },
+        { "prompt": "Do you come from Austria? (to a friend)", "answer": "Kommst du aus Österreich?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word or an article. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich wohne bei meine Oma.", "answer": "Ich wohne bei meiner Oma." },
+        { "prompt": "Wir fahren mit der Rad zum Hafen.", "answer": "Wir fahren mit dem Rad zum Hafen." },
+        { "prompt": "Ich warte seit eine Stunde.", "answer": "Ich warte seit einer Stunde." },
+        { "prompt": "Lena kommt von der Schweiz.", "answer": "Lena kommt aus der Schweiz." },
+        { "prompt": "Nach die Arbeit fahre ich mit dem Bus.", "answer": "Nach der Arbeit fahre ich mit dem Bus." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you cycle to the harbour.", "answer": "Ich fahre mit dem Rad zum Hafen." },
+        { "cue": "Ask how much further it is.", "answer": "Wie weit ist es noch?" },
+        { "cue": "Say that you can’t go on.", "answer": "Ich kann nicht mehr!" },
+        { "cue": "Say that you have a flat tyre.", "answer": "Ich habe einen Platten." },
+        { "cue": "Say that you have been waiting for an hour.", "answer": "Ich warte seit einer Stunde." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wie kommst du zur Arbeit? Seit wann wohnst du dort?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich fahre mit" },
+        { "before": "Ich wohne seit" },
+        { "before": "Am Wochenende fahre ich zum / zur" }
+      ],
+      "model": "Ich fahre mit dem Bus zur Arbeit. Ich wohne seit drei Jahren in Berlin. Am Wochenende fahre ich zum See." }
+  ]
+}

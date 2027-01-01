@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Standuhr des Onkels", "instruction": "Eine Kundin bringt Dr. Weber ein Erbstück. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Dr. Weber. Ich möchte eine Standuhr schätzen lassen, ein Erbstück meines Onkels.",
+        "Gern. Was wissen Sie über die Herkunft, und wer war der Vorbesitzer?",
+        "Sie soll einem Herzog gehört haben. Mein Onkel, ein Liebhaber alter Uhren, hat sie vor Jahren aufgespürt.",
+        "Das dürfte echt sein, aber ich lege mich nicht fest. Die Patina sieht unverfälscht aus.",
+        "Und der Preis? Mein Onkel will damals viertausend Mark bezahlt haben.",
+        "Dann muss er ein Kenner gewesen sein. Das Gutachten bekommen Sie in zwei Wochen.",
+        "Vielen Dank, Frau Dr. Weber. Auf Wiedersehen."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Grade der Sicherheit", "instruction": "Schreib die beiden Formen mit demselben Modalverb. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Modalverb", "Bedeutung", "jetzt", "früher"],
+      "rows": [
+        ["muss", "der Sprecher ist sicher", "muss reich sein", "muss reich gewesen sein"],
+        ["soll", "man sagt", { "a": "soll reich sein" }, { "a": "soll reich gewesen sein" }],
+        ["will", "er behauptet es selbst", { "a": "will reich sein" }, { "a": "will reich gewesen sein" }],
+        ["dürfte", "wahrscheinlich", { "a": "dürfte reich sein" }, { "a": "dürfte reich gewesen sein" }],
+        ["kann nicht", "ausgeschlossen", { "a": "kann nicht reich sein" }, { "a": "kann nicht reich gewesen sein" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Zusatz zum Nomen, mal aus dem Zusatz ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Herr Lorenz, der ein Händler in der Altstadt ist, taxierte die Tasse. → Herr Lorenz, ein …", "answer": "Herr Lorenz, ein Händler in der Altstadt, taxierte die Tasse." },
+        { "prompt": "Max bat Herrn Lorenz, der ein Kenner alter Uhren ist, um ein Urteil. → Max bat Herrn Lorenz, einen …", "answer": "Max bat Herrn Lorenz, einen Kenner alter Uhren, um ein Urteil." },
+        { "prompt": "Wir sprachen mit Herrn Lorenz. Er ist ein Händler aus der Altstadt. → Wir sprachen mit Herrn Lorenz, …", "answer": "Wir sprachen mit Herrn Lorenz, einem Händler aus der Altstadt." },
+        { "prompt": "Frau Huber besitzt eine Tasse, ein Geschenk ihres Mannes. → Frau Huber besitzt eine Tasse, die ein …", "answer": "Frau Huber besitzt eine Tasse, die ein Geschenk ihres Mannes ist." },
+        { "prompt": "Die Auktion findet am Freitag statt. Das ist der 7. Juni. → Die Auktion findet am Freitag, …", "answer": "Die Auktion findet am Freitag, dem 7. Juni, statt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Der Fall der Kommode", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["will", "soll", "muss", "dürfte", "kann", "hätte", "zumal", "trotz"],
+      "text": "Die Kommode gilt als Rarität. Es heißt, sie {1} einem Herzog gehört haben. Herr Lorenz beteuert, er {2} von ihrer Herkunft nichts gewusst haben. Das Holz {3} vermutlich hundert Jahre alt sein. Der Vorbesitzer {4} sicher ein Kenner gewesen sein, denn er hat jedes Stück beschriftet. Das Schloss {5} unmöglich aus derselben Zeit stammen, denn es glänzt wie am ersten Tag. Ein Händler {6} das bemerken müssen, {7} er die Kommode selbst taxiert hat. Es fand sich {8} des hohen Preises schnell ein Käufer.",
+      "answers": ["soll", "will", "dürfte", "muss", "kann", "hätte", "zumal", "trotz"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib die Aussage mit einem Modalverb, das den Grad der Sicherheit zeigt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich halte es für wahrscheinlich, dass die Vase aus Wien stammt. → Die Vase dürfte …", "answer": "Die Vase dürfte aus Wien stammen." },
+        { "prompt": "Es ist ausgeschlossen, dass der Spiegel von 1700 ist. → Der Spiegel kann nicht …", "answer": "Der Spiegel kann nicht von 1700 sein." },
+        { "prompt": "Ich bin sicher, dass er die Fälschung erkannt hat. → Er muss …", "answer": "Er muss die Fälschung erkannt haben." },
+        { "prompt": "Es wäre seine Pflicht gewesen, den Stempel zu prüfen. → Er hätte …", "answer": "Er hätte den Stempel prüfen müssen." },
+        { "prompt": "Die Verkäuferin behauptet, sie habe das Siegel nie gesehen. → Die Verkäuferin will …", "answer": "Die Verkäuferin will das Siegel nie gesehen haben." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Lampe im Trödelladen", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Ich stehe im Trödelladen. Der Händler sagt, die Lampe stamme aus dem Nachlass eines Herzogs." },
+        { "who": "Lena", "de": "Und glaubst du ihm?" },
+        { "who": "Maya", "de": "Er will sie selbst aufgespürt haben. Der Preis: 900 Euro, und er feilscht nicht." },
+        { "who": "Lena", "de": "Wer nie feilscht, ist entweder ein Kenner oder ein Betrüger." },
+        { "who": "Maya", "de": "Am Fuß fehlt die Patina, und der Rahmen glänzt fast wie neu." },
+        { "who": "Lena", "de": "Dann kann sie nicht hundert Jahre alt sein. Lass sie stehen." }
+      ],
+      "items": [
+        { "de": "Maya hat selbst überprüft, woher die Lampe stammt.", "answer": false },
+        { "de": "Der Händler behauptet, er habe die Lampe selbst gefunden.", "answer": true },
+        { "de": "Der Händler ist bereit, den Preis zu senken.", "answer": false },
+        { "de": "Lena rät Maya vom Kauf ab.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Ich lege mich nicht fest.", "Das Urteil kann sich sehen lassen.", "Das hat seinen Preis.", "ein Stück taxieren", "etwas verbürgen"],
+      "right": ["ungefähr sagen, was es kostet", "die Sicherheit geben, dass es stimmt", "Es ist gut genug, um gezeigt zu werden.", "Ich will mich nicht verbindlich äußern.", "Es kostet etwas, oder es hat einen Nachteil."],
+      "answers": [3, 2, 4, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Gutachten", "cue": "Ein Fachmann schreibt darin auf, was ein Stück wert ist und ob es echt ist." },
+        { "de": "Herkunft", "cue": "Die Geschichte eines Stücks von seinem ersten Besitzer bis heute." },
+        { "de": "Patina", "cue": "Die dünne Schicht, die sich in vielen Jahren auf Kupfer oder Holz bildet und die Kenner schätzen." },
+        { "de": "Kenner", "cue": "Er weiß bei alten Stücken auf einen Blick, was echt ist und was nicht." },
+        { "de": "feilschen", "cue": "Man streitet lange, damit ein Stück weniger kostet." },
+        { "de": "Liebhaber", "cue": "Er sammelt aus Leidenschaft und zahlt dafür fast jeden Preis." },
+        { "de": "Konvolut", "cue": "Eine Menge alter Briefe oder Papiere, die man zusammen findet." },
+        { "de": "Lupe", "cue": "Mit diesem Glas sieht man kleine Dinge groß." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ein Satz, der eine halbe Seite füllt, ist nicht zu empfehlen. (Rat an einen Freund, locker, du) → Schreib bitte keine Sätze, die …", "answer": "Schreib bitte keine Sätze, die eine halbe Seite füllen." },
+        { "prompt": "Du hättest mir sagen müssen, dass die Tasse beschädigt ist. (Brief eines Händlers an einen Kunden, Sie, sehr höflich) → Sie hätten mir mitteilen müssen, dass die Tasse …", "answer": "Sie hätten mir mitteilen müssen, dass die Tasse beschädigt ist." },
+        { "prompt": "Der Händler will von der Fälschung nichts gewusst haben. (Bericht in einer Zeitung, Abstand zur Aussage, ohne Modalverb) → Der Händler behauptet, er …", "answer": "Der Händler behauptet, er habe von der Fälschung nichts gewusst." },
+        { "prompt": "Wir bitten Sie, das Gutachten bis Freitag, dem 7. Juni, zu unterschreiben. (Nachricht an eine Kollegin, du) → Unterschreib das Gutachten bitte bis …", "answer": "Unterschreib das Gutachten bitte bis Freitag, dem 7. Juni." },
+        { "prompt": "Ich habe mit Herrn Lorenz gesprochen, der ein Händler in der Altstadt ist. (Schreiben an ein Auktionshaus, sachlich, mit Zusatz statt Nebensatz) → Ich habe mit Herrn Lorenz, …", "answer": "Ich habe mit Herrn Lorenz, einem Händler in der Altstadt, gesprochen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Besitzer selbst", "options": ["soll", "will"], "after": "das Bild nie verkauft haben, jedenfalls erzählt er das jedem.", "answer": "will" },
+        { "before": "Die Vase", "options": ["soll", "will"], "after": "aus dem Nachlass stammen, so steht es im Katalog.", "answer": "soll" },
+        { "before": "Wir sprachen mit Herrn Lorenz, ", "options": ["einem", "einen"], "after": "Händler aus der Altstadt.", "answer": "einem" },
+        { "before": "Er", "options": ["muss", "soll"], "after": "sehr verliebt gewesen sein, sonst hätte er nie so viel bezahlt.", "answer": "muss" },
+        { "before": "Die Schrift ist viel zu modern: Das", "options": ["kann nicht", "darf nicht"], "after": "von 1780 sein.", "answer": "kann nicht" },
+        { "before": "Das Gemälde,", "options": ["ein Erbstück", "eines Erbstücks"], "after": "meiner Tante, hängt im Flur.", "answer": "ein Erbstück" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Aussage. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das Haus meines Onkels, ein Arzt, steht zum Verkauf.", "answer": "Das Haus meines Onkels, eines Arztes, steht zum Verkauf." },
+        { "prompt": "Der Vorbesitzer will ein Kenner gewesen sein, das sagt jeder im Dorf.", "answer": "Der Vorbesitzer soll ein Kenner gewesen sein, das sagt jeder im Dorf." },
+        { "prompt": "Ein Urteil, das sich sehen kann, hat Frau Dr. Weber nicht geschrieben.", "answer": "Ein Urteil, das sich sehen lässt, hat Frau Dr. Weber nicht geschrieben." },
+        { "prompt": "Der Händler hätte den Stempel prüfen gemusst.", "answer": "Der Händler hätte den Stempel prüfen müssen." },
+        { "prompt": "Max sprach mit Herrn Lorenz, einen Händler in der Altstadt.", "answer": "Max sprach mit Herrn Lorenz, einem Händler in der Altstadt." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du schätzt einen Spiegel und bist nicht sicher. Sag, dass er wahrscheinlich aus dem 19. Jahrhundert stammt, ohne dich festzulegen. Fang an: Der Spiegel …", "answer": "Der Spiegel dürfte aus dem 19. Jahrhundert stammen, aber ich lege mich nicht fest." },
+        { "cue": "Ein Händler sagt: „Ich habe von nichts gewusst.“ Gib das mit Abstand weiter. Fang an: Der Händler …", "answer": "Der Händler will von nichts gewusst haben." },
+        { "cue": "Stell einer Freundin Herrn Lorenz vor und nenne seinen Beruf als Zusatz. Fang an: Das ist Herr Lorenz, …", "answer": "Das ist Herr Lorenz, ein Händler aus der Altstadt." },
+        { "cue": "Eine Uhr soll von 1780 sein, aber die Schrift ist modern. Sag, dass das ausgeschlossen ist. Fang an: Die Uhr …", "answer": "Die Uhr kann unmöglich von 1780 sein, denn die Schrift ist viel zu modern." },
+        { "cue": "Ein Käufer hat ein Stück nicht geprüft. Mach ihm höflich einen Vorwurf. Fang an: Sie …", "answer": "Sie hätten das Stück vor dem Kauf prüfen müssen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Darf ein Händler ein Stück verkaufen, dessen Herkunft er nicht belegen kann? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Händler ein Stück nur verkaufen sollte, wenn er dessen Herkunft belegen kann. Als Beleg führe ich an, dass Käufer bei alten Stücken oft nur auf sein Wort bauen können, weil ein Laie eine Fälschung nicht erkennt. Dagegen spricht allerdings, dass bei vielen Erbstücken alle Papiere fehlen und ihr Wert trotzdem echt sein kann. Ich komme daher zu dem Schluss, dass ein Händler, wenn die Herkunft zweifelhaft ist, offen sagen muss, was er nicht weiß, und den Preis danach festlegen sollte." }
+  ]
+}

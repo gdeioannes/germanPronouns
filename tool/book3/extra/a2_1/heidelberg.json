@@ -1,0 +1,100 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wie komme ich zum Museum?", "instruction": "A tourist asks a woman the way. Number the lines from 1 to 7.",
+      "lines": ["Entschuldigung! Wie komme ich zum Museum?", "Gehen Sie hier geradeaus bis zur Ampel.", "Und dann?", "Dann links in die Straße. Das Museum ist gleich um die Ecke.", "Ist das weit von hier?", "Nein, zu Fuß nur fünf Minuten.", "Danke, sehr nett!"] },
+    { "at": "rule1", "kind": "grid", "title": "Woher, wo, wohin?", "instruction": "Write the missing forms. Read each row from left to right.",
+      "head": ["woher?", "wo?", "wohin?"],
+      "rows": [
+        ["aus dem Museum", "im Museum", { "a": "ins Museum" }],
+        ["aus der Kirche", { "a": "in der Kirche" }, "in die Kirche"],
+        ["aus dem Park", { "a": "im Park" }, { "a": "in den Park" }],
+        ["vom Lehrer", "beim Lehrer", { "a": "zum Lehrer" }],
+        ["aus Paris", "in Paris", { "a": "nach Paris" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["komme", "zum", "Wie", "Schloss", "ich", "?"], "answer": "Wie komme ich zum Schloss?" },
+        { "tiles": ["nach", "Wir", "Heidelberg", "fahren", "."], "answer": "Wir fahren nach Heidelberg." },
+        { "tiles": ["Touristen", "aus", "Die", "kommen", "der", "Altstadt", "."], "answer": "Die Touristen kommen aus der Altstadt." },
+        { "tiles": ["nach", "wir", "Gehen", "Hause", "?"], "answer": "Gehen wir nach Hause?" },
+        { "tiles": ["der", "ist", "Hotel", "Das", "in", "mitten", "Altstadt", "."], "answer": "Das Hotel ist mitten in der Altstadt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["aus", "ins", "beim", "vom", "nach", "zu"],
+      "text": "Hallo Lena! Ich bin seit gestern in Heidelberg. Gerade komme ich {1} dem Museum. Am Abend gehen wir {2} Kino. Max ist heute {3} Arzt. Er kommt gleich {4} Arzt zurück. Morgen fahren wir {5} Berlin, und am Sonntag bin ich wieder {6} Hause.",
+      "answers": ["aus", "ins", "beim", "vom", "nach", "zu"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["im Kino", "beim Arzt", "in der Schule", "ins Hotel"], "answer": "ins Hotel" },
+        { "words": ["links", "rechts", "geradeaus", "weit"], "answer": "weit" },
+        { "words": ["das Schloss", "das Rathaus", "das Hotel", "der Fluss"], "answer": "der Fluss" },
+        { "words": ["abbiegen", "folgen", "umkehren", "Ecke"], "answer": "Ecke" },
+        { "words": ["der Tourist", "die Brücke", "der Turm", "das Tor"], "answer": "der Tourist" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wo bist du genau?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Anna",
+      "lines": [
+        { "who": "Tom", "de": "Hallo Anna! Ich bin schon in Heidelberg." },
+        { "who": "Anna", "de": "Toll! Ich bin noch zu Hause. Wo bist du genau?" },
+        { "who": "Tom", "de": "Im Café am Marktplatz. Die Kirche ist daneben." },
+        { "who": "Anna", "de": "Ich gehe jetzt zum Bahnhof. Wie komme ich dann zum Café?" },
+        { "who": "Tom", "de": "Geh vom Bahnhof geradeaus bis zur Brücke. Dann rechts." },
+        { "who": "Anna", "de": "Danke, sehr nett! Bis gleich!" }
+      ],
+      "items": [
+        { "de": "Tom ist im Café am Marktplatz.", "answer": true },
+        { "de": "Anna ist schon in Heidelberg.", "answer": false },
+        { "de": "Anna geht jetzt zum Bahnhof.", "answer": true },
+        { "de": "Vom Bahnhof geht Anna zuerst nach links.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Heidelberg", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schloss", "image": "cpd_schloss" }, { "de": "Brücke", "image": "cpd_bruecke" }, { "de": "Fluss", "image": "fluss" },
+        { "de": "Turm", "image": "turm" }, { "de": "Platz", "image": "bk_platz" }, { "de": "Straße", "image": "strasse" },
+        { "de": "Ampel", "image": "cpd_ampel" }, { "de": "Treppe", "image": "treppe" }, { "de": "Museum", "image": "cpd_museum" },
+        { "de": "Kirche", "image": "kirche" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Hotelzettel", "instruction": "Read the notice and fill in the boxes.", "frame": "ad",
+      "text": "Hotel Zur Brücke. Vom Bahnhof: Bus 5 bis zur Haltestelle Altstadt, dann geradeaus. Das Hotel ist gleich um die Ecke. Der Eingang ist in der kleinen Gasse. Zu Fuß sind es zehn Minuten. Frühstück von sieben bis zehn Uhr.",
+      "fields": [
+        { "label": "Welcher Bus?", "answer": "Bus 5" },
+        { "label": "Haltestelle", "answer": "Altstadt" },
+        { "label": "Wo ist der Eingang?", "answer": "in der Gasse" },
+        { "label": "Zu Fuß", "answer": "zehn Minuten" },
+        { "label": "Frühstück", "answer": "7 bis 10 Uhr" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "How do I get to the museum?", "answer": "Wie komme ich zum Museum?" },
+        { "prompt": "I am going home.", "answer": "Ich gehe nach Hause." },
+        { "prompt": "We are at home.", "answer": "Wir sind zu Hause." },
+        { "prompt": "Is that far from here?", "answer": "Ist das weit von hier?" },
+        { "prompt": "The tourist comes from the doctor.", "answer": "Der Tourist kommt vom Arzt." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word for from, at or to, or with its article. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich gehe zu Hause.", "answer": "Ich gehe nach Hause." },
+        { "prompt": "Sie wohnt nach Wien.", "answer": "Sie wohnt in Wien." },
+        { "prompt": "Er kommt aus dem Arzt.", "answer": "Er kommt vom Arzt." },
+        { "prompt": "Morgen gehe ich beim Arzt.", "answer": "Morgen gehe ich zum Arzt." },
+        { "prompt": "Wie komme ich zur Bahnhof?", "answer": "Wie komme ich zum Bahnhof?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask the way to the university.", "answer": "Wie komme ich zur Universität?" },
+        { "cue": "Say that you are not from here.", "answer": "Ich bin nicht von hier." },
+        { "cue": "Say that you are going home.", "answer": "Ich gehe nach Hause." },
+        { "cue": "Say that the hotel is just round the corner.", "answer": "Das Hotel ist gleich um die Ecke." },
+        { "cue": "Say that you are going to the cinema.", "answer": "Ich gehe ins Kino." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wo wohnst du, und wie komme ich zu dir?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich wohne in" },
+        { "before": "Vom Bahnhof gehst du" },
+        { "before": "Dann gehst du" }
+      ],
+      "model": "Ich wohne in der Altstadt. Vom Bahnhof gehst du geradeaus bis zur Brücke. Dann gehst du links, und mein Haus ist gleich um die Ecke." }
+  ]
+}

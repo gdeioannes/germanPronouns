@@ -203,14 +203,14 @@ export const UK: Record<string, string> = {
 		"Спробувати",
 	"New · the book · free PDF":
 		"Нове · книжка · безкоштовний PDF",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
-		"Дванадцять розділів, кожен є справжнім місцем у Німеччині: спершу слова, фото, історія, два правила, справжній документ і практика. Код на кожній сторінці відкриває цей розділ у застосунку: перевір відповіді, вчи слова з карток, слухай тексти. 174 сторінки.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 171 pages.":
+		"Дванадцять розділів, кожен є справжнім місцем у Німеччині: спершу слова, фото, історія, два правила, справжній документ і практика. Код на кожній сторінці відкриває цей розділ у застосунку: перевір відповіді, вчи слова з карток, слухай тексти. 171 сторінка.",
 	"Download the PDF · {mb} MB":
 		"Завантажити PDF · {mb} МБ",
 	"Look inside first":
 		"Спершу зазирнути всередину",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
-		"У кожній дванадцять нових місць, дванадцять історій і справжні німецькі документи. Усі безкоштовні, по 174 сторінки.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, about 170 pages each.":
+		"У кожній дванадцять нових місць, дванадцять історій і справжні німецькі документи. Усі безкоштовні, приблизно по 170 сторінок.",
 	"Look inside":
 		"Зазирнути всередину",
 	"FAQ":
@@ -2741,7 +2741,7 @@ export const UK: Record<string, string> = {
 	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B2 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"Історія Language Quiz: безкоштовний доступний курс німецької A1–C2 від людини, яка вчить мову в Німеччині, для тих, кому важко з лінійними курсами. Без облікового запису, без реклами.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
-		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, по 174 сторінки. Читай онлайн або завантаж безкоштовний PDF.",
+		"Дванадцять книжок німецької, по одній на рівень від A1.1 до C2.2: справжні місця, історії, справжні документи і практика, приблизно по 170 сторінок. Читай онлайн або завантаж безкоштовний PDF.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Зв’яжися з автором Language Quiz: відгуки, виправлення, запитання. Одна коротка перевірка на людяність, і ось адреса електронної пошти.",
 	"German A1–C2: {n} free exercises with audio | Language Quiz":
@@ -3861,4 +3861,20 @@ export const UK: Record<string, string> = {
 	"Print this chapter": "Надрукувати цей розділ",
 	"Try the first exercise · 2 min": "Спробувати першу вправу · 2 хв",
 	"Or try the first exercise (2 minutes)": "Або спробувати першу вправу (2 хвилини)",
+	"New edition · January 2027 · free PDF": "Нове видання · січень 2027 · безкоштовний PDF",
+	"Made to be easier and cheaper to print: white pages with little colour use less ink.": "Зроблені так, щоб друкувати було простіше й дешевше: білі сторінки з невеликою кількістю кольору витрачають менше чорнила.",
+	"Start with the first one:": "Почни з першої:",
+	"Already working with the book before this one?": "Уже працюєш із попередньою книжкою?",
+	"It stays here, unchanged. Its page numbers and exercises match your printout, and its codes keep working.": "Вона залишається тут без змін. Номери сторінок і вправи збігаються з твоєю роздруківкою, а коди працюють і далі.",
+	"Previous edition (PDF)": "Попереднє видання (PDF)",
+	"Which edition do you have? It is printed at the bottom of every page, for example “Ed. {n}”, and on page 2.": "Яке в тебе видання? Воно надруковане внизу кожної сторінки, наприклад «Ed. {n}», і на сторінці 2.",
+	"downloaded here": "завантажено тут",
+	"New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.": "Нове видання, січень 2027: кожна книжка має новий дизайн і нові вправи. Працюєш зі старішою роздруківкою? Усі попередні видання можна й далі безкоштовно завантажити за посиланням «Попередні видання» біля кожної книжки.",
+	"Older editions": "Попередні видання",
+	"Download this edition (PDF)": "Завантажити це видання (PDF)",
+	"All editions, each to download": "Усі видання, кожне можна завантажити",
+	"The big button is always the newest edition.": "Велика кнопка завжди дає найновіше видання.",
+	"New year, new books": "Новий рік, нові книжки",
+	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "Усі дванадцять книжок з німецької мають нове видання: новий дизайн і 1 870 нових вправ для ручки й паперу.",
+	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Новий дизайн і нові вправи: кожен розділ перебудовано на дванадцять сторінок, приблизно з тринадцятьма новими вправами для ручки й паперу.",
 };

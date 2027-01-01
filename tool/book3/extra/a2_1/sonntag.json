@@ -1,0 +1,110 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Und bei dir?", "instruction": "Two friends talk on Monday morning. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Lena! Wie war dein Wochenende?",
+        "Gut! Am Samstag habe ich lange geschlafen.",
+        "Und am Sonntag? Was hast du gemacht?",
+        "Wir haben im Park gegrillt. Mein Bruder hat Kuchen gebracht. Und bei dir?",
+        "Nichts Besonderes. Ich habe nur Wäsche gebügelt.",
+        "Ehrlich? Den ganzen Sonntag?",
+        "Nein, ich habe auch ferngesehen. Tschüss, bis später!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Form mit ge-", "instruction": "Write the past form of each verb.",
+      "head": ["verb", "past form", "verb", "past form"],
+      "rows": [
+        ["spielen", "gespielt", "kaufen", { "a": "gekauft" }],
+        ["essen", { "a": "gegessen" }, "schreiben", { "a": "geschrieben" }],
+        ["arbeiten", { "a": "gearbeitet" }, "finden", { "a": "gefunden" }],
+        ["hören", { "a": "gehört" }, "nehmen", { "a": "genommen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Am", "haben", "ein", "Sonntag", "wir", "gemacht", "Picknick", "."], "answer": "Am Sonntag haben wir ein Picknick gemacht." },
+        { "tiles": ["du", "gelesen", "Zeitung", "Hast", "die", "?"], "answer": "Hast du die Zeitung gelesen?" },
+        { "tiles": ["seine", "angerufen", "Max", "Mutter", "hat", "."], "answer": "Max hat seine Mutter angerufen." },
+        { "tiles": ["gemacht", "am", "Was", "du", "hast", "Wochenende", "?"], "answer": "Was hast du am Wochenende gemacht?" },
+        { "tiles": ["Wir", "Brötchen", "haben", "gekauft", "viele", "."], "answer": "Wir haben viele Brötchen gekauft." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena erzählt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["gelesen", "aufgeräumt", "gebacken", "besucht", "telefoniert", "gefrühstückt"],
+      "text": "Ich heiße Lena. Am Samstag habe ich die Wohnung {1}. Am Abend habe ich lange mit meiner Mutter {2}. Am Sonntag habe ich meine Oma {3}. Wir haben mit Brötchen und Kaffee {4}. Oma hat auch einen Kuchen {5}. Abends habe ich noch ein spannendes Buch {6}.",
+      "answers": ["aufgeräumt", "telefoniert", "besucht", "gefrühstückt", "gebacken", "gelesen"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["das Brötchen", "der Kuchen", "das Frühstück", "das Buch"], "answer": "das Buch" },
+        { "words": ["bügeln", "grillen", "faulenzen", "der Film"], "answer": "der Film" },
+        { "words": ["gemacht", "gekauft", "gespielt", "gegessen"], "answer": "gegessen" },
+        { "words": ["angerufen", "aufgeräumt", "ferngesehen", "besucht"], "answer": "besucht" },
+        { "words": ["das Foto", "das Handy", "der Film", "die Tasse"], "answer": "die Tasse" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Wochenende", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Tom", "de": "Hallo Lena! Was hast du am Wochenende gemacht?" },
+        { "who": "Lena", "de": "Am Samstag habe ich Wäsche gebügelt." },
+        { "who": "Tom", "de": "Und am Sonntag?" },
+        { "who": "Lena", "de": "Wir haben im Park gegrillt. Mein Bruder hat Kuchen gebracht." },
+        { "who": "Tom", "de": "Das klingt gut! Ich habe gar nichts gemacht. Nur ferngesehen." },
+        { "who": "Lena", "de": "Ehrlich? Den ganzen Sonntag?" }
+      ],
+      "items": [
+        { "de": "Lena hat Wäsche gebügelt.", "answer": true },
+        { "de": "Lenas Bruder hat Fisch gebracht.", "answer": false },
+        { "de": "Tom hat ferngesehen.", "answer": true },
+        { "de": "Tom hat am Wochenende viel gemacht.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in its column.",
+      "words": ["Kuchen", "Zeitung", "Sofa", "Büro", "Kollege", "Tasse", "Handy", "Chef", "Wäsche", "Fahrrad", "Weg", "Erde"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 1, 2, 2, 0, 1, 2, 0, 1, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Zeitung", "image": "cpd_zeitung" }, { "de": "Sofa", "image": "sofa" }, { "de": "Fahrrad", "image": "fahrrad" },
+        { "de": "Staubsauger", "image": "staubsauger" }, { "de": "Handy", "image": "handy" }, { "de": "Foto", "image": "foto" },
+        { "de": "Film", "image": "film" }, { "de": "Buch", "image": "buch" }, { "de": "Wald", "image": "bk_wald" },
+        { "de": "Tasse", "image": "cpd_tasse" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Karte an Tina", "instruction": "Read the card and fill in the boxes.",
+      "text": "Hallo Tina! Am Sonntag haben Max und ich das Museum besucht. Wir haben zwei Stunden dort verbracht. Max hat vier Euro bezahlt, und ich habe zwei Euro bezahlt: Ich bin Schülerin. Viele Grüße, Lena",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Lena" },
+        { "label": "An wen?", "answer": "Tina" },
+        { "label": "Was haben sie besucht?", "answer": "das Museum" },
+        { "label": "Wie viel hat Max bezahlt?", "answer": "4 Euro" },
+        { "label": "Wie viel hat Lena bezahlt?", "answer": "2 Euro" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I have tidied up the flat.", "answer": "Ich habe die Wohnung aufgeräumt." },
+        { "prompt": "Did you read the newspaper? (to a friend)", "answer": "Hast du die Zeitung gelesen?" },
+        { "prompt": "We ate a lot of cake.", "answer": "Wir haben viel Kuchen gegessen." },
+        { "prompt": "Max called his boss.", "answer": "Max hat seinen Chef angerufen." },
+        { "prompt": "How was your weekend?", "answer": "Wie war dein Wochenende?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a past form or with the word order. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich habe Brot gekauf.", "answer": "Ich habe Brot gekauft." },
+        { "prompt": "Wir haben gestern geeinkauft.", "answer": "Wir haben gestern eingekauft." },
+        { "prompt": "Hast du Oma gebesucht?", "answer": "Hast du Oma besucht?" },
+        { "prompt": "Er hat ein Buch gelest.", "answer": "Er hat ein Buch gelesen." },
+        { "prompt": "Ich habe gemacht gar nichts.", "answer": "Ich habe gar nichts gemacht." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a friend what he did at the weekend.", "answer": "Was hast du am Wochenende gemacht?" },
+        { "cue": "Say that you slept late.", "answer": "Ich habe lange geschlafen." },
+        { "cue": "Say that you read a book.", "answer": "Ich habe ein Buch gelesen." },
+        { "cue": "Say that you called your mother.", "answer": "Ich habe meine Mutter angerufen." },
+        { "cue": "Ask a colleague to show you the photos.", "answer": "Zeig mal deine Fotos!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena writes: „Wie war dein Sonntag? Was hast du gemacht?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Gestern habe ich" },
+        { "before": "Dann habe ich" },
+        { "before": "Aber ich habe nicht" }
+      ],
+      "model": "Gestern habe ich lange geschlafen. Dann habe ich Wäsche gebügelt. Aber ich habe nicht aufgeräumt." }
+  ]
+}

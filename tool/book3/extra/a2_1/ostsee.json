@@ -1,0 +1,108 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Hotel", "instruction": "A guest arrives at a hotel by the sea. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Abend! Ich heiße Krause. Ich habe ein Doppelzimmer.",
+        "Guten Abend, Herr Krause! Wie war die Reise?",
+        "Lang! Ich bin um sechs losgefahren und in Hamburg umgestiegen.",
+        "Sie haben Zimmer zwölf. Das Frühstück ist von sieben bis zehn Uhr.",
+        "Danke! Und wo ist das Meer?",
+        "Das Meer ist dort. Sie sehen den Leuchtturm.",
+        "Wunderbar, danke. Gute Nacht!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "ist oder hat?", "instruction": "Write the Perfekt of each verb, with its helper.",
+      "head": ["verb", "Perfekt", "verb", "Perfekt"],
+      "rows": [
+        ["fahren", "ist gefahren", "kommen", { "a": "ist gekommen" }],
+        ["gehen", { "a": "ist gegangen" }, "laufen", { "a": "ist gelaufen" }],
+        ["aufstehen", { "a": "ist aufgestanden" }, "einschlafen", { "a": "ist eingeschlafen" }],
+        ["bleiben", { "a": "ist geblieben" }, "schwimmen", { "a": "ist geschwommen" }],
+        ["essen", { "a": "hat gegessen" }, "schlafen", { "a": "hat geschlafen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["sind", "Am", "losgefahren", "wir", "Morgen", "."], "answer": "Am Morgen sind wir losgefahren." },
+        { "tiles": ["angekommen", "Wann", "Zug", "der", "ist", "?"], "answer": "Wann ist der Zug angekommen?" },
+        { "tiles": ["im", "eingeschlafen", "Maya", "Zug", "ist", "."], "answer": "Maya ist im Zug eingeschlafen." },
+        { "tiles": ["Hotel", "haben", "übernachtet", "Wir", "im", "."], "answer": "Wir haben im Hotel übernachtet." },
+        { "tiles": ["gefallen", "Max", "ist", "ins", "Dann", "Wasser", "."], "answer": "Dann ist Max ins Wasser gefallen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["bin", "ist", "haben", "sind", "hat", "habe"],
+      "text": "Hallo, hier ist Max. Ich {1} gestern nach Warnemünde gefahren. Lena {2} schon am Freitag angekommen. Wir {3} im Hotel übernachtet. Am Samstag {4} wir am Strand gewandert. Maya {5} im Meer gebadet. Ich {6} zu viel Eis gegessen.",
+      "answers": ["bin", "ist", "haben", "sind", "hat", "habe"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["einsteigen", "aussteigen", "umsteigen", "der Koffer"], "answer": "der Koffer" },
+        { "words": ["das Meer", "das Boot", "der Fisch", "der Rucksack"], "answer": "der Rucksack" },
+        { "words": ["gefahren", "gegangen", "gelaufen", "gegessen"], "answer": "gegessen" },
+        { "words": ["herrlich", "tief", "flach", "der Urlaub"], "answer": "der Urlaub" },
+        { "words": ["der Zug", "das Boot", "das Fahrrad", "die Sonne"], "answer": "die Sonne" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Am Meer", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Wo bist du gerade?" },
+        { "who": "Lena", "de": "In Warnemünde! Ich bin gestern angekommen." },
+        { "who": "Max", "de": "Bist du mit dem Zug gefahren?" },
+        { "who": "Lena", "de": "Ja. In Rostock bin ich umgestiegen. Heute bin ich zum Leuchtturm gelaufen." },
+        { "who": "Max", "de": "Schön! Hast du im Meer gebadet?" },
+        { "who": "Lena", "de": "Nein, das Wasser ist zu kalt. Ich habe nur Eis gegessen." }
+      ],
+      "items": [
+        { "de": "Lena ist gestern angekommen.", "answer": true },
+        { "de": "Lena ist mit dem Auto gefahren.", "answer": false },
+        { "de": "Lena ist zum Leuchtturm gelaufen.", "answer": true },
+        { "de": "Lena hat im Meer gebadet.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Strand von Warnemünde", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Leuchtturm", "image": "leuchtturm" }, { "de": "Rucksack", "image": "rucksack" }, { "de": "Koffer", "image": "koffer" },
+        { "de": "Insel", "image": "insel" }, { "de": "Wolke", "image": "wolke" }, { "de": "Boot", "image": "segelboot" },
+        { "de": "Fisch", "image": "fisch" }, { "de": "Sonne", "image": "sonne" }, { "de": "Meer", "image": "cpd_meer" },
+        { "de": "Schild", "image": "schild" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Karte vom Meer", "instruction": "Read the card and fill in the boxes.",
+      "text": "Liebe Maya, ich bin am Freitag in Warnemünde angekommen. Ich habe ein Doppelzimmer im Hotel und ich bleibe bis Montag. Am Samstag bin ich zum Leuchtturm gegangen. Viele Grüße, Max",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Max" },
+        { "label": "An wen?", "answer": "Maya" },
+        { "label": "Wo ist er?", "answer": "Warnemünde" },
+        { "label": "Wann ist er angekommen?", "answer": "am Freitag" },
+        { "label": "Bis wann bleibt er?", "answer": "bis Montag" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Lena has arrived in Binz.", "answer": "Lena ist in Binz angekommen." },
+        { "prompt": "Did you get on the train? (to a friend)", "answer": "Bist du in den Zug eingestiegen?" },
+        { "prompt": "We missed the train.", "answer": "Wir haben den Zug verpasst." },
+        { "prompt": "Max went to the lighthouse.", "answer": "Max ist zum Leuchtturm gegangen." },
+        { "prompt": "The hotel is fully booked.", "answer": "Das Hotel ist ausgebucht." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with haben or sein, or with a past form. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich habe nach Rügen gefahren.", "answer": "Ich bin nach Rügen gefahren." },
+        { "prompt": "Wir sind im Hotel übernachtet.", "answer": "Wir haben im Hotel übernachtet." },
+        { "prompt": "Maya hat im Zug eingeschlafen.", "answer": "Maya ist im Zug eingeschlafen." },
+        { "prompt": "Lena ist in Binz angekommt.", "answer": "Lena ist in Binz angekommen." },
+        { "prompt": "Er ist um acht aufgestehen.", "answer": "Er ist um acht aufgestanden." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you arrived safely.", "answer": "Ich bin gut angekommen." },
+        { "cue": "Ask where you have to change trains.", "answer": "Wo muss ich umsteigen?" },
+        { "cue": "Say that you went to the beach.", "answer": "Ich bin zum Strand gegangen." },
+        { "cue": "Say that you swam in the sea.", "answer": "Ich bin im Meer geschwommen." },
+        { "cue": "Wish a friend a good trip.", "answer": "Gute Reise!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wo warst du zuletzt im Urlaub? Wie bist du gefahren?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Zuletzt bin ich nach" },
+        { "before": "Ich bin mit dem" },
+        { "before": "Dort habe ich" }
+      ],
+      "model": "Zuletzt bin ich nach Rügen gefahren. Ich bin mit dem Zug gefahren. Dort habe ich im Meer gebadet." }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 4], "rule2": [3, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Paulas Trinkspruch", "instruction": "Paula hält eine kurze Rede auf das Paar. Ordne die Zeilen von 1 bis 6.",
+      "lines": [
+        "Liebe Gäste, stellen Sie sich eine Hobelbank vor, an der zwei Menschen am selben Stück Holz arbeiten.",
+        "Wir brauchen Geduld. Wir brauchen gutes Werkzeug. Wir brauchen vor allem einen langen Atem.",
+        "Nicht die Kraft trägt eine Ehe, sondern die Geduld.",
+        "Gewiss, Geduld fällt oft schwerer als Kraft; doch wer gemeinsam am Holz arbeitet, kommt irgendwann ans Ziel.",
+        "Stellen Sie sich diese Hobelbank also noch einmal vor: zwei Menschen, ein Stück Holz, und es wird von Tag zu Tag schöner.",
+        "Erheben Sie bitte die Gläser! Auf Vroni und Timo!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Name und Wirkung", "instruction": "Ergänze, was fehlt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Beispiel", "Stilmittel", "Wirkung"],
+      "rows": [
+        ["die Märkte strafen ab", "Personifikation", "macht lebendig"],
+        ["zäh wie Kaugummi", { "a": "Vergleich" }, "vergleicht offen, mit wie"],
+        ["nicht unerheblich", { "a": "Litotes" }, "untertreibt und betont so"],
+        ["negatives Wachstum", { "a": "Euphemismus" }, "schwächt ab"],
+        ["nicht Aufbruch, sondern Stillstand", { "a": "Antithese" }, "schärft einen Gegensatz"],
+        ["ein Kartenhaus", { "a": "Metapher" }, "verdichtet ein Bild"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Wechsle die Form: aus dem Vergleich wird eine Metapher, aus der Metapher ein Vergleich, aus dem Nebensatz ein Nomen. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Ehe ist so schwach wie ein Kartenhaus. → Die Ehe …", "answer": "Die Ehe ist ein Kartenhaus." },
+        { "prompt": "Die Geduld schützt uns wie ein Dach. → Die Geduld ist ein …", "answer": "Die Geduld ist ein Dach." },
+        { "prompt": "Die Braut ist eine Blume. → Die Braut sieht aus wie …", "answer": "Die Braut sieht aus wie eine Blume." },
+        { "prompt": "Weil die Rede so pathetisch war, weinten die Tanten. → Wegen des Pathos …", "answer": "Wegen des Pathos der Rede weinten die Tanten." },
+        { "prompt": "Nachdem die Gläser erhoben worden waren, begann das Essen. → Nach dem Erheben …", "answer": "Nach dem Erheben der Gläser begann das Essen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Rede mit schiefen Bildern", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Gewiss", "doch", "sondern", "Wiewohl", "bildlich", "an", "Sinn", "mithin"],
+      "text": "Die Tischrede des Trauzeugen war voller schiefer Bilder. {1}, das Kartenhaus war kühn; {2} es trug die Ehe nicht lange. Nicht die Liebe, {3} das Fundament solle sie tragen, sagte er und brachte so das Bild ganz zu Fall. {4} ihn eine Tante mit lautem Husten unterbrach, sprach er weiter. Die Gäste sahen, {5} gesprochen, ein Haus zusammenfallen. Eine Tante spielte leise darauf {6}, dass der Redner besser geschwiegen hätte. Er brauchte, im übertragenen {7}, einen Schirm. Das Bild trug nicht, {8} blieb ihm am Ende nur der Zettel.",
+      "answers": ["Gewiss", "doch", "sondern", "Wiewohl", "bildlich", "an", "Sinn", "mithin"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit dem Stilmittel in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das Unternehmen hat viele Mitarbeiter entlassen. (Euphemismus) → Das Unternehmen hat viele Mitarbeiter …", "answer": "Das Unternehmen hat viele Mitarbeiter freigesetzt." },
+        { "prompt": "Das war ein erheblicher Fehler. (Litotes) → Das war ein nicht …", "answer": "Das war ein nicht unerheblicher Fehler." },
+        { "prompt": "Er versprach Aufbruch, brachte aber Stillstand. (Antithese) → Er versprach Aufbruch und …", "answer": "Er versprach Aufbruch und brachte Stillstand." },
+        { "prompt": "Niemand hat je eine so lange Rede ohne Zettel gehalten. (rhetorische Frage) → Wer …", "answer": "Wer hat je eine so lange Rede ohne Zettel gehalten?" },
+        { "prompt": "Die Rede war zu lang, aber sie war ehrlich. (Zugeständnis) → Gewiss, die Rede war zu lang; doch …", "answer": "Gewiss, die Rede war zu lang; doch sie war ehrlich." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Rede des Trauzeugen", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hast du Max’ Rede gehört? Ich saß ganz hinten." },
+        { "who": "Lena", "de": "Den Anfang schon. Das Kartenhaus, oder? Dann habe ich Sekt geholt." },
+        { "who": "Maya", "de": "Du hast das Beste verpasst. Nach dem Schiff hat er den Zettel zusammengefaltet und ohne ihn weitergeredet." },
+        { "who": "Lena", "de": "Und wie war der Schluss?" },
+        { "who": "Maya", "de": "Kurz, und kein Bild im Bild. Zwei Menschen, ein Kaffee. Eine Tante hat in ihre Serviette geweint." },
+        { "who": "Lena", "de": "Dr. Brummer hat bestimmt trotzdem Kritik geübt." }
+      ],
+      "items": [
+        { "de": "Lena hat den Schluss der Rede nicht selbst gehört.", "answer": true },
+        { "de": "Maya findet den Anfang der Rede besser als den Schluss.", "answer": false },
+        { "de": "Max hat am Ende ohne Zettel gesprochen.", "answer": true },
+        { "de": "Maya hat die Rede aus der ersten Reihe gehört.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das Bild trägt nicht ganz.", "Das ist ein schiefes Bild.", "im übertragenen Sinn", "zäh wie Kaugummi", "Ich fasse mich kurz."],
+      "right": ["zwei Bilder, die nicht zusammenpassen, stehen in einem Satz", "nicht wörtlich gemeint", "sehr langsam und anstrengend", "Das Bild stimmt nicht in jedem Punkt.", "Ich rede nicht lange."],
+      "answers": [3, 0, 1, 2, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Metapher", "cue": "Ein Bild ohne „wie“: Die Ehe ist ein Kartenhaus." },
+        { "de": "Anapher", "cue": "Derselbe Satzanfang kehrt mehrmals wieder." },
+        { "de": "Pathos", "cue": "Ein ernster, oft zu großer Ton in einer Rede." },
+        { "de": "Hyperbel", "cue": "Man sagt viel mehr, als stimmt, zum Beispiel „seit hundert Jahren“." },
+        { "de": "Gelübde", "cue": "Das Versprechen, das sich ein Paar bei der Hochzeit gibt." },
+        { "de": "Trauzeuge", "cue": "Er steht dem Paar bei und hält oft eine Rede." },
+        { "de": "Bonmot", "cue": "Ein kurzer, witziger Satz, den man gern weitererzählt." },
+        { "de": "Kutsche", "cue": "Ein Wagen, den Pferde ziehen, früher für Brautpaare." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die junge Frau ist etwas blass. (Nachricht einer Tante an eine andere, mit Sorge) → Hast du gesehen, …", "answer": "Hast du gesehen, dass die junge Frau etwas blass ist?" },
+        { "prompt": "Dieses Blatt erscheint alle 25 Jahre einmal. (Ansage an die Gäste, Sie) → Bitte beachten Sie, …", "answer": "Bitte beachten Sie, dass dieses Blatt nur alle 25 Jahre erscheint." },
+        { "prompt": "Weck ihn morgens mit einem Kuss. (Rat an die Braut, höflich, Sie) → Darf ich Ihnen raten, …", "answer": "Darf ich Ihnen raten, ihn morgens mit einem Kuss zu wecken?" },
+        { "prompt": "Georg wieder am Stammtisch (Schlagzeile, als ganzer Satz) → Georg ist …", "answer": "Georg ist wieder am Stammtisch." },
+        { "prompt": "Ich bitte die Anwesenden, sich zu erheben. (Nachricht an Freunde, ihr) → Steht …", "answer": "Steht bitte auf." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Onkel sprach kurz und", "options": ["launig", "pathetisch"], "after": "über das Paar, und alle lachten.", "answer": "launig" },
+        { "before": "Der Satz „Liebe ist stärker als der Tod“ klingt auf einer Karte zum Fest", "options": ["pathetisch", "launig"], "after": ".", "answer": "pathetisch" },
+        { "before": "„Die Rede war wie ein Gewitter“ ist", "options": ["ein Vergleich", "eine Metapher"], "after": ".", "answer": "ein Vergleich" },
+        { "before": "Die Gäste lachten, als der Trauzeuge auf Timos Zeit als Praktikant", "options": ["anspielte", "huldigte"], "after": ".", "answer": "anspielte" },
+        { "before": "Die Tante", "options": ["schwelgte", "verherrlichte"], "after": "in Erinnerungen an ihre eigene Hochzeit.", "answer": "schwelgte" },
+        { "before": "Zum Schluss hob er das Glas und sprach einen kurzen", "options": ["Trinkspruch", "Gelübde"], "after": ".", "answer": "Trinkspruch" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Begriff oder in der Wortwahl. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Ehe ist wie ein Kartenhaus, das ist eine Metapher.", "answer": "Die Ehe ist wie ein Kartenhaus, das ist ein Vergleich." },
+        { "prompt": "Stellen Sie sich eine Stadt vor, in dem niemand schläft.", "answer": "Stellen Sie sich eine Stadt vor, in der niemand schläft." },
+        { "prompt": "Nicht die Pläne tragen die Ehe, aber der Alltag.", "answer": "Nicht die Pläne tragen die Ehe, sondern der Alltag." },
+        { "prompt": "Der Trauzeuge huldigte das Brautpaar mit einem Gedicht.", "answer": "Der Trauzeuge huldigte dem Brautpaar mit einem Gedicht." },
+        { "prompt": "Die Tante spielte an Timos Zeit als Praktikant an.", "answer": "Die Tante spielte auf Timos Zeit als Praktikant an." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du hältst einen Trinkspruch und beginnst mit einem Bild. Fang an: Stellen Sie sich …", "answer": "Stellen Sie sich eine Kerze vor, die ein ganzes Leben lang brennt." },
+        { "cue": "Sag in einem Satz mit „nicht …, sondern …“, was bei einem Fest wichtig ist.", "answer": "Nicht das Essen macht ein Fest, sondern die Menschen am Tisch." },
+        { "cue": "Du wartest seit zehn Minuten auf eine Freundin. Sag es mit einer Hyperbel.", "answer": "Ich stehe hier schon seit hundert Jahren." },
+        { "cue": "Erkläre, warum „Das Schiff der Ehe segelt auf dem Kartenhaus“ ein schiefes Bild ist.", "answer": "Ein Schiff segelt auf dem Wasser, nicht auf einem Kartenhaus; die beiden Bilder passen nicht zusammen." },
+        { "cue": "Sag, dass das Wetter die Feier verderben will. Gib dem Regen eine Absicht.", "answer": "Der Regen will uns das Fest verderben." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Gehört ein Zettel zu einer guten Rede? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Zettel in die Tasche gehört, aber nicht in die Hand. Als Beleg führe ich an, dass im Saal erst Stille herrschte, als Max den Zettel faltete: Vorher hörte niemand zu. Dagegen spricht allerdings, dass nicht jeder frei sprechen kann und ein Zettel vor langen Pausen und Lücken schützt. Ich komme daher zu dem Schluss, dass der Zettel eine Hilfe sein darf, solange man ihn im richtigen Moment wegwirft." }
+  ]
+}

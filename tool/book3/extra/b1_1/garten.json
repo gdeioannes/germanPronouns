@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Gartenzaun", "instruction": "Zwei Nachbarn sprechen über den Garten. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Lang! Ihre Tomaten sind wirklich schön.",
+        "Guten Morgen, Herr Weber! Danke. Ich gieße jeden Abend.",
+        "Haben Sie auch Salat im Beet?",
+        "Ja, ich habe einen kleinen grünen Salat und ein paar Erdbeeren.",
+        "Darf ich eine Erdbeere haben?",
+        "Natürlich! Nehmen Sie ruhig zwei.",
+        "Vielen Dank, Frau Lang. Bis morgen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Mit alt", "instruction": "Schreib die ganze Gruppe mit dem Adjektiv alt.",
+      "head": ["", "der Zaun", "die Hecke", "das Beet", "die Bäume"],
+      "rows": [
+        ["wer?", "der alte Zaun", { "a": "die alte Hecke" }, "das alte Beet", { "a": "die alten Bäume" }],
+        ["wen?", { "a": "den alten Zaun" }, { "a": "die alte Hecke" }, "das alte Beet", "die alten Bäume"],
+        ["wem?", "dem alten Zaun", { "a": "der alten Hecke" }, { "a": "dem alten Beet" }, { "a": "den alten Bäumen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["pflanzt", "Lena", "Baum", "Am", "einen", "Samstag", "jungen", "."], "answer": "Am Samstag pflanzt Lena einen jungen Baum." },
+        { "tiles": ["gräbt", "neuen", "Mit", "Lena", "dem", "Spaten", "um", "."], "answer": "Mit dem neuen Spaten gräbt Lena um." },
+        { "tiles": ["gieße", "es", "ich", "Weil", "regnet", ",", "nicht", "."], "answer": "Weil es regnet, gieße ich nicht." },
+        { "tiles": ["streng", "sagen", "er", ",", "Alle", "dass", "ist", "."], "answer": "Alle sagen, dass er streng ist." },
+        { "tiles": ["einen", "Zwerg", "grünen", "Der", "trägt", "Hut", "."], "answer": "Der Zwerg trägt einen grünen Hut." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lenas Garten", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["düngt", "säen", "wachsen", "mäht", "gießt", "verwelken", "ernten", "jätet"],
+      "text": "Lena ist jetzt Pächterin in der Kleingartenkolonie Abendfrieden. Jeden Abend {1} sie die Blumen mit der Gießkanne, denn ohne Wasser {2} sie schnell und werden braun. Am Samstag {3} sie das Unkraut aus dem Beet. Max {4} den Rasen, weil er zu hoch ist. Im Frühling {5} Lena und Max Salat, im Herbst {6} sie die Äpfel. Die Tomaten {7} sie nur wenig, denn zu viel Dünger ist schlecht. Tomaten {8} in der Sonne am besten.",
+      "answers": ["gießt", "verwelken", "jätet", "mäht", "säen", "ernten", "düngt", "wachsen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Mach aus zwei Sätzen einen Satz mit Adjektiv. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Hecke ist alt. Lena mag sie. → Lena mag …", "answer": "Lena mag die alte Hecke." },
+        { "prompt": "Im Garten steht ein Baum. Er ist groß. → Im Garten steht …", "answer": "Im Garten steht ein großer Baum." },
+        { "prompt": "Die Laube ist klein. Max sitzt in der Laube. → Max sitzt in …", "answer": "Max sitzt in der kleinen Laube." },
+        { "prompt": "Die Äpfel sind frisch. Wir essen die Äpfel. → Wir essen …", "answer": "Wir essen die frischen Äpfel." },
+        { "prompt": "Ich habe ein Beet. Es ist schattig. → Ich habe …", "answer": "Ich habe ein schattiges Beet." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wie ist dein Garten?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Wie ist dein neuer Garten?" },
+        { "who": "Lena", "de": "Klein, aber schön. Die Hecke ist zu hoch, sagt der Vorstand." },
+        { "who": "Max", "de": "Hast du schon etwas gepflanzt?" },
+        { "who": "Lena", "de": "Ja, Salat und ein paar Tomaten. Einen Apfelbaum habe ich auch, aber er ist noch klein." },
+        { "who": "Max", "de": "Und der rote Zwerg von Maya?" },
+        { "who": "Lena", "de": "Den stelle ich hinter die Laube. Herr Kunze mag keine bunten Farben." }
+      ],
+      "items": [
+        { "de": "Lena hat einen Apfelbaum im Garten.", "answer": true },
+        { "de": "Der Apfelbaum ist schon groß.", "answer": false },
+        { "de": "Lena möchte den Zwerg vor Herrn Kunze verstecken.", "answer": true },
+        { "de": "Der Vorstand findet die Hecke in Ordnung.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was ist das?", "instruction": "Zieh eine Linie zwischen dem Wort und dem passenden Satz.",
+      "left": ["die Schnecke", "das Unkraut", "der Kompost", "der Spaten", "der Dünger"],
+      "right": ["Hier kommen Obstreste hin.", "Man gibt ihn den Tomaten.", "Sie frisst den Salat.", "Es wächst schneller als der Salat.", "Damit gräbt man ein Loch."],
+      "answers": [2, 3, 0, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Laube", "cue": "Ein kleines Haus im Garten." },
+        { "de": "Zaun", "cue": "Er ist aus Holz und steht am Rand vom Garten." },
+        { "de": "Hecke", "cue": "Eine grüne Wand aus Pflanzen. Sie darf nicht zu hoch sein." },
+        { "de": "Teich", "cue": "Ein kleiner See im Garten." },
+        { "de": "Rasen", "cue": "Grünes Gras, das man mäht." },
+        { "de": "Nachbar", "cue": "Er hat den Garten neben deinem." },
+        { "de": "Spaten", "cue": "Damit gräbt man im Beet." },
+        { "de": "Schnecke", "cue": "Ein kleines Tier, das den Salat frisst." },
+        { "de": "Unkraut", "cue": "Pflanzen, die keiner will. Man jätet sie." },
+        { "de": "Kompost", "cue": "Hier kommen Obstreste hin, später wird es Erde." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Schick mir bitte die erste Nummer.", "answer": "Schicken Sie mir bitte die erste Nummer." },
+        { "prompt": "Haben Sie eine neue Zeitschrift für mich?", "answer": "Hast du eine neue Zeitschrift für mich?" },
+        { "prompt": "Ich habe einen kleinen Garten und möchte Ihnen ein Foto schicken.", "answer": "Ich habe einen kleinen Garten und möchte dir ein Foto schicken." },
+        { "prompt": "Kannst du mir die alte Zeitschrift schicken?", "answer": "Können Sie mir die alte Zeitschrift schicken?" },
+        { "prompt": "Vielen Dank für Ihren schönen Brief.", "answer": "Vielen Dank für deinen schönen Brief." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welche Endung passt?", "instruction": "Kreise die richtige Form ein.",
+      "items": [
+        { "before": "Das", "options": ["alte", "alten"], "after": "Beet ist schattig.", "answer": "alte" },
+        { "before": "Lena hat ein", "options": ["neues", "neue"], "after": "Gewächshaus.", "answer": "neues" },
+        { "before": "Herr Kunze mag keine", "options": ["bunte", "bunten"], "after": "Zwerge.", "answer": "bunten" },
+        { "before": "Max sitzt auf einer", "options": ["alten", "alte"], "after": "Bank.", "answer": "alten" },
+        { "before": "Ich mähe den", "options": ["grünen", "grüne"], "after": "Rasen.", "answer": "grünen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler bei einer Adjektivendung. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Lena pflanzt einen junge Baum.", "answer": "Lena pflanzt einen jungen Baum." },
+        { "prompt": "Der neuen Zaun ist grün.", "answer": "Der neue Zaun ist grün." },
+        { "prompt": "Im alte Gewächshaus wachsen Gurken.", "answer": "Im alten Gewächshaus wachsen Gurken." },
+        { "prompt": "Ich sehe ein schöne Blumenbeet.", "answer": "Ich sehe ein schönes Blumenbeet." },
+        { "prompt": "Die rote Kirschen schmecken gut.", "answer": "Die roten Kirschen schmecken gut." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was in deinem Traumgarten steht: ein Baum mit Äpfeln.", "answer": "In meinem Garten steht ein großer Apfelbaum." },
+        { "cue": "Erkläre Herrn Kunze, dass die Hecke nicht zu hoch ist.", "answer": "Die alte Hecke ist nicht zu hoch." },
+        { "cue": "Bitte eine Nachbarin um einen Salat aus ihrem Garten.", "answer": "Hast du einen frischen Salat für mich?" },
+        { "cue": "Beschreib den Weg in deinem Garten.", "answer": "Der lange Weg führt zur kleinen Laube." },
+        { "cue": "Sag, was du mit dem Rasenmäher machst.", "answer": "Mit dem neuen Rasenmäher mähe ich den grünen Rasen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sind strenge Regeln in einer Kleingartenkolonie gut? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass strenge Regeln in einer Kleingartenkolonie gut sind. Einerseits sehen dann alle Gärten schön aus. Ein Beispiel: Eine hohe Hecke nimmt dem Nachbarn die Sonne. Deshalb muss man sich an die Regeln halten." }
+  ]
+}

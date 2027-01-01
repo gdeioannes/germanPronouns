@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Folien des Herrn Brandt", "instruction": "Eine Projektleiterin stellt einem Berater eine Frage. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Brandt. Ich habe Ihre Folien gelesen, aber ich habe eine Frage.",
+        "Gern. Wir sind für jede Rückmeldung offen.",
+        "Auf Folie zwölf steht, die Zusammenarbeit zwischen Einkauf und Vertrieb sei „nicht zielführend“. Was heißt das konkret?",
+        "Konkret heißt das: Die beiden Abteilungen reden zu wenig miteinander.",
+        "Dann hätten Sie das auch so schreiben können. Warum der Umweg über ein Modewort?",
+        "Ein Modewort klingt nach einem Plan, auch wenn noch keiner da ist.",
+        "Danke für die Offenheit. Die nächste Fassung schicken Sie mir bitte im Klartext. Auf Wiedersehen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Partizip und Latein", "instruction": "Schreib das Partizip und die deutsche Entsprechung. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Partizip II", "Wendung", "auf Deutsch"],
+      "rows": [
+        ["eruieren", "eruiert", "de facto", "tatsächlich"],
+        ["evaluieren", { "a": "evaluiert" }, "a priori", { "a": "von vornherein" }],
+        ["implementieren", { "a": "implementiert" }, "a posteriori", { "a": "im Nachhinein" }],
+        ["suggerieren", { "a": "suggeriert" }, "per se", { "a": "an sich" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Fass jede Aussage in einem Satz mit dem Wort in der Klammer zusammen. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Dieser Absatz sagt noch einmal dasselbe wie der erste. (redundant) → Dieser Absatz ist …", "answer": "Dieser Absatz ist redundant." },
+        { "prompt": "Das Wort kommt so oft vor, dass es nichts mehr bedeutet. (inflationär) → Das Wort wird inflationär gebr…", "answer": "Das Wort wird inflationär gebraucht." },
+        { "prompt": "Er tut so, als gäbe es einen Gewinn, den es nicht gibt. (suggerieren) → Er suggeriert …", "answer": "Er suggeriert einen Gewinn, den es nicht gibt." },
+        { "prompt": "Nach einem Jahr prüft man, ob die Maßnahme etwas gebracht hat. (evaluieren) → Nach einem Jahr wird die Maßnahme …", "answer": "Nach einem Jahr wird die Maßnahme evaluiert." },
+        { "prompt": "Die Firma führt das neue System bis Mai ein. (implementieren) → Die Firma will das neue System …", "answer": "Die Firma will das neue System bis Mai implementieren." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Der Berater und sein Publikum", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["suggerieren", "kaschiert", "trotz", "zufolge", "obwohl", "ob", "diffus", "marginal"],
+      "text": "Dr. Vogts Folien {1} Einsparungen, die keine Zahl belegt. Es bleibt {2} seiner vielen Fremdwörter unklar, was er eigentlich will. Er {3} seine Ratlosigkeit hinter Modewörtern. Seinen Angaben {4} sei der Hausmeister überflüssig, {5} seine Arbeit jeden Tag gebraucht wird. Frau Huber fragt, {6} er die Treppe schon einmal selbst geputzt habe. Die Antwort bleibt {7}. Das Schicksal von Herrn Pawlak hält er für {8}.",
+      "answers": ["suggerieren", "trotz", "kaschiert", "zufolge", "obwohl", "ob", "diffus", "marginal"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz ohne das Fremdwort, aber mit derselben Aussage. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir eruieren die Ursache des Lärms. → Wir finden die Ursache des Lärms …", "answer": "Wir finden die Ursache des Lärms heraus." },
+        { "prompt": "Das Verfahren ist obsolet. → Das Verfahren ist ver…", "answer": "Das Verfahren ist veraltet." },
+        { "prompt": "Das Problem war a priori bekannt. → Das Problem war von …", "answer": "Das Problem war von vornherein bekannt." },
+        { "prompt": "Die Kosten sind de facto gestiegen. → Tatsächlich …", "answer": "Tatsächlich sind die Kosten gestiegen." },
+        { "prompt": "Der Plan war a posteriori falsch. → Im Nachhinein …", "answer": "Im Nachhinein war der Plan falsch." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Offline, bitte", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Vogt hat geantwortet. Ich hatte vorgeschlagen, Herrn Pawlak zur nächsten Runde einzuladen." },
+        { "who": "Lena", "de": "Und? Ist er dafür?" },
+        { "who": "Max", "de": "Er schreibt: „Ich bin da ganz bei Ihnen. Lassen Sie uns das aber erst offline nehmen.“" },
+        { "who": "Lena", "de": "Dann wird Herr Pawlak nie eingeladen." },
+        { "who": "Max", "de": "Ich fürchte, ja. Für Vogt ist „offline“ das Wort für „nie“." },
+        { "who": "Lena", "de": "Dann schreib ihm im Klartext: Ohne Herrn Pawlak gibt es keine Zustimmung von uns." }
+      ],
+      "items": [
+        { "de": "Max hat vorgeschlagen, Herrn Pawlak einzuladen.", "answer": true },
+        { "de": "Lena und Max glauben, dass Vogts Antwort in Wahrheit ein Nein ist.", "answer": true },
+        { "de": "Lena rät Max, Vogt mit Fachbegriffen zu antworten.", "answer": false },
+        { "de": "Vogt hat ausdrücklich geschrieben, dass Herr Pawlak nicht kommen soll.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["eine Nebelkerze werfen", "an der Stellschraube drehen", "Das ist nicht zielführend.", "einen Gedanken aufblähen", "eine Kündigung verbrämen"],
+      "right": ["aus wenig Inhalt viel Text machen", "Es bringt uns dem Ziel nicht näher.", "Etwas Unangenehmes schöner klingen lassen.", "vom eigentlichen Thema ablenken", "einen Faktor ändern, der viel bewirkt"],
+      "answers": [3, 4, 1, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Modewort", "cue": "Ein Ausdruck, den gerade alle gebrauchen, bis er nichts mehr sagt." },
+        { "de": "Narrativ", "cue": "Die Geschichte, die eine Firma über sich selbst erzählt." },
+        { "de": "Duktus", "cue": "Die Art, wie ein Brief oder eine Rede klingt: kühl, warm, amtlich." },
+        { "de": "Nebelkerze", "cue": "Eine Aussage, die ablenken soll, damit keiner die Zahlen prüft." },
+        { "de": "Flipchart", "cue": "Ein großer Papierblock auf einem Ständer, auf den man mit dicken Stiften schreibt." },
+        { "de": "Synergie", "cue": "Zwei Teile leisten zusammen mehr als jeder allein." },
+        { "de": "Berater", "cue": "Er wird bezahlt, damit er einem Unternehmen sagt, was es falsch macht." },
+        { "de": "Beamer", "cue": "Das Gerät, das Folien an die Wand wirft." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir bitten Sie, die Unterlagen bis Freitag an die Leitung zu senden. (Nachricht an einen Kollegen, du) → Schick die Unterlagen bitte …", "answer": "Schick die Unterlagen bitte bis Freitag an die Leitung." },
+        { "prompt": "Nach der Vorlage des Berichts durch die Arbeitsgruppe trat der Rat zusammen. (Mitteilung in schlichtem Deutsch, mit einem Nebensatz) → Nachdem die Arbeitsgruppe …", "answer": "Nachdem die Arbeitsgruppe den Bericht vorgelegt hatte, trat der Rat zusammen." },
+        { "prompt": "Hast du schon rausgefunden, wie viele Züge ausfallen? (Mail an die Leiterin der Abteilung, Sie, mit „eruieren“) → Haben Sie …", "answer": "Haben Sie schon eruiert, wie viele Züge ausfallen?" },
+        { "prompt": "Kommission streicht Arbeitsgruppe (Schlagzeile, als ganzer Satz) → Die Kommission hat …", "answer": "Die Kommission hat die Arbeitsgruppe gestrichen." },
+        { "prompt": "Hiermit teile ich Ihnen mit, dass ich den Vorschlag ablehne. (Nachricht an einen Kollegen, du) → Ich lehne …", "answer": "Ich lehne den Vorschlag ab." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich weiß noch nicht, ob ich komme.", "options": ["Eventuell", "Schließlich"], "after": "bleibe ich zu Hause.", "answer": "Eventuell" },
+        { "before": "Die Rechnung von 2019 ist nicht mehr", "options": ["aktuell", "tatsächlich"], "after": ".", "answer": "aktuell" },
+        { "before": "Dr. Vogt ist bei Kritik erstaunlich", "options": ["sensibel", "vernünftig"], "after": ": Schon ein Stirnrunzeln kränkt ihn.", "answer": "sensibel" },
+        { "before": "Sie hat ihr Ziel", "options": ["konsequent", "sensibel"], "after": "verfolgt, ohne je nachzugeben.", "answer": "konsequent" },
+        { "before": "Dem Ergebnis steht Max", "options": ["ambivalent", "gleichgültig"], "after": "gegenüber: Er freut sich über das Geld und ärgert sich über die Kündigung.", "answer": "ambivalent" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Ursache der Störung wurde vom Berater nie geeruiert.", "answer": "Die Ursache der Störung wurde vom Berater nie eruiert." },
+        { "prompt": "Ich bin da ganz mit Ihnen, aber das Geld fehlt.", "answer": "Ich bin da ganz bei Ihnen, aber das Geld fehlt." },
+        { "prompt": "Sehr geehrter Herr Dr. Vogt, vielen Dank für Ihre Folien. Wir würden dich gern zu einer Besprechung einladen.", "answer": "Sehr geehrter Herr Dr. Vogt, vielen Dank für Ihre Folien. Wir würden Sie gern zu einer Besprechung einladen." },
+        { "prompt": "Seine Antwort war zwar lang, aber nicht zielgeführt.", "answer": "Seine Antwort war zwar lang, aber nicht zielführend." },
+        { "prompt": "Was heißt das konkrete?", "answer": "Was heißt das konkret?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Ein Berater sagt: „Wir müssen das Thema abholen.“ Frag höflich nach, was er damit meint.", "answer": "Was heißt das konkret? Meinen Sie, dass wir darüber sprechen sollten?" },
+        { "cue": "Erkläre einer Freundin, warum „eventuell“ nicht „schließlich“ heißt.", "answer": "Eventuell heißt vielleicht, schließlich heißt am Ende. Das Wort sieht aus wie das englische „eventually“, ist aber ein falscher Freund." },
+        { "cue": "Ein Kollege sagt: „Ich bin da ganz bei Ihnen.“ Sag, was er wohl gleich tun wird.", "answer": "Er wird mir gleich widersprechen, denn diese Formel leitet meistens ein Aber ein." },
+        { "cue": "Sag in einem Satz, was Frau Huber an Dr. Vogts Vortrag auszusetzen hat.", "answer": "Er nennt den Hausmeister nicht beim Namen und verbrämt eine Kündigung mit Fremdwörtern." },
+        { "cue": "Bitte einen Redner höflich, ohne Fremdwörter zu sprechen.", "answer": "Entschuldigung, könnten Sie das bitte im Klartext sagen? Ich habe den Begriff nicht verstanden." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Firmen Beraterdeutsch in Briefen an ihre Mitarbeiter verbieten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meine These lautet:" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Einwenden lässt sich, dass" },
+        { "before": "Im Klartext heißt das:" }
+      ],
+      "model": "Meine These lautet: Firmen sollten Beraterdeutsch in Briefen an ihre Mitarbeiter nicht zulassen. Dafür spricht, dass ein Modewort wie „Freisetzung“ eine Kündigung verbrämt und dem Leser die Möglichkeit nimmt, Fragen zu stellen. Einwenden lässt sich, dass Fremdwörter unter Kollegen Zeit sparen und nicht jedes Fremdwort eine Nebelkerze ist. Im Klartext heißt das: Ein Fremdwort ist willkommen, wo jeder Leser es versteht oder eine Erklärung bekommt." }
+  ]
+}

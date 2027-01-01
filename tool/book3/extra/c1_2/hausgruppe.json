@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine E-Mail an die Verwaltung", "instruction": "Paula schreibt an die Hausverwaltung. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Betreff: Fahrräder im Flur",
+        "Sehr geehrte Frau Krämer,",
+        "hiermit möchte ich mich über die Fahrräder beschweren, die seit drei Wochen im Flur stehen.",
+        "Ich habe die Besitzer bereits zweimal angesprochen, doch es hat sich nichts geändert.",
+        "Wäre es Ihnen möglich, die Fahrräder bis Freitag entfernen zu lassen?",
+        "Vielen Dank im Voraus für Ihre Rückmeldung.",
+        "Mit freundlichen Grüßen – Paula Berger"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Chat zum Förmlichen", "instruction": "Schreib die förmliche Wendung. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Chat", "förmlich", "Chat", "förmlich"],
+      "rows": [
+        ["schicken", "zukommen lassen", "Sag Bescheid", "mitteilen"],
+        ["nicht gut", { "a": "bedenklich" }, "geht nicht", { "a": "nicht umsetzbar" }],
+        ["Danke schon mal", { "a": "Vielen Dank im Voraus" }, "vg", { "a": "Mit freundlichen Grüßen" }],
+        ["Sorry, dass …", { "a": "Bitte entschuldigen Sie, dass …" }, "Kannst du mir … schicken?", { "a": "Könnten Sie mir … zukommen lassen?" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil die Fahrräder im Flur abgestellt werden, kommt es zu Streit. → Wegen der im Flur …", "answer": "Wegen der im Flur abgestellten Fahrräder kommt es zu Streit." },
+        { "prompt": "Weil die Musik laut war, habe ich mich beschwert. → Wegen der lauten …", "answer": "Wegen der lauten Musik habe ich mich beschwert." },
+        { "prompt": "Bis Sie mir antworten, bleibt die Sache offen. → Bis zu Ihrer …", "answer": "Bis zu Ihrer Antwort bleibt die Sache offen." },
+        { "prompt": "Ich bin dankbar, dass Sie mir helfen. → Ich bin dankbar für …", "answer": "Ich bin dankbar für Ihre Hilfe." },
+        { "prompt": "Bei Nichtbeachtung der Hausordnung droht eine Ermahnung. → Wenn man die Hausordnung nicht …", "answer": "Wenn man die Hausordnung nicht beachtet, droht eine Ermahnung." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Beschwerde per E-Mail", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Hiermit", "bereits", "jedoch", "Aufgrund", "Andernfalls", "zeitnahe", "erwarte", "im Voraus"],
+      "text": "Betreff: Lärmbelästigung im zweiten Stock. Sehr geehrte Frau Schäfer, {1} möchte ich mich über die wiederholte Lärmbelästigung in der Hofstraße 12 beschweren. Ich habe die Nachbarn {2} zweimal angesprochen; es hat sich {3} nichts geändert. {4} der ständigen Verstöße gegen die Ruhezeiten bitte ich Sie, die Bewohner zu ermahnen. {5} sehe ich mich gezwungen, rechtliche Schritte einzuleiten. Über eine {6} Rückmeldung wäre ich dankbar. Ich {7} eine Antwort bis Freitag. Vielen Dank {8}. Mit freundlichen Grüßen",
+      "answers": ["Hiermit", "bereits", "jedoch", "Aufgrund", "Andernfalls", "zeitnahe", "erwarte", "im Voraus"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz förmlich und bestimmt, aber nicht grob. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Schick mir die Unterlagen. (zukommen lassen) → Wäre es Ihnen möglich, …", "answer": "Wäre es Ihnen möglich, mir die Unterlagen zukommen zu lassen?" },
+        { "prompt": "Ich find’s nicht gut, dass die Haustür immer offen steht. (bedenklich) → Ich halte es für …", "answer": "Ich halte es für bedenklich, dass die Haustür immer offen steht." },
+        { "prompt": "Sonst gehe ich zum Anwalt! → Andernfalls sehe ich mich …", "answer": "Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten." },
+        { "prompt": "Bringen Sie den Müll weg! (bis spätestens Montag) → Ich fordere Sie daher auf, …", "answer": "Ich fordere Sie daher auf, den Müll bis spätestens Montag wegzubringen." },
+        { "prompt": "Ich habe den Beitrag von Herrn Yilmaz gelesen, das fand ich spannend. → Mit Interesse …", "answer": "Mit Interesse habe ich den Beitrag von Herrn Yilmaz gelesen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Zu förmlich?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "kurze frage: hat frau huber das echt ernst gemeint mit „sehr geehrter herr bell“? 😅" },
+        { "who": "Maya", "de": "Ja. Sie kennt keine Chats, für sie ist jede Nachricht ein Brief. Sie meint es höflich." },
+        { "who": "Max", "de": "aber „lol“ hat sie dann selbst geschrieben." },
+        { "who": "Maya", "de": "Weil sie es jetzt verstanden hat, glaube ich. Und ehrlich gesagt ist mir das lieber als Streit im Treppenhaus." },
+        { "who": "Max", "de": "stimmt. und herr yilmaz hat zum ersten mal seit drei jahren geschrieben." },
+        { "who": "Maya", "de": "Eben. Vielleicht fragt sie ihn morgen, was „hdl“ heißt, und dann schreibt er noch mehr." }
+      ],
+      "items": [
+        { "de": "Maya glaubt, dass Frau Huber mit ihren förmlichen Nachrichten höflich sein will.", "answer": true },
+        { "de": "Herr Yilmaz schreibt schon seit drei Jahren regelmäßig im Chat.", "answer": false },
+        { "de": "Frau Huber hat das Wort „lol“ selbst benutzt.", "answer": true },
+        { "de": "Maya findet die Nachrichten von Frau Huber schlimmer als Streit im Treppenhaus.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["nachhaken", "jemanden vertrösten", "sich etwas verbitten", "um etwas ersuchen", "etwas klarstellen"],
+      "right": ["etwas nicht akzeptieren", "Unklarheiten beseitigen", "noch einmal nachfragen", "förmlich um etwas bitten", "mit einem Versprechen warten lassen"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Beitrag", "cue": "Ein Text, den jemand im Internet für alle schreibt." },
+        { "de": "Betreff", "cue": "Die eine Zeile über einer E-Mail, die sagt, worum es geht." },
+        { "de": "Beschwerde", "cue": "Man schreibt sie, wenn etwas stört und man das melden will." },
+        { "de": "Verteiler", "cue": "Liste mit allen Adressen, an die eine Nachricht geht." },
+        { "de": "Aushang", "cue": "Ein Zettel im Treppenhaus, den alle lesen können." },
+        { "de": "Tonfall", "cue": "Die Art, wie ein Text klingt: freundlich oder schroff." },
+        { "de": "Ruhezeit", "cue": "Stunden am Abend, in denen man im Haus leise sein muss." },
+        { "de": "Ermahnung", "cue": "Die Verwaltung bittet einen Mieter ernst, sich an die Regeln zu halten, droht aber noch nichts an." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte keine Getränke mitnehmen, ja? (Schild, amtlich, mit nicht gestattet) → Das Mitbringen von …", "answer": "Das Mitbringen von Getränken ist nicht gestattet." },
+        { "prompt": "Das Mindestalter beträgt vier Jahre. (Mitarbeiter zu einer Mutter, freundlich, Sie) → Ihr Kind muss mindestens …", "answer": "Ihr Kind muss mindestens vier Jahre alt sein." },
+        { "prompt": "Fahren Sie nicht mit, wenn Sie Angst haben. (Nachricht an eine Freundin, locker, du) → Fahr nicht mit, wenn du …", "answer": "Fahr nicht mit, wenn du Angst hast." },
+        { "prompt": "Sag mal, darf man hier Fotos machen? (Anfrage per E-Mail, förmlich, mitteilen) → Wäre es Ihnen möglich, mir …", "answer": "Wäre es Ihnen möglich, mir mitzuteilen, ob man hier Fotos machen darf?" },
+        { "prompt": "Der Sicherheitsbügel ist während der Fahrt nicht zu öffnen. (Nachricht an einen Freund, locker, du) → Mach den Bügel …", "answer": "Mach den Bügel während der Fahrt nicht auf." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Verwaltung hat die Reparatur seit Monaten versprochen und nichts getan. Sie", "options": ["vertröstet", "ersucht"], "after": "uns seit Wochen.", "answer": "vertröstet" },
+        { "before": "Der Techniker sagte: „Ich schaue mal, wann es passt.“ Eine feste Zusage war das nicht, die Auskunft war", "options": ["unverbindlich", "unmissverständlich"], "after": ".", "answer": "unverbindlich" },
+        { "before": "Der Vermieter verzichtete auf die Gebühr und zeigte sich damit", "options": ["kulant", "schroff"], "after": ".", "answer": "kulant" },
+        { "before": "Die Antwort bestand aus einem Wort ohne Gruß. Der Ton war ziemlich", "options": ["schroff", "kulant"], "after": ".", "answer": "schroff" },
+        { "before": "Frau Huber", "options": ["verbittet", "bittet"], "after": "sich diesen Ton.", "answer": "verbittet" },
+        { "before": "Lena will in der Gruppe kurz etwas", "options": ["klarstellen", "nachhaken"], "after": ": Das rote Rad gehört nicht ihr.", "answer": "klarstellen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Schreibung oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sehr geehrte Frau Schäfer, vielen Dank für deine Rückmeldung.", "answer": "Sehr geehrte Frau Schäfer, vielen Dank für Ihre Rückmeldung." },
+        { "prompt": "Ich bitte Sie für eine Antwort bis Freitag.", "answer": "Ich bitte Sie um eine Antwort bis Freitag." },
+        { "prompt": "Dem möchte ich gegenhalten, dass die Miete zu hoch ist.", "answer": "Dem möchte ich entgegenhalten, dass die Miete zu hoch ist." },
+        { "prompt": "Sehr geehrte Frau Schäfer, die Klingel ist defekt. Sorry für die Störung.", "answer": "Sehr geehrte Frau Schäfer, die Klingel ist defekt. Bitte entschuldigen Sie die Störung." },
+        { "prompt": "Vielen Dank im Vorraus.", "answer": "Vielen Dank im Voraus." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du bittest Herrn Jonas förmlich, sein rotes Fahrrad aus dem Flur zu holen. Fang an: Wäre es Ihnen möglich, …", "answer": "Wäre es Ihnen möglich, Ihr rotes Fahrrad aus dem Flur zu holen?" },
+        { "cue": "Du beschwerst dich beim Vermieter über die Lärmbelästigung, höflich, aber klar. Fang an: Hiermit möchte ich mich …", "answer": "Hiermit möchte ich mich über die Lärmbelästigung im zweiten Stock beschweren." },
+        { "cue": "Eine Nachbarin schreibt im Forum: „Fahrräder im Flur sind doch kein Problem.“ Widersprich höflich. Fang an: Dem möchte ich …", "answer": "Dem möchte ich entgegenhalten, dass die Fahrräder im Flur alle anderen stören." },
+        { "cue": "Die Hausverwaltung hat noch nicht geantwortet. Schreib einen Satz, der Druck macht, ohne grob zu sein. Fang an: Andernfalls sehe ich mich …", "answer": "Andernfalls sehe ich mich gezwungen, rechtliche Schritte einzuleiten." },
+        { "cue": "Frau Huber schreibt im Chat „Sehr geehrter Herr Bell“. Erkläre Lena in einem Satz, warum das komisch wirkt. Fang an: Der Tonfall …", "answer": "Der Tonfall ist viel zu förmlich für einen Chat, in dem alle locker schreiben." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Hausgruppe im Chat förmlich schreiben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Aus eigener Erfahrung weiß ich, dass" },
+        { "before": "Dagegen ließe sich einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Hausgruppe im Chat locker schreiben sollte. Aus eigener Erfahrung weiß ich, dass förmliche Nachrichten im Chat schroff wirken und niemand antwortet. Dagegen ließe sich einwenden, dass ein lockerer Ton bei einer Beschwerde nicht ernst genug klingt. Ich komme daher zu dem Schluss, dass der Chat für den Alltag passt, eine echte Beschwerde aber als förmliche E-Mail an die Verwaltung gehört." }
+  ]
+}

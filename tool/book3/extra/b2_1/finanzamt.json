@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Anruf beim Finanzamt", "instruction": "Herr Kern ruft beim Amt an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Finanzamt Lindenau. Was kann ich für Sie tun?",
+        "Guten Tag, mein Name ist Kern. Ich habe leider keinen Bescheid bekommen.",
+        "Um welchen Antrag geht es, Herr Kern?",
+        "Um meine Steuererklärung für das letzte Jahr. Ich habe sie im März fristgerecht eingereicht.",
+        "Einen Moment, ich schaue in der Akte nach. Ja, der Bescheid wurde am Montag zugestellt.",
+        "Dann liegt er wohl noch im Briefkasten. Vielen Dank für Ihre Hilfe.",
+        "Gern geschehen. Schönen Tag noch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Auf- und zuklappen", "instruction": "Ergänze jede Zeile: Aus dem Relativsatz wird die Wortgruppe vor dem Nomen, und umgekehrt.",
+      "head": ["Relativsatz", "vor dem Nomen"],
+      "rows": [
+        ["die Frist, die morgen endet", "die morgen endende Frist"],
+        ["der Bescheid, der gestern zugestellt wurde", { "a": "der gestern zugestellte Bescheid" }],
+        ["das Formular, das vollständig ausgefüllt wurde", { "a": "das vollständig ausgefüllte Formular" }],
+        ["die Nachzahlung, die vom Amt verlangt wird", { "a": "die vom Amt verlangte Nachzahlung" }],
+        [{ "a": "der Beamte, der am Schalter sitzt" }, "der am Schalter sitzende Beamte"],
+        ["die Steuern, die jedes Jahr steigen", { "a": "die jedes Jahr steigenden Steuern" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["den", "Hier", "ich", ",", "Bescheid", "ist", "habe", "der", "bekommen", "."], "answer": "Hier ist der Bescheid, den ich bekommen habe." },
+        { "tiles": ["sind", "Unterlagen", "Die", "unvollständig", "eingereichten", "von", "Ihnen", "."], "answer": "Die von Ihnen eingereichten Unterlagen sind unvollständig." },
+        { "tiles": ["habe", "Frist", "Die", "leider", "endende", "ich", "morgen", "vergessen", "."], "answer": "Die morgen endende Frist habe ich leider vergessen." },
+        { "tiles": ["ist", "Weil", "fehlt", "der", "Unterschrift", ",", "die", "Antrag", "unvollständig", "."], "answer": "Weil die Unterschrift fehlt, ist der Antrag unvollständig." },
+        { "tiles": ["eingereichten", "Amt", "den", "hat", "Das", "Antrag", "bewilligt", "fristgerecht", "."], "answer": "Das Amt hat den fristgerecht eingereichten Antrag bewilligt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Im Wartezimmer", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["wartenden", "zugestellte", "eingereichte", "beigefügte", "fehlenden", "geprüften", "steigenden", "ankommende"],
+      "text": "Maya sitzt im Wartezimmer des Finanzamts. Die seit einer Stunde {1} Bürger blättern nervös in ihren Akten. Vor ihr liegt der ihr gestern {2} Bescheid. Darin steht, der fristgerecht {3} Antrag sei unvollständig, weil die dem Antrag {4} Quittung fehle. Dabei hat sie alles abgegeben. Die Beamtin am Schalter sagt: „Die im Formular noch {5} Seiten bringen Sie bitte nach. Die vom Amt {6} Unterlagen bekommen Sie zurück.“ Maya seufzt. Wegen der jedes Jahr {7} Steuern ist sie schon schlecht gelaunt. Die morgen {8} Post wird es nicht besser machen.",
+      "answers": ["wartenden", "zugestellte", "eingereichte", "beigefügte", "fehlenden", "geprüften", "steigenden", "ankommende"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das Amt prüft den Antrag, der vor einer Woche eingereicht wurde. → Das Amt prüft den …", "answer": "Das Amt prüft den vor einer Woche eingereichten Antrag." },
+        { "prompt": "Die Steuern, die jedes Jahr steigen, ärgern viele Bürger. → Die jedes Jahr …", "answer": "Die jedes Jahr steigenden Steuern ärgern viele Bürger." },
+        { "prompt": "Der am Schalter sitzende Beamte telefoniert. → Der Beamte, …", "answer": "Der Beamte, der am Schalter sitzt, telefoniert." },
+        { "prompt": "Die in der Akte liegende Kopie ist beglaubigt. → Die Kopie, die …", "answer": "Die Kopie, die in der Akte liegt, ist beglaubigt." },
+        { "prompt": "Wir prüfen die Unterlagen, die dem Antrag beigefügt sind. → Wir prüfen die dem …", "answer": "Wir prüfen die dem Antrag beigefügten Unterlagen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Einspruch", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Frau Huber hat deinen Einspruch geschrieben? Drei Seiten?" },
+        { "who": "Maya", "de": "Drei Seiten wegen vierzehn Euro. Es geht mir nicht ums Geld." },
+        { "who": "Max", "de": "Hast du die Frist beachtet?" },
+        { "who": "Maya", "de": "Natürlich. Ich habe ihn gestern zur Post gebracht, mit einer beigefügten Kopie vom Bescheid." },
+        { "who": "Max", "de": "Und? Gibt es schon eine Eingangsbestätigung?" },
+        { "who": "Maya", "de": "Noch nicht. Frau Huber sagt, ihr Mann hat vierzig Jahre in diesem Amt gearbeitet und weiß: Das dauert. Ich warte also auf die Antwort." }
+      ],
+      "items": [
+        { "de": "Maya hat den Einspruch selbst geschrieben.", "answer": false },
+        { "de": "Maya hat die Frist beachtet.", "answer": true },
+        { "de": "Das Amt hat den Eingang des Einspruchs schon bestätigt.", "answer": false },
+        { "de": "Frau Hubers Mann kannte das Amt von innen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Satzteile, die zusammengehören", "instruction": "Zieh eine Linie zwischen Anfang und Ende.",
+      "left": ["Der Bescheid wird dir", "Gegen den Bescheid kannst du", "Wer nicht zahlt,", "Der Antrag muss", "Als Nachweis reicht"],
+      "right": ["Widerspruch einlegen.", "eine Kopie.", "fristgerecht eingereicht werden.", "in zwei Wochen zugestellt.", "bekommt eine Mahnung."],
+      "answers": [3, 0, 4, 2, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bescheid", "cue": "Die schriftliche Antwort vom Amt auf deinen Antrag." },
+        { "de": "Antrag", "cue": "Du schreibst ihn, wenn du beim Amt etwas haben möchtest." },
+        { "de": "Frist", "cue": "Bis zu diesem Tag muss alles beim Amt sein." },
+        { "de": "Stempel", "cue": "Er drückt ein Zeichen aufs Papier und macht es offiziell." },
+        { "de": "Quittung", "cue": "Sie beweist, dass du etwas bezahlt hast." },
+        { "de": "Einspruch", "cue": "Damit wehrst du dich schriftlich gegen eine Entscheidung vom Amt." },
+        { "de": "Vollmacht", "cue": "Mit diesem Papier darf jemand anders für dich handeln." },
+        { "de": "Nachweis", "cue": "Damit zeigst du dem Amt, dass deine Angaben stimmen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir bitte das Formular schicken, das du mir versprochen hast?", "answer": "Können Sie mir bitte das Formular schicken, das Sie mir versprochen haben?" },
+        { "prompt": "Bitte reichen Sie Ihren Antrag bis Freitag ein.", "answer": "Bitte reich deinen Antrag bis Freitag ein." },
+        { "prompt": "Hast du die beigefügte Quittung gesehen?", "answer": "Haben Sie die beigefügte Quittung gesehen?" },
+        { "prompt": "Wir bitten Sie, die fehlenden Unterlagen nachzureichen.", "answer": "Wir bitten dich, die fehlenden Unterlagen nachzureichen." },
+        { "prompt": "Ich danke Ihnen für Ihre schnelle Antwort.", "answer": "Ich danke dir für deine schnelle Antwort." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zur Wortgruppe passt.",
+      "items": [
+        { "before": "der gestern", "options": ["zugestellte", "zustellende"], "after": "Bescheid", "answer": "zugestellte" },
+        { "before": "die seit Stunden", "options": ["wartenden", "gewarteten"], "after": "Bürger", "answer": "wartenden" },
+        { "before": "der vor dem Amt laut", "options": ["bellende", "gebellte"], "after": "Hund", "answer": "bellende" },
+        { "before": "", "options": ["die", "das"], "after": "Zuständigkeit", "answer": "die" },
+        { "before": "", "options": ["der", "das"], "after": "Parlament", "answer": "das" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das Amt prüft den eingereichten gestern Antrag.", "answer": "Das Amt prüft den gestern eingereichten Antrag." },
+        { "prompt": "Die steigende Preise ärgern viele Bürger.", "answer": "Die steigenden Preise ärgern viele Bürger." },
+        { "prompt": "Die Regierung hat das Bearbeitung verzögert.", "answer": "Die Regierung hat die Bearbeitung verzögert." },
+        { "prompt": "Die beigefügende Quittung liegt im Umschlag.", "answer": "Die beigefügte Quittung liegt im Umschlag." },
+        { "prompt": "Der Mädchen wartet vor dem Schalter.", "answer": "Das Mädchen wartet vor dem Schalter." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl einem Freund von dem Bescheid, der dir gestern zugestellt wurde. Klapp den Nebensatz vor das Nomen.", "answer": "Der mir gestern zugestellte Bescheid ist vom Finanzamt." },
+        { "cue": "Sag drei Nomen mit Artikel: eins auf -ung, eins auf -heit, eins auf -chen.", "answer": "Die Regierung, die Gesundheit, das Häuschen." },
+        { "cue": "Leute stehen vor dem Schalter und warten. Beschreib sie mit einer Wortgruppe vor dem Nomen.", "answer": "Die vor dem Schalter wartenden Leute sehen müde aus." },
+        { "cue": "Sag der Sachbearbeiterin, dass du die Papiere, die fehlen, bis Freitag nachreichst.", "answer": "Ich reiche die fehlenden Papiere bis Freitag nach." },
+        { "cue": "Frag am Telefon, ob das Amt deinen Antrag schon geprüft hat.", "answer": "Ist mein Antrag schon geprüft worden?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollten Briefe vom Amt einfacher geschrieben sein? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Briefe vom Amt einfacher geschrieben sein sollten. Einerseits muss ein Bescheid genau sein, andererseits versteht ihn sonst niemand ohne Hilfe. Ein Beispiel: Maya liest ihren Bescheid dreimal und braucht trotzdem Frau Huber als Hilfe. Deshalb sollte jedes Amt seine Briefe von Leuten prüfen lassen, die kein Amtsdeutsch sprechen." }
+  ]
+}

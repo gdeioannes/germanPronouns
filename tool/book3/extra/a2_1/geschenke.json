@@ -1,0 +1,99 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Was wünschst du dir?", "instruction": "Two friends talk before Christmas. Number the lines from 1 to 7.",
+      "lines": ["Hallo Lisa! Was wünschst du dir zu Weihnachten?", "Eine Mütze und Handschuhe. Und du?", "Ich wünsche mir ein Buch.", "Dann schenke ich dir ein Buch. Ich packe es heute ein.", "Das ist aber nett! Ich schenke dir eine Mütze und Handschuhe.", "Zeigst du sie mir schon heute?", "Nein, ich verrate dir nichts. Frohe Weihnachten!"] },
+    { "at": "rule2", "kind": "grid", "title": "Vom Nomen zum kleinen Wort", "instruction": "Write the sentences with the thing as a small word, then with both as small words.",
+      "head": ["two nouns", "the thing small", "both small"],
+      "rows": [
+        ["Lena schenkt dem Opa den Schal.", "Lena schenkt ihn dem Opa.", { "a": "Lena schenkt ihn ihm." }],
+        ["Max bringt der Mutter die Blumen.", { "a": "Max bringt sie der Mutter." }, { "a": "Max bringt sie ihr." }],
+        ["Ich zeige den Kindern das Paket.", { "a": "Ich zeige es den Kindern." }, "Ich zeige es ihnen."],
+        ["Wir schicken dem Onkel die Karte.", "Wir schicken sie dem Onkel.", { "a": "Wir schicken sie ihm." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Mutter", "schenke", "Ich", "eine", "meiner", "Kerze", "."], "answer": "Ich schenke meiner Mutter eine Kerze." },
+        { "tiles": ["ihr", "Schenkst", "Kalender", "du", "den", "?"], "answer": "Schenkst du ihr den Kalender?" },
+        { "tiles": ["es", "Kinder", "dem", "Die", "zeigen", "Opa", "."], "answer": "Die Kinder zeigen es dem Opa." },
+        { "tiles": ["das", "Kannst", "bringen", "mir", "du", "Paket", "?"], "answer": "Kannst du mir das Paket bringen?" },
+        { "tiles": ["ein", "Oma", "uns", "schickt", "Paket", "."], "answer": "Oma schickt uns ein Paket." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Heiligabend", "Wunschzettel", "schenke", "Geschenkpapier", "Schleife", "schmücken"],
+      "text": "Hallo, hier ist Max. Morgen ist {1}. Meine Mutter hat einen {2} geschrieben. Ich {3} ihr einen Schal und packe ihn in {4} ein. Dann kommt eine {5} um das Paket. Am Nachmittag {6} wir den Baum.",
+      "answers": ["Heiligabend", "Wunschzettel", "schenke", "Geschenkpapier", "Schleife", "schmücken"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["geben", "schicken", "bringen", "schmücken"], "answer": "schmücken" },
+        { "words": ["der Stern", "der Engel", "die Kerze", "die Mütze"], "answer": "die Mütze" },
+        { "words": ["der Schal", "die Handschuhe", "die Mütze", "der Lebkuchen"], "answer": "der Lebkuchen" },
+        { "words": ["das Geschenk", "das Paket", "das Buch", "der Glühwein"], "answer": "der Glühwein" },
+        { "words": ["Weihnachten", "Silvester", "Ostern", "Schleife"], "answer": "Schleife" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Auf dem Weihnachtsmarkt", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Anna",
+      "lines": [
+        { "who": "Paul", "de": "Hallo Anna! Ich bin auf dem Weihnachtsmarkt." },
+        { "who": "Anna", "de": "Schön! Was machst du dort?" },
+        { "who": "Paul", "de": "Ich kaufe Lebkuchen für meine Schwester. Ich schenke ihr auch Handschuhe." },
+        { "who": "Anna", "de": "Zeigst du mir die Handschuhe?" },
+        { "who": "Paul", "de": "Ja, morgen! Jetzt trinke ich einen Glühwein." },
+        { "who": "Anna", "de": "Bring mir bitte auch einen Lebkuchen!" }
+      ],
+      "items": [
+        { "de": "Paul ist auf dem Weihnachtsmarkt.", "answer": true },
+        { "de": "Paul kauft Lebkuchen für seinen Bruder.", "answer": false },
+        { "de": "Paul schenkt seiner Schwester Handschuhe.", "answer": true },
+        { "de": "Paul zeigt Anna die Handschuhe schon heute.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Christkindlesmarkt", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Kerze", "image": "kerze" }, { "de": "Mütze", "image": "muetze" }, { "de": "Geschenk", "image": "geschenk" },
+        { "de": "Paket", "image": "paket" }, { "de": "Schokolade", "image": "schokolade" }, { "de": "Kalender", "image": "kalender" },
+        { "de": "Blumen", "image": "cpd_blumen" }, { "de": "Wurst", "image": "bk_wurst" }, { "de": "Kirche", "image": "kirche" },
+        { "de": "Tasse", "image": "cpd_tasse" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Dankeskarte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Lieber Onkel Jan, vielen Dank für das Paket! Du hast mir einen Kalender und Schokolade geschenkt. Der Kalender ist sehr hübsch. Ich schicke dir morgen ein Foto. Frohe Weihnachten, deine Paula",
+      "fields": [
+        { "label": "Für", "answer": "Onkel Jan" },
+        { "label": "Von", "answer": "Paula" },
+        { "label": "Die Geschenke", "answer": "Kalender und Schokolade" },
+        { "label": "Der Kalender ist", "answer": "hübsch" },
+        { "label": "Morgen kommt", "answer": "ein Foto" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Lena gives Max a calendar as a present.", "answer": "Lena schenkt Max einen Kalender." },
+        { "prompt": "I am sending it to you. (to a friend)", "answer": "Ich schicke es dir." },
+        { "prompt": "We show the children the tree.", "answer": "Wir zeigen den Kindern den Baum." },
+        { "prompt": "Can you bring me the parcel? (to a friend)", "answer": "Kannst du mir das Paket bringen?" },
+        { "prompt": "I wish you a merry Christmas. (to a friend)", "answer": "Ich wünsche dir frohe Weihnachten." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a noun, a small word or their order. Write the line correctly.",
+      "items": [
+        { "prompt": "Max schenkt seine Schwester eine Mütze.", "answer": "Max schenkt seiner Schwester eine Mütze." },
+        { "prompt": "Die Kinder zeigen dem Opa es.", "answer": "Die Kinder zeigen es dem Opa." },
+        { "prompt": "Das Buch? Ich gebe sie dir morgen.", "answer": "Das Buch? Ich gebe es dir morgen." },
+        { "prompt": "Ich gebe ihm ihn.", "answer": "Ich gebe ihn ihm." },
+        { "prompt": "Oma schickt die Kinder ein Paket.", "answer": "Oma schickt den Kindern ein Paket." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Tell a friend to open the parcel.", "answer": "Mach es auf!" },
+        { "cue": "Say that you are sending it to him.", "answer": "Ich schicke es ihm." },
+        { "cue": "Ask a friend what he would like for Christmas.", "answer": "Was wünschst du dir zu Weihnachten?" },
+        { "cue": "Say that you are bringing your mother flowers.", "answer": "Ich bringe meiner Mutter Blumen." },
+        { "cue": "Say that you are so pleased.", "answer": "Das freut mich!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Was schenkst du deiner Familie? Und was wünschst du dir?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Meiner Mutter schenke ich" },
+        { "before": "Meinem Freund schicke ich" },
+        { "before": "Ich wünsche mir" }
+      ],
+      "model": "Meiner Mutter schenke ich Blumen. Meinem Freund schicke ich eine Karte. Ich wünsche mir ein Buch." }
+  ]
+}

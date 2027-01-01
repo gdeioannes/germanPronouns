@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Abend bei Vroni", "instruction": "Vroni hat Herrn Aydin zum Essen eingeladen. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Herr Aydin! Schön, dass Sie es geschafft haben.",
+        "Guten Abend, Vroni. Was für ein schön gedeckter Tisch! Und diese Kerzen!",
+        "Setzen Sie sich, das Essen ist gleich fertig.",
+        "Das war köstlich. Aber es ist schon spät, und morgen muss ich früh raus.",
+        "Aber natürlich, ich will Sie nicht länger aufhalten.",
+        "Sehr aufmerksam von Ihnen. Wir sollten das bei Gelegenheit wiederholen.",
+        "Gern. Kommen Sie gut nach Hause, Herr Aydin!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Gesagt und gemeint", "instruction": "Schreib, was gemeint ist. Die erste Zeile zeigt dir das Muster.",
+      "head": ["gesagt", "gemeint", "gesagt", "gemeint"],
+      "rows": [
+        ["nicht unklug", "klug", "nicht ganz ungefährlich", "gefährlich"],
+        ["nicht unbegabt", { "a": "begabt" }, "nicht gerade billig", { "a": "teuer" }],
+        ["alles andere als leicht", { "a": "sehr schwer" }, "nicht unbedingt", { "a": "nein" }],
+        ["nicht ohne", { "a": "beachtlich" }, "noch Luft nach oben", { "a": "schwach" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Sag das Gegenteil verneint, wie eine Litotes. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das war klug von Max. → Das war nicht …", "answer": "Das war nicht unklug von Max." },
+        { "prompt": "Die Aufgabe ist sehr schwer. → Die Aufgabe ist alles andere als …", "answer": "Die Aufgabe ist alles andere als leicht." },
+        { "prompt": "Das Restaurant ist teuer. → Das Restaurant ist nicht gerade …", "answer": "Das Restaurant ist nicht gerade billig." },
+        { "prompt": "Der Weg ist gefährlich. → Der Weg ist nicht ganz …", "answer": "Der Weg ist nicht ganz ungefährlich." },
+        { "prompt": "Ihr Vorschlag ist beachtlich. → Ihr Vorschlag ist nicht …", "answer": "Ihr Vorschlag ist nicht ohne." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Herr Kolb bleibt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["begütigt", "süffisant", "stichelt", "vielsagenden", "aus", "drängt", "hinauswill", "wiegelt"],
+      "text": "Um Mitternacht {1} Lena: Herr Kolb habe ja offenbar Zeit. Er {2} ab und lächelt {3}. Max {4} sie: Herr Kolb gehe bestimmt gleich. Lena fragt sich, worauf er eigentlich {5}. Über seine Absichten schweigt er sich {6}, und der Gedanke {7} sich ihr auf, dass er bis zum letzten Tropfen Wein bleibt. Sie wirft Max einen {8} Blick zu.",
+      "answers": ["stichelt", "wiegelt", "süffisant", "begütigt", "hinauswill", "aus", "drängt", "vielsagenden"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Sag es so, dass es etwas anderes tut, als es sagt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte gehen Sie jetzt. (Gastgeber, höflich verpackt) → Ich will Sie nicht länger …", "answer": "Ich will Sie nicht länger aufhalten." },
+        { "prompt": "Bitte mach das Fenster zu, es ist so frisch. (nur durch eine Feststellung) → Ganz schön …", "answer": "Ganz schön frisch hier." },
+        { "prompt": "Du kommst eine Stunde zu spät. (spitze Bemerkung zu dir) → Du bist ja …", "answer": "Du bist ja früh dran." },
+        { "prompt": "Du willst dich beim Gastgeber verabschieden und nennst den nächsten Morgen als Grund. → Morgen muss ich …", "answer": "Morgen muss ich früh raus." },
+        { "prompt": "Der Gast soll endlich gehen. (Gastgeber, nur durch eine Feststellung zur Uhrzeit) → Es ist schon …", "answer": "Es ist schon spät." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nicht ohne", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Herr Kolb hat eben geschrieben: Der Abend sei nicht ohne gewesen." },
+        { "who": "Lena", "de": "Nicht ohne? Das klingt fast nach einem Lob." },
+        { "who": "Max", "de": "Bei ihm schon. Und er schreibt, er komme gern bald wieder." },
+        { "who": "Lena", "de": "Hilfe. Und was hast du geantwortet?" },
+        { "who": "Max", "de": "Wir sollten das bei Gelegenheit wiederholen." },
+        { "who": "Lena", "de": "Gut gemacht. Das heißt ja: eher nicht." }
+      ],
+      "items": [
+        { "de": "Max will Herrn Kolb bald wieder einladen.", "answer": false },
+        { "de": "Lena versteht Max’ Antwort als höfliche Absage.", "answer": true },
+        { "de": "Herr Kolb hat den Abend gelobt.", "answer": true },
+        { "de": "Herr Kolb will nicht wiederkommen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Worauf wollen Sie hinaus?", "etwas durchblicken lassen", "abwiegeln", "Der Gedanke drängt sich auf.", "Wir sollten das bei Gelegenheit wiederholen."],
+      "right": ["so tun, als sei es nicht schlimm", "Er kommt einem fast von selbst in den Kopf.", "Was meinen Sie eigentlich damit?", "eine höfliche Absage", "andeuten, ohne es offen zu sagen"],
+      "answers": [2, 4, 0, 1, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Anspielung", "cue": "Man meint etwas Bestimmtes, sagt es aber nur durch einen Hinweis." },
+        { "de": "Wortspiel", "cue": "Ein Witz, der zwei Bedeutungen desselben Klangs ausnutzt." },
+        { "de": "Gastgeber", "cue": "Er hat eingeladen und sorgt am Abend für alle." },
+        { "de": "Serviette", "cue": "Ein Tuch aus Papier oder Stoff, mit dem man sich beim Essen den Mund abwischt." },
+        { "de": "Litotes", "cue": "Eine Redefigur: Man verneint das Gegenteil, um etwas Positives zu sagen." },
+        { "de": "Contenance", "cue": "Die ruhige Haltung, die man behält, obwohl einen etwas ärgert." },
+        { "de": "Schale", "cue": "Eine runde Schüssel, in die man Obst legt." },
+        { "de": "Garderobe", "cue": "Hier hängt man im Flur seine Jacke auf." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir wünschen Ihnen für die Zukunft alles Gute. (Nachricht an Herrn Kessler, du) → Wir wünschen dir …", "answer": "Wir wünschen dir für die Zukunft alles Gute." },
+        { "prompt": "Gehen Sie nach Hause. (Bitte an einen guten Freund, höflich verpackt, du) → Ich will dich nicht länger …", "answer": "Ich will dich nicht länger aufhalten." },
+        { "prompt": "Herr Kessler hat sein Arbeitsverhältnis zum Monatsende beendet. (Nachricht an eine Kollegin, locker) → Herr Kessler hört …", "answer": "Herr Kessler hört zum Monatsende auf." },
+        { "prompt": "Gastgeber schickt Gast nach Hause (Schlagzeile, als ganzer Satz) → Der Gastgeber hat …", "answer": "Der Gastgeber hat den Gast nach Hause geschickt." },
+        { "prompt": "Ganz schön frisch hier. (Nachricht an Herrn Kolb, der am offenen Fenster sitzt, ganz direkt, Sie) → Bitte machen Sie …", "answer": "Bitte machen Sie das Fenster zu." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Die", "Der"], "after": "Leiter lehnt an der Wand, ein Mann steigt hinauf.", "answer": "Die" },
+        { "before": "Im Gebirge liegt", "options": ["der", "die"], "after": "See still; das Meer ist weit weg.", "answer": "der" },
+        { "before": "Bei der Hochzeit spielte", "options": ["das", "die"], "after": "Band bis zum Morgen.", "answer": "die" },
+        { "before": "Der Fahrer gab", "options": ["das", "die"], "after": "Steuer keinen Augenblick aus der Hand.", "answer": "das" },
+        { "before": "Wenn er sagt, der Weg sei „nicht ganz ungefährlich“, dann rät er", "options": ["davon ab", "dazu"], "after": ".", "answer": "davon ab" },
+        { "before": "Wenn der Gast sagt: „Morgen muss ich früh raus“, will er", "options": ["bleiben", "aufbrechen"], "after": ".", "answer": "aufbrechen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder in der Anrede. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Fahrer hielt die Steuer fest in der Hand.", "answer": "Der Fahrer hielt das Steuer fest in der Hand." },
+        { "prompt": "Ich verstehe nicht, wovon Sie hinauswollen.", "answer": "Ich verstehe nicht, worauf Sie hinauswollen." },
+        { "prompt": "Er schwieg sich von seinen Absichten aus.", "answer": "Er schwieg sich über seine Absichten aus." },
+        { "prompt": "Im Park stehen drei Banken, auf denen wir uns ausruhen.", "answer": "Im Park stehen drei Bänke, auf denen wir uns ausruhen." },
+        { "prompt": "Herr Aydin, ich will Sie nicht länger aufhalten, du hast ja morgen früh Dienst.", "answer": "Herr Aydin, ich will Sie nicht länger aufhalten, Sie haben ja morgen früh Dienst." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du bist Gast und willst gehen, ohne das Wort „gehen“ zu sagen. Fang an: Es ist …", "answer": "Es ist schon spät, und morgen muss ich früh raus." },
+        { "cue": "Ein Kollege macht einen überraschend guten Vorschlag. Lobe ihn mit „nicht unklug“.", "answer": "Das war nicht unklug." },
+        { "cue": "Jemand redet lange um den Brei herum. Frag ihn, was er eigentlich sagen will. Benutze „hinaus“.", "answer": "Worauf wollen Sie hinaus?" },
+        { "cue": "Eine Bekannte sagt zum Abschied: „Wir sollten das bei Gelegenheit wiederholen.“ Erkläre einem Freund, was sie wirklich meint.", "answer": "Sie meint es als höfliche Absage: Sie will wohl eher nicht wiederkommen." },
+        { "cue": "Erkläre den Unterschied zwischen „die Steuer“ und „das Steuer“.", "answer": "Die Steuer ist die Abgabe an den Staat, das Steuer ist das Lenkrad." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Ist ein Wink höflicher als ein offenes Wort? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Wink höflicher ist als ein offenes Wort, weil er dem Gast die Möglichkeit lässt, von selbst zu gehen. Als Beleg führe ich an, dass die meisten Gäste sofort verstehen, was „Es ist schon spät“ bedeutet, und dass niemand böse wird. Dagegen spricht allerdings, dass ein Gast wie Herr Kolb den Wink nicht hört, sodass am Ende alle mehr leiden als bei einem klaren Satz. Ich komme daher zu dem Schluss, dass man es zuerst mit einem Wink versuchen sollte und erst danach deutlich werden darf." }
+  ]
+}

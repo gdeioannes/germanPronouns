@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Das Übliche", "instruction": "Frau Huber kauft früh am Morgen ein. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Huber! Das Übliche?",
+        "Guten Morgen, Herr Yilmaz! Ja, bitte. Aber ist das Brot noch frisch?",
+        "Ganz frisch! Es kommt gerade aus dem Ofen.",
+        "Dann nehme ich zwei Brötchen und ein Roggenbrot.",
+        "Darf es sonst noch etwas sein?",
+        "Nein, das ist alles, danke. Bitte in Scheiben schneiden. Kann ich mit Karte zahlen?",
+        "Natürlich. Einen schönen Tag noch, Frau Huber!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ohne Artikel", "instruction": "Schreib Adjektiv und Nomen ohne Artikel. Achte auf die Frage in der ersten Spalte.",
+      "head": ["", "stark · Kaffee", "frisch · Milch", "frisch · Brot", "warm · Brötchen"],
+      "rows": [
+        ["Das ist …", "starker Kaffee", { "a": "frische Milch" }, { "a": "frisches Brot" }, { "a": "warme Brötchen" }],
+        ["Ich möchte …", { "a": "starken Kaffee" }, { "a": "frische Milch" }, "frisches Brot", { "a": "warme Brötchen" }],
+        ["Zusammen mit …", "starkem Kaffee", { "a": "frischer Milch" }, { "a": "frischem Brot" }, { "a": "warmen Brötchen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["gibt", "es", "warme", "Am", "Sonntag", "Brötchen", "mit", "süßer", "Marmelade", "."], "answer": "Am Sonntag gibt es warme Brötchen mit süßer Marmelade." },
+        { "tiles": ["macht", "früh", "besseres", ",", "Brot", "weil", "aufsteht", "Er", "er", "."], "answer": "Er macht besseres Brot, weil er früh aufsteht." },
+        { "tiles": ["im", "Bäckerei", "Wir", "beste", "kennen", "die", "Kiez", "."], "answer": "Wir kennen die beste Bäckerei im Kiez." },
+        { "tiles": ["kaufen", "Die", "dunkles", "Kunden", "Brot", "meisten", "."], "answer": "Die meisten Kunden kaufen dunkles Brot." },
+        { "tiles": ["Butter", "das", "schmeckt", "frischer", "Brot", "Mit", "am", "besten", "."], "answer": "Mit frischer Butter schmeckt das Brot am besten." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Früh in der Backstube", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["abwiegen", "knetet", "knusprig", "altbacken", "einfrieren", "aufbacken", "bestreichen", "saftig"],
+      "text": "Herr Yilmaz steht jeden Tag um vier Uhr in der Backstube. Zuerst will er das Mehl genau {1}. Dann {2} er den Teig mit den Händen. Am Morgen sind seine Brötchen außen {3} und innen weich. Brot von gestern ist oft {4}. Was vom Brot bleibt, kann man {5}, und es hält dann viele Wochen. Die Kunden können ihre Brötchen zu Hause kurz im Ofen {6}, dann schmecken sie wieder wie neu. Maya möchte ihr Brot am liebsten mit Butter {7}. Der Kuchen soll nicht trocken sein. Maya mag ihn schön {8}.",
+      "answers": ["abwiegen", "knetet", "knusprig", "altbacken", "einfrieren", "aufbacken", "bestreichen", "saftig"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib aus den Sätzen einen neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Butter ist frisch. Ich kaufe sie. → Ich kaufe …", "answer": "Ich kaufe frische Butter." },
+        { "prompt": "Das Brot ist besser als gestern. Ich nehme das Brot. → Ich nehme das …", "answer": "Ich nehme das bessere Brot." },
+        { "prompt": "Lena trinkt Tee mit Honig. Der Tee ist heiß, der Honig ist süß. → Lena trinkt …", "answer": "Lena trinkt heißen Tee mit süßem Honig." },
+        { "prompt": "Keine Bäckerei im Kiez ist besser als die von Herrn Yilmaz. → Herr Yilmaz hat …", "answer": "Herr Yilmaz hat die beste Bäckerei im Kiez." },
+        { "prompt": "Der Preis ist heute billiger. Wir zahlen den Preis. → Wir zahlen …", "answer": "Wir zahlen den billigeren Preis." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Eine Torte für Maya", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Morgen hat Maya Geburtstag. Ich will den besten Kuchen im Kiez kaufen." },
+        { "who": "Lena", "de": "Dann geh zu Herrn Yilmaz. Seine Torten sind die besten." },
+        { "who": "Max", "de": "Sind sie nicht auch die teuersten?" },
+        { "who": "Lena", "de": "Ja, aber der Kuchen in der Bäckerei am Bahnhof ist oft altbacken." },
+        { "who": "Max", "de": "Hm. Ich habe nur zwanzig Euro dabei." },
+        { "who": "Lena", "de": "Dann nimm nur ein Stück Torte, keine ganze. Und bring frische Brötchen für das Frühstück mit." }
+      ],
+      "items": [
+        { "de": "Max möchte die beste Torte kaufen, aber er hat nicht viel Geld.", "answer": true },
+        { "de": "Die Torten von Herrn Yilmaz sind die billigsten im Kiez.", "answer": false },
+        { "de": "Lena denkt, dass der Kuchen am Bahnhof nicht immer frisch ist.", "answer": true },
+        { "de": "Lena sagt, Max soll eine ganze Torte nehmen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was macht man damit?", "instruction": "Zieh eine Linie zwischen dem Ausdruck und dem Verb, das dazu passt.",
+      "left": ["den Teig mit den Händen", "das Mehl für den Kuchen", "die Brötchen im Ofen", "das Brot mit Butter", "den Laib für nächsten Monat"],
+      "right": ["bestreichen", "kneten", "einfrieren", "abwiegen", "aufbacken"],
+      "answers": [1, 3, 4, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Teig", "cue": "Man knetet ihn, bevor das Brot in den Ofen kommt." },
+        { "de": "Kruste", "cue": "Die harte, dunkle Seite außen am Brot." },
+        { "de": "Honig", "cue": "Süß und gelb. Man isst ihn auf dem Brötchen." },
+        { "de": "Mehl", "cue": "Man wiegt es ab, bevor man den Teig macht." },
+        { "de": "Theke", "cue": "Hier legt der Bäcker das Brot hin, und du bezahlst dort." },
+        { "de": "Laib", "cue": "Ein ganzes Brot, noch nicht in Scheiben geschnitten." },
+        { "de": "Brezel", "cue": "Braunes, salziges Gebäck. Man isst sie gern mit Butter." },
+        { "de": "Backstube", "cue": "Hier arbeitet der Bäcker früh am Morgen." },
+        { "de": "Sauerteig", "cue": "Roggenbrot braucht ihn, damit es kräftig schmeckt." },
+        { "de": "Marmelade", "cue": "Süß und rot, aus Erdbeeren oder Kirschen. Man isst sie auf dem Brötchen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du oder ihr wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Habt ihr heute noch frisches Brot?", "answer": "Haben Sie heute noch frisches Brot?" },
+        { "prompt": "Schick mir bitte dein Angebot.", "answer": "Schicken Sie mir bitte Ihr Angebot." },
+        { "prompt": "Komm doch mal vorbei! Wir freuen uns auf dich.", "answer": "Kommen Sie doch mal vorbei! Wir freuen uns auf Sie." },
+        { "prompt": "Können Sie mir zwei Brötchen geben?", "answer": "Kannst du mir zwei Brötchen geben?" },
+        { "prompt": "Wann öffnet Ihre Bäckerei am Sonntag?", "answer": "Wann öffnet deine Bäckerei am Sonntag?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welche Form passt?", "instruction": "Zwei Formen stehen zur Wahl. Kreise die richtige ein.",
+      "items": [
+        { "before": "Die", "options": ["meisten", "meiste"], "after": "Kunden kaufen am Morgen Brötchen.", "answer": "meisten" },
+        { "before": "Zum Frühstück trinke ich", "options": ["heißen", "heißer"], "after": "Kaffee.", "answer": "heißen" },
+        { "before": "Herr Yilmaz hat das", "options": ["beste", "bessere"], "after": "Brot in der ganzen Stadt.", "answer": "beste" },
+        { "before": "Dieses Brot ist", "options": ["besser", "beste"], "after": "als das von gestern.", "answer": "besser" },
+        { "before": "Ich esse Brot mit", "options": ["süßer", "süßem"], "after": "Marmelade.", "answer": "süßer" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler bei einer Endung oder einer Form. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich trinke gern heißer Kaffee.", "answer": "Ich trinke gern heißen Kaffee." },
+        { "prompt": "Zum Frühstück esse ich Brot mit süße Marmelade.", "answer": "Zum Frühstück esse ich Brot mit süßer Marmelade." },
+        { "prompt": "Das ist das bester Brot im Kiez.", "answer": "Das ist das beste Brot im Kiez." },
+        { "prompt": "Wir suchen eine gutere Bäckerei.", "answer": "Wir suchen eine bessere Bäckerei." },
+        { "prompt": "Mit warmen Brötchen und frische Butter beginnt der Tag.", "answer": "Mit warmen Brötchen und frischer Butter beginnt der Tag." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du stehst an der Theke. Kauf zwei Brötchen und ein dunkles Brot.", "answer": "Ich nehme zwei Brötchen und ein dunkles Brot, bitte." },
+        { "cue": "Du bist nicht sicher, ob das Brot frisch ist. Frag den Bäcker.", "answer": "Ist das Brot noch ganz frisch?" },
+        { "cue": "Du magst lieber weiches Brot. Sag das dem Bäcker.", "answer": "Ich möchte ein weicheres Brot, bitte." },
+        { "cue": "Eine Freundin fragt, was du zum Frühstück isst. Erzähl es.", "answer": "Ich esse am liebsten dunkles Brot mit frischer Butter." },
+        { "cue": "Erkläre einem Freund, warum die Bäckerei im Kiez die beste ist.", "answer": "Sie ist die beste, weil das Brot immer frisch und knusprig ist." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man Brot lieber beim Bäcker oder im Supermarkt kaufen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man Brot lieber beim Bäcker kaufen soll. Einerseits ist das Brot dort frischer und schmeckt besser. Ein Beispiel: Herr Yilmaz macht knuspriges Roggenbrot mit Sauerteig, und im Supermarkt gibt es das nicht. Deshalb gehe ich am Samstag immer in die Bäckerei, auch wenn sie teurer ist." }
+  ]
+}

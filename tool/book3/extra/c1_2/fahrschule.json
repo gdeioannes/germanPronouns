@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Fahrstunde vor der Prüfung", "instruction": "Herr Nowak übt mit seiner Fahrlehrerin. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Brandt. Heute klappt es hoffentlich mit dem Einparken.",
+        "Guten Morgen. Gestern haben Sie den toten Winkel übersehen, erinnern Sie sich?",
+        "Ja, leider. Ich habe den Poller nicht bemerkt und ihn umgefahren.",
+        "Das passiert vielen. Schauen Sie dieses Mal öfter in den Spiegel, bevor Sie einparken.",
+        "Gut. Und wenn der Gegenverkehr dichter wird?",
+        "Dann halten Sie Abstand und bleiben ruhig. Sie haben die Theorie ja auf Anhieb bestanden.",
+        "Stimmt. Dann versuche ich es jetzt. Bis später!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Was die Vorsilbe bringt", "instruction": "Ergänze das Verb mit Vorsilbe und sein Partizip. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "mit Vorsilbe", "Partizip", "Vorsilbe bedeutet"],
+      "rows": [
+        ["antworten", "beantworten", "beantwortet", "zielt auf ein Objekt"],
+        ["reichen", { "a": "erreichen" }, { "a": "erreicht" }, "erreicht etwas"],
+        ["kommen", { "a": "entkommen" }, { "a": "entkommen" }, "weg von"],
+        ["brechen", "zerbrechen", { "a": "zerbrochen" }, "in Stücke"],
+        ["laufen", { "a": "sich verlaufen" }, { "a": "verlaufen" }, "falsch, weg"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mach aus dem Relativsatz eine Wortgruppe vor dem Nomen. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Der Antrag, den man schon bearbeitet hat, liegt beim Chef. → Der schon …", "answer": "Der schon bearbeitete Antrag liegt beim Chef." },
+        { "prompt": "Den Pfosten, den der Fahrschüler umgefahren hat, ersetzt die Stadt. → Den vom Fahrschüler …", "answer": "Den vom Fahrschüler umgefahrenen Pfosten ersetzt die Stadt." },
+        { "prompt": "Die Fahrerlaubnis, die Maya erlangt hat, ist noch ganz neu. → Die von Maya …", "answer": "Die von Maya erlangte Fahrerlaubnis ist noch ganz neu." },
+        { "prompt": "Der Brief, der schon ins Deutsche übersetzt wurde, liegt vor. → Der schon …", "answer": "Der schon ins Deutsche übersetzte Brief liegt vor." },
+        { "prompt": "Die Gefahr, die der Fahrer verkannt hat, war groß. → Die vom Fahrer …", "answer": "Die vom Fahrer verkannte Gefahr war groß." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die dritte Prüfung, noch einmal", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["verkannt", "wegen", "obwohl", "erlangte", "entkamen", "dessen", "sich", "zu"],
+      "text": "Die dritte Prüfung begann im Nebel. Maya hatte die Gefahr im Kreisverkehr zunächst {1}. Sie fuhr langsam, {2} des starken Gegenverkehrs. Über die Landstraße {3} sie und Herr Sommer dem Stau. Herr Sommer, {4} Geduld groß ist, schwieg. Vorn stand der Pfosten; er bat sie, ihn {5} umfahren. Der Pfosten fiel, und ihre Hoffnungen haben {6} zerschlagen, {7} sie fast alles richtig gemacht hatte. Erst beim vierten Anlauf {8} sie die Fahrerlaubnis.",
+      "answers": ["verkannt", "wegen", "entkamen", "dessen", "zu", "sich", "obwohl", "erlangte"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz in der Form neu, die der Anfang verlangt.",
+      "items": [
+        { "prompt": "Maya erreicht ihr Ziel nicht. → Maya hat …", "answer": "Maya hat ihr Ziel nicht erreicht." },
+        { "prompt": "Der Gefangene entkommt dem Polizisten. → Der Gefangene ist …", "answer": "Der Gefangene ist dem Polizisten entkommen." },
+        { "prompt": "Die Behörde hat den Antrag bearbeitet. → Der Antrag ist von der Behörde …", "answer": "Der Antrag ist von der Behörde bearbeitet worden." },
+        { "prompt": "Max umgeht den Stau auf der Landstraße. Das hat er vor. → Max hat vor, den Stau …", "answer": "Max hat vor, den Stau auf der Landstraße zu umgehen." },
+        { "prompt": "Die Fähre setzt die Gäste ans andere Ufer über. → Die Fähre hat die Gäste …", "answer": "Die Fähre hat die Gäste ans andere Ufer übergesetzt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Prüfung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Und? Hat es dieses Mal geklappt?" },
+        { "who": "Maya", "de": "Nein. Ich habe den Pfosten umgefahren. Herr Sommer wollte, dass ich ihn umfahre, also außen herum." },
+        { "who": "Max", "de": "Aber beides schreibt man doch gleich!" },
+        { "who": "Maya", "de": "Eben. Der Prüfer hat hinten kein Wort gesagt, bis zum Schluss." },
+        { "who": "Max", "de": "Immerhin hat er dein Deutsch gelobt. Gibt es einen vierten Versuch?" },
+        { "who": "Maya", "de": "Ja, im März. Dieses Mal lasse ich mir vorher jedes Verb erklären." }
+      ],
+      "items": [
+        { "de": "Der Pfosten steht nach der Prüfung noch.", "answer": false },
+        { "de": "Maya hat das Verb anders verstanden als Herr Sommer.", "answer": true },
+        { "de": "Der Prüfer hat Mayas Deutsch kritisiert.", "answer": false },
+        { "de": "Maya will die Prüfung noch einmal machen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Verb und seiner einfachen Erklärung.",
+      "left": ["beeinträchtigen", "verkennen", "entgleisen", "erlangen", "sich zerschlagen"],
+      "right": ["von den Schienen springen", "etwas falsch beurteilen", "schlechter machen", "nach langer Mühe bekommen", "nicht so werden, wie man hofft"],
+      "answers": [2, 1, 0, 3, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pfosten", "cue": "Er steht fest im Boden, und an ihm hängt zum Beispiel ein Schild oder ein Tor." },
+        { "de": "Vorfahrt", "cue": "Wer sie hat, darf an einer Kreuzung zuerst weiter; die anderen müssen warten." },
+        { "de": "Fahrlehrer", "cue": "Er sitzt neben dem Schüler und erklärt, wie man richtig lenkt." },
+        { "de": "Beifahrer", "cue": "Er sitzt vorn im Auto, lenkt aber nicht und liest zum Beispiel die Karte." },
+        { "de": "Poller", "cue": "Er steht am Rand der Straße und hält Autos davon ab, dort zu parken." },
+        { "de": "Spiegel", "cue": "Man sieht darin, was hinter dem Auto passiert." },
+        { "de": "Unfall", "cue": "Zwei Autos stoßen zusammen, ohne dass es jemand wollte." },
+        { "de": "Stau", "cue": "Viele Autos stehen auf der Straße und kommen nicht weiter." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Fahrstunde fällt heute aus. Bitte melden Sie sich für einen neuen Termin. (Nachricht des Fahrlehrers an einen Fahrschüler, du) → Die Fahrstunde fällt heute aus. Melde …", "answer": "Die Fahrstunde fällt heute aus. Melde dich bitte für einen neuen Termin." },
+        { "prompt": "Hast du die Theorieprüfung bestanden? Dann schick uns bitte eine Kopie. (Brief der Fahrschule an einen Kunden, Sie) → Falls Sie …", "answer": "Falls Sie die Theorieprüfung bestanden haben, schicken Sie uns bitte eine Kopie." },
+        { "prompt": "Lkw durchbricht Absperrung (Schlagzeile, als ganzer Satz im Perfekt) → Ein Lkw hat …", "answer": "Ein Lkw hat die Absperrung durchbrochen." },
+        { "prompt": "Ich habe die Theorieprüfung auf Anhieb bestanden. (Bericht, ohne ich) → Die Theorieprüfung wurde …", "answer": "Die Theorieprüfung wurde auf Anhieb bestanden." },
+        { "prompt": "Bitte umfahren Sie die Baustelle weiträumig. (Nachricht an eine Freundin, du) → Umfahre die Baustelle …", "answer": "Umfahre die Baustelle bitte weiträumig." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise die Form ein, die zum Satz passt.",
+      "items": [
+        { "before": "Der Lkw hat den Poller erwischt, und jetzt liegt er flach am Boden: Der Lkw hat ihn", "options": ["umgefahren", "umfahren"], "after": ".", "answer": "umgefahren" },
+        { "before": "Wegen der Baustelle haben wir die Innenstadt", "options": ["umfahren", "umgefahren"], "after": ".", "answer": "umfahren" },
+        { "before": "Der Fährmann hat uns über den Fluss", "options": ["übergesetzt", "übersetzt"], "after": ".", "answer": "übergesetzt" },
+        { "before": "Die Lehrerin hat die Ausrede sofort", "options": ["durchschaut", "durchgeschaut"], "after": ".", "answer": "durchschaut" },
+        { "before": "Der Lkw hat die Absperrung", "options": ["durchbrochen", "durchgebrochen"], "after": ".", "answer": "durchbrochen" },
+        { "before": "Sie hat den Text", "options": ["umschrieben", "umgeschrieben"], "after": ", weil ihr das richtige Wort fehlte.", "answer": "umschrieben" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Max ist auf dem Weg zur Fahrschule verlaufen.", "answer": "Max hat sich auf dem Weg zur Fahrschule verlaufen." },
+        { "prompt": "Max hat den Stau auf der Landstraße umgegangen.", "answer": "Max hat den Stau auf der Landstraße umgangen." },
+        { "prompt": "Der Dieb ist der Polizei entkommt.", "answer": "Der Dieb ist der Polizei entkommen." },
+        { "prompt": "Sehr geehrter Herr Kolb, ich danke dir herzlich für den fairen Umgang.", "answer": "Sehr geehrter Herr Kolb, ich danke Ihnen herzlich für den fairen Umgang." },
+        { "prompt": "Die Vase ist beim Umzug zerbrechen.", "answer": "Die Vase ist beim Umzug zerbrochen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Erzähl einer Freundin, wie deine Prüfung ausgegangen ist. Benutze ein Verb mit be-, ver-, ent-, er- oder zer- im Perfekt.", "answer": "Beim vierten Anlauf habe ich die Prüfung endlich bestanden." },
+        { "cue": "Erkläre, woran man hört, ob „umfahren“ trennbar ist. Fang an: Wenn man die Vorsilbe betont, …", "answer": "Wenn man die Vorsilbe betont, ist das Verb trennbar: Er fährt den Pfosten um, dann liegt er auf der Straße." },
+        { "cue": "Du bist auf einer kleinen Straße gefahren, weil auf der Autobahn Stau war. Sag es im Perfekt mit einem Verb mit um-.", "answer": "Ich habe den Stau auf der Autobahn über die Landstraße umfahren." },
+        { "cue": "Du hast beim Einparken etwas falsch eingeschätzt. Sag einer Freundin, was du früher nicht gesehen hast. Benutze „verkennen“.", "answer": "Früher habe ich die Gefahr im toten Winkel verkannt." },
+        { "cue": "Es regnet stark. Erkläre deinem Beifahrer, warum du mehr Abstand hältst. Benutze „beeinträchtigen“.", "answer": "Starker Regen beeinträchtigt die Sicht, deshalb halte ich mehr Abstand zum Vordermann." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte ein Prüfer es beachten, wenn jemand bei der Fahrprüfung nur ein Wort falsch verstanden hat? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Ansicht nach sollte" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Dagegen lässt sich einwenden, dass" },
+        { "before": "Insgesamt halte ich" }
+      ],
+      "model": "Meiner Ansicht nach sollte ein Prüfer es beachten, wenn nur ein Wort falsch verstanden wurde und die Fahrt sicher bleibt. Dafür spricht, dass ein Wort wie „umfahren“ je nach Betonung das Gegenteil heißt und man es leicht verkennt. Dagegen lässt sich einwenden, dass im Verkehr jeder Satz sofort richtig verstanden werden muss, sonst gibt es einen Unfall. Insgesamt halte ich es für besser, wichtige Sätze vorher zu klären, statt später das Ergebnis zu ändern." }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "In der Apotheke", "instruction": "Herr Kern holt ein Medikament ab. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, ich möchte das von Dr. Weber verschriebene Medikament abholen.",
+        "Gern. Hier ist die Packung. Haben Sie noch Fragen zur Anwendung?",
+        "Die Beilage habe ich gelesen, aber manches ist kaum nachvollziehbar. Wie oft muss ich die Tablette einnehmen?",
+        "Die einzunehmende Dosis steht auf der Packung: eine Tablette nach dem Essen, einmal täglich.",
+        "Und wenn Nebenwirkungen auftreten?",
+        "Dann rufen Sie bitte Ihre Ärztin an. Solche Beschwerden klingen meist nach wenigen Tagen ab.",
+        "Danke, das ist überschaubar. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Relativsatz zum Partizip", "instruction": "Schreib die Wortgruppe mit einem Partizip vor dem Nomen. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Relativsatz", "Partizip vor dem Nomen"],
+      "rows": [
+        ["der Patient, der gerade schläft", "der gerade schlafende Patient"],
+        ["die Tablette, die verordnet wurde", { "a": "die verordnete Tablette" }],
+        ["die Patientin, die eben angekommen ist", { "a": "die eben angekommene Patientin" }],
+        ["das Medikament, das man einnehmen muss", { "a": "das einzunehmende Medikament" }],
+        ["die Schmerzen, die abklingen", { "a": "die abklingenden Schmerzen" }],
+        ["die Infusion, die man noch verabreichen muss", { "a": "die noch zu verabreichende Infusion" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Partizip, mal aus dem Partizip ein Nebensatz, mal aus einem ganzen Satz ein Adjektiv. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Die Dosis, die man täglich einnehmen muss, steht auf der Packung. → Die täglich …", "answer": "Die täglich einzunehmende Dosis steht auf der Packung." },
+        { "prompt": "Das Medikament, das Dr. Weber verordnet hat, ist gut verträglich. → Das von Dr. Weber …", "answer": "Das von Dr. Weber verordnete Medikament ist gut verträglich." },
+        { "prompt": "Die nach wenigen Tagen abklingenden Beschwerden sind harmlos. → Die Beschwerden, die …", "answer": "Die Beschwerden, die nach wenigen Tagen abklingen, sind harmlos." },
+        { "prompt": "Der Patient, der gestern im Krankenhaus angekommen ist, wartet noch. → Der gestern …", "answer": "Der gestern im Krankenhaus angekommene Patient wartet noch." },
+        { "prompt": "Man kann die Schmerzen nicht ertragen. → Die Schmerzen sind …", "answer": "Die Schmerzen sind unerträglich." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Was in der Beilage steht", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Rezept", "zumal", "auftreten", "unvermeidlich", "Angesichts", "von", "ab", "nach"],
+      "text": "Das Medikament ist nur auf {1} erhältlich. Die Ärztin verschreibt es gern, {2} seine Wirkung in mehreren Studien belegt ist. Trotzdem können Nebenwirkungen {3}, und vorhersagen lässt sich das nicht. Welche davon {4} sind, steht in der Packungsbeilage. {5} des hohen Alters mancher Patienten rät sie aber {6} einer höheren Dosis {7}. Die Tablette ist {8} dem Essen einzunehmen. Übrige Tabletten bringt man zur Apotheke zurück. Wer unsicher ist, fragt seinen Arzt oder Apotheker.",
+      "answers": ["Rezept", "zumal", "auftreten", "unvermeidlich", "Angesichts", "von", "ab", "nach"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Pack die Wortgruppe in einen Satz aus, oder nimm eine andere Form mit derselben Bedeutung. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die zu behandelnde Patientin ist über achtzig. → Die Patientin, die behandelt …", "answer": "Die Patientin, die behandelt werden muss, ist über achtzig." },
+        { "prompt": "Die von Dr. Weber verordneten Tabletten wirken schnell. → Die Tabletten, die Dr. Weber …", "answer": "Die Tabletten, die Dr. Weber verordnet hat, wirken schnell." },
+        { "prompt": "Man kann die Wirkung nicht vorhersagen. → Die Wirkung lässt sich …", "answer": "Die Wirkung lässt sich nicht vorhersagen." },
+        { "prompt": "Die Patientin, die gerade wartet, ist nervös. → Die gerade …", "answer": "Die gerade wartende Patientin ist nervös." },
+        { "prompt": "Man muss dem Patienten die Infusion verabreichen. → Dem Patienten ist die Infusion …", "answer": "Dem Patienten ist die Infusion zu verabreichen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Gelegentlich oder selten?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Opa Heinz hat gestern die erste Tablette genommen und ruft jetzt dauernd in der Apotheke an." },
+        { "who": "Lena", "de": "Warum? Hat er Nebenwirkungen?" },
+        { "who": "Max", "de": "Nein, aber in der Beilage steht: „Die gelegentlich auftretenden Kopfschmerzen sind unvermeidlich.“ Er fragt, ob „gelegentlich“ öfter vorkommt als „selten“." },
+        { "who": "Lena", "de": "Ja. Selten heißt fast nie, gelegentlich heißt ab und zu." },
+        { "who": "Max", "de": "Das habe ich ihm auch gesagt. Trotzdem will er erst mit Dr. Weber sprechen, bevor er die zweite nimmt." },
+        { "who": "Lena", "de": "Vernünftig. Gegen Kopfschmerzen hilft eine Beilage nicht, aber eine Frage an den Arzt vielleicht." }
+      ],
+      "items": [
+        { "de": "Opa Heinz hat bisher nur eine Tablette genommen.", "answer": true },
+        { "de": "Opa Heinz hat schon Nebenwirkungen bemerkt.", "answer": false },
+        { "de": "Nach Lenas Erklärung kommt „gelegentlich“ häufiger vor als „selten“.", "answer": true },
+        { "de": "Laut Beilage sind Kopfschmerzen ausgeschlossen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das Mittel ist gut verträglich.", "Das lässt sich nicht vorhersagen.", "Das ist mir nicht zuzumuten.", "Die Beschwerden klingen ab.", "Die Ärztin rät von dem Mittel ab."],
+      "right": ["Es wird langsam besser.", "Sie sagt: Nehmen Sie es lieber nicht.", "Es macht dem Körper kaum Probleme.", "Das ist zu viel verlangt.", "Man weiß vorher nicht, ob es passiert."],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Tablette", "cue": "Klein und rund, man nimmt sie mit einem Glas Wasser ein." },
+        { "de": "Spritze", "cue": "Damit bringt ein Arzt ein Mittel direkt in den Körper." },
+        { "de": "Dosis", "cue": "So viel von einem Mittel nimmt man auf einmal." },
+        { "de": "Wirkung", "cue": "Das Ergebnis, das ein Mittel im Körper hat." },
+        { "de": "Rezept", "cue": "Ohne dieses Blatt vom Arzt bekommt man manche Tabletten nicht." },
+        { "de": "Apotheke", "cue": "In diesem Geschäft bekommt man Tabletten und bringt den Rest zurück." },
+        { "de": "Therapie", "cue": "Man wählt sie, um eine Krankheit zu behandeln; sie dauert oft Wochen." },
+        { "de": "Genesung", "cue": "Die Zeit, in der ein Patient wieder gesund wird." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Tabletten sind nach dem Essen einzunehmen. (Zettel für deine Mutter, du) → Nimm die Tabletten …", "answer": "Nimm die Tabletten nach dem Essen ein." },
+        { "prompt": "Bei Schwindel ist die Tablette nicht einzunehmen. (Nachricht an deinen Bruder, du) → Nimm die Tablette nicht ein, wenn …", "answer": "Nimm die Tablette nicht ein, wenn du Schwindel hast." },
+        { "prompt": "Wenn die Beschwerden nicht abklingen, ist die Ärztin anzurufen. (Nachricht an eine Freundin, du) → Wenn deine Beschwerden nicht abklingen, ruf …", "answer": "Wenn deine Beschwerden nicht abklingen, ruf deine Ärztin an." },
+        { "prompt": "Neues Medikament ohne Rezept erhältlich (Schlagzeile, als ganzer Satz) → Ein neues Medikament ist …", "answer": "Ein neues Medikament ist ohne Rezept erhältlich." },
+        { "prompt": "Sag deiner Ärztin, welche Tabletten du einnimmst. (Hinweis der Praxis an die Patienten, Sie) → Bitte sagen Sie Ihrer …", "answer": "Bitte sagen Sie Ihrer Ärztin, welche Tabletten Sie einnehmen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die auf ihre Infusion", "options": ["wartende", "gewartete"], "after": "Patientin liest noch einmal die Beilage.", "answer": "wartende" },
+        { "before": "Der vor einer Stunde", "options": ["angekommene", "ankommende"], "after": "Patient wird sofort untersucht.", "answer": "angekommene" },
+        { "before": "Die Schwester", "options": ["verabreicht", "verordnet"], "after": "dem Patienten jetzt die Infusion.", "answer": "verabreicht" },
+        { "before": "Nach dem Eingriff darf die Patientin sofort nach Hause: Er wird", "options": ["ambulant", "stationär"], "after": "durchgeführt.", "answer": "ambulant" },
+        { "before": "Das Mittel ist nur auf Rezept", "options": ["erhältlich", "erhalten"], "after": ".", "answer": "erhältlich" },
+        { "before": "Die Dosis ist für Ältere", "options": ["bedenklich", "wirksam"], "after": ": Schon kleine Mengen können ernste Nebenwirkungen haben.", "answer": "bedenklich" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Wortbildung oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die teilgenommenen Personen bekamen eine Urkunde.", "answer": "Die teilnehmenden Personen bekamen eine Urkunde." },
+        { "prompt": "Sehr geehrte Frau Doktor, ich bitte dich um einen Termin.", "answer": "Sehr geehrte Frau Doktor, ich bitte Sie um einen Termin." },
+        { "prompt": "Die Wirkung der Tablette ist schon nach einer Stunde spürlich.", "answer": "Die Wirkung der Tablette ist schon nach einer Stunde spürbar." },
+        { "prompt": "Die Tabletten sind nach dem Essen zu einnehmen.", "answer": "Die Tabletten sind nach dem Essen einzunehmen." },
+        { "prompt": "Die gestern ankommende Patientin wartet schon.", "answer": "Die gestern angekommene Patientin wartet schon." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du erklärst deiner Tante, was in der Beilage „selten“ bedeutet. Fang an: Selten heißt …", "answer": "Selten heißt, dass die Nebenwirkung fast nie auftritt." },
+        { "cue": "Frau Huber fragt, welche Tabletten sie nehmen soll. Sag es mit einem Partizip. Fang an: Die von …", "answer": "Die von Dr. Weber verordneten Tabletten nehmen Sie nach dem Essen ein." },
+        { "cue": "Eine Schwester sucht die Patientin, die noch auf ihre Infusion wartet. Beschreib sie mit einem Partizip. Fang an: Die auf …", "answer": "Die auf ihre Infusion wartende Patientin liegt in Zimmer drei." },
+        { "cue": "Du verstehst die Beilage nicht. Sag deinem Arzt höflich, woran das liegt. Fang an: Diese Erklärung …", "answer": "Diese Erklärung ist für mich kaum nachvollziehbar." },
+        { "cue": "Eine Freundin fragt, ob sie das Mittel einfach so kaufen kann. Antworte mit „nur“ und „erhältlich“.", "answer": "Nein, das Mittel ist nur auf Rezept erhältlich." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Packungsbeilagen verständlicher geschrieben werden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Ansicht nach" },
+        { "before": "Ein Beispiel dafür ist, dass" },
+        { "before": "Man könnte einwenden, dass" },
+        { "before": "Deshalb bin ich überzeugt, dass" }
+      ],
+      "model": "Meiner Ansicht nach müssen Packungsbeilagen verständlicher werden, weil viele Patienten sie sonst nicht nachvollziehen können. Ein Beispiel dafür ist, dass selbst die regelmäßig einzunehmenden Tabletten nur in langen Nomengruppen erklärt werden. Man könnte einwenden, dass die Hersteller jede Nebenwirkung genau nennen müssen. Deshalb bin ich überzeugt, dass eine gute Beilage beides schaffen kann: vollständig und überschaubar zu sein." }
+  ]
+}

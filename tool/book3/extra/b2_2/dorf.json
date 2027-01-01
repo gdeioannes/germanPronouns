@@ -1,0 +1,478 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      2
+    ],
+    "rule2": [
+      4,
+      6
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Neuigkeiten vom Wirt",
+      "instruction": "Zwei Nachbarn tratschen am Abend. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Gerda! Hast du schon gehört? Der Wirt soll seine Kneipe verkaufen.",
+        "Wirklich? Wer hat dir das erzählt?",
+        "Die Nachbarin von gegenüber. Sie will es von seiner Schwester gehört haben.",
+        "Das würde ich nicht glauben. Die Schwester will ja schon alles gewusst haben.",
+        "Stimmt, das ist eigentlich nur Gerede. Aber jemand aus der Stadt soll auch schon in der Kneipe gewesen sein.",
+        "Dann frage ich den Wirt einfach selbst. Er steht ja jeden Abend hinter der Theke.",
+        "Gute Idee. Gute Nacht! Und sag ihm bloß nicht, dass ich es dir erzählt habe."
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "write",
+      "cols": 1,
+      "title": "Gerücht oder Behauptung?",
+      "instruction": "Schreib jeden Satz mit sollen (man sagt es) oder wollen (er sagt es selbst). Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Die Bäckerin ist sehr reich. (man sagt) → Die Bäckerin soll …",
+          "answer": "Die Bäckerin soll sehr reich sein."
+        },
+        {
+          "prompt": "Der Bürgermeister hat das Geld genommen. (man sagt) → Der Bürgermeister soll …",
+          "answer": "Der Bürgermeister soll das Geld genommen haben."
+        },
+        {
+          "prompt": "Die Mühle war früher eine Kneipe. (man sagt) → Die Mühle soll …",
+          "answer": "Die Mühle soll früher eine Kneipe gewesen sein."
+        },
+        {
+          "prompt": "Der Brunnen ist sehr alt. (man sagt) → Der Brunnen soll …",
+          "answer": "Der Brunnen soll sehr alt sein."
+        },
+        {
+          "prompt": "„Ich bin ein guter Koch.“ (der Wirt) → Der Wirt will …",
+          "answer": "Der Wirt will ein guter Koch sein."
+        },
+        {
+          "prompt": "„Ich habe nichts gesehen.“ (der Nachbar) → Der Nachbar will …",
+          "answer": "Der Nachbar will nichts gesehen haben."
+        },
+        {
+          "prompt": "„Ich war nie in der Kirche.“ (der Fremde) → Der Fremde will …",
+          "answer": "Der Fremde will nie in der Kirche gewesen sein."
+        },
+        {
+          "prompt": "„Ich kenne das Geheimnis.“ (die Bäckerin) → Die Bäckerin will …",
+          "answer": "Die Bäckerin will das Geheimnis kennen."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "build",
+      "title": "Sätze bauen",
+      "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        {
+          "tiles": [
+            "soll",
+            "Schauspieler",
+            "Fremde",
+            "ein",
+            "gewesen",
+            "Der",
+            "sein",
+            "."
+          ],
+          "answer": "Der Fremde soll ein Schauspieler gewesen sein."
+        },
+        {
+          "tiles": [
+            "will",
+            "Gestern",
+            "haben",
+            "sie",
+            "den",
+            "Fremden",
+            "gesehen",
+            "."
+          ],
+          "answer": "Gestern will sie den Fremden gesehen haben."
+        },
+        {
+          "tiles": [
+            "bleibt",
+            "Er",
+            ",",
+            "weil",
+            "er",
+            "halt müde",
+            "ist",
+            "."
+          ],
+          "answer": "Er bleibt, weil er halt müde ist."
+        },
+        {
+          "tiles": [
+            "erzählt",
+            "sich",
+            "Das",
+            "eben im",
+            "Dorf",
+            "man",
+            "."
+          ],
+          "answer": "Das erzählt man sich eben im Dorf."
+        },
+        {
+          "tiles": [
+            "soll",
+            "tuscheln",
+            "er",
+            ",",
+            "angeblich",
+            "reich",
+            "weil",
+            "sein",
+            "Alle",
+            "."
+          ],
+          "answer": "Alle tuscheln, weil er angeblich reich sein soll."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Der neue Arzt",
+      "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": [
+        "soll",
+        "will",
+        "leugnet",
+        "vermutet",
+        "ruhig",
+        "halt",
+        "bloß",
+        "schon"
+      ],
+      "text": "In Gönnersdorf spricht man nur über den neuen Arzt. Er {1} früher in einem Krankenhaus in München gearbeitet haben, erzählt man sich. Er selbst {2} nie in München gewesen sein und {3} alles. Die Bäckerin {4}, dass er vor einem Skandal weggelaufen ist, aber beweisen kann sie es nicht. Die Nachbarin sagt: „Hab keine Angst, du kannst ihn {5} fragen.“ Ihr Mann antwortet: „Das Dorf ist klein, da weiß {6} jeder alles.“ Zum Schluss sagt sie: „Erzähl das {7} nicht weiter! Er wird {8} bald ein guter Nachbar sein.“",
+      "answers": [
+        "soll",
+        "will",
+        "leugnet",
+        "vermutet",
+        "ruhig",
+        "halt",
+        "bloß",
+        "schon"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "write",
+      "cols": 1,
+      "title": "Sag es anders",
+      "instruction": "Schreib den Satz neu, mit sollen oder wollen. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Man sagt, der Wirt hat seine Kneipe verkauft. → Der Wirt soll …",
+          "answer": "Der Wirt soll seine Kneipe verkauft haben."
+        },
+        {
+          "prompt": "Der Bürgermeister sagt: „Ich habe das Geld nie gesehen.“ → Der Bürgermeister will …",
+          "answer": "Der Bürgermeister will das Geld nie gesehen haben."
+        },
+        {
+          "prompt": "Man erzählt sich, die Mühle ist über hundert Jahre alt. → Die Mühle soll …",
+          "answer": "Die Mühle soll über hundert Jahre alt sein."
+        },
+        {
+          "prompt": "Die Kundin behauptet, sie hat den Brief nicht gelesen. → Die Kundin will …",
+          "answer": "Die Kundin will den Brief nicht gelesen haben."
+        },
+        {
+          "prompt": "Man sagt, sein Vater war Bürgermeister. → Sein Vater soll …",
+          "answer": "Sein Vater soll Bürgermeister gewesen sein."
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Die Rollläden waren unten",
+      "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Klaus",
+      "lines": [
+        {
+          "who": "Jutta",
+          "de": "Hast du die Bäckerei heute gesehen? Sie war zu."
+        },
+        {
+          "who": "Klaus",
+          "de": "Ja. Die Bäckerin soll im Krankenhaus sein, sagt meine Frau."
+        },
+        {
+          "who": "Jutta",
+          "de": "Das will meine Schwester auch gehört haben. Aber bestätigen kann das keiner."
+        },
+        {
+          "who": "Klaus",
+          "de": "Eben. Ich habe die Bäckerin gestern noch gesehen. Sie hat gelacht und Brötchen verkauft."
+        },
+        {
+          "who": "Jutta",
+          "de": "Dann ist sie wohl nur im Urlaub. Sie wollte ja schon lange ans Meer."
+        },
+        {
+          "who": "Klaus",
+          "de": "Sag das bloß nicht weiter, sonst soll sie morgen schon auf einer Yacht wohnen."
+        }
+      ],
+      "items": [
+        {
+          "de": "Klaus glaubt dem Gerücht vom Krankenhaus nicht.",
+          "answer": true
+        },
+        {
+          "de": "Jutta hat die Bäckerin selbst im Krankenhaus gesehen.",
+          "answer": false
+        },
+        {
+          "de": "Jutta vermutet, dass die Bäckerin Urlaub macht.",
+          "answer": true
+        },
+        {
+          "de": "Die Bäckerei war auch gestern zu.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "match",
+      "title": "Wörter, die zusammengehören",
+      "instruction": "Zieh eine Linie zwischen den Satzteilen, die zusammen passen.",
+      "left": [
+        "Im Dorf hat sich jede Neuigkeit",
+        "Der Postbote hat das Geheimnis",
+        "Vor der Kirche tuscheln",
+        "Der Fremde leugnet,",
+        "Die Bäckerin sieht den Fremden"
+      ],
+      "right": [
+        "zwei Nachbarinnen.",
+        "misstrauisch an.",
+        "versehentlich ausgeplaudert.",
+        "jemals einen Roman geschrieben zu haben.",
+        "schnell herumgesprochen."
+      ],
+      "answers": [
+        4,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        {
+          "de": "Wahrheit",
+          "cue": "Das Gegenteil einer Lüge."
+        },
+        {
+          "de": "Geheimnis",
+          "cue": "Etwas, das niemand erfahren soll."
+        },
+        {
+          "de": "Fremde",
+          "cue": "Ein Mensch, den im Dorf noch keiner kennt."
+        },
+        {
+          "de": "Hecke",
+          "cue": "Eine Reihe dichter Büsche am Rand eines Gartens."
+        },
+        {
+          "de": "Getuschel",
+          "cue": "Leises Reden, das andere nicht hören sollen."
+        },
+        {
+          "de": "Andeutung",
+          "cue": "Man sagt nicht alles, sondern lässt andere nur erkennen, was man meint."
+        },
+        {
+          "de": "Misstrauen",
+          "cue": "Man glaubt einem Menschen nicht und wird vorsichtig."
+        },
+        {
+          "de": "Brunnen",
+          "cue": "Auf dem Dorfplatz holt man daraus Wasser."
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "cols": 1,
+      "title": "Formell oder locker?",
+      "instruction": "Schreib den Satz in der anderen Form: du oder Sie, Amtsstil oder Gespräch. Der Anfang steht schon da.",
+      "items": [
+        {
+          "prompt": "Gib deine Meldung bitte bis Donnerstag im Gemeindeamt ab. → Bitte geben Sie …",
+          "answer": "Bitte geben Sie Ihre Meldung bis Donnerstag im Gemeindeamt ab."
+        },
+        {
+          "prompt": "Wir bitten Sie, die Verspätung zu entschuldigen. → Bitte entschuldige …",
+          "answer": "Bitte entschuldige die Verspätung."
+        },
+        {
+          "prompt": "Kannst du mir sagen, ob das Gemeindeamt heute offen ist? → Können Sie …",
+          "answer": "Können Sie mir sagen, ob das Gemeindeamt heute offen ist?"
+        },
+        {
+          "prompt": "Ich bitte Sie, die Anzeige nicht zu spät abzugeben. → Gib die Anzeige bitte …",
+          "answer": "Gib die Anzeige bitte nicht zu spät ab."
+        },
+        {
+          "prompt": "Das Blatt gibt es halt nur sonntags. → Das Blatt erscheint …",
+          "answer": "Das Blatt erscheint nur sonntags."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "circle",
+      "title": "Welches Wort passt?",
+      "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        {
+          "before": "Die Bäckerin sagt selbst: Sie",
+          "options": [
+            "soll",
+            "will"
+          ],
+          "after": "die beste Bäckerin der Eifel sein.",
+          "answer": "will"
+        },
+        {
+          "before": "Man erzählt sich, der Pfarrer",
+          "options": [
+            "soll",
+            "will"
+          ],
+          "after": "früher Koch gewesen sein.",
+          "answer": "soll"
+        },
+        {
+          "before": "Du darfst",
+          "options": [
+            "ruhig",
+            "bloß"
+          ],
+          "after": "noch ein Brötchen nehmen, es sind genug da.",
+          "answer": "ruhig"
+        },
+        {
+          "before": "Komm",
+          "options": [
+            "ruhig",
+            "bloß"
+          ],
+          "after": "nicht zu spät zur Versammlung!",
+          "answer": "bloß"
+        },
+        {
+          "before": "Im Winter ist in der Eifel nichts los. So ist das",
+          "options": [
+            "halt",
+            "bloß"
+          ],
+          "after": "auf dem Dorf.",
+          "answer": "halt"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "cols": 1,
+      "title": "Finde den Fehler",
+      "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        {
+          "prompt": "Die Bäckerin soll ihre Bäckerei verkauft sein.",
+          "answer": "Die Bäckerin soll ihre Bäckerei verkauft haben."
+        },
+        {
+          "prompt": "Er will das Geheimnis nie gekannt zu haben.",
+          "answer": "Er will das Geheimnis nie gekannt haben."
+        },
+        {
+          "prompt": "Sie soll gestern im Dorf ankommen sein.",
+          "answer": "Sie soll gestern im Dorf angekommen sein."
+        },
+        {
+          "prompt": "Komm doch vorbei mal!",
+          "answer": "Komm doch mal vorbei!"
+        },
+        {
+          "prompt": "Er soll hat viel Geld.",
+          "answer": "Er soll viel Geld haben."
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        {
+          "cue": "Erzähl, was man im Dorf über den Fremden sagt. Fang an: Der Fremde soll …",
+          "answer": "Der Fremde soll früher Schauspieler gewesen sein."
+        },
+        {
+          "cue": "Der Wirt sagt: „Ich habe nie etwas gewusst.“ Gib es weiter, ohne dass du ihm glaubst.",
+          "answer": "Der Wirt will nie etwas gewusst haben."
+        },
+        {
+          "cue": "Jemand erzählt dir ein Gerücht. Du glaubst es nicht und sagst das höflich.",
+          "answer": "Das kann ich nicht bestätigen. Das ist doch nur Gerede."
+        },
+        {
+          "cue": "Du hast einer Freundin ein Geheimnis erzählt. Bitte sie, es für sich zu behalten.",
+          "answer": "Erzähl das bloß nicht weiter!"
+        },
+        {
+          "cue": "Dein Gast sieht den Kuchen an, nimmt aber nichts. Fordere ihn freundlich auf, noch ein Stück zu nehmen.",
+          "answer": "Nimm ruhig noch ein Stück Kuchen!"
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Deine Meinung",
+      "instruction": "Ist Klatsch im Dorf harmlos oder gefährlich? Schreib vier Sätze.",
+      "items": [
+        {
+          "before": "Ich finde, dass"
+        },
+        {
+          "before": "Einerseits"
+        },
+        {
+          "before": "Ein Beispiel:"
+        },
+        {
+          "before": "Deshalb"
+        }
+      ],
+      "model": "Ich finde, dass Klatsch nicht harmlos ist. Einerseits hält er ein Dorf zusammen, weil jeder etwas zu erzählen hat. Ein Beispiel: Der Fremde in der Mühle soll reich sein, obwohl niemand es bestätigen kann, und schon wächst das Misstrauen der Nachbarschaft. Deshalb frage ich immer nach, wer etwas erzählt hat, bevor ich es glaube."
+    }
+  ]
+}

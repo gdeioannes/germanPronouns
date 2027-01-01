@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Gleis", "instruction": "Jonas fährt ab, seine Mutter bringt ihn zum Zug. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Dein Zug fährt gleich, Jonas. Hast du alles?",
+        "Ja, Mama. Pass, Fahrkarte, Handy. Ich habe nichts vergessen.",
+        "Schreib mir, wenn du angekommen bist.",
+        "Mach ich. Ich melde mich, sobald ich in München bin.",
+        "Und lass von dir hören, auch wenn du viel zu tun hast!",
+        "Klar. Du wirst mir sehr fehlen. Bis bald!",
+        "Komm gut an, Jonas! Mach’s gut!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Jetzt und damals", "instruction": "Schreib die fehlenden Satzteile. Denk an die Vergangenheit.",
+      "head": ["Jetzt", "Damals: wenn …", "dann …"],
+      "rows": [
+        ["Wenn ich Geld hätte, würde ich dich besuchen.", "Wenn ich Geld gehabt hätte,", "hätte ich dich besucht."],
+        ["Wenn ich müde wäre, würde ich schlafen.", { "a": "Wenn ich müde gewesen wäre," }, { "a": "hätte ich geschlafen." }],
+        ["Wenn du hier wärst, würde ich lachen.", { "a": "Wenn du hier gewesen wärst," }, { "a": "hätte ich gelacht." }],
+        ["Wenn wir Zeit hätten, würden wir bleiben.", { "a": "Wenn wir Zeit gehabt hätten," }, { "a": "wären wir geblieben." }],
+        ["Wenn ich Heimweh hätte, würde ich zurückkommen.", { "a": "Wenn ich Heimweh gehabt hätte," }, { "a": "wäre ich zurückgekommen." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["fuhr", "Nachdem", "gewinkt", "der", "wir", ",", "Zug", "hatten", "ab", "."], "answer": "Nachdem wir gewinkt hatten, fuhr der Zug ab." },
+        { "tiles": ["würde", "Wenn", "Heimweh", "ich", ",", "ich", "zurückkommen", "hätte", "."], "answer": "Wenn ich Heimweh hätte, würde ich zurückkommen." },
+        { "tiles": ["nur", "Hätte", "Deutsch", "gelernt", "mehr", "ich", "!"], "answer": "Hätte ich nur mehr Deutsch gelernt!" },
+        { "tiles": ["wohnte ich", "Als ich", "klein", "in", ",", "Berlin", "war", "."], "answer": "Als ich klein war, wohnte ich in Berlin." },
+        { "tiles": ["sobald", "Ich", "dir", ",", "angekommen", "ich", "schreibe", "bin", "."], "answer": "Ich schreibe dir, sobald ich angekommen bin." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Brief an die Oma", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["als", "nachdem", "bevor", "während", "seit", "vor", "weil", "damit"],
+      "text": "Liebe Oma, ich erinnere mich an den Abend, {1} ich in Köln ankam. Alles war neu. Du hattest mir gesagt, ich soll Deutsch lernen. Ich zog in die Stadt, und {2} ich mein Studium beendet hatte, fand ich eine Stelle. Ich hatte Deutsch gelernt, {3} ich in die Stadt kam. Jeden Abend lernte ich, {4} meine Kollegen schon zu Hause waren. Ich wohne {5} drei Jahren hier, und ich bekam {6} zwei Jahren meinen Pass. Ich bleibe hier, {7} ich mich schon lange zu Hause fühle. Ich schreibe dir oft, {8} du mich nicht vergisst. Deine Ivana",
+      "answers": ["als", "nachdem", "bevor", "während", "seit", "vor", "weil", "damit"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Die ersten Wörter stehen schon da.",
+      "items": [
+        { "prompt": "Ich habe 2018 mein Abitur gemacht. (für den Lebenslauf) → 2018 machte …", "answer": "2018 machte ich mein Abitur." },
+        { "prompt": "Ich habe keine Zeit und bleibe nicht. → Wenn ich Zeit hätte, …", "answer": "Wenn ich Zeit hätte, würde ich bleiben." },
+        { "prompt": "Ich hatte kein Geld und blieb nicht. → Wenn ich Geld gehabt hätte, …", "answer": "Wenn ich Geld gehabt hätte, wäre ich geblieben." },
+        { "prompt": "Ich bin nicht mehr bei dir. → Wäre ich doch noch …", "answer": "Wäre ich doch noch bei dir!" },
+        { "prompt": "Ich lernte Deutsch. Danach kam ich nach Köln. → Nachdem ich …", "answer": "Nachdem ich Deutsch gelernt hatte, kam ich nach Köln." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Bis zum Bahnsteig", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Mein Zug fährt morgen um sieben. Kommst du zum Bahnsteig?" },
+        { "who": "Lena", "de": "Hätte ich morgen nicht die Prüfung, würde ich dich bis Hamburg begleiten. Ich habe dir aber einen Kuchen gemacht." },
+        { "who": "Max", "de": "Schade! Aber ich freue mich auf den Kuchen." },
+        { "who": "Lena", "de": "Dann komme ich eben um halb sieben und bringe ihn mit. Schreib mir, wenn du angekommen bist." },
+        { "who": "Max", "de": "Mach ich. Und du? Lass auch mal von dir hören!" },
+        { "who": "Lena", "de": "Ich melde mich, sobald die Prüfung vorbei ist. Du wirst mir fehlen." }
+      ],
+      "items": [
+        { "de": "Lena fährt mit Max nach Hamburg.", "answer": false },
+        { "de": "Lena hat morgen eine Prüfung.", "answer": true },
+        { "de": "Lena kommt vor der Abfahrt zum Bahnsteig.", "answer": true },
+        { "de": "Lena möchte, dass Max sich nicht meldet.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["einen Lebenslauf", "das Abitur", "Heimweh", "Abschied", "ein Zeugnis"],
+      "right": ["haben", "nehmen", "schreiben", "bekommen", "machen"],
+      "answers": [2, 4, 0, 1, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Lebenslauf", "cue": "Eine Liste deiner Schulen und Stellen, für eine Firma." },
+        { "de": "Zeugnis", "cue": "Das Papier mit deinen Noten am Ende der Schule." },
+        { "de": "Abschied", "cue": "Der Moment, in dem man Tschüss sagt und geht." },
+        { "de": "Heimweh", "cue": "Du bist weit weg und möchtest nach Hause." },
+        { "de": "Bahnsteig", "cue": "Dort wartest du auf den Zug." },
+        { "de": "Umzug", "cue": "Du nimmst alles mit und wohnst danach an einem anderen Ort." },
+        { "de": "Andenken", "cue": "Ein kleines Ding, das dich an eine Reise erinnert." },
+        { "de": "Abitur", "cue": "Die Prüfung am Ende der Schulzeit, danach kann man studieren." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus gesprochen wird geschrieben, aus geschrieben wird gesprochen, aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Ich habe 2012 meine Ausbildung gemacht. (für den Lebenslauf)", "answer": "2012 machte ich meine Ausbildung." },
+        { "prompt": "Im Sommer 2020 zog ich nach Berlin. (im Gespräch) → Im Sommer 2020 bin …", "answer": "Im Sommer 2020 bin ich nach Berlin gezogen." },
+        { "prompt": "Nach dem Abitur habe ich ein Jahr gearbeitet. (für den Lebenslauf)", "answer": "Nach dem Abitur arbeitete ich ein Jahr." },
+        { "prompt": "Darf ich Ihnen meinen Lebenslauf schicken?", "answer": "Darf ich dir meinen Lebenslauf schicken?" },
+        { "prompt": "Ich habe dir meine Adresse geschickt.", "answer": "Ich habe Ihnen meine Adresse geschickt." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Wenn ich Zeit", "options": ["hätte", "hatte"], "after": ", würde ich bleiben.", "answer": "hätte" },
+        { "before": "Als ich klein", "options": ["war", "wäre"], "after": ", wohnte ich in Köln.", "answer": "war" },
+        { "before": "Wenn ich Geld gehabt hätte,", "options": ["wäre", "würde"], "after": "ich geblieben.", "answer": "wäre" },
+        { "before": "Maya fehlt", "options": ["uns", "wir"], "after": "sehr.", "answer": "uns" },
+        { "before": "Vorher", "options": ["hatte", "war"], "after": "ich drei Jahre in Berlin gearbeitet.", "answer": "hatte" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wenn ich mehr Zeit hätte, ich würde bleiben.", "answer": "Wenn ich mehr Zeit hätte, würde ich bleiben." },
+        { "prompt": "Wenn ich es gewusst habe, wäre ich geblieben.", "answer": "Wenn ich es gewusst hätte, wäre ich geblieben." },
+        { "prompt": "Hätte ich doch mehr Deutsch lernen!", "answer": "Hätte ich doch mehr Deutsch gelernt!" },
+        { "prompt": "Du fehlst mich sehr.", "answer": "Du fehlst mir sehr." },
+        { "prompt": "Mit achtzehn machte ich das Abitur, und dann ziehe ich nach Köln.", "answer": "Mit achtzehn machte ich das Abitur, und dann zog ich nach Köln." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Dein Zug fährt ab, deine Freundin bleibt am Bahnsteig. Sag ihr, dass du sie vermissen wirst.", "answer": "Du wirst mir fehlen." },
+        { "cue": "Erzähl in einem Satz, wo du zur Schule gingst.", "answer": "Ich ging in Ulm zur Schule." },
+        { "cue": "Erzähl, was du machtest, nachdem du die Schule beendet hattest.", "answer": "Nachdem ich die Schule beendet hatte, machte ich eine Ausbildung." },
+        { "cue": "Sag, was du tun würdest, wenn du mehr Zeit hättest.", "answer": "Wenn ich mehr Zeit hätte, würde ich länger bleiben." },
+        { "cue": "Erkläre, was du damals anders gemacht hättest.", "answer": "Ich hätte früher Deutsch gelernt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man für eine Arbeit seine Heimat verlassen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man für eine gute Arbeit seine Heimat verlassen darf. Einerseits ist ein Neuanfang eine große Gelegenheit. Ein Beispiel: Maya kam vor drei Jahren nach Deutschland und lernte eine neue Sprache. Deshalb würde ich es wieder tun, aber ich würde oft nach Hause schreiben." }
+  ]
+}

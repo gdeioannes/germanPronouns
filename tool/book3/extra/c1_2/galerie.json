@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Gespräch zur Eröffnung", "instruction": "Frau Dr. Blum spricht mit dem Galeristen Herrn Brandt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Frau Dr. Blum. Schön, dass Sie zur Vernissage gekommen sind.",
+        "Guten Abend, Herr Brandt. Ich bin auf Ihre neue Ausstellung gespannt. Worum geht es?",
+        "Um zwölf Installationen, die sich mit der Gegenwart auseinandersetzen. Was halten Sie vom ersten Exponat?",
+        "Ein gewagtes Konzept. Gelinde gesagt, noch etwas unausgegoren.",
+        "Das höre ich nicht zum ersten Mal. Aber wirkt das Gesamtbild nicht stimmig?",
+        "Doch, das Gesamtbild schon. Man kann es durchaus so sehen, aber die Farbwahl überzeugt mich nicht.",
+        "Vielen Dank für die ehrliche Einschätzung. Darf ich Ihnen noch ein Glas Wein bringen?"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Verb, Nomen, Präposition", "instruction": "Schreib das Nomen mit Artikel und die Präposition, die dazugehört. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb mit Präposition", "Nomen", "Präposition"],
+      "rows": [
+        ["sich begeistern für", "die Begeisterung", "für"],
+        ["anspielen auf", { "a": "die Anspielung" }, { "a": "auf" }],
+        ["sich auseinandersetzen mit", { "a": "die Auseinandersetzung" }, { "a": "mit" }],
+        ["kritisieren", { "a": "die Kritik" }, { "a": "an" }],
+        ["beeinflussen", { "a": "der Einfluss" }, { "a": "auf" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen mit Präposition, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil die Besucher sich für die Installation begeisterten, blieb die Galerie bis Mitternacht geöffnet. → Wegen der Begeisterung …", "answer": "Wegen der Begeisterung der Besucher für die Installation blieb die Galerie bis Mitternacht geöffnet." },
+        { "prompt": "Man kritisiert die Farbwahl, und das gefiel der Künstlerin nicht. → Die Kritik an …", "answer": "Die Kritik an der Farbwahl gefiel der Künstlerin nicht." },
+        { "prompt": "Die Auseinandersetzung des Künstlers mit der Leere überzeugt viele Betrachter. → Dass sich der Künstler …", "answer": "Dass sich der Künstler mit der Leere auseinandersetzt, überzeugt viele Betrachter." },
+        { "prompt": "Das Bild spielt auf den Hinterhof im November an, und das gefiel dem Galeristen. → Die Anspielung auf …", "answer": "Die Anspielung auf den Hinterhof im November gefiel dem Galeristen." },
+        { "prompt": "Dass der Kunstkritiker die Installation kritisiert, überrascht niemanden. → Die Kritik des Kunstkritikers an …", "answer": "Die Kritik des Kunstkritikers an der Installation überrascht niemanden." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Retrospektive wird besprochen", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Eindruck", "auseinander", "für", "Kritik", "obwohl", "beipflichtet", "gewissermaßen", "Anerkennung"],
+      "text": "Die Retrospektive der Künstlerin Clara Weiß hinterlässt einen zwiespältigen {1}. Der Kunstkritiker setzt sich in seiner Besprechung mit den grauen Leinwänden {2}, doch seine Begeisterung {3} die alten Gemälde bleibt groß. Seine {4} an der neuen Beleuchtung hält Frau Huber für überspitzt, {5} sie ihm sonst gern {6}. Die Leere in der Mitte der Ausstellung ist {7} ein Kommentar zur Gegenwart. Für ihren Mut verdient die Künstlerin {8}.",
+      "answers": ["Eindruck", "auseinander", "für", "Kritik", "obwohl", "beipflichtet", "gewissermaßen", "Anerkennung"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schwäche die Aussage ab, so wie man es auf einer Vernissage tut. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Installation ist misslungen. → Ich wage zu bezweifeln, dass …", "answer": "Ich wage zu bezweifeln, dass die Installation gelungen ist." },
+        { "prompt": "Das Gemälde gefällt niemandem. → Das Gemälde dürfte kaum …", "answer": "Das Gemälde dürfte kaum jemandem gefallen." },
+        { "prompt": "Das Konzept ist problematisch. → Das Konzept ist nicht ganz …", "answer": "Das Konzept ist nicht ganz unproblematisch." },
+        { "prompt": "Die Entscheidung stand schon fest. → Man könnte den Eindruck gewinnen, …", "answer": "Man könnte den Eindruck gewinnen, dass die Entscheidung schon feststand." },
+        { "prompt": "Das Urteil des Kritikers ist falsch. → Ich würde nicht ausschließen, …", "answer": "Ich würde nicht ausschließen, dass das Urteil des Kritikers falsch ist." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Vernissage", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Wie war Sinas Vernissage? Ich konnte leider nicht kommen." },
+        { "who": "Lena", "de": "Die meisten Gäste haben „bemerkenswert“ gesagt und sind schnell weitergegangen." },
+        { "who": "Maya", "de": "Das klingt nicht nach Begeisterung." },
+        { "who": "Lena", "de": "Eben. Nur Frau Huber war ehrlich: Sie fand das größte Bild furchtbar, weil es den Hinterhof im November so genau zeigt. Und sie hat es gekauft." },
+        { "who": "Maya", "de": "Furchtbar und gekauft? Dann hat es wohl gewirkt." },
+        { "who": "Lena", "de": "Sina sagt, das sei das beste Urteil des Abends gewesen." }
+      ],
+      "items": [
+        { "de": "Die meisten Gäste haben Sinas Werk mit einem höflichen, aber unklaren Wort bewertet.", "answer": true },
+        { "de": "Frau Huber fand das Bild furchtbar, weil es schlecht gemalt ist.", "answer": false },
+        { "de": "Maya war bei der Vernissage dabei.", "answer": false },
+        { "de": "Sina hält Frau Hubers Urteil für das beste des Abends.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Hut ab vor so viel Mut!", "Mit Verlaub, das halte ich für überschätzt.", "Das ist letztlich Geschmackssache.", "etwas schönreden", "Man kann es durchaus so sehen, aber …"],
+      "right": ["Ich stimme nicht ganz zu.", "Das verdient großen Respekt.", "es besser darstellen, als es ist", "Bei allem Respekt: Ich finde es weniger wert, als man sagt.", "Darüber lässt sich nicht objektiv entscheiden."],
+      "answers": [1, 3, 4, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vernissage", "cue": "Hier sehen geladene Gäste eine Ausstellung zum ersten Mal." },
+        { "de": "Leinwand", "cue": "Auf diesen gespannten Stoff malt der Künstler sein Bild." },
+        { "de": "Pinsel", "cue": "Damit trägt der Maler die Farbe auf." },
+        { "de": "Galerist", "cue": "Er verkauft Kunst in seinen Räumen und glaubt an seine Maler." },
+        { "de": "Exponat", "cue": "Es steht hinter Glas in einer Schau und darf nicht berührt werden." },
+        { "de": "Betrachter", "cue": "Er steht vor dem Bild und schaut es sich lange an." },
+        { "de": "Vitrine", "cue": "In diesem Schrank aus Glas liegen Dinge, die niemand anfassen soll." },
+        { "de": "Gemälde", "cue": "Ein Kunstwerk aus Farben, das an der Wand hängt und meist einen Rahmen hat." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir bitten die Besucher, die Exponate nicht zu berühren. (Zettel an der Vitrine, als Bitte an den Besucher, Sie) → Bitte berühren Sie …", "answer": "Bitte berühren Sie die Exponate nicht." },
+        { "prompt": "Bitte lassen Sie Ihren Mantel an der Garderobe. (Nachricht von Lena an einen Freund, du) → Lass deinen Mantel bitte …", "answer": "Lass deinen Mantel bitte an der Garderobe." },
+        { "prompt": "Kannst du mir sagen, wann die Vernissage beginnt? (Anfrage an die Galerie, Sie, höflich) → Könnten Sie mir bitte sagen, …", "answer": "Könnten Sie mir bitte sagen, wann die Vernissage beginnt?" },
+        { "prompt": "Große Retrospektive für Sinas Lehrer (Schlagzeile, als ganzer Satz) → Das Museum widmet …", "answer": "Das Museum widmet Sinas Lehrer eine große Retrospektive." },
+        { "prompt": "Ich finde das Bild, ehrlich gesagt, ein bisschen zu grau. (Kritik in der Zeitung, vorsichtig, mit „eher“) → Das Bild wirkt vielleicht …", "answer": "Das Bild wirkt vielleicht eher zu grau." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Mit Zahlen lässt sich das Argument des Kritikers leicht", "options": ["entkräften", "beipflichten"], "after": ".", "answer": "entkräften" },
+        { "before": "Die Galeristin sagt, die Idee sei gut, das Konzept aber noch", "options": ["unausgegoren", "wegweisend"], "after": ".", "answer": "unausgegoren" },
+        { "before": "Frau Huber", "options": ["pflichtet", "grenzt"], "after": "dem Kunstkritiker ausnahmsweise bei.", "answer": "pflichtet" },
+        { "before": "Viele junge Künstler folgen diesem Werk, es gilt als", "options": ["wegweisend", "unausgegoren"], "after": ".", "answer": "wegweisend" },
+        { "before": "Wer „nicht ganz schlecht“ sagt und „sehr gut“ meint, übt sich im", "options": ["Understatement", "Eindruck"], "after": ".", "answer": "Understatement" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler, der sich mit einem Wort beheben lässt. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sinas Begeisterung an die Bilder ihres Lehrers ist groß.", "answer": "Sinas Begeisterung für die Bilder ihres Lehrers ist groß." },
+        { "prompt": "Der Künstler setzt sich mit die Leere auseinander.", "answer": "Der Künstler setzt sich mit der Leere auseinander." },
+        { "prompt": "Mich überzeugt vor allem der Farbwahl.", "answer": "Mich überzeugt vor allem die Farbwahl." },
+        { "prompt": "Das ist, gelinde sagen, überraschend.", "answer": "Das ist, gelinde gesagt, überraschend." },
+        { "prompt": "Frau Huber pflichtet dem Kunstkritiker ausnahmsweise.", "answer": "Frau Huber pflichtet dem Kunstkritiker ausnahmsweise bei." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Vor dir hängt ein Bild, das dir nicht gefällt, und die Künstlerin fragt dich. Sag es höflich mit „gelinde gesagt“.", "answer": "Das Bild ist, gelinde gesagt, nicht ganz mein Geschmack." },
+        { "cue": "Ein Freund nennt eine Ausstellung „interessant“. Frag ihn, was er genau meint. Fang an: Was findest du …", "answer": "Was findest du daran genau interessant: die Farben oder die Idee?" },
+        { "cue": "Du willst einem Kunstkritiker in einem Punkt widersprechen, ohne unhöflich zu sein. Fang an: Man kann es durchaus so sehen, …", "answer": "Man kann es durchaus so sehen, aber ich halte das Gesamtbild für stimmig." },
+        { "cue": "Erkläre einem Freund, was eine Retrospektive ist.", "answer": "Eine Retrospektive ist eine große Ausstellung, die das Werk eines Künstlers über viele Jahre zeigt." },
+        { "cue": "Sag etwas Gutes über eine Ausstellung und nenne einen Grund. Fang an: Mich überzeugt vor allem …", "answer": "Mich überzeugt vor allem die Beleuchtung, denn sie hebt jedes Exponat ruhig hervor." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Museen auch Ausstellungen zeigen, die vielen Besuchern nicht gefallen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meine Einschätzung ist, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Man kann dagegen einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Meine Einschätzung ist, dass Museen auch anspruchsvolle Ausstellungen zeigen sollten, die nicht jedem gefallen. Als Beleg führe ich an, dass viele wegweisende Werke zuerst durchwachsene Kritiken bekamen. Man kann dagegen einwenden, dass ein Museum auch Besucher braucht, denen die Bilder gefallen. Ich komme daher zu dem Schluss, dass ein Mittelweg am besten ist: ein gewagtes Werk, aber mit einer guten Erklärung daneben." }
+  ]
+}

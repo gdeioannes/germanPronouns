@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Laufclub", "instruction": "Eine neue Frau möchte eintreten. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend! Ich möchte gern eintreten. Mit wem kann ich darüber sprechen?",
+        "Guten Abend! Mit mir. Ich bin Paula, die den Laufclub gegründet hat.",
+        "Wie hoch ist der Beitrag?",
+        "Zwölf Euro im Monat. Dafür bekommst du ein T-Shirt und nach dem Sport einen Kaffee.",
+        "Das ist günstig. Wann macht ihr Sport?",
+        "Dienstag und Donnerstag, um sieben Uhr, im Park neben dem Vereinsheim.",
+        "Perfekt. Dann komme ich am Dienstag vorbei und unterschreibe."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Das Relativpronomen", "instruction": "Schreib das Wort, das in den Satz passt.",
+      "head": ["Nomen", "Präposition", "Pronomen", "Der Satz geht weiter"],
+      "rows": [
+        ["der Verein", "in", "dem", "ich Mitglied bin"],
+        ["die Kollegin", "mit", { "a": "der" }, "ich spreche"],
+        ["das Thema", "über", { "a": "das" }, "wir abstimmen"],
+        ["die Leute", "mit", { "a": "denen" }, "ich singe"],
+        ["der Trainer", "auf", { "a": "den" }, "wir warten"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["singe", "Frau", "mit", "ist", "der", "Das", ",", "ich", "die", "."], "answer": "Das ist die Frau, mit der ich singe." },
+        { "tiles": ["sind", ",", "Leute", "wir", "Die", ",", "denen", "dankbar", "helfen", "."], "answer": "Die Leute, denen wir helfen, sind dankbar." },
+        { "tiles": ["sprechen", "Worüber", "auf", "du", "der", "möchtest", "Sitzung", "?"], "answer": "Worüber möchtest du auf der Sitzung sprechen?" },
+        { "tiles": ["kommen", "dass", "darum", ",", "kümmere", "Ich", "alle", "mich", "."], "answer": "Ich kümmere mich darum, dass alle kommen." },
+        { "tiles": ["sich", "Protokoll", "Kock", "für", "interessiert", "das", "Frau", "."], "answer": "Frau Kock interessiert sich für das Protokoll." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Brief vom Schützenverein", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["für", "dem", "auf", "denen", "um", "der", "über", "den"],
+      "text": "Lieber Jonas, vor drei Wochen bin ich in den Schützenverein eingetreten. Das ist ein Verein, in {1} viele Männer über sechzig Mitglied sind. Die Leute, mit {2} ich jeden Monat an einem langen Tisch sitze, sind sehr nett. Frau Kock, {3} ich wirklich vertraue, bringt immer Kuchen mit. Der Vorsitzende, {4} alle mögen, heißt Herr Wiese. Ich kümmere mich {5} den Kuchen, und ich interessiere mich {6} das Schießen. Nur {7} das lange Protokoll ärgere ich mich jedes Mal. Aber ich warte schon jetzt {8} die nächste Sitzung. Dein Max",
+      "answers": ["dem", "denen", "der", "den", "um", "für", "über", "auf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das ist der Nachbar. Ich gebe dem Nachbarn einen Kuchen. → Das ist der Nachbar, dem …", "answer": "Das ist der Nachbar, dem ich einen Kuchen gebe." },
+        { "prompt": "Das sind die Leute. Ich singe mit den Leuten im Chor. → Das sind die Leute, mit denen …", "answer": "Das sind die Leute, mit denen ich im Chor singe." },
+        { "prompt": "Alle warten auf den Trainer. → Das ist der Trainer, auf den …", "answer": "Das ist der Trainer, auf den alle warten." },
+        { "prompt": "Max wartet auf den Bus. Schreib die Frage nach der Sache. → Worauf …", "answer": "Worauf wartet Max?" },
+        { "prompt": "Herr Wiese fragt: „Wer kümmert sich um das Protokoll?“ Du sagst: „Ich kümmere mich um das Protokoll.“ → Ich kümmere mich …", "answer": "Ich kümmere mich darum." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Hauptversammlung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Jonas", "de": "Und? Wie war die Hauptversammlung?" },
+        { "who": "Maya", "de": "Drei Stunden! Fast die ganze Zeit ging es um die Farbe vom Vereinsheim." },
+        { "who": "Jonas", "de": "Und die Kasse? Hat der Kassenwart etwas gesagt?" },
+        { "who": "Maya", "de": "Ja, wir haben Schulden. Niemand wollte das Protokoll schreiben. Da habe ich mich gemeldet." },
+        { "who": "Jonas", "de": "Du? Du ärgerst dich doch über jede Sitzung!" },
+        { "who": "Maya", "de": "Stimmt. Aber sonst wären wir bis Mitternacht geblieben." }
+      ],
+      "items": [
+        { "de": "Die Mitglieder haben am längsten über das Geld gesprochen.", "answer": false },
+        { "de": "Der Verein hat Schulden.", "answer": true },
+        { "de": "Maya schreibt jetzt das Protokoll.", "answer": true },
+        { "de": "Maya ärgert sich nie über Sitzungen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Verb und Präposition", "instruction": "Zieh eine Linie zwischen dem Verb und dem Teil, der dazugehört.",
+      "left": ["sich kümmern", "sich interessieren", "Angst haben", "sich beschweren", "teilnehmen"],
+      "right": ["vor dem Hund", "für die Politik", "an der Versammlung", "um die Kasse", "über den Lärm"],
+      "answers": [3, 1, 0, 4, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Mitglied", "cue": "Wer zu einem Verein gehört, ist das." },
+        { "de": "Beitrag", "cue": "Das Geld, das jedes Mitglied jeden Monat zahlt." },
+        { "de": "Protokoll", "cue": "Darin steht, was alle in der Sitzung gesagt haben." },
+        { "de": "Sitzung", "cue": "Alle Mitglieder kommen zusammen und reden über wichtige Dinge." },
+        { "de": "Satzung", "cue": "Darin stehen die Regeln vom Verein." },
+        { "de": "Kassenwart", "cue": "Er verwaltet das Geld vom Verein." },
+        { "de": "Vereinsheim", "cue": "Hier treffen sich die Mitglieder nach dem Sport; es gibt Kaffee und Kuchen." },
+        { "de": "Ehrenamt", "cue": "Eine Arbeit für den Verein, für die man kein Geld bekommt." },
+        { "de": "Nachwuchs", "cue": "So nennt man die jungen Leute, die neu in den Verein kommen." },
+        { "de": "Chor", "cue": "Viele Leute singen zusammen in einer Gruppe." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Bist du der Kollege, mit dem ich gestern telefoniert habe?", "answer": "Sind Sie der Kollege, mit dem ich gestern telefoniert habe?" },
+        { "prompt": "Ich schicke Ihnen die Satzung, über die wir gestern gesprochen haben.", "answer": "Ich schicke dir die Satzung, über die wir gestern gesprochen haben." },
+        { "prompt": "Worauf musst du bei der Anmeldung achten?", "answer": "Worauf müssen Sie bei der Anmeldung achten?" },
+        { "prompt": "Könnten Sie sich bitte um die Unterlagen kümmern?", "answer": "Könntest du dich bitte um die Unterlagen kümmern?" },
+        { "prompt": "Ich interessiere mich für deinen Verein und möchte gern eintreten.", "answer": "Ich interessiere mich für Ihren Verein und möchte gern eintreten." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Das ist der Kassenwart,", "options": ["dem", "den"], "after": "wir vertrauen.", "answer": "dem" },
+        { "before": "Das sind die Mitglieder, mit", "options": ["denen", "den"], "after": "ich singe.", "answer": "denen" },
+        { "before": "", "options": ["Worüber", "Über wen"], "after": "ärgerst du dich? Über den Lärm.", "answer": "Worüber" },
+        { "before": "Wo ist das Protokoll? Ich kümmere mich", "options": ["darum", "um es"], "after": ".", "answer": "darum" },
+        { "before": "Wo ist Frau Kock? Ich warte schon lange", "options": ["darauf", "auf sie"], "after": ".", "answer": "auf sie" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Das ist die Kollegin, mit die ich arbeite.", "answer": "Das ist die Kollegin, mit der ich arbeite." },
+        { "prompt": "Die Leute, die wir helfen, wohnen im Dorf.", "answer": "Die Leute, denen wir helfen, wohnen im Dorf." },
+        { "prompt": "Das ist der Mann, mit den ich spreche.", "answer": "Das ist der Mann, mit dem ich spreche." },
+        { "prompt": "Max erinnert sich gern über den ersten Abend im Verein.", "answer": "Max erinnert sich gern an den ersten Abend im Verein." },
+        { "prompt": "Wo bleibt das Protokoll? Ich warte auf es.", "answer": "Wo bleibt das Protokoll? Ich warte darauf." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Stell eine Person aus deinem Verein vor, mit der du gern Sport machst.", "answer": "Das ist Paula, mit der ich jeden Dienstag laufe." },
+        { "cue": "Sag, was dich besonders interessiert.", "answer": "Ich interessiere mich besonders für Musik." },
+        { "cue": "Frag einen Freund nach dem Ding, das ihn oft wütend macht.", "answer": "Worüber ärgerst du dich oft?" },
+        { "cue": "Jemand steht am Tor und wartet auf Paula. Frag ihn nach der Person.", "answer": "Auf wen wartest du?" },
+        { "cue": "Herr Wiese fragt: „Wer bringt den Kuchen?“ Du machst das. Antworte kurz.", "answer": "Ich kümmere mich darum." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man in einen Verein eintreten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass ein Verein das Leben im Dorf besser macht. Einerseits lernt man Leute kennen, mit denen man sonst nie sprechen würde. Ein Beispiel: Max kennt im Dorf nur die Mitglieder, mit denen er im Schützenverein sitzt. Deshalb würde ich jedem empfehlen, in einen Verein einzutreten." }
+  ]
+}

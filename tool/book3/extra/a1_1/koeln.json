@@ -1,0 +1,99 @@
+{
+  "place": { "rule1": [0, 2, 4], "rule2": [3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wo ist die Post?", "instruction": "A man asks a woman for the way. Number the lines from 1 to 7.",
+      "lines": ["Entschuldigung, wo ist die Post?", "Die Post? Gehen Sie geradeaus.", "Und dann?", "Dann rechts. Das sind fünf Minuten.", "Fünf Minuten? Ist das weit?", "Nein, nicht weit. Die Post ist gleich am Platz.", "Vielen Dank! Tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "Wo bist du?", "instruction": "Fill in the table. The top row tells you in, an or bei.",
+      "head": ["", "in", "an", "bei"],
+      "rows": [
+        ["der · das word", "im", { "a": "am" }, { "a": "beim" }],
+        ["die word", { "a": "in der" }, { "a": "an der" }, "bei der"],
+        ["Kino · Bahnhof · Arzt", "im Kino", { "a": "am Bahnhof" }, { "a": "beim Arzt" }],
+        ["Schule · Uni", { "a": "in der Schule" }, "an der Uni", "-"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["die", "Wo", "Post", "ist", "?"], "answer": "Wo ist die Post?" },
+        { "tiles": ["am", "wartet", "Max", "Bahnhof", "."], "answer": "Max wartet am Bahnhof." },
+        { "tiles": ["fährt", "Lena", "Wohin", "?"], "answer": "Wohin fährt Lena?" },
+        { "tiles": ["nicht", "Apotheke", "ist", "Die", "weit", "."], "answer": "Die Apotheke ist nicht weit." },
+        { "tiles": ["die", "über", "Gehen", "Brücke", "Sie", "."], "answer": "Gehen Sie über die Brücke." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["aus", "beim", "in der", "an der", "im", "zum"],
+      "text": "Hallo, ich bin Tom. Ich komme {1} Spanien, aber ich wohne in Köln. Am Morgen bin ich {2} Arzt. Am Mittag bin ich {3} Stadt. Am Nachmittag warte ich {4} Haltestelle. Am Abend bin ich {5} Kino. Und wie komme ich {6} Bahnhof?",
+      "answers": ["aus", "beim", "in der", "an der", "im", "zum"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Park", "der Platz", "der Turm", "gehen"], "answer": "gehen" },
+        { "words": ["die Post", "die Bank", "die Apotheke", "der Dom"], "answer": "der Dom" },
+        { "words": ["links", "rechts", "geradeaus", "der Arzt"], "answer": "der Arzt" },
+        { "words": ["der Zug", "die U-Bahn", "die Straßenbahn", "das Museum"], "answer": "das Museum" },
+        { "words": ["weit", "nah", "berühmt", "warten"], "answer": "warten" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wo bist du heute?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Wo bist du?" },
+        { "who": "Lena", "de": "Ich bin beim Arzt. Und du?" },
+        { "who": "Max", "de": "Ich bin im Park. Wohin gehst du danach?" },
+        { "who": "Lena", "de": "Zur Apotheke. Sie ist nicht weit." },
+        { "who": "Max", "de": "Gut! Um fünf warte ich am Bahnhof. Kommst du?" },
+        { "who": "Lena", "de": "Ja, gleich! Bis dann!" }
+      ],
+      "items": [
+        { "de": "Lena ist im Park.", "answer": false },
+        { "de": "Max ist im Park.", "answer": true },
+        { "de": "Die Apotheke ist weit.", "answer": false },
+        { "de": "Max wartet um fünf am Bahnhof.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Die Hohenzollernbrücke", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Wolke", "image": "wolke" }, { "de": "Fluss", "image": "fluss" }, { "de": "Bahnhof", "image": "bahnhof" },
+        { "de": "Kirche", "image": "kirche" }, { "de": "Turm", "image": "turm" }, { "de": "Museum", "image": "cpd_museum" },
+        { "de": "Kino", "image": "kino" }, { "de": "Schule", "image": "schule" }, { "de": "Hotel", "image": "cpd_hotel" },
+        { "de": "Apotheke", "image": "apotheke" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Toms Karte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Hallo Lena! Am Morgen bin ich beim Arzt. Am Nachmittag bin ich im Museum. Am Abend warte ich am Bahnhof. Mein Zug fährt nach Berlin. Bis dann! Tom",
+      "fields": [
+        { "label": "Am Morgen", "answer": "beim Arzt" },
+        { "label": "Am Nachmittag", "answer": "im Museum" },
+        { "label": "Am Abend", "answer": "am Bahnhof" },
+        { "label": "Der Zug fährt", "answer": "nach Berlin" }
+      ],
+      "own": "Dein Tag" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Lena is at the doctor's.", "answer": "Lena ist beim Arzt." },
+        { "prompt": "We are at the cinema.", "answer": "Wir sind im Kino." },
+        { "prompt": "Where are you travelling to? (du)", "answer": "Wohin fährst du?" },
+        { "prompt": "Is the museum far?", "answer": "Ist das Museum weit?" },
+        { "prompt": "I am travelling to Cologne.", "answer": "Ich fahre nach Köln." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word for a place or with a question word. Write the line correctly.",
+      "items": [
+        { "prompt": "Wir sind in der Restaurant.", "answer": "Wir sind im Restaurant." },
+        { "prompt": "Lena ist bei Arzt.", "answer": "Lena ist beim Arzt." },
+        { "prompt": "Wo kommst du?", "answer": "Woher kommst du?" },
+        { "prompt": "Max wohnt nach Berlin.", "answer": "Max wohnt in Berlin." },
+        { "prompt": "Tom ist am Uni.", "answer": "Tom ist an der Uni." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a stranger where the station is.", "answer": "Entschuldigung, wo ist der Bahnhof?" },
+        { "cue": "Say that you are at home.", "answer": "Ich bin zu Hause." },
+        { "cue": "Say that you are at Lena's.", "answer": "Ich bin bei Lena." },
+        { "cue": "Ask a friend where he comes from.", "answer": "Woher kommst du?" },
+        { "cue": "Tell a stranger: straight on, then right.", "answer": "Gehen Sie geradeaus und dann rechts." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Wo bist du heute? Und wohin fährst du am Abend?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am Morgen bin ich" },
+        { "before": "Am Nachmittag bin ich" },
+        { "before": "Am Abend fahre ich" }
+      ],
+      "model": "Am Morgen bin ich im Büro. Am Nachmittag bin ich beim Arzt. Am Abend fahre ich nach Hause." }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Führung", "instruction": "A guide shows a visitor the brewery. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Willkommen in der Brauerei.",
+        "Guten Tag! Wie wird das Bier gemacht?",
+        "Zuerst wird die Gerste geröstet.",
+        "Und dann?",
+        "Dann wird das Wasser erhitzt und das Malz dazugegeben.",
+        "Wie lange wird das Bier gelagert?",
+        "Sechs Wochen. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "wird oder werden?", "instruction": "Write the sentence with wird or werden.",
+      "head": ["the thing", "one", "more than one"],
+      "rows": [
+        ["das Bier · brauen", "Das Bier wird gebraut.", { "a": "Die Biere werden gebraut." }],
+        ["die Flasche · füllen", { "a": "Die Flasche wird gefüllt." }, "Die Flaschen werden gefüllt."],
+        ["das Glas · waschen", "Das Glas wird gewaschen.", { "a": "Die Gläser werden gewaschen." }],
+        ["das Fenster · öffnen", { "a": "Das Fenster wird geöffnet." }, { "a": "Die Fenster werden geöffnet." }],
+        ["das Fahrrad · verkaufen", { "a": "Das Fahrrad wird verkauft." }, { "a": "Die Fahrräder werden verkauft." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["im", "wird", "Keller", "Das", "gelagert", "Bier", "."], "answer": "Das Bier wird im Keller gelagert." },
+        { "tiles": ["die", "gefüllt", "Hier", "Fässer", "werden", "."], "answer": "Hier werden die Fässer gefüllt." },
+        { "tiles": ["gebraut", "das", "Wie", "Bier", "wird", "?"], "answer": "Wie wird das Bier gebraut?" },
+        { "tiles": ["das", "erhitzt", "wird", "Zuerst", "Wasser", "."], "answer": "Zuerst wird das Wasser erhitzt." },
+        { "tiles": ["kontrolliert", "Die", "vom", "wird", "Braumeister", "Qualität", "."], "answer": "Die Qualität wird vom Braumeister kontrolliert." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["gelagert", "werden", "von", "wird", "gewaschen", "gekocht"],
+      "text": "Hallo, hier ist Max. Ich bin in einer Brauerei in Bamberg. Hier {1} Bier gebraut. Das Wasser wird {2}, bis es heiß ist. Vor der Arbeit {3} die Hände {4}. Das Bier wird sechs Wochen im Keller {5}. Am Ende wird es {6} Maschinen abgefüllt.",
+      "answers": ["wird", "gekocht", "werden", "gewaschen", "gelagert", "von"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Hopfen", "Malz", "Hefe", "Besucher"], "answer": "Besucher" },
+        { "words": ["füllen", "waschen", "kochen", "Fass"], "answer": "Fass" },
+        { "words": ["Wand", "Boden", "Tür", "Bier"], "answer": "Bier" },
+        { "words": ["Glas", "Flasche", "Fass", "Regel"], "answer": "Regel" },
+        { "words": ["frisch", "würzig", "bitter", "verboten"], "answer": "verboten" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Biergarten", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Wo bist du gerade, Max?" },
+        { "who": "Max", "de": "Im Biergarten neben der Brauerei. Hier wird gerade gekocht." },
+        { "who": "Lena", "de": "Was wird dort verkauft?" },
+        { "who": "Max", "de": "Bier und Brot. Und Kuchen wird jeden Tag gebacken." },
+        { "who": "Lena", "de": "Wird dort auch Wasser verkauft?" },
+        { "who": "Max", "de": "Ja. Und mein Bier ist alkoholfrei, ich fahre später Auto." }
+      ],
+      "items": [
+        { "de": "Max ist im Biergarten.", "answer": true },
+        { "de": "Der Kuchen wird jeden Tag gebacken.", "answer": true },
+        { "de": "Im Biergarten wird kein Wasser verkauft.", "answer": false },
+        { "de": "Max trinkt ein Bier mit Alkohol.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in the column with its article.",
+      "words": ["Glas", "Wand", "Keller", "Fass", "Tür", "Boden", "Schild", "Flasche", "Wasserhahn", "Bier", "Nummer", "Getränkekasten"],
+      "columns": ["der", "die", "das"],
+      "answers": [2, 1, 0, 2, 1, 0, 2, 1, 0, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Wand", "image": "bk_wand" }, { "de": "Nummer", "image": "bk_nummer" }, { "de": "Fass", "image": "fass" },
+        { "de": "Wasserhahn", "image": "wasserhahn" }, { "de": "Boden", "image": "bk_boden" }, { "de": "Bier", "image": "bier" },
+        { "de": "Flasche", "image": "flasche" }, { "de": "Glas", "image": "glas" }, { "de": "Keller", "image": "keller" },
+        { "de": "Schild", "image": "schild" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Die Anzeige", "instruction": "Read the advert and fill in the boxes.",
+      "text": "Brauerei Vogel in Bamberg. Führungen: Samstag und Sonntag um 14 Uhr. Die Führung dauert zwei Stunden. Im Keller wird das Bier gelagert: Sie sehen alles. Am Ende wird ein Bier getrunken. Eintritt: zehn Euro.",
+      "fields": [
+        { "label": "Wo?", "answer": "Bamberg" },
+        { "label": "Wann?", "answer": "Samstag und Sonntag um 14 Uhr" },
+        { "label": "Wie lange?", "answer": "zwei Stunden" },
+        { "label": "Eintritt", "answer": "zehn Euro" },
+        { "label": "Was wird am Ende gemacht?", "answer": "ein Bier getrunken" }
+      ],
+      "own": "Meine Führung" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "The beer is delivered to many cities.", "answer": "Das Bier wird in viele Städte geliefert." },
+        { "prompt": "The door is closed at eight.", "answer": "Die Tür wird um acht geschlossen." },
+        { "prompt": "The bottles are filled by machines.", "answer": "Die Flaschen werden von Maschinen gefüllt." },
+        { "prompt": "Where is the beer brewed?", "answer": "Wo wird das Bier gebraut?" },
+        { "prompt": "The office is cleaned every day.", "answer": "Das Büro wird jeden Tag geputzt." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with wird or werden, or with the past form. Write the line correctly.",
+      "items": [
+        { "prompt": "Die Tür werden um acht geöffnet.", "answer": "Die Tür wird um acht geöffnet." },
+        { "prompt": "Die Gläser wird gefüllt.", "answer": "Die Gläser werden gefüllt." },
+        { "prompt": "Das Bier wird im Keller lagern.", "answer": "Das Bier wird im Keller gelagert." },
+        { "prompt": "Hier werden Fahrräder gerepariert.", "answer": "Hier werden Fahrräder repariert." },
+        { "prompt": "Die Flaschen werden gewascht.", "answer": "Die Flaschen werden gewaschen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask how the beer is made.", "answer": "Wie wird das Bier gemacht?" },
+        { "cue": "Say that work is going on here.", "answer": "Hier wird gearbeitet." },
+        { "cue": "Order a beer.", "answer": "Ein Bier, bitte!" },
+        { "cue": "Raise your glass: wish everyone health.", "answer": "Zum Wohl!" },
+        { "cue": "Say that the bill is paid by the boss.", "answer": "Die Rechnung wird vom Chef bezahlt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena asks: „Was wird bei dir morgens gemacht, und was abends?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Morgens wird" },
+        { "before": "Mittags wird" },
+        { "before": "Abends wird" }
+      ],
+      "model": "Morgens wird Kaffee gekocht. Mittags wird in der Küche gegessen. Abends wird das Bad geputzt." }
+  ]
+}

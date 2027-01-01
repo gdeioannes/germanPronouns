@@ -1,0 +1,476 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      1,
+      2
+    ],
+    "rule2": [
+      3
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "In der Küche",
+      "instruction": "Anna shows Tom how to make a salad. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Tom! Komm bitte her.",
+        "Was muss ich jetzt machen?",
+        "Nimm sechs Eier und koch sie zehn Minuten.",
+        "Und dann?",
+        "Schneid die Gurke dünn und gib Salz dazu.",
+        "Gut. Und zum Schluss?",
+        "Misch alles und probier! Guten Appetit!"
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "grid",
+      "title": "Drei Personen",
+      "instruction": "Write the order for each person.",
+      "head": [
+        "to",
+        "kochen",
+        "essen",
+        "sein"
+      ],
+      "rows": [
+        [
+          "a friend (du)",
+          "Koch!",
+          {
+            "a": "Iss!"
+          },
+          "Sei!"
+        ],
+        [
+          "friends (ihr)",
+          {
+            "a": "Kocht!"
+          },
+          "Esst!",
+          {
+            "a": "Seid!"
+          }
+        ],
+        [
+          "a stranger (Sie)",
+          "Kochen Sie!",
+          {
+            "a": "Essen Sie!"
+          },
+          {
+            "a": "Seien Sie!"
+          }
+        ]
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "build",
+      "title": "Sätze bauen",
+      "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        {
+          "tiles": [
+            "dünn",
+            "die",
+            "Schneid",
+            "Zwiebeln",
+            "."
+          ],
+          "answer": "Schneid die Zwiebeln dünn."
+        },
+        {
+          "tiles": [
+            "du",
+            "Zuerst",
+            "Kartoffeln",
+            "die",
+            "kochst",
+            "."
+          ],
+          "answer": "Zuerst kochst du die Kartoffeln."
+        },
+        {
+          "tiles": [
+            "dazu",
+            "Gib",
+            "Salz",
+            "."
+          ],
+          "answer": "Gib Salz dazu."
+        },
+        {
+          "tiles": [
+            "wir",
+            "Dann",
+            "alles",
+            "mischen",
+            "."
+          ],
+          "answer": "Dann mischen wir alles."
+        },
+        {
+          "tiles": [
+            "kochen",
+            "die",
+            "Wie",
+            "Eier",
+            "lange",
+            "wir",
+            "?"
+          ],
+          "answer": "Wie lange kochen wir die Eier?"
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Frau Huber erklärt",
+      "instruction": "Write each word from the box in its gap.",
+      "bank": [
+        "Schluss",
+        "Zutaten",
+        "seid",
+        "Nehmen",
+        "probier",
+        "komm"
+      ],
+      "text": "Ich bin Frau Huber und ich koche Kartoffelsalat. Er hat nur drei {1}: Kartoffeln, Essig und Öl. {2} Sie bitte ein Kilo Kartoffeln! Kinder, {3} leise, ich koche! Max, {4} bitte her und {5} den Salat. Zum {6} sage ich: Guten Appetit!",
+      "answers": [
+        "Zutaten",
+        "Nehmen",
+        "seid",
+        "komm",
+        "probier",
+        "Schluss"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "odd",
+      "title": "Was passt nicht?",
+      "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        {
+          "words": [
+            "Komm!",
+            "Nimm!",
+            "Kommt!",
+            "Iss!"
+          ],
+          "answer": "Kommt!"
+        },
+        {
+          "words": [
+            "Warten Sie!",
+            "Nehmen Sie!",
+            "Komm!",
+            "Kommen Sie!"
+          ],
+          "answer": "Komm!"
+        },
+        {
+          "words": [
+            "das Salz",
+            "der Essig",
+            "das Öl",
+            "der Topf"
+          ],
+          "answer": "der Topf"
+        },
+        {
+          "words": [
+            "schälen",
+            "rühren",
+            "braten",
+            "weich"
+          ],
+          "answer": "weich"
+        },
+        {
+          "words": [
+            "die Schüssel",
+            "der Löffel",
+            "das Messer",
+            "die Zwiebel"
+          ],
+          "answer": "die Zwiebel"
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Was brauchen wir noch?",
+      "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Max",
+      "lines": [
+        {
+          "who": "Lena",
+          "de": "Max, wo bist du? Die Party ist um sieben!"
+        },
+        {
+          "who": "Max",
+          "de": "Ich bin im Supermarkt. Was brauchen wir noch?"
+        },
+        {
+          "who": "Lena",
+          "de": "Kauf bitte Essig und zwei Gurken. Nimm auch Brot!"
+        },
+        {
+          "who": "Max",
+          "de": "Gut. Und Mayonnaise?"
+        },
+        {
+          "who": "Lena",
+          "de": "Nein, keine Mayonnaise! Frau Huber kommt."
+        },
+        {
+          "who": "Max",
+          "de": "Gut. Tschüss!"
+        }
+      ],
+      "items": [
+        {
+          "de": "Max ist im Supermarkt.",
+          "answer": true
+        },
+        {
+          "de": "Lena möchte Mayonnaise.",
+          "answer": false
+        },
+        {
+          "de": "Lena sagt: Kauf zwei Gurken.",
+          "answer": true
+        },
+        {
+          "de": "Die Party ist um acht.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "sort",
+      "title": "der, die oder das?",
+      "instruction": "Write each word in the column with the right article.",
+      "words": [
+        "Herd",
+        "Schublade",
+        "Regal",
+        "Topf",
+        "Gabel",
+        "Messer",
+        "Löffel",
+        "Schüssel",
+        "Salz",
+        "Kühlschrank",
+        "Gurke",
+        "Öl"
+      ],
+      "columns": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answers": [
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        {
+          "de": "Herd",
+          "image": "bk_herd"
+        },
+        {
+          "de": "Ofen",
+          "image": "bk_backofen"
+        },
+        {
+          "de": "Gabel",
+          "image": "gabel"
+        },
+        {
+          "de": "Zwiebel",
+          "image": "zwiebel"
+        },
+        {
+          "de": "Gurke",
+          "image": "gurke"
+        },
+        {
+          "de": "Kartoffel",
+          "image": "erdapfel"
+        },
+        {
+          "de": "Salz",
+          "image": "cpd_salz"
+        },
+        {
+          "de": "Teller",
+          "image": "cpd_teller"
+        },
+        {
+          "de": "Regal",
+          "image": "regal"
+        },
+        {
+          "de": "Wurst",
+          "image": "wurst"
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "write",
+      "title": "Regeln für Gäste",
+      "instruction": "These rules are on signs. Write each one as an order to a stranger (Sie).",
+      "items": [
+        {
+          "prompt": "die Tür schließen",
+          "answer": "Schließen Sie die Tür!"
+        },
+        {
+          "prompt": "hier warten",
+          "answer": "Warten Sie hier!"
+        },
+        {
+          "prompt": "die Taste drücken",
+          "answer": "Drücken Sie die Taste!"
+        },
+        {
+          "prompt": "nicht rauchen",
+          "answer": "Rauchen Sie nicht!"
+        },
+        {
+          "prompt": "nicht laufen",
+          "answer": "Laufen Sie nicht!"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "notGerman": true,
+      "title": "Auf Deutsch, bitte",
+      "instruction": "Write the sentence in German.",
+      "items": [
+        {
+          "prompt": "Take two onions, Tom.",
+          "answer": "Nimm zwei Zwiebeln, Tom."
+        },
+        {
+          "prompt": "Listen, Maya!",
+          "answer": "Hör zu, Maya!"
+        },
+        {
+          "prompt": "Kids, be quiet!",
+          "answer": "Kinder, seid leise!"
+        },
+        {
+          "prompt": "Mr Braun, wait here!",
+          "answer": "Herr Braun, warten Sie hier!"
+        },
+        {
+          "prompt": "Speak slowly, Lena!",
+          "answer": "Sprich langsam, Lena!"
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "title": "Finde den Fehler",
+      "instruction": "Each line has one mistake with an order form, or with the order of the words. Write the line correctly.",
+      "items": [
+        {
+          "prompt": "Lena, sprech bitte langsam!",
+          "answer": "Lena, sprich bitte langsam!"
+        },
+        {
+          "prompt": "Kinder, sei leise!",
+          "answer": "Kinder, seid leise!"
+        },
+        {
+          "prompt": "Herr Weber, warte bitte hier!",
+          "answer": "Herr Weber, warten Sie bitte hier!"
+        },
+        {
+          "prompt": "Jetzt du kochst die Eier.",
+          "answer": "Jetzt kochst du die Eier."
+        },
+        {
+          "prompt": "Max, schläf gut!",
+          "answer": "Max, schlaf gut!"
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Say each sentence in German, three times.",
+      "items": [
+        {
+          "cue": "Tell a friend to listen.",
+          "answer": "Hör zu!"
+        },
+        {
+          "cue": "Ask a stranger politely to wait.",
+          "answer": "Warten Sie bitte!"
+        },
+        {
+          "cue": "Tell friends to be quiet.",
+          "answer": "Seid leise!"
+        },
+        {
+          "cue": "Tell a friend to add salt.",
+          "answer": "Gib Salz dazu!"
+        },
+        {
+          "cue": "Tell a stranger to taste the salad.",
+          "answer": "Probieren Sie den Salat!"
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Eine Nachricht von Maya",
+      "instruction": "Maya writes: „Ich möchte dein Rezept! Was muss ich machen?“ Answer her in three sentences.",
+      "items": [
+        {
+          "before": "Zuerst"
+        },
+        {
+          "before": "Dann"
+        },
+        {
+          "before": "Zum Schluss"
+        }
+      ],
+      "model": "Koch zuerst die Eier. Schneid dann die Gurke. Misch zum Schluss alles."
+    }
+  ]
+}

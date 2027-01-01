@@ -26,6 +26,9 @@ export function downloadName(path) {
 	// One folder per book, one file per language: books/v2/A1.1/tr.pdf.
 	const book = /^books\/v2\/([ABC][12]\.[12])\/([a-z]{2})\.pdf$/.exec(path);
 	if (book) return `German ${book[1]}${book[2] === 'en' ? '' : ` (${book[2]})`}.pdf`;
+	// An older edition kept beside it: books/v2/A1.1/tr_e7.pdf.
+	const old = /^books\/v2\/([ABC][12]\.[12])\/([a-z]{2})_e(\d+)\.pdf$/.exec(path);
+	if (old) return `German ${old[1]}, edition ${old[3]}${old[2] === 'en' ? '' : ` (${old[2]})`}.pdf`;
 	// Another course's books: books/v2/en_cert_a1/A1.1/es.pdf, English for Spanish speakers.
 	const en = /^books\/v2\/en_cert_a1\/([ABC][12]\.[12])\/es\.pdf$/.exec(path);
 	if (en) return `English ${en[1]} (para hispanohablantes).pdf`;

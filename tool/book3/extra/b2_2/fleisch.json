@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [3, 4], "rule2": [0, 1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Beim Metzger vor dem Sonntag", "instruction": "Eine Kundin kauft Fleisch für das Sonntagsessen. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, ich hätte gern ein Kilo Schweinebraten für Sonntag.",
+        "Gern. Soll es vom Schwein aus der Region sein?",
+        "Ja, am liebsten. Einerseits ist es teurer, andererseits weiß ich, woher es kommt.",
+        "Das sagen viele. Meine Kunden kaufen weniger, aber dafür besseres Fleisch.",
+        "Dann machen Sie mir lieber ein halbes Kilo, und dazu ein Stück Wurst.",
+        "Sehr gern. Darf es sonst noch etwas sein?",
+        "Nein, danke, das ist alles. Auf Wiedersehen!"
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Das soll so sein", "instruction": "Schreib, was man sich erzählt: einmal jetzt, einmal früher. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Man sagt: …", "Gegenwart", "Vergangenheit"],
+      "rows": [
+        ["Das Fleisch ist teuer", "soll teuer sein", "soll teuer gewesen sein"],
+        ["Das Schwein hat ein schönes Leben", { "a": "soll ein schönes Leben haben" }, { "a": "soll ein schönes Leben gehabt haben" }],
+        ["Die Studie zeigt das", { "a": "soll das zeigen" }, { "a": "soll das gezeigt haben" }],
+        ["Er isst kein Fleisch", { "a": "soll kein Fleisch essen" }, { "a": "soll kein Fleisch gegessen haben" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["ich", "wäre", "öfter Fleisch kaufen", "Wenn", ",", "artgerecht", "würde", "die Tierhaltung", "."], "answer": "Wenn die Tierhaltung artgerecht wäre, würde ich öfter Fleisch kaufen." },
+        { "tiles": ["dass", "Studie", "sinkt", "gezeigt haben", "Die", "Fleischkonsum", ",", "soll", "der", "."], "answer": "Die Studie soll gezeigt haben, dass der Fleischkonsum sinkt." },
+        { "tiles": ["weniger Fleisch essen", "dass", "nicht", "Es", "bestreiten", "viele Konsumenten", ",", "lässt sich", "."], "answer": "Es lässt sich nicht bestreiten, dass viele Konsumenten weniger Fleisch essen." },
+        { "tiles": ["dennoch fehlt mir", "Eier", "Zwar sind", ",", "gesund", "der Braten", "."], "answer": "Zwar sind Eier gesund, dennoch fehlt mir der Braten." },
+        { "tiles": ["besser wäre", "ob", "Ich", ",", "mich", "ein Mittelweg", "frage", "."], "answer": "Ich frage mich, ob ein Mittelweg besser wäre." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Soll Fleisch teurer werden?", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["verzichten", "zwar", "würde", "obwohl", "abwägen", "trotz", "wäre", "andererseits"],
+      "text": "In letzter Zeit wird viel über eine Steuer auf Fleisch diskutiert. Einerseits lässt sich nicht bestreiten, dass die Tierhaltung zur Erderwärmung beiträgt. {1} sollte man bedenken, dass sich nicht jeder teures Fleisch leisten kann. Viele bleiben {2} der hohen Preise bei ihrem Braten, {3} sie die Kritik an der Massentierhaltung kennen. Ein Braten ist {4} ein Genuss, aber man muss ihn nicht jeden Tag essen. Wenn die Mehrheit weniger Fleisch essen {5}, {6} die Erderwärmung geringer. Am Ende muss jeder die Argumente selbst {7}. Ich persönlich möchte auf den Braten nicht ganz {8}.",
+      "answers": ["andererseits", "trotz", "obwohl", "zwar", "würde", "wäre", "abwägen", "verzichten"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu, mit der Wendung aus dem Anfang. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man sagt, dass der Braten von einem Schwein aus der Region stammt. → Der Braten soll …", "answer": "Der Braten soll von einem Schwein aus der Region stammen." },
+        { "prompt": "Alle verzichten auf Fleisch: Die Tierhaltung wäre kleiner. → Wenn alle auf Fleisch verzichten würden, …", "answer": "Wenn alle auf Fleisch verzichten würden, wäre die Tierhaltung kleiner." },
+        { "prompt": "Man sagt, dass Oma den Braten selbst gemacht hat. → Oma soll …", "answer": "Oma soll den Braten selbst gemacht haben." },
+        { "prompt": "Du hast nicht gefragt, ob in der Soße Fleisch ist. Das ist ein Vorwurf. → Du hättest …", "answer": "Du hättest fragen sollen, ob in der Soße Fleisch ist." },
+        { "prompt": "Der Braten schmeckt gut, aber ich verzichte darauf. → Obwohl …", "answer": "Obwohl der Braten gut schmeckt, verzichte ich darauf." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was war beim Mittagessen los?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Wie war das Mittagessen bei Tante Birgit? Hat Tim wieder Streit angefangen?" },
+        { "who": "Max", "de": "Nein, heute nicht. Tim hat seinen Tofu gegessen, und der Opa hat sogar probiert." },
+        { "who": "Lena", "de": "Der Opa? Der sagt doch immer: Ohne Fleisch wird man nicht satt." },
+        { "who": "Max", "de": "Genau. Er hat zwei Gabeln genommen und gesagt: „Schmeckt nach nichts.“ Dann hat er noch einmal genommen." },
+        { "who": "Lena", "de": "Also hat keiner gewonnen?" },
+        { "who": "Max", "de": "Eher ein Mittelweg. Nächsten Sonntag gibt es Braten, und für Tim Tofu, mit derselben Soße für beide." }
+      ],
+      "items": [
+        { "de": "Der Opa hat den Tofu nicht probiert.", "answer": false },
+        { "de": "Der Opa findet den Tofu offenbar besser, als er sagt.", "answer": true },
+        { "de": "Am nächsten Sonntag essen alle dasselbe.", "answer": false },
+        { "de": "Lena war beim Mittagessen dabei.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["für eine Steuer", "auf den Braten", "die Argumente", "einen Kompromiss", "die Massentierhaltung"],
+      "right": ["abwägen", "anprangern", "plädieren", "finden", "verzichten"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Metzger", "cue": "Bei ihm kaufst du Wurst und Fleisch." },
+        { "de": "Argument", "cue": "Ein Grund, mit dem man jemanden überzeugen will." },
+        { "de": "Vegetarier", "cue": "Er isst kein Fleisch, aber Eier und Käse." },
+        { "de": "Kompromiss", "cue": "Beide Seiten geben etwas nach, und dann ist der Streit zu Ende." },
+        { "de": "Verzicht", "cue": "Du isst oder kaufst etwas nicht, obwohl du es gern hättest." },
+        { "de": "Gewissen", "cue": "Die Stimme im Kopf, die sagt, ob etwas richtig oder falsch war." },
+        { "de": "Mittelweg", "cue": "Eine Lösung, die beiden Seiten etwas gibt." },
+        { "de": "Konsument", "cue": "Wer im Laden etwas kauft, ist dieser Mensch." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus Sie wird du, aus du wird Sie.",
+      "items": [
+        { "prompt": "Wir laden Sie herzlich ein, mit uns über Ihr schlechtes Gewissen zu sprechen. → Wir laden dich …", "answer": "Wir laden dich herzlich ein, mit uns über dein schlechtes Gewissen zu sprechen." },
+        { "prompt": "Komm vorbei, auch wenn du gestern noch Fleisch gegessen hast. → Kommen Sie …", "answer": "Kommen Sie vorbei, auch wenn Sie gestern noch Fleisch gegessen haben." },
+        { "prompt": "Niemand verurteilt Sie. Sie müssen auch nichts sagen. → Niemand verurteilt dich. …", "answer": "Niemand verurteilt dich. Du musst auch nichts sagen." },
+        { "prompt": "Hast du Fragen zur Gruppe, ruf einfach an. → Haben Sie …", "answer": "Haben Sie Fragen zur Gruppe, rufen Sie einfach an." },
+        { "prompt": "Sagen Sie uns, was Ihnen am meisten Sorgen macht. → Sag uns, …", "answer": "Sag uns, was dir am meisten Sorgen macht." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Metzger", "options": ["soll", "will"], "after": "früher selbst Vegetarier gewesen sein, sagt man im Dorf.", "answer": "soll" },
+        { "before": "Dass das Schwein ein schönes Leben hatte, spricht", "options": ["dafür", "dagegen"], "after": ", dass man den Braten essen darf.", "answer": "dafür" },
+        { "before": "Hätte Tim früher gefragt,", "options": ["wäre", "würde"], "after": "der Streit kürzer gewesen.", "answer": "wäre" },
+        { "before": "Einerseits schmeckt der Braten gut,", "options": ["andererseits", "andernfalls"], "after": "ist er teuer.", "answer": "andererseits" },
+        { "before": "Er hat seinen Fleischkonsum", "options": ["eingeschränkt", "verweigert"], "after": "und isst nur noch sonntags Braten.", "answer": "eingeschränkt" },
+        { "before": "Herr Schmitz erzählt von sich selbst: Er", "options": ["soll", "will"], "after": "der erste Veganer im Dorf sein.", "answer": "will" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Einerseits ist der Braten lecker, andererseits er ist zu teuer.", "answer": "Einerseits ist der Braten lecker, andererseits ist er zu teuer." },
+        { "prompt": "Hätte ich das gewusst, ich wäre nicht gekommen.", "answer": "Hätte ich das gewusst, wäre ich nicht gekommen." },
+        { "prompt": "Das Schwein soll ein schönes Leben haben gehabt.", "answer": "Das Schwein soll ein schönes Leben gehabt haben." },
+        { "prompt": "Aufgrund den Studien verzichten viele auf Fleisch.", "answer": "Aufgrund der Studien verzichten viele auf Fleisch." },
+        { "prompt": "Die oft zitierende Studie ist nicht mehr aktuell.", "answer": "Die oft zitierte Studie ist nicht mehr aktuell." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eröffne ein Gespräch am Tisch: Sag, worüber man in letzter Zeit viel diskutiert. Fang an: In letzter Zeit …", "answer": "In letzter Zeit wird viel über die Tierhaltung diskutiert." },
+        { "cue": "Nenne die erste Seite: Die Massentierhaltung steht in der Kritik. Fang an: Einerseits …", "answer": "Einerseits lässt sich nicht bestreiten, dass die Massentierhaltung zu Recht in der Kritik steht." },
+        { "cue": "Lass das Argument „Fleisch ist Tradition“ gelten und widersprich trotzdem.", "answer": "Das Argument lasse ich gelten, dennoch ist Tradition allein kein Grund, Tiere schlecht zu halten." },
+        { "cue": "Sag, was passieren würde, wenn alle nur sonntags Fleisch essen würden.", "answer": "Wenn alle nur sonntags Fleisch essen würden, würde der Fleischkonsum stark sinken." },
+        { "cue": "Sag am Ende der Diskussion dein Urteil. Fang an: Alles in allem …", "answer": "Alles in allem bin ich der Ansicht, dass ein Mittelweg am besten ist." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll Fleisch durch eine Steuer teurer werden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Steuer auf Fleisch ein sinnvoller erster Schritt ist. Einerseits lässt sich nicht bestreiten, dass die Tierhaltung zur Erderwärmung beiträgt. Ein Beispiel: Wenn Fleisch teurer wäre, würden viele Konsumenten weniger davon kaufen. Deshalb plädiere ich für die Steuer, auch wenn ich auf meinen Sonntagsbraten nicht ganz verzichten möchte." }
+  ]
+}

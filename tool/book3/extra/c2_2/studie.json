@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Fragen nach dem Vortrag", "instruction": "Auf einer Tagung folgt auf den Vortrag die Diskussion. Ordne die Zeilen von 1 bis 6.",
+      "lines": [
+        "Vielen Dank für den Vortrag. Wir haben noch Zeit für Fragen.",
+        "Sie sagen, die Befunde legen nahe, dass Lärm das Lernen stört. Woher wissen Sie das?",
+        "Wir wissen es nicht. Den Daten zufolge besteht lediglich eine Korrelation.",
+        "Die Zeitung schreibt aber von einer Ursache.",
+        "Das ist nicht gedeckt. Daraus lässt sich nicht auf Kausalität schließen.",
+        "Damit sind wir am Ende der Zeit. Vielen Dank an alle und einen guten Heimweg."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Präposition, Fall, Konjunktion", "instruction": "Schreib den Fall und die Konjunktion, die zur Präposition passt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Präposition", "Fall", "Konjunktion"],
+      "rows": [
+        ["kraft", "Gen", "weil"],
+        ["ungeachtet", { "a": "Gen" }, { "a": "obwohl" }],
+        ["entgegen", { "a": "Dat" }, { "a": "anders als" }],
+        ["zwecks", { "a": "Gen" }, { "a": "um … zu" }],
+        ["mittels", { "a": "Gen" }, { "a": "indem" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz eine Nominalgruppe, mal aus der Nominalgruppe ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil Daten fehlen, bleibt die Frage offen. → Mangels …", "answer": "Mangels Daten bleibt die Frage offen." },
+        { "prompt": "Obwohl es Einwände gab, wurde die Studie veröffentlicht. → Ungeachtet …", "answer": "Ungeachtet der Einwände wurde die Studie veröffentlicht." },
+        { "prompt": "Vorbehaltlich der Zustimmung der Leiterin beginnt die Erhebung im Mai. → Wenn die Leiterin …", "answer": "Wenn die Leiterin zustimmt, beginnt die Erhebung im Mai." },
+        { "prompt": "Die Erhebung muss binnen eines Monats abgeschlossen sein. → Die Erhebung muss abgeschlossen sein, bevor …", "answer": "Die Erhebung muss abgeschlossen sein, bevor ein Monat vergangen ist." },
+        { "prompt": "Zwecks Prüfung der Hypothese wurden zweihundert Haushalte befragt. → Um die Hypothese …", "answer": "Um die Hypothese zu prüfen, wurden zweihundert Haushalte befragt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Grüßen im Treppenhaus", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zufolge", "legen", "Mangels", "davon", "obwohl", "lässt", "bedarf", "Vorbehaltlich"],
+      "text": "Eine Studie des Instituts fragt, wie Nachbarn im Treppenhaus grüßen. Den Beobachtungen {1} grüßen Frauen häufiger als Männer. Die Befunde {2} nahe, dass das Alter dabei keine Rolle spielt. {3} einer größeren Stichprobe lässt sich das allerdings nicht absichern. Es ist {4} auszugehen, dass der Effekt bei mehr Fällen kleiner wird. Die Autorin zieht keinen Rückschluss auf ganze Städte, {5} das Institut dies gern täte. Daraus {6} sich immerhin schließen, dass das Treppenhaus ein besonderer Ort ist. Das {7} weiterer Untersuchung. {8} der Genehmigung der Leitung soll die Erhebung im Herbst fortgesetzt werden.",
+      "answers": ["zufolge", "legen", "Mangels", "davon", "obwohl", "lässt", "bedarf", "Vorbehaltlich"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib die Aussage so um, dass sie wie in einer Fachzeitschrift klingt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich glaube, dass die Fallzahl zu klein ist. → Es ist davon …", "answer": "Es ist davon auszugehen, dass die Fallzahl zu klein ist." },
+        { "prompt": "Vielleicht liegt es an der Jahreszeit. → Es ist nicht …", "answer": "Es ist nicht auszuschließen, dass es an der Jahreszeit liegt." },
+        { "prompt": "Die Daten zeigen: Im Winter steigt die Zahl der Beschwerden. → Den Daten zufolge …", "answer": "Den Daten zufolge steigt die Zahl der Beschwerden im Winter." },
+        { "prompt": "Man muss noch mehr untersuchen. → Das bedarf …", "answer": "Das bedarf weiterer Untersuchung." },
+        { "prompt": "Man muss vorsichtig sein, denn die Stichprobe ist klein. → Im Hinblick auf die Stichprobe …", "answer": "Im Hinblick auf die Stichprobe ist Vorsicht geboten." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Person H liest mit", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Frau Dr. Kessler hat ihre Zusammenfassung an die Hausgemeinschaft geschickt." },
+        { "who": "Lena", "de": "Und steht Frau Hubers Name irgendwo?" },
+        { "who": "Max", "de": "Nein. Aber da steht: „Vorbehaltlich der Zustimmung der Betroffenen werden die Rohdaten veröffentlicht.“" },
+        { "who": "Lena", "de": "Also nur, wenn Frau Huber zustimmt." },
+        { "who": "Max", "de": "Genau. Und ganz unten: „Weitere Untersuchungen sind nicht auszuschließen.“" },
+        { "who": "Lena", "de": "Dann sollten wir Frau Huber vorwarnen. Sonst schreibt sie Heft 19." }
+      ],
+      "items": [
+        { "de": "Frau Hubers Name steht nicht in der Zusammenfassung.", "answer": true },
+        { "de": "Die Rohdaten werden auf jeden Fall veröffentlicht.", "answer": false },
+        { "de": "Frau Dr. Kessler schließt weitere Untersuchungen aus.", "answer": false },
+        { "de": "Lena vermutet, dass Frau Huber auf die Zusammenfassung reagieren wird.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Es ist davon auszugehen, dass …", "Das bedarf weiterer Untersuchung.", "Vorbehaltlich Ihrer Zustimmung", "einen Zirkelschluss ziehen", "Mangels direkter Befragung"],
+      "right": ["Nur wenn Sie einverstanden sind", "weil niemand selbst gefragt wurde", "Man weiß darüber noch nicht genug.", "Man nimmt an, dass …", "Man setzt voraus, was man beweisen will."],
+      "answers": [3, 2, 0, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Hypothese", "cue": "Eine wissenschaftliche Annahme, die man mit Daten erst noch prüfen muss." },
+        { "de": "Befund", "cue": "Das, was eine Untersuchung am Ende festgestellt hat." },
+        { "de": "Stichprobe", "cue": "Ein kleiner, ausgewählter Teil einer großen Gruppe, der für alle stehen soll." },
+        { "de": "Fallzahl", "cue": "Sie sagt, wie viele Personen oder Vorgänge untersucht wurden." },
+        { "de": "Resümee", "cue": "Der knappe Schluss am Ende eines Textes, der das Wichtigste nennt." },
+        { "de": "Erhebung", "cue": "Das systematische Sammeln von Angaben bei vielen Menschen, oft mit einem Bogen." },
+        { "de": "Mikroskop", "cue": "Ein Gerät, das sehr kleine Dinge groß zeigt." },
+        { "de": "Kittel", "cue": "Weiße Kleidung, die man im Labor über der Kleidung trägt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Umbau des Hauses 1935 (Eintrag in einer Familienchronik, als ganzer Satz) → 1935 wurde …", "answer": "1935 wurde das Haus umgebaut." },
+        { "prompt": "Weil die Unterlagen fehlen, kann der Wert nicht ermittelt werden. (Bescheid einer Behörde, mit einem Nomen) → Mangels …", "answer": "Mangels Unterlagen kann der Wert nicht ermittelt werden." },
+        { "prompt": "Weil der Eigentümer gestorben ist, bleibt der Fragebogen unausgefüllt. (Vermerk auf dem Formular, mit einem Nomen) → Infolge …", "answer": "Infolge des Todes des Eigentümers bleibt der Fragebogen unausgefüllt." },
+        { "prompt": "Behörde verlängert Frist für Fragebogen (Schlagzeile, als ganzer Satz) → Die Behörde hat …", "answer": "Die Behörde hat die Frist für den Fragebogen verlängert." },
+        { "prompt": "Bitte teilen Sie uns mit, ob das Gebäude unterkellert war. (Nachricht an einen Nachbarn, du) → Sag uns bitte, ob …", "answer": "Sag uns bitte, ob das Gebäude unterkellert war." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Kraft", "Mangels"], "after": "seines Amtes darf der Institutsleiter die Erhebung abbrechen.", "answer": "Kraft" },
+        { "before": "Beide Kurven steigen im Sommer: Das ist eine", "options": ["Korrelation", "Kausalität"], "after": ", noch kein Beweis, dass das eine das andere auslöst.", "answer": "Korrelation" },
+        { "before": "Ein einziges Gegenbeispiel genügt, um die Hypothese zu", "options": ["falsifizieren", "verifizieren"], "after": ".", "answer": "falsifizieren" },
+        { "before": "Aus den Zahlen eines einzelnen Hofs auf alle Höfe der Stadt zu schließen, heißt", "options": ["pauschalisieren", "falsifizieren"], "after": ".", "answer": "pauschalisieren" },
+        { "before": "", "options": ["Ungeachtet", "Infolge"], "after": "des Regens ging die Beobachtung weiter.", "answer": "Ungeachtet" },
+        { "before": "Weil das Fenster nachts beleuchtet ist, wohnt dort jemand: Das ist ein voreiliger", "options": ["Rückschluss", "Zirkelschluss"], "after": ".", "answer": "Rückschluss" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Wortstellung. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Kraft seinem Amt kann der Leiter den Raum sperren.", "answer": "Kraft seines Amtes kann der Leiter den Raum sperren." },
+        { "prompt": "Der Einspruch ist binnen vierzehn Tage einzulegen.", "answer": "Der Einspruch ist binnen vierzehn Tagen einzulegen." },
+        { "prompt": "Die Erhebung hat den Daten zufolge nix Neues ergeben.", "answer": "Die Erhebung hat den Daten zufolge nichts Neues ergeben." },
+        { "prompt": "Es ist nicht auszuschließen, dass der Effekt ist zufällig.", "answer": "Es ist nicht auszuschließen, dass der Effekt zufällig ist." },
+        { "prompt": "Vorbehaltlich die Zustimmung der Leitung beginnt die Erhebung im Herbst.", "answer": "Vorbehaltlich der Zustimmung der Leitung beginnt die Erhebung im Herbst." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Eine Studie hat nur dreißig Befragte. Sag vorsichtig, was man daraus nicht schließen darf. Fang an: Daraus lässt sich …", "answer": "Daraus lässt sich nicht schließen, dass das Ergebnis für alle Städte gilt." },
+        { "cue": "Gib den Satz „Ich glaube, die Miete steigt“ im Stil einer Fachzeitschrift weiter, ohne „ich“.", "answer": "Es ist davon auszugehen, dass die Miete steigt." },
+        { "cue": "Erkläre einem Freund den Unterschied zwischen Korrelation und Kausalität mit einem Beispiel.", "answer": "Eine Korrelation heißt nur, dass zwei Dinge zusammen auftreten: Eis und Sonnenbrand nehmen im Sommer beide zu, aber das Eis verursacht keinen Sonnenbrand." },
+        { "cue": "Eine Kollegin sagt: „Ich habe meine Hypothese verifiziert.“ Frag nach der Fallzahl.", "answer": "Und bei welcher Fallzahl haben Sie das verifiziert?" },
+        { "cue": "Erkläre, warum Frau Dr. Kessler ihre Befunde nicht auf alle Höfe übertragen darf. Benutze „mangels“.", "answer": "Mangels direkter Befragung und bei so kleiner Fallzahl darf sie ihre Befunde nicht auf alle Höfe übertragen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Dürfen Forschende Menschen beobachten, ohne dass diese davon wissen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meine These lautet:" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Einwenden lässt sich, dass" },
+        { "before": "Daraus ergibt sich:" }
+      ],
+      "model": "Meine These lautet: Eine Beobachtung, von der die Betroffenen nichts wissen, ist nur vertretbar, wenn niemand erkennbar wird und man alle später informiert. Dafür spricht, dass Menschen sich anders verhalten, sobald sie wissen, dass man sie beobachtet, und die Befunde sonst nicht aussagekräftig wären. Einwenden lässt sich, dass niemand zu einer Studie beitragen sollte, ohne davon zu wissen, und dass das Vertrauen in die Forschung leidet. Daraus ergibt sich: Die Forschung sollte im Zweifel offen arbeiten und nur dann ohne Wissen der Betroffenen beobachten, wenn eine andere Stelle zustimmt." }
+  ]
+}

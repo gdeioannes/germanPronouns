@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Kiosk", "instruction": "Timo holt die Zeitungen für die Redaktion. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Kaya! Ich hole die Zeitungen für die Redaktion.",
+        "Guten Morgen, Timo! Hier sind zwanzig Stück. Wie läuft dein Praktikum?",
+        "Gut. Gestern habe ich einen Touristen gefragt, was er von unserer Stadt hält.",
+        "Und? Was hat der Tourist gesagt?",
+        "Er fand alles schön, nur den Kaffee nicht. Der Kaffee, den er bekommen hat, war kalt.",
+        "Na, dann komm zu mir! Mein Kaffee ist immer heiß, und für den Praktikanten der Redaktion ist er heute gratis.",
+        "Danke, Herr Kaya! Bis morgen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Mit -n oder ohne?", "instruction": "Schreib die fehlenden Formen. Die erste Zeile zeigt das Muster.",
+      "head": ["wer?", "wen?", "wem?", "wessen?"],
+      "rows": [
+        ["der Kollege", "den Kollegen", "dem Kollegen", "des Kollegen"],
+        ["der Präsident", { "a": "den Präsidenten" }, "dem Präsidenten", { "a": "des Präsidenten" }],
+        ["der Herr", "den Herrn", { "a": "dem Herrn" }, { "a": "des Herrn" }],
+        ["der Tourist", { "a": "den Touristen" }, { "a": "dem Touristen" }, "des Touristen"],
+        ["der Mensch", { "a": "den Menschen" }, "dem Menschen", { "a": "des Menschen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["Frau", "kenne", "Kollegen", "ist", "dessen", "den", "Ich", ",", "Ärztin", "."], "answer": "Ich kenne den Kollegen, dessen Frau Ärztin ist." },
+        { "tiles": ["Dom", "Er", "den", "wo", "der", "Herrn", ",", "fragt", "steht", "."], "answer": "Er fragt den Herrn, wo der Dom steht." },
+        { "tiles": ["Journalistin", "die", "alle", "deren", "Vroni", ",", "Artikel", "ist", "lesen", "."], "answer": "Vroni ist die Journalistin, deren Artikel alle lesen." },
+        { "tiles": ["unter", "steht", "Name", "Artikel", "Kollegen", "des", "Der", "dem", "."], "answer": "Der Name des Kollegen steht unter dem Artikel." },
+        { "tiles": ["Brief", "wir", "Kunden", "danken", "dem", ",", "Wir", "dessen", "abdrucken", "."], "answer": "Wir danken dem Kunden, dessen Brief wir abdrucken." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Mail über den Kiosk", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["den", "dessen", "der", "die", "das", "denen", "dem", "deren"],
+      "text": "Liebe Lena, heute erzähle ich dir vom Kiosk an meiner Ecke. Er gehört Herrn Kaya, {1} Vater den Laden 1980 eröffnet hat. Frau Kaya, {2} wir jeden Morgen guten Tag sagen, steht an der Kasse. Die Kunden, mit {3} Herr Kaya jeden Tag spricht, kennt er alle mit Namen. Die Zeitung, {4} am Kiosk am besten verkauft wird, heißt Neue Presse. Das Regal, {5} neben der Tür steht, ist voll mit Postkarten. Timo, {6} ich seit Montag kenne, holt hier jeden Morgen die Zeitungen. Der Kollege, {7} ich eine Postkarte schicke, wohnt in Wien. Vroni, {8} Artikel alle lesen, kauft hier ihren Kaffee. Deine Maya",
+      "answers": ["dessen", "der", "denen", "die", "das", "den", "dem", "deren"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Timo kennt den Mann. Sein Name steht unter dem Artikel. → Timo kennt den Mann, dessen …", "answer": "Timo kennt den Mann, dessen Name unter dem Artikel steht." },
+        { "prompt": "Das ist die Journalistin. Ihr Artikel stand gestern in der Zeitung. → Das ist die Journalistin, deren …", "answer": "Das ist die Journalistin, deren Artikel gestern in der Zeitung stand." },
+        { "prompt": "Der Tourist fragt den Polizisten. → Den Polizisten …", "answer": "Den Polizisten fragt der Tourist." },
+        { "prompt": "Der Junge gibt dem Kunden die Zeitung. → Dem Kunden …", "answer": "Dem Kunden gibt der Junge die Zeitung." },
+        { "prompt": "Das Büro gehört dem Kollegen. → Das ist das Büro …", "answer": "Das ist das Büro des Kollegen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Besuch in der Redaktion", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Vroni",
+      "lines": [
+        { "who": "Timo", "de": "Vroni, im Flur wartet ein Herr. Er sagt, er will dich sprechen. Er hat einen Brief dabei." },
+        { "who": "Vroni", "de": "Welcher Herr? Der Student, dessen Artikel wir nicht gedruckt haben?" },
+        { "who": "Timo", "de": "Nein, ein alter Herr. Er sagt, er kennt dich schon lange." },
+        { "who": "Vroni", "de": "Oh nein. Herr Brummer. Sag ihm, ich bin in einer Besprechung." },
+        { "who": "Timo", "de": "Zu spät. Ich habe ihm schon gesagt, dass du da bist. Er trinkt gerade einen Kaffee." },
+        { "who": "Vroni", "de": "Dann gib dem Herrn bitte ein Stück Kuchen. Das wird lang." }
+      ],
+      "items": [
+        { "de": "Timo hat Herrn Brummer schon gesagt, dass Vroni im Haus ist.", "answer": true },
+        { "de": "Vroni freut sich auf den Besuch.", "answer": false },
+        { "de": "Herr Brummer ist ein junger Student.", "answer": false },
+        { "de": "Vroni erwartet, dass das Gespräch lange dauert.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Satzanfang und Satzende", "instruction": "Zieh eine Linie zwischen dem Anfang und dem Ende, die zusammen passen.",
+      "left": ["Die Reporterin recherchiert gründlich,", "Die Zeitung druckt den Brief ab,", "Herr Kaya, dessen Kiosk an der Ecke steht,", "Der Praktikant gibt dem Kollegen die Hand,", "Der Redakteur liest jeden Text,"],
+      "right": ["weil er ihn zum ersten Mal sieht.", "bevor sie den Artikel schreibt.", "verkauft auch Postkarten.", "weil er die Leser interessiert.", "bevor er ihn veröffentlicht."],
+      "answers": [1, 3, 2, 0, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Kiosk", "cue": "Ein kleiner Laden an der Straße; es gibt Zeitungen, Kaffee und Postkarten." },
+        { "de": "Artikel", "cue": "Ein Text in der Zeitung; ein Journalist schreibt ihn." },
+        { "de": "Journalist", "cue": "Wer für eine Zeitung recherchiert und schreibt, ist einer." },
+        { "de": "Praktikant", "cue": "Er arbeitet ein paar Monate in der Redaktion und lernt dort." },
+        { "de": "Schlagzeile", "cue": "Der große Satz oben auf der ersten Seite." },
+        { "de": "Quelle", "cue": "Von wem oder woher eine Information kommt." },
+        { "de": "Redaktion", "cue": "Hier arbeiten die Journalisten einer Zeitung zusammen." },
+        { "de": "Leserbrief", "cue": "Ein Text, den jemand an die Zeitung schickt, um seine Meinung zu sagen." },
+        { "de": "Experte", "cue": "Er weiß sehr viel über ein Thema; der Journalist fragt ihn." },
+        { "de": "Abonnent", "cue": "Er bekommt die Zeitung jeden Morgen und zahlt dafür jeden Monat." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib jeden Satz neu. Die Klammer sagt, für wen du ihn schreibst.",
+      "items": [
+        { "prompt": "Bitte bringen Sie Ihr Paket zu Herrn Kaya. (jetzt mit du)", "answer": "Bitte bring dein Paket zu Herrn Kaya." },
+        { "prompt": "Kannst du mir die Zeitung von gestern geben? (jetzt mit Sie)", "answer": "Können Sie mir die Zeitung von gestern geben?" },
+        { "prompt": "Frag doch den Herrn am Kiosk, wo dein Paket ist. (jetzt mit Sie)", "answer": "Fragen Sie doch den Herrn am Kiosk, wo Ihr Paket ist." },
+        { "prompt": "Haben Sie den Praktikanten gesehen, dessen Kamera hier liegt? (jetzt mit du)", "answer": "Hast du den Praktikanten gesehen, dessen Kamera hier liegt?" },
+        { "prompt": "Können wir kurz sprechen? Haben Sie eine Minute Zeit? (jetzt mit du)", "answer": "Können wir kurz sprechen? Hast du eine Minute Zeit?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Journalistin,", "options": ["deren", "dessen"], "after": "Artikel gestern auf Seite drei stand, ist meine Cousine.", "answer": "deren" },
+        { "before": "Der Praktikant,", "options": ["dessen", "deren"], "after": "Kamera hier liegt, heißt Timo.", "answer": "dessen" },
+        { "before": "Das sind die Leser,", "options": ["denen", "deren"], "after": "wir jede Woche antworten.", "answer": "denen" },
+        { "before": "Ich schicke den Brief an", "options": ["Herr", "Herrn"], "after": "Bär.", "answer": "Herrn" },
+        { "before": "Am Kiosk steht ein", "options": ["Tourist", "Touristen"], "after": "und fragt nach dem Dom.", "answer": "Tourist" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Timo hat den Kollege gefragt.", "answer": "Timo hat den Kollegen gefragt." },
+        { "prompt": "Der Präsidenten spricht heute im Rathaus.", "answer": "Der Präsident spricht heute im Rathaus." },
+        { "prompt": "Der Mann, deren Brief abgedruckt wurde, freut sich.", "answer": "Der Mann, dessen Brief abgedruckt wurde, freut sich." },
+        { "prompt": "Die Leser, deren wir antworten, schreiben sehr oft.", "answer": "Die Leser, denen wir antworten, schreiben sehr oft." },
+        { "prompt": "Der Kollege, dessen Frau ist Ärztin, arbeitet hier.", "answer": "Der Kollege, dessen Frau Ärztin ist, arbeitet hier." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Stell einen Kollegen vor und sag, was seine Frau arbeitet.", "answer": "Das ist Max, dessen Frau Ärztin ist." },
+        { "cue": "Erzähl, wen du gestern in der Stadt getroffen hast.", "answer": "Ich habe einen Touristen getroffen, der den Dom gesucht hat." },
+        { "cue": "Sag, wem du heute geholfen hast.", "answer": "Ich habe heute dem Nachbarn geholfen." },
+        { "cue": "Stell eine Nachbarin vor und sag etwas über ihren Hund.", "answer": "Das ist Frau Kock, deren Hund immer bellt." },
+        { "cue": "Erkläre einem Freund, was ein Praktikant in der Redaktion macht.", "answer": "Er hilft den Kollegen und fragt einen Experten, wenn er etwas nicht weiß." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll eine Zeitung jeden Leserbrief abdrucken? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Zeitung nicht jeden Leserbrief abdrucken muss. Einerseits hat jeder Mensch eine Meinung, und jeder möchte gehört werden. Ein Beispiel: Herr Brummer, dessen Briefe seit 1987 zweimal pro Woche kommen, schreibt immer über Fehler in der Zeitung. Deshalb entscheidet der Redakteur, und die Zeitung bleibt glaubwürdig." }
+  ]
+}

@@ -121,12 +121,12 @@ export const TR: Record<string, string> = {
 	'Your course, your order': 'Senin kursun, senin sıran',
 	'Try it': 'Dene',
 	'New · the book · free PDF': 'Yeni · kitap · ücretsiz PDF',
-	'Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.':
-		'On iki bölüm, her biri Almanya’da gerçek bir yer: önce kelimeler, bir fotoğraf, bir hikâye, iki kural, gerçek bir belge ve alıştırmalar. Her sayfadaki kod o bölümü uygulamada açar: cevaplarını kontrol et, kelimeleri kartlarla öğren, metinleri dinle. 174 sayfa.',
+	'Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 171 pages.':
+		'On iki bölüm, her biri Almanya’da gerçek bir yer: önce kelimeler, bir fotoğraf, bir hikâye, iki kural, gerçek bir belge ve alıştırmalar. Her sayfadaki kod o bölümü uygulamada açar: cevaplarını kontrol et, kelimeleri kartlarla öğren, metinleri dinle. 171 sayfa.',
 	'Download the PDF · {mb} MB': 'PDF’yi indir · {mb} MB',
 	'Look inside first': 'Önce içine göz at',
-	'Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.':
-		'Her birinde on iki yeni yer, on iki hikâye ve gerçek Almanca belgeler var. Hepsi ücretsiz, her biri 174 sayfa.',
+	'Each one has twelve new places, twelve stories and real German documents. All free, about 170 pages each.':
+		'Her birinde on iki yeni yer, on iki hikâye ve gerçek Almanca belgeler var. Hepsi ücretsiz, her biri yaklaşık 170 sayfa.',
 	'Look inside': 'İçine göz at',
 	FAQ: 'SSS',
 	'Good to know': 'Bilmekte fayda var',
@@ -3578,4 +3578,20 @@ export const TR: Record<string, string> = {
 	"Print this chapter": "Bu bölümü yazdır",
 	"Try the first exercise · 2 min": "İlk alıştırmayı dene · 2 dk",
 	"Or try the first exercise (2 minutes)": "Ya da ilk alıştırmayı dene (2 dakika)",
+	"New edition · January 2027 · free PDF": "Yeni baskı · Ocak 2027 · ücretsiz PDF",
+	"Made to be easier and cheaper to print: white pages with little colour use less ink.": "Baskısı daha kolay ve daha ucuz olsun diye tasarlandı: az renkli beyaz sayfalar daha az mürekkep harcar.",
+	"Start with the first one:": "İlkinden başla:",
+	"Already working with the book before this one?": "Bundan önceki kitapla mı çalışıyorsun?",
+	"It stays here, unchanged. Its page numbers and exercises match your printout, and its codes keep working.": "O kitap değişmeden burada duruyor. Sayfa numaraları ve alıştırmaları çıktınla aynıdır, kodları da çalışmaya devam eder.",
+	"Previous edition (PDF)": "Önceki baskı (PDF)",
+	"Which edition do you have? It is printed at the bottom of every page, for example “Ed. {n}”, and on page 2.": "Hangi baskı sende? Her sayfanın altında, örneğin “Ed. {n}” olarak, ve 2. sayfada yazar.",
+	"downloaded here": "buradan indirildi",
+	"New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.": "Yeni baskı, Ocak 2027: her kitabın yeni bir tasarımı ve yeni alıştırmaları var. Daha eski bir çıktıyla mı çalışıyorsun? Önceki bütün baskılar, her kitabın yanındaki “Önceki baskılar” bağlantısında ücretsiz indirilebilir.",
+	"Older editions": "Önceki baskılar",
+	"Download this edition (PDF)": "Bu baskıyı indir (PDF)",
+	"All editions, each to download": "Tüm baskılar, hepsi indirilebilir",
+	"The big button is always the newest edition.": "Büyük düğme her zaman en yeni baskıyı verir.",
+	"New year, new books": "Yeni yıl, yeni kitaplar",
+	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "On iki Almanca kitabının hepsinin yeni baskısı var: yeni bir tasarım ve kalemle yapılacak 1.870 yeni alıştırma.",
+	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Yeni tasarım ve yeni alıştırmalar: her bölüm on iki sayfada yeniden kuruldu, kalemle yapılacak yaklaşık on üç yeni alıştırmayla.",
 };

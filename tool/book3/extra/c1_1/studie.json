@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [6, 7] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Sprechstunde beim Tutor", "instruction": "Jonas zeigt seinem Tutor eine erste Umfrage. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Herr Aydin. Haben Sie kurz Zeit für meine Hypothese?",
+        "Natürlich. Worum geht es in Ihrer Arbeit?",
+        "Ich untersuche, ob Studierende in Wohnheimen besser schlafen als in Wohngemeinschaften. Die Umfrage habe ich schon ausgewertet.",
+        "Und wie groß ist die Stichprobe?",
+        "Es haben sechzig Studierende geantwortet. Das Ergebnis ist eindeutig.",
+        "Sechzig sind leider nicht repräsentativ. Ich würde das Ergebnis vorsichtiger formulieren.",
+        "Dann schreibe ich, es lege einen Zusammenhang nahe. Vielen Dank für den Hinweis, Herr Aydin."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Verb zum Nomen", "instruction": "Schreib das Nomen mit Artikel. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Nomen", "Verb", "Nomen"],
+      "rows": [
+        ["annehmen", "die Annahme", "vermuten", "die Vermutung"],
+        ["untersuchen", { "a": "die Untersuchung" }, "belegen", { "a": "der Beleg" }],
+        ["auswerten", { "a": "die Auswertung" }, "nachweisen", { "a": "der Nachweis" }],
+        ["durchführen", { "a": "die Durchführung" }, "zusammenfassen", { "a": "die Zusammenfassung" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem die Umfrage ausgewertet worden war, schrieb die Autorin den Bericht. → Nach der Auswertung …", "answer": "Nach der Auswertung der Umfrage schrieb die Autorin den Bericht." },
+        { "prompt": "Dass die Hypothese nachgewiesen wurde, gefiel dem Gutachter. → Der Nachweis …", "answer": "Der Nachweis der Hypothese gefiel dem Gutachter." },
+        { "prompt": "Nach der Durchführung der Langzeitstudie änderte das Institut seine Methodik. → Nachdem die Langzeitstudie …", "answer": "Nachdem die Langzeitstudie durchgeführt worden war, änderte das Institut seine Methodik." },
+        { "prompt": "Man hat die Ergebnisse zusammengefasst, und das half dem Team bei der Planung. → Die Zusammenfassung …", "answer": "Die Zusammenfassung der Ergebnisse half dem Team bei der Planung." },
+        { "prompt": "Man konnte die Hypothese belegen, und das überraschte alle. → Der Beleg für …", "answer": "Der Beleg für die Hypothese überraschte alle." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Studie wird vorgestellt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["befasst", "vertritt", "führt", "zufolge", "repräsentativ", "vermutlich", "mit", "Schluss"],
+      "text": "Eine neue Untersuchung zur Vier-Tage-Woche sorgt für Streit. Der Beitrag {1} sich mit der Frage, ob Beschäftigte bei kürzerer Arbeitszeit produktiver sind. Die Verfasserin {2} die Auffassung, dass der Effekt eindeutig sei. Als Beleg {3} sie eine Befragung in zwölf Betrieben an. Der Befragung {4} sind die Fehltage um ein Fünftel gesunken. Allerdings ist die Stichprobe nicht {5}: Alle Betriebe stammen aus der Softwarebranche. Das Ergebnis ist daher {6} Vorsicht zu genießen. Die Datenlage ist dünn, und die Verfasserin ist {7} zu optimistisch. Dennoch kommt sie zu dem {8}, dass die Politik die Vier-Tage-Woche ausprobieren sollte.",
+      "answers": ["befasst", "vertritt", "führt", "zufolge", "repräsentativ", "mit", "vermutlich", "Schluss"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib die Aussage so um, dass klar ist, wer sie macht oder wie sicher sie ist. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Umfrage zeigt: Mehr als die Hälfte der Befragten schläft schlecht. → Laut der Umfrage …", "answer": "Laut der Umfrage schläft mehr als die Hälfte der Befragten schlecht." },
+        { "prompt": "Das Team schreibt: „Die Hypothese ist widerlegt.“ → Das Team vertritt die Auffassung, die Hypothese …", "answer": "Das Team vertritt die Auffassung, die Hypothese sei widerlegt." },
+        { "prompt": "Ich vermute, dass die Stichprobe zu klein ist. → Die Stichprobe ist …", "answer": "Die Stichprobe ist vermutlich zu klein." },
+        { "prompt": "Die Gutachterin sagt: „Das Ergebnis lässt sich auf einen Messfehler zurückführen.“ → Der Gutachterin zufolge …", "answer": "Der Gutachterin zufolge lässt sich das Ergebnis auf einen Messfehler zurückführen." },
+        { "prompt": "Die Verfasserin schreibt: „Der Effekt wurde überschätzt.“ → Der Effekt sei …, so die Verfasserin.", "answer": "Der Effekt sei überschätzt worden, so die Verfasserin." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Kaffee macht klug?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hast du den Artikel über die Kaffee-Studie gelesen? Angeblich verbessert Kaffee das Gedächtnis." },
+        { "who": "Lena", "de": "Nur die Überschrift. Warum?" },
+        { "who": "Maya", "de": "Schau in die Fußnote: Die Stichprobe waren 24 Studierende, und bezahlt hat die Studie eine Kaffeefirma." },
+        { "who": "Lena", "de": "Oh. Dann ist das Ergebnis wohl mit Vorsicht zu genießen." },
+        { "who": "Maya", "de": "Mindestens. Die Autorin schreibt selbst, die Datenlage sei dünn. Die Zeitung macht daraus groß: „Kaffee macht klug“." },
+        { "who": "Lena", "de": "Das ist eine Verallgemeinerung, die in der Studie nirgends steht." }
+      ],
+      "items": [
+        { "de": "Die Zeitung stellt das Ergebnis sicherer dar, als die Autorin es tut.", "answer": true },
+        { "de": "Die Stichprobe der Studie umfasst mehr als hundert Personen.", "answer": false },
+        { "de": "Lena hat den ganzen Artikel gelesen, bevor Maya ihn erwähnt hat.", "answer": false },
+        { "de": "Die Studie wurde von einer Firma bezahlt, die Kaffee verkauft.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das Ergebnis ist mit Vorsicht zu genießen.", "Die Datenlage ist dünn.", "eine These untermauern", "ein Ergebnis relativieren", "etwas überbewerten"],
+      "right": ["es weniger stark darstellen", "Es gibt nur wenige sichere Zahlen.", "einer Sache zu viel Gewicht geben", "Ob es stimmt, ist nicht sicher.", "sie mit Belegen stützen"],
+      "answers": [3, 1, 4, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Stichprobe", "cue": "Nur diese wenigen Menschen werden befragt, nicht alle." },
+        { "de": "Hypothese", "cue": "Eine Vermutung, die eine Studie erst prüfen soll." },
+        { "de": "Umfrage", "cue": "Man schickt vielen Leuten einen Bogen und sammelt ihre Antworten." },
+        { "de": "Befund", "cue": "Das hat eine Untersuchung festgestellt." },
+        { "de": "Fußnote", "cue": "Sie steht unten auf der Seite und nennt eine Quelle." },
+        { "de": "Gutachter", "cue": "Er liest eine Arbeit von außen und schreibt auf, ob sie gut ist." },
+        { "de": "Beleg", "cue": "Damit zeigt man, dass eine Behauptung stimmt, zum Beispiel mit einem Zitat." },
+        { "de": "Hörsaal", "cue": "Hier spricht ein Professor vor vielen Studierenden." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die mündliche Prüfung wurde am 15. November sehr gut bestanden. (Nachricht einer Studentin an eine Freundin) → Am 15. November habe ich …", "answer": "Am 15. November habe ich die mündliche Prüfung sehr gut bestanden." },
+        { "prompt": "Die Fakultät verleiht Herrn Hund den Doktorgrad, weil seine Dissertation sehr gut ist. (Stil einer Urkunde, mit Nomen) → Aufgrund seiner …", "answer": "Aufgrund seiner sehr guten Dissertation verleiht die Fakultät Herrn Hund den Doktorgrad." },
+        { "prompt": "Kannst du mir bis Freitag sagen, ob du zur Feier kommst? (Brief der Universität an einen Gast, Sie) → Bitte teilen Sie mir bis Freitag mit, …", "answer": "Bitte teilen Sie mir bis Freitag mit, ob Sie zur Feier kommen." },
+        { "prompt": "Neue Langzeitstudie widerlegt alte Annahme (Schlagzeile, als ganzer Satz) → Eine neue Langzeitstudie hat …", "answer": "Eine neue Langzeitstudie hat eine alte Annahme widerlegt." },
+        { "prompt": "Wir bitten Sie, das Formular bis zum 1. Dezember abzugeben. (Nachricht an eine Kollegin, du) → Gib das Formular bitte …", "answer": "Gib das Formular bitte bis zum 1. Dezember ab." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Studie", "options": ["zufolge", "laut"], "after": "ist der Effekt klein.", "answer": "zufolge" },
+        { "before": "Aus den Zahlen lässt sich", "options": ["ableiten", "zurückführen"], "after": ", dass der Effekt klein ist.", "answer": "ableiten" },
+        { "before": "Der Unterschied lässt sich auf einen Messfehler", "options": ["zurückführen", "ableiten"], "after": ".", "answer": "zurückführen" },
+        { "before": "Die Stichprobe ist zu klein: Die Umfrage liefert höchstens einen ersten", "options": ["Hinweis", "Nachweis"], "after": ".", "answer": "Hinweis" },
+        { "before": "Die Autorin hat Junge und Alte aus allen Bundesländern befragt. Die Stichprobe ist", "options": ["repräsentativ", "stichhaltig"], "after": ".", "answer": "repräsentativ" },
+        { "before": "Die Forscher", "options": ["vermuten", "vermutlich"], "after": "einen Zusammenhang, können ihn aber nicht belegen.", "answer": "vermuten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Aussage. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Studie zufolge wächst die Zahl der Anträge.", "answer": "Der Studie zufolge wächst die Zahl der Anträge." },
+        { "prompt": "Als Beleg haut die Autorin eine Umfrage raus.", "answer": "Als Beleg führt die Autorin eine Umfrage an." },
+        { "prompt": "Die Ergebnisse sind repräsentativ, weil nur zwölf Personen befragt wurden.", "answer": "Die Ergebnisse sind nicht repräsentativ, weil nur zwölf Personen befragt wurden." },
+        { "prompt": "Das Vermutung der Autorin ist nicht belegt.", "answer": "Die Vermutung der Autorin ist nicht belegt." },
+        { "prompt": "Das Ergebnis lässt sich durch einen Messfehler zurückführen.", "answer": "Das Ergebnis lässt sich auf einen Messfehler zurückführen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eine Studie hat nur zwanzig Befragte. Sag, warum man das Ergebnis nicht überbewerten sollte. Fang an: Die Stichprobe …", "answer": "Die Stichprobe ist nicht repräsentativ, deshalb ist das Ergebnis mit Vorsicht zu genießen." },
+        { "cue": "Eine Kollegin fragt, worum es in einem Artikel geht. Antworte mit „befasst sich“. Es geht um Lärm in Schulen.", "answer": "Der Beitrag befasst sich mit der Frage, ob Lärm die Konzentration von Schülern senkt." },
+        { "cue": "Dein Professor sagt: „Die Methodik ist schwach.“ Gib es mit Abstand weiter. Fang an: Dem Professor zufolge …", "answer": "Dem Professor zufolge ist die Methodik schwach." },
+        { "cue": "Man hat die Daten ausgewertet, und das dauerte drei Wochen. Sag es mit einem Nomen. Fang an: Die Auswertung …", "answer": "Die Auswertung der Daten dauerte drei Wochen." },
+        { "cue": "Du hast eine Vermutung, aber keinen Beleg. Sag das einer Freundin an der Uni vorsichtig.", "answer": "Ich vermute, dass die Miete der Grund ist, aber dafür habe ich keinen Beleg." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Zeitungen über Studien mit kleiner Stichprobe berichten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass Zeitungen über solche Studien berichten dürfen, wenn sie die Schwächen nennen. Als Beleg führe ich an, dass viele wichtige Befunde zuerst an kleinen Gruppen entdeckt wurden. Dagegen spricht allerdings, dass Überschriften die Vorsicht der Forscher meist weglassen und so eine Verallgemeinerung nahelegen. Ich komme daher zu dem Schluss, dass eine Meldung nur dann fair ist, wenn die Einschränkung schon im ersten Absatz steht." }
+  ]
+}

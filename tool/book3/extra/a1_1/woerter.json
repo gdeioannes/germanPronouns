@@ -1,0 +1,98 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Farbe für die Wand", "instruction": "A customer and a shop assistant in the Baumarkt. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Ich streiche die Wand. Wo finde ich Farbe?", "Gang drei, links. Welche Farbe möchten Sie?", "Gelb, bitte. Und ich brauche auch einen Pinsel.", "Die Pinsel? Auch in Gang drei.", "Danke! Was kostet die Farbe?", "Die Farbe kostet zwölf Euro, der Pinsel drei Euro.", "Gut, dann zahle ich fünfzehn Euro. Tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "Er und sie", "instruction": "Write the woman's word with die. Some words get dots.",
+      "head": ["der", "die", "der", "die"],
+      "rows": [
+        ["der Lehrer", "die Lehrerin", "der Arzt", { "a": "die Ärztin" }],
+        ["der Verkäufer", { "a": "die Verkäuferin" }, "der Koch", { "a": "die Köchin" }],
+        ["der Freund", { "a": "die Freundin" }, "der Kanadier", "die Kanadierin"],
+        ["der Spanier", { "a": "die Spanierin" }, "der Student", { "a": "die Studentin" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Hammer", "brauche", "Ich", "einen", "."], "answer": "Ich brauche einen Hammer." },
+        { "tiles": ["ich", "Wo", "Schrauben", "finde", "?"], "answer": "Wo finde ich Schrauben?" },
+        { "tiles": ["stabil", "Die", "sehr", "ist", "Leiter", "."], "answer": "Die Leiter ist sehr stabil." },
+        { "tiles": ["die", "Ist", "kaputt", "Lampe", "?"], "answer": "Ist die Lampe kaputt?" },
+        { "tiles": ["Wand", "Wir", "die", "streichen", "."], "answer": "Wir streichen die Wand." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom im Baumarkt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Farbe", "Pinsel", "Leiter", "Gang", "kaputt", "selbst"],
+      "text": "Tom streicht die Wand. Er kauft {1} und einen {2}. Die Decke ist hoch: Tom braucht eine {3}. Im Baumarkt findet er alles in {4} zwölf. Die Lampe ist {5}, aber Tom repariert sie {6}.",
+      "answers": ["Farbe", "Pinsel", "Leiter", "Gang", "kaputt", "selbst"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Hammer", "die Säge", "der Schraubenzieher", "das Regal"], "answer": "das Regal" },
+        { "words": ["die Lehrerin", "die Köchin", "die Ärztin", "die Leiter"], "answer": "die Leiter" },
+        { "words": ["der Apfelkuchen", "der Käsekuchen", "das Bananenbrot", "der Nagel"], "answer": "der Nagel" },
+        { "words": ["kaputt", "stabil", "breit", "bauen"], "answer": "bauen" },
+        { "words": ["die Haustür", "das Kinderzimmer", "das Bücherregal", "das Bananenbrot"], "answer": "das Bananenbrot" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wo bist du?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Maya! Wo bist du?" },
+        { "who": "Maya", "de": "Im Baumarkt. Ich brauche Farbe für das Bücherregal." },
+        { "who": "Lena", "de": "Die Farbe ist in Gang drei, rechts." },
+        { "who": "Maya", "de": "Danke! Und ich brauche einen Pinsel." },
+        { "who": "Lena", "de": "Die Pinsel sind neben der Kasse." },
+        { "who": "Maya", "de": "Super! Ich bezahle und komme um fünf." }
+      ],
+      "items": [
+        { "de": "Maya ist im Baumarkt.", "answer": true },
+        { "de": "Die Farbe ist in Gang zwölf.", "answer": false },
+        { "de": "Die Pinsel sind neben der Kasse.", "answer": true },
+        { "de": "Maya kommt um sechs.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Im Baumarkt", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Hammer", "image": "hammer" }, { "de": "Säge", "image": "saege" }, { "de": "Nagel", "image": "nagel" },
+        { "de": "Leiter", "image": "leiter" }, { "de": "Pinsel", "image": "pinsel" }, { "de": "Schraube", "image": "schraube" },
+        { "de": "Farbe", "image": "farbe" }, { "de": "Regal", "image": "regal" }, { "de": "Kiste", "image": "kiste" },
+        { "de": "Werkzeug", "image": "werkzeug" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Baumarkt Schmidt", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Baumarkt Schmidt: Schrauben und Nägel? Gang zwölf. Farbe und Pinsel? Gang drei. Die Kasse ist vorne. Ein Hammer kostet acht Euro.",
+      "fields": [
+        { "label": "Schrauben und Nägel", "answer": "Gang zwölf" },
+        { "label": "Farbe und Pinsel", "answer": "Gang drei" },
+        { "label": "Die Kasse ist", "answer": "vorne" },
+        { "label": "Ein Hammer kostet", "answer": "8 € (acht Euro)" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Frau Huber is a teacher.", "answer": "Frau Huber ist Lehrerin." },
+        { "prompt": "Where do I find the saw?", "answer": "Wo finde ich die Säge?" },
+        { "prompt": "I need a ladder.", "answer": "Ich brauche eine Leiter." },
+        { "prompt": "What is that called in German?", "answer": "Wie heißt das auf Deutsch?" },
+        { "prompt": "The front door is broken.", "answer": "Die Haustür ist kaputt." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: a woman's job word, or the article of a long word. Write the line correctly.",
+      "items": [
+        { "prompt": "Meine Schwester ist Lehrer.", "answer": "Meine Schwester ist Lehrerin." },
+        { "prompt": "Der Kinderzimmer ist klein.", "answer": "Das Kinderzimmer ist klein." },
+        { "prompt": "Zwei Lehrerinen sind hier.", "answer": "Zwei Lehrerinnen sind hier." },
+        { "prompt": "Die Käsekuchen ist groß.", "answer": "Der Käsekuchen ist groß." },
+        { "prompt": "Meine Freundin ist Arztin.", "answer": "Meine Freundin ist Ärztin." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that your friend (a woman) is a teacher.", "answer": "Meine Freundin ist Lehrerin." },
+        { "cue": "Ask where you find nails.", "answer": "Wo finde ich Nägel?" },
+        { "cue": "Say that you need a screwdriver.", "answer": "Ich brauche einen Schraubenzieher." },
+        { "cue": "Ask what Bücherregal means.", "answer": "Was bedeutet Bücherregal?" },
+        { "cue": "Say that you repair the lamp yourself.", "answer": "Ich repariere die Lampe selbst." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Ich baue ein Regal. Was brauche ich?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Du brauchst" },
+        { "before": "Im Baumarkt" },
+        { "before": "Die Kasse ist" }
+      ],
+      "model": "Du brauchst einen Hammer, Nägel und eine Säge. Im Baumarkt findest du alles. Die Kasse ist vorne." }
+  ]
+}

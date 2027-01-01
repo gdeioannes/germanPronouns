@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Anruf bei der Zollbehörde", "instruction": "Eine Kundin ruft wegen einer Sendung an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Zollbehörde, guten Tag. Was kann ich für Sie tun?",
+        "Guten Tag. Meine Sendung aus Valparaíso sollte längst da sein, aber sie ist abhandengekommen.",
+        "Das ist bedauerlich. Wurde die Ware deklariert, und haben Sie den Frachtbrief noch?",
+        "Sie wurde deklariert, aber der Frachtbrief ist unauffindbar.",
+        "Ohne Frachtbrief lässt sich die Sendung nicht verzollen. Die Reederei muss uns eine Bestätigung schicken.",
+        "Dann rufe ich dort noch heute an. Vielen Dank für Ihre Auskunft.",
+        "Gern geschehen. Einen schönen Tag noch."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Was steht im Fokus?", "instruction": "Schreib die fehlende Form. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Fokus", "Form", "Beispiel: verladen"],
+      "rows": [
+        ["die Handlung", "werden + Partizip II", "wird verladen"],
+        ["das Ergebnis", { "a": "sein + Partizip II" }, { "a": "ist verladen" }],
+        ["eine Pflicht", { "a": "ist zu + Infinitiv" }, { "a": "ist zu verladen" }],
+        ["eine Möglichkeit", { "a": "lässt sich + Infinitiv" }, { "a": "lässt sich verladen" }],
+        ["die Handlung, abgeschlossen", "sein … worden", { "a": "ist verladen worden" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Baue den Satz so um, dass er dasselbe sagt. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Er verließ den Hafen, ohne dass er sich verabschiedete. → Er verließ den Hafen, ohne …", "answer": "Er verließ den Hafen, ohne sich zu verabschieden." },
+        { "prompt": "Der Fahrer blieb im Lkw, statt dass er nach Hause ging. → Der Fahrer blieb im Lkw, anstatt …", "answer": "Der Fahrer blieb im Lkw, anstatt nach Hause zu gehen." },
+        { "prompt": "Herr Petersen sucht die Akte, damit er den Hergang klärt. → Herr Petersen sucht die Akte, um …", "answer": "Herr Petersen sucht die Akte, um den Hergang zu klären." },
+        { "prompt": "Wenn Sie Fragen zur Lieferkette haben, wenden Sie sich an die Reederei. → Sollten Sie …", "answer": "Sollten Sie Fragen zur Lieferkette haben, wenden Sie sich an die Reederei." },
+        { "prompt": "Weil der Nebel dicht war, blieb die Fähre im Hafen. → Der Nebel war dicht; deshalb …", "answer": "Der Nebel war dicht; deshalb blieb die Fähre im Hafen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Container verschwindet", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["lässt", "worden", "kaum", "ohne", "je", "desto", "zumal", "um"],
+      "text": "Der Hergang {1} sich nur schwer rekonstruieren. Am 3. Mai ist der Container verladen {2}; {3} war er im System, da war er auch schon verschwunden. Die Reederei hat die Akte geschlossen, {4} auch nur einmal nach dem Verbleib zu suchen. Die Erfahrung lehrt: {5} länger der Fall ungeklärt bleibt, {6} größer wird der Ärger des Kunden, {7} die Lieferkette ohnehin gestört ist. Die Kundin ruft täglich an, {8} den Verbleib ihrer Sendung zu erfahren.",
+      "answers": ["lässt", "worden", "kaum", "ohne", "je", "desto", "zumal", "um"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einer anderen Form des Passivs. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man kann den Schaden nicht mehr beheben. → Der Schaden lässt sich …", "answer": "Der Schaden lässt sich nicht mehr beheben." },
+        { "prompt": "Man muss die Ware beim Zoll deklarieren. → Die Ware ist …", "answer": "Die Ware ist beim Zoll zu deklarieren." },
+        { "prompt": "Jemand hat den Frachtbrief gestern im Büro gefunden. → Der Frachtbrief ist …", "answer": "Der Frachtbrief ist gestern im Büro gefunden worden." },
+        { "prompt": "Die Hafenarbeiter streikten gestern. → Gestern wurde …", "answer": "Gestern wurde gestreikt." },
+        { "prompt": "Man überreichte Max die Unterlagen. → Max bekam …", "answer": "Max bekam die Unterlagen überreicht." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Akte zum Schrank", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Max", "de": "Die Reederei hat geschrieben: Die Akte zum Schrank wird neu geöffnet." },
+        { "who": "Lena", "de": "Wurde schon festgestellt, wer den Fehler gemacht hat?" },
+        { "who": "Max", "de": "Nein. Im Brief steht nur, es seien Versäumnisse begangen worden. Namen werden nicht genannt." },
+        { "who": "Lena", "de": "Typisch. Und der Zoll?" },
+        { "who": "Max", "de": "Der Frachtbrief ist unauffindbar. Ohne ihn lässt sich der Schrank nicht verzollen, zumal der Käufer in Chile schon bezahlt hat." },
+        { "who": "Lena", "de": "Dann drängt die Zeit. Schreib der Reederei, dass du bis Freitag eine Antwort erwartest." }
+      ],
+      "items": [
+        { "de": "Im Brief der Reederei steht, wer das Versäumnis begangen hat.", "answer": false },
+        { "de": "Der Käufer in Chile hat noch nichts bezahlt.", "answer": false },
+        { "de": "Lena findet es typisch, dass im Brief keine Namen genannt werden.", "answer": true },
+        { "de": "Die Reederei hat die Akte für immer geschlossen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Satz und seiner einfachen Erklärung.",
+      "left": ["Die Akte ist geschlossen.", "Es wurden Fehler gemacht.", "Je länger man sucht, desto teurer wird es.", "Die Sendung ist abhandengekommen.", "Das lässt sich nicht mehr feststellen."],
+      "right": ["Jede weitere Suche kostet nur mehr Geld.", "Man kann nicht mehr klären, wie es dazu kam.", "Jemand hat etwas falsch gemacht, aber man sagt nicht, wer.", "Die Sache wird nicht weiter verfolgt.", "Die Ware ist weg, und niemand weiß, wo sie ist."],
+      "answers": [3, 2, 0, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Frachtbrief", "cue": "Dieses Papier liegt bei einer Ladung und nennt Absender, Empfänger und Ware." },
+        { "de": "Reederei", "cue": "Das Unternehmen, dem die Schiffe gehören und das sie auf die Reise schickt." },
+        { "de": "Havarie", "cue": "Ein schwerer Schaden am Schiff auf See oder im Hafen." },
+        { "de": "Hergang", "cue": "Alles, was bei einem Unfall nacheinander geschah, in seiner Reihenfolge." },
+        { "de": "Verbleib", "cue": "Wo etwas ist, das man sucht: Diese Auskunft fehlt bei einer verlorenen Sendung." },
+        { "de": "verzollen", "cue": "Man zahlt dafür Abgaben, wenn man Ware über die Grenze bringt." },
+        { "de": "Leuchtturm", "cue": "Er steht an der Küste und zeigt Schiffen nachts den Weg." },
+        { "de": "Anker", "cue": "Er hält ein Schiff an seinem Platz, wenn er ins Wasser fällt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Fracht ist bei Lieferung zu bezahlen. (Nachricht an einen Freund, locker, du) → Bezahl die Fracht bitte bei …", "answer": "Bezahl die Fracht bitte bei der Lieferung." },
+        { "prompt": "Container verschwunden: Reederei schweigt zu den Ursachen (Schlagzeile, als ganzer Satz) → Ein Container ist …", "answer": "Ein Container ist verschwunden, und die Reederei schweigt zu den Ursachen." },
+        { "prompt": "Es wurde festgestellt, dass der Container nicht an Bord war. (Nachricht an einen Freund, mit „ich“) → Ich habe gemerkt, …", "answer": "Ich habe gemerkt, dass der Container nicht an Bord war." },
+        { "prompt": "Bitte senden Sie den Frachtbrief umgehend an die Reederei. (Nachricht an einen Kollegen, du) → Schick den Frachtbrief bitte sofort …", "answer": "Schick den Frachtbrief bitte sofort an die Reederei." },
+        { "prompt": "Die Kiste muss bis Freitag geliefert werden! (Brief an die Reederei, Sie, höflich, mit „zu“) → Die Kiste ist bis Freitag …", "answer": "Die Kiste ist bis Freitag zu liefern." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Container", "options": ["wird", "ist"], "after": "gerade entladen; in einer Stunde ist er leer.", "answer": "wird" },
+        { "before": "Das Tor", "options": ["wird", "ist"], "after": "seit gestern geschlossen, niemand kommt mehr hinein.", "answer": "ist" },
+        { "before": "Der Schrank ist in Hamburg verladen", "options": ["worden", "geworden"], "after": ".", "answer": "worden" },
+        { "before": "Der Schaden", "options": ["ist", "lässt sich"], "after": "nicht mehr beheben.", "answer": "lässt sich" },
+        { "before": "Der Kran arbeitete die ganze Nacht, ", "options": ["ohne dass", "ohne"], "after": "jemand eine Pause machte.", "answer": "ohne dass" },
+        { "before": "Kaum hatte der Kran den Container gehoben,", "options": ["da", "wenn"], "after": "riss das Seil.", "answer": "da" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Wortstellung. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Kisten sind gestern verladen geworden.", "answer": "Die Kisten sind gestern verladen worden." },
+        { "prompt": "Er blieb im Büro, anstatt dass nach Hause zu gehen.", "answer": "Er blieb im Büro, anstatt nach Hause zu gehen." },
+        { "prompt": "Kaum der Schrank stand auf dem Kai, da klopfte Frau Huber an die Scheibe.", "answer": "Kaum stand der Schrank auf dem Kai, da klopfte Frau Huber an die Scheibe." },
+        { "prompt": "Je länger die Suche dauert, desto wird es teurer.", "answer": "Je länger die Suche dauert, desto teurer wird es." },
+        { "prompt": "Sehr geehrte Damen und Herren, die Sendung hat leider abhandengekommen.", "answer": "Sehr geehrte Damen und Herren, die Sendung ist leider abhandengekommen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Dein Paket ist verschwunden. Melde das der Reederei, ohne jemanden zu beschuldigen. Fang an: Die Sendung …", "answer": "Die Sendung ist leider abhandengekommen; der Frachtbrief ist unauffindbar." },
+        { "cue": "Anträge müssen bis Freitag abgegeben werden. Sag es als Pflicht mit „zu“. Fang an: Der Antrag …", "answer": "Der Antrag ist bis Freitag einzureichen." },
+        { "cue": "Du bist im Hafen angekommen, und sofort begann es zu regnen. Sag es mit „kaum … da“. Fang an: Kaum …", "answer": "Kaum war ich im Hafen angekommen, da fing es an zu regnen." },
+        { "cue": "Je länger die Suche dauert, umso teurer wird sie. Sag es mit „je … desto“. Fang an: Je …", "answer": "Je länger die Suche dauert, desto teurer wird sie." },
+        { "cue": "Du bist gegangen, und niemand hat es gemerkt. Sag es mit „ohne dass“. Fang an: Ich bin gegangen, …", "answer": "Ich bin gegangen, ohne dass es jemand bemerkt hätte." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll eine Reederei für verlorene Fracht immer haften, auch wenn sich der Fehler nicht mehr feststellen lässt? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Reederei für verlorenes Frachtgut haften sollte, auch wenn sich der Hergang nicht mehr feststellen lässt. Als Beleg führe ich an, dass der Kunde die Ware nicht kontrollieren kann, sobald sie an Bord ist, und dass die Reederei den Verbleib der Sendung am besten kennt. Dagegen spricht allerdings, dass eine Haftung ohne Grenze die Preise erhöhen würde, zumal auch ohne Nachlässigkeit Havarien vorkommen. Ich komme daher zu dem Schluss, dass die Reederei zahlen soll, ihre Haftung aber bei Havarien begrenzt werden kann, die sie nicht verursacht hat." }
+  ]
+}

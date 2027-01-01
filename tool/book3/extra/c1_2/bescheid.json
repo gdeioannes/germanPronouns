@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Der Bescheid wird abgeholt", "instruction": "Frau Aydin holt einen Bescheid im Bürgerbüro ab. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, Frau Aydin. Ihr Bescheid ist fertig, bitte sehr.",
+        "Danke. Aber ich verstehe ihn nicht: Mein Antrag wurde abgelehnt?",
+        "Ja, wegen fehlender Unterlagen. Der Mietvertrag ist nicht beigefügt.",
+        "Den habe ich doch fristgerecht abgegeben! Er muss in der Akte liegen.",
+        "Dann sehe ich nach. Tatsächlich, er lag in der falschen Akte. Bitte entschuldigen Sie.",
+        "Dann wird meinem Antrag also stattgegeben?",
+        "Ja. Ich schreibe Ihnen einen neuen Bescheid, er wird Ihnen noch heute zugestellt. Auf Wiedersehen, Frau Aydin."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Falten und entfalten", "instruction": "Schreib die fehlende Form: mal die lange, mal die kurze. Die erste Zeile zeigt dir das Muster.",
+      "head": ["lang", "kurz", "lang", "kurz"],
+      "rows": [
+        ["der Antrag, der abgelehnt wurde", "der abgelehnte Antrag", "die Unterlagen, die fehlen", "die fehlenden Unterlagen"],
+        ["der Bescheid, der zugestellt wurde", { "a": "der zugestellte Bescheid" }, { "a": "die Preise, die steigen" }, "die steigenden Preise"],
+        ["die Gebühr, die entrichtet wurde", { "a": "die entrichtete Gebühr" }, { "a": "die Beamten, die im Amt arbeiten" }, "die im Amt arbeitenden Beamten"],
+        ["die Regel, die besteht", { "a": "die bestehende Regel" }, "das Formular, das ausgefüllt wurde", { "a": "das ausgefüllte Formular" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz eine Wortgruppe, mal aus der Wortgruppe ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil die Unterlagen fehlten, wurde der Antrag abgelehnt. → Wegen fehlender …", "answer": "Wegen fehlender Unterlagen wurde der Antrag abgelehnt." },
+        { "prompt": "Obwohl die Gebühr nicht entrichtet worden war, nahm das Amt den Antrag an. → Trotz der nicht …", "answer": "Trotz der nicht entrichteten Gebühr nahm das Amt den Antrag an." },
+        { "prompt": "Nach der Prüfung der Unterlagen erhielt Frau Aydin den Bescheid. → Nachdem die Unterlagen …", "answer": "Nachdem die Unterlagen geprüft worden waren, erhielt Frau Aydin den Bescheid." },
+        { "prompt": "Das Amt prüft die Unterlagen, die eingereicht wurden. → Das Amt prüft die …", "answer": "Das Amt prüft die eingereichten Unterlagen." },
+        { "prompt": "Um die Anwohner zu schützen, gilt die Regel. → Zum Schutz …", "answer": "Zum Schutz der Anwohner gilt die Regel." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jahresbericht des Bürgerbüros", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Wegen", "eingegangenen", "ist", "lässt", "erlässt", "zuwiderhandelt", "Zum", "Folgendes"],
+      "text": "Jahresbericht des Bürgerbüros. {1} fehlender Unterlagen konnten vierzig Anträge nicht bearbeitet werden. Die übrigen, fristgemäß {2} Anträge wurden geprüft, und jeder Antragsteller erhielt einen Bescheid. Die Gebühr {3} innerhalb von zwei Wochen zu entrichten. Ein Widerspruch {4} sich nur schriftlich begründen. Die Stadt {5} im Frühjahr eine neue Satzung, die strenger ist. Wer ihr {6}, muss mit einem Verwarngeld rechnen. {7} Schutz der Anwohner gilt im Hof ein Parkverbot. Im Übrigen ist {8} zu beachten: Die Fristen laufen ab Zustellung.",
+      "answers": ["Wegen", "eingegangenen", "ist", "lässt", "erlässt", "zuwiderhandelt", "Zum", "Folgendes"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der anderen Grammatik. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man muss die Gebühr bis Freitag entrichten. → Die Gebühr ist …", "answer": "Die Gebühr ist bis Freitag zu entrichten." },
+        { "prompt": "Man kann das Formular nicht online ausfüllen. → Das Formular lässt …", "answer": "Das Formular lässt sich nicht online ausfüllen." },
+        { "prompt": "Das Amt prüft den Antrag. → Der Antrag wird …", "answer": "Der Antrag wird vom Amt geprüft." },
+        { "prompt": "Die Anwohner, die seit Wochen warten, ärgern sich. → Die seit …", "answer": "Die seit Wochen wartenden Anwohner ärgern sich." },
+        { "prompt": "Die Beachtung der Frist ist Pflicht. → Man muss die Frist …", "answer": "Man muss die Frist beachten." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was steht im Bescheid?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Vroni",
+      "lines": [
+        { "who": "Vroni", "de": "Mein Nachbar hat einen Bescheid vom Amt bekommen und versteht kein Wort. Da steht: „Die Gebühr wird mit Zustellung des Bescheids fällig.“" },
+        { "who": "Timo", "de": "Das heißt: Sobald der Brief bei ihm ankommt, muss er zahlen." },
+        { "who": "Vroni", "de": "Und hier: „Der Widerspruch ist schriftlich zu begründen.“ Darf er dort einfach anrufen?" },
+        { "who": "Timo", "de": "Nein. Wenn er nicht einverstanden ist, muss er es aufschreiben. Ein Anruf reicht nicht." },
+        { "who": "Vroni", "de": "Bis wann? Im Bescheid steht keine Zahl, nur „fristgerecht“." },
+        { "who": "Timo", "de": "Die Frist beginnt mit der Zustellung. Ich rufe ihn morgen an und erkläre es ihm." }
+      ],
+      "items": [
+        { "de": "Der Nachbar muss die Gebühr erst zahlen, wenn er den Bescheid erhalten hat.", "answer": true },
+        { "de": "Der Nachbar darf seinen Widerspruch am Telefon begründen.", "answer": false },
+        { "de": "Vroni findet im Bescheid keine genaue Angabe, wie viele Tage die Frist hat.", "answer": true },
+        { "de": "Timo will den Nachbarn noch heute anrufen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der amtlichen Wendung und ihrer einfachen Erklärung.",
+      "left": ["eine Gebühr entrichten", "einem Verbot zuwiderhandeln", "einem Antrag stattgeben", "einen Verstoß ahnden", "jemandem obliegen"],
+      "right": ["bestrafen", "einen Antrag genehmigen", "bezahlen", "Aufgabe von jemandem sein", "gegen ein Verbot handeln"],
+      "answers": [2, 4, 1, 0, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Antrag", "cue": "Man schreibt ihn, wenn man vom Amt etwas haben möchte." },
+        { "de": "Frist", "cue": "Bis zu diesem Tag muss etwas erledigt sein." },
+        { "de": "Gebühr", "cue": "Für eine Leistung des Amts muss man sie zahlen." },
+        { "de": "Bescheid", "cue": "Die schriftliche Antwort des Amts auf einen Wunsch." },
+        { "de": "Stempel", "cue": "Mit ihm macht der Beamte ein rotes Zeichen aufs Papier." },
+        { "de": "Behörde", "cue": "Staatliche Stelle, die für einen Bereich zuständig ist." },
+        { "de": "Akte", "cue": "Darin sammelt man die Papiere zu einem Fall." },
+        { "de": "Formular", "cue": "Ein Blatt mit Feldern, die man ausfüllt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Streit und Zank sind zu vermeiden. (Nachricht eines Nachbarn an einen Nachbarn, locker, du) → Bitte vermeide …", "answer": "Bitte vermeide Streit und Zank." },
+        { "prompt": "Waschen in der Wohnung ist strengstens untersagt. (Nachricht an eine neue Mitbewohnerin, locker, du) → Du darfst in der Wohnung …", "answer": "Du darfst in der Wohnung nicht waschen." },
+        { "prompt": "Halten und Mitbringen von Hunden und Katzen ist verboten. (Verwaltung zu einem neuen Mieter, Sie) → Sie dürfen Hunde und Katzen weder …", "answer": "Sie dürfen Hunde und Katzen weder halten noch mitbringen." },
+        { "prompt": "Aufnahme von Untermietern ist nicht statthaft. (Hausverwaltung an einen Mieter, Sie, mit dürfen) → Sie dürfen …", "answer": "Sie dürfen keine Untermieter aufnehmen." },
+        { "prompt": "Bitte wirf nichts aus dem Fenster! (Hausordnung, amtlich, Passiv mit dürfen) → Es darf …", "answer": "Es darf nichts aus dem Fenster geworfen werden." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort oder die Form ein, die zum Satz passt.",
+      "items": [
+        { "before": "Die", "options": ["wartenden", "gewarteten"], "after": "Reisenden ärgern sich seit Stunden.", "answer": "wartenden" },
+        { "before": "Der", "options": ["abgelehnte", "ablehnende"], "after": "Antrag liegt noch auf dem Tisch.", "answer": "abgelehnte" },
+        { "before": "", "options": ["Wegen", "Trotz"], "after": "der fehlenden Unterlagen wurde der Antrag nicht bearbeitet.", "answer": "Wegen" },
+        { "before": "Die Gebühr", "options": ["ist", "lässt sich"], "after": "bis Freitag zu entrichten.", "answer": "ist" },
+        { "before": "Das Problem", "options": ["ist", "lässt sich"], "after": "leicht lösen.", "answer": "lässt sich" },
+        { "before": "Die Prüfung der Unterlagen", "options": ["obliegt", "entspricht"], "after": "dem Bürgerbüro.", "answer": "obliegt" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Gebühr ist bis Freitag entrichten.", "answer": "Die Gebühr ist bis Freitag zu entrichten." },
+        { "prompt": "Trotz fehlende Unterlagen wurde der Antrag angenommen.", "answer": "Trotz fehlender Unterlagen wurde der Antrag angenommen." },
+        { "prompt": "Die von der Stadt erlassen Satzung gilt ab Januar.", "answer": "Die von der Stadt erlassene Satzung gilt ab Januar." },
+        { "prompt": "Der vom Amt bereits prüfende Antrag liegt im Büro.", "answer": "Der vom Amt bereits geprüfte Antrag liegt im Büro." },
+        { "prompt": "Das Formular lässt sich nur online auszufüllen.", "answer": "Das Formular lässt sich nur online ausfüllen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Auf einem Aushang steht, dass man Hunde anmelden muss. Sag es amtlich mit „zu“. Fang an: Hunde sind …", "answer": "Hunde sind bei der Stadt anzumelden." },
+        { "cue": "Ein Nachbar hat einen Bescheid nicht verstanden: Die Gebühr wird fällig, sobald der Brief zugestellt ist. Sag es mit einem Nomen. Fang an: Die Gebühr wird mit …", "answer": "Die Gebühr wird mit der Zustellung des Bescheids fällig." },
+        { "cue": "Eine Kollegin fragt, ob man das Problem lösen kann. Du meinst: ja. Fang an: Das Problem lässt sich …", "answer": "Das Problem lässt sich lösen, wenn alle mitmachen." },
+        { "cue": "Du erklärst einem Freund freundlich, ohne Amtssprache: Der Antrag ist in dreifacher Ausfertigung einzureichen. Fang an: Du musst …", "answer": "Du musst den Antrag dreifach einreichen." },
+        { "cue": "Die Gäste ärgern sich, weil die Preise gestiegen sind. Schreib es im Berichtsstil. Fang an: Wegen der …", "answer": "Wegen der gestiegenen Preise ärgern sich die Gäste." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein Bescheid einfach oder amtlich geschrieben sein? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass wegen" },
+        { "before": "Dagegen ließe sich einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Bescheid so geschrieben sein sollte, dass ihn jeder beim ersten Lesen versteht. Als Beleg führe ich an, dass wegen unverständlicher Sätze viele Bürger gar nicht wissen, wann ihre Frist beginnt. Dagegen ließe sich einwenden, dass ein Bescheid genau sein muss und ein einfacher Satz Lücken lässt. Ich komme daher zu dem Schluss, dass ein Amt beides leisten sollte: einen genauen Text und daneben eine klare Erklärung." }
+  ]
+}

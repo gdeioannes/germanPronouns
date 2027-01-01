@@ -1,0 +1,113 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Der Schlüssel ist weg", "instruction": "Die Kommissarin und ihr Kollege Yilmaz sprechen über einen Einbruch. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Yilmaz. Der Schlüssel zum Lager ist weg.",
+        "Weg? Dann dürfte der Dieb gestern Abend hier gewesen sein.",
+        "Das kann nicht sein. Die Überwachungskamera zeigt bis Mitternacht niemanden.",
+        "Dann muss er schon früher hier gewesen sein, vielleicht am Nachmittag.",
+        "Oder jemand hatte einen zweiten Schlüssel. Das können wir nicht ausschließen.",
+        "Wir sollten keine voreiligen Schlüsse ziehen. Fragen wir zuerst den Zeugen.",
+        "Einverstanden. Das hätten wir gestern schon tun müssen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Von sicher bis unmöglich", "instruction": "Schreib das Modalverb oder die Bedeutung. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Sicherheit", "Modalverb", "Sicherheit", "Modalverb"],
+      "rows": [
+        ["fast sicher", "muss", "wahrscheinlich", { "a": "dürfte" }],
+        ["möglicherweise", { "a": "könnte" }, "unmöglich", { "a": "kann nicht" }],
+        ["eigentlich ja", { "a": "müsste" }, "mag sein, aber", { "a": "mag" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Sag dasselbe mit einem Modalverb, oder mach aus dem Modalverb wieder einen Satz mit „dass“. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Es ist wahrscheinlich, dass er den Schlüssel verloren hat. → Er dürfte …", "answer": "Er dürfte den Schlüssel verloren haben." },
+        { "prompt": "Es ist unmöglich, dass die Tochter den Schlüssel gehabt hat. → Die Tochter kann …", "answer": "Die Tochter kann den Schlüssel nicht gehabt haben." },
+        { "prompt": "Er dürfte das Fenster geöffnet haben. → Es spricht einiges dafür, …", "answer": "Es spricht einiges dafür, dass er das Fenster geöffnet hat." },
+        { "prompt": "Der Bericht wurde nicht rechtzeitig geschickt, obwohl es nötig war. → Der Bericht hätte …", "answer": "Der Bericht hätte rechtzeitig geschickt werden müssen." },
+        { "prompt": "Es ist möglich, dass die Nachbarin am Fenster stand. → Die Nachbarin könnte …", "answer": "Die Nachbarin könnte am Fenster gestanden haben." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Rätsel im Lagerhaus", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["dürfte", "dafür", "deutet", "voreiligen", "gewesen", "obwohl", "wegen", "ausschließen"],
+      "text": "Im Lagerhaus fehlt ein Schlüssel, und die Polizei steht vor einem Rätsel. Der Täter {1} durch das Fenster entkommen sein, denn vorn hat die Überwachungskamera niemanden gesehen. Bei dem Bruder spricht einiges {2}, dass er mehr weiß: Er hat kein Alibi und kannte das Lager. Auf ein anderes Motiv {3} bisher nichts hin. Trotzdem sollten die Ermittler keine {4} Schlüsse ziehen. Der Gärtner kann es nicht {5} sein, {6} er zuerst verdächtigt wurde. Die Zeugin machte nur vage Angaben, und {7} ihrer schlechten Sicht ist ihre Aussage schwach. Einen Zufall kann man deshalb nicht ganz {8}.",
+      "answers": ["dürfte", "dafür", "deutet", "voreiligen", "gewesen", "obwohl", "wegen", "ausschließen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Gedanken mit einem Modalverb, oder kritisiere ohne Vorwurf an eine Person. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich bin sicher, dass die Nachbarin das Fenster geöffnet hat. → Die Nachbarin muss …", "answer": "Die Nachbarin muss das Fenster geöffnet haben." },
+        { "prompt": "Es ist unmöglich, dass er das gewusst hat. → Das kann er unmöglich …", "answer": "Das kann er unmöglich gewusst haben." },
+        { "prompt": "Sie haben die Frist nicht geklärt. → An Ihrer Stelle …", "answer": "An Ihrer Stelle hätte ich die Frist geklärt." },
+        { "prompt": "Du hast die Kunden nicht informiert, obwohl es nötig war. → Man hätte …", "answer": "Man hätte die Kunden informieren müssen." },
+        { "prompt": "Der Fehler wurde nicht entdeckt, obwohl das möglich gewesen wäre. → Der Fehler hätte …", "answer": "Der Fehler hätte entdeckt werden können." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wer hat richtig getippt?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Frau Huber hat wieder richtig getippt. Das kann doch kein Zufall sein." },
+        { "who": "Lena", "de": "Sie hat nur auf die Gardine geachtet, während du Tee gemacht hast." },
+        { "who": "Max", "de": "Dann hätte ich einfach besser aufpassen müssen." },
+        { "who": "Lena", "de": "Das sagt keiner. Aber wer eine Weile in der Küche steht, sieht nichts." },
+        { "who": "Max", "de": "Ich gebe es zu. Vielleicht hat sie den Krimi auch schon einmal gesehen. Das könnte sein." },
+        { "who": "Lena", "de": "Möglich. Gefragt haben wir sie aber nicht, also sollten wir keine voreiligen Schlüsse ziehen." }
+      ],
+      "items": [
+        { "de": "Max hat eine Weile nicht auf den Krimi geachtet.", "answer": true },
+        { "de": "Lena wirft Max vor, dass er schlecht aufgepasst hat.", "answer": false },
+        { "de": "Die Freunde wissen sicher, dass Frau Huber den Krimi schon kannte.", "answer": false },
+        { "de": "Lena meint, dass Frau Huber etwas im Bild gesehen hat, das Max verpasst hat.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Wir sollten keine voreiligen Schlüsse ziehen.", "Darauf deutet nichts hin.", "Es spricht einiges dafür.", "Das spricht eindeutig dagegen.", "Es dürfte sich um einen Irrtum handeln."],
+      "right": ["Es gibt mehrere Gründe, das zu glauben.", "Wahrscheinlich hat sich jemand geirrt.", "Wir warten mit dem Urteil, bis wir mehr wissen.", "Das macht die Annahme sehr unwahrscheinlich.", "Dafür gibt es keinen Hinweis."],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Alibi", "cue": "Damit zeigt jemand, dass er, als es geschah, an einem anderen Ort war." },
+        { "de": "Motiv", "cue": "Dieses Wort aus dem Lateinischen nennt, was einen Täter zur Tat treibt, etwa Eifersucht oder Geldnot." },
+        { "de": "Verdacht", "cue": "Man glaubt, dass jemand es war, aber man weiß es noch nicht." },
+        { "de": "Beweis", "cue": "Ein Fingerabdruck am Glas kann das sein und zeigt, wer es war." },
+        { "de": "Geständnis", "cue": "Der Mann sagt vor der Polizei, dass er es getan hat." },
+        { "de": "Ermittler", "cue": "Diese Leute suchen nach Spuren und klären ein Verbrechen auf." },
+        { "de": "Indiz", "cue": "Ein Hinweis, der auf einen Täter deutet, aber allein noch nicht reicht." },
+        { "de": "Zeuge", "cue": "Er hat gesehen, was passiert ist, und erzählt es der Polizei." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Könnten Sie mir sagen, wer den Schlüssel hatte? (Frage der Kommissarin an einen Freund, du) → Kannst du mir …", "answer": "Kannst du mir sagen, wer den Schlüssel hatte?" },
+        { "prompt": "Das hätte man früher merken müssen. (Nachricht des Chefs an einen Mitarbeiter, persönlich, du) → An deiner Stelle …", "answer": "An deiner Stelle hätte ich das früher gemerkt." },
+        { "prompt": "Sie hätten die Unterlagen vollständig einreichen sollen. (Kritik im Bericht, ohne Person) → Die Unterlagen hätten …", "answer": "Die Unterlagen hätten vollständig eingereicht werden sollen." },
+        { "prompt": "Angeblich spricht der Mann gut Englisch. (Nachricht an eine Kollegin, mit soll) → Der Mann soll …", "answer": "Der Mann soll gut Englisch sprechen." },
+        { "prompt": "Bei dem Regen dürfte der Wagen nicht weit gekommen sein. (Meldung an die Polizei ohne „dürfte“, mit einem Adverb) → Bei dem Regen ist der Wagen vermutlich …", "answer": "Bei dem Regen ist der Wagen vermutlich nicht weit gekommen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ihr Mantel hängt noch an der Garderobe. Sie", "options": ["muss", "kann"], "after": "noch im Haus sein. (fast sicher)", "answer": "muss" },
+        { "before": "Die Tür war von innen abgeschlossen. Der Täter", "options": ["kann", "dürfte"], "after": "das Haus nicht durch die Tür verlassen haben. (unmöglich)", "answer": "kann" },
+        { "before": "Die Nachbarin hat den Fahrer wohl gesehen. Sie", "options": ["hätte", "dürfte"], "after": "ihn erkannt haben. (wahrscheinlich)", "answer": "dürfte" },
+        { "before": "Der Bericht kam zu spät. Man", "options": ["hätte", "wäre"], "after": "ihn früher schicken müssen.", "answer": "hätte" },
+        { "before": "Die Fenster sind dunkel. Die Nachbarn", "options": ["könnten", "konnten"], "after": "verreist sein. (möglich)", "answer": "könnten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler in der Grammatik. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Er dürfte den Zug verpasst sein.", "answer": "Er dürfte den Zug verpasst haben." },
+        { "prompt": "Sie hätten mich früher informiert sollen.", "answer": "Sie hätten mich früher informieren sollen." },
+        { "prompt": "Der Gärtner kann es nicht gewesen haben.", "answer": "Der Gärtner kann es nicht gewesen sein." },
+        { "prompt": "Das war ärgerlich, weil der Fehler nicht entdeckt werden hätte können.", "answer": "Das war ärgerlich, weil der Fehler nicht hätte entdeckt werden können." },
+        { "prompt": "Es wäre besser gewesen, den Zeugen früher befragen.", "answer": "Es wäre besser gewesen, den Zeugen früher zu befragen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Im Haus gegenüber brennt Licht. Sag, was du vermutest, mit „dürfte“.", "answer": "Die Nachbarn dürften zu Hause sein." },
+        { "cue": "Ein Freund sagt: „Der Gärtner war es.“ Du weißt, dass er in Hamburg war. Widersprich mit „kann“.", "answer": "Der Gärtner kann es nicht gewesen sein, er war in Hamburg." },
+        { "cue": "Ein Kollege hat eine Frist verpasst. Sag es ohne Vorwurf. Fang an: Man hätte …", "answer": "Man hätte die Frist früher klären müssen." },
+        { "cue": "Im Flur tropft ein Schirm. Was schließt du daraus? Fang an: Es muss …", "answer": "Es muss draußen geregnet haben." },
+        { "cue": "Jemand zieht aus wenigen Spuren sofort einen Schluss. Bremse ihn höflich.", "answer": "Wir sollten keine voreiligen Schlüsse ziehen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Darf man aus Indizien schon Schlüsse ziehen, oder muss man auf Beweise warten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Dagegen lässt sich einwenden, dass" },
+        { "before": "Daraus schließe ich, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass man aus Indizien vorsichtig Schlüsse ziehen darf. Dafür spricht, dass die Ermittler ohne eine erste Vermutung gar nicht wüssten, wo sie suchen sollen. Dagegen lässt sich einwenden, dass ein Tatverdächtiger durch eine voreilige Mutmaßung schwer belastet werden kann, obwohl er unschuldig ist. Daraus schließe ich, dass eine Vermutung erlaubt ist, solange man sie als Vermutung nennt, etwa mit „dürfte“ oder „könnte“." }
+  ]
+}

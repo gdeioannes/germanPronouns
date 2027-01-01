@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ankunft im Hotel", "instruction": "Herr Brandt kommt am Abend im Hotel an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, willkommen im Hotel Seeblick! Was kann ich für Sie tun?",
+        "Guten Abend. Ich habe ein Zimmer auf den Namen Brandt reserviert.",
+        "Ja, das Doppelzimmer mit Meerblick. Hier ist Ihr Schlüssel.",
+        "Danke. Um wie viel Uhr gibt es Frühstück?",
+        "Von sieben bis zehn Uhr.",
+        "Könnten Sie mir bitte ein Taxi für morgen früh rufen?",
+        "Natürlich. Ich wünsche Ihnen eine gute Nacht, Herr Brandt."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Höflich mit einem Wort", "instruction": "Schreib die höfliche Form in die leere Zelle. Lies dafür den Satz.",
+      "head": ["Verb", "höfliche Form", "im Satz"],
+      "rows": [
+        ["haben", "hätte", "Ich … gern ein Zimmer mit Meerblick."],
+        ["sein", { "a": "wäre" }, "Ein Zimmer mit Balkon … schön."],
+        ["können", { "a": "könnte" }, "… ich Ihnen helfen?"],
+        ["sollen", { "a": "sollte" }, "Ich … mehr schlafen."],
+        ["alle anderen Verben", { "a": "würde" }, "Ich … gern länger bleiben."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma und das Fragezeichen sind eigene Wörter.",
+      "items": [
+        { "tiles": ["Zimmer", "Stelle", "würde", "das", "An", "deiner", "wechseln", "ich", "."], "answer": "An deiner Stelle würde ich das Zimmer wechseln." },
+        { "tiles": ["mir bitte", "Taxi", "rufen", "Könnten", "Sie", "zum", "ein", "Bahnhof", "?"], "answer": "Könnten Sie mir bitte ein Taxi zum Bahnhof rufen?" },
+        { "tiles": ["bleiben", "Wir", "wenn", ",", "würden", "es", "nicht laut", "wäre", "."], "answer": "Wir würden bleiben, wenn es nicht laut wäre." },
+        { "tiles": ["Problem", "Ich", "Dusche", "ein", "mit", "da", "hätte", "der", "."], "answer": "Ich hätte da ein Problem mit der Dusche." },
+        { "tiles": ["Sie", "gibt", "Frühstück", "Würden", "sagen", "wann", ",", "mir", "es", "?"], "answer": "Würden Sie mir sagen, wann es Frühstück gibt?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Nachricht von Sylt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["würde", "würdest", "würden", "hätte", "wäre", "Könnte", "Stelle", "wenn"],
+      "text": "Liebe Jule, ich {1} gern noch zwei Tage auf Sylt bleiben, {2} es nachts nicht so laut wäre. Ich {3} im Moment gern nur eine Sache: eine gute Nacht. Was {4} du an meiner {5} tun? {6} ich die Dame an der Rezeption bitten, uns ein anderes Zimmer zu geben? Ein Zimmer mit Balkon {7} wirklich schön. Wenn das nicht geht, {8} wir beim nächsten Mal ein anderes Hotel nehmen. Liebe Grüße, Max",
+      "answers": ["würde", "wenn", "hätte", "würdest", "Stelle", "Könnte", "wäre", "würden"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Mach den Satz höflich. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich möchte morgen länger frühstücken. → Ich würde gern …", "answer": "Ich würde gern morgen länger frühstücken." },
+        { "prompt": "Sagen Sie mir, wo der Strand ist! → Könnten Sie mir …", "answer": "Könnten Sie mir sagen, wo der Strand ist?" },
+        { "prompt": "Ich möchte ein Doppelzimmer. → Ich hätte gern …", "answer": "Ich hätte gern ein Doppelzimmer." },
+        { "prompt": "Du musst mit der Rezeption sprechen. → An deiner Stelle würde ich …", "answer": "An deiner Stelle würde ich mit der Rezeption sprechen." },
+        { "prompt": "Bringen Sie uns bitte zwei Handtücher! → Würden Sie uns …", "answer": "Würden Sie uns bitte zwei Handtücher bringen?" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Ein lautes Zimmer", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Und, wie ist das Hotel auf Sylt?" },
+        { "who": "Maya", "de": "Schön, aber unser Zimmer ist laut. Ich hätte da ein Problem." },
+        { "who": "Lena", "de": "Sag es doch an der Rezeption! Ich würde sofort fragen." },
+        { "who": "Maya", "de": "Frau Huber hat schon gefragt. Jetzt wohnt sie im Zimmer zum Parkplatz." },
+        { "who": "Lena", "de": "Und du?" },
+        { "who": "Maya", "de": "Ich würde auch gern wechseln. Aber Jannik arbeitet erst seit einer Woche hier. Ich möchte ihm keine Probleme machen." }
+      ],
+      "items": [
+        { "de": "Maya gefällt das Hotel gar nicht.", "answer": false },
+        { "de": "Maya hat selbst schon gefragt, ob sie das Zimmer wechseln kann.", "answer": false },
+        { "de": "Lena würde sich an der Rezeption beschweren.", "answer": true },
+        { "de": "Maya wartet noch, weil der Mann an der Rezeption neu ist.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Ausdruck und dem Verb, das dazu passt.",
+      "left": ["eine Reservierung", "um elf Uhr", "einen Teil des Preises", "ein Taxi", "eine Nachricht an der Rezeption"],
+      "right": ["rufen", "hinterlassen", "stornieren", "erstatten", "auschecken"],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Rezeption", "cue": "Hier sagst du deinen Namen, wenn du im Hotel ankommst." },
+        { "de": "Schlüssel", "cue": "Damit öffnest du die Tür von deinem Zimmer." },
+        { "de": "Koffer", "cue": "Darin packst du deine Kleider für die Reise." },
+        { "de": "Handtuch", "cue": "Nach der Dusche nimmst du es, und du bist wieder trocken." },
+        { "de": "Dusche", "cue": "Im Bad steht sie. Warmes Wasser kommt von oben auf dich." },
+        { "de": "Heizung", "cue": "Sie macht das Zimmer im Winter warm." },
+        { "de": "Balkon", "cue": "Ein kleiner Platz vor dem Fenster, draußen am Haus." },
+        { "de": "Strand", "cue": "Am Meer: Dort liegt man im Sand und geht schwimmen." },
+        { "de": "Aussicht", "cue": "Das siehst du aus dem Fenster: das Meer oder den Parkplatz." },
+        { "de": "Beschwerde", "cue": "Das schreibst du ans Hotel, wenn etwas nicht gut war." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du oder ihr wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Gib mir bitte den Schlüssel für Zimmer drei.", "answer": "Geben Sie mir bitte den Schlüssel für Zimmer drei." },
+        { "prompt": "Kannst du uns ein Taxi rufen?", "answer": "Können Sie uns ein Taxi rufen?" },
+        { "prompt": "Euer Frühstück war super, danke!", "answer": "Ihr Frühstück war super, danke!" },
+        { "prompt": "Haben Sie noch ein Zimmer mit Meerblick?", "answer": "Hast du noch ein Zimmer mit Meerblick?" },
+        { "prompt": "Ich würde Ihnen den Strand empfehlen.", "answer": "Ich würde dir den Strand empfehlen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welche Form passt?", "instruction": "Zwei Formen stehen zur Wahl. Kreise die richtige ein.",
+      "items": [
+        { "before": "Ich", "options": ["hätte", "würde"], "after": "gern ein Zimmer mit Balkon.", "answer": "hätte" },
+        { "before": "Ich", "options": ["hätte", "würde"], "after": "gern am Strand spazieren gehen.", "answer": "würde" },
+        { "before": "An Ihrer Stelle", "options": ["würde", "würden"], "after": "ich das Zimmer wechseln.", "answer": "würde" },
+        { "before": "Ein Zimmer mit Meerblick", "options": ["wäre", "würde"], "after": "schön.", "answer": "wäre" },
+        { "before": "Würden Sie mir bitte einen Kaffee", "options": ["bringen", "bringt"], "after": "?", "answer": "bringen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich würde gern am Meer wohne.", "answer": "Ich würde gern am Meer wohnen." },
+        { "prompt": "Ich würde gern haben ein Zimmer mit Meerblick.", "answer": "Ich würde gern ein Zimmer mit Meerblick haben." },
+        { "prompt": "An Ihre Stelle würde ich das Zimmer wechseln.", "answer": "An Ihrer Stelle würde ich das Zimmer wechseln." },
+        { "prompt": "Würden du mir bitte ein Taxi rufen?", "answer": "Würdest du mir bitte ein Taxi rufen?" },
+        { "prompt": "Ein Zimmer mit Balkon würde schön.", "answer": "Ein Zimmer mit Balkon wäre schön." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du kommst im Hotel an. Sag, dass du ein Zimmer reserviert hast.", "answer": "Ich habe ein Zimmer auf den Namen Weber reserviert." },
+        { "cue": "Du brauchst ein Taxi. Bitte die Rezeption höflich um ein Taxi.", "answer": "Würden Sie mir bitte ein Taxi rufen?" },
+        { "cue": "Erzähl, was du im Urlaub gern machen würdest.", "answer": "Ich würde gern jeden Tag am Strand liegen." },
+        { "cue": "Ein Freund schläft im Hotel schlecht. Gib ihm einen Rat.", "answer": "An deiner Stelle würde ich das Zimmer wechseln." },
+        { "cue": "Das Zimmer ist zu laut. Beschwer dich höflich.", "answer": "Ich hätte da ein Problem: Das Zimmer ist leider zu laut." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man sich im Hotel beschweren, wenn etwas nicht gut ist? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man sich beschweren soll, wenn etwas nicht gut ist. Einerseits zahlt man viel Geld für das Zimmer. Ein Beispiel: Frau Huber sagt höflich, was nicht stimmt, und bekommt ein anderes Zimmer. Deshalb würde ich immer mit einem kleinen Lächeln fragen: Könnten Sie das bitte prüfen?" }
+  ]
+}

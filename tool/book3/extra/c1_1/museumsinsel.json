@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Vor der Eröffnung", "instruction": "Die Direktorin fragt den Kurator nach der Leihgabe. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Weiß. Ist die Leihgabe aus Basel schon angekommen?",
+        "Ja, Frau Direktorin, gestern Abend. Sie steht in der Vitrine im zweiten Saal.",
+        "Ist das Stück unversehrt?",
+        "Völlig. Eine Gutachterin hat es vor der Eröffnung begutachtet und die Echtheit bestätigt.",
+        "Und die Herkunft? Das Etikett muss die Provenienz nennen.",
+        "Sie ist lückenlos dokumentiert. Ich schicke Ihnen den Text bis zum Mittag.",
+        "Gut. Dann eröffnen wir die Ausstellung am Freitag wie geplant."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Derselbe Kasus", "instruction": "Schreib den Zusatznamen im richtigen Kasus. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Satzanfang", "Kasus", "Wörter", "Zusatzname"],
+      "rows": [
+        ["Wir sprechen mit Prof. Sommer,", "Dativ", "die Leiterin · die Abteilung", "der Leiterin der Abteilung"],
+        ["Dort steht Prof. Sommer,", "Nominativ", "die Leiterin · die Abteilung", { "a": "die Leiterin der Abteilung" }],
+        ["Ich sehe Dr. Mahmoud,", "Akkusativ", "der Leiter · das Museum", { "a": "den Leiter des Museums" }],
+        ["Der Brief ist von Dr. Mahmoud,", "Dativ", "der Leiter · das Museum", { "a": "dem Leiter des Museums" }],
+        ["Wir danken Frau Lorenz,", "Dativ", "die Leiterin · die Sammlung", { "a": "der Leiterin der Sammlung" }],
+        ["Paula kennt Herrn Weiß,", "Akkusativ", "der Direktor · das Institut", { "a": "den Direktor des Instituts" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz eine Partizipgruppe, mal aus der Nomenkette ein Wort, mal aus der Gruppe ein Nebensatz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Als der Kurator im Museum angekommen war, rief er die Direktorin an. → Im Museum angekommen, …", "answer": "Im Museum angekommen, rief der Kurator die Direktorin an." },
+        { "prompt": "Während Paula lächelte, nahm sie den Stift. → Lächelnd …", "answer": "Lächelnd nahm Paula den Stift." },
+        { "prompt": "Von ihrem Recht überzeugt, lehnte die Direktion die Rückgabe ab. → Weil die Direktion von ihrem Recht …", "answer": "Weil die Direktion von ihrem Recht überzeugt war, lehnte sie die Rückgabe ab." },
+        { "prompt": "Die Münze, die in einer Vitrine des zweiten Saals ausgestellt wird, ist kostbar. → Die in einer Vitrine …", "answer": "Die in einer Vitrine des zweiten Saals ausgestellte Münze ist kostbar." },
+        { "prompt": "Die Auswertung der Befragung der Besucher dauerte einen Monat. → Die Auswertung der …", "answer": "Die Auswertung der Besucherbefragung dauerte einen Monat." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Etikett für die neue Ausstellung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["aus", "bezieht", "stammt", "geklärt", "offen", "datiert", "zur", "heikles"],
+      "text": "Die Ausstellung zeigt zweihundert Objekte, die zum Teil als Leihgabe {1} Basel nach Berlin gekommen sind. Das Etikett jedes Stücks {2} sich auf eine Frage: Woher {3} es genau? Bei der Büste ist die Herkunft bis heute nicht {4}. Die Frage nach dem rechtmäßigen Besitzer bleibt {5}. Ein Gutachter hat die Münze auf das zweite Jahrhundert {6} und ihre Echtheit bestätigt. Die kostbarsten Funde stellt das Museum erstmals {7} Schau. Die Rückgabe der Büste ist ein {8} Thema, und die Besucher sollen es auf dem Etikett lesen.",
+      "answers": ["aus", "bezieht", "stammt", "geklärt", "offen", "datiert", "zur", "heikles"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einem Zusatznamen oder einem Partizip neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Herr Lorenz, er ist der Kurator der Sammlung, begrüßt die Gäste. → Herr Lorenz, der …", "answer": "Herr Lorenz, der Kurator der Sammlung, begrüßt die Gäste." },
+        { "prompt": "Wir danken Frau Sommer. Sie ist die Leiterin der Abteilung. → Wir danken Frau Sommer, …", "answer": "Wir danken Frau Sommer, der Leiterin der Abteilung." },
+        { "prompt": "Die Besucher fotografieren die Büste oft. Sie steht im zentralen Saal. → Die von den Besuchern …", "answer": "Die von den Besuchern oft fotografierte Büste steht im zentralen Saal." },
+        { "prompt": "Während sie schwiegen, hörten die Gäste der Direktorin zu. → Schweigend …", "answer": "Schweigend hörten die Gäste der Direktorin zu." },
+        { "prompt": "Als er den Saal verlassen hatte, rief er Prof. Sommer an. → Den Saal …", "answer": "Den Saal verlassen, rief er Prof. Sommer an." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Zwei Partizipien zu viel", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Maya", "de": "Wie ist das Gespräch mit Prof. Sommer gelaufen?" },
+        { "who": "Paula", "de": "Sie hat meinen Satz gekürzt. Vier Partizipien seien zwei zu viele, sagt sie." },
+        { "who": "Maya", "de": "Und der Kern?" },
+        { "who": "Paula", "de": "Der bleibt: Die Büste wurde 1912 entdeckt, und Ägypten verlangt sie zurück." },
+        { "who": "Maya", "de": "Das steht dann wirklich auf dem Etikett?" },
+        { "who": "Paula", "de": "Ja. Und Dr. Mahmoud schreibt mir jetzt jede Woche und fragt, wann die Büste zurückgegeben wird." }
+      ],
+      "items": [
+        { "de": "Prof. Sommer hat Paulas Satz kürzer gemacht.", "answer": true },
+        { "de": "Ägypten steht nicht mehr auf dem Etikett.", "answer": false },
+        { "de": "Dr. Mahmoud wartet noch auf die Büste.", "answer": true },
+        { "de": "Maya war beim Gespräch mit Prof. Sommer dabei.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["zur Schau stellen", "Das Etikett fasst die Geschichte in einem Satz zusammen.", "Das Stück wird im Original gezeigt.", "Die Herkunft ist nicht abschließend geklärt.", "Die Echtheit ist bestätigt."],
+      "right": ["Man weiß noch nicht genau, woher es kommt.", "öffentlich zeigen", "Man weiß jetzt sicher: Es ist echt.", "Es erzählt alles Wichtige ganz kurz.", "Man sieht das echte Stück, keine Kopie."],
+      "answers": [1, 3, 4, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vitrine", "cue": "Ein Schrank aus Glas, in dem kostbare Dinge liegen." },
+        { "de": "Etikett", "cue": "Ein kleines Schild neben einem Objekt: Es sagt, was das Objekt ist." },
+        { "de": "Leihgabe", "cue": "Ein Objekt, das ein Museum nur für kurze Zeit von einem anderen bekommt und dann zurückgibt." },
+        { "de": "Herkunft", "cue": "Daran sieht man, woher ein Objekt stammt." },
+        { "de": "Sammlung", "cue": "Alle Objekte, die ein Museum hat, zusammen." },
+        { "de": "Kurator", "cue": "Er wählt die Objekte einer Ausstellung aus und schreibt die Texte dazu." },
+        { "de": "Epoche", "cue": "Ein langer Abschnitt der Geschichte, zum Beispiel die Zeit der Römer." },
+        { "de": "Fossil", "cue": "Ein sehr alter Stein, in dem man ein Tier oder eine Pflanze sieht." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die vor Jahren erworbene Münze liegt in der Vitrine. (Erklärung für einen Besucher, ohne Partizip) → In der Vitrine liegt die Münze, die …", "answer": "In der Vitrine liegt die Münze, die vor Jahren erworben wurde." },
+        { "prompt": "Die Münze, die auf das zweite Jahrhundert datiert wurde, liegt in der Vitrine. (Text auf dem Etikett, mit Partizip) → Die auf das zweite Jahrhundert …", "answer": "Die auf das zweite Jahrhundert datierte Münze liegt in der Vitrine." },
+        { "prompt": "Die Leihgabe wurde gestern von der Gutachterin begutachtet. (Nachricht an einen Kollegen, du, locker) → Die Gutachterin hat …", "answer": "Die Gutachterin hat die Leihgabe gestern begutachtet." },
+        { "prompt": "Bitte berühren Sie die Vitrine nicht. (Hinweis an ein Kind, du) → Bitte fass …", "answer": "Bitte fass die Vitrine nicht an." },
+        { "prompt": "Gib mir das Etikett bis Freitag, ja? (Nachricht der Direktion an Herrn Lorenz, Sie) → Bitte geben Sie …", "answer": "Bitte geben Sie mir das Etikett bis Freitag." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Wir sprachen mit Dr. Mahmoud,", "options": ["dem", "der"], "after": "Leiter des Museums in Kairo.", "answer": "dem" },
+        { "before": "Wir begrüßen Herrn Lorenz,", "options": ["den", "dem"], "after": "Kurator der Sammlung.", "answer": "den" },
+        { "before": "Von vielen Besuchern", "options": ["fotografiert", "fotografierend"], "after": ", steht die Büste im zentralen Saal.", "answer": "fotografiert" },
+        { "before": "Die Frage nach", "options": ["dem", "den"], "after": "rechtmäßigen Besitzer bleibt offen.", "answer": "dem" },
+        { "before": "Die Auswertung der Befragung", "options": ["der", "den"], "after": "Besucher dauerte einen Monat.", "answer": "der" },
+        { "before": "Woher ein Objekt stammt, verrät seine", "options": ["Provenienz", "Restaurierung"], "after": ".", "answer": "Provenienz" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Paula dankt Prof. Sommer, die Leiterin der Abteilung.", "answer": "Paula dankt Prof. Sommer, der Leiterin der Abteilung." },
+        { "prompt": "Die von Ägypten zurückverlangende Büste steht im Saal.", "answer": "Die von Ägypten zurückverlangte Büste steht im Saal." },
+        { "prompt": "Von ihrem Recht überzeugt, die Direktorin lehnte die Rückgabe ab.", "answer": "Von ihrem Recht überzeugt, lehnte die Direktorin die Rückgabe ab." },
+        { "prompt": "Laut Protokoll kriegt das Museum die Leihgabe aus Basel erst im Frühjahr.", "answer": "Laut Protokoll bekommt das Museum die Leihgabe aus Basel erst im Frühjahr." },
+        { "prompt": "Die Herkunft der Objekte der Sammlung sind nicht geklärt.", "answer": "Die Herkunft der Objekte der Sammlung ist nicht geklärt." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Stell deinem Tutor Prof. Sommer vor, mit einem Zusatznamen. Fang an: Das ist Prof. Sommer, …", "answer": "Das ist Prof. Sommer, die Leiterin der Abteilung." },
+        { "cue": "Beschreib die Büste in einem Satz mit einem Partizip vor dem Nomen. Fang an: Die 1912 …", "answer": "Die 1912 bei Grabungen entdeckte Büste ist ein kostbares Stück." },
+        { "cue": "Ein Besucher fragt, woher die Münze kommt. Antworte mit „stammt“ und „abschließend geklärt“.", "answer": "Die Münze stammt aus dem zweiten Jahrhundert, aber ihre Herkunft ist nicht abschließend geklärt." },
+        { "cue": "Paula nahm den Stift und lächelte dabei. Sag es mit einem Partizip. Fang an: Lächelnd …", "answer": "Lächelnd nahm Paula den Stift." },
+        { "cue": "Der Kurator war von der Echtheit überzeugt und erwarb das Stück. Sag es mit einem Partizip am Anfang.", "answer": "Von der Echtheit überzeugt, erwarb der Kurator das Stück." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein Museum Objekte zurückgeben, deren Herkunft umstritten ist? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich bin der Ansicht, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Man kann einwenden, dass" },
+        { "before": "Insgesamt gilt daher:" }
+      ],
+      "model": "Ich bin der Ansicht, dass ein Museum Objekte zurückgeben sollte, wenn ihre Provenienz nicht abschließend geklärt ist. Dafür spricht, dass die Frage nach dem rechtmäßigen Besitzer sonst dauerhaft offen bleibt. Man kann einwenden, dass die Rückgabe eines kostbaren und fragilen Stücks auch Risiken birgt. Insgesamt gilt daher: Ein Museum sollte jede Herkunft prüfen, das Ergebnis im Etikett nennen und die Besucher offen informieren." }
+  ]
+}

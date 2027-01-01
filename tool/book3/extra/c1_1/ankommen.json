@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Rede der Amtsleiterin", "instruction": "Frau Aksoy leitet die Behörde und eröffnet eine Einbürgerungsfeier. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Sehr geehrte Damen und Herren, ich begrüße Sie herzlich zur Einbürgerungsfeier.",
+        "Im Folgenden möchte ich drei Punkte ansprechen.",
+        "Zunächst erläutere ich, was die Behörde von Ihnen verlangt hat.",
+        "Im Anschluss daran komme ich zu den Formularen und Stempeln, die Sie gesammelt haben.",
+        "Abschließend möchte ich die Zugehörigkeit unterstreichen, die heute sichtbar wird.",
+        "Damit komme ich zum Schluss.",
+        "Vielen Dank für Ihre Aufmerksamkeit."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Der Baukasten einer Rede", "instruction": "Schreib die Wendung, die dieses Kapitel für den Schritt nennt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Schritt", "Wendung", "Schritt", "Wendung"],
+      "rows": [
+        ["Beispiel", "Dies lässt sich am Beispiel … verdeutlichen", "Vergleich", "Im Vergleich dazu"],
+        ["Folgerung", { "a": "Daraus ergibt sich" }, "Ergänzung", { "a": "Hinzu kommt" }],
+        ["erster Punkt", "Zunächst", "letzter Punkt", { "a": "Abschließend" }],
+        ["Ende ankündigen", { "a": "Damit komme ich zum Schluss" }, "Dank", { "a": "Vielen Dank für Ihre Aufmerksamkeit" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil der Vortrag gut gegliedert war, konnten alle jedem Schritt folgen. → Aufgrund der guten …", "answer": "Aufgrund der guten Gliederung des Vortrags konnten alle jedem Schritt folgen." },
+        { "prompt": "Die Beamtin erläutert das Verfahren, und das hilft den Bürgern bei den Formularen. → Die Erläuterung des Verfahrens durch …", "answer": "Die Erläuterung des Verfahrens durch die Beamtin hilft den Bürgern bei den Formularen." },
+        { "prompt": "Bei Einhaltung des Plans bleibt die Rede kurzweilig. → Wenn man den Plan …", "answer": "Wenn man den Plan einhält, bleibt die Rede kurzweilig." },
+        { "prompt": "Nach der Einbürgerung der vierzehn Bürger gab es Sekt. → Nachdem man …", "answer": "Nachdem man die vierzehn Bürger eingebürgert hatte, gab es Sekt." },
+        { "prompt": "Wegen der Länge des Vortrags blieb keine Zeit für Fragen. → Weil der Vortrag …", "answer": "Weil der Vortrag so lang war, blieb keine Zeit für Fragen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Rede im Ratssaal", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Folgenden", "Zunächst", "zu", "anknüpfen", "erwähnt", "Kurz", "Schluss", "Aufmerksamkeit"],
+      "text": "Sehr geehrter Herr Bürgermeister, sehr geehrte Damen und Herren, im {1} möchte ich drei Punkte ansprechen. {2} beschreibe ich, wie ich vor fünf Jahren zur Behörde kam und mein erstes Formular ausfüllte. Jeder Stempel kostete mich eine Stunde. Ich komme nun {3} meinem zweiten Punkt: dem Warten. Dabei möchte ich an die Worte des Bürgermeisters {4}, der den Mut der neuen Bürger gelobt hat. Wie bereits {5}, war das Warten das Schwerste. {6} gesagt: Geduld war mein wichtigstes Werkzeug. Damit komme ich zum {7} meiner Rede. Vielen Dank für Ihre {8}.",
+      "answers": ["Folgenden", "Zunächst", "zu", "anknüpfen", "erwähnt", "Kurz", "Schluss", "Aufmerksamkeit"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz in der anderen Stilebene. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Wahrscheinlich kommt der Bürgermeister etwas später. → Es ist davon auszugehen, dass …", "answer": "Es ist davon auszugehen, dass der Bürgermeister etwas später kommt." },
+        { "prompt": "Weil ich die Frist nicht kannte, habe ich das Formular zu spät abgegeben. → Aufgrund meiner mangelnden Kenntnis der …", "answer": "Aufgrund meiner mangelnden Kenntnis der Frist habe ich das Formular zu spät abgegeben." },
+        { "prompt": "Übrigens: Das Visum gilt nur ein Jahr. → Ich möchte darauf hinweisen, dass …", "answer": "Ich möchte darauf hinweisen, dass das Visum nur ein Jahr gilt." },
+        { "prompt": "Eine Entscheidung wurde getroffen, die Feier zu verschieben. → Wir haben …", "answer": "Wir haben entschieden, die Feier zu verschieben." },
+        { "prompt": "Wegen der Einbürgerung ist die Behörde heute nicht geöffnet. → Aufgrund …", "answer": "Aufgrund der Einbürgerung ist die Behörde heute nicht geöffnet." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Probe im Park", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hast du Mayas Probe gehört? Sie übt seit Tagen für Freitag." },
+        { "who": "Lena", "de": "Gestern im Park. Der Anfang klingt wie ein Gesetz: „Im Folgenden möchte ich …“" },
+        { "who": "Max", "de": "Muss es im Rathaus nicht förmlich sein? Vierzehn neue Bürger, der Bürgermeister, die Fahne." },
+        { "who": "Lena", "de": "Schon. Aber danach erzählt sie einfach, wie sie angekommen ist. Da wurde es im Park ganz still." },
+        { "who": "Max", "de": "Dann soll sie die Karten zu Hause lassen. Frei sprechen klappt bei ihr besser." },
+        { "who": "Lena", "de": "Sie nimmt sie trotzdem mit. Ohne Karten hätte sie Angst." }
+      ],
+      "items": [
+        { "de": "Lena findet, dass Mayas Anfang sehr förmlich klingt.", "answer": true },
+        { "de": "Max hält einen förmlichen Ton im Rathaus für unpassend.", "answer": false },
+        { "de": "Maya hat ihre Rede schon einmal vor Lena gesprochen.", "answer": true },
+        { "de": "Maya will am Freitag ohne Karten sprechen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung aus dem Vortrag und ihrer einfachen Erklärung.",
+      "left": ["Ich komme nun zu …", "Wie bereits erwähnt, …", "Lassen Sie mich mit einem Beispiel beginnen.", "Das bedeutet konkret: …", "Damit komme ich zum Schluss."],
+      "right": ["Das hatte ich schon gesagt.", "Ich bin gleich fertig.", "Jetzt sage ich, was das in der Praxis heißt.", "Ich zeige es zuerst an einem Fall.", "Jetzt folgt der nächste Teil."],
+      "answers": [4, 0, 3, 2, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Urkunde", "cue": "Dieses Papier bekommt man bei der Feier im Rathaus und hebt es sein Leben lang auf." },
+        { "de": "Vortrag", "cue": "Einer spricht zehn Minuten vor Publikum, und niemand unterbricht." },
+        { "de": "Gliederung", "cue": "Sie zeigt vorher, welche Teile eine Rede hat und in welcher Reihenfolge." },
+        { "de": "Behörde", "cue": "Dort arbeiten Beamte, und dort holt man Bescheide und Genehmigungen." },
+        { "de": "Stempel", "cue": "Er drückt Tinte aufs Papier und macht es amtlich." },
+        { "de": "Zuhörer", "cue": "Sie sitzen im Saal und folgen dem Redner, ohne selbst zu sprechen." },
+        { "de": "Plädoyer", "cue": "Eine Rede, in der jemand leidenschaftlich für eine Sache wirbt." },
+        { "de": "Formular", "cue": "Man füllt es aus, bevor eine Behörde einen Antrag bearbeitet." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte bringen Sie Ihren Pass mit. (Nachricht an eine Freundin, du) → Bring bitte …", "answer": "Bring bitte deinen Pass mit." },
+        { "prompt": "Wir haben entschieden, dass die Feier um zehn Uhr beginnt. (Mitteilung der Behörde, formell) → Es wurde entschieden, …", "answer": "Es wurde entschieden, dass die Feier um zehn Uhr beginnt." },
+        { "prompt": "Wahrscheinlich kommen vierzehn Bürger zur Feier. (Schreiben der Behörde an den Bürgermeister) → Es ist davon auszugehen, …", "answer": "Es ist davon auszugehen, dass vierzehn Bürger zur Feier kommen." },
+        { "prompt": "Bitte füllen Sie das Formular bis Donnerstag aus. (Aushang der Behörde, höflich mit „Wir“) → Wir bitten Sie, …", "answer": "Wir bitten Sie, das Formular bis Donnerstag auszufüllen." },
+        { "prompt": "Ich möchte darauf hinweisen, dass der Ratssaal um neun Uhr öffnet. (Nachricht an einen Freund, einfach) → Übrigens: …", "answer": "Übrigens: Der Ratssaal öffnet um neun Uhr." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Dazu möchte ich", "options": ["Folgendes", "Folgenden"], "after": "sagen.", "answer": "Folgendes" },
+        { "before": "Ich möchte an die Rede meiner Vorrednerin", "options": ["anknüpfen", "eingehen"], "after": ".", "answer": "anknüpfen" },
+        { "before": "Der Vortrag", "options": ["beleuchtet", "erwähnt"], "after": "das Thema aus drei Perspektiven.", "answer": "beleuchtet" },
+        { "before": "Die Argumentation ist so", "options": ["stringent", "kurzweilig"], "after": "aufgebaut, dass jeder Schritt aus dem vorigen folgt.", "answer": "stringent" },
+        { "before": "Den ersten Punkt habe ich erklärt.", "options": ["Anschließend", "Abschließend"], "after": "komme ich zum zweiten.", "answer": "Anschließend" },
+        { "before": "Er hielt ein leidenschaftliches", "options": ["Plädoyer", "Laudatio"], "after": "für mehr Mut bei der Arbeit der Behörde.", "answer": "Plädoyer" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Im Folgend möchte ich drei Punkte ansprechen.", "answer": "Im Folgenden möchte ich drei Punkte ansprechen." },
+        { "prompt": "Sehr geehrte Damen und Herren, Leute, im Folgenden möchte ich auf drei Aspekte eingehen.", "answer": "Sehr geehrte Damen und Herren, im Folgenden möchte ich auf drei Aspekte eingehen." },
+        { "prompt": "Ich komme nun zu meinen zweiten Punkt.", "answer": "Ich komme nun zu meinem zweiten Punkt." },
+        { "prompt": "Wie bereits erwähnen, gilt das für alle Bürger.", "answer": "Wie bereits erwähnt, gilt das für alle Bürger." },
+        { "prompt": "Vielen Dank für eure Aufmerksamkeit, sehr geehrter Herr Bürgermeister.", "answer": "Vielen Dank für Ihre Aufmerksamkeit, sehr geehrter Herr Bürgermeister." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du eröffnest eine Rede. Kündige mit „Im Folgenden“ drei Punkte an.", "answer": "Im Folgenden möchte ich drei Punkte ansprechen." },
+        { "cue": "Du gehst in deiner Rede zum zweiten Punkt über. Fang an: Ich komme nun …", "answer": "Ich komme nun zu meinem zweiten Punkt, den Formularen." },
+        { "cue": "Du willst sagen, was eine Regel im Alltag heißt. Fang an: Das bedeutet konkret: …", "answer": "Das bedeutet konkret: Jeder neue Bürger braucht einen Pass und ein Formular." },
+        { "cue": "Eine Freundin fragt, warum du so förmlich sprichst. Antworte einfach, ohne Amtssprache.", "answer": "Ich habe bald einen Vortrag und übe schon mal." },
+        { "cue": "Du beendest einen Vortrag. Kündige den Schluss an und bedanke dich.", "answer": "Damit komme ich zum Schluss. Ich danke Ihnen für Ihre Aufmerksamkeit." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen neue Bürger bei ihrer Einbürgerung selbst eine Rede halten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beispiel führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass neue Bürger bei ihrer Einbürgerung eine kurze Rede halten sollten. Als Beispiel führe ich an, dass viele an diesem Tag zum ersten Mal vor einem Saal voller Zuhörer sagen, was ihnen die Zugehörigkeit bedeutet. Dagegen spricht allerdings, dass nicht jeder gern vor Publikum spricht und die Feier dann zur Prüfung wird. Ich komme daher zu dem Schluss, dass die Rede freiwillig sein muss." }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Platz im Zug", "instruction": "Zwei Fahrgäste kommen ins Gespräch. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, ist dieser Platz noch frei?",
+        "Ja, setzen Sie sich. Fahren Sie auch jeden Tag nach Hannover?",
+        "Ja, seit einem Monat. Ich habe beschlossen, nicht mehr mit dem Auto zu fahren.",
+        "Warum denn? Wegen des Staus?",
+        "Ja, und wegen der Kosten. Mit der Monatskarte spare ich viel Geld.",
+        "Dann haben Sie alles richtig gemacht. Heute hat der Zug nur fünf Minuten Verspätung.",
+        "Das ist für mich schon pünktlich. Einen schönen Tag noch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Zwei Objekte", "instruction": "Schreib den Satz mit Pronomen: in der zweiten Spalte für das Objekt im Akkusativ, in der dritten für beide Objekte.",
+      "head": ["zwei Nomen", "Akkusativ als Pronomen", "beide als Pronomen"],
+      "rows": [
+        ["Ich gebe dem Schaffner die Karte.", "Ich gebe sie dem Schaffner.", "Ich gebe sie ihm."],
+        ["Sie zeigt dem Kollegen die Monatskarte.", { "a": "Sie zeigt sie dem Kollegen." }, { "a": "Sie zeigt sie ihm." }],
+        ["Er bringt der Kollegin einen Kaffee.", { "a": "Er bringt ihn der Kollegin." }, { "a": "Er bringt ihn ihr." }],
+        ["Ich schicke meinem Bruder den Laptop.", { "a": "Ich schicke ihn meinem Bruder." }, { "a": "Ich schicke ihn ihm." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["Wegen", "fährt", "mit", "er", "des", "S-Bahn", "der", "Staus", "."], "answer": "Wegen des Staus fährt er mit der S-Bahn." },
+        { "tiles": ["er", "Kollegen", "hat", "sie", "Gestern", "gegeben", "seinem", "."], "answer": "Gestern hat er sie seinem Kollegen gegeben." },
+        { "tiles": ["nicht", "Schaffner", "hat", "Heute", "Monatskarte", "der", "meine", "kontrolliert", "."], "answer": "Heute hat der Schaffner meine Monatskarte nicht kontrolliert." },
+        { "tiles": ["Geld", "kauft", "Er", ",", "zu", "Monatskarte", "um", "eine", "sparen", "."], "answer": "Er kauft eine Monatskarte, um Geld zu sparen." },
+        { "tiles": ["er", "Sie", ",", "damit", "länger", "früher", "kann", "schlafen", "fährt", "."], "answer": "Sie fährt früher, damit er länger schlafen kann." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Pendeln heute", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["um", "zu", "damit", "dass", "ohne", "wegen", "trotz", "sondern"],
+      "text": "Jeden Morgen fahren Millionen Menschen zur Arbeit. Manche fahren eine Stunde, {1} in einer Stadt {2} arbeiten, in der sie sich keine Wohnung leisten können. Viele bleiben {3} der vielen Verspätungen bei der Bahn, denn ein Auto ist noch teurer. Manche Firmen zahlen einen Zuschuss {4} der hohen Preise. Ich hoffe, {5} sich das bald ändert. Ein neuer Zug soll die Fahrt verkürzen, {6} die Menschen nicht mehr so früh aufstehen müssen. Man kann heute kaum noch pendeln, {7} viel Geld zu zahlen: Nicht die Fahrkarte ist das Problem, {8} der Preis der Wohnung.",
+      "answers": ["um", "zu", "trotz", "wegen", "dass", "damit", "ohne", "sondern"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich hoffe, dass ich einen Sitzplatz finde. → Ich hoffe, …", "answer": "Ich hoffe, einen Sitzplatz zu finden." },
+        { "prompt": "Ich fahre früher, weil ich pünktlich sein will. → Ich fahre früher, um …", "answer": "Ich fahre früher, um pünktlich zu sein." },
+        { "prompt": "Lena fährt mit dem Zug. Sie fährt nach Hannover. Sie fährt heute früh. → Heute früh fährt Lena …", "answer": "Heute früh fährt Lena mit dem Zug nach Hannover." },
+        { "prompt": "Er hat mir die Karte gegeben. → Er hat sie …", "answer": "Er hat sie mir gegeben." },
+        { "prompt": "Sie ist eingestiegen. Sie hat niemanden gegrüßt. → Sie ist eingestiegen, ohne …", "answer": "Sie ist eingestiegen, ohne jemanden zu grüßen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Verspätung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Bist du schon im Zug?" },
+        { "who": "Lena", "de": "Ja, aber er hat zehn Minuten Verspätung. Ich habe gehofft, den Anschluss in Celle zu bekommen." },
+        { "who": "Max", "de": "Und? Schaffst du es?" },
+        { "who": "Lena", "de": "Wahrscheinlich nicht. Ich habe schon daran gedacht, morgen mit dem Auto zu fahren." },
+        { "who": "Max", "de": "Bloß nicht! Auf der Autobahn ist Stau, im Radio sagen sie, man verliert dort eine Stunde." },
+        { "who": "Lena", "de": "Dann bleibe ich beim Zug. Ich versuche, ruhig zu bleiben, und lese meine Zeitung." }
+      ],
+      "items": [
+        { "de": "Lena glaubt, dass sie ihren Anschluss verpasst.", "answer": true },
+        { "de": "Max rät Lena, das Auto zu nehmen.", "answer": false },
+        { "de": "Lena fährt morgen mit dem Auto.", "answer": false },
+        { "de": "Auf der Autobahn ist heute viel los.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was passt zusammen?", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["die verlorene Zeit", "zehn Minuten Puffer", "die Fahrt", "die Lokführer", "jeden Tag nach Hannover"],
+      "right": ["streiken", "pendeln", "verkürzen", "aufholen", "einplanen"],
+      "answers": [3, 4, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pendler", "cue": "Jeden Tag fährt er von einer Stadt in eine andere zur Arbeit." },
+        { "de": "Verspätung", "cue": "Der Zug kommt später an, als im Plan steht." },
+        { "de": "Bahnsteig", "cue": "Dort wartest du auf den Zug." },
+        { "de": "Schaffner", "cue": "Er kontrolliert im Zug die Fahrkarten." },
+        { "de": "Sitzplatz", "cue": "Im vollen Zug ist er oft schwer zu finden: ein freier Stuhl." },
+        { "de": "Stau", "cue": "Viele Autos stehen auf der Autobahn und kommen nicht weiter." },
+        { "de": "Kopfhörer", "cue": "Man trägt sie auf den Ohren, damit die Musik nur für einen selbst da ist." },
+        { "de": "Gewohnheit", "cue": "Etwas, das du jeden Tag genau gleich tust." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Du darfst die Karte nicht weitergeben.", "answer": "Sie dürfen die Karte nicht weitergeben." },
+        { "prompt": "Zeigen Sie dem Schaffner bitte Ihre Karte.", "answer": "Zeig dem Schaffner bitte deine Karte." },
+        { "prompt": "Hast du deine Monatskarte dabei?", "answer": "Haben Sie Ihre Monatskarte dabei?" },
+        { "prompt": "Bitte melden Sie sich, wenn Sie Ihre Karte verloren haben.", "answer": "Bitte melde dich, wenn du deine Karte verloren hast." },
+        { "prompt": "Könnten Sie mir sagen, wo ich umsteigen muss?", "answer": "Könntest du mir sagen, wo ich umsteigen muss?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich fahre früher,", "options": ["um", "damit"], "after": "einen Platz zu bekommen.", "answer": "um" },
+        { "before": "Ich fahre dich zum Bahnhof,", "options": ["um", "damit"], "after": "du pünktlich bist.", "answer": "damit" },
+        { "before": "Ich hoffe,", "options": ["dass", "zu"], "after": "du einen Platz findest.", "answer": "dass" },
+        { "before": "Sie stieg ein,", "options": ["ohne zu", "ohne dass"], "after": "grüßen.", "answer": "ohne zu" },
+        { "before": "Er ging,", "options": ["ohne zu", "ohne dass"], "after": "ihn jemand sah.", "answer": "ohne dass" },
+        { "before": "Viele fahren", "options": ["wegen", "trotz"], "after": "der vielen Verspätungen weiter mit der Bahn.", "answer": "trotz" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich hoffe, dass einen Sitzplatz zu finden.", "answer": "Ich hoffe, einen Sitzplatz zu finden." },
+        { "prompt": "Der Schaffner hat ihm sie gegeben.", "answer": "Der Schaffner hat sie ihm gegeben." },
+        { "prompt": "Sie ist gestern gekommen nicht.", "answer": "Sie ist gestern nicht gekommen." },
+        { "prompt": "Er kauft eine Monatskarte, damit Geld zu sparen.", "answer": "Er kauft eine Monatskarte, um Geld zu sparen." },
+        { "prompt": "Ich habe vor, morgen früher zu losfahren.", "answer": "Ich habe vor, morgen früher loszufahren." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Sag einem Kollegen, wann und wie du morgen zur Arbeit fährst.", "answer": "Morgen fahre ich mit der S-Bahn zur Arbeit." },
+        { "cue": "Erzähl, was du hoffst, wenn dein Zug Verspätung hat.", "answer": "Ich hoffe, nicht zu spät zu kommen." },
+        { "cue": "Erkläre, wozu du morgens früher losfährst.", "answer": "Ich fahre früher los, um einen Sitzplatz zu bekommen." },
+        { "cue": "Bitte eine Kollegin höflich um einen Gefallen: Sie soll dir einen Kaffee mitbringen.", "answer": "Ich bitte dich, mir einen Kaffee mitzubringen." },
+        { "cue": "Beschreib, wie ein unfreundlicher Fahrgast den Zug verlässt: Er sagt kein Wort.", "answer": "Er stieg aus, ohne ein Wort zu sagen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll der Staat Pendler unterstützen, zum Beispiel mit der Pendlerpauschale? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass der Staat Pendler unterstützen sollte. Einerseits können sich viele Menschen die Wohnung in der Stadt nicht leisten, andererseits kostet die Fahrt jeden Monat viel Geld. Ein Beispiel: Lena fährt seit elf Monaten wegen ihrer Arbeit jeden Morgen nach Hannover und zahlt die Monatskarte selbst. Deshalb finde ich die Pendlerpauschale richtig, wenn auch die Bahn besser wird." }
+  ]
+}

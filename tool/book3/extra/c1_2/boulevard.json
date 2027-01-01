@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "In der Redaktion", "instruction": "Die Redakteurin Frau Weber spricht mit dem jungen Reporter Tim. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Weber. Ich habe eine ganz frische Meldung über den Bürgermeister.",
+        "Guten Morgen, Tim. Woher haben Sie die Information?",
+        "Von einem Informanten. Der Bürgermeister soll Geld der Stadt für sich ausgegeben haben.",
+        "Das ist ein schwerer Vorwurf. Hat er sich dazu geäußert?",
+        "Sein Sprecher hat das zurückgewiesen. Er will nichts davon gewusst haben.",
+        "Dann schreiben wir nur, was sich bestätigen lässt, und nennen die Quelle.",
+        "Verstanden. Ich prüfe zuerst den Wahrheitsgehalt und melde mich am Nachmittag."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Wer behauptet es?", "instruction": "Schreib die fehlende Form mit soll oder will. Die erste Zeile zeigt dir das Muster.",
+      "head": ["", "soll (man sagt)", "will (er behauptet)"],
+      "rows": [
+        ["jetzt", "soll im Urlaub sein", "will im Urlaub sein"],
+        ["früher", { "a": "soll das Bild gestohlen haben" }, "will das Bild gestohlen haben"],
+        ["Passiv", "soll gewarnt worden sein", { "a": "will gewarnt worden sein" }],
+        ["früher mit sein", { "a": "soll nach Köln gefahren sein" }, "will nach Köln gefahren sein"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Wie der Sprecher erklärt, ist der Vorwurf falsch. → Laut Angaben …", "answer": "Laut Angaben des Sprechers ist der Vorwurf falsch." },
+        { "prompt": "Weil die Zeitung den Wahrheitsgehalt nicht geprüft hatte, verlor sie an Glaubwürdigkeit. → Wegen der fehlenden Prüfung …", "answer": "Wegen der fehlenden Prüfung des Wahrheitsgehalts verlor die Zeitung an Glaubwürdigkeit." },
+        { "prompt": "Nach der Bestätigung der Angaben durch den Sprecher endete das Gerücht. → Nachdem der Sprecher …", "answer": "Nachdem der Sprecher die Angaben bestätigt hatte, endete das Gerücht." },
+        { "prompt": "Nach dem Erscheinen der Meldung äußerte sich der Sprecher. → Nachdem die Meldung …", "answer": "Nachdem die Meldung erschienen war, äußerte sich der Sprecher." },
+        { "prompt": "Wegen der Behauptung des Rentners, es sei der Hund gewesen, lachte die ganze Stadt. → Weil der Rentner behauptete, …", "answer": "Weil der Rentner behauptete, es sei der Hund gewesen, lachte die ganze Stadt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Der Sprecher äußert sich", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["sei", "habe", "stehe", "hätten", "ob", "möge", "dass", "zurückgewiesen"],
+      "text": "Der Pressesprecher der Stadt äußerte sich am Montag zu den Vorwürfen. Er sagte, die Meldung {1} falsch, und die Stadt {2} nie Geld an den Verein gegeben. Die Reporter fragten, {3} der Bürgermeister zurücktrete. Darauf antwortete der Sprecher, die Prüfung {4} noch aus. Die Reporter gaben an, sie {5} keine klare Antwort bekommen. Er bat sie, man {6} noch bis morgen warten. Außerdem sagte er, {7} der Bürgermeister die Vorwürfe nicht kenne. Der Bürgermeister hat den Vorwurf selbst {8}.",
+      "answers": ["sei", "habe", "ob", "stehe", "hätten", "möge", "dass", "zurückgewiesen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Gib die Aussage so wieder, dass klar ist, wer sie macht. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Sprecher sagt: „Die Meldung ist falsch.“ → Der Sprecher sagt, die Meldung …", "answer": "Der Sprecher sagt, die Meldung sei falsch." },
+        { "prompt": "Die Zeugen sagen: „Wir haben nichts gesehen.“ → Die Zeugen geben an, sie …", "answer": "Die Zeugen geben an, sie hätten nichts gesehen." },
+        { "prompt": "Er fragt: „Ist die Quelle sicher?“ → Er fragt, ob …", "answer": "Er fragt, ob die Quelle sicher sei." },
+        { "prompt": "Sie sagte: „Ruf mich an!“ → Sie sagte, ich …", "answer": "Sie sagte, ich solle sie anrufen." },
+        { "prompt": "Sie sagt: „Ich war nie dort.“ → Sie will …", "answer": "Sie will nie dort gewesen sein." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Ein Gerücht am Kiosk", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hast du es schon gehört? Der Kioskbesitzer soll im Lotto gewonnen haben." },
+        { "who": "Lena", "de": "Von wem hast du das?" },
+        { "who": "Maya", "de": "Von meiner Nachbarin. Sie will es von seiner Frau wissen." },
+        { "who": "Lena", "de": "Hm. Und was sagt er selbst?" },
+        { "who": "Maya", "de": "Er streitet alles ab. Er habe nur sein Fenster putzen lassen." },
+        { "who": "Lena", "de": "Dann würde ich es nicht weitererzählen, bevor es jemand bestätigt." }
+      ],
+      "items": [
+        { "de": "Maya gibt ein Gerücht weiter.", "answer": true },
+        { "de": "Die Nachbarin behauptet, sie habe es von der Frau des Kioskbesitzers erfahren.", "answer": true },
+        { "de": "Der Kioskbesitzer hat bestätigt, dass er im Lotto gewonnen hat.", "answer": false },
+        { "de": "Lena hält die Geschichte schon für bewiesen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem lockeren Satz und dem Satz, wie ihn eine Zeitung schreibt.",
+      "left": ["Man hört, er ist weg.", "Er sagt, er war es nicht.", "Die Zeitung macht aus nichts einen Skandal.", "Uns hat einer etwas gesagt, aber sein Name bleibt geheim.", "Die Quelle ist nicht sauber."],
+      "right": ["Die Zeitung bauscht die Sache auf.", "Der Informant möchte seinen Namen nicht nennen.", "Die Quelle ist dubios.", "Er soll gegangen sein.", "Er streitet die Tat ab."],
+      "answers": [3, 4, 0, 1, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Kiosk", "cue": "Hier kauft man unterwegs Zeitungen und Süßigkeiten." },
+        { "de": "Quelle", "cue": "Von hier stammt eine Information, eine Person oder ein Text." },
+        { "de": "Sprecher", "cue": "Er sagt öffentlich, was eine Behörde oder ein Unternehmen meint." },
+        { "de": "Behauptung", "cue": "Eine Aussage, die noch niemand bewiesen hat." },
+        { "de": "Gerücht", "cue": "Alle erzählen es weiter, aber keiner kann es sicher sagen." },
+        { "de": "Recherche", "cue": "Eine Reporterin sucht dafür lange Zeit Fakten zu einem Thema." },
+        { "de": "Informant", "cue": "Er gibt Reportern Hinweise, möchte aber nicht genannt werden." },
+        { "de": "Journalist", "cue": "Er schreibt oder berichtet für Zeitung, Radio oder Fernsehen; das ist sein Beruf." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man sagt, der Bäcker hat den Kuchen gestohlen. (seriöse Zeitung, vorsichtig, mit soll) → Der Bäcker soll …", "answer": "Der Bäcker soll den Kuchen gestohlen haben." },
+        { "prompt": "Er sagt: „Ich habe den Kuchen nie angerührt.“ (Nachricht an einen Freund, locker, du glaubst es nicht) → Er will …", "answer": "Er will den Kuchen nie angerührt haben." },
+        { "prompt": "Der Sprecher sagte: „Wir haben alle Fragen beantwortet.“ (Bericht in der Zeitung, mit Ersatzform) → Der Sprecher sagte, sie …", "answer": "Der Sprecher sagte, sie hätten alle Fragen beantwortet." },
+        { "prompt": "Hast du die Quelle geprüft? (Chefin an den Reporter, Sie, höflich) → Könnten Sie mir sagen, …", "answer": "Könnten Sie mir sagen, ob Sie die Quelle geprüft haben?" },
+        { "prompt": "Der Sprecher fragte: „Wer hat das behauptet?“ (Bericht in der Zeitung, Konjunktiv I) → Der Sprecher fragte, wer …", "answer": "Der Sprecher fragte, wer das behauptet habe." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein. In einem Bericht gilt die Form, die das Kapitel für formelle Texte verlangt.",
+      "items": [
+        { "before": "Der Mann behauptet, er war nie dort. Er", "options": ["soll", "will"], "after": "nie dort gewesen sein.", "answer": "will" },
+        { "before": "Die Zeitung meldet ein Gerücht: Der Bürgermeister", "options": ["soll", "will"], "after": "zurückgetreten sein.", "answer": "soll" },
+        { "before": "Die Befragten sagten, sie", "options": ["haben", "hätten"], "after": "kaum Zeit.", "answer": "hätten" },
+        { "before": "Der Sprecher sagte, die Lage", "options": ["sei", "ist"], "after": "ernst.", "answer": "sei" },
+        { "before": "Sie fragte,", "options": ["ob", "dass"], "after": "der Bericht fertig sei.", "answer": "ob" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler, in der Grammatik oder im Stil eines formellen Berichts. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Minister soll gestern zurückgetreten.", "answer": "Der Minister soll gestern zurückgetreten sein." },
+        { "prompt": "Die Vereine gaben an, sie haben das Geld nie erhalten.", "answer": "Die Vereine gaben an, sie hätten das Geld nie erhalten." },
+        { "prompt": "Man sagt, der Kuchen will gestohlen worden sein.", "answer": "Man sagt, der Kuchen soll gestohlen worden sein." },
+        { "prompt": "Der Sprecher sagte, die Meldung wäre falsch.", "answer": "Der Sprecher sagte, die Meldung sei falsch." },
+        { "prompt": "Er sagte, dass die Quelle sei seriös.", "answer": "Er sagte, dass die Quelle seriös sei." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Ein Freund erzählt dir ein Gerücht über den Kioskbesitzer. Gib es vorsichtig weiter. Fang an: Der Kioskbesitzer soll …", "answer": "Der Kioskbesitzer soll im Lotto gewonnen haben, aber dafür gibt es keinen Beleg." },
+        { "cue": "Dein Nachbar behauptet, er war an dem Abend nicht da. Du glaubst ihm nicht. Fang an: Er will …", "answer": "Er will an dem Abend nicht da gewesen sein." },
+        { "cue": "Die Sprecherin hat gesagt: „Die Quelle ist sicher.“ Berichte es mit Abstand. Fang an: Die Sprecherin sagte, …", "answer": "Die Sprecherin sagte, die Quelle sei sicher." },
+        { "cue": "Eine Schlagzeile klingt reißerisch und nennt keinen Beleg. Sag, was du zuerst tust. Fang an: Ich würde zuerst …", "answer": "Ich würde zuerst die Quelle prüfen." },
+        { "cue": "Erkläre einem Freund, wann man einer Meldung nicht trauen sollte.", "answer": "Wenn die Quelle dubios ist und kein Beleg genannt wird, ist die Meldung mit Vorsicht zu genießen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Medien Gerüchte melden, die noch niemand bestätigt hat? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Meinung nach sollten Medien" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Dagegen lässt sich einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Meiner Meinung nach sollten Medien ein Gerücht nur melden, wenn sie deutlich sagen, dass es ein Gerücht ist. Dafür spricht, dass Leser oft früher erfahren, was in ihrer Stadt passiert. Dagegen lässt sich einwenden, dass ein falsches Gerücht die Glaubwürdigkeit einer Person schwer beschädigt, auch wenn sie den Vorwurf später zurückweist. Ich komme daher zu dem Schluss, dass eine Meldung mit „soll“ nur in der Zeitung stehen darf, wenn die Redaktion die Quelle geprüft hat." }
+  ]
+}

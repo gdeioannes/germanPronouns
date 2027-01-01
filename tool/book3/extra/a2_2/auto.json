@@ -1,0 +1,111 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Auf dem Parkplatz", "instruction": "A driver asks about a parking space. Number the lines from 1 to 7.",
+      "lines": [
+        "Entschuldigung, darf ich hier parken?",
+        "Nein, das ist Frau Brauns Parkplatz.",
+        "Und wo ist der Parkplatz für Besucher?",
+        "Hinter dem Haus. Er kostet zwei Euro.",
+        "Kann ich das an der Kasse bezahlen?",
+        "Ja, gleich hier. Die Parkgebühr ist zwei Euro.",
+        "Danke, das ist sehr freundlich! Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Der Wievielte?", "instruction": "Write each date as words.",
+      "head": ["the number", "say it", "the number", "say it"],
+      "rows": [
+        ["der 1. Mai", "der erste Mai", "am 3. März", { "a": "am dritten März" }],
+        ["der 4. Juni", { "a": "der vierte Juni" }, "am 20. Juli", { "a": "am zwanzigsten Juli" }],
+        ["der 7. August", { "a": "der siebte August" }, "am 12. Oktober", { "a": "am zwölften Oktober" }],
+        ["der 2. Dezember", { "a": "der zweite Dezember" }, "am 9. Januar", { "a": "am neunten Januar" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Auto", "Wo", "ist", "Toms", "?"], "answer": "Wo ist Toms Auto?" },
+        { "tiles": ["ist", "am", "Lenas", "zwanzigsten", "Party", "Mai", "."], "answer": "Lenas Party ist am zwanzigsten Mai." },
+        { "tiles": ["fährt", "Anna", "Am", "nach", "wievielten", "Hamburg", "?"], "answer": "Am wievielten fährt Anna nach Hamburg?" },
+        { "tiles": ["bezahlen", "wir", "Am", "Freitag", "die", "Rechnung", "."], "answer": "Am Freitag bezahlen wir die Rechnung." },
+        { "tiles": ["melde", "ich", "Liebe", "Anna", ",", "mich", "bald", "."], "answer": "Liebe Anna, ich melde mich bald." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Anlage", "dritten", "Toms", "Ihnen", "Grüßen", "geehrte"],
+      "text": "Sehr {1} Frau Weber, ich schreibe {2}, weil ich eine Versicherung brauche. Ich habe am {3} Mai {4} Auto gekauft. Die Kopie vom Kaufvertrag hänge ich als {5} an. Mit freundlichen {6}, Lena Roth",
+      "answers": ["geehrte", "Ihnen", "dritten", "Toms", "Anlage", "Grüßen"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["tanken", "bremsen", "überholen", "Ampel"], "answer": "Ampel" },
+        { "words": ["Motor", "Reifen", "Kofferraum", "Versicherung"], "answer": "Versicherung" },
+        { "words": ["Liebe", "Lieber", "Sehr geehrte", "Mit freundlichen Grüßen"], "answer": "Mit freundlichen Grüßen" },
+        { "words": ["Betreff", "Anlage", "Anrede", "Tankstelle"], "answer": "Tankstelle" },
+        { "words": ["Annas", "Toms", "Lenas", "Ihre"], "answer": "Ihre" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Termin", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Max! Hast du an die Versicherung geschrieben?" },
+        { "who": "Max", "de": "Ja, gestern. Die Anrede war „Sehr geehrte Damen und Herren“." },
+        { "who": "Lena", "de": "Gut! Und wann ist dein Termin?" },
+        { "who": "Max", "de": "Am 12. Mai. Aber ich habe keinen Parkplatz." },
+        { "who": "Lena", "de": "Du kannst Annas Parkplatz nehmen. Sie ist nicht da." },
+        { "who": "Max", "de": "Danke! Ich bringe Kuchen mit." }
+      ],
+      "items": [
+        { "de": "Max hat an die Versicherung geschrieben.", "answer": true },
+        { "de": "Die Anrede war „Liebe Damen und Herren“.", "answer": false },
+        { "de": "Der Termin ist am zwölften Mai.", "answer": true },
+        { "de": "Anna ist da.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Ampel", "Motor", "Schild", "Rechnung", "Schlüssel", "Datum", "Tankstelle", "Vertrag", "Auto", "Unterschrift", "Reifen", "Kennzeichen"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 1, 0, 2, 1, 0, 2, 1, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schild", "image": "schild" }, { "de": "Lastwagen", "image": "kipplaster" }, { "de": "Fahrer", "image": "fahrer" },
+        { "de": "Motor", "image": "motor" }, { "de": "Reifen", "image": "reifen" }, { "de": "Stau", "image": "stau" },
+        { "de": "Ampel", "image": "cpd_ampel" }, { "de": "Rechnung", "image": "rechnung" }, { "de": "Vertrag", "image": "vertrag" },
+        { "de": "Baum", "image": "cpd_baum" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Das Parkticket", "instruction": "Read the ticket and fill in the boxes.",
+      "text": "Parkplatz am See. Das Kennzeichen ist HH-AB 123. Sie kommen am 14. Juli an und parken bis zum 18. Juli. Die Parkgebühr ist 12 Euro. Bitte bezahlen Sie an der Kasse.",
+      "fields": [
+        { "label": "Kennzeichen", "answer": "HH-AB 123" },
+        { "label": "Anreise", "answer": "am 14. Juli" },
+        { "label": "Parken bis", "answer": "bis zum 18. Juli" },
+        { "label": "Parkgebühr", "answer": "12 Euro" },
+        { "label": "Wo bezahlt man?", "answer": "an der Kasse" }
+      ],
+      "own": "Dein Ticket" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German. When you see Sie, write to an office.",
+      "items": [
+        { "prompt": "That is Tom’s key.", "answer": "Das ist Toms Schlüssel." },
+        { "prompt": "Today is the seventh of July.", "answer": "Heute ist der siebte Juli." },
+        { "prompt": "Could you please send me the contract? (Sie)", "answer": "Könnten Sie mir bitte den Vertrag schicken?" },
+        { "prompt": "I am sending you the copy. (Sie)", "answer": "Ich schicke Ihnen die Kopie." },
+        { "prompt": "Lena’s car is old but reliable.", "answer": "Lenas Auto ist alt, aber zuverlässig." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: in a name with -s, in a date, in a polite letter phrase (du or Sie) or in a closing. Write the line correctly.",
+      "items": [
+        { "prompt": "Das ist Anna’s Auto.", "answer": "Das ist Annas Auto." },
+        { "prompt": "Heute ist der dritten März.", "answer": "Heute ist der dritte März." },
+        { "prompt": "Sehr geehrter Herr Braun, vielen Dank für deine E-Mail.", "answer": "Sehr geehrter Herr Braun, vielen Dank für Ihre E-Mail." },
+        { "prompt": "Mit freundlichen Grüße, Max Bell", "answer": "Mit freundlichen Grüßen, Max Bell" },
+        { "prompt": "Die Schule beginnt am erste September.", "answer": "Die Schule beginnt am ersten September." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that this is Anna’s car.", "answer": "Das ist Annas Auto." },
+        { "cue": "Ask what the date is today.", "answer": "Der Wievielte ist heute?" },
+        { "cue": "Say that you are coming on the twelfth of May.", "answer": "Ich komme am zwölften Mai." },
+        { "cue": "Say that you will be in touch soon.", "answer": "Ich melde mich bald." },
+        { "cue": "Tell an office that you have received their e-mail.", "answer": "Ich habe Ihre E-Mail erhalten." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Wessen Auto steht vor dem Haus? Und wann hast du Geburtstag?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Das Auto vor dem Haus ist" },
+        { "before": "Mein Geburtstag ist am" },
+        { "before": "Ich schicke dir bald" }
+      ],
+      "model": "Das Auto vor dem Haus ist Toms Auto. Mein Geburtstag ist am zwölften Mai. Ich schicke dir bald eine Einladung." }
+  ]
+}

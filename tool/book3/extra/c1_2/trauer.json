@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [1, 3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Tür der Kapelle", "instruction": "Eine Nachbarin spricht mit Lena. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Lena, mein herzliches Beileid. Es tut mir so leid.",
+        "Danke, dass Sie gekommen sind. Das bedeutet uns viel.",
+        "Dein Großvater war ein guter Nachbar. Wir werden ihn sehr vermissen.",
+        "Ja, das war er. Er hat oft von Ihnen gesprochen.",
+        "Wenn du etwas brauchst, melde dich bitte.",
+        "Das mache ich. Kommen Sie nachher noch mit zum Kaffee?",
+        "Sehr gern. Ich bin in Gedanken bei euch allen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Sie oder du?", "instruction": "Schreib die fehlende Form. Bleib bei der Anrede, die zur Spalte gehört. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Sie", "du"],
+      "rows": [
+        ["Ich bin in Gedanken bei Ihnen.", "Ich bin in Gedanken bei dir."],
+        ["Wenn Sie etwas brauchen,", { "a": "Wenn du etwas brauchst," }],
+        ["Rufen Sie mich an.", { "a": "Ruf mich an." }],
+        ["Ihre Anteilnahme", { "a": "deine Anteilnahme" }],
+        [{ "a": "Wie geht es Ihnen?" }, "Wie geht es dir?"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem er entschlafen war, kamen die Nachbarn zusammen. → Nach seinem Tod …", "answer": "Nach seinem Tod kamen die Nachbarn zusammen." },
+        { "prompt": "Dass er friedlich entschlafen ist, ist ein tröstlicher Gedanke. → Sein friedlicher …", "answer": "Sein friedlicher Tod ist ein tröstlicher Gedanke." },
+        { "prompt": "Nach der Beisetzung des Vaters lädt die Familie zum Kaffee ein. → Nachdem man …", "answer": "Nachdem man den Vater beigesetzt hat, lädt die Familie zum Kaffee ein." },
+        { "prompt": "Die Trauergemeinde, die sich vor der Kapelle versammelt hat, schweigt. → Die vor der Kapelle …", "answer": "Die vor der Kapelle versammelte Trauergemeinde schweigt." },
+        { "prompt": "Als die Rede zu Ende war, wurde es still. → Nach dem Ende …", "answer": "Nach dem Ende der Rede wurde es still." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Karte an Lena", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Beileid", "bei", "vermissen", "entschlafen", "doch", "brauchst", "seiner", "in"],
+      "text": "Liebe Lena, mein herzliches {1} zum Tod deines Großvaters. Ich bin in Gedanken {2} dir und deiner Familie. Heinz war uns am Stammtisch ein treuer Weggefährte, und wir werden ihn sehr {3}. Dass er im Kreise der Familie friedlich {4} ist, ist ein tröstlicher Gedanke. Mir fehlen die Worte, {5} ich möchte dir sagen: Wenn du etwas {6}, melde dich bitte. Wir gedenken {7} {8} stiller Trauer.",
+      "answers": ["Beileid", "bei", "vermissen", "entschlafen", "doch", "brauchst", "seiner", "in"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz in der Form, die im Anfang steht. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wenn Sie etwas brauchen, rufen Sie mich an. → Wenn du …", "answer": "Wenn du etwas brauchst, ruf mich an." },
+        { "prompt": "Man sagt, dass er zu Hause friedlich eingeschlafen ist. → Er soll …", "answer": "Er soll zu Hause friedlich eingeschlafen sein." },
+        { "prompt": "Vermutlich war er nicht allein. → Er dürfte …", "answer": "Er dürfte nicht allein gewesen sein." },
+        { "prompt": "Man bestattet ihn im engsten Familienkreis. → Er wird …", "answer": "Er wird im engsten Familienkreis bestattet." },
+        { "prompt": "Wir denken in stiller Trauer an ihn. → In stiller Trauer gedenken …", "answer": "In stiller Trauer gedenken wir seiner." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Beisetzung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Lena, ich habe es eben erst erfahren. Mein herzliches Beileid zum Tod von Heinz. Mir fehlen die Worte." },
+        { "who": "Lena", "de": "Danke, Maya. Es war ein stiller Tag. Max hat gesprochen, ganz ohne Zettel." },
+        { "who": "Maya", "de": "Ich wäre gern gekommen, aber ich war noch in Leipzig. Wie geht es dir?" },
+        { "who": "Lena", "de": "Es geht. Kommst du am Samstag zum Kaffee bei meinen Eltern?" },
+        { "who": "Maya", "de": "Sehr gern. Soll ich etwas mitbringen?" },
+        { "who": "Lena", "de": "Nur dich. Und vielleicht einen Kuchen." }
+      ],
+      "items": [
+        { "de": "Maya war bei der Beisetzung dabei.", "answer": false },
+        { "de": "Max hat seine Rede mit einem Zettel gehalten.", "answer": false },
+        { "de": "Maya ist zum Kaffee eingeladen.", "answer": true },
+        { "de": "Maya hat vom Tod erst nach der Beisetzung erfahren.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Wir gedenken seiner.", "Mir fehlen die Worte.", "im Kreise der Familie", "in stiller Trauer", "Glück auf"],
+      "right": ["Ich weiß nicht, was ich sagen soll.", "ein Gruß der Bergleute, auch zum Abschied", "leise und ohne viele Worte traurig", "Wir erinnern uns an ihn.", "nur mit der eigenen Familie"],
+      "answers": [3, 0, 4, 2, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Beileid", "cue": "Das Wort, das man der Familie an der Tür sagt." },
+        { "de": "Trauer", "cue": "Das tiefe Gefühl, wenn ein Mensch fehlt, den man liebt." },
+        { "de": "Nachruf", "cue": "Ein Text in der Zeitung, der an einen Menschen erinnert, der gestorben ist." },
+        { "de": "Mitgefühl", "cue": "Man spürt es, wenn es einem anderen schlecht geht." },
+        { "de": "Erinnerung", "cue": "Was im Kopf bleibt, wenn jemand nicht mehr da ist." },
+        { "de": "Beisetzung", "cue": "Die Feier am Grab; die ersten drei Buchstaben sind die von „Beileid“." },
+        { "de": "Kerze", "cue": "Sie brennt leise und gibt warmes Licht." },
+        { "de": "Kirche", "cue": "Ein großes Haus mit Turm, in dem man betet." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Es wird gebeten, Kerzen vor dem Verlassen des Friedhofs zu löschen. (Nachricht an einen Freund, du) → Lösche bitte die Kerzen, bevor du …", "answer": "Lösche bitte die Kerzen, bevor du den Friedhof verlässt." },
+        { "prompt": "Bitte beachten Sie diese Ordnung. (Schild am Eingang, mit „ist zu“) → Diese Ordnung ist …", "answer": "Diese Ordnung ist zu beachten." },
+        { "prompt": "Bleib bitte ruhig. (Schild am Friedhof, förmlich) → Es wird gebeten, Ruhe …", "answer": "Es wird gebeten, Ruhe zu bewahren." },
+        { "prompt": "Bitte melden Sie sich, wenn Sie Hilfe brauchen. (Nachricht an einen Freund, du) → Melde dich bitte, …", "answer": "Melde dich bitte, wenn du Hilfe brauchst." },
+        { "prompt": "Er ist im Kreise der Familie friedlich entschlafen. (Nachricht an einen Freund, ohne Umschreibung) → Er ist im Kreise der Familie friedlich …", "answer": "Er ist im Kreise der Familie friedlich gestorben." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Wir gedenken", "options": ["des", "dem"], "after": "Verstorbenen in stiller Trauer.", "answer": "des" },
+        { "before": "Die Trauergemeinde", "options": ["versammelt", "versammeln"], "after": "sich vor der Kapelle.", "answer": "versammelt" },
+        { "before": "Wie mir erzählt wurde,", "options": ["soll", "dürfte"], "after": "er friedlich eingeschlafen sein.", "answer": "soll" },
+        { "before": "Die Nachbarn", "options": ["stehen", "setzen"], "after": "der Familie in diesen Tagen bei.", "answer": "stehen" },
+        { "before": "Uns", "options": ["fehlen", "fehlt"], "after": "seine Geschichten.", "answer": "fehlen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler in der Grammatik oder in der Anrede. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wir gedenken ihm in stiller Trauer.", "answer": "Wir gedenken seiner in stiller Trauer." },
+        { "prompt": "Sehr geehrte Frau Weber, es tut mir so leid, ich bin in Gedanken bei dir.", "answer": "Sehr geehrte Frau Weber, es tut mir so leid, ich bin in Gedanken bei Ihnen." },
+        { "prompt": "Wenn du etwas brauchen, melde dich bitte.", "answer": "Wenn du etwas brauchst, melde dich bitte." },
+        { "prompt": "Sein Vermächtnis ist der Stammtisch, die er gründete.", "answer": "Sein Vermächtnis ist der Stammtisch, den er gründete." },
+        { "prompt": "Wie ich gehört habe, will Heinz friedlich eingeschlafen sein.", "answer": "Wie ich gehört habe, soll Heinz friedlich eingeschlafen sein." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du stehst mit der Familie vor der Kapelle. Sprich dein Beileid aus.", "answer": "Mein herzliches Beileid. Es tut mir so leid." },
+        { "cue": "Eine Freundin hat jemanden verloren. Dir fehlen die Worte, und das sagst du ehrlich. Sag ihr dann, wie sie sich bei dir melden kann.", "answer": "Mir fehlen die Worte. Wenn du etwas brauchst, melde dich bitte." },
+        { "cue": "Du schreibst eine Karte an eine Familie, zu der du Sie sagst. Wähle die förmliche Schlusszeile.", "answer": "Mit aufrichtiger Anteilnahme." },
+        { "cue": "Du sprichst am Stammtisch über Heinz. Sag, wie sehr er fehlen wird. Fang an: Wir werden …", "answer": "Wir werden ihn am Stammtisch sehr vermissen." },
+        { "cue": "Du beginnst die Trauerrede mit einer Wendung der Anteilnahme. Fang an: In stiller Trauer …", "answer": "In stiller Trauer gedenken wir seiner." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Braucht eine Trauerrede schöne Wörter, oder genügen wenige? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Ansicht, dass" },
+        { "before": "Ein Beispiel dafür ist, dass" },
+        { "before": "Man könnte einwenden, dass" },
+        { "before": "Abschließend lässt sich sagen, dass" }
+      ],
+      "model": "Ich vertrete die Ansicht, dass in einer Trauerrede wenige, ehrliche Worte mehr bewirken als viele schöne. Ein Beispiel dafür ist, dass die Trauergemeinde bei Max' kurzen Sätzen ganz still wurde. Man könnte einwenden, dass ein Abschied auch eine feste Form braucht. Abschließend lässt sich sagen, dass beides nebeneinander bestehen kann: die Form für den Rahmen, die wenigen Worte für das Gefühl." }
+  ]
+}

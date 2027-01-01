@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 4], "rule2": [1, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Bei der Einschreibung", "instruction": "Eine junge Frau möchte sich an der Uni einschreiben. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag! Ich habe vor, mich für ein Studium einzuschreiben.",
+        "Guten Tag. Für welches Fach?",
+        "Für Medizin. Ich habe schon versucht, Sie anzurufen, aber ich habe keine Antwort bekommen.",
+        "Das tut mir leid. Um sich einzuschreiben, brauchen Sie Ihren Pass und Ihre Unterlagen.",
+        "Ich habe leider vergessen, die Unterlagen einzureichen.",
+        "Kein Problem. Schicken Sie sie mir bis Freitag per Mail.",
+        "Das mache ich. Vielen Dank für Ihre Zeit!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Mit zu", "instruction": "Schreib das Verb mit zu. Bei trennbaren Verben steht zu in der Mitte.",
+      "head": ["Verb", "mit zu", "Verb", "mit zu"],
+      "rows": [
+        ["lernen", "zu lernen", "aufstehen", "aufzustehen"],
+        ["schreiben", { "a": "zu schreiben" }, "anrufen", { "a": "anzurufen" }],
+        ["suchen", { "a": "zu suchen" }, "einkaufen", { "a": "einzukaufen" }],
+        ["treffen", { "a": "zu treffen" }, "aufhören", { "a": "aufzuhören" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["zu", "Ich", "Göttingen", ",", "vor", "in", "habe", "studieren", "."], "answer": "Ich habe vor, in Göttingen zu studieren." },
+        { "tiles": ["Lena", "vergessen", ",", "Hausarbeit", "einzureichen", "ihre", "hat", "."], "answer": "Lena hat vergessen, ihre Hausarbeit einzureichen." },
+        { "tiles": ["Um", "lernt", "Prüfung", "zu", "bestehen", ",", "viel", "die", "Max", "."], "answer": "Um die Prüfung zu bestehen, lernt Max viel." },
+        { "tiles": ["Maya", "geht", "Bibliothek", ",", "in", "um", "die", "zu", "lernen", "."], "answer": "Maya geht in die Bibliothek, um zu lernen." },
+        { "tiles": ["Text", ",", "Max", "zu", "etwas", "ohne", "den", "liest", "verstehen", "."], "answer": "Max liest den Text, ohne etwas zu verstehen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Mayas Plan", "instruction": "Schreib jede Form aus dem Kasten in die passende Lücke.",
+      "bank": ["zu studieren", "einzuschreiben", "zu bestehen", "mitzuschreiben", "zu pauken", "vorzutragen", "zu schwänzen", "durchzufallen"],
+      "text": "Maya hat vor, Medizin {1}. Dafür muss sie sich noch bewerben, und es ist nicht leicht, sich {2}. In der Vorlesung versucht sie, alles {3}, denn der Professor spricht sehr schnell. Vor jeder Prüfung hat sie keine Lust, die ganze Nacht Vokabeln {4}. Aber sie hofft, die Klausur {5}, und sie hat Angst, {6}. Im Seminar muss sie ein Referat halten: Es ist schwer, vor vielen Leuten {7}. Ihre Freundin Paula ist anders. Sie hat nie versucht, eine Vorlesung {8}.",
+      "answers": ["zu studieren", "einzuschreiben", "mitzuschreiben", "zu pauken", "zu bestehen", "durchzufallen", "vorzutragen", "zu schwänzen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Mach aus zwei Sätzen einen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich lerne jeden Tag. Das ist mein Plan. → Ich habe vor, …", "answer": "Ich habe vor, jeden Tag zu lernen." },
+        { "prompt": "Paula steht früh auf. Sie versucht es. → Paula versucht, …", "answer": "Paula versucht, früh aufzustehen." },
+        { "prompt": "Ich möchte lernen. Darum gehe ich in die Bibliothek. → Ich gehe in die Bibliothek, um …", "answer": "Ich gehe in die Bibliothek, um zu lernen." },
+        { "prompt": "Jonas geht. Er zahlt nicht. → Jonas geht, ohne …", "answer": "Jonas geht, ohne zu zahlen." },
+        { "prompt": "Max hat mich nicht angerufen. Er hat es vergessen. → Max hat vergessen, …", "answer": "Max hat vergessen, mich anzurufen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wer hat Zeit?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hast du Lust, heute Abend auszugehen?" },
+        { "who": "Lena", "de": "Leider nicht. Ich habe vor, meine Hausarbeit heute fertig zu schreiben." },
+        { "who": "Max", "de": "Aber die Abgabe ist doch erst am Freitag!" },
+        { "who": "Lena", "de": "Ja, aber ich versuche, früh fertig zu sein, um am Wochenende frei zu haben." },
+        { "who": "Max", "de": "Dann hast du am Samstag Zeit?" },
+        { "who": "Lena", "de": "Ja, ich habe schon angefangen, Pläne zu machen. Paula kommt auch!" }
+      ],
+      "items": [
+        { "de": "Lena geht heute Abend nicht aus.", "answer": true },
+        { "de": "Die Abgabe der Hausarbeit ist heute.", "answer": false },
+        { "de": "Lena möchte am Wochenende frei haben.", "answer": true },
+        { "de": "Lena hat am Samstag keine Lust auszugehen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Nomen und dem Verb, das dazu passt.",
+      "left": ["eine Prüfung", "die Vorlesung", "ein Referat", "Vokabeln", "sich für Medizin"],
+      "right": ["vortragen", "pauken", "bestehen", "schwänzen", "einschreiben"],
+      "answers": [2, 3, 0, 1, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vorlesung", "cue": "Ein Professor spricht, und viele Studenten hören zu und schreiben mit." },
+        { "de": "Klausur", "cue": "Eine schriftliche Prüfung an der Uni." },
+        { "de": "Referat", "cue": "Ein Student steht vor der Gruppe und erklärt ein Thema, zum Beispiel das Klima." },
+        { "de": "Seminar", "cue": "Eine kleine Gruppe von Studenten redet mit dem Professor über ein Thema." },
+        { "de": "Abschluss", "cue": "Das, was du am Ende vom Studium bekommst." },
+        { "de": "Stundenplan", "cue": "Eine Liste: Was hast du wann in der Woche?" },
+        { "de": "Mensa", "cue": "Hier essen die Studenten mittags." },
+        { "de": "Hörsaal", "cue": "Ein sehr großer Raum, in dem viele Studenten sitzen, wenn der Professor spricht." },
+        { "de": "Stipendium", "cue": "Geld, das ein Student bekommt, damit er studieren kann." },
+        { "de": "Bibliothek", "cue": "Hier stehen viele Bücher, und man liest sie leise." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Bitte lies die Regeln an der Tür.", "answer": "Bitte lesen Sie die Regeln an der Tür." },
+        { "prompt": "Haben Sie vor, heute in die Bibliothek zu gehen?", "answer": "Hast du vor, heute in die Bibliothek zu gehen?" },
+        { "prompt": "Vergiss nicht, die Tür zuzumachen.", "answer": "Vergessen Sie nicht, die Tür zuzumachen." },
+        { "prompt": "Versuchen Sie, leise zu sein.", "answer": "Versuch, leise zu sein." },
+        { "prompt": "Hast du Zeit, mir zu helfen?", "answer": "Haben Sie Zeit, mir zu helfen?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Mit zu oder ohne zu?", "instruction": "Kreise die richtige Form ein.",
+      "items": [
+        { "before": "Er hat aufgehört, Kaffee", "options": ["zu trinken", "trinken"], "after": ".", "answer": "zu trinken" },
+        { "before": "Lena möchte heute Abend", "options": ["ausgehen", "auszugehen"], "after": ".", "answer": "ausgehen" },
+        { "before": "Jonas geht zur Vorlesung,", "options": ["um", "ohne"], "after": "ein Wort zu verstehen.", "answer": "ohne" },
+        { "before": "Es ist wichtig, die Regeln", "options": ["zu lesen", "lesen"], "after": ".", "answer": "zu lesen" },
+        { "before": "Ich höre den Professor", "options": ["sprechen", "zu sprechen"], "after": ".", "answer": "sprechen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler bei zu, um oder ohne. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich habe vor, Medizin studieren.", "answer": "Ich habe vor, Medizin zu studieren." },
+        { "prompt": "Sie hat vergessen, die Tür zu zumachen.", "answer": "Sie hat vergessen, die Tür zuzumachen." },
+        { "prompt": "Ich muss heute noch zu lernen.", "answer": "Ich muss heute noch lernen." },
+        { "prompt": "Um die Prüfung bestehen, lernt Paula viel.", "answer": "Um die Prüfung zu bestehen, lernt Paula viel." },
+        { "prompt": "Jonas geht in die Mensa, für Leute zu treffen.", "answer": "Jonas geht in die Mensa, um Leute zu treffen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was du nächstes Jahr vorhast.", "answer": "Ich habe vor, im Herbst ein Studium anzufangen." },
+        { "cue": "Erkläre, warum du in die Bibliothek gehst.", "answer": "Ich gehe in die Bibliothek, um zu lernen." },
+        { "cue": "Du wolltest gestern deine Unterlagen einreichen. Es ist nicht passiert. Sag es.", "answer": "Ich habe leider vergessen, meine Unterlagen einzureichen." },
+        { "cue": "Sag, was für dich am Morgen schwer ist.", "answer": "Es ist schwer, früh aufzustehen." },
+        { "cue": "Du bist gestern aus dem Haus gegangen und hast nichts gegessen. Sag es in einem Satz.", "answer": "Ich bin gestern gegangen, ohne etwas zu essen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Braucht man ein Studium, um einen guten Job zu finden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass nicht jeder ein Studium braucht. Einerseits verdienen viele Menschen mit Erfahrung sehr gut. Ein Beispiel: Um Arzt zu werden, muss man Medizin studieren, aber für viele andere Jobs braucht man kein Studium. Deshalb sollte jeder versuchen, einen Job zu finden, der zu ihm passt." }
+  ]
+}

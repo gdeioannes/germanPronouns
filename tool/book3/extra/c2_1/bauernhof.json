@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Vor dem Redaktionsschluss", "instruction": "Vroni spricht mit ihrem Redakteur über die Reportage. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Vroni. Hast du die Reportage vom Hof schon fertig?",
+        "Fast. Mir fehlt noch eine zweite Quelle für die Zahl von zwölf Prozent.",
+        "Wendt sagt doch, seine Kühe gäben mehr Milch. Reicht das nicht?",
+        "Nein. Das ist eine Behauptung, kein Beleg. Ich will sie gegenprüfen.",
+        "Dann ruf den Tierarzt an. Und schreib bitte im Konjunktiv.",
+        "Natürlich. Sonst glaubt der Leser, ich hielte es für bewiesen.",
+        "Gut. Bis zwölf Uhr liegt der Text bei mir."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Indikativ zum Konjunktiv I", "instruction": "Schreib die Form, die in einem Bericht steht. Die erste Zeile zeigt dir das Muster.",
+      "head": ["direkt", "berichtet", "direkt", "berichtet"],
+      "rows": [
+        ["er ist", "er sei", "sie haben", "sie hätten"],
+        ["er hat", { "a": "er habe" }, "sie sind", { "a": "sie seien" }],
+        ["er wird", { "a": "er werde" }, "er war", { "a": "er sei gewesen" }],
+        ["er kann", { "a": "er könne" }, "er ist gekommen", { "a": "er sei gekommen" }],
+        ["er gibt", { "a": "er gebe" }, "sie geben", { "a": "sie gäben" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mach aus dem Satz mit „sagen“ einen Satz mit einer Quellenangabe, oder aus dem Nebensatz ein Nomen. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wendt sagt, die Musik wirke beruhigend. → Laut Wendt …", "answer": "Laut Wendt wirkt die Musik beruhigend." },
+        { "prompt": "Der Tierarzt sagt, die Kuh sei taub. → Dem Tierarzt zufolge …", "answer": "Dem Tierarzt zufolge ist die Kuh taub." },
+        { "prompt": "Wendt gibt an, er kenne seine Tiere. → Nach eigener Aussage …", "answer": "Nach eigener Aussage kennt Wendt seine Tiere." },
+        { "prompt": "Dass die Milchleistung gestiegen ist, ist unstrittig. → Die gestiegene …", "answer": "Die gestiegene Milchleistung ist unstrittig." },
+        { "prompt": "Weil Vroni jede Zahl gegenprüft, ist ihre Reportage glaubwürdig. → Dank der Gegenprüfung …", "answer": "Dank der Gegenprüfung jeder Zahl ist ihre Reportage glaubwürdig." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Wer sagt das?", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Laut", "so", "räumt", "sei", "habe", "hätten", "zufolge", "dementiert"],
+      "text": "{1} der Darstellung des Landwirts steigt die Milchleistung seit dem Frühjahr. Die Musik im Stall sei der Grund, {2} Wendt. Der Tierarzt widerspricht: Die beste Kuh des Hofes sei taub. Wendt {3} ein, die Wirkung {4} nicht nachgewiesen. Er {5} aber nichts falsch gemacht, und seine Tiere {6} es trotzdem gespürt. Dem Hersteller des Radios {7} war das Gerät nie defekt. Die Firma {8} den Vorwurf, das Gerät sei schuld.",
+      "answers": ["Laut", "so", "räumt", "sei", "habe", "hätten", "zufolge", "dementiert"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Gib die Aussage wieder, wie es in einer Reportage steht. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wendt sagt: „Die Musik beruhigt die Kühe.“ → Die Musik …", "answer": "Die Musik beruhige die Kühe, so Wendt." },
+        { "prompt": "Die Tierärzte sagen: „Wir haben das nie bestätigt.“ → Die Tierärzte sagen, sie …", "answer": "Die Tierärzte sagen, sie hätten das nie bestätigt." },
+        { "prompt": "Wendt sagt: „Es ist nicht bewiesen.“ Er gibt es zu. → Wendt räumt ein, …", "answer": "Wendt räumt ein, es sei nicht bewiesen." },
+        { "prompt": "Der Tierarzt sagt: „Gestern war die Kuh noch gesund.“ → Der Tierarzt sagte, am Vortag …", "answer": "Der Tierarzt sagte, am Vortag sei die Kuh noch gesund gewesen." },
+        { "prompt": "Die Werbung sagt: „Unsere Kühe sind glücklich.“ Ich glaube das nicht. → Die Werbung behauptet, …", "answer": "Die Werbung behauptet, ihre Kühe seien glücklich." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Behauptet oder betont?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Vroni",
+      "lines": [
+        { "who": "Timo", "de": "Der Tierarzt hat zurückgerufen. Die Berta sei seit 2019 taub, sagt er. Das habe er Wendt damals schon gesagt." },
+        { "who": "Vroni", "de": "Und was sagt Wendt dazu?" },
+        { "who": "Timo", "de": "Er behauptet, sie reagiere auf Mozart. Die Milchleistung, so Wendt, sei trotzdem gestiegen." },
+        { "who": "Vroni", "de": "Dann schreibe ich „behauptet“. Bei „betont“ würde der Leser meinen, ich stünde auf seiner Seite." },
+        { "who": "Timo", "de": "Und die zwölf Prozent?" },
+        { "who": "Vroni", "de": "Die kennen wir nur von ihm. Ohne zweite Quelle bleibt die Zahl im Konjunktiv." }
+      ],
+      "items": [
+        { "de": "Vroni hält Wendts Zahl für gesichert.", "answer": false },
+        { "de": "Die Zahl von zwölf Prozent stammt bisher nur von Wendt.", "answer": true },
+        { "de": "Vroni wählt „behauptet“, weil „betont“ zu viel Zustimmung ausdrücken würde.", "answer": true },
+        { "de": "Der Tierarzt ist sich nicht sicher, ob die Berta taub ist.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["etwas mit Vorsicht genießen", "etwas vom Hörensagen kennen", "eine Zeitungsente", "die Gerüchteküche", "Zitate zurechtbiegen"],
+      "right": ["Ort, an dem sich Geschichten ohne Beleg verbreiten", "nicht selbst erlebt, nur weitererzählt", "so lange ändern, bis es zur eigenen Meinung passt", "eine falsche Meldung in der Zeitung", "vorsichtig bleiben und nicht alles glauben"],
+      "answers": [4, 1, 3, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Scheune", "cue": "Ein großes Gebäude auf dem Hof, in dem nach der Ernte das Heu liegt." },
+        { "de": "Tierarzt", "cue": "Er behandelt Kühe und Schweine, wenn sie krank sind." },
+        { "de": "Zitat", "cue": "Ein Satz, den jemand gesagt hat und den man wörtlich wiedergibt." },
+        { "de": "Weide", "cue": "Hier fressen die Kühe im Sommer Gras, draußen unter dem Himmel." },
+        { "de": "Landwirt", "cue": "Diese Person arbeitet auf einem Hof mit Feldern und Tieren." },
+        { "de": "Behauptung", "cue": "Man sagt es, aber man hat keinen Beweis dafür." },
+        { "de": "Hofladen", "cue": "Hier kauft man Käse und Eier direkt vom Bauern." },
+        { "de": "Reportage", "cue": "Ein langer Zeitungstext von einem Ort, an dem die Autorin selbst gewesen ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Milch ist täglich frisch. (Bericht einer Zeitung, die nur wiedergibt, was die Werbung sagt) → Die Milch sei …", "answer": "Die Milch sei täglich frisch, so die Werbung." },
+        { "prompt": "Die Kühe sind glücklich. (Zeitung, die dem Hof nicht glaubt) → Der Hof behauptet, …", "answer": "Der Hof behauptet, die Kühe seien glücklich." },
+        { "prompt": "Bring bitte deine Flasche mit. (Schild am Automaten, Sie) → Bitte bringen Sie …", "answer": "Bitte bringen Sie Ihre Flasche mit." },
+        { "prompt": "Laut Tierarzt ist die Milch einwandfrei. (Zeitungsbericht, mit „sagen“) → Der Tierarzt sagt, …", "answer": "Der Tierarzt sagt, die Milch sei einwandfrei." },
+        { "prompt": "Rund um die Uhr geöffnet (Schild, als ganzer Satz) → Der Hofladen …", "answer": "Der Hofladen ist rund um die Uhr geöffnet." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Kühe, so der Landwirt,", "options": ["hätten", "haben"], "after": "es gespürt.", "answer": "hätten" },
+        { "before": "Er sagt, er", "options": ["hätte", "habe"], "after": "den Tierarzt nie getroffen.", "answer": "habe" },
+        { "before": "", "options": ["Laut", "Zufolge"], "after": "dem Tierarzt ist die Kuh taub.", "answer": "Laut" },
+        { "before": "Wendt", "options": ["laut", "zufolge"], "after": "wirkt die Musik vor allem auf ältere Tiere.", "answer": "zufolge" },
+        { "before": "Der Hersteller", "options": ["behauptet", "bestätigt"], "after": ", die Wirkung sei erwiesen, kann es aber nicht belegen.", "answer": "behauptet" },
+        { "before": "Wendt", "options": ["räumt ein", "betont"], "after": ", die Zahl sei nicht bewiesen. Er gibt es nur ungern zu.", "answer": "räumt ein" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Form, in der Wortstellung oder in einem Wort. Schreib den Satz richtig und ändere nur, was falsch ist.",
+      "items": [
+        { "prompt": "Die Kühe, so Wendt, hätte es gespürt.", "answer": "Die Kühe, so Wendt, hätten es gespürt." },
+        { "prompt": "Zufolge dem Hersteller ist die Wirkung erwiesen.", "answer": "Dem Hersteller zufolge ist die Wirkung erwiesen." },
+        { "prompt": "Wie Wendt betonen, wirke die Musik vor allem auf ältere Tiere.", "answer": "Wie Wendt betont, wirke die Musik vor allem auf ältere Tiere." },
+        { "prompt": "Die Zahl ist unverbürgt und deshalb ohne Vorsicht zu genießen.", "answer": "Die Zahl ist unverbürgt und deshalb mit Vorsicht zu genießen." },
+        { "prompt": "Der Tierarzt sagt, dass die Kuh sei taub.", "answer": "Der Tierarzt sagt, dass die Kuh taub sei." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Dein Chef hat gesagt: „Ich habe nichts gewusst.“ Gib es neutral weiter. Fang an: Der Chef sagt, …", "answer": "Der Chef sagt, er habe nichts gewusst." },
+        { "cue": "Ein Nachbar sagt: „Meine Tomaten sind die größten im Dorf.“ Du glaubst ihm nicht. Fang an: Der Nachbar behauptet, …", "answer": "Der Nachbar behauptet, seine Tomaten seien die größten im Dorf." },
+        { "cue": "Der Tierarzt sagt: „Das Radio ist kaputt.“ Gib es förmlich mit „zufolge“ wieder.", "answer": "Dem Tierarzt zufolge ist das Radio kaputt." },
+        { "cue": "Erkläre einer Kollegin, warum Wendts Zahl im Konjunktiv stehen muss.", "answer": "Die Zahl kommt nur von ihm und ist unbelegt, deshalb steht sie im Konjunktiv." },
+        { "cue": "Ein Freund erzählt dir ein Gerücht. Sag ihm vorsichtig, dass du es nicht glaubst.", "answer": "Das kennst du nur vom Hörensagen, und ich würde es mit Vorsicht genießen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollen Zeitungen Behauptungen ohne Beleg wiedergeben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Zeitung Behauptungen ohne Beleg wiedergeben darf, wenn sie klar sagt, von wem sie stammen. Als Beleg führe ich an, dass der Leser sonst nichts davon wüsste, was im Dorf geglaubt wird. Dagegen spricht allerdings, dass schon das Wiederholen einer Behauptung sie glaubwürdiger wirken lässt, auch im Konjunktiv. Ich komme daher zu dem Schluss, dass die Zeitung jede solche Behauptung gegenprüfen oder ausdrücklich unbelegt nennen sollte." }
+  ]
+}

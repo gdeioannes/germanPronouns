@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [2, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Schalter", "instruction": "Eine Bürgerin will am Schalter einen Antrag abgeben. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen. Ich möchte diesen Antrag abgeben.",
+        "Den nehmen wir nur online entgegen. Haben Sie einen Aktivierungscode?",
+        "Nein. Wie bekomme ich den?",
+        "Den beantragen Sie online. Er kommt per Post, innerhalb von zehn Werktagen.",
+        "Und mit dem Code stelle ich dann den Antrag?",
+        "Nein, mit dem Code müssen Sie zuerst persönlich vorsprechen. Dafür brauchen Sie einen Termin, den Sie online beantragen.",
+        "Das nennt man wohl Fortschritt. Ich beantrage den Termin sofort. Auf Wiedersehen."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Amtswörter übersetzt", "instruction": "Schreib die fehlende Zelle. Die erste Zeile zeigt dir das Muster.",
+      "head": ["das Wort", "es heißt", "es heißt wirklich"],
+      "rows": [
+        ["zeitnah", "bald", "nicht heute, vielleicht nie"],
+        ["bürgernah", "nah am Bürger", { "a": "es gibt ein Formular" }],
+        ["prüfen", "untersuchen", { "a": "in die Schublade legen" }],
+        ["im Rahmen der Möglichkeiten", { "a": "so weit wir können" }, "nein"],
+        ["medienbruchfrei", "kein Medienwechsel", { "a": "ein Fax" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Nachdem Sie den Antrag eingereicht haben, erhalten Sie einen Aktivierungscode. → Nach der Einreichung …", "answer": "Nach der Einreichung Ihres Antrags erhalten Sie einen Aktivierungscode." },
+        { "prompt": "Nach dem Erhalt des Aktivierungscodes muss man persönlich vorsprechen. → Nachdem man …", "answer": "Nachdem man den Aktivierungscode erhalten hat, muss man persönlich vorsprechen." },
+        { "prompt": "Wenn man die Wartemarke verliert, beginnt die Wartezeit von vorn. → Bei Verlust …", "answer": "Bei Verlust der Wartemarke beginnt die Wartezeit von vorn." },
+        { "prompt": "Trotz mehrfacher Beschwerden bleibt das Formular unverändert. → Obwohl man sich mehrfach beschwert …", "answer": "Obwohl man sich mehrfach beschwert hat, bleibt das Formular unverändert." },
+        { "prompt": "Man hat das Formular ausgefüllt, und das genügt dem Amt nicht. → Das Ausfüllen …", "answer": "Das Ausfüllen des Formulars genügt dem Amt nicht." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Glosse über das Amt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["lobt", "aufs", "abgespeist", "zuständig", "druckste", "zeitnah", "überholt", "Zumutung"],
+      "text": "Die Stadtverwaltung {1} ihr neues Portal als bürgernah, und die Kolumne nimmt das Amt {2} Korn. Wer einen Antrag stellt, wird mit einer Standardfloskel {3}: Dafür sei man leider nicht {4}. Als ein Bürger nach dem Preis der Gebühr fragte, {5} der Sprecher nur herum. Die Bearbeitung erfolge {6}, hieß es, und das Problem habe sich leider {7}. Die Lösung liege ohnehin schon in der Schublade. Das ist, mit Verlaub, eine {8}, aber so schreibt es die Satire: freundlich, trocken und ohne Widerspruch.",
+      "answers": ["lobt", "aufs", "abgespeist", "zuständig", "druckste", "zeitnah", "überholt", "Zumutung"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit dem Wort oder der Wendung, die ein Amt oder ein Satiriker benutzt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir beantworten Ihre Frage bald. → Wir beantworten Ihre Frage …", "answer": "Wir beantworten Ihre Frage zeitnah." },
+        { "prompt": "Sie müssen selbst ins Amt kommen. → Sie müssen persönlich …", "answer": "Sie müssen persönlich vorsprechen." },
+        { "prompt": "Das Problem gibt es nicht mehr, weil die Zeit darüber hinweggegangen ist. → Das hat sich leider …", "answer": "Das hat sich leider überholt." },
+        { "prompt": "Die Pressestelle wollte die Panne nicht an die Öffentlichkeit lassen. → Die Pressestelle versuchte, die Panne …", "answer": "Die Pressestelle versuchte, die Panne zu vertuschen." },
+        { "prompt": "Das Amt wollte Max mit einer Standardfloskel loswerden. → Das Amt speiste Max …", "answer": "Das Amt speiste Max mit einer Standardfloskel ab." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Brief aus dem Rathaus", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Und? Hast du dem Rathaus schon geantwortet?" },
+        { "who": "Max", "de": "Per Fax. Ich habe kein Faxgerät, ich musste in einen Laden, der eins hat." },
+        { "who": "Lena", "de": "Und nimmst du die Stelle als Digitalbeauftragter an?" },
+        { "who": "Max", "de": "Sie ist ehrenamtlich. Dafür gibt es einen Stempel und ein Formular." },
+        { "who": "Lena", "de": "Und dein Aktivierungscode?" },
+        { "who": "Max", "de": "Kommt zeitnah. Ich stelle schon mal einen Stuhl in den Flur." }
+      ],
+      "items": [
+        { "de": "Max hat dem Rathaus per E-Mail geantwortet.", "answer": false },
+        { "de": "Max besitzt zu Hause kein Faxgerät.", "answer": true },
+        { "de": "Für die Stelle als Digitalbeauftragter bekommt Max ein Gehalt.", "answer": false },
+        { "de": "Max rechnet damit, lange auf den Code zu warten.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["aufs Korn nehmen", "abspeisen mit", "herumdrucksen", "Das hat sich leider überholt.", "Die Lösung liegt schon in der Schublade."],
+      "right": ["Man lässt sich nicht klar auf eine Antwort ein.", "Man wird mit einer Floskel statt mit einer Antwort bedient.", "Man macht sich über etwas lustig.", "Die Sache ist durch die Zeit erledigt.", "Es gibt sie, aber sie wird nicht angewendet."],
+      "answers": [2, 1, 0, 3, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Floskel", "cue": "Eine Wendung, die höflich klingt, aber nichts bedeutet." },
+        { "de": "Pointe", "cue": "Der überraschende Schluss eines Witzes." },
+        { "de": "Schalter", "cue": "Dahinter sitzt im Amt jemand und nimmt Papiere an." },
+        { "de": "Formular", "cue": "Darin trägt man Name und Anschrift ein, Kästchen für Kästchen." },
+        { "de": "Antrag", "cue": "Schriftliche Bitte an ein Amt, etwas zu genehmigen." },
+        { "de": "Satire", "cue": "Ein Text, der mit Übertreibung etwas Schlechtes verspottet." },
+        { "de": "Farce", "cue": "Eine Angelegenheit, die so albern verläuft, dass sie wie ein schlechtes Theaterstück wirkt; das Wort kommt aus dem Französischen." },
+        { "de": "Stempel", "cue": "Ohne ihn gilt im Amt kein Papier: Er drückt ein Zeichen in Tinte darauf." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte füllen Sie das Formular mit Druckbuchstaben aus. (Zettel an einen Mitbewohner, du) → Füll das Formular bitte …", "answer": "Füll das Formular bitte mit Druckbuchstaben aus." },
+        { "prompt": "Das Formular kriegst du am Schalter. (Aushang im Rathaus an alle Bürger, Sie, Schriftsprache) → Sie erhalten …", "answer": "Sie erhalten das Formular am Schalter." },
+        { "prompt": "Den Antrag hab ich beim Aufräumen in der Schublade gefunden. (Eintrag im Protokoll, Schriftsprache, Passiv) → Der Antrag wurde …", "answer": "Der Antrag wurde beim Aufräumen in der Schublade gefunden." },
+        { "prompt": "Bitte teilen Sie mir mit, ob Sie den Antrag in der App gestellt haben. (Nachricht an eine Kollegin, du) → Sag mir bitte, ob du …", "answer": "Sag mir bitte, ob du den Antrag in der App gestellt hast." },
+        { "prompt": "Amt druckt Faltblatt über seine App (Schlagzeile, als ganzer Satz im Perfekt) → Das Amt hat …", "answer": "Das Amt hat ein Faltblatt über seine App gedruckt." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Kolumne macht die Wartezeit noch länger, als sie ist: Sie", "options": ["überzeichnet", "vertuscht"], "after": "sie.", "answer": "überzeichnet" },
+        { "before": "Der Text lobt und verspottet zugleich: Er ist", "options": ["doppelbödig", "gestelzt"], "after": ".", "answer": "doppelbödig" },
+        { "before": "Der Brief war so umständlich formuliert, dass ihn niemand verstand. Er klang", "options": ["gestelzt", "beißend"], "after": ".", "answer": "gestelzt" },
+        { "before": "Auf die Frage nach dem Preis", "options": ["druckste", "persiflierte"], "after": "der Sprecher lange herum.", "answer": "druckste" },
+        { "before": "Das Formular für das Formular klingt wie erfundene Satire, ist in manchem Amt aber reine", "options": ["Realsatire", "Überspitzung"], "after": ".", "answer": "Realsatire" },
+        { "before": "Die Pressestelle hat die Panne nie erwähnt und hofft, dass niemand sie bemerkt. Sie", "options": ["vertuscht", "persifliert"], "after": "sie.", "answer": "vertuscht" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sehr geehrter Herr Bell, wir bedanken uns für deine Nachricht.", "answer": "Sehr geehrter Herr Bell, wir bedanken uns für Ihre Nachricht." },
+        { "prompt": "Die Glosse nimmt das Amt auf dem Korn.", "answer": "Die Glosse nimmt das Amt aufs Korn." },
+        { "prompt": "Ihr Anliegen wird zeitnah bearbeiten.", "answer": "Ihr Anliegen wird zeitnah bearbeitet." },
+        { "prompt": "Das Formular für das Formular ist der reinste Realsatire.", "answer": "Das Formular für das Formular ist die reinste Realsatire." },
+        { "prompt": "Ihre Sitzung ist leider abgegangen.", "answer": "Ihre Sitzung ist leider abgelaufen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Lobe das neue Portal deiner Stadt warm und füg dann eine kurze, trockene Tatsache an.", "answer": "Das Portal ist rund um die Uhr erreichbar. Nur für Anträge nicht." },
+        { "cue": "Ein Amt schreibt: „Ihr Anliegen wird zeitnah bearbeitet.“ Erkläre einer Freundin, was das wirklich heißt.", "answer": "Das heißt: nicht heute, vielleicht nie." },
+        { "cue": "Nimm das Wort „medienbruchfrei“ wörtlich.", "answer": "Wörtlich genommen heißt medienbruchfrei: Man wechselt nie das Medium." },
+        { "cue": "Jemand findet Satire gemein. Widersprich mit einem Satz über die Überspitzung.", "answer": "Satire lebt von der Überspitzung, und gerade deshalb lacht man darüber." },
+        { "cue": "Du wartest seit Wochen auf einen Anruf vom Amt. Schreib die trockene Pointe dazu.", "answer": "Das Amt ist rund um die Uhr erreichbar, nur nie für mich." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Ist Satire über Behörden ein faires Mittel der Kritik? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass Satire über Behörden ein faires Mittel der Kritik ist. Als Beleg führe ich an, dass der Spott über die Bearbeitungsfrist den Druck auf ein Amt erhöht, die Frist zu verkürzen. Dagegen spricht allerdings, dass die Mitarbeiter am Schalter den Spott persönlich nehmen können, obwohl sie die Regeln nicht gemacht haben. Ich komme daher zu dem Schluss, dass Satire das System treffen sollte und nicht die einzelne Sachbearbeiterin." }
+  ]
+}

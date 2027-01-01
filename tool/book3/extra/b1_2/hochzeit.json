@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Trauung", "instruction": "Anna und Tim heiraten im Standesamt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Herzlich willkommen im Standesamt! Wir beginnen jetzt die Trauung von Anna und Tim.",
+        "Anna, wollen Sie Tim heiraten? Dann antworten Sie bitte mit Ja.",
+        "Ja, ich will ihn heiraten.",
+        "Und Sie, Tim, wollen Sie Anna heiraten?",
+        "Ja, ich will sie heiraten!",
+        "Dann bitte ich Sie beide und die Trauzeugen, die Urkunde zu unterschreiben.",
+        "Herzlichen Glückwunsch zur Hochzeit! Sie sind jetzt Mann und Frau."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Hätte oder wäre?", "instruction": "Schreib das Hilfsverb und das Partizip in die Lücken.",
+      "head": ["Infinitiv", "hätte / wäre", "Partizip", "Wunsch"],
+      "rows": [
+        ["kaufen", "hätte", "gekauft", "Hätte ich doch ein Geschenk gekauft!"],
+        ["kommen", { "a": "wäre" }, { "a": "gekommen" }, "… ich doch pünktlich … !"],
+        ["tanzen", { "a": "hätte" }, { "a": "getanzt" }, "… ich doch mit ihr … !"],
+        ["bleiben", { "a": "wäre" }, { "a": "geblieben" }, "… ich doch länger … !"],
+        ["heiraten", { "a": "hätte" }, { "a": "geheiratet" }, "… ich ihn doch nie … !"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["doch", "nicht", "spät", "Wäre", "gekommen", "ich", "so", "!"], "answer": "Wäre ich doch nicht so spät gekommen!" },
+        { "tiles": ["gefahren", "wir", "früher", "Zeit", "hätten", "wir", ",", "Wären", "gehabt", "."], "answer": "Wären wir früher gefahren, hätten wir Zeit gehabt." },
+        { "tiles": ["die", "Der", "küsst", "Braut", "lachende Bräutigam", "."], "answer": "Der lachende Bräutigam küsst die Braut." },
+        { "tiles": ["werfen", "Teller", "die", "Müll", "Die", "in", "den", "Gäste", "zerbrochenen", "."], "answer": "Die Gäste werfen die zerbrochenen Teller in den Müll." },
+        { "tiles": ["Besen", "Max", "Hätte", "wäre", "schneller", "den", "gekauft", ",", "alles", "gegangen", "."], "answer": "Hätte Max den Besen gekauft, wäre alles schneller gegangen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Nach dem Polterabend", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["gewesen", "hätten", "wären", "gehabt", "wäre", "gekommen", "hätte", "gesagt"],
+      "text": "Liebe Anna, der Polterabend ist vorbei, und ich bin müde. Ach, {1} ich doch nur früher nach Hause gegangen! Wenn ich nicht so viel getrunken {2}, wäre ich heute fit. Und wenn die Gäste weniger Teller geworfen {3}, hätten wir weniger gefegt. Dann {4} wir schon um elf fertig gewesen. Trotzdem ist das Fest sehr schön {5}. Ich habe lange nicht so viel Spaß {6}. Frau Huber hat mir {7}: Zerbrochenes bringt Glück. Zum Glück sind alle gut nach Hause {8}. Deine Sophie",
+      "answers": ["wäre", "hätte", "hätten", "wären", "gewesen", "gehabt", "gesagt", "gekommen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib aus den Sätzen einen neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Max hat keinen Besen gekauft. → Hätte Max doch …", "answer": "Hätte Max doch einen Besen gekauft!" },
+        { "prompt": "Wir sind zu spät zur Trauung gekommen. → Wären wir doch …", "answer": "Wären wir doch nicht zu spät zur Trauung gekommen!" },
+        { "prompt": "Das Kind, das lacht, sitzt auf dem Schoß. → Das lachende …", "answer": "Das lachende Kind sitzt auf dem Schoß." },
+        { "prompt": "Die Teller, die zerbrochen sind, liegen vor der Tür. → Die zerbrochenen …", "answer": "Die zerbrochenen Teller liegen vor der Tür." },
+        { "prompt": "Ich habe Paul nicht eingeladen, und er war traurig. → Wenn ich Paul eingeladen hätte, …", "answer": "Wenn ich Paul eingeladen hätte, wäre er nicht traurig gewesen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der verpasste Polterabend", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Paul", "de": "Ich habe gehört, ihr habt den Polterabend mit hundert Leuten gefeiert?" },
+        { "who": "Max", "de": "Hundert! Hätte ich doch nur die Hälfte eingeladen. Im Hof liegen noch überall Teller." },
+        { "who": "Paul", "de": "Wäre ich doch gekommen! Aber mein Zug hatte Verspätung." },
+        { "who": "Max", "de": "Du hättest ja früher fahren können. Sophie hat übrigens gefragt, ob du ihr Trauzeuge sein willst." },
+        { "who": "Paul", "de": "Ich? Das hätte ich nie gedacht!" },
+        { "who": "Max", "de": "Dann sag Ja. Aber bring bitte einen Besen mit." }
+      ],
+      "items": [
+        { "de": "Paul war beim Polterabend dabei.", "answer": false },
+        { "de": "Max findet, dass zu viele Gäste gekommen sind.", "answer": true },
+        { "de": "Paul hat den Polterabend verpasst, weil sein Zug zu spät war.", "answer": true },
+        { "de": "Paul hatte schon lange gedacht, dass Sophie ihn fragt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["ein Geschenk", "sich Treue", "seine Worte", "dem Freund den Fehler", "sich mit Jonas"],
+      "right": ["bereuen", "verloben", "überreichen", "verzeihen", "schwören"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Standesamt", "cue": "Hier geht ein Paar hin, um offiziell zu heiraten." },
+        { "de": "Trauung", "cue": "Die Feier, bei der zwei Menschen Ja sagen." },
+        { "de": "Urkunde", "cue": "Ein Papier mit Stempel; darauf steht, dass die beiden geheiratet haben." },
+        { "de": "Torte", "cue": "Ein großer, schöner Kuchen, den es nur bei einer Feier gibt." },
+        { "de": "Ring", "cue": "Man trägt ihn am Finger, und er ist oft aus Gold." },
+        { "de": "Brautpaar", "cue": "So nennt man die zwei Menschen, die heiraten." },
+        { "de": "Sekt", "cue": "Ein Getränk wie Wein, das man zum Feiern trinkt." },
+        { "de": "Verlobung", "cue": "Das Versprechen, dass man später heiraten will." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir sagen, wann das Standesamt öffnet?", "answer": "Können Sie mir sagen, wann das Standesamt öffnet?" },
+        { "prompt": "Wir möchten im Mai heiraten. Können Sie uns einen Termin geben?", "answer": "Wir möchten im Mai heiraten. Kannst du uns einen Termin geben?" },
+        { "prompt": "Bring deinen Ausweis mit, damit wir die Trauung anmelden können.", "answer": "Bringen Sie Ihren Ausweis mit, damit wir die Trauung anmelden können." },
+        { "prompt": "Haben Sie die Urkunde schon unterschrieben?", "answer": "Hast du die Urkunde schon unterschrieben?" },
+        { "prompt": "Hättest du doch vorher angerufen, dann wärst du nicht zweimal gekommen!", "answer": "Hätten Sie doch vorher angerufen, dann wären Sie nicht zweimal gekommen!" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Hätte", "Wäre"], "after": "ich doch früher aufgestanden!", "answer": "Wäre" },
+        { "before": "Wir", "options": ["hätten", "wären"], "after": "den Zug erreicht, wenn wir früher losgefahren wären.", "answer": "hätten" },
+        { "before": "Ich sehe das", "options": ["lachende", "gelachte"], "after": "Kind auf der Treppe.", "answer": "lachende" },
+        { "before": "Das", "options": ["gekochte", "kochende"], "after": "Ei liegt schon auf dem Teller.", "answer": "gekochte" },
+        { "before": "Max", "options": ["wäre", "hätte"], "after": "lieber zu Hause geblieben.", "answer": "wäre" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Hätte ich doch früher aufgestanden!", "answer": "Wäre ich doch früher aufgestanden!" },
+        { "prompt": "Wenn er gekommen wäre, hätte wir gefeiert.", "answer": "Wenn er gekommen wäre, hätten wir gefeiert." },
+        { "prompt": "Sie fegt die zerbrechenden Teller auf.", "answer": "Sie fegt die zerbrochenen Teller auf." },
+        { "prompt": "Die Braut sucht ihren verloren Schuh.", "answer": "Die Braut sucht ihren verlorenen Schuh." },
+        { "prompt": "Wenn ich früher gefahren wäre, hätte ich nicht verpasst die Trauung.", "answer": "Wenn ich früher gefahren wäre, hätte ich die Trauung nicht verpasst." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du hast beim Polterabend zu viel gegessen. Sag, was du gern anders gemacht hättest.", "answer": "Hätte ich doch weniger gegessen!" },
+        { "cue": "Du bist zu spät zur Trauung gekommen. Sag, was du dir wünschst.", "answer": "Wäre ich doch pünktlich gekommen!" },
+        { "cue": "Erzähl vom Brautpaar: Die Braut weint, der Bräutigam lacht.", "answer": "Die weinende Braut steht neben dem lachenden Bräutigam." },
+        { "cue": "Erkläre, was passiert wäre, wenn Paul pünktlich gekommen wäre.", "answer": "Wenn Paul pünktlich gekommen wäre, hätte er den Polterabend nicht verpasst." },
+        { "cue": "Auf dem Boden liegt ein Teller in vielen Stücken. Zeig darauf und sag, was das ist.", "answer": "Das ist ein zerbrochener Teller." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll eine Hochzeit groß oder klein sein? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Hochzeit klein sein sollte. Einerseits freuen sich viele Gäste über die Einladung, andererseits kennt man nicht alle. Ein Beispiel: Bei Max und Sophie waren so viele Leute, dass es kaum Platz gab. Deshalb hätte ich weniger Gäste eingeladen." }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Zeugin wird befragt", "instruction": "Im Amtsgericht wird Frau Keller befragt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Keller. Sie sind als Zeugin hier. Was haben Sie am Abend des dritten Mai gesehen?",
+        "Ich stand am Fenster. Ein Fahrrad kam den Weg entlang, sehr schnell.",
+        "Konnten Sie den Fahrer erkennen?",
+        "Nein, es war zu dunkel. Aber er war sehr laut.",
+        "Dann noch eine Frage, Frau Keller: Wissen Sie, ob das Fahrrad eine Lampe gehabt hat?",
+        "Das kann ich nicht sagen. Ich habe nur den Lärm gehört.",
+        "Vielen Dank. Weitere Fragen habe ich nicht. Sie können gehen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Aus ich wird er oder sie", "instruction": "Schreib, was der Zeuge oder die Zeugin nach dem Bericht gesagt hat. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Herr Braun sagt:", "Er sagte, …", "Frau Keller sagt:", "Sie sagte, …"],
+      "rows": [
+        ["„Ich habe das Urteil gelesen.“", "er habe das Urteil gelesen", "„Ich bin sofort gegangen.“", "sie sei sofort gegangen"],
+        ["„Ich habe den Hahn gehört.“", { "a": "er habe den Hahn gehört" }, "„Ich bin aufgewacht.“", { "a": "sie sei aufgewacht" }],
+        ["„Ich konnte nicht schlafen.“", { "a": "er habe nicht schlafen können" }, "„Ich bin nicht gekommen.“", { "a": "sie sei nicht gekommen" }],
+        ["„Ich habe einen Anwalt eingeschaltet.“", { "a": "er habe einen Anwalt eingeschaltet" }, "„Ich habe Anzeige erstattet.“", { "a": "sie habe Anzeige erstattet" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["ob", "etwas", "Sie", "habe", ",", "Zeuge", "fragte", "gehört", "der", "."], "answer": "Sie fragte, ob der Zeuge etwas gehört habe." },
+        { "tiles": ["wann", "Er", "sei", "wissen", "Täter", ",", "der", "wollte", "gekommen", "."], "answer": "Er wollte wissen, wann der Täter gekommen sei." },
+        { "tiles": ["möge", "Richterin", "lauter", "bat", "Die", "er", ",", "sprechen", "."], "answer": "Die Richterin bat, er möge lauter sprechen." },
+        { "tiles": ["schuldig", "ob", "Ich", "mich", "ist", ",", "frage", "Täter", "der", "."], "answer": "Ich frage mich, ob der Täter schuldig ist." },
+        { "tiles": ["zu", "sie", "Zeugin", "gekommen", "Die", "spät", "sagte", ",", "sei", "."], "answer": "Die Zeugin sagte, sie sei zu spät gekommen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Tag vor Gericht", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["ob", "habe", "sei", "wann", "worauf", "solle", "wer", "weil"],
+      "text": "Frau Keller erzählt, wie der Tag vor Gericht war. Der Anwalt fragte sie, {1} sie den Täter erkannt {2}. Sie sagte nein: Es {3} zu dunkel gewesen. Dann wollte er wissen, {4} sie am Abend am Fenster gestanden habe. Sie sagte: um neun Uhr. Die Richterin wollte wissen, {5} sie am Abend gewartet habe: auf den Bus. Zum Schluss hieß es, sie {6} am Freitag noch einmal kommen. Nun fragt sich Frau Keller, {7} am Ende recht bekommt. Sie schläft schlecht, {8} sie den Fall nicht vergessen kann.",
+      "answers": ["ob", "habe", "sei", "wann", "worauf", "solle", "wer", "weil"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Gib wieder, was gesagt oder gefragt wurde. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "„Ich habe den Hahn nie gesehen“, sagt der Beklagte. → Der Beklagte sagt, …", "answer": "Der Beklagte sagt, er habe den Hahn nie gesehen." },
+        { "prompt": "Die Zeugin sagt: „Ich bin um vier Uhr aufgewacht.“ → Die Zeugin sagt, …", "answer": "Die Zeugin sagt, sie sei um vier Uhr aufgewacht." },
+        { "prompt": "Die Richterin fragt den Zeugen: „Wann haben Sie den Unfall gesehen?“ → Die Richterin fragt den Zeugen, …", "answer": "Die Richterin fragt den Zeugen, wann er den Unfall gesehen habe." },
+        { "prompt": "Der Anwalt sagt zu mir: „Unterschreiben Sie den Vertrag nicht!“ → Der Anwalt sagt, …", "answer": "Der Anwalt sagt, ich solle den Vertrag nicht unterschreiben." },
+        { "prompt": "Die Richterin fragt die Zeugin: „Haben Sie einen Anwalt eingeschaltet?“ → Die Richterin fragt die Zeugin, ob …", "answer": "Die Richterin fragt die Zeugin, ob sie einen Anwalt eingeschaltet habe." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Termin", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Wie war dein Termin beim Amtsgericht?" },
+        { "who": "Lena", "de": "Anstrengend. Ich war Zeugin im Streit um die Hecke." },
+        { "who": "Max", "de": "Und? Was wollte der Anwalt von dir wissen?" },
+        { "who": "Lena", "de": "Ob ich gesehen habe, wie der Nachbar an der Hecke gearbeitet hat. Habe ich aber nicht." },
+        { "who": "Max", "de": "Und was hast du gesagt?" },
+        { "who": "Lena", "de": "Die Wahrheit. Dass ich erst nach der Arbeit nach Hause gekommen bin." }
+      ],
+      "items": [
+        { "de": "Lena hat gesehen, wie der Nachbar an der Hecke gearbeitet hat.", "answer": false },
+        { "de": "Lena hat vor Gericht gesagt, sie sei erst nach der Arbeit nach Hause gekommen.", "answer": true },
+        { "de": "Der Anwalt hat Lena gefragt, ob sie den Nachbarn bei der Hecke gesehen habe.", "answer": true },
+        { "de": "Lena verklagt den Nachbarn.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["Anzeige", "Berufung", "einen Anwalt", "als Zeuge", "den Angeklagten"],
+      "right": ["freisprechen", "einschalten", "erstatten", "aussagen", "einlegen"],
+      "answers": [2, 4, 1, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Zeuge", "cue": "Er hat etwas gesehen oder gehört und erzählt es vor Gericht." },
+        { "de": "Anwalt", "cue": "Er kennt die Gesetze und hilft Menschen, die einen Prozess führen." },
+        { "de": "Urteil", "cue": "Am Ende der Verhandlung sagt die Richterin, wer recht hat." },
+        { "de": "Vertrag", "cue": "Zwei Seiten schreiben auf, was sie versprechen, und unterschreiben beide." },
+        { "de": "Streit", "cue": "Zwei Leute sind nicht einer Meinung und werden laut." },
+        { "de": "Aussage", "cue": "Das erzählt ein Zeuge vor der Richterin." },
+        { "de": "Hecke", "cue": "Sie wächst zwischen zwei Gärten und ist grün." },
+        { "de": "Berufung", "cue": "Wer mit dem Urteil nicht einverstanden ist, verlangt damit eine neue Verhandlung." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Protokoll oder Gespräch, direkte oder indirekte Rede, du oder Sie. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Kläger zieht die Klage zurück. → Ich ziehe meine …", "answer": "Ich ziehe meine Klage zurück." },
+        { "prompt": "Schick mir bitte das Urteil bis Freitag. → Schicken Sie …", "answer": "Schicken Sie mir bitte das Urteil bis Freitag." },
+        { "prompt": "Der Kläger sagte: „Ich habe die Rechnung bezahlt.“ → Laut Protokoll sagte der Kläger, …", "answer": "Laut Protokoll sagte der Kläger, er habe die Rechnung bezahlt." },
+        { "prompt": "Der Anwalt fragte mich: „Wann haben Sie den Brief bekommen?“ → Der Anwalt fragte mich, …", "answer": "Der Anwalt fragte mich, wann ich den Brief bekommen habe." },
+        { "prompt": "Bitte rufen Sie mich an, wenn Sie die Akte haben. → Ruf mich bitte an, …", "answer": "Ruf mich bitte an, wenn du die Akte hast." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Er fragte,", "options": ["ob", "dass"], "after": "das Gericht geöffnet ist.", "answer": "ob" },
+        { "before": "Wer jemanden verklagt und Geld verlangt, ist der", "options": ["Kläger", "Beklagte"], "after": ".", "answer": "Kläger" },
+        { "before": "Herr Müller sagt: „Das habe ich nie getan.“ Er", "options": ["bestreitet", "bestätigt"], "after": "die Tat.", "answer": "bestreitet" },
+        { "before": "Die Richterin hat den Mann", "options": ["verurteilt", "freigesprochen"], "after": ": Er muss eine Geldbuße zahlen.", "answer": "verurteilt" },
+        { "before": "Er fragte,", "options": ["mit wem", "womit"], "after": "ich gekommen bin: mit dem Nachbarn.", "answer": "mit wem" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Sie fragte, ob kommt der Zeuge.", "answer": "Sie fragte, ob der Zeuge kommt." },
+        { "prompt": "Er sagte, die Gäste sei gestern angekommen.", "answer": "Er sagte, die Gäste seien gestern angekommen." },
+        { "prompt": "Die Zeugin sagte, sie habe um vier Uhr aufgewacht.", "answer": "Die Zeugin sagte, sie sei um vier Uhr aufgewacht." },
+        { "prompt": "Er wollte wissen, ob wann die Verhandlung stattfindet.", "answer": "Er wollte wissen, wann die Verhandlung stattfindet." },
+        { "prompt": "Der Anwalt sagte, ich sollen den Vertrag nicht unterschreiben.", "answer": "Der Anwalt sagte, ich solle den Vertrag nicht unterschreiben." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Die Richterin fragt dich: „Haben Sie den Hahn gehört?“ Gib die Frage weiter. Fang an: Die Richterin wollte wissen, …", "answer": "Die Richterin wollte wissen, ob ich den Hahn gehört habe." },
+        { "cue": "Der Zeuge sagt: „Ich bin um vier Uhr aufgewacht.“ Gib es weiter.", "answer": "Der Zeuge sagte, er sei um vier Uhr aufgewacht." },
+        { "cue": "Du weißt nicht, wem der Hahn gehört. Sag es.", "answer": "Ich weiß nicht, wem der Hahn gehört." },
+        { "cue": "Dein Anwalt sagt: „Bringen Sie den Vertrag mit!“ Gib es weiter. Fang an: Mein Anwalt sagte, …", "answer": "Mein Anwalt sagte, ich solle den Vertrag mitbringen." },
+        { "cue": "Du bist nicht sicher, ob dein Nachbar die Wahrheit sagt. Fang an: Ich frage mich, …", "answer": "Ich frage mich, ob der Nachbar die Wahrheit sagt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll ein Streit um eine Hecke vor Gericht gehen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Nachbarn zuerst miteinander sprechen sollen, bevor sie einen Anwalt einschalten. Einerseits kostet eine Verhandlung viel Zeit und Geld. Ein Beispiel: Herr Müller bestreitet alles, und der Streit geht ein Jahr lang weiter, obwohl es nur um vierzig Zentimeter Hecke geht. Deshalb gehe ich erst vor Gericht, wenn ein Gespräch nichts mehr bringt." }
+  ]
+}

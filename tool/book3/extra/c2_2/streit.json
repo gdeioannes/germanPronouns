@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Stoppuhr am Pult", "instruction": "In einer Sitzung wird über eine Stoppuhr gestritten. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Ich eröffne die Aussprache. Zur Debatte steht die Stoppuhr am Rednerpult.",
+        "Ich halte sie für nötig. Ohne Stoppuhr redet jeder, so lange er will.",
+        "Zugegeben, die Gefahr besteht. Dem halte ich aber entgegen, dass gute Gedanken Zeit brauchen.",
+        "Das greift zu kurz: Auch in vier Minuten lässt sich ein guter Gedanke sagen.",
+        "Mit Verlaub, das ist eine Behauptung ohne jeden Beleg.",
+        "Den Beleg liefern Sie selbst: Sie haben elf Minuten gebraucht, um Ihre Einleitung zu beenden.",
+        "Ich schließe die Aussprache. Abgestimmt wird morgen."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Die Bausteine einer Erörterung", "instruction": "Schreib zu jeder Wendung, welchen Schritt sie macht. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Wendung", "Schritt"],
+      "rows": [
+        ["Zu klären ist nicht, ob …, sondern …", "Rahmen"],
+        ["Der gewichtigste Einwand lautet, …", { "a": "Einwand" }],
+        ["Dieser Einwand trifft insoweit zu, als …", { "a": "einräumen" }],
+        ["Doch gerade darin liegt …", { "a": "Scharnier" }],
+        ["X ist keine bloße …, sondern vielmehr …", { "a": "neu bestimmen" }],
+        ["Daraus folgt keineswegs …, wohl aber …", { "a": "Schluss" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Fass zwei Gedanken in einem Satz zusammen oder wandle einen Satz um. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Die Frage ist nicht, ob wir den Antrag prüfen. Die Frage ist, wie gründlich wir ihn prüfen. → Zu klären ist nicht, ob …", "answer": "Zu klären ist nicht, ob wir den Antrag prüfen, sondern wie gründlich wir ihn prüfen." },
+        { "prompt": "Weil die Voraussetzung falsch ist, stimmt der Schluss nicht. → Wegen …", "answer": "Wegen der falschen Voraussetzung stimmt der Schluss nicht." },
+        { "prompt": "Nach dem Widerspruch der Gegnerin schwieg Dr. Brummer. → Nachdem die Gegnerin …", "answer": "Nachdem die Gegnerin widersprochen hatte, schwieg Dr. Brummer." },
+        { "prompt": "Man muss zuerst die Gründe abwägen und dann entscheiden. → Es gilt, zuerst die Gründe …", "answer": "Es gilt, zuerst die Gründe abzuwägen und dann zu entscheiden." },
+        { "prompt": "Die Gegenthese ist richtig. Sie ist nur unvollständig. → Die Gegenthese ist nicht falsch, …", "answer": "Die Gegenthese ist nicht falsch, sondern nur unvollständig." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Absatz zum langen Satz", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zugegeben", "sondern", "Einwand", "insoweit", "wohl", "gerade", "Verlaub", "entgegen"],
+      "text": "Der lange Satz hat seinen Reiz, das sei {1}. Zu klären ist aber nicht, ob er schön ist, {2} ob er verstanden wird. Der gewichtigste {3} lautet: Der Leser versteht den Satz nicht mehr. Dieser Einwand trifft {4} zu, als viele Schreibende das Verb bis zur Unkenntlichkeit aufsparen. Daraus folgt nicht, dass jeder lange Satz schlecht ist, {5} aber, dass Länge allein kein Verdienst ist. Doch {6} darin liegt der Reiz: Wer bis zum Ende liest, wird belohnt. Der kurze Satz sei immer klar, heißt es. Das ist, mit {7}, eine Behauptung ohne Beleg. Dem halte ich {8}, dass auch ein kurzer Befehl falsch verstanden werden kann.",
+      "answers": ["zugegeben", "sondern", "Einwand", "insoweit", "wohl", "gerade", "Verlaub", "entgegen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib die Aussage so, dass sie höflich, aber bestimmt widerspricht. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das stimmt nicht, denn die Zahlen zeigen etwas anderes. → Dem halte ich entgegen, …", "answer": "Dem halte ich entgegen, dass die Zahlen etwas anderes zeigen." },
+        { "prompt": "Sie sagen, ich verharmlose die Sache. Das weise ich zurück. → Ich lasse mir nicht unterstellen, …", "answer": "Ich lasse mir nicht unterstellen, dass ich die Sache verharmlose." },
+        { "prompt": "Ihr Argument setzt voraus, was es beweisen soll. → Ihr Argument ist …", "answer": "Ihr Argument ist ein Zirkelschluss." },
+        { "prompt": "Sie halten die Wirkung für die Ursache. → Sie verwechseln …", "answer": "Sie verwechseln Ursache und Wirkung." },
+        { "prompt": "Die Zahlen stimmen, das bestreite ich nicht, aber der Schluss stimmt nicht. → Das bestreite ich gar nicht. Aber daraus folgt nicht, …", "answer": "Das bestreite ich gar nicht. Aber daraus folgt nicht, dass der Schluss stimmt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Brummers Brief", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hast du Brummers Brief an die Zeitung gelesen? Er nennt Frau Hubers Position ein Pauschalurteil." },
+        { "who": "Maya", "de": "Ich habe ihn kurz gelesen. Zugegeben, die Zuspitzung ist stark. Aber sein Beleg ist eine einzige Seite aus einem alten Briefhandbuch." },
+        { "who": "Lena", "de": "Das Handbuch zitiert er seit Jahren. Aber dabei verwechselt er Ursache und Wirkung." },
+        { "who": "Maya", "de": "Nicht ganz: Er schreibt, lange Sätze seien nicht falsch, aber zu meiden. Das ist differenziert." },
+        { "who": "Lena", "de": "Differenziert, ja. Dann folgert er, man müsse sie verbieten. Das folgt aus nichts." },
+        { "who": "Maya", "de": "Stimmt, da greift er zu kurz. Ich schreibe ihm zurück." }
+      ],
+      "items": [
+        { "de": "Maya hält Brummers Beleg für schwach.", "answer": true },
+        { "de": "Lena und Maya sind sich in jedem Punkt einig.", "answer": false },
+        { "de": "Nach Lenas Ansicht folgt Brummers Schluss aus seiner Beobachtung.", "answer": false },
+        { "de": "Maya will auf Brummers Brief reagieren.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das greift zu kurz.", "Da irren Sie sich gewaltig.", "mit Verlaub", "Ich lasse mir nicht unterstellen, dass …", "eine Behauptung ohne jeden Beleg"],
+      "right": ["Bei allem Respekt, wenn ich das sagen darf", "Die Erklärung sagt nur einen Teil der Wahrheit.", "Ich weise zurück, dass man mir das vorwirft.", "Etwas, das nur gesagt und nicht bewiesen wird.", "Sie haben in diesem Punkt ganz gewiss Unrecht."],
+      "answers": [1, 4, 0, 2, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Einwand", "cue": "Damit hält man einem Argument etwas entgegen, das dagegen spricht." },
+        { "de": "Replik", "cue": "Die schnelle Antwort auf die Rede eines anderen." },
+        { "de": "Denkfehler", "cue": "Ein Irrtum beim Schließen, der aus richtigen Fakten einen falschen Schluss macht." },
+        { "de": "triftig", "cue": "So nennt man einen Grund, der gewichtig ist und überzeugt." },
+        { "de": "Glocke", "cue": "Wer sie bewegt, zeigt: Die Redezeit ist abgelaufen." },
+        { "de": "Stoppuhr", "cue": "Sie misst, wie viele Sekunden eine Rede dauert." },
+        { "de": "Rednerpult", "cue": "Hinter diesem Möbelstück steht, wer vor dem Saal spricht." },
+        { "de": "Beleg", "cue": "Er zeigt, dass eine Behauptung stimmt, zum Beispiel ein Zitat." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ein Satz, der eine halbe Druckseite füllt, ist nicht empfehlenswert. (Rat an einen Freund, locker, du) → Schreib bitte keine Sätze, die …", "answer": "Schreib bitte keine Sätze, die eine halbe Seite füllen." },
+        { "prompt": "Ein Brief sollte unter allen Umständen klar sein. (Rat an einen Anfänger, freundlich, du) → Achte darauf, dass …", "answer": "Achte darauf, dass dein Brief unter allen Umständen klar ist." },
+        { "prompt": "Der Satz ist nicht wirklich falsch. Man sollte ihn trotzdem meiden. (Rede im Saal, höflich) → Zugegeben, der Satz ist nicht wirklich falsch, aber …", "answer": "Zugegeben, der Satz ist nicht wirklich falsch, aber man sollte ihn meiden." },
+        { "prompt": "Ich lehne Ihre Ansicht entschieden ab. (Ruf durch den Saal, kurz) → Da irren …", "answer": "Da irren Sie sich gewaltig." },
+        { "prompt": "Bitte vermeiden Sie in Ihren Briefen Sätze von einer halben Seite. (Hinweis in einem Briefhandbuch, ohne „Sie“, mit „zu“) → In Briefen sind …", "answer": "In Briefen sind Sätze von einer halben Seite zu vermeiden." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Er ist nicht nur billig,", "options": ["sondern", "aber"], "after": "auch gut.", "answer": "sondern" },
+        { "before": "Dem halte ich", "options": ["entgegen", "gegen"], "after": ", dass die Zahlen etwas anderes zeigen.", "answer": "entgegen" },
+        { "before": "", "options": ["Zugegeben", "Zugeben"], "after": ", die Zeit war knapp.", "answer": "Zugegeben" },
+        { "before": "Daraus folgt keineswegs eine Pflicht,", "options": ["wohl", "gut"], "after": "aber eine Begründungslast.", "answer": "wohl" },
+        { "before": "Die These ist nicht falsch, sie", "options": ["greift", "geht"], "after": "aber zu kurz.", "answer": "greift" },
+        { "before": "Ich lasse mir nicht", "options": ["unterstellen", "vorstellen"], "after": ", dass ich lüge.", "answer": "unterstellen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder in der Wortwahl. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Zu klären ist nicht, ob der Lärm stört, aber ob er gesund ist.", "answer": "Zu klären ist nicht, ob der Lärm stört, sondern ob er gesund ist." },
+        { "prompt": "Dem halte ich gegen, dass die Zahlen etwas anderes zeigen.", "answer": "Dem halte ich entgegen, dass die Zahlen etwas anderes zeigen." },
+        { "prompt": "Zugeben, die Frist war knapp.", "answer": "Zugegeben, die Frist war knapp." },
+        { "prompt": "Ich lasse mich nicht unterstellen, dass ich die Sache verharmlose.", "answer": "Ich lasse mir nicht unterstellen, dass ich die Sache verharmlose." },
+        { "prompt": "Daraus folgt keineswegs eine Pflicht, wohl eine Begründungslast.", "answer": "Daraus folgt keineswegs eine Pflicht, wohl aber eine Begründungslast." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Jemand lässt dich nicht ausreden. Bitte höflich, aber bestimmt, deinen Gedanken beenden zu dürfen. Fang an: Dürfte ich …", "answer": "Dürfte ich meinen Gedanken zu Ende führen?" },
+        { "cue": "Jemand behauptet etwas ohne Beleg. Sag es höflich, aber hart. Fang an: Das ist, mit Verlaub, …", "answer": "Das ist, mit Verlaub, eine Behauptung ohne jeden Beleg." },
+        { "cue": "Gib der Frage, ob man in Sitzungen das Handy benutzen darf, einen Rahmen. Fang an: Zu klären ist nicht, ob …", "answer": "Zu klären ist nicht, ob man in Sitzungen das Handy benutzen darf, sondern wann." },
+        { "cue": "Räume ein, dass die Debatte lang war, und widersprich dann. Fang an: Das bestreite ich gar nicht. Aber …", "answer": "Das bestreite ich gar nicht. Aber daraus folgt nicht, dass sie umsonst war." },
+        { "cue": "Man wirft dir vor, du würdest ein Problem herunterspielen. Weise das zurück. Fang an: Ich lasse mir nicht …", "answer": "Ich lasse mir nicht unterstellen, dass ich das Problem verharmlose." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll in Debatten die Redezeit streng begrenzt werden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass die Redezeit in einer Debatte streng begrenzt werden sollte. Als Beleg führe ich an, dass lange Reden die anderen Teilnehmer zum Schweigen bringen und selten etwas klären. Dagegen spricht allerdings, dass schwierige Gedanken Zeit brauchen und eine Stoppuhr sie mitten im Satz beenden kann. Ich komme daher zu dem Schluss, dass eine feste Grenze sinnvoll ist, solange die Versammlung sie verlängern kann, wenn es nötig ist." }
+  ]
+}

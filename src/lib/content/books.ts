@@ -7,7 +7,7 @@
 
 import type { UiLang, LocalLang } from '$lib/i18n/lang.svelte';
 import { levelTranslated } from '$lib/i18n/available';
-import { mediaUrl } from '$lib/media';
+import { MEDIA_BASE, mediaUrl } from '$lib/media';
 import { BOOK_EDITION } from '$lib/version';
 import { tk } from '$lib/i18n/t';
 import { ENGLISH_BOOKS_PATH } from '$lib/i18n/paths';
@@ -31,6 +31,8 @@ export interface BookEntry {
 	local?: Partial<Record<LocalLang, number>>;
 	/** Page count, when the book is not BOOK_PAGES long (the guided editions). */
 	pages?: number;
+	/** A second-language edition's page count, where it differs from `pages` (longer words can move a page). */
+	localPages?: Partial<Record<LocalLang, number>>;
 	/** Its own edition, when the book was reprinted after the set (BOOK_EDITION). */
 	edition?: typeof BOOK_EDITION & { note: string };
 	/** Its own editions before `edition`, oldest first (a book reprinted more than once after the set). */
@@ -51,7 +53,7 @@ export interface BookPrinting {
 // in books-archive/ by tool/gen-book2.mjs; the download is always the newest.
 const SET_PRINTINGS: BookPrinting[] = [
 	{ n: 1, date: '2026-11-06', pages: 131, note: tk('First printing.') },
-	{ n: BOOK_EDITION.n, date: BOOK_EDITION.date, pages: 131, note: tk('The German checked and corrected with AI (Claude).') }
+	{ n: BOOK_EDITION.n, date: BOOK_EDITION.date, pages: 148, note: tk('The German checked and corrected with AI (Claude).') }
 ];
 
 /** The guided edition of A1.1 and A1.2: a fifth day per chapter (docs/a1_1_second_edition.md). */
@@ -141,19 +143,37 @@ const B2_2_EARLIER_7: BookPrinting[] = [...B2_EARLIER_6, { n: REVISED_B2.n, date
 const C1_EARLIER_7: BookPrinting[] = [...C1_EARLIER_6, { n: REVISED_C1.n, date: REVISED_C1.date, pages: 174, note: REVISED_C1.note }];
 const C2_EARLIER_6: BookPrinting[] = [...C2_EARLIER, { n: GUIDED_C2.n, date: GUIDED_C2.date, pages: 174, note: GUIDED_C2.note }];
 
+/** Every German book, 1 January 2027: the new design and about thirteen new pen-and-paper exercises per chapter (tool/book3). */
+const REDESIGN_NOTE = tk('New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.');
+// Spelled out per group, not spread: tool/book-pdf-meta.mjs reads n and date from this text.
+const REDESIGN_A1 = { n: 8, label: '8. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_A2 = { n: 7, label: '7. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_B1 = { n: 7, label: '7. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_B2_1 = { n: 9, label: '9. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_B2_2 = { n: 8, label: '8. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_C1 = { n: 8, label: '8. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const REDESIGN_C2 = { n: 7, label: '7. Auflage, Januar 2027', date: '2027-01-01', note: REDESIGN_NOTE };
+const A1_EARLIER_8: BookPrinting[] = [...A1_EARLIER_7, { n: REVISED_A1.n, date: REVISED_A1.date, pages: 174, note: REVISED_A1.note }];
+const A2_EARLIER_7: BookPrinting[] = [...A2_EARLIER_6, { n: REVISED_A2.n, date: REVISED_A2.date, pages: 174, note: REVISED_A2.note }];
+const B1_EARLIER_7: BookPrinting[] = [...B1_EARLIER_6, { n: TRANSCRIPT_B1.n, date: TRANSCRIPT_B1.date, pages: 174, note: TRANSCRIPT_B1.note }];
+const B2_1_EARLIER_9: BookPrinting[] = [...B2_1_EARLIER_8, { n: TRANSCRIPT_B2_1.n, date: TRANSCRIPT_B2_1.date, pages: 174, note: TRANSCRIPT_B2_1.note }];
+const B2_2_EARLIER_8: BookPrinting[] = [...B2_2_EARLIER_7, { n: TRANSCRIPT_B2_2.n, date: TRANSCRIPT_B2_2.date, pages: 174, note: TRANSCRIPT_B2_2.note }];
+const C1_EARLIER_8: BookPrinting[] = [...C1_EARLIER_7, { n: TRANSCRIPT_C1.n, date: TRANSCRIPT_C1.date, pages: 174, note: TRANSCRIPT_C1.note }];
+const C2_EARLIER_7: BookPrinting[] = [...C2_EARLIER_6, { n: TRANSCRIPT_C2.n, date: TRANSCRIPT_C2.date, pages: 174, note: TRANSCRIPT_C2.note }];
+
 export const BOOKS: BookEntry[] = [
-	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', sub: 'Erste Schritte', mb: 52, pages: 174, edition: REVISED_A1, earlier: A1_EARLIER_7, local: { tr: 53, ar: 56, uk: 54, fr: 53, es: 53 } },
-	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', sub: 'Im Alltag', mb: 49, pages: 174, edition: REVISED_A1, earlier: A1_EARLIER_7, local: { tr: 50, ar: 53, uk: 51, fr: 50, es: 50 } },
-	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', sub: 'Erlebnisse', mb: 47, pages: 174, edition: REVISED_A2, earlier: A2_EARLIER_6, local: { tr: 48, ar: 50, uk: 49, fr: 48, es: 48 } },
-	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', sub: 'Beschreiben & Planen', mb: 48, pages: 174, edition: REVISED_A2, earlier: A2_EARLIER_6, local: { tr: 49, ar: 51, uk: 50, fr: 48, es: 48 } },
-	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', sub: 'Meinungen & Wünsche', mb: 46, pages: 174, edition: TRANSCRIPT_B1, earlier: B1_EARLIER_6 },
-	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', sub: 'Erzählen & Begründen', mb: 47, pages: 174, edition: TRANSCRIPT_B1, earlier: B1_EARLIER_6 },
-	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', sub: 'Berichten & Argumentieren', mb: 44, pages: 174, edition: TRANSCRIPT_B2_1, earlier: B2_1_EARLIER_8 },
-	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', sub: 'Was wäre, wenn?', mb: 46, pages: 174, edition: TRANSCRIPT_B2_2, earlier: B2_2_EARLIER_7 },
-	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', sub: 'Verdichten & Verbinden', mb: 47, pages: 174, edition: TRANSCRIPT_C1, earlier: C1_EARLIER_7 },
-	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', sub: 'Andeuten & Formulieren', mb: 45, pages: 174, edition: TRANSCRIPT_C1, earlier: C1_EARLIER_7 },
-	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', sub: 'Stil & Register', mb: 44, pages: 174, edition: TRANSCRIPT_C2, earlier: C2_EARLIER_6 },
-	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', sub: 'Zwischen den Zeilen', mb: 44, pages: 174, edition: TRANSCRIPT_C2, earlier: C2_EARLIER_6 }
+	{ level: 'A1.1', file: 'a1_1', cover: 'a1-1', coverV: 2, sub: 'Erste Schritte', mb: 59, pages: 171, edition: REDESIGN_A1, earlier: A1_EARLIER_8, local: { tr: 59, ar: 62, uk: 60, fr: 59, es: 59 } },
+	{ level: 'A1.2', file: 'a1_2', cover: 'a1-2', coverV: 2, sub: 'Im Alltag', mb: 54, pages: 171, edition: REDESIGN_A1, earlier: A1_EARLIER_8, local: { tr: 54, ar: 57, uk: 54, fr: 53, es: 53 }, localPages: { ar: 170 } },
+	{ level: 'A2.1', file: 'a2_1', cover: 'a2-1', coverV: 2, sub: 'Erlebnisse', mb: 52, pages: 170, edition: REDESIGN_A2, earlier: A2_EARLIER_7, local: { tr: 52, ar: 54, uk: 53, fr: 52, es: 52 } },
+	{ level: 'A2.2', file: 'a2_2', cover: 'a2-2', coverV: 2, sub: 'Beschreiben & Planen', mb: 50, pages: 171, edition: REDESIGN_A2, earlier: A2_EARLIER_7, local: { tr: 51, ar: 54, uk: 51, fr: 51, es: 50 } },
+	{ level: 'B1.1', file: 'b1_1', cover: 'b1-1', coverV: 2, sub: 'Meinungen & Wünsche', mb: 49, pages: 171, edition: REDESIGN_B1, earlier: B1_EARLIER_7 },
+	{ level: 'B1.2', file: 'b1_2', cover: 'b1-2', coverV: 2, sub: 'Erzählen & Begründen', mb: 49, pages: 171, edition: REDESIGN_B1, earlier: B1_EARLIER_7 },
+	{ level: 'B2.1', file: 'b2_1', cover: 'b2-1', coverV: 2, sub: 'Berichten & Argumentieren', mb: 45, pages: 172, edition: REDESIGN_B2_1, earlier: B2_1_EARLIER_9 },
+	{ level: 'B2.2', file: 'b2_2', cover: 'b2-2', coverV: 2, sub: 'Was wäre, wenn?', mb: 47, pages: 173, edition: REDESIGN_B2_2, earlier: B2_2_EARLIER_8 },
+	{ level: 'C1.1', file: 'c1_1', cover: 'c1-1', coverV: 2, sub: 'Verdichten & Verbinden', mb: 45, pages: 177, edition: REDESIGN_C1, earlier: C1_EARLIER_8 },
+	{ level: 'C1.2', file: 'c1_2', cover: 'c1-2', coverV: 2, sub: 'Andeuten & Formulieren', mb: 43, pages: 176, edition: REDESIGN_C1, earlier: C1_EARLIER_8 },
+	{ level: 'C2.1', file: 'c2_1', cover: 'c2-1', coverV: 2, sub: 'Stil & Register', mb: 42, pages: 175, edition: REDESIGN_C2, earlier: C2_EARLIER_7 },
+	{ level: 'C2.2', file: 'c2_2', cover: 'c2-2', coverV: 2, sub: 'Zwischen den Zeilen', mb: 43, pages: 176, edition: REDESIGN_C2, earlier: C2_EARLIER_7 }
 ];
 
 /** The course the twelve German books above belong to. */
@@ -226,8 +246,30 @@ export const bookPdfCanonical = (book: BookEntry, l: UiLang = 'en') => {
 	const e = edition(book, l);
 	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };
-/** The page count of the PDF bookPdf() gives (every language edition of a book is reprinted together). */
-export const bookPages = (book: BookEntry, _l: UiLang = 'en') => book.pages ?? BOOK_PAGES;
+/**
+ * An older edition's PDF, kept for download beside the newest: a reader in the
+ * middle of a printout can fetch the file that matches it (the January 2027
+ * redesign changed every page). German books, from the second edition on: the
+ * files are the ones tool/gen-book2.mjs kept in books-archive/, sent to the
+ * bucket as <lang>_e<N>.pdf by tool/media-sync.mjs. Null for the newest edition.
+ * They exist only in the bucket (never under static/), so the link is always
+ * the bucket's address, in a local build too.
+ */
+/** Where the older editions are when this build has no PUBLIC_MEDIA_BASE of its own (a local build): the live bucket. */
+const ARCHIVE_BASE = 'https://media.languagequiz.org';
+export const bookOldPdf = (book: BookEntry, l: UiLang, n: number): string | null =>
+	isGermanBook(book) && n >= 2 && n < bookEdition(book, l).n ? `${MEDIA_BASE || ARCHIVE_BASE}/books/v2/${book.level}/${edition(book, l) ?? 'en'}_e${n}.pdf` : null;
+/** The edition before the newest, with its file: the one most readers with a printout hold. */
+export const bookPreviousPdf = (book: BookEntry, l: UiLang = 'en'): (BookPrinting & { href: string }) | null => {
+	const last = book.earlier?.at(-1);
+	const href = last && bookOldPdf(book, l, last.n);
+	return last && href ? { ...last, href } : null;
+};
+/** The page count of the PDF bookPdf() gives (every language edition of a book is reprinted together; one may be a page shorter or longer). */
+export const bookPages = (book: BookEntry, l: UiLang = 'en') => {
+	const e = edition(book, l);
+	return (e && book.localPages?.[e]) || (book.pages ?? BOOK_PAGES);
+};
 /** The edition of the PDF bookPdf() gives. */
 export const bookEdition = (book: BookEntry, _l: UiLang = 'en') => book.edition ?? BOOK_EDITION;
 /** Every printing of the PDF bookPdf() gives, oldest first. */

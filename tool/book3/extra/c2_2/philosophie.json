@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Tonnen am Mittwochmorgen", "instruction": "Jonas und Frau Huber treffen sich im Hof. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Frau Huber. Die Tonnen sind schon draußen.",
+        "Das sehe ich. Und wie fühlen Sie sich dabei?",
+        "Ehrlich gesagt: Ich hätte lieber weitergeschlafen.",
+        "Dann tun Sie es aus Pflicht und nicht aus Neigung. Dr. Brummer wäre zufrieden.",
+        "Nur wenn ich es auch ohne Ihren Blick täte, sagt er. Und Sie stehen ja am Fenster.",
+        "Dann üben Sie das bitte morgen, wenn ich nicht dort stehe.",
+        "Abgemacht. Schönen Tag noch, Frau Huber."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Der Artikel abstrakter Wörter", "instruction": "Schreib den Artikel im Singular. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Nomen", "Artikel", "Nomen", "Artikel"],
+      "rows": [
+        ["Freiheit", "die", "Determinismus", "der"],
+        ["Zweck", { "a": "der" }, "Mittel", { "a": "das" }],
+        ["Verstand", { "a": "der" }, "Würde", { "a": "die" }],
+        ["Gewissen", { "a": "das" }, "Wille", { "a": "der" }],
+        ["Bewusstsein", { "a": "das" }, "Sittlichkeit", { "a": "die" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil er bequem ist, bringt er die Tonne nicht raus. → Aus Bequemlichkeit …", "answer": "Aus Bequemlichkeit bringt er die Tonne nicht raus." },
+        { "prompt": "Wenn der Vermieter willkürlich handelt, schützt die Hausordnung die Mieter. → Vor der Willkür …", "answer": "Vor der Willkür des Vermieters schützt die Hausordnung die Mieter." },
+        { "prompt": "Ohne jede Neigung tat er seine Pflicht. → Obwohl er …", "answer": "Obwohl er keine Neigung hatte, tat er seine Pflicht." },
+        { "prompt": "Mit der falschen Prämisse wird das Argument hinfällig. → Wenn die Prämisse …", "answer": "Wenn die Prämisse falsch ist, wird das Argument hinfällig." },
+        { "prompt": "Nach der Erörterung der Frage schwieg Max. → Nachdem die Frage …", "answer": "Nachdem die Frage erörtert worden war, schwieg Max." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Abend im Café Sokrates", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["entlarvt", "aus", "Zwiespalt", "hinfällig", "erörtert", "ausgerechnet", "sofern", "lediglich"],
+      "text": "Im Café Sokrates {1} Dr. Brummer die Frage, ob ein Mensch moralisch handelt, wenn er seine Pflicht gern tut. Für Kant zählt {2} die Gesinnung, nicht der Erfolg. Eine Tat ist moralisch, {3} man sie aus Achtung vor dem Gesetz tut. Max steckt im {4} zwischen Pflicht und Kuchen. Frau Huber {5} seine Ausrede als bloße Bequemlichkeit. Jonas ist verreist, und das {6} an dem Mittwoch, an dem er mit den Tonnen dran wäre. Tut er es künftig nur, weil sie am Fenster steht, handelt er nicht {7} Pflicht. Damit wird die Frage nach seiner Moral keineswegs {8}, sondern erst interessant.",
+      "answers": ["erörtert", "lediglich", "sofern", "Zwiespalt", "entlarvt", "ausgerechnet", "aus", "hinfällig"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einem Fokuswort neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Es waren nicht mehr als zwei Gäste da. → Es waren lediglich …", "answer": "Es waren lediglich zwei Gäste da." },
+        { "prompt": "Es ist noch nicht später als halb acht. → Es ist erst …", "answer": "Es ist erst halb acht." },
+        { "prompt": "Nicht einmal Dr. Brummer kannte die Antwort. → Selbst Dr. Brummer …", "answer": "Selbst Dr. Brummer kannte die Antwort nicht." },
+        { "prompt": "Max wird glücklich, wenn er nur an Kuchen denkt. → Schon der Gedanke …", "answer": "Schon der Gedanke an Kuchen macht Max glücklich." },
+        { "prompt": "Von allen Tagen fiel die Heizung am Mittwoch aus. → Die Heizung fiel ausgerechnet …", "answer": "Die Heizung fiel ausgerechnet am Mittwoch aus." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Aus Pflicht, wirklich?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Ich habe heute früh die Tonnen rausgebracht, aus reiner Pflicht. Ganz ohne Neigung." },
+        { "who": "Lena", "de": "Und Frau Huber stand am Fenster, nehme ich an?" },
+        { "who": "Max", "de": "Sie hat gewinkt. Aber das hat mich nicht beeinflusst." },
+        { "who": "Lena", "de": "Natürlich nicht. Nach Kant zählt ja nur die Gesinnung, und die sieht man von außen nicht." },
+        { "who": "Max", "de": "Eben. Darum kann auch Dr. Brummer nicht beweisen, dass ich es ihretwegen getan habe." },
+        { "who": "Lena", "de": "Stimmt. Er kann es nur vermuten. Ich vermute allerdings auch einiges." }
+      ],
+      "items": [
+        { "de": "Max bestreitet, dass Frau Huber sein Handeln beeinflusst hat.", "answer": true },
+        { "de": "Lena nimmt Max seine Erklärung ohne jeden Zweifel ab.", "answer": false },
+        { "de": "Nach Lena kann man die Gesinnung eines Menschen von außen erkennen.", "answer": false },
+        { "de": "Frau Huber hat Max bei den Tonnen bemerkt.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Damit steht und fällt das ganze Argument.", "Das lässt sich nicht verallgemeinern.", "Ausgerechnet du sagst das!", "Das ist eine Frage der Gesinnung.", "Mittel und Zweck verwechseln"],
+      "right": ["Es kommt auf die innere Haltung an.", "Es gilt nicht für alle Fälle.", "Von dir hätte ich das am wenigsten erwartet.", "Das Argument hängt ganz an diesem einen Punkt.", "das Werkzeug für das Ziel halten"],
+      "answers": [3, 1, 2, 0, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pflicht", "cue": "Das muss man tun, auch wenn man keine Lust dazu hat." },
+        { "de": "Neigung", "cue": "Eine Vorliebe: Was man gern und freiwillig tut, folgt ihr." },
+        { "de": "Gesinnung", "cue": "Die innere Haltung hinter einer Tat, die man von außen nicht sieht." },
+        { "de": "Ausflucht", "cue": "Eine schwache Erklärung, mit der man sich vor etwas drückt." },
+        { "de": "Grundsatz", "cue": "Eine feste Regel, nach der jemand lebt oder handelt." },
+        { "de": "Tugend", "cue": "Eine gute Eigenschaft, zum Beispiel Mut oder Ehrlichkeit." },
+        { "de": "Prämisse", "cue": "Die Annahme am Anfang eines Arguments, aus der man weiter schließt." },
+        { "de": "Zwiespalt", "cue": "Man will zwei Dinge, die sich widersprechen, und kann sich nicht entscheiden." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte stellen Sie die Mülltonnen mittwochs vor die Tür. (Zettel an Jonas, du) → Stell bitte …", "answer": "Stell bitte die Mülltonnen mittwochs vor die Tür." },
+        { "prompt": "Sag mir, was auf der Tafel steht. (Anfrage an die Stadt, Sie) → Würden Sie mir bitte sagen, …", "answer": "Würden Sie mir bitte sagen, was auf der Tafel steht?" },
+        { "prompt": "Tafel für Kant angebracht (Schlagzeile, als ganzer Satz) → Die Stadt hat …", "answer": "Die Stadt hat eine Tafel für Kant angebracht." },
+        { "prompt": "Ich war gestern am Grab, und es hat mich sehr berührt. (Eintrag im Gästebuch, förmlich, mit „Besuch“) → Der Besuch am Grab …", "answer": "Der Besuch am Grab hat mich sehr berührt." },
+        { "prompt": "Die Inschrift ist kaum zu lesen, da die Buchstaben fast ohne Abstand gedruckt sind. (Nachricht an eine Freundin, locker) → Man kann sie kaum lesen, weil …", "answer": "Man kann sie kaum lesen, weil die Buchstaben fast ohne Abstand gedruckt sind." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich habe", "options": ["nur", "erst"], "after": "zwei Gäste eingeladen, mehr passen nicht an den Tisch.", "answer": "nur" },
+        { "before": "Es ist", "options": ["erst", "nur"], "after": "sechs Uhr, wir können noch ein Stück Kuchen essen.", "answer": "erst" },
+        { "before": "Nicht", "options": ["einmal", "noch"], "after": "Dr. Brummer konnte die Frage beantworten.", "answer": "einmal" },
+        { "before": "", "options": ["Der", "Das"], "after": "Wille zum Kuchen siegt bei Max immer.", "answer": "Der" },
+        { "before": "Nicht die Sekretärin, der Chef", "options": ["selbst", "sogar"], "after": "hat angerufen.", "answer": "selbst" },
+        { "before": "Man hat es ihr verboten, also tut sie es jetzt", "options": ["erst recht", "lediglich"], "after": ".", "answer": "erst recht" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Ausdruck oder im Fokuswort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Kant stellt die Pflicht und das Neigung gegenüber.", "answer": "Kant stellt die Pflicht und die Neigung gegenüber." },
+        { "prompt": "Ich habe erst einen Bruder, mehr Geschwister gibt es nicht.", "answer": "Ich habe nur einen Bruder, mehr Geschwister gibt es nicht." },
+        { "prompt": "Nicht noch Dr. Brummer kannte die Antwort.", "answer": "Nicht einmal Dr. Brummer kannte die Antwort." },
+        { "prompt": "Mit dieser Prämisse fällt und steht das ganze Argument.", "answer": "Mit dieser Prämisse steht und fällt das ganze Argument." },
+        { "prompt": "Er tut es aus Pflicht, nicht von Neigung.", "answer": "Er tut es aus Pflicht, nicht aus Neigung." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Ein Freund fragt, was Kant mit Pflicht und Neigung meint. Fang an: Kant unterscheidet …", "answer": "Kant unterscheidet die Pflicht von der Neigung: Eine Tat ist nur moralisch, wenn man sie aus Pflicht tut." },
+        { "cue": "Dein Bruder, der sonst nie aufräumt, verlangt Ordnung in der Küche. Reagiere überrascht mit einem Fokuswort.", "answer": "Ausgerechnet du sagst das!" },
+        { "cue": "Du hast an einem Abend nur zwei Seiten geschrieben. Sag es einem Kollegen mit „lediglich“.", "answer": "Ich habe lediglich zwei Seiten geschafft." },
+        { "cue": "Es ist zwanzig nach sieben, die Runde beginnt erst um acht. Sag, wie spät es ist. Fang an: Es ist …", "answer": "Es ist erst zwanzig nach sieben." },
+        { "cue": "Ein Bekannter sagt: „Das gilt doch für alle Menschen.“ Widersprich höflich mit „verallgemeinern“.", "answer": "Das lässt sich nicht verallgemeinern." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Ist eine gute Tat weniger wert, wenn man sie gern tut? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Tat nicht weniger wert ist, nur weil man sie gern tut. Als Beleg führe ich an, dass es ein Trugschluss ist, nur das Ungeliebte für moralisch zu halten: Wer mit Freude hilft, hilft deshalb nicht schlechter. Dagegen spricht allerdings, dass sich Neigung und Pflicht kaum trennen lassen, denn die Gesinnung bleibt von außen unsichtbar. Ich komme daher zu dem Schluss, dass nicht die Stimmung zählt, sondern ob man auch dann helfen würde, wenn es keine Freude machte." }
+  ]
+}

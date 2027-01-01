@@ -1,0 +1,109 @@
+{
+  "place": { "rule1": [1, 2], "rule2": [0, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Auf der Polizeiwache", "instruction": "A man reports a theft. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Ich heiße Kurz. Meine Tasche ist weg.",
+        "Guten Tag, Herr Kurz. Haben Sie etwas gesehen?",
+        "Ja, ich habe einen Mann gesehen.",
+        "Können Sie ihn beschreiben?",
+        "Er war groß und dünn. Er hat einen Mantel und einen Hut getragen.",
+        "Danke, Herr Kurz. Wir suchen den Mann.",
+        "Vielen Dank! Auf Wiedersehen."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "der oder den?", "instruction": "Write der, die, das or den in each empty box.",
+      "head": ["noun", "Das ist …, … dort steht.", "Das ist …, … ich sehe."],
+      "rows": [
+        ["der Turm", "der", { "a": "den" }],
+        ["die Kirche", { "a": "die" }, { "a": "die" }],
+        ["das Haus", { "a": "das" }, "das"],
+        ["der Polizist", { "a": "der" }, { "a": "den" }],
+        ["das Fahrrad", "das", { "a": "das" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["die", "Das", ",", "Polizistin", "ist", "wartet", "die", "."], "answer": "Das ist die Polizistin, die wartet." },
+        { "tiles": ["den", "Ich", "Mann", ",", "kenne", "der", "pfeift", "."], "answer": "Ich kenne den Mann, der pfeift." },
+        { "tiles": ["ich", "Rudi", "Das", ",", "suche", "den", "ist", "."], "answer": "Das ist Rudi, den ich suche." },
+        { "tiles": ["das", "Kind", "Er", ",", "das", "kennt", "spielt", "."], "answer": "Er kennt das Kind, das spielt." },
+        { "tiles": ["bellt", "Hund", "sehe", "den", "Ich", ",", "der", "."], "answer": "Ich sehe den Hund, der bellt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["die", "Wahrheit", "den", "der", "unschuldig", "das"],
+      "text": "Hallo, hier ist Lena. Gestern war ich in Münster und habe ein Foto gemacht. Auf dem Foto sieht man einen Mann, {1} einen langen Mantel trägt. Er hat eine Tasche, {2} sehr schwer ist. Hinter ihm steht ein Haus, {3} ich gut kenne. Der Mann sucht einen Schlüssel, {4} er nicht findet. Er sagt: „Ich bin {5}!“ Aber die Polizistin sagt: „Sag die {6}!“",
+      "answers": ["der", "die", "das", "den", "unschuldig", "Wahrheit"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Täter", "Zeuge", "Dieb", "Lupe"], "answer": "Lupe" },
+        { "words": ["Hut", "Mantel", "Brille", "Schlüssel"], "answer": "Schlüssel" },
+        { "words": ["groß", "klein", "dünn", "Haar"], "answer": "Haar" },
+        { "words": ["verfolgen", "beobachten", "festnehmen", "Beweis"], "answer": "Beweis" },
+        { "words": ["Turm", "Dach", "Fenster", "Dieb"], "answer": "Dieb" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vorsicht, Taschendiebe!", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Wo bist du gerade, Lena?" },
+        { "who": "Lena", "de": "Auf dem Prinzipalmarkt. Ich sitze im Café vor der Kirche." },
+        { "who": "Max", "de": "Vorsicht! Hier gibt es viele Taschendiebe." },
+        { "who": "Lena", "de": "Ich weiß. Meine Tasche liegt unter dem Tisch." },
+        { "who": "Max", "de": "Gut. Siehst du den Mann, der dort steht? Er trägt einen Hut und beobachtet die Leute." },
+        { "who": "Lena", "de": "Ja, ich sehe ihn. Er ist seltsam. Ich rufe die Polizei." }
+      ],
+      "items": [
+        { "de": "Lena sitzt im Café.", "answer": true },
+        { "de": "Lenas Tasche liegt auf dem Tisch.", "answer": false },
+        { "de": "Lena weiß nichts von den Taschendieben.", "answer": false },
+        { "de": "Der Mann, der dort steht, trägt einen Hut.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Prinzipalmarkt", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Turm", "image": "turm" }, { "de": "Himmel", "image": "himmel" }, { "de": "Uhr", "image": "uhr" },
+        { "de": "Fenster", "image": "fenster" }, { "de": "Kirche", "image": "kirche" }, { "de": "Polizist", "image": "polizist" },
+        { "de": "Lupe", "image": "lupe" }, { "de": "Fahrrad", "image": "fahrrad" }, { "de": "Brille", "image": "brille" },
+        { "de": "Dieb", "image": "cpd_dieb" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Zeugenkarte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Ich heiße Berta Demir. Gestern Abend um acht Uhr habe ich am Prinzipalmarkt einen Mann gesehen. Er ist groß und dünn. Er hat einen Bart und einen Hut. Er trägt eine Tasche, die sehr schwer ist.",
+      "fields": [
+        { "label": "Name", "answer": "Berta Demir" },
+        { "label": "Wann?", "answer": "gestern Abend um acht Uhr" },
+        { "label": "Wo?", "answer": "am Prinzipalmarkt" },
+        { "label": "Wie ist der Mann?", "answer": "groß und dünn" },
+        { "label": "Was ist schwer?", "answer": "die Tasche" }
+      ],
+      "own": "Meine Zeugenkarte: Ich beschreibe eine Person" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "The woman who lives here is a witness.", "answer": "Die Frau, die hier wohnt, ist eine Zeugin." },
+        { "prompt": "That is the man that I have seen.", "answer": "Das ist der Mann, den ich gesehen habe." },
+        { "prompt": "Where is the bag that I am looking for?", "answer": "Wo ist die Tasche, die ich suche?" },
+        { "prompt": "Can you describe him? (Sie)", "answer": "Können Sie ihn beschreiben?" },
+        { "prompt": "The thief is tall and thin.", "answer": "Der Dieb ist groß und dünn." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with der, die, das or den, or with the place of the verb. Write the line correctly.",
+      "items": [
+        { "prompt": "Das ist der Mann, der ich gesehen habe.", "answer": "Das ist der Mann, den ich gesehen habe." },
+        { "prompt": "Das ist die Frau, die wohnt hier.", "answer": "Das ist die Frau, die hier wohnt." },
+        { "prompt": "Das ist das Fahrrad, die dort steht.", "answer": "Das ist das Fahrrad, das dort steht." },
+        { "prompt": "Der Polizist, den dort steht, ist freundlich.", "answer": "Der Polizist, der dort steht, ist freundlich." },
+        { "prompt": "Das ist der Hund, den ich habe gesehen.", "answer": "Das ist der Hund, den ich gesehen habe." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a witness if she saw anything. (Sie)", "answer": "Haben Sie etwas gesehen?" },
+        { "cue": "Say that you did not hear anything.", "answer": "Ich habe nichts gehört." },
+        { "cue": "Say that it was not you.", "answer": "Ich war es nicht!" },
+        { "cue": "Tell someone to call the police. (Sie)", "answer": "Rufen Sie die Polizei!" },
+        { "cue": "Point at a man and say he is the one who wears a hat.", "answer": "Das ist der Mann, der einen Hut trägt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wen kennst du im Haus? Beschreibe eine Frau und einen Mann.“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich kenne eine Frau, die" },
+        { "before": "Ich kenne einen Mann, der" },
+        { "before": "Er hat einen Hut, den" }
+      ],
+      "model": "Ich kenne eine Frau, die hinten im Haus wohnt. Ich kenne einen Mann, der immer pfeift. Er hat einen Hut, den ich schön finde." }
+  ]
+}

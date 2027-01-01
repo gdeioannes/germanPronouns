@@ -1,0 +1,117 @@
+{
+  "place": { "rule1": [0, 1, 3], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Anruf in der Werkstatt", "instruction": "Ein Kunde ruft in der Werkstatt an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Werkstatt Brandt. Was kann ich für Sie tun?",
+        "Guten Morgen. Mein Auto muss nächste Woche zum TÜV. Vorher möchte ich die Bremsen prüfen lassen.",
+        "Das geht. Bringen Sie den Wagen am Dienstag vorbei, dann schauen wir ihn auf der Hebebühne an.",
+        "Was wird das ungefähr kosten?",
+        "Die Prüfung kostet 90 Euro. Ist der Bremsbelag verschlissen, müssen wir ihn austauschen. Das sage ich Ihnen vorher.",
+        "Gut, das ist in Ordnung. Bis wann ist der Wagen dann fertig?",
+        "Spätestens am Mittwoch. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Lassen im Präsens und im Perfekt", "instruction": "Ergänze jede Zeile: Aus dem Präsens wird das Perfekt, aus dem Perfekt das Präsens.",
+      "head": ["Präsens", "Perfekt"],
+      "rows": [
+        ["Ich lasse das Öl wechseln.", "Ich habe das Öl wechseln lassen."],
+        ["Er lässt den Motor prüfen.", { "a": "Er hat den Motor prüfen lassen." }],
+        ["Wir lassen die Reifen austauschen.", { "a": "Wir haben die Reifen austauschen lassen." }],
+        ["Sie lässt das Dach reparieren.", { "a": "Sie hat das Dach reparieren lassen." }],
+        [{ "a": "Du lässt die Tür lackieren." }, "Du hast die Tür lackieren lassen."],
+        [{ "a": "Ihr lasst das Licht prüfen." }, "Ihr habt das Licht prüfen lassen."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["hat", "Werkstatt", "er", "die", "In", "Bremsen", "der", "prüfen", "lassen", "."], "answer": "In der Werkstatt hat er die Bremsen prüfen lassen." },
+        { "tiles": ["brauchen", "wir", "keine", "Heute", "auszutauschen", "Reifen", "."], "answer": "Heute brauchen wir keine Reifen auszutauschen." },
+        { "tiles": ["lackieren", "es", "lässt", "Er", ",", "zerkratzt", "weil", "es", "ist", "."], "answer": "Er lässt es lackieren, weil es zerkratzt ist." },
+        { "tiles": ["Woche", "den", "hat", "prüfen", "Letzte", "er", "Motor", "lassen", "."], "answer": "Letzte Woche hat er den Motor prüfen lassen." },
+        { "tiles": ["du", "nicht", "darfst", "Mit", "mehr", "fahren", "diesen", "Reifen", "."], "answer": "Mit diesen Reifen darfst du nicht mehr fahren." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Prüferin erzählt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["lassen", "lässt", "gelassen", "selbst", "brauchen", "nicht", "zu", "darf"],
+      "text": "Frau Kolb prüft seit 26 Jahren Autos. „Die meisten Fahrer {1} ihren Wagen erst prüfen, bevor der Termin beim TÜV ist“, sagt sie. „Mein Bruder {2} seinen Wagen dagegen jedes Jahr beim Mechaniker prüfen. Ich habe mein Auto noch nie in der Werkstatt {3}, ich schraube alles {4}. Neulich fragte mich eine Kundin, was sie machen lassen muss. Ich sagte: Sie {5} {6} alles {7} bezahlen, nur die Bremsen. Mit schlechten Bremsen {8} man nicht fahren. Das Licht und die Reifen sind noch in Ordnung.“",
+      "answers": ["lassen", "lässt", "gelassen", "selbst", "brauchen", "nicht", "zu", "darf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Jemand prüft meine Bremsen. → Ich lasse meine Bremsen …", "answer": "Ich lasse meine Bremsen prüfen." },
+        { "prompt": "Die Werkstatt hat unsere Reifen ausgetauscht. → Wir haben unsere Reifen …", "answer": "Wir haben unsere Reifen austauschen lassen." },
+        { "prompt": "Du musst das Auto nicht waschen. → Du brauchst …", "answer": "Du brauchst das Auto nicht zu waschen." },
+        { "prompt": "Sie müssen nur den Prüfbericht unterschreiben. → Sie brauchen nur …", "answer": "Sie brauchen nur den Prüfbericht zu unterschreiben." },
+        { "prompt": "Wir mussten nicht lange warten. → Wir brauchten …", "answer": "Wir brauchten nicht lange zu warten." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem TÜV", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Und? Hast du die Plakette bekommen?" },
+        { "who": "Max", "de": "Nein. Fahren darf ich das Auto nicht mehr, sagt Frau Kolb." },
+        { "who": "Lena", "de": "Aber du hast die Bremsen doch letzte Woche prüfen lassen!" },
+        { "who": "Max", "de": "Nur vorne. Hinten war es teurer, und der Mechaniker sagte, das brauche ich nicht sofort zu machen." },
+        { "who": "Lena", "de": "Und was sagt Frau Kolb dazu?" },
+        { "who": "Max", "de": "Sie sagt, das muss jetzt sofort gemacht werden. Morgen lasse ich das Auto abschleppen." }
+      ],
+      "items": [
+        { "de": "Max kann das Auto heute noch fahren.", "answer": false },
+        { "de": "Max hat nicht alle Bremsen prüfen lassen.", "answer": true },
+        { "de": "Der Mechaniker fand die Bremsen hinten nicht besonders dringend.", "answer": true },
+        { "de": "Frau Kolb und der Mechaniker sind einer Meinung.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was passt zusammen?", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["das Öl", "den zerkratzten Kotflügel", "das kaputte Auto", "die Rechnung", "die Plakette"],
+      "right": ["bezahlen", "anbringen", "wechseln", "abschleppen", "lackieren"],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Plakette", "cue": "Man bekommt sie nach der Prüfung, wenn das Auto in Ordnung ist." },
+        { "de": "Werkstatt", "cue": "Dort arbeitet ein Mechaniker und repariert dein Auto." },
+        { "de": "Prüfer", "cue": "Diese Person schaut unter dein Auto und schreibt auf, was nicht in Ordnung ist." },
+        { "de": "Bremse", "cue": "Damit hält das Auto an." },
+        { "de": "Reifen", "cue": "Vier davon tragen das Auto; im Winter tauscht man sie aus." },
+        { "de": "Rechnung", "cue": "Das Papier, auf dem der Preis der Reparatur steht." },
+        { "de": "Rost", "cue": "Das Metall an alten Autos wird davon rot und braun." },
+        { "de": "Motor", "cue": "Er steckt vorne im Auto und macht, dass es fährt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir bitte sagen, wann der Wagen fertig ist?", "answer": "Können Sie mir bitte sagen, wann der Wagen fertig ist?" },
+        { "prompt": "Lassen Sie bitte die Bremsen vor Freitag prüfen.", "answer": "Lass bitte die Bremsen vor Freitag prüfen." },
+        { "prompt": "Du brauchst mir die Rechnung nicht zu schicken.", "answer": "Sie brauchen mir die Rechnung nicht zu schicken." },
+        { "prompt": "Ich habe mein Auto bei Ihnen reparieren lassen.", "answer": "Ich habe mein Auto bei dir reparieren lassen." },
+        { "prompt": "Hast du die Plakette schon angebracht?", "answer": "Haben Sie die Plakette schon angebracht?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich habe gestern das Licht prüfen", "options": ["lassen", "gelassen"], "after": ".", "answer": "lassen" },
+        { "before": "Die Reparatur ist kostenlos, du", "options": ["musst nicht", "darfst nicht"], "after": "bezahlen.", "answer": "musst nicht" },
+        { "before": "Parken ist hier verboten. Hier", "options": ["musst du nicht", "darfst du nicht"], "after": "parken.", "answer": "darfst du nicht" },
+        { "before": "Max hat seinen Schlüssel in der Werkstatt", "options": ["gelassen", "lassen"], "after": ".", "answer": "gelassen" },
+        { "before": "Sie", "options": ["brauchen", "müssen"], "after": "das Auto nicht zu waschen.", "answer": "brauchen" },
+        { "before": "Ihr bringt das Auto in die Werkstatt und", "options": ["lasst", "lässt"], "after": "es prüfen.", "answer": "lasst" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich habe mein Auto reparieren gelassen.", "answer": "Ich habe mein Auto reparieren lassen." },
+        { "prompt": "Du brauchst das Auto nicht waschen.", "answer": "Du brauchst das Auto nicht zu waschen." },
+        { "prompt": "Er lasst die Reifen austauschen.", "answer": "Er lässt die Reifen austauschen." },
+        { "prompt": "Hier musst du nicht parken, es ist verboten.", "answer": "Hier darfst du nicht parken, es ist verboten." },
+        { "prompt": "Ich lasse reparieren das Auto.", "answer": "Ich lasse das Auto reparieren." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Sag, welche Arbeit am Auto du nie selbst machst, sondern in der Werkstatt machen lässt.", "answer": "Ich lasse das Öl immer in der Werkstatt wechseln." },
+        { "cue": "Sag dem Mechaniker, was du letzte Woche hast machen lassen.", "answer": "Ich habe die Bremsen prüfen lassen." },
+        { "cue": "Sag einem Freund, dass er das Auto heute nicht waschen muss.", "answer": "Du brauchst das Auto heute nicht zu waschen." },
+        { "cue": "Erkläre einem Besucher, dass das Parken vor der Werkstatt verboten ist.", "answer": "Hier darfst du nicht parken." },
+        { "cue": "Erzähl, was du als Kind am Wochenende nicht tun musstest.", "answer": "Ich brauchte am Wochenende nicht früh aufzustehen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man sein Auto selbst reparieren oder in die Werkstatt bringen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man bei den Bremsen nichts selbst machen sollte. Einerseits ist die Werkstatt teurer, andererseits haben die Mechaniker das Werkzeug und die Erfahrung. Ein Beispiel: Max hat sein Auto vom Onkel prüfen lassen, und Frau Kolb hat den Kleiderbügel am Auspuff gefunden. Deshalb lasse ich wichtige Reparaturen immer von einem Mechaniker machen." }
+  ]
+}

@@ -19,7 +19,7 @@
 
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ListObjectsV2Command, PutObjectCommand, S3Client } from '@aws-sdk/client-s3';
 import { downloadName, isRemoteMedia } from './media-rule.mjs';
@@ -50,6 +50,19 @@ const tracked = execFileSync('git', ['ls-files', '-z', 'static'], { cwd: root, e
 	.filter(isRemoteMedia)
 	.filter((f) => existsSync(join(root, 'static', f)));
 
+// 1b. The older editions of the German books, offered on each book's page
+// (bookOldPdf in content/books.ts). They are not in git: tool/gen-book2.mjs keeps
+// them in books-archive/<Level>/<lang>_e<N>.pdf, so only a run on the machine
+// that printed the books sends them; the deploy workflow finds none and skips.
+/** Key in the bucket → file on disk, for what is not under static/. */
+const elsewhere = new Map();
+const archive = join(root, 'books-archive');
+if (existsSync(archive))
+	for (const level of readdirSync(archive).filter((d) => /^[ABC][12]\.[12]$/.test(d)))
+		for (const f of readdirSync(join(archive, level)).filter((x) => /^[a-z]{2}_e\d+\.pdf$/.test(x))) elsewhere.set(`books/v2/${level}/${f}`, join(archive, level, f));
+const fileOf = (f) => elsewhere.get(f) ?? join(root, 'static', f);
+const wanted = [...tracked.filter((f) => !elsewhere.has(f)), ...elsewhere.keys()];
+
 // 2. What is there: key → ETag (the MD5 of a single-part upload).
 const remote = new Map();
 let token;
@@ -60,10 +73,10 @@ do {
 } while (token);
 
 // 3. Upload the difference.
-const todo = tracked.filter((f) => remote.get(f) !== md5(join(root, 'static', f)));
+const todo = wanted.filter((f) => remote.get(f) !== md5(fileOf(f)));
 const mb = (n) => (n / 1e6).toFixed(1);
-const bytes = todo.reduce((n, f) => n + readFileSync(join(root, 'static', f)).length, 0);
-console.log(`${tracked.length} media files, ${remote.size} in the bucket, ${todo.length} to upload (${mb(bytes)} MB).`);
+const bytes = todo.reduce((n, f) => n + readFileSync(fileOf(f)).length, 0);
+console.log(`${wanted.length} media files (${elsewhere.size} older book editions), ${remote.size} in the bucket, ${todo.length} to upload (${mb(bytes)} MB).`);
 if (dry) {
 	for (const f of todo.slice(0, 50)) console.log(`  ${f}`);
 	if (todo.length > 50) console.log(`  … and ${todo.length - 50} more`);
@@ -94,12 +107,17 @@ console.log('Bucket up to date.');
 
 async function upload(f) {
 	const pdf = f.endsWith('.pdf');
-	const name = downloadName(f);
+	// A book's newest PDF keeps its address from edition to edition, so its saved name carries the edition stamped
+	// in the file (tool/book-pdf-meta.mjs): "German A1.1, edition 8.pdf", like the older ones kept beside it.
+	const body = readFileSync(fileOf(f));
+	const newest = /^books\/v2\/([ABC][12]\.[12])\/([a-z]{2})\.pdf$/.exec(f);
+	const stamp = newest && /%lq-meta edition=(\d+)/.exec(body.subarray(-4096).toString('latin1'))?.[1];
+	const name = stamp ? downloadName(`books/v2/${newest[1]}/${newest[2]}_e${stamp}.pdf`) : downloadName(f);
 	await s3.send(
 		new PutObjectCommand({
 			Bucket: bucket,
 			Key: f,
-			Body: readFileSync(join(root, 'static', f)),
+			Body: body,
 			ContentType: pdf ? 'application/pdf' : 'audio/mpeg',
 			// A day: a re-recorded story clip or a reprinted book shows up by tomorrow.
 			CacheControl: 'public, max-age=86400',

@@ -1,0 +1,103 @@
+{
+  "place": { "rule1": [0, 4, 5], "rule2": [2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Suppe und Wasser", "instruction": "A guest orders in a restaurant. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Was möchten Sie?", "Ich hätte gern eine Suppe, bitte.", "Gern. Und zu trinken?", "Ein Glas Wasser, bitte.", "Die Rechnung, bitte.", "Das macht acht Euro.", "Neun, bitte. Stimmt so. Danke!"] },
+    { "at": "rule2", "kind": "grid", "title": "mir, dir, Ihnen", "instruction": "Write mir, dir or Ihnen in each empty box. Read each column with its beginning.",
+      "head": ["who", "Er hilft …", "Das Bild gefällt …", "Wie geht es …?"],
+      "rows": [
+        ["ich", "mir", { "a": "mir" }, { "a": "mir" }],
+        ["du", { "a": "dir" }, "dir", { "a": "dir" }],
+        ["Sie", { "a": "Ihnen" }, { "a": "Ihnen" }, "Ihnen"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Bier", "gern", "Ich", "ein", "hätte", "."], "answer": "Ich hätte gern ein Bier." },
+        { "tiles": ["helfen", "Können", "bitte", "mir", "Sie", "?"], "answer": "Können Sie mir bitte helfen?" },
+        { "tiles": ["gern", "würde", "Ich", "bezahlen", "."], "answer": "Ich würde gern bezahlen." },
+        { "tiles": ["haben", "Könnte", "Speisekarte", "die", "ich", "?"], "answer": "Könnte ich die Speisekarte haben?" },
+        { "tiles": ["geht", "Wie", "dir", "es", "?"], "answer": "Wie geht es dir?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max im Biergarten", "instruction": "Write each word from the box in its gap.",
+      "bank": ["hätte", "würde", "Könnten", "Ihnen", "dir", "mir"],
+      "text": "Hallo, ich bin Max und sitze im Biergarten. Ich sage zum Kellner: „Ich {1} gern eine Brezel. Ich {2} gern bezahlen. {3} Sie mir bitte die Rechnung geben? Ich danke {4}!“ Dann schreibe ich an Maya: „Wie geht es {5}? Heute geht es {6} gut.“",
+      "answers": ["hätte", "würde", "Könnten", "Ihnen", "dir", "mir"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["das Bier", "die Limonade", "der Saft", "die Wurst"], "answer": "die Wurst" },
+        { "words": ["die Gabel", "der Löffel", "das Messer", "der Tisch"], "answer": "der Tisch" },
+        { "words": ["mir", "dir", "Ihnen", "ich"], "answer": "ich" },
+        { "words": ["Ich hätte gern", "Ich würde gern", "Könnten Sie", "Ich will"], "answer": "Ich will" },
+        { "words": ["durstig", "hungrig", "salzig", "der Gast"], "answer": "der Gast" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Kommst du auch?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hallo Lena! Ich sitze draußen im Biergarten. Kommst du auch?" },
+        { "who": "Lena", "de": "Gern! Wann?" },
+        { "who": "Maya", "de": "Um drei Uhr. Ich trinke eine Limonade." },
+        { "who": "Lena", "de": "Super! Kannst du mir bitte eine Brezel holen?" },
+        { "who": "Maya", "de": "Gern. Ich hole sie dir." },
+        { "who": "Lena", "de": "Danke! Bis gleich." }
+      ],
+      "items": [
+        { "de": "Maya sitzt draußen.", "answer": true },
+        { "de": "Maya trinkt ein Bier.", "answer": false },
+        { "de": "Lena möchte eine Brezel.", "answer": true },
+        { "de": "Lena ist schon im Biergarten.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in the column of its article.",
+      "words": ["Bier", "Brezel", "Tisch", "Suppe", "Glas", "Löffel", "Rechnung", "Wasser", "Saft", "Gabel", "Messer", "Kellner"],
+      "columns": ["der", "die", "das"],
+      "answers": [2, 1, 0, 1, 2, 0, 1, 2, 0, 1, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Bier", "image": "bier" }, { "de": "Glas", "image": "glas" }, { "de": "Brezel", "image": "brezel" },
+        { "de": "Saft", "image": "saft" }, { "de": "Wurst", "image": "wurst" }, { "de": "Gabel", "image": "gabel" },
+        { "de": "Teller", "image": "cpd_teller" }, { "de": "Limonade", "image": "limonade" }, { "de": "Kellner", "image": "kellner" },
+        { "de": "Rechnung", "image": "rechnung" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Tafel im Biergarten", "instruction": "Read the board and fill in the card.",
+      "frame": "ad",
+      "text": "Heute im Biergarten: Suppe 4,20 €, Wurst mit Salat 6,80 €, Brezel 2,50 €, Limonade 3,00 €. Hier ist Selbstbedienung. Bezahlen Sie bitte an der Kasse. Guten Appetit!",
+      "fields": [
+        { "label": "Die Suppe kostet", "answer": "4,20 €" },
+        { "label": "Die Brezel kostet", "answer": "2,50 €" },
+        { "label": "Die Limonade kostet", "answer": "3,00 €" },
+        { "label": "Wie ist es hier?", "answer": "Selbstbedienung" },
+        { "label": "Wo bezahlt man?", "answer": "an der Kasse" }
+      ],
+      "own": "Deine Bestellung" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German. Be polite.",
+      "items": [
+        { "prompt": "I would like a soup, please.", "answer": "Ich hätte gern eine Suppe, bitte." },
+        { "prompt": "Could you help me? (Sie)", "answer": "Könnten Sie mir helfen?" },
+        { "prompt": "How are you? (to a friend)", "answer": "Wie geht es dir?" },
+        { "prompt": "I thank you. (to a stranger)", "answer": "Ich danke Ihnen." },
+        { "prompt": "I would like to pay.", "answer": "Ich würde gern bezahlen." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a polite chunk, a word for „to whom“ or an article. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich hätte gern bezahlen.", "answer": "Ich würde gern bezahlen." },
+        { "prompt": "Können Sie mich bitte helfen?", "answer": "Können Sie mir bitte helfen?" },
+        { "prompt": "Wie geht es du?", "answer": "Wie geht es dir?" },
+        { "prompt": "Ich danke Sie.", "answer": "Ich danke Ihnen." },
+        { "prompt": "Ich hätte gern ein Brezel.", "answer": "Ich hätte gern eine Brezel." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Order a glass of water politely.", "answer": "Ich hätte gern ein Glas Wasser." },
+        { "cue": "Ask a stranger to help you.", "answer": "Können Sie mir bitte helfen?" },
+        { "cue": "Say that you would like to pay.", "answer": "Ich würde gern bezahlen." },
+        { "cue": "Ask a friend how she is.", "answer": "Wie geht es dir?" },
+        { "cue": "Tell the waiter to keep the change.", "answer": "Stimmt so." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wie geht es dir? Was möchtest du im Biergarten essen?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Mir geht es" },
+        { "before": "Ich hätte gern" },
+        { "before": "Ich würde gern" }
+      ],
+      "model": "Mir geht es gut. Ich hätte gern eine Suppe und ein Wasser. Ich würde gern draußen sitzen." }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Anruf von der Firma", "instruction": "Frau Wagner bekommt einen Anruf. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Firma Hoffmann. Hier spricht Herr Hoffmann.",
+        "Guten Morgen, mein Name ist Wagner. Ich habe Ihnen meine Bewerbung geschickt.",
+        "Ja, Frau Wagner, ich habe Ihre Unterlagen gelesen. Haben Sie am Dienstag Zeit für ein Vorstellungsgespräch?",
+        "Ja, gern. Um wie viel Uhr?",
+        "Um zehn Uhr. Bitte bringen Sie Ihren Lebenslauf mit.",
+        "Gut, ich bringe ihn mit. Vielen Dank für Ihre Zeit!",
+        "Gern. Bis Dienstag, Frau Wagner!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Paare", "instruction": "Schreib zu jedem Wort das Wort, das dazugehört.",
+      "head": ["Wort", "Paar", "Wort", "Paar"],
+      "rows": [
+        ["brutto", { "a": "netto" }, "Vollzeit", { "a": "Teilzeit" }],
+        ["befristet", { "a": "unbefristet" }, "der Arbeitgeber", { "a": "der Arbeitnehmer" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["fragt", "ich", "wann", "Sie", ",", "kann", "anfangen", "."], "answer": "Sie fragt, wann ich anfangen kann." },
+        { "tiles": ["kündige", ",", "brauche", "ich", "Weil", "ich", "Arbeit", "."], "answer": "Weil ich kündige, brauche ich Arbeit." },
+        { "tiles": ["die", "Montag", "hat", "Unterlagen", "Max", "Am", "eingereicht", "."], "answer": "Am Montag hat Max die Unterlagen eingereicht." },
+        { "tiles": ["er", ",", "sagen", "dass", "streng", "Alle", "ist", "."], "answer": "Alle sagen, dass er streng ist." },
+        { "tiles": ["ob", "Lena", "er", "hat", ",", "fragt", "Zeit", "."], "answer": "Lena fragt, ob er Zeit hat." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Bewerbung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["bis", "für", "ob", "weil", "bei", "seit", "als", "ab"],
+      "text": "Sehr geehrte Frau Brandt, ich bewerbe mich {1} Verkäuferin in Ihrer Firma. Ich schreibe Ihnen, {2} mir Ihre Anzeige gut gefällt. Ich arbeite {3} drei Jahren {4} einer kleinen Firma. Ich kann {5} dem ersten März anfangen. Ich möchte wissen, {6} ich meine Unterlagen per Post schicken soll. Von Montag {7} Freitag bin ich nach der Arbeit zu Hause. Vielen Dank {8} Ihre Zeit. Mit freundlichen Grüßen, Tanja Wagner",
+      "answers": ["als", "weil", "seit", "bei", "ab", "ob", "bis", "für"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wann kann ich anfangen? → Ich möchte wissen, …", "answer": "Ich möchte wissen, wann ich anfangen kann." },
+        { "prompt": "Die Stelle ist spannend. Ich bewerbe mich. → Ich bewerbe mich, weil …", "answer": "Ich bewerbe mich, weil die Stelle spannend ist." },
+        { "prompt": "Frau Brandt fragt: „Haben Sie Erfahrung?“ → Frau Brandt fragt, ob …", "answer": "Frau Brandt fragt, ob Sie Erfahrung haben." },
+        { "prompt": "Max sagt: „Ich bin zu ehrlich.“ → Max sagt, dass …", "answer": "Max sagt, dass er zu ehrlich ist." },
+        { "prompt": "Lena arbeitet viel. Sie hat viele Überstunden. → Weil Lena …", "answer": "Weil Lena viel arbeitet, hat sie viele Überstunden." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Gespräch", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Tanja",
+      "lines": [
+        { "who": "Jonas", "de": "Und? Wie war dein Vorstellungsgespräch?" },
+        { "who": "Tanja", "de": "Ganz gut! Die Chefin war nett, aber die Stelle ist nur ein Jahr lang." },
+        { "who": "Jonas", "de": "Und das Gehalt?" },
+        { "who": "Tanja", "de": "Super. Aber sie möchte, dass ich oft Überstunden mache." },
+        { "who": "Jonas", "de": "Nimmst du die Stelle?" },
+        { "who": "Tanja", "de": "Ich weiß noch nicht. Ich melde mich bis Freitag." }
+      ],
+      "items": [
+        { "de": "Tanja hat schon einen Vertrag unterschrieben.", "answer": false },
+        { "de": "Die Stelle ist nicht unbefristet.", "answer": true },
+        { "de": "Tanja findet das Gehalt gut.", "answer": true },
+        { "de": "Die Firma möchte, dass Tanja immer um fünf Feierabend hat.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["einen Brief", "Überstunden", "über das Gehalt", "bei der Firma", "auf Ihre Antwort"],
+      "right": ["kündigen", "sich freuen", "unterschreiben", "verhandeln", "machen"],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bewerbung", "cue": "Du schickst sie an eine Firma, wenn du eine Stelle willst." },
+        { "de": "Lebenslauf", "cue": "Eine Seite mit deinen Jobs und Schulen." },
+        { "de": "Vertrag", "cue": "Du unterschreibst ihn, wenn die Firma dich nimmt." },
+        { "de": "Gehalt", "cue": "Das Geld, das du jeden Monat verdienst." },
+        { "de": "Erfahrung", "cue": "Was du nach drei Jahren im Verkauf mitbringst." },
+        { "de": "Praktikum", "cue": "Du arbeitest ein paar Wochen in einer Firma und lernst dort." },
+        { "de": "Firma", "cue": "Dort arbeiten viele Kollegen zusammen." },
+        { "de": "Kollege", "cue": "Er arbeitet im Büro neben dir." },
+        { "de": "Feierabend", "cue": "Um fünf Uhr ist die Arbeit zu Ende." },
+        { "de": "Besprechung", "cue": "Alle sitzen zusammen und reden über die Arbeit." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Schick mir bitte deinen Lebenslauf.", "answer": "Schicken Sie mir bitte Ihren Lebenslauf." },
+        { "prompt": "Kannst du die Unterlagen in doppelter Ausführung schicken?", "answer": "Können Sie die Unterlagen in doppelter Ausführung schicken?" },
+        { "prompt": "Wann können Sie anfangen?", "answer": "Wann kannst du anfangen?" },
+        { "prompt": "Ich freue mich auf deine Antwort.", "answer": "Ich freue mich auf Ihre Antwort." },
+        { "prompt": "Ich melde mich bis Freitag bei Ihnen.", "answer": "Ich melde mich bis Freitag bei dir." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Das Gehalt vor den Steuern ist 3.000 Euro", "options": ["brutto", "netto"], "after": ".", "answer": "brutto" },
+        { "before": "Ich arbeite zwanzig Stunden pro Woche, also in", "options": ["Vollzeit", "Teilzeit"], "after": ".", "answer": "Teilzeit" },
+        { "before": "Die Firma zahlt das Gehalt. Sie ist der", "options": ["Arbeitgeber", "Arbeitnehmer"], "after": ".", "answer": "Arbeitgeber" },
+        { "before": "Max hat nur einen Vertrag für sechs Monate. Der Vertrag ist", "options": ["befristet", "unbefristet"], "after": ".", "answer": "befristet" },
+        { "before": "Ich freue mich auf", "options": ["Ihre", "Ihren"], "after": "Antwort.", "answer": "Ihre" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Ich bewerbe um die Stelle.", "answer": "Ich bewerbe mich um die Stelle." },
+        { "prompt": "Ich bewerbe mich, weil die Stelle ist spannend.", "answer": "Ich bewerbe mich, weil die Stelle spannend ist." },
+        { "prompt": "Die Stelle interessieren mich.", "answer": "Die Stelle interessiert mich." },
+        { "prompt": "Herr Bell, wann kannst Sie anfangen?", "answer": "Herr Bell, wann können Sie anfangen?" },
+        { "prompt": "Ich arbeite gern in Team.", "answer": "Ich arbeite gern im Team." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, warum du dich auf eine Stelle bewirbst.", "answer": "Ich bewerbe mich, weil die Stelle abwechslungsreich ist." },
+        { "cue": "Frag am Telefon, wann eine Antwort kommt.", "answer": "Wann bekomme ich eine Rückmeldung?" },
+        { "cue": "Erkläre, ab wann du anfangen kannst.", "answer": "Ich kann ab dem ersten März anfangen." },
+        { "cue": "Erzähl, was du im Team gut kannst.", "answer": "Ich arbeite gern im Team und bin zuverlässig." },
+        { "cue": "Sag Danke, wenn das Gespräch zu Ende ist.", "answer": "Vielen Dank für Ihre Zeit. Ich freue mich auf Ihre Antwort." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man im Vorstellungsgespräch immer ehrlich sein? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man im Vorstellungsgespräch ehrlich sein soll. Einerseits merkt die Firma schnell, wenn man lügt. Ein Beispiel: Max sagt die Wahrheit über sein Gehalt, und Frau Brandt findet das gut. Deshalb antworte ich immer ehrlich, aber höflich." }
+  ]
+}

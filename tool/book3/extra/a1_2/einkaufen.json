@@ -1,0 +1,100 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Auf dem Markt", "instruction": "A customer buys food at a market stall. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Was brauchen Sie?", "Ich brauche einen Salat und ein Pfund Tomaten.", "Sonst noch etwas?", "Ja, eine Flasche Milch, bitte.", "Das macht vier Euro zwanzig. Möchten Sie den Bon?", "Nein, danke. Mit Karte, bitte.", "Kein Problem. Auf Wiedersehen!"] },
+    { "at": "rule2", "kind": "grid", "title": "Drei Wörter, drei Formen", "instruction": "Fill in the table. Write the article and the noun.",
+      "head": ["", "der Salat", "die Tomate", "das Ei"],
+      "rows": [
+        ["Ich kaufe …", { "a": "den Salat" }, "die Tomate", { "a": "das Ei" }],
+        ["Ich brauche (a)", { "a": "einen Salat" }, { "a": "eine Tomate" }, "ein Ei"],
+        ["Ich habe (no)", "keinen Salat", { "a": "keine Tomate" }, { "a": "kein Ei" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Korb", "Ich", "einen", "brauche", "."], "answer": "Ich brauche einen Korb." },
+        { "tiles": ["keinen", "hat", "Kaffee", "Maya", "."], "answer": "Maya hat keinen Kaffee." },
+        { "tiles": ["Tasche", "du", "Hast", "eine", "?"], "answer": "Hast du eine Tasche?" },
+        { "tiles": ["offen", "Der", "nicht", "ist", "Laden", "."], "answer": "Der Laden ist nicht offen." },
+        { "tiles": ["ich", "Am", "ein", "kaufe", "Samstag", "."], "answer": "Am Samstag kaufe ich ein." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Kemal schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["braucht", "keine", "nicht", "einen", "Bon", "Kilo"],
+      "text": "Ich bin Kemal und arbeite im Supermarkt. Am Samstag kaufen viele Leute ein. Ein Kunde {1} Milch und Eier. Er hat {2} Tasche, also nimmt er eine Papiertüte. Dann nimmt er {3} Salat. Die Äpfel sind heute {4} teuer: Ich wiege ein {5} für ihn. An der Kasse frage ich: „Möchten Sie den {6}?“",
+      "answers": ["braucht", "keine", "einen", "nicht", "Kilo", "Bon"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Apfel", "die Tomate", "die Banane", "die Kasse"], "answer": "die Kasse" },
+        { "words": ["der Korb", "der Jutebeutel", "der Einkaufswagen", "der Wein"], "answer": "der Wein" },
+        { "words": ["ein Liter", "ein Kilo", "ein Pfund", "ein Schild"], "answer": "ein Schild" },
+        { "words": ["suchen", "brauchen", "nehmen", "offen"], "answer": "offen" },
+        { "words": ["kein", "keine", "keinen", "nicht"], "answer": "nicht" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Supermarkt", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Ich bin im Supermarkt. Was brauchst du?" },
+        { "who": "Lena", "de": "Ich brauche einen Salat und Tomaten." },
+        { "who": "Max", "de": "Die Tomaten sind ausverkauft. Ich habe keine." },
+        { "who": "Lena", "de": "Kein Problem. Haben wir genug Brot?" },
+        { "who": "Max", "de": "Ja, Brot haben wir genug. Aber wir haben keine Milch mehr." },
+        { "who": "Lena", "de": "Dann brauchen wir einen Liter Milch." }
+      ],
+      "items": [
+        { "de": "Lena braucht einen Salat.", "answer": true },
+        { "de": "Die Tomaten sind ausverkauft.", "answer": true },
+        { "de": "Sie haben kein Brot.", "answer": false },
+        { "de": "Sie brauchen zwei Liter Milch.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Tomate", "Brot", "Korb", "Milch", "Ei", "Wein", "Kasse", "Regal", "Apfel", "Obst", "Wurst", "Salat"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 2, 0, 1, 2, 0, 1, 2, 0, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Tomate", "image": "tomate" }, { "de": "Apfel", "image": "apfel" }, { "de": "Regal", "image": "regal" },
+        { "de": "Kasse", "image": "kasse" }, { "de": "Banane", "image": "banane" }, { "de": "Butter", "image": "butter" },
+        { "de": "Wurst", "image": "wurst" }, { "de": "Brot", "image": "brot" }, { "de": "Salat", "image": "salat" },
+        { "de": "Wein", "image": "wein" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Aushang", "instruction": "Read the notice and fill in the card.", "frame": "ad",
+      "text": "Supermarkt Lehmann: Am Samstag ist der Laden bis acht geöffnet. Am Sonntag ist alles zu. Im Angebot: ein Kilo Äpfel für einen Euro und eine Flasche Wein für vier Euro. Die Eier sind ausverkauft.",
+      "fields": [
+        { "label": "Am Samstag geöffnet bis", "answer": "8 Uhr (acht)" },
+        { "label": "Am Sonntag ist der Laden", "answer": "zu" },
+        { "label": "Ein Kilo Äpfel kostet", "answer": "1 Euro (ein Euro)" },
+        { "label": "Ausverkauft sind die", "answer": "Eier" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I need a basket.", "answer": "Ich brauche einen Korb." },
+        { "prompt": "We have no milk.", "answer": "Wir haben keine Milch." },
+        { "prompt": "The bread is not expensive.", "answer": "Das Brot ist nicht teuer." },
+        { "prompt": "I am looking for the cloth bag.", "answer": "Ich suche den Jutebeutel." },
+        { "prompt": "Lena has no coffee.", "answer": "Lena hat keinen Kaffee." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with ein, kein or nicht. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich brauche ein Wagen.", "answer": "Ich brauche einen Wagen." },
+        { "prompt": "Wir haben nicht Milch.", "answer": "Wir haben keine Milch." },
+        { "prompt": "Maya hat keine Kaffee.", "answer": "Maya hat keinen Kaffee." },
+        { "prompt": "Der Wein ist kein teuer.", "answer": "Der Wein ist nicht teuer." },
+        { "prompt": "Ich verstehe nicht das.", "answer": "Ich verstehe das nicht." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you need a litre of milk.", "answer": "Ich brauche einen Liter Milch." },
+        { "cue": "Say that you have no coffee.", "answer": "Ich habe keinen Kaffee." },
+        { "cue": "Say that the apples are not expensive.", "answer": "Die Äpfel sind nicht teuer." },
+        { "cue": "Ask the seller for a kilo of tomatoes.", "answer": "Ich möchte ein Kilo Tomaten, bitte." },
+        { "cue": "Say that you pay in cash.", "answer": "Ich zahle bar." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Was brauchst du aus dem Supermarkt? Und was hast du nicht mehr?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich brauche" },
+        { "before": "Wir haben" },
+        { "before": "Ich kaufe" }
+      ],
+      "model": "Ich brauche einen Salat und ein Pfund Tomaten. Wir haben keine Milch mehr. Ich kaufe auch eine Flasche Wein." }
+  ]
+}

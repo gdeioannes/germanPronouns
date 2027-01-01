@@ -1,0 +1,107 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Information", "instruction": "A guest asks at the hotel desk about the palace. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Morgen! Darf ich Sie etwas fragen?",
+        "Natürlich. Kann ich Ihnen weiterhelfen?",
+        "Wissen Sie, ob das Schloss heute geöffnet ist?",
+        "Ja, von neun bis fünf Uhr. Der Eintritt kostet acht Euro.",
+        "Und können Sie mir sagen, wie weit es bis zum Schloss ist?",
+        "Zu Fuß sind es zwanzig Minuten. Hier ist ein Stadtplan.",
+        "Danke, sehr freundlich!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Fragen einpacken", "instruction": "Every question starts with Wissen Sie, … Write what comes after the comma. The verb goes last.",
+      "head": ["direct", "Wissen Sie, …", "direct", "Wissen Sie, …"],
+      "rows": [
+        ["Wo ist der Park?", "wo der Park ist?", "Ist das Schloss geöffnet?", { "a": "ob das Schloss geöffnet ist?" }],
+        ["Wann kommt der Bus?", { "a": "wann der Bus kommt?" }, "Hat das Hotel ein Zimmer?", { "a": "ob das Hotel ein Zimmer hat?" }],
+        ["Wie viel kostet die Karte?", { "a": "wie viel die Karte kostet?" }, "Gibt es hier eine Führung?", { "a": "ob es hier eine Führung gibt?" }],
+        ["Wo wohnt der Dichter?", { "a": "wo der Dichter wohnt?" }, "Ist das Museum heute offen?", { "a": "ob das Museum heute offen ist?" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["es", "Wissen", "ob", "Sie", ",", "offen", "ist", "?"], "answer": "Wissen Sie, ob es offen ist?" },
+        { "tiles": ["wann", "nicht", "Ich", ",", "er", "weiß", "kommt", "."], "answer": "Ich weiß nicht, wann er kommt." },
+        { "tiles": ["viel", "Wissen", "das", ",", "wie", "Sie", "kostet", "?"], "answer": "Wissen Sie, wie viel das kostet?" },
+        { "tiles": ["ich", "wer", "Darf", ",", "fragen", "er", "ist", "?"], "answer": "Darf ich fragen, wer er ist?" },
+        { "tiles": ["frage", "sie", "Ich", "ob", ",", "mich", "kommt", "."], "answer": "Ich frage mich, ob sie kommt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Maya schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["wer", "ob", "wo", "was", "wie", "wann"],
+      "text": "Liebe Lena, heute war ich bei der Information. Ich habe gefragt: Können Sie mir sagen, {1} das Goethehaus ist? Antwort: am Frauenplan. Wissen Sie, {2} es heute geöffnet ist? Antwort: nein, es ist geschlossen. Ich möchte wissen, {3} es morgen aufmacht. Antwort: um neun. Darf ich fragen, {4} weit es bis zum Schloss ist? Antwort: zwanzig Minuten. Ich frage mich, {5} im Goethehaus gewohnt hat. Antwort: Goethe! Und ich möchte auch wissen, {6} der Eintritt kostet. Antwort: acht Euro.",
+      "answers": ["wo", "ob", "wann", "wie", "wer", "was"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["das Museum", "das Hotel", "das Schloss", "das Formular"], "answer": "das Formular" },
+        { "words": ["hilfsbereit", "sehenswert", "beliebt", "die Führung"], "answer": "die Führung" },
+        { "words": ["erklären", "buchen", "anbieten", "der Prospekt"], "answer": "der Prospekt" },
+        { "words": ["wo", "wann", "wie", "ob"], "answer": "ob" },
+        { "words": ["der Tourist", "die Kollegin", "der Dichter", "das Gedicht"], "answer": "das Gedicht" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was wissen wir?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Hallo Lena! Bist du schon in Weimar?" },
+        { "who": "Lena", "de": "Ja, seit gestern. Ich bin im Hotel am Marktplatz." },
+        { "who": "Max", "de": "Weißt du, ob es dort eine Führung gibt?" },
+        { "who": "Lena", "de": "Ich weiß nicht. Ich frage morgen an der Information." },
+        { "who": "Max", "de": "Kannst du auch fragen, wie viel der Eintritt kostet?" },
+        { "who": "Lena", "de": "Mache ich. Ich möchte auch wissen, wann das Schloss aufmacht." }
+      ],
+      "items": [
+        { "de": "Lena ist seit gestern in Weimar.", "answer": true },
+        { "de": "Lena weiß schon, ob es eine Führung gibt.", "answer": false },
+        { "de": "Max möchte den Preis wissen.", "answer": true },
+        { "de": "Das Hotel ist nicht am Marktplatz.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Markt in Weimar", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Fenster", "image": "fenster" }, { "de": "Laterne", "image": "laterne" }, { "de": "Stadtplan", "image": "stadtplan" },
+        { "de": "Hotel", "image": "cpd_hotel" }, { "de": "Museum", "image": "cpd_museum" }, { "de": "Eintritt", "image": "eintritt" },
+        { "de": "Tourist", "image": "tourist" }, { "de": "Formular", "image": "cpd_formular" }, { "de": "Adresse", "image": "adresse" },
+        { "de": "Schloss", "image": "cpd_schloss" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Die Führung", "instruction": "Read the notice and fill in the boxes.",
+      "text": "Die Führung durch Weimar beginnt am Samstag um zehn Uhr am Marktplatz. Der Rundgang dauert zwei Stunden. Der Eintritt kostet zwölf Euro. Mit Ermäßigung kostet er acht Euro. Bitte buchen Sie vorher bei der Information.",
+      "fields": [
+        { "label": "Was?", "answer": "Die Führung durch Weimar" },
+        { "label": "Wann?", "answer": "am Samstag um zehn Uhr" },
+        { "label": "Wo?", "answer": "am Marktplatz" },
+        { "label": "Wie lange?", "answer": "zwei Stunden" },
+        { "label": "Eintritt mit Ermäßigung", "answer": "acht Euro" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Can you tell me where the park is? (Sie)", "answer": "Können Sie mir sagen, wo der Park ist?" },
+        { "prompt": "Do you know whether the hotel has a room? (Sie)", "answer": "Wissen Sie, ob das Hotel ein Zimmer hat?" },
+        { "prompt": "I would like to know when the bus comes.", "answer": "Ich möchte wissen, wann der Bus kommt." },
+        { "prompt": "I do not know whether the shop is closed.", "answer": "Ich weiß nicht, ob das Geschäft geschlossen ist." },
+        { "prompt": "May I ask you something? (Sie)", "answer": "Darf ich Sie etwas fragen?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake in a wrapped question: the verb, ob, or a comma. Write the line correctly.",
+      "items": [
+        { "prompt": "Wissen Sie, wo ist das Hotel?", "answer": "Wissen Sie, wo das Hotel ist?" },
+        { "prompt": "Darf ich fragen, wie viel kostet die Karte?", "answer": "Darf ich fragen, wie viel die Karte kostet?" },
+        { "prompt": "Wissen Sie, das Museum heute geöffnet ist?", "answer": "Wissen Sie, ob das Museum heute geöffnet ist?" },
+        { "prompt": "Ich weiß nicht, ob es hier gibt eine Führung.", "answer": "Ich weiß nicht, ob es hier eine Führung gibt." },
+        { "prompt": "Wissen Sie ob das Hotel ein Zimmer hat?", "answer": "Wissen Sie, ob das Hotel ein Zimmer hat?" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask a stranger politely where the park is.", "answer": "Können Sie mir sagen, wo der Park ist?" },
+        { "cue": "Ask whether the museum is open today.", "answer": "Wissen Sie, ob das Museum heute geöffnet ist?" },
+        { "cue": "Say that you would like to know when the tour begins.", "answer": "Ich möchte wissen, wann die Führung beginnt." },
+        { "cue": "Ask whether they have a town map.", "answer": "Haben Sie einen Stadtplan?" },
+        { "cue": "Thank someone for their help.", "answer": "Danke, sehr freundlich!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena writes: „Ich bin in Weimar. Was möchtest du an der Information wissen?“ Ask three polite questions.",
+      "items": [
+        { "before": "Können Sie mir sagen, wo" },
+        { "before": "Wissen Sie, ob" },
+        { "before": "Ich möchte wissen, wann" }
+      ],
+      "model": "Können Sie mir sagen, wo das Goethehaus ist? Wissen Sie, ob es eine Führung gibt? Ich möchte wissen, wann das Museum aufmacht." }
+  ]
+}

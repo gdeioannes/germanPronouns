@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Gespräch über die Arbeitszeit", "instruction": "Lena spricht mit ihrem Teamleiter. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Krüger. Hätten Sie kurz Zeit? Ich möchte mit Ihnen über meine Arbeitszeit sprechen.",
+        "Natürlich, Lena. Worum geht es denn?",
+        "Ich arbeite zwei Tage pro Woche von zu Hause, trotzdem bekomme ich abends noch Anrufe.",
+        "Das wusste ich nicht. Sind die Anrufe wichtig?",
+        "Meistens nicht. Deshalb möchte ich vereinbaren, dass ich ab fünf nicht mehr erreichbar bin.",
+        "Das ist in Ordnung. Aber wenn es sehr dringend ist, rufe ich trotzdem an.",
+        "Gern. Vielen Dank, Herr Krüger, und einen schönen Tag noch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Zwillinge", "instruction": "Schreib zu jedem Verbindungswort den Zwilling, nach dem das Verb am Ende steht.",
+      "head": ["Bedeutung", "Verb auf Position 2", "Verb am Ende"],
+      "rows": [
+        ["Gegensatz", "trotzdem", "obwohl"],
+        ["Grund", "deshalb", { "a": "weil" }],
+        ["Bedingung", "sonst", { "a": "wenn … nicht" }],
+        ["Vergleich", "dagegen", { "a": "während" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["es", "arbeitet", "Obwohl", "Max", "im", ",", "laut", "ist", "Büro", "."], "answer": "Obwohl es laut ist, arbeitet Max im Büro." },
+        { "tiles": ["sie", "bleibt", "weil", "Hause", "Lena", "zu", ",", "produktiv", "ist", "."], "answer": "Lena bleibt zu Hause, weil sie produktiv ist." },
+        { "tiles": ["bis", "arbeitet", "die", "Max", "Nacht", "Sonst", "in", "."], "answer": "Sonst arbeitet Max bis in die Nacht." },
+        { "tiles": ["mir", "Austausch", "Andererseits", "Kollegen", "fehlt", "mit", "der", "den", "."], "answer": "Andererseits fehlt mir der Austausch mit den Kollegen." },
+        { "tiles": ["ins", "Weil", "fehlt", "Austausch", "Max", "fährt", ",", "der", "Büro", "."], "answer": "Weil der Austausch fehlt, fährt Max ins Büro." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Zwei Jahre Homeoffice", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["weil", "außerdem", "trotzdem", "dagegen", "deshalb", "obwohl", "sonst", "während"],
+      "text": "Seit zwei Jahren arbeite ich von zu Hause, {1} meine Firma das Büro aufgegeben hat. Ich spare jeden Tag zwei Stunden Fahrzeit, {2} arbeite ich ungestört. Manchmal fühle ich mich isoliert, {3} möchte ich nicht ins Büro zurück. Ich arbeite am liebsten allein, {4} braucht mein Kollege Max den Austausch mit anderen, {5} fährt er jeden Morgen ins Büro, {6} der Weg eine Stunde dauert. Ich schalte abends den Laptop ab, {7} würde ich bis Mitternacht arbeiten. Mittags koche ich in Ruhe, {8} Max im Büro diskutiert.",
+      "answers": ["weil", "außerdem", "trotzdem", "dagegen", "deshalb", "obwohl", "sonst", "während"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Es ist laut. Max arbeitet trotzdem gern im Büro. → Max arbeitet gern im Büro, obwohl …", "answer": "Max arbeitet gern im Büro, obwohl es laut ist." },
+        { "prompt": "Weil die Kaffeemaschine kaputt ist, geht Max ins Café. → Die Kaffeemaschine ist kaputt. Deshalb …", "answer": "Die Kaffeemaschine ist kaputt. Deshalb geht Max ins Café." },
+        { "prompt": "Max ist müde, aber er arbeitet weiter. → Max ist müde. Trotzdem …", "answer": "Max ist müde. Trotzdem arbeitet er weiter." },
+        { "prompt": "Schalte den Laptop ab, oder du arbeitest zu lange. → Schalte den Laptop ab, sonst …", "answer": "Schalte den Laptop ab, sonst arbeitest du zu lange." },
+        { "prompt": "Man spart Zeit, aber der Austausch fehlt. → Einerseits spart man Zeit, andererseits …", "answer": "Einerseits spart man Zeit, andererseits fehlt der Austausch." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die neue Regel", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Jonas", "de": "Hast du die Mail von Frau Ahrens gelesen? Ab Montag müssen wir dreimal pro Woche ins Büro." },
+        { "who": "Lena", "de": "Ich weiß. Der Weg dauert eine Stunde, trotzdem habe ich schon eine Wochenkarte gekauft." },
+        { "who": "Jonas", "de": "Ich bleibe einfach zu Hause. Frau Ahrens sitzt ja selbst nie im Büro." },
+        { "who": "Lena", "de": "Das würde ich nicht tun. Sonst gibt es bald gar kein Homeoffice mehr." },
+        { "who": "Jonas", "de": "Hm. Außerdem fehlt mir der Austausch mit euch, ehrlich gesagt." },
+        { "who": "Lena", "de": "Na also. Dann sehen wir uns am Montag um neun." }
+      ],
+      "items": [
+        { "de": "Lena hat sich auf die neue Regel schon vorbereitet.", "answer": true },
+        { "de": "Jonas findet die neue Regel gut.", "answer": false },
+        { "de": "Lena glaubt, dass das Homeoffice verschwinden kann, wenn niemand die Regel beachtet.", "answer": true },
+        { "de": "Jonas hat schon eine Wochenkarte gekauft.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["Arbeit und Freizeit", "feste Zeiten", "die verlorenen Stunden", "abends den Laptop", "Frau Ahrens kurz"],
+      "right": ["abgrenzen", "zuschalten", "vereinbaren", "abschalten", "nacharbeiten"],
+      "answers": [0, 2, 4, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Freiheit", "cue": "Du sagst selbst, wann du arbeitest und wo du sitzt." },
+        { "de": "Ablenkung", "cue": "Die Katze läuft über die Tastatur, und du kannst dich nicht mehr konzentrieren." },
+        { "de": "Austausch", "cue": "Das Gespräch mit den Kollegen auf dem Flur, das zu Hause fehlt." },
+        { "de": "Einsamkeit", "cue": "Das Gefühl, dass man den ganzen Tag niemanden sieht." },
+        { "de": "Nachteil", "cue": "Das, was an einer Sache schlecht ist und dagegen spricht." },
+        { "de": "Videoanruf", "cue": "Ein Gespräch, bei dem man die Gesichter der anderen sieht." },
+        { "de": "Headset", "cue": "Kopfhörer mit einem kleinen Mikrofon davor." },
+        { "de": "Laptop", "cue": "Ein Computer, den man in der Tasche mitnehmen kann." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Wie viele Stunden arbeitest du pro Woche?", "answer": "Wie viele Stunden arbeiten Sie pro Woche?" },
+        { "prompt": "Für Mehrarbeit bekommen Sie einen Zuschlag von 25 Prozent.", "answer": "Für Mehrarbeit bekommst du einen Zuschlag von 25 Prozent." },
+        { "prompt": "Hast du deinen Vertrag schon unterschrieben?", "answer": "Haben Sie Ihren Vertrag schon unterschrieben?" },
+        { "prompt": "Bitte melden Sie sich, wenn Sie nachts nicht arbeiten können.", "answer": "Bitte melde dich, wenn du nachts nicht arbeiten kannst." },
+        { "prompt": "Kannst du mir sagen, ob vor Weihnachten um 13 Uhr Feierabend ist?", "answer": "Können Sie mir sagen, ob vor Weihnachten um 13 Uhr Feierabend ist?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Es regnet,", "options": ["trotzdem", "obwohl"], "after": "geht Max ins Büro.", "answer": "trotzdem" },
+        { "before": "Max bleibt zu Hause,", "options": ["weil", "deshalb"], "after": "er krank ist.", "answer": "weil" },
+        { "before": "Lena arbeitet gern allein.", "options": ["Dagegen", "Deshalb"], "after": "braucht Max den Austausch mit den Kollegen.", "answer": "Dagegen" },
+        { "before": "Zu Hause arbeite ich ungestört,", "options": ["außerdem", "weil"], "after": "spare ich den Weg ins Büro.", "answer": "außerdem" },
+        { "before": "Schalte den Laptop ab,", "options": ["sonst", "obwohl"], "after": "arbeitest du zu lange.", "answer": "sonst" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Es regnet. Trotzdem ich gehe ins Büro.", "answer": "Es regnet. Trotzdem gehe ich ins Büro." },
+        { "prompt": "Lena bleibt zu Hause, weil sie ist dort ungestört.", "answer": "Lena bleibt zu Hause, weil sie dort ungestört ist." },
+        { "prompt": "Schalte den Laptop ab, sonst du arbeitest zu lange.", "answer": "Schalte den Laptop ab, sonst arbeitest du zu lange." },
+        { "prompt": "Obwohl es laut ist, Max arbeitet gern im Büro.", "answer": "Obwohl es laut ist, arbeitet Max gern im Büro." },
+        { "prompt": "Einerseits spart man Zeit, andererseits der Austausch fehlt.", "answer": "Einerseits spart man Zeit, andererseits fehlt der Austausch." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Sag deiner Chefin, warum du zu Hause arbeitest. Gib einen Grund mit weil.", "answer": "Ich arbeite zu Hause, weil ich dort ungestört bin." },
+        { "cue": "Sag einen Nachteil des Homeoffice und sag, warum du trotzdem dabei bleibst.", "answer": "Mir fehlt der Austausch mit den Kollegen, trotzdem möchte ich nicht zurück ins Büro." },
+        { "cue": "Erkläre einem Kollegen, warum du abends nicht mehr erreichbar bist.", "answer": "Ich bin abends nicht erreichbar, sonst arbeite ich zu lange." },
+        { "cue": "Vergleiche das Büro und das Sofa mit dagegen.", "answer": "Im Büro ist der Austausch besser, dagegen arbeite ich auf dem Sofa ungestört." },
+        { "cue": "Deine Verbindung ist schlecht. Sag das und frag, ob die anderen dich hören.", "answer": "Meine Verbindung ist schlecht. Könnt ihr mich hören?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll eine Firma das Homeoffice erlauben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Firma das Homeoffice erlauben soll. Einerseits sparen die Leute Zeit und arbeiten ungestört, andererseits fehlt ihnen der Austausch mit den Kollegen. Ein Beispiel: Lena arbeitet zwei Tage pro Woche zu Hause, trotzdem kommt sie gern ins Büro. Deshalb finde ich eine Mischung am besten." }
+  ]
+}

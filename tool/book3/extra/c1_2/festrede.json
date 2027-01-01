@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2, 3], "rule2": [4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Rede der Bürgermeisterin", "instruction": "Die Bürgermeisterin spricht zum Stadtfest. Ordne die Sätze ihrer Rede von 1 bis 7.",
+      "lines": [
+        "Sehr geehrte Damen und Herren, ich begrüße Sie herzlich zum Jubiläum unserer Stadt.",
+        "Lassen Sie mich mit einer Frage beginnen: Wie viele Gäste kommen eigentlich zu unserem Stadtfest?",
+        "Wie die Grafik zeigt, hat sich die Zahl der Besucher seit 2015 fast verdoppelt.",
+        "Es fällt auf, dass der Höchststand nicht im Sommer, sondern im Oktober erreicht wird.",
+        "Dies dürfte darauf zurückzuführen sein, dass das Fest seit zwei Jahren erst im Herbst stattfindet.",
+        "Ich vertrete die Ansicht, dass wir diesen Termin behalten sollten.",
+        "Abschließend danke ich Ihnen für Ihre Aufmerksamkeit. Zum Wohl!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Wendung und was folgt", "instruction": "Ergänze die Wendung oder das, was danach kommt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Ziel", "Wendung", "danach"],
+      "rows": [
+        ["die Herkunft der Zahlen nennen", "Die Daten stammen", "von + Dativ"],
+        ["auf etwas hinweisen", { "a": "Es fällt auf," }, "dass + Verb am Ende"],
+        ["Zahlen gegenüberstellen", "Im Vergleich", { "a": "zu + Dativ" }],
+        ["einen Grund vermuten", { "a": "Dies dürfte darauf zurückzuführen sein," }, "dass + Verb am Ende"],
+        ["die Rede beenden", { "a": "Abschließend" }, "lässt sich sagen, dass …"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil die Zahl der Gäste zugenommen hat, wurde der Saal zu klein. → Wegen der Zunahme …", "answer": "Wegen der Zunahme der Gäste wurde der Saal zu klein." },
+        { "prompt": "Wenn man beide Jahre vergleicht, ist die Entwicklung kaum sprunghaft. → Im Vergleich der …", "answer": "Im Vergleich der beiden Jahre ist die Entwicklung kaum sprunghaft." },
+        { "prompt": "Nach der Begrüßung der Gäste begann die Bürgermeisterin ihre Festrede. → Nachdem die Bürgermeisterin …", "answer": "Nachdem die Bürgermeisterin die Gäste begrüßt hatte, begann sie ihre Festrede." },
+        { "prompt": "Man kann die Daten hochrechnen, und das zeigt eine Tendenz. → Die Hochrechnung der Daten …", "answer": "Die Hochrechnung der Daten zeigt eine Tendenz." },
+        { "prompt": "Wegen der Länge der Rede wurde das Buffet kalt. → Weil die Rede so lang …", "answer": "Weil die Rede so lang war, wurde das Buffet kalt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Vortrag über den Festsaal", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["befasst", "stammen", "Vergleich", "auf", "zurückzuführen", "doch", "Zusammenhang", "Abschließend"],
+      "text": "Sehr geehrte Damen und Herren, mein Beitrag {1} sich mit der Nutzung unseres Festsaals. Die Zahlen {2} aus den Unterlagen der Stadt. Im {3} zum Vorjahr wurde der Saal fast doppelt so oft gemietet. Es fällt {4}, dass die meisten Feiern im Mai stattfinden. Dies dürfte darauf {5} sein, dass viele im Frühling heiraten. Zwar lässt sich einwenden, dass die Miete gestiegen ist, {6} die Nachfrage bleibt hoch. Der Saal wurde 1897 eröffnet. In diesem {7} möchte ich allen danken, die ihn seit Jahrzehnten pflegen. {8} lässt sich sagen: Der Festsaal ist gefragter denn je.",
+      "answers": ["befasst", "stammen", "Vergleich", "auf", "zurückzuführen", "doch", "Zusammenhang", "Abschließend"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einer festen Wendung aus dem Vortrag. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Ich glaube, dass wir den Saal öffnen müssen. → Ich vertrete die Ansicht, …", "answer": "Ich vertrete die Ansicht, dass wir den Saal öffnen müssen." },
+        { "prompt": "Bemerkenswert ist, dass der Höchststand im August erreicht wird. → Es fällt auf, …", "answer": "Es fällt auf, dass der Höchststand im August erreicht wird." },
+        { "prompt": "Der Grund für den Anstieg ist vermutlich die neue Buslinie. → Der Anstieg dürfte …", "answer": "Der Anstieg dürfte auf die neue Buslinie zurückzuführen sein." },
+        { "prompt": "Die Zahl der Gäste ist höher als im Vorjahr. → Im Vergleich zum Vorjahr …", "answer": "Im Vergleich zum Vorjahr ist die Zahl der Gäste höher." },
+        { "prompt": "Die Kurve zeigt: Die Zahl der Gäste im Festsaal nimmt zu. → Wie die Kurve zeigt, …", "answer": "Wie die Kurve zeigt, nimmt die Zahl der Gäste im Festsaal zu." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vier Minuten und dann Sekt", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Maya", "de": "Wie war gestern die Rede der Bürgermeisterin?" },
+        { "who": "Lena", "de": "Kurz. Vier Minuten, dann gab es Sekt. Sie sagte, die Zahl der Besucher sei gestiegen, dies dürfte auf das neue Programm zurückzuführen sein." },
+        { "who": "Maya", "de": "Und hat jemand widersprochen?" },
+        { "who": "Lena", "de": "Herr Brandt aus der ersten Reihe. Die Zahlen seien nicht belastbar, weil nur die Sommermonate gezählt wurden." },
+        { "who": "Maya", "de": "Da hat er nicht ganz unrecht. Ich vertrete ja die Ansicht, dass man erst das ganze Jahr ansehen muss." },
+        { "who": "Lena", "de": "Die Bürgermeisterin hat jedenfalls nur gelächelt und „Zum Wohl“ gesagt." }
+      ],
+      "items": [
+        { "de": "Die Bürgermeisterin hat lange gesprochen.", "answer": false },
+        { "de": "Die Bürgermeisterin vermutet, dass das neue Programm den Anstieg bewirkt hat.", "answer": true },
+        { "de": "Maya war bei der Rede dabei.", "answer": false },
+        { "de": "Herr Brandt hält die Zahlen nicht für belastbar, weil nicht das ganze Jahr gezählt wurde.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Die Entwicklung verläuft sprunghaft.", "Die Zahlen sind nicht belastbar.", "die Kernaussage einer Rede", "Aus Zeitgründen überspringe ich das.", "Das ist eine gute Frage."],
+      "right": ["Ich weiß es nicht.", "Mal geht es steil hoch, mal runter.", "Dafür ist keine Zeit.", "der wichtigste Gedanke in einem Satz", "Man kann sich auf sie nicht verlassen."],
+      "answers": [1, 4, 3, 2, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vorredner", "cue": "Er hat schon gesprochen, bevor du an der Reihe bist." },
+        { "de": "Tendenz", "cue": "Die Richtung, in die sich Zahlen über viele Jahre bewegen." },
+        { "de": "Tiefpunkt", "cue": "Hier liegt der kleinste Wert einer Kurve." },
+        { "de": "Zunahme", "cue": "Wenn die Zahl der Besucher wächst, spricht man von dieser Entwicklung; das Wort beginnt mit Z." },
+        { "de": "Leinwand", "cue": "Die weiße Fläche, auf die man ein Bild wirft." },
+        { "de": "Beamer", "cue": "Das Gerät, das Folien groß sichtbar macht." },
+        { "de": "Standpunkt", "cue": "Die Meinung, die jemand zu einer Frage hat und vertritt." },
+        { "de": "Mikrofon", "cue": "Damit hört man eine Stimme im ganzen Saal." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte teilen Sie uns bis Freitag mit, ob Sie kommen. (Nachricht an einen Freund, du) → Sag uns bitte bis Freitag, …", "answer": "Sag uns bitte bis Freitag, ob du kommst." },
+        { "prompt": "Hilf uns bitte beim Aufbau. (Brief an den Bürgermeister, Sie) → Wir bitten Sie, …", "answer": "Wir bitten Sie, uns beim Aufbau zu helfen." },
+        { "prompt": "Wir laden Sie zu der Feier ein, die am Samstag stattfindet. (förmliche Einladung, mit Partizip) → Wir laden Sie zu der am Samstag …", "answer": "Wir laden Sie zu der am Samstag stattfindenden Feier ein." },
+        { "prompt": "Bürgermeister lobt Feuerwehr (Schlagzeile, als ganzer Satz) → Der Bürgermeister hat …", "answer": "Der Bürgermeister hat die Feuerwehr gelobt." },
+        { "prompt": "Könnt ihr mir sagen, wann die Feier beginnt? (Brief an die Feuerwehr, Sie, förmlich) → Bitte teilen Sie mir mit, …", "answer": "Bitte teilen Sie mir mit, wann die Feier beginnt." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Zahlen sind nicht", "options": ["belastbar", "einleuchtend"], "after": ": Niemand weiß, wer sie erhoben hat.", "answer": "belastbar" },
+        { "before": "Der Gedankengang der Bürgermeisterin ist", "options": ["einleuchtend", "belastbar"], "after": ", jeder im Saal versteht ihn sofort.", "answer": "einleuchtend" },
+        { "before": "Er führt den Anstieg", "options": ["auf", "an"], "after": "die neue Buslinie zurück.", "answer": "auf" },
+        { "before": "Die Rednerin leitet", "options": ["zu", "auf"], "after": "dem nächsten Punkt über.", "answer": "zu" },
+        { "before": "Jahr für Jahr kommen etwa gleich viele Gäste: Die Zahl ist", "options": ["gleichbleibend", "sprunghaft"], "after": ".", "answer": "gleichbleibend" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Dies dürfte darauf zurückführen sein, dass die Rede zu lang war.", "answer": "Dies dürfte darauf zurückzuführen sein, dass die Rede zu lang war." },
+        { "prompt": "Wie die beiden Kurven zeigt, ist die Tendenz seit Jahren gleichbleibend.", "answer": "Wie die beiden Kurven zeigen, ist die Tendenz seit Jahren gleichbleibend." },
+        { "prompt": "Sehr geehrte Damen und Herren, ich begrüße euch herzlich im Festsaal.", "answer": "Sehr geehrte Damen und Herren, ich begrüße Sie herzlich im Festsaal." },
+        { "prompt": "Die Zunahme an Gäste war im Frühjahr am größten.", "answer": "Die Zunahme an Gästen war im Frühjahr am größten." },
+        { "prompt": "Lassen Sie mich mit ein Beispiel beginnen.", "answer": "Lassen Sie mich mit einem Beispiel beginnen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du beginnst eine Rede mit einem Beispiel. Fang an: Lassen Sie mich …", "answer": "Lassen Sie mich mit einem Beispiel aus unserer Stadt beginnen." },
+        { "cue": "Der Höchststand einer Kurve liegt im August. Sag, was dir auffällt. Fang an: Es fällt auf, …", "answer": "Es fällt auf, dass der Höchststand im August liegt." },
+        { "cue": "Jemand stellt dir eine Frage, auf die du keine Antwort hast. Gewinne Zeit, ohne zu lügen.", "answer": "Das ist eine gute Frage. Darauf komme ich gleich zurück." },
+        { "cue": "Du vermutest einen Grund: Das Buffet war kostenlos. Fang an: Dies dürfte …", "answer": "Dies dürfte darauf zurückzuführen sein, dass das Buffet kostenlos war." },
+        { "cue": "Du schließt deine Rede mit Dank an das Publikum.", "answer": "Damit bin ich am Ende. Vielen Dank für Ihre Aufmerksamkeit." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollten Festreden auf sieben Minuten begrenzt werden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Ansicht, dass" },
+        { "before": "Ein Beispiel dafür ist, dass" },
+        { "before": "Dagegen ließe sich einwenden, dass" },
+        { "before": "Abschließend lässt sich sagen, dass" }
+      ],
+      "model": "Ich vertrete die Ansicht, dass Festreden auf sieben Minuten begrenzt werden sollten. Ein Beispiel dafür ist, dass die Gäste nach dem dritten Redner kaum noch zuhören und ständig zur Tür schauen. Dagegen ließe sich einwenden, dass ein Jubiläum mehr Zeit verdient als ein gewöhnlicher Abend. Abschließend lässt sich sagen, dass eine kurze, prägnante Rede mehr bewirkt als ein langer Überblick mit 34 Folien." }
+  ]
+}

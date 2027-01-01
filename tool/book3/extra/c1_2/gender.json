@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5, 7] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Überschrift", "instruction": "In der Redaktion der Unizeitung wird über eine Überschrift gesprochen. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Pohl. Ich habe die Überschrift für den Artikel über die Bibliothek geschrieben.",
+        "Gut. Lassen Sie hören.",
+        "„Bibliothek verlängert Öffnungszeiten für alle Studenten.“",
+        "Für alle Studenten? Es gibt doch auch Studentinnen.",
+        "Dann schreibe ich „für alle Studierenden“. Das ist kürzer als die Paarform.",
+        "Einverstanden. Aber bitte klären Sie noch, ob auch die Lehrkräfte die neuen Zeiten nutzen dürfen.",
+        "Dann frage ich noch einmal bei der Bibliothek nach. Danke, Herr Pohl!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Wortfamilie", "instruction": "Ergänze das Adjektiv oder das Nomen mit Artikel. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Adjektiv", "Nomen"],
+      "rows": [
+        ["durchführen", "durchführbar", "die Durchführbarkeit"],
+        ["lesen", { "a": "lesbar" }, "die Lesbarkeit"],
+        ["verstehen", "verständlich", { "a": "die Verständlichkeit" }],
+        ["zumuten", { "a": "zumutbar" }, "die Zumutbarkeit"],
+        ["sehen", "sichtbar", { "a": "die Sichtbarkeit" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Ob man das Projekt durchführen kann, prüft das Team. → Das Team prüft die …", "answer": "Das Team prüft die Durchführbarkeit des Projekts." },
+        { "prompt": "Ob die Plätze in der Bibliothek verfügbar sind, zeigt die Website. → Die Website zeigt die …", "answer": "Die Website zeigt die Verfügbarkeit der Plätze in der Bibliothek." },
+        { "prompt": "Wie gut man eine Anleitung versteht, entscheidet über ihren Erfolg. → Über den Erfolg einer Anleitung entscheidet …", "answer": "Über den Erfolg einer Anleitung entscheidet ihre Verständlichkeit." },
+        { "prompt": "Die Zumutbarkeit der Auflage prüft das Gericht. → Das Gericht prüft, ob die Auflage …", "answer": "Das Gericht prüft, ob die Auflage zumutbar ist." },
+        { "prompt": "Weil man den Text kaum lesen konnte, gaben viele auf. → Wegen der schlechten …", "answer": "Wegen der schlechten Lesbarkeit des Textes gaben viele auf." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Text für alle", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["ausgrenzt", "berücksichtigen", "einzubeziehen", "Alle", "damit", "Akzeptanz", "trotz", "niemandem"],
+      "text": "Die Pressestelle will einen Text schreiben, der niemanden {1}. Die Leitung bittet darum, alle Gruppen zu {2}, und der Rektor hat versucht, die Fachbereiche früh {3}. {4} sollen sich angesprochen fühlen, {5} niemand sich übergangen fühlt. Die {6} neuer Formen wächst oft erst nach Jahren. Die Uni hält {7} mancher Kritik an dem Weg fest, denn sie möchte {8} etwas vorschreiben.",
+      "answers": ["ausgrenzt", "berücksichtigen", "einzubeziehen", "Alle", "damit", "Akzeptanz", "trotz", "niemandem"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit einem Wort für alle oder mit einem Wort aus der Wortfamilie neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Teilnehmer treffen sich um zehn Uhr im Hörsaal. → Die Teilnehmenden …", "answer": "Die Teilnehmenden treffen sich um zehn Uhr im Hörsaal." },
+        { "prompt": "Alle Kolleginnen und Kollegen sind eingeladen. → Das ganze Team …", "answer": "Das ganze Team ist eingeladen." },
+        { "prompt": "Bitte wenden Sie sich an unseren Ansprechpartner. → Bitte wenden Sie sich an unsere …", "answer": "Bitte wenden Sie sich an unsere Ansprechperson." },
+        { "prompt": "Alle Mitarbeiter bekommen am Freitag frei. → Die Belegschaft …", "answer": "Die Belegschaft bekommt am Freitag frei." },
+        { "prompt": "Man kann die Regel ohne Mühe durchführen. → Die Regel ist …", "answer": "Die Regel ist ohne Mühe durchführbar." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der erste Tag", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Jonas",
+      "lines": [
+        { "who": "Lena", "de": "Wie war dein erster Tag in der Pressestelle?" },
+        { "who": "Jonas", "de": "Anstrengend. Für einen einzigen Satz über die Mensa habe ich vier Meinungen bekommen, aber keine zur Mensa." },
+        { "who": "Lena", "de": "Klingt nach einer hitzigen Debatte. Wer hat denn was gesagt?" },
+        { "who": "Jonas", "de": "Eine wollte beide Formen, ein anderer fand „Studierende“ falsch, und das Sternchen dürfen wir in unserer Pressestelle gar nicht benutzen." },
+        { "who": "Lena", "de": "Und wie hast du es gelöst?" },
+        { "who": "Jonas", "de": "Ich habe die Anrede gestrichen. Dann hat sich gezeigt: Die Mensa hat am Freitag doch offen." }
+      ],
+      "items": [
+        { "de": "Jonas hat in seinem Text die Anrede gestrichen.", "answer": true },
+        { "de": "Die vier Antworten handelten vor allem von der Mensa.", "answer": false },
+        { "de": "Die Mensa bleibt am Freitag wirklich geschlossen.", "answer": false },
+        { "de": "Lena fragt nach, wie Jonas das Problem gelöst hat.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen dem Satz und seiner einfachen Erklärung.",
+      "left": ["Darüber lässt sich trefflich streiten.", "Das klingt für mich noch ungewohnt.", "Das ist vor allem eine Frage der Gewohnheit.", "Hauptsache, niemand fühlt sich übergangen.", "Das hängt vom Zusammenhang ab."],
+      "right": ["Mit der Zeit findet man es normal.", "Wichtig ist nur, dass alle einbezogen sind.", "Es gibt keine Regel, die immer gilt.", "Dazu gibt es sehr verschiedene, gut begründete Meinungen.", "Ich bin das noch nicht gewohnt."],
+      "answers": [3, 4, 0, 1, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Akzeptanz", "cue": "Viele Menschen finden etwas in Ordnung und sagen nicht Nein dazu." },
+        { "de": "Teilhabe", "cue": "Alle dürfen mitmachen und gehören dazu: Niemand bleibt draußen." },
+        { "de": "Lehrkraft", "cue": "Sie erklärt in der Schule den Kindern etwas; das Wort sagt nicht, ob es ein Mann oder eine Frau ist." },
+        { "de": "Hörsaal", "cue": "Hier sitzen Studierende in langen Reihen, und vorn hält jemand eine Vorlesung." },
+        { "de": "Einkünfte", "cue": "Geld, das eine Familie in einem Jahr verdient; das Wort gibt es nur im Plural." },
+        { "de": "Gezeiten", "cue": "Das Wasser am Meer steigt und sinkt, zweimal am Tag." },
+        { "de": "Eltern", "cue": "Mutter und Vater, zusammen gesagt." },
+        { "de": "Poster", "cue": "Ein großes Bild aus Papier für die Wand; der Plural klingt genauso wie der Singular." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Bitte beachtet die neuen Regeln! (Aushang an der Tür, Sie) → Bitte beachten …", "answer": "Bitte beachten Sie die neuen Regeln!" },
+        { "prompt": "Alle Mitarbeiter und Mitarbeiterinnen erhalten eine Mail. (Aushang, mit einem Wort auf -ende) → Alle …", "answer": "Alle Mitarbeitenden erhalten eine Mail." },
+        { "prompt": "Sehr geehrte Damen und Herren, wir bitten Sie, die Anmeldung bis Freitag abzugeben. (Nachricht an eine Kollegin, du) → Gib die Anmeldung …", "answer": "Gib die Anmeldung bitte bis Freitag ab." },
+        { "prompt": "Pressestelle lässt die Anrede weg (Schlagzeile, als ganzer Satz im Perfekt) → Die Pressestelle hat …", "answer": "Die Pressestelle hat die Anrede weggelassen." },
+        { "prompt": "Uns ist wichtig, dass sich niemand übergangen fühlt. (gesprochen, unter Kollegen, kurz) → Hauptsache, …", "answer": "Hauptsache, niemand fühlt sich übergangen." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Neugier der Kleinen war ganz", "options": ["kindlich", "kindisch"], "after": ": Sie wollten alles anfassen.", "answer": "kindlich" },
+        { "before": "Als erwachsener Mann laut zu schreien, weil man ein Spiel verloren hat, ist", "options": ["kindisch", "kindlich"], "after": ".", "answer": "kindisch" },
+        { "before": "Seit einem Jahr hat er keine Stelle: Er ist", "options": ["arbeitslos", "arbeitsfrei"], "after": ".", "answer": "arbeitslos" },
+        { "before": "Ihre", "options": ["Gelassenheit", "Gelassenkeit"], "after": "überraschte alle Beteiligten.", "answer": "Gelassenheit" },
+        { "before": "Die Einkünfte der Familie", "options": ["sind", "ist"], "after": "gering.", "answer": "sind" },
+        { "before": "Im Studium sind zwei", "options": ["Praktika", "Praktikas"], "after": "Pflicht.", "answer": "Praktika" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, in der Wortbildung oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Er reagierte mit großer Gelassenkeit.", "answer": "Er reagierte mit großer Gelassenheit." },
+        { "prompt": "Die Einkünfte der Familie reicht für die Miete.", "answer": "Die Einkünfte der Familie reichen für die Miete." },
+        { "prompt": "In den Ferien machen viele Studierende zwei Praktikums.", "answer": "In den Ferien machen viele Studierende zwei Praktika." },
+        { "prompt": "Sehr geehrte Frau Prof. Lange, ich danke dir für den Hinweis zur Anrede.", "answer": "Sehr geehrte Frau Prof. Lange, ich danke Ihnen für den Hinweis zur Anrede." },
+        { "prompt": "Bei der Feier gab es nur alkohollose Getränke.", "answer": "Bei der Feier gab es nur alkoholfreie Getränke." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Eine Kollegin fragt, wann man -heit und wann -keit schreibt. Erkläre es mit zwei Beispielen.", "answer": "Nach -ig, -lich, -bar und -sam schreibt man -keit, sonst meistens -heit: die Möglichkeit, aber die Freiheit." },
+        { "cue": "Du schreibst an alle in deiner Firma und willst niemanden ausgrenzen. Sag, wie du alle ansprichst.", "answer": "Ich schreibe „Liebe Kolleginnen und Kollegen“ oder einfach „Liebe Belegschaft“." },
+        { "cue": "Ein Freund benutzt eine Form, die du noch nicht kennst. Sag höflich, dass sie dir ungewohnt vorkommt, ohne ihm etwas vorzuschreiben.", "answer": "Das klingt für mich noch ungewohnt, aber ich möchte niemandem etwas vorschreiben." },
+        { "cue": "Jemand fragt, ob das Projekt möglich ist. Sag, dass es darauf ankommt. Benutze ein Nomen auf -keit. Fang an: Das hängt von …", "answer": "Das hängt von der Durchführbarkeit des Projekts ab." },
+        { "cue": "Nenne ein Wort, das es nur im Plural gibt, und bilde einen Satz mit „sind“.", "answer": "Die Einkünfte der Familie sind gering." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte eine Uni ihren Mitarbeitenden vorschreiben, wie sie in offiziellen Mails schreiben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meiner Ansicht nach sollte" },
+        { "before": "Als Argument lässt sich anführen, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Daher wäre es sinnvoll," }
+      ],
+      "model": "Meiner Ansicht nach sollte eine Uni ihren Mitarbeitenden nichts vorschreiben, sondern Beispiele anbieten. Als Argument lässt sich anführen, dass viele Menschen eine Sprachregelung eher annehmen, wenn sie sie selbst gewählt haben; die Akzeptanz wächst oft erst mit der Gewohnheit. Dagegen spricht allerdings, dass ohne feste Regel dieselbe Uni in jeder Mail anders klingt und sich manche Menschen weiter übergangen fühlen. Daher wäre es sinnvoll, wenige klare Beispiele für alle zu sammeln und jeden selbst entscheiden zu lassen." }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Föhn am Nachbartisch", "instruction": "Lena bringt ihren Föhn ins Repair Café. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, ich heiße Lena. Kann sich hier jemand meinen Föhn ansehen?",
+        "Da haben Sie Glück, ich bin Ingenieur. Was fehlt ihm denn?",
+        "Er geht nicht mehr an. Vorhin hat er noch ein komisches Geräusch gemacht.",
+        "Dann ist wohl die Sicherung durchgebrannt. Ich zerlege ihn kurz. Haben Sie ein Ersatzteil dabei?",
+        "Nein, ich habe keins. Hat jemand hier eins?",
+        "Am Nachbartisch liegt bestimmt eins. Das Auswechseln dauert nur zehn Minuten.",
+        "Wunderbar, dann warte ich. Vielen Dank für Ihre Hilfe!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ein Wort für das Nomen", "instruction": "Schreib die kurze Antwort ohne das Nomen. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Hast du …?", "Ja, ich habe …", "Nein, ich habe …"],
+      "rows": [
+        ["einen Stift", "einen", "keinen"],
+        ["ein Auto", { "a": "eins" }, { "a": "keins" }],
+        ["eine Lampe", { "a": "eine" }, { "a": "keine" }],
+        ["Schrauben", { "a": "welche" }, { "a": "keine" }],
+        ["Geld", { "a": "welches" }, { "a": "keins" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["kann", "Toaster", "Gibt", "jemanden", "der", "?", ",", "es", "diesen", "reparieren"], "answer": "Gibt es jemanden, der diesen Toaster reparieren kann?" },
+        { "tiles": ["ruhig", "konnte", ",", "Obwohl", "blieben", "niemand", "wir", "helfen", "."], "answer": "Obwohl niemand helfen konnte, blieben wir ruhig." },
+        { "tiles": ["Man", "beeilen", ",", "sich", "weil", "bald schließt", "es", "muss", "."], "answer": "Man muss sich beeilen, weil es bald schließt." },
+        { "tiles": ["kaputt", "Ich", "dass", "gesagt", ",", "niemandem", "ist", "habe", "er", "."], "answer": "Ich habe niemandem gesagt, dass er kaputt ist." },
+        { "tiles": ["hat", "Batterien", "aber", ",", "welche", "Ich", "niemand", "suche", "."], "answer": "Ich suche Batterien, aber niemand hat welche." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Samstag im Repair Café", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["niemand", "einen", "welche", "keins", "man", "jemandem", "eins", "jemand"],
+      "text": "Im Repair Café gilt eine Regel für alle: Was sich noch retten lässt, wirft {1} nicht weg. Fehlen Schrauben, ruft man laut in den Raum: Hat {2} von euch vielleicht noch Schrauben übrig? Am Nachbartisch lagen {3} in einer Kiste. Herr Rösch bot Maya ein altes Radio an, aber sie lehnte ab: Danke, zu Hause steht schon {4}. Für die Lampe brauchte Maya ein Ersatzteil, doch Herr Rösch hatte leider {5}. So etwas ärgert {6} nur kurz. Maya wollte {7} danken, der ihr geholfen hatte, und suchte Herrn Rösch. Am Ende ging {8} mit leeren Händen nach Hause, denn alle hatten etwas gelernt.",
+      "answers": ["man", "jemand", "welche", "eins", "keins", "einen", "jemandem", "niemand"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu, so wie man es natürlich sagt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Im Repair Café braucht jeder Mensch Geduld. → Im Repair Café braucht …", "answer": "Im Repair Café braucht man Geduld." },
+        { "prompt": "Ich brauche einen Schraubenzieher, aber ich habe keinen Schraubenzieher. → Ich brauche einen Schraubenzieher, aber …", "answer": "Ich brauche einen Schraubenzieher, aber ich habe keinen." },
+        { "prompt": "Hast du Batterien? Ja, ich habe Batterien. → Hast du Batterien? Ja, ich habe …", "answer": "Hast du Batterien? Ja, ich habe welche." },
+        { "prompt": "Ich kenne keinen Menschen, der so einen Toaster reparieren kann. → Ich kenne …", "answer": "Ich kenne niemanden, der so einen Toaster reparieren kann." },
+        { "prompt": "Das sagt dir keiner. (nicht nur dir: allen) → Das sagt …", "answer": "Das sagt einem keiner." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Was wird aus dem Föhn?", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Warst du gestern im Repair Café? Hat jemand deinen Föhn angesehen?" },
+        { "who": "Lena", "de": "Ja, ein Ingenieur. Er hat ihn zerlegt: Die Sicherung ist durchgebrannt." },
+        { "who": "Max", "de": "Und dann? Hat er sie ausgewechselt?" },
+        { "who": "Lena", "de": "Er hatte kein Ersatzteil, ich auch nicht. Im Laden gibt es sie nicht mehr." },
+        { "who": "Max", "de": "Dann musst du ihn wegwerfen." },
+        { "who": "Lena", "de": "Nein, das kommt nicht infrage. Er kennt jemanden, der solche Teile sammelt. Nächsten Samstag bringt er mir eins mit." }
+      ],
+      "items": [
+        { "de": "Lena wirft den Föhn weg.", "answer": false },
+        { "de": "Der Ingenieur weiß, wer das Ersatzteil haben könnte.", "answer": true },
+        { "de": "Lena hat zu Hause ein Ersatzteil.", "answer": false },
+        { "de": "Der Föhn ist noch nicht repariert.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Sätze zu Ende bringen", "instruction": "Zieh eine Linie zwischen dem Anfang und dem passenden Ende des Satzes.",
+      "left": ["Das Gerät ist nicht mehr", "Wegwerfen kommt für mich", "Die Garantie ist leider", "Das lässt sich bestimmt", "Haben Sie noch"],
+      "right": ["zu retten.", "welche da?", "abgelaufen.", "nicht infrage.", "reparieren."],
+      "answers": [0, 3, 2, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Hammer", "cue": "Mit diesem Werkzeug bringt man einen Nagel ins Holz." },
+        { "de": "Zange", "cue": "Ein Werkzeug mit zwei Armen, das kleine Teile hält." },
+        { "de": "Schraube", "cue": "Sie hält zwei Teile zusammen und dreht sich ins Holz." },
+        { "de": "Batterie", "cue": "Sie gibt der Taschenlampe Strom." },
+        { "de": "Sicherung", "cue": "Sie springt heraus, wenn zu viel Strom da ist." },
+        { "de": "Werkbank", "cue": "An diesem Tisch zerlegt und repariert man Geräte." },
+        { "de": "Techniker", "cue": "Er kommt ins Haus, wenn ein Gerät nicht mehr geht." },
+        { "de": "Ersatzteil", "cue": "Wenn etwas kaputt ist, braucht man dieses neue Stück dafür." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus Sie wird du, aus du wird Sie.",
+      "items": [
+        { "prompt": "Nehmen Sie sich ein Buch, das Sie interessiert. → Nimm dir …", "answer": "Nimm dir ein Buch, das dich interessiert." },
+        { "prompt": "Bringen Sie Bücher mit, wenn Sie welche zu Hause haben. → Bring …", "answer": "Bring Bücher mit, wenn du welche zu Hause hast." },
+        { "prompt": "Frag in der Stadtbücherei, wenn du Hilfe brauchst. → Fragen Sie …", "answer": "Fragen Sie in der Stadtbücherei, wenn Sie Hilfe brauchen." },
+        { "prompt": "Wenn du ein Buch beschädigst, gib bitte jemandem Bescheid. → Wenn Sie …", "answer": "Wenn Sie ein Buch beschädigen, geben Sie bitte jemandem Bescheid." },
+        { "prompt": "Bitte stellen Sie die Bücher zurück, wenn Sie fertig sind. → Bitte stell …", "answer": "Bitte stell die Bücher zurück, wenn du fertig bist." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ich habe den Toaster", "options": ["jemandem", "jemanden"], "after": "gezeigt, der so etwas reparieren kann.", "answer": "jemandem" },
+        { "before": "Hast du einen Schraubenzieher? – Nein, ich habe leider", "options": ["keinen", "keins"], "after": ".", "answer": "keinen" },
+        { "before": "Hast du Batterien? – Ja, ich habe noch", "options": ["welche", "eine"], "after": ".", "answer": "welche" },
+        { "before": "Im Repair Café hilft", "options": ["einen", "einem"], "after": "jemand bei kleinen Reparaturen.", "answer": "einem" },
+        { "before": "Im Raum ist es ganz still. Es spricht", "options": ["jemand", "niemand"], "after": ".", "answer": "niemand" },
+        { "before": "Hast du ein Radio? – Nein, ich habe leider", "options": ["eins", "keins"], "after": ".", "answer": "keins" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Herr Rösch hat niemand von dem Defekt erzählt.", "answer": "Herr Rösch hat niemandem von dem Defekt erzählt." },
+        { "prompt": "Gibt es hier noch Batterien? – Nein, leider gibt es keinen mehr.", "answer": "Gibt es hier noch Batterien? – Nein, leider gibt es keine mehr." },
+        { "prompt": "Das ärgert man, wenn der Toaster wieder kaputt ist.", "answer": "Das ärgert einen, wenn der Toaster wieder kaputt ist." },
+        { "prompt": "Einige neuen Geräte halten nur zwei Jahre.", "answer": "Einige neue Geräte halten nur zwei Jahre." },
+        { "prompt": "Irgendjemanden hat bestimmt einen Schraubenzieher.", "answer": "Irgendjemand hat bestimmt einen Schraubenzieher." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du hast einen kaputten Staubsauger mitgebracht. Frag in den Raum, ob ihn sich jemand ansehen kann.", "answer": "Kann sich das jemand ansehen?" },
+        { "cue": "Jemand fragt dich: „Haben Sie Schrauben?“ Du hast keine mehr. Antworte.", "answer": "Leider habe ich keine mehr." },
+        { "cue": "Erkläre, warum Wegwerfen für dich nicht infrage kommt.", "answer": "Wegwerfen kommt für mich nicht infrage, weil sich fast jedes Gerät reparieren lässt." },
+        { "cue": "Erkläre einem Freund, dass man alte Toaster oft reparieren kann, wenn man Hilfe hat.", "answer": "Man kann alte Toaster oft reparieren, wenn einem jemand zeigt, wie es geht." },
+        { "cue": "Erzähl, dass dir in der Werkstatt keiner etwas erklärt hat, obwohl alle dabei waren.", "answer": "In der Werkstatt hat mir niemand etwas erklärt, obwohl alle dabei waren." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Lohnt es sich, ein altes Gerät zu reparieren, statt ein neues zu kaufen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass sich das Reparieren fast immer lohnt, wenn jemand hilft, der das reparieren kann. Einerseits kostet ein neues Gerät viel Geld, andererseits verschleißt es oft schneller als ein altes. Ein Beispiel: Herr Rösch hat einen Toaster von 1974, und niemand hat ihn je ersetzt. Deshalb kommt Wegwerfen für mich nicht infrage, solange man ein Ersatzteil bekommt." }
+  ]
+}

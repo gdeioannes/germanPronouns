@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Abend an der Theke", "instruction": "Frau Lindner hat ihren Stammplatz verloren. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend, Frau Lindner. Ihr Stammplatz am Fenster ist heute leider reserviert.",
+        "Reserviert? Ich sitze dort seit zwanzig Jahren!",
+        "Das weiß ich, und ich ärgere mich selbst darüber. Die Gruppe, deren Sprecher gestern angerufen hat, war schneller.",
+        "Dann setzen Sie mich eben an die Theke. Ein solcher Abend muss ja nicht verloren sein.",
+        "Gern. Das erste Bier bezahle ich, und die Theke gehört heute ganz Ihnen.",
+        "Das ist freundlich von Ihnen, worüber ich mich wirklich freue. Im Übrigen, Paul: Der Zapfhahn tropft.",
+        "Ich weiß, ich lasse ihn morgen reparieren. Schönen Abend noch, Frau Lindner!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Dessen oder deren?", "instruction": "Schreib das passende Relativwort in die Lücke. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Bezugswort", "Präposition", "Relativwort", "Nomen"],
+      "rows": [
+        ["der Wirt", "auf", "dessen", "Rat"],
+        ["die Stammgäste", "mit", { "a": "deren" }, "Namen"],
+        ["das Bild", "hinter", { "a": "dessen" }, "Rahmen"],
+        ["die Kerze", "bei", { "a": "deren" }, "Licht"],
+        ["der Verein", "ohne", { "a": "dessen" }, "Rückhalt"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mach aus zwei Sätzen einen Satz mit einem Relativsatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Das ist der Pächter. Auf seinen Rat hören die Stammgäste nicht. → Das ist der Pächter, auf dessen …", "answer": "Das ist der Pächter, auf dessen Rat die Stammgäste nicht hören." },
+        { "prompt": "Wir haben eine Unterschriftenliste. Mit ihrer Hilfe wollen wir das Schild retten. → Wir haben eine Unterschriftenliste, mit deren …", "answer": "Wir haben eine Unterschriftenliste, mit deren Hilfe wir das Schild retten wollen." },
+        { "prompt": "Frau Huber spricht mit dem Wirt. Auf seinen Rückhalt im Viertel zählt die Initiative. → Frau Huber spricht mit dem Wirt, auf dessen …", "answer": "Frau Huber spricht mit dem Wirt, auf dessen Rückhalt im Viertel die Initiative zählt." },
+        { "prompt": "Die Gäste lesen die Hausordnung. Gegen ihre neuen Regeln begehren sie auf. → Die Gäste lesen die Hausordnung, gegen deren …", "answer": "Die Gäste lesen die Hausordnung, gegen deren neue Regeln sie aufbegehren." },
+        { "prompt": "Der Tisch steht in der Ecke. An dem Tisch saßen schon die Väter der Gäste. → Der Tisch, an dem …", "answer": "Der Tisch, an dem schon die Väter der Gäste saßen, steht in der Ecke." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Streit um das Schild", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["dessen", "deren", "was", "womit", "worüber", "Darüber hinaus", "solcher", "derartige"],
+      "text": "Die Bürgerinitiative für das Schild hat ein Problem. Der neue Pächter, {1} Vorgänger dreißig Jahre im Haus war, will alles ändern. Die Stammkundschaft, auf {2} Rückhalt die Initiative zählt, hat die Unterschriftenliste unterzeichnet, {3} den Verein freut. Der Pächter beharrt trotzdem auf seinem Plan, {4} niemand gerechnet hatte. Er verlangt höhere Preise, {5} sich viele Gäste ärgern. {6} will er die Kerzen verbieten. Ein {7} Schritt würde den Charakter des Hauses zerstören, und eine {8} Maßnahme wäre im Viertel kaum zu vermitteln.",
+      "answers": ["dessen", "deren", "was", "womit", "worüber", "Darüber hinaus", "solcher", "derartige"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Text so um, dass nichts wiederholt wird oder der Satz etwas kommentiert. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Wirt will das Schild abnehmen. Aber das Abnehmen des Schilds wäre ein Fehler. → Aber ein solcher Schritt …", "answer": "Aber ein solcher Schritt wäre ein Fehler." },
+        { "prompt": "Der Tisch bleibt. Das freut alle Stammgäste. → Der Tisch bleibt, was …", "answer": "Der Tisch bleibt, was alle Stammgäste freut." },
+        { "prompt": "(Herr Yildiz und Dr. Brummer saßen an der Theke.) Herr Yildiz trank Bier, Dr. Brummer trank Wein. → Ersterer …", "answer": "Ersterer trank Bier, Letzterer Wein." },
+        { "prompt": "Die Brauerei erhöht den Preis. Damit hat niemand gerechnet. → Die Brauerei erhöht den Preis, womit …", "answer": "Die Brauerei erhöht den Preis, womit niemand gerechnet hat." },
+        { "prompt": "Die Kneipe ist traditionsreich, und sie hat viele Stammgäste. → Die Kneipe ist traditionsreich. Darüber hinaus hat sie …", "answer": "Die Kneipe ist traditionsreich. Darüber hinaus hat sie viele Stammgäste." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Die Liste auf der Theke", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Vroni", "de": "Die Unterschriftenliste liegt auf der Theke. Vierzig Gäste haben schon unterzeichnet, darunter Dr. Brummer, der lieber noch einen Brief geschrieben hätte." },
+        { "who": "Lena", "de": "Und der Pächter? Beharrt er immer noch auf seinem Plan?" },
+        { "who": "Vroni", "de": "Er will das Schild abnehmen, worüber sich der ganze Stammtisch ärgert. Den Tisch selbst will er nur abschleifen lassen." },
+        { "who": "Lena", "de": "Dann verstehe ich den Streit nicht. Ein solcher Schritt ist doch nicht schlimm." },
+        { "who": "Vroni", "de": "Für Opa Heinz schon: Das Schild, auf dem die Namen seiner Freunde stehen, ist ihm wichtiger als der Tisch." },
+        { "who": "Lena", "de": "Dann komme ich am Donnerstag und unterzeichne auch." }
+      ],
+      "items": [
+        { "de": "Dr. Brummer hat unterzeichnet, obwohl er lieber noch einen Brief geschrieben hätte.", "answer": true },
+        { "de": "Für Opa Heinz ist der Tisch wichtiger als das Schild.", "answer": false },
+        { "de": "Der Pächter will den Tisch nicht erneuern, sondern nur abschleifen lassen.", "answer": true },
+        { "de": "Lena wird die Liste nicht unterzeichnen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["etwas monieren", "auf etwas beharren", "gegen etwas aufbegehren", "sich gegen einen Vorwurf verwahren", "einen Streit abwenden"],
+      "right": ["Widerstand leisten", "verhindern", "nicht nachgeben", "scharf zurückweisen", "beanstanden"],
+      "answers": [4, 2, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Theke", "cue": "Über dieses lange Möbel reicht der Wirt die Getränke." },
+        { "de": "Pächter", "cue": "Er führt ein Lokal, besitzt aber das Haus nicht." },
+        { "de": "Schild", "cue": "Eine Tafel an der Wand, auf der Namen stehen." },
+        { "de": "Zapfhahn", "cue": "Aus diesem Gerät läuft das Bier ins Glas." },
+        { "de": "Stammgast", "cue": "Er kommt seit Jahren immer wieder in dieselbe Kneipe." },
+        { "de": "Vorbehalt", "cue": "Man stimmt zu, aber nicht ganz: Eine Einschränkung bleibt." },
+        { "de": "Kellner", "cue": "Er bringt die Getränke an den Tisch." },
+        { "de": "Rückhalt", "cue": "Viele Menschen stehen hinter dir, und du kannst auf sie zählen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir bitten die Gäste, leere Gläser zur Theke zu bringen. (Hinweis auf der Karte → Kellner zu einem Stammgast, du) → Bring bitte …", "answer": "Bring bitte deine leeren Gläser zur Theke." },
+        { "prompt": "Darf ich Sie bitten, am Donnerstag wieder an den Stammtisch zu kommen? (Nachricht an einen Freund, du) → Kommst du …", "answer": "Kommst du am Donnerstag wieder an den Stammtisch?" },
+        { "prompt": "Stammtisch rettet Schild (Schlagzeile, als ganzer Satz) → Der Stammtisch hat …", "answer": "Der Stammtisch hat das Schild gerettet." },
+        { "prompt": "Schick uns bitte die neue Preisliste. (Brief der Gäste an die Brauerei, Sie) → Wir bitten Sie, …", "answer": "Wir bitten Sie, uns die neue Preisliste zu schicken." },
+        { "prompt": "Die Rechnung, bitte! (Gast zum Kellner, höflich, Sie) → Könnten Sie mir bitte …", "answer": "Könnten Sie mir bitte die Rechnung bringen?" }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Wirt, auf", "options": ["dessen", "deren"], "after": "Rat alle hören, ist neu im Viertel.", "answer": "dessen" },
+        { "before": "Die Brauerei, mit", "options": ["dessen", "deren"], "after": "Hilfe der Tisch erneuert wird, liegt im Viertel.", "answer": "deren" },
+        { "before": "Alle kamen pünktlich,", "options": ["was", "das"], "after": "niemanden überraschte.", "answer": "was" },
+        { "before": "Er hat den Tisch gelobt,", "options": ["worauf", "auf was"], "after": "wir alle stolz sind.", "answer": "worauf" },
+        { "before": "Herr Yildiz führt die Kneipe, Dr. Brummer schreibt die Briefe.", "options": ["Ersterer", "Letzterer"], "after": "steht hinter der Theke.", "answer": "Ersterer" },
+        { "before": "Ein", "options": ["solcher", "solches"], "after": "Vorschlag wäre nicht vertretbar.", "answer": "solcher" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Ton. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Stammgäste, mit dessen Hilfe das Schild gerettet wurde, bekamen Applaus.", "answer": "Die Stammgäste, mit deren Hilfe das Schild gerettet wurde, bekamen Applaus." },
+        { "prompt": "Herr Yildiz schrieb zurück, das alle freute.", "answer": "Herr Yildiz schrieb zurück, was alle freute." },
+        { "prompt": "Eine derartigen Maßnahme wäre im Viertel nicht vertretbar.", "answer": "Eine derartige Maßnahme wäre im Viertel nicht vertretbar." },
+        { "prompt": "Sehr geehrter Herr Yildiz, wir bitten dich, das Schild hängen zu lassen.", "answer": "Sehr geehrter Herr Yildiz, wir bitten Sie, das Schild hängen zu lassen." },
+        { "prompt": "Der Punkt, auf dem es mir ankommt, ist ein anderer.", "answer": "Der Punkt, auf den es mir ankommt, ist ein anderer." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du stellst den Wirt einem Gast vor und sagst, dass sein Haus seit 1961 einen Stammtisch hat. Fang an: Das ist der Wirt, dessen …", "answer": "Das ist der Wirt, dessen Haus seit 1961 einen Stammtisch hat." },
+        { "cue": "Ein Freund fragt, was aus dem Streit geworden ist. Der Tisch bleibt, und das freut dich. Kommentiere den ganzen Satz. Fang an: Der Tisch bleibt, …", "answer": "Der Tisch bleibt, was mich sehr freut." },
+        { "cue": "Der Wirt hat sich entschuldigt, und du hast dich darüber gefreut. Verbinde beides. Fang an: Der Wirt hat sich entschuldigt, …", "answer": "Der Wirt hat sich entschuldigt, worüber ich mich gefreut habe." },
+        { "cue": "Eine Kollegin schlägt vor, das Schild abzunehmen. Du bist dagegen und nimmst mit einem Ausdruck Bezug auf ihren Vorschlag. Fang an: Ein solcher …", "answer": "Ein solcher Schritt wäre nicht vertretbar." },
+        { "cue": "Zwei Vorschläge liegen vor: den Tisch erneuern oder ihn nur abschleifen. Sag in einem Satz, was du von beiden hältst. Fang an: Ersteres …", "answer": "Ersteres wäre zu teuer, Letzteres ist vertretbar." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Darf ein Wirt Traditionen des Hauses ändern, wenn die Stammgäste dagegen sind? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ein Wirt, dessen" },
+        { "before": "Als Beleg führe ich an, dass Stammgäste, auf deren" },
+        { "before": "Dagegen ließe sich einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ein Wirt, dessen Haus von seinen Stammgästen lebt, sollte Traditionen nicht ohne guten Grund ändern. Als Beleg führe ich an, dass Stammgäste, auf deren Treue ein Haus seit Jahren zählt, nach jeder Änderung seltener kommen. Dagegen ließe sich einwenden, dass ein Haus ohne neue Gäste nicht bestehen kann, worüber man ehrlich sprechen muss. Ich komme daher zu dem Schluss, dass ein Wirt Neues wagen darf, solange er Wichtiges wie das Schild bewahrt und vorher mit den Stammgästen spricht." }
+  ]
+}

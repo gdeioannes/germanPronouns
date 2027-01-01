@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Entlastung des Vorstands", "instruction": "Der Schützenverein hat seine Jahresversammlung. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Vorsitzende: Ich eröffne die Jahresversammlung und stelle fest, dass wir satzungsgemäß eingeladen haben.",
+        "Dr. Brummer: Zwölf stimmberechtigte Mitglieder sind anwesend, mithin ist die Versammlung beschlussfähig.",
+        "Vorsitzende: Ich rufe Punkt vier auf: die Entlastung des Vorstands. Der Kassenprüfer hat das Wort.",
+        "Kassenprüfer: Die Zahlen stimmen. Gleichwohl bedarf eine Position einer Erklärung: Für das Fest fehlt eine Quittung.",
+        "Herr Gruber: Die Quittung reiche ich nach. Ich bitte um Entlastung.",
+        "Vorsitzende: Ich lasse über den Antrag abstimmen. Wer ist dagegen, wer enthält sich der Stimme?",
+        "Dr. Brummer: Herr Kerner enthält sich der Stimme, sonst niemand. Der Antrag ist mehrheitlich angenommen, und die Versammlung ist geschlossen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Welcher Fall?", "instruction": "Schreib den Fall, den das Verb verlangt. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Fall", "Verb", "Fall"],
+      "rows": [
+        ["gedenken", "Genitiv", "widersprechen", "Dativ"],
+        ["sich erfreuen", { "a": "Genitiv" }, "ausweichen", { "a": "Dativ" }],
+        ["beschuldigen (die Sache)", { "a": "Genitiv" }, "lehren (die Person)", { "a": "Akkusativ" }],
+        ["schaden", { "a": "Dativ" }, "kosten (die Person)", { "a": "Akkusativ" }],
+        ["bedürfen", { "a": "Genitiv" }, "begegnen", { "a": "Dativ" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Verbinde die Gedanken so, wie der Anfang es verlangt. Achte auf die Stellung des Verbs.",
+      "items": [
+        { "prompt": "Weil es an Beweisen fehlt, ist der Vorwurf nicht zu halten. → Es fehlt an Beweisen; mithin …", "answer": "Es fehlt an Beweisen; mithin ist der Vorwurf nicht zu halten." },
+        { "prompt": "Der Vorstand war zerstritten; gleichwohl legte er den Haushalt vor. → Wiewohl der Vorstand …", "answer": "Wiewohl der Vorstand zerstritten war, legte er den Haushalt vor." },
+        { "prompt": "Während Herr Kerner eine Prüfung forderte, schwieg Herr Gruber. → Herr Kerner forderte eine Prüfung; indes …", "answer": "Herr Kerner forderte eine Prüfung; indes schwieg Herr Gruber." },
+        { "prompt": "Obschon die Frist verstrichen war, nahm der Vorstand den Antrag an. → Die Frist war verstrichen; gleichwohl …", "answer": "Die Frist war verstrichen; gleichwohl nahm der Vorstand den Antrag an." },
+        { "prompt": "Er kandidiert. Er kennt den Verein nämlich seit Jahren. → Er kandidiert, zumal …", "answer": "Er kandidiert, zumal er den Verein seit Jahren kennt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Jahresversammlung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zumal", "enthielt", "mithin", "widersprach", "gleichwohl", "gedachte", "wiewohl", "beschuldigte"],
+      "text": "Bei der Jahresversammlung {1} der Vorsitzende zunächst des verstorbenen Schützenbruders Heinz. Zwölf Mitglieder waren anwesend, {2} war die Versammlung beschlussfähig. Dann {3} Herr Kerner den Kassenwart der Veruntreuung, {4} er selbst die Belege nie gesehen hatte. Herr Gruber {5} dem Vorwurf aufs Schärfste. Die Kasse war nicht ganz stimmig; {6} bestand kein Grund, ihn zu verdächtigen. Die Versammlung wollte die Belege prüfen, {7} der Verdacht schwer wog. Dr. Brummer {8} sich der Stimme.",
+      "answers": ["gedachte", "mithin", "beschuldigte", "wiewohl", "widersprach", "gleichwohl", "zumal", "enthielt"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Sag es mit dem Verb, das der Anfang nennt, und im richtigen Fall.",
+      "items": [
+        { "prompt": "Man braucht für jede Änderung der Satzung eine Mehrheit. → Jede Änderung der Satzung bedarf …", "answer": "Jede Änderung der Satzung bedarf einer Mehrheit." },
+        { "prompt": "Die Satzung verlangt eine schriftliche Begründung. → Die Satzung besteht auf …", "answer": "Die Satzung besteht auf einer schriftlichen Begründung." },
+        { "prompt": "Man wirft ihm vor, er habe Vereinsgeld veruntreut. → Man beschuldigt ihn der …", "answer": "Man beschuldigt ihn der Veruntreuung von Vereinsgeld." },
+        { "prompt": "Herr Kerner stimmte weder dafür noch dagegen. → Herr Kerner enthielt sich …", "answer": "Herr Kerner enthielt sich der Stimme." },
+        { "prompt": "Wir erinnern uns an die Gründer des Vereins. → Wir gedenken …", "answer": "Wir gedenken der Gründer des Vereins." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vierzehn Euro", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Onkel Robert sagt, du hast bei der Versammlung vierzehn Euro angeboten. Stimmt das?" },
+        { "who": "Max", "de": "Ja, und danach wurde es still. Ich hätte wohl lieber einen Antrag stellen sollen." },
+        { "who": "Lena", "de": "Einen Antrag auf was? Das Geld war doch nur für einen Kranz." },
+        { "who": "Max", "de": "Eben. Herr Gruber hat es erst zugegeben, nachdem Herr Kerner ihn beschuldigt hatte." },
+        { "who": "Lena", "de": "Und Herr Kerner hat am Ende selbst gezahlt?" },
+        { "who": "Max", "de": "Ja, wiewohl er den Kassenwart zuerst verdächtigt hatte. Dr. Brummer hat sich der Stimme enthalten und ins Protokoll geschrieben, die Kasse stimme." }
+      ],
+      "items": [
+        { "de": "Herr Gruber hat den Zweck des Geldes erst genannt, nachdem man ihn beschuldigt hatte.", "answer": true },
+        { "de": "Max hat mit seinem Angebot einen Antrag gestellt.", "answer": false },
+        { "de": "Herr Kerner hat das fehlende Geld bezahlt, obwohl er vorher den Kassenwart verdächtigt hatte.", "answer": true },
+        { "de": "Dr. Brummer hat gegen den Kassenwart gestimmt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der förmlichen Wendung und ihrer einfachen Erklärung.",
+      "left": ["Das bedarf einer Erklärung.", "Ich enthalte mich der Stimme.", "Ich beantrage die Vertagung.", "Gleichwohl halte ich daran fest.", "Ich bitte um Entlastung."],
+      "right": ["Trotzdem bleibe ich dabei.", "Ich stimme weder dafür noch dagegen.", "Bitte bestätigt, dass ich im Amt nichts falsch gemacht habe.", "Das müssen Sie mir erklären.", "Wir sollten die Sitzung auf einen anderen Tag verschieben."],
+      "answers": [3, 1, 4, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Kassenwart", "cue": "Er verwaltet das Geld des Vereins und führt darüber Buch." },
+        { "de": "Satzung", "cue": "Darin stehen die Grundregeln des Vereins, auf die sich alle berufen." },
+        { "de": "Antrag", "cue": "Ein förmlicher Vorschlag, über den die Versammlung abstimmen soll." },
+        { "de": "Protokoll", "cue": "Die schriftliche Aufzeichnung dessen, was in einer Sitzung gesagt und beschlossen wurde." },
+        { "de": "Beirat", "cue": "Eine Gruppe von Personen, die dem Vorstand Hinweise gibt, aber nichts bestimmt." },
+        { "de": "Entlastung", "cue": "Damit bestätigt die Versammlung, dass der Vorstand sein Amt ordentlich geführt hat." },
+        { "de": "Pokal", "cue": "Der Preis für den Sieger, meist aus Metall und mit zwei Henkeln." },
+        { "de": "Scheibe", "cue": "Ein rundes Ziel mit Ringen, auf das man schießt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Schießstätte wurde 1906 mit großzügiger Unterstützung von Kaiser Franz Josef I. errichtet. (Nachricht an eine Freundin, locker) → Stell dir vor, 1906 hat Kaiser Franz Josef I. den Bau …", "answer": "Stell dir vor, 1906 hat Kaiser Franz Josef I. den Bau der Schießstätte großzügig unterstützt." },
+        { "prompt": "Kannst du mir bis Freitag sagen, ob du zur Versammlung kommst? (Einladung des Vorstands an ein Mitglied, Sie, förmlich) → Wir bitten Sie, uns bis Freitag mitzuteilen, …", "answer": "Wir bitten Sie, uns bis Freitag mitzuteilen, ob Sie zur Versammlung kommen." },
+        { "prompt": "Wir gedenken unseres verstorbenen Schützenbruders Heinz. (Nachricht an Lena, locker) → Wir denken an …", "answer": "Wir denken an unseren verstorbenen Schützenbruder Heinz." },
+        { "prompt": "Kassenwart entlastet: Versammlung stimmt mehrheitlich zu (Schlagzeile, als ganzer Satz) → Die Mitgliederversammlung hat den Kassenwart …", "answer": "Die Mitgliederversammlung hat den Kassenwart mehrheitlich entlastet." },
+        { "prompt": "Hände hoch, wer dafür ist! (Die Vorsitzende in der Versammlung, förmlich) → Wer dem Antrag …", "answer": "Wer dem Antrag zustimmt, hebe die Hand." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort oder die Form ein, die zum Satz passt.",
+      "items": [
+        { "before": "Der Vorstand besteht", "options": ["aus", "auf"], "after": "fünf Personen.", "answer": "aus" },
+        { "before": "Der Unterschied besteht", "options": ["in", "auf"], "after": "der Art, wie man abstimmt.", "answer": "in" },
+        { "before": "Er war verreist; mithin", "options": ["kann er es nicht gewesen sein", "er kann es nicht gewesen sein"], "after": ".", "answer": "kann er es nicht gewesen sein" },
+        { "before": "Die Lage ist ernst,", "options": ["zumal", "indes"], "after": "der Kassenwart seit Wochen krank ist.", "answer": "zumal" },
+        { "before": "Man beschuldigte den Kassenwart", "options": ["der Veruntreuung", "die Veruntreuung"], "after": ".", "answer": "der Veruntreuung" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Rektion, in der Wortstellung oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Vorstand gedachte den Verstorbenen.", "answer": "Der Vorstand gedachte der Verstorbenen." },
+        { "prompt": "Wiewohl der Kassenwart hatte keinen Beleg, verteidigte er sich.", "answer": "Wiewohl der Kassenwart keinen Beleg hatte, verteidigte er sich." },
+        { "prompt": "Herr Kerner beschuldigte dem Kassenwart der Veruntreuung.", "answer": "Herr Kerner beschuldigte den Kassenwart der Veruntreuung." },
+        { "prompt": "Sehr geehrter Herr Gruber, wir bitten dich, die Belege bis Freitag vorzulegen.", "answer": "Sehr geehrter Herr Gruber, wir bitten Sie, die Belege bis Freitag vorzulegen." },
+        { "prompt": "Er war im Ausland; mithin er kann die Tat nicht begangen haben.", "answer": "Er war im Ausland; mithin kann er die Tat nicht begangen haben." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei förmlichen Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du leitest die Sitzung und eröffnest sie mit einem Gedenken. Fang an: Wir gedenken …", "answer": "Wir gedenken zunächst der Verstorbenen des vergangenen Jahres." },
+        { "cue": "Ein Mitglied behauptet, die Kasse sei nicht in Ordnung. Widersprich förmlich. Fang an: Dem widerspreche ich …", "answer": "Dem widerspreche ich aufs Schärfste; die Belege liegen vollständig vor." },
+        { "cue": "Du willst weder dafür noch dagegen stimmen. Sag es förmlich mit „sich enthalten“.", "answer": "Ich enthalte mich der Stimme." },
+        { "cue": "Der Kassenwart hat einen Fehler gemacht, aber du willst ihn schonen. Verbinde beides mit „gleichwohl“.", "answer": "Der Kassenwart hat einen Fehler gemacht; gleichwohl verdient er unsere Nachsicht." },
+        { "cue": "Du willst die Sitzung auf nächste Woche verschieben. Stell einen förmlichen Antrag. Fang an: Ich beantrage …", "answer": "Ich beantrage die Vertagung der Sitzung auf nächste Woche." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Soll ein Verein wegen vierzehn Euro eine förmliche Aufklärung verlangen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Gleichwohl lässt sich einwenden, dass" },
+        { "before": "Mithin" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass auch wenige fehlende Euro einer Erklärung bedürfen. Dafür spricht, dass ein Verein vom Vertrauen seiner Mitglieder lebt und die Kasse deshalb stimmen muss. Gleichwohl lässt sich einwenden, dass eine förmliche Untersuchung wegen vierzehn Euro kleinlich wirkt und einen Kassenwart, der das Amt seit Jahren führt, verletzen kann. Mithin sollte der Vorstand die Sache klären, ohne jemanden einer Straftat zu beschuldigen." }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 2] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Fragen an Opa", "instruction": "A boy asks his grandfather about the old days. Number the lines from 1 to 7.",
+      "lines": [
+        "Opa, wie war das früher? Hattest du Spielzeug?",
+        "Nicht viel. Ich hatte nur einen Ball.",
+        "Nur einen Ball? Und was hast du gespielt?",
+        "Wir haben draußen gespielt. Wir waren immer im Park.",
+        "Durftest du auch fernsehen?",
+        "Nein, das durfte ich nicht. Ich musste früh ins Bett.",
+        "Danke, Opa! Das war spannend."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die kurze Vergangenheit", "instruction": "Write the missing forms.",
+      "head": ["who", "war", "hatte", "konnte"],
+      "rows": [
+        ["ich", "war", { "a": "hatte" }, "konnte"],
+        ["du", "warst", { "a": "hattest" }, { "a": "konntest" }],
+        ["wir", { "a": "waren" }, "hatten", { "a": "konnten" }],
+        ["ihr", { "a": "wart" }, { "a": "hattet" }, "konntet"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["hatten", "wir", "Spielzeug", "Damals", "wenig", "."], "answer": "Damals hatten wir wenig Spielzeug." },
+        { "tiles": ["ins", "früh", "Ich", "Bett", "musste", "."], "answer": "Ich musste früh ins Bett." },
+        { "tiles": ["Bruder", "durfte", "spielen", "Mein", "nicht", "."], "answer": "Mein Bruder durfte nicht spielen." },
+        { "tiles": ["als", "du", "Kind", "schüchtern", "Warst", "?"], "answer": "Warst du als Kind schüchtern?" },
+        { "tiles": ["war", "sehr", "Als", "Kind", "ich", "brav", "."], "answer": "Als Kind war ich sehr brav." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom erzählt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["durfte", "war", "wollte", "hatte", "musste", "konnte"],
+      "text": "Als Kind {1} ich sehr wild. Ich {2} einen Hund, er hieß Rocky. Ich {3} den Ball nie fangen, er war zu schnell. Am Morgen {4} ich früh aufstehen, denn die Schule war weit. Abends {5} ich nicht draußen spielen: Mein Vater hat es verboten. Ich {6} immer Lehrer werden, aber heute bin ich Bäcker.",
+      "answers": ["war", "hatte", "konnte", "musste", "durfte", "wollte"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["die Puppe", "der Ball", "das Dreirad", "die Schule"], "answer": "die Schule" },
+        { "words": ["frech", "brav", "wild", "der Lehrer"], "answer": "der Lehrer" },
+        { "words": ["war", "hatte", "musste", "geklettert"], "answer": "geklettert" },
+        { "words": ["ich war", "er war", "sie war", "wir waren"], "answer": "wir waren" },
+        { "words": ["der Lehrer", "die Tafel", "das Zeugnis", "die Rutsche"], "answer": "die Rutsche" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Als Kind", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Tom", "de": "Hallo Lena! Hattest du als Kind ein Fahrrad?" },
+        { "who": "Lena", "de": "Nein, das hatte ich nicht. Aber ich hatte ein Dreirad." },
+        { "who": "Tom", "de": "Und Geschwister? Hattest du einen Bruder?" },
+        { "who": "Lena", "de": "Nein, zwei Schwestern. Wir haben oft gestritten!" },
+        { "who": "Tom", "de": "Warst du brav?" },
+        { "who": "Lena", "de": "Nein, ich war frech! Meine Schwestern waren brav." }
+      ],
+      "items": [
+        { "de": "Lena hatte als Kind kein Fahrrad.", "answer": true },
+        { "de": "Lena hatte einen Bruder.", "answer": false },
+        { "de": "Lena und ihre Schwestern haben oft gestritten.", "answer": true },
+        { "de": "Lena war brav.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in its column.",
+      "words": ["Ball", "Dach", "Puppe", "Schule", "Lehrer", "Spiel", "Haus", "Tafel", "Teddy", "Mauer", "Drachen", "Dreirad"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 2, 1, 1, 0, 2, 2, 1, 0, 1, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schaukel", "image": "schaukel" }, { "de": "Rutsche", "image": "rutsche" }, { "de": "Drachen", "image": "drachen" },
+        { "de": "Dreirad", "image": "dreirad" }, { "de": "Lehrer", "image": "lehrer" }, { "de": "Schule", "image": "schule" },
+        { "de": "Tafel", "image": "cpd_tafel" }, { "de": "Museum", "image": "cpd_museum" }, { "de": "Vitrine", "image": "vitrine" },
+        { "de": "Ball", "image": "ball" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Entschuldigung", "instruction": "Read the note to the teacher and fill in the boxes.",
+      "text": "Liebe Frau Meier, Tom war gestern krank. Er hatte Kopfschmerzen und musste im Bett bleiben. Er konnte nicht zur Schule kommen. Viele Grüße, Anna Schulz",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Anna Schulz" },
+        { "label": "An wen?", "answer": "Frau Meier" },
+        { "label": "Wer war krank?", "answer": "Tom" },
+        { "label": "Wann?", "answer": "gestern" },
+        { "label": "Was hatte er?", "answer": "Kopfschmerzen" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Did you have a doll? (to a friend)", "answer": "Hattest du eine Puppe?" },
+        { "prompt": "My sister was cheeky.", "answer": "Meine Schwester war frech." },
+        { "prompt": "We had to tidy up.", "answer": "Wir mussten aufräumen." },
+        { "prompt": "My brother could not catch the ball.", "answer": "Mein Bruder konnte den Ball nicht fangen." },
+        { "prompt": "Were you in the museum? (to a friend)", "answer": "Warst du im Museum?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with an ending of war, hatte or a helper verb. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich hattest einen Bruder.", "answer": "Ich hatte einen Bruder." },
+        { "prompt": "Meine Eltern war streng.", "answer": "Meine Eltern waren streng." },
+        { "prompt": "Als Kind konnten ich nicht schwimmen.", "answer": "Als Kind konnte ich nicht schwimmen." },
+        { "prompt": "Wo waren du gestern?", "answer": "Wo warst du gestern?" },
+        { "prompt": "Ihr hatten keine Zeit.", "answer": "Ihr hattet keine Zeit." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you had a doll as a child.", "answer": "Als Kind hatte ich eine Puppe." },
+        { "cue": "Say that you had to go to bed early.", "answer": "Ich musste früh ins Bett." },
+        { "cue": "Say that you were not allowed to do that.", "answer": "Das durfte ich nicht." },
+        { "cue": "Ask a friend where he grew up.", "answer": "Wo bist du aufgewachsen?" },
+        { "cue": "Say that back then everything was different.", "answer": "Damals war alles anders." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wie warst du als Kind? Was durftest du nicht?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Als Kind war ich" },
+        { "before": "Ich hatte" },
+        { "before": "Ich durfte nicht" }
+      ],
+      "model": "Als Kind war ich sehr frech. Ich hatte einen Bruder. Ich durfte nicht lange draußen spielen." }
+  ]
+}

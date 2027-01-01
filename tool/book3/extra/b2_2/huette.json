@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Notruf", "instruction": "Herr Lenz ruft die Bergwacht an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Bergwacht, guten Abend. Was ist passiert?",
+        "Guten Abend, hier ist Herr Lenz. Meine Frau ist auf dem Pfad ausgerutscht und kann nicht mehr gehen.",
+        "Wo sind Sie genau? Gibt es in der Nähe eine Hütte?",
+        "Ja, etwa zehn Minuten unter dem Gipfel. Die Hütte sehen wir schon.",
+        "Gut. Bleiben Sie dort. Ein Hubschrauber ist unterwegs. Ist Ihre Frau unterkühlt?",
+        "Ein bisschen. Ich habe ihr meine Wolldecke gegeben.",
+        "Das war richtig. Halten Sie durch, wir sind gleich da."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Hätte oder wäre?", "instruction": "Schreib jeden Satz in den Konjunktiv II. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Perfekt", "Konjunktiv II", "Perfekt", "Konjunktiv II"],
+      "rows": [
+        ["Ich habe angerufen.", "Ich hätte angerufen.", "Wir sind umgekehrt.", "Wir wären umgekehrt."],
+        ["Du hast gewartet.", { "a": "Du hättest gewartet." }, "Sie ist abgestiegen.", { "a": "Sie wäre abgestiegen." }],
+        ["Ihr habt geschlafen.", { "a": "Ihr hättet geschlafen." }, "Ich bin ausgerutscht.", { "a": "Ich wäre ausgerutscht." }],
+        ["Es hat geschneit.", { "a": "Es hätte geschneit." }, "Wir sind geblieben.", { "a": "Wir wären geblieben." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["müssen", "weil", "mitnehmen", "Er", ",", "Bergschuhe", "es", "hätte", "schneite", "."], "answer": "Er hätte Bergschuhe mitnehmen müssen, weil es schneite." },
+        { "tiles": ["umkehren", ",", "wäre", "früher", "nichts", "können", "Hätte", "passiert", "ich", "."], "answer": "Hätte ich früher umkehren können, wäre nichts passiert." },
+        { "tiles": ["nicht nass", "wir", "wären", "geworden", "Wir", ",", "wenn", "hätten", "gewartet", "."], "answer": "Wir wären nicht nass geworden, wenn wir gewartet hätten." },
+        { "tiles": ["wissen", "niemand", "können", "hätte", "Das", "."], "answer": "Das hätte niemand wissen können." },
+        { "tiles": ["statt", "hättet", "mich", "Ihr", "nichts", "zu", "anrufen", ",", "können", "sagen", "."], "answer": "Ihr hättet mich anrufen können, statt nichts zu sagen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Einsatz der Bergwacht", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Wäre", "hätte", "können", "wird", "wohl", "hätten", "sollen", "wären"],
+      "text": "Gestern Abend hat die Bergwacht einen Wanderer geborgen. {1} er früher umgekehrt, wäre nichts passiert. Mit Empfang {2} er Hilfe rufen {3}, aber oben gab es keinen. Er {4} sich verlaufen haben, denn seine Karte ist von 1938. Der Pfad war {5} schon lange nicht mehr zu sehen. Die Retter sagen: „Wir {6} gern früher geholfen, wenn er angerufen hätte.“ Die Wirtin sagt: „Er hätte auf das Schild achten {7}, denn jeder Wanderer muss das tun. Bei dem Nebel {8} wir sofort umgekehrt.“",
+      "answers": ["Wäre", "hätte", "können", "wird", "wohl", "hätten", "sollen", "wären"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Es war nötig umzukehren, aber ich bin nicht umgekehrt. → Ich hätte …", "answer": "Ich hätte umkehren müssen." },
+        { "prompt": "Max hat sich wahrscheinlich verlaufen. → Max wird sich wohl …", "answer": "Max wird sich wohl verlaufen haben." },
+        { "prompt": "Niemand hat uns gewarnt, das war falsch. → Man hätte uns …", "answer": "Man hätte uns warnen sollen." },
+        { "prompt": "Die Hüttenwirtin ist wahrscheinlich schon schlafen gegangen. → Die Hüttenwirtin wird …", "answer": "Die Hüttenwirtin wird schon schlafen gegangen sein." },
+        { "prompt": "Ich habe bei Nebel den Pfad genommen und mich verlaufen. → Hätte ich bei Nebel …", "answer": "Hätte ich bei Nebel den Pfad nicht genommen, hätte ich mich nicht verlaufen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Am nächsten Morgen", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Ist Max gut angekommen? Er hat gestern nicht mehr geschrieben." },
+        { "who": "Lena", "de": "Ja, um halb neun. Er war nass, und auf seinem Handy gab es keinen Empfang." },
+        { "who": "Maya", "de": "Er wird den Weg wieder nicht gefunden haben." },
+        { "who": "Lena", "de": "Stimmt, ein Hund hat ihn gebracht. Frau Moser meint, er hätte um drei umkehren müssen." },
+        { "who": "Maya", "de": "Und hat Max gesagt, dass sie recht hat?" },
+        { "who": "Lena", "de": "Er sagt, man hätte ihm das Schild zeigen können. Das hängt aber am Parkplatz." }
+      ],
+      "items": [
+        { "de": "Max hat gestern Abend nicht geschrieben, weil es oben keinen Empfang gab.", "answer": true },
+        { "de": "Maya glaubt, dass Max sich wieder verlaufen hat.", "answer": true },
+        { "de": "Max hält sich selbst für schuld.", "answer": false },
+        { "de": "Laut Frau Moser ist Max zu früh umgekehrt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["den Notruf", "den Aufstieg", "sich im Nebel", "den Wanderer", "auf nassen Steinen"],
+      "right": ["bergen", "ausrutschen", "wählen", "orientieren", "bewältigen"],
+      "answers": [2, 4, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Gipfel", "cue": "Der höchste Punkt eines Berges." },
+        { "de": "Nebel", "cue": "Man sieht wenig, weil die Wolken ganz tief hängen." },
+        { "de": "Lawine", "cue": "Viel Schnee rutscht plötzlich nach unten." },
+        { "de": "Notruf", "cue": "Man wählt ihn, wenn jemand schnell Hilfe braucht." },
+        { "de": "Aufstieg", "cue": "Der Weg nach oben, oft sehr anstrengend." },
+        { "de": "Vorwurf", "cue": "Du sagst jemandem: Das war falsch von dir." },
+        { "de": "Gewitter", "cue": "Es blitzt und donnert." },
+        { "de": "Pfad", "cue": "Ein schmaler Weg, oft nur für Wanderer." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: vom Schild zum Gespräch, von Sie zu du oder von du zu Sie. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Hütte wurde 1892 von der Sektion Braunschweig erbaut. → Die Sektion Braunschweig hat …", "answer": "Die Sektion Braunschweig hat die Hütte 1892 gebaut." },
+        { "prompt": "Bitte ziehen Sie die Bergschuhe vor dem Eingang aus. → Zieh …", "answer": "Zieh bitte die Bergschuhe vor dem Eingang aus." },
+        { "prompt": "Bitte rufen Sie bei Schnee vorher an. → Ruf …", "answer": "Ruf bitte bei Schnee vorher an." },
+        { "prompt": "Du hättest uns sagen sollen, dass du kommst. → Sie hätten uns …", "answer": "Sie hätten uns sagen sollen, dass Sie kommen." },
+        { "prompt": "Die Gäste werden gebeten, ab zehn Uhr leise zu sein. → Bitte seid …", "answer": "Bitte seid ab zehn Uhr leise." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Er", "options": ["hätte", "wäre"], "after": "den Gipfel erreicht, wenn er früher gegangen wäre.", "answer": "hätte" },
+        { "before": "Bei gutem Wetter", "options": ["wären", "hätten"], "after": "wir früher abgestiegen.", "answer": "wären" },
+        { "before": "Er wird sich verlaufen", "options": ["haben", "sein"], "after": ".", "answer": "haben" },
+        { "before": "Sie wird schon nach Hause gegangen", "options": ["haben", "sein"], "after": ".", "answer": "sein" },
+        { "before": "Du hättest vorher anrufen", "options": ["sollen", "gesollt"], "after": ".", "answer": "sollen" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Du hättest früher anrufen gesollt.", "answer": "Du hättest früher anrufen sollen." },
+        { "prompt": "Bei dem Nebel hätten wir lieber in der Hütte geblieben.", "answer": "Bei dem Nebel wären wir lieber in der Hütte geblieben." },
+        { "prompt": "Er wird sich verlaufen sein.", "answer": "Er wird sich verlaufen haben." },
+        { "prompt": "Sie wird wohl noch in der Hütte gewesen haben.", "answer": "Sie wird wohl noch in der Hütte gewesen sein." },
+        { "prompt": "Er hätte sollen früher umkehren.", "answer": "Er hätte früher umkehren sollen." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Dein Freund ist ohne Karte in die Berge gegangen. Mach ihm einen Vorwurf.", "answer": "Du hättest eine Karte mitnehmen müssen." },
+        { "cue": "Du bereust, dass du den Aufstieg nicht früher begonnen hast. Sag es.", "answer": "Ich hätte früher anfangen sollen." },
+        { "cue": "Dein Kollege kommt nicht zur Besprechung. Vermute, dass er den Zug verpasst hat.", "answer": "Er wird den Zug verpasst haben." },
+        { "cue": "Im Büro ist das Licht aus. Vermute, dass die Kollegin schon nach Hause gegangen ist.", "answer": "Sie wird schon nach Hause gegangen sein." },
+        { "cue": "Im Nebel hat sich eine Gruppe verlaufen. Sag, was man rechtzeitig hätte tun können.", "answer": "Man hätte rechtzeitig absteigen können." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen Wanderer, die sich unvorbereitet in Gefahr bringen, die Rettung selbst bezahlen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Wanderer einen Teil der Rettung selbst bezahlen sollten. Einerseits hätten sie sich vorher über das Wetter informieren können. Ein Beispiel: Max hätte um drei umkehren müssen, aber er ist trotzdem gegangen, und ein Hubschrauber musste kommen. Deshalb wäre es fair, wenn jeder für seinen Leichtsinn einen Beitrag leisten würde." }
+  ]
+}

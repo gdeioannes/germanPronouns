@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [1, 3], "rule2": [0, 2, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Morgen auf der Burg", "instruction": "Lena geht zum ersten Mal auf ein Mittelalterfest. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Es war ein kalter Morgen, und Lena ging zum ersten Mal auf ein Mittelalterfest.",
+        "Zuerst kaufte sie eine Karte und ging über die Zugbrücke.",
+        "Im Hof stand ein Ritter mit seinem Pferd, und das Turnier begann gleich.",
+        "Dann stolperte er plötzlich über einen Eimer und fiel in den Schlamm.",
+        "Lena bekam einen Schreck, aber zum Glück war ihm nichts passiert.",
+        "Danach lachten alle, und der Ritter lachte am lautesten.",
+        "Am Ende kaufte Lena ihm einen Kaffee."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Jetzt und in der Geschichte", "instruction": "Schreib die Form aus der Geschichte.",
+      "head": ["Jetzt", "Geschichte", "Jetzt", "Geschichte"],
+      "rows": [
+        ["er kommt", "er kam", "sie lacht", { "a": "sie lachte" }],
+        ["ich bin", { "a": "ich war" }, "wir haben", { "a": "wir hatten" }],
+        ["es fällt", { "a": "es fiel" }, "er läuft", { "a": "er lief" }],
+        ["sie gibt", { "a": "sie gab" }, "ich denke", { "a": "ich dachte" }],
+        ["wir sehen", { "a": "wir sahen" }, "es regnet", { "a": "es regnete" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["lachten", "Nachdem", "gestürzt", "alle", "Ritter", "der", ",", "war", "wir", "."], "answer": "Nachdem der Ritter gestürzt war, lachten wir alle." },
+        { "tiles": ["stehen", "Herbert", "weil", "blieb", ",", "hatte", "er", "Hunger", "."], "answer": "Herbert blieb stehen, weil er Hunger hatte." },
+        { "tiles": ["der", "zurückkam", "Bevor", ",", "Koch", "Zugbrücke", "die", "ging", "hoch", "."], "answer": "Bevor der Koch zurückkam, ging die Zugbrücke hoch." },
+        { "tiles": ["er", "Plötzlich", "sah", ",", "sein", "dass", "Pferd", "war", "weg", "."], "answer": "Plötzlich sah er, dass sein Pferd weg war." },
+        { "tiles": ["blieb", "Weil", "im", "Lena", "regnete", "es", ",", "Zelt", "."], "answer": "Weil es regnete, blieb Lena im Zelt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Ritter im Schlamm", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["zuerst", "plötzlich", "weil", "obwohl", "während", "bevor", "nachdem", "dass"],
+      "text": "Am Samstag war ich mit Max auf dem Mittelalterfest. Wir sahen ein Turnier, und {1} lief alles gut: Die Trompete blies, und die Ritter ritten ein. Dann ging {2} alles schief. Ein Ritter stolperte über sein Schwert und fiel in den Schlamm. Alle lachten, {3} er so komisch aussah. Er lachte sogar, {4} er Schmerzen hatte. Die Zuschauer klatschten die ganze Zeit, {5} er noch im Schlamm lag. Der Koch holte das Pferd zurück, {6} es in den Wald lief. Der Ritter suchte seinen Helm, {7} er aufgestanden war. Ich lachte so sehr, {8} ich fast selbst stürzte.",
+      "answers": ["zuerst", "plötzlich", "weil", "obwohl", "während", "bevor", "nachdem", "dass"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Die ersten Wörter stehen schon da.",
+      "items": [
+        { "prompt": "Das Pferd blieb stehen. Es hatte Hunger. → Das Pferd blieb stehen, weil …", "answer": "Das Pferd blieb stehen, weil es Hunger hatte." },
+        { "prompt": "Zuerst trank ich einen Kaffee. Dann ging ich zum Turnier. → Nachdem ich …", "answer": "Nachdem ich einen Kaffee getrunken hatte, ging ich zum Turnier." },
+        { "prompt": "Jonas fällt vom Pferd, und alle lachen. (Geschichte) → Jonas fiel …", "answer": "Jonas fiel vom Pferd, und alle lachten." },
+        { "prompt": "Ich bin am Samstag zur Burg gegangen. (Geschichte) → Am Samstag …", "answer": "Am Samstag ging ich zur Burg." },
+        { "prompt": "Gestern stürzte der Ritter vom Pferd. (im Gespräch) → Gestern ist …", "answer": "Gestern ist der Ritter vom Pferd gestürzt." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der Knappe ohne Schwert", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Stell dir vor, was mir gestern passiert ist!" },
+        { "who": "Lena", "de": "Erzähl! Warst du wieder der Ritter auf dem Fest?" },
+        { "who": "Max", "de": "Fast. Ich war der Knappe. Ich sollte dem Ritter das Schwert bringen, aber ich hatte es im Zelt vergessen." },
+        { "who": "Lena", "de": "Und dann?" },
+        { "who": "Max", "de": "Der Ritter kämpfte mit einem Löffel. Die Zuschauer lachten, und am Ende klatschten sie am lautesten." },
+        { "who": "Lena", "de": "Dann bist du ja fast ein Held!" }
+      ],
+      "items": [
+        { "de": "Max spielte den Ritter.", "answer": false },
+        { "de": "Max hatte das Schwert gar nicht mitgenommen.", "answer": true },
+        { "de": "Das Publikum fand den Kampf lustig.", "answer": true },
+        { "de": "Lena findet Max wirklich mutig.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wer macht was?", "instruction": "Zieh eine Linie zwischen den Satzteilen, die zusammen passen.",
+      "left": ["Die Ritter kämpften", "Der Knappe trug", "Die Zuschauer lachten", "Im Keller leuchtete", "Die Diebe flohen"],
+      "right": ["laut über den Sturz.", "dem Ritter den Schild.", "mit Schwert und Schild im Hof.", "durch den finsteren Wald.", "eine Fackel."],
+      "answers": [2, 1, 0, 4, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Schwert", "cue": "Damit kämpft ein Ritter." },
+        { "de": "Turnier", "cue": "Hier kämpfen Ritter, und viele Leute schauen zu." },
+        { "de": "Kerker", "cue": "In diesem dunklen Raum sitzen Gefangene." },
+        { "de": "Fackel", "cue": "Sie brennt und gibt im Dunkeln Licht." },
+        { "de": "Knappe", "cue": "Er ist jung und trägt für den Ritter den Schild." },
+        { "de": "Krone", "cue": "Der König trägt sie auf dem Kopf." },
+        { "de": "Helm", "cue": "Er schützt den Kopf des Ritters." },
+        { "de": "Burg", "cue": "Das große Haus aus Stein, in dem im Mittelalter ein Graf wohnte." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus gesprochen wird geschrieben, aus geschrieben wird gesprochen.",
+      "items": [
+        { "prompt": "Der Künstler hat den Ritter aus Stahl gebaut.", "answer": "Der Künstler baute den Ritter aus Stahl." },
+        { "prompt": "Die Burg bekam ein neues Schild.", "answer": "Die Burg hat ein neues Schild bekommen." },
+        { "prompt": "Die Leute haben das Schild gesehen und gelacht.", "answer": "Die Leute sahen das Schild und lachten." },
+        { "prompt": "Ich war gestern auf der Burg und machte ein Foto.", "answer": "Ich war gestern auf der Burg und habe ein Foto gemacht." },
+        { "prompt": "Wir sind über die Zugbrücke gegangen.", "answer": "Wir gingen über die Zugbrücke." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Es", "options": ["war", "ist"], "after": "einmal ein Ritter. (Geschichte)", "answer": "war" },
+        { "before": "Ich war müde, denn ich", "options": ["hatte", "habe"], "after": "die ganze Nacht nicht geschlafen. (Geschichte)", "answer": "hatte" },
+        { "before": "Der Ritter fiel in den Schlamm.", "options": ["Zum Glück", "Leider"], "after": "war der Schlamm weich.", "answer": "Zum Glück" },
+        { "before": "Zuerst lief alles gut.", "options": ["Plötzlich", "Zuerst"], "after": "ging alles schief.", "answer": "Plötzlich" },
+        { "before": "Der Ritter lag im Schlamm, und alle", "options": ["lachen", "lachten"], "after": ". (Geschichte)", "answer": "lachten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Der Ritter stieg auf sein Pferd und reitet los.", "answer": "Der Ritter stieg auf sein Pferd und ritt los." },
+        { "prompt": "Nachdem der Koch den Schlüssel versteckt, fand ihn niemand mehr.", "answer": "Nachdem der Koch den Schlüssel versteckt hatte, fand ihn niemand mehr." },
+        { "prompt": "Der Ritter gingte langsam zum Turm.", "answer": "Der Ritter ging langsam zum Turm." },
+        { "prompt": "Weil es regnete, wir blieben im Zelt.", "answer": "Weil es regnete, blieben wir im Zelt." },
+        { "prompt": "Der Ritter lachte, obwohl er hatte Schmerzen.", "answer": "Der Ritter lachte, obwohl er Schmerzen hatte." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, wie ein Fest anfing. Beginne mit „Zuerst“.", "answer": "Zuerst kaufte ich eine Karte und ging über die Zugbrücke." },
+        { "cue": "Erzähl, was plötzlich mit einem Ritter passierte.", "answer": "Plötzlich stolperte der Ritter über sein Schwert." },
+        { "cue": "Sag, was bei dem Sturz ein Glück war.", "answer": "Zum Glück war der Schlamm weich." },
+        { "cue": "Erkläre einer Freundin, warum du beim Turnier gelacht hast.", "answer": "Ich habe gelacht, weil der Ritter so komisch aussah." },
+        { "cue": "Sag, wie die Geschichte endete. Beginne mit „Am Ende“.", "answer": "Am Ende bekam der Ritter einen Kaffee." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man über ein Missgeschick lachen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass man über ein Missgeschick lachen darf, wenn niemand Schmerzen hat. Einerseits kann ein Lachen den Schreck kleiner machen. Ein Beispiel: Der Ritter stürzte vom Pferd, aber zum Glück lachte er selbst am lautesten. Deshalb lache ich mit, solange es nicht böse gemeint ist." }
+  ]
+}

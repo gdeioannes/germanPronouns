@@ -203,14 +203,14 @@ export const PT: Record<string, string> = {
 		"Experimentar",
 	"New · the book · free PDF":
 		"Novo · o livro · PDF grátis",
-	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 174 pages.":
-		"Doze capítulos, cada um um lugar real da Alemanha: primeiro as palavras, uma foto, uma história, duas regras, um documento real e a prática. Um código em cada página abre esse capítulo no app: confira suas respostas, aprenda as palavras com flashcards, ouça os textos. 174 páginas.",
+	"Twelve chapters, each one a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. A code on every page opens that chapter in the app: check your answers, learn the words as flashcards, hear the texts. 171 pages.":
+		"Doze capítulos, cada um um lugar real da Alemanha: primeiro as palavras, uma foto, uma história, duas regras, um documento real e a prática. Um código em cada página abre esse capítulo no app: confira suas respostas, aprenda as palavras com flashcards, ouça os textos. 171 páginas.",
 	"Download the PDF · {mb} MB":
 		"Baixar o PDF · {mb} MB",
 	"Look inside first":
 		"Dar uma olhada antes",
-	"Each one has twelve new places, twelve stories and real German documents. All free, 174 pages each.":
-		"Cada um tem doze lugares novos, doze histórias e documentos alemães reais. Tudo grátis, 174 páginas cada um.",
+	"Each one has twelve new places, twelve stories and real German documents. All free, about 170 pages each.":
+		"Cada um tem doze lugares novos, doze histórias e documentos alemães reais. Tudo grátis, cerca de 170 páginas cada um.",
 	"Look inside":
 		"Dar uma olhada",
 	"FAQ":
@@ -2770,7 +2770,7 @@ export const PT: Record<string, string> = {
 	"The story behind Language Quiz: free, accessible courses, German A1–C2 and English A1–B2 for Spanish speakers, by a learner in Germany. No account, no ads.":
 		"A história do Language Quiz: cursos grátis e acessíveis, alemão A1–C2 e inglês A1–B2 para quem fala português, feitos na Alemanha por alguém que aprende idiomas.",
 	"Twelve free German textbooks (PDF), one per level from A1.1 to C2.2: real places, stories, real documents and practice. Read online or download, no sign-up.":
-		"Doze livros de alemão, um por nível de A1.1 a C2.2: lugares reais, histórias, documentos autênticos e prática, 174 páginas cada um. Leia online ou baixe o PDF grátis.",
+		"Doze livros de alemão, um por nível de A1.1 a C2.2: lugares reais, histórias, documentos autênticos e prática, cerca de 170 páginas cada um. Leia online ou baixe o PDF grátis.",
 	"Get in touch with the person behind Language Quiz: feedback, corrections, questions. One quick human check, then the email address.":
 		"Fale com a pessoa por trás do Language Quiz: comentários, correções, perguntas. Uma verificação rápida de que você é uma pessoa e depois o endereço de e-mail.",
 	"German A1–C2: {n} free exercises with audio | Language Quiz":
@@ -3940,4 +3940,20 @@ export const PT: Record<string, string> = {
 	"Print this chapter": "Imprimir este capítulo",
 	"Try the first exercise · 2 min": "Experimente o primeiro exercício · 2 min",
 	"Or try the first exercise (2 minutes)": "Ou experimente o primeiro exercício (2 minutos)",
+	"New edition · January 2027 · free PDF": "Nova edição · janeiro de 2027 · PDF grátis",
+	"Made to be easier and cheaper to print: white pages with little colour use less ink.": "Feitos para imprimir de forma mais fácil e mais barata: páginas brancas com pouca cor gastam menos tinta.",
+	"Start with the first one:": "Comece pelo primeiro:",
+	"Already working with the book before this one?": "Já está estudando com o livro anterior?",
+	"It stays here, unchanged. Its page numbers and exercises match your printout, and its codes keep working.": "Continua aqui, sem alterações. Os números de página e os exercícios são os mesmos da sua cópia impressa, e os códigos continuam funcionando.",
+	"Previous edition (PDF)": "Edição anterior (PDF)",
+	"Which edition do you have? It is printed at the bottom of every page, for example “Ed. {n}”, and on page 2.": "Qual edição você tem? Ela está impressa no pé de cada página, por exemplo “Ed. {n}”, e na página 2.",
+	"downloaded here": "baixada aqui",
+	"New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.": "Nova edição, janeiro de 2027: cada livro tem um design novo e exercícios novos. Está estudando com uma cópia impressa mais antiga? Todas as edições anteriores continuam grátis para baixar, em “Edições anteriores”, ao lado de cada livro.",
+	"Older editions": "Edições anteriores",
+	"Download this edition (PDF)": "Baixar esta edição (PDF)",
+	"All editions, each to download": "Todas as edições, para baixar",
+	"The big button is always the newest edition.": "O botão grande é sempre a edição mais recente.",
+	"New year, new books": "Ano novo, livros novos",
+	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "Os doze livros de alemão têm uma edição nova: um design novo e 1.870 exercícios novos para fazer com caneta.",
+	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Design novo e exercícios novos: cada capítulo refeito em doze páginas, com cerca de treze exercícios novos para fazer com caneta.",
 };

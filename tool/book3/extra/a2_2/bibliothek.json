@@ -1,0 +1,111 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "An der Ausleihe", "instruction": "A reader borrows a book. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Ich möchte ein Buch ausleihen.",
+        "Haben Sie Ihren Ausweis?",
+        "Ja, hier bitte.",
+        "Danke. Die Frist ist vier Wochen. Dann müssen Sie es zurückgeben.",
+        "Kann ich es dann verlängern?",
+        "Ja, einmal. Das ist kostenlos.",
+        "Gut, danke schön. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Wörter bauen", "instruction": "Build the new word from the verb. Write it with der or die.",
+      "head": ["verb", "new word", "verb", "new word"],
+      "rows": [
+        ["fahren", "der Fahrer", "wohnen", { "a": "die Wohnung" }],
+        ["lehren", { "a": "der Lehrer" }, "üben", { "a": "die Übung" }],
+        ["lesen", { "a": "der Leser" }, "bedeuten", { "a": "die Bedeutung" }],
+        ["verkaufen", { "a": "der Verkäufer" }, "führen", { "a": "die Führung" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["gehe", "in", "die", "heute", "Ich", "Bibliothek", "."], "answer": "Ich gehe heute in die Bibliothek." },
+        { "tiles": ["mit", "du", "Kommst", "dem", "morgen", "Bus", "?"], "answer": "Kommst du morgen mit dem Bus?" },
+        { "tiles": ["gebe", "Buch", "ich", "Morgen", "das", "zurück", "."], "answer": "Morgen gebe ich das Buch zurück." },
+        { "tiles": ["liest", "der", "in", "sonntags", "Lena", "Bibliothek", "."], "answer": "Lena liest sonntags in der Bibliothek." },
+        { "tiles": ["Lesesaal", "habe", "leise", "Ich", "im", "gelesen", "gestern", "."], "answer": "Ich habe gestern leise im Lesesaal gelesen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["Bedeutung", "kostenlos", "Übung", "sichtbar", "Lehrer", "unmöglich"],
+      "text": "Hallo, hier ist Lena aus der Bibliothek. Mein {1} gibt uns jede Woche eine {2}. Die Bibliothek ist {3}: Man bezahlt nichts. Ohne Wörterbuch ist das Lernen oft {4}. Ich möchte die {5} von diesem Wort wissen. Die Uhr im Lesesaal ist gut {6}.",
+      "answers": ["Lehrer", "Übung", "kostenlos", "unmöglich", "Bedeutung", "sichtbar"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["Fahrer", "Lehrer", "Leser", "Wohnung"], "answer": "Wohnung" },
+        { "words": ["kostenlos", "hilflos", "arbeitslos", "unbekannt"], "answer": "unbekannt" },
+        { "words": ["Buch", "Zeitung", "Zeitschrift", "Lampe"], "answer": "Lampe" },
+        { "words": ["ausleihen", "zurückgeben", "verlängern", "leise"], "answer": "leise" },
+        { "words": ["Tisch", "Stuhl", "Regal", "Autor"], "answer": "Autor" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Lesesaal", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Maya! Bist du in der Bibliothek?" },
+        { "who": "Maya", "de": "Ja, ich sitze im Lesesaal. Es ist sehr leise." },
+        { "who": "Lena", "de": "Musst du das Buch heute zurückgeben?" },
+        { "who": "Maya", "de": "Nein, ich habe es verlängert. Das war kostenlos." },
+        { "who": "Lena", "de": "Super! Ich habe meinen Ausweis vergessen." },
+        { "who": "Maya", "de": "Ohne Ausweis geht es nicht. Komm morgen um zehn." }
+      ],
+      "items": [
+        { "de": "Maya sitzt im Lesesaal.", "answer": true },
+        { "de": "Maya muss das Buch heute zurückgeben.", "answer": false },
+        { "de": "Lena hat ihren Ausweis vergessen.", "answer": true },
+        { "de": "Lena kommt heute noch in die Bibliothek.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Frist", "Buch", "Lehrer", "Zeitung", "Lineal", "Ausweis", "Kapitel", "Überschrift", "Leser", "Wörterbuch", "Autor", "Bibliothek"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 2, 0, 1, 2, 0, 2, 1, 0, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Regal", "image": "regal" }, { "de": "Buch", "image": "buch" }, { "de": "Lampe", "image": "lampe" },
+        { "de": "Tisch", "image": "tisch" }, { "de": "Stuhl", "image": "stuhl" }, { "de": "Bibliothek", "image": "cpd_bibliothek" },
+        { "de": "Zeitung", "image": "cpd_zeitung" }, { "de": "Zeitschrift", "image": "zeitschrift" }, { "de": "Ausweis", "image": "ausweis" },
+        { "de": "Lehrer", "image": "lehrer" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Aushang der Bibliothek", "instruction": "Read the notice and fill in the boxes.",
+      "frame": "ad",
+      "text": "Bibliothek Nord. Der Lesesaal ist von Montag bis Freitag geöffnet. Bücher leihen Sie mit Ihrem Ausweis kostenlos aus. Die Frist ist vier Wochen. Sie können ein Buch einmal verlängern. Bitte leise!",
+      "fields": [
+        { "label": "Wie heißt die Bibliothek?", "answer": "Bibliothek Nord" },
+        { "label": "Was braucht man zum Ausleihen?", "answer": "den Ausweis" },
+        { "label": "Was kostet das Ausleihen?", "answer": "nichts (kostenlos)" },
+        { "label": "Wie lange ist die Frist?", "answer": "vier Wochen" },
+        { "label": "Wie oft kann man ein Buch verlängern?", "answer": "einmal" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "The librarian (a woman) is friendly.", "answer": "Die Bibliothekarin ist freundlich." },
+        { "prompt": "It is quiet in the reading room.", "answer": "Im Lesesaal ist es leise." },
+        { "prompt": "I give the book back tomorrow.", "answer": "Ich gebe das Buch morgen zurück." },
+        { "prompt": "On Sundays I go to the library by bike.", "answer": "Sonntags fahre ich mit dem Rad in die Bibliothek." },
+        { "prompt": "The teacher (a man) has forgotten the ID card.", "answer": "Der Lehrer hat den Ausweis vergessen." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: with der, die or das, with a word part like -er, -los or -bar, or with the order of when, how and where. Write the line correctly.",
+      "items": [
+        { "prompt": "Das Wohnung ist geräumig.", "answer": "Die Wohnung ist geräumig." },
+        { "prompt": "Die Bibliothek ist kostenbar.", "answer": "Die Bibliothek ist kostenlos." },
+        { "prompt": "Meine Mutter ist Lehrer.", "answer": "Meine Mutter ist Lehrerin." },
+        { "prompt": "Er sucht eine Stelle und ist arbeitlos.", "answer": "Er sucht eine Stelle und ist arbeitslos." },
+        { "prompt": "Lena lernt in der Bibliothek leise heute.", "answer": "Lena lernt heute leise in der Bibliothek." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you would like to borrow a book.", "answer": "Ich möchte ein Buch ausleihen." },
+        { "cue": "Ask if the library is free of charge.", "answer": "Ist die Bibliothek kostenlos?" },
+        { "cue": "Say that on Sundays you read in the reading room.", "answer": "Sonntags lese ich im Lesesaal." },
+        { "cue": "Say that you look up the word.", "answer": "Ich schlage das Wort nach." },
+        { "cue": "Ask someone to be quiet.", "answer": "Ruhe, bitte!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena writes: „Was machst du morgen? Wohin fährst du, und wie?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Morgen fahre ich" },
+        { "before": "Am Samstag gehe ich" },
+        { "before": "Im Lesesaal lese ich" }
+      ],
+      "model": "Morgen fahre ich mit dem Bus in die Bibliothek. Am Samstag gehe ich mit Maya ins Kino. Im Lesesaal lese ich leise eine Zeitung." }
+  ]
+}

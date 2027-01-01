@@ -1,0 +1,103 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Kleid für die Hochzeit", "instruction": "A customer talks to a shop assistant. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Kann ich Ihnen helfen?", "Ja, bitte. Das Kleid dort gefällt mir.", "Welche Größe haben Sie?", "Größe 38, glaube ich. Wo sind die Umkleidekabinen?", "Gleich dort. Probieren Sie das Kleid doch an!", "Oh, das Kleid steht Ihnen sehr gut!", "Danke, das nehme ich. Kann ich mit Karte zahlen?"] },
+    { "at": "rule1", "kind": "grid", "title": "Die kleinen Wörter", "instruction": "Fill in the empty cells with the small word for the person.",
+      "head": ["wer?", "wen?", "wem?"],
+      "rows": [
+        ["ich", "mich", { "a": "mir" }],
+        ["du", { "a": "dich" }, { "a": "dir" }],
+        ["er", { "a": "ihn" }, { "a": "ihm" }],
+        ["sie (she)", "sie", { "a": "ihr" }],
+        ["wir", "uns", { "a": "uns" }],
+        ["sie (they)", { "a": "sie" }, { "a": "ihnen" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Jacke", "mir", "Die", "nicht", "passt", "."], "answer": "Die Jacke passt mir nicht." },
+        { "tiles": ["der", "Gefällt", "Mantel", "dir", "?"], "answer": "Gefällt dir der Mantel?" },
+        { "tiles": ["sehr", "Das", "ihm", "Hemd", "gut", "steht", "."], "answer": "Das Hemd steht ihm sehr gut." },
+        { "tiles": ["zu", "klein", "Der", "mir", "ist", "Pullover", "."], "answer": "Der Pullover ist mir zu klein." },
+        { "tiles": ["die", "mir", "Sie", "Können", "Hose", "zeigen", "?"], "answer": "Können Sie mir die Hose zeigen?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena im Kaufhaus", "instruction": "Write each word from the box in its gap.",
+      "bank": ["dir", "passt", "mir", "ihm", "schmeckt", "ihnen"],
+      "text": "Ich bin Lena. Heute bin ich mit Max im Kaufhaus. Ich frage: „Max, gefällt {1} der Anzug?“ Er sagt: „Die Hose {2} {3} nicht.“ Die Verkäuferin sagt zu mir: „Der Anzug steht {4} sehr gut.“ Oben essen zwei Kinder ein Eis. Es {5} {6} gut.",
+      "answers": ["dir", "passt", "mir", "ihm", "schmeckt", "ihnen"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["gefallen", "passen", "schmecken", "anprobieren"], "answer": "anprobieren" },
+        { "words": ["die Hose", "die Jacke", "die Mütze", "der Spiegel"], "answer": "der Spiegel" },
+        { "words": ["die Rolltreppe", "die Umkleidekabine", "die Kasse", "der Schuh"], "answer": "der Schuh" },
+        { "words": ["bunt", "elegant", "hässlich", "der Gutschein"], "answer": "der Gutschein" },
+        { "words": ["mir", "dir", "ihm", "mich"], "answer": "mich" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Kaufhaus", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Maya, ich bin im Kaufhaus! Hier gibt es Rabatt." },
+        { "who": "Maya", "de": "Super! Was kaufst du?" },
+        { "who": "Lena", "de": "Eine Jacke. Die Farbe gefällt mir, aber sie ist mir zu groß." },
+        { "who": "Maya", "de": "Frag die Verkäuferin. Sie kann dir helfen." },
+        { "who": "Lena", "de": "Gute Idee! Und für dich gibt es Schuhe. Sie sind reduziert: nur dreißig Euro." },
+        { "who": "Maya", "de": "Wirklich? Die nehme ich!" }
+      ],
+      "items": [
+        { "de": "Lena ist im Kaufhaus.", "answer": true },
+        { "de": "Die Jacke passt Lena gut.", "answer": false },
+        { "de": "Die Schuhe sind reduziert.", "answer": true },
+        { "de": "Die Schuhe kosten hundert Euro.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the column of its article.",
+      "words": ["Hose", "Mantel", "Hemd", "Kasse", "Hut", "Kleid", "Krawatte", "Rock", "T-Shirt", "Spiegel", "Jacke", "Handy"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 1, 0, 2, 1, 0, 2, 0, 1, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Hemd", "image": "hemd" }, { "de": "Hose", "image": "hose" }, { "de": "Rock", "image": "rock" },
+        { "de": "Kleid", "image": "kleid" }, { "de": "Mantel", "image": "mantel" }, { "de": "Anzug", "image": "cpd_anzug" },
+        { "de": "Krawatte", "image": "cpd_krawatte" }, { "de": "Hut", "image": "cpd_hut" }, { "de": "Spiegel", "image": "spiegel" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Heute im Kaufhaus", "instruction": "Read the notice and fill in the card.",
+      "text": "Heute im Kaufhaus: Hosen und Röcke zwanzig Prozent billiger. Die Schuhe sind reduziert: nur dreißig Euro. Mit dem Gutschein zahlen Sie zehn Euro weniger.",
+      "fields": [
+        { "label": "Was ist billiger?", "answer": "Hosen und Röcke" },
+        { "label": "Wie viel Prozent?", "answer": "20 (zwanzig)" },
+        { "label": "Was kosten die Schuhe?", "answer": "30 Euro (dreißig)" },
+        { "label": "Mit dem Gutschein zahlen Sie", "answer": "10 Euro weniger (zehn)" }
+      ],
+      "own": "Dein Einkauf" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "The dress suits you well. (to a friend)", "answer": "Das Kleid steht dir gut." },
+        { "prompt": "The shoes hurt me.", "answer": "Die Schuhe tun mir weh." },
+        { "prompt": "The trousers don’t fit me.", "answer": "Die Hose passt mir nicht." },
+        { "prompt": "Can you help me? (to a friend)", "answer": "Kannst du mir helfen?" },
+        { "prompt": "The hat belongs to him.", "answer": "Der Hut gehört ihm." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a small word for a person, an article or a verb form. Write the line correctly.",
+      "items": [
+        { "prompt": "Der Mantel gefällt mich.", "answer": "Der Mantel gefällt mir." },
+        { "prompt": "Die Schuhe gefällt mir.", "answer": "Die Schuhe gefallen mir." },
+        { "prompt": "Das Hemd steht er gut.", "answer": "Das Hemd steht ihm gut." },
+        { "prompt": "Kannst du mich helfen?", "answer": "Kannst du mir helfen?" },
+        { "prompt": "Die Verkäuferin zeigt die Kinder den Hut.", "answer": "Die Verkäuferin zeigt den Kindern den Hut." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that the coat is too small for you.", "answer": "Der Mantel ist mir zu klein." },
+        { "cue": "Ask a friend whether he likes the shirt.", "answer": "Gefällt dir das Hemd?" },
+        { "cue": "Tell the shop assistant that you are just looking.", "answer": "Ich schaue nur." },
+        { "cue": "Tell a friend that the dress suits her.", "answer": "Das Kleid steht dir sehr gut." },
+        { "cue": "Ask whether you can pay by card.", "answer": "Kann ich mit Karte zahlen?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Was gefällt dir im Kaufhaus? Was passt dir nicht?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Mir gefällt" },
+        { "before": "Der Pullover passt" },
+        { "before": "Ich nehme" }
+      ],
+      "model": "Mir gefällt das Hemd. Der Pullover passt mir nicht. Ich nehme die Schuhe." }
+  ]
+}

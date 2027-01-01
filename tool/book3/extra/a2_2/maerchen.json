@@ -1,0 +1,113 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Der Riese und das Brot", "instruction": "A short fairy tale. Number the lines from 1 to 7.",
+      "lines": [
+        "Es war einmal ein Riese. Er wohnte auf einem Berg.",
+        "Eines Tages hatte er Hunger.",
+        "Er ging in die Stadt und sagte zum Bürgermeister: „Ich will Brot!“",
+        "Der Bürgermeister hatte Angst und gab ihm Brot.",
+        "Der Riese aß das Brot und war nicht mehr böse.",
+        "Am Ende waren alle Freunde.",
+        "Ende gut, alles gut!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Vergangenheit", "instruction": "Write the past form of each verb.",
+      "head": ["verb", "past", "verb", "past"],
+      "rows": [
+        ["sagen", "sagte", "machen", { "a": "machte" }],
+        ["wohnen", { "a": "wohnte" }, "arbeiten", { "a": "arbeitete" }],
+        ["kommen", "kam", "geben", { "a": "gab" }],
+        ["finden", { "a": "fand" }, "sehen", { "a": "sah" }],
+        ["fahren", { "a": "fuhr" }, "laufen", { "a": "lief" }],
+        ["essen", { "a": "aß" }, "nehmen", { "a": "nahm" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["eine", "war", "Es", "Hexe", "einmal", "."], "answer": "Es war einmal eine Hexe." },
+        { "tiles": ["Ritter", "kam", "Tages", "ein", "Eines", "."], "answer": "Eines Tages kam ein Ritter." },
+        { "tiles": ["Krone", "nahm", "Der", "die", "Drache", "."], "answer": "Der Drache nahm die Krone." },
+        { "tiles": ["sie", "in", "Dann", "den", "ging", "Wald", "."], "answer": "Dann ging sie in den Wald." },
+        { "tiles": ["das", "fanden", "sie", "Am", "Schloss", "Ende", "."], "answer": "Am Ende fanden sie das Schloss." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Lena erzählt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["nahm", "war", "wohnten", "sagte", "kam", "hatte"],
+      "text": "Hallo, ich bin Lena. Ich erzähle ein Märchen. Es {1} einmal ein König. Er {2} drei Töchter. Eines Tages {3} eine Hexe in das Schloss. Sie {4}: „Ich will dein Gold!“ Sie {5} das Gold mit. Am Ende {6} alle wieder im Schloss.",
+      "answers": ["war", "hatte", "kam", "sagte", "nahm", "wohnten"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["König", "Ritter", "Hexe", "Krone"], "answer": "Krone" },
+        { "words": ["Schloss", "Turm", "Mauer", "Baum"], "answer": "Baum" },
+        { "words": ["kam", "ging", "lief", "machte"], "answer": "machte" },
+        { "words": ["tapfer", "schlau", "mächtig", "Gold"], "answer": "Gold" },
+        { "words": ["zaubern", "besiegen", "retten", "Geschichte"], "answer": "Geschichte" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Reinhardswald", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Max", "de": "Hallo Maya! Wo bist du gerade?" },
+        { "who": "Maya", "de": "Im Wald bei einem Schloss. Man sagt: „Hier wohnte Dornröschen.“" },
+        { "who": "Max", "de": "Wirklich? Wie ging die Geschichte?" },
+        { "who": "Maya", "de": "Eine Hexe zauberte, und die Prinzessin war hundert Jahre im Turm." },
+        { "who": "Max", "de": "Und wer befreite sie?" },
+        { "who": "Maya", "de": "Ein Prinz kam in den Wald und fand das Schloss." }
+      ],
+      "items": [
+        { "de": "Maya ist in einer Stadt.", "answer": false },
+        { "de": "Die Prinzessin war hundert Jahre im Turm.", "answer": true },
+        { "de": "Eine Hexe zauberte.", "answer": true },
+        { "de": "Ein Ritter befreite die Prinzessin.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in the column with its article.",
+      "words": ["Mauer", "Wald", "Dach", "König", "Krone", "Schloss", "Drache", "Stadt", "Schwert", "Kind", "Geschichte", "Baum"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 0, 1, 2, 0, 1, 2, 2, 1, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Wald", "image": "bk_wald" }, { "de": "Turm", "image": "turm" }, { "de": "Schloss", "image": "cpd_schloss" },
+        { "de": "Mauer", "image": "bk_mauer" }, { "de": "Krone", "image": "krone" }, { "de": "Ritter", "image": "cpd_ritter" },
+        { "de": "Drache", "image": "cpd_drache" }, { "de": "Schwert", "image": "schwert" }, { "de": "Stadt", "image": "stadt" },
+        { "de": "Baum", "image": "cpd_baum" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Das alte Buch", "instruction": "Read the note and fill in the boxes.",
+      "text": "Lena kaufte in Hameln ein altes Buch. Der Mann im Laden gab ihr das Buch für zehn Euro. Am Abend las sie die erste Geschichte. Sie war sehr lustig.",
+      "fields": [
+        { "label": "Wer kaufte das Buch?", "answer": "Lena" },
+        { "label": "Wo?", "answer": "in Hameln" },
+        { "label": "Wie viel Euro?", "answer": "zehn Euro" },
+        { "label": "Wann las sie?", "answer": "am Abend" },
+        { "label": "Wie war die Geschichte?", "answer": "sehr lustig" }
+      ],
+      "own": "Mein Buch" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "Once upon a time there was a king.", "answer": "Es war einmal ein König." },
+        { "prompt": "The knight came into the forest.", "answer": "Der Ritter kam in den Wald." },
+        { "prompt": "She took the key and went to the tower.", "answer": "Sie nahm den Schlüssel und ging zum Turm." },
+        { "prompt": "The mayor did not pay.", "answer": "Der Bürgermeister bezahlte nicht." },
+        { "prompt": "The children wanted to go home.", "answer": "Die Kinder wollten nach Hause." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a past form. Write the line correctly.",
+      "items": [
+        { "prompt": "Der König gehte in den Wald.", "answer": "Der König ging in den Wald." },
+        { "prompt": "Sie nehmte den Schlüssel.", "answer": "Sie nahm den Schlüssel." },
+        { "prompt": "Wir lief zwei Tage.", "answer": "Wir liefen zwei Tage." },
+        { "prompt": "Es waren einmal ein König.", "answer": "Es war einmal ein König." },
+        { "prompt": "Wir hatte Hunger.", "answer": "Wir hatten Hunger." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Begin a fairy tale about a king.", "answer": "Es war einmal ein König." },
+        { "cue": "Say that the wizard lived in a tower.", "answer": "Der Zauberer wohnte in einem Turm." },
+        { "cue": "Ask how the story went on.", "answer": "Wie ging es weiter?" },
+        { "cue": "Say that you do not believe it.", "answer": "Das glaube ich nicht!" },
+        { "cue": "End the story with the old saying.", "answer": "Ende gut, alles gut!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Was war gestern bei dir? Erzähl es wie ein Märchen!“ Answer her in three sentences.",
+      "items": [
+        { "before": "Gestern ging ich" },
+        { "before": "Dort sah ich" },
+        { "before": "Am Ende" }
+      ],
+      "model": "Gestern ging ich in den Park. Dort sah ich einen Hund. Am Ende nahm ich ihn mit nach Hause." }
+  ]
+}

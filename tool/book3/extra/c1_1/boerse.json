@@ -1,0 +1,113 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Kantine im Vergleich", "instruction": "Frau Ahrens beschreibt dem Vorstand eine Grafik. Ordne die Zeilen von 1 bis 6.",
+      "lines": [
+        "Die Grafik gibt Auskunft über die Kosten der Kantine in den vergangenen drei Jahren.",
+        "Auffällig ist, dass sie bis zum Frühjahr kaum gestiegen sind.",
+        "Danach sind sie von 40.000 auf 70.000 Euro gestiegen.",
+        "Das entspricht einem Anstieg um 75 Prozent.",
+        "Im Vergleich dazu ist der Umsatz nur um zehn Prozent gewachsen.",
+        "Zusammenfassend lässt sich sagen, dass die Kosten deutlich schneller wachsen als der Umsatz."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Was leistet das Wort?", "instruction": "Schreib das passende Wort. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Das leistet es", "Wort", "Das leistet es", "Wort"],
+      "rows": [
+        ["eine Bedingung", "sofern", "in dem Maß, wie", "soweit"],
+        ["ein Gegensatz", { "a": "wohingegen" }, "ein stärkerer Grund", { "a": "zumal" }],
+        ["erst recht nicht", { "a": "geschweige denn" }, "in dieser Hinsicht", { "a": "insofern" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz ein Nomen, mal aus dem Nomen ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Die Mieten sind um zehn Prozent gestiegen, und das ist für viele Studierende ein Problem. → Der Anstieg der Mieten …", "answer": "Der Anstieg der Mieten um zehn Prozent ist für viele Studierende ein Problem." },
+        { "prompt": "Der Rückgang des Umsatzes um zehn Prozent überraschte den Vorstand. → Dass der Umsatz …", "answer": "Dass der Umsatz um zehn Prozent zurückgegangen ist, überraschte den Vorstand." },
+        { "prompt": "Als die Zinsen von zwei auf vier Prozent stiegen, reagierte die Börse nervös. → Beim Anstieg der Zinsen …", "answer": "Beim Anstieg der Zinsen von zwei auf vier Prozent reagierte die Börse nervös." },
+        { "prompt": "Nach dem Rückgang der Nachfrage um die Hälfte änderte die Firma ihre Preise. → Nachdem die Nachfrage …", "answer": "Nachdem die Nachfrage um die Hälfte zurückgegangen war, änderte die Firma ihre Preise." },
+        { "prompt": "Weil die Kurse schwanken, zögern viele Anleger. → Wegen der Schwankung …", "answer": "Wegen der Schwankung der Kurse zögern viele Anleger." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Die Kantine auf dem Prüfstand", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["belaufen", "auf", "wohingegen", "von", "um", "zumal", "insofern", "sofern"],
+      "text": "Frau Ahrens hat die Zahlen der Kantine geprüft. Die Kosten {1} sich inzwischen {2} 70.000 Euro im Jahr, {3} der Umsatz bei nur 45.000 Euro liegt. Sie sind seit dem ersten Jahr {4} 40.000 auf 70.000 Euro gestiegen, das entspricht einem Anstieg {5} 75 Prozent. Der Vorstand muss handeln, {6} der Preis für ein Mittagessen seit drei Jahren gleich geblieben ist. Höhere Preise sind {7} sinnvoll, als sie die Lücke verkleinern. Der Betriebsrat stimmt nur zu, {8} die Preise moderat steigen.",
+      "answers": ["belaufen", "auf", "wohingegen", "von", "um", "zumal", "insofern", "sofern"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib die Aussage mit der Wendung aus diesem Kapitel. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Die Miete lag im Januar bei 400 Euro und im Dezember bei 440 Euro. → Die Miete ist von …", "answer": "Die Miete ist von 400 auf 440 Euro gestiegen." },
+        { "prompt": "Im Jahr 2020 hatte die Firma 200 Kunden, zwei Jahre später waren es 400. → Die Zahl der Kunden hat sich …", "answer": "Die Zahl der Kunden hat sich verdoppelt." },
+        { "prompt": "Ich helfe euch beim Umzug, wenn ich Zeit habe. (formeller) → Ich helfe euch beim Umzug, sofern …", "answer": "Ich helfe euch beim Umzug, sofern ich Zeit habe." },
+        { "prompt": "Die Studierenden bleiben gern in der Bibliothek. Der wichtigste Grund: Sie ist bis Mitternacht geöffnet. → Die Studierenden bleiben gern in der Bibliothek, zumal …", "answer": "Die Studierenden bleiben gern in der Bibliothek, zumal sie bis Mitternacht geöffnet ist." },
+        { "prompt": "Im Norden sind die Preise gestiegen. Im Süden sind sie gesunken. → Im Norden sind die Preise gestiegen, wohingegen …", "answer": "Im Norden sind die Preise gestiegen, wohingegen sie im Süden gesunken sind." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Haushaltsbuch", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Mein Haushaltsbuch zeigt es schwarz auf weiß: Meine Ausgaben sind von 900 auf 1.200 Euro im Monat gestiegen." },
+        { "who": "Lena", "de": "Um ein Drittel! Woran liegt das?" },
+        { "who": "Maya", "de": "Vor allem an der Miete, zumal auch die Nebenkosten gestiegen sind." },
+        { "who": "Lena", "de": "Und dein Gehalt?" },
+        { "who": "Maya", "de": "Stagniert seit einem Jahr. Sofern ich keine Gehaltserhöhung bekomme, muss ich umziehen." },
+        { "who": "Lena", "de": "Dann nimm die Grafik mit zu deinem Chef. Die Zahlen sprechen für sich." }
+      ],
+      "items": [
+        { "de": "Maya gibt jetzt ein Drittel mehr aus als früher.", "answer": true },
+        { "de": "Die Miete ist der einzige Grund für die höheren Ausgaben.", "answer": false },
+        { "de": "Mayas Gehalt ist im letzten Jahr nicht gestiegen.", "answer": true },
+        { "de": "Maya hat schon eine Gehaltserhöhung bekommen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Die Zahlen sprechen für sich.", "Der Gewinn übertrifft alle Erwartungen.", "Der Preis pendelt sich ein.", "Die Nachfrage flaut ab.", "Die Aktie legt kräftig zu."],
+      "right": ["Es wollen weniger Menschen kaufen.", "Sie ist deutlich mehr wert als vorher.", "Er schwankt kaum noch.", "Jeder sieht es auch ohne Erklärung.", "Er ist besser als gedacht."],
+      "answers": [3, 4, 2, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Anstieg", "cue": "So nennt man es, wenn ein Wert nach oben geht." },
+        { "de": "Rückgang", "cue": "Das Gegenteil von Zuwachs: Ein Wert wird kleiner." },
+        { "de": "Aktie", "cue": "Wer sie kauft, besitzt ein kleines Stück einer Firma." },
+        { "de": "Kurve", "cue": "Die Linie in einer Grafik, die hoch und runter geht." },
+        { "de": "Leitzins", "cue": "Den legt die Zentralbank fest, und er bestimmt, wie teuer es ist, sich Geld zu leihen." },
+        { "de": "Rezession", "cue": "Die Wirtschaft wird über längere Zeit kleiner, und Firmen entlassen Leute." },
+        { "de": "Gehalt", "cue": "Das bekommt man am Monatsende von der Firma." },
+        { "de": "Inflation", "cue": "Alles wird teurer, und das Geld ist weniger wert." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Saldo stieg von 2561,50 auf 3779,95 DM. (Nachricht an die Mutter, locker) → Mein Kontostand …", "answer": "Mein Kontostand ist von 2561,50 auf 3779,95 DM gestiegen." },
+        { "prompt": "Sofern Sie Einwände haben, melden Sie sich bitte bis Freitag. (Nachricht an eine Kollegin, du) → Wenn du …", "answer": "Wenn du Einwände hast, melde dich bitte bis Freitag." },
+        { "prompt": "Dein Kontostand ist im Dezember um 1218,45 DM gestiegen. (Schreiben der Bank an einen Kunden, Sie) → Ihr Saldo …", "answer": "Ihr Saldo ist im Dezember um 1218,45 DM gestiegen." },
+        { "prompt": "Umsatz der Bank verdoppelt (Schlagzeile, als ganzer Satz) → Der Umsatz der Bank hat …", "answer": "Der Umsatz der Bank hat sich verdoppelt." },
+        { "prompt": "Wir bitten Sie, Ihren neuen Kontoauszug bis Freitag abzuholen. (Zettel an einen Freund, du) → Hol …", "answer": "Hol deinen neuen Kontoauszug bitte bis Freitag ab." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Preis stieg von zwei auf drei Euro, also", "options": ["um", "auf"], "after": "einen Euro.", "answer": "um" },
+        { "before": "Von 40 auf 50 Prozent ist das ein Anstieg um zehn", "options": ["Prozentpunkte", "Prozent"], "after": ".", "answer": "Prozentpunkte" },
+        { "before": "Ich helfe dir beim Umzug nur,", "options": ["sofern", "zumal"], "after": "ich Zeit habe.", "answer": "sofern" },
+        { "before": "Die Aktie ist mir zu riskant,", "options": ["zumal", "wohingegen"], "after": "ich das Geld bald brauche.", "answer": "zumal" },
+        { "before": "Die Mieten steigen,", "options": ["wohingegen", "sofern"], "after": "die Gehälter stagnieren.", "answer": "wohingegen" },
+        { "before": "Die Studie ist wichtig,", "options": ["insofern", "sofern"], "after": "als sie die Frage zuerst stellt.", "answer": "insofern" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder in der Wortstellung. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Mieten sind von 400 um 440 Euro gestiegen.", "answer": "Die Mieten sind von 400 auf 440 Euro gestiegen." },
+        { "prompt": "Er arbeitet wenig, wohingegen sie arbeitet viel.", "answer": "Er arbeitet wenig, wohingegen sie viel arbeitet." },
+        { "prompt": "Die Kosten belaufen sich um rund drei Millionen Euro.", "answer": "Die Kosten belaufen sich auf rund drei Millionen Euro." },
+        { "prompt": "Der Anteil der Frauen ist von 40 auf 60 Prozent gestiegen, das entspricht einen Anstieg um 20 Prozentpunkte.", "answer": "Der Anteil der Frauen ist von 40 auf 60 Prozent gestiegen, das entspricht einem Anstieg um 20 Prozentpunkte." },
+        { "prompt": "Die Zahl der Nutzer hat sich gleich geblieben.", "answer": "Die Zahl der Nutzer ist gleich geblieben." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Deine Miete war 500 Euro und ist jetzt 550. Sag in einem Satz, wie sie sich verändert hat, mit von und auf.", "answer": "Meine Miete ist von 500 auf 550 Euro gestiegen." },
+        { "cue": "Sag, um wie viel Prozent die Miete gestiegen ist. Fang an: Das entspricht einem Anstieg …", "answer": "Das entspricht einem Anstieg um zehn Prozent." },
+        { "cue": "Du sagst zu, aber nur unter einer Bedingung: Die Bahn muss pünktlich sein. Benutze „sofern“.", "answer": "Ich komme zur Besprechung, sofern die Bahn pünktlich fährt." },
+        { "cue": "Du nennst einen zweiten Grund, der noch wichtiger ist, warum du nicht mehr mit dem Auto fährst. Fang an: Ich fahre nicht mehr Auto, zumal …", "answer": "Ich fahre nicht mehr Auto, zumal das Parken so teuer geworden ist." },
+        { "cue": "Im Sommer kommen viele Kunden, im Winter nur wenige. Stell beides gegenüber, mit „wohingegen“.", "answer": "Im Sommer kommen viele Kunden, wohingegen im Winter nur wenige kommen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sagt eine Grafik mehr als ein langer Text? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Zusammenfassend lässt sich sagen, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Grafik Zahlen schneller verständlich macht als ein langer Text. Als Beleg führe ich an, dass ein Anstieg von 40 auf 60 Prozent in einer Kurve sofort zu sehen ist, wohingegen man ihn in einer Tabelle schwer findet. Dagegen spricht allerdings, dass man eine Grafik so zeichnen kann, dass sie mehr zeigt als die Zahlen, zumal viele Leser das nicht prüfen. Zusammenfassend lässt sich sagen, dass Grafiken nützlich sind, sofern man die Quelle nennt." }
+  ]
+}

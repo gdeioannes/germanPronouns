@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die Schubkarre auf dem Weg", "instruction": "Frau Yilmaz spricht ihren Nachbarn an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Sander. Ich hätte da eine Frage zu Ihrer Schubkarre.",
+        "Guten Morgen, Frau Yilmaz. Was ist denn mit ihr?",
+        "Sie steht seit drei Tagen mitten auf dem Weg. Um ein Haar wäre ich gestern darüber gestolpert.",
+        "Das tut mir leid. Hätte ich sie doch nur in die Laube gestellt!",
+        "Schon gut. Wäre es möglich, sie heute noch wegzuräumen?",
+        "Das wäre doch gelacht, wenn ich das nicht schaffte! Ich fahre sie gleich weg.",
+        "Vielen Dank, Herr Sander. Dann ist das kein Grund zur Aufregung mehr."
+      ] },
+    { "at": "rule2", "kind": "grid", "title": "Perfekt und Konjunktiv II", "instruction": "Schreib die Form im Konjunktiv II. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Perfekt", "Konjunktiv II", "Perfekt", "Konjunktiv II"],
+      "rows": [
+        ["bin gestürzt", "wäre gestürzt", "haben verpasst", "hätten verpasst"],
+        ["ist hineingefallen", { "a": "wäre hineingefallen" }, "hast gewusst", { "a": "hättest gewusst" }],
+        ["seid gekommen", { "a": "wärt gekommen" }, "hat verloren", { "a": "hätte verloren" }],
+        ["hat wissen müssen", { "a": "hätte wissen müssen" }, "sind gefahren", { "a": "wären gefahren" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Forme den Satz so um, wie der Anfang es verlangt. Achte auf die Stellung von hätte und wäre.",
+      "items": [
+        { "prompt": "Ohne die Hecke hätte der Streit nie begonnen. → Wäre da nicht die Hecke, …", "answer": "Wäre da nicht die Hecke, hätte der Streit nie begonnen." },
+        { "prompt": "Das Thema ist so kompliziert, dass man es nicht in zehn Minuten besprechen kann. → Das Thema ist zu kompliziert, als dass …", "answer": "Das Thema ist zu kompliziert, als dass man es in zehn Minuten besprechen könnte." },
+        { "prompt": "Er hätte es wissen müssen, das ist klar. → Klar ist, dass er es …", "answer": "Klar ist, dass er es hätte wissen müssen." },
+        { "prompt": "Wenn Max ihn nicht gehalten hätte, wäre Herr Kolb in das Loch gefallen. → Hätte Max ihn nicht …", "answer": "Hätte Max ihn nicht gehalten, wäre Herr Kolb in das Loch gefallen." },
+        { "prompt": "Ich bedauere, dass ich die Schere nicht mitgenommen habe. → Hätte ich doch die Schere …", "answer": "Hätte ich doch die Schere mitgenommen!" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Streit um sechs Zentimeter", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["beigeben", "hätte", "Haar", "obwohl", "stutzen", "wäre", "wucherte", "Nachsicht"],
+      "text": "Im Frühjahr {1} der Efeu über Herrn Kolbs Hecke, und keiner der Nachbarn wollte ihn {2}. Frau Huber maß jeden Sonntag nach, Herr Kolb nörgelte an jedem Schild, und um ein {3} {4} der Streit vor dem Schlichter gelandet. Etwas {5} {6} beiden gutgetan, doch keiner wollte als Erster klein {7}. So zankte man weiter, {8} längst alle müde waren. Erst ein Kaffee über dem Zaun machte die Stimmung wieder versöhnlich.",
+      "answers": ["wucherte", "stutzen", "Haar", "wäre", "Nachsicht", "hätte", "beigeben", "obwohl"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Sag es mit der Wendung, die der Anfang nennt: mit einem Konjunktiv II oder mit dem ganzen Sprichwort.",
+      "items": [
+        { "prompt": "Ich bin beinahe gestürzt. → Um ein Haar …", "answer": "Um ein Haar wäre ich gestürzt." },
+        { "prompt": "Ich möchte Sie etwas fragen. → Ich hätte da eine …", "answer": "Ich hätte da eine Frage." },
+        { "prompt": "Er wusste es nicht, obwohl das seine Pflicht war. → Er hätte es …", "answer": "Er hätte es wissen müssen." },
+        { "prompt": "Herr Kolb kritisiert andere für etwas, das er selbst tut. → Wer im Glashaus …", "answer": "Wer im Glashaus sitzt, sollte nicht mit Steinen werfen." },
+        { "prompt": "Er ist stolz auf seine hohe Hecke, doch bald wird er stürzen. → Hochmut …", "answer": "Hochmut kommt vor dem Fall." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Loch am Zaun", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Stell dir vor: Herr Kolb wäre heute um ein Haar in Frau Hubers Loch gefallen." },
+        { "who": "Lena", "de": "Um Himmels willen! Ist er denn hineingefallen?" },
+        { "who": "Max", "de": "Nein, ich habe ihn noch festgehalten. Dafür ist die Leiter umgefallen." },
+        { "who": "Lena", "de": "Hätte Frau Huber das Loch doch nur abgedeckt!" },
+        { "who": "Max", "de": "Sie sagt, sie hätte das nicht wissen können. Sie wollte ja nur Tomaten pflanzen." },
+        { "who": "Lena", "de": "Ich hätte da eine Idee: Ich bringe morgen Kuchen vorbei. Das wäre doch gelacht, wenn man die beiden damit nicht versöhnen könnte." }
+      ],
+      "items": [
+        { "de": "Herr Kolb liegt jetzt im Loch.", "answer": false },
+        { "de": "Lena wünscht sich, das Loch wäre abgedeckt gewesen.", "answer": true },
+        { "de": "Frau Huber gibt zu, dass sie die Gefahr hätte erkennen müssen.", "answer": false },
+        { "de": "Lena hält es für machbar, die beiden mit Kuchen zu versöhnen.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["klein beigeben", "Das wäre doch gelacht!", "um ein Haar", "Eine Schwalbe macht noch keinen Sommer.", "Viele Köche verderben den Brei."],
+      "right": ["Das schaffen wir bestimmt.", "Wenn zu viele mitreden, wird das Ergebnis schlecht.", "nachgeben", "Ein einzelnes gutes Zeichen beweist noch nichts.", "fast, aber zum Glück nicht ganz"],
+      "answers": [2, 0, 4, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Schubkarre", "cue": "Mit diesem Gerät auf einem Rad fährt man Erde durch den Garten." },
+        { "de": "Gießkanne", "cue": "Damit bringt man Wasser zu den Tomaten." },
+        { "de": "Sprichwort", "cue": "Ein alter, kurzer Satz, den fast alle kennen und der eine Regel fürs Leben ausdrückt." },
+        { "de": "Missgunst", "cue": "Man gönnt einem anderen sein Glück nicht." },
+        { "de": "Eintracht", "cue": "Alle verstehen sich gut, und niemand streitet." },
+        { "de": "Laube", "cue": "Ein kleines Häuschen im Garten, in dem man an warmen Tagen Kaffee trinkt." },
+        { "de": "Fehde", "cue": "Ein Streit zwischen Familien oder Nachbarn, der jahrelang dauert." },
+        { "de": "Spießer", "cue": "Ein Mensch, der pedantisch auf Ordnung besteht und alles Ungewohnte ablehnt." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Hätten Sie die Güte, Ihre Schubkarre vom Weg zu nehmen? (Zettel an einen Nachbarn, du, locker) → Nimm bitte …", "answer": "Nimm bitte deine Schubkarre vom Weg." },
+        { "prompt": "Bring die Gießkanne bitte zurück! (Aushang des Vorstands an alle Mitglieder, förmlich) → Wir bitten Sie, …", "answer": "Wir bitten Sie, die Gießkanne zurückzubringen." },
+        { "prompt": "Um ein Haar wäre die Laube abgebrannt. (Nachricht an Lena, locker) → Stell dir vor, die Laube …", "answer": "Stell dir vor, die Laube wäre um ein Haar abgebrannt." },
+        { "prompt": "Hecke zu hoch: Vorstand greift ein (Überschrift, als ganzer Satz) → Die Hecke ist zu hoch, deshalb …", "answer": "Die Hecke ist zu hoch, deshalb greift der Vorstand ein." },
+        { "prompt": "Der Vorstand bittet darum, die Hecke bis zum 1. Mai auf 1,25 Meter zurückzuschneiden. (Zettel von Frau Huber an Herrn Kolb, Sie, höflich) → Schneiden Sie die Hecke bitte …", "answer": "Schneiden Sie die Hecke bitte bis zum 1. Mai auf 1,25 Meter zurück." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise die Form ein, die zum Satz passt.",
+      "items": [
+        { "before": "Um ein Haar", "options": ["wäre", "hätte"], "after": "Max von der Leiter gestürzt.", "answer": "wäre" },
+        { "before": "Klar ist, dass sie es", "options": ["hätte wissen müssen", "wissen müssen hätte"], "after": ".", "answer": "hätte wissen müssen" },
+        { "before": "", "options": ["Hätte", "Wäre"], "after": "ich doch nur früher nach Hause gegangen!", "answer": "Wäre" },
+        { "before": "Die Hecke ist zu hoch,", "options": ["als dass", "dass"], "after": "man darüber sehen könnte.", "answer": "als dass" },
+        { "before": "Ohne deinen Rat", "options": ["wären", "hätten"], "after": "wir die Laube nie gebaut.", "answer": "hätten" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: im Hilfsverb, in der Stellung, in der Endung oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Um ein Haar hätte die Leiter umgefallen.", "answer": "Um ein Haar wäre die Leiter umgefallen." },
+        { "prompt": "Man sagte mir, dass ich den Zaun nicht bauen dürfen hätte.", "answer": "Man sagte mir, dass ich den Zaun nicht hätte bauen dürfen." },
+        { "prompt": "Eine Schwalbe macht noch kein Sommer.", "answer": "Eine Schwalbe macht noch keinen Sommer." },
+        { "prompt": "Sehr geehrter Herr Kolb, hätte ich doch früher auf dich gehört!", "answer": "Sehr geehrter Herr Kolb, hätte ich doch früher auf Sie gehört!" },
+        { "prompt": "Das hätte doch gelacht, wenn wir die Hecke nicht stutzen könnten.", "answer": "Das wäre doch gelacht, wenn wir die Hecke nicht stutzen könnten." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Eine Nachbarin fragt, wie knapp es gestern war. Sag, dass Herr Kolb beinahe in das Loch gefallen wäre. Fang an: Um ein Haar …", "answer": "Um ein Haar wäre er in das Loch gefallen." },
+        { "cue": "Du willst den Vorstand höflich um einen Termin bitten. Fang an: Ich hätte da …", "answer": "Ich hätte da eine Bitte: Wäre es möglich, diese Woche einen Termin zu bekommen?" },
+        { "cue": "Du bedauerst, dass du die Hecke nicht früher zurückgeschnitten hast. Fang an: Hätte ich doch …", "answer": "Hätte ich doch die Hecke früher zurückgeschnitten!" },
+        { "cue": "Herr Kolb behauptet, er habe die Regel nicht gekannt. Antworte mit einem Nebensatz. Fang an: Klar ist, dass er …", "answer": "Klar ist, dass er die Regel hätte kennen müssen." },
+        { "cue": "Zwei Nachbarn streiten schon wieder wegen der Hecke. Erinnere sie mit einem ganzen Sprichwort daran, dass man nicht kritisieren soll, was man selbst tut.", "answer": "Wer im Glashaus sitzt, sollte nicht mit Steinen werfen." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte eine Kleingartenkolonie die Höhe der Hecken genau vorschreiben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Man könnte einwenden, dass" },
+        { "before": "Deshalb halte ich" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass eine Kolonie feste Höhen für Hecken braucht. Dafür spricht, dass jeder Streit sonst zur Frage des Geschmacks würde: Wäre keine Höhe festgelegt, könnte jeder Nachbar die Hecke des anderen zu hoch nennen. Man könnte einwenden, dass genaue Zahlen kleinliche Menschen geradezu einladen, jeden Zentimeter nachzumessen. Deshalb halte ich eine Vorschrift nur dann für sinnvoll, wenn die Nachbarn bei wenigen Zentimetern Nachsicht üben." }
+  ]
+}

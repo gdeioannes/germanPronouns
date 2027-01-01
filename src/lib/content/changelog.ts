@@ -83,6 +83,24 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 export const changelog: ChangelogEntry[] = [
   {
     date: "2027-01-01",
+    title: "New year, new books: all twelve redesigned and rewritten",
+    highlight: true,
+    items: [
+      "All twelve German books, A1.1 to C2.2, start the year as a new edition. Every chapter now has twelve pages in the same order: a photo of the place, the same photo with its words pinned on, a story, two grammar pages, a real document, three pages of practice, a words page, a writing page and a page to close the chapter.",
+      "1,870 new exercises for pen and paper, about thirteen in every chapter: build sentences from word tiles, find the mistake, fill a table, read a chat, label the photo, solve a crossword, write about yourself. The first line of many exercises is already solved in blue handwriting, so you see how it works before you start.",
+      "A new look: white paper, navy ink and one yellow highlighter. der, die and das keep their blue, red and green, and no other colour competes with them. The new design is also made to be easier and cheaper to print: white pages with little colour use less ink.",
+      "Where a practice page has room left, a box called “Meine Fehler” collects the sentences you got wrong. Write them again correctly and read them aloud the next day.",
+      "Every chapter ends with a score you add up yourself: two Mini-Checks, a picture check of the chapter's words and “Weißt du noch?” with questions from earlier chapters. One line tells you whether to go on or what to repeat.",
+      "The A1 and A2 books come in six languages as before: English, Turkish, Arabic, Ukrainian, French and Spanish. From B1 on the books explain in German. All of them are still free PDFs with no sign-up.",
+      "The codes on the pages open the same audio and exercises as before. “Read online” on the site still shows the previous layout for now: the PDF is the new book.",
+      "In the middle of a printed older book? Keep going: every earlier edition of every book stays free to download, on each book's page under “Older editions”. To know which one you have, look at the bottom of any page: the edition is printed there (“Ed. 7”, for example). The new books carry it on the cover and on every page too.",
+      "How it was made: written and laid out with AI (Claude Fable 5.2). Every book was then read twice by a second AI reviewer (Claude Sonnet) and every page was checked for layout, in every language. No human proofreader has read these editions: if you find a mistake, please tell us.",
+    ],
+    link: { href: "/books", label: "All twelve books" },
+    banner: { title: "New year, new books", text: "All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper." },
+  },
+  {
+    date: "2027-01-01",
     course: "all",
     title: "Every book chapter has its own conversation",
     items: [

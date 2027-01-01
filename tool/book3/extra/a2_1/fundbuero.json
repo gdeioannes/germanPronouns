@@ -1,0 +1,99 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Fundbüro", "instruction": "A woman has lost her bag. Number the lines of the talk from 1 to 7.",
+      "lines": ["Guten Tag. Ich habe meine Tasche verloren.", "Wo haben Sie sie verloren?", "Im Bus. Ich habe sie liegen gelassen.", "Und wie sieht sie aus?", "Sie ist rot und weiß gepunktet.", "Kommen Sie mit. Gehört diese Tasche Ihnen?", "Ja, das ist meine! Vielen Dank für Ihre Hilfe!"] },
+    { "at": "rule1", "kind": "grid", "title": "Wer? Wen? Wem?", "instruction": "Write the missing article with its noun. The question in the top row tells you which one.",
+      "head": ["", "wer?", "wen?", "wem?"],
+      "rows": [
+        ["Mann", "der Mann", "den Mann", { "a": "dem Mann" }],
+        ["Frau", { "a": "die Frau" }, "die Frau", { "a": "der Frau" }],
+        ["Kind", "das Kind", { "a": "das Kind" }, { "a": "dem Kind" }],
+        ["Leute", "die Leute", "die Leute", { "a": "den Leuten" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["dem", "Schirm", "gehört", "Der", "Mann", "."], "answer": "Der Schirm gehört dem Mann." },
+        { "tiles": ["die", "gehört", "Wem", "Jacke", "?"], "answer": "Wem gehört die Jacke?" },
+        { "tiles": ["dem", "du", "Hilfst", "Kind", "?"], "answer": "Hilfst du dem Kind?" },
+        { "tiles": ["Leuten", "die", "Wir", "Hilfe", "danken", "für", "den", "."], "answer": "Wir danken den Leuten für die Hilfe." },
+        { "tiles": ["der", "Frau", "Wer", "antwortet", "?"], "answer": "Wer antwortet der Frau?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Herr Kraus erzählt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["helfe", "der", "dankt", "gehört", "dem", "den"],
+      "text": "Ich bin Herr Kraus und arbeite im Fundbüro. Jeden Tag {1} ich den Leuten. Heute zeige ich {2} Frau den Schirm. Sie {3} mir sehr. Der Rucksack {4} {5} Kind aus dem Bus. Ich gebe {6} Kindern die Mütze.",
+      "answers": ["helfe", "der", "dankt", "gehört", "dem", "den"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["helfen", "danken", "gehören", "verlieren"], "answer": "verlieren" },
+        { "words": ["dem Mann", "der Frau", "den Kindern", "die Leute"], "answer": "die Leute" },
+        { "words": ["die Jacke", "die Mütze", "die Brille", "der Schlüssel"], "answer": "der Schlüssel" },
+        { "words": ["der Schalter", "das Formular", "die Unterschrift", "der Hund"], "answer": "der Hund" },
+        { "words": ["gestreift", "kariert", "gepunktet", "dunkel"], "answer": "dunkel" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Wo ist der Schirm?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Max! Hast du deinen Schirm wiedergefunden?" },
+        { "who": "Max", "de": "Nein. Im Fundbüro gibt es hundert Schirme, aber meiner ist nicht da." },
+        { "who": "Lena", "de": "Und wem gehört der blaue Schirm dort?" },
+        { "who": "Max", "de": "Der gehört einer Frau. Sie wartet schon am Schalter." },
+        { "who": "Lena", "de": "Schade. Kann Herr Kraus dir helfen?" },
+        { "who": "Max", "de": "Er hilft mir. Ich fülle das Formular aus und unterschreibe hier." }
+      ],
+      "items": [
+        { "de": "Max hat seinen Schirm wiedergefunden.", "answer": false },
+        { "de": "Der blaue Schirm gehört einer Frau.", "answer": true },
+        { "de": "Im Fundbüro gibt es nur einen Schirm.", "answer": false },
+        { "de": "Herr Kraus hilft Max.", "answer": true }
+      ] },
+    { "at": "b", "kind": "label", "title": "Schirme, Schirme, Schirme", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Schirm", "image": "cpd_regenschirm" }, { "de": "Schlüssel", "image": "schluessel" }, { "de": "Brille", "image": "brille" },
+        { "de": "Rucksack", "image": "rucksack" }, { "de": "Jacke", "image": "jacke" }, { "de": "Koffer", "image": "koffer" },
+        { "de": "Hund", "image": "hund" }, { "de": "Gitarre", "image": "gitarre" }, { "de": "Tasche", "image": "tasche" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Am Schalter", "instruction": "Read the message and fill in the card.",
+      "text": "Guten Tag, ich heiße Berger. Ich habe gestern meine Brille im Bus liegen gelassen. Sie ist rot. Sie gehört meiner Oma.",
+      "fields": [
+        { "label": "Name", "answer": "Berger" },
+        { "label": "Was?", "answer": "die Brille" },
+        { "label": "Wo?", "answer": "im Bus" },
+        { "label": "Farbe", "answer": "rot" },
+        { "label": "Wem gehört sie?", "answer": "meiner Oma" }
+      ],
+      "own": "Deine Karte" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "We help the man.", "answer": "Wir helfen dem Mann." },
+        { "prompt": "Does this belong to you? (polite)", "answer": "Gehört das Ihnen?" },
+        { "prompt": "I have lost my key.", "answer": "Ich habe meinen Schlüssel verloren." },
+        { "prompt": "The child thanks the woman.", "answer": "Das Kind dankt der Frau." },
+        { "prompt": "What does the umbrella look like?", "answer": "Wie sieht der Schirm aus?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with an article or a noun ending. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich helfe den Mann.", "answer": "Ich helfe dem Mann." },
+        { "prompt": "Die Tasche gehört die Frau.", "answer": "Die Tasche gehört der Frau." },
+        { "prompt": "Wir helfen den Kinder.", "answer": "Wir helfen den Kindern." },
+        { "prompt": "Ich sehe dem Hund.", "answer": "Ich sehe den Hund." },
+        { "prompt": "Das Kind dankt der Mann.", "answer": "Das Kind dankt dem Mann." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you have lost your key.", "answer": "Ich habe meinen Schlüssel verloren." },
+        { "cue": "Ask politely whether this belongs to the person.", "answer": "Gehört das Ihnen?" },
+        { "cue": "Ask to whom the bag belongs.", "answer": "Wem gehört die Tasche?" },
+        { "cue": "Say that the rucksack belongs to the child.", "answer": "Der Rucksack gehört dem Kind." },
+        { "cue": "Thank someone politely for their help.", "answer": "Vielen Dank für Ihre Hilfe!" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Was hast du einmal verloren? Wem hilfst du oft?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich habe einmal" },
+        { "before": "Ich habe ihn / sie / es" },
+        { "before": "Ich helfe oft" }
+      ],
+      "model": "Ich habe einmal meinen Schlüssel verloren. Ich habe ihn im Bus liegen gelassen. Ich helfe oft meiner Oma." }
+  ]
+}

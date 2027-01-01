@@ -1,0 +1,110 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Eine Verabredung", "instruction": "Anna calls Jonas and they plan an evening. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Jonas! Hast du am Samstag Lust auf einen Film?",
+        "Ja, gern! Ich freue mich schon. Wo treffen wir uns?",
+        "Vor dem Kino am Platz. Um acht?",
+        "Gut. Ich warte vor dem Kino auf dich.",
+        "Danke! Ich beeile mich.",
+        "Bis Samstag! Ich freue mich auf dich.",
+        "Ich auch! Tschüss, Jonas."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "mich, dich, sich …", "instruction": "Write the whole sentence with the right little word.",
+      "head": ["who", "sich beeilen", "who", "sich beeilen"],
+      "rows": [
+        ["ich", "ich beeile mich", "du", { "a": "du beeilst dich" }],
+        ["er", { "a": "er beeilt sich" }, "wir", { "a": "wir beeilen uns" }],
+        ["ihr", { "a": "ihr beeilt euch" }, "sie (they)", { "a": "sie beeilen sich" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["treffen", "Heute", "am", "uns", "wir", "Platz", "."], "answer": "Heute treffen wir uns am Platz." },
+        { "tiles": ["du", "Freust", "Film", "auf", "den", "dich", "?"], "answer": "Freust du dich auf den Film?" },
+        { "tiles": ["sich", "Max", "für", "interessiert", "Fußball", "."], "answer": "Max interessiert sich für Fußball." },
+        { "tiles": ["denkst", "Woran", "du", "?", "gerade"], "answer": "Woran denkst du gerade?" },
+        { "tiles": ["die", "sich", "entschuldigt", "Sophie", "für", "Verspätung", "."], "answer": "Sophie entschuldigt sich für die Verspätung." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Max schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["auf", "dich", "euch", "mich", "sich", "uns"],
+      "text": "Hallo Lena und Jonas! Heute treffen wir {1} um acht vor dem Kino. Ich freue {2} schon sehr auf den Abend. Lena, verspätest du {3} wieder? Sophie wartet nicht gern, sie ärgert {4} schnell. Ihr zwei, beeilt {5}! Ich warte {6} euch.",
+      "answers": ["uns", "mich", "dich", "sich", "euch", "auf"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["sich freuen", "sich beeilen", "sich verspäten", "warten"], "answer": "warten" },
+        { "words": ["die Kirche", "das Kino", "das Museum", "die Nachricht"], "answer": "die Nachricht" },
+        { "words": ["aufgeregt", "gespannt", "ungeduldig", "der Blumenstrauß"], "answer": "der Blumenstrauß" },
+        { "words": ["mich", "dich", "sich", "du"], "answer": "du" },
+        { "words": ["worauf", "woran", "wofür", "wann"], "answer": "wann" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vor dem Kino", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Sophie",
+      "lines": [
+        { "who": "Anna", "de": "Sophie, worauf wartest du?" },
+        { "who": "Sophie", "de": "Auf Jonas. Er verspätet sich." },
+        { "who": "Anna", "de": "Ärgerst du dich?" },
+        { "who": "Sophie", "de": "Nein, ich habe Zeit. Ich freue mich auf den Film." },
+        { "who": "Anna", "de": "Wofür interessiert er sich?" },
+        { "who": "Sophie", "de": "Für Musik. Wir treffen uns vor dem Kino." }
+      ],
+      "items": [
+        { "de": "Sophie wartet auf Jonas.", "answer": true },
+        { "de": "Sophie ärgert sich sehr.", "answer": false },
+        { "de": "Sophie freut sich auf den Film.", "answer": true },
+        { "de": "Sie treffen sich vor dem Museum.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "der, die oder das?", "instruction": "Write each word in the right column.",
+      "words": ["Kirche", "Turm", "Haus", "Platz", "Kino", "Film", "Fluss", "Brücke", "Karte", "Handy", "Nachricht", "Museum"],
+      "columns": ["der", "die", "das"],
+      "answers": [1, 0, 2, 0, 2, 0, 0, 1, 1, 2, 1, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Himmel", "image": "himmel" }, { "de": "Kirche", "image": "kirche" }, { "de": "Turm", "image": "turm" },
+        { "de": "Kino", "image": "kino" }, { "de": "Film", "image": "film" }, { "de": "Fluss", "image": "fluss" },
+        { "de": "Museum", "image": "cpd_museum" }, { "de": "Handy", "image": "handy" }, { "de": "Restaurant", "image": "restaurant" },
+        { "de": "Haus", "image": "haus" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Einladung", "instruction": "Read the message and fill in the card.",
+      "text": "Hallo Tom, hast du am Freitag Lust auf einen Film? Wir treffen uns um halb acht vor dem Kino am Platz. Der Film fängt um acht an. Lena kauft die Karten. Ich freue mich auf dich! Anna",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Anna" },
+        { "label": "An wen?", "answer": "Tom" },
+        { "label": "Wann treffen sie sich?", "answer": "um halb acht" },
+        { "label": "Wo treffen sie sich?", "answer": "vor dem Kino" },
+        { "label": "Wer kauft die Karten?", "answer": "Lena" }
+      ],
+      "own": "Deine Verabredung" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I am looking forward to the film.", "answer": "Ich freue mich auf den Film." },
+        { "prompt": "Are you interested in art? (du)", "answer": "Interessierst du dich für Kunst?" },
+        { "prompt": "What are we talking about?", "answer": "Worüber sprechen wir?" },
+        { "prompt": "Sophie is waiting for Max.", "answer": "Sophie wartet auf Max." },
+        { "prompt": "We are hurrying.", "answer": "Wir beeilen uns." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake: a wrong word for myself, yourself and so on, a wrong little word, or a wrong article. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich freue dich auf Samstag.", "answer": "Ich freue mich auf Samstag." },
+        { "prompt": "Wir treffen sich um acht.", "answer": "Wir treffen uns um acht." },
+        { "prompt": "Lena wartet für Max.", "answer": "Lena wartet auf Max." },
+        { "prompt": "Sie freut sich auf der Urlaub.", "answer": "Sie freut sich auf den Urlaub." },
+        { "prompt": "Beeilt dich, Kinder!", "answer": "Beeilt euch, Kinder!" }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that you are looking forward to the evening.", "answer": "Ich freue mich auf den Abend." },
+        { "cue": "Ask a friend where you will meet.", "answer": "Wo treffen wir uns?" },
+        { "cue": "Say that you are sorry, you are late.", "answer": "Entschuldigung, ich bin zu spät!" },
+        { "cue": "Ask what someone is waiting for.", "answer": "Worauf wartest du?" },
+        { "cue": "Say that you are interested in music.", "answer": "Ich interessiere mich für Musik." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Worauf freust du dich am Wochenende? Und wofür interessierst du dich?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am Wochenende freue ich mich auf" },
+        { "before": "Ich interessiere mich für" },
+        { "before": "Ich warte auf" }
+      ],
+      "model": "Am Wochenende freue ich mich auf einen Film im Kino. Ich interessiere mich für Musik. Ich warte auf einen Freund aus Dresden." }
+  ]
+}

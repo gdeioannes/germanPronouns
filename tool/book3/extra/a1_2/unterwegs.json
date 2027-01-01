@@ -1,0 +1,102 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wie komme ich zum Museum?", "instruction": "A visitor asks a woman for the way. Number the lines from 1 to 7.",
+      "lines": ["Guten Tag! Wie komme ich zum Museum?", "Gehen Sie geradeaus bis zur Ampel.", "Und dann?", "Dann links. Das Museum ist gleich gegenüber.", "Danke! Und wo ist die Haltestelle?", "An der Ecke. Die Straßenbahn fährt zum Bahnhof.", "Danke, tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "Die kleinen Wörter", "instruction": "Write the missing forms. Each little word takes the article of the noun on the left.",
+      "head": ["the", "without", "through", "around"],
+      "rows": [
+        ["der Dom", "ohne den Dom", { "a": "durch den Dom" }, { "a": "um den Dom" }],
+        ["die Stadt", { "a": "ohne die Stadt" }, "durch die Stadt", { "a": "um die Stadt" }],
+        ["das Museum", { "a": "ohne das Museum" }, { "a": "durch das Museum" }, "um das Museum"],
+        ["der Bahnhof", { "a": "ohne den Bahnhof" }, { "a": "durch den Bahnhof" }, { "a": "um den Bahnhof" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["den", "Wir", "Park", "durch", "gehen", "."], "answer": "Wir gehen durch den Park." },
+        { "tiles": ["wir", "Fahren", "Dom", "zum", "?"], "answer": "Fahren wir zum Dom?" },
+        { "tiles": ["Ampel", "geradeaus", "Gehen", "bis", "zur", "Sie", "."], "answer": "Gehen Sie geradeaus bis zur Ampel." },
+        { "tiles": ["an", "Das", "der", "ist", "Café", "Ecke", "."], "answer": "Das Café ist an der Ecke." },
+        { "tiles": ["zum", "komme", "Wie", "Bahnhof", "ich", "?"], "answer": "Wie komme ich zum Bahnhof?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Jonas ist unterwegs", "instruction": "Write each word from the box in its gap.",
+      "bank": ["für", "durch", "zum", "ohne", "um", "nach"],
+      "text": "Hallo, ich bin Jonas. Im Laden kaufe ich ein Geschenk {1} meine Mutter. Der Park ist schön: Ich gehe {2} den Park {3} Dom. Im Café trinke ich einen Kaffee {4} Milch. Am Abend sitzen wir {5} den Tisch und essen Kuchen. Am Sonntag fahre ich {6} Hause.",
+      "answers": ["für", "durch", "zum", "ohne", "um", "nach"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["nach", "in", "zu", "für"], "answer": "für" },
+        { "words": ["der Bus", "die Straßenbahn", "das Taxi", "der Dom"], "answer": "der Dom" },
+        { "words": ["links", "rechts", "geradeaus", "gesperrt"], "answer": "gesperrt" },
+        { "words": ["der Park", "die Kirche", "das Museum", "das Fahrrad"], "answer": "das Fahrrad" },
+        { "words": ["sicher", "gefährlich", "verboten", "der Schlüssel"], "answer": "der Schlüssel" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Durch den Park?", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Lena", "de": "Hallo Maya! Wo bist du?" },
+        { "who": "Maya", "de": "Am Bahnhof. Jetzt gehe ich in die Stadt." },
+        { "who": "Lena", "de": "Gehst du durch den Park?" },
+        { "who": "Maya", "de": "Nein, der Weg ist gesperrt. Ich gehe um den Park." },
+        { "who": "Lena", "de": "Gut. Ich warte im Café. Es ist an der Ecke." },
+        { "who": "Maya", "de": "Super! Bis gleich!" }
+      ],
+      "items": [
+        { "de": "Maya ist am Bahnhof.", "answer": true },
+        { "de": "Der Weg durch den Park ist gesperrt.", "answer": true },
+        { "de": "Lena wartet im Kino.", "answer": false },
+        { "de": "Maya geht durch den Park.", "answer": false }
+      ] },
+    { "at": "b", "kind": "sort", "title": "Der, die oder das?", "instruction": "Write each word in the column of its article.",
+      "words": ["Park", "Kino", "Brücke", "Bus", "Auto", "Kirche", "Weg", "Taxi", "Straße", "Bahnhof", "Museum", "Haltestelle"],
+      "columns": ["der", "die", "das"],
+      "answers": [0, 2, 1, 0, 2, 1, 0, 2, 1, 0, 2, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Ampel", "image": "cpd_ampel" }, { "de": "Taxi", "image": "cpd_taxi" }, { "de": "Kirche", "image": "kirche" },
+        { "de": "Helm", "image": "cpd_helm" }, { "de": "Stadtplan", "image": "stadtplan" }, { "de": "Haltestelle", "image": "haltestelle" },
+        { "de": "Museum", "image": "cpd_museum" }, { "de": "Kino", "image": "kino" }, { "de": "Bahnhof", "image": "bahnhof" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Der Weg zum Kino", "instruction": "Read the message and fill in the card.",
+      "text": "Hallo Tom! Vom Bahnhof gehst du geradeaus bis zur Ampel. Dort biegst du rechts ab. Das Kino ist an der Ecke. Die Post ist gegenüber. Bis gleich! Lea",
+      "fields": [
+        { "label": "Wer schreibt?", "answer": "Lea" },
+        { "label": "Geradeaus bis", "answer": "zur Ampel" },
+        { "label": "An der Ampel", "answer": "rechts" },
+        { "label": "Das Kino ist", "answer": "an der Ecke" },
+        { "label": "Gegenüber ist", "answer": "die Post" }
+      ],
+      "own": "Dein Weg zum Bahnhof" },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "We walk through the park.", "answer": "Wir gehen durch den Park." },
+        { "prompt": "How do I get to the station?", "answer": "Wie komme ich zum Bahnhof?" },
+        { "prompt": "Is the present for me?", "answer": "Ist das Geschenk für mich?" },
+        { "prompt": "I am going home.", "answer": "Ich gehe nach Hause." },
+        { "prompt": "Coffee without sugar, please.", "answer": "Kaffee ohne Zucker, bitte." }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with a little word, an article or a pronoun. Write the line correctly.",
+      "items": [
+        { "prompt": "Das Geschenk ist für der Lehrer.", "answer": "Das Geschenk ist für den Lehrer." },
+        { "prompt": "Ich gehe nicht ohne du.", "answer": "Ich gehe nicht ohne dich." },
+        { "prompt": "Am Samstag fahre ich zu Berlin.", "answer": "Am Samstag fahre ich nach Berlin." },
+        { "prompt": "Morgen fahre ich nach Tom.", "answer": "Morgen fahre ich zu Tom." },
+        { "prompt": "Am Sonntag gehen wir in die Park.", "answer": "Am Sonntag gehen wir in den Park." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask how to get to the station.", "answer": "Wie komme ich zum Bahnhof?" },
+        { "cue": "Say that you are going to the cinema.", "answer": "Ich gehe ins Kino." },
+        { "cue": "Say that the present is for your mother.", "answer": "Das Geschenk ist für meine Mutter." },
+        { "cue": "Say that you are travelling to Berlin.", "answer": "Ich fahre nach Berlin." },
+        { "cue": "Ask for a coffee without milk.", "answer": "Kaffee ohne Milch, bitte." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya asks: „Wohin fährst du am Wochenende? Und für wen kaufst du ein Geschenk?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Am Wochenende fahre ich" },
+        { "before": "Dann gehe ich" },
+        { "before": "Ich kaufe ein Geschenk für" }
+      ],
+      "model": "Am Wochenende fahre ich nach Hamburg. Dann gehe ich ins Kino. Ich kaufe ein Geschenk für meine Mutter." }
+  ]
+}

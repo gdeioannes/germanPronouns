@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [1, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Brief wegen des Schimmels", "instruction": "Jonas Brandt schreibt der Hausverwaltung. Ordne die Zeilen des Briefes von 1 bis 7.",
+      "lines": [
+        "Sehr geehrte Damen und Herren,",
+        "hiermit beschwere ich mich über den Schimmel im Bad meiner Wohnung in der Lindenstraße 8.",
+        "Am 5. Januar habe ich Ihnen den Mangel zum ersten Mal gemeldet.",
+        "Zwar kam am 2. Februar ein Techniker, aber der Schimmel ist geblieben.",
+        "Trotz mehrfacher Zusagen ist bis heute, den 20. März, nichts geschehen.",
+        "Ich fordere Sie auf, den Mangel bis spätestens 10. April beheben zu lassen. Andernfalls behalte ich mir vor, die Miete zu mindern.",
+        "Mit freundlichen Grüßen, Jonas Brandt"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Trotz und der Genitiv", "instruction": "Schreib die Wendung mit trotz. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Nomen", "trotz …", "Nomen", "trotz …"],
+      "rows": [
+        ["mehrfache Zusagen", "trotz mehrfacher Zusagen", "der Lärm", "trotz des Lärms"],
+        ["der Schaden", { "a": "trotz des Schadens" }, "die Mitteilung", { "a": "trotz der Mitteilung" }],
+        ["ein Mangel", { "a": "trotz eines Mangels" }, "viele Mängel", { "a": "trotz vieler Mängel" }],
+        ["der Techniker", { "a": "trotz des Technikers" }, "die Frist", { "a": "trotz der Frist" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["hat", "den Schaden", "Trotz", "nicht behoben", "er", "Zusagen", "mehrfacher", "."], "answer": "Trotz mehrfacher Zusagen hat er den Schaden nicht behoben." },
+        { "tiles": ["er", "blieb", "aber", ",", "der Schaden", "pünktlich", "Zwar kam", "."], "answer": "Zwar kam er pünktlich, aber der Schaden blieb." },
+        { "tiles": ["zu beheben", "Sie", "Freitag", "den Mangel", "ich", "Bis spätestens", "bitte", ",", "."], "answer": "Bis spätestens Freitag bitte ich Sie, den Mangel zu beheben." },
+        { "tiles": ["kam keine Antwort", "ich", "angerufen", "Obwohl", "habe", ",", "mehrfach", "."], "answer": "Obwohl ich mehrfach angerufen habe, kam keine Antwort." },
+        { "tiles": ["Techniker", "dass", "sein", "war", "Es", ",", "der", "krank", "mag", "."], "answer": "Es mag sein, dass der Techniker krank war." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Beschwerde über die Heizung", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["obwohl", "zwar", "mindern", "beschwere", "spätestens", "trotz", "andernfalls", "aber"],
+      "text": "Sehr geehrte Damen und Herren, hiermit {1} ich mich über die Heizung in meiner Wohnung. Sie ist seit dem 3. November defekt, {2} mehrfacher Zusagen Ihrer Hausverwaltung. Der Techniker kam am 20. November {3} pünktlich, {4} die Heizung ist bis heute nicht repariert. Es ist seit Wochen kalt, {5} ich die Heizkörper auf die höchste Stufe gestellt habe. Ich bitte Sie, den Schaden bis {6} Freitag, den 15. Dezember, zu beheben; {7} behalte ich mir vor, die Miete zu {8}. Mit freundlichen Grüßen, Jonas Brandt",
+      "answers": ["beschwere", "trotz", "zwar", "aber", "obwohl", "spätestens", "andernfalls", "mindern"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu, so wie man es in einem Brief an die Hausverwaltung schreibt. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Obwohl der Vermieter Zusagen gemacht hat, ist der Mangel noch da. → Trotz der …", "answer": "Trotz der Zusagen des Vermieters ist der Mangel noch da." },
+        { "prompt": "Der Techniker war freundlich, aber er hat nichts repariert. → Zwar …", "answer": "Zwar war der Techniker freundlich, aber er hat nichts repariert." },
+        { "prompt": "Beheben Sie den Mangel bis zum 15. Mai! → Ich fordere Sie auf, …", "answer": "Ich fordere Sie auf, den Mangel bis zum 15. Mai zu beheben." },
+        { "prompt": "Wenn Sie nicht antworten, mindere ich die Miete. → Andernfalls würde …", "answer": "Andernfalls würde ich die Miete mindern." },
+        { "prompt": "Weil der Aufzug defekt ist, ist die Miete zu mindern. → Wegen …", "answer": "Wegen des defekten Aufzugs ist die Miete zu mindern." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Ein ruhiger Brief", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Jonas",
+      "lines": [
+        { "who": "Tanja", "de": "Hast du der Hausverwaltung wegen der Heizung geschrieben?" },
+        { "who": "Jonas", "de": "Ja, gestern, per Brief. Mit Datum, Uhrzeit und allem." },
+        { "who": "Tanja", "de": "Hast du ihnen auch gesagt, wie unverschämt das ist?" },
+        { "who": "Jonas", "de": "Nein. Ich habe nur geschrieben, seit wann sie kaputt ist und dass der Techniker am 20. November kam und nichts gemacht hat." },
+        { "who": "Tanja", "de": "Und wenn sie nicht antworten?" },
+        { "who": "Jonas", "de": "Bis zum 15. Dezember haben sie Zeit. Danach mindere ich die Miete. Das habe ich angedroht." }
+      ],
+      "items": [
+        { "de": "Jonas hat in seinem Brief Adjektive wie „unverschämt“ benutzt.", "answer": false },
+        { "de": "Die Hausverwaltung weiß, was passiert, wenn sie nicht antwortet.", "answer": true },
+        { "de": "Die Heizung funktioniert seit dem Besuch des Technikers wieder.", "answer": false },
+        { "de": "Jonas hat den Brief noch nicht geschickt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["eine Frist", "einen Mangel", "die Miete", "einer Pflicht", "eine Kündigung"],
+      "right": ["beheben", "androhen", "einhalten", "mindern", "nachkommen"],
+      "answers": [2, 0, 3, 4, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vermieter", "cue": "Ihm gehört die Wohnung, und du zahlst ihm dafür jeden Monat Geld." },
+        { "de": "Mangel", "cue": "Ein Fehler in der Wohnung, zum Beispiel eine Heizung, die nicht warm wird." },
+        { "de": "Frist", "cue": "Bis zu diesem Tag muss etwas erledigt sein." },
+        { "de": "Zusage", "cue": "Ein Versprechen, dass etwas bald passiert." },
+        { "de": "Schimmel", "cue": "Schwarze oder grüne Stellen an einer feuchten Wand." },
+        { "de": "Aufzug", "cue": "Damit fährt man ohne Treppe in den fünften Stock." },
+        { "de": "Anwalt", "cue": "Er kennt das Recht und hilft dir vor Gericht." },
+        { "de": "Beschwerde", "cue": "Ein Brief, in dem du schreibst, was nicht in Ordnung ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Schick mir bitte den Mietvertrag, den du mir versprochen hast. → Schicken Sie mir bitte …", "answer": "Schicken Sie mir bitte den Mietvertrag, den Sie mir versprochen haben." },
+        { "prompt": "Hast du Fragen zur Abrechnung, ruf die Hausverwaltung an. → Haben Sie …", "answer": "Haben Sie Fragen zur Abrechnung, rufen Sie die Hausverwaltung an." },
+        { "prompt": "Ich bitte Sie, die Kündigungsfrist einzuhalten. → Halte bitte …", "answer": "Halte bitte die Kündigungsfrist ein." },
+        { "prompt": "Wenn Sie Fragen zu den Nebenkosten haben, geben Sie mir bitte Bescheid. → Wenn du …", "answer": "Wenn du Fragen zu den Nebenkosten hast, gib mir bitte Bescheid." },
+        { "prompt": "Ich gebe dir den Schlüssel am Samstag zurück. → Ich gebe Ihnen …", "answer": "Ich gebe Ihnen den Schlüssel am Samstag zurück." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Aufzug ist kaputt,", "options": ["obwohl", "trotz"], "after": "mehrfacher Zusagen.", "answer": "trotz" },
+        { "before": "Der Schaden ist nicht behoben,", "options": ["obwohl", "trotz"], "after": "der Techniker freundlich war.", "answer": "obwohl" },
+        { "before": "Die Frist haben Sie leider nicht", "options": ["eingehalten", "nachgekommen"], "after": ".", "answer": "eingehalten" },
+        { "before": "Die Hausverwaltung antwortete", "options": ["zwar", "obwohl"], "after": "schnell, aber die Antwort hilft mir nicht.", "answer": "zwar" },
+        { "before": "Der Vermieter hat eine schnelle Reparatur", "options": ["zugesichert", "zugemutet"], "after": ".", "answer": "zugesichert" },
+        { "before": "Die Miete ist wegen des Schadens", "options": ["zu mindern", "mindern"], "after": ".", "answer": "zu mindern" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Trotz mehrfache Zusagen ist nichts geschehen.", "answer": "Trotz mehrfacher Zusagen ist nichts geschehen." },
+        { "prompt": "Ich fordere Ihnen auf, den Mangel zu beheben.", "answer": "Ich fordere Sie auf, den Mangel zu beheben." },
+        { "prompt": "Obwohl ich mehrfach angerufen habe, ich habe keine Antwort erhalten.", "answer": "Obwohl ich mehrfach angerufen habe, habe ich keine Antwort erhalten." },
+        { "prompt": "Wegen des defekten Aufzug ist die Miete zu mindern.", "answer": "Wegen des defekten Aufzugs ist die Miete zu mindern." },
+        { "prompt": "Es mag sein, dass der Techniker krank war, aber das ändert nichts von Ihrer Pflicht.", "answer": "Es mag sein, dass der Techniker krank war, aber das ändert nichts an Ihrer Pflicht." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Du rufst bei der Hausverwaltung an, weil der Aufzug kaputt ist. Nenne die Tatsache mit einem Datum.", "answer": "Der Aufzug ist seit dem 3. Februar defekt." },
+        { "cue": "Gib zuerst zu, dass der Techniker pünktlich war, und fordere dann die Reparatur ein.", "answer": "Zwar war der Techniker pünktlich, aber der Schaden ist noch da." },
+        { "cue": "Setze der Hausverwaltung eine Frist für die Reparatur.", "answer": "Ich bitte Sie, den Mangel bis spätestens 15. Juni zu beheben." },
+        { "cue": "Sag, was passiert, wenn die Frist vorbei ist.", "answer": "Andernfalls behalte ich mir vor, die Miete zu mindern." },
+        { "cue": "Erkläre einer Nachbarin, warum ein ruhiger Brief mit Daten mehr erreicht als ein Brief voller Adjektive.", "answer": "Ein ruhiger Brief mit Daten wirkt besser, weil der Vermieter ihn nicht einfach ignorieren kann." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll man eine Beschwerde lieber freundlich oder streng schreiben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Beschwerde ruhig und bestimmt sein sollte. Einerseits darf man nicht unhöflich sein, andererseits muss man klar sagen, was man verlangt. Ein Beispiel: Frau Huber nennt in ihrem Brief nur Daten und setzt eine Frist, und schon steht ein Techniker im Hof. Deshalb schreibe ich lieber einen höflichen Brief mit Tatsachen als einen mit vielen Adjektiven." }
+  ]
+}

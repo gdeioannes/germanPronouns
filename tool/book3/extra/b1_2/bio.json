@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Tomatenstand", "instruction": "Eine Kundin kauft Tomaten auf dem Wochenmarkt. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen! Was kostet das Kilo Tomaten?",
+        "Guten Morgen! Vier Euro. Sie sind zwar nicht billig, aber ganz frisch.",
+        "Sind die Tomaten aus der Region?",
+        "Ja, vom Hof meines Bruders. Möchten Sie eine probieren?",
+        "Mmh, die schmeckt wirklich süß. Dann nehme ich ein Pfund.",
+        "Brauchen Sie eine Tüte dafür?",
+        "Nein danke, ich habe meinen Jutebeutel dabei. Schönen Tag noch!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die sechs Paare", "instruction": "Schreib die zweite Hälfte des Paars in die Lücke.",
+      "head": ["Anfang", "Zweite Hälfte", "Satz"],
+      "rows": [
+        ["zwar", "aber", "Das Gemüse ist zwar teuer, aber frisch."],
+        ["nicht nur", { "a": "sondern auch" }, "Der Stand hat nicht nur Obst, … Eier."],
+        ["sowohl", { "a": "als auch" }, "Der Landwirt verkauft sowohl Honig … Eier."],
+        ["weder", { "a": "noch" }, "Ich esse weder Fleisch … Fisch."],
+        ["entweder", { "a": "oder" }, "Du zahlst entweder bar … mit Karte."],
+        ["je", { "a": "desto" }, "Je frischer das Gemüse, … besser der Geschmack."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["zwar", "Das Gemüse ist", "teuer", ",", "aber es schmeckt", "besser", "."], "answer": "Das Gemüse ist zwar teuer, aber es schmeckt besser." },
+        { "tiles": ["nur Obst", "Stand", "hat", ",", "Der", "nicht", "auch Eier", "sondern", "."], "answer": "Der Stand hat nicht nur Obst, sondern auch Eier." },
+        { "tiles": ["Leute", "redet", "Paula", ",", "kommen", "Je länger", "desto mehr", "."], "answer": "Je länger Paula redet, desto mehr Leute kommen." },
+        { "tiles": ["Markt", "gibt", "weder Fleisch", "Auf", "noch Fisch", "es", "dem", "."], "answer": "Auf dem Markt gibt es weder Fleisch noch Fisch." },
+        { "tiles": ["Bio", "Ein", "teurer", "Nachteil", ",", "ist", "dass", "ist", "."], "answer": "Ein Nachteil ist, dass Bio teurer ist." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Samstag auf dem Markt", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["desto", "Je", "noch", "zwar", "entweder", "weder", "aber", "oder"],
+      "text": "Samstag, halb neun. Ich habe {1} Lust auf den Supermarkt {2} Zeit für einen langen Weg. Deshalb gehe ich {3} zu Paulas Stand {4} zu dem von Herrn Baumgart. Paulas Gemüse ist {5} nicht billig, {6} es kommt frisch vom Hof. Bei Herrn Baumgart hört man dafür gute Geschichten: {7} länger man wartet, {8} mehr Streit gibt es zwischen den beiden.",
+      "answers": ["weder", "noch", "entweder", "oder", "zwar", "aber", "Je", "desto"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib aus den Sätzen einen neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Das Gemüse ist teuer. Es schmeckt aber sehr gut. → Das Gemüse ist zwar teuer, aber es …", "answer": "Das Gemüse ist zwar teuer, aber es schmeckt sehr gut." },
+        { "prompt": "Die Eier sind aus der Region. Sie sind auch bio. → Die Eier sind nicht nur …", "answer": "Die Eier sind nicht nur aus der Region, sondern auch bio." },
+        { "prompt": "Paula hat keinen Käse. Sie hat auch keine Wurst. → Paula hat weder …", "answer": "Paula hat weder Käse noch Wurst." },
+        { "prompt": "Die Erde ist besser. Die Karotte ist süßer. → Je besser die Erde ist, desto …", "answer": "Je besser die Erde ist, desto süßer ist die Karotte." },
+        { "prompt": "Maya nimmt nur eins: Erdbeeren oder Kirschen. → Maya nimmt entweder …", "answer": "Maya nimmt entweder Erdbeeren oder Kirschen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Markt", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Lena", "de": "Und, wie war es auf dem Markt?" },
+        { "who": "Maya", "de": "Ich wollte nur eine Karotte. Jetzt habe ich zwei Kilo und zwölf Meinungen." },
+        { "who": "Lena", "de": "Zwölf?" },
+        { "who": "Maya", "de": "Je länger ich am Stand stand, desto mehr Leute haben etwas gesagt. Am Ende hatte ich weder Zeit noch Lust für den Supermarkt." },
+        { "who": "Lena", "de": "Und die beiden Verkäufer?" },
+        { "who": "Maya", "de": "Sie streiten zwar jeden Samstag, aber eigentlich sind sie gute Freunde. Ich glaube, sie brauchen sich." }
+      ],
+      "items": [
+        { "de": "Maya hat mehr Gemüse gekauft, als sie wollte.", "answer": true },
+        { "de": "Maya ist nach dem Markt noch in den Supermarkt gegangen.", "answer": false },
+        { "de": "Die beiden Verkäufer mögen sich nicht wirklich.", "answer": false },
+        { "de": "Am Stand standen nur zwei oder drei Leute.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["Salat und Karotten im Garten", "Vorteile und Nachteile", "auf Fleisch", "sich gesund", "Strom auf dem eigenen Hof"],
+      "right": ["verzichten", "erzeugen", "anbauen", "ernähren", "abwägen"],
+      "answers": [2, 4, 0, 3, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Vorteil", "cue": "Das ist es, was für eine Sache spricht." },
+        { "de": "Nachteil", "cue": "Das ist es, was gegen eine Sache spricht." },
+        { "de": "Preis", "cue": "Das Geld, das du für das Kilo Karotten zahlst." },
+        { "de": "Landwirt", "cue": "Er baut Kartoffeln an und verkauft sie auf dem Markt." },
+        { "de": "Saison", "cue": "Die Zeit im Jahr, in der es Erdbeeren oder Spargel gibt." },
+        { "de": "Frische", "cue": "Wenn Gemüse gerade erst vom Feld kommt, hat es sie." },
+        { "de": "Siegel", "cue": "Ein kleines Zeichen auf der Packung, das zeigt: Hier ist alles bio." },
+        { "de": "Herkunft", "cue": "Die Antwort auf die Frage: Woher kommt das?" }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir bitte ein halbes Pfund Honig geben?", "answer": "Können Sie mir bitte ein halbes Pfund Honig geben?" },
+        { "prompt": "Schmeckt Ihnen der Balsamico?", "answer": "Schmeckt dir der Balsamico?" },
+        { "prompt": "Haben Sie auch etwas ohne Zucker?", "answer": "Hast du auch etwas ohne Zucker?" },
+        { "prompt": "Sind deine Eier aus der Region?", "answer": "Sind Ihre Eier aus der Region?" },
+        { "prompt": "Ich nehme den Essig, wenn Sie mir einen guten Preis machen.", "answer": "Ich nehme den Essig, wenn du mir einen guten Preis machst." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Sie ist nicht nur klug,", "options": ["aber", "sondern"], "after": "auch freundlich.", "answer": "sondern" },
+        { "before": "Paula verkauft sowohl Honig", "options": ["als", "noch"], "after": "auch Eier.", "answer": "als" },
+        { "before": "Ich habe weder Zeit", "options": ["noch", "oder"], "after": "Lust.", "answer": "noch" },
+        { "before": "Wir nehmen", "options": ["entweder", "weder"], "after": "Tomaten oder Gurken, nicht beides.", "answer": "entweder" },
+        { "before": "Je frischer das Gemüse ist,", "options": ["desto", "so"], "after": "besser schmeckt es.", "answer": "desto" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Er verkauft nicht nur Honig, aber auch Eier.", "answer": "Er verkauft nicht nur Honig, sondern auch Eier." },
+        { "prompt": "Ich kaufe weder Eier oder Honig.", "answer": "Ich kaufe weder Eier noch Honig." },
+        { "prompt": "Je mehr Leute kommen, desto mehr sie diskutieren.", "answer": "Je mehr Leute kommen, desto mehr diskutieren sie." },
+        { "prompt": "Die Erdbeeren sind zwar teuer, aber sind sie lecker.", "answer": "Die Erdbeeren sind zwar teuer, aber sie sind lecker." },
+        { "prompt": "Ein Nachteil ist, dass der Markt nur samstags offen sein.", "answer": "Ein Nachteil ist, dass der Markt nur samstags offen ist." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erkläre, warum Paulas Karotte mehr kostet, aber trotzdem gut ist.", "answer": "Sie ist zwar teurer, aber sie kommt von einem kleinen Hof." },
+        { "cue": "Sag, was ein guter Markt hat: frisches Gemüse und nette Verkäufer.", "answer": "Ein guter Markt hat nicht nur frisches Gemüse, sondern auch nette Verkäufer." },
+        { "cue": "Sag, dass du keine Wurst und keinen Käse kaufst.", "answer": "Ich kaufe weder Wurst noch Käse." },
+        { "cue": "Erkläre, was mit der Karotte passiert, wenn die Erde besser wird.", "answer": "Je besser die Erde ist, desto süßer schmeckt die Karotte." },
+        { "cue": "Der Verkäufer fragt, wie du zahlen willst. Du kannst bar oder mit Karte zahlen; beides geht.", "answer": "Ich zahle entweder bar oder mit Karte." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Lohnt es sich, Bio-Gemüse vom Markt zu kaufen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass sich Bio-Gemüse vom Markt lohnt. Einerseits ist es teurer als im Supermarkt, andererseits schmeckt es besser. Ein Beispiel: Paulas Karotten sind zwar nicht billig, aber nicht nur frisch, sondern auch richtig süß. Deshalb gebe ich lieber etwas mehr Geld aus." }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Opa erzählt", "instruction": "Max fragt seinen Opa nach früher. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Opa, wie war das früher an der Grenze? Erzähl mal!",
+        "Als ich zehn war, wohnten wir direkt am Zaun.",
+        "Durftet ihr in den Wald gehen?",
+        "Nein. Immer wenn wir spielen wollten, standen dort Soldaten.",
+        "Und habt ihr es trotzdem gemacht?",
+        "Ja, heimlich! Obwohl es verboten war, waren wir manchmal im Wald.",
+        "Das habe ich nicht gewusst. Danke fürs Erzählen, Opa!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Obwohl oder trotzdem", "instruction": "Sag dasselbe mit dem anderen Wort. Achte auf das Verb.",
+      "head": ["mit obwohl", "mit trotzdem"],
+      "rows": [
+        ["Obwohl es regnet, gehen wir spazieren.", "Es regnet. Trotzdem gehen wir spazieren."],
+        ["Obwohl der Weg weit ist, gehen wir zu Fuß.", { "a": "Der Weg ist weit. Trotzdem gehen wir zu Fuß." }],
+        [{ "a": "Obwohl ich müde bin, lese ich noch." }, "Ich bin müde. Trotzdem lese ich noch."],
+        [{ "a": "Obwohl die Schwestern weit weg wohnten, sahen sie sich sonntags." }, "Die Schwestern wohnten weit weg. Trotzdem sahen sie sich sonntags."]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["wohnten", "Als", "Dorf", "klein", "ich", "im", "war", ",", "wir", "."], "answer": "Als ich klein war, wohnten wir im Dorf." },
+        { "tiles": ["Kuchen", "Immer", "gab", "wenn", "ich", ",", "Oma", "es", "besuchte", "."], "answer": "Immer wenn ich Oma besuchte, gab es Kuchen." },
+        { "tiles": ["Obwohl", "Wald", "es", "gehen", "wir", "regnet", ",", "in", "den", "."], "answer": "Obwohl es regnet, gehen wir in den Wald." },
+        { "tiles": ["Trotzdem", "Kinder", "gingen", "alle", "in", "den", "Wald", "."], "answer": "Trotzdem gingen alle Kinder in den Wald." },
+        { "tiles": ["bleiben", "Falls", "regnet", "wir", ",", "es", "im", "Museum", "."], "answer": "Falls es regnet, bleiben wir im Museum." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Im Museum an der Grenze", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Als", "wenn", "obwohl", "weil", "Trotzdem", "Deshalb", "falls", "denn"],
+      "text": "Herr Brandt arbeitet im Museum an der alten Grenze. {1} er ein Kind war, stand der Zaun schon hinter seinem Haus. Immer {2} die Soldaten kamen, musste er nach Hause laufen. Heute ist er siebzig, {3} er noch jeden Tag im Museum arbeitet. Die Führung ist heute kürzer, {4} Herr Brandt wenig Zeit hat. Der Weg zum Turm ist weit. {5} kommen fast alle Gruppen bis nach oben. Die Besucher sind oft müde. {6} macht er eine Pause. Nehmen Sie eine Jacke mit, {7} es im Wald vielleicht kalt wird. Die Kinder dürfen nicht allein in den Wald, {8} es ist dort gefährlich.",
+      "answers": ["Als", "wenn", "obwohl", "weil", "Trotzdem", "Deshalb", "falls", "denn"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Winter war kalt. Trotzdem spielten wir im Wald. → Obwohl …", "answer": "Obwohl der Winter kalt war, spielten wir im Wald." },
+        { "prompt": "Ich war zehn. Da zog meine Familie nach Köln. → Als …", "answer": "Als ich zehn war, zog meine Familie nach Köln." },
+        { "prompt": "Wir fuhren zu Tante Gerda. Dann gab es jedes Mal Kuchen. → Immer wenn wir zu Tante Gerda …", "answer": "Immer wenn wir zu Tante Gerda fuhren, gab es Kuchen." },
+        { "prompt": "Vielleicht wird es kalt. Nimm eine Jacke mit. → Nimm eine Jacke mit, falls …", "answer": "Nimm eine Jacke mit, falls es kalt wird." },
+        { "prompt": "Obwohl der Wald dunkel war, ging Lena weiter. → Der Wald war dunkel. Trotzdem …", "answer": "Der Wald war dunkel. Trotzdem ging Lena weiter." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach dem Ausflug", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Na, wie war der Ausflug nach Point Alpha?" },
+        { "who": "Lena", "de": "Spannend! Als wir ankamen, hat es geregnet. Wir sind trotzdem auf den Turm gegangen." },
+        { "who": "Max", "de": "War Oma Erna auch dabei?" },
+        { "who": "Lena", "de": "Ja. Immer wenn sie ein altes Foto vom Zaun sieht, wird sie ganz still." },
+        { "who": "Max", "de": "Das kann ich verstehen. Falls ihr noch einmal fahrt, komme ich mit!" },
+        { "who": "Lena", "de": "Super! Nimm aber eine Jacke mit. Oben auf dem Turm war es sehr kalt." }
+      ],
+      "items": [
+        { "de": "Die Gruppe ist trotz des Regens auf den Turm gegangen.", "answer": true },
+        { "de": "Max war beim Ausflug dabei.", "answer": false },
+        { "de": "Alte Fotos vom Zaun machen Oma Erna still.", "answer": true },
+        { "de": "Lena sagt, dass es auf dem Turm warm war.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Nomen und dem Verb, das dazu passt.",
+      "left": ["die Grenzkontrolle", "den Zaun", "Waren", "aus dem Land", "nach Hause"],
+      "right": ["bewachen", "schmuggeln", "ausreisen", "passieren", "zurückkehren"],
+      "answers": [3, 0, 1, 2, 4] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Grenze", "cue": "Eine Linie zwischen zwei Ländern." },
+        { "de": "Zaun", "cue": "Er ist aus Holz oder Metall und steht am Rand von einem Stück Land." },
+        { "de": "Turm", "cue": "Von hier oben sehen die Soldaten weit ins Land." },
+        { "de": "Soldat", "cue": "Er trägt eine Uniform und bewacht etwas." },
+        { "de": "Wald", "cue": "Hier stehen sehr viele Bäume." },
+        { "de": "Flucht", "cue": "Jemand geht heimlich aus seinem Land weg, weil er dort nicht bleiben will." },
+        { "de": "Versteck", "cue": "Ein Ort, an dem dich keiner findet." },
+        { "de": "Sehnsucht", "cue": "Du bist weit weg von einem Menschen und möchtest ihn unbedingt sehen." },
+        { "de": "Kindheit", "cue": "Die Jahre, in denen man klein ist." },
+        { "de": "Fernglas", "cue": "Damit sieht man Dinge, die weit weg sind, ganz nah." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir sagen, wo die Wache ist?", "answer": "Können Sie mir sagen, wo die Wache ist?" },
+        { "prompt": "Bitte geben Sie Ihre Kamera an der Wache ab.", "answer": "Bitte gib deine Kamera an der Wache ab." },
+        { "prompt": "Haben Sie hier als Kind gewohnt?", "answer": "Hast du hier als Kind gewohnt?" },
+        { "prompt": "Weißt du noch, wie es damals war?", "answer": "Wissen Sie noch, wie es damals war?" },
+        { "prompt": "Vielen Dank für deine Geschichte.", "answer": "Vielen Dank für Ihre Geschichte." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Als", "Wenn"], "after": "ich zehn wurde, bekam ich mein erstes Fahrrad.", "answer": "Als" },
+        { "before": "Jedes Mal,", "options": ["als", "wenn"], "after": "wir im Wald waren, hörten wir die Vögel.", "answer": "wenn" },
+        { "before": "Es regnet stark.", "options": ["Trotzdem", "Obwohl"], "after": "gehen wir in den Wald.", "answer": "Trotzdem" },
+        { "before": "", "options": ["Da", "Falls"], "after": "der Zaun so hoch war, konnten wir nichts sehen.", "answer": "Da" },
+        { "before": "Nimm einen Schirm mit,", "options": ["falls", "obwohl"], "after": "es vielleicht regnet.", "answer": "falls" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler: ein falsches Wort oder ein Verb an der falschen Stelle. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wenn ich 1989 in Berlin war, ist die Mauer gefallen.", "answer": "Als ich 1989 in Berlin war, ist die Mauer gefallen." },
+        { "prompt": "Immer als ich Oma besuche, gibt es Kuchen.", "answer": "Immer wenn ich Oma besuche, gibt es Kuchen." },
+        { "prompt": "Obwohl es ist dunkel, gehen wir in den Wald.", "answer": "Obwohl es dunkel ist, gehen wir in den Wald." },
+        { "prompt": "Es war kalt. Deshalb wir sind nach Hause gegangen.", "answer": "Es war kalt. Deshalb sind wir nach Hause gegangen." },
+        { "prompt": "Da es regnet stark, bleiben wir im Museum.", "answer": "Da es stark regnet, bleiben wir im Museum." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was in deiner Kindheit jedes Mal passiert ist, wenn die Ferien anfingen.", "answer": "Immer wenn die Ferien anfingen, sind wir zu meiner Oma gefahren." },
+        { "cue": "Erzähl von einem Tag in deiner Kindheit, der nur einmal so war.", "answer": "Als ich sieben war, habe ich mein erstes Fahrrad bekommen." },
+        { "cue": "Erzähl, was du als Kind gemacht hast, obwohl du es nicht durftest.", "answer": "Obwohl es verboten war, bin ich heimlich in den Wald gegangen." },
+        { "cue": "Gib einer Freundin einen Rat für den Ausflug: Vielleicht regnet es.", "answer": "Nimm eine Jacke mit, falls es regnet." },
+        { "cue": "Es ist kalt, aber du gehst raus. Sag es in zwei kurzen Sätzen.", "answer": "Es ist kalt. Trotzdem gehe ich raus." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen Schüler die alte Grenze besuchen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass Schüler die alte Grenze besuchen sollen. Einerseits sehen sie mit eigenen Augen, wie hoch der Zaun war. Ein Beispiel: Als Oma Erna sieben war, durfte sie ihre Schwester nicht sehen. Deshalb sollte jeder junge Mensch diese Geschichte kennen." }
+  ]
+}

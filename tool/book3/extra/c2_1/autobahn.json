@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Kaffee im Stau", "instruction": "Zwei Fremde kommen im Stau ins Gespräch. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Timo: Guten Abend. Wissen Sie, warum die Autobahn dort vorne gesperrt ist?",
+        "Frau Brandt: Guten Abend. Wegen Bauarbeiten, heißt es. Die Brücke ist überlastet.",
+        "Timo: Schon wieder! Als Vielfahrer kenne ich jedes Nadelöhr zwischen Hamburg und München.",
+        "Frau Brandt: Dann kennen Sie sicher auch die Umgehungsstraße über das Dorf.",
+        "Timo: Die ist leider verkehrsberuhigt: Dort gilt Tempo 30, und der Lkw vor mir würde ewig brauchen.",
+        "Frau Brandt: Dann bleibt uns nur ein Kaffee in der Raststätte. Darf ich Sie einladen?",
+        "Timo: Sehr gern, vielen Dank. Dann warten wir eben zusammen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Die Fuge", "instruction": "Schreib die Fuge und das ganze Wort. Ein Strich bedeutet: keine Fuge. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Bestimmungswort", "Fuge", "Grundwort", "Das Wort"],
+      "rows": [
+        ["Rettung", "s", "Gasse", "Rettungsgasse"],
+        ["Raststätte", { "a": "n" }, "Toilette", { "a": "Raststättentoilette" }],
+        ["Autobahn", { "a": "–" }, "Brücke", { "a": "Autobahnbrücke" }],
+        ["Tankstelle", { "a": "n" }, "Kaffee", { "a": "Tankstellenkaffee" }],
+        ["Haftpflicht", { "a": "–" }, "Versicherung", { "a": "Haftpflichtversicherung" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal packst du eine Umschreibung in ein langes Wort, mal packst du ein Wort aus. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "die Gebühr für die Benutzung der Toilette → die Toiletten…", "answer": "die Toilettenbenutzungsgebühr" },
+        { "prompt": "eine Brücke, die über die Autobahn führt → die Autobahn…", "answer": "die Autobahnbrücke" },
+        { "prompt": "Die Raststättentoilette ist gesperrt. → Die Toilette …", "answer": "Die Toilette der Raststätte ist gesperrt." },
+        { "prompt": "Die Brücke trägt den Verkehr kaum noch, weil zu viele Fahrzeuge darüber fahren. → Die Brücke ist …", "answer": "Die Brücke ist überlastet." },
+        { "prompt": "Er ist jemand, der sehr viel fährt. → Er ist ein …", "answer": "Er ist ein Vielfahrer." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ein Leserbrief zur A9", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["staugeplagten", "Wegen", "obwohl", "termingerecht", "zukunftsweisend", "glaubwürdig", "lesenswert", "Raserei"],
+      "text": "Die {1} Pendler der A9 warten seit Jahren auf den Ausbau. {2} der vielen Baustellen steht der Verkehr fast täglich, {3} die Stadt die Strecke längst {4} freigeben wollte. Das Konzept des Ministeriums gilt als {5}: Es plant Bahn und Straße gemeinsam. Doch ein Versprechen ist nur {6}, wenn man es einhält. Den Bericht dazu sollte man lesen, er ist wirklich {7}. Am Ende hilft weder Geduld noch {8}: Man muss schlicht früher losfahren.",
+      "answers": ["staugeplagten", "Wegen", "obwohl", "termingerecht", "zukunftsweisend", "glaubwürdig", "lesenswert", "Raserei"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Ersetze die Umschreibung durch ein Adjektiv mit Nachsilbe oder durch ein zusammengesetztes Wort.",
+      "items": [
+        { "prompt": "Der Plan schont die Umwelt. → Der Plan ist …", "answer": "Der Plan ist umweltschonend." },
+        { "prompt": "Bei diesen Waren muss man keinen Zoll zahlen. → Diese Waren sind …", "answer": "Diese Waren sind zollfrei." },
+        { "prompt": "Die Laube lässt sich heizen. → Die Laube ist …", "answer": "Die Laube ist heizbar." },
+        { "prompt": "Die Pendler, die unter den Staus leiden, sind müde. → Die … Pendler sind müde.", "answer": "Die staugeplagten Pendler sind müde." },
+        { "prompt": "Der Lärm an der Autobahn stört die Anwohner. → Der Autobahn…", "answer": "Der Autobahnlärm stört die Anwohner." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Bei Lüneburg", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Maya", "de": "Wir stehen seit zwei Stunden bei Lüneburg. Frau Huber hat die Brezel aufgegessen." },
+        { "who": "Max", "de": "Hat sie dir nichts abgegeben?" },
+        { "who": "Maya", "de": "Ich habe gar nicht gefragt. Sie sitzt hinten und liest die Geschwindigkeitsbegrenzung noch einmal von rechts." },
+        { "who": "Max", "de": "Klingt nach ihr. Gibt es wenigstens eine Rettungsgasse?" },
+        { "who": "Maya", "de": "Ja, alle haben sich brav eingereiht. Nur ein Sportwagen ist über den Standstreifen vorgeprescht." },
+        { "who": "Max", "de": "Typisch. Melde dich, wenn ihr weiterfahrt. Ich koche solange Kaffee." }
+      ],
+      "items": [
+        { "de": "Frau Huber hat ihre Brezel mit Maya geteilt.", "answer": false },
+        { "de": "Ein Sportwagen hat sich nicht an die Reihe gehalten.", "answer": true },
+        { "de": "Max steht selbst im Stau.", "answer": false },
+        { "de": "Der Stau dauert schon lange.", "answer": true }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Der Verkehr stockt.", "Bitte bilden Sie eine Rettungsgasse!", "Die Brücke ist ein Nadelöhr.", "Das Verkehrsaufkommen ist hoch.", "Wir kommen termingerecht an."],
+      "right": ["Lasst in der Mitte einen freien Weg für Notarzt und Polizei.", "Die Stelle ist so eng, dass sich dort alles sammelt und wartet.", "Wir sind zur vereinbarten Zeit da.", "Die Autos stehen fast still.", "Es sind sehr viele Fahrzeuge unterwegs."],
+      "answers": [3, 0, 1, 4, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Leitplanke", "cue": "Sie steht am Rand der Straße, ist aus Metall und hält Autos zurück, die abkommen." },
+        { "de": "Raststätte", "cue": "Hier kann man auf langer Fahrt essen, trinken und Pause machen." },
+        { "de": "Baustelle", "cue": "Hier wird gerade gearbeitet, darum ist die Fahrbahn enger." },
+        { "de": "Raserei", "cue": "Viel zu schnelles Fahren ohne Rücksicht auf andere." },
+        { "de": "Nadelöhr", "cue": "Eine enge Stelle, an der sich der ganze Verkehr staut." },
+        { "de": "Vielfahrer", "cue": "Jemand, der sehr oft und weit unterwegs ist, zum Beispiel beruflich." },
+        { "de": "Kofferraum", "cue": "Hinten im Auto liegt hier das Gepäck." },
+        { "de": "Brezel", "cue": "Ein salziges Gebäck in der Form einer Schleife." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Auf allen Nebenstraßen gilt eine Geschwindigkeitsbegrenzung von 30. (Nachricht an Lena, locker) → Achtung, auf allen Nebenstraßen …", "answer": "Achtung, auf allen Nebenstraßen darfst du nur 30 fahren." },
+        { "prompt": "Wir weisen darauf hin, dass die Strecke wegen Bauarbeiten gesperrt ist. (Nachricht an einen Freund, locker) → Fahr nicht hier lang, …", "answer": "Fahr nicht hier lang, die Strecke ist wegen Bauarbeiten gesperrt." },
+        { "prompt": "Hier darf man nur 30 fahren, sonst gibt es Ärger! (Schild der Gemeinde, förmlich) → Hier gilt eine …", "answer": "Hier gilt eine Geschwindigkeitsbegrenzung von 30 Kilometern pro Stunde." },
+        { "prompt": "Wir bitten Sie, die Rettungsgasse freizuhalten. (Nachricht an einen Freund im Auto, locker, du) → Halt bitte …", "answer": "Halt bitte die Rettungsgasse frei." },
+        { "prompt": "Der Verkehr stockt seit einer Stunde. (Nachricht an Max, locker) → Hier geht seit einer Stunde …", "answer": "Hier geht seit einer Stunde nichts mehr." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Mit dem Gehalt der neuen Stelle lebt sie", "options": ["sorgenfrei", "sorglos"], "after": ": Die Miete ist kein Thema mehr.", "answer": "sorgenfrei" },
+        { "before": "Die Quelle ist", "options": ["fragwürdig", "merkwürdig"], "after": ": Man darf an ihr zweifeln.", "answer": "fragwürdig" },
+        { "before": "Was für ein", "options": ["merkwürdiger", "fragwürdiger"], "after": "Zufall: Genau so etwas habe ich noch nie erlebt!", "answer": "merkwürdiger" },
+        { "before": "Der", "options": ["Arbeitsweg", "Arbeitweg"], "after": "dauert im Stoßverkehr eine Stunde.", "answer": "Arbeitsweg" },
+        { "before": "Der", "options": ["Tankstellenpreis", "Tankstellepreis"], "after": "ist über Nacht gestiegen.", "answer": "Tankstellenpreis" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Fuge, im Artikel, in der Nachsilbe oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Tankstellenspreise sind wieder gestiegen.", "answer": "Die Tankstellenpreise sind wieder gestiegen." },
+        { "prompt": "Der Bericht über die Brücke ist wirklich lesenswürdig.", "answer": "Der Bericht über die Brücke ist wirklich lesenswert." },
+        { "prompt": "Das Raststättentoilette ist gesperrt.", "answer": "Die Raststättentoilette ist gesperrt." },
+        { "prompt": "Das Dorf ist verkehrsberuhigend, seit dort Tempo 30 gilt.", "answer": "Das Dorf ist verkehrsberuhigt, seit dort Tempo 30 gilt." },
+        { "prompt": "Sehr geehrte Damen und Herren, wir bitten euch, die Rettungsgasse freizuhalten.", "answer": "Sehr geehrte Damen und Herren, wir bitten Sie, die Rettungsgasse freizuhalten." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Ein Kollege fragt, was eine Raststättentoilettenbenutzungsgebühr ist. Pack das Wort von rechts aus.", "answer": "Das ist eine Gebühr für die Benutzung der Toilette in einer Raststätte." },
+        { "cue": "Du sagst einer Fremden, dass du beruflich viel unterwegs bist und die A9 gut kennst. Benutze das Wort „Vielfahrer“.", "answer": "Als Vielfahrer kenne ich jede Raststätte an der A9 und jedes Nadelöhr." },
+        { "cue": "Ein Freund fragt, warum die Siedlung hinter einer hohen Wand liegt. Antworte mit dem Wort „lärmgeschützt“.", "answer": "Die Siedlung liegt lärmgeschützt hinter einer hohen Wand, damit die Anwohner schlafen können." },
+        { "cue": "Du beschwerst dich förmlich über die Strecke. Sag, dass sie überlastet ist und dass die Politik handeln müsste.", "answer": "Die Strecke ist überlastet, und die Politik müsste endlich handeln." },
+        { "cue": "Du meldest im Radio einen Stau bei Lüneburg. Benutze „stockt“ und „Rettungsgasse“.", "answer": "Bei Lüneburg stockt der Verkehr; bitte bilden Sie eine Rettungsgasse." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte auf allen Autobahnen eine Geschwindigkeitsbegrenzung gelten? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Man könnte einwenden, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass auf Strecken mit viel Verkehr eine Geschwindigkeitsbegrenzung gelten sollte. Dafür spricht, dass die Raserei im Stoßverkehr gefährlich ist und dass der Verkehr oft dort stockt, wo einzelne Fahrer vorpreschen und andere drängeln. Man könnte einwenden, dass eine Begrenzung auf freien Strecken die Vielfahrer ohne Grund Zeit kostet. Ich komme daher zu dem Schluss, dass eine Regel, die nur auf Strecken mit viel Verkehr gilt, beide Sorgen ernst nimmt." }
+  ]
+}

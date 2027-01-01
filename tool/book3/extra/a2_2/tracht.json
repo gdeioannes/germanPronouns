@@ -1,0 +1,107 @@
+{
+  "place": { "rule1": [1, 4], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Kleiderladen", "instruction": "A customer buys a coat. Number the lines from 1 to 7.",
+      "lines": [
+        "Guten Tag! Kann ich Ihnen helfen?",
+        "Ja, ich suche einen schwarzen Mantel.",
+        "Welche Größe haben Sie?",
+        "Größe 52.",
+        "Hier ist ein schöner Mantel. Möchten Sie ihn anprobieren?",
+        "Ja, gern. Er passt perfekt! Ich nehme ihn.",
+        "Gut, die Kasse ist dort. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "ein und der Rest", "instruction": "Write the whole phrase: ein, eine or einen, and the colour with its ending.",
+      "head": ["", "der Mantel", "die Jacke", "das Kleid"],
+      "rows": [
+        ["wer? rot", "ein roter Mantel", { "a": "eine rote Jacke" }, { "a": "ein rotes Kleid" }],
+        ["wen? blau", { "a": "einen blauen Mantel" }, { "a": "eine blaue Jacke" }, "ein blaues Kleid"],
+        ["wer? grau", { "a": "ein grauer Mantel" }, "eine graue Jacke", { "a": "ein graues Kleid" }],
+        ["wen? schwarz", { "a": "einen schwarzen Mantel" }, { "a": "eine schwarze Jacke" }, "ein schwarzes Kleid"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Hut", "suche", "grünen", "Ich", "einen", "."], "answer": "Ich suche einen grünen Hut." },
+        { "tiles": ["ist", "blaue", "zu", "Das", "eng", "Kleid", "."], "answer": "Das blaue Kleid ist zu eng." },
+        { "tiles": ["weiße", "trägt", "Bluse", "Maya", "eine", "."], "answer": "Maya trägt eine weiße Bluse." },
+        { "tiles": ["du", "roten", "den", "Hast", "Pullover", "?"], "answer": "Hast du den roten Pullover?" },
+        { "tiles": ["sehr", "ist", "Rock", "Der", "schick", "graue", "."], "answer": "Der graue Rock ist sehr schick." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Maya kauft ein", "instruction": "Write each word from the box in its gap. Read the reason before each gap.",
+      "bank": ["weite", "kurzen", "billiges", "modernen", "engen", "billige"],
+      "text": "Liebe Lena, ich bin in München und kaufe ein. Mein Rock war zu lang, deshalb suche ich einen {1} Rock. Die Verkäuferin bringt mir ein {2} Kleid, denn das Kleid vorher war sehr teuer. Die Hose ist mir zu eng. Ich möchte die {3} Hose. Mein Hut ist altmodisch, also nehme ich den {4} Hut. Der Pullover ist zu weit. Ich brauche einen {5} Pullover. Für dich kaufe ich eine {6} Tasche: Sie kostet nur fünf Euro.",
+      "answers": ["kurzen", "billiges", "weite", "modernen", "engen", "billige"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["der Hut", "der Mantel", "der Gürtel", "der Korb"], "answer": "der Korb" },
+        { "words": ["rot", "blau", "grün", "lang"], "answer": "lang" },
+        { "words": ["eng", "weit", "kurz", "teuer"], "answer": "teuer" },
+        { "words": ["die Bluse", "das Hemd", "die Krawatte", "der Spiegel"], "answer": "der Spiegel" },
+        { "words": ["anziehen", "anprobieren", "zumachen", "der Knopf"], "answer": "der Knopf" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Das Dirndl", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Hallo Lena! Ich habe ein neues Dirndl gekauft." },
+        { "who": "Lena", "de": "Schön! Welche Farbe hat es?" },
+        { "who": "Maya", "de": "Es ist grün. Dazu trage ich eine weiße Bluse und eine lange Schürze." },
+        { "who": "Lena", "de": "Und die Schleife? Links oder rechts?" },
+        { "who": "Maya", "de": "Links, natürlich. Und du? Was trägst du?" },
+        { "who": "Lena", "de": "Ich trage ein blaues Kleid und einen schwarzen Hut." }
+      ],
+      "items": [
+        { "de": "Maya hat ein neues Dirndl gekauft.", "answer": true },
+        { "de": "Die Bluse ist grün.", "answer": false },
+        { "de": "Lena trägt einen schwarzen Hut.", "answer": true },
+        { "de": "Die Schürze ist kurz.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Der Trachtenumzug", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Pullover", "image": "pullover" }, { "de": "Krawatte", "image": "cpd_krawatte" }, { "de": "Spiegel", "image": "spiegel" },
+        { "de": "Mantel", "image": "mantel" }, { "de": "Socken", "image": "cpd_socken" }, { "de": "Jacke", "image": "jacke" },
+        { "de": "Hemd", "image": "hemd" }, { "de": "Korb", "image": "cpd_korb" }, { "de": "Rock", "image": "rock" },
+        { "de": "Tasche", "image": "tasche" }
+      ] },
+    { "at": "doc", "kind": "form", "frame": "ad", "title": "Das Sonderangebot", "instruction": "Read the notice and fill in the boxes.",
+      "text": "Sonderangebot bis Samstag! Ein grünes Dirndl, jetzt nur 120 Euro. Ein grauer Mantel aus Wolle, nur 80 Euro. Schwarze Schuhe aus Leder, nur 60 Euro. Bitte bezahlen Sie an der Kasse.",
+      "fields": [
+        { "label": "Bis wann?", "answer": "bis Samstag" },
+        { "label": "Farbe des Dirndls", "answer": "grün" },
+        { "label": "Der Mantel ist aus", "answer": "Wolle" },
+        { "label": "Preis der Schuhe", "answer": "60 Euro" },
+        { "label": "Wo bezahlt man?", "answer": "an der Kasse" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "I am looking for a green skirt.", "answer": "Ich suche einen grünen Rock." },
+        { "prompt": "The blue dress is too expensive.", "answer": "Das blaue Kleid ist zu teuer." },
+        { "prompt": "I will take the black hat.", "answer": "Ich nehme den schwarzen Hut." },
+        { "prompt": "She is buying a white blouse.", "answer": "Sie kauft eine weiße Bluse." },
+        { "prompt": "That suits you! (du)", "answer": "Das steht dir gut!" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with an ending or an article. Write the line correctly.",
+      "items": [
+        { "prompt": "Ich suche einen grüner Hut.", "answer": "Ich suche einen grünen Hut." },
+        { "prompt": "Das ist eine rotes Kleid.", "answer": "Das ist ein rotes Kleid." },
+        { "prompt": "Der blauer Mantel ist schick.", "answer": "Der blaue Mantel ist schick." },
+        { "prompt": "Ich nehme den schwarze Hut.", "answer": "Ich nehme den schwarzen Hut." },
+        { "prompt": "Der Rock ist zu kurzer.", "answer": "Der Rock ist zu kurz." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Ask whether they have this in size 38.", "answer": "Haben Sie das in Größe 38?" },
+        { "cue": "Ask if you can try it on.", "answer": "Kann ich das anprobieren?" },
+        { "cue": "Say that the green dress is very smart.", "answer": "Das grüne Kleid ist sehr schick." },
+        { "cue": "Tell a friend that the jacket suits her.", "answer": "Die Jacke steht dir gut!" },
+        { "cue": "Say that you will take it.", "answer": "Ich nehme es." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Lena", "instruction": "Lena writes: „Morgen gehen wir zum Fest. Was trägst du?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich trage einen" },
+        { "before": "Dazu trage ich eine" },
+        { "before": "Ich habe auch ein" }
+      ],
+      "model": "Ich trage einen grauen Mantel. Dazu trage ich eine rote Tasche. Ich habe auch ein neues Hemd." }
+  ]
+}

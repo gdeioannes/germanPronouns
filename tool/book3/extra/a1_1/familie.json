@@ -1,0 +1,98 @@
+{
+  "place": { "rule1": [0, 1, 4], "rule2": [2, 3] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Wer ist das?", "instruction": "Two friends look at a photo. Number the lines from 1 to 7.",
+      "lines": ["Hallo! Wer ist die Frau auf dem Bild?", "Das ist meine Tante Petra.", "Und der Mann?", "Das ist mein Onkel Uwe. Er ist fünfzig.", "Hast du Geschwister?", "Ja, eine Schwester. Sie ist zwölf.", "Schön! Ich habe keine Geschwister. Tschüss!"] },
+    { "at": "rule1", "kind": "grid", "title": "mein oder meine?", "instruction": "Write mein or meine with each word.",
+      "head": ["the", "my", "the", "my"],
+      "rows": [
+        ["der Vater", "mein Vater", "die Mutter", { "a": "meine Mutter" }],
+        ["der Opa", { "a": "mein Opa" }, "die Tante", { "a": "meine Tante" }],
+        ["das Baby", { "a": "mein Baby" }, "die Eltern", { "a": "meine Eltern" }],
+        ["der Bruder", { "a": "mein Bruder" }, "die Oma", { "a": "meine Oma" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        { "tiles": ["Tante", "hat", "Meine", "Baby", "ein", "."], "answer": "Meine Tante hat ein Baby." },
+        { "tiles": ["deine", "Wie", "ist", "alt", "Oma", "?"], "answer": "Wie alt ist deine Oma?" },
+        { "tiles": ["Wir", "Omas", "Geburtstag", "feiern", "."], "answer": "Wir feiern Omas Geburtstag." },
+        { "tiles": ["Geschenk", "Das", "von", "Opa", "ist", "."], "answer": "Das Geschenk ist von Opa." },
+        { "tiles": ["im", "Tom", "Garten", "Sitzt", "?"], "answer": "Sitzt Tom im Garten?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Tom schreibt", "instruction": "Write each word from the box in its gap.",
+      "bank": ["meine", "heißen", "feiern", "liebe", "hat", "müde"],
+      "text": "Hallo, ich bin Tom. Ich bin sechzehn. Lena ist {1} Schwester. Mein Vater und meine Mutter {2} Peter und Anna. Heute {3} wir Omas Geburtstag. Ich {4} Kuchen! Mein Onkel Jan {5} ein Baby. Das Baby ist {6}.",
+      "answers": ["meine", "heißen", "feiern", "liebe", "hat", "müde"] },
+    { "at": "a", "kind": "odd", "title": "Was passt nicht?", "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        { "words": ["die Mutter", "die Tante", "die Oma", "der Teller"], "answer": "der Teller" },
+        { "words": ["der Opa", "der Onkel", "der Bruder", "die Schwester"], "answer": "die Schwester" },
+        { "words": ["rot", "blau", "gelb", "müde"], "answer": "müde" },
+        { "words": ["feiern", "besuchen", "sitzen", "lustig"], "answer": "lustig" },
+        { "words": ["bin", "bist", "ist", "habe"], "answer": "habe" }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Im Garten", "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Maya",
+      "lines": [
+        { "who": "Tom", "de": "Hallo Maya! Wo bist du?" },
+        { "who": "Maya", "de": "Ich sitze im Garten und esse Kuchen." },
+        { "who": "Tom", "de": "Die Torte ist von Tante Lisa. Sie ist lecker!" },
+        { "who": "Maya", "de": "Ja, wirklich! Ist das Baby müde?" },
+        { "who": "Tom", "de": "Ja, Finn ist sehr müde. Er ist vier Monate alt." },
+        { "who": "Maya", "de": "Schön! Ich habe Durst. Ich trinke Tee." }
+      ],
+      "items": [
+        { "de": "Maya sitzt im Haus.", "answer": false },
+        { "de": "Die Torte ist von Tante Lisa.", "answer": true },
+        { "de": "Maya hat Durst.", "answer": true },
+        { "de": "Finn ist sechzehn.", "answer": false }
+      ] },
+    { "at": "b", "kind": "label", "title": "Kaffee und Kuchen", "instruction": "The photo from the first page of the chapter. Write the word for each number, with der, die or das.", "count": 7 },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        { "de": "Kuchen", "image": "kuchen" }, { "de": "Tasse", "image": "cpd_tasse" }, { "de": "Teller", "image": "cpd_teller" },
+        { "de": "Gabel", "image": "gabel" }, { "de": "Garten", "image": "garten" }, { "de": "Mutter", "image": "mutter" },
+        { "de": "Vater", "image": "vater" }, { "de": "Tante", "image": "tante" }, { "de": "Kerze", "image": "kerze" },
+        { "de": "Erdbeere", "image": "erdbeere" }
+      ] },
+    { "at": "doc", "kind": "form", "title": "Die Geburtstagskarte", "instruction": "Read the card and fill in the boxes.",
+      "text": "Herzlichen Glückwunsch, Tante Lisa! Heute bist du vierzig. Alles Gute von Emma und Paul. Die Torte ist von Onkel Jan.",
+      "fields": [
+        { "label": "Für", "answer": "Tante Lisa" },
+        { "label": "Wie alt?", "answer": "40 (vierzig)" },
+        { "label": "Wer schreibt?", "answer": "Emma und Paul" },
+        { "label": "Die Torte ist von", "answer": "Onkel Jan" }
+      ] },
+    { "at": "words", "kind": "write", "notGerman": true, "title": "Auf Deutsch, bitte", "instruction": "Write the sentence in German.",
+      "items": [
+        { "prompt": "My father is forty-five.", "answer": "Mein Vater ist fünfundvierzig." },
+        { "prompt": "Do you have a sister? (du)", "answer": "Hast du eine Schwester?" },
+        { "prompt": "The cup is yellow.", "answer": "Die Tasse ist gelb." },
+        { "prompt": "We have no time.", "answer": "Wir haben keine Zeit." },
+        { "prompt": "How old are your parents? (du)", "answer": "Wie alt sind deine Eltern?" }
+      ] },
+    { "at": "words", "kind": "write", "title": "Finde den Fehler", "instruction": "Each line has one mistake with mein or meine, haben or sein, or a colour. Write the line correctly.",
+      "items": [
+        { "prompt": "Meine Bruder ist zwölf.", "answer": "Mein Bruder ist zwölf." },
+        { "prompt": "Mein Opa hat zweiundsiebzig.", "answer": "Mein Opa ist zweiundsiebzig." },
+        { "prompt": "Du habst Hunger.", "answer": "Du hast Hunger." },
+        { "prompt": "Wir sind Durst.", "answer": "Wir haben Durst." },
+        { "prompt": "Das Haus ist gelbe.", "answer": "Das Haus ist gelb." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Say each sentence in German, three times.",
+      "items": [
+        { "cue": "Say that the man is your uncle.", "answer": "Das ist mein Onkel." },
+        { "cue": "Ask a friend how old her brother is.", "answer": "Wie alt ist dein Bruder?" },
+        { "cue": "Say that you are thirsty.", "answer": "Ich habe Durst." },
+        { "cue": "Wish someone a happy birthday.", "answer": "Herzlichen Glückwunsch!" },
+        { "cue": "Say that the cup is blue.", "answer": "Die Tasse ist blau." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Eine Nachricht von Maya", "instruction": "Maya writes: „Hast du Geschwister? Wie alt ist deine Mutter?“ Answer her in three sentences.",
+      "items": [
+        { "before": "Ich habe" },
+        { "before": "Meine Mutter ist" },
+        { "before": "Mein Vater heißt" }
+      ],
+      "model": "Ich habe eine Schwester. Meine Mutter ist fünfzig. Mein Vater heißt Karl und er ist lustig." }
+  ]
+}

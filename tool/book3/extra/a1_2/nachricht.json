@@ -1,0 +1,490 @@
+{
+  "place": {
+    "rule1": [
+      0,
+      1,
+      2
+    ],
+    "rule2": [
+      3,
+      4
+    ]
+  },
+  "extra": [
+    {
+      "at": "story",
+      "kind": "order",
+      "title": "Eine Einladung",
+      "instruction": "Tom invites Anna. Number the lines from 1 to 7.",
+      "lines": [
+        "Hallo Anna! Hast du am Freitag Zeit?",
+        "Ja, warum?",
+        "Ich mache ein Fest, denn ich habe Geburtstag.",
+        "Oh, herzlichen Glückwunsch! Um wie viel Uhr?",
+        "Um acht. Kannst du kommen?",
+        "Ja, gern! Ich bringe einen Kuchen mit.",
+        "Schön! Bis bald!"
+      ]
+    },
+    {
+      "at": "rule1",
+      "kind": "grid",
+      "title": "Die Zeit zuerst",
+      "instruction": "Fill the empty cells. Each sentence starts with the time.",
+      "head": [
+        "start",
+        "verb",
+        "who",
+        "the rest"
+      ],
+      "rows": [
+        [
+          "Heute",
+          "habe",
+          {
+            "a": "ich"
+          },
+          "keine Zeit."
+        ],
+        [
+          "Am Samstag",
+          {
+            "a": "macht"
+          },
+          "Maya",
+          "ein Fest."
+        ],
+        [
+          "Morgen",
+          "fahrt",
+          {
+            "a": "ihr"
+          },
+          "nach Berlin."
+        ],
+        [
+          "Am Abend",
+          {
+            "a": "sehen"
+          },
+          "wir",
+          "fern."
+        ]
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "build",
+      "title": "Sätze bauen",
+      "instruction": "Put the words in order. Start with the capital letter.",
+      "items": [
+        {
+          "tiles": [
+            "ich",
+            "Zeit",
+            "Am",
+            "habe",
+            "Sonntag",
+            "."
+          ],
+          "answer": "Am Sonntag habe ich Zeit."
+        },
+        {
+          "tiles": [
+            "denn",
+            "bin",
+            "Ich",
+            "krank",
+            "ich",
+            "komme",
+            "nicht,",
+            "."
+          ],
+          "answer": "Ich komme nicht, denn ich bin krank."
+        },
+        {
+          "tiles": [
+            "zu",
+            "du",
+            "Party",
+            "Kommst",
+            "meiner",
+            "?"
+          ],
+          "answer": "Kommst du zu meiner Party?"
+        },
+        {
+          "tiles": [
+            "Kuchen",
+            "wir",
+            "Wollen",
+            "backen",
+            "?"
+          ],
+          "answer": "Wollen wir Kuchen backen?"
+        },
+        {
+          "tiles": [
+            "ich",
+            "kommen",
+            "Leider",
+            "nicht",
+            "kann",
+            "."
+          ],
+          "answer": "Leider kann ich nicht kommen."
+        }
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "bank",
+      "title": "Anna antwortet",
+      "instruction": "Write each word from the box in its gap.",
+      "bank": [
+        "Lieber",
+        "aber",
+        "Leider",
+        "denn",
+        "Schade",
+        "Grüße"
+      ],
+      "text": "{1} Tom, danke für die Einladung! Ich möchte gern kommen, {2} am Samstag muss ich arbeiten. {3} kann ich nicht kommen, {4} mein Chef braucht mich. {5}! Aber am Sonntag habe ich Zeit. Viele {6}, Anna",
+      "answers": [
+        "Lieber",
+        "aber",
+        "Leider",
+        "denn",
+        "Schade",
+        "Grüße"
+      ]
+    },
+    {
+      "at": "a",
+      "kind": "odd",
+      "title": "Was passt nicht?",
+      "instruction": "One word in each row does not belong. Cross it out.",
+      "items": [
+        {
+          "words": [
+            "und",
+            "oder",
+            "aber",
+            "leider"
+          ],
+          "answer": "leider"
+        },
+        {
+          "words": [
+            "der Brief",
+            "der Umschlag",
+            "die Briefmarke",
+            "das Fest"
+          ],
+          "answer": "das Fest"
+        },
+        {
+          "words": [
+            "absagen",
+            "zusagen",
+            "verschieben",
+            "dankbar"
+          ],
+          "answer": "dankbar"
+        },
+        {
+          "words": [
+            "Liebe Lena,",
+            "Liebe Maya,",
+            "Liebe Anna,",
+            "Viele Grüße"
+          ],
+          "answer": "Viele Grüße"
+        },
+        {
+          "words": [
+            "das Dach",
+            "die Tür",
+            "das Fenster",
+            "die E-Mail"
+          ],
+          "answer": "die E-Mail"
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "chat",
+      "title": "Kino oder nicht?",
+      "instruction": "Read the chat. Then tick right or wrong.",
+      "me": "Kim",
+      "lines": [
+        {
+          "who": "Jonas",
+          "de": "Hallo Kim! Hast du am Samstag Zeit?"
+        },
+        {
+          "who": "Kim",
+          "de": "Leider nicht, denn ich muss arbeiten. Aber am Sonntag habe ich Zeit."
+        },
+        {
+          "who": "Jonas",
+          "de": "Schade! Am Sonntag bin ich in Hamburg."
+        },
+        {
+          "who": "Kim",
+          "de": "Wollen wir am Montag ins Kino gehen?"
+        },
+        {
+          "who": "Jonas",
+          "de": "Ja, gern! Um wie viel Uhr?"
+        },
+        {
+          "who": "Kim",
+          "de": "Um acht. Tschüss!"
+        }
+      ],
+      "items": [
+        {
+          "de": "Kim hat am Samstag Zeit.",
+          "answer": false
+        },
+        {
+          "de": "Kim muss am Samstag arbeiten.",
+          "answer": true
+        },
+        {
+          "de": "Jonas ist am Sonntag in Hamburg.",
+          "answer": true
+        },
+        {
+          "de": "Das Kino ist um sieben.",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "sort",
+      "title": "der, die oder das?",
+      "instruction": "Write each word in the column with the right article.",
+      "words": [
+        "Dach",
+        "Baum",
+        "Tür",
+        "Brief",
+        "Treppe",
+        "Paket",
+        "Stift",
+        "Adresse",
+        "Fenster",
+        "Papier",
+        "Briefkasten",
+        "Handy"
+      ],
+      "columns": [
+        "der",
+        "die",
+        "das"
+      ],
+      "answers": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "at": "b",
+      "kind": "cross",
+      "title": "Kreuzworträtsel",
+      "instruction": "Each picture is a word of this chapter. Write it in the grid, without der, die, das.",
+      "words": [
+        {
+          "de": "Dach",
+          "image": "dach"
+        },
+        {
+          "de": "Baum",
+          "image": "cpd_baum"
+        },
+        {
+          "de": "Fenster",
+          "image": "fenster"
+        },
+        {
+          "de": "Treppe",
+          "image": "treppe"
+        },
+        {
+          "de": "Brief",
+          "image": "bk_brief"
+        },
+        {
+          "de": "Paket",
+          "image": "paket"
+        },
+        {
+          "de": "Adresse",
+          "image": "bk_adresse"
+        },
+        {
+          "de": "Stift",
+          "image": "cpd_stift"
+        },
+        {
+          "de": "Handy",
+          "image": "handy"
+        },
+        {
+          "de": "Computer",
+          "image": "computer"
+        }
+      ]
+    },
+    {
+      "at": "doc",
+      "kind": "form",
+      "title": "Die Einladungskarte",
+      "instruction": "Read the card and fill in the boxes.",
+      "text": "Liebe Anna, am Samstag um sieben mache ich ein Fest. Kommst du? Bring bitte einen Salat mit. Liebe Grüße, Tom",
+      "fields": [
+        {
+          "label": "Für",
+          "answer": "Anna"
+        },
+        {
+          "label": "Von",
+          "answer": "Tom"
+        },
+        {
+          "label": "Wann?",
+          "answer": "Samstag, 7 Uhr (sieben)"
+        },
+        {
+          "label": "Was?",
+          "answer": "ein Fest"
+        },
+        {
+          "label": "Anna bringt",
+          "answer": "einen Salat"
+        }
+      ],
+      "own": "Deine Einladung"
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "notGerman": true,
+      "title": "Auf Deutsch, bitte",
+      "instruction": "Write the sentence in German.",
+      "items": [
+        {
+          "prompt": "Do you have time on Sunday?",
+          "answer": "Hast du am Sonntag Zeit?"
+        },
+        {
+          "prompt": "I cannot come, because I am ill.",
+          "answer": "Ich kann nicht kommen, denn ich bin krank."
+        },
+        {
+          "prompt": "Shall we bake a cake?",
+          "answer": "Wollen wir einen Kuchen backen?"
+        },
+        {
+          "prompt": "Dear Max, thank you for the invitation!",
+          "answer": "Lieber Max, danke für die Einladung!"
+        },
+        {
+          "prompt": "We eat cake and drink tea.",
+          "answer": "Wir essen Kuchen und trinken Tee."
+        }
+      ]
+    },
+    {
+      "at": "words",
+      "kind": "write",
+      "title": "Finde den Fehler",
+      "instruction": "Each line has one mistake with the verb's place or ending, Liebe or Lieber, or a fixed phrase. Write the line correctly.",
+      "items": [
+        {
+          "prompt": "Am Samstag ich habe Zeit.",
+          "answer": "Am Samstag habe ich Zeit."
+        },
+        {
+          "prompt": "Ich komme nicht, denn bin ich krank.",
+          "answer": "Ich komme nicht, denn ich bin krank."
+        },
+        {
+          "prompt": "Liebe Max, danke für die Einladung!",
+          "answer": "Lieber Max, danke für die Einladung!"
+        },
+        {
+          "prompt": "Tut mich leid.",
+          "answer": "Tut mir leid."
+        },
+        {
+          "prompt": "Wollt wir ins Kino gehen?",
+          "answer": "Wollen wir ins Kino gehen?"
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "say",
+      "title": "Sag es laut",
+      "instruction": "Say each sentence in German, three times.",
+      "items": [
+        {
+          "cue": "Invite a friend to your party on Saturday.",
+          "answer": "Kommst du am Samstag zu meiner Party?"
+        },
+        {
+          "cue": "Say that you are sorry.",
+          "answer": "Tut mir leid!"
+        },
+        {
+          "cue": "Say that you cannot come because you have to work.",
+          "answer": "Ich kann nicht kommen, denn ich muss arbeiten."
+        },
+        {
+          "cue": "Suggest Sunday.",
+          "answer": "Wie wäre es am Sonntag?"
+        },
+        {
+          "cue": "Wish someone fun.",
+          "answer": "Viel Spaß!"
+        }
+      ]
+    },
+    {
+      "at": "end",
+      "kind": "gaps",
+      "title": "Eine Nachricht von Maya",
+      "instruction": "Maya writes: „Ich mache am Sonntag ein Fest. Kommst du? Was bringst du mit?“ Answer her.",
+      "items": [
+        {
+          "before": "Liebe Maya,"
+        },
+        {
+          "before": "Ich komme gern, aber"
+        },
+        {
+          "before": "Ich bringe"
+        },
+        {
+          "before": "Bis bald!"
+        }
+      ],
+      "model": "Liebe Maya, ich komme gern, aber ich muss früh nach Hause. Ich bringe einen Salat mit. Bis bald!"
+    }
+  ]
+}

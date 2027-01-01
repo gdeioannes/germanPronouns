@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [1, 4] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Anruf beim Amt", "instruction": "Frau Keller ruft beim Amt an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Tag, hier ist das Amt. Was kann ich für Sie tun?",
+        "Guten Tag, hier spricht Frau Keller. Wie lange bleibt die Lindenstraße noch gesperrt?",
+        "Wegen des Regens dauert der Umbau leider zwei Wochen länger.",
+        "Gibt es denn eine Umleitung für den Bus?",
+        "Ja, während der Sperrung fährt er über die Hauptstraße.",
+        "Gut. Und der Bagger? Er fängt schon um sechs Uhr an, das ist zu früh!",
+        "Trotz der Genehmigung darf er erst ab sieben Uhr arbeiten. Ich sage es der Firma. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Das Ende von allem", "instruction": "Schreib die Gruppe mit dem Genitiv. Achte auf das -s.",
+      "head": ["Wort", "Das Ende …", "Wort", "Das Ende …"],
+      "rows": [
+        ["der Umbau", "das Ende des Umbaus", "die Sperrung", { "a": "das Ende der Sperrung" }],
+        ["der Streik", { "a": "das Ende des Streiks" }, "die Bauarbeiten", { "a": "das Ende der Bauarbeiten" }],
+        ["der Stau", { "a": "das Ende des Staus" }, "der Urlaub", { "a": "das Ende des Urlaubs" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["geschlossen", "des", "Laden", "Wegen", "Umbaus", "bleibt", "der", "."], "answer": "Wegen des Umbaus bleibt der Laden geschlossen." },
+        { "tiles": ["weiter", "Regens", "die", "des", "arbeiten", "Trotz", "Bauarbeiter", "."], "answer": "Trotz des Regens arbeiten die Bauarbeiter weiter." },
+        { "tiles": ["Hauptstraße", "der", "fährt", "Während", "Bus", "über", "die", "Sperrung", "der", "."], "answer": "Während der Sperrung fährt der Bus über die Hauptstraße." },
+        { "tiles": ["liegt", "nur", "Schutt", "eines", "Statt", "Gehwegs", "hier", "neuen", "."], "answer": "Statt eines neuen Gehwegs liegt hier nur Schutt." },
+        { "tiles": ["steht", "mir", "wessen", "dem", "Sag", ",", "Laden", "vor", "Auto", "."], "answer": "Sag mir, wessen Auto vor dem Laden steht." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Ärger in der Lindenstraße", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["wegen", "während", "statt", "trotz", "dass", "ob", "wessen", "von"],
+      "text": "Frau Keller ärgert sich. {1} des Staus vor der Baustelle kommt sie jeden Morgen zu spät ins Büro. {2} der ersten Stunde sieht sie schon dreimal auf die Uhr. Sie will wissen, wann die Straße wieder frei ist. {3} einer Antwort bekommt sie von der Stadt nur einen Zettel. Auf dem Schild steht „Gesperrt“, aber {4} des Schildes fahren viele Autos durch die Straße. Ein Nachbar sagt, {5} die Baustelle gar nicht so schlimm ist. Frau Keller fragt das Amt, {6} es eine Umleitung für den Bus gibt. Und {7} Auto steht da vor dem Haus? Es ist das Auto {8} der Firma.",
+      "answers": ["wegen", "während", "statt", "trotz", "dass", "ob", "wessen", "von"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu, mit dem Genitiv. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Weil es regnet, bleibt der Laden zu. → Wegen …", "answer": "Wegen des Regens bleibt der Laden zu." },
+        { "prompt": "Es gibt einen Streik, aber der Bus fährt. → Trotz …", "answer": "Trotz des Streiks fährt der Bus." },
+        { "prompt": "Die Schuhe von dem Bauleiter stehen im Fenster. → Die Schuhe …", "answer": "Die Schuhe des Bauleiters stehen im Fenster." },
+        { "prompt": "Im Urlaub ist der Laden zu. → Während …", "answer": "Während des Urlaubs ist der Laden zu." },
+        { "prompt": "Der Bus fährt nicht. Ich nehme ein Taxi. → Statt …", "answer": "Statt des Busses nehme ich ein Taxi." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Lena kommt zu spät", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Max", "de": "Wo bist du? Die Besprechung hat schon angefangen." },
+        { "who": "Lena", "de": "Wegen der Baustelle steht mein Bus seit zwanzig Minuten im Stau." },
+        { "who": "Max", "de": "Der Chef fragt schon nach dir." },
+        { "who": "Lena", "de": "Sag ihm bitte, dass ich komme. Ich steige hier aus und gehe zu Fuß." },
+        { "who": "Max", "de": "Aber es regnet! Du hast doch keine Jacke dabei." },
+        { "who": "Lena", "de": "Egal, ich gehe jetzt. Bis gleich!" }
+      ],
+      "items": [
+        { "de": "Lena geht den Rest zu Fuß.", "answer": true },
+        { "de": "Die Besprechung beginnt erst in einer Stunde.", "answer": false },
+        { "de": "Lena wird wahrscheinlich nass.", "answer": true },
+        { "de": "Der Chef weiß nicht, dass Lena fehlt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Nomen und dem Verb, das dazu passt.",
+      "left": ["den Verkehr", "die Straße", "den Bauplan", "das baufällige Haus", "den Termin"],
+      "right": ["verschieben", "genehmigen", "umleiten", "abreißen", "absperren"],
+      "answers": [2, 4, 1, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Baustelle", "cue": "Ein Platz in der Stadt, an dem man ein Haus oder eine Straße neu macht." },
+        { "de": "Umleitung", "cue": "Ein zweiter Weg für Autos und den Bus, wenn die Straße zu ist." },
+        { "de": "Bagger", "cue": "Eine große Maschine mit einem Arm, die Erde aus dem Boden holt." },
+        { "de": "Gerüst", "cue": "Metall an einer Wand, auf dem Männer hoch oben stehen und arbeiten." },
+        { "de": "Anwohner", "cue": "Ein Mensch, der direkt an der lauten Straße zu Hause ist." },
+        { "de": "Gehweg", "cue": "Hier laufen die Fußgänger, nicht die Autos." },
+        { "de": "Schutt", "cue": "Was von einem Haus bleibt, wenn es nicht mehr steht." },
+        { "de": "Stau", "cue": "Viele Autos stehen hintereinander, und nichts bewegt sich." },
+        { "de": "Streik", "cue": "Die Leute arbeiten nicht, weil sie mehr Geld wollen." },
+        { "de": "Genehmigung", "cue": "Ein Papier vom Amt: Damit darf man bauen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus du wird Sie, aus Sie wird du.",
+      "items": [
+        { "prompt": "Kannst du mir sagen, ob es eine Umleitung gibt?", "answer": "Können Sie mir sagen, ob es eine Umleitung gibt?" },
+        { "prompt": "Vielen Dank für Ihre Hilfe.", "answer": "Vielen Dank für deine Hilfe." },
+        { "prompt": "Bitte parke nicht auf dem Gehweg.", "answer": "Bitte parken Sie nicht auf dem Gehweg." },
+        { "prompt": "Haben Sie eine Genehmigung für den Umbau?", "answer": "Hast du eine Genehmigung für den Umbau?" },
+        { "prompt": "Ich melde mich bei dir, wenn die Straße wieder frei ist.", "answer": "Ich melde mich bei Ihnen, wenn die Straße wieder frei ist." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Der Bus fällt aus,", "options": ["wegen", "trotz"], "after": "des Streiks.", "answer": "wegen" },
+        { "before": "Die Bauarbeiter arbeiten weiter,", "options": ["trotz", "wegen"], "after": "des Regens.", "answer": "trotz" },
+        { "before": "", "options": ["Während", "Statt"], "after": "der Besprechung darf niemand telefonieren.", "answer": "Während" },
+        { "before": "", "options": ["Wessen", "Wer"], "after": "Schuhe stehen im Fenster?", "answer": "Wessen" },
+        { "before": "", "options": ["Statt", "Während"], "after": "eines Taxis nehmen wir den Bus.", "answer": "Statt" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler bei einem Artikel oder einer Endung. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Wegen des Umbau ist der Laden geschlossen.", "answer": "Wegen des Umbaus ist der Laden geschlossen." },
+        { "prompt": "Das ist die Tasche des Frau.", "answer": "Das ist die Tasche der Frau." },
+        { "prompt": "Während die Bauarbeiten ist die Straße gesperrt.", "answer": "Während der Bauarbeiten ist die Straße gesperrt." },
+        { "prompt": "Trotz des Streik fährt der Bus.", "answer": "Trotz des Streiks fährt der Bus." },
+        { "prompt": "Das Auto von meinen Vater ist neu.", "answer": "Das Auto von meinem Vater ist neu." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Entschuldige dich bei einem Freund: Du kommst zu spät, weil es einen Streik gibt.", "answer": "Wegen des Streiks komme ich leider zu spät." },
+        { "cue": "Erzähl einem Nachbarn: Es regnet, aber du gehst spazieren.", "answer": "Trotz des Regens gehe ich spazieren." },
+        { "cue": "Erzähl, was du im Urlaub nie machst.", "answer": "Während des Urlaubs schaue ich nie auf mein Handy." },
+        { "cue": "Du trinkst heute keinen Kaffee. Du trinkst einen Tee. Sag es in einem Satz.", "answer": "Statt eines Kaffees trinke ich heute einen Tee." },
+        { "cue": "Sag locker, wem das Auto gehört: deinem Bruder.", "answer": "Das ist das Auto von meinem Bruder." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Ist es in Ordnung, wenn eine Baustelle in der Stadt vier Jahre dauert? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Baustelle nicht vier Jahre dauern darf. Einerseits braucht die Stadt einen neuen Gehweg und neue Ampeln. Ein Beispiel: Herr Ernst hat wegen des Umbaus fast keine Kunden mehr. Deshalb sollte die Stadt den Geschäften während der Bauarbeiten helfen." }
+  ]
+}

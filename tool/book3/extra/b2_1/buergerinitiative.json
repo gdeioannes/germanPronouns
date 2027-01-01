@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 3], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Ein Anruf im Rathaus", "instruction": "Herr Kuhn ruft im Rathaus an. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Rathaus, hier spricht Frau Roth.",
+        "Guten Morgen, mein Name ist Kuhn. Ich rufe an, weil wir Unterschriften gegen den Plan gesammelt haben.",
+        "Gegen welchen Plan? Meinen Sie den Plan für die Straße am Park?",
+        "Ja, genau. Wir haben Angst vor dem Lärm, und die Bagger sollen alle Bäume entfernen.",
+        "Ich verstehe Ihre Sorge. Die Unterschriften können Sie bis Freitag im Rathaus abgeben.",
+        "Gut, dann komme ich am Donnerstag mit der ganzen Gruppe.",
+        "Vielen Dank für Ihren Anruf, Herr Kuhn. Auf Wiedersehen!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Verb zum Nomen", "instruction": "Ergänze das Verb oder das Nomen mit seiner Präposition.",
+      "head": ["Verb", "Nomen mit Präposition", "Wortgruppe"],
+      "rows": [
+        ["sich fürchten vor", "die Angst vor", "die Angst vor den Folgen"],
+        ["kritisieren", { "a": "die Kritik an" }, "die Kritik an dem Plan"],
+        ["fordern", { "a": "die Forderung nach" }, "die Forderung nach einer Abstimmung"],
+        [{ "a": "teilnehmen an" }, "die Teilnahme an", "die Teilnahme an der Demonstration"],
+        [{ "a": "bitten um" }, "die Bitte um", "die Bitte um Hilfe"]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["haben", "Lärms", "die", "Wegen", "eine", "Anwohner", "des", "Petition", "unterschrieben", "."], "answer": "Wegen des Lärms haben die Anwohner eine Petition unterschrieben." },
+        { "tiles": ["abgelehnt", "fordern", ",", "der", "Wir", "wird", "Plan", "dass", "."], "answer": "Wir fordern, dass der Plan abgelehnt wird." },
+        { "tiles": ["den", "Grund", "protestieren", "ist", "wir", ",", "der", "Das", "für", "."], "answer": "Das ist der Grund, für den wir protestieren." },
+        { "tiles": ["Sitzung", "ihm", "übergeben", "die", "wir", "Petition", "Nach", "der", "."], "answer": "Nach der Sitzung übergeben wir ihm die Petition." },
+        { "tiles": ["auf", "Welchen", "Einfluss", "Bürger", "den", "haben", "die", "Plan", "?"], "answer": "Welchen Einfluss haben die Bürger auf den Plan?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Seit Monaten im Widerstand", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["für", "nach", "wegen", "während", "an", "trotz", "vor", "auf"],
+      "text": "Frau Huber und ihre Nachbarn wehren sich seit Monaten gegen den Plan. Die Kritik {1} dem Bau am Stadtpark ist nicht neu. {2} des Lärms haben schon dreihundert Anwohner unterschrieben, und die Angst {3} den Folgen wächst. {4} der ganzen Sitzung im Rathaus blieb es vor der Tür friedlich. {5} des großen Widerstands hat der Rat den Plan trotzdem beschlossen. Unsere Forderung {6} einer neuen Abstimmung bleibt bestehen, und der Grund {7} unseren Protest ist klar: Die Bürger haben keinen Einfluss {8} den Plan.",
+      "answers": ["an", "wegen", "vor", "während", "trotz", "nach", "für", "auf"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Weil die Kosten so hoch sind, lehnt der Rat den Plan ab. → Wegen …", "answer": "Wegen der hohen Kosten lehnt der Rat den Plan ab." },
+        { "prompt": "Weil der Widerstand so groß ist, ändert der Rat den Plan. → Aufgrund …", "answer": "Aufgrund des großen Widerstands ändert der Rat den Plan." },
+        { "prompt": "Nachdem die Sitzung zu Ende war, gingen alle nach Hause. → Nach dem …", "answer": "Nach dem Ende der Sitzung gingen alle nach Hause." },
+        { "prompt": "die Forderung der Bürger nach einer Abstimmung → Die Bürger …", "answer": "Die Bürger fordern eine Abstimmung." },
+        { "prompt": "Obwohl es sehr stark regnete, kamen alle zur Demonstration. → Trotz …", "answer": "Trotz des starken Regens kamen alle zur Demonstration." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Vor dem Rathaus", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Herr Yilmaz", "de": "Wo bleibst du? Der Bürgermeister nimmt die Petition gleich an." },
+        { "who": "Max", "de": "Die Straße ist wegen der Demonstration gesperrt. Ich komme zu Fuß." },
+        { "who": "Herr Yilmaz", "de": "Frau Huber ist schon da. Sie hat das Megafon dabei." },
+        { "who": "Max", "de": "Oh nein. Hoffentlich macht sie keinen Ärger." },
+        { "who": "Herr Yilmaz", "de": "Die Polizei steht daneben und lacht. Bisher ist alles friedlich." },
+        { "who": "Max", "de": "Gut. Sag ihr bitte, sie soll das Megafon erst nach meiner Ankunft benutzen." }
+      ],
+      "items": [
+        { "de": "Max ist schon im Rathaus.", "answer": false },
+        { "de": "Die Petition ist noch nicht abgegeben.", "answer": true },
+        { "de": "Max möchte dabei sein, wenn Frau Huber das Megafon benutzt.", "answer": true },
+        { "de": "Die Polizei hat die Demonstration beendet.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Zwei Hälften eines Satzes", "instruction": "Zieh eine Linie zwischen den Hälften, die zusammen einen Satz ergeben.",
+      "left": ["Wegen der vielen Unterschriften", "Trotz des Regens", "Vor der Abstimmung", "Die Bürger haben Angst", "Herr Kuhn übt Kritik"],
+      "right": ["vor den Folgen des Baus", "muss der Rat noch einmal abstimmen", "an dem Plan der Stadt", "lesen wir den Plan noch einmal", "kamen alle zur Demonstration"],
+      "answers": [1, 4, 3, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Petition", "cue": "Viele Namen auf einer Liste, die man der Stadt gibt, wenn man etwas ändern will." },
+        { "de": "Beschluss", "cue": "Das steht fest, nachdem der Rat abgestimmt hat." },
+        { "de": "Einwand", "cue": "Dein Argument gegen einen Vorschlag, den du nicht gut findest." },
+        { "de": "Forderung", "cue": "Das, was die Bürger unbedingt haben wollen." },
+        { "de": "Plakat", "cue": "Ein großes Blatt Papier mit einer Nachricht, das man bei der Demonstration in der Hand trägt." },
+        { "de": "Megafon", "cue": "Damit spricht man so laut, dass alle auf der Straße es hören." },
+        { "de": "Gemeinde", "cue": "Eine kleine Stadt oder ein Dorf mit einem Bürgermeister." },
+        { "de": "Rathaus", "cue": "Dort arbeitet der Bürgermeister." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Wechsle die Form: Aus Sie wird du und aus du wird Sie, aus einem Nebensatz wird eine Wortgruppe und umgekehrt.",
+      "items": [
+        { "prompt": "Kannst du bitte die Petition unterschreiben? → Können …", "answer": "Können Sie bitte die Petition unterschreiben?" },
+        { "prompt": "Bevor wir abstimmen, lesen wir den Plan noch einmal. → Vor …", "answer": "Vor der Abstimmung lesen wir den Plan noch einmal." },
+        { "prompt": "Haben Sie Ihre Einwände schon abgegeben? → Hast …", "answer": "Hast du deine Einwände schon abgegeben?" },
+        { "prompt": "Trotz der vielen Proteste baut die Gemeinde weiter. → Obwohl es …", "answer": "Obwohl es viele Proteste gibt, baut die Gemeinde weiter." },
+        { "prompt": "Ich danke Ihnen für Ihre Teilnahme an der Demonstration. → Ich danke dir …", "answer": "Ich danke dir für deine Teilnahme an der Demonstration." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "", "options": ["Wegen", "Trotz"], "after": "des Regens blieben fast alle Anwohner zu Hause.", "answer": "Wegen" },
+        { "before": "Mein Interesse", "options": ["für", "an"], "after": "dem Bürgerbegehren wächst.", "answer": "an" },
+        { "before": "Die Bürger haben große Angst", "options": ["vor", "für"], "after": "den Folgen.", "answer": "vor" },
+        { "before": "Herr Kuhn sprach", "options": ["während", "nach"], "after": "der Demonstration ins Megafon, denn alle sollten ihn hören.", "answer": "während" },
+        { "before": "Die Forderung", "options": ["nach", "für"], "after": "einer neuen Abstimmung wird lauter.", "answer": "nach" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Herr Yilmaz hat Angst für den Folgen.", "answer": "Herr Yilmaz hat Angst vor den Folgen." },
+        { "prompt": "Trotz des Regen kamen alle zur Demonstration.", "answer": "Trotz des Regens kamen alle zur Demonstration." },
+        { "prompt": "Die Forderung für einer neuen Abstimmung wird lauter.", "answer": "Die Forderung nach einer neuen Abstimmung wird lauter." },
+        { "prompt": "Die Bürger wehren sich, weil die Kosten sind zu hoch.", "answer": "Die Bürger wehren sich, weil die Kosten zu hoch sind." },
+        { "prompt": "Nach die Sitzung haben wir die Petition übergeben.", "answer": "Nach der Sitzung haben wir die Petition übergeben." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, warum die Anwohner unterschrieben haben. Beginne mit „Wegen“.", "answer": "Wegen des Lärms haben die Anwohner unterschrieben." },
+        { "cue": "Sag dem Bürgermeister, was die Bürger von ihm verlangen.", "answer": "Die Bürger fordern eine neue Abstimmung über den Plan." },
+        { "cue": "Erkläre, wovor Herr Yilmaz Angst hat, wenn die Bagger kommen.", "answer": "Er hat Angst vor dem Lärm und vor den Folgen für den Park." },
+        { "cue": "Sag, was die Gruppe nach der Sitzung tut. Beginne mit „Nach“.", "answer": "Nach der Sitzung übergeben wir die Petition." },
+        { "cue": "Sag, dass die Demonstration auch bei schlechtem Wetter stattfindet. Beginne mit „Trotz“.", "answer": "Trotz des Regens findet die Demonstration statt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Sollen Bürger über große Pläne ihrer Stadt entscheiden? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass die Bürger über große Pläne ihrer Stadt entscheiden dürfen. Einerseits kennen die Anwohner ihre Straße besser als jeder Beschluss im Rathaus. Ein Beispiel: Wegen des Lärms hat Frau Huber dreihundert Unterschriften gesammelt, und der Bürgermeister musste zuhören. Deshalb halte ich die Forderung nach einer Abstimmung für berechtigt." }
+  ]
+}

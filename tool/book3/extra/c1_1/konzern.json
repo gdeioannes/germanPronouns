@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [4, 5, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Sitzung des Betriebsrats", "instruction": "Der Betriebsrat spricht über die Pausen. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Frau Ahrens: Guten Morgen, ich eröffne die Sitzung des Betriebsrats. Erster Punkt sind die Pausen der Mitarbeiter.",
+        "Herr Kuhn: Die Geschäftsleitung möchte die Pause um zehn Minuten verlängern. Wir sollten das in Betracht ziehen.",
+        "Frau Ahrens: Gibt es Einwände?",
+        "Herr Kuhn: Eine Frage: Tritt die Regelung sofort in Kraft?",
+        "Frau Ahrens: Nein, erst zum 1. Januar. Der Vorschlag kommt jetzt zur Abstimmung.",
+        "Herr Kuhn: Ich stimme zu.",
+        "Frau Ahrens: Dann ist der Vorschlag angenommen, und wir bringen den ersten Punkt zum Abschluss."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Ein Nomen, zwei Seiten", "instruction": "Schreib die fehlende Seite. Die erste Zeile zeigt dir das Muster.",
+      "head": ["jemand handelt", "es geschieht · es ist so"],
+      "rows": [
+        ["zur Anwendung bringen", "zur Anwendung kommen"],
+        [{ "a": "zum Abschluss bringen" }, "zum Abschluss kommen"],
+        ["zur Verfügung stellen", { "a": "zur Verfügung stehen" }],
+        ["in Kraft setzen", { "a": "in Kraft treten" }],
+        [{ "a": "zur Sprache bringen" }, "zur Sprache kommen"]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Schreib die Aussage mit Nomen und Funktionsverb oder mit einer Ersatzform des Passivs. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man stimmt morgen über den Plan ab. → Der Plan kommt …", "answer": "Der Plan kommt morgen zur Abstimmung." },
+        { "prompt": "Die Geschäftsleitung prüft den Antrag. → Die Geschäftsleitung unterzieht …", "answer": "Die Geschäftsleitung unterzieht den Antrag einer Prüfung." },
+        { "prompt": "Wir berücksichtigen die Wünsche des Betriebsrats. → Wir nehmen …", "answer": "Wir nehmen Rücksicht auf die Wünsche des Betriebsrats." },
+        { "prompt": "Man kann das Problem nicht so einfach lösen. → Das Problem lässt sich …", "answer": "Das Problem lässt sich nicht so einfach lösen." },
+        { "prompt": "Man hat den Mitarbeitern die Ergebnisse erklärt. → Die Mitarbeiter bekamen …", "answer": "Die Mitarbeiter bekamen die Ergebnisse erklärt." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Rundschreiben des Betriebsrats", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["tritt", "stellt", "zieht", "kommt", "bringt", "bekommen", "zu", "lässt"],
+      "text": "Die neue Pausenregelung {1} am 1. Januar in Kraft. Die Geschäftsleitung {2} den Mitarbeitern dafür einen weiteren Raum zur Verfügung. Sie {3} außerdem eine längere Mittagspause in Betracht. Dieser Vorschlag {4} nächste Woche zur Abstimmung. Der Betriebsrat {5} seine Bedenken zur Sprache, denn nicht jede Abteilung kann gleichzeitig eine Pause machen. Die Mitarbeiter {6} das Ergebnis per E-Mail zugeschickt. Rückfragen sind bis Freitag dem Betriebsrat {7} melden. Eine einfache Lösung {8} sich sicher finden.",
+      "answers": ["tritt", "stellt", "zieht", "kommt", "bringt", "bekommen", "zu", "lässt"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz mit der Ersatzform des Passivs. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Antrag muss bis Montag eingereicht werden. → Der Antrag ist …", "answer": "Der Antrag ist bis Montag einzureichen." },
+        { "prompt": "Das Problem kann leicht gelöst werden. → Das Problem lässt sich …", "answer": "Das Problem lässt sich leicht lösen." },
+        { "prompt": "Den Mitarbeitern wurde der Plan vorgelegt. → Die Mitarbeiter bekamen …", "answer": "Die Mitarbeiter bekamen den Plan vorgelegt." },
+        { "prompt": "Diese Entscheidung sollte gründlich vorbereitet werden! → Diese Entscheidung gehört …", "answer": "Diese Entscheidung gehört gründlich vorbereitet." },
+        { "prompt": "Man kann den Bericht flüssig lesen. → Der Bericht liest …", "answer": "Der Bericht liest sich flüssig." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Neue Regeln", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Lena",
+      "lines": [
+        { "who": "Maya", "de": "Mein Chef hat heute geschrieben: „Die Neuregelung tritt zum 1. Januar in Kraft.“ Was heißt das?" },
+        { "who": "Lena", "de": "Dass ab dem 1. Januar neue Regeln gelten. Was denn für welche?" },
+        { "who": "Maya", "de": "Die Zugangsdaten bekommen wir bis Freitag zugeschickt, und die Pausenzeiten sind ab dann selbst einzutragen." },
+        { "who": "Lena", "de": "Und wer erklärt euch das Programm?" },
+        { "who": "Maya", "de": "Keiner. Es soll sich von allein bedienen lassen, schreibt der Chef." },
+        { "who": "Lena", "de": "Dann wird euer Support bald viel zu tun haben." }
+      ],
+      "items": [
+        { "de": "In Mayas Firma gelten ab dem 1. Januar neue Regeln.", "answer": true },
+        { "de": "Die Zugangsdaten werden bis Montag zugeschickt.", "answer": false },
+        { "de": "Lena erwartet, dass viele Mitarbeiter Hilfe brauchen werden.", "answer": true },
+        { "de": "Eine Schulung erklärt den Mitarbeitern das Programm.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["in Frage stellen", "unter Druck setzen", "Rücksicht nehmen auf", "in Kraft treten", "zur Verfügung stellen"],
+      "right": ["anfangen, gültig zu sein", "Zweifel äußern, ob es richtig ist", "jemandem etwas geben, damit er es nutzen kann", "an die Wünsche anderer denken", "jemanden drängen, schnell zu handeln"],
+      "answers": [1, 4, 3, 0, 2] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Konzern", "cue": "Ein sehr großes Unternehmen mit vielen Firmen unter einem Dach." },
+        { "de": "Vorstand", "cue": "Diese Gruppe leitet eine große Firma und entscheidet über wichtige Dinge." },
+        { "de": "Protokoll", "cue": "Darin steht schriftlich, was in einer Sitzung gesagt und beschlossen wurde." },
+        { "de": "Ordner", "cue": "Darin sammelt man Papiere, und er steht im Regal." },
+        { "de": "Beamer", "cue": "Er wirft das Bild einer Präsentation an die Wand." },
+        { "de": "Fassade", "cue": "Die Außenseite eines Gebäudes, die man von der Straße sieht." },
+        { "de": "Zustimmung", "cue": "Das Ja, das man vor einer Entscheidung geben muss." },
+        { "de": "Befugnis", "cue": "Das Recht, etwas allein zu entscheiden, zum Beispiel Ausgaben zu genehmigen." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Wir lassen Ihnen die Preisliste per Post zugehen. (Nachricht an eine Kollegin, du) → Ich schicke dir …", "answer": "Ich schicke dir die Preisliste per Post." },
+        { "prompt": "Vorstand vertagt Entscheidung über Kaffeemaschine (Schlagzeile, als ganzer Satz) → Der Vorstand hat …", "answer": "Der Vorstand hat die Entscheidung über die Kaffeemaschine vertagt." },
+        { "prompt": "Der Vorschlag kommt am Montag zur Abstimmung. (Nachricht an eine Kollegin, du, mit „abstimmen“) → Am Montag …", "answer": "Am Montag stimmen wir über den Vorschlag ab." },
+        { "prompt": "Wir bringen Ihnen unseren Dank zum Ausdruck. (Zettel an eine Kollegin, du, mit „danken“) → Ich …", "answer": "Ich danke dir." },
+        { "prompt": "Schick mir bitte das Protokoll bis Freitag. (Mail an Frau Dr. Stark, Sie, sehr höflich) → Ich bitte Sie, …", "answer": "Ich bitte Sie, mir das Protokoll bis Freitag zuzuschicken." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Verordnung", "options": ["tritt", "kommt"], "after": "am 1. Januar in Kraft.", "answer": "tritt" },
+        { "before": "Die Geschäftsleitung", "options": ["bringt", "kommt"], "after": "den Vorschlag zur Abstimmung.", "answer": "bringt" },
+        { "before": "Die Mittel", "options": ["stehen", "stellen"], "after": "ab Montag zur Verfügung.", "answer": "stehen" },
+        { "before": "Das", "options": ["gehört", "lässt"], "after": "verboten!", "answer": "gehört" },
+        { "before": "Der neue Mitarbeiter", "options": ["bekommt", "wird"], "after": "den Schlüssel überreicht.", "answer": "bekommt" },
+        { "before": "Bei diesem Thema", "options": ["gilt", "geht"], "after": "es, Rücksicht auf den Betriebsrat zu nehmen.", "answer": "gilt" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik oder im Stil. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Neuregelung hat zum 1. Januar in Kraft getreten.", "answer": "Die Neuregelung ist zum 1. Januar in Kraft getreten." },
+        { "prompt": "Wir nehmen Bezug zu Ihrem Schreiben vom 12. Mai.", "answer": "Wir nehmen Bezug auf Ihr Schreiben vom 12. Mai." },
+        { "prompt": "Das Gerät lässt leicht bedienen.", "answer": "Das Gerät lässt sich leicht bedienen." },
+        { "prompt": "Die Mittel bringen ab Montag zur Verfügung.", "answer": "Die Mittel stehen ab Montag zur Verfügung." },
+        { "prompt": "Im Protokoll heißt es: Die Mitarbeiter kriegen die Ergebnisse zugeschickt.", "answer": "Im Protokoll heißt es: Die Mitarbeiter bekommen die Ergebnisse zugeschickt." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Eine neue Regelung beginnt am 1. Januar. Sag es im Stil einer Verordnung. Fang an: Die Regelung tritt …", "answer": "Die Regelung tritt zum 1. Januar in Kraft." },
+        { "cue": "Ihr habt noch keine Lösung, denkt aber über eine zweite Möglichkeit nach. Sag es mit „in Betracht“.", "answer": "Wir ziehen eine zweite Möglichkeit in Betracht." },
+        { "cue": "Du erklärst einer Kollegin, dass sie das Formular bis Freitag ausfüllen muss. Sag es mit „sein + zu“.", "answer": "Das Formular ist bis Freitag auszufüllen." },
+        { "cue": "Du sagst über ein Programm: Jeder kann es leicht bedienen. Sag es mit „lassen“.", "answer": "Das Programm lässt sich leicht bedienen." },
+        { "cue": "Jemand hat der neuen Mitarbeiterin die Zugangsdaten zugeschickt. Mach sie zum Subjekt, mit „bekommen“.", "answer": "Die neue Mitarbeiterin bekam die Zugangsdaten zugeschickt." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Sollte ein Protokoll aufschreiben, was wirklich gesagt wird? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich vertrete die Auffassung, dass" },
+        { "before": "Als Beleg führe ich an, dass" },
+        { "before": "Dagegen spricht allerdings, dass" },
+        { "before": "Ich komme daher zu dem Schluss, dass" }
+      ],
+      "model": "Ich vertrete die Auffassung, dass ein Protokoll auch Punkte nennen sollte, die keinem gefallen. Als Beleg führe ich an, dass die Kaffeemaschine sechs Monate lang nicht repariert wurde, weil in der Sitzung nur in schönen Worten von einer Prüfung die Rede war. Dagegen spricht allerdings, dass ein Protokoll alle Leute schützen muss, die in der Sitzung gesprochen haben. Ich komme daher zu dem Schluss, dass ein gutes Protokoll genau und höflich sein muss, aber nichts Wichtiges verschweigen darf." }
+  ]
+}

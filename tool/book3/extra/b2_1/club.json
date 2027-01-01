@@ -1,0 +1,114 @@
+{
+  "place": { "rule1": [0, 1], "rule2": [4, 6] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Am Eingang", "instruction": "Ein Gast möchte in den Club. Ordne die Zeilen von 1 bis 6.",
+      "lines": [
+        "Guten Abend! Darf ich bitte rein?",
+        "Guten Abend. Ihren Ausweis bitte. Hier wird nur eingelassen, wer über achtzehn ist.",
+        "Bitte sehr.",
+        "Danke, alles in Ordnung. Der Eintritt wird an der Kasse bezahlt.",
+        "Bis wann ist der Club eigentlich geöffnet?",
+        "Bis vier Uhr. Dann ist Sperrstunde. Viel Spaß!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Der Dativ bleibt Dativ", "instruction": "Schreib das Passiv ohne Subjekt. Die Person steht am Anfang.",
+      "head": ["mit man", "Passiv"],
+      "rows": [
+        ["Man hilft dir.", "Dir wird geholfen."],
+        ["Man dankt den Gästen.", { "a": "Den Gästen wird gedankt." }],
+        ["Man antwortete uns nicht.", { "a": "Uns wurde nicht geantwortet." }],
+        ["Man glaubt ihr nicht.", { "a": "Ihr wird nicht geglaubt." }],
+        ["Man gratulierte der Gewinnerin.", { "a": "Der Gewinnerin wurde gratuliert." }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["fotografiert", "dass", "weiß", "nicht", "wird", "hier", ",", "Ich", "."], "answer": "Ich weiß, dass hier nicht fotografiert wird." },
+        { "tiles": ["geholfen", "an", "wird", "Den", "der", "Garderobe", "Gästen", "."], "answer": "Den Gästen wird an der Garderobe geholfen." },
+        { "tiles": ["niemand", ",", "eingelassen", "Heute", "wird", "es", "weil", "voll", "ist", "."], "answer": "Heute wird niemand eingelassen, weil es voll ist." },
+        { "tiles": ["dass", "ihr", "sagt", ",", "Sie", "geglaubt", "nicht", "wird", "."], "answer": "Sie sagt, dass ihr nicht geglaubt wird." },
+        { "tiles": ["wird", "die", "Von", "aufgelegt", "Musik", "wem", "?"], "answer": "Von wem wird die Musik aufgelegt?" }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Nacht in Berlin", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Ihnen", "durch", "war", "Es", "wird", "von", "wurde", "ist"],
+      "text": "Berlin, Samstag, vier Uhr morgens. {1} wird im Club noch immer getanzt, obwohl die Sperrstunde bald beginnt. Die Musik wird {2} dem DJ aufgelegt, der schon seit Mitternacht spielt. Die Tür {3} bis vier Uhr geöffnet, danach wird niemand mehr eingelassen. Als wir ankamen, {4} die Bar schon geschlossen. Gestern {5} dort bis vier Uhr gefeiert, erzählt der Mann an der Bar. Hier {6} nicht fotografiert. Die Tür wird {7} einen Knopf geöffnet, den nur die Türsteher kennen. Wenn Sie ein Problem haben: An der Garderobe wird {8} geholfen.",
+      "answers": ["Es", "von", "ist", "war", "wurde", "wird", "durch", "Ihnen"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz neu. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man hat gestern bis sieben Uhr gefeiert. → Gestern wurde …", "answer": "Gestern wurde bis sieben Uhr gefeiert." },
+        { "prompt": "Man dankt dem DJ für die Musik. → Dem DJ …", "answer": "Dem DJ wird für die Musik gedankt." },
+        { "prompt": "Der Türsteher hat die Tür geöffnet. Sie bleibt bis vier Uhr so. → Jetzt ist die Tür …", "answer": "Jetzt ist die Tür geöffnet." },
+        { "prompt": "Der DJ legt die Musik auf. → Die Musik …", "answer": "Die Musik wird vom DJ aufgelegt." },
+        { "prompt": "Man antwortete mir an der Tür nicht. → An der Tür …", "answer": "An der Tür wurde mir nicht geantwortet." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "In der Schlange", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Maya",
+      "lines": [
+        { "who": "Jonas", "de": "Und? Seid ihr schon drin?" },
+        { "who": "Maya", "de": "Nein. Wir stehen seit zwei Stunden in der Schlange, und es wird nur ein Gast pro Minute eingelassen." },
+        { "who": "Jonas", "de": "Ich habe gehört, dass hier Sportschuhe verboten sind." },
+        { "who": "Maya", "de": "Stimmt. Vor uns ist gerade ein Mann in Sportschuhen abgewiesen worden." },
+        { "who": "Jonas", "de": "Dann zieh lieber die schwarzen Schuhe an." },
+        { "who": "Maya", "de": "Habe ich schon. Aber nach vier Uhr wird sowieso niemand mehr eingelassen." }
+      ],
+      "items": [
+        { "de": "Maya und Jonas stehen zusammen in der Schlange.", "answer": false },
+        { "de": "Maya trägt schon die richtigen Schuhe.", "answer": true },
+        { "de": "Vor Maya ist jemand nicht hereingelassen worden.", "answer": true },
+        { "de": "Die Schlange bewegt sich schnell.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen dem Nomen und dem Verb, das dazu passt.",
+      "left": ["die Tür", "die Musik", "den Eintritt", "den Dresscode", "die Gäste"],
+      "right": ["einlassen", "bezahlen", "öffnen", "beachten", "auflegen"],
+      "answers": [2, 4, 1, 3, 0] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Türsteher", "cue": "Er passt am Eingang auf und entscheidet, wer reinkommt." },
+        { "de": "Eintritt", "cue": "Das Geld, das man zahlt, bevor man in den Club geht." },
+        { "de": "Dresscode", "cue": "Die Regeln dafür, was man anziehen darf." },
+        { "de": "Garderobe", "cue": "Dort gibt man Jacke und Tasche ab." },
+        { "de": "Lautstärke", "cue": "Sie wird aufgedreht, und dann hört man die Musik bis auf die Straße." },
+        { "de": "Stempel", "cue": "Man bekommt ihn auf die Hand, wenn man bezahlt hat." },
+        { "de": "Schlange", "cue": "Viele Menschen warten hintereinander auf den Einlass." },
+        { "de": "Kopfhörer", "cue": "Man setzt sie auf die Ohren, und nur man selbst bekommt die Musik." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib den Satz in der anderen Form: Aus man wird das Passiv und umgekehrt, aus Sie wird du und umgekehrt.",
+      "items": [
+        { "prompt": "Hier dürfen keine Hunde mitgebracht werden. → Man …", "answer": "Man darf hier keine Hunde mitbringen." },
+        { "prompt": "Man darf nach zehn Uhr nicht mehr Ball spielen. → Nach zehn Uhr …", "answer": "Nach zehn Uhr darf nicht mehr Ball gespielt werden." },
+        { "prompt": "Bitte wirf hier keinen Abfall weg. → Bitte werfen …", "answer": "Bitte werfen Sie hier keinen Abfall weg." },
+        { "prompt": "Hier wird nachts nicht Fußball gespielt. → Nachts …", "answer": "Nachts spielt man hier nicht Fußball." },
+        { "prompt": "Bitte nehmen Sie Rücksicht auf die Nachbarn. → Bitte nimm …", "answer": "Bitte nimm Rücksicht auf die Nachbarn." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Die Bar", "options": ["ist", "wird"], "after": "bis vier Uhr geöffnet, danach ist Sperrstunde.", "answer": "ist" },
+        { "before": "Jeden Abend", "options": ["wird", "ist"], "after": "die Tür vom Türsteher geöffnet.", "answer": "wird" },
+        { "before": "Die Gäste werden", "options": ["vom", "durch den"], "after": "Türsteher begrüßt.", "answer": "vom" },
+        { "before": "Die Einladung wurde", "options": ["von", "durch"], "after": "einen Boten überbracht.", "answer": "durch" },
+        { "before": "", "options": ["Ich", "Mir"], "after": "wurde an der Tür nicht geantwortet.", "answer": "Mir" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Gestern es wurde lange gefeiert.", "answer": "Gestern wurde lange gefeiert." },
+        { "prompt": "Ich wurde an der Tür nicht geantwortet.", "answer": "Mir wurde an der Tür nicht geantwortet." },
+        { "prompt": "Am Wochenende werden bis morgens getanzt.", "answer": "Am Wochenende wird bis morgens getanzt." },
+        { "prompt": "Der Kuchen ist von Frau Huber mitgebracht geworden.", "answer": "Der Kuchen ist von Frau Huber mitgebracht worden." },
+        { "prompt": "Der Club wird seit zehn Uhr geöffnet.", "answer": "Der Club ist seit zehn Uhr geöffnet." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit einem Satz. Sprich ihn dreimal laut.",
+      "items": [
+        { "cue": "Sag, was in deiner Wohnung nicht gemacht wird.", "answer": "In meiner Wohnung wird nicht geraucht." },
+        { "cue": "Sag einem Gast, wo ihm geholfen wird: an der Garderobe.", "answer": "Ihnen wird an der Garderobe geholfen." },
+        { "cue": "Erkläre einem Freund, bis wann der Club offen ist: bis vier Uhr.", "answer": "Der Club ist bis vier Uhr geöffnet." },
+        { "cue": "Sag, wer in diesem Club die Musik macht.", "answer": "Die Musik wird von einem DJ aufgelegt." },
+        { "cue": "Sag, was am Samstag in den Clubs bis morgens passiert.", "answer": "Am Samstag wird bis morgens getanzt und gefeiert." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll ein Club Gäste abweisen dürfen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass ein Club nicht jeden einlassen muss. Einerseits wird ein Club von seinen Gästen gemacht, und die Stimmung wird durch Streit schnell zerstört. Ein Beispiel: Wer Streit sucht, wird vom Türsteher rausgeworfen, und das ist gut so. Deshalb halte ich strenge Regeln am Eingang für berechtigt, wenn sie für alle gelten." }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "place": { "rule1": [0, 1, 2], "rule2": [3, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Im Ordnungsamt", "instruction": "Frau Yilmaz versteht ihren Bescheid nicht. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Morgen, Herr Lang. Ich habe einen Bußgeldbescheid bekommen und verstehe ihn nicht.",
+        "Guten Morgen. Zeigen Sie mal. Wann wurde er Ihnen zugestellt?",
+        "Am Montag. Der Postbote hat das Datum auf den Umschlag geschrieben.",
+        "Dann läuft die Frist seit Montag. Sie können binnen zwei Wochen Einspruch einlegen.",
+        "Und wenn ich bis dahin nichts tue?",
+        "Dann wird der Bescheid unanfechtbar, und Sie müssen den Betrag zahlen.",
+        "Danke, dann schreibe ich noch heute. Auf Wiedersehen."
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Vom Verb zum Nomen", "instruction": "Schreib das Nomen mit Artikel. Die erste Zeile zeigt dir das Muster.",
+      "head": ["Verb", "Nomen", "Verb", "Nomen"],
+      "rows": [
+        ["zustellen", "die Zustellung", "prüfen", "die Prüfung"],
+        ["vollstrecken", { "a": "die Vollstreckung" }, "überschreiten", { "a": "die Überschreitung" }],
+        ["verhängen", { "a": "die Verhängung" }, "anhören", { "a": "die Anhörung" }],
+        ["nachzahlen", { "a": "die Nachzahlung" }, "auswerten", { "a": "die Auswertung" }]
+      ] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Verdichten", "instruction": "Mal wird aus dem Nebensatz eine Nominalgruppe, mal aus der Nominalgruppe ein Nebensatz. Der Anfang des neuen Satzes steht schon da.",
+      "items": [
+        { "prompt": "Weil man die Frist überschritten hat, wird ein Zuschlag fällig. → Wegen …", "answer": "Wegen der Überschreitung der Frist wird ein Zuschlag fällig." },
+        { "prompt": "Nachdem der Bescheid zugestellt worden war, begann die Frist. → Nach der …", "answer": "Nach der Zustellung des Bescheids begann die Frist." },
+        { "prompt": "Wenn der Betrag nicht gezahlt wird, droht die Vollstreckung. → Bei …", "answer": "Bei Nichtzahlung des Betrags droht die Vollstreckung." },
+        { "prompt": "Trotz des Einspruchs des Halters bleibt das Bußgeld bestehen. → Obwohl der Halter …", "answer": "Obwohl der Halter Einspruch eingelegt hat, bleibt das Bußgeld bestehen." },
+        { "prompt": "Um den Halter zu ermitteln, prüft das Amt das Kennzeichen. → Zur …", "answer": "Zur Ermittlung des Halters prüft das Amt das Kennzeichen." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Der Bescheid der Frau Yilmaz", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["Wegen", "binnen", "entgegen", "einlegen", "stattgefunden", "Trotz", "damit", "wird"],
+      "text": "Frau Yilmaz hat einen Bußgeldbescheid erhalten. {1} einer Überschreitung der Parkdauer soll sie 35 Euro zahlen. Die Zahlung hat {2} zwei Wochen zu erfolgen. Der Betrag ist {3} den Erwartungen von Frau Yilmaz weit höher als das Verwarnungsgeld. Sie will Einspruch {4}, denn eine Anhörung hat nie {5}. {6} aller Mängel im Verfahren bleibt das Amt hart. Sie sollte daher schnell handeln, {7} die Frist nicht versäumt wird. Hat sie Erfolg, {8} das Amt einlenken.",
+      "answers": ["Wegen", "binnen", "entgegen", "einlegen", "stattgefunden", "Trotz", "damit", "wird"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den Satz amtlich. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man stellt den Bescheid am 20. März zu. → Die Zustellung des Bescheids …", "answer": "Die Zustellung des Bescheids erfolgt am 20. März." },
+        { "prompt": "Man prüft den Widerspruch binnen vier Wochen. → Die Prüfung des Widerspruchs …", "answer": "Die Prüfung des Widerspruchs erfolgt binnen vier Wochen." },
+        { "prompt": "Am Montag hören wir den Halter an. → Am Montag findet …", "answer": "Am Montag findet die Anhörung des Halters statt." },
+        { "prompt": "Wenn man die Regel bricht, verhängt das Amt ein Bußgeld. → Bei Zuwiderhandlung …", "answer": "Bei Zuwiderhandlung verhängt das Amt ein Bußgeld." },
+        { "prompt": "Bitte lesen Sie das Schreiben. → Das Schreiben ist zur …", "answer": "Das Schreiben ist zur Kenntnis zu nehmen." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Der gelbe Umschlag", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Was war das für ein gelber Umschlag heute Morgen bei dir?" },
+        { "who": "Max", "de": "Vom Ordnungsamt. Ein Bescheid, am Montag zugestellt. Jetzt läuft die Frist." },
+        { "who": "Lena", "de": "Und worum geht es?" },
+        { "who": "Max", "de": "Um ein Bußgeld von zehn Euro. Ich soll es binnen zwei Wochen zahlen, sonst kommt ein Säumniszuschlag." },
+        { "who": "Lena", "de": "Dann zahl doch einfach. Das ist billiger als ein weiterer Brief von dir." },
+        { "who": "Max", "de": "Ich denke noch darüber nach. Schließlich ist der Bescheid ein Genuss, wenn man ihn als Nominalstil liest." }
+      ],
+      "items": [
+        { "de": "Bei verspäteter Zahlung würde Max mehr zahlen müssen.", "answer": true },
+        { "de": "Max hat den Betrag schon bezahlt.", "answer": false },
+        { "de": "Lena glaubt, ein weiterer Brief würde Max mehr kosten als das Bußgeld.", "answer": true },
+        { "de": "Der Bescheid wurde am Freitag zugestellt.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Was heißt das genau?", "instruction": "Zieh eine Linie zwischen der Wendung und ihrer einfachen Erklärung.",
+      "left": ["Die Frist beginnt mit der Zustellung.", "Ich bitte, von einem Säumniszuschlag abzusehen.", "nach pflichtgemäßem Ermessen", "Der Bescheid ist bestandskräftig.", "Mit der Zahlung sind alle Ansprüche abgegolten."],
+      "right": ["Man kann nichts mehr dagegen tun.", "Nach dem Zahlen darf das Amt nichts mehr fordern.", "Bitte verlangen Sie diese Extrazahlung nicht.", "so, wie das Amt es nach seinen Pflichten für richtig hält", "Ab dem Tag, an dem der Brief ankommt, läuft die Zeit."],
+      "answers": [4, 2, 3, 0, 1] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Bescheid", "cue": "Ein amtlicher Brief, in dem die Behörde ihre Entscheidung mitteilt." },
+        { "de": "Anhörung", "cue": "Vor der Entscheidung darf der Betroffene sich dazu äußern." },
+        { "de": "Nachfrist", "cue": "Noch ein paar Tage extra, wenn die erste Zeit schon vorbei ist." },
+        { "de": "Ermessen", "cue": "Der Spielraum, den eine Behörde hat, wenn das Gesetz ihr mehrere Wege lässt." },
+        { "de": "Parkuhr", "cue": "Sie steht am Straßenrand, man wirft Münzen ein und bekommt Zeit." },
+        { "de": "Politesse", "cue": "Sie geht die Straße entlang und schreibt falsch abgestellte Autos auf." },
+        { "de": "Bußgeld", "cue": "Die Summe, die man zahlen muss, wenn man eine Ordnungswidrigkeit begangen hat." },
+        { "de": "Halter", "cue": "Die Person, auf die ein Auto angemeldet ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Für einen anderen Leser", "instruction": "Schreib den Satz für den Leser in der Klammer. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Der Umschlag darf nicht weggeworfen werden. (Nachricht an einen Nachbarn, du) → Wirf …", "answer": "Wirf den Umschlag nicht weg." },
+        { "prompt": "Ich habe den Brief am Montag bekommen, und seitdem läuft die Frist. (Schreiben an das Amt, förmlich, mit „Zustellung“) → Die Frist läuft seit …", "answer": "Die Frist läuft seit der Zustellung des Bescheids am Montag." },
+        { "prompt": "Amt verhängt Bußgeld gegen Halter (Schlagzeile, als ganzer Satz) → Das Amt hat gegen …", "answer": "Das Amt hat gegen den Halter ein Bußgeld verhängt." },
+        { "prompt": "Sag mir bitte bis Montag, ob du Einspruch einlegst. (Brief eines Anwalts an seinen Mandanten, Sie) → Bitte teilen Sie mir …", "answer": "Bitte teilen Sie mir bis Montag mit, ob Sie Einspruch einlegen." },
+        { "prompt": "Bitte zeigen Sie mir Ihren Bescheid. (Lena spricht Max an, du) → Zeig mir …", "answer": "Zeig mir bitte deinen Bescheid." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Ohne Widerspruch wird der Bescheid", "options": ["bestandskräftig", "behördlich"], "after": ".", "answer": "bestandskräftig" },
+        { "before": "Die Behörde", "options": ["verhängt", "vollstreckt"], "after": "gegen den Halter ein Bußgeld von 35 Euro, weil er die Parkdauer überschritten hat.", "answer": "verhängt" },
+        { "before": "Die Anhörung", "options": ["findet", "erfolgt"], "after": "am Dienstag statt.", "answer": "findet" },
+        { "before": "Wer eine Straftat begeht, muss mit einer", "options": ["Geldstrafe", "Geldbuße"], "after": "rechnen.", "answer": "Geldstrafe" },
+        { "before": "Dem Halter werden die Kosten des Verfahrens", "options": ["auferlegt", "verhängt"], "after": ".", "answer": "auferlegt" },
+        { "before": "Wer zu spät zahlt, ist", "options": ["säumig", "unanfechtbar"], "after": ".", "answer": "säumig" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz steckt ein Fehler: in der Grammatik, im Stil oder im Wort. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Max macht fristgerecht Widerspruch gegen den Bescheid.", "answer": "Max legt fristgerecht Widerspruch gegen den Bescheid ein." },
+        { "prompt": "Der Betrag ist binnen zwei Wochen zu entrichtet.", "answer": "Der Betrag ist binnen zwei Wochen zu entrichten." },
+        { "prompt": "Sehr geehrte Damen und Herren, das Verwarnungsgeld ist hiermit beglichen. Tschüss, M. Yilmaz", "answer": "Sehr geehrte Damen und Herren, das Verwarnungsgeld ist hiermit beglichen. Mit freundlichen Grüßen, M. Yilmaz" },
+        { "prompt": "Nach Auswertung Ihre Angaben ist festzustellen, dass die Frist versäumt wurde.", "answer": "Nach Auswertung Ihrer Angaben ist festzustellen, dass die Frist versäumt wurde." },
+        { "prompt": "Das Amt verlangt außerdem ein Säumniszuschlag.", "answer": "Das Amt verlangt außerdem einen Säumniszuschlag." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein bis zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Du hast einen Bußgeldbescheid bekommen. Sag einer Freundin, bis wann du Einspruch einlegen kannst. Fang an: Ich kann …", "answer": "Ich kann binnen zwei Wochen nach der Zustellung Einspruch einlegen." },
+        { "cue": "Erkläre einem Kind den Satz „Der Betrag ist binnen zwei Wochen zu entrichten“.", "answer": "Das heißt: Du musst das Geld in zwei Wochen zahlen." },
+        { "cue": "Erkläre den Unterschied zwischen Anhörung und Bescheid.", "answer": "Bei der Anhörung darf man sich äußern; im Bescheid steht dann die Entscheidung des Amtes." },
+        { "cue": "Ein Amtsbrief sagt: „Bei Zuwiderhandlung wird ein Bußgeld verhängt.“ Sag es im Alltagsdeutsch.", "answer": "Wenn du dich nicht an die Regel hältst, musst du zahlen." },
+        { "cue": "Ein Nachbar hat heute einen gelben Umschlag bekommen. Sag ihm, was er damit tun soll und warum.", "answer": "Wirf den Umschlag nicht weg, denn das Datum darauf zeigt, wann die Frist begonnen hat." }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Position", "instruction": "Lohnt es sich, wegen zehn Euro zu widersprechen? Schreib vier Sätze.",
+      "items": [
+        { "before": "Meine These lautet:" },
+        { "before": "Dafür spricht, dass" },
+        { "before": "Einwenden lässt sich, dass" },
+        { "before": "Daraus folgt:" }
+      ],
+      "model": "Meine These lautet: Wegen zehn Euro lohnt sich ein Widerspruch in der Regel nicht. Dafür spricht, dass Max aus Prinzip widersprochen hat und am Ende 63,50 Euro statt zehn zahlen sollte, und dazu kommt viel Zeit. Einwenden lässt sich, dass ein Bescheid, der zu Unrecht kommt, auch bei einem kleinen Betrag nicht einfach akzeptiert werden muss, weil das Amt sonst nie einen Fehler zugeben müsste. Daraus folgt: Wer sicher im Recht ist, darf widersprechen, sollte aber vorher abwägen, ob es sich lohnt." }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "place": { "rule1": [0, 2], "rule2": [4, 5] },
+  "extra": [
+    { "at": "story", "kind": "order", "title": "Die erste Nacht in der Schule", "instruction": "Eine Frau kommt in die Notunterkunft. Ordne die Zeilen von 1 bis 7.",
+      "lines": [
+        "Guten Abend und willkommen. Wie ist Ihr Name, bitte?",
+        "Eder, Martha Eder. Ich wohne in der Altstadt.",
+        "Dann wurden Sie heute Nachmittag evakuiert. Hier in der Schule sind Sie in Sicherheit.",
+        "Danke. Ich hatte solche Angst, als die Sirene heulte.",
+        "Das kann ich verstehen. Ihr Bett wird gerade gemacht. Möchten Sie einen Tee?",
+        "Gern. Und wann geht das Wasser zurück?",
+        "Das wissen wir noch nicht. Bleiben Sie ruhig, Frau Eder. Gute Nacht!"
+      ] },
+    { "at": "rule1", "kind": "grid", "title": "Eine Sache, mehrere Sachen", "instruction": "Schreib die fehlenden Formen. Achte auf wird, werden, wurde und wurden.",
+      "head": ["eine Sache jetzt", "mehrere Sachen jetzt", "eine Sache früher", "mehrere Sachen früher"],
+      "rows": [
+        ["die Brücke wird gebaut", "die Brücken werden gebaut", "die Brücke wurde gebaut", "die Brücken wurden gebaut"],
+        ["das Haus wird gesperrt", { "a": "die Häuser werden gesperrt" }, { "a": "das Haus wurde gesperrt" }, { "a": "die Häuser wurden gesperrt" }],
+        [{ "a": "das Boot wird gerettet" }, "die Boote werden gerettet", { "a": "das Boot wurde gerettet" }, "die Boote wurden gerettet"],
+        ["das Dach wird repariert", { "a": "die Dächer werden repariert" }, "das Dach wurde repariert", { "a": "die Dächer wurden repariert" }]
+      ] },
+    { "at": "a", "kind": "build", "title": "Sätze bauen", "instruction": "Ordne die Wörter zu einem Satz. Das Komma ist ein eigenes Wort.",
+      "items": [
+        { "tiles": ["gesperrt", "die", "Wegen", "Altstadt", "wurde", "Hochwassers", "des", "."], "answer": "Wegen des Hochwassers wurde die Altstadt gesperrt." },
+        { "tiles": ["wurde", "Helfer", "obwohl", "zerstört", "Der", ",", "kamen", "viele", "Keller", "."], "answer": "Der Keller wurde zerstört, obwohl viele Helfer kamen." },
+        { "tiles": ["neue", "werden", "Trotz", "Kosten", "gekauft", "der", "Pumpen", "."], "answer": "Trotz der Kosten werden neue Pumpen gekauft." },
+        { "tiles": ["fahren", "zerstört", "Weil", "Brücke", "keine", ",", "Autos", "wurde", "die", "mehr", "."], "answer": "Weil die Brücke zerstört wurde, fahren keine Autos mehr." },
+        { "tiles": ["viele", "Nacht", "gebracht", "wurden", "Während", "Sandsäcke", "der", "."], "answer": "Während der Nacht wurden viele Sandsäcke gebracht." }
+      ] },
+    { "at": "a", "kind": "bank", "title": "Eine Nacht am Deich", "instruction": "Schreib jedes Wort aus dem Kasten in die passende Lücke.",
+      "bank": ["obwohl", "Trotz", "deshalb", "wurden", "Wegen", "von", "trotzdem", "weil"],
+      "text": "Liebe Lena, die Nacht war lang. {1} des starken Regens stieg der Pegel immer höher, und um zwölf Uhr {2} viele Familien evakuiert. {3} der späten Stunde kamen noch mehr Helfer an den Deich. Sie arbeiteten weiter, {4} sie den Nachbarn helfen wollten. Die letzten Sandsäcke wurden {5} Vroni und ihren Freunden gefüllt. Der Keller von Frau Eder ist vollgelaufen, {6} sie ihn mit Sandsäcken geschützt hatte. Das Wasser ist noch trüb und gefährlich, {7} bleibt die Brücke gesperrt. Es war eine lange Nacht, {8} sind wir stolz. Dein Max",
+      "answers": ["Wegen", "wurden", "Trotz", "weil", "von", "obwohl", "deshalb", "trotzdem"] },
+    { "at": "a", "kind": "write", "cols": 1, "title": "Sag es anders", "instruction": "Schreib den neuen Satz. Der Anfang steht schon da.",
+      "items": [
+        { "prompt": "Man rettet die Kinder mit einem Boot. → Die Kinder …", "answer": "Die Kinder werden mit einem Boot gerettet." },
+        { "prompt": "Obwohl es stark regnet, arbeiten die Helfer weiter. → Trotz …", "answer": "Trotz des starken Regens arbeiten die Helfer weiter." },
+        { "prompt": "Weil das Hochwasser kommt, bleibt die Schule zu. → Wegen …", "answer": "Wegen des Hochwassers bleibt die Schule zu." },
+        { "prompt": "Die Feuerwehr pumpt die Keller ab. → Die Keller …", "answer": "Die Keller werden von der Feuerwehr abgepumpt." },
+        { "prompt": "Das Wasser hat die Brücke weggespült. → Die Brücke wurde …", "answer": "Die Brücke wurde vom Wasser weggespült." }
+      ] },
+    { "at": "b", "kind": "chat", "title": "Nach der Warnung", "instruction": "Lies den Chat. Kreuze an: richtig oder falsch?",
+      "me": "Max",
+      "lines": [
+        { "who": "Lena", "de": "Max, ich habe die Nachrichten gesehen. Ist dein Keller auch betroffen?" },
+        { "who": "Max", "de": "Ja, leider. Um vier Uhr wurden wir gewarnt, um sechs stand das Wasser schon im Keller." },
+        { "who": "Lena", "de": "Und dein Auto?" },
+        { "who": "Max", "de": "Das steht sicher bei Frau Huber. Sie hat es gestern noch geholt, trotz des Regens." },
+        { "who": "Lena", "de": "Brauchst du Hilfe? Ich kann heute Abend kommen." },
+        { "who": "Max", "de": "Das ist nett von dir, aber die Brücke wurde gesperrt. Du kommst nicht zu mir." }
+      ],
+      "items": [
+        { "de": "Max wurde vor dem Wasser gewarnt.", "answer": true },
+        { "de": "Das Auto steht im Keller.", "answer": false },
+        { "de": "Lena kann heute Abend nicht zu Max kommen.", "answer": true },
+        { "de": "Die Brücke ist noch offen.", "answer": false }
+      ] },
+    { "at": "b", "kind": "match", "title": "Wörter, die zusammengehören", "instruction": "Zieh eine Linie zwischen den Wörtern, die zusammen passen.",
+      "left": ["das Wasser aus dem Keller", "die Brücke für Autos", "die Familien", "die Häuser mit Sandsäcken", "die Bürger mit der Sirene"],
+      "right": ["evakuieren", "schützen", "abpumpen", "warnen", "sperren"],
+      "answers": [2, 4, 0, 1, 3] },
+    { "at": "b", "kind": "cross", "title": "Kreuzworträtsel", "instruction": "Lies die Hinweise. Schreib die Wörter ohne der, die, das ins Gitter.",
+      "words": [
+        { "de": "Pegel", "cue": "Die Zahl sagt, wie hoch das Wasser im Fluss steht." },
+        { "de": "Deich", "cue": "Eine hohe Wand aus Erde am Fluss; hinter ihr sind die Häuser sicher." },
+        { "de": "Sirene", "cue": "Sie heult laut, wenn Gefahr kommt." },
+        { "de": "Schlamm", "cue": "Nach dem Wasser liegt er nass und braun im Keller." },
+        { "de": "Pumpe", "cue": "Sie bringt das Wasser aus dem Keller nach draußen." },
+        { "de": "Sandsack", "cue": "Viele davon liegen am Fluss und halten das Wasser zurück." },
+        { "de": "Helfer", "cue": "Wer in der Nacht am Fluss arbeitet und kein Geld dafür bekommt." },
+        { "de": "Schaufel", "cue": "Damit gräbt man Erde oder Schlamm weg." },
+        { "de": "Feuerwehr", "cue": "Sie kommt im roten Auto und rettet die Leute." },
+        { "de": "Schaden", "cue": "So nennt man das, was nach dem Wasser kaputt ist." }
+      ] },
+    { "at": "doc", "kind": "write", "cols": 1, "title": "Formell oder locker?", "instruction": "Schreib jeden Satz neu. Die Klammer sagt, für wen oder wo du ihn schreibst.",
+      "items": [
+        { "prompt": "Wegen dem Regen ist der Keller vollgelaufen. (für die Zeitung)", "answer": "Wegen des Regens ist der Keller vollgelaufen." },
+        { "prompt": "Geh bitte nicht ans Ufer und bleib ruhig! (jetzt mit Sie)", "answer": "Gehen Sie bitte nicht ans Ufer und bleiben Sie ruhig!" },
+        { "prompt": "Ist Ihr Keller betroffen? Brauchen Sie eine Pumpe? (jetzt mit du)", "answer": "Ist dein Keller betroffen? Brauchst du eine Pumpe?" },
+        { "prompt": "Man hat gestern die Altstadt gesperrt. (für die Zeitung) → Gestern wurde …", "answer": "Gestern wurde die Altstadt gesperrt." },
+        { "prompt": "Bitte ruft die Feuerwehr an, wenn euer Keller vollgelaufen ist. (jetzt mit Sie)", "answer": "Bitte rufen Sie die Feuerwehr an, wenn Ihr Keller vollgelaufen ist." }
+      ] },
+    { "at": "words", "kind": "circle", "title": "Welches Wort passt?", "instruction": "Kreise das Wort ein, das zum Satz passt.",
+      "items": [
+        { "before": "Vor hundert Jahren", "options": ["wird", "wurde"], "after": "der Deich gebaut.", "answer": "wurde" },
+        { "before": "", "options": ["Wegen", "Trotz"], "after": "der Sirene gehen manche Leute noch ans Ufer.", "answer": "Trotz" },
+        { "before": "Das Wasser fällt schnell,", "options": ["deshalb", "trotzdem"], "after": "bleibt die Brücke noch gesperrt.", "answer": "trotzdem" },
+        { "before": "Die Sandsäcke wurden", "options": ["von", "durch"], "after": "den Helfern gefüllt.", "answer": "von" },
+        { "before": "Die Straße bleibt wegen", "options": ["des", "der"], "after": "Hochwassers gesperrt.", "answer": "des" }
+      ] },
+    { "at": "words", "kind": "write", "cols": 1, "title": "Finde den Fehler", "instruction": "In jedem Satz ist ein Fehler. Schreib den Satz richtig.",
+      "items": [
+        { "prompt": "Die Brücke wurde gestern zerstören.", "answer": "Die Brücke wurde gestern zerstört." },
+        { "prompt": "Die Häuser wurde von der Feuerwehr geschützt.", "answer": "Die Häuser wurden von der Feuerwehr geschützt." },
+        { "prompt": "Wegen des Regen sind die Straßen nass.", "answer": "Wegen des Regens sind die Straßen nass." },
+        { "prompt": "Obwohl der Pegel steigt, die Helfer arbeiten weiter.", "answer": "Obwohl der Pegel steigt, arbeiten die Helfer weiter." },
+        { "prompt": "Die Kinder wurden von die Feuerwehr gerettet.", "answer": "Die Kinder wurden von der Feuerwehr gerettet." }
+      ] },
+    { "at": "end", "kind": "say", "title": "Sag es laut", "instruction": "Löse jede Aufgabe mit ein oder zwei Sätzen. Sprich sie dreimal laut.",
+      "items": [
+        { "cue": "Erzähl, was in einer Nacht am Deich gemacht wird.", "answer": "In der Nacht werden Sandsäcke gefüllt und zum Deich gebracht." },
+        { "cue": "Dein Nachbar fragt, warum die Brücke gesperrt ist. Sag ihm den Grund.", "answer": "Die Brücke ist wegen des Hochwassers gesperrt." },
+        { "cue": "Erzähl, was nach dem Hochwasser in der Altstadt gemacht wurde.", "answer": "Die Keller wurden abgepumpt, und die Brücke wurde repariert." },
+        { "cue": "Du bist gestern bei Regen spazieren gegangen, und alle sind überrascht. Erkläre, dass dir der Regen egal war.", "answer": "Ich bin trotz des Regens spazieren gegangen." },
+        { "cue": "Du rufst bei der Feuerwehr an. Sag, dass dein Keller voll ist, und frag nach der Pumpe.", "answer": "Mein Keller ist vollgelaufen. Wann wird eine Pumpe gebracht?" }
+      ] },
+    { "at": "end", "kind": "gaps", "title": "Deine Meinung", "instruction": "Soll eine Stadt viel Geld für den Schutz vor Hochwasser ausgeben? Schreib vier Sätze.",
+      "items": [
+        { "before": "Ich finde, dass" },
+        { "before": "Einerseits" },
+        { "before": "Ein Beispiel:" },
+        { "before": "Deshalb" }
+      ],
+      "model": "Ich finde, dass eine Stadt viel Geld für den Schutz vor dem Wasser ausgeben soll. Einerseits kostet ein Deich sehr viel, und nicht jeder zahlt gern dafür. Ein Beispiel: Nach dem Hochwasser wurden in der Altstadt viele Keller zerstört, und der Schaden war größer als die Kosten. Deshalb ist es besser, die Häuser früh zu schützen." }
+  ]
+}
