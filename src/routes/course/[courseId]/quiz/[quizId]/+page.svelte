@@ -989,6 +989,7 @@
 		{:else if quiz.type === 'speaking'}
 			<SpeakingQuiz
 				{quiz}
+				chapters={data.speakChapters}
 				courseId={course.id}
 				learnLocale={course.learnLocale}
 				uiLang={lang.local ?? course.uiLang}

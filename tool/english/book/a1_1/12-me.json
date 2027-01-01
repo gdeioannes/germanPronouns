@@ -1490,7 +1490,25 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: preséntate, di de dónde eres y qué tienes, y hazle dos preguntas. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: preséntate, di de dónde eres y qué tienes, y hazle dos preguntas. Cuatro minutos.",
+		"focus": {
+			"topic": "Esto soy yo: presentarme con am, have y do, y hacer del mismo verbo una afirmación, una negación y una pregunta.",
+			"material": "Eres alguien que conozco en el mercado de Pike Place, en Seattle. Pregunta para que yo elija entre am, have y do: Are you hungry? Do you have a car? Do you like fruit? How old are you? Do you have brothers or sisters? What do you do? Tres veces toma una frase mía y pide la negación y la pregunta (You said: I have a brother. Now say it with not. Now ask me.). Al final espera a que yo te haga dos preguntas a ti y contéstalas.",
+			"points": [
+				"am, have o do: I am hungry. I have a car. Do you like it?",
+				"Con el mismo verbo: afirmación, negación y pregunta"
+			],
+			"words": [
+				"I am",
+				"I have",
+				"Do you",
+				"I don't have",
+				"hungry",
+				"thirsty",
+				"years old",
+				"And you?"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Dos vecinos en una parada de autobús: escucha y escribe cada dato, una hora, un número o una palabra."

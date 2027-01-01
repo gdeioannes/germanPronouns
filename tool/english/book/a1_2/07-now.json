@@ -1515,7 +1515,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: cuéntale qué estás haciendo ahora mismo y pregúntale qué hace ella. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: cuéntale qué estás haciendo ahora mismo y pregúntale qué hace ella. Cuatro minutos.",
+		"focus": {
+			"topic": "Ahora mismo y siempre: lo que estoy haciendo en este momento y lo que hago todos los días.",
+			"material": "Eres un amigo que me llama por teléfono; yo estoy en un parque. Pregunta: Where are you? What are you doing right now? What are you wearing? Are you sitting or walking? Is it raining? Luego describe a tres personas del parque con un error a propósito (A man is swimming on a bench.) y espera a que yo lo corrija (He isn't swimming. He's sitting.). Después cambia a lo de siempre, para que yo elija el tiempo: What do you usually do on Sundays? Do you work today? Where do you work? Mezcla ahora y siempre en las últimas cuatro preguntas.",
+			"points": [
+				"El presente continuo: I'm walking. She isn't running. What are you doing?",
+				"I work (siempre) o I am working (ahora)",
+				"La -ing bien escrita: taking, sitting, running"
+			],
+			"words": [
+				"right now",
+				"I'm walking",
+				"is sitting",
+				"isn't",
+				"What are you doing?",
+				"usually",
+				"every day",
+				"bench",
+				"duck"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Sara llama a su hermano Dan: él cocina, el perro come pan y ella espera en la calle. Escúchalos una vez enteros y apunta qué hace cada uno."

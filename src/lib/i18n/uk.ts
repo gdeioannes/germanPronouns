@@ -1595,6 +1595,12 @@ export const UK: Record<string, string> = {
 		"Ця вправа проходить у твоєму власному ШІ-помічнику, у голосовому режимі, близько {min} хв. Скопіюй запит, встав його туди і виконуй інструкції.",
 	"Start by describing this picture — your assistant will ask you to.":
 		"Почни з опису цього малюнка: помічник тебе про це попросить.",
+	"Here from the book? Pick your chapter: each one has its own conversation.":
+		"Ви прийшли з книжки? Оберіть свій розділ: у кожного своя розмова.",
+	"Book chapter":
+		"Розділ книжки",
+	"No chapter":
+		"Без розділу",
 	"The tutor listens for:":
 		"Репетитор звертає увагу на:",
 	"Copied":

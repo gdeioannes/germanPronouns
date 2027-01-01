@@ -789,7 +789,31 @@
 				"intro": "Ein Essay über Hannah Arendt und den Eichmann-Prozess. Der Text wird dir vorgelesen. Achte auf das Wort Pflicht: Es fällt zweimal, einmal bei Eichmann, einmal bei Arendt. Was meint es jeweils?"
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Sag denselben Satz dreimal, verschieb ein Wörtchen und erkläre den Unterschied."
+				"intro": "Kurze Aussagen mit dem Tutor. Sag denselben Satz dreimal, verschieb ein Wörtchen und erkläre den Unterschied.",
+				"focus": {
+					"mode": "interview",
+					"topic": "One sentence said three times with one small word moved, and the difference explained; duty and inclination over coffee and cake.",
+					"material": "Scene: a café, the talk turns to Kant. We use Sie. Five rounds, one at a time. In each, give me a plain sentence and a focus word, and ask me to say the sentence three times with the word in three places and to explain what changes: (1) Ich habe den Kuchen bezahlt. + nur; (2) Er hat heute angerufen. + ausgerechnet; (3) Sie hat mit zwanzig studiert. + erst (and then once with nur: what is the difference?); (4) Das hat der Chef gewusst. + selbst; (5) Wir haben über Geld gesprochen. + auch. Then two abstract questions to answer in one long sentence each, with the right article for every abstract noun: Handelt man aus Pflicht oder aus Neigung, wenn man die Wahrheit sagt? Ist Gesinnung wichtiger als die Tat?",
+					"points": [
+						"Focus words that steer the sentence: nur, erst, ausgerechnet, selbst, auch, gerade",
+						"erst is not nur: erst mit zwanzig (late) / nur mit zwanzig",
+						"The article of abstract nouns: die Pflicht, die Neigung, die Gesinnung, der Wille, das Gewissen"
+					],
+					"words": [
+						"ausgerechnet",
+						"erst",
+						"nur",
+						"selbst",
+						"die Pflicht",
+						"die Neigung",
+						"die Gesinnung"
+					],
+					"criteria": [
+						"the position of the focus word",
+						"the meaning the new position gives",
+						"the article of the abstract noun"
+					]
+				}
 			},
 			"canDo": [
 				"den Artikel abstrakter Wörter kennen",
@@ -2094,7 +2118,26 @@
 				"intro": "Eine Erzählung, vorgelesen: Anton und sein Koffer. Hör auf das, was nicht gesagt wird („Das ist mein Kanada“), und sag nach jedem Absatz, was gemeint ist."
 			},
 			"speak": {
-				"intro": "Gespräch mit dem Tutor. Er ist dein Gast, und er soll gehen. Versuch es, ohne es zu sagen."
+				"intro": "Gespräch mit dem Tutor. Er ist dein Gast, und er soll gehen. Versuch es, ohne es zu sagen.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Saying one thing and doing another: getting a guest to leave without ever saying so.",
+					"material": "Scene: my dining room, late in the evening. You are my guest, Herr Vogel, who has had a wonderful time and does not notice hints; we use Sie. Your role: stay seated, start new topics, pour yourself another glass, and take my first hints literally (\"Es ist schon spät.\" - \"Ja, wie schnell die Zeit vergeht! Erzählen Sie doch noch …\"). Give way only to a hint that is both polite and unmistakable. Twice say something yourself that does something other than what it says (a request dressed as a question, a reproach dressed as praise) and ask me afterwards what you were really doing. Once make a pun and see whether I notice.\nMy role: never say \"Gehen Sie bitte\"; imply, understate (Das war nicht unklug. Es ist nicht mehr ganz früh.), and answer your pun with one of my own.",
+					"points": [
+						"What a sentence does, not what it says: Es ist schon spät. = a request to leave",
+						"Understatement with a litotes: nicht unklug, nicht gerade früh, nicht ganz ohne",
+						"Making and catching a pun"
+					],
+					"words": [
+						"der Gast",
+						"aufhalten",
+						"Es ist schon spät.",
+						"Morgen muss ich früh raus.",
+						"nicht gerade",
+						"nicht unklug",
+						"die Garderobe"
+					]
+				}
 			},
 			"canDo": [
 				"hören, was ein Satz tut",
@@ -3433,7 +3476,24 @@
 				"intro": "Eine Reportage über einen Bescheid, den niemand versteht. Achte auf die gewichtigen Wendungen (in Abzug bringen, von einer Verzinsung absehen) und sag jede in schlichtem Deutsch."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Du bist der Bürgermeister. Erkläre, warum nichts geschah, ohne schlichtes Verb."
+				"intro": "Kurze Aussagen mit dem Tutor. Du bist der Bürgermeister. Erkläre, warum nichts geschah, ohne schlichtes Verb.",
+				"focus": {
+					"topic": "The mayor explains why the pothole is still there, without a single plain verb.",
+					"material": "Scene: a press briefing in the town hall. You are a sharp local journalist, Frau Vogel; I am the mayor, and the pothole in the main street has been there for two years. We use Sie.\nYour role: ask blunt questions (Warum ist nichts passiert? Wer hat das entschieden? Wann wird repariert?); ask at least two with a false presupposition (Sie wussten also seit 2023 davon? Der Stadtrat hat das abgelehnt?); and after three of my answers say \"Und ohne Floskel?\" so that I have to say the same thing with one plain verb.\nMy role: answer in weighty phrases only (in Angriff nehmen, auf den Weg bringen, zur Sprache bringen, in Erwägung ziehen, Rechnung tragen, jemandem zugutekommen), keep the fixed phrases exactly as they are, correct the false presuppositions, and unpack each phrase into a plain verb when asked.",
+					"points": [
+						"Plain verb and weighty phrase: anfangen / in Angriff nehmen; besprechen / zur Sprache bringen; erwägen / in Erwägung ziehen",
+						"Phrases with a dative person: jemandem zugutekommen, jemandem Rechnung tragen",
+						"A fixed phrase stays fixed: no other article, no plural"
+					],
+					"words": [
+						"in Angriff nehmen",
+						"auf den Weg bringen",
+						"zur Sprache bringen",
+						"in Erwägung ziehen",
+						"Rechnung tragen",
+						"das Schlagloch"
+					]
+				}
 			},
 			"canDo": [
 				"aus einem Verb eine gewichtige Wendung machen",
@@ -4715,7 +4775,25 @@
 				"intro": "Ein Essay über die Deutschen und ihre Fremdwörter. Der Text wird dir vorgelesen. Notiere jedes Paar aus Fremdwort und deutschem Ersatz (Perron → Bahnsteig, Adresse → Anschrift) und sag, welches Wort sich durchgesetzt hat."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Der Tutor redet wie ein Berater. Du sagst immer wieder: Was heißt das konkret?"
+				"intro": "Kurze Aussagen mit dem Tutor. Der Tutor redet wie ein Berater. Du sagst immer wieder: Was heißt das konkret?",
+				"focus": {
+					"topic": "A consultant presents, and I keep asking: what does that mean in concrete terms?",
+					"material": "Scene: a meeting room. You are a management consultant, Herr Vogel, who has analysed my department; I am its head. We use Sie.\nYour role: present five findings in consultant German, one at a time, each with a Latin phrase or a foreign word (Das ist de facto obsolet. Das Einsparpotenzial ist evident. Ad hoc ist das nicht zielführend. Wir müssen die Prozesse sukzessive konsolidieren. Per se ist das kein Problem, in praxi schon.). After each, wait for my question.\nMy role: each time ask what it means in concrete terms, then say it back in plain German in one sentence, and use the Latin phrase once myself, unchanged. Twice slip in a false friend (aktuell, eventuell, sensibel, konsequent used the English way) and see whether I catch and correct it. At the end ask me to sum up your report in three plain sentences.",
+					"points": [
+						"Latin phrases used unchanged: de facto, ad hoc, per se, in praxi, a priori",
+						"False friends: aktuell is not actual, eventuell is not eventually, sensibel is not sensible, konsequent is not consequent",
+						"Decoding consultant German: zielführend, Einsparpotenzial, konsolidieren"
+					],
+					"words": [
+						"de facto",
+						"ad hoc",
+						"per se",
+						"obsolet",
+						"evident",
+						"zielführend",
+						"Was heißt das konkret?"
+					]
+				}
 			},
 			"canDo": [
 				"lateinische Wendungen unverändert gebrauchen",
@@ -7403,7 +7481,26 @@
 				"intro": "Ein Amtsbrief, vorgelesen. Halt nach jedem Satz an und sag in fünf schlichten Wörtern, was er von dir will."
 			},
 			"speak": {
-				"intro": "Gespräch mit dem Tutor. Du widersprichst auf dem Amt einer Geldbuße. Förmlich und fest. Dann erzähl es einem Freund."
+				"intro": "Gespräch mit dem Tutor. Du widersprichst auf dem Amt einer Geldbuße. Förmlich und fest. Dann erzähl es einem Freund.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Objecting to a parking fine at the office, formally and firmly, and then telling a friend about it.",
+					"material": "Scene, round 1 (Sie): the public order office. You are the clerk, Herr Vogel; I object to a fine of ten euros. Your role: read me two sentences from the notice in full nominal style (Der Betrag ist binnen zwei Wochen zu entrichten. Bei Nichtzahlung erfolgt die Einleitung eines Bußgeldverfahrens.) and ask whether I have understood them; I unpack each into a plain clause. Then hear my objection, which I make in the same style (Hiermit lege ich fristgerecht Widerspruch ein. Unter Bezug auf Ihr Schreiben vom …), and answer it with one objection of your own.\nRound 2 (du): you are my friend Max; I tell him the whole thing plainly, and he asks whether it would not have been wiser to pay the ten euros. I answer with a graded judgement.\nIn round 1, twice give me a plain clause and ask me to fold it into a nominal group in three steps (weil die Parkuhr defekt war → wegen des Defekts der Parkuhr).",
+					"points": [
+						"Nominal style in three steps: verb → noun, subject → genitive, conjunction → preposition",
+						"Unpacking an official letter: ist zu entrichten = muss bezahlt werden",
+						"Formal objection: Hiermit lege ich fristgerecht Widerspruch ein."
+					],
+					"words": [
+						"der Strafzettel",
+						"der Widerspruch",
+						"fristgerecht",
+						"binnen",
+						"entrichten",
+						"unter Bezug auf",
+						"die Parkuhr"
+					]
+				}
 			},
 			"canDo": [
 				"einen Nebensatz zur Nominalgruppe falten",
@@ -8678,7 +8775,25 @@
 				"intro": "Ein Radiobeitrag über einen Brief Heinrich von Kleists. Achte auf die Appositionen (von Heinrich von Kleist, dem Dichter … · an seinen Freund …, einen Offizier) und sag bei jeder, welchen Fall sie von links übernimmt."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Er will dir etwas verkaufen. Zweifle, nur mit Modalverben."
+				"intro": "Kurze Aussagen mit dem Tutor. Er will dir etwas verkaufen. Zweifle, nur mit Modalverben.",
+				"focus": {
+					"topic": "A dealer wants to sell me an antique, and I doubt every claim with nothing but modal verbs.",
+					"material": "Scene: a junk and antiques shop. You are the dealer, Herr Vogel, and you want to sell me a cup, a clock and a painting; we use Sie.\nYour role: make six claims, one at a time, each with an apposition I can pick up (Die Tasse, ein Stück aus dem Nachlass eines Herzogs, ist von 1780. Das Gemälde, ein Werk eines Schülers von Spitzweg, hing in einem Schloss.). After each, wait.\nMy role: doubt each claim with a modal verb that fits how sure I am (Das dürfte …; Das kann unmöglich …; Das müsste dann aber …; Das mag sein, aber …), pass the claim on neutrally to my partner on the phone (Das Stück soll aus … stammen. Er will es selbst gekauft haben.), and keep the case in every apposition I use myself (mit der Tasse, einem Stück aus …). At the end name my price and say what you, the dealer, should have known (Sie hätten wissen müssen, dass …).",
+					"points": [
+						"Every degree of certainty: muss, dürfte, könnte, mag, kann unmöglich",
+						"Passing a claim on neutrally: soll (they say), will (he claims)",
+						"The apposition keeps the case: mit der Tasse, einem Stück aus dem Nachlass"
+					],
+					"words": [
+						"der Nachlass",
+						"das Gemälde",
+						"echt",
+						"dürfte",
+						"soll … stammen",
+						"will … gekauft haben",
+						"kann unmöglich"
+					]
+				}
 			},
 			"canDo": [
 				"in der Apposition den Fall halten",
@@ -10000,7 +10115,26 @@
 				"intro": "Ein Bericht über die Rechtschreibreform von 1996. Der Text wird dir vorgelesen. Achte auf das Passiv und seine Verwandten (wurden gelockert · lässt sich … beschreiben · erlernbar) und sag bei jedem, was im Fokus steht."
 			},
 			"speak": {
-				"intro": "Gespräch mit dem Tutor. Du hast etwas von ihm verloren. Erkläre es, ohne zu sagen, wer es war."
+				"intro": "Gespräch mit dem Tutor. Du hast etwas von ihm verloren. Erkläre es, ohne zu sagen, wer es war.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Something of the tutor's has been lost in the harbour, and I explain it without ever saying who did it.",
+					"material": "Scene: the harbour office. You are a customer, Herr Vogel, whose container has gone missing; I work for the shipping company. We use Sie.\nYour role: ask who was responsible, again and again in different ways (Wer hat den Container umgeladen? Wer hat das unterschrieben? Wer hat den Fehler gemacht?), and twice put a false presupposition in the question. Three times ask me to say my last sentence another way (\"Und anders gesagt?\").\nMy role: never name the doer. Use every kind of passive and its substitutes (Es wurden Fehler gemacht. Der Container ist umgeladen worden. Das lässt sich nicht mehr feststellen. Der Antrag ist bis Freitag einzureichen. Die Ware ist versichert.), choose correctly between werden and sein, and rebuild one sentence in four ways when asked. At the end offer a solution (Das lässt sich lösen.).",
+					"points": [
+						"All the passives: wurde gemacht, ist gemacht worden, ist gemacht, lässt sich machen, ist zu machen",
+						"worden, not geworden, in the passive perfect",
+						"Rebuilding one sentence in four ways without naming the doer"
+					],
+					"words": [
+						"der Container",
+						"der Zoll",
+						"umgeladen",
+						"ist … worden",
+						"lässt sich",
+						"ist einzureichen",
+						"Es wurden Fehler gemacht."
+					]
+				}
 			},
 			"canDo": [
 				"zwischen werden, sein und lassen wählen",
@@ -12515,7 +12649,26 @@
 				"intro": "Ein Essay über ein Deutsch in drei Ländern. Der Text wird dir vorgelesen. Notiere jedes Wort, das in Österreich oder in der Schweiz anders heißt (Marillen, Jänner, Velo), und sag, wie es in Deutschland heißt."
 			},
 			"speak": {
-				"intro": "Gespräch mit dem Tutor. Du sitzt im Wiener Kaffeehaus, der Tutor ist der Ober. Bestelle mit Bedacht."
+				"intro": "Gespräch mit dem Tutor. Du sitzt im Wiener Kaffeehaus, der Tutor ist der Ober. Bestelle mit Bedacht.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Ordering in a Viennese coffee house with care: German in three countries, and more than one right answer.",
+					"material": "Scene: a coffee house in Vienna. You are the waiter, the Herr Ober, polite and unbending; I am a guest from Germany. We use Sie.\nYour role: take my order and gently correct my German German into Austrian (Sahne → Schlagobers, Aprikose → Marille, Januar → Jänner, Brötchen → Semmel, Quark → Topfen, Stuhl → Sessel), but never say that mine was wrong. Ask me three things in Austrian grammar (Sind Sie schon lange gesessen? Geht sich das aus?) and see whether I understand. Once a Swiss guest at the next table joins in (Velo, parkieren, Grüezi), and you ask me what she meant. At the end ask which word is right, Marille or Aprikose, so that I can answer that both are.\nMy role: order a Melange and something to eat, adopt two Austrian words myself, ask politely when I do not understand, and never tell a Viennese what is correct.",
+					"points": [
+						"Austrian and Swiss words: die Marille, der Jänner, das Schlagobers, die Semmel, der Topfen; das Velo, parkieren",
+						"Grammar that differs: ich bin gesessen / ich habe gesessen",
+						"Several answers are right: Das ist Ansichtssache."
+					],
+					"words": [
+						"die Melange",
+						"die Marille",
+						"der Jänner",
+						"das Schlagobers",
+						"die Semmel",
+						"der Ober",
+						"Das geht sich aus."
+					]
+				}
 			},
 			"canDo": [
 				"in Wien bestellen",

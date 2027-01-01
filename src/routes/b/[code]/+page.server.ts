@@ -1,5 +1,5 @@
 import registry from '$content/booklinks.json';
-import { coursePath, findLink, fromBookHref, linkCourse, resolveLink, type BookLinkRegistry } from '$lib/domain/booklinks';
+import { coursePath, findLink, fromBookHref, linkCourse, resolveLink, speakHref, type BookLinkRegistry } from '$lib/domain/booklinks';
 import { loadBook2 } from '$lib/domain/book2';
 import { appListHref } from '$lib/state/bookOpen';
 import { redirect } from '@sveltejs/kit';
@@ -19,7 +19,13 @@ export const load: PageServerLoad = ({ params }) => {
 	// External links (kind 'url') go out untagged: their sites are not ours.
 	if (link.kind === 'url') redirect(302, resolveLink(link));
 	// Tagged, so the visit counts as "from the book" in the usage statistics.
-	const target = fromBookHref(resolveLink(link), params.code);
+	let target = fromBookHref(resolveLink(link), params.code);
+	// A chapter's speaking box: the exercise the chapter names today, opened for that chapter.
+	if (link.kind === 'speak') {
+		const [level, chapter] = link.target.split('/');
+		const quiz = loadBook2(linkCourse(link), level)?.chapters.find((x) => x.id === chapter)?.speakQuiz;
+		if (quiz) target = fromBookHref(speakHref(link, quiz), params.code);
+	}
 	// A book page whose chapter lists app quizzes for it: the code offers Book
 	// or App (state/bookOpen), and remembers the answer.
 	let app: string | null = null;

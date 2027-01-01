@@ -1526,7 +1526,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de servicio al cliente: cuéntale que algo llegó roto, pide con cortesía un reemplazo y pregunta cuándo llegará. Cinco minutos."
+		"intro": "Abre el código y habla con una IA que hace de servicio al cliente: cuéntale que algo llegó roto, pide con cortesía un reemplazo y pregunta cuándo llegará. Cinco minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Una queja: algo llegó roto, pido un reemplazo con cortesía, y después digo cómo lo escribiría en un correo formal.",
+			"material": "Escena: el servicio al cliente de una tienda en línea. Tú eres la agente, la señora Lee, y yo el cliente. Yo explico que la lámpara llegó rota, pido un reemplazo (Could you please send a replacement?) y pregunto cuándo llegará. Da instrucciones con verbos con partícula y pídeme que las repita: Please turn it off. Fill out the form. Send it back. We will pick it up on Friday. Look for the order number. Después pídeme que te dicte el correo formal de la queja en cuatro partes: saludo (Dear Ms. Lee,), motivo (I am writing to …), petición (Could you please …?) y despedida (I look forward to hearing from you. Sincerely,).",
+			"points": [
+				"Fórmulas del correo: Dear Ms. Lee, / I am writing to … / I look forward to hearing from you. / Sincerely,",
+				"Verbos con partícula y el pronombre en medio: turn it off, pick them up, send it back; look for it",
+				"Pedir con cortesía: Could you please …?"
+			],
+			"words": [
+				"Dear Ms. Lee",
+				"I am writing to",
+				"Could you please",
+				"I look forward to",
+				"Sincerely",
+				"turn it off",
+				"send it back",
+				"pick it up",
+				"replacement"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la misma llamada al hotel que oíste en el capítulo 4, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta otras preguntas."

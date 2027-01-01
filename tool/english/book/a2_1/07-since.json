@@ -1540,7 +1540,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de entrevistadora. Cuéntale qué trabajos has tenido y cuánto tiempo, con for y since. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA que hace de entrevistadora. Cuéntale qué trabajos has tenido y cuánto tiempo, con for y since. Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Una entrevista de trabajo: mis trabajos, cuánto tiempo y desde cuándo.",
+			"material": "Escena: una entrevista para un puesto en un café de Chicago. Tú eres la entrevistadora, yo el candidato. Pregunta: How long have you lived here? How long have you studied English? Have you ever worked in a café? Cuando digo que sí, pregunta por el pasado cerrado (Where did you work? When did you leave? Why?). Haz que yo conteste unas veces con for y otras con since (For how many years? Since when?). Pregunta por una habilidad que tengo desde hace tiempo (How long have you had your driver's license?). Al final espera a que yo haga una pregunta sobre el puesto.",
+			"points": [
+				"Presente perfecto para lo que sigue: I have lived here for nine months.",
+				"Pasado simple para lo que terminó: I worked there in 2020.",
+				"for + cuánto tiempo, since + desde cuándo"
+			],
+			"words": [
+				"How long",
+				"for four years",
+				"since January",
+				"I have worked",
+				"I worked",
+				"interview",
+				"experience",
+				"position"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Omar habla con la señora Grant para un puesto en un hotel (no es Ana, ni el café). Escúchalo una vez entero y apunta cuánto tiempo y desde cuándo."

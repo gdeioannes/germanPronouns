@@ -1517,7 +1517,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: cuéntale tu último viaje de principio a fin. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: cuéntale tu último viaje de principio a fin. Cuatro minutos.",
+		"focus": {
+			"mode": "storytelling",
+			"topic": "De vuelta del viaje: mi último viaje contado de principio a fin, con los tres pasados.",
+			"material": "Pasos de la historia, en orden:\n1. First: adónde fui, cuándo y con quién.\n2. Then / After that: cómo llegué y qué hicimos el primer día.\n3. Qué estaba haciendo cuando pasó algo inesperado (I was taking a photo when …; while we were waiting, …).\n4. Suddenly: lo que pasó y qué hice.\n5. In the end: cómo terminó y cómo fue.\nPreguntas al final, para el tercer pasado: Have you ever been there before? Have you told your family yet? What is the best trip you have ever taken?",
+			"points": [
+				"Los tres pasados: I went (terminó), I was walking (estaba pasando), I have been (experiencia)",
+				"Contar en orden: first, then, after that, suddenly, in the end",
+				"while y when"
+			],
+			"words": [
+				"first",
+				"then",
+				"after that",
+				"suddenly",
+				"in the end",
+				"while",
+				"when",
+				"I was",
+				"I have never"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la grabación del capítulo anterior: Elena vuelve de Seattle y le cuenta su viaje a su amigo Jack en una cafetería (no son Ana, Tom y Ben). Esta vez apunta lo que pasó, paso a paso."

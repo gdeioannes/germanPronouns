@@ -3178,7 +3178,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y da consejos a un amigo que va de viaje: You should…, You shouldn't…, If it rains, take… Cinco minutos."
+				"intro": "Abre el código y da consejos a un amigo que va de viaje: You should…, You shouldn't…, If it rains, take… Cinco minutos.",
+				"focus": {
+					"topic": "Un amigo va de viaje a un parque nacional: le doy consejos y le digo qué pasará si hace cada cosa.",
+					"material": "Eres un amigo que va a Yellowstone la semana que viene y no ha preparado nada. Cuéntame tus planes uno por uno (I'm going to wear sandals. I want to take a photo next to a bison. I'm not going to take a jacket. I'm going to leave the path to see the geyser.) y espera mi consejo con should o shouldn't. Después de cada consejo pregunta What will happen if I do it? o What will you do if it rains?, para que yo conteste con if + presente y will. Al final lee un cartel de seguridad (Stay on the path. Do not feed the animals.) y pregunta qué significa.",
+					"points": [
+						"If + presente, will + verbo: If it rains, we will stay home. (nunca if it will rain)",
+						"Consejos: You should take a jacket. You shouldn't leave the path.",
+						"What will you do if …?"
+					],
+					"words": [
+						"If it rains",
+						"you will",
+						"you should",
+						"you shouldn't",
+						"the path",
+						"danger",
+						"warning sign",
+						"jacket"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es otra vez la mudanza de Sam y Lena: escúchala una vez entera y después contesta con una palabra o un número."
@@ -4774,7 +4793,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta en voz alta qué te duele y qué tienes que hacer: My head hurts. I have to rest. Cinco minutos."
+				"intro": "Abre el código y cuenta en voz alta qué te duele y qué tienes que hacer: My head hurts. I have to rest. Cinco minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En el médico: qué me duele, qué tengo, y qué debo, no debo y no hace falta que haga.",
+					"material": "Escena: una clínica familiar. Tú eres la doctora, yo el paciente. Pregunta What's the matter? Where does it hurt? How long have you had it? Do you have a fever? Yo digo qué me duele (My throat hurts. I have a headache.). Después da cuatro instrucciones mezclando must, mustn't, have to y don't have to (You must rest. You mustn't go to work. You have to take this twice a day. You don't have to come back.) y pregunta cada vez So, what do you have to do?, para que yo la repita con mis palabras. Al final da una hora de cita y pídeme que la repita. Segunda parte: cambiamos un momento, tú tienes un dolor y yo te doy dos instrucciones.",
+					"points": [
+						"Qué me duele: My throat hurts. My feet hurt. I have a headache / a fever.",
+						"must y have to (obligatorio), mustn't (prohibido), don't have to (no hace falta)"
+					],
+					"words": [
+						"What's the matter?",
+						"hurts",
+						"headache",
+						"fever",
+						"throat",
+						"must",
+						"mustn't",
+						"have to",
+						"don't have to",
+						"rest"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Mark va al médico con tos y dolor de garganta: escucha la consulta una vez entera y después contesta con una palabra o un número."
@@ -8008,7 +8048,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de recepcionista de un hotel. No es una tienda, pero usas lo mismo: pedir con cortesía y decir que algo es *too* ruidoso o que no es *enough*. Siete minutos."
+				"intro": "Abre el código y habla con una IA que hace de vendedor en una tienda de ropa de segunda mano: pruébate tres prendas y di si algo es *too* pequeño o no es *enough* largo. Siete minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En una tienda de ropa de segunda mano: probarme cosas, decir si me quedan, y si algo es demasiado o suficiente.",
+					"material": "Escena: una tienda de segunda mano en Austin. Tú eres el vendedor, yo el cliente. Pregunta Can I help you? y What size are you? Yo pido probarme tres prendas (Can I try this on?) y digo de cada una si me queda (It fits me. It doesn't fit. It's too small. It isn't long enough.). Pregunta por qué no me llevo dos de ellas, para que yo use too y enough (It's too expensive. I don't have enough money.). Ofrece otra talla u otro color (Blue suits you.). Al final di el precio con el impuesto y la regla de devolución, y pregunta si la he entendido.",
+					"points": [
+						"too + adjetivo, adjetivo + enough, enough + nombre: too small, big enough, enough money",
+						"En la tienda: Can I try this on? Do you have this in a large? It fits me. It suits you.",
+						"a pair of jeans, a pair of sneakers"
+					],
+					"words": [
+						"try on",
+						"size",
+						"fit",
+						"suit",
+						"too small",
+						"big enough",
+						"enough money",
+						"a pair of",
+						"receipt"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Laura compra una chaqueta de invierno y unas zapatillas en otra tienda (no son Ana, Tom y Ruth). Escucha la conversación una vez entera y apunta los colores, las tallas y los precios."
@@ -9549,7 +9610,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código: es el mismo ejercicio oral del capítulo 2, con una IA que te cuenta un problema. Dale un consejo y un plan, y usa una vez *the man who* o *the place where*. Cinco minutos."
+				"intro": "Abre el código y describe a tres personas de tu vida a una IA: cómo son por fuera y por dentro. Usa *the man who* y *the place where*. Cinco minutos.",
+				"focus": {
+					"topic": "Describir a las personas: cómo son por fuera, cómo son por dentro, y decir quién es quién con who, which, that y where.",
+					"material": "Pregunta por tres personas de mi vida: What does your best friend look like? What is she like? (dos preguntas distintas: físico y carácter). Does your father have a beard? What does your neighbor wear? Luego pide definiciones, para que yo una frases con un relativo: Who is your boss? (She is the woman who …) What is a thrift store? (It's a store that …) What is your favorite place? (It's the place where …) Al final describe un perro perdido en tres frases y pídeme que te describa yo a una persona para que tú la adivines.",
+					"points": [
+						"What does she look like? (físico) / What is she like? (carácter)",
+						"has, wears, is: He has a beard and wears glasses. She is tall with curly hair.",
+						"who para personas, which / that para cosas, where para lugares"
+					],
+					"words": [
+						"look like",
+						"be like",
+						"curly hair",
+						"beard",
+						"glasses",
+						"friendly",
+						"the man who",
+						"the place where",
+						"that"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la misma grabación del capítulo anterior: Laura compra una chaqueta (no son Ana, Tom y Ben). Escúchala una vez entera y contesta con otras preguntas."
@@ -11081,7 +11162,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código: es el mismo ejercicio oral del capítulo 2, con una IA que te cuenta un problema. Dale un consejo y un plan, y usa una vez *although* o *so that*. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que hace de amigo en un café: no sabe si mudarse. Une sus ideas con *although*, *however* y *so that*, y dale tu consejo. Cinco minutos.",
+				"focus": {
+					"topic": "En un café: unir ideas con although, however, because of y so that, y hablar de alguien, algo y ningún sitio.",
+					"material": "Eres un amigo que toma un café conmigo en Seattle y tienes un problema: quieres mudarte, pero no te decides. Cuéntalo en frases cortas, de dos en dos (The city is expensive. I like it. / It rains a lot. I stayed home all week. / I'm learning to cook. I want to save money.), y pídeme que una cada par con although, however, because of o so that. Después haz preguntas con some-, any- y no-: Is anybody sitting here? Did you go anywhere last weekend? Do you know anything about Denver? Una vez usa dos negaciones (I don't know nobody there.) y pregunta Is that right? Al final pide mi consejo en una frase larga con although.",
+					"points": [
+						"although + frase; However, + frase nueva",
+						"because + frase, because of + nombre: because it rained / because of the rain",
+						"so that para el propósito; somebody, anything, nobody, nowhere con una sola negación"
+					],
+					"words": [
+						"although",
+						"however",
+						"because of",
+						"so that",
+						"somebody",
+						"anything",
+						"nobody",
+						"nowhere",
+						"decaf"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Chris y Lily hablan de un café nuevo, y es la grabación del ejercicio 5. Escúchala una vez entera y contesta con una palabra o un número."
@@ -12586,7 +12687,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código: es el mismo ejercicio oral del capítulo 2, con una IA que te cuenta un problema. Dale un consejo y un plan, y usa una vez *is made* o *was built*. Cinco minutos."
+				"intro": "Abre el código y cuéntale a una IA de dónde vienen tus cosas: dónde se hacen, de qué y cuándo. Usa *is made* y *was built*. Cinco minutos.",
+				"focus": {
+					"topic": "De dónde vienen las cosas: dónde se hacen, de qué se hacen, cuándo se construyeron y quién las hizo.",
+					"material": "Pregunta por las cosas que llevo y uso: Where are your shoes made? What is your bag made of? Where is coffee grown? What language is spoken in your country? Luego pregunta por el pasado: When was your house built? Who was your favorite book written by? When was your city founded? Where was your phone made? Lee la etiqueta de unos jeans (Made in U.S.A. 100% cotton. Wash cold.) y pregunta qué dice cada línea. Dos veces di una frase activa (People make cheese from milk. Somebody built this bridge in 1937.) y pídeme la pasiva.",
+					"points": [
+						"La pasiva en presente: is made, are sold, is spoken",
+						"La pasiva en pasado: was built, were written",
+						"Quién lo hizo, con by: It was written by …"
+					],
+					"words": [
+						"is made",
+						"are made in",
+						"is spoken",
+						"was built",
+						"were written",
+						"by",
+						"made of",
+						"cotton",
+						"label"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la grabación de la tienda de ropa que ya conoces de los capítulos 5 y 6: Laura compra una chaqueta (no son Ana, Tom y Ben). Escúchala una vez entera y contesta con preguntas nuevas."
@@ -14145,7 +14266,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y pregunta con cortesía a una IA que hace de empleado de un centro de visitantes: Could you tell me…? Do you know if…? Cuéntale también lo que disfrutas y lo que quieres hacer. Cinco minutos."
+				"intro": "Abre el código y pregunta con cortesía a una IA que hace de empleado de un centro de visitantes: Could you tell me…? Do you know if…? Cuéntale también lo que disfrutas y lo que quieres hacer. Cinco minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En el centro de visitantes: preguntar con cortesía con una pregunta dentro de otra, y decir qué disfruto y qué quiero hacer.",
+					"material": "Escena: el muelle del ferry a Alcatraz. Tú eres el empleado, yo el visitante. Yo tengo que conseguir cinco datos con preguntas indirectas: de dónde sale el ferry, a qué hora sale, cuánto dura el viaje, si hay baño y si está abierto los lunes (Could you tell me where …? Do you know if …?). Si hago la pregunta directa o con el orden de pregunta (Do you know where does it leave?), di Sorry? y espera. Después pregunta por mis gustos y planes: What do you enjoy doing on vacation? What do you want to see on the island? What did you decide to do tomorrow? Do you mind waiting in line?",
+					"points": [
+						"Pregunta indirecta con el orden normal: Could you tell me where the ferry leaves from?",
+						"if / whether para sí o no: Do you know if it is open?",
+						"enjoy, mind + -ing; want, decide + to: I enjoy walking. I want to see the cells."
+					],
+					"words": [
+						"Could you tell me",
+						"Do you know if",
+						"where it leaves",
+						"how long it takes",
+						"enjoy walking",
+						"want to see",
+						"ferry",
+						"ticket line"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la turista Anna en un centro de visitantes, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta con una palabra o un número."
@@ -15685,7 +15826,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de servicio al cliente: cuéntale que algo llegó roto, pide con cortesía un reemplazo y pregunta cuándo llegará. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que hace de servicio al cliente: cuéntale que algo llegó roto, pide con cortesía un reemplazo y pregunta cuándo llegará. Cinco minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Una queja: algo llegó roto, pido un reemplazo con cortesía, y después digo cómo lo escribiría en un correo formal.",
+					"material": "Escena: el servicio al cliente de una tienda en línea. Tú eres la agente, la señora Lee, y yo el cliente. Yo explico que la lámpara llegó rota, pido un reemplazo (Could you please send a replacement?) y pregunto cuándo llegará. Da instrucciones con verbos con partícula y pídeme que las repita: Please turn it off. Fill out the form. Send it back. We will pick it up on Friday. Look for the order number. Después pídeme que te dicte el correo formal de la queja en cuatro partes: saludo (Dear Ms. Lee,), motivo (I am writing to …), petición (Could you please …?) y despedida (I look forward to hearing from you. Sincerely,).",
+					"points": [
+						"Fórmulas del correo: Dear Ms. Lee, / I am writing to … / I look forward to hearing from you. / Sincerely,",
+						"Verbos con partícula y el pronombre en medio: turn it off, pick them up, send it back; look for it",
+						"Pedir con cortesía: Could you please …?"
+					],
+					"words": [
+						"Dear Ms. Lee",
+						"I am writing to",
+						"Could you please",
+						"I look forward to",
+						"Sincerely",
+						"turn it off",
+						"send it back",
+						"pick it up",
+						"replacement"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la misma llamada al hotel que oíste en el capítulo 4, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta otras preguntas."
@@ -17181,7 +17343,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de compañero de universidad: pregunta con cortesía qué significa una palabra, cuéntale un falso amigo que conoces y comprueba que lo usas bien. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que hace de compañero de universidad: pregunta con cortesía qué significa una palabra, cuéntale un falso amigo que conoces y comprueba que lo usas bien. Cinco minutos.",
+				"focus": {
+					"topic": "Falsos amigos: palabras que parecen españolas y no lo son, contadas a un compañero de universidad.",
+					"material": "Eres un compañero de universidad en Boston. Haz preguntas cuya respuesta natural en español lleva a un falso amigo, y mira si caigo: Where do you study when you need books? (library, no bookstore) How do you feel when you make a mistake in class? (embarrassed) Do you live with your parents now? (currently, no actually) Do you go to every class? (attend, no assist) Is the lecture free, or do you pay? Is your teacher sensible or sensitive? Después di tres frases con el falso amigo mal usado (I am constipated, I need a tissue. I assisted to the class. She is embarazada, so she is embarrassed.) y pregunta Is that right? Al final pregunta por tres palabras que sí se parecen y sí significan lo mismo.",
+					"points": [
+						"Falsos amigos: actually (en realidad), currently (actualmente), library (biblioteca), embarrassed (avergonzado), attend (asistir), sensible (sensato)",
+						"Amigos de verdad: important, different, family, possible"
+					],
+					"words": [
+						"actually",
+						"currently",
+						"library",
+						"bookstore",
+						"embarrassed",
+						"pregnant",
+						"attend",
+						"sensible",
+						"sensitive"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la misma conversación del centro de visitantes del capítulo 9, y es la grabación del ejercicio 5. Escúchala una vez entera y contesta otras preguntas."
@@ -18719,7 +18900,29 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de propietario: pregunta con cortesía por el alquiler y las normas, pide que arreglen algo y cuéntale tus planes. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que hace de propietario: pregunta con cortesía por el alquiler y las normas, pide que arreglen algo y cuéntale tus planes. Cinco minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Un lugar para mí: hablar con el propietario del alquiler y las normas, pedir un arreglo y contar mis planes.",
+					"material": "Escena: un edificio de apartamentos en Denver. Tú eres el propietario, yo quiero alquilar un estudio. Yo pregunto con cortesía y con preguntas indirectas por la renta, el depósito, los servicios y las normas (Could you tell me how much the rent is? Do you know if pets are allowed?). Tú explicas lo obligatorio y lo prohibido (You must pay a deposit. You mustn't smoke inside. You don't have to pay for water.) y preguntas por mis planes (When are you going to move in? How long will you stay?). Yo pido que arreglen algo (Could you fix the heater?) y tú prometes con will. Al final pregunta qué haré si la renta sube, y pídeme un consejo para el inquilino siguiente.",
+					"points": [
+						"El futuro y los consejos: will, going to, should, must",
+						"El inglés educado: Could you …? Could you tell me where / if …?",
+						"Condición: If the rent goes up, I will …"
+					],
+					"words": [
+						"lease",
+						"landlord",
+						"tenant",
+						"deposit",
+						"rent",
+						"utilities",
+						"Could you tell me",
+						"must",
+						"going to",
+						"due"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación entre Nora y el señor Price, y es la grabación del ejercicio 6. Es la primera vez que la oyes en este libro. Escúchala una vez entera y contesta con una palabra."

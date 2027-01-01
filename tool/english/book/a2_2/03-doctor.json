@@ -1582,7 +1582,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y cuenta en voz alta qué te duele y qué tienes que hacer: My head hurts. I have to rest. Cinco minutos."
+		"intro": "Abre el código y cuenta en voz alta qué te duele y qué tienes que hacer: My head hurts. I have to rest. Cinco minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En el médico: qué me duele, qué tengo, y qué debo, no debo y no hace falta que haga.",
+			"material": "Escena: una clínica familiar. Tú eres la doctora, yo el paciente. Pregunta What's the matter? Where does it hurt? How long have you had it? Do you have a fever? Yo digo qué me duele (My throat hurts. I have a headache.). Después da cuatro instrucciones mezclando must, mustn't, have to y don't have to (You must rest. You mustn't go to work. You have to take this twice a day. You don't have to come back.) y pregunta cada vez So, what do you have to do?, para que yo la repita con mis palabras. Al final da una hora de cita y pídeme que la repita. Segunda parte: cambiamos un momento, tú tienes un dolor y yo te doy dos instrucciones.",
+			"points": [
+				"Qué me duele: My throat hurts. My feet hurt. I have a headache / a fever.",
+				"must y have to (obligatorio), mustn't (prohibido), don't have to (no hace falta)"
+			],
+			"words": [
+				"What's the matter?",
+				"hurts",
+				"headache",
+				"fever",
+				"throat",
+				"must",
+				"mustn't",
+				"have to",
+				"don't have to",
+				"rest"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Mark va al médico con tos y dolor de garganta: escucha la consulta una vez entera y después contesta con una palabra o un número."

@@ -1524,7 +1524,29 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de propietario: pregunta con cortesía por el alquiler y las normas, pide que arreglen algo y cuéntale tus planes. Cinco minutos."
+		"intro": "Abre el código y habla con una IA que hace de propietario: pregunta con cortesía por el alquiler y las normas, pide que arreglen algo y cuéntale tus planes. Cinco minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Un lugar para mí: hablar con el propietario del alquiler y las normas, pedir un arreglo y contar mis planes.",
+			"material": "Escena: un edificio de apartamentos en Denver. Tú eres el propietario, yo quiero alquilar un estudio. Yo pregunto con cortesía y con preguntas indirectas por la renta, el depósito, los servicios y las normas (Could you tell me how much the rent is? Do you know if pets are allowed?). Tú explicas lo obligatorio y lo prohibido (You must pay a deposit. You mustn't smoke inside. You don't have to pay for water.) y preguntas por mis planes (When are you going to move in? How long will you stay?). Yo pido que arreglen algo (Could you fix the heater?) y tú prometes con will. Al final pregunta qué haré si la renta sube, y pídeme un consejo para el inquilino siguiente.",
+			"points": [
+				"El futuro y los consejos: will, going to, should, must",
+				"El inglés educado: Could you …? Could you tell me where / if …?",
+				"Condición: If the rent goes up, I will …"
+			],
+			"words": [
+				"lease",
+				"landlord",
+				"tenant",
+				"deposit",
+				"rent",
+				"utilities",
+				"Could you tell me",
+				"must",
+				"going to",
+				"due"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la conversación entre Nora y el señor Price, y es la grabación del ejercicio 6. Es la primera vez que la oyes en este libro. Escúchala una vez entera y contesta con una palabra."

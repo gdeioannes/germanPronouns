@@ -1597,6 +1597,12 @@ export const PT: Record<string, string> = {
 		"Este exercício acontece no seu próprio assistente de IA, em modo de voz, por cerca de {min} minutos. Copie o prompt, cole lá e siga as instruções.",
 	"Start by describing this picture — your assistant will ask you to.":
 		"Comece descrevendo esta imagem: seu assistente vai pedir isso.",
+	"Here from the book? Pick your chapter: each one has its own conversation.":
+		"Veio do livro? Escolha o seu capítulo: cada um tem a sua própria conversa.",
+	"Book chapter":
+		"Capítulo do livro",
+	"No chapter":
+		"Sem capítulo",
 	"The tutor listens for:":
 		"O tutor presta atenção em:",
 	"Copied":

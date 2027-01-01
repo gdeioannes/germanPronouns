@@ -2527,7 +2527,23 @@
 				"intro": "A listening exercise: you only hear Sofia tell about her trip to Italy, then answer questions. Listen for every bin and sind: the movement verbs of this chapter."
 			},
 			"speak": {
-				"intro": "The Perfekt check with your own AI: copy the prompt in and tell it what you did yesterday. Use sein for every movement (bin gefahren, bin gegangen) and haben for the rest."
+				"intro": "A short check with your own AI, voice on: tell it about a trip to the sea, one sentence at a time. Use sein for every movement (bin gefahren, bin angekommen) and haben for the rest.",
+				"focus": {
+					"topic": "A trip to the sea (or my last trip anywhere): how I travelled and what I did there, one sentence at a time.",
+					"material": "Ask at least three questions that need sein: Wohin bist du gefahren? Wann bist du angekommen? Wo bist du umgestiegen? Bist du im Meer geschwommen? And at least three that need haben: Was hast du am Strand gemacht? Was hast du gegessen? Was hast du gesehen? Mix them, so that I have to choose between bin and habe every time.",
+					"points": [
+						"sein for moving and changing: bin gefahren, bin angekommen, bin umgestiegen",
+						"haben when there is a thing after the verb: Ich habe ein Boot gesehen."
+					],
+					"words": [
+						"der Strand",
+						"das Meer",
+						"die Insel",
+						"angekommen",
+						"umgestiegen",
+						"geschwommen"
+					]
+				}
 			},
 			"canDo": [
 				"say where I went and how I travelled",
@@ -3921,7 +3937,24 @@
 				"intro": "A reading text with questions: Emma’s first week in Munich. Read it once for what happened, then once for every war and hatte."
 			},
 			"speak": {
-				"intro": "A conversation with your own AI, voice on: tell it about a weekend, a trip, a meal or your childhood. Use war and hatte for how it was, and the Perfekt for what you did. It notes what to fix."
+				"intro": "A conversation with your own AI, voice on: tell it about a weekend, a trip, a meal or your childhood. Use war and hatte for how it was, and the Perfekt for what you did. It notes what to fix.",
+				"focus": {
+					"topic": "My childhood: where I grew up, how it was, what I had, and what I could and had to do.",
+					"material": "Story beats, in order:\n1. Where I grew up and who was there.\n2. How it was: the house, the street, the school (war, hatte).\n3. My favourite toy or game, and what I did with it.\n4. What I could do well as a child, and what I had to do at home (konnte, musste).\n5. One thing I wanted but was not allowed to do, and what I did instead.\nFollow-up questions at the end: Was konntest du als Kind noch nicht? Was musstest du jeden Tag machen? Warum bist du einmal zu spät gekommen? (an excuse with konnte or musste).",
+					"points": [
+						"war and hatte for how it was: Das Haus war klein. Wir hatten einen Hund.",
+						"konnte, musste, wollte, durfte: Ich musste früh ins Bett."
+					],
+					"words": [
+						"als Kind",
+						"früher",
+						"aufgewachsen",
+						"der Ball",
+						"die Puppe",
+						"konnte",
+						"musste"
+					]
+				}
 			},
 			"canDo": [
 				"say how it was with war and hatte",
@@ -5308,7 +5341,24 @@
 				"intro": "A repeat-after-me exercise: a weekend told line by line, hear each sentence and say it after the voice. It is about the Perfekt, so add your own sentence with a person who gets something: Ich habe meiner Mutter geholfen."
 			},
 			"speak": {
-				"intro": "The Perfekt check with your own AI: tell it what you did for someone yesterday, and put dem, der or den in every sentence."
+				"intro": "A short check with your own AI, voice on: report something you lost, then tell it whom you helped and what belongs to whom. Put dem, der or den in every answer.",
+				"focus": {
+					"topic": "Things I lost and things I did for other people: who helped whom, and what belongs to whom.",
+					"material": "Start at the lost property office: ask Was haben Sie verloren? Wo haben Sie es verloren? Wie sieht es aus? Then ask what I did for other people recently, so that I answer with dem, der or den: Wem hast du geholfen? Wem hast du gedankt? Wem hast du etwas gebracht? Point at three things and ask Wem gehört der Schlüssel? Wem gehört die Brille?, so that I answer Der Schlüssel gehört dem Mann / der Frau / den Kindern.",
+					"points": [
+						"Wem? with dem, der, den: Ich habe der Frau geholfen.",
+						"helfen, danken, gehören take the dative"
+					],
+					"words": [
+						"verloren",
+						"der Schlüssel",
+						"die Brille",
+						"der Geldbeutel",
+						"gehören",
+						"helfen",
+						"danken"
+					]
+				}
 			},
 			"canDo": [
 				"ask wem? and answer with dem, der, den",
@@ -6707,7 +6757,24 @@
 				"intro": "A repeat-after-me exercise: twelve lines of one conversation about asking the way, hear each and say it after the voice. Notice every zum and zur."
 			},
 			"speak": {
-				"intro": "A conversation with your own AI, voice on: tell it about a trip you took. Use mit, bei, von or zu with the dative: mit dem Rad, bei meiner Tante, zur Fähre."
+				"intro": "A conversation with your own AI, voice on: tell it about a trip you took. Use mit, bei, von or zu with the dative: mit dem Rad, bei meiner Tante, zur Fähre.",
+				"focus": {
+					"topic": "A trip by bike, boat or train: with whom I went, how I travelled, where I stayed and where I went from there.",
+					"material": "Story beats, in order:\n1. Where I went, with whom and with what (mit dem Rad, mit meiner Freundin).\n2. Where I started from and where I stayed (von zu Hause, bei meiner Tante, bei Freunden).\n3. Where we went on the first day (zum See, zur Fähre, zum Hafen) and what we did after lunch (nach dem Essen).\n4. One problem on the way: a flat tyre, rain, a missed ferry.\n5. How we got home.\nFollow-up questions at the end: Mit wem fährst du am liebsten? Bei wem hast du geschlafen? Seit wann fährst du Rad?",
+					"points": [
+						"mit, bei, von, zu, nach, aus, seit always take the dative: mit dem Rad, bei meiner Tante",
+						"beim, vom, zum, zur"
+					],
+					"words": [
+						"der See",
+						"die Fähre",
+						"das Schiff",
+						"der Hafen",
+						"mit dem Rad",
+						"zur Fähre",
+						"eine Pause machen"
+					]
+				}
 			},
 			"canDo": [
 				"know the seven dative words by heart",
@@ -8160,7 +8227,26 @@
 				"intro": "A repeat-after-me exercise: a weekend told line by line, hear each sentence and say it after the voice. After each line, say one more of your own with mir or dir: Das hat mir gefallen."
 			},
 			"speak": {
-				"intro": "A conversation with your own AI, voice on: tell it what you did recently and how you liked it. Use Das hat mir gefallen, Das schmeckt mir nicht, and ask Gefällt dir das?"
+				"intro": "A conversation with your own AI, voice on: tell it what you did recently and how you liked it. Use Das hat mir gefallen, Das schmeckt mir nicht, and ask Gefällt dir das?",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Shopping for clothes: what I like, what fits me, and what I say to the shop assistant.",
+					"material": "Scene: a department store in Berlin. You are the shop assistant, I am the customer. Ask Kann ich Ihnen helfen?, show me three things (a jacket, a pair of trousers, a pullover) and ask each time Wie gefällt Ihnen die Jacke? Passt Ihnen die Hose? Let me ask for another size. Then step out of the shop for the last three questions and ask about my friends and family: Was gefällt deiner Schwester? Was schmeckt dir nicht? Was steht deinem Freund gut?",
+					"points": [
+						"mir, dir, ihm, ihr, uns, Ihnen: Das gefällt mir. Die Hose passt ihm nicht.",
+						"gefallen, passen, stehen, schmecken take the dative",
+						"mich or mir?"
+					],
+					"words": [
+						"die Jacke",
+						"die Hose",
+						"der Pullover",
+						"das Kleid",
+						"gefallen",
+						"passen",
+						"eine Nummer größer"
+					]
+				}
 			},
 			"canDo": [
 				"say mir, dir, ihm, ihr, uns, euch, ihnen",
@@ -9503,7 +9589,24 @@
 				"intro": "A picture hunt: a bathroom with 32 everyday things in it. You hear or read a word and tap that thing. It trains nouns and their articles; the two objects of this chapter you practise on paper."
 			},
 			"speak": {
-				"intro": "A conversation with your own AI, voice on: tell it what you gave someone and what you got. Use two objects in every sentence: Ich habe meiner Mutter Blumen geschenkt."
+				"intro": "A conversation with your own AI, voice on: tell it what you gave someone and what you got. Use two objects in every sentence: Ich habe meiner Mutter Blumen geschenkt.",
+				"focus": {
+					"topic": "Presents: what I gave to whom, what I got, and what I want to give next.",
+					"material": "Story beats, in order:\n1. The last celebration (Christmas, a birthday): who was there.\n2. What I gave to three people (Ich habe meiner Mutter Blumen geschenkt.).\n3. What I got, and from whom.\n4. One present that went wrong: the wrong size, the same thing twice, a thing nobody wanted.\n5. What I did with it: Ich habe es meinem Bruder gegeben.\nFollow-up questions at the end: Wem schenkst du dieses Jahr etwas? Was kaufst du deinem Vater? Zeigst du es ihm vorher? (so that I answer with es or ihn in front of the person).",
+					"points": [
+						"Two objects, the person first: Ich schenke meiner Mutter Blumen.",
+						"es, ihn, sie come before the person: Ich gebe es dir."
+					],
+					"words": [
+						"das Geschenk",
+						"schenken",
+						"geben",
+						"zeigen",
+						"der Weihnachtsmarkt",
+						"die Kerze",
+						"Das ist für dich."
+					]
+				}
 			},
 			"canDo": [
 				"say who gets what with two objects",
@@ -12254,7 +12357,25 @@
 				"intro": "A reading text with questions: a family’s weekend in Hamburg, told in the past. Read it for the days and put them in order on a timeline."
 			},
 			"speak": {
-				"intro": "The Perfekt check with your own AI: tell it what you did yesterday. The check itself is about the Perfekt, so add seit or vor to your sentences: Ich lerne seit einem Jahr Deutsch."
+				"intro": "A short check with your own AI, voice on: it asks since when, when and how long. Answer with seit, vor and für: Ich lerne seit einem Jahr Deutsch.",
+				"focus": {
+					"topic": "My life on a timeline: how long things have been true, when things happened, and for how long.",
+					"material": "Ask questions with Seit wann …? about things that are still true (Seit wann lernst du Deutsch? Seit wann wohnst du in deiner Stadt?), so that I answer with seit and the present tense. Ask Wann …? about things that are over (Wann bist du hierher gekommen? Wann hast du zuletzt deine Eltern gesehen?), so that I answer with vor: vor zwei Jahren. Ask Wie lange …? about a stay or a trip (Wie lange warst du dort?), so that I answer with für or a plain time. Mix the three kinds.",
+					"points": [
+						"seit + present for what is still true: Ich lerne seit einem Jahr Deutsch.",
+						"vor for ago: vor zwei Jahren",
+						"seit, für and in are three different things"
+					],
+					"words": [
+						"seit",
+						"vor",
+						"lange her",
+						"das Jahr",
+						"der Monat",
+						"die Mauer",
+						"die Grenze"
+					]
+				}
 			},
 			"canDo": [
 				"say how long something has been true with seit",
@@ -13603,7 +13724,25 @@
 				"intro": "A listening exercise: a radio weather report, which you only hear. Write down the degrees for each place and time of day."
 			},
 			"speak": {
-				"intro": "The Perfekt check with your own AI: tell it what you did yesterday and what the weather was like: Es war kalt, und es hat geregnet."
+				"intro": "A short check with your own AI, voice on: tell it what the weather is like today, and what it was like yesterday and on your last holiday: Es war kalt, und es hat geregnet.",
+				"focus": {
+					"topic": "The weather: what it is like today, what it was like yesterday and on my last holiday, and what I wore.",
+					"material": "Ask Wie ist das Wetter heute? Wie viel Grad sind es? Then the past: Wie war das Wetter gestern? Hat es geregnet? Was hast du gemacht? Then a holiday: Wie war das Wetter in deinem letzten Urlaub? Was hast du angezogen? Ask what the weather is going to be like tomorrow (Wie wird das Wetter morgen?) and what I pack for a week at the North Sea.",
+					"points": [
+						"Weather sentences with es: Es regnet. Es ist kalt. Es sind zehn Grad.",
+						"Weather in the past: Es war windig. Es hat geschneit."
+					],
+					"words": [
+						"das Wetter",
+						"der Regen",
+						"der Wind",
+						"die Sonne",
+						"der Schnee",
+						"die Wolke",
+						"Grad",
+						"Mir ist kalt."
+					]
+				}
 			},
 			"canDo": [
 				"say what the weather is like",
@@ -15214,7 +15353,26 @@
 				"intro": "A picture hunt: a station hall with 32 things in it. You hear or read a word and tap that thing. Afterwards compare two of them yourself: Der Koffer ist größer als die Tasche."
 			},
 			"speak": {
-				"intro": "A conversation with your own AI, voice on: tell it about a trip. The exercise is built for the Perfekt and the dative, so add the comparing yourself: Es war schöner als letztes Jahr."
+				"intro": "A conversation with your own AI, voice on: tell it about a trip to a town and compare as you go: Es war schöner als letztes Jahr.",
+				"focus": {
+					"topic": "A trip to a town, compared: two towns, two buildings, this year and last year.",
+					"material": "Story beats, in order:\n1. A town I visited and the town I live in: which is bigger, older, more beautiful.\n2. What we saw there, and which thing was the highest or the oldest.\n3. How I got up a tower or a hill, and who was faster.\n4. What I liked better: the food, the weather or the people, compared with home.\n5. Whether this trip was better than my last one, and why.\nFollow-up questions at the end: Was machst du lieber: wandern oder schwimmen? Welche Stadt gefällt dir besser? Ist dein Land genauso groß wie Deutschland?",
+					"points": [
+						"Comparing with -er and als: Ulm ist kleiner als Berlin.",
+						"besser, mehr, lieber, höher",
+						"genauso … wie"
+					],
+					"words": [
+						"der Turm",
+						"die Kirche",
+						"die Treppe",
+						"höher",
+						"größer",
+						"älter",
+						"lieber",
+						"als"
+					]
+				}
 			},
 			"canDo": [
 				"compare two things with -er and als",

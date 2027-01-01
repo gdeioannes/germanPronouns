@@ -13,7 +13,9 @@
 // renumbered) and a prefix of their own: "e11-03" for en_cert_a1's A1.1. For such
 // a course the chapters' own codes are minted too: its Listen / Speak / App codes
 // (kind 'audio' / 'quiz', the chapter's listenQuiz, speakQuiz and quiz), which for
-// the German books come from tool/companion/mint-codes.mjs.
+// the German books come from tool/companion/mint-codes.mjs. In both courses a chapter whose
+// speaking exercise runs a conversation of its own (speak.focus) gets a code of kind 'speak',
+// target "<level>/<chapter>".
 //
 //   node tool/mint-book2-codes.mjs                         mint for every German book
 //   node tool/mint-book2-codes.mjs A1.1                    one book
@@ -69,6 +71,10 @@ for (const file of readdirSync(BOOKS).filter((f) => /^[abc]\d_\d\.json$/.test(f)
 			if (c.speakQuiz) mint('quiz', c.speakQuiz, `${level} ${c.title} · Speak`);
 			if (c.quiz) mint('quiz', c.quiz, `${level} ${c.title} · App`);
 		}
+		// A chapter that gives its speaking exercise a conversation of its own (speak.focus) gets a
+		// speaking code of its own: chapters share exercises, and the exercise's code cannot say which
+		// chapter the reader is on.
+		if (c.speakQuiz && c.speak?.focus) mint('speak', `${level}/${c.id}`, `${level} ${c.title} · Speak (chapter)`);
 		for (const part of PARTS) {
 			if (part.startsWith('grammatik') && !c.grammar[Number(part.slice(-1)) - 1]) continue;
 			// The extra spread (second edition): only chapters that have one.

@@ -1714,7 +1714,29 @@
 				"Puedo contar una pregunta de sí o no con if o whether: He asked if I had a car",
 				"Puedo contar órdenes y peticiones: She told me to wait, he asked me not to be late",
 				"Puedo contar ofertas y sugerencias: She offered to help, he suggested going"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "¿Qué te preguntaron? Contar una entrevista de trabajo: las preguntas, las órdenes, las ofertas y las sugerencias.",
+					"material": "Eres un amigo que quiere saber cómo me fue en una entrevista de trabajo en Austin. Primero haz tú de entrevistador durante un minuto y hazme cinco preguntas directas (Where do you live? Do you have a car? Can you start on Monday? Why did you leave your last job? What are your strengths?). Luego vuelve a ser mi amigo y pregunta So, what did they ask you?, para que yo cuente cada pregunta en estilo indirecto (She asked where I lived. He asked if I had a car.). Después pregunta qué me dijeron que hiciera y qué me ofrecieron (What did they tell you to do? Did they offer anything? What did they suggest?). Si dejo el orden de pregunta (She asked where did I live), no me corrijas: anótalo.",
+					"points": [
+						"Contar preguntas: She asked where I lived. He asked if / whether I had a car.",
+						"Contar órdenes y peticiones: She told me to wait. He asked me not to be late.",
+						"Ofertas y sugerencias: She offered to help. He suggested going."
+					],
+					"words": [
+						"asked if",
+						"asked where",
+						"wanted to know",
+						"told me to",
+						"asked me not to",
+						"offered to",
+						"suggested",
+						"candidate",
+						"strength"
+					]
+				}
+			}
 		},
 		{
 			"id": "molasses",
@@ -6689,7 +6711,28 @@
 				"Puedo decir qué quizá pasó: She might have forgotten, they could have left",
 				"Puedo decir que algo no pudo pasar: They can't have been attacked",
 				"Puedo añadir un dato extra con comas: John White, who was an artist, sailed back"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "¿Qué les pasó? Un misterio del pasado y otros más pequeños, resueltos con deducciones.",
+					"material": "Cuenta en tres frases el misterio de la colonia perdida de Roanoke: más de cien colonos desaparecieron, las casas estaban desmontadas y solo quedó una palabra tallada en un poste. Pregunta: What must have happened? What might have happened? What can't have happened, and why? Luego da cuatro pistas de la vida diaria y pide una deducción para cada una (The streets are wet. My neighbor's car is gone and the lights are off. She didn't answer three calls. The cake has disappeared and the dog looks happy.). Al final pídeme dos frases con un dato extra entre comas (John White, who was an artist, sailed back.) sobre personas que conozco.",
+					"points": [
+						"Deducir el pasado: must have (seguro), might / could have (quizá), can't have (imposible) + participio",
+						"Relativas con comas para el dato extra: My sister, who lives in Lima, …"
+					],
+					"words": [
+						"must have",
+						"might have",
+						"could have",
+						"can't have",
+						"vanish",
+						"abandon",
+						"evidence",
+						"colony",
+						"who"
+					]
+				}
+			}
 		},
 		{
 			"id": "valmeyer",
@@ -8380,7 +8423,29 @@
 				"Puedo decir qué habré terminado para una fecha: By June, I'll have finished",
 				"Puedo hablar de una inundación y de la reconstrucción de un pueblo: levee, flood, builder",
 				"Puedo hablar del medio ambiente: renewable energy, waste, pollution"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Un pueblo en la colina: lo que estaré haciendo y lo que habré terminado, y un pueblo que se mudó por una inundación.",
+					"material": "Pregunta por mi futuro con dos formas: What will you be doing this time tomorrow? Where will you be living in five years? What will you have finished by June? How many years of English will you have studied by the end of this year? Will you be using your phone tonight at ten? Luego cuenta en dos frases que un pueblo de Illinois se mudó a una colina después de una inundación, y pregunta: If your town flooded, what would people be doing a week later? What will your town have changed by 2040? Termina con el medio ambiente: What will we be using instead of gas? Will we have stopped using plastic?",
+					"points": [
+						"Futuro en marcha: will be doing - This time tomorrow, I'll be flying.",
+						"Futuro terminado: will have done - By June, I'll have finished.",
+						"by + fecha"
+					],
+					"words": [
+						"will be doing",
+						"will have finished",
+						"this time tomorrow",
+						"by June",
+						"by then",
+						"flood",
+						"levee",
+						"renewable energy",
+						"pollution"
+					]
+				}
+			}
 		},
 		{
 			"id": "letters",
@@ -10084,7 +10149,28 @@
 				"Puedo decir «yo también» y «yo tampoco»: So do I, Neither have I",
 				"Puedo entender la página de cartas de un periódico local",
 				"Puedo escribir una carta corta al editor con mi opinión"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Cartas al periódico del pueblo: un debate local, con contrastes y con «yo también» y «yo tampoco».",
+					"material": "Eres el editor de un periódico semanal de un pueblo de Vermont y defiendes una postura sobre un tema local: quitar el estacionamiento de la calle principal para poner un carril de bicicletas. Di tu postura en tres frases y pide la mía. Responde a mis argumentos y pídeme que contraste dos ideas cada vez (although, despite, whereas, however). Cuatro veces di una frase corta sobre ti (I ride a bike to work. I have never owned a car. I don't like traffic. I can't park anywhere.) y espera que yo conteste So do I, Neither have I, Neither do I, Neither can I, o lo contrario. Al final pídeme que te dicte mi carta al editor en tres frases y busca conmigo un punto medio.",
+					"points": [
+						"Contrastes: although + frase, despite + nombre o -ing, whereas, However,",
+						"Yo también / yo tampoco: So do I. So have I. Neither do I. Neither can I."
+					],
+					"words": [
+						"although",
+						"despite",
+						"whereas",
+						"however",
+						"So do I",
+						"Neither have I",
+						"editor",
+						"article",
+						"front page"
+					]
+				}
+			}
 		},
 		{
 			"id": "bottles",
@@ -11789,7 +11875,29 @@
 				"Puedo decir el resultado de algo con therefore y as a result",
 				"Puedo dar mi opinión y responder con I see your point, but",
 				"Puedo hablar de reciclaje y de moverme por una ciudad de bicicletas"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Para ahorrar: un debate sobre el reciclaje y el depósito por cada botella, con el para qué y el resultado.",
+					"material": "Propón el debate y defiende una postura: cada botella y cada lata debería tener un depósito de diez centavos que se devuelve en un centro de reciclaje. Pide mi opinión con razones. Pregunta para qué hago las cosas (Why do you recycle? Why do people go by bike in Portland?), para que yo conteste con to, in order to, so as not to o so that. Da tres hechos y pídeme el resultado con therefore o as a result (Ten cents is paid for every bottle. / The center is far away. / Bikes are free to park.). Responde a mis argumentos para que yo diga I see your point, but … Cierra con un punto medio o con agree to disagree.",
+					"points": [
+						"Para qué: to, in order to, so as not to + verbo; so that + frase",
+						"El resultado: therefore, as a result",
+						"Opinar y responder: In my opinion … / I see your point, but …"
+					],
+					"words": [
+						"in order to",
+						"so as not to",
+						"so that",
+						"therefore",
+						"as a result",
+						"I see your point, but",
+						"recyclable",
+						"redeem",
+						"return center"
+					]
+				}
+			}
 		},
 		{
 			"id": "screens",
@@ -13534,7 +13642,29 @@
 				"Puedo hablar de mi tiempo frente a pantallas y de las reglas de mi casa",
 				"Puedo usar el vocabulario de la tecnología: charger, password, log in, back up",
 				"Puedo entender un acuerdo familiar con reglas escritas"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Le dejan quedarse despierto: las reglas de mi casa de antes y de ahora, y las pantallas.",
+					"material": "Pregunta por las reglas de cuando yo era niño: What did your parents make you do? What did they let you do on weekends? What weren't you allowed to do? Were you made to go to bed early? Luego por hoy: What are you allowed to do at work? Does your boss let you use your phone? What would you make your children do? Después cuéntame un problema de un amigo (su hijo de doce años pasa seis horas al día con la consola y perdió el vuelo de las vacaciones por quedarse jugando) y pregunta: What must have happened? What should the parents have done? What would you have done? Termina pidiendo tres reglas para un acuerdo familiar sobre pantallas.",
+					"points": [
+						"make + persona + verbo (obligar): They made me clean my room. / En pasiva: I was made to wait.",
+						"let + persona + verbo (dejar): They let him stay up.",
+						"be allowed to (tener permiso)"
+					],
+					"words": [
+						"made me",
+						"let me",
+						"allowed to",
+						"wasn't allowed to",
+						"was made to",
+						"screen time",
+						"password",
+						"charger",
+						"log in"
+					]
+				}
+			}
 		},
 		{
 			"id": "clocks",
@@ -15177,7 +15307,27 @@
 				"Puedo formar palabras de una misma familia: -tion, -ness, un-, dis-",
 				"Puedo hablar de husos horarios y del cambio de hora: time difference, daylight saving time",
 				"Puedo leer una tarjeta de husos horarios y calcular qué hora es en otra ciudad"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "En vez de cambiar la hora: lo que hago antes, después y en vez de otra cosa, y la diferencia horaria.",
+					"material": "Pregunta para que yo use preposición + -ing: What do you do before going to bed? What do you do after getting up? What do you do instead of driving? What are you good at? What are you interested in learning? What are you tired of doing? Thank me for something and wait for my answer (Thank you for waiting.). Luego los husos horarios: What's the time difference between your city and New York? Does your country change the clocks? What do you think about daylight saving time? Al final da cinco palabras y pide otra de la misma familia (decide → decision, happy → happiness / unhappy, agree → disagree, different → difference, inform → information).",
+					"points": [
+						"Preposición + -ing: before leaving, instead of driving, interested in learning, thank you for waiting",
+						"Familias de palabras: -tion, -ness, un-, dis-"
+					],
+					"words": [
+						"before leaving",
+						"after getting up",
+						"instead of",
+						"good at",
+						"interested in",
+						"time zone",
+						"time difference",
+						"daylight saving time"
+					]
+				}
+			}
 		},
 		{
 			"id": "news",
@@ -16803,7 +16953,28 @@
 				"Puedo decir si una noticia es confiable: fake news, check the source",
 				"Puedo usar find out, point out, come up with, put off y give up",
 				"Puedo leer un guion de noticias y encontrar los datos: hora, lugar y fuente"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Última hora: un debate sobre las noticias, las fuentes y las noticias falsas.",
+					"material": "Eres el locutor de una radio local de Montana y propones el debate: las redes sociales deberían comprobar cada noticia antes de dejar que se comparta. Defiende una postura y pide la mía con razones. Lee un titular dudoso (Scientists say coffee makes you live to 120.) y pregunta How would you find out if it is true? Who is the source? Haz preguntas que piden un verbo con partícula: When did you last find out that a story was fake? Who pointed it out? Have you ever put off checking something? What idea would you come up with to stop fake news? When do you give up reading an article? Cuéntame una experiencia tuya inventada y pide una mía. Cierra con un punto medio.",
+					"points": [
+						"El vocabulario de las noticias: headline, source, reporter, breaking news, fake news; the news is (singular)",
+						"Verbos con partícula: find out, point out, come up with, put off, give up"
+					],
+					"words": [
+						"headline",
+						"source",
+						"breaking news",
+						"fake news",
+						"find out",
+						"point out",
+						"come up with",
+						"put off",
+						"give up"
+					]
+				}
+			}
 		},
 		{
 			"id": "tahoe",
@@ -18405,7 +18576,29 @@
 				"Puedo decir at work, at home y go to bed sin artículo",
 				"Puedo contar una noticia con la pasiva y el discurso indirecto: had been closed, would be reopened",
 				"Puedo leer un mapa de senderos y encontrar los nombres, las millas y la dificultad"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "El lago y las montañas: lugares que conozco, con the o sin the, y una noticia contada después.",
+					"material": "Pregunta por la geografía de mi país y de mis viajes, para que yo decida si va the: What is the longest river in your country? What mountains are near your city? Which lake or mountain would you like to visit? Have you been to the United States or the Netherlands? Which ocean is closest to you? Luego la rutina sin artículo: Where are you at nine in the morning? (at work, at school, at home) When do you go to bed? Después lee un aviso (The trail is closed. It will be reopened on Friday.) y pregunta mañana: What did the ranger say?, para que yo lo cuente en pasado (He said the trail had been closed and would be reopened.).",
+					"points": [
+						"the con ríos, océanos, cordilleras y países plurales: the Mississippi, the Sierra Nevada, the United States",
+						"Sin the con lagos, montañas solas y la rutina: Lake Tahoe, Mount Whitney, at work, go to bed",
+						"Contar un aviso: He said it had been closed and would be reopened."
+					],
+					"words": [
+						"the river",
+						"the Sierra Nevada",
+						"Lake Tahoe",
+						"the United States",
+						"at work",
+						"at home",
+						"go to bed",
+						"trail",
+						"ranger"
+					]
+				}
+			}
 		},
 		{
 			"id": "bear",
@@ -20030,7 +20223,29 @@
 				"Puedo usar must have y would have para deducir o imaginar lo que pasó",
 				"Puedo dar mi opinión con in my opinion, for, against e in the end",
 				"Puedo comprobar una noticia: la fuente, el nombre y la fecha"
-			]
+			],
+			"speak": {
+				"focus": {
+					"topic": "Un oso en la piscina: una noticia curiosa, lo que se dijo, lo que debió de pasar, y un debate sobre los animales salvajes en la ciudad.",
+					"material": "Lee la noticia en cuatro frases: un oso fue visto a las seis de la mañana en la piscina de una casa de California; la puerta fue abierta por un agente; el agente dijo que el oso había estado una hora en el agua; nadie resultó herido. Pregunta: What was seen? Who opened the gate? What did the officer say? Why must the bear have come? What would have happened if the family had been in the pool? Luego propón el debate y defiende una postura: habría que llevarse a los osos lejos de las ciudades. Pide mi opinión (In my opinion …; I'm for / against …), responde a mis argumentos y pregunta al final cómo comprobaría yo que la noticia es verdadera: la fuente, el nombre y la fecha.",
+					"points": [
+						"La pasiva y quién lo hizo: The bear was seen at six. The gate was opened by an officer.",
+						"Lo que se dijo: The officer said the bear had been in the water.",
+						"Deducir e imaginar: It must have been hot. It would have been dangerous."
+					],
+					"words": [
+						"was seen",
+						"was opened by",
+						"said that",
+						"must have",
+						"would have",
+						"in my opinion",
+						"for",
+						"against",
+						"in the end"
+					]
+				}
+			}
 		}
 	]
 }

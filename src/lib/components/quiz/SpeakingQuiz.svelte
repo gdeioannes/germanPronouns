@@ -22,6 +22,7 @@
 		fixFitsLevel,
 		renderSpeakingPrompt,
 		resolveSession,
+		withChapterFocus,
 		type SpeakingManifest,
 		type SpeakingTemplate
 	} from '$lib/domain/speakingPrompt';
@@ -30,15 +31,19 @@
 	import { storage } from '$lib/services/storage';
 	import { AI_ASSISTANTS, assistantHref } from '$lib/services/aiApps';
 	import type { SpeakingQuiz } from '$lib/content/types';
+	import type { SpeakChapter } from '$lib/server/speakChapters';
 
 	let {
 		quiz,
+		chapters = [],
 		courseId,
 		learnLocale,
 		uiLang,
 		onFinish
 	}: {
 		quiz: SpeakingQuiz;
+		/** The book chapters that use this exercise, each with its own conversation (server/speakChapters). */
+		chapters?: SpeakChapter[];
 		courseId: string;
 		learnLocale: string;
 		uiLang: string;
@@ -47,6 +52,28 @@
 	} = $props();
 
 	const session = $derived(resolveSession(quiz.speaking, manifest as SpeakingManifest));
+
+	/**
+	 * The book chapter the learner is on, or null for the exercise as it is.
+	 * Several chapters of a book send their reader here; each has a conversation
+	 * of its own. The chapter's printed code opens the page with ?chapter=<id>;
+	 * a book printed before those codes existed opens it bare, and the learner
+	 * picks the chapter here.
+	 */
+	let chapterId = $state<string | null>(null);
+	const chapter = $derived(chapters.find((c) => c.id === chapterId) ?? null);
+	/** The exercise as this chapter runs it. */
+	const exercise = $derived(withChapterFocus(quiz.speaking, chapter?.focus));
+	// Read in the browser: the page is prerendered once, without the query.
+	$effect(() => {
+		quiz.id;
+		const asked = new URLSearchParams(location.search).get('chapter');
+		chapterId = chapters.some((c) => c.id === asked) ? asked : null;
+	});
+	function pickChapter(id: string | null) {
+		chapterId = id;
+		copied = false;
+	}
 
 	let prompt = $state('');
 	let copied = $state(false);
@@ -93,7 +120,7 @@
 		readingGen: t('Read a passage, then answer questions')
 	};
 	const brief = $derived.by(() => {
-		const e = quiz.speaking;
+		const e = exercise;
 		const what = MODE_LABELS[e.mode ?? 'conversation'] ?? 'A conversation';
 		const scene =
 			typeof e.material === 'string' ? e.material.match(/^(?:Scene|Game|Story beats|The message)[^\n]*/)?.[0] : undefined;
@@ -107,6 +134,8 @@
 	});
 
 	$effect(() => {
+		// Read before the first await, so picking a chapter renders the prompt again.
+		const ex = exercise;
 		(async () => {
 			// The learner's recent corrections ride along as PERSONAL FOCUS, so
 			// the AI weaves one or two back in and reports on improvement. Only
@@ -121,7 +150,7 @@
 				.filter((f) => !seen.has(f.said) && seen.add(f.said))
 				.slice(0, 3);
 			prompt = renderSpeakingPrompt({
-				exercise: quiz.speaking,
+				exercise: ex,
 				template: template as SpeakingTemplate,
 				manifest: manifest as SpeakingManifest,
 				learnLang: learnLocale,
@@ -131,7 +160,7 @@
 				referenceNotes: flattenHelp(),
 				// Only where the exercise opts in: the picture is usually the
 				// module's reading scene, and it should not hijack the opening.
-				pictureDescription: quiz.speaking.describePicture ? (quiz.imageDescription ?? '') : ''
+				pictureDescription: ex.describePicture ? (quiz.imageDescription ?? '') : ''
 			});
 		})();
 	});
@@ -190,13 +219,29 @@
 				<p class="lede">
 					{t('This exercise runs in your own AI assistant, in voice mode — about {min} minutes. Copy the prompt, paste it there, and follow its instructions.', { min: session.durationMinutes })}
 				</p>
-				{#if quiz.image && quiz.speaking.describePicture}
+				{#if quiz.image && exercise.describePicture}
 					<!-- The picture the session opens with: the tutor cannot see it, the
 					     prompt tells it what is there, and the learner describes it. -->
 					<figure class="scene">
 						<img src="/img/{quiz.image}.webp" alt={quiz.imageDescription} width="1024" height="768" />
 						<figcaption>{t('Start by describing this picture — your assistant will ask you to.')}</figcaption>
 					</figure>
+				{/if}
+				{#if chapters.length}
+					<!-- Several chapters of the book share this exercise: each has its own conversation. -->
+					<div class="chapters">
+						<p class="chapters-ask">{t('Here from the book? Pick your chapter: each one has its own conversation.')}</p>
+						<div class="chapters-list" role="group" aria-label={t('Book chapter')}>
+							<button type="button" class="chapter-pick" aria-pressed={chapterId === null} onclick={() => pickChapter(null)}>{t('No chapter')}</button>
+							{#each chapters as c (c.id)}
+								<button type="button" class="chapter-pick" aria-pressed={chapterId === c.id} onclick={() => pickChapter(c.id)}>
+									<span class="tnum">{c.n}</span>
+									<span lang={learnLocale}>{c.title}</span>
+								</button>
+							{/each}
+						</div>
+						{#if chapter}<p class="chapters-topic">{chapter.focus.topic}</p>{/if}
+					</div>
 				{/if}
 				<!-- The brief: the prompt below is for the assistant, this is for the learner. -->
 				<div class="brief">
@@ -394,6 +439,51 @@
 		background: var(--surface-alt);
 		font-size: var(--step--1);
 		line-height: 1.5;
+	}
+
+	/* The chapter picker wraps into rows: never a strip to scroll sideways. */
+	.chapters {
+		display: grid;
+		gap: 0.5rem;
+		margin-bottom: 0.75rem;
+	}
+	.chapters-ask,
+	.chapters-topic {
+		margin: 0;
+		font-size: var(--step--1);
+		line-height: 1.5;
+	}
+	.chapters-ask {
+		color: var(--ink-muted);
+	}
+	.chapters-list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+	.chapter-pick {
+		display: inline-flex;
+		align-items: baseline;
+		gap: 0.4em;
+		min-height: 2.5rem;
+		padding: 0.35rem 0.8rem;
+		border: 1px solid var(--line);
+		border-radius: 999px;
+		background: transparent;
+		color: inherit;
+		font: inherit;
+		font-size: var(--step--1);
+		text-align: start;
+		cursor: pointer;
+	}
+	.chapter-pick .tnum {
+		font-weight: 700;
+	}
+	.chapter-pick[aria-pressed='true'] {
+		border-color: var(--accent-ink);
+		box-shadow: inset 0 0 0 1px var(--accent-ink);
+		color: var(--accent-ink);
+		font-weight: 600;
 	}
 
 	.brief p {

@@ -1521,7 +1521,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta cómo fue una venta de garaje o un mercadillo que conozcas."
+		"intro": "Abre el código y habla con tu IA, que vende en una venta de garaje: pregunta cuánto queda, elige entre dos cosas con *both* o *neither* y regatea con *so* y *such*.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En la venta de garaje más larga del mundo: cuánto hay de cada cosa, elegir entre dos, y regatear con énfasis.",
+			"material": "Escena: un puesto de la venta de garaje de la carretera 127, en Tennessee. Primera ronda: tú vendes, yo compro. Pregunto cuánto queda de varias cosas y tú contestas con cantidades para que yo reaccione (There are only a few chairs left. There is hardly any space in my car. We have plenty of lamps.). Enséñame dos relojes y pregunta Which one do you want?, para que yo conteste con both, either o neither. Sube el precio una vez, para que yo proteste con so o such (It's so expensive! It's such an old clock!). Segunda ronda: pregunta por mi casa: Do you have many old things? How much free time do you have? Do few or a few of your friends like antiques? (la diferencia entre few y a few).",
+			"points": [
+				"Cantidades: a few / few, a little / little, plenty of, hardly any",
+				"Dos cosas: both, either, neither",
+				"Énfasis: so + adjetivo, such a + nombre"
+			],
+			"words": [
+				"a few",
+				"few",
+				"a little",
+				"plenty of",
+				"hardly any",
+				"both",
+				"neither",
+				"so cheap",
+				"such a bargain"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la conversación de Carla y Tom en una puerta de embarque. Oirás *hardly any*, *plenty of*, *so* y *such a*. Escúchala una vez entera y contesta con una palabra."

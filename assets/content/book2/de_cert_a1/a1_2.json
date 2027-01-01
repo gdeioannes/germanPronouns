@@ -3182,7 +3182,23 @@
 				"intro": "Three short adverts read aloud: a flat, a bike, a German course. Listen, then answer the questions in the app."
 			},
 			"speak": {
-				"intro": "A quick talk with the tutor about what you have, what you need and whose things they are. Three minutes."
+				"intro": "A quick talk with the tutor about what you have, what you need and whose things they are. Three minutes.",
+				"focus": {
+					"topic": "My room and my things: what I have, what I need, and whose things they are.",
+					"material": "Ask what is in my room (Was hast du in deinem Zimmer?), what I need for it (Was brauchst du noch?) and what I do not have (Hast du einen Teppich?). Then point at things and ask whose they are (Ist das dein Rucksack? Ist das ihre Lampe?), so that I answer with mein, sein, ihr or unser. Ask twice about a person or a thing so that I answer with ihn, sie or es (Siehst du den Schrank? Kennst du meinen Bruder?).",
+					"points": [
+						"Whose it is: mein, dein, sein, ihr, unser",
+						"me, you, him: mich, dich, ihn"
+					],
+					"words": [
+						"das Zimmer",
+						"das Bett",
+						"der Schrank",
+						"das Regal",
+						"die Lampe",
+						"der Rucksack"
+					]
+				}
 			},
 			"canDo": [
 				"say whose something is: mein, dein, sein, ihr, unser",
@@ -4691,7 +4707,24 @@
 				"intro": "Short everyday sentences with their times, read aloud. Hear each one, say it, and listen to yourself."
 			},
 			"speak": {
-				"intro": "Tell the tutor about your day: what you can, must and want to do. It asks, you answer, it notes your slips."
+				"intro": "Tell the tutor about your day: what you can, must and want to do. It asks, you answer, it notes your slips.",
+				"focus": {
+					"topic": "What I can, must, want and may do: in my course, at work and at home.",
+					"material": "Ask about things I can do (Kannst du schwimmen? Was kannst du gut?), things I must do today (Was musst du heute machen?), things I want to learn (Was möchtest du lernen?) and what is allowed in my course or my house (Darf man im Kurs essen? Was darf man nicht?). At least one question where the honest answer is Ich muss nicht … and one where it is Man darf nicht …",
+					"points": [
+						"können, müssen, wollen, dürfen, möchten with the second verb at the end: Ich kann gut kochen.",
+						"nicht müssen is not nicht dürfen"
+					],
+					"words": [
+						"der Kurs",
+						"die Lehrerin",
+						"lernen",
+						"schwimmen",
+						"können",
+						"müssen",
+						"dürfen"
+					]
+				}
 			},
 			"canDo": [
 				"say what I can, must, want and may do",
@@ -7434,7 +7467,23 @@
 				"intro": "Anna leaves Tom a phone message: when, where, how much. Listen twice, then do the exercise about it."
 			},
 			"speak": {
-				"intro": "Tell the tutor about your week: times, dates, what you do when. It asks, you answer, and it notes what to fix."
+				"intro": "Tell the tutor about your week: times, dates, what you do when. It asks, you answer, and it notes what to fix.",
+				"focus": {
+					"topic": "My week and my year: what I do on which day, at what time, and the dates that matter to me.",
+					"material": "Ask what I do on two days of the week (Was machst du am Montag?) and at what time (Um wie viel Uhr?). Ask for dates: Wann hast du Geburtstag? Wann hat deine Mutter Geburtstag? Welches Datum ist heute? Then ask about months and seasons: In welchem Monat hast du Urlaub? Was machst du im Sommer?",
+					"points": [
+						"When: um acht Uhr, am Montag, im Mai, im Sommer",
+						"A date: am dritten Oktober, am ersten Mai"
+					],
+					"words": [
+						"die Woche",
+						"das Wochenende",
+						"der Monat",
+						"der Geburtstag",
+						"der Sommer",
+						"der Kalender"
+					]
+				}
 			},
 			"canDo": [
 				"name the days, the months and the seasons",
@@ -10525,7 +10574,24 @@
 				"intro": "The station announcement again: where each train goes, and what to do when yours does not. Note every nach and von."
 			},
 			"speak": {
-				"intro": "Tell the tutor where you go in a week and how you get there. It asks, you answer, and it notes what to fix."
+				"intro": "Tell the tutor where you go in a week and how you get there. It asks, you answer, and it notes what to fix.",
+				"focus": {
+					"topic": "Where I go in a week and how I get there.",
+					"material": "Ask where I go on a normal day and on Saturday (Wohin fährst du am Morgen? Wohin gehst du am Samstag?), so that I answer with nach, in or zu: nach Berlin, in die Stadt, zum Arzt, zur Arbeit. Ask how I get there (Fährst du mit dem Bus oder mit dem Fahrrad?). Twice ask Wo bist du dann? right after a Wohin question, so that I have to change from wohin to wo. Ask one question each with für, ohne and durch (Für wen kaufst du ein? Gehst du durch den Park?).",
+					"points": [
+						"Where to: nach Berlin, in die Stadt, zum Arzt, zur Arbeit",
+						"Wo? or Wohin?",
+						"für, ohne, durch with den: ohne den Schlüssel"
+					],
+					"words": [
+						"das Fahrrad",
+						"der Bus",
+						"der Zug",
+						"die Haltestelle",
+						"fahren",
+						"gehen"
+					]
+				}
 			},
 			"canDo": [
 				"say where I am going: nach, in, zu",
@@ -13428,7 +13494,26 @@
 				"intro": "A phone message with a time, a place and what to bring: exactly what you need to catch when a surgery calls you back."
 			},
 			"speak": {
-				"intro": "A quick talk with the tutor about what you have and what you need. Tell it what hurts, too. Three minutes."
+				"intro": "A quick talk with the tutor about what you have and what you need. Tell it what hurts, too. Three minutes.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "At the doctor's: what hurts, what I have, what I need, and what I must do now.",
+					"material": "Scene: a doctor's practice. First you are the receptionist on the phone: ask Was kann ich für Sie tun? and give me an appointment with a day and a time. Then you are the doctor: ask Was tut weh?, Haben Sie Fieber?, Seit wann?, ask about two more parts of the body, and tell me two things I must do (Sie müssen viel trinken.). Ask me to say back what I must do. Last, in the pharmacy: ask what I need (Was brauchen Sie?).",
+					"points": [
+						"What hurts: Mein Kopf tut weh. Meine Augen tun weh.",
+						"What I have and need: Ich habe Fieber. Ich brauche einen Termin.",
+						"müssen with the verb at the end: Ich muss im Bett bleiben."
+					],
+					"words": [
+						"der Kopf",
+						"der Hals",
+						"der Zahn",
+						"das Fieber",
+						"der Termin",
+						"krank",
+						"die Apotheke"
+					]
+				}
 			},
 			"canDo": [
 				"say what hurts: tut weh, tun weh",
@@ -15150,7 +15235,24 @@
 				"intro": "A family trip to Munich, read aloud. It is told in the present: retell each sentence out loud in the past, with war, hatte and the Perfekt."
 			},
 			"speak": {
-				"intro": "Tell the tutor about your last weekend. It asks what you did, you answer in the past, and it notes what to fix."
+				"intro": "Tell the tutor about your last weekend. It asks what you did, you answer in the past, and it notes what to fix.",
+				"focus": {
+					"topic": "Yesterday and last weekend: where I was, how it was, and what I did.",
+					"material": "Ask where I was and how it was (Wo warst du gestern? Wie war das Wetter? Hattest du Zeit?). Then ask what I did, with at least two questions that need haben (Was hast du gegessen? Was hast du gekauft?) and two that need sein (Wohin bist du gegangen? Wann bist du nach Hause gekommen?). Ask about a flea market: Was hast du dort gesehen?",
+					"points": [
+						"war and hatte: Ich war im Park. Ich hatte keine Zeit.",
+						"The past with haben or sein and the ge-form at the end: Ich habe Kuchen gegessen. Ich bin nach Hause gegangen."
+					],
+					"words": [
+						"gestern",
+						"das Wochenende",
+						"der Flohmarkt",
+						"gemacht",
+						"gegessen",
+						"gekauft",
+						"gegangen"
+					]
+				}
 			},
 			"canDo": [
 				"say where I was and how I was: war, hatte",
@@ -18089,7 +18191,26 @@
 				"intro": "Anna leaves a message about Saturday: when, where, what to bring. Listen, then write the answer you would send her."
 			},
 			"speak": {
-				"intro": "Talk with the tutor about your week: suggest a time, say no politely, offer another day. It notes what to fix."
+				"intro": "Talk with the tutor about your week: suggest a time, say no politely, offer another day. It notes what to fix.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Making plans with a friend: inviting, saying no politely with a reason, and offering another day.",
+					"material": "Scene: you are my friend and we plan the week. Invite me to something on a day and at a time (Hast du am Freitag um sieben Zeit?). I must say no politely, give a reason with denn or aber, and offer another day. Do this three times with three different invitations (dinner, cinema, a birthday). Then swap: I invite you, you say no once and I suggest another time.",
+					"points": [
+						"Saying no politely: Ich kann leider nicht kommen. Ich möchte gern, aber …",
+						"Joining sentences with und, oder, aber, denn",
+						"A time and a day: am Sonntag um drei"
+					],
+					"words": [
+						"Zeit haben",
+						"leider",
+						"vielleicht",
+						"die Einladung",
+						"aber",
+						"denn",
+						"kommen"
+					]
+				}
 			},
 			"canDo": [
 				"invite someone and answer an invitation",

@@ -1537,7 +1537,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I saw, I bought. Cinco minutos."
+		"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I saw, I bought. Cinco minutos.",
+		"focus": {
+			"topic": "¿Qué pasó? Un día en un museo o mi último viaje, contado con los verbos irregulares.",
+			"material": "Pregunta por una visita a un museo o por mi último viaje, con preguntas que piden un verbo irregular en la respuesta: Where did you go? What did you see? What did you buy? What did you eat? Who did you meet? What did you think? Did you lose anything? What did you find? Luego di tres frases con el error típico (Yesterday I goed to the museum. I buyed a card. She eated lunch.) y pregunta cada vez Is that right?, para que yo diga la forma correcta.",
+			"points": [
+				"Irregulares para contar: went, had, did, saw, came, got, made, said, took, ate",
+				"Más irregulares: bought, thought, found, gave, told, wrote, knew, left, met, lost",
+				"Nunca goed, eated, buyed"
+			],
+			"words": [
+				"went",
+				"saw",
+				"bought",
+				"ate",
+				"met",
+				"found",
+				"lost",
+				"thought",
+				"took",
+				"museum"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Dan y Ruth se cuentan el fin de semana: escúchalos una vez entera y después apunta cada dato."

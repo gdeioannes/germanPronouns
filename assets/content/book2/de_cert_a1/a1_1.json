@@ -6904,7 +6904,24 @@
 				"intro": "Lena reads her text about herself, and every line of the flat tour is read aloud. Listen, then walk through your own flat and name each room out loud."
 			},
 			"speak": {
-				"intro": "Open the code and describe your flat to the tutor: the rooms, one piece of furniture per room, and where the cat would hide. Three minutes."
+				"intro": "Open the code and describe your flat to the tutor: the rooms, one piece of furniture per room, and where the cat would hide. Three minutes.",
+				"focus": {
+					"topic": "My flat: the rooms, one piece of furniture in each room, and where things are.",
+					"material": "Ask about my home, one question at a time: Wie viele Zimmer hat deine Wohnung? Was ist in der Küche? Was ist im Wohnzimmer? Then ask where three things are (Wo ist der Tisch? Wo ist das Sofa? Wo ist die Lampe?) so that I answer with auf, unter, neben or an. Last question: Wo ist die Katze?",
+					"points": [
+						"der, die or das with things at home: der Tisch, die Küche, das Sofa",
+						"Where something is: auf, unter, neben, an"
+					],
+					"words": [
+						"die Wohnung",
+						"das Zimmer",
+						"die Küche",
+						"das Bad",
+						"der Tisch",
+						"das Sofa",
+						"der Stuhl"
+					]
+				}
 			},
 			"canDo": [
 				"name the rooms of a flat and the furniture in them",
@@ -8379,7 +8396,25 @@
 				"intro": "Max introduces his family and his dog, and every line of the birthday is read aloud. Listen, then say your own family out loud: name, age, one thing each has."
 			},
 			"speak": {
-				"intro": "Open the code and tell the tutor about your family: three people, their ages, and the colour of something each one owns. Three minutes."
+				"intro": "Open the code and tell the tutor about your family: three people, their ages, and the colour of something each one owns. Three minutes.",
+				"focus": {
+					"topic": "My family: three people, how old they are, and the colour of one thing each of them has.",
+					"material": "Ask who is in my family (Hast du Geschwister? Wie heißt deine Mutter?). For three people ask the age (Wie alt ist dein Bruder?) so that I answer with a number and ist. For each of them ask about one thing and its colour (Was hat deine Schwester? Welche Farbe hat das Auto?). Also say two ages yourself and ask me to repeat them back.",
+					"points": [
+						"haben: Ich habe eine Schwester. Ich habe keine Geschwister.",
+						"mein and meine: mein Bruder, meine Mutter",
+						"Ages with sein: Er ist zwölf."
+					],
+					"words": [
+						"die Mutter",
+						"der Vater",
+						"die Schwester",
+						"der Bruder",
+						"die Oma",
+						"Jahre alt",
+						"rot, blau, grün"
+					]
+				}
 			},
 			"canDo": [
 				"name the people in my family and say who is whose",
@@ -9933,7 +9968,25 @@
 				"intro": "Lena's text about herself, read aloud, and every line of Max's day. Listen, then tell your own Monday out loud, verb by verb."
 			},
 			"speak": {
-				"intro": "Open the code and tell the tutor your day: when you get up, what you eat, where you work, what you do in the evening. It asks what Max does, with du. Three minutes."
+				"intro": "Open the code and tell the tutor your day: when you get up, what you eat, where you work, what you do in the evening. It asks what Max does, with du. Three minutes.",
+				"focus": {
+					"topic": "My day from morning to night: when I get up, what I eat, where I work, what I do in the evening.",
+					"material": "Go through my day in order: Was machst du am Morgen? Was isst du zum Frühstück? Wo arbeitest du? Was machst du am Abend? Then ask two or three questions about Max, a man in Hamburg, with du and er forms of the vowel-change verbs (Was isst Max? Wohin fährt er? Wann schläft er?) and let me invent the answers.",
+					"points": [
+						"Regular present-tense endings: ich arbeite, du arbeitest, er arbeitet",
+						"Vowel-change verbs with du and er: du isst, er fährt, er schläft, sie liest"
+					],
+					"words": [
+						"das Frühstück",
+						"die Arbeit",
+						"das Büro",
+						"der Abend",
+						"arbeiten",
+						"essen",
+						"fahren",
+						"schlafen"
+					]
+				}
 			},
 			"canDo": [
 				"say what I do in the morning, at noon and in the evening",
@@ -11312,7 +11365,24 @@
 				"intro": "The market seller's prices and every line of Maya's day in Cologne, read aloud. Listen to the directions, then say them back: zum Rhein, dann rechts."
 			},
 			"speak": {
-				"intro": "Open the code and tell the tutor where you are right now and where you were today: five places, with im, in der, am, beim. Then ask it the way to the station."
+				"intro": "Open the code and tell the tutor where you are right now and where you were today: five places, with im, in der, am, beim. Then ask it the way to the station.",
+				"focus": {
+					"topic": "Where I am right now and five places I was at or go to in my city.",
+					"material": "Ask Wo bist du jetzt? Then name five places one after the other and ask me where I am each time (Park, Schule, Bahnhof, Arzt, Kino), so that I answer with im, in der, am or beim: Ich bin im Park. Ich bin in der Schule. Ich bin am Bahnhof. At the end swap: I ask you Wo ist der Bahnhof? and you answer in one short sentence.",
+					"points": [
+						"Where I am: im Park, in der Schule, am Bahnhof, beim Arzt",
+						"wo, woher and wohin: Wo bist du? Woher kommst du?"
+					],
+					"words": [
+						"die Stadt",
+						"der Bahnhof",
+						"die Haltestelle",
+						"das Museum",
+						"das Kino",
+						"der Dom",
+						"die Brücke"
+					]
+				}
 			},
 			"canDo": [
 				"name twenty places in a city",
@@ -14118,7 +14188,24 @@
 				"intro": "A dictation: short sentences about a person, read slowly, and every line of the Bürgeramt scene. Write the sentences, then check them against the key."
 			},
 			"speak": {
-				"intro": "Open the code and spell your name, your street and your city to the tutor, letter by letter and then the phone way. It spells a name back and you write it."
+				"intro": "Open the code and spell your name, your street and your city to the tutor, letter by letter and then the phone way. It spells a name back and you write it.",
+				"focus": {
+					"topic": "At the registration office: spelling my name, my street and my city, and giving the details for a form.",
+					"material": "You are the clerk at the Bürgeramt and fill in a form. Ask: Wie ist Ihr Familienname? Wie schreibt man das? (I spell it letter by letter.) Then the same for my Vorname, my Straße and my Stadt. Ask for my Telefonnummer, digit by digit. At the end spell one short German name yourself, letter by letter, and ask me to say the whole name.",
+					"points": [
+						"The alphabet, with ä, ö, ü and ß",
+						"Ich buchstabiere: M – A – Y – A.",
+						"Form words: Familienname, Vorname, Adresse"
+					],
+					"words": [
+						"der Name",
+						"der Vorname",
+						"die Adresse",
+						"die Nummer",
+						"das Formular",
+						"buchstabieren"
+					]
+				}
 			},
 			"canDo": [
 				"say the German alphabet, including the six letters in disguise",
@@ -15549,7 +15636,26 @@
 				"intro": "A café order, line by line, and every sentence of Maya's afternoon in Leipzig. Listen, then order out loud: a drink, a cake, the bill."
 			},
 			"speak": {
-				"intro": "Open the code and order from the tutor: it is the waiter, you are the guest. Then swap. Three minutes, and say the tip the German way."
+				"intro": "Open the code and order from the tutor: it is the waiter, you are the guest. Then swap. Three minutes, and say the tip the German way.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "In a café: ordering a drink and a cake politely, then paying and giving a tip.",
+					"material": "Scene: a coffee house in Leipzig. First round: you are the waiter, I am the guest. Ask Was möchten Sie?, then Sonst noch etwas?, bring the order, and when I ask for the bill say the price and ask Zusammen oder getrennt? Let me round the price up as a tip (Machen Sie neun Euro.). Second round: we swap, I am the waiter and you order one drink and one thing to eat.",
+					"points": [
+						"Ordering politely: Ich möchte … / Ich nehme … / Einen Kaffee, bitte.",
+						"ein → einen after möchten and nehmen: einen Tee, eine Limonade, ein Wasser",
+						"Paying: Die Rechnung, bitte. Stimmt so."
+					],
+					"words": [
+						"der Kaffee",
+						"der Tee",
+						"der Kuchen",
+						"die Torte",
+						"mit Milch",
+						"ohne Zucker",
+						"die Rechnung"
+					]
+				}
 			},
 			"canDo": [
 				"order a drink and a cake politely",
@@ -18371,7 +18477,23 @@
 				"intro": "A dictation of profile sentences, and the whole lost-cat story read aloud. Write the dictation, then read your own Steckbrief to the mirror."
 			},
 			"speak": {
-				"intro": "Open the code for the closing conversation: seven minutes with the tutor about you, from your name to your favourite food. Everything in this book, out loud."
+				"intro": "Open the code for the closing conversation: seven minutes with the tutor about you, from your name to your favourite food. Everything in this book, out loud.",
+				"focus": {
+					"topic": "My profile, out loud: everything about me from my name to my favourite food.",
+					"material": "Go through a profile in this order, one question each: Name, Alter, Stadt and Land, Sprachen, Familie, Arbeit, Hobby, Lieblingsessen, Lieblingsfarbe, Haustier. After that ask me to describe one person or one animal I know in three sentences: how old, what colour, what it likes.",
+					"points": [
+						"Ich spreche … / Ich komme aus … / Ich wohne in …",
+						"Mein Lieblingsessen ist … / Meine Lieblingsfarbe ist …"
+					],
+					"words": [
+						"das Alter",
+						"die Sprache",
+						"das Hobby",
+						"das Lieblingsessen",
+						"die Lieblingsfarbe",
+						"das Haustier"
+					]
+				}
 			},
 			"canDo": [
 				"write a profile of myself in ten sentences",

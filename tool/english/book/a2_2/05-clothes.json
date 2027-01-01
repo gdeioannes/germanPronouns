@@ -1606,7 +1606,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de recepcionista de un hotel. No es una tienda, pero usas lo mismo: pedir con cortesía y decir que algo es *too* ruidoso o que no es *enough*. Siete minutos."
+		"intro": "Abre el código y habla con una IA que hace de vendedor en una tienda de ropa de segunda mano: pruébate tres prendas y di si algo es *too* pequeño o no es *enough* largo. Siete minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En una tienda de ropa de segunda mano: probarme cosas, decir si me quedan, y si algo es demasiado o suficiente.",
+			"material": "Escena: una tienda de segunda mano en Austin. Tú eres el vendedor, yo el cliente. Pregunta Can I help you? y What size are you? Yo pido probarme tres prendas (Can I try this on?) y digo de cada una si me queda (It fits me. It doesn't fit. It's too small. It isn't long enough.). Pregunta por qué no me llevo dos de ellas, para que yo use too y enough (It's too expensive. I don't have enough money.). Ofrece otra talla u otro color (Blue suits you.). Al final di el precio con el impuesto y la regla de devolución, y pregunta si la he entendido.",
+			"points": [
+				"too + adjetivo, adjetivo + enough, enough + nombre: too small, big enough, enough money",
+				"En la tienda: Can I try this on? Do you have this in a large? It fits me. It suits you.",
+				"a pair of jeans, a pair of sneakers"
+			],
+			"words": [
+				"try on",
+				"size",
+				"fit",
+				"suit",
+				"too small",
+				"big enough",
+				"enough money",
+				"a pair of",
+				"receipt"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Laura compra una chaqueta de invierno y unas zapatillas en otra tienda (no son Ana, Tom y Ruth). Escucha la conversación una vez entera y apunta los colores, las tallas y los precios."

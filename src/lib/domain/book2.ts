@@ -1,4 +1,5 @@
 import { t } from '$lib/i18n/t';
+import type { SpeakingFocus } from './speakingPrompt';
 import { bookWording, type BookWording } from './bookWording';
 // Book v2 (docs/book_v2_plan.md): situation-led chapters of nine pages, with
 // photographs from Wikimedia Commons and the companion's blocks and exercise
@@ -153,7 +154,12 @@ export interface Chapter {
 	practise: Exercise[];
 	/** The extra spread; a book has it in every chapter or in none (the page count depends on it). */
 	more?: ChapterMore;
-	speak?: { intro: string };
+	/**
+	 * The chapter's speaking box. `focus` is what this chapter makes of its speaking
+	 * exercise when that is a conversation with the learner's own AI: several chapters
+	 * share one exercise, and the focus gives each its own conversation (speakingPrompt).
+	 */
+	speak?: { intro?: string; focus?: SpeakingFocus };
 	listen?: { intro: string };
 	canDo: string[];
 }

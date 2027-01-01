@@ -1715,7 +1715,24 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y preséntate a la tutora: tu nombre, de dónde eres y cómo estás. Ella te hace las mismas preguntas con otras palabras. Tres minutos."
+				"intro": "Abre el código y preséntate a la tutora: tu nombre, de dónde eres y cómo estás. Ella te hace las mismas preguntas con otras palabras. Tres minutos.",
+				"focus": {
+					"topic": "En la recepción de un hostal en Nueva York: saludar según la hora, decir mi nombre, de dónde soy y cómo estoy, y despedirme.",
+					"material": "Eres la recepcionista del hostal. Saluda según la hora (Good morning / Good evening) y pregunta: What's your name? Where are you from? How are you? Luego haz las mismas tres preguntas con otras palabras (Who are you? Are you from Mexico? Are you OK?). Preséntame a otro huésped (This is Tom. He is from Canada.) y pregunta por él: Where is he from? Termina con una despedida y espera la mía.",
+					"points": [
+						"Saludos y despedidas: Good morning, Good evening, See you later",
+						"I am, you are, he is, she is: I'm Ana. He's from Canada."
+					],
+					"words": [
+						"Hello",
+						"Good morning",
+						"My name is",
+						"I'm from",
+						"How are you?",
+						"I'm fine, thanks",
+						"See you later"
+					]
+				}
 			},
 			"listen": {
 				"intro": "El check-in de Carlos en el hostal Maple Street. Escúchalo una vez para saber quién habla y otra vez para atrapar un dato cada vez. Después, haz el ejercicio 6 con los ojos cerrados."
@@ -5000,7 +5017,25 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y preséntate en voz alta: quién eres, de dónde eres, cuántos años tienes, un teléfono y cómo se escribe tu nombre. La tutora te corrige la pronunciación. Tres minutos."
+				"intro": "Abre el código y preséntate en voz alta: quién eres, de dónde eres, cuántos años tienes, un teléfono y cómo se escribe tu nombre. La tutora te corrige la pronunciación. Tres minutos.",
+				"focus": {
+					"topic": "En el metro de Queens: de dónde soy, mi nacionalidad, qué idiomas hablo, y decir que algo no es así.",
+					"material": "Pregunta: Where are you from? What's your nationality? What languages do you speak? Luego haz cinco preguntas de sí o no, la mitad falsas a propósito, para que yo conteste con la respuesta corta y corrija (Are you from Japan? - No, I'm not. I'm from Colombia. Is your teacher American? Is English easy?). Pregunta por dos amigos míos: Where is she from? Is he Mexican? Al final pide que deletree mi país.",
+					"points": [
+						"País, nacionalidad e idioma: I'm from Egypt. I'm Egyptian. I speak Arabic.",
+						"Negar con isn't y aren't, y la respuesta corta: No, I'm not. Yes, she is."
+					],
+					"words": [
+						"Where are you from?",
+						"I'm from",
+						"I speak",
+						"Mexican",
+						"Spanish",
+						"No, I'm not",
+						"isn't",
+						"aren't"
+					]
+				}
 			},
 			"listen": {
 				"intro": "El viajero del hostal dice su nombre, de dónde es y su habitación. Escúchalo una vez para saber quién habla y otra para atrapar cada dato. Después haz el ejercicio 7."
@@ -6617,7 +6652,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: tu nombre, tu edad, un número y un precio en dólares. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: tu nombre, tu edad, un número y un precio en dólares. Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En una venta de garaje: decir qué es cada cosa, señalar con this y that, y preguntar el precio.",
+					"material": "Escena: una venta de garaje en Carolina del Norte. Primera ronda: tú vendes, yo compro. Señala cosas cercanas y lejanas y pregunta What is this? What are those?, para que yo conteste con a, an o the y con el plural (It's a camera. They are books.). Después yo pregunto los precios (How much is it? How much are they?) y tú contestas con precios de uno a veinte dólares; pídeme que repita cada precio. Segunda ronda: cambiamos, yo vendo tres cosas y tú preguntas.",
+					"points": [
+						"a, an, the y los plurales: a guitar, an umbrella, two boxes, three children",
+						"this, that, these, those",
+						"How much is it? - It's five dollars. How much are they?"
+					],
+					"words": [
+						"a camera",
+						"an umbrella",
+						"a guitar",
+						"a blanket",
+						"this",
+						"those",
+						"How much is it?",
+						"dollars"
+					]
+				}
 			},
 			"listen": {
 				"intro": "La venta de garaje de Lily y Ben: escúchala una vez entera y después apunta cada precio."
@@ -8277,7 +8332,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de vecino en una fiesta: tú hablas de tu familia y contestas sus preguntas. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que hace de vecino en una fiesta: tú hablas de tu familia y contestas sus preguntas. Cinco minutos.",
+				"focus": {
+					"topic": "En la cena de Acción de Gracias: quién es quién en mi familia, qué tiene cada uno y de quién son las cosas.",
+					"material": "Eres un vecino invitado a la cena. Pregunta por mi familia: Do you have brothers or sisters? Who is this? What's her name? How old is your father? Pregunta qué tiene cada persona (Does your sister have children? - She has a baby.) y de quién son tres cosas de la mesa (Whose phone is this? - It's my brother's. It's his phone.). Una vez di mal mi edad con have (You have thirty years?) y espera a que yo diga I am thirty.",
+					"points": [
+						"have y has: I have a brother. She has a baby.",
+						"my, your, his, her, our, their y el 's: my mother's sister",
+						"La edad con to be: I am thirty."
+					],
+					"words": [
+						"family",
+						"mother",
+						"father",
+						"brother",
+						"sister",
+						"parents",
+						"have",
+						"has",
+						"his",
+						"her"
+					]
+				}
 			},
 			"listen": {
 				"intro": "La venta de garaje de Lily y Ben otra vez, ahora con un oído en el 's: *my brother's guitar*. Escucha y rodea lo que oigas."
@@ -9945,7 +10021,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que visita tu casa por primera vez: tú le enseñas las habitaciones y dices qué hay y dónde. Cinco minutos."
+				"intro": "Abre el código y habla con una IA que visita tu casa por primera vez: tú le enseñas las habitaciones y dices qué hay y dónde. Cinco minutos.",
+				"focus": {
+					"topic": "Enseñar mi casa a alguien que viene por primera vez: las habitaciones, qué hay en cada una y dónde está cada cosa.",
+					"material": "Eres un amigo que visita mi casa por primera vez. Pregunta: How many rooms are there? Is there a balcony? Are there stairs? What is there in the living room? Luego pregunta dónde están cinco cosas (Where is the sofa? Where are the books? Where is the cat?), para que yo conteste con in, on, under, next to, behind o in front of. Haz dos preguntas con respuesta negativa (Is there a garden? - No, there isn't.).",
+					"points": [
+						"There is y There are: There is a sofa. There are three bedrooms.",
+						"Is there…? Are there…? - Yes, there is. No, there aren't.",
+						"Dónde está: in, on, under, next to, behind, in front of"
+					],
+					"words": [
+						"living room",
+						"bedroom",
+						"bathroom",
+						"balcony",
+						"sofa",
+						"shelf",
+						"there is",
+						"there are",
+						"next to",
+						"under"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Una chica llega a su apartamento compartido y su compañera le enseña cada cuarto. Escucha una vez entera y después rodea lo que oigas."
@@ -13338,7 +13435,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: te presentas, dices dónde vives, dónde trabajas y qué haces. Las respuestas cortas valen y *Slower, please* siempre está permitido. Siete minutos."
+				"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: te presentas, dices dónde vives, dónde trabajas y qué haces. Las respuestas cortas valen y *Slower, please* siempre está permitido. Siete minutos.",
+				"focus": {
+					"topic": "Mi día y mi trabajo: qué hago, dónde trabajo, qué hacen otras personas y qué no hago.",
+					"material": "Eres alguien que espera el autobús conmigo en San Francisco. Pregunta: Where do you work? What do you do every day? Where do you live? Luego pregunta por otras personas, para que yo use la -s: What does your friend do? Where does your mother work? Haz tres preguntas con respuesta negativa (Do you drive a bus? Does your brother cook? - No, he doesn't. He doesn't cook.). Al final di una hora de autobús con números (The bus is at seven fifteen.) y pregunta a qué hora es.",
+					"points": [
+						"El presente simple: I work, she works, he drives",
+						"Negar con don't y doesn't: I don't drive. She doesn't work on Sundays."
+					],
+					"words": [
+						"work",
+						"live",
+						"drive",
+						"cook",
+						"nurse",
+						"driver",
+						"every day",
+						"don't",
+						"doesn't"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dos vecinos se encuentran a las seis de la mañana en la parada del autobús: Nina trabaja en una panadería y su marido en un hospital. Escucha una vez para saber quién hace qué y otra para atrapar las horas. Después haz el ejercicio 7."
@@ -15024,7 +15140,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: haces y contestas preguntas sobre la familia, la ciudad, el trabajo y los idiomas. Las respuestas cortas valen: *Yes, I do*. Si vas rápido, di *Slower, please*. Siete minutos."
+				"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: haces y contestas preguntas sobre la familia, la ciudad, el trabajo y los idiomas. Las respuestas cortas valen: *Yes, I do*. Si vas rápido, di *Slower, please*. Siete minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Una entrevista para un cuarto en una casa compartida: hacer y contestar preguntas con do y does.",
+					"material": "Escena: una casa compartida en Seattle. Primera ronda: tú vives en la casa y yo busco un cuarto. Pregunta: Where do you live now? What do you do? Do you like cats? Do you cook? When do you get up? Does your partner live here too? Yo contesto con la respuesta corta y una frase más (Yes, I do. I cook every day.). Segunda ronda: cambiamos, y yo tengo que hacerte seis preguntas, una con cada palabra: what, where, who, when, how, why. Contesta en una frase corta. Si me falta do o does en una pregunta, no la contestes: di Sorry? y espera.",
+					"points": [
+						"Preguntas con do y does: Do you like cats? Does she work here?",
+						"Respuestas cortas: Yes, I do. No, she doesn't.",
+						"what, where, who, when, how, why + do / does"
+					],
+					"words": [
+						"Where do you live?",
+						"What do you do?",
+						"Do you like",
+						"Does she",
+						"Yes, I do",
+						"No, I don't",
+						"rent",
+						"roommate"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Maya recibe a Lucía en la casa compartida: le enseña el cuarto, habla del compañero Ben y de la renta. Escucha una vez para saber quién es quién y otra para atrapar los detalles. Después haz el ejercicio 7."
@@ -16717,7 +16853,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: preséntate, pregunta algo y, si quieres, haz como en un diner: pide algo con I'd like … y pregunta How much is it? Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: preséntate, pregunta algo y, si quieres, haz como en un diner: pide algo con I'd like … y pregunta How much is it? Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En un diner de la Ruta 66: pedir comida y bebida, preguntar precios y entender los números hasta cien.",
+					"material": "Escena: un diner en Arizona. Primera ronda: tú eres la mesera, yo el cliente. Pregunta What would you like? y Anything else? Yo pido con I'd like … y Can I have …?, y pregunto How much is it? Di los precios en dólares y centavos (four fifty, nine ninety-five) y pídeme que los repita. Di a propósito dos precios con números que se confunden (thirteen dollars / thirty dollars) y pregunta cuál dijiste. Termina cuando yo pida la cuenta: The check, please. Segunda ronda: cambiamos, yo soy el mesero y tú pides dos cosas.",
+					"points": [
+						"Pedir con cortesía: I'd like a tea, please. Can I have the menu?",
+						"Precios y números del 20 al 100: four fifty, nine ninety-five; thirteen no es thirty",
+						"How much is it? The check, please."
+					],
+					"words": [
+						"I'd like",
+						"Can I have",
+						"the menu",
+						"a sandwich",
+						"a tea",
+						"How much is it?",
+						"The check, please",
+						"Here you are"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Un desayuno en Joe's Diner: escúchalo una vez entera y después apunta cada precio, el total y el cambio."
@@ -18349,7 +18505,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: preséntate y dile de dónde eres, cuántas personas viven en tu ciudad y de qué año es. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: preséntate y dile de dónde eres, cuántas personas viven en tu ciudad y de qué año es. Cuatro minutos.",
+				"focus": {
+					"topic": "Números grandes y años: mi ciudad, mi país y el Gran Cañón.",
+					"material": "Eres un guardabosques del Gran Cañón y hablas con un visitante. Pregunta: Where are you from? How many people live in your city? How many people live in your country? What year is your city from? What year were you born? Luego di tres datos del cañón con números grandes (It is 277 miles long. It is six thousand feet deep. Five million people visit every year.) y pídeme que repita cada número. Pregunta How long is it? How deep is it?, para que yo conteste. Si digo hundreds o thousands con -s después de un número, no me corrijas: anótalo para el informe.",
+					"points": [
+						"Cientos, miles y millones sin -s: two hundred, three thousand, four million",
+						"Los años en dos mitades: nineteen nineteen, twenty twenty-four",
+						"How long / deep / wide is it?"
+					],
+					"words": [
+						"hundred",
+						"thousand",
+						"million",
+						"How long is it?",
+						"miles",
+						"feet",
+						"people",
+						"nineteen ninety"
+					]
+				}
 			},
 			"listen": {
 				"intro": "El desayuno de Joe's Diner otra vez: escúchalo y escribe cada cantidad con letras, como la dice Kim o Sam."
@@ -19853,7 +20028,25 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: preséntate, di de dónde eres y qué tienes, y hazle dos preguntas. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: preséntate, di de dónde eres y qué tienes, y hazle dos preguntas. Cuatro minutos.",
+				"focus": {
+					"topic": "Esto soy yo: presentarme con am, have y do, y hacer del mismo verbo una afirmación, una negación y una pregunta.",
+					"material": "Eres alguien que conozco en el mercado de Pike Place, en Seattle. Pregunta para que yo elija entre am, have y do: Are you hungry? Do you have a car? Do you like fruit? How old are you? Do you have brothers or sisters? What do you do? Tres veces toma una frase mía y pide la negación y la pregunta (You said: I have a brother. Now say it with not. Now ask me.). Al final espera a que yo te haga dos preguntas a ti y contéstalas.",
+					"points": [
+						"am, have o do: I am hungry. I have a car. Do you like it?",
+						"Con el mismo verbo: afirmación, negación y pregunta"
+					],
+					"words": [
+						"I am",
+						"I have",
+						"Do you",
+						"I don't have",
+						"hungry",
+						"thirsty",
+						"years old",
+						"And you?"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dos vecinos en una parada de autobús: escucha y escribe cada dato, una hora, un número o una palabra."

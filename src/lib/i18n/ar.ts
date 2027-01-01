@@ -1047,6 +1047,12 @@ export const AR: Record<string, string> = {
 		"هذا التمرين يجري في مساعد الذكاء الاصطناعي الخاص بك، بالصوت، حوالي {min} دقيقة. انسخ الطلب، والصقه هناك، واتبع تعليماته.",
 	"Start by describing this picture — your assistant will ask you to.":
 		"ابدأ بوصف هذه الصورة، وسيطلب منك مساعدك ذلك.",
+	"Here from the book? Pick your chapter: each one has its own conversation.":
+		"هل أتيت من الكتاب؟ اختر فصلك: لكل فصل محادثته الخاصة.",
+	"Book chapter":
+		"فصل الكتاب",
+	"No chapter":
+		"بلا فصل",
 	"The tutor listens for:":
 		"المعلم ينتبه إلى:",
 	"Copied":

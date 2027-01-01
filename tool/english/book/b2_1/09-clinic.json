@@ -1670,5 +1670,28 @@
 		"Puedo hablar de lo probable con bound, likely y unlikely to",
 		"Puedo describir mis síntomas y entender una receta o un seguro",
 		"Puedo llenar un formulario de paciente y pedir una cita en una clínica"
-	]
+	],
+	"speak": {
+		"focus": {
+			"mode": "roleplay",
+			"topic": "No debí esperar: en la clínica, con mis síntomas, lo que debí hacer antes y lo que probablemente pase.",
+			"material": "Escena: una clínica de Minnesota. Primero eres el recepcionista: llena conmigo el formulario del paciente (name, date of birth, insurance, symptoms) y da una cita. Luego eres la doctora: pregunta What are your symptoms? How long have you had them? Did you take anything? Dime que esperé demasiado y pregunta What should you have done? Pregunta por cosas que hice sin necesidad (You took antibiotics for a cold? - I needn't have …). Pregunta qué creo que pasará (Are you likely to need an operation? Is it bound to get better?). Explica la receta y el seguro en dos frases y pídeme que las repita con mis palabras.",
+			"points": [
+				"should have / shouldn't have + participio: I should have come sooner.",
+				"needn't have + participio; didn't need to",
+				"Lo probable: bound to, likely to, unlikely to; la salud: symptoms, prescription, insurance"
+			],
+			"words": [
+				"should have",
+				"shouldn't have",
+				"needn't have",
+				"likely to",
+				"symptoms",
+				"prescription",
+				"insurance",
+				"appointment",
+				"check-up"
+			]
+		}
+	}
 }

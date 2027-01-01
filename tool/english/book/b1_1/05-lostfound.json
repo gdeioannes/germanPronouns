@@ -1460,7 +1460,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta también algo que perdiste y cómo lo encontraste."
+		"intro": "Abre el código y habla con tu IA, que hace de empleado de una oficina de objetos perdidos: describe lo que perdiste y deduce de quién es cada cosa con *must be*, *might be* y *can't be*.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En la oficina de objetos perdidos: describir lo que perdí, deducir de quién es cada cosa y poner condiciones.",
+			"material": "Escena: la oficina de objetos perdidos de un aeropuerto de Chicago. Tú eres el empleado, yo el viajero. Yo describo un objeto que perdí y tú llenas el formulario (What does it look like? Where did you lose it?). Después enseñas cuatro objetos, uno por uno, con una pista (a red backpack with a Colombian flag; glasses with a child's name; a wallet with no ID; a key from a hotel in Miami) y preguntas Whose is it?, para que yo deduzca con must be, might be o can't be (It must be hers. It can't be mine.). Termina con las reglas de la oficina y espera que yo las repita con una condición: unless, as long as, in case (You can pick it up as long as you bring your ID. Keep the receipt in case …).",
+			"points": [
+				"Deducción: must be (seguro), might be (posible), can't be (imposible)",
+				"Condiciones: if, unless, as long as, in case",
+				"Describir un objeto perdido"
+			],
+			"words": [
+				"must be",
+				"might be",
+				"can't be",
+				"unless",
+				"as long as",
+				"in case",
+				"wallet",
+				"backpack",
+				"lost"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la conversación de Marcus y Tina con la mochila azul. Escúchala una vez entera y contesta con una palabra."

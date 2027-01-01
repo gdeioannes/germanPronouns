@@ -791,7 +791,24 @@
 				"intro": "Eine Reportage über den Fall Wirecard. Der Text wird dir vorgelesen. Achte auf die festen Paare aus Nomen und Verb (Insolvenz anmelden, Anzeige erstatten, vor Gericht stehen) und notiere jedes weitere, das du hörst."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Sag jede zweimal: einem Freund und einer Richterin."
+				"intro": "Kurze Aussagen mit dem Tutor. Sag jede zweimal: einem Freund und einer Richterin.",
+				"focus": {
+					"topic": "A dispute about money at the local court, said twice each time: to a friend and to a judge.",
+					"material": "The matter I have to tell: my landlord kept my deposit, I objected in writing, and the court has now set a date.\nRound 1 (du): you are my old friend Max over a beer; I tell him what happened, plainly (kriegen, Ärger, Kohle).\nRound 2 (Sie): you are the judge, Frau Dr. Stein; I present the same facts formally, with the verbs the law expects (Einspruch einlegen, Klage erheben, eine Frist setzen, einen Betrag erhalten). Answer with a three-sentence position: the claim is not yet proven, the other side must provide evidence, and you expect a written statement.\nRound 3 (Sie): you are a colleague who asks what the judge said; I report it. In each round, stop me once when a word is out of place for that listener and ask for the right one: kriegen, bekommen or erhalten.",
+					"points": [
+						"The verbs of law and money: Einspruch einlegen, Klage erheben, eine Frist setzen, Anspruch haben auf",
+						"One word on three levels: kriegen, bekommen, erhalten"
+					],
+					"words": [
+						"der Einspruch",
+						"die Klage",
+						"die Frist",
+						"die Kaution",
+						"erhalten",
+						"abweisen",
+						"beweispflichtig"
+					]
+				}
 			},
 			"canDo": [
 				"mit den richtigen Verben über Recht und Geld sprechen",
@@ -2139,7 +2156,26 @@
 				"intro": "Ein Radiofeature über die Arbeitnehmer im Aufsichtsrat. Notiere jedes Nomen mit seinem Verb (den Vorstand bestellen, Stellen streichen, mit einem Streik drohen) und lerne die Paare zusammen."
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor von einem Spiel oder Ereignis. Beschreib es wie ein Lokalblatt und sag dann, was wirklich geschah."
+				"intro": "Erzähl dem Tutor von einem Spiel oder Ereignis. Beschreib es wie ein Lokalblatt und sag dann, was wirklich geschah.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "A match or an event told twice: first the way the local paper would print it, then what really happened.",
+					"material": "Story beats, in order:\n1. The event: a village football match, a town festival or a contest I saw or took part in.\n2. The report as the local paper would write it, with the words that belong together (eine herbe Niederlage erleiden, einen Sieg erringen, eine Chance vergeben, klar überlegen sein).\n3. The same event as it really was, read between the lines.\n4. One comparison in full length: einer der besten …, eine der größten … der Saison, bei Weitem nicht so … wie.\n5. My verdict on the paper's version.\nFollow-up questions at the end: Welches Adjektiv gehört zu Niederlage, zu Sieg, zu Kritik? Was stand zwischen den Zeilen?",
+					"points": [
+						"Words that belong together: eine herbe Niederlage erleiden, scharfe Kritik üben, einen knappen Sieg erringen",
+						"Comparisons in full: einer der besten Spieler der Liga, bei Weitem nicht genug"
+					],
+					"words": [
+						"die Niederlage",
+						"erleiden",
+						"erringen",
+						"herb",
+						"knapp",
+						"überlegen",
+						"einer der besten",
+						"bei Weitem"
+					]
+				}
 			},
 			"canDo": [
 				"Nomen mit dem richtigen Verb verwenden",
@@ -3466,7 +3502,25 @@
 				"intro": "Ein Essay über das Haushaltsurteil von 2023. Der Text wird dir vorgelesen. Achte darauf, wie der Text vom Schuldenmachen spricht (Kredite, Sondervermögen, Konsum auf Pump), und sag bei jedem Wort, ob es warm, neutral oder kalt klingt."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Sag dasselbe über einen Kollegen: einmal warm, einmal kalt."
+				"intro": "Kurze Aussagen mit dem Tutor. Sag dasselbe über einen Kollegen: einmal warm, einmal kalt.",
+				"focus": {
+					"topic": "The same colleague described twice, once warmly and once coldly, and a job reference decoded.",
+					"material": "Round 1 (du): you are my friend Max; I tell him honestly what a former colleague was like, in warm or cold words of my own choice.\nRound 2 (Sie): you are the head of personnel, Frau Dr. Stein, and I dictate the same colleague's reference to you in reference language, where nothing negative may be said openly. Read three of my phrases back and ask what they really mean.\nRound 3 (Sie): you read me three phrases from another reference (Er war stets bemüht. Sie hat die Aufgaben zu unserer vollen Zufriedenheit erledigt. Er trug durch seine Geselligkeit zum Betriebsklima bei.) and I decode each, grading my judgement with durchaus, keineswegs or geradezu.",
+					"points": [
+						"Warm and cold words for the same thing: sparsam or geizig, selbstbewusst or arrogant, gründlich or umständlich",
+						"Grading a judgement: durchaus, keineswegs, geradezu",
+						"The code of a job reference: stets bemüht, zur vollsten Zufriedenheit"
+					],
+					"words": [
+						"das Arbeitszeugnis",
+						"stets bemüht",
+						"zur vollsten Zufriedenheit",
+						"durchaus",
+						"keineswegs",
+						"geradezu",
+						"das Ausscheiden"
+					]
+				}
 			},
 			"canDo": [
 				"hören, ob ein Wort warm oder kalt ist",
@@ -4738,7 +4792,24 @@
 				"intro": "Ein Diktat in gemischten Registern. Schreib jede Zeile und such ein Sprichwort, mit dem du antworten könntest."
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über einen Nachbarn oder eine Kollegin. Argumentiere nur mit Sprichwörtern und schau, wie lange du durchhältst."
+				"intro": "Sprich mit dem Tutor über einen Nachbarn oder eine Kollegin. Argumentiere nur mit Sprichwörtern und schau, wie lange du durchhältst.",
+				"focus": {
+					"topic": "A quarrel over the garden fence, argued with proverbs for as long as I can hold out, and softened with the Konjunktiv II.",
+					"material": "Scene: the allotment colony. You are my neighbour, Herr Brandt, whose hedge is too high and whose garden gnome looks into my plot; we use Sie. Your role: complain about my apple tree first, answer every argument of mine with a proverb (whole or half: Wer im Glashaus sitzt …; Der Apfel fällt nicht weit …; Was du heute kannst besorgen …) and challenge me to answer with one too. After about five exchanges say \"Jetzt mal ohne Sprichwort\", and from there I have to regret, ask and soften with the Konjunktiv II (Hätte ich doch …; Wären Sie so freundlich …; Ich würde meinen, dass …) and tell you what nearly happened (Um ein Haar wäre …; Beinahe hätte ich …). End by offering peace, so that I can accept or refuse with a proverb.",
+					"points": [
+						"Proverbs, whole and half, and knowing when none fits",
+						"Five shades of the Konjunktiv II: regret (Hätte ich doch …), request (Wären Sie so freundlich …), softening (Ich würde meinen …), the unreal (wenn … wäre), what nearly happened (Um ein Haar wäre …)"
+					],
+					"words": [
+						"die Hecke",
+						"der Zaun",
+						"der Gartenzwerg",
+						"um ein Haar",
+						"beinahe",
+						"hätte ich doch",
+						"Das wäre doch gelacht!"
+					]
+				}
 			},
 			"canDo": [
 				"ein Dutzend Sprichwörter nutzen, ganz und halb",
@@ -6069,7 +6140,25 @@
 				"intro": "Das Plädoyer einer Verteidigerin in einem Strafprozess. Achte auf die Verben mit Genitiv (jemanden der Untreue bezichtigen, es bedarf keines Schuldspruchs) und sag, wer oder was jeweils im Genitiv steht."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Beschuldige den Tutor förmlich einer Sache. Dann streite sie ab, förmlich."
+				"intro": "Kurze Aussagen mit dem Tutor. Beschuldige den Tutor förmlich einer Sache. Dann streite sie ab, förmlich.",
+				"focus": {
+					"topic": "A formal meeting of a club: accusing someone of something in due form, denying it in due form, and chairing the sitting.",
+					"material": "Scene: the annual meeting of a shooting club; we use Sie throughout.\nRound 1: you are the treasurer, Herr Brandt; I am a member and formally accuse you of something (the cash box is short by two hundred euros), using verbs with a genitive or dative object (jemanden einer Sache beschuldigen, bezichtigen, verdächtigen; das bedarf einer Erklärung). Deny it formally in three sentences.\nRound 2: we swap. You accuse me formally of having broken the club rules, and I deny it in due form (Dem widerspreche ich aufs Schärfste. Ich verwahre mich gegen …).\nRound 3: I chair the meeting: I open it, remember the deceased members (Wir gedenken …), put the matter to the vote, abstain myself (Ich enthalte mich der Stimme) and close. Twice ask me to join two statements with a formal connector (gleichwohl, indes, mithin, demnach).",
+					"points": [
+						"Rare case government: einer Sache bedürfen, jemanden einer Sache beschuldigen, der Verstorbenen gedenken, sich der Stimme enthalten, jemandem widersprechen",
+						"Formal connectors in the right place: gleichwohl, indes, mithin, demnach"
+					],
+					"words": [
+						"beschuldigen",
+						"bedürfen",
+						"gedenken",
+						"sich enthalten",
+						"widersprechen",
+						"gleichwohl",
+						"mithin",
+						"die Sitzung"
+					]
+				}
 			},
 			"canDo": [
 				"Verben mit Genitiv- oder Dativobjekt verwenden",
@@ -7443,7 +7532,30 @@
 				"intro": "Ein Wirtschaftstext über Weltmarktführer, die kaum jemand kennt. Der Text wird dir vorgelesen. Halt bei jedem langen Wort an (Sattelkupplungen, Mittelstandsforschung) und sag von rechts her, was es bedeutet."
 			},
 			"speak": {
-				"intro": "Abwechselnd mit dem Tutor: Einer sagt ein langes Wort, der andere packt es aus. Erfinde selbst eines."
+				"intro": "Abwechselnd mit dem Tutor: Einer sagt ein langes Wort, der andere packt es aus. Erfinde selbst eines.",
+				"focus": {
+					"mode": "wordGame",
+					"topic": "Long German words read from the right, taken apart and put together, and adjectives guessed from their suffix.",
+					"material": "Game: Auspacken und Einpacken. We take turns; ten items in all. Rules: one item, one answer, right or wrong only.\nUNPACK (you say a long word, I explain it from the right: the last part says what it is, with its article): (1) die Geschwindigkeitsbegrenzung; (2) die Autobahnraststättentoilette; (3) der Rettungsgassenverweigerer; (4) das Verkehrsüberwachungssystem.\nPACK (you describe the thing, I build the one word, with the linking s where it belongs): (5) die Gebühr, die man für die Benutzung der Autobahn bezahlt; (6) das Schild, das den Beginn einer Baustelle anzeigt; (7) ein Stau, der sich am Wochenende bildet.\nSUFFIX (you give me an adjective I may not know, I say what it must mean and from which word it comes): (8) gebührenpflichtig; (9) staufrei; (10) unüberholbar.\nAt the end I invent one long word of my own and you unpack it.",
+					"points": [
+						"Reading a long word from the right: the last part is the thing and gives the article",
+						"The linking s: Geschwindigkeits-, Verkehrs-, Rettungs-, but Autobahn-",
+						"Guessing an adjective from its suffix: -pflichtig, -frei, -bar, -los, -mäßig"
+					],
+					"words": [
+						"die Geschwindigkeitsbegrenzung",
+						"die Rettungsgasse",
+						"die Raststätte",
+						"gebührenpflichtig",
+						"staufrei",
+						"das Fugen-s"
+					],
+					"criteria": [
+						"the right head word and its article",
+						"the linking s",
+						"the meaning of the suffix"
+					]
+				}
 			},
 			"canDo": [
 				"jedes lange Wort von rechts entschlüsseln",
@@ -8749,7 +8861,24 @@
 				"intro": "Ein Essay über die Inflation von 1923. Der Text wird dir vorgelesen. Achte auf die Vorsilben in erzwingen, zerstören und enteignen und sag bei jedem Verb, was die Vorsilbe dazugibt."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor. Erzähl von deinem schlimmsten Kauf und berichte dann, eine Woche später, mit am Vortag und tags darauf."
+				"intro": "Kurze Aussagen mit dem Tutor. Erzähl von deinem schlimmsten Kauf und berichte dann, eine Woche später, mit am Vortag und tags darauf.",
+				"focus": {
+					"topic": "My worst purchase, told three times: to a friend, in a formal complaint, and a week later as a report with the times shifted.",
+					"material": "The matter I have to tell: something I bought or ordered went wrong (the wrong size, a misread price, a bid too high at an auction).\nRound 1 (du): you are my old friend Max over a beer; I tell him today what happened yesterday, plainly, with ver-verbs for everything that went wrong (sich verlesen, sich verrechnen, sich verschätzen, sich verkaufen).\nRound 2 (Sie): you are the owner of the workshop, Frau Tischler; I complain formally. Answer with a three-sentence position: the order was read back to me, the wood is already cut, you could offer a voucher.\nRound 3 (Sie): a week later you are a colleague who asks what happened and what the owner said; I report it, shifting every time word (gestern → am Vortag, heute → an jenem Tag, morgen → tags darauf) and reporting her words in the Konjunktiv I.",
+					"points": [
+						"What a prefix does to a verb: ver- for what went wrong (sich verlesen, sich verschreiben, sich verrechnen)",
+						"Shifting time words in a report: am Vortag, an jenem Tag, tags darauf"
+					],
+					"words": [
+						"sich verschreiben",
+						"sich verlesen",
+						"sich verrechnen",
+						"am Vortag",
+						"tags darauf",
+						"der Schätzwert",
+						"das Gebot"
+					]
+				}
 			},
 			"canDo": [
 				"mit ver- sagen, was schiefging",
@@ -10023,7 +10152,26 @@
 				"intro": "Ein Feuilletonartikel über die Rückkehr der Langsamkeit. Der Text wird dir vorgelesen. Achte auf „so Wendt“ und „so Berger“ und sag, wo der Autor seine Quellen wiedergibt und wo er selbst urteilt."
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor. Er erzählt dir etwas Überraschendes. Gib es im Konjunktiv I wieder und zeig mit dem Verb, ob du es glaubst."
+				"intro": "Sprich mit dem Tutor. Er erzählt dir etwas Überraschendes. Gib es im Konjunktiv I wieder und zeig mit dem Verb, ob du es glaubst.",
+				"focus": {
+					"topic": "A report from a farm: the tutor tells me something surprising, and I pass it on in the Konjunktiv I and show with my verb whether I believe it.",
+					"material": "Scene: a farm that sells a new kind of milk. You are the farmer, Herr Brandt, and I am a reporter; we use Sie. Your role: tell me four surprising things in three or four sentences each (the cows listen to music and give more milk; the milk is said to help against allergies; a study proved it; the ministry wants to ban it). After each, stop and say \"Und was schreiben Sie jetzt?\" I then report what you said in the Konjunktiv I, held over the whole passage, name the source with so, laut or zufolge, and choose a verb that shows my stance (erklären, behaupten, einräumen, beteuern, vorgeben). At the end ask which of the four I believe and why, and ask me to tell my own words from the farmer's.",
+					"points": [
+						"The Konjunktiv I held over a whole paragraph: Die Kühe gäben mehr Milch, die Wirkung sei erwiesen, man habe …",
+						"Naming a source: so der Landwirt, laut Hersteller, dem Ministerium zufolge",
+						"Taking sides with one verb: erklären, behaupten, einräumen, beteuern"
+					],
+					"words": [
+						"der Landwirt",
+						"der Hersteller",
+						"belegt",
+						"erwiesen",
+						"behaupten",
+						"einräumen",
+						"so der Landwirt",
+						"zufolge"
+					]
+				}
 			},
 			"canDo": [
 				"Quelle und Autor unterscheiden",
@@ -13823,7 +13971,25 @@
 				"intro": "Ein satirischer Text, vorgelesen. Hör, wo die Stimme flach wird: Das ist die Tatsache nach dem Lob."
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über etwas, das nicht funktioniert. Lobe es warm. Füg dann eine kurze Tatsache an und hör auf."
+				"intro": "Sprich mit dem Tutor über etwas, das nicht funktioniert. Lobe es warm. Füg dann eine kurze Tatsache an und hör auf.",
+				"focus": {
+					"topic": "Satire at the citizens' office: something that does not work, praised warmly, then one short fact, then silence.",
+					"material": "Scene: the citizens' office of a town that calls itself digital. You are the head of the office, Herr Brandt, proud of the new system; we use Sie. Your role: describe three achievements in office jargon (Ihr Anliegen wird zeitnah bearbeitet; das Formular ist online ausdruckbar; wir sind dafür leider nicht zuständig). After each, I answer in three steps: I praise it warmly and a little too much, I take one piece of your jargon literally (Was heißt zeitnah, in Tagen?), and I add one short dry fact and stop. Twice say \"Sagen Sie's doch mal salopp\" and once \"Und ohne Ironie?\", so that I have to say plainly what I mean. At the end ask me for a one-line motto for the town.",
+					"points": [
+						"False praise: saying the opposite so warmly that it shows",
+						"Taking jargon literally: zeitnah, bürgernah, niedrigschwellig",
+						"The short dry punchline, and then stopping"
+					],
+					"words": [
+						"zeitnah",
+						"zuständig",
+						"das Anliegen",
+						"die Wartemarke",
+						"mit Verlaub",
+						"eine Zumutung",
+						"Wir bitten um Ihr Verständnis."
+					]
+				}
 			},
 			"canDo": [
 				"falsches Lob erkennen und schreiben",
@@ -15076,7 +15242,30 @@
 				"intro": "Eine Kurzgeschichte, vorgelesen. Schließ die Augen. Folge nur dem Gegenstand. Sag danach, wo er am Ende ist."
 			},
 			"speak": {
-				"intro": "Kurze Aussagen mit dem Tutor, ein letztes Mal. Sag in so wenigen Worten wie möglich, was geschah, und nicht, wie du dich fühltest."
+				"intro": "Kurze Aussagen mit dem Tutor, ein letztes Mal. Sag in so wenigen Worten wie möglich, was geschah, und nicht, wie du dich fühltest.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "A short story told through one object: what happened, in as few words as possible, and never how I felt.",
+					"material": "Story beats, in order:\n1. One object on a kitchen table: a cup, a key, a letter. Whose it is, in one sentence.\n2. What someone does with it, and what is not said.\n3. A second person comes in; one thing is said, about something else.\n4. The object is moved, broken or left.\n5. The story stops, with an open end.\nRules for me: short main clauses, no word for a feeling (traurig, wütend, glücklich are forbidden), Präteritum. Follow-up questions at the end: Was ist die Geschichte, in einem Satz? Welches Wort könnte man noch streichen? Was bleibt offen? If I name a feeling, do not correct me; note it for the report.",
+					"points": [
+						"Following the object and leaving the feeling unsaid: Sie stellte die Tasse wieder hin.",
+						"Leaving out what need not be said; an open ending"
+					],
+					"words": [
+						"die Tasse",
+						"der Küchentisch",
+						"das Geschirrtuch",
+						"schwieg",
+						"stellte … hin",
+						"sah aus dem Fenster",
+						"es bleibt offen"
+					],
+					"criteria": [
+						"a named feeling where an action should show it",
+						"the Präteritum form",
+						"a sentence longer than it needs to be"
+					]
+				}
 			},
 			"canDo": [
 				"einer Kurzgeschichte am Gegenstand folgen",

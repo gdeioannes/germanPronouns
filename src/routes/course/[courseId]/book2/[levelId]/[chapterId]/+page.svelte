@@ -650,7 +650,7 @@
 						<li><a href="/play/{data.more.listen.id}"><Icon name="volume" size="1.5em" /><span><b lang={W.lang}>{W.L.listen}</b><small lang={W.lang}>{data.more.listen.title}</small></span><Icon name="arrowRight" size="1.1em" /></a></li>
 					{/if}
 					{#if data.more.speak}
-						<li><a href="{courseHref}/quiz/{data.more.speak.id}"><Icon name="mic" size="1.5em" /><span><b lang={W.lang}>{W.L.speak}</b><small lang={W.lang}>{data.more.speak.title}</small></span><Icon name="arrowRight" size="1.1em" /></a></li>
+						<li><a href="{courseHref}/quiz/{data.more.speak.id}{data.more.speak.chapter ? `?chapter=${data.more.speak.chapter}` : ''}"><Icon name="mic" size="1.5em" /><span><b lang={W.lang}>{W.L.speak}</b><small lang={W.lang}>{data.more.speak.title}</small></span><Icon name="arrowRight" size="1.1em" /></a></li>
 					{/if}
 					{#if data.more.quiz}
 						<li><a href="{courseHref}/quiz/{data.more.quiz.id}"><Icon name="cards" size="1.5em" /><span><b lang={W.lang}>{W.L.inApp}</b><small lang={W.lang}>{data.more.quiz.title}</small></span><Icon name="arrowRight" size="1.1em" /></a></li>

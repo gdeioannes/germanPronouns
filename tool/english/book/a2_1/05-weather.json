@@ -1548,7 +1548,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que te pregunta por el tiempo. Cuéntale qué tiempo hace hoy, qué hizo ayer y qué dice el pronóstico para mañana. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA que te pregunta por el tiempo. Cuéntale qué tiempo hace hoy, qué hizo ayer y qué dice el pronóstico para mañana. Cuatro minutos.",
+		"focus": {
+			"topic": "¿Se hace el picnic? El tiempo de hoy, el de ayer, el pronóstico de mañana y las estaciones.",
+			"material": "Pregunta: What's the weather like today? How many degrees is it? What was the weather like yesterday? Did it rain last weekend? What's the weather going to be like tomorrow? Luego lee un pronóstico corto de tres días (Saturday: sunny, seventy degrees. Sunday: thunderstorms, sixty percent chance of rain. Monday: cloudy and cool.) y pregunta qué día hacemos el picnic y por qué. Pregunta por las estaciones de mi país: What's the weather like in the fall? Which season do you like best?",
+			"points": [
+				"El sujeto it: It's sunny. It's raining. It was cold. It's going to snow.",
+				"Las estaciones con in the: in the summer, in the fall",
+				"Grados y probabilidad: It's fifty degrees. Sixty percent chance of rain."
+			],
+			"words": [
+				"weather",
+				"forecast",
+				"It's sunny",
+				"It's raining",
+				"it was cold",
+				"degrees",
+				"thunderstorm",
+				"in the fall",
+				"chance of rain"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Tara y Luis, dos amigos, hablan por teléfono de un picnic en un lago (no son Ana, Tom y Ben). Escúchalos una vez entera y apunta los días, los grados y el tiempo."

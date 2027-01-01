@@ -1565,7 +1565,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA de tu tiempo libre: lo que sabes hacer y lo que te gusta. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA de tu tiempo libre: lo que sabes hacer y lo que te gusta. Cuatro minutos.",
+		"focus": {
+			"topic": "Mi tiempo libre: lo que sé hacer, lo que no sé hacer, lo que me gusta y pedir un favor.",
+			"material": "Eres alguien que conozco en el paseo de Venice Beach. Pregunta qué sé hacer: Can you swim? Can you skate? Can you play the guitar? What can you do well? Luego pregunta por mis gustos, para que yo conteste con -ing: What do you like doing on weekends? Do you like cooking? What do you hate doing? Pídeme dos favores (Can you help me? Can I sit here?) y espera a que yo te pida uno a ti. Haz una pregunta de cada tipo con respuesta negativa (No, I can't. No, I don't.).",
+			"points": [
+				"can y can't sin to y sin -s: I can swim. She can't skate.",
+				"like, love, hate + -ing: I love dancing. I hate running.",
+				"Can I …? Can you …?"
+			],
+			"words": [
+				"can",
+				"can't",
+				"swim",
+				"skate",
+				"play the guitar",
+				"I like",
+				"I love",
+				"I hate",
+				"Can I",
+				"Can you"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Dos compañeros de trabajo hablan de su tiempo libre: escúchalos una vez enteros y después apunta los datos."

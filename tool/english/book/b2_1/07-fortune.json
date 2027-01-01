@@ -1669,5 +1669,28 @@
 		"Puedo hablar de préstamos, hipotecas, intereses y presupuesto",
 		"Puedo escribir una carta de reclamo formal con saludo, motivo, hechos y petición",
 		"Puedo contar la historia de una persona real con is said to y is believed to"
-	]
+	],
+	"speak": {
+		"focus": {
+			"mode": "roleplay",
+			"topic": "La mujer más rica de Wall Street: hablar de dinero en un banco, y dictar una carta de reclamo formal.",
+			"material": "Escena, primera parte: un banco de Nueva York. Tú eres la asesora, yo el cliente que quiere un préstamo. Pregunta: How much do you want to borrow? Do you owe money to anyone? Do you have a mortgage? What is your monthly budget? Can you afford the payments? Explica el interés en una frase y pregunta si lo he entendido. Una vez confunde lend y borrow (Can you borrow me your pen?) y mira si lo noto. Segunda parte: el banco me cobró dos veces. Pídeme que te dicte la carta de reclamo en cuatro partes: saludo, motivo (I am writing to complain about …), hechos con fechas y petición (I would be grateful if you could …). Al final pregunta qué se dice de una persona muy rica que conozco de oídas (She is said to …).",
+			"points": [
+				"lend (prestar), borrow (pedir prestado), owe (deber): She lent me money. I borrowed it. I owe her.",
+				"loan, mortgage, interest, budget, afford",
+				"La carta de reclamo: I am writing to complain about … I would be grateful if you could …"
+			],
+			"words": [
+				"lend",
+				"borrow",
+				"owe",
+				"loan",
+				"mortgage",
+				"interest",
+				"budget",
+				"afford",
+				"I am writing to complain"
+			]
+		}
+	}
 }

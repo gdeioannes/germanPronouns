@@ -1586,7 +1586,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de mesera en un diner. Pide tu desayuno con I’d like y pregunta Do you have any …? Cuatro minutos."
+		"intro": "Abre el código y habla con una IA que hace de mesera en un diner. Pide tu desayuno con I’d like y pregunta Do you have any …? Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Desayuno a medianoche en un diner: pedir, preguntar qué hay y qué no hay, y pagar.",
+			"material": "Escena: un diner clásico de Nueva Jersey, de noche. Tú eres la mesera, yo el cliente. Pregunta What would you like? y For here or to go? Yo pido con I'd like y Can I have …?, y pregunto tres veces Do you have any …? Contesta que sí a unas y que no a otras (Yes, we have some bagels. Sorry, we don't have any muffins.) y ofrece otra cosa. Pregunta por la bebida, para que yo diga a cup of, a glass of o a piece of. Termina cuando yo pida la cuenta. Después cambiamos: yo soy el mesero y tú preguntas Do you have any …? dos veces.",
+			"points": [
+				"some en afirmaciones, any en negaciones y preguntas: We have some eggs. We don't have any ham. Do you have any juice?",
+				"a cup of, a glass of, a piece of",
+				"I'd like …, Can I have …? For here or to go?"
+			],
+			"words": [
+				"waffle",
+				"omelet",
+				"bagel",
+				"some",
+				"any",
+				"a cup of coffee",
+				"a glass of juice",
+				"For here or to go?",
+				"the check"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Tom está solo en otro diner, a medianoche, con otra mesera. Escúchalo una vez entero y apunta qué pide y cuánto paga."

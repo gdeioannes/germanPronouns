@@ -1685,5 +1685,27 @@
 		"Puedo contar una pregunta de sí o no con if o whether: He asked if I had a car",
 		"Puedo contar órdenes y peticiones: She told me to wait, he asked me not to be late",
 		"Puedo contar ofertas y sugerencias: She offered to help, he suggested going"
-	]
+	],
+	"speak": {
+		"focus": {
+			"topic": "¿Qué te preguntaron? Contar una entrevista de trabajo: las preguntas, las órdenes, las ofertas y las sugerencias.",
+			"material": "Eres un amigo que quiere saber cómo me fue en una entrevista de trabajo en Austin. Primero haz tú de entrevistador durante un minuto y hazme cinco preguntas directas (Where do you live? Do you have a car? Can you start on Monday? Why did you leave your last job? What are your strengths?). Luego vuelve a ser mi amigo y pregunta So, what did they ask you?, para que yo cuente cada pregunta en estilo indirecto (She asked where I lived. He asked if I had a car.). Después pregunta qué me dijeron que hiciera y qué me ofrecieron (What did they tell you to do? Did they offer anything? What did they suggest?). Si dejo el orden de pregunta (She asked where did I live), no me corrijas: anótalo.",
+			"points": [
+				"Contar preguntas: She asked where I lived. He asked if / whether I had a car.",
+				"Contar órdenes y peticiones: She told me to wait. He asked me not to be late.",
+				"Ofertas y sugerencias: She offered to help. He suggested going."
+			],
+			"words": [
+				"asked if",
+				"asked where",
+				"wanted to know",
+				"told me to",
+				"asked me not to",
+				"offered to",
+				"suggested",
+				"candidate",
+				"strength"
+			]
+		}
+	}
 }

@@ -1646,7 +1646,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de vecino en una fiesta: tú hablas de tu familia y contestas sus preguntas. Cinco minutos."
+		"intro": "Abre el código y habla con una IA que hace de vecino en una fiesta: tú hablas de tu familia y contestas sus preguntas. Cinco minutos.",
+		"focus": {
+			"topic": "En la cena de Acción de Gracias: quién es quién en mi familia, qué tiene cada uno y de quién son las cosas.",
+			"material": "Eres un vecino invitado a la cena. Pregunta por mi familia: Do you have brothers or sisters? Who is this? What's her name? How old is your father? Pregunta qué tiene cada persona (Does your sister have children? - She has a baby.) y de quién son tres cosas de la mesa (Whose phone is this? - It's my brother's. It's his phone.). Una vez di mal mi edad con have (You have thirty years?) y espera a que yo diga I am thirty.",
+			"points": [
+				"have y has: I have a brother. She has a baby.",
+				"my, your, his, her, our, their y el 's: my mother's sister",
+				"La edad con to be: I am thirty."
+			],
+			"words": [
+				"family",
+				"mother",
+				"father",
+				"brother",
+				"sister",
+				"parents",
+				"have",
+				"has",
+				"his",
+				"her"
+			]
+		}
 	},
 	"listen": {
 		"intro": "La venta de garaje de Lily y Ben otra vez, ahora con un oído en el 's: *my brother's guitar*. Escucha y rodea lo que oigas."

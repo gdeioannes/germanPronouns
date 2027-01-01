@@ -21,12 +21,16 @@ import { onlyLang, withLang } from '$lib/i18n/paths';
 /** The course a registry link without a `course` belongs to: the German course, whose 1,008 codes are already printed. */
 export const DEFAULT_LINK_COURSE = 'de_cert_a1';
 
-export type LinkKind = 'quiz' | 'audio' | 'deck' | 'book' | 'level' | 'url' | 'chapter';
+export type LinkKind = 'quiz' | 'audio' | 'deck' | 'book' | 'level' | 'url' | 'chapter' | 'speak';
 
 export interface BookLink {
 	code: string;
 	kind: LinkKind;
-	/** The quiz id, deck id, book id, level, a URL for `url`, or `<level>/<chapter>/<part>` for `chapter`. */
+	/**
+	 * The quiz id, deck id, book id, level, a URL for `url`, `<level>/<chapter>/<part>` for `chapter`,
+	 * or `<level>/<chapter>` for `speak`: the chapter's speaking box, which opens the chapter's
+	 * speaking exercise with that chapter's own conversation (several chapters share one exercise).
+	 */
 	target: string;
 	/** What it was for, for whoever edits the registry by hand. */
 	note?: string;
@@ -73,7 +77,19 @@ export function resolveLink(link: BookLink): string {
 			const [level, chapter, part] = link.target.split('/');
 			return `${base}/book2/${level}/${chapter}${part ? `#${part}` : ''}`;
 		}
+		case 'speak': {
+			// "<level>/<chapter>": which exercise that is stands in the book, so the
+			// /b/[code] route looks it up (speakHref); without it, the chapter's page.
+			const [level, chapter] = link.target.split('/');
+			return `${base}/book2/${level}/${chapter}`;
+		}
 	}
+}
+
+/** Where a chapter's speaking code goes: its speaking exercise, told which chapter sent the reader. */
+export function speakHref(link: Pick<BookLink, 'target' | 'course'>, speakQuiz: string): string {
+	const [, chapter] = link.target.split('/');
+	return `${coursePath(linkCourse(link))}/quiz/${speakQuiz}?chapter=${encodeURIComponent(chapter)}`;
 }
 
 /**

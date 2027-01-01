@@ -1482,7 +1482,26 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de compañero de universidad: pregunta con cortesía qué significa una palabra, cuéntale un falso amigo que conoces y comprueba que lo usas bien. Cinco minutos."
+		"intro": "Abre el código y habla con una IA que hace de compañero de universidad: pregunta con cortesía qué significa una palabra, cuéntale un falso amigo que conoces y comprueba que lo usas bien. Cinco minutos.",
+		"focus": {
+			"topic": "Falsos amigos: palabras que parecen españolas y no lo son, contadas a un compañero de universidad.",
+			"material": "Eres un compañero de universidad en Boston. Haz preguntas cuya respuesta natural en español lleva a un falso amigo, y mira si caigo: Where do you study when you need books? (library, no bookstore) How do you feel when you make a mistake in class? (embarrassed) Do you live with your parents now? (currently, no actually) Do you go to every class? (attend, no assist) Is the lecture free, or do you pay? Is your teacher sensible or sensitive? Después di tres frases con el falso amigo mal usado (I am constipated, I need a tissue. I assisted to the class. She is embarazada, so she is embarrassed.) y pregunta Is that right? Al final pregunta por tres palabras que sí se parecen y sí significan lo mismo.",
+			"points": [
+				"Falsos amigos: actually (en realidad), currently (actualmente), library (biblioteca), embarrassed (avergonzado), attend (asistir), sensible (sensato)",
+				"Amigos de verdad: important, different, family, possible"
+			],
+			"words": [
+				"actually",
+				"currently",
+				"library",
+				"bookstore",
+				"embarrassed",
+				"pregnant",
+				"attend",
+				"sensible",
+				"sensitive"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la misma conversación del centro de visitantes del capítulo 9, y es la grabación del ejercicio 5. Escúchala una vez entera y contesta otras preguntas."

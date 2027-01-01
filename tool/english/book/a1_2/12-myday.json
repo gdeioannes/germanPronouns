@@ -1535,7 +1535,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: cuéntale tu día y tus planes para mañana, y pide algo en un diner. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: cuéntale tu día y tus planes para mañana, y pide algo en un diner. Cuatro minutos.",
+		"focus": {
+			"topic": "Mi día de hoy y mis planes de mañana, y quedar con un amigo en un diner.",
+			"material": "Eres un amigo que trabaja en el mismo edificio que yo. Pregunta por lo de siempre y lo de ahora (What do you do every day? What are you doing right now?), por mañana (What are you going to do tomorrow? Do you have to work?) y por lo que puedo hacer (Can you have lunch at noon?). Después propón comer juntos: yo propongo un día y una hora (We can meet at one.), y en el diner tú haces de mesero un momento para que yo pida con I'd like. Termina pidiéndome que te diga el mensaje que te escribiría para quedar.",
+			"points": [
+				"I work (cada día) y I am working (ahora)",
+				"Los planes: going to, can, have to, would like",
+				"Quedar: Do you want to …? We can meet at …"
+			],
+			"words": [
+				"every day",
+				"right now",
+				"going to",
+				"have to",
+				"can",
+				"I'd like",
+				"We can meet at",
+				"meeting",
+				"lunch"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Jack llama a Rosa para preparar tacos: escucha la llamada una vez entera y apunta cada hora, cada número y cada cosa de la lista."

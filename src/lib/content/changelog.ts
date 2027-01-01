@@ -82,6 +82,49 @@ export const bannerRelease = (): ChangelogEntry | undefined => germanChangelog()
 
 export const changelog: ChangelogEntry[] = [
   {
+    date: "2027-01-01",
+    course: "all",
+    title: "Every book chapter has its own conversation",
+    items: [
+      "The speaking box of a book chapter sends you to an exercise where you copy a prompt into your own AI assistant and talk. Until now several chapters of one book shared one exercise, so the prompt was word for word the same: in the A2.1 book, chapters 3, 5, 6, 7 and 11 all began with your weekend.",
+      "Now each of these chapters has a conversation of its own, about the chapter's place and its grammar: 90 conversations in the twelve German books, A1.1 to C2.2.",
+      "On the speaking exercise you see a new row, “Book chapter”. Tap your chapter and the prompt changes to that chapter's conversation.",
+      "The codes printed in your book still work. They open the exercise as before, and you pick your chapter there.",
+      "Thank you to the learner who asked about this on Instagram.",
+      "How it was done: by AI (Claude Fable 5.2).",
+    ],
+    es: {
+      title: "Cada capítulo del libro tiene su propia conversación",
+      items: [
+        "El recuadro de hablar de un capítulo del libro te lleva a un ejercicio donde copias una petición en tu propio asistente de IA y hablas. Hasta ahora varios capítulos de un mismo libro compartían un solo ejercicio, así que la petición era la misma, palabra por palabra.",
+        "Ahora cada uno de esos capítulos tiene su propia conversación, sobre el lugar del capítulo y su gramática: 80 conversaciones en los ocho libros de inglés, de A1.1 a B2.2.",
+        "En el ejercicio de hablar ves una fila nueva, «Capítulo del libro». Toca tu capítulo y la petición cambia a la conversación de ese capítulo.",
+        "Los códigos impresos en tu libro siguen funcionando. Abren el ejercicio como antes, y allí eliges tu capítulo.",
+        "Cómo se hizo: con IA (Claude Fable 5.2).",
+      ],
+    },
+    pt: {
+      title: "Cada capítulo do livro tem a sua própria conversa",
+      items: [
+        "O quadro de fala de um capítulo do livro leva você a um exercício em que você copia um pedido para o seu próprio assistente de IA e fala. Até agora vários capítulos de um mesmo livro dividiam um só exercício, então o pedido era o mesmo, palavra por palavra.",
+        "Agora cada um desses capítulos tem a sua própria conversa, sobre o lugar do capítulo e a sua gramática: 80 conversas nos oito livros de inglês, do A1.1 ao B2.2.",
+        "No exercício de fala você vê uma linha nova, “Capítulo do livro”. Toque no seu capítulo e o pedido muda para a conversa daquele capítulo. Por enquanto, o tema de cada conversa aparece em espanhol.",
+        "Os códigos impressos no seu livro continuam funcionando. Eles abrem o exercício como antes, e ali você escolhe o seu capítulo.",
+        "Como foi feito: com IA (Claude Fable 5.2).",
+      ],
+    },
+    ar: {
+      title: "لكل فصل في الكتاب محادثته الخاصة",
+      items: [
+        "مربع التحدث في فصل الكتاب يأخذك إلى تمرين تنسخ فيه طلبًا إلى مساعد الذكاء الاصطناعي الخاص بك ثم تتحدث. حتى الآن كانت عدة فصول من الكتاب نفسه تشترك في تمرين واحد، فكان الطلب هو نفسه كلمة بكلمة.",
+        "الآن لكل فصل من هذه الفصول محادثته الخاصة، عن مكان الفصل وقواعده: 80 محادثة في كتب الإنجليزية الثمانية، من A1.1 إلى B2.2.",
+        "في تمرين التحدث ترى صفًّا جديدًا، «فصل الكتاب». اضغط على فصلك فيتغير الطلب إلى محادثة ذلك الفصل. في الوقت الحالي يظهر موضوع كل محادثة بالإسبانية.",
+        "الرموز المطبوعة في كتابك ما زالت تعمل. تفتح التمرين كما من قبل، وهناك تختار فصلك.",
+        "كيف تم ذلك: بالذكاء الاصطناعي (Claude Fable 5.2).",
+      ],
+    },
+  },
+  {
     date: "2026-12-29",
     course: "all",
     title: "Writing corrections that say why",

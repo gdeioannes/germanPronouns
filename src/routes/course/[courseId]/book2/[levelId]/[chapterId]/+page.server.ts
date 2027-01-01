@@ -40,7 +40,8 @@ export const load: PageServerLoad = async ({ params }) => {
 		more: {
 			quiz: chapter.quiz ? { id: chapter.quiz, title: title(chapter.quiz) } : null,
 			listen: chapter.listenQuiz ? { id: chapter.listenQuiz, title: title(chapter.listenQuiz) } : null,
-			speak: chapter.speakQuiz ? { id: chapter.speakQuiz, title: title(chapter.speakQuiz) } : null
+			// With the chapter named, the exercise runs this chapter's own conversation.
+			speak: chapter.speakQuiz ? { id: chapter.speakQuiz, title: title(chapter.speakQuiz), chapter: chapter.speak?.focus ? chapter.id : null } : null
 		}
 	};
 };

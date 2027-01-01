@@ -2,6 +2,7 @@ import { error } from '@sveltejs/kit';
 import { courseInfo, courses, loadCourse, loadSyllabus, summarizeQuiz } from '$lib/content';
 import { helpTableFor } from '$lib/domain/help-table';
 import { bookPlaceOf } from '$lib/server/bookPlace';
+import { speakChaptersOf } from '$lib/server/speakChapters';
 import { vocabFor, type SharedNoun, type VocabEntry } from '$lib/domain/vocab';
 import { deckPhotos, insidePicture } from '$lib/server/deckPhotos';
 import type { EntryGenerator, PageServerLoad } from './$types';
@@ -75,6 +76,8 @@ export const load: PageServerLoad = async ({ params }) => {
 		quiz,
 		photoCredit: picture.credit,
 		bookPlace,
+		// A speaking exercise: the book chapters that use it, each with its own conversation.
+		speakChapters: speakChaptersOf(params.courseId, quiz),
 		vocab,
 		previous: previous ? summarizeQuiz(previous) : null,
 		next: next ? summarizeQuiz(next) : null,

@@ -1618,7 +1618,26 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: preséntate y dile de dónde eres, cuántas personas viven en tu ciudad y de qué año es. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: preséntate y dile de dónde eres, cuántas personas viven en tu ciudad y de qué año es. Cuatro minutos.",
+		"focus": {
+			"topic": "Números grandes y años: mi ciudad, mi país y el Gran Cañón.",
+			"material": "Eres un guardabosques del Gran Cañón y hablas con un visitante. Pregunta: Where are you from? How many people live in your city? How many people live in your country? What year is your city from? What year were you born? Luego di tres datos del cañón con números grandes (It is 277 miles long. It is six thousand feet deep. Five million people visit every year.) y pídeme que repita cada número. Pregunta How long is it? How deep is it?, para que yo conteste. Si digo hundreds o thousands con -s después de un número, no me corrijas: anótalo para el informe.",
+			"points": [
+				"Cientos, miles y millones sin -s: two hundred, three thousand, four million",
+				"Los años en dos mitades: nineteen nineteen, twenty twenty-four",
+				"How long / deep / wide is it?"
+			],
+			"words": [
+				"hundred",
+				"thousand",
+				"million",
+				"How long is it?",
+				"miles",
+				"feet",
+				"people",
+				"nineteen ninety"
+			]
+		}
 	},
 	"listen": {
 		"intro": "El desayuno de Joe's Diner otra vez: escúchalo y escribe cada cantidad con letras, como la dice Kim o Sam."

@@ -1654,7 +1654,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que visita tu casa por primera vez: tú le enseñas las habitaciones y dices qué hay y dónde. Cinco minutos."
+		"intro": "Abre el código y habla con una IA que visita tu casa por primera vez: tú le enseñas las habitaciones y dices qué hay y dónde. Cinco minutos.",
+		"focus": {
+			"topic": "Enseñar mi casa a alguien que viene por primera vez: las habitaciones, qué hay en cada una y dónde está cada cosa.",
+			"material": "Eres un amigo que visita mi casa por primera vez. Pregunta: How many rooms are there? Is there a balcony? Are there stairs? What is there in the living room? Luego pregunta dónde están cinco cosas (Where is the sofa? Where are the books? Where is the cat?), para que yo conteste con in, on, under, next to, behind o in front of. Haz dos preguntas con respuesta negativa (Is there a garden? - No, there isn't.).",
+			"points": [
+				"There is y There are: There is a sofa. There are three bedrooms.",
+				"Is there…? Are there…? - Yes, there is. No, there aren't.",
+				"Dónde está: in, on, under, next to, behind, in front of"
+			],
+			"words": [
+				"living room",
+				"bedroom",
+				"bathroom",
+				"balcony",
+				"sofa",
+				"shelf",
+				"there is",
+				"there are",
+				"next to",
+				"under"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Una chica llega a su apartamento compartido y su compañera le enseña cada cuarto. Escucha una vez entera y después rodea lo que oigas."

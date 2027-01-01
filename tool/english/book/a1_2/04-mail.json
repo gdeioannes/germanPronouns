@@ -1602,7 +1602,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: pide algo con I'd like y ofrece algo con Would you like? Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: pide algo con I'd like y ofrece algo con Would you like? Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En la oficina de correos: decir lo que quiero, pedir con amabilidad, aceptar y rechazar lo que me ofrecen.",
+			"material": "Escena: la oficina de correos de un pueblo de Arizona. Tú eres el encargado, yo el cliente. Pregunta Can I help you?; yo digo qué quiero con want y want to (I want a postcard. I want to send a package.) y luego lo pido mejor con I'd like. Ofréceme cuatro cosas con Would you like …? (a stamp, a box, a receipt, a coffee) y espera Yes, please o No, thank you. Pregunta por otras personas para que yo use me, him, her, us, them: Who is the package for? Do you know the mail carrier? Can you help those people? Al final cambiamos: yo te ofrezco dos cosas a ti.",
+			"points": [
+				"me, you, him, her, it, us, them después del verbo: I know him. It's for her.",
+				"want y want to: I want a postcard. I want to send it.",
+				"I'd like … / Would you like …? - Yes, please. No, thank you."
+			],
+			"words": [
+				"package",
+				"postcard",
+				"stamp",
+				"I want to",
+				"I'd like",
+				"Would you like",
+				"for him",
+				"for them",
+				"Yes, please"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Dos compañeros de trabajo hablan de lo que les gusta: escúchalos una vez enteros y apunta quién hace qué."

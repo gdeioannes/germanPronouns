@@ -1574,7 +1574,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de vendedor en un mercado: pregunta How much is it? y pide algo con a few y a little. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA que hace de vendedor en un mercado: pregunta How much is it? y pide algo con a few y a little. Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En el mercado: preguntar cuánto cuesta, decir cuánto y cuántos quiero, y comprar por libra, docena o lata.",
+			"material": "Escena: un puesto del mercado de Filadelfia. Primera ronda: tú vendes, yo compro. Yo pregunto How much is it? y How much are they?; tú das precios por libra o por docena (two dollars a pound). Pregunta How many do you want? y How much do you want?, para que yo conteste con a lot of, a few o a little (a few mangoes, a little spinach) y con una medida (a pound of, a dozen, a can of). Al final di el total y pídeme que lo repita. Segunda ronda: cambiamos, y yo te hago las dos preguntas: How many …? y How much …?",
+			"points": [
+				"How much con lo que no se cuenta, How many con lo que se cuenta: How much rice? How many eggs?",
+				"a lot of, a few, a little",
+				"Medidas: a pound of, a dozen, a gallon of, a can of"
+			],
+			"words": [
+				"How much",
+				"How many",
+				"a few",
+				"a little",
+				"a lot of",
+				"a pound of",
+				"a dozen",
+				"avocado",
+				"pineapple"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Otra vez Tom y la mesera Jo, en el diner de carretera (no es el mercado). Escúchalos una vez enteros y apunta cuánto cuesta la cuenta y qué deja Tom."

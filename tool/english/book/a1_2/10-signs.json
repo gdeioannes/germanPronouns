@@ -1570,7 +1570,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA sobre las reglas de un lugar: pídele que te pregunte por qué y contesta con because y so. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA sobre las reglas de un lugar: pídele que te pregunte por qué y contesta con because y so. Cuatro minutos.",
+		"focus": {
+			"topic": "Las reglas de un lugar y el porqué: unir ideas con and, but, or, so y because.",
+			"material": "Eres un empleado de una estación del metro de Nueva York. Lee cinco letreros, uno por uno (No smoking. Please stand behind the yellow line. Don't lean on the doors. The elevator is out of order. No food or drinks.) y pregunta cada vez What does it mean? y Why?, para que yo conteste con Because … Luego dame pares de frases cortas y pide que las una con and, but, or, so o because (I am late. The train is slow. / The elevator is out of order. I take the stairs.). Al final pregunta por las reglas de mi casa o de mi trabajo y por qué existen.",
+			"points": [
+				"Unir ideas: and, but, or, so, because",
+				"Why? - Because …",
+				"Letreros: No smoking. Don't lean on the doors. Out of order."
+			],
+			"words": [
+				"because",
+				"so",
+				"but",
+				"or",
+				"Why?",
+				"No smoking",
+				"out of order",
+				"behind the line",
+				"stairs"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Una tienda, una estación y un aeropuerto: escucha los tres avisos una vez enteros y apunta cada hora y cada número de andén o de puerta."

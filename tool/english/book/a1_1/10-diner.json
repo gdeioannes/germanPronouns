@@ -1679,7 +1679,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: preséntate, pregunta algo y, si quieres, haz como en un diner: pide algo con I'd like … y pregunta How much is it? Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: preséntate, pregunta algo y, si quieres, haz como en un diner: pide algo con I'd like … y pregunta How much is it? Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En un diner de la Ruta 66: pedir comida y bebida, preguntar precios y entender los números hasta cien.",
+			"material": "Escena: un diner en Arizona. Primera ronda: tú eres la mesera, yo el cliente. Pregunta What would you like? y Anything else? Yo pido con I'd like … y Can I have …?, y pregunto How much is it? Di los precios en dólares y centavos (four fifty, nine ninety-five) y pídeme que los repita. Di a propósito dos precios con números que se confunden (thirteen dollars / thirty dollars) y pregunta cuál dijiste. Termina cuando yo pida la cuenta: The check, please. Segunda ronda: cambiamos, yo soy el mesero y tú pides dos cosas.",
+			"points": [
+				"Pedir con cortesía: I'd like a tea, please. Can I have the menu?",
+				"Precios y números del 20 al 100: four fifty, nine ninety-five; thirteen no es thirty",
+				"How much is it? The check, please."
+			],
+			"words": [
+				"I'd like",
+				"Can I have",
+				"the menu",
+				"a sandwich",
+				"a tea",
+				"How much is it?",
+				"The check, please",
+				"Here you are"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Un desayuno en Joe's Diner: escúchalo una vez entera y después apunta cada precio, el total y el cambio."

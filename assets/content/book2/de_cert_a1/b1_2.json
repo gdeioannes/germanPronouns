@@ -845,7 +845,25 @@
 				"intro": "Herrn Kleins Präsentation geht schief, bevor sie beginnt. Was macht er, der Reihe nach? Hör zu, alles im Präteritum."
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor, was schiefgegangen ist und wie man bei dir etwas macht."
+				"intro": "Erzähl dem Tutor, was schiefgegangen ist und wie man bei dir etwas macht.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "A call to the hotline: a device that stopped working, what I already tried, and how something is done on my computer.",
+					"material": "Scene: a technical hotline. You are the adviser, I am the caller; we use Sie. Ask for my name and let me spell it. Ask what the problem is and since when (Was genau funktioniert nicht?), what happened first, then and suddenly, and what I have already tried (Haben Sie es schon neu gestartet? Haben Sie die Datei gespeichert?). Ask why I think it happened (weil / deshalb). Then ask me to explain one process step by step in the passive: how a file is downloaded and saved, or how a password is changed. End by asking what I will do next time, with two options.",
+					"points": [
+						"Separable and inseparable verbs in the Perfekt: heruntergeladen, ausgeschaltet, gespeichert, gelöscht",
+						"Telling what went wrong in order: zuerst, dann, plötzlich"
+					],
+					"words": [
+						"der Bildschirm",
+						"der Akku",
+						"das Passwort",
+						"heruntergeladen",
+						"gespeichert",
+						"ausgeschaltet",
+						"neu gestartet"
+					]
+				}
 			},
 			"canDo": [
 				"die Dinge auf meinem Schreibtisch mit der, die, das nennen",
@@ -5329,7 +5347,25 @@
 				"intro": "Eine Durchsage am Bahnhof: Verspätung, ein anderes Gleis, das Bordrestaurant. Hör zu und achte auf das Passiv. Danach machst du damit die Übung „Am Bahnhof“."
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor, wie bei dir etwas gemacht wird oder gemacht wurde. Wer es war? Das musst du nicht sagen."
+				"intro": "Erzähl dem Tutor, wie bei dir etwas gemacht wird oder gemacht wurde. Wer es war? Das musst du nicht sagen.",
+				"focus": {
+					"topic": "A flood, a storm or a big repair: what was done, what is being done now, and who did it.",
+					"material": "For the story, ask about a flood, a storm or a power cut I lived through or read about: what happened and what went wrong. For the past passive, ask what was done: Was wurde gerettet? Was wurde zerstört? Wer wurde informiert? For the present passive, ask what is done today when the water rises (Was wird dann gemacht?). Ask twice Von wem? so that I name who did it. Ask one question that I can answer in three ways: Warum ist die Brücke gesperrt? (wegen des Hochwassers / weil … / deshalb).",
+					"points": [
+						"The passive now and then: Die Straße wird gesperrt. Die Stadt wurde gerettet.",
+						"Who did it, with von: von der Feuerwehr",
+						"One cause, three ways: wegen, weil, deshalb"
+					],
+					"words": [
+						"das Hochwasser",
+						"die Überschwemmung",
+						"der Sandsack",
+						"die Feuerwehr",
+						"wurde gerettet",
+						"wurde zerstört",
+						"wird gesperrt"
+					]
+				}
 			},
 			"canDo": [
 				"das Passiv in Gegenwart und Vergangenheit benutzen",
@@ -12267,7 +12303,25 @@
 				"intro": "Eine Geschichte, Satz für Satz. Hör jeden Satz, sag ihn, und sag dann, was du stattdessen getan hättest."
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor von etwas, das schiefgegangen ist. Hätte ich doch …! Was wäre besser gewesen?"
+				"intro": "Erzähl dem Tutor von etwas, das schiefgegangen ist. Hätte ich doch …! Was wäre besser gewesen?",
+				"focus": {
+					"topic": "Regrets and what-ifs: a celebration or a day that went wrong, and what I should have done.",
+					"material": "Four moves in order, two or three questions each: (1) Story: a wedding, a party or an important day where something went wrong. (2) Reason: why it happened. (3) Regret: what I wish I had done (Was hättest du anders gemacht? Hätte ich doch …!) and what would have happened then (Was wäre passiert, wenn …?). (4) Description: the scene in three sentences, with verbs used as adjectives before a noun (die lachende Braut, der vergessene Ring, die weinenden Gäste).",
+					"points": [
+						"Wishes about the past: Hätte ich doch früher angefangen! Wäre ich nur pünktlich gekommen!",
+						"What would have happened: Wenn ich …, hätte ich … / wäre ich …",
+						"Verbs as adjectives: die lachende Braut, das gekochte Essen"
+					],
+					"words": [
+						"die Hochzeit",
+						"die Braut",
+						"der Bräutigam",
+						"der Ring",
+						"hätte … gemacht",
+						"wäre … gekommen",
+						"lachend"
+					]
+				}
 			},
 			"canDo": [
 				"Wünsche über früher sagen: Hätte ich doch …!",
@@ -14891,7 +14945,25 @@
 				"intro": "Sag, warum, Satz für Satz. Dann sag jeden Satz noch einmal mit einem kleinen Wort, doch oder denn, und hör den Unterschied."
 			},
 			"speak": {
-				"intro": "Ein kurzer Check mit dem Tutor: Was ist letztes Wochenende passiert, und wie war es? Nimm denn und ja, wo es geht."
+				"intro": "Ein kurzer Check mit dem Tutor: Was ist letztes Wochenende passiert, und wie war es? Nimm denn und ja, wo es geht.",
+				"focus": {
+					"topic": "An evening at the theatre, the cinema or a concert: what happened, how it was, said the way people really talk.",
+					"material": "Ask about my last evening out or last weekend: Wo warst du denn? Wie war es denn? Was ist passiert? Ask three nicht-questions that I must contradict with doch (Du gehst nicht gern ins Theater, oder? Das hat dir nicht gefallen?). Ask me for two exclamations about the evening with ja (Das war ja toll!) and two soft requests with mal (Zeig mal! Komm doch mal mit!). For the process, ask how a ticket is booked or how a stage is set up (Wie wird das gemacht?).",
+					"points": [
+						"The little words: denn in questions, ja for surprise, doch, mal for a soft request",
+						"doch as the answer to a question with nicht: Doch, sehr gern!"
+					],
+					"words": [
+						"das Theater",
+						"die Bühne",
+						"der Vorhang",
+						"die Karte",
+						"denn",
+						"doch",
+						"ja",
+						"mal"
+					]
+				}
 			},
 			"canDo": [
 				"denn, doch, ja und mal benutzen",
@@ -16199,7 +16271,25 @@
 				"intro": "Mara erzählt Ben am Bahnsteig, wie an diesem Morgen alles schiefging. Hör zu und achte auf die Vergangenheit und auf Wünsche wie Hätte ich doch …!"
 			},
 			"speak": {
-				"intro": "Erzähl dem Tutor deine Geschichte: woher du kommst, was passiert ist und was du anders machen würdest."
+				"intro": "Erzähl dem Tutor deine Geschichte: woher du kommst, was passiert ist und was du anders machen würdest.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "My life in short: where I come from, what happened, what I would have done differently, and what I will miss.",
+					"material": "Story beats, in order:\n1. Birth and childhood: where and when, in the Präteritum (Ich wurde … geboren. Wir wohnten …).\n2. School and training or studies: what I did and for how long.\n3. One turning point: a move, a job, a person I met.\n4. What I would have done differently (Ich hätte … / Ich wäre …).\n5. Where I am now, and what I will miss when I leave.\nFollow-up questions at the end: Was hattest du schon gemacht, bevor du hierher gekommen bist? Was würdest du heute anders machen? Wem wirst du fehlen?",
+					"points": [
+						"The right past for each place: Präteritum for the life story, Perfekt in talk, Plusquamperfekt for what came before",
+						"What I would have done: Ich hätte früher Deutsch gelernt."
+					],
+					"words": [
+						"der Lebenslauf",
+						"die Kindheit",
+						"die Ausbildung",
+						"der Umzug",
+						"wurde geboren",
+						"Du wirst mir fehlen.",
+						"damals"
+					]
+				}
 			},
 			"canDo": [
 				"meine Lebensgeschichte im Präteritum erzählen",

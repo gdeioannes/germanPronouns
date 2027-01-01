@@ -1545,7 +1545,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y pregunta con cortesía a una IA que hace de empleado de un centro de visitantes: Could you tell me…? Do you know if…? Cuéntale también lo que disfrutas y lo que quieres hacer. Cinco minutos."
+		"intro": "Abre el código y pregunta con cortesía a una IA que hace de empleado de un centro de visitantes: Could you tell me…? Do you know if…? Cuéntale también lo que disfrutas y lo que quieres hacer. Cinco minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En el centro de visitantes: preguntar con cortesía con una pregunta dentro de otra, y decir qué disfruto y qué quiero hacer.",
+			"material": "Escena: el muelle del ferry a Alcatraz. Tú eres el empleado, yo el visitante. Yo tengo que conseguir cinco datos con preguntas indirectas: de dónde sale el ferry, a qué hora sale, cuánto dura el viaje, si hay baño y si está abierto los lunes (Could you tell me where …? Do you know if …?). Si hago la pregunta directa o con el orden de pregunta (Do you know where does it leave?), di Sorry? y espera. Después pregunta por mis gustos y planes: What do you enjoy doing on vacation? What do you want to see on the island? What did you decide to do tomorrow? Do you mind waiting in line?",
+			"points": [
+				"Pregunta indirecta con el orden normal: Could you tell me where the ferry leaves from?",
+				"if / whether para sí o no: Do you know if it is open?",
+				"enjoy, mind + -ing; want, decide + to: I enjoy walking. I want to see the cells."
+			],
+			"words": [
+				"Could you tell me",
+				"Do you know if",
+				"where it leaves",
+				"how long it takes",
+				"enjoy walking",
+				"want to see",
+				"ferry",
+				"ticket line"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la turista Anna en un centro de visitantes, y es la grabación del ejercicio 6. Escúchala una vez entera y contesta con una palabra o un número."

@@ -1672,7 +1672,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: haces y contestas preguntas sobre la familia, la ciudad, el trabajo y los idiomas. Las respuestas cortas valen: *Yes, I do*. Si vas rápido, di *Slower, please*. Siete minutos."
+		"intro": "Abre el código y conversa con la tutora como en la fiesta de un vecino: haces y contestas preguntas sobre la familia, la ciudad, el trabajo y los idiomas. Las respuestas cortas valen: *Yes, I do*. Si vas rápido, di *Slower, please*. Siete minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Una entrevista para un cuarto en una casa compartida: hacer y contestar preguntas con do y does.",
+			"material": "Escena: una casa compartida en Seattle. Primera ronda: tú vives en la casa y yo busco un cuarto. Pregunta: Where do you live now? What do you do? Do you like cats? Do you cook? When do you get up? Does your partner live here too? Yo contesto con la respuesta corta y una frase más (Yes, I do. I cook every day.). Segunda ronda: cambiamos, y yo tengo que hacerte seis preguntas, una con cada palabra: what, where, who, when, how, why. Contesta en una frase corta. Si me falta do o does en una pregunta, no la contestes: di Sorry? y espera.",
+			"points": [
+				"Preguntas con do y does: Do you like cats? Does she work here?",
+				"Respuestas cortas: Yes, I do. No, she doesn't.",
+				"what, where, who, when, how, why + do / does"
+			],
+			"words": [
+				"Where do you live?",
+				"What do you do?",
+				"Do you like",
+				"Does she",
+				"Yes, I do",
+				"No, I don't",
+				"rent",
+				"roommate"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Maya recibe a Lucía en la casa compartida: le enseña el cuarto, habla del compañero Ben y de la renta. Escucha una vez para saber quién es quién y otra para atrapar los detalles. Después haz el ejercicio 7."

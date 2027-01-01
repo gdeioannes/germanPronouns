@@ -1604,7 +1604,29 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA que hace de empleado de una estación. Pídele un boleto, pregunta por la vía y di a quién le das el boleto. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA que hace de empleado de una estación. Pídele un boleto, pregunta por la vía y di a quién le das el boleto. Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En la estación de tren: pedir un boleto, enseñar documentos, y decir a quién le doy cada cosa.",
+			"material": "Escena: la taquilla de Union Station, en Chicago. Tú eres el empleado, yo el viajero. Yo pido un boleto; tú pides cosas con dos objetos (Show me your ID, please. Give me your credit card.) y me das otras (Here is your ticket. I'm giving you a window seat.). Pregunta a quién le doy tres cosas, para que yo cambie el orden: Who do you give the ticket to? (I give it to the conductor.) Who did you buy the coffee for? Who did you send the postcard to? Luego da indicaciones de movimiento y pide que las repita: Go into the hall, walk along the platform, go across the bridge, come out of the tunnel. Di la hora, la vía y el asiento, y pregunta por cada dato.",
+			"points": [
+				"Dos objetos: Give me the ticket. Show him your passport.",
+				"Con pronombre: Give it to me. Show it to him. Buy a coffee for her.",
+				"Movimiento: into, out of, across, along"
+			],
+			"words": [
+				"Give me",
+				"Show me",
+				"Give it to me",
+				"for her",
+				"to him",
+				"ticket",
+				"platform",
+				"window seat",
+				"into",
+				"across"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Vuelve a escuchar a Omar con la señora Grant: él pide un puesto en un hotel (no son Ana, Tom y Ben). Escúchalo una vez entero y apunta los datos que dice."

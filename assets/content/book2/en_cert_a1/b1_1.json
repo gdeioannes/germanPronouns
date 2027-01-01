@@ -2943,7 +2943,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta en voz alta algo que te pasó, con lo que ya había pasado antes: When I got home, … had already …."
+				"intro": "Abre el código y cuenta en voz alta algo que te pasó, con lo que ya había pasado antes: When I got home, … had already ….",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "Una historia que me pasó, con lo que ya había pasado antes: los tres pasados en orden.",
+					"material": "Pasos de la historia, en orden:\n1. Dónde estaba yo y qué estaba haciendo (past continuous).\n2. Qué pasó de repente (past simple).\n3. Lo que ya había pasado antes de ese momento y yo no sabía (past perfect: When I got there, the train had already left. I hadn't eaten all day.).\n4. Qué hice después.\n5. Cómo terminó.\nPreguntas al final, en past perfect: Had you ever been there before? Had anybody told you? What had you done before you left home? Después pídeme que cuente en cuatro frases la historia de alguien que viajó escondido en una caja: qué había pasado antes, qué hizo y cómo terminó.",
+					"points": [
+						"Past perfect para lo que pasó antes: The train had left. She hadn't eaten all day.",
+						"Los tres pasados de una historia: was walking, arrived, had left",
+						"Ordenar: while, when, suddenly, after that, in the end"
+					],
+					"words": [
+						"had left",
+						"hadn't eaten",
+						"had already",
+						"had never",
+						"when I arrived",
+						"by then",
+						"suddenly",
+						"in the end"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la entrevista de Walt, el voluntario del faro del lago Michigan."
@@ -4431,7 +4451,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta en voz alta cómo era tu vida antes y a qué te has acostumbrado: I used to … Now I'm used to …."
+				"intro": "Abre el código y cuenta en voz alta cómo era tu vida antes y a qué te has acostumbrado: I used to … Now I'm used to ….",
+				"focus": {
+					"topic": "Acostumbrarse al frío: cómo era mi vida antes, qué hacíamos siempre, a qué me he acostumbrado y a qué no.",
+					"material": "Eres alguien que acaba de conocerme en Minneapolis, en pleno invierno. Pregunta: Where did you use to live? What did you use to do there in winter? What would you do every summer as a child? (would para la costumbre). Luego cambia al presente: What are you used to now? Are you used to the cold? What are you still getting used to? What will you never get used to? Dos veces mezcla las formas a propósito (I am used to live here. I used to getting up early.) y pregunta Is that right? Al final haz cuatro preguntas que piden una pareja de palabras: What do you do when you are tired at work? (take a break) What happens if you go out with wet hair? (catch a cold) How do you stay close to old friends? (keep in touch) What do you do before a trip? (make a plan).",
+					"points": [
+						"used to + verbo (antes): I used to live in Texas. / would para la costumbre repetida",
+						"be used to + -ing (estoy acostumbrado), get used to + -ing (me acostumbro)",
+						"Parejas de palabras: take a break, catch a cold, keep in touch"
+					],
+					"words": [
+						"I used to",
+						"we would",
+						"I'm used to",
+						"getting used to",
+						"take a break",
+						"catch a cold",
+						"keep in touch",
+						"snow"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Camila, de Panamá, cuenta su primer invierno en Minnesota."
@@ -5843,7 +5882,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta en voz alta qué harías si pudieras elegir: If I could choose, I would …"
+				"intro": "Abre el código y cuenta en voz alta qué harías si pudieras elegir: If I could choose, I would …",
+				"focus": {
+					"topic": "Si viviera allí: un pueblo aislado de Alaska donde todos viven en un edificio, y lo que haría, aconsejaría y desearía.",
+					"material": "Propón la situación: un pueblo de Alaska donde casi todos viven en el mismo edificio y solo se llega por un túnel. Pregunta: Would you live there? What would you do if you lived there? What would you miss? Where would you work if there were only one store? Luego cuéntame tres problemas tuyos como vecino del pueblo (I'm bored. I miss my family. The tunnel closes at night.) y espera mi consejo con If I were you, I would … Después pregunta por mis deseos: What do you wish were different about your town? (I wish it had …; If only I lived …). Una vez di If I would have money, I would travel y pregunta Is that right?",
+					"points": [
+						"Second conditional: If I lived there, I would … (if + pasado, would + verbo)",
+						"Consejo: If I were you, I would …",
+						"Deseos: I wish I had … / If only I lived …"
+					],
+					"words": [
+						"If I lived",
+						"I would",
+						"If I were you",
+						"I wish I had",
+						"If only",
+						"What would you do",
+						"tunnel",
+						"isolated"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Camila y Dave sobre el invierno. Escúchala una vez entera y contesta con una palabra."
@@ -7317,7 +7375,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta también algo que perdiste y cómo lo encontraste."
+				"intro": "Abre el código y habla con tu IA, que hace de empleado de una oficina de objetos perdidos: describe lo que perdiste y deduce de quién es cada cosa con *must be*, *might be* y *can't be*.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En la oficina de objetos perdidos: describir lo que perdí, deducir de quién es cada cosa y poner condiciones.",
+					"material": "Escena: la oficina de objetos perdidos de un aeropuerto de Chicago. Tú eres el empleado, yo el viajero. Yo describo un objeto que perdí y tú llenas el formulario (What does it look like? Where did you lose it?). Después enseñas cuatro objetos, uno por uno, con una pista (a red backpack with a Colombian flag; glasses with a child's name; a wallet with no ID; a key from a hotel in Miami) y preguntas Whose is it?, para que yo deduzca con must be, might be o can't be (It must be hers. It can't be mine.). Termina con las reglas de la oficina y espera que yo las repita con una condición: unless, as long as, in case (You can pick it up as long as you bring your ID. Keep the receipt in case …).",
+					"points": [
+						"Deducción: must be (seguro), might be (posible), can't be (imposible)",
+						"Condiciones: if, unless, as long as, in case",
+						"Describir un objeto perdido"
+					],
+					"words": [
+						"must be",
+						"might be",
+						"can't be",
+						"unless",
+						"as long as",
+						"in case",
+						"wallet",
+						"backpack",
+						"lost"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Marcus y Tina con la mochila azul. Escúchala una vez entera y contesta con una palabra."
@@ -10364,7 +10443,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con tu IA: una persona nueva quiere conocerte. Cuéntale cuánto tiempo llevas haciendo algo, cómo eras antes y qué cambiarías si pudieras. Si quieres, cuenta cómo fue una venta de garaje o un mercadillo que conozcas."
+				"intro": "Abre el código y habla con tu IA, que vende en una venta de garaje: pregunta cuánto queda, elige entre dos cosas con *both* o *neither* y regatea con *so* y *such*.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En la venta de garaje más larga del mundo: cuánto hay de cada cosa, elegir entre dos, y regatear con énfasis.",
+					"material": "Escena: un puesto de la venta de garaje de la carretera 127, en Tennessee. Primera ronda: tú vendes, yo compro. Pregunto cuánto queda de varias cosas y tú contestas con cantidades para que yo reaccione (There are only a few chairs left. There is hardly any space in my car. We have plenty of lamps.). Enséñame dos relojes y pregunta Which one do you want?, para que yo conteste con both, either o neither. Sube el precio una vez, para que yo proteste con so o such (It's so expensive! It's such an old clock!). Segunda ronda: pregunta por mi casa: Do you have many old things? How much free time do you have? Do few or a few of your friends like antiques? (la diferencia entre few y a few).",
+					"points": [
+						"Cantidades: a few / few, a little / little, plenty of, hardly any",
+						"Dos cosas: both, either, neither",
+						"Énfasis: so + adjetivo, such a + nombre"
+					],
+					"words": [
+						"a few",
+						"few",
+						"a little",
+						"plenty of",
+						"hardly any",
+						"both",
+						"neither",
+						"so cheap",
+						"such a bargain"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Carla y Tom en una puerta de embarque. Oirás *hardly any*, *plenty of*, *so* y *such a*. Escúchala una vez entera y contesta con una palabra."
@@ -11887,7 +11987,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuéntale a tu IA qué harías si vivieras en otra ciudad. Compáralas: *It's much bigger than…*, *It's not as … as…*, *The more …, the more …*."
+				"intro": "Abre el código y cuéntale a tu IA qué harías si vivieras en otra ciudad. Compáralas: *It's much bigger than…*, *It's not as … as…*, *The more …, the more …*.",
+				"focus": {
+					"topic": "El doble de grande: qué haría si viviera en otra ciudad, y cómo es comparada con la mía.",
+					"material": "Pregunta: If you could live in another city, which one would you choose? Luego compárala con mi ciudad, punto por punto: Is it as big as your city? Is it much colder? Is life there twice as expensive? Is it not as noisy as here? Pide dos frases con the more …, the more … (The more it rains, the more I stay home.). Después pregunta por mis sentimientos y por las cosas, para que yo elija -ed o -ing: Are you bored in your city, or is the city boring? What is the most interesting place there? Are you interested in moving? Was your last trip tiring? Were you tired?",
+					"points": [
+						"as … as, not as … as, much / far bigger than",
+						"twice as big as; the more …, the more …",
+						"-ed para cómo me siento, -ing para cómo es la cosa: bored / boring"
+					],
+					"words": [
+						"as big as",
+						"not as cold as",
+						"much bigger than",
+						"twice as",
+						"the more … the more",
+						"bored",
+						"boring",
+						"interested",
+						"interesting"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Carla y Tom en una puerta de embarque. Escúchala entera y contesta con una palabra."
@@ -13358,7 +13478,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuéntale a tu IA, que te acaba de conocer, cuánto llevas en tu ciudad, una historia que te pasó y qué cambiarías. Si puedes, usa *I remember…-ing*, *I tried…-ing* y *I stopped to…*."
+				"intro": "Abre el código y habla con tu IA, que hace de bibliotecario: cuéntale lo que recuerdas, lo que dejaste de hacer y lo que intentaste. Usa *I remember…-ing*, *I tried…-ing* y *I stopped to…*.",
+				"focus": {
+					"topic": "Prueba a preguntar en la biblioteca: lo que recuerdo, lo que dejé de hacer, lo que intenté, y las cosas que se prestan y se devuelven.",
+					"material": "Eres el bibliotecario de una biblioteca que también presta herramientas. Pregunta para que yo elija -ing o to: What do you remember doing on your first day in this city? What must you remember to do tomorrow? What have you stopped doing this year? When did you last stop to rest on a long trip? Your computer doesn't work: what have you tried doing? What are you trying to learn? Después presta tres cosas y da instrucciones con verbos con partícula (Pick it up at the desk. Give it back on Friday. Look after it. Don't forget to bring it back.) y pídeme que repita cada una con el pronombre en su sitio.",
+					"points": [
+						"remember / forget + to (lo que hay que hacer) o + -ing (el recuerdo)",
+						"stop -ing (dejar de) / stop to (parar para); try -ing (probar) / try to (intentar)",
+						"Verbos con partícula y pronombre: pick it up, give it back, look after her"
+					],
+					"words": [
+						"remember to",
+						"remember meeting",
+						"stop to",
+						"stopped smoking",
+						"try asking",
+						"try to",
+						"pick it up",
+						"give it back",
+						"look after"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Dana y Leo, el primer día de Leo en un trabajo nuevo. Escúchala entera y contesta con una palabra."
@@ -14842,7 +14982,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar de trabajo mañana y por qué. Usa *If I …, I would …* y, si puedes, *I applied for…*, *my shift starts at…*."
+				"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar de trabajo mañana y por qué. Usa *If I …, I would …* y, si puedes, *I applied for…*, *my shift starts at…*.",
+				"focus": {
+					"topic": "El primer día: mi trabajo, el que tendría si pudiera cambiar mañana, y cómo lo pediría por correo.",
+					"material": "Pregunta por mi trabajo con las palabras del capítulo: When were you hired? What are your shifts? Do you get a salary or an hourly wage? Have you ever quit a job? Why? Has anyone ever been fired where you work? Luego lo imaginario: If you could change jobs tomorrow, what would you do and why? What would you ask in the interview? Después lee un anuncio corto (Barista wanted. Morning shift. $18 an hour. Apply by email.) y pídeme que te dicte el correo para pedir el puesto: I am writing to apply for …, mi experiencia en una frase, y la despedida.",
+					"points": [
+						"El vocabulario del trabajo: apply for, hire, quit, fire, shift",
+						"salary (al año o al mes) y wage (por hora)",
+						"El correo: I am writing to apply for the position of …"
+					],
+					"words": [
+						"apply for",
+						"hire",
+						"quit",
+						"fire",
+						"shift",
+						"salary",
+						"wage",
+						"I am writing to apply",
+						"position"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la conversación de Dana y Leo, el primer día de Leo en un trabajo nuevo. Escúchala entera y contesta con una palabra."
@@ -16300,7 +16460,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuéntale a tu IA un viaje o una historia que te pasó. Ordénala con *first*, *by the time*, *until*, *eventually* y *in the end*."
+				"intro": "Abre el código y cuéntale a tu IA un viaje o una historia que te pasó. Ordénala con *first*, *by the time*, *until*, *eventually* y *in the end*.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "Un viaje o una historia verdadera que me pasó, contada con by the time, until, eventually e in the end.",
+					"material": "Pasos de la historia, en orden:\n1. First: adónde iba y por qué.\n2. By the time …: lo que ya había pasado cuando llegué (By the time we arrived, it had stopped.).\n3. Until …: lo que esperamos o hicimos hasta que algo cambió.\n4. Eventually …: lo que por fin pasó.\n5. In the end …: cómo terminó.\nPreguntas al final, sobre el tiempo: How long were you there for? How long ago was that? Have you been back since then? What had you planned by then? Si digo at the end donde va in the end, no me corrijas: anótalo para el informe.",
+					"points": [
+						"by the time + past perfect; until; eventually (por fin, no eventualmente); in the end",
+						"Cuánto tiempo: for, since, ago, by then"
+					],
+					"words": [
+						"by the time",
+						"until",
+						"eventually",
+						"in the end",
+						"for two hours",
+						"since then",
+						"ago",
+						"by then"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es una entrevista con Carl, un hombre que recoge pelotas de golf del fondo de los estanques. Escúchala entera y contesta con una palabra."
@@ -17753,7 +17932,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar algo de tu vida y qué deseas que fuera distinto. Usa *If I …, I would …* e *I wish I had…*; para el pasado, *I used to…*."
+				"intro": "Abre el código y cuéntale a tu IA qué harías si pudieras cambiar algo de tu vida y qué deseas que fuera distinto. Usa *If I …, I would …* e *I wish I had…*; para el pasado, *I used to…*.",
+				"focus": {
+					"topic": "Una vida en una carta: la vida de una persona mayor de mi familia, y lo que yo cambiaría y desearía.",
+					"material": "Pregunta por la vida de una abuela, un abuelo u otra persona mayor de mi familia: Where did she use to live? What was she doing when she met your grandfather? What had she done before that? How long has she been living where she lives now? Luego pregunta con los tres if, para que yo elija: What happens if you don't call her? (zero) What will you do if you visit her this year? (first) What would you ask her if you could go back in time? (second) Termina con los deseos: What do you wish you had asked her? What do you wish were different?",
+					"points": [
+						"Los pasados en una vida: used to, was doing, had done, have been doing",
+						"El mapa del if: zero (siempre), first (probable), second (imaginario)",
+						"I wish I had …"
+					],
+					"words": [
+						"used to",
+						"was waiting",
+						"had met",
+						"has been living",
+						"If I could",
+						"I would",
+						"I wish I had",
+						"by then"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es una entrevista con Carl, un hombre que recoge pelotas de golf del fondo de los estanques. Escúchala entera y contesta con una palabra."

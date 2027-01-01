@@ -1582,7 +1582,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: pregúntale cómo llegar a un lugar y repite las indicaciones con tus palabras. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: pregúntale cómo llegar a un lugar y repite las indicaciones con tus palabras. Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Por la ciudad: preguntar cómo llegar a un lugar, entender las indicaciones y darlas yo.",
+			"material": "Escena: una esquina de San Francisco. Primera ronda: yo soy el turista y pregunto Excuse me, how do I get to the bank? Tú das indicaciones de tres pasos (Go straight for two blocks. Turn left at the corner. It's across from the pharmacy.) y yo las repito con mis palabras. Hazlo con dos lugares. Segunda ronda: cambiamos. Tú preguntas por tres lugares (the supermarket, the bookstore, the police station) y yo doy las indicaciones y digo cómo ir (by bus, on foot). Una vez pregunta si puedes hacer algo prohibido (Can I cross here?), para que yo diga Don't …",
+			"points": [
+				"Indicaciones: Turn left. Go straight. Cross the street.",
+				"Dónde está: across from, next to, on your left, on the corner",
+				"Don't + verbo; go to the bank, go home, by bus, on foot"
+			],
+			"words": [
+				"turn left",
+				"turn right",
+				"go straight",
+				"cross the street",
+				"across from",
+				"corner",
+				"block",
+				"pharmacy",
+				"by bus"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Elena, una turista en Nueva York, pregunta cómo llegar a la biblioteca: escúchala una vez entera y después apunta cada indicación."

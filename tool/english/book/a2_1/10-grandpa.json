@@ -1554,7 +1554,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: cuéntale cómo eras de niño y cómo era tu barrio. Usa used to y didn’t use to. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: cuéntale cómo eras de niño y cómo era tu barrio. Usa used to y didn’t use to. Cuatro minutos.",
+		"focus": {
+			"topic": "Cuando era niño: cómo era yo, cómo era mi barrio, y de quién son las cosas.",
+			"material": "Pregunta: What did you use to do when you were a child? Where did you use to live? What did you use to eat? Did you use to like school? What didn't you use to like? What was there in your neighborhood that isn't there now? (There used to be a theater.) Luego señala cosas de una foto familiar antigua y pregunta de quién son, para que yo conteste sin repetir el nombre: Whose bike is this? (It's mine.) Is this your grandmother's hat? (Yes, it's hers.) Are these your brothers' toys? (Yes, they're theirs.)",
+			"points": [
+				"used to y didn't use to: We used to play outside. I didn't use to like coffee.",
+				"Did you use to …? There used to be …",
+				"mine, yours, his, hers, ours, theirs"
+			],
+			"words": [
+				"used to",
+				"didn't use to",
+				"Did you use to",
+				"there used to be",
+				"mine",
+				"yours",
+				"hers",
+				"theirs",
+				"when I was a child"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la grabación del capítulo anterior: Mia le pregunta a su abuelo Walt cómo era su pueblo cuando él era joven (no son Ana, Tom y Ben). Esta vez atiende a used to y a los lugares y las cosas de su casa."

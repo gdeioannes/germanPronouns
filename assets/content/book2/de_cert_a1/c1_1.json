@@ -2431,7 +2431,24 @@
 				"intro": "Ein Essay darüber, woher die Märchen der Brüder Grimm wirklich kamen. Der Text wird dir vorgelesen. Hör auf die langen Nomengruppen und entfalte zwei davon zu einem Satz mit Verb."
 			},
 			"speak": {
-				"intro": "Derselbe Gedanke zweimal: einmal formell und nomenlastig, einmal einfach, mit Verben. Der Tutor will beides."
+				"intro": "Derselbe Gedanke zweimal: einmal formell und nomenlastig, einmal einfach, mit Verben. Der Tutor will beides.",
+				"focus": {
+					"topic": "The same idea said twice, at a memorial: once folded into a noun group, once unfolded into a clause.",
+					"material": "Game: Falten und Entfalten. Six items, one at a time. For an UNFOLD item I turn the noun group into a full clause with a conjunction and say who is doing what; for a FOLD item I turn the clause into one noun group with the right preposition and the genitive. Rules: one item, one answer, right or wrong only.\nUNFOLD: (1) trotz der Warnung der Feuerwehr; (2) nach der Enthüllung der Gedenktafel durch die Bürgermeisterin; (3) wegen der Zerstörung der Bibliothek im Krieg.\nFOLD: (4) Weil die Stadt das Mahnmal restauriert, ist der Platz gesperrt. (5) Obwohl viele Anwohner protestierten, wurde die Inschrift entfernt. (6) Nachdem die Opfer geehrt worden waren, legte man Blumen nieder.",
+					"points": [
+						"Unfolding a noun group into a clause: trotz der Warnung → obwohl man gewarnt hatte",
+						"Folding a clause into a noun group with the genitive: weil die Stadt das Mahnmal restauriert → wegen der Restaurierung des Mahnmals"
+					],
+					"words": [
+						"das Mahnmal",
+						"die Gedenktafel",
+						"die Inschrift",
+						"die Enthüllung",
+						"gedenken",
+						"trotz",
+						"infolge"
+					]
+				}
 			},
 			"canDo": [
 				"einen Nebensatz zur Nomengruppe falten",
@@ -3948,7 +3965,25 @@
 				"intro": "Ein Vortrag über den Streit um die Rechtschreibreform von 1996. Achte auf Wörter mit festem Kasus oder fester Präposition (sich einer Sache bewusst sein, auf etwas angewiesen sein) und notiere drei."
 			},
 			"speak": {
-				"intro": "Ein abstraktes Thema mit dem Tutor. Sag es formell, in Vertragssprache, dann einfach, wie zu Max."
+				"intro": "Ein abstraktes Thema mit dem Tutor. Sag es formell, in Vertragssprache, dann einfach, wie zu Max.",
+				"focus": {
+					"topic": "Discussing a legal question, and switching between the language of contracts and the way I would say it to a friend.",
+					"material": "Pick one: Sollte jeder Mietvertrag in einfacher Sprache geschrieben sein müssen? / Darf ein Arbeitgeber private Nachrichten am Arbeitsplatz verbieten? / Ist ein Vertrag gültig, den niemand gelesen hat? Name it, then: (1) ask me for a structured two-minute statement (zunächst - anschließend - abschließend) and let me finish it; (2) challenge two of its claims and ask for precision; (3) twice, read me a contract phrase (angesichts der Lage, mangels Beweisen, zwecks Prüfung, gemäß Paragraf 5) and ask me to say it \"ganz einfach, so wie Sie es Max erklären würden\", then back in contract language; (4) ask two questions that need an adjective with a fixed case (Wessen sind Sie sich bewusst? Wem sind Sie dankbar? Wofür ist der Mieter verantwortlich?); (5) end by asking for a verdict with a concession inside it.",
+					"points": [
+						"The prepositions of contracts: angesichts, mangels, zwecks, bezüglich + genitive; laut, gemäß, zufolge",
+						"Adjectives with a fixed case: sich einer Sache bewusst sein, jemandem dankbar sein, für etwas verantwortlich sein"
+					],
+					"words": [
+						"der Vertrag",
+						"die Klausel",
+						"das Urteil",
+						"angesichts",
+						"mangels",
+						"gemäß",
+						"sich bewusst sein",
+						"geltend machen"
+					]
+				}
 			},
 			"canDo": [
 				"angesichts, mangels, zwecks lesen",
@@ -7046,7 +7081,24 @@
 				"intro": "Eine Podiumsdiskussion. Achte auf Wendungen mit Funktionsverb und nenne jeweils das einfache Verb darin."
 			},
 			"speak": {
-				"intro": "Besprich mit dem Tutor ein Arbeitsthema: erst wie Frau Dr. Stark es sagen würde, dann wie Max es schreiben würde."
+				"intro": "Besprich mit dem Tutor ein Arbeitsthema: erst wie Frau Dr. Stark es sagen würde, dann wie Max es schreiben würde.",
+				"focus": {
+					"topic": "Discussing a question from working life, once in boardroom German and once the way a colleague would write it.",
+					"material": "Pick one: Sollten Besprechungen auf dreißig Minuten begrenzt werden? / Sollte jedes Protokoll ehrlich sagen, wer was entschieden hat? / Gehört der Betriebsrat in jede Entscheidung? Name it, then: (1) ask me for a structured two-minute statement (zunächst - anschließend - abschließend) and let me finish it; (2) challenge two of its claims and ask for precision; (3) twice, give me a plain sentence (Wir entscheiden das morgen. Wir denken darüber nach.) and ask me to say it the way the board would, with a noun + function verb (zur Abstimmung kommen, in Betracht ziehen, eine Entscheidung treffen), then back; (4) three times, give me a passive sentence and ask for a substitute: sein + zu, sich lassen, -bar, bekommen + participle, or man; (5) end by asking for a verdict with a concession inside it.",
+					"points": [
+						"Noun + function verb: zur Anwendung kommen, in Betracht ziehen, zur Verfügung stellen",
+						"The substitutes for the passive: Das Protokoll ist bis Freitag zu erstellen. Das lässt sich ändern. Das ist machbar. Die Mitarbeiter bekommen den Plan vorgelegt."
+					],
+					"words": [
+						"der Vorstand",
+						"der Betriebsrat",
+						"das Protokoll",
+						"zur Abstimmung kommen",
+						"in Betracht ziehen",
+						"ist zu erstellen",
+						"lässt sich"
+					]
+				}
 			},
 			"canDo": [
 				"Nomen + Funktionsverb schriftlich nutzen",
@@ -8591,7 +8643,30 @@
 				"intro": "Eine Reportage aus der Redaktion eines Wörterbuchs. Der Text wird dir vorgelesen. Achte auf die langen Partizipien vor dem Nomen und pack zwei davon aus: das Wörterbuch, das …"
 			},
 			"speak": {
-				"intro": "Derselbe Gedanke, zweimal gesagt: in den Worten der Beilage und wie dein Arzt es sagen würde. Der Tutor will beides."
+				"intro": "Derselbe Gedanke, zweimal gesagt: in den Worten der Beilage und wie dein Arzt es sagen würde. Der Tutor will beides.",
+				"focus": {
+					"topic": "The same idea said twice, at the hospital: in the words of the package leaflet and the way a doctor would say it.",
+					"material": "Game: Beipackzettel und Arzt. Six items, one at a time. For an UNFOLD item I turn the participle group before the noun, or the zu-form, into a relative clause a patient understands; for a FOLD item I put the relative clause in front of the noun, or replace it with one word in -bar or -lich. Rules: one item, one answer, right or wrong only.\nUNFOLD: (1) der noch zu prüfende Antrag; (2) die nach dem Essen einzunehmende Tablette; (3) die bei Kindern häufig auftretenden Nebenwirkungen.\nFOLD: (4) die Ergebnisse, die gestern im Labor ausgewertet wurden; (5) ein Risiko, das man nicht vermeiden kann (one word in -bar); (6) ein Medikament, das man nur auf Rezept erhalten kann (one word in -lich).",
+					"points": [
+						"A participle group before the noun and back: die gestern ausgewerteten Ergebnisse ↔ die Ergebnisse, die gestern ausgewertet wurden",
+						"The zu-form: der zu prüfende Antrag = der Antrag, der geprüft werden muss",
+						"One word for a clause: vermeidbar, erhältlich"
+					],
+					"words": [
+						"das Medikament",
+						"die Nebenwirkung",
+						"die Packungsbeilage",
+						"einnehmen",
+						"auftreten",
+						"erhältlich",
+						"vermeidbar"
+					],
+					"criteria": [
+						"the participle ending before the noun",
+						"the zu-form and its meaning (must or can be done)",
+						"the word order of the relative clause"
+					]
+				}
 			},
 			"canDo": [
 				"ein Partizip vor dem Nomen lesen",
@@ -11470,7 +11545,30 @@
 				"intro": "Eine Vorlesung über den Buchdruck, der Luthers Bibel möglich machte: Was weiß man über Gutenberg, und was nicht? Achte darauf, wann die Dozentin erzählt (Präteritum) und wann sie von heute spricht (Präsens), und sag, warum sie wechselt."
 			},
 			"speak": {
-				"intro": "Derselbe Gedanke zweimal, wie immer. Erzähl dem Tutor eine Geschichte: einmal wie geschrieben, einmal wie an der Theke."
+				"intro": "Derselbe Gedanke zweimal, wie immer. Erzähl dem Tutor eine Geschichte: einmal wie geschrieben, einmal wie an der Theke.",
+				"focus": {
+					"topic": "The same story told twice, in Wittenberg: once as it is written, once as it is told at the bar, and each time in a tense chosen on purpose.",
+					"material": "Game: Geschrieben und erzählt. Six items, one at a time. Rules: one item, one answer, right or wrong only.\nINTO THE HISTORICAL PRESENT, to make it vivid: (1) Am 31. Oktober 1517 ging Luther zur Schlosskirche. (2) Er nahm einen Hammer und schlug die Thesen an die Tür.\nINTO SPOKEN GERMAN, with the Perfekt: (3) Er hatte die Thesen bereits verfasst, als er das Kloster verließ. (4) Der Überlieferung zufolge sprach er kein Wort.\nWITH DISTANCE, because the source is not certain (sollen or angeblich): (5) Luther nagelte die Thesen eigenhändig an. \nINTO TODAY'S GERMAN: (6) So jemand zu mir kommt, den will ich nicht hinausstoßen.",
+					"points": [
+						"Choosing a tense on purpose: Präteritum for the written story, Perfekt in talk, Plusquamperfekt for what came before",
+						"The historical present: 1517 geht Luther zur Kirche.",
+						"Distance from a legend: Er soll die Thesen angeschlagen haben."
+					],
+					"words": [
+						"die Überlieferung",
+						"die Thesen",
+						"verfassen",
+						"belegt",
+						"zufolge",
+						"soll … haben",
+						"das Kloster"
+					],
+					"criteria": [
+						"the tense asked for",
+						"the verb form (strong verbs: ging, schlug, verließ, sprach)",
+						"sollen + perfect infinitive for a claim"
+					]
+				}
 			},
 			"canDo": [
 				"eine Zeitform bewusst wählen",
@@ -14509,7 +14607,26 @@
 				"intro": "Ein Essay über den Mythos Humboldt. Der Text wird dir vorgelesen. Achte auf mithin, freilich und immerhin und sag bei jedem, ob der Satz folgert, etwas einräumt oder einschränkt."
 			},
 			"speak": {
-				"intro": "Besprich mit dem Tutor eine Veränderung bei dir: erst in Max’ Aufsatz, dann so, wie Opa Heinz sie erzählen würde."
+				"intro": "Besprich mit dem Tutor eine Veränderung bei dir: erst in Max’ Aufsatz, dann so, wie Opa Heinz sie erzählen würde.",
+				"focus": {
+					"topic": "Discussing a deep change in a region or in my own life, first as an essay would put it and then the way a grandfather would tell it.",
+					"material": "Pick one: Kann eine Region ihre Industrie verlieren und trotzdem gewinnen? / Sollte man alte Fabriken erhalten oder abreißen? / Was schuldet eine Gesellschaft denen, deren Beruf verschwindet? Name it, then: (1) ask me for a structured two-minute statement (zunächst - anschließend - abschließend) and let me finish it; (2) challenge two of its claims and ask for precision; (3) twice, ask me to say the same point \"ganz einfach, so wie Opa Heinz es erzählen würde\", then back in essay register with gleichwohl, freilich or mithin; (4) ask me to join two facts you give me with a two-part connector (weder … noch, sowohl … als auch, je … desto, zwar … aber); (5) end by asking for a verdict with a concession inside it.",
+					"points": [
+						"The connectors of written German: gleichwohl, freilich, mithin, indes",
+						"Two-part connectors in the right place: weder … noch, sowohl … als auch, je … desto",
+						"Climbing the register ladder up and down"
+					],
+					"words": [
+						"der Strukturwandel",
+						"die Zeche",
+						"der Einschnitt",
+						"betroffen",
+						"gleichwohl",
+						"freilich",
+						"mithin",
+						"je … desto"
+					]
+				}
 			},
 			"canDo": [
 				"gleichwohl, freilich, mithin benutzen",
@@ -17129,7 +17246,24 @@
 				"intro": "Ein Text in Stücken, die Sätze musst du wieder ordnen. Achte darauf, wie jeder Satz auf den vorigen zeigt."
 			},
 			"speak": {
-				"intro": "Ein abstraktes Thema mit dem Tutor: Bildung, Arbeit oder Technik. Wechsle zwischen formell und einfach."
+				"intro": "Ein abstraktes Thema mit dem Tutor: Bildung, Arbeit oder Technik. Wechsle zwischen formell und einfach.",
+				"focus": {
+					"topic": "An editorial meeting before the paper goes to print: an abstract topic from education, work or technology, said formally, said plainly, and ended with a real conclusion.",
+					"material": "Pick one: Sollten Zeitungen Texte kennzeichnen, die eine KI geschrieben hat? / Braucht jede Schule ein Fach Medienkunde? / Ist eine Nachricht ohne Quelle eine Nachricht? Name it, then: (1) ask me for a structured two-minute statement (zunächst - anschließend - abschließend) and let me finish it; (2) challenge two of its claims and ask Wer tut hier eigentlich was?, so that I unfold a noun group into a clause; (3) twice, ask me to say the same point \"ganz einfach, so wie Sie es einem Freund erklären würden\", then to fold it back into one formal sentence; (4) ask me to cut one of my own long sentences in half (Das lässt sich kürzer sagen.); (5) end by asking for a conclusion that says something new, with a concession inside it.",
+					"points": [
+						"Folding and unfolding on purpose: die Überprüfung der Quelle ↔ die Quelle überprüfen",
+						"A real conclusion, not a repetition: Daraus folgt …; Festzuhalten bleibt …"
+					],
+					"words": [
+						"die Redaktion",
+						"die Quelle",
+						"der Leitartikel",
+						"belegen",
+						"formulieren",
+						"festzuhalten bleibt",
+						"daraus folgt"
+					]
+				}
 			},
 			"canDo": [
 				"einen Satz bewusst falten und entfalten",

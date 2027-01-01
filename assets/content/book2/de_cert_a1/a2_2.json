@@ -1333,7 +1333,26 @@
 				"intro": "A room described line by line. Hear each sentence, say it after the voice, and point to where each thing goes."
 			},
 			"speak": {
-				"intro": "Tell the tutor where things are in the room you are in, and where you would put them. It notes every dem that should be den."
+				"intro": "Tell the tutor where things are in the room you are in, and where you would put them. It notes every dem that should be den.",
+				"focus": {
+					"topic": "Moving into a new flat: where the furniture is now, and where I put it.",
+					"material": "Pretend I have just moved and the furniture is standing in the hall. First ask where five things are now (Wo steht das Sofa? Wo liegt der Teppich? Wo hängt der Spiegel?). Then ask where each of them should go (Wohin stellst du das Sofa? Wohin legst du den Teppich? Wohin hängst du den Spiegel?). Alternate Wo and Wohin, so that dem / der and den / die / das each come up at least three times. Use stehen and stellen, liegen and legen, hängen.",
+					"points": [
+						"Wo? + dative: Das Sofa steht im Wohnzimmer.",
+						"Wohin? + accusative: Ich stelle das Sofa ins Wohnzimmer.",
+						"stehen or stellen, liegen or legen"
+					],
+					"words": [
+						"das Wohnzimmer",
+						"der Flur",
+						"die Wand",
+						"das Sofa",
+						"stellen",
+						"legen",
+						"hängen",
+						"umgezogen"
+					]
+				}
 			},
 			"canDo": [
 				"say where something is with nine little words",
@@ -2966,7 +2985,24 @@
 				"intro": "Jan invites Lisa to an exhibition. Listen for what he asks and why he thinks she will go."
 			},
 			"speak": {
-				"intro": "Plan something with the tutor: where to meet, what you are looking forward to, what you are interested in."
+				"intro": "Plan something with the tutor: where to meet, what you are looking forward to, what you are interested in.",
+				"focus": {
+					"topic": "Planning an evening out: where we meet, what I am looking forward to, and what I am interested in.",
+					"material": "Scene: you are my friend and we plan an evening in Dresden. We say du. Your role: suggest two things to do (a film, the opera, a café by the river), ask what I am interested in (Wofür interessierst du dich?) and what I am looking forward to (Worauf freust du dich?). Ask where and when we meet (Wo treffen wir uns?), and once ask Woran denkst du? Answer my questions too. Let me answer at least twice with darauf, dafür or daran.",
+					"points": [
+						"Verbs with sich: Ich freue mich. Wir treffen uns. Interessierst du dich für Filme?",
+						"Worauf? Wofür? Woran? and darauf, dafür, daran"
+					],
+					"words": [
+						"sich freuen auf",
+						"sich treffen",
+						"sich interessieren für",
+						"denken an",
+						"die Karte",
+						"die Oper",
+						"der Film"
+					]
+				}
 			},
 			"canDo": [
 				"use verbs with mich, dich, sich",
@@ -4471,7 +4507,26 @@
 				"intro": "A dictation of everyday sentences, with their reasons. Write each one, and check where the verb went."
 			},
 			"speak": {
-				"intro": "Plan a weekend with the tutor. If it rains, then what? It listens for wenn, weil and the verb at the end."
+				"intro": "Plan a weekend with the tutor. If it rains, then what? It listens for wenn, weil and the verb at the end.",
+				"focus": {
+					"topic": "Planning a camping weekend, and what we do if the weather turns bad.",
+					"material": "Scene: you are my friend and we plan a weekend on a campsite at the Chiemsee. We say du. Your role: ask why I want to go camping and not to a hotel (Warum …?), so that I answer with weil. Ask three what-if questions (Was machen wir, wenn es regnet? Wenn das Zelt nass wird? Wenn der Campingplatz voll ist?), so that I answer with wenn. Ask what I think or hope (Was glaubst du? Was hoffst du?), so that I answer with dass. Once give me two short facts and ask me to join them with deshalb.",
+					"points": [
+						"weil, dass, wenn send the verb to the end: … weil es regnet.",
+						"A wenn-clause first, then the verb: Wenn es regnet, bleiben wir im Zelt.",
+						"deshalb + verb: Es regnet, deshalb bleiben wir hier."
+					],
+					"words": [
+						"das Zelt",
+						"der Schlafsack",
+						"der Campingplatz",
+						"der Grill",
+						"weil",
+						"wenn",
+						"dass",
+						"deshalb"
+					]
+				}
 			},
 			"canDo": [
 				"give a reason with weil",
@@ -7293,7 +7348,26 @@
 				"intro": "A reading text with questions: Herr Berger at the doctor’s. Read for how long he has been ill and what he is told to do."
 			},
 			"speak": {
-				"intro": "The Wo-oder-wohin check with your own AI, voice on: copy the prompt in and say where things are and where you put them (dem or den). To practise this chapter on the side, add what hurts and some advice with sollte."
+				"intro": "A roleplay with your own AI, voice on: first it is the doctor and you say what hurts and since when, then it feels ill and you give the advice: Du solltest zum Arzt gehen.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Feeling ill: what is wrong and since when, and advice for a friend who is not well.",
+					"material": "Scene, first round: you are a doctor and I am the patient. Ask Was fehlt Ihnen? Seit wann haben Sie das? Wo tut es weh? and give me two pieces of advice with Sie sollten … Ask me to repeat what I should do. Second round: you are my friend and you are the one who feels ill. Tell me three problems one after the other (a headache, no sleep, too much stress) and let me give you advice each time with Du solltest … or Du könntest …",
+					"points": [
+						"Advice with sollte and könnte: Du solltest zum Arzt gehen.",
+						"What is wrong and since when: Ich habe seit drei Tagen Kopfschmerzen.",
+						"könnte is not konnte"
+					],
+					"words": [
+						"der Termin",
+						"die Tablette",
+						"das Rezept",
+						"die Schmerzen",
+						"sich fühlen",
+						"sollte",
+						"könnte"
+					]
+				}
 			},
 			"canDo": [
 				"say what is wrong and since when",
@@ -11322,7 +11396,27 @@
 				"intro": "A reading text with questions: an e-mail told in the Perfekt. Read it, then try to tell the same story like a fairy tale: Es war einmal …"
 			},
 			"speak": {
-				"intro": "Tell the tutor about a place you know and something that once happened there. It listens for your past forms."
+				"intro": "Tell the tutor about a place you know and something that once happened there. It listens for your past forms.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "A story in the story past: a fairy tale I know, or something that once happened in a place I know.",
+					"material": "Story beats, in order:\n1. Es war einmal …: who the story is about and where they lived.\n2. What they wanted or what the problem was.\n3. Eines Tages …: what happened one day.\n4. What they did then, and who helped or got in the way.\n5. How it ended.\nI tell it in the Präteritum (war, hatte, ging, kam, sagte, wollte). Follow-up questions at the end, also in the Präteritum: Was passierte dann? Warum ging er in den Wald? Was sagte die Hexe?",
+					"points": [
+						"Regular story past with -te: lebte, sagte, wollte",
+						"The common irregular forms: war, hatte, ging, kam, sah, fand"
+					],
+					"words": [
+						"Es war einmal",
+						"eines Tages",
+						"der König",
+						"das Schloss",
+						"der Wald",
+						"die Hexe",
+						"lebte",
+						"ging",
+						"kam"
+					]
+				}
 			},
 			"canDo": [
 				"read a fairy tale in the past",
@@ -12588,7 +12682,26 @@
 				"intro": "A dictation of everyday sentences. Write them down. Then turn two of them into the passive, as Herr Vogt would."
 			},
 			"speak": {
-				"intro": "Tell the tutor how something is made: a coffee, a cake, a pizza. First in your own words, then with wird."
+				"intro": "Tell the tutor how something is made: a coffee, a cake, a pizza. First in your own words, then with wird.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "How things are made and done: a drink, a dish, and what is done in my street or at my work.",
+					"material": "Ask me how something I know well is made, step by step (Wie wird Kaffee gemacht? Wie wird eine Pizza gemacht? Wie wird Brot gebacken?), so that I answer with wird and the participle at the end: Zuerst wird das Wasser gekocht. Then ask what is done where I live or work (Was wird in deiner Firma gemacht? Wann wird bei euch der Müll abgeholt?). Ask two questions with von (Von wem wird das Essen bei euch gekocht?). Once read me a short sign (Hier wird nicht geraucht.) and ask what it means.",
+					"points": [
+						"The passive: wird / werden + participle at the end: Das Bier wird hier gebraut.",
+						"Who does it, with von: Das Essen wird von meinem Vater gekocht."
+					],
+					"words": [
+						"die Brauerei",
+						"das Fass",
+						"die Flasche",
+						"wird gemacht",
+						"wird gekocht",
+						"werden verkauft",
+						"zuerst",
+						"dann"
+					]
+				}
 			},
 			"canDo": [
 				"say what gets done with wird and werden",
@@ -13896,7 +14009,27 @@
 				"intro": "Describing people, line by line. Hear each one, say it, and add who is the tallest, the oldest, the funniest you know."
 			},
 			"speak": {
-				"intro": "Plan a holiday with the tutor. What do you like best? Where is it cheapest? It listens for am …-sten."
+				"intro": "Plan a holiday with the tutor. What do you like best? Where is it cheapest? It listens for am …-sten.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Planning a holiday by comparing: the best, the cheapest, the highest, and my favourites.",
+					"material": "Ask me to choose between three holiday places (the mountains, the sea, a big city): Wo ist es am schönsten? Wo ist es am billigsten? Was machst du am liebsten? Then ask about records and favourites: Was ist der höchste Berg in deinem Land? Was ist die größte Stadt? Wer kocht in deiner Familie am besten? Was hat dir im letzten Urlaub am besten gefallen? Each answer needs am …-sten or der / die / das …-ste.",
+					"points": [
+						"am …-sten after a verb: Hier ist es am schönsten.",
+						"der, die, das …-ste before a noun: der höchste Berg",
+						"gut – besser – am besten, gern – lieber – am liebsten, viel – mehr – am meisten"
+					],
+					"words": [
+						"der Berg",
+						"das Tal",
+						"der See",
+						"am höchsten",
+						"am liebsten",
+						"am besten",
+						"der größte",
+						"die schönste"
+					]
+				}
 			},
 			"canDo": [
 				"say the best, the most, the highest",
@@ -15406,7 +15539,26 @@
 				"intro": "A reading text with questions: a registration form. Notice how many long words are built from short ones."
 			},
 			"speak": {
-				"intro": "Tell the tutor when, how and where you do things. It listens for the order: time, manner, place."
+				"intro": "Tell the tutor when, how and where you do things. It listens for the order: time, manner, place.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "My habits: when, how and where I do things, at the library, at work and at home.",
+					"material": "Ask questions that need a time, a manner and a place in one answer: Wann und wie fährst du zur Arbeit? (Ich fahre morgens mit dem Rad zur Arbeit.) Wann und wo lernst du Deutsch? Mit wem gehst du am Wochenende wohin? Ask about the library: Was möchtest du ausleihen? Wie lange darfst du es behalten? Three times give me a word and ask for the word built from it: lehren → der Lehrer, wohnen → die Wohnung, lesen → lesbar, die Arbeit → arbeitslos, möglich → unmöglich.",
+					"points": [
+						"Order in the middle of the sentence: time, then manner, then place: Ich fahre morgens mit dem Rad zur Arbeit.",
+						"Building words: -er, -ung, un-, -los, -bar"
+					],
+					"words": [
+						"die Bibliothek",
+						"ausleihen",
+						"zurückgeben",
+						"die Zeitung",
+						"morgens",
+						"mit dem Bus",
+						"unmöglich",
+						"die Wohnung"
+					]
+				}
 			},
 			"canDo": [
 				"build words with -er and -ung",
@@ -16748,7 +16900,25 @@
 				"intro": "A reading text with questions: an e-mail about a move. Notice how it opens and how it ends, and what makes it friendly."
 			},
 			"speak": {
-				"intro": "Plan something with the tutor and write down the date. Am wievielten? It listens for am dritten März."
+				"intro": "Plan something with the tutor and write down the date. Am wievielten? It listens for am dritten März.",
+				"focus": {
+					"topic": "Borrowing a car and fixing a date: whose things they are, and on which day things happen.",
+					"material": "Scene: you are my friend and we plan a trip by car. We say du. Your role: ask whose car we take (Wessen Auto nehmen wir?), so that I answer with a name + s: Annas Auto, Peters Auto. Ask three dates: Der Wievielte ist heute? Am Wievielten fahren wir? Wann hast du Geburtstag?, so that I answer am dritten März, am einundzwanzigsten Juli. Ask whose bag, whose keys and whose idea it is. At the end ask me how I would begin and end an e-mail to the car hire office and a message to you.",
+					"points": [
+						"Whose it is with name + s: Annas Auto, Peters Schlüssel",
+						"Dates: Heute ist der dritte März. Wir fahren am dritten März.",
+						"Liebe Anna, … Viele Grüße / Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen"
+					],
+					"words": [
+						"das Auto",
+						"der Führerschein",
+						"die Tankstelle",
+						"der Stau",
+						"am dritten",
+						"der Wievielte",
+						"Annas"
+					]
+				}
 			},
 			"canDo": [
 				"say whose it is with name + s",

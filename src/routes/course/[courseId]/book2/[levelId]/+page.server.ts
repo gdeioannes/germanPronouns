@@ -31,8 +31,10 @@ export const load: PageServerLoad = async ({ params }) => {
 		const link = target ? links.links.find((l) => l.kind === kind && l.target === target && linkCourse(l) === params.courseId) : undefined;
 		return link ? { svg: await qrSvg(codeUrl(link.code)), code: link.code, url: codeUrl(link.code) } : null;
 	};
+	// A chapter with a conversation of its own prints its own speaking code; the rest print the exercise's.
+	const speakCode = async (c: (typeof book.chapters)[number]) => (c.speak?.focus ? await code('speak', `${params.levelId}/${c.id}`) : null) ?? (await code('quiz', c.speakQuiz));
 	const qr: Record<string, { app: Awaited<ReturnType<typeof code>>; listen: Awaited<ReturnType<typeof code>>; speak: Awaited<ReturnType<typeof code>> }> = {};
-	for (const c of book.chapters) qr[c.id] = { app: await code('quiz', c.quiz), listen: await code('audio', c.listenQuiz), speak: await code('quiz', c.speakQuiz) };
+	for (const c of book.chapters) qr[c.id] = { app: await code('quiz', c.quiz), listen: await code('audio', c.listenQuiz), speak: await speakCode(c) };
 	// The small code on each page that opens that part of the chapter in the app
 	// (domain/bookStudy): check the page, the words as flashcards, the text read aloud.
 	const pages: Record<string, Partial<Record<PartId, Awaited<ReturnType<typeof code>>>>> = {};

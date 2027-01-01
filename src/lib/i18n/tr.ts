@@ -1299,6 +1299,12 @@ export const TR: Record<string, string> = {
 		"Bu alıştırma kendi yapay zekâ asistanında, sesli modda çalışır, yaklaşık {min} dakika sürer. Komutu kopyala, oraya yapıştır ve talimatlarını izle.",
 	"Start by describing this picture — your assistant will ask you to.":
 		"Bu resmi anlatarak başla, asistanın bunu senden isteyecek.",
+	"Here from the book? Pick your chapter: each one has its own conversation.":
+		"Kitaptan mı geldin? Bölümünü seç: her bölümün kendi konuşması var.",
+	"Book chapter":
+		"Kitap bölümü",
+	"No chapter":
+		"Bölüm yok",
 	"The tutor listens for:":
 		"Öğretmenin dikkat ettikleri:",
 	"Copied":

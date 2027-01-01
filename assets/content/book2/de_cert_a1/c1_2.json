@@ -2434,7 +2434,24 @@
 				"intro": "Ein Radiofeature über die gefälschten Tagebücher von 1983. Achte auf muss, dürfte, könnte und mag: Wie sicher ist sich die Sprecherin an jeder Stelle?"
 			},
 			"speak": {
-				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor, jede so vorsichtig, wie du es wirklich glaubst."
+				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor, jede so vorsichtig, wie du es wirklich glaubst.",
+				"focus": {
+					"topic": "A crime scene on Sunday evening: how sure am I who did it? Each conclusion hedged to the degree I believe it, and criticism of the detectives afterwards.",
+					"material": "Give me evidence from a crime scene and ask what I conclude, then ask what the police should have done. Evidence (present and past): (1) das Fenster steht offen, auf dem Teppich sind nasse Fußspuren; (2) der Schlüssel steckt von innen, die Überwachungskamera war seit Mitternacht ausgeschaltet; (3) der Zeuge will um zehn zu Hause gewesen sein, sein Auto stand aber vor dem Tatort; (4) der Verdächtige kommt nicht zum Verhör - wo ist er wohl? Criticism after the fact: (5) Die Polizei hat den Tatort erst am Morgen abgesperrt. (6) Niemand hat den Nachbarn befragt. After each, ask how sure I am and why.",
+					"points": [
+						"How sure I am: muss, dürfte, könnte, kann nicht - Er dürfte im Stau stehen. Das kann er unmöglich gewusst haben.",
+						"Criticism after the fact without accusing: Man hätte den Tatort früher absperren müssen."
+					],
+					"words": [
+						"der Täter",
+						"der Zeuge",
+						"der Tatort",
+						"dürfte",
+						"müsste",
+						"kann unmöglich",
+						"daraus lässt sich schließen"
+					]
+				}
 			},
 			"canDo": [
 				"mit Modalverben sagen, wie sicher ich bin",
@@ -3914,7 +3931,25 @@
 				"intro": "Ein Bericht über die Benin-Bronzen und ihre Rückgabe. Der Text wird dir vorgelesen. Achte auf soll, will und den Konjunktiv I und sag bei jedem Satz: Wer behauptet das?"
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über Kultur und Medien und sag, wie sicher du bist, woher du es hast und was du nur vermutest."
+				"intro": "Sprich mit dem Tutor über Kultur und Medien und sag, wie sicher du bist, woher du es hast und was du nur vermutest.",
+				"focus": {
+					"topic": "Talking about a story in the tabloids: what is said, what someone claims, and how far I trust it.",
+					"material": "Start informally (du) as a friend at the newspaper kiosk, talking about a headline: a famous painting is said to have been stolen and a singer claims to have seen the thief. After about four exchanges, without announcing it, become a journalist interviewing me formally (Sie) as a witness of the same story; later drop back to du. Quote \"what people are saying\" and \"what the singer claims\", so that I relay them with soll and will, and give me two statements of a police spokesman to report in the Konjunktiv I (with würde or the Konjunktiv II where the form would not show). Ask how sure I am of each claim. Once, ask me to put a judgement \"in einem Bild\" (an idiom).",
+					"points": [
+						"A rumour with soll: Das Bild soll gestohlen worden sein.",
+						"A doubted claim with will: Sie will den Dieb gesehen haben.",
+						"Reports in the Konjunktiv I and its substitute: Der Sprecher sagte, man habe keine Hinweise; die Ermittler hätten …"
+					],
+					"words": [
+						"das Gerücht",
+						"die Schlagzeile",
+						"soll",
+						"will",
+						"dem Bericht zufolge",
+						"laut Angaben",
+						"bestätigen"
+					]
+				}
 			},
 			"canDo": [
 				"ein Gerücht mit soll wiedergeben",
@@ -6952,7 +6987,24 @@
 				"intro": "Ein Radiofeature über ein Hörspiel, das 1951 viele Hörer empörte. Achte auf „schrieb … nicht um“ und „umschrieb“: Wo liegt die Betonung, und was heißt das Verb jeweils?"
 			},
 			"speak": {
-				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor. Versuch eine mit Vorsilbenverb im Perfekt."
+				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor. Versuch eine mit Vorsilbenverb im Perfekt.",
+				"focus": {
+					"topic": "At the driving school: how sure am I what happened? Short conclusions, each with a prefix verb in the Perfekt.",
+					"material": "Give me evidence from a driving lesson and ask what I conclude; my answer should carry a verb with be-, ver-, ent-, er-, zer- or a verb that changes its meaning with the stress. Evidence: (1) der Poller liegt auf der Straße, am Auto ist ein Kratzer - hat der Fahrschüler den Poller UMgefahren oder umFAHren?; (2) die Prüferin schüttelt den Kopf und schreibt etwas auf - was hat er wohl nicht beachtet?; (3) ein Kollege kommt strahlend aus der Prüfung; (4) der Spiegel ist in tausend Stücken. Rumours (soll): (5) \"Man sagt, er hat die Vorfahrt übersehen.\" Self-claim (will): (6) \"Er behauptet, er hat den toten Winkel überprüft.\" After each, ask how sure I am and why.",
+					"points": [
+						"Prefixes that never come off, and the participle without ge-: bestanden, übersehen, zerbrochen, entdeckt",
+						"Two verbs, one spelling: UMfahren (umgefahren) and umFAHren (umfahren)"
+					],
+					"words": [
+						"der Führerschein",
+						"die Vorfahrt",
+						"der tote Winkel",
+						"bestanden",
+						"übersehen",
+						"beachtet",
+						"umfahren"
+					]
+				}
 			},
 			"canDo": [
 				"be-, ver-, ent-, er-, zer- nutzen",
@@ -8530,7 +8582,25 @@
 				"intro": "Ein Essay über die Angst vor englischen Wörtern im Deutschen. Der Text wird dir vorgelesen. Achte darauf, wie ein fremdes Wort deutsche Endungen bekommt: der Download, downloadbar …"
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über Sprache, mit abgeschwächten Urteilen: wie sicher du bist, woher du es hast, was du nur vermutest."
+				"intro": "Sprich mit dem Tutor über Sprache, mit abgeschwächten Urteilen: wie sicher du bist, woher du es hast, was du nur vermutest.",
+				"focus": {
+					"topic": "Talking about language that includes everyone, a heated topic, with judgements hedged: how sure I am, where I heard it, and what I only suspect.",
+					"material": "Start informally (du) as a fellow student in the lecture hall: Wie hältst du es mit dem Gendern? After about four exchanges, without announcing it, become a journalist interviewing me formally (Sie) on the same question; later drop back to du. Quote \"what people are saying\" and \"what a professor claims\", so that I relay them with soll / will, and ask how sure I am of each claim. Twice give me a verb and ask for its word family (lehren: der Lehrer, die Lehre, die Lehrenden, lehrreich; verstehen: das Verständnis, verständlich, die Verständlichkeit). Provoke me once, so that I have to stay calm. Once, ask me to put a judgement \"in einem Bild\" (an idiom).",
+					"points": [
+						"Word families and their endings: -ung, -heit, -keit, -nis, -lich, -bar",
+						"Words for everyone: die Studierenden, die Lehrkräfte, alle, die …",
+						"Staying calm on a heated topic: Darüber lässt sich streiten. Das klingt für mich noch ungewohnt."
+					],
+					"words": [
+						"die Studierenden",
+						"gendern",
+						"die Gleichheit",
+						"die Verständlichkeit",
+						"ungewohnt",
+						"sich angesprochen fühlen",
+						"dürfte"
+					]
+				}
 			},
 			"canDo": [
 				"eine Wortfamilie aus einem Verb bauen",
@@ -9991,7 +10061,26 @@
 				"intro": "Mehrere Fachleute, vorgelesen. Achte darauf, wie jede Stimme auf den letzten Satz zurückweist: dies, ein solcher, derartig."
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über eine Frage vor Ort. Dann deine Meinung auf dem Bierdeckel: sechs Wörter."
+				"intro": "Sprich mit dem Tutor über eine Frage vor Ort. Dann deine Meinung auf dem Bierdeckel: sechs Wörter.",
+				"focus": {
+					"topic": "A local question argued at the regulars' table, in full relative clauses, and then my opinion in six words on a beer mat.",
+					"material": "Start informally (du) as a regular at the pub, talking about a local question: the town wants to close the last pub on the square and build a car park. After about four exchanges, without announcing it, become a local journalist interviewing me formally (Sie) on the same question; later drop back to du. Ask questions that need a relative clause with a preposition, dessen or deren (Wie heißt der Wirt, dessen Kneipe schließen soll? Von welchem Platz sprechen wir?), and ask me to comment on a whole sentence with was (…, was ich für falsch halte). Ask me not to repeat the same noun three times (ein solcher Schritt, dieser Plan, das Vorhaben). At the end ask for my opinion in exactly six words.",
+					"points": [
+						"Relative clauses in full: der Platz, auf dem …; der Wirt, dessen Kneipe …; die Gäste, deren Stühle …",
+						"Commenting on a whole sentence with was: Die Kneipe schließt, was ich bedaure.",
+						"Holding a text together without repetition: ein solcher Schritt, dieses Vorhaben, im Übrigen, darüber hinaus"
+					],
+					"words": [
+						"die Kneipe",
+						"der Stammtisch",
+						"ein solcher Schritt",
+						"dessen",
+						"deren",
+						"im Übrigen",
+						"darüber hinaus",
+						"vertretbar"
+					]
+				}
 			},
 			"canDo": [
 				"Präposition mit dessen und deren nutzen",
@@ -14271,7 +14360,31 @@
 				"intro": "Ein Reporter beschreibt ein Ereignis. Achte auf Wendungen vor Zahl, Grund oder Schluss."
 			},
 			"speak": {
-				"intro": "Halte dem Tutor eine kurze Rede über einen Ort, den du kennst. Dann noch einmal, dieselben Fakten, ohne Notizen."
+				"intro": "Halte dem Tutor eine kurze Rede über einen Ort, den du kennst. Dann noch einmal, dieselben Fakten, ohne Notizen.",
+				"focus": {
+					"mode": "interview",
+					"topic": "A short speech about a place I know, with one figure explained, and then the same facts again without notes.",
+					"material": "You are the host of an evening in the town hall. Ask me to give a speech of about two minutes on a place I know well; I begin with a set phrase (Lassen Sie mich mit einem Beispiel beginnen). Let me finish. Then: (1) invent a simple chart about that place (visitors rising until 2015, then flat) and ask me to describe it and to explain it carefully (Wie die Grafik zeigt …; Dies dürfte darauf zurückzuführen sein, dass …); (2) ask for my position on one question about the place and challenge it; (3) interrupt me once with a question I cannot answer, so that I have to get out of it (Darauf komme ich gleich zurück.); (4) ask me to give the core of the speech again in four sentences, without notes.",
+					"points": [
+						"Set phrases for a talk: Lassen Sie mich mit … beginnen. Damit komme ich zum Schluss.",
+						"Describing and explaining a chart: Es fällt auf, dass … Dies dürfte darauf zurückzuführen sein, dass …",
+						"Getting out of a tight spot while speaking: Wenn ich das kurz anders sagen darf …"
+					],
+					"words": [
+						"die Festrede",
+						"die Grafik",
+						"gestiegen",
+						"abflachen",
+						"zurückzuführen auf",
+						"Stellung beziehen",
+						"zum Schluss"
+					],
+					"criteria": [
+						"the set phrases of a talk",
+						"the verbs of a chart (steigen, sinken, abflachen) with their prepositions",
+						"hedged explanation with dürfte"
+					]
+				}
 			},
 			"canDo": [
 				"feste Wendungen im Vortrag nutzen",
@@ -15707,7 +15820,25 @@
 				"intro": "Ein literarischer Text, vorgelesen. Schließ beim ersten Mal die Augen. Beim zweiten Mal notiere jedes Partizip."
 			},
 			"speak": {
-				"intro": "Sprich mit dem Tutor über ein Buch, das du kennst. Wie würdest du es beschreiben, und was, vermutest du nur, meinte der Autor?"
+				"intro": "Sprich mit dem Tutor über ein Buch, das du kennst. Wie würdest du es beschreiben, und was, vermutest du nur, meinte der Autor?",
+				"focus": {
+					"topic": "Talking about a book I know: how I would describe it, what its images say, and what I only suspect the author meant.",
+					"material": "Start informally (du) as a friend after a reading in a bookshop: Welches Buch hat dich zuletzt nicht losgelassen? After about four exchanges, without announcing it, become a critic interviewing me formally (Sie) about the same book; later drop back to du. Ask what the author probably meant, so that I hedge (dürfte, mag sein, vermutlich), and quote \"what the critics say\" and \"what the author claims\", so that I relay them with soll / will. Twice read me a literary sentence that opens with a participle or a gesture (Den Umschlag noch in der Hand, blieb sie stehen. Er runzelte die Stirn und schwieg.) and ask what it shows without saying it. Once, ask me to put my judgement of the book \"in einem Bild\".",
+					"points": [
+						"Reading an image instead of the words: was zwischen den Zeilen steht",
+						"A sentence that opens with a participle group: Den Umschlag noch in der Hand, …",
+						"Hedged interpretation: Die Autorin dürfte auf ein Märchen anspielen."
+					],
+					"words": [
+						"die Lesung",
+						"die Figur",
+						"anspielen auf",
+						"zwischen den Zeilen",
+						"die Stirn runzeln",
+						"dürfte",
+						"vermutlich"
+					]
+				}
 			},
 			"canDo": [
 				"einen literarischen Satz lesen",
@@ -16954,7 +17085,29 @@
 				"intro": "Ein letztes Diktat, mit Redewendungen. Schreib es auf und sag dann, welche Wörter du am Anfang nie verstanden hättest."
 			},
 			"speak": {
-				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor, ein letztes Mal. Sag jede in so wenigen Wörtern wie möglich."
+				"intro": "Wie sicher bist du? Kurze Behauptungen mit dem Tutor, ein letztes Mal. Sag jede in so wenigen Wörtern wie möglich.",
+				"focus": {
+					"topic": "The right words at the right strength: how sure I am, said in as few words as possible, and what to say when someone has died.",
+					"material": "First three pieces of evidence, each to be answered in one short sentence, hedged to the degree I believe it: (1) die Rollläden der Nachbarin sind seit Tagen unten, vor der Tür stehen Blumen; (2) ein Kollege trägt Schwarz und sagt die Feier ab; (3) \"Man sagt, er sei ganz friedlich eingeschlafen.\" Then three moments where I have to find the words myself, and choose between form and feeling: (4) I meet the widow of a neighbour I hardly knew; (5) a close friend tells me her father has died; (6) I have to write one line in a card for a colleague's family. After each, ask whether three short words would have been enough.",
+					"points": [
+						"Condolences in form and in feeling: Mein herzliches Beileid. / Es tut mir so leid. Mir fehlen die Worte.",
+						"Matching the strength of the words to the moment, and knowing when three words are enough"
+					],
+					"words": [
+						"das Beileid",
+						"vermissen",
+						"Mir fehlen die Worte.",
+						"eingeschlafen",
+						"dürfte",
+						"soll",
+						"in Gedanken bei euch"
+					],
+					"criteria": [
+						"the modal that fits how sure I am",
+						"the register (du or Sie, form or feeling) that fits the moment",
+						"a condolence formula used correctly"
+					]
+				}
 			},
 			"canDo": [
 				"das Richtige sagen, wenn jemand gestorben ist",

@@ -1603,7 +1603,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: tu nombre, tu edad, un número y un precio en dólares. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: tu nombre, tu edad, un número y un precio en dólares. Cuatro minutos.",
+		"focus": {
+			"mode": "roleplay",
+			"topic": "En una venta de garaje: decir qué es cada cosa, señalar con this y that, y preguntar el precio.",
+			"material": "Escena: una venta de garaje en Carolina del Norte. Primera ronda: tú vendes, yo compro. Señala cosas cercanas y lejanas y pregunta What is this? What are those?, para que yo conteste con a, an o the y con el plural (It's a camera. They are books.). Después yo pregunto los precios (How much is it? How much are they?) y tú contestas con precios de uno a veinte dólares; pídeme que repita cada precio. Segunda ronda: cambiamos, yo vendo tres cosas y tú preguntas.",
+			"points": [
+				"a, an, the y los plurales: a guitar, an umbrella, two boxes, three children",
+				"this, that, these, those",
+				"How much is it? - It's five dollars. How much are they?"
+			],
+			"words": [
+				"a camera",
+				"an umbrella",
+				"a guitar",
+				"a blanket",
+				"this",
+				"those",
+				"How much is it?",
+				"dollars"
+			]
+		}
 	},
 	"listen": {
 		"intro": "La venta de garaje de Lily y Ben: escúchala una vez entera y después apunta cada precio."

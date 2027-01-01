@@ -1457,7 +1457,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y cuéntale a tu IA, que te acaba de conocer, cuánto llevas en tu ciudad, una historia que te pasó y qué cambiarías. Si puedes, usa *I remember…-ing*, *I tried…-ing* y *I stopped to…*."
+		"intro": "Abre el código y habla con tu IA, que hace de bibliotecario: cuéntale lo que recuerdas, lo que dejaste de hacer y lo que intentaste. Usa *I remember…-ing*, *I tried…-ing* y *I stopped to…*.",
+		"focus": {
+			"topic": "Prueba a preguntar en la biblioteca: lo que recuerdo, lo que dejé de hacer, lo que intenté, y las cosas que se prestan y se devuelven.",
+			"material": "Eres el bibliotecario de una biblioteca que también presta herramientas. Pregunta para que yo elija -ing o to: What do you remember doing on your first day in this city? What must you remember to do tomorrow? What have you stopped doing this year? When did you last stop to rest on a long trip? Your computer doesn't work: what have you tried doing? What are you trying to learn? Después presta tres cosas y da instrucciones con verbos con partícula (Pick it up at the desk. Give it back on Friday. Look after it. Don't forget to bring it back.) y pídeme que repita cada una con el pronombre en su sitio.",
+			"points": [
+				"remember / forget + to (lo que hay que hacer) o + -ing (el recuerdo)",
+				"stop -ing (dejar de) / stop to (parar para); try -ing (probar) / try to (intentar)",
+				"Verbos con partícula y pronombre: pick it up, give it back, look after her"
+			],
+			"words": [
+				"remember to",
+				"remember meeting",
+				"stop to",
+				"stopped smoking",
+				"try asking",
+				"try to",
+				"pick it up",
+				"give it back",
+				"look after"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es la conversación de Dana y Leo, el primer día de Leo en un trabajo nuevo. Escúchala entera y contesta con una palabra."

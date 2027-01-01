@@ -1610,7 +1610,28 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA de tu semana: qué día haces qué y a qué hora te levantas. Cuatro minutos."
+		"intro": "Abre el código y habla con una IA de tu semana: qué día haces qué y a qué hora te levantas. Cuatro minutos.",
+		"focus": {
+			"topic": "Mi semana y mi año: qué hago cada día, las fechas que me importan y cuántas veces hago cada cosa.",
+			"material": "Pregunta: What day is it today? What's the date today? When is your birthday? (yo digo el mes primero: on May third). Luego pregunta por mi rutina con días y horas (What do you do on Mondays? What time do you get up on Saturday?) y por la frecuencia (How often do you cook? Do you always have breakfast?), para que yo conteste con always, usually, often, sometimes o never. Haz dos preguntas con meses o estaciones (What do you do in August? Is it cold in January?).",
+			"points": [
+				"on, in y at: on Saturday, in March, at seven",
+				"La fecha con el mes primero: March fifth",
+				"always, usually, often, sometimes, never antes del verbo: I usually get up at six."
+			],
+			"words": [
+				"Monday",
+				"Saturday",
+				"March",
+				"birthday",
+				"on",
+				"in",
+				"at",
+				"usually",
+				"never",
+				"sometimes"
+			]
+		}
 	},
 	"listen": {
 		"intro": "La llamada a la clínica, ahora con los días: escúchala una vez entera y después apunta cada día de la semana."

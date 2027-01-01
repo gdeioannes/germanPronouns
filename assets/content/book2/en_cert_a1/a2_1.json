@@ -3193,7 +3193,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I saw, I bought. Cinco minutos."
+				"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I saw, I bought. Cinco minutos.",
+				"focus": {
+					"topic": "¿Qué pasó? Un día en un museo o mi último viaje, contado con los verbos irregulares.",
+					"material": "Pregunta por una visita a un museo o por mi último viaje, con preguntas que piden un verbo irregular en la respuesta: Where did you go? What did you see? What did you buy? What did you eat? Who did you meet? What did you think? Did you lose anything? What did you find? Luego di tres frases con el error típico (Yesterday I goed to the museum. I buyed a card. She eated lunch.) y pregunta cada vez Is that right?, para que yo diga la forma correcta.",
+					"points": [
+						"Irregulares para contar: went, had, did, saw, came, got, made, said, took, ate",
+						"Más irregulares: bought, thought, found, gave, told, wrote, knew, left, met, lost",
+						"Nunca goed, eated, buyed"
+					],
+					"words": [
+						"went",
+						"saw",
+						"bought",
+						"ate",
+						"met",
+						"found",
+						"lost",
+						"thought",
+						"took",
+						"museum"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dan y Ruth se cuentan el fin de semana: escúchalos una vez entera y después apunta cada dato."
@@ -4762,7 +4783,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I didn't see, two years ago. Cinco minutos."
+				"intro": "Abre el código y cuenta tu último viaje en voz alta, con el pasado: I went, I didn't see, two years ago. Cinco minutos.",
+				"focus": {
+					"topic": "El desfile del Cuatro de Julio y otras fiestas: lo que hice, lo que no hice y cuándo fue.",
+					"material": "Pregunta por la última fiesta o el último desfile al que fui: Did you go to the parade? Did you see the band? What did you do? Where did you go after that? Haz cuatro preguntas con did cuya respuesta sea no, para que yo diga la respuesta corta y la frase entera (No, I didn't. I didn't see it.). Pregunta cuándo pasó cada cosa (When did you arrive? When was your last vacation?), para que yo conteste con ago, last o yesterday. Pregunta dos fechas: When is your birthday? When is the national day in your country? (July fourth, May twelfth).",
+					"points": [
+						"Negar en pasado: I didn't go. She didn't see it. (did + verbo sin -ed)",
+						"Preguntar en pasado: Did you see it? - Yes, I did. What did you do?",
+						"Cuándo: two days ago, last year, yesterday; fechas: July fourth"
+					],
+					"words": [
+						"Did you",
+						"I didn't",
+						"Yes, I did",
+						"ago",
+						"last year",
+						"yesterday",
+						"parade",
+						"band",
+						"July fourth"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dan y Ruth se cuentan el fin de semana: escúchalos una vez entera y después contesta con respuestas cortas."
@@ -6260,7 +6301,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y cuenta qué estabas haciendo ayer a las ocho de la noche, y qué pasó mientras lo hacías: I was cooking when… Cinco minutos."
+				"intro": "Abre el código y cuenta qué estabas haciendo ayer a las ocho de la noche, y qué pasó mientras lo hacías: I was cooking when… Cinco minutos.",
+				"focus": {
+					"topic": "Lo que estaba haciendo cuando pasó algo: ayer a las ocho, en el parque, y un objeto que perdí.",
+					"material": "Pregunta: What were you doing yesterday at eight p.m.? What were the other people doing? Was it raining? Luego pide una pequeña historia: What happened while you were doing that? (I was cooking when the phone rang.) y dos más en un parque (What were you doing when it started to rain? What was your friend doing while you were waiting?). Después cuenta que encontraste algo en el parque y pídeme que describa un objeto que perdí, en tres frases: qué es, de qué color, qué estaba haciendo yo cuando lo perdí.",
+					"points": [
+						"Pasado continuo: I was sitting. They were playing. What were you doing?",
+						"when + pasado simple, while + pasado continuo: I was walking when it rained."
+					],
+					"words": [
+						"I was walking",
+						"we were sitting",
+						"when",
+						"while",
+						"What were you doing?",
+						"suddenly",
+						"bench",
+						"leash",
+						"lost"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Nora le cuenta a Sam cómo encontró una cartera: escúchala una vez entera y después contesta con una palabra o un número."
@@ -7822,7 +7882,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que te pregunta por el tiempo. Cuéntale qué tiempo hace hoy, qué hizo ayer y qué dice el pronóstico para mañana. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que te pregunta por el tiempo. Cuéntale qué tiempo hace hoy, qué hizo ayer y qué dice el pronóstico para mañana. Cuatro minutos.",
+				"focus": {
+					"topic": "¿Se hace el picnic? El tiempo de hoy, el de ayer, el pronóstico de mañana y las estaciones.",
+					"material": "Pregunta: What's the weather like today? How many degrees is it? What was the weather like yesterday? Did it rain last weekend? What's the weather going to be like tomorrow? Luego lee un pronóstico corto de tres días (Saturday: sunny, seventy degrees. Sunday: thunderstorms, sixty percent chance of rain. Monday: cloudy and cool.) y pregunta qué día hacemos el picnic y por qué. Pregunta por las estaciones de mi país: What's the weather like in the fall? Which season do you like best?",
+					"points": [
+						"El sujeto it: It's sunny. It's raining. It was cold. It's going to snow.",
+						"Las estaciones con in the: in the summer, in the fall",
+						"Grados y probabilidad: It's fifty degrees. Sixty percent chance of rain."
+					],
+					"words": [
+						"weather",
+						"forecast",
+						"It's sunny",
+						"It's raining",
+						"it was cold",
+						"degrees",
+						"thunderstorm",
+						"in the fall",
+						"chance of rain"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Tara y Luis, dos amigos, hablan por teléfono de un picnic en un lago (no son Ana, Tom y Ben). Escúchalos una vez entera y apunta los días, los grados y el tiempo."
@@ -9410,7 +9490,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que te hace preguntas con Have you ever …? Contesta con Yes, I have o No, I haven’t, y añade un detalle. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que te hace preguntas con Have you ever …? Contesta con Yes, I have o No, I haven’t, y añade un detalle. Cuatro minutos.",
+				"focus": {
+					"topic": "Experiencias de mi vida: lo que he hecho, lo que nunca he hecho y lo que ya hice hoy.",
+					"material": "Haz seis preguntas con Have you ever …? (been to another country, seen a bear, eaten something strange, slept outside, ridden a horse, lost your passport). Yo contesto Yes, I have o No, I haven't, y cuando digo que sí, pide un detalle en pasado simple (When did you go? What did you see?). Luego pregunta por hoy con already, yet y just: Have you had lunch yet? Have you already done your homework? What have you just done? Al final espera a que yo te haga dos preguntas con Have you ever …?",
+					"points": [
+						"Presente perfecto: I have been to Utah. I have never seen a bear.",
+						"Have you ever …? - Yes, I have. No, I haven't. (y el detalle en pasado simple)",
+						"already, yet, just"
+					],
+					"words": [
+						"Have you ever",
+						"I've never",
+						"been",
+						"seen",
+						"eaten",
+						"already",
+						"yet",
+						"just",
+						"Yes, I have"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Vuelve a escuchar a Tara y Luis, dos amigos que hablan por teléfono de un picnic (no son Ana, Tom y Ben). Escúchalos una vez entera y apunta los días, los grados y el tiempo."
@@ -10964,7 +11064,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de entrevistadora. Cuéntale qué trabajos has tenido y cuánto tiempo, con for y since. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que hace de entrevistadora. Cuéntale qué trabajos has tenido y cuánto tiempo, con for y since. Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Una entrevista de trabajo: mis trabajos, cuánto tiempo y desde cuándo.",
+					"material": "Escena: una entrevista para un puesto en un café de Chicago. Tú eres la entrevistadora, yo el candidato. Pregunta: How long have you lived here? How long have you studied English? Have you ever worked in a café? Cuando digo que sí, pregunta por el pasado cerrado (Where did you work? When did you leave? Why?). Haz que yo conteste unas veces con for y otras con since (For how many years? Since when?). Pregunta por una habilidad que tengo desde hace tiempo (How long have you had your driver's license?). Al final espera a que yo haga una pregunta sobre el puesto.",
+					"points": [
+						"Presente perfecto para lo que sigue: I have lived here for nine months.",
+						"Pasado simple para lo que terminó: I worked there in 2020.",
+						"for + cuánto tiempo, since + desde cuándo"
+					],
+					"words": [
+						"How long",
+						"for four years",
+						"since January",
+						"I have worked",
+						"I worked",
+						"interview",
+						"experience",
+						"position"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Omar habla con la señora Grant para un puesto en un hotel (no es Ana, ni el café). Escúchalo una vez entero y apunta cuánto tiempo y desde cuándo."
@@ -12582,7 +12702,29 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de empleado de una estación. Pídele un boleto, pregunta por la vía y di a quién le das el boleto. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que hace de empleado de una estación. Pídele un boleto, pregunta por la vía y di a quién le das el boleto. Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En la estación de tren: pedir un boleto, enseñar documentos, y decir a quién le doy cada cosa.",
+					"material": "Escena: la taquilla de Union Station, en Chicago. Tú eres el empleado, yo el viajero. Yo pido un boleto; tú pides cosas con dos objetos (Show me your ID, please. Give me your credit card.) y me das otras (Here is your ticket. I'm giving you a window seat.). Pregunta a quién le doy tres cosas, para que yo cambie el orden: Who do you give the ticket to? (I give it to the conductor.) Who did you buy the coffee for? Who did you send the postcard to? Luego da indicaciones de movimiento y pide que las repita: Go into the hall, walk along the platform, go across the bridge, come out of the tunnel. Di la hora, la vía y el asiento, y pregunta por cada dato.",
+					"points": [
+						"Dos objetos: Give me the ticket. Show him your passport.",
+						"Con pronombre: Give it to me. Show it to him. Buy a coffee for her.",
+						"Movimiento: into, out of, across, along"
+					],
+					"words": [
+						"Give me",
+						"Show me",
+						"Give it to me",
+						"for her",
+						"to him",
+						"ticket",
+						"platform",
+						"window seat",
+						"into",
+						"across"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Vuelve a escuchar a Omar con la señora Grant: él pide un puesto en un hotel (no son Ana, Tom y Ben). Escúchalo una vez entero y apunta los datos que dice."
@@ -14128,7 +14270,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale el lugar más caluroso, más grande o más bonito que has visitado. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale el lugar más caluroso, más grande o más bonito que has visitado. Cuatro minutos.",
+				"focus": {
+					"topic": "Récords: el lugar más caluroso, más grande o más bonito que conozco, y cómo hago las cosas.",
+					"material": "Pregunta por mis récords: What is the hottest place you have visited? What is the biggest city in your country? What is the most expensive thing you have bought? What is the best meal you have eaten? Who is the fastest person in your family? Luego pregunta cómo hago las cosas, para que yo use un adverbio: How do you drive? How do you speak English? How do you cook? Do you walk fast or slowly? Dos veces da una frase con adjetivo donde va adverbio (He drives careful. She speaks English good.) y pregunta Is that right?",
+					"points": [
+						"Superlativos: the biggest, the fastest, the most expensive, the best, the worst",
+						"Adverbios: slowly, carefully, quickly, well, fast",
+						"Adjetivo para la cosa, adverbio para la acción: a careful driver / He drives carefully."
+					],
+					"words": [
+						"the hottest",
+						"the biggest",
+						"the most expensive",
+						"the best",
+						"slowly",
+						"carefully",
+						"well",
+						"fast",
+						"desert"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Mia le pregunta a su abuelo Walt cómo era su pueblo cuando él era joven (no son Ana, Tom y Ben). Escúchalo una vez entero y apunta los datos que dice."
@@ -15696,7 +15858,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale cómo eras de niño y cómo era tu barrio. Usa used to y didn’t use to. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale cómo eras de niño y cómo era tu barrio. Usa used to y didn’t use to. Cuatro minutos.",
+				"focus": {
+					"topic": "Cuando era niño: cómo era yo, cómo era mi barrio, y de quién son las cosas.",
+					"material": "Pregunta: What did you use to do when you were a child? Where did you use to live? What did you use to eat? Did you use to like school? What didn't you use to like? What was there in your neighborhood that isn't there now? (There used to be a theater.) Luego señala cosas de una foto familiar antigua y pregunta de quién son, para que yo conteste sin repetir el nombre: Whose bike is this? (It's mine.) Is this your grandmother's hat? (Yes, it's hers.) Are these your brothers' toys? (Yes, they're theirs.)",
+					"points": [
+						"used to y didn't use to: We used to play outside. I didn't use to like coffee.",
+						"Did you use to …? There used to be …",
+						"mine, yours, his, hers, ours, theirs"
+					],
+					"words": [
+						"used to",
+						"didn't use to",
+						"Did you use to",
+						"there used to be",
+						"mine",
+						"yours",
+						"hers",
+						"theirs",
+						"when I was a child"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la grabación del capítulo anterior: Mia le pregunta a su abuelo Walt cómo era su pueblo cuando él era joven (no son Ana, Tom y Ben). Esta vez atiende a used to y a los lugares y las cosas de su casa."
@@ -17254,7 +17436,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale qué haces tú cada día y qué le dijiste a un amigo ayer. Usa make, do, say y tell. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale qué haces tú cada día y qué le dijiste a un amigo ayer. Usa make, do, say y tell. Cuatro minutos.",
+				"focus": {
+					"topic": "En el campamento: quién hace qué cada día, y qué le dije a quién.",
+					"material": "Pregunta por mis tareas, para que yo elija make o do: Who makes breakfast at your home? Who does the dishes? Do you make your bed? When do you do your homework? Have you ever made a big mistake? Who makes the most mess? Luego pregunta por lo que se dijo, para que yo elija say, tell, speak o talk: What did you say to your friend yesterday? What did she tell you? What languages do you speak? Who do you talk to every day? Dos veces da una frase con el verbo equivocado (I did a mistake. He said me hello.) y pregunta Is that right?",
+					"points": [
+						"make o do: make breakfast, make the bed, make a mistake / do the dishes, do homework",
+						"say o tell: He said hello. He told me. (tell + persona)",
+						"speak un idioma, talk to una persona"
+					],
+					"words": [
+						"make breakfast",
+						"make the bed",
+						"make a mistake",
+						"do the dishes",
+						"do homework",
+						"say",
+						"tell me",
+						"speak",
+						"talk to"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Elena vuelve de Seattle y le cuenta su viaje a su amigo Jack en una cafetería (no son Ana, Tom y Omar). Escúchalo una vez entero y apunta los datos que dice."
@@ -18785,7 +18987,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale tu último viaje de principio a fin. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale tu último viaje de principio a fin. Cuatro minutos.",
+				"focus": {
+					"mode": "storytelling",
+					"topic": "De vuelta del viaje: mi último viaje contado de principio a fin, con los tres pasados.",
+					"material": "Pasos de la historia, en orden:\n1. First: adónde fui, cuándo y con quién.\n2. Then / After that: cómo llegué y qué hicimos el primer día.\n3. Qué estaba haciendo cuando pasó algo inesperado (I was taking a photo when …; while we were waiting, …).\n4. Suddenly: lo que pasó y qué hice.\n5. In the end: cómo terminó y cómo fue.\nPreguntas al final, para el tercer pasado: Have you ever been there before? Have you told your family yet? What is the best trip you have ever taken?",
+					"points": [
+						"Los tres pasados: I went (terminó), I was walking (estaba pasando), I have been (experiencia)",
+						"Contar en orden: first, then, after that, suddenly, in the end",
+						"while y when"
+					],
+					"words": [
+						"first",
+						"then",
+						"after that",
+						"suddenly",
+						"in the end",
+						"while",
+						"when",
+						"I was",
+						"I have never"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Es la grabación del capítulo anterior: Elena vuelve de Seattle y le cuenta su viaje a su amigo Jack en una cafetería (no son Ana, Tom y Ben). Esta vez apunta lo que pasó, paso a paso."

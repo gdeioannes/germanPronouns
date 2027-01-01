@@ -117,6 +117,48 @@ export function baseLang(locale: string): string {
 	return locale.split(/[-_]/)[0].toLowerCase();
 }
 
+/**
+ * What one book chapter makes of a speaking exercise. A level's book has twelve
+ * chapters and only a few speaking exercises, so several chapters send the
+ * reader to the same one; without this they would all get the same conversation.
+ */
+export interface SpeakingFocus {
+	/** The conversation's subject in this chapter; takes the place of the exercise's topic. */
+	topic: string;
+	/** The questions, scene or story beats for this chapter; takes the place of the exercise's material. */
+	material: string;
+	/** The chapter's own grammar, put before the exercise's practise points. */
+	points?: string[];
+	/** The chapter's words the tutor should give a reason to use; takes the place of the exercise's. */
+	words?: string[];
+	/** Only where the chapter needs another shape than the exercise has: a roleplay at the café counter. */
+	mode?: string;
+	/** Only where the chapter tests something else than the exercise: what an answer loses a point for. */
+	criteria?: string[];
+}
+
+/**
+ * The exercise as one chapter runs it: the chapter's subject, questions and
+ * words, the exercise's own mode, length and scoring. The chapter's points come
+ * first and the exercise keeps at most two of its own, so the session stays as
+ * long as it was (every point costs a question).
+ */
+export function withChapterFocus(exercise: SpeakingExercise, focus: SpeakingFocus | null | undefined): SpeakingExercise {
+	if (!focus) return exercise;
+	const points = focus.points?.length ? [...focus.points, ...exercise.practisePoints.slice(0, 2)] : exercise.practisePoints;
+	return {
+		...exercise,
+		mode: focus.mode ?? exercise.mode,
+		topic: focus.topic,
+		material: focus.material,
+		practisePoints: points,
+		scoringCriteria: focus.criteria?.length ? focus.criteria : exercise.scoringCriteria,
+		targetVocabulary: focus.words?.length ? focus.words : exercise.targetVocabulary,
+		// The exercise's picture shows its own scene, not the chapter's.
+		describePicture: false
+	};
+}
+
 export interface RenderOptions {
 	exercise: SpeakingExercise;
 	template: SpeakingTemplate;

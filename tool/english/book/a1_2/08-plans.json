@@ -1588,7 +1588,27 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y habla con una IA: cuéntale tus planes para el fin de semana con I’m going to… y qué tienes que hacer con I have to… Cuatro minutos."
+		"intro": "Abre el código y habla con una IA: cuéntale tus planes para el fin de semana con I’m going to… y qué tienes que hacer con I have to… Cuatro minutos.",
+		"focus": {
+			"topic": "Un viaje por carretera: mis planes con going to y lo que tengo que hacer antes de salir.",
+			"material": "Eres un amigo que viaja conmigo por la Ruta 66. Pregunta por los planes: What are you going to do this weekend? Where are we going to sleep? Are you going to drive? What time are we going to leave? Luego pregunta qué hay que hacer antes (What do you have to do before the trip? Does your brother have to work on Saturday?) y haz dos preguntas con respuesta don't have to (Do we have to get up at five? - No, we don't have to.). Propón un plan malo una vez, para que yo diga I'm not going to …",
+			"points": [
+				"Planes: I'm going to drive. We're going to leave at six. Are you going to come?",
+				"Obligación: I have to work. She has to buy gas.",
+				"don't have to = no hace falta"
+			],
+			"words": [
+				"going to",
+				"have to",
+				"has to",
+				"don't have to",
+				"leave",
+				"drive",
+				"trip",
+				"tire",
+				"gas"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Otra vez la llamada de Sara a su hermano Dan (no es el viaje de Ana, Tom y Ben): él cocina, el perro come pan y ella espera en la calle. Escúchala una vez entera y apunta cómo termina."

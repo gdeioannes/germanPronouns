@@ -1695,5 +1695,27 @@
 		"Puedo distinguir un mensaje formal de uno informal por sus palabras, saludo y despedida",
 		"Puedo estar de acuerdo, conceder un punto y responder a una objeción con respeto",
 		"Puedo seguir una agenda y entender cómo funciona una reunión pública"
-	]
+	],
+	"speak": {
+		"focus": {
+			"mode": "roleplay",
+			"topic": "Quisiera consultar: una reunión pública en la biblioteca, en registro formal, y luego lo mismo contado a un amigo.",
+			"material": "Escena, primera parte: una reunión pública en una biblioteca de Austin sobre cerrar la biblioteca los domingos. Tú presides la reunión y defiendes el cierre; yo soy un vecino que pide la palabra. Abre la reunión con fórmulas formales (The meeting will commence at six. The first item on the agenda is …). Yo hablo en registro formal (I would like to inquire about …; I am writing / speaking regarding …; Could you assist me with …?), estoy de acuerdo en un punto, concedo otro (That's a fair point, but …) y respondo a tu objeción con respeto. Tres veces di una palabra de cada día y pídeme la formal (buy → purchase, ask → inquire, help → assist, start → commence, about → regarding). Segunda parte: eres mi amigo y te cuento la reunión en registro informal; pregunta qué diferencia noto en las palabras, el saludo y la despedida.",
+			"points": [
+				"Registro formal: purchase, inquire, assist, commence, regarding",
+				"Estar de acuerdo, conceder y responder: I agree that … / That's a fair point, but … / With respect, …",
+				"Formal o informal: las palabras, el saludo, la despedida"
+			],
+			"words": [
+				"I would like to inquire",
+				"regarding",
+				"assist",
+				"commence",
+				"purchase",
+				"That's a fair point, but",
+				"with respect",
+				"agenda"
+			]
+		}
+	}
 }

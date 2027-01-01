@@ -1444,7 +1444,26 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y cuéntale a tu IA un viaje o una historia que te pasó. Ordénala con *first*, *by the time*, *until*, *eventually* y *in the end*."
+		"intro": "Abre el código y cuéntale a tu IA un viaje o una historia que te pasó. Ordénala con *first*, *by the time*, *until*, *eventually* y *in the end*.",
+		"focus": {
+			"mode": "storytelling",
+			"topic": "Un viaje o una historia verdadera que me pasó, contada con by the time, until, eventually e in the end.",
+			"material": "Pasos de la historia, en orden:\n1. First: adónde iba y por qué.\n2. By the time …: lo que ya había pasado cuando llegué (By the time we arrived, it had stopped.).\n3. Until …: lo que esperamos o hicimos hasta que algo cambió.\n4. Eventually …: lo que por fin pasó.\n5. In the end …: cómo terminó.\nPreguntas al final, sobre el tiempo: How long were you there for? How long ago was that? Have you been back since then? What had you planned by then? Si digo at the end donde va in the end, no me corrijas: anótalo para el informe.",
+			"points": [
+				"by the time + past perfect; until; eventually (por fin, no eventualmente); in the end",
+				"Cuánto tiempo: for, since, ago, by then"
+			],
+			"words": [
+				"by the time",
+				"until",
+				"eventually",
+				"in the end",
+				"for two hours",
+				"since then",
+				"ago",
+				"by then"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Es una entrevista con Carl, un hombre que recoge pelotas de golf del fondo de los estanques. Escúchala entera y contesta con una palabra."

@@ -3180,7 +3180,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA de tu semana: qué día haces qué y a qué hora te levantas. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA de tu semana: qué día haces qué y a qué hora te levantas. Cuatro minutos.",
+				"focus": {
+					"topic": "Mi semana y mi año: qué hago cada día, las fechas que me importan y cuántas veces hago cada cosa.",
+					"material": "Pregunta: What day is it today? What's the date today? When is your birthday? (yo digo el mes primero: on May third). Luego pregunta por mi rutina con días y horas (What do you do on Mondays? What time do you get up on Saturday?) y por la frecuencia (How often do you cook? Do you always have breakfast?), para que yo conteste con always, usually, often, sometimes o never. Haz dos preguntas con meses o estaciones (What do you do in August? Is it cold in January?).",
+					"points": [
+						"on, in y at: on Saturday, in March, at seven",
+						"La fecha con el mes primero: March fifth",
+						"always, usually, often, sometimes, never antes del verbo: I usually get up at six."
+					],
+					"words": [
+						"Monday",
+						"Saturday",
+						"March",
+						"birthday",
+						"on",
+						"in",
+						"at",
+						"usually",
+						"never",
+						"sometimes"
+					]
+				}
 			},
 			"listen": {
 				"intro": "La llamada a la clínica, ahora con los días: escúchala una vez entera y después apunta cada día de la semana."
@@ -4759,7 +4780,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA de tu tiempo libre: lo que sabes hacer y lo que te gusta. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA de tu tiempo libre: lo que sabes hacer y lo que te gusta. Cuatro minutos.",
+				"focus": {
+					"topic": "Mi tiempo libre: lo que sé hacer, lo que no sé hacer, lo que me gusta y pedir un favor.",
+					"material": "Eres alguien que conozco en el paseo de Venice Beach. Pregunta qué sé hacer: Can you swim? Can you skate? Can you play the guitar? What can you do well? Luego pregunta por mis gustos, para que yo conteste con -ing: What do you like doing on weekends? Do you like cooking? What do you hate doing? Pídeme dos favores (Can you help me? Can I sit here?) y espera a que yo te pida uno a ti. Haz una pregunta de cada tipo con respuesta negativa (No, I can't. No, I don't.).",
+					"points": [
+						"can y can't sin to y sin -s: I can swim. She can't skate.",
+						"like, love, hate + -ing: I love dancing. I hate running.",
+						"Can I …? Can you …?"
+					],
+					"words": [
+						"can",
+						"can't",
+						"swim",
+						"skate",
+						"play the guitar",
+						"I like",
+						"I love",
+						"I hate",
+						"Can I",
+						"Can you"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dos compañeros de trabajo hablan de su tiempo libre: escúchalos una vez enteros y después apunta los datos."
@@ -6375,7 +6417,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: pide algo con I'd like y ofrece algo con Would you like? Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: pide algo con I'd like y ofrece algo con Would you like? Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En la oficina de correos: decir lo que quiero, pedir con amabilidad, aceptar y rechazar lo que me ofrecen.",
+					"material": "Escena: la oficina de correos de un pueblo de Arizona. Tú eres el encargado, yo el cliente. Pregunta Can I help you?; yo digo qué quiero con want y want to (I want a postcard. I want to send a package.) y luego lo pido mejor con I'd like. Ofréceme cuatro cosas con Would you like …? (a stamp, a box, a receipt, a coffee) y espera Yes, please o No, thank you. Pregunta por otras personas para que yo use me, him, her, us, them: Who is the package for? Do you know the mail carrier? Can you help those people? Al final cambiamos: yo te ofrezco dos cosas a ti.",
+					"points": [
+						"me, you, him, her, it, us, them después del verbo: I know him. It's for her.",
+						"want y want to: I want a postcard. I want to send it.",
+						"I'd like … / Would you like …? - Yes, please. No, thank you."
+					],
+					"words": [
+						"package",
+						"postcard",
+						"stamp",
+						"I want to",
+						"I'd like",
+						"Would you like",
+						"for him",
+						"for them",
+						"Yes, please"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Dos compañeros de trabajo hablan de lo que les gusta: escúchalos una vez enteros y apunta quién hace qué."
@@ -7975,7 +8038,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de mesera en un diner. Pide tu desayuno con I’d like y pregunta Do you have any …? Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que hace de mesera en un diner. Pide tu desayuno con I’d like y pregunta Do you have any …? Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Desayuno a medianoche en un diner: pedir, preguntar qué hay y qué no hay, y pagar.",
+					"material": "Escena: un diner clásico de Nueva Jersey, de noche. Tú eres la mesera, yo el cliente. Pregunta What would you like? y For here or to go? Yo pido con I'd like y Can I have …?, y pregunto tres veces Do you have any …? Contesta que sí a unas y que no a otras (Yes, we have some bagels. Sorry, we don't have any muffins.) y ofrece otra cosa. Pregunta por la bebida, para que yo diga a cup of, a glass of o a piece of. Termina cuando yo pida la cuenta. Después cambiamos: yo soy el mesero y tú preguntas Do you have any …? dos veces.",
+					"points": [
+						"some en afirmaciones, any en negaciones y preguntas: We have some eggs. We don't have any ham. Do you have any juice?",
+						"a cup of, a glass of, a piece of",
+						"I'd like …, Can I have …? For here or to go?"
+					],
+					"words": [
+						"waffle",
+						"omelet",
+						"bagel",
+						"some",
+						"any",
+						"a cup of coffee",
+						"a glass of juice",
+						"For here or to go?",
+						"the check"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Tom está solo en otro diner, a medianoche, con otra mesera. Escúchalo una vez entero y apunta qué pide y cuánto paga."
@@ -9563,7 +9647,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA que hace de vendedor en un mercado: pregunta How much is it? y pide algo con a few y a little. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA que hace de vendedor en un mercado: pregunta How much is it? y pide algo con a few y a little. Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "En el mercado: preguntar cuánto cuesta, decir cuánto y cuántos quiero, y comprar por libra, docena o lata.",
+					"material": "Escena: un puesto del mercado de Filadelfia. Primera ronda: tú vendes, yo compro. Yo pregunto How much is it? y How much are they?; tú das precios por libra o por docena (two dollars a pound). Pregunta How many do you want? y How much do you want?, para que yo conteste con a lot of, a few o a little (a few mangoes, a little spinach) y con una medida (a pound of, a dozen, a can of). Al final di el total y pídeme que lo repita. Segunda ronda: cambiamos, y yo te hago las dos preguntas: How many …? y How much …?",
+					"points": [
+						"How much con lo que no se cuenta, How many con lo que se cuenta: How much rice? How many eggs?",
+						"a lot of, a few, a little",
+						"Medidas: a pound of, a dozen, a gallon of, a can of"
+					],
+					"words": [
+						"How much",
+						"How many",
+						"a few",
+						"a little",
+						"a lot of",
+						"a pound of",
+						"a dozen",
+						"avocado",
+						"pineapple"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Otra vez Tom y la mesera Jo, en el diner de carretera (no es el mercado). Escúchalos una vez enteros y apunta cuánto cuesta la cuenta y qué deja Tom."
@@ -11092,7 +11197,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale qué estás haciendo ahora mismo y pregúntale qué hace ella. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale qué estás haciendo ahora mismo y pregúntale qué hace ella. Cuatro minutos.",
+				"focus": {
+					"topic": "Ahora mismo y siempre: lo que estoy haciendo en este momento y lo que hago todos los días.",
+					"material": "Eres un amigo que me llama por teléfono; yo estoy en un parque. Pregunta: Where are you? What are you doing right now? What are you wearing? Are you sitting or walking? Is it raining? Luego describe a tres personas del parque con un error a propósito (A man is swimming on a bench.) y espera a que yo lo corrija (He isn't swimming. He's sitting.). Después cambia a lo de siempre, para que yo elija el tiempo: What do you usually do on Sundays? Do you work today? Where do you work? Mezcla ahora y siempre en las últimas cuatro preguntas.",
+					"points": [
+						"El presente continuo: I'm walking. She isn't running. What are you doing?",
+						"I work (siempre) o I am working (ahora)",
+						"La -ing bien escrita: taking, sitting, running"
+					],
+					"words": [
+						"right now",
+						"I'm walking",
+						"is sitting",
+						"isn't",
+						"What are you doing?",
+						"usually",
+						"every day",
+						"bench",
+						"duck"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Sara llama a su hermano Dan: él cocina, el perro come pan y ella espera en la calle. Escúchalos una vez enteros y apunta qué hace cada uno."
@@ -12694,7 +12819,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale tus planes para el fin de semana con I’m going to… y qué tienes que hacer con I have to… Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale tus planes para el fin de semana con I’m going to… y qué tienes que hacer con I have to… Cuatro minutos.",
+				"focus": {
+					"topic": "Un viaje por carretera: mis planes con going to y lo que tengo que hacer antes de salir.",
+					"material": "Eres un amigo que viaja conmigo por la Ruta 66. Pregunta por los planes: What are you going to do this weekend? Where are we going to sleep? Are you going to drive? What time are we going to leave? Luego pregunta qué hay que hacer antes (What do you have to do before the trip? Does your brother have to work on Saturday?) y haz dos preguntas con respuesta don't have to (Do we have to get up at five? - No, we don't have to.). Propón un plan malo una vez, para que yo diga I'm not going to …",
+					"points": [
+						"Planes: I'm going to drive. We're going to leave at six. Are you going to come?",
+						"Obligación: I have to work. She has to buy gas.",
+						"don't have to = no hace falta"
+					],
+					"words": [
+						"going to",
+						"have to",
+						"has to",
+						"don't have to",
+						"leave",
+						"drive",
+						"trip",
+						"tire",
+						"gas"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Otra vez la llamada de Sara a su hermano Dan (no es el viaje de Ana, Tom y Ben): él cocina, el perro come pan y ella espera en la calle. Escúchala una vez entera y apunta cómo termina."
@@ -14290,7 +14435,28 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: pregúntale cómo llegar a un lugar y repite las indicaciones con tus palabras. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: pregúntale cómo llegar a un lugar y repite las indicaciones con tus palabras. Cuatro minutos.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Por la ciudad: preguntar cómo llegar a un lugar, entender las indicaciones y darlas yo.",
+					"material": "Escena: una esquina de San Francisco. Primera ronda: yo soy el turista y pregunto Excuse me, how do I get to the bank? Tú das indicaciones de tres pasos (Go straight for two blocks. Turn left at the corner. It's across from the pharmacy.) y yo las repito con mis palabras. Hazlo con dos lugares. Segunda ronda: cambiamos. Tú preguntas por tres lugares (the supermarket, the bookstore, the police station) y yo doy las indicaciones y digo cómo ir (by bus, on foot). Una vez pregunta si puedes hacer algo prohibido (Can I cross here?), para que yo diga Don't …",
+					"points": [
+						"Indicaciones: Turn left. Go straight. Cross the street.",
+						"Dónde está: across from, next to, on your left, on the corner",
+						"Don't + verbo; go to the bank, go home, by bus, on foot"
+					],
+					"words": [
+						"turn left",
+						"turn right",
+						"go straight",
+						"cross the street",
+						"across from",
+						"corner",
+						"block",
+						"pharmacy",
+						"by bus"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Elena, una turista en Nueva York, pregunta cómo llegar a la biblioteca: escúchala una vez entera y después apunta cada indicación."
@@ -15874,7 +16040,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA sobre las reglas de un lugar: pídele que te pregunte por qué y contesta con because y so. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA sobre las reglas de un lugar: pídele que te pregunte por qué y contesta con because y so. Cuatro minutos.",
+				"focus": {
+					"topic": "Las reglas de un lugar y el porqué: unir ideas con and, but, or, so y because.",
+					"material": "Eres un empleado de una estación del metro de Nueva York. Lee cinco letreros, uno por uno (No smoking. Please stand behind the yellow line. Don't lean on the doors. The elevator is out of order. No food or drinks.) y pregunta cada vez What does it mean? y Why?, para que yo conteste con Because … Luego dame pares de frases cortas y pide que las una con and, but, or, so o because (I am late. The train is slow. / The elevator is out of order. I take the stairs.). Al final pregunta por las reglas de mi casa o de mi trabajo y por qué existen.",
+					"points": [
+						"Unir ideas: and, but, or, so, because",
+						"Why? - Because …",
+						"Letreros: No smoking. Don't lean on the doors. Out of order."
+					],
+					"words": [
+						"because",
+						"so",
+						"but",
+						"or",
+						"Why?",
+						"No smoking",
+						"out of order",
+						"behind the line",
+						"stairs"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Una tienda, una estación y un aeropuerto: escucha los tres avisos una vez enteros y apunta cada hora y cada número de andén o de puerta."
@@ -17441,7 +17627,26 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: compara dos ciudades o dos estados con -er than y more … than. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: compara dos ciudades o dos estados con -er than y more … than. Cuatro minutos.",
+				"focus": {
+					"topic": "Comparar dos lugares: mi ciudad y otra, mi país y Alaska, el clima, los precios y el transporte.",
+					"material": "Pregunta por dos ciudades que conozco: Which is bigger? Which is colder? Which is more expensive? Which is more beautiful? Luego compara conmigo: Is a plane faster than a bus? Is your city hotter than Anchorage? Is English easier or more difficult than Spanish? Haz dos preguntas con los irregulares (Which is better, summer or winter? Is the weather worse in January?) y dos sobre personas, para que yo diga than me, than him (Is your brother taller than you?). Di una comparación falsa (Texas is bigger than Alaska.) y espera a que yo la corrija.",
+					"points": [
+						"-er than: bigger than, colder than, cheaper than",
+						"more … than: more expensive than, more beautiful than",
+						"better, worse; than me, than him"
+					],
+					"words": [
+						"bigger than",
+						"colder than",
+						"cheaper than",
+						"more expensive than",
+						"better",
+						"worse",
+						"temperature",
+						"degrees"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Otra vez los avisos y Tim con su prisa: escucha la grabación entera y esta vez apunta lo que pasa en el aeropuerto."
@@ -18990,7 +19195,27 @@
 				}
 			},
 			"speak": {
-				"intro": "Abre el código y habla con una IA: cuéntale tu día y tus planes para mañana, y pide algo en un diner. Cuatro minutos."
+				"intro": "Abre el código y habla con una IA: cuéntale tu día y tus planes para mañana, y pide algo en un diner. Cuatro minutos.",
+				"focus": {
+					"topic": "Mi día de hoy y mis planes de mañana, y quedar con un amigo en un diner.",
+					"material": "Eres un amigo que trabaja en el mismo edificio que yo. Pregunta por lo de siempre y lo de ahora (What do you do every day? What are you doing right now?), por mañana (What are you going to do tomorrow? Do you have to work?) y por lo que puedo hacer (Can you have lunch at noon?). Después propón comer juntos: yo propongo un día y una hora (We can meet at one.), y en el diner tú haces de mesero un momento para que yo pida con I'd like. Termina pidiéndome que te diga el mensaje que te escribiría para quedar.",
+					"points": [
+						"I work (cada día) y I am working (ahora)",
+						"Los planes: going to, can, have to, would like",
+						"Quedar: Do you want to …? We can meet at …"
+					],
+					"words": [
+						"every day",
+						"right now",
+						"going to",
+						"have to",
+						"can",
+						"I'd like",
+						"We can meet at",
+						"meeting",
+						"lunch"
+					]
+				}
 			},
 			"listen": {
 				"intro": "Jack llama a Rosa para preparar tacos: escucha la llamada una vez entera y apunta cada hora, cada número y cada cosa de la lista."

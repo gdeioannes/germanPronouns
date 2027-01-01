@@ -2344,7 +2344,24 @@
 				"intro": "Zwölf Sätze, mit denen man seine Meinung sagt (es geht um Homeoffice). Hör jeden Satz, sprich ihn nach und sag ihn dann noch einmal über Gartenzwerge."
 			},
 			"speak": {
-				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was würdest du mit einem Garten machen? Beschreib deinen Traumgarten und achte auf die Endungen."
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Was würdest du mit einem Garten machen? Beschreib deinen Traumgarten und achte auf die Endungen.",
+				"focus": {
+					"topic": "A garden of my own: what I would do with it, and what my dream garden looks like.",
+					"material": "Three wenn-questions about a garden (Was würdest du machen, wenn du einen Garten hättest? Was würdest du pflanzen? Wen würdest du einladen?). Then three description questions that need an adjective with an article: Beschreib deinen Traumgarten. Was für einen Zaun, was für eine Bank, was für Bäume hat er? Wie sieht der Garten deiner Nachbarn aus? Each description answer should carry at least two adjectives before a noun.",
+					"points": [
+						"Adjective endings after der, die, das: der kleine Garten, die hohe Hecke, in dem alten Baum",
+						"Adjective endings after ein: ein kleiner Garten, eine alte Bank, ein grünes Beet"
+					],
+					"words": [
+						"der Garten",
+						"der Zaun",
+						"die Hecke",
+						"das Blumenbeet",
+						"der Rasen",
+						"die Laube",
+						"mähen"
+					]
+				}
 			},
 			"canDo": [
 				"die richtige Endung nach der, die, das schreiben",
@@ -3914,7 +3931,24 @@
 				"intro": "Der Text über das deutsche Experiment mit der Vier-Tage-Woche, vorgelesen. Hör zu und achte auf die Adjektive vor den Nomen: Welche Endung hörst du, wenn kein Artikel davorsteht?"
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Fang mit deiner Wohnung an: Was möchtest du ändern? Eine größere Wohnung, eine bessere Straße, einen leiseren Nachbarn?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Was möchtest du ändern? Eine größere Wohnung, einen leiseren Nachbarn, das beste Brot der Stadt? Am Ende diktierst du eine kleine Anzeige.",
+				"focus": {
+					"topic": "Better and best: what I would change about my flat, my street and my daily bread.",
+					"material": "Three short topics, two or three questions each: (1) my flat and my street - what I would swap for something better (eine größere Wohnung, einen leiseren Nachbarn, einen kürzeren Weg); (2) food and shopping - where the best bread is, what I buy without looking at the price (frisches Brot, guter Kaffee, kalte Milch); (3) a small ad I would write to sell or find something (Suche helles Zimmer mit großem Balkon). Take a position I can disagree with once (Das billigste Brot ist doch gut genug, oder?).",
+					"points": [
+						"Adjectives before a noun with -er and -st: eine größere Wohnung, das beste Brot",
+						"Endings with no article: frisches Brot, guter Kaffee, mit großem Balkon"
+					],
+					"words": [
+						"die Bäckerei",
+						"das Brot",
+						"das Brötchen",
+						"frisch",
+						"größer",
+						"das beste",
+						"die Anzeige"
+					]
+				}
 			},
 			"canDo": [
 				"ohne Artikel die richtige Endung schreiben",
@@ -5436,7 +5470,24 @@
 				"intro": "Der Text über die duale Ausbildung, vorgelesen: ein paar Tage im Betrieb, ein paar in der Berufsschule. Hör zu und achte auf die Auszubildenden: ein Nomen mit Adjektiv-Endung, wie die Deutschen."
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch von deinen Vorsätzen fürs neue Jahr: Was würdest du ändern, und was lohnt sich?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Wie feierst du Silvester, was nimmst du dir vor, und was lohnt sich? Sag etwas Neues, etwas Schönes und nichts Besonderes.",
+				"focus": {
+					"topic": "The turn of the year: how I celebrate, my resolutions, and what is worth it.",
+					"material": "Three short topics, two or three questions each: (1) New Year's Eve - how I celebrate, what there is to eat and drink (Was gibt es bei euch an Silvester?); (2) resolutions - what I would change next year and whether it is worth it (Lohnt es sich, Vorsätze zu machen?); (3) the past year - something new, something beautiful, nothing special (Was war das Schönste? Hast du etwas Neues gelernt?). Ask once Worum geht es in deinem Lieblingsfilm an Silvester? Take a position I can disagree with once.",
+					"points": [
+						"Adjectives as nouns: etwas Neues, nichts Besonderes, das Schönste, der Deutsche / die Deutschen",
+						"Sentences with es: es gibt, es geht um, es lohnt sich"
+					],
+					"words": [
+						"das Feuerwerk",
+						"die Mitternacht",
+						"der Sekt",
+						"der Vorsatz",
+						"etwas Neues",
+						"es lohnt sich",
+						"es gibt"
+					]
+				}
 			},
 			"canDo": [
 				"der Deutsche, die Deutschen richtig benutzen",
@@ -6799,7 +6850,26 @@
 				"intro": "Zwölf höfliche Bitten, Satz für Satz, aus einem neuen Büro: Könnten Sie …? Würden Sie …? Ich hätte gern … Hör jede Bitte, sprich sie nach und probier sie an einem Hotel aus, das du kennst."
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch von deinem Traumurlaub: Was möchtest du, was würdest du ändern? Sag es mit würde."
+				"intro": "Ein Rollenspiel mit deiner eigenen KI, mit Stimme: Du bist Gast in einem Hotel auf Sylt. Sag deine Wünsche mit würde, beschwer dich höflich und gib dann selbst einen Rat: An Ihrer Stelle würde ich …",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "At a hotel: wishes, polite requests, a complaint, and advice for a guest.",
+					"material": "Scene: a hotel on Sylt. First round: you are the receptionist, I am the guest. I check in, say three wishes with würde gern or hätte gern (a quiet room, a late breakfast, a view of the sea) and then come back with a problem (the room is loud, the shower is cold) and complain politely: Könnten Sie bitte …? Würden Sie …? Second round: you are a new guest and ask me for tips; I give three pieces of advice with An Ihrer Stelle würde ich …",
+					"points": [
+						"Wishes with würde: Ich würde gern später frühstücken. Ich hätte gern ein ruhiges Zimmer.",
+						"Polite requests: Könnten Sie …? Würden Sie bitte …?",
+						"Advice: An Ihrer Stelle würde ich …"
+					],
+					"words": [
+						"die Rezeption",
+						"der Gast",
+						"reserviert",
+						"das Frühstück",
+						"Ich hätte da ein Problem.",
+						"an Ihrer Stelle",
+						"könnten Sie"
+					]
+				}
 			},
 			"canDo": [
 				"mit würde sagen, was ich gern möchte",
@@ -8081,7 +8151,24 @@
 				"intro": "Ein Diktat mit fünfzehn Sätzen: Wünsche und höfliche Bitten mit hätte, wäre, könnte, würde. Hör Satz für Satz und schreib jeden Satz auf. Achte auf den Umlaut: hätte, nicht hatte."
 			},
 			"speak": {
-				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was würdest du machen mit einem Schloss, einer Million, einem freien Jahr?"
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Was würdest du machen mit einem Schloss, einer Million, einem freien Jahr? Zum Schluss seufzt du zweimal: Wenn ich nur …!",
+				"focus": {
+					"topic": "What if: a castle, a million, a free year, and what I wish were different.",
+					"material": "Five wenn-questions, each with a different verb: Was würdest du machen, wenn du König oder Königin wärst? Wenn du ein Schloss hättest? Wenn du ein Jahr frei hättest? Wo würdest du wohnen, wenn du überall wohnen könntest? Was wäre, wenn es keine Handys gäbe? Then ask me for two sighs about my own life that begin Wenn ich nur …! If you are not sure whether I said hatte or hätte, war or wäre, ask me to repeat that phrase once.",
+					"points": [
+						"hätte, wäre, könnte: Wenn ich König wäre, hätte ich ein Schloss.",
+						"A wish as a sigh: Wenn ich nur mehr Zeit hätte!"
+					],
+					"words": [
+						"das Schloss",
+						"der König",
+						"die Krone",
+						"wäre",
+						"hätte",
+						"könnte",
+						"wenn ich nur"
+					]
+				}
 			},
 			"canDo": [
 				"hätte, wäre, könnte aus dem Präteritum bilden",
@@ -9358,7 +9445,25 @@
 				"intro": "Ein Text über Homeoffice (= Arbeit von zu Hause), laut gelesen, mit Fragen. Achte auf werden: Was sagen die Experten, was wird in Zukunft passieren?"
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch, was du dieses Jahr vorhast: Pläne, Versprechen, Vermutungen."
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Was hast du dieses Jahr vor? Pläne, Versprechen und Vermutungen, und dreimal werden mit drei verschiedenen Aufgaben.",
+				"focus": {
+					"topic": "This year and the future: my plans, my promises, my guesses, and how things are changing.",
+					"material": "Three short topics, two or three questions each: (1) plans for this year, said in the present with a time (Was machst du im Sommer?) and then as a prediction with werden (Wie wird dein Leben in zehn Jahren aussehen?); (2) promises - what I will do for a friend, my family, myself (Was versprichst du? Ich werde …); (3) guesses about other people with wohl (Wo wird dein bester Freund jetzt wohl sein?). Ask once what I want to become or what is becoming more expensive (werden without a second verb), and once how something is done at a fair (Wie werden gebrannte Mandeln gemacht?).",
+					"points": [
+						"werden + infinitive for the future and for promises: Ich werde dich anrufen.",
+						"A guess with wohl: Er wird wohl noch arbeiten.",
+						"The three jobs of werden: Ich werde Lehrerin. Es wird gebaut. Ich werde kommen."
+					],
+					"words": [
+						"das Volksfest",
+						"das Riesenrad",
+						"die Achterbahn",
+						"vorhaben",
+						"versprechen",
+						"wohl",
+						"ich werde"
+					]
+				}
 			},
 			"canDo": [
 				"die drei Jobs von werden unterscheiden",
@@ -12232,7 +12337,24 @@
 				"intro": "Ein Radiofeature über die Elternzeit: Mütter und Väter dürfen nach der Geburt zu Hause bleiben. Hör zu und achte auf den Genitiv, zum Beispiel während der Elternzeit."
 			},
 			"speak": {
-				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Dein Tutor fragt, was du machen würdest, wenn …, und du beschreibst deine Wohnung oder Straße. Hier: Was wird in deiner Straße gebaut, und was würdest du ändern?"
+				"intro": "Ein Test von drei Minuten mit deiner eigenen KI, mit Stimme: Wem gehört was in deiner Straße, und was passiert wegen, trotz, während und statt? Am Ende: Was würdest du in deiner Stadt ändern?",
+				"focus": {
+					"topic": "My street and my town: what is being built, whose things these are, and what happens because of it.",
+					"material": "Six questions. Two need the genitive for whose: Wessen Auto steht vor deinem Haus? Wie heißt die Straße deiner Eltern / der Chef deiner Firma? Four need wegen, trotz, während or statt: Warum kommst du manchmal zu spät? (wegen …) Was machst du trotz des Wetters? Was machst du während der Arbeit nie? Was würdest du statt einer Baustelle in deiner Straße bauen? Add one wenn-question: Was würdest du in deiner Stadt ändern, wenn du Bürgermeister wärst?",
+					"points": [
+						"The genitive: das Auto meines Nachbarn, die Farbe der Tür, am Ende der Straße",
+						"wegen, trotz, während, statt + genitive: wegen des Wetters, trotz der Baustelle"
+					],
+					"words": [
+						"die Baustelle",
+						"die Umleitung",
+						"gesperrt",
+						"wegen",
+						"trotz",
+						"während",
+						"statt"
+					]
+				}
 			},
 			"canDo": [
 				"mit dem Genitiv sagen, wem etwas gehört",
@@ -13666,7 +13788,25 @@
 				"intro": "Ein Radiointerview mit Rafael, einem Elektriker aus Spanien. Er erzählt, wie er nach Deutschland kam und wie es ihm geht. Hör zu und achte auf als und obwohl."
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Erzähl auch aus deiner Kindheit: Was ist einmal passiert, und was jedes Mal?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Erzähl von früher und heute. Was ist einmal passiert (als), was jedes Mal (wenn), und was hast du gemacht, obwohl es schwer war?",
+				"focus": {
+					"topic": "Then and now: something that happened once, things that happened every time, and how life has changed.",
+					"material": "Three short topics, two or three questions each: (1) my childhood - one event that happened once (Was ist passiert, als du zum ersten Mal …?) and a habit (Was hast du immer gemacht, wenn du Ferien hattest?); (2) a border, a move or a big change in my life or my family's - how it was damals and how it is now; (3) contrasts - something I did obwohl it was hard, and a plan with falls (Was machst du, falls du nächstes Jahr umziehst?). Once ask \"Obwohl …?\" so that I have to contrast, and once let me answer with trotzdem.",
+					"points": [
+						"als for once in the past, wenn for every time: Als ich klein war, … / Immer wenn ich Ferien hatte, …",
+						"obwohl (verb last) and trotzdem (verb second)",
+						"falls for a possibility"
+					],
+					"words": [
+						"die Grenze",
+						"damals",
+						"als",
+						"immer wenn",
+						"obwohl",
+						"trotzdem",
+						"falls"
+					]
+				}
 			},
 			"canDo": [
 				"als und wenn unterscheiden",
@@ -14968,7 +15108,25 @@
 				"intro": "Ein Text über ein Semester im Ausland (Vorteile und Schwierigkeiten), mit Fragen. Die Universität hilft den Studenten: Das passt zum International Office in diesem Kapitel. Achte am Ende auf Lenas Meinung."
 			},
 			"speak": {
-				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Dein Tutor (die KI) fragt nach deinen Meinungen und Wünschen zu Arbeit, Studium und Wohnen. Sag auch deine Pläne: Ich habe vor, … Was hast du schon angefangen, was hast du vergessen?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, mit Stimme: Sag deine Pläne: Ich habe vor, … Was versuchst du jeden Tag, was vergisst du immer, und wozu machst du das alles (um … zu)?",
+				"focus": {
+					"topic": "Plans and attempts: what I intend to do, what I have started, what I keep forgetting, and what for.",
+					"material": "Three short topics, two or three questions each: (1) studies or training - what I plan (Was hast du vor? Ich habe vor, … zu …), what I have begun and what I have stopped doing; (2) everyday attempts - what I try to do every day and what I always forget to do (with a separable verb once: anzufangen, aufzuhören, einzukaufen); (3) goals - why I learn German, why I save money, why I get up early, answered with um … zu. Once ask a question with a modal verb so that I must leave zu out (Was musst du diese Woche machen?).",
+					"points": [
+						"zu + infinitive after plans and attempts: Ich habe vor, im Ausland zu studieren.",
+						"zu inside a separable verb: anzufangen, aufzuhören",
+						"A goal with um … zu: Ich lerne Deutsch, um in Deutschland zu arbeiten."
+					],
+					"words": [
+						"die Universität",
+						"die Prüfung",
+						"das Semester",
+						"vorhaben",
+						"versuchen",
+						"vergessen",
+						"um … zu"
+					]
+				}
 			},
 			"canDo": [
 				"zu nach Plänen und Versuchen benutzen",
