@@ -94,8 +94,7 @@ export const changelog: ChangelogEntry[] = [
       "The A1 and A2 books come in six languages as before: English, Turkish, Arabic, Ukrainian, French and Spanish. From B1 on the books explain in German. All of them are still free PDFs with no sign-up.",
       "The codes on the pages open the same audio and exercises as before. “Read online” on the site still shows the previous layout for now: the PDF is the new book.",
       "In the middle of a printed older book? Keep going: the edition before this one stays free to download, on each book's page under “Previous edition”. To know which one you have, look at the bottom of any page: the edition is printed there (“Ed. 7”, for example). The new books carry it on the cover and on every page too.",
-      "The chapter pages in the app now show each exercise with the number printed in the new book. Where the edition before had another number, it stands small under it (“Ed. 7: 2”), so you find your exercise with either printout. Before release, a program followed every code in the new books to its target: 6,139 codes in 32 books.",
-      "How it was made: written and laid out with AI (Claude Fable 5.2). Every book was then read twice by a second AI reviewer (Claude Sonnet) and every page was checked for layout, in every language. No human proofreader has read these editions: if you find a mistake, please tell us.",
+      "The chapter pages in the app now follow the new books page by page: every printed exercise stands there under its printed number, and the new exercises can be checked there too. Where the edition before had another number, it stands small under it (“Ed. 7: 2”), so you find your exercise with either printout. Before release, a program followed every code in the new books to its target: 6,139 codes in 32 books.",
     ],
     link: { href: "/books", label: "All twelve books" },
     banner: { title: "New year, new books", text: "All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper." },
@@ -109,8 +108,7 @@ export const changelog: ChangelogEntry[] = [
       "Now each of these chapters has a conversation of its own, about the chapter's place and its grammar: 117 conversations in the twelve German books, A1.1 to C2.2.",
       "On the speaking exercise you see a new row, “Book chapter”. Tap your chapter and the prompt changes to that chapter's conversation.",
       "The codes printed in your book still work. They open the exercise as before, and you pick your chapter there.",
-      "Thank you to the learner who asked about this on Instagram.",
-      "How it was done: by AI (Claude Fable 5.2).",
+      "Thank you to @rammoushah, who asked about this on Instagram.",
     ],
     es: {
       title: "Cada capítulo del libro tiene su propia conversación",
@@ -120,7 +118,6 @@ export const changelog: ChangelogEntry[] = [
         "En el ejercicio de hablar ves una fila nueva, «Capítulo del libro». Toca tu capítulo y la petición cambia a la conversación de ese capítulo.",
         "Los códigos impresos en tu libro siguen funcionando. Abren el ejercicio como antes, y allí eliges tu capítulo.",
         "Además se revisó cada enlace de una página del libro a su ejercicio, y se corrigieron los títulos y las notas que nombraban otra tarea. Los libros de A1.1 a B2.1 están reimpresos como edición nueva, en español, portugués y árabe.",
-        "Cómo se hizo: con IA (Claude Fable 5.2).",
       ],
     },
     pt: {
@@ -131,7 +128,6 @@ export const changelog: ChangelogEntry[] = [
         "No exercício de fala você vê uma linha nova, “Capítulo do livro”. Toque no seu capítulo e o pedido muda para a conversa daquele capítulo.",
         "Os códigos impressos no seu livro continuam funcionando. Eles abrem o exercício como antes, e ali você escolhe o seu capítulo.",
         "Além disso, cada link de uma página do livro para o seu exercício foi conferido, e os títulos e as notas que indicavam outra tarefa foram corrigidos. Os livros do A1.1 ao B2.1 foram reimpressos como nova edição, em espanhol, português e árabe.",
-        "Como foi feito: com IA (Claude Fable 5.2).",
       ],
     },
     ar: {
@@ -155,7 +151,6 @@ export const changelog: ChangelogEntry[] = [
       "The score now comes in three parts: Task (40 points), Accuracy (40 points) and Variety (20 points). You see where the points went, and the app adds them up itself instead of trusting the assistant's sum.",
       "A longer text gets more corrections: 4 at A1, rising to 8 at C1 and C2. Before, it was 4 at every level.",
       "The app now checks each fix against your text. A correction that quotes words you never wrote is left out, and it is not saved to your list of things to work on.",
-      "How it was done: by AI (Claude Fable 5.2).",
     ],
     es: {
       title: "Correcciones de escritura que dicen por qué",
@@ -164,7 +159,6 @@ export const changelog: ChangelogEntry[] = [
         "La puntuación viene ahora en tres partes: Tarea (40 puntos), Precisión (40 puntos) y Variedad (20 puntos). Ves adónde se fueron los puntos, y la aplicación los suma ella misma en lugar de fiarse de la suma del asistente.",
         "Un texto más largo recibe más correcciones: 4 en A1, y hasta 8 en C1 y C2. Antes eran 4 en todos los niveles.",
         "La aplicación comprueba ahora cada corrección con tu texto. Una corrección que cita palabras que nunca escribiste se deja fuera y no se guarda en tu lista de cosas por trabajar.",
-        "Cómo se hizo: con IA (Claude Fable 5.2).",
       ],
     },
     pt: {
@@ -174,7 +168,6 @@ export const changelog: ChangelogEntry[] = [
         "A nota agora vem em três partes: Tarefa (40 pontos), Precisão (40 pontos) e Variedade (20 pontos). Você vê para onde foram os pontos, e o aplicativo soma tudo sozinho em vez de confiar na soma do assistente.",
         "Um texto mais longo recebe mais correções: 4 no A1, chegando a 8 no C1 e no C2. Antes eram 4 em todos os níveis.",
         "O aplicativo agora confere cada correção com o seu texto. Uma correção que cita palavras que você nunca escreveu fica de fora e não é salva na sua lista de pontos para trabalhar.",
-        "Como foi feito: com IA (Claude Fable 5.2).",
       ],
     },
     ar: {
@@ -228,7 +221,6 @@ export const changelog: ChangelogEntry[] = [
       "En los libros B1.1 y B1.2, todas las palabras de la página de palabras de cada capítulo tienen ahora una tarjeta con dibujo. Antes, 254 palabras salían solo en una lista de texto debajo de las tarjetas: casi una de cada tres.",
       "Hay 228 dibujos nuevos. Muchas son ideas y no cosas, así que cada una tiene una escena pequeña: un pescador que abre mucho los brazos con un pez diminuto para «exaggeration», un eslabón roto en una cadena para «weakness», una persona que mira el tren que se va para «regret».",
       "Los dos libros se imprimieron otra vez: es la 2.ª edición, en español, portugués y árabe. Si descargaste el PDF antes, vuelve a descargarlo.",
-      "Cómo se hizo: con IA. Las descripciones las escribió Claude Fable 5.2 y los dibujos los hizo un modelo de imágenes (Gemini). Se miró cada dibujo y se repitieron los que salieron mal.",
     ],
     pt: {
       title: "Livros B1: cada palavra tem o seu desenho",
@@ -236,7 +228,6 @@ export const changelog: ChangelogEntry[] = [
         "Nos livros B1.1 e B1.2, todas as palavras da página de palavras de cada capítulo agora têm um cartão com desenho. Antes, 254 palavras apareciam só em uma lista de texto embaixo dos cartões: quase uma em cada três.",
         "São 228 desenhos novos. Muitas são ideias e não coisas, então cada uma tem uma cena pequena: um pescador que abre bem os braços com um peixe minúsculo para “exaggeration”, um elo quebrado em uma corrente para “weakness”, uma pessoa que olha o trem indo embora para “regret”.",
         "Os dois livros foram impressos de novo: é a 2.ª edição, em espanhol, português e árabe. Se você baixou o PDF antes, baixe de novo.",
-        "Como foi feito: com IA. As descrições foram escritas pelo Claude Fable 5.2 e os desenhos foram feitos por um modelo de imagens (Gemini). Cada desenho foi conferido e os que saíram ruins foram refeitos.",
       ],
     },
     ar: {
@@ -258,7 +249,6 @@ export const changelog: ChangelogEntry[] = [
       "The pages come out exactly as they are in the book, with the same page numbers and the same page codes, so the answers at the back and the app still match. Tick “Add the answers” and the right answers page prints with the chapter.",
       "Printing on both sides of the paper? One tick puts a blank page first, so the big photo and its words still face each other when you staple the sheets.",
       "On a computer, every chapter's page in the app has a new “Print this chapter” button that takes you straight there.",
-      "How it was done: by AI (Claude Fable 5.2).",
     ],
     es: {
       title: "Imprime solo el capítulo que necesitas",
@@ -267,7 +257,6 @@ export const changelog: ChangelogEntry[] = [
         "Las páginas salen exactamente como están en el libro, con los mismos números de página y los mismos códigos de página, así que las soluciones del final y la aplicación siguen coincidiendo. Marca «Añadir las soluciones» y la página de soluciones correcta se imprime con el capítulo.",
         "¿Imprimes por las dos caras del papel? Una casilla pone una página en blanco al principio, para que la foto grande y sus palabras sigan quedando una frente a la otra cuando engrapas las hojas.",
         "En una computadora, la página de cada capítulo en la aplicación tiene un botón nuevo, «Imprimir este capítulo», que te lleva directo allí.",
-        "Cómo se hizo: con IA (Claude Fable 5.2).",
       ],
     },
     pt: {
@@ -277,7 +266,6 @@ export const changelog: ChangelogEntry[] = [
         "As páginas saem exatamente como estão no livro, com os mesmos números de página e os mesmos códigos de página, então as respostas do final e o aplicativo continuam batendo. Marque “Incluir as respostas” e a página de respostas certa é impressa junto com o capítulo.",
         "Vai imprimir nos dois lados do papel? Uma caixinha coloca uma página em branco no começo, para que a foto grande e as palavras dela continuem frente a frente quando você grampear as folhas.",
         "No computador, a página de cada capítulo no aplicativo tem um botão novo, “Imprimir este capítulo”, que leva você direto para lá.",
-        "Como foi feito: com IA (Claude Fable 5.2).",
       ],
     },
     ar: {
@@ -300,7 +288,6 @@ export const changelog: ChangelogEntry[] = [
       "With both sides, the first sheet is a title page instead of a blank one: the chapter’s name and pages, and where to find the same pages in the app. It is mostly white paper with grey type, so it costs very little ink, and it makes a cover when you staple the chapter.",
       "Thanks to it, the big photo that opens each chapter and its words land on facing pages, the way they are in the book.",
       "The panel also says what to set in your printer’s window: two-sided, flipped on the long edge. Flipped on the short edge, every back page comes out upside down.",
-      "How it was done: by AI (Claude Opus 5.5).",
     ],
     es: {
       title: "Imprimir por las dos caras, como en el libro",
@@ -309,7 +296,6 @@ export const changelog: ChangelogEntry[] = [
         "Por las dos caras, la primera hoja es una portada en lugar de una página en blanco: el nombre y las páginas del capítulo, y dónde encontrar las mismas páginas en la aplicación. Es casi todo papel blanco con letra gris, así que gasta muy poca tinta, y sirve de tapa cuando engrapas el capítulo.",
         "Gracias a ella, la foto grande que abre cada capítulo y sus palabras quedan en páginas enfrentadas, como en el libro.",
         "El panel también dice qué elegir en la ventana de tu impresora: doble cara, dando la vuelta por el borde largo. Si le das la vuelta por el borde corto, cada página de atrás sale al revés.",
-        "Cómo se hizo: con IA (Claude Opus 5.5).",
       ],
     },
     pt: {
@@ -319,7 +305,6 @@ export const changelog: ChangelogEntry[] = [
         "Nos dois lados, a primeira folha é uma capa em vez de uma página em branco: o nome e as páginas do capítulo, e onde achar as mesmas páginas no aplicativo. É quase toda papel branco com letra cinza, então gasta pouquíssima tinta, e serve de capa quando você grampeia o capítulo.",
         "Graças a ela, a foto grande que abre cada capítulo e as palavras dela ficam em páginas frente a frente, como no livro.",
         "O painel também diz o que escolher na janela da sua impressora: frente e verso, virando pela borda longa. Virando pela borda curta, cada página de trás sai de cabeça para baixo.",
-        "Como foi feito: com IA (Claude Opus 5.5).",
       ],
     },
     ar: {
@@ -343,7 +328,6 @@ export const changelog: ChangelogEntry[] = [
       "El español es ahora más neutro: «extrañar» en lugar de «echar de menos», «rápido» en lugar de «deprisa», «carro» en lugar de «auto».",
       "Los datos de las historias verdaderas se comprobaron de nuevo. Se corrigieron tres: el año de la carta de Gideon (1962), una frase sobre Seattle después del incendio y otra sobre los primeros carros eléctricos. Se quitaron dos cifras que no pudimos confirmar.",
       "Los libros B2.1 y B2.2 salen en 2.ª edición con estas correcciones, y ahora todas sus palabras y frases tienen audio.",
-      "Cómo se hizo: con IA (Claude Fable 5.2).",
     ],
     pt: {
       title: "B2 revisado linha por linha: exercícios, livros e áudio",
@@ -353,7 +337,6 @@ export const changelog: ChangelogEntry[] = [
         "A versão em português também foi lida inteira, linha por linha: cerca de 400 correções. Tiramos palavras que tinham ficado em espanhol («Hoy», «Escucha»), trocamos formas de Portugal por formas do Brasil («se diz» em vez de «diz-se») e corrigimos traduções de palavras. Os títulos dos exercícios do B2 agora aparecem em português.",
         "Os dados das histórias verdadeiras foram conferidos de novo. Três foram corrigidos: o ano da carta de Gideon (1962), uma frase sobre Seattle depois do incêndio e outra sobre os primeiros carros elétricos. Tiramos dois números que não conseguimos confirmar.",
         "Os livros B2.1 e B2.2 saem em 2.ª edição com essas correções, e agora todas as palavras e frases deles têm áudio.",
-        "Como foi feito: com IA (Claude Fable 5.2).",
       ],
     },
   },
@@ -370,7 +353,6 @@ export const changelog: ChangelogEntry[] = [
       "El árabe se lee de derecha a izquierda y el inglés al revés: en los libros y en la aplicación, las frases en inglés guardan ahora su orden y su puntuación.",
       "El árabe se leyó tres veces. La tercera lectura, nivel por nivel, corrigió unas 900 líneas más: personas cambiadas (she convertido en «tú»), glosas equivocadas y afirmaciones falsas sobre el árabe.",
       "Al leerlo aparecieron errores del curso original, ya corregidos en español, portugués y árabe: en A1.1, dos frases de los posesivos pedían la respuesta equivocada (ahora «Tom has a sister. ____ sister is Eva.»); dos explicaciones nombraban otra palabra; una regla de as if llevaba un ejemplo que no la seguía. Los libros A2.1 y B2.1 salen en nueva edición con dos correcciones pequeñas.",
-      "Cómo se hizo: con IA (Claude Opus 5.5).",
     ],
     pt: {
       title: "O curso de inglês, agora em árabe",
@@ -382,7 +364,6 @@ export const changelog: ChangelogEntry[] = [
         "O árabe se lê da direita para a esquerda e o inglês ao contrário: nos livros e no aplicativo, as frases em inglês agora mantêm a ordem e a pontuação.",
         "O árabe foi lido três vezes. A terceira leitura, nível por nível, corrigiu cerca de 900 linhas a mais: pessoas trocadas (she virando «você»), traduções de palavras erradas e afirmações falsas sobre o árabe.",
         "Nessa leitura apareceram erros do curso original, já corrigidos em espanhol, português e árabe: no A1.1, duas frases dos possessivos pediam a resposta errada (agora «Tom has a sister. ____ sister is Eva.»); duas explicações citavam outra palavra; uma regra de as if trazia um exemplo que não a seguia. Os livros A2.1 e B2.1 saem em nova edição com duas correções pequenas.",
-        "Como foi feito: com IA (Claude Opus 5.5).",
       ],
     },
     ar: {
@@ -412,7 +393,6 @@ export const changelog: ChangelogEntry[] = [
       "Las lecturas y las escuchas cuentan historias verdaderas: el Pony Express, el río que Chicago hizo correr al revés, el año sin verano, el Dust Bowl, el puente de Tacoma que se cayó con el viento, el engaño de la Luna de 1835, el diccionario de Webster y el lago Mono.",
       "Dos libros nuevos, gratis en PDF: B2.1 «Turning Points» y B2.2 «Ideas and Arguments», 198 páginas cada uno, con una tarjeta ilustrada para cada palabra. Ya son ocho libros, de A1.1 a B2.2.",
       "La prueba de nivel llega ahora hasta B2.",
-      "Cómo se hizo: con IA (Claude Opus 5.5).",
     ],
     pt: {
       title: "Nível B2: dois níveis novos e seus livros",
@@ -423,7 +403,6 @@ export const changelog: ChangelogEntry[] = [
         "As leituras e os áudios contam histórias verdadeiras: o Pony Express, o rio que Chicago fez correr ao contrário, o ano sem verão, o Dust Bowl, a ponte de Tacoma que caiu com o vento, a farsa da Lua de 1835, o dicionário de Webster e o lago Mono.",
         "Quatro livros novos em português, grátis em PDF: B1.1, B1.2, B2.1 e B2.2, com 198 páginas cada um. Agora são oito livros, do A1.1 ao B2.2.",
         "O teste de nível agora vai até o B2.",
-        "Como foi feito: com IA (Claude Opus 5.5).",
       ],
     },
   },
@@ -434,14 +413,12 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "The matching game now shows at most 8 pairs at a time, so the whole board fits on the screen and you no longer scroll up and down to find a partner.",
       "An exercise with 9 words still plays all of them: when you clear the board, the next one starts with the word that was left out.",
-      "How it was done: by AI (Claude Opus 5.5).",
     ],
     es: {
       title: "El juego de parejas cabe en una pantalla",
       items: [
         "El juego de parejas muestra ahora como máximo 8 parejas a la vez, así que todo el tablero cabe en la pantalla y ya no tienes que subir y bajar para encontrar una pareja.",
         "Un ejercicio con 9 palabras sigue usándolas todas: cuando completas el tablero, el siguiente empieza con la palabra que había quedado fuera.",
-        "Cómo se hizo: con IA (Claude Opus 5.5).",
       ],
     },
     pt: {
@@ -449,7 +426,6 @@ export const changelog: ChangelogEntry[] = [
       items: [
         "O jogo de pares agora mostra no máximo 8 pares de cada vez, então o tabuleiro inteiro cabe na tela e você não precisa mais subir e descer para achar um par.",
         "Um exercício com 9 palavras continua usando todas: quando você completa o tabuleiro, o próximo começa com a palavra que tinha ficado de fora.",
-        "Como foi feito: com IA (Claude Opus 5.5).",
       ],
     },
   },
@@ -461,7 +437,7 @@ export const changelog: ChangelogEntry[] = [
       "The small “Book · ch. 3” label on an exercise now opens the page of the book that explains what you are practising. Until now it took the first page of the chapter that mentioned the exercise, often the photo page with the words: the modal verbs opened there, not on their grammar page. Some exercises even opened the wrong chapter.",
       "The page opens at a size you can read, on a phone too. When the exercise belongs to one part of the page, that part stays outlined, and “Back to the exercise” stays at the top while you read.",
       "On a phone, all the pages of a chapter on the App side are now on the screen at once. You no longer slide the row sideways to find the next one.",
-      "How it was done: by AI (Claude Opus 5.5). A script followed all 735 links, and every one reaches its page: 276 mark the exact part, the others open the page from the top. It was tried at phone and computer sizes, not yet on a real phone.",
+      "A script followed all 735 links, and every one reaches its page: 276 mark the exact part, the others open the page from the top. It was tried at phone and computer sizes, not yet on a real phone.",
     ],
     es: {
       title: "El libro se abre en la página que necesitas",
@@ -469,7 +445,7 @@ export const changelog: ChangelogEntry[] = [
         "La pequeña etiqueta «Libro · cap. 3» de un ejercicio abre ahora la página del libro que explica lo que estás practicando. Hasta ahora abría la primera página del capítulo que mencionaba el ejercicio, muchas veces la página con la foto y las palabras: «a, an, the» se abría ahí y no en su página de gramática. Algunos ejercicios abrían incluso el capítulo equivocado.",
         "La página se abre en un tamaño que se puede leer, también en el teléfono. Cuando el ejercicio corresponde a una parte de la página, esa parte queda marcada con un borde, y «Volver al ejercicio» sigue arriba mientras lees.",
         "En el teléfono, todas las páginas de un capítulo en el lado de la App caben ahora en la pantalla. Ya no tienes que deslizar la fila hacia un lado para encontrar la siguiente.",
-        "Cómo se hizo: con IA (Claude Opus 5.5). Un programa siguió los 735 enlaces y todos llegan a su página: 276 marcan la parte exacta y los demás abren la página desde arriba. Se probó en tamaños de teléfono y de computadora, todavía no en un teléfono real.",
+        "Un programa siguió los 735 enlaces y todos llegan a su página: 276 marcan la parte exacta y los demás abren la página desde arriba. Se probó en tamaños de teléfono y de computadora, todavía no en un teléfono real.",
       ],
     },
     pt: {
@@ -478,7 +454,7 @@ export const changelog: ChangelogEntry[] = [
         "A pequena etiqueta “Livro · cap. 3” de um exercício agora abre a página do livro que explica o que você está praticando. Até agora ela abria a primeira página do capítulo que citava o exercício, muitas vezes a página com a foto e as palavras: “a, an, the” abria ali, e não na sua página de gramática. Alguns exercícios abriam até o capítulo errado.",
         "A página abre num tamanho que dá para ler, no celular também. Quando o exercício corresponde a uma parte da página, essa parte fica contornada, e “Voltar ao exercício” continua no alto enquanto você lê.",
         "No celular, todas as páginas de um capítulo no lado do App agora cabem na tela. Não é mais preciso deslizar a fileira para o lado para achar a próxima.",
-        "Como foi feito: com IA (Claude Opus 5.5). Um programa seguiu os 735 links e todos chegam à sua página: 276 marcam a parte exata e os outros abrem a página do começo. Foi testado em tamanhos de celular e de computador, ainda não num celular de verdade.",
+        "Um programa seguiu os 735 links e todos chegam à sua página: 276 marcam a parte exata e os outros abrem a página do começo. Foi testado em tamanhos de celular e de computador, ainda não num celular de verdade.",
       ],
     },
   },
@@ -491,7 +467,6 @@ export const changelog: ChangelogEntry[] = [
       "The grammar pages are all there, with their tables and examples. Before, only their exercises were.",
       "On the words page, tap a word on the photo to hear it and to see its plural and its meaning.",
       "The exercises look like the printed ones: you circle a word or write on the line, and the check comes in green and red. A listening exercise has its own button for the recording.",
-      "How it was done: by AI (Claude).",
     ],
     es: {
       title: "Capítulos que se leen como el libro",
@@ -500,7 +475,6 @@ export const changelog: ChangelogEntry[] = [
         "Las páginas de gramática están completas, con sus tablas y ejemplos. Antes solo estaban sus ejercicios.",
         "En la página de las palabras, toca una palabra en la foto para oírla y ver su significado.",
         "Los ejercicios se ven como los impresos: rodeas una palabra o escribes en la línea, y la corrección llega en verde y rojo. Un ejercicio de escucha tiene su propio botón para la grabación.",
-        "Cómo se hizo: con IA (Claude).",
       ],
     },
     pt: {
@@ -510,7 +484,6 @@ export const changelog: ChangelogEntry[] = [
         "As páginas de gramática estão completas, com suas tabelas e exemplos. Antes só havia os exercícios delas.",
         "Na página das palavras, toque numa palavra na foto para ouvi-la e ver o que significa.",
         "Os exercícios se parecem com os impressos: você circula uma palavra ou escreve na linha, e a correção vem em verde e vermelho. Um exercício de escuta tem seu próprio botão para a gravação.",
-        "Como foi feito: com IA (Claude).",
       ],
     },
   },
@@ -524,7 +497,6 @@ export const changelog: ChangelogEntry[] = [
       "The microphone gives you more time. You can pause inside a sentence, and your last words are no longer cut off. On Android it no longer records while it listens, which could keep it from hearing you.",
       "Times, prices and numbers count however your browser writes them. Say “halb zehn” and it is right, even when it comes back as 9:30.",
       "A correction: the help said that nothing leaves your device. Your recording stays on it, but to understand speech your browser may use its own online service. The help now says so.",
-      "How it was done: by AI (Claude).",
     ],
     es: {
       title: "Dilo: más tiempo y un resultado claro",
@@ -534,7 +506,6 @@ export const changelog: ChangelogEntry[] = [
         "El micrófono te da más tiempo. Puedes hacer una pausa dentro de una frase, y tus últimas palabras ya no se cortan. En Android ya no graba mientras escucha, porque eso podía impedir que te oyera.",
         "Las horas, los precios y los números cuentan como sea que los escriba tu navegador. Di «half past nine» y es correcto, aunque vuelva como 9:30.",
         "Una corrección: la ayuda decía que nada sale de tu dispositivo. Tu grabación se queda en él, pero para entender el habla tu navegador puede usar su propio servicio en línea. Ahora la ayuda lo dice.",
-        "Cómo se hizo: con IA (Claude).",
       ],
     },
     pt: {
@@ -545,7 +516,6 @@ export const changelog: ChangelogEntry[] = [
         "O microfone dá mais tempo a você. Dá para fazer uma pausa no meio da frase, e suas últimas palavras não são mais cortadas. No Android ele não grava mais enquanto escuta, o que podia impedir que ouvisse você.",
         "Horas, preços e números contam, seja como for que o navegador os escreva. Diga “half past nine” e está certo, mesmo que volte como 9:30.",
         "Uma correção: a ajuda dizia que nada sai do seu aparelho. Sua gravação fica nele, mas, para entender a fala, o navegador pode usar o próprio serviço on-line. A ajuda agora diz isso.",
-        "Como foi feito: com IA (Claude).",
       ],
     },
   },
@@ -561,7 +531,7 @@ export const changelog: ChangelogEntry[] = [
       "A round counts for the sentence or the word itself, so a mistake you get right at first sight leaves the list. The streaks and medals of the exercises it came from do not move.",
       "Under the rounds, Your words: how many words you have met so far, how many you know, how many to repeat and how many you have not checked yet, with four of them drawn as on their flashcards; tap one to hear it.",
       "Both courses have it, German and English, in every language of the site. Someone new to the site still sees the photos and the Start button: the route appears with the first exercise.",
-      "How it was done: by AI (Claude Opus 5.5 and Claude Fable 5.1). Eight designs were drawn and seven turned down before this one; nothing counts streaks, nothing is locked.",
+      "Eight designs were drawn and seven turned down before this one; nothing counts streaks, nothing is locked.",
     ],
     banner: { title: "Your route", text: "Once you have done an exercise, the home page opens on your route through the level and short practice rounds built from your own answers." },
     es: {
@@ -573,7 +543,7 @@ export const changelog: ChangelogEntry[] = [
         "Una ronda cuenta para la oración o la palabra misma: un error que aciertas a la primera sale de la lista. Las rachas y medallas de los ejercicios de donde vienen no se mueven.",
         "Debajo de las rondas, Tus palabras: cuántas has visto hasta ahora, cuántas sabes, cuántas te quedan por repetir y cuántas no has comprobado aún, con cuatro de ellas dibujadas como en sus tarjetas; toca una para oírla.",
         "Lo tienen los dos cursos, inglés y alemán, en todos los idiomas del sitio. Quien llega nuevo sigue viendo las fotos y el botón de Empezar: la ruta aparece con el primer ejercicio.",
-        "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.1). Se dibujaron ocho diseños y se descartaron siete antes de este; nada cuenta rachas, nada está bloqueado.",
+        "Se dibujaron ocho diseños y se descartaron siete antes de este; nada cuenta rachas, nada está bloqueado.",
       ],
     },
     pt: {
@@ -585,7 +555,7 @@ export const changelog: ChangelogEntry[] = [
         "Uma rodada conta para a própria frase ou palavra: um erro que você acerta de primeira sai da lista. As sequências e medalhas dos exercícios de onde elas vêm não mudam.",
         "Abaixo das rodadas, Suas palavras: quantas você já viu, quantas sabe, quantas faltam repetir e quantas ainda não verificou, com quatro delas desenhadas como nos flashcards; toque numa para ouvir.",
         "Os dois cursos têm isso, inglês e alemão, em todas as línguas do site. Quem chega agora continua vendo as fotos e o botão de Começar: a rota aparece com o primeiro exercício.",
-        "Como foi feito: com IA (Claude Opus 5.5 e Claude Fable 5.1). Oito desenhos foram feitos e sete descartados antes deste; nada conta sequências, nada fica bloqueado.",
+        "Oito desenhos foram feitos e sete descartados antes deste; nada conta sequências, nada fica bloqueado.",
       ],
       banner: { title: "Sua rota", text: "Depois do primeiro exercício, a página inicial abre na sua rota pelo nível e em rodadas curtas de prática feitas com as suas respostas." },
     },
@@ -596,7 +566,7 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "What's new can now be read in Turkish, Arabic, Ukrainian, French and Spanish: everything since November 2026. Older entries stay in English, and a line shows where they begin.",
       "You find it in the menu under About and at the foot of every page. From now on, each new entry comes in all of these languages.",
-      "How it was done: translated by AI (Claude Sonnet agents) and checked by AI (Claude Opus 5.5): every entry by script, and a part of each language by reading. If something sounds off, please tell us.",
+      "If something sounds off, please tell us.",
     ],
   },
   {
@@ -614,14 +584,12 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "Cuando aciertas en un ejercicio del curso de inglés, los ánimos salen ahora en inglés: «Well done!», «Five in a row!». Antes salían en alemán, la lengua del otro curso.",
       "Un ejercicio que dejaste a medias se te vuelve a ofrecer durante dos semanas. Después deja de salir el primero, para que algo que abriste hace un mes no tape lo que sigue.",
-      "Cómo se hizo: con IA (Claude Opus 5.5).",
     ],
     pt: {
       title: "Os elogios, em inglês",
       items: [
         "Quando você acerta em um exercício do curso de inglês, os elogios agora aparecem em inglês: “Well done!”, “Five in a row!”. Antes apareciam em alemão, a língua do outro curso.",
         "Um exercício que você deixou pela metade volta a ser oferecido durante duas semanas. Depois ele deixa de aparecer primeiro, para que algo aberto há um mês não fique na frente do que vem a seguir.",
-        "Como foi feito: com IA (Claude Opus 5.5).",
       ],
     },
   },
@@ -648,7 +616,6 @@ export const changelog: ChangelogEntry[] = [
         "Todo o curso de inglês agora é explicado em português do Brasil: os seis níveis, de A1.1 a B1.2, os 265 exercícios e a prova de nível.",
         "Os livros também: um PDF grátis por nível, com as mesmas páginas da edição em espanhol, as explicações e as instruções em português.",
         "Feito para quem fala português: as comparações com a nossa língua são verdadeiras para o português (o exercício de falsos amigos agora avisa que assistir é to watch e atender é to answer), e a prova de nível mostra as traduções em português.",
-        "Como foi feito: com IA (Claude Opus 5.5). Cada nível foi traduzido por um agente e revisado por outro.",
       ],
       banner: { title: "Novo: o curso em português", text: "Todo o curso de inglês, de A1 a B1, e os livros agora são explicados em português." },
     },
@@ -662,7 +629,6 @@ export const changelog: ChangelogEntry[] = [
       "Cada libro tiene doce capítulos en lugares reales de Estados Unidos: un faro del lago Superior, Whittier en Alaska, las cataratas del Niágara, el North End de Boston, la isla de Roanoke, el lago Tahoe y más.",
       "Cada capítulo tiene catorce páginas, dos más que en los libros A: la historia es más larga y ocupa dos páginas (el texto en inglés en una, la traducción y las preguntas en la otra), y la práctica ocupa tres. Lo demás es igual: palabras sobre una foto, dos páginas de gramática, un documento de la vida real y una página para escribir. Cada página con ejercicios tiene un código que la abre en la app.",
       "En los «Rodea» de los libros B1, la respuesta correcta ya no está siempre en el mismo lugar.",
-      "Cómo se hizo: con IA (Claude Opus 5.5 y Claude Fable 5.2). Cada capítulo lo escribió un agente y lo revisó otro. Si encuentras un error, escríbenos desde el ejercicio.",
     ],
   },
   {
@@ -696,7 +662,6 @@ export const changelog: ChangelogEntry[] = [
       "Nuevo tipo de ejercicio en B1: ordenar palabras. En 63 preguntas tocas las fichas en el orden correcto para armar la frase, en vez de escribirla.",
       "La prueba de nivel llega ahora hasta B1: tiene palabras, gramática, una lectura y una escucha de los dos niveles nuevos.",
       "Los libros de B1 llegaron al día siguiente (ver «Los libros de B1 ya están aquí»).",
-      "Cómo se hizo: con IA (Claude Opus 5.5). Cada mitad de nivel la escribió un agente y la revisaron otros dos, uno después del otro.",
     ],
   },
   {
@@ -708,7 +673,6 @@ export const changelog: ChangelogEntry[] = [
       "Hay 331 dibujos nuevos: los colores, los países y las nacionalidades, las monedas de Estados Unidos, la calle y el metro, el hotel, el correo electrónico y el contrato de alquiler, entre otros.",
       "Las palabras difíciles de dibujar también tienen el suyo. Los adjetivos se ven en una comparación (un elefante y un ratón para «big» y «small»), los números con la cifra escrita, los idiomas con un saludo («Hello!», «Bonjour !») y las ideas con una escena pequeña (un pájaro que sale de la jaula para «freedom»).",
       "Lo ves ya en el libro que se lee en la web. El PDF para descargar sigue siendo la primera edición, con la lista de texto: los dibujos entrarán en la próxima.",
-      "Cómo se hizo: con IA. Las descripciones las escribió Claude y los dibujos los hizo un modelo de imágenes (Gemini); cinco se dibujaron a mano como gráficos. Se revisó cada dibujo, pero no cada página. Dos, «obvious» y «actually», son provisionales y se van a cambiar.",
     ],
   },
   {
@@ -720,7 +684,6 @@ export const changelog: ChangelogEntry[] = [
       "A new button next to the download, “Try chapter 1 in the app”, opens the book’s first chapter in the app.",
       "The section about the app now names speaking: repeat after the voice, then talk about the chapter with your own AI. The flashcards line made way for it; the flashcards themselves are still in the app.",
       "The small tip that appeared after a few wrong answers (“Take your time with mistakes”) is gone: it was closed 40 times out of the 54 it was shown. The exercise still waits after a wrong answer, and the switch is still in Settings.",
-      "How it was done: by AI (Claude).",
     ],
     es: {
       title: "Páginas de los libros: Léelo. Escúchalo. Dilo. Compruébalo.",
@@ -729,7 +692,6 @@ export const changelog: ChangelogEntry[] = [
         "Un botón nuevo junto a la descarga, «Prueba el capítulo 1 en la app», abre el primer capítulo del libro en la app.",
         "La sección sobre la app ahora nombra el hablar: repite después de la voz y luego habla del capítulo con tu propia IA.",
         "El aviso pequeño que salía después de varios errores ya no aparece. El ejercicio sigue esperando después de una respuesta incorrecta, y puedes cambiarlo en Ajustes.",
-        "Cómo se hizo: con IA (Claude).",
       ],
     },
   },
@@ -740,14 +702,12 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "The first photo on the home page now has two buttons: one opens the course app, the other the books. On a phone they sit on the photo itself.",
       "The English course's home page has the same header as the German one: six photos to swipe through, from Monument Valley to a lake in Minnesota, each showing one thing the course gives you.",
-      "How it was done: by AI (Claude Fable 5.2).",
     ],
     es: {
       title: "La página de inicio: la app y los libros, uno junto al otro",
       items: [
         "La primera foto de la página de inicio tiene ahora dos botones: uno abre la app del curso y el otro los libros. En el teléfono están sobre la foto.",
         "La página de inicio del curso de inglés tiene la misma cabecera que la del curso de alemán: seis fotos para deslizar, de Monument Valley a un lago de Minnesota, y cada una muestra algo que el curso te da.",
-        "Cómo se hizo: con IA (Claude Fable 5.2).",
       ],
     },
   },
@@ -762,7 +722,7 @@ export const changelog: ChangelogEntry[] = [
       "More variety: two cards of the same kind no longer follow each other when there is another kind to show, and a card you saw and did not play waits a few hands before it returns.",
       "Nothing is locked. Every exercise is still open in the list of all exercises, and an exercise you have started is never held back.",
       "How it was checked: by simulation, not with learners yet. 200 simulated beginners per course played 30 exercises each. Before, about 14 of the 30 were exercises with less than half of their drills done; now it is between one and two.",
-      "How it was done: by AI (Claude Fable 5.2 and Claude Opus 5.5). The list of which exercise builds on which was made from each exercise's topics.",
+      "The list of which exercise builds on which was made from each exercise's topics.",
     ],
     es: {
       title: "El mazo reparte lo que ya puedes hacer",
@@ -773,7 +733,7 @@ export const changelog: ChangelogEntry[] = [
         "Más variedad: ya no salen dos tarjetas del mismo tipo seguidas cuando hay otro tipo para mostrar, y una tarjeta que viste y no jugaste espera unas manos antes de volver.",
         "Nada está bloqueado. Todos los ejercicios siguen abiertos en la lista de todos los ejercicios, y un ejercicio que ya empezaste nunca se retiene.",
         "Cómo se comprobó: con una simulación, todavía no con estudiantes. 200 principiantes simulados por curso jugaron 30 ejercicios cada uno. Antes, unos 15 de los 30 eran ejercicios con menos de la mitad de su práctica hecha; ahora son entre uno y dos.",
-        "Cómo se hizo: con IA (Claude Fable 5.2 y Claude Opus 5.5). La lista de qué ejercicio se apoya en cuál se hizo a partir de los temas de cada ejercicio.",
+        "La lista de qué ejercicio se apoya en cuál se hizo a partir de los temas de cada ejercicio.",
       ],
     },
   },
@@ -788,7 +748,6 @@ export const changelog: ChangelogEntry[] = [
       "Revisamos una por una las 169 fotos del curso y de los libros. Cambiamos doce y retocamos siete, para que no se reconozca a ninguna persona y no aparezca ninguna marca. En los textos ya no hay nombres de marcas, y los correos de ejemplo terminan en example.com.",
       "El libro A2.2 tiene doce dibujos nuevos junto a sus palabras, en los capítulos 9 a 12.",
       "Los cuatro libros están reimpresos con estos cambios. Si ya descargaste uno, descárgalo otra vez antes de imprimirlo.",
-      "Cómo se hizo: con IA (Claude Fable 5.2).",
     ],
     link: { href: "/es/ingles/libros", label: "Los libros" },
   },
@@ -838,7 +797,6 @@ export const changelog: ChangelogEntry[] = [
     items: [
       "From B1.1 to C2.2, 23 real old documents in the books (a lease from 1932, a wanted notice from 1818, a newspaper from 1914, a handwritten poem and more) now have their text typed out in today's letters under the photo, so you can read them even if Fraktur or old handwriting is new to you. The eight books are reprinted.",
       "The quick checks after each rule, from B1 to C2, are now all in German. 286 of them were still in English; the English (or your language) is behind the English button, like the rest of the explanation.",
-      "How it was done: by AI (Claude Fable 5.2; the five translations by Claude Sonnet agents).",
     ],
   },
   {
@@ -853,7 +811,6 @@ export const changelog: ChangelogEntry[] = [
       "In the B2.1 home-office comic, Max works from Portugal for three weeks instead of living there; he lives in Hamburg in every book. B2.1 is reprinted as the 7th edition, and the line is recorded again.",
       "The book's \"In the app\" notes now give the real number of questions: every reading and listening text asks 8 per attempt, and the next attempt asks others. The size shown on the app page says 8 too.",
       "Three dictation intros (A2.1, A2.2, B1.1) said fifteen sentences; a run is ten, from a pool of thirty, and they now say so.",
-      "How it was done: by AI (Claude Fable 5.2).",
     ],
   },
   {
@@ -879,7 +836,6 @@ export const changelog: ChangelogEntry[] = [
       "The whole course was read again, line by line: all 501 exercises, the word decks and the twelve books from A1.1 to C2.2, then the chats, Ja oder Nein, the stories and the word lists. About 330 lines changed: German wording, facts and dates in the reading texts, explanations that did not match their example, and answer keys.",
       "The five translations (Turkish, Arabic, Ukrainian, French, Spanish) were compared with the English line by line by script. About 220 lines were brought up to date, among them book tables in Spanish and reading texts whose paragraphs had run together.",
       "The books are reprinted: A1.1 and A1.2 are the 7th edition, A2.1, A2.2, B2.1, B2.2, C1.1 and C1.2 the 6th, B1.1 and B1.2 the 5th. C2.1 and C2.2 carry the changes in their 5th edition. Your edition is in the footer of every page.",
-      "How it was done: by AI. Claude Fable 5.2 read the German and English text and made the changes; the translations were checked by script, not read in full.",
     ],
   },
   {

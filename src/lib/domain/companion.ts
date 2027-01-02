@@ -192,6 +192,8 @@ export type Exercise = {
 	listenQuiz?: string;
 	/** A picture beside the exercise (the room for Wo?), or above it for a colouring page. */
 	image?: string;
+	/** Lines to read before the items (a chat, a word box): the new printed exercises in the app (tool/book3/app.mjs). */
+	intro?: string[];
 } & (
 	| {
 			/** Prompt → a line to write on. */
@@ -199,7 +201,8 @@ export type Exercise = {
 			cols?: number;
 			/** The prompts aren't German to read: English cues ("a child"), letters, word fragments ("Tsch _ ss"). */
 			notGerman?: boolean;
-			items: { prompt: string; answer: string }[];
+			/** `eg`: one good answer to a prompt with no fixed one (a sentence to say aloud). */
+			items: { prompt: string; answer: string; eg?: string }[];
 	  }
 	| {
 			/** Draw a line from each left item to its partner. answers[i] = index on the right. */

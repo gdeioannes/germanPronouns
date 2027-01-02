@@ -3874,4 +3874,7 @@ export const AR: Record<string, string> = {
 	"New year, new books": "عام جديد، كتب جديدة",
 	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "لكتب الألمانية الاثني عشر كلها طبعة جديدة: تصميم جديد و1870 تمرينًا جديدًا للقلم والورق.",
 	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "تصميم جديد وتمارين جديدة: كل فصل أُعيد بناؤه في اثنتي عشرة صفحة، مع نحو ثلاثة عشر تمرينًا جديدًا للقلم والورق.",
+	"Page {n}": "الصفحة {n}",
+	"Only paper can mark this one: check it with the answers at the back of your book.": "هذا التمرين لا يُصحَّح إلا على الورق: قارنه بالإجابات في آخر كتابك.",
+	"These online pages still show the edition before. The PDF is the new one: new design, new exercises.": "هذه الصفحات على الإنترنت ما زالت تعرض الطبعة السابقة. ملف PDF هو الطبعة الجديدة: تصميم جديد وتمارين جديدة.",
 };

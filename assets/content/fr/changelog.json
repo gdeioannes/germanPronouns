@@ -1,6 +1,6 @@
 {
 	"2027-01-01|New year, new books: all twelve redesigned and rewritten": {
-		"of": "3is4y7",
+		"of": "10lszwp",
 		"title": "Nouvelle année, nouveaux livres : les douze entièrement refaits",
 		"items": [
 			"Les douze livres d'allemand, de A1.1 à C2.2, commencent l'année dans une nouvelle édition. Chaque chapitre compte désormais douze pages, toujours dans le même ordre : une photo du lieu, la même photo avec ses mots épinglés, une histoire, deux pages de grammaire, un vrai document, trois pages d'exercices, une page de mots, une page d'écriture et une page pour clore le chapitre.",
@@ -11,8 +11,7 @@
 			"Les livres A1 et A2 existent comme avant en six langues : anglais, turc, arabe, ukrainien, français et espagnol. À partir de B1, les livres expliquent en allemand. Tous restent des PDF gratuits, sans inscription.",
 			"Les codes sur les pages ouvrent les mêmes audios et les mêmes exercices qu'avant. « Lire en ligne » sur le site montre encore l'ancienne mise en page pour le moment : le nouveau livre, c'est le PDF.",
 			"Vous êtes au milieu d’un ancien livre imprimé ? Continuez : l’édition précédente de chaque livre reste gratuite à télécharger, sur la page de chaque livre, sous « Édition précédente ». Pour savoir laquelle vous avez, regardez en bas de n’importe quelle page : l’édition y est imprimée (« Ed. 7 », par exemple). Les nouveaux livres la portent aussi, sur la couverture et sur chaque page.",
-			"Dans l'application, les pages des chapitres affichent désormais chaque exercice avec le numéro imprimé dans le nouveau livre. Là où l'édition précédente avait un autre numéro, il figure en petit en dessous (« Ed. 7: 2 ») : vous retrouvez votre exercice avec l'une ou l'autre impression. Avant la sortie, un programme a suivi chaque code des nouveaux livres jusqu'à sa cible : 6 139 codes dans 32 livres.",
-			"Comment cela a été fait : écrit et mis en page avec l'IA (Claude Fable 5.2). Chaque livre a ensuite été lu deux fois par un second relecteur IA (Claude Sonnet) et chaque page a été vérifiée pour la mise en page, dans chaque langue. Aucun relecteur humain n'a lu ces éditions : si vous trouvez une erreur, dites-le-nous."
+			"Dans l'application, les pages des chapitres suivent désormais les nouveaux livres page par page : chaque exercice imprimé y figure sous son numéro imprimé, et les nouveaux exercices peuvent y être corrigés aussi. Là où l'édition précédente avait un autre numéro, il figure en petit en dessous (« Ed. 7: 2 ») : vous retrouvez votre exercice avec l'une ou l'autre impression. Avant la sortie, un programme a suivi chaque code des nouveaux livres jusqu'à sa cible : 6 139 codes dans 32 livres."
 		],
 		"link": {
 			"href": "/books",
@@ -20,26 +19,24 @@
 		}
 	},
 	"2027-01-01|Every book chapter has its own conversation": {
-		"of": "a44kt9",
+		"of": "1geigoj",
 		"title": "Chaque chapitre du livre a sa propre conversation",
 		"items": [
 			"L'encadré « parler » d'un chapitre du livre vous envoie vers un exercice où vous copiez une consigne dans votre propre assistant IA, puis vous parlez. Jusqu'ici, plusieurs chapitres d'un même livre partageaient un seul exercice, et la consigne était donc la même, mot pour mot : dans le livre A2.1, les chapitres 3, 5, 6, 7 et 11 commençaient tous par votre week-end.",
 			"Désormais, chacun de ces chapitres a sa propre conversation, sur le lieu du chapitre et sa grammaire : 117 conversations dans les douze livres d'allemand, de A1.1 à C2.2.",
 			"Dans l'exercice d'expression orale, vous voyez une nouvelle ligne, « Chapitre du livre ». Touchez votre chapitre et la consigne devient la conversation de ce chapitre.",
 			"Les codes imprimés dans votre livre fonctionnent toujours. Ils ouvrent l'exercice comme avant, et vous y choisissez votre chapitre.",
-			"Merci à la personne qui a posé la question sur Instagram.",
-			"Comment cela a été fait : par IA (Claude Fable 5.2)."
+			"Merci à @rammoushah, qui a posé la question sur Instagram."
 		]
 	},
 	"2026-12-29|Writing corrections that say why": {
-		"of": "z2u341",
+		"of": "bgms54",
 		"title": "Des corrections d’écriture qui disent pourquoi",
 		"items": [
 			"Dans un exercice d’écriture, vous copiez une demande de correction dans votre propre assistant IA. Cette demande est nouvelle. Chaque correction arrive maintenant avec sa raison en quelques mots : vous voyez pourquoi « mit den Freund » doit devenir « mit dem Freund », et pas seulement que c’est faux.",
 			"Le score arrive maintenant en trois parties : Tâche (40 points), Exactitude (40 points) et Variété (20 points). Vous voyez où les points sont partis, et l’application les additionne elle-même au lieu de se fier au total de l’assistant.",
 			"Un texte plus long reçoit plus de corrections : 4 en A1, jusqu’à 8 en C1 et C2. Avant, c’était 4 à tous les niveaux.",
-			"L’application compare maintenant chaque correction à votre texte. Une correction qui cite des mots que vous n’avez jamais écrits est écartée et n’est pas enregistrée dans votre liste de points à travailler.",
-			"Comment cela a été fait : par IA (Claude Fable 5.2)."
+			"L’application compare maintenant chaque correction à votre texte. Une correction qui cite des mots que vous n’avez jamais écrits est écartée et n’est pas enregistrée dans votre liste de points à travailler."
 		]
 	},
 	"2026-12-29|From a book straight into practice, and a matching game for countries": {
@@ -52,71 +49,66 @@
 		]
 	},
 	"2026-12-20|Print just the chapter you need": {
-		"of": "i23j5m",
+		"of": "jpae4l",
 		"title": "Imprimez seulement le chapitre dont vous avez besoin",
 		"items": [
 			"Le bouton Imprimer d’un livre demande maintenant ce que vous voulez sur papier : le chapitre que vous regardez, quelques chapitres que vous cochez, ou le livre entier. Un chapitre fait une douzaine de pages au lieu de bien plus d’une centaine : la leçon de la semaine ne coûte plus une cartouche d’encre entière.",
 			"Les pages sortent exactement comme dans le livre, avec les mêmes numéros de page et les mêmes codes de page : les solutions à la fin et l’application correspondent toujours. Cochez « Ajouter les solutions » et la bonne page de solutions s’imprime avec le chapitre.",
 			"Vous imprimez en recto verso ? Une case ajoute une page blanche au début, pour que la grande photo et ses mots restent face à face quand vous agrafez les feuilles.",
-			"Sur ordinateur, la page de chaque chapitre dans l’application a un nouveau bouton, « Imprimer ce chapitre », qui vous y emmène directement.",
-			"Comment c’est fait : par IA (Claude Fable 5.2)."
+			"Sur ordinateur, la page de chaque chapitre dans l’application a un nouveau bouton, « Imprimer ce chapitre », qui vous y emmène directement."
 		]
 	},
 	"2026-12-20|Two-sided printing that works like the book": {
-		"of": "n4rfm",
+		"of": "15ijjv5",
 		"title": "Le recto verso, comme dans le livre",
 		"items": [
 			"Imprimer un chapitre recto verso est maintenant un choix clair dans le panneau Imprimer, « Recto seul » ou « Recto verso », au lieu d’une petite case en bas qu’on ne voyait pas facilement.",
 			"En recto verso, la première feuille est une page de titre au lieu d’une page blanche : le nom et les pages du chapitre, et où trouver les mêmes pages dans l’appli. C’est surtout du papier blanc avec du texte gris, donc elle coûte très peu d’encre, et elle sert de couverture quand vous agrafez le chapitre.",
 			"Grâce à elle, la grande photo qui ouvre chaque chapitre et ses mots tombent sur des pages en vis-à-vis, comme dans le livre.",
-			"Le panneau dit aussi quoi choisir dans la fenêtre de votre imprimante : recto verso, retourné sur le bord long. Retourné sur le bord court, chaque verso sort à l’envers.",
-			"Comment c’est fait : avec l’IA (Claude Opus 5.5)."
+			"Le panneau dit aussi quoi choisir dans la fenêtre de votre imprimante : recto verso, retourné sur le bord long. Retourné sur le bord court, chaque verso sort à l’envers."
 		]
 	},
 	"2026-12-19|The matching game fits on one screen": {
-		"of": "8obhpn",
+		"of": "c6pdws",
 		"title": "Le jeu des paires tient sur un seul écran",
 		"items": [
 			"Le jeu des paires affiche désormais 8 paires au maximum à la fois : tout le plateau tient à l’écran et vous n’avez plus à faire défiler vers le haut et vers le bas pour trouver une paire.",
-			"Un exercice de 9 mots les utilise toujours tous : quand vous avez terminé le plateau, le suivant commence par le mot qui était resté de côté.",
-			"Comment c’est fait : par IA (Claude Opus 5.5)."
+			"Un exercice de 9 mots les utilise toujours tous : quand vous avez terminé le plateau, le suivant commence par le mot qui était resté de côté."
 		]
 	},
 	"2026-12-17|The book opens on the page you need": {
-		"of": "ob9nne",
+		"of": "ojcup1",
 		"title": "Le livre s'ouvre à la page qu'il vous faut",
 		"items": [
 			"La petite étiquette « Livre · chap. 3 » d'un exercice ouvre maintenant la page du livre qui explique ce que vous travaillez. Jusqu'ici, elle ouvrait la première page du chapitre qui mentionnait l'exercice, souvent la page photo avec les mots : les verbes de modalité s'ouvraient là, et non à leur page de grammaire. Certains exercices ouvraient même le mauvais chapitre.",
 			"La page s'ouvre à une taille lisible, sur un téléphone aussi. Quand l'exercice correspond à une partie de la page, cette partie reste encadrée, et « Retour à l'exercice » reste en haut pendant votre lecture.",
 			"Sur un téléphone, toutes les pages d'un chapitre du côté Appli tiennent maintenant à l'écran. Plus besoin de faire glisser la rangée sur le côté pour trouver la suivante.",
-			"Comment cela a été fait : par une IA (Claude Opus 5.5). Un script a suivi les 735 liens, et tous mènent à leur page : 276 marquent la partie exacte, les autres ouvrent la page en haut. L'essai a été fait aux tailles d'un téléphone et d'un ordinateur, pas encore sur un vrai téléphone."
+			"Un script a suivi les 735 liens, et tous mènent à leur page : 276 marquent la partie exacte, les autres ouvrent la page en haut. L'essai a été fait aux tailles d'un téléphone et d'un ordinateur, pas encore sur un vrai téléphone."
 		]
 	},
 	"2026-12-17|Book chapters that read like the book": {
-		"of": "9x8ck",
+		"of": "1tte6co",
 		"title": "Des chapitres qui se lisent comme le livre",
 		"items": [
 			"Sur le site, un chapitre du livre est maintenant présenté comme sur le papier, une page à la fois : les mots, la lecture, la grammaire, la lecture du quotidien, les exercices, et une dernière page avec ce que vous savez faire. Balayez l'écran, utilisez les flèches ou choisissez une page dans la liste.",
 			"Les pages de grammaire sont là en entier, avec leurs tableaux et leurs exemples. Avant, il n'y avait que leurs exercices.",
 			"Sur la page des mots, touchez un mot sur la photo pour l'entendre et voir son pluriel et son sens.",
-			"Les exercices ressemblent à ceux du livre imprimé : vous entourez un mot ou vous écrivez sur la ligne, et la correction arrive en vert et en rouge. Un exercice d'écoute a son propre bouton pour l'enregistrement.",
-			"Comment cela a été fait : par une IA (Claude)."
+			"Les exercices ressemblent à ceux du livre imprimé : vous entourez un mot ou vous écrivez sur la ligne, et la correction arrive en vert et en rouge. Un exercice d'écoute a son propre bouton pour l'enregistrement."
 		]
 	},
 	"2026-12-17|Say it: more time, and a clear result": {
-		"of": "4m4luq",
+		"of": "vz5fhe",
 		"title": "Dites-le : plus de temps et un résultat clair",
 		"items": [
 			"Dans les exercices d'expression orale, une phrase est maintenant réussie à partir de 60 %. Vous voyez votre score et, après une petite erreur, le mot entendu et le mot attendu. Le dernier écran compte les phrases réussies.",
 			"Vous passez à la phrase suivante quand celle-ci est réussie, ou après trois essais. Sans micro, ou avec un navigateur qui ne comprend pas la parole, vous pouvez continuer aussi : personne ne reste bloqué.",
 			"Le micro vous laisse plus de temps. Vous pouvez faire une pause au milieu d'une phrase, et vos derniers mots ne sont plus coupés. Sur Android, il n'enregistre plus pendant qu'il écoute, ce qui pouvait l'empêcher de vous entendre.",
 			"Les heures, les prix et les nombres comptent, quelle que soit la façon dont votre navigateur les écrit. Dites « halb zehn » et c'est juste, même si cela revient sous la forme 9:30.",
-			"Une correction : l'aide disait que rien ne quitte votre appareil. Votre enregistrement y reste, mais pour comprendre la parole, votre navigateur peut utiliser son propre service en ligne. L'aide le dit maintenant.",
-			"Comment cela a été fait : par une IA (Claude)."
+			"Une correction : l'aide disait que rien ne quitte votre appareil. Votre enregistrement y reste, mais pour comprendre la parole, votre navigateur peut utiliser son propre service en ligne. L'aide le dit maintenant."
 		]
 	},
 	"2026-12-16|Your route, and practice made for you": {
-		"of": "b10xbd",
+		"of": "1o3a3s9",
 		"title": "Votre parcours, et un entraînement fait pour vous",
 		"items": [
 			"Dès que vous avez fait un exercice, le haut de la page d'accueil du cours est à vous. À gauche, Votre parcours : le niveau présenté comme une promenade à travers les chapitres de son livre, chaque exercice étant une étape, avec vos médailles sur celles que vous avez derrière vous, et une carte qui indique où vous en êtes, avec le seul bouton Commencer. Sur cette carte, une photo du lieu dont parle le chapitre, et « Les règles de cette partie » ouvre la page de grammaire du chapitre dans le livre.",
@@ -125,16 +117,16 @@
 			"Une série compte pour la phrase ou le mot lui-même : une erreur que vous réussissez du premier coup quitte donc la liste. Les séries en cours et les médailles des exercices d'où elle vient ne bougent pas.",
 			"Sous les séries, Vos mots : combien de mots vous avez rencontrés jusqu'ici, combien vous en connaissez, combien sont à revoir et combien ne sont pas encore vérifiés, avec quatre d'entre eux présentés comme sur leurs cartes mémoire ; touchez-en un pour l'écouter.",
 			"Les deux cours en disposent, l'allemand et l'anglais, dans toutes les langues du site. Si vous découvrez le site, vous voyez quand même les photos et le bouton Commencer : le parcours apparaît avec le premier exercice.",
-			"Comment cela a été fait : par une IA (Claude Opus 5.5 et Claude Fable 5.1). Huit maquettes ont été dessinées et sept écartées avant celle-ci ; il n'y a aucun compteur de séries, rien n'est verrouillé."
+			"Huit maquettes ont été dessinées et sept écartées avant celle-ci ; il n'y a aucun compteur de séries, rien n'est verrouillé."
 		]
 	},
 	"2026-12-16|This page, in your language": {
-		"of": "rbvfmz",
+		"of": "asq3l6",
 		"title": "Cette page, dans votre langue",
 		"items": [
 			"Les nouveautés se lisent maintenant en turc, en arabe, en ukrainien, en français et en espagnol : tout ce qui a changé depuis novembre 2026. Les entrées plus anciennes restent en anglais, et une ligne indique où elles commencent.",
 			"Vous trouvez cette page dans le menu, sous À propos, et en bas de chaque page. Désormais, chaque nouvelle entrée arrive dans toutes ces langues.",
-			"Comment cela a été fait : traduit par une IA (des agents Claude Sonnet) et vérifié par une IA (Claude Opus 5.5) : chaque entrée par un script, et une partie de chaque langue à la lecture. Dites-nous si quelque chose sonne faux."
+			"Dites-nous si quelque chose sonne faux."
 		]
 	},
 	"2026-12-16|Two small things put right": {
@@ -154,27 +146,25 @@
 		]
 	},
 	"2026-12-14|Book pages: Read it. Hear it. Speak it. Check it.": {
-		"of": "1kbvcmh",
+		"of": "190w3fr",
 		"title": "Pages des livres : Lire. Écouter. Parler. Vérifier.",
 		"items": [
 			"La page de chaque livre dit maintenant en quatre verbes ce que le livre et l'appli font ensemble : lisez dans le livre ; écoutez, parlez et vérifiez dans l'appli gratuite. Les quatre verbes figurent aussi sur un sceau rond sur la couverture.",
 			"Un nouveau bouton à côté du téléchargement, « Essayer le chapitre 1 dans l'appli », ouvre le premier chapitre du livre dans l'appli.",
 			"La section sur l'appli parle maintenant de l'oral : répétez après la voix, puis parlez du chapitre avec votre propre IA. La ligne sur les cartes mémoire lui a cédé la place ; les cartes mémoire elles-mêmes sont toujours dans l'appli.",
-			"Le petit conseil qui apparaissait après quelques mauvaises réponses (« Prenez votre temps avec les erreurs ») a disparu : il avait été fermé 40 fois sur les 54 où il s'était affiché. L'exercice attend toujours après une mauvaise réponse, et le réglage est toujours dans les Paramètres.",
-			"Comment cela a été fait : par une IA (Claude)."
+			"Le petit conseil qui apparaissait après quelques mauvaises réponses (« Prenez votre temps avec les erreurs ») a disparu : il avait été fermé 40 fois sur les 54 où il s'était affiché. L'exercice attend toujours après une mauvaise réponse, et le réglage est toujours dans les Paramètres."
 		]
 	},
 	"2026-12-12|The home page: the app and the books, side by side": {
-		"of": "1vy4192",
+		"of": "r05rf5",
 		"title": "La page d'accueil : l'appli et les livres, côte à côte",
 		"items": [
 			"La première photo de la page d'accueil a maintenant deux boutons : l'un ouvre l'appli du cours, l'autre les livres. Sur un téléphone, ils sont posés sur la photo elle-même.",
-			"La page d'accueil du cours d'anglais a le même en-tête que celle de l'allemand : six photos à faire défiler, de Monument Valley à un lac du Minnesota, chacune montrant une chose que le cours vous apporte.",
-			"Comment cela a été fait : par une IA (Claude Fable 5.2)."
+			"La page d'accueil du cours d'anglais a le même en-tête que celle de l'allemand : six photos à faire défiler, de Monument Valley à un lac du Minnesota, chacune montrant une chose que le cours vous apporte."
 		]
 	},
 	"2026-12-12|The card deck deals what you are ready for": {
-		"of": "qjwu8o",
+		"of": "1wm1301",
 		"title": "Le paquet de cartes distribue ce que vous pouvez aborder",
 		"items": [
 			"Le paquet mélangeait auparavant un niveau entier, si bien qu'un débutant pouvait tomber sur un texte à lire avant la grammaire qu'il utilise. Désormais, chaque exercice sait sur quels exercices d'entraînement il s'appuie, et il sort d'autant plus souvent que vous en avez terminé davantage : rarement si vous n'en avez fini aucun, toujours si vous les avez tous finis.",
@@ -183,7 +173,7 @@
 			"Plus de variété : deux cartes du même genre ne se suivent plus quand il y a un autre genre à montrer, et une carte que vous avez vue sans la jouer attend quelques mains avant de revenir.",
 			"Rien n'est verrouillé. Chaque exercice reste ouvert dans la liste de tous les exercices, et un exercice que vous avez commencé n'est jamais écarté du paquet.",
 			"Comment cela a été vérifié : par simulation, pas encore avec des apprenants. 200 débutants simulés par cours ont joué 30 exercices chacun. Avant, environ 14 des 30 étaient des exercices dont moins de la moitié des exercices d'entraînement étaient faits ; maintenant, il y en a entre un et deux.",
-			"Comment cela a été fait : par une IA (Claude Fable 5.2 et Claude Opus 5.5). La liste de ce qui s'appuie sur quoi a été établie à partir des thèmes de chaque exercice."
+			"La liste de ce qui s'appuie sur quoi a été établie à partir des thèmes de chaque exercice."
 		]
 	},
 	"2026-12-11|English for Spanish speakers: a second course, A1 to A2": {
@@ -206,23 +196,21 @@
 		]
 	},
 	"2026-12-09|Old documents typed out, and every quick check in German": {
-		"of": "2sr7eq",
+		"of": "vyyk3f",
 		"title": "Des documents anciens retranscrits, et chaque petite vérification en allemand",
 		"items": [
 			"De B1.1 à C2.2, 23 vrais documents anciens des livres (un bail de 1932, un avis de recherche de 1818, un journal de 1914, un poème manuscrit et d'autres) ont maintenant leur texte retranscrit en lettres d'aujourd'hui sous la photo, pour que vous puissiez les lire même si la Fraktur ou l'écriture ancienne vous est nouvelle. Les huit livres sont réimprimés.",
-			"Les petites vérifications après chaque règle, de B1 à C2, sont maintenant toutes en allemand. 286 d'entre elles étaient encore en anglais ; l'anglais (ou votre langue) se trouve derrière le bouton anglais, comme le reste de l'explication.",
-			"Comment cela a été fait : par une IA (Claude Fable 5.2 ; les cinq traductions par des agents Claude Sonnet)."
+			"Les petites vérifications après chaque règle, de B1 à C2, sont maintenant toutes en allemand. 286 d'entre elles étaient encore en anglais ; l'anglais (ou votre langue) se trouve derrière le bouton anglais, comme le reste de l'explication."
 		]
 	},
 	"2026-12-09|Max's story fits together, and the counts are right": {
-		"of": "ubmcga",
+		"of": "1j3qh3p",
 		"title": "L'histoire de Max est cohérente, et les nombres sont justes",
 		"items": [
 			"Dans l'écoute A1.1 « Max stellt sich vor », Max travaille maintenant dans un bureau à Hambourg, comme dans les livres, et non plus comme étudiant à Munich. L'enregistrement, les questions, l'image et les cinq traductions suivent.",
 			"Dans la bande dessinée du télétravail en B2.1, Max travaille depuis le Portugal pendant trois semaines au lieu d'y habiter ; dans tous les livres, il habite à Hambourg. B2.1 est réimprimé en 7e édition, et la ligne est enregistrée de nouveau.",
 			"Les notes « Dans l'appli » des livres donnent maintenant le vrai nombre de questions : chaque texte de lecture et d'écoute pose 8 questions par essai, et l'essai suivant en pose d'autres. La taille indiquée sur la page de l'appli dit aussi 8.",
-			"Trois introductions de dictée (A2.1, A2.2, B1.1) parlaient de quinze phrases ; une série en compte dix, tirées d'un ensemble de trente, et elles le disent maintenant.",
-			"Comment cela a été fait : par une IA (Claude Fable 5.2)."
+			"Trois introductions de dictée (A2.1, A2.2, B1.1) parlaient de quinze phrases ; une série en compte dix, tirées d'un ensemble de trente, et elles le disent maintenant."
 		]
 	},
 	"2026-12-09|Every mistake explained, also at the end of a run": {
@@ -237,13 +225,12 @@
 		]
 	},
 	"2026-12-08|Every book and every exercise read again": {
-		"of": "3yqk9y",
+		"of": "18poyu0",
 		"title": "Chaque livre et chaque exercice relus",
 		"items": [
 			"Tout le cours a été relu, ligne par ligne : les 501 exercices, les paquets de mots et les douze livres de A1.1 à C2.2, puis les discussions, Ja oder Nein, les histoires et les listes de mots. Environ 330 lignes ont changé : formulations allemandes, faits et dates dans les textes de lecture, explications qui ne correspondaient pas à leur exemple, et corrigés.",
 			"Les cinq traductions (turc, arabe, ukrainien, français, espagnol) ont été comparées à l'anglais ligne par ligne par un script. Environ 220 lignes ont été mises à jour, dont des tableaux de livres en espagnol et des textes de lecture dont les paragraphes s'étaient fondus ensemble.",
-			"Les livres sont réimprimés : A1.1 et A1.2 en 7e édition, A2.1, A2.2, B2.1, B2.2, C1.1 et C1.2 en 6e, B1.1 et B1.2 en 5e. C2.1 et C2.2 portent les changements dans leur 5e édition. Votre édition figure en bas de chaque page.",
-			"Comment cela a été fait : par une IA. Claude Fable 5.2 a lu le texte allemand et anglais et a fait les changements ; les traductions ont été vérifiées par un script, pas lues en entier."
+			"Les livres sont réimprimés : A1.1 et A1.2 en 7e édition, A2.1, A2.2, B2.1, B2.2, C1.1 et C1.2 en 6e, B1.1 et B1.2 en 5e. C2.1 et C2.2 portent les changements dans leur 5e édition. Votre édition figure en bas de chaque page."
 		]
 	},
 	"2026-12-08|Pronomen starts with a matching game": {

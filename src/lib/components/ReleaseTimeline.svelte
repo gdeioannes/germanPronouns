@@ -20,6 +20,11 @@
 	// machine-readable form for crawlers.
 	const formatter = $derived(new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric' }));
 	const pretty = (date: string) => formatter.format(new Date(`${date}T00:00:00`));
+
+	// An Instagram name in an entry ("@language.quiz", a learner we thank) links to that profile.
+	// Not an e-mail address: the @ must open a word.
+	const handles = (item: string): { text: string; name?: string }[] =>
+		item.split(/((?<![\w.])@[A-Za-z0-9_](?:[A-Za-z0-9_.]*[A-Za-z0-9_])?)/).map((text, i) => (i % 2 ? { text, name: text.slice(1) } : { text }));
 </script>
 
 <ol class="timeline">
@@ -33,7 +38,7 @@
 			</h2>
 			<ul lang={entry.english ? 'en' : undefined} dir={entry.english ? 'ltr' : undefined}>
 				{#each entry.items as item (item)}
-					<li>{item}</li>
+					<li>{#each handles(item) as part, k (k)}{#if part.name}<a href="https://www.instagram.com/{part.name}/" rel="noopener" dir="ltr">{part.text}</a>{:else}{part.text}{/if}{/each}</li>
 				{/each}
 			</ul>
 			{#if entry.link}<p class="more" lang={entry.english ? 'en' : undefined}><a href={entry.link.href}>{entry.link.label} <Icon name="arrowRight" size="1em" /></a></p>{/if}

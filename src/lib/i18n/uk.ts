@@ -3876,4 +3876,7 @@ export const UK: Record<string, string> = {
 	"New year, new books": "Новий рік, нові книжки",
 	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "Усі дванадцять книжок з німецької мають нове видання: новий дизайн і 1 870 нових вправ для ручки й паперу.",
 	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Новий дизайн і нові вправи: кожен розділ перебудовано на дванадцять сторінок, приблизно з тринадцятьма новими вправами для ручки й паперу.",
+	"Page {n}": "Сторінка {n}",
+	"Only paper can mark this one: check it with the answers at the back of your book.": "Цю вправу можна перевірити лише на папері: звір її з відповідями в кінці книжки.",
+	"These online pages still show the edition before. The PDF is the new one: new design, new exercises.": "Ці онлайн-сторінки досі показують попереднє видання. PDF — нове видання: новий дизайн, нові вправи.",
 };

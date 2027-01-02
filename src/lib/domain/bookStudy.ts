@@ -31,6 +31,12 @@ export interface PartExercise {
 	ex: Exercise;
 	/** Stable id within the chapter, for the saved results. */
 	key: string;
+	/** The printed page it stands on (a chapter laid out as printed, printedParts). */
+	page?: number;
+	/** The number it had in the edition before, when that was another. */
+	was?: number;
+	/** Only paper can check it (a word search): shown with its number and instruction, checked with the book's key. */
+	paper?: boolean;
 }
 
 export interface ChapterPart {
@@ -65,11 +71,79 @@ export function chapterParts(c: Chapter, w: BookWording = bookWording(null)): Ch
 	return parts;
 }
 
+// ---- a chapter as printed since January 2027 ---------------------------------
+// The German books were redesigned (tool/book3): twelve pages a chapter, about
+// thirteen new exercises, and one run of numbers 1..N through the chapter. The
+// generator writes down what stands on each printed page (tool/book3/app.mjs →
+// assets/content/book3/app/<level>.json); printedParts lays the chapter out from
+// that, so this page shows every printed exercise under its printed number.
+
+/** One exercise on a printed page: one of the book's own (by id), or a new one with its content. */
+export type PrintedExercise = { n: number; id: string } | { n: number; key: string; ex: Exercise | { title: string; instruction: string; kind: 'paper' } };
+
+/** One printed page of a chapter: its folio, what it is (story, rule1, rule2, doc, pa, pb, pc, words, write, end) and its exercises. */
+export interface PrintedPage {
+	p: number;
+	name: string;
+	ex: PrintedExercise[];
+}
+
+/** The part of this page (the target of its printed code) each printed page belongs to. */
+export const PRINTED_PART: Record<string, PartId> = {
+	opener: 'woerter',
+	pins: 'woerter',
+	story: 'lesen',
+	rule1: 'grammatik-1',
+	rule2: 'grammatik-2',
+	doc: 'alltag',
+	pa: 'uebungen-1',
+	pb: 'uebungen-2',
+	pc: 'uebungen-2',
+	words: 'mehr',
+	write: 'mehr',
+	end: 'mehr'
+};
+
 /**
- * The id an exercise has in the printed-number table (assets/content/book3/numbers.json,
- * tool/book3/numbers.mjs), from its key on this page: "uebungen-2-7" is the seventh
- * practice exercise whichever page holds it ("uebung-7"), "grammatik-1-1" the first
- * rule's check ("grammatik-1"); the others keep their key.
+ * The parts of a chapter with the exercises its printed pages hold, in print order and
+ * under their printed numbers. The book's own exercises keep the key they always had
+ * (saved results stay) and carry their earlier number as `was`.
+ */
+export function printedParts(c: Chapter, pages: PrintedPage[], w: BookWording = bookWording(null)): ChapterPart[] {
+	const parts = chapterParts(c, w);
+	const byId = new Map(parts.flatMap((p) => p.exercises.map((e) => [printedId(e.key), e] as const)));
+	const out = parts.map((p) => ({ ...p, exercises: [] as PartExercise[] }));
+	for (const page of pages) {
+		const part = out.find((p) => p.id === PRINTED_PART[page.name]);
+		if (!part) continue;
+		for (const e of page.ex) {
+			if ('id' in e) {
+				const had = byId.get(e.id);
+				if (had) part.exercises.push({ n: e.n, ex: had.ex, key: had.key, page: page.p, ...(had.n !== e.n ? { was: had.n } : {}) });
+			} else if (e.ex.kind === 'paper') {
+				part.exercises.push({ n: e.n, ex: { title: e.ex.title, instruction: e.ex.instruction, kind: 'colour', sentences: [] }, key: e.key, page: page.p, paper: true });
+			} else part.exercises.push({ n: e.n, ex: e.ex, key: e.key, page: page.p });
+		}
+	}
+	return out;
+}
+
+/** The printed page each part starts on; the chapter's last page for the closing view. */
+export function printedFolios(pages: PrintedPage[]): Record<string, number> {
+	const out: Record<string, number> = {};
+	for (const page of pages) {
+		const part = PRINTED_PART[page.name];
+		if (part && !(part in out)) out[part] = page.p;
+		if (page.name === 'end') out.ende = page.p;
+	}
+	return out;
+}
+
+/**
+ * The id an exercise has in the printed layout (tool/book3/app.mjs), from its key on
+ * this page: "uebungen-2-7" is the seventh practice exercise whichever page holds it
+ * ("uebung-7"), "grammatik-1-1" the first rule's check ("grammatik-1"); the others
+ * keep their key.
  */
 export function printedId(key: string): string {
 	const practice = /^uebungen-\d+-(\d+)$/.exec(key);
@@ -159,6 +233,8 @@ export interface ItemResult {
 	/** The book's answer. */
 	expected: string;
 	given: string;
+	/** One good answer, where the reader's own counts (a sentence to say). */
+	eg?: string;
 }
 
 /** Marks a whole exercise. Items with no key answer (the reader's own) are 'open' and not counted. */
@@ -166,7 +242,7 @@ export function markExercise(ex: Exercise, answers: Answers): ItemResult[] {
 	const given = (i: number) => answers[i] ?? '';
 	switch (ex.kind) {
 		case 'write':
-			return ex.items.map((it, i) => ({ q: plain(it.prompt), mark: markTyped(given(i), it.answer), expected: it.answer, given: given(i) }));
+			return ex.items.map((it, i) => ({ q: plain(it.prompt), mark: markTyped(given(i), it.answer), expected: it.answer, given: given(i), ...(it.eg ? { eg: it.eg } : {}) }));
 		case 'gaps':
 			return ex.items.map((it, i) => ({ q: `${plain(it.before)} ___ ${plain(it.after ?? '')}`.trim(), mark: markTyped(given(i), it.answer), expected: it.answer ?? '', given: given(i) }));
 		case 'tags':

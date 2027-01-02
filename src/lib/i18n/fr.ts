@@ -3872,4 +3872,7 @@ export const FR: Record<string, string> = {
 	"New year, new books": "Nouvelle année, nouveaux livres",
 	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "Les douze livres d'allemand ont une nouvelle édition : un nouveau style et 1 870 nouveaux exercices à faire au stylo.",
 	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Nouveau style et nouveaux exercices : chaque chapitre refait sur douze pages, avec environ treize nouveaux exercices à faire au stylo.",
+	"Page {n}": "Page {n}",
+	"Only paper can mark this one: check it with the answers at the back of your book.": "Cet exercice ne se corrige que sur papier : comparez avec les solutions à la fin de votre livre.",
+	"These online pages still show the edition before. The PDF is the new one: new design, new exercises.": "Ces pages en ligne montrent encore l’édition précédente. Le PDF est la nouvelle édition : nouvelle mise en page, nouveaux exercices.",
 };

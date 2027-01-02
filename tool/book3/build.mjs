@@ -11,6 +11,7 @@ import { UI } from './strings.mjs';
 import { EXTRA as EXTRA_A11, PLACE as PLACE_A11 } from './extra.mjs';
 import { FIXES } from './fixes.mjs';
 import { CSS } from './style.mjs';
+import { readLayout } from './layout.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url)).replace(/\\/g, '/');
 const args = process.argv.slice(2);
@@ -214,12 +215,60 @@ function wordSearch(words, size, r) {
 	return g.map((row) => row.map((ch) => ch || fill[Math.floor(r() * fill.length)]));
 }
 
+// ---------- the new exercises, as the app checks them ----------
+const APPX = [];
+/**
+ * A new exercise as one of the kinds the app's chapter page already marks (src/lib/domain/companion.ts Exercise):
+ * write, gaps, circle, match, sort, tags, colour. `A`: what the print decided by chance (line order, crossword, word box).
+ * `intro`: lines to read first (a chat, a word box); an item's `eg` is one good answer where the reader's own counts.
+ * null: only paper can check it.
+ */
+function appForm(e, A) {
+	const base = { title: e.title, instruction: e.instruction, ...(e.image ? { image: e.image } : {}) };
+	const bare = (w) => w.replace(/^(der|die|das) /, '');
+	switch (e.kind) {
+		case 'write': return { ...base, kind: 'write', ...(e.notGerman ? { notGerman: true } : {}), items: e.items.map((i) => ({ prompt: i.prompt, answer: i.answer ?? '' })) };
+		case 'gaps': return { ...base, kind: 'gaps', items: e.items.map((i) => ({ before: i.before, ...(i.after ? { after: i.after } : {}), ...(i.answer ? { answer: i.answer } : {}) })), ...(e.note ? { note: e.note } : {}), ...(e.model ? { model: e.model } : {}) };
+		case 'circle': return { ...base, kind: 'circle', items: e.items.map((i) => ({ before: i.before ?? '', options: i.options, ...(i.after ? { after: i.after } : {}), answer: i.answer })) };
+		case 'match': return { ...base, kind: 'match', left: e.left, right: e.right, answers: e.answers };
+		case 'sort': return { ...base, kind: 'sort', columns: e.columns, words: e.words, answers: e.answers };
+		case 'tags': return { ...base, kind: 'tags', ...(e.unit ? { unit: e.unit } : {}), items: e.items.map((i) => ({ image: i.image, label: i.label ?? '', answer: i.answer })) };
+		case 'colour': return { ...base, image: e.image, kind: 'colour', sentences: e.sentences };
+		case 'draw': return { ...base, kind: 'colour', sentences: e.sentences };
+		case 'clocks': return { ...base, kind: 'clocks', ...(e.draw ? { draw: true } : {}), items: e.items };
+		case 'order': return { ...base, kind: 'write', items: A.idx.map((i) => ({ prompt: e.lines[i], answer: String(i + 1) })) };
+		case 'build': return { ...base, kind: 'write', notGerman: true, items: e.items.map((i) => ({ prompt: i.tiles.join(' / '), answer: i.answer })) };
+		case 'grid': { const items = []; for (const r of e.rows) r.forEach((x, k) => { if (typeof x !== 'string') items.push({ prompt: r.map((y, j) => (typeof y === 'string' ? y : j === k ? '___' : '…')).join(' · '), answer: x.a }); }); return { ...base, kind: 'write', notGerman: true, intro: [e.head.filter(Boolean).join(' · ')], items }; }
+		case 'odd': return { ...base, kind: 'circle', items: e.items.map((i) => ({ before: '', options: i.words.map(bare), answer: bare(i.answer) })) };
+		case 'scramble': return { ...base, kind: 'write', notGerman: true, items: e.items.map((i) => ({ prompt: [...i.letters].join(' '), answer: i.answer })) };
+		case 'series': return { ...base, kind: 'write', items: e.items.map((i) => ({ prompt: i.seq.join(' › ') + ' ›', answer: i.answer })) };
+		case 'bank': {
+			const seg = e.text.split(/\{\d\}/); const items = []; let lead = seg[0];
+			for (let k = 0; k < e.answers.length; k++) {
+				const rest = seg[k + 1] ?? ''; const last = k === e.answers.length - 1;
+				// the sentence's end stays with its gap; what follows opens the next one
+				const m = last ? [rest, rest, ''] : /^([.,;:!?…]*(?:[^.!?…]*[.!?…]+["“”»]?(?=\s|$))?)([^]*)$/.exec(rest);
+				const own = last ? rest : /[.!?…]/.test(m[1]) || /^[.,;:!?…]+$/.test(m[1]) ? m[1] : /^[.,;:!?…]*/.exec(rest)[0];
+				items.push({ before: lead.trim(), ...(own.trim() ? { after: own.trim() } : {}), answer: e.answers[k] }); lead = rest.slice(own.length);
+			}
+			return { ...base, kind: 'gaps', intro: [A.bank.join(' · ')], items };
+		}
+		case 'form': return { ...base, kind: 'write', notGerman: true, intro: [e.text], items: e.fields.map((f) => ({ prompt: f.label, answer: f.answer })) };
+		case 'receipt': return { ...base, kind: 'write', items: [...e.rows.map((r) => ({ prompt: `${r.item}: ${r.words}`, answer: String(r.answer) })), { prompt: 'Zusammen', answer: String(e.total) }] };
+		case 'cross': { const all = [...A.cw.placed.filter((p) => p.dx), ...A.cw.placed.filter((p) => p.dy)], mark = (p) => `${p.n} ${p.dx ? '→' : '↓'}`; return all.every((p) => p.image) ? { ...base, kind: 'tags', items: all.map((p) => ({ image: p.image, label: mark(p), answer: p.de })) } : all.every((p) => p.cue) ? { ...base, kind: 'write', notGerman: true, items: all.map((p) => ({ prompt: `${mark(p)} ${p.cue}`, answer: p.de })) } : null; }
+		case 'label': return { ...base, kind: 'write', notGerman: true, items: A.pick.map((l, i) => ({ prompt: String(i + 1), answer: l.de })) };
+		case 'chat': return { ...base, kind: 'circle', intro: e.lines.map((l) => `**${l.who}:** ${l.de}`), items: e.items.map((i) => ({ before: i.de, options: ['richtig', 'falsch'], answer: i.answer ? 'richtig' : 'falsch' })) };
+		case 'say': return { ...base, kind: 'write', notGerman: true, items: e.items.map((i) => ({ prompt: i.cue, answer: '', eg: i.answer })) };
+		default: return null;
+	}
+}
+
 // ---------- exercises ----------
 /** One exercise as printed; pushes its answers to `key`. `st`: { n, key, c, r, eg } */
 function exercise(e, st) {
 	const n = ++st.n; const K = (t) => st.key.push({ n, t });
 	const eg = st.eg && !e.noEg; // the first item is done for the reader, in handwriting
-	let body = '', pts = 0, icon = 'pen';
+	let body = '', pts = 0, icon = 'pen'; const A = {}; const e0 = e;
 	switch (e.kind) {
 		case 'write': {
 			const short = Math.max(...e.items.map((i) => plain(i.prompt).length)) <= 13 && Math.max(...e.items.map((i) => plain(i.prompt).length)) + Math.max(...e.items.map((i) => plain(i.answer).length)) <= 21;
@@ -259,7 +308,7 @@ function exercise(e, st) {
 		case 'order': {
 			icon = 'sort';
 			const idx = shuffle(e.lines.map((_, i) => i), st.r);
-			if (idx[0] === 0) idx.push(idx.shift());
+			if (idx[0] === 0) idx.push(idx.shift()); A.idx = idx;
 			body = `<div class="ord">${idx.map((i) => `<p><i class="bx"></i><span class="de">${md(e.lines[i])}</span></p>`).join('')}</div>`;
 			K(idx.map((i) => i + 1).join(' – ') + ' ' + T('(top to bottom)')); pts = e.lines.length; break;
 		}
@@ -286,7 +335,7 @@ function exercise(e, st) {
 			K(e.items.map((i) => i.answer).join(' · ')); pts = e.items.length - (eg ? 1 : 0); break;
 		case 'bank': {
 			let k = 0;
-			body = `<p class="bank">${shuffle(e.bank, st.r).map((w) => `<span>${esc(w)}</span>`).join('')}</p><p class="clz">${esc(e.text).replace(/\{(\d)\}([.,!?;:…]*)/g, (m, d, pu) => `<span class="nw"><sup>${++k}</sup>${ln(e.answers[k - 1], { min: 18 })}${pu}</span>`)}</p>`;
+			body = `<p class="bank">${(A.bank = shuffle(e.bank, st.r)).map((w) => `<span>${esc(w)}</span>`).join('')}</p><p class="clz">${esc(e.text).replace(/\{(\d)\}([.,!?;:…]*)/g, (m, d, pu) => `<span class="nw"><sup>${++k}</sup>${ln(e.answers[k - 1], { min: 18 })}${pu}</span>`)}</p>`;
 			K(e.answers.map((a, i) => `${i + 1} ${a}`).join(' · ')); pts = e.answers.length; break;
 		}
 		case 'form':
@@ -303,7 +352,7 @@ function exercise(e, st) {
 			K(T('Compare your drawing with the five sentences.')); pts = e.sentences.length; break;
 		case 'cross': {
 			icon = 'grid';
-			const cw = crossword(e.words, st.r);
+			const cw = crossword(e.words, st.r); A.cw = cw;
 			let g = '';
 			for (let y = cw.b.y0; y <= cw.b.y1; y++) for (let x = cw.b.x0; x <= cw.b.x1; x++) { const k = `${x},${y}`; g += cw.cells.has(k) ? `<i class="c">${cw.num.has(k) ? `<sup>${cw.num.get(k)}</sup>` : ''}</i>` : '<i></i>'; }
 			const clue = (p) => `<p><b class="mk">${p.n}</b>${p.image ? `<img src="${img(p.image)}" alt="">` : `<span class="cue">${esc(p.cue)}</span>`}</p>`;
@@ -324,7 +373,7 @@ function exercise(e, st) {
 			const pick = all.filter((l) => l.y >= best.y0 + 5 && l.y <= best.y0 + span - 5).slice(0, e.count).sort((a, b) => a.y - b.y || a.x - b.x);
 			const W = 86, s = W / 210, H = Math.round(297 * s * span) / 100;
 			body = `<div class="lb"><div class="lbp" style="height:${H}mm;background-image:url('${photo(c.opener.photo, true)}');background-size:${420 * s}mm ${297 * s}mm;background-position:${-210 * s}mm ${-(297 * s * best.y0) / 100}mm">${pick.map((l, i) => `<b style="left:${l.x}%;top:${((l.y - best.y0) / span) * 100}%">${i + 1}</b>`).join('')}</div><div class="its" style="--n:2">${pick.map((l, i) => `<p class="it"><b class="mk">${i + 1}</b>${ln(l.de, { grow: true })}</p>`).join('')}</div></div>`;
-			K(pick.map((l, i) => `${i + 1} ${l.de}`).join(' · ')); pts = pick.length; break;
+			A.pick = pick; K(pick.map((l, i) => `${i + 1} ${l.de}`).join(' · ')); pts = pick.length; break;
 		}
 		case 'chat':
 			icon = 'read';
@@ -348,6 +397,12 @@ function exercise(e, st) {
 	const listen = hear ? `<span class="hear">${qr(hear)}<small><b>${T('needs the app')}</b><br>languagequiz.org<br>/b/${hear}</small></span>` : '';
 	if (e.listen) icon = 'ear';
 	st.points.set(e, pts);
+	// a new exercise, in a form the app's chapter page can check (tool/book3/app.mjs); `i`: its place in the chapter's extra file
+	// the book's own exercises go by the id the app knows them by (tool/book3/numbers.mjs names the same ids)
+	if ((EXTRA[st.c.id] ?? []).includes(e) || e.auto) APPX.push({ ch: st.c.n, was: n, i: (EXTRA[st.c.id] ?? []).indexOf(e), src: e.kind, ex: appForm(e, A) });
+	else { const c = st.c, at = (list, x) => (list ?? []).indexOf(x) + 1, m = c.more ? [c.more.use, c.more.recall, c.more.write?.task] : []; const g = (c.grammar ?? []).slice(0, 2).findIndex((x) => x.check === e) + 1;
+		const id = at(c.reading?.tasks, e) ? `lesen-${at(c.reading.tasks, e)}` : g ? `grammatik-${g}` : at(c.document?.tasks, e) ? `alltag-${at(c.document.tasks, e)}` : at(c.practise, e) ? `uebung-${at(c.practise, e)}` : at(m, e) ? `mehr-${at(m, e)}` : /^Mini-Check [12]$/.test(e.title) ? `grammatik-${e.title.slice(-1)}` : e.title === 'Bilder-Check' ? `uebung-${(c.practise ?? []).length + 1}` : c.more && e.scored && e.title === c.more.recall.title && e.kind === c.more.recall.kind ? 'mehr-2' : at(c.practise, e0) ? `uebung-${at(c.practise, e0)}` : null;
+		APPX.push({ ch: st.c.n, was: n, id, src: e.kind, title: e.title }); }
 	return `<section class="ex k-${e.kind}${e.image ? ' has-img' : ''}" data-n="${n}"${st.mv ? ' data-mv' : ''}${(EXTRA[st.c.id] ?? []).includes(e) || e.auto ? ` data-x="${e.kind}"` : ''}><h4><b class="no">${n}</b><span class="t">${md(e.title)}</span><i class="ic ic-${icon}"></i>${['cross', 'search', 'scramble', 'odd', 'label'].includes(e.kind) ? `<i class="star">★ ${T('extra')}</i>` : ''}${pts && e.scored ? `<span class="pts">/ ${pts}</span>` : ''}</h4><p class="ins">${md(e.instruction)}</p>${listen}${e.image ? `<img class="eximg" src="${img(e.image)}" alt="">` : ''}${body}</section>`;
 }
 
@@ -816,7 +871,9 @@ window.fit = async () => {
 			const bal = () => { for (let n = 0; n < 5; n++) { const H = (c) => [...c.children].reduce((t, x) => t + x.offsetHeight + 10, 0); const [lg, sh] = H(R) > H(L) ? [R, L] : [L, R]; const d = H(lg) - H(sh); const mv = [...lg.querySelectorAll(':scope > .score, :scope > .can, :scope > .again, :scope > .codes, :scope > .chk')].filter((x) => x.offsetHeight + 8 < d).sort((x, y) => y.offsetHeight - x.offsetHeight)[0]; if (!mv) break; const was = Math.max(H(L), H(R)), back = mv.nextSibling; const sc = mv.matches('.score') ? null : sh.querySelector(':scope > .score'); sc ? sc.before(mv) : sh.append(mv); if (Math.max(H(L), H(R)) > was - 12) { lg.insertBefore(mv, back); break; } } };
 			bal();
 			if (p.matches('.write')) { const ag = p.querySelector('.again'); b.style.setProperty('--k', 1.25); while (ag && !over(b) && ag.querySelectorAll('.ln').length < 18) ag.append(ag.querySelector('.ln').cloneNode(true)); if (ag && over(b)) ag.lastElementChild.remove(); b.style.setProperty('--k', lo); { const own = L.querySelector(':scope > .ex.k-gaps:not([data-x])'), its = own ? [...own.querySelectorAll('.it')] : []; const free = () => L.clientHeight - [...L.children].reduce((t, x) => t + x.offsetHeight + 12, 0); for (let n = 0; its.length && n < 10 && free() > 34; n++) { const ln = document.createElement('i'); ln.className = 'ln full'; its[n % its.length].append(ln); if (over(b)) { ln.remove(); break; } } } }
-			for (const sel of ['.refl', '.again', '.codes p:nth-child(3)', '.can']) if (over(b)) { p.querySelector(sel)?.remove(); bal(); }
+			// a code box has to go: the speaking box when the speaking exercise on this page prints the same code, else the app box
+			const codeBox = () => { const c = p.querySelectorAll('.codes p'), at = (e) => (e?.textContent ?? '').split('/b/')[1]?.trim(); return c[1] && at(c[1]) && at(c[1]) === at(p.querySelector('.tutor')) ? c[1] : c[2]; };
+			for (const sel of ['.refl', '.again', codeBox, '.can']) if (over(b)) { (typeof sel === 'string' ? p.querySelector(sel) : sel())?.remove(); bal(); }
 		}
 		// the word strip would print the answers of a picture puzzle on the same page
 		if (p.querySelector('.k-cross, .k-label, .k-scramble, .k-search, .k-sort')) p.querySelector('.strip')?.remove();
@@ -864,6 +921,8 @@ await pg.setViewport({ width: 1000, height: 1300 });
 await pg.goto(pathToFileURL(`${out}/book.html`).href, { waitUntil: 'load' });
 const rep = await pg.evaluate(() => window.fit());
 for (const d of await pg.evaluate(() => window.dropped ?? [])) console.log('dropped', d);
+// where everything stands now and the number it prints with: for the app's chapter pages and the audit (layout.mjs, app.mjs)
+{ const L = await pg.evaluate(readLayout); writeFileSync(`${out}/layout.json`, JSON.stringify(L.pages)); writeFileSync(`${out}/keys.json`, JSON.stringify(L.keys)); writeFileSync(`${out}/appx.json`, JSON.stringify(APPX)); }
 // once everything stands where it will print: a table cell whose word still sticks out gets smaller letters
 await pg.evaluate(() => { for (const td of document.querySelectorAll('.gr td:not(.gap)')) if (!td.children.length) for (const f of [8.4, 7.8, 7.2, 6.8, 6.4].filter((x) => x < parseFloat(getComputedStyle(td).fontSize) * 0.75)) { if (td.scrollWidth <= td.clientWidth + 1) break; td.style.setProperty('font-size', f + 'pt', 'important'); td.style.setProperty('padding-left', '0.5mm', 'important'); td.style.setProperty('padding-right', '0.5mm', 'important'); } });
 const audit = await pg.evaluate(() => {
@@ -899,6 +958,7 @@ console.log(rep.map((r) => `${r.name}=${r.k}(${r.n ?? 0})`).join(' '));
 writeFileSync(`${out}/book.txt`, await pg.evaluate(() => [...document.querySelectorAll('.page')].map((p) => `===== page ${p.dataset.p} (${p.dataset.name}) =====\n${p.innerText}`).join('\n\n')));
 const pdf = flag('--pdf', `${out}/book.pdf`);
 // no time limit: a 170-page book takes longer than the default 30 s on a busy machine
-await pg.pdf({ path: pdf, timeout: 0, width: '210mm', height: '297mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
+// --no-pdf: the page and its layout files only (for the app's data: minutes, not a print)
+if (!args.includes('--no-pdf')) await pg.pdf({ path: pdf, timeout: 0, width: '210mm', height: '297mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
 await browser.close();
-console.log(`wrote ${pdf}`);
+console.log(args.includes('--no-pdf') ? `wrote ${out}/layout.json (no PDF)` : `wrote ${pdf}`);

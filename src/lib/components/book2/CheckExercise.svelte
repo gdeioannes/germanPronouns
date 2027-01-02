@@ -17,6 +17,7 @@
 		ex,
 		n,
 		was = null,
+		paper = false,
 		german = false,
 		saved = null,
 		listenHref = null,
@@ -26,6 +27,8 @@
 		n: number;
 		/** The number this exercise had in the edition before the newest, when it differs: shown small, with that edition. */
 		was?: { n: number; edition: number } | null;
+		/** Only paper can check this one (a word search): its number and instruction, and where the answers are. */
+		paper?: boolean;
 		german?: boolean;
 		/** The last result, shown until the reader checks again. */
 		saved?: { right: number; total: number } | null;
@@ -90,7 +93,8 @@
 			{/if}
 		</span>
 	{:else if m === 'open'}
-		<span class="verdict open">{german ? 'Deine eigene Antwort' : t('Your own answer')}</span>
+		{@const eg = results![i].eg}
+		<span class="verdict open">{#if eg}<span>{german ? 'Zum Beispiel:' : t('For example:')} <b lang={bk.w.lang}>{eg}</b></span>{:else}{german ? 'Deine eigene Antwort' : t('Your own answer')}{/if}</span>
 	{/if}
 {/snippet}
 
@@ -101,9 +105,9 @@
 			<h3 id="{uid}-title" lang={bk.w.lang}>{ex.title}</h3>
 			<p class="how">{@html rich(ex.instruction)}</p>
 		</div>
-		{#if score}
+		{#if score?.total}
 			<span class="score" class:full={score.right === score.total}>{score.right}/{score.total}</span>
-		{:else if saved}
+		{:else if saved?.total}
 			<span class="score last" title="Last time">{saved.right}/{saved.total}</span>
 		{/if}
 	</header>
@@ -115,13 +119,23 @@
 
 	{#if ex.image}<img class="ex-img" src="/img/{ex.image}.webp" alt="" loading="lazy" />{/if}
 
+	<!-- What the printed exercise gives to read first: a chat, a short text, the word box. -->
+	{#if ex.intro?.length}
+		<div class="intro" class:one={ex.intro.length === 1} lang={bk.w.lang}>{#each ex.intro as line, j (j)}<p>{@html rich(line)}</p>{/each}</div>
+	{/if}
+
 	<ol class="items {ex.kind}" class:short class:checked={!!results} lang={bk.w.lang}>
 		{#if ex.kind === 'write'}
 			{#each ex.items as it, i (i)}
 				<li>
-					<label><span class="prompt">{@html rich(it.prompt)}</span>
-						<input type="text" bind:value={answers[i]} disabled={!!results} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label={label(it.prompt)} />
-					</label>
+					{#if !it.answer && it.eg}
+						<!-- A sentence to say aloud: nothing to type, one good answer after the check. -->
+						<span class="prompt">{@html rich(it.prompt)}</span>
+					{:else}
+						<label><span class="prompt">{@html rich(it.prompt)}</span>
+							<input type="text" bind:value={answers[i]} disabled={!!results} autocomplete="off" autocapitalize="off" spellcheck="false" aria-label={label(it.prompt)} />
+						</label>
+					{/if}
 					{@render verdict(i)}
 				</li>
 			{/each}
@@ -192,9 +206,14 @@
 		{/if}
 	</ol>
 
-	{#if ex.kind === 'colour'}
+	{#if paper}
+		<p class="note" lang={lang.current}>{german ? 'Das prüft nur das Papier: Vergleich mit den Lösungen hinten in deinem Buch.' : t('Only paper can mark this one: check it with the answers at the back of your book.')}</p>
+	{:else if ex.kind === 'colour'}
 		<p class="note" lang={lang.current}>{t('Check your picture against each sentence: this one only paper can mark.')}</p>
 	{:else if results}
+		{#if ex.kind === 'gaps' && ex.model && results.every((r) => r.mark === 'open')}
+			<p class="note model"><span>{german ? 'Zum Beispiel:' : t('For example:')}</span> <b lang={bk.w.lang}>{ex.model}</b></p>
+		{/if}
 		<button type="button" class="btn ghost" onclick={again}><Icon name="repeat" size="1em" /> {german ? 'Noch einmal' : t('Try again')}</button>
 	{:else}
 		<button type="button" class="btn" onclick={check}>{german ? 'Prüfen' : t('Check')}</button>
@@ -487,6 +506,35 @@
 		font: inherit;
 		font-size: 0.8rem;
 		cursor: pointer;
+	}
+	/* What the paper gives to read first: the chat's lines, a short text, the word box. */
+	.intro {
+		margin: 0.7rem 0 0.2rem 2.45rem;
+		padding: 0.6rem 0.8rem;
+		border-inline-start: 3px solid var(--accent, var(--navy));
+		background: var(--accent-tint, #f4f1ea);
+		border-radius: 0 6px 6px 0;
+		font-family: var(--serif, inherit);
+		line-height: 1.5;
+	}
+	.intro p {
+		margin: 0;
+	}
+	.intro p + p {
+		margin-top: 0.3rem;
+	}
+	.intro.one {
+		font-family: inherit;
+		font-weight: 600;
+	}
+	@media (max-width: 43.99rem) {
+		.intro {
+			margin-inline-start: 0;
+		}
+	}
+	.note.model b {
+		font-weight: 600;
+		color: var(--ink);
 	}
 	.note {
 		color: var(--ink-muted);

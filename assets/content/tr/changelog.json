@@ -1,6 +1,6 @@
 {
 	"2027-01-01|New year, new books: all twelve redesigned and rewritten": {
-		"of": "3is4y7",
+		"of": "10lszwp",
 		"title": "Yeni yıl, yeni kitaplar: on iki kitabın hepsi yeniden tasarlandı ve yeniden yazıldı",
 		"items": [
 			"A1.1'den C2.2'ye on iki Almanca kitabının hepsi yıla yeni bir baskıyla başlıyor. Her bölüm artık hep aynı sırayla on iki sayfa: yerin bir fotoğrafı, aynı fotoğraf ve üzerine iğnelenmiş kelimeler, bir hikâye, iki dilbilgisi sayfası, gerçek bir belge, üç alıştırma sayfası, bir kelime sayfası, bir yazma sayfası ve bölümü kapatan bir sayfa.",
@@ -11,8 +11,7 @@
 			"A1 ve A2 kitapları eskisi gibi altı dilde: İngilizce, Türkçe, Arapça, Ukraynaca, Fransızca ve İspanyolca. B1'den itibaren kitaplar Almanca açıklar. Hepsi hâlâ ücretsiz PDF, kayıt gerekmez.",
 			"Sayfalardaki kodlar eskisiyle aynı ses kayıtlarını ve alıştırmaları açar. Sitedeki “Çevrimiçi oku” şimdilik hâlâ önceki sayfa düzenini gösteriyor: yeni kitap PDF'tir.",
 			"Eski bir kitabın çıktısının ortasında mısın? Devam et: her kitabın bir önceki baskısı, kitabın kendi sayfasında “Önceki baskı” altında ücretsiz indirilebilir. Hangisinin sende olduğunu öğrenmek için herhangi bir sayfanın altına bak: baskı orada yazar (örneğin “Ed. 7”). Yeni kitaplarda da kapakta ve her sayfada yazar.",
-			"Uygulamadaki bölüm sayfaları artık her alıştırmayı yeni kitapta basılı numarasıyla gösteriyor. Önceki baskıda numara farklıysa altında küçük yazıyla durur (“Ed. 7: 2”); böylece hangi çıktıyla çalışırsan çalış alıştırmanı bulursun. Yayından önce bir program yeni kitaplardaki her kodu hedefine kadar izledi: 32 kitapta 6.139 kod.",
-			"Nasıl yapıldı: yapay zekâ ile yazıldı ve sayfa düzeni yapıldı (Claude Fable 5.2). Ardından her kitabı ikinci bir yapay zekâ okuyucusu (Claude Sonnet) iki kez okudu ve her sayfanın düzeni, her dilde kontrol edildi. Bu baskıları hiçbir insan düzeltmen okumadı: bir hata bulursan lütfen bize bildir."
+			"Uygulamadaki bölüm sayfaları artık yeni kitapları sayfa sayfa izliyor: basılı her alıştırma orada basılı numarasıyla yer alıyor, yeni alıştırmalar da orada kontrol edilebiliyor. Önceki baskıda numara farklıysa altında küçük yazıyla durur (“Ed. 7: 2”); böylece hangi çıktıyla çalışırsan çalış alıştırmanı bulursun. Yayından önce bir program yeni kitaplardaki her kodu hedefine kadar izledi: 32 kitapta 6.139 kod."
 		],
 		"link": {
 			"href": "/books",
@@ -20,26 +19,24 @@
 		}
 	},
 	"2027-01-01|Every book chapter has its own conversation": {
-		"of": "a44kt9",
+		"of": "1geigoj",
 		"title": "Kitabın her bölümünün artık kendi konuşması var",
 		"items": [
 			"Kitaptaki bir bölümün konuşma kutusu sizi bir alıştırmaya gönderir: orada bir istemi kendi yapay zekâ asistanınıza kopyalar ve konuşursunuz. Şimdiye kadar aynı kitabın birkaç bölümü tek bir alıştırmayı paylaşıyordu, bu yüzden istem kelimesi kelimesine aynıydı: A2.1 kitabında 3, 5, 6, 7 ve 11. bölümlerin hepsi hafta sonunuzla başlıyordu.",
 			"Artık bu bölümlerin her birinin, bölümün yeri ve dil bilgisi üzerine kendi konuşması var: A1.1'den C2.2'ye on iki Almanca kitabında 117 konuşma.",
 			"Konuşma alıştırmasında yeni bir satır görürsünüz: “Kitap bölümü”. Bölümünüze dokunun, istem o bölümün konuşmasına dönüşür.",
 			"Kitabınızda basılı kodlar çalışmaya devam ediyor. Alıştırmayı eskisi gibi açarlar, bölümünüzü orada seçersiniz.",
-			"Bunu Instagram'da soran öğrenciye teşekkürler.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2)."
+			"Bunu Instagram'da soran @rammoushah'a teşekkürler."
 		]
 	},
 	"2026-12-29|Writing corrections that say why": {
-		"of": "z2u341",
+		"of": "bgms54",
 		"title": "Nedenini söyleyen yazma düzeltmeleri",
 		"items": [
 			"Bir yazma alıştırmasında, kendi yapay zekâ asistanına bir düzeltme isteği kopyalarsın. Bu istek yenilendi. Artık her düzeltme, nedeniyle birlikte birkaç sözcükle gelir; böylece “mit den Freund” ifadesinin yalnızca yanlış olduğunu değil, neden “mit dem Freund” olması gerektiğini de görürsün.",
 			"Puan artık üç bölüm hâlinde gelir: Görev (40 puan), Doğruluk (40 puan) ve Çeşitlilik (20 puan). Puanların nereye gittiğini görürsün; uygulama da asistanın toplamına güvenmek yerine bunları kendisi toplar.",
 			"Daha uzun bir metin daha çok düzeltme alır: A1’de 4, C1 ve C2’de 8’e kadar. Önceden her seviyede 4 idi.",
-			"Uygulama artık her düzeltmeyi metninle karşılaştırır. Hiç yazmadığın sözcükleri alıntılayan bir düzeltme dışarıda bırakılır ve üzerinde çalışacakların listesine kaydedilmez.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2)."
+			"Uygulama artık her düzeltmeyi metninle karşılaştırır. Hiç yazmadığın sözcükleri alıntılayan bir düzeltme dışarıda bırakılır ve üzerinde çalışacakların listesine kaydedilmez."
 		]
 	},
 	"2026-12-29|From a book straight into practice, and a matching game for countries": {
@@ -52,71 +49,66 @@
 		]
 	},
 	"2026-12-20|Print just the chapter you need": {
-		"of": "i23j5m",
+		"of": "jpae4l",
 		"title": "Yalnızca ihtiyacın olan bölümü yazdır",
 		"items": [
 			"Kitaptaki Yazdır düğmesi artık kâğıtta ne istediğini soruyor: baktığın bölüm, işaretlediğin birkaç bölüm ya da kitabın tamamı. Bir bölüm yüzü hayli aşan sayfa yerine bir düzine kadar sayfa tutuyor; bu haftanın dersi artık koca bir mürekkep kartuşuna mal olmuyor.",
 			"Sayfalar kitaptaki hâliyle çıkıyor: aynı sayfa numaraları, aynı sayfa kodları. Böylece kitabın sonundaki cevaplar ve uygulama yine uyuyor. “Cevapları ekle”yi işaretlersen doğru cevap sayfası bölümle birlikte yazdırılır.",
 			"Kâğıdın iki yüzüne mi yazdırıyorsun? Tek bir işaret başa boş bir sayfa koyar; kâğıtları zımbaladığında büyük fotoğraf ile kelimeleri yine karşı karşıya kalır.",
-			"Bilgisayarda, uygulamadaki her bölüm sayfasında seni doğrudan oraya götüren yeni bir “Bu bölümü yazdır” düğmesi var.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2)."
+			"Bilgisayarda, uygulamadaki her bölüm sayfasında seni doğrudan oraya götüren yeni bir “Bu bölümü yazdır” düğmesi var."
 		]
 	},
 	"2026-12-20|Two-sided printing that works like the book": {
-		"of": "n4rfm",
+		"of": "15ijjv5",
 		"title": "Kitaptaki gibi çift taraflı yazdırma",
 		"items": [
 			"Bir bölümü kâğıdın iki yüzüne yazdırmak artık Yazdır panelinde açık bir seçim: “Tek yüzüne” ya da “İki yüzüne”. Eskiden altta, gözden kaçması kolay küçük bir kutu vardı.",
 			"İki yüzüne yazdırınca ilk kâğıt boş sayfa değil, bir başlık sayfası: bölümün adı ve sayfaları, aynı sayfaların uygulamada nerede olduğu. Çoğu beyaz kâğıt ve gri yazı, yani çok az mürekkep harcar; bölümü zımbaladığında kapak olur.",
 			"Onun sayesinde her bölümü açan büyük fotoğraf ve kelimeleri, kitaptaki gibi karşılıklı sayfalara düşer.",
-			"Panel, yazıcı penceresinde ne seçeceğini de söylüyor: çift taraflı, uzun kenardan çevirerek. Kısa kenardan çevirirsen arka sayfaların hepsi ters çıkar.",
-			"Nasıl yapıldı: yapay zekâyla (Claude Opus 5.5)."
+			"Panel, yazıcı penceresinde ne seçeceğini de söylüyor: çift taraflı, uzun kenardan çevirerek. Kısa kenardan çevirirsen arka sayfaların hepsi ters çıkar."
 		]
 	},
 	"2026-12-19|The matching game fits on one screen": {
-		"of": "8obhpn",
+		"of": "c6pdws",
 		"title": "Eşleştirme oyunu tek ekrana sığıyor",
 		"items": [
 			"Eşleştirme oyunu artık bir seferde en fazla 8 çift gösteriyor; böylece tahtanın tamamı ekrana sığıyor ve eşini bulmak için yukarı aşağı kaydırman gerekmiyor.",
-			"9 kelimelik bir alıştırma yine hepsini oynatıyor: tahtayı bitirdiğinde, sonraki tahta dışarıda kalan kelimeyle başlıyor.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Opus 5.5)."
+			"9 kelimelik bir alıştırma yine hepsini oynatıyor: tahtayı bitirdiğinde, sonraki tahta dışarıda kalan kelimeyle başlıyor."
 		]
 	},
 	"2026-12-17|The book opens on the page you need": {
-		"of": "ob9nne",
+		"of": "ojcup1",
 		"title": "Kitap, ihtiyacın olan sayfada açılıyor",
 		"items": [
 			"Bir alıştırmadaki küçük “Kitap · böl. 3” etiketi artık kitabın, çalıştığın konuyu açıklayan sayfasını açıyor. Şimdiye kadar bölümde alıştırmanın geçtiği ilk sayfayı, çoğu zaman kelimelerin olduğu fotoğraflı sayfayı açıyordu: modal fiiller kendi dil bilgisi sayfasında değil, orada açılıyordu. Bazı alıştırmalar yanlış bölümü bile açıyordu.",
 			"Sayfa, telefonda da okunabilecek bir boyutta açılıyor. Alıştırma sayfanın bir kısmına aitse o kısım çerçeveli kalıyor ve sen okurken “Alıştırmaya dön” üstte duruyor.",
 			"Telefonda, Uygulama tarafında bir bölümün bütün sayfaları artık aynı anda ekranda. Sonrakini bulmak için satırı yana kaydırman gerekmiyor.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Opus 5.5). Bir betik 735 bağlantının hepsini izledi ve hepsi kendi sayfasına ulaşıyor: 276 tanesi tam yeri işaretliyor, diğerleri sayfayı baştan açıyor. Telefon ve bilgisayar boyutlarında denendi, henüz gerçek bir telefonda denenmedi."
+			"Bir betik 735 bağlantının hepsini izledi ve hepsi kendi sayfasına ulaşıyor: 276 tanesi tam yeri işaretliyor, diğerleri sayfayı baştan açıyor. Telefon ve bilgisayar boyutlarında denendi, henüz gerçek bir telefonda denenmedi."
 		]
 	},
 	"2026-12-17|Book chapters that read like the book": {
-		"of": "9x8ck",
+		"of": "1tte6co",
 		"title": "Kitap gibi okunan bölümler",
 		"items": [
 			"Sitedeki bir kitap bölümü artık kâğıttaki gibi düzenlendi, her seferinde bir sayfa: kelimeler, okuma, dil bilgisi, günlük hayattan okuma, alıştırmalar ve artık neler yapabildiğini gösteren son sayfa. Kaydır, okları kullan ya da listeden bir sayfa seç.",
 			"Dil bilgisi sayfaları tabloları ve örnekleriyle eksiksiz burada. Önceden yalnızca alıştırmaları vardı.",
 			"Kelimeler sayfasında, duymak ve çoğulunu ve anlamını görmek için fotoğraftaki bir kelimeye dokun.",
-			"Alıştırmalar basılı olanlara benziyor: bir kelimeyi daire içine alıyorsun ya da çizginin üzerine yazıyorsun, kontrol de yeşil ve kırmızıyla geliyor. Dinleme alıştırmasının kayıt için kendi düğmesi var.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude)."
+			"Alıştırmalar basılı olanlara benziyor: bir kelimeyi daire içine alıyorsun ya da çizginin üzerine yazıyorsun, kontrol de yeşil ve kırmızıyla geliyor. Dinleme alıştırmasının kayıt için kendi düğmesi var."
 		]
 	},
 	"2026-12-17|Say it: more time, and a clear result": {
-		"of": "4m4luq",
+		"of": "vz5fhe",
 		"title": "Söyle: daha çok zaman ve net bir sonuç",
 		"items": [
 			"Konuşma alıştırmalarında bir ifade artık %60'tan itibaren geçiyor. Puanını ve küçük bir hatadan sonra duyulan kelimeyle doğru kelimeyi görüyorsun. Son ekran geçtiğin ifadeleri sayıyor.",
 			"Bu ifadeyi geçince ya da üç denemeden sonra sonraki ifadeye geçiyorsun. Mikrofon yoksa ya da tarayıcın konuşmayı anlayamıyorsa yine devam edebilirsin: kimse takılıp kalmıyor.",
 			"Mikrofon sana daha çok zaman tanıyor. Cümlenin içinde durabilirsin ve son kelimelerin artık kesilmiyor. Android'de artık dinlerken kayıt yapmıyor; bu, seni duymasını engelleyebiliyordu.",
 			"Saatler, fiyatlar ve sayılar, tarayıcın nasıl yazarsa yazsın sayılıyor. “halb zehn” de: 9:30 olarak gelse bile doğru.",
-			"Bir düzeltme: yardım metni hiçbir şeyin cihazından çıkmadığını söylüyordu. Kaydın cihazında kalıyor, ama konuşmayı anlamak için tarayıcın kendi çevrim içi hizmetini kullanabilir. Yardım metni artık bunu söylüyor.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude)."
+			"Bir düzeltme: yardım metni hiçbir şeyin cihazından çıkmadığını söylüyordu. Kaydın cihazında kalıyor, ama konuşmayı anlamak için tarayıcın kendi çevrim içi hizmetini kullanabilir. Yardım metni artık bunu söylüyor."
 		]
 	},
 	"2026-12-16|Your route, and practice made for you": {
-		"of": "b10xbd",
+		"of": "1o3a3s9",
 		"title": "Rotan ve sana özel alıştırma",
 		"items": [
 			"Bir alıştırma yaptıktan sonra kursun ana sayfasının üst kısmı sana göre düzenlenir. Solda Rotan: seviye, kitabındaki bölümlerden geçen bir yürüyüş yolu gibi gösterilir. Her alıştırma bir duraktır, geride bıraktıklarının üzerinde madalyaların durur; nerede olduğunu söyleyen tek bir kart ve tek bir Başla düğmesi de burada. Kartta bölümün konu aldığı yerin bir fotoğrafı durur; “Bu bölümün kuralları” kitaptaki bölümün dilbilgisi sayfasını açar.",
@@ -125,16 +117,16 @@
 			"Tur, cümlenin ya da kelimenin kendisi için sayılır; bu yüzden daha önce yanlış yaptığın bir cümleyi ilk bakışta doğru bilirsen listeden çıkar. Geldiği alıştırmaların serileri ve madalyaları değişmez.",
 			"Turların altında Kelimelerin: şimdiye kadar kaç kelimeyle karşılaştığın, kaçını bildiğin, kaçının tekrar edilmesi gerektiği ve kaçını henüz denemediğin; bunlardan dördü kelime kartlarındaki gibi gösterilir, birine dokunursan sesini dinlersin.",
 			"İki kursta da var, Almanca ve İngilizce, sitenin her dilinde. Siteye yeni gelen biri yine fotoğrafları ve Başla düğmesini görür: rota ilk alıştırmayla birlikte belirir.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Opus 5.5 ve Claude Fable 5.1). Bundan önce sekiz tasarım çizildi, yedisi reddedildi; seri sayacı yok, hiçbir şey kilitli değil."
+			"Bundan önce sekiz tasarım çizildi, yedisi reddedildi; seri sayacı yok, hiçbir şey kilitli değil."
 		]
 	},
 	"2026-12-16|This page, in your language": {
-		"of": "rbvfmz",
+		"of": "asq3l6",
 		"title": "Bu sayfa artık senin dilinde",
 		"items": [
 			"Yenilikler sayfası artık Türkçe, Arapça, Ukraynaca, Fransızca ve İspanyolca okunabiliyor: Kasım 2026’dan bu yana olan her şey. Daha eski kayıtlar İngilizce kalıyor; nerede başladıklarını bir satır gösteriyor.",
 			"Sayfayı menüde Hakkında’nın altında ve her sayfanın en altında bulursun. Bundan sonra her yeni kayıt bu dillerin hepsinde gelecek.",
-			"Nasıl yapıldı: yapay zekâ çevirdi (Claude Sonnet ajanları), yapay zekâ kontrol etti (Claude Opus 5.5): her kaydı bir betikle, her dilin bir bölümünü de okuyarak. Kulağına tuhaf gelen bir şey olursa lütfen bize söyle."
+			"Kulağına tuhaf gelen bir şey olursa lütfen bize söyle."
 		]
 	},
 	"2026-12-16|Two small things put right": {
@@ -154,27 +146,25 @@
 		]
 	},
 	"2026-12-14|Book pages: Read it. Hear it. Speak it. Check it.": {
-		"of": "1kbvcmh",
+		"of": "190w3fr",
 		"title": "Kitap sayfaları: Oku. Dinle. Konuş. Kontrol et.",
 		"items": [
 			"Her kitabın sayfası artık kitapla uygulamanın birlikte ne yaptığını dört fiille söylüyor: kitapta oku; ücretsiz uygulamada dinle, konuş ve kontrol et. Bu dört fiil kapaktaki yuvarlak bir mührün üzerinde de duruyor.",
 			"İndirme düğmesinin yanındaki yeni “1. bölümü uygulamada dene” düğmesi, kitabın ilk bölümünü uygulamada açar.",
 			"Uygulamayı anlatan bölüm artık konuşmayı da anıyor: sesin ardından tekrar et, sonra bölüm hakkında kendi yapay zekânla konuş. Kelime kartlarıyla ilgili satır ona yer açmak için çıkarıldı; kelime kartlarının kendisi uygulamada duruyor.",
-			"Birkaç yanlış cevaptan sonra çıkan küçük ipucu (“Hatalara zaman ayır”) kaldırıldı: gösterildiği 54 seferin 40’ında kapatılmıştı. Alıştırma yanlış cevaptan sonra yine bekliyor ve düğme hâlâ Ayarlar’da.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude)."
+			"Birkaç yanlış cevaptan sonra çıkan küçük ipucu (“Hatalara zaman ayır”) kaldırıldı: gösterildiği 54 seferin 40’ında kapatılmıştı. Alıştırma yanlış cevaptan sonra yine bekliyor ve düğme hâlâ Ayarlar’da."
 		]
 	},
 	"2026-12-12|The home page: the app and the books, side by side": {
-		"of": "1vy4192",
+		"of": "r05rf5",
 		"title": "Ana sayfa: uygulama ve kitaplar yan yana",
 		"items": [
 			"Ana sayfadaki ilk fotoğrafta artık iki düğme var: biri kurs uygulamasını, öbürü kitapları açıyor. Telefonda düğmeler fotoğrafın üzerinde duruyor.",
-			"İngilizce kursunun ana sayfası da Almanca kursununkiyle aynı başlığa sahip: Monument Valley’den Minnesota’daki bir göle kadar, kaydırarak geçeceğin altı fotoğraf; her biri kursun sana verdiği bir şeyi gösteriyor.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2)."
+			"İngilizce kursunun ana sayfası da Almanca kursununkiyle aynı başlığa sahip: Monument Valley’den Minnesota’daki bir göle kadar, kaydırarak geçeceğin altı fotoğraf; her biri kursun sana verdiği bir şeyi gösteriyor."
 		]
 	},
 	"2026-12-12|The card deck deals what you are ready for": {
-		"of": "qjwu8o",
+		"of": "1wm1301",
 		"title": "Kart destesi, hazır olduğun şeyleri dağıtıyor",
 		"items": [
 			"Deste eskiden bir seviyenin tamamını karıştırıyordu; bu yüzden yeni başlayan biri, kullandığı dilbilgisini görmeden önce bir okuma metniyle karşılaşabiliyordu. Artık her alıştırma hangi alıştırmaların üzerine kurulduğunu biliyor ve o alıştırmaların ne kadarını bitirdiysen o kadar sık karşına çıkıyor: hiçbiri bitmemişse nadiren, hepsi bitmişse her zaman.",
@@ -183,7 +173,7 @@
 			"Daha fazla çeşit: gösterecek başka bir tür varken aynı türden iki kart arka arkaya gelmez; görüp oynamadığın bir kart da geri dönmeden önce birkaç el bekler.",
 			"Hiçbir şey kilitli değil. Her alıştırma, tüm alıştırmaların listesinde hâlâ açık; başladığın bir alıştırma da asla desteden çıkarılmaz.",
 			"Nasıl kontrol edildi: simülasyonla; henüz gerçek öğrenenlerle denenmedi. Kurs başına 200 sanal yeni başlayan, her biri 30 alıştırma oynadı. Önceden bu 30 alıştırmanın yaklaşık 14’ünde, dayandığı alıştırmaların yarısından azı bitmişti; şimdi bu sayı bir ile iki arasında.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2 ve Claude Opus 5.5). Hangi alıştırmanın hangisine dayandığını gösteren liste, her alıştırmanın konularından üretildi."
+			"Hangi alıştırmanın hangisine dayandığını gösteren liste, her alıştırmanın konularından üretildi."
 		]
 	},
 	"2026-12-11|English for Spanish speakers: a second course, A1 to A2": {
@@ -206,23 +196,21 @@
 		]
 	},
 	"2026-12-09|Old documents typed out, and every quick check in German": {
-		"of": "2sr7eq",
+		"of": "vyyk3f",
 		"title": "Eski belgeler yazıya döküldü ve her hızlı kontrol Almanca",
 		"items": [
 			"B1.1’den C2.2’ye kitaplardaki 23 gerçek eski belgenin (1932’den bir kira sözleşmesi, 1818’den bir arama ilanı, 1914’ten bir gazete, el yazısıyla bir şiir ve daha fazlası) metni artık fotoğrafın altında bugünün harfleriyle yazılı; Fraktur ya da eski el yazısı sana yeniyse de okuyabilirsin. Sekiz kitap yeniden basıldı.",
-			"B1’den C2’ye her kuralın ardından gelen hızlı kontroller artık tamamen Almanca. 286 tanesi hâlâ İngilizceydi; İngilizcesi (ya da senin dilin), açıklamanın geri kalanı gibi İngilizce düğmesinin arkasında.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2; beş çeviri Claude Sonnet ajanlarıyla)."
+			"B1’den C2’ye her kuralın ardından gelen hızlı kontroller artık tamamen Almanca. 286 tanesi hâlâ İngilizceydi; İngilizcesi (ya da senin dilin), açıklamanın geri kalanı gibi İngilizce düğmesinin arkasında."
 		]
 	},
 	"2026-12-09|Max's story fits together, and the counts are right": {
-		"of": "ubmcga",
+		"of": "1j3qh3p",
 		"title": "Max’in hikâyesi birbirine oturdu ve sayılar doğru",
 		"items": [
 			"A1.1 dinleme metni “Max stellt sich vor”da Max artık, kitaplardaki gibi, Münih’te öğrenci değil Hamburg’da bir ofiste çalışıyor. Kayıt, sorular, resim ve beş çevirinin hepsi buna uydu.",
 			"B2.1 home-office çizgi romanında Max, orada yaşamak yerine üç haftalığına Portekiz’den çalışıyor; her kitapta Hamburg’da yaşıyor. B2.1, 7. baskı olarak yeniden basıldı ve o satır yeniden kaydedildi.",
 			"Kitabın “Uygulamada” notları artık gerçek soru sayısını veriyor: her okuma ve dinleme metni her denemede 8 soru soruyor, sonraki deneme başka sorular soruyor. Uygulama sayfasında gösterilen boyut da 8 diyor.",
-			"Üç dikte girişi (A2.1, A2.2, B1.1) on beş cümle diyordu; bir tur on cümledir ve cümleler otuzluk bir havuzdan gelir; girişler artık bunu söylüyor.",
-			"Nasıl yapıldı: yapay zekâ ile (Claude Fable 5.2)."
+			"Üç dikte girişi (A2.1, A2.2, B1.1) on beş cümle diyordu; bir tur on cümledir ve cümleler otuzluk bir havuzdan gelir; girişler artık bunu söylüyor."
 		]
 	},
 	"2026-12-09|Every mistake explained, also at the end of a run": {
@@ -237,13 +225,12 @@
 		]
 	},
 	"2026-12-08|Every book and every exercise read again": {
-		"of": "3yqk9y",
+		"of": "18poyu0",
 		"title": "Her kitap ve her alıştırma yeniden okundu",
 		"items": [
 			"Kursun tamamı satır satır yeniden okundu: 501 alıştırmanın hepsi, kelime desteleri ve A1.1’den C2.2’ye on iki kitap; sonra sohbetler, Ja oder Nein, hikâyeler ve kelime listeleri. Yaklaşık 330 satır değişti: Almanca ifadeler, okuma metinlerindeki olgular ve tarihler, örneğiyle uyuşmayan açıklamalar ve cevap anahtarları.",
 			"Beş çeviri (Türkçe, Arapça, Ukraynaca, Fransızca, İspanyolca) bir betikle İngilizceyle satır satır karşılaştırıldı. Yaklaşık 220 satır güncellendi; bunların arasında İspanyolca kitap tabloları ve paragrafları birbirine karışmış okuma metinleri var.",
-			"Kitaplar yeniden basıldı: A1.1 ve A1.2 7. baskı, A2.1, A2.2, B2.1, B2.2, C1.1 ve C1.2 6. baskı, B1.1 ve B1.2 5. baskı. C2.1 ve C2.2 değişiklikleri 5. baskılarında taşıyor. Hangi baskıya sahip olduğun her sayfanın alt bilgisinde yazıyor.",
-			"Nasıl yapıldı: yapay zekâ ile. Claude Fable 5.2 Almanca ve İngilizce metni okudu ve değişiklikleri yaptı; çeviriler betikle kontrol edildi, baştan sona okunmadı."
+			"Kitaplar yeniden basıldı: A1.1 ve A1.2 7. baskı, A2.1, A2.2, B2.1, B2.2, C1.1 ve C1.2 6. baskı, B1.1 ve B1.2 5. baskı. C2.1 ve C2.2 değişiklikleri 5. baskılarında taşıyor. Hangi baskıya sahip olduğun her sayfanın alt bilgisinde yazıyor."
 		]
 	},
 	"2026-12-08|Pronomen starts with a matching game": {

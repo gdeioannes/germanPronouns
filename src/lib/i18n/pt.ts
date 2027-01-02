@@ -3955,4 +3955,7 @@ export const PT: Record<string, string> = {
 	"New year, new books": "Ano novo, livros novos",
 	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "Os doze livros de alemão têm uma edição nova: um design novo e 1.870 exercícios novos para fazer com caneta.",
 	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Design novo e exercícios novos: cada capítulo refeito em doze páginas, com cerca de treze exercícios novos para fazer com caneta.",
+	"Page {n}": "Página {n}",
+	"Only paper can mark this one: check it with the answers at the back of your book.": "Este exercício só pode ser corrigido no papel: compare com as respostas no final do seu livro.",
+	"These online pages still show the edition before. The PDF is the new one: new design, new exercises.": "Estas páginas online ainda mostram a edição anterior. O PDF é a nova edição: novo design, novos exercícios.",
 };

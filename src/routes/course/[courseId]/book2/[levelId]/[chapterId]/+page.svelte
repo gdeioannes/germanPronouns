@@ -37,10 +37,13 @@
 		chapterParts,
 		checksKey,
 		parseChecks,
-		printedId,
+		printedFolios,
+		printedParts,
 		type ChapterChecks,
-		type PartId
+		type PartId,
+		type PrintedPage
 	} from '$lib/domain/bookStudy';
+	import { lang } from '$lib/i18n/lang.svelte';
 	import type { PageData } from './$types';
 	import { inLangChapter } from '$lib/i18n/content.svelte';
 	import BookAppSwitch from '$lib/components/book2/BookAppSwitch.svelte';
@@ -57,8 +60,23 @@
 	const c = $derived(W.reader === 'en' || W.reader === 'pt' || W.reader === 'ar' ? inLangChapter(data.chapter, data.level, data.courseId) : data.chapter);
 	const german = $derived(!!c.german);
 	const english = $derived(!hidesEnglish(data.level, data.courseId));
-	const parts = $derived(chapterParts(c, W));
+	// The German book as printed since January 2027 (tool/book3/app.mjs): every printed page's
+	// exercises under their printed numbers. In a second language the new exercises come
+	// from that language's own printing (the A books), loaded when first needed.
+	const printsIn = import.meta.glob<Record<string, PrintedPage[]>>('/assets/content/book3/app/??_?.??.json', { import: 'default' });
+	const printFile = $derived(`/assets/content/book3/app/${data.level.toLowerCase().replace('.', '_')}.${lang.current}.json`);
+	let printIn = $state<{ file: string; all: Record<string, PrintedPage[]> } | null>(null);
+	$effect(() => {
+		const file = printFile;
+		if (!data.print || !printsIn[file] || printIn?.file === file) return;
+		void printsIn[file]().then((all) => (printIn = { file, all }));
+	});
+	const print = $derived(data.print ? ((printIn?.file === printFile ? printIn.all[data.chapter.id] : null) ?? data.print) : null);
+	const folios = $derived(print ? printedFolios(print) : null);
+	const folio = (id: string) => folios?.[id] ?? data.pages[id];
+	const parts = $derived(print ? printedParts(c, print, W) : chapterParts(c, W));
 	const exerciseParts = $derived(parts.filter((p) => p.exercises.length));
+	const moreList = $derived(parts.find((p) => p.id === 'mehr')?.exercises ?? []);
 	const total = $derived(exerciseParts.reduce((n, p) => n + p.exercises.length, 0));
 	const courseHref = $derived(`/course/${data.courseId}`);
 	const bookHref = $derived(`${courseHref}/book2/${data.level}`);
@@ -349,10 +367,18 @@
 	{/if}
 {/snippet}
 
+<!-- A part that holds more than one printed page says where each page begins. -->
+{#snippet onPage(list: { page?: number }[], i: number)}
+	{#if list[i].page && list[i].page !== list[i - 1]?.page && list.some((e) => e.page !== list[0].page)}
+		<p class="on-page"><span>{german ? `Seite ${list[i].page}` : t('Page {n}', { n: list[i].page ?? 0 })}</span></p>
+	{/if}
+{/snippet}
+
 {#snippet exercises(id: PartId)}
-	{#each parts.find((p) => p.id === id)?.exercises ?? [] as e (e.key)}
-		{@const now = data.printed?.[printedId(e.key)]}
-		<CheckExercise ex={e.ex} n={now ?? e.n} was={now && now !== e.n && data.earlierEdition ? { n: e.n, edition: data.earlierEdition } : null} {german} listenHref={listenHref(e.ex)} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
+	{@const list = parts.find((p) => p.id === id)?.exercises ?? []}
+	{#each list as e, i (e.key)}
+		{@render onPage(list, i)}
+		<CheckExercise ex={e.ex} n={e.n} was={e.was && data.earlierEdition ? { n: e.was, edition: data.earlierEdition } : null} paper={e.paper} {german} listenHref={listenHref(e.ex)} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 	{/each}
 {/snippet}
 
@@ -372,7 +398,7 @@
 	{/if}
 	<footer class="foot">
 		<span><b>{c.n}</b> · <span lang={W.lang}>{c.title}</span> · <i lang={W.lang}>{c.world}</i></span>
-		<span class="folio tnum">{data.pages[id]}</span>
+		<span class="folio tnum">{folio(id)}</span>
 	</footer>
 	<!-- A plain row, not a <nav>: it repeats under every page, and ten landmarks
 	     with one name drown out the chapter's tabs (axe landmark-unique). -->
@@ -444,7 +470,7 @@
 					{@const st = id === 'ende' ? null : partStats[id]}
 					{@const full = !!st?.n && st.done === st.n}
 					<a href="#{id}" class:full aria-current={id === view ? 'page' : undefined} onclick={() => (listOpen = false)}>
-						<span class="folio tnum">{data.pages[id]}</span>
+						<span class="folio tnum">{folio(id)}</span>
 						<span lang={W.lang}>{viewTitle(id)}</span>
 						{#if st?.n}<small class="tnum">{#if full}<Icon name="check" size="1em" stroke={3} />{/if}{st.done}/{st.n}</small>{/if}
 					</a>
@@ -620,7 +646,8 @@
 							</div>
 						{/each}
 					</div>
-					{#each parts.find((p) => p.id === 'mehr')?.exercises ?? [] as e (e.key)}
+					{#each moreList as e, i (e.key)}
+						{@render onPage(moreList, i)}
 						{#if e.ex === m.write.task}
 							<div class="write">
 								<h3 class="strip-title">{german ? 'Schreiben' : t('Schreiben · write')}</h3>
@@ -632,8 +659,7 @@
 								{#if english && m.write.model.en}<details class="en-text"><summary>{t('English')}</summary><p>{m.write.model.en}</p></details>{/if}
 							</div>
 						{/if}
-						{@const now = data.printed?.[printedId(e.key)]}
-						<CheckExercise ex={e.ex} n={now ?? e.n} was={now && now !== e.n && data.earlierEdition ? { n: e.n, edition: data.earlierEdition } : null} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
+						<CheckExercise ex={e.ex} n={e.n} was={e.was && data.earlierEdition ? { n: e.was, edition: data.earlierEdition } : null} paper={e.paper} {german} listenHref={listenHref(e.ex)} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 					{/each}
 					{#if m.write.checklist?.length}
 						<div class="checklist">
@@ -854,6 +880,10 @@
 	.learn > :global(*) { min-width: 0; }
 	.learn :global(thead:not(:has(th))) { display: none; }
 	.check-rule { margin: 1.8rem 0 1.4rem; border: 0; border-top: 1.5px solid var(--accent); }
+	/* Where the next printed page begins, inside a part that holds several. */
+	.on-page { display: flex; align-items: center; gap: 0.7rem; margin: 2.4rem 0 1.4rem; color: var(--accent-ink); font-size: var(--step--1); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+	.on-page::before, .on-page::after { content: ''; flex: 1; border-top: 1.5px solid var(--accent); }
+	.on-page:first-child { margin-top: 0.4rem; }
 
 	/* -- notes on the page ----------------------------------------------------------- */
 	.fact { margin-top: 2rem; padding: 0.8rem 1rem 0.9rem; border-inline-start: 4px solid var(--accent); border-start-end-radius: 6px; border-end-end-radius: 6px; background: var(--accent-tint); font-size: 0.95rem; }

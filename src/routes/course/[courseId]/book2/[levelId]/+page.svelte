@@ -678,6 +678,10 @@
 			<a class="back-link" href={back.href}><Icon name="arrowLeft" size="1em" /> {back.label}</a>
 			<span class="book-title"><strong lang={W.lang}>{book.title}</strong> · <span lang={W.lang}>{book.subtitle}</span> · <span>{t('{n} chapters', { n: book.chapters.length })}</span></span>
 		</div>
+		<!-- The German books were redesigned in January 2027 (tool/book3, PDF only): these pages are still the edition before. -->
+		{#if data.book.courseId === 'de_cert_a1' && !fromQuiz}
+			<p class="older-note">{de ? 'Diese Online-Seiten zeigen noch die vorige Auflage. Das PDF ist die neue: neues Design, neue Übungen.' : t('These online pages still show the edition before. The PDF is the new one: new design, new exercises.')} <a href={pdfHref} download>{t('Download the PDF')}</a></p>
+		{/if}
 		<div class="dl-bar" class:from-quiz={fromQuiz} bind:this={bar} bind:offsetHeight={barHeight}>
 			{#if fromQuiz}
 				<!-- The title row above scrolls away with the landing: the way back stays in the bar. -->
@@ -1172,6 +1176,9 @@
 
 	/* The title page of a two-sided print: white paper, thin lines, grey type. */
 	.print-title { display: none; }
+	.older-note { margin: 0 auto 0.6rem; padding: 0.55rem 0.9rem; max-width: 60rem; border-inline-start: 3px solid var(--accent, #c9683b); background: #fbf3df; border-radius: 0 6px 6px 0; font-size: var(--step--1); line-height: 1.45; }
+	.older-note a { font-weight: 700; white-space: nowrap; }
+	@media print { .older-note { display: none; } }
 	@media print {
 		.print-title {
 			display: flex;

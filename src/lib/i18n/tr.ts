@@ -3593,4 +3593,7 @@ export const TR: Record<string, string> = {
 	"New year, new books": "Yeni yıl, yeni kitaplar",
 	"All twelve German books have a new edition: a new design and 1,870 new exercises for pen and paper.": "On iki Almanca kitabının hepsinin yeni baskısı var: yeni bir tasarım ve kalemle yapılacak 1.870 yeni alıştırma.",
 	"New design and new exercises: every chapter rebuilt over twelve pages, with about thirteen new exercises for pen and paper.": "Yeni tasarım ve yeni alıştırmalar: her bölüm on iki sayfada yeniden kuruldu, kalemle yapılacak yaklaşık on üç yeni alıştırmayla.",
+	"Page {n}": "Sayfa {n}",
+	"Only paper can mark this one: check it with the answers at the back of your book.": "Bunu yalnızca kâğıt üzerinde kontrol edebilirsin: kitabının sonundaki cevaplarla karşılaştır.",
+	"These online pages still show the edition before. The PDF is the new one: new design, new exercises.": "Bu çevrim içi sayfalar hâlâ bir önceki baskıyı gösteriyor. PDF yeni baskı: yeni tasarım, yeni alıştırmalar.",
 };
