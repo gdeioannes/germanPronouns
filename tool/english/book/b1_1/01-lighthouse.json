@@ -8,7 +8,7 @@
 	"accent": "terracotta",
 	"quiz": "en_b1_1_pp_continuous",
 	"listenQuiz": "en_b1_1_listen_lighthouse",
-	"speakQuiz": "en_b1_1_speak_weak_forms",
+	"speakQuiz": "en_b1_1_speak_check",
 	"appQuizzes": {
 		"woerter": [
 			{
@@ -1430,7 +1430,25 @@
 		}
 	},
 	"speak": {
-		"intro": "Abre el código y cuenta en voz alta cuánto llevas haciendo algo y desde cuándo: I've been living here since…."
+		"intro": "Abre el código y cuenta en voz alta cuánto llevas haciendo algo y desde cuándo: I've been living here since….",
+		"focus": {
+			"mode": "conversation",
+			"topic": "Cuánto tiempo llevo haciendo algo y desde cuándo: mi ciudad, mi trabajo, mis estudios, mis aficiones.",
+			"material": "Hazme preguntas con How long, una por una: How long have you been living in your city? How long have you been working or studying there? How long have you been learning English? What have you been doing this week? Después de cada respuesta pregunta por el resultado (How many books have you read this year? How many countries have you visited?), para que yo distinga I've been reading de I've read. Al final pregúntame qué llevo esperando desde hace tiempo.",
+			"points": [
+				"Present perfect continuous para lo que sigue ahora: I've been living here since 2019. I've been waiting for an hour.",
+				"for + un periodo, since + un punto en el tiempo: for two years, since Monday",
+				"I've been reading (la actividad) frente a I've read three books (el resultado)"
+			],
+			"words": [
+				"how long",
+				"for",
+				"since",
+				"lately",
+				"all day",
+				"so far"
+			]
+		}
 	},
 	"listen": {
 		"intro": "Walt, un jubilado, lleva doce años de voluntario en un faro del lago Michigan."

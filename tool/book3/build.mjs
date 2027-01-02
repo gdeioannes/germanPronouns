@@ -898,6 +898,7 @@ for (const r of rep) if (r.k === 0 || r.k < 0.7 || r.k > 1.9) console.log(`page 
 console.log(rep.map((r) => `${r.name}=${r.k}(${r.n ?? 0})`).join(' '));
 writeFileSync(`${out}/book.txt`, await pg.evaluate(() => [...document.querySelectorAll('.page')].map((p) => `===== page ${p.dataset.p} (${p.dataset.name}) =====\n${p.innerText}`).join('\n\n')));
 const pdf = flag('--pdf', `${out}/book.pdf`);
-await pg.pdf({ path: pdf, width: '210mm', height: '297mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
+// no time limit: a 170-page book takes longer than the default 30 s on a busy machine
+await pg.pdf({ path: pdf, timeout: 0, width: '210mm', height: '297mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
 await browser.close();
 console.log(`wrote ${pdf}`);

@@ -1153,7 +1153,7 @@
 				}
 			},
 			"listen": {
-				"intro": "A dictation: hear fifteen sentences in the Perfekt and type each one. Listen for the helper at the start (habe, hat, bin) and write the participle with its ge-."
+				"intro": "A dictation: hear ten sentences a round in the Perfekt and type each one. Listen for the helper at the start (habe, hat, bin) and write the participle with its ge-."
 			},
 			"speak": {
 				"intro": "A weekend in twelve sentences: hear each line and say it after the voice. Then say your own weekend, with haben or sein in second place and the participle at the end."
@@ -4320,9 +4320,9 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_a2_1_sprechen_kurzcheck",
+						"quiz": "quest_a2_1_dativ_artikel",
 						"for": "Übung 5 · Was passt?",
-						"note": "A short spoken check on the Perfekt with your own AI assistant."
+						"note": "More dem, der, den in short sentences."
 					}
 				],
 				"mehr": [
@@ -15762,11 +15762,6 @@
 						"quiz": "quest_a2_1_indefinitpronomen",
 						"for": "Übung 6 · alle or alles?",
 						"note": "More man, jemand, nichts, checked as you type."
-					},
-					{
-						"quiz": "quest_a2_1_sprechen_dialog",
-						"for": "Übung 7 · Say the opposite",
-						"note": "Talk about what you did with your own AI assistant, out loud."
 					}
 				],
 				"mehr": [
@@ -16517,7 +16512,8 @@
 							"answer": "Woche"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_a2_1_hoeren_reise"
 				},
 				{
 					"title": "Why?",

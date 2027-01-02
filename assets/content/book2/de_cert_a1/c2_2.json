@@ -1429,9 +1429,9 @@
 						"note": "Noch mehr Andeutungen."
 					},
 					{
-						"quiz": "quest_c2_2_hoeren_lesung",
+						"quiz": "quest_c2_2_lesen_capstone",
 						"for": "Übung 2 · Das Fenster um neun",
-						"note": "Die Lesung noch einmal, in der App."
+						"note": "Die Erzählung noch einmal, in der App: Lies und beantworte die Fragen."
 					}
 				],
 				"uebungen-2": [
@@ -5366,7 +5366,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c2_2_wissenschaftssprache",
 			"listenQuiz": "quest_c2_2_hoeren_fachvortrag",
-			"speakQuiz": "quest_c2_2_sprechen_analyse",
+			"speakQuiz": "quest_c2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -6143,7 +6143,24 @@
 				"intro": "Ein Fachvortrag über das Gedächtnis. Markiere jedes Signalwort (gilt heute als überholt · Vielmehr · Daraus ergibt sich) und skizziere den Aufbau in drei Zeilen."
 			},
 			"speak": {
-				"intro": "Analysiere etwas mit dem Tutor. Annehmen, folgern, schließen. Versuch, nie ich zu sagen."
+				"intro": "Analysiere etwas mit dem Tutor. Annehmen, folgern, schließen. Versuch, nie ich zu sagen.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Analysing an observation in the language of research, without saying ich.",
+					"material": "Ask me to choose something I have observed and want to analyse: how people behave in a waiting room, on a train, in a meeting, online. Ask, one question at a time: Was lässt sich beobachten? Wovon ist auszugehen? Was folgt daraus? Was lässt sich daraus schließen, und was nicht? Each time I say ich, stop me and ask for the impersonal form (Es ist davon auszugehen, dass … Daraus lässt sich schließen, dass …). End by asking for a conclusion in one sentence, with a caution.",
+					"points": [
+						"Impersonal research language: Es ist davon auszugehen, dass … Es lässt sich feststellen, dass …",
+						"Assuming, inferring, concluding: annehmen, folgern, schließen; demnach, folglich, mithin"
+					],
+					"words": [
+						"die Beobachtung",
+						"annehmen",
+						"folgern",
+						"schließen auf",
+						"der Befund",
+						"vorbehaltlich"
+					]
+				}
 			},
 			"canDo": [
 				"einen Satz schreiben, der seinen Autor verbirgt",
@@ -10692,7 +10709,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c2_2_schreiben_eroerterung",
 			"listenQuiz": "quest_c2_2_hoeren_capstone",
-			"speakQuiz": "quest_c2_2_sprechen_streitgespraech",
+			"speakQuiz": "quest_c2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -11415,7 +11432,24 @@
 				"intro": "Eine Podiumsdiskussion über künstliche Intelligenz und Arbeit. Achte darauf, wie die Gäste widersprechen und einräumen (Das bestreite ich gar nicht. Aber …), und sag danach, wer am überzeugendsten argumentiert hat und warum."
 			},
 			"speak": {
-				"intro": "Debatte mit dem Tutor: lange Sätze oder kurze? Dann tausch die Seite und vertritt das Gegenteil."
+				"intro": "Debatte mit dem Tutor: lange Sätze oder kurze? Dann tausch die Seite und vertritt das Gegenteil.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "A debate in good form: long sentences or short ones? Then change sides.",
+					"material": "Scene: a debating evening in a parliament hall. You are my opponent, Frau Dr. Seidel; we use Sie. The motion: Good German needs long sentences. Round 1: I argue for the motion and you argue against it, sharply but in form; object to my strongest point and let me answer. Round 2: we change sides, and I now argue the opposite with the same force. Your role: keep your turns short, contradict in form (Da irren Sie sich. Das Gegenteil ist der Fall.), and ask once for my weightiest objection. End by asking which side I really hold.",
+					"points": [
+						"Contradicting in form: Da irren Sie sich gewaltig. Dem muss ich entschieden widersprechen.",
+						"Building an argument: der gewichtigste Einwand, zwar … jedoch, daraus folgt"
+					],
+					"words": [
+						"die These",
+						"der Einwand",
+						"widersprechen",
+						"einräumen",
+						"entkräften",
+						"das Gegenteil"
+					]
+				}
 			},
 			"canDo": [
 				"höflich, aber bestimmt widersprechen",
@@ -12028,9 +12062,9 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_c2_2_hoeren_lesung",
+						"quiz": "quest_c2_2_dach_varianten",
 						"for": "Übung 5 · Finde den Fehler",
-						"note": "Eine Lesung: Der Koffer. Hör zu und beantworte 8 Fragen."
+						"note": "Noch mehr Varianten: Österreich, Schweiz, Deutschland."
 					}
 				],
 				"mehr": [
@@ -13266,7 +13300,7 @@
 			"accent": "sage",
 			"quiz": "quest_c2_2_rezension_redemittel",
 			"listenQuiz": "quest_c2_2_lesen_lyrik",
-			"speakQuiz": "quest_c2_2_sprechen_analyse",
+			"speakQuiz": "quest_c2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -14024,7 +14058,24 @@
 				"intro": "Zwei komische Gedichte und ein Kommentar, vorgelesen. Hör zweimal: einmal auf die Reime, einmal auf die Deutung. Wovon handeln die Gedichte, und als was kann man die Ameisen lesen?"
 			},
 			"speak": {
-				"intro": "Analysiere das Gedicht mit dem Tutor. Worum geht es, und wofür könnte es stehen? Dann trag es vor."
+				"intro": "Analysiere das Gedicht mit dem Tutor. Worum geht es, und wofür könnte es stehen? Dann trag es vor.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Reading a short poem closely: what it says and what it could stand for.",
+					"material": "Ask me to read aloud or describe a short German poem I know, for example the one about the two ants in this chapter. Then ask, one question at a time: Worum geht es auf den ersten Blick? Wofür könnten die Ameisen stehen? Welches Wort trägt das Gedicht? Is it a warning, a joke, or both? Ask me to hedge each reading (Das lässt sich als … deuten. Man könnte darin … sehen.) and to give one piece of evidence from the text for it. End by asking me to recite two lines with the stress where I hear the meaning.",
+					"points": [
+						"Hedged interpretation: Das lässt sich als Warnung deuten. Man könnte darin … sehen.",
+						"Evidence from the text: Dafür spricht, dass … Das zeigt sich an …"
+					],
+					"words": [
+						"deuten",
+						"die Deutung",
+						"stehen für",
+						"das Bild",
+						"die Pointe",
+						"vortragen"
+					]
+				}
 			},
 			"canDo": [
 				"rezensieren, mit den richtigen Wendungen",
@@ -14584,7 +14635,7 @@
 			"accent": "blue",
 			"quiz": "quest_c2_2_wortschatz",
 			"listenQuiz": "quest_c2_2_lesen_capstone",
-			"speakQuiz": "quest_c2_2_sprechen_analyse",
+			"speakQuiz": "quest_c2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -15278,7 +15329,24 @@
 				"intro": "Der letzte Text des Kurses, vorgelesen: eine Großmutter, die jeden Abend das Fenster öffnet. Hör ihn einmal ohne Pause und sag danach, was zwischen den Zeilen steht."
 			},
 			"speak": {
-				"intro": "Analysiere mit dem Tutor etwas, das dir wichtig ist. Sag dann, was du jemandem in seiner ersten Deutschwoche sagen würdest."
+				"intro": "Analysiere mit dem Tutor etwas, das dir wichtig ist. Sag dann, was du jemandem in seiner ersten Deutschwoche sagen würdest.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Looking back: something that matters to me, and what I would tell someone in their first week of German.",
+					"material": "Ask me to name something that matters to me: a place, a habit, a sentence, a person. Ask, one question at a time: Was ist es? Warum gerade das? Was steht zwischen den Zeilen, wenn Sie davon erzählen? Ask me to say one point twice, once with du and once with Sie, and to say what changes. Then ask the last question of the book: Was würden Sie jemandem in seiner ersten Deutschwoche sagen? Ask for three pieces of advice, one of them in a single short sentence.",
+					"points": [
+						"Du or Sie, and what the choice says between the lines",
+						"Advice and looking back: Ich würde ihm raten, … Hätte ich das früher gewusst, …"
+					],
+					"words": [
+						"zwischen den Zeilen",
+						"der Rat",
+						"rückblickend",
+						"die Einbürgerung",
+						"ankommen",
+						"dazugehören"
+					]
+				}
 			},
 			"canDo": [
 				"zwischen du, Sie und der Hamburger Art wählen",

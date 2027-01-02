@@ -177,7 +177,13 @@ export function buttonStrings(quiz) {
 /** { path: English } for one book chapter, word meanings and reading translations included. */
 export function chapterStrings(chapter) {
 	const out = {};
-	for (const [p, s, k] of leaves(chapter)) if (wanted(k, s)) out[p] = s;
+	// speak.focus.material and .words are instructions for the learner's AI, never shown:
+	// they stay as written. The topic and the points are on the exercise screen, so
+	// every one of them goes to the translator, also a line the word test misses.
+	for (const [p, s, k] of leaves(chapter)) {
+		if (/^speak\.focus\.(material|words)\b/.test(p)) continue;
+		if (wanted(k, s) || /^speak\.focus\.(topic|points|criteria)\b/.test(p)) out[p] = s;
+	}
 	completeChoices(chapter, out);
 	completeTables(chapter, out);
 	completeBookBlocks(chapter, out);

@@ -135,6 +135,7 @@
  "grammar[1].blocks[2].rows[0][2]": "Aachen",
  "grammar[1].blocks[2].rows[2][1]": "Martha",
  "grammar[1].blocks[2].rows[3][1]": "Samuel",
+ "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "grammar[1].blocks[2].rows[4][1]": "Zacharias",
  "grammar[1].blocks[2].rows[4][2]": "Zwickau",
  "grammar[1].blocks[2].note": "Au téléphone, dites le mot, pas la lettre : M wie München. Les deux listes sont comprises.",
@@ -225,7 +226,6 @@
  "more.words[2].items[7].en": "masculin · féminin",
  "more.use.title": "Mayas Formular",
  "more.use.instruction": "Qu'est-ce qui va dans quelle case ? Reliez chaque case du formulaire à ce que Maya y écrit.",
- "more.use.left[3]": "Geburtsort",
  "more.use.right[0]": "kanadisch",
  "more.use.right[2]": "Maya",
  "more.use.right[4]": "Tremblay",
@@ -243,6 +243,10 @@
  "more.write.checklist[2]": "*Sie*, pas du : c'est un inconnu",
  "listen.intro": "Une dictée : des phrases courtes sur une personne, lues lentement, et chaque ligne de la scène au Bürgeramt. Écrivez les phrases, puis vérifiez-les avec le corrigé.",
  "speak.intro": "Ouvrez le code et épelez au tuteur votre nom, votre rue et votre ville, lettre par lettre, puis à la manière du téléphone. Il vous épelle un nom et vous l'écrivez.",
+ "speak.focus.topic": "Au bureau d'enregistrement : épeler mon nom, ma rue et ma ville, et donner les informations pour un formulaire.",
+ "speak.focus.points[0]": "L'alphabet, avec ä, ö, ü et ß",
+ "speak.focus.points[1]": "Ich buchstabiere: M – A – Y – A.",
+ "speak.focus.points[2]": "Les mots des formulaires : Familienname, Vorname, Adresse",
  "canDo[0]": "dire l'alphabet allemand, avec les six lettres déguisées",
  "canDo[1]": "épeler mon nom et ma rue, simplement et à la manière du téléphone",
  "canDo[2]": "écrire ä, ö, ü, ß, et ae, oe, ue, ss quand je ne peux pas",
@@ -263,7 +267,6 @@
  "grammar[1].blocks[2].rows[1][1]": "Berta",
  "grammar[1].blocks[2].rows[1][2]": "Berlin",
  "grammar[1].blocks[2].rows[2][2]": "München",
- "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "reading.tasks[0].title": "Richtig oder falsch?",
  "reading.tasks[1].title": "Das Formular",
  "grammar[0].blocks[0].title": "Das Alphabet",
@@ -299,5 +302,6 @@
  "document.tasks[1].title": "Dein Formular",
  "practise[4].title": "Am Telefon",
  "more.recall.title": "Weißt du noch?",
- "more.write.task.title": "Dein Anruf"
+ "more.write.task.title": "Dein Anruf",
+ "more.use.left[3]": "Geburtsort"
 }

@@ -19,7 +19,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_a1_1_pronomen",
 			"listenQuiz": "quest_a1_1_hoeren_vorstellung",
-			"speakQuiz": "quest_a1_1_sprechen_vorstellung",
+			"speakQuiz": "quest_a1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -1328,7 +1328,7 @@
 						{
 							"before": "Er wohnt in",
 							"after": ".",
-							"answer": "München"
+							"answer": "Hamburg"
 						},
 						{
 							"before": "Er ist",
@@ -1787,7 +1787,25 @@
 				}
 			},
 			"speak": {
-				"intro": "Open the code and introduce yourself to the tutor: name, country, city, language. It asks the four questions back, with du and then with Sie. Three minutes."
+				"intro": "Open the code and introduce yourself to the tutor: name, country, city, language. It asks the four questions back, with du and then with Sie. Three minutes.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Saying hello and introducing myself: my name, my country, my city, my language.",
+					"material": "Greet me (Hallo!) and ask the four questions one at a time, with du: Wie heißt du? Woher kommst du? Wo wohnst du? Was sprichst du? After my four answers, let me ask you the same four questions back. Then do one more round with Sie: Wie heißen Sie? Woher kommen Sie? Wo wohnen Sie? Keep every sentence very short.",
+					"points": [
+						"Ich heiße …, ich komme aus …, ich wohne in …, ich spreche …",
+						"Questions with wie, woher, wo, was, and du or Sie"
+					],
+					"words": [
+						"heißen",
+						"kommen",
+						"wohnen",
+						"sprechen",
+						"woher",
+						"wo",
+						"wie"
+					]
+				}
 			},
 			"canDo": [
 				"say hello and goodbye at any time of day",
@@ -1808,7 +1826,7 @@
 			"accent": "mustard",
 			"quiz": "quest_a1_1_zahlen",
 			"listenQuiz": "quest_a1_1_hoeren_zahlen",
-			"speakQuiz": "quest_a1_1_sprechen_zahlen",
+			"speakQuiz": "quest_a1_1_sprechen_kurzcheck",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -3492,7 +3510,25 @@
 				"intro": "The market seller calls out the prices of the day, and every line of the Späti scene is read aloud. Listen twice, then write the prices without looking."
 			},
 			"speak": {
-				"intro": "Open the code and say numbers to the tutor: it says a price or a phone number, you repeat it, then it asks for yours. Three minutes."
+				"intro": "Open the code and say numbers to the tutor: it says a price or a phone number, you repeat it, then it asks for yours. Three minutes.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Numbers out loud in a late-night shop: prices and phone numbers.",
+					"material": "Five rounds, one at a time. Rounds 1 to 3: say one price slowly (for example: Das kostet drei Euro fünfzig) and ask me to say it back; then ask Was kostet das? about a second price that you write in digits (2,80 €), so that I say it in words. Rounds 4 and 5: say a phone number two digits at a time and ask me to repeat it, then ask Wie ist deine Telefonnummer? Stay between 0 and 100.",
+					"points": [
+						"Numbers from 0 to 100: einundzwanzig, not zwanzigeins",
+						"Prices: drei Euro fünfzig, with no word for the comma"
+					],
+					"words": [
+						"null",
+						"zwanzig",
+						"einundzwanzig",
+						"fünfzig",
+						"hundert",
+						"der Euro",
+						"die Telefonnummer"
+					]
+				}
 			},
 			"canDo": [
 				"count to a hundred",
@@ -3510,7 +3546,7 @@
 			"accent": "sage",
 			"quiz": "quest_a1_1_zahlen_gross",
 			"listenQuiz": "quest_a1_1_hoeren_zahlen",
-			"speakQuiz": "quest_a1_1_sprechen_zahlen",
+			"speakQuiz": "quest_a1_1_sprechen_kurzcheck",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -5186,7 +5222,25 @@
 				}
 			},
 			"speak": {
-				"intro": "Open the code and read the prices aloud to the tutor: it says a price, you say it back, then it asks for one of its own. Three minutes."
+				"intro": "Open the code and read the prices aloud to the tutor: it says a price, you say it back, then it asks for one of its own. Three minutes.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Buying food at a market stall: asking the price and saying how much I want.",
+					"material": "Scene: a stall at the Viktualienmarkt in Munich. You are the seller; I am the customer. Greet me and ask Was möchten Sie? I ask the price of three things (Was kostet ein Kilo Äpfel? Was kosten die Tomaten?) and you answer with a price that I repeat. I order with Ich möchte … and a quantity (ein Kilo, zwei Stück, ein Brot). At the end say the total and ask Sonst noch etwas?",
+					"points": [
+						"Was kostet …? Was kosten …? and the answer as a price",
+						"Ich möchte … with a quantity: ein Kilo Äpfel, zwei Brötchen"
+					],
+					"words": [
+						"der Apfel, die Äpfel",
+						"die Tomate",
+						"das Brot",
+						"der Käse",
+						"ein Kilo",
+						"ein Stück",
+						"möchten"
+					]
+				}
 			},
 			"canDo": [
 				"ask what something costs and understand the answer",
@@ -7005,9 +7059,9 @@
 						"note": "Three flags, three stories: read and answer 8 questions."
 					},
 					{
-						"quiz": "quest_a1_1_sprechen_kurzcheck",
+						"quiz": "quest_a1_1_sprechen_dialog",
 						"for": "Übung 6 · Meine Familie",
-						"note": "A short spoken check with your own AI assistant: numbers and introducing yourself."
+						"note": "A short conversation about you with your own AI assistant, out loud."
 					}
 				],
 				"mehr": [
@@ -8393,7 +8447,7 @@
 				}
 			},
 			"listen": {
-				"intro": "Max introduces his family and his dog, and every line of the birthday is read aloud. Listen, then say your own family out loud: name, age, one thing each has."
+				"intro": "Max introduces himself and his dog, and every line of the birthday is read aloud. Listen, then say your own family out loud: name, age, one thing each has."
 			},
 			"speak": {
 				"intro": "Open the code and tell the tutor about your family: three people, their ages, and the colour of something each one owns. Three minutes.",
@@ -10060,9 +10114,9 @@
 						"note": "Places you only hear: listen and answer."
 					},
 					{
-						"quiz": "quest_a1_1_sprechen_kurzcheck",
+						"quiz": "quest_a1_1_sprechen_dialog",
 						"for": "Übung 6 · Say it in German",
-						"note": "A short spoken check with your own AI assistant: numbers and introducing yourself."
+						"note": "A short conversation about you with your own AI assistant, out loud."
 					}
 				],
 				"mehr": [
@@ -11400,7 +11454,7 @@
 			"accent": "sage",
 			"quiz": "quest_a1_1_laender",
 			"listenQuiz": "quest_a1_1_hoeren_vorstellung",
-			"speakQuiz": "quest_a1_1_sprechen_vorstellung",
+			"speakQuiz": "quest_a1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -12791,7 +12845,25 @@
 				"intro": "Max introduces himself, and every line at gate B 42 is read aloud. Listen for the countries and languages, then say your own: Ich komme aus …, ich spreche …"
 			},
 			"speak": {
-				"intro": "Open the code and tell the tutor where you are from, what you speak and where your city lies. Then it names a country and you say the language. Three minutes."
+				"intro": "Open the code and tell the tutor where you are from, what you speak and where your city lies. Then it names a country and you say the language. Three minutes.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Countries and languages: where I am from, what I speak, and where my city lies.",
+					"material": "Ask me, one question at a time: Woher kommst du? Was sprichst du? Wo liegt deine Stadt: im Norden, im Süden, im Osten oder im Westen? Then play a short game, five rounds: name a country (Frankreich, Spanien, die Türkei, Italien, Polen) and ask Was spricht man in …? I answer with the language. Finish by asking which languages my friends speak.",
+					"points": [
+						"Ich komme aus …, with der Türkei, der Schweiz, den USA",
+						"Country and language: Frankreich, Französisch; im Norden, im Süden"
+					],
+					"words": [
+						"das Land",
+						"die Sprache",
+						"Deutsch",
+						"Französisch",
+						"Spanisch",
+						"der Norden",
+						"der Süden"
+					]
+				}
 			},
 			"canDo": [
 				"say where I come from, with aus and the right article",
@@ -15673,7 +15745,7 @@
 			"accent": "sage",
 			"quiz": "quest_a1_1_wortbildung",
 			"listenQuiz": "quest_a1_1_lesen_dasbinich",
-			"speakQuiz": "quest_a1_1_sprechen_vorstellung",
+			"speakQuiz": "quest_a1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -17031,7 +17103,24 @@
 				"intro": "Lena's text, and every line of the Baumarkt. Listen for the long words and say them back in their two halves."
 			},
 			"speak": {
-				"intro": "Open the code and tell the tutor what you need for three jobs at home. Then it says a long word and you take it apart."
+				"intro": "Open the code and tell the tutor what you need for three jobs at home. Then it says a long word and you take it apart.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Building long words from short ones, at the DIY store.",
+					"material": "First ask me what I need for three small jobs at home: Was brauchst du für das Regal? Für die Lampe? Für die Tür? I answer with Ich brauche … Then play a word game, six rounds: say one long word (der Haustürschlüssel, die Küchenlampe, der Schreibtisch, das Bücherregal, die Kaffeemaschine, der Baumarkt) and ask Welche Wörter sind das? I take it apart and say the article of the whole word. Last, ask for the woman's word: der Lehrer, und die Frau?",
+					"points": [
+						"Word + word = new word, and the last word gives the article: die Küche + die Lampe = die Küchenlampe",
+						"-in makes a woman: der Lehrer, die Lehrerin"
+					],
+					"words": [
+						"das Regal",
+						"die Lampe",
+						"der Schlüssel",
+						"der Baumarkt",
+						"brauchen",
+						"die Lehrerin"
+					]
+				}
 			},
 			"canDo": [
 				"make the female form of a job or a nationality",

@@ -27,7 +27,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c1_1_bildung",
 			"listenQuiz": "quest_c1_1_lesen_replikation",
-			"speakQuiz": "quest_c1_1_sprechen_darstellen",
+			"speakQuiz": "quest_c1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -71,9 +71,9 @@
 						"note": "Warum wir Musik mögen: der Text in der App, mit 8 Fragen."
 					},
 					{
-						"quiz": "quest_c1_1_lesen_saetze_einordnen",
+						"quiz": "quest_c1_1_hoeren_vortrag_detail",
 						"for": "Übung 5 · Aufmerksamkeit, bitte",
-						"note": "Aufmerksamkeit als Währung: Ordne die Sätze in den Text ein."
+						"note": "Der Vortrag über die Aufmerksamkeit noch einmal: Hör zu und beantworte die Fragen."
 					}
 				],
 				"uebungen-2": [
@@ -945,7 +945,24 @@
 				"intro": "Ein Essay darüber, warum sich viele Experimente der Psychologie nicht wiederholen ließen. Der Text wird dir vorgelesen. Achte auf Sätze ohne Handelnde (… sind vorab festzulegen) und sag danach, was 2015 herauskam."
 			},
 			"speak": {
-				"intro": "Stell dem Tutor ein Thema gegliedert vor: erst den Plan, dann die Punkte. Er merkt, wenn du dich verlierst."
+				"intro": "Stell dem Tutor ein Thema gegliedert vor: erst den Plan, dann die Punkte. Er merkt, wenn du dich verlierst.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Presenting a study in a clear order: the question, the method, the findings, the limits.",
+					"material": "Ask me to present a study or a piece of research I know (or one I make up) in three minutes. First ask for my plan in one sentence (Wie gliedern Sie Ihren Vortrag?). Then let me speak, and after each part ask one short question: Was war die Fragestellung? Wie groß war die Stichprobe? Was ist der zentrale Befund? Wo liegen die Grenzen? If I leave my plan, stop me and ask where we are. At the end ask me to sum up what the author claims, in two sentences and in my own words.",
+					"points": [
+						"The words of a study: die Hypothese, die Stichprobe, der Befund, die Methode, die Schlussfolgerung",
+						"Reporting a position: Der Autor vertritt die Auffassung, dass … Die Studie kommt zu dem Ergebnis, dass …"
+					],
+					"words": [
+						"die Fragestellung",
+						"die Hypothese",
+						"die Stichprobe",
+						"der Befund",
+						"belegen",
+						"die Schlussfolgerung"
+					]
+				}
 			},
 			"canDo": [
 				"den Wortschatz der Forschung nutzen",
@@ -4611,9 +4628,9 @@
 				],
 				"uebungen-1": [
 					{
-						"quiz": "quest_c1_1_hoeren_bologna",
+						"quiz": "quest_c1_1_sprechen_grafik",
 						"for": "Übung 2 · Studierende und Geld",
-						"note": "Eine Podiumsdiskussion zum Studium: Hör zu und beantworte die Fragen."
+						"note": "Die Grafik noch einmal, laut: Hör jeden Satz und sprich ihn nach."
 					}
 				],
 				"uebungen-2": [
@@ -6137,7 +6154,7 @@
 			"subtitle": "Nomen + Funktionsverb (ein fast leeres Verb) und alle Ersatzformen des Passivs",
 			"accent": "terracotta",
 			"quiz": "quest_c1_1_funktionsverbgefuege",
-			"listenQuiz": "quest_c1_1_hoeren_podiumsdiskussion",
+			"listenQuiz": "quest_c1_1_hoeren_gutenberg",
 			"speakQuiz": "quest_c1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
@@ -7078,7 +7095,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Eine Podiumsdiskussion. Achte auf Wendungen mit Funktionsverb und nenne jeweils das einfache Verb darin."
+				"intro": "Eine Vorlesung über Gutenberg. Achte auf Wendungen mit Funktionsverb (zur Anwendung kommen, in Betracht ziehen) und nenne jeweils das einfache Verb darin."
 			},
 			"speak": {
 				"intro": "Besprich mit dem Tutor ein Arbeitsthema: erst wie Frau Dr. Stark es sagen würde, dann wie Max es schreiben würde.",
@@ -9250,7 +9267,7 @@
 			"accent": "sage",
 			"quiz": "quest_c1_1_attribute",
 			"listenQuiz": "quest_c1_1_hoeren_vortrag_detail",
-			"speakQuiz": "quest_c1_1_sprechen_darstellen",
+			"speakQuiz": "quest_c1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -9294,9 +9311,9 @@
 						"note": "Noch mehr Attribute."
 					},
 					{
-						"quiz": "quest_c1_1_hoeren_vortrag_detail",
+						"quiz": "quest_c1_1_diktat_nominalstil",
 						"for": "Übung 2 · Gehört?",
-						"note": "Der Vortrag noch einmal, in der App."
+						"note": "Das Diktat noch einmal, in der App: Hör zu und schreib."
 					}
 				],
 				"uebungen-2": [
@@ -10200,7 +10217,24 @@
 				"intro": "Ein Vortrag voller Einzelheiten. Achte auf die langen Nomengruppen und sag, worum es wirklich geht: Finde den Kopf."
 			},
 			"speak": {
-				"intro": "Stell dem Tutor einen Lieblingsgegenstand vor, gegliedert wie ein Etikett: Was ist es, woher kommt es, woraus ist es, was ist besonders? Dann einmal ohne Partizip."
+				"intro": "Stell dem Tutor einen Lieblingsgegenstand vor, gegliedert wie ein Etikett: Was ist es, woher kommt es, woraus ist es, was ist besonders? Dann einmal ohne Partizip.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Presenting a favourite object like a museum label, with long noun groups and participles.",
+					"material": "Ask me to choose an object I like and to present it like a label in a museum. Ask, one question at a time: Was ist es? Woher kommt es? Woraus ist es gemacht? Was ist besonders daran? Ask me to pack two of my answers into one long noun group (die aus dem 19. Jahrhundert stammende Uhr meiner Großmutter) and to open one sentence with a participle (In Berlin angekommen, …). Then ask me to say the same two sentences again without a participle, as ordinary relative clauses.",
+					"points": [
+						"Long noun groups with a participle in front of the noun: die in Ägypten gefundene Büste",
+						"Participle clauses and how to unfold them: In Berlin angekommen, … = Als sie in Berlin ankam, …"
+					],
+					"words": [
+						"der Gegenstand",
+						"stammen aus",
+						"bestehen aus",
+						"das Etikett",
+						"die Sammlung",
+						"erwerben"
+					]
+				}
 			},
 			"canDo": [
 				"den Kopf einer langen Nomengruppe finden",
@@ -10841,9 +10875,9 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_c1_1_sprechen_kurzcheck",
+						"quiz": "quest_c1_1_tempuswahl",
 						"for": "Übung 4 · Erzähl es schriftlich",
-						"note": "Ein kurzer Sprech-Check mit deinem KI-Assistenten."
+						"note": "Die richtige Zeit für Erzählung und Bericht, sofort korrigiert."
 					}
 				],
 				"mehr": [
@@ -12166,7 +12200,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c1_1_adverbialsaetze",
 			"listenQuiz": "quest_c1_1_lesen_sprache",
-			"speakQuiz": "quest_c1_1_sprechen_darstellen",
+			"speakQuiz": "quest_c1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -12217,9 +12251,9 @@
 						"note": "Noch mehr Adverbialsätze, Teil II."
 					},
 					{
-						"quiz": "quest_c1_1_sprechen_darstellen",
+						"quiz": "quest_c1_1_nominalisierung",
 						"for": "Übung 6 · Als Nomengruppe",
-						"note": "Strukturiert darstellen, laut."
+						"note": "Vom Satz zur Nomengruppe: Nominalisierung, sofort korrigiert."
 					}
 				],
 				"mehr": [
@@ -13037,7 +13071,24 @@
 				"intro": "Ein Essay zur Frage, ob man in einer anderen Sprache anders denkt. Der Text wird dir vorgelesen. Frag jeden Nebensatz: Wann? Warum? Unter welcher Bedingung? Trotz wessen?"
 			},
 			"speak": {
-				"intro": "Stell dem Tutor eine neue Erfindung vor. Was kann sie, wie, und was passiert, sollte sie versagen?"
+				"intro": "Stell dem Tutor eine neue Erfindung vor. Was kann sie, wie, und was passiert, sollte sie versagen?",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Presenting a new invention: what it can do, how, what for, and what happens should it fail.",
+					"material": "Ask me to present an invention, real or made up, as if I worked at a research institute. Ask, one question at a time: Was kann die Erfindung? Wie funktioniert sie? Wozu dient sie? Unter welcher Bedingung funktioniert sie nicht? Was passiert, sollte sie versagen? Ask me to say one condition in three ways: with wenn, with falls, and with the verb first (Sollte es regnen, …). Ask what turned out differently from what the team expected, so that I use anders, als.",
+					"points": [
+						"Time, reason, purpose and condition: sobald, da, damit, um … zu, sofern, falls",
+						"A condition without wenn: Sollte das Gerät versagen, schaltet es sich ab."
+					],
+					"words": [
+						"die Erfindung",
+						"das Verfahren",
+						"der Prototyp",
+						"versagen",
+						"dienen zu",
+						"sofern"
+					]
+				}
 			},
 			"canDo": [
 				"dasselbe in drei Spalten sagen",
@@ -14470,13 +14521,13 @@
 							"answer": "Dusche"
 						},
 						{
-							"before": "Langeweile kann",
+							"before": "Man wird",
 							"options": [
-								"freilich",
-								"mithin"
+								"einwenden",
+								"behaupten"
 							],
-							"after": "auch quälend sein.",
-							"answer": "freilich"
+							"after": ", dass Langeweile auch quälend sein kann.",
+							"answer": "einwenden"
 						}
 					],
 					"listen": true,
@@ -15215,7 +15266,7 @@
 			"accent": "sage",
 			"quiz": "quest_c1_1_sprechen_darstellen",
 			"listenQuiz": "quest_c1_1_hoeren_vorlesung",
-			"speakQuiz": "quest_c1_1_sprechen_darstellen",
+			"speakQuiz": "quest_c1_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -15254,9 +15305,9 @@
 				],
 				"uebungen-1": [
 					{
-						"quiz": "quest_c1_1_hoeren_vortrag_detail",
+						"quiz": "quest_c1_1_hoeren_vorlesung",
 						"for": "Übung 2 · Ein Vortrag",
-						"note": "Ein Vortrag mit Detailfragen: Hör zu und beantworte die Fragen."
+						"note": "Die Vorlesung über Sprache und Denken noch einmal: Hör zu und beantworte die Fragen."
 					}
 				],
 				"uebungen-2": [
@@ -16001,7 +16052,24 @@
 				"intro": "Der Beginn einer Vorlesung über Sprache und Denken. Schreib mit wie im Hörsaal und notiere jeden Schritt, den der Redner ankündigt: Frage, Annahme, Belege, Bewertung, Plan."
 			},
 			"speak": {
-				"intro": "Halte selbst einen kurzen Vortrag übers Ankommen. Formell eröffnen, einfach erzählen, sauber schließen."
+				"intro": "Halte selbst einen kurzen Vortrag übers Ankommen. Formell eröffnen, einfach erzählen, sauber schließen.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "A short talk about arriving in a new place, opened formally and told simply.",
+					"material": "I give a short talk of about three minutes on arriving somewhere new: a country, a city, a job. Ask me to open formally and to announce my plan (Im Folgenden möchte ich …, Zunächst …, Anschließend …, Abschließend …). Let me speak without interrupting. Then ask two questions from the audience, one friendly and one critical. After that ask me to tell the most important point again in simple words, as if to a neighbour. End by asking for one closing sentence.",
+					"points": [
+						"Signposting a talk: Im Folgenden möchte ich …, Zunächst …, Damit komme ich zu …, Abschließend …",
+						"Switching register: the formal sentence and the same thought said simply"
+					],
+					"words": [
+						"der Vortrag",
+						"die Gliederung",
+						"zunächst",
+						"anschließend",
+						"abschließend",
+						"ankommen"
+					]
+				}
 			},
 			"canDo": [
 				"einen Plan ankündigen und einhalten",

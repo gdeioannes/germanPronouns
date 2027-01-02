@@ -135,6 +135,7 @@
  "grammar[1].blocks[2].rows[0][2]": "Aachen",
  "grammar[1].blocks[2].rows[2][1]": "Martha",
  "grammar[1].blocks[2].rows[3][1]": "Samuel",
+ "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "grammar[1].blocks[2].rows[4][1]": "Zacharias",
  "grammar[1].blocks[2].rows[4][2]": "Zwickau",
  "grammar[1].blocks[2].note": "По телефону кажи слово, а не літеру: M wie München. Розуміють обидва списки.",
@@ -225,7 +226,6 @@
  "more.words[2].items[7].en": "чоловіча · жіноча",
  "more.use.title": "Mayas Formular",
  "more.use.instruction": "Що в яку графу? Проведи лінію від кожної графи бланка до того, що Maya в неї пише.",
- "more.use.left[3]": "Geburtsort",
  "more.use.right[0]": "kanadisch",
  "more.use.right[2]": "Maya",
  "more.use.right[4]": "Tremblay",
@@ -243,6 +243,10 @@
  "more.write.checklist[2]": "*Sie*, а не du: це незнайома людина",
  "listen.intro": "Диктант: короткі речення про людину, прочитані повільно, і кожен рядок сценки в Bürgeramt. Запиши речення, потім звір їх із ключем.",
  "speak.intro": "Відкрий код і продиктуй репетиторові своє ім’я, вулицю й місто, по літерах, а потім по-телефонному. Він диктує ім’я тобі, а ти записуєш.",
+ "speak.focus.topic": "У відомстві з реєстрації: назвати по літерах моє ім'я, мою вулицю й моє місто та надати дані для анкети.",
+ "speak.focus.points[0]": "Алфавіт, з ä, ö, ü і ß",
+ "speak.focus.points[1]": "Ich buchstabiere: M – A – Y – A.",
+ "speak.focus.points[2]": "Слова з анкети: Familienname, Vorname, Adresse",
  "canDo[0]": "назвати німецьку абетку, разом із шістьма літерами в масках",
  "canDo[1]": "продиктувати своє ім’я і свою вулицю, просто і по-телефонному",
  "canDo[2]": "писати ä, ö, ü, ß, а коли не виходить, ae, oe, ue, ss",
@@ -263,7 +267,6 @@
  "grammar[1].blocks[2].rows[1][1]": "Berta",
  "grammar[1].blocks[2].rows[1][2]": "Berlin",
  "grammar[1].blocks[2].rows[2][2]": "München",
- "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "reading.tasks[0].title": "Richtig oder falsch?",
  "reading.tasks[1].title": "Das Formular",
  "grammar[0].blocks[0].title": "Das Alphabet",
@@ -299,5 +302,6 @@
  "document.tasks[1].title": "Dein Formular",
  "practise[4].title": "Am Telefon",
  "more.recall.title": "Weißt du noch?",
- "more.write.task.title": "Dein Anruf"
+ "more.write.task.title": "Dein Anruf",
+ "more.use.left[3]": "Geburtsort"
 }

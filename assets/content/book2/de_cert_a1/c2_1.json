@@ -9528,9 +9528,9 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_c2_1_hoeren_mitbestimmung",
+						"quiz": "quest_c2_1_konj1_lit",
 						"for": "Übung 5 · Wer lehnt wohin?",
-						"note": "Die Arbeiter im Aufsichtsrat: ein Feature. Hör zu, 8 Fragen."
+						"note": "Berichten, ohne sich festzulegen: noch eine Runde."
 					}
 				],
 				"mehr": [
@@ -10736,7 +10736,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c2_1_stilmittel",
 			"listenQuiz": "quest_c2_1_hoeren_feature",
-			"speakQuiz": "quest_c2_1_sprechen_rede",
+			"speakQuiz": "quest_c2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -11373,7 +11373,7 @@
 					"items": [
 						{
 							"before": "Wir",
-							"after": "Mut. Wir brauchen Ausdauer. Wir brauchen Zeit.",
+							"after": "Mut. Wir brauchen Ausdauer. Wir brauchen einander.",
 							"answer": "brauchen"
 						},
 						{
@@ -11383,11 +11383,11 @@
 						},
 						{
 							"before": "",
-							"after": ", der Weg ist weit; doch er ist der einzige.",
+							"after": ", der Weg ist weit; doch er ist der einzige, der uns offensteht.",
 							"answer": "Gewiss"
 						},
 						{
-							"before": "Wer von uns hätte das für möglich",
+							"before": "Wer von uns hätte das noch vor zwanzig Jahren für möglich",
 							"after": "?",
 							"answer": "gehalten"
 						}
@@ -11451,7 +11451,24 @@
 				"intro": "Ein Radiofeature über die Stunde vor dem Morgen. Achte auf die Bilder (eine kleine Insel in einem Meer aus Dunkelheit, wie ein Aquarium auf Schienen) und sag bei jedem: Metapher oder Vergleich?"
 			},
 			"speak": {
-				"intro": "Halte dem Tutor eine kurze Rede: ein Bild am Anfang, dasselbe Bild am Ende, und nur ein Gedanke dazwischen."
+				"intro": "Halte dem Tutor eine kurze Rede: ein Bild am Anfang, dasselbe Bild am Ende, und nur ein Gedanke dazwischen.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "A short speech built like a ring: one image at the start, the same image at the end, one thought between.",
+					"material": "Ask me who the speech is for: a wedding, a birthday, a farewell. Ask which image I choose for it (ein Kartenhaus, ein Garten, ein Schiff) and which single thought I want to say. Then let me give the speech, about two minutes, without interrupting. Afterwards name the devices you heard and ask about two of them: Ist das eine Metapher oder ein Vergleich? Welche Wirkung soll das haben? Ask me to give the closing sentence again so that the first image returns.",
+					"points": [
+						"Metaphor and simile: Die Ehe ist ein Kartenhaus. Die Ehe ist wie ein Garten.",
+						"The ring: the image of the first sentence comes back in the last one"
+					],
+					"words": [
+						"die Metapher",
+						"der Vergleich",
+						"die Wirkung",
+						"der Trauzeuge",
+						"die Rede",
+						"anstoßen auf"
+					]
+				}
 			},
 			"canDo": [
 				"die wichtigsten Stilmittel benennen und nutzen",
@@ -12039,7 +12056,7 @@
 			"accent": "mustard",
 			"quiz": "quest_c2_1_abtoenung",
 			"listenQuiz": "quest_c2_1_hoeren_karlsruhe",
-			"speakQuiz": "quest_c2_1_sprechen_moderieren",
+			"speakQuiz": "quest_c2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -12078,9 +12095,9 @@
 				],
 				"uebungen-1": [
 					{
-						"quiz": "quest_c2_1_hoeren_mitbestimmung",
+						"quiz": "quest_c2_1_sprechen_moderieren",
 						"for": "Übung 2 · Eine Runde im Radio",
-						"note": "Die Arbeiter im Aufsichtsrat: Hör zu und beantworte 8 Fragen."
+						"note": "Die Runde noch einmal: Hör jeden Satz der Moderation und sprich ihn nach."
 					}
 				],
 				"uebungen-2": [
@@ -12726,7 +12743,24 @@
 				"intro": "Ein Radiogespräch über das Bundesverfassungsgericht. Achte auf jeden Zug der Moderatorin (Herr Professor, …? · Nennen Sie uns welche. · Da sind wir beim Einwand.) und sprich ihre Fragen dann der Stimme nach."
 			},
 			"speak": {
-				"intro": "Du moderierst. Der Tutor spielt einen Gast, der nicht antwortet. Name, kurze Frage, Stopp. Dann zähl bis vier."
+				"intro": "Du moderierst. Der Tutor spielt einen Gast, der nicht antwortet. Name, kurze Frage, Stopp. Dann zähl bis vier.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Chairing a discussion: giving the floor, asking short questions, interrupting politely.",
+					"material": "Scene: a live talk show. I am the host. You play two guests in turn: Herr Baumann, who talks at length and never answers the question, and Frau Öztürk, who answers in one word. The subject: Should the city centre be closed to cars? We use Sie. Your role: as Herr Baumann, start long answers that drift away, and go on until I interrupt politely with your name and a short question; as Frau Öztürk, say very little until I ask an open question and wait. I open the round, give the floor by name, interrupt (Herr Baumann, darf ich kurz einhaken?), sum up in one sentence and close.",
+					"points": [
+						"Name, short question, stop: Frau Öztürk, in einem Satz: Sind Sie dafür?",
+						"Interrupting and summing up politely: Darf ich kurz einhaken? Ich nehme das mal so mit."
+					],
+					"words": [
+						"das Wort erteilen",
+						"einhaken",
+						"unterbrechen",
+						"zusammenfassen",
+						"die Runde",
+						"der Gast"
+					]
+				}
 			},
 			"canDo": [
 				"eine Diskussion eröffnen und schließen",

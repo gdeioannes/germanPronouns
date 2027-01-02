@@ -32,6 +32,8 @@
 	import { AI_ASSISTANTS, assistantHref } from '$lib/services/aiApps';
 	import type { SpeakingQuiz } from '$lib/content/types';
 	import type { SpeakChapter } from '$lib/server/speakChapters';
+	import { inLangChapter } from '$lib/i18n/content.svelte';
+	import { progressCourse } from '$lib/domain/learning';
 
 	let {
 		quiz,
@@ -61,7 +63,13 @@
 	 * picks the chapter here.
 	 */
 	let chapterId = $state<string | null>(null);
-	const chapter = $derived(chapters.find((c) => c.id === chapterId) ?? null);
+	const chapter = $derived.by(() => {
+		const c = chapters.find((x) => x.id === chapterId) ?? null;
+		if (!c || !quiz.level) return c;
+		// Its topic and points in the learner's language, where the level's overlay has them (the book's own paths).
+		const local = inLangChapter({ id: c.id, speak: { focus: c.focus } }, quiz.level, progressCourse(quiz.id));
+		return { ...c, focus: local.speak.focus };
+	});
 	/** The exercise as this chapter runs it. */
 	const exercise = $derived(withChapterFocus(quiz.speaking, chapter?.focus));
 	// Read in the browser: the page is prerendered once, without the query.

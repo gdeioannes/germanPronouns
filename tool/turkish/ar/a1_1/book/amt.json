@@ -135,6 +135,7 @@
  "grammar[1].blocks[2].rows[0][2]": "Aachen",
  "grammar[1].blocks[2].rows[2][1]": "Martha",
  "grammar[1].blocks[2].rows[3][1]": "Samuel",
+ "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "grammar[1].blocks[2].rows[4][1]": "Zacharias",
  "grammar[1].blocks[2].rows[4][2]": "Zwickau",
  "grammar[1].blocks[2].note": "على الهاتف قل الكلمة، لا الحرف: M wie München. والقائمتان مفهومتان.",
@@ -225,7 +226,6 @@
  "more.words[2].items[7].en": "ذكر · أنثى",
  "more.use.title": "Mayas Formular",
  "more.use.instruction": "ماذا يُكتب في أي مربع؟ ارسم خطًا من كل مربع في الاستمارة إلى ما تكتبه Maya فيه.",
- "more.use.left[3]": "Geburtsort",
  "more.use.right[0]": "kanadisch",
  "more.use.right[2]": "Maya",
  "more.use.right[4]": "Tremblay",
@@ -243,6 +243,10 @@
  "more.write.checklist[2]": "*Sie*، لا du: هذا شخص غريب",
  "listen.intro": "إملاء: جمل قصيرة عن شخص، تُقرأ ببطء، وكل سطر من مشهد الـ Bürgeramt. اكتب الجمل، ثم صحّحها بالمقارنة مع الحلول.",
  "speak.intro": "افتح الرمز وتهجَّ للمعلم اسمك وشارعك ومدينتك، حرفًا حرفًا ثم بطريقة الهاتف. ثم يتهجى لك اسمًا فتكتبه.",
+ "speak.focus.topic": "في مكتب التسجيل: تهجئة اسمي وشارعي ومدينتي، وإعطاء البيانات لاستمارة.",
+ "speak.focus.points[0]": "الأبجدية، مع ä وö وü وß",
+ "speak.focus.points[1]": "Ich buchstabiere: M – A – Y – A.",
+ "speak.focus.points[2]": "كلمات الاستمارة: Familienname, Vorname, Adresse",
  "canDo[0]": "أن أقول الأبجدية الألمانية، مع الحروف الستة المتنكرة",
  "canDo[1]": "أن أتهجى اسمي وشارعي، عاديًا وبطريقة الهاتف",
  "canDo[2]": "أن أكتب ä وö وü وß، وae وoe وue وss حين لا أستطيع",
@@ -263,7 +267,6 @@
  "grammar[1].blocks[2].rows[1][1]": "Berta",
  "grammar[1].blocks[2].rows[1][2]": "Berlin",
  "grammar[1].blocks[2].rows[2][2]": "München",
- "grammar[1].blocks[2].rows[3][2]": "Salzwedel",
  "reading.tasks[0].title": "Richtig oder falsch?",
  "reading.tasks[1].title": "Das Formular",
  "grammar[0].blocks[0].title": "Das Alphabet",
@@ -299,5 +302,6 @@
  "document.tasks[1].title": "Dein Formular",
  "practise[4].title": "Am Telefon",
  "more.recall.title": "Weißt du noch?",
- "more.write.task.title": "Dein Anruf"
+ "more.write.task.title": "Dein Anruf",
+ "more.use.left[3]": "Geburtsort"
 }

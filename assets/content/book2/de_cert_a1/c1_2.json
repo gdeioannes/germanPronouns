@@ -27,7 +27,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c1_2_kultur",
 			"listenQuiz": "quest_c1_2_lesen_bauhaus",
-			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
+			"speakQuiz": "quest_c1_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -940,7 +940,24 @@
 				"intro": "Ein Essay über das Bauhaus, eine Kunstschule, die nur vierzehn Jahre bestand. Der Text wird dir vorgelesen. Notiere, mit welchen Wörtern der Autor die Schule bewertet, und sag, wie stark jedes ist."
 			},
 			"speak": {
-				"intro": "Sag es Zeile für Zeile in der richtigen Stärke. Dann sag dem Tutor ehrlich und sanft deine Meinung zu einem Film."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Sag dem Tutor ehrlich und sanft deine Meinung zu einem Film. Such bessere Wörter als „interessant“ und die richtige Stärke.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "An honest and gentle opinion on a film or an exhibition, in the right strength.",
+					"material": "Ask me about a film, an exhibition or a concert I did not entirely like. Ask, one question at a time: Wie fanden Sie es? Was genau hat Sie nicht überzeugt? Whenever I say interessant, gut or schlecht, ask for a more exact word (bemerkenswert, gewagt, eindrucksvoll, belanglos). Then ask me to say my harshest point three times: bluntly, softened (gelinde gesagt, ein wenig, nicht ganz), and as I would say it to the artist in person. End by asking what I would honestly tell a friend.",
+					"points": [
+						"Better words than interessant: bemerkenswert, gewagt, eindrucksvoll, anregend, belanglos",
+						"The right strength: gelinde gesagt, nicht ganz überzeugend, ein wenig, durchaus, geradezu"
+					],
+					"words": [
+						"bemerkenswert",
+						"gewagt",
+						"überzeugend",
+						"gelinde gesagt",
+						"die Vernissage",
+						"das Werk"
+					]
+				}
 			},
 			"canDo": [
 				"präzise über Kunst und Kultur sprechen",
@@ -5298,13 +5315,13 @@
 							"answer": "ironisch"
 						},
 						{
-							"before": "Das ist großartig!",
+							"before": "Ich bin begeistert. (nach einem langweiligen Abend)",
 							"options": [
 								"ernst gemeint",
 								"ironisch"
 							],
 							"after": "",
-							"answer": "ernst gemeint"
+							"answer": "ironisch"
 						}
 					],
 					"listen": true,
@@ -10058,7 +10075,7 @@
 				}
 			],
 			"listen": {
-				"intro": "Mehrere Fachleute, vorgelesen. Achte darauf, wie jede Stimme auf den letzten Satz zurückweist: dies, ein solcher, derartig."
+				"intro": "Mehrere Fachleute, vorgelesen. Achte darauf, wie jede Stimme ihre Meinung begründet und wo sie den anderen widerspricht."
 			},
 			"speak": {
 				"intro": "Sprich mit dem Tutor über eine Frage vor Ort. Dann deine Meinung auf dem Bierdeckel: sechs Wörter.",
@@ -10648,7 +10665,7 @@
 			"accent": "blue",
 			"quiz": "quest_c1_2_umformung_1",
 			"listenQuiz": "quest_c1_2_lesen_kino",
-			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
+			"speakQuiz": "quest_c1_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -11498,7 +11515,24 @@
 				"intro": "Ein Bericht über das Kino in Zeiten des Streamings. Der Text wird dir vorgelesen. Hör auf Wendungen wie zum Erliegen kommen oder in Vergessenheit geraten und sag sie mit einem einfachen Verb."
 			},
 			"speak": {
-				"intro": "Sag die Sätze aus „Drei Grammatiken“ einmal amtlich, einmal freundlich. Dann erkläre dem Tutor eine Regel zweimal: als Amt und als Freund."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Erkläre dem Tutor eine Regel zweimal: einmal als Amt, einmal als Freund.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "One rule, explained twice: as an office writes it and as a friend says it.",
+					"material": "Ask me to choose three rules from everyday life in Germany: registering a flat, separating waste, a deadline for a form, quiet hours. For each rule ask me to say it twice. First as an office: with sein + zu (Die Unterlagen sind einzureichen), with the passive and in nominal style (wegen fehlender Unterlagen, nach Ablauf der Frist). Then as a friend: short, active, with du. After each pair ask which words I changed. At the end give me one official sentence of your own and ask me to translate it for a friend.",
+					"points": [
+						"One meaning, three grammars: Man muss die Regeln beachten. Die Regeln müssen beachtet werden. Die Regeln sind zu beachten.",
+						"Nominal style: wegen fehlender Unterlagen, nach Ablauf der Frist, bei Nichtbeachtung"
+					],
+					"words": [
+						"der Bescheid",
+						"die Frist",
+						"einreichen",
+						"die Unterlagen",
+						"beachten",
+						"der Antrag"
+					]
+				}
 			},
 			"canDo": [
 				"eine Regel in drei Grammatiken sagen",
@@ -12083,7 +12117,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_c1_2_register_formell",
 			"listenQuiz": "quest_c1_2_hoeren_uebersetzerin",
-			"speakQuiz": "quest_c1_2_sprechen_abschwaechen",
+			"speakQuiz": "quest_c1_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -12997,7 +13031,24 @@
 				"intro": "Ein Radiointerview mit einer Übersetzerin. Achte darauf, wann sie förmlich spricht (die Vergütung, die Normseite) und wann alltäglich (Ich hab … gehangen), und notiere je zwei Beispiele."
 			},
 			"speak": {
-				"intro": "Sag es Zeile für Zeile in der richtigen Stärke. Dann erzähl dem Tutor von einem Problem: einmal im Chat-Ton, einmal im Amtston."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Erzähl dem Tutor von einem Problem im Haus, einmal im Chat-Ton, einmal im Amtston.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "One problem in the house, told in two registers: the group chat and the formal e-mail.",
+					"material": "Ask me to choose a problem in a shared house: noise at night, bicycles in the hallway, a broken lift, rubbish in the yard. First ask me to tell it as I would write it in the house's group chat: short, direct, with du and with small words like mal, echt, langsam. Then ask me to say the same thing as a formal e-mail to the management, with Sie and polite requests (Wäre es Ihnen möglich, …? Ich wäre Ihnen dankbar, wenn …). Ask which three words changed most. End with a complaint in one sentence: fact, date, expectation.",
+					"points": [
+						"Polite requests in formal register: Wäre es Ihnen möglich, …? Ich wäre Ihnen dankbar, wenn …",
+						"From chat to e-mail: du and particles become Sie, full sentences and a clear request"
+					],
+					"words": [
+						"die Hausverwaltung",
+						"der Mitbewohner",
+						"die Ruhestörung",
+						"bitten um",
+						"die Beschwerde",
+						"umgehend"
+					]
+				}
 			},
 			"canDo": [
 				"vom Chat zur förmlichen E-Mail wechseln",

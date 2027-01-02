@@ -1689,9 +1689,9 @@
 						"note": "Noch mehr Vergangenheit in indirekter Rede."
 					},
 					{
-						"quiz": "quest_b2_1_hoeren_debatte",
+						"quiz": "quest_b2_1_diktat_argument",
 						"for": "Übung 3 · Gehört?",
-						"note": "Die Debatte noch einmal, in der App."
+						"note": "Das Diktat noch einmal, in der App: Hör zu und schreib."
 					}
 				],
 				"uebungen-2": [
@@ -2446,7 +2446,8 @@
 							"answer": "seien"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_1_diktat_argument"
 				},
 				{
 					"title": "Vergangenes berichten",
@@ -4653,7 +4654,7 @@
 			"accent": "blue",
 			"quiz": "quest_b2_1_nomen_praep",
 			"listenQuiz": "quest_b2_1_hoeren_buergermeisterin",
-			"speakQuiz": "quest_b2_1_sprechen_argument",
+			"speakQuiz": "quest_b2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -5594,7 +5595,24 @@
 				"intro": "Ein Radiogespräch mit Jana Albers: Sie wurde mit 26 Bürgermeisterin von Kleinhagen, ohne zu kandidieren. Hör zu, wie es dazu kam, und sag danach in drei Sätzen, was du gehört hast."
 			},
 			"speak": {
-				"intro": "Deine Argumente, Zeile für Zeile. Dann sag dem Tutor, wogegen du protestierst und warum."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Sag dem Tutor, wogegen du protestierst und warum. Nimm Nomen mit fester Präposition: die Kritik an, der Protest gegen, die Angst vor.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "A citizens' initiative: what I am protesting against, and why.",
+					"material": "Scene: a stand of a citizens' initiative on the market square. You are a passer-by, Frau Lindner, curious but not convinced; we use Sie. Your role: ask what the initiative is against (Wogegen protestieren Sie?), what the criticism of the town council is (Was ist Ihre Kritik an dem Plan?), what I am afraid of and what I hope for, so that I answer with nouns and their fixed prepositions. Ask for reasons and times as short phrases (Seit wann? Weshalb?), so that I say wegen des Lärms, trotz der Kosten, nach der Sitzung. Object once and let me answer.",
+					"points": [
+						"Nouns with a fixed preposition: die Kritik an, der Protest gegen, die Angst vor, die Hoffnung auf, das Interesse an",
+						"Reasons and times as a word group: wegen des Lärms, trotz der Kosten, während der Sitzung"
+					],
+					"words": [
+						"die Bürgerinitiative",
+						"der Protest",
+						"die Kritik",
+						"die Forderung",
+						"der Stadtrat",
+						"die Unterschrift"
+					]
+				}
 			},
 			"canDo": [
 				"Nomen mit fester Präposition benutzen",
@@ -6174,7 +6192,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_b2_1_modalpassiv",
 			"listenQuiz": "quest_b2_1_lesen_homeoffice",
-			"speakQuiz": "quest_b2_1_sprechen_verteidigen",
+			"speakQuiz": "quest_b2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -6225,9 +6243,9 @@
 				],
 				"uebungen-2": [
 					{
-						"quiz": "quest_b2_1_lesen_homeoffice",
+						"quiz": "quest_b2_1_lesen_leserbrief",
 						"for": "Übung 7 · Ein Leserbrief",
-						"note": "Homeoffice, Fluch oder Segen? Lies und beantworte 8 Fragen."
+						"note": "Der Leserbrief noch einmal, in der App: Lies und beantworte 8 Fragen."
 					},
 					{
 						"quiz": "quest_b2_1_lesen_buergerrat",
@@ -7145,7 +7163,8 @@
 							"answer": "Fünftel"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_1_lesen_leserbrief"
 				},
 				{
 					"title": "Finde den Fehler",
@@ -7173,7 +7192,24 @@
 				"intro": "Ein Bericht über Homeoffice. Achte darauf: Was ist beschlossen, was muss getan werden, und wer sagt das?"
 			},
 			"speak": {
-				"intro": "Verteidige ein Projekt, Zeile für Zeile, als wärst du Frau Dr. Stark. Niemand hat etwas getan: Es wurde getan."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Verteidige ein Projekt, als wärst du Frau Dr. Stark. Niemand hat etwas getan: Es wurde getan.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Defending a delayed building project at a press conference, in the passive.",
+					"material": "Scene: a press conference at the new airport, years late and far over budget. I am the project leader, Frau Dr. Stark (or Herr Dr. Stark); you are a journalist, Herr Kaiser. We use Sie. Your role: ask hard questions about what went wrong and who is responsible (Wer hat das entschieden? Warum ist der Brandschutz nicht geprüft worden?), and what has to happen now (Was muss bis zur Eröffnung noch getan werden?). I answer without naming anyone: Fehler sind gemacht worden. Das muss noch geprüft werden. Press me twice when I avoid an answer.",
+					"points": [
+						"Passive with a modal verb: Das muss gelöst werden. Der Termin kann nicht gehalten werden.",
+						"Passive in the perfect: Der Flughafen ist gebaut worden. Fehler sind gemacht worden."
+					],
+					"words": [
+						"die Eröffnung",
+						"die Verzögerung",
+						"die Kosten",
+						"der Brandschutz",
+						"die Verantwortung",
+						"genehmigen"
+					]
+				}
 			},
 			"canDo": [
 				"das Passiv mit müssen, können, sollen benutzen",
@@ -7766,7 +7802,7 @@
 			"accent": "mustard",
 			"quiz": "quest_b2_1_passiv_subjektlos",
 			"listenQuiz": "quest_b2_1_lesen_pontevedra",
-			"speakQuiz": "quest_b2_1_sprechen_verteidigen",
+			"speakQuiz": "quest_b2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -8675,7 +8711,24 @@
 				"intro": "Pontevedra in Spanien hat 1999 sein Zentrum für Autos gesperrt. Der Text wird dir vorgelesen. Hör zu, was sich seitdem geändert hat, und sag es danach ohne Subjekt: Im Zentrum wird …"
 			},
 			"speak": {
-				"intro": "Verteidige die Regeln eines Orts: In meiner Wohnung wird nicht geraucht. Sag, warum."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Verteidige die Regeln eines Orts: In meiner Wohnung wird nicht geraucht. Sag, warum.",
+				"focus": {
+					"mode": "conversation",
+					"topic": "The rules of a place I know, said without a subject: what is done there and what is not.",
+					"material": "Ask me to choose a place with rules: my flat, my workplace, a club, a library, a sports club. Then ask, one question at a time: Was wird dort gemacht? Was wird dort nicht gemacht? Wird dort gegessen, geraucht, telefoniert, fotografiert? I answer in the passive without a subject: Hier wird nicht geraucht. Ask me why each rule exists, and doubt one of them so that I defend it. Then ask about states: Ist die Tür abends geschlossen? Ist das Rauchen verboten?, so that I tell wird from ist.",
+					"points": [
+						"Passive without a subject: Hier wird getanzt. In meiner Wohnung wird nicht geraucht.",
+						"Action or state: Die Tür wird geschlossen. Die Tür ist geschlossen."
+					],
+					"words": [
+						"die Regel",
+						"die Hausordnung",
+						"verboten",
+						"erlaubt",
+						"der Türsteher",
+						"rauchen"
+					]
+				}
 			},
 			"canDo": [
 				"ein Passiv ohne Subjekt benutzen",
@@ -9256,7 +9309,7 @@
 			"accent": "sage",
 			"quiz": "quest_b2_1_lassen",
 			"listenQuiz": "quest_b2_1_hoeren_gemeinderat",
-			"speakQuiz": "quest_b2_1_sprechen_verteidigen",
+			"speakQuiz": "quest_b2_1_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -10180,7 +10233,24 @@
 				"intro": "Im Gemeinderat wird über das undichte Freibad abgestimmt. Hör zu, welche drei Vorschläge es gibt und welcher gewinnt. Sag danach, was die Stadt machen lässt."
 			},
 			"speak": {
-				"intro": "Verteidige deine Position, Zeile für Zeile. Dann sag dem Tutor, was du selbst machst und was du machen lässt."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Sag dem Tutor, was du selbst machst und was du machen lässt. Und was du nicht zu tun brauchst.",
+				"focus": {
+					"mode": "interview",
+					"topic": "What I do myself and what I have done for me: lassen in everyday life.",
+					"material": "Interview me about ten everyday jobs, one at a time: Haare schneiden, das Auto reparieren, die Wohnung streichen, die Steuererklärung machen, Hemden bügeln, das Fahrrad reparieren, Fenster putzen, kochen, den Computer einrichten, Pakete abholen. For each ask Machen Sie das selbst oder lassen Sie es machen? I answer with Ich lasse … or Das mache ich selbst. Then ask what I do not allow (Was lassen Sie nicht zu?) and what I do not have to do (Was brauchen Sie nicht zu tun?).",
+					"points": [
+						"lassen + infinitive: Ich lasse mir die Haare schneiden. Ich lasse das Auto reparieren.",
+						"nicht brauchen + zu: Du brauchst nicht zu kommen. Das brauche ich nicht zu machen."
+					],
+					"words": [
+						"reparieren lassen",
+						"die Werkstatt",
+						"der TÜV",
+						"zulassen",
+						"selbst",
+						"der Handwerker"
+					]
+				}
 			},
 			"canDo": [
 				"mit lassen sagen, was ich machen lasse",
@@ -14601,7 +14671,8 @@
 							"answer": "Arbeitszeiten"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_1_lesen_homeoffice"
 				},
 				{
 					"title": "Finde den Fehler",
@@ -16076,7 +16147,8 @@
 							"answer": "besser"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_1_hoeren_debatte"
 				},
 				{
 					"title": "Deine Meinung",

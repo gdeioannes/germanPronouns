@@ -921,7 +921,8 @@
 							"answer": "Land"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_2_lesen_klima"
 				},
 				{
 					"title": "Über dich",
@@ -3144,9 +3145,9 @@
 						"note": "Noch mehr Konjunktiv der Vergangenheit."
 					},
 					{
-						"quiz": "quest_b2_2_hoeren_fachinterview",
+						"quiz": "quest_b2_2_diktat_irreal",
 						"for": "Übung 2 · Gehört?",
-						"note": "Ein Fachinterview über Ernährung: Hör zu und beantworte 8 Fragen."
+						"note": "Das Diktat noch einmal, in der App: Hör zu und schreib."
 					}
 				],
 				"uebungen-2": [
@@ -3919,7 +3920,8 @@
 							"answer": "bestanden"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_2_diktat_irreal"
 				},
 				{
 					"title": "Ein Vorwurf",
@@ -4638,7 +4640,7 @@
 			"accent": "blue",
 			"quiz": "quest_b2_2_sollen_subjektiv",
 			"listenQuiz": "quest_b2_2_hoeren_nacht",
-			"speakQuiz": "quest_b2_2_sprechen_einraeumen",
+			"speakQuiz": "quest_b2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -5427,7 +5429,8 @@
 							"answer": "falsch"
 						}
 					],
-					"listen": true
+					"listen": true,
+					"listenQuiz": "quest_b2_2_hoeren_fachinterview"
 				},
 				{
 					"title": "Anders gesagt",
@@ -5588,7 +5591,24 @@
 				"intro": "Eine Bürgerversammlung: Sollen die Straßenlaternen nachts gedimmt werden? Hör zu und erzähl es danach weiter, als hättest du es nur gehört: Die Astronomin soll gesagt haben, …"
 			},
 			"speak": {
-				"intro": "Sprich Zeile für Zeile nach. Erzähl dem Tutor dann ein Gerücht über einen Ort, den du kennst: Er soll …"
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Erzähl dem Tutor ein Gerücht über einen Ort, den du kennst: Er soll …",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Village gossip: passing on what people say and what someone claims.",
+					"material": "Scene: the bakery of a small village in the Eifel. You are the baker, Frau Thelen, who knows everything and believes half of it; I am a customer. We use Sie. Your role: ask about the new neighbour (Was sagt man über ihn? Woher soll er kommen?), so that I pass on rumours with sollen: Er soll reich sein. Er soll in Berlin gelebt haben. Ask what he says about himself, so that I use wollen: Er will Arzt gewesen sein. Answer with the little words halt, eben, ja, doch, wohl, and ask me what I think myself.",
+					"points": [
+						"sollen for hearsay: Er soll reich sein. Sie soll das Haus gekauft haben.",
+						"wollen for a claim I doubt: Er will nichts gewusst haben."
+					],
+					"words": [
+						"das Gerücht",
+						"angeblich",
+						"behaupten",
+						"der Nachbar",
+						"halt",
+						"wohl"
+					]
+				}
 			},
 			"canDo": [
 				"ein Gerücht mit sollen wiedergeben",
@@ -6173,7 +6193,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_b2_2_genitiv_praep",
 			"listenQuiz": "quest_b2_2_hoeren_hitze",
-			"speakQuiz": "quest_b2_2_sprechen_einraeumen",
+			"speakQuiz": "quest_b2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -7211,7 +7231,24 @@
 				"intro": "Eine Stadtplanerin spricht über die Hitze in der Stadt. Hör zu und nenn danach drei Gründe mit aufgrund oder wegen."
 			},
 			"speak": {
-				"intro": "Sprich Zeile für Zeile nach und streite dann mit dem Tutor über eine lokale Entscheidung. Versuch einen Satz auf Amtsdeutsch."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Streite mit dem Tutor über eine lokale Entscheidung. Versuch einen Satz auf Amtsdeutsch.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "Arguing with the town hall about a local decision after a storm.",
+					"material": "Scene: the citizens' office of a town, the week after a storm. You are the clerk, Herr Albrecht, polite and fond of official German; I am a resident. We use Sie. The decision: the park stays closed for three months and the street festival is cancelled. Your role: defend the decision in official language (aufgrund der Schäden, infolge des Sturms, zwecks Prüfung der Bäume), ask for my objection, and ask me to put one of my sentences the official way. I argue against it and use at least three of the small official words and two nouns made from verbs (die Sperrung, die Prüfung, das Betreten).",
+					"points": [
+						"Official prepositions with the genitive: aufgrund, infolge, mangels, zwecks, anlässlich",
+						"Nouns from verbs: sperren, die Sperrung; prüfen, die Prüfung; betreten, das Betreten"
+					],
+					"words": [
+						"die Mitteilung",
+						"die Sperrung",
+						"der Schaden",
+						"die Behörde",
+						"der Einwand",
+						"genehmigen"
+					]
+				}
 			},
 			"canDo": [
 				"aufgrund, infolge, innerhalb lesen",
@@ -9299,7 +9336,7 @@
 			"accent": "sage",
 			"quiz": "quest_b2_2_partizip_attribut",
 			"listenQuiz": "quest_b2_2_lesen_wattenmeer",
-			"speakQuiz": "quest_b2_2_sprechen_einraeumen",
+			"speakQuiz": "quest_b2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -10206,7 +10243,24 @@
 				"intro": "Ein Text über das Wattenmeer. Der Text wird dir vorgelesen. Hör zu und sag danach, was man dort tun kann und was nicht: Das Watt lässt sich …"
 			},
 			"speak": {
-				"intro": "Sprich Zeile für Zeile nach. Erzähl dem Tutor dann von einem großen Projekt in deiner Nähe. Ist es machbar?"
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Erzähl dem Tutor von einem großen Projekt in deiner Nähe. Ist es machbar?",
+				"focus": {
+					"mode": "conversation",
+					"topic": "A big project near where I live: what is planned, and whether it can be done.",
+					"material": "Ask me to name a big project near me: a bridge, a railway line, a stadium, a new district. Then ask, one question at a time: Was ist geplant? Wer bezahlt das? Was ist schon gebaut? Wer ist dagegen? Ask me to pack information in front of the noun (die seit Jahren geplante Brücke, die von der Stadt beschlossenen Maßnahmen). Then ask four times whether something can be done, so that I use the four ways: Das ist machbar. Das lässt sich lösen. Das ist zu schaffen. Das kann gelöst werden.",
+					"points": [
+						"A whole clause in front of the noun: die geplanten Maßnahmen, die seit Jahren geplante Brücke",
+						"Four ways to say it can be done: machbar, lässt sich lösen, ist zu lösen, kann gelöst werden"
+					],
+					"words": [
+						"das Vorhaben",
+						"die Maßnahme",
+						"die Werft",
+						"machbar",
+						"die Genehmigung",
+						"der Widerstand"
+					]
+				}
 			},
 			"canDo": [
 				"einen ganzen Nebensatz vor dem Nomen lesen",
@@ -12442,7 +12496,7 @@
 			"accent": "terracotta",
 			"quiz": "quest_b2_2_konzessiv",
 			"listenQuiz": "quest_b2_2_lesen_rezension",
-			"speakQuiz": "quest_b2_2_sprechen_einraeumen",
+			"speakQuiz": "quest_b2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -13452,7 +13506,24 @@
 				"intro": "Eine Rezension des Romans „Die lange Reise“. Achte darauf, was gelobt wird, was nicht und was eingeräumt wird."
 			},
 			"speak": {
-				"intro": "Räum ein, Zeile für Zeile: Das stimmt zwar, aber … Besprich dann mit dem Tutor etwas Gelesenes."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Besprich mit dem Tutor etwas Gelesenes. Räum ein: Das stimmt zwar, aber …",
+				"focus": {
+					"mode": "conversation",
+					"topic": "Talking about something I have read or watched: what was good, what was not, conceded and compared.",
+					"material": "Ask me what I have read or watched lately: a book, an article, a series. Then ask, one question at a time: Worum geht es? Was hat Ihnen gefallen? Was hat Sie gestört? Contradict my verdict twice, so that I concede and hold my point: Das stimmt zwar, aber … So spannend es auch war, … Then ask me to compare it with a second book or film, so that I use dagegen, während and im Gegensatz zu. End by asking whether I would recommend it, and to whom.",
+					"points": [
+						"Conceding: zwar … aber, obwohl, trotzdem, so … auch, wenn auch",
+						"Comparing two things: dagegen, während, im Gegensatz zu, im Vergleich zu"
+					],
+					"words": [
+						"die Rezension",
+						"die Handlung",
+						"die Figur",
+						"überzeugend",
+						"langatmig",
+						"empfehlen"
+					]
+				}
 			},
 			"canDo": [
 				"obwohl auf fünf Arten sagen",
@@ -15482,7 +15553,7 @@
 			"accent": "sage",
 			"quiz": "quest_b2_2_schreiben_beschwerde",
 			"listenQuiz": "quest_b2_2_lesen_klima",
-			"speakQuiz": "quest_b2_2_sprechen_einraeumen",
+			"speakQuiz": "quest_b2_2_sprechen_dialog",
 			"appQuizzes": {
 				"woerter": [
 					{
@@ -16230,7 +16301,24 @@
 				"intro": "Ein Meinungstext zum Klimawandel. Der Text wird dir vorgelesen. Achte darauf, wo der Autor andere wiedergibt und wo er selbst spricht."
 			},
 			"speak": {
-				"intro": "Räum Zeile für Zeile ein. Beschwer dich dann beim Tutor über eine Heizung: Tatsachen, Daten, keine Adjektive."
+				"intro": "Ein Gespräch mit deiner eigenen KI, Stimme an: Beschwer dich beim Tutor über eine Heizung. Tatsachen, Daten, keine Adjektive.",
+				"focus": {
+					"mode": "roleplay",
+					"topic": "A complaint that works: the heating has been broken for weeks.",
+					"material": "Scene: a phone call to the property management. You are Herr Kunze from the management, friendly and slow to act; I am the tenant. We use Sie. The facts: the heating in my flat has been out since 3 November, I reported it three times, and a repair was promised twice. Your role: play for time (Das tut uns leid, wir kümmern uns), ask for dates and details, and promise vaguely. I stay factual: what happened, since when, what was promised, and what I expect by which date. I concede one point (Ich verstehe zwar, dass …) and then press (…, erwarte aber, dass …). End when I have named a deadline and a consequence.",
+					"points": [
+						"Facts and dates instead of adjectives: seit dem 3. November, trotz mehrfacher Zusagen, bis zum 15.",
+						"Concede, then press: Ich verstehe zwar, dass …, erwarte aber, dass … Andernfalls …"
+					],
+					"words": [
+						"die Beschwerde",
+						"die Heizung",
+						"der Mangel",
+						"die Frist",
+						"die Mietminderung",
+						"die Hausverwaltung"
+					]
+				}
 			},
 			"canDo": [
 				"eine Beschwerde schreiben, die wirkt",

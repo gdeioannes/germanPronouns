@@ -105,6 +105,23 @@ for (const course of COURSES) {
 				const missing = talking.filter((c) => !links.some((l) => l.kind === 'speak' && l.target === `${level}/${c.id}` && (l.course ?? 'de_cert_a1') === course));
 				expect(missing.map((c) => c.id)).toEqual([]);
 			});
+
+			// "Sag dem Tutor …" promises a conversation: a repeat-after-the-voice exercise has no tutor.
+			it(`${level}: a speaking box that names a tutor opens a conversation`, () => {
+				const wrong = book.chapters.filter((c) => /\b[Tt]utor\b/.test(c.speak?.intro ?? '') && quizzes.get(c.speakQuiz ?? '')?.type !== 'speaking');
+				expect(wrong.map((c) => c.id)).toEqual([]);
+			});
+
+			// A listening task may listen to another text than the chapter's: then it names it, and the book prints that recording's code.
+			it(`${level}: a listening task's own recording exists and has an audio code`, () => {
+				for (const c of book.chapters) {
+					for (const e of c.practise) {
+						if (!e.listenQuiz) continue;
+						expect(quizzes.has(e.listenQuiz), `${c.id}: ${e.listenQuiz}`).toBe(true);
+						if (course === 'de_cert_a1') expect(links.some((l) => l.kind === 'audio' && l.target === e.listenQuiz), `${c.id}: ${e.listenQuiz}`).toBe(true);
+					}
+				}
+			});
 		}
 	});
 }
