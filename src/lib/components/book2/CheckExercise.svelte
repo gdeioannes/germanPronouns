@@ -16,6 +16,7 @@
 	let {
 		ex,
 		n,
+		was = null,
 		german = false,
 		saved = null,
 		listenHref = null,
@@ -23,6 +24,8 @@
 	}: {
 		ex: Exercise;
 		n: number;
+		/** The number this exercise had in the edition before the newest, when it differs: shown small, with that edition. */
+		was?: { n: number; edition: number } | null;
 		german?: boolean;
 		/** The last result, shown until the reader checks again. */
 		saved?: { right: number; total: number } | null;
@@ -93,7 +96,7 @@
 
 <section class="ex" aria-labelledby="{uid}-n {uid}-title">
 	<header>
-		<span class="n" id="{uid}-n">{n}</span>
+		<span class="num"><span class="n" id="{uid}-n">{n}</span>{#if was}<small class="was" dir="ltr">Ed. {was.edition}: {was.n}</small>{/if}</span>
 		<div>
 			<h3 id="{uid}-title" lang={bk.w.lang}>{ex.title}</h3>
 			<p class="how">{@html rich(ex.instruction)}</p>
@@ -214,6 +217,17 @@
 		grid-template-columns: auto minmax(0, 1fr) auto;
 		gap: 0.7rem;
 		align-items: start;
+	}
+	.num {
+		display: grid;
+		justify-items: center;
+		gap: 0.2rem;
+	}
+	.was {
+		font-size: 0.68rem;
+		line-height: 1.2;
+		color: var(--ink-muted);
+		white-space: nowrap;
 	}
 	.n {
 		display: inline-flex;

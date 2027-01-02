@@ -76,8 +76,8 @@
 	const ed = $derived(bookEdition(book, edLang));
 	// The edition before this one, still offered to readers in the middle of a printout of it.
 	const previous = $derived(bookPreviousPdf(book, edLang));
-	// The newest and the one before it: the two a reader can download.
-	const printings = $derived([...bookPrintings(book, edLang)].reverse().slice(0, 2));
+	// German books: the newest and the one before it, the two a reader can download. Another course's books keep their whole list.
+	const printings = $derived(en ? [...bookPrintings(book, edLang)].reverse() : [...bookPrintings(book, edLang)].reverse().slice(0, 2));
 	// The editions of this book (in this language) whose download started in this browser: the list marks them "Yours".
 	const mine = $derived(printings.filter((p) => feedback.hasDownloaded(p.n === ed.n ? pdf : `${bookPdfCanonical(book, edLang)}?v=${p.n}`) || feedback.hasDownloaded(bookOldPdf(book, edLang, p.n) ?? '')).map((p) => p.n));
 	const coverImg = $derived(bookCover(book, edLang));

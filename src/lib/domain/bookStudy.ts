@@ -65,6 +65,19 @@ export function chapterParts(c: Chapter, w: BookWording = bookWording(null)): Ch
 	return parts;
 }
 
+/**
+ * The id an exercise has in the printed-number table (assets/content/book3/numbers.json,
+ * tool/book3/numbers.mjs), from its key on this page: "uebungen-2-7" is the seventh
+ * practice exercise whichever page holds it ("uebung-7"), "grammatik-1-1" the first
+ * rule's check ("grammatik-1"); the others keep their key.
+ */
+export function printedId(key: string): string {
+	const practice = /^uebungen-\d+-(\d+)$/.exec(key);
+	if (practice) return `uebung-${practice[1]}`;
+	const rule = /^(grammatik-\d+)-\d+$/.exec(key);
+	return rule ? rule[1] : key;
+}
+
 // ---- marking typed answers ---------------------------------------------------
 
 /** Lower-case, one kind of quote and dash, no currency sign, no closing punctuation, single spaces. */

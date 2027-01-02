@@ -1,5 +1,5 @@
 import { catalog, loadCourse } from '$lib/content';
-import { BOOKS, BOOK_PAGES, bookPageHref, bookPages, bookPdfCanonical, printedBooksOf } from '$lib/content/books';
+import { BOOKS, germanBookMinPages, bookPageHref, bookPages, bookPdfCanonical, printedBooksOf } from '$lib/content/books';
 import { ENGLISH_COURSE } from '$lib/domain/learning';
 import { GERMAN_FAQ, plain } from '$lib/content/germanFaq';
 import { LITERATURE } from '$lib/content/literature';
@@ -30,7 +30,7 @@ export const GET: RequestHandler = async () => {
 	const lines: string[] = [
 		'# Language Quiz',
 		'',
-		`> Free language courses for adults, with free PDF textbooks and a web app. Two courses: German A1 to C2 (twelve free PDF textbooks of ${BOOK_PAGES} pages or more, one per sub-level from A1.1 to C2.2, and ${course.quizzes.length} lessons and exercises with audio), explained in English and five other languages; and English A1 to B2 for Spanish speakers, explained in Spanish (${abs('/es/ingles')}). No sign-up, no payment, no ads.`,
+		`> Free language courses for adults, with free PDF textbooks and a web app. Two courses: German A1 to C2 (twelve free PDF textbooks of ${germanBookMinPages()} pages or more, one per sub-level from A1.1 to C2.2, and ${course.quizzes.length} lessons and exercises with audio), explained in English and five other languages; and English A1 to B2 for Spanish speakers, explained in Spanish (${abs('/es/ingles')}). No sign-up, no payment, no ads.`,
 		'',
 		'Everything on the site is free to use and needs no account. The books are complete on paper (with an answer key) and also work with the web app: a short code on each page opens that page in the app, where the texts are read aloud, the exercises are checked and the words become flashcards.',
 		`German is explained in English. Levels A1.1 to A2.2 (books, lessons and exercises) are also available explained in ${INDEXED_LANGS.map((l) => langNames[l]).join(', ')}; from B1 the books and lessons explain German in German.`,

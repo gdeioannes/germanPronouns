@@ -1,6 +1,8 @@
 import { error } from '@sveltejs/kit';
 import { courses, loadCourse } from '$lib/content';
 import { chapterPages, loadBook2, pagesPerChapter } from '$lib/domain/book2';
+import { GERMAN_BOOK_COURSE, bookEntry } from '$lib/content/books';
+import printedNumbers from '$content/book3/numbers.json';
 import type { EntryGenerator, PageServerLoad } from './$types';
 
 // One chapter of a Book v2 in the app: what the page codes in the printed
@@ -31,6 +33,18 @@ export const load: PageServerLoad = async ({ params }) => {
 		bookSubtitle: book.subtitle,
 		chapter,
 		count: book.chapters.length,
+		/**
+		 * The German books since January 2027 number a chapter's exercises 1..N through
+		 * all its pages (tool/book3/numbers.mjs); this page numbers them per page, as the
+		 * edition before did. Both are shown: the new number first, the earlier one after
+		 * it with its edition, so a reader of either printout finds the exercise.
+		 */
+		printed:
+			params.courseId === GERMAN_BOOK_COURSE
+				? ((printedNumbers.levels as Record<string, Record<string, Record<string, number>>>)[book.level]?.[chapter.id] ?? null)
+				: null,
+		/** The edition before the newest: the one this page's own numbers belong to. */
+		earlierEdition: params.courseId === GERMAN_BOOK_COURSE ? (bookEntry(params.courseId, book.level)?.earlier?.at(-1)?.n ?? null) : null,
 		/** The printed page each part starts on. */
 		pages: chapterPages(book, i),
 		/** A guided book: every page belongs to one of five days. */

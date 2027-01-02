@@ -37,6 +37,7 @@
 		chapterParts,
 		checksKey,
 		parseChecks,
+		printedId,
 		type ChapterChecks,
 		type PartId
 	} from '$lib/domain/bookStudy';
@@ -350,7 +351,8 @@
 
 {#snippet exercises(id: PartId)}
 	{#each parts.find((p) => p.id === id)?.exercises ?? [] as e (e.key)}
-		<CheckExercise ex={e.ex} n={e.n} {german} listenHref={listenHref(e.ex)} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
+		{@const now = data.printed?.[printedId(e.key)]}
+		<CheckExercise ex={e.ex} n={now ?? e.n} was={now && now !== e.n && data.earlierEdition ? { n: e.n, edition: data.earlierEdition } : null} {german} listenHref={listenHref(e.ex)} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 	{/each}
 {/snippet}
 
@@ -630,7 +632,8 @@
 								{#if english && m.write.model.en}<details class="en-text"><summary>{t('English')}</summary><p>{m.write.model.en}</p></details>{/if}
 							</div>
 						{/if}
-						<CheckExercise ex={e.ex} n={e.n} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
+						{@const now = data.printed?.[printedId(e.key)]}
+						<CheckExercise ex={e.ex} n={now ?? e.n} was={now && now !== e.n && data.earlierEdition ? { n: e.n, edition: data.earlierEdition } : null} {german} saved={checks[e.key] ?? null} onchecked={(s) => onchecked(e.key, s)} />
 					{/each}
 					{#if m.write.checklist?.length}
 						<div class="checklist">

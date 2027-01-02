@@ -223,6 +223,8 @@ export const bookEntry = (courseId: string, level: string): BookEntry | undefine
 
 /** The length of a book that names no `pages` of its own. */
 export const BOOK_PAGES = 131;
+/** The shortest German book today: what "N pages or more" may say of the twelve. */
+export const germanBookMinPages = (): number => Math.min(...BOOKS.map((b) => b.pages ?? BOOK_PAGES));
 
 /** The edition in `l`, when it is printed; else null (English). */
 const edition = (book: BookEntry, l: UiLang): LocalLang | null =>

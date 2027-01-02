@@ -98,3 +98,39 @@ describe('flashcard schedule', () => {
 		expect(dueWords([{ de: 'der Apfel' }], boxes, now)).toHaveLength(1);
 	});
 });
+
+// The German books since January 2027 number a chapter's exercises through all
+// its pages; the chapter page shows that number (assets/content/book3/numbers.json).
+import numbers from '$content/book3/numbers.json';
+import { loadBook2 as loadPrintedBook } from './book2';
+import { chapterParts as partsOf, printedId } from './bookStudy';
+
+describe('printed exercise numbers', () => {
+	it('names an exercise the same on either practice page', () => {
+		expect(printedId('uebungen-1-3')).toBe('uebung-3');
+		expect(printedId('uebungen-2-7')).toBe('uebung-7');
+		expect(printedId('grammatik-2-2')).toBe('grammatik-2');
+		expect(printedId('lesen-1')).toBe('lesen-1');
+		expect(printedId('mehr-3')).toBe('mehr-3');
+	});
+
+	it('has a number for every exercise the chapter pages of the German books check, each number once per chapter', () => {
+		const levels = numbers.levels as Record<string, Record<string, Record<string, number>>>;
+		const missing: string[] = [];
+		for (const level of Object.keys(levels)) {
+			const book = loadPrintedBook('de_cert_a1', level);
+			for (const c of book?.chapters ?? []) {
+				const table = levels[level][c.id] ?? {};
+				const seen = new Set<number>();
+				for (const part of partsOf(c))
+					for (const e of part.exercises) {
+						const n = table[printedId(e.key)];
+						if (!n || seen.has(n)) missing.push(`${level} ${c.id} ${e.key}`);
+						seen.add(n);
+					}
+			}
+		}
+		expect(Object.keys(levels)).toHaveLength(12);
+		expect(missing).toEqual([]);
+	});
+});

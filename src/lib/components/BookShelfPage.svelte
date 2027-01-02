@@ -16,7 +16,7 @@
 	import ChartsBanner from '$lib/components/ChartsBanner.svelte';
 	import Icon from '$lib/icons/Icon.svelte';
 	import { returnTo, returnLabel } from '$lib/state/returnTo.svelte';
-	import { BOOK_PAGES, GERMAN_BOOK_COURSE, bookCover, bookMb, bookPageHref, bookPdf, bookPdfCanonical, bookReadHref, hasLocalPdf, pdfOffered, printedBooksOf } from '$lib/content/books';
+	import { BOOK_PAGES, GERMAN_BOOK_COURSE, germanBookMinPages, bookCover, bookMb, bookPageHref, bookPdf, bookPdfCanonical, bookReadHref, hasLocalPdf, pdfOffered, printedBooksOf } from '$lib/content/books';
 	import { ENGLISH_BOOKS_PATH } from '$lib/i18n/paths';
 	import { ENGLISH_COURSE } from '$lib/content/englishHome';
 	import { BOOK_EDITION } from '$lib/version';
@@ -104,11 +104,11 @@
 			{#if lang.limited || en}
 				{en
 					? tes('Un libro por nivel. Cada uno tiene doce capítulos, cada capítulo un lugar real de Estados Unidos: primero las palabras, una foto, una historia, dos reglas, un documento de verdad y la práctica. El audio está a un código QR de distancia. Todo gratis, {n} páginas o más cada uno.', { n: shelf[0]?.pages ?? BOOK_PAGES })
-					: t('One book per level, twelve in all: A1.1 to A2.2 in your language, then in German, the way the course goes on. Each has twelve chapters, each chapter a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. The audio is a QR code away. All free, {pages} pages each.', { pages: BOOK_PAGES })}
+					: t('One book per level, twelve in all: A1.1 to A2.2 in your language, then in German, the way the course goes on. Each has twelve chapters, each chapter a real place in Germany: words first, a photo, a story, two rules, a real document, and the practice. The audio is a QR code away. All free, {pages} pages each.', { pages: germanBookMinPages() })}
 			{:else}
 			One book per level, twelve in all. Each has twelve chapters, each chapter a real place in
 			Germany: words first, a photo, a story, two rules, a real document, and the practice. The
-			audio is a QR code away. All free, {BOOK_PAGES} pages or more each.
+			audio is a QR code away. All free, {germanBookMinPages()} pages or more each.
 			{/if}
 		</p>
 	</header>
