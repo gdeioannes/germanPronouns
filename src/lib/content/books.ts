@@ -200,14 +200,24 @@ const ENGLISH_A2_1 = { n: 2, label: '2.ª edición, diciembre 2026', date: '2026
 const ENGLISH_A2_1_EARLIER: BookPrinting[] = [{ n: 1, date: '2026-12-11', pages: 174, note: tk('First printing.') }];
 const ENGLISH_B2_1 = { n: 3, label: '3.ª edición, diciembre 2026', date: '2026-12-20', note: REVISED_NOTE };
 const ENGLISH_B2_1_EARLIER: BookPrinting[] = [...ENGLISH_B2_EARLIER, { n: 2, date: '2026-12-20', pages: 198, note: REVISED_NOTE }];
+/** 2 January 2027: every link from a book page to its exercise was checked; labels and notes that named the wrong task were corrected (A1.1 to B2.1). */
+const LINKS_NOTE = tk('Every link from a page to its exercise checked; labels and notes that named the wrong task corrected.');
+const ENGLISH_LINKS_A = { n: 2, label: '2.ª edición, enero 2027', date: '2027-01-02', note: LINKS_NOTE };
+const ENGLISH_LINKS_A_EARLIER: BookPrinting[] = [{ n: ENGLISH_FIRST.n, date: ENGLISH_FIRST.date, pages: 174, note: ENGLISH_FIRST.note }];
+const ENGLISH_LINKS_A2_1 = { n: 3, label: '3.ª edición, enero 2027', date: '2027-01-02', note: LINKS_NOTE };
+const ENGLISH_LINKS_A2_1_EARLIER: BookPrinting[] = [...ENGLISH_A2_1_EARLIER, { n: ENGLISH_A2_1.n, date: ENGLISH_A2_1.date, pages: 174, note: ENGLISH_A2_1.note }];
+const ENGLISH_LINKS_B1 = { n: 3, label: '3.ª edición, enero 2027', date: '2027-01-02', note: LINKS_NOTE };
+const ENGLISH_LINKS_B1_EARLIER: BookPrinting[] = [...ENGLISH_B1_EARLIER, { n: ENGLISH_B1.n, date: ENGLISH_B1.date, pages: 198, note: ENGLISH_B1.note }];
+const ENGLISH_LINKS_B2_1 = { n: 4, label: '4.ª edición, enero 2027', date: '2027-01-02', note: LINKS_NOTE };
+const ENGLISH_LINKS_B2_1_EARLIER: BookPrinting[] = [...ENGLISH_B2_1_EARLIER, { n: ENGLISH_B2_1.n, date: ENGLISH_B2_1.date, pages: 198, note: ENGLISH_B2_1.note }];
 export const ENGLISH_BOOKS: BookEntry[] = [
-	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 59, pages: 174, local: { pt: 58, ar: 61 }, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 54, pages: 174, local: { pt: 53, ar: 56 }, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, local: { pt: 50, ar: 53 }, edition: ENGLISH_A2_1, earlier: ENGLISH_A2_1_EARLIER },
-	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, local: { pt: 56, ar: 59 }, edition: ENGLISH_FIRST },
-	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 51, pages: 198, local: { pt: 52, ar: 54 }, edition: ENGLISH_B1, earlier: ENGLISH_B1_EARLIER },
-	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 52, pages: 198, local: { pt: 52, ar: 56 }, edition: ENGLISH_B1, earlier: ENGLISH_B1_EARLIER },
-	{ course: 'en_cert_a1', level: 'B2.1', file: 'b2_1', cover: 'en-b2-1', sub: 'Turning Points', mb: 53, pages: 198, local: { pt: 53, ar: 57 }, edition: ENGLISH_B2_1, earlier: ENGLISH_B2_1_EARLIER },
+	{ course: 'en_cert_a1', level: 'A1.1', file: 'a1_1', cover: 'en-a1-1', coverV: 2, sub: 'First Steps', mb: 58, pages: 174, local: { pt: 58, ar: 61 }, edition: ENGLISH_LINKS_A, earlier: ENGLISH_LINKS_A_EARLIER },
+	{ course: 'en_cert_a1', level: 'A1.2', file: 'a1_2', cover: 'en-a1-2', coverV: 2, sub: 'Every Day', mb: 53, pages: 174, local: { pt: 53, ar: 56 }, edition: ENGLISH_LINKS_A, earlier: ENGLISH_LINKS_A_EARLIER },
+	{ course: 'en_cert_a1', level: 'A2.1', file: 'a2_1', cover: 'en-a2-1', sub: 'Stories', mb: 50, pages: 174, local: { pt: 50, ar: 53 }, edition: ENGLISH_LINKS_A2_1, earlier: ENGLISH_LINKS_A2_1_EARLIER },
+	{ course: 'en_cert_a1', level: 'A2.2', file: 'a2_2', cover: 'en-a2-2', sub: 'Plans and People', mb: 56, pages: 174, local: { pt: 56, ar: 59 }, edition: ENGLISH_LINKS_A, earlier: ENGLISH_LINKS_A_EARLIER },
+	{ course: 'en_cert_a1', level: 'B1.1', file: 'b1_1', cover: 'en-b1-1', sub: 'Life Stories', mb: 59, pages: 198, local: { pt: 60, ar: 62 }, edition: ENGLISH_LINKS_B1, earlier: ENGLISH_LINKS_B1_EARLIER },
+	{ course: 'en_cert_a1', level: 'B1.2', file: 'b1_2', cover: 'en-b1-2', sub: 'Opinions and the News', mb: 60, pages: 198, local: { pt: 60, ar: 64 }, edition: ENGLISH_LINKS_B1, earlier: ENGLISH_LINKS_B1_EARLIER },
+	{ course: 'en_cert_a1', level: 'B2.1', file: 'b2_1', cover: 'en-b2-1', sub: 'Turning Points', mb: 60, pages: 198, local: { pt: 60, ar: 64 }, edition: ENGLISH_LINKS_B2_1, earlier: ENGLISH_LINKS_B2_1_EARLIER },
 	{ course: 'en_cert_a1', level: 'B2.2', file: 'b2_2', cover: 'en-b2-2', sub: 'Ideas and Arguments', mb: 51, pages: 198, local: { pt: 51, ar: 54 }, edition: ENGLISH_B2, earlier: ENGLISH_B2_EARLIER }
 ];
 

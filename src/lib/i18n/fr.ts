@@ -3403,6 +3403,8 @@ export const FR: Record<string, string> = {
 		"{n} pages",
 	"First printing.":
 		"Première impression.",
+	"Every link from a page to its exercise checked; labels and notes that named the wrong task corrected.":
+		"Chaque lien d’une page vers son exercice a été vérifié ; les titres et les notes qui désignaient une autre tâche ont été corrigés.",
 	"The German checked and corrected with AI (Claude).":
 		"L’allemand relu et corrigé avec l’IA (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":

@@ -3407,6 +3407,8 @@ export const UK: Record<string, string> = {
 		"{n} стор.",
 	"First printing.":
 		"Перше видання.",
+	"Every link from a page to its exercise checked; labels and notes that named the wrong task corrected.":
+		"Перевірено кожне посилання зі сторінки на її вправу; виправлено заголовки й примітки, що вказували на інше завдання.",
 	"The German checked and corrected with AI (Claude).":
 		"Німецькі тексти перевірено й виправлено за допомогою ШІ (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":

@@ -3405,6 +3405,8 @@ export const AR: Record<string, string> = {
 		"{n} صفحة",
 	"First printing.":
 		"الطبعة الأولى.",
+	"Every link from a page to its exercise checked; labels and notes that named the wrong task corrected.":
+		"روجع كل رابط من الصفحة إلى تمرينها، وصُحّحت العناوين والملاحظات التي كانت تشير إلى مهمة أخرى.",
 	"The German checked and corrected with AI (Claude).":
 		"روجعت النصوص الألمانية وصُحّحت بالذكاء الاصطناعي (Claude).",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":

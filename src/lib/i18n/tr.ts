@@ -3124,6 +3124,8 @@ export const TR: Record<string, string> = {
 		"{n} sayfa",
 	"First printing.":
 		"İlk baskı.",
+	"Every link from a page to its exercise checked; labels and notes that named the wrong task corrected.":
+		"Sayfalardan alıştırmalara giden her bağlantı kontrol edildi; başka bir görevi gösteren başlıklar ve notlar düzeltildi.",
 	"The German checked and corrected with AI (Claude).":
 		"Almanca metinler yapay zekâyla (Claude) gözden geçirildi ve düzeltildi.",
 	"Guided edition: a five-day plan and a fifth day in every chapter, with more words, writing and review.":
