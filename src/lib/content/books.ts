@@ -247,18 +247,19 @@ export const bookPdfCanonical = (book: BookEntry, l: UiLang = 'en') => {
 	return mediaUrl(`/books/v2/${book.level}/${e ?? 'en'}.pdf`);
 };
 /**
- * An older edition's PDF, kept for download beside the newest: a reader in the
- * middle of a printout can fetch the file that matches it (the January 2027
- * redesign changed every page). German books, from the second edition on: the
- * files are the ones tool/gen-book2.mjs kept in books-archive/, sent to the
- * bucket as <lang>_e<N>.pdf by tool/media-sync.mjs. Null for the newest edition.
- * They exist only in the bucket (never under static/), so the link is always
+ * The previous edition's PDF, kept for download beside the newest: a reader in
+ * the middle of a printout can fetch the file that matches it (the January 2027
+ * redesign changed every page). German books only, and only the one edition
+ * before the newest (GDI, 2027-01-02: no long history of files): the file is
+ * the one tool/gen-book2.mjs kept in books-archive/, sent to the bucket as
+ * <lang>_e<N>.pdf by tool/media-sync.mjs. Null for every other edition.
+ * It exists only in the bucket (never under static/), so the link is always
  * the bucket's address, in a local build too.
  */
 /** Where the older editions are when this build has no PUBLIC_MEDIA_BASE of its own (a local build): the live bucket. */
 const ARCHIVE_BASE = 'https://media.languagequiz.org';
 export const bookOldPdf = (book: BookEntry, l: UiLang, n: number): string | null =>
-	isGermanBook(book) && n >= 2 && n < bookEdition(book, l).n ? `${MEDIA_BASE || ARCHIVE_BASE}/books/v2/${book.level}/${edition(book, l) ?? 'en'}_e${n}.pdf` : null;
+	isGermanBook(book) && n >= 2 && n === book.earlier?.at(-1)?.n ? `${MEDIA_BASE || ARCHIVE_BASE}/books/v2/${book.level}/${edition(book, l) ?? 'en'}_e${n}.pdf` : null;
 /** The edition before the newest, with its file: the one most readers with a printout hold. */
 export const bookPreviousPdf = (book: BookEntry, l: UiLang = 'en'): (BookPrinting & { href: string }) | null => {
 	const last = book.earlier?.at(-1);

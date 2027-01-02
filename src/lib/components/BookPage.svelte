@@ -76,7 +76,8 @@
 	const ed = $derived(bookEdition(book, edLang));
 	// The edition before this one, still offered to readers in the middle of a printout of it.
 	const previous = $derived(bookPreviousPdf(book, edLang));
-	const printings = $derived([...bookPrintings(book, edLang)].reverse());
+	// The newest and the one before it: the two a reader can download.
+	const printings = $derived([...bookPrintings(book, edLang)].reverse().slice(0, 2));
 	// The editions of this book (in this language) whose download started in this browser: the list marks them "Yours".
 	const mine = $derived(printings.filter((p) => feedback.hasDownloaded(p.n === ed.n ? pdf : `${bookPdfCanonical(book, edLang)}?v=${p.n}`) || feedback.hasDownloaded(bookOldPdf(book, edLang, p.n) ?? '')).map((p) => p.n));
 	const coverImg = $derived(bookCover(book, edLang));
@@ -318,20 +319,16 @@
 			</a>
 		</aside>
 	{/if}
-	<!-- Every printing of this book: a reader holding an older PDF can see what they are missing. -->
-	<!-- Opened on arrival from an "Older editions" link (…#editions), so the downloads are in view at once. -->
+	<!-- This edition and the one before it: a reader holding the older PDF can see what changed. -->
+	<!-- Opened on arrival from a "Previous edition" link (…#editions). -->
 	<details class="printings" open={page.url.hash === '#editions'}>
-		<summary>{en ? tes('Ediciones') : previous ? t('All editions, each to download') : t('Editions')}</summary>
+		<summary>{en ? tes('Ediciones') : t('Editions')}</summary>
 		<ol reversed>
 			{#each printings as p (p.n)}
-				<li><b dir="ltr">Ed. {p.n}</b> <span dir="ltr">{p.date}</span>{#if mine.includes(p.n)} <em class="mine">{t('downloaded here')}</em>{/if} · {en ? tes('{n} páginas', { n: p.pages }) : t('{n} pages', { n: p.pages })}<br />{t(p.note)}
-					{#if bookOldPdf(book, edLang, p.n)}
-						<br /><a href={bookOldPdf(book, edLang, p.n)} download onclick={() => track('book_previous_download', { level, lang: edLang, n: p.n })}>{t('Download this edition (PDF)')}</a>
-					{/if}
-				</li>
+				<li><b dir="ltr">Ed. {p.n}</b> <span dir="ltr">{p.date}</span>{#if mine.includes(p.n)} <em class="mine">{t('downloaded here')}</em>{/if} · {en ? tes('{n} páginas', { n: p.pages }) : t('{n} pages', { n: p.pages })}<br />{t(p.note)}</li>
 			{/each}
 		</ol>
-		<p>{en ? tes('La descarga es siempre la edición más reciente.') : previous ? t('The big button is always the newest edition.') : t('The download is always the newest edition.')}</p>
+		<p>{en ? tes('La descarga es siempre la edición más reciente.') : t('The download is always the newest edition.')}</p>
 	</details>
 
 	<!-- The same ask as the shelf's (where most shares start), for the visitors a
@@ -685,10 +682,6 @@
 		padding: 0;
 		display: grid;
 		gap: 0.5rem;
-	}
-	.printings a {
-		color: var(--navy);
-		font-weight: 600;
 	}
 	.printings p {
 		margin: 0;

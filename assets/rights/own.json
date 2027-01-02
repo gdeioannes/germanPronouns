@@ -148,6 +148,15 @@
 			]
 		},
 		{
+			"pattern": "^static/newsletter/2027-01/hero\\.jpg$",
+			"note": "Newsletter header picture of January 2027: the cover of Deutsch A1.1 between two of its exercise pages, drawn from this project's own book (tool/book3). The cover carries the Bergmannstraße photo of the A1.1 first chapter; its credit is printed in the email's footer and under the issue's page.",
+			"from": "b2_hallo_opener"
+		},
+		{
+			"pattern": "^static/newsletter/2027-01/(exercises|fehler)\\.jpg$",
+			"note": "Newsletter story pictures of January 2027: pieces of exercise pages of this project's own book Deutsch A1.1 (tool/book3), text and layout by this project; the small character drawing on one page was made for this project with Google's Gemini image model."
+		},
+		{
 			"pattern": "^static/newsletter/\\d{4}-\\d{2}/hero\\.jpg$",
 			"note": "Newsletter header photo: the Viktualienmarkt photo of the A1.1 market chapter, cropped, with German word labels drawn over it in the books' pin style. The photo's credit is printed in the email's footer and under the issue's page.",
 			"from": "b2_markt_opener"

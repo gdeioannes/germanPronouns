@@ -89,6 +89,10 @@ const ln = (answer, o = {}) => `<i class="ln${o.eg ? (plain(answer).length > 34 
 
 // ---------- codes ----------
 const codeOf = (target) => links.find((l) => l.target === target)?.code ?? null;
+// The code beside a listening task: the recording itself (kind 'audio'), of the task's own text when it names one
+// (listenQuiz), else of the chapter's. A chapter's tasks do not all listen to the chapter's text.
+const audioCodeOf = (quiz) => (quiz ? (links.find((l) => l.kind === 'audio' && !l.course && l.target === quiz)?.code ?? codeOf(quiz)) : null);
+const hearCodeOf = (c, e) => audioCodeOf(e.listenQuiz) ?? audioCodeOf(c.listenQuiz);
 // A chapter with a conversation of its own (speak.focus) prints its own speaking code, which opens
 // the shared exercise for this chapter; the rest print the exercise's code.
 const speakCodeOf = (c) => (c.speak?.focus && links.find((l) => l.kind === 'speak' && !l.course && l.target === `${LEVEL}/${c.id}`)?.code) || (c.speakQuiz ? codeOf(c.speakQuiz) : null);
@@ -340,7 +344,8 @@ function exercise(e, st) {
 			K(e.items.map((i) => (e.draw ? `${i.de} = ${i.time}` : i.de)).join(' · ')); pts = e.items.length; break;
 		default: body = `[${e.kind}]`;
 	}
-	const listen = e.listen && st.listenCode ? `<span class="hear">${qr(st.listenCode)}<small><b>${T('needs the app')}</b><br>languagequiz.org<br>/b/${st.listenCode}</small></span>` : '';
+	const hear = e.listen ? hearCodeOf(st.c, e) : null;
+	const listen = hear ? `<span class="hear">${qr(hear)}<small><b>${T('needs the app')}</b><br>languagequiz.org<br>/b/${hear}</small></span>` : '';
 	if (e.listen) icon = 'ear';
 	st.points.set(e, pts);
 	return `<section class="ex k-${e.kind}${e.image ? ' has-img' : ''}" data-n="${n}"${st.mv ? ' data-mv' : ''}${(EXTRA[st.c.id] ?? []).includes(e) || e.auto ? ` data-x="${e.kind}"` : ''}><h4><b class="no">${n}</b><span class="t">${md(e.title)}</span><i class="ic ic-${icon}"></i>${['cross', 'search', 'scramble', 'odd', 'label'].includes(e.kind) ? `<i class="star">★ ${T('extra')}</i>` : ''}${pts && e.scored ? `<span class="pts">/ ${pts}</span>` : ''}</h4><p class="ins">${md(e.instruction)}</p>${listen}${e.image ? `<img class="eximg" src="${img(e.image)}" alt="">` : ''}${body}</section>`;
@@ -534,7 +539,7 @@ function contents(xp, kp) {
 	return `<div class="page left toc" data-accent="blue" data-p="2" data-name="contents"><div class="top"><p class="eye">${esc(book.title)} · ${esc(book.subtitle)}</p><h1><span>Inhalt</span></h1></div>
 <div class="body"><div class="tocl">${row('', 'So funktioniert das Buch', '', 3)}${book.chapters.map((c, i) => row(c.n, esc(c.title), esc(c.subtitle), 4 + i * 12)).join('')}${extras.length ? row('+', 'Mehr lesen und hören', `${extras.length} ${T('longer texts with questions')}`, xp) : ''}${row('✓', 'Lösungen', '', kp)}${row('', 'Bildnachweise', '', '<u data-credits-page></u>')}</div>
 <div class="impr" lang="de"><p><b>Impressum</b> · © ${new Date().getFullYear()} ${esc(operator.name)}. Alle Rechte vorbehalten, mit Ausnahme der Fotos, die unter ihren eigenen Lizenzen stehen (Bildnachweise hinten im Buch).</p>
-<p>Herausgeber: ${esc(operator.name)}, Deutschland · ${esc(operator.email)} · languagequiz.org</p><p>${esc(EDITION)}${ED_N ? ` (${ED_MARK})` : ''}. Die aktuelle Ausgabe und alle früheren liegen unter languagequiz.org/books.</p>
+<p>Herausgeber: ${esc(operator.name)}, Deutschland · ${esc(operator.email)} · languagequiz.org</p><p>${esc(EDITION)}${ED_N ? ` (${ED_MARK})` : ''}. Die aktuelle Ausgabe liegt immer unter languagequiz.org/books.</p>
 <p>Texte und Übungen: Language Quiz, geschrieben mit KI-Unterstützung (Anthropic Claude). Abgebildete Dokumente wie Stundenplan, Anzeige oder Zeugnis sind, wo nicht anders genannt, für dieses Buch gesetzt; Personen und Firmen darin sind erfunden. Language Quiz ist unabhängig und nicht mit einem Prüfungsanbieter verbunden.</p></div></div>${foot(2)}</div>`;
 }
 // The photo above a chapter's title is the part of the place worth looking at (attention crop), not the top edge of the spread photo, which is often sky or a ceiling.
@@ -600,6 +605,7 @@ for (const c of chapters) {
 	for (const part of ['woerter', 'lesen', 'grammatik-1', 'grammatik-2', 'alltag', 'uebungen-1', 'uebungen-2', 'mehr']) await needQr(codeOf(`${LEVEL}/${c.id}/${part}`));
 	for (const q of [c.quiz, c.listenQuiz, c.speakQuiz]) if (q) await needQr(codeOf(q));
 	await needQr(speakCodeOf(c));
+	for (const e of [...(c.practise ?? []), ...(EXTRA[c.id] ?? [])]) if (e.listen) await needQr(hearCodeOf(c, e));
 }
 folio = 3; // chapter 1 opens on page 4, a left-hand page, as in the book; page 3 explains the book
 // every subset the packages ship, each with its own unicode-range: the browser loads only what a book uses

@@ -128,7 +128,7 @@
 	<p class="edition">
 		{en
 			? tes('Edición actual: {n} ({date}). Si tu PDF es más antiguo, descárgalo otra vez.', { n: shelf[0]?.edition?.n ?? 1, date: shelf[0]?.edition?.date ?? BOOK_EDITION.date })
-			: t('New edition, January 2027: every book has a new design and new exercises. Working with an older printout? Every earlier edition stays free to download, under “Older editions” beside each book.')}
+			: t('New edition, January 2027: every book has a new design and new exercises. Working with an older printout? The edition before this one stays free to download, under “Previous edition” beside each book.')}
 	</p>
 
 	<ol class="shelf">
@@ -156,7 +156,7 @@
 							</a>
 						{/if}
 						<a class="secondary" href={bookPageHref(book, enLang())}>{en ? tes('Qué hay dentro') : t('What is inside')} <Icon name="arrowRight" size="1em" /></a>
-						{#if !en}<a class="secondary older" href="{bookPageHref(book, enLang())}#editions">{t('Older editions')}</a>{/if}
+						{#if !en}<a class="secondary older" href="{bookPageHref(book, enLang())}#editions">{t('Previous edition')}</a>{/if}
 					</div>
 				</div>
 			</li>
@@ -310,7 +310,7 @@
 		font-weight: 700;
 		text-decoration: none;
 	}
-	/* The way to the earlier editions: quieter than the actions beside it. */
+	/* The way to the previous edition: quieter than the actions beside it. */
 	.older {
 		font-weight: 500;
 		color: var(--ink-muted);

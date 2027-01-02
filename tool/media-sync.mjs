@@ -50,7 +50,7 @@ const tracked = execFileSync('git', ['ls-files', '-z', 'static'], { cwd: root, e
 	.filter(isRemoteMedia)
 	.filter((f) => existsSync(join(root, 'static', f)));
 
-// 1b. The older editions of the German books, offered on each book's page
+// 1b. The previous edition of each German book, offered on each book's page
 // (bookOldPdf in content/books.ts). They are not in git: tool/gen-book2.mjs keeps
 // them in books-archive/<Level>/<lang>_e<N>.pdf, so only a run on the machine
 // that printed the books sends them; the deploy workflow finds none and skips.
@@ -59,7 +59,15 @@ const elsewhere = new Map();
 const archive = join(root, 'books-archive');
 if (existsSync(archive))
 	for (const level of readdirSync(archive).filter((d) => /^[ABC][12]\.[12]$/.test(d)))
-		for (const f of readdirSync(join(archive, level)).filter((x) => /^[a-z]{2}_e\d+\.pdf$/.test(x))) elsewhere.set(`books/v2/${level}/${f}`, join(archive, level, f));
+	{
+		// Only the edition before the newest is offered (GDI, 2027-01-02): per language, the highest number kept.
+		const last = new Map();
+		for (const f of readdirSync(join(archive, level))) {
+			const m = /^([a-z]{2})_e(\d+)\.pdf$/.exec(f);
+			if (m && +m[2] > (last.get(m[1]) ?? 0)) last.set(m[1], +m[2]);
+		}
+		for (const [lang, n] of last) elsewhere.set(`books/v2/${level}/${lang}_e${n}.pdf`, join(archive, level, `${lang}_e${n}.pdf`));
+	}
 const fileOf = (f) => elsewhere.get(f) ?? join(root, 'static', f);
 const wanted = [...tracked.filter((f) => !elsewhere.has(f)), ...elsewhere.keys()];
 
@@ -76,7 +84,7 @@ do {
 const todo = wanted.filter((f) => remote.get(f) !== md5(fileOf(f)));
 const mb = (n) => (n / 1e6).toFixed(1);
 const bytes = todo.reduce((n, f) => n + readFileSync(fileOf(f)).length, 0);
-console.log(`${wanted.length} media files (${elsewhere.size} older book editions), ${remote.size} in the bucket, ${todo.length} to upload (${mb(bytes)} MB).`);
+console.log(`${wanted.length} media files (${elsewhere.size} previous book editions), ${remote.size} in the bucket, ${todo.length} to upload (${mb(bytes)} MB).`);
 if (dry) {
 	for (const f of todo.slice(0, 50)) console.log(`  ${f}`);
 	if (todo.length > 50) console.log(`  … and ${todo.length - 50} more`);

@@ -93,7 +93,7 @@ export const changelog: ChangelogEntry[] = [
       "Every chapter ends with a score you add up yourself: two Mini-Checks, a picture check of the chapter's words and “Weißt du noch?” with questions from earlier chapters. One line tells you whether to go on or what to repeat.",
       "The A1 and A2 books come in six languages as before: English, Turkish, Arabic, Ukrainian, French and Spanish. From B1 on the books explain in German. All of them are still free PDFs with no sign-up.",
       "The codes on the pages open the same audio and exercises as before. “Read online” on the site still shows the previous layout for now: the PDF is the new book.",
-      "In the middle of a printed older book? Keep going: every earlier edition of every book stays free to download, on each book's page under “Older editions”. To know which one you have, look at the bottom of any page: the edition is printed there (“Ed. 7”, for example). The new books carry it on the cover and on every page too.",
+      "In the middle of a printed older book? Keep going: the edition before this one stays free to download, on each book's page under “Previous edition”. To know which one you have, look at the bottom of any page: the edition is printed there (“Ed. 7”, for example). The new books carry it on the cover and on every page too.",
       "How it was made: written and laid out with AI (Claude Fable 5.2). Every book was then read twice by a second AI reviewer (Claude Sonnet) and every page was checked for layout, in every language. No human proofreader has read these editions: if you find a mistake, please tell us.",
     ],
     link: { href: "/books", label: "All twelve books" },
